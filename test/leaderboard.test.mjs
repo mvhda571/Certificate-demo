@@ -1,0 +1,19 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { parseXpReward } from '../server/platform/leaderboard.mjs';
+
+test('lesson XP rewards use a fixed server-side amount and require a unique event id', () => {
+  assert.deepEqual(parseXpReward({ type: 'lesson', eventId: 'math:lesson:1' }), {
+    type: 'lesson',
+    eventId: 'math:lesson:1',
+    xp: 100,
+  });
+  assert.equal(parseXpReward({ type: 'lesson', eventId: 'lesson with spaces' }), null);
+});
+
+test('test XP rewards accept only integer percentages from 0 to 100', () => {
+  assert.equal(parseXpReward({ type: 'test', eventId: 'mock:test:1', percent: 86 }).xp, 860);
+  assert.equal(parseXpReward({ type: 'test', eventId: 'mock:test:2', percent: 101 }), null);
+  assert.equal(parseXpReward({ type: 'test', eventId: 'mock:test:3', percent: 42.5 }), null);
+  assert.equal(parseXpReward({ type: 'test', eventId: 'mock:test:4', xp: 100000 }), null);
+});

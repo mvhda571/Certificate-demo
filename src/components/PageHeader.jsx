@@ -6,6 +6,7 @@ import { BrandLogo } from './BrandLogo'
 import { useThemeStore } from '../store/themeStore'
 import { useUserStore } from '../store/useUserStore'
 import { useTranslation } from 'react-i18next'
+import { toast } from 'sonner'
 
 function getProgramTitle(pathname, profileGrade, t) {
   const selectedGrade = pathname.match(/\/subjects\/(?:tarix|matematika|ona-tili-adabiyot|ona-tili|adabiyot)\/grade\/(\d+)/)?.[1]
@@ -26,7 +27,17 @@ export function PageHeader() {
   const profileRef = useRef(null)
   const programTitle = useMemo(() => getProgramTitle(pathname, profile.grade?.match(/\d+/)?.[0], t), [pathname, profile.grade, t])
   const initials = profile.name.split(' ').filter(Boolean).map(part => part[0]).join('').slice(0, 2).toUpperCase() || 'U'
-  const handleLogout = () => { logout(); useUserStore.persist.clearStorage(); sessionStorage.clear(); setOpen(false); navigate('/login', { replace: true }) }
+  const handleLogout = async () => {
+    try {
+      await logout()
+      useUserStore.persist.clearStorage()
+      sessionStorage.clear()
+      setOpen(false)
+      navigate('/login', { replace: true })
+    } catch {
+      toast.error(t('auth.errUnavailable'))
+    }
+  }
   const handleProfile = () => { setOpen(false); navigate('/profile') }
   useEffect(() => { const closeMenu = event => !profileRef.current?.contains(event.target) && setOpen(false); document.addEventListener('mousedown', closeMenu); return () => document.removeEventListener('mousedown', closeMenu) }, [])
 

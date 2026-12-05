@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { AlertCircle, ArrowRight, Bell, Send, User } from '../components/AppIcons'
 import { useForm } from 'react-hook-form'
 import { toast } from 'sonner'
@@ -9,14 +10,22 @@ import { useMistakesStore } from '../store/useMistakesStore'
 
 export function ProfilePage() {
   const { t } = useTranslation()
-  const { profile, points, updateProfile, notifications, toggleNotifications } = useUserStore()
+  const { profile, points, updateProfile, notifications, toggleNotifications, realtimeStatus, pointsSyncStatus } = useUserStore()
   const mistakeCount = useMistakesStore(state => state.mistakes.length)
-  const { register, handleSubmit, formState: { errors } } = useForm({ defaultValues: profile })
-  const submit = data => { updateProfile(data); toast.success('Profil saqlandi') }
+  const { register, handleSubmit, reset, formState: { errors } } = useForm({ defaultValues: profile })
+  useEffect(() => { reset(profile, { keepDirtyValues: true }) }, [profile, reset])
+  const submit = async data => {
+    try {
+      await updateProfile(data)
+      toast.success('Profil saqlandi')
+    } catch {
+      toast.error(t('auth.errUnavailable'))
+    }
+  }
   return <div className="space-y-6">
     <section className="hero-panel flex flex-wrap items-center gap-4">
       {profile.photoURL ? <img src={profile.photoURL} alt="Google profil rasmi" referrerPolicy="no-referrer" className="h-16 w-16 rounded-full object-cover shadow"/> : <span className="grid h-16 w-16 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-xl font-black text-white">{(profile.name || 'U').slice(0,2).toUpperCase()}</span>}
-      <div className="flex-1"><p className="eyebrow">Shaxsiy kabinet</p><h1 className="page-title">{profile.displayName || profile.name}</h1><p className="mt-1 text-sm text-slate-500">{points} XP · Maqsad: {profile.targetGrade}</p></div>
+      <div className="flex-1"><p className="eyebrow">Shaxsiy kabinet</p><h1 className="page-title">{profile.displayName || profile.name}</h1><p className="mt-1 text-sm text-slate-500">{points} XP · Maqsad: {profile.targetGrade}</p><p role="status" className="mt-1 text-xs text-slate-500">{t(`realtimeSync.${realtimeStatus}`)}</p>{pointsSyncStatus !== 'idle' && <p role="status" className="mt-1 text-xs text-slate-500">{t(`pointsSync.${pointsSyncStatus}`)}</p>}</div>
       <button onClick={toggleNotifications} className={`btn-secondary ${notifications ? 'text-emerald-600' : ''}`}><Bell/> Telegram {notifications ? 'yoqilgan' : 'o‘chiq'}</button>
     </section>
     <GoogleAccountCard profile={profile}/>

@@ -6,36 +6,81 @@ const GOOGLE_SCRIPT_ID = 'google-identity-services'
 const CLIENT_ID_PATTERN = /^\d+-[a-z0-9]+\.apps\.googleusercontent\.com$/i
 let initializedClientId = ''
 let activeCredentialHandler = null
+let googleScriptPromise
 
-function decodeCredential(credential) {
-  if (!credential || credential.split('.').length !== 3) throw new Error('Invalid Google credential')
-  const payload = credential.split('.')[1]
-  const base64 = payload.replace(/-/g, '+').replace(/_/g, '/')
-  const json = decodeURIComponent(atob(base64).split('').map(char => `%${char.charCodeAt(0).toString(16).padStart(2, '0')}`).join(''))
-  return JSON.parse(json)
+function loadGoogleIdentityServices() {
+  if (window.google?.accounts?.id) return Promise.resolve(window.google)
+  if (googleScriptPromise) return googleScriptPromise
+
+  googleScriptPromise = new Promise((resolve, reject) => {
+    let script = document.getElementById(GOOGLE_SCRIPT_ID)
+    if (script?.dataset.failed === 'true') {
+      script.remove()
+      script = null
+    }
+
+    const timeout = window.setTimeout(() => reject(new Error('google_script_timeout')), 15000)
+    const finish = (error) => {
+      window.clearTimeout(timeout)
+      if (error) reject(error)
+      else if (window.google?.accounts?.id) resolve(window.google)
+      else reject(new Error('google_identity_services_unavailable'))
+    }
+
+    if (script?.dataset.loaded === 'true') {
+      finish()
+      return
+    }
+    script ||= document.createElement('script')
+    script.id = GOOGLE_SCRIPT_ID
+    script.src = 'https://accounts.google.com/gsi/client'
+    script.async = true
+    script.defer = true
+    script.addEventListener('load', () => {
+      script.dataset.loaded = 'true'
+      finish()
+    }, { once: true })
+    script.addEventListener('error', () => {
+      script.dataset.failed = 'true'
+      finish(new Error('google_script_failed'))
+    }, { once: true })
+    if (!script.isConnected) document.head.appendChild(script)
+  }).catch((error) => {
+    googleScriptPromise = null
+    throw error
+  })
+
+  return googleScriptPromise
 }
 
 export function useGoogleAuth() {
   const buttonRef = useRef(null)
-  const loginWithGoogle = useUserStore(state => state.loginWithGoogle)
+  const setAuthenticatedUser = useUserStore(state => state.setAuthenticatedUser)
   const [error, setError] = useState('')
   const [retryCount, setRetryCount] = useState(0)
   const clientId = String(import.meta.env.VITE_GOOGLE_CLIENT_ID || '').trim()
   const isConfigured = CLIENT_ID_PATTERN.test(clientId)
+  const setupError = isConfigured ? '' : clientId ? 'googleAuthStatus.invalidConfig' : 'googleAuthStatus.missingConfig'
   const retry = useCallback(() => { setError(''); setRetryCount(value => value + 1) }, [])
 
   useEffect(() => {
     if (!isConfigured) return undefined
     let cancelled = false
 
-    activeCredentialHandler = ({ credential }) => {
+    activeCredentialHandler = async ({ credential }) => {
       try {
-        const account = decodeCredential(credential)
-        if (!account.email || !account.sub) throw new Error('Required claims are missing')
-        loginWithGoogle({ email: account.email, displayName: account.name || account.email, photoURL: account.picture || '', googleId: account.sub, credential })
+        const response = await fetch('/api/auth/google', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ credential }),
+        })
+        const result = await response.json().catch(() => ({}))
+        if (!response.ok || !result.user) throw new Error(result.error || 'Google sign-in failed')
+        setAuthenticatedUser(result.user, credential)
         toast.success('Google akkauntingiz muvaffaqiyatli ulandi')
       } catch {
-        setError('Google orqali kirish yakunlanmadi. Qayta urinib ko‘ring.')
+        setError('Google orqali kirish amalga oshmadi. Backend sozlamalarini tekshiring va qayta urinib ko‘ring.')
       }
     }
 
@@ -58,29 +103,14 @@ export function useGoogleAuth() {
       })
     }
 
-    const handleScriptError = () => {
-      if (!cancelled) setError('Google kirish xizmati yuklanmadi. Internet aloqasini tekshiring.')
-    }
-
-    if (window.google?.accounts?.id) initialize()
-    else {
-      let script = document.getElementById(GOOGLE_SCRIPT_ID)
-      if (script?.dataset.failed === 'true') { script.remove(); script = null }
-      if (!script) {
-        script = document.createElement('script')
-        script.id = GOOGLE_SCRIPT_ID
-        script.src = 'https://accounts.google.com/gsi/client'
-        script.async = true
-        script.defer = true
-        script.addEventListener('error', () => { script.dataset.failed = 'true' }, { once: true })
-        document.head.appendChild(script)
-      }
-      script.addEventListener('load', initialize, { once: true })
-      script.addEventListener('error', handleScriptError, { once: true })
-    }
+    loadGoogleIdentityServices()
+      .then(initialize)
+      .catch(() => {
+        if (!cancelled) setError('googleAuthStatus.loadFailed')
+      })
 
     return () => { cancelled = true }
-  }, [clientId, isConfigured, loginWithGoogle, retryCount])
+  }, [clientId, isConfigured, setAuthenticatedUser, retryCount])
 
-  return { buttonRef, error, isConfigured, retry }
+  return { buttonRef, error, isConfigured, setupError, retry }
 }

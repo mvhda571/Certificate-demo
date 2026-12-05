@@ -1,0 +1,348 @@
+import { createHash, randomUUID } from 'node:crypto';
+import { getClientIp } from '../tutor/http.mjs';
+import { verifyGoogleIdToken } from '../tutor/identity.mjs';
+import { DatabaseUnavailableError, getDatabase } from './db.mjs';
+import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
+import { hashPassword, verifyPassword } from './password.mjs';
+import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
+import { createSession, findSessionUser, revokeSession, sessionCookie } from './session.mjs';
+
+const RATE_WINDOW_MINUTES = 15;
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const TARGET_GRADES = new Set(['A+', 'A', 'B+', 'B', 'C+', 'C', 'B1', 'B2', 'C1']);
+const PREP_REASONS = new Set(['university', 'bonus', 'check', 'career', 'other']);
+const DUMMY_HASH = hashPassword('invalid-login-timing-protection');
+
+class HttpError extends Error {
+  constructor(status, code) {
+    super(code);
+    this.status = status;
+    this.code = code;
+  }
+}
+
+function json(status, payload, headers = {}) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: {
+      'Cache-Control': 'no-store',
+      'Content-Type': 'application/json; charset=utf-8',
+      'X-Content-Type-Options': 'nosniff',
+      ...headers,
+    },
+  });
+}
+
+function normalizeEmail(value) {
+  return String(value || '').trim().toLowerCase();
+}
+
+function userView(row) {
+  return {
+    id: row.id,
+    email: row.email,
+    firstName: row.first_name,
+    lastName: row.last_name,
+    displayName: row.display_name,
+    photoURL: row.photo_url || '',
+    role: row.role,
+    targetGrade: row.target_grade || '',
+    prepReason: row.prep_reason || '',
+    prepReasonNote: row.prep_reason_note || '',
+    telegram: row.telegram || '',
+    points: Number(row.xp) || 0,
+    streak: Number(row.streak) || 0,
+    onboarded: row.onboarding_completed,
+    authProvider: row.google_subject ? 'google' : 'local',
+  };
+}
+
+function requireSameOrigin(request) {
+  const origin = request.headers.get('origin');
+  if (!origin || origin !== new URL(request.url).origin) throw new HttpError(403, 'origin_not_allowed');
+}
+
+async function readJson(request) {
+  if (!request.headers.get('content-type')?.toLowerCase().includes('application/json')) {
+    throw new HttpError(415, 'json_required');
+  }
+  const declaredLength = Number(request.headers.get('content-length') || 0);
+  if (declaredLength > 16_384) throw new HttpError(413, 'request_too_large');
+  const text = await request.text();
+  if (text.length > 16_384) throw new HttpError(413, 'request_too_large');
+  try {
+    const body = JSON.parse(text);
+    if (!body || typeof body !== 'object' || Array.isArray(body)) throw new Error('Invalid object');
+    return body;
+  } catch {
+    throw new HttpError(400, 'invalid_json');
+  }
+}
+
+function digest(value) {
+  return createHash('sha256').update(value).digest('hex');
+}
+
+async function enforceRateLimit(sql, request, route, email = '') {
+  const ipKey = `auth:${route}:ip:${digest(getClientIp(request))}`;
+  const checks = [[ipKey, 20]];
+  if (email) checks.push([`auth:${route}:email:${digest(email)}`, 8]);
+
+  for (const [bucketKey, limit] of checks) {
+    const [bucket] = await sql`
+      INSERT INTO auth_rate_limits (bucket_key, window_started_at, hit_count)
+      VALUES (${bucketKey}, now(), 1)
+      ON CONFLICT (bucket_key) DO UPDATE SET
+        window_started_at = CASE
+          WHEN auth_rate_limits.window_started_at <= now() - (${RATE_WINDOW_MINUTES} * interval '1 minute') THEN now()
+          ELSE auth_rate_limits.window_started_at
+        END,
+        hit_count = CASE
+          WHEN auth_rate_limits.window_started_at <= now() - (${RATE_WINDOW_MINUTES} * interval '1 minute') THEN 1
+          ELSE auth_rate_limits.hit_count + 1
+        END
+      RETURNING hit_count
+    `;
+    if (bucket.hit_count > limit) throw new HttpError(429, 'rate_limited');
+  }
+}
+
+function validateProfileInput(body) {
+  const update = {};
+  if (Object.hasOwn(body, 'name') || Object.hasOwn(body, 'displayName')) {
+    const name = String(body.displayName ?? body.name ?? '').trim();
+    if (name.length < 2 || name.length > 100) throw new HttpError(400, 'invalid_name');
+    update.displayName = name;
+  }
+  if (Object.hasOwn(body, 'firstName')) {
+    const value = String(body.firstName || '').trim();
+    if (!value || value.length > 80) throw new HttpError(400, 'invalid_name');
+    update.firstName = value;
+  }
+  if (Object.hasOwn(body, 'lastName')) {
+    const value = String(body.lastName || '').trim();
+    if (!value || value.length > 80) throw new HttpError(400, 'invalid_name');
+    update.lastName = value;
+  }
+  if (Object.hasOwn(body, 'targetGrade')) {
+    const value = String(body.targetGrade || '');
+    if (!TARGET_GRADES.has(value)) throw new HttpError(400, 'invalid_target_grade');
+    update.targetGrade = value;
+  }
+  if (Object.hasOwn(body, 'prepReason')) {
+    const value = String(body.prepReason || '');
+    if (!PREP_REASONS.has(value)) throw new HttpError(400, 'invalid_prep_reason');
+    update.prepReason = value;
+  }
+  if (Object.hasOwn(body, 'prepReasonNote')) {
+    const value = String(body.prepReasonNote || '').trim();
+    if (value.length > 300) throw new HttpError(400, 'invalid_prep_reason_note');
+    update.prepReasonNote = value;
+  }
+  if (Object.hasOwn(body, 'telegram')) {
+    const value = String(body.telegram || '').trim();
+    if (value && !/^@[a-zA-Z0-9_]{5,32}$/.test(value)) throw new HttpError(400, 'invalid_telegram');
+    update.telegram = value;
+  }
+  return update;
+}
+
+async function updateProfile(sql, user, body) {
+  const update = validateProfileInput(body);
+  const onboardingUpdate = Object.hasOwn(body, 'prepReason') || Object.hasOwn(body, 'targetGrade');
+  const [row] = await sql`
+    UPDATE app_users
+    SET display_name = ${update.displayName ?? user.display_name},
+        first_name = ${update.firstName ?? user.first_name},
+        last_name = ${update.lastName ?? user.last_name},
+        target_grade = ${update.targetGrade ?? user.target_grade},
+        prep_reason = ${update.prepReason ?? user.prep_reason},
+        prep_reason_note = ${update.prepReasonNote ?? user.prep_reason_note},
+        telegram = ${update.telegram ?? user.telegram},
+        onboarding_completed = onboarding_completed OR ${onboardingUpdate},
+        updated_at = now()
+    WHERE id = ${user.id}
+    RETURNING *
+  `;
+  return row;
+}
+
+async function register(request, sql) {
+  requireSameOrigin(request);
+  const body = await readJson(request);
+  const email = normalizeEmail(body.email);
+  const firstName = String(body.firstName || '').trim();
+  const lastName = String(body.lastName || '').trim();
+  const password = String(body.password || '');
+
+  if (!EMAIL_PATTERN.test(email) || email.length > 254) throw new HttpError(400, 'invalid_email');
+  if (!firstName || firstName.length > 80 || !lastName || lastName.length > 80) throw new HttpError(400, 'invalid_name');
+  if (password.length < 12 || Buffer.byteLength(password, 'utf8') > 128) throw new HttpError(400, 'weak_password');
+  await enforceRateLimit(sql, request, 'register', email);
+
+  const passwordHash = await hashPassword(password);
+  const [row] = await sql`
+    INSERT INTO app_users (id, email, password_hash, first_name, last_name, display_name)
+    VALUES (${randomUUID()}, ${email}, ${passwordHash}, ${firstName}, ${lastName}, ${`${firstName} ${lastName}`.trim()})
+    ON CONFLICT (email) DO NOTHING
+    RETURNING *
+  `;
+  if (!row) throw new HttpError(409, 'email_exists');
+  return json(201, { user: userView(row) });
+}
+
+async function login(request, sql) {
+  requireSameOrigin(request);
+  const body = await readJson(request);
+  const email = normalizeEmail(body.email);
+  const password = String(body.password || '');
+  if (!EMAIL_PATTERN.test(email) || email.length > 254 || !password || Buffer.byteLength(password, 'utf8') > 128) {
+    throw new HttpError(400, 'invalid_credentials');
+  }
+  await enforceRateLimit(sql, request, 'login', email);
+  const [row] = await sql`SELECT * FROM app_users WHERE email = ${email} LIMIT 1`;
+  const encodedHash = row?.password_hash || await DUMMY_HASH;
+  const valid = await verifyPassword(password, encodedHash);
+  if (!row || row.status !== 'active' || !row.password_hash || !valid) {
+    throw new HttpError(401, 'invalid_credentials');
+  }
+  const setCookie = await createSession(sql, row.id, request);
+  return json(200, { user: userView(row) }, { 'Set-Cookie': setCookie });
+}
+
+async function googleLogin(request, sql) {
+  requireSameOrigin(request);
+  const body = await readJson(request);
+  const credential = String(body.credential || '');
+  if (!credential || credential.length > 8192) throw new HttpError(400, 'invalid_google_credential');
+  await enforceRateLimit(sql, request, 'google');
+
+  let google;
+  try {
+    google = await verifyGoogleIdToken(credential, { maxAgeSeconds: 3600, requireUnexpired: true });
+  } catch (error) {
+    console.error('[auth] Google token verification failed:', error.message);
+    throw new HttpError(503, 'google_unavailable');
+  }
+  if (!google?.sub || !google.email) throw new HttpError(401, 'invalid_google_credential');
+
+  const [existing] = await sql`SELECT * FROM app_users WHERE google_subject = ${google.sub} LIMIT 1`;
+  let row;
+  if (existing) {
+    [row] = await sql`
+      UPDATE app_users
+      SET email = ${google.email},
+          display_name = ${google.name || existing.display_name},
+          photo_url = ${google.picture || existing.photo_url},
+          updated_at = now()
+      WHERE id = ${existing.id}
+      RETURNING *
+    `;
+  } else {
+    const parts = String(google.name || google.email.split('@')[0]).trim().split(/\s+/);
+    const firstName = parts[0] || 'Student';
+    const lastName = parts.slice(1).join(' ');
+    [row] = await sql`
+      INSERT INTO app_users (id, email, google_subject, first_name, last_name, display_name, photo_url, email_verified_at)
+      VALUES (${randomUUID()}, ${google.email}, ${google.sub}, ${firstName}, ${lastName}, ${google.name || firstName}, ${google.picture || ''}, now())
+      ON CONFLICT (email) DO UPDATE SET
+        google_subject = EXCLUDED.google_subject,
+        display_name = EXCLUDED.display_name,
+        photo_url = EXCLUDED.photo_url,
+        email_verified_at = now(),
+        updated_at = now()
+      WHERE app_users.google_subject IS NULL OR app_users.google_subject = EXCLUDED.google_subject
+      RETURNING *
+    `;
+  }
+  if (!row || row.status !== 'active') throw new HttpError(409, 'google_account_conflict');
+  const setCookie = await createSession(sql, row.id, request);
+  return json(200, { user: userView(row) }, { 'Set-Cookie': setCookie });
+}
+
+async function logout(request, sql) {
+  requireSameOrigin(request);
+  await revokeSession(sql, request);
+  return json(200, { ok: true }, { 'Set-Cookie': sessionCookie(request, '', 0) });
+}
+
+async function handle(request) {
+  const path = new URL(request.url).pathname;
+  const method = request.method.toUpperCase();
+  const allowed = {
+    '/api/auth/register': 'POST',
+    '/api/auth/login': 'POST',
+    '/api/auth/google': 'POST',
+    '/api/auth/logout': 'POST',
+    '/api/auth/me': 'GET',
+    '/api/auth/profile': 'GET, PATCH',
+    '/api/auth/profile/live': 'POST',
+    '/api/auth/rewards': 'POST',
+    '/api/leaderboard/live': 'POST',
+  }[path];
+  if (!allowed) return json(404, { error: 'not_found' });
+  if (!allowed.split(', ').includes(method)) return json(405, { error: 'method_not_allowed' }, { Allow: allowed });
+  if (path === '/api/auth/rewards' || path === '/api/leaderboard/live') requireSameOrigin(request);
+  if (path === '/api/auth/profile/live' || path === '/api/leaderboard/live') {
+    if (!process.env.NEON_REALTIME_SECRET?.trim()) throw new RealtimeUnavailableError();
+  }
+  if (path === '/api/auth/profile/live') {
+    requireSameOrigin(request);
+  }
+  const sql = getDatabase();
+
+  if (path === '/api/auth/register' && method === 'POST') return register(request, sql);
+  if (path === '/api/auth/login' && method === 'POST') return login(request, sql);
+  if (path === '/api/auth/google' && method === 'POST') return googleLogin(request, sql);
+  if (path === '/api/auth/logout' && method === 'POST') return logout(request, sql);
+  if (path === '/api/auth/me' && method === 'GET') {
+    const user = await findSessionUser(sql, request);
+    return user ? json(200, { user: userView(user) }) : json(401, { error: 'unauthenticated' });
+  }
+  if (path === '/api/auth/profile' && method === 'GET') {
+    const user = await findSessionUser(sql, request);
+    return user ? json(200, { user: userView(user) }) : json(401, { error: 'unauthenticated' });
+  }
+  if (path === '/api/auth/profile' && method === 'PATCH') {
+    requireSameOrigin(request);
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    const updated = await updateProfile(sql, user, await readJson(request));
+    return json(200, { user: userView(updated) });
+  }
+  if (path === '/api/auth/profile/live' && method === 'POST') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    const sealedQuery = await sealProfileQuery(user.id);
+    return json(200, { sealedQuery });
+  }
+  if (path === '/api/auth/rewards' && method === 'POST') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    const reward = parseXpReward(await readJson(request));
+    if (!reward) throw new HttpError(400, 'invalid_reward');
+    return json(200, await awardXp(sql, user.id, reward));
+  }
+  if (path === '/api/leaderboard/live' && method === 'POST') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    const sealedQuery = await sealLeaderboardQuery();
+    return json(200, { sealedQuery });
+  }
+
+  return json(404, { error: 'not_found' });
+}
+
+export async function handleAuthRequest(request) {
+  try {
+    return await handle(request);
+  } catch (error) {
+    if (error instanceof HttpError) return json(error.status, { error: error.code });
+    if (error instanceof DatabaseUnavailableError) return json(503, { error: 'backend_not_configured' });
+    if (error instanceof RealtimeUnavailableError) return json(503, { error: 'realtime_not_configured' });
+    if (error instanceof DailyXpLimitError) return json(429, { error: 'daily_xp_limit' });
+    if (error?.code === '23505') return json(409, { error: 'account_conflict' });
+    console.error('[auth] Request failed:', error.message);
+    return json(500, { error: 'internal_error' });
+  }
+}

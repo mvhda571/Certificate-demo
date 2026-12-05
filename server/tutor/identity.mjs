@@ -1,5 +1,7 @@
 import { createHash } from 'node:crypto';
 import { getClientIp } from './http.mjs';
+import { getDatabase } from '../platform/db.mjs';
+import { findSessionUser, hasSessionCookie } from '../platform/session.mjs';
 
 // Google ID token (GIS "credential") imzosini Google ochiq kalitlari bilan tekshiramiz.
 const CERTS_URL = () => process.env.GOOGLE_CERTS_URL || 'https://www.googleapis.com/oauth2/v3/certs';
@@ -29,7 +31,7 @@ export function googleClientId() {
   return String(process.env.GOOGLE_CLIENT_ID || process.env.VITE_GOOGLE_CLIENT_ID || '').trim();
 }
 
-export async function verifyGoogleIdToken(token) {
+export async function verifyGoogleIdToken(token, { maxAgeSeconds = MAX_TOKEN_AGE_SECONDS, requireUnexpired = false } = {}) {
   const parts = String(token || '').split('.');
   if (parts.length !== 3) return null;
   const clientId = googleClientId();
@@ -60,16 +62,23 @@ export async function verifyGoogleIdToken(token) {
   const now = Math.floor(Date.now() / 1000);
   const audience = Array.isArray(payload.aud) ? payload.aud : [payload.aud];
   if (!ISSUERS.has(payload.iss) || !audience.includes(clientId) || !payload.sub) return null;
-  if (!payload.iat || now - payload.iat > MAX_TOKEN_AGE_SECONDS || payload.iat - now > 300) return null;
+  if (!payload.iat || now - payload.iat > maxAgeSeconds || payload.iat - now > 300) return null;
+  if (requireUnexpired && (!payload.exp || payload.exp <= now)) return null;
 
   return {
     sub: String(payload.sub),
     email: payload.email_verified === true || payload.email_verified === 'true' ? String(payload.email || '').toLowerCase() : '',
+    name: String(payload.name || ''),
+    picture: String(payload.picture || ''),
   };
 }
 
 // O'quvchini aniqlash: tekshirilgan Google akkaunti, bo'lmasa IP + qurilma id (ishonchsiz, chetlab o'tish mumkin).
 export async function identifyStudent(request) {
+  if (hasSessionCookie(request)) {
+    const account = await findSessionUser(getDatabase(), request);
+    if (account) return { id: `u:${account.id}`, kind: 'account', email: account.email };
+  }
   const token = request.headers.get('authorization')?.match(/^Bearer\s+(.+)$/i)?.[1];
   if (token) {
     try {

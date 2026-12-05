@@ -11,7 +11,10 @@ export const useLearningStore = create(persist((set) => ({
     const key = `${subjectId}:${lessonId}`
     if (state.completed[key]) return state
     const previousStudyDate = useStreakStore.getState().lastStudyDate
-    useUserStore.getState().addPoints(100)
+    void useUserStore.getState().addPoints(100, {
+      type: 'lesson',
+      eventId: `lesson:${subjectId}:${lessonId}`,
+    })
     useStreakStore.getState().markStudyDay()
     const streakState = useStreakStore.getState()
     notifyLessonXp(100)

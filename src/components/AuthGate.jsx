@@ -41,7 +41,7 @@ function AuthForm({ onSignedIn }) {
   const [showPassword, setShowPassword] = useState(false)
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
-  const { buttonRef, error: googleError, isConfigured, retry } = useGoogleAuth()
+  const { buttonRef, error: googleError, isConfigured, setupError, retry } = useGoogleAuth()
   const update = (key) => (event) => { setForm({ ...form, [key]: event.target.value }); setError('') }
 
   const changeMode = (nextMode) => {
@@ -52,7 +52,7 @@ function AuthForm({ onSignedIn }) {
 
   const submit = async (event) => {
     event.preventDefault()
-    if (form.password.length < 6) return setError('errPassword')
+    if (mode === 'register' && form.password.length < 12) return setError('errPassword')
     setLoading(true)
     const result = mode === 'register' ? await registerAccount(form) : await verifyAccount(form)
     setLoading(false)
@@ -75,19 +75,27 @@ function AuthForm({ onSignedIn }) {
     </section>
     <section className="p-6 text-slate-950 dark:text-white sm:p-10">
       <div className="flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">{[['register', 'signUp'], ['login', 'signIn']].map(([key, label]) => <button type="button" key={key} onClick={() => changeMode(key)} className={`flex-1 rounded-lg px-3 py-2.5 text-sm font-bold transition ${mode === key ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500'}`}>{t(`auth.${label}`)}</button>)}</div>
+      <h2 className="mt-8 text-3xl font-black">{mode === 'register' ? t('auth.signUpTitle') : t('auth.signInTitle')}</h2>
+      <p className="mt-2 text-sm leading-6 text-slate-500">{mode === 'register' ? t('auth.signUpHint') : t('auth.signInHint')}</p>
+      {isConfigured
+        ? <>
+          <div className="mt-6 min-h-11">
+            <div ref={buttonRef} className="flex min-h-11 w-full justify-center"/>
+            {googleError && <div role="alert" className="mt-3 rounded-xl bg-red-50 p-3 text-center text-xs text-red-600 dark:bg-red-500/10 dark:text-red-300"><p>{t(googleError)}</p><button type="button" onClick={retry} className="mt-2 font-bold underline">{t('auth.retry')}</button></div>}
+          </div>
+          <div className="my-6 flex items-center gap-3 text-xs text-slate-400"><span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/>{t('auth.or')}<span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/></div>
+        </>
+        : <p role="status" className="mt-6 rounded-xl bg-amber-50 px-4 py-3 text-center text-xs text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t(setupError)}</p>}
       <AnimatePresence mode="wait">
         <motion.div key={mode} {...fade}>
-          <h2 className="mt-8 text-3xl font-black">{mode === 'register' ? t('auth.signUpTitle') : t('auth.signInTitle')}</h2>
-          <p className="mt-2 text-sm leading-6 text-slate-500">{mode === 'register' ? t('auth.signUpHint') : t('auth.signInHint')}</p>
-          {isConfigured && <><div className="mt-6"><div ref={buttonRef} className="flex min-h-11 w-full justify-center"/>{googleError && <div role="alert" className="mt-3 rounded-xl bg-red-50 p-3 text-center text-xs text-red-600 dark:bg-red-500/10 dark:text-red-300"><p>{googleError}</p><button type="button" onClick={retry} className="mt-2 font-bold underline">{t('auth.retry')}</button></div>}</div><div className="my-6 flex items-center gap-3 text-xs text-slate-400"><span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/>{t('auth.or')}<span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/></div></>}
-          <form onSubmit={submit} className={`${isConfigured ? '' : 'mt-6'} space-y-4`}>
+          <form onSubmit={submit} className="mt-6 space-y-4">
             {mode === 'register' && <div className="grid gap-4 sm:grid-cols-2">
               <Field label={t('auth.firstName')} icon={FiUser}><input required autoComplete="given-name" value={form.firstName} onChange={update('firstName')} className="form-input pl-11" placeholder={t('auth.firstNamePh')}/></Field>
               <Field label={t('auth.lastName')} icon={FiUser}><input required autoComplete="family-name" value={form.lastName} onChange={update('lastName')} className="form-input pl-11" placeholder={t('auth.lastNamePh')}/></Field>
             </div>}
             <Field label={t('auth.email')} icon={FiMail}><input required type="email" autoComplete="email" value={form.email} onChange={update('email')} className="form-input pl-11" placeholder="name@example.com"/></Field>
             <Field label={t('auth.password')} icon={FiLock}>
-              <input required type={showPassword ? 'text' : 'password'} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} value={form.password} onChange={update('password')} className="form-input px-11" placeholder={t('auth.passwordPh')}/>
+              <input required minLength={mode === 'register' ? 12 : undefined} maxLength={128} type={showPassword ? 'text' : 'password'} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} value={form.password} onChange={update('password')} className="form-input px-11" placeholder={t('auth.passwordPh')}/>
               <button type="button" onClick={() => setShowPassword((value) => !value)} aria-label={passwordToggleLabel} title={passwordToggleLabel} className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1.5 text-slate-400 transition hover:text-slate-700 dark:hover:text-white">{showPassword ? <FiEyeOff/> : <FiEye/>}</button>
             </Field>
             {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(`auth.${error}`)}</p>}
@@ -162,10 +170,12 @@ function Welcome({ account, returning, onStart }) {
 }
 
 export function AuthGate() {
-  const login = useUserStore((state) => state.login)
+  const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
+  const authError = useUserStore((state) => state.authError)
   const [stage, setStage] = useState('auth')
   const [account, setAccount] = useState(null)
   const [returning, setReturning] = useState(false)
+  const { t } = useTranslation()
 
   const handleSignedIn = (signedInAccount) => {
     setAccount(signedInAccount)
@@ -173,20 +183,25 @@ export function AuthGate() {
     setStage(signedInAccount.onboarded ? 'welcome' : 'onboarding')
   }
 
-  const handleOnboarded = (answers) => {
-    setAccount(saveOnboarding(account.email, answers) || { ...account, ...answers })
+  const handleOnboarded = async (answers) => {
+    const result = await saveOnboarding(account.email, answers)
+    if (result.error) {
+      toast.error(t(`auth.${result.error}`))
+      return
+    }
+    setAccount(result.account)
     setStage('welcome')
   }
 
   const enterApp = () => {
-    const { firstName, lastName, email, prepReason, prepReasonNote, targetGrade } = account
-    login({ name: `${firstName} ${lastName}`.trim(), email, firstName, lastName, prepReason, prepReasonNote, ...(targetGrade && { targetGrade }) })
+    setAuthenticatedUser(account)
   }
 
   return <div className="fixed inset-0 z-[100] flex min-h-screen flex-col overflow-y-auto bg-slate-100 transition-colors dark:bg-slate-950">
     <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,.18),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,.15),transparent_38%)]"/>
     <AuthTopBar/>
-    <main className="relative grid flex-1 place-items-center px-4 pb-8">
+    <main className="relative flex flex-1 items-start justify-center px-4 pb-8 pt-3 sm:pt-4">
+      {authError && <p role="alert" className="relative mx-auto mt-4 max-w-xl rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-800">{t(`auth.${authError}`)}</p>}
       <AnimatePresence mode="wait">
         <motion.div key={stage} {...fade} className="flex w-full justify-center">
           {stage === 'auth' && <AuthForm onSignedIn={handleSignedIn}/>}

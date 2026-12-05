@@ -1,52 +1,113 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
-const USER_ID_REGISTRY = 'certificate-user-ids'
+const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '' }
 
-function getOrCreateUserId(identity) {
-  const key = String(identity || 'guest').trim().toLowerCase()
-  const registry = JSON.parse(localStorage.getItem(USER_ID_REGISTRY) || '{}')
-  if (registry[key]) return registry[key]
-  const used = new Set(Object.values(registry))
-  let userId
-  do {
-    const sixDigits = crypto.getRandomValues(new Uint8Array(1))[0] % 2 === 0
-    const min = sixDigits ? 100000 : 10000
-    const range = sixDigits ? 900000 : 90000
-    userId = String(min + crypto.getRandomValues(new Uint32Array(1))[0] % range)
-  } while (used.has(userId))
-  registry[key] = userId
-  localStorage.setItem(USER_ID_REGISTRY, JSON.stringify(registry))
-  return userId
+function profileFromUser(user) {
+  const displayName = user.displayName || [user.firstName, user.lastName].filter(Boolean).join(' ') || user.email.split('@')[0]
+  return {
+    ...emptyProfile,
+    name: displayName,
+    displayName,
+    email: user.email,
+    photoURL: user.photoURL || '',
+    userId: user.id,
+    authProvider: user.authProvider || 'local',
+    targetGrade: user.targetGrade || 'A',
+    telegram: user.telegram || '',
+  }
 }
 
-export const useUserStore = create(persist((set) => ({
+export const useUserStore = create(persist((set, get) => ({
   isAuthenticated: false,
-  profile: { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '' },
+  authStatus: 'checking',
+  authError: '',
+  profile: emptyProfile,
   points: 0,
+  pointsSyncStatus: 'idle',
   notifications: true,
-  updateProfile: (profile) => set((state) => ({ profile: { ...state.profile, ...profile } })),
-  // Google ID token (GIS credential): AI Tutor serveri kunlik limit uchun o'quvchini shu orqali aniqlaydi.
   googleCredential: '',
-  login: ({ name, email, ...details }) => set((state) => ({
+  setAuthenticatedUser: (user, credential = '') => set({
     isAuthenticated: true,
-    googleCredential: '',
-    profile: { ...state.profile, ...details, name: name || email.split('@')[0], displayName: name || email.split('@')[0], email, userId: getOrCreateUserId(email), authProvider: 'local' },
-  })),
-  loginWithGoogle: ({ email, displayName, photoURL, googleId, credential = '' }) => set((state) => ({
-    isAuthenticated: true,
+    authStatus: 'ready',
+    authError: '',
     googleCredential: credential,
-    profile: { ...state.profile, name: displayName, displayName, email, photoURL, googleId, userId: getOrCreateUserId(googleId || email), authProvider: 'google' },
-  })),
-  logout: () => set({ isAuthenticated: false, googleCredential: '', profile: { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '' }, points: 0 }),
-  addPoints: (points) => set((state) => ({ points: state.points + points })),
+    profile: profileFromUser(user),
+    points: Number(user.points ?? user.xp) || 0,
+    pointsSyncStatus: 'synced',
+  }),
+  setProfileFromUser: (user) => set({
+    profile: profileFromUser(user),
+    points: Number(user.points ?? user.xp) || 0,
+  }),
+  setPointsFromServer: (points) => set({ points: Number(points) || 0 }),
+  realtimeStatus: 'idle',
+  setRealtimeStatus: (realtimeStatus) => set({ realtimeStatus }),
+  setUnauthenticated: (authError = '') => set({
+    isAuthenticated: false,
+    authStatus: 'ready',
+    authError,
+    googleCredential: '',
+    profile: emptyProfile,
+    points: 0,
+    pointsSyncStatus: 'idle',
+    realtimeStatus: 'idle',
+  }),
+  updateProfile: async (profile) => {
+    const response = await fetch('/api/auth/profile', {
+      method: 'PATCH',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ name: profile.name, telegram: profile.telegram, targetGrade: profile.targetGrade }),
+    })
+    const result = await response.json().catch(() => ({}))
+    if (!response.ok) throw new Error(result.error || 'profile_update_failed')
+    set({ profile: profileFromUser(result.user) })
+  },
+  logout: async () => {
+    const response = await fetch('/api/auth/logout', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { Accept: 'application/json' },
+    })
+    if (!response.ok) throw new Error('logout_failed')
+    set({ isAuthenticated: false, authStatus: 'ready', authError: '', googleCredential: '', profile: emptyProfile, points: 0, pointsSyncStatus: 'idle', realtimeStatus: 'idle' })
+  },
+  addPoints: (points, reward) => {
+    const expectedPoints = reward?.type === 'lesson' ? 100 : Math.round((Number(reward?.percent) || 0) * 10)
+    if (points !== expectedPoints) {
+      console.error('[leaderboard] Reward amount did not match the reward type.')
+      set({ pointsSyncStatus: 'error' })
+      return Promise.resolve()
+    }
+    const userId = get().profile.userId
+    set({ pointsSyncStatus: 'syncing' })
+    return fetch('/api/auth/rewards', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(reward),
+    }).then(async (response) => {
+      const result = await response.json().catch(() => ({}))
+      if (!response.ok) throw new Error(result.error || 'points_sync_failed')
+      if (get().profile.userId !== userId) return
+      set((state) => ({ points: Math.max(state.points, Number(result.xp) || 0), pointsSyncStatus: 'synced' }))
+    }).catch((error) => {
+      console.error('[leaderboard] XP reward was not saved:', error.message)
+      if (get().profile.userId === userId) set({ pointsSyncStatus: 'error' })
+    })
+  },
   toggleNotifications: () => set((state) => ({ notifications: !state.notifications })),
 }), {
   name: 'ncp-user',
-  version: 4,
-  migrate: (state, version) => ({
-    ...state,
-    points: version < 2 ? 0 : state.points,
-    profile: { displayName: state.profile?.name || '', photoURL: '', googleId: '', userId: state.profile?.userId || (state.isAuthenticated ? getOrCreateUserId(state.profile?.googleId || state.profile?.email) : ''), authProvider: 'local', ...state.profile },
+  version: 5,
+  partialize: (state) => ({ notifications: state.notifications }),
+  merge: (persisted, current) => ({
+    ...current,
+    notifications: persisted?.notifications ?? current.notifications,
+    isAuthenticated: false,
+    authStatus: 'checking',
+    authError: '',
+    googleCredential: '',
   }),
 }))

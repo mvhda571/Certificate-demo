@@ -35,7 +35,11 @@ export const useAcademyStore = create(
       saveTest: (result) => set((state) => {
         const xpEarned = Math.round((Math.max(0, result.score) / Math.max(1, result.total || 40)) * 1000)
         const percent = Math.round((Math.max(0, result.score) / Math.max(1, result.total || 40)) * 100)
-        useUserStore.getState().addPoints(xpEarned)
+        void useUserStore.getState().addPoints(xpEarned, {
+          type: 'test',
+          percent,
+          eventId: `${result.testId || 'academy'}:${result.id || globalThis.crypto.randomUUID()}`,
+        })
         notifyTestReward(percent, xpEarned)
         return ({
         completedTests: [{ ...result, xpEarned }, ...state.completedTests].slice(0, 10),

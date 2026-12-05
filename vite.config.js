@@ -2,23 +2,31 @@ import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import { handleTutorRequest } from './server/tutor/handler.mjs'
 import { handleTranscribeRequest } from './server/tutor/transcribe.mjs'
+import { handleAuthRequest } from './server/platform/auth.mjs'
 
-const tutorApiRoutes = {
-  '/api/tutor': handleTutorRequest,
-  '/api/transcribe': handleTranscribeRequest,
+const apiRoutes = {
+  '/api/tutor': { handle: handleTutorRequest, methods: ['GET', 'POST'] },
+  '/api/transcribe': { handle: handleTranscribeRequest, methods: ['POST'] },
+  '/api/auth/register': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/auth/login': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/auth/google': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/auth/logout': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/auth/me': { handle: handleAuthRequest, methods: ['GET'] },
+  '/api/auth/profile/live': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/auth/profile': { handle: handleAuthRequest, methods: ['GET', 'PATCH'] },
+  '/api/auth/rewards': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
 }
 
-// Dev rejimida /api/tutor va /api/transcribe so'rovlarini Vercel funksiyalari bilan bir xil handler'larga yo'naltiradi.
-function tutorApiPlugin() {
+// Dev rejimida /api so'rovlarini deploy'dagi Web Request handler'lariga yo'naltiradi.
+function apiPlugin() {
   return {
-    name: 'certificate-tutor-api',
+    name: 'certificate-api',
     configureServer(server) {
-      for (const [route, handle] of Object.entries(tutorApiRoutes)) server.middlewares.use(route, async (req, res, next) => {
-        // GET faqat /api/tutor uchun (kunlik limit holati).
-        const allowGet = route === '/api/tutor'
-        if (req.method !== 'POST' && !(allowGet && req.method === 'GET')) {
+      for (const [route, { handle, methods }] of Object.entries(apiRoutes)) server.middlewares.use(route, async (req, res, next) => {
+        if (!methods.includes(req.method)) {
           res.statusCode = 405
-          res.setHeader('Allow', allowGet ? 'GET, POST' : 'POST')
+          res.setHeader('Allow', methods.join(', '))
           res.end('Method not allowed')
           return
         }
@@ -67,14 +75,18 @@ export default defineConfig(({ mode }) => {
   const serverKeys = [
     'GROQ_API_KEY', 'GROQ_BASE_URL', 'GROQ_MODEL', 'GROQ_SEARCH_MODEL', 'GROQ_VISION_MODEL', 'GROQ_TRANSCRIBE_MODEL',
     'TUTOR_DAILY_LIMIT', 'TUTOR_UNLIMITED_EMAILS', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN',
-    'GOOGLE_CLIENT_ID', 'VITE_GOOGLE_CLIENT_ID', 'GOOGLE_CERTS_URL', 'TUTOR_SEARCH_TIMEOUT_MS', 'TUTOR_MAX_DURATION_MS',
+    'GOOGLE_CLIENT_ID', 'VITE_GOOGLE_CLIENT_ID', 'GOOGLE_CERTS_URL', 'DATABASE_URL', 'NODE_ENV', 'TUTOR_SEARCH_TIMEOUT_MS', 'TUTOR_MAX_DURATION_MS',
+    'NEON_REALTIME_SECRET', 'NEON_REALTIME_URL',
   ]
   for (const key of serverKeys) {
     if (env[key] !== undefined) process.env[key] = env[key]
   }
 
   return {
-    plugins: [react(), tutorApiPlugin()],
+    plugins: [react(), apiPlugin()],
+    define: {
+      'import.meta.env.VITE_NEON_REALTIME_URL': JSON.stringify(env.VITE_NEON_REALTIME_URL || env.NEON_REALTIME_URL || ''),
+    },
     server: {
       headers: {
         'Cross-Origin-Opener-Policy': 'same-origin-allow-popups',

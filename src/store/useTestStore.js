@@ -11,7 +11,11 @@ export const useTestStore = create(persist((set) => ({
   completeTest: ({ questions, ...attempt }) => set((state) => {
     useMistakesStore.getState().recordTest({ testId: attempt.testId, title: attempt.title, errors: attempt.errors, questions })
     const xp = Math.round((Math.max(0, Math.min(100, attempt.percent || 0)) / 100) * 1000)
-    useUserStore.getState().addPoints(xp)
+    void useUserStore.getState().addPoints(xp, {
+      type: 'test',
+      percent: Math.max(0, Math.min(100, attempt.percent || 0)),
+      eventId: `${attempt.testId || 'test'}:${attempt.type || 'test'}:${attempt.id}`,
+    })
     notifyTestReward(Math.max(0, Math.min(100, attempt.percent || 0)), xp)
     return { attempts: [{ ...attempt, xpEarned: xp }, ...state.attempts], errorLog: [...(attempt.errors || []), ...state.errorLog].slice(0, 50) }
   }),

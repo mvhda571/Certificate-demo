@@ -27,11 +27,15 @@ import { LanguageLiteratureGradePage, LanguageLiteratureGradesPage } from './pag
 import { MilestoneController } from './components/MilestoneController'
 import { BottomNav } from './components/BottomNav'
 import { MistakesPage } from './pages/MistakesPage'
+import { ProfileRealtimeSync } from './components/ProfileRealtimeSync'
 
 function App() {
   const { darkMode, language } = useThemeStore()
   const [examFullscreen, setExamFullscreen] = useState(Boolean(document.fullscreenElement))
   const isAuthenticated = useUserStore((state) => state.isAuthenticated)
+  const authStatus = useUserStore((state) => state.authStatus)
+  const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
+  const setUnauthenticated = useUserStore((state) => state.setUnauthenticated)
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', darkMode)
@@ -41,8 +45,29 @@ function App() {
   }, [darkMode])
   useEffect(() => { i18n.changeLanguage(language) }, [language])
   useEffect(() => { const syncFullscreen = () => setExamFullscreen(Boolean(document.fullscreenElement)); document.addEventListener('fullscreenchange', syncFullscreen); return () => document.removeEventListener('fullscreenchange', syncFullscreen) }, [])
+  useEffect(() => {
+    let active = true
+    fetch('/api/auth/me', { credentials: 'same-origin', headers: { Accept: 'application/json' }, cache: 'no-store' })
+      .then(async (response) => {
+        if (!active || useUserStore.getState().authStatus !== 'checking') return
+        if (response.status === 401) {
+          setUnauthenticated()
+          return
+        }
+        if (!response.ok) throw new Error('auth_service_unavailable')
+        const { user } = await response.json()
+        if (active) setAuthenticatedUser(user)
+      })
+      .catch(() => {
+        if (active && useUserStore.getState().authStatus === 'checking') setUnauthenticated('errUnavailable')
+      })
+    return () => { active = false }
+  }, [setAuthenticatedUser, setUnauthenticated])
 
   if (!isAuthenticated) {
+    if (authStatus === 'checking') {
+      return <div className="grid min-h-screen place-items-center text-sm font-semibold text-slate-500">Hisob tekshirilmoqda...</div>
+    }
     return <AuthGate />
   }
 
@@ -96,6 +121,7 @@ function App() {
                 </Routes>
               </motion.div>
             </AnimatePresence>
+            <ProfileRealtimeSync />
             <MilestoneController />
           </main>
           {!examFullscreen && <BottomNav />}
