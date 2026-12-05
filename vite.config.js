@@ -19,6 +19,7 @@ const apiRoutes = {
   '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/feedback': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/admin/overview': { handle: handleAuthRequest, methods: ['GET'] },
+  '/api/admin/analytics': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/users': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/feedback': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/feedback/update': { handle: handleAuthRequest, methods: ['PATCH'] },

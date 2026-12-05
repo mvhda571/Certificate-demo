@@ -5,9 +5,9 @@ The account backend uses Netlify/Vercel serverless functions, Neon PostgreSQL an
 Realtime syncs authenticated profile changes across open devices; AI Tutor routes are separate.
 
 1. Link the project with Neon CLI and run `neon deploy` to enable Postgres and Realtime.
-2. Keep the generated `DATABASE_URL`, `NEON_REALTIME_URL`, and `NEON_REALTIME_SECRET` in the ignored local `.env`. The database URL and Realtime secret are server-only; only the Realtime URL is public.
+2. Keep the generated `DATABASE_URL`, optional direct `DATABASE_URL_UNPOOLED`, `NEON_REALTIME_URL`, and `NEON_REALTIME_SECRET` in the ignored local `.env`. The migration script prefers the direct URL; the app can use the pooled URL. Database URLs and the Realtime secret are server-only; only the Realtime URL is public.
 3. Configure `GOOGLE_CLIENT_ID` for server verification and `VITE_GOOGLE_CLIENT_ID` for the Google sign-in button.
-4. Apply the schema with `npm run db:migrate`, then start the app with `npm run dev`. The migrations create account, XP reward, leaderboard, admin activity and feedback data.
+4. Apply the schema with `npm run db:migrate`, then start the app with `npm run dev`. The migrations create account, XP reward, leaderboard, admin activity, feedback and session analytics data.
 5. On Netlify/Vercel, set `DATABASE_URL` and `NEON_REALTIME_SECRET` for server functions. Set `NEON_REALTIME_URL` for both functions and builds so Vite can expose the public URL to the browser; set it again after changing the Neon branch. Redeploy after changing variables.
 
 The backend stores accounts, secure sessions, onboarding/profile data and cumulative XP/streak used by
@@ -38,10 +38,17 @@ WHERE email = lower('you@example.com');
 ```
 
 Never add a client-side role editor or grant admin access based on a browser-supplied value. The panel
-shows account summaries, optional user-entered city, last login and recorded lesson completions, and
-provides an admin-only feedback inbox. City is not collected from IP or GPS. Feedback is visible to
-administrators and limited to five submissions per account per 15 minutes. Email verification and
-password recovery are still required before public launch.
+shows account summaries, optional user-entered city, target grade, XP/streak, recent sign-in sessions,
+recorded lesson completions, database size, daily/weekly/monthly activity charts and an admin-only
+feedback inbox. Netlify's trusted request context supplies only a coarse country code at sign-in; the
+raw IP is not stored for analytics, and local development may not have country metadata. Sign-outs
+are recorded only when the user explicitly logs out; closing a tab is not treated as a sign-out.
+Authenticated app visits are counted once per session per Tashkent day. Sessions older than
+13 months are pruned when a new login is created, preserving enough data for the 12-month chart.
+Per-account AI quota usage is read from Upstash Redis; without Redis the shared usage cannot be
+reported accurately across serverless instances. City is not collected from IP or GPS. Feedback is
+visible to administrators and limited to five submissions per account per 15 minutes. Email
+verification and password recovery are still required before public launch.
 
 Realtime subscriptions are authorized on the server from the HttpOnly session cookie. The browser
 receives only a short-lived sealed query and the public `NEON_REALTIME_URL`; never expose

@@ -3,16 +3,17 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { neon } from '@neondatabase/serverless';
 
-if (!process.env.DATABASE_URL && existsSync('.env')) process.loadEnvFile();
-const connectionString = process.env.DATABASE_URL?.trim();
+if (existsSync('.env')) process.loadEnvFile();
+const connectionString = (process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL)?.trim();
 if (!connectionString) {
-  throw new Error('DATABASE_URL is required. Add the Neon PostgreSQL connection string to .env.');
+  throw new Error('DATABASE_URL or DATABASE_URL_UNPOOLED is required. Add a Neon PostgreSQL connection string to .env.');
 }
 
 const migrations = [
   ['001-auth.sql', new URL('../db/migrations/001-auth.sql', import.meta.url)],
   ['002-learning-leaderboard.sql', new URL('../db/migrations/002-learning-leaderboard.sql', import.meta.url)],
   ['003-admin-feedback-activity.sql', new URL('../db/migrations/003-admin-feedback-activity.sql', import.meta.url)],
+  ['004-admin-analytics.sql', new URL('../db/migrations/004-admin-analytics.sql', import.meta.url)],
 ];
 
 try {

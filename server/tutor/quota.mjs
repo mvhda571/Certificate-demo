@@ -26,6 +26,10 @@ export function dailyLimit() {
   return Number.isFinite(value) && value > 0 ? value : 10;
 }
 
+export function quotaStorageMode() {
+  return store() ? 'upstash' : 'memory';
+}
+
 export function tashkentDay(now = Date.now()) {
   return new Date(now + TASHKENT_OFFSET_MS).toISOString().slice(0, 10);
 }
@@ -84,6 +88,43 @@ export async function getQuota(student) {
   const now = Date.now();
   const unlimited = isUnlimited(student);
   return describe(unlimited ? 0 : await readCount(quotaKey(student, now)), now, unlimited);
+}
+
+export async function getAccountQuotas(accounts) {
+  const now = Date.now();
+  const client = store();
+  if (!client) {
+    return accounts.map((account) => {
+      const student = { id: `u:${account.id}`, kind: 'account', email: account.email || '' };
+      const unlimited = isUnlimited(student);
+      return {
+        available: false,
+        source: 'memory',
+        limit: dailyLimit(),
+        used: null,
+        remaining: null,
+        resetAt: nextReset(now),
+        unlimited,
+      };
+    });
+  }
+
+  const records = accounts.map((account) => ({
+    student: { id: `u:${account.id}`, kind: 'account', email: account.email || '' },
+    unlimited: isUnlimited({ id: `u:${account.id}`, kind: 'account', email: account.email || '' }),
+  }));
+  const limitedIndexes = records
+    .map((record, index) => record.unlimited ? -1 : index)
+    .filter((index) => index >= 0);
+  const keys = limitedIndexes.map((index) => quotaKey(records[index].student, now));
+  const values = keys.length ? await client.mget(...keys) : [];
+  const counts = new Map(limitedIndexes.map((index, valueIndex) => [index, Number(values[valueIndex]) || 0]));
+
+  return records.map((record, index) => ({
+    available: true,
+    source: 'upstash',
+    ...describe(record.unlimited ? 0 : counts.get(index) || 0, now, record.unlimited),
+  }));
 }
 
 // Savolni oldindan band qiladi. Groq xato bersa release() chaqiriladi va savol hisobdan chiqadi.

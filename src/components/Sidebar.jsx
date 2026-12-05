@@ -1,9 +1,10 @@
 import { NavLink } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { BrandLogo } from './BrandLogo'
-import { navItems } from '../data/navItems'
+import { adminNavItems, navItems } from '../data/navItems'
 import { useStreakStore } from '../store/useStreakStore'
 import { useFlashcardDeck } from '../hooks/useFlashcardDeck'
+import { useUserStore } from '../store/useUserStore'
 
 export function NavItemLink({ item: [label, to, Icon], dueCount = 0, onClick }) {
   const { t } = useTranslation()
@@ -18,10 +19,12 @@ export function StreakCard({ className = '' }) {
 
 // Faqat desktop (lg+) uchun; telefonda uning vazifasini BottomNav bajaradi.
 export function Sidebar() {
+  const isAdmin = useUserStore(state => state.profile.role === 'admin')
   const dueCount = useFlashcardDeck().dueCards.length
+  const items = isAdmin ? adminNavItems : navItems
   return <aside className="sticky top-8 z-50 hidden h-[calc(100vh-4rem)] w-72 shrink-0 flex-col overflow-y-auto rounded-[28px] border border-slate-200/70 bg-white p-5 shadow-glow dark:border-slate-800 dark:bg-slate-900 lg:flex">
     <div className="flex items-center gap-3"><span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-2xl bg-slate-950 shadow-md"><BrandLogo className="h-10 w-10 drop-shadow-[0_2px_5px_rgba(255,255,255,.2)]"/></span><div><h2 className="font-bold">Certificate</h2><p className="text-xs text-slate-400">Academy</p></div></div>
-    <nav className="mb-6 mt-8 flex flex-col gap-1">{navItems.map(item => <NavItemLink key={item[1]} item={item} dueCount={dueCount}/>)}</nav>
-    <StreakCard className="mt-auto"/>
+    <nav className="mb-6 mt-8 flex flex-col gap-1">{items.map(item => <NavItemLink key={item[1]} item={item} dueCount={dueCount}/>)}</nav>
+    {!isAdmin && <StreakCard className="mt-auto"/>}
   </aside>
 }

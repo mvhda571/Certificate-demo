@@ -6,7 +6,7 @@ import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
-import { createSession, findSessionUser, hashSessionToken, readSessionToken, revokeSession, sessionCookie } from './session.mjs';
+import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
 
 const RATE_WINDOW_MINUTES = 15;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -199,7 +199,12 @@ async function register(request, sql) {
   return json(201, { user: userView(row) });
 }
 
-async function login(request, sql) {
+function countryCodeFromContext(context) {
+  const code = String(context?.geo?.country?.code || '').trim().toUpperCase();
+  return /^[A-Z]{2}$/.test(code) ? code : null;
+}
+
+async function login(request, sql, context) {
   requireSameOrigin(request);
   const body = await readJson(request);
   const email = normalizeEmail(body.email);
@@ -220,11 +225,11 @@ async function login(request, sql) {
     WHERE id = ${row.id}
     RETURNING *
   `;
-  const setCookie = await createSession(sql, loggedIn.id, request);
+  const setCookie = await createSession(sql, loggedIn.id, request, countryCodeFromContext(context));
   return json(200, { user: userView(loggedIn) }, { 'Set-Cookie': setCookie });
 }
 
-async function googleLogin(request, sql) {
+async function googleLogin(request, sql, context) {
   requireSameOrigin(request);
   const body = await readJson(request);
   const credential = String(body.credential || '');
@@ -272,7 +277,7 @@ async function googleLogin(request, sql) {
     `;
   }
   if (!row || row.status !== 'active') throw new HttpError(409, 'google_account_conflict');
-  const setCookie = await createSession(sql, row.id, request);
+  const setCookie = await createSession(sql, row.id, request, countryCodeFromContext(context));
   return json(200, { user: userView(row) }, { 'Set-Cookie': setCookie });
 }
 
@@ -321,9 +326,11 @@ async function changePassword(request, sql) {
       RETURNING id
     ),
     revoked AS (
-      DELETE FROM app_sessions
+      UPDATE app_sessions
+      SET logged_out_at = now(), end_reason = 'password_change'
       WHERE user_id IN (SELECT id FROM changed)
         AND token_hash <> ${hashSessionToken(currentSessionToken)}
+        AND logged_out_at IS NULL
       RETURNING token_hash
     )
     SELECT id FROM changed
@@ -332,7 +339,7 @@ async function changePassword(request, sql) {
   return json(200, { ok: true });
 }
 
-async function handle(request) {
+async function handle(request, context) {
   const path = new URL(request.url).pathname;
   const method = request.method.toUpperCase();
   if (path === '/api/feedback' || path.startsWith('/api/admin/')) {
@@ -362,11 +369,12 @@ async function handle(request) {
   const sql = getDatabase();
 
   if (path === '/api/auth/register' && method === 'POST') return register(request, sql);
-  if (path === '/api/auth/login' && method === 'POST') return login(request, sql);
-  if (path === '/api/auth/google' && method === 'POST') return googleLogin(request, sql);
+  if (path === '/api/auth/login' && method === 'POST') return login(request, sql, context);
+  if (path === '/api/auth/google' && method === 'POST') return googleLogin(request, sql, context);
   if (path === '/api/auth/logout' && method === 'POST') return logout(request, sql);
   if (path === '/api/auth/me' && method === 'GET') {
     const user = await findSessionUser(sql, request);
+    if (user) await recordSessionVisit(sql, request, user.id);
     return user ? json(200, { user: userView(user) }) : json(401, { error: 'unauthenticated' });
   }
   if (path === '/api/auth/profile' && method === 'GET') {
@@ -404,9 +412,9 @@ async function handle(request) {
   return json(404, { error: 'not_found' });
 }
 
-export async function handleAuthRequest(request) {
+export async function handleAuthRequest(request, context) {
   try {
-    return await handle(request);
+    return await handle(request, context);
   } catch (error) {
     if (error instanceof HttpError) return json(error.status, { error: error.code });
     if (error instanceof DatabaseUnavailableError) return json(503, { error: 'backend_not_configured' });

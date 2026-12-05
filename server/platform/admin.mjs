@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { findSessionUser } from './session.mjs';
+import { getAccountQuotas, quotaStorageMode } from '../tutor/quota.mjs';
 
 const FEEDBACK_CATEGORIES = new Set(['technical', 'content', 'suggestion', 'other']);
 const FEEDBACK_STATUSES = new Set(['new', 'in_progress', 'resolved']);
@@ -75,9 +76,101 @@ async function getOverview(sql) {
       (SELECT count(*)::int FROM app_users WHERE status = 'active') AS active_users,
       (SELECT count(*)::int FROM app_users WHERE created_at >= now() - interval '7 days') AS new_users_7d,
       (SELECT count(*)::int FROM app_feedback WHERE status = 'new') AS new_feedback,
-      (SELECT count(*)::int FROM app_xp_events WHERE event_type = 'lesson') AS completed_lessons
+      (SELECT count(*)::int FROM app_xp_events WHERE event_type = 'lesson') AS completed_lessons,
+      (SELECT count(*)::int FROM app_sessions WHERE created_at >= now() - interval '24 hours') AS logins_24h,
+      (SELECT count(DISTINCT user_id)::int FROM app_session_visits WHERE first_seen_at >= now() - interval '24 hours') AS visitors_24h,
+      (SELECT count(*)::int FROM app_sessions WHERE end_reason = 'logout' AND logged_out_at >= now() - interval '24 hours') AS logouts_24h,
+      (SELECT count(*)::int FROM app_sessions WHERE logged_out_at IS NULL AND expires_at > now() AND last_seen_at >= now() - interval '15 minutes') AS active_sessions,
+      pg_database_size(current_database())::bigint AS database_size_bytes
   `;
-  return json(200, { overview });
+  return json(200, { overview, quotaStorage: quotaStorageMode() });
+}
+
+async function getAnalytics(request, sql) {
+  const url = new URL(request.url);
+  const period = url.searchParams.get('period') || 'day';
+  const ranges = {
+    day: { unit: 'day', lookback: 29, step: '1 day', format: 'YYYY-MM-DD' },
+    week: { unit: 'week', lookback: 11, step: '1 week', format: 'IYYY-"W"IW' },
+    month: { unit: 'month', lookback: 11, step: '1 month', format: 'YYYY-MM' },
+  };
+  const range = ranges[period];
+  if (!range) return json(400, { error: 'invalid_analytics_period' });
+
+  const series = await sql`
+    WITH anchor AS (
+      SELECT date_trunc(${range.unit}, now() AT TIME ZONE 'Asia/Tashkent') AS current_bucket
+    ),
+    periods AS (
+      SELECT generate_series(
+        current_bucket - (${range.lookback} * ${range.step}::interval),
+        current_bucket,
+        ${range.step}::interval
+      ) AS bucket
+      FROM anchor
+    ),
+    bounds AS (
+      SELECT min(bucket) AS start_bucket, max(bucket) + ${range.step}::interval AS end_bucket
+      FROM periods
+    ),
+    logins AS (
+      SELECT
+        date_trunc(${range.unit}, s.created_at AT TIME ZONE 'Asia/Tashkent') AS bucket,
+        count(*)::int AS sessions
+      FROM app_sessions s
+      CROSS JOIN bounds
+      WHERE s.created_at >= (bounds.start_bucket AT TIME ZONE 'Asia/Tashkent')
+        AND s.created_at < (bounds.end_bucket AT TIME ZONE 'Asia/Tashkent')
+      GROUP BY 1
+    ),
+    logouts AS (
+      SELECT
+        date_trunc(${range.unit}, s.logged_out_at AT TIME ZONE 'Asia/Tashkent') AS bucket,
+        count(*)::int AS sessions
+      FROM app_sessions s
+      CROSS JOIN bounds
+      WHERE s.end_reason = 'logout'
+        AND s.logged_out_at IS NOT NULL
+        AND s.logged_out_at >= (bounds.start_bucket AT TIME ZONE 'Asia/Tashkent')
+        AND s.logged_out_at < (bounds.end_bucket AT TIME ZONE 'Asia/Tashkent')
+      GROUP BY 1
+    ),
+    visits AS (
+      SELECT
+        date_trunc(${range.unit}, v.first_seen_at AT TIME ZONE 'Asia/Tashkent') AS bucket,
+        count(*)::int AS visits,
+        count(DISTINCT v.user_id)::int AS unique_users
+      FROM app_session_visits v
+      CROSS JOIN bounds
+      WHERE v.first_seen_at >= (bounds.start_bucket AT TIME ZONE 'Asia/Tashkent')
+        AND v.first_seen_at < (bounds.end_bucket AT TIME ZONE 'Asia/Tashkent')
+      GROUP BY 1
+    ),
+    registrations AS (
+      SELECT
+        date_trunc(${range.unit}, u.created_at AT TIME ZONE 'Asia/Tashkent') AS bucket,
+        count(*)::int AS users
+      FROM app_users u
+      CROSS JOIN bounds
+      WHERE u.created_at >= (bounds.start_bucket AT TIME ZONE 'Asia/Tashkent')
+        AND u.created_at < (bounds.end_bucket AT TIME ZONE 'Asia/Tashkent')
+      GROUP BY 1
+    )
+    SELECT
+      to_char(p.bucket, ${range.format}) AS label,
+      COALESCE(v.visits, 0)::int AS visits,
+      COALESCE(v.unique_users, 0)::int AS unique_users,
+      COALESCE(l.sessions, 0)::int AS logins,
+      COALESCE(o.sessions, 0)::int AS logouts,
+      COALESCE(r.users, 0)::int AS registrations
+    FROM periods p
+    LEFT JOIN visits v ON v.bucket = p.bucket
+    LEFT JOIN logins l ON l.bucket = p.bucket
+    LEFT JOIN logouts o ON o.bucket = p.bucket
+    LEFT JOIN registrations r ON r.bucket = p.bucket
+    ORDER BY p.bucket
+  `;
+  return json(200, { period, timezone: 'Asia/Tashkent', series });
 }
 
 async function getUsers(request, sql) {
@@ -98,10 +191,31 @@ async function getUsers(request, sql) {
   const users = await sql`
     SELECT
       u.id, u.email, u.first_name, u.last_name, u.display_name,
-      u.role, u.status, u.city, u.created_at, u.last_login_at, u.xp, u.streak,
+      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak,
       (SELECT max(s.last_seen_at)
        FROM app_sessions s
        WHERE s.user_id = u.id) AS last_seen_at,
+      (SELECT s.country_code
+       FROM app_sessions s
+       WHERE s.user_id = u.id
+       ORDER BY s.created_at DESC
+       LIMIT 1) AS last_login_country,
+      COALESCE((
+        SELECT json_agg(json_build_object(
+          'signedInAt', recent.created_at,
+          'lastSeenAt', recent.last_seen_at,
+          'signedOutAt', recent.logged_out_at,
+          'endReason', recent.end_reason,
+          'countryCode', recent.country_code
+        ) ORDER BY recent.created_at DESC)
+        FROM (
+          SELECT created_at, last_seen_at, logged_out_at, end_reason, country_code
+          FROM app_sessions
+          WHERE user_id = u.id
+          ORDER BY created_at DESC
+          LIMIT 5
+        ) AS recent
+      ), '[]'::json) AS recent_sessions,
       (SELECT count(*)::int
        FROM app_xp_events e
        WHERE e.user_id = u.id AND e.event_type = 'lesson') AS completed_lessons,
@@ -135,7 +249,14 @@ async function getUsers(request, sql) {
     ORDER BY u.created_at DESC
     LIMIT ${limit} OFFSET ${offset}
   `;
-  return json(200, { users, total: count.total, limit, offset });
+  const quotas = await getAccountQuotas(users);
+  return json(200, {
+    users: users.map((user, index) => ({ ...user, ai_quota: quotas[index] })),
+    total: count.total,
+    limit,
+    offset,
+    quotaStorage: quotaStorageMode(),
+  });
 }
 
 async function getFeedback(request, sql) {
@@ -188,6 +309,7 @@ export async function handleAdminRequest(request, sql) {
 
   const allowed = {
     '/api/admin/overview': ['GET'],
+    '/api/admin/analytics': ['GET'],
     '/api/admin/users': ['GET'],
     '/api/admin/feedback': ['GET'],
     '/api/admin/feedback/update': ['PATCH'],
@@ -200,6 +322,7 @@ export async function handleAdminRequest(request, sql) {
   if (user.role !== 'admin') return json(403, { error: 'forbidden' });
 
   if (path === '/api/admin/overview') return getOverview(sql);
+  if (path === '/api/admin/analytics') return getAnalytics(request, sql);
   if (path === '/api/admin/users') return getUsers(request, sql);
   if (path === '/api/admin/feedback' && method === 'GET') return getFeedback(request, sql);
   if (path === '/api/admin/feedback/update' && method === 'PATCH') return updateFeedback(request, sql, user);

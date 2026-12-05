@@ -32,11 +32,24 @@ export function readSessionToken(request) {
   return value ? value.slice(name.length + 1) : '';
 }
 
-export async function createSession(sql, userId, request) {
+export async function createSession(sql, userId, request, countryCode = null) {
   const token = randomBytes(32).toString('base64url');
+  const country = /^[A-Z]{2}$/.test(String(countryCode || '').toUpperCase())
+    ? String(countryCode).toUpperCase()
+    : null;
+  await sql`DELETE FROM app_sessions WHERE created_at < now() - interval '13 months'`;
   await sql`
-    INSERT INTO app_sessions (token_hash, user_id, expires_at)
-    VALUES (${hashSessionToken(token)}, ${userId}, now() + (${SESSION_DAYS} * interval '1 day'))
+    INSERT INTO app_sessions (token_hash, user_id, expires_at, country_code)
+    VALUES (${hashSessionToken(token)}, ${userId}, now() + (${SESSION_DAYS} * interval '1 day'), ${country})
+  `;
+  await sql`
+    INSERT INTO app_session_visits (session_hash, user_id, visit_day)
+    VALUES (
+      ${hashSessionToken(token)},
+      ${userId},
+      (now() AT TIME ZONE 'Asia/Tashkent')::date
+    )
+    ON CONFLICT (session_hash, visit_day) DO NOTHING
   `;
   return sessionCookie(request, token, SESSION_DAYS * 24 * 60 * 60);
 }
@@ -51,6 +64,7 @@ export async function findSessionUser(sql, request) {
     JOIN app_users u ON u.id = s.user_id
     WHERE s.token_hash = ${tokenHash}
       AND s.expires_at > now()
+      AND s.logged_out_at IS NULL
       AND u.status = 'active'
     LIMIT 1
   `;
@@ -58,9 +72,28 @@ export async function findSessionUser(sql, request) {
   return user || null;
 }
 
+export async function recordSessionVisit(sql, request, userId) {
+  const token = readSessionToken(request);
+  if (!token || token.length > 100) return;
+  await sql`
+    INSERT INTO app_session_visits (session_hash, user_id, visit_day)
+    VALUES (
+      ${hashSessionToken(token)},
+      ${userId},
+      (now() AT TIME ZONE 'Asia/Tashkent')::date
+    )
+    ON CONFLICT (session_hash, visit_day) DO NOTHING
+  `;
+}
+
 export async function revokeSession(sql, request) {
   const token = readSessionToken(request);
   if (token && token.length <= 100) {
-    await sql`DELETE FROM app_sessions WHERE token_hash = ${hashSessionToken(token)}`;
+    await sql`
+      UPDATE app_sessions
+      SET logged_out_at = now(), end_reason = 'logout'
+      WHERE token_hash = ${hashSessionToken(token)}
+        AND logged_out_at IS NULL
+    `;
   }
 }

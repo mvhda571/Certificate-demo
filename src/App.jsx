@@ -91,7 +91,7 @@ function App() {
                 transition={{ duration: 0.25 }}
               >
                 <Routes>
-                  <Route path="/" element={<HomePage />} />
+                  <Route path="/" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <HomePage />} />
                   <Route path="/subjects" element={<SubjectsPage />} />
                   <Route path="/fanlar" element={<SubjectsPage />} />
                   <Route path="/subjects/tarix" element={<HistoryGradesPage />} />
@@ -118,7 +118,7 @@ function App() {
                   <Route path="/feedback" element={<FeedbackPage />} />
                   <Route path="/admin" element={userRole === 'admin' ? <AdminPage /> : <Navigate to="/" replace />} />
                   <Route path="/results" element={<ResultsPage />} />
-                  <Route path="/mistakes" element={<MistakesPage />} />
+                  <Route path="/mistakes" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <MistakesPage />} />
                   <Route path="/leaderboard" element={<LeaderboardPage />} />
                   <Route path="/login" element={<HomePage />} />
                   <Route path="/analytics" element={<ProfilePage />} />

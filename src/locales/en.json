@@ -1,4 +1,5 @@
 {
+  "admin": {"nav":"Admin dashboard"},
   "applicantBooksNotice": "Books in Russian and English for applicants are currently not available.",
   "googleAuthStatus": {"missingConfig":"Google sign-in is not configured. Email and password sign-in are available.","invalidConfig":"Google sign-in configuration is invalid. Check the Client ID in your environment settings.","loadFailed":"Google sign-in could not load. Check your connection and try again."},
   "pointsSync": {"syncing":"Saving XP to your account…","synced":"XP is saved to your account.","error":"XP could not be saved to your account."},

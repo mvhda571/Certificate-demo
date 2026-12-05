@@ -1,4 +1,5 @@
 {
+  "admin": {"nav":"Admin paneli"},
   "applicantBooksNotice": "Abituriyentlar uchun rus va ingliz tillaridagi kitoblar hozircha mavjud emas.",
   "googleAuthStatus": {"missingConfig":"Google orqali kirish sozlanmagan. Email va parol orqali kirish mumkin.","invalidConfig":"Google login sozlamasi noto‘g‘ri. Muhit sozlamalaridagi Client ID’ni tekshiring.","loadFailed":"Google login yuklanmadi. Internetni tekshirib, qayta urinib ko‘ring."},
   "pointsSync": {"syncing":"XP hisobga saqlanmoqda…","synced":"XP hisobga saqlandi.","error":"XP hisobga saqlanmadi."},
