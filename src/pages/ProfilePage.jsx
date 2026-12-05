@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { AlertCircle, ArrowRight, Bell, Send, User } from '../components/AppIcons'
+import { AlertCircle, ArrowRight, Send, User } from '../components/AppIcons'
+import { FiChevronDown, FiInfo, FiKey } from 'react-icons/fi'
 import { useForm } from 'react-hook-form'
 import { toast } from 'sonner'
 import { Link } from 'react-router-dom'
@@ -10,11 +11,13 @@ import { useMistakesStore } from '../store/useMistakesStore'
 
 export function ProfilePage() {
   const { t } = useTranslation()
-  const { profile, points, updateProfile, changePassword, notifications, toggleNotifications, realtimeStatus, pointsSyncStatus } = useUserStore()
+  const { profile, points, updateProfile, changePassword, realtimeStatus, pointsSyncStatus } = useUserStore()
   const mistakeCount = useMistakesStore(state => state.mistakes.length)
   const [passwordForm, setPasswordForm] = useState({ currentPassword: '', newPassword: '', confirmPassword: '' })
   const [passwordStatus, setPasswordStatus] = useState({ type: 'idle', text: '' })
   const [passwordSaving, setPasswordSaving] = useState(false)
+  const [passwordOpen, setPasswordOpen] = useState(false)
+  const [syncInfoOpen, setSyncInfoOpen] = useState(false)
   const { register, handleSubmit, reset, formState: { errors } } = useForm({ defaultValues: profile })
   useEffect(() => { reset(profile, { keepDirtyValues: true }) }, [profile, reset])
   const submit = async data => {
@@ -50,17 +53,50 @@ export function ProfilePage() {
       setPasswordSaving(false)
     }
   }
-  return <div className="space-y-6">
-    <section className="hero-panel flex flex-wrap items-center gap-4">
-      {profile.photoURL ? <img src={profile.photoURL} alt="Google profil rasmi" referrerPolicy="no-referrer" className="h-16 w-16 rounded-full object-cover shadow"/> : <span className="grid h-16 w-16 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-xl font-black text-white">{(profile.name || 'U').slice(0,2).toUpperCase()}</span>}
-      <div className="flex-1"><p className="eyebrow">Shaxsiy kabinet</p><h1 className="page-title">{profile.displayName || profile.name}</h1><p className="mt-1 text-sm text-slate-500">{points} XP · Maqsad: {profile.targetGrade}</p><p role="status" className="mt-1 text-xs text-slate-500">{t(`realtimeSync.${realtimeStatus}`)}</p>{pointsSyncStatus !== 'idle' && <p role="status" className="mt-1 text-xs text-slate-500">{t(`pointsSync.${pointsSyncStatus}`)}</p>}</div>
-      <button onClick={toggleNotifications} className={`btn-secondary ${notifications ? 'text-emerald-600' : ''}`}><Bell/> Telegram {notifications ? 'yoqilgan' : 'o‘chiq'}</button>
+  return <div className="space-y-5">
+    <section className="hero-panel flex flex-wrap items-center gap-4 !p-5 sm:!p-6">
+      {profile.photoURL ? <img src={profile.photoURL} alt="Google profil rasmi" referrerPolicy="no-referrer" className="h-14 w-14 rounded-full object-cover shadow"/> : <span className="grid h-14 w-14 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-lg font-black text-white">{(profile.name || 'U').slice(0,2).toUpperCase()}</span>}
+      <div className="min-w-0 flex-1">
+        <p className="eyebrow">Shaxsiy kabinet</p>
+        <h1 className="page-title truncate">{profile.displayName || profile.name}</h1>
+        <p className="mt-1 text-sm text-slate-500">{points} XP · Maqsad: {profile.targetGrade}</p>
+        {realtimeStatus !== 'idle' && <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1">
+          <p role="status" className="text-xs text-slate-500">{t(`realtimeSync.${realtimeStatus}`)}</p>
+          <button type="button" aria-expanded={syncInfoOpen} onClick={() => setSyncInfoOpen(value => !value)} className="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-700"><FiInfo/> Sinxronlash nima?</button>
+          {syncInfoOpen && <p className="basis-full text-xs leading-5 text-slate-500">Bu profil ma’lumotlarini qurilmalar orasida jonli yangilaydi. Sinxronlash ishlamasa ham, profilni saqlash davom etadi.</p>}
+        </div>}
+        {(pointsSyncStatus === 'syncing' || pointsSyncStatus === 'error') && <p role="status" className="mt-1 text-xs text-slate-500">{t(`pointsSync.${pointsSyncStatus}`)}</p>}
+      </div>
+      <div className="ml-auto flex flex-wrap items-center gap-2">
+        <div className="text-right">
+          <button type="button" disabled title="Haqiqiy ulash uchun Telegram bot hali sozlanmagan." className="btn-secondary inline-flex items-center gap-2 px-3 py-2 text-sm opacity-60"><Send/> Telegram ulash</button>
+          <p className="mt-1 text-[11px] text-slate-400">Bot sozlanmagan</p>
+        </div>
+        <button type="button" aria-expanded={passwordOpen} aria-controls="password-panel" onClick={() => setPasswordOpen(value => !value)} className="btn-secondary inline-flex items-center gap-2 px-3 py-2 text-sm"><FiKey/> Parol <FiChevronDown className={`transition ${passwordOpen ? 'rotate-180' : ''}`}/></button>
+      </div>
     </section>
     <GoogleAccountCard profile={profile}/>
-    <div className="grid gap-6">
-      <form onSubmit={handleSubmit(submit)} className="card-panel p-6"><div className="flex items-center gap-2"><User className="text-blue-600"/><h2 className="font-bold">Profil sozlamalari</h2></div><div className="mt-5 space-y-4"><Field label="Ism" error={errors.name?.message}><input {...register('name',{required:'Ism majburiy',minLength:{value:3,message:'Kamida 3 ta belgi'}})} className="form-input"/></Field><Field label="Telegram username" error={errors.telegram?.message}><input placeholder="@username" {...register('telegram',{pattern:{value:/^$|^@[a-zA-Z0-9_]{5,}$/,message:'@username formatida kiriting'}})} className="form-input"/></Field><Field label="Shahar (ixtiyoriy)" error={errors.city?.message}><input {...register('city',{maxLength:{value:100,message:'100 belgidan oshmasin'}})} maxLength={100} className="form-input" placeholder="Masalan, Toshkent"/></Field><p className="-mt-2 text-xs text-slate-500">Shahar ma’lumoti faqat o‘zingiz kiritsangiz saqlanadi va admin panelida ko‘rinadi.</p><p className="-mt-2 text-xs text-slate-500">Tizim kirish vaqtini va hosting aniqlagan davlat kodini admin statistikasi uchun saqlaydi; xom IP manzili saqlanmaydi.</p><Field label="Maqsad daraja"><select {...register('targetGrade')} className="form-input"><option>A+</option><option>A</option><option>B+</option><option>B</option><option>C+</option><option>C</option><option>B1</option><option>B2</option><option>C1</option></select></Field><button className="btn-primary w-full"><Send/> Saqlash va botga ulash</button></div></form>
-      <form onSubmit={submitPassword} className="card-panel space-y-4 p-6"><div><h2 className="font-bold">Parolni o‘zgartirish</h2><p className="mt-1 text-sm text-slate-500">Yangi parol kamida 12 belgidan iborat bo‘lsin. Joriy parolni tasdiqlash talab qilinadi.</p></div><Field label="Joriy parol"><input type="password" autoComplete="current-password" required maxLength={128} value={passwordForm.currentPassword} onChange={event => setPasswordForm(state => ({ ...state, currentPassword: event.target.value }))} className="form-input"/></Field><Field label="Yangi parol"><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={passwordForm.newPassword} onChange={event => setPasswordForm(state => ({ ...state, newPassword: event.target.value }))} className="form-input"/></Field><Field label="Yangi parolni qayta kiriting"><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={passwordForm.confirmPassword} onChange={event => setPasswordForm(state => ({ ...state, confirmPassword: event.target.value }))} className="form-input"/></Field>{passwordStatus.text && <p role="status" className={`text-sm ${passwordStatus.type === 'error' ? 'text-red-600' : 'text-emerald-600'}`}>{passwordStatus.text}</p>}<button disabled={passwordSaving} className="btn-primary w-full disabled:opacity-60">{passwordSaving ? 'Saqlanmoqda...' : 'Parolni yangilash'}</button></form>
-    </div>
+    <form onSubmit={handleSubmit(submit)} className="card-panel p-5 sm:p-6">
+      <div className="flex items-center gap-2"><User className="text-blue-600"/><h2 className="font-bold">Profil sozlamalari</h2></div>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <Field label="Ism" error={errors.name?.message}><input {...register('name',{required:'Ism majburiy',minLength:{value:3,message:'Kamida 3 ta belgi'}})} className="form-input"/></Field>
+        <Field label="Telegram username (ixtiyoriy)" error={errors.telegram?.message}><input placeholder="@username" {...register('telegram',{pattern:{value:/^$|^@[a-zA-Z0-9_]{5,}$/,message:'@username formatida kiriting'}})} className="form-input"/></Field>
+        <Field label="Shahar (ixtiyoriy)" error={errors.city?.message}><input {...register('city',{maxLength:{value:100,message:'100 belgidan oshmasin'}})} maxLength={100} className="form-input" placeholder="Masalan, Toshkent"/></Field>
+        <Field label="Maqsad daraja"><select {...register('targetGrade')} className="form-input"><option>A+</option><option>A</option><option>B+</option><option>B</option><option>C+</option><option>C</option><option>B1</option><option>B2</option><option>C1</option></select></Field>
+      </div>
+      <p className="mt-3 text-xs leading-5 text-slate-500">Telegram username’ni saqlash botga ulash degani emas; bot hozircha sozlanmagan. Shahar va hosting aniqlagan davlat kodi admin statistikasida ko‘rinadi, xom IP saqlanmaydi.</p>
+      <button className="btn-primary mt-4 w-full sm:w-auto"><Send/> O‘zgarishlarni saqlash</button>
+    </form>
+    {passwordOpen && <form id="password-panel" onSubmit={submitPassword} className="card-panel space-y-4 p-5 sm:p-6">
+      <div><h2 className="font-bold">Parolni o‘zgartirish</h2><p className="mt-1 text-sm text-slate-500">Yangi parol kamida 12 belgidan iborat bo‘lsin. Joriy parolni tasdiqlash talab qilinadi.</p></div>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Field label="Joriy parol"><input type="password" autoComplete="current-password" required maxLength={128} value={passwordForm.currentPassword} onChange={event => setPasswordForm(state => ({ ...state, currentPassword: event.target.value }))} className="form-input"/></Field>
+        <Field label="Yangi parol"><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={passwordForm.newPassword} onChange={event => setPasswordForm(state => ({ ...state, newPassword: event.target.value }))} className="form-input"/></Field>
+        <Field label="Yangi parolni qayta kiriting"><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={passwordForm.confirmPassword} onChange={event => setPasswordForm(state => ({ ...state, confirmPassword: event.target.value }))} className="form-input"/></Field>
+      </div>
+      {passwordStatus.text && <p role="status" className={`text-sm ${passwordStatus.type === 'error' ? 'text-red-600' : 'text-emerald-600'}`}>{passwordStatus.text}</p>}
+      <button disabled={passwordSaving} className="btn-primary w-full disabled:opacity-60">{passwordSaving ? 'Saqlanmoqda...' : 'Parolni yangilash'}</button>
+    </form>}
     {profile.role !== 'admin' && <Link to="/mistakes" className="group card-panel flex items-center gap-4 p-5 transition hover:border-red-300 sm:p-6"><span className="icon-box bg-red-50 text-red-500 dark:bg-red-500/10"><AlertCircle/></span><div className="min-w-0 flex-1"><h2 className="font-bold">{t('mistakes.profileLink')}</h2><p className="mt-1 text-sm text-slate-500">{t('mistakes.profileLinkHint', { count: mistakeCount })}</p></div><ArrowRight className="h-5 w-5 shrink-0 text-red-500 transition group-hover:translate-x-1"/></Link>}
   </div>
 }

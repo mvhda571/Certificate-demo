@@ -2,13 +2,19 @@ import { FiCheckCircle, FiMail } from 'react-icons/fi'
 
 export function GoogleAccountCard({ profile }) {
   const connected = profile.authProvider === 'google'
-  return <section className="card-panel overflow-hidden">
-    <div className="border-b border-slate-100 bg-gradient-to-r from-blue-50 to-emerald-50 p-6 dark:border-slate-800 dark:from-blue-500/10 dark:to-emerald-500/10">
-      <div className="flex items-center justify-between gap-3"><div><p className="eyebrow text-blue-600">Google akkaunti</p><h2 className="mt-1 text-xl font-bold">Ulangan hisob</h2></div>{connected && <span className="pill flex items-center gap-1 bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"><FiCheckCircle/> Ulangan</span>}</div>
+  return <section className="card-panel flex items-center gap-4 p-4 sm:p-5">
+    {profile.photoURL ? <img src={profile.photoURL} alt={`${profile.displayName || profile.name} profili`} referrerPolicy="no-referrer" className="h-14 w-14 shrink-0 rounded-full object-cover shadow"/> : <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-lg font-black text-white">{(profile.name || 'U').slice(0, 2).toUpperCase()}</span>}
+    <div className="min-w-0 flex-1">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+        <p className="eyebrow text-blue-600">Akkaunt</p>
+        <span className="pill inline-flex items-center gap-1 bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"><FiCheckCircle/> {connected ? 'Google orqali' : 'Email orqali'}</span>
+      </div>
+      <h2 className="mt-1 truncate font-bold">{profile.displayName || profile.name}</h2>
+      <p className="mt-1 flex min-w-0 items-center gap-2 break-all text-sm text-slate-500"><FiMail className="shrink-0"/>{profile.email}</p>
     </div>
-    <div className="flex flex-col items-center gap-5 p-6 text-center sm:flex-row sm:text-left">
-      {profile.photoURL ? <img src={profile.photoURL} alt={`${profile.displayName || profile.name} profili`} referrerPolicy="no-referrer" className="h-20 w-20 rounded-full border-4 border-white object-cover shadow-lg dark:border-slate-800"/> : <span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-2xl font-black text-white">{(profile.name || 'U').slice(0, 2).toUpperCase()}</span>}
-      <div className="min-w-0"><h3 className="truncate text-xl font-black">{profile.displayName || profile.name}</h3><p className="mt-2 flex items-center justify-center gap-2 break-all text-sm text-slate-500 sm:justify-start"><FiMail className="shrink-0"/>{profile.email}</p><p className="mt-2 text-sm font-black text-blue-600">ID: {profile.userId}</p><p className="mt-1 text-xs text-slate-400">{connected ? 'Google orqali tizimga kirilgan' : 'Email orqali tizimga kirilgan'}</p></div>
-    </div>
+    <details className="shrink-0 text-right">
+      <summary className="cursor-pointer text-xs font-semibold text-slate-500">ID</summary>
+      <code className="mt-2 block max-w-48 break-all text-[10px] text-slate-400">{profile.userId}</code>
+    </details>
   </section>
 }
