@@ -8,6 +8,12 @@ const BLOCK_SIZE = 8;
 const PARALLELIZATION = 1;
 const MAX_MEMORY = 64 * 1024 * 1024;
 
+export function isValidPassword(password) {
+  return typeof password === 'string'
+    && password.length >= 12
+    && Buffer.byteLength(password, 'utf8') <= 128;
+}
+
 export async function hashPassword(password) {
   const salt = randomBytes(16);
   const hash = await scrypt(password, salt, KEY_LENGTH, {

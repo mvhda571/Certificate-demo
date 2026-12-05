@@ -9,6 +9,8 @@ import { FlashcardsPage } from './pages/FlashcardsPage'
 import { TestDetailPage } from './pages/TestDetailPage'
 import { TutorPage } from './pages/TutorPage'
 import { ProfilePage } from './pages/ProfilePage'
+import { AdminPage } from './pages/AdminPage'
+import { FeedbackPage } from './pages/FeedbackPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import { ResultsPage } from './pages/ResultsPage'
 import { LeaderboardPage } from './pages/LeaderboardPage'
@@ -33,6 +35,7 @@ function App() {
   const { darkMode, language } = useThemeStore()
   const [examFullscreen, setExamFullscreen] = useState(Boolean(document.fullscreenElement))
   const isAuthenticated = useUserStore((state) => state.isAuthenticated)
+  const userRole = useUserStore((state) => state.profile.role)
   const authStatus = useUserStore((state) => state.authStatus)
   const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
   const setUnauthenticated = useUserStore((state) => state.setUnauthenticated)
@@ -112,6 +115,8 @@ function App() {
                   <Route path="/knowledge" element={<Navigate to="/results" replace />} />
                   <Route path="/tutor" element={<TutorPage />} />
                   <Route path="/profile" element={<ProfilePage />} />
+                  <Route path="/feedback" element={<FeedbackPage />} />
+                  <Route path="/admin" element={userRole === 'admin' ? <AdminPage /> : <Navigate to="/" replace />} />
                   <Route path="/results" element={<ResultsPage />} />
                   <Route path="/mistakes" element={<MistakesPage />} />
                   <Route path="/leaderboard" element={<LeaderboardPage />} />

@@ -9,23 +9,29 @@ if (!connectionString) {
   throw new Error('DATABASE_URL is required. Add the Neon PostgreSQL connection string to .env.');
 }
 
-const sql = neon(connectionString);
 const migrations = [
   ['001-auth.sql', new URL('../db/migrations/001-auth.sql', import.meta.url)],
   ['002-learning-leaderboard.sql', new URL('../db/migrations/002-learning-leaderboard.sql', import.meta.url)],
+  ['003-admin-feedback-activity.sql', new URL('../db/migrations/003-admin-feedback-activity.sql', import.meta.url)],
 ];
 
-let statementCount = 0;
-for (const [, url] of migrations) {
-  const migration = await readFile(fileURLToPath(url), 'utf8');
-  const statements = migration
-    .split(';')
-    .map(statement => statement.replace(/^\s*--.*$/gm, '').trim())
-    .filter(Boolean);
-  for (const statement of statements) {
-    await sql.query(statement);
+try {
+  const sql = neon(connectionString);
+  let statementCount = 0;
+  for (const [, url] of migrations) {
+    const migration = await readFile(fileURLToPath(url), 'utf8');
+    const statements = migration
+      .split(';')
+      .map(statement => statement.replace(/^\s*--.*$/gm, '').trim())
+      .filter(Boolean);
+    for (const statement of statements) {
+      await sql.query(statement);
+    }
+    statementCount += statements.length;
   }
-  statementCount += statements.length;
+  console.log(`Applied ${migrations.length} idempotent migrations (${statementCount} statements).`);
+} catch (error) {
+  const message = String(error?.message || error).replace(/postgres(?:ql)?:\/\/[^\s"'<>)]*/gi, '[database URL redacted]');
+  console.error(`[db:migrate] Migration failed: ${message}`);
+  process.exitCode = 1;
 }
-
-console.log(`Applied ${migrations.length} idempotent migrations (${statementCount} statements).`);

@@ -1,5 +1,6 @@
 const DAILY_XP_LIMIT = 3000;
 const EVENT_ID_PATTERN = /^[a-zA-Z0-9._:-]{1,200}$/;
+const LESSON_ID_PATTERN = /^[a-zA-Z0-9._-]{1,100}$/;
 
 export class DailyXpLimitError extends Error {
   constructor() {
@@ -12,7 +13,21 @@ export function parseXpReward(body) {
   const eventId = String(body.eventId || '');
   if (!EVENT_ID_PATTERN.test(eventId)) return null;
 
-  if (body.type === 'lesson') return { eventId, type: 'lesson', xp: 100 };
+  if (body.type === 'lesson') {
+    const reward = { eventId, type: 'lesson', xp: 100 };
+    const match = eventId.match(/^lesson:([^:]+):([^:]+)$/);
+    const subjectId = String(body.subjectId || match?.[1] || '');
+    const lessonId = String(body.lessonId || match?.[2] || '');
+    const lessonTitle = String(body.lessonTitle || '').trim();
+    if (subjectId || lessonId || lessonTitle) {
+      if (!LESSON_ID_PATTERN.test(subjectId) || !LESSON_ID_PATTERN.test(lessonId)
+        || eventId !== `lesson:${subjectId}:${lessonId}` || lessonTitle.length > 160) return null;
+      reward.subjectId = subjectId;
+      reward.lessonId = lessonId;
+      reward.lessonTitle = lessonTitle || null;
+    }
+    return reward;
+  }
   if (body.type === 'test' && Number.isInteger(body.percent) && body.percent >= 0 && body.percent <= 100) {
     return { eventId, type: 'test', xp: Math.round(body.percent * 10) };
   }
@@ -33,8 +48,9 @@ export async function awardXp(sql, userId, reward) {
       FOR UPDATE
     ),
     inserted AS (
-      INSERT INTO app_xp_events (user_id, event_id, event_type, xp)
-      SELECT id, ${reward.eventId}, ${reward.type}, ${reward.xp}
+      INSERT INTO app_xp_events (user_id, event_id, event_type, xp, subject_id, lesson_id, lesson_title)
+      SELECT id, ${reward.eventId}, ${reward.type}, ${reward.xp},
+        ${reward.subjectId || null}, ${reward.lessonId || null}, ${reward.lessonTitle || null}
       FROM user_lock
       WHERE
         CASE

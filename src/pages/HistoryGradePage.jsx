@@ -122,7 +122,7 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
       // XP faqat mavzu birinchi marta yakunlanganda beriladi, qayta ishlash ball yig'ish uchun emas.
       if (!isDone(topic.id)) {
         completeTest({ id: newAttemptId(), title: activeTest.title, testId: subjectKey, score, percent, questions: activeTest.questions, errors: toErrorLog(errors, topic.title) })
-        completeLesson(subjectKey, topic.id)
+        completeLesson(subjectKey, topic.id, topic.title)
       }
       return
     }
@@ -150,7 +150,7 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
         <section className="mt-7 rounded-2xl bg-slate-50 p-5 dark:bg-slate-800/70"><h3 className="font-bold">Imtihon uchun eng muhim faktlar</h3><ul className="mt-4 space-y-3">{active.facts.map((fact, index) => <li key={fact} className="flex gap-3 text-sm leading-6"><FiCheck className="mt-1 shrink-0 text-orange-500"/><span><b>{index === 0 ? 'Sana yoki davr' : index === 1 ? 'Shaxs yoki joy' : 'Atama yoki voqea'}:</b> {fact}</span></li>)}</ul></section>
         <section className="mt-7 rounded-2xl border border-orange-200 p-5 dark:border-orange-500/20"><h3 className="font-bold">Mustahkamlash uchun tezkor savollar</h3><ol className="mt-3 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">{active.quickQuestions.map((question, index) => <li key={question}><b>{index + 1}.</b> {question}</li>)}</ol></section>
         <TeacherAdvice subject="tarix" lesson={active}/>
-        <div className="mt-7 flex justify-end"><button onClick={() => completeLesson(subjectKey, active.id)} className="btn-primary bg-orange-500 hover:bg-orange-600"><FiCheck/>{completed[`${subjectKey}:${active.id}`] ? 'Dars yakunlangan' : 'Darsni yakunlash'}</button></div>
+        <div className="mt-7 flex justify-end"><button onClick={() => completeLesson(subjectKey, active.id, active.title)} className="btn-primary bg-orange-500 hover:bg-orange-600"><FiCheck/>{completed[`${subjectKey}:${active.id}`] ? 'Dars yakunlangan' : 'Darsni yakunlash'}</button></div>
       </article>}
     </div>
     <ExamProctorModals proctor={proctor}/>

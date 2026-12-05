@@ -7,19 +7,41 @@ Realtime syncs authenticated profile changes across open devices; AI Tutor route
 1. Link the project with Neon CLI and run `neon deploy` to enable Postgres and Realtime.
 2. Keep the generated `DATABASE_URL`, `NEON_REALTIME_URL`, and `NEON_REALTIME_SECRET` in the ignored local `.env`. The database URL and Realtime secret are server-only; only the Realtime URL is public.
 3. Configure `GOOGLE_CLIENT_ID` for server verification and `VITE_GOOGLE_CLIENT_ID` for the Google sign-in button.
-4. Apply the schema with `npm run db:migrate`, then start the app with `npm run dev`. The migration creates account, XP reward and leaderboard data.
+4. Apply the schema with `npm run db:migrate`, then start the app with `npm run dev`. The migrations create account, XP reward, leaderboard, admin activity and feedback data.
 5. On Netlify/Vercel, set `DATABASE_URL` and `NEON_REALTIME_SECRET` for server functions. Set `NEON_REALTIME_URL` for both functions and builds so Vite can expose the public URL to the browser; set it again after changing the Neon branch. Redeploy after changing variables.
 
 The backend stores accounts, secure sessions, onboarding/profile data and cumulative XP/streak used by
 the live leaderboard. Passwords are hashed server-side with scrypt; session tokens are stored as hashes
 and sent in HttpOnly cookies. Existing browser-only accounts are not migrated and must register again.
-Lesson progress and detailed test attempts remain in browser storage. XP reward events are idempotent
-and limited to 3,000 XP per Tashkent day; test percentages are still submitted by the client, so scores
-are not tamper-proof until test questions and answers are validated by the server.
+Signed-in users, including administrators, can update their own display name and change a local password
+from Profile settings; changing a password requires the current password and ends other sessions.
+Google-only accounts without a local password must manage their password with Google.
+Lesson progress and detailed test attempts remain in browser storage. Lesson completion events now
+include a server timestamp and the submitted subject/topic label for the admin activity view; they show
+the completion action, not proof that the material was fully studied. Existing browser-only progress is
+not backfilled. XP reward events are idempotent and limited to 3,000 XP per Tashkent day; test
+percentages are still submitted by the client, so scores are not tamper-proof until test questions and
+answers are validated by the server.
 
-Email verification and password recovery are still required before public launch. Billing/subscription
-management and admin tools are separate follow-up work. Do not assign an `admin` role through client
-requests.
+The admin API checks the signed-in user's database role on every request; hiding the admin link in the
+frontend is not the security boundary. To grant the first administrator, register and sign in with the
+intended account, then run this in Neon SQL Editor after applying migrations (replace the example email):
+
+```sql
+UPDATE app_users
+SET role = 'admin'
+WHERE email = lower('you@example.com');
+
+SELECT email, role
+FROM app_users
+WHERE email = lower('you@example.com');
+```
+
+Never add a client-side role editor or grant admin access based on a browser-supplied value. The panel
+shows account summaries, optional user-entered city, last login and recorded lesson completions, and
+provides an admin-only feedback inbox. City is not collected from IP or GPS. Feedback is visible to
+administrators and limited to five submissions per account per 15 minutes. Email verification and
+password recovery are still required before public launch.
 
 Realtime subscriptions are authorized on the server from the HttpOnly session cookie. The browser
 receives only a short-lived sealed query and the public `NEON_REALTIME_URL`; never expose

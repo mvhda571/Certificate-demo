@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
-const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '' }
+const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', role: 'student' }
 
 function profileFromUser(user) {
   const displayName = user.displayName || [user.firstName, user.lastName].filter(Boolean).join(' ') || user.email.split('@')[0]
@@ -15,6 +15,8 @@ function profileFromUser(user) {
     authProvider: user.authProvider || 'local',
     targetGrade: user.targetGrade || 'A',
     telegram: user.telegram || '',
+    city: user.city || '',
+    role: user.role || 'student',
   }
 }
 
@@ -58,11 +60,21 @@ export const useUserStore = create(persist((set, get) => ({
       method: 'PATCH',
       credentials: 'same-origin',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ name: profile.name, telegram: profile.telegram, targetGrade: profile.targetGrade }),
+      body: JSON.stringify({ name: profile.name, telegram: profile.telegram, targetGrade: profile.targetGrade, city: profile.city }),
     })
     const result = await response.json().catch(() => ({}))
     if (!response.ok) throw new Error(result.error || 'profile_update_failed')
     set({ profile: profileFromUser(result.user) })
+  },
+  changePassword: async ({ currentPassword, newPassword }) => {
+    const response = await fetch('/api/auth/password', {
+      method: 'PATCH',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ currentPassword, newPassword }),
+    })
+    const result = await response.json().catch(() => ({}))
+    if (!response.ok) throw new Error(result.error || 'password_change_failed')
   },
   logout: async () => {
     const response = await fetch('/api/auth/logout', {

@@ -14,8 +14,14 @@ const apiRoutes = {
   '/api/auth/me': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/auth/profile/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/auth/profile': { handle: handleAuthRequest, methods: ['GET', 'PATCH'] },
+  '/api/auth/password': { handle: handleAuthRequest, methods: ['PATCH'] },
   '/api/auth/rewards': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/feedback': { handle: handleAuthRequest, methods: ['POST'] },
+  '/api/admin/overview': { handle: handleAuthRequest, methods: ['GET'] },
+  '/api/admin/users': { handle: handleAuthRequest, methods: ['GET'] },
+  '/api/admin/feedback': { handle: handleAuthRequest, methods: ['GET'] },
+  '/api/admin/feedback/update': { handle: handleAuthRequest, methods: ['PATCH'] },
 }
 
 // Dev rejimida /api so'rovlarini deploy'dagi Web Request handler'lariga yo'naltiradi.
@@ -23,7 +29,8 @@ function apiPlugin() {
   return {
     name: 'certificate-api',
     configureServer(server) {
-      for (const [route, { handle, methods }] of Object.entries(apiRoutes)) server.middlewares.use(route, async (req, res, next) => {
+      const routes = Object.entries(apiRoutes).sort(([first], [second]) => second.length - first.length)
+      for (const [route, { handle, methods }] of routes) server.middlewares.use(route, async (req, res, next) => {
         if (!methods.includes(req.method)) {
           res.statusCode = 405
           res.setHeader('Allow', methods.join(', '))
@@ -36,7 +43,9 @@ function apiPlugin() {
           for await (const chunk of req) chunks.push(chunk)
           const controller = new AbortController()
           res.on('close', () => controller.abort())
-          const request = new Request(`http://${req.headers.host || 'localhost'}${route}`, {
+          const host = req.headers.host || 'localhost'
+          const query = new URL(req.url || '/', `http://${host}`).search
+          const request = new Request(`http://${host}${route}${query}`, {
             method: req.method,
             headers: req.headers,
             ...(req.method === 'GET' ? {} : { body: Buffer.concat(chunks) }),

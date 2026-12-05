@@ -1,11 +1,12 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { getClientIp } from '../tutor/http.mjs';
 import { verifyGoogleIdToken } from '../tutor/identity.mjs';
+import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
-import { hashPassword, verifyPassword } from './password.mjs';
+import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
-import { createSession, findSessionUser, revokeSession, sessionCookie } from './session.mjs';
+import { createSession, findSessionUser, hashSessionToken, readSessionToken, revokeSession, sessionCookie } from './session.mjs';
 
 const RATE_WINDOW_MINUTES = 15;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -50,6 +51,7 @@ function userView(row) {
     prepReason: row.prep_reason || '',
     prepReasonNote: row.prep_reason_note || '',
     telegram: row.telegram || '',
+    city: row.city || '',
     points: Number(row.xp) || 0,
     streak: Number(row.streak) || 0,
     onboarded: row.onboarding_completed,
@@ -144,6 +146,11 @@ function validateProfileInput(body) {
     if (value && !/^@[a-zA-Z0-9_]{5,32}$/.test(value)) throw new HttpError(400, 'invalid_telegram');
     update.telegram = value;
   }
+  if (Object.hasOwn(body, 'city')) {
+    const value = String(body.city || '').trim();
+    if (value.length > 100) throw new HttpError(400, 'invalid_city');
+    update.city = value;
+  }
   return update;
 }
 
@@ -159,6 +166,7 @@ async function updateProfile(sql, user, body) {
         prep_reason = ${update.prepReason ?? user.prep_reason},
         prep_reason_note = ${update.prepReasonNote ?? user.prep_reason_note},
         telegram = ${update.telegram ?? user.telegram},
+        city = ${update.city ?? user.city ?? ''},
         onboarding_completed = onboarding_completed OR ${onboardingUpdate},
         updated_at = now()
     WHERE id = ${user.id}
@@ -177,7 +185,7 @@ async function register(request, sql) {
 
   if (!EMAIL_PATTERN.test(email) || email.length > 254) throw new HttpError(400, 'invalid_email');
   if (!firstName || firstName.length > 80 || !lastName || lastName.length > 80) throw new HttpError(400, 'invalid_name');
-  if (password.length < 12 || Buffer.byteLength(password, 'utf8') > 128) throw new HttpError(400, 'weak_password');
+  if (!isValidPassword(password)) throw new HttpError(400, 'weak_password');
   await enforceRateLimit(sql, request, 'register', email);
 
   const passwordHash = await hashPassword(password);
@@ -206,8 +214,14 @@ async function login(request, sql) {
   if (!row || row.status !== 'active' || !row.password_hash || !valid) {
     throw new HttpError(401, 'invalid_credentials');
   }
-  const setCookie = await createSession(sql, row.id, request);
-  return json(200, { user: userView(row) }, { 'Set-Cookie': setCookie });
+  const [loggedIn] = await sql`
+    UPDATE app_users
+    SET last_login_at = now()
+    WHERE id = ${row.id}
+    RETURNING *
+  `;
+  const setCookie = await createSession(sql, loggedIn.id, request);
+  return json(200, { user: userView(loggedIn) }, { 'Set-Cookie': setCookie });
 }
 
 async function googleLogin(request, sql) {
@@ -234,6 +248,7 @@ async function googleLogin(request, sql) {
       SET email = ${google.email},
           display_name = ${google.name || existing.display_name},
           photo_url = ${google.picture || existing.photo_url},
+          last_login_at = now(),
           updated_at = now()
       WHERE id = ${existing.id}
       RETURNING *
@@ -243,13 +258,14 @@ async function googleLogin(request, sql) {
     const firstName = parts[0] || 'Student';
     const lastName = parts.slice(1).join(' ');
     [row] = await sql`
-      INSERT INTO app_users (id, email, google_subject, first_name, last_name, display_name, photo_url, email_verified_at)
-      VALUES (${randomUUID()}, ${google.email}, ${google.sub}, ${firstName}, ${lastName}, ${google.name || firstName}, ${google.picture || ''}, now())
+      INSERT INTO app_users (id, email, google_subject, first_name, last_name, display_name, photo_url, email_verified_at, last_login_at)
+      VALUES (${randomUUID()}, ${google.email}, ${google.sub}, ${firstName}, ${lastName}, ${google.name || firstName}, ${google.picture || ''}, now(), now())
       ON CONFLICT (email) DO UPDATE SET
         google_subject = EXCLUDED.google_subject,
         display_name = EXCLUDED.display_name,
         photo_url = EXCLUDED.photo_url,
         email_verified_at = now(),
+        last_login_at = now(),
         updated_at = now()
       WHERE app_users.google_subject IS NULL OR app_users.google_subject = EXCLUDED.google_subject
       RETURNING *
@@ -266,9 +282,62 @@ async function logout(request, sql) {
   return json(200, { ok: true }, { 'Set-Cookie': sessionCookie(request, '', 0) });
 }
 
+async function changePassword(request, sql) {
+  requireSameOrigin(request);
+  const user = await findSessionUser(sql, request);
+  if (!user) return json(401, { error: 'unauthenticated' });
+
+  const body = await readJson(request);
+  const currentPassword = String(body.currentPassword || '');
+  const newPassword = String(body.newPassword || '');
+  if (!currentPassword || Buffer.byteLength(currentPassword, 'utf8') > 128) {
+    throw new HttpError(400, 'invalid_current_password');
+  }
+  if (!isValidPassword(newPassword)) throw new HttpError(400, 'weak_password');
+  await enforceRateLimit(sql, request, 'password-change', user.email);
+
+  const [account] = await sql`
+    SELECT password_hash
+    FROM app_users
+    WHERE id = ${user.id} AND status = 'active'
+    LIMIT 1
+  `;
+  if (!account?.password_hash) throw new HttpError(409, 'password_not_set');
+  if (!await verifyPassword(currentPassword, account.password_hash)) {
+    throw new HttpError(401, 'invalid_current_password');
+  }
+  if (newPassword === currentPassword) throw new HttpError(400, 'password_unchanged');
+
+  const passwordHash = await hashPassword(newPassword);
+  const currentSessionToken = readSessionToken(request);
+  const [updated] = await sql`
+    WITH changed AS (
+      UPDATE app_users
+      SET password_hash = ${passwordHash},
+          updated_at = now()
+      WHERE id = ${user.id}
+        AND status = 'active'
+        AND password_hash = ${account.password_hash}
+      RETURNING id
+    ),
+    revoked AS (
+      DELETE FROM app_sessions
+      WHERE user_id IN (SELECT id FROM changed)
+        AND token_hash <> ${hashSessionToken(currentSessionToken)}
+      RETURNING token_hash
+    )
+    SELECT id FROM changed
+  `;
+  if (!updated) throw new HttpError(409, 'password_change_conflict');
+  return json(200, { ok: true });
+}
+
 async function handle(request) {
   const path = new URL(request.url).pathname;
   const method = request.method.toUpperCase();
+  if (path === '/api/feedback' || path.startsWith('/api/admin/')) {
+    return handleAdminRequest(request, getDatabase());
+  }
   const allowed = {
     '/api/auth/register': 'POST',
     '/api/auth/login': 'POST',
@@ -276,6 +345,7 @@ async function handle(request) {
     '/api/auth/logout': 'POST',
     '/api/auth/me': 'GET',
     '/api/auth/profile': 'GET, PATCH',
+    '/api/auth/password': 'PATCH',
     '/api/auth/profile/live': 'POST',
     '/api/auth/rewards': 'POST',
     '/api/leaderboard/live': 'POST',
@@ -310,6 +380,7 @@ async function handle(request) {
     const updated = await updateProfile(sql, user, await readJson(request));
     return json(200, { user: userView(updated) });
   }
+  if (path === '/api/auth/password' && method === 'PATCH') return changePassword(request, sql);
   if (path === '/api/auth/profile/live' && method === 'POST') {
     const user = await findSessionUser(sql, request);
     if (!user) return json(401, { error: 'unauthenticated' });
