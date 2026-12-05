@@ -342,7 +342,11 @@ export async function handleAuthRequest(request) {
     if (error instanceof RealtimeUnavailableError) return json(503, { error: 'realtime_not_configured' });
     if (error instanceof DailyXpLimitError) return json(429, { error: 'daily_xp_limit' });
     if (error?.code === '23505') return json(409, { error: 'account_conflict' });
-    console.error('[auth] Request failed:', error.message);
+    console.error('[auth] Request failed:', redactDatabaseUrlFromMessage(error?.message || error));
     return json(500, { error: 'internal_error' });
   }
+}
+
+export function redactDatabaseUrlFromMessage(message) {
+  return String(message).replace(/postgres(?:ql)?:\/\/[^\s"'<>)]*/gi, '[database URL redacted]');
 }

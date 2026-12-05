@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { handleAuthRequest } from '../server/platform/auth.mjs';
+import { handleAuthRequest, redactDatabaseUrlFromMessage } from '../server/platform/auth.mjs';
+
+test('database URLs are redacted from server error messages', () => {
+  const message = 'Invalid connection string: postgresql://owner:secret@db.example/database?sslmode=require';
+  assert.equal(redactDatabaseUrlFromMessage(message), 'Invalid connection string: [database URL redacted]');
+});
 
 test('auth endpoints fail closed when the database is not configured', async () => {
   const previous = process.env.DATABASE_URL;
