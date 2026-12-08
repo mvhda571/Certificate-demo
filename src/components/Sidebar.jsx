@@ -1,8 +1,9 @@
 import { NavLink } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { motion } from 'framer-motion'
+import { getStreakWeek } from '../utils/streak'
 import { BrandLogo } from './BrandLogo'
 import { adminNavItems, navItems } from '../data/navItems'
-import { useStreakStore } from '../store/useStreakStore'
 import { useFlashcardDeck } from '../hooks/useFlashcardDeck'
 import { useUserStore } from '../store/useUserStore'
 
@@ -12,9 +13,39 @@ export function NavItemLink({ item: [label, to, Icon], dueCount = 0, onClick }) 
 }
 
 export function StreakCard({ className = '' }) {
-  const { t } = useTranslation()
-  const streak = useStreakStore(state => state.streak)
-  return <div className={`shrink-0 rounded-2xl bg-gradient-to-br from-orange-50 to-amber-50 p-4 dark:from-orange-500/10 dark:to-amber-500/5 ${className}`}><p className="text-xs font-bold uppercase tracking-wider text-orange-500">{t('readingStreak')}</p><p className="mt-2 text-2xl font-black">{t('days',{count:streak})}</p><p className="mt-1 text-xs text-slate-500">{t('streakHint')}</p></div>
+  const { t, i18n } = useTranslation()
+  const streakValue = useUserStore(state => state.profile.streak)
+  const lastStudyDate = useUserStore(state => state.profile.lastStudyDate)
+  const celebration = useUserStore(state => state.streakCelebration)
+  const week = getStreakWeek(streakValue, lastStudyDate)
+  return <motion.div whileHover={{ y: -1 }} className={`shrink-0 rounded-2xl bg-gradient-to-br from-orange-50 to-amber-50 p-4 dark:from-orange-500/10 dark:to-amber-500/5 ${className}`}>
+    <div className="flex items-center gap-3">
+      <motion.span
+        key={celebration}
+        aria-hidden="true"
+        animate={celebration ? { scale: [1, 1.28, 1], rotate: [0, -8, 8, 0] } : { scale: 1 }}
+        transition={{ duration: 0.65 }}
+        className="text-3xl"
+      >🔥</motion.span>
+      <div>
+        <p className="text-xs font-bold uppercase tracking-wider text-orange-600 dark:text-orange-300">{t('readingStreak')}</p>
+        <p className="mt-0.5 text-2xl font-black">{t('days', { count: week.streak })}</p>
+      </div>
+    </div>
+    <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{t(week.studiedToday ? 'streakDone' : 'streakPrompt')}</p>
+    <div className="mt-4 grid grid-cols-7 gap-1.5" aria-label={t('streakWeek')}>
+      {week.days.map((day) => {
+        const label = new Intl.DateTimeFormat(i18n.resolvedLanguage || 'uz', { weekday: 'narrow', timeZone: 'UTC' })
+          .format(new Date(`${day.date}T00:00:00Z`))
+        return <div key={day.date} title={t(day.completed ? 'streakDayDone' : 'streakDayPending', { day: label })} className="flex flex-col items-center gap-1.5">
+          <span className={`grid h-7 w-7 place-items-center rounded-full text-xs font-bold ${day.completed ? 'bg-orange-500 text-white shadow-sm shadow-orange-500/30' : day.today ? 'ring-2 ring-orange-400 text-orange-600 dark:text-orange-300' : 'bg-white/70 text-slate-400 dark:bg-slate-800'}`}>
+            {day.completed ? '✓' : label}
+          </span>
+          <span className="text-[10px] font-medium text-slate-500">{label}</span>
+        </div>
+      })}
+    </div>
+  </motion.div>
 }
 
 // Faqat desktop (lg+) uchun; telefonda uning vazifasini BottomNav bajaradi.

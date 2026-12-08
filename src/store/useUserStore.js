@@ -1,7 +1,13 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { notifyStreak } from '../utils/rewardNotifications'
 
 const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', role: 'student' }
+
+function dateKey(value) {
+  if (!value) return null
+  return value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10)
+}
 
 function profileFromUser(user) {
   const displayName = user.displayName || [user.firstName, user.lastName].filter(Boolean).join(' ') || user.email.split('@')[0]
@@ -17,6 +23,8 @@ function profileFromUser(user) {
     telegram: user.telegram || '',
     city: user.city || '',
     role: user.role || 'student',
+    streak: Number(user.streak) || 0,
+    lastStudyDate: dateKey(user.lastStudyDate),
   }
 }
 
@@ -27,6 +35,7 @@ export const useUserStore = create(persist((set, get) => ({
   profile: emptyProfile,
   points: 0,
   pointsSyncStatus: 'idle',
+  streakCelebration: 0,
   notifications: true,
   googleCredential: '',
   setAuthenticatedUser: (user, credential = '') => set({
@@ -53,6 +62,7 @@ export const useUserStore = create(persist((set, get) => ({
     profile: emptyProfile,
     points: 0,
     pointsSyncStatus: 'idle',
+    streakCelebration: 0,
     realtimeStatus: 'idle',
   }),
   updateProfile: async (profile) => {
@@ -83,10 +93,12 @@ export const useUserStore = create(persist((set, get) => ({
       headers: { Accept: 'application/json' },
     })
     if (!response.ok) throw new Error('logout_failed')
-    set({ isAuthenticated: false, authStatus: 'ready', authError: '', googleCredential: '', profile: emptyProfile, points: 0, pointsSyncStatus: 'idle', realtimeStatus: 'idle' })
+    set({ isAuthenticated: false, authStatus: 'ready', authError: '', googleCredential: '', profile: emptyProfile, points: 0, pointsSyncStatus: 'idle', streakCelebration: 0, realtimeStatus: 'idle' })
   },
   addPoints: (points, reward) => {
-    const expectedPoints = reward?.type === 'lesson' ? 100 : Math.round((Number(reward?.percent) || 0) * 10)
+    const expectedPoints = reward?.type === 'lesson' ? 100
+      : reward?.type === 'study' ? 0
+        : Math.round((Number(reward?.percent) || 0) * 10)
     if (points !== expectedPoints) {
       console.error('[leaderboard] Reward amount did not match the reward type.')
       set({ pointsSyncStatus: 'error' })
@@ -103,7 +115,20 @@ export const useUserStore = create(persist((set, get) => ({
       const result = await response.json().catch(() => ({}))
       if (!response.ok) throw new Error(result.error || 'points_sync_failed')
       if (get().profile.userId !== userId) return
-      set((state) => ({ points: Math.max(state.points, Number(result.xp) || 0), pointsSyncStatus: 'synced' }))
+      const newStreak = Number(result.streak) || 0
+      if (newStreak > (Number(get().profile.streak) || 0)) notifyStreak(newStreak)
+      set((state) => {
+        return {
+          points: Math.max(state.points, Number(result.xp) || 0),
+          profile: {
+            ...state.profile,
+            streak: newStreak,
+            lastStudyDate: dateKey(result.lastStudyDate) || state.profile.lastStudyDate,
+          },
+          streakCelebration: state.streakCelebration + (newStreak > (Number(state.profile.streak) || 0) ? 1 : 0),
+          pointsSyncStatus: 'synced',
+        }
+      })
     }).catch((error) => {
       console.error('[leaderboard] XP reward was not saved:', error.message)
       if (get().profile.userId === userId) set({ pointsSyncStatus: 'error' })

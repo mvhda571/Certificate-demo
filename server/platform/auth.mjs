@@ -39,6 +39,9 @@ function normalizeEmail(value) {
 }
 
 function userView(row) {
+  const lastStudyDate = row.last_study_date
+    ? (row.last_study_date instanceof Date ? row.last_study_date.toISOString().slice(0, 10) : String(row.last_study_date).slice(0, 10))
+    : null;
   return {
     id: row.id,
     email: row.email,
@@ -54,6 +57,7 @@ function userView(row) {
     city: row.city || '',
     points: Number(row.xp) || 0,
     streak: Number(row.streak) || 0,
+    lastStudyDate,
     onboarded: row.onboarding_completed,
     authProvider: row.google_subject ? 'google' : 'local',
   };

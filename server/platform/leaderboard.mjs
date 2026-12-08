@@ -10,6 +10,7 @@ export class DailyXpLimitError extends Error {
 }
 
 export function parseXpReward(body) {
+  if (body.type === 'study') return { type: 'study', xp: 0 };
   const eventId = String(body.eventId || '');
   if (!EVENT_ID_PATTERN.test(eventId)) return null;
 
@@ -35,9 +36,27 @@ export function parseXpReward(body) {
 }
 
 export async function awardXp(sql, userId, reward) {
-  if (reward.xp === 0) {
-    const [user] = await sql`SELECT xp, streak FROM app_users WHERE id = ${userId} AND status = 'active'`;
-    return { xp: user?.xp || 0, streak: user?.streak || 0, awarded: 0 };
+  if (reward.type === 'study') {
+    const [user] = await sql`
+      UPDATE app_users
+      SET streak = CASE
+            WHEN last_study_date IS DISTINCT FROM (now() AT TIME ZONE 'Asia/Tashkent')::date
+            THEN CASE
+              WHEN last_study_date = (now() AT TIME ZONE 'Asia/Tashkent')::date - 1 THEN streak + 1
+              ELSE 1
+            END
+            ELSE streak
+          END,
+          last_study_date = (now() AT TIME ZONE 'Asia/Tashkent')::date
+      WHERE id = ${userId} AND status = 'active'
+      RETURNING xp, streak, last_study_date
+    `;
+    return {
+      xp: user?.xp || 0,
+      streak: user?.streak || 0,
+      lastStudyDate: user?.last_study_date || null,
+      awarded: 0,
+    };
   }
 
   const [result] = await sql`
@@ -69,7 +88,7 @@ export async function awardXp(sql, userId, reward) {
             ELSE inserted.xp
           END,
           streak = CASE
-            WHEN ${reward.type} = 'lesson'
+            WHEN ${reward.type} IN ('lesson', 'test')
               AND users.last_study_date IS DISTINCT FROM (now() AT TIME ZONE 'Asia/Tashkent')::date
             THEN CASE
               WHEN users.last_study_date = (now() AT TIME ZONE 'Asia/Tashkent')::date - 1 THEN users.streak + 1
@@ -78,14 +97,14 @@ export async function awardXp(sql, userId, reward) {
             ELSE users.streak
           END,
           last_study_date = CASE
-            WHEN ${reward.type} = 'lesson' THEN (now() AT TIME ZONE 'Asia/Tashkent')::date
+            WHEN ${reward.type} IN ('lesson', 'test') THEN (now() AT TIME ZONE 'Asia/Tashkent')::date
             ELSE users.last_study_date
           END
       FROM inserted
       WHERE users.id = inserted.user_id
-      RETURNING users.xp, users.streak
+      RETURNING users.xp, users.streak, users.last_study_date
     )
-    SELECT updated.xp, updated.streak, inserted.xp AS awarded
+    SELECT updated.xp, updated.streak, updated.last_study_date, inserted.xp AS awarded
     FROM updated
     JOIN inserted ON true
   `;
@@ -95,11 +114,16 @@ export async function awardXp(sql, userId, reward) {
     SELECT xp FROM app_xp_events WHERE user_id = ${userId} AND event_id = ${reward.eventId}
   `;
   const [user] = await sql`
-    SELECT xp, streak, xp_today, xp_day FROM app_users WHERE id = ${userId} AND status = 'active'
+    SELECT xp, streak, last_study_date, xp_today, xp_day FROM app_users WHERE id = ${userId} AND status = 'active'
   `;
-  if (existing && user) return { xp: user.xp, streak: user.streak, awarded: 0 };
+  if (existing && user) return { xp: user.xp, streak: user.streak, lastStudyDate: user.last_study_date || null, awarded: 0 };
 
   const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Tashkent' });
   if (user?.xp_day === today && user.xp_today + reward.xp > DAILY_XP_LIMIT) throw new DailyXpLimitError();
-  return { xp: user?.xp || 0, streak: user?.streak || 0, awarded: 0 };
+  return {
+    xp: user?.xp || 0,
+    streak: user?.streak || 0,
+    lastStudyDate: user?.last_study_date || null,
+    awarded: 0,
+  };
 }

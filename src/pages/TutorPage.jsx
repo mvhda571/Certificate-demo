@@ -438,7 +438,7 @@ export function TutorPage() {
       let finished = false
       const handleEvent = (event) => {
         if (event.type === 'quota') {
-          setQuota({ limit: event.limit, remaining: event.remaining, resetAt: event.resetAt, unlimited: event.unlimited })
+          setQuota({ limit: event.limit, remaining: event.remaining, resetAt: event.resetAt, unlimited: event.unlimited, storage: event.storage })
         } else if (event.type === 'delta') {
           pendingText += event.text
           if (!flushTimer) flushTimer = setTimeout(flush, FLUSH_MS)
@@ -763,6 +763,9 @@ export function TutorPage() {
                 <span aria-live="polite" className={quotaLow ? 'rounded-full bg-amber-100 px-2 py-0.5 font-semibold text-amber-800 dark:bg-amber-500/15 dark:text-amber-200' : ''}>
                   {quota.unlimited ? t('tutor.quota.unlimited') : t('tutor.quota.remaining', { remaining: quota.remaining, limit: quota.limit })}
                 </span>
+              )}
+              {quota && !quota.unlimited && quota.storage !== 'upstash' && (
+                <span role="status" className="text-amber-700 dark:text-amber-300">{t('quotaMemoryFallback')}</span>
               )}
               <span className="hidden sm:inline">{t('tutor.hint')}</span>
               <span className="ml-auto hidden sm:inline">{t('tutor.characters', { count: input.length })}</span>

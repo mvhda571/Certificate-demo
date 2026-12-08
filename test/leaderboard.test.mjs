@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { parseXpReward } from '../server/platform/leaderboard.mjs';
+import { awardXp, parseXpReward } from '../server/platform/leaderboard.mjs';
 
 test('lesson XP rewards use a fixed server-side amount and require a unique event id', () => {
   assert.deepEqual(parseXpReward({ type: 'lesson', eventId: 'math:lesson:1' }), {
@@ -47,4 +47,23 @@ test('test XP rewards accept only integer percentages from 0 to 100', () => {
   assert.equal(parseXpReward({ type: 'test', eventId: 'mock:test:2', percent: 101 }), null);
   assert.equal(parseXpReward({ type: 'test', eventId: 'mock:test:3', percent: 42.5 }), null);
   assert.equal(parseXpReward({ type: 'test', eventId: 'mock:test:4', xp: 100000 }), null);
+});
+
+test('study rewards do not award XP and update streak using the server calendar', async () => {
+  const reward = parseXpReward({ type: 'study' });
+  assert.deepEqual(reward, { type: 'study', xp: 0 });
+  let query = '';
+  const sql = async (strings) => {
+    query = strings.join('');
+    return [{ xp: 250, streak: 4, last_study_date: '2026-02-02' }];
+  };
+
+  assert.deepEqual(await awardXp(sql, 'user-1', reward), {
+    xp: 250,
+    streak: 4,
+    lastStudyDate: '2026-02-02',
+    awarded: 0,
+  });
+  assert.match(query, /Asia\/Tashkent/);
+  assert.match(query, /last_study_date/);
 });

@@ -4,9 +4,11 @@ import { isUnlimited } from './identity.mjs';
 // Har bir o'quvchiga kunlik savollar limiti. Kun Toshkent vaqti (UTC+5) bilan 00:00 da yangilanadi.
 const TASHKENT_OFFSET_MS = 5 * 60 * 60 * 1000;
 const KEY_TTL_SECONDS = 48 * 60 * 60;
+const REDIS_RETRY_DELAY_MS = 30 * 1000;
 
 let redis;
 let warnedMemory = false;
+let redisUnavailableUntil = 0;
 const memory = new Map();
 
 function store() {
@@ -21,13 +23,29 @@ function store() {
   return redis;
 }
 
+function markRedisUnavailable(operation, error) {
+  if (Date.now() >= redisUnavailableUntil) {
+    console.error(`[quota] Upstash ${operation} failed (${error?.name || 'Error'}); temporarily using per-instance memory. Daily limits may not be shared across server instances.`);
+  }
+  redisUnavailableUntil = Date.now() + REDIS_RETRY_DELAY_MS;
+}
+
+function memoryStorageMode() {
+  return store() ? 'memory-fallback' : 'memory';
+}
+
+function activeStore() {
+  const client = store();
+  return client && Date.now() >= redisUnavailableUntil ? client : null;
+}
+
 export function dailyLimit() {
   const value = Number.parseInt(process.env.TUTOR_DAILY_LIMIT, 10);
   return Number.isFinite(value) && value > 0 ? value : 10;
 }
 
 export function quotaStorageMode() {
-  return store() ? 'upstash' : 'memory';
+  return store() ? (Date.now() < redisUnavailableUntil ? 'memory-fallback' : 'upstash') : 'memory';
 }
 
 export function tashkentDay(now = Date.now()) {
@@ -44,36 +62,59 @@ export function nextReset(now = Date.now()) {
 const quotaKey = (student, now) => `tutor:${student.id}:${tashkentDay(now)}`;
 
 async function readCount(key) {
-  const client = store();
-  if (client) return Number(await client.get(key)) || 0;
+  const client = activeStore();
+  if (client) {
+    try {
+      return { count: Number(await client.get(key)) || 0, storage: 'upstash' };
+    } catch (error) {
+      markRedisUnavailable('read', error);
+    }
+  }
   const entry = memory.get(key);
-  return entry && entry.expiresAt > Date.now() ? entry.count : 0;
+  return {
+    count: entry && entry.expiresAt > Date.now() ? entry.count : 0,
+    storage: memoryStorageMode(),
+  };
 }
 
 async function increment(key) {
-  const client = store();
+  const client = activeStore();
   if (client) {
-    const count = await client.incr(key);
-    if (count === 1) await client.expire(key, KEY_TTL_SECONDS);
-    return count;
+    try {
+      const count = await client.incr(key);
+      if (count === 1) {
+        try {
+          await client.expire(key, KEY_TTL_SECONDS);
+        } catch (error) {
+          console.error(`[quota] Upstash expiry update failed (${error?.name || 'Error'}); quota count was still recorded.`);
+        }
+      }
+      return { count, storage: 'upstash' };
+    } catch (error) {
+      markRedisUnavailable('increment', error);
+    }
   }
   const entry = memory.get(key);
   const count = (entry && entry.expiresAt > Date.now() ? entry.count : 0) + 1;
   memory.set(key, { count, expiresAt: Date.now() + KEY_TTL_SECONDS * 1000 });
-  return count;
+  return { count, storage: memoryStorageMode() };
 }
 
-async function decrement(key) {
-  const client = store();
-  if (client) {
-    await client.decr(key);
-    return;
+async function decrement(key, storage) {
+  if (storage === 'upstash') {
+    try {
+      await store().decr(key);
+      return;
+    } catch (error) {
+      markRedisUnavailable('decrement', error);
+      return;
+    }
   }
   const entry = memory.get(key);
   if (entry && entry.count > 0) entry.count -= 1;
 }
 
-function describe(count, now, unlimited) {
+function describe(count, now, unlimited, storage) {
   const limit = dailyLimit();
   return {
     limit,
@@ -81,25 +122,28 @@ function describe(count, now, unlimited) {
     remaining: unlimited ? null : Math.max(0, limit - count),
     resetAt: nextReset(now),
     unlimited,
+    storage,
   };
 }
 
 export async function getQuota(student) {
   const now = Date.now();
   const unlimited = isUnlimited(student);
-  return describe(unlimited ? 0 : await readCount(quotaKey(student, now)), now, unlimited);
+  if (unlimited) return describe(0, now, true, quotaStorageMode());
+  const result = await readCount(quotaKey(student, now));
+  return describe(result.count, now, false, result.storage);
 }
 
 export async function getAccountQuotas(accounts) {
   const now = Date.now();
-  const client = store();
+  const client = activeStore();
   if (!client) {
     return accounts.map((account) => {
       const student = { id: `u:${account.id}`, kind: 'account', email: account.email || '' };
       const unlimited = isUnlimited(student);
       return {
         available: false,
-        source: 'memory',
+        source: memoryStorageMode(),
         limit: dailyLimit(),
         used: null,
         remaining: null,
@@ -117,13 +161,27 @@ export async function getAccountQuotas(accounts) {
     .map((record, index) => record.unlimited ? -1 : index)
     .filter((index) => index >= 0);
   const keys = limitedIndexes.map((index) => quotaKey(records[index].student, now));
-  const values = keys.length ? await client.mget(...keys) : [];
+  let values = [];
+  try {
+    values = keys.length ? await client.mget(...keys) : [];
+  } catch (error) {
+    markRedisUnavailable('multi-read', error);
+    return records.map((record) => ({
+      available: false,
+      source: 'memory-fallback',
+      limit: dailyLimit(),
+      used: null,
+      remaining: null,
+      resetAt: nextReset(now),
+      unlimited: record.unlimited,
+    }));
+  }
   const counts = new Map(limitedIndexes.map((index, valueIndex) => [index, Number(values[valueIndex]) || 0]));
 
   return records.map((record, index) => ({
     available: true,
     source: 'upstash',
-    ...describe(record.unlimited ? 0 : counts.get(index) || 0, now, record.unlimited),
+    ...describe(record.unlimited ? 0 : counts.get(index) || 0, now, record.unlimited, 'upstash'),
   }));
 }
 
@@ -131,22 +189,22 @@ export async function getAccountQuotas(accounts) {
 export async function reserveQuestion(student) {
   const now = Date.now();
   if (isUnlimited(student)) {
-    return { allowed: true, quota: describe(0, now, true), release: async () => {} };
+    return { allowed: true, quota: describe(0, now, true, quotaStorageMode()), release: async () => {} };
   }
   const key = quotaKey(student, now);
-  const count = await increment(key);
-  if (count > dailyLimit()) {
-    await decrement(key);
-    return { allowed: false, quota: describe(dailyLimit(), now, false), release: async () => {} };
+  const result = await increment(key);
+  if (result.count > dailyLimit()) {
+    await decrement(key, result.storage);
+    return { allowed: false, quota: describe(dailyLimit(), now, false, result.storage), release: async () => {} };
   }
   let released = false;
   return {
     allowed: true,
-    quota: describe(count, now, false),
+    quota: describe(result.count, now, false, result.storage),
     release: async () => {
       if (released) return;
       released = true;
-      await decrement(key).catch((error) => console.error('[quota] release failed:', error));
+      await decrement(key, result.storage);
     },
   };
 }
