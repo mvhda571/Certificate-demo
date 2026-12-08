@@ -45,13 +45,10 @@ export function sealProfileQuery(userId) {
 export function sealLeaderboardQuery() {
   const query = rawSql(
     `SELECT id, display_name AS name, photo_url AS "photoURL", xp,
-      CASE
-        WHEN last_study_date >= (now() AT TIME ZONE 'Asia/Tashkent')::date - 1 THEN streak
-        ELSE 0
-      END AS streak
+      streak, last_study_date AS "lastStudyDate"
     FROM app_users
     WHERE status = 'active' AND role = 'student'
-    ORDER BY xp DESC, streak DESC, created_at ASC
+    ORDER BY xp DESC, created_at ASC, id ASC
     LIMIT 100`,
   );
   return getRealtime().seal({ query });

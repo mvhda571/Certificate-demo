@@ -4,6 +4,7 @@ import { FaFire, FaMedal, FaTrophy } from 'react-icons/fa'
 import { FiStar } from 'react-icons/fi'
 import { realtimeClient } from '../realtime/client'
 import { useUserStore } from '../store/useUserStore'
+import { getStreakWeek } from '../utils/streak'
 
 const podium = {
   1: { label: 'Oltin', icon: 'text-amber-400', row: 'border-amber-300 bg-amber-50/80 dark:border-amber-500/40 dark:bg-amber-500/10' },
@@ -38,7 +39,18 @@ function LiveLeaderboard({ sealedQuery, setLoadError }) {
   const pointsSyncStatus = useUserStore(state => state.pointsSyncStatus)
   const { data, status, error } = useLiveQuery(sealedQuery, { refreshQuery: fetchLeaderboardQuery })
   const ranking = useMemo(() => (data || [])
-    .map(student => ({ ...student, xp: Number(student.xp) || 0, streak: Number(student.streak) || 0, isCurrent: student.id === userId }))
+    .map(student => {
+      const lastStudyDate = student.lastStudyDate
+        ? (student.lastStudyDate instanceof Date ? student.lastStudyDate.toISOString().slice(0, 10) : String(student.lastStudyDate).slice(0, 10))
+        : null
+      return {
+        ...student,
+        xp: Number(student.xp) || 0,
+        streak: getStreakWeek(student.streak, lastStudyDate).streak,
+        isCurrent: student.id === userId,
+      }
+    })
+    .sort((left, right) => right.xp - left.xp || right.streak - left.streak)
     .map((student, index) => ({ ...student, rank: index + 1 })), [data, userId])
   const currentUser = ranking.find(student => student.isCurrent)
   const currentUserXp = currentUser?.xp
