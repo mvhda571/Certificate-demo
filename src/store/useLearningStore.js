@@ -14,7 +14,6 @@ export const useLearningStore = create(persist((set) => ({
     }
     void useUserStore.getState().addPoints(100, {
       type: 'lesson',
-      eventId: `lesson:${subjectId}:${lessonId}`,
       subjectId,
       lessonId: String(lessonId),
       lessonTitle,
