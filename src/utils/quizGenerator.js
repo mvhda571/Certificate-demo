@@ -14,6 +14,7 @@ export function shuffle(items) {
 const TEMPLATES = {
   uz: { which: text => `Qaysi tushuncha haqida gap ketmoqda: ${text}?`, find: text => `${text} — to‘g‘ri javobni toping.` },
   ru: { which: text => `О каком понятии идёт речь: ${text}?`, find: text => `${text} — выберите правильный ответ.` },
+  en: { which: text => `Which term is described: ${text}?`, find: text => `${text} — choose the correct answer.` },
 }
 
 const normalize =(text) => String(text).toLowerCase().replace(/[.«»"“”]/g, '').replace(/\s+/g, ' ').trim()
@@ -23,8 +24,9 @@ const wordCount = (text) => String(text).trim().split(/\s+/).length
 // Javob turini aniqlash: noto'g'ri variantlar ham shu turdan olinadi.
 function answerKind(text) {
   const value = String(text).trim()
-  if (/^(mil\.\s*avv\.\s*|milodiy\s*|до н\.\s*э\.\s*|около\s*)?\d/i.test(value) && /yil|asr|ming yillik|год|г\.|век|в\.|тыс|\d\s*[–-]\s*\d/i.test(value) && wordCount(value) <= 8) return 'date'
+  if (/^(mil\.\s*avv\.\s*|milodiy\s*|до н\.\s*э\.\s*|около\s*|c\.\s*|about\s*|in\s*)?\d/i.test(value) && (/yil|asr|ming yillik|год|г\.|век|в\.|тыс|\byears?\b|centur|\d\s*[–-]\s*\d/i.test(value) || /\b(BC|AD|BCE|CE)\b/.test(value)) && wordCount(value) <= 8) return 'date'
   if (/^[IVXL]+(\s*[–-]\s*[IVXL]+)?\s+(asr|век|в\.)/.test(value)) return 'date'
+  if (/^\d+(st|nd|rd|th)(\s*[–-]\s*\d+(st|nd|rd|th))?\s+centur/i.test(value)) return 'date'
   if (/^\d/.test(value)) return 'number'
   const words = wordCount(value)
   if (words <= 3) return 'short'
@@ -33,7 +35,7 @@ function answerKind(text) {
 }
 
 // Teskari savol ("Qaysi tushuncha...?") faqat haqiqiy atamalar uchun: qisqa, yilsiz.
-const MNEMONIC = /hiyla|при[её]м|запомн/i
+const MNEMONIC = /hiyla|при[её]м|запомн|memory trick|remember/i
 const isTermCard = (card) => !card.front.includes('?') && !/[«»"\d]/.test(card.front) && !MNEMONIC.test(card.front) && wordCount(card.front) <= 3 && !/\d/.test(card.back)
 // Eslab qolish hiylalari kartada qoladi, lekin test savoliga aylantirilmaydi.
 const isMnemonicCard = (card) => MNEMONIC.test(card.front) || /^«.*»$/.test(card.front.trim())

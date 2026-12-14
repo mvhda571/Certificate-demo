@@ -1,10 +1,11 @@
 // Konspekt (.md) fayllari, testlar va flashcardlardan interaktiv kurs yig'adi.
 // "Tez tekshiruv" bo'limi kursda ko'rsatilmaydi — uning o'rnini mavzu testi bosadi.
-const QUICK_CHECK = ['Tez tekshiruv', 'Быстрая проверка']
+const QUICK_CHECK = ['Tez tekshiruv', 'Быстрая проверка', 'Quick check']
 
 const EXAM_TEXT = {
   uz: { midterm: 'Oraliq test', final: 'Yakuniy test', midtermScope: last => `1–${last}-mavzular`, finalScope: count => `Barcha ${count} ta mavzu` },
   ru: { midterm: 'Промежуточный тест', final: 'Итоговый тест', midtermScope: last => `темы 1–${last}`, finalScope: count => `Все темы (${count})` },
+  en: { midterm: 'Midterm test', final: 'Final test', midtermScope: last => `topics 1–${last}`, finalScope: count => `All ${count} topics` },
 }
 
 function parseFrontmatter(raw) {

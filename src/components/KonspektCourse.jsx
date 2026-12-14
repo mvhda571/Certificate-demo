@@ -6,9 +6,9 @@ import { wrongAnswers } from '../store/useMistakesStore'
 
 const STEPS = [['read', 'konspekt.stepRead', FiBookOpen], ['cards', 'konspekt.stepCards', FiLayers], ['quiz', 'konspekt.stepQuiz', FiEdit]]
 const LETTERS = ['A', 'B', 'C', 'D']
-// Rangli blokda ko'rsatiladigan bo'limlar (o'zbekcha va ruscha konspektlar).
-const HIGHLIGHT_SECTIONS = ['Asosiy g‘oya', 'Eslab qolish hiylasi', 'Главная идея', 'Как запомнить']
-const MNEMONIC_SECTIONS = ['Eslab qolish hiylasi', 'Как запомнить']
+// Rangli blokda ko'rsatiladigan bo'limlar (o'zbekcha, ruscha va inglizcha konspektlar).
+const HIGHLIGHT_SECTIONS = ['Asosiy g‘oya', 'Eslab qolish hiylasi', 'Главная идея', 'Как запомнить', 'Main idea', 'Memory trick']
+const MNEMONIC_SECTIONS = ['Eslab qolish hiylasi', 'Как запомнить', 'Memory trick']
 
 function Inline({ text }) {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) => part.startsWith('**') && part.endsWith('**')
@@ -105,7 +105,7 @@ export function KonspektLesson({ topic, done, isLast, midtermAfter, testSize, du
 
     <div className="mt-7">
       {step === 'read' && <><TopicText topic={topic}/><div className="mt-8 flex justify-end"><button type="button" onClick={() => setStep('cards')} className="btn-primary bg-orange-500 hover:bg-orange-600">{t('konspekt.toCards')} <FiArrowRight/></button></div></>}
-      {step === 'cards' && <><Flashcards key={topic.id} cards={topic.flashcards}/><div className="mt-8 flex justify-end"><button type="button" onClick={() => setStep('quiz')} className="btn-primary bg-orange-500 hover:bg-orange-600">{t('konspekt.toQuiz')} <FiArrowRight/></button></div></>}
+      {step === 'cards' && <>{/* Til almashganda kartalar to'plami boshqa bo'ladi — holat (joriy karta) noldan boshlanadi. */}<Flashcards key={`${topic.id}:${topic.flashcards[0]?.front || ''}`} cards={topic.flashcards}/><div className="mt-8 flex justify-end"><button type="button" onClick={() => setStep('quiz')} className="btn-primary bg-orange-500 hover:bg-orange-600">{t('konspekt.toQuiz')} <FiArrowRight/></button></div></>}
       {step === 'quiz' && <div className="rounded-3xl border border-orange-200 bg-orange-50/60 p-6 dark:border-orange-500/20 dark:bg-orange-500/5 sm:p-8">
         <p className="eyebrow text-orange-600">{t('konspekt.stepQuiz')}</p>
         <h3 className="mt-2 text-2xl font-black">{topic.title}</h3>
