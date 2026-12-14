@@ -14,7 +14,8 @@
     "api:mock": "node server/mock-test-api.mjs",
     "mock:groq": "node scripts/mock-groq.mjs",
     "tutor:ask": "node scripts/tutor-ask.mjs",
-    "catalog:rewards": "node scripts/build-reward-catalog.mjs"
+    "catalog:rewards": "node scripts/build-reward-catalog.mjs",
+    "i18n:check": "node scripts/check-locales.mjs --jsx"
   },
   "dependencies": {
     "@neon/config": "^1.14.17",
