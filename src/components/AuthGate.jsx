@@ -2,17 +2,15 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
-import { FiArrowLeft, FiArrowRight, FiCheck, FiEye, FiEyeOff, FiLock, FiMail, FiMoon, FiSun, FiUser } from 'react-icons/fi'
+import { FiArrowRight, FiEye, FiEyeOff, FiLock, FiMail, FiMoon, FiSun, FiUser } from 'react-icons/fi'
 import { useUserStore } from '../store/useUserStore'
 import { useThemeStore } from '../store/themeStore'
 import { useGoogleAuth } from '../hooks/useGoogleAuth'
 import { registerAccount, saveOnboarding, verifyAccount } from '../utils/localAccounts'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
+import { OnboardingSteps } from './OnboardingSteps'
 
-const REASONS = [['university', 'reasonUniversity'], ['bonus', 'reasonBonus'], ['check', 'reasonCheck'], ['career', 'reasonCareer'], ['other', 'reasonOther']]
-const LEVELS = [['A+', 'levelTop'], ['A', 'levelHigh'], ['B+', 'levelMid'], ['B', 'levelMid'], ['C+', 'levelBase'], ['C', 'levelBase']]
-const LANGUAGE_LEVELS = ['B1', 'B2', 'C1']
 const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '' }
 const fade = { initial: { opacity: 0, y: 12 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: -12 }, transition: { duration: 0.22 } }
 
@@ -108,56 +106,6 @@ function AuthForm({ onSignedIn }) {
   </div>
 }
 
-function ChoiceButton({ selected, onClick, children }) {
-  return <button type="button" onClick={onClick} aria-pressed={selected} className={`flex w-full items-center justify-between gap-3 rounded-2xl border-2 px-4 py-3.5 text-left text-sm font-semibold transition ${selected ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'border-slate-200 hover:border-slate-300 dark:border-slate-700 dark:hover:border-slate-600'}`}>
-    {children}<span className={`grid h-5 w-5 shrink-0 place-items-center rounded-full border-2 ${selected ? 'border-emerald-500 bg-emerald-500 text-white' : 'border-slate-300 dark:border-slate-600'}`}>{selected && <FiCheck className="h-3 w-3"/>}</span>
-  </button>
-}
-
-function LevelButton({ value, hint, selected, onClick }) {
-  return <button type="button" onClick={onClick} aria-pressed={selected} className={`rounded-2xl border-2 p-3 text-center transition ${selected ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10' : 'border-slate-200 hover:border-slate-300 dark:border-slate-700 dark:hover:border-slate-600'}`}>
-    <b className={`block text-2xl font-black ${selected ? 'text-emerald-600 dark:text-emerald-300' : ''}`}>{value}</b>{hint && <span className="mt-1 block text-[11px] leading-4 text-slate-500">{hint}</span>}
-  </button>
-}
-
-function Onboarding({ name, onComplete }) {
-  const { t } = useTranslation()
-  const [step, setStep] = useState(0)
-  const [reason, setReason] = useState('')
-  const [reasonNote, setReasonNote] = useState('')
-  const [level, setLevel] = useState('')
-  const canContinue = step === 0 ? reason && (reason !== 'other' || reasonNote.trim()) : Boolean(level)
-
-  const next = () => {
-    if (!canContinue) return
-    if (step === 0) setStep(1)
-    else onComplete({ prepReason: reason, prepReasonNote: reason === 'other' ? reasonNote.trim() : '', targetGrade: level })
-  }
-
-  return <div className="w-full max-w-xl rounded-[32px] border border-slate-200 bg-white p-6 text-slate-950 shadow-2xl dark:border-white/10 dark:bg-slate-900 dark:text-white sm:p-10">
-    <div className="flex items-center justify-between gap-3 text-xs font-bold text-slate-500"><span>{name} 👋</span><span>{t('auth.step', { current: step + 1, total: 2 })}</span></div>
-    <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-emerald-500 transition-all duration-300" style={{ width: `${(step + 1) * 50}%` }}/></div>
-    <AnimatePresence mode="wait">
-      <motion.div key={step} {...fade}>
-        <h2 className="mt-8 text-2xl font-black leading-tight sm:text-3xl">{step === 0 ? t('auth.q1Title') : t('auth.q2Title')}</h2>
-        <p className="mt-2 text-sm text-slate-500">{step === 0 ? t('auth.q1Hint') : t('auth.q2Hint')}</p>
-        {step === 0 ? <div className="mt-6 space-y-3">
-          {REASONS.map(([key, label]) => <ChoiceButton key={key} selected={reason === key} onClick={() => setReason(key)}>{t(`auth.${label}`)}</ChoiceButton>)}
-          {reason === 'other' && <textarea autoFocus rows={3} value={reasonNote} onChange={(event) => setReasonNote(event.target.value)} className="form-input resize-none" placeholder={t('auth.reasonOtherPh')}/>}
-        </div> : <div className="mt-6">
-          <div className="grid grid-cols-3 gap-3">{LEVELS.map(([value, hint]) => <LevelButton key={value} value={value} hint={t(`auth.${hint}`)} selected={level === value} onClick={() => setLevel(value)}/>)}</div>
-          <p className="mb-3 mt-6 text-xs font-bold uppercase tracking-wider text-slate-400">{t('auth.languageLevels')}</p>
-          <div className="grid grid-cols-3 gap-3">{LANGUAGE_LEVELS.map((value) => <LevelButton key={value} value={value} selected={level === value} onClick={() => setLevel(value)}/>)}</div>
-        </div>}
-      </motion.div>
-    </AnimatePresence>
-    <div className="mt-8 flex gap-3">
-      {step === 1 && <button type="button" onClick={() => setStep(0)} className="flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-white"><FiArrowLeft/> {t('auth.back')}</button>}
-      <button type="button" onClick={next} disabled={!canContinue} className="btn-primary flex-1 disabled:cursor-not-allowed disabled:bg-slate-300 dark:disabled:bg-slate-700">{step === 0 ? t('auth.next') : t('auth.finish')} <FiArrowRight/></button>
-    </div>
-  </div>
-}
-
 function Welcome({ account, returning, onStart }) {
   const { t } = useTranslation()
   return <div className="w-full max-w-lg rounded-[32px] border border-slate-200 bg-white p-8 text-center text-slate-950 shadow-2xl dark:border-white/10 dark:bg-slate-900 dark:text-white sm:p-12">
@@ -205,7 +153,7 @@ export function AuthGate() {
       <AnimatePresence mode="wait">
         <motion.div key={stage} {...fade} className="flex w-full justify-center">
           {stage === 'auth' && <AuthForm onSignedIn={handleSignedIn}/>}
-          {stage === 'onboarding' && <Onboarding name={account.firstName} onComplete={handleOnboarded}/>}
+          {stage === 'onboarding' && <OnboardingSteps name={account.firstName} onComplete={handleOnboarded}/>}
           {stage === 'welcome' && <Welcome account={account} returning={returning} onStart={enterApp}/>}
         </motion.div>
       </AnimatePresence>
