@@ -60,9 +60,17 @@ export function loadTranslation(course, lang) {
   return { files, quiz: readJson(join(dir, 'quiz.json'), { topics: {} }), exams: readJson(join(dir, 'exams.json'), { midterm: [], final: [] }), flashcards: readJson(join(dir, 'flashcards.json'), {}) };
 }
 
+// Ixcham JSON: har savol yoki karta alohida qatorda (tarjimon uchun qulay, git diff ham o'qiladi).
+const listLines = (items) => `[\n${items.map((item) => `  ${JSON.stringify(item)}`).join(',\n')}\n ]`;
+const groupLines = (groups) => `{\n${Object.entries(groups).map(([key, items]) => ` ${JSON.stringify(key)}: ${listLines(items)}`).join(',\n')}\n}`;
+
 export function toBundle({ files, quiz, exams, flashcards }) {
   const parts = Object.entries(files).map(([name, text]) => `@@@ file ${name}\n${text.replace(/\r\n/g, '\n').trimEnd()}\n`);
-  parts.push(`@@@ quiz\n${JSON.stringify(quiz, null, 1)}\n`, `@@@ exams\n${JSON.stringify(exams, null, 1)}\n`, `@@@ flashcards\n${JSON.stringify(flashcards, null, 1)}\n`);
+  parts.push(
+    `@@@ quiz\n{"topics": ${groupLines(quiz.topics || {})}}\n`,
+    `@@@ exams\n${groupLines({ midterm: exams.midterm || [], final: exams.final || [] })}\n`,
+    `@@@ flashcards\n${groupLines(flashcards)}\n`,
+  );
   return parts.join('\n');
 }
 
@@ -176,9 +184,9 @@ function writeTranslation(course, lang, data) {
   const dir = join(ROOT, course, lang);
   mkdirSync(dir, { recursive: true });
   for (const [name, text] of Object.entries(data.files)) writeFileSync(join(dir, name), text);
-  writeFileSync(join(dir, 'quiz.json'), `${JSON.stringify(data.quiz, null, 2)}\n`);
-  writeFileSync(join(dir, 'exams.json'), `${JSON.stringify(data.exams, null, 2)}\n`);
-  writeFileSync(join(dir, 'flashcards.json'), `${JSON.stringify(data.flashcards, null, 2)}\n`);
+  writeFileSync(join(dir, 'quiz.json'), `{"topics": ${groupLines(data.quiz.topics)}}\n`);
+  writeFileSync(join(dir, 'exams.json'), `${groupLines(data.exams)}\n`);
+  writeFileSync(join(dir, 'flashcards.json'), `${groupLines(data.flashcards)}\n`);
   writeFileSync(join(dir, 'index.js'), `// ${course}: ${LANG_NAMES[lang]} — konspektlar, testlar va flesh-kartalar (scripts/translate-konspekt.mjs).
 import quiz from './quiz.json'
 import exams from './exams.json'
