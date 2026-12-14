@@ -10,6 +10,23 @@
   # AI Tutor konspekt qidiruvi uchun .md fayllar funksiya bilan birga yuklanadi.
   included_files = ["src/data/konspekt/**"]
 
+# Xavfsizlik headerlari. CSP manbalari:
+#  - accounts.google.com/gsi — Google bilan kirish (skript, uslub, iframe, profil rasmlari googleusercontent);
+#  - wss://*.neon.tech — Neon Realtime (VITE_NEON_REALTIME_URL, masalan wss://live.neon.tech/...);
+#  - KaTeX shriftlari Vite bundle'ida ('self'), kichiklari data: URL bo'lib inline qilinadi;
+#  - data:/blob: — AI Tutor rasmlari, ovoz yozuvi va sertifikat rasmi (html-to-image).
+# 'unsafe-inline' faqat style-src'da: React/framer-motion style atributlarini ishlatadi.
+# X-Frame-Options DENY emas, SAMEORIGIN: darslik PDF'lari (/textbooks/*.pdf) saytning o'zida iframe'da ochiladi.
+# Boshqa saytlar baribir freymlay olmaydi (frame-ancestors 'self').
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://*.googleusercontent.com https://accounts.google.com https://*.gstatic.com; font-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/ wss://*.neon.tech https://*.neon.tech; frame-src 'self' https://accounts.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com; frame-ancestors 'self'"
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "microphone=(self), camera=(), geolocation=(), payment=()"
+
 # /api/* — faqat funksiyalar (netlify/functions/*, config.path). Topilmagan API yo'li SPA'ga ketmasin.
 [[redirects]]
   from = "/api/*"
