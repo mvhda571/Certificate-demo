@@ -31,7 +31,7 @@ import { compressImage, ImageCompressError } from '../utils/imageCompress'
 import { stopSpeaking } from '../utils/speech'
 import { subjectEmoji } from '../utils/tutorSubjects'
 import { normalizeTutorMarkdown } from '../utils/tutorMarkdown'
-import { tutorAuthHeaders } from '../utils/tutorIdentity'
+import { useUserStore } from '../store/useUserStore'
 import 'katex/dist/katex.min.css'
 import './TutorPage.css'
 
@@ -215,6 +215,8 @@ export function TutorPage() {
   const [composerError, setComposerError] = useState('')
   // Kunlik limit: { limit, remaining, resetAt, unlimited } — server qaytaradi.
   const [quota, setQuota] = useState(null)
+  // Sessiya tugagan bo'lsa server 401 qaytaradi — qayta kirishni taklif qilamiz.
+  const [authRequired, setAuthRequired] = useState(false)
   const streamRef = useRef(null)
   const transcribeAbortRef = useRef(null)
   const rootRef = useRef(null)
@@ -242,8 +244,11 @@ export function TutorPage() {
   }, [])
 
   const refreshQuota = useCallback(() => {
-    fetch('/api/tutor', { headers: tutorAuthHeaders() })
-      .then((response) => (response.ok ? response.json() : null))
+    fetch('/api/tutor', { credentials: 'same-origin' })
+      .then((response) => {
+        if (response.status === 401) setAuthRequired(true)
+        return response.ok ? response.json() : null
+      })
       .then((data) => { if (data?.quota) setQuota(data.quota) })
       .catch(() => {})
   }, [])
@@ -297,7 +302,8 @@ export function TutorPage() {
       form.append('file', blob, `voice.${extension}`)
       // IELTS Speaking javoblari doim ingliz tilida.
       form.append('language', speakingMode ? 'en' : (i18n.language || 'uz').slice(0, 2))
-      const response = await fetch('/api/transcribe', { method: 'POST', body: form, signal: controller.signal })
+      const response = await fetch('/api/transcribe', { method: 'POST', body: form, credentials: 'same-origin', signal: controller.signal })
+      if (response.status === 401) setAuthRequired(true)
       const data = await response.json().catch(() => ({}))
       if (!response.ok) throw new Error(typeof data.error === 'string' ? data.error : t('tutor.voice.failed'))
       const text = String(data.text || '').trim()
@@ -409,7 +415,8 @@ export function TutorPage() {
     try {
       const response = await fetch('/api/tutor', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/x-ndjson', ...tutorAuthHeaders() },
+        headers: { 'Content-Type': 'application/json', Accept: 'application/x-ndjson' },
+        credentials: 'same-origin',
         body: JSON.stringify({
           messages: history,
           subject: conversation.subject,
@@ -419,6 +426,10 @@ export function TutorPage() {
         }),
         signal: controller.signal,
       })
+      if (response.status === 401) {
+        setAuthRequired(true)
+        throw new Error(t('tutor.auth.required'))
+      }
       if (!response.ok) {
         let message = t('tutor.serverError', { status: response.status })
         try {
@@ -535,7 +546,7 @@ export function TutorPage() {
     onNew: startNewConversation,
   }
   const busyComposer = recorder.recording || transcribing
-  const quotaExhausted = Boolean(quota && !quota.unlimited && quota.remaining <= 0)
+  const quotaExhausted = authRequired || Boolean(quota && !quota.unlimited && quota.remaining <= 0)
   const quotaLow = Boolean(quota && !quota.unlimited && quota.remaining < 3)
   const canSend = (input.trim() || pendingImages.length) && !sending && !preparingImages && !busyComposer && !quotaExhausted
   const chipClass = 'inline-flex items-center gap-1 rounded-full py-1 pl-2.5 pr-1 text-xs font-medium'
@@ -627,7 +638,13 @@ export function TutorPage() {
               hidden
               onChange={(event) => { addImageFiles(event.target.files); event.target.value = '' }}
             />
-            {quotaExhausted && (
+            {authRequired && (
+              <div role="status" className="mb-2 flex flex-col gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5 text-xs text-emerald-900 sm:flex-row sm:items-center dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-100">
+                <span className="flex-1"><b className="block text-sm">{t('tutor.auth.required')}</b>{t('tutor.auth.hint')}</span>
+                <button type="button" onClick={() => useUserStore.getState().setUnauthenticated()} className="btn-primary shrink-0 px-4 py-2 text-xs">{t('tutor.auth.login')}</button>
+              </div>
+            )}
+            {quotaExhausted && !authRequired && (
               <p role="status" className="mb-2 flex items-start gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs font-medium text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200">
                 <FiAlertTriangle aria-hidden="true" className="mt-0.5 h-3.5 w-3.5 shrink-0" />
                 {t('tutor.quota.exhausted')}

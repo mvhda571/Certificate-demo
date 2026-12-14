@@ -134,12 +134,19 @@ export async function getQuota(student) {
   return describe(result.count, now, false, result.storage);
 }
 
+const accountStudent = (account) => ({
+  id: `u:${account.id}`,
+  kind: 'account',
+  email: String(account.email || '').toLowerCase(),
+  emailVerified: Boolean(account.email_verified_at),
+});
+
 export async function getAccountQuotas(accounts) {
   const now = Date.now();
   const client = activeStore();
   if (!client) {
     return accounts.map((account) => {
-      const student = { id: `u:${account.id}`, kind: 'account', email: account.email || '' };
+      const student = accountStudent(account);
       const unlimited = isUnlimited(student);
       return {
         available: false,
@@ -153,10 +160,10 @@ export async function getAccountQuotas(accounts) {
     });
   }
 
-  const records = accounts.map((account) => ({
-    student: { id: `u:${account.id}`, kind: 'account', email: account.email || '' },
-    unlimited: isUnlimited({ id: `u:${account.id}`, kind: 'account', email: account.email || '' }),
-  }));
+  const records = accounts.map((account) => {
+    const student = accountStudent(account);
+    return { student, unlimited: isUnlimited(student) };
+  });
   const limitedIndexes = records
     .map((record, index) => record.unlimited ? -1 : index)
     .filter((index) => index >= 0);
@@ -201,6 +208,35 @@ export async function reserveQuestion(student) {
   return {
     allowed: true,
     quota: describe(result.count, now, false, result.storage),
+    release: async () => {
+      if (released) return;
+      released = true;
+      await decrement(key, result.storage);
+    },
+  };
+}
+
+// Ovozni matnga aylantirish uchun alohida kunlik limit (Whisper so'rovlari ham pullik/limitli).
+export function transcribeDailyLimit() {
+  const value = Number.parseInt(process.env.TRANSCRIBE_DAILY_LIMIT, 10);
+  return Number.isFinite(value) && value > 0 ? value : 20;
+}
+
+export async function reserveTranscription(student) {
+  const now = Date.now();
+  const limit = transcribeDailyLimit();
+  if (isUnlimited(student)) return { allowed: true, limit, remaining: null, release: async () => {} };
+  const key = `transcribe:${student.id}:${tashkentDay(now)}`;
+  const result = await increment(key);
+  if (result.count > limit) {
+    await decrement(key, result.storage);
+    return { allowed: false, limit, remaining: 0, resetAt: nextReset(now), release: async () => {} };
+  }
+  let released = false;
+  return {
+    allowed: true,
+    limit,
+    remaining: limit - result.count,
     release: async () => {
       if (released) return;
       released = true;

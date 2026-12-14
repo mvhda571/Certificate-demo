@@ -5,12 +5,24 @@ export function jsonResponse(status, payload) {
   });
 }
 
+// Adapter (Vercel) ishonchli manbadan olgan IP'ni shu yerda saqlaydi — sarlavha orqali soxtalashtirib bo'lmaydi.
+const trustedClientIps = new WeakMap();
+
+export function setTrustedClientIp(request, ip) {
+  if (ip) trustedClientIps.set(request, String(ip));
+}
+
 export function getClientIp(request) {
-  // Netlify haqiqiy mijoz IP'sini x-nf-client-connection-ip sarlavhasida beradi.
+  // Netlify haqiqiy mijoz IP'sini x-nf-client-connection-ip sarlavhasida beradi (mijoz uni almashtira olmaydi).
+  // x-forwarded-for ga bu yerda ishonmaymiz: Netlify'da uni mijozning o'zi yozib yuborishi mumkin.
   return request.headers.get('x-nf-client-connection-ip')
-    || request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()
-    || request.headers.get('x-real-ip')
+    || trustedClientIps.get(request)
     || 'unknown';
+}
+
+export function isSameOrigin(request) {
+  const origin = request.headers.get('origin');
+  return Boolean(origin) && origin === new URL(request.url).origin;
 }
 
 // Oddiy xotiradagi limit: har bir IP uchun windowMs ichida ko'pi bilan `limit` ta so'rov.

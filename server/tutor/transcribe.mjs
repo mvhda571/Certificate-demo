@@ -1,4 +1,6 @@
-import { createRateLimiter, getClientIp, groqBaseUrl, jsonResponse, retryAfterSeconds } from './http.mjs';
+import { createRateLimiter, groqBaseUrl, isSameOrigin, jsonResponse, retryAfterSeconds } from './http.mjs';
+import { identifyStudent } from './identity.mjs';
+import { reserveTranscription } from './quota.mjs';
 
 // 60 soniyalik ovoz (webm/opus) odatda < 1 MB; Vercel funksiyasi tanasi 4.5 MB bilan cheklangan.
 const MAX_AUDIO_BYTES = 4 * 1024 * 1024;
@@ -10,11 +12,24 @@ export async function handleTranscribeRequest(request) {
   if (request.method !== 'POST') {
     return jsonResponse(405, { error: 'Faqat POST so‘rovlari qabul qilinadi.' });
   }
+  if (!isSameOrigin(request)) {
+    return jsonResponse(403, { error: 'So‘rov boshqa saytdan yuborilgan.', code: 'origin_not_allowed' });
+  }
+  let student;
+  try {
+    student = await identifyStudent(request);
+  } catch (error) {
+    console.error('[transcribe] session check failed:', error?.message || error);
+    return jsonResponse(503, { error: 'Akkauntni tekshirib bo‘lmadi. Birozdan so‘ng urinib ko‘ring.' });
+  }
+  if (!student) {
+    return jsonResponse(401, { error: 'Ovozli savol uchun tizimga kiring.', code: 'unauthenticated' });
+  }
   const declaredSize = Number(request.headers.get('content-length') || 0);
   if (declaredSize > MAX_AUDIO_BYTES + 64 * 1024) {
     return jsonResponse(413, { error: 'Ovozli xabar juda katta. 60 soniyagacha yozing.' });
   }
-  if (overRateLimit(getClientIp(request))) {
+  if (overRateLimit(student.id)) {
     return jsonResponse(429, { error: 'Ovozli so‘rovlar limiti tugadi. 10 daqiqadan keyin urinib ko‘ring.' });
   }
 
@@ -40,6 +55,17 @@ export async function handleTranscribeRequest(request) {
     return jsonResponse(503, { error: 'AI xizmati sozlanmagan: serverda GROQ_API_KEY qiymatini kiriting.' });
   }
 
+  let reservation;
+  try {
+    reservation = await reserveTranscription(student);
+  } catch (error) {
+    console.error('[transcribe] quota failed:', error);
+    return jsonResponse(503, { error: 'Ovozli so‘rovlar limitini tekshirib bo‘lmadi.' });
+  }
+  if (!reservation.allowed) {
+    return jsonResponse(429, { error: 'Bugungi ovozli so‘rovlar tugadi. Savolni yozib yuboring yoki ertaga urinib ko‘ring.', code: 'daily_limit', limit: reservation.limit });
+  }
+
   const language = String(form.get('language') || '');
   const model = process.env.GROQ_TRANSCRIBE_MODEL || 'whisper-large-v3-turbo';
   const upstreamForm = new FormData();
@@ -59,6 +85,7 @@ export async function handleTranscribeRequest(request) {
     if (!upstream.ok) {
       const details = (await upstream.text().catch(() => '')).slice(0, 300);
       console.warn(`[transcribe] Groq failed (${model}, ${upstream.status}): ${details}`);
+      await reservation.release();
       if (upstream.status === 429) {
         return jsonResponse(429, { error: `Ovozni matnga aylantirish limiti tugadi. ${retryAfterSeconds(details, upstream.headers)} soniyadan keyin urinib ko‘ring.` });
       }
@@ -69,6 +96,7 @@ export async function handleTranscribeRequest(request) {
     console.info(`[transcribe] model=${model} language=${language || 'auto'} bytes=${file.size} chars=${text.length}`);
     return jsonResponse(200, { text });
   } catch (error) {
+    await reservation.release();
     if (error.name === 'AbortError') return new Response(null, { status: 499 });
     console.error('[transcribe] request failed:', error);
     return jsonResponse(502, { error: 'Ovozni matnga aylantirish xizmatiga ulanib bo‘lmadi.' });

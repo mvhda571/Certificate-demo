@@ -25,9 +25,9 @@ if (model) process.env.GROQ_MODEL = model;
 const started = Date.now();
 const response = await handleTutorRequest(new Request('http://localhost/api/tutor', {
   method: 'POST',
-  headers: { 'Content-Type': 'application/json', 'x-forwarded-for': `cli-${process.pid}` },
+  headers: { 'Content-Type': 'application/json' },
   body: JSON.stringify({ messages: [{ role: 'user', content: question }], subject: 'general', webSearch }),
-}));
+}), { student: { id: `cli:${process.pid}`, kind: 'cli', email: '', emailVerified: false } });
 if (!response.ok) {
   console.log(`HTTP ${response.status}`, await response.text());
   process.exit(1);
