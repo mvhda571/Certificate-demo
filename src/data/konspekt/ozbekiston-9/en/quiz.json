@@ -1,0 +1,197 @@
+{"topics": {
+ "1": [
+  {"q":"How many independent Uzbek states were there in Central Asia in the mid-19th century?","o":["Two","Three","Four","One"],"a":1,"e":"The Emirate of Bukhara, the Khanate of Khiva, the Khanate of Kokand."},
+  {"q":"Where was the Khanate of Khiva located?","o":["In the Fergana Valley","In the Zarafshan oasis","On the lower Amu Darya","In the Tashkent oasis"],"a":2,"e":"The Khorezm oasis, capital — Khiva."},
+  {"q":"What was the population of the Emirate of Bukhara?","o":["500,000","10 million","5 million","~2 million"],"a":3,"e":"Uzbeks, Tajiks, Turkmens and others."}
+ ],
+ "2": [
+  {"q":"What was the chief minister called in the Khanate of Khiva?","o":["Mehtar","Qushbegi","Mingboshi","Dodxoh"],"a":0,"e":"\"Q-M-M\": qushbegi, mehtar, mingboshi."},
+  {"q":"Who was chief minister and commander-in-chief in the Khanate of Kokand?","o":["Qushbegi","Mingboshi","Parvonachi","Otaliq"],"a":1,"e":"The mingboshi ran the executive power."},
+  {"q":"Under what law were the courts of the khanates run?","o":["Russian law","Customary law","Sharia","The Napoleonic Code"],"a":2,"e":"Qazis ruled according to Sharia."}
+ ],
+ "3": [
+  {"q":"What was land belonging to mosques and madrasas called?","o":["Amlok","Mulk","Tanho","Waqf"],"a":3,"e":"\"A-M-W\": amlok, mulk, waqf."},
+  {"q":"The main tax in the khanates?","o":["Kharaj","Zakat","Tanobona","Jizya"],"a":0,"e":"The kharaj — 1/5–2/5 of the harvest."},
+  {"q":"Which country was the khanates' largest trading partner?","o":["Iran","Russia","China","Britain"],"a":1,"e":"Cotton, silk and karakul in exchange for metal, chintz and sugar."}
+ ],
+ "4": [
+  {"q":"Who wrote the history of Khorezm for 1812–1872?","o":["Munis","Ahmad Donish","Ogahiy","Muhammad Yunus"],"a":2,"e":"Ogahiy (1809–1874)."},
+  {"q":"Which Bukharan scholar went to Russia and called for reform?","o":["Nodira","Uvaysiy","Munis","Ahmad Donish"],"a":3,"e":"He was in Russia in 1857 and 1865."},
+  {"q":"The largest madrasa in Khiva?","o":["The Muhammad Aminkhan Madrasa","The Allakulikhan Madrasa","The Mir-i Arab Madrasa","The Islomxo‘ja Madrasa"],"a":0,"e":"Built in 1851–1855."}
+ ],
+ "5": [
+  {"q":"The main economic reason for Russia's conquest?","o":["Gold mines","The need for raw cotton and a market","Oil reserves","Access to the sea"],"a":1,"e":"The American Civil War worsened the cotton shortage."},
+  {"q":"When was Aq-Masjid taken?","o":["1847","1864","1853","1865"],"a":2,"e":"By Perovsky."},
+  {"q":"The years of the third stage of the conquest?","o":["1847–1865","1865–1868","1868–1873","1873–1879"],"a":3,"e":"Khiva and Kokand, the Turkmen lands."}
+ ],
+ "6": [
+  {"q":"When was Tashkent captured?","o":["17 June 1865","1 October 1864","9 May 1865","8 May 1866"],"a":0,"e":"Under Chernyayev."},
+  {"q":"The Kokand commander killed defending Tashkent?","o":["Hakimxo‘ja","Alimqul","Solihbek dodxoh","Abulqosim eshon"],"a":1,"e":"Killed on 9 May 1865."},
+  {"q":"The Russian general who captured Tashkent?","o":["Kaufmann","Skobelev","M. Chernyayev","Romanovsky"],"a":2,"e":"He then became military governor of the Turkestan Region."}
+ ],
+ "7": [
+  {"q":"When was the Turkestan Governorate-General created?","o":["1865","1868","1886","1867"],"a":3,"e":"Centre — Tashkent."},
+  {"q":"The first governor-general of Turkestan?","o":["K. P. von Kaufmann","M. Chernyayev","Rosenbach","Dukhovskoy"],"a":0,"e":"In 1867–1881."},
+  {"q":"What did local people call Kaufmann?","o":["\"The White Tsar\"","\"The Half-Tsar\"","\"The Iron General\"","\"The Black Emir\""],"a":1,"e":"He could even declare war and make peace."}
+ ],
+ "8": [
+  {"q":"When was the battle of Erjar?","o":["17 June 1865","1 May 1868","8 May 1866","18 October 1866"],"a":2,"e":"Emir Muzaffar's army was defeated."},
+  {"q":"When was Jizzakh taken?","o":["1865","1868","1873","18 October 1866"],"a":3,"e":"After two days and nights of fighting."},
+  {"q":"Which region was created on the lands conquered in 1864–1866?","o":["The Syr Darya Region","The Fergana Region","The Samarkand Region","The Semirechye Region"],"a":0,"e":"It then became part of the governorate-general."}
+ ],
+ "9": [
+  {"q":"When did Bukhara become a Russian protectorate?","o":["1866","23 June 1868","1873","1876"],"a":1,"e":"The treaty between Kaufmann and Emir Muzaffar."},
+  {"q":"What indemnity did Bukhara pay under the 1868 treaty?","o":["2.2 million roubles","1 million roubles","500,000 roubles","100,000 roubles"],"a":2,"e":"Khiva paid 2.2 million roubles."},
+  {"q":"What is a protectorate?","o":["A fully independent state","A province of an empire","A military alliance","A dependent state whose foreign policy is controlled by another state"],"a":3,"e":"The state remains independent only in name."}
+ ],
+ "10": [
+  {"q":"When was the Gandimiyan Treaty signed?","o":["12 August 1873","23 June 1868","19 February 1876","May 1873"],"a":0,"e":"Khiva became a Russian protectorate."},
+  {"q":"The Khivan khan who signed the Gandimiyan Treaty?","o":["Said Abdullakhan","Muhammad Rahimkhan II","Asfandiyorkhan","Said Muhammadkhan"],"a":1,"e":"His pen name was Feruz."},
+  {"q":"Which territory passed to Russia under the Gandimiyan Treaty?","o":["All of Khorezm","The left bank of the Amu Darya","The right bank of the Amu Darya","The Merv oasis"],"a":2,"e":"The Amu Darya Department was created."}
+ ],
+ "11": [
+  {"q":"When was the Khanate of Kokand abolished?","o":["1875","1868","1882","19 February 1876"],"a":3,"e":"The Fergana Region was created in its place."},
+  {"q":"The leader of the 1875 Kokand uprising?","o":["Po‘latxon (Mulla Is’hoq)","Khudoyarkhan","Nasriddinbek","Alimqul"],"a":0,"e":"Executed in Margilan."},
+  {"q":"The Russian general who crushed the Kokand uprising?","o":["Chernyayev","Skobelev","Perovsky","Ivanov"],"a":1,"e":"The first military governor of the Fergana Region."}
+ ],
+ "12": [
+  {"q":"The main law on the administration of Turkestan?","o":["The 1865 Provisional Regulations","The 1877 City Regulations","The 1886 Regulations","The 1916 decree"],"a":2,"e":"\"Regulations on the Administration of the Turkestan Krai\"."},
+  {"q":"Who ran an uyezd?","o":["The mingboshi","An elder","A qazi","The uyezd chief (a Russian officer)"],"a":3,"e":"Only Russian officers held senior posts."},
+  {"q":"When were the \"City Regulations\" introduced in Tashkent?","o":["1877","1867","1886","1892"],"a":0,"e":"The city came to be run by a Duma."}
+ ],
+ "13": [
+  {"q":"Whose property was land declared to be under the 1886 Regulations?","o":["The peasants'","The state's","Waqf","The beks'"],"a":1,"e":"Peasants became hereditary users."},
+  {"q":"When and where was the first Russian settlement in Turkestan?","o":["1865, Tashkent","1868, Samarkand","1875, Auliye-Ata","1886, Fergana"],"a":2,"e":"19 Russian villages appeared in 1875–1890."},
+  {"q":"How many Russian villages appeared in 1875–1890?","o":["5","100","50","19"],"a":3,"e":"1,300 families were resettled."}
+ ],
+ "14": [
+  {"q":"Which court served the nomadic population?","o":["The biys' court","The qazis' court","A district court","A military court"],"a":0,"e":"\"Qazi — settled, Biy — nomads\"."},
+  {"q":"Which judicial bodies were created in 1898?","o":["Qazi courts","District courts and the Tashkent Judicial Chamber","Biy courts","Military court commissions"],"a":1,"e":"The regional courts were abolished."},
+  {"q":"In which years was Turkestan under extraordinary protection?","o":["1865–1876","1876–1886","1892–1916","1917–1920"],"a":2,"e":"From 1892 those who resisted went to a military field court."}
+ ],
+ "15": [
+  {"q":"From what year was American cotton sown in Turkestan?","o":["1865","1905","1913","1884"],"a":3,"e":"Turkestan became a cotton raw-material base."},
+  {"q":"When was the Orenburg–Tashkent railway built?","o":["1905","1888","1899","1913"],"a":0,"e":"Turkestan was directly linked to central Russia."},
+  {"q":"When did the first train reach Samarkand?","o":["1880","1888","1899","1905"],"a":1,"e":"Via the Transcaspian Railway."}
+ ],
+ "16": [
+  {"q":"The leader of the 1878 uprising in Mingtepa?","o":["Darvishxon","Dukchi eshon","Yetimxon","Po‘latxon"],"a":2,"e":"Mingtepa is now Marhamat district."},
+  {"q":"The leader of the 1885 Andijan uprising?","o":["Yetimxon","Vose","Nazirxo‘ja","Darvishxon"],"a":3,"e":"\"Darvishxon — 1885 — Andijan\"."},
+  {"q":"The main causes of the national liberation movements?","o":["Colonial oppression, heavy taxes, seizure of land","Religious conflicts","Wars between khans","Natural disasters"],"a":0,"e":"Also contempt for national and religious values."}
+ ],
+ "17": [
+  {"q":"When did the Cholera Riot begin?","o":["17 May 1898","24 June 1892","13 July 1916","18 June 1892"],"a":1,"e":"In Tashkent."},
+  {"q":"The Cholera Riot's other name?","o":["\"The rear-labour uprising\"","\"Dukchi eshon's uprising\"","\"The Toshotar (stone-throwing) incident\"","\"The Kolesov episode\""],"a":2,"e":"Because the rebels threw stones."},
+  {"q":"The head of the Old City administration beaten by the rebels?","o":["Kaufmann","Dukhovskoy","Chernyayev","Putintsev"],"a":3,"e":"The administration building was wrecked."}
+ ],
+ "18": [
+  {"q":"The leader of the Andijan uprising?","o":["Dukchi eshon (Muhammad Ali)","Darvishxon","Yetimxon","Nazirxo‘ja eshon"],"a":0,"e":"Nicknamed \"Dukchi\" because he made spindles as a young man."},
+  {"q":"When was the Andijan uprising?","o":["June 1892","May 1898","Summer 1885","July 1916"],"a":1,"e":"On the night of 17–18 May."},
+  {"q":"Which village was razed after the Andijan uprising?","o":["Baxshitepa","Niyozbek","Mingtepa","Gandimiyan"],"a":2,"e":"A Russian village was built in its place."}
+ ],
+ "19": [
+  {"q":"One of the main reasons the uprisings failed?","o":["The people did not support them","The leaders' betrayal","Foreign intervention","Disunity and the gap in weapons"],"a":3,"e":"\"D-W-O\": disunity, weapons gap, weak organisation."},
+  {"q":"Which path did progressive intellectuals choose after the uprisings failed?","o":["Enlightenment and reform (Jadidism)","Armed struggle","Emigration","Joining Russia"],"a":0,"e":"The Jadid movement took shape."},
+  {"q":"Which movement did the late-19th-century uprisings prepare the ground for?","o":["The Kolesov episode","The 1916 nationwide uprising","The Crimean War","The Opium Wars"],"a":1,"e":"They showed the people's will to freedom."}
+ ],
+ "20": [
+  {"q":"The leader of the 1855 Karakalpak uprising?","o":["Oydo‘stbiy","Bobo Go‘klan","Ernazarbiy (Ernazar Olako‘z)","Berdaq"],"a":2,"e":"From the Qo‘ldovli tribe."},
+  {"q":"The Khivan khan who crushed the 1855 uprising?","o":["Muhammad Aminkhan","Feruz","Asfandiyorkhan","Said Muhammadkhan"],"a":3,"e":"Sent a large army in 1856."},
+  {"q":"Where did the Karakalpaks mainly live?","o":["In the Amu Darya delta","In the Fergana Valley","In the Zarafshan oasis","In the Tashkent oasis"],"a":0,"e":"South of the Aral Sea."}
+ ],
+ "21": [
+  {"q":"The leader of the Karakalpak uprising that lasted almost 10 years?","o":["Ernazarbiy","Bobo Go‘klan","Oydo‘stbiy","Matyoqub Pishiq"],"a":1,"e":"1881–1891, in the Biybozor and Nukus volosts."},
+  {"q":"Which tax did Russian officials introduce in the Amu Darya Department?","o":["Kharaj","Solg‘ut","The kibitka (household) tax","Tanobona"],"a":2,"e":"Collected from 1873."},
+  {"q":"How many general schools were there in the Karakalpak lands in 1914?","o":["100","40","20","4"],"a":3,"e":"200 pupils studied in them."}
+ ],
+ "22": [
+  {"q":"Which town was the centre of the Amu Darya Department?","o":["Petro-Alexandrovsk (To‘rtko‘l)","Nukus","Chimbay","Khiva"],"a":0,"e":"\"P-T\"."},
+  {"q":"When was the Amu Darya Department created?","o":["1868","1873","1887","1867"],"a":1,"e":"Under the Gandimiyan Treaty."},
+  {"q":"When was the Amu Darya Flotilla founded?","o":["1873","1875","1887","1909"],"a":2,"e":"Russian military and merchant ships."}
+ ],
+ "23": [
+  {"q":"The great poet of the Karakalpaks?","o":["Ajiniyoz","Kunxo‘ja","Otash Olshinboy","Berdaq"],"a":3,"e":"Berdaq (1827–1900)."},
+  {"q":"The author of \"Poetic Duel with the Girl Mengesh\"?","o":["Ajiniyoz","Berdaq","Kunxo‘ja","Jiyen Jirov"],"a":0,"e":"Pen name — Ziyo."},
+  {"q":"When was the Stone Madrasa built?","o":["1873","1841","1887","1810"],"a":1,"e":"Built by Xo‘janiyoz, the governor of Mangit."}
+ ],
+ "24": [
+  {"q":"What does the word \"jadid\" mean?","o":["Old","Free","New","Enlightened"],"a":2,"e":"\"Usuli jadid\" — the new method."},
+  {"q":"The founder of the Jadid movement?","o":["Behbudiy","Munavvar Qori","Fitrat","Ismail Gasprinsky"],"a":3,"e":"A Crimean Tatar educator."},
+  {"q":"When and where did the first Jadid school open?","o":["1884, Bakhchisaray","1893, Bukhara","1901, Tashkent","1888, Samarkand"],"a":0,"e":"Opened by Ismail Gasprinsky."}
+ ],
+ "25": [
+  {"q":"How many new-method schools were there in Turkestan in 1911?","o":["24","63","100","89"],"a":1,"e":"4,106 pupils studied in them."},
+  {"q":"The Jadids' political aim?","o":["Joining Russia","Restoring the khanate","Autonomy (national statehood)","Keeping the monarchy"],"a":2,"e":"Later — full independence."},
+  {"q":"When were the Jadid schools closed in the Emirate of Bukhara?","o":["1893","1911","1917","1913"],"a":3,"e":"About 50 Jadid schools were closed in Turkestan in 1911."}
+ ],
+ "26": [
+  {"q":"Who was called \"the father of the Central Asian Jadids\"?","o":["Mahmudxo‘ja Behbudiy","Abdulla Avloniy","Munavvar Qori","Fitrat"],"a":0,"e":"Behbudiy (1875–1919)."},
+  {"q":"The author of \"Turkiy Guliston yoxud axloq\"?","o":["Behbudiy","Abdulla Avloniy","Hamza","Cho‘lpon"],"a":1,"e":"Written in 1913."},
+  {"q":"Who led the Tashkent Jadids?","o":["Fitrat","Abdulla Qodiriy","Munavvar Qori Abdurashidxonov","Fayzulla Xo‘jayev"],"a":2,"e":"Opened a new-method school in 1901."}
+ ],
+ "27": [
+  {"q":"Which Jadid organisation was created in Tashkent in March 1917?","o":["\"Ittifoq\"","\"Turon\"","\"Young Bukharans\"","\"Shuroi Islomiya\""],"a":3,"e":"The \"Muslim Central Council\"."},
+  {"q":"When were the Jadids repressed?","o":["1937–1938","1917–1918","1920–1924","1941–1945"],"a":0,"e":"Fitrat, Qodiriy, Cho‘lpon and others."},
+  {"q":"When was Turkestan Autonomy proclaimed?","o":["March 1917","November 1917","February 1918","April 1920"],"a":1,"e":"On the Jadids' initiative."}
+ ],
+ "28": [
+  {"q":"What was declared in Turkestan in 1914?","o":["A military dictatorship","A republic","A state of extraordinary protection","Independence"],"a":2,"e":"Surveillance and punishment increased."},
+  {"q":"What price was set for cotton from 1915?","o":["The free market price","A doubled price","The world price","A fixed (unchanging) state price"],"a":3,"e":"Growers' costs were not covered."},
+  {"q":"By how much did taxes rise during the war?","o":["3–5 times","10 times","2 times","They did not rise"],"a":0,"e":"Various levies \"for military needs\" were also collected."}
+ ],
+ "29": [
+  {"q":"When was the rear-area labour decree issued?","o":["4 July 1916","25 June 1916","13 July 1916","August 1914"],"a":1,"e":"By Emperor Nicholas II."},
+  {"q":"Men of what age were to be called up under the decree?","o":["18–30","20–50","19–43","16–40"],"a":2,"e":"For rear-area work."},
+  {"q":"Where did the 1916 uprising begin first?","o":["In Jizzakh","In Tashkent","In Andijan","In Khujand"],"a":3,"e":"On 4 July."}
+ ],
+ "30": [
+  {"q":"The leaders of the Jizzakh uprising?","o":["Nazirxo‘ja eshon and Abdurahmon jevachi","Dukchi eshon and Darvishxon","Po‘latxon and Nasriddinbek","Behbudiy and Fitrat"],"a":0,"e":"The uprising began on 13 July 1916."},
+  {"q":"Who crushed the Jizzakh uprising?","o":["General Skobelev","The punitive expedition under General Ivanov","Kaufmann","Frunze"],"a":1,"e":"With artillery and machine guns."},
+  {"q":"The uyezd chief killed in Jizzakh?","o":["Putintsev","Mirzayor Xudoyorov","Colonel Rukin","Dukhovskoy"],"a":2,"e":"The elder Mirzayor Xudoyorov was killed too."}
+ ],
+ "31": [
+  {"q":"What was the character of the 1916 uprising?","o":["Religious","Class-based","A palace coup","National liberation"],"a":3,"e":"Its main force was the mass of the people."},
+  {"q":"How many people fled abroad as a result of the uprising?","o":["More than 300,000","50,000","1 million","120,000"],"a":0,"e":"Mainly Kazakhs and Kyrgyz fled to China."},
+  {"q":"What was the significance of the 1916 events?","o":["Turkestan became independent","They showed tsarism's weakness and prepared the ground for 1917","Rear-area labour was cancelled","The khanates were restored"],"a":1,"e":"Even so, more than 120,000 workers were sent behind the front."}
+ ],
+ "32": [
+  {"q":"The leader of the 1885 Baljuvon uprising?","o":["Darvishxon","Matyoqub Pishiq","Vose","Bobo Go‘klan"],"a":2,"e":"The uprising was crushed and Vose executed."},
+  {"q":"The last emir of Bukhara?","o":["Muzaffar","Abdulahad","Nasrulla","Sayid Olimkhon"],"a":3,"e":"Ruled in 1910–1920."},
+  {"q":"When did the Russian Political Agency open in Bukhara?","o":["1886","1868","1873","1910"],"a":0,"e":"It supervised the emir."}
+ ],
+ "33": [
+  {"q":"When did the Emirate of Bukhara end?","o":["March 1918","2 September 1920","27 April 1920","8 April 1917"],"a":1,"e":"The Red Army took Bukhara."},
+  {"q":"The Red Army commander who attacked Bukhara?","o":["Kolesov","Kaufmann","M. Frunze","Ivanov"],"a":2,"e":"The city was bombarded by artillery and aircraft."},
+  {"q":"The Young Bukharan who headed the BPSR?","o":["Fitrat","Sadriddin Ayniy","Usmon Xo‘ja","Fayzulla Xo‘jayev"],"a":3,"e":"The BPSR was proclaimed in October 1920."}
+ ],
+ "34": [
+  {"q":"The pen name of the Khivan khan Muhammad Rahimkhan II?","o":["Feruz","Amiriy","Ogahiy","Munis"],"a":0,"e":"A poet khan and patron of the arts."},
+  {"q":"How many industrial enterprises did Khiva have in 1909?","o":["40","81","19","100"],"a":1,"e":"Mainly cotton ginning and oil pressing."},
+  {"q":"What was the Khivan army's task from 1873?","o":["Fighting foreign wars","Joining the Russian army","Only keeping internal order","It was disbanded"],"a":2,"e":"Foreign policy was under Russian control."}
+ ],
+ "35": [
+  {"q":"When was the KhPSR proclaimed?","o":["February 1920","January 1918","October 1920","27 April 1920"],"a":3,"e":"The Khorezm People's Soviet Republic."},
+  {"q":"The Turkmen chief who set up one-man rule in Khiva in 1918?","o":["Junaidkhan","Asfandiyorkhan","Islomxo‘ja","Polvonniyoz Yusupov"],"a":0,"e":"Took Khiva with 1,500 horsemen."},
+  {"q":"Who initiated the \"Reform Plan\" in Khiva?","o":["Junaidkhan","Chief minister Islomxo‘ja","Said Abdullakhan","Matyoqub Pishiq"],"a":1,"e":"Murdered in 1913."}
+ ],
+ "36": [
+  {"q":"The first Uzbek national newspaper?","o":["\"Turkiston viloyatining gazeti\"","\"Xurshid\"","\"Taraqqiy\"","\"Oyna\""],"a":2,"e":"1906, editor Ismoil Obidov."},
+  {"q":"When and where did the first Russian-native school open?","o":["1870, Samarkand","1896, Bukhara","1906, Kokand","1884, Tashkent"],"a":3,"e":"In the house of Saidg‘ani Saidazimboy."},
+  {"q":"The founder of the magazine \"Oyna\"?","o":["Mahmudxo‘ja Behbudiy","Munavvar Qori","Avloniy","Ismoil Obidov"],"a":0,"e":"Published from 1913."}
+ ],
+ "37": [
+  {"q":"Who found the remains of Ulugh Beg's observatory?","o":["A. Fedchenko","V. Vyatkin","Semyonov-Tyan-Shansky","Ostroumov"],"a":1,"e":"In 1908."},
+  {"q":"When was the Turkestan Museum founded?","o":["1870","1895","1876","1908"],"a":2,"e":"Now the State Museum of the History of Uzbekistan."},
+  {"q":"The author of \"History of Fergana\"?","o":["Muqimiy","Furqat","Zavqiy","Is’hoqxon To‘ra Ibrat"],"a":3,"e":"An enlightener from Namangan."}
+ ],
+ "38": [
+  {"q":"The founder of the \"Turon\" theatre troupe?","o":["Abdulla Avloniy","Hamza","Behbudiy","Fitrat"],"a":0,"e":"In early 1914 in Tashkent."},
+  {"q":"The first Uzbek drama?","o":["\"Poisoned Life\"","\"Padarkush\"","\"The Unlucky Bridegroom\"","\"Days Gone By\""],"a":1,"e":"Behbudiy, 1911."},
+  {"q":"Who founded an amateur theatre in Kokand in 1916?","o":["Avloniy","Qodiriy","Hamza","Cho‘lpon"],"a":2,"e":"Hamza Hakimzoda Niyoziy."}
+ ],
+ "39": [
+  {"q":"When was the Islomxo‘ja Minaret built?","o":["1851–1855","1871","1891","1908–1910"],"a":3,"e":"The tallest minaret in Khiva (44.6 m)."},
+  {"q":"The Russian painter who depicted the conquest of Turkestan?","o":["V. Vereshchagin","N. Karazin","R. Zommer","V. Vyatkin"],"a":0,"e":"Famous for \"The Apotheosis of War\"."},
+  {"q":"Where is Khudoyarkhan's Palace?","o":["In Khiva","In Kokand","In Bukhara","In Tashkent"],"a":1,"e":"Built in 1871."}
+ ]
+}}
