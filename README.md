@@ -1,3 +1,27 @@
+# 📜 Certificate
+
+Exam preparation platform for students in Uzbekistan, in Uzbek, Russian and English.
+
+**[Live demo](https://certificate-demoo.netlify.app)**
+
+## Features
+
+- Lessons, timed mock exams, flashcards and a mistakes notebook
+- Email and Google sign-in, XP, streaks and a realtime leaderboard
+- AI Tutor with web search, retrieval from study notes, image and voice questions, and a daily limit
+- Admin panel with analytics and a feedback inbox
+
+**Stack:** React 19, Vite, Zustand, i18next, Tailwind CSS, Netlify Functions, Neon PostgreSQL, Upstash Redis, Groq API
+
+## Run locally
+
+```bash
+npm install
+cp .env.example .env   # fill in the values
+npm run db:migrate
+npm run dev
+npm test
+```
 
 ## Backend setup
 
