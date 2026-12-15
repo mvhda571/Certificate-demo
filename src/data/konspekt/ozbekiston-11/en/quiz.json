@@ -1,0 +1,112 @@
+{"topics": {
+ "1": [
+  {"q":"When was Uzbekistan's independence declared?","o":["20 June 1990","31 August 1991","29 December 1991","8 December 1992"],"a":1,"e":"\"31 August declared, 1 September celebrated\"."},
+  {"q":"What percentage voted \"yes\" in the independence referendum of 29 December 1991?","o":["75%","86.4%","98.2%","100%"],"a":2,"e":"The presidential election was held the same day."},
+  {"q":"When was the Constitution of the Republic of Uzbekistan adopted?","o":["8 December 1992","1 September 1991","2 July 1992","24 March 1990"],"a":0,"e":"6 parts, 26 chapters, 128 articles."}
+ ],
+ "2": [
+  {"q":"When was the State coat of arms adopted and what bird does it show?","o":["18 November 1991, falcon","10 December 1992, eagle","8 December 1992, stork","2 July 1992, Humo"],"a":3,"e":"\"F-C-A\" — Flag, Coat of arms, Anthem."},
+  {"q":"Since when has the Oliy Majlis been bicameral?","o":["Since 2005","Since 1994","Since 1992","Since 2016"],"a":0,"e":"Based on the referendum of 27 January 2002."},
+  {"q":"Who wrote the lyrics of the State anthem?","o":["Erkin Vohidov","Abdulla Oripov","Mutal Burhonov","Gafur Gulom"],"a":1,"e":"Music — Mutal Burhonov."}
+ ],
+ "3": [
+  {"q":"Who wrote \"The Virtuous City\"?","o":["Yusuf Khass Hajib","Nizam al-Mulk","Abu Nasr al-Farabi","Alisher Navoi"],"a":2,"e":"A work about a just society."},
+  {"q":"Which philosopher gave the term \"civil society\" a scientific basis?","o":["Aristotle","Montesquieu","John Locke","Hegel"],"a":3,"e":"Montesquieu authored the idea of separation of powers."},
+  {"q":"What is the principle of building civil society in Uzbekistan?","o":["\"From a strong state to a strong civil society\"","\"Politics first, then the economy\"","\"Shock therapy\"","\"Divide and rule\""],"a":0,"e":"State functions are gradually handed to society's institutions."}
+ ],
+ "4": [
+  {"q":"Which was the first political party in Uzbekistan?","o":["UzLiDeP","People's Democratic Party (PDP)","\"Adolat\" SDP","\"Milliy Tiklanish\""],"a":1,"e":"Founded in November 1991."},
+  {"q":"Which years does the Action Strategy cover?","o":["2016–2020","2017–2021","2022–2026","2010–2015"],"a":1,"e":"\"5 areas, 5 years\"."},
+  {"q":"What was 2017 named?","o":["\"Year of Amir Temur\"","\"Year of Youth\"","\"Year of Active Entrepreneurship\"","\"Year of Dialogue with the People and Human Interests\""],"a":3,"e":"The stage of direct dialogue with the people."}
+ ],
+ "5": [
+  {"q":"When was the national currency, the som, introduced?","o":["1 July 1994","15 November 1993","18 November 1991","1996"],"a":0,"e":"The som-coupon had been introduced in November 1993."},
+  {"q":"How many principles does the Uzbek model have?","o":["3","4","5","7"],"a":2,"e":"\"5 principles = 5 fingers\"."},
+  {"q":"Which of these is not a principle of the Uzbek model?","o":["The state as chief reformer","Rule of law","Strong social policy","Rapid transition through \"shock therapy\""],"a":3,"e":"The Uzbek model chose a step-by-step transition."}
+ ],
+ "6": [
+  {"q":"Where was Uzbekistan's first car plant built?","o":["In Samarkand","In Asaka","In Tashkent","In Navoi"],"a":1,"e":"\"Asaka — Automobiles — 1996\" (UzDaewoo)."},
+  {"q":"Uzbekistan's first free economic zone?","o":["\"Angren\"","\"Jizzakh\"","\"Navoi\"","\"Kokand\""],"a":2,"e":"Established in 2008."},
+  {"q":"When was currency conversion liberalized?","o":["5 September 2017","1 July 1994","4 December 2016","2008"],"a":0,"e":"The black market disappeared."}
+ ],
+ "7": [
+  {"q":"What was Uzbekistan's population in 1991?","o":["32.65 mln","6.5 mln","15 mln","20.7 mln"],"a":3,"e":"On 1 January 2018 — 32.65 mln."},
+  {"q":"Through which institution is social aid given to needy families?","o":["Through the mahalla","Through parties","Through banks","Through foreign foundations"],"a":0,"e":"Targeted social assistance since 1997."},
+  {"q":"Since when has the single allowance for all families with children been paid?","o":["December 1991","1997","September 1994","2009"],"a":2,"e":"Based on the principle of strong social policy."}
+ ],
+ "8": [
+  {"q":"How many national cultural centres operate in Uzbekistan?","o":["10","138","130","16"],"a":1,"e":"\"130+ nationalities, 138 centres, education in 7 languages\"."},
+  {"q":"The organization coordinating national cultural centres?","o":["Committee on Religious Affairs","\"Kamolot\"","Ministry of Culture","Republican International Cultural Centre"],"a":3,"e":"Founded in 1992."},
+  {"q":"When did UNESCO adopt the \"Declaration of Principles on Tolerance\"?","o":["1995","1989","1992","2007"],"a":0,"e":"16 November — International Day for Tolerance."}
+ ],
+ "9": [
+  {"q":"Which article of the Constitution guarantees freedom of conscience?","o":["Article 18","Article 17","Article 31","Article 4"],"a":2,"e":"\"Article 31 — freedom of conscience\"."},
+  {"q":"When was Tashkent declared the \"Capital of Islamic Culture\"?","o":["1999","2007","2017","1991"],"a":1,"e":"By ISESCO."},
+  {"q":"How many religious denominations operate in Uzbekistan?","o":["16","89","7","138"],"a":0,"e":"Islam, Orthodox, Catholic, Protestant, Judaism, Buddhism and others."}
+ ],
+ "10": [
+  {"q":"When was the \"National Programme for Personnel Training\" adopted?","o":["2 July 1992","2017","1993","29 August 1997"],"a":3,"e":"Three stages: 1997–2001, 2001–2005, from 2005."},
+  {"q":"When is the Day of Teachers and Mentors celebrated?","o":["1 September","1 October","8 December","30 June"],"a":1,"e":"Since 1997."},
+  {"q":"How many years of compulsory education did the National Programme provide?","o":["9 years","11 years","12 years","10 years"],"a":2,"e":"\"9 + 3 = 12 years\" (school + lyceum/college)."}
+ ],
+ "11": [
+  {"q":"When was the State Testing Centre founded?","o":["1994","1992","1996","1997"],"a":0,"e":"Admission by test was introduced at all universities."},
+  {"q":"What are the two levels of higher education?","o":["Lyceum and college","Aspirantura and doktorantura","Contract and grant","Bachelor's and master's"],"a":3,"e":"\"Bachelor (4) + Master (2)\"."},
+  {"q":"The foundation created in 1997 to educate gifted youth abroad?","o":["\"Kamolot\"","\"Umid\"","\"El-yurt umidi\"","\"Iste’dod\""],"a":1,"e":"Later \"Iste’dod\", from 2018 \"El-yurt umidi\"."}
+ ],
+ "12": [
+  {"q":"When was the Higher Attestation Commission (HAC) founded?","o":["1997","2017","March 1992","2006"],"a":2,"e":"It manages the training of research personnel."},
+  {"q":"When was the Khorezm Mamun Academy restored?","o":["1997","1004","2000","1992"],"a":0,"e":"\"Mamun Academy: 1004 → 1997\"."},
+  {"q":"Which institute holds the manuscript collection on UNESCO's \"Memory of the World\" register?","o":["Institute of History","Institute of Archaeology","Literature Museum","Institute of Oriental Studies"],"a":3,"e":"Added in 2000."}
+ ],
+ "13": [
+  {"q":"Who was the first Olympic champion of independent Uzbekistan?","o":["Artur Taymazov","Lina Cheryazova","Ruslan Nurudinov","Hasanboy Dusmatov"],"a":1,"e":"1994, Lillehammer, freestyle skiing."},
+  {"q":"When and where was the International Kurash Association founded?","o":["September 1998, in Tashkent","1992, in Termez","2001, in Samarkand","2018, in Jakarta"],"a":0,"e":"28 countries; one of the founders was Komil Yusupov."},
+  {"q":"Which answer gives the three levels of children's sport competitions correctly?","o":["\"Barkamol avlod\" → \"Umid nihollari\" → \"Universiade\"","\"Universiade\" → \"Barkamol avlod\" → \"Umid nihollari\"","\"Umid nihollari\" → \"Barkamol avlod\" → \"Universiade\"","\"Kamolot\" → \"Umid\" → \"Iste’dod\""],"a":2,"e":"School → college → university."}
+ ],
+ "14": [
+  {"q":"When was the Youth Union of Uzbekistan founded?","o":["2001","1996","14 September 2016","30 June 2017"],"a":3,"e":"On the basis of \"Kamolot\"."},
+  {"q":"When is Youth Day celebrated?","o":["30 June","1 June","1 October","20 November"],"a":0,"e":"\"30 June — Youth Day\"."},
+  {"q":"When was the first law on youth policy adopted?","o":["14 September 2016","20 November 1991","1996","30 June 2017"],"a":1,"e":"One of the first in the CIS."}
+ ],
+ "15": [
+  {"q":"Which year was declared the \"Year of Amir Temur\"?","o":["1991","1994","1996","1999"],"a":2,"e":"Temur's 660th anniversary."},
+  {"q":"When was Samarkand's 2750th anniversary celebrated?","o":["2007","1997","2009","1994"],"a":0,"e":"\"Bukhara-Khiva 2500 (1997), Samarkand 2750 (2007), Tashkent 2200 (2009)\"."},
+  {"q":"When was the \"Shahidlar Xotirasi\" complex opened in Tashkent?","o":["1991","2009","1996","1999"],"a":3,"e":"31 August — Day of Remembrance of the Victims of Repression."}
+ ],
+ "16": [
+  {"q":"Where is the \"Sharq Taronalari\" festival held?","o":["In Tashkent","In Samarkand","In Bukhara","In Boysun"],"a":1,"e":"Since 1997, at the Registan."},
+  {"q":"Which theatre received \"National Theatre\" status in 2001?","o":["The Uzbek State Academic Drama Theatre","The Navoi Grand Theatre","The Russian Drama Theatre","The \"Turkiston\" Palace"],"a":0,"e":"The theatre's centenary was marked in 2014."},
+  {"q":"When was Shashmaqom added to the UNESCO intangible heritage list?","o":["1997","2001","2018","2003"],"a":3,"e":"\"Shashmaqom — UNESCO — 2003\"."}
+ ],
+ "17": [
+  {"q":"When was the Foreign Policy Concept adopted?","o":["1996","2017","September 2012","1992"],"a":2,"e":"The Concept's \"3 NOs\"."},
+  {"q":"Main provision of the 2012 Concept?","o":["Not joining military-political blocs","Joining the CSTO","Increasing foreign military bases","Sending troops abroad"],"a":0,"e":"No foreign military bases are hosted."},
+  {"q":"Which region has priority in foreign policy since 2017?","o":["Europe","Middle East","Latin America","Central Asia"],"a":3,"e":"Relations with neighbours improved fundamentally."}
+ ],
+ "18": [
+  {"q":"When was the term \"Central Asia\" adopted?","o":["December 1991","January 1993","October 1998","2006"],"a":1,"e":"At the Tashkent meeting, instead of \"Middle Asia\"."},
+  {"q":"When was the treaty of eternal friendship with Kazakhstan signed?","o":["January 1994","2017","October 1998","1993"],"a":2,"e":"\"Eternal friendship — Kazakhstan — 1998\"."},
+  {"q":"Where was the first consultative meeting of Central Asian leaders held?","o":["In Astana (2018)","In Tashkent (1993)","In Samarkand (2017)","In Dushanbe (2018)"],"a":0,"e":"In March 2018."}
+ ],
+ "19": [
+  {"q":"The first foreign embassy opened in Tashkent?","o":["Russian embassy","Chinese embassy","Turkish embassy","US embassy"],"a":3,"e":"March 1992."},
+  {"q":"When did China recognize Uzbekistan's independence?","o":["27 December 1991","January 1992","31 August 1991","May 2017"],"a":0,"e":"Diplomatic relations were established in January 1992."},
+  {"q":"When was the treaty on allied relations with Russia signed?","o":["1992","2004","2005","2017"],"a":2,"e":"\"Strategic (2004) → Allied (2005)\"."}
+ ],
+ "20": [
+  {"q":"When was the statue of Alisher Navoi erected in Tokyo?","o":["1992","2004","2015","2002"],"a":1,"e":"On the grounds of Soka University."},
+  {"q":"The Indian Prime Minister who visited Uzbekistan in 1993?","o":["Narasimha Rao","Lal Bahadur Shastri","Indira Gandhi","Narendra Modi"],"a":0,"e":"May 1993."},
+  {"q":"In cooperation with which country was the car plant in Asaka built?","o":["Japan","India","China","Republic of Korea"],"a":3,"e":"\"Korea — cars (Asaka)\"."}
+ ],
+ "21": [
+  {"q":"When did Uzbekistan join the UN?","o":["31 August 1991","28 September 1993","2 March 1992","8 December 1992"],"a":2,"e":"\"2 March 1992 — UN\"."},
+  {"q":"The contact group on Afghanistan proposed by Uzbekistan?","o":["\"6+2\"","\"5+1\"","\"Shanghai Five\"","\"C5+1\""],"a":0,"e":"6 neighbours + the USA and Russia (1997)."},
+  {"q":"Which resolution did Mirziyoyev propose at the 72nd UN session?","o":["\"Nuclear-weapon-free zone\"","\"Fight against terrorism\"","\"Saving the Aral Sea\"","\"Enlightenment and Religious Tolerance\""],"a":3,"e":"Adopted in December 2018."}
+ ],
+ "22": [
+  {"q":"When and where was the CIS founded?","o":["21 December 1991, in Almaty","8 December 1991, in Minsk","January 1993, in Moscow","2001, in Shanghai"],"a":1,"e":"Leaders of Belarus, Russia, Ukraine."},
+  {"q":"When was the Shanghai Cooperation Organisation founded?","o":["1996","2004","15 June 2001","2017"],"a":2,"e":"\"SCO = Shanghai Five + Uzbekistan\"."},
+  {"q":"Where is the SCO Regional Anti-Terrorist Structure located?","o":["In Tashkent","In Beijing","In Moscow","In Astana"],"a":0,"e":"Founded in 2004."}
+ ]
+}}
