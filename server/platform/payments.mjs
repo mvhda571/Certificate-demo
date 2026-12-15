@@ -23,7 +23,7 @@ function json(status, payload, headers = {}) {
 
 export function premiumPriceSom() {
   const value = Number.parseInt(process.env.PAYMENTS_PREMIUM_PRICE_SOM, 10);
-  return Number.isFinite(value) && value > 0 ? value : 29000;
+  return Number.isFinite(value) && value > 0 ? value : 30000;
 }
 
 export function premiumDays() {

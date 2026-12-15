@@ -49,13 +49,13 @@ export function PremiumRequestsPanel() {
     if (action === 'reject') {
       note = window.prompt('Rad etish sababini yozing (o‘quvchi uni ko‘radi):', 'Chek topilmadi yoki summa mos emas.') || ''
       if (!note.trim()) return
-    } else if (!window.confirm(`${item.user.displayName || item.user.email} uchun Pro'ni tasdiqlaysizmi?`)) {
+    } else if (!window.confirm(`${item.user.displayName || item.user.email} uchun 30 kunlik obunani tasdiqlaysizmi?`)) {
       return
     }
     setBusyId(item.id)
     try {
       await requestJson('/api/admin/premium/requests', { method: 'PATCH', body: JSON.stringify({ id: item.id, action, note }) })
-      toast.success(action === 'approve' ? 'Pro yoqildi.' : 'So‘rov rad etildi.')
+      toast.success(action === 'approve' ? 'Obuna yoqildi.' : 'So‘rov rad etildi.')
       setReceipt(null)
       reload()
     } catch (error) {
@@ -67,7 +67,7 @@ export function PremiumRequestsPanel() {
 
   return <section className="card-panel p-5 sm:p-6">
     <div className="flex flex-wrap items-center justify-between gap-3">
-      <div><h2 className="text-lg font-bold">Pro so‘rovlari</h2><p className="text-sm text-slate-500">O‘quvchi kartaga to‘lab, chek yuboradi. 24 soat ichida ko‘rib chiqing.</p></div>
+      <div><h2 className="text-lg font-bold">To‘lov cheklari</h2><p className="text-sm text-slate-500">O‘quvchi kartaga to‘lab, chek yuboradi. 24 soat ichida ko‘rib chiqing.</p></div>
       <select value={status} onChange={event => changeStatus(event.target.value)} className="form-input w-auto py-2" aria-label="So‘rov holati">
         <option value="pending">Kutilmoqda</option><option value="approved">Tasdiqlangan</option><option value="rejected">Rad etilgan</option><option value="all">Hammasi</option>
       </select>
@@ -156,7 +156,7 @@ export function PaymentCardsPanel() {
 
   return <section className="card-panel p-5 sm:p-6">
     <div className="flex flex-wrap items-center justify-between gap-3">
-      <div><h2 className="text-lg font-bold">To‘lov kartalari</h2><p className="text-sm text-slate-500">O‘quvchilar Pro uchun shu kartalarga pul o‘tkazadi. Faqat faol kartalar ko‘rsatiladi.</p></div>
+      <div><h2 className="text-lg font-bold">To‘lov kartalari</h2><p className="text-sm text-slate-500">O‘quvchilar obuna uchun shu kartalarga pul o‘tkazadi. Faqat faol kartalar ko‘rsatiladi.</p></div>
       <button type="button" onClick={() => setForm({ ...emptyCard })} className="btn-primary px-3 py-2 text-sm"><FiPlus/> Karta qo‘shish</button>
     </div>
     <div className="mt-4 space-y-2">
@@ -171,10 +171,10 @@ export function PaymentCardsPanel() {
           <button type="button" onClick={() => remove(card)} aria-label="O‘chirish" title="O‘chirish" className="icon-button text-red-500"><FiTrash2/></button>
         </div>
       </div>)}
-      {cards.length === 0 && <p className="py-5 text-center text-sm text-slate-500">Hali karta qo‘shilmagan — o‘quvchilar Pro sotib ololmaydi.</p>}
+      {cards.length === 0 && <p className="py-5 text-center text-sm text-slate-500">Hali karta qo‘shilmagan — o‘quvchilar obunani to‘lay olmaydi. “Karta qo‘shish”ni bosing.</p>}
     </div>
     {form && <form onSubmit={save} className="mt-4 grid gap-3 rounded-xl border border-emerald-200 bg-emerald-50/40 p-4 dark:border-emerald-500/30 dark:bg-emerald-500/5 sm:grid-cols-2">
-      <label className="block text-sm font-semibold">Karta raqami<input required inputMode="numeric" value={form.cardNumber} onChange={update('cardNumber')} className="form-input mt-1.5 font-mono" placeholder="8600 1234 5678 9012"/></label>
+      <label className="block text-sm font-semibold">Karta raqami<input required autoFocus inputMode="numeric" value={form.cardNumber} onChange={update('cardNumber')} className="form-input mt-1.5 font-mono" placeholder="8600 1234 5678 9012"/></label>
       <label className="block text-sm font-semibold">Karta egasi<input required value={form.holderName} onChange={update('holderName')} className="form-input mt-1.5" placeholder="Ism Familiya"/></label>
       <label className="block text-sm font-semibold">Bank (ixtiyoriy)<input value={form.bank} onChange={update('bank')} className="form-input mt-1.5" placeholder="Uzcard / Humo / Kapitalbank"/></label>
       <label className="flex items-center gap-2 self-end pb-3 text-sm font-semibold"><input type="checkbox" checked={form.isActive} onChange={update('isActive')} className="h-4 w-4 accent-emerald-500"/> O‘quvchilarga ko‘rsatilsin</label>

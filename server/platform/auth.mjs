@@ -1,6 +1,7 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { verifyGoogleIdToken } from '../tutor/identity.mjs';
+import { accessState } from './access.mjs';
 import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
@@ -14,6 +15,8 @@ const TARGET_GRADES = new Set(['A+', 'A', 'B+', 'B', 'C+', 'C', 'B1', 'B2', 'C1'
 const PREP_REASONS = new Set(['university', 'bonus', 'check', 'career', 'other']);
 const LEARNER_STAGES = new Set(['grade9', 'grade10', 'grade11', 'graduate', 'student', 'adult']);
 const FOCUS_SUBJECTS = new Set(['ona-tili-adabiyot', 'matematika', 'tarix', 'ingliz-tili', 'fizika', 'kimyo', 'biologiya', 'boshqa']);
+const PLATFORM_GOALS = new Set(['konspekt', 'tests', 'mock', 'tutor', 'flashcards', 'mistakes']);
+const REFERRAL_SOURCES = new Set(['telegram', 'instagram', 'friend', 'school', 'search', 'other']);
 const DUMMY_HASH = hashPassword('invalid-login-timing-protection');
 
 class HttpError extends Error {
@@ -63,7 +66,10 @@ function userView(row) {
     examDate: dateOnly(row.exam_date),
     learnerStage: row.learner_stage || '',
     focusSubjects: Array.isArray(row.focus_subjects) ? row.focus_subjects : [],
+    platformGoals: Array.isArray(row.platform_goals) ? row.platform_goals : [],
+    referralSource: row.referral_source || '',
     premiumUntil: row.premium_until ? new Date(row.premium_until).toISOString() : null,
+    access: accessState(row),
     points: Number(row.xp) || 0,
     streak: Number(row.streak) || 0,
     lastStudyDate,
@@ -76,14 +82,14 @@ function requireSameOrigin(request) {
   if (!isSameOrigin(request)) throw new HttpError(403, 'origin_not_allowed');
 }
 
-async function readJson(request) {
+async function readJson(request, maxChars = 16_384) {
   if (!request.headers.get('content-type')?.toLowerCase().includes('application/json')) {
     throw new HttpError(415, 'json_required');
   }
   const declaredLength = Number(request.headers.get('content-length') || 0);
-  if (declaredLength > 16_384) throw new HttpError(413, 'request_too_large');
+  if (declaredLength > maxChars) throw new HttpError(413, 'request_too_large');
   const text = await request.text();
-  if (text.length > 16_384) throw new HttpError(413, 'request_too_large');
+  if (text.length > maxChars) throw new HttpError(413, 'request_too_large');
   try {
     const body = JSON.parse(text);
     if (!body || typeof body !== 'object' || Array.isArray(body)) throw new Error('Invalid object');
@@ -200,6 +206,18 @@ function validateProfileInput(body) {
     }
     update.focusSubjects = value;
   }
+  if (Object.hasOwn(body, 'platformGoals')) {
+    const value = Array.isArray(body.platformGoals) ? [...new Set(body.platformGoals.map(String))] : null;
+    if (!value || value.length > PLATFORM_GOALS.size || !value.every((item) => PLATFORM_GOALS.has(item))) {
+      throw new HttpError(400, 'invalid_platform_goals');
+    }
+    update.platformGoals = value;
+  }
+  if (Object.hasOwn(body, 'referralSource')) {
+    const value = String(body.referralSource || '');
+    if (value && !REFERRAL_SOURCES.has(value)) throw new HttpError(400, 'invalid_referral_source');
+    update.referralSource = value || null;
+  }
   if (Object.hasOwn(body, 'examDate')) {
     const value = String(body.examDate || '').trim();
     if (value === '') {
@@ -231,6 +249,8 @@ async function updateProfile(sql, user, body) {
         exam_date = ${Object.hasOwn(update, 'examDate') ? update.examDate : user.exam_date},
         learner_stage = ${update.learnerStage ?? user.learner_stage ?? null},
         focus_subjects = ${update.focusSubjects ?? user.focus_subjects ?? []},
+        platform_goals = ${update.platformGoals ?? user.platform_goals ?? []},
+        referral_source = ${Object.hasOwn(update, 'referralSource') ? update.referralSource : (user.referral_source ?? null)},
         onboarding_completed = onboarding_completed OR ${onboardingUpdate},
         updated_at = now()
     WHERE id = ${user.id}
@@ -302,7 +322,7 @@ export async function upsertGoogleAccount(sql, google) {
       UPDATE app_users
       SET email = ${google.email},
           display_name = ${google.name || existing.display_name},
-          photo_url = ${google.picture || existing.photo_url},
+          photo_url = CASE WHEN avatar_base64 IS NOT NULL THEN photo_url ELSE ${google.picture || existing.photo_url} END,
           last_login_at = now(),
           updated_at = now()
       WHERE id = ${existing.id}
@@ -329,7 +349,7 @@ export async function upsertGoogleAccount(sql, google) {
       google_subject = EXCLUDED.google_subject,
       password_hash = CASE WHEN app_users.email_verified_at IS NULL THEN NULL ELSE app_users.password_hash END,
       display_name = EXCLUDED.display_name,
-      photo_url = EXCLUDED.photo_url,
+      photo_url = CASE WHEN app_users.avatar_base64 IS NOT NULL THEN app_users.photo_url ELSE EXCLUDED.photo_url END,
       email_verified_at = now(),
       last_login_at = now(),
       updated_at = now()
@@ -420,6 +440,61 @@ async function changePassword(request, sql) {
   return json(200, { ok: true });
 }
 
+// Profil rasmi: brauzer 256px JPEG/PNG/WebP ga siqib data URL yuboradi; bazada base64, photo_url esa
+// /api/avatar?u=<id>&v=<vaqt> — reyting va realtime profil shu manzilni ishlatadi.
+const AVATAR_MAX_BYTES = 150_000;
+const AVATAR_TYPES = {
+  'image/jpeg': (bytes) => bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff,
+  'image/png': (bytes) => bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47,
+  'image/webp': (bytes) => bytes.subarray(0, 4).toString('ascii') === 'RIFF' && bytes.subarray(8, 12).toString('ascii') === 'WEBP',
+};
+
+async function uploadAvatar(request, sql, user) {
+  const body = await readJson(request, 220_000);
+  const match = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/]+={0,2})$/.exec(String(body.image || ''));
+  if (!match) throw new HttpError(400, 'invalid_avatar');
+  const bytes = Buffer.from(match[2], 'base64');
+  if (bytes.length < 100 || bytes.length > AVATAR_MAX_BYTES || !AVATAR_TYPES[match[1]](bytes)) throw new HttpError(400, 'invalid_avatar');
+  const [row] = await sql`
+    UPDATE app_users
+    SET avatar_base64 = ${bytes.toString('base64')},
+        avatar_mime = ${match[1]},
+        photo_url = ${`/api/avatar?u=${user.id}&v=${Date.now()}`},
+        updated_at = now()
+    WHERE id = ${user.id}
+    RETURNING *
+  `;
+  return json(200, { user: userView(row) });
+}
+
+async function removeAvatar(sql, user) {
+  const [row] = await sql`
+    UPDATE app_users
+    SET avatar_base64 = NULL, avatar_mime = NULL,
+        photo_url = CASE WHEN avatar_base64 IS NOT NULL THEN '' ELSE photo_url END,
+        updated_at = now()
+    WHERE id = ${user.id}
+    RETURNING *
+  `;
+  return json(200, { user: userView(row) });
+}
+
+async function readAvatar(request, sql) {
+  const id = new URL(request.url).searchParams.get('u') || '';
+  if (!/^[\da-f-]{36}$/i.test(id)) return json(400, { error: 'invalid_user' });
+  const [row] = await sql`SELECT avatar_base64, avatar_mime FROM app_users WHERE id = ${id} AND status = 'active'`;
+  if (!row?.avatar_base64) return json(404, { error: 'not_found' });
+  return new Response(Buffer.from(row.avatar_base64, 'base64'), {
+    status: 200,
+    headers: {
+      'Content-Type': row.avatar_mime || 'image/jpeg',
+      // URL'dagi v= har yuklashda o'zgaradi, shuning uchun uzoq keshlash xavfsiz.
+      'Cache-Control': 'private, max-age=604800, immutable',
+      'X-Content-Type-Options': 'nosniff',
+    },
+  });
+}
+
 async function handle(request, context) {
   const path = new URL(request.url).pathname;
   const method = request.method.toUpperCase();
@@ -434,6 +509,8 @@ async function handle(request, context) {
     '/api/auth/me': 'GET',
     '/api/auth/profile': 'GET, PATCH',
     '/api/auth/password': 'PATCH',
+    '/api/auth/avatar': 'PUT, DELETE',
+    '/api/avatar': 'GET',
     '/api/auth/profile/live': 'POST',
     '/api/auth/rewards': 'POST',
     '/api/leaderboard/live': 'POST',
@@ -470,6 +547,13 @@ async function handle(request, context) {
     return json(200, { user: userView(updated) });
   }
   if (path === '/api/auth/password' && method === 'PATCH') return changePassword(request, sql);
+  if (path === '/api/auth/avatar' || path === '/api/avatar') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    if (path === '/api/avatar') return readAvatar(request, sql);
+    requireSameOrigin(request);
+    return method === 'PUT' ? uploadAvatar(request, sql, user) : removeAvatar(sql, user);
+  }
   if (path === '/api/auth/profile/live' && method === 'POST') {
     const user = await findSessionUser(sql, request);
     if (!user) return json(401, { error: 'unauthenticated' });

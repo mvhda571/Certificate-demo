@@ -4,11 +4,9 @@ import { useTranslation } from 'react-i18next'
 import { AlertCircle, BookOpenCheck } from '../components/AppIcons'
 import { HiArrowLeft, HiRefresh } from 'react-icons/hi'
 import { useMistakesStore } from '../store/useMistakesStore'
-import { useUserStore } from '../store/useUserStore'
-import { isPremiumActive } from '../utils/premium'
 
+// PRO tarifi ishga tushganda bu yerda 24 ta savolli kengaytirilgan mashq qaytariladi.
 const DRILL_SIZE = 12
-const PRO_DRILL_SIZE = 24
 const MIN_MISTAKES = 3
 
 // Mavzu bo'yicha eng ko'p xato qilingan guruhlarni tanlab, shulardan savollar yig'amiz.
@@ -39,8 +37,7 @@ export function WeakTopicsDrillPage() {
   const { t } = useTranslation()
   const { mistakes, removeMistake } = useMistakesStore()
   // PRO obunachilar uchun mashq ikki baravar uzun.
-  const premiumUntil = useUserStore(state => state.profile.premiumUntil)
-  const drillSize = isPremiumActive(premiumUntil) ? PRO_DRILL_SIZE : DRILL_SIZE
+  const drillSize = DRILL_SIZE
   const [attemptKey, setAttemptKey] = useState(0)
   const { questions, topics } = useMemo(() => { void attemptKey; return pickDrillQuestions(mistakes, drillSize) }, [mistakes, attemptKey, drillSize])
   const [answers, setAnswers] = useState({})

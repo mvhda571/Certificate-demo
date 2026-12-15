@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
-import { FiArrowRight, FiEye, FiEyeOff, FiLock, FiMail, FiMoon, FiSun, FiUser } from 'react-icons/fi'
+import { FiArrowLeft, FiArrowRight, FiEye, FiEyeOff, FiLock, FiMail, FiMoon, FiSun, FiUser } from 'react-icons/fi'
 import { useUserStore } from '../store/useUserStore'
 import { useThemeStore } from '../store/themeStore'
 import { useGoogleAuth } from '../hooks/useGoogleAuth'
@@ -10,6 +10,7 @@ import { registerAccount, saveOnboarding, verifyAccount } from '../utils/localAc
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { OnboardingSteps } from './OnboardingSteps'
+import { LandingPage } from './LandingPage'
 
 const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '' }
 const fade = { initial: { opacity: 0, y: 12 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: -12 }, transition: { duration: 0.22 } }
@@ -32,9 +33,9 @@ function Field({ label, icon: Icon, children }) {
   return <label className="block"><span className="mb-1.5 block text-sm font-semibold">{label}</span><span className="relative block"><Icon className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"/>{children}</span></label>
 }
 
-function AuthForm({ onSignedIn }) {
+function AuthForm({ onSignedIn, initialMode = 'register' }) {
   const { t } = useTranslation()
-  const [mode, setMode] = useState('register')
+  const [mode, setMode] = useState(initialMode)
   const [form, setForm] = useState(EMPTY_FORM)
   const [showPassword, setShowPassword] = useState(false)
   const [error, setError] = useState('')
@@ -120,7 +121,8 @@ function Welcome({ account, returning, onStart }) {
 export function AuthGate() {
   const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
   const authError = useUserStore((state) => state.authError)
-  const [stage, setStage] = useState('auth')
+  const [stage, setStage] = useState('landing')
+  const [authMode, setAuthMode] = useState('register')
   const [account, setAccount] = useState(null)
   const [returning, setReturning] = useState(false)
   const { t } = useTranslation()
@@ -145,14 +147,20 @@ export function AuthGate() {
     setAuthenticatedUser(account)
   }
 
+  const openAuth = (mode) => { setAuthMode(mode); setStage('auth') }
+  if (stage === 'landing') return <LandingPage onStart={() => openAuth('register')} onLogin={() => openAuth('login')}/>
+
   return <div className="fixed inset-0 z-[100] flex min-h-screen flex-col overflow-y-auto bg-slate-100 transition-colors dark:bg-slate-950">
-    <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,.18),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,.15),transparent_38%)]"/>
+    <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,.18),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,.15),transparent_38%)]"/>
     <AuthTopBar/>
     <main className="relative flex flex-1 flex-col items-center gap-3 px-4 pb-4 pt-1">
       {authError && <p role="alert" className="relative w-full max-w-xl rounded-xl bg-amber-50 px-4 py-3 text-center text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t(`auth.${authError}`)}</p>}
       <AnimatePresence mode="wait">
         <motion.div key={stage} {...fade} className="flex w-full justify-center">
-          {stage === 'auth' && <AuthForm onSignedIn={handleSignedIn}/>}
+          {stage === 'auth' && <div className="flex w-full max-w-5xl flex-col gap-2">
+            <button type="button" onClick={() => setStage('landing')} className="inline-flex w-fit items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-white/70 dark:text-slate-300 dark:hover:bg-slate-800"><FiArrowLeft/> {t('landing.back')}</button>
+            <AuthForm key={authMode} initialMode={authMode} onSignedIn={handleSignedIn}/>
+          </div>}
           {stage === 'onboarding' && <OnboardingSteps name={account.firstName} onComplete={handleOnboarded}/>}
           {stage === 'welcome' && <Welcome account={account} returning={returning} onStart={enterApp}/>}
         </motion.div>

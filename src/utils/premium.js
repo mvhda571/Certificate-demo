@@ -17,6 +17,10 @@ const ERROR_TEXT = {
   invalid_bank: 'Bank nomi juda uzun.',
   card_not_found: 'Karta topilmadi.',
   backend_not_configured: 'Xizmat vaqtincha ishlamayapti.',
+  invalid_avatar: 'Rasm o‘qilmadi. JPG yoki PNG rasm tanlang.',
+  invalid_access_update: 'Kunlar soni noto‘g‘ri.',
+  user_not_found: 'Foydalanuvchi topilmadi.',
+  invalid_feedback_update: 'Javob matni juda qisqa yoki juda uzun.',
 }
 
 export function premiumErrorText(code) {
@@ -58,4 +62,35 @@ export async function compressReceipt(file) {
 // PRO hozir faolmi (premium_until kelajakda bo'lsa).
 export function isPremiumActive(premiumUntil) {
   return Boolean(premiumUntil) && new Date(premiumUntil).getTime() > Date.now()
+}
+
+const DAY_MS = 24 * 60 * 60 * 1000
+
+// Profil (server'dan kelgan access) asosida joriy holat: sinov/obuna/tugagan va qolgan kunlar.
+// Vaqt o'tishi bilan sinov tugashini ham hisobga oladi (sahifa ochiq turganda ham).
+export function getAccess(profile, now = Date.now()) {
+  const access = profile?.access
+  if (profile?.role === 'admin' || access?.status === 'admin') return { status: 'admin', active: true, daysLeft: null, endsAt: null }
+  if (!access) return { status: 'unknown', active: true, daysLeft: null, endsAt: null }
+  const paidUntil = access.paidUntil ? new Date(access.paidUntil).getTime() : 0
+  const trialEnds = access.trialEndsAt ? new Date(access.trialEndsAt).getTime() : 0
+  const daysLeft = (end) => Math.max(0, Math.ceil((end - now) / DAY_MS))
+  if (paidUntil > now) return { status: 'paid', active: true, daysLeft: daysLeft(paidUntil), endsAt: access.paidUntil, trialDays: access.trialDays }
+  if (trialEnds > now) return { status: 'trial', active: true, daysLeft: daysLeft(trialEnds), endsAt: access.trialEndsAt, trialDays: access.trialDays }
+  return { status: 'expired', active: false, daysLeft: 0, endsAt: null, trialDays: access.trialDays }
+}
+
+// Profil rasmini 256x256 kvadrat JPEG ga qirqib siqadi (markazdan).
+export async function compressAvatar(file) {
+  if (!file?.type?.startsWith('image/')) throw new Error('invalid_avatar')
+  const image = await loadImage(file)
+  const side = Math.min(image.naturalWidth, image.naturalHeight)
+  const canvas = document.createElement('canvas')
+  canvas.width = 256
+  canvas.height = 256
+  const context = canvas.getContext('2d')
+  context.fillStyle = '#fff'
+  context.fillRect(0, 0, 256, 256)
+  context.drawImage(image, (image.naturalWidth - side) / 2, (image.naturalHeight - side) / 2, side, side, 0, 0, 256, 256)
+  return canvas.toDataURL('image/jpeg', 0.85)
 }

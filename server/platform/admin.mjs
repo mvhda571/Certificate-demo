@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { findSessionUser } from './session.mjs';
 import { getAccountQuotas, quotaStorageMode } from '../tutor/quota.mjs';
+import { accessState, trialDays } from './access.mjs';
 
 const FEEDBACK_CATEGORIES = new Set(['technical', 'content', 'suggestion', 'other']);
 const FEEDBACK_STATUSES = new Set(['new', 'in_progress', 'resolved']);
@@ -69,6 +70,18 @@ async function submitFeedback(request, sql, user) {
   return json(201, { ok: true, id });
 }
 
+// O'quvchi o'zi yuborgan xabarlar va admin javoblari.
+async function listOwnFeedback(sql, user) {
+  const feedback = await sql`
+    SELECT id, category, message, status, admin_reply, replied_at, created_at
+    FROM app_feedback
+    WHERE user_id = ${user.id}
+    ORDER BY created_at DESC
+    LIMIT 30
+  `;
+  return json(200, { feedback });
+}
+
 async function getOverview(sql) {
   const [overview] = await sql`
     SELECT
@@ -82,6 +95,9 @@ async function getOverview(sql) {
       (SELECT count(*)::int FROM app_sessions WHERE end_reason = 'logout' AND logged_out_at >= now() - interval '24 hours') AS logouts_24h,
       (SELECT count(*)::int FROM app_sessions WHERE logged_out_at IS NULL AND expires_at > now() AND last_seen_at >= now() - interval '15 minutes') AS active_sessions,
       (SELECT count(*)::int FROM app_users WHERE premium_until > now()) AS premium_users,
+      (SELECT count(*)::int FROM app_users WHERE role = 'student' AND (premium_until IS NULL OR premium_until <= now()) AND trial_started_at + (${trialDays()} * interval '1 day') > now()) AS trial_users,
+      (SELECT count(*)::int FROM app_users WHERE role = 'student' AND (premium_until IS NULL OR premium_until <= now()) AND trial_started_at + (${trialDays()} * interval '1 day') <= now()) AS expired_users,
+      (SELECT count(*)::int FROM premium_requests WHERE status = 'pending') AS pending_requests,
       (SELECT COALESCE(sum(amount_tiyin), 0)::bigint FROM payment_transactions WHERE status = 'paid' AND provider <> 'demo') AS revenue_tiyin,
       (SELECT count(*)::int FROM payment_transactions WHERE status = 'paid' AND provider <> 'demo' AND paid_at >= now() - interval '30 days') AS payments_30d,
       pg_database_size(current_database())::bigint AS database_size_bytes
@@ -194,7 +210,7 @@ async function getUsers(request, sql) {
   const users = await sql`
     SELECT
       u.id, u.email, u.first_name, u.last_name, u.display_name,
-      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at, u.premium_until, u.learner_stage, u.focus_subjects,
+      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at, u.premium_until, u.trial_started_at, u.prep_reason_note, u.platform_goals, u.referral_source, u.photo_url, u.learner_stage, u.focus_subjects,
       (SELECT max(s.last_seen_at)
        FROM app_sessions s
        WHERE s.user_id = u.id) AS last_seen_at,
@@ -254,7 +270,7 @@ async function getUsers(request, sql) {
   `;
   const quotas = await getAccountQuotas(users);
   return json(200, {
-    users: users.map((user, index) => ({ ...user, ai_quota: quotas[index] })),
+    users: users.map((user, index) => ({ ...user, access: accessState(user), ai_quota: quotas[index] })),
     total: count.total,
     limit,
     offset,
@@ -269,7 +285,7 @@ async function getFeedback(request, sql) {
   const limit = Math.max(1, pageNumber(url.searchParams.get('limit'), 50, 100));
   const feedback = await sql`
     SELECT
-      f.id, f.category, f.message, f.status, f.created_at, f.updated_at,
+      f.id, f.category, f.message, f.status, f.admin_reply, f.replied_at, f.created_at, f.updated_at,
       u.id AS user_id, u.email, u.display_name
     FROM app_feedback f
     JOIN app_users u ON u.id = f.user_id
@@ -285,19 +301,46 @@ async function updateFeedback(request, sql, admin) {
   const { body, error } = await readJson(request);
   if (error) return error;
   const id = String(body.id || '');
-  const status = String(body.status || '');
-  if (!/^[\da-f-]{36}$/i.test(id) || !FEEDBACK_STATUSES.has(status)) {
+  const hasReply = Object.hasOwn(body, 'reply');
+  const reply = hasReply ? String(body.reply || '').trim() : null;
+  // Javob yozilsa va holat aytilmasa, xabar avtomatik "Yopildi" bo'ladi.
+  const status = String(body.status || (hasReply ? 'resolved' : ''));
+  if (!/^[\da-f-]{36}$/i.test(id) || !FEEDBACK_STATUSES.has(status) || (hasReply && (reply.length < 2 || reply.length > 2000))) {
     return json(400, { error: 'invalid_feedback_update' });
   }
   const [feedback] = await sql`
     UPDATE app_feedback
     SET status = ${status},
+        admin_reply = CASE WHEN ${hasReply} THEN ${reply} ELSE admin_reply END,
+        replied_at = CASE WHEN ${hasReply} THEN now() ELSE replied_at END,
         handled_by = ${admin.id},
         updated_at = now()
     WHERE id = ${id}
-    RETURNING id, status, updated_at
+    RETURNING id, status, admin_reply, replied_at, updated_at
   `;
   return feedback ? json(200, { feedback }) : json(404, { error: 'feedback_not_found' });
+}
+
+// Admin o'quvchiga qo'lda obuna kunlari qo'shadi (masalan naqd to'lov yoki sovg'a) yoki obunani bekor qiladi.
+async function grantAccess(request, sql) {
+  if (!requireSameOrigin(request)) return json(403, { error: 'origin_not_allowed' });
+  const { body, error } = await readJson(request);
+  if (error) return error;
+  const userId = String(body.userId || '');
+  const days = Number(body.days);
+  if (!/^[\da-f-]{36}$/i.test(userId) || !Number.isInteger(days) || days < -1 || days > 366 || days === 0) {
+    return json(400, { error: 'invalid_access_update' });
+  }
+  const [user] = days === -1
+    ? await sql`UPDATE app_users SET premium_until = NULL, updated_at = now() WHERE id = ${userId} AND role = 'student' RETURNING id, role, premium_until, trial_started_at, created_at`
+    : await sql`
+        UPDATE app_users
+        SET premium_until = GREATEST(COALESCE(premium_until, now()), now()) + (${days} * interval '1 day'), updated_at = now()
+        WHERE id = ${userId} AND role = 'student'
+        RETURNING id, role, premium_until, trial_started_at, created_at
+      `;
+  if (!user) return json(404, { error: 'user_not_found' });
+  return json(200, { user: { id: user.id, premium_until: user.premium_until, access: accessState(user) } });
 }
 
 export async function handleAdminRequest(request, sql) {
@@ -305,15 +348,17 @@ export async function handleAdminRequest(request, sql) {
   const method = request.method.toUpperCase();
 
   if (path === '/api/feedback') {
-    if (method !== 'POST') return json(405, { error: 'method_not_allowed' });
+    if (method !== 'POST' && method !== 'GET') return json(405, { error: 'method_not_allowed' });
     const user = await findSessionUser(sql, request);
-    return user ? submitFeedback(request, sql, user) : json(401, { error: 'unauthenticated' });
+    if (!user) return json(401, { error: 'unauthenticated' });
+    return method === 'GET' ? listOwnFeedback(sql, user) : submitFeedback(request, sql, user);
   }
 
   const allowed = {
     '/api/admin/overview': ['GET'],
     '/api/admin/analytics': ['GET'],
     '/api/admin/users': ['GET'],
+    '/api/admin/users/access': ['PATCH'],
     '/api/admin/feedback': ['GET'],
     '/api/admin/feedback/update': ['PATCH'],
   }[path];
@@ -327,6 +372,7 @@ export async function handleAdminRequest(request, sql) {
   if (path === '/api/admin/overview') return getOverview(sql);
   if (path === '/api/admin/analytics') return getAnalytics(request, sql);
   if (path === '/api/admin/users') return getUsers(request, sql);
+  if (path === '/api/admin/users/access') return grantAccess(request, sql);
   if (path === '/api/admin/feedback' && method === 'GET') return getFeedback(request, sql);
   if (path === '/api/admin/feedback/update' && method === 'PATCH') return updateFeedback(request, sql, user);
   return json(404, { error: 'not_found' });

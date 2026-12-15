@@ -1,5 +1,6 @@
 import { getDatabase } from '../platform/db.mjs';
 import { findSessionUser, hasSessionCookie } from '../platform/session.mjs';
+import { accessState } from '../platform/access.mjs';
 
 // Google ID token (GIS "credential") imzosini Google ochiq kalitlari bilan tekshiramiz.
 const CERTS_URL = () => process.env.GOOGLE_CERTS_URL || 'https://www.googleapis.com/oauth2/v3/certs';
@@ -83,13 +84,13 @@ export async function identifyStudent(request) {
     email: String(account.email || '').toLowerCase(),
     emailVerified: Boolean(account.email_verified_at),
     premiumUntil: account.premium_until || null,
+    access: accessState(account),
   };
 }
 
 // Cheksiz limit faqat email'i Google orqali tasdiqlangan akkauntga beriladi:
 // lokal ro'yxatdan o'tishda istalgan email yozish mumkin.
 export function isUnlimited(student) {
-  if (student?.premiumUntil && new Date(student.premiumUntil).getTime() > Date.now()) return true;
   if (!student?.email || student.emailVerified !== true) return false;
   const emails = String(process.env.TUTOR_UNLIMITED_EMAILS || '')
     .split(',')

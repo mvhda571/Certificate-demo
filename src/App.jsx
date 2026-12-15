@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './components/Sidebar'
 import { PageHeader } from './components/PageHeader'
@@ -31,6 +31,19 @@ import { BottomNav } from './components/BottomNav'
 import { MistakesPage } from './pages/MistakesPage'
 import { WeakTopicsDrillPage } from './pages/WeakTopicsDrillPage'
 import { ProfileRealtimeSync } from './components/ProfileRealtimeSync'
+import { SubscriptionPage } from './pages/SubscriptionPage'
+import { getAccess } from './utils/premium'
+
+// Bepul sinov tugagan va obuna to'lanmagan o'quvchiga faqat profil, obuna va adminga yozish ochiq qoladi.
+const OPEN_WITHOUT_ACCESS = ['/profile', '/subscription', '/feedback', '/analytics']
+
+function AccessGuard({ children }) {
+  const location = useLocation()
+  const profile = useUserStore((state) => state.profile)
+  const access = getAccess(profile)
+  if (!access.active && !OPEN_WITHOUT_ACCESS.some((path) => location.pathname.startsWith(path))) return <SubscriptionPage locked/>
+  return children
+}
 
 function App() {
   const { darkMode, language } = useThemeStore()
@@ -91,7 +104,7 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.25 }}
               >
-                <Routes>
+                <AccessGuard><Routes>
                   <Route path="/" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <HomePage />} />
                   <Route path="/subjects" element={<SubjectsPage />} />
                   <Route path="/fanlar" element={<SubjectsPage />} />
@@ -117,6 +130,7 @@ function App() {
                   <Route path="/tutor" element={<TutorPage />} />
                   <Route path="/profile" element={<ProfilePage />} />
                   <Route path="/feedback" element={<FeedbackPage />} />
+                  <Route path="/subscription" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <SubscriptionPage />} />
                   <Route path="/admin" element={userRole === 'admin' ? <AdminPage /> : <Navigate to="/" replace />} />
                   <Route path="/results" element={<ResultsPage />} />
                   <Route path="/mistakes" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <MistakesPage />} />
@@ -125,7 +139,7 @@ function App() {
                   <Route path="/login" element={<HomePage />} />
                   <Route path="/analytics" element={<ProfilePage />} />
                   <Route path="*" element={<NotFoundPage />} />
-                </Routes>
+                </Routes></AccessGuard>
               </motion.div>
             </AnimatePresence>
             <ProfileRealtimeSync />

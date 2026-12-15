@@ -25,6 +25,9 @@ export async function handleTranscribeRequest(request) {
   if (!student) {
     return jsonResponse(401, { error: 'Ovozli savol uchun tizimga kiring.', code: 'unauthenticated' });
   }
+  if (student.access && !student.access.active) {
+    return jsonResponse(402, { error: 'Bepul sinov muddati tugadi. Davom etish uchun obunani faollashtiring.', code: 'subscription_required' });
+  }
   const declaredSize = Number(request.headers.get('content-length') || 0);
   if (declaredSize > MAX_AUDIO_BYTES + 64 * 1024) {
     return jsonResponse(413, { error: 'Ovozli xabar juda katta. 60 soniyagacha yozing.' });

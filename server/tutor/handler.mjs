@@ -348,7 +348,12 @@ function streamAnswer({ attempts, makeRequest, notes, reservation, requestSignal
 async function requireStudent(request) {
   try {
     const student = await identifyStudent(request);
-    return student ? { student } : { response: jsonResponse(401, { error: 'Savol berish uchun tizimga kiring.', code: 'unauthenticated' }) };
+    if (!student) return { response: jsonResponse(401, { error: 'Savol berish uchun tizimga kiring.', code: 'unauthenticated' }) };
+    // Bepul sinov tugagan va obuna to'lanmagan bo'lsa AI Tutor ishlamaydi (402 — to'lov kerak).
+    if (student.access && !student.access.active) {
+      return { response: jsonResponse(402, { error: 'Bepul sinov muddati tugadi. Davom etish uchun obunani faollashtiring.', code: 'subscription_required' }) };
+    }
+    return { student };
   } catch (error) {
     console.error('[tutor] session check failed:', error?.message || error);
     return { response: jsonResponse(503, { error: 'Akkauntni tekshirib bo‘lmadi. Birozdan so‘ng urinib ko‘ring.' }) };

@@ -2,7 +2,7 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { notifyStreak } from '../utils/rewardNotifications'
 
-const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', examDate: '', premiumUntil: '', role: 'student' }
+const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', examDate: '', premiumUntil: '', access: null, firstName: '', lastName: '', prepReason: '', prepReasonNote: '', learnerStage: '', focusSubjects: [], platformGoals: [], referralSource: '', role: 'student' }
 
 function dateKey(value) {
   if (!value) return null
@@ -24,8 +24,15 @@ function profileFromUser(user) {
     city: user.city || '',
     examDate: dateKey(user.examDate) || '',
     premiumUntil: user.premiumUntil || '',
+    access: user.access || null,
+    firstName: user.firstName || '',
+    lastName: user.lastName || '',
+    prepReason: user.prepReason || '',
+    prepReasonNote: user.prepReasonNote || '',
     learnerStage: user.learnerStage || '',
     focusSubjects: Array.isArray(user.focusSubjects) ? user.focusSubjects : [],
+    platformGoals: Array.isArray(user.platformGoals) ? user.platformGoals : [],
+    referralSource: user.referralSource || '',
     role: user.role || 'student',
     streak: Number(user.streak) || 0,
     lastStudyDate: dateKey(user.lastStudyDate),
@@ -69,15 +76,36 @@ export const useUserStore = create(persist((set, get) => ({
     streakCelebration: 0,
     realtimeStatus: 'idle',
   }),
-  updateProfile: async (profile) => {
+  // Faqat berilgan maydonlar yuboriladi (masalan { city } yoki { focusSubjects }).
+  updateProfile: async (fields) => {
+    const allowed = ['name', 'telegram', 'targetGrade', 'city', 'examDate', 'learnerStage', 'focusSubjects', 'prepReason', 'prepReasonNote', 'platformGoals', 'referralSource']
+    const payload = Object.fromEntries(allowed.filter(key => fields[key] !== undefined).map(key => [key, fields[key]]))
     const response = await fetch('/api/auth/profile', {
       method: 'PATCH',
       credentials: 'same-origin',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ name: profile.name, telegram: profile.telegram, targetGrade: profile.targetGrade, city: profile.city, examDate: profile.examDate }),
+      body: JSON.stringify(payload),
     })
     const result = await response.json().catch(() => ({}))
     if (!response.ok) throw new Error(result.error || 'profile_update_failed')
+    set({ profile: profileFromUser(result.user) })
+  },
+  // Server'dagi joriy holatni qayta oladi (masalan admin obunani tasdiqlagandan keyin).
+  refreshUser: async () => {
+    const response = await fetch('/api/auth/me', { credentials: 'same-origin', headers: { Accept: 'application/json' }, cache: 'no-store' })
+    if (!response.ok) return
+    const { user } = await response.json().catch(() => ({}))
+    if (user) set({ profile: profileFromUser(user), points: Number(user.points ?? user.xp) || 0 })
+  },
+  setAvatar: async (dataUrl) => {
+    const response = await fetch('/api/auth/avatar', {
+      method: dataUrl ? 'PUT' : 'DELETE',
+      credentials: 'same-origin',
+      headers: { Accept: 'application/json', ...(dataUrl ? { 'Content-Type': 'application/json' } : {}) },
+      ...(dataUrl ? { body: JSON.stringify({ image: dataUrl }) } : {}),
+    })
+    const result = await response.json().catch(() => ({}))
+    if (!response.ok) throw new Error(result.error || 'avatar_failed')
     set({ profile: profileFromUser(result.user) })
   },
   changePassword: async ({ currentPassword, newPassword }) => {

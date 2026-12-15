@@ -1,61 +1,30 @@
 import { useCallback, useEffect, useState } from 'react'
+import { toast } from 'sonner'
+import { FiActivity, FiAlertCircle, FiChevronDown, FiCreditCard, FiDollarSign, FiGrid, FiInbox, FiMessageSquare, FiRefreshCw, FiSearch, FiSend, FiUsers } from 'react-icons/fi'
 import { PaymentCardsPanel, PremiumRequestsPanel } from '../components/PremiumAdminPanels'
 import { formatDateTime, formatNumber } from '../utils/format'
+import { premiumErrorText } from '../utils/premium'
 
-
-const stageLabels = {
-  grade9: '9-sinf',
-  grade10: '10-sinf',
-  grade11: '11-sinf',
-  graduate: 'Abituriyent',
-  student: 'Talaba',
-  adult: 'Ishlaydi / boshqa',
+const stageLabels = { grade9: '9-sinf', grade10: '10-sinf', grade11: '11-sinf', graduate: 'Abituriyent', student: 'Talaba', adult: 'Ishlaydi / boshqa' }
+const subjectLabels = { 'ona-tili-adabiyot': 'Ona tili va adabiyot', matematika: 'Matematika', tarix: 'Tarix', 'ingliz-tili': 'Ingliz tili', fizika: 'Fizika', kimyo: 'Kimyo', biologiya: 'Biologiya', boshqa: 'Boshqa' }
+const reasonLabels = { university: 'OTMga kirish', bonus: 'Qo‘shimcha ball / imtiyoz', check: 'Bilimini sinash', career: 'Ish / malaka', other: 'Boshqa' }
+const goalLabels = { konspekt: 'Konspekt', tests: 'Testlar', mock: 'Imtihon simulyatsiyasi', tutor: 'AI Tutor', flashcards: 'Flashcardlar', mistakes: 'Xatolar ustida ishlash' }
+const sourceLabels = { telegram: 'Telegram', instagram: 'Instagram', friend: 'Do‘stidan', school: 'Maktab / o‘qituvchi', search: 'Google / qidiruv', other: 'Boshqa' }
+const categoryLabels = { technical: 'Texnik muammo', content: 'Dars mazmuni', suggestion: 'Taklif', other: 'Boshqa' }
+const statusLabels = { new: 'Yangi', in_progress: 'Ko‘rib chiqilmoqda', resolved: 'Yopildi' }
+const ACCESS = {
+  trial: ['Sinovda', 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300'],
+  paid: ['Obuna faol', 'bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300'],
+  expired: ['Muddati tugagan', 'bg-red-50 text-red-700 dark:bg-red-500/10 dark:text-red-300'],
+  admin: ['Admin', 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'],
 }
+const TABS = [['overview', 'Umumiy', FiGrid], ['payments', 'To‘lovlar', FiCreditCard], ['users', 'O‘quvchilar', FiUsers], ['messages', 'Xabarlar', FiMessageSquare]]
 
-const subjectLabels = {
-  'ona-tili-adabiyot': 'Ona tili va adabiyot',
-  matematika: 'Matematika',
-  tarix: 'Tarix',
-  'ingliz-tili': 'Ingliz tili',
-  fizika: 'Fizika',
-  kimyo: 'Kimyo',
-  biologiya: 'Biologiya',
-  boshqa: 'Boshqa',
-}
-
-const categoryLabels = {
-  technical: 'Texnik muammo',
-  content: 'Dars mazmuni',
-  suggestion: 'Taklif',
-  other: 'Boshqa',
-}
-
-const statusLabels = {
-  new: 'Yangi',
-  in_progress: 'Ko‘rib chiqilmoqda',
-  resolved: 'Yopildi',
-}
-
-function formatDate(value) {
-  return value ? formatDateTime(value) : 'Ma’lumot yo‘q'
-}
-
+const formatDate = value => value ? formatDateTime(value) : '—'
 const countryNames = new Intl.DisplayNames(['uz'], { type: 'region' })
-
-function formatCountry(code) {
-  if (!code) return 'Aniqlanmadi'
-  return `${countryNames.of(code) || code} (${code})`
-}
-
-function formatDatabaseSize(value) {
-  const bytes = Number(value)
-  return Number.isFinite(bytes) ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : 'Ma’lumot yo‘q'
-}
-
-
-function formatRevenue(tiyin) {
-  return `${formatNumber((Number(tiyin) || 0) / 100)} so‘m`
-}
+const formatCountry = code => code ? `${countryNames.of(code) || code} (${code})` : 'Aniqlanmadi'
+const formatRevenue = tiyin => `${formatNumber((Number(tiyin) || 0) / 100)} so‘m`
+const formatSize = value => Number.isFinite(Number(value)) ? `${(Number(value) / (1024 * 1024)).toFixed(1)} MB` : '—'
 
 async function requestJson(path, options) {
   const response = await fetch(path, {
@@ -64,190 +33,274 @@ async function requestJson(path, options) {
     ...options,
   })
   const result = await response.json().catch(() => ({}))
-  if (!response.ok) throw new Error(result.error || 'So‘rov bajarilmadi')
+  if (!response.ok) throw new Error(result.error || 'request_failed')
   return result
 }
 
-export function AdminPage() {
-  const [overview, setOverview] = useState(null)
-  const [analytics, setAnalytics] = useState(null)
-  const [analyticsPeriod, setAnalyticsPeriod] = useState('day')
-  const [quotaStorage, setQuotaStorage] = useState(null)
-  const [users, setUsers] = useState([])
-  const [totalUsers, setTotalUsers] = useState(0)
-  const [feedback, setFeedback] = useState([])
-  const [feedbackStatus, setFeedbackStatus] = useState('all')
-  const [search, setSearch] = useState('')
-  const [activeSearch, setActiveSearch] = useState('')
-  const [userOffset, setUserOffset] = useState(0)
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState('')
+function initialTab() {
+  const hash = window.location.hash.slice(1)
+  return TABS.some(([id]) => id === hash) ? hash : 'overview'
+}
 
-  const fetchDashboardData = useCallback(async (userSearch, selectedStatus, offset, period) => {
-    const query = new URLSearchParams({ status: selectedStatus })
-    const userQuery = new URLSearchParams({ search: userSearch, limit: '50', offset: String(offset) })
-    const analyticsQuery = new URLSearchParams({ period })
-    return Promise.all([
-      requestJson('/api/admin/overview'),
-      requestJson(`/api/admin/users?${userQuery}`),
-      requestJson(`/api/admin/feedback?${query}`),
-      requestJson(`/api/admin/analytics?${analyticsQuery}`),
-    ]).then(([overviewResult, usersResult, feedbackResult, analyticsResult]) => ({ overviewResult, usersResult, feedbackResult, analyticsResult }))
-  }, [])
+export function AdminPage() {
+  const [tab, setTab] = useState(initialTab)
+  const [overview, setOverview] = useState(null)
+  const [overviewKey, setOverviewKey] = useState(0)
 
   useEffect(() => {
     let active = true
-    fetchDashboardData('', 'all', 0, 'day').then(({ overviewResult, usersResult, feedbackResult, analyticsResult }) => {
-      if (!active) return
-      setOverview(overviewResult.overview)
-      setQuotaStorage(overviewResult.quotaStorage)
-      setUsers(usersResult.users)
-      setTotalUsers(usersResult.total)
-      setFeedback(feedbackResult.feedback)
-      setAnalytics(analyticsResult)
-    }).catch(loadError => {
-      if (!active) return
-      console.error('[admin] Dashboard data could not be loaded:', loadError.message)
-      setError(loadError.message === 'unauthenticated' || loadError.message === 'forbidden'
-        ? 'Ushbu bo‘limga ruxsatingiz yo‘q. Admin akkaunt bilan qayta kiring.'
-        : 'Ma’lumotlarni yuklab bo‘lmadi. Server holatini tekshiring.')
-    }).finally(() => {
-      if (active) setLoading(false)
-    })
+    requestJson('/api/admin/overview')
+      .then(result => { if (active) setOverview(result) })
+      .catch(error => { if (active) toast.error(error.message === 'forbidden' ? 'Bu bo‘lim faqat admin uchun.' : 'Statistikani yuklab bo‘lmadi.') })
     return () => { active = false }
-  }, [fetchDashboardData])
+  }, [overviewKey])
 
-  const loadData = async (userSearch, selectedStatus, offset = userOffset, period = analyticsPeriod) => {
-    setLoading(true)
-    setError('')
-    try {
-      const { overviewResult, usersResult, feedbackResult, analyticsResult } = await fetchDashboardData(userSearch, selectedStatus, offset, period)
-      setOverview(overviewResult.overview)
-      setQuotaStorage(overviewResult.quotaStorage)
-      setUsers(usersResult.users)
-      setTotalUsers(usersResult.total)
-      setFeedback(feedbackResult.feedback)
-      setAnalytics(analyticsResult)
-      setAnalyticsPeriod(period)
-      setUserOffset(offset)
-    } catch (loadError) {
-      console.error('[admin] Dashboard data could not be loaded:', loadError.message)
-      setError(loadError.message === 'unauthenticated' || loadError.message === 'forbidden'
-        ? 'Ushbu bo‘limga ruxsatingiz yo‘q. Admin akkaunt bilan qayta kiring.'
-        : 'Ma’lumotlarni yuklab bo‘lmadi. Server holatini tekshiring.')
-    } finally {
-      setLoading(false)
-    }
+  const refreshOverview = useCallback(() => setOverviewKey(key => key + 1), [])
+  const openTab = (id) => {
+    setTab(id)
+    window.history.replaceState(null, '', `#${id}`)
+    refreshOverview()
   }
+  const counts = { payments: overview?.overview?.pending_requests, messages: overview?.overview?.new_feedback }
 
-  const searchUsers = (event) => {
-    event.preventDefault()
-    setActiveSearch(search.trim())
-    loadData(search.trim(), feedbackStatus, 0)
-  }
-
-  const changeFeedbackStatus = async (id, status) => {
-    setError('')
-    try {
-      const result = await requestJson('/api/admin/feedback/update', {
-        method: 'PATCH',
-        body: JSON.stringify({ id, status }),
-      })
-      setFeedback(items => items.map(item => item.id === id ? { ...item, ...result.feedback } : item))
-    } catch (updateError) {
-      console.error('[admin] Feedback status update failed:', updateError.message)
-      setError('Xabar holatini saqlab bo‘lmadi. Qayta urinib ko‘ring.')
-    }
-  }
-
-  return <div className="space-y-6">
-    <section className="hero-panel"><p className="eyebrow">Himoyalangan bo‘lim</p><h1 className="page-title">Administrator paneli</h1><p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Davlat kodi faqat Netlify bergan taxminiy ma’lumotdan olinadi; xom IP saqlanmaydi. Lokal rejimda davlat aniqlanmasligi mumkin. Dars faolligi faqat serverga yuborilgan yakunlash hodisalarini bildiradi.</p></section>
-    {error && <p role="alert" className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700 dark:border-red-500/30 dark:bg-red-500/10 dark:text-red-300">{error}</p>}
-    {loading && <p role="status" className="text-sm text-slate-500">Ma’lumotlar yuklanmoqda...</p>}
-    {overview && <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-      <Summary label="Jami foydalanuvchi" value={overview.total_users}/>
-      <Summary label="Faol akkaunt" value={overview.active_users}/>
-      <Summary label="Yangi (7 kun)" value={overview.new_users_7d}/>
-      <Summary label="Tugallangan dars" value={overview.completed_lessons}/>
-      <Summary label="Yangi fikrlar" value={overview.new_feedback}/>
-      <Summary label="Kirishlar (24 soat)" value={overview.logins_24h}/>
-      <Summary label="Kirgan foydalanuvchilar (24 soat)" value={overview.visitors_24h}/>
-      <Summary label="Chiqishlar (24 soat)" value={overview.logouts_24h}/>
-      <Summary label="Yaqinda faol seanslar (15 daqiqa)" value={overview.active_sessions}/>
-      <Summary label="Premium obunachilar" value={overview.premium_users}/>
-      <Summary label="Jami daromad" value={formatRevenue(overview.revenue_tiyin)}/>
-      <Summary label="To‘lovlar (30 kun)" value={overview.payments_30d}/>
-      <Summary label="Ma’lumotlar bazasi hajmi" value={formatDatabaseSize(overview.database_size_bytes)}/>
-    </section>}
-    <PremiumRequestsPanel/>
-    <PaymentCardsPanel/>
-    <section className="card-panel p-5 sm:p-6">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div><h2 className="text-lg font-bold">Foydalanuvchi faolligi</h2><p className="text-sm text-slate-500">Tashriflar, noyob akkauntlar, loginlar, chiqishlar va yangi ro‘yxatdan o‘tishlar.</p></div>
-        <select aria-label="Grafik davri" value={analyticsPeriod} onChange={event => loadData(activeSearch, feedbackStatus, userOffset, event.target.value)} className="form-input w-auto">
-          <option value="day">Kunlik · 30 kun</option><option value="week">Haftalik · 12 hafta</option><option value="month">Oylik · 12 oy</option>
-        </select>
-      </div>
-      {analytics?.series?.length > 0 && <ActivityChart series={analytics.series}/>}
-      <p className="mt-3 text-xs text-slate-500">Vaqt: Toshkent. Chiqishlar faqat foydalanuvchi “Chiqish” tugmasini bosganda qayd etiladi; oynani yopish alohida chiqish hisoblanmaydi.</p>
+  return <div className="space-y-5">
+    <section className="hero-panel flex flex-wrap items-end justify-between gap-3">
+      <div><p className="eyebrow">Administrator</p><h1 className="page-title">Boshqaruv paneli</h1><p className="mt-1 text-sm text-slate-600 dark:text-slate-300">To‘lovlarni tasdiqlash, kartalar, o‘quvchilar va ularning xabarlari — hammasi shu yerda.</p></div>
+      <button type="button" onClick={refreshOverview} className="btn-secondary px-3 py-2 text-sm"><FiRefreshCw/> Yangilash</button>
     </section>
-    {quotaStorage && quotaStorage !== 'upstash' && <p role="status" className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200">AI kvota hisoblagichi Upstash Redis’siz xotirada ishlayapti. Server nusxalari orasida umumiy bo‘lmagani uchun admin panelda har bir o‘quvchining aniq sarfini ko‘rsatib bo‘lmaydi.</p>}
-    <section className="card-panel p-5 sm:p-6">
-      <div className="flex flex-wrap items-end justify-between gap-3"><div><h2 className="text-lg font-bold">Foydalanuvchilar</h2><p className="text-xs text-slate-500">Ko‘rsatilmoqda: {users.length ? userOffset + 1 : 0}–{userOffset + users.length} / {totalUsers}</p></div><form onSubmit={searchUsers} className="flex w-full gap-2 sm:w-auto"><input value={search} onChange={event => setSearch(event.target.value)} maxLength={100} className="form-input min-w-0" placeholder="Ism, email yoki shahar"/><button className="btn-secondary shrink-0">Qidirish</button></form></div>
-      <div className="mt-4 space-y-3">
-        {users.map(user => <article key={user.id} className="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
-          <div className="flex flex-wrap justify-between gap-2"><div><h3 className="font-bold">{user.display_name || `${user.first_name} ${user.last_name}`}</h3><p className="text-sm text-slate-500">{user.email}</p></div><span className="text-xs text-slate-500">{user.role} · {user.status}</span></div>
-          <div className="mt-3 grid gap-2 text-sm sm:grid-cols-3"><p><b>Shahar:</b> {user.city || 'Kiritilmagan'}</p><p><b>Maqsad daraja:</b> {user.target_grade || 'Kiritilmagan'}</p><p><b>Kim:</b> {stageLabels[user.learner_stage] || 'Kiritilmagan'}</p><p><b>Fanlar:</b> {user.focus_subjects?.length ? user.focus_subjects.map(id => subjectLabels[id] || id).join(', ') : 'Kiritilmagan'}</p><p><b>Oxirgi kirish:</b> {formatDate(user.last_login_at)}</p><p><b>Oxirgi kirgan davlat:</b> {formatCountry(user.last_login_country)}</p><p><b>Oxirgi faollik:</b> {formatDate(user.last_seen_at)}</p><p><b>XP / streak:</b> {user.xp} / {user.streak}</p><p><b>AI savollari (bugun):</b> {formatQuota(user.ai_quota)}</p><p><b>Tugallangan dars:</b> {user.completed_lessons}</p><p><b>Oxirgi dars:</b> {formatDate(user.last_lesson_at)}</p><p><b>Ro‘yxatdan o‘tgan:</b> {formatDate(user.created_at)}</p><p><b>Premium:</b> {user.premium_until && new Date(user.premium_until) > new Date() ? formatDate(user.premium_until) + ' gacha' : 'Yo‘q'}</p></div>
-          {user.recent_sessions?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi kirishlar</p><ul className="mt-2 space-y-1 text-xs text-slate-600 dark:text-slate-300">{user.recent_sessions.map((session, index) => <li key={`${user.id}-${session.signedInAt}-${index}`}>{formatDate(session.signedInAt)} · {formatCountry(session.countryCode)} · {session.endReason === 'logout' ? `chiqdi: ${formatDate(session.signedOutAt)}` : session.endReason === 'password_change' ? 'parol yangilanganda seans bekor qilingan' : 'chiqish qayd etilmagan'}</li>)}</ul></div>}
-          {user.recent_lessons?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi mavzular</p><ul className="mt-2 space-y-1 text-sm">{user.recent_lessons.map((lesson, index) => <li key={`${lesson.subjectId}-${lesson.lessonId}-${index}`}><b>{lesson.title || lesson.lessonId || 'Mavzu'}</b> <span className="text-slate-500">({lesson.subjectId || 'fan'}) · {formatDate(lesson.completedAt)}</span></li>)}</ul></div>}
-        </article>)}
-        {!loading && users.length === 0 && <p className="py-5 text-center text-sm text-slate-500">{activeSearch ? 'Qidiruv bo‘yicha foydalanuvchi topilmadi.' : 'Hozircha foydalanuvchi yo‘q.'}</p>}
-      </div>
-      <div className="mt-4 flex justify-end gap-2"><button type="button" disabled={loading || userOffset === 0} onClick={() => loadData(activeSearch, feedbackStatus, Math.max(0, userOffset - 50))} className="btn-secondary disabled:opacity-50">Oldingi</button><button type="button" disabled={loading || userOffset + users.length >= totalUsers} onClick={() => loadData(activeSearch, feedbackStatus, userOffset + 50)} className="btn-secondary disabled:opacity-50">Keyingi</button></div>
-    </section>
-    <section className="card-panel p-5 sm:p-6">
-      <div className="flex flex-wrap items-center justify-between gap-3"><div><h2 className="text-lg font-bold">Fikr-mulohazalar qutisi</h2><p className="text-sm text-slate-500">Xabar holatini shu yerdan yangilang.</p></div><select value={feedbackStatus} onChange={event => { setFeedbackStatus(event.target.value); loadData(activeSearch, event.target.value) }} className="form-input w-auto"><option value="all">Barchasi</option><option value="new">Yangi</option><option value="in_progress">Ko‘rib chiqilmoqda</option><option value="resolved">Yopildi</option></select></div>
-      <div className="mt-4 space-y-3">
-        {feedback.map(item => <article key={item.id} className="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
-          <div className="flex flex-wrap items-start justify-between gap-3"><div><p className="text-xs font-semibold text-blue-600">{categoryLabels[item.category] || item.category} · {formatDate(item.created_at)}</p><p className="mt-2 whitespace-pre-wrap text-sm">{item.message}</p><p className="mt-2 text-xs text-slate-500">{item.display_name || item.email} · {item.email}</p></div><select aria-label="Xabar holati" value={item.status} onChange={event => changeFeedbackStatus(item.id, event.target.value)} className="form-input w-auto text-xs">{Object.entries(statusLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></div>
-        </article>)}
-        {!loading && feedback.length === 0 && <p className="py-5 text-center text-sm text-slate-500">Bu holatda xabar yo‘q.</p>}
-      </div>
-    </section>
+    <nav aria-label="Admin bo‘limlari" className="sticky top-2 z-20 flex gap-1 overflow-x-auto rounded-2xl bg-slate-100/95 p-1 backdrop-blur dark:bg-slate-800/95">
+      {TABS.map(([id, label, Icon]) => <button key={id} type="button" onClick={() => openTab(id)} aria-current={tab === id ? 'page' : undefined} className={`flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-bold transition ${tab === id ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'}`}>
+        <Icon/> {label}{counts[id] > 0 && <span className="grid min-w-5 place-items-center rounded-full bg-red-500 px-1.5 text-[11px] text-white">{counts[id]}</span>}
+      </button>)}
+    </nav>
+    {tab === 'overview' && <OverviewTab data={overview} onOpen={openTab}/>}
+    {tab === 'payments' && <PaymentsTab/>}
+    {tab === 'users' && <UsersTab/>}
+    {tab === 'messages' && <MessagesTab onChange={refreshOverview}/>}
   </div>
 }
 
-function Summary({ label, value }) {
-  return <article className="card-panel p-4"><p className="text-xs text-slate-500">{label}</p><p className="mt-2 text-2xl font-black">{value ?? 0}</p></article>
+function Stat({ label, value, hint }) {
+  return <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60"><p className="text-xs text-slate-500">{label}</p><p className="mt-1 text-2xl font-black">{value ?? 0}</p>{hint && <p className="mt-0.5 text-[11px] text-slate-400">{hint}</p>}</div>
 }
 
-function formatQuota(quota) {
-  if (quota?.unlimited) return 'Cheksiz'
-  return quota?.available
-    ? `${quota.used} / ${quota.limit}`
-    : `Sarf noma’lum · limit ${quota?.limit ?? '—'}`
+function OverviewTab({ data, onOpen }) {
+  const [period, setPeriod] = useState('day')
+  const [analytics, setAnalytics] = useState(null)
+  useEffect(() => {
+    let active = true
+    requestJson(`/api/admin/analytics?period=${period}`).then(result => { if (active) setAnalytics(result) }).catch(() => {})
+    return () => { active = false }
+  }, [period])
+  const o = data?.overview
+  if (!o) return <p role="status" className="py-8 text-center text-sm text-slate-500">Yuklanmoqda...</p>
+  const todo = [
+    o.pending_requests > 0 && ['payments', FiCreditCard, `${o.pending_requests} ta to‘lov cheki tasdiq kutyapti`, 'To‘lovlar bo‘limida chekni ko‘rib, tasdiqlang yoki rad eting.'],
+    o.new_feedback > 0 && ['messages', FiInbox, `${o.new_feedback} ta yangi xabar`, 'O‘quvchilar taklif va savollariga javob yozing.'],
+  ].filter(Boolean)
+  return <div className="space-y-5">
+    <section className="card-panel p-5 sm:p-6">
+      <h2 className="flex items-center gap-2 text-lg font-bold"><FiAlertCircle className="text-amber-500"/> Bugun nima qilish kerak?</h2>
+      {todo.length
+        ? <div className="mt-3 grid gap-2 sm:grid-cols-2">{todo.map(([tab, Icon, title, hint]) => <button key={tab} type="button" onClick={() => onOpen(tab)} className="flex items-start gap-3 rounded-2xl border-2 border-amber-200 bg-amber-50 p-4 text-left transition hover:border-amber-400 dark:border-amber-500/30 dark:bg-amber-500/10"><Icon className="mt-0.5 shrink-0 text-amber-600"/><span><span className="block font-bold">{title}</span><span className="block text-sm text-slate-600 dark:text-slate-300">{hint}</span></span></button>)}</div>
+        : <p className="mt-2 text-sm text-emerald-600">Hammasi joyida — kutayotgan to‘lov yoki xabar yo‘q.</p>}
+    </section>
+    <section className="card-panel p-5 sm:p-6">
+      <h2 className="flex items-center gap-2 font-bold"><FiUsers className="text-blue-600"/> O‘quvchilar</h2>
+      <div className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-5">
+        <Stat label="Jami" value={o.total_users}/>
+        <Stat label="Yangi (7 kun)" value={o.new_users_7d}/>
+        <Stat label="Bepul sinovda" value={o.trial_users}/>
+        <Stat label="Obuna faol" value={o.premium_users}/>
+        <Stat label="Muddati tugagan" value={o.expired_users} hint="To‘lov qilmagan"/>
+      </div>
+    </section>
+    <div className="grid gap-5 lg:grid-cols-2">
+      <section className="card-panel p-5 sm:p-6">
+        <h2 className="flex items-center gap-2 font-bold"><FiDollarSign className="text-emerald-600"/> Moliya</h2>
+        <div className="mt-3 grid grid-cols-2 gap-2"><Stat label="Jami daromad" value={formatRevenue(o.revenue_tiyin)}/><Stat label="To‘lovlar (30 kun)" value={o.payments_30d}/></div>
+      </section>
+      <section className="card-panel p-5 sm:p-6">
+        <h2 className="flex items-center gap-2 font-bold"><FiActivity className="text-orange-500"/> Faollik (24 soat)</h2>
+        <div className="mt-3 grid grid-cols-3 gap-2"><Stat label="Kirgan o‘quvchi" value={o.visitors_24h}/><Stat label="Hozir onlayn" value={o.active_sessions} hint="15 daqiqa ichida"/><Stat label="Tugallangan dars" value={o.completed_lessons} hint="Jami"/></div>
+      </section>
+    </div>
+    <section className="card-panel p-5 sm:p-6">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div><h2 className="font-bold">Faollik grafigi</h2><p className="text-sm text-slate-500">Tashriflar, kirishlar va yangi ro‘yxatdan o‘tishlar (Toshkent vaqti).</p></div>
+        <select aria-label="Grafik davri" value={period} onChange={event => setPeriod(event.target.value)} className="form-input w-auto"><option value="day">Kunlik · 30 kun</option><option value="week">Haftalik · 12 hafta</option><option value="month">Oylik · 12 oy</option></select>
+      </div>
+      {analytics?.series?.length > 0 && <ActivityChart series={analytics.series}/>}
+    </section>
+    <p className="text-xs text-slate-400">Ma’lumotlar bazasi hajmi: {formatSize(o.database_size_bytes)}{data.quotaStorage && data.quotaStorage !== 'upstash' ? ' · AI limit hisoblagichi xotirada (Upstash ulanmagan)' : ''}</p>
+  </div>
+}
+
+function PaymentsTab() {
+  return <div className="space-y-5">
+    <section className="rounded-2xl border border-blue-200 bg-blue-50 p-4 text-sm text-blue-900 dark:border-blue-500/30 dark:bg-blue-500/10 dark:text-blue-100">
+      <p className="font-bold">Qanday ishlaydi?</p>
+      <ol className="mt-1 list-decimal space-y-0.5 pl-5"><li>Pastda <b>“Karta qo‘shish”</b> tugmasi bilan pul tushadigan kartangizni kiriting.</li><li>O‘quvchi shu kartaga obuna summasini o‘tkazib, chek skrinshotini yuboradi.</li><li>“To‘lov cheklari” ro‘yxatida chekni ko‘ring va <b>Tasdiqlash</b>ni bosing — o‘quvchiga 30 kunlik obuna avtomatik qo‘shiladi.</li></ol>
+    </section>
+    <PaymentCardsPanel/>
+    <PremiumRequestsPanel/>
+  </div>
+}
+
+function UsersTab() {
+  const [search, setSearch] = useState('')
+  const [query, setQuery] = useState({ search: '', offset: 0 })
+  const [data, setData] = useState({ users: [], total: 0 })
+  const [loading, setLoading] = useState(true)
+  const [reloadKey, setReloadKey] = useState(0)
+  useEffect(() => {
+    let active = true
+    const params = new URLSearchParams({ search: query.search, limit: '30', offset: String(query.offset) })
+    requestJson(`/api/admin/users?${params}`)
+      .then(result => { if (active) setData({ users: result.users, total: result.total }) })
+      .catch(() => { if (active) toast.error('O‘quvchilarni yuklab bo‘lmadi.') })
+      .finally(() => { if (active) setLoading(false) })
+    return () => { active = false }
+  }, [query, reloadKey])
+  const go = next => { setLoading(true); setQuery(next) }
+  return <section className="card-panel p-5 sm:p-6">
+    <div className="flex flex-wrap items-end justify-between gap-3">
+      <div><h2 className="text-lg font-bold">O‘quvchilar</h2><p className="text-xs text-slate-500">{data.users.length ? `${query.offset + 1}–${query.offset + data.users.length}` : 0} / {data.total}</p></div>
+      <form onSubmit={event => { event.preventDefault(); go({ search: search.trim(), offset: 0 }) }} className="flex w-full gap-2 sm:w-auto"><span className="relative flex-1"><FiSearch className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"/><input value={search} onChange={event => setSearch(event.target.value)} maxLength={100} className="form-input pl-9" placeholder="Ism, email yoki shahar"/></span><button className="btn-secondary shrink-0">Qidirish</button></form>
+    </div>
+    <div className="mt-4 space-y-2">
+      {data.users.map(user => <UserRow key={user.id} user={user} onChanged={() => setReloadKey(key => key + 1)}/>)}
+      {loading && <p role="status" className="py-4 text-center text-sm text-slate-500">Yuklanmoqda...</p>}
+      {!loading && data.users.length === 0 && <p className="py-5 text-center text-sm text-slate-500">{query.search ? 'Qidiruv bo‘yicha topilmadi.' : 'Hozircha o‘quvchi yo‘q.'}</p>}
+    </div>
+    <div className="mt-4 flex justify-end gap-2"><button type="button" disabled={loading || query.offset === 0} onClick={() => go({ ...query, offset: Math.max(0, query.offset - 30) })} className="btn-secondary disabled:opacity-50">Oldingi</button><button type="button" disabled={loading || query.offset + data.users.length >= data.total} onClick={() => go({ ...query, offset: query.offset + 30 })} className="btn-secondary disabled:opacity-50">Keyingi</button></div>
+  </section>
+}
+
+function UserRow({ user, onChanged }) {
+  const [open, setOpen] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const access = user.access || {}
+  const [label, tone] = ACCESS[access.status] || ACCESS.trial
+  const name = user.display_name || `${user.first_name} ${user.last_name}`
+  const grant = async (days) => {
+    const text = days === -1 ? `${name} obunasini bekor qilasizmi?` : `${name} ga ${days} kunlik obuna qo‘shilsinmi?`
+    if (!window.confirm(text)) return
+    setBusy(true)
+    try {
+      await requestJson('/api/admin/users/access', { method: 'PATCH', body: JSON.stringify({ userId: user.id, days }) })
+      toast.success(days === -1 ? 'Obuna bekor qilindi.' : `${days} kun qo‘shildi.`)
+      onChanged()
+    } catch (error) {
+      toast.error(premiumErrorText(error.message))
+    } finally {
+      setBusy(false)
+    }
+  }
+  return <article className="rounded-2xl border border-slate-200 dark:border-slate-700">
+    <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full items-center gap-3 p-3 text-left sm:p-4">
+      {user.photo_url ? <img src={user.photo_url} alt="" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-full object-cover"/> : <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-sm font-black text-white">{name.slice(0, 2).toUpperCase()}</span>}
+      <span className="min-w-0 flex-1"><span className="block truncate font-bold">{name}</span><span className="block truncate text-xs text-slate-500">{user.email}</span></span>
+      <span className={`hidden rounded-full px-2.5 py-1 text-[11px] font-bold sm:inline ${tone}`}>{label}{access.endsAt ? ` · ${formatDate(access.endsAt).split(',')[0]} gacha` : ''}</span>
+      <span className="hidden text-xs font-semibold text-slate-500 md:inline">{user.xp} XP</span>
+      <FiChevronDown className={`shrink-0 text-slate-400 transition ${open ? 'rotate-180' : ''}`}/>
+    </button>
+    {open && <div className="border-t border-slate-100 p-4 text-sm dark:border-slate-700">
+      <span className={`mb-3 inline-block rounded-full px-2.5 py-1 text-[11px] font-bold sm:hidden ${tone}`}>{label}</span>
+      <div className="grid gap-x-4 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+        <p><b>Kim:</b> {stageLabels[user.learner_stage] || '—'}</p>
+        <p><b>Maqsadi:</b> {reasonLabels[user.prep_reason] || '—'}{user.prep_reason_note ? ` (${user.prep_reason_note})` : ''}</p>
+        <p><b>Maqsad daraja:</b> {user.target_grade || '—'}</p>
+        <p className="sm:col-span-2 lg:col-span-3"><b>Fanlar:</b> {user.focus_subjects?.length ? user.focus_subjects.map(id => subjectLabels[id] || id).join(', ') : '—'}</p>
+        <p className="sm:col-span-2"><b>Platformadan kerak:</b> {user.platform_goals?.length ? user.platform_goals.map(id => goalLabels[id] || id).join(', ') : '—'}</p>
+        <p><b>Qayerdan bildi:</b> {sourceLabels[user.referral_source] || '—'}</p>
+        <p><b>Shahar:</b> {user.city || '—'}</p>
+        <p><b>Ro‘yxatdan o‘tgan:</b> {formatDate(user.created_at)}</p>
+        <p><b>Sinov tugashi:</b> {formatDate(access.trialEndsAt)}</p>
+        <p><b>Oxirgi faollik:</b> {formatDate(user.last_seen_at)}</p>
+        <p><b>Oxirgi kirgan davlat:</b> {formatCountry(user.last_login_country)}</p>
+        <p><b>XP / streak:</b> {user.xp} / {user.streak}</p>
+        <p><b>Tugallangan dars:</b> {user.completed_lessons}</p>
+        <p><b>AI savollari (bugun):</b> {user.ai_quota?.unlimited ? 'Cheksiz' : user.ai_quota?.available ? `${user.ai_quota.used} / ${user.ai_quota.limit}` : '—'}</p>
+      </div>
+      {user.recent_lessons?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi mavzular</p><ul className="mt-1 space-y-0.5">{user.recent_lessons.map((lesson, index) => <li key={`${lesson.lessonId}-${index}`}>{lesson.title || lesson.lessonId} <span className="text-slate-500">· {formatDate(lesson.completedAt)}</span></li>)}</ul></div>}
+      {user.role === 'student' && <div className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-3 dark:border-slate-700">
+        <button type="button" disabled={busy} onClick={() => grant(30)} className="btn-primary px-3 py-2 text-sm disabled:opacity-60">+30 kun obuna</button>
+        <button type="button" disabled={busy} onClick={() => grant(7)} className="btn-secondary px-3 py-2 text-sm disabled:opacity-60">+7 kun</button>
+        {access.status === 'paid' && <button type="button" disabled={busy} onClick={() => grant(-1)} className="rounded-xl border border-red-200 px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-60 dark:border-red-500/30">Obunani bekor qilish</button>}
+      </div>}
+    </div>}
+  </article>
+}
+
+function MessagesTab({ onChange }) {
+  const [status, setStatus] = useState('new')
+  const [items, setItems] = useState([])
+  const [loading, setLoading] = useState(true)
+  const [reloadKey, setReloadKey] = useState(0)
+  useEffect(() => {
+    let active = true
+    requestJson(`/api/admin/feedback?status=${status}`)
+      .then(result => { if (active) setItems(result.feedback) })
+      .catch(() => { if (active) toast.error('Xabarlarni yuklab bo‘lmadi.') })
+      .finally(() => { if (active) setLoading(false) })
+    return () => { active = false }
+  }, [status, reloadKey])
+  const reload = useCallback(() => { setLoading(true); setReloadKey(key => key + 1); onChange() }, [onChange])
+  return <section className="card-panel p-5 sm:p-6">
+    <div className="flex flex-wrap items-center justify-between gap-3">
+      <div><h2 className="text-lg font-bold">O‘quvchilar xabarlari</h2><p className="text-sm text-slate-500">Javob yozsangiz, o‘quvchi uni “Adminga yozish” sahifasida ko‘radi.</p></div>
+      <select value={status} onChange={event => { setLoading(true); setStatus(event.target.value) }} className="form-input w-auto" aria-label="Xabar holati"><option value="new">Yangi</option><option value="in_progress">Ko‘rib chiqilmoqda</option><option value="resolved">Yopilgan</option><option value="all">Hammasi</option></select>
+    </div>
+    <div className="mt-4 space-y-3">
+      {items.map(item => <MessageItem key={item.id} item={item} onSaved={reload}/>)}
+      {loading && <p role="status" className="py-4 text-center text-sm text-slate-500">Yuklanmoqda...</p>}
+      {!loading && items.length === 0 && <p className="py-5 text-center text-sm text-slate-500">Bu holatda xabar yo‘q.</p>}
+    </div>
+  </section>
+}
+
+function MessageItem({ item, onSaved }) {
+  const [reply, setReply] = useState(item.admin_reply || '')
+  const [busy, setBusy] = useState(false)
+  const send = async (body, done) => {
+    setBusy(true)
+    try {
+      await requestJson('/api/admin/feedback/update', { method: 'PATCH', body: JSON.stringify({ id: item.id, ...body }) })
+      toast.success(done)
+      onSaved()
+    } catch (error) {
+      toast.error(premiumErrorText(error.message))
+    } finally {
+      setBusy(false)
+    }
+  }
+  return <article className="rounded-2xl border border-slate-200 p-4 dark:border-slate-700">
+    <div className="flex flex-wrap items-start justify-between gap-2">
+      <div className="min-w-0"><p className="font-bold">{item.display_name || item.email} <span className="font-normal text-slate-500">· {item.email}</span></p><p className="text-xs text-slate-500">{categoryLabels[item.category] || item.category} · {formatDate(item.created_at)}</p></div>
+      <select aria-label="Xabar holati" value={item.status} disabled={busy} onChange={event => send({ status: event.target.value }, 'Holat saqlandi.')} className="form-input w-auto py-1.5 text-xs">{Object.entries(statusLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>
+    </div>
+    <p className="mt-3 whitespace-pre-wrap rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">{item.message}</p>
+    <form onSubmit={event => { event.preventDefault(); send({ reply }, 'Javob yuborildi.') }} className="mt-3 space-y-2">
+      <textarea value={reply} onChange={event => setReply(event.target.value)} rows={2} maxLength={2000} className="form-input resize-y text-sm" placeholder="O‘quvchiga javob yozing..."/>
+      <div className="flex items-center justify-between gap-2"><span className="text-xs text-slate-400">{item.replied_at ? `Javob berilgan: ${formatDate(item.replied_at)}` : ''}</span><button disabled={busy || reply.trim().length < 2} className="btn-primary px-3 py-2 text-sm disabled:opacity-50"><FiSend/> {item.admin_reply ? 'Javobni yangilash' : 'Javob yuborish'}</button></div>
+    </form>
+  </article>
 }
 
 function ActivityChart({ series }) {
   const width = 720
   const height = 240
   const padding = 24
-  const keys = [
-    ['visits', 'Tashriflar', '#2563eb'],
-    ['unique_users', 'Noyob akkauntlar', '#10b981'],
-    ['logins', 'Loginlar', '#f97316'],
-    ['logouts', 'Chiqishlar', '#a855f7'],
-    ['registrations', 'Yangi akkauntlar', '#e11d48'],
-  ]
+  const keys = [['visits', 'Tashriflar', '#2563eb'], ['unique_users', 'Noyob akkauntlar', '#10b981'], ['logins', 'Kirishlar', '#f97316'], ['registrations', 'Yangi akkauntlar', '#e11d48']]
   const maximum = Math.max(1, ...series.flatMap(point => keys.map(([key]) => Number(point[key]) || 0)))
   const x = index => padding + (series.length <= 1 ? 0 : index * (width - padding * 2) / (series.length - 1))
   const y = value => height - padding - (Number(value) || 0) * (height - padding * 2) / maximum
   const labelStep = Math.max(1, Math.ceil(series.length / 6))
-
   return <div className="mt-5">
     <div className="mb-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">{keys.map(([key, label, color]) => <span key={key} className="inline-flex items-center gap-2"><i className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: color }}/>{label}</span>)}</div>
-    <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Tashriflar, loginlar, chiqishlar va yangi akkauntlar grafigi" className="h-56 w-full overflow-visible">
-      {[0, 1, 2, 3].map(step => <line key={step} x1={padding} x2={width - padding} y1={padding + step * (height - padding * 2) / 3} y2={padding + step * (height - padding * 2) / 3} stroke="currentColor" className="text-slate-200 dark:text-slate-700" strokeDasharray="3 5"/> )}
+    <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Faollik grafigi" className="h-56 w-full overflow-visible">
+      {[0, 1, 2, 3].map(step => <line key={step} x1={padding} x2={width - padding} y1={padding + step * (height - padding * 2) / 3} y2={padding + step * (height - padding * 2) / 3} stroke="currentColor" className="text-slate-200 dark:text-slate-700" strokeDasharray="3 5"/>)}
       {keys.map(([key, label, color]) => <g key={key}>
         <polyline fill="none" stroke={color} strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" points={series.map((point, index) => `${x(index)},${y(point[key])}`).join(' ')}/>
         {series.map((point, index) => <circle key={`${key}-${point.label}`} cx={x(index)} cy={y(point[key])} r="3" fill={color}><title>{`${point.label} · ${label}: ${point[key]}`}</title></circle>)}
