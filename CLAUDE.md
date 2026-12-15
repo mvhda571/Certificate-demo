@@ -1,12 +1,13 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-15)
+## Joriy holat (2026-12-16)
 
-**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–007 qo'llangan.
+**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. Test branch: `br-little-hat-befcksx7`.
 
 ### Tayyor (main'da)
+- `76bfc8d`: kirishdan oldin landing sahifa (uz/ru/en); 10 kun bepul sinov (`trial_started_at`, `TRIAL_DAYS`) → Standart obuna 30 000 so'm/oy (kartaga o'tkazma + chek, admin tasdiqlaydi), PRO "tez orada"; sinov tugasa darslar va AI Tutor yopiladi (`server/platform/access.mjs`, `AccessGuard` App.jsx'da). Profil: avatar yuklash, bo'limlar. Admin panel bo'limlarga ajratilgan, xabarlarga javob, qo'lda obuna kunlari qo'shish. Onboarding: platformadan nima kerak + qayerdan bilgan.
 - PR #2: xavfsizlik tuzatishlari, onboarding dizayni, kirish sahifasi past ekranlarga sig'adi.
-- Konspekt tarjimalari (ru + en): ona-tili 11/10/9, adabiyot-11, ozbekiston-11, ozbekiston-10, jahon-11.
+- Konspekt tarjimalari (ru + en): ona-tili 11/10/9, adabiyot-11, ozbekiston-11/10/9, jahon-11/10. jahon-9 ru 1–14 mavzu scratchpad'da (`j9.ru.part1-2`, `j9.en.part1`), qo'llanmagan.
 - `ed56bff`: zaif mavzular mashqi (`/mistakes/drill`), imtihon sanasi + countdown, offline PWA, Click/Payme premium. To'lov webhook'lari qayta kelgan so'rovda premiumni ikki marta bermaydi.
 
 ### Egasi qilishi kerak
@@ -14,7 +15,7 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 - Click/Payme kabinetida webhook manzillari: `/api/payments/click`, `/api/payments/payme`.
 
 ### Keyingi qadam
-- Qolgan tarjimalar: ozbekiston 9/8/7, jahon 10/9/8/7, tarix-6 (ru 11/44), ona-tili 8–5, adabiyot 10–5 (`scripts/translate-konspekt.mjs`).
+- Qolgan tarjimalar: ozbekiston 8/7, jahon 9/8/7, tarix-6 (ru 11/44), ona-tili 8–5, adabiyot 10–5 (`scripts/translate-konspekt.mjs`).
 - Payme: `GetStatement` metodi va to'langan tranzaksiya bekor qilinganda premiumni qaytarish hali yo'q.
 
 ## AI Tutor — holat (eski)
