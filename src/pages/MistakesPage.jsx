@@ -5,13 +5,13 @@ import { useTranslation } from 'react-i18next'
 import { AlertCircle, ArrowRight, BookOpenCheck, Check, Clock, Trash2 } from '../components/AppIcons'
 import { FiZap as Zap } from 'react-icons/fi'
 import { useMistakesStore } from '../store/useMistakesStore'
+import { formatLocalizedDate } from '../utils/format'
 
 export function MistakesPage() {
   const { t, i18n } = useTranslation()
   const { mistakes, removeMistake, clearMistakes } = useMistakesStore()
   const [subject, setSubject] = useState('all')
   const [confirming, setConfirming] = useState(false)
-  const locale = i18n.language === 'ru' ? 'ru-RU' : i18n.language === 'en' ? 'en-US' : 'uz-UZ'
   const counts = useMemo(() => mistakes.reduce((map, item) => ({ ...map, [item.subject]: (map[item.subject] || 0) + 1 }), {}), [mistakes])
   const activeSubject = counts[subject] ? subject : 'all'
   const visible = activeSubject === 'all' ? mistakes : mistakes.filter(item => item.subject === activeSubject)
@@ -45,7 +45,7 @@ export function MistakesPage() {
           </dl>
           {item.explanation && <div className="mt-3 rounded-xl bg-blue-50 p-4 text-sm leading-6 dark:bg-blue-500/10"><b className="text-blue-700 dark:text-blue-300">{t('mistakes.explanation')}</b><p className="mt-1 text-slate-600 dark:text-slate-300">{item.explanation}</p></div>}
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 text-xs text-slate-400 dark:border-slate-800">
-            <span className="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5"/>{t('mistakes.missedAt', { date: new Date(item.missedAt).toLocaleDateString(locale) })}{item.missCount > 1 && <b className="text-red-500"> · {t('mistakes.missCount', { count: item.missCount })}</b>}</span>
+            <span className="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5"/>{t('mistakes.missedAt', { date: formatLocalizedDate(item.missedAt, i18n.language) })}{item.missCount > 1 && <b className="text-red-500"> · {t('mistakes.missCount', { count: item.missCount })}</b>}</span>
             <button onClick={() => removeMistake(item.key)} className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 font-bold text-emerald-600 transition hover:bg-emerald-50 dark:hover:bg-emerald-500/10"><Check className="h-4 w-4"/>{t('mistakes.learned')}</button>
           </div>
         </motion.article>)}</AnimatePresence>

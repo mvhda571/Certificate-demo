@@ -1,7 +1,18 @@
 import { useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-import { FiArrowLeft, FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCheck, FiEdit3, FiGlobe, FiTarget, FiTrendingUp } from 'react-icons/fi'
+import { FiArrowLeft, FiArrowRight, FiAward, FiBook, FiBookOpen, FiBriefcase, FiCheck, FiEdit3, FiGlobe, FiLayers, FiTarget, FiTrendingUp, FiUser, FiUsers } from 'react-icons/fi'
+
+// O'quvchi kim va qaysi fanlarga tayyorlanyapti. Qiymatlar backend'dagi LEARNER_STAGES/FOCUS_SUBJECTS bilan bir xil.
+const STAGES = [
+  { id: 'grade9', icon: FiBook },
+  { id: 'grade10', icon: FiBook },
+  { id: 'grade11', icon: FiBookOpen },
+  { id: 'graduate', icon: FiAward },
+  { id: 'student', icon: FiUsers },
+  { id: 'adult', icon: FiBriefcase },
+]
+const SUBJECTS = ['ona-tili-adabiyot', 'matematika', 'tarix', 'ingliz-tili', 'fizika', 'kimyo', 'biologiya', 'boshqa']
 
 // Tayyorlanish sabablari va maqsad darajalari. Qiymatlar (id) backend'dagi PREP_REASONS/TARGET_GRADES bilan bir xil.
 const REASONS = [
@@ -20,7 +31,7 @@ const SUBJECT_LEVELS = [
   { id: 'C', hint: 'levelBase' },
 ]
 const LANGUAGE_LEVELS = [{ id: 'B1' }, { id: 'B2' }, { id: 'C1' }]
-const TOTAL_STEPS = 3
+const TOTAL_STEPS = 5
 
 /**
  * Bir nechta variantdan bittasini tanlash: WAI-ARIA radiogroup (strelkalar bilan yuriladi,
@@ -74,6 +85,44 @@ function OptionGroup({ label, options, value, onChange, renderOption, columns = 
   </div>
 }
 
+function StageOption({ option, selected }) {
+  const { t } = useTranslation()
+  const Icon = option.icon
+  return <>
+    <span aria-hidden="true" className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl transition ${selected ? 'bg-emerald-500 text-white' : 'bg-slate-100 text-slate-600 group-hover:bg-emerald-100 group-hover:text-emerald-700 dark:bg-slate-800 dark:text-slate-300'}`}>
+      <Icon className="h-5 w-5"/>
+    </span>
+    <span className="min-w-0">
+      <span className={`block font-bold leading-6 ${selected ? 'text-emerald-800 dark:text-emerald-200' : 'text-slate-900 dark:text-white'}`}>{t(`auth.onboarding.stages.${option.id}`)}</span>
+      <span className="mt-1 block text-sm leading-5 text-slate-500 dark:text-slate-400">{t(`auth.onboarding.stageHints.${option.id}`)}</span>
+    </span>
+  </>
+}
+
+// Bir nechta fanni tanlash: har bir tugma checkbox (aria-pressed emas, role="checkbox"), hammasi bir xil o'lchamda.
+function SubjectPicker({ value, onChange }) {
+  const { t } = useTranslation()
+  const toggle = (id) => onChange(current => current.includes(id) ? current.filter(item => item !== id) : [...current, id])
+  return <div role="group" aria-label={t('auth.onboarding.subjectsTitle')} className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+    {SUBJECTS.map(id => {
+      const selected = value.includes(id)
+      return <button
+        key={id}
+        type="button"
+        role="checkbox"
+        aria-checked={selected}
+        onClick={() => toggle(id)}
+        className={`relative flex min-h-16 items-center justify-center rounded-2xl border-2 px-3 py-3 text-center text-sm font-bold leading-5 outline-none transition focus-visible:ring-4 focus-visible:ring-emerald-500/30 ${selected
+          ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:border-emerald-400 dark:bg-emerald-500/10 dark:text-emerald-200'
+          : 'border-slate-200 bg-white text-slate-800 hover:border-emerald-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100'}`}
+      >
+        {selected && <FiCheck aria-hidden="true" className="absolute right-2 top-2 h-3.5 w-3.5 text-emerald-600"/>}
+        {t(`auth.onboarding.subjects.${id}`)}
+      </button>
+    })}
+  </div>
+}
+
 function ReasonOption({ option, selected }) {
   const { t } = useTranslation()
   const Icon = option.icon
@@ -92,7 +141,7 @@ function LevelOption({ option, selected, kind }) {
   const { t } = useTranslation()
   const description = kind === 'language' ? t(`auth.onboarding.languageLevels.${option.id}`) : t(`auth.onboarding.subjectLevels.${option.id}`)
   return <>
-    <span aria-hidden="true" className={`grid h-12 min-w-12 shrink-0 place-items-center rounded-xl px-2 text-xl font-black transition ${selected ? 'bg-emerald-500 text-white' : 'bg-slate-100 text-slate-800 group-hover:bg-emerald-100 group-hover:text-emerald-700 dark:bg-slate-800 dark:text-slate-100 dark:group-hover:bg-emerald-500/15 dark:group-hover:text-emerald-300'}`}>
+    <span aria-hidden="true" className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl text-lg font-black transition ${selected ? 'bg-emerald-500 text-white' : 'bg-slate-100 text-slate-800 group-hover:bg-emerald-100 group-hover:text-emerald-700 dark:bg-slate-800 dark:text-slate-100 dark:group-hover:bg-emerald-500/15 dark:group-hover:text-emerald-300'}`}>
       {option.id}
     </span>
     <span className="min-w-0">
@@ -129,6 +178,8 @@ export function OnboardingSteps({ name, onComplete }) {
   const reduceMotion = useReducedMotion()
   const [step, setStep] = useState(0)
   const [direction, setDirection] = useState(1)
+  const [learnerStage, setLearnerStage] = useState('')
+  const [subjects, setSubjects] = useState([])
   const [reason, setReason] = useState('')
   const [reasonNote, setReasonNote] = useState('')
   const [level, setLevel] = useState('')
@@ -136,7 +187,13 @@ export function OnboardingSteps({ name, onComplete }) {
   const focusHeading = useRef(false)
 
   const noteMissing = reason === 'other' && !reasonNote.trim()
-  const canContinue = step === 0 ? Boolean(reason) && !noteMissing : step === 1 ? Boolean(level) : !saving
+  const canContinue = [
+    Boolean(learnerStage),
+    subjects.length > 0,
+    Boolean(reason) && !noteMissing,
+    Boolean(level),
+    !saving,
+  ][step]
 
   // Qadam almashganda fokus yangi sarlavhaga o'tadi — ekran o'quvchisi yangi savolni o'qiydi.
   // (AnimatePresence eski qadamni avval yopadi, shuning uchun fokus yangi sarlavha DOM'ga qo'shilganda beriladi.)
@@ -157,14 +214,14 @@ export function OnboardingSteps({ name, onComplete }) {
     if (step < TOTAL_STEPS - 1) return goTo(step + 1)
     setSaving(true)
     try {
-      await onComplete({ prepReason: reason, prepReasonNote: reason === 'other' ? reasonNote.trim() : '', targetGrade: level })
+      await onComplete({ learnerStage, focusSubjects: subjects, prepReason: reason, prepReasonNote: reason === 'other' ? reasonNote.trim() : '', targetGrade: level })
     } finally {
       setSaving(false)
     }
   }
 
-  const titles = [t('auth.q1Title'), t('auth.q2Title'), t('auth.onboarding.q3Title')]
-  const hints = [t('auth.q1Hint'), t('auth.q2Hint'), t('auth.onboarding.q3Hint')]
+  const titles = [t('auth.onboarding.stageTitle'), t('auth.onboarding.subjectsTitle'), t('auth.q1Title'), t('auth.q2Title'), t('auth.onboarding.q3Title')]
+  const hints = [t('auth.onboarding.stageHint'), t('auth.onboarding.subjectsHint'), t('auth.q1Hint'), t('auth.q2Hint'), t('auth.onboarding.q3Hint')]
   const offset = reduceMotion ? 0 : 48
   const slide = {
     initial: dir => ({ opacity: 0, x: dir * offset }),
@@ -186,7 +243,7 @@ export function OnboardingSteps({ name, onComplete }) {
       aria-valuemax={TOTAL_STEPS}
       aria-valuenow={step + 1}
       aria-valuetext={t('auth.step', { current: step + 1, total: TOTAL_STEPS })}
-      className="mt-4 grid grid-cols-3 gap-2"
+      className="mt-4 grid grid-cols-5 gap-2"
     >
       {Array.from({ length: TOTAL_STEPS }, (_, index) => <span key={index} className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
         <motion.span className="block h-full rounded-full bg-emerald-500" initial={false} animate={{ width: index <= step ? '100%' : '0%' }} transition={{ duration: reduceMotion ? 0 : 0.35, ease: 'easeOut' }}/>
@@ -200,8 +257,16 @@ export function OnboardingSteps({ name, onComplete }) {
           <h2 id="onboarding-step-title" ref={headingRef} tabIndex={-1} className="mt-2 text-2xl font-black leading-tight outline-none sm:text-3xl">{titles[step]}</h2>
           <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">{hints[step]}</p>
 
-          {step === 0 && <div className="mt-6 space-y-4">
-            <OptionGroup label={titles[0]} options={REASONS} value={reason} onChange={setReason} onConfirm={next} renderOption={(option, selected) => <ReasonOption option={option} selected={selected}/>}/>
+          {step === 0 && <div className="mt-6">
+            <OptionGroup label={titles[0]} options={STAGES} value={learnerStage} onChange={setLearnerStage} onConfirm={next} renderOption={(option, selected) => <StageOption option={option} selected={selected}/>}/>
+          </div>}
+
+          {step === 1 && <div className="mt-6">
+            <SubjectPicker value={subjects} onChange={setSubjects}/>
+          </div>}
+
+          {step === 2 && <div className="mt-6 space-y-4">
+            <OptionGroup label={titles[2]} options={REASONS} value={reason} onChange={setReason} onConfirm={next} renderOption={(option, selected) => <ReasonOption option={option} selected={selected}/>}/>
             {reason === 'other' && <label className="block">
               <span className="mb-2 block text-sm font-semibold">{t('auth.onboarding.otherLabel')}</span>
               <textarea autoFocus rows={3} maxLength={300} value={reasonNote} onChange={event => setReasonNote(event.target.value)} aria-invalid={noteMissing} className="form-input resize-none" placeholder={t('auth.reasonOtherPh')}/>
@@ -209,26 +274,28 @@ export function OnboardingSteps({ name, onComplete }) {
             </label>}
           </div>}
 
-          {step === 1 && <div className="mt-6 space-y-6">
+          {step === 3 && <div className="mt-6 space-y-6">
             <div>
               <p className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-400">{t('auth.onboarding.subjectLevelsTitle')}</p>
               <OptionGroup label={t('auth.onboarding.subjectLevelsTitle')} options={SUBJECT_LEVELS} value={levelKind === 'subject' ? level : ''} onChange={setLevel} onConfirm={next} renderOption={(option, selected) => <LevelOption option={option} selected={selected} kind="subject"/>}/>
             </div>
             <div>
               <p className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-400"><FiGlobe aria-hidden="true"/>{t('auth.languageLevels')}</p>
-              <OptionGroup label={t('auth.languageLevels')} options={LANGUAGE_LEVELS} value={levelKind === 'language' ? level : ''} onChange={setLevel} onConfirm={next} renderOption={(option, selected) => <LevelOption option={option} selected={selected} kind="language"/>}/>
+              <OptionGroup label={t('auth.languageLevels')} options={LANGUAGE_LEVELS} columns="sm:grid-cols-3" value={levelKind === 'language' ? level : ''} onChange={setLevel} onConfirm={next} renderOption={(option, selected) => <LevelOption option={option} selected={selected} kind="language"/>}/>
             </div>
           </div>}
 
-          {step === 2 && <div className="mt-6 space-y-3">
-            <SummaryRow icon={REASONS.find(item => item.id === reason)?.icon || FiTarget} label={t('auth.onboarding.summaryReason')} value={reason === 'other' ? `${reasonLabel}: ${reasonNote.trim()}` : reasonLabel} onEdit={() => goTo(0)}/>
-            <SummaryRow icon={FiTrendingUp} label={t('auth.onboarding.summaryGoal')} value={levelKind === 'language' ? t('auth.onboarding.cefr', { level }) :`${level} · ${t(`auth.${SUBJECT_LEVELS.find(item => item.id === level)?.hint || 'levelMid'}`)}`} onEdit={() => goTo(1)}/>
+          {step === 4 && <div className="mt-6 space-y-3">
+            <SummaryRow icon={STAGES.find(item => item.id === learnerStage)?.icon || FiUser} label={t('auth.onboarding.summaryStage')} value={learnerStage ? t(`auth.onboarding.stages.${learnerStage}`) : ''} onEdit={() => goTo(0)}/>
+            <SummaryRow icon={FiLayers} label={t('auth.onboarding.summarySubjects')} value={subjects.map(id => t(`auth.onboarding.subjects.${id}`)).join(', ')} onEdit={() => goTo(1)}/>
+            <SummaryRow icon={REASONS.find(item => item.id === reason)?.icon || FiTarget} label={t('auth.onboarding.summaryReason')} value={reason === 'other' ? `${reasonLabel}: ${reasonNote.trim()}` : reasonLabel} onEdit={() => goTo(2)}/>
+            <SummaryRow icon={FiTrendingUp} label={t('auth.onboarding.summaryGoal')} value={levelKind === 'language' ? t('auth.onboarding.cefr', { level }) :`${level} · ${t(`auth.${SUBJECT_LEVELS.find(item => item.id === level)?.hint || 'levelMid'}`)}`} onEdit={() => goTo(3)}/>
           </div>}
         </motion.section>
       </AnimatePresence>
     </div>
 
-    {step === 0 && noteMissing && <p role="status" className="mt-4 text-sm text-amber-700 dark:text-amber-300">{t('auth.onboarding.otherRequired')}</p>}
+    {step === 2 && noteMissing && <p role="status" className="mt-4 text-sm text-amber-700 dark:text-amber-300">{t('auth.onboarding.otherRequired')}</p>}
     <div className="mt-8 flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
       {step > 0
         ? <button type="button" onClick={() => goTo(step - 1)} className="flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-slate-600 outline-none transition hover:bg-slate-100 hover:text-slate-900 focus-visible:ring-4 focus-visible:ring-emerald-500/30 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"><FiArrowLeft aria-hidden="true"/> {t('auth.back')}</button>

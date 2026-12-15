@@ -1,8 +1,6 @@
 import { createHash, randomUUID, timingSafeEqual } from 'node:crypto';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { redactDatabaseUrlFromMessage } from './auth.mjs';
-import { findSessionUser } from './session.mjs';
-import { isSameOrigin } from '../tutor/http.mjs';
 
 // Premium obuna: Click va Payme orqali to'lov. Ikkala provayder ham "pay by link" usulida ishlaydi —
 // frontend to'g'ridan-to'g'ri Click/Payme checkout havolasiga yo'naltiradi (src/utils/payments.js),
@@ -28,7 +26,7 @@ export function premiumPriceSom() {
   return Number.isFinite(value) && value > 0 ? value : 29000;
 }
 
-function premiumDays() {
+export function premiumDays() {
   const value = Number.parseInt(process.env.PAYMENTS_PREMIUM_DAYS, 10);
   return Number.isFinite(value) && value > 0 ? value : 30;
 }
@@ -270,50 +268,12 @@ async function handlePayme(request, sql) {
   return json(200, { ...outcome, id: id ?? null });
 }
 
-/* ------------------------------ Demo ------------------------------ */
-// Taqdimot uchun soxta to'lov: Click/Payme shartnomasi tuzilguncha to'lov jarayonini ko'rsatadi, pul olinmaydi.
-// Faqat ikkala haqiqiy provayder kaliti ham yo'q bo'lsa ishlaydi (kalit qo'shilishi bilan o'zi o'chadi) yoki
-// PAYMENTS_DEMO_MODE=false bilan o'chiriladi. Har bir akkaunt demo'ni faqat bir marta ishlata oladi —
-// (provider, external_id) UNIQUE cheklovi buni bazada kafolatlaydi.
-const DEMO_PREMIUM_DAYS = 7;
-
-export function paymentsDemoEnabled() {
-  if (String(process.env.PAYMENTS_DEMO_MODE || '').trim().toLowerCase() === 'false') return false;
-  return !process.env.CLICK_SECRET_KEY?.trim() && !process.env.PAYME_KEY?.trim();
-}
-
-async function handleDemo(request, sql) {
-  if (request.method === 'GET') return json(200, { enabled: paymentsDemoEnabled(), days: DEMO_PREMIUM_DAYS });
-  if (!paymentsDemoEnabled()) return json(403, { error: 'demo_disabled' });
-  if (!isSameOrigin(request)) return json(403, { error: 'origin_not_allowed' });
-  const user = await findSessionUser(sql, request);
-  if (!user) return json(401, { error: 'unauthenticated' });
-
-  const [row] = await sql`
-    WITH used AS (
-      INSERT INTO payment_transactions (id, provider, external_id, user_id, amount_tiyin, status, paid_at)
-      VALUES (${randomUUID()}, 'demo', ${`demo:${user.id}`}, ${user.id}, ${premiumPriceSom() * 100}, 'paid', now())
-      ON CONFLICT (provider, external_id) DO NOTHING
-      RETURNING user_id
-    )
-    UPDATE app_users u
-    SET premium_until = GREATEST(COALESCE(u.premium_until, now()), now()) + (${DEMO_PREMIUM_DAYS} * interval '1 day')
-    FROM used
-    WHERE u.id = used.user_id
-    RETURNING u.premium_until
-  `;
-  if (!row) return json(409, { error: 'demo_already_used' });
-  return json(200, { premiumUntil: new Date(row.premium_until).toISOString() });
-}
-
 /* --------------------------- Entry point --------------------------- */
 export async function handlePaymentsRequest(request) {
   try {
     const path = new URL(request.url).pathname;
-    if (path === '/api/payments/demo' && request.method === 'GET') return await handleDemo(request, null);
     if (request.method !== 'POST') return json(405, { error: 'method_not_allowed' });
     const sql = getDatabase();
-    if (path === '/api/payments/demo') return await handleDemo(request, sql);
     if (path === '/api/payments/click') return await handleClick(request, sql);
     if (path === '/api/payments/payme') return await handlePayme(request, sql);
     return json(404, { error: 'not_found' });

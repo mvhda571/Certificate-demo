@@ -9,7 +9,19 @@ import { useUserStore } from '../store/useUserStore'
 
 export function NavItemLink({ item: [label, to, Icon], dueCount = 0, onClick }) {
   const { t } = useTranslation()
-  return <NavLink onClick={onClick} to={to} end={to === '/'} className={({isActive}) => `flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold transition ${isActive ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300' : 'text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800'}`}><Icon className="h-5 w-5"/>{t(label)}{label==='flashcards'&&dueCount>0&&<span title={t('flashcardsDue',{count:dueCount})} className="ml-auto grid h-5 min-w-5 place-items-center rounded-full bg-emerald-500 px-1.5 text-[11px] font-bold text-white">{dueCount}</span>}</NavLink>
+  return <NavLink onClick={onClick} to={to} end={to === '/'} className={({isActive}) => `flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold transition [@media(max-height:860px)]:py-2 ${isActive ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300' : 'text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800'}`}><Icon className="h-5 w-5"/>{t(label)}{label==='flashcards'&&dueCount>0&&<span title={t('flashcardsDue',{count:dueCount})} className="ml-auto grid h-5 min-w-5 place-items-center rounded-full bg-emerald-500 px-1.5 text-[11px] font-bold text-white">{dueCount}</span>}</NavLink>
+}
+
+// Brauzerlarda o'zbekcha hafta kunlari (Intl 'uz') ko'pincha yo'q va inglizcha M/T/W chiqadi — shuning uchun qo'lda.
+const WEEKDAYS = {
+  uz: ['Ya', 'Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh'],
+  ru: ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'],
+  en: ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'],
+}
+
+function weekdayLabel(date, language) {
+  const names = WEEKDAYS[String(language || 'uz').slice(0, 2)] || WEEKDAYS.uz
+  return names[new Date(`${date}T00:00:00Z`).getUTCDay()]
 }
 
 export function StreakCard({ className = '' }) {
@@ -35,11 +47,10 @@ export function StreakCard({ className = '' }) {
     <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{t(week.studiedToday ? 'streakDone' : 'streakPrompt')}</p>
     <div className="mt-4 grid grid-cols-7 gap-1.5" aria-label={t('streakWeek')}>
       {week.days.map((day) => {
-        const label = new Intl.DateTimeFormat(i18n.resolvedLanguage || 'uz', { weekday: 'narrow', timeZone: 'UTC' })
-          .format(new Date(`${day.date}T00:00:00Z`))
+        const label = weekdayLabel(day.date, i18n.resolvedLanguage)
         return <div key={day.date} title={t(day.completed ? 'streakDayDone' : 'streakDayPending', { day: label })} className="flex flex-col items-center gap-1.5">
           <span className={`grid h-7 w-7 place-items-center rounded-full text-xs font-bold ${day.completed ? 'bg-orange-500 text-white shadow-sm shadow-orange-500/30' : day.today ? 'ring-2 ring-orange-400 text-orange-600 dark:text-orange-300' : 'bg-white/70 text-slate-400 dark:bg-slate-800'}`}>
-            {day.completed ? '✓' : label}
+            {day.completed ? '✓' : ''}
           </span>
           <span className="text-[10px] font-medium text-slate-500">{label}</span>
         </div>
@@ -55,7 +66,7 @@ export function Sidebar() {
   const items = isAdmin ? adminNavItems : navItems
   return <aside className="sticky top-8 z-50 hidden h-[calc(100vh-4rem)] w-72 shrink-0 flex-col overflow-y-auto rounded-[28px] border border-slate-200/70 bg-white p-5 shadow-glow dark:border-slate-800 dark:bg-slate-900 lg:flex">
     <div className="flex items-center gap-3"><span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-2xl bg-slate-950 shadow-md"><BrandLogo className="h-10 w-10 drop-shadow-[0_2px_5px_rgba(255,255,255,.2)]"/></span><div><h2 className="font-bold">Certificate</h2><p className="text-xs text-slate-400">Academy</p></div></div>
-    <nav className="mb-6 mt-8 flex flex-col gap-1">{items.map(item => <NavItemLink key={item[1]} item={item} dueCount={dueCount}/>)}</nav>
+    <nav className="mb-6 mt-8 flex flex-col gap-1 [@media(max-height:860px)]:mb-4 [@media(max-height:860px)]:mt-5">{items.map(item => <NavItemLink key={item[1]} item={item} dueCount={dueCount}/>)}</nav>
     {!isAdmin && <StreakCard className="mt-auto"/>}
   </aside>
 }

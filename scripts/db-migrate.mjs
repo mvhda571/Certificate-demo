@@ -18,6 +18,8 @@ const migrations = [
   ['006-exam-date.sql', new URL('../db/migrations/006-exam-date.sql', import.meta.url)],
   ['007-payments.sql', new URL('../db/migrations/007-payments.sql', import.meta.url)],
   ['008-payments-demo.sql', new URL('../db/migrations/008-payments-demo.sql', import.meta.url)],
+  ['009-premium-manual.sql', new URL('../db/migrations/009-premium-manual.sql', import.meta.url)],
+  ['010-learner-profile.sql', new URL('../db/migrations/010-learner-profile.sql', import.meta.url)],
 ];
 
 try {

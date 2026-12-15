@@ -1,10 +1,27 @@
 import { useCallback, useEffect, useState } from 'react'
+import { PaymentCardsPanel, PremiumRequestsPanel } from '../components/PremiumAdminPanels'
+import { formatDateTime, formatNumber } from '../utils/format'
 
-const dateFormatter = new Intl.DateTimeFormat('uz-UZ', {
-  dateStyle: 'medium',
-  timeStyle: 'short',
-  timeZone: 'Asia/Tashkent',
-})
+
+const stageLabels = {
+  grade9: '9-sinf',
+  grade10: '10-sinf',
+  grade11: '11-sinf',
+  graduate: 'Abituriyent',
+  student: 'Talaba',
+  adult: 'Ishlaydi / boshqa',
+}
+
+const subjectLabels = {
+  'ona-tili-adabiyot': 'Ona tili va adabiyot',
+  matematika: 'Matematika',
+  tarix: 'Tarix',
+  'ingliz-tili': 'Ingliz tili',
+  fizika: 'Fizika',
+  kimyo: 'Kimyo',
+  biologiya: 'Biologiya',
+  boshqa: 'Boshqa',
+}
 
 const categoryLabels = {
   technical: 'Texnik muammo',
@@ -20,7 +37,7 @@ const statusLabels = {
 }
 
 function formatDate(value) {
-  return value ? dateFormatter.format(new Date(value)) : 'Ma’lumot yo‘q'
+  return value ? formatDateTime(value) : 'Ma’lumot yo‘q'
 }
 
 const countryNames = new Intl.DisplayNames(['uz'], { type: 'region' })
@@ -35,10 +52,9 @@ function formatDatabaseSize(value) {
   return Number.isFinite(bytes) ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : 'Ma’lumot yo‘q'
 }
 
-const somFormatter = new Intl.NumberFormat('uz-UZ')
 
 function formatRevenue(tiyin) {
-  return `${somFormatter.format(Math.round((Number(tiyin) || 0) / 100))} so‘m`
+  return `${formatNumber((Number(tiyin) || 0) / 100)} so‘m`
 }
 
 async function requestJson(path, options) {
@@ -163,6 +179,8 @@ export function AdminPage() {
       <Summary label="To‘lovlar (30 kun)" value={overview.payments_30d}/>
       <Summary label="Ma’lumotlar bazasi hajmi" value={formatDatabaseSize(overview.database_size_bytes)}/>
     </section>}
+    <PremiumRequestsPanel/>
+    <PaymentCardsPanel/>
     <section className="card-panel p-5 sm:p-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div><h2 className="text-lg font-bold">Foydalanuvchi faolligi</h2><p className="text-sm text-slate-500">Tashriflar, noyob akkauntlar, loginlar, chiqishlar va yangi ro‘yxatdan o‘tishlar.</p></div>
@@ -179,7 +197,7 @@ export function AdminPage() {
       <div className="mt-4 space-y-3">
         {users.map(user => <article key={user.id} className="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
           <div className="flex flex-wrap justify-between gap-2"><div><h3 className="font-bold">{user.display_name || `${user.first_name} ${user.last_name}`}</h3><p className="text-sm text-slate-500">{user.email}</p></div><span className="text-xs text-slate-500">{user.role} · {user.status}</span></div>
-          <div className="mt-3 grid gap-2 text-sm sm:grid-cols-3"><p><b>Shahar:</b> {user.city || 'Kiritilmagan'}</p><p><b>Maqsad daraja:</b> {user.target_grade || 'Kiritilmagan'}</p><p><b>Oxirgi kirish:</b> {formatDate(user.last_login_at)}</p><p><b>Oxirgi kirgan davlat:</b> {formatCountry(user.last_login_country)}</p><p><b>Oxirgi faollik:</b> {formatDate(user.last_seen_at)}</p><p><b>XP / streak:</b> {user.xp} / {user.streak}</p><p><b>AI savollari (bugun):</b> {formatQuota(user.ai_quota)}</p><p><b>Tugallangan dars:</b> {user.completed_lessons}</p><p><b>Oxirgi dars:</b> {formatDate(user.last_lesson_at)}</p><p><b>Ro‘yxatdan o‘tgan:</b> {formatDate(user.created_at)}</p><p><b>Premium:</b> {user.premium_until && new Date(user.premium_until) > new Date() ? formatDate(user.premium_until) + ' gacha' : 'Yo‘q'}</p></div>
+          <div className="mt-3 grid gap-2 text-sm sm:grid-cols-3"><p><b>Shahar:</b> {user.city || 'Kiritilmagan'}</p><p><b>Maqsad daraja:</b> {user.target_grade || 'Kiritilmagan'}</p><p><b>Kim:</b> {stageLabels[user.learner_stage] || 'Kiritilmagan'}</p><p><b>Fanlar:</b> {user.focus_subjects?.length ? user.focus_subjects.map(id => subjectLabels[id] || id).join(', ') : 'Kiritilmagan'}</p><p><b>Oxirgi kirish:</b> {formatDate(user.last_login_at)}</p><p><b>Oxirgi kirgan davlat:</b> {formatCountry(user.last_login_country)}</p><p><b>Oxirgi faollik:</b> {formatDate(user.last_seen_at)}</p><p><b>XP / streak:</b> {user.xp} / {user.streak}</p><p><b>AI savollari (bugun):</b> {formatQuota(user.ai_quota)}</p><p><b>Tugallangan dars:</b> {user.completed_lessons}</p><p><b>Oxirgi dars:</b> {formatDate(user.last_lesson_at)}</p><p><b>Ro‘yxatdan o‘tgan:</b> {formatDate(user.created_at)}</p><p><b>Premium:</b> {user.premium_until && new Date(user.premium_until) > new Date() ? formatDate(user.premium_until) + ' gacha' : 'Yo‘q'}</p></div>
           {user.recent_sessions?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi kirishlar</p><ul className="mt-2 space-y-1 text-xs text-slate-600 dark:text-slate-300">{user.recent_sessions.map((session, index) => <li key={`${user.id}-${session.signedInAt}-${index}`}>{formatDate(session.signedInAt)} · {formatCountry(session.countryCode)} · {session.endReason === 'logout' ? `chiqdi: ${formatDate(session.signedOutAt)}` : session.endReason === 'password_change' ? 'parol yangilanganda seans bekor qilingan' : 'chiqish qayd etilmagan'}</li>)}</ul></div>}
           {user.recent_lessons?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi mavzular</p><ul className="mt-2 space-y-1 text-sm">{user.recent_lessons.map((lesson, index) => <li key={`${lesson.subjectId}-${lesson.lessonId}-${index}`}><b>{lesson.title || lesson.lessonId || 'Mavzu'}</b> <span className="text-slate-500">({lesson.subjectId || 'fan'}) · {formatDate(lesson.completedAt)}</span></li>)}</ul></div>}
         </article>)}

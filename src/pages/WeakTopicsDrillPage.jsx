@@ -4,12 +4,15 @@ import { useTranslation } from 'react-i18next'
 import { AlertCircle, BookOpenCheck } from '../components/AppIcons'
 import { HiArrowLeft, HiRefresh } from 'react-icons/hi'
 import { useMistakesStore } from '../store/useMistakesStore'
+import { useUserStore } from '../store/useUserStore'
+import { isPremiumActive } from '../utils/premium'
 
 const DRILL_SIZE = 12
+const PRO_DRILL_SIZE = 24
 const MIN_MISTAKES = 3
 
 // Mavzu bo'yicha eng ko'p xato qilingan guruhlarni tanlab, shulardan savollar yig'amiz.
-function pickDrillQuestions(mistakes) {
+function pickDrillQuestions(mistakes, size) {
   const usable = mistakes.filter(item => Array.isArray(item.options) && item.options.length >= 2 && item.correct)
   const groups = new Map()
   usable.forEach(item => {
@@ -22,10 +25,10 @@ function pickDrillQuestions(mistakes) {
   const ranked = [...groups.values()].sort((a, b) => b.weight - a.weight)
   const picked = []
   for (const group of ranked) {
-    if (picked.length >= DRILL_SIZE) break
+    if (picked.length >= size) break
     const sorted = [...group.items].sort((a, b) => b.missedAt - a.missedAt)
     for (const item of sorted) {
-      if (picked.length >= DRILL_SIZE) break
+      if (picked.length >= size) break
       picked.push(item)
     }
   }
@@ -35,8 +38,11 @@ function pickDrillQuestions(mistakes) {
 export function WeakTopicsDrillPage() {
   const { t } = useTranslation()
   const { mistakes, removeMistake } = useMistakesStore()
+  // PRO obunachilar uchun mashq ikki baravar uzun.
+  const premiumUntil = useUserStore(state => state.profile.premiumUntil)
+  const drillSize = isPremiumActive(premiumUntil) ? PRO_DRILL_SIZE : DRILL_SIZE
   const [attemptKey, setAttemptKey] = useState(0)
-  const { questions, topics } = useMemo(() => { void attemptKey; return pickDrillQuestions(mistakes) }, [mistakes, attemptKey])
+  const { questions, topics } = useMemo(() => { void attemptKey; return pickDrillQuestions(mistakes, drillSize) }, [mistakes, attemptKey, drillSize])
   const [answers, setAnswers] = useState({})
   const [result, setResult] = useState(null)
 
@@ -71,7 +77,7 @@ export function WeakTopicsDrillPage() {
       <p className="eyebrow text-amber-500">{t('mistakes.drill.eyebrow')}</p>
       <h1 className="page-title">{t('mistakes.drill.title')}</h1>
       <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('mistakes.drill.subtitle', { count: questions.length })}</p>
-      <div className="mt-4 flex flex-wrap gap-2">{topics.slice(0, DRILL_SIZE).map(group => <span key={group.key} className="pill bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300">{t(`mistakes.subjects.${group.subject}`)}{group.topic ? ` · ${group.topic}` : ''}</span>)}</div>
+      <div className="mt-4 flex flex-wrap gap-2">{topics.slice(0, drillSize).map(group => <span key={group.key} className="pill bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300">{t(`mistakes.subjects.${group.subject}`)}{group.topic ? ` · ${group.topic}` : ''}</span>)}</div>
     </section>
 
     {questions.map((question, index) => <article key={question.key} className="card-panel p-5 sm:p-6">

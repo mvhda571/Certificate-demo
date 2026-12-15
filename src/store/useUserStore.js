@@ -24,6 +24,8 @@ function profileFromUser(user) {
     city: user.city || '',
     examDate: dateKey(user.examDate) || '',
     premiumUntil: user.premiumUntil || '',
+    learnerStage: user.learnerStage || '',
+    focusSubjects: Array.isArray(user.focusSubjects) ? user.focusSubjects : [],
     role: user.role || 'student',
     streak: Number(user.streak) || 0,
     lastStudyDate: dateKey(user.lastStudyDate),

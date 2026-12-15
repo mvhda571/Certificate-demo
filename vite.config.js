@@ -5,6 +5,7 @@ import { handleTutorRequest } from './server/tutor/handler.mjs'
 import { handleTranscribeRequest } from './server/tutor/transcribe.mjs'
 import { handleAuthRequest } from './server/platform/auth.mjs'
 import { handlePaymentsRequest } from './server/platform/payments.mjs'
+import { handlePremiumRequest } from './server/platform/premium.mjs'
 
 const apiRoutes = {
   '/api/tutor': { handle: handleTutorRequest, methods: ['GET', 'POST'] },
@@ -27,7 +28,11 @@ const apiRoutes = {
   '/api/admin/feedback/update': { handle: handleAuthRequest, methods: ['PATCH'] },
   '/api/payments/click': { handle: handlePaymentsRequest, methods: ['POST'] },
   '/api/payments/payme': { handle: handlePaymentsRequest, methods: ['POST'] },
-  '/api/payments/demo': { handle: handlePaymentsRequest, methods: ['GET', 'POST'] },
+  '/api/premium': { handle: handlePremiumRequest, methods: ['GET'] },
+  '/api/premium/request': { handle: handlePremiumRequest, methods: ['POST'] },
+  '/api/admin/premium/requests': { handle: handlePremiumRequest, methods: ['GET', 'PATCH'] },
+  '/api/admin/premium/receipt': { handle: handlePremiumRequest, methods: ['GET'] },
+  '/api/admin/premium/cards': { handle: handlePremiumRequest, methods: ['GET', 'POST', 'PATCH', 'DELETE'] },
 }
 
 // Dev rejimida /api so'rovlarini deploy'dagi Web Request handler'lariga yo'naltiradi.

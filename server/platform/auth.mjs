@@ -12,6 +12,8 @@ const RATE_WINDOW_MINUTES = 15;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const TARGET_GRADES = new Set(['A+', 'A', 'B+', 'B', 'C+', 'C', 'B1', 'B2', 'C1']);
 const PREP_REASONS = new Set(['university', 'bonus', 'check', 'career', 'other']);
+const LEARNER_STAGES = new Set(['grade9', 'grade10', 'grade11', 'graduate', 'student', 'adult']);
+const FOCUS_SUBJECTS = new Set(['ona-tili-adabiyot', 'matematika', 'tarix', 'ingliz-tili', 'fizika', 'kimyo', 'biologiya', 'boshqa']);
 const DUMMY_HASH = hashPassword('invalid-login-timing-protection');
 
 class HttpError extends Error {
@@ -59,6 +61,8 @@ function userView(row) {
     telegram: row.telegram || '',
     city: row.city || '',
     examDate: dateOnly(row.exam_date),
+    learnerStage: row.learner_stage || '',
+    focusSubjects: Array.isArray(row.focus_subjects) ? row.focus_subjects : [],
     premiumUntil: row.premium_until ? new Date(row.premium_until).toISOString() : null,
     points: Number(row.xp) || 0,
     streak: Number(row.streak) || 0,
@@ -184,6 +188,18 @@ function validateProfileInput(body) {
     if (value.length > 100) throw new HttpError(400, 'invalid_city');
     update.city = value;
   }
+  if (Object.hasOwn(body, 'learnerStage')) {
+    const value = String(body.learnerStage || '');
+    if (!LEARNER_STAGES.has(value)) throw new HttpError(400, 'invalid_learner_stage');
+    update.learnerStage = value;
+  }
+  if (Object.hasOwn(body, 'focusSubjects')) {
+    const value = Array.isArray(body.focusSubjects) ? [...new Set(body.focusSubjects.map(String))] : null;
+    if (!value || value.length === 0 || value.length > FOCUS_SUBJECTS.size || !value.every((item) => FOCUS_SUBJECTS.has(item))) {
+      throw new HttpError(400, 'invalid_focus_subjects');
+    }
+    update.focusSubjects = value;
+  }
   if (Object.hasOwn(body, 'examDate')) {
     const value = String(body.examDate || '').trim();
     if (value === '') {
@@ -213,6 +229,8 @@ async function updateProfile(sql, user, body) {
         telegram = ${update.telegram ?? user.telegram},
         city = ${update.city ?? user.city ?? ''},
         exam_date = ${Object.hasOwn(update, 'examDate') ? update.examDate : user.exam_date},
+        learner_stage = ${update.learnerStage ?? user.learner_stage ?? null},
+        focus_subjects = ${update.focusSubjects ?? user.focus_subjects ?? []},
         onboarding_completed = onboarding_completed OR ${onboardingUpdate},
         updated_at = now()
     WHERE id = ${user.id}

@@ -5,6 +5,7 @@ import { FiStar } from 'react-icons/fi'
 import { realtimeClient } from '../realtime/client'
 import { useUserStore } from '../store/useUserStore'
 import { getStreakWeek } from '../utils/streak'
+import { formatNumber } from '../utils/format'
 
 const podium = {
   1: { label: 'Oltin', icon: 'text-amber-400', row: 'border-amber-300 bg-amber-50/80 dark:border-amber-500/40 dark:bg-amber-500/10' },
@@ -77,14 +78,14 @@ function LiveLeaderboard({ sealedQuery, setLoadError }) {
           return <div key={student.id} className={`grid grid-cols-[36px_1fr_auto] items-center gap-x-3 gap-y-1 rounded-2xl border p-3 transition md:grid-cols-[56px_1fr_140px_140px] ${student.isCurrent ? 'border-emerald-400 bg-emerald-50 ring-2 ring-emerald-400/20 dark:bg-emerald-500/10' : medal?.row || 'border-transparent bg-slate-50 dark:bg-slate-800/60'}`}>
             <div className="row-span-2 flex items-center md:row-span-1">{medal ? <FaMedal title={`${medal.label} medal`} className={`h-7 w-7 ${medal.icon}`}/> : <b className="w-7 text-center text-sm text-slate-400 md:text-base">#{student.rank}</b>}</div>
             <div className="row-span-2 flex min-w-0 items-center gap-3 md:row-span-1"><StudentAvatar student={student}/><div className="min-w-0"><b className="block truncate">{student.name}</b>{student.isCurrent && <span className="text-xs font-bold text-emerald-600">Bu siz</span>}</div></div>
-            <div className="flex items-center justify-end gap-1.5 text-sm font-black text-blue-600 md:justify-start md:gap-2 md:text-base"><FiStar/><span>{student.xp.toLocaleString()} XP</span></div>
+            <div className="flex items-center justify-end gap-1.5 text-sm font-black text-blue-600 md:justify-start md:gap-2 md:text-base"><FiStar/><span>{formatNumber(student.xp)} XP</span></div>
             <div className="flex items-center justify-end gap-1.5 text-xs font-bold text-orange-500 md:justify-start md:gap-2 md:text-base"><FaFire/><span>{student.streak} kun</span></div>
           </div>
         })}</div>
         : <p className="p-6 text-sm text-slate-500">Hozircha reytingda o‘quvchilar yo‘q.</p>}
     </section>
 
-    {currentUser && <section className="sticky bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-20 flex items-center justify-between gap-4 rounded-3xl border border-emerald-400/30 bg-slate-900/95 p-4 text-white shadow-2xl backdrop-blur-xl dark:bg-emerald-950/95 sm:p-5 lg:bottom-3"><div className="min-w-0"><p className="truncate text-[10px] font-bold uppercase tracking-[.2em] text-emerald-400 sm:text-xs sm:tracking-[.25em]">Sizning natijangiz · jonli ko‘rsatkich</p><h2 className="mt-1 text-xl font-black sm:mt-2 sm:text-2xl">#{currentUser.rank} o‘rin</h2><p className="mt-1 hidden text-sm text-slate-300 sm:block">Dars va testlardan olgan XP reytingda darhol aks etadi.</p></div><div className="flex shrink-0 gap-4 text-right sm:gap-6"><div><p className="text-xs text-slate-400">XP</p><b className="text-xl">{currentUser.xp.toLocaleString()}</b></div><div><p className="text-xs text-slate-400">Streak</p><b className="text-xl text-orange-400">{currentUser.streak} kun</b></div></div></section>}
+    {currentUser && <section className="sticky bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-20 flex items-center justify-between gap-4 rounded-3xl border border-emerald-400/30 bg-slate-900/95 p-4 text-white shadow-2xl backdrop-blur-xl dark:bg-emerald-950/95 sm:p-5 lg:bottom-3"><div className="min-w-0"><p className="truncate text-[10px] font-bold uppercase tracking-[.2em] text-emerald-400 sm:text-xs sm:tracking-[.25em]">Sizning natijangiz · jonli ko‘rsatkich</p><h2 className="mt-1 text-xl font-black sm:mt-2 sm:text-2xl">#{currentUser.rank} o‘rin</h2><p className="mt-1 hidden text-sm text-slate-300 sm:block">Dars va testlardan olgan XP reytingda darhol aks etadi.</p></div><div className="flex shrink-0 gap-4 text-right sm:gap-6"><div><p className="text-xs text-slate-400">XP</p><b className="text-xl">{formatNumber(currentUser.xp)}</b></div><div><p className="text-xs text-slate-400">Streak</p><b className="text-xl text-orange-400">{currentUser.streak} kun</b></div></div></section>}
   </>
 }
 

@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useTestStore } from '../store/useTestStore'
 import { useUserStore } from '../store/useUserStore'
+import { formatLocalizedDate } from '../utils/format'
 import { useLearningStore } from '../store/useLearningStore'
 
 const gradeFor = percent => percent >= 93 ? 'A+' : percent >= 86 ? 'A' : percent >= 78 ? 'B+' : percent >= 70 ? 'B' : percent >= 62 ? 'C+' : percent >= 55 ? 'C' : 'O‘tmadi'
@@ -34,7 +35,7 @@ function AttemptHistory({ attempt, locale, t }) {
   const errors = attempt.errors || []
   return <article>
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full flex-wrap items-center justify-between gap-4 p-5 text-left transition hover:bg-slate-50 dark:hover:bg-slate-800/50">
-      <div><p className="font-semibold">{attempt.title||attempt.testId}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{new Date(attempt.id).toLocaleDateString(locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}</p></div>
+      <div><p className="font-semibold">{attempt.title||attempt.testId}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{formatLocalizedDate(attempt.id, locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}</p></div>
       <div className="flex items-center gap-3"><div className="text-right"><b className="text-xl">{attempt.percent}%</b><span className="ml-3 pill bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10">{attempt.certificateLevel||gradeFor(attempt.percent)}</span></div><span className={`text-xl transition ${open?'rotate-180':''}`}>⌄</span></div>
     </button>
     {open && <div className="border-t border-slate-100 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/30">{errors.length?<div className="space-y-3">{errors.map((error,index)=><ErrorAccordion key={error.id||`${attempt.id}-${index}`} error={error} index={index} t={t}/>)}</div>:<div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-center text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10">{t('resultsPage.noMistakes')}</div>}</div>}
