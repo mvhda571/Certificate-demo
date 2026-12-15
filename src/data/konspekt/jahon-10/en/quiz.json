@@ -1,0 +1,132 @@
+{"topics": {
+ "1": [
+  {"q":"When was the Treaty of Versailles signed?","o":["11 November 1918","28 June 1919","21 January 1920","1923"],"a":1,"e":"The main treaty with Germany."},
+  {"q":"Which great power did not join the League of Nations?","o":["Britain","France","Italy","The USA"],"a":3,"e":"The US Senate did not ratify the Treaty of Versailles."},
+  {"q":"The treaty that recognised Turkey's independence?","o":["Lausanne (1923)","Sèvres (1920)","Versailles (1919)","Briand–Kellogg (1928)"],"a":0,"e":"Lausanne replaced the Treaty of Sèvres."}
+ ],
+ "2": [
+  {"q":"Who discovered penicillin?","o":["Chadwick","Einstein","Alexander Fleming","Lindbergh"],"a":2,"e":"\"Fleming — Penicillin — 1928\"."},
+  {"q":"Who discovered the neutron, and when?","o":["Chadwick, 1932","Bohr, 1922","Hahn, 1938","Fleming, 1928"],"a":0,"e":"\"Chadwick — Neutron — 1932\"."},
+  {"q":"When was the fission of the uranium nucleus discovered?","o":["1921","1927","1932","1938"],"a":3,"e":"Hahn and Strassmann; it opened the road to atomic energy."}
+ ],
+ "3": [
+  {"q":"The document that formalised the British Commonwealth?","o":["The Treaty of Versailles","The Statute of Westminster (1931)","The Munich Agreement","The Locarno Treaties"],"a":1,"e":"The dominions became fully independent."},
+  {"q":"Who was the first Labour prime minister?","o":["Neville Chamberlain","Winston Churchill","Ramsay MacDonald","Lloyd George"],"a":2,"e":"The first Labour government — 1924."},
+  {"q":"The prime minister who pursued \"appeasement\"?","o":["Neville Chamberlain","Ramsay MacDonald","Baldwin","Attlee"],"a":0,"e":"\"Chamberlain — Concessions\"."}
+ ],
+ "4": [
+  {"q":"When was the Ruhr occupied?","o":["1919","1936","1938","1923"],"a":3,"e":"Because Germany did not pay reparations."},
+  {"q":"Head of the Popular Front government in France?","o":["Daladier","Léon Blum","Clemenceau","De Gaulle"],"a":1,"e":"In 1936."},
+  {"q":"What reform did the Popular Front carry out?","o":["A 40-hour working week and paid holidays","Privatisation","Restored the monarchy","Lengthened the working day"],"a":0,"e":"\"Blum — 40 hours + holidays\"."}
+ ],
+ "5": [
+  {"q":"When was \"Black Thursday\"?","o":["4 March 1933","24 October 1929","1935","1920"],"a":1,"e":"The New York Stock Exchange crash — the Great Depression began."},
+  {"q":"Who was the author of the \"New Deal\"?","o":["Herbert Hoover","Woodrow Wilson","Franklin Roosevelt","Calvin Coolidge"],"a":2,"e":"From 1933."},
+  {"q":"The main idea of the \"New Deal\"?","o":["State intervention in the economy","The state leaving the economy","Nationalising all enterprises","Abandoning isolationism"],"a":0,"e":"Based on Keynes's ideas."}
+ ],
+ "6": [
+  {"q":"When did Hitler become Reich Chancellor?","o":["November 1923","August 1934","March 1938","30 January 1933"],"a":3,"e":"\"30 January 1933 — Hitler takes power\"."},
+  {"q":"What was Germany called in 1919–1933?","o":["The Third Reich","The Weimar Republic","The German Empire","The FRG"],"a":1,"e":"The Weimar Constitution — 1919."},
+  {"q":"What is the annexation of Austria by Germany called?","o":["The Anschluss","Blitzkrieg","Reparations","The Beer Hall Putsch"],"a":0,"e":"March 1938."}
+ ],
+ "7": [
+  {"q":"When was the USSR formed?","o":["25 October 1917","March 1918","30 December 1922","1924"],"a":2,"e":"4 republics: the RSFSR, Ukraine, Byelorussia, Transcaucasia."},
+  {"q":"When was the NEP introduced?","o":["1918","1928","1936","1921"],"a":3,"e":"At the 10th Congress, with a tax in kind."},
+  {"q":"In which years was the \"Great Terror\"?","o":["1936–1938","1918–1921","1929–1933","1941–1945"],"a":0,"e":"Repression of the party, the army and the intelligentsia."}
+ ],
+ "8": [
+  {"q":"When did Mussolini come to power?","o":["1919","1922 (the \"March on Rome\")","1926","1935"],"a":1,"e":"The world's first fascist dictatorship."},
+  {"q":"The years of the Spanish Civil War?","o":["1931–1933","1939–1945","1936–1939","1923–1926"],"a":2,"e":"Franco won."},
+  {"q":"The general who set up a dictatorship in Spain?","o":["Francisco Franco","Benito Mussolini","Primo de Rivera","Salazar"],"a":0,"e":"Franco's dictatorship lasted until 1975."}
+ ],
+ "9": [
+  {"q":"The president who nationalised oil in Mexico?","o":["Getúlio Vargas","Juan Perón","Fidel Castro","Lázaro Cárdenas"],"a":3,"e":"In 1938 (PEMEX)."},
+  {"q":"The leader who ruled Brazil from 1930?","o":["Getúlio Vargas","Cárdenas","Perón","Batista"],"a":0,"e":"1937 — the \"New State\"."},
+  {"q":"Roosevelt's policy towards Latin America?","o":["The \"Big Stick\"","The \"Good Neighbor\" policy","\"Dollar diplomacy\"","The \"Open Door\""],"a":1,"e":"1933 — renouncing military intervention."}
+ ],
+ "10": [
+  {"q":"When did Japan seize Manchuria?","o":["1937","1933","1931","1941"],"a":2,"e":"The Mukden Incident."},
+  {"q":"The puppet state created in Manchuria?","o":["Manchukuo","The Kuomintang","Korea","The Manchu Empire"],"a":0,"e":"1932, headed by Puyi."},
+  {"q":"When did Japan start full-scale war against China?","o":["1931","1945","1932","1937"],"a":3,"e":"7 July 1937 — the Marco Polo Bridge Incident."}
+ ],
+ "11": [
+  {"q":"Who was the leader of the Kuomintang?","o":["Mao Zedong","Chiang Kai-shek","Puyi","Deng Xiaoping"],"a":1,"e":"After Sun Yat-sen, from 1925."},
+  {"q":"Who became leader of the CPC after the \"Long March\"?","o":["Mao Zedong","Chiang Kai-shek","Sun Yat-sen","Zhou Enlai"],"a":0,"e":"1934–1935, 12,000 km."},
+  {"q":"What is Gandhi's method of struggle called?","o":["Intifada","Guerrilla war","Satyagraha (non-violent resistance)","Armed uprising"],"a":2,"e":"1930 — the \"Salt March\"."}
+ ],
+ "12": [
+  {"q":"When was the Republic of Turkey proclaimed?","o":["1920","1 November 1922","1924","29 October 1923"],"a":3,"e":"The capital — Ankara."},
+  {"q":"Who was \"Atatürk\"?","o":["Mustafa Kemal","Reza Pahlavi","İsmet İnönü","Enver Pasha"],"a":0,"e":"\"Father of the Turks\", a surname from 1934."},
+  {"q":"The founder of the Pahlavi dynasty in Iran?","o":["Mohammad Mosaddegh","Reza Shah Pahlavi","Ayatollah Khomeini","Naser al-Din Shah"],"a":1,"e":"The Qajars were overthrown in 1925."}
+ ],
+ "13": [
+  {"q":"When was Egypt's independence recognised?","o":["1919","1936","1922","1952"],"a":2,"e":"Britain ended the protectorate."},
+  {"q":"The state that seized Ethiopia in 1935–1936?","o":["Italy","Britain","France","Germany"],"a":0,"e":"The emperor — Haile Selassie."},
+  {"q":"What is the idea of the unity of African peoples called?","o":["Pan-Islamism","Pan-Turkism","Apartheid","Pan-Africanism"],"a":3,"e":"W. Du Bois, the Pan-African Congresses."}
+ ],
+ "14": [
+  {"q":"When did the Second World War begin?","o":["1 September 1939","22 June 1941","29 September 1938","23 August 1939"],"a":0,"e":"Germany attacked Poland."},
+  {"q":"The turning-point battle of the war?","o":["Normandy","Pearl Harbor","Stalingrad (1942–1943)","Moscow"],"a":2,"e":"Then the Battle of Kursk (1943)."},
+  {"q":"When was the Second Front opened?","o":["1943","6 June 1944","1942","May 1945"],"a":1,"e":"The Normandy landings."}
+ ],
+ "15": [
+  {"q":"Whose phrase is the \"Iron Curtain\"?","o":["Truman's","Stalin's","Roosevelt's","Churchill's"],"a":3,"e":"The Fulton speech, 5 March 1946."},
+  {"q":"When was NATO founded?","o":["1949","1945","1955","1962"],"a":0,"e":"\"NATO — 49, Warsaw — 55\"."},
+  {"q":"The crisis that brought the world to the brink of nuclear war?","o":["The Berlin Blockade","The Korean War","The Cuban Missile Crisis (1962)","The Suez Crisis"],"a":2,"e":"Also called the Caribbean Crisis."}
+ ],
+ "16": [
+  {"q":"The president who resigned over the Watergate scandal?","o":["John Kennedy","Richard Nixon","Ronald Reagan","Lyndon Johnson"],"a":1,"e":"1974 — the only president to resign."},
+  {"q":"The author of \"Reaganomics\"?","o":["Ronald Reagan","Jimmy Carter","George Bush","Eisenhower"],"a":0,"e":"Tax cuts, less state intervention."},
+  {"q":"The leader of the struggle for Black Americans' rights?","o":["Malcolm X","Nelson Mandela","Barack Obama","Martin Luther King"],"a":3,"e":"1963 — \"I Have a Dream\"."}
+ ],
+ "17": [
+  {"q":"The first human to fly into space?","o":["Neil Armstrong","Yuri Gagarin","Gherman Titov","Alexei Leonov"],"a":1,"e":"12 April 1961."},
+  {"q":"The leader of the \"stagnation\" era?","o":["L. Brezhnev","N. Khrushchev","M. Gorbachev","J. Stalin"],"a":0,"e":"1964–1982."},
+  {"q":"When did the USSR break up?","o":["8 December 1991","1990","26 December 1991","9 November 1989"],"a":2,"e":"25 December — Gorbachev resigned."}
+ ],
+ "18": [
+  {"q":"The prime minister nicknamed the \"Iron Lady\"?","o":["Theresa May","Indira Gandhi","Golda Meir","Margaret Thatcher"],"a":3,"e":"1979–1990, privatisation."},
+  {"q":"When was the Fifth Republic established in France?","o":["1958","1946","1962","1968"],"a":0,"e":"Charles de Gaulle."},
+  {"q":"When did Algeria become independent?","o":["1954","1962","1956","1958"],"a":1,"e":"After the war of 1954–1962."}
+ ],
+ "19": [
+  {"q":"The first chancellor of the FRG?","o":["Willy Brandt","Helmut Kohl","Konrad Adenauer","Ludwig Erhard"],"a":2,"e":"\"Adenauer — the first chancellor\"."},
+  {"q":"When did the Berlin Wall fall?","o":["9 November 1989","13 August 1961","3 October 1990","1991"],"a":0,"e":"Germany was reunified on 3 October 1990."},
+  {"q":"When was Germany reunified?","o":["1949","1989","1955","3 October 1990"],"a":3,"e":"\"49 — split in two, 90 — reunited\"."}
+ ],
+ "20": [
+  {"q":"When was Japan's Constitution adopted?","o":["1945","1947","1951","1956"],"a":1,"e":"Article 9 — renunciation of war."},
+  {"q":"Which country is not one of the \"Four Asian Tigers\"?","o":["South Korea","Taiwan","Japan","Singapore"],"a":2,"e":"\"Ko-Ta-Ho-Si\" — Korea, Taiwan, Hong Kong, Singapore."},
+  {"q":"What are South Korea's big conglomerates called?","o":["Chaebol","Zaibatsu","Communes","Transnational banks"],"a":0,"e":"Samsung, Hyundai."}
+ ],
+ "21": [
+  {"q":"When was the PRC proclaimed?","o":["1946","1958","1966","1 October 1949"],"a":3,"e":"Mao Zedong."},
+  {"q":"The years of the \"Cultural Revolution\"?","o":["1966–1976","1958–1960","1978–1989","1949–1953"],"a":0,"e":"The Red Guards against intellectuals."},
+  {"q":"The author of China's economic reforms?","o":["Mao Zedong","Deng Xiaoping","Chiang Kai-shek","Xi Jinping"],"a":1,"e":"From 1978."}
+ ],
+ "22": [
+  {"q":"When did India and Pakistan become independent?","o":["1945","1950","15 August 1947","1971"],"a":2,"e":"The \"Mountbatten Plan\"."},
+  {"q":"Where was the India–Pakistan peace signed?","o":["In Tashkent (1966)","In Delhi","In Moscow","In Islamabad"],"a":0,"e":"The Tashkent Declaration."},
+  {"q":"The state that broke away from Pakistan?","o":["Sri Lanka","Nepal","Afghanistan","Bangladesh (1971)"],"a":3,"e":"East Pakistan."}
+ ],
+ "23": [
+  {"q":"The leader of Iran's Islamic Revolution?","o":["Mohammad Mosaddegh","Ayatollah Khomeini","Reza Pahlavi","Ali Khamenei"],"a":1,"e":"1979."},
+  {"q":"When did Soviet troops leave Afghanistan?","o":["1989","1979","1985","1992"],"a":0,"e":"They had been sent in in December 1979."},
+  {"q":"The author of Turkey's market reforms?","o":["Kenan Evren","Adnan Menderes","Turgut Özal","Mustafa Kemal"],"a":2,"e":"1983 — prime minister, later president."}
+ ],
+ "24": [
+  {"q":"The leader of the Cuban Revolution?","o":["Fulgencio Batista","Che Guevara","Salvador Allende","Fidel Castro"],"a":3,"e":"1 January 1959."},
+  {"q":"The general who staged the 1973 coup in Chile?","o":["Augusto Pinochet","Juan Perón","Francisco Franco","Getúlio Vargas"],"a":0,"e":"11 September 1973; Allende died."},
+  {"q":"Argentina's populist president?","o":["Salvador Allende","Juan Perón","Lázaro Cárdenas","Fidel Castro"],"a":1,"e":"\"Perón — Populism\"."}
+ ],
+ "25": [
+  {"q":"Which year was the \"Year of Africa\"?","o":["1957","1963","1960","1975"],"a":2,"e":"17 states became independent."},
+  {"q":"The first independent state in Tropical Africa?","o":["Ghana (1957)","Nigeria","Congo","Senegal"],"a":0,"e":"Kwame Nkrumah."},
+  {"q":"The policy of racial segregation in South Africa?","o":["Pan-Africanism","Neo-colonialism","Decolonisation","Apartheid"],"a":3,"e":"1948–1994."}
+ ],
+ "26": [
+  {"q":"The first person to set foot on the Moon?","o":["Yuri Gagarin","Neil Armstrong","Buzz Aldrin","Yuri Leonov"],"a":1,"e":"20 July 1969, \"Apollo 11\"."},
+  {"q":"Who discovered the structure of DNA?","o":["Watson and Crick","Fleming","Barnard","Chadwick"],"a":0,"e":"1953."},
+  {"q":"When and where did the world's first nuclear power plant start working?","o":["1945, Los Alamos","1986, Chernobyl","1954, Obninsk","1961, Moscow"],"a":2,"e":"In the USSR."}
+ ]
+}}
