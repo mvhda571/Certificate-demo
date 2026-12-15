@@ -1,0 +1,232 @@
+{"topics": {
+ "1": [
+  {"q":"Which language family does Uzbek belong to?","o":["Indo-European","Turkic","Afro-Asiatic","Sino-Tibetan"],"a":1,"e":"The state language."},
+  {"q":"About how many languages are there in the world?","o":["700","7000","70 000","300"],"a":1,"e":"They are divided into language families."},
+  {"q":"Whose words are «Tilga ixtiyorsiz — elga e’tiborsiz»?","o":["Abdulla Avloni","Alisher Navoi","Babur","Qodiriy"],"a":1,"e":"A saying about language."}
+ ],
+ "2": [
+  {"q":"What type of link is «Vatanning ravnaqi»?","o":["Government","Agreement","Adjunction","Coordination"],"a":1,"e":"Possessor — possessed."},
+  {"q":"What type of link is «Kitobni o‘qimoq»?","o":["Agreement","Government","Adjunction","Coordination"],"a":1,"e":"Requires a case."},
+  {"q":"What type of link is «Oqil odam»?","o":["Government","Adjunction","Agreement","Coordination"],"a":1,"e":"By word order and intonation."}
+ ],
+ "3": [
+  {"q":"What is the key feature of a sentence?","o":["Subject","Predicativity","Attribute","Capital letter"],"a":1,"e":"The predicate is the centre."},
+  {"q":"Which is not a part of the sentence?","o":["Adverbial","Vocative","Object","Attribute"],"a":1,"e":"The person addressed."},
+  {"q":"Which part answers the question «Kimning?» (whose?)","o":["Subject","Attribute","Adverbial","Predicate"],"a":1,"e":"What kind? which? whose?"}
+ ],
+ "4": [
+  {"q":"If a generalizing word comes before the homogeneous parts, which mark follows it?","o":["Dash","Colon","Comma","Semicolon"],"a":1,"e":"If it comes after — a dash."},
+  {"q":"How are detached parts set off in writing?","o":["Full stop","Comma or dash","Question mark","Quotation marks"],"a":1,"e":"Nabiram — Sayyora..."},
+  {"q":"Which mark is used between homogeneous parts without conjunctions?","o":["Dash","Comma","Colon","No mark"],"a":1,"e":"Listing intonation."}
+ ],
+ "5": [
+  {"q":"What does a parenthetical word express?","o":["The doer of the action","The speaker's attitude to the thought","The time of the action","A feature of a thing"],"a":1,"e":"Albatta, afsuski, menimcha."},
+  {"q":"How are inserted clauses given?","o":["In quotation marks","In brackets or between dashes","After a colon","Not set off"],"a":1,"e":"Additional information."},
+  {"q":"What does the parenthetical word «aytishlaricha» (reportedly) express?","o":["Order","Source of information","Doubt","Conclusion"],"a":1,"e":"Who it was heard from."}
+ ],
+ "6": [
+  {"q":"What is the basis for distinguishing simple and compound sentences?","o":["Number of subjects","Number of predicates","Number of words","Punctuation"],"a":1,"e":"The predicative feature."},
+  {"q":"What kind of sentence is «Olim bo‘lsang, olam seniki»?","o":["Simple","Compound","Nominative","Word-sentence"],"a":1,"e":"Two predicates."},
+  {"q":"At least how many simple sentences make up a compound sentence?","o":["One","Two","Three","Four"],"a":1,"e":"Two or more."}
+ ],
+ "7": [
+  {"q":"Which is a particle functioning as a conjunction?","o":["Chunki","-ki","Agar","Va"],"a":1,"e":"-u (-yu), -da, -ki."},
+  {"q":"What kind of means is «shuning uchun»?","o":["Relative word","Postpositional construction","Coordinating conjunction","Particle"],"a":1,"e":"Shu sababli, shu tufayli."},
+  {"q":"Into how many groups are the means linking clauses divided?","o":["Two","Three","Five","Six"],"a":1,"e":"Conjunction, means functioning as a conjunction, intonation."}
+ ],
+ "8": [
+  {"q":"What kind of compound sentence is «Hamal keldi — amal keldi»?","o":["Coordinate","Asyndetic","Complex","With direct speech"],"a":1,"e":"Intonation only."},
+  {"q":"By what are compound sentences divided into three types?","o":["Purpose of utterance","Linking means","Word order","Intonation"],"a":1,"e":"Coordinate, complex, asyndetic."},
+  {"q":"Type of «Qor yog‘di va hamma yoq oppoq bo‘ldi»?","o":["Complex","Coordinate","Asyndetic","Simple"],"a":1,"e":"Coordinating conjunction «va»."}
+ ],
+ "9": [
+  {"q":"How are the parts of a coordinate compound sentence related?","o":["One depends on the other","Equal","Head–dependent","Explanatory"],"a":1,"e":"[ ] va [ ]."},
+  {"q":"Which means is not typical of a coordinate compound sentence?","o":["Va","Chunki","Esa","-da"],"a":1,"e":"Chunki is subordinating."},
+  {"q":"How many types of coordinate compound sentence are there?","o":["Three","Five","Four","Six"],"a":1,"e":"Copulative, adversative, disjunctive, negative, bo‘lsa/esa."}
+ ],
+ "10": [
+  {"q":"What relations does a copulative conjunction express?","o":["Contrast","Time and cause-effect","Negation","Alternation"],"a":1,"e":"Va, hamda."},
+  {"q":"Which word is put before the second part to check cause-effect?","o":["Ammo","Natijada (as a result)","Chunki","Yoki"],"a":1,"e":"The Hamid Olimjon example."},
+  {"q":"What is the linking means in «Qo‘ng‘iroq chalindi-yu, bolalar sinfga kirishdi»?","o":["Va","-yu","Esa","Deb"],"a":1,"e":"A particle acting as a copulative conjunction."}
+ ],
+ "11": [
+  {"q":"Which is an adversative conjunction?","o":["Hamda","Biroq","Yoki","Na"],"a":1,"e":"Ammo, lekin, biroq, balki."},
+  {"q":"Where does an adversative conjunction stand?","o":["At the start of the first part","At the start of the second part","At the end of the sentence","Anywhere"],"a":1,"e":"Preceded by a comma."},
+  {"q":"What relation is in «Aytdim-u, u quloq solmadi»?","o":["Copulative","Contrast","Negation","Disjunction"],"a":1,"e":"-u acting as an adversative."}
+ ],
+ "12": [
+  {"q":"What relation is in «Goh yomg‘ir yog‘adi, goh quyosh chiqadi»?","o":["Contrast","Alternation","Negation","Cause"],"a":1,"e":"Disjunctive conjunction."},
+  {"q":"Which disjunctive conjunction can be used singly?","o":["Goh","Yo (yoki)","Dam","Ba’zan"],"a":1,"e":"The others are repeated."},
+  {"q":"Which mark is put before a repeated disjunctive conjunction?","o":["Dash","Comma","Colon","Nothing"],"a":1,"e":"Yo sen kel, yo men boraman."}
+ ],
+ "13": [
+  {"q":"Which is the negative conjunction?","o":["Yo... yo","Na... na","Goh... goh","Dam... dam"],"a":1,"e":"Expresses negation of the action."},
+  {"q":"In what form is the predicate in a sentence with the negative conjunction?","o":["Negative","Affirmative","Passive","Conditional"],"a":1,"e":"The meaning is still negative."},
+  {"q":"What kind of compound sentence is «Na yomg‘ir yog‘di, na shamol esdi»?","o":["Complex","Coordinate","Asyndetic","With direct speech"],"a":1,"e":"Coordinating conjunction."}
+ ],
+ "14": [
+  {"q":"What relation do bo‘lsa, esa express?","o":["Cause","Comparison and contrast","Condition","Purpose"],"a":1,"e":"Coordinate compound sentence."},
+  {"q":"Where does «esa» stand in the sentence?","o":["At the start of the sentence","After the compared part","At the end","In the first part"],"a":1,"e":"Men esa maktabda o‘qiyman."},
+  {"q":"Which part is compared in «Kunduzi issiq, kechasi bo‘lsa salqin»?","o":["Kunduzi","Kechasi","Issiq","Salqin"],"a":1,"e":"Bo‘lsa stands after it."}
+ ],
+ "15": [
+  {"q":"What is the head part of a complex sentence called?","o":["Subordinate clause","Main clause","Author's words","Insertion"],"a":1,"e":"The dependent part is the subordinate clause."},
+  {"q":"Which is a conjunction of condition?","o":["Toki","Mabodo","Chunki","Go‘yo"],"a":1,"e":"Agar, agarda, basharti, mabodo."},
+  {"q":"What meaning does «toki» express?","o":["Cause","Purpose","Condition","Comparison"],"a":1,"e":"Subordinating conjunction."}
+ ],
+ "16": [
+  {"q":"How many parts does a complex sentence consist of?","o":["The number varies","Always two","Always three","One"],"a":1,"e":"Main and subordinate clause."},
+  {"q":"Which is the main clause in «Agar mehnat qilsang, rohat ko‘rasan»?","o":["Agar mehnat qilsang","Rohat ko‘rasan","Both","There is no main clause"],"a":1,"e":"The clause whose meaning is explained."},
+  {"q":"What does a complex sentence resemble in structure?","o":["A compound word","A word combination","An idiom","A nominative sentence"],"a":1,"e":"Head + dependent."}
+ ],
+ "17": [
+  {"q":"In which clause is the particle -ki used?","o":["The subordinate clause","The main clause","Direct speech","Both"],"a":1,"e":"Usually attached to its predicate."},
+  {"q":"How many means link a subordinate clause to the main clause?","o":["Three","Six","Five","Four"],"a":1,"e":"Conjunction, construction, -ki, relative word, deb, -sa."},
+  {"q":"What is the linking means in «Bahor kelsa, gullar ochiladi»?","o":["Deb","-sa","-ki","Va"],"a":1,"e":"The conditional mood suffix."}
+ ],
+ "18": [
+  {"q":"Where does a clause of condition stand relative to the main clause?","o":["After","Before","In the middle","Anywhere"],"a":1,"e":"Its predicate is in the conditional mood."},
+  {"q":"Meaning of the subordinate clause in «U jim qoldi, go‘yo hech narsa eshitmadi»?","o":["Cause","Comparison","Purpose","Condition"],"a":1,"e":"Go‘yo, go‘yoki, xuddi."},
+  {"q":"Where does a subordinate clause with «chunki» stand?","o":["Before the main clause","After the main clause","Inside the main clause","As a separate sentence"],"a":1,"e":"Clause of cause."}
+ ],
+ "19": [
+  {"q":"In which clause does a postpositional construction stand?","o":["Subordinate clause","Main clause","Author's words","Insertion"],"a":1,"e":"The first part is the subordinate clause."},
+  {"q":"Which is the subordinate clause in «Yomg‘ir yog‘di, shuning uchun sayohat qoldirildi»?","o":["Shuning uchun sayohat qoldirildi","Yomg‘ir yog‘di","Both","None"],"a":1,"e":"It expresses the cause."},
+  {"q":"What meaning do postpositional constructions link?","o":["Condition","Cause","Negation","Disjunction"],"a":1,"e":"Shu sababli, shu tufayli."}
+ ],
+ "20": [
+  {"q":"Meaning of the subordinate clause in «Onam xursand bo‘lsin deb, a’lo o‘qidim»?","o":["Cause","Purpose","Condition","Time"],"a":1,"e":"Predicate in the imperative mood."},
+  {"q":"Meaning of the subordinate clause in «Kech qoldim deb, yugurib ketdi»?","o":["Purpose","Cause","Condition","Comparison"],"a":1,"e":"Predicate in the past tense."},
+  {"q":"How are purpose and cause distinguished in a sentence with «deb»?","o":["By the subject of the main clause","By the form of the subordinate predicate","By punctuation","By word order"],"a":1,"e":"Imperative/future — purpose; past — cause."}
+ ],
+ "21": [
+  {"q":"Which is the conditional mood suffix?","o":["-gan","-sa","-ki","-da"],"a":1,"e":"It is also a linking means."},
+  {"q":"Meaning of the subordinate clause in «Bahor kelsa, dalalar yashillanadi»?","o":["Cause","Time","Purpose","Comparison"],"a":1,"e":"When?"},
+  {"q":"How is a clause with the conditional mood separated from the main clause?","o":["Dash","Comma","Colon","Not separated"],"a":1,"e":"Olim bo‘lsang, olam seniki."}
+ ],
+ "22": [
+  {"q":"How is a clause with a demonstrative pronoun linked to the main clause?","o":["Chunki","-ki","Va","Deb"],"a":1,"e":"In the predicate of the main clause."},
+  {"q":"Where does a clause explaining a demonstrative pronoun stand?","o":["Before the main clause","After the main clause","Inside the main clause","At the very start"],"a":1,"e":"Shuni bilingki, ..."},
+  {"q":"Which is the demonstrative pronoun in «Shuni bilingki, kengga keng, torga tor dunyo»?","o":["Dunyo","Shuni","Keng","Bilingki"],"a":1,"e":"The subordinate clause reveals its meaning."}
+ ],
+ "23": [
+  {"q":"Which are the relative words in «Qancha ko‘p o‘qisang, shuncha ko‘p bilasan»?","o":["Ko‘p — ko‘p","Qancha — shuncha","O‘qisang — bilasan","There are none"],"a":1,"e":"They require each other."},
+  {"q":"In which mood is the predicate of a clause with relative words?","o":["Imperative","Conditional","Indicative","Optative"],"a":1,"e":"The subordinate clause comes first."},
+  {"q":"Which word in the main clause answers the relative word «kim»?","o":["Qayer","O‘sha (u)","Qancha","Nima"],"a":1,"e":"Kim — o‘sha."}
+ ],
+ "24": [
+  {"q":"Which complex sentences can be synonymous with a simple sentence?","o":["Any","Those containing a demonstrative pronoun","Only those with a clause of cause","None"],"a":1,"e":"The subordinate clause replaces the pronoun."},
+  {"q":"Simple-sentence form of «Kim ko‘p o‘qisa, u ko‘p biladi»?","o":["Ko‘p o‘qi, ko‘p bil","Ko‘p o‘qigan ko‘p biladi","U ko‘p o‘qiydi","Kim ko‘p biladi?"],"a":1,"e":"A synonymous sentence."},
+  {"q":"How many predicates remain after turning it into a simple sentence?","o":["Two","One","Three","None"],"a":1,"e":"A simple sentence."}
+ ],
+ "25": [
+  {"q":"Which part of the main clause does a predicative clause explain?","o":["Subject","Predicate","Object","Adverbial"],"a":1,"e":"The pronoun serving as predicate."},
+  {"q":"What kind of sentence is «Bizning maqsadimiz shuki, hamma yaxshi o‘qisin»?","o":["With a subject clause","With a predicative clause","With an adverbial clause","Coordinate"],"a":1,"e":"Shu + -ki."},
+  {"q":"How is a predicative clause linked to the main clause?","o":["Relative word","-ki","Chunki","Deb"],"a":1,"e":"The subordinate clause comes after."}
+ ],
+ "26": [
+  {"q":"What kind of sentence is «Kim mehnat qilsa, o‘sha rohat ko‘radi»?","o":["With a predicative clause","With a subject clause","With an object clause","With an attributive clause"],"a":1,"e":"O‘sha is the subject."},
+  {"q":"Where does a subject clause linked with -ki stand?","o":["Before the main clause","After the main clause","In the middle","At the very start"],"a":1,"e":"Shunisi aniqki, ..."},
+  {"q":"Which word is omitted in «Kim harakat qilsa, maqsadiga yetadi»?","o":["Kim","U","Shuni","Agar"],"a":1,"e":"The pronoun serving as subject."}
+ ],
+ "27": [
+  {"q":"What kind of clause is in «Qayerda tinchlik bo‘lsa, o‘sha yerda farovonlik bo‘ladi»?","o":["Time","Place","Cause","Condition"],"a":1,"e":"Adverbial clause."},
+  {"q":"What kind of clause is in «Quyosh botganda, biz uyga qaytdik»?","o":["Place","Time","Purpose","Measure and degree"],"a":1,"e":"When?"},
+  {"q":"How many types of adverbial clause are there?","o":["Four","Six","Five","Three"],"a":1,"e":"Time, place, cause, purpose, condition, measure-degree."}
+ ],
+ "28": [
+  {"q":"What kind of sentence is «Shuni unutmangki, vaqt qaytib kelmaydi»?","o":["With a subject clause","With an object clause","With a predicative clause","With an adverbial clause"],"a":1,"e":"Shuni is the object."},
+  {"q":"Which is the object in the main clause of «Kim yordam so‘rasa, unga yordam ber»?","o":["Kim","Unga","Yordam","Ber"],"a":1,"e":"Relative word."},
+  {"q":"Which word is omitted in «Bilamanki, sen uddalaysan»?","o":["Kim","Shuni","O‘sha","Agar"],"a":1,"e":"Its place is felt."}
+ ],
+ "29": [
+  {"q":"What kind of sentence is «Qanday ekin eksang, shunday hosil olasan»?","o":["With an adverbial clause","With an attributive clause","With a subject clause","With a predicative clause"],"a":1,"e":"Shunday is the attribute."},
+  {"q":"Which demonstrative pronouns serve as attributes?","o":["Shu, o‘sha","Shunday, shunaqa","Shuncha","Unga"],"a":1,"e":"The question «Qanday?» (what kind?)."},
+  {"q":"Where is the subordinate clause in «Shunday odamlar borki, ...»?","o":["Before the main clause","After the main clause","Inside the sentence","There is none"],"a":1,"e":"Linked with -ki."}
+ ],
+ "30": [
+  {"q":"Which mark is used in an asyndetic compound sentence for explanation?","o":["Comma","Colon","Dash","Semicolon"],"a":1,"e":"Bizning qarorimiz shu: ..."},
+  {"q":"Which mark is used for condition, contrast, comparison?","o":["Comma","Dash","Colon","Brackets"],"a":1,"e":"Hamal keldi — amal keldi."},
+  {"q":"How are the parts of an asyndetic compound sentence linked?","o":["Conjunction","Intonation only","Particle","Relative word"],"a":1,"e":"Related in meaning."}
+ ],
+ "31": [
+  {"q":"Which relation can be expressed by all three types of compound sentence?","o":["Only contrast","Cause","Only negation","Only disjunction"],"a":1,"e":"Yomg‘ir yog‘di — yo‘l loy bo‘ldi."},
+  {"q":"Complex-sentence form of «Mehnat qilasan — rohat ko‘rasan»?","o":["Mehnat qilasan va rohat ko‘rasan","Mehnat qilsang, rohat ko‘rasan","Mehnat qildim, ammo rohat ko‘rmadim","Mehnat va rohat"],"a":1,"e":"Relation of condition."},
+  {"q":"What relation is in «Men chaqirdim — u kelmadi»?","o":["Cause","Contrast","Condition","Time"],"a":1,"e":"Men chaqirdim, ammo u kelmadi."}
+ ],
+ "32": [
+  {"q":"What are someone else's words quoted exactly called?","o":["Indirect speech","Direct speech","Author's words","Insertion"],"a":1,"e":"Written in quotation marks."},
+  {"q":"What are the speaker's own words called?","o":["Direct speech","Author's words","Subordinate clause","Vocative"],"a":1,"e":"Part of the compound sentence with direct speech."},
+  {"q":"How does direct speech begin in a dialogue?","o":["Quotation marks","Dash","Colon","Bracket"],"a":1,"e":"In written text — quotation marks."}
+ ],
+ "33": [
+  {"q":"What verbs usually express the predicate of the author's words?","o":["Bor, yo‘q","Dedi, so‘radi, aytdi","Keldi, ketdi","Edi, ekan"],"a":1,"e":"Whose words and how they were said."},
+  {"q":"What kind of sentence can direct speech be?","o":["Only declarative","Declarative, interrogative, imperative, exclamatory","Only interrogative","Only imperative"],"a":1,"e":"Any."},
+  {"q":"Where are the author's words in «Kamgaplik, — deydi H. Olimjon, — donolik yo‘lining boshlanishi»?","o":["First","In the middle","After","There are none"],"a":1,"e":"«K, — m, — k»."}
+ ],
+ "34": [
+  {"q":"Which scheme if the author's words come before the direct speech?","o":["«K», — m.","M: «K».","«K, — m, — k».","M — K."],"a":1,"e":"A colon after the author's words."},
+  {"q":"With what letter do the author's words begin if they follow the direct speech?","o":["Capital","Lowercase","No difference","With quotation marks"],"a":1,"e":"«...g‘isht», — deb yozadi A. Qodiriy."},
+  {"q":"Whose words are «So‘z qolip, fikr uning ichiga quyilgan g‘isht»?","o":["Behbudi","Abdulla Qodiriy","Hamid Olimjon","Navoi"],"a":1,"e":"Scheme «K», — m."}
+ ],
+ "35": [
+  {"q":"What form does indirect speech take?","o":["Compound","Simple","Nominative","With direct speech"],"a":1,"e":"Content kept, form changed."},
+  {"q":"Are quotation marks used in indirect speech?","o":["Yes","No","Only in questions","Only in poetry"],"a":1,"e":"Direct speech is in quotation marks."},
+  {"q":"What kind of sentence is «Yo‘lovchi qizga umri uzoq bo‘lishini tiladi»?","o":["Direct speech","Indirect speech","Coordinate compound sentence","Exclamatory"],"a":1,"e":"The form of someone's words changed."}
+ ],
+ "36": [
+  {"q":"What does the subject of the direct speech become in indirect speech?","o":["A vocative","A genitive attribute","An adverbial","A predicate"],"a":1,"e":"Yoshlarimiz istiqbolining..."},
+  {"q":"Which word replaces «dedi» in indirect speech?","o":["Yozdi","Aytdi","Keldi","Bildi"],"a":1,"e":"...porloqligini aytdi."},
+  {"q":"What does the vocative of the direct speech become in indirect speech?","o":["The subject","An object in the ablative case","An attribute","It is dropped"],"a":1,"e":"Interjections and parenthetical words are dropped."}
+ ],
+ "37": [
+  {"q":"Which field studies speech styles?","o":["Lexicology","Stylistics","Phonetics","Morphology"],"a":1,"e":"5 styles."},
+  {"q":"What are words used in all styles called?","o":["Stylistically marked","Stylistically neutral","Terms","Dialect words"],"a":1,"e":"Marked — in one style."},
+  {"q":"Which style is typical of the oral form?","o":["Scientific","Conversational","Official","Literary"],"a":1,"e":"The journalistic style also has an oral form."}
+ ],
+ "38": [
+  {"q":"Main feature of the conversational style?","o":["Fixed templates","Freedom","Terms","Imagery"],"a":1,"e":"Often a dialogue."},
+  {"q":"Into what types is the conversational style divided?","o":["Oral and written","Literary and colloquial conversational","Scientific and popular","Official and unofficial"],"a":1,"e":"Dialect words occur in the colloquial type."},
+  {"q":"What speech is a conversation between two people?","o":["Monologic","Dialogic","Scientific","Official"],"a":1,"e":"Typical of the conversational style."}
+ ],
+ "39": [
+  {"q":"Important feature of the journalistic style?","o":["Imagery","Informing and influencing","Fixed template","Freedom"],"a":1,"e":"The mass media style."},
+  {"q":"Where is the oral form of the journalistic style used?","o":["Newspaper","Radio, television","Magazine","Textbook"],"a":1,"e":"Written — newspapers, magazines."},
+  {"q":"Which is the style of the mass media?","o":["Scientific","Journalistic","Literary","Official"],"a":1,"e":"Simplicity and expressiveness."}
+ ],
+ "40": [
+  {"q":"Important feature of the literary style?","o":["Terms","Imagery and aesthetic effect","Template","Freedom"],"a":1,"e":"Artistic means."},
+  {"q":"Can the literary style use means of other styles?","o":["No","Yes","Only scientific","Only official"],"a":1,"e":"The literary style is the broadest."},
+  {"q":"Which is an artistic means of depiction?","o":["Term","Personification","Speech template","Definition"],"a":1,"e":"Simile, epithet, hyperbole."}
+ ],
+ "41": [
+  {"q":"In what meaning are words used in the scientific style?","o":["Figurative","Literal (direct) meaning","Ironic","Metaphorical"],"a":1,"e":"Almost no imagery."},
+  {"q":"Where is the scientific style used?","o":["In newspapers","In textbooks, articles, monographs","In applications","In dialogue"],"a":1,"e":"Many terms."},
+  {"q":"Main feature of the scientific style?","o":["Freedom","Terms, precision, logical consistency","Imagery","Hints"],"a":1,"e":"Based on factual data."}
+ ],
+ "42": [
+  {"q":"Which group of documents does an order belong to?","o":["Organizational","Directive","Informational","Official correspondence"],"a":1,"e":"Instruction, decree."},
+  {"q":"Who signs the minutes?","o":["Only the chair","The chair and the secretary","All participants","Nobody"],"a":1,"e":"Resolved → signatures."},
+  {"q":"What is the predicate like in directive documents?","o":["1st person, active voice","Passive voice, 3rd person, imperative mood","Conditional mood","Past tense"],"a":1,"e":"Tayinlansin, topshirilsin."}
+ ],
+ "43": [
+  {"q":"What does the word «insho» mean?","o":["Reading","Creation, composition, written work","Translation","Calculation"],"a":1,"e":"An Arabic word."},
+  {"q":"Which type of essay proves an opinion on the basis of debate?","o":["Narrative essay","Argumentative essay","Descriptive essay","Scientific essay"],"a":1,"e":"Logical justification."},
+  {"q":"The last stage of writing an essay?","o":["Defining the topic","Writing the final copy","Drawing up a plan","Collecting material"],"a":1,"e":"Nine stages."}
+ ],
+ "44": [
+  {"q":"Into how many types are subordinate clauses divided by parts of the sentence?","o":["Three","Five","Six","Four"],"a":1,"e":"Predicative, subject, object, attributive, adverbial."},
+  {"q":"Which marks are used in an asyndetic compound sentence?","o":["Only a comma","Comma, dash, colon","Only a dash","Brackets"],"a":1,"e":"Depending on the relation."},
+  {"q":"In which type are the parts equal?","o":["Complex","Coordinate","With direct speech","None"],"a":1,"e":"Coordinating conjunctions."}
+ ],
+ "45": [
+  {"q":"Which style's main feature is fixed templates?","o":["Literary","Official","Conversational","Journalistic"],"a":1,"e":"Document forms."},
+  {"q":"What kind of sentence is indirect speech?","o":["Compound","Simple","Asyndetic","Complex"],"a":1,"e":"Someone's words in changed form."},
+  {"q":"Where are the author's words in the scheme «K, — m, — k»?","o":["First","In the middle","After","There are none"],"a":1,"e":"Dashes on both sides."}
+ ],
+ "46": [
+  {"q":"Words used only within a particular speech style?","o":["Stylistically neutral","Stylistically marked","Relative words","Parenthetical words"],"a":1,"e":"Neutral — in all styles."},
+  {"q":"Definition of relative words?","o":["Auxiliary words","Interrogative and demonstrative pronouns that require each other","Interjections","Modal words"],"a":1,"e":"Kim — o‘sha."},
+  {"q":"What is a sentence with one predicative feature called?","o":["Compound sentence","Simple sentence","Subordinate clause","Direct speech"],"a":1,"e":"Has completeness of meaning and intonation."}
+ ]
+}}
