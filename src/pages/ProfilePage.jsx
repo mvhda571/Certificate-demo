@@ -122,8 +122,76 @@ function PremiumCard({ profile }) {
         ? <a href={paymeUrl} target="_blank" rel="noreferrer" className="btn-primary inline-flex items-center gap-2 px-3 py-2 text-sm">Payme orqali to‘lash</a>
         : <button type="button" disabled title="Payme hali sozlanmagan." className="btn-secondary inline-flex items-center gap-2 px-3 py-2 text-sm opacity-60">Payme orqali to‘lash</button>}
     </div>
+    {!configured && !active && <DemoCheckout/>}
     {!configured && <p className="mt-2 text-[11px] text-slate-400">To‘lov tizimlari hali ulanmagan.</p>}
   </section>
+}
+
+// Click/Payme shartnomasi tuzilguncha taqdimot uchun soxta to'lov oynasi: pul olinmaydi, premium 7 kunga
+// yoqiladi. Server (/api/payments/demo) uni har bir akkauntga faqat bir marta beradi va haqiqiy kalitlar
+// qo'shilishi bilan o'chiradi.
+function DemoCheckout() {
+  const [demo, setDemo] = useState(null)
+  const [open, setOpen] = useState(false)
+  const [status, setStatus] = useState('idle')
+  const [error, setError] = useState('')
+
+  useEffect(() => {
+    let cancelled = false
+    fetch('/api/payments/demo', { credentials: 'same-origin' })
+      .then((response) => response.ok ? response.json() : null)
+      .then((data) => { if (!cancelled) setDemo(data) })
+      .catch(() => { if (!cancelled) setDemo(null) })
+    return () => { cancelled = true }
+  }, [])
+
+  if (!demo?.enabled) return null
+
+  const pay = async (event) => {
+    event.preventDefault()
+    setStatus('paying')
+    setError('')
+    try {
+      const response = await fetch('/api/payments/demo', { method: 'POST', credentials: 'same-origin' })
+      const data = await response.json().catch(() => ({}))
+      if (!response.ok) {
+        setError(data.error === 'demo_already_used' ? 'Demo to‘lov bu akkauntda allaqachon ishlatilgan.' : 'To‘lovni amalga oshirib bo‘lmadi. Qayta urinib ko‘ring.')
+        setStatus('idle')
+        return
+      }
+      setStatus('done')
+      useUserStore.setState((state) => ({ profile: { ...state.profile, premiumUntil: data.premiumUntil } }))
+      toast.success('Premium yoqildi!')
+    } catch {
+      setError('Internet bilan muammo. Qayta urinib ko‘ring.')
+      setStatus('idle')
+    }
+  }
+
+  return <>
+    <button type="button" onClick={() => { setOpen(true); setStatus('idle'); setError('') }} className="btn-primary mt-3 w-full text-sm sm:w-auto">Demo to‘lovni sinab ko‘rish</button>
+    {open && <div className="fixed inset-0 z-[120] grid place-items-center bg-slate-950/60 p-4" role="dialog" aria-modal="true" aria-label="Demo to‘lov">
+      <div className="w-full max-w-sm rounded-3xl bg-white p-6 text-slate-950 shadow-2xl dark:bg-slate-900 dark:text-white">
+        {status === 'done'
+          ? <div className="text-center">
+              <div className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-emerald-100 text-2xl text-emerald-600 dark:bg-emerald-500/15">✓</div>
+              <h3 className="mt-4 text-lg font-black">To‘lov qabul qilindi</h3>
+              <p className="mt-2 text-sm text-slate-500">Premium {demo.days} kunga yoqildi. AI Tutor endi cheklovsiz.</p>
+              <button type="button" onClick={() => setOpen(false)} className="btn-primary mt-5 w-full">Yopish</button>
+            </div>
+          : <form onSubmit={pay}>
+              <div className="flex items-center justify-between"><h3 className="text-lg font-black">Premium — 1 oy</h3><span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-700">DEMO</span></div>
+              <p className="mt-1 text-2xl font-black">{PREMIUM_PRICE_SOM.toLocaleString('uz-UZ')} so‘m</p>
+              <label className="mt-4 block text-sm font-semibold">Karta raqami<input readOnly value="8600 0000 0000 0000" className="form-input mt-1.5 font-mono"/></label>
+              <label className="mt-3 block text-sm font-semibold">Amal qilish muddati<input readOnly value="12/30" className="form-input mt-1.5 font-mono"/></label>
+              <p className="mt-3 rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">Bu taqdimot uchun demo to‘lov — hech qanday pul yechilmaydi.</p>
+              {error && <p role="alert" className="mt-3 text-sm text-red-600">{error}</p>}
+              <button disabled={status === 'paying'} className="btn-primary mt-4 w-full disabled:opacity-60">{status === 'paying' ? 'To‘lanmoqda...' : 'To‘lash'}</button>
+              <button type="button" onClick={() => setOpen(false)} className="mt-2 w-full py-2 text-sm text-slate-500">Bekor qilish</button>
+            </form>}
+      </div>
+    </div>}
+  </>
 }
 
 function Field({ label, error, children }) { return <label className="block"><span className="mb-2 block text-sm font-semibold">{label}</span>{children}{error && <span className="mt-1 block text-xs text-red-500">{error}</span>}</label> }

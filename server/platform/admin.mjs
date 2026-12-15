@@ -82,8 +82,8 @@ async function getOverview(sql) {
       (SELECT count(*)::int FROM app_sessions WHERE end_reason = 'logout' AND logged_out_at >= now() - interval '24 hours') AS logouts_24h,
       (SELECT count(*)::int FROM app_sessions WHERE logged_out_at IS NULL AND expires_at > now() AND last_seen_at >= now() - interval '15 minutes') AS active_sessions,
       (SELECT count(*)::int FROM app_users WHERE premium_until > now()) AS premium_users,
-      (SELECT COALESCE(sum(amount_tiyin), 0)::bigint FROM payment_transactions WHERE status = 'paid') AS revenue_tiyin,
-      (SELECT count(*)::int FROM payment_transactions WHERE status = 'paid' AND paid_at >= now() - interval '30 days') AS payments_30d,
+      (SELECT COALESCE(sum(amount_tiyin), 0)::bigint FROM payment_transactions WHERE status = 'paid' AND provider <> 'demo') AS revenue_tiyin,
+      (SELECT count(*)::int FROM payment_transactions WHERE status = 'paid' AND provider <> 'demo' AND paid_at >= now() - interval '30 days') AS payments_30d,
       pg_database_size(current_database())::bigint AS database_size_bytes
   `;
   return json(200, { overview, quotaStorage: quotaStorageMode() });

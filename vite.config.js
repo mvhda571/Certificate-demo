@@ -27,6 +27,7 @@ const apiRoutes = {
   '/api/admin/feedback/update': { handle: handleAuthRequest, methods: ['PATCH'] },
   '/api/payments/click': { handle: handlePaymentsRequest, methods: ['POST'] },
   '/api/payments/payme': { handle: handlePaymentsRequest, methods: ['POST'] },
+  '/api/payments/demo': { handle: handlePaymentsRequest, methods: ['GET', 'POST'] },
 }
 
 // Dev rejimida /api so'rovlarini deploy'dagi Web Request handler'lariga yo'naltiradi.
