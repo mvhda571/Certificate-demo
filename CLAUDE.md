@@ -1,6 +1,23 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## AI Tutor — holat
+## Joriy holat (2026-12-15)
+
+**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–007 qo'llangan.
+
+### Tayyor (main'da)
+- PR #2: xavfsizlik tuzatishlari, onboarding dizayni, kirish sahifasi past ekranlarga sig'adi.
+- Konspekt tarjimalari (ru + en): ona-tili 11/10/9, adabiyot-11, ozbekiston-11, ozbekiston-10, jahon-11.
+- `ed56bff`: zaif mavzular mashqi (`/mistakes/drill`), imtihon sanasi + countdown, offline PWA, Click/Payme premium. To'lov webhook'lari qayta kelgan so'rovda premiumni ikki marta bermaydi.
+
+### Egasi qilishi kerak
+- Netlify env: `CLICK_SECRET_KEY`, `PAYME_KEY` (Functions), `VITE_CLICK_MERCHANT_ID`, `VITE_CLICK_SERVICE_ID`, `VITE_PAYME_MERCHANT_ID` (Builds) → keyin redeploy. Ungacha to'lov "sozlanmagan" deydi.
+- Click/Payme kabinetida webhook manzillari: `/api/payments/click`, `/api/payments/payme`.
+
+### Keyingi qadam
+- Qolgan tarjimalar: ozbekiston 9/8/7, jahon 10/9/8/7, tarix-6 (ru 11/44), ona-tili 8–5, adabiyot 10–5 (`scripts/translate-konspekt.mjs`).
+- Payme: `GetStatement` metodi va to'langan tranzaksiya bekor qilinganda premiumni qaytarish hali yo'q.
+
+## AI Tutor — holat (eski)
 
 **Branch:** `feat/ai-tutor` (`feat/ona-tili-10-11` ustidan ochilgan, GitHub'ga push qilingan).
 **Hosting:** Netlify (asosiy). Vercel fayllari (`api/*.js`, `vercel.json`) ham saqlangan.
