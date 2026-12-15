@@ -2,7 +2,7 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { notifyStreak } from '../utils/rewardNotifications'
 
-const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', role: 'student' }
+const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', examDate: '', premiumUntil: '', role: 'student' }
 
 function dateKey(value) {
   if (!value) return null
@@ -22,6 +22,8 @@ function profileFromUser(user) {
     targetGrade: user.targetGrade || 'A',
     telegram: user.telegram || '',
     city: user.city || '',
+    examDate: dateKey(user.examDate) || '',
+    premiumUntil: user.premiumUntil || '',
     role: user.role || 'student',
     streak: Number(user.streak) || 0,
     lastStudyDate: dateKey(user.lastStudyDate),
@@ -70,7 +72,7 @@ export const useUserStore = create(persist((set, get) => ({
       method: 'PATCH',
       credentials: 'same-origin',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ name: profile.name, telegram: profile.telegram, targetGrade: profile.targetGrade, city: profile.city }),
+      body: JSON.stringify({ name: profile.name, telegram: profile.telegram, targetGrade: profile.targetGrade, city: profile.city, examDate: profile.examDate }),
     })
     const result = await response.json().catch(() => ({}))
     if (!response.ok) throw new Error(result.error || 'profile_update_failed')

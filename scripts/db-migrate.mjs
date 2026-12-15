@@ -15,6 +15,8 @@ const migrations = [
   ['003-admin-feedback-activity.sql', new URL('../db/migrations/003-admin-feedback-activity.sql', import.meta.url)],
   ['004-admin-analytics.sql', new URL('../db/migrations/004-admin-analytics.sql', import.meta.url)],
   ['005-google-link-session-reason.sql', new URL('../db/migrations/005-google-link-session-reason.sql', import.meta.url)],
+  ['006-exam-date.sql', new URL('../db/migrations/006-exam-date.sql', import.meta.url)],
+  ['007-payments.sql', new URL('../db/migrations/007-payments.sql', import.meta.url)],
 ];
 
 try {

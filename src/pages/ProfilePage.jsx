@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AlertCircle, ArrowRight, Send, User } from '../components/AppIcons'
-import { FiChevronDown, FiInfo, FiKey } from 'react-icons/fi'
+import { FiChevronDown, FiInfo, FiKey, FiStar } from 'react-icons/fi'
 import { useForm } from 'react-hook-form'
 import { toast } from 'sonner'
 import { Link } from 'react-router-dom'
@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next'
 import { GoogleAccountCard } from '../components/GoogleAccountCard'
 import { useUserStore } from '../store/useUserStore'
 import { useMistakesStore } from '../store/useMistakesStore'
+import { clickCheckoutUrl, paymeCheckoutUrl, PREMIUM_PRICE_SOM } from '../utils/payments'
 
 export function ProfilePage() {
   const { t } = useTranslation()
@@ -83,6 +84,7 @@ export function ProfilePage() {
         <Field label="Telegram username (ixtiyoriy)" error={errors.telegram?.message}><input placeholder="@username" {...register('telegram',{pattern:{value:/^$|^@[a-zA-Z0-9_]{5,}$/,message:'@username formatida kiriting'}})} className="form-input"/></Field>
         <Field label="Shahar (ixtiyoriy)" error={errors.city?.message}><input {...register('city',{maxLength:{value:100,message:'100 belgidan oshmasin'}})} maxLength={100} className="form-input" placeholder="Masalan, Toshkent"/></Field>
         <Field label="Maqsad daraja"><select {...register('targetGrade')} className="form-input"><option>A+</option><option>A</option><option>B+</option><option>B</option><option>C+</option><option>C</option><option>B1</option><option>B2</option><option>C1</option></select></Field>
+        <Field label="Imtihon sanasi (ixtiyoriy)"><input type="date" {...register('examDate')} className="form-input"/></Field>
       </div>
       <p className="mt-3 text-xs leading-5 text-slate-500">Telegram username’ni saqlash botga ulash degani emas; bot hozircha sozlanmagan. Shahar va hosting aniqlagan davlat kodi admin statistikasida ko‘rinadi, xom IP saqlanmaydi.</p>
       <button className="btn-primary mt-4 w-full sm:w-auto"><Send/> O‘zgarishlarni saqlash</button>
@@ -97,8 +99,31 @@ export function ProfilePage() {
       {passwordStatus.text && <p role="status" className={`text-sm ${passwordStatus.type === 'error' ? 'text-red-600' : 'text-emerald-600'}`}>{passwordStatus.text}</p>}
       <button disabled={passwordSaving} className="btn-primary w-full disabled:opacity-60">{passwordSaving ? 'Saqlanmoqda...' : 'Parolni yangilash'}</button>
     </form>}
+    {profile.role !== 'admin' && <PremiumCard profile={profile}/>}
     {profile.role !== 'admin' && <Link to="/mistakes" className="group card-panel flex items-center gap-4 p-5 transition hover:border-red-300 sm:p-6"><span className="icon-box bg-red-50 text-red-500 dark:bg-red-500/10"><AlertCircle/></span><div className="min-w-0 flex-1"><h2 className="font-bold">{t('mistakes.profileLink')}</h2><p className="mt-1 text-sm text-slate-500">{t('mistakes.profileLinkHint', { count: mistakeCount })}</p></div><ArrowRight className="h-5 w-5 shrink-0 text-red-500 transition group-hover:translate-x-1"/></Link>}
   </div>
+}
+
+function PremiumCard({ profile }) {
+  const active = profile.premiumUntil && new Date(profile.premiumUntil).getTime() > new Date().getTime()
+  const clickUrl = clickCheckoutUrl(profile.userId)
+  const paymeUrl = paymeCheckoutUrl(profile.userId)
+  const configured = Boolean(clickUrl || paymeUrl)
+  return <section className="card-panel p-5 sm:p-6">
+    <div className="flex items-center gap-2"><FiStar className="text-amber-500"/><h2 className="font-bold">Premium obuna</h2></div>
+    {active
+      ? <p className="mt-2 text-sm text-emerald-600">Premium faol: {new Date(profile.premiumUntil).toLocaleDateString('uz-UZ')} gacha. AI Tutor’dan cheklovsiz foydalanasiz.</p>
+      : <p className="mt-2 text-sm text-slate-500">Premium bilan AI Tutor’ga kuniga 10 ta emas, cheklovsiz savol berasiz. Narxi: {PREMIUM_PRICE_SOM.toLocaleString('uz-UZ')} so‘m / oy.</p>}
+    <div className="mt-4 flex flex-wrap gap-2">
+      {clickUrl
+        ? <a href={clickUrl} target="_blank" rel="noreferrer" className="btn-primary inline-flex items-center gap-2 px-3 py-2 text-sm">Click orqali to‘lash</a>
+        : <button type="button" disabled title="Click hali sozlanmagan." className="btn-secondary inline-flex items-center gap-2 px-3 py-2 text-sm opacity-60">Click orqali to‘lash</button>}
+      {paymeUrl
+        ? <a href={paymeUrl} target="_blank" rel="noreferrer" className="btn-primary inline-flex items-center gap-2 px-3 py-2 text-sm">Payme orqali to‘lash</a>
+        : <button type="button" disabled title="Payme hali sozlanmagan." className="btn-secondary inline-flex items-center gap-2 px-3 py-2 text-sm opacity-60">Payme orqali to‘lash</button>}
+    </div>
+    {!configured && <p className="mt-2 text-[11px] text-slate-400">To‘lov tizimlari hali ulanmagan.</p>}
+  </section>
 }
 
 function Field({ label, error, children }) { return <label className="block"><span className="mb-2 block text-sm font-semibold">{label}</span>{children}{error && <span className="mt-1 block text-xs text-red-500">{error}</span>}</label> }

@@ -38,10 +38,13 @@ function normalizeEmail(value) {
   return String(value || '').trim().toLowerCase();
 }
 
+function dateOnly(value) {
+  if (!value) return null;
+  return value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10);
+}
+
 function userView(row) {
-  const lastStudyDate = row.last_study_date
-    ? (row.last_study_date instanceof Date ? row.last_study_date.toISOString().slice(0, 10) : String(row.last_study_date).slice(0, 10))
-    : null;
+  const lastStudyDate = dateOnly(row.last_study_date);
   return {
     id: row.id,
     email: row.email,
@@ -55,6 +58,8 @@ function userView(row) {
     prepReasonNote: row.prep_reason_note || '',
     telegram: row.telegram || '',
     city: row.city || '',
+    examDate: dateOnly(row.exam_date),
+    premiumUntil: row.premium_until ? new Date(row.premium_until).toISOString() : null,
     points: Number(row.xp) || 0,
     streak: Number(row.streak) || 0,
     lastStudyDate,
@@ -179,6 +184,18 @@ function validateProfileInput(body) {
     if (value.length > 100) throw new HttpError(400, 'invalid_city');
     update.city = value;
   }
+  if (Object.hasOwn(body, 'examDate')) {
+    const value = String(body.examDate || '').trim();
+    if (value === '') {
+      update.examDate = null;
+    } else {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) throw new HttpError(400, 'invalid_exam_date');
+      const parsed = new Date(`${value}T00:00:00Z`);
+      if (Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== value) throw new HttpError(400, 'invalid_exam_date');
+      if (parsed.getUTCFullYear() > new Date().getUTCFullYear() + 5) throw new HttpError(400, 'invalid_exam_date');
+      update.examDate = value;
+    }
+  }
   return update;
 }
 
@@ -195,6 +212,7 @@ async function updateProfile(sql, user, body) {
         prep_reason_note = ${update.prepReasonNote ?? user.prep_reason_note},
         telegram = ${update.telegram ?? user.telegram},
         city = ${update.city ?? user.city ?? ''},
+        exam_date = ${Object.hasOwn(update, 'examDate') ? update.examDate : user.exam_date},
         onboarding_completed = onboarding_completed OR ${onboardingUpdate},
         updated_at = now()
     WHERE id = ${user.id}

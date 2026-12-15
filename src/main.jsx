@@ -7,6 +7,11 @@ import { I18nextProvider } from 'react-i18next'
 import i18n from './i18n'
 import { RealtimeProvider } from '@neon/realtime-react'
 import { realtimeClient } from './realtime/client'
+import { registerSW } from 'virtual:pwa-register'
+
+// Offline rejim: ilova o'rnatilganda yoki qayta tashrifda konspekt/flashcard va statik fayllar keshdan ochiladi.
+// Yangi versiya chiqsa, service worker avtomatik yangilanadi (foydalanuvchidan tasdiq so'ralmaydi).
+if ('serviceWorker' in navigator) registerSW({ immediate: true })
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

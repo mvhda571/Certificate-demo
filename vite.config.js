@@ -1,8 +1,10 @@
 import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
+import { VitePWA } from 'vite-plugin-pwa'
 import { handleTutorRequest } from './server/tutor/handler.mjs'
 import { handleTranscribeRequest } from './server/tutor/transcribe.mjs'
 import { handleAuthRequest } from './server/platform/auth.mjs'
+import { handlePaymentsRequest } from './server/platform/payments.mjs'
 
 const apiRoutes = {
   '/api/tutor': { handle: handleTutorRequest, methods: ['GET', 'POST'] },
@@ -23,6 +25,8 @@ const apiRoutes = {
   '/api/admin/users': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/feedback': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/feedback/update': { handle: handleAuthRequest, methods: ['PATCH'] },
+  '/api/payments/click': { handle: handlePaymentsRequest, methods: ['POST'] },
+  '/api/payments/payme': { handle: handlePaymentsRequest, methods: ['POST'] },
 }
 
 // Dev rejimida /api so'rovlarini deploy'dagi Web Request handler'lariga yo'naltiradi.
@@ -87,13 +91,66 @@ export default defineConfig(({ mode }) => {
     'TUTOR_DAILY_LIMIT', 'TUTOR_UNLIMITED_EMAILS', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN',
     'GOOGLE_CLIENT_ID', 'VITE_GOOGLE_CLIENT_ID', 'GOOGLE_CERTS_URL', 'DATABASE_URL', 'NODE_ENV', 'TUTOR_SEARCH_TIMEOUT_MS', 'TUTOR_MAX_DURATION_MS',
     'NEON_REALTIME_SECRET', 'NEON_REALTIME_URL',
+    'CLICK_SECRET_KEY', 'PAYME_KEY', 'PAYMENTS_PREMIUM_PRICE_SOM', 'PAYMENTS_PREMIUM_DAYS',
   ]
   for (const key of serverKeys) {
     if (env[key] !== undefined) process.env[key] = env[key]
   }
 
   return {
-    plugins: [react(), apiPlugin()],
+    plugins: [
+      react(),
+      apiPlugin(),
+      // Ilovani o'rnatish mumkin qiladi va konspekt/flashcard JS bundle'i, statik fayllar hamda avval ko'rilgan
+      // rasm/PDF'larni keshlab, internet yo'q joyda ham ochilishini ta'minlaydi. /api/* hech qachon keshlanmaydi.
+      VitePWA({
+        registerType: 'autoUpdate',
+        injectRegister: false, // src/main.jsx o'zi registerSW() chaqiradi
+        includeAssets: ['favicon.svg', 'certificate-favicon.png'],
+        manifest: {
+          name: 'Certificate — Milliy Sertifikat Tayyorgarlik',
+          short_name: 'Certificate',
+          description: 'Milliy sertifikat, DTM va IELTS/SAT uchun darslar, testlar va AI Tutor.',
+          lang: 'uz',
+          start_url: '/',
+          scope: '/',
+          display: 'standalone',
+          background_color: '#F8FAFC',
+          theme_color: '#F8FAFC',
+          icons: [
+            { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+            { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+            { src: '/icons/icon-192-maskable.png', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
+            { src: '/icons/icon-512-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          ],
+        },
+        workbox: {
+          // index.html + JS/CSS/shrift fayllari oldindan keshlanadi (konspekt matni va flashcardlar build vaqtida
+          // shu JS ichiga qo'shilgani uchun ular ham avtomatik offline ishlaydi).
+          globPatterns: ['**/*.{js,css,html,woff,woff2,ttf}'],
+          // Asosiy JS bundle konspekt matnlari tufayli katta (~7 MB); standart 2 MB chegarasini oshiramiz.
+          maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
+          navigateFallback: '/index.html',
+          navigateFallbackDenylist: [/^\/api\//],
+          runtimeCaching: [
+            {
+              urlPattern: ({ url }) => url.pathname.startsWith('/api/'),
+              handler: 'NetworkOnly',
+            },
+            {
+              // Mock test rasmlari, darslik PDF'lari va boshqa statik media: avval ko'rilgani keshdan ochiladi.
+              urlPattern: ({ request, url }) => ['image', 'font'].includes(request.destination) || /\.pdf$/i.test(url.pathname),
+              handler: 'CacheFirst',
+              options: {
+                cacheName: 'media-cache',
+                expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 30 },
+                cacheableResponse: { statuses: [0, 200] },
+              },
+            },
+          ],
+        },
+      }),
+    ],
     define: {
       'import.meta.env.VITE_NEON_REALTIME_URL': JSON.stringify(env.VITE_NEON_REALTIME_URL || env.NEON_REALTIME_URL || ''),
     },

@@ -81,6 +81,9 @@ async function getOverview(sql) {
       (SELECT count(DISTINCT user_id)::int FROM app_session_visits WHERE first_seen_at >= now() - interval '24 hours') AS visitors_24h,
       (SELECT count(*)::int FROM app_sessions WHERE end_reason = 'logout' AND logged_out_at >= now() - interval '24 hours') AS logouts_24h,
       (SELECT count(*)::int FROM app_sessions WHERE logged_out_at IS NULL AND expires_at > now() AND last_seen_at >= now() - interval '15 minutes') AS active_sessions,
+      (SELECT count(*)::int FROM app_users WHERE premium_until > now()) AS premium_users,
+      (SELECT COALESCE(sum(amount_tiyin), 0)::bigint FROM payment_transactions WHERE status = 'paid') AS revenue_tiyin,
+      (SELECT count(*)::int FROM payment_transactions WHERE status = 'paid' AND paid_at >= now() - interval '30 days') AS payments_30d,
       pg_database_size(current_database())::bigint AS database_size_bytes
   `;
   return json(200, { overview, quotaStorage: quotaStorageMode() });
@@ -191,7 +194,7 @@ async function getUsers(request, sql) {
   const users = await sql`
     SELECT
       u.id, u.email, u.first_name, u.last_name, u.display_name,
-      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at,
+      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at, u.premium_until,
       (SELECT max(s.last_seen_at)
        FROM app_sessions s
        WHERE s.user_id = u.id) AS last_seen_at,

@@ -139,6 +139,7 @@ const accountStudent = (account) => ({
   kind: 'account',
   email: String(account.email || '').toLowerCase(),
   emailVerified: Boolean(account.email_verified_at),
+  premiumUntil: account.premium_until || null,
 });
 
 export async function getAccountQuotas(accounts) {

@@ -29,6 +29,7 @@ import { LanguageLiteratureGradePage, LanguageLiteratureGradesPage } from './pag
 import { MilestoneController } from './components/MilestoneController'
 import { BottomNav } from './components/BottomNav'
 import { MistakesPage } from './pages/MistakesPage'
+import { WeakTopicsDrillPage } from './pages/WeakTopicsDrillPage'
 import { ProfileRealtimeSync } from './components/ProfileRealtimeSync'
 
 function App() {
@@ -119,6 +120,7 @@ function App() {
                   <Route path="/admin" element={userRole === 'admin' ? <AdminPage /> : <Navigate to="/" replace />} />
                   <Route path="/results" element={<ResultsPage />} />
                   <Route path="/mistakes" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <MistakesPage />} />
+                  <Route path="/mistakes/drill" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <WeakTopicsDrillPage />} />
                   <Route path="/leaderboard" element={<LeaderboardPage />} />
                   <Route path="/login" element={<HomePage />} />
                   <Route path="/analytics" element={<ProfilePage />} />

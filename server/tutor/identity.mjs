@@ -82,12 +82,14 @@ export async function identifyStudent(request) {
     kind: 'account',
     email: String(account.email || '').toLowerCase(),
     emailVerified: Boolean(account.email_verified_at),
+    premiumUntil: account.premium_until || null,
   };
 }
 
 // Cheksiz limit faqat email'i Google orqali tasdiqlangan akkauntga beriladi:
 // lokal ro'yxatdan o'tishda istalgan email yozish mumkin.
 export function isUnlimited(student) {
+  if (student?.premiumUntil && new Date(student.premiumUntil).getTime() > Date.now()) return true;
   if (!student?.email || student.emailVerified !== true) return false;
   const emails = String(process.env.TUTOR_UNLIMITED_EMAILS || '')
     .split(',')

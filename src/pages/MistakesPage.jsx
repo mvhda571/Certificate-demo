@@ -2,7 +2,8 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-import { AlertCircle, BookOpenCheck, Check, Clock, Trash2 } from '../components/AppIcons'
+import { AlertCircle, ArrowRight, BookOpenCheck, Check, Clock, Trash2 } from '../components/AppIcons'
+import { FiZap as Zap } from 'react-icons/fi'
 import { useMistakesStore } from '../store/useMistakesStore'
 
 export function MistakesPage() {
@@ -27,6 +28,7 @@ export function MistakesPage() {
     </section>
 
     {mistakes.length ? <>
+      {mistakes.length >= 3 && <Link to="/mistakes/drill" className="group card-panel flex items-center gap-4 border-amber-200 p-5 transition hover:border-amber-400 dark:border-amber-500/20"><span className="icon-box bg-amber-50 text-amber-500 dark:bg-amber-500/10"><Zap/></span><div className="min-w-0 flex-1"><h2 className="font-bold">{t('mistakes.drill.cta')}</h2><p className="mt-1 text-sm text-slate-500">{t('mistakes.drill.ctaHint')}</p></div><ArrowRight className="h-5 w-5 shrink-0 text-amber-500 transition group-hover:translate-x-1"/></Link>}
       <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1">{['all', ...Object.keys(counts)].map(key => <button key={key} onClick={() => setSubject(key)} className={`pill shrink-0 whitespace-nowrap border transition ${activeSubject === key ? 'border-red-500 bg-red-500 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-red-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>{key === 'all' ? t('mistakes.all') : t(`mistakes.subjects.${key}`)} · {key === 'all' ? mistakes.length : counts[key]}</button>)}</div>
       <p className="text-sm font-semibold text-slate-500">{t('mistakes.count', { count: visible.length })}</p>
       <div className="grid gap-4">

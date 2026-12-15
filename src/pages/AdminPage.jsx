@@ -35,6 +35,12 @@ function formatDatabaseSize(value) {
   return Number.isFinite(bytes) ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : 'Ma’lumot yo‘q'
 }
 
+const somFormatter = new Intl.NumberFormat('uz-UZ')
+
+function formatRevenue(tiyin) {
+  return `${somFormatter.format(Math.round((Number(tiyin) || 0) / 100))} so‘m`
+}
+
 async function requestJson(path, options) {
   const response = await fetch(path, {
     credentials: 'same-origin',
@@ -152,6 +158,9 @@ export function AdminPage() {
       <Summary label="Kirgan foydalanuvchilar (24 soat)" value={overview.visitors_24h}/>
       <Summary label="Chiqishlar (24 soat)" value={overview.logouts_24h}/>
       <Summary label="Yaqinda faol seanslar (15 daqiqa)" value={overview.active_sessions}/>
+      <Summary label="Premium obunachilar" value={overview.premium_users}/>
+      <Summary label="Jami daromad" value={formatRevenue(overview.revenue_tiyin)}/>
+      <Summary label="To‘lovlar (30 kun)" value={overview.payments_30d}/>
       <Summary label="Ma’lumotlar bazasi hajmi" value={formatDatabaseSize(overview.database_size_bytes)}/>
     </section>}
     <section className="card-panel p-5 sm:p-6">
@@ -170,7 +179,7 @@ export function AdminPage() {
       <div className="mt-4 space-y-3">
         {users.map(user => <article key={user.id} className="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
           <div className="flex flex-wrap justify-between gap-2"><div><h3 className="font-bold">{user.display_name || `${user.first_name} ${user.last_name}`}</h3><p className="text-sm text-slate-500">{user.email}</p></div><span className="text-xs text-slate-500">{user.role} · {user.status}</span></div>
-          <div className="mt-3 grid gap-2 text-sm sm:grid-cols-3"><p><b>Shahar:</b> {user.city || 'Kiritilmagan'}</p><p><b>Maqsad daraja:</b> {user.target_grade || 'Kiritilmagan'}</p><p><b>Oxirgi kirish:</b> {formatDate(user.last_login_at)}</p><p><b>Oxirgi kirgan davlat:</b> {formatCountry(user.last_login_country)}</p><p><b>Oxirgi faollik:</b> {formatDate(user.last_seen_at)}</p><p><b>XP / streak:</b> {user.xp} / {user.streak}</p><p><b>AI savollari (bugun):</b> {formatQuota(user.ai_quota)}</p><p><b>Tugallangan dars:</b> {user.completed_lessons}</p><p><b>Oxirgi dars:</b> {formatDate(user.last_lesson_at)}</p><p><b>Ro‘yxatdan o‘tgan:</b> {formatDate(user.created_at)}</p></div>
+          <div className="mt-3 grid gap-2 text-sm sm:grid-cols-3"><p><b>Shahar:</b> {user.city || 'Kiritilmagan'}</p><p><b>Maqsad daraja:</b> {user.target_grade || 'Kiritilmagan'}</p><p><b>Oxirgi kirish:</b> {formatDate(user.last_login_at)}</p><p><b>Oxirgi kirgan davlat:</b> {formatCountry(user.last_login_country)}</p><p><b>Oxirgi faollik:</b> {formatDate(user.last_seen_at)}</p><p><b>XP / streak:</b> {user.xp} / {user.streak}</p><p><b>AI savollari (bugun):</b> {formatQuota(user.ai_quota)}</p><p><b>Tugallangan dars:</b> {user.completed_lessons}</p><p><b>Oxirgi dars:</b> {formatDate(user.last_lesson_at)}</p><p><b>Ro‘yxatdan o‘tgan:</b> {formatDate(user.created_at)}</p><p><b>Premium:</b> {user.premium_until && new Date(user.premium_until) > new Date() ? formatDate(user.premium_until) + ' gacha' : 'Yo‘q'}</p></div>
           {user.recent_sessions?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi kirishlar</p><ul className="mt-2 space-y-1 text-xs text-slate-600 dark:text-slate-300">{user.recent_sessions.map((session, index) => <li key={`${user.id}-${session.signedInAt}-${index}`}>{formatDate(session.signedInAt)} · {formatCountry(session.countryCode)} · {session.endReason === 'logout' ? `chiqdi: ${formatDate(session.signedOutAt)}` : session.endReason === 'password_change' ? 'parol yangilanganda seans bekor qilingan' : 'chiqish qayd etilmagan'}</li>)}</ul></div>}
           {user.recent_lessons?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi mavzular</p><ul className="mt-2 space-y-1 text-sm">{user.recent_lessons.map((lesson, index) => <li key={`${lesson.subjectId}-${lesson.lessonId}-${index}`}><b>{lesson.title || lesson.lessonId || 'Mavzu'}</b> <span className="text-slate-500">({lesson.subjectId || 'fan'}) · {formatDate(lesson.completedAt)}</span></li>)}</ul></div>}
         </article>)}
