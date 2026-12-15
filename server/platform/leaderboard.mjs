@@ -1,6 +1,19 @@
+import rewardCatalog from './rewardCatalog.json' with { type: 'json' };
+
 const DAILY_XP_LIMIT = 3000;
-const EVENT_ID_PATTERN = /^[a-zA-Z0-9._:-]{1,200}$/;
+// Testlardan bir kunda olinadigan XP chegarasi (Toshkent kuni).
+export const DAILY_TEST_XP_LIMIT = 1000;
 const LESSON_ID_PATTERN = /^[a-zA-Z0-9._-]{1,100}$/;
+// Test turlari: mavzu/progress testlari qaysi mavzuga tegishli ekanini `topicId` bilan bildiradi.
+const TEST_KINDS = new Set(['test', 'mock', 'midterm', 'final', 'progress', 'topic']);
+const TOPIC_TEST_KINDS = new Set(['progress', 'topic']);
+
+// Katalog `scripts/build-reward-catalog.mjs` bilan frontend ma'lumotlaridan yaratiladi.
+const catalogLessons = new Map(Object.entries(rewardCatalog.lessons).map(([key, ids]) => [key, new Set(ids)]));
+const catalogTests = new Set(rewardCatalog.tests);
+
+export const isKnownLesson = (subjectId, lessonId) => Boolean(catalogLessons.get(subjectId)?.has(String(lessonId)));
+export const isKnownTest = (testId) => catalogTests.has(testId);
 
 export class DailyXpLimitError extends Error {
   constructor() {
@@ -9,28 +22,41 @@ export class DailyXpLimitError extends Error {
   }
 }
 
+// Brauzer yuborgan qiymatlardan faqat haqiqiy dars/test id'lari qabul qilinadi; eventId server tomonda yasaladi,
+// shuning uchun bitta dars yoki test uchun XP faqat bir marta beriladi.
 export function parseXpReward(body) {
+  if (!body || typeof body !== 'object') return null;
   if (body.type === 'study') return { type: 'study', xp: 0 };
-  const eventId = String(body.eventId || '');
-  if (!EVENT_ID_PATTERN.test(eventId)) return null;
 
   if (body.type === 'lesson') {
-    const reward = { eventId, type: 'lesson', xp: 100 };
-    const match = eventId.match(/^lesson:([^:]+):([^:]+)$/);
-    const subjectId = String(body.subjectId || match?.[1] || '');
-    const lessonId = String(body.lessonId || match?.[2] || '');
+    const subjectId = String(body.subjectId ?? '');
+    const lessonId = String(body.lessonId ?? '');
     const lessonTitle = String(body.lessonTitle || '').trim();
-    if (subjectId || lessonId || lessonTitle) {
-      if (!LESSON_ID_PATTERN.test(subjectId) || !LESSON_ID_PATTERN.test(lessonId)
-        || eventId !== `lesson:${subjectId}:${lessonId}` || lessonTitle.length > 160) return null;
-      reward.subjectId = subjectId;
-      reward.lessonId = lessonId;
-      reward.lessonTitle = lessonTitle || null;
-    }
-    return reward;
+    if (!LESSON_ID_PATTERN.test(subjectId) || !LESSON_ID_PATTERN.test(lessonId) || lessonTitle.length > 160) return null;
+    if (!isKnownLesson(subjectId, lessonId)) return null;
+    return {
+      eventId: `lesson:${subjectId}:${lessonId}`,
+      type: 'lesson',
+      xp: 100,
+      subjectId,
+      lessonId,
+      lessonTitle: lessonTitle || null,
+    };
   }
-  if (body.type === 'test' && Number.isInteger(body.percent) && body.percent >= 0 && body.percent <= 100) {
-    return { eventId, type: 'test', xp: Math.round(body.percent * 10) };
+
+  if (body.type === 'test') {
+    const testId = String(body.testId ?? '');
+    const kind = String(body.kind || 'test');
+    const topicId = body.topicId === undefined || body.topicId === null || body.topicId === '' ? '' : String(body.topicId);
+    if (!isKnownTest(testId) || !TEST_KINDS.has(kind)) return null;
+    if (TOPIC_TEST_KINDS.has(kind) !== Boolean(topicId)) return null;
+    if (topicId && !isKnownLesson(testId, topicId)) return null;
+    if (!Number.isInteger(body.percent) || body.percent < 0 || body.percent > 100) return null;
+    return {
+      eventId: `test:${testId}:${kind}${topicId ? `:${topicId}` : ''}`,
+      type: 'test',
+      xp: Math.round(body.percent * 10),
+    };
   }
   return null;
 }
@@ -59,6 +85,7 @@ export async function awardXp(sql, userId, reward) {
     };
   }
 
+  // Test XP kunlik DAILY_TEST_XP_LIMIT gacha qisqartiriladi; 0 XP li test yozilmaydi (keyin qayta topshirsa bo'ladi).
   const [result] = await sql`
     WITH user_lock AS MATERIALIZED (
       SELECT id, xp_today, xp_day
@@ -66,16 +93,31 @@ export async function awardXp(sql, userId, reward) {
       WHERE id = ${userId} AND status = 'active'
       FOR UPDATE
     ),
+    test_today AS MATERIALIZED (
+      SELECT COALESCE(sum(e.xp), 0)::int AS total
+      FROM app_xp_events e
+      JOIN user_lock ON e.user_id = user_lock.id
+      WHERE e.event_type = 'test'
+        AND e.created_at >= (((now() AT TIME ZONE 'Asia/Tashkent')::date)::timestamp AT TIME ZONE 'Asia/Tashkent')
+    ),
+    granted AS (
+      SELECT user_lock.id, user_lock.xp_today, user_lock.xp_day,
+        CASE
+          WHEN ${reward.type} = 'test' THEN LEAST(${reward.xp}, GREATEST(0, ${DAILY_TEST_XP_LIMIT} - test_today.total))
+          ELSE ${reward.xp}
+        END AS xp
+      FROM user_lock, test_today
+    ),
     inserted AS (
       INSERT INTO app_xp_events (user_id, event_id, event_type, xp, subject_id, lesson_id, lesson_title)
-      SELECT id, ${reward.eventId}, ${reward.type}, ${reward.xp},
+      SELECT id, ${reward.eventId}, ${reward.type}, granted.xp,
         ${reward.subjectId || null}, ${reward.lessonId || null}, ${reward.lessonTitle || null}
-      FROM user_lock
-      WHERE
-        CASE
+      FROM granted
+      WHERE granted.xp > 0
+        AND CASE
           WHEN xp_day = (now() AT TIME ZONE 'Asia/Tashkent')::date THEN xp_today
           ELSE 0
-        END + ${reward.xp} <= ${DAILY_XP_LIMIT}
+        END + granted.xp <= ${DAILY_XP_LIMIT}
       ON CONFLICT (user_id, event_id) DO NOTHING
       RETURNING user_id, xp
     ),
@@ -119,7 +161,17 @@ export async function awardXp(sql, userId, reward) {
   if (existing && user) return { xp: user.xp, streak: user.streak, lastStudyDate: user.last_study_date || null, awarded: 0 };
 
   const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Tashkent' });
-  if (user?.xp_day === today && user.xp_today + reward.xp > DAILY_XP_LIMIT) throw new DailyXpLimitError();
+  const xpDay = user?.xp_day instanceof Date ? user.xp_day.toISOString().slice(0, 10) : String(user?.xp_day || '').slice(0, 10);
+  if (reward.xp > 0 && xpDay === today && user.xp_today + reward.xp > DAILY_XP_LIMIT) throw new DailyXpLimitError();
+  if (reward.type === 'test' && reward.xp > 0) {
+    const [tests] = await sql`
+      SELECT COALESCE(sum(xp), 0)::int AS total
+      FROM app_xp_events
+      WHERE user_id = ${userId} AND event_type = 'test'
+        AND created_at >= (((now() AT TIME ZONE 'Asia/Tashkent')::date)::timestamp AT TIME ZONE 'Asia/Tashkent')
+    `;
+    if ((tests?.total || 0) >= DAILY_TEST_XP_LIMIT) throw new DailyXpLimitError();
+  }
   return {
     xp: user?.xp || 0,
     streak: user?.streak || 0,

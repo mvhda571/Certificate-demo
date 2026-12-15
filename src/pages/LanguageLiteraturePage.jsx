@@ -6,6 +6,8 @@ import { HiArrowLeft, HiArrowRight, HiBookOpen, HiLockClosed, HiPencilAlt } from
 import uzbekGrades from '../data/uzbekCurriculum.json'
 import literatureGrades from '../data/literatureCurriculum.json'
 import { findKonspektCourse } from '../data/konspekt'
+import { hasTranslation } from '../data/konspekt/localized'
+import { TranslationBadge } from '../components/TranslationBadge'
 import { HistoryProgram } from './HistoryGradePage'
 import { UzbekGradePage } from './UzbekGradePage'
 import { LiteratureGradePage } from './LiteratureGradePage'
@@ -56,7 +58,7 @@ export function LanguageLiteratureGradesPage() {
 }
 
 function SectionChooser({ grade }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   return <div className="space-y-7">
     <Link to={LANG_LIT_PATH} className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft/> {t('konspekt.backToGrades')}</Link>
     <section className="hero-panel"><p className="eyebrow text-violet-600">{t('langLit.gradeEyebrow', { grade })}</p><h1 className="page-title">{t('langLit.chooseSection')}</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500">{t('langLit.sectionsInfo', { grade })}</p></section>
@@ -69,6 +71,7 @@ function SectionChooser({ grade }) {
         <span className="grid h-12 w-12 place-items-center rounded-2xl bg-violet-100 text-violet-600 dark:bg-violet-500/10"><Icon className="h-6 w-6"/></span>
         <h2 className="mt-5 text-2xl font-black">{title}</h2>
         <p className="mt-2 min-h-12 text-sm leading-6 text-slate-500">{info.konspekt ? t('langLit.konspektInfo', { count: info.count }) : t('langLit.lessonsInfo', { count: info.count })}</p>
+        {!(info.konspekt && hasTranslation(info.konspekt, i18n.language)) && <TranslationBadge className="mt-3"/>}
         <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4 text-sm font-bold text-violet-600 dark:border-slate-800">{t('konspekt.openLessons')} <HiArrowRight className="transition group-hover:translate-x-1"/></div>
       </Link>
     })}</section>

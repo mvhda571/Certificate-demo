@@ -1,13 +1,14 @@
 import { findRelevantNotes } from './knowledge.mjs';
 import {
   IELTS_SPEAKING_PROMPT,
+  INSTRUCTION_HIERARCHY,
   IMAGE_ONLY_QUESTION,
   TUTOR_SYSTEM_PROMPT,
   WEB_SEARCH_ON,
   WEB_SEARCH_UNAVAILABLE,
   WEB_SEARCH_WITH_IMAGES,
 } from './prompt.mjs';
-import { createRateLimiter, getClientIp, groqBaseUrl, jsonResponse, retryAfterSeconds } from './http.mjs';
+import { createRateLimiter, groqBaseUrl, isSameOrigin, jsonResponse, retryAfterSeconds } from './http.mjs';
 import { identifyStudent } from './identity.mjs';
 import { getQuota, reserveQuestion } from './quota.mjs';
 
@@ -22,6 +23,9 @@ const MAX_IMAGE_CHARS = 1_600_000;
 const MAX_BODY_BYTES = 4_400_000;
 const IMAGE_DATA_URL = /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+=*$/;
 const UI_LANGUAGES = { uz: 'Uzbek (Latin script)', ru: 'Russian', en: 'English' };
+// Frontend'dagi TUTOR_SUBJECTS bilan bir xil. Boshqa qiymat system promptga yozilmaydi (prompt injection).
+export const TUTOR_SUBJECT_IDS = new Set(['general', 'ielts', 'sat', 'mathematics', 'language', 'literature', 'history', 'english']);
+export const normalizeSubject = (value) => (typeof value === 'string' && TUTOR_SUBJECT_IDS.has(value) ? value : 'general');
 const overRateLimit = createRateLimiter({ windowMs: 10 * 60 * 1000, limit: 20 });
 
 function validateImages(images) {
@@ -340,11 +344,25 @@ function streamAnswer({ attempts, makeRequest, notes, reservation, requestSignal
   return new Response(body, { headers: NDJSON_HEADERS });
 }
 
-export async function handleTutorRequest(request) {
-  // GET — bugungi qolgan savollar soni (hisobni o'zgartirmaydi).
+// Kirmagan foydalanuvchi yoki DB xatosi — null (401 yoki 503 javobi bilan).
+async function requireStudent(request) {
+  try {
+    const student = await identifyStudent(request);
+    return student ? { student } : { response: jsonResponse(401, { error: 'Savol berish uchun tizimga kiring.', code: 'unauthenticated' }) };
+  } catch (error) {
+    console.error('[tutor] session check failed:', error?.message || error);
+    return { response: jsonResponse(503, { error: 'Akkauntni tekshirib bo‘lmadi. Birozdan so‘ng urinib ko‘ring.' }) };
+  }
+}
+
+// `internal.student` faqat terminal skriptlari (scripts/tutor-ask.mjs) uchun: HTTP adapterlari bu parametrni bermaydi.
+export async function handleTutorRequest(request, internal = {}) {
+  // GET — bugungi qolgan savollar soni (hisobni o'zgartirmaydi). Faqat tizimga kirganlar uchun.
   if (request.method === 'GET') {
+    const { student, response } = await requireStudent(request);
+    if (response) return response;
     try {
-      return jsonResponse(200, { quota: await getQuota(await identifyStudent(request)) });
+      return jsonResponse(200, { quota: await getQuota(student) });
     } catch (error) {
       console.error('[quota] status failed:', error);
       return jsonResponse(503, { error: 'Limit holatini olib bo‘lmadi.' });
@@ -353,11 +371,16 @@ export async function handleTutorRequest(request) {
   if (request.method !== 'POST') {
     return jsonResponse(405, { error: 'Faqat GET va POST so‘rovlari qabul qilinadi.' });
   }
+  if (!internal.student && !isSameOrigin(request)) {
+    return jsonResponse(403, { error: 'So‘rov boshqa saytdan yuborilgan.', code: 'origin_not_allowed' });
+  }
+  const auth = internal.student ? { student: internal.student } : await requireStudent(request);
+  if (auth.response) return auth.response;
   if (Number(request.headers.get('content-length') || 0) > MAX_BODY_BYTES) {
     return jsonResponse(413, { error: 'So‘rov juda katta. Kamroq yoki kichikroq rasm yuboring.' });
   }
 
-  if (overRateLimit(getClientIp(request))) {
+  if (overRateLimit(auth.student.id)) {
     return jsonResponse(429, { error: 'So‘rovlar limiti tugadi. Iltimos, 10 daqiqadan keyin urinib ko‘ring.' });
   }
 
@@ -384,7 +407,7 @@ export async function handleTutorRequest(request) {
   // Kunlik limit: savol oldindan band qilinadi, Groq javob bera olmasa qaytariladi.
   let reservation;
   try {
-    reservation = await reserveQuestion(await identifyStudent(request));
+    reservation = await reserveQuestion(auth.student);
   } catch (error) {
     console.error('[quota] reserve failed:', error);
     return jsonResponse(503, { error: 'Savollar limitini tekshirib bo‘lmadi. Birozdan so‘ng urinib ko‘ring.' });
@@ -406,7 +429,7 @@ export async function handleTutorRequest(request) {
     }
   }
 
-  const subject = typeof body.subject === 'string' ? body.subject.slice(0, 100) : 'general';
+  const subject = normalizeSubject(body.subject);
   const history = messages.slice(0, -1);
   const question = messages.at(-1);
   const questionMessage = (attempt) => (attempt.vision
@@ -419,9 +442,10 @@ export async function handleTutorRequest(request) {
     }
     : question);
   const systemPrompt = (attempt) => (speaking
-    ? [IELTS_SPEAKING_PROMPT, `Write feedback explanations in ${uiLanguage}; keep examiner questions, corrections and model answers in English.`]
+    ? [IELTS_SPEAKING_PROMPT, INSTRUCTION_HIERARCHY, `Write feedback explanations in ${uiLanguage}; keep examiner questions, corrections and model answers in English.`]
     : [
       TUTOR_SYSTEM_PROMPT,
+      INSTRUCTION_HIERARCHY,
       `Selected subject: ${subject}.`,
       ...(attempt.search === 'browser' || attempt.search === 'compound' ? [WEB_SEARCH_ON] : []),
       ...(attempt.search === 'unavailable' ? [attempt.vision ? WEB_SEARCH_WITH_IMAGES : WEB_SEARCH_UNAVAILABLE] : []),

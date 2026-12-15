@@ -191,7 +191,7 @@ async function getUsers(request, sql) {
   const users = await sql`
     SELECT
       u.id, u.email, u.first_name, u.last_name, u.display_name,
-      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak,
+      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at,
       (SELECT max(s.last_seen_at)
        FROM app_sessions s
        WHERE s.user_id = u.id) AS last_seen_at,

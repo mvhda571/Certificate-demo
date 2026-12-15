@@ -38,7 +38,8 @@ export const useAcademyStore = create(
         void useUserStore.getState().addPoints(xpEarned, {
           type: 'test',
           percent,
-          eventId: `${result.testId || 'academy'}:${result.id || globalThis.crypto.randomUUID()}`,
+          testId: String(result.testId || ''),
+          kind: result.type || 'test',
         })
         notifyTestReward(percent, xpEarned)
         return ({

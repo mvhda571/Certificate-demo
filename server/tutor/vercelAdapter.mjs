@@ -1,3 +1,5 @@
+import { setTrustedClientIp } from './http.mjs';
+
 // Vercel Node funksiyasi (req, res) ↔ Web Request/Response handler'i o'rtasidagi ko'prik.
 export function toVercelHandler(handle, path) {
   return async function vercelHandler(req, res) {
@@ -22,6 +24,9 @@ export function toVercelHandler(handle, path) {
       signal: controller.signal,
       ...(body === undefined ? {} : { body, duplex: 'half' }),
     });
+    // Vercel x-forwarded-for ni o'zi yozadi: birinchi qiymat — haqiqiy mijoz IP'si.
+    const forwarded = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+    setTrustedClientIp(request, forwarded || req.socket?.remoteAddress || '');
     const response = await handle(request);
     res.statusCode = response.status;
     response.headers.forEach((value, key) => res.setHeader(key, value));

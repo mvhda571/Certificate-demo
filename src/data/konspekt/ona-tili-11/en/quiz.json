@@ -1,0 +1,87 @@
+{"topics": {
+ "1": [
+  {"q":"Is the change in pronunciation of loanwords reflected in writing?","o":["Yes","No","Only in the plural","Only in poetry"],"a":1,"e":"Kitob — kitop."},
+  {"q":"When do native words undergo sound changes?","o":["In the base form","When a suffix is added","Never","Only in poetry"],"a":1,"e":"Yosh — yasha."},
+  {"q":"Which change is reflected in writing?","o":["Bog‘ga — boqqa","Ong — angla","Boribdi — boripti","Kitob — kitop"],"a":1,"e":"So is yosh — yasha."}
+ ],
+ "2": [
+  {"q":"How is the word pronounced “boho” written?","o":["Boho","Baho","Bahu","Bohu"],"a":1,"e":"Pronunciation and spelling differ."},
+  {"q":"Which pronunciation is wrong?","o":["Kampyuter","Voxshiy","Partret","Mabil"],"a":1,"e":"It is pronounced and written vahshiy."},
+  {"q":"What do you rely on in doubtful cases?","o":["A dialect","Pronunciation and spelling dictionaries","Friends","A newspaper"],"a":1,"e":"Standard sources."}
+ ],
+ "3": [
+  {"q":"Why are not all words written the way they are pronounced?","o":["Writing is hard","Spelling would become chaotic and illiteracy would grow","There are not enough letters","The law forbids it"],"a":1,"e":"Spelling is standardized."},
+  {"q":"How is the word pronounced “shamba” written?","o":["Shamba","Shanba","Shanbe","Shamba’"],"a":1,"e":"The consonant changes."},
+  {"q":"Is it wrong to pronounce “ketti”?","o":["Yes, it is a mistake","No, but it is written “ketdi”","It is also written “ketti”","It is right only in poetry"],"a":1,"e":"Pronunciation is free, spelling is strict."}
+ ],
+ "4": [
+  {"q":"What is pronouncing words with the correct stress a sign of?","o":["A dialect","Cultured speech","Scientific style","Formality"],"a":1,"e":"Correct pronunciation."},
+  {"q":"Where does the stress fall when -ni is added to “diréktor”?","o":["Di-","On the suffix -ni","-rek-","-tor"],"a":1,"e":"Direktorní."},
+  {"q":"Where is the stress usually in native words?","o":["On the first syllable","On the last syllable","In the middle","There is no stress"],"a":1,"e":"Kitób."}
+ ],
+ "5": [
+  {"q":"When is a compound word written as one word?","o":["When it has two stresses","When it has one word stress","Always","Never"],"a":1,"e":"Uchburchak, so‘zboshi."},
+  {"q":"Which one is written separately?","o":["Uchburchak","Temir yo‘l","So‘zboshi","Olibsotar"],"a":1,"e":"Each part has its own stress."},
+  {"q":"Which word can be written in two ways?","o":["Temir yo‘l","Beshikto‘y — beshik to‘yi","Uchburchak","Xarid qilmoq"],"a":1,"e":"So can soch siypatar — sochsiypatar."}
+ ],
+ "6": [
+  {"q":"What is needed to decide whether a word is appropriate?","o":["Calligraphy","Logical thinking","Speed","A loud voice"],"a":1,"e":"Knowledge and tact."},
+  {"q":"What is an appropriate phrase instead of “Mening joyimga o‘tirib olibsiz”?","o":["Turing joyimdan!","Bu joyni men band qilgan edim","Bu yer meniki","Ketinglar"],"a":1,"e":"A polite phrase."},
+  {"q":"Which word is more appropriate instead of “talashib” in “Ikki kishi talashib qolishibdi”?","o":["Urishib","Tortishib","Janjallashib","Qichqirib"],"a":1,"e":"Ular tortishib qolishibdi."}
+ ],
+ "7": [
+  {"q":"What is the linguistic term for a speech prohibition?","o":["Euphemism","Taboo","Archaism","Paronym"],"a":1,"e":"From a Polynesian language."},
+  {"q":"On what basis is “gajak” said instead of “chayon”?","o":["Shame","Fear","Respect","Custom"],"a":1,"e":"So is o‘lmoq → ketmoq."},
+  {"q":"On what basis is “siz” said instead of “sen”?","o":["Fear","Respect","Shame","It is not a prohibition"],"a":1,"e":"Bor → boring."}
+ ],
+ "8": [
+  {"q":"What does the word “euphemism” mean?","o":["To speak harshly","To speak softly","To speak a lot","To speak little"],"a":1,"e":"A Greek word."},
+  {"q":"Which expression is neutral in “joni chiqdi — o‘ldi — uzildi”?","o":["Joni chiqdi","O‘ldi","Uzildi","None of them"],"a":1,"e":"It stands in the middle."},
+  {"q":"What is a dysphemism for “kasal” (“ill”)?","o":["Mazasi yo‘q","Dard uribdi","Betob","Tobi qochgan"],"a":1,"e":"The euphemism is mazasi yo‘q."}
+ ],
+ "9": [
+  {"q":"What does “biz” express in “Bu ishni biz qildik”?","o":["Plurality","Modesty","Respect","Doubt"],"a":1,"e":"Not putting oneself forward."},
+  {"q":"What does “Siz” written with a capital letter in mid-sentence show?","o":["A spelling mistake","Special respect","Plurality","Irony"],"a":1,"e":"Hazrat, Sizga ixlosim baland."},
+  {"q":"What role does “ular” play in “Ular keldilarmi?”","o":["Plurality","Avoiding a person’s name (euphemism)","It is not the subject","Irony"],"a":1,"e":"Dadam keldilarmi."}
+ ],
+ "10": [
+  {"q":"What are idioms like stylistically?","o":["Neutral","Always coloured","Sometimes coloured","Only formal"],"a":1,"e":"A word can be coloured or neutral."},
+  {"q":"Are there borrowed idioms?","o":["Yes, many","No","Only from Russian","Only from Arabic"],"a":1,"e":"An idiom has no exact equivalent in another language."},
+  {"q":"Why can an idiom not always be replaced with a word?","o":["An idiom is longer","Because of its colouring","An idiom is outdated","Grammar forbids it"],"a":1,"e":"Qo‘li ochiq ≈ saxiy."}
+ ],
+ "11": [
+  {"q":"What kind of unit is a proverb?","o":["Only a literary genre","Both a folklore genre and a unit of language","Only a word","An idiom"],"a":1,"e":"Short and expressive."},
+  {"q":"Why can proverbs contradict each other?","o":["They are badly made","Each belongs to a particular speech situation","They come from different languages","They are outdated"],"a":1,"e":"Yaxshilik qil, umidvor bo‘l — Yaxshilik qil — unut."},
+  {"q":"What other function does a proverb perform?","o":["A term","A euphemism","A form of address","An introductory word"],"a":1,"e":"It conveys a thought gently."}
+ ],
+ "12": [
+  {"q":"What does the periphrasis “qora oltin” (“black gold”) mean?","o":["Coal","Oil","Cotton","Iron"],"a":1,"e":"Oq oltin is cotton."},
+  {"q":"Which style is a periphrasis most typical of?","o":["Official","Journalistic","Scientific","Conversational"],"a":1,"e":"A means of elevated speech."},
+  {"q":"What is “zangori ekran” (“blue screen”)?","o":["The sky","Television","The sea","A computer"],"a":1,"e":"A coloured substitute."}
+ ],
+ "13": [
+  {"q":"Which phrase has an unnecessary suffix?","o":["O‘nta o‘quvchi","O‘nta o‘quvchilar","Ko‘p kitob","Besh daftar"],"a":1,"e":"The numeral shows plurality."},
+  {"q":"Which suffix is unnecessary in “qo‘llanib kelinmoqda”?","o":["-ib","The voice suffix -n","-moq","-da"],"a":1,"e":"Qo‘llanib kelmoqda."},
+  {"q":"What principle is followed when using suffixes?","o":["Adding as many suffixes as possible","Economy of speech","Dialect","Archaic forms"],"a":1,"e":"An unnecessary suffix is a “burden”."}
+ ],
+ "14": [
+  {"q":"What are the variants of the ablative case?","o":["-ga, -ka","-dan, -din","-ni, -n","-da, -ta"],"a":1,"e":"Dative: -ga, -ka, -qa, -g‘a, -a."},
+  {"q":"What is a synonym of “kelganiga xursand”?","o":["Kelganini xursand","Kelganidan xursand","Kelganda xursand","Kelgan xursand"],"a":1,"e":"Case synonymy."},
+  {"q":"What must variation be distinguished from?","o":["Synonymy","Homonymy","Antonymy","Paronymy"],"a":1,"e":"Forms of one suffix."}
+ ],
+ "15": [
+  {"q":"Which is a sign of cultured speech?","o":["Long sentences","Expressing a thought concisely","Frequent repetition","Complicated words"],"a":1,"e":"Form matches content."},
+  {"q":"Which limit is set in a scientific text?","o":["A lower limit","An upper limit","Both","Neither"],"a":1,"e":"No lower limit is given."},
+  {"q":"How does a speaker show skill?","o":["By speaking fast","By continuing an interrupted sentence logically and in the same style","By speaking loudly","By talking a lot"],"a":1,"e":"Coherence."}
+ ],
+ "16": [
+  {"q":"What are punctuation marks based on?","o":["The author’s wish","The meaning of the sentence","The length of the sentence","Intonation"],"a":1,"e":"A condition for precise meaning."},
+  {"q":"Which mark comes after a summarizing word (when it comes first)?","o":["Dash","Colon","Comma","Brackets"],"a":1,"e":"If it comes after — a dash."},
+  {"q":"What do eagles do in the text “O‘rdak emas, burgut bo‘ling”?","o":["Find a problem","Look for an opportunity in every problem","Run away","Wait"],"a":1,"e":"Ducks find a problem in every opportunity."}
+ ],
+ "17": [
+  {"q":"What form does the predicate take in the resolution points of the minutes?","o":["1st person, active voice","Passive voice of the imperative mood","Past tense","Conditional mood"],"a":1,"e":"...taqdirlansin."},
+  {"q":"Who signs the minutes?","o":["All participants","The chair and the secretary","Only the speaker","Nobody"],"a":1,"e":"The final part."},
+  {"q":"What is written in the “Spoke” part?","o":["The resolution","Full name, position, opinion","The agenda","The date"],"a":1,"e":"Participants of the discussion."}
+ ]
+}}

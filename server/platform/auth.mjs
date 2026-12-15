@@ -1,5 +1,5 @@
 import { createHash, randomUUID } from 'node:crypto';
-import { getClientIp } from '../tutor/http.mjs';
+import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { verifyGoogleIdToken } from '../tutor/identity.mjs';
 import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
@@ -64,8 +64,7 @@ function userView(row) {
 }
 
 function requireSameOrigin(request) {
-  const origin = request.headers.get('origin');
-  if (!origin || origin !== new URL(request.url).origin) throw new HttpError(403, 'origin_not_allowed');
+  if (!isSameOrigin(request)) throw new HttpError(403, 'origin_not_allowed');
 }
 
 async function readJson(request) {
@@ -110,6 +109,31 @@ async function enforceRateLimit(sql, request, route, email = '') {
       RETURNING hit_count
     `;
     if (bucket.hit_count > limit) throw new HttpError(429, 'rate_limited');
+  }
+}
+
+// To'g'ri parol bilan kirilganda shu email uchun to'plangan muvaffaqiyatsiz urinishlar hisobi tozalanadi.
+async function clearEmailRateLimit(sql, route, email) {
+  await sql`DELETE FROM auth_rate_limits WHERE bucket_key = ${`auth:${route}:email:${digest(email)}`}`;
+}
+
+// Google bilan bog'langan lokal akkauntning eski sessiyalari (oldindan parol qo'ygan
+// begona odamniki ham bo'lishi mumkin) bekor qilinadi.
+async function revokeAllSessions(sql, userId, reason) {
+  try {
+    await sql`
+      UPDATE app_sessions
+      SET logged_out_at = now(), end_reason = ${reason}
+      WHERE user_id = ${userId} AND logged_out_at IS NULL
+    `;
+  } catch (error) {
+    // 005-migratsiya hali qo'llanmagan bo'lsa end_reason CHECK 'google_link' ni qabul qilmaydi.
+    if (error?.code !== '23514') throw error;
+    await sql`
+      UPDATE app_sessions
+      SET logged_out_at = now(), end_reason = 'logout'
+      WHERE user_id = ${userId} AND logged_out_at IS NULL
+    `;
   }
 }
 
@@ -223,6 +247,7 @@ async function login(request, sql, context) {
   if (!row || row.status !== 'active' || !row.password_hash || !valid) {
     throw new HttpError(401, 'invalid_credentials');
   }
+  await clearEmailRateLimit(sql, 'login', email);
   const [loggedIn] = await sql`
     UPDATE app_users
     SET last_login_at = now()
@@ -231,6 +256,52 @@ async function login(request, sql, context) {
   `;
   const setCookie = await createSession(sql, loggedIn.id, request, countryCodeFromContext(context));
   return json(200, { user: userView(loggedIn) }, { 'Set-Cookie': setCookie });
+}
+
+// Google akkaunti bo'yicha foydalanuvchini topadi, yaratadi yoki shu email'li lokal akkauntga bog'laydi.
+export async function upsertGoogleAccount(sql, google) {
+  const [existing] = await sql`SELECT * FROM app_users WHERE google_subject = ${google.sub} LIMIT 1`;
+  if (existing) {
+    const [row] = await sql`
+      UPDATE app_users
+      SET email = ${google.email},
+          display_name = ${google.name || existing.display_name},
+          photo_url = ${google.picture || existing.photo_url},
+          last_login_at = now(),
+          updated_at = now()
+      WHERE id = ${existing.id}
+      RETURNING *
+    `;
+    return row;
+  }
+
+  const parts = String(google.name || google.email.split('@')[0]).trim().split(/\s+/);
+  const firstName = parts[0] || 'Student';
+  const lastName = parts.slice(1).join(' ');
+  // Shu email bilan Google'ga bog'lanmagan lokal akkaunt bo'lsa — bu bog'lash. Email tasdiqlanmagan
+  // bo'lsa, akkauntni oldindan ochib parol qo'ygan boshqa odam bo'lishi mumkin: parol o'chiriladi,
+  // eski sessiyalar bekor qilinadi (pre-account takeover himoyasi).
+  const [local] = await sql`
+    SELECT id, email_verified_at FROM app_users
+    WHERE email = ${google.email} AND google_subject IS NULL
+    LIMIT 1
+  `;
+  const [row] = await sql`
+    INSERT INTO app_users (id, email, google_subject, first_name, last_name, display_name, photo_url, email_verified_at, last_login_at)
+    VALUES (${randomUUID()}, ${google.email}, ${google.sub}, ${firstName}, ${lastName}, ${google.name || firstName}, ${google.picture || ''}, now(), now())
+    ON CONFLICT (email) DO UPDATE SET
+      google_subject = EXCLUDED.google_subject,
+      password_hash = CASE WHEN app_users.email_verified_at IS NULL THEN NULL ELSE app_users.password_hash END,
+      display_name = EXCLUDED.display_name,
+      photo_url = EXCLUDED.photo_url,
+      email_verified_at = now(),
+      last_login_at = now(),
+      updated_at = now()
+    WHERE app_users.google_subject IS NULL OR app_users.google_subject = EXCLUDED.google_subject
+    RETURNING *
+  `;
+  if (row && local && local.id === row.id && !local.email_verified_at) await revokeAllSessions(sql, row.id, 'google_link');
+  return row;
 }
 
 async function googleLogin(request, sql, context) {
@@ -249,37 +320,7 @@ async function googleLogin(request, sql, context) {
   }
   if (!google?.sub || !google.email) throw new HttpError(401, 'invalid_google_credential');
 
-  const [existing] = await sql`SELECT * FROM app_users WHERE google_subject = ${google.sub} LIMIT 1`;
-  let row;
-  if (existing) {
-    [row] = await sql`
-      UPDATE app_users
-      SET email = ${google.email},
-          display_name = ${google.name || existing.display_name},
-          photo_url = ${google.picture || existing.photo_url},
-          last_login_at = now(),
-          updated_at = now()
-      WHERE id = ${existing.id}
-      RETURNING *
-    `;
-  } else {
-    const parts = String(google.name || google.email.split('@')[0]).trim().split(/\s+/);
-    const firstName = parts[0] || 'Student';
-    const lastName = parts.slice(1).join(' ');
-    [row] = await sql`
-      INSERT INTO app_users (id, email, google_subject, first_name, last_name, display_name, photo_url, email_verified_at, last_login_at)
-      VALUES (${randomUUID()}, ${google.email}, ${google.sub}, ${firstName}, ${lastName}, ${google.name || firstName}, ${google.picture || ''}, now(), now())
-      ON CONFLICT (email) DO UPDATE SET
-        google_subject = EXCLUDED.google_subject,
-        display_name = EXCLUDED.display_name,
-        photo_url = EXCLUDED.photo_url,
-        email_verified_at = now(),
-        last_login_at = now(),
-        updated_at = now()
-      WHERE app_users.google_subject IS NULL OR app_users.google_subject = EXCLUDED.google_subject
-      RETURNING *
-    `;
-  }
+  const row = await upsertGoogleAccount(sql, google);
   if (!row || row.status !== 'active') throw new HttpError(409, 'google_account_conflict');
   const setCookie = await createSession(sql, row.id, request, countryCodeFromContext(context));
   return json(200, { user: userView(row) }, { 'Set-Cookie': setCookie });

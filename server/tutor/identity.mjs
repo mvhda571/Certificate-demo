@@ -1,5 +1,3 @@
-import { createHash } from 'node:crypto';
-import { getClientIp } from './http.mjs';
 import { getDatabase } from '../platform/db.mjs';
 import { findSessionUser, hasSessionCookie } from '../platform/session.mjs';
 
@@ -9,7 +7,6 @@ const ISSUERS = new Set(['accounts.google.com', 'https://accounts.google.com']);
 // GIS tokeni 1 soat amal qiladi; kvota uchun faqat "kim ekanligi" kerak, shuning uchun
 // imzosi to'g'ri tokenni 7 kungacha qabul qilamiz (keyin o'quvchi qayta kirishi kerak).
 const MAX_TOKEN_AGE_SECONDS = 7 * 24 * 60 * 60;
-const DEVICE_ID = /^[A-Za-z0-9-]{8,64}$/;
 
 let certsCache = { keys: [], expiresAt: 0 };
 let warnedNoClientId = false;
@@ -36,7 +33,7 @@ export async function verifyGoogleIdToken(token, { maxAgeSeconds = MAX_TOKEN_AGE
   if (parts.length !== 3) return null;
   const clientId = googleClientId();
   if (!clientId) {
-    if (!warnedNoClientId) console.warn('[identity] GOOGLE_CLIENT_ID (yoki VITE_GOOGLE_CLIENT_ID) yo‘q — Google tokenlari tekshirilmaydi, qurilma id ishlatiladi.');
+    if (!warnedNoClientId) console.warn('[identity] GOOGLE_CLIENT_ID (yoki VITE_GOOGLE_CLIENT_ID) yo‘q — Google bilan kirish ishlamaydi.');
     warnedNoClientId = true;
     return null;
   }
@@ -73,31 +70,25 @@ export async function verifyGoogleIdToken(token, { maxAgeSeconds = MAX_TOKEN_AGE
   };
 }
 
-// O'quvchini aniqlash: tekshirilgan Google akkaunti, bo'lmasa IP + qurilma id (ishonchsiz, chetlab o'tish mumkin).
+// O'quvchini aniqlash: faqat tizimga kirgan (session cookie'li) foydalanuvchi.
+// Kirmagan foydalanuvchi uchun null — tutor va transcribe 401 qaytaradi
+// (IP + qurilma id bo'yicha hisoblash header almashtirib chetlab o'tilardi).
 export async function identifyStudent(request) {
-  if (hasSessionCookie(request)) {
-    const account = await findSessionUser(getDatabase(), request);
-    if (account) return { id: `u:${account.id}`, kind: 'account', email: account.email };
-  }
-  const token = request.headers.get('authorization')?.match(/^Bearer\s+(.+)$/i)?.[1];
-  if (token) {
-    try {
-      const google = await verifyGoogleIdToken(token);
-      if (google) return { id: `g:${google.sub}`, kind: 'google', email: google.email };
-    } catch (error) {
-      console.warn('[identity] Google tokenini tekshirib bo‘lmadi:', error.message);
-    }
-  }
-  const device = request.headers.get('x-tutor-device') || '';
-  const hash = createHash('sha256')
-    .update(`${getClientIp(request)}|${DEVICE_ID.test(device) ? device : 'no-device'}`)
-    .digest('hex')
-    .slice(0, 24);
-  return { id: `d:${hash}`, kind: 'device', email: '' };
+  if (!hasSessionCookie(request)) return null;
+  const account = await findSessionUser(getDatabase(), request);
+  if (!account) return null;
+  return {
+    id: `u:${account.id}`,
+    kind: 'account',
+    email: String(account.email || '').toLowerCase(),
+    emailVerified: Boolean(account.email_verified_at),
+  };
 }
 
+// Cheksiz limit faqat email'i Google orqali tasdiqlangan akkauntga beriladi:
+// lokal ro'yxatdan o'tishda istalgan email yozish mumkin.
 export function isUnlimited(student) {
-  if (!student.email) return false;
+  if (!student?.email || student.emailVerified !== true) return false;
   const emails = String(process.env.TUTOR_UNLIMITED_EMAILS || '')
     .split(',')
     .map((email) => email.trim().toLowerCase())

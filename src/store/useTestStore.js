@@ -11,10 +11,13 @@ export const useTestStore = create(persist((set) => ({
   completeTest: ({ questions, ...attempt }) => set((state) => {
     useMistakesStore.getState().recordTest({ testId: attempt.testId, title: attempt.title, errors: attempt.errors, questions })
     const xp = Math.round((Math.max(0, Math.min(100, attempt.percent || 0)) / 100) * 1000)
+    // Server testId/kind/topicId ni haqiqiy testlar ro'yxati bilan tekshiradi; bitta test uchun XP bir marta.
     void useUserStore.getState().addPoints(xp, {
       type: 'test',
       percent: Math.max(0, Math.min(100, attempt.percent || 0)),
-      eventId: `${attempt.testId || 'test'}:${attempt.type || 'test'}:${attempt.id}`,
+      testId: String(attempt.testId || ''),
+      kind: attempt.type || 'test',
+      ...(attempt.topicId !== undefined && attempt.topicId !== null ? { topicId: String(attempt.topicId) } : {}),
     })
     notifyTestReward(Math.max(0, Math.min(100, attempt.percent || 0)), xp)
     return { attempts: [{ ...attempt, xpEarned: xp }, ...state.attempts], errorLog: [...(attempt.errors || []), ...state.errorLog].slice(0, 50) }

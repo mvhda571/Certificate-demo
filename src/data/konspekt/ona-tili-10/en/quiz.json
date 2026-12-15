@@ -1,0 +1,87 @@
+{"topics": {
+ "1": [
+  {"q":"Which style is the phrase “atmosfera bosimi” (“atmospheric pressure”) typical of?","o":["Colloquial","Scientific","Literary","Official"],"a":1,"e":"A scientific term."},
+  {"q":"Into which groups are words divided stylistically?","o":["Nouns, verbs, adjectives","Bookish, neutral, colloquial","Old and new","Simple and compound"],"a":1,"e":"Stylistic layers."},
+  {"q":"Which style is “quyida imzo chekuvchilar” (“the undersigned”) typical of?","o":["Literary","Official","Journalistic","Colloquial"],"a":1,"e":"The language of documents."}
+ ],
+ "2": [
+  {"q":"Which one is a genre of the journalistic style?","o":["Ghazal","Feuilleton","Statement of fact (act)","Askiya"],"a":1,"e":"Feature story, feuilleton, report, interview."},
+  {"q":"Which style is the word “apteka” typical of?","o":["Scientific","Colloquial","Official","Literary"],"a":1,"e":"Its bookish equivalent is dorixona."},
+  {"q":"What is using a unit that does not belong to a style called?","o":["Stylistic freedom","A violation of the speech norm","Inversion","Tazod"],"a":1,"e":"Departing from the norm."}
+ ],
+ "3": [
+  {"q":"What is written on the back page of a CV — personal record?","o":["Work history","Information about close relatives","A photo","Awards"],"a":1,"e":"The front page has personal details."},
+  {"q":"What is a “petition”?","o":["A personal letter","A collective appeal","An order","A receipt"],"a":1,"e":"A new form of the official style."},
+  {"q":"Which unit is not used in the official style?","o":["A professional term","A word with a figurative meaning","A fixed official phrase","A speech template"],"a":1,"e":"Precision and unambiguity."}
+ ],
+ "4": [
+  {"q":"What is not used in the scientific style?","o":["Terms","Proverbs and idioms","Complex sentences","Parenthetical structures"],"a":1,"e":"Nor are coloured units."},
+  {"q":"What is a thesis (tezis)?","o":["A kind of novel","A summary of a talk","An official document","A kind of poem"],"a":1,"e":"A scientific genre."},
+  {"q":"Which form of the scientific style is there for non-specialists?","o":["Official","Popular-science","Literary","Colloquial"],"a":1,"e":"For a wide readership."}
+ ],
+ "5": [
+  {"q":"Which style is considered the most complex?","o":["Official","Literary","Scientific","Colloquial"],"a":1,"e":"It mixes elements of different styles."},
+  {"q":"Whose idea is “There should be a border between poetry and prose”?","o":["O‘. Hoshimov","Said Ahmad","O‘. Usmonov","O. Sharafiddinov"],"a":1,"e":"Prose and verse forms."},
+  {"q":"What is a change in the word order of a sentence called?","o":["Tazod","Inversion","Tajnis","Ellipsis"],"a":1,"e":"Free in the literary style."}
+ ],
+ "6": [
+  {"q":"What does the word “essay” mean?","o":["A story","An attempt, an exercise","A song","A document"],"a":1,"e":"French essai."},
+  {"q":"Which style is raising a problem in an essay close to?","o":["Literary","Scientific","Colloquial","Official"],"a":1,"e":"Its expression is close to the literary style."},
+  {"q":"Why is the essay a complex genre?","o":["It is very long","It combines scientific and literary features","It is written in verse","Only scientists write it"],"a":1,"e":"A problem + expressiveness."}
+ ],
+ "7": [
+  {"q":"Which kind of speech can be edited?","o":["Spoken","Written","Both","Neither"],"a":1,"e":"Spoken words cannot be taken back."},
+  {"q":"Which sentence structure is typical of spoken speech?","o":["Complex, complete sentences","Simple, incomplete sentences","Only compound sentences","Only nominative sentences"],"a":1,"e":"Written speech uses complex ones."},
+  {"q":"In which work did Navoi write about public speaking?","o":["“Khamsa”","“Mahbub ul-qulub”","“Muhokamat ul-lug‘atayn”","“Xazoyin ul-maoniy”"],"a":1,"e":"The thought about the preacher."}
+ ],
+ "8": [
+  {"q":"What happens to an unnecessary unit as a language develops?","o":["It always stays","It quickly drops out of speech","It moves to the official style","It becomes an idiom"],"a":1,"e":"A language has no unnecessary units."},
+  {"q":"What is the place of use of a language unit like?","o":["Optional","Fixed","Only in speech","Unclear"],"a":1,"e":"Some belong to a single style."},
+  {"q":"What does a speaker have when choosing an expression?","o":["Unlimited freedom","Freedom together with responsibility","Only obligations","Nothing"],"a":1,"e":"Knowing what to use when."}
+ ],
+ "9": [
+  {"q":"What kind of mismatch is “Qarg‘a sayradi”?","o":["Grammatical","Stylistic","Logical","Spelling"],"a":1,"e":"Qarg‘a qag‘illadi."},
+  {"q":"What kind of mismatch is “Otasini suyandi”?","o":["Stylistic","Grammatical","Logical","There is no mismatch"],"a":1,"e":"Otasiga suyandi."},
+  {"q":"What kind of mismatch is “Shomda oy bo‘zardi”?","o":["Grammatical","Logical","Stylistic","Pronunciation"],"a":1,"e":"Tongda oy bo‘zardi."}
+ ],
+ "10": [
+  {"q":"How do the synonyms “kulmoq — tirjaymoq” differ?","o":["Strength of colouring","Type of colouring (positive/negative)","Choice of the word they combine with","They don’t differ"],"a":1,"e":"Tirjaymoq is negative."},
+  {"q":"Which are stable synonyms?","o":["Go‘zal — oy — gul","Kishi — odam — inson","Stol — yuz","Apteka — kitob"],"a":1,"e":"Contextual synonyms appear in context."},
+  {"q":"Why is “stolning basharasi” wrong?","o":["A grammar mistake","The word it combines with is chosen wrongly","A spelling mistake","It is right"],"a":1,"e":"Stolning yuzi."}
+ ],
+ "11": [
+  {"q":"Which device do antonyms create in the literary style?","o":["Tajnis","Tazod","Tashbeh","Mubolag‘a"],"a":1,"e":"The device of contrast."},
+  {"q":"What links synonyms and antonyms?","o":["A spelling rule","The law of stylistic assignment","Stress","Case"],"a":1,"e":"Aka — uka, birodar — ini."},
+  {"q":"What is the antonym of the word in “vafodor yigit” (“a faithful young man”)?","o":["Sodiq","Bevafo","Mard","Yosh"],"a":1,"e":"Bevafo yigit."}
+ ],
+ "12": [
+  {"q":"Where are homonyms mainly homonyms?","o":["In speech","In dictionaries","Only in poetry","Only in official texts"],"a":1,"e":"In speech the meaning becomes clear."},
+  {"q":"Which genre of Turkic poetry do homonyms serve?","o":["Ghazal","Tuyuq","Rubai","Qasida"],"a":1,"e":"In classical poetry — tajnis."},
+  {"q":"What distinguishes a homonym from a polysemous word?","o":["Pronunciation","Its meanings are unrelated","Spelling","Stress"],"a":1,"e":"In a polysemous word the meanings are related."}
+ ],
+ "13": [
+  {"q":"What does the word “nufusli” mean?","o":["Influential","Densely populated","Rich","Ancient"],"a":1,"e":"Nufuzli means influential."},
+  {"q":"What does the word “xalos” mean?","o":["Only","Freed","Finished","Empty"],"a":1,"e":"Xolos means only."},
+  {"q":"What do paronyms cause in written speech?","o":["Expressiveness","Clumsy speech","Conciseness","Imagery"],"a":1,"e":"They harm literacy."}
+ ],
+ "14": [
+  {"q":"What is an old word called if the thing remains but its name has been replaced by a new word?","o":["Historicism","Archaism","Neologism","Paronym"],"a":1,"e":"Yig‘och — daraxt."},
+  {"q":"What is the modern form of “qag‘un”?","o":["Qayin","Qovun","Qog‘oz","Qovoq"],"a":1,"e":"From “Qisasi Rabg‘uziy”."},
+  {"q":"Why are old words used in literary works?","o":["For a scientific tone","To convey the spirit of an era","For formality","For brevity"],"a":1,"e":"Also in historical research."}
+ ],
+ "15": [
+  {"q":"What kind of loanword is “skaner”?","o":["Fully assimilated","Being assimilated","Not assimilated","Partly assimilated"],"a":1,"e":"So is skotch."},
+  {"q":"What kind of words are “ministr, oblast, rayon”?","o":["Fully assimilated","Not assimilated","Being assimilated","Native"],"a":1,"e":"In Uzbek: vazir, viloyat, tuman."},
+  {"q":"How are loanwords mainly used in the scientific style?","o":["As idioms","As terms","As interjections","They are not used"],"a":1,"e":"Scientific and technical terms."}
+ ],
+ "16": [
+  {"q":"Into how many groups are languages divided by vitality?","o":["Three","Five","Seven","Two"],"a":1,"e":"From safe to dying."},
+  {"q":"According to UNESCO, how many languages die every month?","o":["One","Two","Ten","A hundred"],"a":1,"e":"Half may disappear by the end of the century."},
+  {"q":"Which factor does not keep a language safe?","o":["State language status","Splitting into dialects","Use on the internet","Alphabet and spelling"],"a":1,"e":"A large number of speakers is also a factor."}
+ ],
+ "17": [
+  {"q":"What sets official documents apart from other genres?","o":["Their length","They cannot be approached freely or creatively","Their verse form","Their imagery"],"a":1,"e":"A strict template."},
+  {"q":"In what form is a document first prepared?","o":["A fair copy","A draft","An electronic copy","No copy"],"a":1,"e":"Then it is edited and copied out."},
+  {"q":"What shows a person’s speech culture in documents?","o":["Handwriting","Knowing and following templates","Writing at length","Many idioms"],"a":1,"e":"Not departing from the template."}
+ ]
+}}
