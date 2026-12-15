@@ -1,0 +1,147 @@
+{"topics": {
+ "1": [
+  {"q":"When did the Cold War end?","o":["In 1975","In 1989–1991","In 2001","In 1985"],"a":1,"e":"The fall of the Berlin Wall and the collapse of the USSR."},
+  {"q":"When did the major attacks in the USA take place?","o":["20 March 2003","17 January 1991","7 July 2005","11 September 2001"],"a":3,"e":"Al-Qaeda, ~3000 victims."},
+  {"q":"What is the current world order like?","o":["Multipolar","Bipolar","Unipolar","Non-polar"],"a":0,"e":"\"Bipolar → Unipolar → Multipolar\"."}
+ ],
+ "2": [
+  {"q":"Leader of the \"Solidarity\" movement in Poland?","o":["Václav Havel","Nicolae Ceaușescu","Lech Wałęsa","Todor Zhivkov"],"a":2,"e":"Became president in 1990."},
+  {"q":"In which country was the 1989 revolution bloody?","o":["Romania","Poland","Czechoslovakia","Hungary"],"a":0,"e":"Ceaușescu was shot."},
+  {"q":"When did Czechoslovakia split in two?","o":["November 1989","1991","1995","1 January 1993"],"a":3,"e":"The \"velvet divorce\"."}
+ ],
+ "3": [
+  {"q":"The first USSR republic to declare independence?","o":["Ukraine","Lithuania","Estonia","Georgia"],"a":1,"e":"11 March 1990."},
+  {"q":"When and where was the CIS formed?","o":["8 December 1991, Belovezha","21 December 1991, Almaty","26 December 1991, Moscow","1992, Minsk"],"a":0,"e":"Russia, Ukraine, Belarus."},
+  {"q":"When did the USSR officially dissolve?","o":["19 August 1991","8 December 1991","26 December 1991","11 March 1990"],"a":2,"e":"25 December — Gorbachev resigned."}
+ ],
+ "4": [
+  {"q":"Russia's first president?","o":["Vladimir Putin","Mikhail Gorbachev","Dmitry Medvedev","Boris Yeltsin"],"a":3,"e":"1991–1999."},
+  {"q":"When was the Russian Constitution adopted?","o":["12 December 1993","12 June 1991","2000","1998"],"a":0,"e":"Presidential republic, Federal Assembly."},
+  {"q":"When was Russia's default?","o":["1992","August 1998","2008","2014"],"a":1,"e":"Financial crisis."}
+ ],
+ "5": [
+  {"q":"When was the \"Orange Revolution\" in Ukraine?","o":["2014","1991","2004","2010"],"a":2,"e":"\"Orange — 2004, Maidan — 2014\"."},
+  {"q":"President of Belarus (since 1994)?","o":["Alexander Lukashenko","Leonid Kravchuk","Viktor Yushchenko","Stanislav Shushkevich"],"a":0,"e":"1999 — Union State with Russia."},
+  {"q":"The unrecognized territory in Moldova?","o":["Abkhazia","Crimea","Nagorno-Karabakh","Transnistria"],"a":3,"e":"The 1992 conflict."}
+ ],
+ "6": [
+  {"q":"When did the Baltic states join NATO and the EU?","o":["1999","2004","1991","2011"],"a":1,"e":"They did not join the CIS."},
+  {"q":"What is the \"Baltic Way\"?","o":["A 600 km human chain on 23 August 1989","A railway along the Baltic Sea","A gas pipeline","A military operation"],"a":0,"e":"~2 mln people took part."},
+  {"q":"Which Baltic state adopted the euro first?","o":["Lithuania","Latvia","Estonia","All three at once"],"a":2,"e":"Estonia — 2011, Latvia — 2014, Lithuania — 2015."}
+ ],
+ "7": [
+  {"q":"Between which states is the Nagorno-Karabakh conflict?","o":["Georgia and Russia","Armenia and Turkey","Azerbaijan and Iran","Armenia and Azerbaijan"],"a":3,"e":"1988–1994."},
+  {"q":"When was the \"Rose Revolution\" in Georgia?","o":["2003","2004","2008","1991"],"a":0,"e":"Mikheil Saakashvili."},
+  {"q":"When was the Russia–Georgia war?","o":["1992","August 2008","2003","2014"],"a":1,"e":"In 2009 Georgia left the CIS."}
+ ],
+ "8": [
+  {"q":"Years of the civil war in Tajikistan?","o":["1991–1993","2005–2010","1992–1997","1989–1991"],"a":2,"e":"1997 — peace agreement in Moscow."},
+  {"q":"Which state has permanent neutrality status?","o":["Turkmenistan","Kazakhstan","Kyrgyzstan","Tajikistan"],"a":0,"e":"12 December 1995, recognized by the UN."},
+  {"q":"When was Kazakhstan's capital moved to Astana?","o":["1991","1995","2005","1997"],"a":3,"e":"From Almaty."}
+ ],
+ "9": [
+  {"q":"On the basis of which treaty was the European Union created?","o":["Treaty of Rome","Maastricht Treaty (1992)","Treaty of Lisbon","Schengen Agreement"],"a":1,"e":"The EU was created on 1 November 1993."},
+  {"q":"When did euro cash enter circulation?","o":["1999","1993","1 January 2002","2004"],"a":2,"e":"Non-cash form in 1999."},
+  {"q":"When was the Brexit referendum?","o":["23 June 2016","2014","2019","2010"],"a":0,"e":"Britain voted to leave the EU."}
+ ],
+ "10": [
+  {"q":"The first Black president of the USA?","o":["Bill Clinton","Colin Powell","Martin Luther King","Barack Obama"],"a":3,"e":"2009–2017."},
+  {"q":"When did the USA send troops into Iraq?","o":["1991","2003","2001","2011"],"a":1,"e":"Saddam Hussein was overthrown."},
+  {"q":"The free trade area created under Clinton?","o":["NAFTA (1994)","MERCOSUR","ASEAN","EU"],"a":0,"e":"USA, Canada, Mexico."}
+ ],
+ "11": [
+  {"q":"Germany's first female chancellor?","o":["Ursula von der Leyen","Angela Merkel","Margaret Thatcher","Theresa May"],"a":1,"e":"From 2005."},
+  {"q":"Author of the \"Agenda 2010\" reforms?","o":["Helmut Kohl","Angela Merkel","Gerhard Schröder","Konrad Adenauer"],"a":2,"e":"Chancellor 1998–2005."},
+  {"q":"Capital of reunified Germany?","o":["Bonn","Munich","Frankfurt","Berlin"],"a":3,"e":"Decision in 1991, government moved in 1999."}
+ ],
+ "12": [
+  {"q":"Leader of \"New Labour\"?","o":["Tony Blair","Gordon Brown","John Major","David Cameron"],"a":0,"e":"1997–2007, the \"third way\"."},
+  {"q":"The peace agreement in Northern Ireland?","o":["Dayton","Oslo","\"Good Friday\" (1998)","Maastricht"],"a":2,"e":"Under Tony Blair."},
+  {"q":"The prime minister who resigned after the Brexit referendum?","o":["Theresa May","David Cameron","Tony Blair","Gordon Brown"],"a":1,"e":"In 2016."}
+ ],
+ "13": [
+  {"q":"When was the French presidential term cut to 5 years?","o":["2000","1995","2007","1981"],"a":0,"e":"Referendum under Chirac."},
+  {"q":"When did France return to NATO's military command?","o":["1966","2003","2015","2009"],"a":3,"e":"Under Sarkozy."},
+  {"q":"When was the Paris climate agreement adopted?","o":["1997","2015","1992","2009"],"a":1,"e":"Under Hollande."}
+ ],
+ "14": [
+  {"q":"The anti-corruption operation in Italy?","o":["\"Desert Storm\"","\"Đổi Mới\"","\"Clean Hands\" (1992–1994)","\"Tangentopoli\""],"a":2,"e":"The old parties collapsed."},
+  {"q":"Italy's longest-serving prime minister in this period?","o":["Silvio Berlusconi","Romano Prodi","Mario Monti","Matteo Renzi"],"a":0,"e":"1994, 2001–2006, 2008–2011."},
+  {"q":"Italy's main socio-economic problem?","o":["Lack of oil","Rapid population growth","Return of the monarchy","The North–South gap, large public debt"],"a":3,"e":"There is also \"Northern League\" separatism."}
+ ],
+ "15": [
+  {"q":"Which state is not part of BRICS?","o":["Brazil","India","Japan","South Africa"],"a":2,"e":"B-R-I-C-S."},
+  {"q":"In which country did the \"Arab Spring\" begin?","o":["Tunisia","Egypt","Syria","Libya"],"a":0,"e":"December 2010, Bouazizi."},
+  {"q":"When did South Africa join BRICS?","o":["2006","2009","2015","2011"],"a":3,"e":"BRIC → BRICS."}
+ ],
+ "16": [
+  {"q":"When was Hong Kong returned to China?","o":["20 December 1999","1 July 1997","2001","1992"],"a":1,"e":"\"One country, two systems\"."},
+  {"q":"Author of the \"Belt and Road\" initiative?","o":["Xi Jinping (2013)","Deng Xiaoping","Hu Jintao","Jiang Zemin"],"a":0,"e":"The New Silk Road."},
+  {"q":"When did China become the world's second-largest economy?","o":["2001","2008","2010","1997"],"a":2,"e":"Overtaking Japan."}
+ ],
+ "17": [
+  {"q":"What is Japan's stagnation of the 1990s called?","o":["\"Economic miracle\"","\"Abenomics\"","\"Đổi Mới\"","\"Lost decade\""],"a":3,"e":"After the \"bubble economy\" burst."},
+  {"q":"When did the Fukushima nuclear disaster happen?","o":["11 March 2011","1995","1986","2008"],"a":0,"e":"The Tohoku earthquake and tsunami."},
+  {"q":"Author of \"Abenomics\"?","o":["Junichiro Koizumi","Shinzo Abe","Yoshihiko Noda","Akihito"],"a":1,"e":"\"Three arrows\"."}
+ ],
+ "18": [
+  {"q":"When was ASEAN founded?","o":["1995","1997","2015","1967"],"a":3,"e":"10 members."},
+  {"q":"In which country did the Asian financial crisis begin?","o":["Thailand (1997)","Indonesia","South Korea","Japan"],"a":0,"e":"Collapse of the baht."},
+  {"q":"Name of Vietnam's reforms?","o":["\"Vision 2020\"","\"Make in India\"","\"Đổi Mới\"","\"New Deal\""],"a":2,"e":"From 1986 — renovation."}
+ ],
+ "19": [
+  {"q":"When did economic reforms begin in India?","o":["1998","1991","2004","2014"],"a":1,"e":"\"1991 — Rao + Singh = reform\"."},
+  {"q":"Author of the \"Make in India\" programme?","o":["Narendra Modi","Manmohan Singh","Atal Bihari Vajpayee","Narasimha Rao"],"a":0,"e":"Prime minister from 2014."},
+  {"q":"When did India join the SCO?","o":["2001","2009","2014","2017"],"a":3,"e":"Together with Pakistan."}
+ ],
+ "20": [
+  {"q":"Turkey's ruling party since 2002?","o":["Democratic Party","Justice and Development Party (AKP)","Republican People's Party","Motherland Party"],"a":1,"e":"Erdoğan."},
+  {"q":"When was the attempted military coup in Turkey?","o":["2013","1980","15 July 2016","April 2017"],"a":2,"e":"People took to the streets and the coup was put down."},
+  {"q":"When did Turkey begin EU accession talks?","o":["2005","1999","2014","1952"],"a":0,"e":"Later slowed down."}
+ ],
+ "21": [
+  {"q":"Who holds supreme power in Iran?","o":["The president","The Majlis","The prime minister","The Supreme Leader"],"a":3,"e":"Since 1989 — Ali Khamenei."},
+  {"q":"When was the Iran nuclear deal signed?","o":["14 July 2015","2006","2018","2013"],"a":0,"e":"With the \"5+1\" (JCPOA)."},
+  {"q":"Iran's reformist president (1997–2005)?","o":["Rafsanjani","Mohammad Khatami","Ahmadinejad","Rouhani"],"a":1,"e":"\"Dialogue among civilizations\"."}
+ ],
+ "22": [
+  {"q":"When did the Taliban seize Kabul?","o":["1992","2001","1996","1989"],"a":2,"e":"\"Taliban: came in 1996 — left in 2001\"."},
+  {"q":"President of Afghanistan in 2004–2014?","o":["Hamid Karzai","Ashraf Ghani","Najibullah","Ahmad Shah Massoud"],"a":0,"e":"From 2014 — Ashraf Ghani."},
+  {"q":"The general who staged the 1999 coup in Pakistan?","o":["Zia-ul-Haq","Ayub Khan","Nawaz Sharif","Pervez Musharraf"],"a":3,"e":"President 2001–2008."}
+ ],
+ "23": [
+  {"q":"When was Saddam Hussein overthrown?","o":["1991","2003","2006","2011"],"a":1,"e":"Executed in 2006."},
+  {"q":"When did the civil war in Syria begin?","o":["2011","2000","2014","2015"],"a":0,"e":"Inspired by the \"Arab Spring\"."},
+  {"q":"When did Russia begin its military operation in Syria?","o":["2011","2017","September 2015","2014"],"a":2,"e":"To support Assad."}
+ ],
+ "24": [
+  {"q":"When were the Oslo Accords signed?","o":["1991","1987","2005","1993"],"a":3,"e":"\"Oslo — 1993 — Rabin + Arafat\"."},
+  {"q":"When was Israeli prime minister Yitzhak Rabin assassinated?","o":["1995","1993","2000","2004"],"a":0,"e":"By an Israeli extremist."},
+  {"q":"Who seized Gaza in 2007?","o":["Fatah","Hamas","Israel","The PLO"],"a":1,"e":"After winning the 2006 election."}
+ ],
+ "25": [
+  {"q":"Author of the \"Bolivarian Revolution\" in Venezuela?","o":["Nicolás Maduro","Evo Morales","Lula da Silva","Hugo Chávez"],"a":3,"e":"1999–2013."},
+  {"q":"Latin American integration organization (1991)?","o":["NAFTA","UNASUR","MERCOSUR","ASEAN"],"a":2,"e":"Brazil, Argentina, Uruguay, Paraguay."},
+  {"q":"When were US–Cuba diplomatic relations restored?","o":["2015","2008","1991","2016"],"a":0,"e":"Under Obama."}
+ ],
+ "26": [
+  {"q":"South Africa's first Black president?","o":["Frederik de Klerk","Nelson Mandela","Thabo Mbeki","Jacob Zuma"],"a":1,"e":"1994–1999."},
+  {"q":"When was the African Union founded?","o":["1963","1994","2011","2002"],"a":3,"e":"Replacing the Organisation of African Unity."},
+  {"q":"The world's youngest state (2011)?","o":["South Sudan","Eritrea","East Timor","Kosovo"],"a":0,"e":"193rd UN member."}
+ ],
+ "27": [
+  {"q":"When was the World Trade Organization founded?","o":["1992","2001","1995","1997"],"a":2,"e":"A sign of globalization."},
+  {"q":"The 2015 agreement against climate change?","o":["Kyoto Protocol","Rio Declaration","Montreal Protocol","Paris agreement"],"a":3,"e":"\"Rio → Kyoto → Paris\"."},
+  {"q":"Find what is NOT a negative consequence of globalization.","o":["Spread of technology and knowledge","The gap between rich and poor countries","Rapid spread of crises","Threats to national cultures"],"a":0,"e":"This is a positive consequence."}
+ ],
+ "28": [
+  {"q":"How many Sustainable Development Goals are there, and until what year?","o":["8, until 2015","17, until 2030","10, until 2020","21, until 2050"],"a":1,"e":"\"8 → 17\"."},
+  {"q":"When did the world population reach 7 bln?","o":["2000","2015","2011","1999"],"a":2,"e":"Demographic problems."},
+  {"q":"When was the term \"sustainable development\" introduced?","o":["1987 (Brundtland Commission)","1992","2000","2015"],"a":0,"e":"The report \"Our Common Future\"."}
+ ],
+ "29": [
+  {"q":"Who created the WWW (World Wide Web)?","o":["Bill Gates","Steve Jobs","Mark Zuckerberg","Tim Berners-Lee"],"a":3,"e":"1991."},
+  {"q":"The first cloned mammal?","o":["Dolly the sheep (1996)","A mouse","Laika the dog","A monkey"],"a":0,"e":"\"Dolly — 1996 — clone\"."},
+  {"q":"When was the human genome fully decoded?","o":["1996","2003","2012","1953"],"a":1,"e":"\"Genome — 2003\"."}
+ ]
+}}
