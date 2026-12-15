@@ -17,7 +17,7 @@ const fade = { initial: { opacity: 0, y: 12 }, animate: { opacity: 1, y: 0 }, ex
 function AuthTopBar() {
   const { t } = useTranslation()
   const { darkMode, toggleDarkMode } = useThemeStore()
-  return <header className="relative z-10 flex items-center justify-between gap-3 px-4 py-4 sm:px-8">
+  return <header className="relative z-10 flex items-center justify-between gap-3 px-4 py-3 sm:px-8">
     <div className="flex items-center gap-2.5"><span className="grid h-10 w-10 place-items-center overflow-hidden rounded-xl bg-slate-950 shadow"><BrandLogo className="h-9 w-9"/></span><b className="hidden text-slate-900 dark:text-white sm:block">Certificate Academy</b></div>
     <div className="flex items-center gap-2">
       <LanguageSwitcher/>
@@ -29,7 +29,7 @@ function AuthTopBar() {
 }
 
 function Field({ label, icon: Icon, children }) {
-  return <label className="block"><span className="mb-2 block text-sm font-semibold">{label}</span><span className="relative block"><Icon className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"/>{children}</span></label>
+  return <label className="block"><span className="mb-1.5 block text-sm font-semibold">{label}</span><span className="relative block"><Icon className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"/>{children}</span></label>
 }
 
 function AuthForm({ onSignedIn }) {
@@ -66,28 +66,28 @@ function AuthForm({ onSignedIn }) {
   const passwordToggleLabel = showPassword ? t('auth.hidePassword') : t('auth.showPassword')
 
   return <div className="relative grid w-full max-w-5xl overflow-hidden rounded-[32px] border border-slate-200 bg-white shadow-2xl dark:border-white/10 dark:bg-slate-900 lg:grid-cols-[1.05fr_.95fr]">
-    <section className="hidden bg-emerald-600 p-10 text-white lg:flex lg:flex-col lg:justify-between">
+    <section className="hidden bg-emerald-600 p-8 text-white lg:flex lg:flex-col lg:justify-between">
       <div className="flex items-center gap-3"><span className="grid h-12 w-12 place-items-center overflow-hidden rounded-2xl bg-slate-950/90 shadow-lg"><BrandLogo className="h-11 w-11"/></span><div><b>Certificate Academy</b><p className="text-sm text-emerald-100">{t('auth.brandTagline')}</p></div></div>
-      <div><p className="text-sm font-bold uppercase tracking-[.25em] text-emerald-100">{t('auth.heroEyebrow')}</p><h1 className="mt-4 text-4xl font-black leading-tight">{t('auth.heroTitle')}</h1><p className="mt-4 max-w-md leading-7 text-emerald-50">{t('auth.heroText')}</p></div>
+      <div><p className="text-sm font-bold uppercase tracking-[.25em] text-emerald-100">{t('auth.heroEyebrow')}</p><h1 className="mt-3 text-3xl font-black xl:text-4xl leading-tight">{t('auth.heroTitle')}</h1><p className="mt-4 max-w-md leading-7 text-emerald-50">{t('auth.heroText')}</p></div>
       <p className="text-sm text-emerald-100">{t('auth.heroFooter')}</p>
     </section>
-    <section className="p-6 text-slate-950 dark:text-white sm:p-10">
+    <section className="p-6 text-slate-950 dark:text-white sm:p-8 [@media(max-height:780px)]:sm:p-6">
       <div className="flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">{[['register', 'signUp'], ['login', 'signIn']].map(([key, label]) => <button type="button" key={key} onClick={() => changeMode(key)} className={`flex-1 rounded-lg px-3 py-2.5 text-sm font-bold transition ${mode === key ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500'}`}>{t(`auth.${label}`)}</button>)}</div>
-      <h2 className="mt-8 text-3xl font-black">{mode === 'register' ? t('auth.signUpTitle') : t('auth.signInTitle')}</h2>
-      <p className="mt-2 text-sm leading-6 text-slate-500">{mode === 'register' ? t('auth.signUpHint') : t('auth.signInHint')}</p>
+      <h2 className="mt-5 text-2xl sm:text-3xl [@media(max-height:780px)]:mt-4 [@media(max-height:780px)]:text-2xl font-black">{mode === 'register' ? t('auth.signUpTitle') : t('auth.signInTitle')}</h2>
+      <p className="mt-2 text-sm leading-6 text-slate-500 [@media(max-height:780px)]:hidden">{mode === 'register' ? t('auth.signUpHint') : t('auth.signInHint')}</p>
       {isConfigured
         ? <>
-          <div className="mt-6 min-h-11">
+          <div className="mt-4 min-h-11 [@media(max-height:780px)]:mt-3">
             <div ref={buttonRef} className="flex min-h-11 w-full justify-center"/>
             {googleError && <div role="alert" className="mt-3 rounded-xl bg-red-50 p-3 text-center text-xs text-red-600 dark:bg-red-500/10 dark:text-red-300"><p>{t(googleError)}</p><button type="button" onClick={retry} className="mt-2 font-bold underline">{t('auth.retry')}</button></div>}
           </div>
-          <div className="my-6 flex items-center gap-3 text-xs text-slate-400"><span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/>{t('auth.or')}<span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/></div>
+          <div className="my-4 [@media(max-height:780px)]:my-3 flex items-center gap-3 text-xs text-slate-400"><span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/>{t('auth.or')}<span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/></div>
         </>
-        : <p role="status" className="mt-6 rounded-xl bg-amber-50 px-4 py-3 text-center text-xs text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t(setupError)}</p>}
+        : <p role="status" className="mt-4 rounded-xl bg-amber-50 px-4 py-3 text-center text-xs text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t(setupError)}</p>}
       <AnimatePresence mode="wait">
         <motion.div key={mode} {...fade}>
-          <form onSubmit={submit} className="mt-6 space-y-4">
-            {mode === 'register' && <div className="grid gap-4 sm:grid-cols-2">
+          <form onSubmit={submit} className="mt-4 space-y-3 [@media(max-height:780px)]:mt-3 [@media(max-height:780px)]:space-y-2.5">
+            {mode === 'register' && <div className="grid gap-3 sm:grid-cols-2">
               <Field label={t('auth.firstName')} icon={FiUser}><input required autoComplete="given-name" value={form.firstName} onChange={update('firstName')} className="form-input pl-11" placeholder={t('auth.firstNamePh')}/></Field>
               <Field label={t('auth.lastName')} icon={FiUser}><input required autoComplete="family-name" value={form.lastName} onChange={update('lastName')} className="form-input pl-11" placeholder={t('auth.lastNamePh')}/></Field>
             </div>}
@@ -148,8 +148,8 @@ export function AuthGate() {
   return <div className="fixed inset-0 z-[100] flex min-h-screen flex-col overflow-y-auto bg-slate-100 transition-colors dark:bg-slate-950">
     <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,.18),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,.15),transparent_38%)]"/>
     <AuthTopBar/>
-    <main className="relative flex flex-1 items-start justify-center px-4 pb-8 pt-3 sm:pt-4">
-      {authError && <p role="alert" className="relative mx-auto mt-4 max-w-xl rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-800">{t(`auth.${authError}`)}</p>}
+    <main className="relative flex flex-1 flex-col items-center gap-3 px-4 pb-4 pt-1">
+      {authError && <p role="alert" className="relative w-full max-w-xl rounded-xl bg-amber-50 px-4 py-3 text-center text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t(`auth.${authError}`)}</p>}
       <AnimatePresence mode="wait">
         <motion.div key={stage} {...fade} className="flex w-full justify-center">
           {stage === 'auth' && <AuthForm onSignedIn={handleSignedIn}/>}
