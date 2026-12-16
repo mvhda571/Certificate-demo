@@ -428,9 +428,8 @@ export async function handleTutorRequest(request, internal = {}) {
     try {
       notes = buildNotesContext(await findRelevantNotes(messages.at(-1).content));
     } catch (error) {
+      // Konspekt o'qilmasa ham o'quvchi javobsiz qolmasin — Tutor konspektsiz javob beradi.
       console.error('Tutor knowledge base could not be loaded:', error);
-      await reservation.release();
-      return jsonResponse(500, { error: 'Platforma konspektlarini o‘qishda xatolik yuz berdi.' });
     }
   }
 

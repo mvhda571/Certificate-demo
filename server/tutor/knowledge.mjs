@@ -90,10 +90,14 @@ async function collectMarkdown(directory) {
 
 async function loadKnowledge() {
   const files = await collectMarkdown(notesRoot);
-  const documents = await Promise.all(files.map(async (file) => ({
-    file: path.relative(notesRoot, file),
-    text: await readFile(file, 'utf8'),
-  })));
+  // Tarjimalar bilan 1600+ fayl bor: hammasini birdan ochish Netlify'da EMFILE (too many open files) beradi.
+  const documents = [];
+  for (let index = 0; index < files.length; index += 50) {
+    documents.push(...await Promise.all(files.slice(index, index + 50).map(async (file) => ({
+      file: path.relative(notesRoot, file),
+      text: await readFile(file, 'utf8'),
+    }))));
+  }
   const chunks = documents.flatMap(({ file, text }) => parseDocument(file, text));
   console.info(`[knowledge] ${documents.length} ta konspekt yuklandi (${notesRoot})`);
   if (!documents.length) console.warn(`[knowledge] konspekt topilmadi. Sinalgan yo'llar: ${notesRootCandidates.join(', ')}`);
@@ -107,7 +111,8 @@ function tokenize(value) {
 
 // Eng mos konspekt fayllarini (takrorlanmasdan) to'liq matni bilan qaytaradi.
 export async function findRelevantNotes(question, limit = 3) {
-  knowledgePromise ||= loadKnowledge();
+  // Yuklash yiqilsa, xato keshda qolmasin — keyingi savolda qayta urinadi.
+  knowledgePromise ||= loadKnowledge().catch((error) => { knowledgePromise = null; throw error; });
   const chunks = await knowledgePromise;
   const queryTerms = [...new Set(tokenize(question))]
     .filter((term) => term.length > 1 && !STOP_WORDS.has(term));

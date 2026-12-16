@@ -120,7 +120,7 @@ export default defineConfig(({ mode }) => {
         manifest: {
           name: 'Certificate — Milliy Sertifikat Tayyorgarlik',
           short_name: 'Certificate',
-          description: 'Milliy sertifikat, DTM va IELTS/SAT uchun darslar, testlar va AI Tutor.',
+          description: 'Milliy sertifikatga tayyorgarlik: konspektlar, testlar va AI Tutor.',
           lang: 'uz',
           start_url: '/',
           scope: '/',

@@ -11,7 +11,16 @@ import { registerSW } from 'virtual:pwa-register'
 
 // Offline rejim: ilova o'rnatilganda yoki qayta tashrifda konspekt/flashcard va statik fayllar keshdan ochiladi.
 // Yangi versiya chiqsa, service worker avtomatik yangilanadi (foydalanuvchidan tasdiq so'ralmaydi).
-if ('serviceWorker' in navigator) registerSW({ immediate: true })
+// Yangilanish brauzer o'zi tekshirguncha kutmasin: sahifaga qaytilganda va har 15 daqiqada yangi versiya so'raladi.
+if ('serviceWorker' in navigator) registerSW({
+  immediate: true,
+  onRegisteredSW(_url, registration) {
+    if (!registration) return
+    const check = () => { if (navigator.onLine) registration.update().catch(() => {}) }
+    setInterval(check, 15 * 60 * 1000)
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check() })
+  },
+})
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
