@@ -27,6 +27,7 @@ import { UzbekGradePage } from './pages/UzbekGradePage'
 import { LiteratureGradePage } from './pages/LiteratureGradePage'
 import { LanguageLiteratureGradePage, LanguageLiteratureGradesPage } from './pages/LanguageLiteraturePage'
 import { MilestoneController } from './components/MilestoneController'
+import { WelcomeTour } from './components/WelcomeTour'
 import { BottomNav } from './components/BottomNav'
 import { MistakesPage } from './pages/MistakesPage'
 import { WeakTopicsDrillPage } from './pages/WeakTopicsDrillPage'
@@ -53,6 +54,7 @@ function App() {
   const authStatus = useUserStore((state) => state.authStatus)
   const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
   const setUnauthenticated = useUserStore((state) => state.setUnauthenticated)
+  const [pendingAccount, setPendingAccount] = useState(null)
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', darkMode)
@@ -73,7 +75,14 @@ function App() {
         }
         if (!response.ok) throw new Error('auth_service_unavailable')
         const { user } = await response.json()
-        if (active) setAuthenticatedUser(user)
+        if (!active) return
+        // Onboarding savollariga javob bermagan o'quvchi ilovaga kirmaydi, avval savollarni tugatadi.
+        if (user.onboarded === false && user.role !== 'admin') {
+          setPendingAccount(user)
+          setUnauthenticated()
+          return
+        }
+        setAuthenticatedUser(user)
       })
       .catch(() => {
         if (active && useUserStore.getState().authStatus === 'checking') setUnauthenticated('errUnavailable')
@@ -85,7 +94,7 @@ function App() {
     if (authStatus === 'checking') {
       return <div className="grid min-h-screen place-items-center text-sm font-semibold text-slate-500">Hisob tekshirilmoqda...</div>
     }
-    return <AuthGate />
+    return <AuthGate initialAccount={pendingAccount} />
   }
 
   return (
@@ -144,6 +153,7 @@ function App() {
             </AnimatePresence>
             <ProfileRealtimeSync />
             <MilestoneController />
+            <WelcomeTour />
           </main>
           {!examFullscreen && <BottomNav />}
         </div>

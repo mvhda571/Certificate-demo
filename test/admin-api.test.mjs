@@ -18,6 +18,8 @@ function mockSql(user, { overview = {}, analytics = [], users = [], total = 0 } 
     if (query.includes('SELECT u.*')) return user ? [user] : [];
     if (query.includes('UPDATE app_sessions')) return [];
     if (query.includes('AS total_users')) return [overview];
+    if (query.includes('AS user_name') || query.includes('AS events') || query.includes('AS source')) return [];
+    if (query.includes('AS registered')) return [{ registered: 0, onboarded: 0, studied: 0, paid: 0 }];
     if (query.includes('WITH anchor AS')) return analytics;
     if (query.includes('AS total') && query.includes('FROM app_users')) return [{ total }];
     if (query.includes('u.target_grade')) return users;

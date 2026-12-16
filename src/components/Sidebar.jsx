@@ -24,7 +24,7 @@ function weekdayLabel(date, language) {
   return names[new Date(`${date}T00:00:00Z`).getUTCDay()]
 }
 
-export function StreakCard({ className = '' }) {
+export function StreakCard({ className = '', compact = false }) {
   const { t, i18n } = useTranslation()
   const streakValue = useUserStore(state => state.profile.streak)
   const lastStudyDate = useUserStore(state => state.profile.lastStudyDate)
@@ -45,7 +45,7 @@ export function StreakCard({ className = '' }) {
       </div>
     </div>
     <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{t(week.studiedToday ? 'streakDone' : 'streakPrompt')}</p>
-    <div className="mt-4 grid grid-cols-7 gap-1.5" aria-label={t('streakWeek')}>
+    <div className={`mt-4 grid grid-cols-7 gap-1.5 ${compact ? '[@media(max-height:900px)]:hidden' : ''}`} aria-label={t('streakWeek')}>
       {week.days.map((day) => {
         const label = weekdayLabel(day.date, i18n.resolvedLanguage)
         return <div key={day.date} title={t(day.completed ? 'streakDayDone' : 'streakDayPending', { day: label })} className="flex flex-col items-center gap-1.5">
@@ -67,6 +67,6 @@ export function Sidebar() {
   return <aside className="sticky top-8 z-50 hidden h-[calc(100vh-4rem)] w-72 shrink-0 flex-col overflow-y-auto rounded-[28px] border border-slate-200/70 bg-white p-5 shadow-glow dark:border-slate-800 dark:bg-slate-900 lg:flex">
     <div className="flex items-center gap-3"><span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-2xl bg-slate-950 shadow-md"><BrandLogo className="h-10 w-10 drop-shadow-[0_2px_5px_rgba(255,255,255,.2)]"/></span><div><h2 className="font-bold">Certificate</h2><p className="text-xs text-slate-400">Academy</p></div></div>
     <nav className="mb-6 mt-8 flex flex-col gap-1 [@media(max-height:860px)]:mb-4 [@media(max-height:860px)]:mt-5">{items.map(item => <NavItemLink key={item[1]} item={item} dueCount={dueCount}/>)}</nav>
-    {!isAdmin && <StreakCard className="mt-auto"/>}
+    {!isAdmin && <StreakCard compact className="mt-auto"/>}
   </aside>
 }

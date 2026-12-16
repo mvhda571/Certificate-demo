@@ -102,7 +102,35 @@ async function getOverview(sql) {
       (SELECT count(*)::int FROM payment_transactions WHERE status = 'paid' AND provider <> 'demo' AND paid_at >= now() - interval '30 days') AS payments_30d,
       pg_database_size(current_database())::bigint AS database_size_bytes
   `;
-  return json(200, { overview, quotaStorage: quotaStorageMode() });
+  // Admin bosh sahifasi uchun: kim nimani ishlayapti, qaysi fan ommabop, qayerdan kelishyapti va qayerda tushib qolishyapti.
+  const recentActivity = await sql`
+    SELECT e.event_type, e.xp, e.created_at, e.lesson_title,
+      COALESCE(e.subject_id, CASE WHEN e.event_id LIKE 'lesson:%' THEN split_part(e.event_id, ':', 2) END) AS subject_id,
+      COALESCE(u.display_name, u.first_name || ' ' || u.last_name) AS user_name
+    FROM app_xp_events e JOIN app_users u ON u.id = e.user_id
+    WHERE e.event_type IN ('lesson', 'test') AND u.role = 'student'
+    ORDER BY e.created_at DESC LIMIT 12
+  `;
+  const subjects = await sql`
+    SELECT COALESCE(e.subject_id, CASE WHEN e.event_id LIKE 'lesson:%' THEN split_part(e.event_id, ':', 2) END) AS subject_id,
+      count(*)::int AS events, count(DISTINCT e.user_id)::int AS users
+    FROM app_xp_events e
+    WHERE e.event_type IN ('lesson', 'test') AND e.created_at >= now() - interval '30 days'
+    GROUP BY 1 ORDER BY events DESC LIMIT 8
+  `;
+  const sources = await sql`
+    SELECT COALESCE(NULLIF(referral_source, ''), 'unknown') AS source, count(*)::int AS users
+    FROM app_users WHERE role = 'student' GROUP BY 1 ORDER BY users DESC
+  `;
+  const [funnel] = await sql`
+    SELECT
+      count(*)::int AS registered,
+      count(*) FILTER (WHERE onboarding_completed)::int AS onboarded,
+      count(*) FILTER (WHERE EXISTS (SELECT 1 FROM app_xp_events e WHERE e.user_id = u.id AND e.event_type IN ('lesson', 'test')))::int AS studied,
+      count(*) FILTER (WHERE premium_until IS NOT NULL)::int AS paid
+    FROM app_users u WHERE role = 'student'
+  `;
+  return json(200, { overview, recentActivity, subjects, sources, funnel, quotaStorage: quotaStorageMode() });
 }
 
 async function getAnalytics(request, sql) {
@@ -343,6 +371,18 @@ async function grantAccess(request, sql) {
   return json(200, { user: { id: user.id, premium_until: user.premium_until, access: accessState(user) } });
 }
 
+// Faqat o'quvchi akkaunti o'chiriladi; sessiyalar, XP, xabarlar va to'lov yozuvlari FK CASCADE orqali birga ketadi.
+async function deleteUser(request, sql, admin) {
+  if (!requireSameOrigin(request)) return json(403, { error: 'origin_not_allowed' });
+  const { body, error } = await readJson(request);
+  if (error) return error;
+  const userId = String(body.userId || '');
+  if (!/^[\da-f-]{36}$/i.test(userId) || userId === admin.id) return json(400, { error: 'invalid_user' });
+  const [user] = await sql`DELETE FROM app_users WHERE id = ${userId} AND role = 'student' RETURNING id`;
+  if (!user) return json(404, { error: 'user_not_found' });
+  return json(200, { deleted: user.id });
+}
+
 export async function handleAdminRequest(request, sql) {
   const path = new URL(request.url).pathname;
   const method = request.method.toUpperCase();
@@ -359,6 +399,7 @@ export async function handleAdminRequest(request, sql) {
     '/api/admin/analytics': ['GET'],
     '/api/admin/users': ['GET'],
     '/api/admin/users/access': ['PATCH'],
+    '/api/admin/users/delete': ['DELETE'],
     '/api/admin/feedback': ['GET'],
     '/api/admin/feedback/update': ['PATCH'],
   }[path];
@@ -373,6 +414,7 @@ export async function handleAdminRequest(request, sql) {
   if (path === '/api/admin/analytics') return getAnalytics(request, sql);
   if (path === '/api/admin/users') return getUsers(request, sql);
   if (path === '/api/admin/users/access') return grantAccess(request, sql);
+  if (path === '/api/admin/users/delete') return deleteUser(request, sql, user);
   if (path === '/api/admin/feedback' && method === 'GET') return getFeedback(request, sql);
   if (path === '/api/admin/feedback/update' && method === 'PATCH') return updateFeedback(request, sql, user);
   return json(404, { error: 'not_found' });

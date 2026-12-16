@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { toast } from 'sonner'
-import { FiActivity, FiAlertCircle, FiChevronDown, FiCreditCard, FiDollarSign, FiGrid, FiInbox, FiMessageSquare, FiRefreshCw, FiSearch, FiSend, FiUsers } from 'react-icons/fi'
+import { FiActivity, FiAlertCircle, FiChevronDown, FiCreditCard, FiDollarSign, FiGrid, FiInbox, FiMessageSquare, FiRefreshCw, FiSearch, FiSend, FiTrash2, FiTrendingUp, FiUsers, FiZap } from 'react-icons/fi'
 import { PaymentCardsPanel, PremiumRequestsPanel } from '../components/PremiumAdminPanels'
 import { formatDateTime, formatNumber } from '../utils/format'
 import { premiumErrorText } from '../utils/premium'
@@ -64,9 +64,10 @@ export function AdminPage() {
   const counts = { payments: overview?.overview?.pending_requests, messages: overview?.overview?.new_feedback }
 
   return <div className="space-y-5">
-    <section className="hero-panel flex flex-wrap items-end justify-between gap-3">
-      <div><p className="eyebrow">Administrator</p><h1 className="page-title">Boshqaruv paneli</h1><p className="mt-1 text-sm text-slate-600 dark:text-slate-300">To‘lovlarni tasdiqlash, kartalar, o‘quvchilar va ularning xabarlari — hammasi shu yerda.</p></div>
-      <button type="button" onClick={refreshOverview} className="btn-secondary px-3 py-2 text-sm"><FiRefreshCw/> Yangilash</button>
+    <section className="relative flex flex-wrap items-end justify-between gap-3 overflow-hidden rounded-[28px] bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900 p-6 text-white shadow-xl sm:p-7">
+      <span className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-emerald-400/20 blur-2xl"/>
+      <div className="relative"><p className="text-xs font-bold uppercase tracking-[.25em] text-emerald-300">Administrator</p><h1 className="mt-1 text-2xl font-black sm:text-3xl">Boshqaruv paneli</h1><p className="mt-1 text-sm text-slate-300">To‘lovlar, o‘quvchilar, xabarlar va platforma analitikasi.</p></div>
+      <button type="button" onClick={refreshOverview} className="relative inline-flex items-center gap-2 rounded-xl bg-white/10 px-3 py-2 text-sm font-semibold backdrop-blur transition hover:bg-white/20"><FiRefreshCw/> Yangilash</button>
     </section>
     <nav aria-label="Admin bo‘limlari" className="sticky top-2 z-20 flex gap-1 overflow-x-auto rounded-2xl bg-slate-100/95 p-1 backdrop-blur dark:bg-slate-800/95">
       {TABS.map(([id, label, Icon]) => <button key={id} type="button" onClick={() => openTab(id)} aria-current={tab === id ? 'page' : undefined} className={`flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-bold transition ${tab === id ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'}`}>
@@ -80,8 +81,56 @@ export function AdminPage() {
   </div>
 }
 
-function Stat({ label, value, hint }) {
-  return <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60"><p className="text-xs text-slate-500">{label}</p><p className="mt-1 text-2xl font-black">{value ?? 0}</p>{hint && <p className="mt-0.5 text-[11px] text-slate-400">{hint}</p>}</div>
+function Stat({ label, value, hint, tone = 'slate' }) {
+  const tones = { slate: 'bg-slate-50 dark:bg-slate-800/60', emerald: 'bg-emerald-50 text-emerald-900 dark:bg-emerald-500/10 dark:text-emerald-100', blue: 'bg-blue-50 text-blue-900 dark:bg-blue-500/10 dark:text-blue-100', red: 'bg-red-50 text-red-900 dark:bg-red-500/10 dark:text-red-100' }
+  return <div className={`rounded-2xl p-4 ${tones[tone]}`}><p className="text-xs font-semibold opacity-70">{label}</p><p className="mt-1 text-2xl font-black">{value ?? 0}</p>{hint && <p className="mt-0.5 text-[11px] opacity-60">{hint}</p>}</div>
+}
+
+const subjectName = id => subjectLabels[id] || (id ? String(id).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()) : '—')
+const sinceText = value => {
+  const minutes = Math.max(0, Math.round((Date.now() - new Date(value).getTime()) / 60000))
+  if (minutes < 60) return `${minutes} daq oldin`
+  if (minutes < 1440) return `${Math.round(minutes / 60)} soat oldin`
+  return formatDate(value).split(',')[0]
+}
+
+function Bars({ items }) {
+  const max = Math.max(1, ...items.map(item => item.value))
+  return <ul className="mt-3 space-y-2.5">{items.map(item => <li key={item.label}>
+    <div className="flex justify-between gap-2 text-sm"><span className="truncate font-semibold">{item.label}</span><span className="shrink-0 text-slate-500">{item.value}{item.extra ? ` · ${item.extra}` : ''}</span></div>
+    <div className="mt-1 h-2 rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-2 rounded-full bg-gradient-to-r from-emerald-500 to-teal-400" style={{ width: `${Math.max(4, item.value / max * 100)}%` }}/></div>
+  </li>)}</ul>
+}
+
+// Voronka, so'nggi faollik, fanlar va manbalar — admin bosh sahifasidagi analitika.
+function Insights({ data }) {
+  const f = data.funnel || {}
+  const pct = value => f.registered ? `${Math.round((value || 0) / f.registered * 100)}%` : '0%'
+  const funnel = [['Ro‘yxatdan o‘tgan', f.registered], ['Savollarga javob bergan', f.onboarded], ['Kamida 1 mavzu yoki test ishlagan', f.studied], ['Kamida 1 marta to‘lagan', f.paid]]
+  return <>
+    <div className="grid gap-5 lg:grid-cols-2">
+      <section className="card-panel p-5 sm:p-6">
+        <h2 className="flex items-center gap-2 font-bold"><FiTrendingUp className="text-emerald-600"/> Voronka</h2>
+        <p className="text-xs text-slate-500">O‘quvchilar qaysi bosqichda to‘xtab qolayotgani.</p>
+        <ol className="mt-3 space-y-2">{funnel.map(([label, value], index) => <li key={label} className="flex items-center gap-3 rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/60"><span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-emerald-500 text-sm font-black text-white">{index + 1}</span><span className="flex-1 text-sm font-semibold">{label}</span><b>{value ?? 0}</b><span className="w-11 text-right text-xs text-slate-500">{pct(value)}</span></li>)}</ol>
+      </section>
+      <section className="card-panel p-5 sm:p-6">
+        <h2 className="flex items-center gap-2 font-bold"><FiZap className="text-amber-500"/> So‘nggi faollik</h2>
+        <p className="text-xs text-slate-500">O‘quvchi mavzuni tugatsa yoki test ishlasa shu yerda chiqadi.</p>
+        {data.recentActivity?.length
+          ? <ul className="mt-3 max-h-80 space-y-2 overflow-y-auto pr-1">{data.recentActivity.map((event, index) => <li key={`${event.created_at}-${index}`} className="flex items-start gap-3 rounded-2xl border border-slate-100 p-3 text-sm dark:border-slate-800">
+            <span className={`mt-0.5 rounded-lg px-2 py-0.5 text-[11px] font-bold ${event.event_type === 'test' ? 'bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300' : 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300'}`}>{event.event_type === 'test' ? 'Test' : 'Mavzu'}</span>
+            <span className="min-w-0 flex-1"><b>{event.user_name}</b> <span className="text-slate-500">· {subjectName(event.subject_id)}</span><span className="block truncate text-slate-600 dark:text-slate-300">{event.lesson_title || '—'}</span></span>
+            <span className="shrink-0 text-xs text-slate-400">{sinceText(event.created_at)}</span>
+          </li>)}</ul>
+          : <p className="mt-3 text-sm text-slate-500">Hali hech kim mavzu yoki test ishlamagan.</p>}
+      </section>
+    </div>
+    <div className="grid gap-5 lg:grid-cols-2">
+      <section className="card-panel p-5 sm:p-6"><h2 className="font-bold">Eng ko‘p ishlangan fanlar · 30 kun</h2>{data.subjects?.length ? <Bars items={data.subjects.map(item => ({ label: subjectName(item.subject_id), value: item.events, extra: `${item.users} o‘quvchi` }))}/> : <p className="mt-3 text-sm text-slate-500">Ma’lumot yo‘q.</p>}</section>
+      <section className="card-panel p-5 sm:p-6"><h2 className="font-bold">Bizni qayerdan bilishgan</h2>{data.sources?.length ? <Bars items={data.sources.map(item => ({ label: item.source === 'unknown' ? 'Ko‘rsatilmagan' : sourceLabels[item.source] || item.source, value: item.users }))}/> : <p className="mt-3 text-sm text-slate-500">Ma’lumot yo‘q.</p>}</section>
+    </div>
+  </>
 }
 
 function OverviewTab({ data, onOpen }) {
@@ -110,11 +159,12 @@ function OverviewTab({ data, onOpen }) {
       <div className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-5">
         <Stat label="Jami" value={o.total_users}/>
         <Stat label="Yangi (7 kun)" value={o.new_users_7d}/>
-        <Stat label="Bepul sinovda" value={o.trial_users}/>
-        <Stat label="Obuna faol" value={o.premium_users}/>
-        <Stat label="Muddati tugagan" value={o.expired_users} hint="To‘lov qilmagan"/>
+        <Stat label="Bepul sinovda" value={o.trial_users} tone="emerald"/>
+        <Stat label="Obuna faol" value={o.premium_users} tone="blue"/>
+        <Stat label="Muddati tugagan" value={o.expired_users} hint="To‘lov qilmagan" tone="red"/>
       </div>
     </section>
+    <Insights data={data}/>
     <div className="grid gap-5 lg:grid-cols-2">
       <section className="card-panel p-5 sm:p-6">
         <h2 className="flex items-center gap-2 font-bold"><FiDollarSign className="text-emerald-600"/> Moliya</h2>
@@ -197,6 +247,20 @@ function UserRow({ user, onChanged }) {
       setBusy(false)
     }
   }
+  // Tasodifan bosib yubormaslik uchun email qayta yoziladi.
+  const remove = async () => {
+    const typed = window.prompt(`${name} akkaunti butunlay o‘chiriladi: natijalar, XP, xabarlar va to‘lov yozuvlari ham. Qaytarib bo‘lmaydi.\nTasdiqlash uchun email manzilini yozing:`)
+    if (typed?.trim().toLowerCase() !== String(user.email).toLowerCase()) return
+    setBusy(true)
+    try {
+      await requestJson('/api/admin/users/delete', { method: 'DELETE', body: JSON.stringify({ userId: user.id }) })
+      toast.success('O‘quvchi o‘chirildi.')
+      onChanged()
+    } catch (error) {
+      toast.error(premiumErrorText(error.message))
+      setBusy(false)
+    }
+  }
   return <article className="rounded-2xl border border-slate-200 dark:border-slate-700">
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full items-center gap-3 p-3 text-left sm:p-4">
       {user.photo_url ? <img src={user.photo_url} alt="" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-full object-cover"/> : <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-sm font-black text-white">{name.slice(0, 2).toUpperCase()}</span>}
@@ -228,6 +292,7 @@ function UserRow({ user, onChanged }) {
         <button type="button" disabled={busy} onClick={() => grant(30)} className="btn-primary px-3 py-2 text-sm disabled:opacity-60">+30 kun obuna</button>
         <button type="button" disabled={busy} onClick={() => grant(7)} className="btn-secondary px-3 py-2 text-sm disabled:opacity-60">+7 kun</button>
         {access.status === 'paid' && <button type="button" disabled={busy} onClick={() => grant(-1)} className="rounded-xl border border-red-200 px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-60 dark:border-red-500/30">Obunani bekor qilish</button>}
+        <button type="button" disabled={busy} onClick={remove} className="ml-auto inline-flex items-center gap-2 rounded-xl bg-red-600 px-3 py-2 text-sm font-semibold text-white hover:bg-red-700 disabled:opacity-60"><FiTrash2/> O‘chirish</button>
       </div>}
     </div>}
   </article>

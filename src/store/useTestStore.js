@@ -17,6 +17,7 @@ export const useTestStore = create(persist((set) => ({
       percent: Math.max(0, Math.min(100, attempt.percent || 0)),
       testId: String(attempt.testId || ''),
       kind: attempt.type || 'test',
+      title: String(attempt.title || ''),
       ...(attempt.topicId !== undefined && attempt.topicId !== null ? { topicId: String(attempt.topicId) } : {}),
     })
     notifyTestReward(Math.max(0, Math.min(100, attempt.percent || 0)), xp)

@@ -15,7 +15,9 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 - Click/Payme kabinetida webhook manzillari: `/api/payments/click`, `/api/payments/payme`.
 
 ### Keyingi qadam
-- Qolgan tarjimalar: ozbekiston 8/7, tarix-6 (ru 11/44), ona-tili 8–5, adabiyot 10–5 (`scripts/translate-konspekt.mjs`).
+- UX tuzatishlar (2026-12-16): Google bilan kirganda ham onboarding majburiy (App.jsx `/me` → `AuthGate initialAccount`), onboarding oxirida tarif ma'lumoti, yangi kirish sahifasi, admin: o'quvchini o'chirish (`DELETE /api/admin/users/delete`) + voronka/so'nggi faollik/fanlar/manbalar, sidebar qisqartirildi, `WelcomeTour`, IELTS/SAT olib tashlandi.
+- Email orqali kod (tasdiqlash / parolni tiklash) hali yo'q — email yuborish xizmati (masalan Resend) kaliti kerak.
+- Qolgan tarjimalar: ozbekiston-8 (ru: barcha mavzular + quiz tayyor, scratchpad `tr/oz8.ru.part1-6`; en: part1-5 tayyor; qolgani en quiz, exams, flashcards), ozbekiston-7, tarix-6 (ru 11/44), ona-tili 8–5, adabiyot 10–5 (`scripts/translate-konspekt.mjs`).
 - Payme: `GetStatement` metodi va to'langan tranzaksiya bekor qilinganda premiumni qaytarish hali yo'q.
 
 ## AI Tutor — holat (eski)

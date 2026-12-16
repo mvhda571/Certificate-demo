@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
-import { FiArrowLeft, FiArrowRight, FiEye, FiEyeOff, FiLock, FiMail, FiMoon, FiSun, FiUser } from 'react-icons/fi'
+import { FiArrowLeft, FiArrowRight, FiBookOpen, FiCheckCircle, FiCpu, FiEye, FiEyeOff, FiLock, FiMail, FiMoon, FiSun, FiTarget, FiUser } from 'react-icons/fi'
 import { useUserStore } from '../store/useUserStore'
 import { useThemeStore } from '../store/themeStore'
 import { useGoogleAuth } from '../hooks/useGoogleAuth'
@@ -14,6 +14,7 @@ import { LandingPage } from './LandingPage'
 
 const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '' }
 const fade = { initial: { opacity: 0, y: 12 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: -12 }, transition: { duration: 0.22 } }
+const INPUT = 'form-input rounded-2xl bg-slate-50 py-3.5 pl-11 focus:border-emerald-500 focus:bg-white focus:ring-4 focus:ring-emerald-500/10 dark:bg-slate-800/70 dark:focus:bg-slate-800'
 
 function AuthTopBar() {
   const { t } = useTranslation()
@@ -29,8 +30,9 @@ function AuthTopBar() {
   </header>
 }
 
-function Field({ label, icon: Icon, children }) {
-  return <label className="block"><span className="mb-1.5 block text-sm font-semibold">{label}</span><span className="relative block"><Icon className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"/>{children}</span></label>
+// Yozuv inputning ichida (placeholder) turadi, tepada alohida label yo'q.
+function Field({ icon: Icon, children }) {
+  return <label className="relative block"><Icon className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"/>{children}</label>
 }
 
 function AuthForm({ onSignedIn, initialMode = 'register' }) {
@@ -40,7 +42,7 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
   const [showPassword, setShowPassword] = useState(false)
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
-  const { buttonRef, error: googleError, isConfigured, setupError, retry } = useGoogleAuth()
+  const { buttonRef, error: googleError, isConfigured, setupError, retry } = useGoogleAuth({ onSignedIn })
   const update = (key) => (event) => { setForm({ ...form, [key]: event.target.value }); setError('') }
 
   const changeMode = (nextMode) => {
@@ -65,41 +67,48 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
   }
 
   const passwordToggleLabel = showPassword ? t('auth.hidePassword') : t('auth.showPassword')
+  const perks = [[FiBookOpen, 'perkNotes'], [FiTarget, 'perkTests'], [FiCpu, 'perkTutor']]
 
-  return <div className="relative grid w-full max-w-5xl overflow-hidden rounded-[32px] border border-slate-200 bg-white shadow-2xl dark:border-white/10 dark:bg-slate-900 lg:grid-cols-[1.05fr_.95fr]">
-    <section className="hidden bg-emerald-600 p-8 text-white lg:flex lg:flex-col lg:justify-between">
-      <div className="flex items-center gap-3"><span className="grid h-12 w-12 place-items-center overflow-hidden rounded-2xl bg-slate-950/90 shadow-lg"><BrandLogo className="h-11 w-11"/></span><div><b>Certificate Academy</b><p className="text-sm text-emerald-100">{t('auth.brandTagline')}</p></div></div>
-      <div><p className="text-sm font-bold uppercase tracking-[.25em] text-emerald-100">{t('auth.heroEyebrow')}</p><h1 className="mt-3 text-3xl font-black xl:text-4xl leading-tight">{t('auth.heroTitle')}</h1><p className="mt-4 max-w-md leading-7 text-emerald-50">{t('auth.heroText')}</p></div>
-      <p className="text-sm text-emerald-100">{t('auth.heroFooter')}</p>
+  return <div className="relative grid w-full max-w-5xl overflow-hidden rounded-[32px] border border-white/60 bg-white/90 shadow-[0_30px_80px_-30px_rgba(15,23,42,.35)] backdrop-blur dark:border-white/10 dark:bg-slate-900/90 lg:grid-cols-[1.05fr_.95fr]">
+    <section className="relative hidden overflow-hidden bg-gradient-to-br from-emerald-500 via-emerald-600 to-teal-700 p-9 text-white lg:flex lg:flex-col lg:justify-between">
+      <span className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-white/10"/>
+      <span className="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-teal-300/20"/>
+      <div className="relative flex items-center gap-3"><span className="grid h-12 w-12 place-items-center overflow-hidden rounded-2xl bg-slate-950/90 shadow-lg"><BrandLogo className="h-11 w-11"/></span><div><b>Certificate Academy</b><p className="text-sm text-emerald-100">{t('auth.brandTagline')}</p></div></div>
+      <div className="relative">
+        <p className="text-xs font-bold uppercase tracking-[.25em] text-emerald-100">{t('auth.heroEyebrow')}</p>
+        <h1 className="mt-3 text-3xl font-black leading-tight xl:text-4xl">{t('auth.heroTitle')}</h1>
+        <ul className="mt-6 space-y-3">{perks.map(([Icon, key]) => <li key={key} className="flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-3 text-sm font-semibold backdrop-blur"><span className="grid h-8 w-8 place-items-center rounded-xl bg-white/15"><Icon/></span>{t(`auth.${key}`)}</li>)}</ul>
+      </div>
+      <p className="relative flex items-center gap-2 text-sm text-emerald-50"><FiCheckCircle/> {t('auth.trialBadge')}</p>
     </section>
-    <section className="p-6 text-slate-950 dark:text-white sm:p-8 [@media(max-height:780px)]:sm:p-6">
-      <div className="flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">{[['register', 'signUp'], ['login', 'signIn']].map(([key, label]) => <button type="button" key={key} onClick={() => changeMode(key)} className={`flex-1 rounded-lg px-3 py-2.5 text-sm font-bold transition ${mode === key ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500'}`}>{t(`auth.${label}`)}</button>)}</div>
-      <h2 className="mt-5 text-2xl sm:text-3xl [@media(max-height:780px)]:mt-4 [@media(max-height:780px)]:text-2xl font-black">{mode === 'register' ? t('auth.signUpTitle') : t('auth.signInTitle')}</h2>
-      <p className="mt-2 text-sm leading-6 text-slate-500 [@media(max-height:780px)]:hidden">{mode === 'register' ? t('auth.signUpHint') : t('auth.signInHint')}</p>
+    <section className="p-6 text-slate-950 dark:text-white sm:p-9 [@media(max-height:780px)]:sm:p-6">
+      <div className="flex rounded-2xl bg-slate-100 p-1 dark:bg-slate-800">{[['register', 'signUp'], ['login', 'signIn']].map(([key, label]) => <button type="button" key={key} onClick={() => changeMode(key)} className={`flex-1 rounded-xl px-3 py-2.5 text-sm font-bold transition ${mode === key ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500 hover:text-slate-700 dark:hover:text-slate-300'}`}>{t(`auth.${label}`)}</button>)}</div>
+      <h2 className="mt-6 text-2xl font-black tracking-tight sm:text-3xl [@media(max-height:780px)]:mt-4 [@media(max-height:780px)]:text-2xl">{mode === 'register' ? t('auth.signUpTitle') : t('auth.signInTitle')}</h2>
+      <p className="mt-1.5 text-sm leading-6 text-slate-500 dark:text-slate-400 [@media(max-height:780px)]:hidden">{mode === 'register' ? t('auth.signUpHint') : t('auth.signInHint')}</p>
       {isConfigured
         ? <>
-          <div className="mt-4 min-h-11 [@media(max-height:780px)]:mt-3">
+          <div className="mt-5 min-h-11 [@media(max-height:780px)]:mt-3">
             <div ref={buttonRef} className="flex min-h-11 w-full justify-center"/>
             {googleError && <div role="alert" className="mt-3 rounded-xl bg-red-50 p-3 text-center text-xs text-red-600 dark:bg-red-500/10 dark:text-red-300"><p>{t(googleError)}</p><button type="button" onClick={retry} className="mt-2 font-bold underline">{t('auth.retry')}</button></div>}
           </div>
-          <div className="my-4 [@media(max-height:780px)]:my-3 flex items-center gap-3 text-xs text-slate-400"><span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/>{t('auth.or')}<span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/></div>
+          <div className="my-4 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-slate-400 [@media(max-height:780px)]:my-3"><span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/>{t('auth.or')}<span className="h-px flex-1 bg-slate-200 dark:bg-slate-700"/></div>
         </>
         : <p role="status" className="mt-4 rounded-xl bg-amber-50 px-4 py-3 text-center text-xs text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t(setupError)}</p>}
       <AnimatePresence mode="wait">
         <motion.div key={mode} {...fade}>
-          <form onSubmit={submit} className="mt-4 space-y-3 [@media(max-height:780px)]:mt-3 [@media(max-height:780px)]:space-y-2.5">
+          <form onSubmit={submit} className="space-y-3 [@media(max-height:780px)]:space-y-2.5">
             {mode === 'register' && <div className="grid gap-3 sm:grid-cols-2">
-              <Field label={t('auth.firstName')} icon={FiUser}><input required autoComplete="given-name" value={form.firstName} onChange={update('firstName')} className="form-input pl-11" placeholder={t('auth.firstNamePh')}/></Field>
-              <Field label={t('auth.lastName')} icon={FiUser}><input required autoComplete="family-name" value={form.lastName} onChange={update('lastName')} className="form-input pl-11" placeholder={t('auth.lastNamePh')}/></Field>
+              <Field icon={FiUser}><input required autoComplete="given-name" value={form.firstName} onChange={update('firstName')} className={INPUT} placeholder={t('auth.firstName')} aria-label={t('auth.firstName')}/></Field>
+              <Field icon={FiUser}><input required autoComplete="family-name" value={form.lastName} onChange={update('lastName')} className={INPUT} placeholder={t('auth.lastName')} aria-label={t('auth.lastName')}/></Field>
             </div>}
-            <Field label={t('auth.email')} icon={FiMail}><input required type="email" autoComplete="email" value={form.email} onChange={update('email')} className="form-input pl-11" placeholder="name@example.com"/></Field>
-            <Field label={t('auth.password')} icon={FiLock}>
-              <input required minLength={mode === 'register' ? 12 : undefined} maxLength={128} type={showPassword ? 'text' : 'password'} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} value={form.password} onChange={update('password')} className="form-input px-11" placeholder={t('auth.passwordPh')}/>
+            <Field icon={FiMail}><input required type="email" autoComplete="email" value={form.email} onChange={update('email')} className={INPUT} placeholder={t('auth.email')} aria-label={t('auth.email')}/></Field>
+            <Field icon={FiLock}>
+              <input required minLength={mode === 'register' ? 12 : undefined} maxLength={128} type={showPassword ? 'text' : 'password'} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} value={form.password} onChange={update('password')} className={`${INPUT} pr-11`} placeholder={mode === 'register' ? t('auth.passwordPh') : t('auth.password')} aria-label={t('auth.password')}/>
               <button type="button" onClick={() => setShowPassword((value) => !value)} aria-label={passwordToggleLabel} title={passwordToggleLabel} className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1.5 text-slate-400 transition hover:text-slate-700 dark:hover:text-white">{showPassword ? <FiEyeOff/> : <FiEye/>}</button>
             </Field>
             {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(`auth.${error}`)}</p>}
-            <button disabled={loading} className="btn-primary w-full disabled:cursor-wait disabled:opacity-70">{mode === 'register' ? t('auth.signUpButton') : t('auth.signInButton')} <FiArrowRight/></button>
-            <p className="text-center text-sm text-slate-500">{mode === 'register' ? t('auth.haveAccount') : t('auth.noAccount')} <button type="button" onClick={() => changeMode(mode === 'register' ? 'login' : 'register')} className="font-bold text-emerald-600 hover:underline dark:text-emerald-400">{mode === 'register' ? t('auth.signIn') : t('auth.signUp')}</button></p>
+            <button disabled={loading} className="btn-primary w-full rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 py-3.5 shadow-lg shadow-emerald-500/25 hover:from-emerald-600 hover:to-teal-600 disabled:cursor-wait disabled:opacity-70">{mode === 'register' ? t('auth.signUpButton') : t('auth.signInButton')} <FiArrowRight/></button>
+            <p className="pt-1 text-center text-sm text-slate-500">{mode === 'register' ? t('auth.haveAccount') : t('auth.noAccount')} <button type="button" onClick={() => changeMode(mode === 'register' ? 'login' : 'register')} className="font-bold text-emerald-600 hover:underline dark:text-emerald-400">{mode === 'register' ? t('auth.signIn') : t('auth.signUp')}</button></p>
           </form>
         </motion.div>
       </AnimatePresence>
@@ -109,28 +118,38 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
 
 function Welcome({ account, returning, onStart }) {
   const { t } = useTranslation()
-  return <div className="w-full max-w-lg rounded-[32px] border border-slate-200 bg-white p-8 text-center text-slate-950 shadow-2xl dark:border-white/10 dark:bg-slate-900 dark:text-white sm:p-12">
+  // Yangi o'quvchiga onboarding tugashi bilan sinov muddati va obuna shartlari aytiladi.
+  const showPlan = !returning && account.role !== 'admin'
+  return <div className="w-full max-w-lg rounded-[32px] border border-slate-200 bg-white p-8 text-center text-slate-950 shadow-2xl dark:border-white/10 dark:bg-slate-900 dark:text-white sm:p-10">
     <motion.div initial={{ scale: 0.4, rotate: -20 }} animate={{ scale: 1, rotate: 0 }} transition={{ type: 'spring', stiffness: 260, damping: 14 }} className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-emerald-100 text-4xl dark:bg-emerald-500/15">🎉</motion.div>
     <h2 className="mt-6 text-3xl font-black">{t('auth.welcomeTitle', { name: account.firstName })}</h2>
     <p className="mt-3 leading-7 text-slate-500 dark:text-slate-300">{returning ? t('auth.welcomeBack') : t('auth.welcomeText', { level: account.targetGrade })}</p>
-    {account.targetGrade && <div className="mx-auto mt-6 inline-flex items-center gap-2 rounded-full bg-emerald-50 px-4 py-2 text-sm font-bold text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">{t('auth.yourGoal')}: {account.targetGrade}</div>}
-    <button type="button" onClick={onStart} autoFocus className="btn-primary mt-8 w-full">{t('auth.start')} <FiArrowRight/></button>
+    {account.targetGrade && <div className="mx-auto mt-5 inline-flex items-center gap-2 rounded-full bg-emerald-50 px-4 py-2 text-sm font-bold text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">{t('auth.yourGoal')}: {account.targetGrade}</div>}
+    {showPlan && <div className="mt-6 grid gap-3 text-left sm:grid-cols-2">
+      <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 dark:border-emerald-500/30 dark:bg-emerald-500/10"><p className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">{t('landing.pricing.trial.name')}</p><p className="mt-1 text-xl font-black">{t('landing.pricing.days')}</p><p className="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300">{t('auth.planTrial')}</p></div>
+      <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-slate-800"><p className="text-xs font-bold uppercase tracking-wider text-slate-500">{t('landing.pricing.standard.name')}</p><p className="mt-1 text-xl font-black">{t('landing.pricing.standard.price')}<span className="text-xs font-semibold text-slate-500"> / {t('landing.pricing.perMonth')}</span></p><p className="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300">{t('auth.planStandard')}</p></div>
+    </div>}
+    <button type="button" onClick={onStart} autoFocus className="btn-primary mt-7 w-full">{t('auth.start')} <FiArrowRight/></button>
   </div>
 }
 
-export function AuthGate() {
+export function AuthGate({ initialAccount = null }) {
   const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
   const authError = useUserStore((state) => state.authError)
-  const [stage, setStage] = useState('landing')
+  // Sessiyasi bor, lekin onboarding'ni tugatmagan foydalanuvchi (masalan, Google bilan kirgan) to'g'ridan-to'g'ri savollarga qaytadi.
+  const [stage, setStage] = useState(initialAccount ? 'onboarding' : 'landing')
   const [authMode, setAuthMode] = useState('register')
-  const [account, setAccount] = useState(null)
+  const [account, setAccount] = useState(initialAccount)
+  const [credential, setCredential] = useState('')
   const [returning, setReturning] = useState(false)
   const { t } = useTranslation()
 
-  const handleSignedIn = (signedInAccount) => {
+  const handleSignedIn = (signedInAccount, googleCredential = '') => {
     setAccount(signedInAccount)
+    setCredential(googleCredential)
+    const skipOnboarding = signedInAccount.onboarded || signedInAccount.role === 'admin'
     setReturning(signedInAccount.onboarded)
-    setStage(signedInAccount.onboarded ? 'welcome' : 'onboarding')
+    setStage(skipOnboarding ? 'welcome' : 'onboarding')
   }
 
   const handleOnboarded = async (answers) => {
@@ -144,7 +163,7 @@ export function AuthGate() {
   }
 
   const enterApp = () => {
-    setAuthenticatedUser(account)
+    setAuthenticatedUser(account, credential)
   }
 
   const openAuth = (mode) => { setAuthMode(mode); setStage('auth') }

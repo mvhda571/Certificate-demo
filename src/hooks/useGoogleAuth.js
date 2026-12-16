@@ -53,8 +53,11 @@ function loadGoogleIdentityServices() {
   return googleScriptPromise
 }
 
-export function useGoogleAuth() {
+export function useGoogleAuth({ onSignedIn } = {}) {
   const buttonRef = useRef(null)
+  // Onboarding o'tmagan foydalanuvchi to'g'ridan-to'g'ri ilovaga kirib ketmasligi uchun natija AuthGate'ga qaytariladi.
+  const onSignedInRef = useRef(onSignedIn)
+  useEffect(() => { onSignedInRef.current = onSignedIn }, [onSignedIn])
   const setAuthenticatedUser = useUserStore(state => state.setAuthenticatedUser)
   const [error, setError] = useState('')
   const [retryCount, setRetryCount] = useState(0)
@@ -77,7 +80,8 @@ export function useGoogleAuth() {
         })
         const result = await response.json().catch(() => ({}))
         if (!response.ok || !result.user) throw new Error(result.error || 'Google sign-in failed')
-        setAuthenticatedUser(result.user, credential)
+        if (onSignedInRef.current) onSignedInRef.current(result.user, credential)
+        else setAuthenticatedUser(result.user, credential)
         toast.success('Google akkauntingiz muvaffaqiyatli ulandi')
       } catch {
         setError('Google orqali kirish amalga oshmadi. Backend sozlamalarini tekshiring va qayta urinib ko‘ring.')

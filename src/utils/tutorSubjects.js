@@ -1,7 +1,6 @@
 export const TUTOR_SUBJECTS = [
+  // Platforma faqat Milliy sertifikatga tayyorlanadi — IELTS/SAT olib tashlangan.
   ['general', '💬'],
-  ['ielts', '🎧'],
-  ['sat', '🎯'],
   ['mathematics', '📐'],
   ['language', '✍️'],
   ['literature', '📚'],

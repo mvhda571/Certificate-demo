@@ -521,14 +521,6 @@ export function TutorPage() {
     window.setTimeout(() => textareaRef.current?.focus(), 0)
   }
 
-  function startSpeakingPractice() {
-    abortStream()
-    stopSpeaking()
-    useTutorStore.getState().startNewConversation()
-    setDrawerOpen(false)
-    sendMessage(t('tutor.speaking.kickoff'), null, { mode: SPEAKING_MODE, subject: 'ielts', webSearch: false, title: t('tutor.speaking.title') })
-  }
-
   function deleteConversation(id) {
     if (streamRef.current?.conversationId === id) abortStream()
     stopSpeaking()
@@ -710,7 +702,6 @@ export function TutorPage() {
                 onWebSearchChange={(value) => updateSettings({ webSearch: value })}
                 onPickImages={() => fileInputRef.current?.click()}
                 imagesFull={pendingImages.length + preparingImages >= MAX_IMAGES}
-                onStartSpeaking={startSpeakingPractice}
                 disabled={busyComposer || quotaExhausted}
               />
               {recorder.recording ? (

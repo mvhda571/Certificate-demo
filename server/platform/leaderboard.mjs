@@ -56,6 +56,10 @@ export function parseXpReward(body) {
       eventId: `test:${testId}:${kind}${topicId ? `:${topicId}` : ''}`,
       type: 'test',
       xp: Math.round(body.percent * 10),
+      // Admin "So'nggi faollik"da qaysi kurs va qaysi testni ishlaganini ko'rishi uchun.
+      subjectId: testId,
+      lessonId: topicId || null,
+      lessonTitle: `${String(body.title || '').trim().slice(0, 140) || kind} · ${body.percent}%`,
     };
   }
   return null;
