@@ -1,0 +1,207 @@
+{"topics": {
+ "1": [
+  {"q":"Which type of monopoly is a complete merger of firms under a single management?","o":["Cartel","Trust","Syndicate","Concern"],"a":1,"e":"\"C-S-T-C\": cartel, syndicate, trust, concern."},
+  {"q":"When was the Second International founded?","o":["1871","1900","1889","1905"],"a":2,"e":"An international association of socialist workers' parties."},
+  {"q":"What is the merger of banking and industrial capital called?","o":["Monopoly","Cartel","Urbanisation","Finance capital"],"a":3,"e":"The export of capital also grew."}
+ ],
+ "2": [
+  {"q":"Which country was first in industrial output in the early 20th century?","o":["USA","Great Britain","Germany","France"],"a":0,"e":"\"1 — USA, 2 — Germany, 3 — Britain, 4 — France\"."},
+  {"q":"What is the movement of the population to the cities called?","o":["Emigration","Urbanisation","Industrialisation","Modernisation"],"a":1,"e":"One of the signs of industrial civilisation."},
+  {"q":"What is industrial civilisation based on?","o":["Agriculture","Trade","Machine-based industrial production","Handicrafts"],"a":2,"e":"The stage that follows agrarian society."}
+ ],
+ "3": [
+  {"q":"In which battle was Napoleon III taken prisoner?","o":["Waterloo","Leipzig","Austerlitz","Sedan"],"a":3,"e":"1–2 September 1870."},
+  {"q":"When and where was the German Empire proclaimed?","o":["18 January 1871, Versailles","4 September 1870, Paris","1866, Berlin","May 1871, Frankfurt"],"a":0,"e":"In the Hall of Mirrors at the Palace of Versailles."},
+  {"q":"How large an indemnity did France pay under the Treaty of Frankfurt?","o":["1 billion francs","5 billion francs","500 million francs","10 billion francs"],"a":1,"e":"It also gave up Alsace and Lorraine."}
+ ],
+ "4": [
+  {"q":"How many days did the Paris Commune last?","o":["100 days","30 days","72 days","1 year"],"a":2,"e":"18 March – 28 May 1871."},
+  {"q":"Who headed the French government in 1871?","o":["Napoleon III","Jean Jaurès","Clemenceau","Adolphe Thiers"],"a":3,"e":"The government fled to Versailles."},
+  {"q":"When was the Third Republic proclaimed in France?","o":["4 September 1870","18 March 1871","1875","1848"],"a":0,"e":"After the defeat at Sedan."}
+ ],
+ "5": [
+  {"q":"What was French imperialism called?","o":["Colonial","Usurious","Imperialism of the trusts","Junker-bourgeois"],"a":1,"e":"France was strong in exporting capital."},
+  {"q":"Which writer defended Dreyfus in the article \"J'accuse!\"?","o":["Victor Hugo","Guy de Maupassant","Émile Zola","Jules Verne"],"a":2,"e":"The Dreyfus affair lasted from 1894 to 1906."},
+  {"q":"When was the Church separated from the state in France?","o":["1875","1884","1892","1905"],"a":3,"e":"France became a secular state."}
+ ],
+ "6": [
+  {"q":"For how many years was the French president elected under the 1875 Constitution?","o":["7 years","4 years","5 years","For life"],"a":0,"e":"The president was elected by parliament."},
+  {"q":"Who introduced free, compulsory, secular education in France?","o":["Jean Jaurès","Jules Ferry","Clemenceau","Thiers"],"a":1,"e":"1881–1882."},
+  {"q":"Who was the leader of the French socialists?","o":["Clemenceau","Boulanger","Jean Jaurès","Dreyfus"],"a":2,"e":"A united Socialist Party was formed in 1905."}
+ ],
+ "7": [
+  {"q":"When was the Anglo-French \"Entente Cordiale\" concluded?","o":["1893","1907","1898","1904"],"a":3,"e":"Colonial disputes were settled."},
+  {"q":"Which countries made up the Entente?","o":["France, Russia, Britain","Germany, Austria-Hungary, Italy","France, Germany, Russia","Britain, USA, Japan"],"a":0,"e":"\"Entente\" is French for \"agreement\"."},
+  {"q":"What was the main aim of French foreign policy?","o":["To defeat Britain","Revenge on Germany, the return of Alsace-Lorraine","To conquer Russia","An alliance with Italy"],"a":1,"e":"That is why France allied with Russia and Britain."}
+ ],
+ "8": [
+  {"q":"Who was the first chancellor of the German Empire?","o":["Wilhelm I","Wilhelm II","Otto von Bismarck","Franz Joseph"],"a":2,"e":"The \"Iron Chancellor\" (1871–1890)."},
+  {"q":"What was the German parliament elected by universal suffrage called?","o":["Bundesrat","Duma","Senate","Reichstag"],"a":3,"e":"The Bundesrat was a council of representatives of the states."},
+  {"q":"What were the Prussian landowning nobles called?","o":["Junkers","Boers","Kaisers","Electors"],"a":0,"e":"Together with the military they had great influence."}
+ ],
+ "9": [
+  {"q":"What was Bismarck's policy against the Catholic Church called?","o":["Weltpolitik","Kulturkampf","Revanche","Home Rule"],"a":1,"e":"The \"struggle for culture\"."},
+  {"q":"When was the \"Anti-Socialist Law\" passed in Germany?","o":["1871","1883","1878","1890"],"a":2,"e":"It remained in force until 1890."},
+  {"q":"Who dismissed Bismarck, and when?","o":["Wilhelm I, 1888","The Reichstag, 1878","Franz Joseph, 1882","Wilhelm II, 1890"],"a":3,"e":"Wilhelm II became emperor in 1888."}
+ ],
+ "10": [
+  {"q":"When was the Triple Alliance formed?","o":["1882","1873","1879","1907"],"a":0,"e":"Germany, Austria-Hungary, Italy."},
+  {"q":"What was Wilhelm II's colonial slogan?","o":["\"Blood and iron\"","\"A place in the sun\"","\"The Open Door\"","\"The Big Stick\""],"a":1,"e":"\"Weltpolitik\" — world policy."},
+  {"q":"Which countries made up the \"League of the Three Emperors\"?","o":["Germany, France, Britain","Germany, Italy, Turkey","Germany, Austria-Hungary, Russia","Russia, France, Britain"],"a":2,"e":"Formed in 1873."}
+ ],
+ "11": [
+  {"q":"What was British imperialism called?","o":["Usurious","Imperialism of the trusts","Junker","Colonial"],"a":3,"e":"A quarter of the world's land was a British colony."},
+  {"q":"What was a self-governing British colony called?","o":["Dominion","Protectorate","Home Rule","Colony"],"a":0,"e":"Canada (1867), Australia (1901)."},
+  {"q":"When was the Labour Party founded?","o":["1884","1900","1906","1911"],"a":1,"e":"The party of the workers."}
+ ],
+ "12": [
+  {"q":"What was Irish self-government called?","o":["Dominion","Swaraj","Home Rule","Trade union"],"a":2,"e":"\"Gladstone — Home Rule\"."},
+  {"q":"When were old-age pensions introduced in Britain?","o":["1884","1900","1911","1908"],"a":3,"e":"A Liberal (Lloyd George) reform."},
+  {"q":"What were the campaigners for women's right to vote called?","o":["Suffragettes","Chartists","Labourites","Trade unions"],"a":0,"e":"They were active in Britain."}
+ ],
+ "13": [
+  {"q":"What was Britain's foreign policy in the late 19th century called?","o":["\"The Big Stick\"","\"Splendid isolation\"","\"The Open Door\"","\"Weltpolitik\""],"a":1,"e":"Making no permanent alliances with anyone."},
+  {"q":"In which years was the Anglo-Boer War fought?","o":["1882–1885","1877–1878","1899–1902","1904–1905"],"a":2,"e":"The Transvaal and Orange Free State were conquered."},
+  {"q":"When did Britain occupy Egypt?","o":["1869","1875","1898","1882"],"a":3,"e":"The Suez Canal shares were bought in 1875."}
+ ],
+ "14": [
+  {"q":"When did the USA become first in industrial output?","o":["1894","1865","1914","1876"],"a":0,"e":"At the end of the 19th century."},
+  {"q":"Who founded the Standard Oil company?","o":["Morgan","Rockefeller","Carnegie","Ford"],"a":1,"e":"\"R-M-C-F\"."},
+  {"q":"What was US imperialism called?","o":["Colonial","Usurious","Imperialism of the trusts","Junker"],"a":2,"e":"The rule of the big trusts."}
+ ],
+ "15": [
+  {"q":"Which event is May Day linked to?","o":["The Paris Commune","Bloody Sunday","The Sherman Act","The 1886 Chicago strike"],"a":3,"e":"The demand for an 8-hour working day."},
+  {"q":"Which was the first antitrust law?","o":["The Sherman Act (1890)","The Clayton Act (1914)","The Homestead Act (1862)","The Federal Reserve Act (1913)"],"a":0,"e":"To limit the trusts."},
+  {"q":"What was Theodore Roosevelt's policy called?","o":["\"New Freedom\"","\"Square Deal\"","\"Dollar Diplomacy\"","\"New Deal\""],"a":1,"e":"Wilson — the \"New Freedom\"."}
+ ],
+ "16": [
+  {"q":"Which was the USA's first imperialist war?","o":["The Civil War","The Mexican War","The Spanish–American War (1898)","The First World War"],"a":2,"e":"Puerto Rico, the Philippines and Guam passed to the USA."},
+  {"q":"Who was behind the \"Big Stick\" policy?","o":["Wilson","Taft","Monroe","Theodore Roosevelt"],"a":3,"e":"Taft — \"Dollar Diplomacy\"."},
+  {"q":"When did the Panama Canal open?","o":["1914","1903","1898","1869"],"a":0,"e":"It links the Atlantic and Pacific Oceans."}
+ ],
+ "17": [
+  {"q":"What were military dictators in Latin America called?","o":["Latifundistas","Caudillos","Peons","Conquistadors"],"a":1,"e":"Military coups were frequent."},
+  {"q":"When was slavery abolished in Brazil?","o":["1865","1889","1888","1810"],"a":2,"e":"The last in the Americas; 1889 — a republic."},
+  {"q":"What is an economy specialised in one product called?","o":["Monopoly","Cartel","Urbanisation","Monoculture"],"a":3,"e":"For example, Brazil — coffee, Cuba — sugar."}
+ ],
+ "18": [
+  {"q":"In which years did the Mexican Revolution take place?","o":["1910–1917","1876–1911","1898–1902","1917–1920"],"a":0,"e":"It ended with the Constitution of 1917."},
+  {"q":"Who led the peasant movement in southern Mexico?","o":["Pancho Villa","Emiliano Zapata","Porfirio Díaz","Francisco Madero"],"a":1,"e":"His slogan was \"Land and Liberty!\""},
+  {"q":"Which dictator ruled Mexico in 1876–1911?","o":["Madero","Zapata","Porfirio Díaz","Villa"],"a":2,"e":"He opened the door to foreign capital."}
+ ],
+ "19": [
+  {"q":"When was \"Bloody Sunday\"?","o":["17 October 1905","January 1904","3 June 1907","9 January 1905"],"a":3,"e":"The first Russian Revolution began."},
+  {"q":"Who was behind the 1897 currency reform (the gold rouble)?","o":["S. Witte","P. Stolypin","Nicholas II","Alexander III"],"a":0,"e":"Minister of finance (1892–1903)."},
+  {"q":"Which reform allowed khutors and otrubs to be set up?","o":["Witte's reform","Stolypin's agrarian reform","The 1861 reform","The October Manifesto"],"a":1,"e":"It began in 1906."}
+ ],
+ "20": [
+  {"q":"In which years was the Russo-Japanese War fought?","o":["1894–1895","1877–1878","1904–1905","1914–1918"],"a":2,"e":"It ended with the Treaty of Portsmouth."},
+  {"q":"In which naval battle was Russia's fleet destroyed?","o":["Jutland","Mukden","Port Arthur","Tsushima"],"a":3,"e":"The Baltic Fleet was destroyed."},
+  {"q":"Which territory passed to Japan under the Treaty of Portsmouth?","o":["Southern Sakhalin","Manchuria","Kamchatka","Port Arthur and the Kurils"],"a":0,"e":"Korea also fell under Japanese influence."}
+ ],
+ "21": [
+  {"q":"Which was the only Duma to serve its full term?","o":["The First Duma","The Third Duma (1907–1912)","The Second Duma","The Fourth Duma"],"a":1,"e":"The Octobrists had a majority."},
+  {"q":"When were the people of Turkestan deprived of the right to vote for the Duma?","o":["1905","1906","1907 (the Coup of 3 June)","1912"],"a":2,"e":"The electoral law was changed."},
+  {"q":"On the basis of which document was the State Duma created?","o":["The Sudebnik","Stolypin's decree","The Constitution","The Manifesto of 17 October 1905"],"a":3,"e":"Signed by Nicholas II."}
+ ],
+ "22": [
+  {"q":"When was Austria-Hungary formed?","o":["1867","1848","1871","1908"],"a":0,"e":"A dual monarchy."},
+  {"q":"Who was the emperor of Austria-Hungary?","o":["Wilhelm I","Franz Joseph I","Franz Ferdinand","Charles I"],"a":1,"e":"He reigned from 1848 to 1916."},
+  {"q":"What was the most acute problem in Austria-Hungary?","o":["Lack of colonies","Religious strife","National conflicts","No access to the sea"],"a":2,"e":"The empire was called a \"prison of peoples\"."}
+ ],
+ "23": [
+  {"q":"When were Bosnia and Herzegovina annexed by Austria-Hungary?","o":["1878","1882","1914","1908"],"a":3,"e":"The Bosnian Crisis."},
+  {"q":"Who killed Franz Ferdinand?","o":["Gavrilo Princip","Franz Joseph","Wilhelm II","Puyi"],"a":0,"e":"28 June 1914, Sarajevo."},
+  {"q":"When did Austria-Hungary declare war on Serbia?","o":["28 June 1914","28 July 1914","1 August 1914","1908"],"a":1,"e":"\"28 June — the shot, 28 July — the war\"."}
+ ],
+ "24": [
+  {"q":"When did Italy conquer Libya?","o":["1896","1882","1911–1912","1915"],"a":2,"e":"As a result of the Italo-Turkish War."},
+  {"q":"In which battle was Italy defeated by Ethiopia?","o":["Sedan","Omdurman","Verdun","Adwa (1896)"],"a":3,"e":"Emperor Menelik II won."},
+  {"q":"Which bloc did Italy join in the First World War?","o":["The Entente (1915)","Stayed in the Triple Alliance","Stayed neutral","The Quadruple Alliance"],"a":0,"e":"On the basis of the Treaty of London."}
+ ],
+ "25": [
+  {"q":"What were the Balkans called?","o":["\"Prison of peoples\"","\"Powder keg of Europe\"","\"Sick man of Europe\"","\"The empire on which the sun never sets\""],"a":1,"e":"The place where the great powers' interests clashed."},
+  {"q":"Who was defeated in the First Balkan War?","o":["Serbia","Bulgaria","Turkey","Greece"],"a":2,"e":"Turkey lost almost all its lands in Europe."},
+  {"q":"Who was defeated in the Second Balkan War?","o":["Turkey","Serbia","Romania","Bulgaria"],"a":3,"e":"\"2nd war — everyone against Bulgaria\"."}
+ ],
+ "26": [
+  {"q":"When was the Japanese Constitution adopted?","o":["1889","1868","1872","1910"],"a":0,"e":"On the Prussian model."},
+  {"q":"Which island passed to Japan after the Sino-Japanese War?","o":["Sakhalin","Taiwan","Hainan","Okinawa"],"a":1,"e":"The Treaty of Shimonoseki (1895)."},
+  {"q":"When was Korea annexed by Japan?","o":["1895","1905","1910","1902"],"a":2,"e":"\"China ('95) → Russia ('05) → Korea ('10)\"."}
+ ],
+ "27": [
+  {"q":"What is the \"Boxer\" rebellion called?","o":["Taiping","Xinhai","Wuchang","Yihetuan"],"a":3,"e":"1899–1901."},
+  {"q":"When was the \"Hundred Days' Reform\"?","o":["1898","1911","1901","1895"],"a":0,"e":"Initiated by Kang Youwei."},
+  {"q":"How many powers' troops crushed the Yihetuan Rebellion?","o":["3","8","5","12"],"a":1,"e":"Beijing was taken in 1900."}
+ ],
+ "28": [
+  {"q":"When did the Xinhai Revolution take place?","o":["1905","1898","1911","1919"],"a":2,"e":"The Qing dynasty was overthrown."},
+  {"q":"When was the Republic of China proclaimed?","o":["10 October 1911","February 1912","1916","1 January 1912"],"a":3,"e":"In Nanjing, with Sun Yat-sen as provisional president."},
+  {"q":"Who wrote the \"Three Principles of the People\"?","o":["Sun Yat-sen","Yuan Shikai","Kang Youwei","Puyi"],"a":0,"e":"Nationalism, democracy, the people's livelihood."}
+ ],
+ "29": [
+  {"q":"When was the Indian National Congress founded?","o":["1857","1885","1905","1906"],"a":1,"e":"A moderate organisation at first."},
+  {"q":"What was the movement to boycott British goods called?","o":["Swaraj","Home Rule","Swadeshi","Satyagraha"],"a":2,"e":"Swaraj — self-rule."},
+  {"q":"Who led the INC's radical wing?","o":["Gokhale","Curzon","Gandhi","Bal Gangadhar Tilak"],"a":3,"e":"Jailed in 1908."}
+ ],
+ "30": [
+  {"q":"In which years did the Iranian Revolution take place?","o":["1905–1911","1891–1892","1917–1921","1856–1857"],"a":0,"e":"Crushed in 1911."},
+  {"q":"When were the Majlis and a Constitution established in Iran?","o":["1905","1906","1907","1909"],"a":1,"e":"Under Shah Mozaffar ad-Din."},
+  {"q":"Under the 1907 agreement, whose influence covered northern Iran?","o":["Britain's","Turkey's","Russia's","Germany's"],"a":2,"e":"The south was under British influence."}
+ ],
+ "31": [
+  {"q":"What is the border between Afghanistan and British India called?","o":["The Wakhan Corridor","The Pamir border","The Curzon Line","The Durand Line"],"a":3,"e":"Drawn in 1893."},
+  {"q":"Which Afghan ruler was nicknamed the \"Iron Amir\"?","o":["Abdur Rahman Khan","Habibullah Khan","Amanullah Khan","Ahmad Shah"],"a":0,"e":"He ruled from 1880 to 1901."},
+  {"q":"When did Afghanistan win independence?","o":["1893","1919","1880","1901"],"a":1,"e":"Under Amanullah Khan."}
+ ],
+ "32": [
+  {"q":"When was the Ottoman state's first Constitution adopted?","o":["1908","1878","1876","1839"],"a":2,"e":"On Midhat Pasha's initiative."},
+  {"q":"What was the Young Turks' organisation called?","o":["\"Young Ottomans\"","\"Tanzimat\"","\"Muslim League\"","\"Committee of Union and Progress\""],"a":3,"e":"It carried out a revolution in 1908."},
+  {"q":"When did Abdul Hamid II suspend the Constitution?","o":["1878","1876","1908","1909"],"a":0,"e":"The istibdad (despotism) regime was set up."}
+ ],
+ "33": [
+  {"q":"When did the Suez Canal open?","o":["1882","1869","1875","1914"],"a":1,"e":"Built by the French engineer Lesseps."},
+  {"q":"What was the anti-colonial uprising in Sudan called?","o":["The Yihetuan Rebellion","The Sepoy Mutiny","The Mahdist uprising","The Urabi revolt"],"a":2,"e":"Led by Muhammad Ahmad (the Mahdi)."},
+  {"q":"When did Morocco become a French protectorate?","o":["1881","1830","1905","1912"],"a":3,"e":"After two crises with Germany."}
+ ],
+ "34": [
+  {"q":"Which African states were still independent in the early 20th century?","o":["Ethiopia and Liberia","Egypt and Sudan","Algeria and Tunisia","Congo and Angola"],"a":0,"e":"\"E-L\"."},
+  {"q":"Which conference set the rules for dividing Africa?","o":["The Congress of Vienna","The Berlin Conference (1884–1885)","The Paris Conference","The Versailles Conference"],"a":1,"e":"14 states took part."},
+  {"q":"Which Ethiopian emperor defeated Italy at Adwa?","o":["Tewodros II","Kassa","Menelik II","Haile Selassie"],"a":2,"e":"In 1896."}
+ ],
+ "35": [
+  {"q":"Which event served as the pretext for the First World War?","o":["The Battle of the Marne","The Bosnian Crisis","The Moroccan Crisis","The Sarajevo assassination"],"a":3,"e":"28 June 1914."},
+  {"q":"What was Germany's plan for a quick war called?","o":["\"The Schlieffen Plan\"","\"Operation Barbarossa\"","\"Weltpolitik\"","\"Kulturkampf\""],"a":0,"e":"Blitzkrieg — \"lightning war\"."},
+  {"q":"Which battle wrecked the blitzkrieg?","o":["Verdun","The Marne (1914)","The Somme","Sedan"],"a":1,"e":"The war became a positional war."}
+ ],
+ "36": [
+  {"q":"In which battle were tanks first used?","o":["Verdun","The Marne","The Somme (1916)","Ypres"],"a":2,"e":"Used by the British."},
+  {"q":"When did the USA enter the First World War?","o":["August 1914","May 1915","March 1918","April 1917"],"a":3,"e":"Because of Germany's unrestricted submarine warfare."},
+  {"q":"Which treaty took Russia out of the war?","o":["The Treaty of Brest-Litovsk (1918)","The Treaty of Portsmouth","The Treaty of Versailles","The Armistice of Compiègne"],"a":0,"e":"In March 1918."}
+ ],
+ "37": [
+  {"q":"When did the First World War end?","o":["28 June 1919","11 November 1918","April 1917","March 1918"],"a":1,"e":"The armistice was signed in the Forest of Compiègne."},
+  {"q":"To what size did the Treaty of Versailles limit the German army?","o":["500,000","1 million","100,000","50,000"],"a":2,"e":"A navy, air force and tanks were banned."},
+  {"q":"Which international organisation was founded after the First World War?","o":["The UN","NATO","The Entente","The League of Nations"],"a":3,"e":"In 1919–1920."}
+ ],
+ "38": [
+  {"q":"Who invented the telephone?","o":["Alexander Bell (1876)","Thomas Edison","Alexander Popov","Marconi"],"a":0,"e":"\"Bell — the telephone bell\"."},
+  {"q":"Who made the first controlled aeroplane flight?","o":["The Lumière brothers","The Wright brothers","Daimler and Benz","Henry Ford"],"a":1,"e":"In 1903."},
+  {"q":"Who introduced the assembly line?","o":["Rockefeller","Edison","Henry Ford","Rudolf Diesel"],"a":2,"e":"In 1913."}
+ ],
+ "39": [
+  {"q":"Who created the theory of relativity?","o":["Max Planck","Rutherford","Thomson","Albert Einstein"],"a":3,"e":"In 1905."},
+  {"q":"Which scientists discovered radium and polonium?","o":["Marie and Pierre Curie","Röntgen and Becquerel","Pasteur and Koch","Planck and Einstein"],"a":0,"e":"Marie won the Nobel Prize twice."},
+  {"q":"Who created the periodic table of chemical elements?","o":["Darwin","D. Mendeleev (1869)","Pavlov","Mendel"],"a":1,"e":"In 1869."}
+ ],
+ "40": [
+  {"q":"Who founded Cubism?","o":["Claude Monet","Van Gogh","Pablo Picasso","Kandinsky"],"a":2,"e":"A movement of Modernism."},
+  {"q":"Who was one of the founders of Impressionism?","o":["Picasso","Rodin","Cézanne","Claude Monet"],"a":3,"e":"The painting Impression, Sunrise."},
+  {"q":"Who held the first film screening?","o":["The Lumière brothers (1895)","The Wright brothers","Edison and Bell","Charlie Chaplin"],"a":0,"e":"In Paris."}
+ ],
+ "41": [
+  {"q":"Who wrote the novel War and Peace?","o":["Dostoevsky","Leo Tolstoy","Chekhov","Gorky"],"a":1,"e":"Anna Karenina is also his work."},
+  {"q":"Which writer won Asia's first Nobel Prize?","o":["Lu Xun","Kipling","Rabindranath Tagore","Ibsen"],"a":2,"e":"In 1913."},
+  {"q":"Who wrote The Adventures of Tom Sawyer?","o":["Jack London","Jules Verne","H. G. Wells","Mark Twain"],"a":3,"e":"An American writer."}
+ ]
+}}
