@@ -1,0 +1,222 @@
+{"topics": {
+ "1": [
+  {"q":"In which centuries did the \"Great Migration of Peoples\" take place?","o":["1st–3rd centuries","4th–6th centuries","7th–9th centuries","10th–12th centuries"],"a":1,"e":"The Great Migration took place in the 4th–6th centuries and was started by the Huns."},
+  {"q":"Which event is considered the start of the Middle Ages?","o":["The division of the Roman Empire (395)","The founding of the Frankish state (486)","The fall of the Western Roman Empire (476)","The coronation of Charlemagne (800)"],"a":2,"e":"In 476 the Western Roman Empire fell — the start of the Middle Ages."},
+  {"q":"What was the leader of the Germanic nobles (later a king) called?","o":["Konung","Lord","Vassal","Duke"],"a":0,"e":"The konung — the leader of the Germanic nobles, who later became a king."}
+ ],
+ "2": [
+  {"q":"Who founded the Frankish state, and when?","o":["Charlemagne, 800","Charles Martel, 732","Otto I, 962","Clovis, 486"],"a":3,"e":"In 486 King Clovis conquered the last Roman territory in Gaul and founded the Frankish state."},
+  {"q":"What was the land a lord gave his vassal for military service called?","o":["Benefice","Domain","Iqta","Kharaj"],"a":0,"e":"A benefice — a landed estate given in return for service."},
+  {"q":"What did Clovis gain by adopting Christianity?","o":["An alliance with the Arabs","The support of the Church and the Roman-Gallic nobility","The Byzantine throne","Freedom from taxes"],"a":1,"e":"Adopting Christianity won him the support of the Church and the Roman-Gallic nobility."}
+ ],
+ "3": [
+  {"q":"When did Charlemagne receive the imperial crown?","o":["768","843","800","814"],"a":2,"e":"In December 800 Pope Leo III crowned Charles with the imperial crown."},
+  {"q":"What was the result of the Treaty of Verdun in 843?","o":["The Frankish Empire was split into three kingdoms","Charles became emperor","The Saxons were subdued","Spain was annexed"],"a":0,"e":"The Treaty of Verdun split the empire in three — later France, Germany and Italy emerged."},
+  {"q":"What does the word \"knight\" (Ritter) mean?","o":["Swordsman","Noble","Foot soldier","Horseman"],"a":3,"e":"German \"Ritter\" means horseman."}
+ ],
+ "4": [
+  {"q":"When did the Roman legions leave Britain?","o":["395","407","476","871"],"a":1,"e":"In 407 the Roman legions returned to Italy."},
+  {"q":"What does the name \"England\" mean?","o":["\"Land of islands\"","\"Land of the Saxons\"","\"Land of the Angles\"","\"Land of the Britons\""],"a":2,"e":"England — \"the land of the Angles\"; the Angles, Saxons and Jutes invaded in the 5th century."},
+  {"q":"Which English king fought the Danes and created an army, a fleet and a law code?","o":["Alfred","Arthur","Ambrosius Aurelianus","William"],"a":0,"e":"King Alfred (871–900) fought the Danes (Northmen)."}
+ ],
+ "5": [
+  {"q":"When was the Kingdom of Germany formed?","o":["843","962","955","919"],"a":3,"e":"In 919 Henry, Duke of Saxony, was elected king."},
+  {"q":"Whom did Otto I defeat on the River Lech in 955?","o":["The Hungarians","The Arabs","The Danes","The Saxons"],"a":0,"e":"In 955 the Hungarians were defeated on the River Lech in Bavaria."},
+  {"q":"In which years did the Holy Roman Empire exist?","o":["800–843","476–1453","962–1806","919–1453"],"a":2,"e":"Otto I became emperor in 962; the empire lasted until 1806."}
+ ],
+ "6": [
+  {"q":"Which city was the capital of Byzantium?","o":["Rome","Athens","Constantinople","Ravenna"],"a":2,"e":"The capital of Byzantium (Eastern Rome) was Constantinople."},
+  {"q":"Under which emperor did Byzantium reach the height of its power?","o":["Justinian I","Theodosius","Alexios I","Michael VIII"],"a":0,"e":"Under Justinian I (527–565) Byzantium reached the height of its power."},
+  {"q":"What was Byzantium's most trusted international currency for centuries called?","o":["Qian","Dinar","Florin","Nomisma"],"a":3,"e":"The nomisma — the Byzantine gold coin."}
+ ],
+ "7": [
+  {"q":"Which peoples belong to the Western Slavs?","o":["Russians, Ukrainians, Belarusians","Czechs, Poles, Slovaks","Serbs, Croats, Bulgarians","Lithuanians, Latvians, Estonians"],"a":1,"e":"The Western Slavs — Czechs, Poles, Slovaks (\"CPS\")."},
+  {"q":"Who founded the Bulgarian Tsardom?","o":["Simeon","Oleg","Asparukh","Vladimir"],"a":2,"e":"Asparukh (681–701), khan of the Turkic Bulgars, founded the Bulgarian Tsardom."},
+  {"q":"Under whom did the Bulgarian Tsardom reach its peak?","o":["Simeon (893–927)","Asparukh (681–701)","Justinian I","Yaroslav the Wise"],"a":0,"e":"Bulgaria flourished under Simeon."}
+ ],
+ "8": [
+  {"q":"Who founded Kievan Rus, and when?","o":["Vladimir, 988","Igor, 945","Yaroslav, 11th century","Oleg, 882"],"a":3,"e":"In 882 Prince Oleg took Kiev and founded Kievan Rus."},
+  {"q":"When was Christianity adopted as the state religion of Kievan Rus?","o":["882","988","945","1054"],"a":1,"e":"In 988, under Prince Vladimir, Christianity was introduced."},
+  {"q":"What was the people's assembly of the Eastern Slavs that decided important matters called?","o":["Veche","Druzhina","Diet","Kurultai"],"a":0,"e":"The veche — the people's assembly; the druzhina — a prince's military retinue."}
+ ],
+ "9": [
+  {"q":"Which subjects made up the trivium?","o":["Arithmetic, geometry, music","Grammar, dialectic, rhetoric","Theology, law, medicine","Astronomy, geography, history"],"a":1,"e":"The trivium — grammar, dialectic, rhetoric; the quadrivium — arithmetic, geometry, music, astronomy."},
+  {"q":"Who was the famous scholar at Charlemagne's palace academy?","o":["Gerbert","Robert de Sorbon","Dante","Alcuin"],"a":3,"e":"The scholar Alcuin taught at Charlemagne's palace academy."},
+  {"q":"When was the University of Constantinople opened?","o":["In the early 9th century","In the 12th century","In the mid-11th century","In the 6th century"],"a":2,"e":"In the mid-11th century a university with faculties of law and philosophy was opened."}
+ ],
+ "10": [
+  {"q":"When and where was Muhammad (peace be upon him) born?","o":["570, Mecca","622, Medina","610, Mecca","630, Yemen"],"a":0,"e":"Muhammad (peace be upon him) was born in Mecca in 570."},
+  {"q":"In which year does the Hijri calendar begin?","o":["570","610","630","622"],"a":3,"e":"In 622 came the Hijra from Mecca to Medina — the Hijri calendar starts from it."},
+  {"q":"What does the word \"Qur'an\" mean?","o":["Obedience","Recitation","Revelation","Submission"],"a":1,"e":"Qur'an — Arabic for \"recitation\"; Islam — \"submission, obedience\"."}
+ ],
+ "11": [
+  {"q":"When was the Battle of Poitiers, and who won it?","o":["711, Tariq","1356, the English","732, Charles Martel","756, the Arabs"],"a":2,"e":"At the Battle of Poitiers in 732 Charles Martel defeated the Arabs and ended their advance into Europe."},
+  {"q":"Which city was the capital of the Abbasid dynasty?","o":["Damascus","Córdoba","Mecca","Baghdad"],"a":3,"e":"The Umayyad capital was Damascus; the Abbasid capital was Baghdad."},
+  {"q":"Who ended the Arab Caliphate, and when?","o":["Hulagu, 1258","Genghis Khan, 1206","Saladin, 1187","Batu, 1240"],"a":0,"e":"In 1258 the Mongol khan Hulagu took Baghdad and ended the caliphate."}
+ ],
+ "12": [
+  {"q":"Who founded the Gupta dynasty?","o":["Ashoka","Chandragupta I","Qutb ud-Din Aibak","Bahlul Lodi"],"a":1,"e":"Chandragupta I (320–340) founded the Gupta dynasty in the Ganges valley."},
+  {"q":"When did the Gupta Empire flourish?","o":["In the late 4th century","In the 7th century","In the 2nd century","In the 10th century"],"a":0,"e":"In the late 4th century the Gupta Empire flourished — the \"golden age\" of Indian culture."},
+  {"q":"Whose attacks weakened the Gupta Empire?","o":["The Arabs'","The Mongols'","The Turks' and Afghans'","The Hephthalites' (White Huns)"],"a":3,"e":"In the 5th–6th centuries the Gupta Empire broke up as a result of Hephthalite attacks."}
+ ],
+ "13": [
+  {"q":"Which Chinese dynasty built the Grand Canal?","o":["Tang","Song","Sui","Ming"],"a":2,"e":"The Sui dynasty (589–618) built the Grand Canal to link the south and north."},
+  {"q":"Who founded the Tang dynasty?","o":["Li Yuan","Zhu Yuanzhang","Kublai","Qin Shi Huang"],"a":0,"e":"In 618 Li Yuan seized the throne and founded the Tang dynasty."},
+  {"q":"Find the correct order of Chinese dynasties.","o":["Tang → Sui → Yuan → Song → Ming","Sui → Song → Tang → Ming → Yuan","Ming → Yuan → Song → Tang → Sui","Sui → Tang → Song → Yuan → Ming"],"a":3,"e":"\"S-T-S-Y-M\": Sui → Tang → Song → Yuan → Ming."}
+ ],
+ "14": [
+  {"q":"Where and when was the \"Bayt al-Hikma\" founded?","o":["In Damascus, in the 7th century","In Baghdad, in the early 9th century","In Córdoba, in the 10th century","In Samarkand, in the 15th century"],"a":1,"e":"The \"Bayt al-Hikma\" (\"House of Wisdom\") was founded in Baghdad in the early 9th century."},
+  {"q":"Whose works did European medicine rely on until the mid-17th century?","o":["Al-Khwarizmi and al-Farghani","Alcuin and Gerbert","Ibn Sina and al-Razi","Marco Polo and Dante"],"a":2,"e":"The works of Abu Ali ibn Sina and Abu Bakr al-Razi were used in European medicine."},
+  {"q":"Which masterpiece of Arab architecture is in Granada?","o":["The Alhambra palace","Hagia Sophia","Notre-Dame Cathedral","The Qutb Minar"],"a":0,"e":"The Alhambra palace in Granada and the Great Mosque of Córdoba are masterpieces of Arab architecture."}
+ ],
+ "15": [
+  {"q":"Which centuries make up the High Middle Ages?","o":["5th–10th centuries","11th–15th centuries","16th–18th centuries","4th–6th centuries"],"a":1,"e":"The 11th–15th centuries — the High Middle Ages."},
+  {"q":"Which were the first medieval towns of Europe?","o":["Moscow, Novgorod, Kiev","London, Oxford, Cambridge","Cologne, Lübeck, Hamburg","Venice, Genoa, Florence, Marseille"],"a":3,"e":"In the 9th–10th centuries the first towns appeared in Italy and southern France."},
+  {"q":"What was the building where the town council met called?","o":["Town hall","Commune","Trading post","Diet"],"a":0,"e":"The town hall — the town council building; a commune — a self-governing town."}
+ ],
+ "16": [
+  {"q":"What is the correct order of ranks in a guild (bottom to top)?","o":["Master → journeyman → apprentice","Journeyman → apprentice → master","Apprentice → journeyman → master","Apprentice → master → journeyman"],"a":2,"e":"\"A-J-M\": apprentice → journeyman → master."},
+  {"q":"What was the trade league of German towns in northern Europe called?","o":["The Lombard League","The Hanseatic League","A commune","A fair"],"a":1,"e":"The Hanseatic League (Hansa) — a trade league of German towns."},
+  {"q":"Which Venetian merchant reached the court of the Mongol khan Kublai?","o":["Marco Polo","Gutenberg","Piri Reis","Robert de Sorbon"],"a":0,"e":"Marco Polo wrote a book about his travels of 1271–1295."}
+ ],
+ "17": [
+  {"q":"What was Samarkand called?","o":["\"Mother of sciences\"","\"Pearl of the English crown\"","\"Gate of the gods\"","\"Sayqali ruyi zamin\""],"a":3,"e":"Samarkand — \"Sayqali ruyi zamin\" (the polished face of the earth)."},
+  {"q":"What were the large Chinese ships holding 600–700 people called?","o":["Triremes","Junks","Caravels","Galleys"],"a":1,"e":"Junks — the large ships of the Chinese."},
+  {"q":"When did medieval cities arise and grow in China?","o":["In the 9th–13th centuries","In the 5th–7th centuries","In the 15th–16th centuries","In the 2nd–4th centuries"],"a":0,"e":"China's medieval cities developed in the 9th–13th centuries."}
+ ],
+ "18": [
+  {"q":"When were the Papal States created?","o":["1054","800","756","1198"],"a":2,"e":"With the Frankish king's support, the Papal States were created in Italy in 756."},
+  {"q":"What was a certificate forgiving sins called?","o":["Interdict","Inquisition","Auto-da-fé","Indulgence"],"a":3,"e":"An indulgence (Latin \"pardon\") — a certificate forgiving sins."},
+  {"q":"What was the church court against heretics called?","o":["The Inquisition","The interdict","The diet","The tithe"],"a":0,"e":"The Inquisition (Latin \"investigation\") — the church court against heretics."}
+ ],
+ "19": [
+  {"q":"In which years did the Crusades take place?","o":["1095–1204","1096–1270","1187–1291","1066–1215"],"a":1,"e":"The Crusades took place in 1096–1270 (8 in all)."},
+  {"q":"Who called for a crusade in 1095, and where?","o":["Innocent III, in Rome","Boniface VIII, in Avignon","Leo III, in Aachen","Urban II, at Clermont"],"a":3,"e":"Pope Urban II made the call in the town of Clermont in southern France."},
+  {"q":"Which of these was NOT a cause of the Crusades?","o":["Feudal lords seeking new land and wealth","Italian merchants wanting to take over eastern trade","An Arab campaign into Europe","The Church wanting to extend its influence"],"a":2,"e":"The Arab advance into Europe was stopped in 732; the causes of the Crusades were the interests of lords, peasants, merchants and the Church."}
+ ],
+ "20": [
+  {"q":"When was Jerusalem taken as a result of the First Crusade?","o":["1099","1096","1187","1204"],"a":0,"e":"The First Crusade (1096–1099) captured Jerusalem."},
+  {"q":"Which Egyptian sultan retook Jerusalem from the crusaders?","o":["Alp Arslan","Mehmed II","Bayezid I","Saladin (Salah ad-Din al-Ayyubi)"],"a":3,"e":"In 1187 Saladin retook Jerusalem."},
+  {"q":"Which king was nicknamed \"the Lionheart\"?","o":["King Philip II of France","King Richard I of England","Emperor Frederick I of Germany","King Louis IX of France"],"a":1,"e":"King Richard I the Lionheart of England took part in the Third Crusade."}
+ ],
+ "21": [
+  {"q":"Which city did the Fourth Crusade sack?","o":["Jerusalem","Venice","Constantinople","Damascus"],"a":2,"e":"In 1204 the crusaders sacked Christian Constantinople."},
+  {"q":"In which years did the Latin Empire exist?","o":["1204–1261","1096–1099","1189–1192","1269–1270"],"a":0,"e":"The Latin Empire existed in 1204–1261."},
+  {"q":"Who retook Constantinople in 1261 and restored Byzantium?","o":["Alexios I","Justinian I","Mehmed II","Michael VIII Palaiologos"],"a":3,"e":"The Nicaean emperor Michael VIII Palaiologos entered Constantinople on 15 August 1261."}
+ ],
+ "22": [
+  {"q":"What is a domain?","o":["The town council building","The personal landed estate of a king or feudal lord","A church tax","Land given for military service"],"a":1,"e":"Domain (Latin \"property\") — the landed estates of the king, dukes, counts and barons."},
+  {"q":"What was the French king's original domain?","o":["From Paris to Orléans","From Marseille to Toulouse","From Normandy to Aquitaine","From Reims to Rouen"],"a":0,"e":"The king ruled the land from the castle of Eu in the north, through Paris, to Orléans in the south."},
+  {"q":"Which province was called \"the pearl of the English crown\"?","o":["Aquitaine","Flanders","Champagne","Normandy"],"a":3,"e":"Philip II Augustus won back Normandy in the early 13th century."}
+ ],
+ "23": [
+  {"q":"When was the Estates-General first summoned in France?","o":["1265","1309","1302","1337"],"a":2,"e":"Philip IV summoned representatives of the three estates in 1302."},
+  {"q":"Which three estates made up the Estates-General?","o":["Clergy, nobility, townspeople","King, barons, knights","Peasants, craftsmen, merchants","Dukes, counts, barons"],"a":0,"e":"The Estates-General — an assembly of representatives of the clergy, nobility and townspeople."},
+  {"q":"Which years does the \"Avignon Captivity of the Popes\" cover?","o":["1285–1314","1302–1307","1337–1453","1309–1377"],"a":3,"e":"In 1309–1377 the papal residence was in Avignon and the popes depended on the French king."}
+ ],
+ "24": [
+  {"q":"In which years was the Hundred Years' War fought?","o":["1337–1453","1300–1400","1346–1356","1455–1485"],"a":0,"e":"The Hundred Years' War actually lasted 116 years: 1337–1453."},
+  {"q":"Between which states was the Hundred Years' War fought?","o":["France and Germany","England and France","England and Spain","France and Italy"],"a":1,"e":"The Hundred Years' War was fought between England and France."},
+  {"q":"When was the Battle of Crécy?","o":["1340","1356","1337","1346"],"a":3,"e":"At the Battle of Crécy in 1346 the French knights were defeated by English archers."}
+ ],
+ "25": [
+  {"q":"Who was called \"the Maid of Orléans\"?","o":["Guinevere","Olga","Joan of Arc","Princess Isabella"],"a":2,"e":"Joan of Arc broke the siege of Orléans in 1429 and earned the name \"the Maid of Orléans\"."},
+  {"q":"What is the peasant uprising of 1358 in France called?","o":["The Jacquerie","Wat Tyler's Rebellion","The Red Turbans","The Lombard League"],"a":0,"e":"The Jacquerie — named after \"Jacques Bonhomme\" (Jack the simpleton)."},
+  {"q":"When and where was Joan of Arc burned?","o":["1429, in Orléans","1453, in Paris","1420, in Reims","30 May 1431, in Rouen"],"a":3,"e":"By order of a church court Joan of Arc was burned in the square of Rouen on 30 May 1431."}
+ ],
+ "26": [
+  {"q":"Who conquered England in 1066?","o":["The King of Denmark","William, Duke of Normandy","King Philip II of France","Alfred"],"a":1,"e":"At the Battle of Hastings in 1066 William, Duke of Normandy, defeated the Anglo-Saxons."},
+  {"q":"When was the \"Great Charter of Liberties\" adopted?","o":["1066","1086","1215","1265"],"a":2,"e":"In 1215 the barons forced John Lackland to sign the charter."},
+  {"q":"When was England's first parliament summoned?","o":["1265","1215","1302","1381"],"a":0,"e":"In 1265 the first parliament was summoned: barons, clergy, knights and town representatives."}
+ ],
+ "27": [
+  {"q":"Who led the 1381 rebellion in England?","o":["John Ball","Richard II","Henry Tudor","Wat Tyler"],"a":3,"e":"Wat Tyler's Rebellion (1381) began because of a heavy poll tax; John Ball was the priest who also led it."},
+  {"q":"Which dynasties fought in the Wars of the Roses?","o":["Capetians and Valois","Lancasters and Yorks","Tudors and Normans","Hohenstaufens and Carolingians"],"a":1,"e":"The Lancasters had a red rose on their arms, the Yorks a white one."},
+  {"q":"Who founded the Tudor dynasty?","o":["Henry VII","Henry II","Richard II","Edward III"],"a":0,"e":"Henry VII Tudor (1485–1509), who won the Battle of Bosworth in 1485."}
+ ],
+ "28": [
+  {"q":"Which emperor was nicknamed \"Barbarossa\"?","o":["Otto I","Charles Martel","Frederick I","Henry I"],"a":2,"e":"Frederick I Barbarossa (1152–1190): \"barba\" — beard, \"rossa\" — red."},
+  {"q":"What was the result of the Battle of Legnano in 1176?","o":["The Lombard League defeated the emperor's knights","The emperor destroyed Milan","The emperor fully subdued Italy","Germany became centralised"],"a":0,"e":"After the Lombard League's victory Frederick had to grant the cities the rights of communes."},
+  {"q":"Who elected the German emperor?","o":["The popes","The people's assembly","Town councils","The Electors"],"a":3,"e":"The Electors — the princes who chose the emperor."}
+ ],
+ "29": [
+  {"q":"When was the Lyubech Congress?","o":["1147","1097","1136","988"],"a":1,"e":"In 1097 the first congress of princes was held on Vladimir Monomakh's initiative."},
+  {"q":"Who founded Moscow, and when?","o":["Ivan Kalita, 1325","Alexander Nevsky, 1240","Yuri Dolgoruky, 1147","Oleg, 882"],"a":2,"e":"The settlement of Kuchkovo, founded by Yuri Dolgoruky in 1147, later became Moscow."},
+  {"q":"Who held power in Novgorod?","o":["The veche (people's assembly)","The prince","The metropolitan","The Mongol khan"],"a":0,"e":"In the Novgorod Republic power lay with the veche, which invited the prince."}
+ ],
+ "30": [
+  {"q":"When did Batu take Kiev?","o":["1223","1237","1242","1240"],"a":3,"e":"In 1240 Kiev was taken by the Mongols."},
+  {"q":"Whom did Alexander Nevsky defeat at the Battle of the Neva (1240)?","o":["The Swedes","The German knights","The Mongols","The Poles"],"a":0,"e":"On 15 July 1240 the Swedes were defeated on the bank of the Neva — hence the name \"Nevsky\"."},
+  {"q":"When and against whom was the \"Battle on the Ice\"?","o":["1240, against the Swedes","1380, against Mamai","1242, against the German knights","1223, against the Mongols"],"a":2,"e":"In April 1242, on Lake Peipus, the knights of the Livonian Order were routed."}
+ ],
+ "31": [
+  {"q":"When was the Battle of Kulikovo, and who won it?","o":["1378, Dmitry Donskoy","1380, Dmitry Donskoy","1395, Amir Temur","1480, Ivan III"],"a":1,"e":"In September 1380 Dmitry Ivanovich defeated Mamai's army and became known as \"Donskoy\"."},
+  {"q":"Which prince's name is linked with the rise of Moscow?","o":["Yuri Dolgoruky","Vladimir Monomakh","Alexander Nevsky","Ivan Kalita"],"a":3,"e":"Under Ivan Kalita (1325–1340) the struggle was settled in Moscow's favour."},
+  {"q":"When did the Russian lands stop paying tribute to the Golden Horde?","o":["1480","1380","1395","1453"],"a":0,"e":"In 1480, under Ivan III, the payment of tribute stopped (the \"Great Stand on the Ugra River\")."}
+ ],
+ "32": [
+  {"q":"Who invented the printing press, and when?","o":["Marco Polo, 1295","Robert de Sorbon, 12th century","Gutenberg, 1445","Dante, 14th century"],"a":2,"e":"In 1445 the German Johannes Gutenberg invented the printing press."},
+  {"q":"From when did universities begin to open in Europe?","o":["From the 9th century","From the 12th century","From the 15th century","From the 7th century"],"a":1,"e":"From the 12th century universities opened in large towns: Bologna, Paris, Oxford, Cambridge."},
+  {"q":"Whose name does the University of Paris (the Sorbonne) bear?","o":["Robert de Sorbon","Alcuin","Philip IV","Charlemagne"],"a":0,"e":"The founder of the Sorbonne was Robert de Sorbon."}
+ ],
+ "33": [
+  {"q":"When and where did the Gothic style appear?","o":["In the 10th century, in Italy","In the 11th century, in Germany","In the 14th century, in England","In the mid-12th century, in northern France"],"a":3,"e":"The Gothic style appeared in northern France in the mid-12th century."},
+  {"q":"What is a picture made of coloured glass called?","o":["Miniature","Stained glass","Mosaic","Icon"],"a":1,"e":"Stained glass — coloured-glass pictures in the large windows of Gothic cathedrals."},
+  {"q":"Who wrote \"The Divine Comedy\"?","o":["Dante Alighieri","Gutenberg","Alcuin","Marco Polo"],"a":0,"e":"In the early 14th century the Italian poet Dante Alighieri wrote \"The Divine Comedy\"."}
+ ],
+ "34": [
+  {"q":"In which years did the Seljuk state exist?","o":["1299–1922","1206–1526","1038–1308","960–1279"],"a":2,"e":"The Seljuk state existed from 1038 to 1308."},
+  {"q":"Which Seljuk sultan defeated Byzantium at the Battle of Manzikert in 1071?","o":["Alp Arslan","Tughril Beg","Malik Shah","Sanjar"],"a":0,"e":"After Alp Arslan's victory the Turks began to settle widely in Asia Minor."},
+  {"q":"Which Seljuk vizier wrote the \"Siyasatnama\"?","o":["Hulagu","Tariq","Osman","Nizam al-Mulk"],"a":3,"e":"Nizam al-Mulk — the famous Seljuk vizier, author of the \"Siyasatnama\"."}
+ ],
+ "35": [
+  {"q":"Who founded the Ottoman state?","o":["Mehmed II","Osman","Bayezid I","Alp Arslan"],"a":1,"e":"Osman (1299–1326) — founder of the dynasty; the state is named after him."},
+  {"q":"Which Ottoman sultan was nicknamed \"Yildirim\"?","o":["Mehmed II","Osman","Bayezid I","Suleiman"],"a":2,"e":"Bayezid I was called \"Yildirim\" (thunderbolt) for his rapid victories."},
+  {"q":"Which sultan took Constantinople and named it Istanbul, and when?","o":["Mehmed II, 1453","Bayezid I, 1402","Osman, 1299","Alp Arslan, 1071"],"a":0,"e":"Mehmed II the Conqueror took Constantinople in May 1453."}
+ ],
+ "36": [
+  {"q":"When was Temujin proclaimed Genghis Khan?","o":["1155","1211","1227","1206"],"a":3,"e":"In 1206, at the kurultai on the Onon River, Temujin was proclaimed Genghis Khan."},
+  {"q":"What was Genghis Khan's law code called?","o":["The \"Siyasatnama\"","The \"Yasa\"","The \"Yarlyk\"","The \"Charter\""],"a":1,"e":"The \"Yasa\" — Genghis Khan's law code."},
+  {"q":"What was the traditional religion of the Mongols?","o":["Buddhism","Islam","Shamanism","Zoroastrianism"],"a":2,"e":"The Mongols believed in evil and good spirits — shamanism."}
+ ],
+ "37": [
+  {"q":"Who founded the Golden Horde?","o":["Batu Khan","Genghis Khan","Uzbek Khan","Hulagu"],"a":0,"e":"The Golden Horde (Ulus of Jochi) was founded by Batu Khan."},
+  {"q":"Which city was the capital of the Golden Horde?","o":["Karakorum","Khanbaliq","Moscow","Sarai"],"a":3,"e":"The capital of the Golden Horde was Sarai (Sarai-Batu) on the Volga."},
+  {"q":"Under whom did Islam become the state religion of the Golden Horde?","o":["Batu Khan","Uzbek Khan","Tokhtamysh","Mamai"],"a":1,"e":"Under Uzbek Khan (1312–1342) Islam became the state religion and the Golden Horde flourished."}
+ ],
+ "38": [
+  {"q":"In which years did the Yuan dynasty rule?","o":["960–1279","1368–1644","618–907","1279–1368"],"a":3,"e":"The Mongols fully subdued China in 1279 and founded the Yuan dynasty; it was overthrown in 1368."},
+  {"q":"Who founded the Ming dynasty, and when?","o":["Kublai, 1279","Li Yuan, 618","Zhu Yuanzhang, 1368","Qin Shi Huang, 221 BC"],"a":2,"e":"The Ming dynasty was founded by Zhu Yuanzhang in 1368."},
+  {"q":"Which European held a high post at Kublai's court?","o":["Marco Polo","Gutenberg","Robert de Sorbon","Piri Reis"],"a":0,"e":"The Venetian Marco Polo served at Kublai's court."}
+ ],
+ "39": [
+  {"q":"Who held real power in Japan?","o":["The mikado","The samurai","The shogun","The ryōke"],"a":2,"e":"Officially the mikado (emperor) ruled, but real power lay with the shogun."},
+  {"q":"What were Japan's vassal warriors called?","o":["Samurai","Knights","Janissaries","Druzhina"],"a":0,"e":"Samurai — \"those who serve\"; they followed the bushido code of honour."},
+  {"q":"When did Minamoto no Yoritomo become shogun and rule from Kamakura?","o":["1231","1483","1177","1192"],"a":3,"e":"In 1192 Minamoto no Yoritomo became shogun."}
+ ],
+ "40": [
+  {"q":"Which were the three kingdoms of Korea?","o":["Goryeo, Joseon, Silla","Goguryeo, Baekje, Silla","Nara, Heian, Kamakura","Wei, Shu, Wu"],"a":1,"e":"The Three Kingdoms: Goguryeo (north), Baekje (south-west), Silla (south-east)."},
+  {"q":"Who founded the Yi dynasty (Joseon), and when?","o":["Sejong the Great, 1418","Dangun, 1st century","Kublai, 1231","Yi Seong-gye, 1392"],"a":3,"e":"In 1392 the general Yi Seong-gye overthrew the last ruler of Goryeo."},
+  {"q":"Under whom was the Korean alphabet Hangul created?","o":["Sejong the Great","Yi Seong-gye","The kings of Goguryeo","Minamoto no Yoritomo"],"a":0,"e":"Under Sejong the Great (1418–1450) Hangul (1446), a new calendar and the rain gauge were created."}
+ ],
+ "41": [
+  {"q":"In which years did the Delhi Sultanate exist?","o":["1206–1526","1038–1308","1398–1526","1414–1489"],"a":0,"e":"The Delhi Sultanate existed in 1206–1526 — 320 years."},
+  {"q":"Who founded the Delhi Sultanate?","o":["Bahlul Lodi","Mahmud of Ghazni","Qutb ud-Din Aibak","Babur"],"a":2,"e":"The former slave-soldier commander Qutb ud-Din Aibak; he began building the Qutb Minar."},
+  {"q":"Who ended the Delhi Sultanate, and in which battle?","o":["Amir Temur, 1398","Bahlul Lodi, 1451","Genghis Khan, 1206","Babur, the Battle of Panipat (1526)"],"a":3,"e":"In 1526 Babur defeated the last Lodi sultan at the Battle of Panipat."}
+ ],
+ "42": [
+  {"q":"Which city was the capital of the Aztecs?","o":["Cusco","Tenochtitlan","Chichén Itzá","Timbuktu"],"a":1,"e":"The Aztec capital Tenochtitlan was built on an island in a lake."},
+  {"q":"Which people introduced \"zero\" into mathematics before the Indians?","o":["The Maya","The Aztecs","The Incas","The Arabs"],"a":0,"e":"The Maya introduced the sign for zero before the Indians and made an accurate calendar."},
+  {"q":"Where did the people who used knotted cords (quipu) instead of writing live?","o":["On the Yucatán peninsula","In Mexico","In North America","In the Andes (Peru)"],"a":3,"e":"The Incas lived in the Andes, with their capital at Cusco; they used quipu."}
+ ],
+ "43": [
+  {"q":"Which first African state was called \"the land of gold\"?","o":["Mali","Aksum","Ghana","Songhai"],"a":2,"e":"Ghana — the first state in the Niger and Senegal basin, famous for its gold."},
+  {"q":"Who conquered Ghana in 1076?","o":["The Moroccan sultan Abu Bakr","Sundiata Keita","Musa I","The Egyptian sultan Saladin"],"a":0,"e":"In 1076 the Moroccan sultan Abu Bakr conquered Ghana with a large army."},
+  {"q":"Which ruler united the state of Mali?","o":["Musa I","Abu Bakr","Asparukh","Sundiata Keita"],"a":3,"e":"Sundiata Keita (1230–1255) built a strong army and united Mali."}
+ ],
+ "44": [
+  {"q":"Which Ottoman architect built more than 300 structures?","o":["Piri Reis","Sinan","Mehmed II","Nizam al-Mulk"],"a":1,"e":"The architect Sinan — creator of the Süleymaniye Mosque in Istanbul and more than 300 structures."},
+  {"q":"Who wrote the \"Bahriye\" sea atlas?","o":["Marco Polo","Sinan","Piri Reis","Sejong the Great"],"a":2,"e":"The navigator Piri Reis created the \"Bahriye\" atlas of the Mediterranean, Black and Aegean Seas."},
+  {"q":"Under whom were a new calendar and the rain gauge created in Korea?","o":["Sejong the Great","Yi Seong-gye","Kublai","Minamoto no Yoritomo"],"a":0,"e":"Under Sejong the Great (1418–1450) the calendar, the rain gauge and the Hangul alphabet were created."}
+ ]
+}}
