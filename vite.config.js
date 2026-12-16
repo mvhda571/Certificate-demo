@@ -149,7 +149,9 @@ export default defineConfig(({ mode }) => {
             },
             {
               // Mock test rasmlari, darslik PDF'lari va boshqa statik media: avval ko'rilgani keshdan ochiladi.
-              urlPattern: ({ request, url }) => ['image', 'font'].includes(request.destination) || /\.pdf$/i.test(url.pathname),
+              // Faqat o'z domenimiz: service worker ichidagi fetch CSP connect-src'ga bo'ysunadi va Google
+              // profil rasmlari (googleusercontent.com) bloklanib qolardi — tashqi rasmlar to'g'ridan-to'g'ri yuklansin.
+              urlPattern: ({ request, url, sameOrigin }) => sameOrigin && (['image', 'font'].includes(request.destination) || /\.pdf$/i.test(url.pathname)),
               handler: 'CacheFirst',
               options: {
                 cacheName: 'media-cache',

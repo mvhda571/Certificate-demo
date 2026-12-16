@@ -471,7 +471,8 @@ async function removeAvatar(sql, user) {
   const [row] = await sql`
     UPDATE app_users
     SET avatar_base64 = NULL, avatar_mime = NULL,
-        photo_url = CASE WHEN avatar_base64 IS NOT NULL THEN '' ELSE photo_url END,
+        -- Google rasmi ham olib tashlanadi (keyingi Google kirishida qaytadan qo'yiladi).
+        photo_url = '',
         updated_at = now()
     WHERE id = ${user.id}
     RETURNING *
