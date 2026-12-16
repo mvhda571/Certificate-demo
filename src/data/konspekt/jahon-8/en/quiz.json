@@ -1,0 +1,162 @@
+{"topics": {
+ "1": [
+  {"q":"In which year did Columbus reach America?","o":["1488","1492","1498","1519"],"a":1,"e":"In the service of the Spanish monarchs, Columbus reached America in 1492."},
+  {"q":"Who opened the sea route to India?","o":["Bartolomeu Dias","Amerigo Vespucci","Ferdinand Magellan","Vasco da Gama"],"a":3,"e":"Vasco da Gama sailed around Africa to India in 1498."},
+  {"q":"What was the main reason Europeans looked for a new route to India?","o":["The Ottomans had closed the trade routes to Asia","Famine broke out in Europe","An order from the Pope","China attacked Europe"],"a":0,"e":"After Byzantium fell (1453), the Ottomans closed the routes through the Mediterranean."}
+ ],
+ "2": [
+  {"q":"What is a manufactory?","o":["A factory run by machines","A large enterprise based on hand labour with a division of labour","A merchants' association","A security"],"a":1,"e":"Manufactory means \"making by hand\"."},
+  {"q":"Where did the first modern-type bank appear?","o":["London","Paris","Genoa","Venice"],"a":2,"e":"The Bank of Saint George appeared in Genoa in the 15th century."},
+  {"q":"What is the class of entrepreneurs that formed in the Modern Age called?","o":["The nobility","Money-changers","Hired workers","The bourgeoisie"],"a":3,"e":"The bourgeoisie — the class of entrepreneurs."}
+ ],
+ "3": [
+  {"q":"When did Martin Luther publish his \"95 Theses\"?","o":["1517","1453","1492","1648"],"a":0,"e":"1517 — the year the Reformation began."},
+  {"q":"What did Luther oppose first of all?","o":["Royal power","The sale of indulgences","Science","The Jesuits"],"a":1,"e":"An indulgence was a certificate forgiving sins."},
+  {"q":"Who founded the Anglican Church in England?","o":["Elizabeth I","John Calvin","Henry VIII","Ignatius of Loyola"],"a":2,"e":"Henry VIII broke with the Pope and made himself head of the Church."}
+ ],
+ "4": [
+  {"q":"Who painted the Mona Lisa?","o":["Raphael Santi","Michelangelo","Albrecht Dürer","Leonardo da Vinci"],"a":3,"e":"Leonardo da Vinci — painter, scientist and inventor."},
+  {"q":"Who developed the heliocentric system (the Earth goes round the Sun)?","o":["Nicolaus Copernicus","Galileo Galilei","Giordano Bruno","William Shakespeare"],"a":0,"e":"\"Copernicus — the Sun at the centre\"."},
+  {"q":"Who wrote the novel Don Quixote?","o":["Shakespeare","Miguel de Cervantes","Rabelais","Dante"],"a":1,"e":"Cervantes — a writer of the Spanish Renaissance."}
+ ],
+ "5": [
+  {"q":"When did the English Bourgeois Revolution begin?","o":["1603","1649","1640","1688"],"a":2,"e":"1640 — Charles I summoned a new parliament."},
+  {"q":"Who led parliament's army?","o":["Charles I","William of Orange","Elizabeth I","Oliver Cromwell"],"a":3,"e":"Cromwell created the \"New Model Army\"."},
+  {"q":"What system was established in England after the \"Glorious Revolution\" of 1688?","o":["Constitutional monarchy","Absolute monarchy","Republic","Military dictatorship"],"a":0,"e":"The \"Bill of Rights\" was passed in 1689."}
+ ],
+ "6": [
+  {"q":"In which years was the Thirty Years' War fought?","o":["1756–1763","1618–1648","1701–1714","1524–1526"],"a":1,"e":"\"1618 + 30 = 1648\"."},
+  {"q":"Which peace ended the Thirty Years' War?","o":["The Peace of Versailles","The Treaty of Karlowitz","The Peace of Westphalia","The Treaty of Tilsit"],"a":2,"e":"The Peace of Westphalia (1648) began the modern system of international relations."},
+  {"q":"Which territories did Britain take from France in the Seven Years' War?","o":["The Netherlands and Belgium","Egypt and Syria","Spain and Portugal","Canada and India"],"a":3,"e":"The Seven Years' War — 1756–1763."}
+ ],
+ "7": [
+  {"q":"When was the Bastille stormed?","o":["14 July 1789","5 May 1789","September 1791","September 1792"],"a":0,"e":"14 July is France's national holiday."},
+  {"q":"Which estate in France paid all the taxes?","o":["The clergy","The Third Estate","The nobility","The clergy and the nobility"],"a":1,"e":"The clergy and nobility were privileged and paid no taxes."},
+  {"q":"Which French king said \"I am the State\"?","o":["Louis XVI","Napoleon I","Louis XIV","Henry IV"],"a":2,"e":"Louis XIV — the \"Sun King\", Versailles."}
+ ],
+ "8": [
+  {"q":"Who was the leader of the Jacobin dictatorship?","o":["Napoleon","Louis XVI","Lafayette","Robespierre"],"a":3,"e":"Robespierre was executed in July 1794."},
+  {"q":"When was France declared a republic?","o":["1792","1789","1795","1799"],"a":0,"e":"In September 1792 the Convention declared a republic."},
+  {"q":"Under the 1795 Constitution, who held executive power?","o":["The Convention","The Directory","The First Consul","The King"],"a":1,"e":"The Directory consisted of 5 directors."}
+ ],
+ "9": [
+  {"q":"Which German state became the strongest in the 18th century?","o":["Bavaria","Saxony","Prussia","The Netherlands"],"a":2,"e":"Prussia grew strong under Frederick II the Great."},
+  {"q":"Who led the Peasants' War in Germany?","o":["Martin Luther","Frederick II","John Calvin","Thomas Müntzer"],"a":3,"e":"The Peasants' War took place in 1524–1526."},
+  {"q":"Who elected the German emperor?","o":["The Electors","The Pope","City councils","The peasants"],"a":0,"e":"The emperor's power was weak."}
+ ],
+ "10": [
+  {"q":"Which ruler was the first in Russia to be crowned \"tsar\"?","o":["Peter I","Ivan IV","Mikhail Romanov","Catherine II"],"a":1,"e":"Ivan IV was crowned tsar in 1547."},
+  {"q":"When was Russia proclaimed an empire?","o":["1547","1613","1721","1783"],"a":2,"e":"After victory in the Great Northern War, Peter I became emperor."},
+  {"q":"What was St George's Day?","o":["Peter I's birthday","The day St Petersburg was founded","The day the oprichnina was abolished","The only day peasants could move to another landowner (26 November)"],"a":3,"e":"The Sudebnik limited peasants' movement to one day a year."}
+ ],
+ "11": [
+  {"q":"When was the US Declaration of Independence adopted?","o":["4 July 1776","1783","1787","September 1774"],"a":0,"e":"4 July is the birthday of the USA."},
+  {"q":"Who was the main author of the Declaration of Independence?","o":["George Washington","Thomas Jefferson","Abraham Lincoln","Benjamin Franklin"],"a":1,"e":"Jefferson later also became US president."},
+  {"q":"What was the first English settlement in North America?","o":["Boston","Philadelphia","Jamestown","New York"],"a":2,"e":"Jamestown was founded in Virginia in 1607."}
+ ],
+ "12": [
+  {"q":"Who put forward the theory of the separation of powers?","o":["Voltaire","Rousseau","John Locke","Montesquieu"],"a":3,"e":"Legislative, executive and judicial power."},
+  {"q":"Who wrote The Social Contract?","o":["Jean-Jacques Rousseau","Diderot","Voltaire","Montesquieu"],"a":0,"e":"Rousseau: the source of power is the people."},
+  {"q":"Who wrote the novel Robinson Crusoe?","o":["Jonathan Swift","Daniel Defoe","Goethe","Schiller"],"a":1,"e":"Defoe — an English writer of the Enlightenment."}
+ ],
+ "13": [
+  {"q":"Until when was the East ahead of Europe?","o":["Until the early 15th century","Until the late 19th century","Until the mid-17th century","Until the 13th century"],"a":2,"e":"Then it fell behind because of extensive development."},
+  {"q":"What is extensive development?","o":["Growth based on a scientific revolution","Growth in quality","Machine production","Growth in quantity only"],"a":3,"e":"More land, more people — with no change in quality."},
+  {"q":"Which civilisation was the most populous and richest part of the world in the 16th century?","o":["Chinese-Confucian","Islamic","Indian","Japanese"],"a":0,"e":"The Chinese-Confucian civilisation."}
+ ],
+ "14": [
+  {"q":"When did the Manchus take Beijing?","o":["1636","1644","1757","1911"],"a":1,"e":"1644 — the rule of the Qing dynasty began."},
+  {"q":"Until when did the Qing dynasty rule?","o":["Until 1757","Until 1842","Until 1911","Until 1864"],"a":2,"e":"The Qing was China's last dynasty."},
+  {"q":"What policy did China introduce in 1757?","o":["Opening its ports to foreigners","Making Christianity the official religion","Sharing land equally","Closing its ports to foreign trade"],"a":3,"e":"Only the port of Guangzhou stayed open."}
+ ],
+ "15": [
+  {"q":"When was the Battle of Panipat?","o":["21 April 1526","1530","1556","1757"],"a":0,"e":"Babur defeated Ibrahim Lodi and founded the Baburid Empire."},
+  {"q":"Who was the greatest Baburid ruler, known for religious tolerance?","o":["Humayun","Akbar","Aurangzeb","Shah Jahan"],"a":1,"e":"Akbar (1556–1605) abolished the jizya for Hindus."},
+  {"q":"Who built the Taj Mahal?","o":["Babur","Akbar","Shah Jahan","Jahangir"],"a":2,"e":"In memory of his wife Mumtaz Mahal."}
+ ],
+ "16": [
+  {"q":"What was the military ruler with real power in Japan called?","o":["Daimyo","Samurai","Emperor","Shogun"],"a":3,"e":"Officially there was an emperor, but real power lay with the shogun."},
+  {"q":"When did Tokugawa Ieyasu become shogun?","o":["1603","1614","1592","1867"],"a":0,"e":"The capital became Edo (today's Tokyo)."},
+  {"q":"Which Korean admiral defeated the Japanese with \"turtle ships\"?","o":["Gojong","Yi Sun-sin","Toyotomi Hideyoshi","Oda Nobunaga"],"a":1,"e":"The Japanese invasion took place in 1592–1598."}
+ ],
+ "17": [
+  {"q":"When did the Ottomans take Cairo?","o":["1453","1526","1517","1683"],"a":2,"e":"Under Selim I; \"1517 — Cairo and Luther\"."},
+  {"q":"Which sultan's name is linked with the Ottoman \"golden age\"?","o":["Selim I","Osman I","Mahmud II","Suleiman the Lawgiver"],"a":3,"e":"Suleiman the Lawgiver (1520–1566)."},
+  {"q":"What was the grand vizier called in the Ottoman Empire?","o":["Sadrazam","Janissary","Timar","Caliph"],"a":0,"e":"Janissaries — the backbone of the army; timar — land."}
+ ],
+ "18": [
+  {"q":"Who founded the Safavid state?","o":["Abbas I","Ismail I","Nadir Shah","Mir Mahmud"],"a":1,"e":"Ismail I took Tabriz in 1502."},
+  {"q":"Which branch of Islam was the Safavid state religion?","o":["Sunni","Zoroastrianism","Shia","Christianity"],"a":2,"e":"\"Safavid — Shia\"."},
+  {"q":"When was Nadir Shah proclaimed Shah of Iran?","o":["1722","1747","1739","1736"],"a":3,"e":"\"On the throne in '36, gone in '47\"."}
+ ],
+ "19": [
+  {"q":"When did Napoleon invade Egypt?","o":["1798","1517","1800","1574"],"a":0,"e":"The French left Egypt in 1800."},
+  {"q":"When did Libya become part of the Ottoman Empire?","o":["1517","1551","1574","1510"],"a":1,"e":"\"E-L-T\": Egypt (1517), Libya (1551), Tunisia (1574)."},
+  {"q":"Who founded the Cape Colony in southern Africa?","o":["The British","The Portuguese","The Dutch","The French"],"a":2,"e":"The Dutch founded it in 1652; their descendants are the Boers."}
+ ],
+ "20": [
+  {"q":"When was the world's first railway built?","o":["1816","1832","1836","1825"],"a":3,"e":"Stockton–Darlington, George Stephenson's locomotive."},
+  {"q":"What was Great Britain called in the 19th century?","o":["\"The workshop of the world\"","\"Mistress of the seas\"","\"The sick man of Europe\"","\"The Land of the Rising Sun\""],"a":0,"e":"It produced a large share of the world's industrial output."},
+  {"q":"What did the Chartists fight for?","o":["The abolition of slavery","Universal suffrage","Colonies","Restoring the monarchy"],"a":1,"e":"They put forward the \"People's Charter\" (from 1836)."}
+ ],
+ "21": [
+  {"q":"When was Napoleon proclaimed emperor?","o":["1799","1805","1804","1815"],"a":2,"e":"The Senate proclaimed him \"Napoleon I, Emperor of the French\"."},
+  {"q":"In which battle did Napoleon suffer his final defeat?","o":["Austerlitz","Borodino","Leipzig","Waterloo"],"a":3,"e":"Waterloo (1815) — then exile to Saint Helena."},
+  {"q":"Which battle is called the \"Battle of the Three Emperors\"?","o":["The Battle of Austerlitz","The Battle of Leipzig","The Battle of Borodino","The Battle of Waterloo"],"a":0,"e":"1805 — the combined army of Russia and Austria was defeated."}
+ ],
+ "22": [
+  {"q":"When was the united Kingdom of Italy formed?","o":["1848","1861","1870","1871"],"a":1,"e":"The king was Victor Emmanuel II."},
+  {"q":"Whose policy was \"blood and iron\"?","o":["Cavour's","Garibaldi's","Otto von Bismarck's","Napoleon III's"],"a":2,"e":"Bismarck unified Germany around Prussia (1871)."},
+  {"q":"Which Italian hero landed in Sicily with the \"Thousand Redshirts\"?","o":["Cavour","Victor Emmanuel II","Mazzini","Giuseppe Garibaldi"],"a":3,"e":"Garibaldi liberated the south in 1860."}
+ ],
+ "23": [
+  {"q":"When was the Decembrist revolt?","o":["14 December 1825","7 September 1812","19 February 1861","1856"],"a":0,"e":"The revolt was crushed by Nicholas I's troops."},
+  {"q":"Who abolished serfdom in Russia?","o":["Nicholas I","Alexander II","Alexander I","Peter I"],"a":1,"e":"19 February 1861."},
+  {"q":"How did the Crimean War (1853–1856) end for Russia?","o":["In victory","In a draw","In defeat","With new lands gained"],"a":2,"e":"The defeat exposed Russia's backwardness and forced reforms."}
+ ],
+ "24": [
+  {"q":"In which years was the US Civil War fought?","o":["1776–1783","1853–1856","1860–1863","1861–1865"],"a":3,"e":"It ended in victory for the North."},
+  {"q":"Who was US president during the Civil War?","o":["Abraham Lincoln","George Washington","Thomas Jefferson","Harriet Beecher Stowe"],"a":0,"e":"Lincoln was elected in 1860 and assassinated in 1865."},
+  {"q":"What is the movement against slavery called?","o":["Chartism","Abolitionism","Humanism","Risorgimento"],"a":1,"e":"A leading abolitionist — Harriet Beecher Stowe."}
+ ],
+ "25": [
+  {"q":"Which hero was given the title \"the Liberator\" (El Libertador)?","o":["Miguel Hidalgo","José de San Martín","Simón Bolívar","Garibaldi"],"a":2,"e":"The state of Bolivia is named after him."},
+  {"q":"Who started the uprising for independence in Mexico?","o":["Simón Bolívar","José de San Martín","Napoleon","Miguel Hidalgo"],"a":3,"e":"1810 — the \"Cry of Dolores\"."},
+  {"q":"When did Brazil become independent?","o":["1822","1810","1811","1821"],"a":0,"e":"Brazil broke away from Portugal as an empire."}
+ ],
+ "26": [
+  {"q":"What were the Indian soldiers who started the 1857 uprising called?","o":["Samurai","Sepoys","Janissaries","Taipings"],"a":1,"e":"Sepoys — Indian soldiers in the British army."},
+  {"q":"When was India declared a possession of Great Britain?","o":["1757","1857","1858","1877"],"a":2,"e":"The East India Company was abolished and government passed to a viceroy."},
+  {"q":"Which Baburid did the rebels proclaim their ruler?","o":["Akbar","Aurangzeb","Shah Jahan","Bahadur Shah II"],"a":3,"e":"Bahadur Shah II — the last Baburid."}
+ ],
+ "27": [
+  {"q":"In which years was the First Opium War fought?","o":["1840–1842","1856–1860","1850–1864","1757–1759"],"a":0,"e":"It ended with the Treaty of Nanjing (1842)."},
+  {"q":"Which island went to Britain under the Treaty of Nanjing?","o":["Taiwan","Hong Kong","Macau","Hainan"],"a":1,"e":"5 ports were also opened and an indemnity paid."},
+  {"q":"Which city was the capital of the Taiping state?","o":["Beijing","Guangzhou","Nanjing","Shanghai"],"a":2,"e":"The Taiping Rebellion lasted from 1850 to 1864."}
+ ],
+ "28": [
+  {"q":"Who commanded the US fleet that forced Japan to \"open up\"?","o":["George Washington","Abraham Lincoln","Thomas Jefferson","Commodore Matthew Perry"],"a":3,"e":"In 1854 Japan was forced to open its ports."},
+  {"q":"When did the shogunate end in Japan?","o":["1867","1854","1858","1603"],"a":0,"e":"The last shogun gave up power in favour of Emperor Mutsuhito."},
+  {"q":"What does the word \"Meiji\" mean?","o":["\"Land of the Rising Sun\"","\"Enlightened rule\"","\"Closed doors\"","\"Great Peace\""],"a":1,"e":"The Meiji reforms began in 1868."}
+ ],
+ "29": [
+  {"q":"Which king came to the Korean throne in 1863?","o":["Yi Sun-sin","Yi Ha-eung","Gojong","Hong Gyeong-nae"],"a":2,"e":"Twelve-year-old Gojong; power was held by his father, the Daewongun."},
+  {"q":"On which Korean island did the uprising of 1813 take place?","o":["Hokkaido","Taiwan","Sicily","Jeju"],"a":3,"e":"An uprising of peasants and fishermen."},
+  {"q":"What foreign policy did the Daewongun Yi Ha-eung follow?","o":["A \"closed door\" policy","An open trade policy","An alliance with Japan","Support for Christianity"],"a":0,"e":"French (1866) and American (1871) attacks were beaten off."}
+ ],
+ "30": [
+  {"q":"What were the reforms in the Ottoman Empire called?","o":["Meiji","Tanzimat","Risorgimento","Oprichnina"],"a":1,"e":"Tanzimat — \"reorganisation\", from 1839."},
+  {"q":"When did France seize Algeria?","o":["1827","1840","1830","1856"],"a":2,"e":"\"1830 — Greece gone, Algeria gone\"."},
+  {"q":"What did people begin calling the Ottoman Empire in the 19th century?","o":["\"The workshop of the world\"","\"The jewel in the crown\"","\"The Hermit Kingdom\"","\"The sick man of Europe\""],"a":3,"e":"Corruption and backwardness had weakened the empire."}
+ ],
+ "31": [
+  {"q":"Who founded the Afghan state?","o":["Ahmad Shah Durrani","Mirwais Khan","Mir Mahmud","Nadir Shah"],"a":0,"e":"After Nadir Shah's death, in 1747."},
+  {"q":"What is the 1848–1850 uprising in Iran called?","o":["The Sepoy Rebellion","The Babi uprising","The Taiping Rebellion","The Decembrist revolt"],"a":1,"e":"The religious movement was founded by the Báb (Sayyid Ali Muhammad)."},
+  {"q":"By which treaty did Iran give up its claims to the Caucasus?","o":["The Treaty of Paris","The Treaty of Nanjing","The Treaty of Turkmenchay","The Treaty of Tilsit"],"a":2,"e":"After the war with Russia of 1826–1828 (1828)."}
+ ],
+ "32": [
+  {"q":"When was the state of Liberia founded?","o":["1816","1821","1855","1847"],"a":3,"e":"\"Liberia — Liberty\"."},
+  {"q":"Who led the struggle against the French in Algeria?","o":["Emir Abd al-Qadir","Muhammad Ali","Kassa","Livingstone"],"a":0,"e":"He fought for more than 15 years and was defeated in 1847."},
+  {"q":"Which ruler united Ethiopia in 1855 and became emperor?","o":["Abd al-Qadir","Kassa (Tewodros II)","Menelik","Muhammad Ali"],"a":1,"e":"He was overthrown with British intervention in 1867–1868."}
+ ]
+}}
