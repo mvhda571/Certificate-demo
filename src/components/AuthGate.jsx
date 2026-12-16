@@ -59,8 +59,14 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
     setLoading(false)
     if (result.error) return setError(result.error)
     if (mode === 'register') {
-      toast.success(t('auth.registered'))
-      changeMode('login')
+      // Ro'yxatdan o'tgan o'quvchi parolni qayta yozmasdan darhol kiradi.
+      const login = await verifyAccount(form)
+      if (login.error) {
+        toast.success(t('auth.registered'))
+        changeMode('login')
+        return
+      }
+      onSignedIn(login.account)
     } else {
       onSignedIn(result.account)
     }

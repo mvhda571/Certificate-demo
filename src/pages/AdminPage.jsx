@@ -86,7 +86,7 @@ function Stat({ label, value, hint, tone = 'slate' }) {
   return <div className={`rounded-2xl p-4 ${tones[tone]}`}><p className="text-xs font-semibold opacity-70">{label}</p><p className="mt-1 text-2xl font-black">{value ?? 0}</p>{hint && <p className="mt-0.5 text-[11px] opacity-60">{hint}</p>}</div>
 }
 
-const subjectName = id => subjectLabels[id] || (id ? String(id).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()) : '—')
+const subjectName = id => subjectLabels[id] || (id ? String(id).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()) : 'Boshqa')
 const sinceText = value => {
   const minutes = Math.max(0, Math.round((Date.now() - new Date(value).getTime()) / 60000))
   if (minutes < 60) return `${minutes} daq oldin`
@@ -262,14 +262,18 @@ function UserRow({ user, onChanged }) {
     }
   }
   return <article className="rounded-2xl border border-slate-200 dark:border-slate-700">
-    <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full items-center gap-3 p-3 text-left sm:p-4">
+    <div className="flex items-center">
+    <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex min-w-0 flex-1 items-center gap-3 p-3 text-left sm:p-4">
       {user.photo_url ? <img src={user.photo_url} alt="" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-full object-cover"/> : <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-sm font-black text-white">{name.slice(0, 2).toUpperCase()}</span>}
       <span className="min-w-0 flex-1"><span className="block truncate font-bold">{name}</span><span className="block truncate text-xs text-slate-500">{user.email}</span></span>
       <span className={`hidden rounded-full px-2.5 py-1 text-[11px] font-bold sm:inline ${tone}`}>{label}{access.endsAt ? ` · ${formatDate(access.endsAt).split(',')[0]} gacha` : ''}</span>
       <span className="hidden text-xs font-semibold text-slate-500 md:inline">{user.xp} XP</span>
       <FiChevronDown className={`shrink-0 text-slate-400 transition ${open ? 'rotate-180' : ''}`}/>
     </button>
-    {open && <div className="border-t border-slate-100 p-4 text-sm dark:border-slate-700">
+    {/* O'chirish tugmasi qatorning o'zida ham ko'rinadi — admin uni qidirib yurmasin. */}
+    {user.role === 'student' && <button type="button" disabled={busy} onClick={remove} aria-label={`${name} — o‘chirish`} title="O‘quvchini o‘chirish" className="mr-3 grid h-9 w-9 shrink-0 place-items-center rounded-xl text-slate-400 transition hover:bg-red-50 hover:text-red-600 disabled:opacity-50 dark:hover:bg-red-500/10"><FiTrash2/></button>}
+    </div>
+    {open &&<div className="border-t border-slate-100 p-4 text-sm dark:border-slate-700">
       <span className={`mb-3 inline-block rounded-full px-2.5 py-1 text-[11px] font-bold sm:hidden ${tone}`}>{label}</span>
       <div className="grid gap-x-4 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
         <p><b>Kim:</b> {stageLabels[user.learner_stage] || '—'}</p>
