@@ -230,6 +230,7 @@ function UsersTab() {
 function UserRow({ user, onChanged }) {
   const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(false)
+  const [confirming, setConfirming] = useState(false)
   const access = user.access || {}
   const [label, tone] = ACCESS[access.status] || ACCESS.trial
   const name = user.display_name || `${user.first_name} ${user.last_name}`
@@ -249,8 +250,7 @@ function UserRow({ user, onChanged }) {
   }
   // Tasodifan bosib yubormaslik uchun email qayta yoziladi.
   const remove = async () => {
-    const typed = window.prompt(`${name} akkaunti butunlay o‘chiriladi: natijalar, XP, xabarlar va to‘lov yozuvlari ham. Qaytarib bo‘lmaydi.\nTasdiqlash uchun email manzilini yozing:`)
-    if (typed?.trim().toLowerCase() !== String(user.email).toLowerCase()) return
+    setConfirming(false)
     setBusy(true)
     try {
       await requestJson('/api/admin/users/delete', { method: 'DELETE', body: JSON.stringify({ userId: user.id }) })
@@ -262,6 +262,17 @@ function UserRow({ user, onChanged }) {
     }
   }
   return <article className="rounded-2xl border border-slate-200 dark:border-slate-700">
+    {confirming && <div className="fixed inset-0 z-[200] grid place-items-center bg-slate-950/50 p-4 backdrop-blur-sm" role="alertdialog" aria-modal="true" aria-labelledby={`delete-${user.id}`} onClick={() => setConfirming(false)}>
+      <div onClick={event => event.stopPropagation()} className="w-full max-w-sm rounded-[24px] bg-white p-6 text-center shadow-2xl dark:bg-slate-900">
+        <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-red-50 text-2xl text-red-600 dark:bg-red-500/10"><FiTrash2/></span>
+        <h3 id={`delete-${user.id}`} className="mt-4 text-lg font-black">Rostdan ham o‘chirmoqchimisiz?</h3>
+        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300"><b>{name}</b> ({user.email}) akkaunti, natijalari va xabarlari butunlay o‘chiriladi. Buni qaytarib bo‘lmaydi.</p>
+        <div className="mt-5 flex gap-2">
+          <button type="button" autoFocus onClick={() => setConfirming(false)} className="btn-secondary flex-1">Yo‘q</button>
+          <button type="button" onClick={remove} className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700">Ha, o‘chirish</button>
+        </div>
+      </div>
+    </div>}
     <div className="flex items-center">
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex min-w-0 flex-1 items-center gap-3 p-3 text-left sm:p-4">
       {user.photo_url ? <img src={user.photo_url} alt="" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-full object-cover"/> : <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-sm font-black text-white">{name.slice(0, 2).toUpperCase()}</span>}
@@ -271,7 +282,7 @@ function UserRow({ user, onChanged }) {
       <FiChevronDown className={`shrink-0 text-slate-400 transition ${open ? 'rotate-180' : ''}`}/>
     </button>
     {/* O'chirish tugmasi qatorning o'zida ham ko'rinadi — admin uni qidirib yurmasin. */}
-    {user.role === 'student' && <button type="button" disabled={busy} onClick={remove} aria-label={`${name} — o‘chirish`} title="O‘quvchini o‘chirish" className="mr-3 grid h-9 w-9 shrink-0 place-items-center rounded-xl text-slate-400 transition hover:bg-red-50 hover:text-red-600 disabled:opacity-50 dark:hover:bg-red-500/10"><FiTrash2/></button>}
+    {user.role === 'student' && <button type="button" disabled={busy} onClick={() => setConfirming(true)} aria-label={`${name} — o‘chirish`} title="O‘quvchini o‘chirish" className="mr-3 grid h-9 w-9 shrink-0 place-items-center rounded-xl text-slate-400 transition hover:bg-red-50 hover:text-red-600 disabled:opacity-50 dark:hover:bg-red-500/10"><FiTrash2/></button>}
     </div>
     {open &&<div className="border-t border-slate-100 p-4 text-sm dark:border-slate-700">
       <span className={`mb-3 inline-block rounded-full px-2.5 py-1 text-[11px] font-bold sm:hidden ${tone}`}>{label}</span>
@@ -296,7 +307,7 @@ function UserRow({ user, onChanged }) {
         <button type="button" disabled={busy} onClick={() => grant(30)} className="btn-primary px-3 py-2 text-sm disabled:opacity-60">+30 kun obuna</button>
         <button type="button" disabled={busy} onClick={() => grant(7)} className="btn-secondary px-3 py-2 text-sm disabled:opacity-60">+7 kun</button>
         {access.status === 'paid' && <button type="button" disabled={busy} onClick={() => grant(-1)} className="rounded-xl border border-red-200 px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-60 dark:border-red-500/30">Obunani bekor qilish</button>}
-        <button type="button" disabled={busy} onClick={remove} className="ml-auto inline-flex items-center gap-2 rounded-xl bg-red-600 px-3 py-2 text-sm font-semibold text-white hover:bg-red-700 disabled:opacity-60"><FiTrash2/> O‘chirish</button>
+        <button type="button" disabled={busy} onClick={() => setConfirming(true)} className="ml-auto inline-flex items-center gap-2 rounded-xl bg-red-600 px-3 py-2 text-sm font-semibold text-white hover:bg-red-700 disabled:opacity-60"><FiTrash2/> O‘chirish</button>
       </div>}
     </div>}
   </article>
