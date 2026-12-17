@@ -33,6 +33,52 @@ export function splitMessage(text, limit = 4096) {
   return parts;
 }
 
+// Telegram LaTeX'ni ko'rsatmaydi: AI javobidagi formulalar va Markdown belgilarini o'qiladigan oddiy matnga aylantiradi.
+const LATEX_SYMBOLS = {
+  cdot: '·', times: '×', div: '÷', pm: '±', mp: '∓', le: '≤', leq: '≤', ge: '≥', geq: '≥', neq: '≠', ne: '≠',
+  approx: '≈', infty: '∞', pi: 'π', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', Delta: 'Δ', theta: 'θ',
+  lambda: 'λ', mu: 'μ', sigma: 'σ', Sigma: 'Σ', phi: 'φ', omega: 'ω', Omega: 'Ω', circ: '°', degree: '°',
+  to: '→', rightarrow: '→', Rightarrow: '⇒', leftarrow: '←', Leftrightarrow: '⇔', in: '∈', notin: '∉',
+  cup: '∪', cap: '∩', subset: '⊂', emptyset: '∅', forall: '∀', exists: '∃', angle: '∠', perp: '⊥',
+  parallel: '∥', sim: '∼', equiv: '≡', ldots: '…', cdots: '⋯', dots: '…', quad: ' ', qquad: '  ',
+};
+const SUPERSCRIPT = { 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹', n: 'ⁿ', '-': '⁻', '+': '⁺' };
+
+function latexExpression(source) {
+  let text = source;
+  // Ichma-ich \frac{\frac{a}{b}}{c} uchun bir necha marta.
+  for (let pass = 0; pass < 4; pass += 1) {
+    text = text
+      .replace(/\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, (match, a, b) => `(${a})/(${b})`)
+      .replace(/\\sqrt\s*\[([^\]]*)\]\s*\{([^{}]*)\}/g, (match, n, x) => `${n}√(${x})`)
+      .replace(/\\sqrt\s*\{([^{}]*)\}/g, (match, x) => `√(${x})`)
+      .replace(/\\(?:text|mathrm|mathbf|textbf|operatorname|mathit)\s*\{([^{}]*)\}/g, '$1');
+  }
+  return text
+    .replace(/\\left|\\right|\\displaystyle|\\,|\\;|\\!|\\:/g, '')
+    .replace(/\^\{([^{}]+)\}/g, (match, power) => ([...power].every((char) => SUPERSCRIPT[char]) ? [...power].map((char) => SUPERSCRIPT[char]).join('') : `^(${power})`))
+    .replace(/\^([0-9n])/g, (match, power) => SUPERSCRIPT[power])
+    .replace(/_\{([^{}]+)\}/g, '_$1')
+    .replace(/\\([A-Za-z]+)/g, (match, name) => LATEX_SYMBOLS[name] ?? name)
+    .replace(/\\\\/g, '\n')
+    .replace(/[{}]/g, '');
+}
+
+export function latexToText(markdown) {
+  return String(markdown || '')
+    .replace(/\$\$([\s\S]+?)\$\$/g, (match, expr) => latexExpression(expr.trim()))
+    .replace(/\\\[([\s\S]+?)\\\]/g, (match, expr) => latexExpression(expr.trim()))
+    .replace(/\\\(([\s\S]+?)\\\)/g, (match, expr) => latexExpression(expr.trim()))
+    .replace(/\$([^$\n]+?)\$/g, (match, expr) => latexExpression(expr.trim()))
+    .replace(/^#{1,6}\s+/gm, '')
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/__(.+?)__/g, '$1')
+    .replace(/^\s*[-*]\s+/gm, '• ')
+    .replace(/【\d+[^】]*】/g, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
 // Tokendagi bot id (`<id>:<sir>`): grammy har sovuq ishga tushishda getMe so'ramasligi uchun.
 export function botInfo() {
   return {

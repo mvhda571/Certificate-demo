@@ -104,6 +104,26 @@ export async function notifyAdminsNewReceipt(sql, request) {
   }));
 }
 
+// Yangi fikr (saytdan ham, botdan ham): matn + [✍️ Javob yozish].
+export async function notifyAdminsFeedback(sql, feedback) {
+  return notifyAdmins(sql, (api, chat) => api.sendMessage(chat.chat_id, t(chat.language, 'feedbackNew', {
+    name: escapeHtml(feedback.user?.display_name || ''),
+    email: escapeHtml(feedback.user?.email || ''),
+    category: escapeHtml(t(chat.language, `feedback_${feedback.category}`)),
+    message: escapeHtml(feedback.message),
+  }), { parse_mode: 'HTML', reply_markup: new InlineKeyboard().text(t(chat.language, 'feedbackReplyButton'), `fb:${feedback.id}`) }));
+}
+
+// Admin javobi (saytdan ham, botdan ham) o'quvchiga botda ham keladi.
+export async function notifyFeedbackReply(sql, feedback) {
+  return notifyUser(sql, feedback.user_id, (lang) => ({
+    text: t(lang, 'feedbackReplied', {
+      message: escapeHtml(String(feedback.message || '').slice(0, 300)),
+      reply: escapeHtml(feedback.admin_reply || ''),
+    }),
+  }));
+}
+
 export async function notifyReceiptReviewed(sql, row) {
   return notifyUser(sql, row.user_id, (lang) => ({
     text: row.status === 'approved'

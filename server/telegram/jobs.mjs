@@ -221,6 +221,8 @@ export async function handleWorkerRequest(request, deps = {}) {
     const sql = deps.sql || getDatabase();
     if (job?.job === 'cron') await runCron(sql, Number(job.hour));
     else if (job?.job === 'broadcast') await runBroadcast(sql, job);
+    // tutor.mjs jobs.mjs'ni import qiladi, shuning uchun bu yerda dinamik import (aylana bog'lanish bo'lmasin).
+    else if (job?.job === 'tutor') await (await import('./tutor.mjs')).runTutorJob(sql, job, deps);
     else return new Response('unknown_job', { status: 400 });
   } catch (error) {
     if (error instanceof DatabaseUnavailableError) return new Response('backend_not_configured', { status: 503 });

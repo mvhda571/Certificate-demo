@@ -1,12 +1,14 @@
 import { Bot, InlineKeyboard } from 'grammy';
 import { botInfo, botToken, escapeHtml, redact, siteUrl } from './util.mjs';
-import { menuAction, normalizeLanguage, t } from './texts.mjs';
+import { LANGUAGES, menuAction, normalizeLanguage, t } from './texts.mjs';
 import { consumeLinkCode, getSession, hitChatLimit, linkChat, loadAccount, setSession, unlinkUser } from './store.mjs';
 import { displayName, mainMenu, requireAccount } from './ui.mjs';
 import { registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 import { premiumMenu, registerSubscription } from './subscription.mjs';
 import { registerAdmin } from './admin.mjs';
 import { REMINDER_HOURS } from './jobs.mjs';
+import { registerTutor } from './tutor.mjs';
+import { registerFeedback } from './feedback.mjs';
 
 const LANGUAGE_NAMES = { uz: 'O‘zbekcha', ru: 'Русский', en: 'English' };
 
@@ -63,7 +65,9 @@ async function start(ctx) {
 }
 
 async function settings(ctx) {
-  const keyboard = new InlineKeyboard().text(ctx.tr('settingsUnlink'), 'unlink');
+  const keyboard = new InlineKeyboard();
+  for (const lang of LANGUAGES) keyboard.text(`${lang === ctx.lang ? '✅ ' : ''}${LANGUAGE_NAMES[lang]}`, `lang:${lang}`);
+  keyboard.row().text(ctx.tr('feedbackButton'), 'fbk').row().text(ctx.tr('settingsUnlink'), 'unlink');
   return ctx.html(ctx.tr('settingsTitle', {
     name: escapeHtml(displayName(ctx.account)),
     language: LANGUAGE_NAMES[ctx.lang],
@@ -109,6 +113,17 @@ export const MENU_HANDLERS = {
   menuSettings: requireAccount(settings),
 };
 
+async function setLanguage(ctx) {
+  const lang = ctx.match[1];
+  await ctx.answerCallbackQuery();
+  await ctx.sql`UPDATE telegram_accounts SET language = ${lang} WHERE chat_id = ${ctx.chat.id}`;
+  ctx.lang = lang;
+  ctx.tr = (key, params) => t(lang, key, params);
+  await ctx.editMessageReplyMarkup().catch(() => {});
+  const note = lang === 'uz' ? '' : `\n${ctx.tr('questionsUzOnly')}`;
+  return ctx.reply(`${ctx.tr('languageChanged')}${note}`, { reply_markup: mainMenu(lang) });
+}
+
 // Suhbat holatiga qarab kelgan matnni ishlovchi funksiyalar: { state: (ctx, session) => ... }.
 export const STATE_HANDLERS = {};
 
@@ -118,7 +133,7 @@ export function createBot({ sql, configure } = {}) {
   bot.use(contextMiddleware(sql));
 
   bot.command('start', start);
-  bot.command('help', (ctx) => ctx.html(ctx.tr('help')));
+  bot.command('help', (ctx) => ctx.html(ctx.tr('help'), ctx.account ? { reply_markup: new InlineKeyboard().text(ctx.tr('feedbackButton'), 'fbk') } : {}));
   bot.command('menu', (ctx) => (ctx.account
     ? ctx.reply(ctx.tr('menuHint'), { reply_markup: mainMenu(ctx.lang) })
     : start(ctx)));
@@ -132,7 +147,10 @@ export function createBot({ sql, configure } = {}) {
   registerQuiz(bot);
   registerSubscription(bot, STATE_HANDLERS);
   registerAdmin(bot, STATE_HANDLERS);
+  registerFeedback(bot, STATE_HANDLERS);
+  MENU_HANDLERS.menuTutor = registerTutor(bot, STATE_HANDLERS);
   bot.callbackQuery(/^rm:(8|14|19|21|off)$/, requireAccount(setReminder));
+  bot.callbackQuery(/^lang:(uz|ru|en)$/, requireAccount(setLanguage));
 
   bot.on('message:text', async (ctx) => {
     const action = menuAction(ctx.message.text);

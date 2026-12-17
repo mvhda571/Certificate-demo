@@ -2,6 +2,7 @@ import { randomUUID } from 'node:crypto';
 import { findSessionUser } from './session.mjs';
 import { getAccountQuotas, quotaStorageMode } from '../tutor/quota.mjs';
 import { accessState, trialDays } from './access.mjs';
+import { notifyAdminsFeedback, notifyFeedbackReply } from '../telegram/notify.mjs';
 
 const FEEDBACK_CATEGORIES = new Set(['technical', 'content', 'suggestion', 'other']);
 const FEEDBACK_STATUSES = new Set(['new', 'in_progress', 'resolved']);
@@ -44,14 +45,22 @@ function pageNumber(value, fallback, maximum) {
   return Number.isInteger(parsed) && parsed >= 0 ? Math.min(parsed, maximum) : fallback;
 }
 
-async function submitFeedback(request, sql, user) {
-  if (!requireSameOrigin(request)) return json(403, { error: 'origin_not_allowed' });
-  const { body, error } = await readJson(request);
-  if (error) return error;
-  const category = String(body.category || '');
-  const message = String(body.message || '').trim();
+export class FeedbackError extends Error {
+  constructor(status, code) {
+    super(code);
+    this.status = status;
+    this.code = code;
+  }
+}
+
+export const FEEDBACK_CATEGORY_IDS = [...FEEDBACK_CATEGORIES];
+
+// Sayt (/api/feedback) va Telegram bot uchun umumiy: tekshiruv, 15 daqiqada 5 ta limit, saqlash, adminlarga xabar.
+export async function createFeedback(sql, user, input) {
+  const category = String(input?.category || '');
+  const message = String(input?.message || '').trim();
   if (!FEEDBACK_CATEGORIES.has(category) || message.length < 5 || message.length > 2000) {
-    return json(400, { error: 'invalid_feedback' });
+    throw new FeedbackError(400, 'invalid_feedback');
   }
 
   const [recent] = await sql`
@@ -60,14 +69,27 @@ async function submitFeedback(request, sql, user) {
     WHERE user_id = ${user.id}
       AND created_at >= now() - interval '15 minutes'
   `;
-  if (recent.count >= 5) return json(429, { error: 'feedback_rate_limited' });
+  if (recent.count >= 5) throw new FeedbackError(429, 'feedback_rate_limited');
 
   const id = randomUUID();
   await sql`
     INSERT INTO app_feedback (id, user_id, category, message)
     VALUES (${id}, ${user.id}, ${category}, ${message})
   `;
-  return json(201, { ok: true, id });
+  await notifyAdminsFeedback(sql, { id, category, message, user }).catch(() => {});
+  return id;
+}
+
+async function submitFeedback(request, sql, user) {
+  if (!requireSameOrigin(request)) return json(403, { error: 'origin_not_allowed' });
+  const { body, error } = await readJson(request);
+  if (error) return error;
+  try {
+    return json(201, { ok: true, id: await createFeedback(sql, user, body) });
+  } catch (failure) {
+    if (failure instanceof FeedbackError) return json(failure.status, { error: failure.code });
+    throw failure;
+  }
 }
 
 // O'quvchi o'zi yuborgan xabarlar va admin javoblari.
@@ -328,13 +350,23 @@ async function updateFeedback(request, sql, admin) {
   if (!requireSameOrigin(request)) return json(403, { error: 'origin_not_allowed' });
   const { body, error } = await readJson(request);
   if (error) return error;
-  const id = String(body.id || '');
-  const hasReply = Object.hasOwn(body, 'reply');
+  try {
+    return json(200, { feedback: await replyToFeedback(sql, admin, body) });
+  } catch (failure) {
+    if (failure instanceof FeedbackError) return json(failure.status, { error: failure.code });
+    throw failure;
+  }
+}
+
+// Sayt admin paneli va Telegram bot uchun umumiy. Javob yozilsa o'quvchiga Telegramda ham yuboriladi.
+export async function replyToFeedback(sql, admin, body) {
+  const id = String(body?.id || '');
+  const hasReply = Object.hasOwn(body || {}, 'reply');
   const reply = hasReply ? String(body.reply || '').trim() : null;
   // Javob yozilsa va holat aytilmasa, xabar avtomatik "Yopildi" bo'ladi.
-  const status = String(body.status || (hasReply ? 'resolved' : ''));
+  const status = String(body?.status || (hasReply ? 'resolved' : ''));
   if (!/^[\da-f-]{36}$/i.test(id) || !FEEDBACK_STATUSES.has(status) || (hasReply && (reply.length < 2 || reply.length > 2000))) {
-    return json(400, { error: 'invalid_feedback_update' });
+    throw new FeedbackError(400, 'invalid_feedback_update');
   }
   const [feedback] = await sql`
     UPDATE app_feedback
@@ -344,9 +376,11 @@ async function updateFeedback(request, sql, admin) {
         handled_by = ${admin.id},
         updated_at = now()
     WHERE id = ${id}
-    RETURNING id, status, admin_reply, replied_at, updated_at
+    RETURNING id, user_id, message, status, admin_reply, replied_at, updated_at
   `;
-  return feedback ? json(200, { feedback }) : json(404, { error: 'feedback_not_found' });
+  if (!feedback) throw new FeedbackError(404, 'feedback_not_found');
+  if (hasReply) await notifyFeedbackReply(sql, feedback).catch(() => {});
+  return feedback;
 }
 
 // Admin o'quvchiga qo'lda obuna kunlari qo'shadi (masalan naqd to'lov yoki sovg'a) yoki obunani bekor qiladi.
