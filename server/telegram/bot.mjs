@@ -5,6 +5,8 @@ import { consumeLinkCode, getSession, hitChatLimit, linkChat, loadAccount, setSe
 import { displayName, mainMenu, requireAccount } from './ui.mjs';
 import { registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 import { premiumMenu, registerSubscription } from './subscription.mjs';
+import { registerAdmin } from './admin.mjs';
+import { REMINDER_HOURS } from './jobs.mjs';
 
 const LANGUAGE_NAMES = { uz: 'O‘zbekcha', ru: 'Русский', en: 'English' };
 
@@ -68,10 +70,42 @@ async function settings(ctx) {
   }), { reply_markup: keyboard });
 }
 
+// ⏰ Eslatma: Toshkent vaqti bilan tanlangan soatda, faqat bugun hali o'qimagan bo'lsa (jobs.mjs → planMessages).
+function reminderKeyboard(ctx) {
+  const keyboard = new InlineKeyboard();
+  for (const hour of REMINDER_HOURS) {
+    const mark = ctx.account.reminder_enabled && Number(ctx.account.reminder_hour) === hour ? '✅ ' : '';
+    keyboard.text(`${mark}${String(hour).padStart(2, '0')}:00`, `rm:${hour}`);
+  }
+  return keyboard.row().text(`${ctx.account.reminder_enabled ? '' : '✅ '}${ctx.tr('reminderOff')}`, 'rm:off');
+}
+
+function reminderStatus(ctx) {
+  return ctx.account.reminder_enabled
+    ? ctx.tr('reminderOn', { time: `${String(ctx.account.reminder_hour).padStart(2, '0')}:00` })
+    : ctx.tr('reminderDisabled');
+}
+
+async function reminders(ctx) {
+  return ctx.reply(`${ctx.tr('reminderTitle')}\n${reminderStatus(ctx)}`, { reply_markup: reminderKeyboard(ctx) });
+}
+
+async function setReminder(ctx) {
+  const value = ctx.match[1];
+  await ctx.answerCallbackQuery();
+  const [row] = value === 'off'
+    ? await ctx.sql`UPDATE telegram_accounts SET reminder_enabled = false WHERE chat_id = ${ctx.chat.id} RETURNING reminder_hour, reminder_enabled`
+    : await ctx.sql`UPDATE telegram_accounts SET reminder_enabled = true, reminder_hour = ${Number(value)} WHERE chat_id = ${ctx.chat.id} RETURNING reminder_hour, reminder_enabled`;
+  if (!row) return undefined;
+  Object.assign(ctx.account, row);
+  return ctx.editMessageText(`${ctx.tr('reminderTitle')}\n${reminderStatus(ctx)}`, { reply_markup: reminderKeyboard(ctx) }).catch(() => {});
+}
+
 export const MENU_HANDLERS = {
   menuTest: testMenu,
   menuStats: statsMenu,
   menuPremium: premiumMenu,
+  menuReminder: requireAccount(reminders),
   menuSettings: requireAccount(settings),
 };
 
@@ -97,6 +131,8 @@ export function createBot({ sql, configure } = {}) {
   });
   registerQuiz(bot);
   registerSubscription(bot, STATE_HANDLERS);
+  registerAdmin(bot, STATE_HANDLERS);
+  bot.callbackQuery(/^rm:(8|14|19|21|off)$/, requireAccount(setReminder));
 
   bot.on('message:text', async (ctx) => {
     const action = menuAction(ctx.message.text);

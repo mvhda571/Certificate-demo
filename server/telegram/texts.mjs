@@ -94,6 +94,35 @@ const uz = {
   alreadyReviewed: 'Bu so‘rov allaqachon ko‘rib chiqilgan.',
   rejectReasonAsk: 'Rad etish sababini yozing (o‘quvchiga yuboriladi):',
   rejectedDone: '❌ Rad etildi, o‘quvchiga sabab yuborildi.',
+
+  reminderTitle: '⏰ Kunlik eslatma (Toshkent vaqti)',
+  reminderOn: 'Hozir: har kuni {time} da. Bugun o‘qib bo‘lgan bo‘lsangiz, eslatma kelmaydi.',
+  reminderDisabled: 'Hozir: o‘chirilgan.',
+  reminderOff: 'O‘chirish',
+
+  autoReminder: '📚 Bugun hali o‘qimadingiz. 5 daqiqalik kunlik test bilan boshlang!',
+  autoStreakRisk: '🔥 {streak} kunlik streakingiz bugun uzilishi mumkin! Kunlik testni yeching.',
+  autoTrial2d: '⏳ Bepul sinov {until} da tugaydi (2 kun qoldi). Darslar to‘xtamasligi uchun obunani faollashtiring.',
+  autoTrialEnd: '⏳ Bepul sinov bugun tugaydi. Davom etish uchun obunani faollashtiring.',
+  autoSub3d: '💎 Obunangiz {until} da tugaydi (3 kun qoldi). Uzaytirishni unutmang.',
+  autoExam: '📅 Imtihongacha {days} kun qoldi! Bugun ham bir oz tayyorlaning.',
+
+  statsAdmin: '<b>📈 Statistika</b>\nJami o‘quvchilar: {students}\nBugun yangi: {newToday}\nBugun faol: {activeToday}\nSinovda: {onTrial}\nObunachilar: {subscribers}\nOylik tushum: {month} so‘m\nBotga ulanganlar: {linked}\nKutilayotgan cheklar: {pending}',
+  dailyReportTitle: '🗓 <b>Kunlik hisobot</b>',
+  dailyReportToday: 'Bugungi tushum: {today} so‘m',
+
+  broadcastAudience: 'Xabar kimga yuborilsin?',
+  audience_all: 'Hamma',
+  audience_trial: 'Sinovdagilar',
+  audience_expired: 'Muddati tugaganlar',
+  broadcastAskText: 'Qabul qiluvchilar: {audience}. Xabar matnini yozing:',
+  broadcastPreview: '<b>Ko‘rib chiqish</b> — {audience}, {count} ta qabul qiluvchi:',
+  broadcastSend: '📤 Yuborish',
+  broadcastConfirmHint: 'Yuborish yoki bekor qilish tugmasini bosing.',
+  broadcastQueued: '⏳ Yuborilmoqda. Tugagach natijani yozaman.',
+  broadcastDone: '✅ Ommaviy xabar tugadi. Yetdi: {delivered}, yetmadi: {failed}.',
+  cancel: 'Bekor qilish',
+  cancelled: 'Bekor qilindi.',
 };
 
 export const TEXTS = { uz };

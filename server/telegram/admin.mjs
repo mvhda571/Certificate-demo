@@ -1,0 +1,89 @@
+import { InlineKeyboard } from 'grammy';
+import { trialDays } from '../platform/access.mjs';
+import { broadcastRecipients, collectStats, enqueueJob, statsText } from './jobs.mjs';
+import { getSession, setSession } from './store.mjs';
+import { isAdmin } from './subscription.mjs';
+import { escapeHtml, redact } from './util.mjs';
+
+// Admin buyruqlari. Admin — botga ulangan akkauntning role = 'admin' qiymati; ctx.account har update'da bazadan
+// yangidan o'qiladi, shuning uchun har buyruq va har tugma joriy rolni tekshiradi.
+
+const AUDIENCES = ['all', 'trial', 'expired'];
+
+// Admin bo'lmaganga buyruq "yo'qdek" ko'rinadi (mavjudligi oshkor qilinmaydi), tugmada esa ogohlantirish.
+const adminOnly = (handler) => async (ctx, ...rest) => {
+  if (isAdmin(ctx)) return handler(ctx, ...rest);
+  if (ctx.callbackQuery) return ctx.answerCallbackQuery({ text: ctx.tr('forbidden'), show_alert: true });
+  return ctx.reply(ctx.tr('unknown'));
+};
+
+async function stats(ctx) {
+  const data = await collectStats(ctx.sql, trialDays());
+  return ctx.reply(statsText(ctx.lang, data), { parse_mode: 'HTML' });
+}
+
+async function broadcastStart(ctx) {
+  await setSession(ctx.sql, ctx.chat.id, 'idle');
+  const keyboard = new InlineKeyboard()
+    .text(ctx.tr('audience_all'), 'bc:a:all').row()
+    .text(ctx.tr('audience_trial'), 'bc:a:trial').row()
+    .text(ctx.tr('audience_expired'), 'bc:a:expired');
+  return ctx.reply(ctx.tr('broadcastAudience'), { reply_markup: keyboard });
+}
+
+async function chooseAudience(ctx) {
+  const audience = ctx.match[1];
+  if (!AUDIENCES.includes(audience)) return ctx.answerCallbackQuery();
+  await ctx.answerCallbackQuery();
+  await setSession(ctx.sql, ctx.chat.id, 'bc_text', { audience });
+  return ctx.reply(ctx.tr('broadcastAskText', { audience: ctx.tr(`audience_${audience}`) }));
+}
+
+async function receiveText(ctx, session) {
+  if (!isAdmin(ctx)) {
+    await setSession(ctx.sql, ctx.chat.id, 'idle');
+    return ctx.reply(ctx.tr('forbidden'));
+  }
+  const text = ctx.message.text.trim().slice(0, 4000);
+  if (!text) return ctx.reply(ctx.tr('broadcastAskText', { audience: ctx.tr(`audience_${session.data.audience}`) }));
+  const count = (await broadcastRecipients(ctx.sql, session.data.audience)).length;
+  await setSession(ctx.sql, ctx.chat.id, 'bc_confirm', { audience: session.data.audience, text });
+  const keyboard = new InlineKeyboard().text(ctx.tr('broadcastSend'), 'bc:send').text(ctx.tr('cancel'), 'bc:cancel');
+  return ctx.reply(`${ctx.tr('broadcastPreview', { count, audience: ctx.tr(`audience_${session.data.audience}`) })}\n\n${escapeHtml(text)}`, {
+    parse_mode: 'HTML',
+    reply_markup: keyboard,
+  });
+}
+
+async function confirm(ctx) {
+  await ctx.answerCallbackQuery();
+  const session = await getSession(ctx.sql, ctx.chat.id);
+  if (session.state !== 'bc_confirm') return ctx.editMessageReplyMarkup().catch(() => {});
+  // Ikki marta bosilsa ikkinchi marta yuborilmasligi uchun holat avval tozalanadi.
+  await setSession(ctx.sql, ctx.chat.id, 'idle');
+  await ctx.editMessageReplyMarkup().catch(() => {});
+  try {
+    await enqueueJob({ job: 'broadcast', audience: session.data.audience, text: session.data.text, adminChatId: ctx.chat.id, lang: ctx.lang });
+  } catch (error) {
+    console.error('[telegram] broadcast enqueue failed:', redact(error?.message));
+    return ctx.reply(ctx.tr('error'));
+  }
+  return ctx.reply(ctx.tr('broadcastQueued'));
+}
+
+async function cancel(ctx) {
+  await ctx.answerCallbackQuery();
+  await setSession(ctx.sql, ctx.chat.id, 'idle');
+  await ctx.editMessageReplyMarkup().catch(() => {});
+  return ctx.reply(ctx.tr('cancelled'));
+}
+
+export function registerAdmin(bot, stateHandlers) {
+  bot.command('stats', adminOnly(stats));
+  bot.command('broadcast', adminOnly(broadcastStart));
+  bot.callbackQuery(/^bc:a:(\w+)$/, adminOnly(chooseAudience));
+  bot.callbackQuery('bc:send', adminOnly(confirm));
+  bot.callbackQuery('bc:cancel', adminOnly(cancel));
+  stateHandlers.bc_text = receiveText;
+  stateHandlers.bc_confirm = (ctx) => ctx.reply(ctx.tr('broadcastConfirmHint'));
+}
