@@ -4,6 +4,7 @@ import { menuAction, normalizeLanguage, t } from './texts.mjs';
 import { consumeLinkCode, getSession, hitChatLimit, linkChat, loadAccount, setSession, unlinkUser } from './store.mjs';
 import { displayName, mainMenu, requireAccount } from './ui.mjs';
 import { registerQuiz, statsMenu, testMenu } from './quiz.mjs';
+import { premiumMenu, registerSubscription } from './subscription.mjs';
 
 const LANGUAGE_NAMES = { uz: 'O‘zbekcha', ru: 'Русский', en: 'English' };
 
@@ -70,6 +71,7 @@ async function settings(ctx) {
 export const MENU_HANDLERS = {
   menuTest: testMenu,
   menuStats: statsMenu,
+  menuPremium: premiumMenu,
   menuSettings: requireAccount(settings),
 };
 
@@ -94,6 +96,7 @@ export function createBot({ sql, configure } = {}) {
     await ctx.reply(ctx.tr('settingsUnlinked'), { reply_markup: { remove_keyboard: true } });
   });
   registerQuiz(bot);
+  registerSubscription(bot, STATE_HANDLERS);
 
   bot.on('message:text', async (ctx) => {
     const action = menuAction(ctx.message.text);
