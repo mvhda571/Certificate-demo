@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import { notifyStreak } from '../utils/rewardNotifications'
+import { notifyReferralBonus, notifyStreak } from '../utils/rewardNotifications'
 
 const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', examDate: '', premiumUntil: '', access: null, firstName: '', lastName: '', prepReason: '', prepReasonNote: '', learnerStage: '', focusSubjects: [], platformGoals: [], referralSource: '', role: 'student' }
 
@@ -157,6 +157,11 @@ export const useUserStore = create(persist((set, get) => {
       streakCelebration: state.streakCelebration + (newStreak > (Number(state.profile.streak) || 0) ? 1 : 0),
       pointsSyncStatus: 'synced',
     }))
+    // Taklif bonusi berilgan bo'lsa yangi muddat (access) serverdan qayta olinadi.
+    if (Number(result.referralBonusDays) > 0) {
+      notifyReferralBonus(Number(result.referralBonusDays))
+      get().refreshUser().catch(() => {})
+    }
   },
   addPoints: (points, reward) => {
     const expectedPoints = reward?.type === 'lesson' ? 100

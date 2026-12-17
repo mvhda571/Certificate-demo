@@ -6,6 +6,7 @@ import { FiAlertCircle, FiAward, FiCamera, FiCheck, FiChevronRight, FiCreditCard
 import { useUserStore } from '../store/useUserStore'
 import { useMistakesStore } from '../store/useMistakesStore'
 import { AccessStatus } from '../components/ProSubscriptionCard'
+import { ReferralCard } from '../components/ReferralCard'
 import { compressAvatar, getAccess, premiumErrorText } from '../utils/premium'
 
 const STAGES = ['grade9', 'grade10', 'grade11', 'graduate', 'student', 'adult']
@@ -38,6 +39,7 @@ export function ProfilePage() {
       {tabs.map(([id, label, Icon]) => <button key={id} type="button" onClick={() => setTab(id)} aria-current={tab === id ? 'page' : undefined} className={`flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-bold transition ${tab === id ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'}`}><Icon/> {label}</button>)}
     </nav>
     {tab === 'personal' && <PersonalSection profile={profile}/>}
+    {tab === 'personal' && !isAdmin && <ReferralCard/>}
     {tab === 'goals' && !isAdmin && <GoalsSection profile={profile}/>}
     {tab === 'plan' && !isAdmin && <PlanSection profile={profile}/>}
     {tab === 'security' && <SecuritySection profile={profile}/>}

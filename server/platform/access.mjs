@@ -11,7 +11,10 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 // status: 'admin' | 'paid' | 'trial' | 'expired'; endsAt — joriy huquq tugaydigan vaqt (admin uchun null).
 export function accessState(row, now = Date.now()) {
   const startedAt = new Date(row?.trial_started_at || row?.created_at || now).getTime();
-  const trialEndsAt = new Date(startedAt + trialDays() * DAY_MS);
+  // Taklif bonusi (referrals.mjs) sinov muddatini uzaytiradi: kechroq tugaydigani olinadi.
+  const baseTrialEnd = startedAt + trialDays() * DAY_MS;
+  const bonusUntil = row?.bonus_access_until ? new Date(row.bonus_access_until).getTime() : 0;
+  const trialEndsAt = new Date(Math.max(baseTrialEnd, Number.isFinite(bonusUntil) ? bonusUntil : 0));
   const paidUntil = row?.premium_until ? new Date(row.premium_until) : null;
   const base = { trialEndsAt: trialEndsAt.toISOString(), paidUntil: paidUntil ? paidUntil.toISOString() : null, trialDays: trialDays() };
 

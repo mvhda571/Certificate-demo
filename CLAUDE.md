@@ -2,13 +2,18 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 
 ## Joriy holat (2026-12-16)
 
-**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. Test branch: `br-little-hat-befcksx7`.
+**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan (012–013 branch'da, hali qo'llanmagan). Test branch: `br-little-hat-befcksx7`.
 
 ### Tayyor (main'da)
 - `76bfc8d`: kirishdan oldin landing sahifa (uz/ru/en); 10 kun bepul sinov (`trial_started_at`, `TRIAL_DAYS`) → Standart obuna 30 000 so'm/oy (kartaga o'tkazma + chek, admin tasdiqlaydi), PRO "tez orada"; sinov tugasa darslar va AI Tutor yopiladi (`server/platform/access.mjs`, `AccessGuard` App.jsx'da). Profil: avatar yuklash, bo'limlar. Admin panel bo'limlarga ajratilgan, xabarlarga javob, qo'lda obuna kunlari qo'shish. Onboarding: platformadan nima kerak + qayerdan bilgan.
 - PR #2: xavfsizlik tuzatishlari, onboarding dizayni, kirish sahifasi past ekranlarga sig'adi.
 - Konspekt tarjimalari (ru + en): ona-tili 11/10/9, adabiyot-11, ozbekiston-11/10/9, jahon-11/10/9/8/7.
 - `ed56bff`: zaif mavzular mashqi (`/mistakes/drill`), imtihon sanasi + countdown, offline PWA, Click/Payme premium. To'lov webhook'lari qayta kelgan so'rovda premiumni ikki marta bermaydi.
+
+### Branch `feat/server-scoring-referrals` (2026-12-17, main'ga hali qo'shilmagan)
+- Testlar serverda baholanadi: platforma testi (tarix, matematika, ona-tili, adabiyot) va UZBMB variantlari uchun javob kalitlari brauzer bundle'idan olib tashlandi (`server/platform/examBank.json`, `npm run build` yaratadi). `POST /api/tests/start` savollarni javobsiz beradi, `POST /api/tests/submit` baholaydi va XP beradi (`server/platform/tests.mjs`, migratsiya 012). `/api/auth/rewards` bu testlar uchun brauzer foizini qabul qilmaydi. Dars ichidagi mavzu/oraliq/yakuniy testlar hali brauzerda baholanadi.
+- "Do'stingni taklif qil": profilda shaxsiy havola (`?ref=KOD`, `GET /api/auth/referral`). Do'st shu havola bilan yangi akkaunt ochib birinchi darsini/testini tugatsa, ikkalasiga +3 kun (obuna bo'lsa `premium_until`, aks holda `bonus_access_until`). Taklif qiluvchi ko'pi bilan 10 do'st uchun bonus oladi (`server/platform/referrals.mjs`, migratsiya 013).
+- Deploy'dan OLDIN production bazaga 012 va 013 migratsiyalarini qo'llash kerak (`npm run db:migrate`), aks holda test sahifalari ishlamaydi.
 
 ### Egasi qilishi kerak
 - Netlify env: `CLICK_SECRET_KEY`, `PAYME_KEY` (Functions), `VITE_CLICK_MERCHANT_ID`, `VITE_CLICK_SERVICE_ID`, `VITE_PAYME_MERCHANT_ID` (Builds) → keyin redeploy. Ungacha to'lov "sozlanmagan" deydi.

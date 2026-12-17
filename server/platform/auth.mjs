@@ -6,6 +6,7 @@ import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
+import { linkReferral, referralSummary, rewardReferral } from './referrals.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
 import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
 
@@ -280,6 +281,8 @@ async function register(request, sql) {
     RETURNING *
   `;
   if (!row) throw new HttpError(409, 'email_exists');
+  // Taklif havolasi (?ref=KOD) orqali kelgan bo'lsa — kim taklif qilgani yoziladi (bonus birinchi darsdan keyin).
+  if (body.referralCode) await linkReferral(sql, row.id, body.referralCode);
   return json(201, { user: userView(row) });
 }
 
@@ -316,6 +319,11 @@ async function login(request, sql, context) {
 
 // Google akkaunti bo'yicha foydalanuvchini topadi, yaratadi yoki shu email'li lokal akkauntga bog'laydi.
 export async function upsertGoogleAccount(sql, google) {
+  return (await upsertGoogleAccountWithStatus(sql, google)).row;
+}
+
+// created: shu kirishda butunlay yangi akkaunt ochildi (taklif faqat yangi akkauntga bog'lanadi).
+export async function upsertGoogleAccountWithStatus(sql, google) {
   const [existing] = await sql`SELECT * FROM app_users WHERE google_subject = ${google.sub} LIMIT 1`;
   if (existing) {
     const [row] = await sql`
@@ -328,7 +336,7 @@ export async function upsertGoogleAccount(sql, google) {
       WHERE id = ${existing.id}
       RETURNING *
     `;
-    return row;
+    return { row, created: false };
   }
 
   const parts = String(google.name || google.email.split('@')[0]).trim().split(/\s+/);
@@ -357,7 +365,7 @@ export async function upsertGoogleAccount(sql, google) {
     RETURNING *
   `;
   if (row && local && local.id === row.id && !local.email_verified_at) await revokeAllSessions(sql, row.id, 'google_link');
-  return row;
+  return { row, created: Boolean(row && !local) };
 }
 
 async function googleLogin(request, sql, context) {
@@ -376,8 +384,9 @@ async function googleLogin(request, sql, context) {
   }
   if (!google?.sub || !google.email) throw new HttpError(401, 'invalid_google_credential');
 
-  const row = await upsertGoogleAccount(sql, google);
+  const { row, created } = await upsertGoogleAccountWithStatus(sql, google);
   if (!row || row.status !== 'active') throw new HttpError(409, 'google_account_conflict');
+  if (created && body.referralCode) await linkReferral(sql, row.id, body.referralCode);
   const setCookie = await createSession(sql, row.id, request, countryCodeFromContext(context));
   return json(200, { user: userView(row) }, { 'Set-Cookie': setCookie });
 }
@@ -514,6 +523,7 @@ async function handle(request, context) {
     '/api/avatar': 'GET',
     '/api/auth/profile/live': 'POST',
     '/api/auth/rewards': 'POST',
+    '/api/auth/referral': 'GET',
     '/api/leaderboard/live': 'POST',
   }[path];
   if (!allowed) return json(404, { error: 'not_found' });
@@ -566,7 +576,15 @@ async function handle(request, context) {
     if (!user) return json(401, { error: 'unauthenticated' });
     const reward = parseXpReward(await readJson(request));
     if (!reward) throw new HttpError(400, 'invalid_reward');
-    return json(200, await awardXp(sql, user.id, reward));
+    const result = await awardXp(sql, user.id, reward);
+    // Taklif bilan kelgan o'quvchi birinchi darsini/testini tugatdi: ikkala tomonga bonus kunlar.
+    const referralBonusDays = result.awarded > 0 && reward.type !== 'study' ? await rewardReferral(sql, user.id) : 0;
+    return json(200, referralBonusDays ? { ...result, referralBonusDays } : result);
+  }
+  if (path === '/api/auth/referral' && method === 'GET') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    return json(200, { referral: await referralSummary(sql, user) });
   }
   if (path === '/api/leaderboard/live' && method === 'POST') {
     const user = await findSessionUser(sql, request);

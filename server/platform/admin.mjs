@@ -95,8 +95,8 @@ async function getOverview(sql) {
       (SELECT count(*)::int FROM app_sessions WHERE end_reason = 'logout' AND logged_out_at >= now() - interval '24 hours') AS logouts_24h,
       (SELECT count(*)::int FROM app_sessions WHERE logged_out_at IS NULL AND expires_at > now() AND last_seen_at >= now() - interval '15 minutes') AS active_sessions,
       (SELECT count(*)::int FROM app_users WHERE premium_until > now()) AS premium_users,
-      (SELECT count(*)::int FROM app_users WHERE role = 'student' AND (premium_until IS NULL OR premium_until <= now()) AND trial_started_at + (${trialDays()} * interval '1 day') > now()) AS trial_users,
-      (SELECT count(*)::int FROM app_users WHERE role = 'student' AND (premium_until IS NULL OR premium_until <= now()) AND trial_started_at + (${trialDays()} * interval '1 day') <= now()) AS expired_users,
+      (SELECT count(*)::int FROM app_users WHERE role = 'student' AND (premium_until IS NULL OR premium_until <= now()) AND GREATEST(trial_started_at + (${trialDays()} * interval '1 day'), COALESCE(bonus_access_until, trial_started_at)) > now()) AS trial_users,
+      (SELECT count(*)::int FROM app_users WHERE role = 'student' AND (premium_until IS NULL OR premium_until <= now()) AND GREATEST(trial_started_at + (${trialDays()} * interval '1 day'), COALESCE(bonus_access_until, trial_started_at)) <= now()) AS expired_users,
       (SELECT count(*)::int FROM premium_requests WHERE status = 'pending') AS pending_requests,
       (SELECT COALESCE(sum(amount_tiyin), 0)::bigint FROM payment_transactions WHERE status = 'paid' AND provider <> 'demo') AS revenue_tiyin,
       (SELECT count(*)::int FROM payment_transactions WHERE status = 'paid' AND provider <> 'demo' AND paid_at >= now() - interval '30 days') AS payments_30d,
@@ -238,7 +238,7 @@ async function getUsers(request, sql) {
   const users = await sql`
     SELECT
       u.id, u.email, u.first_name, u.last_name, u.display_name,
-      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at, u.premium_until, u.trial_started_at, u.prep_reason_note, u.platform_goals, u.referral_source, u.photo_url, u.learner_stage, u.focus_subjects,
+      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at, u.premium_until, u.trial_started_at, u.bonus_access_until, u.prep_reason_note, u.platform_goals, u.referral_source, u.photo_url, u.learner_stage, u.focus_subjects,
       (SELECT max(s.last_seen_at)
        FROM app_sessions s
        WHERE s.user_id = u.id) AS last_seen_at,
@@ -360,12 +360,12 @@ async function grantAccess(request, sql) {
     return json(400, { error: 'invalid_access_update' });
   }
   const [user] = days === -1
-    ? await sql`UPDATE app_users SET premium_until = NULL, updated_at = now() WHERE id = ${userId} AND role = 'student' RETURNING id, role, premium_until, trial_started_at, created_at`
+    ? await sql`UPDATE app_users SET premium_until = NULL, updated_at = now() WHERE id = ${userId} AND role = 'student' RETURNING id, role, premium_until, trial_started_at, bonus_access_until, created_at`
     : await sql`
         UPDATE app_users
         SET premium_until = GREATEST(COALESCE(premium_until, now()), now()) + (${days} * interval '1 day'), updated_at = now()
         WHERE id = ${userId} AND role = 'student'
-        RETURNING id, role, premium_until, trial_started_at, created_at
+        RETURNING id, role, premium_until, trial_started_at, bonus_access_until, created_at
       `;
   if (!user) return json(404, { error: 'user_not_found' });
   return json(200, { user: { id: user.id, premium_until: user.premium_until, access: accessState(user) } });

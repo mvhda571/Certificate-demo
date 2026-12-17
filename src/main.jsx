@@ -8,6 +8,10 @@ import i18n from './i18n'
 import { RealtimeProvider } from '@neon/realtime-react'
 import { realtimeClient } from './realtime/client'
 import { registerSW } from 'virtual:pwa-register'
+import { captureReferralFromUrl } from './utils/referral'
+
+// Taklif havolasi (?ref=KOD) bilan kelinsa kod ro'yxatdan o'tishgacha saqlanadi.
+captureReferralFromUrl()
 
 // Offline rejim: ilova o'rnatilganda yoki qayta tashrifda konspekt/flashcard va statik fayllar keshdan ochiladi.
 // Yangi versiya chiqsa, service worker avtomatik yangilanadi (foydalanuvchidan tasdiq so'ralmaydi).

@@ -1,3 +1,5 @@
+import { clearStoredReferral, readStoredReferral } from './referral'
+
 async function send(path, method, payload) {
   try {
     const response = await fetch(path, {
@@ -21,7 +23,10 @@ async function send(path, method, payload) {
 }
 
 export async function registerAccount({ firstName, lastName, email, password }) {
-  return send('/api/auth/register', 'POST', { firstName, lastName, email, password })
+  const referralCode = readStoredReferral()
+  const result = await send('/api/auth/register', 'POST', { firstName, lastName, email, password, ...(referralCode ? { referralCode } : {}) })
+  if (result.account) clearStoredReferral()
+  return result
 }
 
 export async function verifyAccount({ email, password }) {

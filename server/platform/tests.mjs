@@ -9,6 +9,7 @@ import examBank from './examBank.json' with { type: 'json' };
 import { isSameOrigin } from '../tutor/http.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError } from './leaderboard.mjs';
+import { rewardReferral } from './referrals.mjs';
 import { findSessionUser } from './session.mjs';
 
 const UZBMB_PREFIX = 'math-uzbmb-';
@@ -226,6 +227,8 @@ async function submitTest(request, sql, user) {
     if (!(error instanceof DailyXpLimitError)) throw error;
     reward = { awarded: 0, limited: true };
   }
+  // Taklif bilan kelgan o'quvchining birinchi XP'li testi ham taklif bonusini ochadi.
+  const referralBonusDays = Number(reward.awarded) > 0 ? await rewardReferral(sql, user.id) : 0;
 
   return json(200, {
     correct: score.correct,
@@ -238,6 +241,7 @@ async function submitTest(request, sql, user) {
       streak: reward.streak === undefined ? undefined : Number(reward.streak) || 0,
       lastStudyDate: reward.lastStudyDate ?? reward.last_study_date ?? null,
       limited: Boolean(reward.limited),
+      referralBonusDays,
     },
   });
 }

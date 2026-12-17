@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { toast } from 'sonner'
 import { useUserStore } from '../store/useUserStore'
+import { clearStoredReferral, readStoredReferral } from '../utils/referral'
 
 const GOOGLE_SCRIPT_ID = 'google-identity-services'
 const CLIENT_ID_PATTERN = /^\d+-[a-z0-9]+\.apps\.googleusercontent\.com$/i
@@ -72,14 +73,16 @@ export function useGoogleAuth({ onSignedIn } = {}) {
 
     activeCredentialHandler = async ({ credential }) => {
       try {
+        const referralCode = readStoredReferral()
         const response = await fetch('/api/auth/google', {
           method: 'POST',
           credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ credential }),
+          body: JSON.stringify({ credential, ...(referralCode ? { referralCode } : {}) }),
         })
         const result = await response.json().catch(() => ({}))
         if (!response.ok || !result.user) throw new Error(result.error || 'Google sign-in failed')
+        clearStoredReferral()
         if (onSignedInRef.current) onSignedInRef.current(result.user, credential)
         else setAuthenticatedUser(result.user, credential)
         toast.success('Google akkauntingiz muvaffaqiyatli ulandi')
