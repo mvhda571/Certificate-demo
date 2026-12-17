@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next'
 import { FiMoreHorizontal, FiX } from 'react-icons/fi'
 import { NavItemLink, StreakCard } from './Sidebar'
 import { adminNavItems, navItems } from '../data/navItems'
-import { useFlashcardDeck } from '../hooks/useFlashcardDeck'
+import { useDueCardCount } from '../hooks/useDueCardCount'
 import { useUserStore } from '../store/useUserStore'
 
 // Doimiy tablar — o'quvchi eng ko'p ochadigan bo'limlar (o'qish → test → natija sikli). Qolganlari "Boshqalar"da.
@@ -35,7 +35,7 @@ export function BottomNav() {
   // Panel qaysi sahifada ochilganini eslaymiz: boshqa sahifaga o'tilsa (havola yoki "orqaga" tugmasi) u o'zi yopiladi.
   const [openedAt, setOpenedAt] = useState(null)
   const moreOpen = openedAt === pathname
-  const dueCount = useFlashcardDeck().dueCards.length
+  const dueCount = useDueCardCount()
   const close = () => setOpenedAt(null)
 
   useEffect(() => {

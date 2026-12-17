@@ -1,39 +1,49 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './components/Sidebar'
 import { PageHeader } from './components/PageHeader'
 import { HomePage } from './pages/HomePage'
-import { SubjectsPage } from './pages/SubjectsPage'
-import { FlashcardsPage } from './pages/FlashcardsPage'
-import { TestDetailPage } from './pages/TestDetailPage'
-import { TutorPage } from './pages/TutorPage'
-import { ProfilePage } from './pages/ProfilePage'
-import { AdminPage } from './pages/AdminPage'
-import { FeedbackPage } from './pages/FeedbackPage'
-import { NotFoundPage } from './pages/NotFoundPage'
-import { ResultsPage } from './pages/ResultsPage'
-import { LeaderboardPage } from './pages/LeaderboardPage'
 import i18n from './i18n'
 import { useThemeStore } from './store/themeStore'
 import { useUserStore } from './store/useUserStore'
 import { AuthGate } from './components/AuthGate'
-import { LessonPage } from './pages/LessonPage'
-import { MockTestPage } from './pages/MockTestPage'
-import { HistoryGradesPage } from './pages/HistoryGradesPage'
-import { HistoryGradePage } from './pages/HistoryGradePage'
-import { MathGradesPage, MathTrackPage } from './pages/MathGradesPage'
-import { UzbekGradePage } from './pages/UzbekGradePage'
-import { LiteratureGradePage } from './pages/LiteratureGradePage'
-import { LanguageLiteratureGradePage, LanguageLiteratureGradesPage } from './pages/LanguageLiteraturePage'
-import { MilestoneController } from './components/MilestoneController'
 import { WelcomeTour } from './components/WelcomeTour'
 import { BottomNav } from './components/BottomNav'
-import { MistakesPage } from './pages/MistakesPage'
-import { WeakTopicsDrillPage } from './pages/WeakTopicsDrillPage'
 import { ProfileRealtimeSync } from './components/ProfileRealtimeSync'
-import { SubscriptionPage } from './pages/SubscriptionPage'
 import { getAccess } from './utils/premium'
+
+// Sahifalar alohida JS bo'laklariga ajratiladi: konspekt va o'quv dasturi ma'lumotlari (bir necha MB) faqat
+// o'sha sahifa ochilganda yuklanadi. Service worker barcha bo'laklarni oldindan keshlagani uchun offline ham ishlaydi.
+const lazyPage = (load, name) => lazy(() => load().then((module) => ({ default: module[name] })))
+const SubjectsPage = lazyPage(() => import('./pages/SubjectsPage'), 'SubjectsPage')
+const FlashcardsPage = lazyPage(() => import('./pages/FlashcardsPage'), 'FlashcardsPage')
+const TestDetailPage = lazyPage(() => import('./pages/TestDetailPage'), 'TestDetailPage')
+const TutorPage = lazyPage(() => import('./pages/TutorPage'), 'TutorPage')
+const ProfilePage = lazyPage(() => import('./pages/ProfilePage'), 'ProfilePage')
+const AdminPage = lazyPage(() => import('./pages/AdminPage'), 'AdminPage')
+const FeedbackPage = lazyPage(() => import('./pages/FeedbackPage'), 'FeedbackPage')
+const NotFoundPage = lazyPage(() => import('./pages/NotFoundPage'), 'NotFoundPage')
+const ResultsPage = lazyPage(() => import('./pages/ResultsPage'), 'ResultsPage')
+const LeaderboardPage = lazyPage(() => import('./pages/LeaderboardPage'), 'LeaderboardPage')
+const LessonPage = lazyPage(() => import('./pages/LessonPage'), 'LessonPage')
+const MockTestPage = lazyPage(() => import('./pages/MockTestPage'), 'MockTestPage')
+const HistoryGradesPage = lazyPage(() => import('./pages/HistoryGradesPage'), 'HistoryGradesPage')
+const HistoryGradePage = lazyPage(() => import('./pages/HistoryGradePage'), 'HistoryGradePage')
+const MathGradesPage = lazyPage(() => import('./pages/MathGradesPage'), 'MathGradesPage')
+const MathTrackPage = lazyPage(() => import('./pages/MathGradesPage'), 'MathTrackPage')
+const UzbekGradePage = lazyPage(() => import('./pages/UzbekGradePage'), 'UzbekGradePage')
+const LiteratureGradePage = lazyPage(() => import('./pages/LiteratureGradePage'), 'LiteratureGradePage')
+const LanguageLiteratureGradePage = lazyPage(() => import('./pages/LanguageLiteraturePage'), 'LanguageLiteratureGradePage')
+const LanguageLiteratureGradesPage = lazyPage(() => import('./pages/LanguageLiteraturePage'), 'LanguageLiteratureGradesPage')
+const MilestoneController = lazyPage(() => import('./components/MilestoneController'), 'MilestoneController')
+const MistakesPage = lazyPage(() => import('./pages/MistakesPage'), 'MistakesPage')
+const WeakTopicsDrillPage = lazyPage(() => import('./pages/WeakTopicsDrillPage'), 'WeakTopicsDrillPage')
+const SubscriptionPage = lazyPage(() => import('./pages/SubscriptionPage'), 'SubscriptionPage')
+
+function PageFallback() {
+  return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">Yuklanmoqda...</div>
+}
 
 // Bepul sinov tugagan va obuna to'lanmagan o'quvchiga faqat profil, obuna va adminga yozish ochiq qoladi.
 const OPEN_WITHOUT_ACCESS = ['/profile', '/subscription', '/feedback', '/analytics']
@@ -44,6 +54,12 @@ function AccessGuard({ children }) {
   const access = getAccess(profile)
   if (!access.active && !OPEN_WITHOUT_ACCESS.some((path) => location.pathname.startsWith(path))) return <SubscriptionPage locked/>
   return children
+}
+
+// Bosqich testlari faqat fan sahifalarida kerak; boshqa sahifalarda katta o'quv dasturi JSON'lari yuklanmaydi.
+function SubjectMilestones() {
+  const { pathname } = useLocation()
+  return pathname.startsWith('/subjects/') ? <MilestoneController /> : null
 }
 
 function App() {
@@ -113,7 +129,7 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.25 }}
               >
-                <AccessGuard><Routes>
+                <Suspense fallback={<PageFallback />}><AccessGuard><Routes>
                   <Route path="/" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <HomePage />} />
                   <Route path="/subjects" element={<SubjectsPage />} />
                   <Route path="/fanlar" element={<SubjectsPage />} />
@@ -148,11 +164,11 @@ function App() {
                   <Route path="/login" element={<HomePage />} />
                   <Route path="/analytics" element={<ProfilePage />} />
                   <Route path="*" element={<NotFoundPage />} />
-                </Routes></AccessGuard>
+                </Routes></AccessGuard></Suspense>
               </motion.div>
             </AnimatePresence>
             <ProfileRealtimeSync />
-            <MilestoneController />
+            <Suspense fallback={null}><SubjectMilestones /></Suspense>
             <WelcomeTour />
           </main>
           {!examFullscreen && <BottomNav />}
