@@ -1,21 +1,11 @@
-import { Bot, InlineKeyboard, Keyboard } from 'grammy';
+import { Bot, InlineKeyboard } from 'grammy';
 import { botInfo, botToken, escapeHtml, redact, siteUrl } from './util.mjs';
 import { menuAction, normalizeLanguage, t } from './texts.mjs';
 import { consumeLinkCode, getSession, hitChatLimit, linkChat, loadAccount, setSession, unlinkUser } from './store.mjs';
+import { displayName, mainMenu, requireAccount } from './ui.mjs';
+import { registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 
 const LANGUAGE_NAMES = { uz: 'O‘zbekcha', ru: 'Русский', en: 'English' };
-
-export function mainMenu(lang) {
-  return new Keyboard()
-    .text(t(lang, 'menuTest')).text(t(lang, 'menuStats')).row()
-    .text(t(lang, 'menuTutor')).text(t(lang, 'menuPremium')).row()
-    .text(t(lang, 'menuReminder')).text(t(lang, 'menuSettings'))
-    .resized();
-}
-
-export const siteButton = (lang, key = 'openSite') => new InlineKeyboard().url(t(lang, key), siteUrl());
-
-const displayName = (account) => account.display_name || account.first_name || '';
 
 // Har update'da: faqat shaxsiy chat, chat limiti, akkaunt bazadan yangidan o'qiladi (rol va holat ham).
 function contextMiddleware(sql) {
@@ -39,13 +29,17 @@ function contextMiddleware(sql) {
   };
 }
 
+const guestKeyboard = (ctx) => new InlineKeyboard()
+  .text(ctx.tr('sampleButton'), 'qg').row()
+  .url(ctx.tr('startOnSite'), siteUrl());
+
 async function start(ctx) {
   const payload = String(ctx.match || '').trim();
   if (payload) {
     const result = await consumeLinkCode(ctx.sql, payload);
     if (result.error) {
       const key = { invalid: 'linkInvalid', expired: 'linkExpired', used: 'linkUsed' }[result.error];
-      return ctx.reply(ctx.tr(key), { reply_markup: siteButton(ctx.lang) });
+      return ctx.reply(ctx.tr(key), { reply_markup: new InlineKeyboard().url(ctx.tr('openSite'), siteUrl()) });
     }
     try {
       await linkChat(ctx.sql, ctx.chat.id, result.userId, ctx.lang);
@@ -62,7 +56,7 @@ async function start(ctx) {
   if (ctx.account) {
     return ctx.html(ctx.tr('welcomeLinked', { name: escapeHtml(displayName(ctx.account)) }), { reply_markup: mainMenu(ctx.lang) });
   }
-  return ctx.html(ctx.tr('welcomeGuest'), { reply_markup: siteButton(ctx.lang, 'startOnSite') });
+  return ctx.html(ctx.tr('welcomeGuest'), { reply_markup: guestKeyboard(ctx) });
 }
 
 async function settings(ctx) {
@@ -73,15 +67,14 @@ async function settings(ctx) {
   }), { reply_markup: keyboard });
 }
 
-// Akkaunt kerak bo'lgan bo'limlar uchun: ulanmagan chatga saytga taklif.
-const requireAccount = (handler) => async (ctx) => {
-  if (!ctx.account) return ctx.reply(ctx.tr('needAccount'), { reply_markup: siteButton(ctx.lang, 'startOnSite') });
-  return handler(ctx);
-};
-
 export const MENU_HANDLERS = {
+  menuTest: testMenu,
+  menuStats: statsMenu,
   menuSettings: requireAccount(settings),
 };
+
+// Suhbat holatiga qarab kelgan matnni ishlovchi funksiyalar: { state: (ctx, session) => ... }.
+export const STATE_HANDLERS = {};
 
 export function createBot({ sql, configure } = {}) {
   const bot = new Bot(botToken() || '0:not-configured', { botInfo: botInfo() });
@@ -91,7 +84,7 @@ export function createBot({ sql, configure } = {}) {
   bot.command('start', start);
   bot.command('help', (ctx) => ctx.html(ctx.tr('help')));
   bot.command('menu', (ctx) => (ctx.account
-    ? ctx.reply(ctx.tr('unknown'), { reply_markup: mainMenu(ctx.lang) })
+    ? ctx.reply(ctx.tr('menuHint'), { reply_markup: mainMenu(ctx.lang) })
     : start(ctx)));
 
   bot.callbackQuery('unlink', async (ctx) => {
@@ -100,6 +93,7 @@ export function createBot({ sql, configure } = {}) {
     await unlinkUser(ctx.sql, ctx.account.id);
     await ctx.reply(ctx.tr('settingsUnlinked'), { reply_markup: { remove_keyboard: true } });
   });
+  registerQuiz(bot);
 
   bot.on('message:text', async (ctx) => {
     const action = menuAction(ctx.message.text);
@@ -114,6 +108,7 @@ export function createBot({ sql, configure } = {}) {
     return ctx.reply(ctx.tr('unknown'), ctx.account ? { reply_markup: mainMenu(ctx.lang) } : {});
   });
 
+  // Eskirgan yoki noma'lum tugma: "soat" belgisini o'chirish uchun javob beriladi.
   bot.on('callback_query:data', (ctx) => ctx.answerCallbackQuery());
 
   bot.catch((error) => {
@@ -121,6 +116,3 @@ export function createBot({ sql, configure } = {}) {
   });
   return bot;
 }
-
-// Suhbat holatiga qarab kelgan matnni ishlovchi funksiyalar (keyingi bosqichlarda to'ldiriladi).
-export const STATE_HANDLERS = {};
