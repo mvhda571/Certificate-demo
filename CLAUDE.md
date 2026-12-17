@@ -4,7 +4,7 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 
 **Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. `012-telegram.sql` faqat test branch'da (`br-little-hat-befcksx7`) — production'ga hali QO'LLANMAGAN.
 
-### Telegram bot — `feat/telegram-bot` branch (PR ochilgan, main'ga qo'shilmagan)
+### Telegram bot — `feat/telegram-bot` branch (GitHub'ga push qilingan; PR: https://github.com/mvhda571/Certificate-demo/pull/new/feat/telegram-bot ; main'ga qo'shilmagan)
 Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testlar `test/telegram*.test.mjs`.
 - 1: `/api/telegram/webhook` (sir sarlavhasi → 401, `update_id` bir marta, faqat shaxsiy chat, chat limiti 30/daq, `suspended` bloklanadi); Profil → "Telegram bot" kartasi (`/api/telegram/link`, 10 daqiqalik bir martalik kod, Uzish).
 - 2: Test (4 fan, 5/10 savol), kunlik test (hamma uchun bir xil, tugatsa sayt streak'i, XP yo'q), Xatolarim, Natijam, akkauntsizlarga 3 namuna savol.
