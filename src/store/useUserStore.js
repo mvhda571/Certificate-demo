@@ -39,7 +39,18 @@ function profileFromUser(user) {
   }
 }
 
-export const useUserStore = create(persist((set, get) => ({
+export const useUserStore = create(persist((set, get) => {
+  // Sessiya serverda tugagan bo'lsa (401 + 'unauthenticated'), foydalanuvchini chiqaramiz va kirish
+  // sahifasida "sessiya tugadi" deb ko'rsatamiz. Aks holda XP yoki profil o'zgarishi jimgina yo'qoladi.
+  // Eslatma: parol almashtirishdagi 401 'invalid_current_password' — bu sessiya emas, shuning uchun kod tekshiriladi.
+  const signOutIfSessionEnded = (response, result) => {
+    if (response.status === 401 && result?.error === 'unauthenticated' && get().isAuthenticated) {
+      get().setUnauthenticated('errSessionExpired')
+      return true
+    }
+    return false
+  }
+  return {
   isAuthenticated: false,
   authStatus: 'checking',
   authError: '',
@@ -87,14 +98,16 @@ export const useUserStore = create(persist((set, get) => ({
       body: JSON.stringify(payload),
     })
     const result = await response.json().catch(() => ({}))
+    signOutIfSessionEnded(response, result)
     if (!response.ok) throw new Error(result.error || 'profile_update_failed')
     set({ profile: profileFromUser(result.user) })
   },
   // Server'dagi joriy holatni qayta oladi (masalan admin obunani tasdiqlagandan keyin).
   refreshUser: async () => {
     const response = await fetch('/api/auth/me', { credentials: 'same-origin', headers: { Accept: 'application/json' }, cache: 'no-store' })
-    if (!response.ok) return
-    const { user } = await response.json().catch(() => ({}))
+    const result = await response.json().catch(() => ({}))
+    if (signOutIfSessionEnded(response, result) || !response.ok) return
+    const { user } = result
     if (user) set({ profile: profileFromUser(user), points: Number(user.points ?? user.xp) || 0 })
   },
   setAvatar: async (dataUrl) => {
@@ -105,6 +118,7 @@ export const useUserStore = create(persist((set, get) => ({
       ...(dataUrl ? { body: JSON.stringify({ image: dataUrl }) } : {}),
     })
     const result = await response.json().catch(() => ({}))
+    signOutIfSessionEnded(response, result)
     if (!response.ok) throw new Error(result.error || 'avatar_failed')
     set({ profile: profileFromUser(result.user) })
   },
@@ -116,6 +130,7 @@ export const useUserStore = create(persist((set, get) => ({
       body: JSON.stringify({ currentPassword, newPassword }),
     })
     const result = await response.json().catch(() => ({}))
+    signOutIfSessionEnded(response, result)
     if (!response.ok) throw new Error(result.error || 'password_change_failed')
   },
   logout: async () => {
@@ -145,6 +160,7 @@ export const useUserStore = create(persist((set, get) => ({
       body: JSON.stringify(reward),
     }).then(async (response) => {
       const result = await response.json().catch(() => ({}))
+      if (signOutIfSessionEnded(response, result)) return
       if (!response.ok) throw new Error(result.error || 'points_sync_failed')
       if (get().profile.userId !== userId) return
       const newStreak = Number(result.streak) || 0
@@ -167,7 +183,7 @@ export const useUserStore = create(persist((set, get) => ({
     })
   },
   toggleNotifications: () => set((state) => ({ notifications: !state.notifications })),
-}), {
+}}, {
   name: 'ncp-user',
   version: 5,
   partialize: (state) => ({ notifications: state.notifications }),
