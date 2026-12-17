@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom'
 import { HiArrowRight, HiClock, HiDocumentText } from 'react-icons/hi'
-import { examSubjects } from '../utils/examGenerator'
-import mathMockData from '../data/mathMockQuestions.json'
+import { examSubjects } from '../utils/examSubjects'
+import mathMockVariants from '../data/mathMockVariants.json'
 
-const math8001710Count = mathMockData.filter(question => question.variantId === '8001710' && !question.isSourceError && Number.isInteger(question.correctOption)).length
+// Variantlar ro'yxati (javobsiz) build vaqtida yaratiladi; savollarning o'zi serverdan keladi.
+const math8001710Count = mathMockVariants.find(variant => variant.id === '8001710')?.count || 0
 
 export function TestsPage() {
   return <div className="space-y-6"><section className="hero-panel"><p className="eyebrow">Milliy Sertifikat formati</p><h1 className="page-title">Fanlar bo‘yicha sinov testlari</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">Har bir testda 20% oson, 50% o‘rta va 30% yuqori darajadagi savollar mavjud. Har yangi urinishda savollar va javob variantlari qayta aralashtiriladi.</p></section>

@@ -142,6 +142,22 @@ export const useUserStore = create(persist((set, get) => {
     if (!response.ok) throw new Error('logout_failed')
     set({ isAuthenticated: false, authStatus: 'ready', authError: '', googleCredential: '', profile: emptyProfile, points: 0, pointsSyncStatus: 'idle', streakCelebration: 0, realtimeStatus: 'idle' })
   },
+  // Server qaytargan XP/streak natijasini profilga yozadi (/api/auth/rewards va /api/tests/submit uchun umumiy).
+  applyRewardResult: (result) => {
+    if (!result || result.xp === undefined) return
+    const newStreak = Number(result.streak) || 0
+    if (newStreak > (Number(get().profile.streak) || 0)) notifyStreak(newStreak)
+    set((state) => ({
+      points: Math.max(state.points, Number(result.xp) || 0),
+      profile: {
+        ...state.profile,
+        streak: newStreak,
+        lastStudyDate: dateKey(result.lastStudyDate || result.last_study_date) || state.profile.lastStudyDate,
+      },
+      streakCelebration: state.streakCelebration + (newStreak > (Number(state.profile.streak) || 0) ? 1 : 0),
+      pointsSyncStatus: 'synced',
+    }))
+  },
   addPoints: (points, reward) => {
     const expectedPoints = reward?.type === 'lesson' ? 100
       : reward?.type === 'study' ? 0
@@ -163,20 +179,7 @@ export const useUserStore = create(persist((set, get) => {
       if (signOutIfSessionEnded(response, result)) return
       if (!response.ok) throw new Error(result.error || 'points_sync_failed')
       if (get().profile.userId !== userId) return
-      const newStreak = Number(result.streak) || 0
-      if (newStreak > (Number(get().profile.streak) || 0)) notifyStreak(newStreak)
-      set((state) => {
-        return {
-          points: Math.max(state.points, Number(result.xp) || 0),
-          profile: {
-            ...state.profile,
-            streak: newStreak,
-            lastStudyDate: dateKey(result.lastStudyDate) || state.profile.lastStudyDate,
-          },
-          streakCelebration: state.streakCelebration + (newStreak > (Number(state.profile.streak) || 0) ? 1 : 0),
-          pointsSyncStatus: 'synced',
-        }
-      })
+      get().applyRewardResult(result)
     }).catch((error) => {
       console.error('[leaderboard] XP reward was not saved:', error.message)
       if (get().profile.userId === userId) set({ pointsSyncStatus: 'error' })

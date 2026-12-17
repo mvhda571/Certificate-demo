@@ -21,6 +21,7 @@ const migrations = [
   ['009-premium-manual.sql', new URL('../db/migrations/009-premium-manual.sql', import.meta.url)],
   ['010-learner-profile.sql', new URL('../db/migrations/010-learner-profile.sql', import.meta.url)],
   ['011-trial-avatar-replies.sql', new URL('../db/migrations/011-trial-avatar-replies.sql', import.meta.url)],
+  ['012-server-test-scoring.sql', new URL('../db/migrations/012-server-test-scoring.sql', import.meta.url)],
 ];
 
 try {

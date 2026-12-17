@@ -23,5 +23,13 @@ export const useTestStore = create(persist((set) => ({
     notifyTestReward(Math.max(0, Math.min(100, attempt.percent || 0)), xp)
     return { attempts: [{ ...attempt, xpEarned: xp }, ...state.attempts], errorLog: [...(attempt.errors || []), ...state.errorLog].slice(0, 50) }
   }),
+  // Serverda baholangan test (platforma testi, UZBMB): foiz va XP server javobidan olinadi, qayta yuborilmaydi.
+  recordServerTest: ({ questions, reward, ...attempt }) => set((state) => {
+    useMistakesStore.getState().recordTest({ testId: attempt.testId, title: attempt.title, errors: attempt.errors, questions })
+    useUserStore.getState().applyRewardResult(reward)
+    const xp = Number(reward?.awarded) || 0
+    if (xp > 0) notifyTestReward(attempt.percent, xp)
+    return { attempts: [{ ...attempt, xpEarned: xp }, ...state.attempts], errorLog: [...(attempt.errors || []), ...state.errorLog].slice(0, 50) }
+  }),
   clearErrors: () => set({ errorLog: [] }),
 }), { name: 'ncp-tests' }))

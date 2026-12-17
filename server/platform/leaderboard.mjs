@@ -5,8 +5,14 @@ const DAILY_XP_LIMIT = 3000;
 export const DAILY_TEST_XP_LIMIT = 1000;
 const LESSON_ID_PATTERN = /^[a-zA-Z0-9._-]{1,100}$/;
 // Test turlari: mavzu/progress testlari qaysi mavzuga tegishli ekanini `topicId` bilan bildiradi.
-const TEST_KINDS = new Set(['test', 'mock', 'midterm', 'final', 'progress', 'topic']);
+// 'mock' (platforma testi va UZBMB variantlari) bu ro'yxatda yo'q: ular serverda baholanadi (tests.mjs),
+// shuning uchun brauzer ular uchun foiz yuborib XP ola olmaydi.
+const TEST_KINDS = new Set(['test', 'midterm', 'final', 'progress', 'topic']);
 const TOPIC_TEST_KINDS = new Set(['progress', 'topic']);
+// Serverda baholanadigan testlar (platforma testi fanlari va UZBMB variantlari): ular uchun XP faqat
+// /api/tests/submit orqali beriladi. Ro'yxat examBank.json'dagi `subjects` bilan bir xil (testda tekshiriladi).
+export const SERVER_SCORED_SUBJECTS = new Set(['tarix', 'matematika', 'ona-tili', 'adabiyot']);
+export const isServerScoredTest = (testId) => SERVER_SCORED_SUBJECTS.has(testId) || String(testId).startsWith('math-uzbmb-');
 
 // Katalog `scripts/build-reward-catalog.mjs` bilan frontend ma'lumotlaridan yaratiladi.
 const catalogLessons = new Map(Object.entries(rewardCatalog.lessons).map(([key, ids]) => [key, new Set(ids)]));
@@ -48,7 +54,7 @@ export function parseXpReward(body) {
     const testId = String(body.testId ?? '');
     const kind = String(body.kind || 'test');
     const topicId = body.topicId === undefined || body.topicId === null || body.topicId === '' ? '' : String(body.topicId);
-    if (!isKnownTest(testId) || !TEST_KINDS.has(kind)) return null;
+    if (!isKnownTest(testId) || !TEST_KINDS.has(kind) || isServerScoredTest(testId)) return null;
     if (TOPIC_TEST_KINDS.has(kind) !== Boolean(topicId)) return null;
     if (topicId && !isKnownLesson(testId, topicId)) return null;
     if (!Number.isInteger(body.percent) || body.percent < 0 || body.percent > 100) return null;

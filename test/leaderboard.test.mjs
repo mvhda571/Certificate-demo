@@ -34,10 +34,18 @@ test('lesson rewards require a course and lesson that exist in the catalog', () 
 });
 
 test('test XP rewards accept only integer percentages from 0 to 100', () => {
-  assert.equal(parseXpReward({ type: 'test', testId: 'tarix', kind: 'mock', percent: 86 }).xp, 860);
-  assert.equal(parseXpReward({ type: 'test', testId: 'tarix', kind: 'mock', percent: 101 }), null);
-  assert.equal(parseXpReward({ type: 'test', testId: 'tarix', kind: 'mock', percent: 42.5 }), null);
-  assert.equal(parseXpReward({ type: 'test', testId: 'tarix', kind: 'mock', xp: 100000 }), null);
+  assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6-final', kind: 'final', percent: 86 }).xp, 860);
+  assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6-final', kind: 'final', percent: 101 }), null);
+  assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6-final', kind: 'final', percent: 42.5 }), null);
+  assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6-final', kind: 'final', xp: 100000 }), null);
+});
+
+test('server-scored exams cannot be rewarded with a browser-sent percentage', () => {
+  for (const kind of ['mock', 'test', 'final']) {
+    assert.equal(parseXpReward({ type: 'test', testId: 'tarix', kind, percent: 100 }), null);
+    assert.equal(parseXpReward({ type: 'test', testId: 'matematika', kind, percent: 100 }), null);
+    assert.equal(parseXpReward({ type: 'test', testId: 'math-uzbmb-8001710', kind, percent: 100 }), null);
+  }
 });
 
 test('test rewards reject unknown test ids and give one stable event id per test', () => {
@@ -54,7 +62,7 @@ test('topic and progress tests must name a real topic of that course', () => {
   assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6', kind: 'topic', topicId: '3', percent: 80 }).eventId, 'test:tarix-6:topic:3');
   assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6', kind: 'topic', topicId: '999', percent: 80 }), null);
   assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6', kind: 'topic', percent: 80 }), null);
-  assert.equal(parseXpReward({ type: 'test', testId: 'tarix', kind: 'mock', topicId: '1', percent: 80 }), null);
+  assert.equal(parseXpReward({ type: 'test', testId: 'tarix-6-final', kind: 'final', topicId: '1', percent: 80 }), null);
 });
 
 test('test XP is capped per Tashkent day inside the award query', async () => {
@@ -63,7 +71,7 @@ test('test XP is capped per Tashkent day inside the award query', async () => {
     query ||= strings.join('?');
     return [{ xp: 1200, streak: 1, last_study_date: '2026-02-02', awarded: 200 }];
   };
-  const reward = parseXpReward({ type: 'test', testId: 'tarix', kind: 'mock', percent: 50 });
+  const reward = parseXpReward({ type: 'test', testId: 'tarix-6-final', kind: 'final', percent: 50 });
   const result = await awardXp(sql, 'user-1', reward);
   assert.equal(result.awarded, 200);
   assert.match(query, /test_today/);

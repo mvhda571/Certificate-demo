@@ -6,6 +6,7 @@ import { handleTranscribeRequest } from './server/tutor/transcribe.mjs'
 import { handleAuthRequest } from './server/platform/auth.mjs'
 import { handlePaymentsRequest } from './server/platform/payments.mjs'
 import { handlePremiumRequest } from './server/platform/premium.mjs'
+import { handleTestsRequest } from './server/platform/tests.mjs'
 
 const apiRoutes = {
   '/api/tutor': { handle: handleTutorRequest, methods: ['GET', 'POST'] },
@@ -34,6 +35,8 @@ const apiRoutes = {
   '/api/payments/payme': { handle: handlePaymentsRequest, methods: ['POST'] },
   '/api/premium': { handle: handlePremiumRequest, methods: ['GET'] },
   '/api/premium/request': { handle: handlePremiumRequest, methods: ['POST'] },
+  '/api/tests/start': { handle: handleTestsRequest, methods: ['POST'] },
+  '/api/tests/submit': { handle: handleTestsRequest, methods: ['POST'] },
   '/api/admin/premium/requests': { handle: handlePremiumRequest, methods: ['GET', 'PATCH'] },
   '/api/admin/premium/receipt': { handle: handlePremiumRequest, methods: ['GET'] },
   '/api/admin/premium/cards': { handle: handlePremiumRequest, methods: ['GET', 'POST', 'PATCH', 'DELETE'] },
