@@ -1,20 +1,10 @@
 import { useEffect, useState } from 'react';
 import { useLiveQuery } from '@neon/realtime-react';
 import { realtimeClient } from '../realtime/client';
+import { fetchSealedQuery } from '../realtime/sealedQuery';
 import { useUserStore } from '../store/useUserStore';
 
-async function fetchSealedProfile() {
-  const response = await fetch('/api/auth/profile/live', {
-    method: 'POST',
-    credentials: 'same-origin',
-    headers: { Accept: 'application/json' },
-    cache: 'no-store',
-  });
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(payload.error || `http_${response.status}`);
-  if (!payload.sealedQuery) throw new Error('sealed_query_missing');
-  return payload.sealedQuery;
-}
+const fetchSealedProfile = () => fetchSealedQuery('/api/auth/profile/live');
 
 function LiveProfileSubscription({ userId, sealedQuery }) {
   const setProfileFromUser = useUserStore((state) => state.setProfileFromUser);

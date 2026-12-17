@@ -3,6 +3,7 @@ import { useLiveQuery } from '@neon/realtime-react'
 import { FaFire, FaMedal, FaTrophy } from 'react-icons/fa'
 import { FiStar } from 'react-icons/fi'
 import { realtimeClient } from '../realtime/client'
+import { fetchSealedQuery } from '../realtime/sealedQuery'
 import { useUserStore } from '../store/useUserStore'
 import { getStreakWeek } from '../utils/streak'
 import { formatNumber } from '../utils/format'
@@ -15,18 +16,7 @@ const podium = {
 
 const initials = name => name.split(' ').map(part => part[0]).join('').slice(0, 2).toUpperCase()
 
-async function fetchLeaderboardQuery() {
-  const response = await fetch('/api/leaderboard/live', {
-    method: 'POST',
-    credentials: 'same-origin',
-    headers: { Accept: 'application/json' },
-    cache: 'no-store',
-  })
-  const result = await response.json().catch(() => ({}))
-  if (!response.ok) throw new Error(result.error || `http_${response.status}`)
-  if (!result.sealedQuery) throw new Error('sealed_query_missing')
-  return result.sealedQuery
-}
+const fetchLeaderboardQuery = () => fetchSealedQuery('/api/leaderboard/live')
 
 function StudentAvatar({ student }) {
   return student.photoURL
