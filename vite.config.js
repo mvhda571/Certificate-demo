@@ -143,7 +143,8 @@ export default defineConfig(({ mode }) => {
           // Asosiy JS bundle konspekt matnlari tufayli katta (~7 MB); standart 2 MB chegarasini oshiramiz.
           maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
           navigateFallback: '/index.html',
-          navigateFallbackDenylist: [/^\/api\//],
+          // PDF va boshqa fayllar (nuqtali yo'llar) index.html bilan almashtirilmasin: telefonda PDF ochish/yuklash buzilardi.
+          navigateFallbackDenylist: [/^\/api\//, /\/[^/?]+\.[^/?]+$/],
           runtimeCaching: [
             {
               urlPattern: ({ url }) => url.pathname.startsWith('/api/'),

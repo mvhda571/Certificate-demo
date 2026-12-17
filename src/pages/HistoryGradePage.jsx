@@ -15,6 +15,7 @@ import { useLessonView } from '../hooks/useLessonView'
 import { LessonBackButton } from '../components/LessonBackButton'
 import { TranslationBadge } from '../components/TranslationBadge'
 import { wrongAnswers } from '../store/useMistakesStore'
+import PdfFrame from '../components/PdfFrame'
 
 const EXAM_SIZES = { midterm: 20, final: 30 }
 
@@ -157,6 +158,6 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
     <ExamProctorModals proctor={proctor}/>
     {activeTest && <ProctoredExam key={activeTest.attempt} exam={activeTest} topics={course.topics} durationSeconds={TEST_DURATION_SECONDS} onComplete={submitTest} onClose={() => setActiveTest(null)} onRetry={() => { const kind = activeTest.kind; setActiveTest(null); startTest(kind) }} onOpenTopic={openTopic} actions={testActions()}/>}
     {exam &&<Exam {...exam} onClose={() => setExam(null)} onComplete={(score, errors) => completeTest({id:Date.now(), title:exam.title, testId:subjectKey, type:exam.type, topicId:exam.lessonId, score, percent:Math.round(score/exam.questions.length*100), questions:exam.questions, errors:errors.map((item,index)=>({...item,id:`${subjectKey}-${Date.now()}-${index}`,topic:active.title,front:item.text,back:item.options[item.answer]}))})}/>} 
-    {viewer && <div className="fixed inset-0 z-[80] flex flex-col bg-slate-950/90 p-3 sm:p-6"><div className="mx-auto flex w-full max-w-6xl items-center justify-between rounded-t-2xl bg-white px-4 py-3 dark:bg-slate-900"><b>{grade}-sinf tarix darsligi</b><div className="flex gap-2"><a href={data.pdf} download className="btn-primary"><FiDownload/> Yuklab olish</a><button onClick={() => setViewer(false)} className="icon-button"><FiX/></button></div></div><iframe title={`${grade}-sinf tarix`} src={data.pdf} className="mx-auto h-full w-full max-w-6xl rounded-b-2xl bg-white"/></div>}
+    {viewer && <div className="fixed inset-0 z-[80] flex flex-col bg-slate-950/90 p-3 sm:p-6"><div className="mx-auto flex w-full max-w-6xl items-center justify-between rounded-t-2xl bg-white px-4 py-3 dark:bg-slate-900"><b>{grade}-sinf tarix darsligi</b><div className="flex gap-2"><a href={data.pdf} download className="btn-primary"><FiDownload/> Yuklab olish</a><button onClick={() => setViewer(false)} className="icon-button"><FiX/></button></div></div><PdfFrame title={`${grade}-sinf tarix`} src={data.pdf}/></div>}
   </div>
 }
