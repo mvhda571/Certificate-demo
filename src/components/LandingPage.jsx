@@ -13,7 +13,7 @@ const FEATURE_ICONS = [FiBookOpen, FiTarget, FiMessageCircle, FiGrid, FiAlertCir
 const AUDIENCE_ICONS = [FiUsers, FiAward, FiCheck, FiBriefcase]
 const STEP_ICONS = [FiUserPlus, FiTarget, FiCalendar]
 const YEAR = new Date().getFullYear()
-const BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME
+const BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'certificate_academy_bot'
 
 function Reveal({ children, delay = 0, className = '' }) {
   const reduce = useReducedMotion()
