@@ -22,6 +22,7 @@ const migrations = [
   ['010-learner-profile.sql', new URL('../db/migrations/010-learner-profile.sql', import.meta.url)],
   ['011-trial-avatar-replies.sql', new URL('../db/migrations/011-trial-avatar-replies.sql', import.meta.url)],
   ['012-telegram.sql', new URL('../db/migrations/012-telegram.sql', import.meta.url)],
+  ['013-telegram-admin-referral.sql', new URL('../db/migrations/013-telegram-admin-referral.sql', import.meta.url)],
 ];
 
 try {

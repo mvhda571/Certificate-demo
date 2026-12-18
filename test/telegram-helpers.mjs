@@ -65,6 +65,9 @@ export function callbackUpdate(updateId, chatId, data) {
 export const baseRoutes = (account = null, session = null) => [
   ['INSERT INTO telegram_updates', () => [{ update_id: 1 }]],
   ['INSERT INTO auth_rate_limits', () => [{ hit_count: 1 }]],
+  ['INSERT INTO telegram_chats', () => []],
+  ['SET referred_by = tc.referred_by', () => []],
+  ['SET referral_rewarded_at', () => []],
   ['FROM telegram_accounts ta', () => (account ? [account] : [])],
   ['INSERT INTO telegram_sessions', () => []],
   ['FROM telegram_sessions', () => (session ? [session] : [])],

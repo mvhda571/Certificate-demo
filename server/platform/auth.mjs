@@ -7,6 +7,7 @@ import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
+import { applySignupReferral } from './referral.mjs';
 import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
 
 const RATE_WINDOW_MINUTES = 15;
@@ -280,6 +281,7 @@ async function register(request, sql) {
     RETURNING *
   `;
   if (!row) throw new HttpError(409, 'email_exists');
+  await applySignupReferral(sql, request, row.id);
   return json(201, { user: userView(row) });
 }
 
@@ -378,6 +380,7 @@ async function googleLogin(request, sql, context) {
 
   const row = await upsertGoogleAccount(sql, google);
   if (!row || row.status !== 'active') throw new HttpError(409, 'google_account_conflict');
+  await applySignupReferral(sql, request, row.id);
   const setCookie = await createSession(sql, row.id, request, countryCodeFromContext(context));
   return json(200, { user: userView(row) }, { 'Set-Cookie': setCookie });
 }

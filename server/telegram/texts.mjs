@@ -8,6 +8,16 @@ const uz = {
   menuPremium: '💎 Obuna',
   menuReminder: '⏰ Eslatma',
   menuSettings: '⚙️ Sozlamalar',
+  menuInvite: '👥 Do‘stlarni taklif qilish',
+  inviteText: '<b>👥 Do‘stlarni taklif qilish</b>\nDo‘stingiz havola orqali ro‘yxatdan o‘tib Telegramini ulasa, sizga <b>+7 kun obuna</b> qo‘shiladi.\n\n🤖 Bot: {bot}\n🌐 Sayt: {site}\n\nTaklif qilinganlar: <b>{invited}</b>, bonus berilgan: <b>{rewarded}</b>',
+  referralBonus: '🎉 Siz taklif qilgan do‘stingiz Telegramini uladi — obunangizga +7 kun qo‘shildi!',
+  adminMenu: '<b>🛠 Admin panel</b>',
+  adminStatsButton: '📊 Statistika',
+  adminUsersButton: '👥 Foydalanuvchilar',
+  adminBroadcastButton: '📢 Xabar yuborish',
+  adminBotStats: '\n<b>🤖 Bot</b>\n/start bosganlar: {started}\nUlanganlar: {linked}\nSpam qilganlar (1 daqiqada 20+ xabar): {spammers}',
+  adminUsersTitle: '<b>👥 Foydalanuvchilar</b> ({from}–{to} / {total})',
+  adminNotLinked: 'ulanmagan',
   linkInvalid: '❌ Ulash kodi topilmadi. Saytda Profil → Telegramni ulash tugmasini qayta bosing.',
   linkExpired: '❌ Ulash kodi muddati tugagan (10 daqiqa). Saytda Profil → Telegramni ulash tugmasini qayta bosing.',
   linkUsed: '❌ Bu ulash kodi allaqachon ishlatilgan. Saytda Profil → Telegramni ulash tugmasini qayta bosing.',
@@ -182,6 +192,16 @@ const ru = {
   menuPremium: '💎 Подписка',
   menuReminder: '⏰ Напоминание',
   menuSettings: '⚙️ Настройки',
+  menuInvite: '👥 Пригласить друзей',
+  referralBonus: '🎉 Приглашённый вами друг подключил Telegram — к вашей подписке добавлено +7 дней!',
+  adminMenu: '<b>🛠 Админ-панель</b>',
+  adminStatsButton: '📊 Статистика',
+  adminUsersButton: '👥 Пользователи',
+  adminBroadcastButton: '📢 Рассылка',
+  adminBotStats: '\n<b>🤖 Бот</b>\nНажали /start: {started}\nПодключены: {linked}\nСпамили (20+ сообщений за минуту): {spammers}',
+  adminUsersTitle: '<b>👥 Пользователи</b> ({from}–{to} / {total})',
+  adminNotLinked: 'не подключён',
+  inviteText: '<b>👥 Пригласить друзей</b>\nЕсли друг зарегистрируется по ссылке и подключит Telegram, вам добавится <b>+7 дней подписки</b>.\n\n🤖 Бот: {bot}\n🌐 Сайт: {site}\n\nПриглашено: <b>{invited}</b>, бонус получен: <b>{rewarded}</b>',
   linkInvalid: '❌ Код подключения не найден. Нажмите на сайте Профиль → Подключить Telegram ещё раз.',
   linkExpired: '❌ Срок кода истёк (10 минут). Нажмите на сайте Профиль → Подключить Telegram ещё раз.',
   linkUsed: '❌ Этот код уже использован. Нажмите на сайте Профиль → Подключить Telegram ещё раз.',
@@ -356,6 +376,16 @@ const en = {
   menuPremium: '💎 Subscription',
   menuReminder: '⏰ Reminder',
   menuSettings: '⚙️ Settings',
+  menuInvite: '👥 Invite friends',
+  referralBonus: '🎉 A friend you invited connected Telegram — +7 days were added to your subscription!',
+  adminMenu: '<b>🛠 Admin panel</b>',
+  adminStatsButton: '📊 Statistics',
+  adminUsersButton: '👥 Users',
+  adminBroadcastButton: '📢 Broadcast',
+  adminBotStats: '\n<b>🤖 Bot</b>\nPressed /start: {started}\nConnected: {linked}\nSpammers (20+ messages in a minute): {spammers}',
+  adminUsersTitle: '<b>👥 Users</b> ({from}–{to} / {total})',
+  adminNotLinked: 'not connected',
+  inviteText: '<b>👥 Invite friends</b>\nIf a friend signs up with your link and connects Telegram, you get <b>+7 days of subscription</b>.\n\n🤖 Bot: {bot}\n🌐 Website: {site}\n\nInvited: <b>{invited}</b>, bonus received: <b>{rewarded}</b>',
   linkInvalid: '❌ Link code not found. Press Profile → Connect Telegram on the website again.',
   linkExpired: '❌ The link code has expired (10 minutes). Press Profile → Connect Telegram on the website again.',
   linkUsed: '❌ This link code has already been used. Press Profile → Connect Telegram on the website again.',
@@ -539,7 +569,7 @@ export function t(lang, key, params = {}) {
 
 // Asosiy menyu tugmasi qaysi tilda bosilgan bo'lsa ham bir xil amalni topish uchun.
 export function menuAction(text) {
-  for (const key of ['menuTest', 'menuStats', 'menuRating', 'menuLessons', 'menuTutor', 'menuPremium', 'menuReminder', 'menuSettings']) {
+  for (const key of ['menuTest', 'menuStats', 'menuRating', 'menuLessons', 'menuInvite', 'menuTutor', 'menuPremium', 'menuReminder', 'menuSettings']) {
     if (LANGUAGES.some((lang) => TEXTS[lang]?.[key] === text)) return key;
   }
   return null;

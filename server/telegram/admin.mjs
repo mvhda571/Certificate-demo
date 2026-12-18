@@ -17,9 +17,52 @@ const adminOnly = (handler) => async (ctx, ...rest) => {
   return ctx.reply(ctx.tr('unknown'));
 };
 
+const USERS_PAGE = 10;
+
 async function stats(ctx) {
   const data = await collectStats(ctx.sql, trialDays());
-  return ctx.reply(statsText(ctx.lang, data), { parse_mode: 'HTML' });
+  const [bot] = await ctx.sql`
+    SELECT count(*)::int AS started, (count(*) FILTER (WHERE spam_count > 0))::int AS spammers,
+      (SELECT count(*)::int FROM telegram_accounts) AS linked
+    FROM telegram_chats
+  `;
+  return ctx.reply(`${statsText(ctx.lang, data)}\n${ctx.tr('adminBotStats', bot)}`, { parse_mode: 'HTML' });
+}
+
+// /admin: saytdagi admin paneldagi asosiy bo'limlar (statistika, foydalanuvchilar, xabar yuborish).
+const adminMenu = (ctx) => ctx.reply(ctx.tr('adminMenu'), {
+  parse_mode: 'HTML',
+  reply_markup: new InlineKeyboard()
+    .text(ctx.tr('adminStatsButton'), 'ad:stats').row()
+    .text(ctx.tr('adminUsersButton'), 'ad:users').row()
+    .text(ctx.tr('adminBroadcastButton'), 'ad:bc'),
+});
+
+// Foydalanuvchilar: sayt nomi va ulangan Telegram @username, 10 tadan sahifalab.
+async function users(ctx) {
+  const page = Math.max(0, Number(ctx.match?.[1]) || 0);
+  const rows = await ctx.sql`
+    SELECT u.display_name, u.first_name, u.role, tc.username, ta.chat_id, count(*) OVER ()::int AS total
+    FROM app_users u
+    LEFT JOIN telegram_accounts ta ON ta.user_id = u.id
+    LEFT JOIN telegram_chats tc ON tc.chat_id = ta.chat_id
+    ORDER BY u.created_at DESC
+    LIMIT ${USERS_PAGE} OFFSET ${page * USERS_PAGE}
+  `;
+  const total = rows[0]?.total || 0;
+  const lines = [ctx.tr('adminUsersTitle', { from: total ? page * USERS_PAGE + 1 : 0, to: page * USERS_PAGE + rows.length, total })];
+  rows.forEach((row, i) => {
+    const name = escapeHtml(row.display_name || row.first_name || '—');
+    const tg = row.chat_id ? (row.username ? `@${escapeHtml(row.username)}` : `id ${row.chat_id}`) : ctx.tr('adminNotLinked');
+    lines.push(`${page * USERS_PAGE + i + 1}. ${name}${row.role === 'admin' ? ' 🛠' : ''} — ${tg}`);
+  });
+  const keyboard = new InlineKeyboard();
+  if (page > 0) keyboard.text('◀️', `ad:u:${page - 1}`);
+  if ((page + 1) * USERS_PAGE < total) keyboard.text('▶️', `ad:u:${page + 1}`);
+  const extra = { parse_mode: 'HTML', reply_markup: keyboard };
+  await ctx.answerCallbackQuery();
+  // ◀️ ▶️ shu xabarni almashtiradi, menyudan esa yangi xabar.
+  return ctx.callbackQuery.data.startsWith('ad:u:') ? ctx.editMessageText(lines.join('\n'), extra) : ctx.reply(lines.join('\n'), extra);
 }
 
 async function broadcastStart(ctx) {
@@ -80,6 +123,11 @@ async function cancel(ctx) {
 
 export function registerAdmin(bot, stateHandlers) {
   bot.command('stats', adminOnly(stats));
+  bot.command('admin', adminOnly(adminMenu));
+  bot.callbackQuery('ad:stats', adminOnly(async (ctx) => { await ctx.answerCallbackQuery(); return stats(ctx); }));
+  bot.callbackQuery('ad:users', adminOnly(users));
+  bot.callbackQuery(/^ad:u:(\d{1,4})$/, adminOnly(users));
+  bot.callbackQuery('ad:bc', adminOnly(async (ctx) => { await ctx.answerCallbackQuery(); return broadcastStart(ctx); }));
   bot.command('broadcast', adminOnly(broadcastStart));
   bot.callbackQuery(/^bc:a:(\w+)$/, adminOnly(chooseAudience));
   bot.callbackQuery('bc:send', adminOnly(confirm));

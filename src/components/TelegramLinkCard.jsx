@@ -94,6 +94,14 @@ export function TelegramLinkCard() {
     {linked && status.blocked && <p className="text-sm text-amber-600">Bot Telegramda bloklangan. Xabarlar kelishi uchun botni oching va /start bosing.</p>}
     {linked && status.linkedAt && <p className="text-sm text-slate-500">Ulangan sana: {new Date(status.linkedAt).toLocaleDateString('uz-UZ')}</p>}
     {!linked && waiting && <p className="text-sm text-slate-500">Telegramda botni ochib <b>Start</b> tugmasini bosing. Havola 10 daqiqa amal qiladi.</p>}
+    {status?.referral && <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
+      <p className="font-bold">👥 Do‘stlarni taklif qilish</p>
+      <p className="text-slate-500">Do‘stingiz shu havola orqali ro‘yxatdan o‘tib Telegramini ulasa, sizga +7 kun obuna qo‘shiladi. Taklif qilinganlar: <b>{status.referral.invited}</b>, bonus berilgan: <b>{status.referral.rewarded}</b>.</p>
+      <div className="flex gap-2">
+        <input readOnly value={status.referral.siteLink} onFocus={event => event.target.select()} className="form-input min-w-0 flex-1 text-xs" aria-label="Taklif havolasi"/>
+        <button type="button" className="btn-secondary" onClick={() => navigator.clipboard?.writeText(status.referral.siteLink).then(() => toast.success('Havola nusxalandi'), () => {})}>Nusxalash</button>
+      </div>
+    </div>}
     {status?.botUsername === null && <p className="text-sm text-slate-500">Bot hali sozlanmagan.</p>}
     <div className="flex flex-wrap gap-2">
       {linked

@@ -1,10 +1,11 @@
 import { Bot, InlineKeyboard } from 'grammy';
 import { botInfo, botToken, escapeHtml, redact, siteUrl } from './util.mjs';
 import { LANGUAGES, menuAction, normalizeLanguage, t } from './texts.mjs';
-import { consumeLinkCode, getChatLanguage, peekLinkCode, getSession, hitChatLimit, linkChat, loadAccount, setChatLanguage, setSession, unlinkUser } from './store.mjs';
+import { consumeLinkCode, getChatLanguage, peekLinkCode, recordChat, getSession, hitChatLimit, linkChat, loadAccount, setChatLanguage, setSession, unlinkUser } from './store.mjs';
 import { displayName, mainMenu, requireAccount, siteButton } from './ui.mjs';
 import { daysUntil, registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 import { validateProfileInput } from '../platform/auth.mjs';
+import { referralInfo, rewardReferral, validReferralId } from '../platform/referral.mjs';
 import { premiumMenu, registerSubscription } from './subscription.mjs';
 import { registerAdmin } from './admin.mjs';
 import { REMINDER_HOURS } from './jobs.mjs';
@@ -51,7 +52,13 @@ function contextMiddleware(sql) {
 
 const guestKeyboard = (ctx) => new InlineKeyboard().webApp(ctx.tr('startOnSite'), siteUrl());
 
-const start = (ctx) => startWith(ctx, String(ctx.match || '').trim());
+async function start(ctx) {
+  const payload = String(ctx.match || '').trim();
+  // ref_ID — taklif havolasi: chatga yoziladi (o'zini taklif qilib bo'lmaydi), keyin oddiy /start kabi davom etadi.
+  const referrer = payload.startsWith('ref_') ? validReferralId(payload.slice(4)) : null;
+  await recordChat(ctx.sql, ctx.chat.id, ctx.from?.username, referrer && referrer !== ctx.account?.id ? referrer : null);
+  return startWith(ctx, payload.startsWith('ref_') ? '' : payload);
+}
 
 async function startWith(ctx, payload) {
   // Birinchi kirishda til so'raladi; ulash kodi sessiyada saqlanib, til tanlangach davom etadi.
@@ -82,6 +89,8 @@ async function startWith(ctx, payload) {
     }
     ctx.account = await loadAccount(ctx.sql, ctx.chat.id);
     if (ctx.account?.status !== 'active') return ctx.reply(ctx.tr('suspended'));
+    const reward = await rewardReferral(ctx.sql, result.userId, ctx.chat.id);
+    if (reward?.referrerChatId) await ctx.api.sendMessage(reward.referrerChatId, t('uz', 'referralBonus')).catch(() => {});
     await setSession(ctx.sql, ctx.chat.id, 'idle');
     return ctx.html(ctx.tr('linkOk', { name: escapeHtml(displayName(ctx.account)) }), { reply_markup: mainMenu(ctx.lang) });
   }
@@ -184,7 +193,16 @@ async function saveExamDate(ctx) {
   return ctx.reply(`${ctx.tr('examSaved')}\n${days >= 0 ? ctx.tr('statsExam', { days }) : ctx.tr('statsExamPassed')}`, { reply_markup: mainMenu(ctx.lang) });
 }
 
+// 👥 Do'stlarni taklif qilish: bot va sayt havolasi, nechta odam taklif qilingani.
+async function invite(ctx) {
+  const info = await referralInfo(ctx.sql, ctx.account.id);
+  return ctx.html(ctx.tr('inviteText', {
+    bot: escapeHtml(info.botLink || ''), site: escapeHtml(info.siteLink), invited: info.invited, rewarded: info.rewarded,
+  }), { link_preview_options: { is_disabled: true } });
+}
+
 export const MENU_HANDLERS = {
+  menuInvite: requireAccount(invite),
   menuTest: testMenu,
   menuStats: statsMenu,
   menuRating: requireAccount(rating),

@@ -3,7 +3,8 @@ import { createHash, randomBytes } from 'node:crypto';
 // Telegram bot bazasi: update'lar, suhbat holati, ulash kodlari, ulangan akkauntlar, chat limiti.
 
 const LINK_CODE_MINUTES = 10;
-const CHAT_LIMIT = 30;
+// 1 daqiqada 20 tadan ko'p xabar — spam: bloklanadi va telegram_chats.spam_count ga yoziladi.
+const CHAT_LIMIT = 20;
 const CHAT_WINDOW_SECONDS = 60;
 
 const hashCode = (code) => createHash('sha256').update(String(code)).digest('hex');
@@ -38,7 +39,26 @@ export async function hitChatLimit(sql, chatId) {
       END
     RETURNING hit_count
   `;
-  return Number(bucket?.hit_count || 0) > CHAT_LIMIT;
+  const hits = Number(bucket?.hit_count || 0);
+  if (hits === CHAT_LIMIT + 1) {
+    await sql`
+      INSERT INTO telegram_chats (chat_id, spam_count, last_spam_at) VALUES (${chatId}, 1, now())
+      ON CONFLICT (chat_id) DO UPDATE SET spam_count = telegram_chats.spam_count + 1, last_spam_at = now()
+    `;
+  }
+  return hits > CHAT_LIMIT;
+}
+
+// /start bosgan har chat (statistika, admin ro'yxatidagi @username) va bot orqali kelgan taklif (birinchisi saqlanadi).
+export async function recordChat(sql, chatId, username, referrerId) {
+  await sql`
+    INSERT INTO telegram_chats (chat_id, username, referred_by, referred_at)
+    VALUES (${chatId}, ${username || null}, (SELECT id FROM app_users WHERE id = ${referrerId}), CASE WHEN ${referrerId}::text IS NULL THEN NULL ELSE now() END)
+    ON CONFLICT (chat_id) DO UPDATE SET
+      username = EXCLUDED.username,
+      referred_by = COALESCE(telegram_chats.referred_by, EXCLUDED.referred_by),
+      referred_at = COALESCE(telegram_chats.referred_at, EXCLUDED.referred_at)
+  `;
 }
 
 export async function getSession(sql, chatId) {

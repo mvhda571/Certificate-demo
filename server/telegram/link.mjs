@@ -3,6 +3,7 @@ import { findSessionUser } from '../platform/session.mjs';
 import { isSameOrigin } from '../tutor/http.mjs';
 import { createLinkCode, unlinkUser } from './store.mjs';
 import { botUsername, redact } from './util.mjs';
+import { referralInfo } from '../platform/referral.mjs';
 
 // Saytdagi Profil → "Telegram botni ulash": GET holat, POST bir martalik havola, DELETE uzish.
 function json(status, payload) {
@@ -23,7 +24,7 @@ async function handle(request) {
 
   if (method === 'GET') {
     const [row] = await sql`SELECT linked_at, blocked FROM telegram_accounts WHERE user_id = ${user.id}`;
-    return json(200, { linked: Boolean(row), linkedAt: row?.linked_at || null, blocked: Boolean(row?.blocked), botUsername: botUsername() || null });
+    return json(200, { linked: Boolean(row), linkedAt: row?.linked_at || null, blocked: Boolean(row?.blocked), botUsername: botUsername() || null, referral: await referralInfo(sql, user.id) });
   }
   if (method === 'DELETE') {
     await unlinkUser(sql, user.id);
