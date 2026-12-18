@@ -98,7 +98,7 @@ export function TelegramLinkCard() {
     <div className="flex flex-wrap gap-2">
       {linked
         ? <button type="button" disabled={busy} onClick={disconnect} className="btn-secondary disabled:opacity-60">Uzish</button>
-        : <button type="button" disabled={busy || !status || status.botUsername === null} onClick={connect} className="btn-primary disabled:opacity-60"><FiSend/> Telegram botni ulash</button>}
+        : <button type="button" disabled={busy || !status || status.botUsername === null} onClick={connect} className="btn-primary disabled:opacity-60"><FiSend/> Telegramni ulash</button>}
       {linked && status.botUsername && <a href={`https://t.me/${status.botUsername}`} target="_blank" rel="noreferrer" className="btn-secondary"><FiSend/> Botni ochish</a>}
     </div>
   </section>

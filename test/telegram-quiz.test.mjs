@@ -82,3 +82,22 @@ test('an expired student cannot start a test and is pointed to the subscription'
   assert.match(message.text, /sinov muddati tugagan/);
   assert.equal(message.reply_markup.inline_keyboard[0][0].callback_data, 'premium');
 });
+
+test('finishing the daily test adds XP through the site XP events, once per day', async () => {
+  const question = BANK.find((q) => q.subject === 'tarix');
+  const data = { nonce: 'abcdef12', mode: 'daily', ids: [question.id], index: 0, correct: 0, wrong: [], skipped: 0 };
+  let reward;
+  const sql = mockSql([
+    ...baseRoutes(student(), { state: 'quiz', data }).filter(([pattern]) => pattern !== 'INSERT INTO telegram_sessions'),
+    ['UPDATE telegram_sessions', () => [{ chat_id: 42 }]],
+    ['INSERT INTO telegram_quiz_answers', () => []],
+    ['INSERT INTO telegram_sessions', () => []],
+    ['INSERT INTO app_xp_events', (values) => { reward = values; return [{ xp: 20, streak: 1, last_study_date: '2026-12-18', awarded: 20 }]; }],
+  ]);
+  const bot = createBot({ sql });
+  const calls = fakeApi(bot);
+  await bot.handleUpdate(callbackUpdate(14, 42, `qa:abcdef12:0:${question.correct}`));
+
+  assert.ok(reward.some((value) => String(value).startsWith('tg-daily:')));
+  assert.ok(calls.some(({ payload }) => /\+20 XP/.test(payload.text || '')));
+});

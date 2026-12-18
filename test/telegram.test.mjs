@@ -77,7 +77,7 @@ test('/start with an expired link code does not link the chat', async () => {
   await bot.handleUpdate(textUpdate(2, 42, '/start abcdefghijklmnop'));
 
   assert.equal(sql.ran('INSERT INTO telegram_accounts'), false);
-  assert.match(calls.find(({ method }) => method === 'sendMessage').payload.text, /muddati tugagan/);
+  assert.match(calls.find(({ method }) => method === 'sendMessage').payload.text, /Havola eskirgan, saytdan qayta bosing/);
 });
 
 test('/start with a valid code links the chat and shows the menu', async () => {

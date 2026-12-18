@@ -1,6 +1,6 @@
 import { randomBytes } from 'node:crypto';
 import { InlineKeyboard } from 'grammy';
-import { awardXp } from '../platform/leaderboard.mjs';
+import { awardXp, DailyXpLimitError } from '../platform/leaderboard.mjs';
 import { tashkentDay } from '../tutor/quota.mjs';
 import { dailyQuestions, questionById, pickQuestions, SUBJECTS } from './questions.mjs';
 import { advanceSession, getSession, setSession } from './store.mjs';
@@ -70,8 +70,15 @@ async function finishQuiz(ctx, data) {
     }
   }
   if (data.mode === 'daily' && ctx.account) {
-    // Bot testi uchun XP berilmaydi: faqat sayt bilan umumiy streak (`study`).
-    const result = await awardXp(ctx.sql, ctx.account.id, { type: 'study', xp: 0 });
+    // Kunlik test: har to'g'ri javob 20 XP, kuniga bir marta (event_id), saytdagi XP limitlari bilan bir xil yo'l.
+    const xp = data.correct * 20;
+    let result = xp > 0
+      ? await awardXp(ctx.sql, ctx.account.id, {
+        eventId: `tg-daily:${tashkentDay()}`, type: 'test', xp, subjectId: 'telegram', lessonTitle: `Telegram kunlik test · ${percent}%`,
+      }).catch((error) => { if (error instanceof DailyXpLimitError) return null; throw error; })
+      : null;
+    if (result?.awarded) lines.push('', ctx.tr('dailyXp', { xp: result.awarded }));
+    if (!result?.awarded) result = await awardXp(ctx.sql, ctx.account.id, { type: 'study', xp: 0 });
     lines.push('', ctx.tr('dailyDone', { streak: result.streak }));
   }
   if (data.mode === 'sample') {
@@ -185,6 +192,16 @@ export async function showStats(ctx) {
   if (account.role === 'student') lines.push(ctx.tr('statsRank', { place: rank?.place || 1 }));
   const examDays = daysUntil(account.exam_date);
   lines.push(examDays === null ? ctx.tr('statsNoExam') : examDays >= 0 ? ctx.tr('statsExam', { days: examDays }) : ctx.tr('statsExamPassed'));
+  // Oxirgi testlar: sayt va bot testlari bitta jadvalda (app_xp_events).
+  const recent = await ctx.sql`
+    SELECT lesson_title, xp, created_at FROM app_xp_events
+    WHERE user_id = ${account.id} AND event_type = 'test'
+    ORDER BY created_at DESC LIMIT 5
+  `;
+  if (recent.length) {
+    lines.push('', ctx.tr('statsRecent'));
+    for (const row of recent) lines.push(`• ${escapeHtml(row.lesson_title || 'Test')} — +${Number(row.xp)} XP`);
+  }
   lines.push('', `<b>${ctx.tr('statsBot')}</b>`);
   if (!subjects.length) lines.push(ctx.tr('statsBotEmpty'));
   for (const subject of SUBJECTS) {

@@ -1,12 +1,10 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import { DatabaseUnavailableError, getDatabase } from '../platform/db.mjs';
 import { createSession } from '../platform/session.mjs';
-import { autoLinkByUsername } from './store.mjs';
-import { normalizeLanguage } from './texts.mjs';
 import { botToken, redact } from './util.mjs';
 
 // Sayt bot ichida (Telegram Mini App) ochilganda parolsiz kirish: Telegram imzolagan initData bot tokeni bilan
-// tekshiriladi, chat ulangan (yoki profildagi @username bilan hozir ulangan) akkauntga sessiya ochiladi.
+// tekshiriladi, faqat saytdan bir martalik kod bilan ulangan chatning akkauntiga sessiya ochiladi.
 const MAX_AGE_SECONDS = 24 * 60 * 60;
 const MAX_BODY_CHARS = 8192;
 
@@ -55,7 +53,6 @@ export async function handleTelegramLogin(request, deps = {}) {
   try {
     const sql = deps.sql || getDatabase();
     // Shaxsiy chat id = Telegram foydalanuvchi id.
-    await autoLinkByUsername(sql, tgUser.id, tgUser.username, normalizeLanguage(tgUser.language_code));
     const [user] = await sql`
       SELECT u.id FROM telegram_accounts ta JOIN app_users u ON u.id = ta.user_id
       WHERE ta.chat_id = ${tgUser.id} AND u.status = 'active'

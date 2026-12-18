@@ -120,23 +120,6 @@ export async function consumeLinkCode(sql, code, now = Date.now()) {
   return used ? { userId: used.user_id } : { error: 'used' };
 }
 
-// Saytdagi profildagi Telegram (@username) bilan avtomatik ulash. Faqat bitta akkaunt mos kelsa, u faol o'quvchi
-// bo'lsa va hali hech qaysi chatga ulanmagan bo'lsa. Adminlar faqat saytdagi bir martalik havola bilan ulanadi.
-export async function autoLinkByUsername(sql, chatId, username, language) {
-  if (!/^[a-zA-Z0-9_]{5,32}$/.test(String(username || ''))) return false;
-  const matches = await sql`
-    SELECT u.id, u.role, u.status, EXISTS (SELECT 1 FROM telegram_accounts ta WHERE ta.user_id = u.id) AS linked
-    FROM app_users u WHERE lower(u.telegram) = lower(${`@${username}`}) LIMIT 2
-  `;
-  const [user] = matches;
-  if (matches.length !== 1 || user.role !== 'student' || user.status !== 'active' || user.linked) return false;
-  const rows = await sql`
-    INSERT INTO telegram_accounts (chat_id, user_id, language) VALUES (${chatId}, ${user.id}, ${language})
-    ON CONFLICT DO NOTHING RETURNING chat_id
-  `;
-  return rows.length > 0;
-}
-
 // Bitta akkaunt — bitta chat: akkaunt boshqa chatga ulangan bo'lsa, eski ulanish olib tashlanadi.
 export async function linkChat(sql, chatId, userId, language) {
   await sql`DELETE FROM telegram_accounts WHERE user_id = ${userId} AND chat_id <> ${chatId}`;

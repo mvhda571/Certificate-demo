@@ -1,7 +1,7 @@
 import { Bot, InlineKeyboard } from 'grammy';
 import { botInfo, botToken, escapeHtml, redact, siteUrl } from './util.mjs';
 import { LANGUAGES, menuAction, normalizeLanguage, t } from './texts.mjs';
-import { autoLinkByUsername, consumeLinkCode, getChatLanguage, getSession, hitChatLimit, linkChat, loadAccount, setChatLanguage, setSession, unlinkUser } from './store.mjs';
+import { consumeLinkCode, getChatLanguage, getSession, hitChatLimit, linkChat, loadAccount, setChatLanguage, setSession, unlinkUser } from './store.mjs';
 import { displayName, mainMenu, requireAccount, siteButton } from './ui.mjs';
 import { daysUntil, registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 import { validateProfileInput } from '../platform/auth.mjs';
@@ -32,11 +32,6 @@ function contextMiddleware(sql) {
     ctx.sql = sql;
     ctx.account = await loadAccount(sql, ctx.chat.id);
     ctx.chatLang = await getChatLanguage(sql, ctx.chat.id);
-    const fallbackLang = ctx.chatLang || normalizeLanguage(ctx.from?.language_code);
-    if (!ctx.account && await autoLinkByUsername(sql, ctx.chat.id, ctx.from?.username, fallbackLang)) {
-      ctx.account = await loadAccount(sql, ctx.chat.id);
-      ctx.autoLinked = true;
-    }
     ctx.lang = ctx.account?.language || ctx.chatLang || normalizeLanguage(ctx.from?.language_code);
     ctx.tr = (key, params) => t(ctx.lang, key, params);
     ctx.html = (text, extra = {}) => ctx.reply(text, { parse_mode: 'HTML', ...extra });
@@ -44,10 +39,6 @@ function contextMiddleware(sql) {
       if (ctx.callbackQuery) await ctx.answerCallbackQuery().catch(() => {});
       await ctx.reply(ctx.tr('suspended'));
       return;
-    }
-    // Nik orqali ulangan bo'lsa xabar beriladi (/start o'zi menyuni ko'rsatadi; til hali tanlanmagan bo'lsa ham).
-    if (ctx.autoLinked && ctx.chatLang && !ctx.message?.text?.startsWith('/start')) {
-      await ctx.html(ctx.tr('linkOk', { name: escapeHtml(displayName(ctx.account)) }), { reply_markup: mainMenu(ctx.lang) });
     }
     await next();
   };

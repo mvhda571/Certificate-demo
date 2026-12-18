@@ -30,7 +30,6 @@ test('verifyInitData accepts Telegram-signed data and rejects forged, foreign or
 
 test('Mini App login opens a session only for a linked chat', async () => {
   const sql = mockSql([
-    ['FROM app_users u WHERE lower(u.telegram)', () => []],
     ['FROM telegram_accounts ta JOIN app_users u', () => [{ id: 'u1' }]],
     ['DELETE FROM app_sessions', () => []],
     ['INSERT INTO app_sessions', () => []],
@@ -48,44 +47,20 @@ test('Mini App login opens a session only for a linked chat', async () => {
   assert.equal(bad.status, 401);
 });
 
-function autoLinkSql(match) {
-  let linked = false;
-  const account = { id: 'u1', status: 'active', role: 'student', language: 'uz', display_name: 'Ali', xp: 120, streak: 3 };
+test('an unlinked chat only gets the connect instructions, never a username link', async () => {
   const sql = mockSql([
     ['INSERT INTO telegram_updates', () => [{ update_id: 1 }]],
     ['INSERT INTO auth_rate_limits', () => [{ hit_count: 1 }]],
-    ['FROM app_users u WHERE lower(u.telegram)', (values) => (values[0] === '@ali_student' ? [match] : [])],
-    ['FROM telegram_accounts ta', () => (linked ? [account] : [])],
-    ['INSERT INTO telegram_accounts', () => { linked = true; return [{ chat_id: 42 }]; }],
+    ['FROM telegram_accounts ta', () => []],
     ['INSERT INTO telegram_sessions', () => []],
     ['FROM telegram_sessions', () => [{ state: 'idle', data: {}, language: 'uz' }]],
   ]);
-  return { sql, isLinked: () => linked };
-}
-
-test('a message from the Telegram username saved in the site profile links that account', async () => {
-  const { sql, isLinked } = autoLinkSql({ id: 'u1', role: 'student', status: 'active', linked: false });
   const bot = createBot({ sql });
   const calls = fakeApi(bot);
-  const update = textUpdate(30, 42, 'salom');
+  const update = textUpdate(30, 42, '/start');
   update.message.from.username = 'ali_student';
   await bot.handleUpdate(update);
-  assert.equal(isLinked(), true);
-  assert.ok(calls.some(({ payload }) => /Ali/.test(payload.text || '')));
-});
-
-test('admins and already-linked accounts are never linked by username', async () => {
-  for (const match of [
-    { id: 'a1', role: 'admin', status: 'active', linked: false },
-    { id: 'u1', role: 'student', status: 'active', linked: true },
-    { id: 'u1', role: 'student', status: 'suspended', linked: false },
-  ]) {
-    const { sql, isLinked } = autoLinkSql(match);
-    const bot = createBot({ sql });
-    fakeApi(bot);
-    const update = textUpdate(31, 42, 'salom');
-    update.message.from.username = 'ali_student';
-    await bot.handleUpdate(update);
-    assert.equal(isLinked(), false, match.role + ' ' + match.linked);
-  }
+  assert.equal(sql.ran('INSERT INTO telegram_accounts'), false);
+  assert.equal(sql.ran('lower(u.telegram)'), false);
+  assert.match(calls.find(({ method }) => method === 'sendMessage').payload.text, /Profil → Telegramni ulash/);
 });
