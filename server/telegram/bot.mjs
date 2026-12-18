@@ -30,6 +30,11 @@ function contextMiddleware(sql) {
       return;
     }
     ctx.sql = sql;
+    // Callback'ga javob kechiksa (sekin cold start, >15 s) Telegram xato beradi — bosilgan tugma amali baribir bajarilsin.
+    if (ctx.callbackQuery) {
+      const answer = ctx.answerCallbackQuery.bind(ctx);
+      ctx.answerCallbackQuery = (...args) => answer(...args).catch(() => {});
+    }
     ctx.account = await loadAccount(sql, ctx.chat.id);
     ctx.chatLang = await getChatLanguage(sql, ctx.chat.id);
     ctx.lang = ctx.account?.language || ctx.chatLang || normalizeLanguage(ctx.from?.language_code);
