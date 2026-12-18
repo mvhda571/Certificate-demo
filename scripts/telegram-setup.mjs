@@ -33,6 +33,7 @@ try {
     allowed_updates: ['message', 'callback_query'],
     max_connections: 20,
   });
+  await api.setChatMenuButton({ menu_button: { type: 'web_app', text: '🌐 Sayt', web_app: { url: site } } });
   await api.setMyCommands(toCommands(COMMANDS.uz));
   for (const lang of ['uz', 'ru', 'en']) await api.setMyCommands(toCommands(COMMANDS[lang]), { language_code: lang });
   const me = await api.getMe();

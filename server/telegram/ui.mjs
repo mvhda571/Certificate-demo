@@ -14,7 +14,8 @@ export function mainMenu(lang) {
     .resized();
 }
 
-export const siteButton = (lang, key = 'openSite', path = '') => new InlineKeyboard().url(t(lang, key), `${siteUrl()}${path}`);
+// webApp: sayt brauzerga chiqmasdan Telegram ichida (Mini App) ochiladi.
+export const siteButton = (lang, key = 'openSite', path = '') => new InlineKeyboard().webApp(t(lang, key), `${siteUrl()}${path}`);
 
 export const displayName = (account) => account?.display_name || account?.first_name || '';
 

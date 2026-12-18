@@ -46,7 +46,7 @@ function contextMiddleware(sql) {
 
 const guestKeyboard = (ctx) => new InlineKeyboard()
   .text(ctx.tr('sampleButton'), 'qg').row()
-  .url(ctx.tr('startOnSite'), siteUrl());
+  .webApp(ctx.tr('startOnSite'), siteUrl());
 
 const start = (ctx) => startWith(ctx, String(ctx.match || '').trim());
 
@@ -60,7 +60,7 @@ async function startWith(ctx, payload) {
     const result = await consumeLinkCode(ctx.sql, payload);
     if (result.error) {
       const key = { invalid: 'linkInvalid', expired: 'linkExpired', used: 'linkUsed' }[result.error];
-      return ctx.reply(ctx.tr(key), { reply_markup: new InlineKeyboard().url(ctx.tr('openSite'), siteUrl()) });
+      return ctx.reply(ctx.tr(key), { reply_markup: new InlineKeyboard().webApp(ctx.tr('openSite'), siteUrl()) });
     }
     try {
       await linkChat(ctx.sql, ctx.chat.id, result.userId, ctx.lang);
@@ -151,7 +151,7 @@ function lessons(ctx) {
   const links = [['lessonSubjects', '/subjects'], ['lessonFlashcards', '/flashcards'], ['lessonTests', '/tests'],
     ['lessonMock', '/tests/mock'], ['lessonDrill', '/mistakes/drill'], ['lessonKnowledge', '/knowledge']];
   const keyboard = new InlineKeyboard();
-  links.forEach(([key, path], i) => { keyboard.url(ctx.tr(key), `${siteUrl()}${path}`); if (i % 2) keyboard.row(); });
+  links.forEach(([key, path], i) => { keyboard.webApp(ctx.tr(key), `${siteUrl()}${path}`); if (i % 2) keyboard.row(); });
   return ctx.reply(ctx.tr('lessonsTitle'), { reply_markup: keyboard });
 }
 
