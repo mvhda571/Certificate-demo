@@ -65,6 +65,13 @@ async function startWith(ctx, payload) {
       const key = { invalid: 'linkInvalid', expired: 'linkExpired', used: 'linkUsed' }[result.error];
       return ctx.reply(ctx.tr(key), { reply_markup: new InlineKeyboard().webApp(ctx.tr('openSite'), siteUrl()) });
     }
+    // Kod faqat profilda yozilgan Telegram akkauntiga ulanadi; bitta Telegram akkaunt — bitta sayt akkaunti.
+    if (ctx.account && ctx.account.id !== result.userId) return ctx.reply(ctx.tr('linkOtherAccount'));
+    const [owner] = await ctx.sql`SELECT telegram FROM app_users WHERE id = ${result.userId}`;
+    const profileName = String(owner?.telegram || '').replace(/^@/, '').toLowerCase();
+    if (!profileName || profileName !== String(ctx.from?.username || '').toLowerCase()) {
+      return ctx.reply(ctx.tr('linkWrongUser'), { reply_markup: new InlineKeyboard().webApp(ctx.tr('openSite'), `${siteUrl()}/profile`) });
+    }
     try {
       await linkChat(ctx.sql, ctx.chat.id, result.userId, ctx.lang);
     } catch (error) {

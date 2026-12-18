@@ -85,6 +85,7 @@ test('/start with a valid code links the chat and shows the menu', async () => {
   const account = { id: 'u1', status: 'active', role: 'student', language: 'uz', display_name: 'Ali <b>' };
   const sql = mockSql([
     ['SELECT user_id, expires_at, used_at', () => [{ user_id: 'u1', expires_at: '2999-01-01T00:00:00Z', used_at: null }]],
+    ['SELECT telegram FROM app_users', () => [{ telegram: '@Ali_Student' }]],
     ['UPDATE telegram_link_codes', () => [{ user_id: 'u1' }]],
     ['DELETE FROM telegram_accounts', () => []],
     ['INSERT INTO telegram_accounts', () => { linked = true; return []; }],
@@ -95,7 +96,9 @@ test('/start with a valid code links the chat and shows the menu', async () => {
   ]);
   const bot = createBot({ sql });
   const calls = fakeApi(bot);
-  await bot.handleUpdate(textUpdate(5, 42, '/start abcdefghijklmnop'));
+  const update = textUpdate(5, 42, '/start abcdefghijklmnop');
+  update.message.from.username = 'ali_student';
+  await bot.handleUpdate(update);
 
   assert.equal(linked, true);
   const message = calls.find(({ method }) => method === 'sendMessage').payload;
@@ -180,4 +183,23 @@ test('rating shows the top students and exam date saves to the same column as th
   await bot.handleUpdate(textUpdate(22, 42, '2027-05-20'));
   assert.equal(savedExam, '2027-05-20');
   assert.equal(session.state, 'idle');
+});
+
+test('/start code is refused for a Telegram username other than the profile one, or a chat linked to another account', async () => {
+  for (const [username, profile, account] of [['someone_else', '@ali_student', null], [undefined, '@ali_student', null], ['ali_student', '', null],
+    ['ali_student', '@ali_student', { id: 'u2', status: 'active', role: 'student', language: 'uz' }]]) {
+    const sql = mockSql([
+      ...baseRoutes(account, { state: 'idle', data: {}, language: 'uz' }),
+      ['SELECT user_id, expires_at, used_at', () => [{ user_id: 'u1', expires_at: '2999-01-01T00:00:00Z', used_at: null }]],
+      ['UPDATE telegram_link_codes', () => [{ user_id: 'u1' }]],
+      ['SELECT telegram FROM app_users', () => [{ telegram: profile }]],
+    ]);
+    const bot = createBot({ sql });
+    const calls = fakeApi(bot);
+    const update = textUpdate(6, 42, '/start abcdefghijklmnop');
+    if (username) update.message.from.username = username;
+    await bot.handleUpdate(update);
+    assert.equal(sql.ran('INSERT INTO telegram_accounts'), false, String(username));
+    assert.match(calls.find(({ method }) => method === 'sendMessage').payload.text, account ? /boshqa sayt akkauntiga/ : /boshqa Telegram akkaunt uchun/);
+  }
 });
