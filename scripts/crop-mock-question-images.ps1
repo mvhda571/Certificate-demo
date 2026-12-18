@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
-$dataPath = Join-Path $projectRoot 'src/data/mathMockQuestions.json'
+$dataPath = Join-Path $projectRoot 'server/content/mathMockQuestions.json'
 $sourceRoot = Join-Path $projectRoot 'public/mock-exam-pages'
 $outputRoot = Join-Path $projectRoot 'public/mock-question-images'
 

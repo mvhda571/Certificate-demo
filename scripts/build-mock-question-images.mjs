@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 
-const dataPath = path.resolve('src/data/mathMockQuestions.json')
+const dataPath = path.resolve('server/content/mathMockQuestions.json')
 const questions = JSON.parse(await fs.readFile(dataPath, 'utf8'))
 
 // [page file, x%, y%, width%, height%]. Only the drawing is inside each box.

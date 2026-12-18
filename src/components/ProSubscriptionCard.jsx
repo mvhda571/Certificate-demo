@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { toast } from 'sonner'
-import { FiAlertTriangle, FiCheck, FiClock, FiCopy, FiCreditCard, FiGift, FiStar, FiUpload, FiX, FiZap } from 'react-icons/fi'
+import { FiAlertTriangle, FiCheck, FiClock, FiCopy, FiCreditCard, FiGift, FiStar, FiUpload, FiX } from 'react-icons/fi'
 import { useUserStore } from '../store/useUserStore'
 import { compressReceipt, getAccess, premiumErrorText } from '../utils/premium'
 import { formatLongDate, formatNumber } from '../utils/format'
@@ -14,7 +14,6 @@ async function fetchPremiumInfo() {
 }
 
 const BASE_FEATURES = ['Barcha fanlar konspekti', 'Mavzu testlari, oraliq va yakuniy test', 'Flashcardlar va xatolar daftari', 'AI Tutor — kuniga 10 ta savol']
-const PRO_FEATURES = ['Cheksiz AI Tutor (rasm va ovozli savol)', 'Zaif mavzular mashqi — 24 savol', 'Shaxsiy o‘quv reja', 'PRO belgisi']
 
 // Holat qatori: sinov (qolgan kunlar), faol obuna yoki tugagan.
 export function AccessStatus({ access, compact = false }) {
@@ -104,12 +103,6 @@ export function SubscriptionPanel() {
             ? <button type="button" onClick={() => setOpen(true)} className="btn-primary w-full justify-center">{access.status === 'paid' ? 'Muddatni uzaytirish' : 'Obuna bo‘lish'}</button>
             : <p className="text-center text-xs text-slate-500">To‘lov kartasi hali qo‘shilmagan. Administrator tez orada qo‘shadi.</p>
           : pending ? <p className="text-center text-xs font-semibold text-amber-700 dark:text-amber-300">Chek tekshirilmoqda…</p> : null}
-      />
-      <PlanCard
-        icon={FiZap} tone="amber" title="PRO" price="Tez orada" period=""
-        badge="Tez orada" muted
-        features={PRO_FEATURES}
-        footer={<button type="button" disabled className="w-full cursor-not-allowed rounded-xl bg-slate-100 px-4 py-3 text-sm font-bold text-slate-400 dark:bg-slate-800">Yaqinda qo‘shiladi</button>}
       />
     </div>
 
@@ -226,7 +219,7 @@ function CheckoutDialog({ info, onClose, onSubmitted }) {
           <label className={`mt-2 flex cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed p-4 text-center transition ${receipt ? 'border-emerald-400' : 'border-slate-300 hover:border-emerald-400 dark:border-slate-600'}`}>
             <input type="file" accept="image/*" onChange={pickFile} className="sr-only"/>
             {receipt
-              ? <><img src={receipt} alt="Tanlangan chek" className="max-h-48 rounded-lg"/><span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Boshqa rasm tanlash</span></>
+              ? <><img loading="lazy" src={receipt} alt="Tanlangan chek" className="max-h-48 rounded-lg"/><span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Boshqa rasm tanlash</span></>
               : <><FiUpload className="h-6 w-6 text-slate-400"/><span className="font-semibold">{preparing ? 'Tayyorlanmoqda...' : 'Rasmni tanlang'}</span><span className="text-xs text-slate-500">JPG yoki PNG, telefon skrinshoti</span></>}
           </label>
         </li>

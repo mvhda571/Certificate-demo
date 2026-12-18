@@ -29,7 +29,7 @@ try {
     load('/src/data/mathCurriculum.json'),
     load('/src/data/uzbekCurriculum.json'),
     load('/src/data/literatureCurriculum.json'),
-    load('/src/data/mathMockQuestions.json'),
+    load('/server/content/mathMockQuestions.json'),
   ]).then((modules) => modules.map((module) => module.default));
 
   const lessons = {};

@@ -97,7 +97,7 @@ export function PremiumRequestsPanel() {
     {receipt && <div className="fixed inset-0 z-[120] grid place-items-center bg-slate-950/70 p-4" role="dialog" aria-modal="true" aria-label="To‘lov cheki" onClick={() => setReceipt(null)}>
       <div className="max-h-full w-full max-w-lg overflow-auto rounded-3xl bg-white p-4 dark:bg-slate-900" onClick={event => event.stopPropagation()}>
         <div className="mb-3 flex items-center justify-between gap-3"><p className="text-sm font-bold">{receipt.user.email} · {somFormatter.format(receipt.amountSom)} so‘m</p><button type="button" onClick={() => setReceipt(null)} aria-label="Yopish" className="icon-button"><FiX/></button></div>
-        <img src={`/api/admin/premium/receipt?id=${receipt.id}`} alt="O‘quvchi yuborgan to‘lov cheki" className="w-full rounded-xl border border-slate-200 dark:border-slate-700"/>
+        <img loading="lazy" src={`/api/admin/premium/receipt?id=${receipt.id}`} alt="O‘quvchi yuborgan to‘lov cheki" className="w-full rounded-xl border border-slate-200 dark:border-slate-700"/>
         {receipt.status === 'pending' && <div className="mt-3 grid grid-cols-2 gap-2">
           <button type="button" disabled={busyId === receipt.id} onClick={() => review(receipt, 'approve')} className="btn-primary justify-center disabled:opacity-60"><FiCheck/> Tasdiqlash</button>
           <button type="button" disabled={busyId === receipt.id} onClick={() => review(receipt, 'reject')} className="inline-flex items-center justify-center gap-2 rounded-xl border border-red-200 px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-60 dark:border-red-500/30"><FiX/> Rad etish</button>

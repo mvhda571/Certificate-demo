@@ -2,7 +2,7 @@ import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 
-const questionsPath = fileURLToPath(new URL('../src/data/mathMockQuestions.json', import.meta.url))
+const questionsPath = fileURLToPath(new URL('../server/content/mathMockQuestions.json', import.meta.url))
 const json = (res, status, value) => { res.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*' }); res.end(JSON.stringify(value)) }
 const body = req => new Promise((resolve, reject) => { let value = ''; req.on('data', chunk => { value += chunk; if (value.length > 1e6) reject(new Error('Payload too large')) }); req.on('end', () => { try { resolve(JSON.parse(value || '{}')) } catch (error) { reject(error) } }) })
 const certificateLevel = percent => {

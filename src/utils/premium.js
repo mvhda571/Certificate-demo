@@ -15,16 +15,16 @@ const ERROR_TEXT = {
   invalid_card_number: 'Karta raqami 16 ta raqamdan iborat bo‘lishi kerak.',
   invalid_holder_name: 'Karta egasining ismini to‘liq yozing.',
   invalid_bank: 'Bank nomi juda uzun.',
-  card_not_found: 'Karta topilmadi.',
-  backend_not_configured: 'Xizmat vaqtincha ishlamayapti.',
+  card_not_found: 'Karta topilmadi. Sahifani yangilab, boshqa kartani tanlang.',
+  backend_not_configured: 'Xizmat vaqtincha ishlamayapti. Bir necha daqiqadan keyin qayta urinib ko‘ring.',
   invalid_avatar: 'Rasm o‘qilmadi. JPG yoki PNG rasm tanlang.',
   invalid_access_update: 'Kunlar soni noto‘g‘ri.',
-  user_not_found: 'Foydalanuvchi topilmadi.',
+  user_not_found: 'Foydalanuvchi topilmadi. Ro‘yxatni yangilang.',
   invalid_feedback_update: 'Javob matni juda qisqa yoki juda uzun.',
 }
 
 export function premiumErrorText(code) {
-  return ERROR_TEXT[code] || 'Amalni bajarib bo‘lmadi. Qayta urinib ko‘ring.'
+  return ERROR_TEXT[code] || 'Amalni bajarib bo‘lmadi. Sahifani yangilab qayta urinib ko‘ring; takrorlansa, “Adminga yozish” orqali xabar bering.'
 }
 
 const MAX_SIDE = 1400

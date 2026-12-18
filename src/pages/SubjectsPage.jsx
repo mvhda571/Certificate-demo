@@ -6,6 +6,7 @@ import { SiLibreofficemath } from 'react-icons/si'
 import { subjects } from '../data/curriculum'
 import { useUserStore } from '../store/useUserStore'
 import { useTranslation } from 'react-i18next'
+import { SubjectRequestForm } from '../components/SubjectRequestForm'
 
 export function SubjectsPage() {
   const { t } = useTranslation()
@@ -38,5 +39,6 @@ export function SubjectsPage() {
         <span className="pill flex shrink-0 items-center gap-1.5 bg-slate-900 text-white dark:bg-white dark:text-slate-900"><HiLockClosed/>{t('soon')}</span>
       </div>)}
     </section>
+    <SubjectRequestForm/>
   </div>
 }

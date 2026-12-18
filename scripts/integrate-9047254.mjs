@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const target=new URL('../src/data/mathMockQuestions.json',import.meta.url);
+const target=new URL('../server/content/mathMockQuestions.json',import.meta.url);
 const data=JSON.parse(fs.readFileSync(target,'utf8'));
 const main=[
 [31,'144 ning barcha natural bo‘luvchilari sonini toping.',['12','15','14','16'],1,'Bo‘luvchilar','144=2⁴·3²; (4+1)(2+1)=15.'],

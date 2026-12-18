@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const target=new URL('../src/data/mathMockQuestions.json',import.meta.url);
+const target=new URL('../server/content/mathMockQuestions.json',import.meta.url);
 const data=JSON.parse(fs.readFileSync(target,'utf8'));
 const main=[
 [31,'ln2 dan ln3 gacha ∫e^(-x+ln6) dx ni hisoblang.',['1','-1','0','ln(3/2)'],0,'Integral','[-6e^(-x)] chegaralarda 1.'],

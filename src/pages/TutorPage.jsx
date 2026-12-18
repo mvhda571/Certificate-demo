@@ -1,3 +1,4 @@
+import { ReportQuestionButton } from '../components/ReportQuestionButton'
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useTranslation } from 'react-i18next'
@@ -90,7 +91,7 @@ function UserMessage({ message }) {
       {images?.length ? (
         <div className="flex max-w-[85%] flex-wrap justify-end gap-1.5">
           {images.map((src, index) => (
-            <img key={src.slice(-32)} src={src} alt={t('tutor.images.alt', { index: index + 1 })} className="h-24 w-24 rounded-xl border border-slate-200 object-cover dark:border-slate-700 sm:h-28 sm:w-28" />
+            <img loading="lazy" key={src.slice(-32)} src={src} alt={t('tutor.images.alt', { index: index + 1 })} className="h-24 w-24 rounded-xl border border-slate-200 object-cover dark:border-slate-700 sm:h-28 sm:w-28" />
           ))}
         </div>
       ) : message.imageCount ? (
@@ -184,6 +185,12 @@ function AssistantMessage({ message, onRetry, onCopy, copied }) {
               </button>
             )}
             {message.model && <span className="ml-auto font-mono" title={t('tutor.model', { model: message.model })}>{message.model}</span>}
+          </div>
+        )}
+        {!streaming && message.content && message.status !== 'error' && (
+          <div className="mt-1 text-[11px] text-slate-400">
+            <p>AI xato qilishi mumkin — muhim faktlarni darslikdan tekshiring.</p>
+            <ReportQuestionButton source="tutor" questionId={message.model || 'tutor'} context={message.content} label="Yomon javob deb belgilash"/>
           </div>
         )}
       </div>
@@ -676,7 +683,7 @@ export function TutorPage() {
               <div className="mb-2 flex gap-2" aria-label={t('tutor.images.pending')}>
                 {pendingImages.map((image, index) => (
                   <span key={image.id} className="relative">
-                    <img src={image.dataUrl} alt={t('tutor.images.alt', { index: index + 1 })} className="h-16 w-16 rounded-xl border border-slate-200 object-cover dark:border-slate-700" />
+                    <img loading="lazy" src={image.dataUrl} alt={t('tutor.images.alt', { index: index + 1 })} className="h-16 w-16 rounded-xl border border-slate-200 object-cover dark:border-slate-700" />
                     <button
                       type="button"
                       onClick={() => setPendingImages((list) => list.filter((item) => item.id !== image.id))}

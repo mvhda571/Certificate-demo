@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const target=new URL('../src/data/mathMockQuestions.json',import.meta.url);
+const target=new URL('../server/content/mathMockQuestions.json',import.meta.url);
 const data=JSON.parse(fs.readFileSync(target,'utf8'));
 const main=[
 [31,'a=-1/2 bo‘lsa, a¹²·(a⁻⁴)⁴ ni toping.',['64','16','8','32'],1,'Darajalar','a⁻⁴=16.'],

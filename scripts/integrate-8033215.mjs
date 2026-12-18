@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-const target = new URL('../src/data/mathMockQuestions.json', import.meta.url);
+const target = new URL('../server/content/mathMockQuestions.json', import.meta.url);
 const data = JSON.parse(fs.readFileSync(target, 'utf8'));
 const base = { subject: 'Matematika', year: 2025, isSourceError: false };
 const main = [

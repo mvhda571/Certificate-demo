@@ -20,7 +20,7 @@ const fetchLeaderboardQuery = () => fetchSealedQuery('/api/leaderboard/live')
 
 function StudentAvatar({ student }) {
   return student.photoURL
-    ? <img src={student.photoURL} alt="" referrerPolicy="no-referrer" className="h-9 w-9 shrink-0 rounded-full object-cover sm:h-11 sm:w-11"/>
+    ? <img loading="lazy" src={student.photoURL} alt="" referrerPolicy="no-referrer" className="h-9 w-9 shrink-0 rounded-full object-cover sm:h-11 sm:w-11"/>
     : <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-500 to-emerald-500 text-xs font-black text-white sm:h-11 sm:w-11 sm:text-sm">{initials(student.name)}</span>
 }
 

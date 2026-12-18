@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { toast } from 'sonner'
 import { FiActivity, FiAlertCircle, FiChevronDown, FiCreditCard, FiDollarSign, FiGrid, FiInbox, FiMessageSquare, FiRefreshCw, FiSearch, FiSend, FiTrash2, FiTrendingUp, FiUsers, FiZap } from 'react-icons/fi'
 import { PaymentCardsPanel, PremiumRequestsPanel } from '../components/PremiumAdminPanels'
+import { QuestionReportsPanel } from '../components/QuestionReportsPanel'
 import { formatDateTime, formatNumber } from '../utils/format'
 import { premiumErrorText } from '../utils/premium'
 
@@ -18,7 +19,7 @@ const ACCESS = {
   expired: ['Muddati tugagan', 'bg-red-50 text-red-700 dark:bg-red-500/10 dark:text-red-300'],
   admin: ['Admin', 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'],
 }
-const TABS = [['overview', 'Umumiy', FiGrid], ['payments', 'To‘lovlar', FiCreditCard], ['users', 'O‘quvchilar', FiUsers], ['messages', 'Xabarlar', FiMessageSquare]]
+const TABS = [['overview', 'Umumiy', FiGrid], ['payments', 'To‘lovlar', FiCreditCard], ['users', 'O‘quvchilar', FiUsers], ['messages', 'Xabarlar', FiMessageSquare], ['reports', 'Xatolar', FiAlertCircle]]
 
 const formatDate = value => value ? formatDateTime(value) : '—'
 const countryNames = new Intl.DisplayNames(['uz'], { type: 'region' })
@@ -78,6 +79,7 @@ export function AdminPage() {
     {tab === 'payments' && <PaymentsTab/>}
     {tab === 'users' && <UsersTab/>}
     {tab === 'messages' && <MessagesTab onChange={refreshOverview}/>}
+    {tab === 'reports' && <QuestionReportsPanel/>}
   </div>
 }
 
@@ -275,7 +277,7 @@ function UserRow({ user, onChanged }) {
     </div>}
     <div className="flex items-center">
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex min-w-0 flex-1 items-center gap-3 p-3 text-left sm:p-4">
-      {user.photo_url ? <img src={user.photo_url} alt="" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-full object-cover"/> : <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-sm font-black text-white">{name.slice(0, 2).toUpperCase()}</span>}
+      {user.photo_url ? <img loading="lazy" src={user.photo_url} alt="" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-full object-cover"/> : <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-sm font-black text-white">{name.slice(0, 2).toUpperCase()}</span>}
       <span className="min-w-0 flex-1"><span className="block truncate font-bold">{name}</span><span className="block truncate text-xs text-slate-500">{user.email}</span></span>
       <span className={`hidden rounded-full px-2.5 py-1 text-[11px] font-bold sm:inline ${tone}`}>{label}{access.endsAt ? ` · ${formatDate(access.endsAt).split(',')[0]} gacha` : ''}</span>
       <span className="hidden text-xs font-semibold text-slate-500 md:inline">{user.xp} XP</span>

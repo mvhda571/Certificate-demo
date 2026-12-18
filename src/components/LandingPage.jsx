@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import { subjects } from '../data/curriculum'
+import { SubjectRequestForm } from './SubjectRequestForm'
 import { motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { FiAlertCircle, FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiGrid, FiMessageCircle, FiMoon, FiSun, FiTarget, FiTrendingUp, FiUserPlus, FiUsers, FiZap } from 'react-icons/fi'
@@ -11,6 +13,7 @@ const FEATURE_ICONS = [FiBookOpen, FiTarget, FiMessageCircle, FiGrid, FiAlertCir
 const AUDIENCE_ICONS = [FiUsers, FiAward, FiCheck, FiBriefcase]
 const STEP_ICONS = [FiUserPlus, FiTarget, FiCalendar]
 const YEAR = new Date().getFullYear()
+const BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME
 
 function Reveal({ children, delay = 0, className = '' }) {
   const reduce = useReducedMotion()
@@ -62,7 +65,6 @@ export function LandingPage({ onStart, onLogin }) {
   const plans = [
     { key: 'trial', period: t('landing.pricing.days') },
     { key: 'standard', period: t('landing.pricing.perMonth'), badge: t('landing.pricing.popular'), highlighted: true },
-    { key: 'pro', period: '', badge: t('landing.pricing.soon'), muted: true },
   ]
 
   return <div className="fixed inset-0 z-[100] overflow-y-auto overflow-x-hidden bg-slate-50 text-slate-950 dark:bg-slate-950 dark:text-white">
@@ -148,7 +150,7 @@ export function LandingPage({ onStart, onLogin }) {
       <section id="pricing" className="bg-white py-20 dark:bg-slate-900/50">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Reveal className="mx-auto max-w-2xl text-center"><h2 className="text-3xl font-black sm:text-4xl">{t('landing.pricing.title')}</h2><p className="mt-3 text-slate-500">{t('landing.pricing.subtitle')}</p></Reveal>
-          <div className="mt-10 grid gap-5 lg:grid-cols-3">
+          <div className="mt-10 mx-auto grid max-w-4xl gap-5 md:grid-cols-2">
             {plans.map((plan, index) => <Reveal key={plan.key} delay={index * 0.08}>
               <article className={`relative flex h-full flex-col rounded-3xl border-2 p-6 ${plan.highlighted ? 'border-blue-500 bg-white shadow-2xl shadow-blue-500/15 dark:bg-slate-900 lg:-translate-y-3' : 'border-slate-200 bg-slate-50 dark:border-white/10 dark:bg-slate-900'} ${plan.muted ? 'opacity-80' : ''}`}>
                 {plan.badge && <span className={`absolute -top-3 left-6 rounded-full px-3 py-1 text-xs font-black ${plan.highlighted ? 'bg-blue-600 text-white' : 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300'}`}>{plan.badge}</span>}
@@ -162,6 +164,12 @@ export function LandingPage({ onStart, onLogin }) {
             </Reveal>)}
           </div>
         </div>
+      </section>
+
+      <section id="subjects" className="mx-auto max-w-5xl px-4 pt-20 sm:px-6">
+        <Reveal><h2 className="text-center text-3xl font-black sm:text-4xl">Fanlar</h2><p className="mt-3 text-center text-slate-500">Hozir ochiq fanlar — konspekt, test, flashcard va AI Tutor bilan.</p></Reveal>
+        <div className="mt-8 grid gap-4 sm:grid-cols-3">{subjects.filter(subject => subject.active).map(subject => <div key={subject.id} className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-white/10 dark:bg-slate-900"><span className={`block h-2 w-12 rounded-full bg-gradient-to-r ${subject.color}`}/><h3 className="mt-4 text-lg font-bold">{subject.title}</h3><p className="mt-1 text-sm text-slate-500">{subject.short}</p></div>)}</div>
+        <div className="mt-6"><SubjectRequestForm/></div>
       </section>
 
       <section className="mx-auto max-w-3xl px-4 py-20 sm:px-6">
@@ -188,6 +196,7 @@ export function LandingPage({ onStart, onLogin }) {
     <footer className="border-t border-slate-200 py-8 text-center text-sm text-slate-500 dark:border-white/10">
       <p className="font-bold text-slate-700 dark:text-slate-300">Certificate Academy</p>
       <p className="mt-1">{t('landing.footer')} · © {YEAR}</p>
+      <p id="contact" className="mt-2">Aloqa: {BOT ? <a className="font-semibold text-emerald-600 hover:underline" href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer">Telegram @{BOT}</a> : 'yuqoridagi “Fan so‘rash” formasi orqali yozing'}</p>
     </footer>
   </div>
 }

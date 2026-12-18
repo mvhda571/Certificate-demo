@@ -38,7 +38,7 @@ export function MistakesPage() {
             {item.topic && <span className="min-w-0 max-w-full truncate text-slate-400">{item.topic}</span>}
           </div>
           <p className="mt-3 font-semibold leading-7">{item.question}</p>
-          {item.imageUrl && <img src={item.imageUrl} alt="" className="mt-3 max-h-72 w-full rounded-xl object-contain"/>}
+          {item.imageUrl && <img loading="lazy" src={item.imageUrl} alt="" className="mt-3 max-h-72 w-full rounded-xl object-contain"/>}
           <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
             <div className="rounded-xl border border-red-200 bg-red-50 p-3 dark:border-red-500/20 dark:bg-red-500/10"><dt className="flex items-center gap-1.5 font-bold text-red-600 dark:text-red-300"><AlertCircle className="h-4 w-4"/>{t('mistakes.yourAnswer')}</dt><dd className="mt-1 break-words">{item.selected ?? <i className="text-slate-500">{t('mistakes.unanswered')}</i>}</dd></div>
             <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3 dark:border-emerald-500/20 dark:bg-emerald-500/10"><dt className="flex items-center gap-1.5 font-bold text-emerald-600 dark:text-emerald-300"><Check className="h-4 w-4"/>{t('mistakes.correctAnswer')}</dt><dd className="mt-1 break-words">{item.correct}</dd></div>

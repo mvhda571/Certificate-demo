@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-const target = new URL('../src/data/mathMockQuestions.json', import.meta.url);
+const target = new URL('../server/content/mathMockQuestions.json', import.meta.url);
 const data = JSON.parse(fs.readFileSync(target, 'utf8'));
 const rows = [
   [11,"Diagrammada 2-korxonaning aprel oyidagi va 3-korxonaning mart oyidagi ishlab chiqarishlari yig'indisini toping.",['80','82','84','78'],0,'Diagramma','44+36=80.'],

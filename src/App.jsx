@@ -41,6 +41,8 @@ const MistakesPage = lazyPage(() => import('./pages/MistakesPage'), 'MistakesPag
 const WeakTopicsDrillPage = lazyPage(() => import('./pages/WeakTopicsDrillPage'), 'WeakTopicsDrillPage')
 const SubscriptionPage = lazyPage(() => import('./pages/SubscriptionPage'), 'SubscriptionPage')
 
+const SESSION_HINT = 'ca:had-session'
+
 function PageFallback() {
   return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">Yuklanmoqda...</div>
 }
@@ -79,6 +81,11 @@ function App() {
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', darkMode ? '#020617' : '#F8FAFC')
   }, [darkMode])
   useEffect(() => { i18n.changeLanguage(language) }, [language])
+  useEffect(() => {
+    if (authStatus !== 'ready') return
+    if (isAuthenticated) localStorage.setItem(SESSION_HINT, '1')
+    else localStorage.removeItem(SESSION_HINT)
+  }, [authStatus, isAuthenticated])
   useEffect(() => { const syncFullscreen = () => setExamFullscreen(Boolean(document.fullscreenElement)); document.addEventListener('fullscreenchange', syncFullscreen); return () => document.removeEventListener('fullscreenchange', syncFullscreen) }, [])
   useEffect(() => {
     let active = true
@@ -107,10 +114,11 @@ function App() {
   }, [setAuthenticatedUser, setUnauthenticated])
 
   if (!isAuthenticated) {
-    if (authStatus === 'checking') {
+    // Avval kirmagan mehmon landing'ni darhol ko'radi, sessiya fonda tekshiriladi.
+    if (authStatus === 'checking' && localStorage.getItem(SESSION_HINT) === '1') {
       return <div className="grid min-h-screen place-items-center text-sm font-semibold text-slate-500">Hisob tekshirilmoqda...</div>
     }
-    return <AuthGate initialAccount={pendingAccount} />
+    return <AuthGate key={pendingAccount?.id || 'guest'} initialAccount={pendingAccount} />
   }
 
   return (

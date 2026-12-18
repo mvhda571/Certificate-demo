@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const target=new URL('../src/data/mathMockQuestions.json',import.meta.url);
+const target=new URL('../server/content/mathMockQuestions.json',import.meta.url);
 const data=JSON.parse(fs.readFileSync(target,'utf8'));
 const rows=[
 [11,'9786 sonining raqamlari o‘rnini almashtirib eng kichik sonni hosil qiling.',['6789','6897','6879','6987'],1,'Sonlar','Nol bo‘lmagan raqamlar o‘sish tartibida: 6879.'],

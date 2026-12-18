@@ -4,6 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 import { handleTutorRequest } from './server/tutor/handler.mjs'
 import { handleTranscribeRequest } from './server/tutor/transcribe.mjs'
 import { handleAuthRequest } from './server/platform/auth.mjs'
+import { handleContentRequest } from './server/platform/content.mjs'
 import { handlePaymentsRequest } from './server/platform/payments.mjs'
 import { handlePremiumRequest } from './server/platform/premium.mjs'
 import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
@@ -22,6 +23,12 @@ const apiRoutes = {
   '/api/auth/rewards': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/feedback': { handle: handleAuthRequest, methods: ['GET', 'POST'] },
+  '/api/tests/mock': { handle: handleContentRequest, methods: ['GET'] },
+  '/api/tests/mock/submit': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/reports': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/subject-requests': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/me/payments': { handle: handleContentRequest, methods: ['GET'] },
+  '/api/admin/reports': { handle: handleContentRequest, methods: ['GET', 'PATCH'] },
   '/api/admin/overview': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/analytics': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/users': { handle: handleAuthRequest, methods: ['GET'] },

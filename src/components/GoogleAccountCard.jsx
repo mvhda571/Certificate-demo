@@ -3,7 +3,7 @@ import { FiCheckCircle, FiMail } from 'react-icons/fi'
 export function GoogleAccountCard({ profile }) {
   const connected = profile.authProvider === 'google'
   return <section className="card-panel flex items-center gap-4 p-4 sm:p-5">
-    {profile.photoURL ? <img src={profile.photoURL} alt={`${profile.displayName || profile.name} profili`} referrerPolicy="no-referrer" className="h-14 w-14 shrink-0 rounded-full object-cover shadow"/> : <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-lg font-black text-white">{(profile.name || 'U').slice(0, 2).toUpperCase()}</span>}
+    {profile.photoURL ? <img loading="lazy" src={profile.photoURL} alt={`${profile.displayName || profile.name} profili`} referrerPolicy="no-referrer" className="h-14 w-14 shrink-0 rounded-full object-cover shadow"/> : <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-lg font-black text-white">{(profile.name || 'U').slice(0, 2).toUpperCase()}</span>}
     <div className="min-w-0 flex-1">
       <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
         <p className="eyebrow text-blue-600">Akkaunt</p>

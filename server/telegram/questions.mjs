@@ -1,4 +1,4 @@
-import mathQuestions from '../../src/data/mathMockQuestions.json' with { type: 'json' };
+import mathQuestions from '../content/mathMockQuestions.json' with { type: 'json' };
 import adabiyot_10 from '../../src/data/konspekt/adabiyot-10/quiz.json' with { type: 'json' };
 import adabiyot_11 from '../../src/data/konspekt/adabiyot-11/quiz.json' with { type: 'json' };
 import adabiyot_5 from '../../src/data/konspekt/adabiyot-5/quiz.json' with { type: 'json' };

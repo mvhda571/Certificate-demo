@@ -7,6 +7,7 @@ import { useUserStore } from '../store/useUserStore'
 import { useMistakesStore } from '../store/useMistakesStore'
 import { AccessStatus } from '../components/ProSubscriptionCard'
 import { TelegramLinkCard } from '../components/TelegramLinkCard'
+import { PaymentHistory } from '../components/PaymentHistory'
 import { compressAvatar, getAccess, premiumErrorText } from '../utils/premium'
 
 const STAGES = ['grade9', 'grade10', 'grade11', 'graduate', 'student', 'adult']
@@ -50,7 +51,7 @@ export function ProfilePage() {
 function Avatar({ profile, size = 'h-24 w-24 text-2xl' }) {
   const initials = (profile.name || 'U').split(' ').filter(Boolean).map(part => part[0]).join('').slice(0, 2).toUpperCase()
   return profile.photoURL
-    ? <img src={profile.photoURL} alt="Profil rasmi" referrerPolicy="no-referrer" className={`${size} rounded-full object-cover`}/>
+    ? <img loading="lazy" src={profile.photoURL} alt="Profil rasmi" referrerPolicy="no-referrer" className={`${size} rounded-full object-cover`}/>
     : <span className={`${size} grid place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 font-black text-white`}>{initials || 'U'}</span>
 }
 
@@ -207,8 +208,9 @@ function GoalsSection({ profile }) {
 
 function PlanSection({ profile }) {
   return <section className="card-panel space-y-4 p-5 sm:p-6">
-    <div><h2 className="text-lg font-bold">Obuna</h2><p className="text-sm text-slate-500">10 kun bepul sinov, keyin oylik obuna. PRO tarifi tez orada.</p></div>
+    <div><h2 className="text-lg font-bold">Obuna</h2><p className="text-sm text-slate-500">10 kun bepul sinov, keyin oylik obuna. Muddat tugasa ham progress, streak va xatolar daftari saqlanadi.</p></div>
     <AccessStatus access={getAccess(profile)}/>
+    <PaymentHistory/>
     <Link to="/subscription" className="btn-primary w-full justify-center sm:w-auto"><FiCreditCard/> Tariflar va to‘lov</Link>
   </section>
 }

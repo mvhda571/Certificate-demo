@@ -82,7 +82,7 @@ export function WeakTopicsDrillPage() {
         <h2 className="font-semibold leading-7">{index + 1}. {question.question}</h2>
         <span className="pill shrink-0 bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">{t(`mistakes.subjects.${question.subject}`)}</span>
       </div>
-      {question.imageUrl && <img src={question.imageUrl} alt="" className="mt-3 max-h-72 w-full rounded-xl object-contain"/>}
+      {question.imageUrl && <img loading="lazy" src={question.imageUrl} alt="" className="mt-3 max-h-72 w-full rounded-xl object-contain"/>}
       <div className="mt-4 grid gap-2 sm:grid-cols-2">
         {question.options.map((option, optionIndex) => {
           const selected = answers[index] === option
