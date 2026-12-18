@@ -1,7 +1,7 @@
 import { Bot, InlineKeyboard } from 'grammy';
 import { botInfo, botToken, escapeHtml, redact, siteUrl } from './util.mjs';
 import { LANGUAGES, menuAction, normalizeLanguage, t } from './texts.mjs';
-import { consumeLinkCode, getChatLanguage, getSession, hitChatLimit, linkChat, loadAccount, setChatLanguage, setSession, unlinkUser } from './store.mjs';
+import { consumeLinkCode, getChatLanguage, peekLinkCode, getSession, hitChatLimit, linkChat, loadAccount, setChatLanguage, setSession, unlinkUser } from './store.mjs';
 import { displayName, mainMenu, requireAccount, siteButton } from './ui.mjs';
 import { daysUntil, registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 import { validateProfileInput } from '../platform/auth.mjs';
@@ -60,18 +60,20 @@ async function startWith(ctx, payload) {
     return ctx.reply(LANGUAGE_PROMPT, { reply_markup: languageKeyboard() });
   }
   if (payload) {
+    // Har rad etishda aniq sabab aytiladi; username kod ishlatilishidan oldin tekshiriladi.
+    const fail = (key, params, path = '/profile') => ctx.reply(ctx.tr(key, params), { reply_markup: new InlineKeyboard().webApp(ctx.tr('openSite'), `${siteUrl()}${path}`) });
+    const codeError = (error) => fail({ invalid: 'linkInvalid', expired: 'linkExpired', used: 'linkUsed' }[error]);
+    const peek = await peekLinkCode(ctx.sql, payload);
+    if (peek.error) return codeError(peek.error);
+    // Bitta Telegram akkaunt — bitta sayt akkaunti.
+    if (ctx.account && ctx.account.id !== peek.userId) return ctx.reply(ctx.tr('linkOtherAccount'));
+    const profileName = String(peek.telegram || '').trim().replace(/^@/, '').toLowerCase();
+    const telegramName = String(ctx.from?.username || '').trim().toLowerCase();
+    if (!telegramName) return fail('linkNoUsername');
+    if (!profileName) return fail('linkNoProfileName');
+    if (profileName !== telegramName) return fail('linkWrongUser', { profile: `@${profileName}`, you: `@${telegramName}` });
     const result = await consumeLinkCode(ctx.sql, payload);
-    if (result.error) {
-      const key = { invalid: 'linkInvalid', expired: 'linkExpired', used: 'linkUsed' }[result.error];
-      return ctx.reply(ctx.tr(key), { reply_markup: new InlineKeyboard().webApp(ctx.tr('openSite'), siteUrl()) });
-    }
-    // Kod faqat profilda yozilgan Telegram akkauntiga ulanadi; bitta Telegram akkaunt — bitta sayt akkaunti.
-    if (ctx.account && ctx.account.id !== result.userId) return ctx.reply(ctx.tr('linkOtherAccount'));
-    const [owner] = await ctx.sql`SELECT telegram FROM app_users WHERE id = ${result.userId}`;
-    const profileName = String(owner?.telegram || '').replace(/^@/, '').toLowerCase();
-    if (!profileName || profileName !== String(ctx.from?.username || '').toLowerCase()) {
-      return ctx.reply(ctx.tr('linkWrongUser'), { reply_markup: new InlineKeyboard().webApp(ctx.tr('openSite'), `${siteUrl()}/profile`) });
-    }
+    if (result.error) return codeError(result.error);
     try {
       await linkChat(ctx.sql, ctx.chat.id, result.userId, ctx.lang);
     } catch (error) {

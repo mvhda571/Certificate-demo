@@ -104,6 +104,19 @@ export async function createLinkCode(sql, userId) {
   return { code, expiresAt: row.expires_at };
 }
 
+// Kodni ishlatmasdan tekshirish (username mos kelmasa kod yonib ketmasin): { userId, telegram } yoki { error }.
+export async function peekLinkCode(sql, code, now = Date.now()) {
+  if (!/^[\w-]{10,64}$/.test(String(code || ''))) return { error: 'invalid' };
+  const [row] = await sql`
+    SELECT c.user_id, c.expires_at, c.used_at, u.telegram FROM telegram_link_codes c
+    JOIN app_users u ON u.id = c.user_id WHERE c.code_hash = ${hashCode(code)}
+  `;
+  if (!row) return { error: 'invalid' };
+  if (row.used_at) return { error: 'used' };
+  if (new Date(row.expires_at).getTime() <= now) return { error: 'expired' };
+  return { userId: row.user_id, telegram: row.telegram };
+}
+
 // { userId } yoki { error: 'invalid' | 'expired' | 'used' }. Oxirgi UPDATE sharti kodni faqat bir marta ishlatadi.
 export async function consumeLinkCode(sql, code, now = Date.now()) {
   if (!/^[\w-]{10,64}$/.test(String(code || ''))) return { error: 'invalid' };
