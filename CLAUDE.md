@@ -1,6 +1,8 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-17)
+## Joriy holat (2026-12-18)
+
+**2026-12-18 (e666072, 7ba99c7):** DTM uslubidagi mashq testlari serverda (`server/content/`, `/api/tests/mock`: obuna serverda tekshiriladi, javoblar faqat topshirgandan keyin, server baholaydi). `question_reports` + `subject_requests` (migratsiya 014 production'da). Profil → Obuna: tarif, muddat, to'lovlar tarixi. Admin → "Xatolar". AI Tutor ostida ogohlantirish + "Yomon javob". "Tez orada" kartalari va PRO yashirildi. Landing: fanlar, fan so'rash, aloqa (@certificate_academy_bot). QOLDI: konspekt, flashcard va platforma testlari (`examGenerator`, konspekt quiz) hali JS bundle'da — serverga ko'chirish kerak.
 
 **Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. `012-telegram.sql` faqat test branch'da (`br-little-hat-befcksx7`) — production'ga hali QO'LLANMAGAN.
 
