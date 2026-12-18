@@ -5,7 +5,15 @@ import { siteUrl } from './util.mjs';
 
 // Bot bo'limlari uchun umumiy tugmalar va kirish tekshiruvlari.
 
-export function mainMenu(lang) {
+// Admin rolidagi akkauntga faqat admin tugmalari; o'quvchiga o'quvchi menyusi (taklif tugmasi faqat o'quvchida).
+export function mainMenu(lang, account) {
+  if (account?.role === 'admin') {
+    return new Keyboard()
+      .text(t(lang, 'adminStatsButton')).text(t(lang, 'adminUsersButton')).row()
+      .text(t(lang, 'adminBroadcastButton')).row()
+      .webApp(t(lang, 'menuSite'), siteUrl()).text(t(lang, 'menuUnlink'))
+      .resized();
+  }
   return new Keyboard()
     .text(t(lang, 'menuTest')).text(t(lang, 'menuStats')).row()
     .text(t(lang, 'menuRating')).text(t(lang, 'menuLessons')).row()

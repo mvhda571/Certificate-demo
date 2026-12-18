@@ -7,7 +7,7 @@ import { daysUntil, registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 import { validateProfileInput } from '../platform/auth.mjs';
 import { referralInfo, rewardReferral, validReferralId } from '../platform/referral.mjs';
 import { premiumMenu, registerSubscription } from './subscription.mjs';
-import { registerAdmin } from './admin.mjs';
+import { ADMIN_MENU_HANDLERS, registerAdmin } from './admin.mjs';
 import { REMINDER_HOURS } from './jobs.mjs';
 import { registerTutor } from './tutor.mjs';
 import { registerFeedback } from './feedback.mjs';
@@ -92,11 +92,11 @@ async function startWith(ctx, payload) {
     const reward = await rewardReferral(ctx.sql, result.userId, ctx.chat.id);
     if (reward?.referrerChatId) await ctx.api.sendMessage(reward.referrerChatId, t('uz', 'referralBonus')).catch(() => {});
     await setSession(ctx.sql, ctx.chat.id, 'idle');
-    return ctx.html(ctx.tr('linkOk', { name: escapeHtml(displayName(ctx.account)) }), { reply_markup: mainMenu(ctx.lang) });
+    return ctx.html(ctx.tr('linkOk', { name: escapeHtml(displayName(ctx.account)) }), { reply_markup: mainMenu(ctx.lang, ctx.account) });
   }
   await setSession(ctx.sql, ctx.chat.id, 'idle');
   if (ctx.account) {
-    return ctx.html(ctx.tr('welcomeLinked', { name: escapeHtml(displayName(ctx.account)) }), { reply_markup: mainMenu(ctx.lang) });
+    return ctx.html(ctx.tr('welcomeLinked', { name: escapeHtml(displayName(ctx.account)) }), { reply_markup: mainMenu(ctx.lang, ctx.account) });
   }
   return ctx.html(ctx.tr('welcomeGuest'), { reply_markup: guestKeyboard(ctx) });
 }
@@ -188,9 +188,9 @@ async function saveExamDate(ctx) {
   }
   await ctx.sql`UPDATE app_users SET exam_date = ${examDate}, updated_at = now() WHERE id = ${ctx.account.id}`;
   await setSession(ctx.sql, ctx.chat.id, 'idle');
-  if (!examDate) return ctx.reply(ctx.tr('examCleared'), { reply_markup: mainMenu(ctx.lang) });
+  if (!examDate) return ctx.reply(ctx.tr('examCleared'), { reply_markup: mainMenu(ctx.lang, ctx.account) });
   const days = daysUntil(examDate);
-  return ctx.reply(`${ctx.tr('examSaved')}\n${days >= 0 ? ctx.tr('statsExam', { days }) : ctx.tr('statsExamPassed')}`, { reply_markup: mainMenu(ctx.lang) });
+  return ctx.reply(`${ctx.tr('examSaved')}\n${days >= 0 ? ctx.tr('statsExam', { days }) : ctx.tr('statsExamPassed')}`, { reply_markup: mainMenu(ctx.lang, ctx.account) });
 }
 
 // 👥 Do'stlarni taklif qilish: bot va sayt havolasi, nechta odam taklif qilingani.
@@ -201,7 +201,16 @@ async function invite(ctx) {
   }), { link_preview_options: { is_disabled: true } });
 }
 
+async function unlinkChat(ctx) {
+  if (ctx.callbackQuery) await ctx.answerCallbackQuery();
+  if (!ctx.account) return undefined;
+  await unlinkUser(ctx.sql, ctx.account.id);
+  return ctx.reply(ctx.tr('settingsUnlinked'), { reply_markup: { remove_keyboard: true } });
+}
+
 export const MENU_HANDLERS = {
+  ...ADMIN_MENU_HANDLERS,
+  menuUnlink: requireAccount(unlinkChat),
   menuInvite: requireAccount(invite),
   menuTest: testMenu,
   menuStats: statsMenu,
@@ -230,7 +239,7 @@ async function setLanguage(ctx) {
     if (note) await ctx.reply(note.trim());
     return startWith(ctx, String(session.data.payload || ''));
   }
-  return ctx.reply(`${ctx.tr('languageChanged')}${note}`, ctx.account ? { reply_markup: mainMenu(lang) } : {});
+  return ctx.reply(`${ctx.tr('languageChanged')}${note}`, ctx.account ? { reply_markup: mainMenu(lang, ctx.account) } : {});
 }
 
 // Suhbat holatiga qarab kelgan matnni ishlovchi funksiyalar: { state: (ctx, session) => ... }.
@@ -244,15 +253,10 @@ export function createBot({ sql, configure } = {}) {
   bot.command('start', start);
   bot.command('help', (ctx) => ctx.html(ctx.tr('help'), ctx.account ? { reply_markup: new InlineKeyboard().text(ctx.tr('feedbackButton'), 'fbk') } : {}));
   bot.command('menu', (ctx) => (ctx.account
-    ? ctx.reply(ctx.tr('menuHint'), { reply_markup: mainMenu(ctx.lang) })
+    ? ctx.reply(ctx.tr('menuHint'), { reply_markup: mainMenu(ctx.lang, ctx.account) })
     : start(ctx)));
 
-  bot.callbackQuery('unlink', async (ctx) => {
-    await ctx.answerCallbackQuery();
-    if (!ctx.account) return;
-    await unlinkUser(ctx.sql, ctx.account.id);
-    await ctx.reply(ctx.tr('settingsUnlinked'), { reply_markup: { remove_keyboard: true } });
-  });
+  bot.callbackQuery('unlink', unlinkChat);
   registerQuiz(bot);
   registerSubscription(bot, STATE_HANDLERS);
   registerAdmin(bot, STATE_HANDLERS);
@@ -276,7 +280,7 @@ export function createBot({ sql, configure } = {}) {
     const session = await getSession(ctx.sql, ctx.chat.id);
     const stateHandler = STATE_HANDLERS[session.state];
     if (stateHandler) return stateHandler(ctx, session);
-    return ctx.reply(ctx.tr('unknown'), ctx.account ? { reply_markup: mainMenu(ctx.lang) } : {});
+    return ctx.reply(ctx.tr('unknown'), ctx.account ? { reply_markup: mainMenu(ctx.lang, ctx.account) } : {});
   });
 
   // Eskirgan yoki noma'lum tugma: "soat" belgisini o'chirish uchun javob beriladi.

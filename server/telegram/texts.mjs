@@ -9,6 +9,8 @@ const uz = {
   menuReminder: '⏰ Eslatma',
   menuSettings: '⚙️ Sozlamalar',
   menuInvite: '👥 Do‘stlarni taklif qilish',
+  menuSite: '🌐 Sayt',
+  menuUnlink: '⚙️ Uzish',
   inviteText: '<b>👥 Do‘stlarni taklif qilish</b>\nDo‘stingiz havola orqali ro‘yxatdan o‘tib Telegramini ulasa, sizga <b>+7 kun obuna</b> qo‘shiladi.\n\n🤖 Bot: {bot}\n🌐 Sayt: {site}\n\nTaklif qilinganlar: <b>{invited}</b>, bonus berilgan: <b>{rewarded}</b>',
   referralBonus: '🎉 Siz taklif qilgan do‘stingiz Telegramini uladi — obunangizga +7 kun qo‘shildi!',
   adminMenu: '<b>🛠 Admin panel</b>',
@@ -193,6 +195,8 @@ const ru = {
   menuReminder: '⏰ Напоминание',
   menuSettings: '⚙️ Настройки',
   menuInvite: '👥 Пригласить друзей',
+  menuSite: '🌐 Сайт',
+  menuUnlink: '⚙️ Отключить',
   referralBonus: '🎉 Приглашённый вами друг подключил Telegram — к вашей подписке добавлено +7 дней!',
   adminMenu: '<b>🛠 Админ-панель</b>',
   adminStatsButton: '📊 Статистика',
@@ -377,6 +381,8 @@ const en = {
   menuReminder: '⏰ Reminder',
   menuSettings: '⚙️ Settings',
   menuInvite: '👥 Invite friends',
+  menuSite: '🌐 Website',
+  menuUnlink: '⚙️ Disconnect',
   referralBonus: '🎉 A friend you invited connected Telegram — +7 days were added to your subscription!',
   adminMenu: '<b>🛠 Admin panel</b>',
   adminStatsButton: '📊 Statistics',
@@ -569,7 +575,7 @@ export function t(lang, key, params = {}) {
 
 // Asosiy menyu tugmasi qaysi tilda bosilgan bo'lsa ham bir xil amalni topish uchun.
 export function menuAction(text) {
-  for (const key of ['menuTest', 'menuStats', 'menuRating', 'menuLessons', 'menuInvite', 'menuTutor', 'menuPremium', 'menuReminder', 'menuSettings']) {
+  for (const key of ['menuTest', 'menuStats', 'menuRating', 'menuLessons', 'menuInvite', 'adminStatsButton', 'adminUsersButton', 'adminBroadcastButton', 'menuUnlink', 'menuTutor', 'menuPremium', 'menuReminder', 'menuSettings']) {
     if (LANGUAGES.some((lang) => TEXTS[lang]?.[key] === text)) return key;
   }
   return null;

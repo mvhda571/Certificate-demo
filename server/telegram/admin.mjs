@@ -60,9 +60,9 @@ async function users(ctx) {
   if (page > 0) keyboard.text('◀️', `ad:u:${page - 1}`);
   if ((page + 1) * USERS_PAGE < total) keyboard.text('▶️', `ad:u:${page + 1}`);
   const extra = { parse_mode: 'HTML', reply_markup: keyboard };
-  await ctx.answerCallbackQuery();
+  if (ctx.callbackQuery) await ctx.answerCallbackQuery();
   // ◀️ ▶️ shu xabarni almashtiradi, menyudan esa yangi xabar.
-  return ctx.callbackQuery.data.startsWith('ad:u:') ? ctx.editMessageText(lines.join('\n'), extra) : ctx.reply(lines.join('\n'), extra);
+  return ctx.callbackQuery?.data.startsWith('ad:u:') ? ctx.editMessageText(lines.join('\n'), extra) : ctx.reply(lines.join('\n'), extra);
 }
 
 async function broadcastStart(ctx) {
@@ -120,6 +120,13 @@ async function cancel(ctx) {
   await ctx.editMessageReplyMarkup().catch(() => {});
   return ctx.reply(ctx.tr('cancelled'));
 }
+
+// Admin pastki menyusi tugmalari (matn bilan keladi): har biri rolni qayta tekshiradi.
+export const ADMIN_MENU_HANDLERS = {
+  adminStatsButton: adminOnly(stats),
+  adminUsersButton: adminOnly(users),
+  adminBroadcastButton: adminOnly(broadcastStart),
+};
 
 export function registerAdmin(bot, stateHandlers) {
   bot.command('stats', adminOnly(stats));

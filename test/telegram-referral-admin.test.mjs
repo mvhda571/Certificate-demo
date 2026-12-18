@@ -79,3 +79,42 @@ test('/admin opens only for admins; users list shows site name and Telegram user
   assert.match(list.text, /2\. User 1 — @user_1/);
   assert.deepEqual(list.reply_markup.inline_keyboard.flat().map((b) => b.callback_data), ['ad:u:1']);
 });
+
+test('admins get only admin buttons, students get the student menu; admin buttons work only for admins', async () => {
+  const student = { id: 'u1', status: 'active', role: 'student', language: 'uz', display_name: 'Ali' };
+  const admin = { ...student, role: 'admin' };
+  const run = async (account, text) => {
+    const sql = mockSql([
+      ['FROM app_users u', () => [{ display_name: 'Ali', role: 'student', username: 'ali_x', chat_id: 7, total: 1 }]],
+      ['FROM telegram_chats', () => [{ started: 5, spammers: 1, linked: 2 }]],
+      ['(SELECT count(*)::int FROM app_users WHERE role', () => [{ students: 1, bot_linked: 2, month_tiyin: 0, today_tiyin: 0 }]],
+      ['DELETE FROM telegram_accounts', () => []],
+      ['DELETE FROM telegram_sessions', () => []],
+      ...baseRoutes(account, session),
+    ]);
+    const bot = createBot({ sql });
+    const calls = fakeApi(bot);
+    await bot.handleUpdate(textUpdate(50, 42, text));
+    return { sql, reply: calls.find(({ method }) => method === 'sendMessage')?.payload };
+  };
+  const labels = (reply) => reply.reply_markup.keyboard.flat().map((b) => b.text);
+
+  const adminMenu = labels((await run(admin, '/start')).reply);
+  assert.deepEqual(adminMenu, ['📊 Statistika', '👥 Foydalanuvchilar', '📢 Xabar yuborish', '🌐 Sayt', '⚙️ Uzish']);
+  assert.ok((await run(admin, '/start')).reply.reply_markup.keyboard.flat().find((b) => b.text === '🌐 Sayt').web_app);
+  const studentMenu = labels((await run(student, '/start')).reply);
+  assert.ok(studentMenu.includes('👥 Do‘stlarni taklif qilish'));
+  assert.ok(!studentMenu.some((label) => adminMenu.slice(0, 3).includes(label)));
+
+  assert.match((await run(admin, '📊 Statistika')).reply.text, /\/start bosganlar: 5/);
+  assert.match((await run(admin, '👥 Foydalanuvchilar')).reply.text, /Ali — @ali_x/);
+  assert.match((await run(admin, '📢 Xabar yuborish')).reply.text, /./);
+  const unlinked = await run(admin, '⚙️ Uzish');
+  assert.ok(unlinked.sql.ran('DELETE FROM telegram_accounts'));
+
+  for (const text of ['📊 Statistika', '👥 Foydalanuvchilar', '📢 Xabar yuborish']) {
+    const { sql, reply } = await run(student, text);
+    assert.equal(sql.ran('FROM telegram_chats') || sql.ran('FROM app_users u'), false, text);
+    assert.doesNotMatch(reply.text, /bosganlar|Foydalanuvchilar|auditoriya/i, text);
+  }
+});
