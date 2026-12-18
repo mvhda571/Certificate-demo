@@ -2,7 +2,7 @@ import { randomBytes } from 'node:crypto';
 import { InlineKeyboard } from 'grammy';
 import { awardXp } from '../platform/leaderboard.mjs';
 import { tashkentDay } from '../tutor/quota.mjs';
-import { dailyQuestions, questionById, pickQuestions, sampleQuestions, SUBJECTS } from './questions.mjs';
+import { dailyQuestions, questionById, pickQuestions, SUBJECTS } from './questions.mjs';
 import { advanceSession, getSession, setSession } from './store.mjs';
 import { requireAccount, requireActive, siteButton } from './ui.mjs';
 import { escapeHtml, redact, siteUrl } from './util.mjs';
@@ -225,12 +225,6 @@ export function registerQuiz(bot) {
     if (!ids.length) return ctx.reply(ctx.tr('noMistakes'));
     return startQuiz(ctx, 'mistakes', ids.map(questionById));
   }));
-
-  // Akkauntsiz ham ishlaydi.
-  bot.callbackQuery('qg', async (ctx) => {
-    await ctx.answerCallbackQuery();
-    return startQuiz(ctx, 'sample', sampleQuestions());
-  });
 
   bot.callbackQuery(/^qa:[\da-f]{8}:\d{1,2}:\d$/, answer);
 }

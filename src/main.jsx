@@ -22,7 +22,20 @@ if ('serviceWorker' in navigator) registerSW({
   },
 })
 
-createRoot(document.getElementById('root')).render(
+// Telegram Mini App: sayt bot ichida ochilganda Telegram imzolagan ma'lumot bilan parolsiz kirish (server tekshiradi).
+// Ma'lumot URL'dan darhol olib tashlanadi; kirish tugagach ilova chiziladi, shunda u yangi sessiyani ko'radi.
+const tgWebAppData = new URLSearchParams(window.location.hash.slice(1)).get('tgWebAppData')
+if (tgWebAppData) window.history.replaceState(null, '', window.location.pathname + window.location.search)
+const telegramLogin = tgWebAppData
+  ? fetch('/api/auth/telegram', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    credentials: 'same-origin',
+    body: JSON.stringify({ initData: tgWebAppData }),
+  }).catch(() => {})
+  : Promise.resolve()
+
+telegramLogin.finally(() => createRoot(document.getElementById('root')).render(
   <StrictMode>
     <I18nextProvider i18n={i18n}>
       {realtimeClient
@@ -31,4 +44,4 @@ createRoot(document.getElementById('root')).render(
       <Toaster richColors closeButton expand position="top-right" duration={3800} />
     </I18nextProvider>
   </StrictMode>,
-)
+))

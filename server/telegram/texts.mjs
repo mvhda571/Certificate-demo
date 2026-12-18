@@ -28,7 +28,7 @@ const uz = {
   examInvalid: 'Sana noto‘g‘ri. Masalan: 2027-05-20',
 
   welcomeLinked: 'Assalomu alaykum, <b>{name}</b>! Akkauntingiz ulangan. Quyidagi menyudan tanlang.',
-  welcomeGuest: 'Assalomu alaykum! Bu Certificate platformasining boti.\n\nAkkauntni ulash uchun saytda <b>Profil → Telegram botni ulash</b> tugmasini bosing. Hozircha 3 ta namuna savolni yechib ko‘rishingiz mumkin.',
+  welcomeGuest: 'Assalomu alaykum! Bu Certificate platformasining boti.\n\nAkkauntni ulash uchun saytda <b>Profil → Telegram</b> maydoniga Telegram nikingizni (@username) yozing va botga istalgan xabar yuboring — akkaunt avtomatik ulanadi. Yoki <b>Profil → Telegram botni ulash</b> tugmasini bosing.',
   linkOk: '✅ Akkaunt ulandi: <b>{name}</b>.',
   linkInvalid: 'Ulash havolasi noto‘g‘ri. Saytda Profil → Telegram botni ulash tugmasini qayta bosing.',
   linkExpired: 'Ulash havolasi muddati tugagan (10 daqiqa). Saytda tugmani qayta bosing.',
@@ -196,7 +196,7 @@ const ru = {
   examInvalid: 'Неверная дата. Например: 2027-05-20',
 
   welcomeLinked: 'Здравствуйте, <b>{name}</b>! Аккаунт подключён. Выберите раздел в меню.',
-  welcomeGuest: 'Здравствуйте! Это бот платформы Certificate.\n\nЧтобы подключить аккаунт, на сайте нажмите <b>Профиль → Подключить Telegram-бота</b>. Пока можно решить 3 пробных вопроса.',
+  welcomeGuest: 'Здравствуйте! Это бот платформы Certificate.\n\nЧтобы подключить аккаунт, на сайте в <b>Профиль → Telegram</b> укажите ваш ник (@username) и отправьте боту любое сообщение — аккаунт подключится автоматически. Или нажмите <b>Профиль → Подключить Telegram-бота</b>.',
   linkOk: '✅ Аккаунт подключён: <b>{name}</b>.',
   linkInvalid: 'Ссылка для подключения неверна. На сайте снова нажмите Профиль → Подключить Telegram-бота.',
   linkExpired: 'Срок ссылки истёк (10 минут). Нажмите кнопку на сайте ещё раз.',
@@ -364,7 +364,7 @@ const en = {
   examInvalid: 'Invalid date. Example: 2027-05-20',
 
   welcomeLinked: 'Hello, <b>{name}</b>! Your account is connected. Choose a section from the menu.',
-  welcomeGuest: 'Hello! This is the Certificate platform bot.\n\nTo connect your account, open <b>Profile → Connect Telegram bot</b> on the website. Meanwhile you can try 3 sample questions.',
+  welcomeGuest: 'Hello! This is the Certificate platform bot.\n\nTo connect your account, enter your Telegram username (@username) in <b>Profile → Telegram</b> on the website and send the bot any message — the account connects automatically. Or press <b>Profile → Connect Telegram bot</b>.',
   linkOk: '✅ Account connected: <b>{name}</b>.',
   linkInvalid: 'This connection link is invalid. On the website, press Profile → Connect Telegram bot again.',
   linkExpired: 'The connection link has expired (10 minutes). Press the button on the website again.',

@@ -116,8 +116,3 @@ export function dailyQuestions(day) {
   picked.push(shuffle(textOnly(extraSubject).filter((q) => !picked.includes(q)), random)[0]);
   return picked.filter(Boolean);
 }
-
-// Akkauntsiz foydalanuvchi uchun 3 ta namuna savol (rasmsiz).
-export function sampleQuestions(random = Math.random) {
-  return ['math', 'ona-tili', 'tarix'].map((subject) => shuffle((BY_SUBJECT[subject] || []).filter((q) => !q.image), random)[0]).filter(Boolean);
-}
