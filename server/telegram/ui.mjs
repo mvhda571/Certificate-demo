@@ -8,6 +8,7 @@ import { siteUrl } from './util.mjs';
 export function mainMenu(lang) {
   return new Keyboard()
     .text(t(lang, 'menuTest')).text(t(lang, 'menuStats')).row()
+    .text(t(lang, 'menuRating')).text(t(lang, 'menuLessons')).row()
     .text(t(lang, 'menuTutor')).text(t(lang, 'menuPremium')).row()
     .text(t(lang, 'menuReminder')).text(t(lang, 'menuSettings'))
     .resized();

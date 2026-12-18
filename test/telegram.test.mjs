@@ -69,7 +69,7 @@ test('link codes: expired and already used codes are refused and never re-marked
 
 test('/start with an expired link code does not link the chat', async () => {
   const sql = mockSql([
-    ...baseRoutes(null),
+    ...baseRoutes(null, { state: 'idle', data: {}, language: 'uz' }),
     ['FROM telegram_link_codes', () => [{ user_id: 'u1', expires_at: '2020-01-01T00:00:00Z', used_at: null }]],
   ]);
   const bot = createBot({ sql });
@@ -91,6 +91,7 @@ test('/start with a valid code links the chat and shows the menu', async () => {
     ['INSERT INTO auth_rate_limits', () => [{ hit_count: 1 }]],
     ['FROM telegram_accounts ta', () => (linked ? [account] : [])],
     ['INSERT INTO telegram_sessions', () => []],
+    ['FROM telegram_sessions', () => [{ state: 'idle', data: {}, language: 'uz' }]],
   ]);
   const bot = createBot({ sql });
   const calls = fakeApi(bot);
@@ -117,4 +118,66 @@ test('bot ignores group chats and suspended accounts get no menu', async () => {
   await bot.handleUpdate(callbackUpdate(4, 42, 'unlink'));
   assert.equal(sql.ran('DELETE FROM telegram_accounts'), false);
   assert.match(calls.find(({ method }) => method === 'sendMessage').payload.text, /bloklangan/);
+});
+
+test('first /start asks for a language, then continues in the chosen language', async () => {
+  let session = null;
+  const sql = mockSql([
+    ['INSERT INTO telegram_updates', () => [{ update_id: 1 }]],
+    ['INSERT INTO auth_rate_limits', () => [{ hit_count: 1 }]],
+    ['FROM telegram_accounts ta', () => []],
+    ['INSERT INTO telegram_sessions (chat_id, language)', (values) => { session = { ...(session || { state: 'idle', data: {} }), language: values[1] }; return []; }],
+    ['INSERT INTO telegram_sessions', (values) => { session = { ...session, state: values[1], data: JSON.parse(values[2]) }; return []; }],
+    ['FROM telegram_sessions', () => (session ? [session] : [])],
+  ]);
+  const bot = createBot({ sql });
+  const calls = fakeApi(bot);
+
+  await bot.handleUpdate(textUpdate(10, 42, '/start'));
+  const picker = calls.find(({ method }) => method === 'sendMessage').payload;
+  assert.match(picker.text, /Tilni tanlang/);
+  assert.deepEqual(picker.reply_markup.inline_keyboard.flat().map((b) => b.callback_data), ['lang:uz', 'lang:ru', 'lang:en']);
+
+  calls.length = 0;
+  await bot.handleUpdate(callbackUpdate(11, 42, 'lang:ru'));
+  assert.equal(session.language, 'ru');
+  assert.ok(calls.some(({ method, payload }) => method === 'sendMessage' && /Здравствуйте/.test(payload.text)));
+
+  // Ikkinchi /start endi til so'ramaydi.
+  calls.length = 0;
+  await bot.handleUpdate(textUpdate(12, 42, '/start'));
+  assert.match(calls.find(({ method }) => method === 'sendMessage').payload.text, /Здравствуйте/);
+});
+
+test('rating shows the top students and exam date saves to the same column as the website', async () => {
+  const account = { id: 'u1', status: 'active', role: 'student', language: 'uz', xp: 5, display_name: 'Ali' };
+  let session = { state: 'idle', data: {}, language: 'uz' };
+  let savedExam;
+  const sql = mockSql([
+    ['INSERT INTO telegram_updates', () => [{ update_id: 1 }]],
+    ['INSERT INTO auth_rate_limits', () => [{ hit_count: 1 }]],
+    ['FROM telegram_accounts ta', () => [account]],
+    ['ORDER BY xp DESC', () => [{ id: 'u2', display_name: '<Vali>', xp: 900 }]],
+    ['count(*)::int + 1 AS place', () => [{ place: 7 }]],
+    ['UPDATE app_users SET exam_date', (values) => { savedExam = values[0]; return []; }],
+    ['INSERT INTO telegram_sessions', (values) => { session = { ...session, state: values[1], data: JSON.parse(values[2]) }; return []; }],
+    ['FROM telegram_sessions', () => [session]],
+  ]);
+  const bot = createBot({ sql });
+  const calls = fakeApi(bot);
+
+  await bot.handleUpdate(textUpdate(20, 42, '🏆 Reyting'));
+  const text = calls.find(({ method }) => method === 'sendMessage').payload.text;
+  assert.match(text, /🥇 &lt;Vali&gt; — 900 XP/);
+  assert.match(text, /7-o‘rin/);
+
+  session = { ...session, state: 'exam' };
+  calls.length = 0;
+  await bot.handleUpdate(textUpdate(21, 42, '2027-13-40'));
+  assert.equal(savedExam, undefined);
+  assert.match(calls[0].payload.text, /noto‘g‘ri/);
+
+  await bot.handleUpdate(textUpdate(22, 42, '2027-05-20'));
+  assert.equal(savedExam, '2027-05-20');
+  assert.equal(session.state, 'idle');
 });

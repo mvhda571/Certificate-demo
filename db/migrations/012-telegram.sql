@@ -31,6 +31,9 @@ CREATE TABLE IF NOT EXISTS telegram_sessions (
   updated_at timestamptz NOT NULL DEFAULT now()
 );
 
+-- Chatda tanlangan til (akkaunt ulanmagan bo'lsa ham saqlanadi).
+ALTER TABLE telegram_sessions ADD COLUMN IF NOT EXISTS language text CHECK (language IN ('uz', 'ru', 'en'));
+
 CREATE TABLE IF NOT EXISTS telegram_quiz_answers (
   id bigserial PRIMARY KEY,
   chat_id bigint NOT NULL,
