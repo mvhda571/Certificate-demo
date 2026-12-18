@@ -1,5 +1,5 @@
 -- Testlarni serverda baholash. O'quvchi testni boshlaganda server savollarni o'zi tanlaydi va to'g'ri javoblar
--- kalitini shu jadvalda saqlaydi; brauzerga faqat savol va variantlar ketadi. O'quvchi javoblarni yuborgach,
+-- kalitini shu jadvalda saqlaydi, brauzerga faqat savol va variantlar ketadi. O'quvchi javoblarni yuborgach,
 -- server foiz va XP'ni o'zi hisoblaydi. Bitta sessiya faqat bir marta topshiriladi.
 CREATE TABLE IF NOT EXISTS app_test_sessions (
   id text PRIMARY KEY,
