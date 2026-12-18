@@ -4,6 +4,7 @@ import { redactDatabaseUrlFromMessage } from './auth.mjs';
 import { findSessionUser } from './session.mjs';
 import { isSameOrigin } from '../tutor/http.mjs';
 import { premiumDays, premiumPriceSom } from './payments.mjs';
+import { notifyAdminsNewReceipt, notifyReceiptReviewed } from '../telegram/notify.mjs';
 
 // Pro obuna karta orqali (Click/Payme shartnomasi tuzilguncha): o'quvchi admin ko'rsatgan kartaga pul
 // o'tkazadi va chek skrinshotini yuboradi, admin tekshirib tasdiqlaydi — shunda premium uzaytiriladi.
@@ -24,7 +25,7 @@ const ROUTES = {
   '/api/admin/premium/cards': ['GET', 'POST', 'PATCH', 'DELETE'],
 };
 
-class HttpError extends Error {
+export class HttpError extends Error {
   constructor(status, code) {
     super(code);
     this.status = status;
@@ -78,7 +79,8 @@ function requestView(row) {
 }
 
 /* ------------------------------ O'quvchi ------------------------------ */
-async function getPremiumInfo(sql, user) {
+// Narx, faol kartalar va o'quvchining oxirgi so'rovi — sayt (/api/premium) va Telegram bot uchun umumiy.
+export async function getPremiumOffer(sql, user) {
   const cards = await sql`
     SELECT id, card_number, holder_name, bank FROM payment_cards
     WHERE is_active ORDER BY created_at
@@ -88,23 +90,34 @@ async function getPremiumInfo(sql, user) {
     FROM premium_requests WHERE user_id = ${user.id}
     ORDER BY created_at DESC LIMIT 1
   `;
-  return json(200, {
+  return {
     priceSom: premiumPriceSom(),
     days: premiumDays(),
     cards: cards.map((card) => cardView(card)),
     request: requestView(latest),
     premiumUntil: user.premium_until ? new Date(user.premium_until).toISOString() : null,
-  });
+  };
 }
+
+async function getPremiumInfo(sql, user) {
+  return json(200, await getPremiumOffer(sql, user));
+}
+
+// Chek rasmi: hajmi va haqiqiy turi (fayl boshidagi baytlar) tekshiriladi.
+export function validateReceipt(mime, bytes) {
+  if (!RECEIPT_TYPES[mime]) throw new HttpError(400, 'invalid_receipt');
+  if (bytes.length < 1024 || bytes.length > RECEIPT_MAX_BYTES) throw new HttpError(400, 'invalid_receipt_size');
+  if (!RECEIPT_TYPES[mime](bytes)) throw new HttpError(400, 'invalid_receipt');
+  return { mime, bytes };
+}
+
+export const RECEIPT_LIMIT_BYTES = RECEIPT_MAX_BYTES;
 
 function decodeReceipt(value) {
   const match = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/]+={0,2})$/.exec(String(value || ''));
   if (!match) throw new HttpError(400, 'invalid_receipt');
   const [, mime, base64] = match;
-  const bytes = Buffer.from(base64, 'base64');
-  if (bytes.length < 1024 || bytes.length > RECEIPT_MAX_BYTES) throw new HttpError(400, 'invalid_receipt_size');
-  if (!RECEIPT_TYPES[mime](bytes)) throw new HttpError(400, 'invalid_receipt');
-  return { mime, base64: bytes.toString('base64') };
+  return validateReceipt(mime, Buffer.from(base64, 'base64'));
 }
 
 async function createRequest(request, sql, user) {
@@ -112,7 +125,15 @@ async function createRequest(request, sql, user) {
   const body = await readJson(request, BODY_MAX_CHARS);
   if (!isUuid(body.cardId)) throw new HttpError(400, 'invalid_card');
   const receipt = decodeReceipt(body.receipt);
-  const [card] = await sql`SELECT id, card_number, holder_name, bank FROM payment_cards WHERE id = ${body.cardId} AND is_active`;
+  const row = await submitPremiumRequest(sql, user, { cardId: body.cardId, ...receipt });
+  return json(201, { request: requestView(row) });
+}
+
+// Sayt va bot uchun umumiy: bitta kutilayotgan so'rov, kuniga 3 ta, chek hajmi/turi. Adminlarga Telegramda xabar boradi.
+export async function submitPremiumRequest(sql, user, { cardId, mime, bytes }) {
+  if (!isUuid(cardId)) throw new HttpError(400, 'invalid_card');
+  const receipt = { ...validateReceipt(mime, bytes), base64: bytes.toString('base64') };
+  const [card] = await sql`SELECT id, card_number, holder_name, bank FROM payment_cards WHERE id = ${cardId} AND is_active`;
   if (!card) throw new HttpError(400, 'invalid_card');
 
   const [recent] = await sql`
@@ -130,7 +151,9 @@ async function createRequest(request, sql, user) {
     RETURNING id, status, amount_som, card_snapshot, admin_note, created_at, reviewed_at
   `;
   if (!row) throw new HttpError(409, 'request_pending');
-  return json(201, { request: requestView(row) });
+  // Telegram xabari xato bersa ham so'rov saqlangan qoladi.
+  await notifyAdminsNewReceipt(sql, { ...row, user, bytes: receipt.bytes }).catch(() => {});
+  return row;
 }
 
 /* -------------------------------- Admin -------------------------------- */
@@ -173,20 +196,29 @@ async function getReceipt(request, sql) {
 async function reviewRequest(request, sql, admin) {
   requireSameOrigin(request);
   const body = await readJson(request);
-  const action = String(body.action || '');
-  const note = String(body.note || '').trim().slice(0, 300);
-  if (!isUuid(body.id) || !['approve', 'reject'].includes(action)) throw new HttpError(400, 'invalid_review');
+  const { request: row, premiumUntil } = await reviewPremiumRequest(sql, admin, body);
+  return json(200, premiumUntil === undefined ? { request: requestView(row) } : { request: requestView(row), premiumUntil });
+}
+
+// Sayt (admin panel) va Telegram bot uchun umumiy. Faqat 'pending' so'rov o'zgaradi: ikki marta bosilsa
+// ikkinchisi 409 oladi va obuna bir marta uzayadi. Natija o'quvchiga Telegramda ham yuboriladi.
+export async function reviewPremiumRequest(sql, admin, input) {
+  const id = String(input?.id || '');
+  const action = String(input?.action || '');
+  const note = String(input?.note || '').trim().slice(0, 300);
+  if (!isUuid(id) || !['approve', 'reject'].includes(action)) throw new HttpError(400, 'invalid_review');
   if (action === 'reject' && !note) throw new HttpError(400, 'reject_reason_required');
 
   if (action === 'reject') {
     const [row] = await sql`
       UPDATE premium_requests
       SET status = 'rejected', admin_note = ${note}, reviewed_by = ${admin.id}, reviewed_at = now()
-      WHERE id = ${body.id} AND status = 'pending'
-      RETURNING id, status, amount_som, card_snapshot, admin_note, created_at, reviewed_at
+      WHERE id = ${id} AND status = 'pending'
+      RETURNING id, user_id, status, amount_som, card_snapshot, admin_note, created_at, reviewed_at
     `;
     if (!row) throw new HttpError(409, 'request_not_pending');
-    return json(200, { request: requestView(row) });
+    await notifyReceiptReviewed(sql, row).catch(() => {});
+    return { request: row };
   }
 
   // Tasdiqlash bitta SQL buyrug'ida: so'rov holati, to'lov yozuvi va premium muddati birga o'zgaradi,
@@ -195,7 +227,7 @@ async function reviewRequest(request, sql, admin) {
     WITH reviewed AS (
       UPDATE premium_requests
       SET status = 'approved', admin_note = ${note}, reviewed_by = ${admin.id}, reviewed_at = now()
-      WHERE id = ${body.id} AND status = 'pending'
+      WHERE id = ${id} AND status = 'pending'
       RETURNING id, user_id, status, amount_som, card_snapshot, admin_note, created_at, reviewed_at
     ), recorded AS (
       INSERT INTO payment_transactions (id, provider, external_id, user_id, amount_tiyin, status, paid_at)
@@ -212,7 +244,8 @@ async function reviewRequest(request, sql, admin) {
     SELECT reviewed.*, (SELECT premium_until FROM extended) AS premium_until FROM reviewed
   `;
   if (!row) throw new HttpError(409, 'request_not_pending');
-  return json(200, { request: requestView(row), premiumUntil: row.premium_until });
+  await notifyReceiptReviewed(sql, row).catch(() => {});
+  return { request: row, premiumUntil: row.premium_until };
 }
 
 function parseCardInput(body) {

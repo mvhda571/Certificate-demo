@@ -1,8 +1,30 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-16)
+## Joriy holat (2026-12-17)
 
-**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. Test branch: `br-little-hat-befcksx7`.
+**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. `012-telegram.sql` faqat test branch'da (`br-little-hat-befcksx7`) — production'ga hali QO'LLANMAGAN.
+
+### Telegram bot — `feat/telegram-bot` branch (GitHub'ga push qilingan; PR: https://github.com/mvhda571/Certificate-demo/pull/new/feat/telegram-bot ; main'ga qo'shilmagan)
+Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testlar `test/telegram*.test.mjs`.
+- 1: `/api/telegram/webhook` (sir sarlavhasi → 401, `update_id` bir marta, faqat shaxsiy chat, chat limiti 30/daq, `suspended` bloklanadi); Profil → "Telegram bot" kartasi (`/api/telegram/link`, 10 daqiqalik bir martalik kod, Uzish).
+- 2: Test (4 fan, 5/10 savol), kunlik test (hamma uchun bir xil, tugatsa sayt streak'i, XP yo'q), Xatolarim, Natijam, akkauntsizlarga 3 namuna savol.
+- 3: 💎 Obuna (sayt bilan umumiy `submitPremiumRequest`/`reviewPremiumRequest`), adminga chek + Tasdiqlash/Rad etish, o'quvchiga natija (saytdan ko'rilsa ham).
+- 4: Eslatma (08/14/19/21), cron `0 3,9,14,16 * * *` UTC → background (`TELEGRAM_INTERNAL_SECRET`), kuniga ≤2 avto-xabar, `/stats`, `/broadcast`, 21:00 kunlik hisobot.
+- 5: 🤖 AI Tutor (`handleTutorRequest` + `internal.student`, limit sayt bilan umumiy, LaTeX → matn), `/feedback` va admin javobi botda (`createFeedback`/`replyToFeedback` sayt bilan umumiy), uz/ru/en.
+
+**Egasi qilishi kerak (tartib bilan):**
+1. BotFather: `/newbot` → nom va `..._bot` username → tokenni oling (chatga yozmang). `/setjoingroups` → Disable. Ixtiyoriy: `/setdescription`, `/setuserpic`.
+2. Ikkita alohida tasodifiy sir: `node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"`.
+3. Netlify → Project configuration → Environment variables, Scopes: **Functions**: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `TELEGRAM_BOT_USERNAME` (`@` siz), `TELEGRAM_INTERNAL_SECRET`.
+4. Production bazaga `012-telegram.sql` (Claude'dan so'rang yoki `npm run db:migrate` prod URL bilan; faqat yangi jadvallar yaratadi).
+5. PR'ni `main` ga qo'shing → deploy tugagach lokal `.env` ga `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `SITE_URL=https://certificate-demoo.netlify.app` yozib `npm run telegram:setup` ("Webhook: …/api/telegram/webhook" chiqishi kerak).
+6. Admin akkaunt bilan saytda Profil → "Telegram botni ulash" (cheklar va fikrlar shu chatga keladi).
+
+**Telegramda sinash:** (a) Profil → ulash → botda Start → "Akkaunt ulandi", saytda "Ulangan"; havolani 2-marta ochish → "ishlatilgan". (b) Boshqa Telegram'dan `/start` → 3 namuna savol → "Saytda bepul boshlash". (c) 📝 Test → fan → 5 ta; tugmani 2 marta bosish → bir marta sanaladi; Matematikada rasmli savol. (d) Kunlik test → streak (saytda ham); Xatolarim. (e) 💎 Obuna → karta → chek rasmi → admin chatida tugmalar → Tasdiqlash → o'quvchiga xabar; Rad etish → sabab → o'quvchiga sabab; saytdan tasdiqlansa ham xabar keladi. (f) ⏰ Eslatma vaqti (natija keyingi cron'da). (g) Admin: `/stats`, `/broadcast` → auditoriya → matn → Yuborish → "Yetdi/yetmadi". (h) 🤖 AI Tutor: formulali savol → javob + "Bugun qolgan savollar". (i) ⚙️ Sozlamalar → Русский/English. (j) `/feedback` → admin chatida "Javob yozish" → o'quvchiga javob.
+
+**Sinalmagan (faqat avtomatik testlar + lokal import bilan tekshirilgan):** haqiqiy Telegram API/webhook (token yo'q), Netlify'da scheduled/background funksiyalar va bundle, bot orqali haqiqiy Groq javobi, Upstash'dagi umumiy limit, chek faylini Telegram'dan yuklab olish, 429 `retry_after`, katta broadcast vaqti (background 15 daqiqa chegarasi), Profil kartasi brauzerda (faqat build).
+
+**Cheklovlar:** botdagi AI Tutor har savolni alohida ko'radi (oldingi suhbat eslanmaydi), internet qidiruvisiz, rasm qabul qilmaydi. Savollar faqat o'zbekcha.
 
 ### Tayyor (main'da)
 - `76bfc8d`: kirishdan oldin landing sahifa (uz/ru/en); 10 kun bepul sinov (`trial_started_at`, `TRIAL_DAYS`) → Standart obuna 30 000 so'm/oy (kartaga o'tkazma + chek, admin tasdiqlaydi), PRO "tez orada"; sinov tugasa darslar va AI Tutor yopiladi (`server/platform/access.mjs`, `AccessGuard` App.jsx'da). Profil: avatar yuklash, bo'limlar. Admin panel bo'limlarga ajratilgan, xabarlarga javob, qo'lda obuna kunlari qo'shish. Onboarding: platformadan nima kerak + qayerdan bilgan.

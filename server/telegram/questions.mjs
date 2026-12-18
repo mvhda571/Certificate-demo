@@ -1,0 +1,118 @@
+import mathQuestions from '../../src/data/mathMockQuestions.json' with { type: 'json' };
+import adabiyot_10 from '../../src/data/konspekt/adabiyot-10/quiz.json' with { type: 'json' };
+import adabiyot_11 from '../../src/data/konspekt/adabiyot-11/quiz.json' with { type: 'json' };
+import adabiyot_5 from '../../src/data/konspekt/adabiyot-5/quiz.json' with { type: 'json' };
+import adabiyot_6 from '../../src/data/konspekt/adabiyot-6/quiz.json' with { type: 'json' };
+import adabiyot_7 from '../../src/data/konspekt/adabiyot-7/quiz.json' with { type: 'json' };
+import adabiyot_8 from '../../src/data/konspekt/adabiyot-8/quiz.json' with { type: 'json' };
+import adabiyot_9 from '../../src/data/konspekt/adabiyot-9/quiz.json' with { type: 'json' };
+import jahon_10 from '../../src/data/konspekt/jahon-10/quiz.json' with { type: 'json' };
+import jahon_11 from '../../src/data/konspekt/jahon-11/quiz.json' with { type: 'json' };
+import jahon_7 from '../../src/data/konspekt/jahon-7/quiz.json' with { type: 'json' };
+import jahon_8 from '../../src/data/konspekt/jahon-8/quiz.json' with { type: 'json' };
+import jahon_9 from '../../src/data/konspekt/jahon-9/quiz.json' with { type: 'json' };
+import ona_tili_10 from '../../src/data/konspekt/ona-tili-10/quiz.json' with { type: 'json' };
+import ona_tili_11 from '../../src/data/konspekt/ona-tili-11/quiz.json' with { type: 'json' };
+import ona_tili_5 from '../../src/data/konspekt/ona-tili-5/quiz.json' with { type: 'json' };
+import ona_tili_6 from '../../src/data/konspekt/ona-tili-6/quiz.json' with { type: 'json' };
+import ona_tili_7 from '../../src/data/konspekt/ona-tili-7/quiz.json' with { type: 'json' };
+import ona_tili_8 from '../../src/data/konspekt/ona-tili-8/quiz.json' with { type: 'json' };
+import ona_tili_9 from '../../src/data/konspekt/ona-tili-9/quiz.json' with { type: 'json' };
+import ozbekiston_10 from '../../src/data/konspekt/ozbekiston-10/quiz.json' with { type: 'json' };
+import ozbekiston_11 from '../../src/data/konspekt/ozbekiston-11/quiz.json' with { type: 'json' };
+import ozbekiston_7 from '../../src/data/konspekt/ozbekiston-7/quiz.json' with { type: 'json' };
+import ozbekiston_8 from '../../src/data/konspekt/ozbekiston-8/quiz.json' with { type: 'json' };
+import ozbekiston_9 from '../../src/data/konspekt/ozbekiston-9/quiz.json' with { type: 'json' };
+import tarix_6 from '../../src/data/konspekt/tarix-6/quiz.json' with { type: 'json' };
+
+// Bot testlari uchun savollar banki: sayt ma'lumotlaridan olinadi va bitta formatga keltiriladi.
+// { id, subject, question, options[], correct (0-based), explanation, image? }. Yangi savol yaratilmaydi.
+
+export const SUBJECTS = ['math', 'ona-tili', 'adabiyot', 'tarix'];
+
+// Konspekt kurslari (faqat o'zbekcha asl fayllar) qaysi fanga tegishli.
+const KONSPEKT = [
+  ['adabiyot-10', adabiyot_10], ['adabiyot-11', adabiyot_11], ['adabiyot-5', adabiyot_5], ['adabiyot-6', adabiyot_6],
+  ['adabiyot-7', adabiyot_7], ['adabiyot-8', adabiyot_8], ['adabiyot-9', adabiyot_9],
+  ['jahon-10', jahon_10], ['jahon-11', jahon_11], ['jahon-7', jahon_7], ['jahon-8', jahon_8], ['jahon-9', jahon_9],
+  ['ona-tili-10', ona_tili_10], ['ona-tili-11', ona_tili_11], ['ona-tili-5', ona_tili_5], ['ona-tili-6', ona_tili_6],
+  ['ona-tili-7', ona_tili_7], ['ona-tili-8', ona_tili_8], ['ona-tili-9', ona_tili_9],
+  ['ozbekiston-10', ozbekiston_10], ['ozbekiston-11', ozbekiston_11], ['ozbekiston-7', ozbekiston_7],
+  ['ozbekiston-8', ozbekiston_8], ['ozbekiston-9', ozbekiston_9], ['tarix-6', tarix_6],
+];
+
+const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : 'tarix');
+
+const valid = (q) => q.question.trim() && q.options.length >= 2 && q.options.length <= 6
+  && q.options.every((option) => String(option).trim()) && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
+
+function buildBank() {
+  const bank = [];
+  for (const q of mathQuestions) {
+    if (q.isSourceError) continue;
+    bank.push({
+      id: String(q.id),
+      subject: 'math',
+      question: String(q.question || ''),
+      options: (q.options || []).map(String),
+      correct: q.correctOption,
+      explanation: String(q.explanation || ''),
+      image: q.questionImageUrl || null,
+    });
+  }
+  for (const [course, data] of KONSPEKT) {
+    for (const [topic, list] of Object.entries(data.topics || {})) {
+      list.forEach((q, index) => bank.push({
+        id: `${course}:${topic}:${index}`,
+        subject: courseSubject(course),
+        question: String(q.q || ''),
+        options: (q.o || []).map(String),
+        correct: q.a,
+        explanation: String(q.e || ''),
+        image: null,
+      }));
+    }
+  }
+  return bank.filter(valid);
+}
+
+export const BANK = buildBank();
+const BY_ID = new Map(BANK.map((q) => [q.id, q]));
+const BY_SUBJECT = Object.fromEntries(SUBJECTS.map((subject) => [subject, BANK.filter((q) => q.subject === subject)]));
+
+export const questionById = (id) => BY_ID.get(String(id)) || null;
+
+function shuffle(list, random = Math.random) {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export function pickQuestions(subject, count, random = Math.random) {
+  return shuffle(BY_SUBJECT[subject] || [], random).slice(0, count);
+}
+
+// Sanadan hosil bo'ladigan tasodifiy sonlar: bir kunda hamma uchun bir xil to'plam.
+function seeded(text) {
+  let seed = 2166136261;
+  for (const char of text) seed = Math.imul(seed ^ char.charCodeAt(0), 16777619);
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let value = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    value = (value + Math.imul(value ^ (value >>> 7), 61 | value)) ^ value;
+    return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// Kunlik test: har fandan bittadan + bitta qo'shimcha (rasmsiz savollar), jami 5 ta.
+export function dailyQuestions(day) {
+  const random = seeded(`daily:${day}`);
+  const textOnly = (subject) => (BY_SUBJECT[subject] || []).filter((q) => !q.image);
+  const picked = SUBJECTS.map((subject) => shuffle(textOnly(subject), random)[0]);
+  const extraSubject = SUBJECTS[Math.floor(random() * SUBJECTS.length)];
+  picked.push(shuffle(textOnly(extraSubject).filter((q) => !picked.includes(q)), random)[0]);
+  return picked.filter(Boolean);
+}

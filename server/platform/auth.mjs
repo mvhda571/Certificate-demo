@@ -152,7 +152,7 @@ async function revokeAllSessions(sql, userId, reason) {
   }
 }
 
-function validateProfileInput(body) {
+export function validateProfileInput(body) {
   const update = {};
   if (Object.hasOwn(body, 'name') || Object.hasOwn(body, 'displayName')) {
     const name = String(body.displayName ?? body.name ?? '').trim();

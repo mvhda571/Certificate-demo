@@ -6,6 +6,7 @@ import { handleTranscribeRequest } from './server/tutor/transcribe.mjs'
 import { handleAuthRequest } from './server/platform/auth.mjs'
 import { handlePaymentsRequest } from './server/platform/payments.mjs'
 import { handlePremiumRequest } from './server/platform/premium.mjs'
+import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
 
 const apiRoutes = {
   '/api/tutor': { handle: handleTutorRequest, methods: ['GET', 'POST'] },
@@ -37,6 +38,7 @@ const apiRoutes = {
   '/api/admin/premium/requests': { handle: handlePremiumRequest, methods: ['GET', 'PATCH'] },
   '/api/admin/premium/receipt': { handle: handlePremiumRequest, methods: ['GET'] },
   '/api/admin/premium/cards': { handle: handlePremiumRequest, methods: ['GET', 'POST', 'PATCH', 'DELETE'] },
+  '/api/telegram/link': { handle: handleTelegramLinkRequest, methods: ['GET', 'POST', 'DELETE'] },
 }
 
 // Dev rejimida /api so'rovlarini deploy'dagi Web Request handler'lariga yo'naltiradi.
@@ -141,7 +143,8 @@ export default defineConfig(({ mode }) => {
           // Asosiy JS bundle konspekt matnlari tufayli katta (~7 MB); standart 2 MB chegarasini oshiramiz.
           maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
           navigateFallback: '/index.html',
-          navigateFallbackDenylist: [/^\/api\//],
+          // PDF va boshqa fayllar (nuqtali yo'llar) index.html bilan almashtirilmasin: telefonda PDF ochish/yuklash buzilardi.
+          navigateFallbackDenylist: [/^\/api\//, /\/[^/?]+\.[^/?]+$/],
           runtimeCaching: [
             {
               urlPattern: ({ url }) => url.pathname.startsWith('/api/'),
