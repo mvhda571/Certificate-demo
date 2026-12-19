@@ -1,0 +1,294 @@
+{
+  "1": [
+    [
+      "MKN",
+      "Modda xossalarini molekulalar harakati va o‘zaro ta’siri bilan tushuntiradigan nazariya (Lomonosov, Dalton, Maksvell, Bolsman, Avogadro)."
+    ],
+    [
+      "MKN uch qoidasi",
+      "(1) moddalar atom va molekulalardan tuzilgan; (2) ular to‘xtovsiz, tartibsiz harakatlanadi; (3) ular orasida tortishish va itarish kuchlari bor."
+    ],
+    [
+      "Molekula",
+      "Moddaning kimyoviy xossasini saqlovchi eng kichik zarra."
+    ],
+    [
+      "Massa atom birligi",
+      "1 u = uglerod atomi massasining 1/12 qismi ≈ 1,66·10⁻²⁷ kg."
+    ],
+    [
+      "Modda miqdori",
+      "ν = N / NA = m / M (mol). Avogadro doimiysi NA = 6,02·10²³ mol⁻¹ — 1 moldagi molekulalar soni. Molyar massa M — 1 mol modda massasi (kg/mol)."
+    ],
+    [
+      "Konsentratsiya",
+      "n = N / V — hajm birligidagi molekulalar soni (m⁻³)."
+    ],
+    [
+      "Ideal gaz",
+      "Molekulalari o‘zaro ta’sirlashmaydigan, o‘lchami hisobga olinmaydigan model. Xossalari o‘zaro ta’sirga bog‘liq gaz — real gaz."
+    ],
+    [
+      "MKN asosiy tenglamasi",
+      "p = (1/3)m0nυ² = (2/3)nĒ."
+    ],
+    [
+      "Issiqlik muvozanati",
+      "Issiqlik almashinuvida temperaturalarning tenglashishi."
+    ],
+    [
+      "Temperatura",
+      "Molekulalar ilgarilanma harakati o‘rtacha kinetik energiyasining o‘lchovi: Ē = (3/2)kT; Bolsman doimiysi k = 1,38·10⁻²³ J/K."
+    ],
+    [
+      "Shkalalar",
+      "Selsiy (1742) va absolyut Kelvin: T = t + 273 (K); bir gradus qadami teng. Molekulalarning tartibsiz harakati — issiqlik harakati."
+    ],
+    [
+      "O‘rtacha kvadratik tezlik",
+      "υ = √(3kT / m0) = √(3RT / M) (Shtern tajribasi bilan o‘lchangan)."
+    ],
+    [
+      "Holat tenglamasi",
+      "p = nkT; Mendeleyev–Klapeyron: pV = (m/M)RT, R = 8,31 J/(mol·K) — universal gaz doimiysi. Klapeyron: pV/T = const."
+    ],
+    [
+      "Izotermik (T = const)",
+      "pV = const — Boyl–Mariott qonuni; grafigi giperbola — izoterma."
+    ],
+    [
+      "Izobarik (p = const)",
+      "V/T = const — Gey-Lyussak qonuni (1802); grafigi — izobara."
+    ],
+    [
+      "Izoxorik (V = const)",
+      "p/T = const — Sharl qonuni; grafigi — izoxora."
+    ]
+  ],
+  "2": [
+    [
+      "Termodinamika",
+      "Issiqlik jarayonlaridagi energiya almashinuvini o‘rganadigan bo‘lim."
+    ],
+    [
+      "Ichki energiya U",
+      "Molekulalar kinetik va potensial energiyalari yig‘indisi; bir atomli ideal gaz uchun U = (3/2)(m/M)RT. Ish bajarish yoki issiqlik uzatish bilan o‘zgaradi."
+    ],
+    [
+      "Termodinamik ish",
+      "Gaz kengayganda A = pΔV; grafikda p(V) chiziq ostidagi yuza."
+    ],
+    [
+      "Issiqlik uzatish",
+      "Ish bajarmasdan energiya uzatish. Issiqlik miqdori Q — shu jarayonda olingan yoki yo‘qotilgan energiya (J; 1 kal ≈ 4,19 J)."
+    ],
+    [
+      "Solishtirma issiqlik sig‘imi c",
+      "1 kg moddani 1 °C isitish uchun kerak issiqlik: Q = cmΔt, c J/(kg·°C) (suv 4200)."
+    ],
+    [
+      "Issiqlik balansi",
+      "Q(bergan) = Q(olgan); qaror topgan temperatura — termodinamik muvozanat temperaturasi."
+    ],
+    [
+      "Solishtirma yonish issiqligi q",
+      "1 kg yoqilg‘i to‘liq yonganda ajralgan issiqlik: Q = qm (J/kg)."
+    ],
+    [
+      "Termodinamikaning I qonuni",
+      "Q = ΔU + A. Izotermik jarayonda Q = A; izoxorik jarayonda Q = ΔU."
+    ],
+    [
+      "Adiabatik jarayon",
+      "Issiqlik almashmaydigan izolyatsiyalangan sistemada: A = −ΔU (gaz kengaysa soviydi)."
+    ],
+    [
+      "Qaytmas jarayon",
+      "Sistema o‘z-o‘zidan boshlang‘ich holatiga qaytmaydi; tabiatdagi barcha jarayonlar qaytmas."
+    ],
+    [
+      "Termodinamikaning II qonuni (Klauzius)",
+      "Issiqlik o‘z-o‘zidan sovuq jismdan issiq jismga o‘tmaydi."
+    ]
+  ],
+  "3": [
+    [
+      "Issiqlik dvigateli",
+      "Yoqilg‘i ichki energiyasini mexanik ishga aylantiradi. Qismlari: isitkich (T1), ishchi jism (gaz, bug‘), sovitkich (T2)."
+    ],
+    [
+      "Ichki yonuv dvigateli",
+      "4 takt: so‘rish, siqish, ish yo‘li, chiqarish. Karbyuratorli (benzin, uchqun bilan yondiriladi) va dizel (siqilgan issiq havoda o‘z-o‘zidan yonadi)."
+    ],
+    [
+      "FIK",
+      "η = A / Q1 = (Q1 − Q2) / Q1. Ideal (Karno) mashina: ηmax = (T1 − T2) / T1 — doim 1 dan kichik."
+    ],
+    [
+      "Issiqlik mashinalari va tabiat",
+      "Chiqindi gazlar havoni ifloslantiradi, issiqxona effekti. Yechimlar: to‘liq yonish, filtr va neytralizatorlar, elektr transport, muqobil energiya."
+    ],
+    [
+      "Karno mashinasining FIK",
+      "ηmax = (T1 − T2) / T1"
+    ],
+    [
+      "Dizel dvigateli",
+      "Yoqilg‘i siqilgan issiq havoda o‘z-o‘zidan yonadi."
+    ],
+    [
+      "Karbyuratorli dvigatel",
+      "Benzin uchqun bilan yondiriladi."
+    ],
+    [
+      "Dvigatel taktlari",
+      "So‘rish, siqish, ish yo‘li, chiqarish."
+    ],
+    [
+      "Isitkich",
+      "Ishchi jismga issiqlik beradigan qism (T1)."
+    ],
+    [
+      "Sovitkich",
+      "Ishchi jismdan issiqlik oladigan qism (T2)."
+    ],
+    [
+      "Ishchi jism",
+      "Kengayib ish bajaradigan gaz yoki bug‘."
+    ]
+  ],
+  "4": [
+    [
+      "Sirt taranglik",
+      "F = σl; σ — sirt taranglik koeffitsiyenti (N/m), sirt chegarasining uzunlik birligiga ta’sir kuchiga teng."
+    ],
+    [
+      "Ho‘llash",
+      "Suyuqlik qattiq sirtga yoyiladi (suv–shisha) yoki yoyilmaydi (simob–shisha)."
+    ],
+    [
+      "Kapillyar hodisa",
+      "Ingichka naychada suyuqlikning ko‘tarilishi yoki pasayishi: h = 2σ / (ρgr) (tuproq namligi, sochiq, pilik)."
+    ],
+    [
+      "Kristall jismlar",
+      "Atomlari tartibli joylashgan; aniq erish temperaturasiga ega. Monokristall — yaxlit kristall; polikristall — tartibsiz joylashgan ko‘p mayda kristallar (metallar)."
+    ],
+    [
+      "Anizotropiya",
+      "Xossalarning yo‘nalishga bog‘liqligi (monokristallar); izotropiya — bog‘liq emasligi. Amorf jismlar (shisha, smola) izotrop, aniq erish nuqtasi yo‘q."
+    ],
+    [
+      "Deformatsiya",
+      "Tashqi kuch ta’sirida shakl yoki o‘lcham o‘zgarishi: elastik (tiklanadi) va plastik (tiklanmaydi). Turlari: cho‘zilish, siqilish, siljish, egilish, buralish."
+    ],
+    [
+      "Mexanik kuchlanish",
+      "σ = F / S (Pa). Nisbiy uzayish ε = Δl / l0. Guk qonuni: σ = Eε; E — Yung moduli (Pa). Kam deformatsiyada sinadigan material — mo‘rt."
+    ],
+    [
+      "Erish",
+      "Qattiqdan suyuq holatga o‘tish; kristall erish temperaturasida eriydi va bu vaqtda temperatura o‘zgarmaydi. Teskari jarayon — qotish (kristallanish)."
+    ],
+    [
+      "Bug‘lanish",
+      "Suyuq yoki qattiq holatdan gazga o‘tish; teskari — kondensatsiya. Bug‘lanish issiqligi: Q = rm (r — solishtirma bug‘lanish issiqligi)."
+    ],
+    [
+      "To‘yingan bug‘",
+      "O‘z suyuqligi bilan dinamik muvozanatdagi bug‘; aks holda to‘yinmagan."
+    ],
+    [
+      "Qaynash",
+      "Suyuqlikning butun hajmida bug‘ hosil bo‘lishi; qaynash temperaturasi tashqi bosimga bog‘liq (bosim kam bo‘lsa past)."
+    ],
+    [
+      "Havo namligi",
+      "Absolyut namlik — 1 m³ havodagi suv bug‘i massasi (yoki bug‘ bosimi); nisbiy namlik φ = (absolyut / to‘yingan) · 100%."
+    ],
+    [
+      "Shudring nuqtasi",
+      "Suv bug‘i to‘yinadigan temperatura; o‘lchov asbobi — gigrometr (shuningdek psixrometr). Atmosfera hodisalari: shudring, tuman, bulut, yomg‘ir, qor."
+    ],
+    [
+      "Ob-havo",
+      "Muayyan joy va vaqtdagi havo holati; asosiy elementlari — temperatura, namlik, bosim."
+    ]
+  ],
+  "5": [
+    [
+      "Optika",
+      "Yorug‘lik tabiati, hodisalari va modda bilan ta’sirini o‘rganadi. Yorug‘lik nuri — energiya ko‘chish yo‘nalishidagi geometrik chiziq."
+    ],
+    [
+      "Yorug‘lik tezligi",
+      "c ≈ 3·10⁸ m/s (Ryomer — Yupiter yo‘ldoshlari bo‘yicha, Fizo — tishli g‘ildirak usuli)."
+    ],
+    [
+      "Qaytish qonuni",
+      "Tushgan nur, qaytgan nur va perpendikulyar bir tekislikda yotadi; α = γ. Ko‘zgu — yorug‘likni yaxshi qaytaruvchi silliq sirt; sirti tekis bo‘lsa — yassi ko‘zgu."
+    ],
+    [
+      "Sinish qonuni",
+      "sin α / sin β = n21 = n2 / n1 = υ1 / υ2. Absolyut sindirish ko‘rsatkichi n = c / υ (suv 1,33, shisha ≈ 1,5)."
+    ],
+    [
+      "To‘la ichki qaytish",
+      "Optik zichroq muhitdan siyrakroqqa o‘tishda tushish burchagi chegaraviydan katta bo‘lsa, nur to‘liq qaytadi: sin α0 = 1 / n."
+    ],
+    [
+      "Linza",
+      "Bir yoki ikki tomoni sferik sirt bilan chegaralangan shaffof jism. Qavariq (yig‘uvchi) va botiq (sochuvchi; fokusi mavhum). Ikki fokus markazdan bir xil masofada yotadi."
+    ],
+    [
+      "Optik kuch",
+      "D = 1 / F (dioptriya; yig‘uvchida D > 0, sochuvchida D < 0)."
+    ],
+    [
+      "Yupqa linza formulasi",
+      "1/F = 1/d + 1/f. Chiziqli kattalashtirish: Γ = H / h = f / d."
+    ],
+    [
+      "Tasvir yasash",
+      "Optik markazdan o‘tgan nur sinmaydi; o‘qqa parallel nur fokusdan o‘tadi. d > 2F — kichraygan haqiqiy teskari tasvir (fotoapparat)."
+    ],
+    [
+      "Optik asboblar",
+      "Lupa, fotoapparat, proyektor, mikroskop, teleskop, durbin."
+    ],
+    [
+      "Ko‘z",
+      "Gavhar — yig‘uvchi linza, tasvir to‘r pardada; akkomodatsiya. Yaqindan ko‘rarlik (tasvir to‘r parda oldida) — sochuvchi linzali ko‘zoynak."
+    ],
+    [
+      "Geliotexnika",
+      "Quyosh energiyasidan foydalanish sohasi; geliotexnik qurilmalar: quyosh batareyalari, suv isitgichlar, quyosh pechlari (Parkentdagi «Quyosh» majmuasi)."
+    ]
+  ],
+  "6": [
+    [
+      "Fundamental o‘zaro ta’sirlar",
+      "Gravitatsion, elektromagnit, kuchli, kuchsiz."
+    ],
+    [
+      "Mexanik manzara",
+      "Nyuton qonunlariga asoslangan olam manzarasi."
+    ],
+    [
+      "Elektromagnit manzara",
+      "XIX asrda Faradey va Maksvell yaratgan olam manzarasi."
+    ],
+    [
+      "Zamonaviy manzara",
+      "Kvant-relyativistik olam manzarasi."
+    ],
+    [
+      "Olam nimalardan iborat?",
+      "Modda va maydondan."
+    ],
+    [
+      "Fizika rivojlantiradigan sohalar",
+      "Energetika, transport, aloqa, tibbiyot, kosmonavtika."
+    ]
+  ]
+}

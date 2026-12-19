@@ -1,0 +1,258 @@
+{
+  "1": [
+    [
+      "Elektrlangan jism",
+      "Ishqalangandan keyin boshqa jismlarni o‘ziga tortadigan jism. Elektrlanishda elektronlar bir jismdan ikkinchisiga o‘tadi, umumiy zaryad saqlanadi."
+    ],
+    [
+      "Elektr zaryadi q",
+      "Elektrlanganlik darajasi; birligi kulon (C). Atom = musbat yadro (protonlar, neytronlar) + elektronlar."
+    ],
+    [
+      "Elementar zaryad",
+      "Elektron zaryadiga teng eng kichik zaryad: e = 1,6·10⁻¹⁹ C. Har qanday zaryad e ga karrali."
+    ],
+    [
+      "Kulon qonuni",
+      "Ikki nuqtaviy zaryadning ta’sir kuchi zaryadlar ko‘paytmasiga to‘g‘ri, masofa kvadratiga teskari proporsional: F = k·|q₁||q₂| / r², k = 9·10⁹ N·m²/C²."
+    ],
+    [
+      "Elektr maydon",
+      "Zaryad atrofidagi materiya; qo‘zg‘almas zaryadlar maydoni — elektrostatik maydon. Kuchlanganlik E = F / q (N/C); kuch chiziqlari musbat zaryaddan chiqib, manfiyga kiradi."
+    ],
+    [
+      "Kondensator",
+      "Zaryad to‘plash asbobi: dielektrik bilan ajratilgan ikki qoplama. Elektr sig‘imi C = q / U, birligi farad (F; amalda mkF, nF, pF)."
+    ],
+    [
+      "Tabiatdagi elektr",
+      "Chaqmoq — bulutlar orasidagi yoki bulut va Yer orasidagi uchqun razryadi. Himoya — yashinqaytargich."
+    ],
+    [
+      "Elektroskop",
+      "Zaryad borligini ko‘rsatadigan asbob."
+    ],
+    [
+      "Elektrometr",
+      "Zaryad kattaligini ko‘rsatadigan asbob."
+    ],
+    [
+      "Elektr sig‘imi",
+      "C = q / U, birligi farad"
+    ],
+    [
+      "Zaryadlar o‘zaro ta’siri",
+      "Bir xil ishoralilar itarishadi, turli ishoralilar tortishadi."
+    ],
+    [
+      "Yashinqaytargich",
+      "Chaqmoqdan himoya vositasi."
+    ]
+  ],
+  "2": [
+    [
+      "Elektr toki",
+      "Zaryadli zarralarning tartibli harakati («tok» — oqim). Yo‘nalishi musbat zaryadlar harakati yo‘nalishi deb olingan. Miqdori o‘zgarmas tok — o‘zgarmas tok."
+    ],
+    [
+      "Tok mavjudligi sharti",
+      "Erkin zaryadlar va elektr maydon (tok manbai). Manbalar: galvanik element (Volta), akkumulyator, termoelement, fotoelement, generator."
+    ],
+    [
+      "Tok kuchi",
+      "Vaqt birligida o‘tkazgich kesimidan o‘tgan zaryad: I = q / t, birligi amper (A). Ampermetr zanjirga ketma-ket ulanadi."
+    ],
+    [
+      "Kuchlanish",
+      "1 C zaryad o‘tganda bajarilgan ishga teng kattalik: U = A / q, birligi volt (V). Voltmetr iste’molchiga parallel ulanadi."
+    ],
+    [
+      "Elektr qarshilik",
+      "O‘tkazgichning tok o‘tishiga qarshilik qilish xossasi; birligi om (Ω). R = ρl / S; ρ — solishtirma qarshilik (Ω·mm²/m)."
+    ],
+    [
+      "Om qonuni (zanjir qismi uchun)",
+      "Tok kuchi kuchlanishga to‘g‘ri, qarshilikka teskari proporsional: I = U / R. Bundan R = U / I — ampermetr va voltmetr bilan qarshilikni topish usuli."
+    ],
+    [
+      "Rezistor",
+      "Ma’lum qarshilikli element; reostat — qarshiligi o‘zgaruvchan, tok kuchini rostlaydi; potensiometr — kuchlanish bo‘lgich."
+    ],
+    [
+      "Ketma-ket ulash",
+      "I = I₁ = I₂; U = U₁ + U₂; R = R₁ + R₂. Bitta iste’molchi uzilsa, butun zanjir to‘xtaydi."
+    ],
+    [
+      "Parallel ulash",
+      "U = U₁ = U₂; I = I₁ + I₂; 1/R = 1/R₁ + 1/R₂ (ikki teng R uchun Rumumiy = R/2). Har bir iste’molchi mustaqil ishlaydi."
+    ],
+    [
+      "Reostat",
+      "Qarshiligi o‘zgaruvchan asbob, tok kuchini rostlaydi."
+    ]
+  ],
+  "3": [
+    [
+      "Tok ishi",
+      "A = UIt = I²Rt = U²t / R; birligi J yoki W·s (1 J = 1 A·1 V·1 s). Amalda kVt·soat (1 kVt·soat = 3,6·10⁶ J), elektr hisoblagich bilan o‘lchanadi."
+    ],
+    [
+      "Tok quvvati",
+      "P = A / t = UI; birligi vatt (W, J. Uatt sharafiga). Lampochka quvvati ampermetr va voltmetr ko‘rsatishlari ko‘paytmasidan topiladi."
+    ],
+    [
+      "Joul–Lens qonuni",
+      "O‘tkazgichdan ajralgan issiqlik Q = I²Rt."
+    ],
+    [
+      "Elektr isitish asboblari",
+      "Dazmol, choynak, plita — qizdirgich elementi katta solishtirma qarshilikli qotishmadan (nixrom). Cho‘g‘lanma lampa tolasi — volfram."
+    ],
+    [
+      "Qisqa tutashuv",
+      "Qarshilik keskin kamayib, tok juda ortishi; yong‘in xavfi. Himoya — saqlagich (eruvchan, avtomatik)."
+    ],
+    [
+      "Elektr xavfsizlik",
+      "Tok urishi — tanadan xavfli tok o‘tishi. Shikastlangan sim va nam qo‘l bilan ishlamaslik, asbobni yerga ulash, ta’mirdan oldin tarmoqdan uzish."
+    ],
+    [
+      "Nixrom",
+      "Qizdirgichlar yasaladigan katta solishtirma qarshilikli qotishma."
+    ],
+    [
+      "Cho‘g‘lanma lampa tolasi",
+      "Volframdan yasaladi."
+    ],
+    [
+      "Xonadonda asboblar ulanishi",
+      "Parallel, 220 V."
+    ],
+    [
+      "Saqlagich",
+      "Qisqa tutashuvda zanjirni uzib himoya qiladi."
+    ]
+  ],
+  "4": [
+    [
+      "Elektroliz",
+      "Elektrolitdan tok o‘tganda elektrodlarda modda ajralishi."
+    ],
+    [
+      "Faradeyning I qonuni",
+      "Ajralgan modda massasi o‘tgan zaryadga proporsional: m = kq = kIt; k — elektrokimyoviy ekvivalent (mg/C)."
+    ],
+    [
+      "Faradeyning II qonuni",
+      "k = M / (F·Z); F = e·NA ≈ 96 500 C/mol — Faradey doimiysi, Z — valentlik, M — molyar massa."
+    ],
+    [
+      "Gazlarda tok",
+      "Gaz razryadi; tashuvchilar — elektronlar va ionlar. Rekombinatsiya — ion va elektron qo‘shilib neytral atom hosil bo‘lishi; maksimal tok — to‘yinish toki."
+    ],
+    [
+      "Mustaqil razryad turlari",
+      "Uchqun (chaqmoq), toj (uchli simlar atrofi), yoy (payvandlash, projektor), miltillama (reklama lampalari, past bosimda)."
+    ],
+    [
+      "Elektrolitlar",
+      "Ionlarga ajraladigan va tok o‘tkazadigan moddalar."
+    ],
+    [
+      "Rekombinatsiya",
+      "Ion va elektron qo‘shilib neytral atom hosil qilishi."
+    ],
+    [
+      "Galvanostegiya",
+      "Sirtni nikel, xrom yoki oltin bilan qoplash."
+    ],
+    [
+      "Galvanoplastika",
+      "Matritsa bo‘yicha metall nusxa olish."
+    ]
+  ],
+  "5": [
+    [
+      "Doimiy magnit",
+      "Magnitlanganligini uzoq saqlaydigan jism (tabiiy va sun’iy). Ikki qutb: shimoliy (N) va janubiy (S); bir xil qutblar itarishadi."
+    ],
+    [
+      "Magnit maydon",
+      "Magnit va tok atrofidagi materiya; kuch chiziqlari N dan S ga yo‘nalgan, berk."
+    ],
+    [
+      "Ersted tajribasi",
+      "Tokli o‘tkazgich atrofida magnit maydon bor; yo‘nalishi parma (o‘ng vint) qoidasi bilan topiladi."
+    ],
+    [
+      "Elektromagnit",
+      "Temir o‘zakka izolyatsiyalangan sim o‘ralgan g‘altak. Tortish kuchi tok kuchiga va uzunlik birligidagi o‘ramlar soniga proporsional; tok uzilsa magnitlanish yo‘qoladi."
+    ],
+    [
+      "Elektromagnit rele",
+      "Kuchsiz tokli zanjir orqali kuchli tokli zanjirni ulab-uzuvchi qurilma (avtomatika, signalizatsiya)."
+    ],
+    [
+      "O‘zgarmas tok elektr dvigateli",
+      "Magnit maydonda tokli ramka aylanadi; kollektor tok yo‘nalishini almashtirib turadi. Elektr energiyani mexanik energiyaga aylantiradi."
+    ],
+    [
+      "Parma qoidasi",
+      "Tok magnit maydonining yo‘nalishini topadi."
+    ],
+    [
+      "Chap qo‘l qoidasi",
+      "Tokli o‘tkazgichga ta’sir etuvchi kuch yo‘nalishini topadi."
+    ],
+    [
+      "Magnit qutblari",
+      "Shimoliy (N) va janubiy (S)."
+    ],
+    [
+      "Kompas",
+      "Yer magnit maydoniga asoslangan asbob."
+    ]
+  ],
+  "6": [
+    [
+      "Elektromagnit induksiya (Faradey, 1831)",
+      "O‘zgaruvchan magnit maydon kuch chiziqlari berk o‘tkazgichni kesib o‘tganda unda tok hosil bo‘lishi. Bu tokni hosil qiluvchi maydon — induksion elektr maydon."
+    ],
+    [
+      "O‘zgaruvchan tok",
+      "Kattaligi va yo‘nalishi davriy o‘zgaradigan tok; O‘zbekiston tarmog‘ida chastota 50 Hz."
+    ],
+    [
+      "Induksion tok generatori",
+      "Mexanik energiyani elektr energiyaga aylantiradi: magnit maydonda aylanuvchi g‘altak (rotor va stator)."
+    ],
+    [
+      "Elektrostansiyalar",
+      "IES (yoqilg‘i), GES (suv oqimi), AES (yadro), quyosh va shamol stansiyalari."
+    ],
+    [
+      "Transformator",
+      "O‘zgaruvchan tok kuchlanishini o‘zgartiradi: po‘lat o‘zak + ikki chulg‘am. k = U₁/U₂ = N₁/N₂ = I₂/I₁. k > 1 — pasaytiruvchi, k < 1 — yuksaltiruvchi."
+    ],
+    [
+      "Elektr uzatish tarmoqlari",
+      "Uzoqqa uzatishda kuchlanish oshiriladi, tok kamayadi va simlardagi issiqlik isrofi (I²R) kamayadi; iste’molchi oldida kuchlanish pasaytiriladi."
+    ],
+    [
+      "Hozirgi zamon aloqa vositalari",
+      "Telefon, radio, televideniye, uyali aloqa, internet (axborot oluvchi kompyuterlar — mijozlar). Nanotexnologiya — atomlar darajasidagi tuzilmalar bilan ishlash."
+    ],
+    [
+      "Pasaytiruvchi transformator",
+      "Transformatsiya koeffitsiyenti k > 1."
+    ],
+    [
+      "Yuksaltiruvchi transformator",
+      "Transformatsiya koeffitsiyenti k < 1."
+    ],
+    [
+      "Tok chastotasi O‘zbekiston tarmog‘ida",
+      "50 Hz."
+    ]
+  ]
+}

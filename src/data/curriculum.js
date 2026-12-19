@@ -4,6 +4,7 @@ export const subjects = [
   { id: 'ona-tili-adabiyot', title: 'Ona tili va adabiyot', short: 'Grammatika, adiblar, asarlar va badiiy tahlil', active: true, color: 'from-violet-500 to-rose-500', pdfs: [] },
   { id: 'matematika', title: 'Matematika', short: 'Sonlar, kasrlar va proporsiya', active: true, color: 'from-blue-500 to-cyan-500', pdfs: [{ title: 'Matematika darsligi', url: '/textbooks/matematika-6.pdf' }] },
   { id: 'tarix', title: 'Tarix', short: '6-11-sinf O‘zbekiston va jahon tarixi', active: true, color: 'from-orange-600 to-rose-700', pdfs: [] },
+  { id: 'fizika', title: 'Fizika', short: 'Mexanika, elektr, optika, atom va yadro fizikasi', active: true, color: 'from-sky-500 to-indigo-600', pdfs: [] },
 ]
 
 const common = {

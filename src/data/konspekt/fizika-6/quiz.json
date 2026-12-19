@@ -1,0 +1,460 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Fizik kattalik nimadan iborat?",
+        "o": [
+          "Son qiymati va birligidan",
+          "Faqat son qiymatidan",
+          "Faqat birlikdan",
+          "Formula va grafikdan"
+        ],
+        "a": 0,
+        "e": "Masalan, 45 minut."
+      },
+      {
+        "q": "XBSda uzunlikning asosiy birligi qaysi?",
+        "o": [
+          "Kilometr",
+          "Metr",
+          "Santimetr",
+          "Millimetr"
+        ],
+        "a": 1,
+        "e": "XBS asosiy birliklari: metr, kilogramm, sekund."
+      },
+      {
+        "q": "1 mkm necha metrga teng?",
+        "o": [
+          "10⁻³ m",
+          "10⁻⁹ m",
+          "10⁻⁶ m",
+          "10⁻² m"
+        ],
+        "a": 2,
+        "e": "1 mkm = 10⁻⁶ m, 1 nm = 10⁻⁹ m."
+      },
+      {
+        "q": "O‘lchash xatoligi odatda nimaga teng deb olinadi?",
+        "o": [
+          "Shkala darajasining ikki baravariga",
+          "O‘lchash chegarasiga",
+          "Nolga",
+          "Shkala darajasining yarmiga"
+        ],
+        "a": 3,
+        "e": "Natija A = a ± Δa ko‘rinishida yoziladi."
+      },
+      {
+        "q": "Asbob o‘lchay oladigan eng katta qiymat nima deyiladi?",
+        "o": [
+          "O‘lchash chegarasi",
+          "Shkala darajasi",
+          "O‘lchash xatoligi",
+          "O‘rtacha qiymat"
+        ],
+        "a": 0,
+        "e": "Shkala darajasi esa ikki qo‘shni shtrix oralig‘i."
+      }
+    ],
+    "2": [
+      {
+        "q": "Zichlik qaysi formula bilan topiladi?",
+        "o": [
+          "ρ = m · V",
+          "ρ = m / V",
+          "ρ = V / m",
+          "ρ = F / S"
+        ],
+        "a": 1,
+        "e": "Zichlik — hajm birligidagi massa."
+      },
+      {
+        "q": "Massasi 200 g, hajmi 100 sm³ bo‘lgan jismning zichligi qancha?",
+        "o": [
+          "0,5 g/sm³",
+          "20 g/sm³",
+          "2 g/sm³",
+          "300 g/sm³"
+        ],
+        "a": 2,
+        "e": "ρ = m / V = 200 / 100 = 2 g/sm³."
+      },
+      {
+        "q": "Diffuziya qaysi muhitda eng tez boradi?",
+        "o": [
+          "Suyuqliklarda",
+          "Qattiq jismlarda",
+          "Hammasida bir xil",
+          "Gazlarda"
+        ],
+        "a": 3,
+        "e": "Gazlarda tez, suyuqlikda sekin, qattiq jismda juda sekin."
+      },
+      {
+        "q": "Qaysi holatda modda hajmini saqlaydi, lekin shaklini saqlamaydi?",
+        "o": [
+          "Suyuq",
+          "Qattiq",
+          "Gaz",
+          "Hech birida"
+        ],
+        "a": 0,
+        "e": "Suyuqlik idish shaklini oladi."
+      },
+      {
+        "q": "Massa nimaning o‘lchovi hisoblanadi?",
+        "o": [
+          "Tezlikning",
+          "Inertlikning",
+          "Bosimning",
+          "Temperaturaning"
+        ],
+        "a": 1,
+        "e": "Massa birligi — kilogramm."
+      }
+    ],
+    "3": [
+      {
+        "q": "Bosim qaysi formula bilan hisoblanadi?",
+        "o": [
+          "p = F · S",
+          "p = S / F",
+          "p = F / S",
+          "p = m / V"
+        ],
+        "a": 2,
+        "e": "Birligi paskal: Pa = N/m²."
+      },
+      {
+        "q": "Gidrostatik bosim nimaga bog‘liq emas?",
+        "o": [
+          "Suyuqlik zichligiga",
+          "Suyuqlik balandligiga",
+          "g qiymatiga",
+          "Idish shakliga"
+        ],
+        "a": 3,
+        "e": "p = ρgh."
+      },
+      {
+        "q": "Arximed kuchi jism og‘irligidan katta bo‘lsa, jism nima qiladi?",
+        "o": [
+          "Suzib chiqadi",
+          "Cho‘kadi",
+          "Muallaq turadi",
+          "Idish tubiga yopishadi"
+        ],
+        "a": 0,
+        "e": "FA > P bo‘lganda jism suzib chiqadi."
+      },
+      {
+        "q": "Normal atmosfera bosimi qaysi qiymatga teng?",
+        "o": [
+          "100 mm sim. ust.",
+          "760 mm sim. ust.",
+          "1000 mm sim. ust.",
+          "133,3 mm sim. ust."
+        ],
+        "a": 1,
+        "e": "1 atm = 760 mm sim. ust. = 101 325 Pa."
+      },
+      {
+        "q": "36 km/soat necha m/s ga teng?",
+        "o": [
+          "36 m/s",
+          "3,6 m/s",
+          "10 m/s",
+          "129,6 m/s"
+        ],
+        "a": 2,
+        "e": "36 / 3,6 = 10 m/s."
+      }
+    ],
+    "4": [
+      {
+        "q": "Kuch momenti qaysi formula bilan topiladi?",
+        "o": [
+          "M = F / l",
+          "M = m · g",
+          "M = F / S",
+          "M = F · l"
+        ],
+        "a": 3,
+        "e": "l — kuch yelkasi, birligi N·m."
+      },
+      {
+        "q": "Ko‘char blok kuchdan necha marta yutuq beradi?",
+        "o": [
+          "2 marta",
+          "4 marta",
+          "Yutuq bermaydi",
+          "10 marta"
+        ],
+        "a": 0,
+        "e": "F = mg/2."
+      },
+      {
+        "q": "Ko‘chmas blok nima uchun ishlatiladi?",
+        "o": [
+          "Ishdan yutish uchun",
+          "Kuch yo‘nalishini o‘zgartirish uchun",
+          "Massani kamaytirish uchun",
+          "Kuchni 2 marta kamaytirish uchun"
+        ],
+        "a": 1,
+        "e": "Ko‘chmas blok kuchdan yutuq bermaydi."
+      },
+      {
+        "q": "Mexanikaning oltin qoidasi nimani bildiradi?",
+        "o": [
+          "Kuchdan ham, yo‘ldan ham yutiladi",
+          "FIK doim 100% bo‘ladi",
+          "Kuchdan necha marta yutilsa, yo‘ldan shuncha marta yutqaziladi",
+          "Kuch doim massaga teng bo‘ladi"
+        ],
+        "a": 2,
+        "e": "Hech bir mexanizm ishdan yutuq bermaydi."
+      },
+      {
+        "q": "FIK haqidagi qaysi fikr to‘g‘ri?",
+        "o": [
+          "Doim 100% dan katta",
+          "Doim 100% ga teng",
+          "Manfiy bo‘ladi",
+          "Doim 100% dan kichik"
+        ],
+        "a": 3,
+        "e": "Ishning bir qismi ishqalanishga sarflanadi."
+      }
+    ],
+    "5": [
+      {
+        "q": "Suv qaysi temperatura oralig‘ida qizdirilganda hajmi kamayadi?",
+        "o": [
+          "0 dan 4 °C gacha",
+          "10 dan 20 °C gacha",
+          "50 dan 60 °C gacha",
+          "90 dan 100 °C gacha"
+        ],
+        "a": 0,
+        "e": "Bu suv anomaliyasi deyiladi."
+      },
+      {
+        "q": "Bo‘shliqda issiqlik qaysi yo‘l bilan uzatiladi?",
+        "o": [
+          "Konveksiya",
+          "Nurlanish",
+          "Issiqlik o‘tkazuvchanlik",
+          "Diffuziya"
+        ],
+        "a": 1,
+        "e": "Quyosh issiqligi Yerga shunday yetadi."
+      },
+      {
+        "q": "Konveksiya nima?",
+        "o": [
+          "Zarralar to‘qnashuvi orqali issiqlik uzatish",
+          "Bo‘shliqda nur orqali issiqlik uzatish",
+          "Suyuqlik va gaz qatlamlarining aralashishi bilan issiqlik uzatish",
+          "Qattiq jismning erishi"
+        ],
+        "a": 2,
+        "e": "Isitish batareyasi va shamol bunga misol."
+      },
+      {
+        "q": "Absolyut nol necha gradus Selsiyga teng?",
+        "o": [
+          "0 °C",
+          "−100 °C",
+          "−373,15 °C",
+          "−273,15 °C"
+        ],
+        "a": 3,
+        "e": "Bu eng past temperatura."
+      },
+      {
+        "q": "Qaysi yuza issiqlik nurini ko‘proq yutadi?",
+        "o": [
+          "Qora",
+          "Oq",
+          "Yaltiroq",
+          "Ko‘zgusimon"
+        ],
+        "a": 0,
+        "e": "Oq yuza nurni qaytaradi."
+      }
+    ],
+    "6": [
+      {
+        "q": "Bir xil ishorali zaryadlar qanday ta’sirlashadi?",
+        "o": [
+          "Tortishadi",
+          "Itarishadi",
+          "Ta’sirlashmaydi",
+          "Avval tortishib, keyin itarishadi"
+        ],
+        "a": 1,
+        "e": "Har xil ishoralilari tortishadi."
+      },
+      {
+        "q": "Atom nima uchun neytral?",
+        "o": [
+          "Atomda zaryad yo‘q",
+          "Faqat neytronlardan iborat",
+          "Proton va elektronlar zaryadi son jihatidan teng",
+          "Elektronlar harakatlanmaydi"
+        ],
+        "a": 2,
+        "e": "Musbat va manfiy zaryadlar bir-birini muvozanatlaydi."
+      },
+      {
+        "q": "Tok kuchi qaysi asbob bilan o‘lchanadi?",
+        "o": [
+          "Voltmetr",
+          "Barometr",
+          "Dinamometr",
+          "Ampermetr"
+        ],
+        "a": 3,
+        "e": "Birligi — amper (A)."
+      },
+      {
+        "q": "Qaysi modda dielektrik?",
+        "o": [
+          "Rezina",
+          "Mis",
+          "Temir",
+          "Alyuminiy"
+        ],
+        "a": 0,
+        "e": "Shisha, rezina va plastmassa zaryadni o‘tkazmaydi."
+      },
+      {
+        "q": "Qancha kuchlanishdan yuqorisi hayot uchun xavfli hisoblanadi?",
+        "o": [
+          "3 V",
+          "36 V",
+          "1,5 V",
+          "9 V"
+        ],
+        "a": 1,
+        "e": "Uy tarmog‘idagi kuchlanish esa 220 V."
+      }
+    ],
+    "7": [
+      {
+        "q": "Yorug‘likning vakuumdagi tezligi qancha?",
+        "o": [
+          "225 000 km/s",
+          "200 000 km/s",
+          "300 000 km/s",
+          "343 m/s"
+        ],
+        "a": 2,
+        "e": "Bu eng katta tezlik."
+      },
+      {
+        "q": "Yorug‘lik 40° burchak ostida tushsa, qaytish burchagi qancha?",
+        "o": [
+          "50°",
+          "80°",
+          "20°",
+          "40°"
+        ],
+        "a": 3,
+        "e": "Qaytish burchagi tushish burchagiga teng."
+      },
+      {
+        "q": "Yassi ko‘zgudagi tasvir qanday?",
+        "o": [
+          "Mavhum, to‘g‘ri, buyumga teng",
+          "Haqiqiy, teskari, kichik",
+          "Haqiqiy, to‘g‘ri, katta",
+          "Mavhum, teskari, kichik"
+        ],
+        "a": 0,
+        "e": "O‘ng va chap tomonlar almashgan bo‘ladi."
+      },
+      {
+        "q": "Fokus masofasi 0,5 m bo‘lgan linzaning optik kuchi qancha?",
+        "o": [
+          "0,5 dptr",
+          "2 dptr",
+          "5 dptr",
+          "1 dptr"
+        ],
+        "a": 1,
+        "e": "D = 1 / F = 1 / 0,5 = 2 dptr."
+      },
+      {
+        "q": "Prizma oq yorug‘likni nechta rangga ajratadi?",
+        "o": [
+          "3",
+          "5",
+          "7",
+          "12"
+        ],
+        "a": 2,
+        "e": "Qizildan binafshagacha."
+      }
+    ],
+    "8": [
+      {
+        "q": "Odam qulog‘i qaysi chastotalarni eshitadi?",
+        "o": [
+          "1 Hz – 16 Hz",
+          "20 000 Hz – 50 000 Hz",
+          "100 Hz – 1000 Hz",
+          "16 Hz – 20 000 Hz"
+        ],
+        "a": 3,
+        "e": "Pastrog‘i infratovush, yuqorisi ultratovush."
+      },
+      {
+        "q": "Tovush qayerda tarqalmaydi?",
+        "o": [
+          "Vakuumda",
+          "Suvda",
+          "Havoda",
+          "Metallda"
+        ],
+        "a": 0,
+        "e": "Tovush faqat muhitda tarqaladi."
+      },
+      {
+        "q": "Tovush balandligi nimaga bog‘liq?",
+        "o": [
+          "Amplitudaga",
+          "Chastotaga",
+          "Massaga",
+          "Bosimga"
+        ],
+        "a": 1,
+        "e": "Qattiqlik esa amplitudaga bog‘liq."
+      },
+      {
+        "q": "Aks sado 2 s dan keyin eshitilsa, to‘siqqacha masofa qancha (υ = 340 m/s)?",
+        "o": [
+          "680 m",
+          "170 m",
+          "340 m",
+          "1360 m"
+        ],
+        "a": 2,
+        "e": "s = υt / 2 = 340 · 2 / 2 = 340 m."
+      },
+      {
+        "q": "Dengiz chuqurligini tovush bilan o‘lchaydigan asbob qaysi?",
+        "o": [
+          "Kamerton",
+          "Barometr",
+          "Rezonator",
+          "Exolot"
+        ],
+        "a": 3,
+        "e": "U qaytgan tovushdan foydalanadi."
+      }
+    ]
+  }
+}

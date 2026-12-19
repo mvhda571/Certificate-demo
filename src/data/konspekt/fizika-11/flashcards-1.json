@@ -1,0 +1,336 @@
+{
+  "1": [
+    [
+      "Magnit qutbi",
+      "Doimiy magnitning ta’siri eng kuchli joyi. Magnit maydon tok va harakatlanuvchi zaryadlar atrofida hosil bo‘ladi; kuch chiziqlari berk."
+    ],
+    [
+      "Magnit oqimi",
+      "Φ = BS·cos α; birligi veber (Wb)."
+    ],
+    [
+      "Tokli ramkaga aylantiruvchi moment",
+      "M = IBS·sin α (elektr o‘lchov asboblari va dvigatellar asosi)."
+    ],
+    [
+      "Bio–Savar–Laplas qonuni natijalari",
+      "To‘g‘ri tok B = μ0I / (2πd); halqa markazida B = μ0I / (2R); g‘altak (solenoid) ichida B = μ0μNI / l."
+    ],
+    [
+      "Amper kuchi",
+      "F = IBl·sin α. Ko‘chirish ishi: A = IΔΦ."
+    ],
+    [
+      "Parallel toklar (Amper qonuni)",
+      "F = μ0I1I2l / (2πd); bir yo‘nalishdagilar tortishadi. Amper birligi shu hodisa asosida ta’riflangan."
+    ],
+    [
+      "Lorens kuchi",
+      "F = qυB·sin α; ish bajarmaydi, faqat yo‘nalishni o‘zgartiradi. Aylana radiusi R = mυ / (qB), davri T = 2πm / (qB). Mass-spektrometr zarralarni massasi bo‘yicha ajratadi."
+    ],
+    [
+      "Magnit induksiya",
+      "B = Fmax / (Il), birligi tesla"
+    ],
+    [
+      "Solenoid ichidagi maydon",
+      "B = μ0μNI / l"
+    ],
+    [
+      "Halqa markazidagi maydon",
+      "B = μ0I / (2R)"
+    ],
+    [
+      "Zarraning magnit maydonda aylanish davri",
+      "T = 2πm / (qB)"
+    ],
+    [
+      "Mass-spektrometr",
+      "Zarralarni massasi bo‘yicha ajratadigan asbob."
+    ]
+  ],
+  "2": [
+    [
+      "Elektromagnit induksiya",
+      "Magnit oqimi o‘zgarganda berk konturda tok (induksion tok) hosil bo‘lishi (Faradey, 1831). Uni hosil qiluvchi EYuK — induksiya EYuK."
+    ],
+    [
+      "Faradey qonuni",
+      "ℰi = −ΔΦ / Δt; N o‘ramda ℰi = −NΔΦ / Δt. Lens qoidasi minus ishorani tushuntiradi. Harakatlanuvchi o‘tkazgichda ℰ = Bυl·sin α."
+    ],
+    [
+      "O‘zinduksiya",
+      "Konturning o‘z toki o‘zgarganda unda EYuK hosil bo‘lishi: ℰs = −L·ΔI / Δt; Φ = LI."
+    ],
+    [
+      "Induktivlik L",
+      "Tok 1 A/s tezlikda o‘zgarganda 1 V EYuK hosil bo‘lsa, L = 1 H (genri). G‘altak induktivligi o‘ramlar soni, o‘lchami va o‘zak materialiga bog‘liq."
+    ],
+    [
+      "Magnetiklar",
+      "Diamagnetik (μ < 1, maydonni biroz susaytiradi), paramagnetik (μ > 1, qisman kuchaytiradi), ferromagnetik (μ >> 1, kuchli magnitlanadi."
+    ],
+    [
+      "Magnit maydon energiyasi",
+      "W = LI²/2."
+    ],
+    [
+      "Lens qoidasi",
+      "Induksion tok o‘zini hosil qilgan oqim o‘zgarishiga qarshilik qiladi."
+    ],
+    [
+      "Kyuri nuqtasi",
+      "Undan yuqorida ferromagnetik o‘z xossasini yo‘qotadi."
+    ],
+    [
+      "Genri",
+      "Induktivlik birligi."
+    ],
+    [
+      "Harakatlanuvchi o‘tkazgichdagi EYuK",
+      "ℰ = Bυl·sin α"
+    ]
+  ],
+  "3": [
+    [
+      "Elektromagnit tebranishlar",
+      "Zaryad, tok va kuchlanishning davriy o‘zgarishi. Tebranish konturi — kondensator C va g‘altak L. Tomson formulasi: T = 2π√(LC), ω = 1/√(LC)."
+    ],
+    [
+      "Konturda energiya almashinadi",
+      "qm²/(2C) = LIm²/2; to‘la energiya W = q²/(2C) + Li²/2 = const. Garmonik qonun: q = qm·cos ωt."
+    ],
+    [
+      "Amplituda",
+      "Tebranuvchi kattalikning eng katta moduli. Qarshilik tufayli energiya isrof bo‘lsa — so‘nuvchi tebranish."
+    ],
+    [
+      "Tranzistorli generator so‘nmas tebranish beradi",
+      "Kirish zanjiri (baza–emitter), chiqish zanjiri (kollektor–emitter), teskari bog‘lanish energiyani o‘z vaqtida to‘ldiradi."
+    ],
+    [
+      "O‘zgaruvchan tok",
+      "u = Um·cos ωt, i = Im·cos(ωt + φ). Ta’sir etuvchi qiymatlar: I = Im/√2, U = Um/√2."
+    ],
+    [
+      "Aktiv qarshilik R",
+      "Tok va kuchlanish fazada mos."
+    ],
+    [
+      "Ketma-ket RLC zanjiri uchun Om qonuni",
+      "Im = Um / Z; to‘la qarshilik Z = √(R² + (XL − XC)²); Um = √(UR² + (UL − UC)²)."
+    ],
+    [
+      "Rezonans (kuchlanishlar rezonansi)",
+      "XL = XC, ya’ni ω0 = 1/√(LC) — Z = R minimal, tok maksimal."
+    ],
+    [
+      "Quvvat",
+      "P = UI·cos φ; cos φ = R / Z — quvvat koeffitsiyenti (uni 1 ga yaqin tutish isrofni kamaytiradi)."
+    ],
+    [
+      "Tomson formulasi",
+      "T = 2π√(LC)"
+    ],
+    [
+      "Sig‘im qarshilik",
+      "XC = 1/(ωC), tok kuchlanishdan π/2 oldinda"
+    ],
+    [
+      "Induktiv qarshilik",
+      "XL = ωL, tok kuchlanishdan π/2 orqada"
+    ]
+  ],
+  "4": [
+    [
+      "Telekommunikatsiya",
+      "Axborotni elektromagnit signal ko‘rinishida uzatish. Radioaloqa: radiouzatkich → radiopriyomnik."
+    ],
+    [
+      "Modulyatsiya",
+      "Past chastotali tebranishlarni yuqori chastotali tebranishga qo‘shish; detektorlash — qabul qilinganda past chastotali signalni ajratish (diod — detektorli priyomnik, A."
+    ],
+    [
+      "Radiolokatsiya",
+      "Masofa s = ct / 2."
+    ],
+    [
+      "Televideniye",
+      "Tasvirni elektr signaliga aylantirib uzatish; Toshkentda B. Grabovskiy 1928-yilda birinchi elektron televizion tasvir uzatgan."
+    ],
+    [
+      "Superpozitsiya prinsipi",
+      "To‘lqinlar bir-biriga xalal bermay tarqaladi."
+    ],
+    [
+      "Kogerent to‘lqinlar",
+      "Chastotalari teng, fazalar farqi o‘zgarmas. Interferensiya — kogerent to‘lqinlarning qo‘shilib kuchayishi yoki susayishi."
+    ],
+    [
+      "Difraksiya",
+      "To‘lqinning to‘siqni aylanib o‘tishi; bunda to‘g‘ri chiziqli tarqalish buziladi."
+    ],
+    [
+      "Difraksion panjara",
+      "Davri d = a + b; maksimumlar sharti d·sin φ = kλ (to‘lqin uzunligini o‘lchash)."
+    ],
+    [
+      "Dispersiya",
+      "Sindirish ko‘rsatkichining to‘lqin uzunligiga bog‘liqligi (prizmada spektr). Spektral analiz — spektr bo‘yicha moddaning kimyoviy tarkibini aniqlash."
+    ],
+    [
+      "Qutblanish",
+      "E vektori faqat bir tekislikda tebranuvchi yorug‘lik — yassi qutblangan. Tabiiy yorug‘likni polyarizator qutblaydi."
+    ],
+    [
+      "Nurlanishlar",
+      "Infraqizil (issiqlik, tungi ko‘rish), ultrabinafsha (dezinfeksiya, D vitamini), rentgen (tibbiyot, rentgen defektoskopiyasi — relslar va choklardagi nuqsonlarni topish)."
+    ],
+    [
+      "Fotometriya",
+      "Nurlanish oqimi Φ = W / t (W); yorug‘lik oqimi (lyumen, lm); yorug‘lik kuchi I (kandela, cd); yoritilganlik E = Φ / S (lk); yoritilganlik qonuni: E = I·cos φ / R²."
+    ]
+  ],
+  "5": [
+    [
+      "Maxsus nisbiylik nazariyasi (Eynshteyn, 1905) postulatlari",
+      "(1) barcha inersial sistemalarda tabiat qonunlari bir xil; (2) vakuumda yorug‘lik tezligi manba va kuzatuvchiga bog‘liq emas."
+    ],
+    [
+      "Lorens almashtirishlari natijalari",
+      "Uzunlik qisqarishi l = l0√(1 − υ²/c²); vaqt sekinlashishi Δt = Δt0 / √(1 − υ²/c²)."
+    ],
+    [
+      "Tezliklarni qo‘shishning relyativistik qonuni",
+      "υ = (υ1 + υ2) / (1 + υ1υ2/c²) — natija hech qachon c dan oshmaydi."
+    ],
+    [
+      "Relyativistik massa",
+      "m = m0 / √(1 − υ²/c²); kichik tezliklarda Nyuton mexanikasi o‘rinli."
+    ],
+    [
+      "Massa va energiya bog‘liqlik qonuni",
+      "E = mc²; tinchlikdagi energiya E0 = m0c². Tinchlikdagi massasi nol zarralar (foton) — massasiz zarralar."
+    ],
+    [
+      "Uzunlik qisqarishi",
+      "l = l0√(1 − υ²/c²)"
+    ],
+    [
+      "Vaqt sekinlashishi",
+      "Δt = Δt0 / √(1 − υ²/c²)"
+    ],
+    [
+      "Tinchlikdagi energiya",
+      "E0 = m0c²"
+    ],
+    [
+      "Massasiz zarra",
+      "Tinchlikdagi massasi nolga teng zarra, masalan, foton."
+    ],
+    [
+      "Maxsus nisbiylik nazariyasi muallifi",
+      "Eynshteyn, 1905-yil."
+    ]
+  ],
+  "6": [
+    [
+      "Plank gipotezasi",
+      "Energiya uzlukli — kvantlar bilan chiqariladi va yutiladi: E = hν, h = 6,63·10⁻³⁴ J·s."
+    ],
+    [
+      "Fotoeffekt",
+      "Yorug‘lik ta’sirida moddadan elektron chiqishi (Stoletov qonunlari): chiqqan elektronlar soni yorug‘lik intensivligiga proporsional."
+    ],
+    [
+      "Eynshteyn tenglamasi",
+      "hν = A + mυ²/2 (energiyaning saqlanish qonuni). Qizil chegara: ν0 = A / h, λmax = hc / A."
+    ],
+    [
+      "Ichki fotoeffekt",
+      "Yarimo‘tkazgichda yorug‘lik ta’sirida erkin zaryad tashuvchilar paydo bo‘lishi; qo‘shimcha o‘tkazuvchanlik — fotoo‘tkazuvchanlik; fotorezistor shunga asoslangan."
+    ],
+    [
+      "Foton",
+      "Yorug‘lik kvanti: E = hν, m = hν / c², impuls p = h / λ = E / c."
+    ],
+    [
+      "Vin siljish qonuni",
+      "λm = b / T"
+    ],
+    [
+      "Fotoeffektning qizil chegarasi",
+      "ν0 = A / h, λmax = hc / A"
+    ],
+    [
+      "Fotorezistor",
+      "Ichki fotoeffektga asoslangan asbob."
+    ],
+    [
+      "Yorug‘lik bosimi",
+      "Lebedev tajribasida o‘lchangan, foton impulsi tufayli."
+    ],
+    [
+      "Fotoelektronlar soni nimaga proporsional?",
+      "Yorug‘lik intensivligiga."
+    ]
+  ],
+  "7": [
+    [
+      "Spontan nurlanish",
+      "O‘z-o‘zidan, kogerent emas; majburiy nurlanish — tashqi foton ta’sirida. Metastabil holatlar — uzoq yashovchi uyg‘ongan holatlar."
+    ],
+    [
+      "Lazer",
+      "Majburiy nurlanish asosidagi manba; nuri kogerent, monoxromatik, kam tarqaluvchi, quvvatli. Turlari: qattiq jismli (yoqut), gazli, yarimo‘tkazgichli."
+    ],
+    [
+      "Yadro tarkibi",
+      "Protonlar (Z) va neytronlar (N) — nuklonlar; massa soni A = Z + N."
+    ],
+    [
+      "Izotoplar",
+      "Z bir xil, A har xil; izobarlar — A bir xil, Z har xil."
+    ],
+    [
+      "Bog‘lanish energiyasi",
+      "Yadroni nuklonlarga ajratish uchun kerak energiya: Eb = Δm·c². Massa defekti: Δm = Zmp + Nmn − Mya."
+    ],
+    [
+      "Radioaktiv nurlanishni qayd etish",
+      "Geyger hisoblagichi, Vilson kamerasi, pufakli kamera, fotoemulsiya."
+    ],
+    [
+      "Radioaktiv yemirilish (Bekkerel)",
+      "Yadroning nurlanib boshqa yadroga aylanishi; ona yadro → bola yadro. Nurlar: α (geliy yadrosi), β (elektron), γ (foton)."
+    ],
+    [
+      "Yemirilish qonuni",
+      "N = N0·e^(−λt) = N0·2^(−t/T); λ — yemirilish doimiysi, T — yarim yemirilish davri. Aktivlik birligi — bekkerel (Bk); 1 Ki = 3,7·10¹⁰ Bk."
+    ],
+    [
+      "Siljish qoidasi",
+      "α-yemirilishda A − 4, Z − 2; β-yemirilishda A o‘zgarmaydi, Z + 1."
+    ],
+    [
+      "Yadro reaksiyalari",
+      "Zaryad va massa soni saqlanadi. Energiya ajralsa — ekzotermik, yutilsa — endotermik."
+    ],
+    [
+      "Elementar zarralar",
+      "Leptonlar (elektron, neytrino), mezonlar, barionlar (nuklonlar, giperonlar); adronlar kvarklardan tuzilgan. Zarra va antizarra uchrashsa — annigilatsiya: e⁻ + e⁺ → 2γ."
+    ],
+    [
+      "Zanjir reaksiya",
+      "U-235 yadrosi neytron yutib bo‘linadi va 2–3 neytron chiqaradi; issiq neytronlar bilan boradi."
+    ],
+    [
+      "Yadro reaktori",
+      "Boshqariladigan zanjir reaksiya qurilmasi: yoqilg‘i, sekinlatgich, boshqaruv sterjenlari, issiqlik tashuvchi, himoya. Yengil yadrolar sintezi — termoyadro reaksiya."
+    ],
+    [
+      "Xavfsizlik",
+      "Radiatsiyadan himoya — masofa, vaqtni qisqartirish, to‘siq (qo‘rg‘oshin, beton), dozimetrik nazorat."
+    ]
+  ]
+}

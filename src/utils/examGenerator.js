@@ -8,6 +8,7 @@ export const examSubjects = [
   { id: 'matematika', title: 'Matematika', color: 'blue' },
   { id: 'ona-tili', title: 'Ona tili', color: 'violet' },
   { id: 'adabiyot', title: 'Adabiyot', color: 'rose' },
+  { id: 'fizika', title: 'Fizika', color: 'sky' },
 ]
 
 const shuffle = values => {
@@ -21,8 +22,8 @@ const shuffle = values => {
 
 const jsonLessons = data => Object.entries(data).flatMap(([grade, value]) => (value.lessons || []).map(lesson => ({ ...lesson, grade })))
 
-// Tarix testi 6–11-sinf konspekt kurslaridagi tayyor savollardan tuziladi.
-const historyQuestions = Object.values(konspektCourses).filter(entry => courseSubject(entry) === 'tarix').flatMap(({ grade, title, course }) =>
+// Tarix va fizika testi 6–11-sinf konspekt kurslaridagi tayyor savollardan tuziladi.
+const konspektQuestions = subject => Object.values(konspektCourses).filter(entry => courseSubject(entry) === subject).flatMap(({ grade, title, course }) =>
   course.topics.flatMap(topic => topic.quiz.map(question => ({ ...question, grade, topic: `${title}: ${topic.title}` }))))
 
 const pools = {
@@ -67,7 +68,7 @@ export function generateExam(subject, total = 20) {
     ...Array(counts.medium).fill('medium'),
     ...Array(counts.hard).fill('hard'),
   ])
-  if (subject === 'tarix') return shuffle(historyQuestions).slice(0, total).map((question, index) => authoredQuestion(subject, question, difficulties[index], index))
+  if (subject === 'tarix' || subject === 'fizika') return shuffle(konspektQuestions(subject)).slice(0, total).map((question, index) => authoredQuestion(subject, question, difficulties[index], index))
   const lessons = pools[subject] || []
   const selected = shuffle(lessons).slice(0, total)
   return selected.map((lesson, index) => createQuestion(subject, lessons, lesson, difficulties[index], index))

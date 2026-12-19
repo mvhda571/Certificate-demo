@@ -1,0 +1,346 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Avogadro doimiysi qancha?",
+        "o": [
+          "1,38·10⁻²³ J/K",
+          "6,02·10²³ mol⁻¹",
+          "8,31 J/(mol·K)",
+          "1,66·10⁻²⁷ kg"
+        ],
+        "a": 1,
+        "e": "1 moldagi molekulalar soni."
+      },
+      {
+        "q": "27 °C necha kelvinga teng?",
+        "o": [
+          "246 K",
+          "27 K",
+          "300 K",
+          "327 K"
+        ],
+        "a": 2,
+        "e": "T = t + 273 = 300 K."
+      },
+      {
+        "q": "Izotermik jarayonda qaysi munosabat o‘rinli?",
+        "o": [
+          "V/T = const",
+          "p/T = const",
+          "p/V = const",
+          "pV = const"
+        ],
+        "a": 3,
+        "e": "Boyl–Mariott qonuni."
+      },
+      {
+        "q": "Mendeleyev–Klapeyron tenglamasi qaysi?",
+        "o": [
+          "pV = (m/M)RT",
+          "p = ρgh",
+          "pV = mgh",
+          "p = F/S"
+        ],
+        "a": 0,
+        "e": "R = 8,31 J/(mol·K)."
+      },
+      {
+        "q": "O‘zgarmas bosimda absolyut temperatura 2 marta ortsa, gaz hajmi qanday o‘zgaradi?",
+        "o": [
+          "2 marta kamayadi",
+          "2 marta ortadi",
+          "4 marta ortadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 1,
+        "e": "Izobarik jarayonda V/T = const."
+      }
+    ],
+    "2": [
+      {
+        "q": "Termodinamikaning I qonuni qaysi?",
+        "o": [
+          "Q = ΔU · A",
+          "Q = A − ΔU²",
+          "Q = ΔU + A",
+          "Q = cm"
+        ],
+        "a": 2,
+        "e": "Issiqlik ichki energiya o‘zgarishi va ishga sarflanadi."
+      },
+      {
+        "q": "2 kg suvni 10 °C ga isitish uchun qancha issiqlik kerak (c = 4200 J/(kg·°C))?",
+        "o": [
+          "42 000 J",
+          "8400 J",
+          "21 000 J",
+          "84 000 J"
+        ],
+        "a": 3,
+        "e": "Q = cmΔt = 4200 · 2 · 10."
+      },
+      {
+        "q": "Adiabatik jarayon nima?",
+        "o": [
+          "Issiqlik almashmaydigan jarayon",
+          "Temperatura o‘zgarmaydigan jarayon",
+          "Bosim o‘zgarmaydigan jarayon",
+          "Hajm o‘zgarmaydigan jarayon"
+        ],
+        "a": 0,
+        "e": "Bunda A = −ΔU."
+      },
+      {
+        "q": "Gaz 300 J issiqlik olib, 100 J ish bajardi. Ichki energiyasi qancha o‘zgaradi?",
+        "o": [
+          "400 J ga ortadi",
+          "200 J ga ortadi",
+          "200 J ga kamayadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 1,
+        "e": "ΔU = Q − A = 200 J."
+      },
+      {
+        "q": "Issiqlik o‘z-o‘zidan sovuq jismdan issiq jismga o‘tmasligini qaysi qonun aytadi?",
+        "o": [
+          "Termodinamikaning I qonuni",
+          "Sharl qonuni",
+          "Termodinamikaning II qonuni",
+          "Paskal qonuni"
+        ],
+        "a": 2,
+        "e": "Klauzius ta’rifi."
+      }
+    ],
+    "3": [
+      {
+        "q": "Ichki yonuv dvigateli nechta taktda ishlaydi?",
+        "o": [
+          "2",
+          "3",
+          "6",
+          "4"
+        ],
+        "a": 3,
+        "e": "So‘rish, siqish, ish yo‘li, chiqarish."
+      },
+      {
+        "q": "T1 = 500 K, T2 = 300 K bo‘lsa, ideal mashinaning FIK qancha?",
+        "o": [
+          "40%",
+          "60%",
+          "20%",
+          "80%"
+        ],
+        "a": 0,
+        "e": "η = (500 − 300) / 500 = 0,4."
+      },
+      {
+        "q": "Dizel dvigatelida yoqilg‘i qanday yonadi?",
+        "o": [
+          "Elektr uchquni bilan",
+          "Siqilgan issiq havoda o‘z-o‘zidan",
+          "Quyosh nuri bilan",
+          "Yonmaydi"
+        ],
+        "a": 1,
+        "e": "Uchqun benzinli dvigatelda kerak."
+      },
+      {
+        "q": "Issiqlik dvigateli isitkichdan 1000 J olib, sovitkichga 700 J bersa, FIK qancha?",
+        "o": [
+          "70%",
+          "50%",
+          "30%",
+          "3%"
+        ],
+        "a": 2,
+        "e": "η = (1000 − 700) / 1000 = 0,3."
+      },
+      {
+        "q": "Issiqlik dvigatelining asosiy qismlari qaysilar?",
+        "o": [
+          "Rotor, stator, kollektor",
+          "Katod, anod, elektrolit",
+          "Linza, prizma, ko‘zgu",
+          "Isitkich, ishchi jism, sovitkich"
+        ],
+        "a": 3,
+        "e": "Ishchi jism — gaz yoki bug‘."
+      }
+    ],
+    "4": [
+      {
+        "q": "Kristall jism erish paytida temperaturasi qanday bo‘ladi?",
+        "o": [
+          "O‘zgarmaydi",
+          "Tez ortadi",
+          "Kamayadi",
+          "Avval ortib, keyin kamayadi"
+        ],
+        "a": 0,
+        "e": "Kristall aniq erish temperaturasida eriydi."
+      },
+      {
+        "q": "Amorf jismga misol qaysi?",
+        "o": [
+          "Osh tuzi",
+          "Shisha",
+          "Temir",
+          "Muz"
+        ],
+        "a": 1,
+        "e": "Amorf jismlarda aniq erish nuqtasi yo‘q."
+      },
+      {
+        "q": "Tashqi bosim kamaysa, qaynash temperaturasi qanday o‘zgaradi?",
+        "o": [
+          "Ko‘tariladi",
+          "O‘zgarmaydi",
+          "Pasayadi",
+          "Nolga teng bo‘ladi"
+        ],
+        "a": 2,
+        "e": "Baland tog‘da suv pastroq temperaturada qaynaydi."
+      },
+      {
+        "q": "Absolyut namlik 8 g/m³, to‘yingan bug‘niki 16 g/m³ bo‘lsa, nisbiy namlik qancha?",
+        "o": [
+          "8%",
+          "200%",
+          "24%",
+          "50%"
+        ],
+        "a": 3,
+        "e": "φ = 8 / 16 · 100% = 50%."
+      },
+      {
+        "q": "Shudring nuqtasini aniqlaydigan asbob qaysi?",
+        "o": [
+          "Gigrometr",
+          "Manometr",
+          "Voltmetr",
+          "Dinamometr"
+        ],
+        "a": 0,
+        "e": "Havo namligi psixrometr bilan ham o‘lchanadi."
+      }
+    ],
+    "5": [
+      {
+        "q": "Yupqa linza formulasi qaysi?",
+        "o": [
+          "F = d + f",
+          "1/F = 1/d + 1/f",
+          "1/F = d · f",
+          "F = d / f"
+        ],
+        "a": 1,
+        "e": "d — buyumgacha, f — tasvirgacha masofa."
+      },
+      {
+        "q": "Suvning absolyut sindirish ko‘rsatkichi qancha?",
+        "o": [
+          "1,5",
+          "1",
+          "1,33",
+          "2,4"
+        ],
+        "a": 2,
+        "e": "Shishaniki taxminan 1,5."
+      },
+      {
+        "q": "Yaqindan ko‘rarlikda qanday linzali ko‘zoynak taqiladi?",
+        "o": [
+          "Yig‘uvchi",
+          "Yassi",
+          "Prizmali",
+          "Sochuvchi"
+        ],
+        "a": 3,
+        "e": "Tasvir to‘r parda oldida hosil bo‘ladi."
+      },
+      {
+        "q": "To‘la ichki qaytish qo‘llaniladigan qurilma qaysi?",
+        "o": [
+          "Optik tola",
+          "Barometr",
+          "Kondensator",
+          "Generator"
+        ],
+        "a": 0,
+        "e": "Prizmali durbinlarda ham qo‘llanadi."
+      },
+      {
+        "q": "Lupada buyum qayerga qo‘yiladi?",
+        "o": [
+          "d > 2F masofaga",
+          "d < F masofaga",
+          "d = 2F masofaga",
+          "F < d < 2F masofaga"
+        ],
+        "a": 1,
+        "e": "Kattalashgan mavhum to‘g‘ri tasvir hosil bo‘ladi."
+      }
+    ],
+    "6": [
+      {
+        "q": "Tabiatda nechta fundamental o‘zaro ta’sir bor?",
+        "o": [
+          "2",
+          "3",
+          "4",
+          "7"
+        ],
+        "a": 2,
+        "e": "Gravitatsion, elektromagnit, kuchli, kuchsiz."
+      },
+      {
+        "q": "Mexanik manzara kimning nomi bilan bog‘liq?",
+        "o": [
+          "Maksvell",
+          "Faradey",
+          "Eynshteyn",
+          "Nyuton"
+        ],
+        "a": 3,
+        "e": "Elektromagnit manzara Faradey va Maksvell nomi bilan bog‘liq."
+      },
+      {
+        "q": "Olam nimalardan iborat deb qaraladi?",
+        "o": [
+          "Modda va maydondan",
+          "Faqat moddadan",
+          "Faqat maydondan",
+          "Faqat suyuqlikdan"
+        ],
+        "a": 0,
+        "e": "Zamonaviy fizik manzara."
+      },
+      {
+        "q": "Qaysi biri fundamental o‘zaro ta’sir emas?",
+        "o": [
+          "Gravitatsion",
+          "Ishqalanish",
+          "Kuchli",
+          "Kuchsiz"
+        ],
+        "a": 1,
+        "e": "To‘rtinchisi — elektromagnit."
+      },
+      {
+        "q": "Elektromagnit manzara qaysi asrda shakllangan?",
+        "o": [
+          "XV asrda",
+          "XVII asrda",
+          "XIX asrda",
+          "XXI asrda"
+        ],
+        "a": 2,
+        "e": "Faradey va Maksvell ishlari asosida."
+      }
+    ]
+  }
+}

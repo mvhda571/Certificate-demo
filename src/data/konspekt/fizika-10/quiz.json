@@ -1,0 +1,403 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Yer sirtidan h balandlikda erkin tushish tezlanishi qaysi formula bilan topiladi?",
+        "o": [
+          "g = GM / R",
+          "g = GMh",
+          "g = G / (R + h)",
+          "g = GM / (R + h)²"
+        ],
+        "a": 3,
+        "e": "Balandlik ortsa g kamayadi."
+      },
+      {
+        "q": "Burchagi α bo‘lgan qiya tekislikda reaksiya kuchi qancha?",
+        "o": [
+          "N = mg·cos α",
+          "N = mg·sin α",
+          "N = mg",
+          "N = mg·tg α"
+        ],
+        "a": 0,
+        "e": "Ishqalanish kuchi F = μmg·cos α."
+      },
+      {
+        "q": "Qavariq ko‘prik ustida harakatlanayotgan avtomobil og‘irligi qancha?",
+        "o": [
+          "P = m(g + υ²/R)",
+          "P = m(g − υ²/R)",
+          "P = mg",
+          "P = mυ²/R"
+        ],
+        "a": 1,
+        "e": "Botiq joyda og‘irlik ortadi."
+      },
+      {
+        "q": "Jism muvozanatining ikki sharti qaysi?",
+        "o": [
+          "Massa 0 va tezlik 0",
+          "Faqat kuchlar teng",
+          "Kuchlar yig‘indisi 0 va momentlar yig‘indisi 0",
+          "Faqat tezlanish katta"
+        ],
+        "a": 2,
+        "e": "Ikkinchisi momentlar qoidasi deyiladi."
+      },
+      {
+        "q": "Perpendikulyar 6 N va 8 N kuchlarning teng ta’sir etuvchisi qancha?",
+        "o": [
+          "14 N",
+          "2 N",
+          "48 N",
+          "10 N"
+        ],
+        "a": 3,
+        "e": "√(6² + 8²) = 10 N."
+      }
+    ],
+    "2": [
+      {
+        "q": "Matematik mayatnik davri qaysi formula bilan topiladi?",
+        "o": [
+          "T = 2π√(l/g)",
+          "T = 2π√(m/k)",
+          "T = 2π√(g/l)",
+          "T = l/g"
+        ],
+        "a": 0,
+        "e": "Gyuygens formulasi."
+      },
+      {
+        "q": "Prujinali mayatnik massasi 4 marta ortsa, davri qanday o‘zgaradi?",
+        "o": [
+          "4 marta ortadi",
+          "2 marta ortadi",
+          "2 marta kamayadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 1,
+        "e": "T = 2π√(m/k)."
+      },
+      {
+        "q": "Rezonans qachon yuz beradi?",
+        "o": [
+          "Amplituda nol bo‘lganda",
+          "Massa kamayganda",
+          "Tashqi kuch chastotasi xususiy chastotaga teng bo‘lganda",
+          "Tebranish to‘xtaganda"
+        ],
+        "a": 2,
+        "e": "Amplituda keskin ortadi."
+      },
+      {
+        "q": "Tezligi 340 m/s, chastotasi 170 Hz bo‘lgan tovushning to‘lqin uzunligi qancha?",
+        "o": [
+          "0,5 m",
+          "510 m",
+          "170 m",
+          "2 m"
+        ],
+        "a": 3,
+        "e": "λ = υ / ν = 340 / 170 = 2 m."
+      },
+      {
+        "q": "Mexanik to‘lqin nimani ko‘chiradi?",
+        "o": [
+          "Energiyani",
+          "Moddani",
+          "Massani",
+          "Zaryadni"
+        ],
+        "a": 0,
+        "e": "Modda to‘lqin bilan ko‘chmaydi."
+      }
+    ],
+    "3": [
+      {
+        "q": "Bernulli tenglamasiga ko‘ra oqim tezligi katta joyda bosim qanday?",
+        "o": [
+          "Katta",
+          "Kichik",
+          "O‘zgarmaydi",
+          "Cheksiz"
+        ],
+        "a": 1,
+        "e": "p + ρυ²/2 + ρgh = const."
+      },
+      {
+        "q": "Quvur kesimi yuzasi 2 marta kichraysa, oqim tezligi qanday o‘zgaradi?",
+        "o": [
+          "2 marta kamayadi",
+          "4 marta ortadi",
+          "2 marta ortadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 2,
+        "e": "S1υ1 = S2υ2."
+      },
+      {
+        "q": "Qatlam-qatlam bo‘lib oqish nima deyiladi?",
+        "o": [
+          "Turbulent oqim",
+          "Magnus effekti",
+          "Konveksiya",
+          "Laminar oqim"
+        ],
+        "a": 3,
+        "e": "Aralashib oqish — turbulent."
+      },
+      {
+        "q": "«Qayrilma» to‘p harakatini qaysi effekt tushuntiradi?",
+        "o": [
+          "Magnus effekti",
+          "Fotoeffekt",
+          "Rezonans",
+          "Difraksiya"
+        ],
+        "a": 0,
+        "e": "Aylanayotgan jismga yon tomondan kuch ta’sir etadi."
+      },
+      {
+        "q": "Samolyot qanotining ko‘taruvchi kuchi qaysi tenglama bilan tushuntiriladi?",
+        "o": [
+          "Om qonuni",
+          "Bernulli tenglamasi",
+          "Guk qonuni",
+          "Faradey qonuni"
+        ],
+        "a": 1,
+        "e": "Tezlik katta joyda bosim kichik."
+      }
+    ],
+    "4": [
+      {
+        "q": "Zaryadlangan shar ichida maydon kuchlanganligi qancha?",
+        "o": [
+          "kq/r²",
+          "kq/r",
+          "0",
+          "Cheksiz"
+        ],
+        "a": 2,
+        "e": "Tashqarida esa E = kq / r²."
+      },
+      {
+        "q": "Yassi kondensator sig‘imi formulasi qaysi?",
+        "o": [
+          "C = ε0εd / S",
+          "C = U / q",
+          "C = kq / r",
+          "C = ε0εS / d"
+        ],
+        "a": 3,
+        "e": "Qoplamalar yaqinlashsa sig‘im ortadi."
+      },
+      {
+        "q": "Kondensator energiyasi qaysi formula bilan topiladi?",
+        "o": [
+          "W = CU²/2",
+          "W = CU",
+          "W = LI²/2",
+          "W = C/U"
+        ],
+        "a": 0,
+        "e": "U yana qU/2 ga teng."
+      },
+      {
+        "q": "Bir jinsli maydonda E = 200 V/m, d = 0,5 m bo‘lsa, kuchlanish qancha?",
+        "o": [
+          "400 V",
+          "100 V",
+          "200,5 V",
+          "50 V"
+        ],
+        "a": 1,
+        "e": "U = Ed = 200 · 0,5 = 100 V."
+      },
+      {
+        "q": "Kuch chiziqlari ekvipotensial sirtga nisbatan qanday joylashgan?",
+        "o": [
+          "Parallel",
+          "45° burchak ostida",
+          "Perpendikulyar",
+          "Ixtiyoriy"
+        ],
+        "a": 2,
+        "e": "Sirt bo‘ylab zaryad ko‘chirilganda ish nolga teng."
+      }
+    ],
+    "5": [
+      {
+        "q": "To‘liq zanjir uchun Om qonuni qaysi?",
+        "o": [
+          "I = ℰ · R",
+          "I = ℰ / R − r",
+          "I = U · r",
+          "I = ℰ / (R + r)"
+        ],
+        "a": 3,
+        "e": "r — manbaning ichki qarshiligi."
+      },
+      {
+        "q": "ℰ = 12 V, R = 5 Ω, r = 1 Ω bo‘lsa, tok kuchi qancha?",
+        "o": [
+          "2 A",
+          "2,4 A",
+          "12 A",
+          "0,5 A"
+        ],
+        "a": 0,
+        "e": "I = 12 / (5 + 1) = 2 A."
+      },
+      {
+        "q": "Qisqa tutashuv toki qanday topiladi?",
+        "o": [
+          "I = ℰ / R",
+          "I = ℰ / r",
+          "I = ℰ · r",
+          "I = 0"
+        ],
+        "a": 1,
+        "e": "Tashqi qarshilik nolga yaqin."
+      },
+      {
+        "q": "Temperatura oshsa, metall qarshiligi qanday o‘zgaradi?",
+        "o": [
+          "Kamayadi",
+          "O‘zgarmaydi",
+          "Ortadi",
+          "Nolga teng bo‘ladi"
+        ],
+        "a": 2,
+        "e": "R = R0(1 + αt)."
+      },
+      {
+        "q": "Tok zichligi formulasi qaysi?",
+        "o": [
+          "j = I · S",
+          "j = U / R",
+          "j = q / t",
+          "j = I / S"
+        ],
+        "a": 3,
+        "e": "Birligi A/m²."
+      }
+    ],
+    "6": [
+      {
+        "q": "Donor aralashmali yarimo‘tkazgichda asosiy tashuvchilar qaysi?",
+        "o": [
+          "Elektronlar",
+          "Kovaklar",
+          "Protonlar",
+          "Ionlar"
+        ],
+        "a": 0,
+        "e": "Bu n-tip yarimo‘tkazgich."
+      },
+      {
+        "q": "Qizdirilganda yarimo‘tkazgich qarshiligi qanday o‘zgaradi?",
+        "o": [
+          "Ortadi",
+          "Keskin kamayadi",
+          "O‘zgarmaydi",
+          "Cheksiz bo‘ladi"
+        ],
+        "a": 1,
+        "e": "Metallarda esa aksincha, ortadi."
+      },
+      {
+        "q": "Vakuumda tok tashuvchilar qaysi hodisa tufayli paydo bo‘ladi?",
+        "o": [
+          "Elektroliz",
+          "Dissotsiatsiya",
+          "Termoelektron emissiya",
+          "Rekombinatsiya"
+        ],
+        "a": 2,
+        "e": "Qizdirilgan katod elektron chiqaradi."
+      },
+      {
+        "q": "Diod qanday xossaga ega?",
+        "o": [
+          "Tokni ikki yo‘nalishda teng o‘tkazadi",
+          "Tokni umuman o‘tkazmaydi",
+          "Kuchlanishni oshiradi",
+          "Tokni deyarli faqat bir yo‘nalishda o‘tkazadi"
+        ],
+        "a": 3,
+        "e": "U to‘g‘rilagich sifatida ishlatiladi."
+      },
+      {
+        "q": "Tranzistorning uch qismi qaysilar?",
+        "o": [
+          "Emitter, baza, kollektor",
+          "Anod, katod, to‘r",
+          "Rotor, stator, o‘zak",
+          "Isitkich, gaz, sovitkich"
+        ],
+        "a": 0,
+        "e": "Ikki p–n o‘tishli asbob."
+      }
+    ],
+    "7": [
+      {
+        "q": "Amper kuchi formulasi qaysi?",
+        "o": [
+          "F = qE",
+          "F = IBl·sin α",
+          "F = kΔl",
+          "F = qυ/B"
+        ],
+        "a": 1,
+        "e": "Yo‘nalishi chap qo‘l qoidasi bilan topiladi."
+      },
+      {
+        "q": "Bir yo‘nalishdagi parallel toklar qanday ta’sirlashadi?",
+        "o": [
+          "Itarishadi",
+          "Ta’sirlashmaydi",
+          "Tortishadi",
+          "Aylanadi"
+        ],
+        "a": 2,
+        "e": "Qarama-qarshi toklar itarishadi."
+      },
+      {
+        "q": "B = 0,5 T maydonda 2 m uzunlikdagi o‘tkazgichdan 3 A tok maydonga perpendikulyar o‘tsa, kuch qancha?",
+        "o": [
+          "6 N",
+          "1,5 N",
+          "12 N",
+          "3 N"
+        ],
+        "a": 3,
+        "e": "F = IBl = 3 · 0,5 · 2 = 3 N."
+      },
+      {
+        "q": "Magnit oqimining birligi qaysi?",
+        "o": [
+          "Veber",
+          "Tesla",
+          "Genri",
+          "Farad"
+        ],
+        "a": 0,
+        "e": "Φ = BS·cos α."
+      },
+      {
+        "q": "Ferromagnetik moddaga misol qaysi?",
+        "o": [
+          "Mis",
+          "Temir",
+          "Suv",
+          "Shisha"
+        ],
+        "a": 1,
+        "e": "Nikel va kobalt ham ferromagnetik."
+      }
+    ]
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "1": [
+    [
+      "Fizika",
+      "Tabiat hodisalari qonuniyatlarini o‘rganuvchi fan. Fizik hodisalar: mexanik, issiqlik, elektr, magnit, yorug‘lik, tovush."
+    ],
+    [
+      "Fizik qonun",
+      "Hodisani tavsiflovchi kattaliklar orasidagi miqdoriy bog‘lanish. Qonun kuzatish va tajriba orqali topiladi."
+    ],
+    [
+      "O‘lchash",
+      "Kattalikni namunaviy birlik bilan solishtirish. XBS asosiy birliklari: metr (m), kilogramm (kg), sekund (s)."
+    ],
+    [
+      "Karrali va ulushli birliklar",
+      "1 km = 1000 m; 1 mm = 0,001 m; 1 mkm = 10⁻⁶ m; 1 nm = 10⁻⁹ m."
+    ],
+    [
+      "Shkala darajasi",
+      "Ikki qo‘shni shtrix oralig‘i; u asbobning o‘lchash aniqligi. O‘lchash chegarasi — asbob o‘lchay oladigan eng katta qiymat."
+    ],
+    [
+      "Ko‘p marta o‘lchab o‘rtacha qiymat olinsa, natija aniqroq",
+      "O‘rtacha = (a₁ + a₂ + … + aₙ) / n."
+    ],
+    [
+      "O‘lchash chegarasi",
+      "Asbob o‘lchay oladigan eng katta qiymat."
+    ],
+    [
+      "O‘lchash xatoligi",
+      "Shkala darajasining yarmi; natija A = a ± Δa ko‘rinishida yoziladi"
+    ],
+    [
+      "Fizik kattalik",
+      "Son qiymati va birligi, masalan, 45 minut."
+    ],
+    [
+      "Beruniy Yer meridianining 1° yoyini qancha deb hisoblagan?",
+      "110 245 m."
+    ],
+    [
+      "XBS asosiy birliklari",
+      "Metr, kilogramm, sekund."
+    ],
+    [
+      "Fizik hodisa turlari",
+      "Mexanik, issiqlik, elektr, magnit, yorug‘lik va tovush."
+    ]
+  ],
+  "2": [
+    [
+      "Modda tuzilishi haqidagi ilk g‘oyalar",
+      "Demokrit («atomos» — bo‘linmas), Ar-Roziy, Beruniy, Ibn Sino."
+    ],
+    [
+      "Molekula",
+      "Modda xossasini saqlovchi eng kichik zarra. Molekula diametri ≈ 0,0000002 mm; uni yog‘ tomchisi qatlami bilan baholash mumkin: d = V / S."
+    ],
+    [
+      "Diffuziya",
+      "Moddalarning o‘z-o‘zidan aralashishi. Gazlarda tez, suyuqlikda sekin, qattiq jismda juda sekin; temperatura oshsa tezlashadi."
+    ],
+    [
+      "Agregat holatlar",
+      "Qattiq — shakl va hajm saqlanadi; suyuqlik — hajm saqlanadi, shakl idishniki; gaz — idishni to‘liq egallaydi."
+    ],
+    [
+      "Inertlik",
+      "Jismning tinch yoki harakat holatini saqlash xossasi. Massa — inertlik o‘lchovi, birligi kg (namunasi Sevrda saqlanadi)."
+    ],
+    [
+      "Zichlik",
+      "ρ = m / V (kg/m³ yoki g/sm³). Misollar: havo 1,29 kg/m³, suv 1000, temir 7800, qo‘rg‘oshin 11 300, simob 13 600, oltin 19 300 kg/m³."
+    ],
+    [
+      "Hajmni aniqlash",
+      "To‘g‘ri burchakli jism V = l₁·l₂·l₃; noto‘g‘ri shaklli jism — menzurkada V = V₂ − V₁."
+    ],
+    [
+      "Massa",
+      "Inertlik o‘lchovi, birligi kilogramm."
+    ],
+    [
+      "Broun harakati",
+      "Molekulalarning to‘xtovsiz, tartibsiz harakati."
+    ],
+    [
+      "1 tonna necha kilogramm?",
+      "1000 kg."
+    ],
+    [
+      "Suvning zichligi qancha?",
+      "1000 kg/m³."
+    ]
+  ],
+  "3": [
+    [
+      "Mexanik harakat",
+      "Jism o‘rnining vaqt o‘tishi bilan boshqa jismlarga nisbatan o‘zgarishi. Trayektoriya — jism qoldiradigan iz (chiziq); yo‘l — uning uzunligi."
+    ],
+    [
+      "Vaqt birliklari",
+      "1 sutka = 24 soat = 86 400 s; 1 soat = 60 min; 1 min = 60 s. Qadimgi birliklar: farsax, chaqirim, qadam, qarich."
+    ],
+    [
+      "To‘g‘ri chiziqli tekis harakat",
+      "Teng vaqtlarda teng masofa bosiladi. Tezlik: υ = s / t (m/s; 1 km/soat = 1/3,6 m/s)."
+    ],
+    [
+      "Notekis harakat",
+      "Tezlik o‘zgaradi. O‘rtacha tezlik: υo‘r = butun yo‘l / butun vaqt."
+    ],
+    [
+      "Kuch",
+      "Jismning tezligi yoki shaklini o‘zgartiruvchi ta’sir o‘lchovi; birligi nyuton (1 N = 1 kg·m/s²). Turlari: og‘irlik, elastiklik, ishqalanish, elektr, magnit kuchi."
+    ],
+    [
+      "Og‘irlik kuchi",
+      "F = mg, g ≈ 9,81 N/kg. Dinamometr — prujinali kuch o‘lchagich."
+    ],
+    [
+      "Bosim",
+      "Yuzaga tik ta’sir etuvchi kuchning yuzaga nisbati: p = F / S (Pa = N/m²). Yuza kichiksa bosim katta (o‘tkir pichoq, mix)."
+    ],
+    [
+      "Paskal qonuni (1653)",
+      "Suyuqlik yoki gazga berilgan bosim har tomonga o‘zgarishsiz uzatiladi."
+    ],
+    [
+      "Gidravlik press",
+      "F₂ / F₁ = S₂ / S₁ — kuchdan yutuq porshen yuzalari nisbatiga teng (tormozlar, ekskavator)."
+    ],
+    [
+      "Gidrostatik bosim",
+      "p = ρgh — faqat suyuqlik balandligi va zichligiga bog‘liq, idish shakliga emas."
+    ],
+    [
+      "Tutash idishlar",
+      "Bir jinsli suyuqlik sathlari barcha tirsaklarda bir xil (choynak, suv minorasi)."
+    ],
+    [
+      "Atmosfera bosimi",
+      "Torrichelli tajribasi. Normal bosim: 1 atm = 760 mm sim. ust. = 101 325 Pa; 1 mm sim. ust. = 133,3 Pa. Balandlikka chiqqan sari kamayadi."
+    ],
+    [
+      "Arximed qonuni",
+      "Suyuqlik yoki gazga botirilgan jismga siqib chiqarilgan suyuqlik og‘irligiga teng ko‘taruvchi kuch ta’sir etadi: FA = ρs·Vj·g."
+    ],
+    [
+      "Suzish sharti",
+      "FA > P — suzib chiqadi; FA = P — muallaq turadi; FA < P — cho‘kadi. Havo shari ham shunga asoslanadi."
+    ],
+    [
+      "Kema",
+      "Botish darajasi — suvga botgan chuqurlik; vater chiziq — ruxsat etilgan chegara; suv sig‘imi — vater chiziqqacha botganda siqib chiqarilgan suv og‘irligi."
+    ],
+    [
+      "Mexanik ish",
+      "A = F·s (joul, J). Ko‘chish bo‘lmasa (s = 0) ish bajarilmaydi."
+    ],
+    [
+      "Energiya",
+      "Ish bajara olish qobiliyati (J). Potensial energiya: Ep = mgh; kinetik energiya — harakat tufayli ega bo‘lingan energiya."
+    ],
+    [
+      "Quvvat",
+      "N = A / t (vatt, W). Ot kuchi: 1 o.k. ≈ 736 W."
+    ]
+  ],
+  "4": [
+    [
+      "Massa markazi",
+      "Jism osilganda vertikal chiziqlar kesishgan nuqta. Muvozanatda jismga ta’sir etuvchi kuchlar yig‘indisi nolga teng."
+    ],
+    [
+      "Muvozanat turlari",
+      "Turg‘un (qaytaruvchi kuch paydo bo‘ladi), turg‘unmas, befarq. Turg‘unlik tayanch yuzasiga va massa markazi balandligiga bog‘liq."
+    ],
+    [
+      "Kuch yelkasi l",
+      "Aylanish o‘qidan kuch chizig‘igacha eng qisqa masofa. Kuch momenti: M = F·l (N·m)."
+    ],
+    [
+      "Richag",
+      "Qo‘zg‘almas tayanch atrofida aylana oladigan qattiq jism. Momentlar qoidasi: F₁·l₁ = F₂·l₂ (Arximed). Shayinli tarozi — teng yelkali richag."
+    ],
+    [
+      "Chig‘iriq",
+      "Kuchdan yutuq = R / r (dastak uzunligi / baraban radiusi). Takomillashgani — lebyodka."
+    ],
+    [
+      "Qiya tekislik",
+      "F·l = mg·h — tekislik qancha uzun bo‘lsa, kuch shuncha kichik. Vint va pona ham qiya tekislik turi."
+    ],
+    [
+      "Ishlar tengligi",
+      "Hech bir mexanizm ishdan yutuq bermaydi: F₁s₁ = F₂s₂."
+    ],
+    [
+      "Mexanikaning oltin qoidasi",
+      "Kuchdan necha marta yutilsa, yo‘ldan shuncha marta yutqaziladi."
+    ],
+    [
+      "FIK",
+      "η = Af / Au · 100%; Au = Af + Aq (Aq — ishqalanish va mexanizmni ko‘tarishga ketgan qo‘shimcha ish). FIK doim 100% dan kichik."
+    ],
+    [
+      "Ko‘char blok",
+      "Kuchdan 2 marta yutuq beradi: F = mg/2"
+    ],
+    [
+      "Ko‘chmas blok",
+      "Faqat kuch yo‘nalishini o‘zgartiradi."
+    ],
+    [
+      "Polispast",
+      "Ko‘char va ko‘chmas bloklar tizimi."
+    ]
+  ],
+  "5": [
+    [
+      "Issiqlik manbalari",
+      "Quyosh, yoqilg‘i yonishi, elektr toki, ishqalanish. Issiqlik — energiyaning bir turi, joulda o‘lchanadi."
+    ],
+    [
+      "Issiqlik o‘tkazuvchanlik",
+      "Zarralar to‘qnashuvi orqali; metallar yaxshi, havo, yog‘och, jun yomon o‘tkazadi."
+    ],
+    [
+      "Konveksiya",
+      "Suyuqlik va gaz qatlamlarining aralashishi bilan (isitish batareyasi, shamol)."
+    ],
+    [
+      "Nurlanish",
+      "Bo‘shliqda ham uzatiladi; qora yuza ko‘p yutadi, oq yuza qaytaradi; nur tik tushsa ko‘proq qiziydi."
+    ],
+    [
+      "Temperatura",
+      "Jismning isiganlik darajasi; termometr bilan o‘lchanadi (ilk termoskopni Galiley yasagan). Selsiy shkalasi: 0 °C — muz erishi, 100 °C — suv qaynashi."
+    ],
+    [
+      "Eng past temperatura",
+      "Absolyut nol: −273,15 °C."
+    ],
+    [
+      "Suv anomaliyasi",
+      "0 dan 4 °C gacha qizdirilganda hajmi kamayadi."
+    ],
+    [
+      "Selsiy shkalasi",
+      "0 °C — muz erishi, 100 °C — suv qaynashi."
+    ],
+    [
+      "Termometr",
+      "Temperaturani o‘lchaydigan asbob."
+    ],
+    [
+      "Jism qizdirilganda nima bo‘ladi?",
+      "Kengayadi, sovitilganda torayadi."
+    ]
+  ],
+  "6": [
+    [
+      "Zaryad ikki xil",
+      "Musbat va manfiy. Bir xil zaryadlar itarishadi, har xillari tortishadi."
+    ],
+    [
+      "Atom",
+      "Musbat yadro (protonlar) va manfiy elektronlar; proton va elektron zaryadlari son jihatidan teng, shuning uchun atom neytral."
+    ],
+    [
+      "Elektr toki",
+      "Zaryadlarning bir tomonga tartibli harakati."
+    ],
+    [
+      "Tok manbalari",
+      "Galvani elementlar (kimyoviy) — bir martalik batareyalar va qayta zaryadlanadigan akkumulyatorlar; katta quvvatli generatorlar (FIK 97–98%)."
+    ],
+    [
+      "Elektr zanjiri",
+      "Tok manbai, iste’molchi (lampa), uzib-ulagich, simlar; chizmada shartli belgilar bilan tasvirlanadi."
+    ],
+    [
+      "O‘tkazgichlar",
+      "Zaryadni o‘tkazadigan moddalar, masalan, metallar."
+    ],
+    [
+      "Dielektriklar",
+      "Zaryadni o‘tkazmaydigan moddalar: shisha, rezina, plastmassa."
+    ],
+    [
+      "Ampermetr",
+      "Tok kuchini o‘lchaydigan asbob (amper, A)."
+    ],
+    [
+      "Voltmetr",
+      "Kuchlanishni o‘lchaydigan asbob (volt, V)."
+    ],
+    [
+      "Uy tarmog‘idagi kuchlanish qancha?",
+      "220 V."
+    ],
+    [
+      "«Elektr» so‘zi nimadan olingan?",
+      "Kahraboning yunoncha nomi «elektron»dan."
+    ]
+  ],
+  "7": [
+    [
+      "Yorug‘lik manbalari",
+      "O‘zidan yorug‘lik chiqaradigan jismlar: tabiiy (Quyosh, yulduz, chaqmoq) va sun’iy (lampa, sham)."
+    ],
+    [
+      "Qaytish qonuni",
+      "Qaytish burchagi tushish burchagiga teng (burchaklar perpendikulyardan o‘lchanadi)."
+    ],
+    [
+      "Sinish",
+      "Yorug‘lik bir muhitdan boshqasiga o‘tganda yo‘nalishini o‘zgartirishi; singan nur va perpendikulyar orasidagi burchak — sinish burchagi."
+    ],
+    [
+      "Yassi ko‘zgu",
+      "Tasvir mavhum, to‘g‘ri, buyum kattaligida, ko‘zgu orqasida xuddi shunday masofada, o‘ng va chap almashgan."
+    ],
+    [
+      "Sferik ko‘zgular (botiq va qavariq)",
+      "Fokus F, egrilik radiusi R; formula 1/F = 1/d + 1/f."
+    ],
+    [
+      "Linza",
+      "Sferik sirtlar bilan chegaralangan shaffof jism. Qavariq — yig‘uvchi, botiq — sochuvchi. Bosh optik o‘q, optik markaz, fokus F."
+    ],
+    [
+      "Optik kuch",
+      "D = 1 / F (dioptriya; F = 1 m da D = 1 dptr)."
+    ],
+    [
+      "Yorug‘likning vakuumdagi tezligi",
+      "≈ 300 000 km/s."
+    ],
+    [
+      "Kamalak",
+      "Yomg‘ir tomchilarida yorug‘likning spektrga ajralishi."
+    ],
+    [
+      "Saros davri",
+      "Tutilishlar takrorlanadigan davr: 18 yil 11,3 sutka."
+    ]
+  ],
+  "8": [
+    [
+      "Tebranma harakat",
+      "Takrorlanuvchi harakat. Chastota — 1 s dagi tebranishlar soni (Hz = 1/s). Amplituda — eng katta chetlanish."
+    ],
+    [
+      "Tovush manbai",
+      "Tebranayotgan jism (tor, kamerton, ovoz paychalari); qabul qilgich — quloq, mikrofon. Kamertonni kuchaytiruvchi quti — rezonator."
+    ],
+    [
+      "Tembr",
+      "Eng past chastota — asosiy ton, qolganlari — obertonlar."
+    ],
+    [
+      "Aks sado",
+      "To‘siqdan qaytgan tovush. Masofa: s = υt / 2. Exolot dengiz chuqurligini shu usulda o‘lchaydi; metall ichidagi bo‘shliqlar ham aniqlanadi."
+    ],
+    [
+      "Infratovush",
+      "Chastotasi 16 Hz dan past tovush."
+    ],
+    [
+      "Ultratovush",
+      "Chastotasi 20 000 Hz dan yuqori tovush."
+    ],
+    [
+      "Amplituda",
+      "Muvozanatdan eng katta chetlanish."
+    ],
+    [
+      "Chastota",
+      "1 sekunddagi tebranishlar soni."
+    ],
+    [
+      "Og‘riq chegarasi",
+      "130 dB."
+    ],
+    [
+      "Rezonator",
+      "Kamerton tovushini kuchaytiruvchi quti."
+    ],
+    [
+      "Tovush tezligi 20 °C li havoda",
+      "343 m/s."
+    ]
+  ]
+}

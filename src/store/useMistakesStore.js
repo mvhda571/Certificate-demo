@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
-const SUBJECTS = [['matematika', 'matematika'], ['math', 'matematika'], ['ona-tili', 'ona-tili'], ['adabiyot', 'adabiyot'], ['tarix', 'tarix']]
+const SUBJECTS = [['matematika', 'matematika'], ['math', 'matematika'], ['ona-tili', 'ona-tili'], ['adabiyot', 'adabiyot'], ['tarix', 'tarix'], ['fizika', 'fizika']]
 
 // testId turli joylarda turlicha tuziladi ("ona-tili-6", "tarix-7-...", "math-uzbmb-...") — fan va sinfni shundan ajratamiz.
 const subjectOf = testId => SUBJECTS.find(([prefix]) => String(testId || '').startsWith(prefix))?.[1] || 'other'

@@ -23,6 +23,12 @@ import { uzbekLanguage8Course } from './onatili8'
 import { uzbekLanguage9Course } from './onatili9'
 import { uzbekLanguage10Course } from './onatili10'
 import { uzbekLanguage11Course } from './onatili11'
+import { physics6Course } from './fizika6'
+import { physics7Course } from './fizika7'
+import { physics8Course } from './fizika8'
+import { physics9Course } from './fizika9'
+import { physics10Course } from './fizika10'
+import { physics11Course } from './fizika11'
 
 // Konspekt asosidagi kurslar. `key` — progress saqlanadigan kalit (useLearningStore).
 // `subject` berilmasa — tarix kursi.
@@ -110,6 +116,24 @@ export const konspektCourses = {
   'ona-tili-11': { key: 'ona-tili-11-konspekt', dir: 'ona-tili-11', grade: '11', subject: 'ona-tili', title: 'Ona tili', period: 'Nutq madaniyati me’yorlari (2-qism)', course: uzbekLanguage11Course,
     ru: { title: 'Родной язык', period: 'Нормы культуры речи (2-я часть)' },
     en: { title: 'Uzbek Language', period: 'Norms of Speech Culture (Part 2)' } },
+  'fizika-6': { key: 'fizika-6', dir: 'fizika-6', grade: '6', subject: 'fizika', title: 'Fizika', period: 'Fizikaga kirish: modda, mexanika, issiqlik, elektr, yorug‘lik va tovush', course: physics6Course,
+    ru: { title: 'Физика', period: 'Введение в физику: вещество, механика, теплота, электричество, свет и звук' },
+    en: { title: 'Physics', period: 'Introduction to Physics: Matter, Mechanics, Heat, Electricity, Light and Sound' } },
+  'fizika-7': { key: 'fizika-7', dir: 'fizika-7', grade: '7', subject: 'fizika', title: 'Fizika', period: 'Mexanika: kinematika, dinamika, saqlanish qonunlari', course: physics7Course,
+    ru: { title: 'Физика', period: 'Механика: кинематика, динамика, законы сохранения' },
+    en: { title: 'Physics', period: 'Mechanics: Kinematics, Dynamics and Conservation Laws' } },
+  'fizika-8': { key: 'fizika-8', dir: 'fizika-8', grade: '8', subject: 'fizika', title: 'Fizika', period: 'Elektr va magnetizm', course: physics8Course,
+    ru: { title: 'Физика', period: 'Электричество и магнетизм' },
+    en: { title: 'Physics', period: 'Electricity and Magnetism' } },
+  'fizika-9': { key: 'fizika-9', dir: 'fizika-9', grade: '9', subject: 'fizika', title: 'Fizika', period: 'Molekulyar fizika, termodinamika va optika', course: physics9Course,
+    ru: { title: 'Физика', period: 'Молекулярная физика, термодинамика и оптика' },
+    en: { title: 'Physics', period: 'Molecular Physics, Thermodynamics and Optics' } },
+  'fizika-10': { key: 'fizika-10', dir: 'fizika-10', grade: '10', subject: 'fizika', title: 'Fizika', period: 'Dinamika, tebranishlar, elektrostatika, tok va magnit maydon', course: physics10Course,
+    ru: { title: 'Физика', period: 'Динамика, колебания, электростатика, ток и магнитное поле' },
+    en: { title: 'Physics', period: 'Dynamics, Oscillations, Electrostatics, Current and Magnetic Field' } },
+  'fizika-11': { key: 'fizika-11', dir: 'fizika-11', grade: '11', subject: 'fizika', title: 'Fizika', period: 'Magnetizm, to‘lqinlar, optika, kvant, atom va yadro fizikasi', course: physics11Course,
+    ru: { title: 'Физика', period: 'Магнетизм, волны, оптика, квантовая, атомная и ядерная физика' },
+    en: { title: 'Physics', period: 'Magnetism, Waves, Optics, Quantum, Atomic and Nuclear Physics' } },
 }
 
 export const courseSubject = entry => entry.subject || 'tarix'

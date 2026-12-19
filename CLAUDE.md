@@ -1,6 +1,8 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-18)
+## Joriy holat (2026-12-19)
+
+**2026-12-19:** Fizika 6–11-sinf qo'shildi (41 bob): manba `content/fizika.md`, kurslar `src/data/konspekt/fizika-*`, sahifa `src/pages/PhysicsPage.jsx` (`/subjects/fizika`), platforma mock testi, xatolar, progress; test `test/physics-konspekt.test.mjs`. QOLDI: konspektning ru/en tarjimasi va Telegram botdagi fizika savollari.
 
 **2026-12-18 (e666072, 7ba99c7):** DTM uslubidagi mashq testlari serverda (`server/content/`, `/api/tests/mock`: obuna serverda tekshiriladi, javoblar faqat topshirgandan keyin, server baholaydi). `question_reports` + `subject_requests` (migratsiya 014 production'da). Profil → Obuna: tarif, muddat, to'lovlar tarixi. Admin → "Xatolar". AI Tutor ostida ogohlantirish + "Yomon javob". "Tez orada" kartalari va PRO yashirildi. Landing: fanlar, fan so'rash, aloqa (@certificate_academy_bot). QOLDI: konspekt, flashcard va platforma testlari (`examGenerator`, konspekt quiz) hali JS bundle'da — serverga ko'chirish kerak.
 

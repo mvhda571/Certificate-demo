@@ -1,0 +1,304 @@
+{
+  "1": [
+    [
+      "Kuchlarni qo‘shish",
+      "Teng ta’sir etuvchi kuch — vektor yig‘indi (parallelogramm qoidasi). Burchak α ostidagi ikki kuch uchun F = √(F1² + F2² + 2F1F2·cos α)."
+    ],
+    [
+      "Markazga intilma kuch",
+      "Nyutonning II qonunidan Fm.i = mυ²/R = mω²R. Unga teng va qarama-qarshi — markazdan qochma kuch Fm.q."
+    ],
+    [
+      "Gravitatsiya maydonida harakat",
+      "Yer sirtida g = GM / R²; h balandlikda g = GM / (R + h)²."
+    ],
+    [
+      "Birinchi kosmik tezlik",
+      "Yer sirti yaqinida aylana bo‘ylab harakat uchun minimal tezlik: υ = √(gR) ≈ 7,9 km/s. Gorizontal otilgan jism: x = υ0t, y = gt²/2."
+    ],
+    [
+      "Og‘irlikning harakatga bog‘liqligi",
+      "Yuqoriga tezlanishda P = m(g + a), pastga P = m(g − a); qavariq ko‘prik ustida P = m(g − υ²/R), botiq joyda P = m(g + υ²/R)."
+    ],
+    [
+      "Bir necha kuch ta’sirida harakat",
+      "ma = F1 + F2 + … (vektor); yechish tartibi — chizma, kuchlar, o‘qlar, proyeksiyalar, tenglamalar."
+    ],
+    [
+      "Kuch yelkasi",
+      "Aylanish o‘qidan kuch chizig‘igacha eng qisqa masofa. Kuch momenti: M = F·l (N·m)."
+    ],
+    [
+      "Muvozanat shartlari",
+      "(1) kuchlar yig‘indisi 0; (2) momentlar yig‘indisi 0 (momentlar qoidasi: M1 = M2). Shunga asoslangan oddiy mexanizmlar: richag, blok, chig‘iriq, tishli uzatma."
+    ],
+    [
+      "Qiya tekislikda reaksiya kuchi",
+      "N = mg·cos α"
+    ],
+    [
+      "Qiya tekislikda sirpanish tezlanishi",
+      "a = g(sin α − μ cos α)"
+    ],
+    [
+      "Qiya tekislikning FIK",
+      "η = mgh / (Fl) · 100%"
+    ],
+    [
+      "Nesterov halqasi",
+      "Samolyotning vertikal aylana bo‘ylab parvozi."
+    ],
+    [
+      "Muvozanat turlari",
+      "Turg‘un, turg‘unmas, befarq."
+    ]
+  ],
+  "2": [
+    [
+      "Tebranishlar",
+      "Vaziyati davriy takrorlanadigan harakat. Erkin tebranish — muvozanatdan chiqarilgach ichki kuchlar ta’siridagi tebranish."
+    ],
+    [
+      "Davr T",
+      "Bir to‘liq tebranish vaqti (s); chastota ν = 1/T (Hz); siklik chastota ω = 2π/T (rad/s); amplituda A — muvozanatdan eng katta siljish xm."
+    ],
+    [
+      "Garmonik tebranish",
+      "Parametrlar sinus yoki kosinus bo‘yicha o‘zgaradi: x = A·sin(ωt + φ0)."
+    ],
+    [
+      "Prujinali mayatnik",
+      "Prujinaga mahkamlangan, elastiklik kuchi ta’sirida tebranuvchi jism: T = 2π√(m/k)."
+    ],
+    [
+      "Matematik mayatnik",
+      "Cho‘zilmaydigan vaznsiz ipga osilgan, og‘irlik kuchi ta’sirida tebranuvchi jism; Gyuygens formulasi: T = 2π√(l/g). Bundan g = 4π²l / T² (laboratoriya ishi)."
+    ],
+    [
+      "Tebranish energiyasi",
+      "E = kA²/2 = mυmax²/2 (potensial va kinetik energiya almashinib turadi)."
+    ],
+    [
+      "Rezonans",
+      "Tashqi kuch chastotasi xususiy chastotaga tenglashganda amplitudaning keskin ortishi."
+    ],
+    [
+      "Mexanik to‘lqin",
+      "Tebranishlarning muhitda tarqalishi (modda ko‘chmaydi, energiya ko‘chadi). Ko‘ndalang (tebranish tarqalishga perpendikulyar) va bo‘ylama (bo‘ylab) to‘lqinlar."
+    ],
+    [
+      "To‘lqin uzunligi λ",
+      "Bir davr davomida to‘lqin tarqaladigan masofa: λ = υT = υ / ν."
+    ],
+    [
+      "Tovush",
+      "16 Hz–20 000 Hz chastotali bo‘ylama to‘lqin; havoda ≈ 340 m/s, temperatura ortishi bilan ortadi. Manbai — masalan, kamerton."
+    ]
+  ],
+  "3": [
+    [
+      "Laminar oqim",
+      "Suyuqlik yoki gazning qatlam-qatlam bo‘lib oqishi; aralashib oqish — turbulent."
+    ],
+    [
+      "Uzluksizlik tenglamasi (siqilmas suyuqlik)",
+      "S1υ1 = S2υ2 — quvur torayganda oqim tezlashadi."
+    ],
+    [
+      "Bernulli tenglamasi",
+      "p + ρυ²/2 + ρgh = const — oqim tezligi katta joyda bosim kichik."
+    ],
+    [
+      "Magnus effekti",
+      "Aylanayotgan jism atrofidan oqim o‘tganda yon tomonga kuch paydo bo‘lishi («qayrilma» to‘p)."
+    ],
+    [
+      "Turbulent oqim",
+      "Suyuqlik yoki gazning aralashib oqishi."
+    ],
+    [
+      "Quvur toraysa, oqim tezligi qanday o‘zgaradi?",
+      "Ortadi."
+    ],
+    [
+      "Oqim tezligi katta joyda bosim qanday?",
+      "Kichik bo‘ladi."
+    ],
+    [
+      "Purkagich qaysi tenglamaga asoslangan?",
+      "Bernulli tenglamasiga."
+    ]
+  ],
+  "4": [
+    [
+      "Elektr maydon kuchlanganligi",
+      "Birlik musbat sinov zaryadiga ta’sir etuvchi kuch: E = F / qs (N/C = V/m). Nuqtaviy zaryad: E = kq / (εr²)."
+    ],
+    [
+      "Superpozitsiya prinsipi",
+      "Bir necha zaryad maydoni E = E1 + E2 + … (vektor yig‘indi)."
+    ],
+    [
+      "Zaryadning sirt zichligi",
+      "σ = q / S (C/m²); shar uchun σ = q / (4πR²)."
+    ],
+    [
+      "Zaryadlangan shar maydoni",
+      "Tashqarida E = kq / r² (zaryad markazda turgandek), ichida E = 0."
+    ],
+    [
+      "Dielektrik singdiruvchanlik ε",
+      "Muhitda maydon (va Kulon kuchi) vakuumdagiga nisbatan necha marta kamayishi."
+    ],
+    [
+      "Elektrostatik kuch konservativ",
+      "Zaryadni ko‘chirish ishi trayektoriya shakliga bog‘liq emas. Bir jinsli maydonda A = qEd."
+    ],
+    [
+      "Ekvipotensial sirt",
+      "Potensiallari bir xil nuqtalar o‘rni; kuch chiziqlari unga perpendikulyar."
+    ],
+    [
+      "Nuqtaviy zaryadning potensial energiyasi",
+      "W = kq1q2 / r."
+    ],
+    [
+      "Kondensator",
+      "C = q / U; yassi kondensator C = ε0εS / d, ε0 = 8,85·10⁻¹² F/m."
+    ],
+    [
+      "Maydon energiyasi",
+      "W = CU²/2 = q²/(2C) = qU/2; energiya zichligi w = ε0εE²/2 (J/m³)."
+    ]
+  ],
+  "5": [
+    [
+      "Zaryad tashuvchilar",
+      "Erkin harakatlanuvchi zaryadli zarralar. Tok kuchi I = Δq / Δt (A). Kattaligi va yo‘nalishi o‘zgarmasa — o‘zgarmas tok, o‘zgarsa — o‘zgaruvchan tok."
+    ],
+    [
+      "Tok zichligi",
+      "j = I / S (A/m²); metallarda j = neυ (n — elektronlar konsentratsiyasi, υ — tartibli harakat tezligi)."
+    ],
+    [
+      "Chet kuchlar",
+      "Tok manbaida zaryadlarni ajratuvchi noelektrostatik kuchlar (kimyoviy, mexanik)."
+    ],
+    [
+      "EYK",
+      "Chet kuchlarning birlik musbat zaryadni berk zanjir bo‘ylab ko‘chirish ishi: ℰ = Achet / q (V)."
+    ],
+    [
+      "To‘liq zanjir uchun Om qonuni",
+      "I = ℰ / (R + r); R — tashqi, r — ichki qarshilik. Qisqichlardagi kuchlanish U = ℰ − Ir. Qisqa tutashuv: Iq.t = ℰ / r."
+    ],
+    [
+      "Qarshilikning temperaturaga bog‘liqligi",
+      "R = R0(1 + αt); metallarda temperatura oshsa qarshilik oshadi. Juda past temperaturada qarshilik yo‘qolishi — o‘ta o‘tkazuvchanlik."
+    ],
+    [
+      "Ichki qarshilik",
+      "Tok manbaining o‘z qarshiligi r."
+    ],
+    [
+      "O‘ta o‘tkazuvchanlik",
+      "Juda past temperaturada qarshilikning yo‘qolishi."
+    ],
+    [
+      "Qisqa tutashuv toki",
+      "I = ℰ / r"
+    ],
+    [
+      "Muqobil energiya manbalari",
+      "Quyosh, shamol, gidro va geotermal energiya."
+    ]
+  ],
+  "6": [
+    [
+      "Elektrolitik dissotsiatsiya",
+      "Eritmada modda musbat va manfiy ionlarga ajralishi (NaCl → Na⁺ + Cl⁻). Elektrolitlar — ishqor, kislota, tuz eritmalari."
+    ],
+    [
+      "Elektroliz",
+      "Elektrolitdan tok o‘tganda elektrodlarda modda ajralishi (Faradey, 1833–1834)."
+    ],
+    [
+      "Faradeyning I qonuni",
+      "m = kq = kIt. II qonuni: elektrokimyoviy ekvivalent kimyoviy ekvivalentga proporsional: k = M / (Fn), F ≈ 96 500 C/mol, n — valentlik."
+    ],
+    [
+      "Gaz razryadi",
+      "Gaz orqali tok o‘tishi: nomustaqil va mustaqil (uchqun, toj, yoy, miltillama — tok zichligi 1–5 mA/sm²)."
+    ],
+    [
+      "Vakuumda tok",
+      "Termoelektron emissiya (qizdirilgan katoddan elektron chiqishi); vakuum diod, elektron-nur trubkasi."
+    ],
+    [
+      "Yarimo‘tkazgichlar (Si, Ge)",
+      "Qizdirilganda yoki yoritilganda qarshiligi keskin kamayadi (metallarda oshadi)."
+    ],
+    [
+      "Xususiy o‘tkazuvchanlik",
+      "Sof yarimo‘tkazgichda elektronlar va kovaklar orqali."
+    ],
+    [
+      "Aralashmali o‘tkazuvchanlik",
+      "Donor aralashma → asosiy tashuvchi elektron — n-tip; akseptor aralashma → asosiy tashuvchi kovak — p-tip."
+    ],
+    [
+      "p–n o‘tish",
+      "Chegarada berkituvchi qatlam hosil bo‘ladi; to‘g‘ri ulanganda tok o‘tadi, teskari ulanganda deyarli o‘tmaydi → diod (to‘g‘rilagich)."
+    ],
+    [
+      "Tranzistor",
+      "Ikki p–n o‘tishli asbob (emitter, baza, kollektor; p-n-p yoki n-p-n) — signal kuchaytiradi va kalit vazifasini bajaradi."
+    ]
+  ],
+  "7": [
+    [
+      "Magnit induksiya B (tesla, T)",
+      "Magnit maydonning kuch tavsifi. B hamma nuqtada bir xil bo‘lsa — bir jinsli magnit maydon."
+    ],
+    [
+      "Tokli to‘g‘ri o‘tkazgich maydoni",
+      "B = μ0I / (2πr), μ0 = 4π·10⁻⁷ H/m; yo‘nalishi — parma qoidasi."
+    ],
+    [
+      "Amper kuchi",
+      "F = IBl·sin α (chap qo‘l qoidasi)."
+    ],
+    [
+      "Parallel toklar",
+      "Bir yo‘nalishli toklar tortishadi, qarama-qarshilari itarishadi: F = μ0I1I2l / (2πd)."
+    ],
+    [
+      "Ko‘chirish ishi",
+      "A = IΔΦ."
+    ],
+    [
+      "Lorens kuchi",
+      "F = qυB·sin α. B ga perpendikulyar uchgan zarra aylana chizadi: R = mυ / (qB). Mass-spektrometr zarralarni massasi bo‘yicha ajratadi."
+    ],
+    [
+      "O‘zgarmas tok elektr dvigateli",
+      "Magnit maydonda tokli ramkaga ta’sir etuvchi juft kuch momenti asosida ishlaydi."
+    ],
+    [
+      "Elektromagnit induksiya (Faradey qonuni)",
+      "ℰi = −ΔΦ / Δt; magnit oqimi Φ = BS·cos α (veber, Wb). Lens qoidasi: induksion tok o‘zini hosil qilgan oqim o‘zgarishiga qarshilik qiladi. Birligi — volt."
+    ],
+    [
+      "O‘zinduksiya",
+      "G‘altakdagi tok o‘zgarganda unda EYK hosil bo‘lishi: ℰ = −L·ΔI / Δt; Φ = LI; induktivlik L birligi — genri (H, J. Genri sharafiga)."
+    ],
+    [
+      "Magnit maydon energiyasi",
+      "W = LI²/2 (energiyaning saqlanish qonunidan: Wmag = A)."
+    ],
+    [
+      "Magnetiklar",
+      "Magnit maydonda magnitlanadigan moddalar: diamagnetik (μ < 1), paramagnetik (μ biroz > 1), ferromagnetik (μ >> 1; temir, nikel, kobalt)."
+    ]
+  ]
+}

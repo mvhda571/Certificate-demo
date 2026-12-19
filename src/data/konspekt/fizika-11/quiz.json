@@ -1,0 +1,403 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Lorens kuchi formulasi qaysi?",
+        "o": [
+          "F = IBl·sin α",
+          "F = qE/υ",
+          "F = qυB·sin α",
+          "F = mg"
+        ],
+        "a": 2,
+        "e": "Harakatlanuvchi zaryadga magnit maydon ta’siri."
+      },
+      {
+        "q": "Lorens kuchi haqidagi qaysi fikr to‘g‘ri?",
+        "o": [
+          "Zarrani doim tezlatadi",
+          "Zarrani doim tormozlaydi",
+          "Tinch zaryadga ta’sir etadi",
+          "Ish bajarmaydi, faqat yo‘nalishni o‘zgartiradi"
+        ],
+        "a": 3,
+        "e": "Kuch tezlikka perpendikulyar."
+      },
+      {
+        "q": "Maydon 2 marta kuchaysa, zarra aylanasining radiusi qanday o‘zgaradi?",
+        "o": [
+          "2 marta kamayadi",
+          "2 marta ortadi",
+          "4 marta kamayadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 0,
+        "e": "R = mυ / (qB)."
+      },
+      {
+        "q": "To‘g‘ri tok magnit maydoni qaysi formula bilan topiladi?",
+        "o": [
+          "B = μ0I / (2R)",
+          "B = μ0I / (2πd)",
+          "B = μ0μNI / l",
+          "B = μ0I·d"
+        ],
+        "a": 1,
+        "e": "Halqa markazida B = μ0I / (2R), solenoidda B = μ0μNI / l."
+      },
+      {
+        "q": "Magnit induksiya birligi qaysi?",
+        "o": [
+          "Veber",
+          "Genri",
+          "Tesla",
+          "Volt"
+        ],
+        "a": 2,
+        "e": "Magnit oqimi birligi — veber."
+      }
+    ],
+    "2": [
+      {
+        "q": "Faradey qonuni qaysi formula bilan ifodalanadi?",
+        "o": [
+          "ℰi = Φ · t",
+          "ℰi = LI",
+          "ℰi = IR",
+          "ℰi = −ΔΦ / Δt"
+        ],
+        "a": 3,
+        "e": "Minus ishorani Lens qoidasi tushuntiradi."
+      },
+      {
+        "q": "Magnit oqimi 0,2 s da 0,6 Wb ga o‘zgarsa, EYuK moduli qancha?",
+        "o": [
+          "3 V",
+          "0,12 V",
+          "0,8 V",
+          "30 V"
+        ],
+        "a": 0,
+        "e": "0,6 / 0,2 = 3 V."
+      },
+      {
+        "q": "Induktivligi 2 H g‘altakdan 3 A tok o‘tsa, magnit maydon energiyasi qancha?",
+        "o": [
+          "6 J",
+          "9 J",
+          "18 J",
+          "3 J"
+        ],
+        "a": 1,
+        "e": "W = LI²/2 = 2 · 9 / 2 = 9 J."
+      },
+      {
+        "q": "Induktivlik birligi qaysi?",
+        "o": [
+          "Farad",
+          "Tesla",
+          "Genri",
+          "Om"
+        ],
+        "a": 2,
+        "e": "Φ = LI."
+      },
+      {
+        "q": "Kyuri nuqtasidan yuqorida ferromagnetik bilan nima sodir bo‘ladi?",
+        "o": [
+          "Magnitlanishi kuchayadi",
+          "O‘ta o‘tkazuvchan bo‘ladi",
+          "Eriydi va bug‘lanadi",
+          "Ferromagnetik xossasini yo‘qotadi"
+        ],
+        "a": 3,
+        "e": "Har bir ferromagnetikning o‘z Kyuri nuqtasi bor."
+      }
+    ],
+    "3": [
+      {
+        "q": "Tomson formulasi qaysi?",
+        "o": [
+          "T = 2π√(LC)",
+          "T = 2π√(l/g)",
+          "T = LC",
+          "T = 2π / √(LC)"
+        ],
+        "a": 0,
+        "e": "Tebranish konturining davri."
+      },
+      {
+        "q": "Amplitudasi Im bo‘lgan o‘zgaruvchan tokning ta’sir etuvchi qiymati qancha?",
+        "o": [
+          "Im · √2",
+          "Im / √2",
+          "Im / 2",
+          "2Im"
+        ],
+        "a": 1,
+        "e": "Kuchlanish uchun ham U = Um / √2."
+      },
+      {
+        "q": "Ketma-ket RLC zanjirida rezonans sharti qaysi?",
+        "o": [
+          "R = 0",
+          "XL = 2XC",
+          "XL = XC",
+          "XC = 0"
+        ],
+        "a": 2,
+        "e": "Bunda Z = R va tok maksimal."
+      },
+      {
+        "q": "R = 3 Ω, XL − XC = 4 Ω bo‘lsa, to‘la qarshilik qancha?",
+        "o": [
+          "7 Ω",
+          "1 Ω",
+          "12 Ω",
+          "5 Ω"
+        ],
+        "a": 3,
+        "e": "Z = √(3² + 4²) = 5 Ω."
+      },
+      {
+        "q": "Sig‘im qarshilik chastota ortganda qanday o‘zgaradi?",
+        "o": [
+          "Kamayadi",
+          "Ortadi",
+          "O‘zgarmaydi",
+          "Doim nolga teng"
+        ],
+        "a": 0,
+        "e": "XC = 1 / (ωC)."
+      }
+    ],
+    "4": [
+      {
+        "q": "Interferensiyada maksimum sharti qaysi?",
+        "o": [
+          "Δd = (2k + 1)λ/2",
+          "Δd = kλ",
+          "Δd = λ/4",
+          "Δd = λ/2"
+        ],
+        "a": 1,
+        "e": "Minimum sharti Δd = (2k + 1)λ/2."
+      },
+      {
+        "q": "Yorug‘likning ko‘ndalang to‘lqin ekanini qaysi hodisa isbotlaydi?",
+        "o": [
+          "Dispersiya",
+          "Difraksiya",
+          "Qutblanish",
+          "Interferensiya"
+        ],
+        "a": 2,
+        "e": "E vektori bir tekislikda tebranadi."
+      },
+      {
+        "q": "Radiolokator signali 2·10⁻⁴ s da qaytsa, nishongacha masofa qancha?",
+        "o": [
+          "60 km",
+          "15 km",
+          "300 km",
+          "30 km"
+        ],
+        "a": 3,
+        "e": "s = ct / 2 = 3·10⁸ · 2·10⁻⁴ / 2 = 3·10⁴ m."
+      },
+      {
+        "q": "Prizmada spektr hosil bo‘lishi qaysi hodisa?",
+        "o": [
+          "Dispersiya",
+          "Difraksiya",
+          "Qutblanish",
+          "Modulyatsiya"
+        ],
+        "a": 0,
+        "e": "Sindirish ko‘rsatkichi to‘lqin uzunligiga bog‘liq."
+      },
+      {
+        "q": "Qaysi nurlanish D vitamini hosil bo‘lishi va dezinfeksiya bilan bog‘liq?",
+        "o": [
+          "Infraqizil",
+          "Ultrabinafsha",
+          "Rentgen",
+          "Radioto‘lqin"
+        ],
+        "a": 1,
+        "e": "Infraqizil nur issiqlik beradi."
+      }
+    ],
+    "5": [
+      {
+        "q": "Massa va energiya bog‘lanishi qaysi?",
+        "o": [
+          "E = mυ²/2",
+          "E = mgh",
+          "E = mc²",
+          "E = hν/c"
+        ],
+        "a": 2,
+        "e": "Eynshteyn formulasi."
+      },
+      {
+        "q": "Nisbiylik nazariyasiga ko‘ra vakuumda yorug‘lik tezligi nimaga bog‘liq?",
+        "o": [
+          "Manba tezligiga",
+          "Kuzatuvchi tezligiga",
+          "Yorug‘lik rangiga",
+          "Manba va kuzatuvchiga bog‘liq emas"
+        ],
+        "a": 3,
+        "e": "Bu ikkinchi postulat."
+      },
+      {
+        "q": "Katta tezlikda harakatlanayotgan jismning uzunligi tinch kuzatuvchiga nisbatan qanday bo‘ladi?",
+        "o": [
+          "Qisqaradi",
+          "Uzayadi",
+          "O‘zgarmaydi",
+          "Cheksiz bo‘ladi"
+        ],
+        "a": 0,
+        "e": "l = l0√(1 − υ²/c²)."
+      },
+      {
+        "q": "Tinchlikdagi massasi nolga teng zarra qaysi?",
+        "o": [
+          "Elektron",
+          "Foton",
+          "Proton",
+          "Neytron"
+        ],
+        "a": 1,
+        "e": "U massasiz zarra deyiladi."
+      },
+      {
+        "q": "Maxsus nisbiylik nazariyasi qachon yaratilgan?",
+        "o": [
+          "1687-yilda",
+          "1831-yilda",
+          "1905-yilda",
+          "1928-yilda"
+        ],
+        "a": 2,
+        "e": "Muallifi — Albert Eynshteyn."
+      }
+    ],
+    "6": [
+      {
+        "q": "Foton energiyasi qaysi formula bilan topiladi?",
+        "o": [
+          "E = h/ν",
+          "E = mgh",
+          "E = kT",
+          "E = hν"
+        ],
+        "a": 3,
+        "e": "h — Plank doimiysi."
+      },
+      {
+        "q": "Fotoeffektning qizil chegarasi qanday topiladi?",
+        "o": [
+          "ν0 = A / h",
+          "ν0 = h / A",
+          "ν0 = A · h",
+          "ν0 = c / h"
+        ],
+        "a": 0,
+        "e": "A — chiqish ishi."
+      },
+      {
+        "q": "Fotoelektronlar energiyasi nimaga bog‘liq?",
+        "o": [
+          "Yorug‘lik intensivligiga",
+          "Yorug‘lik chastotasiga",
+          "Yoritish vaqtiga",
+          "Sirt yuzasiga"
+        ],
+        "a": 1,
+        "e": "Intensivlik elektronlar soniga ta’sir qiladi."
+      },
+      {
+        "q": "Foton energiyasi 5 eV, chiqish ishi 3 eV bo‘lsa, elektronning kinetik energiyasi qancha?",
+        "o": [
+          "8 eV",
+          "15 eV",
+          "2 eV",
+          "1,7 eV"
+        ],
+        "a": 2,
+        "e": "hν = A + Ek, Ek = 5 − 3 = 2 eV."
+      },
+      {
+        "q": "Yorug‘lik bosimini tajribada kim o‘lchagan?",
+        "o": [
+          "Stoletov",
+          "Plank",
+          "Vin",
+          "Lebedev"
+        ],
+        "a": 3,
+        "e": "Bosim foton impulsi tufayli yuzaga keladi."
+      }
+    ],
+    "7": [
+      {
+        "q": "Izotoplar nimasi bilan farqlanadi?",
+        "o": [
+          "Neytronlar soni bilan",
+          "Protonlar soni bilan",
+          "Zaryad soni bilan",
+          "Yadro zaryadi ishorasi bilan"
+        ],
+        "a": 0,
+        "e": "Z bir xil, A har xil."
+      },
+      {
+        "q": "α-yemirilishda yadro qanday o‘zgaradi?",
+        "o": [
+          "A o‘zgarmaydi, Z 1 ga ortadi",
+          "A 4 ga, Z 2 ga kamayadi",
+          "A 2 ga, Z 4 ga kamayadi",
+          "Hech narsa o‘zgarmaydi"
+        ],
+        "a": 1,
+        "e": "α-zarra — geliy yadrosi."
+      },
+      {
+        "q": "Yarim yemirilish davri 5 kun bo‘lsa, 10 kundan keyin yadrolarning qancha qismi qoladi?",
+        "o": [
+          "1/2",
+          "1/8",
+          "1/4",
+          "1/10"
+        ],
+        "a": 2,
+        "e": "N = N0·2^(−t/T) = N0/4."
+      },
+      {
+        "q": "Uran-235 yadrosida (Z = 92) nechta neytron bor?",
+        "o": [
+          "92",
+          "235",
+          "327",
+          "143"
+        ],
+        "a": 3,
+        "e": "N = A − Z = 235 − 92 = 143."
+      },
+      {
+        "q": "Lazer nuri qanday nurlanishga asoslangan?",
+        "o": [
+          "Majburiy",
+          "Spontan",
+          "Issiqlik",
+          "Radioaktiv"
+        ],
+        "a": 0,
+        "e": "Nuri kogerent va monoxromatik."
+      }
+    ]
+  }
+}

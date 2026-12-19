@@ -1,0 +1,403 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Sanoq sistemasi nimalardan iborat?",
+        "o": [
+          "Sanoq jism, koordinatalar sistemasi va soat",
+          "Faqat soatdan",
+          "Kuch va massadan",
+          "Trayektoriya va yo‘ldan"
+        ],
+        "a": 0,
+        "e": "Harakat sanoq jismga nisbatan kuzatiladi."
+      },
+      {
+        "q": "Qaysi kattalik vektor?",
+        "o": [
+          "Massa",
+          "Ko‘chish",
+          "Vaqt",
+          "Yo‘l"
+        ],
+        "a": 1,
+        "e": "Vektor son qiymati va yo‘nalishga ega."
+      },
+      {
+        "q": "Perpendikulyar 3 m va 4 m ko‘chishlar yig‘indisi qancha?",
+        "o": [
+          "7 m",
+          "1 m",
+          "5 m",
+          "12 m"
+        ],
+        "a": 2,
+        "e": "√(3² + 4²) = 5 m."
+      },
+      {
+        "q": "O‘lchami va shakli hisobga olinmaydigan jism nima deyiladi?",
+        "o": [
+          "Sanoq jism",
+          "Qattiq jism",
+          "Vektor",
+          "Moddiy nuqta"
+        ],
+        "a": 3,
+        "e": "Bu soddalashtirilgan model."
+      },
+      {
+        "q": "Kinematika nimani o‘rganadi?",
+        "o": [
+          "Harakatni uning sababini hisobga olmay",
+          "Harakatning sabablarini",
+          "Jismlarning muvozanatini",
+          "Issiqlik hodisalarini"
+        ],
+        "a": 0,
+        "e": "Sababini dinamika o‘rganadi."
+      }
+    ],
+    "2": [
+      {
+        "q": "90 km/soat necha m/s ga teng?",
+        "o": [
+          "90 m/s",
+          "25 m/s",
+          "9 m/s",
+          "324 m/s"
+        ],
+        "a": 1,
+        "e": "90 / 3,6 = 25 m/s."
+      },
+      {
+        "q": "Tezlanish formulasi qaysi?",
+        "o": [
+          "a = s / t",
+          "a = υ · t",
+          "a = (υ − υ0) / t",
+          "a = m / F"
+        ],
+        "a": 2,
+        "e": "Birligi m/s²."
+      },
+      {
+        "q": "Tinch holatdan 2 m/s² tezlanish bilan 5 s harakatlangan jism qancha yo‘l bosadi?",
+        "o": [
+          "10 m",
+          "50 m",
+          "5 m",
+          "25 m"
+        ],
+        "a": 3,
+        "e": "s = at²/2 = 2 · 25 / 2 = 25 m."
+      },
+      {
+        "q": "Tik yuqoriga 20 m/s tezlik bilan otilgan jism qancha ko‘tariladi (g = 10 m/s²)?",
+        "o": [
+          "20 m",
+          "40 m",
+          "10 m",
+          "200 m"
+        ],
+        "a": 0,
+        "e": "h = υ0²/(2g) = 400 / 20 = 20 m."
+      },
+      {
+        "q": "υ(t) grafigi ostidagi yuza nimaga teng?",
+        "o": [
+          "Tezlanishga",
+          "Bosilgan yo‘lga",
+          "Vaqtga",
+          "Kuchga"
+        ],
+        "a": 1,
+        "e": "Bu tekis harakatda ham, tekis o‘zgaruvchan harakatda ham o‘rinli."
+      }
+    ],
+    "3": [
+      {
+        "q": "Markazga intilma tezlanish formulasi qaysi?",
+        "o": [
+          "a = υ/R",
+          "a = R/υ²",
+          "a = υ²/R",
+          "a = υ·R"
+        ],
+        "a": 2,
+        "e": "U yana ω²R ga teng."
+      },
+      {
+        "q": "Davr va chastota qanday bog‘langan?",
+        "o": [
+          "ν = T",
+          "ν = 2πT",
+          "ν = T²",
+          "ν = 1/T"
+        ],
+        "a": 3,
+        "e": "Davr — bir marta aylanish vaqti."
+      },
+      {
+        "q": "Jism 1 s da 5 marta aylansa, davri qancha?",
+        "o": [
+          "0,2 s",
+          "5 s",
+          "0,5 s",
+          "2 s"
+        ],
+        "a": 0,
+        "e": "T = 1/ν = 1/5 = 0,2 s."
+      },
+      {
+        "q": "Chiziqli va burchak tezlik bog‘lanishi qaysi?",
+        "o": [
+          "υ = ω/R",
+          "υ = ωR",
+          "υ = R/ω",
+          "υ = ω + R"
+        ],
+        "a": 1,
+        "e": "ω — burchak tezlik, rad/s."
+      },
+      {
+        "q": "Tekis aylanma harakatda nima o‘zgaradi?",
+        "o": [
+          "Tezlik miqdori",
+          "Aylana radiusi",
+          "Tezlik yo‘nalishi",
+          "Davr"
+        ],
+        "a": 2,
+        "e": "Tezlik miqdori o‘zgarmaydi."
+      }
+    ],
+    "4": [
+      {
+        "q": "Nyutonning II qonuni formulasi qaysi?",
+        "o": [
+          "F = m/a",
+          "F = mg/a",
+          "F = mυ",
+          "F = ma"
+        ],
+        "a": 3,
+        "e": "Tezlanish kuchga to‘g‘ri, massaga teskari proporsional."
+      },
+      {
+        "q": "Massasi 5 kg jismga 20 N kuch ta’sir etsa, tezlanishi qancha?",
+        "o": [
+          "4 m/s²",
+          "100 m/s²",
+          "0,25 m/s²",
+          "15 m/s²"
+        ],
+        "a": 0,
+        "e": "a = F / m = 20 / 5 = 4 m/s²."
+      },
+      {
+        "q": "Nyutonning III qonuniga ko‘ra ta’sir va aks ta’sir kuchlari qanday?",
+        "o": [
+          "Teng va bir tomonga yo‘nalgan",
+          "Teng va qarama-qarshi yo‘nalgan",
+          "Har xil va qarama-qarshi",
+          "Biri doim nolga teng"
+        ],
+        "a": 1,
+        "e": "F1 = −F2."
+      },
+      {
+        "q": "Guk qonuni qaysi formula bilan ifodalanadi?",
+        "o": [
+          "Fel = k/Δl",
+          "Fel = mg",
+          "Fel = kΔl",
+          "Fel = μN"
+        ],
+        "a": 2,
+        "e": "k — bikirlik, N/m."
+      },
+      {
+        "q": "Bikirligi 100 N/m prujina 0,1 m cho‘zilsa, elastiklik kuchi qancha?",
+        "o": [
+          "1000 N",
+          "1 N",
+          "100 N",
+          "10 N"
+        ],
+        "a": 3,
+        "e": "F = kΔl = 100 · 0,1 = 10 N."
+      }
+    ],
+    "5": [
+      {
+        "q": "Birinchi kosmik tezlik qancha?",
+        "o": [
+          "≈ 7,9 km/s",
+          "≈ 11,2 km/s",
+          "≈ 16,7 km/s",
+          "≈ 3 km/s"
+        ],
+        "a": 0,
+        "e": "Bu Yer atrofida aylana orbita bo‘ylab harakat tezligi."
+      },
+      {
+        "q": "Ikki jism orasidagi masofa 2 marta ortsa, tortishish kuchi qanday o‘zgaradi?",
+        "o": [
+          "2 marta kamayadi",
+          "4 marta kamayadi",
+          "4 marta ortadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 1,
+        "e": "Kuch masofa kvadratiga teskari proporsional."
+      },
+      {
+        "q": "Vaznsizlik qachon kuzatiladi?",
+        "o": [
+          "Yuqoriga tezlanish bilan ko‘tarilganda",
+          "Tinch turganda",
+          "Pastga a = g tezlanish bilan harakatlanganda",
+          "Tekis harakatlanganda"
+        ],
+        "a": 2,
+        "e": "P = m(g − a) = 0."
+      },
+      {
+        "q": "Ishqalanish kuchi formulasi qaysi?",
+        "o": [
+          "F = N/μ",
+          "F = kΔl",
+          "F = ma²",
+          "F = μN"
+        ],
+        "a": 3,
+        "e": "μ — ishqalanish koeffitsiyenti."
+      },
+      {
+        "q": "Ishqalanishning qaysi turi eng kichik?",
+        "o": [
+          "Dumalash",
+          "Sirpanish",
+          "Tinchlikdagi",
+          "Hammasi teng"
+        ],
+        "a": 0,
+        "e": "Shu sababli sharikli podshipniklar ishlatiladi."
+      }
+    ],
+    "6": [
+      {
+        "q": "Jism impulsi formulasi qaysi?",
+        "o": [
+          "p = m/υ",
+          "p = mυ",
+          "p = mυ²/2",
+          "p = Ft²"
+        ],
+        "a": 1,
+        "e": "Birligi kg·m/s, vektor kattalik."
+      },
+      {
+        "q": "Massasi 2 kg, tezligi 3 m/s bo‘lgan jismning impulsi qancha?",
+        "o": [
+          "9 kg·m/s",
+          "1,5 kg·m/s",
+          "6 kg·m/s",
+          "5 kg·m/s"
+        ],
+        "a": 2,
+        "e": "p = mυ = 2 · 3 = 6 kg·m/s."
+      },
+      {
+        "q": "Impulslar yig‘indisi qaysi sistemada saqlanadi?",
+        "o": [
+          "Har qanday sistemada",
+          "Faqat tinch sistemada",
+          "Faqat bitta jismda",
+          "Yopiq sistemada"
+        ],
+        "a": 3,
+        "e": "Tashqi kuchlar muvozanatda bo‘lishi kerak."
+      },
+      {
+        "q": "Raketa qaysi harakatga misol bo‘ladi?",
+        "o": [
+          "Reaktiv",
+          "Tebranma",
+          "Tekis aylanma",
+          "Xaotik"
+        ],
+        "a": 0,
+        "e": "Bir qismi otilganda qolgan qism qarama-qarshi harakatlanadi."
+      },
+      {
+        "q": "FΔt = Δp ifodasidagi FΔt nima deyiladi?",
+        "o": [
+          "Quvvat",
+          "Kuch impulsi",
+          "Kuch momenti",
+          "Kinetik energiya"
+        ],
+        "a": 1,
+        "e": "U jism impulsining o‘zgarishiga teng."
+      }
+    ],
+    "7": [
+      {
+        "q": "Kinetik energiya formulasi qaysi?",
+        "o": [
+          "Ek = mgh",
+          "Ek = kx²/2",
+          "Ek = mυ²/2",
+          "Ek = mυ"
+        ],
+        "a": 2,
+        "e": "Harakat energiyasi."
+      },
+      {
+        "q": "Massasi 2 kg jism 5 m balandlikda qancha potensial energiyaga ega (g = 10 m/s²)?",
+        "o": [
+          "10 J",
+          "50 J",
+          "20 J",
+          "100 J"
+        ],
+        "a": 3,
+        "e": "Ep = mgh = 2 · 10 · 5 = 100 J."
+      },
+      {
+        "q": "1 W nimaga teng?",
+        "o": [
+          "1 J/s",
+          "1 N·s",
+          "1 J·s",
+          "1 N/m"
+        ],
+        "a": 0,
+        "e": "Quvvat N = A / t."
+      },
+      {
+        "q": "Erkin tushayotgan jismda energiya qanday o‘zgaradi?",
+        "o": [
+          "Kinetik energiya potensialga aylanadi",
+          "Potensial energiya kinetikka aylanadi",
+          "To‘liq energiya ortadi",
+          "Ikkalasi ham kamayadi"
+        ],
+        "a": 1,
+        "e": "Ishqalanish bo‘lmasa Ek + Ep = const."
+      },
+      {
+        "q": "Kuch ko‘chishga perpendikulyar bo‘lsa, uning ishi qancha?",
+        "o": [
+          "Fs",
+          "Fs/2",
+          "0",
+          "2Fs"
+        ],
+        "a": 2,
+        "e": "A = Fs·cos α, cos 90° = 0."
+      }
+    ]
+  }
+}

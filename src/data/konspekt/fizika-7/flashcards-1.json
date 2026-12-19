@@ -1,0 +1,300 @@
+{
+  "1": [
+    [
+      "Sanoq jism",
+      "Harakat qaysi jismga nisbatan kuzatilsa, o‘sha jism. Sanoq sistemasi = sanoq jism + koordinatalar sistemasi + vaqt sanog‘i (soat)."
+    ],
+    [
+      "Harakat nisbiy",
+      "Platformada 1 m/s yurgan odam Yerga nisbatan 10 + 1 = 11 m/s tezlikda harakatlanadi."
+    ],
+    [
+      "Kinematika",
+      "Harakatni uning sababi (kuch, massa)ni hisobga olmay o‘rganadigan bo‘lim."
+    ],
+    [
+      "Moddiy nuqta",
+      "O‘lchami va shakli hisobga olinmaydigan jism. Ilgarilanma harakat — jismning barcha nuqtalari bir xil ko‘chadi."
+    ],
+    [
+      "Trayektoriya",
+      "Harakat chizig‘i; yo‘l s — trayektoriya uzunligi (skalyar); ko‘chish — boshlang‘ich va oxirgi vaziyatni tutashtiruvchi yo‘nalishli kesma (vektor)."
+    ],
+    [
+      "Vektorlar uchburchak yoki parallelogramm qoidasi bilan qo‘shiladi",
+      "4 m va 3 m perpendikulyar ko‘chishlar yig‘indisi 7 m emas, 5 m. Ayirish: boshlari bir nuqtaga qo‘yilib, ikkinchi vektor uchidan birinchisi uchiga vektor o‘tkaziladi."
+    ],
+    [
+      "Sanoq sistemasi",
+      "Sanoq jism, koordinatalar sistemasi va soat."
+    ],
+    [
+      "Ko‘chish",
+      "Boshlang‘ich va oxirgi vaziyatni tutashtiruvchi yo‘nalishli kesma."
+    ],
+    [
+      "Skalyar kattalik",
+      "Faqat son qiymatiga ega: massa, vaqt, yo‘l."
+    ],
+    [
+      "Vektor kattalik",
+      "Son qiymati va yo‘nalishga ega: kuch, tezlik, ko‘chish."
+    ],
+    [
+      "Proyeksiya",
+      "Vektorning o‘qdagi soyasi."
+    ],
+    [
+      "Galaktika",
+      "Yulduzlar tizimi."
+    ]
+  ],
+  "2": [
+    [
+      "Tekis harakat",
+      "Ixtiyoriy teng vaqtlarda bir xil yo‘l bosiladi. Tezlik: υ = s / t; s = υt; t = s / υ."
+    ],
+    [
+      "Birliklar",
+      "1 m/s = 3,6 km/soat (90 km/soat = 25 m/s); 1 km/s = 1000 m/s. Tezlik spidometr bilan o‘lchanadi."
+    ],
+    [
+      "Grafiklar",
+      "Tekis harakatda υ(t) — gorizontal chiziq, uning ostidagi yuza yo‘lga teng; s(t) — koordinata boshidan chiquvchi to‘g‘ri chiziq (tezlik katta bo‘lsa, tikroq)."
+    ],
+    [
+      "Notekis harakat",
+      "Tezlik o‘zgaradi. O‘rtacha tezlik υo‘r = butun yo‘l / butun vaqt. Oniy tezlik — muayyan paytdagi tezlik: υ ≈ Δs / Δt (Δt juda kichik)."
+    ],
+    [
+      "Tekis o‘zgaruvchan harakat",
+      "Teng vaqtlarda tezlik bir xil kattalikka o‘zgaradi."
+    ],
+    [
+      "Tezlanish",
+      "a = (υ − υ0) / t (m/s²; 1 m/s² = 100 sm/s²). Sekinlanuvchan harakatda a < 0."
+    ],
+    [
+      "υ(t) grafigi",
+      "Og‘ma to‘g‘ri chiziq; ostidagi trapetsiya yuzi yo‘lga teng. s(t) grafigi — parabola."
+    ],
+    [
+      "Erkin tushish",
+      "Faqat Yer tortishi ta’siridagi harakat. g ≈ 9,8 m/s² (qutbda 9,83, ekvatorda 9,78; masalalarda 10 deb olinadi), doim pastga yo‘nalgan."
+    ],
+    [
+      "Erkin tushish formulalari",
+      "υ = υ0 + gt; h = υ0t + gt²/2; υ0 = 0 da υ = gt, h = gt²/2."
+    ],
+    [
+      "Yuqoriga tik otilgan jism",
+      "υ = υ0 − gt; eng yuqorida υ = 0; ko‘tarilish vaqti t = υ0/g, balandlik h = υ0²/(2g). Tushish vaqti ko‘tarilish vaqtiga teng, jism otilgan tezlik bilan qaytib tushadi."
+    ]
+  ],
+  "3": [
+    [
+      "Tekis aylanma harakat",
+      "Teng vaqtlarda teng yoylar bosiladi; tezlik miqdori o‘zgarmaydi, yo‘nalishi o‘zgaradi."
+    ],
+    [
+      "Chiziqli tezlik",
+      "υ = Δs / Δt = 2πR / T."
+    ],
+    [
+      "Davr T",
+      "Bir marta aylanish vaqti (s); aylanish chastotasi ν = 1/T (1/s). Bog‘lanish: υ = ωR."
+    ],
+    [
+      "Markazga intilma tezlanish",
+      "a = υ²/R = ω²R, doim aylana markaziga yo‘nalgan."
+    ],
+    [
+      "Burchak tezlik",
+      "ω = Δφ / Δt = 2π / T (rad/s)"
+    ],
+    [
+      "Aylanish chastotasi",
+      "ν = 1/T — vaqt birligidagi aylanishlar soni"
+    ],
+    [
+      "Burilish burchagi",
+      "Δφ = Δs / R, radianda o‘lchanadi"
+    ],
+    [
+      "1 radian necha gradus?",
+      "≈ 57°."
+    ],
+    [
+      "180° necha radian?",
+      "π rad."
+    ],
+    [
+      "Chiziqli va burchak tezlik bog‘lanishi",
+      "υ = ωR"
+    ]
+  ],
+  "4": [
+    [
+      "Dinamika",
+      "Harakat o‘zgarishining kuch va massaga bog‘liqligini o‘rganadi. Asosiy qonunlar — Nyutonning uch qonuni (1687)."
+    ],
+    [
+      "Kuch",
+      "Bir jismning boshqasiga ta’sirini tavsiflovchi va tezlanish beruvchi vektor kattalik; birligi N (1 kN = 1000 N); dinamometr bilan o‘lchanadi."
+    ],
+    [
+      "Teng ta’sir etuvchi kuch",
+      "Bir tomonga yo‘nalgan kuchlar qo‘shiladi (3 + 5 = 8 N), qarama-qarshilari ayriladi (5 − 3 = 2 N). Yig‘indi nol bo‘lsa — muvozanat."
+    ],
+    [
+      "Inersiya",
+      "Boshqa jismlar ta’siri bo‘lmaganda tinch yoki tekis to‘g‘ri chiziqli harakatni saqlash xossasi. Tormozlanish masofasi — to‘xtash davomida bosilgan yo‘l."
+    ],
+    [
+      "Nyutonning I qonuni (inersiya qonuni)",
+      "Jismga kuch ta’sir etmasa yoki kuchlar yig‘indisi nolga teng bo‘lsa, u tinch turadi yoki to‘g‘ri chiziqli tekis harakatlanadi."
+    ],
+    [
+      "Massa",
+      "Inertlik o‘lchovi (kg). Etalon — platina-iridiy silindr. Sistema massasi m = m1 + m2 + … + mn."
+    ],
+    [
+      "Nyutonning II qonuni",
+      "Tezlanish kuchga to‘g‘ri, massaga teskari proporsional: a = F / m, ya’ni F = ma."
+    ],
+    [
+      "Nyutonning III qonuni (aks ta’sir qonuni)",
+      "Ikki jism miqdor jihatdan teng, bir to‘g‘ri chiziq bo‘ylab qarama-qarshi kuchlar bilan ta’sirlashadi: F1 = −F2. Bundan a1 / a2 = m2 / m1."
+    ],
+    [
+      "Markazga intilma kuch",
+      "Fi = mυ²/R. Unga teng va qarama-qarshi — markazdan qochma kuch Fq (aylanayotgan chelakdagi suv to‘kilmaydi)."
+    ],
+    [
+      "Deformatsiya",
+      "Elastik (shakl tiklanadi) va plastik (tiklanmaydi). Elastiklik kuchi tashqi kuchga qarama-qarshi yo‘nalgan."
+    ],
+    [
+      "Guk qonuni (1660)",
+      "Fel = kΔl; Δl = l − l0 — absolyut uzayish; k = Fel / Δl — bikirlik (N/m). Qonun elastiklik chegarasigacha bajariladi."
+    ]
+  ],
+  "5": [
+    [
+      "Butun olam tortishish qonuni",
+      "Ikki jismning tortishish kuchi massalari ko‘paytmasiga to‘g‘ri, masofa kvadratiga teskari proporsional: F = G·m1m2 / r², G = 6,67·10⁻¹¹ N·m²/kg²."
+    ],
+    [
+      "Og‘irlik kuchi",
+      "F = mg — Yerning jismni tortish kuchi; jism ham Yerni xuddi shunday kuch bilan tortadi."
+    ],
+    [
+      "Jism og‘irligi P",
+      "Jismning tayanch yoki osmaga ta’sir kuchi; tinch holatda P = mg. Tayanch aks ta’siri — reaksiya kuchi N."
+    ],
+    [
+      "Yerning sun’iy yo‘ldoshi",
+      "Yer atrofida aylanuvchi raketa yoki kosmik kema."
+    ],
+    [
+      "Kosmik tezliklar",
+      "I — υ = √(gR) ≈ 7,9 km/s (aylana orbita); II ≈ 11,2 km/s (Yer tortishidan chiqish); III ≈ 16,7 km/s (Quyosh tizimidan chiqish)."
+    ],
+    [
+      "Ishqalanish kuchi",
+      "F = μN; μ — ishqalanish koeffitsiyenti."
+    ],
+    [
+      "Vaznsizlik",
+      "Jism og‘irligi nolga teng bo‘lgan holat: a = g da P = 0"
+    ],
+    [
+      "Reaksiya kuchi",
+      "Tayanchning jismga aks ta’siri."
+    ],
+    [
+      "Ikkinchi kosmik tezlik",
+      "≈ 11,2 km/s — Yer tortishidan chiqish tezligi."
+    ]
+  ],
+  "6": [
+    [
+      "Jism impulsi",
+      "p = mυ (kg·m/s), vektor."
+    ],
+    [
+      "Vaqt birligida impuls o‘zgarishi ta’sir etuvchi kuchga teng",
+      "FΔt = Δp (kuch impulsi)."
+    ],
+    [
+      "Yopiq sistema",
+      "Jismlar faqat o‘zaro ta’sirlashadi, tashqi kuchlar muvozanatda."
+    ],
+    [
+      "Impulsning saqlanish qonuni",
+      "Yopiq sistemada impulslar yig‘indisi o‘zgarmaydi: m1υ1 + m2υ2 = m1υ1′ + m2υ2′."
+    ],
+    [
+      "Reaktiv harakat",
+      "Jismdan bir qismi bir tomonga otilganda qolgan qismning qarama-qarshi harakati: 0 = m1υ1′ + m2υ2′ (havo shari, Segner g‘ildiragi)."
+    ],
+    [
+      "Raketa",
+      "Reaktiv kuch bilan harakatlanuvchi uchish tizimi; kosmonavtika asosi."
+    ],
+    [
+      "Impuls birligi",
+      "kg·m/s."
+    ],
+    [
+      "Kuch impulsi",
+      "FΔt — jism impulsining o‘zgarishiga teng."
+    ],
+    [
+      "Yopiq sistemada to‘qnashuvdan keyin impulslar yig‘indisi qanday?",
+      "O‘zgarmaydi."
+    ],
+    [
+      "Reaktiv harakatga misol",
+      "Raketa, havo shari, Segner g‘ildiragi."
+    ]
+  ],
+  "7": [
+    [
+      "Mexanik ish",
+      "A = Fs·cos α (J; 1 kJ = 10³ J, 1 MJ = 10⁶ J)."
+    ],
+    [
+      "Energiya",
+      "Jismning ish bajara olish imkoniyati (J). Turlari: mexanik, issiqlik, elektr, yorug‘lik, yadro, kimyoviy."
+    ],
+    [
+      "Potensial energiya",
+      "Jismlarning o‘zaro vaziyatiga bog‘liq energiya: Ep = mgh; deformatsiyalangan prujina Ep = kx²/2."
+    ],
+    [
+      "Kinetik energiya",
+      "Harakat energiyasi: Ek = mυ²/2. Ish kinetik energiya o‘zgarishiga teng: A = Ek2 − Ek1."
+    ],
+    [
+      "Mexanik energiyaning saqlanish qonuni",
+      "Yopiq sistemada ishqalanish bo‘lmasa Ek + Ep = const (tushayotgan jismda Ep → Ek, otilganda aksincha)."
+    ],
+    [
+      "Quvvat",
+      "N = A / t (W; 1 W = 1 J/s; J. Uatt sharafiga). A = Nt; energiya birligi vatt-sekund (W·s), kVt·soat."
+    ],
+    [
+      "FIK",
+      "η = Afoydali / Asarflangan · 100%."
+    ],
+    [
+      "Absolyut xatolik",
+      "O‘lchangan qiymatning o‘rtachadan farqi."
+    ],
+    [
+      "Deformatsiyalangan prujina energiyasi",
+      "Ep = kx²/2"
+    ]
+  ]
+}

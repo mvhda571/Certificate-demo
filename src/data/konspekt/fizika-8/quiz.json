@@ -1,0 +1,346 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Elementar zaryad qancha?",
+        "o": [
+          "9·10⁹ C",
+          "6,02·10²³ C",
+          "1 C",
+          "1,6·10⁻¹⁹ C"
+        ],
+        "a": 3,
+        "e": "Har qanday zaryad unga karrali."
+      },
+      {
+        "q": "Zaryadlar orasidagi masofa 3 marta ortsa, Kulon kuchi qanday o‘zgaradi?",
+        "o": [
+          "9 marta kamayadi",
+          "3 marta kamayadi",
+          "9 marta ortadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 0,
+        "e": "Kuch masofa kvadratiga teskari proporsional."
+      },
+      {
+        "q": "Zaryad kattaligini qaysi asbob ko‘rsatadi?",
+        "o": [
+          "Ampermetr",
+          "Elektrometr",
+          "Barometr",
+          "Reostat"
+        ],
+        "a": 1,
+        "e": "Elektroskop faqat zaryad borligini bildiradi."
+      },
+      {
+        "q": "Elektr sig‘imi formulasi qaysi?",
+        "o": [
+          "C = U / q",
+          "C = q · U",
+          "C = q / U",
+          "C = F / q"
+        ],
+        "a": 2,
+        "e": "Birligi — farad (F)."
+      },
+      {
+        "q": "Kuchlanganlik chiziqlari qanday yo‘nalgan?",
+        "o": [
+          "Manfiy zaryaddan musbatga",
+          "Berk aylana bo‘ylab",
+          "Tartibsiz",
+          "Musbat zaryaddan manfiyga"
+        ],
+        "a": 3,
+        "e": "Ular musbat zaryaddan chiqib, manfiyga kiradi."
+      }
+    ],
+    "2": [
+      {
+        "q": "Om qonuni (zanjir qismi uchun) qaysi?",
+        "o": [
+          "I = U / R",
+          "I = U · R",
+          "I = R / U",
+          "I = q · t"
+        ],
+        "a": 0,
+        "e": "Tok kuchi kuchlanishga to‘g‘ri, qarshilikka teskari proporsional."
+      },
+      {
+        "q": "R₁ = 4 Ω va R₂ = 6 Ω ketma-ket ulansa, umumiy qarshilik qancha?",
+        "o": [
+          "2,4 Ω",
+          "10 Ω",
+          "24 Ω",
+          "2 Ω"
+        ],
+        "a": 1,
+        "e": "R = R₁ + R₂ = 10 Ω."
+      },
+      {
+        "q": "Ikkita 6 Ω li qarshilik parallel ulansa, umumiy qarshilik qancha?",
+        "o": [
+          "12 Ω",
+          "6 Ω",
+          "3 Ω",
+          "36 Ω"
+        ],
+        "a": 2,
+        "e": "Teng qarshiliklarda R/2 = 3 Ω."
+      },
+      {
+        "q": "Voltmetr zanjirga qanday ulanadi?",
+        "o": [
+          "Iste’molchiga ketma-ket",
+          "Faqat kalitga ketma-ket",
+          "Zanjirga ulanmaydi",
+          "Iste’molchiga parallel"
+        ],
+        "a": 3,
+        "e": "Ampermetr esa ketma-ket ulanadi."
+      },
+      {
+        "q": "Metallarda tokni nima hosil qiladi?",
+        "o": [
+          "Erkin elektronlar",
+          "Musbat ionlar",
+          "Manfiy ionlar",
+          "Neytronlar"
+        ],
+        "a": 0,
+        "e": "Ionlar kristall panjara tugunlarida tebranadi."
+      }
+    ],
+    "3": [
+      {
+        "q": "Joul–Lens qonuni qaysi?",
+        "o": [
+          "Q = IRt",
+          "Q = I²Rt",
+          "Q = cmΔt",
+          "Q = U/R"
+        ],
+        "a": 1,
+        "e": "O‘tkazgichdan ajralgan issiqlik miqdori."
+      },
+      {
+        "q": "220 V kuchlanishda 2 A tok o‘tayotgan asbobning quvvati qancha?",
+        "o": [
+          "110 W",
+          "222 W",
+          "440 W",
+          "880 W"
+        ],
+        "a": 2,
+        "e": "P = UI = 220 · 2 = 440 W."
+      },
+      {
+        "q": "1 kVt·soat necha joulga teng?",
+        "o": [
+          "3,6·10³ J",
+          "1000 J",
+          "36 J",
+          "3,6·10⁶ J"
+        ],
+        "a": 3,
+        "e": "1000 W · 3600 s."
+      },
+      {
+        "q": "Xonadonda elektr asboblar qanday ulanadi?",
+        "o": [
+          "Parallel",
+          "Ketma-ket",
+          "Faqat juft-juft ketma-ket",
+          "Saqlagichsiz ketma-ket"
+        ],
+        "a": 0,
+        "e": "Parallel ulashda har biri mustaqil ishlaydi."
+      },
+      {
+        "q": "Cho‘g‘lanma lampa tolasi nimadan yasaladi?",
+        "o": [
+          "Misdan",
+          "Volframdan",
+          "Alyuminiydan",
+          "Rezinadan"
+        ],
+        "a": 1,
+        "e": "Qizdirgichlarda esa nixrom ishlatiladi."
+      }
+    ],
+    "4": [
+      {
+        "q": "Elektroliz nima?",
+        "o": [
+          "Gazning ionlashishi",
+          "Metallning erishi",
+          "Elektrolitdan tok o‘tganda elektrodlarda modda ajralishi",
+          "Elektronning vakuumga chiqishi"
+        ],
+        "a": 2,
+        "e": "Faradey qonunlari bilan tavsiflanadi."
+      },
+      {
+        "q": "Faradeyning I qonuni qaysi?",
+        "o": [
+          "m = k / It",
+          "m = UIt",
+          "m = ρV",
+          "m = kIt"
+        ],
+        "a": 3,
+        "e": "m = kq va q = It."
+      },
+      {
+        "q": "Musbat ionlar qaysi elektrodga harakatlanadi?",
+        "o": [
+          "Katodga",
+          "Anodga",
+          "Ikkalasiga ham",
+          "Harakatlanmaydi"
+        ],
+        "a": 0,
+        "e": "Katod manfiy zaryadlangan."
+      },
+      {
+        "q": "Chaqmoq mustaqil razryadning qaysi turi?",
+        "o": [
+          "Yoy",
+          "Uchqun",
+          "Toj",
+          "Miltillama"
+        ],
+        "a": 1,
+        "e": "Yoy razryadi payvandlashda ishlatiladi."
+      },
+      {
+        "q": "Sirtni nikel yoki xrom bilan qoplash nima deyiladi?",
+        "o": [
+          "Galvanoplastika",
+          "Rafinirlash",
+          "Galvanostegiya",
+          "Rekombinatsiya"
+        ],
+        "a": 2,
+        "e": "Galvanoplastikada metall nusxa olinadi."
+      }
+    ],
+    "5": [
+      {
+        "q": "Magnit maydon kuch chiziqlari (magnit tashqarisida) qanday yo‘nalgan?",
+        "o": [
+          "S dan N ga",
+          "Faqat yuqoriga",
+          "Yo‘nalishi yo‘q",
+          "N dan S ga"
+        ],
+        "a": 3,
+        "e": "Kuch chiziqlari berk."
+      },
+      {
+        "q": "Tokli o‘tkazgich atrofida magnit maydon borligini kim ko‘rsatgan?",
+        "o": [
+          "Ersted",
+          "Faradey",
+          "Kulon",
+          "Guk"
+        ],
+        "a": 0,
+        "e": "Yo‘nalishi parma qoidasi bilan topiladi."
+      },
+      {
+        "q": "Magnit maydonda tokli o‘tkazgichga ta’sir etuvchi kuch yo‘nalishi qaysi qoida bilan topiladi?",
+        "o": [
+          "Parma qoidasi",
+          "Chap qo‘l qoidasi",
+          "Momentlar qoidasi",
+          "Parallelogramm qoidasi"
+        ],
+        "a": 1,
+        "e": "Parma qoidasi maydon yo‘nalishini topadi."
+      },
+      {
+        "q": "Elektromagnitning tortish kuchini qanday oshirish mumkin?",
+        "o": [
+          "Tokni uzib",
+          "O‘ramlar sonini kamaytirib",
+          "Tok kuchini oshirib",
+          "Temir o‘zakni olib tashlab"
+        ],
+        "a": 2,
+        "e": "Kuch tok va o‘ramlar soniga proporsional."
+      },
+      {
+        "q": "O‘zgarmas tok dvigatelida kollektor nima qiladi?",
+        "o": [
+          "Kuchlanishni oshiradi",
+          "Zaryad to‘playdi",
+          "Magnitni sovitadi",
+          "Tok yo‘nalishini almashtirib turadi"
+        ],
+        "a": 3,
+        "e": "Shunda ramka to‘xtovsiz aylanadi."
+      }
+    ],
+    "6": [
+      {
+        "q": "Elektromagnit induksiyani kim kashf etgan?",
+        "o": [
+          "Faradey",
+          "Nyuton",
+          "Om",
+          "Volta"
+        ],
+        "a": 0,
+        "e": "1831-yilda."
+      },
+      {
+        "q": "O‘zbekiston tarmog‘ida o‘zgaruvchan tok chastotasi qancha?",
+        "o": [
+          "60 Hz",
+          "50 Hz",
+          "220 Hz",
+          "100 Hz"
+        ],
+        "a": 1,
+        "e": "Kuchlanish 220 V."
+      },
+      {
+        "q": "Transformatorda N₁ = 1000, N₂ = 100 bo‘lsa, k qancha?",
+        "o": [
+          "0,1",
+          "100",
+          "10",
+          "900"
+        ],
+        "a": 2,
+        "e": "k = N₁/N₂ = 10, pasaytiruvchi."
+      },
+      {
+        "q": "Elektr energiyani uzoqqa uzatishda kuchlanish nega oshiriladi?",
+        "o": [
+          "Tok kuchini oshirish uchun",
+          "Chastotani o‘zgartirish uchun",
+          "Simlarni qizdirish uchun",
+          "Simlardagi issiqlik isrofini kamaytirish uchun"
+        ],
+        "a": 3,
+        "e": "Tok kamayadi, I²R ham kamayadi."
+      },
+      {
+        "q": "Generator qanday energiya aylanishini bajaradi?",
+        "o": [
+          "Mexanik energiyani elektr energiyaga",
+          "Elektr energiyani mexanik energiyaga",
+          "Issiqlikni yorug‘likka",
+          "Yorug‘likni tovushga"
+        ],
+        "a": 0,
+        "e": "Dvigatelda esa aksincha."
+      }
+    ]
+  }
+}

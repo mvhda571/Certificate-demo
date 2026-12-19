@@ -15,6 +15,7 @@ const subjects = [
   { id: 'ona-tili', title: 'Ona tili', color: '#8b5cf6', total: countLessons(uzbekCurriculum, grade => findKonspektCourse(grade, null, 'ona-tili')) + konspektTotal('ona-tili') },
   { id: 'adabiyot', title: 'Adabiyot', color: '#f43f5e', total: countLessons(literatureCurriculum, grade => findKonspektCourse(grade, null, 'adabiyot')) + konspektTotal('adabiyot') },
   { id: 'tarix', title: 'Tarix', color: '#f97316', total: historyTotal },
+  { id: 'fizika', title: 'Fizika', color: '#0ea5e9', total: konspektTotal('fizika') },
 ]
 
 function SubjectPieChart({ title, color, completed, total }) {
