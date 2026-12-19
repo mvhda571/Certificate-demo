@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /api/
+Sitemap: https://certificate-demoo.netlify.app/sitemap.xml

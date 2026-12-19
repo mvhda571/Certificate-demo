@@ -6,6 +6,12 @@ import adabiyot_6 from '../../src/data/konspekt/adabiyot-6/quiz.json' with { typ
 import adabiyot_7 from '../../src/data/konspekt/adabiyot-7/quiz.json' with { type: 'json' };
 import adabiyot_8 from '../../src/data/konspekt/adabiyot-8/quiz.json' with { type: 'json' };
 import adabiyot_9 from '../../src/data/konspekt/adabiyot-9/quiz.json' with { type: 'json' };
+import fizika_10 from '../../src/data/konspekt/fizika-10/quiz.json' with { type: 'json' };
+import fizika_11 from '../../src/data/konspekt/fizika-11/quiz.json' with { type: 'json' };
+import fizika_6 from '../../src/data/konspekt/fizika-6/quiz.json' with { type: 'json' };
+import fizika_7 from '../../src/data/konspekt/fizika-7/quiz.json' with { type: 'json' };
+import fizika_8 from '../../src/data/konspekt/fizika-8/quiz.json' with { type: 'json' };
+import fizika_9 from '../../src/data/konspekt/fizika-9/quiz.json' with { type: 'json' };
 import jahon_10 from '../../src/data/konspekt/jahon-10/quiz.json' with { type: 'json' };
 import jahon_11 from '../../src/data/konspekt/jahon-11/quiz.json' with { type: 'json' };
 import jahon_7 from '../../src/data/konspekt/jahon-7/quiz.json' with { type: 'json' };
@@ -28,12 +34,13 @@ import tarix_6 from '../../src/data/konspekt/tarix-6/quiz.json' with { type: 'js
 // Bot testlari uchun savollar banki: sayt ma'lumotlaridan olinadi va bitta formatga keltiriladi.
 // { id, subject, question, options[], correct (0-based), explanation, image? }. Yangi savol yaratilmaydi.
 
-export const SUBJECTS = ['math', 'ona-tili', 'adabiyot', 'tarix'];
+export const SUBJECTS = ['math', 'ona-tili', 'adabiyot', 'tarix', 'fizika'];
 
 // Konspekt kurslari (faqat o'zbekcha asl fayllar) qaysi fanga tegishli.
 const KONSPEKT = [
   ['adabiyot-10', adabiyot_10], ['adabiyot-11', adabiyot_11], ['adabiyot-5', adabiyot_5], ['adabiyot-6', adabiyot_6],
   ['adabiyot-7', adabiyot_7], ['adabiyot-8', adabiyot_8], ['adabiyot-9', adabiyot_9],
+  ['fizika-10', fizika_10], ['fizika-11', fizika_11], ['fizika-6', fizika_6], ['fizika-7', fizika_7], ['fizika-8', fizika_8], ['fizika-9', fizika_9],
   ['jahon-10', jahon_10], ['jahon-11', jahon_11], ['jahon-7', jahon_7], ['jahon-8', jahon_8], ['jahon-9', jahon_9],
   ['ona-tili-10', ona_tili_10], ['ona-tili-11', ona_tili_11], ['ona-tili-5', ona_tili_5], ['ona-tili-6', ona_tili_6],
   ['ona-tili-7', ona_tili_7], ['ona-tili-8', ona_tili_8], ['ona-tili-9', ona_tili_9],
@@ -41,7 +48,7 @@ const KONSPEKT = [
   ['ozbekiston-8', ozbekiston_8], ['ozbekiston-9', ozbekiston_9], ['tarix-6', tarix_6],
 ];
 
-const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : 'tarix');
+const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : 'tarix');
 
 const valid = (q) => q.question.trim() && q.options.length >= 2 && q.options.length <= 6
   && q.options.every((option) => String(option).trim()) && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
@@ -107,12 +114,9 @@ function seeded(text) {
   };
 }
 
-// Kunlik test: har fandan bittadan + bitta qo'shimcha (rasmsiz savollar), jami 5 ta.
+// Kunlik test: har fandan bittadan (rasmsiz savollar), jami 5 ta.
 export function dailyQuestions(day) {
   const random = seeded(`daily:${day}`);
   const textOnly = (subject) => (BY_SUBJECT[subject] || []).filter((q) => !q.image);
-  const picked = SUBJECTS.map((subject) => shuffle(textOnly(subject), random)[0]);
-  const extraSubject = SUBJECTS[Math.floor(random() * SUBJECTS.length)];
-  picked.push(shuffle(textOnly(extraSubject).filter((q) => !picked.includes(q)), random)[0]);
-  return picked.filter(Boolean);
+  return SUBJECTS.map((subject) => shuffle(textOnly(subject), random)[0]).filter(Boolean);
 }

@@ -82,7 +82,7 @@ function App() {
     document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', darkMode ? 'only dark' : 'only light')
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', darkMode ? '#020617' : '#F8FAFC')
   }, [darkMode])
-  useEffect(() => { i18n.changeLanguage(language) }, [language])
+  useEffect(() => { i18n.changeLanguage(language); document.documentElement.lang = language }, [language])
   useEffect(() => {
     if (authStatus !== 'ready') return
     if (isAuthenticated) localStorage.setItem(SESSION_HINT, '1')

@@ -154,7 +154,8 @@ export async function openTestMenu(ctx) {
   const keyboard = new InlineKeyboard()
     .text(ctx.tr('dailyButton'), 'qd').row()
     .text(ctx.tr('subject_math'), 'qs:math').text(ctx.tr('subject_ona-tili'), 'qs:ona-tili').row()
-    .text(ctx.tr('subject_adabiyot'), 'qs:adabiyot').text(ctx.tr('subject_tarix'), 'qs:tarix').row();
+    .text(ctx.tr('subject_adabiyot'), 'qs:adabiyot').text(ctx.tr('subject_tarix'), 'qs:tarix').row()
+    .text(ctx.tr('subject_fizika'), 'qs:fizika').row();
   if (total) keyboard.text(ctx.tr('mistakesButton', { count: total }), 'qm');
   return ctx.reply(ctx.tr('testMenu'), { reply_markup: keyboard });
 }
