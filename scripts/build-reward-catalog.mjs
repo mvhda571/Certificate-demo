@@ -23,7 +23,7 @@ try {
     load('/src/data/konspekt/index.js'),
     load('/src/data/curriculum.js'),
     load('/src/data/historyCurriculum.js'),
-    load('/src/utils/examGenerator.js'),
+    load('/src/data/examSubjects.js'),
   ]);
   const [math, uzbek, literature, mathMock] = await Promise.all([
     load('/src/data/mathCurriculum.json'),

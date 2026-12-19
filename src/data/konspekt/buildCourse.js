@@ -27,8 +27,15 @@ function parseSections(body) {
 
 const toQuestion = ({ q, o, a, e, t }) => ({ text: q, options: o, answer: a, explanation: e, topicId: t })
 
-export function buildCourse({ files, quiz, exams, flashcards, midtermLastTopic, lang = 'uz' }) {
+export function examInfo(midtermLastTopic, count, lang = 'uz') {
   const text = EXAM_TEXT[lang] || EXAM_TEXT.uz
+  return {
+    midterm: { title: text.midterm, scope: text.midtermScope(midtermLastTopic), lastTopic: midtermLastTopic },
+    final: { title: text.final, scope: text.finalScope(count), lastTopic: count },
+  }
+}
+
+export function buildCourse({ files, quiz, exams, flashcards, midtermLastTopic, lang = 'uz' }) {
   const topics = Object.entries(files)
     .map(([path, raw]) => {
       const { meta, body } = parseFrontmatter(raw)
@@ -47,9 +54,10 @@ export function buildCourse({ files, quiz, exams, flashcards, midtermLastTopic, 
     })
     .sort((a, b) => a.id - b.id)
 
+  const { midterm, final } = examInfo(midtermLastTopic, topics.length, lang)
   return {
     topics,
-    midterm: { title: text.midterm, scope: text.midtermScope(midtermLastTopic), lastTopic: midtermLastTopic, questions: exams.midterm.map(toQuestion) },
-    final: { title: text.final, scope: text.finalScope(topics.length), lastTopic: topics.length, questions: exams.final.map(toQuestion) },
+    midterm: { ...midterm, questions: exams.midterm.map(toQuestion) },
+    final: { ...final, questions: exams.final.map(toQuestion) },
   }
 }

@@ -6,7 +6,7 @@ import { isCardDue } from '../utils/cardSchedule'
 
 /**
  * Sidebar va BottomNav'dagi "bugun takrorlanadigan kartalar soni" belgisi uchun.
- * Kurslar ma'lumoti juda katta (bir necha MB), shuning uchun u asosiy JS faylga kirmaydi:
+ * Mavzular ro'yxati asosiy JS faylga kirmaydi:
  * o'quvchi kamida bitta mavzuni tugatgan bo'lsa, import() bilan fon rejimida yuklanadi.
  * Yuklanguncha faqat test xatolari kartalari sanaladi.
  */

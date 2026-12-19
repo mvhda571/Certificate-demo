@@ -23,6 +23,9 @@ const apiRoutes = {
   '/api/auth/rewards': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/feedback': { handle: handleAuthRequest, methods: ['GET', 'POST'] },
+  '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },
+  '/api/content/curriculum': { handle: handleContentRequest, methods: ['GET'] },
+  '/api/content/exam': { handle: handleContentRequest, methods: ['GET'] },
   '/api/tests/mock': { handle: handleContentRequest, methods: ['GET'] },
   '/api/tests/mock/submit': { handle: handleContentRequest, methods: ['POST'] },
   '/api/reports': { handle: handleContentRequest, methods: ['POST'] },
@@ -121,7 +124,7 @@ export default defineConfig(({ mode }) => {
       react(),
       apiPlugin(),
       // Ilovani o'rnatish mumkin qiladi va konspekt/flashcard JS bundle'i, statik fayllar hamda avval ko'rilgan
-      // rasm/PDF'larni keshlab, internet yo'q joyda ham ochilishini ta'minlaydi. /api/* hech qachon keshlanmaydi.
+      // rasm/PDF'larni keshlab, internet yo'q joyda ham ochilishini ta'minlaydi. /api/* keshlanmaydi (ochilgan darslar — /api/content/* bundan mustasno).
       VitePWA({
         registerType: 'autoUpdate',
         injectRegister: false, // src/main.jsx o'zi registerSW() chaqiradi
@@ -144,15 +147,18 @@ export default defineConfig(({ mode }) => {
           ],
         },
         workbox: {
-          // index.html + JS/CSS/shrift fayllari oldindan keshlanadi (konspekt matni va flashcardlar build vaqtida
-          // shu JS ichiga qo'shilgani uchun ular ham avtomatik offline ishlaydi).
+          // index.html + JS/CSS/shrift fayllari oldindan keshlanadi; darslar esa birinchi ochilganda (pastda).
           globPatterns: ['**/*.{js,css,html,woff,woff2,ttf}'],
-          // Asosiy JS bundle konspekt matnlari tufayli katta (~7 MB); standart 2 MB chegarasini oshiramiz.
-          maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
           navigateFallback: '/index.html',
           // PDF va boshqa fayllar (nuqtali yo'llar) index.html bilan almashtirilmasin: telefonda PDF ochish/yuklash buzilardi.
           navigateFallbackDenylist: [/^\/api\//, /\/[^/?]+\.[^/?]+$/],
           runtimeCaching: [
+            {
+              // Bir marta ochilgan darslar offline ham ishlaydi; internet bor bo'lsa har doim serverdan (obuna tekshiriladi).
+              urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/api/content/'),
+              handler: 'NetworkFirst',
+              options: { cacheName: 'lesson-cache', expiration: { maxEntries: 60, maxAgeSeconds: 60 * 60 * 24 * 30 }, cacheableResponse: { statuses: [200] } },
+            },
             {
               urlPattern: ({ url }) => url.pathname.startsWith('/api/'),
               handler: 'NetworkOnly',

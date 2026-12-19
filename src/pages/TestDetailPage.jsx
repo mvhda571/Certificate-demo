@@ -1,7 +1,9 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { HiArrowLeft, HiRefresh } from 'react-icons/hi'
-import { examSubjects, generateExam } from '../utils/examGenerator'
+import { examSubjects } from '../data/examSubjects'
+import { ContentStatus } from '../components/ContentStatus'
+import { fetchJson } from '../utils/fetchJson'
 import { useTestStore } from '../store/useTestStore'
 import { ExamProctorModals, useExamProctor } from '../hooks/useExamProctor'
 import { wrongAnswers } from '../store/useMistakesStore'
@@ -15,10 +17,20 @@ export function TestDetailPage() {
   const proctor = useExamProctor(() => navigate('/tests', { replace: true }))
   const { askStart } = proctor
   const { id } = useParams(); const subject = examSubjects.find(item => item.id === id)
-  const [attemptKey, setAttemptKey] = useState(0); const questions = useMemo(() => { void attemptKey; return generateExam(id) }, [id, attemptKey])
+  const [attemptKey, setAttemptKey] = useState(0); const [exam, setExam] = useState({})
   const [answers, setAnswers] = useState({}); const [result, setResult] = useState(null); const completeTest = useTestStore(state => state.completeTest)
   useEffect(() => { askStart() }, [askStart])
+  useEffect(() => {
+    let alive = true
+    fetchJson(`/api/content/exam?subject=${encodeURIComponent(id)}`).then(
+      data => { if (alive) setExam({ attemptKey, questions: data.questions }) },
+      failure => { if (alive) setExam({ attemptKey, error: failure.message }) },
+    )
+    return () => { alive = false }
+  }, [id, attemptKey])
   if (!subject) return <Navigate to="/tests" replace/>
+  const { questions, error } = exam.attemptKey === attemptKey ? exam : {}
+  if (!questions) return <><ExamProctorModals proctor={proctor}/><ContentStatus error={error} retry={() => setAttemptKey(value => value + 1)}/></>
   const retake = () => proctor.askStart(() => { setAnswers({}); setResult(null); setAttemptKey(value => value + 1) })
   const submit = () => { const correct=questions.filter((q,index)=>answers[index]===q.answer).length; const errors=wrongAnswers(questions,answers).map(q=>({...q,front:q.text,back:q.options[q.answer]})); const percent=Math.round(correct/questions.length*100); setResult({correct,percent}); void proctor.finishExam(); completeTest({id:Date.now(),testId:id,type:'mock',title:`${subject.title} Mock Exam`,score:correct,total:questions.length,percent,certificateLevel:certificateGrade(percent),questions,errors}) }
   return <div className="space-y-6"><ExamProctorModals proctor={proctor}/><div className="flex flex-wrap items-center justify-between gap-3"><Link to="/tests" className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft/> Testlarga qaytish</Link><button onClick={retake} className="btn-secondary"><HiRefresh/> Yangi variant</button></div><section className="hero-panel"><p className="eyebrow">{subject.title}</p><h1 className="page-title">Milliy Sertifikat sinov testi</h1><p className="mt-2 text-sm text-slate-500">20 savol: 4 ta oson, 10 ta o‘rta, 6 ta qiyin.</p></section>

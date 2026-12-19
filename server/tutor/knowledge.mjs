@@ -9,7 +9,7 @@ const notesRootCandidates = [
   fileURLToPath(new URL('../../src/data/konspekt', import.meta.url)),
   path.resolve(process.env.LAMBDA_TASK_ROOT || '/var/task', 'src', 'data', 'konspekt'),
 ];
-const notesRoot = notesRootCandidates.find((candidate) => existsSync(candidate)) || notesRootCandidates[0];
+export const notesRoot = notesRootCandidates.find((candidate) => existsSync(candidate)) || notesRootCandidates[0];
 // Aloqasiz savollarga (salomlashish, IELTS narxi va h.k.) konspekt biriktirilmasligi uchun.
 const MIN_SCORE = 0.2;
 // So'rovda bitta ma'noli so'z bo'lsa, tasodifiy moslik ehtimoli yuqori — chegara qattiqroq.

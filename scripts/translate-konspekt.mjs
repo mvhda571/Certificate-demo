@@ -7,7 +7,7 @@
 //       — o'zbekcha kursni bitta bundle faylga yozadi (tarjimon shu faylni tarjima qiladi).
 //   node scripts/translate-konspekt.mjs apply <kurs> <til> <bundle-fayli>
 //       — tarjima qilingan bundle'ni src/data/konspekt/<kurs>/<til>/ ga yozadi
-//         (*.md, quiz.json, exams.json, flashcards.json, index.js) va tekshiradi.
+//         (*.md, quiz.json, exams.json, flashcards.json) va tekshiradi.
 //   node scripts/translate-konspekt.mjs check [<kurs> [<til>]]
 //       — mavjud tarjimalarni o'zbekcha manba bilan solishtiradi.
 //
@@ -187,15 +187,6 @@ function writeTranslation(course, lang, data) {
   writeFileSync(join(dir, 'quiz.json'), `{"topics": ${groupLines(data.quiz.topics)}}\n`);
   writeFileSync(join(dir, 'exams.json'), `${groupLines(data.exams)}\n`);
   writeFileSync(join(dir, 'flashcards.json'), `${groupLines(data.flashcards)}\n`);
-  writeFileSync(join(dir, 'index.js'), `// ${course}: ${LANG_NAMES[lang]} — konspektlar, testlar va flesh-kartalar (scripts/translate-konspekt.mjs).
-import quiz from './quiz.json'
-import exams from './exams.json'
-import flashcards from './flashcards.json'
-
-const files = import.meta.glob('./*.md', { query: '?raw', import: 'default', eager: true })
-
-export default { files, quiz, exams, flashcards }
-`);
 }
 
 function report(label, { errors, warnings }) {

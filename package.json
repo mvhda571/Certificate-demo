@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build-reward-catalog.mjs && vite build",
+    "build": "node scripts/build-konspekt-manifest.mjs && node scripts/build-reward-catalog.mjs && vite build",
     "lint": "eslint .",
     "test": "node --test",
     "db:migrate": "node scripts/db-migrate.mjs",

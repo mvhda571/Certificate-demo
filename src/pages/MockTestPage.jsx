@@ -5,7 +5,8 @@ import { useUserStore } from '../store/useUserStore'
 import { apiErrorText } from '../utils/apiErrors'
 import { Link } from 'react-router-dom'
 import { HiArrowRight } from 'react-icons/hi'
-import { examSubjects } from '../utils/examGenerator'
+import { examSubjects } from '../data/examSubjects'
+import { fetchJson } from '../utils/fetchJson'
 import { ExamProctorModals, useExamProctor } from '../hooks/useExamProctor'
 import { ShareResultButtons } from '../components/ShareResultButtons'
 import { ReportQuestionButton } from '../components/ReportQuestionButton'
@@ -18,12 +19,6 @@ const durationForQuestionCount = count => {
 }
 // Savollar va to'g'ri javoblar bundle'da yo'q: savollar /api/tests/mock dan (obuna serverda tekshiriladi),
 // natija esa topshirilgandan keyin serverdan keladi.
-const fetchJson = async (url, init) => {
-  const response = await fetch(url, { credentials: 'same-origin', ...init })
-  const data = await response.json().catch(() => ({}))
-  if (!response.ok) throw new Error(data.error || 'internal_error')
-  return data
-}
 const certificateLevel = percent => {
   if (percent >= 86) return { grade: percent >= 93 ? 'A+' : 'A', label: 'Maksimal natija', tone: 'from-emerald-500 to-teal-600' }
   if (percent >= 70) return { grade: percent >= 78 ? 'B+' : 'B', label: 'Yaxshi natija', tone: 'from-blue-500 to-indigo-600' }

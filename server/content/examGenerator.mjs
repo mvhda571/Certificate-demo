@@ -1,15 +1,11 @@
-import { courseSubject, konspektCourses } from '../data/konspekt'
-import math from '../data/mathCurriculum.json'
-import uzbek from '../data/uzbekCurriculum.json'
-import literature from '../data/literatureCurriculum.json'
+import math from '../../src/data/mathCurriculum.json' with { type: 'json' };
+import uzbek from '../../src/data/uzbekCurriculum.json' with { type: 'json' };
+import literature from '../../src/data/literatureCurriculum.json' with { type: 'json' };
+import { courseSubject, konspektCourses } from '../../src/data/konspekt/index.js';
+import { loadCourse } from './lessons.mjs';
 
-export const examSubjects = [
-  { id: 'tarix', title: 'Tarix', color: 'orange' },
-  { id: 'matematika', title: 'Matematika', color: 'blue' },
-  { id: 'ona-tili', title: 'Ona tili', color: 'violet' },
-  { id: 'adabiyot', title: 'Adabiyot', color: 'rose' },
-  { id: 'fizika', title: 'Fizika', color: 'sky' },
-]
+// Platforma mock testi: savollar serverda tuziladi, o'quv dasturi matni brauzerga to'liq yuborilmaydi.
+export const curricula = { matematika: math, 'ona-tili': uzbek, adabiyot: literature };
 
 const shuffle = values => {
   const result = [...values]
@@ -23,8 +19,8 @@ const shuffle = values => {
 const jsonLessons = data => Object.entries(data).flatMap(([grade, value]) => (value.lessons || []).map(lesson => ({ ...lesson, grade })))
 
 // Tarix va fizika testi 6–11-sinf konspekt kurslaridagi tayyor savollardan tuziladi.
-const konspektQuestions = subject => Object.values(konspektCourses).filter(entry => courseSubject(entry) === subject).flatMap(({ grade, title, course }) =>
-  course.topics.flatMap(topic => topic.quiz.map(question => ({ ...question, grade, topic: `${title}: ${topic.title}` }))))
+const konspektQuestions = subject => Object.values(konspektCourses).filter(entry => courseSubject(entry) === subject).flatMap((entry) =>
+  loadCourse(entry).topics.flatMap(topic => topic.quiz.map(question => ({ ...question, grade: entry.grade, topic: `${entry.title}: ${topic.title}` }))))
 
 const pools = {
   matematika: jsonLessons(math),

@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react'
 import { HiCheck, HiRefresh, HiSparkles } from 'react-icons/hi'
 import { useAcademyStore } from '../store/academyStore'
+import { ContentStatus } from '../components/ContentStatus'
 import { isCardDue, useFlashcardDeck } from '../hooks/useFlashcardDeck'
 
 export function FlashcardsPage() {
-  const { allCards, cardSchedule, dueCards, nextDueInDays } = useFlashcardDeck({ localized: true })
+  const { loading, error, retry, allCards, cardSchedule, dueCards, nextDueInDays } = useFlashcardDeck()
   const {flashcardStatus,setFlashcardStatus}=useAcademyStore(); const [batchIds,setBatchIds]=useState([]); const [round,setRound]=useState({}); const [index,setIndex]=useState(0); const [flipped,setFlipped]=useState(false)
   // "Bilaman" deb belgilangan karta butunlay chetlanmaydi — rejalashtirilgan
   // sanasi (dueAt) kelganda takrorlash to'plamiga qaytadi (spaced repetition).
@@ -12,6 +13,7 @@ export function FlashcardsPage() {
   const activeIds=batchIds.length?batchIds:initialIds; const batch=activeIds.map(id=>allCards.find(card=>card.id===id)).filter(Boolean); const card=batch[index]
   // Joriy to'plam birinchi javobdayoq muzlatiladi: aks holda "Bilaman" bosilgan karta to'plamdan chiqib ketib, hisob 0 ga qaytadi.
   const answer=status=>{if(!batchIds.length)setBatchIds(activeIds);setFlashcardStatus(card.id,status);const nextRound={...round,[card.id]:status};const finished=batch.every(item=>nextRound[item.id]);if(!finished){const nextIndex=batch.findIndex((item,position)=>position>index&&!nextRound[item.id]);setRound(nextRound);setIndex(nextIndex===-1?batch.findIndex(item=>!nextRound[item.id]):nextIndex);setFlipped(false);return}const reviewIds=batch.filter(item=>nextRound[item.id]==='review').map(item=>item.id);if(reviewIds.length){setBatchIds(reviewIds);setRound({});setIndex(0);setFlipped(false);return}const remaining=allCards.filter(item=>!activeIds.includes(item.id)&&isCardDue(cardSchedule[item.id]));const next=[...remaining.filter(item=>flashcardStatus[item.id]==='review'),...remaining.filter(item=>!flashcardStatus[item.id]),...remaining.filter(item=>flashcardStatus[item.id]==='known')].slice(0,20).map(item=>item.id);setBatchIds(next);setRound({});setIndex(0);setFlipped(false)}
+  if(loading)return <ContentStatus error={error} retry={retry}/>
   if(!allCards.length)return <div className="card-panel p-12 text-center"><HiSparkles className="mx-auto h-10 w-10 text-emerald-500"/><h1 className="mt-4 text-xl font-bold">Kartalar hali shakllanmadi</h1><p className="mt-2 text-sm text-slate-500">Darsni yakunlang yoki test ishlang.</p></div>
   if(!card)return <div className="card-panel p-12 text-center"><HiCheck className="mx-auto h-12 w-12 text-emerald-500"/><h1 className="mt-4 text-2xl font-black">Bugungi kartalar tugadi</h1><p className="mt-2 text-slate-500">Yangi dars yoki test xatosi paydo bo‘lsa, keyingi to‘plam avtomatik yaratiladi. "Bilaman" deb belgilangan kartalar ham o‘z vaqtida takrorlash uchun qaytib keladi.</p>{nextDueInDays&&<p className="mt-3 text-sm font-semibold text-emerald-600">Keyingi karta {nextDueInDays} kundan so‘ng takrorlash uchun qaytadi.</p>}</div>
   const known=batch.filter(item=>round[item.id]==='known').length

@@ -1,7 +1,9 @@
 import { useMemo, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { HiArrowLeft, HiCheck, HiDownload, HiExternalLink, HiLockClosed, HiPlay, HiX } from 'react-icons/hi'
-import grades from '../data/uzbekCurriculum.json'
+import { curriculumInfo } from '../data/konspekt'
+import { ContentStatus } from '../components/ContentStatus'
+import { curriculumUrl, useContent } from '../hooks/useContent'
 import { useLearningStore } from '../store/useLearningStore'
 import { useTestStore } from '../store/useTestStore'
 import { TeacherAdvice } from '../components/TeacherAdvice'
@@ -21,7 +23,15 @@ function Exam({ title, questions, close, save }) {
 }
 
 export function UzbekGradePage() {
-  const { gradeId } = useParams(); const data = grades[gradeId]; const subjectKey = `ona-tili-${gradeId}`
+  const { gradeId } = useParams()
+  const known = curriculumInfo['ona-tili'][gradeId]
+  const { data, error, retry } = useContent(known ? [curriculumUrl('ona-tili', gradeId)] : [])
+  if (known && !data) return <ContentStatus error={error} retry={retry}/>
+  return <UzbekProgram key={gradeId} gradeId={gradeId} data={data?.[0]}/>
+}
+
+function UzbekProgram({ gradeId, data }) {
+  const subjectKey = `ona-tili-${gradeId}`
   const [activeId, setActiveId] = useState(1); const lessonView = useLessonView(); const [exam, setExam] = useState(null); const [viewer, setViewer] = useState(false)
   const { completed, completeLesson } = useLearningStore(); const completeTest = useTestStore(state => state.completeTest)
   const active = data?.lessons.find(item => item.id === activeId)

@@ -1,0 +1,9238 @@
+{
+ "courses": {
+  "adabiyot-10": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Adabiyot — ma’naviyatni yuksaltirish vositasi (Kirish)",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "«Rustamxon» dostoni (parcha)",
+     "section": "Xalq og‘zaki ijodi",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "O‘rxun-Enasoy obidalari. «To‘nyuquq» bitiktoshi",
+     "section": "Qadimgi turkiy adabiyot",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Ahmad Yassaviy. Hikmatlar",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Atoyi. G‘azallar",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Alisher Navoiy. G‘azallar, qit’alar, ruboiylar",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Zahiriddin Muhammad Bobur. «Boburnoma» (parcha)",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Turdi Farog‘iy. G‘azallar, muxammas",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Nazariy ma’lumot: She’riy san’atlardan namunalar",
+     "section": "Nazariy ma’lumot",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Mahmudxo‘ja Behbudiy. «Padarkush»",
+     "section": "Yangi o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Abdulla Qodiriy. «O‘tkan kunlar»",
+     "section": "Yangi o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Hamid Olimjon. «O‘rik gullaganda», «Chimyon esdaliklari», «G‘azal»",
+     "section": "Yangi o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Said Ahmad. «Qorako‘z majnun» (hikoya)",
+     "section": "Yangi o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Abdulla Oripov. «Ko‘rgan-bilganlarim», «Munojot»ni tinglab», «Yurtim shamoli», «Birinchi muhabbatim», «Qo‘riqxona»",
+     "section": "Yangi o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "O‘tkir Hoshimov. «Mashaqqatli safar», «Ikki eshik orasi» (romandan parcha)",
+     "section": "Yangi o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Jek London. «Hayotga muhabbat» (hikoya)",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Alfons Dode. «So‘nggi saboq» (hikoya)",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    }
+   ]
+  },
+  "adabiyot-11": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Kirish: kitobxonlik madaniyati",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "«Go‘ro‘g‘lining tug‘ilishi» dostoni",
+     "section": "Xalq og‘zaki ijodi",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Mahmud Koshg‘ariy. «Devonu lug‘ot at-turk»",
+     "section": "Qadimgi turkiy adabiyot",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "«Alp Er To‘nga marsiyasi». Qadimgi maqollar",
+     "section": "Qadimgi turkiy adabiyot",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Yusuf Xos Hojib. «Qutadg‘u bilig»",
+     "section": "Qadimgi turkiy adabiyot",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Nosiruddin Rabg‘uziy. «Qisasi Rabg‘uziy»",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Alisher Navoiy. «Makorim ul-axloq». «Saddi Iskandariy»",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Zahiriddin Muhammad Bobur lirikasi",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Boborahim Mashrab. G‘azallar, murabba’, muxammas",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Anbar Otin. «Qarolar falsafasi»",
+     "section": "O‘zbek mumtoz adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Abdurauf Fitrat. «Abulfayzxon» fojiasi",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Cho‘lpon. «Kecha va kunduz» romani",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Erkin Vohidov. «Ruhlar isyoni», «Inson»",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Rauf Parfi she’riyati",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Mustaqillik davri o‘zbek she’riyati",
+     "section": "Mustaqillik davri adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Muhammad Ali. «Sohibqiron o‘ylari»",
+     "section": "Mustaqillik davri adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Erkin A’zam. «Tanho qayiq»",
+     "section": "Mustaqillik davri adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Anton Chexov. «Garov» hikoyasi",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Rashod Nuri Guntekin. «Choliqushi»",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    }
+   ]
+  },
+  "adabiyot-5": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Adabiyot – so‘z san’ati",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Maqollar",
+     "section": "Hikmat durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Topishmoqlar",
+     "section": "Hikmat durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Imom Buxoriy (810–870). Hadislar",
+     "section": "Hikmat durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Ezop (mil. av. VI asr). Masallar",
+     "section": "Hikmat durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "«Uch og‘a-ini botirlar» (xalq ertagi)",
+     "section": "Ertaklar olamida",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Hamid Olimjon (1909–1944). «Oygul bilan Baxtiyor»",
+     "section": "Ertaklar olamida",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Aka-uka Grimmlar. «Botir tikuvchi»",
+     "section": "Ertaklar olamida",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Mirkarim Osim (1907–1984). «Zulmat ichra nur»",
+     "section": "Bolalikning beg‘ubor olami",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Oybek (1905–1968). «Fanorchi ota»",
+     "section": "Bolalikning beg‘ubor olami",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Oybek. «Bolaning ko‘ngli poshsho»",
+     "section": "Bolalikning beg‘ubor olami",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Mirtemir (1910–1978). «Bulut», «Shudring», «Baliq ovi»",
+     "section": "Bolalikning beg‘ubor olami",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "O‘tkir Hoshimov (1941–2013). «Dunyoning ishlari»",
+     "section": "Bolalikning beg‘ubor olami",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Alisher Navoiy (1441–1501). «Sher bilan durroj»",
+     "section": "Mumtoz adabiyot bo‘stoni",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Zahiriddin Muhammad Bobur (1483–1530). Ruboiylar",
+     "section": "Mumtoz adabiyot bo‘stoni",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Muhammad Aminxo‘ja Muqimiy (1850–1903). «Sayohatnoma»",
+     "section": "Mumtoz adabiyot bo‘stoni",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Sa’diy Sheroziy (1189–1292). «Guliston», «Bo‘ston»",
+     "section": "Mumtoz adabiyot bo‘stoni",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Abdulla Avloniy (1878–1934). «Vatanni suymak», «Vatan», hikoyalar",
+     "section": "Vatanni sevmoq imondandir",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Erkin Vohidov (1936–2016). «Nido» dostoni",
+     "section": "Vatanni sevmoq imondandir",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Abdulla Oripov (1941–2016). «O‘zbekiston» qasidasi",
+     "section": "Vatanni sevmoq imondandir",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Anvar Obidjon (1947–2020). She’rlar",
+     "section": "Vatanni sevmoq imondandir",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Nodar Dumbadze (1928–1984). «Hellados»",
+     "section": "Vatanni sevmoq imondandir",
+     "cards": 20
+    }
+   ]
+  },
+  "adabiyot-6": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Ma’naviyat xazinasi",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "G‘afur G‘ulom. «Shum bola»",
+     "section": "Bola — uchqur xayol egasi",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Turob To‘la. «Do‘nan»",
+     "section": "Bola — uchqur xayol egasi",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Xudoyberdi To‘xtaboyev. «Sariq devni minib»",
+     "section": "Bola — uchqur xayol egasi",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Janni Rodari. «Hurishni eplolmagan kuchukcha», «Qutbdagi gunafsha»",
+     "section": "Bola — uchqur xayol egasi",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Muqimiy. «Tanobchilar»",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Hajviy asar haqida tushuncha",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Abdulla Qahhor. «Bemor»",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Odil Yoqubov. «Muzqaymoq»",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Erkin Vohidov. «Kamtarlik haqida», «O‘zbegim»",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "O‘tkir Hoshimov. «Urushning so‘nggi qurboni»",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Said Ahmad. «Qoplon», «Sobiq»",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Musa Jalil. «Ishonma»",
+     "section": "Kechagi kun saboqlari",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Xalq qo‘shiqlari: «Boychechak», «Chittigul», «Boshginam og‘riydi»",
+     "section": "So‘zda hikmat bor",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Alisher Navoiy. «Mahbub ul-qulub»dan",
+     "section": "So‘zda hikmat bor",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Gulxaniy. «Zarbulmasal»",
+     "section": "So‘zda hikmat bor",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Avaz O‘tar. «Til», «Maktab», «Fidoyi xalqim»",
+     "section": "So‘zda hikmat bor",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Abay. «Nasihatlar»dan",
+     "section": "So‘zda hikmat bor",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Zulfiya. She’rlar",
+     "section": "Rangin tuyg‘ular",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Pirimqul Qodirov. «Yulduzli tunlar»dan",
+     "section": "Rangin tuyg‘ular",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Tog‘ay Murod. «Yulduzlar mangu yonadi»",
+     "section": "Rangin tuyg‘ular",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Ibroyim Yusupov. «Qadrdon so‘qmoqlar»",
+     "section": "Rangin tuyg‘ular",
+     "cards": 20
+    }
+   ]
+  },
+  "adabiyot-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Badiiy so‘z qudrati",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Hamza Hakimzoda Niyoziy. «Dardiga darmon istamas»",
+     "section": "Ko‘zim qarog‘idasan, Vatan!",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Adabiyot — tarbiya vositasi",
+     "section": "Ko‘zim qarog‘idasan, Vatan!",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Saida Zunnunova. She’rlar",
+     "section": "Ko‘zim qarog‘idasan, Vatan!",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Shuhrat. «Mardlik afsonasi»",
+     "section": "Ko‘zim qarog‘idasan, Vatan!",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Ballada",
+     "section": "Ko‘zim qarog‘idasan, Vatan!",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Rasul Hamzatov. «Ona tilim», «Kenja nevaram Shahrizodga»",
+     "section": "Ko‘zim qarog‘idasan, Vatan!",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Asqad Muxtor. She’rlar",
+     "section": "O‘ylarimning cheksiz osmoni",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "She’r vaznlari",
+     "section": "O‘ylarimning cheksiz osmoni",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Mirmuhsin. «Me’mor»",
+     "section": "O‘ylarimning cheksiz osmoni",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Roman va uning turlari",
+     "section": "O‘ylarimning cheksiz osmoni",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "O‘lmas Umarbekov. «Qiyomat qarz»",
+     "section": "O‘ylarimning cheksiz osmoni",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Chingiz Aytmatov. «Oq kema»",
+     "section": "O‘ylarimning cheksiz osmoni",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Ramziy obrazlar",
+     "section": "O‘ylarimning cheksiz osmoni",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "«Ravshan» dostoni",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Badiiy obraz va mubolag‘ali tasvir",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Alisher Navoiy hayoti va ijodi",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Alisher Navoiy. «Sab’ai sayyor»dan",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Tashbih, tanosub, irsoli masal",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Uvaysiy. G‘azallar va chistonlar",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Qofiya va radif",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Zavqiy. «Ajab ermas», «Hajvi ahli rasta»",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "Maxtumquli. «Adolat yaxshi», «Shoir bo‘lsang, xabar ber»",
+     "section": "O‘tmishdan sadolar",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "Abdulla Qodiriy. «Mehrobdan chayon»",
+     "section": "Yangi davr nafasi",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Cho‘lpon. «Go‘zal», «Xalq», «Binafsha», «Buzilgan o‘lkaga»",
+     "section": "Yangi davr nafasi",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "Ko‘chim: majoz, ramz, istiora",
+     "section": "Yangi davr nafasi",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Abdulla Qahhor. «O‘g‘ri», «Dahshat»",
+     "section": "Yangi davr nafasi",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "Mirtemir. «Bu — men tug‘ilgan tuproq», «Onaginam», «Toshbu», «Betobligimda»",
+     "section": "Yangi davr nafasi",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "Xayriddin Saloh. «Yulduzlar afsonasi», «Ko‘krak ochdim shamollarga», «Yer va ter»",
+     "section": "Yangi davr nafasi",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "Ernest Seton-Tompson. «Yovvoyi yo‘rg‘a»",
+     "section": "Yangi davr nafasi",
+     "cards": 20
+    }
+   ]
+  },
+  "adabiyot-8": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "«Kuntug‘mish» dostoni",
+     "section": "Xalq og‘zaki ijodi",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Lutfiy. G‘azallar va tuyuqlar",
+     "section": "Mumtoz adabiyot durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Aruz vazni. Tuyuq janri",
+     "section": "Mumtoz adabiyot durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Alisher Navoiy. Ruboiylar, tuyuqlar, fardlar",
+     "section": "Mumtoz adabiyot durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Nodira. G‘azallar",
+     "section": "Mumtoz adabiyot durdonalari",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "G‘afur G‘ulom. «Sog‘inish», «Vaqt» va boshqa she’rlar",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Oybek. «Na’matak», «O‘zbekiston»",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Maqsud Shayxzoda. «Jaloliddin Manguberdi»",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Usmon Nosir. «Nil va Rim», «Yurak», «Yana she’rimga»",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Said Ahmad. «Ufq» trilogiyasidan parcha",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Roman shakllari",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Asqad Muxtor. «Chinor» romanidan parcha",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Ozod Sharafiddinov. «O‘lsam, ayrilmasman quchoqlaringdan»",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "To‘ra Sulaymon. She’rlar",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Shukur Xolmirzayev. «Otning egasi», «Omon ovchining o‘limi»",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Muhammad Yusuf. She’rlar",
+     "section": "XX asr o‘zbek adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Muhammad Fuzuliy. G‘azallar",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Robindranat Thakur. «Shubxa»",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Sergey Yesenin. She’rlar",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    }
+   ]
+  },
+  "adabiyot-9": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Ruhiy kamolot vositasi",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "«Alpomish» dostoni",
+     "section": "Xalq og‘zaki ijodi",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Alisher Navoiy. «Farhod va Shirin»",
+     "section": "O‘zbek adabiyoti tarixi",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Xoja. Hikoyatlar va g‘azal",
+     "section": "O‘zbek adabiyoti tarixi",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Muhammad Rizo Ogahiy. G‘azallar",
+     "section": "O‘zbek adabiyoti tarixi",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Zokirjon Furqat. G‘azallar, «Musaddas», «Kashmirda»",
+     "section": "O‘zbek adabiyoti tarixi",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Imom al-Buxoriy. Hadislardan namunalar",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Oybek. «Navoiy» romanidan parcha",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Odil Yoqubov. «Ulug‘bek xazinasi»",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Abdulla Oripov. «Sohibqiron»",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Omon Matjon. She’rlar",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Halima Xudoyberdiyeva. She’rlar",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Shavkat Rahmon. She’rlar",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Sharof Boshbekov. «Temir xotin»",
+     "section": "O‘zbek adabiyoti — ruhiy tarbiya vositasi",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Uilyam Shekspir. «Hamlet»",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Chingiz Aytmatov. «Asrga tatigulik kun»",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "O‘ljas Sulaymonov. She’rlar",
+     "section": "Jahon adabiyoti",
+     "cards": 20
+    }
+   ]
+  },
+  "fizika-10": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Dinamika. Statika elementlari",
+     "section": "I bob",
+     "cards": 13
+    },
+    {
+     "id": 2,
+     "title": "Mexanik tebranishlar va to‘lqinlar",
+     "section": "II bob",
+     "cards": 10
+    },
+    {
+     "id": 3,
+     "title": "Gidrodinamika va aerodinamika",
+     "section": "III bob",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Elektrostatik maydon",
+     "section": "IV bob",
+     "cards": 10
+    },
+    {
+     "id": 5,
+     "title": "O‘zgarmas tok qonunlari",
+     "section": "V bob",
+     "cards": 10
+    },
+    {
+     "id": 6,
+     "title": "Turli muhitlarda elektr toki",
+     "section": "VI bob",
+     "cards": 10
+    },
+    {
+     "id": 7,
+     "title": "Magnit maydon",
+     "section": "VII bob",
+     "cards": 11
+    }
+   ]
+  },
+  "fizika-11": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Magnit maydon",
+     "section": "I bob",
+     "cards": 12
+    },
+    {
+     "id": 2,
+     "title": "Elektromagnit induksiya",
+     "section": "II bob",
+     "cards": 10
+    },
+    {
+     "id": 3,
+     "title": "Elektromagnit tebranishlar",
+     "section": "III bob",
+     "cards": 12
+    },
+    {
+     "id": 4,
+     "title": "Elektromagnit to‘lqinlar va to‘lqin optikasi",
+     "section": "IV bob",
+     "cards": 12
+    },
+    {
+     "id": 5,
+     "title": "Nisbiylik nazariyasi",
+     "section": "V bob",
+     "cards": 10
+    },
+    {
+     "id": 6,
+     "title": "Kvant fizikasi",
+     "section": "VI bob",
+     "cards": 10
+    },
+    {
+     "id": 7,
+     "title": "Atom va yadro fizikasi",
+     "section": "VII bob",
+     "cards": 14
+    }
+   ]
+  },
+  "fizika-6": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Fizika faniga kirish",
+     "section": "Kirish",
+     "cards": 12
+    },
+    {
+     "id": 2,
+     "title": "Modda tuzilishi haqida dastlabki ma’lumotlar",
+     "section": "I bob",
+     "cards": 11
+    },
+    {
+     "id": 3,
+     "title": "Mexanik hodisalar haqida dastlabki ma’lumotlar",
+     "section": "II bob",
+     "cards": 18
+    },
+    {
+     "id": 4,
+     "title": "Jismlarning muvozanati. Oddiy mexanizmlar",
+     "section": "III bob",
+     "cards": 12
+    },
+    {
+     "id": 5,
+     "title": "Issiqlik hodisalari haqida dastlabki ma’lumotlar",
+     "section": "IV bob",
+     "cards": 10
+    },
+    {
+     "id": 6,
+     "title": "Elektr hodisalari haqida dastlabki ma’lumotlar",
+     "section": "V bob",
+     "cards": 11
+    },
+    {
+     "id": 7,
+     "title": "Yorug‘lik hodisalari haqida dastlabki ma’lumotlar",
+     "section": "VI bob",
+     "cards": 10
+    },
+    {
+     "id": 8,
+     "title": "Tovush hodisalari haqida dastlabki ma’lumotlar",
+     "section": "VII bob",
+     "cards": 11
+    }
+   ]
+  },
+  "fizika-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Mexanik harakat haqida umumiy ma’lumotlar",
+     "section": "I bob",
+     "cards": 12
+    },
+    {
+     "id": 2,
+     "title": "To‘g‘ri chiziqli harakat",
+     "section": "II bob",
+     "cards": 10
+    },
+    {
+     "id": 3,
+     "title": "Tekis aylanma harakat",
+     "section": "III bob",
+     "cards": 10
+    },
+    {
+     "id": 4,
+     "title": "Harakat qonunlari (dinamika)",
+     "section": "IV bob",
+     "cards": 11
+    },
+    {
+     "id": 5,
+     "title": "Tashqi kuchlar ta’sirida jismlarning harakati",
+     "section": "V bob",
+     "cards": 9
+    },
+    {
+     "id": 6,
+     "title": "Impulsning saqlanish qonuni",
+     "section": "VI bob",
+     "cards": 10
+    },
+    {
+     "id": 7,
+     "title": "Ish va energiya. Energiyaning saqlanish qonuni",
+     "section": "VII bob",
+     "cards": 9
+    }
+   ]
+  },
+  "fizika-8": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Elektr zaryadi. Elektr maydon",
+     "section": "I bob",
+     "cards": 12
+    },
+    {
+     "id": 2,
+     "title": "Elektr toki",
+     "section": "II bob",
+     "cards": 10
+    },
+    {
+     "id": 3,
+     "title": "Elektr tokining ishi va quvvati",
+     "section": "III bob",
+     "cards": 10
+    },
+    {
+     "id": 4,
+     "title": "Turli muhitlarda elektr toki",
+     "section": "IV bob",
+     "cards": 9
+    },
+    {
+     "id": 5,
+     "title": "Magnit hodisalar",
+     "section": "V bob",
+     "cards": 10
+    },
+    {
+     "id": 6,
+     "title": "Elektromagnit induksiya",
+     "section": "VI bob",
+     "cards": 10
+    }
+   ]
+  },
+  "fizika-9": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Modda tuzilishining molekulyar-kinetik nazariyasi asoslari",
+     "section": "I bob",
+     "cards": 16
+    },
+    {
+     "id": 2,
+     "title": "Termodinamika asoslari",
+     "section": "II bob",
+     "cards": 11
+    },
+    {
+     "id": 3,
+     "title": "Issiqlik dvigatellari",
+     "section": "III bob",
+     "cards": 11
+    },
+    {
+     "id": 4,
+     "title": "Suyuqlik va qattiq jismlarning xossalari. Agregat holatlar",
+     "section": "IV bob",
+     "cards": 14
+    },
+    {
+     "id": 5,
+     "title": "Optika",
+     "section": "V bob",
+     "cards": 12
+    },
+    {
+     "id": 6,
+     "title": "Olamning yagona fizik manzarasi",
+     "section": "VI bob",
+     "cards": 6
+    }
+   ]
+  },
+  "jahon-10": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "1918–1939-yillarda xalqaro munosabatlar",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "1918–1939-yillarda ilmiy-texnik taraqqiyotning jadallashuvi, ilm-fandagi yutuqlar",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "1918–1939-yillarda Buyuk Britaniya",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "1918–1939-yillarda Fransiya",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "1918–1939-yillarda Amerika Qo‘shma Shtatlari",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "1918–1939-yillarda Germaniya",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "1918–1939-yillarda SSSR",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 8,
+     "title": "1918–1939-yillarda Italiya va Ispaniya",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "1918–1939-yillarda Lotin Amerikasi mamlakatlari",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "1918–1939-yillarda Yaponiya",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 11,
+     "title": "1918–1939-yillarda Xitoy va Hindiston",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "1918–1939-yillarda Turkiya va Eron",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "1918–1939-yillarda Afrika mamlakatlari",
+     "section": "I bo‘lim. 1918–1939-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 14,
+     "title": "Ikkinchi jahon urushi va uning yakunlari",
+     "section": "II bo‘lim. Ikkinchi jahon urushi",
+     "cards": 15
+    },
+    {
+     "id": 15,
+     "title": "Ikkinchi jahon urushidan keyingi xalqaro munosabatlar: \"sovuq urush\"ning boshlanishi",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "1946–1991-yillarda Amerika Qo‘shma Shtatlari",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 17,
+     "title": "1946–1991-yillarda Sovet Ittifoqi",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 18,
+     "title": "1946–1991-yillarda Buyuk Britaniya va Fransiya",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "1946–1991-yillarda Germaniya va Italiya",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "1946–1991-yillarda Yaponiya va Osiyoning yangi industrial mamlakatlari",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "1946–1991-yillarda Xitoy Xalq Respublikasi",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "1946–1991-yillarda Hindiston va Pokiston",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 23,
+     "title": "1946–1991-yillarda Turkiya, Eron va Afg‘oniston",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 24,
+     "title": "1946–1991-yillarda Lotin Amerikasi mamlakatlari",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 25,
+     "title": "1946–1991-yillarda Afrika mamlakatlari",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    },
+    {
+     "id": 26,
+     "title": "XX asrning ikkinchi yarmida fan va madaniyatning rivojlanishi",
+     "section": "III bo‘lim. 1946–1991-yillarda jahon",
+     "cards": 15
+    }
+   ]
+  },
+  "jahon-11": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "XX asr oxiri – XXI asr boshlarida xalqaro munosabatlar",
+     "section": "I bob. XX asr oxiri – XXI asr boshlarida dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Sharqiy Yevropa mamlakatlarida demokratik inqiloblar va sotsialistik lagerning parchalanishi",
+     "section": "I bob. XX asr oxiri – XXI asr boshlarida dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Sovet davlatining parchalanishi va sobiq sovet respublikalarida mustaqillikning e’lon qilinishi",
+     "section": "I bob. XX asr oxiri – XXI asr boshlarida dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "1991–2017-yillarda Rossiya Federatsiyasi",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "1991–2017-yillarda Ukraina, Belarus va Moldova respublikalari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "1991–2017-yillarda Boltiqbo‘yi davlatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "1991–2017-yillarda Kavkazorti davlatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 8,
+     "title": "1991–2017-yillarda Markaziy Osiyo davlatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "G‘arb mamlakatlarida integratsiyalashuv jarayonlarining jadallashuvi. Yevropa Ittifoqi va AQSh munosabatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "1991–2017-yillarda Amerika Qo‘shma Shtatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 11,
+     "title": "1991–2017-yillarda Germaniya Federativ Respublikasi",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "1991–2017-yillarda Buyuk Britaniya",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "1991–2017-yillarda Fransiya",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 14,
+     "title": "1991–2017-yillarda Italiya",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 15,
+     "title": "Osiyo, Afrika va Lotin Amerikasi mamlakatlari siyosiy, ijtimoiy-iqtisodiy rivojlanishining asosiy yo‘nalishlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "1991–2017-yillarda Xitoy Xalq Respublikasi",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 17,
+     "title": "1991–2017-yillarda Yaponiya",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 18,
+     "title": "1991–2017-yillarda Janubi-Sharqiy Osiyo mamlakatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "1991–2017-yillarda Hindiston Respublikasi",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "1991–2017-yillarda Turkiya Respublikasi",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "1991–2017-yillarda Eron Islom Respublikasi",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "1991–2017-yillarda Pokiston va Afg‘oniston",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 23,
+     "title": "1991–2017-yillarda Suriya va Iroq",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 24,
+     "title": "1991–2017-yillarda Isroil davlati va Falastin muammosi",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 25,
+     "title": "1991–2017-yillarda Lotin Amerikasi mamlakatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 26,
+     "title": "1991–2017-yillarda Afrika mamlakatlari",
+     "section": "II bob. 1991–2017-yillarda dunyo mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 27,
+     "title": "XX asr oxiri – XXI asr boshlarida globallashuv muammolari, harbiy, ekstremistik va ekologik xavf-xatarlar",
+     "section": "III bob. Yangi mingyillik boshlarida jahon sivilizatsiyasi muammolari",
+     "cards": 15
+    },
+    {
+     "id": 28,
+     "title": "XX asr oxiri – XXI asr boshlarida barqaror rivojlanish va etno-ijtimoiy muammolar",
+     "section": "III bob. Yangi mingyillik boshlarida jahon sivilizatsiyasi muammolari",
+     "cards": 15
+    },
+    {
+     "id": 29,
+     "title": "XX asr oxiri – XXI asr boshlarida ilmiy-texnik taraqqiyot. Ilm-fan, adabiyot, san’at",
+     "section": "III bob. Yangi mingyillik boshlarida jahon sivilizatsiyasi muammolari",
+     "cards": 15
+    }
+   ]
+  },
+  "jahon-7": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "German qabilalari va Rim imperiyasi",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Franklar. Franklar davlatining tashkil topishi",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Franklar imperiyasi",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Britaniyadan Angliyaga",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Muqaddas Rim imperiyasi",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Vizantiya: G‘arb va Sharq orasida",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Slavyanlar va ularda davlatlarning tashkil topishi",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Sharqiy slavyanlar. Kiyev Rusi",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Yevropa xalqlari madaniyati (ilk o‘rta asrlar)",
+     "section": "I bob. O‘rta asrlarning ilk davri",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Arabiston ilk o‘rta asrlar boshida",
+     "section": "II bob. Ilk o‘rta asrlarda Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Arab xalifaligi",
+     "section": "II bob. Ilk o‘rta asrlarda Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Hindiston (IV–XI asrlar)",
+     "section": "II bob. Ilk o‘rta asrlarda Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Xitoy (IV–X asrlarda)",
+     "section": "II bob. Ilk o‘rta asrlarda Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Osiyo mamlakatlari madaniyati (ilk o‘rta asrlar)",
+     "section": "II bob. Ilk o‘rta asrlarda Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Yevropada o‘rta asr shaharlari",
+     "section": "III bob. Jahon xalqlari o‘rta asrlarning rivojlangan davrida (XI–XV asrlar)",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "O‘rta asrlarda tovar ishlab chiqarishning yuksalishi. Bozor va yarmarkalar",
+     "section": "III bob. Jahon xalqlari o‘rta asrlarning rivojlangan davrida (XI–XV asrlar)",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Osiyo mamlakatlarining o‘rta asr shaharlari",
+     "section": "III bob. Jahon xalqlari o‘rta asrlarning rivojlangan davrida (XI–XV asrlar)",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "O‘rta asrlarda xristianlik",
+     "section": "III bob. Jahon xalqlari o‘rta asrlarning rivojlangan davrida (XI–XV asrlar)",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Salib yurishlari",
+     "section": "III bob. Jahon xalqlari o‘rta asrlarning rivojlangan davrida (XI–XV asrlar)",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Dastlabki salib yurishlari",
+     "section": "III bob. Jahon xalqlari o‘rta asrlarning rivojlangan davrida (XI–XV asrlar)",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Keyingi salib yurishlari",
+     "section": "III bob. Jahon xalqlari o‘rta asrlarning rivojlangan davrida (XI–XV asrlar)",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Fransiyada markazlashgan davlatning tashkil topishi",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "General shtatlar",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "Yuz yillik urushning boshlanishi va uning dastlabki davri",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Fransiyada mutlaq monarxiya",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "Angliyada markazlashgan davlatning tashkil topishi",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Angliya o‘rta asrlar so‘ngida",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "Germaniya (XII–XV asrlar)",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "Rus knyazliklari",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "Ruslarning bosqinchilarga qarshi kurashi",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 31,
+     "title": "Rus knyazliklarida markazlashish jarayonlari",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 32,
+     "title": "Yevropa madaniyati (XI–XV asrlar)",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 33,
+     "title": "Yevropada me’morchilik, san’at va adabiyot",
+     "section": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+     "cards": 20
+    },
+    {
+     "id": 34,
+     "title": "Saljuqiylar davlati",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 35,
+     "title": "Usmonli turklar davlati",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 36,
+     "title": "Mo‘g‘ullar davlati",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 37,
+     "title": "Oltin O‘rda xonligi",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 38,
+     "title": "Xitoy (X–XV asrlar)",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 39,
+     "title": "Yaponiya",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 40,
+     "title": "Koreya",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 41,
+     "title": "Hindiston (XI–XV asrlar)",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 42,
+     "title": "Amerika o‘rta asrlarda",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 43,
+     "title": "Afrika xalqlari o‘rta asrlarda",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    },
+    {
+     "id": 44,
+     "title": "Osiyo, Amerika va Afrika xalqlari madaniyati",
+     "section": "V bob. Osiyo, Amerika va Afrika xalqlari",
+     "cards": 20
+    }
+   ]
+  },
+  "jahon-8": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Buyuk geografik kashfiyotlar va ularning tarixiy ahamiyati",
+     "section": "I bob. Yevropada Yangi davrning shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Yangi davr boshlarida G‘arbiy Yevropa mamlakatlarida industrial jamiyatning shakllanishi",
+     "section": "I bob. Yevropada Yangi davrning shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Yevropada Reformatsiya",
+     "section": "I bob. Yevropada Yangi davrning shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "G‘arbiy Yevropada Yangi davr madaniyatining shakllanishi",
+     "section": "I bob. Yevropada Yangi davrning shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "Angliyada qirol hokimiyatining kuchayishi. XVII asrdagi Angliya burjua inqilobi",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "XVI–XVIII asrlarda xalqaro munosabatlar",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "Fransiyada mutlaq monarxiya. Buyuk fransuz burjua inqilobi",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 8,
+     "title": "Buyuk fransuz burjua inqilobining yakunlanishi va tarixiy ahamiyati",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "XVI–XVIII asrlarda Germaniya imperiyasi",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "XVI–XVIII asrlarda Rossiya imperiyasi",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 11,
+     "title": "XVIII asrda Shimoliy Amerika. AQShning tashkil topishi",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "Ma’rifat asri",
+     "section": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "XVI–XVIII asrlarda Osiyo mamlakatlari rivojlanishining asosiy xususiyatlari",
+     "section": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+     "cards": 13
+    },
+    {
+     "id": 14,
+     "title": "XVI–XVIII asrlarda Xitoy",
+     "section": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 15,
+     "title": "XVI–XVIII asrlarda Hindiston",
+     "section": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "XVI–XVIII asrlarda Yaponiya va Koreya",
+     "section": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 17,
+     "title": "XVI–XVIII asrlarda Usmoniylar imperiyasi",
+     "section": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 18,
+     "title": "XVI–XVIII asrlarda Eron",
+     "section": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "XVI–XVIII asrlarda Afrika mamlakatlari",
+     "section": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "1800–1870-yillarda Buyuk Britaniya",
+     "section": "IV bob. 1800–1870-yillarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "1800–1870-yillarda Fransiya",
+     "section": "IV bob. 1800–1870-yillarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "1800–1870-yillarda Germaniya va Italiya",
+     "section": "IV bob. 1800–1870-yillarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 23,
+     "title": "1800–1870-yillarda Rossiya",
+     "section": "IV bob. 1800–1870-yillarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 24,
+     "title": "1800–1870-yillarda Amerika Qo‘shma Shtatlari",
+     "section": "IV bob. 1800–1870-yillarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 25,
+     "title": "Lotin Amerikasi xalqlarining milliy-ozodlik kurashi",
+     "section": "IV bob. 1800–1870-yillarda Yevropa va Amerika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 26,
+     "title": "1800–1870-yillarda Hindiston",
+     "section": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 27,
+     "title": "1800–1870-yillarda Xitoy",
+     "section": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 28,
+     "title": "1800–1870-yillarda Yaponiya",
+     "section": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 29,
+     "title": "1800–1870-yillarda Koreya",
+     "section": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 30,
+     "title": "1800–1870-yillarda Usmoniylar imperiyasi",
+     "section": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 31,
+     "title": "1800–1870-yillarda Eron va Afg‘oniston",
+     "section": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    },
+    {
+     "id": 32,
+     "title": "1800–1870-yillarda Afrika xalqlari",
+     "section": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+     "cards": 15
+    }
+   ]
+  },
+  "jahon-9": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "XIX asr oxiri – XX asr boshlarida kapitalizm taraqqiyotida yuz bergan tub o‘zgarishlar",
+     "section": "I bob. Dunyoning ijtimoiy-iqtisodiy va siyosiy manzarasi",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Industrial sivilizatsiya",
+     "section": "I bob. Dunyoning ijtimoiy-iqtisodiy va siyosiy manzarasi",
+     "cards": 14
+    },
+    {
+     "id": 3,
+     "title": "Fransiya–Prussiya urushi va uning yakunlari",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 4,
+     "title": "Fransiyada Uchinchi Respublika va 1871-yil Parij Kommunasi",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "XIX asr oxiri – XX asr boshlarida Fransiya",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 6,
+     "title": "Fransiyaning ichki siyosati",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 7,
+     "title": "Fransiyaning tashqi siyosati",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 8,
+     "title": "Germaniya imperiyasining tashkil topishi",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "Germaniya imperiyasining ichki siyosati",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "Germaniya imperiyasining tashqi siyosati",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 11,
+     "title": "XIX asr oxiri – XX asr boshlarida Buyuk Britaniya",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "Buyuk Britaniyaning ichki siyosati",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "Buyuk Britaniyaning tashqi siyosati",
+     "section": "II bob. G‘arbiy Yevropa davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 14,
+     "title": "XIX asr oxiri – XX asr boshlarida Amerika Qo‘shma Shtatlari",
+     "section": "III bob. Amerika davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 15,
+     "title": "AQShning ichki siyosati",
+     "section": "III bob. Amerika davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "AQShning tashqi siyosati",
+     "section": "III bob. Amerika davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 17,
+     "title": "XIX asr oxiri va XX asr boshlarida Lotin Amerikasi davlatlari",
+     "section": "III bob. Amerika davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 18,
+     "title": "Lotin Amerikasining boshqa davlatlari. Meksika inqilobi",
+     "section": "III bob. Amerika davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 19,
+     "title": "XIX asr oxiri – XX asr boshlarida Rossiya imperiyasining ijtimoiy-siyosiy va iqtisodiy ahvoli",
+     "section": "IV bob. Rossiya, Markaziy va Janubi-Sharqiy Yevropa",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "Rossiya imperiyasining tashqi siyosati",
+     "section": "IV bob. Rossiya, Markaziy va Janubi-Sharqiy Yevropa",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "Rossiyada Davlat dumasining tashkil etilishi",
+     "section": "IV bob. Rossiya, Markaziy va Janubi-Sharqiy Yevropa",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "XIX asr oxiri – XX asr boshlarida Avstriya-Vengriya imperiyasi",
+     "section": "IV bob. Rossiya, Markaziy va Janubi-Sharqiy Yevropa",
+     "cards": 14
+    },
+    {
+     "id": 23,
+     "title": "Avstriya-Vengriya imperiyasining tashqi siyosati",
+     "section": "IV bob. Rossiya, Markaziy va Janubi-Sharqiy Yevropa",
+     "cards": 13
+    },
+    {
+     "id": 24,
+     "title": "XIX asr oxiri – XX asr boshlarida Italiya",
+     "section": "IV bob. Rossiya, Markaziy va Janubi-Sharqiy Yevropa",
+     "cards": 14
+    },
+    {
+     "id": 25,
+     "title": "XIX asr oxiri – XX asr boshlarida Bolqon davlatlari",
+     "section": "IV bob. Rossiya, Markaziy va Janubi-Sharqiy Yevropa",
+     "cards": 13
+    },
+    {
+     "id": 26,
+     "title": "XIX asrning oxiri va XX asr boshlarida Yaponiya",
+     "section": "V bob. Osiyo davlatlari",
+     "cards": 14
+    },
+    {
+     "id": 27,
+     "title": "XIX asrning oxirida Xitoy",
+     "section": "V bob. Osiyo davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 28,
+     "title": "XX asr boshlarida Xitoyning ijtimoiy-iqtisodiy va siyosiy ahvoli. Sinhay inqilobi",
+     "section": "V bob. Osiyo davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 29,
+     "title": "XIX asr oxiri – XX asr boshlarida Hindiston",
+     "section": "V bob. Osiyo davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 30,
+     "title": "XIX asr oxiri – XX asr boshlarida Eron",
+     "section": "V bob. Osiyo davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 31,
+     "title": "XIX asr oxiri – XX asr boshlarida Afg‘oniston",
+     "section": "V bob. Osiyo davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 32,
+     "title": "XIX asr oxiri – XX asr boshlarida Usmonli davlati",
+     "section": "V bob. Osiyo davlatlari",
+     "cards": 15
+    },
+    {
+     "id": 33,
+     "title": "Shimoliy Afrika mamlakatlari",
+     "section": "VI bob. Afrika",
+     "cards": 14
+    },
+    {
+     "id": 34,
+     "title": "Tropik va Janubiy Afrika mamlakatlari",
+     "section": "VI bob. Afrika",
+     "cards": 14
+    },
+    {
+     "id": 35,
+     "title": "Birinchi jahon urushining boshlanishi",
+     "section": "VII bob. Birinchi jahon urushi",
+     "cards": 15
+    },
+    {
+     "id": 36,
+     "title": "1915–1917-yillardagi urush harakatlari",
+     "section": "VII bob. Birinchi jahon urushi",
+     "cards": 15
+    },
+    {
+     "id": 37,
+     "title": "Birinchi jahon urushining yakunlari va oqibatlari",
+     "section": "VII bob. Birinchi jahon urushi",
+     "cards": 15
+    },
+    {
+     "id": 38,
+     "title": "Moddiy ishlab chiqarishda texnika va fan taraqqiyoti",
+     "section": "VIII bob. Fan va madaniyat",
+     "cards": 14
+    },
+    {
+     "id": 39,
+     "title": "Aniq va tabiiy fanlar rivoji",
+     "section": "VIII bob. Fan va madaniyat",
+     "cards": 15
+    },
+    {
+     "id": 40,
+     "title": "Xalq ta’limi. Gumanitar fanlar. San’at",
+     "section": "VIII bob. Fan va madaniyat",
+     "cards": 15
+    },
+    {
+     "id": 41,
+     "title": "Adabiyot (XIX asr oxiri – XX asr boshi)",
+     "section": "VIII bob. Fan va madaniyat",
+     "cards": 15
+    }
+   ]
+  },
+  "ona-tili-10": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Nutq uslublari",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Publitsistik uslub",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Rasmiy uslub. Rezyume — ma’lumotnoma",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Ilmiy uslub",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Badiiy uslub",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Esse — ijodiy matn",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Nutq turlari: og‘zaki va yozma nutq",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Til birliklarini tanlash imkoniyati",
+     "section": "Uslublar jilosi",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Qanday so‘zlar o‘zaro bog‘lanmaydi?",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Sinonim so‘zlar uslubiyati",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Antonim so‘zlar uslubiyati",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Omonim so‘zlar uslubiyati",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Paronim so‘zlar uslubiyati",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Ko‘hna so‘zlar uslubiyati",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "O‘zlashma so‘zlar uslubiyati",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Dunyo tillari va o‘zbek tili. O‘zbek tili kompyuter tili bo‘la oladimi?",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Ish qog‘ozlari bilan ishlash",
+     "section": "So‘zdan so‘zning farqi bor",
+     "cards": 20
+    }
+   ]
+  },
+  "ona-tili-11": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Talaffuz va imlo",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Nutqda o‘zgaruvchi unlilar",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Nutqda o‘zgaruvchi undoshlar",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Urg‘u talaffuzi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Qo‘shib yoziladimi, ajratib?",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Nutqda o‘rinli va noo‘rin so‘zlar",
+     "section": "So‘z qo‘llash me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Nutqdagi «taqiq»lar (tabu)",
+     "section": "So‘z qo‘llash me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Evfemizm va disfemizmlar",
+     "section": "So‘z qo‘llash me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Olmoshlar uslubiyati",
+     "section": "So‘z qo‘llash me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "So‘z va ibora teng emas",
+     "section": "Barqaror birikmalar — nutqimiz ko‘rki",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Maqolni o‘rinli qo‘llash",
+     "section": "Barqaror birikmalar — nutqimiz ko‘rki",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Tasviriy ifoda — ko‘tarinki nutq vositasi",
+     "section": "Barqaror birikmalar — nutqimiz ko‘rki",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Ortiqcha qo‘shimchalar",
+     "section": "Madaniy nutqning grammatik va punktuatsion me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Qo‘shimchalar tanlovi",
+     "section": "Madaniy nutqning grammatik va punktuatsion me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Nutqda shakl va mazmun mosligi",
+     "section": "Madaniy nutqning grammatik va punktuatsion me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Tinish belgilarini to‘g‘ri qo‘llash",
+     "section": "Madaniy nutqning grammatik va punktuatsion me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Ish qog‘ozlari bilan ishlash: bayonnoma",
+     "section": "Madaniy nutqning grammatik va punktuatsion me’yorlari",
+     "cards": 20
+    }
+   ]
+  },
+  "ona-tili-5": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Tilning ijtimoiy ahamiyati",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "O‘zbek tili – davlat tili",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Mustaqil so‘z turkumlarini takrorlash. Ot so‘z turkumi",
+     "section": "Takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Sifat so‘z turkumini takrorlash",
+     "section": "Takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Son va olmosh so‘z turkumlarini takrorlash",
+     "section": "Takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Fe’l so‘z turkumini takrorlash",
+     "section": "Takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Tilshunoslik va uning bo‘limlari. Fonetika",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Nutq tovushlari va harf",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Unli tovushlar",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Undosh tovushlar",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Nutq a’zolari",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Nutq tovushlarining aytilishi va yozilishi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Nutq tovushlarining ma’no farqlash vazifasi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Fonetik hodisalar. So‘zlarda tovush ortishi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "So‘zlarda tovush tushishi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "So‘zlarda tovush almashishi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Bo‘g‘in va uning ahamiyati",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Urg‘u va uning ahamiyati",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Urg‘u va uning ahamiyati (davomi). Gap urg‘usi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Yozuvlar tarixi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Lotin yozuviga asoslangan o‘zbek alifbosi",
+     "section": "Fonetika. Grafika",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Ayrim unlilar imlosi. A va O unlilarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "I va U unlilarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "E va O‘ unlilarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Yonma-yon kelgan unlilar talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "G va K undoshlarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Q va G‘ undoshlarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "D va T undoshlarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "J, Dj undoshlarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "F va V undoshlarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 31,
+     "title": "X va H undoshlarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 32,
+     "title": "Z va S undoshlarining talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 33,
+     "title": "Sh, sh va Ch, ch harflar birikmasi va ularning vazifalari",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 34,
+     "title": "Ng, ng harflar birikmasi va uning vazifasi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 35,
+     "title": "Qo‘sh undoshlar talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 36,
+     "title": "Qator undoshlar talaffuzi va imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 37,
+     "title": "Asos va qo‘shimchalar imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 38,
+     "title": "Asos va qo‘shimchalar imlosi (davomi)",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 39,
+     "title": "Qo‘shib yozish",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 40,
+     "title": "Ajratib yozish",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 41,
+     "title": "Bosh harflar imlosi",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 42,
+     "title": "Chiziqcha bilan yozish",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 43,
+     "title": "Ko‘chirish qoidalari",
+     "section": "Talaffuz va imlo me’yorlari",
+     "cards": 20
+    },
+    {
+     "id": 44,
+     "title": "O‘zbek tilining lug‘at boyligi",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 45,
+     "title": "So‘zlarning shakl va ma’no munosabatiga ko‘ra turlari",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 46,
+     "title": "Sinonimlar. Sinonimik qatorda bosh so‘z",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 47,
+     "title": "Omonimlar. Nutqda omonimlardan foydalanish",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 48,
+     "title": "Antonimlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 49,
+     "title": "Paronimlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 50,
+     "title": "O‘zbek tili leksikasining boyish manbalari. O‘z va o‘zlashgan so‘zlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 51,
+     "title": "Yangi paydo bo‘lgan so‘zlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 52,
+     "title": "Tarixiy va arxaik so‘zlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 53,
+     "title": "Joy nomlari tarixi",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 54,
+     "title": "Ismlar ma’nosi va imlosi",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 55,
+     "title": "Terminlar. Kasbiy terminlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 56,
+     "title": "Iqtisodiyotga oid terminlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 57,
+     "title": "Internetga oid terminlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 58,
+     "title": "Aniq fanlarga oid terminlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 59,
+     "title": "Ijtimoiy-gumanitar fanlarga oid terminlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 60,
+     "title": "Qavm-qarindoshlik bilan bog‘liq so‘zlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 61,
+     "title": "Iboralar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 62,
+     "title": "Iboralar (davomi)",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 63,
+     "title": "Maqollar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 64,
+     "title": "Maqollar (davomi)",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 65,
+     "title": "Hikmatli so‘zlar",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 66,
+     "title": "Hikmatli so‘zlar (davomi)",
+     "section": "Leksikologiya",
+     "cards": 20
+    },
+    {
+     "id": 67,
+     "title": "Lug‘at va uning turlari",
+     "section": "Lug‘atshunoslik",
+     "cards": 20
+    },
+    {
+     "id": 68,
+     "title": "Izohli lug‘at",
+     "section": "Lug‘atshunoslik",
+     "cards": 20
+    },
+    {
+     "id": 69,
+     "title": "Izohli lug‘at (davomi)",
+     "section": "Lug‘atshunoslik",
+     "cards": 20
+    },
+    {
+     "id": 70,
+     "title": "Imlo lug‘ati",
+     "section": "Lug‘atshunoslik",
+     "cards": 20
+    },
+    {
+     "id": 71,
+     "title": "Imlo lug‘ati (davomi)",
+     "section": "Lug‘atshunoslik",
+     "cards": 20
+    },
+    {
+     "id": 72,
+     "title": "Punktuatsiya bo‘limi haqida ma’lumot",
+     "section": "Punktuatsiya",
+     "cards": 20
+    },
+    {
+     "id": 73,
+     "title": "Nuqta va vergulning ishlatilishi",
+     "section": "Punktuatsiya",
+     "cards": 20
+    },
+    {
+     "id": 74,
+     "title": "So‘roq belgisining ishlatilishi",
+     "section": "Punktuatsiya",
+     "cards": 20
+    },
+    {
+     "id": 75,
+     "title": "Undov belgisining ishlatilishi",
+     "section": "Punktuatsiya",
+     "cards": 20
+    },
+    {
+     "id": 76,
+     "title": "Qo‘shtirnoqning ishlatilishi",
+     "section": "Punktuatsiya",
+     "cards": 20
+    },
+    {
+     "id": 77,
+     "title": "Ish qog‘ozlari ustida ishlash. E’lon, xat",
+     "section": "Ish qog‘ozlari",
+     "cards": 20
+    },
+    {
+     "id": 78,
+     "title": "Ish qog‘ozlari ustida ishlash. Tabriknoma",
+     "section": "Ish qog‘ozlari",
+     "cards": 20
+    },
+    {
+     "id": 79,
+     "title": "Ish qog‘ozlari ustida ishlash. Taklifnoma",
+     "section": "Ish qog‘ozlari",
+     "cards": 20
+    },
+    {
+     "id": 80,
+     "title": "Asosiy atamalar lug‘ati va yakuniy takrorlash",
+     "section": "Yakuniy takrorlash",
+     "cards": 20
+    }
+   ]
+  },
+  "ona-tili-6": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "O‘zbekistonda davlat tili va boshqa tillarning rivoji",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "5-sinfda o‘tilganlarni takrorlash",
+     "section": "5-sinfda o‘tilganlarni takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Matn va mavzu",
+     "section": "Matn",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Matn turlari. Hikoya matni",
+     "section": "Matn",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Tasviriy matn",
+     "section": "Matn",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Muhokama matni",
+     "section": "Matn",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Morfologiyaga kirish",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "So‘z tarkibi",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Asos va qo‘shimchalar",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Qo‘shimchalar tasnifi",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "So‘z yasovchi qo‘shimchalar",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Tub va yasama so‘zlar",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Shakl yasovchi qo‘shimchalar va ularning tasnifi",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "So‘z tarkibida tartib",
+     "section": "Morfologiya. So‘z tarkibi",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "To‘plam va tasnif",
+     "section": "So‘z turkumlari",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "So‘z turkumlari",
+     "section": "So‘z turkumlari",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Fe’l",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Harakat va holat fe’llari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "O‘timli va o‘timsiz fe’llar",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Fe’l nisbatlari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Aniq nisbat",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "O‘zlik nisbati",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "Majhul nisbat",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "Orttirma nisbat",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Orttirma nisbat qo‘shimchalarining ishlatilishi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "Birgalik nisbati",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Fe’llarning vazifa shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "Harakat nomi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "Harakat nomining yasalishi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "Sifatdosh",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 31,
+     "title": "Sifatdoshlarning zamon shakllari. O‘tgan zamon sifatdoshi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 32,
+     "title": "Hozirgi va kelasi zamon sifatdoshlari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 33,
+     "title": "Sifatdoshning bo‘lishli va bo‘lishsiz shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 34,
+     "title": "Ravishdosh",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 35,
+     "title": "Ravishdoshlarning ma’no turlari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 36,
+     "title": "Ravishdosh yasovchi qo‘shimchalar talaffuzi va imlosi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 37,
+     "title": "Ko‘makchi fe’llar",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 38,
+     "title": "Ko‘makchi fe’lning ma’nolari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 39,
+     "title": "Fe’llarning yasalishi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 40,
+     "title": "Ayrim fe’l yasovchi qo‘shimchalar imlosi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 41,
+     "title": "Fe’llarning tuzilishiga ko‘ra turlari. Sodda fe’llar",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 42,
+     "title": "Qo‘shma fe’llar",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 43,
+     "title": "Juft fe’llar",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 44,
+     "title": "Fe’lning ma’noviy guruhlari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 45,
+     "title": "Fe’llarning munosabat shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 46,
+     "title": "Fe’llarning zamon shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 47,
+     "title": "O‘tgan zamon shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 48,
+     "title": "O‘tgan zamon shakllarining yasalishi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 49,
+     "title": "O‘tgan zamon shakllarida to‘liqsiz fe’lning ishlatilishi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 50,
+     "title": "Hozirgi zamon shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 51,
+     "title": "Hozirgi zamon shakllarining talaffuzi va imlosi",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 52,
+     "title": "Kelasi zamon shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 53,
+     "title": "Mayl shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 54,
+     "title": "Xabar mayli",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 55,
+     "title": "Buyruq-istak mayli",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 56,
+     "title": "Shart mayli",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 57,
+     "title": "Shaxs-son shakllari",
+     "section": "Fe’l",
+     "cards": 20
+    },
+    {
+     "id": 58,
+     "title": "Ot (umumiy ma’lumot)",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 59,
+     "title": "Otlarning tuzilishiga ko‘ra turlari. Sodda ot",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 60,
+     "title": "Qo‘shma otlar imlosi",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 61,
+     "title": "Juft va takroriy otlar imlosi",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 62,
+     "title": "Atoqli otlarning turlari va imlosi. Shaxs nomlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 63,
+     "title": "Joy nomlari va ularning imlosi",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 64,
+     "title": "Tashkilot, korxona, muassasa nomlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 65,
+     "title": "Tarixiy sana va bayram nomlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 66,
+     "title": "Suv havzalari va inshootlari nomlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 67,
+     "title": "Turdosh otlar",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 68,
+     "title": "Shaxs otlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 69,
+     "title": "Shaxs oti yasovchi qo‘shimchalar va ularning imlosi",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 70,
+     "title": "Narsa otlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 71,
+     "title": "Narsa otlarini yasovchi qo‘shimchalar va ularning imlosi",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 72,
+     "title": "O‘rin-joy otlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 73,
+     "title": "Faoliyat-jarayon otlari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 74,
+     "title": "Aniq va mavhum otlar",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 75,
+     "title": "Mavhum ot yasovchi qo‘shimchalar va ularning imlosi",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 76,
+     "title": "Otlarning lug‘aviy shakllari. Son shakllari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 77,
+     "title": "Otlarning kichraytirish va erkalash shakllari",
+     "section": "Ot",
+     "cards": 20
+    },
+    {
+     "id": 78,
+     "title": "Sifat (umumiy ma’lumot)",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 79,
+     "title": "Sifatlarning yasalishi. Tub va yasama sifatlar",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 80,
+     "title": "Sifat yasovchi qo‘shimchalar va ularning imlosi",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 81,
+     "title": "Sifatlarning tuzilishiga ko‘ra turlari. Sodda sifat",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 82,
+     "title": "Qo‘shma sifat",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 83,
+     "title": "Juft sifatlar va ularning imlosi",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 84,
+     "title": "Takroriy sifatlar va ularning imlosi",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 85,
+     "title": "Asliy va nisbiy sifatlar",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 86,
+     "title": "Sifat darajalari",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 87,
+     "title": "Sifatlarning ma’no guruhlari",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 88,
+     "title": "Sifatlarning otlashuvi",
+     "section": "Sifat",
+     "cards": 20
+    },
+    {
+     "id": 89,
+     "title": "Son (umumiy ma’lumot)",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 90,
+     "title": "Sonlarning ma’no guruhlari",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 91,
+     "title": "Sanoq son",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 92,
+     "title": "Dona son, uning yasalishi",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 93,
+     "title": "Chama son, uning yasalishi",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 94,
+     "title": "Jamlovchi son, uning yasalishi",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 95,
+     "title": "Taqsim son, uning yasalishi",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 96,
+     "title": "Kasr sonlar. Ularning yasalishi va imlosi",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 97,
+     "title": "Hisob so‘zlari",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 98,
+     "title": "Tartib sonlar",
+     "section": "Son",
+     "cards": 20
+    },
+    {
+     "id": 99,
+     "title": "Ravish (umumiy ma’lumot)",
+     "section": "Ravish",
+     "cards": 20
+    },
+    {
+     "id": 100,
+     "title": "Ravishlarning yasalishi. Tub va yasama ravishlar",
+     "section": "Ravish",
+     "cards": 20
+    },
+    {
+     "id": 101,
+     "title": "Ravish yasovchi qo‘shimchalar",
+     "section": "Ravish",
+     "cards": 20
+    },
+    {
+     "id": 102,
+     "title": "Ravishlarning ma’no turlari",
+     "section": "Ravish",
+     "cards": 20
+    },
+    {
+     "id": 103,
+     "title": "Ish qog‘ozlari: tarjimayi hol va ariza",
+     "section": "Ish qog‘ozlari",
+     "cards": 20
+    },
+    {
+     "id": 104,
+     "title": "Asosiy atamalar lug‘ati",
+     "section": "Yakuniy takrorlash",
+     "cards": 20
+    }
+   ]
+  },
+  "ona-tili-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Til va nutq",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "6-sinfda o‘tilganlarni takrorlash",
+     "section": "6-sinfda o‘tilganlarni takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Matnda ko‘p ma’noli, ma’nodosh so‘zlardan foydalanish",
+     "section": "Matn",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Shakldosh, qarama-qarshi ma’noli so‘zlardan foydalanish",
+     "section": "Matn",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Olmosh so‘z turkumi va uning tasnifi",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Ko‘rsatish olmoshlari, ularning talaffuzi va imlosi",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Kishilik olmoshlari",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "O‘zlik olmoshi",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "So‘roq olmoshlari",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Belgilash olmoshlari",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Gumon olmoshlari",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Bo‘lishsizlik olmoshlari",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Olmoshlarning tuzilishiga ko‘ra turlari: sodda, qo‘shma, juft, takroriy",
+     "section": "Olmosh",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Ismlar va ularning munosabat shakllari",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Egalik shakllari va ularning imlosi",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Kelishik shakllari (umumiy)",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Bosh kelishik shakli",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Qaratqich kelishigi shakli",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Tushum kelishigi shakli",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Jo‘nalish kelishigi shakli",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "O‘rin-payt kelishigi shakli",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Chiqish kelishigi shakli",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "Ismlarni kesimga xoslovchi shakllar (bog‘lamalar)",
+     "section": "Ismlarning munosabat shakllari",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "Yordamchi so‘zlar (mustaqil va yordamchi so‘zlar)",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Ko‘makchilar. Sof va vazifadosh ko‘makchilar",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "Ko‘makchilarning ma’no turlari va qo‘shimchalar bilan ma’nodoshligi",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Bog‘lovchilar va ularning vazifasiga ko‘ra turlari",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "Biriktiruv, ayiruv, zidlov va inkor bog‘lovchilari. Yakka va takror bog‘lovchilar",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "Ergashtiruvchi bog‘lovchilar: sabab, aniqlov, shart",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "Yuklama haqida ma’lumot. Sof va vazifadosh yuklamalar",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 31,
+     "title": "Yuklamalarning ma’no turlari va imlosi",
+     "section": "Yordamchi so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 32,
+     "title": "Undov so‘zlar: his-hayajon va buyruq-xitob undovlari",
+     "section": "Alohida olingan so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 33,
+     "title": "Taqlid so‘zlar, ularning tuzilishi va imlosi",
+     "section": "Alohida olingan so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 34,
+     "title": "Modal so‘zlar va ularning ma’no turlari",
+     "section": "Alohida olingan so‘zlar",
+     "cards": 20
+    },
+    {
+     "id": 35,
+     "title": "Matndagi asosiy fikrni aniqlash. Matnni qayta hikoya qilish",
+     "section": "Matn",
+     "cards": 20
+    },
+    {
+     "id": 36,
+     "title": "Ish qog‘ozlari: ariza, tavsifnoma, ma’lumotnoma, ishonchnoma",
+     "section": "Ish qog‘ozlari",
+     "cards": 20
+    },
+    {
+     "id": 37,
+     "title": "Asosiy atamalar lug‘ati",
+     "section": "Yakuniy takrorlash",
+     "cards": 20
+    }
+   ]
+  },
+  "ona-tili-8": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "«So‘zdan so‘zning farqi bor...»",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Adabiy nutq me’yorlari. Nutqning ko‘rinishlari",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "O‘tilganlarni takrorlash: so‘z turkumlari",
+     "section": "O‘tilganlarni takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Ma’lumotnoma matni va ijodiy-tavsifiy matn",
+     "section": "Ijodiy matn. Insho",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Insho — ijodiy ish",
+     "section": "Ijodiy matn. Insho",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Inshoning mavzu va mazmuniga ko‘ra turlari",
+     "section": "Ijodiy matn. Insho",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Insho rejasi. Sodda va murakkab reja",
+     "section": "Ijodiy matn. Insho",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Adabiy va erkin mavzudagi insholar",
+     "section": "Ijodiy matn. Insho",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Inshoga epigraf tanlash",
+     "section": "Ijodiy matn. Insho",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Ilmiy insho. Axborotni badiiy va ilmiy bayon qilish",
+     "section": "Ijodiy matn. Insho",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Sintaksis haqida umumiy tushuncha. So‘z birikmasi",
+     "section": "So‘z birikmasi",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Teng va tobe bog‘lanish. So‘z birikmasining turlari",
+     "section": "So‘z birikmasi",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "So‘z birikmasi va so‘zlar qo‘shilmasi, qo‘shma so‘z",
+     "section": "So‘z birikmasi",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Gap haqida tushuncha",
+     "section": "Gap",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Gapning ifoda maqsadiga ko‘ra turlari",
+     "section": "Gap",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Gapning tuzilishiga ko‘ra turlari: sodda va qo‘shma gap",
+     "section": "Gap",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Sodda gap. Gap bo‘laklari",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Kesim. Fe’l kesim va ot kesim",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Sodda kesim va murakkab kesim",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Bog‘lamalar",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Kesimning birikma va ibora bilan ifodalanishi",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Ot kesim va ega orasida tirening ishlatilishi",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "Ega",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "Egali va egasiz gap",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Atov gap",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "So‘z-gap",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Yig‘iq va yoyiq gap",
+     "section": "Sodda gap. Bosh bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "Hol",
+     "section": "Ikkinchi darajali bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "To‘ldiruvchi",
+     "section": "Ikkinchi darajali bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "Aniqlovchi va uning turlari",
+     "section": "Ikkinchi darajali bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 31,
+     "title": "Gap bo‘laklari tartibi",
+     "section": "Ikkinchi darajali bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 32,
+     "title": "Gap urg‘usi (mantiqiy urg‘u)",
+     "section": "Ikkinchi darajali bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 33,
+     "title": "To‘liq va to‘liqsiz gaplar",
+     "section": "Ikkinchi darajali bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 34,
+     "title": "Gapning uyushiq bo‘laklari",
+     "section": "Uyushiq va ajratilgan bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 35,
+     "title": "Uyushiq bo‘lakli gaplarda umumlashtiruvchi so‘z, ohang va tinish belgilari",
+     "section": "Uyushiq va ajratilgan bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 36,
+     "title": "Ajratilgan bo‘lakli gaplar",
+     "section": "Uyushiq va ajratilgan bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 37,
+     "title": "Ajratilgan bo‘lakli gaplarda ohang va tinish belgilari",
+     "section": "Uyushiq va ajratilgan bo‘laklar",
+     "cards": 20
+    },
+    {
+     "id": 38,
+     "title": "Kiritmalar (kirish so‘zlar)",
+     "section": "Kiritma va undalma",
+     "cards": 20
+    },
+    {
+     "id": 39,
+     "title": "Undalma va undalmalarda tinish belgilari",
+     "section": "Kiritma va undalma",
+     "cards": 20
+    },
+    {
+     "id": 40,
+     "title": "Ish qog‘ozlari: tushuntirish xati, taklifnoma, ma’lumotnoma",
+     "section": "Ish qog‘ozlari",
+     "cards": 20
+    },
+    {
+     "id": 41,
+     "title": "Asosiy atamalar (8-sinf sintaksis)",
+     "section": "Yakuniy takrorlash",
+     "cards": 20
+    }
+   ]
+  },
+  "ona-tili-9": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Dunyo tillari va o‘zbek tili",
+     "section": "Kirish",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "So‘z birikmasi bo‘yicha o‘tilganlarni takrorlash",
+     "section": "O‘tilganlarni takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Gap bo‘laklari bo‘yicha o‘tilganlarni takrorlash",
+     "section": "O‘tilganlarni takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Uyushiq va ajratilgan bo‘laklar bo‘yicha o‘tilganlarni takrorlash",
+     "section": "O‘tilganlarni takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Undalmali va kirish so‘zli gaplar bo‘yicha o‘tilganlarni takrorlash",
+     "section": "O‘tilganlarni takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Sodda va qo‘shma gaplar",
+     "section": "Qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Qo‘shma gap qismlari va ularni bog‘lovchi vositalar",
+     "section": "Qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Qo‘shma gaplar tasnifi",
+     "section": "Qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Bog‘langan qo‘shma gap haqida ma’lumot",
+     "section": "Bog‘langan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Biriktiruv bog‘lovchisi yordamida bog‘langan qo‘shma gaplar",
+     "section": "Bog‘langan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Zidlov bog‘lovchilari yordamida bog‘langan qo‘shma gaplar",
+     "section": "Bog‘langan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Ayiruv bog‘lovchilari yordamida bog‘langan qo‘shma gaplar",
+     "section": "Bog‘langan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Inkor bog‘lovchisi yordamida bog‘langan qo‘shma gaplar",
+     "section": "Bog‘langan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Bo‘lsa, esa so‘zlari yordamida bog‘langan qo‘shma gaplar",
+     "section": "Bog‘langan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Ergashgan qo‘shma gap haqida ma’lumot",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Bosh va ergash gap",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Ergash gapni bosh gapga bog‘lovchi vositalar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Ergashtiruvchi bog‘lovchili ergashgan qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "Ko‘makchili qurilmalar yordamida ergashgan qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Deb so‘zi yordamida ergashgan qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Shart mayli vositasida ergashgan qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Ko‘rsatish olmoshili ergashgan qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "Nisbiy so‘zli ergashgan qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "Ergashgan qo‘shma gaplarning sodda gap bilan ma’nodoshligi",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Kesim ergash gapli qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "Ega ergash gapli qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Hol ergash gapli qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "To‘ldiruvchi ergash gapli qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "Aniqlovchi ergash gapli qo‘shma gaplar",
+     "section": "Ergashgan qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "Bog‘lovchisiz qo‘shma gap haqida ma’lumot",
+     "section": "Bog‘lovchisiz qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 31,
+     "title": "Qo‘shma gap turlarining ma’nodoshligi",
+     "section": "Bog‘lovchisiz qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 32,
+     "title": "Ko‘chirma gapli qo‘shma gap haqida ma’lumot",
+     "section": "Ko‘chirma gapli qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 33,
+     "title": "Ko‘chirma gapli qo‘shma gapning tuzilishi",
+     "section": "Ko‘chirma gapli qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 34,
+     "title": "Ko‘chirma gapli qo‘shma gaplarda tinish belgilarining qo‘llanishi",
+     "section": "Ko‘chirma gapli qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 35,
+     "title": "Ko‘chirma va o‘zlashtirma gaplar",
+     "section": "Ko‘chirma gapli qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 36,
+     "title": "Ko‘chirma gaplarni o‘zlashtirma gapga aylantirish",
+     "section": "Ko‘chirma gapli qo‘shma gaplar",
+     "cards": 20
+    },
+    {
+     "id": 37,
+     "title": "Nutq uslublari haqida ma’lumot",
+     "section": "Nutq uslublari",
+     "cards": 20
+    },
+    {
+     "id": 38,
+     "title": "So‘zlashuv uslubi",
+     "section": "Nutq uslublari",
+     "cards": 20
+    },
+    {
+     "id": 39,
+     "title": "Publitsistik uslub",
+     "section": "Nutq uslublari",
+     "cards": 20
+    },
+    {
+     "id": 40,
+     "title": "Badiiy uslub",
+     "section": "Nutq uslublari",
+     "cards": 20
+    },
+    {
+     "id": 41,
+     "title": "Ilmiy uslub",
+     "section": "Nutq uslublari",
+     "cards": 20
+    },
+    {
+     "id": 42,
+     "title": "Rasmiy uslub (tushuntirish xati, ariza, ma’lumotnoma, bayonnoma, tilxat)",
+     "section": "Nutq uslublari",
+     "cards": 20
+    },
+    {
+     "id": 43,
+     "title": "Insho nazariyasi haqida ma’lumot",
+     "section": "Nutq uslublari",
+     "cards": 20
+    },
+    {
+     "id": 44,
+     "title": "Qo‘shma gaplar bo‘yicha o‘tilganlarni takrorlash",
+     "section": "Yakuniy takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 45,
+     "title": "Ko‘chirma va o‘zlashtirma gaplar, nutq uslublari bo‘yicha takrorlash",
+     "section": "Yakuniy takrorlash",
+     "cards": 20
+    },
+    {
+     "id": 46,
+     "title": "Asosiy atamalar (9-sinf)",
+     "section": "Yakuniy takrorlash",
+     "cards": 20
+    }
+   ]
+  },
+  "ozbekiston-10": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Turkiston o‘lkasi 1917-yil fevral – oktyabr oralig‘ida",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Turkistonda sovet hokimiyatining majburiy tarzda o‘rnatilishi hamda bolsheviklar diktaturasi",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Turkiston Muxtoriyati – tub yerli xalqlar davlatchiligi tarixida yangi bosqich",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "Turkiston o‘lkasida sovet hokimiyati boshqaruv tizimining tuzilishi va iqtisodiyot sohasidagi o‘zgarishlar",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "Turkiston ASSRda sovet hokimiyatiga qarshi qurolli harakatlar",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "Buxoro amirligida islohotlar uchun kurash hamda qizil armiya tajovuzi. BXSR",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "Xiva xonligida ahvol hamda xon hokimiyatining ag‘darilishi. XXSRning tuzilishi",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 8,
+     "title": "BXSR va XXSRda qizil armiyaga qarshi kurash",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "O‘rta Osiyo respublikalarida o‘tkazilgan milliy-hududiy chegaralanish va uning oqibatlari",
+     "section": "I bob. Turkistonda sovet hokimiyatining o‘rnatilishi va mustaqillik uchun kurash (1917–1924)",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "O‘zbekiston SSRning tashkil topishi",
+     "section": "II bob. Sovet hokimiyatining O‘zbekistonda yuritgan siyosati (1925–1939)",
+     "cards": 15
+    },
+    {
+     "id": 11,
+     "title": "O‘zbekistonda qishloq xo‘jaligini kollektivlashtirish siyosati hamda quloqlarning surgun qilinishi",
+     "section": "II bob. Sovet hokimiyatining O‘zbekistonda yuritgan siyosati (1925–1939)",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "O‘zbekistonda industrlashtirish siyosatining amalga oshirilishi va kadrlar masalasi",
+     "section": "II bob. Sovet hokimiyatining O‘zbekistonda yuritgan siyosati (1925–1939)",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "O‘zbek xotin-qizlarining ozodlikka chiqarish jarayoni va muammolar",
+     "section": "II bob. Sovet hokimiyatining O‘zbekistonda yuritgan siyosati (1925–1939)",
+     "cards": 15
+    },
+    {
+     "id": 14,
+     "title": "O‘zbekistonda sovet hokimiyati yuritgan madaniy siyosat",
+     "section": "II bob. Sovet hokimiyatining O‘zbekistonda yuritgan siyosati (1925–1939)",
+     "cards": 15
+    },
+    {
+     "id": 15,
+     "title": "Sovet hokimiyatining O‘zbekistondagi qatag‘onlik siyosati: uning mohiyati va oqibatlari",
+     "section": "II bob. Sovet hokimiyatining O‘zbekistonda yuritgan siyosati (1925–1939)",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "Ikkinchi jahon urushining boshlanishi hamda O‘zbekistonning urush girdobiga tortilishi",
+     "section": "III bob. O‘zbekiston Ikkinchi jahon urushi yillarida (1939–1945)",
+     "cards": 15
+    },
+    {
+     "id": 17,
+     "title": "O‘zbekiston sanoati va qishloq xo‘jaligi front xizmatida",
+     "section": "III bob. O‘zbekiston Ikkinchi jahon urushi yillarida (1939–1945)",
+     "cards": 15
+    },
+    {
+     "id": 18,
+     "title": "O‘zbekistonliklarning frontdagi jasorati va qahramonliklari",
+     "section": "III bob. O‘zbekiston Ikkinchi jahon urushi yillarida (1939–1945)",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "O‘zbekiston fani va madaniyati – g‘alaba uchun xizmatda",
+     "section": "III bob. O‘zbekiston Ikkinchi jahon urushi yillarida (1939–1945)",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "O‘zbekiston xalq xo‘jaligining urushdan keyingi ahvoli",
+     "section": "IV bob. O‘zbekistonning ijtimoiy-iqtisodiy ahvoli (1945–1959)",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "Ziyolilarning qatag‘on qilinishi va sovet jamiyatida shaxsga sig‘inishning fosh qilinishi",
+     "section": "IV bob. O‘zbekistonning ijtimoiy-iqtisodiy ahvoli (1945–1959)",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "O‘zbekistonda sanoatning bir tomonlama rivojlanishi",
+     "section": "IV bob. O‘zbekistonning ijtimoiy-iqtisodiy ahvoli (1945–1959)",
+     "cards": 15
+    },
+    {
+     "id": 23,
+     "title": "O‘zbekistonning siyosiy hayotidagi o‘zgarishlar hamda sovetlarning partiya organlariga qaramligi",
+     "section": "V bob. O‘zbekiston barqaror rivojlanish davrida (1959–1983)",
+     "cards": 15
+    },
+    {
+     "id": 24,
+     "title": "O‘zbekistonda yoqilg‘i va tog‘-kon sanoatining vujudga keltirilishi hamda aholi milliy tarkibidagi o‘zgarishlar",
+     "section": "V bob. O‘zbekiston barqaror rivojlanish davrida (1959–1983)",
+     "cards": 15
+    },
+    {
+     "id": 25,
+     "title": "O‘zbekistonda ekologik vaziyatning og‘irlashuvi va Orol fojiasi",
+     "section": "V bob. O‘zbekiston barqaror rivojlanish davrida (1959–1983)",
+     "cards": 15
+    },
+    {
+     "id": 26,
+     "title": "O‘zbekistonda \"paxta ishi\" va uning oqibatlari",
+     "section": "VI bob. Sovet hokimiyatining inqirozi va mustaqillik uchun harakatlar (1984–1991)",
+     "cards": 15
+    },
+    {
+     "id": 27,
+     "title": "Qayta qurish siyosati va uning inqirozi. Farg‘ona fojialari",
+     "section": "VI bob. Sovet hokimiyatining inqirozi va mustaqillik uchun harakatlar (1984–1991)",
+     "cards": 15
+    },
+    {
+     "id": 28,
+     "title": "O‘zbekiston mustaqillikka erishish ostonasida",
+     "section": "VI bob. Sovet hokimiyatining inqirozi va mustaqillik uchun harakatlar (1984–1991)",
+     "cards": 15
+    }
+   ]
+  },
+  "ozbekiston-11": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "O‘zbekiston Respublikasi mustaqilligining qo‘lga kiritilishi",
+     "section": "I bob. Mustaqillikning e’lon qilinishi va ijtimoiy-siyosiy islohotlar",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "O‘zbekiston Respublikasi milliy davlatchiligining shakllanishi va rivojlanishi",
+     "section": "I bob. Mustaqillikning e’lon qilinishi va ijtimoiy-siyosiy islohotlar",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Fuqarolik jamiyati g‘oyasining rivojlanish tarixi",
+     "section": "II bob. O‘zbekistonda fuqarolik jamiyati",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "O‘zbekistonda fuqarolik jamiyati rivojlanishining asosiy bosqichlari va istiqbollari",
+     "section": "II bob. O‘zbekistonda fuqarolik jamiyati",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "O‘zbek modelining ishlab chiqilishi. Iqtisodiy islohotlarning boshlanishi",
+     "section": "III bob. Iqtisodiy islohotlar va ijtimoiy siyosat",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "Mamlakat ishlab chiqarish salohiyatining oshirilishi va jahon iqtisodiy tizimiga integratsiyalashuvi",
+     "section": "III bob. Iqtisodiy islohotlar va ijtimoiy siyosat",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "Ijtimoiy siyosat va uning amalga oshirilish bosqichlari",
+     "section": "III bob. Iqtisodiy islohotlar va ijtimoiy siyosat",
+     "cards": 15
+    },
+    {
+     "id": 8,
+     "title": "O‘zbekistonda millatlararo munosabatlar va bag‘rikenglik",
+     "section": "IV bob. Etnik va konfessiyalararo munosabatlar",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "O‘zbekistonda konfessiyalararo munosabatlar",
+     "section": "IV bob. Etnik va konfessiyalararo munosabatlar",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "Umumiy va o‘rta maxsus ta’lim tizimi",
+     "section": "V bob. Ta’lim tizimi islohotlari va kadrlar tayyorlash",
+     "cards": 15
+    },
+    {
+     "id": 11,
+     "title": "Oliy ta’lim va undan keyingi ta’limning takomillashtirilishi",
+     "section": "V bob. Ta’lim tizimi islohotlari va kadrlar tayyorlash",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "O‘zbekistonda ilm-fan",
+     "section": "VI bob. Mustaqillik yillarida ilm-fan va sportning rivojlanishi",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "O‘zbekiston Respublikasida jismoniy tarbiya va sportning rivojlanishi",
+     "section": "VI bob. Mustaqillik yillarida ilm-fan va sportning rivojlanishi",
+     "cards": 15
+    },
+    {
+     "id": 14,
+     "title": "O‘zbekistonda yoshlar siyosati",
+     "section": "VI bob. Mustaqillik yillarida ilm-fan va sportning rivojlanishi",
+     "cards": 15
+    },
+    {
+     "id": 15,
+     "title": "O‘zbekistonda ma’naviy va tarixiy merosning tiklanishi",
+     "section": "VII bob. Ma’naviy va madaniy taraqqiyot",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "O‘zbekistonda madaniyat va san’at",
+     "section": "VII bob. Ma’naviy va madaniy taraqqiyot",
+     "cards": 15
+    },
+    {
+     "id": 17,
+     "title": "O‘zbekiston Respublikasi tashqi siyosiy faoliyatining shakllanishi va uning ustuvor yo‘nalishlari",
+     "section": "VIII bob. Tashqi siyosat va ikki tomonlama munosabatlar",
+     "cards": 15
+    },
+    {
+     "id": 18,
+     "title": "O‘zbekistonning Markaziy Osiyo mamlakatlari bilan o‘zaro hamkorligi",
+     "section": "VIII bob. Tashqi siyosat va ikki tomonlama munosabatlar",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "O‘zbekiston Respublikasining Rossiya, Xitoy va AQSh bilan o‘zaro munosabatlari",
+     "section": "VIII bob. Tashqi siyosat va ikki tomonlama munosabatlar",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "O‘zbekistonning Yaponiya, Hindiston va Koreya Respublikasi bilan ikki tomonlama aloqalarining rivojlanishi",
+     "section": "VIII bob. Tashqi siyosat va ikki tomonlama munosabatlar",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "O‘zbekistonning BMT doirasidagi faoliyati va tinchlikparvar tashqi siyosati",
+     "section": "IX bob. Ko‘p tomonlama hamkorlik",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "O‘zbekistonning mintaqaviy tashkilotlar doirasida ko‘p tomonlama hamkorligi",
+     "section": "IX bob. Ko‘p tomonlama hamkorlik",
+     "cards": 15
+    }
+   ]
+  },
+  "ozbekiston-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Ijtimoiy-iqtisodiy o‘zgarishlar",
+     "section": "I bob. O‘rta asrlarda yerga egalik munosabatlarining shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Ilk o‘rta asrlarda Xorazm, Xioniylar, Kidariylar davlatlari",
+     "section": "I bob. O‘rta asrlarda yerga egalik munosabatlarining shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Eftallar davlati",
+     "section": "I bob. O‘rta asrlarda yerga egalik munosabatlarining shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "O‘rta Osiyo xalqlari Turk xoqonligi davrida",
+     "section": "I bob. O‘rta asrlarda yerga egalik munosabatlarining shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "G‘arbiy turk xoqonligi",
+     "section": "I bob. O‘rta asrlarda yerga egalik munosabatlarining shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "Mahalliy hokimliklarning tashkil topishi",
+     "section": "I bob. O‘rta asrlarda yerga egalik munosabatlarining shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "VI–VII asrlarda madaniy hayot",
+     "section": "I bob. O‘rta asrlarda yerga egalik munosabatlarining shakllanishi",
+     "cards": 15
+    },
+    {
+     "id": 8,
+     "title": "Movarounnahrda Arab xalifaligining o‘rnatilishi",
+     "section": "II bob. Arab xalifaligi davrida Movarounnahr",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "Movarounnahrda Islom dinining yoyilishi",
+     "section": "II bob. Arab xalifaligi davrida Movarounnahr",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "Xalifalikka qarshi xalq noroziligi",
+     "section": "II bob. Arab xalifaligi davrida Movarounnahr",
+     "cards": 15
+    },
+    {
+     "id": 11,
+     "title": "Abbosiylar davrida Xuroson va Movarounnahr",
+     "section": "II bob. Arab xalifaligi davrida Movarounnahr",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "Qarluqlar, o‘g‘uzlar, tohiriylar",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "Somoniylar",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 14,
+     "title": "Somoniylar davrida ijtimoiy-iqtisodiy hayot",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 15,
+     "title": "G‘aznaviylar",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "Qoraxoniylar",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 17,
+     "title": "Xorazm davlati va uning yuksalishi",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 18,
+     "title": "Xorazmshoh va Chingizxon munosabatlari",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "Muhammad Xorazmshohning mudofaa tadbirlari va uning oqibati",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "Jaloliddin Manguberdining Xorazm taxtiga o‘tirishi",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "Jaloliddin Manguberdi – mohir sarkarda",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "Jaloliddin Manguberdi – Vatan qahramoni",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 23,
+     "title": "Chig‘atoy ulusining tashkil topishi",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 24,
+     "title": "Chig‘atoy ulusida ijtimoiy-iqtisodiy hayot",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 25,
+     "title": "Etnik jarayonlar va o‘zbek xalqining shakllanishi",
+     "section": "III bob. Movarounnahrda mustaqil davlatlarning tashkil topishi",
+     "cards": 15
+    },
+    {
+     "id": 26,
+     "title": "Movarounnahr va Xorazmning madaniy hayoti",
+     "section": "IV bob. Ajdodlarimizning ilmiy merosi",
+     "cards": 15
+    },
+    {
+     "id": 27,
+     "title": "Adabiyot (X–XII asrlar)",
+     "section": "IV bob. Ajdodlarimizning ilmiy merosi",
+     "cards": 15
+    },
+    {
+     "id": 28,
+     "title": "Diniy bilimlarning rivojlanishi",
+     "section": "IV bob. Ajdodlarimizning ilmiy merosi",
+     "cards": 15
+    },
+    {
+     "id": 29,
+     "title": "Me’morchilik, san’at va musiqa",
+     "section": "IV bob. Ajdodlarimizning ilmiy merosi",
+     "cards": 15
+    },
+    {
+     "id": 30,
+     "title": "XIV asr o‘rtalarida Movarounnahrda ijtimoiy-siyosiy vaziyat",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 31,
+     "title": "Amir Temur – markazlashgan davlat asoschisi",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 32,
+     "title": "Amir Temur saltanatida davlat boshqaruvi va harbiy tizim",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 33,
+     "title": "Amir Temurning tashqi siyosati",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 34,
+     "title": "Amir Temurning jahon tarixida tutgan o‘rni",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 35,
+     "title": "Temuriylar davridagi siyosiy jarayonlar",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 36,
+     "title": "Mirzo Ulug‘bek hukmronligi davrida Movarounnahr",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 37,
+     "title": "Temuriylar saltanatining inqirozga yuz tutishi",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 38,
+     "title": "Ijtimoiy-iqtisodiy taraqqiyot va bunyodkorlik",
+     "section": "V bob. Amir Temur va temuriylar davri",
+     "cards": 15
+    },
+    {
+     "id": 39,
+     "title": "Ta’lim tizimi",
+     "section": "VI bob. XIV–XV asrlarda fan va madaniyat",
+     "cards": 15
+    },
+    {
+     "id": 40,
+     "title": "Aniq fanlarning rivojlanishi",
+     "section": "VI bob. XIV–XV asrlarda fan va madaniyat",
+     "cards": 15
+    },
+    {
+     "id": 41,
+     "title": "Adabiyot (XIV–XV asrlar)",
+     "section": "VI bob. XIV–XV asrlarda fan va madaniyat",
+     "cards": 15
+    },
+    {
+     "id": 42,
+     "title": "Tasviriy san’at",
+     "section": "VI bob. XIV–XV asrlarda fan va madaniyat",
+     "cards": 15
+    }
+   ]
+  },
+  "ozbekiston-8": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Dashti Qipchoqdagi siyosiy vaziyat",
+     "section": "I bob. XV asr oxiri – XVI asr boshida Movarounnahr va Xurosondagi siyosiy vaziyat",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Movarounnahr va Xurosondagi siyosiy vaziyat",
+     "section": "I bob. XV asr oxiri – XVI asr boshida Movarounnahr va Xurosondagi siyosiy vaziyat",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Zahiriddin Muhammad Bobur va Muhammad Shayboniyxon munosabatlari",
+     "section": "I bob. XV asr oxiri – XVI asr boshida Movarounnahr va Xurosondagi siyosiy vaziyat",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "Movarounnahr va Xurosonda shayboniylar hukmronligining o‘rnatilishi",
+     "section": "I bob. XV asr oxiri – XVI asr boshida Movarounnahr va Xurosondagi siyosiy vaziyat",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "Buxoro xonligining tashkil topishi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "Abdullaxon II davrida Buxoro xonligining yuksalishi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "Buxoro xonligida ashtarxoniylar sulolasi hukmronligining o‘rnatilishi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 8,
+     "title": "Buxoro xonligida markaziy hokimiyatning zaiflashuvi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 9,
+     "title": "Buxoro xonligida davlat boshqaruvi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "Buxoro xonligida harbiy ish",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 14
+    },
+    {
+     "id": 11,
+     "title": "Buxoro xonligida ijtimoiy-iqtisodiy hayot",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "Buxoro xonligining tashqi siyosati",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "Buxoro xonligida madaniy hayot",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 14,
+     "title": "Buxoro amirligining tashkil topishi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 15,
+     "title": "Amirlikda markaziy hokimiyatning mustahkamlanishi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 16,
+     "title": "Buxoro amirligida davlat boshqaruvi",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 17,
+     "title": "Buxoro amirligida harbiy ish",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 18,
+     "title": "Buxoro amirligida ijtimoiy-iqtisodiy hayot",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "Amirlik shaharlari. Ichki va tashqi savdo",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 20,
+     "title": "Buxoro amirligining tashqi siyosati",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "Buxoro amirligida madaniy hayot",
+     "section": "II bob. Buxoro xonligi va Buxoro amirligi",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "Xiva xonligining tashkil topishi",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 23,
+     "title": "XVII–XVIII asrning birinchi yarmida xonlikdagi siyosiy ahvol",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 24,
+     "title": "Xiva xonligida qo‘ng‘irotlar sulolasi hukmronligining o‘rnatilishi",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 25,
+     "title": "Xiva xonligida davlat boshqaruvi",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 26,
+     "title": "Xiva xonligida ijtimoiy-iqtisodiy hayot. Shaharlar hayoti",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 27,
+     "title": "Xiva xonligining tashqi siyosati",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 28,
+     "title": "Xiva xonligida madaniy hayot",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 29,
+     "title": "Xiva xonligi tarixi bo‘yicha manbalar",
+     "section": "III bob. Xiva xonligi",
+     "cards": 14
+    },
+    {
+     "id": 30,
+     "title": "XVI–XIX asrning birinchi yarmida qoraqalpoqlar",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 31,
+     "title": "Qoraqalpoqlarda madaniy va ma’naviy hayot",
+     "section": "III bob. Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 32,
+     "title": "Qo‘qon xonligining tashkil topishi",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    },
+    {
+     "id": 33,
+     "title": "XVIII asr ikkinchi yarmi – XIX asr birinchi yarmida Qo‘qon xonligida siyosiy ahvol",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    },
+    {
+     "id": 34,
+     "title": "Qo‘qon xonligida davlat boshqaruvi",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    },
+    {
+     "id": 35,
+     "title": "Qo‘qon xonligida harbiy ish",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 14
+    },
+    {
+     "id": 36,
+     "title": "Qo‘qon xonligida ijtimoiy-iqtisodiy hayot",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    },
+    {
+     "id": 37,
+     "title": "Qo‘qon xonligining tashqi siyosati",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    },
+    {
+     "id": 38,
+     "title": "Qo‘qon xonligida madaniy hayot",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    },
+    {
+     "id": 39,
+     "title": "Qo‘qon xonligida ta’lim",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    },
+    {
+     "id": 40,
+     "title": "O‘zbek davlatlarining taraqqiyotda orqada qolish sabablari va oqibatlari",
+     "section": "IV bob. XVIII–XIX asrning birinchi yarmida Qo‘qon xonligi",
+     "cards": 15
+    }
+   ]
+  },
+  "ozbekiston-9": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "XIX asr o‘rtalarida O‘rta Osiyo davlatlarining hududi va aholisi",
+     "section": "I bo‘lim. XIX asr o‘rtalarida o‘zbek xonliklari",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "XIX asr o‘rtalarida o‘zbek xonliklarining ma’muriy boshqaruv tizimi",
+     "section": "I bo‘lim. XIX asr o‘rtalarida o‘zbek xonliklari",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "XIX asr o‘rtalarida o‘zbek xonliklarining ijtimoiy-iqtisodiy hayoti",
+     "section": "I bo‘lim. XIX asr o‘rtalarida o‘zbek xonliklari",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "XIX asr o‘rtalarida O‘rta Osiyo aholisining madaniy hayoti",
+     "section": "I bo‘lim. XIX asr o‘rtalarida o‘zbek xonliklari",
+     "cards": 15
+    },
+    {
+     "id": 5,
+     "title": "Rossiya imperiyasi tomonidan O‘rta Osiyoni bosib olish uchun istilochilik harakatlarining boshlanishi",
+     "section": "II bo‘lim. Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+     "cards": 15
+    },
+    {
+     "id": 6,
+     "title": "Toshkentning bosib olinishi",
+     "section": "II bo‘lim. Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+     "cards": 15
+    },
+    {
+     "id": 7,
+     "title": "Turkiston general-gubernatorligining tashkil etilishi",
+     "section": "II bo‘lim. Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+     "cards": 14
+    },
+    {
+     "id": 8,
+     "title": "Buxoro amirligiga qarshi harbiy harakatlarning boshlanishi",
+     "section": "II bo‘lim. Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+     "cards": 13
+    },
+    {
+     "id": 9,
+     "title": "Buxoro amirligi ustidan Rossiya imperiyasi protektoratining o‘rnatilishi",
+     "section": "II bo‘lim. Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+     "cards": 15
+    },
+    {
+     "id": 10,
+     "title": "Xiva xonligi ustidan Rossiya imperiyasi protektoratining o‘rnatilishi",
+     "section": "II bo‘lim. Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+     "cards": 15
+    },
+    {
+     "id": 11,
+     "title": "Qo‘qon xonligining bosib olinishi",
+     "section": "II bo‘lim. Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+     "cards": 15
+    },
+    {
+     "id": 12,
+     "title": "Turkiston general-gubernatorligining siyosiy-ma’muriy boshqaruv tizimi",
+     "section": "III bo‘lim. Rossiya imperiyasining Turkistondagi mustamlakachilik siyosati",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "Turkiston o‘lkasida Rossiya imperiyasining yer-suv siyosati",
+     "section": "III bo‘lim. Rossiya imperiyasining Turkistondagi mustamlakachilik siyosati",
+     "cards": 14
+    },
+    {
+     "id": 14,
+     "title": "Turkistonda sud tizimi va harbiy politsiya tartibotining o‘rnatilishi",
+     "section": "III bo‘lim. Rossiya imperiyasining Turkistondagi mustamlakachilik siyosati",
+     "cards": 14
+    },
+    {
+     "id": 15,
+     "title": "XIX asrning ikkinchi yarmi – XX asr boshlarida Turkistonda ijtimoiy-iqtisodiy ahvol",
+     "section": "III bo‘lim. Rossiya imperiyasining Turkistondagi mustamlakachilik siyosati",
+     "cards": 14
+    },
+    {
+     "id": 16,
+     "title": "Turkistonda milliy-ozodlik harakatlarining boshlanishi va uning sabablari",
+     "section": "IV bo‘lim. XIX asr oxirida Turkistondagi milliy-ozodlik harakatlari",
+     "cards": 13
+    },
+    {
+     "id": 17,
+     "title": "Toshkentda «Vabo isyoni»",
+     "section": "IV bo‘lim. XIX asr oxirida Turkistondagi milliy-ozodlik harakatlari",
+     "cards": 13
+    },
+    {
+     "id": 18,
+     "title": "Andijon qo‘zg‘oloni",
+     "section": "IV bo‘lim. XIX asr oxirida Turkistondagi milliy-ozodlik harakatlari",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "Milliy-ozodlik harakatlarining ahamiyati",
+     "section": "IV bo‘lim. XIX asr oxirida Turkistondagi milliy-ozodlik harakatlari",
+     "cards": 12
+    },
+    {
+     "id": 20,
+     "title": "XIX asrning ikkinchi yarmi – XX asr boshlarida qoraqalpoqlarning hududiy joylashuvi va ijtimoiy hayoti",
+     "section": "V bo‘lim. XIX asrning ikkinchi yarmi – XX asr boshlarida qoraqalpoqlar",
+     "cards": 14
+    },
+    {
+     "id": 21,
+     "title": "Qoraqalpoqlarda soliq va majburiyatlar. Xalq qo‘zg‘olonlari",
+     "section": "V bo‘lim. XIX asrning ikkinchi yarmi – XX asr boshlarida qoraqalpoqlar",
+     "cards": 14
+    },
+    {
+     "id": 22,
+     "title": "Qoraqalpoqlar Turkiston general-gubernatorligi tarkibida",
+     "section": "V bo‘lim. XIX asrning ikkinchi yarmi – XX asr boshlarida qoraqalpoqlar",
+     "cards": 13
+    },
+    {
+     "id": 23,
+     "title": "XIX asrning ikkinchi yarmi – XX asr boshlarida qoraqalpoqlar madaniyati",
+     "section": "V bo‘lim. XIX asrning ikkinchi yarmi – XX asr boshlarida qoraqalpoqlar",
+     "cards": 15
+    },
+    {
+     "id": 24,
+     "title": "Jadidchilik harakatining vujudga kelishi",
+     "section": "VI bo‘lim. Jadidlar harakati",
+     "cards": 15
+    },
+    {
+     "id": 25,
+     "title": "Jadidlarning dasturiy maqsad va vazifalari",
+     "section": "VI bo‘lim. Jadidlar harakati",
+     "cards": 14
+    },
+    {
+     "id": 26,
+     "title": "Jadidchilik harakati namoyandalari va ularning faoliyati",
+     "section": "VI bo‘lim. Jadidlar harakati",
+     "cards": 15
+    },
+    {
+     "id": 27,
+     "title": "Jadidchilik harakatining Turkiston ijtimoiy-siyosiy va madaniy hayotiga ta’siri",
+     "section": "VI bo‘lim. Jadidlar harakati",
+     "cards": 14
+    },
+    {
+     "id": 28,
+     "title": "Birinchi jahon urushining boshlanishi va uning Turkistonga ta’siri",
+     "section": "VII bo‘lim. Turkiston va Birinchi jahon urushi",
+     "cards": 13
+    },
+    {
+     "id": 29,
+     "title": "Turkistonda 1916-yilgi qo‘zg‘olonning boshlanishi",
+     "section": "VII bo‘lim. Turkiston va Birinchi jahon urushi",
+     "cards": 15
+    },
+    {
+     "id": 30,
+     "title": "Jizzax qo‘zg‘oloni",
+     "section": "VII bo‘lim. Turkiston va Birinchi jahon urushi",
+     "cards": 14
+    },
+    {
+     "id": 31,
+     "title": "Turkistonda 1916-yilgi voqealarning oqibatlari va ahamiyati",
+     "section": "VII bo‘lim. Turkiston va Birinchi jahon urushi",
+     "cards": 12
+    },
+    {
+     "id": 32,
+     "title": "Buxoro amirligining davlat tuzumi va ijtimoiy-iqtisodiy hayoti",
+     "section": "VIII bo‘lim. Buxoro amirligi va Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 33,
+     "title": "Yosh buxoroliklar faoliyati va Buxoro amirligining tugatilishi",
+     "section": "VIII bo‘lim. Buxoro amirligi va Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 34,
+     "title": "XIX asr oxiri – XX asr boshlarida Xiva xonligining davlat tuzumi va ijtimoiy-iqtisodiy hayoti",
+     "section": "VIII bo‘lim. Buxoro amirligi va Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 35,
+     "title": "Xiva xonligining tugatilishi",
+     "section": "VIII bo‘lim. Buxoro amirligi va Xiva xonligi",
+     "cards": 15
+    },
+    {
+     "id": 36,
+     "title": "Ta’lim tizimi. Matbuot",
+     "section": "IX bo‘lim. XIX asr oxiri – XX asr boshlarida Turkiston madaniyati",
+     "cards": 15
+    },
+    {
+     "id": 37,
+     "title": "Turkistonda ilm-fan taraqqiyoti",
+     "section": "IX bo‘lim. XIX asr oxiri – XX asr boshlarida Turkiston madaniyati",
+     "cards": 15
+    },
+    {
+     "id": 38,
+     "title": "Teatr va musiqa san’ati",
+     "section": "IX bo‘lim. XIX asr oxiri – XX asr boshlarida Turkiston madaniyati",
+     "cards": 15
+    },
+    {
+     "id": 39,
+     "title": "Me’morchilik va tasviriy san’at",
+     "section": "IX bo‘lim. XIX asr oxiri – XX asr boshlarida Turkiston madaniyati",
+     "cards": 15
+    }
+   ]
+  },
+  "tarix-6": {
+   "langs": [
+    "ru"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Qadimgi tarix – taraqqiyotning boshlanishi",
+     "section": "I bo‘lim. Eng qadimgi tuzum",
+     "cards": 20
+    },
+    {
+     "id": 2,
+     "title": "Eng qadimgi odamlarning rivojlanish bosqichlari",
+     "section": "I bo‘lim. Eng qadimgi tuzum",
+     "cards": 20
+    },
+    {
+     "id": 3,
+     "title": "Urug‘chilik jamiyati",
+     "section": "I bo‘lim. Eng qadimgi tuzum",
+     "cards": 20
+    },
+    {
+     "id": 4,
+     "title": "Eneolit va bronza davri",
+     "section": "I bo‘lim. Eng qadimgi tuzum",
+     "cards": 20
+    },
+    {
+     "id": 5,
+     "title": "Temir davriga o‘tishda O‘rta Osiyoning rivojlanishi",
+     "section": "I bo‘lim. Eng qadimgi tuzum",
+     "cards": 20
+    },
+    {
+     "id": 6,
+     "title": "Nil vodiysi va uning aholisi",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 7,
+     "title": "Qadimgi Misr",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 8,
+     "title": "Qadimgi Misrda din",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 9,
+     "title": "Piramidalar va daxmalar",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 10,
+     "title": "Qadimgi Misr madaniyati",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 11,
+     "title": "Mesopotamiya sivilizatsiyalari",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 12,
+     "title": "Bobil podsholigi",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 13,
+     "title": "Old Osiyo davlatlari",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 14,
+     "title": "Ahamoniylar davlati",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 15,
+     "title": "Qadimgi Hindiston sivilizatsiyasi",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 16,
+     "title": "Miloddan avvalgi I ming yillikda Hindiston",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Qadimgi Xitoy sivilizatsiyalari",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 18,
+     "title": "Miloddan avvalgi III – milodiy II asrlarda Xitoy",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 19,
+     "title": "O‘zbekiston hududidagi ilk davlatlar",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 20,
+     "title": "Zardushtiylik",
+     "section": "II bo‘lim. Qadimgi Sharq va O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 21,
+     "title": "Antik tarixning boshlanishi",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 22,
+     "title": "Qadimgi Yunonistonning yuksalishi",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 23,
+     "title": "Yunon koloniyalari",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 24,
+     "title": "Afinada demokratiya",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 25,
+     "title": "Yunon-fors urushlari",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 26,
+     "title": "Yunonistonning Makedoniya tomonidan bosib olinishi",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 27,
+     "title": "Fuqaro tarbiyasi",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 28,
+     "title": "Qadimgi Yunoniston madaniyati",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 29,
+     "title": "Qadimgi Yunoniston olimlari va mutafakkirlari",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 30,
+     "title": "Qadimgi Yunoniston afsonalari",
+     "section": "III bo‘lim. Qadimgi Yunoniston",
+     "cards": 20
+    },
+    {
+     "id": 31,
+     "title": "O‘rta Osiyoda ahamoniylar hukmronligi",
+     "section": "IV bo‘lim. Mil. avv. VI – milodiy III asrlarda O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 32,
+     "title": "O‘rta Osiyo xalqlarining yunon-makedon istilochilariga qarshi kurashi",
+     "section": "IV bo‘lim. Mil. avv. VI – milodiy III asrlarda O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 33,
+     "title": "Salavkiylar davlati va Yunon-Baqtriya podsholigi",
+     "section": "IV bo‘lim. Mil. avv. VI – milodiy III asrlarda O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 34,
+     "title": "Qadimgi Xorazm, Qang‘ va Davan davlati",
+     "section": "IV bo‘lim. Mil. avv. VI – milodiy III asrlarda O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 35,
+     "title": "Kushon davlati",
+     "section": "IV bo‘lim. Mil. avv. VI – milodiy III asrlarda O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 36,
+     "title": "Buyuk Ipak yo‘li",
+     "section": "IV bo‘lim. Mil. avv. VI – milodiy III asrlarda O‘rta Osiyo",
+     "cards": 20
+    },
+    {
+     "id": 37,
+     "title": "Qadimgi Italiya",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    },
+    {
+     "id": 38,
+     "title": "Rim respublikasi",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    },
+    {
+     "id": 39,
+     "title": "Rim respublikasining hayoti",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    },
+    {
+     "id": 40,
+     "title": "O‘rtayer dengizida hukmronlik uchun kurash",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    },
+    {
+     "id": 41,
+     "title": "Qullar va gladiatorlar",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    },
+    {
+     "id": 42,
+     "title": "Rim respublikasining qulashi",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    },
+    {
+     "id": 43,
+     "title": "Rim imperiyasining qulashi va zavolga yuz tutishi",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    },
+    {
+     "id": 44,
+     "title": "Qadimgi Rim madaniyati",
+     "section": "V bo‘lim. Qadimgi Rim",
+     "cards": 20
+    }
+   ]
+  }
+ },
+ "curriculum": {
+  "matematika": {
+   "5": {
+    "available": false,
+    "note": "5-sinf PDF darsligi taqdim etilmagan",
+    "lessons": []
+   },
+   "6": {
+    "available": true,
+    "note": "Matematika to‘liq kursi",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 1
+     },
+     {
+      "id": 2,
+      "cards": 1
+     },
+     {
+      "id": 3,
+      "cards": 1
+     },
+     {
+      "id": 4,
+      "cards": 1
+     },
+     {
+      "id": 5,
+      "cards": 1
+     },
+     {
+      "id": 6,
+      "cards": 1
+     },
+     {
+      "id": 7,
+      "cards": 1
+     },
+     {
+      "id": 8,
+      "cards": 1
+     },
+     {
+      "id": 9,
+      "cards": 1
+     },
+     {
+      "id": 10,
+      "cards": 1
+     },
+     {
+      "id": 11,
+      "cards": 1
+     },
+     {
+      "id": 12,
+      "cards": 1
+     },
+     {
+      "id": 13,
+      "cards": 1
+     },
+     {
+      "id": 14,
+      "cards": 1
+     },
+     {
+      "id": 15,
+      "cards": 1
+     },
+     {
+      "id": 16,
+      "cards": 1
+     },
+     {
+      "id": 17,
+      "cards": 1
+     },
+     {
+      "id": 18,
+      "cards": 1
+     },
+     {
+      "id": 19,
+      "cards": 1
+     },
+     {
+      "id": 20,
+      "cards": 1
+     },
+     {
+      "id": 21,
+      "cards": 1
+     },
+     {
+      "id": 22,
+      "cards": 1
+     },
+     {
+      "id": 23,
+      "cards": 1
+     },
+     {
+      "id": 24,
+      "cards": 1
+     },
+     {
+      "id": 25,
+      "cards": 1
+     },
+     {
+      "id": 26,
+      "cards": 1
+     },
+     {
+      "id": 27,
+      "cards": 1
+     },
+     {
+      "id": 28,
+      "cards": 1
+     },
+     {
+      "id": 29,
+      "cards": 1
+     },
+     {
+      "id": 30,
+      "cards": 1
+     },
+     {
+      "id": 31,
+      "cards": 1
+     },
+     {
+      "id": 32,
+      "cards": 1
+     },
+     {
+      "id": 33,
+      "cards": 1
+     },
+     {
+      "id": 34,
+      "cards": 1
+     },
+     {
+      "id": 35,
+      "cards": 1
+     },
+     {
+      "id": 36,
+      "cards": 1
+     },
+     {
+      "id": 37,
+      "cards": 1
+     },
+     {
+      "id": 38,
+      "cards": 1
+     },
+     {
+      "id": 39,
+      "cards": 1
+     },
+     {
+      "id": 40,
+      "cards": 1
+     },
+     {
+      "id": 41,
+      "cards": 1
+     },
+     {
+      "id": 42,
+      "cards": 1
+     },
+     {
+      "id": 43,
+      "cards": 1
+     },
+     {
+      "id": 44,
+      "cards": 1
+     },
+     {
+      "id": 45,
+      "cards": 1
+     },
+     {
+      "id": 46,
+      "cards": 1
+     },
+     {
+      "id": 47,
+      "cards": 1
+     },
+     {
+      "id": 48,
+      "cards": 1
+     }
+    ]
+   },
+   "7": {
+    "available": true,
+    "note": "Algebra va Geometriya to‘liq kursi",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 1
+     },
+     {
+      "id": 2,
+      "cards": 1
+     },
+     {
+      "id": 3,
+      "cards": 1
+     },
+     {
+      "id": 4,
+      "cards": 1
+     },
+     {
+      "id": 5,
+      "cards": 1
+     },
+     {
+      "id": 6,
+      "cards": 1
+     },
+     {
+      "id": 7,
+      "cards": 1
+     },
+     {
+      "id": 8,
+      "cards": 1
+     },
+     {
+      "id": 9,
+      "cards": 1
+     },
+     {
+      "id": 10,
+      "cards": 1
+     },
+     {
+      "id": 11,
+      "cards": 1
+     },
+     {
+      "id": 12,
+      "cards": 1
+     },
+     {
+      "id": 13,
+      "cards": 1
+     },
+     {
+      "id": 14,
+      "cards": 1
+     },
+     {
+      "id": 15,
+      "cards": 1
+     },
+     {
+      "id": 16,
+      "cards": 1
+     },
+     {
+      "id": 17,
+      "cards": 1
+     },
+     {
+      "id": 18,
+      "cards": 1
+     },
+     {
+      "id": 19,
+      "cards": 1
+     },
+     {
+      "id": 20,
+      "cards": 1
+     },
+     {
+      "id": 21,
+      "cards": 1
+     },
+     {
+      "id": 22,
+      "cards": 1
+     },
+     {
+      "id": 23,
+      "cards": 1
+     },
+     {
+      "id": 24,
+      "cards": 1
+     },
+     {
+      "id": 25,
+      "cards": 1
+     },
+     {
+      "id": 26,
+      "cards": 1
+     },
+     {
+      "id": 27,
+      "cards": 1
+     },
+     {
+      "id": 28,
+      "cards": 1
+     },
+     {
+      "id": 29,
+      "cards": 1
+     },
+     {
+      "id": 30,
+      "cards": 1
+     },
+     {
+      "id": 31,
+      "cards": 1
+     },
+     {
+      "id": 32,
+      "cards": 1
+     },
+     {
+      "id": 33,
+      "cards": 1
+     },
+     {
+      "id": 34,
+      "cards": 1
+     },
+     {
+      "id": 35,
+      "cards": 1
+     },
+     {
+      "id": 36,
+      "cards": 1
+     },
+     {
+      "id": 37,
+      "cards": 1
+     },
+     {
+      "id": 38,
+      "cards": 1
+     },
+     {
+      "id": 39,
+      "cards": 1
+     },
+     {
+      "id": 40,
+      "cards": 1
+     },
+     {
+      "id": 41,
+      "cards": 1
+     },
+     {
+      "id": 42,
+      "cards": 1
+     },
+     {
+      "id": 43,
+      "cards": 1
+     },
+     {
+      "id": 44,
+      "cards": 1
+     },
+     {
+      "id": 45,
+      "cards": 1
+     },
+     {
+      "id": 46,
+      "cards": 1
+     },
+     {
+      "id": 47,
+      "cards": 1
+     },
+     {
+      "id": 48,
+      "cards": 1
+     },
+     {
+      "id": 49,
+      "cards": 1
+     },
+     {
+      "id": 50,
+      "cards": 1
+     },
+     {
+      "id": 51,
+      "cards": 1
+     },
+     {
+      "id": 52,
+      "cards": 1
+     },
+     {
+      "id": 53,
+      "cards": 1
+     },
+     {
+      "id": 54,
+      "cards": 1
+     },
+     {
+      "id": 55,
+      "cards": 1
+     },
+     {
+      "id": 56,
+      "cards": 1
+     },
+     {
+      "id": 57,
+      "cards": 1
+     },
+     {
+      "id": 58,
+      "cards": 1
+     },
+     {
+      "id": 59,
+      "cards": 1
+     },
+     {
+      "id": 60,
+      "cards": 1
+     },
+     {
+      "id": 61,
+      "cards": 1
+     },
+     {
+      "id": 62,
+      "cards": 1
+     },
+     {
+      "id": 63,
+      "cards": 1
+     }
+    ]
+   },
+   "8": {
+    "available": true,
+    "note": "Algebra PDF matn qatlami o‘qilmadi",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 1
+     },
+     {
+      "id": 2,
+      "cards": 1
+     },
+     {
+      "id": 3,
+      "cards": 1
+     },
+     {
+      "id": 4,
+      "cards": 1
+     },
+     {
+      "id": 5,
+      "cards": 1
+     },
+     {
+      "id": 6,
+      "cards": 1
+     },
+     {
+      "id": 7,
+      "cards": 1
+     },
+     {
+      "id": 8,
+      "cards": 1
+     },
+     {
+      "id": 9,
+      "cards": 1
+     },
+     {
+      "id": 10,
+      "cards": 1
+     },
+     {
+      "id": 11,
+      "cards": 1
+     },
+     {
+      "id": 12,
+      "cards": 1
+     },
+     {
+      "id": 13,
+      "cards": 1
+     },
+     {
+      "id": 14,
+      "cards": 1
+     },
+     {
+      "id": 15,
+      "cards": 1
+     },
+     {
+      "id": 16,
+      "cards": 1
+     },
+     {
+      "id": 17,
+      "cards": 1
+     },
+     {
+      "id": 18,
+      "cards": 1
+     },
+     {
+      "id": 19,
+      "cards": 1
+     },
+     {
+      "id": 20,
+      "cards": 1
+     },
+     {
+      "id": 21,
+      "cards": 1
+     },
+     {
+      "id": 22,
+      "cards": 1
+     },
+     {
+      "id": 23,
+      "cards": 1
+     },
+     {
+      "id": 24,
+      "cards": 1
+     },
+     {
+      "id": 25,
+      "cards": 1
+     },
+     {
+      "id": 26,
+      "cards": 1
+     },
+     {
+      "id": 27,
+      "cards": 1
+     },
+     {
+      "id": 28,
+      "cards": 1
+     },
+     {
+      "id": 29,
+      "cards": 1
+     },
+     {
+      "id": 30,
+      "cards": 1
+     },
+     {
+      "id": 31,
+      "cards": 1
+     },
+     {
+      "id": 32,
+      "cards": 1
+     },
+     {
+      "id": 33,
+      "cards": 1
+     },
+     {
+      "id": 34,
+      "cards": 1
+     },
+     {
+      "id": 35,
+      "cards": 1
+     },
+     {
+      "id": 36,
+      "cards": 1
+     },
+     {
+      "id": 37,
+      "cards": 1
+     },
+     {
+      "id": 38,
+      "cards": 1
+     },
+     {
+      "id": 39,
+      "cards": 1
+     },
+     {
+      "id": 40,
+      "cards": 1
+     },
+     {
+      "id": 41,
+      "cards": 1
+     },
+     {
+      "id": 42,
+      "cards": 1
+     },
+     {
+      "id": 43,
+      "cards": 1
+     },
+     {
+      "id": 44,
+      "cards": 1
+     },
+     {
+      "id": 45,
+      "cards": 1
+     },
+     {
+      "id": 46,
+      "cards": 1
+     },
+     {
+      "id": 47,
+      "cards": 1
+     },
+     {
+      "id": 48,
+      "cards": 1
+     },
+     {
+      "id": 49,
+      "cards": 1
+     },
+     {
+      "id": 50,
+      "cards": 1
+     },
+     {
+      "id": 51,
+      "cards": 1
+     }
+    ]
+   },
+   "9": {
+    "available": true,
+    "note": "Algebra PDF fayli 0 bayt",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 1
+     },
+     {
+      "id": 2,
+      "cards": 1
+     },
+     {
+      "id": 3,
+      "cards": 1
+     },
+     {
+      "id": 4,
+      "cards": 1
+     },
+     {
+      "id": 5,
+      "cards": 1
+     },
+     {
+      "id": 6,
+      "cards": 1
+     },
+     {
+      "id": 7,
+      "cards": 1
+     },
+     {
+      "id": 8,
+      "cards": 1
+     },
+     {
+      "id": 9,
+      "cards": 1
+     },
+     {
+      "id": 10,
+      "cards": 1
+     },
+     {
+      "id": 11,
+      "cards": 1
+     },
+     {
+      "id": 12,
+      "cards": 1
+     },
+     {
+      "id": 13,
+      "cards": 1
+     },
+     {
+      "id": 14,
+      "cards": 1
+     },
+     {
+      "id": 15,
+      "cards": 1
+     },
+     {
+      "id": 16,
+      "cards": 1
+     },
+     {
+      "id": 17,
+      "cards": 1
+     },
+     {
+      "id": 18,
+      "cards": 1
+     },
+     {
+      "id": 19,
+      "cards": 1
+     },
+     {
+      "id": 20,
+      "cards": 1
+     },
+     {
+      "id": 21,
+      "cards": 1
+     },
+     {
+      "id": 22,
+      "cards": 1
+     },
+     {
+      "id": 23,
+      "cards": 1
+     },
+     {
+      "id": 24,
+      "cards": 1
+     },
+     {
+      "id": 25,
+      "cards": 1
+     },
+     {
+      "id": 26,
+      "cards": 1
+     },
+     {
+      "id": 27,
+      "cards": 1
+     },
+     {
+      "id": 28,
+      "cards": 1
+     },
+     {
+      "id": 29,
+      "cards": 1
+     },
+     {
+      "id": 30,
+      "cards": 1
+     },
+     {
+      "id": 31,
+      "cards": 1
+     },
+     {
+      "id": 32,
+      "cards": 1
+     },
+     {
+      "id": 33,
+      "cards": 1
+     },
+     {
+      "id": 34,
+      "cards": 1
+     },
+     {
+      "id": 35,
+      "cards": 1
+     },
+     {
+      "id": 36,
+      "cards": 1
+     },
+     {
+      "id": 37,
+      "cards": 1
+     },
+     {
+      "id": 38,
+      "cards": 1
+     },
+     {
+      "id": 39,
+      "cards": 1
+     },
+     {
+      "id": 40,
+      "cards": 1
+     }
+    ]
+   },
+   "10": {
+    "available": false,
+    "note": "10-sinf PDF fayllari 0 bayt, qayta yuklash kerak",
+    "lessons": []
+   },
+   "11": {
+    "available": true,
+    "note": "1-qism PDF fayli 0 bayt",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 1
+     },
+     {
+      "id": 2,
+      "cards": 1
+     },
+     {
+      "id": 3,
+      "cards": 1
+     }
+    ]
+   }
+  },
+  "ona-tili": {
+   "6": {
+    "note": "To‘liq darslik asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     },
+     {
+      "id": 46,
+      "cards": 2
+     },
+     {
+      "id": 47,
+      "cards": 2
+     },
+     {
+      "id": 48,
+      "cards": 2
+     },
+     {
+      "id": 49,
+      "cards": 2
+     },
+     {
+      "id": 50,
+      "cards": 2
+     },
+     {
+      "id": 51,
+      "cards": 2
+     },
+     {
+      "id": 52,
+      "cards": 2
+     },
+     {
+      "id": 53,
+      "cards": 2
+     },
+     {
+      "id": 54,
+      "cards": 2
+     },
+     {
+      "id": 55,
+      "cards": 2
+     },
+     {
+      "id": 56,
+      "cards": 2
+     },
+     {
+      "id": 57,
+      "cards": 2
+     },
+     {
+      "id": 58,
+      "cards": 2
+     },
+     {
+      "id": 59,
+      "cards": 2
+     },
+     {
+      "id": 60,
+      "cards": 2
+     },
+     {
+      "id": 61,
+      "cards": 2
+     },
+     {
+      "id": 62,
+      "cards": 2
+     },
+     {
+      "id": 63,
+      "cards": 2
+     },
+     {
+      "id": 64,
+      "cards": 2
+     },
+     {
+      "id": 65,
+      "cards": 2
+     },
+     {
+      "id": 66,
+      "cards": 2
+     },
+     {
+      "id": 67,
+      "cards": 2
+     },
+     {
+      "id": 68,
+      "cards": 2
+     },
+     {
+      "id": 69,
+      "cards": 2
+     },
+     {
+      "id": 70,
+      "cards": 2
+     },
+     {
+      "id": 71,
+      "cards": 2
+     },
+     {
+      "id": 72,
+      "cards": 2
+     },
+     {
+      "id": 73,
+      "cards": 2
+     },
+     {
+      "id": 74,
+      "cards": 2
+     },
+     {
+      "id": 75,
+      "cards": 2
+     },
+     {
+      "id": 76,
+      "cards": 2
+     },
+     {
+      "id": 77,
+      "cards": 2
+     },
+     {
+      "id": 78,
+      "cards": 2
+     },
+     {
+      "id": 79,
+      "cards": 2
+     },
+     {
+      "id": 80,
+      "cards": 2
+     },
+     {
+      "id": 81,
+      "cards": 2
+     },
+     {
+      "id": 82,
+      "cards": 2
+     },
+     {
+      "id": 83,
+      "cards": 2
+     },
+     {
+      "id": 84,
+      "cards": 2
+     },
+     {
+      "id": 85,
+      "cards": 2
+     },
+     {
+      "id": 86,
+      "cards": 2
+     },
+     {
+      "id": 87,
+      "cards": 2
+     },
+     {
+      "id": 88,
+      "cards": 2
+     },
+     {
+      "id": 89,
+      "cards": 2
+     },
+     {
+      "id": 90,
+      "cards": 2
+     },
+     {
+      "id": 91,
+      "cards": 2
+     },
+     {
+      "id": 92,
+      "cards": 2
+     },
+     {
+      "id": 93,
+      "cards": 2
+     },
+     {
+      "id": 94,
+      "cards": 2
+     },
+     {
+      "id": 95,
+      "cards": 2
+     },
+     {
+      "id": 96,
+      "cards": 2
+     },
+     {
+      "id": 97,
+      "cards": 2
+     },
+     {
+      "id": 98,
+      "cards": 2
+     },
+     {
+      "id": 99,
+      "cards": 2
+     },
+     {
+      "id": 100,
+      "cards": 2
+     },
+     {
+      "id": 101,
+      "cards": 2
+     },
+     {
+      "id": 102,
+      "cards": 2
+     },
+     {
+      "id": 103,
+      "cards": 2
+     },
+     {
+      "id": 104,
+      "cards": 2
+     },
+     {
+      "id": 105,
+      "cards": 2
+     },
+     {
+      "id": 106,
+      "cards": 2
+     },
+     {
+      "id": 107,
+      "cards": 2
+     },
+     {
+      "id": 108,
+      "cards": 2
+     },
+     {
+      "id": 109,
+      "cards": 2
+     },
+     {
+      "id": 110,
+      "cards": 2
+     },
+     {
+      "id": 111,
+      "cards": 2
+     },
+     {
+      "id": 112,
+      "cards": 2
+     },
+     {
+      "id": 113,
+      "cards": 2
+     },
+     {
+      "id": 114,
+      "cards": 2
+     },
+     {
+      "id": 115,
+      "cards": 2
+     },
+     {
+      "id": 116,
+      "cards": 2
+     },
+     {
+      "id": 117,
+      "cards": 2
+     },
+     {
+      "id": 118,
+      "cards": 2
+     },
+     {
+      "id": 119,
+      "cards": 2
+     },
+     {
+      "id": 120,
+      "cards": 2
+     },
+     {
+      "id": 121,
+      "cards": 2
+     },
+     {
+      "id": 122,
+      "cards": 2
+     },
+     {
+      "id": 123,
+      "cards": 2
+     },
+     {
+      "id": 124,
+      "cards": 2
+     },
+     {
+      "id": 125,
+      "cards": 2
+     },
+     {
+      "id": 126,
+      "cards": 2
+     },
+     {
+      "id": 127,
+      "cards": 2
+     },
+     {
+      "id": 128,
+      "cards": 2
+     },
+     {
+      "id": 129,
+      "cards": 2
+     },
+     {
+      "id": 130,
+      "cards": 2
+     }
+    ]
+   },
+   "7": {
+    "note": "To‘liq darslik asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     },
+     {
+      "id": 46,
+      "cards": 2
+     },
+     {
+      "id": 47,
+      "cards": 2
+     },
+     {
+      "id": 48,
+      "cards": 2
+     },
+     {
+      "id": 49,
+      "cards": 2
+     },
+     {
+      "id": 50,
+      "cards": 2
+     },
+     {
+      "id": 51,
+      "cards": 2
+     },
+     {
+      "id": 52,
+      "cards": 2
+     },
+     {
+      "id": 53,
+      "cards": 2
+     },
+     {
+      "id": 54,
+      "cards": 2
+     },
+     {
+      "id": 55,
+      "cards": 2
+     },
+     {
+      "id": 56,
+      "cards": 2
+     },
+     {
+      "id": 57,
+      "cards": 2
+     },
+     {
+      "id": 58,
+      "cards": 2
+     },
+     {
+      "id": 59,
+      "cards": 2
+     },
+     {
+      "id": 60,
+      "cards": 2
+     },
+     {
+      "id": 61,
+      "cards": 2
+     },
+     {
+      "id": 62,
+      "cards": 2
+     },
+     {
+      "id": 63,
+      "cards": 2
+     },
+     {
+      "id": 64,
+      "cards": 2
+     },
+     {
+      "id": 65,
+      "cards": 2
+     },
+     {
+      "id": 66,
+      "cards": 2
+     },
+     {
+      "id": 67,
+      "cards": 2
+     },
+     {
+      "id": 68,
+      "cards": 2
+     },
+     {
+      "id": 69,
+      "cards": 2
+     },
+     {
+      "id": 70,
+      "cards": 2
+     },
+     {
+      "id": 71,
+      "cards": 2
+     },
+     {
+      "id": 72,
+      "cards": 2
+     },
+     {
+      "id": 73,
+      "cards": 2
+     },
+     {
+      "id": 74,
+      "cards": 2
+     },
+     {
+      "id": 75,
+      "cards": 2
+     },
+     {
+      "id": 76,
+      "cards": 2
+     },
+     {
+      "id": 77,
+      "cards": 2
+     },
+     {
+      "id": 78,
+      "cards": 2
+     },
+     {
+      "id": 79,
+      "cards": 2
+     },
+     {
+      "id": 80,
+      "cards": 2
+     },
+     {
+      "id": 81,
+      "cards": 2
+     },
+     {
+      "id": 82,
+      "cards": 2
+     },
+     {
+      "id": 83,
+      "cards": 2
+     },
+     {
+      "id": 84,
+      "cards": 2
+     }
+    ]
+   },
+   "8": {
+    "note": "To‘liq darslik asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     },
+     {
+      "id": 46,
+      "cards": 2
+     },
+     {
+      "id": 47,
+      "cards": 2
+     },
+     {
+      "id": 48,
+      "cards": 2
+     },
+     {
+      "id": 49,
+      "cards": 2
+     },
+     {
+      "id": 50,
+      "cards": 2
+     },
+     {
+      "id": 51,
+      "cards": 2
+     },
+     {
+      "id": 52,
+      "cards": 2
+     },
+     {
+      "id": 53,
+      "cards": 2
+     },
+     {
+      "id": 54,
+      "cards": 2
+     },
+     {
+      "id": 55,
+      "cards": 2
+     },
+     {
+      "id": 56,
+      "cards": 2
+     },
+     {
+      "id": 57,
+      "cards": 2
+     },
+     {
+      "id": 58,
+      "cards": 2
+     },
+     {
+      "id": 59,
+      "cards": 2
+     },
+     {
+      "id": 60,
+      "cards": 2
+     },
+     {
+      "id": 61,
+      "cards": 2
+     },
+     {
+      "id": 62,
+      "cards": 2
+     },
+     {
+      "id": 63,
+      "cards": 2
+     },
+     {
+      "id": 64,
+      "cards": 2
+     },
+     {
+      "id": 65,
+      "cards": 2
+     },
+     {
+      "id": 66,
+      "cards": 2
+     },
+     {
+      "id": 67,
+      "cards": 2
+     },
+     {
+      "id": 68,
+      "cards": 2
+     },
+     {
+      "id": 69,
+      "cards": 2
+     },
+     {
+      "id": 70,
+      "cards": 2
+     },
+     {
+      "id": 71,
+      "cards": 2
+     },
+     {
+      "id": 72,
+      "cards": 2
+     },
+     {
+      "id": 73,
+      "cards": 2
+     },
+     {
+      "id": 74,
+      "cards": 2
+     },
+     {
+      "id": 75,
+      "cards": 2
+     },
+     {
+      "id": 76,
+      "cards": 2
+     },
+     {
+      "id": 77,
+      "cards": 2
+     },
+     {
+      "id": 78,
+      "cards": 2
+     },
+     {
+      "id": 79,
+      "cards": 2
+     },
+     {
+      "id": 80,
+      "cards": 2
+     }
+    ]
+   },
+   "9": {
+    "note": "To‘liq darslik asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     },
+     {
+      "id": 46,
+      "cards": 2
+     },
+     {
+      "id": 47,
+      "cards": 2
+     },
+     {
+      "id": 48,
+      "cards": 2
+     },
+     {
+      "id": 49,
+      "cards": 2
+     },
+     {
+      "id": 50,
+      "cards": 2
+     },
+     {
+      "id": 51,
+      "cards": 2
+     },
+     {
+      "id": 52,
+      "cards": 2
+     },
+     {
+      "id": 53,
+      "cards": 2
+     },
+     {
+      "id": 54,
+      "cards": 2
+     },
+     {
+      "id": 55,
+      "cards": 2
+     },
+     {
+      "id": 56,
+      "cards": 2
+     }
+    ]
+   },
+   "10": {
+    "note": "Taqdim etilgan 2-qism darsligi asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     }
+    ]
+   },
+   "11": {
+    "note": "Taqdim etilgan 2-qism darsligi asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     }
+    ]
+   }
+  },
+  "adabiyot": {
+   "6": {
+    "available": true,
+    "note": "2 qism asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     }
+    ]
+   },
+   "7": {
+    "available": true,
+    "note": "1 qism asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     }
+    ]
+   },
+   "8": {
+    "available": false,
+    "note": "PDF fayli shikastlangan: qayta yuklash talab etiladi",
+    "lessons": []
+   },
+   "9": {
+    "available": true,
+    "note": "1 qism asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     },
+     {
+      "id": 46,
+      "cards": 2
+     },
+     {
+      "id": 47,
+      "cards": 2
+     },
+     {
+      "id": 48,
+      "cards": 2
+     },
+     {
+      "id": 49,
+      "cards": 2
+     },
+     {
+      "id": 50,
+      "cards": 2
+     },
+     {
+      "id": 51,
+      "cards": 2
+     },
+     {
+      "id": 52,
+      "cards": 2
+     },
+     {
+      "id": 53,
+      "cards": 2
+     },
+     {
+      "id": 54,
+      "cards": 2
+     },
+     {
+      "id": 55,
+      "cards": 2
+     },
+     {
+      "id": 56,
+      "cards": 2
+     },
+     {
+      "id": 57,
+      "cards": 2
+     },
+     {
+      "id": 58,
+      "cards": 2
+     },
+     {
+      "id": 59,
+      "cards": 2
+     },
+     {
+      "id": 60,
+      "cards": 2
+     },
+     {
+      "id": 61,
+      "cards": 2
+     }
+    ]
+   },
+   "10": {
+    "available": true,
+    "note": "2 qism asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     },
+     {
+      "id": 46,
+      "cards": 2
+     },
+     {
+      "id": 47,
+      "cards": 2
+     },
+     {
+      "id": 48,
+      "cards": 2
+     },
+     {
+      "id": 49,
+      "cards": 2
+     },
+     {
+      "id": 50,
+      "cards": 2
+     },
+     {
+      "id": 51,
+      "cards": 2
+     },
+     {
+      "id": 52,
+      "cards": 2
+     },
+     {
+      "id": 53,
+      "cards": 2
+     },
+     {
+      "id": 54,
+      "cards": 2
+     },
+     {
+      "id": 55,
+      "cards": 2
+     },
+     {
+      "id": 56,
+      "cards": 2
+     },
+     {
+      "id": 57,
+      "cards": 2
+     },
+     {
+      "id": 58,
+      "cards": 2
+     }
+    ]
+   },
+   "11": {
+    "available": true,
+    "note": "2 qism asosida",
+    "lessons": [
+     {
+      "id": 1,
+      "cards": 2
+     },
+     {
+      "id": 2,
+      "cards": 2
+     },
+     {
+      "id": 3,
+      "cards": 2
+     },
+     {
+      "id": 4,
+      "cards": 2
+     },
+     {
+      "id": 5,
+      "cards": 2
+     },
+     {
+      "id": 6,
+      "cards": 2
+     },
+     {
+      "id": 7,
+      "cards": 2
+     },
+     {
+      "id": 8,
+      "cards": 2
+     },
+     {
+      "id": 9,
+      "cards": 2
+     },
+     {
+      "id": 10,
+      "cards": 2
+     },
+     {
+      "id": 11,
+      "cards": 2
+     },
+     {
+      "id": 12,
+      "cards": 2
+     },
+     {
+      "id": 13,
+      "cards": 2
+     },
+     {
+      "id": 14,
+      "cards": 2
+     },
+     {
+      "id": 15,
+      "cards": 2
+     },
+     {
+      "id": 16,
+      "cards": 2
+     },
+     {
+      "id": 17,
+      "cards": 2
+     },
+     {
+      "id": 18,
+      "cards": 2
+     },
+     {
+      "id": 19,
+      "cards": 2
+     },
+     {
+      "id": 20,
+      "cards": 2
+     },
+     {
+      "id": 21,
+      "cards": 2
+     },
+     {
+      "id": 22,
+      "cards": 2
+     },
+     {
+      "id": 23,
+      "cards": 2
+     },
+     {
+      "id": 24,
+      "cards": 2
+     },
+     {
+      "id": 25,
+      "cards": 2
+     },
+     {
+      "id": 26,
+      "cards": 2
+     },
+     {
+      "id": 27,
+      "cards": 2
+     },
+     {
+      "id": 28,
+      "cards": 2
+     },
+     {
+      "id": 29,
+      "cards": 2
+     },
+     {
+      "id": 30,
+      "cards": 2
+     },
+     {
+      "id": 31,
+      "cards": 2
+     },
+     {
+      "id": 32,
+      "cards": 2
+     },
+     {
+      "id": 33,
+      "cards": 2
+     },
+     {
+      "id": 34,
+      "cards": 2
+     },
+     {
+      "id": 35,
+      "cards": 2
+     },
+     {
+      "id": 36,
+      "cards": 2
+     },
+     {
+      "id": 37,
+      "cards": 2
+     },
+     {
+      "id": 38,
+      "cards": 2
+     },
+     {
+      "id": 39,
+      "cards": 2
+     },
+     {
+      "id": 40,
+      "cards": 2
+     },
+     {
+      "id": 41,
+      "cards": 2
+     },
+     {
+      "id": 42,
+      "cards": 2
+     },
+     {
+      "id": 43,
+      "cards": 2
+     },
+     {
+      "id": 44,
+      "cards": 2
+     },
+     {
+      "id": 45,
+      "cards": 2
+     },
+     {
+      "id": 46,
+      "cards": 2
+     },
+     {
+      "id": 47,
+      "cards": 2
+     },
+     {
+      "id": 48,
+      "cards": 2
+     },
+     {
+      "id": 49,
+      "cards": 2
+     },
+     {
+      "id": 50,
+      "cards": 2
+     },
+     {
+      "id": 51,
+      "cards": 2
+     },
+     {
+      "id": 52,
+      "cards": 2
+     },
+     {
+      "id": 53,
+      "cards": 2
+     },
+     {
+      "id": 54,
+      "cards": 2
+     },
+     {
+      "id": 55,
+      "cards": 2
+     },
+     {
+      "id": 56,
+      "cards": 2
+     },
+     {
+      "id": 57,
+      "cards": 2
+     },
+     {
+      "id": 58,
+      "cards": 2
+     },
+     {
+      "id": 59,
+      "cards": 2
+     },
+     {
+      "id": 60,
+      "cards": 2
+     },
+     {
+      "id": 61,
+      "cards": 2
+     },
+     {
+      "id": 62,
+      "cards": 2
+     },
+     {
+      "id": 63,
+      "cards": 2
+     },
+     {
+      "id": 64,
+      "cards": 2
+     },
+     {
+      "id": 65,
+      "cards": 2
+     },
+     {
+      "id": 66,
+      "cards": 2
+     },
+     {
+      "id": 67,
+      "cards": 2
+     },
+     {
+      "id": 68,
+      "cards": 2
+     },
+     {
+      "id": 69,
+      "cards": 2
+     },
+     {
+      "id": 70,
+      "cards": 2
+     },
+     {
+      "id": 71,
+      "cards": 2
+     },
+     {
+      "id": 72,
+      "cards": 2
+     },
+     {
+      "id": 73,
+      "cards": 2
+     },
+     {
+      "id": 74,
+      "cards": 2
+     },
+     {
+      "id": 75,
+      "cards": 2
+     },
+     {
+      "id": 76,
+      "cards": 2
+     },
+     {
+      "id": 77,
+      "cards": 2
+     },
+     {
+      "id": 78,
+      "cards": 2
+     }
+    ]
+   }
+  }
+ }
+}

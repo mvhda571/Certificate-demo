@@ -63,3 +63,20 @@ test('non-admin users cannot reach admin endpoints', async () => {
   assert.equal((await handleContentRequest(get('/api/admin/reports'), mockSql(student()))).status, 403);
   assert.equal((await handleAdminRequest(get('/api/admin/users'), mockSql(student()))).status, 403);
 });
+
+test('lessons: anonymous gets 401, expired trial gets 402, student gets the full course', async () => {
+  const paths = ['/api/content/konspekt?key=fizika-7&lang=uz', '/api/content/curriculum?subject=matematika&grade=6', '/api/content/exam?subject=tarix'];
+  for (const path of paths) {
+    assert.equal((await handleContentRequest(get(path), mockSql(null))).status, 401, path);
+    assert.equal((await handleContentRequest(get(path), mockSql(expired))).status, 402, path);
+    assert.equal((await handleContentRequest(get(path), mockSql(student()))).status, 200, path);
+  }
+  const course = await (await handleContentRequest(get('/api/content/konspekt?key=tarix-6&lang=ru'), mockSql(student()))).json();
+  assert.ok(course.topics[0].translated && course.topics[0].sections.length && course.topics[0].quiz.length);
+});
+
+test('lessons: unknown course, subject or prototype key gets 404', async () => {
+  for (const path of ['konspekt?key=../../.env', 'konspekt', 'curriculum?subject=constructor&grade=name', 'curriculum?subject=matematika&grade=toString', 'exam?subject=kimyo']) {
+    assert.equal((await handleContentRequest(get(`/api/content/${path}`), mockSql(student()))).status, 404, path);
+  }
+});

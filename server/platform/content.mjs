@@ -1,12 +1,16 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import mockQuestions from '../content/mathMockQuestions.json' with { type: 'json' };
+import { examSubjects } from '../../src/data/examSubjects.js';
+import { hasTranslation, konspektCourses } from '../../src/data/konspekt/index.js';
+import { curricula, generateExam } from '../content/examGenerator.mjs';
+import { loadCourse } from '../content/lessons.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { accessState } from './access.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { findSessionUser } from './session.mjs';
 
-// Pullik kontent (DTM uslubidagi mashq testlari) faqat shu yerdan, obuna serverda tekshirilgandan keyin beriladi.
+// Pullik kontent (konspektlar, darslar, mashq testlari) faqat shu yerdan, obuna serverda tekshirilgandan keyin beriladi.
 // To'g'ri javob va izoh brauzerga faqat test topshirilgandan keyin, natija bilan birga yuboriladi.
 
 const verified = mockQuestions.filter((q) => !q.isSourceError && Number.isInteger(q.correctOption));
@@ -119,6 +123,24 @@ async function handle(request, injectedSql) {
     if (!/^[\w-]{1,40}$/.test(variantId)) throw new HttpError(400, 'invalid_input');
     const questions = variantQuestions(variantId);
     return questions.length ? json(200, { variantId, questions }) : json(404, { error: 'not_found' });
+  }
+  if (path.startsWith('/api/content/') && method === 'GET') {
+    await requireAccess(sql, request);
+    const param = (name) => url.searchParams.get(name) || '';
+    if (path === '/api/content/konspekt') {
+      const entry = Object.values(konspektCourses).find((item) => item.key === param('key'));
+      if (!entry) throw new HttpError(404, 'not_found');
+      return json(200, loadCourse(entry, hasTranslation(entry, param('lang')) ? param('lang') : 'uz'));
+    }
+    if (path === '/api/content/curriculum') {
+      const grades = Object.hasOwn(curricula, param('subject')) ? curricula[param('subject')] : {};
+      if (!Object.hasOwn(grades, param('grade'))) throw new HttpError(404, 'not_found');
+      return json(200, grades[param('grade')]);
+    }
+    if (path === '/api/content/exam' && examSubjects.some(({ id }) => id === param('subject'))) {
+      return json(200, { questions: generateExam(param('subject')) });
+    }
+    throw new HttpError(404, 'not_found');
   }
   if (path === '/api/tests/mock/submit' && method === 'POST') {
     const user = await requireAccess(sql, request);

@@ -3,14 +3,13 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import { gsap } from 'gsap'
 import { useTranslation } from 'react-i18next'
 import { HiArrowLeft, HiArrowRight, HiBookOpen, HiLockClosed, HiPencilAlt } from 'react-icons/hi'
-import uzbekGrades from '../data/uzbekCurriculum.json'
-import literatureGrades from '../data/literatureCurriculum.json'
-import { findKonspektCourse } from '../data/konspekt'
-import { hasTranslation } from '../data/konspekt/localized'
+import { curriculumInfo, findKonspektCourse, hasTranslation } from '../data/konspekt'
 import { TranslationBadge } from '../components/TranslationBadge'
 import { HistoryProgram } from './HistoryGradePage'
 import { UzbekGradePage } from './UzbekGradePage'
 import { LiteratureGradePage } from './LiteratureGradePage'
+
+const { 'ona-tili': uzbekGrades, adabiyot: literatureGrades } = curriculumInfo
 
 // "Ona tili va adabiyot" bitta bo'lim: avval sinf, keyin fan tanlanadi.
 // Konspekt kursi bo'lsa (masalan, 5-sinf adabiyot) — konspekt dasturi, aks holda eski darslik sahifasi ochiladi.

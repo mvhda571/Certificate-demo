@@ -1,9 +1,8 @@
 import { useMemo, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { HiX } from 'react-icons/hi'
-import mathGrades from '../data/mathCurriculum.json'
-import uzbekGrades from '../data/uzbekCurriculum.json'
-import literatureGrades from '../data/literatureCurriculum.json'
+import { curriculumInfo } from '../data/konspekt'
+import { curriculumUrl, useContent } from '../hooks/useContent'
 import { historyGrades } from '../data/historyCurriculum'
 import { curriculum } from '../data/curriculum'
 import { useLearningStore } from '../store/useLearningStore'
@@ -11,23 +10,20 @@ import { useTestStore } from '../store/useTestStore'
 import { MilestoneTests } from './MilestoneTests'
 import { wrongAnswers } from '../store/useMistakesStore'
 
-const configs = {
-  tarix: { grades: historyGrades, accent: 'orange' },
-  matematika: { grades: mathGrades, accent: 'blue' },
-  'ona-tili': { grades: uzbekGrades, accent: 'violet' },
-  adabiyot: { grades: literatureGrades, accent: 'rose' },
-}
+const accents = { tarix: 'orange', matematika: 'blue', 'ona-tili': 'violet', adabiyot: 'rose' }
 
-function resolveCourse(pathname) {
-  const gradeMatch = pathname.match(/^\/subjects\/(tarix|matematika|ona-tili|adabiyot)\/grade\/(\d+)$/)
+const gradeOf = pathname => pathname.match(/^\/subjects\/(tarix|matematika|ona-tili|adabiyot)\/grade\/(\d+)$/)?.slice(1)
+
+function resolveCourse(pathname, loaded) {
+  const gradeMatch = gradeOf(pathname)
   if (gradeMatch) {
-    const [, subject, grade] = gradeMatch
-    const data = configs[subject].grades[grade]
-    return data?.lessons?.length ? { subjectKey: `${subject}-${grade}`, lessons: data.lessons, accent: configs[subject].accent } : null
+    const [subject, grade] = gradeMatch
+    const data = subject === 'tarix' ? historyGrades[grade] : loaded
+    return data?.lessons?.length ? { subjectKey: `${subject}-${grade}`, lessons: data.lessons, accent: accents[subject] } : null
   }
   const subjectMatch = pathname.match(/^\/subjects\/([^/]+)$/)
   const subject = subjectMatch?.[1]
-  return subject && !configs[subject] && curriculum[subject]?.length ? { subjectKey: subject, lessons: curriculum[subject], accent: 'emerald' } : null
+  return subject && !accents[subject] && curriculum[subject]?.length ? { subjectKey: subject, lessons: curriculum[subject], accent: 'emerald' } : null
 }
 
 function MilestoneExam({ exam, subjectKey, onClose }) {
@@ -50,7 +46,10 @@ export function MilestoneController() {
   const { pathname } = useLocation()
   const { completed, completedCourses } = useLearningStore()
   const [exam, setExam] = useState(null)
-  const course = useMemo(() => resolveCourse(pathname), [pathname])
+  const [subject, grade] = gradeOf(pathname) || []
+  const { data } = useContent(curriculumInfo[subject]?.[grade]?.lessons.length ? [curriculumUrl(subject, grade)] : [])
+  const loaded = data?.[0]
+  const course = useMemo(() => resolveCourse(pathname, loaded), [pathname, loaded])
   if (!course) return null
   const completedCount = course.lessons.filter(lesson => completed[`${course.subjectKey}:${lesson.id}`]).length
   const completedLessonIds = course.lessons.filter(lesson => completed[`${course.subjectKey}:${lesson.id}`]).map(lesson => lesson.id)

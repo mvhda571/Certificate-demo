@@ -1,7 +1,9 @@
 import { useMemo, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { HiArrowLeft, HiCheck, HiDownload, HiExternalLink, HiLockClosed, HiPlay, HiX } from 'react-icons/hi'
-import grades from '../data/literatureCurriculum.json'
+import { curriculumInfo } from '../data/konspekt'
+import { ContentStatus } from '../components/ContentStatus'
+import { curriculumUrl, useContent } from '../hooks/useContent'
 import { useLearningStore } from '../store/useLearningStore'
 import { useTestStore } from '../store/useTestStore'
 import { TeacherAdvice } from '../components/TeacherAdvice'
@@ -18,7 +20,15 @@ function LiteratureExam({ exam, close, save }) {
 }
 
 export function LiteratureGradePage() {
-  const {gradeId}=useParams(); const data=grades[gradeId]; const key=`adabiyot-${gradeId}`
+  const { gradeId } = useParams()
+  const known = curriculumInfo['adabiyot'][gradeId]
+  const { data, error, retry } = useContent(known ? [curriculumUrl('adabiyot', gradeId)] : [])
+  if (known && !data) return <ContentStatus error={error} retry={retry}/>
+  return <LiteratureProgram key={gradeId} gradeId={gradeId} data={data?.[0]}/>
+}
+
+function LiteratureProgram({ gradeId, data }) {
+  const key=`adabiyot-${gradeId}`
   const {completed,completeLesson}=useLearningStore(); const completeTest=useTestStore(state=>state.completeTest)
   const [activeId,setActiveId]=useState(1); const lessonView = useLessonView(); const [exam,setExam]=useState(null); const [viewer,setViewer]=useState(null)
   const active=data?.lessons.find(item=>item.id===activeId)
