@@ -303,7 +303,7 @@ export function LandingPage({ onStart, onLogin }) {
           <span className="absolute left-1/2 top-0 grid h-24 w-24 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white shadow-xl"><span className="grid h-14 w-14 place-items-center overflow-hidden rounded-2xl bg-slate-950"><BrandLogo className="h-12 w-12"/></span></span>
           <h2 className="mx-auto max-w-2xl text-3xl font-semibold tracking-tight sm:text-5xl">{t('landing.cta.title')}</h2>
           <p className="mx-auto mt-4 max-w-xl text-white/60">{t('landing.cta.text')}</p>
-          <button type="button" onClick={onStart} className="mt-8 inline-flex items-center gap-2 rounded-xl bg-white px-10 py-4 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-slate-100">{t('landing.cta.button')} <FiZap/></button>
+          <button type="button" onClick={onStart} className="mt-8 inline-flex items-center gap-2 rounded-xl bg-white px-10 py-4 text-sm font-semibold text-slate-900 transition hover:-translate-y-0.5 hover:bg-slate-100">{t('landing.cta.button')} <FiZap/></button>
         </Reveal>
       </section>
     </main>
