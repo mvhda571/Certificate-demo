@@ -46,7 +46,7 @@ const BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'certificate_academy_b
 const WRAP = 'mx-auto w-full max-w-[1308px] px-5'
 const H2 = 'text-center text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl'
 const CARD = 'rounded-[32px] border border-white/70 bg-white/70 backdrop-blur dark:border-white/10 dark:bg-slate-900/70'
-const DARK_BTN = 'inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-8 py-4 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200'
+const DARK_BTN = 'inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-8 py-4 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200'
 
 function Reveal({ children, delay = 0, className = '' }) {
   const reduce = useReducedMotion()
