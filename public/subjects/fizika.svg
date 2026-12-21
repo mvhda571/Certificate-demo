@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Atom, magnit va linza">
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="2" transform="translate(160 82)">
+<ellipse rx="56" ry="20"/>
+<ellipse rx="56" ry="20" transform="rotate(60)"/>
+<ellipse rx="56" ry="20" transform="rotate(-60)"/>
+<circle r="9" fill="#fff" fill-opacity=".5"/>
+<circle cx="56" r="4" fill="#fff"/><circle cx="-28" cy="-48" r="4" fill="#fff"/><circle cx="-28" cy="48" r="4" fill="#fff"/>
+</g>
+<path d="M30 50v40a24 24 0 0 0 48 0V50H64v40a10 10 0 0 1-20 0V50z" stroke-width="2.2" fill="#fff" fill-opacity=".1"/>
+<path d="M30 50h14v14H30zM64 50h14v14H64z" stroke-width="2" fill="#fff" fill-opacity=".45"/>
+<text x="33" y="44" fill="#fff" stroke="none" font-family="Georgia,serif" font-size="11">N</text>
+<text x="67" y="44" fill="#fff" stroke="none" font-family="Georgia,serif" font-size="11">S</text>
+<g stroke-width="1.2" opacity=".55" stroke-dasharray="3 4"><path d="M37 46c0-22 34-22 34 0M37 46c-4-34 38-34 34 0"/></g>
+<path d="M262 30c10 16 10 88 0 104-10-16-10-88 0-104z" stroke-width="2.2" fill="#fff" fill-opacity=".14"/>
+<g stroke-width="1.5" opacity=".85"><path d="M226 56h36l38 28M226 82h74M226 108h36l38-24"/></g>
+<circle cx="300" cy="84" r="3" fill="#fff"/>
+<path d="M20 132c10-14 20 14 30 0s20 14 30 0 20 14 30 0" stroke-width="1.8" opacity=".8"/>
+<text x="196" y="146" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="15" opacity=".9">E = mc²</text>
+<text x="112" y="26" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="12" opacity=".65">F = ma</text>
+<g stroke-width="1.6" opacity=".8"><path d="M214 24v8M210 28h8M130 140v6M127 143h6M96 30v6M93 33h6"/></g>
+</g>
+</svg>

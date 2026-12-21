@@ -76,3 +76,8 @@ select {
 .dark .text-slate-950 {
   color: #fff;
 }
+
+/* Fanlar kartochkasidagi rasm sekin "suzadi"; harakatni kamaytirishni so'raganlarda o'chadi. */
+@keyframes subject-float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+.subject-float { animation: subject-float 6s ease-in-out infinite }
+@media (prefers-reduced-motion: reduce) { .subject-float { animation: none } }

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Uchburchak, aylana, kub va formulalar">
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110 132L170 36l60 96z" stroke-width="2.6" fill="#fff" fill-opacity=".1"/>
+<path d="M170 36v96" stroke-width="1.4" stroke-dasharray="4 5" opacity=".8"/>
+<path d="M170 122h10v10" stroke-width="1.4"/>
+<g stroke-width="1" opacity=".35"><path d="M124 130l16-26M134 132l18-30M144 132l16-26M156 132l10-16"/></g>
+<text x="162" y="30" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="12">C</text>
+<text x="98" y="146" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="12">A</text>
+<text x="232" y="146" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="12">B</text>
+<circle cx="62" cy="62" r="30" stroke-width="2.2"/>
+<path d="M62 62l26-15" stroke-width="1.6"/>
+<circle cx="62" cy="62" r="2.4" fill="#fff"/>
+<text x="68" y="52" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="11">r</text>
+<path d="M246 64l22-12 26 6-22 12z M246 64v30l26 6V70 M294 58v30l-22 12" stroke-width="2"/>
+<path d="M246 94l22-12 26 6M268 52v30" stroke-width="1.2" stroke-dasharray="3 4" opacity=".7"/>
+<text x="26" y="132" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="15" opacity=".9">a²+b²=c²</text>
+<text x="238" y="32" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="14" opacity=".8">∑ n = ½</text>
+<text x="260" y="132" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="20" opacity=".8">π</text>
+<text x="110" y="28" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="12" opacity=".6">√x</text>
+<path d="M200 54h26M213 41v26" stroke-width="1" opacity=".3"/>
+<path d="M200 66c6-14 14-20 26-22" stroke-width="1.6" opacity=".8"/>
+<g stroke-width="1.6" opacity=".8"><path d="M20 30v8M16 34h8M226 110v8M222 114h8M128 92v6M125 95h6"/></g>
+</g>
+</svg>
