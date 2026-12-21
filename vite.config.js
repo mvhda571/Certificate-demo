@@ -147,6 +147,10 @@ export default defineConfig(({ mode }) => {
           ],
         },
         workbox: {
+          // injectRegister: false bo'lganda plagin bularni o'zi yoqmaydi — yangi SW "waiting"da qolib,
+          // foydalanuvchilar barcha tablarni yopmaguncha eski versiyani ko'rardi.
+          skipWaiting: true,
+          clientsClaim: true,
           // index.html + JS/CSS/shrift fayllari oldindan keshlanadi; darslar esa birinchi ochilganda (pastda).
           globPatterns: ['**/*.{js,css,html,woff,woff2,ttf}'],
           navigateFallback: '/index.html',

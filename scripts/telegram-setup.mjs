@@ -41,7 +41,7 @@ try {
   console.log(`Bot: @${me.username}`);
   console.log(`Webhook: ${info.url} (kutilayotgan update: ${info.pending_update_count})`);
   if (info.last_error_message) console.log(`Oxirgi xato: ${info.last_error_message}`);
-  if (process.env.TELEGRAM_BOT_USERNAME && process.env.TELEGRAM_BOT_USERNAME.replace(/^@/, '') !== me.username) {
+  if (process.env.TELEGRAM_BOT_USERNAME && process.env.TELEGRAM_BOT_USERNAME.replace(/^@/, '').toLowerCase() !== me.username.toLowerCase()) {
     console.warn(`Diqqat: TELEGRAM_BOT_USERNAME (${process.env.TELEGRAM_BOT_USERNAME}) bot nomiga (@${me.username}) mos emas.`);
   }
 } catch (error) {
