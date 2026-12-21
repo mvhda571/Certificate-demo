@@ -3,7 +3,7 @@ import { accessState } from '../platform/access.mjs';
 import { getPremiumOffer, HttpError, RECEIPT_LIMIT_BYTES, reviewPremiumRequest, submitPremiumRequest } from '../platform/premium.mjs';
 import { getSession, setSession } from './store.mjs';
 import { requireAccount } from './ui.mjs';
-import { botToken, escapeHtml, redact } from './util.mjs';
+import { downloadTelegramFile, escapeHtml, pickImage, redact } from './util.mjs';
 
 // 💎 Obuna: holat, narx, faol karta → chek rasmi → premium_requests (saytdagi submitPremiumRequest bilan bir xil qoidalar).
 // Admin: [✅ Tasdiqlash] [❌ Rad etish] — saytdagi reviewPremiumRequest bilan bir xil funksiya.
@@ -53,40 +53,15 @@ export async function showPremium(ctx) {
   return ctx.reply(lines.join('\n'), { parse_mode: 'HTML', reply_markup: keyboard });
 }
 
-// Telegram rasmi: hajmi saytdagi chegaradan oshmaydigan eng katta o'lcham olinadi.
-function pickPhoto(photos) {
-  const fitting = (photos || []).filter((photo) => !photo.file_size || photo.file_size <= RECEIPT_LIMIT_BYTES);
-  return fitting.at(-1) || null;
-}
-
-async function downloadFile(ctx, fileId) {
-  const file = await ctx.api.getFile(fileId);
-  if (!file.file_path || (file.file_size && file.file_size > RECEIPT_LIMIT_BYTES)) throw new HttpError(400, 'invalid_receipt_size');
-  // Manzilda token bor: u hech qayerga yozilmaydi.
-  const response = await fetch(`https://api.telegram.org/file/bot${botToken()}/${file.file_path}`);
-  if (!response.ok) throw new Error(`file download failed (${response.status})`);
-  return Buffer.from(await response.arrayBuffer());
-}
-
 async function receiveReceipt(ctx, session) {
-  const message = ctx.message;
-  let fileId;
-  let mime;
-  if (message.photo) {
-    const photo = pickPhoto(message.photo);
-    if (!photo) return ctx.reply(ctx.tr('receiptSize'));
-    fileId = photo.file_id;
-    mime = 'image/jpeg';
-  } else if (message.document && ['image/jpeg', 'image/png', 'image/webp'].includes(message.document.mime_type)) {
-    if (message.document.file_size > RECEIPT_LIMIT_BYTES) return ctx.reply(ctx.tr('receiptSize'));
-    fileId = message.document.file_id;
-    mime = message.document.mime_type;
-  } else {
-    return ctx.reply(ctx.tr('receiptInvalid'));
-  }
+  const image = pickImage(ctx.message, RECEIPT_LIMIT_BYTES);
+  if (!image) return ctx.reply(ctx.tr('receiptInvalid'));
+  if (image.tooBig) return ctx.reply(ctx.tr('receiptSize'));
+  const { fileId, mime } = image;
 
   try {
-    const bytes = await downloadFile(ctx, fileId);
+    const bytes = await downloadTelegramFile(ctx.api, fileId, RECEIPT_LIMIT_BYTES);
+    if (!bytes) throw new HttpError(400, 'invalid_receipt_size');
     await submitPremiumRequest(ctx.sql, ctx.account, { cardId: session.data.cardId, mime, bytes });
   } catch (error) {
     if (error instanceof HttpError && RECEIPT_ERRORS[error.code]) {
@@ -154,7 +129,7 @@ async function receiveRejectReason(ctx, session) {
 
 export const premiumMenu = requireAccount(showPremium);
 
-export function registerSubscription(bot, stateHandlers) {
+export function registerSubscription(bot, stateHandlers, mediaHandlers) {
   bot.callbackQuery('premium', premiumMenu);
   bot.callbackQuery(/^pc:([\da-f-]{36})$/i, requireAccount(async (ctx) => {
     await ctx.answerCallbackQuery();
@@ -165,9 +140,12 @@ export function registerSubscription(bot, stateHandlers) {
   bot.callbackQuery(/^rv:a:([\da-f-]{36})$/i, approve);
   bot.callbackQuery(/^rv:r:([\da-f-]{36})$/i, askRejectReason);
 
+  // Rasm yoki fayl: suhbat holatiga qarab (chek, AI Tutor savoli) ishlanadi.
+  mediaHandlers.await_receipt = receiveReceipt;
   bot.on(['message:photo', 'message:document'], async (ctx) => {
     const session = await getSession(ctx.sql, ctx.chat.id);
-    if (session.state === 'await_receipt' && ctx.account) return receiveReceipt(ctx, session);
+    const handler = mediaHandlers[session.state];
+    if (handler && ctx.account) return handler(ctx, session);
     return ctx.reply(ctx.tr('unknown'));
   });
   stateHandlers.await_receipt = (ctx) => ctx.reply(ctx.tr('sendReceipt'));

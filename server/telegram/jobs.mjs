@@ -3,8 +3,9 @@ import { accessState, trialDays } from '../platform/access.mjs';
 import { DatabaseUnavailableError, getDatabase } from '../platform/db.mjs';
 import { tashkentDay } from '../tutor/quota.mjs';
 import { adminChats, safeSend } from './notify.mjs';
+import { topicAccuracy, topicTitle, weakTopics } from './questions.mjs';
 import { t } from './texts.mjs';
-import { internalSecret, redact, secretMatches, siteUrl } from './util.mjs';
+import { escapeHtml, internalSecret, redact, secretMatches, siteUrl } from './util.mjs';
 
 // Uzoq ishlar Netlify background funksiyasida (15 daqiqagacha): ommaviy xabar, cron xabarlari, AI Tutor javobi.
 // Background funksiyani faqat TELEGRAM_INTERNAL_SECRET ni biladigan kod (webhook va cron) chaqira oladi.
@@ -117,11 +118,64 @@ export async function runCron(sql, hour, now = Date.now()) {
     }
   }
 
+  if (hour === WEEKLY_HOUR && isSunday(today)) sent += await sendWeeklyReports(sql, users, today);
+
   if (hour === 21) {
     await sendDailyReport(sql);
     await sql`DELETE FROM telegram_notifications WHERE day < ${today}::date - 30`;
   }
   return { sent, users: users.length };
+}
+
+// 📈 Haftalik hisobot: yakshanba 19:00 (Toshkent), faqat shu hafta bot yoki saytda o'qigan o'quvchilarga.
+export const WEEKLY_HOUR = 19;
+export const isSunday = (day) => new Date(`${day}T00:00:00Z`).getUTCDay() === 0;
+
+export function weeklyText(lang, { answers, xp = 0, days = 0, streak = 0 }) {
+  const correct = answers.filter((row) => row.is_correct).length;
+  const lines = [t(lang, 'weeklyTitle'), ''];
+  if (answers.length) lines.push(t(lang, 'weeklyAnswers', { total: answers.length, percent: Math.round((correct / answers.length) * 100) }));
+  lines.push(t(lang, 'weeklyXp', { xp }), t(lang, 'weeklyDays', { days }), t(lang, 'weeklyStreak', { streak }));
+  const [weak] = weakTopics(answers);
+  const [best] = topicAccuracy(answers).slice(-1);
+  if (best && best.percent >= 70) lines.push(t(lang, 'weeklyBest', { topic: escapeHtml(topicTitle(best.topic)), percent: best.percent }));
+  if (weak) lines.push(t(lang, 'weeklyWeak', { topic: escapeHtml(topicTitle(weak.topic)), percent: weak.percent }));
+  return { text: lines.join('\n'), weak: Boolean(weak) };
+}
+
+export async function sendWeeklyReports(sql, users, today) {
+  const answers = await sql`
+    SELECT user_id, question_id, is_correct FROM telegram_quiz_answers
+    WHERE user_id IS NOT NULL AND answered_at >= now() - interval '7 days'
+  `;
+  const activity = await sql`
+    SELECT user_id, COALESCE(sum(xp), 0)::int AS xp,
+           count(DISTINCT (created_at AT TIME ZONE 'Asia/Tashkent')::date)::int AS days
+    FROM app_xp_events WHERE created_at >= now() - interval '7 days'
+    GROUP BY user_id
+  `;
+  const byUser = new Map();
+  for (const row of answers) byUser.set(row.user_id, [...(byUser.get(row.user_id) || []), row]);
+  const activityByUser = new Map(activity.map((row) => [row.user_id, row]));
+  let sent = 0;
+  for (const user of users) {
+    const mine = byUser.get(user.id) || [];
+    const act = activityByUser.get(user.id);
+    if (!mine.length && !act?.days) continue;
+    const [claimed] = await sql`
+      INSERT INTO telegram_notifications (user_id, kind, day) VALUES (${user.id}, 'weekly', ${today})
+      ON CONFLICT DO NOTHING RETURNING kind
+    `;
+    if (!claimed) continue;
+    const { text, weak } = weeklyText(user.language, { answers: mine, xp: Number(act?.xp || 0), days: Number(act?.days || 0), streak: Number(user.streak || 0) });
+    const reply_markup = weak
+      ? new InlineKeyboard().text(t(user.language, 'drillButton'), 'qw')
+      : new InlineKeyboard().text(t(user.language, 'dailyButton'), 'qd');
+    const result = await safeSend(sql, user.chat_id, (api) => api.sendMessage(user.chat_id, text, { parse_mode: 'HTML', reply_markup }));
+    if (result.ok) sent += 1;
+    await sleep(SEND_INTERVAL_MS);
+  }
+  return sent;
 }
 
 // /stats va kunlik hisobot uchun umumiy raqamlar.

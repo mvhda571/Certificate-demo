@@ -14,6 +14,29 @@ export function secretMatches(expected, given) {
   return Boolean(expected) && safeEqual(expected, given);
 }
 
+// Telegram faylini yuklab oladi; hajmi `maxBytes` dan oshsa null. Manzilda token bor: u hech qayerga yozilmaydi.
+export async function downloadTelegramFile(api, fileId, maxBytes) {
+  const file = await api.getFile(fileId);
+  if (!file.file_path || (file.file_size && file.file_size > maxBytes)) return null;
+  const response = await fetch(`https://api.telegram.org/file/bot${botToken()}/${file.file_path}`);
+  if (!response.ok) throw new Error(`file download failed (${response.status})`);
+  const bytes = Buffer.from(await response.arrayBuffer());
+  return bytes.length > maxBytes ? null : bytes;
+}
+
+// Rasm xabari: hajmi chegaradan oshmaydigan eng katta o'lcham yoki rasm-hujjat. { fileId, mime } | { tooBig } | null.
+export function pickImage(message, maxBytes) {
+  if (message.photo) {
+    const photo = message.photo.filter((item) => !item.file_size || item.file_size <= maxBytes).at(-1);
+    return photo ? { fileId: photo.file_id, mime: 'image/jpeg' } : { tooBig: true };
+  }
+  const doc = message.document;
+  if (doc && ['image/jpeg', 'image/png', 'image/webp'].includes(doc.mime_type)) {
+    return doc.file_size > maxBytes ? { tooBig: true } : { fileId: doc.file_id, mime: doc.mime_type };
+  }
+  return null;
+}
+
 export function escapeHtml(value) {
   return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }

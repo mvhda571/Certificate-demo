@@ -30,9 +30,10 @@ import ozbekiston_7 from '../../src/data/konspekt/ozbekiston-7/quiz.json' with {
 import ozbekiston_8 from '../../src/data/konspekt/ozbekiston-8/quiz.json' with { type: 'json' };
 import ozbekiston_9 from '../../src/data/konspekt/ozbekiston-9/quiz.json' with { type: 'json' };
 import tarix_6 from '../../src/data/konspekt/tarix-6/quiz.json' with { type: 'json' };
+import manifest from '../../src/data/konspekt/manifest.json' with { type: 'json' };
 
 // Bot testlari uchun savollar banki: sayt ma'lumotlaridan olinadi va bitta formatga keltiriladi.
-// { id, subject, question, options[], correct (0-based), explanation, image? }. Yangi savol yaratilmaydi.
+// { id, subject, topic, question, options[], correct (0-based), explanation, image? }. Yangi savol yaratilmaydi.
 
 export const SUBJECTS = ['math', 'ona-tili', 'adabiyot', 'tarix', 'fizika'];
 
@@ -48,7 +49,7 @@ const KONSPEKT = [
   ['ozbekiston-8', ozbekiston_8], ['ozbekiston-9', ozbekiston_9], ['tarix-6', tarix_6],
 ];
 
-const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : 'tarix');
+export const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : 'tarix');
 
 const valid = (q) => q.question.trim() && q.options.length >= 2 && q.options.length <= 6
   && q.options.every((option) => String(option).trim()) && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
@@ -60,6 +61,7 @@ function buildBank() {
     bank.push({
       id: String(q.id),
       subject: 'math',
+      topic: q.topic ? `math:${q.topic}` : null,
       question: String(q.question || ''),
       options: (q.options || []).map(String),
       correct: q.correctOption,
@@ -72,6 +74,7 @@ function buildBank() {
       list.forEach((q, index) => bank.push({
         id: `${course}:${topic}:${index}`,
         subject: courseSubject(course),
+        topic: `${course}:${topic}`,
         question: String(q.q || ''),
         options: (q.o || []).map(String),
         correct: q.a,
@@ -88,6 +91,46 @@ const BY_ID = new Map(BANK.map((q) => [q.id, q]));
 const BY_SUBJECT = Object.fromEntries(SUBJECTS.map((subject) => [subject, BANK.filter((q) => q.subject === subject)]));
 
 export const questionById = (id) => BY_ID.get(String(id)) || null;
+
+// Mavzu nomi: matematikada savolning o'zidagi mavzu, konspektda manifest.json dagi sarlavha (sinf bilan).
+export function topicTitle(topic) {
+  const [course, ...rest] = String(topic || '').split(':');
+  const id = rest.join(':');
+  if (course === 'math') return id;
+  const found = manifest.courses[course]?.topics.find((item) => String(item.id) === id);
+  const grade = course.match(/(\d+)$/)?.[1];
+  return found ? `${found.title}${grade ? ` (${grade}-sinf)` : ''}` : topic;
+}
+
+const BY_TOPIC = new Map();
+for (const q of BANK) if (q.topic) BY_TOPIC.set(q.topic, [...(BY_TOPIC.get(q.topic) || []), q]);
+
+// Javoblar ({ question_id, is_correct }) bo'yicha mavzular aniqligi; kamida `min` ta javob bo'lgan, eng past foizlilar oldin.
+export function topicAccuracy(answers, min = 2) {
+  const stats = new Map();
+  for (const row of answers) {
+    const topic = questionById(row.question_id)?.topic;
+    if (!topic) continue;
+    const item = stats.get(topic) || { topic, total: 0, correct: 0 };
+    item.total += 1;
+    if (row.is_correct) item.correct += 1;
+    stats.set(topic, item);
+  }
+  return [...stats.values()].filter((item) => item.total >= min)
+    .map((item) => ({ ...item, percent: Math.round((item.correct / item.total) * 100) }))
+    .sort((a, b) => a.percent - b.percent || b.total - a.total);
+}
+
+// Zaif mavzular mashqi: 70% dan past mavzulardan (ko'pi bilan 3 ta) jami `count` ta savol, aralashtirilgan.
+export function weakTopics(answers) {
+  return topicAccuracy(answers).filter((item) => item.percent < 70).slice(0, 3);
+}
+
+export function drillQuestions(topics, count = 10, random = Math.random) {
+  const per = Math.ceil(count / Math.max(1, topics.length));
+  const picked = topics.flatMap((item) => shuffle(BY_TOPIC.get(item.topic) || [], random).slice(0, per));
+  return shuffle(picked, random).slice(0, count);
+}
 
 function shuffle(list, random = Math.random) {
   const copy = [...list];

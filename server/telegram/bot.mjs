@@ -11,6 +11,7 @@ import { ADMIN_MENU_HANDLERS, registerAdmin } from './admin.mjs';
 import { REMINDER_HOURS } from './jobs.mjs';
 import { registerTutor } from './tutor.mjs';
 import { registerFeedback } from './feedback.mjs';
+import { registerCards } from './cards.mjs';
 
 const LANGUAGE_NAMES = { uz: 'O‘zbekcha', ru: 'Русский', en: 'English' };
 const LANGUAGE_FLAGS = { uz: '🇺🇿', ru: '🇷🇺', en: '🇬🇧' };
@@ -244,6 +245,8 @@ async function setLanguage(ctx) {
 
 // Suhbat holatiga qarab kelgan matnni ishlovchi funksiyalar: { state: (ctx, session) => ... }.
 export const STATE_HANDLERS = { exam: saveExamDate };
+// Rasm/fayl kelganda suhbat holatiga qarab ishlovchilar (chek, AI Tutor'ga rasmli savol).
+export const MEDIA_HANDLERS = {};
 
 export function createBot({ sql, configure } = {}) {
   const bot = new Bot(botToken() || '0:not-configured', { botInfo: botInfo() });
@@ -258,10 +261,11 @@ export function createBot({ sql, configure } = {}) {
 
   bot.callbackQuery('unlink', unlinkChat);
   registerQuiz(bot);
-  registerSubscription(bot, STATE_HANDLERS);
+  registerCards(bot);
+  registerSubscription(bot, STATE_HANDLERS, MEDIA_HANDLERS);
   registerAdmin(bot, STATE_HANDLERS);
   registerFeedback(bot, STATE_HANDLERS);
-  MENU_HANDLERS.menuTutor = registerTutor(bot, STATE_HANDLERS);
+  MENU_HANDLERS.menuTutor = registerTutor(bot, STATE_HANDLERS, MEDIA_HANDLERS);
   bot.callbackQuery(/^rm:(8|14|19|21|off)$/, requireAccount(setReminder));
   bot.callbackQuery(/^lang:(uz|ru|en)$/, setLanguage);
   bot.callbackQuery('exam', requireAccount(async (ctx) => {

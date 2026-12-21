@@ -2,17 +2,19 @@ import { accessState } from '../platform/access.mjs';
 import { handleTutorRequest } from '../tutor/handler.mjs';
 import { getQuota } from '../tutor/quota.mjs';
 import { enqueueJob } from './jobs.mjs';
-import { safeSend } from './notify.mjs';
+import { safeSend, telegramApi } from './notify.mjs';
 import { setSession } from './store.mjs';
 import { t } from './texts.mjs';
 import { requireActive } from './ui.mjs';
-import { latexToText, redact, splitMessage } from './util.mjs';
+import { downloadTelegramFile, latexToText, pickImage, redact, splitMessage } from './util.mjs';
 
 // 🤖 AI Tutor: savol webhook'da qabul qilinadi, javob background funksiyada saytdagi handleTutorRequest bilan olinadi.
 // Kunlik limit sayt bilan umumiy (bitta student id). internal.student obuna tekshiruvini chetlab o'tadi, shuning uchun
 // obuna (accessState) shu yerda — webhook'da ham, background'da ham — tekshiriladi.
 
 const MAX_QUESTION = 4000;
+// handleTutorRequest rasmni base64 ko'rinishida 1 600 000 belgigacha qabul qiladi (≈1.2 MB fayl).
+export const MAX_TUTOR_IMAGE_BYTES = 1_150_000;
 
 // identifyStudent() bilan bir xil shakl: limit kaliti `u:<id>` sayt bilan mos.
 export const studentFor = (account) => ({
@@ -59,6 +61,27 @@ async function askTutor(ctx) {
   return undefined;
 }
 
+// Rasmli savol: rasm webhook'da yuklanmaydi — background'ga faqat file_id ketadi (background so'rovi kichik bo'lsin).
+async function askTutorPhoto(ctx) {
+  if (!accessState(ctx.account).active) {
+    await setSession(ctx.sql, ctx.chat.id, 'idle');
+    return requireActive(() => undefined)(ctx);
+  }
+  const image = pickImage(ctx.message, MAX_TUTOR_IMAGE_BYTES);
+  if (!image) return ctx.reply(ctx.tr('tutorPhotoInvalid'));
+  if (image.tooBig) return ctx.reply(ctx.tr('tutorPhotoSize'));
+  const text = String(ctx.message.caption || '').trim();
+  if (text.length > MAX_QUESTION) return ctx.reply(ctx.tr('tutorTooLong'));
+  await ctx.replyWithChatAction('typing').catch(() => {});
+  try {
+    await enqueueJob({ job: 'tutor', chatId: ctx.chat.id, userId: ctx.account.id, text, lang: ctx.lang, fileId: image.fileId, mime: image.mime });
+  } catch (error) {
+    console.error('[telegram] tutor enqueue failed:', redact(error?.message));
+    return ctx.reply(ctx.tr('error'));
+  }
+  return undefined;
+}
+
 // handleTutorRequest javobini (NDJSON oqimi yoki JSON xato) o'qiydi.
 export async function collectTutorAnswer(response) {
   if (!response.headers.get('content-type')?.includes('ndjson')) {
@@ -94,7 +117,7 @@ export async function collectTutorAnswer(response) {
 
 const ERROR_KEYS = { daily_limit: 'tutorDailyLimit', subscription_required: 'accessExpired', rate_limited: 'tutorBusy', status_429: 'tutorBusy' };
 
-export async function runTutorJob(sql, { chatId, userId, text, lang }, deps = {}) {
+export async function runTutorJob(sql, { chatId, userId, text, lang, fileId, mime }, deps = {}) {
   const [account] = await sql`
     SELECT id, email, email_verified_at, role, status, premium_until, trial_started_at, created_at
     FROM app_users WHERE id = ${userId}
@@ -107,6 +130,20 @@ export async function runTutorJob(sql, { chatId, userId, text, lang }, deps = {}
     return;
   }
 
+  let images;
+  if (fileId) {
+    const download = deps.downloadFile || ((id) => downloadTelegramFile(telegramApi(), id, MAX_TUTOR_IMAGE_BYTES));
+    const bytes = await download(fileId).catch((error) => {
+      console.warn('[telegram] tutor photo download failed:', redact(error?.message));
+      return null;
+    });
+    if (!bytes) {
+      await send(t(lang, 'tutorPhotoFailed'));
+      return;
+    }
+    images = [`data:${['image/png', 'image/webp'].includes(mime) ? mime : 'image/jpeg'};base64,${bytes.toString('base64')}`];
+  }
+
   // "yozmoqda..." holati javob tayyor bo'lguncha har 4 soniyada yangilanadi.
   const typing = () => safeSend(sql, chatId, (api) => api.sendChatAction(chatId, 'typing'));
   await typing();
@@ -116,7 +153,7 @@ export async function runTutorJob(sql, { chatId, userId, text, lang }, deps = {}
     const request = new Request('https://telegram.internal/api/tutor', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ messages: [{ role: 'user', content: String(text).slice(0, MAX_QUESTION) }], webSearch: false, language: lang }),
+      body: JSON.stringify({ messages: [{ role: 'user', content: String(text || '').slice(0, MAX_QUESTION), ...(images ? { images } : {}) }], webSearch: false, language: lang }),
     });
     const response = await (deps.handleTutorRequest || handleTutorRequest)(request, { student: studentFor(account) });
     result = await collectTutorAnswer(response);
@@ -138,7 +175,8 @@ export async function runTutorJob(sql, { chatId, userId, text, lang }, deps = {}
   for (const part of parts) await send(part);
 }
 
-export function registerTutor(bot, stateHandlers) {
+export function registerTutor(bot, stateHandlers, mediaHandlers) {
   stateHandlers.tutor = askTutor;
+  mediaHandlers.tutor = askTutorPhoto;
   return requireActive(openTutor);
 }

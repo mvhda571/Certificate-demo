@@ -2,7 +2,7 @@ import { randomBytes } from 'node:crypto';
 import { InlineKeyboard } from 'grammy';
 import { awardXp, DailyXpLimitError } from '../platform/leaderboard.mjs';
 import { tashkentDay } from '../tutor/quota.mjs';
-import { dailyQuestions, questionById, pickQuestions, SUBJECTS } from './questions.mjs';
+import { dailyQuestions, drillQuestions, questionById, pickQuestions, SUBJECTS, topicTitle, weakTopics } from './questions.mjs';
 import { advanceSession, getSession, setSession } from './store.mjs';
 import { requireAccount, requireActive, siteButton } from './ui.mjs';
 import { escapeHtml, redact, siteUrl } from './util.mjs';
@@ -149,13 +149,31 @@ async function dailyDoneCount(sql, userId) {
   return row?.done || 0;
 }
 
+// Oxirgi 30 kundagi bot javoblari: zaif mavzular shu yerdan hisoblanadi.
+export async function recentAnswers(sql, userId, days = 30) {
+  return sql`
+    SELECT question_id, is_correct FROM telegram_quiz_answers
+    WHERE user_id = ${userId} AND answered_at >= now() - (${days} * interval '1 day')
+  `;
+}
+
+async function startDrill(ctx) {
+  const topics = weakTopics(await recentAnswers(ctx.sql, ctx.account.id));
+  if (!topics.length) return ctx.reply(ctx.tr('drillNone'));
+  const list = topics.map((item) => `• ${escapeHtml(topicTitle(item.topic))} — ${item.percent}%`).join('\n');
+  await ctx.reply(ctx.tr('drillIntro', { list }), { parse_mode: 'HTML' });
+  // Bazadagi mode CHECK'i (quiz/daily/mistakes) o'zgarmasin: mashq xatolar ustida ishlash sifatida yoziladi.
+  return startQuiz(ctx, 'mistakes', drillQuestions(topics, 10));
+}
+
 export async function openTestMenu(ctx) {
   const { total } = await mistakeIds(ctx.sql, ctx.account.id);
   const keyboard = new InlineKeyboard()
     .text(ctx.tr('dailyButton'), 'qd').row()
     .text(ctx.tr('subject_math'), 'qs:math').text(ctx.tr('subject_ona-tili'), 'qs:ona-tili').row()
     .text(ctx.tr('subject_adabiyot'), 'qs:adabiyot').text(ctx.tr('subject_tarix'), 'qs:tarix').row()
-    .text(ctx.tr('subject_fizika'), 'qs:fizika').row();
+    .text(ctx.tr('subject_fizika'), 'qs:fizika').row()
+    .text(ctx.tr('drillButton'), 'qw').text(ctx.tr('cardsButton'), 'cd').row();
   if (total) keyboard.text(ctx.tr('mistakesButton', { count: total }), 'qm');
   return ctx.reply(ctx.tr('testMenu'), { reply_markup: keyboard });
 }
@@ -242,6 +260,11 @@ export function registerQuiz(bot) {
     const { ids } = await mistakeIds(ctx.sql, ctx.account.id);
     if (!ids.length) return ctx.reply(ctx.tr('noMistakes'));
     return startQuiz(ctx, 'mistakes', ids.map(questionById));
+  }));
+
+  bot.callbackQuery('qw', requireActive(async (ctx) => {
+    await ctx.answerCallbackQuery();
+    return startDrill(ctx);
   }));
 
   bot.callbackQuery(/^qa:[\da-f]{8}:\d{1,2}:\d$/, answer);
