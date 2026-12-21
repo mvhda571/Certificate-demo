@@ -6,8 +6,9 @@ export const botToken = () => String(process.env.TELEGRAM_BOT_TOKEN || '').trim(
 export const webhookSecret = () => String(process.env.TELEGRAM_WEBHOOK_SECRET || '').trim();
 export const internalSecret = () => String(process.env.TELEGRAM_INTERNAL_SECRET || '').trim();
 export const botUsername = () => String(process.env.TELEGRAM_BOT_USERNAME || '').trim().replace(/^@/, '');
-// Netlify `URL` ni o'zi beradi (asosiy domen). Lokal sinovda SITE_URL bilan almashtirish mumkin.
-export const siteUrl = () => String(process.env.SITE_URL || process.env.URL || 'https://certificate-academy.uz').replace(/\/+$/, '');
+// Netlify `URL` ni o'zi beradi (asosiy domen) — u birinchi: eski SITE_URL qolib ketsa ham bot tugmalari
+// asosiy domenni ochadi. SITE_URL faqat URL yo'q joyda (lokal sinov) ishlatiladi.
+export const siteUrl = () => String(process.env.URL || process.env.SITE_URL || 'https://certificate-academy.uz').replace(/\/+$/, '');
 
 // Bo'sh sir hech qachon "to'g'ri" deb hisoblanmaydi.
 export function secretMatches(expected, given) {
