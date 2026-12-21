@@ -10,7 +10,7 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 
 **2026-12-18 (e666072, 7ba99c7):** DTM uslubidagi mashq testlari serverda (`server/content/`, `/api/tests/mock`: obuna serverda tekshiriladi, javoblar faqat topshirgandan keyin, server baholaydi). `question_reports` + `subject_requests` (migratsiya 014 production'da). Profil → Obuna: tarif, muddat, to'lovlar tarixi. Admin → "Xatolar". AI Tutor ostida ogohlantirish + "Yomon javob". "Tez orada" kartalari va PRO yashirildi. Landing: fanlar, fan so'rash, aloqa (@certificate_academy_bot).
 
-**Hosting:** Netlify `certificate-demoo` (https://certificate-demoo.netlify.app), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. `012-telegram.sql` faqat test branch'da (`br-little-hat-befcksx7`) — production'ga hali QO'LLANMAGAN.
+**Hosting:** Netlify `certificate-demoo` (https://certificate-academy.uz), `main` dan avtomatik deploy. **Baza:** Neon `certificate-demo` (`delicate-violet-56578556`); migratsiyalar 001–011 production'ga qo'llangan. `012-telegram.sql` faqat test branch'da (`br-little-hat-befcksx7`) — production'ga hali QO'LLANMAGAN.
 
 ### Telegram bot — `feat/telegram-bot` branch (GitHub'ga push qilingan; PR: https://github.com/mvhda571/Certificate-demo/pull/new/feat/telegram-bot ; main'ga qo'shilmagan)
 Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testlar `test/telegram*.test.mjs`.
@@ -25,7 +25,7 @@ Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testla
 2. Ikkita alohida tasodifiy sir: `node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"`.
 3. Netlify → Project configuration → Environment variables, Scopes: **Functions**: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `TELEGRAM_BOT_USERNAME` (`@` siz), `TELEGRAM_INTERNAL_SECRET`.
 4. Production bazaga `012-telegram.sql` (Claude'dan so'rang yoki `npm run db:migrate` prod URL bilan; faqat yangi jadvallar yaratadi).
-5. PR'ni `main` ga qo'shing → deploy tugagach lokal `.env` ga `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `SITE_URL=https://certificate-demoo.netlify.app` yozib `npm run telegram:setup` ("Webhook: …/api/telegram/webhook" chiqishi kerak).
+5. PR'ni `main` ga qo'shing → deploy tugagach lokal `.env` ga `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `SITE_URL=https://certificate-academy.uz` yozib `npm run telegram:setup` ("Webhook: …/api/telegram/webhook" chiqishi kerak).
 6. Admin akkaunt bilan saytda Profil → "Telegram botni ulash" (cheklar va fikrlar shu chatga keladi).
 
 **Telegramda sinash:** (a) Profil → ulash → botda Start → "Akkaunt ulandi", saytda "Ulangan"; havolani 2-marta ochish → "ishlatilgan". (b) Boshqa Telegram'dan `/start` → 3 namuna savol → "Saytda bepul boshlash". (c) 📝 Test → fan → 5 ta; tugmani 2 marta bosish → bir marta sanaladi; Matematikada rasmli savol. (d) Kunlik test → streak (saytda ham); Xatolarim. (e) 💎 Obuna → karta → chek rasmi → admin chatida tugmalar → Tasdiqlash → o'quvchiga xabar; Rad etish → sabab → o'quvchiga sabab; saytdan tasdiqlansa ham xabar keladi. (f) ⏰ Eslatma vaqti (natija keyingi cron'da). (g) Admin: `/stats`, `/broadcast` → auditoriya → matn → Yuborish → "Yetdi/yetmadi". (h) 🤖 AI Tutor: formulali savol → javob + "Bugun qolgan savollar". (i) ⚙️ Sozlamalar → Русский/English. (j) `/feedback` → admin chatida "Javob yozish" → o'quvchiga javob.

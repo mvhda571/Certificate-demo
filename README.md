@@ -2,7 +2,7 @@
 
 Exam preparation platform for students in Uzbekistan, in Uzbek, Russian and English.
 
-**[Live demo](https://certificate-demoo.netlify.app)**
+**[Live demo](https://certificate-academy.uz)**
 
 ## Features
 

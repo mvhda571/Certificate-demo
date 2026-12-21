@@ -1,5 +1,5 @@
 // npm run telegram:setup — webhook manzili, maxfiy token va buyruqlar ro'yxatini Telegramga o'rnatadi.
-// Kerakli env: TELEGRAM_BOT_TOKEN, TELEGRAM_WEBHOOK_SECRET va SITE_URL (yoki URL) — masalan https://certificate-demoo.netlify.app
+// Kerakli env: TELEGRAM_BOT_TOKEN, TELEGRAM_WEBHOOK_SECRET va SITE_URL (yoki URL) — masalan https://certificate-academy.uz
 import { existsSync } from 'node:fs';
 import { Api } from 'grammy';
 
@@ -7,7 +7,7 @@ if (existsSync('.env')) process.loadEnvFile();
 
 const token = String(process.env.TELEGRAM_BOT_TOKEN || '').trim();
 const secret = String(process.env.TELEGRAM_WEBHOOK_SECRET || '').trim();
-const site = String(process.env.SITE_URL || process.env.URL || 'https://certificate-demoo.netlify.app').replace(/\/+$/, '');
+const site = String(process.env.SITE_URL || process.env.URL || 'https://certificate-academy.uz').replace(/\/+$/, '');
 
 if (!token || !secret) {
   console.error('TELEGRAM_BOT_TOKEN va TELEGRAM_WEBHOOK_SECRET kerak (.env yoki muhit o‘zgaruvchilari).');
