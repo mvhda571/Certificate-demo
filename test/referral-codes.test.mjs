@@ -38,7 +38,7 @@ test('a typed code records the inviter; unknown, own and too-late codes are refu
   assert.equal(await applyReferralCode(mockSql(routes([])), INVITER, 'K7M2QX'), 'invalid');
   const sql = mockSql(routes([{ id: 'new-user' }]));
   await applyReferralCode(sql, 'new-user', 'K7M2QX');
-  assert.ok(sql.ran('premium_until'), 'inviter gets +7 days right away');
+  assert.ok(!sql.ran('premium_until'), 'bonus waits until the friend links Telegram');
   assert.match(sql.queries.find(({ query }) => query.includes('SET referred_by')).query, /referral_rewarded_at IS NULL AND created_at > now\(\) - interval '7 days'/);
 });
 

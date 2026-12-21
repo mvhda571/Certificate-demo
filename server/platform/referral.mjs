@@ -52,10 +52,8 @@ export async function applyReferralCode(sql, userId, rawCode) {
     WHERE id = ${userId} AND referral_rewarded_at IS NULL AND created_at > now() - interval '7 days'
     RETURNING id
   `;
-  if (!rows.length) return 'not_allowed';
-  // Promokod aniq taklif — taklif qilganga +7 kun darhol (Telegram ulashni kutmasdan), bir marta.
-  await grantReferralReward(sql, userId);
-  return 'ok';
+  // +7 kun darhol emas: do'st Telegram'ini ulaganda (rewardReferral) — soxta email akkauntlar bonus yig'olmaydi.
+  return rows.length ? 'ok' : 'not_allowed';
 }
 
 const cookieRef = (request) => String(request.headers.get('cookie') || '').match(/(?:^|;\s*)cert_ref=([^;]+)/)?.[1];
