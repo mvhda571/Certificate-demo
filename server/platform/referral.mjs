@@ -52,7 +52,10 @@ export async function applyReferralCode(sql, userId, rawCode) {
     WHERE id = ${userId} AND referral_rewarded_at IS NULL AND created_at > now() - interval '7 days'
     RETURNING id
   `;
-  return rows.length ? 'ok' : 'not_allowed';
+  if (!rows.length) return 'not_allowed';
+  // Promokod aniq taklif — taklif qilganga +7 kun darhol (Telegram ulashni kutmasdan), bir marta.
+  await grantReferralReward(sql, userId);
+  return 'ok';
 }
 
 const cookieRef = (request) => String(request.headers.get('cookie') || '').match(/(?:^|;\s*)cert_ref=([^;]+)/)?.[1];
@@ -82,6 +85,10 @@ export async function rewardReferral(sql, userId, chatId) {
     WHERE u.id = ${userId} AND tc.chat_id = ${chatId} AND u.referred_by IS NULL
       AND tc.referred_by IS NOT NULL AND tc.referred_by <> u.id AND u.created_at > tc.referred_at
   `;
+  return grantReferralReward(sql, userId);
+}
+
+async function grantReferralReward(sql, userId) {
   const [invited] = await sql`
     UPDATE app_users SET referral_rewarded_at = now()
     WHERE id = ${userId} AND referred_by IS NOT NULL AND referred_by <> id AND referral_rewarded_at IS NULL

@@ -204,7 +204,8 @@ export function OnboardingSteps({ name, onComplete }) {
   const [reasonNote, setReasonNote] = useState('')
   const [level, setLevel] = useState('')
   const [goals, setGoals] = useState([])
-  const [source, setSource] = useState('')
+  // Havoladagi kod bo'lsa "Do'stimdan" manbasi oldindan tanlanadi.
+  const [source, setSource] = useState(() => (referralCodeFromLink() ? 'friend' : ''))
   const [referralCode, setReferralCode] = useState(referralCodeFromLink)
   const [saving, setSaving] = useState(false)
   const focusHeading = useRef(false)
@@ -238,7 +239,7 @@ export function OnboardingSteps({ name, onComplete }) {
     if (step < TOTAL_STEPS - 1) return goTo(step + 1)
     setSaving(true)
     try {
-      await onComplete({ learnerStage, focusSubjects: subjects, prepReason: reason, prepReasonNote: reason === 'other' ? reasonNote.trim() : '', targetGrade: level, platformGoals: goals, referralSource: source, referralCode: referralCode.trim() || undefined })
+      await onComplete({ learnerStage, focusSubjects: subjects, prepReason: reason, prepReasonNote: reason === 'other' ? reasonNote.trim() : '', targetGrade: level, platformGoals: goals, referralSource: source, referralCode: source === 'friend' ? referralCode.trim() || undefined : undefined })
     } finally {
       setSaving(false)
     }
@@ -315,10 +316,10 @@ export function OnboardingSteps({ name, onComplete }) {
               <p className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-400">{t('auth.onboarding.sourceTitle')}</p>
               <ChipGroup label={t('auth.onboarding.sourceTitle')} items={SOURCES} value={source} labelKey="sources" onToggle={setSource}/>
             </div>
-            <label className="block">
+            {source === 'friend' && <label className="block">
               <span className="mb-3 block text-xs font-bold uppercase tracking-wider text-slate-400">{t('auth.onboarding.referralCodeTitle')}</span>
               <input maxLength={12} autoComplete="off" autoCapitalize="characters" spellCheck={false} value={referralCode} onChange={event => setReferralCode(event.target.value)} placeholder={t('auth.referralCode')} className="form-input w-full rounded-2xl uppercase placeholder:normal-case sm:max-w-xs"/>
-            </label>
+            </label>}
           </div>}
 
           {step === 5 && <div className="mt-6 space-y-3">

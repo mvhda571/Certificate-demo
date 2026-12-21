@@ -28,6 +28,9 @@ test('a typed code records the inviter; unknown, own and too-late codes are refu
   const routes = (updated) => [
     ['WHERE referral_code', (values) => (values[0] === 'K7M2QX' ? [{ id: INVITER }] : [])],
     ['SET referred_by', (values) => { assert.equal(values[0], INVITER); return updated; }],
+    ['SET referral_rewarded_at', () => [{ referred_by: INVITER }]],
+    ['premium_until', (values) => { assert.equal(values.at(-1), INVITER); return [{ id: INVITER }]; }],
+    ['FROM telegram_accounts', () => []],
   ];
   assert.equal(await applyReferralCode(mockSql(routes([{ id: 'new-user' }])), 'new-user', 'k7m2qx'), 'ok');
   assert.equal(await applyReferralCode(mockSql(routes([])), 'new-user', 'K7M2QX'), 'not_allowed');
@@ -35,7 +38,8 @@ test('a typed code records the inviter; unknown, own and too-late codes are refu
   assert.equal(await applyReferralCode(mockSql(routes([])), INVITER, 'K7M2QX'), 'invalid');
   const sql = mockSql(routes([{ id: 'new-user' }]));
   await applyReferralCode(sql, 'new-user', 'K7M2QX');
-  assert.match(sql.queries.at(-1).query, /referral_rewarded_at IS NULL AND created_at > now\(\) - interval '7 days'/);
+  assert.ok(sql.ran('premium_until'), 'inviter gets +7 days right away');
+  assert.match(sql.queries.find(({ query }) => query.includes('SET referred_by')).query, /referral_rewarded_at IS NULL AND created_at > now\(\) - interval '7 days'/);
 });
 
 test('a link with ?ref=CODE (cookie) is resolved to the inviter on sign-up', async () => {
