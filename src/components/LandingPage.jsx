@@ -1,19 +1,25 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { subjects } from '../data/curriculum'
 import { SubjectRequestForm } from './SubjectRequestForm'
-import { motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-import { FiAlertCircle, FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiGrid, FiMessageCircle, FiMoon, FiSun, FiTarget, FiTrendingUp, FiUserPlus, FiUsers, FiZap } from 'react-icons/fi'
+import { FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiMenu, FiMessageCircle, FiMic, FiMoon, FiSend, FiSun, FiTarget, FiUserPlus, FiUsers, FiX, FiZap } from 'react-icons/fi'
 import { useThemeStore } from '../store/themeStore'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
 
-// Kirishdan oldingi tanishtiruv sahifasi: platforma nima, kim uchun, narxlar, qanday boshlash.
-const FEATURE_ICONS = [FiBookOpen, FiTarget, FiMessageCircle, FiGrid, FiAlertCircle, FiTrendingUp]
+// Kirishdan oldingi tanishtiruv sahifasi. Tartib: header → hero → qanday ishlaydi → imkoniyatlar (tablar)
+// → raqamlar → kimlar uchun → fanlar → narxlar → FAQ → CTA → footer.
+const TAB_ICONS = [FiTarget, FiMessageCircle, FiBookOpen, FiAward]
 const AUDIENCE_ICONS = [FiUsers, FiAward, FiCheck, FiBriefcase]
 const STEP_ICONS = [FiUserPlus, FiTarget, FiCalendar]
+const STEP_TINTS = ['from-violet-100 to-white text-violet-600', 'from-emerald-100 to-white text-emerald-600', 'from-sky-100 to-white text-sky-600']
 const YEAR = new Date().getFullYear()
 const BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'certificate_academy_bot'
+const WRAP = 'mx-auto w-full max-w-[1308px] px-5'
+const H2 = 'text-center text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl'
+const CARD = 'rounded-[32px] border border-white/70 bg-white/70 backdrop-blur dark:border-white/10 dark:bg-slate-900/70'
+const DARK_BTN = 'inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-8 py-4 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200'
 
 function Reveal({ children, delay = 0, className = '' }) {
   const reduce = useReducedMotion()
@@ -25,30 +31,53 @@ function list(t, key) {
   return Array.isArray(value) ? value : []
 }
 
-function Preview() {
+// Har bir imkoniyat uchun kichik "ekran" maketi — rasm o'rniga, CSP faqat o'z manbalarimizga ruxsat beradi.
+function TabVisual({ index }) {
   const { t } = useTranslation()
+  if (index === 0) return <div className="space-y-2">
+    <p className="text-xs font-semibold text-emerald-300">{t('landing.preview.topic')}</p>
+    <p className="font-semibold text-white">{t('landing.preview.question')}</p>
+    {['A', 'B', 'C'].map((letter, i) => <div key={letter} className={`flex items-center gap-3 rounded-xl border px-3 py-2 text-sm ${i === 1 ? 'border-emerald-400 bg-emerald-400/10 font-semibold text-emerald-200' : 'border-white/10 text-white/50'}`}>
+      <span className={`grid h-6 w-6 place-items-center rounded-full text-[11px] font-bold ${i === 1 ? 'bg-emerald-400 text-slate-950' : 'bg-white/10'}`}>{i === 1 ? <FiCheck/> : letter}</span>
+      {i === 1 ? t('landing.preview.answer') : <span className="h-2 w-24 rounded-full bg-white/10"/>}
+    </div>)}
+  </div>
+  if (index === 1) return <div className="space-y-3 text-sm">
+    <p className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-md bg-violet-500 px-4 py-2.5 text-white">{t('landing.preview.question')}</p>
+    <p className="w-fit max-w-[85%] rounded-2xl rounded-bl-md bg-white/10 px-4 py-2.5 text-white/90">{t('landing.preview.answer')} — <span className="text-white/50">…</span></p>
+    <div className="flex items-center gap-2 rounded-2xl bg-white/5 px-3 py-2 text-white/40"><span className="h-2 flex-1 rounded-full bg-white/10"/><FiMic/><FiSend className="text-violet-300"/></div>
+  </div>
+  if (index === 2) return <div className="space-y-3">
+    <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">{t('landing.preview.topic')}</p>
+    {[92, 78, 85, 60].map((width, i) => <span key={i} className="block h-2.5 rounded-full bg-white/15" style={{ width: `${width}%` }}/>)}
+    <div className="flex gap-2 pt-1">{['1904', '1917', '1924'].map(year => <span key={year} className="rounded-lg bg-sky-400/15 px-2.5 py-1 text-xs font-semibold text-sky-200">{year}</span>)}</div>
+  </div>
+  return <div className="flex items-center gap-5">
+    <span className="grid h-24 w-24 shrink-0 place-items-center rounded-3xl bg-gradient-to-br from-amber-300 to-orange-500 text-4xl font-bold text-slate-950 shadow-lg shadow-orange-500/30">A+</span>
+    <div className="flex-1 space-y-2"><p className="text-sm font-semibold text-white">{t('landing.preview.progress')}</p><span className="block h-2.5 overflow-hidden rounded-full bg-white/10"><span className="block h-full w-[93%] rounded-full bg-gradient-to-r from-amber-300 to-orange-500"/></span><p className="text-xs text-white/50">93%</p></div>
+  </div>
+}
+
+function HeroCard({ items, active }) {
   const reduce = useReducedMotion()
-  const float = (distance, duration) => reduce ? {} : { animate: { y: [0, -distance, 0] }, transition: { duration, repeat: Infinity, ease: 'easeInOut' } }
-  return <div className="relative mx-auto w-full max-w-md">
-    <motion.div {...float(10, 6)} className="relative rounded-[28px] border border-white/60 bg-white/90 p-5 shadow-2xl shadow-emerald-900/10 backdrop-blur dark:border-white/10 dark:bg-slate-900/90">
-      <div className="flex items-center justify-between">
-        <p className="text-xs font-bold uppercase tracking-widest text-slate-400">{t('landing.preview.progress')}</p>
-        <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-[11px] font-black text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">68%</span>
-      </div>
-      <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><motion.span className="block h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400" initial={{ width: reduce ? '68%' : '8%' }} animate={{ width: '68%' }} transition={{ duration: 1.6, ease: 'easeOut', delay: 0.4 }}/></div>
-      <div className="mt-5 rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/70">
-        <p className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">{t('landing.preview.topic')}</p>
-        <p className="mt-1 font-bold text-slate-900 dark:text-white">{t('landing.preview.question')}</p>
-        <div className="mt-3 space-y-2">
-          {['A', 'B', 'C'].map((letter, index) => <div key={letter} className={`flex items-center gap-3 rounded-xl border-2 px-3 py-2 text-sm ${index === 1 ? 'border-emerald-500 bg-emerald-50 font-bold text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'border-slate-200 text-slate-500 dark:border-slate-700'}`}>
-            <span className={`grid h-6 w-6 place-items-center rounded-full text-[11px] font-black ${index === 1 ? 'bg-emerald-500 text-white' : 'bg-slate-100 dark:bg-slate-800'}`}>{index === 1 ? <FiCheck/> : letter}</span>
-            {index === 1 ? t('landing.preview.answer') : <span className="h-2 w-28 rounded-full bg-slate-200 dark:bg-slate-700"/>}
-          </div>)}
+  const item = items[active]
+  if (!item) return null
+  const Icon = TAB_ICONS[active] || FiCheck
+  return <div className="relative overflow-hidden rounded-[28px] bg-slate-950 p-6 shadow-2xl shadow-violet-900/20 sm:p-8 lg:min-h-[360px]">
+    <div aria-hidden="true" className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-violet-500/30 blur-3xl"/>
+    <div aria-hidden="true" className="absolute -bottom-24 left-10 h-56 w-56 rounded-full bg-emerald-400/20 blur-3xl"/>
+    <div className="relative flex items-center gap-3">
+      <span className="grid h-11 w-11 place-items-center overflow-hidden rounded-xl bg-white/10"><BrandLogo className="h-9 w-9"/></span>
+      <span className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/80">{active + 1} / {items.length}</span>
+    </div>
+    <motion.div key={active} initial={reduce ? false : { opacity: 0.2, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }} className="relative mt-6 grid gap-6 sm:grid-cols-[1fr_1.1fr] sm:items-center">
+        <div>
+          <Icon className="h-8 w-8 text-violet-300"/>
+          <p className="mt-4 text-2xl font-semibold leading-tight text-white sm:text-3xl">{item.tab}</p>
+          <p className="mt-2 text-sm leading-6 text-white/60">{item.title}</p>
         </div>
-      </div>
+        <div className="rounded-2xl border border-white/10 bg-white/5 p-4"><TabVisual index={active}/></div>
     </motion.div>
-    <motion.div {...float(14, 4.5)} className="absolute -left-4 -top-6 flex items-center gap-2 rounded-2xl bg-white px-3 py-2 text-sm font-bold text-orange-600 shadow-xl dark:bg-slate-800 sm:-left-10">🔥 {t('landing.preview.streak')}</motion.div>
-    <motion.div {...float(12, 5.2)} className="absolute -bottom-5 -right-3 flex items-center gap-2 rounded-2xl bg-slate-950 px-3 py-2 text-sm font-black text-amber-300 shadow-xl sm:-right-8"><FiZap/> {t('landing.preview.xp')}</motion.div>
   </div>
 }
 
@@ -57,146 +86,192 @@ export function LandingPage({ onStart, onLogin }) {
   const { darkMode, toggleDarkMode } = useThemeStore()
   const reduce = useReducedMotion()
   const [faqOpen, setFaqOpen] = useState(0)
-  const features = list(t, 'landing.features.items')
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [slide, setSlide] = useState(0)
+  const [tab, setTab] = useState(0)
+  const tabs = list(t, 'landing.tabs.items')
   const audience = list(t, 'landing.audience.items')
   const steps = list(t, 'landing.steps.items')
   const stats = list(t, 'landing.stats')
   const faq = list(t, 'landing.faq.items')
+  const activeSubjects = subjects.filter(subject => subject.active)
   const plans = [
     { key: 'trial', period: t('landing.pricing.days') },
     { key: 'standard', period: t('landing.pricing.perMonth'), badge: t('landing.pricing.popular'), highlighted: true },
   ]
+  const nav = [['top', 'home'], ['subjects', 'subjects'], ['features', 'features'], ['pricing', 'pricing'], ['faq', 'faq']]
+  const title = t('landing.hero.title')
+  const accent = t('landing.hero.accent')
+  const [before, after] = title.includes(accent) ? title.split(accent) : ['', title]
+  const currentTab = tabs[tab]
 
-  return <div className="fixed inset-0 z-[100] overflow-y-auto overflow-x-hidden bg-slate-50 text-slate-950 dark:bg-slate-950 dark:text-white">
-    <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[760px] overflow-hidden">
-      <motion.div className="absolute -left-32 -top-32 h-[420px] w-[420px] rounded-full bg-emerald-400/30 blur-3xl dark:bg-emerald-500/20" animate={reduce ? undefined : { x: [0, 60, 0], y: [0, 40, 0] }} transition={{ duration: 16, repeat: Infinity, ease: 'easeInOut' }}/>
-      <motion.div className="absolute -right-24 top-20 h-[380px] w-[380px] rounded-full bg-blue-400/25 blur-3xl dark:bg-blue-500/20" animate={reduce ? undefined : { x: [0, -50, 0], y: [0, 60, 0] }} transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut' }}/>
+  useEffect(() => {
+    if (reduce || tabs.length < 2) return undefined
+    const timer = setInterval(() => setSlide(value => (value + 1) % tabs.length), 5000)
+    return () => clearInterval(timer)
+  }, [reduce, tabs.length])
+
+  const navLinks = className => nav.map(([id, key]) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)} className={className}>{t(`landing.nav.${key}`)}</a>)
+
+  return <div className="fixed inset-0 z-[100] overflow-y-auto overflow-x-hidden scroll-smooth bg-[#f7f7fb] text-slate-950 dark:bg-slate-950 dark:text-white">
+    <div aria-hidden="true" className="pointer-events-none fixed inset-0 overflow-hidden">
+      <div className="absolute -left-40 top-0 h-[520px] w-[520px] rounded-full bg-violet-300/40 blur-[120px] dark:bg-violet-600/20"/>
+      <div className="absolute -right-32 top-40 h-[480px] w-[480px] rounded-full bg-emerald-200/50 blur-[120px] dark:bg-emerald-600/10"/>
+      <div className="absolute bottom-0 left-1/3 h-[420px] w-[420px] rounded-full bg-sky-200/40 blur-[120px] dark:bg-sky-600/10"/>
     </div>
 
-    <header className="sticky top-0 z-20 border-b border-slate-200/60 bg-white/70 backdrop-blur-md dark:border-white/5 dark:bg-slate-950/70">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-        <div className="flex items-center gap-2.5"><span className="grid h-10 w-10 place-items-center overflow-hidden rounded-xl bg-slate-950 shadow"><BrandLogo className="h-9 w-9"/></span><b className="hidden sm:block">Certificate Academy</b></div>
+    <header className="fixed inset-x-0 top-0 z-30 bg-white/60 backdrop-blur-xl dark:bg-slate-950/60">
+      <div className={`${WRAP} flex h-20 items-center justify-between gap-3`}>
+        <a href="#top" className="flex items-center gap-2.5" aria-label="Certificate Academy"><span className="grid h-10 w-10 place-items-center overflow-hidden rounded-xl bg-slate-950 shadow"><BrandLogo className="h-9 w-9"/></span><b className="hidden font-semibold sm:block">Certificate Academy</b></a>
+        <nav className="hidden items-center gap-8 text-sm text-slate-700 dark:text-slate-300 lg:flex">{navLinks('transition hover:text-violet-600')}</nav>
         <div className="flex items-center gap-2">
           <LanguageSwitcher/>
-          <button type="button" onClick={toggleDarkMode} aria-label={darkMode ? t('auth.themeLight') : t('auth.themeDark')} className="grid h-10 w-10 place-items-center rounded-xl bg-slate-100 text-slate-600 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200">{darkMode ? <FiSun className="text-amber-400"/> : <FiMoon/>}</button>
-          <button type="button" onClick={onLogin} className="hidden rounded-xl px-4 py-2.5 text-sm font-bold text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800 sm:block">{t('landing.nav.login')}</button>
-          <button type="button" onClick={onStart} className="btn-primary px-4 py-2.5 text-sm">{t('landing.nav.start')}</button>
+          <button type="button" onClick={toggleDarkMode} aria-label={darkMode ? t('auth.themeLight') : t('auth.themeDark')} className="grid h-10 w-10 place-items-center rounded-xl bg-white/80 text-slate-600 transition hover:bg-white dark:bg-slate-800 dark:text-slate-200">{darkMode ? <FiSun className="text-amber-400"/> : <FiMoon/>}</button>
+          <button type="button" onClick={onLogin} className="hidden rounded-xl bg-slate-950 px-7 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 sm:block">{t('landing.nav.login')}</button>
+          <button type="button" onClick={() => setMenuOpen(open => !open)} aria-expanded={menuOpen} aria-label={t('landing.nav.menu')} className="grid h-10 w-10 place-items-center rounded-xl text-xl lg:hidden">{menuOpen ? <FiX/> : <FiMenu/>}</button>
         </div>
       </div>
+      <AnimatePresence>
+        {menuOpen && <motion.nav initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} exit={{ opacity: 0, height: 0 }} className="overflow-hidden border-t border-slate-200/60 lg:hidden dark:border-white/10">
+          <div className={`${WRAP} flex flex-col gap-1 py-4 text-base font-medium`}>
+            {navLinks('rounded-xl px-3 py-3 hover:bg-white/80 dark:hover:bg-slate-800')}
+            <div className="mt-2 grid grid-cols-2 gap-2">
+              <button type="button" onClick={() => { setMenuOpen(false); onLogin() }} className="btn-secondary">{t('landing.nav.login')}</button>
+              <button type="button" onClick={() => { setMenuOpen(false); onStart() }} className={`${DARK_BTN} py-3`}>{t('landing.nav.start')}</button>
+            </div>
+          </div>
+        </motion.nav>}
+      </AnimatePresence>
     </header>
 
-    <main className="relative">
-      <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-[1.1fr_.9fr] lg:pt-20">
-        <div>
-          <motion.span initial={reduce ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white/80 px-3.5 py-1.5 text-xs font-bold text-emerald-700 shadow-sm dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300"><span className="h-2 w-2 animate-pulse rounded-full bg-emerald-500"/>{t('landing.hero.badge')}</motion.span>
-          <motion.h1 initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08, duration: 0.5 }} className="mt-5 text-4xl font-black leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"><span className="bg-gradient-to-r from-emerald-600 via-teal-500 to-blue-600 bg-clip-text text-transparent">{t('landing.hero.title')}</span></motion.h1>
-          <motion.p initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.16, duration: 0.5 }} className="mt-5 max-w-xl text-lg leading-8 text-slate-600 dark:text-slate-300">{t('landing.hero.subtitle')}</motion.p>
-          <motion.div initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.24, duration: 0.5 }} className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <button type="button" onClick={onStart} className="btn-primary justify-center px-6 py-3.5 text-base shadow-lg shadow-emerald-500/25">{t('landing.hero.primary')} <FiArrowRight/></button>
-            <button type="button" onClick={onLogin} className="btn-secondary justify-center px-6 py-3.5 text-base">{t('landing.hero.secondary')}</button>
+    <main className="relative pt-20">
+      <span id="top" className="absolute top-0"/>
+      <section className={`${WRAP} flex flex-col gap-10 py-10 lg:min-h-[calc(100vh-5rem)] lg:justify-center lg:py-16`}>
+        <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.15fr]">
+          <div>
+            <motion.span initial={reduce ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="inline-flex items-center gap-2 rounded-full bg-white/80 px-3.5 py-1.5 text-xs font-semibold text-slate-700 shadow-sm dark:bg-white/10 dark:text-slate-200"><span className="h-2 w-2 animate-pulse rounded-full bg-emerald-500"/>{t('landing.hero.badge')}</motion.span>
+            <motion.h1 initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08, duration: 0.5 }} className="mt-5 text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl lg:text-[56px]">{before}<span className="text-violet-600 dark:text-violet-400">{title.includes(accent) ? accent : ''}</span>{after}</motion.h1>
+            <motion.p initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.16, duration: 0.5 }} className="mt-5 max-w-xl text-base leading-7 text-slate-600 dark:text-slate-300 sm:text-lg sm:leading-8">{t('landing.hero.subtitle')}</motion.p>
+            <motion.div initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.24, duration: 0.5 }} className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <button type="button" onClick={onStart} className={DARK_BTN}>{t('landing.hero.primary')} <FiArrowRight/></button>
+              <button type="button" onClick={onLogin} className="inline-flex items-center justify-center rounded-xl bg-white/80 px-8 py-4 text-sm font-semibold text-slate-800 transition hover:bg-white dark:bg-white/10 dark:text-white">{t('landing.hero.secondary')}</button>
+            </motion.div>
+            <p className="mt-3 text-sm text-slate-500">{t('landing.hero.note')}</p>
+          </div>
+          <motion.div initial={reduce ? false : { opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.2, duration: 0.6 }}>
+            <HeroCard items={tabs} active={slide}/>
+            <div className="mt-5 flex gap-2" role="tablist" aria-label={t('landing.tabs.title')}>
+              {tabs.map((item, index) => <button key={item.tab} type="button" role="tab" aria-selected={slide === index} aria-label={item.tab} onClick={() => setSlide(index)} className="group py-2"><span className={`block h-1 w-10 rounded-full transition sm:w-14 ${slide === index ? 'bg-slate-950 dark:bg-white' : 'bg-slate-300 group-hover:bg-slate-400 dark:bg-slate-700'}`}/></button>)}
+            </div>
           </motion.div>
-          <p className="mt-3 text-sm text-slate-500">{t('landing.hero.note')}</p>
         </div>
-        <motion.div initial={reduce ? false : { opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.2, duration: 0.6 }} className="px-6 lg:px-0"><Preview/></motion.div>
+        <div className="flex flex-wrap gap-2.5">{activeSubjects.map(subject => <a key={subject.id} href="#subjects" className="rounded-full bg-white/80 px-5 py-2 text-sm text-slate-800 shadow-sm transition hover:bg-white dark:bg-white/10 dark:text-slate-200">{subject.title}</a>)}</div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="grid grid-cols-2 gap-3 rounded-3xl border border-slate-200 bg-white/80 p-4 shadow-sm backdrop-blur dark:border-white/10 dark:bg-slate-900/70 sm:p-6 lg:grid-cols-4">
-          {stats.map((stat, index) => <Reveal key={stat.label} delay={index * 0.06} className="text-center"><p className="text-3xl font-black text-emerald-600 sm:text-4xl">{stat.value}</p><p className="mt-1 text-sm text-slate-500">{stat.label}</p></Reveal>)}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-        <Reveal className="mx-auto max-w-2xl text-center"><h2 className="text-3xl font-black sm:text-4xl">{t('landing.features.title')}</h2><p className="mt-3 text-slate-500">{t('landing.features.subtitle')}</p></Reveal>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {features.map((item, index) => {
-            const Icon = FEATURE_ICONS[index] || FiCheck
-            return <Reveal key={item.title} delay={index * 0.05}><article className="group h-full rounded-3xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-emerald-300 hover:shadow-xl dark:border-white/10 dark:bg-slate-900">
-              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-500 text-white shadow-lg shadow-emerald-500/20 transition group-hover:scale-110"><Icon className="h-5 w-5"/></span>
-              <h3 className="mt-5 text-lg font-bold">{item.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">{item.text}</p>
+      <section className={`${WRAP} mb-20 sm:mb-32`}>
+        <Reveal><h2 className={H2}>{t('landing.steps.title')}</h2></Reveal>
+        <div className="mt-10 grid gap-5 md:grid-cols-3 sm:mt-14">
+          {steps.map((item, index) => {
+            const Icon = STEP_ICONS[index] || FiCheck
+            return <Reveal key={item.title} delay={index * 0.1}><article className={`${CARD} flex h-full flex-col p-7 sm:p-8`}>
+              <div className="flex items-start gap-3"><span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-slate-950 text-sm font-semibold text-white dark:bg-white dark:text-slate-950">{index + 1}</span><h3 className="text-xl font-semibold leading-snug">{item.title}</h3></div>
+              <p className="mt-3 text-sm leading-6 text-slate-500 dark:text-slate-400">{item.text}</p>
+              <div className={`mt-6 grid flex-1 place-items-center rounded-3xl bg-gradient-to-br py-12 dark:from-white/5 dark:to-transparent ${STEP_TINTS[index]}`}><Icon className="h-16 w-16"/></div>
             </article></Reveal>
           })}
         </div>
       </section>
 
-      <section className="bg-white py-20 dark:bg-slate-900/50">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <Reveal><h2 className="text-center text-3xl font-black sm:text-4xl">{t('landing.audience.title')}</h2></Reveal>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {audience.map((item, index) => {
-              const Icon = AUDIENCE_ICONS[index] || FiUsers
-              return <Reveal key={item.title} delay={index * 0.06}><article className="h-full rounded-3xl bg-slate-50 p-6 dark:bg-slate-800/60"><Icon className="h-7 w-7 text-blue-600"/><h3 className="mt-4 font-bold">{item.title}</h3><p className="mt-1.5 text-sm leading-6 text-slate-500 dark:text-slate-400">{item.text}</p></article></Reveal>
-            })}
+      <section id="features" className={`${WRAP} mb-20 scroll-mt-24 sm:mb-32`}>
+        <Reveal><h2 className={H2}>{t('landing.tabs.title')}</h2></Reveal>
+        <Reveal className={`${CARD} mt-10 p-4 sm:mt-14 sm:p-8`}>
+          <div className="flex gap-1 overflow-x-auto rounded-full [scrollbar-width:none] bg-slate-100 p-1 dark:bg-slate-800" role="tablist">
+            {tabs.map((item, index) => <button key={item.tab} type="button" role="tab" aria-selected={tab === index} onClick={() => setTab(index)} className={`flex-1 whitespace-nowrap rounded-full px-4 py-2.5 text-sm transition ${tab === index ? 'bg-slate-950 font-semibold text-white dark:bg-white dark:text-slate-950' : 'text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white'}`}>{item.tab}</button>)}
           </div>
+          {currentTab && <div className="mt-8 grid items-center gap-8 lg:grid-cols-2 lg:px-6">
+            <div>
+              <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">{currentTab.title}</h3>
+              <p className="mt-4 leading-7 text-slate-600 dark:text-slate-300">{currentTab.text}</p>
+              <ul className="mt-5 space-y-2.5 text-sm">{(currentTab.points || []).map(point => <li key={point} className="flex items-start gap-2.5"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-600 dark:bg-emerald-500/15"><FiCheck className="h-3 w-3"/></span>{point}</li>)}</ul>
+              <button type="button" onClick={onStart} className={`${DARK_BTN} mt-8 w-full sm:w-auto`}>{t('landing.tabs.cta')} <FiArrowRight/></button>
+            </div>
+            <div className="rounded-[28px] bg-slate-950 p-6 sm:p-8"><TabVisual index={tab}/></div>
+          </div>}
+        </Reveal>
+      </section>
+
+      <section className={`${WRAP} mb-20 sm:mb-32`}>
+        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+          {stats.map((stat, index) => <Reveal key={stat.label} delay={index * 0.06} className={`${CARD} rounded-[24px] px-4 py-8 text-center sm:py-10`}><p className="text-sm text-slate-500 dark:text-slate-400">{stat.label}</p><p className="mt-3 text-3xl font-semibold tracking-tight sm:text-5xl">{stat.value}</p></Reveal>)}
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-        <Reveal><h2 className="text-center text-3xl font-black sm:text-4xl">{t('landing.steps.title')}</h2></Reveal>
-        <div className="relative mt-10 grid gap-6 md:grid-cols-3">
-          <div aria-hidden="true" className="absolute left-[16%] right-[16%] top-8 hidden h-0.5 bg-gradient-to-r from-emerald-300 via-teal-300 to-blue-300 md:block"/>
-          {steps.map((item, index) => {
-            const Icon = STEP_ICONS[index] || FiCheck
-            return <Reveal key={item.title} delay={index * 0.1} className="relative text-center">
-              <span className="relative mx-auto grid h-16 w-16 place-items-center rounded-full bg-white text-emerald-600 shadow-lg ring-4 ring-emerald-100 dark:bg-slate-900 dark:ring-emerald-500/20"><Icon className="h-6 w-6"/><span className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-emerald-500 text-xs font-black text-white">{index + 1}</span></span>
-              <h3 className="mt-5 text-lg font-bold">{item.title}</h3>
-              <p className="mx-auto mt-2 max-w-xs text-sm leading-6 text-slate-500 dark:text-slate-400">{item.text}</p>
-            </Reveal>
+      <section className={`${WRAP} mb-20 sm:mb-32`}>
+        <Reveal><h2 className={H2}>{t('landing.audience.title')}</h2></Reveal>
+        <Reveal className={`${CARD} mt-10 grid gap-2 p-4 sm:mt-14 sm:grid-cols-2 sm:p-8 lg:grid-cols-4`}>
+          {audience.map((item, index) => {
+            const Icon = AUDIENCE_ICONS[index] || FiUsers
+            return <article key={item.title} className="rounded-3xl p-5 text-center transition hover:bg-white dark:hover:bg-white/5"><Icon className="mx-auto h-9 w-9 text-slate-400"/><h3 className="mt-4 font-semibold">{item.title}</h3><p className="mt-1.5 text-sm leading-6 text-slate-500 dark:text-slate-400">{item.text}</p></article>
           })}
+        </Reveal>
+      </section>
+
+      <section id="subjects" className="mb-20 scroll-mt-24 sm:mb-32">
+        <div className={WRAP}><Reveal><h2 className={H2}>{t('landing.subjects.title')}</h2><p className="mt-3 text-center text-slate-500">{t('landing.subjects.subtitle')}</p></Reveal></div>
+        <div className={`${WRAP} mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 sm:mt-14`}>
+          {activeSubjects.map(subject => <article key={subject.id} className={`${CARD} w-[78%] shrink-0 snap-start overflow-hidden rounded-[28px] sm:w-[320px]`}>
+            <div className={`h-40 bg-gradient-to-br ${subject.color}`}/>
+            <div className="p-5"><h3 className="text-lg font-semibold">{subject.title}</h3><p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{subject.short}</p></div>
+          </article>)}
+        </div>
+        <div className={`${WRAP} mt-6 max-w-3xl`}><SubjectRequestForm/></div>
+      </section>
+
+      <section id="pricing" className={`${WRAP} mb-20 scroll-mt-24 sm:mb-32`}>
+        <Reveal className="mx-auto max-w-2xl"><h2 className={H2}>{t('landing.pricing.title')}</h2><p className="mt-3 text-center text-slate-500">{t('landing.pricing.subtitle')}</p></Reveal>
+        <div className="mx-auto mt-10 grid max-w-4xl gap-5 sm:mt-14 md:grid-cols-2">
+          {plans.map((plan, index) => <Reveal key={plan.key} delay={index * 0.08}>
+            <article className={`relative flex h-full flex-col rounded-[32px] p-7 ${plan.highlighted ? 'bg-slate-950 text-white shadow-2xl shadow-violet-900/20 dark:ring-1 dark:ring-white/15' : CARD}`}>
+              {plan.badge && <span className="absolute -top-3 left-7 rounded-full bg-violet-500 px-3 py-1 text-xs font-semibold text-white">{plan.badge}</span>}
+              <h3 className="text-lg font-semibold">{t(`landing.pricing.${plan.key}.name`)}</h3>
+              <p className="mt-3"><span className="text-3xl font-semibold">{t(`landing.pricing.${plan.key}.price`)}</span>{plan.period && <span className={plan.highlighted ? 'text-white/60' : 'text-slate-500'}> / {plan.period}</span>}</p>
+              <ul className="mt-6 flex-1 space-y-3 text-sm">{list(t, `landing.pricing.${plan.key}.features`).map(feature => <li key={feature} className="flex items-start gap-2.5"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-600 dark:bg-emerald-500/15"><FiCheck className="h-3 w-3"/></span>{feature}</li>)}</ul>
+              <button type="button" onClick={onStart} className={`mt-7 inline-flex w-full items-center justify-center rounded-xl px-6 py-3.5 text-sm font-semibold transition ${plan.highlighted ? 'bg-white text-slate-950 hover:bg-slate-200' : 'bg-slate-950 text-white hover:bg-slate-800 dark:bg-white dark:text-slate-950'}`}>{t('landing.hero.primary')}</button>
+            </article>
+          </Reveal>)}
         </div>
       </section>
 
-      <section id="pricing" className="bg-white py-20 dark:bg-slate-900/50">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <Reveal className="mx-auto max-w-2xl text-center"><h2 className="text-3xl font-black sm:text-4xl">{t('landing.pricing.title')}</h2><p className="mt-3 text-slate-500">{t('landing.pricing.subtitle')}</p></Reveal>
-          <div className="mt-10 mx-auto grid max-w-4xl gap-5 md:grid-cols-2">
-            {plans.map((plan, index) => <Reveal key={plan.key} delay={index * 0.08}>
-              <article className={`relative flex h-full flex-col rounded-3xl border-2 p-6 ${plan.highlighted ? 'border-blue-500 bg-white shadow-2xl shadow-blue-500/15 dark:bg-slate-900 lg:-translate-y-3' : 'border-slate-200 bg-slate-50 dark:border-white/10 dark:bg-slate-900'} ${plan.muted ? 'opacity-80' : ''}`}>
-                {plan.badge && <span className={`absolute -top-3 left-6 rounded-full px-3 py-1 text-xs font-black ${plan.highlighted ? 'bg-blue-600 text-white' : 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300'}`}>{plan.badge}</span>}
-                <h3 className="text-lg font-bold">{t(`landing.pricing.${plan.key}.name`)}</h3>
-                <p className="mt-3"><span className="text-3xl font-black">{t(`landing.pricing.${plan.key}.price`)}</span>{plan.period && <span className="text-slate-500"> / {plan.period}</span>}</p>
-                <ul className="mt-6 flex-1 space-y-3 text-sm">{list(t, `landing.pricing.${plan.key}.features`).map(feature => <li key={feature} className="flex items-start gap-2.5"><span className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full ${plan.muted ? 'bg-amber-100 text-amber-600 dark:bg-amber-500/15' : 'bg-emerald-100 text-emerald-600 dark:bg-emerald-500/15'}`}><FiCheck className="h-3 w-3"/></span>{feature}</li>)}</ul>
-                {plan.muted
-                  ? <button type="button" disabled className="mt-6 w-full cursor-not-allowed rounded-xl bg-slate-200 px-4 py-3 text-sm font-bold text-slate-500 dark:bg-slate-800">{t('landing.pricing.soon')}</button>
-                  : <button type="button" onClick={onStart} className={`mt-6 w-full justify-center ${plan.highlighted ? 'btn-primary' : 'btn-secondary'}`}>{t('landing.hero.primary')}</button>}
-              </article>
-            </Reveal>)}
-          </div>
-        </div>
-      </section>
-
-      <section id="subjects" className="mx-auto max-w-5xl px-4 pt-20 sm:px-6">
-        <Reveal><h2 className="text-center text-3xl font-black sm:text-4xl">Fanlar</h2><p className="mt-3 text-center text-slate-500">Hozir ochiq fanlar — konspekt, test, flashcard va AI Tutor bilan.</p></Reveal>
-        <div className="mt-8 grid gap-4 sm:grid-cols-3">{subjects.filter(subject => subject.active).map(subject => <div key={subject.id} className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-white/10 dark:bg-slate-900"><span className={`block h-2 w-12 rounded-full bg-gradient-to-r ${subject.color}`}/><h3 className="mt-4 text-lg font-bold">{subject.title}</h3><p className="mt-1 text-sm text-slate-500">{subject.short}</p></div>)}</div>
-        <div className="mt-6"><SubjectRequestForm/></div>
-      </section>
-
-      <section className="mx-auto max-w-3xl px-4 py-20 sm:px-6">
-        <Reveal><h2 className="text-center text-3xl font-black sm:text-4xl">{t('landing.faq.title')}</h2></Reveal>
-        <div className="mt-8 space-y-3">
-          {faq.map((item, index) => <Reveal key={item.q} delay={index * 0.04}><div className="rounded-2xl border border-slate-200 bg-white dark:border-white/10 dark:bg-slate-900">
-            <button type="button" aria-expanded={faqOpen === index} onClick={() => setFaqOpen(faqOpen === index ? -1 : index)} className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left font-bold">{item.q}<FiChevronDown className={`shrink-0 transition ${faqOpen === index ? 'rotate-180' : ''}`}/></button>
-            {faqOpen === index && <p className="px-5 pb-4 text-sm leading-6 text-slate-600 dark:text-slate-300">{item.a}</p>}
+      <section id="faq" className={`${WRAP} mb-20 max-w-3xl scroll-mt-24 sm:mb-32`}>
+        <Reveal><h2 className={H2}>{t('landing.faq.title')}</h2></Reveal>
+        <div className="mt-10 space-y-3">
+          {faq.map((item, index) => <Reveal key={item.q} delay={index * 0.04}><div className={`${CARD} rounded-3xl`}>
+            <button type="button" aria-expanded={faqOpen === index} onClick={() => setFaqOpen(faqOpen === index ? -1 : index)} className="flex w-full items-center justify-between gap-3 px-6 py-5 text-left font-semibold">{item.q}<FiChevronDown className={`shrink-0 transition ${faqOpen === index ? 'rotate-180' : ''}`}/></button>
+            {faqOpen === index && <p className="px-6 pb-5 text-sm leading-6 text-slate-600 dark:text-slate-300">{item.a}</p>}
           </div></Reveal>)}
         </div>
       </section>
 
-      <section className="px-4 pb-20 sm:px-6">
-        <Reveal className="relative mx-auto max-w-5xl overflow-hidden rounded-[36px] bg-gradient-to-br from-emerald-600 via-teal-600 to-blue-700 p-8 text-center text-white shadow-2xl sm:p-14">
-          <div aria-hidden="true" className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/10"/>
-          <div aria-hidden="true" className="absolute -bottom-20 -left-10 h-64 w-64 rounded-full bg-white/10"/>
-          <h2 className="relative text-3xl font-black sm:text-4xl">{t('landing.cta.title')}</h2>
-          <p className="relative mx-auto mt-3 max-w-xl text-emerald-50">{t('landing.cta.text')}</p>
-          <button type="button" onClick={onStart} className="relative mt-8 inline-flex items-center gap-2 rounded-2xl bg-white px-7 py-4 font-black text-emerald-700 shadow-xl transition hover:-translate-y-0.5 hover:shadow-2xl">{t('landing.cta.button')} <FiArrowRight/></button>
+      <section className={`${WRAP} pb-20 pt-10`}>
+        <Reveal className="relative rounded-[32px] bg-[#1c1c1c] px-6 pb-14 pt-20 text-center text-white sm:pb-20 sm:pt-24">
+          <span className="absolute left-1/2 top-0 grid h-24 w-24 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white shadow-xl"><span className="grid h-14 w-14 place-items-center overflow-hidden rounded-2xl bg-slate-950"><BrandLogo className="h-12 w-12"/></span></span>
+          <h2 className="mx-auto max-w-2xl text-3xl font-semibold tracking-tight sm:text-5xl">{t('landing.cta.title')}</h2>
+          <p className="mx-auto mt-4 max-w-xl text-white/60">{t('landing.cta.text')}</p>
+          <button type="button" onClick={onStart} className="mt-8 inline-flex items-center gap-2 rounded-xl bg-white px-10 py-4 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-slate-100">{t('landing.cta.button')} <FiZap/></button>
         </Reveal>
       </section>
     </main>
 
-    <footer className="border-t border-slate-200 py-8 text-center text-sm text-slate-500 dark:border-white/10">
-      <p className="font-bold text-slate-700 dark:text-slate-300">Certificate Academy</p>
-      <p className="mt-1">{t('landing.footer')} · © {YEAR}</p>
-      <p id="contact" className="mt-2">Aloqa: {BOT ? <a className="font-semibold text-emerald-600 hover:underline" href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer">Telegram @{BOT}</a> : 'yuqoridagi “Fan so‘rash” formasi orqali yozing'}</p>
+    <footer className="relative rounded-t-[48px] bg-[#05060f] pb-10 pt-12 text-white">
+      <div className={`${WRAP} flex flex-col items-center gap-8 lg:flex-row lg:justify-between`}>
+        <a href="#top" aria-label="Certificate Academy" className="grid h-20 w-20 place-items-center rounded-full bg-white"><span className="grid h-12 w-12 place-items-center overflow-hidden rounded-xl bg-slate-950"><BrandLogo className="h-10 w-10"/></span></a>
+        <nav className="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm">{navLinks('text-white/80 transition hover:text-white')}</nav>
+        <a href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer" aria-label={`Telegram @${BOT}`} className="grid h-11 w-11 place-items-center rounded-full bg-white/10 transition hover:bg-white/20"><FiSend/></a>
+      </div>
+      <div className={`${WRAP} mt-10 space-y-2 text-center text-xs text-white/50`}>
+        <p>{t('landing.contact')}: <a className="text-white/80 hover:underline" href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer">Telegram @{BOT}</a></p>
+        <p>Certificate Academy · {t('landing.footer')} · © {YEAR}</p>
+      </div>
     </footer>
   </div>
 }
