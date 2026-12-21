@@ -14,14 +14,22 @@ async function send(path, method, payload) {
     if (error === 'weak_password') return { error: 'errPassword' }
     if (error === 'invalid_credentials') return { error: 'errWrongPassword' }
     if (error === 'rate_limited') return { error: 'errRateLimited' }
+    if (error === 'invalid_referral_code') return { error: 'errReferralCode' }
+    if (error === 'referral_not_allowed') return { error: 'errReferralNotAllowed' }
     return { error: 'errUnavailable' }
   } catch {
     return { error: 'errUnavailable' }
   }
 }
 
-export async function registerAccount({ firstName, lastName, email, password }) {
-  return send('/api/auth/register', 'POST', { firstName, lastName, email, password })
+export async function registerAccount({ firstName, lastName, email, password, referralCode }) {
+  return send('/api/auth/register', 'POST', { firstName, lastName, email, password, referralCode: referralCode?.trim() || undefined })
+}
+
+// Taklif havolasidagi promokod (?ref=KOD → main.jsx cert_ref cookie'ga yozadi) — formaga oldindan qo'yiladi.
+export function referralCodeFromLink() {
+  const value = document.cookie.match(/(?:^|;\s*)cert_ref=([^;]+)/)?.[1] || ''
+  return /^[A-Za-z0-9]{4,12}$/.test(value) ? value.toUpperCase() : ''
 }
 
 export async function verifyAccount({ email, password }) {

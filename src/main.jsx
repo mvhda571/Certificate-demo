@@ -31,7 +31,7 @@ if ('serviceWorker' in navigator) registerSW({
 // Ma'lumot URL'dan darhol olib tashlanadi; kirish tugagach ilova chiziladi, shunda u yangi sessiyani ko'radi.
 // Taklif havolasi (?ref=ID): ro'yxatdan o'tishda server shu cookie'dan kim taklif qilganini oladi (30 kun).
 const referral = new URLSearchParams(window.location.search).get('ref')
-if (/^[\da-f-]{36}$/i.test(referral || '')) document.cookie = `cert_ref=${referral}; Max-Age=2592000; Path=/; SameSite=Lax; Secure`
+if (/^([\da-f-]{36}|[A-Za-z0-9]{4,12})$/i.test(referral || '')) document.cookie = `cert_ref=${referral}; Max-Age=2592000; Path=/; SameSite=Lax; Secure`
 
 const tgWebAppData = new URLSearchParams(window.location.hash.slice(1)).get('tgWebAppData')
 if (tgWebAppData) window.history.replaceState(null, '', window.location.pathname + window.location.search)

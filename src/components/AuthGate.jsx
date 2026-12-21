@@ -2,17 +2,17 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
-import { FiArrowLeft, FiArrowRight, FiBookOpen, FiCheckCircle, FiCpu, FiEye, FiEyeOff, FiLock, FiMail, FiMoon, FiSun, FiTarget, FiUser } from 'react-icons/fi'
+import { FiArrowLeft, FiArrowRight, FiBookOpen, FiCheckCircle, FiCpu, FiEye, FiEyeOff, FiGift, FiLock, FiMail, FiMoon, FiSun, FiTarget, FiUser } from 'react-icons/fi'
 import { useUserStore } from '../store/useUserStore'
 import { useThemeStore } from '../store/themeStore'
 import { useGoogleAuth } from '../hooks/useGoogleAuth'
-import { registerAccount, saveOnboarding, verifyAccount } from '../utils/localAccounts'
+import { referralCodeFromLink, registerAccount, saveOnboarding, verifyAccount } from '../utils/localAccounts'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { OnboardingSteps } from './OnboardingSteps'
 import { LandingPage } from './LandingPage'
 
-const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '' }
+const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '', referralCode: '' }
 const fade = { initial: { opacity: 0, y: 12 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: -12 }, transition: { duration: 0.22 } }
 const INPUT = 'form-input rounded-2xl bg-slate-50 py-3.5 pl-11 focus:border-emerald-500 focus:bg-white focus:ring-4 focus:ring-emerald-500/10 dark:bg-slate-800/70 dark:focus:bg-slate-800'
 
@@ -38,7 +38,7 @@ function Field({ icon: Icon, children }) {
 function AuthForm({ onSignedIn, initialMode = 'register' }) {
   const { t } = useTranslation()
   const [mode, setMode] = useState(initialMode)
-  const [form, setForm] = useState(EMPTY_FORM)
+  const [form, setForm] = useState(() => ({ ...EMPTY_FORM, referralCode: referralCodeFromLink() }))
   const [showPassword, setShowPassword] = useState(false)
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
@@ -48,7 +48,7 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
   const changeMode = (nextMode) => {
     setMode(nextMode)
     setError('')
-    setForm((current) => ({ ...EMPTY_FORM, email: current.email }))
+    setForm((current) => ({ ...EMPTY_FORM, email: current.email, referralCode: current.referralCode }))
   }
 
   const submit = async (event) => {
@@ -112,6 +112,7 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
               <input required minLength={mode === 'register' ? 12 : undefined} maxLength={128} type={showPassword ? 'text' : 'password'} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} value={form.password} onChange={update('password')} className={`${INPUT} pr-11`} placeholder={mode === 'register' ? t('auth.passwordPh') : t('auth.password')} aria-label={t('auth.password')}/>
               <button type="button" onClick={() => setShowPassword((value) => !value)} aria-label={passwordToggleLabel} title={passwordToggleLabel} className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1.5 text-slate-400 transition hover:text-slate-700 dark:hover:text-white">{showPassword ? <FiEyeOff/> : <FiEye/>}</button>
             </Field>
+            {mode === 'register' && <Field icon={FiGift}><input maxLength={12} autoComplete="off" autoCapitalize="characters" spellCheck={false} value={form.referralCode} onChange={update('referralCode')} className={`${INPUT} uppercase placeholder:normal-case`} placeholder={t('auth.referralCode')} aria-label={t('auth.referralCode')}/></Field>}
             {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(`auth.${error}`)}</p>}
             <button disabled={loading} className="btn-primary w-full rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 py-3.5 shadow-lg shadow-emerald-500/25 hover:from-emerald-600 hover:to-teal-600 disabled:cursor-wait disabled:opacity-70">{mode === 'register' ? t('auth.signUpButton') : t('auth.signInButton')} <FiArrowRight/></button>
             <p className="pt-1 text-center text-sm text-slate-500">{mode === 'register' ? t('auth.haveAccount') : t('auth.noAccount')} <button type="button" onClick={() => changeMode(mode === 'register' ? 'login' : 'register')} className="font-bold text-emerald-600 hover:underline dark:text-emerald-400">{mode === 'register' ? t('auth.signIn') : t('auth.signUp')}</button></p>

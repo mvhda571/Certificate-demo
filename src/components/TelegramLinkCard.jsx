@@ -96,7 +96,12 @@ export function TelegramLinkCard() {
     {!linked && waiting && <p className="text-sm text-slate-500">Telegramda botni ochib <b>Start</b> tugmasini bosing. Havola 10 daqiqa amal qiladi.</p>}
     {status?.referral && <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
       <p className="font-bold">👥 Do‘stlarni taklif qilish</p>
-      <p className="text-slate-500">Do‘stingiz shu havola orqali ro‘yxatdan o‘tib Telegramini ulasa, sizga +7 kun obuna qo‘shiladi. Taklif qilinganlar: <b>{status.referral.invited}</b>, bonus berilgan: <b>{status.referral.rewarded}</b>.</p>
+      <p className="text-slate-500">Do‘stingiz ro‘yxatdan o‘tayotganda <b>promokodingizni</b> kiritsa (yoki havola orqali kirsa) va Telegramini ulasa, sizga +7 kun obuna qo‘shiladi. Taklif qilinganlar: <b>{status.referral.invited}</b>, bonus berilgan: <b>{status.referral.rewarded}</b>.</p>
+      {status.referral.code && <div className="flex items-center gap-2">
+        <span className="text-slate-500">Promokod:</span>
+        <b className="rounded-lg bg-white px-3 py-1.5 font-mono text-base tracking-[.2em] text-emerald-700 ring-1 ring-emerald-200 dark:bg-slate-900 dark:text-emerald-300 dark:ring-emerald-500/30">{status.referral.code}</b>
+        <button type="button" className="btn-secondary px-3 py-2" onClick={() => navigator.clipboard?.writeText(status.referral.code).then(() => toast.success('Promokod nusxalandi'), () => {})}>Nusxalash</button>
+      </div>}
       <div className="flex gap-2">
         <input readOnly value={status.referral.siteLink} onFocus={event => event.target.select()} className="form-input min-w-0 flex-1 text-xs" aria-label="Taklif havolasi"/>
         <button type="button" className="btn-secondary" onClick={() => navigator.clipboard?.writeText(status.referral.siteLink).then(() => toast.success('Havola nusxalandi'), () => {})}>Nusxalash</button>

@@ -1,3 +1,4 @@
+import { randomInt } from 'node:crypto';
 import { botUsername, siteUrl } from '../telegram/util.mjs';
 
 // Do'stlarni taklif qilish. Taklif qilingan YANGI odam ro'yxatdan o'tib Telegramini ulagach, taklif qilgan
@@ -7,14 +8,64 @@ const ID_PATTERN = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 
 export const validReferralId = (value) => (ID_PATTERN.test(String(value || '')) ? String(value).toLowerCase() : null);
 
+// Shaxsiy promokod: 6 belgi, chalkash belgilarsiz (0/O, 1/I yo'q). Kiritishda katta-kichik harf, bo'shliq va "-" farqi yo'q.
+const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const CODE_PATTERN = /^[A-Z0-9]{4,12}$/;
+export const normalizeReferralCode = (value) => {
+  const code = String(value || '').toUpperCase().replace(/[\s-]/g, '');
+  return CODE_PATTERN.test(code) ? code : null;
+};
+export const newReferralCode = () => Array.from({ length: 6 }, () => CODE_ALPHABET[randomInt(CODE_ALPHABET.length)]).join('');
+
+// Kod birinchi so'ralganda yaratiladi; to'qnashuv (unique) bo'lsa boshqasi tanlanadi.
+export async function ensureReferralCode(sql, userId) {
+  const [existing] = await sql`SELECT referral_code FROM app_users WHERE id = ${userId}`;
+  if (existing?.referral_code) return existing.referral_code;
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    try {
+      const [row] = await sql`
+        UPDATE app_users SET referral_code = COALESCE(referral_code, ${newReferralCode()})
+        WHERE id = ${userId} RETURNING referral_code
+      `;
+      return row?.referral_code || null;
+    } catch (error) {
+      if (error?.code !== '23505') throw error;
+    }
+  }
+  throw new Error('referral_code_unavailable');
+}
+
+export async function referrerByCode(sql, rawCode) {
+  const code = normalizeReferralCode(rawCode);
+  if (!code) return null;
+  const [row] = await sql`SELECT id FROM app_users WHERE referral_code = ${code} AND status = 'active'`;
+  return row?.id || null;
+}
+
+// Promokod orqali aniq taklif: qo'lda kiritilgan kod havola/cookie'dan ustun. Faqat yangi akkaunt (7 kun)
+// va bonus hali berilmagan bo'lsa. 'ok' | 'invalid' (kod topilmadi yoki o'ziniki) | 'not_allowed'.
+export async function applyReferralCode(sql, userId, rawCode) {
+  const referrerId = await referrerByCode(sql, rawCode);
+  if (!referrerId || referrerId === userId) return 'invalid';
+  const rows = await sql`
+    UPDATE app_users SET referred_by = ${referrerId}
+    WHERE id = ${userId} AND referral_rewarded_at IS NULL AND created_at > now() - interval '7 days'
+    RETURNING id
+  `;
+  return rows.length ? 'ok' : 'not_allowed';
+}
+
+const cookieRef = (request) => String(request.headers.get('cookie') || '').match(/(?:^|;\s*)cert_ref=([^;]+)/)?.[1];
+
 export function referralFromCookie(request) {
-  const match = String(request.headers.get('cookie') || '').match(/(?:^|;\s*)cert_ref=([^;]+)/);
-  return validReferralId(match?.[1]);
+  return validReferralId(cookieRef(request));
 }
 
 // Sayt orqali: akkaunt shu so'rovda (oxirgi 10 daqiqada) yaratilgan bo'lsagina taklif yoziladi.
+// Havola eski (?ref=ID) yoki yangi (?ref=KOD) ko'rinishda bo'lishi mumkin.
 export async function applySignupReferral(sql, request, userId) {
-  const ref = referralFromCookie(request);
+  const raw = cookieRef(request);
+  const ref = validReferralId(raw) || (normalizeReferralCode(raw) ? await referrerByCode(sql, raw) : null);
   if (!ref || ref === userId) return;
   await sql`
     UPDATE app_users SET referred_by = ${ref}
@@ -53,8 +104,10 @@ export async function referralInfo(sql, userId) {
     SELECT count(*)::int AS invited, (count(*) FILTER (WHERE referral_rewarded_at IS NOT NULL))::int AS rewarded
     FROM app_users WHERE referred_by = ${userId}
   `;
+  const code = await ensureReferralCode(sql, userId);
   return {
-    siteLink: `${siteUrl()}/?ref=${userId}`,
+    code,
+    siteLink: `${siteUrl()}/?ref=${code || userId}`,
     botLink: botUsername() ? `https://t.me/${botUsername()}?start=ref_${userId}` : null,
     invited: row?.invited || 0,
     rewarded: row?.rewarded || 0,

@@ -7,7 +7,7 @@ import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
-import { applySignupReferral } from './referral.mjs';
+import { applyReferralCode, applySignupReferral, referrerByCode } from './referral.mjs';
 import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
 import { parseUserStateBody, readUserState, USER_STATE_MAX_CHARS, writeUserState } from './userState.mjs';
 
@@ -237,6 +237,13 @@ export function validateProfileInput(body) {
 
 async function updateProfile(sql, user, body) {
   const update = validateProfileInput(body);
+  // Onboarding'da do'st promokodi (Google bilan kirganlar uchun ham — ular ro'yxat formasini ko'rmaydi).
+  const referralCode = String(body.referralCode || '').trim();
+  if (referralCode) {
+    const result = await applyReferralCode(sql, user.id, referralCode);
+    if (result === 'invalid') throw new HttpError(400, 'invalid_referral_code');
+    if (result === 'not_allowed') throw new HttpError(409, 'referral_not_allowed');
+  }
   const onboardingUpdate = Object.hasOwn(body, 'prepReason') || Object.hasOwn(body, 'targetGrade');
   const [row] = await sql`
     UPDATE app_users
@@ -273,6 +280,9 @@ async function register(request, sql) {
   if (!firstName || firstName.length > 80 || !lastName || lastName.length > 80) throw new HttpError(400, 'invalid_name');
   if (!isValidPassword(password)) throw new HttpError(400, 'weak_password');
   await enforceRateLimit(sql, request, 'register', email);
+  // Noto'g'ri promokod akkaunt yaratilishidan oldin aytiladi — o'quvchi tuzatib qayta yuboradi.
+  const referralCode = String(body.referralCode || '').trim();
+  if (referralCode && !(await referrerByCode(sql, referralCode))) throw new HttpError(400, 'invalid_referral_code');
 
   const passwordHash = await hashPassword(password);
   const [row] = await sql`
@@ -282,7 +292,8 @@ async function register(request, sql) {
     RETURNING *
   `;
   if (!row) throw new HttpError(409, 'email_exists');
-  await applySignupReferral(sql, request, row.id);
+  if (referralCode) await applyReferralCode(sql, row.id, referralCode);
+  else await applySignupReferral(sql, request, row.id);
   return json(201, { user: userView(row) });
 }
 

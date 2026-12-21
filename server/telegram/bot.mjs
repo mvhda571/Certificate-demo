@@ -198,7 +198,7 @@ async function saveExamDate(ctx) {
 async function invite(ctx) {
   const info = await referralInfo(ctx.sql, ctx.account.id);
   return ctx.html(ctx.tr('inviteText', {
-    bot: escapeHtml(info.botLink || ''), site: escapeHtml(info.siteLink), invited: info.invited, rewarded: info.rewarded,
+    code: escapeHtml(info.code || ''), bot: escapeHtml(info.botLink || ''), site: escapeHtml(info.siteLink), invited: info.invited, rewarded: info.rewarded,
   }), { link_preview_options: { is_disabled: true } });
 }
 
