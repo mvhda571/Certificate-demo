@@ -324,7 +324,8 @@ export async function upsertGoogleAccount(sql, google) {
       UPDATE app_users
       SET email = ${google.email},
           display_name = ${google.name || existing.display_name},
-          photo_url = CASE WHEN avatar_base64 IS NOT NULL THEN photo_url ELSE ${google.picture || existing.photo_url} END,
+          -- O'quvchi rasmini o'zi yuklagan yoki olib tashlagan (photo_url = '') bo'lsa, Google rasmi qaytarilmaydi.
+          photo_url = CASE WHEN avatar_base64 IS NOT NULL OR COALESCE(photo_url, '') = '' THEN COALESCE(photo_url, '') ELSE ${google.picture || existing.photo_url} END,
           last_login_at = now(),
           updated_at = now()
       WHERE id = ${existing.id}
@@ -474,13 +475,30 @@ async function removeAvatar(sql, user) {
   const [row] = await sql`
     UPDATE app_users
     SET avatar_base64 = NULL, avatar_mime = NULL,
-        -- Google rasmi ham olib tashlanadi (keyingi Google kirishida qaytadan qo'yiladi).
+        -- Google rasmi ham olib tashlanadi; keyingi Google kirishida ham qaytmaydi (upsertGoogleAccount).
         photo_url = '',
         updated_at = now()
     WHERE id = ${user.id}
     RETURNING *
   `;
   return json(200, { user: userView(row) });
+}
+
+// O'qilgan darslar va tugatilgan kurslar (yakuniy test) — har akkauntniki alohida, istalgan qurilmada.
+// Manba: app_xp_events (event_id `lesson:<fan>:<dars>` va `test:<fan>:final`).
+export async function readLearningProgress(sql, userId) {
+  const rows = await sql`
+    SELECT event_id FROM app_xp_events
+    WHERE user_id = ${userId}
+      AND (event_type = 'lesson' OR (event_type = 'test' AND event_id LIKE 'test:%:final'))
+  `;
+  const lessons = [];
+  const courses = [];
+  for (const { event_id: id } of rows) {
+    if (id.startsWith('lesson:')) lessons.push(id.slice('lesson:'.length));
+    else courses.push(id.slice('test:'.length, -':final'.length));
+  }
+  return { lessons, courses };
 }
 
 async function readAvatar(request, sql) {
@@ -517,6 +535,7 @@ async function handle(request, context) {
     '/api/avatar': 'GET',
     '/api/auth/profile/live': 'POST',
     '/api/auth/rewards': 'POST',
+    '/api/auth/progress': 'GET',
     '/api/leaderboard/live': 'POST',
   }[path];
   if (!allowed) return json(404, { error: 'not_found' });
@@ -570,6 +589,11 @@ async function handle(request, context) {
     const reward = parseXpReward(await readJson(request));
     if (!reward) throw new HttpError(400, 'invalid_reward');
     return json(200, await awardXp(sql, user.id, reward));
+  }
+  if (path === '/api/auth/progress' && method === 'GET') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    return json(200, await readLearningProgress(sql, user.id), { 'Cache-Control': 'no-store' });
   }
   if (path === '/api/leaderboard/live' && method === 'POST') {
     const user = await findSessionUser(sql, request);
