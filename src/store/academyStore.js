@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { registerCloudStore } from '../utils/cloudState'
 import { useUserStore } from './useUserStore'
 import { notifyTestReward } from '../utils/rewardNotifications'
 
@@ -50,3 +51,10 @@ export const useAcademyStore = create(
     { name: 'certificate-academy' },
   ),
 )
+
+// soundEnabled — qurilma sozlamasi, serverga yuborilmaydi.
+registerCloudStore('academy', useAcademyStore, {
+  pick: ({ flashcardStatus, cardSchedule, dailyQuests, streak, completedTests, errorBank }) => ({ flashcardStatus, cardSchedule, dailyQuests, streak, completedTests, errorBank: (errorBank || []).slice(0, 100) }),
+  empty: { flashcardStatus: {}, cardSchedule: {}, dailyQuests: { questions: false, flashcards: false, lesson: false }, streak: 0, completedTests: [], errorBank: [] },
+  isEmpty: ({ flashcardStatus, completedTests }) => !Object.keys(flashcardStatus).length && !completedTests.length,
+})

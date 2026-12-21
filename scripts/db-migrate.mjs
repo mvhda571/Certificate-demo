@@ -24,6 +24,7 @@ const migrations = [
   ['012-telegram.sql', new URL('../db/migrations/012-telegram.sql', import.meta.url)],
   ['013-telegram-admin-referral.sql', new URL('../db/migrations/013-telegram-admin-referral.sql', import.meta.url)],
   ['014-reports-requests.sql', new URL('../db/migrations/014-reports-requests.sql', import.meta.url)],
+  ['015-user-state.sql', new URL('../db/migrations/015-user-state.sql', import.meta.url)],
 ];
 
 try {

@@ -22,6 +22,7 @@ const apiRoutes = {
   '/api/auth/password': { handle: handleAuthRequest, methods: ['PATCH'] },
   '/api/auth/rewards': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/auth/progress': { handle: handleAuthRequest, methods: ['GET'] },
+  '/api/auth/state': { handle: handleAuthRequest, methods: ['GET', 'PUT'] },
   '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/feedback': { handle: handleAuthRequest, methods: ['GET', 'POST'] },
   '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },

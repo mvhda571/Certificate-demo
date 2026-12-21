@@ -9,6 +9,7 @@ import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
 import { applySignupReferral } from './referral.mjs';
 import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
+import { parseUserStateBody, readUserState, USER_STATE_MAX_CHARS, writeUserState } from './userState.mjs';
 
 const RATE_WINDOW_MINUTES = 15;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -536,6 +537,7 @@ async function handle(request, context) {
     '/api/auth/profile/live': 'POST',
     '/api/auth/rewards': 'POST',
     '/api/auth/progress': 'GET',
+    '/api/auth/state': 'GET, PUT',
     '/api/leaderboard/live': 'POST',
   }[path];
   if (!allowed) return json(404, { error: 'not_found' });
@@ -589,6 +591,15 @@ async function handle(request, context) {
     const reward = parseXpReward(await readJson(request));
     if (!reward) throw new HttpError(400, 'invalid_reward');
     return json(200, await awardXp(sql, user.id, reward));
+  }
+  if (path === '/api/auth/state') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    if (method === 'GET') return json(200, await readUserState(sql, user.id), { 'Cache-Control': 'no-store' });
+    requireSameOrigin(request);
+    const parsed = parseUserStateBody(await readJson(request, USER_STATE_MAX_CHARS + 1_000));
+    if (!parsed) throw new HttpError(400, 'invalid_state');
+    return json(200, await writeUserState(sql, user.id, parsed));
   }
   if (path === '/api/auth/progress' && method === 'GET') {
     const user = await findSessionUser(sql, request);

@@ -8,6 +8,11 @@ import i18n from './i18n'
 import { RealtimeProvider } from '@neon/realtime-react'
 import { realtimeClient } from './realtime/client'
 import { registerSW } from 'virtual:pwa-register'
+import { startCloudSync } from './utils/cloudState'
+import './store/useTestStore'
+import './store/useMistakesStore'
+import './store/academyStore'
+import './store/useLearningStore'
 
 // Offline rejim: ilova o'rnatilganda yoki qayta tashrifda konspekt/flashcard va statik fayllar keshdan ochiladi.
 // Yangi versiya chiqsa, service worker avtomatik yangilanadi (foydalanuvchidan tasdiq so'ralmaydi).
@@ -38,6 +43,8 @@ const telegramLogin = tgWebAppData
     body: JSON.stringify({ initData: tgWebAppData }),
   }).catch(() => {})
   : Promise.resolve()
+
+startCloudSync()
 
 telegramLogin.finally(() => createRoot(document.getElementById('root')).render(
   <StrictMode>

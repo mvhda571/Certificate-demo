@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { registerCloudStore } from '../utils/cloudState'
 
 const SUBJECTS = [['matematika', 'matematika'], ['math', 'matematika'], ['ona-tili', 'ona-tili'], ['adabiyot', 'adabiyot'], ['tarix', 'tarix'], ['fizika', 'fizika']]
 
@@ -51,3 +52,9 @@ export const useMistakesStore = create(persist((set) => ({
 
 // Imtihon komponentlari uchun: noto'g'ri javoblar o'quvchi tanlagan variant bilan birga.
 export const wrongAnswers = (questions, answers) => questions.flatMap((question, index) => answers[index] === question.answer ? [] : [{ ...question, selectedOption: answers[index] }])
+
+registerCloudStore('mistakes', useMistakesStore, {
+  pick: ({ mistakes }) => ({ mistakes: mistakes.slice(0, 300) }),
+  empty: { mistakes: [] },
+  isEmpty: ({ mistakes }) => !mistakes.length,
+})

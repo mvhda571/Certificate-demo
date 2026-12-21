@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { registerCloudStore } from '../utils/cloudState'
 import { useUserStore } from './useUserStore'
 import { useMistakesStore } from './useMistakesStore'
 import { notifyTestReward } from '../utils/rewardNotifications'
@@ -25,3 +26,9 @@ export const useTestStore = create(persist((set) => ({
   }),
   clearErrors: () => set({ errorLog: [] }),
 }), { name: 'ncp-tests' }))
+
+registerCloudStore('tests', useTestStore, {
+  pick: ({ savedTests, errorLog, attempts }) => ({ savedTests: savedTests.slice(-100), errorLog: errorLog.slice(0, 50), attempts: attempts.slice(0, 200) }),
+  empty: { savedTests: [], errorLog: [], attempts: [] },
+  isEmpty: ({ savedTests, errorLog, attempts }) => !savedTests.length && !errorLog.length && !attempts.length,
+})
