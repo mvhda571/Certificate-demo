@@ -13,7 +13,34 @@ import { LanguageSwitcher } from './LanguageSwitcher'
 const TAB_ICONS = [FiTarget, FiMessageCircle, FiBookOpen, FiAward]
 const AUDIENCE_ICONS = [FiUsers, FiAward, FiCheck, FiBriefcase]
 const STEP_ICONS = [FiUserPlus, FiTarget, FiCalendar]
-const STEP_TINTS = ['from-violet-100 to-white text-violet-600', 'from-emerald-100 to-white text-emerald-600', 'from-sky-100 to-white text-sky-600']
+const STEP_TONES = [
+  { badge: 'from-violet-500 to-fuchsia-500', panel: 'from-violet-100/80 via-white to-fuchsia-50 dark:from-violet-500/15 dark:via-slate-900 dark:to-fuchsia-500/10', glow: 'group-hover:shadow-violet-500/20', text: 'text-violet-600 dark:text-violet-300' },
+  { badge: 'from-emerald-500 to-teal-500', panel: 'from-emerald-100/80 via-white to-teal-50 dark:from-emerald-500/15 dark:via-slate-900 dark:to-teal-500/10', glow: 'group-hover:shadow-emerald-500/20', text: 'text-emerald-600 dark:text-emerald-300' },
+  { badge: 'from-sky-500 to-indigo-500', panel: 'from-sky-100/80 via-white to-indigo-50 dark:from-sky-500/15 dark:via-slate-900 dark:to-indigo-500/10', glow: 'group-hover:shadow-sky-500/20', text: 'text-sky-600 dark:text-sky-300' },
+]
+const MOCK = 'rounded-2xl bg-white/90 shadow-sm ring-1 ring-slate-900/5 dark:bg-slate-800/90 dark:ring-white/10'
+const BAR = 'h-2 rounded-full bg-slate-200 dark:bg-slate-700'
+
+// Har qadamning mini-ekrani — sichqoncha kelganda (group-hover) jonlanadi; reduced-motion'da harakatsiz.
+function StepMock({ index, subjects, t }) {
+  const tone = STEP_TONES[index]
+  if (index === 0) return <div className={`${MOCK} w-full max-w-[220px] p-3.5`}>
+    <div className="flex items-center gap-3"><span className={`grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br ${tone.badge} text-white`}><FiUserPlus className="h-4 w-4"/></span><div className="flex-1 space-y-1.5"><div className={`${BAR} w-3/4`}/><div className={`${BAR} w-1/2 opacity-60`}/></div></div>
+    <div className="mt-3 space-y-1.5"><div className="h-6 rounded-lg border border-slate-200 dark:border-slate-700"/><div className="h-6 rounded-lg border border-slate-200 dark:border-slate-700"/></div>
+    <div className="mt-3 flex items-center justify-center gap-2 rounded-lg bg-slate-950 py-2 text-[11px] font-semibold text-white transition duration-300 motion-safe:group-hover:scale-[1.04] dark:bg-white dark:text-slate-950"><span className="font-black">G</span> Google</div>
+  </div>
+  if (index === 1) return <div className="flex w-full max-w-[230px] flex-col gap-2.5">
+    {subjects.slice(0, 3).map((subject, i) => <div key={subject.id} className={`${MOCK} flex items-center gap-2.5 px-3 py-2 text-xs font-medium transition duration-500 ${i === 1 ? 'ml-5 motion-safe:group-hover:-translate-x-2' : 'motion-safe:group-hover:translate-x-2'}`} style={{ transitionDelay: `${i * 60}ms` }}>
+      <span className={`h-6 w-6 shrink-0 rounded-lg bg-gradient-to-br ${subject.color}`}/><span className="truncate">{t(`auth.onboarding.subjects.${subject.id}`, subject.title)}</span>
+      <FiCheck className={`ml-auto h-4 w-4 shrink-0 ${tone.text} transition duration-300 motion-safe:group-hover:scale-125`}/>
+    </div>)}
+  </div>
+  const bars = [35, 55, 40, 70, 60, 85, 100]
+  return <div className={`${MOCK} w-full max-w-[230px] p-4`}>
+    <div className="flex items-center justify-between"><div className={`${BAR} w-20`}/><span className="flex items-center gap-1 text-xs font-bold text-orange-500"><FiZap className="h-4 w-4 transition duration-300 motion-safe:group-hover:scale-125 motion-safe:group-hover:-rotate-12"/>7</span></div>
+    <div className="mt-4 flex h-20 items-end gap-1.5">{bars.map((height, i) => <span key={i} className={`flex-1 origin-bottom rounded-md bg-gradient-to-t ${tone.badge} transition-transform duration-500 motion-safe:scale-y-75 motion-safe:group-hover:scale-y-100 ${i < 6 ? 'opacity-70' : ''}`} style={{ height: `${height}%`, transitionDelay: `${i * 50}ms` }}/>)}</div>
+  </div>
+}
 const YEAR = new Date().getFullYear()
 const BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'certificate_academy_bot'
 const WRAP = 'mx-auto w-full max-w-[1308px] px-5'
@@ -170,16 +197,22 @@ export function LandingPage({ onStart, onLogin }) {
 
       <section className={`${WRAP} mb-20 sm:mb-32`}>
         <Reveal><h2 className={H2}>{t('landing.steps.title')}</h2></Reveal>
-        <div className="mt-10 grid gap-5 md:grid-cols-3 sm:mt-14">
+        <ol className="relative mt-10 grid gap-6 pl-12 sm:mt-14 md:grid-cols-3 md:pl-0 md:pt-14">
+          {/* Qadamlarni bog'lovchi chiziq: mobilda chapda tik, kompyuterda tepada gorizontal */}
+          <span aria-hidden="true" className="absolute bottom-8 left-[19px] top-8 w-px border-l-2 border-dashed border-slate-300 dark:border-slate-700 md:bottom-auto md:left-[16.66%] md:right-[16.66%] md:top-[19px] md:h-px md:w-auto md:border-l-0 md:border-t-2"/>
           {steps.map((item, index) => {
             const Icon = STEP_ICONS[index] || FiCheck
-            return <Reveal key={item.title} delay={index * 0.1}><article className={`${CARD} flex h-full flex-col p-7 sm:p-8`}>
-              <div className="flex items-start gap-3"><span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-slate-950 text-sm font-semibold text-white dark:bg-white dark:text-slate-950">{index + 1}</span><h3 className="text-xl font-semibold leading-snug">{item.title}</h3></div>
-              <p className="mt-3 text-sm leading-6 text-slate-500 dark:text-slate-400">{item.text}</p>
-              <div className={`mt-6 grid flex-1 place-items-center rounded-3xl bg-gradient-to-br py-12 dark:from-white/5 dark:to-transparent ${STEP_TINTS[index]}`}><Icon className="h-16 w-16"/></div>
-            </article></Reveal>
+            const tone = STEP_TONES[index] || STEP_TONES[0]
+            return <li key={item.title} className="group relative">
+              <span className={`absolute -left-12 top-6 z-10 grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br ${tone.badge} text-sm font-bold text-white shadow-lg ring-4 ring-white transition duration-500 motion-safe:group-hover:rotate-[360deg] motion-safe:group-hover:scale-110 dark:ring-slate-950 md:-top-14 md:left-1/2 md:-translate-x-1/2`}>{index + 1}</span>
+              <Reveal delay={index * 0.12} className="h-full"><article className={`${CARD} flex h-full flex-col overflow-hidden p-6 shadow-sm transition duration-300 motion-safe:group-hover:-translate-y-2 group-hover:shadow-2xl ${tone.glow} sm:p-7`}>
+                <div className={`grid h-48 place-items-center rounded-3xl bg-gradient-to-br ${tone.panel} p-4`}><StepMock index={index} subjects={activeSubjects} t={t}/></div>
+                <div className="mt-6 flex items-center gap-2.5"><Icon className={`h-5 w-5 shrink-0 ${tone.text}`}/><h3 className="text-xl font-semibold leading-snug">{item.title}</h3></div>
+                <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">{item.text}</p>
+              </article></Reveal>
+            </li>
           })}
-        </div>
+        </ol>
       </section>
 
       <section id="features" className={`${WRAP} mb-20 scroll-mt-24 sm:mb-32`}>
