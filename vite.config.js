@@ -130,9 +130,9 @@ export default defineConfig(({ mode }) => {
       VitePWA({
         registerType: 'autoUpdate',
         injectRegister: false, // src/main.jsx o'zi registerSW() chaqiradi
-        includeAssets: ['favicon.svg', 'certificate-favicon.png'],
+        includeAssets: ['favicon.svg', 'certificate-favicon.png', 'favicon-48.png', 'icons/apple-touch-icon.png'],
         manifest: {
-          name: 'Certificate — Milliy Sertifikat Tayyorgarlik',
+          name: 'Certificate Academy — Milliy sertifikatga tayyorgarlik',
           short_name: 'Certificate',
           description: 'Milliy sertifikatga tayyorgarlik: konspektlar, testlar va AI Tutor.',
           lang: 'uz',
