@@ -165,7 +165,7 @@ export function LandingPage({ onStart, onLogin }) {
             </div>
           </motion.div>
         </div>
-        <div className="flex flex-wrap gap-2.5">{activeSubjects.map(subject => <a key={subject.id} href="#subjects" className="rounded-full bg-white/80 px-5 py-2 text-sm text-slate-800 shadow-sm transition hover:bg-white dark:bg-white/10 dark:text-slate-200">{subject.title}</a>)}</div>
+        <div className="flex flex-wrap gap-2.5">{activeSubjects.map(subject => <a key={subject.id} href="#subjects" className="rounded-full bg-white/80 px-5 py-2 text-sm text-slate-800 shadow-sm transition hover:bg-white dark:bg-white/10 dark:text-slate-200">{t(`auth.onboarding.subjects.${subject.id}`, subject.title)}</a>)}</div>
       </section>
 
       <section className={`${WRAP} mb-20 sm:mb-32`}>
@@ -221,7 +221,7 @@ export function LandingPage({ onStart, onLogin }) {
         <div className={`${WRAP} mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 sm:mt-14`}>
           {activeSubjects.map(subject => <article key={subject.id} className={`${CARD} w-[78%] shrink-0 snap-start overflow-hidden rounded-[28px] sm:w-[320px]`}>
             <div className={`h-40 bg-gradient-to-br ${subject.color}`}/>
-            <div className="p-5"><h3 className="text-lg font-semibold">{subject.title}</h3><p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{subject.short}</p></div>
+            <div className="p-5"><h3 className="text-lg font-semibold">{t(`auth.onboarding.subjects.${subject.id}`, subject.title)}</h3><p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{t(`landing.subjects.short.${subject.id}`, subject.short)}</p></div>
           </article>)}
         </div>
         <div className={`${WRAP} mt-6 max-w-3xl`}><SubjectRequestForm/></div>
