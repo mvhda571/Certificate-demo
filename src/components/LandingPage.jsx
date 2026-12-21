@@ -252,6 +252,19 @@ export function LandingPage({ onStart, onLogin }) {
         </div>
       </section>
 
+      <section id="telegram" className={`${WRAP} mb-20 max-w-4xl scroll-mt-24`}>
+        <Reveal className={`${CARD} flex flex-col items-start gap-5 p-6 sm:flex-row sm:items-center sm:p-8`}>
+          <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-[#229ED9] text-2xl text-white shadow-lg shadow-sky-500/30"><FiSend/></span>
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-semibold uppercase tracking-widest text-[#229ED9]">{t('landing.telegram.badge')}</p>
+            <h2 className="mt-1 text-xl font-semibold tracking-tight sm:text-2xl">{t('landing.telegram.title')}</h2>
+            <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">{t('landing.telegram.text')}</p>
+            <div className="mt-3 flex flex-wrap gap-2">{list(t, 'landing.telegram.items').map(item => <span key={item} className="rounded-full bg-sky-50 px-3 py-1 text-xs text-sky-800 dark:bg-sky-500/10 dark:text-sky-200">{item}</span>)}</div>
+          </div>
+          <a href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer" className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#229ED9] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#1c8cc2] sm:w-auto">{t('landing.telegram.button')} <FiArrowRight/></a>
+        </Reveal>
+      </section>
+
       <section className={`${WRAP} pb-20 pt-10`}>
         <Reveal className="relative rounded-[32px] bg-[#1c1c1c] px-6 pb-14 pt-20 text-center text-white sm:pb-20 sm:pt-24">
           <span className="absolute left-1/2 top-0 grid h-24 w-24 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white shadow-xl"><span className="grid h-14 w-14 place-items-center overflow-hidden rounded-2xl bg-slate-950"><BrandLogo className="h-12 w-12"/></span></span>
