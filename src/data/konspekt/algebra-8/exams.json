@@ -1,0 +1,726 @@
+{
+  "midterm": [
+    {
+      "t": 1,
+      "q": "y = 20/x funksiyada x = 4 bo‘lsa, y nechaga teng?",
+      "o": [
+        "9",
+        "16",
+        "5",
+        "80"
+      ],
+      "a": 2,
+      "e": "20 ÷ 4 = 5."
+    },
+    {
+      "t": 2,
+      "q": "9^(−1/2) nechaga teng?",
+      "o": [
+        "1/3",
+        "3",
+        "1/9",
+        "−3"
+      ],
+      "a": 0,
+      "e": "1/√9 = 1/3."
+    },
+    {
+      "t": 3,
+      "q": "5x − 6 ≤ 14 tengsizlikning eng katta butun yechimi qaysi?",
+      "o": [
+        "3",
+        "5",
+        "20",
+        "4"
+      ],
+      "a": 3,
+      "e": "5x ≤ 20, x ≤ 4."
+    },
+    {
+      "t": 4,
+      "q": "|x − 4| = 6 tenglamani yeching.",
+      "o": [
+        "x = 4 yoki x = 6",
+        "x = 10 yoki x = −2",
+        "x = 2 yoki x = −10",
+        "x = 10"
+      ],
+      "a": 1,
+      "e": "x − 4 = ±6."
+    },
+    {
+      "t": 1,
+      "q": "y = k/x giperbola (4; 5) nuqtadan o‘tadi. k nechaga teng?",
+      "o": [
+        "1",
+        "20",
+        "40",
+        "9"
+      ],
+      "a": 1,
+      "e": "k = x · y = 20."
+    },
+    {
+      "t": 2,
+      "q": "4^(3/2) nechaga teng?",
+      "o": [
+        "6",
+        "9",
+        "16",
+        "8"
+      ],
+      "a": 3,
+      "e": "(2√4)³ = 2³."
+    },
+    {
+      "t": 3,
+      "q": "x + 1 ≥ 4 va 2x < 16 sistemaning nechta butun yechimi bor?",
+      "o": [
+        "5",
+        "11",
+        "4",
+        "6"
+      ],
+      "a": 0,
+      "e": "x ≥ 3 va x < 8: [3; 8)."
+    },
+    {
+      "t": 4,
+      "q": "|x + 3| ≤ 5 tengsizlikning nechta butun yechimi bor?",
+      "o": [
+        "5",
+        "9",
+        "11",
+        "10"
+      ],
+      "a": 2,
+      "e": "−8 ≤ x ≤ 2."
+    },
+    {
+      "t": 1,
+      "q": "5/x + 4/x = N/x bo‘lsa, N nechaga teng?",
+      "o": [
+        "20",
+        "1",
+        "9",
+        "11"
+      ],
+      "a": 2,
+      "e": "Maxrajlar bir xil — suratlar qo‘shiladi."
+    },
+    {
+      "t": 2,
+      "q": "√80 ni soddalashtiring.",
+      "o": [
+        "4√5",
+        "4√9",
+        "16√5",
+        "5√4"
+      ],
+      "a": 0,
+      "e": "√(16 · 5) = 4√5."
+    },
+    {
+      "t": 3,
+      "q": "−4x < 16 tengsizlikning eng kichik butun yechimi qaysi?",
+      "o": [
+        "4",
+        "−5",
+        "−4",
+        "−3"
+      ],
+      "a": 3,
+      "e": "Belgi ag‘dariladi: x > −4."
+    },
+    {
+      "t": 4,
+      "q": "|x| < 5 tengsizlikning nechta butun yechimi bor?",
+      "o": [
+        "11",
+        "9",
+        "5",
+        "10"
+      ],
+      "a": 1,
+      "e": "−5 < x < 5."
+    },
+    {
+      "t": 1,
+      "q": "1/(x − 4) − 1/(x + 4) = N/(x² − 16) bo‘lsa, N nechaga teng?",
+      "o": [
+        "16",
+        "8",
+        "4",
+        "0"
+      ],
+      "a": 1,
+      "e": "(x + 4) − (x − 4) = 8."
+    },
+    {
+      "t": 2,
+      "q": "4⁻⁴ nechaga teng?",
+      "o": [
+        "1/17",
+        "256",
+        "−256",
+        "1/256"
+      ],
+      "a": 3,
+      "e": "4⁻⁴ = 1/4⁴."
+    },
+    {
+      "t": 3,
+      "q": "16 − 2x > 4 tengsizlikning eng katta butun yechimi qaysi?",
+      "o": [
+        "5",
+        "6",
+        "−6",
+        "7"
+      ],
+      "a": 0,
+      "e": "−2x > -12, x < 6."
+    },
+    {
+      "t": 4,
+      "q": "|−10| + |7| nechaga teng?",
+      "o": [
+        "7",
+        "−3",
+        "17",
+        "3"
+      ],
+      "a": 2,
+      "e": "10 + 7."
+    },
+    {
+      "t": 1,
+      "q": "y = 30/x funksiyada x = 5 bo‘lsa, y nechaga teng?",
+      "o": [
+        "25",
+        "11",
+        "6",
+        "150"
+      ],
+      "a": 2,
+      "e": "30 ÷ 5 = 6."
+    },
+    {
+      "t": 2,
+      "q": "20/√5 ni maxrajini ildizdan qutqarib soddalashtiring.",
+      "o": [
+        "4√5",
+        "20√5",
+        "5√4",
+        "4√6"
+      ],
+      "a": 0,
+      "e": "20√5/5 = 4√5."
+    },
+    {
+      "t": 3,
+      "q": "3x − 7 ≤ 8 tengsizlikning eng katta butun yechimi qaysi?",
+      "o": [
+        "15",
+        "6",
+        "4",
+        "5"
+      ],
+      "a": 3,
+      "e": "3x ≤ 15, x ≤ 5."
+    },
+    {
+      "t": 4,
+      "q": "|x − 5| = 7 tenglamani yeching.",
+      "o": [
+        "x = 2 yoki x = −12",
+        "x = 12 yoki x = −2",
+        "x = 5 yoki x = 7",
+        "x = 12"
+      ],
+      "a": 1,
+      "e": "x − 5 = ±7."
+    },
+    {
+      "t": 1,
+      "q": "y = k/x giperbola (5; 6) nuqtadan o‘tadi. k nechaga teng?",
+      "o": [
+        "11",
+        "30",
+        "1",
+        "60"
+      ],
+      "a": 1,
+      "e": "k = x · y = 30."
+    },
+    {
+      "t": 2,
+      "q": "16^(−1/2) nechaga teng?",
+      "o": [
+        "1/16",
+        "4",
+        "−4",
+        "1/4"
+      ],
+      "a": 3,
+      "e": "1/√16 = 1/4."
+    },
+    {
+      "t": 3,
+      "q": "x + 1 ≥ 2 va 2x < 14 sistemaning nechta butun yechimi bor?",
+      "o": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "a": 0,
+      "e": "x ≥ 1 va x < 7: [1; 7)."
+    },
+    {
+      "t": 4,
+      "q": "|x + 4| ≤ 6 tengsizlikning nechta butun yechimi bor?",
+      "o": [
+        "12",
+        "6",
+        "13",
+        "11"
+      ],
+      "a": 2,
+      "e": "−10 ≤ x ≤ 2."
+    },
+    {
+      "t": 1,
+      "q": "6/x + 5/x = N/x bo‘lsa, N nechaga teng?",
+      "o": [
+        "13",
+        "1",
+        "11",
+        "30"
+      ],
+      "a": 2,
+      "e": "Maxrajlar bir xil — suratlar qo‘shiladi."
+    },
+    {
+      "t": 2,
+      "q": "16^(3/2) nechaga teng?",
+      "o": [
+        "64",
+        "12",
+        "256",
+        "24"
+      ],
+      "a": 0,
+      "e": "(2√16)³ = 4³."
+    },
+    {
+      "t": 3,
+      "q": "−5x < 25 tengsizlikning eng kichik butun yechimi qaysi?",
+      "o": [
+        "−5",
+        "5",
+        "−6",
+        "−4"
+      ],
+      "a": 3,
+      "e": "Belgi ag‘dariladi: x > −5."
+    },
+    {
+      "t": 4,
+      "q": "|x| < 6 tengsizlikning nechta butun yechimi bor?",
+      "o": [
+        "12",
+        "11",
+        "6",
+        "13"
+      ],
+      "a": 1,
+      "e": "−6 < x < 6."
+    },
+    {
+      "t": 1,
+      "q": "1/(x − 5) − 1/(x + 5) = N/(x² − 25) bo‘lsa, N nechaga teng?",
+      "o": [
+        "5",
+        "10",
+        "25",
+        "0"
+      ],
+      "a": 1,
+      "e": "(x + 5) − (x − 5) = 10."
+    },
+    {
+      "t": 2,
+      "q": "√50 ni soddalashtiring.",
+      "o": [
+        "2√5",
+        "25√2",
+        "5√7",
+        "5√2"
+      ],
+      "a": 3,
+      "e": "√(25 · 2) = 5√2."
+    }
+  ],
+  "final": [
+    {
+      "t": 1,
+      "q": "y = 14/x funksiyada x = 2 bo‘lsa, y nechaga teng?",
+      "o": [
+        "7",
+        "9",
+        "12",
+        "28"
+      ],
+      "a": 0,
+      "e": "14 ÷ 2 = 7."
+    },
+    {
+      "t": 2,
+      "q": "5⁻² nechaga teng?",
+      "o": [
+        "1/11",
+        "25",
+        "1/25",
+        "−25"
+      ],
+      "a": 2,
+      "e": "5⁻² = 1/5²."
+    },
+    {
+      "t": 3,
+      "q": "22 − 3x > 1 tengsizlikning eng katta butun yechimi qaysi?",
+      "o": [
+        "7",
+        "−7",
+        "6",
+        "8"
+      ],
+      "a": 2,
+      "e": "−3x > -21, x < 7."
+    },
+    {
+      "t": 4,
+      "q": "|−11| + |8| nechaga teng?",
+      "o": [
+        "19",
+        "8",
+        "−3",
+        "3"
+      ],
+      "a": 0,
+      "e": "11 + 8."
+    },
+    {
+      "t": 5,
+      "q": "40 ± 1 cm o‘lchovning nisbiy xatoligi necha foiz?",
+      "o": [
+        "40%",
+        "0,25%",
+        "1%",
+        "2,5%"
+      ],
+      "a": 3,
+      "e": "1/40 = 0,025 = 2,5%."
+    },
+    {
+      "t": 6,
+      "q": "x² − 10x + 21 = 0 tenglamaning ildizlarini toping.",
+      "o": [
+        "−3 va −7",
+        "3 va 7",
+        "10 va 21",
+        "4 va 8"
+      ],
+      "a": 1,
+      "e": "D = 16."
+    },
+    {
+      "t": 7,
+      "q": "x² − 8x + 15 = 0 tenglama ildizlarining ko‘paytmasi qancha?",
+      "o": [
+        "−8",
+        "15",
+        "8",
+        "−15"
+      ],
+      "a": 1,
+      "e": "x₁ · x₂ = q = 15."
+    },
+    {
+      "t": 8,
+      "q": "0 dan 4 gacha 5 ta raqamdan takrorlamasdan nechta uch xonali son tuziladi?",
+      "o": [
+        "125 ta",
+        "64 ta",
+        "60 ta",
+        "48 ta"
+      ],
+      "a": 3,
+      "e": "Birinchi raqam 0 emas: 4 · 4 · 3."
+    },
+    {
+      "t": 1,
+      "q": "y = k/x giperbola (6; 7) nuqtadan o‘tadi. k nechaga teng?",
+      "o": [
+        "42",
+        "13",
+        "1",
+        "84"
+      ],
+      "a": 0,
+      "e": "k = x · y = 42."
+    },
+    {
+      "t": 2,
+      "q": "30/√6 ni maxrajini ildizdan qutqarib soddalashtiring.",
+      "o": [
+        "5√7",
+        "6√5",
+        "5√6",
+        "30√6"
+      ],
+      "a": 2,
+      "e": "30√6/6 = 5√6."
+    },
+    {
+      "t": 3,
+      "q": "4x − 8 ≤ 16 tengsizlikning eng katta butun yechimi qaysi?",
+      "o": [
+        "7",
+        "24",
+        "6",
+        "5"
+      ],
+      "a": 2,
+      "e": "4x ≤ 24, x ≤ 6."
+    },
+    {
+      "t": 4,
+      "q": "|x − 6| = 4 tenglamani yeching.",
+      "o": [
+        "x = 10 yoki x = 2",
+        "x = 10",
+        "x = -2 yoki x = −10",
+        "x = 6 yoki x = 4"
+      ],
+      "a": 0,
+      "e": "x − 6 = ±4."
+    },
+    {
+      "t": 5,
+      "q": "0,0007 = 7 · 10ⁿ bo‘lsa, n nechaga teng?",
+      "o": [
+        "4",
+        "−5",
+        "−3",
+        "−4"
+      ],
+      "a": 3,
+      "e": "Vergul necha xonaga surilganini sanaymiz."
+    },
+    {
+      "t": 6,
+      "q": "x² − 5x = 0 tenglamani yeching.",
+      "o": [
+        "x = 0 yoki x = −5",
+        "x = 0 yoki x = 5",
+        "x = 25",
+        "x = 5"
+      ],
+      "a": 1,
+      "e": "x(x − 5) = 0."
+    },
+    {
+      "t": 7,
+      "q": "x⁴ − 17x² + 16 = 0 bikvadrat tenglamaning eng katta ildizi qaysi?",
+      "o": [
+        "16",
+        "4",
+        "1",
+        "17"
+      ],
+      "a": 1,
+      "e": "t = 1 va 16; x = ±1, ±4."
+    },
+    {
+      "t": 8,
+      "q": "3, 7, 5, 9 sonlarining o‘rta qiymati qancha?",
+      "o": [
+        "24",
+        "7",
+        "9",
+        "6"
+      ],
+      "a": 3,
+      "e": "Yig‘indi ÷ 4 = 6."
+    },
+    {
+      "t": 1,
+      "q": "7/x + 6/x = N/x bo‘lsa, N nechaga teng?",
+      "o": [
+        "13",
+        "1",
+        "15",
+        "42"
+      ],
+      "a": 0,
+      "e": "Maxrajlar bir xil — suratlar qo‘shiladi."
+    },
+    {
+      "t": 2,
+      "q": "25^(−1/2) nechaga teng?",
+      "o": [
+        "−5",
+        "5",
+        "1/5",
+        "1/25"
+      ],
+      "a": 2,
+      "e": "1/√25 = 1/5."
+    },
+    {
+      "t": 3,
+      "q": "x + 1 ≥ 3 va 2x < 18 sistemaning nechta butun yechimi bor?",
+      "o": [
+        "11",
+        "6",
+        "7",
+        "8"
+      ],
+      "a": 2,
+      "e": "x ≥ 2 va x < 9: [2; 9)."
+    },
+    {
+      "t": 4,
+      "q": "|x + 5| ≤ 3 tengsizlikning nechta butun yechimi bor?",
+      "o": [
+        "7",
+        "3",
+        "5",
+        "6"
+      ],
+      "a": 0,
+      "e": "−8 ≤ x ≤ -2."
+    },
+    {
+      "t": 5,
+      "q": "x = 70 ± 4 bo‘lsa, x ning eng katta qiymati qancha?",
+      "o": [
+        "66",
+        "70",
+        "78",
+        "74"
+      ],
+      "a": 3,
+      "e": "a + h = 74."
+    },
+    {
+      "t": 6,
+      "q": "x² = 36 tenglamani yeching.",
+      "o": [
+        "x = 12",
+        "x = 6 yoki x = −6",
+        "x = 36 yoki x = −36",
+        "x = 6"
+      ],
+      "a": 1,
+      "e": "x = ±6."
+    },
+    {
+      "t": 7,
+      "q": "To‘g‘ri to‘rtburchak yuzi 60, bo‘yi enidan 4 ta uzun. Eni qancha?",
+      "o": [
+        "30",
+        "6",
+        "5",
+        "10"
+      ],
+      "a": 1,
+      "e": "x(x + 4) = 60, x = 6."
+    },
+    {
+      "t": 8,
+      "q": "6, 2, 9, 4, 1 sonlarining medianasi qancha?",
+      "o": [
+        "9",
+        "6",
+        "5",
+        "4"
+      ],
+      "a": 3,
+      "e": "Tartib: 1, 2, 4, 6, 9."
+    },
+    {
+      "t": 1,
+      "q": "1/(x − 6) − 1/(x + 6) = N/(x² − 36) bo‘lsa, N nechaga teng?",
+      "o": [
+        "12",
+        "36",
+        "6",
+        "0"
+      ],
+      "a": 0,
+      "e": "(x + 6) − (x − 6) = 12."
+    },
+    {
+      "t": 2,
+      "q": "25^(2/2) nechaga teng?",
+      "o": [
+        "10",
+        "125",
+        "25",
+        "26"
+      ],
+      "a": 2,
+      "e": "(2√25)² = 5²."
+    },
+    {
+      "t": 3,
+      "q": "−2x < 12 tengsizlikning eng kichik butun yechimi qaysi?",
+      "o": [
+        "−6",
+        "6",
+        "−5",
+        "−7"
+      ],
+      "a": 2,
+      "e": "Belgi ag‘dariladi: x > −6."
+    },
+    {
+      "t": 4,
+      "q": "|x| < 7 tengsizlikning nechta butun yechimi bor?",
+      "o": [
+        "13",
+        "14",
+        "7",
+        "15"
+      ],
+      "a": 0,
+      "e": "−7 < x < 7."
+    },
+    {
+      "t": 5,
+      "q": "Aniq qiymat 8,54, taqribiysi 8,5. Absolyut xatolik qancha?",
+      "o": [
+        "17,04",
+        "1,04",
+        "0,4",
+        "0,04"
+      ],
+      "a": 3,
+      "e": "|8,54 − 8,5| = 0,04."
+    },
+    {
+      "t": 6,
+      "q": "x² − 6x + 3 = 0 tenglamaning diskriminanti qancha?",
+      "o": [
+        "48",
+        "24",
+        "−24",
+        "−18"
+      ],
+      "a": 1,
+      "e": "D = 36 − 12."
+    }
+  ]
+}

@@ -985,6 +985,59 @@
     }
    ]
   },
+  "algebra-8": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Kasr-ratsional ifodalar va y = k/x funksiya",
+     "section": "I bob. Algebraik kasrlar",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Arifmetik ildiz va ratsional ko‘rsatkichli daraja",
+     "section": "I bob. Algebraik kasrlar",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Sonli tengsizliklar va bir noma’lumli tengsizliklar",
+     "section": "II bob. Tengsizliklar",
+     "cards": 9
+    },
+    {
+     "id": 4,
+     "title": "Modul qatnashgan tenglama va tengsizliklar",
+     "section": "II bob. Tengsizliklar",
+     "cards": 9
+    },
+    {
+     "id": 5,
+     "title": "Taqribiy hisoblashlar va xatolik",
+     "section": "II bob. Tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Kvadrat tenglama va diskriminant",
+     "section": "III bob. Kvadrat tenglamalar",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Viyet teoremasi, bikvadrat tenglama va masalalar",
+     "section": "III bob. Kvadrat tenglamalar",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "O‘rta qiymat, moda, mediana va kombinatorika",
+     "section": "IV bob. Ma’lumotlar tahlili",
+     "cards": 8
+    }
+   ]
+  },
   "biologiya-10": {
    "langs": [],
    "topics": [

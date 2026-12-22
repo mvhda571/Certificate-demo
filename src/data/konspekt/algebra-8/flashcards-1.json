@@ -1,0 +1,286 @@
+{
+  "1": [
+    [
+      "Soddalashtirish tartibi",
+      "Ajratish → umumiy maxraj → amallar → qisqartirish."
+    ],
+    [
+      "1/(x − 2) − 1/(x + 2)",
+      "4/(x² − 4)."
+    ],
+    [
+      "y = k/x",
+      "Grafigi giperbola, x ≠ 0."
+    ],
+    [
+      "k > 0",
+      "Giperbola I va III choraklarda."
+    ],
+    [
+      "k < 0",
+      "Giperbola II va IV choraklarda."
+    ],
+    [
+      "Teskari proporsionallik",
+      "x necha marta oshsa, y shuncha kamayadi: xy = k."
+    ],
+    [
+      "k ni topish",
+      "(2; 6) nuqtadan o‘tsa k = 12."
+    ],
+    [
+      "Xato",
+      "Ayirishda suratni qavsga oling: −(x − 2) = −x + 2."
+    ]
+  ],
+  "2": [
+    [
+      "ⁿ√a",
+      "a^(1/n)."
+    ],
+    [
+      "ⁿ√(aᵐ)",
+      "a^(m/n) (a > 0)."
+    ],
+    [
+      "a⁻ⁿ",
+      "1/aⁿ."
+    ],
+    [
+      "√(ab)",
+      "√a · √b."
+    ],
+    [
+      "√(a²)",
+      "|a|."
+    ],
+    [
+      "8^(2/3)",
+      "(∛8)² = 4."
+    ],
+    [
+      "√72",
+      "6√2."
+    ],
+    [
+      "Maxrajni qutqarish",
+      "6/√3 = 2√3."
+    ],
+    [
+      "Xato: √(a + b) = √a + √b",
+      "√(9 + 16) = 5, lekin 3 + 4 = 7."
+    ]
+  ],
+  "3": [
+    [
+      "a > b",
+      "a + c > b + c."
+    ],
+    [
+      "c > 0",
+      "ac > bc."
+    ],
+    [
+      "c < 0",
+      "ac < bc — belgi ag‘dariladi."
+    ],
+    [
+      "Qo‘shish",
+      "a > b, c > d → a + c > b + d."
+    ],
+    [
+      "Sistema",
+      "Yechimlarning umumiy qismi."
+    ],
+    [
+      "Qat’iy belgi",
+      "Bo‘sh nuqta, ( )."
+    ],
+    [
+      "Noqat’iy belgi",
+      "To‘la nuqta, [ ]."
+    ],
+    [
+      "7 − 2x > 1",
+      "x < 3."
+    ],
+    [
+      "Xato",
+      "Manfiy songa bo‘lganda belgini ag‘darmaslik."
+    ]
+  ],
+  "4": [
+    [
+      "|a|",
+      "a dan nolgacha masofa, manfiy emas."
+    ],
+    [
+      "|a|, a ≥ 0",
+      "a."
+    ],
+    [
+      "|a|, a < 0",
+      "−a."
+    ],
+    [
+      "|x| = c (c > 0)",
+      "x = c yoki x = −c."
+    ],
+    [
+      "|x| = c (c < 0)",
+      "Yechim yo‘q."
+    ],
+    [
+      "|x| < c",
+      "−c < x < c."
+    ],
+    [
+      "|x| > c",
+      "x < −c yoki x > c."
+    ],
+    [
+      "|x − 3| = 5",
+      "x = 8 yoki x = −2."
+    ],
+    [
+      "Xato",
+      "|x| = 7 da −7 ni unutish."
+    ]
+  ],
+  "5": [
+    [
+      "Absolyut xatolik",
+      "|aniq − taqribiy|."
+    ],
+    [
+      "Nisbiy xatolik",
+      "Absolyut xatolik ÷ |taqribiy|, foizda."
+    ],
+    [
+      "a ± h",
+      "a − h ≤ x ≤ a + h."
+    ],
+    [
+      "Standart shakl",
+      "a · 10ⁿ, 1 ≤ a < 10."
+    ],
+    [
+      "45 000",
+      "4,5 · 10⁴."
+    ],
+    [
+      "0,0032",
+      "3,2 · 10⁻³."
+    ],
+    [
+      "80 ± 1 cm",
+      "Nisbiy xatolik 1,25%."
+    ],
+    [
+      "Sifat",
+      "Sifatni nisbiy xatolik ko‘rsatadi."
+    ]
+  ],
+  "6": [
+    [
+      "Diskriminant",
+      "D = b² − 4ac."
+    ],
+    [
+      "D > 0",
+      "Ikkita ildiz: x = (−b ± √D)/(2a)."
+    ],
+    [
+      "D = 0",
+      "Bitta ildiz: x = −b/(2a)."
+    ],
+    [
+      "D < 0",
+      "Haqiqiy ildiz yo‘q."
+    ],
+    [
+      "ax² + bx = 0",
+      "x(ax + b) = 0."
+    ],
+    [
+      "ax² + c = 0",
+      "x² = −c/a."
+    ],
+    [
+      "2x² − 5x + 2 = 0",
+      "D = 9; x = 2 va 1/2."
+    ],
+    [
+      "Xato",
+      "x² = 6x ni x ga bo‘lish — x = 0 yo‘qoladi."
+    ]
+  ],
+  "7": [
+    [
+      "Viyet",
+      "x² + px + q = 0: x₁ + x₂ = −p, x₁x₂ = q."
+    ],
+    [
+      "Umumiy holda",
+      "Yig‘indi −b/a, ko‘paytma c/a."
+    ],
+    [
+      "Ajratish",
+      "ax² + bx + c = a(x − x₁)(x − x₂)."
+    ],
+    [
+      "Bikvadrat",
+      "ax⁴ + bx² + c = 0, x² = t (t ≥ 0)."
+    ],
+    [
+      "x² − 7x + 12 = 0",
+      "3 va 4."
+    ],
+    [
+      "x⁴ − 5x² + 4 = 0",
+      "x = ±1, ±2."
+    ],
+    [
+      "Yuza masalasi",
+      "x(x + 3) = 40 → 5 va 8."
+    ],
+    [
+      "Xato",
+      "Yig‘indi −p: x² − 7x + 12 da +7."
+    ]
+  ],
+  "8": [
+    [
+      "O‘rta qiymat",
+      "Yig‘indi ÷ sonlar soni."
+    ],
+    [
+      "Mediana",
+      "Tartiblangandagi o‘rtadagi son."
+    ],
+    [
+      "Juft sonli mediana",
+      "O‘rtadagi ikkitasining yarim yig‘indisi."
+    ],
+    [
+      "Moda",
+      "Eng ko‘p takrorlangan son."
+    ],
+    [
+      "Ko‘lam",
+      "Eng katta − eng kichik."
+    ],
+    [
+      "Ketma-ket tanlov",
+      "Variantlar ko‘paytiriladi."
+    ],
+    [
+      "0, 1, 2, 3 dan uch xonali",
+      "3 · 3 · 2 = 18."
+    ],
+    [
+      "Xato",
+      "Tartiblamasdan mediana olish."
+    ]
+  ]
+}

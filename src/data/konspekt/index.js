@@ -133,6 +133,9 @@ export const konspektCourses = {
   'algebra-7': { key: 'algebra-7-konspekt', dir: 'algebra-7', grade: '7', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Sonlar, ifodalar, ko‘phadlar, chiziqli tenglama va funksiya, kombinatorika', midterm: 5,
     ru: { title: 'Алгебра', period: 'Числа, выражения, многочлены, линейные уравнения и функции, комбинаторика' },
     en: { title: 'Algebra', period: 'Numbers, Expressions, Polynomials, Linear Equations and Functions, Combinatorics' } },
+  'algebra-8': { key: 'algebra-8-konspekt', dir: 'algebra-8', grade: '8', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Ratsional ifodalar, ildizlar, tengsizliklar, modul, kvadrat tenglamalar va statistika', midterm: 4,
+    ru: { title: 'Алгебра', period: 'Рациональные выражения, корни, неравенства, модуль, квадратные уравнения и статистика' },
+    en: { title: 'Algebra', period: 'Rational Expressions, Roots, Inequalities, Absolute Value, Quadratic Equations and Statistics' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

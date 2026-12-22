@@ -1,0 +1,900 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "y = −6/x grafigi qaysi choraklarda joylashgan?",
+        "o": [
+          "I va II",
+          "III va IV",
+          "II va IV",
+          "I va III"
+        ],
+        "a": 2,
+        "e": "k < 0."
+      },
+      {
+        "q": "y = k/x da x 3 marta oshsa, y qanday o‘zgaradi?",
+        "o": [
+          "3 marta kamayadi",
+          "3 marta oshadi",
+          "O‘zgarmaydi",
+          "3 ga kamayadi"
+        ],
+        "a": 0,
+        "e": "Teskari proporsionallik."
+      },
+      {
+        "q": "y = 6/x funksiyada x = 2 bo‘lsa, y nechaga teng?",
+        "o": [
+          "5",
+          "4",
+          "12",
+          "3"
+        ],
+        "a": 3,
+        "e": "6 ÷ 2 = 3."
+      },
+      {
+        "q": "y = k/x giperbola (2; 3) nuqtadan o‘tadi. k nechaga teng?",
+        "o": [
+          "1",
+          "6",
+          "12",
+          "5"
+        ],
+        "a": 1,
+        "e": "k = x · y = 6."
+      },
+      {
+        "q": "3/x + 2/x = N/x bo‘lsa, N nechaga teng?",
+        "o": [
+          "6",
+          "5",
+          "1",
+          "7"
+        ],
+        "a": 1,
+        "e": "Maxrajlar bir xil — suratlar qo‘shiladi."
+      },
+      {
+        "q": "1/(x − 2) − 1/(x + 2) = N/(x² − 4) bo‘lsa, N nechaga teng?",
+        "o": [
+          "5",
+          "2",
+          "0",
+          "4"
+        ],
+        "a": 3,
+        "e": "(x + 2) − (x − 2) = 4."
+      },
+      {
+        "q": "y = 12/x funksiyada x = 3 bo‘lsa, y nechaga teng?",
+        "o": [
+          "4",
+          "9",
+          "7",
+          "36"
+        ],
+        "a": 0,
+        "e": "12 ÷ 3 = 4."
+      },
+      {
+        "q": "y = k/x giperbola (3; 4) nuqtadan o‘tadi. k nechaga teng?",
+        "o": [
+          "7",
+          "1",
+          "12",
+          "24"
+        ],
+        "a": 2,
+        "e": "k = x · y = 12."
+      },
+      {
+        "q": "4/x + 3/x = N/x bo‘lsa, N nechaga teng?",
+        "o": [
+          "9",
+          "1",
+          "7",
+          "12"
+        ],
+        "a": 2,
+        "e": "Maxrajlar bir xil — suratlar qo‘shiladi."
+      },
+      {
+        "q": "1/(x − 3) − 1/(x + 3) = N/(x² − 9) bo‘lsa, N nechaga teng?",
+        "o": [
+          "6",
+          "3",
+          "9",
+          "0"
+        ],
+        "a": 0,
+        "e": "(x + 3) − (x − 3) = 6."
+      }
+    ],
+    "2": [
+      {
+        "q": "√(9 + 16) nechaga teng?",
+        "o": [
+          "7",
+          "25",
+          "12",
+          "5"
+        ],
+        "a": 3,
+        "e": "√25 = 5; ildizlar qo‘shilmaydi."
+      },
+      {
+        "q": "8^(2/3) nechaga teng?",
+        "o": [
+          "8",
+          "4",
+          "5",
+          "5,333333"
+        ],
+        "a": 1,
+        "e": "(3√8)² = 2²."
+      },
+      {
+        "q": "√8 ni soddalashtiring.",
+        "o": [
+          "4√2",
+          "2√2",
+          "2√4",
+          "3√2"
+        ],
+        "a": 1,
+        "e": "√(4 · 2) = 2√2."
+      },
+      {
+        "q": "2⁻² nechaga teng?",
+        "o": [
+          "−4",
+          "1/5",
+          "4",
+          "1/4"
+        ],
+        "a": 3,
+        "e": "2⁻² = 1/2²."
+      },
+      {
+        "q": "6/√3 ni maxrajini ildizdan qutqarib soddalashtiring.",
+        "o": [
+          "2√3",
+          "2√4",
+          "3√2",
+          "6√3"
+        ],
+        "a": 0,
+        "e": "6√3/3 = 2√3."
+      },
+      {
+        "q": "4^(−1/2) nechaga teng?",
+        "o": [
+          "2",
+          "1/4",
+          "1/2",
+          "−2"
+        ],
+        "a": 2,
+        "e": "1/√4 = 1/2."
+      },
+      {
+        "q": "9^(3/2) nechaga teng?",
+        "o": [
+          "13,5",
+          "9",
+          "27",
+          "81"
+        ],
+        "a": 2,
+        "e": "(2√9)³ = 3³."
+      },
+      {
+        "q": "√27 ni soddalashtiring.",
+        "o": [
+          "3√3",
+          "3√6",
+          "9√3",
+          "4√3"
+        ],
+        "a": 0,
+        "e": "√(9 · 3) = 3√3."
+      },
+      {
+        "q": "3⁻³ nechaga teng?",
+        "o": [
+          "1/10",
+          "27",
+          "−27",
+          "1/27"
+        ],
+        "a": 3,
+        "e": "3⁻³ = 1/3³."
+      },
+      {
+        "q": "6/√2 ni maxrajini ildizdan qutqarib soddalashtiring.",
+        "o": [
+          "6√2",
+          "3√2",
+          "2√3",
+          "3√3"
+        ],
+        "a": 1,
+        "e": "6√2/2 = 3√2."
+      }
+    ],
+    "3": [
+      {
+        "q": "Tengsizlikning ikkala tomoni −2 ga bo‘linsa, belgi qanday bo‘ladi?",
+        "o": [
+          "Yo‘qoladi",
+          "Ag‘dariladi",
+          "Tenglikka aylanadi",
+          "O‘zgarmaydi"
+        ],
+        "a": 1,
+        "e": "Manfiy songa bo‘lish belgini ag‘daradi."
+      },
+      {
+        "q": "7 − 2x > 1 tengsizlikning eng katta butun yechimi qaysi?",
+        "o": [
+          "−3",
+          "4",
+          "3",
+          "2"
+        ],
+        "a": 3,
+        "e": "−2x > -6, x < 3."
+      },
+      {
+        "q": "3x − 4 ≤ 2 tengsizlikning eng katta butun yechimi qaysi?",
+        "o": [
+          "2",
+          "1",
+          "3",
+          "6"
+        ],
+        "a": 0,
+        "e": "3x ≤ 6, x ≤ 2."
+      },
+      {
+        "q": "x + 1 ≥ 2 va 2x < 8 sistemaning nechta butun yechimi bor?",
+        "o": [
+          "5",
+          "2",
+          "3",
+          "4"
+        ],
+        "a": 2,
+        "e": "x ≥ 1 va x < 4: [1; 4)."
+      },
+      {
+        "q": "−2x < 4 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "2",
+          "−3",
+          "−1",
+          "−2"
+        ],
+        "a": 2,
+        "e": "Belgi ag‘dariladi: x > −2."
+      },
+      {
+        "q": "14 − 3x > 2 tengsizlikning eng katta butun yechimi qaysi?",
+        "o": [
+          "3",
+          "4",
+          "−4",
+          "5"
+        ],
+        "a": 0,
+        "e": "−3x > -12, x < 4."
+      },
+      {
+        "q": "4x − 5 ≤ 7 tengsizlikning eng katta butun yechimi qaysi?",
+        "o": [
+          "12",
+          "4",
+          "2",
+          "3"
+        ],
+        "a": 3,
+        "e": "4x ≤ 12, x ≤ 3."
+      },
+      {
+        "q": "x + 1 ≥ 3 va 2x < 12 sistemaning nechta butun yechimi bor?",
+        "o": [
+          "3",
+          "4",
+          "8",
+          "5"
+        ],
+        "a": 1,
+        "e": "x ≥ 2 va x < 6: [2; 6)."
+      },
+      {
+        "q": "−3x < 9 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "−3",
+          "−2",
+          "3",
+          "−4"
+        ],
+        "a": 1,
+        "e": "Belgi ag‘dariladi: x > −3."
+      },
+      {
+        "q": "23 − 4x > 3 tengsizlikning eng katta butun yechimi qaysi?",
+        "o": [
+          "6",
+          "−5",
+          "5",
+          "4"
+        ],
+        "a": 3,
+        "e": "−4x > -20, x < 5."
+      }
+    ],
+    "4": [
+      {
+        "q": "|x| = −3 tenglama nechta yechimga ega?",
+        "o": [
+          "Yechimi yo‘q",
+          "Ikkita",
+          "Cheksiz ko‘p",
+          "Bitta"
+        ],
+        "a": 0,
+        "e": "Modul manfiy bo‘lmaydi."
+      },
+      {
+        "q": "|−7| + |4| nechaga teng?",
+        "o": [
+          "3",
+          "−3",
+          "11",
+          "4"
+        ],
+        "a": 2,
+        "e": "7 + 4."
+      },
+      {
+        "q": "|x − 2| = 4 tenglamani yeching.",
+        "o": [
+          "x = 2 yoki x = 4",
+          "x = 2 yoki x = −6",
+          "x = 6 yoki x = −2",
+          "x = 6"
+        ],
+        "a": 2,
+        "e": "x − 2 = ±4."
+      },
+      {
+        "q": "|x + 1| ≤ 3 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "7",
+          "3",
+          "5",
+          "6"
+        ],
+        "a": 0,
+        "e": "−4 ≤ x ≤ 2."
+      },
+      {
+        "q": "|x| < 3 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "7",
+          "3",
+          "6",
+          "5"
+        ],
+        "a": 3,
+        "e": "−3 < x < 3."
+      },
+      {
+        "q": "|−8| + |5| nechaga teng?",
+        "o": [
+          "5",
+          "13",
+          "−3",
+          "3"
+        ],
+        "a": 1,
+        "e": "8 + 5."
+      },
+      {
+        "q": "|x − 3| = 5 tenglamani yeching.",
+        "o": [
+          "x = 2 yoki x = −8",
+          "x = 8 yoki x = −2",
+          "x = 3 yoki x = 5",
+          "x = 8"
+        ],
+        "a": 1,
+        "e": "x − 3 = ±5."
+      },
+      {
+        "q": "|x + 2| ≤ 4 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "8",
+          "4",
+          "7",
+          "9"
+        ],
+        "a": 3,
+        "e": "−6 ≤ x ≤ 2."
+      },
+      {
+        "q": "|x| < 4 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "7",
+          "8",
+          "4",
+          "9"
+        ],
+        "a": 0,
+        "e": "−4 < x < 4."
+      },
+      {
+        "q": "|−9| + |6| nechaga teng?",
+        "o": [
+          "−3",
+          "6",
+          "15",
+          "3"
+        ],
+        "a": 2,
+        "e": "9 + 6."
+      }
+    ],
+    "5": [
+      {
+        "q": "O‘lchov sifatini qaysi kattalik ko‘rsatadi?",
+        "o": [
+          "Absolyut xatolik",
+          "Taqribiy qiymat",
+          "Nisbiy xatolik",
+          "Aniq qiymat"
+        ],
+        "a": 2,
+        "e": "1 cm xatolik qalam va yo‘l uchun har xil."
+      },
+      {
+        "q": "Aniq qiymat 5,24, taqribiysi 5,2. Absolyut xatolik qancha?",
+        "o": [
+          "0,04",
+          "1,04",
+          "10,44",
+          "0,4"
+        ],
+        "a": 0,
+        "e": "|5,24 − 5,2| = 0,04."
+      },
+      {
+        "q": "80 ± 1 cm o‘lchovning nisbiy xatoligi necha foiz?",
+        "o": [
+          "80%",
+          "0,125%",
+          "1%",
+          "1,25%"
+        ],
+        "a": 3,
+        "e": "1/80 = 0,0125 = 1,25%."
+      },
+      {
+        "q": "45 000 = 4,5 · 10ⁿ bo‘lsa, n nechaga teng?",
+        "o": [
+          "5",
+          "4",
+          "3",
+          "−4"
+        ],
+        "a": 1,
+        "e": "Vergul necha xonaga surilganini sanaymiz."
+      },
+      {
+        "q": "x = 50 ± 2 bo‘lsa, x ning eng katta qiymati qancha?",
+        "o": [
+          "54",
+          "52",
+          "50",
+          "48"
+        ],
+        "a": 1,
+        "e": "a + h = 52."
+      },
+      {
+        "q": "Aniq qiymat 6,35, taqribiysi 6,3. Absolyut xatolik qancha?",
+        "o": [
+          "12,65",
+          "1,05",
+          "0,5",
+          "0,05"
+        ],
+        "a": 3,
+        "e": "|6,35 − 6,3| = 0,05."
+      },
+      {
+        "q": "50 ± 2 cm o‘lchovning nisbiy xatoligi necha foiz?",
+        "o": [
+          "4%",
+          "2%",
+          "25%",
+          "0,4%"
+        ],
+        "a": 0,
+        "e": "2/50 = 0,04 = 4%."
+      },
+      {
+        "q": "0,0032 = 3,2 · 10ⁿ bo‘lsa, n nechaga teng?",
+        "o": [
+          "3",
+          "−4",
+          "−3",
+          "−2"
+        ],
+        "a": 2,
+        "e": "Vergul necha xonaga surilganini sanaymiz."
+      },
+      {
+        "q": "x = 60 ± 3 bo‘lsa, x ning eng katta qiymati qancha?",
+        "o": [
+          "60",
+          "66",
+          "63",
+          "57"
+        ],
+        "a": 2,
+        "e": "a + h = 63."
+      },
+      {
+        "q": "Aniq qiymat 7,46, taqribiysi 7,4. Absolyut xatolik qancha?",
+        "o": [
+          "0,06",
+          "0,6",
+          "14,86",
+          "1,06"
+        ],
+        "a": 0,
+        "e": "|7,46 − 7,4| = 0,06."
+      }
+    ],
+    "6": [
+      {
+        "q": "x² = 6x ni x ga bo‘lib yechish nega xato?",
+        "o": [
+          "Xato emas",
+          "D o‘zgaradi",
+          "Ildizlar ko‘payadi",
+          "x = 0 ildiz yo‘qoladi"
+        ],
+        "a": 3,
+        "e": "Ko‘paytuvchilarga ajratish kerak."
+      },
+      {
+        "q": "x² + 5x + 2 = 0 tenglamaning diskriminanti qancha?",
+        "o": [
+          "−17",
+          "17",
+          "−3",
+          "33"
+        ],
+        "a": 1,
+        "e": "D = 25 − 8."
+      },
+      {
+        "q": "x² − 4x + 3 = 0 tenglamaning ildizlarini toping.",
+        "o": [
+          "−1 va −3",
+          "1 va 3",
+          "4 va 3",
+          "2 va 4"
+        ],
+        "a": 1,
+        "e": "D = 4."
+      },
+      {
+        "q": "x² − 3x = 0 tenglamani yeching.",
+        "o": [
+          "x = 9",
+          "x = 0 yoki x = −3",
+          "x = 3",
+          "x = 0 yoki x = 3"
+        ],
+        "a": 3,
+        "e": "x(x − 3) = 0."
+      },
+      {
+        "q": "x² = 16 tenglamani yeching.",
+        "o": [
+          "x = 4 yoki x = −4",
+          "x = 16 yoki x = −16",
+          "x = 8",
+          "x = 4"
+        ],
+        "a": 0,
+        "e": "x = ±4."
+      },
+      {
+        "q": "2x² − 4x + 4 = 0 tenglamaning diskriminanti qancha?",
+        "o": [
+          "48",
+          "16",
+          "−16",
+          "−36"
+        ],
+        "a": 2,
+        "e": "D = 16 − 32."
+      },
+      {
+        "q": "x² − 7x + 10 = 0 tenglamaning ildizlarini toping.",
+        "o": [
+          "3 va 6",
+          "7 va 10",
+          "2 va 5",
+          "−2 va −5"
+        ],
+        "a": 2,
+        "e": "D = 9."
+      },
+      {
+        "q": "x² − 4x = 0 tenglamani yeching.",
+        "o": [
+          "x = 0 yoki x = 4",
+          "x = 0 yoki x = −4",
+          "x = 16",
+          "x = 4"
+        ],
+        "a": 0,
+        "e": "x(x − 4) = 0."
+      },
+      {
+        "q": "x² = 25 tenglamani yeching.",
+        "o": [
+          "x = 5",
+          "x = 25 yoki x = −25",
+          "x = 10",
+          "x = 5 yoki x = −5"
+        ],
+        "a": 3,
+        "e": "x = ±5."
+      },
+      {
+        "q": "3x² + 3x − 1 = 0 tenglamaning diskriminanti qancha?",
+        "o": [
+          "15",
+          "21",
+          "−21",
+          "−3"
+        ],
+        "a": 1,
+        "e": "D = 9 − -12."
+      }
+    ],
+    "7": [
+      {
+        "q": "x² + px + q = 0 da ildizlar yig‘indisi nimaga teng?",
+        "o": [
+          "q",
+          "−p",
+          "−q",
+          "p"
+        ],
+        "a": 1,
+        "e": "Viyet teoremasi."
+      },
+      {
+        "q": "x² + 3x − 10 = 0 tenglama ildizlarining yig‘indisi qancha?",
+        "o": [
+          "3",
+          "−10",
+          "10",
+          "−3"
+        ],
+        "a": 3,
+        "e": "x₁ + x₂ = −p = −3."
+      },
+      {
+        "q": "x² − 5x + 6 = 0 tenglama ildizlarining ko‘paytmasi qancha?",
+        "o": [
+          "6",
+          "−5",
+          "5",
+          "−6"
+        ],
+        "a": 0,
+        "e": "x₁ · x₂ = q = 6."
+      },
+      {
+        "q": "x⁴ − 5x² + 4 = 0 bikvadrat tenglamaning eng katta ildizi qaysi?",
+        "o": [
+          "1",
+          "5",
+          "2",
+          "4"
+        ],
+        "a": 2,
+        "e": "t = 1 va 4; x = ±1, ±2."
+      },
+      {
+        "q": "To‘g‘ri to‘rtburchak yuzi 24, bo‘yi enidan 2 ta uzun. Eni qancha?",
+        "o": [
+          "6",
+          "12",
+          "4",
+          "3"
+        ],
+        "a": 2,
+        "e": "x(x + 2) = 24, x = 4."
+      },
+      {
+        "q": "x² − 9x + 20 = 0 tenglama ildizlarining yig‘indisi qancha?",
+        "o": [
+          "9",
+          "−20",
+          "20",
+          "−9"
+        ],
+        "a": 0,
+        "e": "x₁ + x₂ = −p = 9."
+      },
+      {
+        "q": "x² + 4x − 21 = 0 tenglama ildizlarining ko‘paytmasi qancha?",
+        "o": [
+          "−4",
+          "4",
+          "21",
+          "−21"
+        ],
+        "a": 3,
+        "e": "x₁ · x₂ = q = −21."
+      },
+      {
+        "q": "x⁴ − 20x² + 64 = 0 bikvadrat tenglamaning eng katta ildizi qaysi?",
+        "o": [
+          "16",
+          "4",
+          "2",
+          "20"
+        ],
+        "a": 1,
+        "e": "t = 4 va 16; x = ±2, ±4."
+      },
+      {
+        "q": "To‘g‘ri to‘rtburchak yuzi 40, bo‘yi enidan 3 ta uzun. Eni qancha?",
+        "o": [
+          "4",
+          "5",
+          "20",
+          "8"
+        ],
+        "a": 1,
+        "e": "x(x + 3) = 40, x = 5."
+      },
+      {
+        "q": "x² + 5x + 6 = 0 tenglama ildizlarining yig‘indisi qancha?",
+        "o": [
+          "6",
+          "−6",
+          "5",
+          "−5"
+        ],
+        "a": 3,
+        "e": "x₁ + x₂ = −p = −5."
+      }
+    ],
+    "8": [
+      {
+        "q": "Medianani topishdan oldin nima qilinadi?",
+        "o": [
+          "Sonlar tartiblanadi",
+          "Sonlar qo‘shiladi",
+          "Eng kattasi olinadi",
+          "Sonlar bo‘linadi"
+        ],
+        "a": 0,
+        "e": "Tartiblamasdan mediana olinmaydi."
+      },
+      {
+        "q": "4, 6, 6, 8 sonlarining o‘rta qiymati qancha?",
+        "o": [
+          "24",
+          "7",
+          "6",
+          "8"
+        ],
+        "a": 2,
+        "e": "Yig‘indi ÷ 4 = 6."
+      },
+      {
+        "q": "2, 8, 5 sonlarining medianasi qancha?",
+        "o": [
+          "7",
+          "6",
+          "5",
+          "8"
+        ],
+        "a": 2,
+        "e": "Tartib: 2, 5, 8."
+      },
+      {
+        "q": "3, 5, 5, 4, 5, 3 to‘plamining modasi qaysi?",
+        "o": [
+          "5",
+          "3",
+          "6",
+          "4"
+        ],
+        "a": 0,
+        "e": "5 eng ko‘p uchraydi."
+      },
+      {
+        "q": "3, 9, 4, 12, 7 to‘plamining ko‘lami qancha?",
+        "o": [
+          "5",
+          "15",
+          "12",
+          "9"
+        ],
+        "a": 3,
+        "e": "Eng katta − eng kichik."
+      },
+      {
+        "q": "0 dan 3 gacha 4 ta raqamdan takrorlamasdan nechta uch xonali son tuziladi?",
+        "o": [
+          "64 ta",
+          "18 ta",
+          "27 ta",
+          "24 ta"
+        ],
+        "a": 1,
+        "e": "Birinchi raqam 0 emas: 3 · 3 · 2."
+      },
+      {
+        "q": "2, 5, 8, 9, 6 sonlarining o‘rta qiymati qancha?",
+        "o": [
+          "9",
+          "6",
+          "7",
+          "30"
+        ],
+        "a": 1,
+        "e": "Yig‘indi ÷ 5 = 6."
+      },
+      {
+        "q": "9, 1, 7, 3 sonlarining medianasi qancha?",
+        "o": [
+          "9",
+          "6",
+          "7",
+          "5"
+        ],
+        "a": 3,
+        "e": "Tartib: 1, 3, 7, 9."
+      },
+      {
+        "q": "2, 7, 7, 1, 2, 7 to‘plamining modasi qaysi?",
+        "o": [
+          "7",
+          "6",
+          "8",
+          "1"
+        ],
+        "a": 0,
+        "e": "7 eng ko‘p uchraydi."
+      },
+      {
+        "q": "5, 12, 8, 17, 13 to‘plamining ko‘lami qancha?",
+        "o": [
+          "17",
+          "22",
+          "12",
+          "5"
+        ],
+        "a": 2,
+        "e": "Eng katta − eng kichik."
+      }
+    ]
+  }
+}
