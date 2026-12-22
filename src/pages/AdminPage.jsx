@@ -316,13 +316,13 @@ function UserRow({ user, onChanged }) {
 }
 
 function MessagesTab({ onChange }) {
-  const [status, setStatus] = useState('new')
+  const [status, setStatus] = useState('all') // javob berilgan/yopilgan xabarlar ham ko'rinib tursin
   const [items, setItems] = useState([])
   const [loading, setLoading] = useState(true)
   const [reloadKey, setReloadKey] = useState(0)
   useEffect(() => {
     let active = true
-    requestJson(`/api/admin/feedback?status=${status}`)
+    requestJson(`/api/admin/feedback?status=${status}&limit=500`)
       .then(result => { if (active) setItems(result.feedback) })
       .catch(() => { if (active) toast.error('Xabarlarni yuklab bo‘lmadi.') })
       .finally(() => { if (active) setLoading(false) })

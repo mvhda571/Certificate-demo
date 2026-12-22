@@ -332,7 +332,7 @@ async function getFeedback(request, sql) {
   const url = new URL(request.url);
   const status = url.searchParams.get('status') || 'new';
   if (status !== 'all' && !FEEDBACK_STATUSES.has(status)) return json(400, { error: 'invalid_feedback_status' });
-  const limit = Math.max(1, pageNumber(url.searchParams.get('limit'), 50, 100));
+  const limit = Math.max(1, pageNumber(url.searchParams.get('limit'), 50, 500));
   const feedback = await sql`
     SELECT
       f.id, f.category, f.message, f.status, f.admin_reply, f.replied_at, f.created_at, f.updated_at,
