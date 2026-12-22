@@ -8,6 +8,16 @@ import { handleContentRequest } from './server/platform/content.mjs'
 import { handlePaymentsRequest } from './server/platform/payments.mjs'
 import { handlePremiumRequest } from './server/platform/premium.mjs'
 import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
+import { SAME_AS } from './src/config/social.js'
+
+// index.html'dagi JSON-LD sameAs havolalarini src/config/social.js dan to'ldiradi (havolalar bir joyda turadi)
+const jsonLdSameAs = () => ({
+  name: 'json-ld-same-as',
+  transformIndexHtml(html) {
+    if (!html.includes('"sameAs":[]')) throw new Error('index.html: JSON-LD "sameAs":[] topilmadi')
+    return html.replace('"sameAs":[]', `"sameAs":${JSON.stringify(SAME_AS)}`)
+  },
+})
 
 const apiRoutes = {
   '/api/tutor': { handle: handleTutorRequest, methods: ['GET', 'POST'] },
@@ -125,6 +135,7 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [
       react(),
+      jsonLdSameAs(),
       apiPlugin(),
       // Ilovani o'rnatish mumkin qiladi va konspekt/flashcard JS bundle'i, statik fayllar hamda avval ko'rilgan
       // rasm/PDF'larni keshlab, internet yo'q joyda ham ochilishini ta'minlaydi. /api/* keshlanmaydi (ochilgan darslar — /api/content/* bundan mustasno).

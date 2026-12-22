@@ -3,10 +3,11 @@ import { subjects } from '../data/curriculum'
 import { SubjectRequestForm } from './SubjectRequestForm'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-import { FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiMenu, FiMessageCircle, FiMic, FiMoon, FiSend, FiSun, FiTarget, FiUserPlus, FiUsers, FiX, FiZap } from 'react-icons/fi'
+import { FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiInstagram, FiMail, FiMenu, FiMessageCircle, FiMic, FiMoon, FiRadio, FiSend, FiSun, FiTarget, FiUser, FiUserPlus, FiUsers, FiX, FiZap } from 'react-icons/fi'
 import { useThemeStore } from '../store/themeStore'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
+import { BOT_URL, SOCIAL_LINKS } from '../config/social'
 
 // Kirishdan oldingi tanishtiruv sahifasi. Tartib: header → hero → qanday ishlaydi → imkoniyatlar (tablar)
 // → raqamlar → kimlar uchun → fanlar → narxlar → FAQ → CTA → footer.
@@ -42,7 +43,9 @@ function StepMock({ index, subjects, t }) {
   </div>
 }
 const YEAR = new Date().getFullYear()
-const BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'certificate_academy_bot'
+const SOCIAL_ICONS = { bot: FiSend, channel: FiRadio, instagram: FiInstagram, admin: FiUser, email: FiMail }
+// mailto yangi oynada ochilsa, ba'zi brauzerlarda bo'sh tab qoladi
+const linkProps = url => url.startsWith('mailto:') ? { href: url } : { href: url, target: '_blank', rel: 'noopener noreferrer' }
 const WRAP = 'mx-auto w-full max-w-[1308px] px-5'
 const H2 = 'text-center text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl'
 const CARD = 'rounded-[32px] border border-white/70 bg-white/70 backdrop-blur dark:border-white/10 dark:bg-slate-900/70'
@@ -293,8 +296,9 @@ export function LandingPage({ onStart, onLogin }) {
             <h2 className="mt-1 text-xl font-semibold tracking-tight sm:text-2xl">{t('landing.telegram.title')}</h2>
             <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">{t('landing.telegram.text')}</p>
             <div className="mt-3 flex flex-wrap gap-2">{list(t, 'landing.telegram.items').map(item => <span key={item} className="rounded-full bg-sky-50 px-3 py-1 text-xs text-sky-800 dark:bg-sky-500/10 dark:text-sky-200">{item}</span>)}</div>
+            <div className="mt-4 flex flex-wrap gap-2">{SOCIAL_LINKS.filter(link => link.id !== 'bot').map(({ id, url, handle }) => { const Icon = SOCIAL_ICONS[id]; return <a key={id} {...linkProps(url)} aria-label={`${t(`landing.social.${id}`)}: ${handle}`} className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-slate-50 dark:border-white/10 dark:text-slate-200 dark:hover:bg-white/5"><Icon className="shrink-0"/><span className="truncate">{t(`landing.social.${id}`)}</span></a> })}</div>
           </div>
-          <a href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer" className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#229ED9] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#1c8cc2] sm:w-auto">{t('landing.telegram.button')} <FiArrowRight/></a>
+          <a href={BOT_URL} target="_blank" rel="noopener noreferrer" aria-label={`${t('landing.social.bot')}: ${SOCIAL_LINKS[0].handle}`} className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#229ED9] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#1c8cc2] sm:w-auto">{t('landing.telegram.button')} <FiArrowRight/></a>
         </Reveal>
       </section>
 
@@ -312,10 +316,10 @@ export function LandingPage({ onStart, onLogin }) {
       <div className={`${WRAP} flex flex-col items-center gap-8 lg:flex-row lg:justify-between`}>
         <a href="#top" aria-label="Certificate Academy" className="grid h-20 w-20 place-items-center rounded-full bg-white"><span className="grid h-12 w-12 place-items-center overflow-hidden rounded-xl bg-slate-950"><BrandLogo className="h-10 w-10"/></span></a>
         <nav className="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm">{navLinks('text-white/80 transition hover:text-white')}</nav>
-        <a href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer" aria-label={`Telegram @${BOT}`} className="grid h-11 w-11 place-items-center rounded-full bg-white/10 transition hover:bg-white/20"><FiSend/></a>
+        <div className="flex flex-wrap justify-center gap-3">{SOCIAL_LINKS.map(({ id, url, handle }) => { const Icon = SOCIAL_ICONS[id]; return <a key={id} {...linkProps(url)} aria-label={`${t(`landing.social.${id}`)}: ${handle}`} title={t(`landing.social.${id}`)} className="grid h-11 w-11 place-items-center rounded-full bg-white/10 transition hover:bg-white/20"><Icon/></a> })}</div>
       </div>
       <div className={`${WRAP} mt-10 space-y-2 text-center text-xs text-white/50`}>
-        <p>{t('landing.contact')}: <a className="text-white/80 hover:underline" href={`https://t.me/${BOT}`} target="_blank" rel="noreferrer">Telegram @{BOT}</a></p>
+        <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2"><span>{t('landing.contact')}:</span>{SOCIAL_LINKS.map(({ id, url, handle }) => { const Icon = SOCIAL_ICONS[id]; return <a key={id} {...linkProps(url)} aria-label={`${t(`landing.social.${id}`)}: ${handle}`} className="inline-flex items-center gap-1.5 text-white/80 hover:underline"><Icon className="shrink-0"/>{t(`landing.social.${id}`)}</a> })}</p>
         <p>Certificate Academy · {t('landing.footer')} · © {YEAR}</p>
       </div>
     </footer>
