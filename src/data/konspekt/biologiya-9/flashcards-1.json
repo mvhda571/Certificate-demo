@@ -1,0 +1,610 @@
+{
+  "1": [
+    [
+      "Tiriklik belgilari",
+      "Hujayraviy tuzilish, moddalar almashinuvi, o‘sish, ko‘payish, irsiyat, ta’sirlanish, o‘z-o‘zini boshqarish."
+    ],
+    [
+      "Belgilar birga",
+      "Tiriklik — hamma belgilarning birga bo‘lishi."
+    ],
+    [
+      "Tuzilish darajalari",
+      "Molekula → hujayra → to‘qima va organ → organizm → populyatsiya-tur → biogeotsenoz → biosfera."
+    ],
+    [
+      "Ochiq tizim",
+      "Organizm muhit bilan modda va energiya almashadi."
+    ],
+    [
+      "Populyatsiya",
+      "Bitta turning birga yashaydigan guruhi."
+    ],
+    [
+      "Biogeotsenoz",
+      "Tirik organizmlar va jonsiz muhit birligi — ekosistema."
+    ],
+    [
+      "Muz sumalagi",
+      "O‘sadi, lekin tirik emas: ko‘paymaydi, modda almashmaydi."
+    ],
+    [
+      "Xato: populyatsiyada bir necha tur",
+      "Populyatsiya — faqat bitta tur."
+    ]
+  ],
+  "2": [
+    [
+      "Virus",
+      "Hujayrasiz hayot shakli: DNK yoki RNK + kapsid."
+    ],
+    [
+      "Kapsid",
+      "Virusning oqsil qobig‘i."
+    ],
+    [
+      "Virus ko‘payishi",
+      "Faqat tirik hujayrada."
+    ],
+    [
+      "Bakteriofag",
+      "Bakteriya virusi."
+    ],
+    [
+      "OIV",
+      "Leykotsitlarni zararlab, immunitetni pasaytiradi."
+    ],
+    [
+      "Prokariot",
+      "Yadro shakllanmagan, DNK halqasimon (nukleoid), ribosoma bor."
+    ],
+    [
+      "Bakteriya ko‘payishi",
+      "Ikkiga bo‘linish: 20 daqiqada bo‘linsa, 2 soatda 2⁶ = 64."
+    ],
+    [
+      "Sianobakteriyalar",
+      "Fotosintez qiluvchi prokariotlar."
+    ],
+    [
+      "Antibiotik va virus",
+      "Antibiotik virusga ta’sir qilmaydi."
+    ]
+  ],
+  "3": [
+    [
+      "O‘simlik hujayrasi",
+      "Qobig‘i sellyuloza, zaxirasi kraxmal, avtotrof."
+    ],
+    [
+      "Zamburug‘ hujayrasi",
+      "Qobig‘i xitin, zaxirasi glikogen, so‘rib oziqlanadi."
+    ],
+    [
+      "Hayvon hujayrasi",
+      "Qobig‘i yo‘q, zaxirasi glikogen, yutib oziqlanadi."
+    ],
+    [
+      "O‘sish",
+      "O‘simlik va zamburug‘ — umr bo‘yi, hayvon — cheklangan."
+    ],
+    [
+      "Mitseliy",
+      "Zamburug‘ tanasi — gif iplaridan."
+    ],
+    [
+      "Mikoriza",
+      "Zamburug‘ va daraxt ildizi hamkorligi."
+    ],
+    [
+      "Lishaynik",
+      "Zamburug‘ + suvo‘t hamkorligi."
+    ],
+    [
+      "Penitsillin",
+      "1928-yil, A. Fleming penitsill mog‘oridan topgan."
+    ],
+    [
+      "Xato: lishaynik — bitta organizm",
+      "U ikki organizm hamkorligi."
+    ]
+  ],
+  "4": [
+    [
+      "R. Guk",
+      "1665-yil, «hujayra» atamasi."
+    ],
+    [
+      "Shleyden va Shvann",
+      "1838–1839, hujayra nazariyasi."
+    ],
+    [
+      "R. Virxov",
+      "«Hujayra hujayradan hosil bo‘ladi»."
+    ],
+    [
+      "Membranasiz organoidlar",
+      "Ribosoma, hujayra markazi."
+    ],
+    [
+      "Bir membranali organoidlar",
+      "Endoplazmatik to‘r, Golji, lizosoma."
+    ],
+    [
+      "Ikki membranali organoidlar",
+      "Mitoxondriya, plastidalar; yadro qobig‘i ham ikki membranali."
+    ],
+    [
+      "Mitoxondriya",
+      "ATF sintezi, ichida kristalar."
+    ],
+    [
+      "Yadrocha",
+      "Ribosoma hosil qiladi."
+    ],
+    [
+      "Plazmoliz",
+      "Tuzli suvda sitoplazma qobiqdan ajraladi; toza suvda — deplazmoliz."
+    ],
+    [
+      "Xromosomalar",
+      "Odamda 46, urug‘lanmagan jinsiy hujayrada 23."
+    ]
+  ],
+  "5": [
+    [
+      "Makroelementlar",
+      "O, C, H, N birga ~98%."
+    ],
+    [
+      "Mikroelementlar",
+      "Fe — gemoglobin, I — tiroksin, Mg — xlorofill, Co — B₁₂, Zn — insulin."
+    ],
+    [
+      "Suv",
+      "Hujayraning ~70–80% i; qutbli, vodorod bog‘li."
+    ],
+    [
+      "Gidrofil va gidrofob",
+      "Suvda eriydi (tuz, shakar) / erimaydi (yog‘)."
+    ],
+    [
+      "Monosaxaridlar",
+      "Glukoza, fruktoza, riboza."
+    ],
+    [
+      "Disaxaridlar",
+      "Saxaroza, laktoza, maltoza."
+    ],
+    [
+      "Polisaxaridlar",
+      "Kraxmal, glikogen, sellyuloza, xitin."
+    ],
+    [
+      "Energiya",
+      "1 g uglevod — 17,6 kJ, 1 g lipid — 38,9 kJ."
+    ],
+    [
+      "Xato: sellyuloza hazm bo‘ladi",
+      "Odamda uni parchalovchi ferment yo‘q."
+    ]
+  ],
+  "6": [
+    [
+      "Aminokislotalar",
+      "20 xil; peptid bog‘ bilan birikadi."
+    ],
+    [
+      "Peptid bog‘",
+      "Har bog‘ hosil bo‘lganda 1 molekula suv ajraladi."
+    ],
+    [
+      "Birlamchi tuzilish",
+      "Aminokislotalar ketma-ketligi."
+    ],
+    [
+      "Ikkilamchi tuzilish",
+      "α-spiral, vodorod bog‘lar."
+    ],
+    [
+      "Uchlamchi va to‘rtlamchi",
+      "Globula / bir necha globula (gemoglobin — 4)."
+    ],
+    [
+      "Denaturatsiya",
+      "Issiqlik, kislotadan tuzilish buzilishi; peptid bog‘lar saqlanadi."
+    ],
+    [
+      "Renaturatsiya",
+      "Birlamchi tuzilish saqlansa, tiklanish."
+    ],
+    [
+      "Vazifalar",
+      "Kollagen — qurilish, amilaza — ferment, gemoglobin — tashish, antitelo — himoya, insulin — gormon."
+    ],
+    [
+      "Oddiy va murakkab oqsil",
+      "Faqat aminokislota / qo‘shimcha qism bor (glikoproteid)."
+    ]
+  ],
+  "7": [
+    [
+      "DNK",
+      "2 zanjir, dezoksiriboza, A T G S; irsiy axborotni saqlaydi."
+    ],
+    [
+      "RNK",
+      "1 zanjir, riboza, A U G S; axborotni ko‘chiradi."
+    ],
+    [
+      "Komplementarlik",
+      "A=T (2 vodorod bog‘), G≡S (3 vodorod bog‘)."
+    ],
+    [
+      "Chargaff qoidasi",
+      "A = T, G = S, A + G = T + S."
+    ],
+    [
+      "DNK modeli",
+      "Uotson va Krik, 1953-yil."
+    ],
+    [
+      "RNK turlari",
+      "i-RNK, t-RNK, r-RNK."
+    ],
+    [
+      "ATF",
+      "Adenin + riboza + 3 fosfat."
+    ],
+    [
+      "ATF energiyasi",
+      "Bitta fosfat uzilsa 40 kJ ajraladi."
+    ],
+    [
+      "Xato: RNKda T",
+      "RNKda T o‘rnida U."
+    ]
+  ],
+  "8": [
+    [
+      "Metabolizm",
+      "Assimilyatsiya + dissimilyatsiya."
+    ],
+    [
+      "Tayyorgarlik bosqichi",
+      "Hazm yo‘li, lizosoma: polimer → monomer, ATF yo‘q."
+    ],
+    [
+      "Glikoliz",
+      "Sitoplazmada: 2 sut kislota, 2 ATF, 200 kJ."
+    ],
+    [
+      "Kislorodli bosqich",
+      "Mitoxondriyada: CO₂, H₂O, 36 ATF, 2600 kJ."
+    ],
+    [
+      "Yig‘indi",
+      "1 glukoza → 38 ATF; jami 2800 kJ, 1520 kJ ATFda."
+    ],
+    [
+      "Spirtli bijg‘ish",
+      "Achitqi: glukoza → 2 spirt + 2CO₂ + 2 ATF."
+    ],
+    [
+      "Muskul achishishi",
+      "Kislorod yetmay, sut kislota to‘planadi."
+    ],
+    [
+      "Glikoliz samarasi",
+      "200 kJ ning 40% i ATFda."
+    ],
+    [
+      "Xato: ATF faqat kislorodli bosqichda",
+      "Glikolizda ham 2 ta."
+    ]
+  ],
+  "9": [
+    [
+      "Yorug‘lik bosqichi",
+      "Tilakoidda: fotoliz, O₂, ATF va NADF·H."
+    ],
+    [
+      "Fotoliz",
+      "Suvning yorug‘likda parchalanishi."
+    ],
+    [
+      "Qorong‘ilik bosqichi",
+      "Stromada: CO₂ → glukoza (Kalvin sikli)."
+    ],
+    [
+      "Fotosintez tenglamasi",
+      "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+    ],
+    [
+      "Tezlikka ta’sir",
+      "Yorug‘lik, CO₂, harorat, suv."
+    ],
+    [
+      "Xemosintez",
+      "Noorganik modda oksidlanishi energiyasi hisobiga."
+    ],
+    [
+      "Xemosintezchilar",
+      "Nitrifikator, oltingugurt, temir bakteriyalari."
+    ],
+    [
+      "S. N. Vinogradskiy",
+      "Xemosintezni ochgan."
+    ],
+    [
+      "Xato: O₂ CO₂ dan ajraladi",
+      "Kislorod suvdan (fotoliz)."
+    ]
+  ],
+  "10": [
+    [
+      "Transkripsiya",
+      "Yadroda: DNK → i-RNK."
+    ],
+    [
+      "Translyatsiya",
+      "Ribosomada: i-RNK → oqsil."
+    ],
+    [
+      "Komplementar ko‘chirish",
+      "A→U, T→A, G→S, S→G."
+    ],
+    [
+      "Triplet (kodon)",
+      "3 nukleotid = 1 aminokislota."
+    ],
+    [
+      "Kodonlar soni",
+      "64: 61 ma’noli, 3 stop."
+    ],
+    [
+      "Kod xossalari",
+      "Tripletli, ko‘p ma’noli, universal, uzluksiz, qoplamaydi."
+    ],
+    [
+      "t-RNK",
+      "«Beda bargi»; antikodoni kodonga mos."
+    ],
+    [
+      "Gen uzunligi",
+      "Nukleotid soni · 0,34 nm."
+    ],
+    [
+      "Xato: kodon DNKda",
+      "Kodon — i-RNKda, antikodon — t-RNKda."
+    ]
+  ],
+  "11": [
+    [
+      "Interfaza",
+      "G₁ → S (DNK ikki hissa ortadi) → G₂."
+    ],
+    [
+      "Profaza",
+      "Yadro qobig‘i eriydi."
+    ],
+    [
+      "Metafaza",
+      "Xromosomalar ekvatorda."
+    ],
+    [
+      "Anafaza",
+      "Xromosomalar qutblarga tarqaladi."
+    ],
+    [
+      "Telofaza",
+      "2 yadro hosil bo‘ladi."
+    ],
+    [
+      "Mitoz",
+      "1 bo‘linish, 2 hujayra, 2n → 2n; tana hujayralari."
+    ],
+    [
+      "Meyoz",
+      "2 bo‘linish, 4 hujayra, 2n → n; jinsiy hujayralar."
+    ],
+    [
+      "Krossingover",
+      "Meyozning profaza I da."
+    ],
+    [
+      "Xato: DNK bo‘linishda ortadi",
+      "Oldin, interfazaning S davrida."
+    ]
+  ],
+  "12": [
+    [
+      "Jinssiz ko‘payish",
+      "Bo‘linish, kurtaklanish, spora, vegetativ; avlod onasiga o‘xshash."
+    ],
+    [
+      "Partenogenez",
+      "Urug‘lanmagan tuxumdan: asalari erkaklari."
+    ],
+    [
+      "Embrional davr",
+      "Zigota → maydalanish → blastula → gastrula → neyrula → organlar."
+    ],
+    [
+      "Ektoderma",
+      "Nerv sistemasi, epidermis, sezgi organlari."
+    ],
+    [
+      "Entoderma",
+      "Ichak epiteliysi, jigar, oshqozonosti bezi, o‘pka."
+    ],
+    [
+      "Mezoderma",
+      "Muskul, suyak, qon, yurak, buyrak."
+    ],
+    [
+      "Postembrional rivojlanish",
+      "To‘g‘ri (odam, qush) va metamorfozli (baqa, kapalak)."
+    ],
+    [
+      "Biogenetik qonun",
+      "Gekkel, Myuller: ontogenez filogenezni qisqacha takrorlaydi."
+    ],
+    [
+      "Egizaklar",
+      "Bitta zigotadan — aynan o‘xshash, ikkitadan — aka-ukadek."
+    ]
+  ],
+  "13": [
+    [
+      "Dominant va retsessiv",
+      "A — ko‘rinadi, a — yashirinadi."
+    ],
+    [
+      "Gomozigota va geterozigota",
+      "AA, aa / Aa."
+    ],
+    [
+      "Genotip va fenotip",
+      "Genlar to‘plami / tashqi ko‘rinish."
+    ],
+    [
+      "1-qonun",
+      "AA × aa → F₁ hammasi Aa."
+    ],
+    [
+      "2-qonun",
+      "Aa × Aa → fenotip 3 : 1, genotip 1 : 2 : 1."
+    ],
+    [
+      "3-qonun",
+      "AaBb × AaBb → 9 : 3 : 3 : 1."
+    ],
+    [
+      "Chala dominantlik",
+      "Aa — oraliq belgi; F₂ da 1 : 2 : 1."
+    ],
+    [
+      "Tahliliy chatishtirish",
+      "Noma’lum × aa."
+    ],
+    [
+      "Xato: 3 : 1 — aniq son",
+      "Bu har bir bola uchun ehtimol."
+    ]
+  ],
+  "14": [
+    [
+      "Komplementar ta’sir",
+      "Ikki dominant gen birga yangi belgi beradi: 9:7, 9:3:3:1."
+    ],
+    [
+      "Epistaz",
+      "Bir gen ikkinchisini bosadi: 13:3, 12:3:1."
+    ],
+    [
+      "Polimeriya",
+      "Bir necha gen bir belgini kuchaytiradi: 15:1."
+    ],
+    [
+      "Pleyotropiya",
+      "Bitta gen bir necha belgiga ta’sir qiladi."
+    ],
+    [
+      "Morgan qonuni",
+      "Bir xromosomadagi genlar birga irsiylanadi."
+    ],
+    [
+      "Morganida",
+      "1% krossingover = 1 morganida."
+    ],
+    [
+      "Jins xromosomalari",
+      "Odam: ♀ XX, ♂ XY; qushlar: ♀ ZW, ♂ ZZ."
+    ],
+    [
+      "X ga birikkan belgilar",
+      "Gemofiliya, daltonizm — erkaklarda ko‘proq."
+    ],
+    [
+      "Xato: gemofiliya otadan o‘g‘ilga",
+      "Ota o‘g‘liga faqat Y beradi."
+    ]
+  ],
+  "15": [
+    [
+      "Modifikatsion o‘zgaruvchanlik",
+      "Genotip o‘zgarmaydi, irsiylanmaydi, ommaviy."
+    ],
+    [
+      "Mutatsion o‘zgaruvchanlik",
+      "Genotip o‘zgaradi, irsiylanadi, tasodifiy."
+    ],
+    [
+      "Reaksiya normasi",
+      "Sut miqdori — keng, yog‘liligi — tor."
+    ],
+    [
+      "Mutatsiya turlari",
+      "Gen, xromosoma, genom."
+    ],
+    [
+      "Xromosoma mutatsiyalari",
+      "Deletsiya, duplikatsiya, inversiya, translokatsiya."
+    ],
+    [
+      "Genom mutatsiyalari",
+      "Poliploidiya (3n, 4n), aneuploidiya (2n ± 1)."
+    ],
+    [
+      "Mutagenlar",
+      "Nurlanish, kimyoviy moddalar, viruslar."
+    ],
+    [
+      "Odam genetikasi usullari",
+      "Genealogik, egizaklar, sitogenetik, biokimyoviy."
+    ],
+    [
+      "Xromosoma kasalliklari",
+      "Daun — 47 (21-juft 3 ta), Terner — 45 (X0), Klaynfelter — 47 (XXY)."
+    ]
+  ],
+  "16": [
+    [
+      "Seleksiya",
+      "Yangi nav, zot, shtamm yaratish."
+    ],
+    [
+      "Nav, zot, shtamm",
+      "O‘simlik / hayvon / mikroorganizm."
+    ],
+    [
+      "Vavilov markazlari",
+      "Janubiy Amerika — kartoshka, Efiopiya — kofe, Markaziy Amerika — makkajo‘xori."
+    ],
+    [
+      "Gomologik qatorlar qonuni",
+      "Yaqin turlarda o‘xshash o‘zgarishlar uchraydi."
+    ],
+    [
+      "Seleksiya usullari",
+      "Tanlash, duragaylash, poliploidiya, sun’iy mutagenez."
+    ],
+    [
+      "Geterozis",
+      "F₁ duragay ota-onasidan kuchli; keyin so‘nadi."
+    ],
+    [
+      "Biotexnologiya",
+      "Gen muhandisligi, hujayra kulturasi, mikrobiologik sintez."
+    ],
+    [
+      "Xachir",
+      "Ot va eshak duragayi: kuchli, nasl bermaydi."
+    ],
+    [
+      "O‘zbekistonda",
+      "G‘o‘za seleksiyasi, qorako‘l qo‘ylari."
+    ]
+  ]
+}

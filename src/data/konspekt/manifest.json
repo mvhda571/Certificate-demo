@@ -1319,6 +1319,107 @@
     }
    ]
   },
+  "biologiya-9": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Tiriklikning xossalari va tuzilish darajalari",
+     "section": "I bo‘lim. Organik olam",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Viruslar va prokariotlar",
+     "section": "I bo‘lim. Organik olam",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Eukariotlar xilma-xilligi: o‘simlik, zamburug‘, hayvon",
+     "section": "I bo‘lim. Organik olam",
+     "cards": 9
+    },
+    {
+     "id": 4,
+     "title": "Hujayra nazariyasi va organoidlar",
+     "section": "II bo‘lim. Sitologiya",
+     "cards": 10
+    },
+    {
+     "id": 5,
+     "title": "Hujayraning kimyoviy tarkibi: suv, tuzlar, uglevod va lipidlar",
+     "section": "III bo‘lim. Kimyoviy asoslar",
+     "cards": 9
+    },
+    {
+     "id": 6,
+     "title": "Oqsillar",
+     "section": "III bo‘lim. Kimyoviy asoslar",
+     "cards": 9
+    },
+    {
+     "id": 7,
+     "title": "Nuklein kislotalar va ATF",
+     "section": "III bo‘lim. Kimyoviy asoslar",
+     "cards": 9
+    },
+    {
+     "id": 8,
+     "title": "Energiya almashinuvi",
+     "section": "IV bo‘lim. Metabolizm",
+     "cards": 9
+    },
+    {
+     "id": 9,
+     "title": "Fotosintez va xemosintez",
+     "section": "IV bo‘lim. Metabolizm",
+     "cards": 9
+    },
+    {
+     "id": 10,
+     "title": "Oqsil biosintezi (plastik almashinuv)",
+     "section": "IV bo‘lim. Metabolizm",
+     "cards": 9
+    },
+    {
+     "id": 11,
+     "title": "Mitoz va meyoz",
+     "section": "V bo‘lim. Ontogenez",
+     "cards": 9
+    },
+    {
+     "id": 12,
+     "title": "Ko‘payish va individual rivojlanish",
+     "section": "V bo‘lim. Ontogenez",
+     "cards": 9
+    },
+    {
+     "id": 13,
+     "title": "Mendel qonunlari",
+     "section": "VI bo‘lim. Genetika asoslari",
+     "cards": 9
+    },
+    {
+     "id": 14,
+     "title": "Noallel genlar, birikkan irsiylanish va jins genetikasi",
+     "section": "VI bo‘lim. Genetika asoslari",
+     "cards": 9
+    },
+    {
+     "id": 15,
+     "title": "O‘zgaruvchanlik va odam genetikasi",
+     "section": "VI bo‘lim. Genetika asoslari",
+     "cards": 9
+    },
+    {
+     "id": 16,
+     "title": "Seleksiya va biotexnologiya asoslari",
+     "section": "VII bo‘lim. Seleksiya",
+     "cards": 9
+    }
+   ]
+  },
   "fizika-10": {
    "langs": [],
    "topics": [

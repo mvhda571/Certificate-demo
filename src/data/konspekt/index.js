@@ -117,6 +117,9 @@ export const konspektCourses = {
   'biologiya-8': { key: 'biologiya-8', dir: 'biologiya-8', grade: '8', subject: 'biologiya', title: 'Biologiya', period: 'Odam organizmi: tuzilishi, boshqarilishi, sistemalari va rivojlanishi', midterm: 7,
     ru: { title: 'Биология', period: 'Организм человека: строение, регуляция, системы и развитие' },
     en: { title: 'Biology', period: 'The Human Body: Structure, Regulation, Systems and Development' } },
+  'biologiya-9': { key: 'biologiya-9', dir: 'biologiya-9', grade: '9', subject: 'biologiya', title: 'Biologiya', period: 'Umumiy biologiya: hujayra, metabolizm, genetika va seleksiya', midterm: 8,
+    ru: { title: 'Биология', period: 'Общая биология: клетка, метаболизм, генетика и селекция' },
+    en: { title: 'Biology', period: 'General Biology: Cell, Metabolism, Genetics and Breeding' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
