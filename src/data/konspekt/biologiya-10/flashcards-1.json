@@ -1,0 +1,546 @@
+{
+  "1": [
+    [
+      "Makroelementlar",
+      "C, O, H, N — 98%; P, Ca, Na, K, Cl, Mg, Fe, S — ~1,9%."
+    ],
+    [
+      "Mikroelementlar",
+      "I, Zn, Cu, F, Co — juda oz miqdorda."
+    ],
+    [
+      "Suv xossalari",
+      "Qutbli, vodorod bog‘li: yuqori issiqlik sig‘imi, sirt tarangligi, yaxshi erituvchi."
+    ],
+    [
+      "Pentozalar",
+      "Riboza, dezoksiriboza."
+    ],
+    [
+      "Geksozalar",
+      "Glukoza, fruktoza, galaktoza."
+    ],
+    [
+      "Disaxaridlar",
+      "Saxaroza = glukoza + fruktoza, laktoza = glukoza + galaktoza, maltoza = 2 glukoza."
+    ],
+    [
+      "Polisaxaridlar",
+      "Kraxmal, glikogen — zaxira; sellyuloza, xitin — tayanch."
+    ],
+    [
+      "Lipidlar",
+      "Yog‘ (triglitserid), fosfolipid, steroid, mum."
+    ],
+    [
+      "Fosfolipid qo‘sh qavati",
+      "Bosh suvni sevadi, dum qochadi — membrana asosi."
+    ],
+    [
+      "Xolesterin",
+      "Membrana va gormonlar uchun zarur, ortiqchasi zararli."
+    ]
+  ],
+  "2": [
+    [
+      "Peptid bog‘lar",
+      "Aminokislotalar − 1 (bir zanjirda)."
+    ],
+    [
+      "Chargaff",
+      "A = T, G = S; A + G = 50%."
+    ],
+    [
+      "Vodorod bog‘lar",
+      "2A + 3G."
+    ],
+    [
+      "Spiral aylanasi",
+      "10 juft nukleotid, 3,4 nm."
+    ],
+    [
+      "Nukleotidlar orasi",
+      "0,34 nm."
+    ],
+    [
+      "Fosfodiefir bog‘lar",
+      "Bir zanjirda nukleotidlar − 1."
+    ],
+    [
+      "RNK ulushi",
+      "r-RNK ~80%, t-RNK ~15%, i-RNK ~3–5%."
+    ],
+    [
+      "DNK uzunligi",
+      "Juftlar soni · 0,34 nm."
+    ],
+    [
+      "Xato: hamma nukleotidni olish",
+      "Uzunlikda juftlar soni olinadi."
+    ]
+  ],
+  "3": [
+    [
+      "Suyuq-mozaik model",
+      "Fosfolipid qo‘sh qavat + oqsillar."
+    ],
+    [
+      "Diffuziya",
+      "Energiya kerak emas: O₂, CO₂."
+    ],
+    [
+      "Osmos",
+      "Suvning membranadan tuz ko‘p tomonga o‘tishi."
+    ],
+    [
+      "Yengillashgan diffuziya",
+      "Oqsil orqali, energiyasiz: glukoza."
+    ],
+    [
+      "Faol tashish",
+      "ATF kerak: Na⁺/K⁺ nasosi."
+    ],
+    [
+      "Endotsitoz",
+      "Fagotsitoz (qattiq), pinotsitoz (suyuq)."
+    ],
+    [
+      "Prokariot",
+      "70S ribosoma, halqali DNK, plazmida, mezosoma."
+    ],
+    [
+      "Eukariot",
+      "80S ribosoma, chiziqli DNK + giston."
+    ],
+    [
+      "Fiziologik eritma",
+      "0,9% NaCl — izotonik."
+    ],
+    [
+      "Mitoxondriya va xloroplast",
+      "O‘z DNKsi va ribosomasi bor."
+    ]
+  ],
+  "4": [
+    [
+      "Asos",
+      "180 g (1 mol) glukoza → 38 ATF."
+    ],
+    [
+      "Glikoliz",
+      "2 ATF; 200 kJ, 80 kJ ATFda, 120 kJ issiqlik."
+    ],
+    [
+      "Kislorodli bosqich",
+      "36 ATF; 2600 kJ, 1440 kJ ATFda, 1160 kJ issiqlik."
+    ],
+    [
+      "Jami",
+      "2800 kJ: 1520 kJ ATFda, 1280 kJ issiqlik."
+    ],
+    [
+      "1 mol ATF",
+      "40 kJ."
+    ],
+    [
+      "Gazlar",
+      "6 mol O₂ sarflanadi, 6 mol CO₂ ajraladi."
+    ],
+    [
+      "Suv",
+      "44 mol: 38 tasi ATF sintezidan, 6 tasi oksidlanishdan."
+    ],
+    [
+      "Chala parchalanish",
+      "Glikolizgacha — faqat 2 ATF."
+    ],
+    [
+      "Xato: chala glukozani 38 ga ko‘paytirish",
+      "Uni 2 ga ko‘paytiriladi."
+    ]
+  ],
+  "5": [
+    [
+      "Markaziy qoida",
+      "DNK → RNK → oqsil."
+    ],
+    [
+      "Reduplikatsiya",
+      "Yarim konservativ; ferment — DNK-polimeraza."
+    ],
+    [
+      "Transkripsiya",
+      "RNK-polimeraza; eukariotda splaysing."
+    ],
+    [
+      "Splaysing",
+      "Intronlar kesiladi, ekzonlar ulanadi."
+    ],
+    [
+      "Initsiatsiya",
+      "AUG kodoni, metionin."
+    ],
+    [
+      "Terminatsiya",
+      "UAA, UAG, UGA."
+    ],
+    [
+      "Polisoma",
+      "Bitta i-RNKda bir necha ribosoma."
+    ],
+    [
+      "Gen",
+      "Bitta oqsil yoki RNKni belgilovchi DNK qismi."
+    ],
+    [
+      "Hisob",
+      "1 aminokislota ≈ 110, 1 nukleotid ≈ 345 massa birligi."
+    ],
+    [
+      "Xato: yangi DNKning ikkala zanjiri yangi",
+      "Bittasi eski, bittasi yangi."
+    ]
+  ],
+  "6": [
+    [
+      "n va c",
+      "n — xromosomalar to‘plami, c — DNK miqdori."
+    ],
+    [
+      "Interfaza G₁",
+      "2n2c."
+    ],
+    [
+      "G₂, profaza, metafaza (mitoz)",
+      "2n4c."
+    ],
+    [
+      "Mitoz anafazasi",
+      "4n4c."
+    ],
+    [
+      "Mitoz telofazasi",
+      "Har yadroda 2n2c."
+    ],
+    [
+      "Meyoz I",
+      "Reduksion: gomologik xromosomalar ajraladi; telofaza I — 1n2c."
+    ],
+    [
+      "Meyoz II",
+      "Ekvatsion: xromatidalar ajraladi; telofaza II — 1n1c."
+    ],
+    [
+      "Profaza I",
+      "Konyugatsiya va krossingover."
+    ],
+    [
+      "Kombinatsiyalar",
+      "2ⁿ: odamda 2²³ ≈ 8,4 million."
+    ]
+  ],
+  "7": [
+    [
+      "Gametogenez davrlari",
+      "Ko‘payish (mitoz) → o‘sish → yetilish (meyoz) → shakllanish."
+    ],
+    [
+      "Shakllanish davri",
+      "Faqat spermatogenezda."
+    ],
+    [
+      "Spermatogenez",
+      "1 hujayradan 4 spermatozoid."
+    ],
+    [
+      "Ovogenez",
+      "1 hujayradan 1 tuxum + 3 yo‘naltiruvchi tanacha."
+    ],
+    [
+      "Urug‘lanish",
+      "Tashqi (baliq, baqa), ichki (sudralib yuruvchi, qush, sutemizuvchi)."
+    ],
+    [
+      "Nasl gallanishi",
+      "Gametofit (n) va sporofit (2n)."
+    ],
+    [
+      "Ustun nasl",
+      "Yo‘sinda — gametofit; qirqquloq va urug‘lilarda — sporofit."
+    ],
+    [
+      "Murtak xaltasi",
+      "7 hujayra, 8 yadro — gametofit."
+    ],
+    [
+      "Endosperm",
+      "3n."
+    ]
+  ],
+  "8": [
+    [
+      "To‘liq dominantlik",
+      "Aa da A belgisi ko‘rinadi: no‘xat rangi."
+    ],
+    [
+      "Chala dominantlik",
+      "Aa — oraliq: pushti namozshomgul."
+    ],
+    [
+      "Kodominantlik",
+      "Ikkalasi ham ko‘rinadi: IV qon guruhi."
+    ],
+    [
+      "Qon guruhlari",
+      "I — ii, II — IᴬIᴬ/Iᴬi, III — IᴮIᴮ/Iᴮi, IV — IᴬIᴮ."
+    ],
+    [
+      "Ko‘p allellik",
+      "Genning ikkitadan ko‘p varianti: Iᴬ, Iᴮ, i."
+    ],
+    [
+      "Pleyotropiya",
+      "Bir gen — ko‘p belgi: o‘roqsimon hujayrali kamqonlik."
+    ],
+    [
+      "Letal gen",
+      "Aa × Aa → 2 : 1 (AA nobud)."
+    ],
+    [
+      "Qorako‘l sheroz",
+      "Aa: 2 kulrang : 1 qora."
+    ],
+    [
+      "Farq",
+      "Oraliq — aralash bo‘yoq; kodominant — ikki xil dog‘."
+    ]
+  ],
+  "9": [
+    [
+      "Erkakda bitta X",
+      "Nuqsonni yashiruvchi ikkinchi nusxa yo‘q."
+    ],
+    [
+      "XX–XY",
+      "Odam, drozofila."
+    ],
+    [
+      "ZW–ZZ",
+      "Qush, kapalak: urg‘ochi geterogametali."
+    ],
+    [
+      "XX–X0",
+      "Chigirtka."
+    ],
+    [
+      "X ga birikkan retsessiv",
+      "Gemofiliya (h), daltonizm (d)."
+    ],
+    [
+      "Y ga birikkan",
+      "Faqat otadan o‘g‘ilga."
+    ],
+    [
+      "Qiz kasal bo‘lishi uchun",
+      "Ota kasal, ona kamida tashuvchi."
+    ],
+    [
+      "Daltonik ota × sog‘lom ona",
+      "Qizlar tashuvchi, o‘g‘illar sog‘lom."
+    ],
+    [
+      "Tashuvchi ona × sog‘lom ota",
+      "Bolalarda 25%, o‘g‘illarda 50%."
+    ]
+  ],
+  "10": [
+    [
+      "Modifikatsion",
+      "Irsiylanmaydi, reaksiya normasi doirasida."
+    ],
+    [
+      "Variatsion qator",
+      "O‘rtacha qiymat eng ko‘p uchraydi."
+    ],
+    [
+      "O‘rtacha qiymat",
+      "M = Σ(v · p) / n."
+    ],
+    [
+      "Kombinativ",
+      "Krossingover, mustaqil tarqalish, tasodifiy urug‘lanish."
+    ],
+    [
+      "Gen mutatsiyasi",
+      "Almashinish, tushib qolish, qo‘shilish."
+    ],
+    [
+      "Xromosoma mutatsiyasi",
+      "Deletsiya, duplikatsiya, inversiya (180°), translokatsiya."
+    ],
+    [
+      "Genom mutatsiyasi",
+      "Poliploidiya; monosomiya (2n − 1), trisomiya (2n + 1)."
+    ],
+    [
+      "Somatik va generativ",
+      "Jinsiy yo‘l bilan o‘tmaydi / o‘tadi."
+    ],
+    [
+      "Mutatsiya foydasi",
+      "Ko‘pi zararli yoki befarq, ba’zisi foydali."
+    ]
+  ],
+  "11": [
+    [
+      "Gen muhandisligi",
+      "«Qirqib qo‘yish»: restriktaza — qaychi, ligaza — yelim, plazmida — tashuvchi."
+    ],
+    [
+      "Bosqichlar",
+      "Genni ajratish → vektorga ulash → hujayraga kiritish → ko‘paytirish va tanlash."
+    ],
+    [
+      "Restriktaza",
+      "DNKni maxsus ketma-ketlikda kesadi."
+    ],
+    [
+      "Uchlar",
+      "Yopishqoq (EcoRI) yoki to‘mtoq (HpaI)."
+    ],
+    [
+      "Rekombinant DNK",
+      "Turli manbadan ulangan DNK."
+    ],
+    [
+      "GMO",
+      "Begona geni bor transgen organizm."
+    ],
+    [
+      "Hujayra muhandisligi",
+      "Hujayra kulturasi, gibridoma, klonlash."
+    ],
+    [
+      "Insulin",
+      "Odam geni kiritilgan bakteriya ishlab chiqaradi."
+    ],
+    [
+      "Doli qo‘yi",
+      "1996, tana hujayrasi yadrosidan klonlangan."
+    ]
+  ],
+  "12": [
+    [
+      "Ekosistema",
+      "Biotop (jonsiz muhit) + biotsenoz (tirik jamoa)."
+    ],
+    [
+      "Produtsent",
+      "Avtotrof: organik modda yaratadi."
+    ],
+    [
+      "Konsument",
+      "I, II, III tartibli iste’molchi."
+    ],
+    [
+      "Redutsent",
+      "Bakteriya, zamburug‘: qoldiqni parchalaydi."
+    ],
+    [
+      "Omillar",
+      "Abiotik, biotik, antropogen."
+    ],
+    [
+      "Cheklovchi omil",
+      "Me’yordan eng ko‘p og‘gani (Libix)."
+    ],
+    [
+      "10% qoidasi",
+      "Keyingi bo‘g‘inga energiyaning ~10% i o‘tadi."
+    ],
+    [
+      "Zanjir turlari",
+      "Yaylov — o‘simlikdan, detrit — o‘lik qoldiqdan."
+    ],
+    [
+      "Strelka",
+      "Yeyuvchiga qaraydi."
+    ]
+  ],
+  "13": [
+    [
+      "Evolutsiya birligi",
+      "Populyatsiya."
+    ],
+    [
+      "Omillar",
+      "Irsiy o‘zgaruvchanlik, populyatsiya to‘lqinlari, dreyf, alohidalanish, kurash, tanlanish."
+    ],
+    [
+      "Tabiiy tanlanish",
+      "Yagona yo‘naltiruvchi omil."
+    ],
+    [
+      "Genlar dreyfi",
+      "Kichik guruhda tasodifiy o‘zgarish."
+    ],
+    [
+      "Hardi–Vaynberg",
+      "p + q = 1; p² + 2pq + q² = 1."
+    ],
+    [
+      "Genotiplar",
+      "p² — AA, 2pq — Aa, q² — aa."
+    ],
+    [
+      "Shartlar",
+      "Katta populyatsiya, erkin chatishish, mutatsiya, migratsiya, tanlanish yo‘q."
+    ],
+    [
+      "Hisob tartibi",
+      "Avval q² dan ildiz olinadi."
+    ],
+    [
+      "Albinizm 1 : 10 000",
+      "q = 0,01; tashuvchilar ≈ 2%."
+    ]
+  ],
+  "14": [
+    [
+      "Harakatlantiruvchi tanlanish",
+      "O‘rtacha belgi siljiydi."
+    ],
+    [
+      "Stabillashtiruvchi tanlanish",
+      "O‘rtacha saqlanadi."
+    ],
+    [
+      "Dizruptiv tanlanish",
+      "Ikki chekka qoladi."
+    ],
+    [
+      "Moslanishlar",
+      "Himoya rangi, ogohlantiruvchi rang, mimikriya."
+    ],
+    [
+      "Moslanish nisbiyligi",
+      "Muhit o‘zgarsa, foydasi yo‘qoladi."
+    ],
+    [
+      "Tur mezonlari",
+      "Morfologik, fiziologik, genetik, ekologik, geografik, biokimyoviy."
+    ],
+    [
+      "Allopatrik tur hosil bo‘lishi",
+      "Geografik to‘siq orqali."
+    ],
+    [
+      "Simpatrik tur hosil bo‘lishi",
+      "Bir hududda: poliploidiya, ekologik ajralish."
+    ],
+    [
+      "Divergensiya va konvergensiya",
+      "Gomologik / analogik organlar."
+    ]
+  ]
+}

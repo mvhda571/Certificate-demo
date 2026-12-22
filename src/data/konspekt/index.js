@@ -107,6 +107,25 @@ export const konspektCourses = {
   'fizika-11': { key: 'fizika-11', dir: 'fizika-11', grade: '11', subject: 'fizika', title: 'Fizika', period: 'Magnetizm, to‘lqinlar, optika, kvant, atom va yadro fizikasi', midterm: 4,
     ru: { title: 'Физика', period: 'Магнетизм, волны, оптика, квантовая, атомная и ядерная физика' },
     en: { title: 'Physics', period: 'Magnetism, Waves, Optics, Quantum, Atomic and Nuclear Physics' } },
+  // Biologiya: kalitlar papka nomi bilan bir xil ('biologiya-6'), boshqa fanlar bilan kesishmaydi.
+  'biologiya-6': { key: 'biologiya-6', dir: 'biologiya-6', grade: '6', subject: 'biologiya', title: 'Biologiya', period: 'O‘simliklar: organlar, fotosintez, ko‘payish, sistematika va oilalar', midterm: 6,
+    ru: { title: 'Биология', period: 'Растения: органы, фотосинтез, размножение, систематика и семейства' },
+    en: { title: 'Biology', period: 'Plants: Organs, Photosynthesis, Reproduction, Classification and Families' } },
+  'biologiya-7': { key: 'biologiya-7', dir: 'biologiya-7', grade: '7', subject: 'biologiya', title: 'Biologiya', period: 'Tirik organizmlar xilma-xilligi, tuzilishi va hayotiy jarayonlari', midterm: 18,
+    ru: { title: 'Биология', period: 'Разнообразие, строение и жизненные процессы живых организмов' },
+    en: { title: 'Biology', period: 'Diversity, Structure and Life Processes of Living Organisms' } },
+  'biologiya-8': { key: 'biologiya-8', dir: 'biologiya-8', grade: '8', subject: 'biologiya', title: 'Biologiya', period: 'Odam organizmi: tuzilishi, boshqarilishi, sistemalari va rivojlanishi', midterm: 7,
+    ru: { title: 'Биология', period: 'Организм человека: строение, регуляция, системы и развитие' },
+    en: { title: 'Biology', period: 'The Human Body: Structure, Regulation, Systems and Development' } },
+  'biologiya-9': { key: 'biologiya-9', dir: 'biologiya-9', grade: '9', subject: 'biologiya', title: 'Biologiya', period: 'Umumiy biologiya: hujayra, metabolizm, genetika va seleksiya', midterm: 8,
+    ru: { title: 'Биология', period: 'Общая биология: клетка, метаболизм, генетика и селекция' },
+    en: { title: 'Biology', period: 'General Biology: Cell, Metabolism, Genetics and Breeding' } },
+  'biologiya-10': { key: 'biologiya-10', dir: 'biologiya-10', grade: '10', subject: 'biologiya', title: 'Biologiya', period: 'Molekulyar biologiya, genetika, ekologiya va evolutsiya masalalari', midterm: 7,
+    ru: { title: 'Биология', period: 'Молекулярная биология, генетика, экология и эволюция: задачи' },
+    en: { title: 'Biology', period: 'Molecular Biology, Genetics, Ecology and Evolution: Problems' } },
+  'biologiya-11': { key: 'biologiya-11', dir: 'biologiya-11', grade: '11', subject: 'biologiya', title: 'Biologiya', period: 'Ekologiya, biosfera va organik olam evolutsiyasi', midterm: 7,
+    ru: { title: 'Биология', period: 'Экология, биосфера и эволюция органического мира' },
+    en: { title: 'Biology', period: 'Ecology, the Biosphere and the Evolution of Life' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

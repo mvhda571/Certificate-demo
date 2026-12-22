@@ -1,0 +1,1796 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Tirik tabiatning eng yuqori tuzilish darajasi qaysi?",
+        "o": [
+          "Populyatsiya-tur",
+          "Organizm",
+          "Biosfera",
+          "Biogeotsenoz"
+        ],
+        "a": 2,
+        "e": "Molekuladan biosferagacha."
+      },
+      {
+        "q": "Organizmdan keyingi tuzilish darajasi qaysi?",
+        "o": [
+          "Populyatsiya-tur",
+          "Biogeotsenoz",
+          "To‘qima",
+          "Hujayra"
+        ],
+        "a": 0,
+        "e": "Organizm → populyatsiya-tur."
+      },
+      {
+        "q": "Ko‘ldagi hamma zog‘ora baliqlar nimani tashkil etadi?",
+        "o": [
+          "Organlar sistemasi",
+          "Biosfera",
+          "Biogeotsenoz",
+          "Populyatsiya"
+        ],
+        "a": 3,
+        "e": "Bitta turning guruhi."
+      },
+      {
+        "q": "Ko‘l o‘simligi, suvi va mikroblari bilan birga nima?",
+        "o": [
+          "Organizm",
+          "Biogeotsenoz",
+          "Hujayra",
+          "Populyatsiya"
+        ],
+        "a": 1,
+        "e": "Biogeotsenoz — ekosistema."
+      },
+      {
+        "q": "Organizmning «ochiq tizim» ekani nimani bildiradi?",
+        "o": [
+          "Muhitdan butunlay ajralgan",
+          "Muhit bilan modda va energiya almashadi",
+          "Faqat energiya oladi",
+          "Faqat modda chiqaradi"
+        ],
+        "a": 1,
+        "e": "Tirik organizm — ochiq tizim."
+      },
+      {
+        "q": "O‘sayotgan muz sumalagi nega tirik emas?",
+        "o": [
+          "Harakatlanmaydi",
+          "Juda sovuq",
+          "Umuman o‘smaydi",
+          "Ko‘paymaydi va modda almashtirmaydi"
+        ],
+        "a": 3,
+        "e": "U faqat tashqaridan qo‘shiladi."
+      },
+      {
+        "q": "Qaysi biri tiriklik belgisi emas?",
+        "o": [
+          "Kristall shakli",
+          "Irsiyat",
+          "Ta’sirlanish",
+          "Ko‘payish"
+        ],
+        "a": 0,
+        "e": "Kristall ham o‘sadi, lekin tirik emas."
+      },
+      {
+        "q": "Konspektdagi tuzilish darajalari nechta?",
+        "o": [
+          "5",
+          "6",
+          "7",
+          "9"
+        ],
+        "a": 2,
+        "e": "Molekula, hujayra, to‘qima-organ, organizm, populyatsiya-tur, biogeotsenoz, biosfera."
+      },
+      {
+        "q": "Populyatsiyaning to‘g‘ri ta’rifi qaysi?",
+        "o": [
+          "Tirik va jonsiz muhit birligi",
+          "Faqat o‘simliklar guruhi",
+          "Bitta turning birga yashaydigan guruhi",
+          "Bir necha turning guruhi"
+        ],
+        "a": 2,
+        "e": "Bir necha tur — biogeotsenoz."
+      },
+      {
+        "q": "Tiriklikni nima bildiradi?",
+        "o": [
+          "Barcha belgilarning birga bo‘lishi",
+          "Faqat o‘sish",
+          "Faqat ko‘payish",
+          "Faqat harakatlanish"
+        ],
+        "a": 0,
+        "e": "Robot harakatlanadi, lekin tirik emas."
+      }
+    ],
+    "2": [
+      {
+        "q": "Virusning oqsil qobig‘i qanday ataladi?",
+        "o": [
+          "Membrana",
+          "Hujayra devori",
+          "Nukleoid",
+          "Kapsid"
+        ],
+        "a": 3,
+        "e": "Virus = nuklein kislota + kapsid."
+      },
+      {
+        "q": "Bakteriya virusi qanday ataladi?",
+        "o": [
+          "Penitsill",
+          "Bakteriofag",
+          "Gripp virusi",
+          "OIV"
+        ],
+        "a": 1,
+        "e": "Bakteriofag bakteriyani zararlaydi."
+      },
+      {
+        "q": "OIV qaysi hujayralarni zararlaydi?",
+        "o": [
+          "Neyronlarni",
+          "Leykotsitlarni",
+          "Trombotsitlarni",
+          "Eritrotsitlarni"
+        ],
+        "a": 1,
+        "e": "Immunitet pasayadi."
+      },
+      {
+        "q": "Prokariot DNKsi qanday?",
+        "o": [
+          "Yadro ichida",
+          "Mitoxondriyada",
+          "Umuman yo‘q",
+          "Halqasimon, nukleoidda"
+        ],
+        "a": 3,
+        "e": "Yadro shakllanmagan."
+      },
+      {
+        "q": "Prokariotda qaysi organoid bor?",
+        "o": [
+          "Ribosoma",
+          "Lizosoma",
+          "Golji majmuasi",
+          "Mitoxondriya"
+        ],
+        "a": 0,
+        "e": "Membranali organoidlar yo‘q."
+      },
+      {
+        "q": "Gripp nega antibiotik bilan davolanmaydi?",
+        "o": [
+          "Virus o‘lik",
+          "Antibiotik virusni ko‘paytiradi",
+          "Virusda qobiq va ribosoma yo‘q",
+          "Virus juda katta"
+        ],
+        "a": 2,
+        "e": "Antibiotik bakteriyaga ta’sir qiladi."
+      },
+      {
+        "q": "Bakteriya har 20 daqiqada bo‘linsa, 2 soatda necha marta bo‘linadi?",
+        "o": [
+          "3",
+          "12",
+          "6",
+          "4"
+        ],
+        "a": 2,
+        "e": "120 : 20 = 6."
+      },
+      {
+        "q": "Bakteriya har 20 daqiqada bo‘linsa, 1 ta bakteriyadan 2 soatda nechta hosil bo‘ladi?",
+        "o": [
+          "64",
+          "128",
+          "32",
+          "12"
+        ],
+        "a": 0,
+        "e": "2⁶ = 64."
+      },
+      {
+        "q": "Bakteriya har 30 daqiqada bo‘linsa, 1 ta bakteriyadan 2 soatda nechta hosil bo‘ladi?",
+        "o": [
+          "4",
+          "32",
+          "8",
+          "16"
+        ],
+        "a": 3,
+        "e": "4 bo‘linish: 2⁴ = 16."
+      },
+      {
+        "q": "Sianobakteriya nega o‘simlik emas?",
+        "o": [
+          "Yashil emas",
+          "Yadrosi yo‘q",
+          "Fotosintez qilmaydi",
+          "Ko‘p hujayrali"
+        ],
+        "a": 1,
+        "e": "U prokariot."
+      }
+    ],
+    "3": [
+      {
+        "q": "Zamburug‘ hujayra qobig‘i nimadan iborat?",
+        "o": [
+          "Kraxmal",
+          "Xitin",
+          "Qobig‘i yo‘q",
+          "Sellyuloza"
+        ],
+        "a": 1,
+        "e": "O‘simlikda — sellyuloza."
+      },
+      {
+        "q": "O‘simlikning zaxira moddasi qaysi?",
+        "o": [
+          "Xitin",
+          "Sellyuloza",
+          "Glikogen",
+          "Kraxmal"
+        ],
+        "a": 3,
+        "e": "Zamburug‘ va hayvonda — glikogen."
+      },
+      {
+        "q": "Hayvon hujayrasining qobig‘i qanday?",
+        "o": [
+          "Qobig‘i yo‘q",
+          "Sellyulozali",
+          "Xitinli",
+          "Kraxmalli"
+        ],
+        "a": 0,
+        "e": "Hayvon hujayrasida qobiq yo‘q."
+      },
+      {
+        "q": "O‘sishi cheklangan organizmlar qaysi?",
+        "o": [
+          "Lishayniklar",
+          "Zamburug‘lar",
+          "Hayvonlar",
+          "O‘simliklar"
+        ],
+        "a": 2,
+        "e": "O‘simlik va zamburug‘ umr bo‘yi o‘sadi."
+      },
+      {
+        "q": "Lishaynik qanday tuzilgan?",
+        "o": [
+          "Bakteriya + virus",
+          "Ikki xil suvo‘t",
+          "Zamburug‘ + suvo‘t",
+          "Zamburug‘ + daraxt ildizi"
+        ],
+        "a": 2,
+        "e": "Ikki organizm hamkorligi."
+      },
+      {
+        "q": "Mikoriza nima?",
+        "o": [
+          "Zamburug‘ va daraxt ildizi hamkorligi",
+          "Zamburug‘ va suvo‘t hamkorligi",
+          "Ikki bakteriya hamkorligi",
+          "Virus va hujayra hamkorligi"
+        ],
+        "a": 0,
+        "e": "Lishaynik — zamburug‘ + suvo‘t."
+      },
+      {
+        "q": "Penitsillinni kim topgan?",
+        "o": [
+          "R. Virxov",
+          "G. Mendel",
+          "I. P. Pavlov",
+          "A. Fleming"
+        ],
+        "a": 3,
+        "e": "Penitsill mog‘ori atrofida bakteriya o‘smagan."
+      },
+      {
+        "q": "Penitsillin qaysi yili topilgan?",
+        "o": [
+          "1953",
+          "1928",
+          "1665",
+          "1838"
+        ],
+        "a": 1,
+        "e": "Konspekt: 1928-yil."
+      },
+      {
+        "q": "Qaysi zamburug‘ bir hujayrali?",
+        "o": [
+          "Mukor",
+          "Achitqi",
+          "Penitsill",
+          "Qalpoqchali zamburug‘"
+        ],
+        "a": 1,
+        "e": "Mukor va penitsill — mog‘orlar."
+      },
+      {
+        "q": "Qo‘ziqorinni qanday terish to‘g‘ri?",
+        "o": [
+          "Notanishini ham terib",
+          "Mitseliyni kovlab",
+          "Ildizi bilan sug‘urib",
+          "Oyog‘idan pichoq bilan kesib"
+        ],
+        "a": 3,
+        "e": "Mitseliy buzilmasligi kerak."
+      }
+    ],
+    "4": [
+      {
+        "q": "Hujayra nazariyasini kimlar yaratgan?",
+        "o": [
+          "Shleyden va Shvann",
+          "A. Levenguk",
+          "R. Virxov",
+          "R. Guk"
+        ],
+        "a": 0,
+        "e": "1838–1839-yillar."
+      },
+      {
+        "q": "«Hujayra hujayradan hosil bo‘ladi» degan kim?",
+        "o": [
+          "R. Guk",
+          "T. Shvann",
+          "R. Virxov",
+          "A. Levenguk"
+        ],
+        "a": 2,
+        "e": "Virxov xulosasi."
+      },
+      {
+        "q": "Bir hujayralilarni birinchi kim kuzatgan?",
+        "o": [
+          "M. Shleyden",
+          "R. Virxov",
+          "A. Levenguk",
+          "R. Guk"
+        ],
+        "a": 2,
+        "e": "Guk — «hujayra» atamasi."
+      },
+      {
+        "q": "Bo‘linish urchug‘ini qaysi organoid hosil qiladi?",
+        "o": [
+          "Hujayra markazi",
+          "Lizosoma",
+          "Golji majmuasi",
+          "Ribosoma"
+        ],
+        "a": 0,
+        "e": "Hujayra markazi membranasiz."
+      },
+      {
+        "q": "Silliq endoplazmatik to‘r nimani sintezlaydi?",
+        "o": [
+          "Oqsil",
+          "DNK",
+          "ATF",
+          "Yog‘ va uglevod"
+        ],
+        "a": 3,
+        "e": "Donador EPT — oqsil."
+      },
+      {
+        "q": "Kristalar qaysi organoidda bo‘ladi?",
+        "o": [
+          "Ribosomada",
+          "Mitoxondriyada",
+          "Lizosomada",
+          "Golji majmuasida"
+        ],
+        "a": 1,
+        "e": "Kristalarda ATF sintezlanadi."
+      },
+      {
+        "q": "Qaysi organoid ikki membranali?",
+        "o": [
+          "Lizosoma",
+          "Mitoxondriya",
+          "Golji majmuasi",
+          "Ribosoma"
+        ],
+        "a": 1,
+        "e": "Plastidalar ham ikki membranali."
+      },
+      {
+        "q": "Itbaliq dumining yo‘qolishi qaysi organoid ishi?",
+        "o": [
+          "Ribosoma",
+          "Mitoxondriya",
+          "Golji majmuasi",
+          "Lizosoma"
+        ],
+        "a": 3,
+        "e": "Lizosoma — hazm qilish."
+      },
+      {
+        "q": "Piyoz po‘sti tuzli suvga solinganda nima kuzatiladi?",
+        "o": [
+          "Plazmoliz",
+          "Mitoz",
+          "Fagotsitoz",
+          "Deplazmoliz"
+        ],
+        "a": 0,
+        "e": "Sitoplazma qobiqdan ajraladi."
+      },
+      {
+        "q": "Guk «hujayra» atamasini kiritgan yildan hujayra nazariyasigacha (1838) necha yil o‘tgan?",
+        "o": [
+          "163 yil",
+          "273 yil",
+          "173 yil",
+          "183 yil"
+        ],
+        "a": 2,
+        "e": "1838 − 1665 = 173."
+      }
+    ],
+    "5": [
+      {
+        "q": "Xlorofill tarkibida qaysi element bor?",
+        "o": [
+          "Fe",
+          "I",
+          "Mg",
+          "Zn"
+        ],
+        "a": 2,
+        "e": "Fe — gemoglobinda."
+      },
+      {
+        "q": "Insulin tarkibida qaysi element bor?",
+        "o": [
+          "Zn",
+          "Fe",
+          "Mg",
+          "Co"
+        ],
+        "a": 0,
+        "e": "Co — B₁₂ vitaminida."
+      },
+      {
+        "q": "Qaysi biri disaxarid?",
+        "o": [
+          "Kraxmal",
+          "Riboza",
+          "Glukoza",
+          "Saxaroza"
+        ],
+        "a": 3,
+        "e": "Disaxaridlar: saxaroza, laktoza, maltoza."
+      },
+      {
+        "q": "Qaysi biri polisaxarid?",
+        "o": [
+          "Fruktoza",
+          "Glikogen",
+          "Laktoza",
+          "Maltoza"
+        ],
+        "a": 1,
+        "e": "Polisaxaridlar: kraxmal, glikogen, sellyuloza, xitin."
+      },
+      {
+        "q": "Qaysi modda gidrofob?",
+        "o": [
+          "Glukoza",
+          "Yog‘",
+          "Shakar",
+          "Osh tuzi"
+        ],
+        "a": 1,
+        "e": "Gidrofob — suvda erimaydi."
+      },
+      {
+        "q": "50 g uglevod parchalanganda necha kJ energiya ajraladi?",
+        "o": [
+          "67,6 kJ",
+          "1760 kJ",
+          "1945 kJ",
+          "880 kJ"
+        ],
+        "a": 3,
+        "e": "50 · 17,6 = 880 kJ."
+      },
+      {
+        "q": "20 g lipid parchalanganda necha kJ energiya ajraladi?",
+        "o": [
+          "778 kJ",
+          "352 kJ",
+          "58,9 kJ",
+          "389 kJ"
+        ],
+        "a": 0,
+        "e": "20 · 38,9 = 778 kJ."
+      },
+      {
+        "q": "10 g yog‘ va 10 g uglevod birga necha kJ beradi?",
+        "o": [
+          "56,5 kJ",
+          "176 kJ",
+          "565 kJ",
+          "389 kJ"
+        ],
+        "a": 2,
+        "e": "389 + 176 = 565 kJ."
+      },
+      {
+        "q": "Suv molekulasi qanday xususiyatga ega?",
+        "o": [
+          "Gidrofob",
+          "Polisaxarid",
+          "Qutbli, vodorod bog‘ hosil qiladi",
+          "Qutbsiz"
+        ],
+        "a": 2,
+        "e": "Shuning uchun yaxshi erituvchi."
+      },
+      {
+        "q": "Tuya o‘rkachidagi yog‘ parchalanganda yana nima hosil bo‘ladi?",
+        "o": [
+          "Suv",
+          "Kraxmal",
+          "Oqsil",
+          "Kislorod"
+        ],
+        "a": 0,
+        "e": "Yog‘ parchalanishida suv ham hosil bo‘ladi."
+      }
+    ],
+    "6": [
+      {
+        "q": "Oqsillar necha xil aminokislotadan tuziladi?",
+        "o": [
+          "46",
+          "64",
+          "4",
+          "20"
+        ],
+        "a": 3,
+        "e": "20 xil «harf»."
+      },
+      {
+        "q": "150 aminokislotali zanjirda nechta peptid bog‘ bor?",
+        "o": [
+          "151",
+          "149",
+          "300",
+          "150"
+        ],
+        "a": 1,
+        "e": "150 − 1 = 149."
+      },
+      {
+        "q": "200 aminokislota birikkanda necha molekula suv ajraladi?",
+        "o": [
+          "200",
+          "199",
+          "400",
+          "100"
+        ],
+        "a": 1,
+        "e": "Har bog‘da 1 suv: 200 − 1."
+      },
+      {
+        "q": "Gemoglobin nechta globuladan iborat?",
+        "o": [
+          "3",
+          "1",
+          "2",
+          "4"
+        ],
+        "a": 3,
+        "e": "To‘rtlamchi tuzilish."
+      },
+      {
+        "q": "α-spiral oqsilning qaysi tuzilishi?",
+        "o": [
+          "Ikkilamchi",
+          "Uchlamchi",
+          "To‘rtlamchi",
+          "Birlamchi"
+        ],
+        "a": 0,
+        "e": "Vodorod bog‘lar ushlab turadi."
+      },
+      {
+        "q": "Tuxum qaynatilganda oqining oqarishi nima?",
+        "o": [
+          "Renaturatsiya",
+          "Oqsil sintezi",
+          "Qaytmas denaturatsiya",
+          "Fotoliz"
+        ],
+        "a": 2,
+        "e": "Tuzilish qaytmas buziladi."
+      },
+      {
+        "q": "Denaturatsiyada qaysi bog‘lar saqlanadi?",
+        "o": [
+          "Globula shakli",
+          "Barcha kuchsiz bog‘lar",
+          "Peptid bog‘lar",
+          "Vodorod bog‘lar"
+        ],
+        "a": 2,
+        "e": "Kuchsiz bog‘lar uziladi."
+      },
+      {
+        "q": "Qaysi oqsil ferment vazifasini bajaradi?",
+        "o": [
+          "Amilaza",
+          "Gemoglobin",
+          "Insulin",
+          "Kollagen"
+        ],
+        "a": 0,
+        "e": "Kollagen — qurilish."
+      },
+      {
+        "q": "Himoya vazifasini bajaruvchi oqsil qaysi?",
+        "o": [
+          "Aktin",
+          "Kollagen",
+          "Insulin",
+          "Antitelo"
+        ],
+        "a": 3,
+        "e": "Aktin — harakat."
+      },
+      {
+        "q": "1 g oqsil parchalanganda qancha energiya ajraladi?",
+        "o": [
+          "4,1 kJ",
+          "17,6 kJ",
+          "40 kJ",
+          "38,9 kJ"
+        ],
+        "a": 1,
+        "e": "Uglevod bilan bir xil."
+      }
+    ],
+    "7": [
+      {
+        "q": "DNKda A = 30% bo‘lsa, G necha foiz?",
+        "o": [
+          "40%",
+          "20%",
+          "70%",
+          "30%"
+        ],
+        "a": 1,
+        "e": "T = 30%, qolgan 40% teng bo‘linadi."
+      },
+      {
+        "q": "DNKda G = 15% bo‘lsa, A necha foiz?",
+        "o": [
+          "15%",
+          "70%",
+          "85%",
+          "35%"
+        ],
+        "a": 3,
+        "e": "S = 15%, qolgan 70% teng bo‘linadi."
+      },
+      {
+        "q": "DNK zanjiri A T G S S A. Ikkinchi zanjir qanday?",
+        "o": [
+          "T A S G G T",
+          "T A G S S T",
+          "A T G S S A",
+          "U A S G G U"
+        ],
+        "a": 0,
+        "e": "A=T, G≡S."
+      },
+      {
+        "q": "DNK zanjiri A T G. Undan ko‘chirilgan i-RNK qanday?",
+        "o": [
+          "A U G",
+          "U T S",
+          "U A S",
+          "T A S"
+        ],
+        "a": 2,
+        "e": "RNKda T o‘rnida U."
+      },
+      {
+        "q": "DNKda 4 juft A–T va 2 juft G–S bo‘lsa, vodorod bog‘lar nechta?",
+        "o": [
+          "12",
+          "18",
+          "14",
+          "6"
+        ],
+        "a": 2,
+        "e": "4 · 2 + 2 · 3 = 14."
+      },
+      {
+        "q": "RNK tarkibidagi shakar qaysi?",
+        "o": [
+          "Riboza",
+          "Fruktoza",
+          "Glukoza",
+          "Dezoksiriboza"
+        ],
+        "a": 0,
+        "e": "DNKda — dezoksiriboza."
+      },
+      {
+        "q": "DNK modelini kimlar yaratgan?",
+        "o": [
+          "T. Morgan",
+          "E. Chargaff",
+          "G. Mendel",
+          "Uotson va Krik"
+        ],
+        "a": 3,
+        "e": "1953-yil."
+      },
+      {
+        "q": "3 ta ATF molekulasidan bittadan fosfat uzilsa, necha kJ energiya ajraladi?",
+        "o": [
+          "40 kJ",
+          "120 kJ",
+          "43 kJ",
+          "80 kJ"
+        ],
+        "a": 1,
+        "e": "3 · 40 = 120 kJ."
+      },
+      {
+        "q": "ATF tarkibi qanday?",
+        "o": [
+          "Uratsil, glukoza, 3 fosfat",
+          "Adenin, riboza, 3 fosfat",
+          "Guanin, riboza, 2 fosfat",
+          "Adenin, dezoksiriboza, 1 fosfat"
+        ],
+        "a": 1,
+        "e": "Adenozin trifosfat."
+      },
+      {
+        "q": "G va S orasida nechta vodorod bog‘ bor?",
+        "o": [
+          "1",
+          "4",
+          "2",
+          "3"
+        ],
+        "a": 3,
+        "e": "A va T orasida — 2 ta."
+      }
+    ],
+    "8": [
+      {
+        "q": "3 molekula glukoza to‘liq parchalansa, nechta ATF hosil bo‘ladi?",
+        "o": [
+          "114",
+          "38",
+          "108",
+          "76"
+        ],
+        "a": 0,
+        "e": "3 · 38 = 114."
+      },
+      {
+        "q": "4 molekula glukoza to‘liq, 2 tasi faqat glikolizgacha parchalandi. Jami ATF nechta?",
+        "o": [
+          "228",
+          "160",
+          "156",
+          "152"
+        ],
+        "a": 2,
+        "e": "4 · 38 + 2 · 2 = 156."
+      },
+      {
+        "q": "Glikoliz qayerda boradi?",
+        "o": [
+          "Lizosomada",
+          "Yadroda",
+          "Sitoplazmada",
+          "Mitoxondriyada"
+        ],
+        "a": 2,
+        "e": "Kislorodli bosqich — mitoxondriyada."
+      },
+      {
+        "q": "Kislorodli bosqichda 1 glukozadan nechta ATF hosil bo‘ladi?",
+        "o": [
+          "36",
+          "2",
+          "38",
+          "18"
+        ],
+        "a": 0,
+        "e": "Glikoliz — 2, jami — 38."
+      },
+      {
+        "q": "Tayyorgarlik bosqichida ATF hosil bo‘ladimi?",
+        "o": [
+          "Ha, 38 ta",
+          "Ha, 36 ta",
+          "Ha, 2 ta",
+          "Yo‘q, faqat issiqlik ajraladi"
+        ],
+        "a": 3,
+        "e": "Polimer monomerga parchalanadi."
+      },
+      {
+        "q": "5 molekula glukoza faqat glikolizgacha parchalansa, nechta ATF hosil bo‘ladi?",
+        "o": [
+          "190",
+          "10",
+          "20",
+          "5"
+        ],
+        "a": 1,
+        "e": "5 · 2 = 10."
+      },
+      {
+        "q": "Glikolizdagi 200 kJ ning 40% i ATFda saqlanadi. Bu necha kJ?",
+        "o": [
+          "200 kJ",
+          "80 kJ",
+          "120 kJ",
+          "40 kJ"
+        ],
+        "a": 1,
+        "e": "200 · 0,4 = 80 kJ."
+      },
+      {
+        "q": "Achitqi glukozani qaysi jarayonda parchalaydi?",
+        "o": [
+          "Kislorodli parchalanish",
+          "Xemosintez",
+          "Fotosintez",
+          "Spirtli bijg‘ish"
+        ],
+        "a": 3,
+        "e": "Mahsulot: spirt va CO₂."
+      },
+      {
+        "q": "2 molekula glukoza to‘liq parchalansa, necha molekula CO₂ hosil bo‘ladi?",
+        "o": [
+          "12",
+          "2",
+          "24",
+          "6"
+        ],
+        "a": 0,
+        "e": "Har glukozadan 6 CO₂."
+      },
+      {
+        "q": "Tez yugurganda muskul nega achishadi?",
+        "o": [
+          "CO₂ to‘planadi",
+          "Spirt hosil bo‘ladi",
+          "Sut kislota to‘planadi",
+          "Glikogen ko‘payadi"
+        ],
+        "a": 2,
+        "e": "Kislorod yetmaydi."
+      }
+    ],
+    "9": [
+      {
+        "q": "Fotosintezda kislorod qaysi moddadan ajraladi?",
+        "o": [
+          "Xlorofilldan",
+          "Glukozadan",
+          "Suvdan",
+          "CO₂ dan"
+        ],
+        "a": 2,
+        "e": "Fotoliz — suv parchalanishi."
+      },
+      {
+        "q": "Qorong‘ilik bosqichi qayerda boradi?",
+        "o": [
+          "Stromada",
+          "Sitoplazmada",
+          "Mitoxondriyada",
+          "Tilakoidda"
+        ],
+        "a": 0,
+        "e": "Yorug‘lik bosqichi — tilakoidda."
+      },
+      {
+        "q": "Yorug‘lik bosqichi mahsulotlari qaysi?",
+        "o": [
+          "Glukoza",
+          "CO₂",
+          "Sut kislota",
+          "O₂, ATF va NADF·H"
+        ],
+        "a": 3,
+        "e": "Glukoza qorong‘ilik bosqichida."
+      },
+      {
+        "q": "5 mol glukoza hosil bo‘lsa, necha mol O₂ ajraladi?",
+        "o": [
+          "36 mol",
+          "30 mol",
+          "11 mol",
+          "5 mol"
+        ],
+        "a": 1,
+        "e": "5 · 6 = 30 mol."
+      },
+      {
+        "q": "2 mol glukoza hosil bo‘lishi uchun necha mol CO₂ sarflanadi?",
+        "o": [
+          "2 mol",
+          "12 mol",
+          "24 mol",
+          "6 mol"
+        ],
+        "a": 1,
+        "e": "2 · 6 = 12 mol."
+      },
+      {
+        "q": "24 mol CO₂ dan necha mol glukoza hosil bo‘ladi?",
+        "o": [
+          "24 mol",
+          "6 mol",
+          "144 mol",
+          "4 mol"
+        ],
+        "a": 3,
+        "e": "24 : 6 = 4 mol."
+      },
+      {
+        "q": "Xemosintezni kim ochgan?",
+        "o": [
+          "S. N. Vinogradskiy",
+          "N. I. Vavilov",
+          "T. Morgan",
+          "A. Fleming"
+        ],
+        "a": 0,
+        "e": "Konspekt: Vinogradskiy."
+      },
+      {
+        "q": "Qaysi organizm xemosintez qiladi?",
+        "o": [
+          "Achitqi",
+          "Penitsill",
+          "Nitrifikator bakteriyalar",
+          "Sianobakteriyalar"
+        ],
+        "a": 2,
+        "e": "Oltingugurt va temir bakteriyalari ham."
+      },
+      {
+        "q": "Issiqxonaga biroz CO₂ berilsa nima bo‘ladi?",
+        "o": [
+          "Hosil kamayadi",
+          "O‘zgarmaydi",
+          "Hosil ortadi",
+          "O‘simlik so‘liydi"
+        ],
+        "a": 2,
+        "e": "CO₂ fotosintez tezligiga ta’sir qiladi."
+      },
+      {
+        "q": "Kalvin sikli fotosintezning qaysi bosqichi?",
+        "o": [
+          "Qorong‘ilik bosqichi",
+          "Fotoliz",
+          "Glikoliz",
+          "Yorug‘lik bosqichi"
+        ],
+        "a": 0,
+        "e": "CO₂ glukozaga aylanadi."
+      }
+    ],
+    "10": [
+      {
+        "q": "Oqsil 120 aminokislotali. i-RNKda nechta nukleotid bor?",
+        "o": [
+          "720",
+          "240",
+          "120",
+          "360"
+        ],
+        "a": 3,
+        "e": "120 · 3 = 360."
+      },
+      {
+        "q": "Oqsil 120 aminokislotali. DNKning ikki zanjirida nechta nukleotid bor?",
+        "o": [
+          "360",
+          "720",
+          "240",
+          "120"
+        ],
+        "a": 1,
+        "e": "120 · 3 · 2 = 720."
+      },
+      {
+        "q": "i-RNK 450 nukleotidli. Oqsilda nechta aminokislota bor?",
+        "o": [
+          "225",
+          "150",
+          "900",
+          "450"
+        ],
+        "a": 1,
+        "e": "450 : 3 = 150."
+      },
+      {
+        "q": "600 nukleotidli gen uzunligi qancha?",
+        "o": [
+          "176 nm",
+          "34 nm",
+          "600 nm",
+          "204 nm"
+        ],
+        "a": 3,
+        "e": "600 · 0,34 = 204 nm."
+      },
+      {
+        "q": "DNK tripleti TAS. i-RNK kodoni qanday?",
+        "o": [
+          "AUG",
+          "ATG",
+          "UAS",
+          "TUG"
+        ],
+        "a": 0,
+        "e": "T→A, A→U, S→G."
+      },
+      {
+        "q": "Nechta stop kodon bor?",
+        "o": [
+          "1",
+          "64",
+          "3",
+          "61"
+        ],
+        "a": 2,
+        "e": "64 tadan 61 tasi ma’noli."
+      },
+      {
+        "q": "Translyatsiya qayerda boradi?",
+        "o": [
+          "Lizosomada",
+          "Golji majmuasida",
+          "Ribosomada",
+          "Yadroda"
+        ],
+        "a": 2,
+        "e": "Transkripsiya — yadroda."
+      },
+      {
+        "q": "Antikodon qaysi molekulada bo‘ladi?",
+        "o": [
+          "t-RNK",
+          "i-RNK",
+          "DNK",
+          "r-RNK"
+        ],
+        "a": 0,
+        "e": "Kodon — i-RNKda."
+      },
+      {
+        "q": "Bir aminokislotani bir necha kodon belgilashi kodning qaysi xossasi?",
+        "o": [
+          "Tripletligi",
+          "Uzluksizligi",
+          "Universalligi",
+          "Ko‘p ma’noliligi"
+        ],
+        "a": 3,
+        "e": "Kod xossalari beshta."
+      },
+      {
+        "q": "Ma’noli kodonlar nechta?",
+        "o": [
+          "3",
+          "61",
+          "20",
+          "64"
+        ],
+        "a": 1,
+        "e": "64 − 3 = 61."
+      }
+    ],
+    "11": [
+      {
+        "q": "1 hujayra 4 marta mitoz bo‘linsa, nechta hujayra hosil bo‘ladi?",
+        "o": [
+          "8",
+          "16",
+          "4",
+          "32"
+        ],
+        "a": 1,
+        "e": "2⁴ = 16."
+      },
+      {
+        "q": "1 hujayra 6 marta mitoz bo‘linsa, nechta hujayra hosil bo‘ladi?",
+        "o": [
+          "36",
+          "32",
+          "12",
+          "64"
+        ],
+        "a": 3,
+        "e": "2⁶ = 64."
+      },
+      {
+        "q": "Bitta hujayra meyozidan nechta hujayra hosil bo‘ladi?",
+        "o": [
+          "4",
+          "8",
+          "1",
+          "2"
+        ],
+        "a": 0,
+        "e": "Ikki bo‘linish — 4 hujayra."
+      },
+      {
+        "q": "Odam gametasida nechta xromosoma bor?",
+        "o": [
+          "46",
+          "92",
+          "23",
+          "22"
+        ],
+        "a": 2,
+        "e": "2n → n: 46 : 2."
+      },
+      {
+        "q": "Xromosomalar ekvatorda joylashadigan faza qaysi?",
+        "o": [
+          "Telofaza",
+          "Anafaza",
+          "Metafaza",
+          "Profaza"
+        ],
+        "a": 2,
+        "e": "Anafazada qutblarga tarqaladi."
+      },
+      {
+        "q": "Yadro qobig‘i eriydigan faza qaysi?",
+        "o": [
+          "Profaza",
+          "Anafaza",
+          "Telofaza",
+          "Metafaza"
+        ],
+        "a": 0,
+        "e": "Telofazada yadro qayta hosil bo‘ladi."
+      },
+      {
+        "q": "DNK qaysi davrda ikki hissa ortadi?",
+        "o": [
+          "G₁ davrida",
+          "G₂ davrida",
+          "Anafazada",
+          "Interfazaning S davrida"
+        ],
+        "a": 3,
+        "e": "Bo‘linishdan oldin."
+      },
+      {
+        "q": "Krossingover qachon boradi?",
+        "o": [
+          "Telofazada",
+          "Meyozning profaza I da",
+          "Interfazada",
+          "Mitoz profazasida"
+        ],
+        "a": 1,
+        "e": "Mitozda krossingover yo‘q."
+      },
+      {
+        "q": "Mitozda xromosomalar soni qanday o‘zgaradi?",
+        "o": [
+          "n → 2n",
+          "2n → 2n",
+          "2n → 4n",
+          "2n → n"
+        ],
+        "a": 1,
+        "e": "Meyozda 2n → n."
+      },
+      {
+        "q": "5 ta hujayra meyoz bo‘linsa, nechta hujayra hosil bo‘ladi?",
+        "o": [
+          "10",
+          "5",
+          "40",
+          "20"
+        ],
+        "a": 3,
+        "e": "5 · 4 = 20."
+      }
+    ],
+    "12": [
+      {
+        "q": "Asalari erkaklari qanday rivojlanadi?",
+        "o": [
+          "Partenogenez",
+          "Bo‘linish",
+          "Spora bilan",
+          "Kurtaklanish"
+        ],
+        "a": 0,
+        "e": "Urug‘lanmagan tuxumdan."
+      },
+      {
+        "q": "Nerv sistemasi qaysi murtak varag‘idan hosil bo‘ladi?",
+        "o": [
+          "Mezoderma",
+          "Blastula",
+          "Ektoderma",
+          "Entoderma"
+        ],
+        "a": 2,
+        "e": "Epidermis va sezgi organlari ham."
+      },
+      {
+        "q": "Jigar qaysi murtak varag‘idan hosil bo‘ladi?",
+        "o": [
+          "Ektoderma",
+          "Mezoderma",
+          "Entoderma",
+          "Neyrula"
+        ],
+        "a": 2,
+        "e": "O‘pka va oshqozonosti bezi ham."
+      },
+      {
+        "q": "Yurak va buyrak qaysi murtak varag‘idan hosil bo‘ladi?",
+        "o": [
+          "Mezoderma",
+          "Gastrula",
+          "Entoderma",
+          "Ektoderma"
+        ],
+        "a": 0,
+        "e": "Muskul, suyak, qon ham."
+      },
+      {
+        "q": "Bir qavatli murtak qanday ataladi?",
+        "o": [
+          "Neyrula",
+          "Zigota",
+          "Gastrula",
+          "Blastula"
+        ],
+        "a": 3,
+        "e": "Gastrula — ikki qavatli."
+      },
+      {
+        "q": "Gastruladan keyingi bosqich qaysi?",
+        "o": [
+          "Blastula",
+          "Neyrula",
+          "Maydalanish",
+          "Zigota"
+        ],
+        "a": 1,
+        "e": "Keyin organlar shakllanadi."
+      },
+      {
+        "q": "Biogenetik qonunni kimlar ta’riflagan?",
+        "o": [
+          "N. I. Vavilov",
+          "Gekkel va Myuller",
+          "T. Morgan",
+          "G. Mendel"
+        ],
+        "a": 1,
+        "e": "Ontogenez filogenezni takrorlaydi."
+      },
+      {
+        "q": "Baqa itbalig‘ining jabrasi nimani eslatadi?",
+        "o": [
+          "Kasallikni",
+          "Mutatsiyani",
+          "Baliqqa aylanishini",
+          "Ajdodi baliqsimon bo‘lganini"
+        ],
+        "a": 3,
+        "e": "Biogenetik qonun misoli."
+      },
+      {
+        "q": "Bitta zigotadan rivojlangan egizaklar qanday bo‘ladi?",
+        "o": [
+          "Aynan o‘xshash",
+          "Aka-ukadek",
+          "Albatta har xil jinsli",
+          "Bunday egizak bo‘lmaydi"
+        ],
+        "a": 0,
+        "e": "Ikkita zigotadan — aka-ukadek."
+      },
+      {
+        "q": "Kurtaklanib ko‘payadigan organizm qaysi?",
+        "o": [
+          "Asalari",
+          "Yo‘sin",
+          "Gidra",
+          "Amyoba"
+        ],
+        "a": 2,
+        "e": "Achitqi ham kurtaklanadi."
+      }
+    ],
+    "13": [
+      {
+        "q": "Aa × Aa chatishtirishda aa avlod ehtimoli qancha?",
+        "o": [
+          "75%",
+          "0%",
+          "25%",
+          "50%"
+        ],
+        "a": 2,
+        "e": "1/4 = 25%."
+      },
+      {
+        "q": "Geterozigota retsessiv gomozigota bilan chatishtirilsa, retsessiv belgili avlod ehtimoli qancha?",
+        "o": [
+          "50%",
+          "25%",
+          "100%",
+          "75%"
+        ],
+        "a": 0,
+        "e": "Aa va aa teng: 1/2."
+      },
+      {
+        "q": "Aa × Aa chatishtirishda dominant fenotipli avlod ehtimoli qancha?",
+        "o": [
+          "100%",
+          "50%",
+          "25%",
+          "75%"
+        ],
+        "a": 3,
+        "e": "3/4 = 75%."
+      },
+      {
+        "q": "AaBb genotipli organizm necha xil gameta hosil qiladi?",
+        "o": [
+          "8",
+          "4",
+          "16",
+          "2"
+        ],
+        "a": 1,
+        "e": "2² = 4."
+      },
+      {
+        "q": "AaBbCc genotipli organizm necha xil gameta hosil qiladi?",
+        "o": [
+          "6",
+          "8",
+          "4",
+          "16"
+        ],
+        "a": 1,
+        "e": "2³ = 8."
+      },
+      {
+        "q": "AaBb × AaBb chatishtirishda aabb avlod ulushi qancha?",
+        "o": [
+          "56,25%",
+          "12,5%",
+          "25%",
+          "6,25%"
+        ],
+        "a": 3,
+        "e": "1/16 = 6,25%."
+      },
+      {
+        "q": "AaBb × AaBb chatishtirishda ikkala dominant belgili avlod ulushi qancha?",
+        "o": [
+          "56,25%",
+          "18,75%",
+          "75%",
+          "6,25%"
+        ],
+        "a": 0,
+        "e": "9/16 = 56,25%."
+      },
+      {
+        "q": "Qizil (AA) × oq (aa) namozshomgulning F₁ avlodi qanday?",
+        "o": [
+          "Qizil",
+          "Oq",
+          "Pushti",
+          "Yarmi qizil, yarmi oq"
+        ],
+        "a": 2,
+        "e": "Chala dominantlik."
+      },
+      {
+        "q": "Tahliliy chatishtirishda hamma avlod dominant chiqsa, noma’lum genotip qanday?",
+        "o": [
+          "Aniqlab bo‘lmaydi",
+          "Retsessiv gomozigota (aa)",
+          "Dominant gomozigota (AA)",
+          "Geterozigota (Aa)"
+        ],
+        "a": 2,
+        "e": "1 : 1 chiqsa — Aa."
+      },
+      {
+        "q": "Aa × Aa dan 80 ta avlod olindi. Taxminan nechtasi retsessiv belgili?",
+        "o": [
+          "20",
+          "40",
+          "80",
+          "60"
+        ],
+        "a": 0,
+        "e": "80 · 1/4 = 20."
+      }
+    ],
+    "14": [
+      {
+        "q": "Krossover avlod 12% bo‘lsa, genlar orasidagi masofa qancha?",
+        "o": [
+          "88 morganida",
+          "24 morganida",
+          "6 morganida",
+          "12 morganida"
+        ],
+        "a": 3,
+        "e": "1% = 1 morganida."
+      },
+      {
+        "q": "200 ta avloddan 30 tasi krossover. Genlar orasidagi masofa qancha?",
+        "o": [
+          "85 morganida",
+          "15 morganida",
+          "6,7 morganida",
+          "30 morganida"
+        ],
+        "a": 1,
+        "e": "30 : 200 · 100 = 15%."
+      },
+      {
+        "q": "Polimeriyada F₂ dagi nisbat qanday?",
+        "o": [
+          "13:3",
+          "15:1",
+          "3:1",
+          "9:7"
+        ],
+        "a": 1,
+        "e": "Bir necha gen bir belgini kuchaytiradi."
+      },
+      {
+        "q": "Qushlarda urg‘ochi jinsi xromosomalari qanday?",
+        "o": [
+          "ZZ",
+          "XX",
+          "XY",
+          "ZW"
+        ],
+        "a": 3,
+        "e": "Qushlarda erkak — ZZ."
+      },
+      {
+        "q": "Odam teri rangining irsiylanishi qaysi ta’sirga misol?",
+        "o": [
+          "Polimeriya",
+          "Pleyotropiya",
+          "Komplementar ta’sir",
+          "Epistaz"
+        ],
+        "a": 0,
+        "e": "Gen qancha ko‘p — rang shuncha to‘q."
+      },
+      {
+        "q": "Bitta genning bir necha belgiga ta’siri qanday ataladi?",
+        "o": [
+          "Epistaz",
+          "Krossingover",
+          "Pleyotropiya",
+          "Polimeriya"
+        ],
+        "a": 2,
+        "e": "Polimeriya — aksincha."
+      },
+      {
+        "q": "Ona gemofiliya tashuvchisi, ota sog‘lom. O‘g‘illarning necha foizi kasal?",
+        "o": [
+          "25%",
+          "100%",
+          "50%",
+          "0%"
+        ],
+        "a": 2,
+        "e": "O‘g‘il onadan Xᴴ yoki Xʰ oladi."
+      },
+      {
+        "q": "Shu oilada qizlarning necha foizi gemofiliya bilan kasal?",
+        "o": [
+          "0%",
+          "100%",
+          "25%",
+          "50%"
+        ],
+        "a": 0,
+        "e": "Qizlar otadan sog‘lom X oladi."
+      },
+      {
+        "q": "Daltonizm nega erkaklarda ko‘proq uchraydi?",
+        "o": [
+          "Erkakda ikkita X bor",
+          "Gormon ta’sirida",
+          "Gen Y xromosomada",
+          "Bitta X dagi gen yetarli"
+        ],
+        "a": 3,
+        "e": "Erkakda X bitta."
+      },
+      {
+        "q": "Bir xromosomadagi genlarning birga irsiylanishi qanday qonun?",
+        "o": [
+          "Mendelning 3-qonuni",
+          "Morgan qonuni",
+          "Chargaff qoidasi",
+          "Biogenetik qonun"
+        ],
+        "a": 1,
+        "e": "Krossingover ularni ajratishi mumkin."
+      }
+    ],
+    "15": [
+      {
+        "q": "Quyoshda qorayish qanday o‘zgaruvchanlik?",
+        "o": [
+          "Xromosoma mutatsiyasi",
+          "Modifikatsion",
+          "Genom mutatsiyasi",
+          "Mutatsion"
+        ],
+        "a": 1,
+        "e": "Genotip o‘zgarmaydi."
+      },
+      {
+        "q": "Albinizm qanday o‘zgaruvchanlik?",
+        "o": [
+          "Reaksiya normasi",
+          "Fenotipik moslashish",
+          "Modifikatsion",
+          "Mutatsion"
+        ],
+        "a": 3,
+        "e": "Irsiylanadi."
+      },
+      {
+        "q": "Qaysi belgining reaksiya normasi tor?",
+        "o": [
+          "Sut yog‘liligi",
+          "Sut miqdori",
+          "Bo‘y uzunligi",
+          "Tana vazni"
+        ],
+        "a": 0,
+        "e": "Sut miqdori — keng."
+      },
+      {
+        "q": "Terner sindromida xromosomalar soni nechta?",
+        "o": [
+          "44",
+          "47",
+          "45",
+          "46"
+        ],
+        "a": 2,
+        "e": "X0: 46 − 1."
+      },
+      {
+        "q": "Daun sindromida xromosomalar soni nechta?",
+        "o": [
+          "46",
+          "69",
+          "47",
+          "45"
+        ],
+        "a": 2,
+        "e": "21-juftda 3 ta: 46 + 1."
+      },
+      {
+        "q": "Odamda n = 23. Triploid (3n) hujayrada nechta xromosoma bo‘ladi?",
+        "o": [
+          "69",
+          "46",
+          "92",
+          "23"
+        ],
+        "a": 0,
+        "e": "3 · 23 = 69."
+      },
+      {
+        "q": "Inversiya qanday mutatsiya?",
+        "o": [
+          "Modifikatsiya",
+          "Genom mutatsiyasi",
+          "Gen mutatsiyasi",
+          "Xromosoma mutatsiyasi"
+        ],
+        "a": 3,
+        "e": "Deletsiya, duplikatsiya, inversiya, translokatsiya."
+      },
+      {
+        "q": "Shajara tuzish qaysi usul?",
+        "o": [
+          "Biokimyoviy",
+          "Genealogik",
+          "Egizaklar usuli",
+          "Sitogenetik"
+        ],
+        "a": 1,
+        "e": "Odam genetikasi usullaridan biri."
+      },
+      {
+        "q": "Yaqin qarindoshlar nikohi nega xavfli?",
+        "o": [
+          "Dominant genlar yo‘qoladi",
+          "Yashirin retsessiv genlar uchrashadi",
+          "Modifikatsiya kuchayadi",
+          "Xromosomalar kamayadi"
+        ],
+        "a": 1,
+        "e": "Kasal bola tug‘ilish xavfi ortadi."
+      },
+      {
+        "q": "Sport bilan orttirilgan muskul bolaga o‘tadimi?",
+        "o": [
+          "Faqat o‘g‘ilga o‘tadi",
+          "Yarmi o‘tadi",
+          "Ha, to‘liq o‘tadi",
+          "Yo‘q, bu modifikatsiya"
+        ],
+        "a": 3,
+        "e": "Modifikatsiya irsiylanmaydi."
+      }
+    ],
+    "16": [
+      {
+        "q": "Mikroorganizmning yangi xili qanday ataladi?",
+        "o": [
+          "Shtamm",
+          "Zot",
+          "Populyatsiya",
+          "Nav"
+        ],
+        "a": 0,
+        "e": "Nav — o‘simlik, zot — hayvon."
+      },
+      {
+        "q": "Hayvonlarning yangi xili qanday ataladi?",
+        "o": [
+          "Nav",
+          "Shtamm",
+          "Zot",
+          "Tur"
+        ],
+        "a": 2,
+        "e": "Seleksiya natijasi."
+      },
+      {
+        "q": "Kartoshkaning kelib chiqish markazi qaysi?",
+        "o": [
+          "O‘rta yer dengizi",
+          "Sharqiy Osiyo",
+          "Janubiy Amerika",
+          "Efiopiya"
+        ],
+        "a": 2,
+        "e": "Vavilov markazlari."
+      },
+      {
+        "q": "Kofening kelib chiqish markazi qaysi?",
+        "o": [
+          "Efiopiya",
+          "Markaziy Amerika",
+          "O‘rta yer dengizi",
+          "Janubiy Osiyo"
+        ],
+        "a": 0,
+        "e": "Efiopiya — kofe."
+      },
+      {
+        "q": "Soyaning kelib chiqish markazi qaysi?",
+        "o": [
+          "Janubi-G‘arbiy Osiyo",
+          "Efiopiya",
+          "Janubiy Amerika",
+          "Sharqiy Osiyo"
+        ],
+        "a": 3,
+        "e": "Janubiy Osiyo — sholi."
+      },
+      {
+        "q": "Geterozis nima?",
+        "o": [
+          "Gen mutatsiyasi",
+          "F₁ duragayning ota-onasidan kuchliligi",
+          "Nasl bermaslik",
+          "Har bo‘g‘inda kuchayish"
+        ],
+        "a": 1,
+        "e": "Keyingi bo‘g‘inlarda so‘nadi."
+      },
+      {
+        "q": "Makkajo‘xori duragay urug‘i nega har yili sotib olinadi?",
+        "o": [
+          "Urug‘ umuman unmaydi",
+          "Geterozis faqat F₁ da kuchli",
+          "Qonun talab qiladi",
+          "U arzon"
+        ],
+        "a": 1,
+        "e": "Saqlab qolib bo‘lmaydi."
+      },
+      {
+        "q": "Xachir qaysi hayvonlar duragayi?",
+        "o": [
+          "Ot va zebra",
+          "Eshak va tuya",
+          "Qo‘y va echki",
+          "Ot va eshak"
+        ],
+        "a": 3,
+        "e": "Kuchli, lekin nasl bermaydi."
+      },
+      {
+        "q": "Gomologik qatorlar qonunini kim ochgan?",
+        "o": [
+          "N. I. Vavilov",
+          "E. Gekkel",
+          "G. Mendel",
+          "T. Morgan"
+        ],
+        "a": 0,
+        "e": "Yaqin turlarda o‘xshash o‘zgarishlar."
+      },
+      {
+        "q": "Konspektda Vavilovning nechta markazi sanalgan?",
+        "o": [
+          "9",
+          "12",
+          "7",
+          "5"
+        ],
+        "a": 2,
+        "e": "Janubiy, Sharqiy, Janubi-G‘arbiy Osiyo, O‘rta yer, Efiopiya, Markaziy va Janubiy Amerika."
+      }
+    ]
+  }
+}

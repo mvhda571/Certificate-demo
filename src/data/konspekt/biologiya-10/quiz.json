@@ -1,0 +1,1572 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Saxaroza qaysi monosaxaridlardan tuzilgan?",
+        "o": [
+          "Glukoza + glukoza",
+          "Riboza + glukoza",
+          "Glukoza + fruktoza",
+          "Glukoza + galaktoza"
+        ],
+        "a": 2,
+        "e": "Laktoza — glukoza + galaktoza."
+      },
+      {
+        "q": "Maltoza qaysi monosaxaridlardan tuzilgan?",
+        "o": [
+          "Glukoza + glukoza",
+          "Glukoza + fruktoza",
+          "Glukoza + galaktoza",
+          "Fruktoza + galaktoza"
+        ],
+        "a": 0,
+        "e": "Ikki glukoza."
+      },
+      {
+        "q": "Qaysi biri pentoza?",
+        "o": [
+          "Fruktoza",
+          "Galaktoza",
+          "Glukoza",
+          "Dezoksiriboza"
+        ],
+        "a": 3,
+        "e": "Pentozalar: riboza, dezoksiriboza."
+      },
+      {
+        "q": "Tayanch vazifasini bajaruvchi polisaxarid qaysi?",
+        "o": [
+          "Glikogen",
+          "Xitin",
+          "Laktoza",
+          "Kraxmal"
+        ],
+        "a": 1,
+        "e": "Sellyuloza ham tayanch."
+      },
+      {
+        "q": "Membrananing asosini qaysi lipid hosil qiladi?",
+        "o": [
+          "Mum",
+          "Fosfolipid",
+          "Triglitserid",
+          "Xolesterin"
+        ],
+        "a": 1,
+        "e": "Qo‘sh qavat hosil qiladi."
+      },
+      {
+        "q": "Jinsiy gormonlar qaysi lipidlar guruhiga kiradi?",
+        "o": [
+          "Triglitseridlar",
+          "Mumlar",
+          "Fosfolipidlar",
+          "Steroidlar"
+        ],
+        "a": 3,
+        "e": "Xolesterin ham steroid."
+      },
+      {
+        "q": "Dengiz bo‘yida harorat nega keskin o‘zgarmaydi?",
+        "o": [
+          "Suvning issiqlik sig‘imi yuqori",
+          "Suv yomon erituvchi",
+          "Suvda vodorod bog‘ yo‘q",
+          "Suv qutbsiz"
+        ],
+        "a": 0,
+        "e": "Suv sekin isiydi va soviydi."
+      },
+      {
+        "q": "C, O, H, N birga hujayraning necha foizini tashkil etadi?",
+        "o": [
+          "1,9%",
+          "70%",
+          "98%",
+          "50%"
+        ],
+        "a": 2,
+        "e": "Asosiy makroelementlar."
+      },
+      {
+        "q": "Qaysi biri mikroelement?",
+        "o": [
+          "Azot",
+          "Kislorod",
+          "Yod",
+          "Uglerod"
+        ],
+        "a": 2,
+        "e": "I, Zn, Cu, F, Co."
+      },
+      {
+        "q": "Xolesterin haqida qaysi fikr to‘g‘ri?",
+        "o": [
+          "Zarur, ortiqchasi zararli",
+          "Organizmda umuman yo‘q",
+          "Faqat o‘simlikda bo‘ladi",
+          "Faqat zararli"
+        ],
+        "a": 0,
+        "e": "Membrana va gormon uchun kerak."
+      }
+    ],
+    "2": [
+      {
+        "q": "DNK bo‘lagida 1000 nukleotid, A = 200. G nechta?",
+        "o": [
+          "200",
+          "600",
+          "400",
+          "300"
+        ],
+        "a": 3,
+        "e": "(1000 − 400) : 2 = 300."
+      },
+      {
+        "q": "DNKda A = 200, G = 300. Vodorod bog‘lar nechta?",
+        "o": [
+          "1500",
+          "1300",
+          "500",
+          "1000"
+        ],
+        "a": 1,
+        "e": "2 · 200 + 3 · 300 = 1300."
+      },
+      {
+        "q": "1000 nukleotidli ikki zanjirli DNK uzunligi qancha?",
+        "o": [
+          "85 nm",
+          "170 nm",
+          "3400 nm",
+          "340 nm"
+        ],
+        "a": 1,
+        "e": "500 juft · 0,34 = 170 nm."
+      },
+      {
+        "q": "DNKda 600 nukleotid, A = 150. Vodorod bog‘lar nechta?",
+        "o": [
+          "600",
+          "900",
+          "450",
+          "750"
+        ],
+        "a": 3,
+        "e": "G = 150: 2 · 150 + 3 · 150 = 750."
+      },
+      {
+        "q": "DNK bo‘lagida 40 juft nukleotid bor. Spiral necha aylana hosil qiladi?",
+        "o": [
+          "4",
+          "10",
+          "8",
+          "40"
+        ],
+        "a": 0,
+        "e": "Bir aylana — 10 juft."
+      },
+      {
+        "q": "Bir zanjirda 250 nukleotid bor. Fosfodiefir bog‘lar nechta?",
+        "o": [
+          "500",
+          "125",
+          "249",
+          "250"
+        ],
+        "a": 2,
+        "e": "250 − 1 = 249."
+      },
+      {
+        "q": "3 zanjirli oqsilda 51 aminokislota bor. Peptid bog‘lar nechta?",
+        "o": [
+          "50",
+          "51",
+          "48",
+          "17"
+        ],
+        "a": 2,
+        "e": "Har zanjirda −1: 51 − 3."
+      },
+      {
+        "q": "Hujayra RNKsining qariyb 80% i qaysi tur?",
+        "o": [
+          "r-RNK",
+          "DNK",
+          "i-RNK",
+          "t-RNK"
+        ],
+        "a": 0,
+        "e": "t-RNK ~15%, i-RNK ~3–5%."
+      },
+      {
+        "q": "DNKda S = 18% bo‘lsa, A necha foiz?",
+        "o": [
+          "36%",
+          "64%",
+          "18%",
+          "32%"
+        ],
+        "a": 3,
+        "e": "G = 18%, (100 − 36) : 2 = 32%."
+      },
+      {
+        "q": "DNK uzunligi 68 nm. Unda nechta nukleotid juft bor?",
+        "o": [
+          "68",
+          "200",
+          "400",
+          "20"
+        ],
+        "a": 1,
+        "e": "68 : 0,34 = 200."
+      }
+    ],
+    "3": [
+      {
+        "q": "Na⁺/K⁺ nasosi qanday tashish?",
+        "o": [
+          "Pinotsitoz",
+          "Faol tashish",
+          "Osmos",
+          "Diffuziya"
+        ],
+        "a": 1,
+        "e": "ATF sarflanadi."
+      },
+      {
+        "q": "Glukoza oqsil orqali energiyasiz o‘tishi qanday ataladi?",
+        "o": [
+          "Fagotsitoz",
+          "Ekzotsitoz",
+          "Faol tashish",
+          "Yengillashgan diffuziya"
+        ],
+        "a": 3,
+        "e": "Energiya kerak emas."
+      },
+      {
+        "q": "Qattiq zarralarni yutish qanday ataladi?",
+        "o": [
+          "Fagotsitoz",
+          "Pinotsitoz",
+          "Osmos",
+          "Diffuziya"
+        ],
+        "a": 0,
+        "e": "Pinotsitoz — suyuqlik."
+      },
+      {
+        "q": "Eritrotsit toza suvda nima bo‘ladi?",
+        "o": [
+          "Bo‘linadi",
+          "O‘zgarmaydi",
+          "Shishib yoriladi",
+          "Burishadi"
+        ],
+        "a": 2,
+        "e": "Gipotonik eritma."
+      },
+      {
+        "q": "Eritrotsit qaysi eritmada o‘zgarmaydi?",
+        "o": [
+          "To‘yingan tuz",
+          "10% NaCl",
+          "0,9% NaCl",
+          "Toza suv"
+        ],
+        "a": 2,
+        "e": "Izotonik eritma."
+      },
+      {
+        "q": "Prokariot ribosomasi qanday?",
+        "o": [
+          "70S",
+          "80S",
+          "90S",
+          "60S"
+        ],
+        "a": 0,
+        "e": "Eukariotda — 80S."
+      },
+      {
+        "q": "Osmosda membranadan nima o‘tadi?",
+        "o": [
+          "Kraxmal",
+          "Oqsil",
+          "Tuz",
+          "Suv"
+        ],
+        "a": 3,
+        "e": "Suv tuz ko‘p tomonga o‘tadi."
+      },
+      {
+        "q": "O‘z DNKsi bor organoid qaysi?",
+        "o": [
+          "Golji majmuasi",
+          "Mitoxondriya",
+          "Endoplazmatik to‘r",
+          "Lizosoma"
+        ],
+        "a": 1,
+        "e": "Xloroplastda ham bor."
+      },
+      {
+        "q": "Lavlagi qaynatilganda suv nega qizaradi?",
+        "o": [
+          "Osmos kuchayadi",
+          "Issiqlik membranani buzadi",
+          "Faol tashish boshlanadi",
+          "Pigment sintezlanadi"
+        ],
+        "a": 1,
+        "e": "Pigment tashqariga chiqadi."
+      },
+      {
+        "q": "Eukariot DNKsi qanday?",
+        "o": [
+          "Giston oqsilisiz",
+          "Faqat sitoplazmada",
+          "Halqali, plazmidali",
+          "Chiziqli, giston bilan"
+        ],
+        "a": 3,
+        "e": "Prokariotda — halqali."
+      }
+    ],
+    "4": [
+      {
+        "q": "360 g glukoza to‘liq parchalandi. Nechta ATF hosil bo‘ladi?",
+        "o": [
+          "76",
+          "72",
+          "114",
+          "38"
+        ],
+        "a": 0,
+        "e": "360 : 180 = 2 mol; 2 · 38."
+      },
+      {
+        "q": "360 g glukoza to‘liq parchalandi. ATFda necha kJ energiya to‘planadi?",
+        "o": [
+          "5600 kJ",
+          "1520 kJ",
+          "3040 kJ",
+          "2880 kJ"
+        ],
+        "a": 2,
+        "e": "76 · 40 = 3040 kJ."
+      },
+      {
+        "q": "152 ta ATF hosil bo‘ldi. Necha mol glukoza to‘liq parchalangan?",
+        "o": [
+          "8",
+          "38",
+          "4",
+          "2"
+        ],
+        "a": 2,
+        "e": "152 : 38 = 4."
+      },
+      {
+        "q": "7 mol glukozaning 2 moli to‘liq, 5 moli chala parchalandi. ATF nechta?",
+        "o": [
+          "86",
+          "76",
+          "96",
+          "266"
+        ],
+        "a": 0,
+        "e": "2 · 38 + 5 · 2 = 86."
+      },
+      {
+        "q": "540 g glukoza to‘liq parchalansa, necha mol O₂ sarflanadi?",
+        "o": [
+          "6",
+          "3",
+          "36",
+          "18"
+        ],
+        "a": 3,
+        "e": "3 mol · 6 = 18."
+      },
+      {
+        "q": "2 mol glukoza to‘liq parchalansa, necha mol suv hosil bo‘ladi?",
+        "o": [
+          "76",
+          "88",
+          "12",
+          "44"
+        ],
+        "a": 1,
+        "e": "2 · 44 = 88."
+      },
+      {
+        "q": "1 mol glukoza to‘liq parchalanganda issiqlik sifatida necha kJ ajraladi?",
+        "o": [
+          "2800 kJ",
+          "1280 kJ",
+          "1160 kJ",
+          "1520 kJ"
+        ],
+        "a": 1,
+        "e": "2800 − 1520 = 1280."
+      },
+      {
+        "q": "Glikolizda ATFda to‘plangan energiya necha kJ?",
+        "o": [
+          "200 kJ",
+          "120 kJ",
+          "40 kJ",
+          "80 kJ"
+        ],
+        "a": 3,
+        "e": "2 · 40 = 80 kJ."
+      },
+      {
+        "q": "3 mol glukoza faqat glikolizgacha parchalandi. Necha kJ issiqlik ajraladi?",
+        "o": [
+          "360 kJ",
+          "120 kJ",
+          "240 kJ",
+          "600 kJ"
+        ],
+        "a": 0,
+        "e": "3 · 120 = 360 kJ."
+      },
+      {
+        "q": "ATF sintezidan 1 mol glukozada necha mol suv hosil bo‘ladi?",
+        "o": [
+          "44",
+          "36",
+          "38",
+          "6"
+        ],
+        "a": 2,
+        "e": "44 − 6 = 38."
+      }
+    ],
+    "5": [
+      {
+        "q": "Reduplikatsiyani qaysi ferment bajaradi?",
+        "o": [
+          "RNK-polimeraza",
+          "Restriktaza",
+          "DNK-polimeraza",
+          "Ligaza"
+        ],
+        "a": 2,
+        "e": "Transkripsiya — RNK-polimeraza."
+      },
+      {
+        "q": "Reduplikatsiya nega yarim konservativ?",
+        "o": [
+          "Yangi DNKda bitta eski, bitta yangi zanjir",
+          "Faqat RNK nusxalanadi",
+          "Ikkala zanjir eski",
+          "Ikkala zanjir yangi"
+        ],
+        "a": 0,
+        "e": "Eski zanjir matritsa bo‘ladi."
+      },
+      {
+        "q": "Splaysingda nima kesiladi?",
+        "o": [
+          "Kodonlar",
+          "Ribosomalar",
+          "Ekzonlar",
+          "Intronlar"
+        ],
+        "a": 3,
+        "e": "Ekzonlar ulanadi."
+      },
+      {
+        "q": "Translyatsiya qaysi kodondan boshlanadi?",
+        "o": [
+          "UAA",
+          "AUG",
+          "UGA",
+          "UAG"
+        ],
+        "a": 1,
+        "e": "AUG — metionin."
+      },
+      {
+        "q": "Bitta i-RNKda bir necha ribosoma qanday ataladi?",
+        "o": [
+          "Plazmida",
+          "Polisoma",
+          "Ekzon",
+          "Nukleoid"
+        ],
+        "a": 1,
+        "e": "Oqsil tez sintezlanadi."
+      },
+      {
+        "q": "Oqsilda 120 aminokislota (har biri 110). Oqsil massasi qancha?",
+        "o": [
+          "41 400",
+          "248 400",
+          "12 000",
+          "13 200"
+        ],
+        "a": 3,
+        "e": "120 · 110 = 13 200."
+      },
+      {
+        "q": "Oqsilda 120 aminokislota. Genning ikki zanjiri massasi qancha (nukleotid 345)?",
+        "o": [
+          "248 400",
+          "124 200",
+          "13 200",
+          "41 400"
+        ],
+        "a": 0,
+        "e": "720 · 345 = 248 400."
+      },
+      {
+        "q": "i-RNKda 600 nukleotid, 150 tasi intron. Oqsilda nechta aminokislota?",
+        "o": [
+          "50",
+          "450",
+          "150",
+          "200"
+        ],
+        "a": 2,
+        "e": "450 : 3 = 150."
+      },
+      {
+        "q": "i-RNKda 900 nukleotid, 300 tasi intron. Oqsilda nechta aminokislota?",
+        "o": [
+          "600",
+          "100",
+          "200",
+          "300"
+        ],
+        "a": 2,
+        "e": "600 : 3 = 200."
+      },
+      {
+        "q": "Oqsil 80 aminokislotali. Genning bir zanjirida nechta nukleotid (stop-kodonsiz)?",
+        "o": [
+          "240",
+          "80",
+          "480",
+          "160"
+        ],
+        "a": 0,
+        "e": "80 · 3 = 240."
+      }
+    ],
+    "6": [
+      {
+        "q": "Odamda mitoz metafazasida nechta xromatida bor?",
+        "o": [
+          "184",
+          "23",
+          "46",
+          "92"
+        ],
+        "a": 3,
+        "e": "46 xromosoma · 2."
+      },
+      {
+        "q": "Odamda mitoz anafazasida nechta xromosoma bor?",
+        "o": [
+          "23",
+          "92",
+          "69",
+          "46"
+        ],
+        "a": 1,
+        "e": "Xromatidalar ajralib, 4n."
+      },
+      {
+        "q": "Bug‘doy 2n = 42. Gametada nechta xromosoma?",
+        "o": [
+          "42",
+          "21",
+          "84",
+          "63"
+        ],
+        "a": 1,
+        "e": "42 : 2 = 21."
+      },
+      {
+        "q": "Bug‘doy 2n = 42. Endospermda (3n) nechta xromosoma?",
+        "o": [
+          "84",
+          "21",
+          "42",
+          "63"
+        ],
+        "a": 3,
+        "e": "3 · 21 = 63."
+      },
+      {
+        "q": "Mitoz anafazasidagi formula qaysi?",
+        "o": [
+          "4n4c",
+          "2n2c",
+          "1n2c",
+          "2n4c"
+        ],
+        "a": 0,
+        "e": "Xromatidalar qutblarga."
+      },
+      {
+        "q": "Meyoz I telofazasidagi formula qaysi?",
+        "o": [
+          "1n1c",
+          "2n4c",
+          "1n2c",
+          "2n2c"
+        ],
+        "a": 2,
+        "e": "Xromosoma ikki xromatidali qoladi."
+      },
+      {
+        "q": "Gomologik xromosomalar qachon ajraladi?",
+        "o": [
+          "Interfazada",
+          "Mitoz anafazasida",
+          "Meyoz I anafazasida",
+          "Meyoz II anafazasida"
+        ],
+        "a": 2,
+        "e": "Meyoz I — reduksion."
+      },
+      {
+        "q": "2n = 8 bo‘lsa, gametalarda xromosomalar kombinatsiyasi nechta?",
+        "o": [
+          "16",
+          "4",
+          "256",
+          "8"
+        ],
+        "a": 0,
+        "e": "n = 4: 2⁴ = 16."
+      },
+      {
+        "q": "2n = 46 hujayra G₂ davrida nechta DNK molekulasiga ega?",
+        "o": [
+          "46",
+          "23",
+          "184",
+          "92"
+        ],
+        "a": 3,
+        "e": "2n4c: 4c = 92."
+      },
+      {
+        "q": "Meyoz II telofazasidagi formula qaysi?",
+        "o": [
+          "4n4c",
+          "1n1c",
+          "2n2c",
+          "1n2c"
+        ],
+        "a": 1,
+        "e": "Xromatidalar ajralgan."
+      }
+    ],
+    "7": [
+      {
+        "q": "100 ta birlamchi spermatotsitdan nechta spermatozoid hosil bo‘ladi?",
+        "o": [
+          "200",
+          "400",
+          "800",
+          "100"
+        ],
+        "a": 1,
+        "e": "100 · 4 = 400."
+      },
+      {
+        "q": "100 ta birlamchi ovotsitdan nechta tuxum hujayra hosil bo‘ladi?",
+        "o": [
+          "400",
+          "300",
+          "200",
+          "100"
+        ],
+        "a": 3,
+        "e": "Har biridan 1 tuxum."
+      },
+      {
+        "q": "50 ta birlamchi ovotsitdan nechta yo‘naltiruvchi tanacha hosil bo‘ladi?",
+        "o": [
+          "150",
+          "100",
+          "200",
+          "50"
+        ],
+        "a": 0,
+        "e": "50 · 3 = 150."
+      },
+      {
+        "q": "Olma 2n = 34. Endospermda nechta xromosoma?",
+        "o": [
+          "17",
+          "68",
+          "51",
+          "34"
+        ],
+        "a": 2,
+        "e": "3 · 17 = 51."
+      },
+      {
+        "q": "Olma 2n = 34. Chang spermiysida nechta xromosoma?",
+        "o": [
+          "34",
+          "51",
+          "17",
+          "68"
+        ],
+        "a": 2,
+        "e": "Gameta — n."
+      },
+      {
+        "q": "Murtak xaltasida nechta yadro bor?",
+        "o": [
+          "8",
+          "2",
+          "4",
+          "7"
+        ],
+        "a": 0,
+        "e": "7 hujayra, 8 yadro."
+      },
+      {
+        "q": "Yo‘sinlarda qaysi nasl ustun?",
+        "o": [
+          "Endosperm",
+          "Zigota",
+          "Sporofit",
+          "Gametofit"
+        ],
+        "a": 3,
+        "e": "Qirqquloqda — sporofit."
+      },
+      {
+        "q": "Qirqquloqning bargli tanasi qaysi nasl?",
+        "o": [
+          "Gametofit",
+          "Sporofit",
+          "Gameta",
+          "Spora"
+        ],
+        "a": 1,
+        "e": "Gametofiti — mayda yuraksimon o‘simta."
+      },
+      {
+        "q": "Shakllanish davri qaysi jarayonda bo‘ladi?",
+        "o": [
+          "Ikkalasida ham",
+          "Spermatogenezda",
+          "Mitozda",
+          "Ovogenezda"
+        ],
+        "a": 1,
+        "e": "Spermatozoid dum oladi."
+      },
+      {
+        "q": "Ichki urug‘lanish qaysi hayvonda bo‘ladi?",
+        "o": [
+          "Baqada",
+          "Gidrada",
+          "Baliqda",
+          "Qushda"
+        ],
+        "a": 3,
+        "e": "Baliq va baqada — tashqi."
+      }
+    ],
+    "8": [
+      {
+        "q": "IV qon guruhi qanday irsiylanishga misol?",
+        "o": [
+          "Kodominantlik",
+          "Chala dominantlik",
+          "To‘liq dominantlik",
+          "Pleyotropiya"
+        ],
+        "a": 0,
+        "e": "Ikkala allel ham ko‘rinadi."
+      },
+      {
+        "q": "Ona II (Iᴬi), ota III (Iᴮi). Bolada I guruh ehtimoli qancha?",
+        "o": [
+          "75%",
+          "0%",
+          "25%",
+          "50%"
+        ],
+        "a": 2,
+        "e": "ii — 1/4."
+      },
+      {
+        "q": "Ona I, ota IV guruh. Bolada IV guruh ehtimoli qancha?",
+        "o": [
+          "50%",
+          "100%",
+          "0%",
+          "25%"
+        ],
+        "a": 2,
+        "e": "Bolalar faqat II yoki III."
+      },
+      {
+        "q": "Ona I, ota IV guruh. Bolada II guruh ehtimoli qancha?",
+        "o": [
+          "50%",
+          "25%",
+          "100%",
+          "0%"
+        ],
+        "a": 0,
+        "e": "Iᴬi yoki Iᴮi teng."
+      },
+      {
+        "q": "Sheroz qo‘ylar (Aa) chatishtirildi. Tirik qolganlarning necha foizi kulrang?",
+        "o": [
+          "50%",
+          "75%",
+          "~33,3%",
+          "~66,7%"
+        ],
+        "a": 3,
+        "e": "2 : 1 nisbat — 2/3."
+      },
+      {
+        "q": "Pushti namozshomgullar (Aa) chatishtirilsa, pushti avlod ulushi qancha?",
+        "o": [
+          "75%",
+          "50%",
+          "100%",
+          "25%"
+        ],
+        "a": 1,
+        "e": "1 : 2 : 1."
+      },
+      {
+        "q": "O‘roqsimon hujayrali kamqonlik qaysi hodisaga misol?",
+        "o": [
+          "Kodominantlik",
+          "Pleyotropiya",
+          "Chala dominantlik",
+          "Polimeriya"
+        ],
+        "a": 1,
+        "e": "Bir gen ko‘p belgiga ta’sir qiladi."
+      },
+      {
+        "q": "I qon guruhli odam genotipi qanday?",
+        "o": [
+          "IᴮIᴮ",
+          "Iᴬi",
+          "IᴬIᴮ",
+          "ii"
+        ],
+        "a": 3,
+        "e": "Ikki retsessiv allel."
+      },
+      {
+        "q": "Qon guruhi genida nechta allel bor?",
+        "o": [
+          "3",
+          "4",
+          "6",
+          "2"
+        ],
+        "a": 0,
+        "e": "Iᴬ, Iᴮ, i — ko‘p allellik."
+      },
+      {
+        "q": "Letal gen bilan Aa × Aa chatishtirishda tirik avlodlar nisbati qanday?",
+        "o": [
+          "3 : 1",
+          "1 : 2 : 1",
+          "2 : 1",
+          "1 : 1"
+        ],
+        "a": 2,
+        "e": "AA nobud bo‘ladi."
+      }
+    ],
+    "9": [
+      {
+        "q": "Daltonik ota (XᵈY) × sog‘lom ona (XᴰXᴰ). Qizlarning necha foizi tashuvchi?",
+        "o": [
+          "0%",
+          "25%",
+          "100%",
+          "50%"
+        ],
+        "a": 2,
+        "e": "Qizlar otadan Xᵈ oladi."
+      },
+      {
+        "q": "Daltonik ota × sog‘lom ona. O‘g‘illarning necha foizi daltonik?",
+        "o": [
+          "0%",
+          "25%",
+          "100%",
+          "50%"
+        ],
+        "a": 0,
+        "e": "O‘g‘il otadan Y oladi."
+      },
+      {
+        "q": "Tashuvchi ona (XᴰXᵈ) × daltonik ota (XᵈY). Qizlarning necha foizi daltonik?",
+        "o": [
+          "25%",
+          "0%",
+          "100%",
+          "50%"
+        ],
+        "a": 3,
+        "e": "XᵈXᵈ yoki XᴰXᵈ."
+      },
+      {
+        "q": "Tashuvchi ona × sog‘lom ota. Barcha bolalarning necha foizi kasal?",
+        "o": [
+          "75%",
+          "25%",
+          "0%",
+          "50%"
+        ],
+        "a": 1,
+        "e": "Faqat o‘g‘illarning yarmi."
+      },
+      {
+        "q": "Tashuvchi ona × sog‘lom ota. Qizlarning necha foizi tashuvchi?",
+        "o": [
+          "100%",
+          "50%",
+          "0%",
+          "25%"
+        ],
+        "a": 1,
+        "e": "XᴴXᴴ yoki XᴴXʰ."
+      },
+      {
+        "q": "Qushlarda qaysi jins geterogametali?",
+        "o": [
+          "Erkak",
+          "Ikkalasi ham",
+          "Hech qaysi",
+          "Urg‘ochi"
+        ],
+        "a": 3,
+        "e": "Urg‘ochi — ZW."
+      },
+      {
+        "q": "Chigirtkada jins qanday belgilanadi?",
+        "o": [
+          "XX–X0",
+          "ZZ–Z0",
+          "ZW–ZZ",
+          "XX–XY"
+        ],
+        "a": 0,
+        "e": "Erkakda bitta X."
+      },
+      {
+        "q": "Y ga birikkan belgi kimdan kimga o‘tadi?",
+        "o": [
+          "Otadan qizga",
+          "Onadan o‘g‘ilga",
+          "Otadan o‘g‘ilga",
+          "Onadan qizga"
+        ],
+        "a": 2,
+        "e": "Y faqat erkakda."
+      },
+      {
+        "q": "Qiz daltonik bo‘lishi uchun nima kerak?",
+        "o": [
+          "Faqat ona tashuvchi",
+          "Faqat ota daltonik",
+          "Ota daltonik, ona kamida tashuvchi",
+          "Bobosi daltonik"
+        ],
+        "a": 2,
+        "e": "Qizga ikkita Xᵈ kerak."
+      },
+      {
+        "q": "Gemofiliya geni qaysi xromosomada joylashgan?",
+        "o": [
+          "X xromosomada",
+          "Z xromosomada",
+          "21-xromosomada",
+          "Y xromosomada"
+        ],
+        "a": 0,
+        "e": "X ga birikkan retsessiv."
+      }
+    ],
+    "10": [
+      {
+        "q": "Boshoqdagi donlar: 14 (2 ta), 16 (5 ta), 18 (3 ta). O‘rtacha qiymat qancha?",
+        "o": [
+          "18",
+          "15,5",
+          "16",
+          "16,2"
+        ],
+        "a": 3,
+        "e": "(28 + 80 + 54) : 10."
+      },
+      {
+        "q": "Barglar: 10 sm (4 ta), 12 sm (4 ta), 14 sm (2 ta). O‘rtacha uzunlik qancha?",
+        "o": [
+          "12 sm",
+          "11,6 sm",
+          "10,8 sm",
+          "13 sm"
+        ],
+        "a": 1,
+        "e": "(40 + 48 + 28) : 10."
+      },
+      {
+        "q": "Xrizantema n = 9. Tetraploidda nechta xromosoma?",
+        "o": [
+          "54",
+          "36",
+          "27",
+          "18"
+        ],
+        "a": 1,
+        "e": "4 · 9 = 36."
+      },
+      {
+        "q": "Xrizantema n = 9. Geksaploidda nechta xromosoma?",
+        "o": [
+          "45",
+          "63",
+          "36",
+          "54"
+        ],
+        "a": 3,
+        "e": "6 · 9 = 54."
+      },
+      {
+        "q": "2n = 46 bo‘lsa, monosomiyada nechta xromosoma?",
+        "o": [
+          "45",
+          "47",
+          "23",
+          "44"
+        ],
+        "a": 0,
+        "e": "2n − 1."
+      },
+      {
+        "q": "Xromosoma qismining 180° burilishi qanday ataladi?",
+        "o": [
+          "Translokatsiya",
+          "Duplikatsiya",
+          "Inversiya",
+          "Deletsiya"
+        ],
+        "a": 2,
+        "e": "Deletsiya — yo‘qolish."
+      },
+      {
+        "q": "Qismning boshqa xromosomaga o‘tishi qanday ataladi?",
+        "o": [
+          "Duplikatsiya",
+          "Monosomiya",
+          "Translokatsiya",
+          "Inversiya"
+        ],
+        "a": 2,
+        "e": "Xromosoma mutatsiyasi."
+      },
+      {
+        "q": "Qaysi biri kombinativ o‘zgaruvchanlik manbai?",
+        "o": [
+          "Krossingover",
+          "Poliploidiya",
+          "Deletsiya",
+          "Reaksiya normasi"
+        ],
+        "a": 0,
+        "e": "Mustaqil tarqalish va tasodifiy urug‘lanish ham."
+      },
+      {
+        "q": "Teri hujayrasidagi mutatsiya bolaga jinsiy yo‘l bilan o‘tadimi?",
+        "o": [
+          "Faqat o‘g‘ilga",
+          "Faqat qizga",
+          "Ha, doim",
+          "Yo‘q, u somatik"
+        ],
+        "a": 3,
+        "e": "Generativ mutatsiya o‘tadi."
+      },
+      {
+        "q": "O‘roqsimon hujayrali kamqonlik qanday mutatsiya natijasi?",
+        "o": [
+          "Translokatsiya",
+          "Bitta nukleotid almashinishi",
+          "Monosomiya",
+          "Poliploidiya"
+        ],
+        "a": 1,
+        "e": "Bitta aminokislota o‘zgaradi."
+      }
+    ],
+    "11": [
+      {
+        "q": "DNKni kesuvchi ferment qaysi?",
+        "o": [
+          "Ligaza",
+          "Restriktaza",
+          "DNK-polimeraza",
+          "Amilaza"
+        ],
+        "a": 1,
+        "e": "Ligaza — ulaydi."
+      },
+      {
+        "q": "DNK bo‘laklarini ulovchi ferment qaysi?",
+        "o": [
+          "Lipaza",
+          "RNK-polimeraza",
+          "Restriktaza",
+          "Ligaza"
+        ],
+        "a": 3,
+        "e": "«Yelim» vazifasi."
+      },
+      {
+        "q": "Gen muhandisligida ko‘p ishlatiladigan vektor qaysi?",
+        "o": [
+          "Plazmida",
+          "Lizosoma",
+          "Mitoxondriya",
+          "Ribosoma"
+        ],
+        "a": 0,
+        "e": "Virus ham vektor bo‘ladi."
+      },
+      {
+        "q": "EcoRI qanday uch hosil qiladi?",
+        "o": [
+          "To‘mtoq",
+          "Halqali",
+          "Yopishqoq",
+          "Uchsiz"
+        ],
+        "a": 2,
+        "e": "HpaI — to‘mtoq."
+      },
+      {
+        "q": "EcoRI GAATTC ni G va A orasidan kesadi. Yopishqoq uch qanday?",
+        "o": [
+          "CCGG",
+          "TTCG",
+          "AATT",
+          "GAAT"
+        ],
+        "a": 2,
+        "e": "…AAG | AATTCGG…"
+      },
+      {
+        "q": "Begona geni bor organizm qanday ataladi?",
+        "o": [
+          "Transgen",
+          "Geterozigota",
+          "Monosomik",
+          "Poliploid"
+        ],
+        "a": 0,
+        "e": "GMO."
+      },
+      {
+        "q": "Hozir insulinni nima ishlab chiqaradi?",
+        "o": [
+          "Cho‘chqa oshqozoni",
+          "Achitqi spirti",
+          "Qo‘y suti",
+          "Odam geni kiritilgan bakteriya"
+        ],
+        "a": 3,
+        "e": "Arzon va allergiyasiz."
+      },
+      {
+        "q": "Doli qo‘yi qaysi yili klonlangan?",
+        "o": [
+          "2006",
+          "1996",
+          "1928",
+          "1953"
+        ],
+        "a": 1,
+        "e": "Birinchi klonlangan sutemizuvchi."
+      },
+      {
+        "q": "Gibridoma nima?",
+        "o": [
+          "Plazmida",
+          "Duragay hujayra",
+          "Restriktaza",
+          "Transgen o‘simlik"
+        ],
+        "a": 1,
+        "e": "Hujayra muhandisligi mahsuloti."
+      },
+      {
+        "q": "Klon haqida qaysi fikr to‘g‘ri?",
+        "o": [
+          "Xotirasi ham bir xil",
+          "Hayot tajribasi bir xil",
+          "Hamma jihatdan bir xil",
+          "Faqat yadro genlari bir xil"
+        ],
+        "a": 3,
+        "e": "Tajriba genda yozilmaydi."
+      }
+    ],
+    "12": [
+      {
+        "q": "O‘t 10 000 kg → chigirtka → baqa → ilon → burgut. Burgut massasi qancha?",
+        "o": [
+          "1 kg",
+          "0,1 kg",
+          "100 kg",
+          "10 kg"
+        ],
+        "a": 0,
+        "e": "Har bo‘g‘inda 10%."
+      },
+      {
+        "q": "Burgut 5 kg og‘irlashdi (o‘t → sug‘ur → burgut). Qancha o‘t kerak?",
+        "o": [
+          "5000 kg",
+          "250 kg",
+          "500 kg",
+          "50 kg"
+        ],
+        "a": 2,
+        "e": "5 · 10 · 10."
+      },
+      {
+        "q": "O‘t → quyon → tulki. Tulki 2 kg og‘irlashishi uchun qancha o‘t kerak?",
+        "o": [
+          "20 kg",
+          "2000 kg",
+          "200 kg",
+          "40 kg"
+        ],
+        "a": 2,
+        "e": "2 · 10 · 10."
+      },
+      {
+        "q": "Fitoplankton 4000 kg → zooplankton → baliq. Baliq massasi qancha?",
+        "o": [
+          "40 kg",
+          "80 kg",
+          "4 kg",
+          "400 kg"
+        ],
+        "a": 0,
+        "e": "4000 · 0,1 · 0,1."
+      },
+      {
+        "q": "Zamburug‘lar ekosistemada qanday vazifada?",
+        "o": [
+          "I tartibli konsument",
+          "II tartibli konsument",
+          "Produtsent",
+          "Redutsent"
+        ],
+        "a": 3,
+        "e": "Qoldiqni parchalaydi."
+      },
+      {
+        "q": "Libix qonuni nimani bildiradi?",
+        "o": [
+          "Energiyaning 10% i o‘tadi",
+          "Cheklovchi omil — me’yordan eng ko‘p og‘gani",
+          "Tur — evolutsiya birligi",
+          "Hamma omil teng"
+        ],
+        "a": 1,
+        "e": "Cheklovchi omil qonuni."
+      },
+      {
+        "q": "Detrit zanjiri nimadan boshlanadi?",
+        "o": [
+          "Quyoshdan",
+          "O‘lik qoldiqdan",
+          "Yirtqichdan",
+          "Yashil o‘simlikdan"
+        ],
+        "a": 1,
+        "e": "Yaylov zanjiri — o‘simlikdan."
+      },
+      {
+        "q": "Ekosistemaning jonsiz qismi qanday ataladi?",
+        "o": [
+          "Populyatsiya",
+          "Biosfera",
+          "Biotsenoz",
+          "Biotop"
+        ],
+        "a": 3,
+        "e": "Tirik jamoa — biotsenoz."
+      },
+      {
+        "q": "Bo‘rilar yo‘qotilsa nima bo‘ladi?",
+        "o": [
+          "Kiyik ko‘payib, o‘t tugaydi",
+          "O‘t ko‘payadi",
+          "Kiyik kamayadi",
+          "Hech narsa o‘zgarmaydi"
+        ],
+        "a": 0,
+        "e": "Keyin kiyik ham qiriladi."
+      },
+      {
+        "q": "Inson faoliyati ta’siri qaysi omil?",
+        "o": [
+          "Cheklovchi",
+          "Biotik",
+          "Antropogen",
+          "Abiotik"
+        ],
+        "a": 2,
+        "e": "Abiotik — jonsiz tabiat."
+      }
+    ],
+    "13": [
+      {
+        "q": "Retsessiv belgililar (aa) 9%. q nechaga teng?",
+        "o": [
+          "0,7",
+          "0,81",
+          "0,3",
+          "0,09"
+        ],
+        "a": 2,
+        "e": "q = √0,09."
+      },
+      {
+        "q": "Retsessiv belgililar 9%. Geterozigotalar necha foiz?",
+        "o": [
+          "42%",
+          "49%",
+          "9%",
+          "21%"
+        ],
+        "a": 0,
+        "e": "2 · 0,7 · 0,3 = 0,42."
+      },
+      {
+        "q": "Retsessiv belgililar 9%. Dominant gomozigotalar necha foiz?",
+        "o": [
+          "70%",
+          "91%",
+          "42%",
+          "49%"
+        ],
+        "a": 3,
+        "e": "p² = 0,7² = 0,49."
+      },
+      {
+        "q": "Retsessiv belgililar 16%. Geterozigotalar necha foiz?",
+        "o": [
+          "16%",
+          "48%",
+          "24%",
+          "36%"
+        ],
+        "a": 1,
+        "e": "q = 0,4, p = 0,6: 2 · 0,6 · 0,4."
+      },
+      {
+        "q": "Retsessiv belgililar 4%. Dominant gomozigotalar necha foiz?",
+        "o": [
+          "32%",
+          "64%",
+          "96%",
+          "80%"
+        ],
+        "a": 1,
+        "e": "q = 0,2, p = 0,8: p² = 0,64."
+      },
+      {
+        "q": "Albinizm 1 : 10 000. Tashuvchilar taxminan necha foiz?",
+        "o": [
+          "~99%",
+          "~0,01%",
+          "~1%",
+          "~2%"
+        ],
+        "a": 3,
+        "e": "2 · 0,99 · 0,01 ≈ 0,0198."
+      },
+      {
+        "q": "p = 0,9 bo‘lsa, q nechaga teng?",
+        "o": [
+          "0,1",
+          "0,81",
+          "0,01",
+          "0,9"
+        ],
+        "a": 0,
+        "e": "p + q = 1."
+      },
+      {
+        "q": "Evolutsiyaning yagona yo‘naltiruvchi omili qaysi?",
+        "o": [
+          "Genlar dreyfi",
+          "Populyatsiya to‘lqinlari",
+          "Tabiiy tanlanish",
+          "Alohidalanish"
+        ],
+        "a": 2,
+        "e": "Qolganlari tasodifiy."
+      },
+      {
+        "q": "Kichik guruhda genlar ulushining tasodifiy o‘zgarishi nima?",
+        "o": [
+          "Mutatsiya",
+          "Migratsiya",
+          "Genlar dreyfi",
+          "Tabiiy tanlanish"
+        ],
+        "a": 2,
+        "e": "Dreyf kichik populyatsiyada kuchli."
+      },
+      {
+        "q": "Hardi–Vaynberg qonuni sharti qaysi?",
+        "o": [
+          "Erkin chatishish",
+          "Kuchli tanlanish",
+          "Ko‘p migratsiya",
+          "Kichik populyatsiya"
+        ],
+        "a": 0,
+        "e": "Mutatsiya, migratsiya, tanlanish yo‘q."
+      }
+    ],
+    "14": [
+      {
+        "q": "Qayin kapalagining qora formasi ko‘payishi qaysi tanlanish?",
+        "o": [
+          "Stabillashtiruvchi",
+          "Dizruptiv",
+          "Sun’iy",
+          "Harakatlantiruvchi"
+        ],
+        "a": 3,
+        "e": "O‘rtacha belgi siljigan."
+      },
+      {
+        "q": "Ikki chekka forma saqlanib qoladigan tanlanish qaysi?",
+        "o": [
+          "Jinsiy",
+          "Dizruptiv",
+          "Stabillashtiruvchi",
+          "Harakatlantiruvchi"
+        ],
+        "a": 1,
+        "e": "O‘rtachasi yo‘qoladi."
+      },
+      {
+        "q": "Zararsiz pashshaning ariga o‘xshashi nima?",
+        "o": [
+          "Konvergensiya",
+          "Mimikriya",
+          "Divergensiya",
+          "Himoya rangi"
+        ],
+        "a": 1,
+        "e": "Ogohlantiruvchi rang — xonqizi."
+      },
+      {
+        "q": "Odam qo‘li va kit suzgichi qanday organlar?",
+        "o": [
+          "Analogik",
+          "Rudiment",
+          "Atavizm",
+          "Gomologik"
+        ],
+        "a": 3,
+        "e": "Divergensiya natijasi."
+      },
+      {
+        "q": "Kapalak va qush qanoti qanday organlar?",
+        "o": [
+          "Analogik",
+          "Embrional",
+          "Rudiment",
+          "Gomologik"
+        ],
+        "a": 0,
+        "e": "Konvergensiya natijasi."
+      },
+      {
+        "q": "Geografik to‘siq orqali tur hosil bo‘lishi qanday ataladi?",
+        "o": [
+          "Konvergent",
+          "Stabil",
+          "Allopatrik",
+          "Simpatrik"
+        ],
+        "a": 2,
+        "e": "Simpatrik — bir hududda."
+      },
+      {
+        "q": "Poliploidiya orqali yangi tur qanday hosil bo‘ladi?",
+        "o": [
+          "Allopatrik",
+          "Geografik",
+          "Simpatrik",
+          "Konvergent"
+        ],
+        "a": 2,
+        "e": "Bir hududda ajraladi."
+      },
+      {
+        "q": "Antibiotikni chala ichish nega xavfli?",
+        "o": [
+          "Chidamli bakteriyalar qolib ko‘payadi",
+          "Immunitet kuchayadi",
+          "Virus ko‘payadi",
+          "Bakteriya mutatsiyasi to‘xtaydi"
+        ],
+        "a": 0,
+        "e": "Tanlanish ko‘z oldida."
+      },
+      {
+        "q": "Konspektda nechta tur mezoni sanalgan?",
+        "o": [
+          "3",
+          "8",
+          "4",
+          "6"
+        ],
+        "a": 3,
+        "e": "Morfologik, fiziologik, genetik, ekologik, geografik, biokimyoviy."
+      },
+      {
+        "q": "Jirafa bo‘yni qanday uzaygan?",
+        "o": [
+          "Cho‘zilaverib uzaygan",
+          "Uzun bo‘yinlilar omon qolib ko‘p nasl qoldirgan",
+          "Bir avlodda o‘sgan",
+          "Mashq tufayli irsiylangan"
+        ],
+        "a": 1,
+        "e": "Tabiiy tanlanish."
+      }
+    ]
+  }
+}

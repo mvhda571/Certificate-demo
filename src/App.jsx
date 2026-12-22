@@ -32,6 +32,8 @@ const HistoryGradesPage = lazyPage(() => import('./pages/HistoryGradesPage'), 'H
 const HistoryGradePage = lazyPage(() => import('./pages/HistoryGradePage'), 'HistoryGradePage')
 const PhysicsGradesPage = lazyPage(() => import('./pages/PhysicsPage'), 'PhysicsGradesPage')
 const PhysicsGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'PhysicsGradePage')
+const BiologyGradesPage = lazyPage(() => import('./pages/PhysicsPage'), 'BiologyGradesPage')
+const BiologyGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'BiologyGradePage')
 const MathGradesPage = lazyPage(() => import('./pages/MathGradesPage'), 'MathGradesPage')
 const MathTrackPage = lazyPage(() => import('./pages/MathGradesPage'), 'MathTrackPage')
 const UzbekGradePage = lazyPage(() => import('./pages/UzbekGradePage'), 'UzbekGradePage')
@@ -148,6 +150,8 @@ function App() {
                   <Route path="/subjects/tarix/grade/:gradeId/:track" element={<HistoryGradePage />} />
                   <Route path="/subjects/fizika" element={<PhysicsGradesPage />} />
                   <Route path="/subjects/fizika/grade/:gradeId" element={<PhysicsGradePage />} />
+                  <Route path="/subjects/biologiya" element={<BiologyGradesPage />} />
+                  <Route path="/subjects/biologiya/grade/:gradeId" element={<BiologyGradePage />} />
                   <Route path="/subjects/ona-tili-adabiyot" element={<LanguageLiteratureGradesPage />} />
                   <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId" element={<LanguageLiteratureGradePage />} />
                   <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId/:section" element={<LanguageLiteratureGradePage />} />

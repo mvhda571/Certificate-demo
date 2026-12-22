@@ -1,0 +1,726 @@
+{
+  "midterm": [
+    {
+      "t": 1,
+      "q": "Biologiya nimani o‘rganadi?",
+      "o": [
+        "Faqat o‘simliklarni",
+        "Yer qobig‘ini",
+        "Faqat hayvonlar xulqini",
+        "Tirik organizmlar tuzilishi, hayoti va rivojlanishini"
+      ],
+      "a": 3,
+      "e": "bios — hayot, logos — ta’limot."
+    },
+    {
+      "t": 1,
+      "q": "Uzunlik, vazn va haroratni qayd etish qaysi metod?",
+      "o": [
+        "Tajriba",
+        "O‘lchash",
+        "Taqqoslash",
+        "Kuzatish"
+      ],
+      "a": 1,
+      "e": "O‘lchash — miqdoriy qayd."
+    },
+    {
+      "t": 2,
+      "q": "Qaysi organizmlar eukariot?",
+      "o": [
+        "Sianobakteriyalar",
+        "Zamburug‘lar",
+        "Tugunak bakteriyalar",
+        "Bakteriyalar"
+      ],
+      "a": 1,
+      "e": "Bakteriyalar — prokariot."
+    },
+    {
+      "t": 2,
+      "q": "O‘simliklar tasnifidagi eng katta takson qaysi?",
+      "o": [
+        "Tip",
+        "Sinf",
+        "Oila",
+        "Bo‘lim"
+      ],
+      "a": 3,
+      "e": "Hayvonlarda — tip."
+    },
+    {
+      "t": 3,
+      "q": "Shar shaklidagi bakteriya qanday ataladi?",
+      "o": [
+        "Kokk",
+        "Spirilla",
+        "Vibrion",
+        "Batsilla"
+      ],
+      "a": 0,
+      "e": "Kokk — shar."
+    },
+    {
+      "t": 3,
+      "q": "Oddiy amyoba nima yordamida harakatlanadi?",
+      "o": [
+        "Kiprikchalar",
+        "Parapodiya",
+        "Soxta oyoq",
+        "Xivchin"
+      ],
+      "a": 2,
+      "e": "Evglena — xivchin, tufelka — kiprikcha."
+    },
+    {
+      "t": 4,
+      "q": "Qaysi o‘t ko‘p yillik?",
+      "o": [
+        "Bug‘doy",
+        "Sabzi",
+        "Sebarga",
+        "Karam"
+      ],
+      "a": 2,
+      "e": "Bug‘doy — bir yillik, sabzi va karam — ikki yillik."
+    },
+    {
+      "t": 4,
+      "q": "Raffleziya qanday o‘simlik?",
+      "o": [
+        "Parazit",
+        "Suvo‘t",
+        "Ochiq urug‘li",
+        "Sporali"
+      ],
+      "a": 0,
+      "e": "Parazitlar: zarpechak, shumg‘iya, raffleziya."
+    },
+    {
+      "t": 5,
+      "q": "Ochiq urug‘lilarda urug‘ qayerda joylashadi?",
+      "o": [
+        "Sporangiyda",
+        "Tuguncha ichida",
+        "Meva ichida",
+        "Qubba tangachasida ochiq"
+      ],
+      "a": 3,
+      "e": "Yopiq urug‘lilarda — meva ichida."
+    },
+    {
+      "t": 5,
+      "q": "Qaysi oila bir urug‘pallalilarga kiradi?",
+      "o": [
+        "Ra’nodoshlar",
+        "Bug‘doydoshlar",
+        "Karamdoshlar",
+        "Burchoqdoshlar"
+      ],
+      "a": 1,
+      "e": "Bir pallalilar: loladoshlar, piyozdoshlar, bug‘doydoshlar."
+    },
+    {
+      "t": 6,
+      "q": "Meduza qaysi tipga kiradi?",
+      "o": [
+        "Bo‘g‘imoyoqlilar",
+        "Knidariyalar",
+        "Halqali chuvalchanglar",
+        "Yassi chuvalchanglar"
+      ],
+      "a": 1,
+      "e": "Knidariyalar: gidra, meduza, aktiniya."
+    },
+    {
+      "t": 6,
+      "q": "Jigar qurti qaysi tipga kiradi?",
+      "o": [
+        "Halqali chuvalchanglar",
+        "Knidariyalar",
+        "To‘garak chuvalchanglar",
+        "Yassi chuvalchanglar"
+      ],
+      "a": 3,
+      "e": "Yassi: planariya, jigar qurti, tasmasimon chuvalchang."
+    },
+    {
+      "t": 7,
+      "q": "Reptiliyalarning terisi qanday?",
+      "o": [
+        "Muguz tangachali, quruq",
+        "Yalang‘och, nam",
+        "Shilimshiq tangachali",
+        "Patli"
+      ],
+      "a": 0,
+      "e": "Amfibiyada teri yalang‘och, nam."
+    },
+    {
+      "t": 7,
+      "q": "Ixtiologiya nimani o‘rganadi?",
+      "o": [
+        "Sutemizuvchilarni",
+        "Qushlarni",
+        "Baliqlarni",
+        "Amfibiyalarni"
+      ],
+      "a": 2,
+      "e": "Amfibiya va reptiliya — gerpetologiya."
+    },
+    {
+      "t": 8,
+      "q": "Kenguru qaysi guruhga kiradi?",
+      "o": [
+        "Tuxum qo‘yuvchilar",
+        "Kemiruvchilar",
+        "Xaltalilar",
+        "Yo‘ldoshlilar"
+      ],
+      "a": 2,
+      "e": "Xaltalilar: kenguru, koala."
+    },
+    {
+      "t": 8,
+      "q": "Qanotdagi patlar qanday ataladi?",
+      "o": [
+        "Qoqish patlari",
+        "Boshqarish patlari",
+        "Momiq patlar",
+        "Par"
+      ],
+      "a": 0,
+      "e": "Boshqarish patlari — dumda."
+    },
+    {
+      "t": 9,
+      "q": "Kalsiy yetishmasa nima bo‘ladi?",
+      "o": [
+        "Ko‘z xiralashadi",
+        "Fotosintez susayadi",
+        "Buqoq paydo bo‘ladi",
+        "Suyak va tish zaiflashadi"
+      ],
+      "a": 3,
+      "e": "Yod — buqoq, magniy — fotosintez."
+    },
+    {
+      "t": 9,
+      "q": "Suyuq tomchini yutish qanday ataladi?",
+      "o": [
+        "Diffuziya",
+        "Pinotsitoz",
+        "Osmos",
+        "Fagotsitoz"
+      ],
+      "a": 1,
+      "e": "«Pino — ichaman»."
+    },
+    {
+      "t": 10,
+      "q": "Suvni pastdan yuqoriga qaysi to‘qima tashiydi?",
+      "o": [
+        "Floema",
+        "Ksilema",
+        "Kollenxima",
+        "Epiderma"
+      ],
+      "a": 1,
+      "e": "«Ksilema — ko‘taradi suvni»."
+    },
+    {
+      "t": 10,
+      "q": "Qaysi mexanik to‘qima o‘lik hujayralardan iborat?",
+      "o": [
+        "Aerenxima",
+        "Meristema",
+        "Kollenxima",
+        "Sklerenxima"
+      ],
+      "a": 3,
+      "e": "Kollenxima — tirik."
+    },
+    {
+      "t": 11,
+      "q": "Suyak va tog‘ay qaysi to‘qimaga kiradi?",
+      "o": [
+        "Biriktiruvchi",
+        "Muskul",
+        "Nerv",
+        "Epiteliy"
+      ],
+      "a": 0,
+      "e": "Biriktiruvchi: suyak, tog‘ay, qon, limfa, yog‘."
+    },
+    {
+      "t": 11,
+      "q": "Neyronning kalta o‘simtalari qanday ataladi?",
+      "o": [
+        "Akson",
+        "Neyrogliya",
+        "Dendritlar",
+        "Trombotsitlar"
+      ],
+      "a": 2,
+      "e": "Uzun o‘simta — akson."
+    },
+    {
+      "t": 12,
+      "q": "Asosiy ildiz nimadan rivojlanadi?",
+      "o": [
+        "Boshqa ildizdan",
+        "Bargdan",
+        "Urug‘ murtagidan",
+        "Poyadan"
+      ],
+      "a": 2,
+      "e": "Qo‘shimcha — poya yoki bargdan."
+    },
+    {
+      "t": 12,
+      "q": "Zarpechakda qanday ildiz bor?",
+      "o": [
+        "So‘rg‘ich",
+        "Tayanch",
+        "Ildizmeva",
+        "Havo"
+      ],
+      "a": 0,
+      "e": "So‘rg‘ich ildiz: zarpechak, shumg‘iya."
+    },
+    {
+      "t": 13,
+      "q": "Ajriqda novdaning qaysi o‘zgargan shakli bor?",
+      "o": [
+        "Tugunak",
+        "Piyozbosh",
+        "Gajak",
+        "Ildizpoya"
+      ],
+      "a": 3,
+      "e": "Ildizpoya: yalpiz, qamish, ajriq."
+    },
+    {
+      "t": 14,
+      "q": "Ikki jinsli gul qanday bo‘ladi?",
+      "o": [
+        "Gulqo‘rg‘onsiz",
+        "Changchi va urug‘chi bitta gulda",
+        "Faqat urug‘chili",
+        "Faqat changchili"
+      ],
+      "a": 1,
+      "e": "Bir jinsli gulda faqat bittasi bor."
+    },
+    {
+      "t": 15,
+      "q": "G‘o‘zaning mevasi qaysi?",
+      "o": [
+        "Qo‘zoq",
+        "Ko‘sak",
+        "Don",
+        "Dukkak"
+      ],
+      "a": 1,
+      "e": "Ko‘sak: g‘o‘za, lola."
+    },
+    {
+      "t": 16,
+      "q": "Burun, traxeya, bronx va o‘pka qaysi sistemani tashkil etadi?",
+      "o": [
+        "Hazm",
+        "Ayirish",
+        "Qon aylanish",
+        "Nafas olish"
+      ],
+      "a": 3,
+      "e": "Nafas olish — gaz almashinuvi."
+    },
+    {
+      "t": 17,
+      "q": "Bosh va orqa miya qaysi nerv sistemasiga kiradi?",
+      "o": [
+        "Markaziy",
+        "Endokrin",
+        "Vegetativ",
+        "Periferik"
+      ],
+      "a": 0,
+      "e": "Periferik — nervlar va tugunlar."
+    },
+    {
+      "t": 18,
+      "q": "Halqali chuvalchangda nerv sistemasi qaysi tipda?",
+      "o": [
+        "To‘rsimon",
+        "Narvonsimon",
+        "Zanjirsimon",
+        "Naysimon"
+      ],
+      "a": 2,
+      "e": "Har segmentda bir juft tugun."
+    }
+  ],
+  "final": [
+    {
+      "t": 1,
+      "q": "Okulyar 10×, obyektiv 8×. Mikroskop necha marta kattalashtiradi?",
+      "o": [
+        "18",
+        "108",
+        "80",
+        "800"
+      ],
+      "a": 2,
+      "e": "10 · 8 = 80."
+    },
+    {
+      "t": 2,
+      "q": "Prokariotlar eukariotlardan nimasi bilan farq qiladi?",
+      "o": [
+        "Yadrosi yo‘q",
+        "Fotosintez qilmaydi",
+        "Ko‘p hujayrali",
+        "Hujayrasi yo‘q"
+      ],
+      "a": 0,
+      "e": "Prokariot — yadrosiz."
+    },
+    {
+      "t": 3,
+      "q": "Spiral shaklidagi bakteriya qanday ataladi?",
+      "o": [
+        "Kokk",
+        "Batsilla",
+        "Vibrion",
+        "Spirilla"
+      ],
+      "a": 3,
+      "e": "«Spirilla — spiral»."
+    },
+    {
+      "t": 5,
+      "q": "Bir urug‘pallalilarda gul qismlari nechtadan bo‘ladi?",
+      "o": [
+        "4–5 tadan",
+        "3 tadan",
+        "6–8 tadan",
+        "10 tadan"
+      ],
+      "a": 1,
+      "e": "Ikki pallalilarda — 4–5 tadan."
+    },
+    {
+      "t": 6,
+      "q": "Aktiniya qaysi tipga kiradi?",
+      "o": [
+        "Bo‘g‘imoyoqlilar",
+        "Knidariyalar",
+        "Yassi chuvalchanglar",
+        "Halqali chuvalchanglar"
+      ],
+      "a": 1,
+      "e": "Knidariyalar: gidra, meduza, aktiniya."
+    },
+    {
+      "t": 7,
+      "q": "Salamandra qaysi sinfga kiradi?",
+      "o": [
+        "Baliqlar",
+        "Sutemizuvchilar",
+        "Reptiliyalar",
+        "Amfibiyalar"
+      ],
+      "a": 3,
+      "e": "Amfibiyalar: baqa, triton, salamandra."
+    },
+    {
+      "t": 8,
+      "q": "Ornitologiya nimani o‘rganadi?",
+      "o": [
+        "Qushlarni",
+        "Sutemizuvchilarni",
+        "Baliqlarni",
+        "Hasharotlarni"
+      ],
+      "a": 0,
+      "e": "Sutemizuvchilar — teriologiya."
+    },
+    {
+      "t": 9,
+      "q": "Moddalarni to‘playdigan organoid qaysi?",
+      "o": [
+        "Lizosoma",
+        "Mitoxondriya",
+        "Golji majmuasi",
+        "Ribosoma"
+      ],
+      "a": 2,
+      "e": "Golji majmuasi moddalarni to‘playdi."
+    },
+    {
+      "t": 11,
+      "q": "Yurak devoridagi to‘qima qaysi turga kiradi?",
+      "o": [
+        "Epiteliy",
+        "Nerv",
+        "Muskul",
+        "Biriktiruvchi"
+      ],
+      "a": 2,
+      "e": "Muskul turlari: silliq, skelet, yurak."
+    },
+    {
+      "t": 12,
+      "q": "Kartoshkagulning ildizi qanday?",
+      "o": [
+        "Ildiztugunak",
+        "Ildizmeva",
+        "Havo ildizi",
+        "Tayanch ildiz"
+      ],
+      "a": 0,
+      "e": "Ildiztugunak: batat, kartoshkagul."
+    },
+    {
+      "t": 14,
+      "q": "Bodring qanday o‘simlik?",
+      "o": [
+        "Ochiq urug‘li",
+        "Gulsiz",
+        "Ikki uyli",
+        "Bir uyli"
+      ],
+      "a": 3,
+      "e": "Bir uyli: makkajo‘xori, bodring."
+    },
+    {
+      "t": 15,
+      "q": "Bug‘doyning mevasi qaysi?",
+      "o": [
+        "Ko‘sak",
+        "Don",
+        "Dukkak",
+        "Pista meva"
+      ],
+      "a": 1,
+      "e": "Don — quruq, chatnamaydi."
+    },
+    {
+      "t": 17,
+      "q": "So‘lak ajralishi qanday refleks?",
+      "o": [
+        "Shartli",
+        "Shartsiz",
+        "Instinkt",
+        "Tropizm"
+      ],
+      "a": 1,
+      "e": "Tug‘ma, umr bo‘yi saqlanadi."
+    },
+    {
+      "t": 18,
+      "q": "Xordalilarda nerv sistemasi qaysi tipda?",
+      "o": [
+        "Narvonsimon",
+        "To‘rsimon",
+        "Zanjirsimon",
+        "Naysimon"
+      ],
+      "a": 3,
+      "e": "Nerv nayi: bosh va orqa miya."
+    },
+    {
+      "t": 19,
+      "q": "Oziqni tashqarida parchalab so‘rish qanday oziqlanish?",
+      "o": [
+        "Saprofit",
+        "Avtotrof",
+        "Fotosintez",
+        "Golozoy"
+      ],
+      "a": 0,
+      "e": "Saprofit: zamburug‘, bakteriya."
+    },
+    {
+      "t": 20,
+      "q": "Qushning ichagi qanday?",
+      "o": [
+        "Juda uzun",
+        "Umuman yo‘q",
+        "Qisqa",
+        "Uchi berk"
+      ],
+      "a": 2,
+      "e": "Qushda tish yo‘q, ichak qisqa."
+    },
+    {
+      "t": 21,
+      "q": "Oshqozonosti bezi shirasi qayerga quyiladi?",
+      "o": [
+        "Qizilo‘ngachga",
+        "Yo‘g‘on ichakka",
+        "Ingichka ichakka",
+        "Og‘izga"
+      ],
+      "a": 2,
+      "e": "Ingichka ichakda shira va o‘t ishlaydi."
+    },
+    {
+      "t": 23,
+      "q": "Falanga va kana nima bilan nafas oladi?",
+      "o": [
+        "Traxeya",
+        "O‘pka",
+        "Teri",
+        "Jabra"
+      ],
+      "a": 0,
+      "e": "Traxeya: hasharot, falanga, kana."
+    },
+    {
+      "t": 24,
+      "q": "Diffuziya nima?",
+      "o": [
+        "Suvning bug‘lanishi",
+        "Suvning tomchi bo‘lib chiqishi",
+        "Oziqni yutish",
+        "Molekulalarning ko‘p joydan kam joyga o‘tishi"
+      ],
+      "a": 3,
+      "e": "Osmos — suvning membrana orqali o‘tishi."
+    },
+    {
+      "t": 25,
+      "q": "Ochiq qon aylanish sistemasida qon qanday harakatlanadi?",
+      "o": [
+        "Umuman harakatlanmaydi",
+        "Tomirdan chiqib, to‘qima suyuqligiga aralashadi",
+        "Faqat yurakda turadi",
+        "Faqat tomirlarda oqadi"
+      ],
+      "a": 1,
+      "e": "Yopiq sistemada qon faqat tomirda."
+    },
+    {
+      "t": 26,
+      "q": "Qush va sutemizuvchilarda qon yurakda qanday?",
+      "o": [
+        "Qisman aralashadi",
+        "Aralashmaydi",
+        "Faqat venoz",
+        "Qorinchada aralashadi"
+      ],
+      "a": 1,
+      "e": "Yuragi 4 kamerali."
+    },
+    {
+      "t": 28,
+      "q": "Odamda qovuqdan keyin siydik qayerga o‘tadi?",
+      "o": [
+        "Siydik yo‘liga",
+        "Buyrakka",
+        "Nefronga",
+        "Siydik chiqarish kanaliga"
+      ],
+      "a": 3,
+      "e": "Buyrak → siydik yo‘li → qovuq → kanal."
+    },
+    {
+      "t": 29,
+      "q": "Qoqio‘tning tongda ochilishi qanday harakat?",
+      "o": [
+        "Fotonastiya",
+        "Xemotaksis",
+        "Geotropizm",
+        "Fototropizm"
+      ],
+      "a": 0,
+      "e": "Yo‘nalishsiz harakat — nastiya."
+    },
+    {
+      "t": 30,
+      "q": "Chigirtkaning oyog‘i qanday?",
+      "o": [
+        "Eshkaksimon",
+        "Suzuvchi",
+        "Sakrovchi",
+        "Qazuvchi"
+      ],
+      "a": 2,
+      "e": "Buzoqboshi — qazuvchi."
+    },
+    {
+      "t": 31,
+      "q": "Sutemizuvchilarda oyoqlar qanday joylashgan?",
+      "o": [
+        "Tana yonida",
+        "Umuman yo‘q",
+        "Tana ostida",
+        "Faqat old tomonda"
+      ],
+      "a": 2,
+      "e": "Reptiliyada — yonda."
+    },
+    {
+      "t": 32,
+      "q": "Bakteriya qanday ko‘payadi?",
+      "o": [
+        "Ikkiga bo‘linib",
+        "Payvand bilan",
+        "Spora bilan",
+        "Kurtaklanib"
+      ],
+      "a": 0,
+      "e": "Binar bo‘linish."
+    },
+    {
+      "t": 34,
+      "q": "Suvarak qanday rivojlanadi?",
+      "o": [
+        "To‘g‘ri rivojlanish bilan",
+        "G‘umbak orqali",
+        "To‘liq o‘zgarish bilan",
+        "Chala o‘zgarish bilan"
+      ],
+      "a": 3,
+      "e": "G‘umbak yo‘q — chala."
+    },
+    {
+      "t": 35,
+      "q": "Blastula, gastrulyatsiya va organogenez qaysi davrga kiradi?",
+      "o": [
+        "Postembriogenez",
+        "Embriogenez",
+        "Keksayish",
+        "Voyaga yetish"
+      ],
+      "a": 1,
+      "e": "Embriogenez — urug‘lanishdan tug‘ilishgacha."
+    },
+    {
+      "t": 36,
+      "q": "Morfologik, fiziologik va ekologik — bular nima?",
+      "o": [
+        "Populyatsiyalar",
+        "Tur mezonlari",
+        "Munosabat turlari",
+        "Muhit omillari"
+      ],
+      "a": 1,
+      "e": "Tur mezonlari uch xil."
+    },
+    {
+      "t": 37,
+      "q": "Zanjirdagi burgut ekosistemaning qaysi guruhiga kiradi?",
+      "o": [
+        "Redutsent",
+        "Biotop",
+        "Produtsent",
+        "Konsument"
+      ],
+      "a": 3,
+      "e": "Iste’mol qiluvchi — konsument."
+    }
+  ]
+}

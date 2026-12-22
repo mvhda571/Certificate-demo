@@ -12,7 +12,7 @@ import { escapeHtml } from './util.mjs';
 // 🃏 Kartalar: saytdagi flashcards (konspekt papkalaridagi flashcards*.json, faqat o'zbekcha).
 // Karta old tomoni → "Javobni ko'rish" → orqa tomoni → Bildim / Bilmadim. "Bilmadim" kartasi oxirida bir marta qaytadi.
 
-export const CARD_SUBJECTS = ['ona-tili', 'adabiyot', 'tarix', 'fizika'];
+export const CARD_SUBJECTS = ['ona-tili', 'adabiyot', 'tarix', 'fizika', 'biologiya'];
 const DECK_SIZE = 10;
 
 let decks = null;

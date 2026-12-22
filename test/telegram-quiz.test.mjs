@@ -22,10 +22,10 @@ test('question bank merges math mock questions and konspekt quizzes into one val
 
 test('daily set is the same for everyone on a day and changes between days', () => {
   const today = dailyQuestions('2026-12-17').map((q) => q.id);
-  assert.equal(today.length, 5);
+  assert.equal(today.length, SUBJECTS.length);
   assert.deepEqual(dailyQuestions('2026-12-17').map((q) => q.id), today);
   assert.notDeepEqual(dailyQuestions('2026-12-18').map((q) => q.id), today);
-  assert.equal(new Set(today).size, 5);
+  assert.equal(new Set(today).size, SUBJECTS.length);
 });
 
 test('answer buttons never carry the correct option', async () => {

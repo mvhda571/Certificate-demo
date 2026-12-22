@@ -5,6 +5,7 @@ export const subjects = [
   { id: 'matematika', title: 'Matematika', short: 'Sonlar, kasrlar va proporsiya', active: true, color: 'from-blue-500 to-cyan-500', pdfs: [{ title: 'Matematika darsligi', url: '/textbooks/matematika-6.pdf' }] },
   { id: 'tarix', title: 'Tarix', short: '6-11-sinf O‘zbekiston va jahon tarixi', active: true, color: 'from-orange-600 to-rose-700', pdfs: [] },
   { id: 'fizika', title: 'Fizika', short: 'Mexanika, elektr, optika, atom va yadro fizikasi', active: true, color: 'from-sky-500 to-indigo-600', pdfs: [] },
+  { id: 'biologiya', title: 'Biologiya', short: 'O‘simliklar, hayvonlar, odam, genetika va ekologiya', active: true, color: 'from-emerald-500 to-lime-600', pdfs: [] },
 ]
 
 const common = {

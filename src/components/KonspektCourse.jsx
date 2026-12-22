@@ -37,6 +37,8 @@ function MarkdownBlock({ body }) {
       index -= 1
       const List = ordered ? 'ol' : 'ul'
       blocks.push(<List key={index} className={`space-y-2 pl-5 ${ordered ? 'list-decimal' : 'list-disc'} marker:text-orange-500`}>{items.map((item, itemIndex) => <li key={itemIndex}><Inline text={item}/></li>)}</List>)
+    } else if (line.startsWith('>')) {
+      blocks.push(<blockquote key={index} className="rounded-r-xl border-l-4 border-orange-400 bg-orange-50/60 px-4 py-2.5 italic text-slate-700 dark:bg-orange-500/10 dark:text-slate-200"><Inline text={line.replace(/^>\s*/, '')}/></blockquote>)
     } else {
       blocks.push(<p key={index}><Inline text={line}/></p>)
     }
