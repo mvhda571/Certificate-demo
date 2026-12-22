@@ -1,0 +1,788 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Oxy tekisligidagi nuqtaning qaysi koordinatasi nol?",
+        "o": [
+          "y",
+          "Hammasi",
+          "z",
+          "x"
+        ],
+        "a": 2,
+        "e": "Oxy: z = 0."
+      },
+      {
+        "q": "(1; 2; 2) nuqtadan koordinatalar boshigacha masofa qancha?",
+        "o": [
+          "3",
+          "5",
+          "9",
+          "4"
+        ],
+        "a": 0,
+        "e": "√(1 + 4 + 4)."
+      },
+      {
+        "q": "A(1; 1; 2) va B(2; 5; 10) nuqtalar orasidagi masofa qancha?",
+        "o": [
+          "18",
+          "11",
+          "13",
+          "9"
+        ],
+        "a": 3,
+        "e": "√(1 + 16 + 64)."
+      },
+      {
+        "q": "A(2; −4; 6) va B(6; 4; 4) kesma o‘rtasining koordinatalari qanday?",
+        "o": [
+          "(8; 0; 10)",
+          "(4; 0; 5)",
+          "(4; −4; 5)",
+          "(4; 8; −2)"
+        ],
+        "a": 1,
+        "e": "Koordinatalarning o‘rta arifmetigi."
+      },
+      {
+        "q": "(x − 1)² + (y − 2)² + (z + 3)² = 16 sfera radiusi qancha?",
+        "o": [
+          "16",
+          "4",
+          "6",
+          "8"
+        ],
+        "a": 1,
+        "e": "R² = 16."
+      },
+      {
+        "q": "M(3; 4; 5) nuqtadan Oxy tekisligigacha masofa qancha?",
+        "o": [
+          "7",
+          "4",
+          "3",
+          "5"
+        ],
+        "a": 3,
+        "e": "|z|."
+      },
+      {
+        "q": "(2; 3; 6) nuqtadan koordinatalar boshigacha masofa qancha?",
+        "o": [
+          "7",
+          "49",
+          "8",
+          "11"
+        ],
+        "a": 0,
+        "e": "√(4 + 9 + 36)."
+      },
+      {
+        "q": "A(2; 1; 2) va B(4; 7; 11) nuqtalar orasidagi masofa qancha?",
+        "o": [
+          "17",
+          "13",
+          "11",
+          "22"
+        ],
+        "a": 2,
+        "e": "√(4 + 36 + 81)."
+      },
+      {
+        "q": "A(3; −4; 8) va B(7; 4; 6) kesma o‘rtasining koordinatalari qanday?",
+        "o": [
+          "(5; −4; 7)",
+          "(10; 0; 14)",
+          "(5; 0; 7)",
+          "(4; 8; −2)"
+        ],
+        "a": 2,
+        "e": "Koordinatalarning o‘rta arifmetigi."
+      },
+      {
+        "q": "(x − 2)² + (y − 2)² + (z + 4)² = 25 sfera radiusi qancha?",
+        "o": [
+          "5",
+          "8",
+          "10",
+          "25"
+        ],
+        "a": 0,
+        "e": "R² = 25."
+      }
+    ],
+    "2": [
+      {
+        "q": "Skalar ko‘paytma natijasi nima?",
+        "o": [
+          "Vektor",
+          "Nuqta",
+          "Tekislik",
+          "Son"
+        ],
+        "a": 3,
+        "e": "Koordinatalar ko‘paytmalari yig‘indisi — son."
+      },
+      {
+        "q": "a(1; −2; 2) vektor uzunligi qancha?",
+        "o": [
+          "5",
+          "3",
+          "9",
+          "1"
+        ],
+        "a": 1,
+        "e": "√(1 + 4 + 4)."
+      },
+      {
+        "q": "a(1; 2; −1) va b(3; −1; 2) vektorlarning skalar ko‘paytmasi qancha?",
+        "o": [
+          "3",
+          "−1",
+          "−5",
+          "1"
+        ],
+        "a": 1,
+        "e": "a₁b₁ + a₂b₂ + a₃b₃."
+      },
+      {
+        "q": "a(2; 1; −3), b(−1; 4; 2). 2a + b vektor koordinatalari qanday?",
+        "o": [
+          "(0; 9; 1)",
+          "(2; 10; −2)",
+          "(5; −2; −8)",
+          "(3; 6; −4)"
+        ],
+        "a": 3,
+        "e": "Koordinatalar bo‘yicha."
+      },
+      {
+        "q": "a(2; 2; m) va b(2; −2; 1) vektorlar perpendikulyar bo‘lsa, m nechaga teng?",
+        "o": [
+          "0",
+          "4",
+          "−2",
+          "2"
+        ],
+        "a": 0,
+        "e": "4 − 4 + m = 0."
+      },
+      {
+        "q": "A(1; 0; 2), B(3; −3; 6). AB vektor koordinatalari qanday?",
+        "o": [
+          "(4; −3; 8)",
+          "(−3; 2; 4)",
+          "(2; −3; 4)",
+          "(−2; 3; −4)"
+        ],
+        "a": 2,
+        "e": "Oxiri minus boshi."
+      },
+      {
+        "q": "a(2; −3; 6) vektor uzunligi qancha?",
+        "o": [
+          "5",
+          "49",
+          "7",
+          "11"
+        ],
+        "a": 2,
+        "e": "√(4 + 9 + 36)."
+      },
+      {
+        "q": "a(2; 2; −1) va b(3; −1; 3) vektorlarning skalar ko‘paytmasi qancha?",
+        "o": [
+          "1",
+          "−3",
+          "6",
+          "3"
+        ],
+        "a": 0,
+        "e": "a₁b₁ + a₂b₂ + a₃b₃."
+      },
+      {
+        "q": "a(2; 2; −3), b(−1; 4; 3). 3a + b vektor koordinatalari qanday?",
+        "o": [
+          "(3; 18; 0)",
+          "(7; 2; −12)",
+          "(−1; 14; 6)",
+          "(5; 10; −6)"
+        ],
+        "a": 3,
+        "e": "Koordinatalar bo‘yicha."
+      },
+      {
+        "q": "a(3; 2; m) va b(2; −3; 1) vektorlar perpendikulyar bo‘lsa, m nechaga teng?",
+        "o": [
+          "3",
+          "0",
+          "−3",
+          "6"
+        ],
+        "a": 1,
+        "e": "6 − 6 + m = 0."
+      }
+    ],
+    "3": [
+      {
+        "q": "Kubning qirrasi 2 marta oshsa, hajmi necha marta oshadi?",
+        "o": [
+          "6 marta",
+          "8 marta",
+          "4 marta",
+          "2 marta"
+        ],
+        "a": 1,
+        "e": "2³ = 8."
+      },
+      {
+        "q": "Qirrasi 2 bo‘lgan kub hajmi qancha?",
+        "o": [
+          "4",
+          "6",
+          "24",
+          "8"
+        ],
+        "a": 3,
+        "e": "2³."
+      },
+      {
+        "q": "Qirrasi 2 bo‘lgan kubning to‘la sirti qancha?",
+        "o": [
+          "24",
+          "8",
+          "16",
+          "25"
+        ],
+        "a": 0,
+        "e": "6 · 4."
+      },
+      {
+        "q": "To‘g‘ri burchakli parallelepiped o‘lchamlari 1, 2, 2. Diagonali qancha?",
+        "o": [
+          "2",
+          "4",
+          "3",
+          "5"
+        ],
+        "a": 2,
+        "e": "√(1 + 4 + 4)."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli prizma asos tomoni 3, balandligi 5. Yon sirti qancha?",
+        "o": [
+          "30",
+          "78",
+          "60",
+          "45"
+        ],
+        "a": 2,
+        "e": "4 · 3 · 5."
+      },
+      {
+        "q": "To‘g‘ri prizma asosi katetlari 3 va 4 bo‘lgan to‘g‘ri burchakli uchburchak, balandligi 4. Hajmi qancha?",
+        "o": [
+          "24",
+          "48",
+          "14",
+          "6"
+        ],
+        "a": 0,
+        "e": "6 · 4."
+      },
+      {
+        "q": "Qirrasi 3 bo‘lgan kub hajmi qancha?",
+        "o": [
+          "28",
+          "9",
+          "54",
+          "27"
+        ],
+        "a": 3,
+        "e": "3³."
+      },
+      {
+        "q": "Qirrasi 3 bo‘lgan kubning to‘la sirti qancha?",
+        "o": [
+          "36",
+          "54",
+          "55",
+          "27"
+        ],
+        "a": 1,
+        "e": "6 · 9."
+      },
+      {
+        "q": "To‘g‘ri burchakli parallelepiped o‘lchamlari 2, 3, 6. Diagonali qancha?",
+        "o": [
+          "11",
+          "7",
+          "8",
+          "36"
+        ],
+        "a": 1,
+        "e": "√(4 + 9 + 36)."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli prizma asos tomoni 4, balandligi 6. Yon sirti qancha?",
+        "o": [
+          "128",
+          "48",
+          "97",
+          "96"
+        ],
+        "a": 3,
+        "e": "4 · 4 · 6."
+      }
+    ],
+    "4": [
+      {
+        "q": "Teng tomonli silindrning o‘q kesimi qanday shakl?",
+        "o": [
+          "Kvadrat",
+          "Doira",
+          "Trapetsiya",
+          "Romb"
+        ],
+        "a": 0,
+        "e": "H = 2R."
+      },
+      {
+        "q": "Silindr radiusi 2, balandligi 3. Hajmi qancha?",
+        "o": [
+          "13π",
+          "6π",
+          "12π",
+          "24π"
+        ],
+        "a": 2,
+        "e": "π · 4 · 3."
+      },
+      {
+        "q": "Silindr radiusi 2, balandligi 4. Yon sirti qancha?",
+        "o": [
+          "24π",
+          "8π",
+          "16π",
+          "17π"
+        ],
+        "a": 2,
+        "e": "2π · 2 · 4."
+      },
+      {
+        "q": "Silindr radiusi 1, balandligi 3. To‘la sirti qancha?",
+        "o": [
+          "8π",
+          "3π",
+          "4π",
+          "6π"
+        ],
+        "a": 0,
+        "e": "2π · 1 · 4."
+      },
+      {
+        "q": "Silindr radiusi 2, balandligi 5. O‘q kesimi yuzi qancha?",
+        "o": [
+          "10",
+          "40",
+          "9",
+          "20"
+        ],
+        "a": 3,
+        "e": "4 · 5."
+      },
+      {
+        "q": "Teng tomonli silindr radiusi 2. Hajmi qancha?",
+        "o": [
+          "9π",
+          "16π",
+          "32π",
+          "8π"
+        ],
+        "a": 1,
+        "e": "H = 4, V = π · 4 · 4."
+      },
+      {
+        "q": "Silindr radiusi 3, balandligi 4. Hajmi qancha?",
+        "o": [
+          "12π",
+          "36π",
+          "72π",
+          "24π"
+        ],
+        "a": 1,
+        "e": "π · 9 · 4."
+      },
+      {
+        "q": "Silindr radiusi 3, balandligi 5. Yon sirti qancha?",
+        "o": [
+          "45π",
+          "15π",
+          "48π",
+          "30π"
+        ],
+        "a": 3,
+        "e": "2π · 3 · 5."
+      },
+      {
+        "q": "Silindr radiusi 2, balandligi 4. To‘la sirti qancha?",
+        "o": [
+          "24π",
+          "12π",
+          "17π",
+          "16π"
+        ],
+        "a": 0,
+        "e": "2π · 2 · 6."
+      },
+      {
+        "q": "Silindr radiusi 3, balandligi 6. O‘q kesimi yuzi qancha?",
+        "o": [
+          "72",
+          "12",
+          "36",
+          "18"
+        ],
+        "a": 2,
+        "e": "6 · 6."
+      }
+    ],
+    "5": [
+      {
+        "q": "Piramida hajmi bir xil asos va balandlikdagi prizma hajmining qanchasi?",
+        "o": [
+          "1/2 qismi",
+          "Teng",
+          "1/3 qismi",
+          "2/3 qismi"
+        ],
+        "a": 2,
+        "e": "V = Sh/3."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli piramida asos tomoni 3, balandligi 4. Hajmi qancha?",
+        "o": [
+          "12",
+          "4",
+          "18",
+          "36"
+        ],
+        "a": 0,
+        "e": "9 · 4/3."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli piramida asos tomoni 4, apofemasi 5. Yon sirti qancha?",
+        "o": [
+          "20",
+          "56",
+          "80",
+          "40"
+        ],
+        "a": 3,
+        "e": "½ · 16 · 5."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli piramida balandligi 3, asos tomoni 8. Apofemasi qancha?",
+        "o": [
+          "7",
+          "5",
+          "10",
+          "6"
+        ],
+        "a": 1,
+        "e": "√(9 + 16)."
+      },
+      {
+        "q": "Kesik piramida asoslari yuzlari 4 va 16, balandligi 3. Hajmi qancha?",
+        "o": [
+          "24",
+          "28",
+          "30",
+          "20"
+        ],
+        "a": 1,
+        "e": "3/3 · (4 + 16 + 8)."
+      },
+      {
+        "q": "Piramida asosi yuzi 6, balandligi 4. Hajmi qancha?",
+        "o": [
+          "12",
+          "10",
+          "24",
+          "8"
+        ],
+        "a": 3,
+        "e": "6 · 4/3."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli piramida asos tomoni 4, balandligi 6. Hajmi qancha?",
+        "o": [
+          "32",
+          "96",
+          "48",
+          "8"
+        ],
+        "a": 0,
+        "e": "16 · 6/3."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli piramida asos tomoni 6, apofemasi 6. Yon sirti qancha?",
+        "o": [
+          "108",
+          "36",
+          "72",
+          "144"
+        ],
+        "a": 2,
+        "e": "½ · 24 · 6."
+      },
+      {
+        "q": "Muntazam to‘rtburchakli piramida balandligi 5, asos tomoni 24. Apofemasi qancha?",
+        "o": [
+          "26",
+          "14",
+          "13",
+          "17"
+        ],
+        "a": 2,
+        "e": "√(25 + 144)."
+      },
+      {
+        "q": "Kesik piramida asoslari yuzlari 9 va 36, balandligi 6. Hajmi qancha?",
+        "o": [
+          "126",
+          "90",
+          "135",
+          "108"
+        ],
+        "a": 0,
+        "e": "6/3 · (9 + 36 + 18)."
+      }
+    ],
+    "6": [
+      {
+        "q": "Konus yon sirti formulasi qaysi?",
+        "o": [
+          "πRH",
+          "2πRl",
+          "πR²",
+          "πRl"
+        ],
+        "a": 3,
+        "e": "l — yasovchi."
+      },
+      {
+        "q": "Konus radiusi 3, balandligi 4. Yasovchisi qancha?",
+        "o": [
+          "6",
+          "5",
+          "4",
+          "7"
+        ],
+        "a": 1,
+        "e": "√(9 + 16)."
+      },
+      {
+        "q": "Konus radiusi 5, balandligi 12. Hajmi qancha?",
+        "o": [
+          "300π",
+          "100π",
+          "20π",
+          "200π"
+        ],
+        "a": 1,
+        "e": "π · 25 · 12/3."
+      },
+      {
+        "q": "Konus radiusi 6, yasovchisi 10. Yon sirti qancha?",
+        "o": [
+          "120π",
+          "96π",
+          "48π",
+          "60π"
+        ],
+        "a": 3,
+        "e": "π · 6 · 10."
+      },
+      {
+        "q": "Konus radiusi 8, yasovchisi 17. To‘la sirti qancha?",
+        "o": [
+          "200π",
+          "64π",
+          "184π",
+          "136π"
+        ],
+        "a": 0,
+        "e": "π · 8 · (8 + 17)."
+      },
+      {
+        "q": "Konus radiusi 9, balandligi 12. O‘q kesimi yuzi qancha?",
+        "o": [
+          "216",
+          "54",
+          "108",
+          "81"
+        ],
+        "a": 2,
+        "e": "½ · 18 · 12."
+      },
+      {
+        "q": "Konus radiusi 5, balandligi 12. Yasovchisi qancha?",
+        "o": [
+          "12",
+          "14",
+          "13",
+          "17"
+        ],
+        "a": 2,
+        "e": "√(25 + 144)."
+      },
+      {
+        "q": "Konus radiusi 6, balandligi 8. Hajmi qancha?",
+        "o": [
+          "96π",
+          "16π",
+          "192π",
+          "288π"
+        ],
+        "a": 0,
+        "e": "π · 36 · 8/3."
+      },
+      {
+        "q": "Konus radiusi 8, yasovchisi 17. Yon sirti qancha?",
+        "o": [
+          "120π",
+          "200π",
+          "272π",
+          "136π"
+        ],
+        "a": 3,
+        "e": "π · 8 · 17."
+      },
+      {
+        "q": "Konus radiusi 9, yasovchisi 15. To‘la sirti qancha?",
+        "o": [
+          "189π",
+          "216π",
+          "81π",
+          "135π"
+        ],
+        "a": 1,
+        "e": "π · 9 · (9 + 15)."
+      }
+    ],
+    "7": [
+      {
+        "q": "Shar radiusi 2 marta oshsa, hajmi necha marta oshadi?",
+        "o": [
+          "4 marta",
+          "8 marta",
+          "6 marta",
+          "2 marta"
+        ],
+        "a": 1,
+        "e": "V ~ R³."
+      },
+      {
+        "q": "Radiusi 2 bo‘lgan sfera yuzi qancha?",
+        "o": [
+          "4π",
+          "8π",
+          "9π",
+          "16π"
+        ],
+        "a": 3,
+        "e": "4π · 4."
+      },
+      {
+        "q": "Radiusi 3 bo‘lgan shar hajmi qancha?",
+        "o": [
+          "36π",
+          "18π",
+          "27π",
+          "37π"
+        ],
+        "a": 0,
+        "e": "4π · 27/3."
+      },
+      {
+        "q": "Shar radiusi 5. Markazdan 3 masofadagi kesim radiusi qancha?",
+        "o": [
+          "5",
+          "3",
+          "4",
+          "2"
+        ],
+        "a": 2,
+        "e": "√(25 − 9)."
+      },
+      {
+        "q": "Shar radiusi 13. Markazdan 5 masofadagi kesim yuzi qancha?",
+        "o": [
+          "169π",
+          "64π",
+          "144π",
+          "24π"
+        ],
+        "a": 2,
+        "e": "π · 144."
+      },
+      {
+        "q": "Shar katta doirasining yuzi 4π. Sfera yuzi qancha?",
+        "o": [
+          "16π",
+          "32π",
+          "4π",
+          "8π"
+        ],
+        "a": 0,
+        "e": "Sfera yuzi = 4 · katta doira yuzi."
+      },
+      {
+        "q": "Radiusi 3 bo‘lgan sfera yuzi qancha?",
+        "o": [
+          "18π",
+          "12π",
+          "9π",
+          "36π"
+        ],
+        "a": 3,
+        "e": "4π · 9."
+      },
+      {
+        "q": "Radiusi 6 bo‘lgan shar hajmi qancha?",
+        "o": [
+          "144π",
+          "288π",
+          "216π",
+          "145π"
+        ],
+        "a": 1,
+        "e": "4π · 216/3."
+      },
+      {
+        "q": "Shar radiusi 13. Markazdan 5 masofadagi kesim radiusi qancha?",
+        "o": [
+          "5",
+          "12",
+          "13",
+          "8"
+        ],
+        "a": 1,
+        "e": "√(169 − 25)."
+      },
+      {
+        "q": "Shar radiusi 10. Markazdan 6 masofadagi kesim yuzi qancha?",
+        "o": [
+          "16π",
+          "17π",
+          "100π",
+          "64π"
+        ],
+        "a": 3,
+        "e": "π · 64."
+      }
+    ]
+  }
+}

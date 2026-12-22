@@ -1,0 +1,240 @@
+{
+  "1": [
+    [
+      "Fazoviy koordinatalar",
+      "Ox, Oy, Oz o‘qlari, nuqta (x; y; z)."
+    ],
+    [
+      "Masofa",
+      "d = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²)."
+    ],
+    [
+      "O‘rta nuqta",
+      "((x₁ + x₂)/2; (y₁ + y₂)/2; (z₁ + z₂)/2)."
+    ],
+    [
+      "Boshgacha masofa",
+      "√(x² + y² + z²)."
+    ],
+    [
+      "Oxy tekisligi",
+      "z = 0."
+    ],
+    [
+      "Oz o‘qidagi nuqta",
+      "(0; 0; z)."
+    ],
+    [
+      "Sfera tenglamasi",
+      "(x − a)² + (y − b)² + (z − c)² = R²."
+    ],
+    [
+      "Xato",
+      "Uchinchi koordinatani unutish."
+    ]
+  ],
+  "2": [
+    [
+      "Vektor koordinatalari",
+      "AB = (x₂ − x₁; y₂ − y₁; z₂ − z₁)."
+    ],
+    [
+      "Uzunlik",
+      "|a| = √(a₁² + a₂² + a₃²)."
+    ],
+    [
+      "Qo‘shish",
+      "Koordinatalar qo‘shiladi."
+    ],
+    [
+      "Songa ko‘paytirish",
+      "Har koordinata ko‘paytiriladi."
+    ],
+    [
+      "Skalar ko‘paytma",
+      "a₁b₁ + a₂b₂ + a₃b₃."
+    ],
+    [
+      "Perpendikulyarlik",
+      "Skalar ko‘paytma 0."
+    ],
+    [
+      "Kollinearlik",
+      "Koordinatalar proporsional."
+    ],
+    [
+      "Xato",
+      "Skalar ko‘paytmani vektor deb o‘ylash — u son."
+    ]
+  ],
+  "3": [
+    [
+      "Prizma hajmi",
+      "V = S_asos · h."
+    ],
+    [
+      "Yon sirt (to‘g‘ri prizma)",
+      "S_yon = P_asos · h."
+    ],
+    [
+      "To‘la sirt",
+      "S_yon + 2S_asos."
+    ],
+    [
+      "Kub",
+      "V = a³, S = 6a²."
+    ],
+    [
+      "To‘g‘ri burchakli parallelepiped",
+      "V = abc."
+    ],
+    [
+      "Diagonal",
+      "d = √(a² + b² + c²)."
+    ],
+    [
+      "Kub diagonali",
+      "a√3."
+    ],
+    [
+      "Xato",
+      "Yon sirtga asoslarni qo‘shib yuborish."
+    ]
+  ],
+  "4": [
+    [
+      "Silindr",
+      "To‘g‘ri to‘rtburchakni tomoni atrofida aylantirishdan hosil bo‘ladi."
+    ],
+    [
+      "Hajm",
+      "V = πR²H."
+    ],
+    [
+      "Yon sirt",
+      "S_yon = 2πRH."
+    ],
+    [
+      "To‘la sirt",
+      "2πR(R + H)."
+    ],
+    [
+      "O‘q kesimi",
+      "2R × H to‘g‘ri to‘rtburchak."
+    ],
+    [
+      "Teng tomonli silindr",
+      "H = 2R, o‘q kesimi kvadrat."
+    ],
+    [
+      "Yoyilma",
+      "Yon sirt — to‘g‘ri to‘rtburchak 2πR × H."
+    ],
+    [
+      "Xato",
+      "Hajmda 2πR ishlatish."
+    ]
+  ],
+  "5": [
+    [
+      "Piramida hajmi",
+      "V = S_asos · h/3."
+    ],
+    [
+      "Muntazam piramida",
+      "Asosi muntazam ko‘pburchak, balandlik markazga tushadi."
+    ],
+    [
+      "Apofema",
+      "Yon yoqning balandligi."
+    ],
+    [
+      "Yon sirt (muntazam)",
+      "½ · P_asos · apofema."
+    ],
+    [
+      "Kesik piramida hajmi",
+      "V = h/3 · (S₁ + S₂ + √(S₁S₂))."
+    ],
+    [
+      "Kesik piramida yon sirti",
+      "½(P₁ + P₂) · apofema."
+    ],
+    [
+      "Tetraedr",
+      "Uchburchakli piramida."
+    ],
+    [
+      "Xato",
+      "Hajmda 1/3 ni unutish."
+    ]
+  ],
+  "6": [
+    [
+      "Konus",
+      "To‘g‘ri burchakli uchburchakni kateti atrofida aylantirishdan hosil bo‘ladi."
+    ],
+    [
+      "Yasovchi",
+      "l = √(R² + H²)."
+    ],
+    [
+      "Hajm",
+      "V = πR²H/3."
+    ],
+    [
+      "Yon sirt",
+      "πRl."
+    ],
+    [
+      "To‘la sirt",
+      "πR(R + l)."
+    ],
+    [
+      "O‘q kesimi",
+      "Teng yonli uchburchak, asosi 2R."
+    ],
+    [
+      "Kesik konus hajmi",
+      "πh/3 · (R² + Rr + r²)."
+    ],
+    [
+      "Xato",
+      "Yon sirtda H ni l o‘rniga qo‘yish."
+    ]
+  ],
+  "7": [
+    [
+      "Sfera",
+      "Markazdan R masofadagi nuqtalar."
+    ],
+    [
+      "Shar",
+      "Sfera bilan chegaralangan jism."
+    ],
+    [
+      "Sfera yuzi",
+      "S = 4πR²."
+    ],
+    [
+      "Shar hajmi",
+      "V = 4πR³/3."
+    ],
+    [
+      "Kesim",
+      "Doira, radiusi r = √(R² − d²)."
+    ],
+    [
+      "Katta doira",
+      "Markazdan o‘tuvchi kesim, r = R."
+    ],
+    [
+      "Urinma tekislik",
+      "Radiusga perpendikulyar."
+    ],
+    [
+      "Xato",
+      "Hajmda R² ishlatish."
+    ]
+  ]
+}

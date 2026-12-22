@@ -2204,6 +2204,53 @@
     }
    ]
   },
+  "geometriya-11": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Fazoda koordinatalar sistemasi",
+     "section": "I bob. Koordinatalar va vektorlar",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Fazoda vektorlar va almashtirishlar",
+     "section": "I bob. Koordinatalar va vektorlar",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Prizma: sirti va hajmi",
+     "section": "II bob. Prizma va silindr",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Silindr",
+     "section": "II bob. Prizma va silindr",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Piramida va kesik piramida",
+     "section": "III bob. Piramida va konus",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Konus va kesik konus",
+     "section": "III bob. Piramida va konus",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Sfera va shar",
+     "section": "IV bob. Sfera va shar",
+     "cards": 8
+    }
+   ]
+  },
   "geometriya-7": {
    "langs": [],
    "topics": [

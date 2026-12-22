@@ -157,6 +157,9 @@ export const konspektCourses = {
   'geometriya-10': { key: 'geometriya-10-konspekt', dir: 'geometriya-10', grade: '10', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Geometriyaning mantiqiy tuzilishi, stereometriya aksiomalari, fazoda parallellik va perpendikulyarlik, ikki yoqli burchak', midterm: 2,
     ru: { title: 'Геометрия', period: 'Логическое строение геометрии, аксиомы стереометрии, параллельность и перпендикулярность в пространстве, двугранный угол' },
     en: { title: 'Geometry', period: 'Logical structure of geometry, axioms of solid geometry, parallelism and perpendicularity in space, dihedral angles' } },
+  'geometriya-11': { key: 'geometriya-11-konspekt', dir: 'geometriya-11', grade: '11', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Fazoda koordinatalar va vektorlar, prizma, silindr, piramida, konus, sfera va shar', midterm: 3,
+    ru: { title: 'Геометрия', period: 'Координаты и векторы в пространстве, призма, цилиндр, пирамида, конус, сфера и шар' },
+    en: { title: 'Geometry', period: 'Coordinates and vectors in space, prisms, cylinders, pyramids, cones, spheres and balls' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
