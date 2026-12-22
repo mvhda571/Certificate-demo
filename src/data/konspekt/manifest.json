@@ -914,6 +914,95 @@
     }
    ]
   },
+  "biologiya-10": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Tirik organizmlarning kimyoviy tarkibi: suv, uglevod, lipid",
+     "section": "I bob. Molekula darajasi",
+     "cards": 10
+    },
+    {
+     "id": 2,
+     "title": "Oqsil va nuklein kislotalarga doir masalalar",
+     "section": "I bob. Molekula darajasi",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Eukariot va prokariot hujayra. Membrana orqali tashish",
+     "section": "II bob. Hujayra darajasi",
+     "cards": 10
+    },
+    {
+     "id": 4,
+     "title": "Energetik almashinuvga doir masalalar",
+     "section": "II bob. Hujayra darajasi",
+     "cards": 9
+    },
+    {
+     "id": 5,
+     "title": "Irsiy axborotning amalga oshirilishi",
+     "section": "II bob. Hujayra darajasi",
+     "cards": 10
+    },
+    {
+     "id": 6,
+     "title": "Mitoz va meyozda xromosoma va xromatidalar soni",
+     "section": "II bob. Hujayra darajasi",
+     "cards": 9
+    },
+    {
+     "id": 7,
+     "title": "Ko‘payish, gametogenez va nasllar gallanishi",
+     "section": "III bob. Organizm darajasi",
+     "cards": 9
+    },
+    {
+     "id": 8,
+     "title": "Irsiyat qonuniyatlari: to‘liq, chala, kodominantlik, pleyotropiya",
+     "section": "IV bob. Irsiyat va o‘zgaruvchanlik",
+     "cards": 9
+    },
+    {
+     "id": 9,
+     "title": "Jins genetikasi va jinsga bog‘liq irsiylanish",
+     "section": "IV bob. Irsiyat va o‘zgaruvchanlik",
+     "cards": 9
+    },
+    {
+     "id": 10,
+     "title": "Modifikatsion va mutatsion o‘zgaruvchanlik",
+     "section": "IV bob. Irsiyat va o‘zgaruvchanlik",
+     "cards": 9
+    },
+    {
+     "id": 11,
+     "title": "Genetik muhandislik va biotexnologiya",
+     "section": "V bob. Genetik muhandislik",
+     "cards": 9
+    },
+    {
+     "id": 12,
+     "title": "Ekosistema tuzilishi, ekologik omillar va oziq zanjiri",
+     "section": "VI bob. Ekosistema",
+     "cards": 9
+    },
+    {
+     "id": 13,
+     "title": "Evolutsiya omillari va Hardi–Vaynberg qonuni",
+     "section": "VII bob. Evolutsiya",
+     "cards": 9
+    },
+    {
+     "id": 14,
+     "title": "Tabiiy tanlanish, moslanishlar va tur hosil bo‘lishi",
+     "section": "VII bob. Evolutsiya",
+     "cards": 9
+    }
+   ]
+  },
   "biologiya-6": {
    "langs": [],
    "topics": [

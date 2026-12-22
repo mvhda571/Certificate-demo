@@ -10,6 +10,7 @@ import biologiya_6 from '../../src/data/konspekt/biologiya-6/quiz.json' with { t
 import biologiya_7 from '../../src/data/konspekt/biologiya-7/quiz.json' with { type: 'json' };
 import biologiya_8 from '../../src/data/konspekt/biologiya-8/quiz.json' with { type: 'json' };
 import biologiya_9 from '../../src/data/konspekt/biologiya-9/quiz.json' with { type: 'json' };
+import biologiya_10 from '../../src/data/konspekt/biologiya-10/quiz.json' with { type: 'json' };
 import fizika_10 from '../../src/data/konspekt/fizika-10/quiz.json' with { type: 'json' };
 import fizika_11 from '../../src/data/konspekt/fizika-11/quiz.json' with { type: 'json' };
 import fizika_6 from '../../src/data/konspekt/fizika-6/quiz.json' with { type: 'json' };
@@ -55,6 +56,7 @@ const KONSPEKT = [
   ['biologiya-7', biologiya_7],
   ['biologiya-8', biologiya_8],
   ['biologiya-9', biologiya_9],
+  ['biologiya-10', biologiya_10],
 ];
 
 export const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : course.startsWith('biologiya') ? 'biologiya' : 'tarix');

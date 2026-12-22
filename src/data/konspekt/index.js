@@ -120,6 +120,9 @@ export const konspektCourses = {
   'biologiya-9': { key: 'biologiya-9', dir: 'biologiya-9', grade: '9', subject: 'biologiya', title: 'Biologiya', period: 'Umumiy biologiya: hujayra, metabolizm, genetika va seleksiya', midterm: 8,
     ru: { title: 'Биология', period: 'Общая биология: клетка, метаболизм, генетика и селекция' },
     en: { title: 'Biology', period: 'General Biology: Cell, Metabolism, Genetics and Breeding' } },
+  'biologiya-10': { key: 'biologiya-10', dir: 'biologiya-10', grade: '10', subject: 'biologiya', title: 'Biologiya', period: 'Molekulyar biologiya, genetika, ekologiya va evolutsiya masalalari', midterm: 7,
+    ru: { title: 'Биология', period: 'Молекулярная биология, генетика, экология и эволюция: задачи' },
+    en: { title: 'Biology', period: 'Molecular Biology, Genetics, Ecology and Evolution: Problems' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
