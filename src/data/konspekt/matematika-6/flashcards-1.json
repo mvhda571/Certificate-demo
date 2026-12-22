@@ -1,0 +1,390 @@
+{
+  "1": [
+    [
+      "Algebraik ifoda",
+      "Ichida harf qatnashgan yozuv: x + 1, 5q, n − 4. Harf — noma’lum son."
+    ],
+    [
+      "«ta ko‘p» va «marta ko‘p»",
+      "«ta ko‘p» — qo‘shish (x + 3), «marta ko‘p» — ko‘paytirish (3x)."
+    ],
+    [
+      "5 × q qanday yoziladi?",
+      "5q. 1 × q esa shunchaki q deb yoziladi."
+    ],
+    [
+      "O‘xshash hadlar qoidasi",
+      "Faqat bir xil harfli hadlar qo‘shiladi va ayriladi: 7b − 2b = 5b."
+    ],
+    [
+      "Xato: 6a + 4 = 10a",
+      "Harfli va harfsiz hadlar qo‘shilmaydi. 6a + 4 shundayligicha qoladi."
+    ],
+    [
+      "Ifodaning qiymati",
+      "Harf o‘rniga son qo‘yiladi: m = 3 bo‘lsa, 4m + 1 = 4 × 3 + 1 = 13."
+    ],
+    [
+      "Xato: 3a da a = 5",
+      "3a = 3 × 5 = 15, «35» emas."
+    ],
+    [
+      "Tenglama yechish qoidasi",
+      "Harfni yolg‘iz qoldiramiz, teskari amal bajaramiz: qo‘shishga — ayirish, ko‘paytirishga — bo‘lish."
+    ],
+    [
+      "Teskari tartib",
+      "Oxirgi bajarilgan amal birinchi bo‘lib yechiladi: 3x + 2 = 11 → 3x = 9 → x = 3."
+    ]
+  ],
+  "2": [
+    [
+      "Kasrlarni ko‘paytirish",
+      "Surat suratga, maxraj maxrajga: 2/5 × 3/4 = 6/20 = 3/10."
+    ],
+    [
+      "Teskari son",
+      "Ag‘darilgan son: 3/7 ning teskarisi 7/3, 5 ning teskarisi 1/5."
+    ],
+    [
+      "Bo‘lish qoidasi",
+      "Birinchisi o‘zgarmaydi, ÷ belgisi × ga aylanadi, ikkinchisi ag‘dariladi."
+    ],
+    [
+      "«Qoldir — almashtir — ag‘dar»",
+      "3/5 ÷ 1/2 = 3/5 × 2/1 = 6/5."
+    ],
+    [
+      "Kasr ÷ natural son",
+      "4/7 ÷ 2 = 4/7 × 1/2 = 2/7."
+    ],
+    [
+      "Natural son ÷ kasr",
+      "3 ÷ 1/4 = 3 × 4 = 12 (3 da 12 ta chorak bor)."
+    ],
+    [
+      "Xato: birinchi kasrni ag‘darish",
+      "Faqat bo‘luvchi (ikkinchi son) ag‘dariladi."
+    ],
+    [
+      "O‘zingizni tekshiring",
+      "1 dan kichik kasrga bo‘lsangiz, javob kattalashadi: 5 ÷ 1/2 = 10."
+    ],
+    [
+      "«Qolganining» qismi",
+      "Avval qolgan qismni toping: 1 − 1/3 = 2/3, keyin uning 1/2 qismi = 1/3."
+    ]
+  ],
+  "3": [
+    [
+      "Nisbat",
+      "Miqdorlarni bo‘laklar bilan taqqoslaydi: 2 ta nok, 5 ta olma → nok : olma = 2 : 5."
+    ],
+    [
+      "Tartib muhim",
+      "Qaysi so‘z oldin aytilsa, o‘sha son oldin yoziladi: olma : nok = 5 : 2."
+    ],
+    [
+      "Nisbat va kasr",
+      "nok : olma = 2 : 5 bo‘lsa, nok olmaning 2/5 qismi, hamma mevaning 2/7 qismi."
+    ],
+    [
+      "Nisbatni qisqartirish",
+      "Ikkala tomon bir xil songa bo‘linadi: 6 : 15 = 2 : 5."
+    ],
+    [
+      "«1 bo‘lak» usuli",
+      "3 bo‘lak = 18 bo‘lsa, 1 bo‘lak = 6, 5 bo‘lak = 30."
+    ],
+    [
+      "Uch miqdor nisbati",
+      "Umumiy miqdorni EKUK ga keltiring: A : B = 1 : 2, B : C = 3 : 4 → 3 : 6 : 8."
+    ],
+    [
+      "Faqat bittasi o‘zgarsa",
+      "Ikkinchi miqdor o‘zgarmaydi — uning bo‘laklarini tenglashtiring."
+    ],
+    [
+      "Biri ikkinchisiga bersa",
+      "Yig‘indi o‘zgarmaydi — jami bo‘laklarni tenglashtiring."
+    ],
+    [
+      "Ikkalasiga teng qo‘shilsa",
+      "Ayirma o‘zgarmaydi (masalan, yoshlar masalasi) — ayirma bo‘laklarini tenglashtiring."
+    ]
+  ],
+  "4": [
+    [
+      "Foiz",
+      "Yuzdan bir: 1% = 1/100. Butun narsa doim 100%."
+    ],
+    [
+      "Foiz — kasr — o‘nli kasr",
+      "75% = 3/4 = 0,75; 40% = 2/5 = 0,4."
+    ],
+    [
+      "«1% usuli»",
+      "Avval 1% ni toping, keyin kerakli foizga ko‘paytiring: 300 ning 7% i = 3 × 7 = 21."
+    ],
+    [
+      "Chegirmali narx",
+      "To‘lanadigan qism 100% − chegirma: 10% chegirma → 90% to‘lanadi."
+    ],
+    [
+      "Sonning o‘zini topish",
+      "Qism ÷ foiz × 100: 30 soni 60% bo‘lsa, butun = 30 ÷ 60 × 100 = 50."
+    ],
+    [
+      "O‘zgarish foizi",
+      "O‘zgarish ÷ dastlabki miqdor × 100%: 40 dan 50 ga → 10 ÷ 40 × 100% = 25%."
+    ],
+    [
+      "Xato: yangi songa bo‘lish",
+      "Doim dastlabki songa bo‘linadi."
+    ],
+    [
+      "Qolganining foizi",
+      "20% sarflandi, qolganining 50% i — hammasining 80% × 50% = 40% i."
+    ],
+    [
+      "Oshib, keyin kamaysa",
+      "100 → 10% oshib 110 → 10% kamayib 99. Natija dastlabkiga teng emas."
+    ]
+  ],
+  "5": [
+    [
+      "To‘g‘ri chiziqdagi burchaklar",
+      "Yig‘indisi 180°: 120° yonidagi burchak 60°."
+    ],
+    [
+      "Nuqta atrofidagi burchaklar",
+      "Yig‘indisi 360°: 100°, 150° va x → x = 110°."
+    ],
+    [
+      "Vertikal burchaklar",
+      "Ikki to‘g‘ri chiziq kesishganda qarama-qarshi turgan burchaklar — o‘zaro teng."
+    ],
+    [
+      "Uchburchak burchaklari",
+      "Yig‘indisi 180°: 30° va 100° → uchinchisi 50°."
+    ],
+    [
+      "Teng tomonli uchburchak",
+      "Har bir burchagi 180° ÷ 3 = 60°."
+    ],
+    [
+      "Teng yonli uchburchak",
+      "Asosidagi ikki burchak teng. Uchidagi 20° → asosidagilar (180° − 20°) ÷ 2 = 80°."
+    ],
+    [
+      "Parallelogramm va romb",
+      "Qarama-qarshi burchaklar teng, yonma-yon burchaklar yig‘indisi 180°."
+    ],
+    [
+      "Trapetsiya",
+      "Bir yon tomondagi ikki burchak yig‘indisi 180°."
+    ],
+    [
+      "Qiyin masala rejasi",
+      "Burchaklarni chizmaga yozing, teng tomonlarni belgilang, ikki burchagi ma’lum uchburchakdan boshlang."
+    ]
+  ],
+  "6": [
+    [
+      "Aylana va doira",
+      "Aylana — chegara chizig‘i (uzuk), doira — ichi bilan birga (tanga)."
+    ],
+    [
+      "Radius va diametr",
+      "d = 2r: r = 4 cm bo‘lsa, d = 8 cm."
+    ],
+    [
+      "π (pi)",
+      "Aylana uzunligining diametrga nisbati: ≈ 3,14 yoki 22/7."
+    ],
+    [
+      "Aylana uzunligi",
+      "C = πd = 2πr. d = 2 cm → 3,14 × 2 = 6,28 cm."
+    ],
+    [
+      "Doira yuzi",
+      "S = πr². r = 2 cm → 3,14 × 4 = 12,56 cm²."
+    ],
+    [
+      "Yarim doira perimetri",
+      "πd ÷ 2 + d — diametrni qo‘shishni unutmang."
+    ],
+    [
+      "Chorak doira perimetri",
+      "πd ÷ 4 + 2r — ikki radius ham perimetrga kiradi."
+    ],
+    [
+      "Qaysi π?",
+      "r yoki d 7 ga bo‘linsa — 22/7, aks holda 3,14 (masalada berilgani olinadi)."
+    ],
+    [
+      "Murakkab shakl",
+      "Bo‘yalgan yuz = katta yuz − kichik yuz."
+    ],
+    [
+      "Birliklar",
+      "Yuz cm² da (formulada r²), uzunlik cm da (formulada kvadrat yo‘q)."
+    ]
+  ],
+  "7": [
+    [
+      "Tezlik",
+      "Tezlik = masofa ÷ vaqt: 100 km 2 soatda → 50 km/h."
+    ],
+    [
+      "Masofa",
+      "Masofa = tezlik × vaqt: 40 km/h × 2 h = 80 km."
+    ],
+    [
+      "Vaqt",
+      "Vaqt = masofa ÷ tezlik: 90 km ÷ 30 km/h = 3 h."
+    ],
+    [
+      "M–T–V uchburchagi",
+      "Tepada M, pastda T va V. Yonma-yon — ko‘paytirish, ustma-ust — bo‘lish."
+    ],
+    [
+      "Birliklarga qarang",
+      "Tezlik km/h da bo‘lsa, vaqt soatda: 15 minut = 0,25 soat."
+    ],
+    [
+      "O‘rtacha tezlik",
+      "Jami masofa ÷ jami vaqt."
+    ],
+    [
+      "Xato: tezliklarni o‘rtachalash",
+      "(v₁ + v₂) ÷ 2 odatda o‘rtacha tezlik emas — vaqtlar har xil bo‘ladi."
+    ],
+    [
+      "Bir-biriga qarab / qarama-qarshi tomonga",
+      "Tezliklar qo‘shiladi: 4 va 6 km/h → oraliq har soatda 10 km o‘zgaradi."
+    ],
+    [
+      "Quvib yetish",
+      "Tezliklar ayiriladi: 50 va 30 km/h → har soatda 20 km yaqinlashadi."
+    ]
+  ],
+  "8": [
+    [
+      "Hajm",
+      "Jism ichiga nechta birlik kubcha sig‘ishi: bir qavatdagi kubchalar × qavatlar soni."
+    ],
+    [
+      "Kuboid",
+      "G‘isht shaklidagi jism (to‘g‘ri burchakli parallelepiped)."
+    ],
+    [
+      "Kuboid hajmi",
+      "bo‘yi × eni × balandligi: 2 × 3 × 4 = 24 cm³."
+    ],
+    [
+      "Asosi ma’lum bo‘lsa",
+      "Hajm = asos yuzi × balandlik: 10 cm² × 3 cm = 30 cm³."
+    ],
+    [
+      "Noma’lum qirra",
+      "Hajm ÷ qolgan ikki qirra ko‘paytmasi: 60 ÷ (3 × 4) = 5 cm."
+    ],
+    [
+      "Kub hajmi",
+      "qirra × qirra × qirra: 2 cm → 8 cm³."
+    ],
+    [
+      "Litr",
+      "1 litr = 1000 cm³."
+    ],
+    [
+      "Kvadrat va kub ildiz",
+      "√49 = 7 (7 × 7 = 49); 8 ning kub ildizi 2 (2 × 2 × 2 = 8)."
+    ],
+    [
+      "Kublar qatori",
+      "1, 8, 27, 64, 125, 216 — 1 dan 6 gacha sonlarning kublari."
+    ],
+    [
+      "Xato: qirra 2 marta uzaysa",
+      "Hajm 2 emas, 2 × 2 × 2 = 8 marta oshadi."
+    ]
+  ],
+  "9": [
+    [
+      "Doiraviy diagramma",
+      "Butun doira — hamma narsa (1 yoki 100%), har bo‘lak — bitta guruh ulushi."
+    ],
+    [
+      "Eng katta bo‘lak",
+      "Eng katta guruhni ko‘rsatadi."
+    ],
+    [
+      "Ulushlar yig‘indisi",
+      "Hamma ulushlar yig‘indisi 1 ga yoki 100% ga teng."
+    ],
+    [
+      "Yarim va chorak",
+      "Yarim doira = 1/2 = 50%, chorak doira = 1/4 = 25%."
+    ],
+    [
+      "Guruhdagi son",
+      "Ulush × jami son: 40 ning 1/4 qismi = 10."
+    ],
+    [
+      "Noma’lum ulush",
+      "1 − qolgan ulushlar: 1 − 1/2 − 1/4 = 1/4."
+    ],
+    [
+      "Bo‘lakdan butunga",
+      "Bo‘lak ÷ ulush: chorak = 25 bo‘lsa, butun = 25 ÷ 1/4 = 100."
+    ],
+    [
+      "Eslab qoling",
+      "Butundan bo‘lakka — ko‘paytiramiz, bo‘lakdan butunga — ulushga bo‘lamiz."
+    ]
+  ],
+  "10": [
+    [
+      "Konus",
+      "Asosi 1 ta doira, yon sirti egri, uchi bor (muzqaymoq noni)."
+    ],
+    [
+      "Silindr",
+      "Asosi 2 ta doira, yon sirti egri (konserva idishi)."
+    ],
+    [
+      "Prizma",
+      "Asosi 2 ta teng ko‘pburchak, yon yoqlari to‘g‘ri to‘rtburchaklar (uchburchakli chodir)."
+    ],
+    [
+      "Piramida",
+      "Asosi 1 ta ko‘pburchak, yon yoqlari bitta uchda birlashgan uchburchaklar (ehromlar)."
+    ],
+    [
+      "Kub va kuboid",
+      "Ular ham prizma: 2 ta teng asos, hamma yoqlari yassi."
+    ],
+    [
+      "Yoyilma",
+      "Jismni qirralari bo‘ylab kesib, tekis yoyib qo‘yilgani."
+    ],
+    [
+      "Kub yoyilmasi",
+      "6 ta teng kvadrat; buklanganda ikkitasi ustma-ust tushmasligi kerak."
+    ],
+    [
+      "Uchburchakli prizma yoyilmasi",
+      "2 ta uchburchak va 3 ta to‘g‘ri to‘rtburchak."
+    ],
+    [
+      "To‘rtburchakli piramida yoyilmasi",
+      "1 ta to‘rtburchak va 4 ta uchburchak."
+    ],
+    [
+      "Prizma yoki piramida?",
+      "«Pri»zma — tepasi ham, pasti ham bir xil; «Pira»mida — tepasi bitta nuqta."
+    ]
+  ]
+}

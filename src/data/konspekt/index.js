@@ -107,6 +107,10 @@ export const konspektCourses = {
   'fizika-11': { key: 'fizika-11', dir: 'fizika-11', grade: '11', subject: 'fizika', title: 'Fizika', period: 'Magnetizm, to‘lqinlar, optika, kvant, atom va yadro fizikasi', midterm: 4,
     ru: { title: 'Физика', period: 'Магнетизм, волны, оптика, квантовая, атомная и ядерная физика' },
     en: { title: 'Physics', period: 'Magnetism, Waves, Optics, Quantum, Atomic and Nuclear Physics' } },
+  // Matematika: kalitlar eski mathCurriculum darslari ('matematika-6') bilan aralashmaydi. 7–11-sinfda `track` — algebra | geometriya.
+  'matematika-6': { key: 'matematika-6-konspekt', dir: 'matematika-6', grade: '6', subject: 'matematika', title: 'Matematika', period: 'Algebra, kasrlar, nisbat va foizlar, burchaklar, doira, tezlik va hajm', midterm: 5,
+    ru: { title: 'Математика', period: 'Алгебра, дроби, отношения и проценты, углы, круг, скорость и объём' },
+    en: { title: 'Mathematics', period: 'Algebra, Fractions, Ratios and Percentages, Angles, Circles, Speed and Volume' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

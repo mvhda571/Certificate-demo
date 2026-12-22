@@ -12,7 +12,7 @@ import { escapeHtml } from './util.mjs';
 // 🃏 Kartalar: saytdagi flashcards (konspekt papkalaridagi flashcards*.json, faqat o'zbekcha).
 // Karta old tomoni → "Javobni ko'rish" → orqa tomoni → Bildim / Bilmadim. "Bilmadim" kartasi oxirida bir marta qaytadi.
 
-export const CARD_SUBJECTS = ['ona-tili', 'adabiyot', 'tarix', 'fizika'];
+export const CARD_SUBJECTS = ['math', 'ona-tili', 'adabiyot', 'tarix', 'fizika'];
 const DECK_SIZE = 10;
 
 let decks = null;
@@ -64,7 +64,8 @@ function shuffle(list) {
 }
 
 function courseLabel(ctx, course) {
-  const icon = course.startsWith('ozbekiston') ? '🇺🇿 ' : course.startsWith('jahon') || course.startsWith('tarix') ? '🌍 ' : '';
+  const icon = course.startsWith('ozbekiston') ? '🇺🇿 ' : course.startsWith('jahon') || course.startsWith('tarix') ? '🌍 '
+    : course.startsWith('algebra') ? '🔢 ' : course.startsWith('geometriya') ? '📐 ' : '';
   return `${icon}${ctx.tr('cardsGrade', { grade: grade(course) })}`;
 }
 

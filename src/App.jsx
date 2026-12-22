@@ -157,6 +157,7 @@ function App() {
                   <Route path="/subjects/adabiyot/grade/:gradeId" element={<LiteratureGradePage />} />
                   <Route path="/subjects/matematika/grades" element={<MathGradesPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId" element={<MathTrackPage />} />
+                  <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
                   <Route path="/subjects/:subjectId" element={<LessonPage />} />
                   <Route path="/subjects/:subjectId/mock" element={<MockTestPage />} />
                   <Route path="/flashcards" element={<FlashcardsPage />} />

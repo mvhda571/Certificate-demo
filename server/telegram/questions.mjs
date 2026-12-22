@@ -12,6 +12,7 @@ import fizika_6 from '../../src/data/konspekt/fizika-6/quiz.json' with { type: '
 import fizika_7 from '../../src/data/konspekt/fizika-7/quiz.json' with { type: 'json' };
 import fizika_8 from '../../src/data/konspekt/fizika-8/quiz.json' with { type: 'json' };
 import fizika_9 from '../../src/data/konspekt/fizika-9/quiz.json' with { type: 'json' };
+import matematika_6 from '../../src/data/konspekt/matematika-6/quiz.json' with { type: 'json' };
 import jahon_10 from '../../src/data/konspekt/jahon-10/quiz.json' with { type: 'json' };
 import jahon_11 from '../../src/data/konspekt/jahon-11/quiz.json' with { type: 'json' };
 import jahon_7 from '../../src/data/konspekt/jahon-7/quiz.json' with { type: 'json' };
@@ -47,9 +48,11 @@ const KONSPEKT = [
   ['ona-tili-7', ona_tili_7], ['ona-tili-8', ona_tili_8], ['ona-tili-9', ona_tili_9],
   ['ozbekiston-10', ozbekiston_10], ['ozbekiston-11', ozbekiston_11], ['ozbekiston-7', ozbekiston_7],
   ['ozbekiston-8', ozbekiston_8], ['ozbekiston-9', ozbekiston_9], ['tarix-6', tarix_6],
+  ['matematika-6', matematika_6],
 ];
 
-export const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : 'tarix');
+const MATH_COURSE = /^(matematika|algebra|geometriya)-/;
+export const courseSubject = (course) => (MATH_COURSE.test(course) ? 'math' : course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : 'tarix');
 
 const valid = (q) => q.question.trim() && q.options.length >= 2 && q.options.length <= 6
   && q.options.every((option) => String(option).trim()) && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;

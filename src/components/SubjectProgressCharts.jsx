@@ -8,7 +8,7 @@ const countLessons = (data, skip = () => false) => Object.entries(data).reduce((
 // Tarix: 5-sinf eski darslari + 6–11-sinf konspekt kurslarining mavzulari.
 const historyTotal = countLessons(historyGrades) + konspektTotal('tarix')
 const subjects = [
-  { id: 'matematika', title: 'Matematika', color: '#3b82f6', total: countLessons(curriculumInfo.matematika) },
+  { id: 'matematika', title: 'Matematika', color: '#3b82f6', total: countLessons(curriculumInfo.matematika, grade => Object.values(konspektCourses).some(entry => courseSubject(entry) === 'matematika' && entry.grade === grade)) + konspektTotal('matematika') },
   { id: 'ona-tili', title: 'Ona tili', color: '#8b5cf6', total: countLessons(curriculumInfo['ona-tili'], grade => findKonspektCourse(grade, null, 'ona-tili')) + konspektTotal('ona-tili') },
   { id: 'adabiyot', title: 'Adabiyot', color: '#f43f5e', total: countLessons(curriculumInfo.adabiyot, grade => findKonspektCourse(grade, null, 'adabiyot')) + konspektTotal('adabiyot') },
   { id: 'tarix', title: 'Tarix', color: '#f97316', total: historyTotal },
