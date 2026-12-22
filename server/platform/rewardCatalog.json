@@ -688,6 +688,13 @@
    "5",
    "6"
   ],
+  "geometriya-10-konspekt": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
   "geometriya-7-konspekt": [
    "1",
    "2",
@@ -2255,6 +2262,9 @@
   "fizika-9-final",
   "fizika-9-midterm",
   "geometriya",
+  "geometriya-10-konspekt",
+  "geometriya-10-konspekt-final",
+  "geometriya-10-konspekt-midterm",
   "geometriya-7-konspekt",
   "geometriya-7-konspekt-final",
   "geometriya-7-konspekt-midterm",
@@ -2394,6 +2404,7 @@
   "fizika-7",
   "fizika-8",
   "fizika-9",
+  "geometriya-10-konspekt",
   "geometriya-7-konspekt",
   "geometriya-8-konspekt",
   "geometriya-9-konspekt",

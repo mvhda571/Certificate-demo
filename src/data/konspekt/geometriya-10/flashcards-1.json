@@ -1,0 +1,176 @@
+{
+  "1": [
+    [
+      "Ta’rif",
+      "Yangi tushunchani ma’lum tushunchalar orqali tushuntirish."
+    ],
+    [
+      "Aksioma",
+      "Isbotsiz qabul qilinadigan tasdiq."
+    ],
+    [
+      "Teorema",
+      "Isbotlanadigan tasdiq: shart va xulosa."
+    ],
+    [
+      "Teskari teorema",
+      "Shart va xulosa o‘rni almashadi."
+    ],
+    [
+      "Zid usul",
+      "Xulosani inkor qilib, ziddiyatga kelish."
+    ],
+    [
+      "Masala yechish",
+      "Chizma → ma’lum va noma’lum → reja → tekshirish."
+    ],
+    [
+      "Kesmalar soni",
+      "n nuqtadan n(n − 1)/2 ta."
+    ],
+    [
+      "Xato",
+      "Teskari teoremani doim to‘g‘ri deb o‘ylash."
+    ]
+  ],
+  "2": [
+    [
+      "Stereometriya",
+      "Fazodagi figuralarni o‘rganadi."
+    ],
+    [
+      "Aksioma 1",
+      "Bir to‘g‘ri chiziqda yotmagan uch nuqta orqali bitta tekislik o‘tadi."
+    ],
+    [
+      "Aksioma 2",
+      "To‘g‘ri chiziqning ikki nuqtasi tekislikda bo‘lsa, butun chiziq unda yotadi."
+    ],
+    [
+      "Aksioma 3",
+      "Ikki tekislik umumiy nuqtaga ega bo‘lsa, ular to‘g‘ri chiziq bo‘yicha kesishadi."
+    ],
+    [
+      "Ko‘pyoq",
+      "Yoqlari ko‘pburchaklardan iborat jism."
+    ],
+    [
+      "Eyler formulasi",
+      "U − Q + Y = 2."
+    ],
+    [
+      "n burchakli prizma",
+      "2n uch, 3n qirra, n + 2 yoq."
+    ],
+    [
+      "n burchakli piramida",
+      "n + 1 uch, 2n qirra, n + 1 yoq."
+    ],
+    [
+      "Xato",
+      "Har qanday to‘rt nuqta orqali tekislik o‘tadi deb o‘ylash."
+    ]
+  ],
+  "3": [
+    [
+      "Parallel to‘g‘ri chiziqlar",
+      "Bir tekislikda yotadi va kesishmaydi."
+    ],
+    [
+      "Ayqash to‘g‘ri chiziqlar",
+      "Bir tekislikda yotmaydi."
+    ],
+    [
+      "To‘g‘ri chiziq va tekislik parallelligi",
+      "Tekislikdagi biror chiziqqa parallel bo‘lsa."
+    ],
+    [
+      "Tekisliklar parallelligi",
+      "Biridagi ikki kesishuvchi chiziq ikkinchisiga parallel."
+    ],
+    [
+      "Kesishuvchi tekislik",
+      "Ikki parallel tekislikni parallel chiziqlar bo‘yicha kesadi."
+    ],
+    [
+      "Parallel tekisliklar orasidagi parallel kesmalar",
+      "Teng."
+    ],
+    [
+      "Ayqash chiziqlar burchagi",
+      "Parallel ko‘chirib o‘lchanadi."
+    ],
+    [
+      "Xato",
+      "Kesishmaydigan chiziqlarni doim parallel deb o‘ylash."
+    ]
+  ],
+  "4": [
+    [
+      "Perpendikulyarlik belgisi",
+      "Tekislikdagi ikki kesishuvchi chiziqqa perpendikulyar bo‘lsa."
+    ],
+    [
+      "Perpendikulyar va og‘ma",
+      "Perpendikulyar eng qisqa masofa."
+    ],
+    [
+      "Proyeksiya",
+      "Og‘ma asosidan perpendikulyar asosigacha."
+    ],
+    [
+      "Pifagor",
+      "og‘ma² = perpendikulyar² + proyeksiya²."
+    ],
+    [
+      "Uch perpendikulyar teoremasi",
+      "Proyeksiyaga perpendikulyar chiziq og‘maga ham perpendikulyar."
+    ],
+    [
+      "Teng og‘malar",
+      "Proyeksiyalari ham teng."
+    ],
+    [
+      "Nuqtadan tekislikkacha masofa",
+      "Perpendikulyar uzunligi."
+    ],
+    [
+      "Xato",
+      "Og‘mani masofa deb olish."
+    ]
+  ],
+  "5": [
+    [
+      "Ikki yoqli burchak",
+      "Umumiy qirrali ikki yarim tekislik."
+    ],
+    [
+      "Chiziqli burchak",
+      "Qirraga bir nuqtadan perpendikulyar nurlar orasidagi burchak."
+    ],
+    [
+      "Perpendikulyar tekisliklar",
+      "Ikki yoqli burchak 90°."
+    ],
+    [
+      "Ortogonal proyeksiya",
+      "Perpendikulyarlar asoslari to‘plami."
+    ],
+    [
+      "Proyeksiya yuzi",
+      "S′ = S · cos φ."
+    ],
+    [
+      "φ = 60°",
+      "S′ = S/2."
+    ],
+    [
+      "φ = 90°",
+      "S′ = 0 (kesmaga aylanadi)."
+    ],
+    [
+      "Xato",
+      "S′ = S · sin φ deb yozish."
+    ]
+  ]
+}

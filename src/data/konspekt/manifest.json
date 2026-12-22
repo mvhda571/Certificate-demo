@@ -2169,6 +2169,41 @@
     }
    ]
   },
+  "geometriya-10": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Geometriyaning mantiqiy tuzilishi va masala yechish",
+     "section": "1-bob. Planimetriya",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Stereometriya aksiomalari va ko‘pyoqlar",
+     "section": "2-bob. Stereometriyaga kirish",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Fazoda parallellik va ayqash chiziqlar",
+     "section": "3-bob. Parallellik",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Chiziq va tekislik perpendikulyarligi, uch perpendikulyar",
+     "section": "4-bob. Perpendikulyarlik",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Ikki yoqli burchak va ortogonal proyeksiya",
+     "section": "4-bob. Perpendikulyarlik",
+     "cards": 8
+    }
+   ]
+  },
   "geometriya-7": {
    "langs": [],
    "topics": [

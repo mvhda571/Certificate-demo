@@ -154,6 +154,9 @@ export const konspektCourses = {
   'geometriya-9': { key: 'geometriya-9-konspekt', dir: 'geometriya-9', grade: '9', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'O‘xshashlik, geometrik almashtirishlar, sinuslar va kosinuslar teoremasi, muntazam ko‘pburchaklar, aylana va doira', midterm: 3,
     ru: { title: 'Геометрия', period: 'Подобие, геометрические преобразования, теоремы синусов и косинусов, правильные многоугольники, окружность и круг' },
     en: { title: 'Geometry', period: 'Similarity, transformations, the laws of sines and cosines, regular polygons, circles and discs' } },
+  'geometriya-10': { key: 'geometriya-10-konspekt', dir: 'geometriya-10', grade: '10', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Geometriyaning mantiqiy tuzilishi, stereometriya aksiomalari, fazoda parallellik va perpendikulyarlik, ikki yoqli burchak', midterm: 2,
+    ru: { title: 'Геометрия', period: 'Логическое строение геометрии, аксиомы стереометрии, параллельность и перпендикулярность в пространстве, двугранный угол' },
+    en: { title: 'Geometry', period: 'Logical structure of geometry, axioms of solid geometry, parallelism and perpendicularity in space, dihedral angles' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
