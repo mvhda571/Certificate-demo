@@ -8,6 +8,7 @@ import adabiyot_8 from '../../src/data/konspekt/adabiyot-8/quiz.json' with { typ
 import adabiyot_9 from '../../src/data/konspekt/adabiyot-9/quiz.json' with { type: 'json' };
 import biologiya_6 from '../../src/data/konspekt/biologiya-6/quiz.json' with { type: 'json' };
 import biologiya_7 from '../../src/data/konspekt/biologiya-7/quiz.json' with { type: 'json' };
+import biologiya_8 from '../../src/data/konspekt/biologiya-8/quiz.json' with { type: 'json' };
 import fizika_10 from '../../src/data/konspekt/fizika-10/quiz.json' with { type: 'json' };
 import fizika_11 from '../../src/data/konspekt/fizika-11/quiz.json' with { type: 'json' };
 import fizika_6 from '../../src/data/konspekt/fizika-6/quiz.json' with { type: 'json' };
@@ -51,6 +52,7 @@ const KONSPEKT = [
   ['ozbekiston-8', ozbekiston_8], ['ozbekiston-9', ozbekiston_9], ['tarix-6', tarix_6],
   ['biologiya-6', biologiya_6],
   ['biologiya-7', biologiya_7],
+  ['biologiya-8', biologiya_8],
 ];
 
 export const courseSubject = (course) => (course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : course.startsWith('biologiya') ? 'biologiya' : 'tarix');

@@ -114,6 +114,9 @@ export const konspektCourses = {
   'biologiya-7': { key: 'biologiya-7', dir: 'biologiya-7', grade: '7', subject: 'biologiya', title: 'Biologiya', period: 'Tirik organizmlar xilma-xilligi, tuzilishi va hayotiy jarayonlari', midterm: 18,
     ru: { title: 'Биология', period: 'Разнообразие, строение и жизненные процессы живых организмов' },
     en: { title: 'Biology', period: 'Diversity, Structure and Life Processes of Living Organisms' } },
+  'biologiya-8': { key: 'biologiya-8', dir: 'biologiya-8', grade: '8', subject: 'biologiya', title: 'Biologiya', period: 'Odam organizmi: tuzilishi, boshqarilishi, sistemalari va rivojlanishi', midterm: 7,
+    ru: { title: 'Биология', period: 'Организм человека: строение, регуляция, системы и развитие' },
+    en: { title: 'Biology', period: 'The Human Body: Structure, Regulation, Systems and Development' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

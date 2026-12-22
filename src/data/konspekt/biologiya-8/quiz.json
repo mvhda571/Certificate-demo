@@ -1,0 +1,1684 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Organlar ishini o‘rganadigan fan qaysi?",
+        "o": [
+          "Gigiyena",
+          "Sitologiya",
+          "Fiziologiya",
+          "Anatomiya"
+        ],
+        "a": 2,
+        "e": "Anatomiya — tuzilish, fiziologiya — ish."
+      },
+      {
+        "q": "Salomatlikni saqlash haqidagi fan qaysi?",
+        "o": [
+          "Gigiyena",
+          "Fiziologiya",
+          "Anatomiya",
+          "Genetika"
+        ],
+        "a": 0,
+        "e": "Gigiyena — salomatlik fani."
+      },
+      {
+        "q": "Qon qaysi to‘qima turiga kiradi?",
+        "o": [
+          "Nerv",
+          "Muskul",
+          "Epiteliy",
+          "Biriktiruvchi"
+        ],
+        "a": 3,
+        "e": "Biriktiruvchi: suyak, tog‘ay, yog‘, qon."
+      },
+      {
+        "q": "Ichak devoridagi muskul qanday?",
+        "o": [
+          "Yurak muskuli",
+          "Silliq, ixtiyorsiz",
+          "Ko‘ndalang yo‘lli, ixtiyoriy",
+          "Skelet, ixtiyoriy"
+        ],
+        "a": 1,
+        "e": "Silliq muskul — ichak va tomirlarda."
+      },
+      {
+        "q": "Ixtiyorsiz ishlaydigan va charchamaydigan muskul qaysi?",
+        "o": [
+          "Silliq muskul",
+          "Yurak muskuli",
+          "Skelet muskuli",
+          "Mimika muskuli"
+        ],
+        "a": 1,
+        "e": "Yurak muskuli ixtiyorsiz, charchamaydi."
+      },
+      {
+        "q": "Gomeostaz nima?",
+        "o": [
+          "Qon ivishi",
+          "Oziq hazmi",
+          "Hujayra bo‘linishi",
+          "Ichki muhit doimiyligi"
+        ],
+        "a": 3,
+        "e": "Harorat, bosim, qand doimiyligi."
+      },
+      {
+        "q": "Sovuqda titrash nimaga xizmat qiladi?",
+        "o": [
+          "Haroratni 36,6 °C atrofida ushlashga",
+          "Qonni suyultirishga",
+          "Ter chiqarishga",
+          "Kislorodni tejashga"
+        ],
+        "a": 0,
+        "e": "Bu gomeostaz misoli."
+      },
+      {
+        "q": "Organizmni boshqaradigan ikki yo‘l qaysi?",
+        "o": [
+          "Nafas va hazm",
+          "Qon va limfa",
+          "Nerv va gumoral",
+          "Teri va buyrak"
+        ],
+        "a": 2,
+        "e": "Nerv va gumoral boshqarish."
+      },
+      {
+        "q": "«Tib qonunlari» asari muallifi kim?",
+        "o": [
+          "Al-Xorazmiy",
+          "Mirzo Ulug‘bek",
+          "Abu Ali ibn Sino",
+          "Abu Rayhon Beruniy"
+        ],
+        "a": 2,
+        "e": "Asar Yevropada asrlar davomida darslik bo‘lgan."
+      },
+      {
+        "q": "Neyronlardan tuzilgan to‘qima qaysi?",
+        "o": [
+          "Nerv",
+          "Epiteliy",
+          "Biriktiruvchi",
+          "Muskul"
+        ],
+        "a": 0,
+        "e": "Nerv to‘qimasi — «nazorat»."
+      }
+    ],
+    "2": [
+      {
+        "q": "O‘sish gormoni qaysi bezda ishlanadi?",
+        "o": [
+          "Qalqonsimon",
+          "Buyrakusti",
+          "Qalqonoldi",
+          "Gipofiz"
+        ],
+        "a": 3,
+        "e": "Gipofiz boshqa bezlarni ham boshqaradi."
+      },
+      {
+        "q": "Yod qaysi gormon tarkibiga kiradi?",
+        "o": [
+          "Paratgormon",
+          "Tiroksin",
+          "Adrenalin",
+          "Insulin"
+        ],
+        "a": 1,
+        "e": "Tiroksin — qalqonsimon bez gormoni."
+      },
+      {
+        "q": "Kalsiy almashinuvini qaysi gormon boshqaradi?",
+        "o": [
+          "Glyukagon",
+          "Paratgormon",
+          "Estrogen",
+          "Tiroksin"
+        ],
+        "a": 1,
+        "e": "Qalqonoldi bez gormoni."
+      },
+      {
+        "q": "Insulin kam bo‘lsa qanday kasallik bo‘ladi?",
+        "o": [
+          "Buqoq",
+          "Gigantizm",
+          "Raxit",
+          "Qandli diabet"
+        ],
+        "a": 3,
+        "e": "Insulin qandni pasaytiradi."
+      },
+      {
+        "q": "Imtihon oldidan yurak tez urishi qaysi gormon ta’siri?",
+        "o": [
+          "Adrenalin",
+          "O‘sish gormoni",
+          "Tiroksin",
+          "Insulin"
+        ],
+        "a": 0,
+        "e": "Adrenalin xavfda kuch to‘playdi."
+      },
+      {
+        "q": "Glyukagon nima qiladi?",
+        "o": [
+          "Kalsiyni boshqaradi",
+          "Yodni to‘playdi",
+          "Qondagi qandni oshiradi",
+          "Qondagi qandni pasaytiradi"
+        ],
+        "a": 2,
+        "e": "Insulin pasaytiradi, glyukagon oshiradi."
+      },
+      {
+        "q": "Ortiqcha glukoza jigarda qanday saqlanadi?",
+        "o": [
+          "Kraxmal",
+          "Yog‘",
+          "Glikogen",
+          "Oqsil"
+        ],
+        "a": 2,
+        "e": "Insulin ta’sirida glikogen hosil bo‘ladi."
+      },
+      {
+        "q": "Qaysi bez aralash bez?",
+        "o": [
+          "Oshqozonosti bezi",
+          "So‘lak bezi",
+          "Ter bezi",
+          "Gipofiz"
+        ],
+        "a": 0,
+        "e": "Aralash: oshqozonosti va jinsiy bezlar."
+      },
+      {
+        "q": "So‘lak bezi qanday bez?",
+        "o": [
+          "Aralash",
+          "Endokrin",
+          "Ichki sekretsiya",
+          "Tashqi sekretsiya"
+        ],
+        "a": 3,
+        "e": "Mahsuloti naycha orqali chiqadi."
+      },
+      {
+        "q": "Gipofiz gormoni ko‘p bo‘lsa nima bo‘ladi?",
+        "o": [
+          "Pakanalik",
+          "Gigantizm",
+          "Buqoq",
+          "Diabet"
+        ],
+        "a": 1,
+        "e": "Kam bo‘lsa — pakanalik."
+      }
+    ],
+    "3": [
+      {
+        "q": "Ko‘krak umurtqalari nechta?",
+        "o": [
+          "10",
+          "12",
+          "5",
+          "7"
+        ],
+        "a": 1,
+        "e": "«12 da tushlik»."
+      },
+      {
+        "q": "Bo‘yin, ko‘krak va bel umurtqalari jami nechta?",
+        "o": [
+          "29",
+          "17",
+          "19",
+          "24"
+        ],
+        "a": 3,
+        "e": "7 + 12 + 5 = 24."
+      },
+      {
+        "q": "85 juft va 36 toq suyak bo‘lsa, jami suyak nechta?",
+        "o": [
+          "206",
+          "121",
+          "170",
+          "242"
+        ],
+        "a": 0,
+        "e": "85 · 2 + 36 = 206."
+      },
+      {
+        "q": "Tizza qanday birikish?",
+        "o": [
+          "Chok",
+          "Yarim harakatchan",
+          "Harakatchan (bo‘g‘im)",
+          "Harakatsiz"
+        ],
+        "a": 2,
+        "e": "Bo‘g‘im: tizza, tirsak."
+      },
+      {
+        "q": "Bosh suyagi choklari qanday birikish?",
+        "o": [
+          "Yarim harakatchan",
+          "Bo‘g‘im",
+          "Harakatsiz",
+          "Harakatchan"
+        ],
+        "a": 2,
+        "e": "Choklar harakatsiz."
+      },
+      {
+        "q": "Kislotada turgan suyak nega tugun qilsa bo‘ladi?",
+        "o": [
+          "Mineral tuzlari eriydi",
+          "Organik moddasi yonadi",
+          "Suv shimadi",
+          "Ko‘migi ko‘payadi"
+        ],
+        "a": 0,
+        "e": "Organik qismi egiluvchanlik beradi."
+      },
+      {
+        "q": "Kuydirilgan suyak qanday bo‘ladi?",
+        "o": [
+          "O‘zgarmaydi",
+          "Yumshoq",
+          "Egiluvchan",
+          "Mo‘rt"
+        ],
+        "a": 3,
+        "e": "Organik qismi yonib ketadi."
+      },
+      {
+        "q": "Suyakni eniga nima o‘stiradi?",
+        "o": [
+          "Qizil ko‘mik",
+          "Suyak pardasi",
+          "Bo‘g‘im",
+          "Tog‘ay qismi"
+        ],
+        "a": 1,
+        "e": "Bo‘yiga — tog‘ay qismi."
+      },
+      {
+        "q": "Qon hujayralarini nima hosil qiladi?",
+        "o": [
+          "Suyak pardasi",
+          "Qizil ko‘mik",
+          "Tog‘ay",
+          "Pay"
+        ],
+        "a": 1,
+        "e": "Qizil ko‘mik — qon zavodi."
+      },
+      {
+        "q": "Suyak singanda birinchi yordam qanday?",
+        "o": [
+          "Massaj qilish",
+          "Isitish",
+          "Suyakni joyiga solish",
+          "Qimirlatmay shina bog‘lash"
+        ],
+        "a": 3,
+        "e": "Ikki qo‘shni bo‘g‘im ham qo‘shib bog‘lanadi."
+      }
+    ],
+    "4": [
+      {
+        "q": "Muskulni suyakka nima biriktiradi?",
+        "o": [
+          "Pay",
+          "Bo‘g‘im",
+          "Parda",
+          "Tog‘ay"
+        ],
+        "a": 0,
+        "e": "Skelet muskuli pay bilan birikadi."
+      },
+      {
+        "q": "Muskul tolasi qaysi oqsillardan iborat?",
+        "o": [
+          "Gemoglobin va fibrin",
+          "Insulin va glyukagon",
+          "Aktin va miozin",
+          "Melanin va keratin"
+        ],
+        "a": 2,
+        "e": "Aktin va miozin qisqaradi."
+      },
+      {
+        "q": "Muskul qisqarishiga qaysi modda energiya beradi?",
+        "o": [
+          "Tiroksin",
+          "Fibrinogen",
+          "ATF",
+          "Mochevina"
+        ],
+        "a": 2,
+        "e": "Qisqarish uchun ATF kerak."
+      },
+      {
+        "q": "Qo‘lni bukuvchi muskul qaysi?",
+        "o": [
+          "Biseps",
+          "Diafragma",
+          "Yurak muskuli",
+          "Triseps"
+        ],
+        "a": 0,
+        "e": "«Biseps — bukadi»."
+      },
+      {
+        "q": "Statik ish nega tez charchatadi?",
+        "o": [
+          "Muskul uzayadi",
+          "Suyak egiladi",
+          "Ter ko‘payadi",
+          "Qon oqishi sustlashadi"
+        ],
+        "a": 3,
+        "e": "Muskul doim tarang turadi."
+      },
+      {
+        "q": "Charchaganda muskulda nima to‘planadi?",
+        "o": [
+          "Mochevina",
+          "Sut kislotasi",
+          "Kalsiy",
+          "Glikogen"
+        ],
+        "a": 1,
+        "e": "Kislorod yetishmaydi."
+      },
+      {
+        "q": "Umurtqaning yonga qiyshayishi qanday ataladi?",
+        "o": [
+          "Yassioyoqlik",
+          "Skolioz",
+          "Raxit",
+          "Kifoz"
+        ],
+        "a": 1,
+        "e": "Kifoz — bukchayish."
+      },
+      {
+        "q": "Sumkani doim bir yelkada ko‘tarish nimaga olib keladi?",
+        "o": [
+          "Yassioyoqlik",
+          "Raxit",
+          "Buqoq",
+          "Skolioz"
+        ],
+        "a": 3,
+        "e": "Ryukzak yukni teng taqsimlaydi."
+      },
+      {
+        "q": "Ho‘l oyoq izi qog‘ozda to‘liq chiqsa, bu nimaning belgisi?",
+        "o": [
+          "Yassioyoqlik",
+          "Kifoz",
+          "Skolioz",
+          "Sog‘lom oyoq"
+        ],
+        "a": 0,
+        "e": "Sog‘lom oyoqda o‘rtasi ingichka."
+      },
+      {
+        "q": "Charchoqdan keyin tiklanishning yaxshi yo‘li qaysi?",
+        "o": [
+          "Ko‘p ovqat yeyish",
+          "Muskulni sovitish",
+          "Faol dam olish",
+          "Butunlay harakatsiz yotish"
+        ],
+        "a": 2,
+        "e": "Yengil harakat tiklanishni tezlashtiradi."
+      }
+    ],
+    "5": [
+      {
+        "q": "Gemoglobin qaysi hujayrada bo‘ladi?",
+        "o": [
+          "Leykotsit",
+          "Trombotsit",
+          "Eritrotsit",
+          "Neyron"
+        ],
+        "a": 2,
+        "e": "Eritrotsit gazlarni tashiydi."
+      },
+      {
+        "q": "Fagotsitoz qiluvchi qon hujayrasi qaysi?",
+        "o": [
+          "Leykotsit",
+          "Plazma",
+          "Trombotsit",
+          "Eritrotsit"
+        ],
+        "a": 0,
+        "e": "«Leykotsit — lashkar»."
+      },
+      {
+        "q": "Qon ivishida fibrinogen nimaga aylanadi?",
+        "o": [
+          "Glikogen",
+          "Antitelo",
+          "Gemoglobin",
+          "Fibrin"
+        ],
+        "a": 3,
+        "e": "Fibrin iplari qon ketishini to‘xtatadi."
+      },
+      {
+        "q": "IV qon guruhi qanday belgilanadi?",
+        "o": [
+          "0",
+          "AB",
+          "A",
+          "B"
+        ],
+        "a": 1,
+        "e": "I (0), II (A), III (B), IV (AB)."
+      },
+      {
+        "q": "Tayyor antitelo qaysi preparatda bo‘ladi?",
+        "o": [
+          "Plazma",
+          "Zardob",
+          "Insulin",
+          "Vaksina"
+        ],
+        "a": 1,
+        "e": "Vaksina — zaiflashtirilgan qo‘zg‘atuvchi."
+      },
+      {
+        "q": "5 l qonning 55% i plazma. Plazma necha litr?",
+        "o": [
+          "5,5 l",
+          "0,55 l",
+          "2,25 l",
+          "2,75 l"
+        ],
+        "a": 3,
+        "e": "5 · 0,55 = 2,75 l."
+      },
+      {
+        "q": "100 ml qonda 12 g gemoglobin; 1 g 1,34 ml O₂ biriktiradi. Necha ml O₂?",
+        "o": [
+          "16,08 ml",
+          "13,34 ml",
+          "12 ml",
+          "8,96 ml"
+        ],
+        "a": 0,
+        "e": "12 · 1,34 = 16,08 ml."
+      },
+      {
+        "q": "Qaysi qon hujayralari yadrosiz?",
+        "o": [
+          "Faqat leykotsit",
+          "Leykotsit va trombotsit",
+          "Eritrotsit va trombotsit",
+          "Leykotsit va eritrotsit"
+        ],
+        "a": 2,
+        "e": "Leykotsitda yadro bor."
+      },
+      {
+        "q": "Qon ivishi uchun nima kerak?",
+        "o": [
+          "Natriy va C vitamini",
+          "Temir va D vitamini",
+          "Kalsiy va K vitamini",
+          "Yod va A vitamini"
+        ],
+        "a": 2,
+        "e": "Kalsiy va K vitamini."
+      },
+      {
+        "q": "Bemorga qanday qon quyiladi?",
+        "o": [
+          "O‘z guruhidagi, rezusi mos qon",
+          "Har doim I guruh",
+          "Istalgan guruh",
+          "Faqat IV guruh"
+        ],
+        "a": 0,
+        "e": "Hozirgi qoida shunday."
+      }
+    ],
+    "6": [
+      {
+        "q": "Devori eng qalin yurak kamerasi qaysi?",
+        "o": [
+          "O‘ng bo‘lmacha",
+          "Chap bo‘lmacha",
+          "O‘ng qorincha",
+          "Chap qorincha"
+        ],
+        "a": 3,
+        "e": "U qonni butun tanaga haydaydi."
+      },
+      {
+        "q": "Katta qon aylanish doirasi qayerdan boshlanadi?",
+        "o": [
+          "O‘ng bo‘lmachadan",
+          "Chap qorinchadan",
+          "Chap bo‘lmachadan",
+          "O‘ng qorinchadan"
+        ],
+        "a": 1,
+        "e": "Chap qorincha → aorta."
+      },
+      {
+        "q": "Kavak venalar qayerga quyiladi?",
+        "o": [
+          "Chap bo‘lmachaga",
+          "O‘ng bo‘lmachaga",
+          "Chap qorinchaga",
+          "O‘pkaga"
+        ],
+        "a": 1,
+        "e": "Katta doira o‘ng bo‘lmachada tugaydi."
+      },
+      {
+        "q": "O‘pka venalari qonni qayerga olib keladi?",
+        "o": [
+          "Aortaga",
+          "O‘ng qorinchaga",
+          "O‘ng bo‘lmachaga",
+          "Chap bo‘lmachaga"
+        ],
+        "a": 3,
+        "e": "Kichik doira chap bo‘lmachada tugaydi."
+      },
+      {
+        "q": "Sistolik hajm 60 ml, puls 75. Minutlik hajm qancha?",
+        "o": [
+          "4500 ml",
+          "4200 ml",
+          "5000 ml",
+          "135 ml"
+        ],
+        "a": 0,
+        "e": "60 · 75 = 4500 ml."
+      },
+      {
+        "q": "Sistolik hajm 70 ml, puls 80. Minutlik hajm qancha?",
+        "o": [
+          "150 ml",
+          "4900 ml",
+          "5600 ml",
+          "7000 ml"
+        ],
+        "a": 2,
+        "e": "70 · 80 = 5600 ml."
+      },
+      {
+        "q": "Yurak avtomatiyasi nima?",
+        "o": [
+          "Nafas markazining ishi",
+          "Qonning ivishi",
+          "O‘zida hosil bo‘lgan impuls bilan qisqarishi",
+          "Bosimning ko‘tarilishi"
+        ],
+        "a": 2,
+        "e": "Impuls yurakning o‘zida hosil bo‘ladi."
+      },
+      {
+        "q": "Alvon qon otilib chiqsa nima qilinadi?",
+        "o": [
+          "Yara kuchli bosiladi, kerak bo‘lsa jgut",
+          "Isitiladi",
+          "Kutib turiladi",
+          "Faqat yuviladi"
+        ],
+        "a": 0,
+        "e": "Arterial qon ketishi; jgut vaqti yoziladi."
+      },
+      {
+        "q": "Me’yoriy qon bosimi taxminan qancha?",
+        "o": [
+          "80/40 mm",
+          "160/120 mm",
+          "200/100 mm",
+          "120/80 mm"
+        ],
+        "a": 3,
+        "e": "Konspekt: taxminan 120/80."
+      },
+      {
+        "q": "Moddalar almashinuvi qaysi tomirlarda boradi?",
+        "o": [
+          "O‘pka arteriyasida",
+          "Kapillarlarda",
+          "Venalarda",
+          "Aortada"
+        ],
+        "a": 1,
+        "e": "Kapillar devori yupqa."
+      }
+    ],
+    "7": [
+      {
+        "q": "Ovoz paylari qayerda joylashgan?",
+        "o": [
+          "Bronxlarda",
+          "Hiqildoqda",
+          "Burun bo‘shlig‘ida",
+          "Traxeyada"
+        ],
+        "a": 1,
+        "e": "Burun → hiqildoq → traxeya."
+      },
+      {
+        "q": "Chap o‘pka necha bo‘lakli?",
+        "o": [
+          "3",
+          "4",
+          "1",
+          "2"
+        ],
+        "a": 3,
+        "e": "O‘ng o‘pka — 3 bo‘lakli."
+      },
+      {
+        "q": "Nafas havosi 500, qo‘shimcha 2000, zaxira 1500 ml. Tiriklik sig‘imi qancha?",
+        "o": [
+          "4000 ml",
+          "2000 ml",
+          "2500 ml",
+          "3500 ml"
+        ],
+        "a": 0,
+        "e": "500 + 2000 + 1500 = 4000 ml."
+      },
+      {
+        "q": "Chiqarilayotgan havoda CO₂ qancha?",
+        "o": [
+          "21%",
+          "16%",
+          "~4%",
+          "0,03%"
+        ],
+        "a": 2,
+        "e": "Olinayotgan havoda — 0,03%."
+      },
+      {
+        "q": "Olinayotgan va chiqarilayotgan havodagi O₂ farqi necha foiz?",
+        "o": [
+          "4%",
+          "21%",
+          "5%",
+          "37%"
+        ],
+        "a": 2,
+        "e": "21 − 16 = 5%."
+      },
+      {
+        "q": "Nafas markazi qayerda?",
+        "o": [
+          "Uzunchoq miyada",
+          "Orqa miyada",
+          "Katta yarimsharlarda",
+          "Miyachada"
+        ],
+        "a": 0,
+        "e": "Uzunchoq miya nafasni boshqaradi."
+      },
+      {
+        "q": "Nafas markazini nima qo‘zg‘atadi?",
+        "o": [
+          "Qondagi qand",
+          "Qondagi azot",
+          "Qondagi O₂",
+          "Qondagi CO₂"
+        ],
+        "a": 3,
+        "e": "CO₂ ko‘paysa nafas majburlanadi."
+      },
+      {
+        "q": "Nafas olishni qaysi muskullar bajaradi?",
+        "o": [
+          "O‘pka muskuli",
+          "Diafragma va qovurg‘alararo muskullar",
+          "Biseps va triseps",
+          "Yurak muskuli"
+        ],
+        "a": 1,
+        "e": "O‘pkada muskul yo‘q."
+      },
+      {
+        "q": "Alveolalar yuzasi yoyilsa taxminan qancha bo‘ladi?",
+        "o": [
+          "1000 m²",
+          "100 m²",
+          "1 m²",
+          "10 m²"
+        ],
+        "a": 1,
+        "e": "O‘pka — uzum shingili."
+      },
+      {
+        "q": "Chekish nafas yo‘lida nimani buzadi?",
+        "o": [
+          "Suyak ko‘migini",
+          "Buyrakni",
+          "Faqat tishni",
+          "Alveola va kiprikli epiteliyni"
+        ],
+        "a": 3,
+        "e": "Konspektda chekish zarari shunday."
+      }
+    ],
+    "8": [
+      {
+        "q": "Pepsin nimani parchalaydi?",
+        "o": [
+          "Oqsilni",
+          "Kraxmalni",
+          "Yog‘ni",
+          "Suvni"
+        ],
+        "a": 0,
+        "e": "Pepsin — oshqozon fermenti."
+      },
+      {
+        "q": "Og‘izda kraxmalni nima parchalaydi?",
+        "o": [
+          "Xlorid kislota",
+          "O‘t",
+          "So‘lak amilazasi",
+          "Pepsin"
+        ],
+        "a": 2,
+        "e": "Amilaza — so‘lakda."
+      },
+      {
+        "q": "Oshqozon shirasida qaysi kislota bor?",
+        "o": [
+          "Sirka kislotasi",
+          "Limon kislotasi",
+          "Xlorid kislota",
+          "Sut kislotasi"
+        ],
+        "a": 2,
+        "e": "U mikroblarni o‘ldiradi."
+      },
+      {
+        "q": "O‘t qayerga quyiladi?",
+        "o": [
+          "O‘n ikki barmoq ichakka",
+          "Oshqozonga",
+          "Yo‘g‘on ichakka",
+          "Qizilo‘ngachga"
+        ],
+        "a": 0,
+        "e": "Oshqozonosti shirasi ham shu yerga."
+      },
+      {
+        "q": "K vitaminini nima hosil qiladi?",
+        "o": [
+          "So‘lak bezlari",
+          "Oshqozon",
+          "Jigar",
+          "Yo‘g‘on ichak bakteriyalari"
+        ],
+        "a": 3,
+        "e": "Yo‘g‘on ichakda suv ham so‘riladi."
+      },
+      {
+        "q": "Oqsilning yakuniy mahsuloti qaysi?",
+        "o": [
+          "Glitserin",
+          "Aminokislota",
+          "Mochevina",
+          "Glukoza"
+        ],
+        "a": 1,
+        "e": "Uglevod → glukoza."
+      },
+      {
+        "q": "Yog‘ asosan qayerga so‘riladi?",
+        "o": [
+          "Qonga",
+          "Limfaga",
+          "Oshqozonga",
+          "Yo‘g‘on ichakka"
+        ],
+        "a": 1,
+        "e": "Aminokislota va glukoza — qonga."
+      },
+      {
+        "q": "Limonni o‘ylaganda so‘lak ajralishi qanday refleks?",
+        "o": [
+          "Gumoral boshqarish",
+          "Instinkt",
+          "Shartsiz",
+          "Shartli"
+        ],
+        "a": 3,
+        "e": "Og‘izga tushganda — shartsiz."
+      },
+      {
+        "q": "Vorsinkalar qayerda joylashgan?",
+        "o": [
+          "Ingichka ichakda",
+          "Qizilo‘ngachda",
+          "Og‘izda",
+          "Oshqozonda"
+        ],
+        "a": 0,
+        "e": "Vorsinkalarda so‘rilish boradi."
+      },
+      {
+        "q": "Kichik va katta jag‘ tishlari jami nechta?",
+        "o": [
+          "12",
+          "8",
+          "20",
+          "32"
+        ],
+        "a": 2,
+        "e": "8 + 12 = 20."
+      }
+    ],
+    "9": [
+      {
+        "q": "Parchalanib energiya ajraladigan jarayon qaysi?",
+        "o": [
+          "Filtrlanish",
+          "Fotosintez",
+          "Dissimilyatsiya",
+          "Assimilyatsiya"
+        ],
+        "a": 2,
+        "e": "Assimilyatsiya — sintez."
+      },
+      {
+        "q": "1 g yog‘ qancha energiya beradi?",
+        "o": [
+          "9,3 kkal",
+          "1 kkal",
+          "93 kkal",
+          "4,1 kkal"
+        ],
+        "a": 0,
+        "e": "Oqsil va uglevod — 4,1 kkal."
+      },
+      {
+        "q": "Shabko‘rlik qaysi vitamin yetishmasligidan?",
+        "o": [
+          "C",
+          "D",
+          "B₁",
+          "A"
+        ],
+        "a": 3,
+        "e": "A vitamini — jigar, sariyog‘."
+      },
+      {
+        "q": "Raxit qaysi vitamin yetishmasligidan?",
+        "o": [
+          "B₁₂",
+          "D",
+          "C",
+          "A"
+        ],
+        "a": 1,
+        "e": "D vitamini terida hosil bo‘ladi."
+      },
+      {
+        "q": "Singa qaysi vitamin yetishmasligidan?",
+        "o": [
+          "A",
+          "C",
+          "B₁",
+          "D"
+        ],
+        "a": 1,
+        "e": "C — na’matak, limon."
+      },
+      {
+        "q": "Kamqonlik qaysi vitamin yetishmasligidan?",
+        "o": [
+          "A",
+          "D",
+          "C",
+          "B₁₂"
+        ],
+        "a": 3,
+        "e": "B₁₂ — go‘sht, jigar."
+      },
+      {
+        "q": "Qaysi vitamin suvda eriydi?",
+        "o": [
+          "C",
+          "K",
+          "D",
+          "A"
+        ],
+        "a": 0,
+        "e": "A, D, E, K — yog‘da eriydi."
+      },
+      {
+        "q": "20 g oqsil, 10 g yog‘, 50 g uglevod necha kkal beradi?",
+        "o": [
+          "93 kkal",
+          "460 kkal",
+          "380 kkal",
+          "287 kkal"
+        ],
+        "a": 2,
+        "e": "(20 + 50) · 4,1 + 10 · 9,3 = 380."
+      },
+      {
+        "q": "50 g yog‘ necha kkal beradi?",
+        "o": [
+          "205 kkal",
+          "59,3 kkal",
+          "465 kkal",
+          "930 kkal"
+        ],
+        "a": 2,
+        "e": "50 · 9,3 = 465."
+      },
+      {
+        "q": "Sabzini yog‘da qovurib yeyish nega foydali?",
+        "o": [
+          "Karotin yog‘da so‘riladi",
+          "Suv ko‘payadi",
+          "Kaloriya kamayadi",
+          "C vitamini ko‘payadi"
+        ],
+        "a": 0,
+        "e": "A vitamini yog‘da eriydi."
+      }
+    ],
+    "10": [
+      {
+        "q": "Soch ildizi terining qaysi qavatida?",
+        "o": [
+          "Yog‘ qavatida",
+          "Muskulda",
+          "Epidermisda",
+          "Dermada"
+        ],
+        "a": 3,
+        "e": "Dermada tomir, nerv, bezlar bor."
+      },
+      {
+        "q": "Terining doim yangilanadigan qavati qaysi?",
+        "o": [
+          "Derma",
+          "Epidermis",
+          "Yog‘ qavati",
+          "Suyak pardasi"
+        ],
+        "a": 1,
+        "e": "Epidermis — yuza qavat."
+      },
+      {
+        "q": "Teriga rang beruvchi pigment qaysi?",
+        "o": [
+          "Xlorofill",
+          "Melanin",
+          "Karotin",
+          "Gemoglobin"
+        ],
+        "a": 1,
+        "e": "Melanin ultrabinafshadan himoya qiladi."
+      },
+      {
+        "q": "Terida qaysi vitamin hosil bo‘ladi?",
+        "o": [
+          "B₁",
+          "K",
+          "C",
+          "D"
+        ],
+        "a": 3,
+        "e": "Quyosh nurida D vitamini sintezlanadi."
+      },
+      {
+        "q": "Issiqda teri tomirlari qanday o‘zgaradi?",
+        "o": [
+          "Kengayadi",
+          "Torayadi",
+          "O‘zgarmaydi",
+          "Yopiladi"
+        ],
+        "a": 0,
+        "e": "Sovuqda torayadi."
+      },
+      {
+        "q": "Kuygan joyga birinchi yordam qanday?",
+        "o": [
+          "Tish pastasi surish",
+          "Pufakni yorish",
+          "10–20 daqiqa salqin oqar suv",
+          "Yog‘ surish"
+        ],
+        "a": 2,
+        "e": "Keyin toza mato bilan yopiladi."
+      },
+      {
+        "q": "Sovuq urganda nima qilinadi?",
+        "o": [
+          "Qaynoq suvga tiqiladi",
+          "Muz qo‘yiladi",
+          "Iliq xonada sekin isitiladi",
+          "Qor bilan ishqalanadi"
+        ],
+        "a": 2,
+        "e": "Qor bilan ishqalamaslik kerak."
+      },
+      {
+        "q": "Nam havoda jazirama nega og‘ir o‘tadi?",
+        "o": [
+          "Ter bug‘lanmaydi",
+          "Ter ko‘payadi",
+          "Tomirlar torayadi",
+          "Melanin kamayadi"
+        ],
+        "a": 0,
+        "e": "Ter bug‘lanib issiqlikni olib ketadi."
+      },
+      {
+        "q": "Issiqlikni saqlaydigan teri qavati qaysi?",
+        "o": [
+          "Tirnoq",
+          "Derma",
+          "Epidermis",
+          "Teri osti yog‘ qavati"
+        ],
+        "a": 3,
+        "e": "«Yo‘rgan» — yog‘ qavati."
+      },
+      {
+        "q": "Qaysi biri teri hosilasi?",
+        "o": [
+          "Tog‘ay",
+          "Tirnoq",
+          "Pay",
+          "Suyak"
+        ],
+        "a": 1,
+        "e": "Hosilalar: soch, tirnoq, ter va yog‘ bezlari."
+      }
+    ],
+    "11": [
+      {
+        "q": "Buyrakning ish birligi qaysi?",
+        "o": [
+          "Neyron",
+          "Nefron",
+          "Alveola",
+          "Vorsinka"
+        ],
+        "a": 1,
+        "e": "Nefron — tuzilish va ish birligi."
+      },
+      {
+        "q": "Birlamchi siydikda nima bo‘lmaydi?",
+        "o": [
+          "Tuzlar",
+          "Suv",
+          "Glukoza",
+          "Oqsil"
+        ],
+        "a": 3,
+        "e": "Birlamchi siydik — oqsilsiz plazma."
+      },
+      {
+        "q": "Ikkilamchi siydikda qaysi modda ko‘p?",
+        "o": [
+          "Mochevina",
+          "Oqsil",
+          "Fibrinogen",
+          "Glukoza"
+        ],
+        "a": 0,
+        "e": "Glukoza qonga qaytadi."
+      },
+      {
+        "q": "120 l birlamchi siydikning 99% i so‘rilsa, necha litr chiqadi?",
+        "o": [
+          "1 l",
+          "12 l",
+          "1,2 l",
+          "118,8 l"
+        ],
+        "a": 2,
+        "e": "120 · 0,01 = 1,2 l."
+      },
+      {
+        "q": "150 l birlamchi siydikning 99% i so‘rilsa, necha litr chiqadi?",
+        "o": [
+          "148,5 l",
+          "0,15 l",
+          "1,5 l",
+          "15 l"
+        ],
+        "a": 2,
+        "e": "150 · 0,01 = 1,5 l."
+      },
+      {
+        "q": "Siydikda qand topilsa, bu nimaning belgisi?",
+        "o": [
+          "Qandli diabet",
+          "Buqoq",
+          "Raxit",
+          "Buyrak kasalligi"
+        ],
+        "a": 0,
+        "e": "Oqsil — buyrak kasalligi belgisi."
+      },
+      {
+        "q": "Siydik pufagidan keyin siydik qayerga o‘tadi?",
+        "o": [
+          "Siydik yo‘liga",
+          "Buyrakka",
+          "Nefronga",
+          "Siydik chiqarish kanaliga"
+        ],
+        "a": 3,
+        "e": "Pufak — chiqarish kanali."
+      },
+      {
+        "q": "Filtrlanish qayerda boradi?",
+        "o": [
+          "Ichakda",
+          "Kapillar chigalidan kapsulaga",
+          "Siydik yo‘lida",
+          "Siydik pufagida"
+        ],
+        "a": 1,
+        "e": "1-bosqich — filtrlanish."
+      },
+      {
+        "q": "Ikkala buyrakda nechta nefron bor?",
+        "o": [
+          "200–250",
+          "2–2,5 mln",
+          "20–25 mln",
+          "2–2,5 ming"
+        ],
+        "a": 1,
+        "e": "Konspekt: 2–2,5 mln."
+      },
+      {
+        "q": "Buyrakdan tashqari ayirishda qaysi organlar qatnashadi?",
+        "o": [
+          "Yurak va taloq",
+          "Faqat jigar",
+          "Miya va miyacha",
+          "Teri, o‘pka, ichak"
+        ],
+        "a": 3,
+        "e": "Ayirishda teri, o‘pka, ichak ham qatnashadi."
+      }
+    ],
+    "12": [
+      {
+        "q": "Orqa miyadan necha juft nerv chiqadi?",
+        "o": [
+          "31",
+          "41",
+          "21",
+          "12"
+        ],
+        "a": 0,
+        "e": "Orqa miya — 31 juft nerv."
+      },
+      {
+        "q": "Muvozanatni qaysi bo‘lim boshqaradi?",
+        "o": [
+          "O‘rta miya",
+          "Oraliq miya",
+          "Miyacha",
+          "Uzunchoq miya"
+        ],
+        "a": 2,
+        "e": "Miyacha — muvozanat, aniqlik."
+      },
+      {
+        "q": "Ochlik va chanqashni qaysi bo‘lim boshqaradi?",
+        "o": [
+          "Miyacha",
+          "Uzunchoq miya",
+          "Oraliq miya",
+          "O‘rta miya"
+        ],
+        "a": 2,
+        "e": "Oraliq miya gipofizni ham boshqaradi."
+      },
+      {
+        "q": "Ko‘rish zonasi po‘stloqning qayerida?",
+        "o": [
+          "Ensada",
+          "Tepada",
+          "Peshonada",
+          "Chakkada"
+        ],
+        "a": 0,
+        "e": "Ensani urgan odam «yulduzcha» ko‘radi."
+      },
+      {
+        "q": "Eshitish zonasi po‘stloqning qayerida?",
+        "o": [
+          "Peshonada",
+          "Tepada",
+          "Ensada",
+          "Chakkada"
+        ],
+        "a": 3,
+        "e": "Chakka — eshitish."
+      },
+      {
+        "q": "Simpatik nerv yurakka qanday ta’sir qiladi?",
+        "o": [
+          "Sekinlatadi",
+          "Tezlatadi",
+          "To‘xtatadi",
+          "Ta’sir qilmaydi"
+        ],
+        "a": 1,
+        "e": "«Simpatik — sport»."
+      },
+      {
+        "q": "Qaysi bo‘lim shikastlansa nafas to‘xtaydi?",
+        "o": [
+          "O‘rta miya",
+          "Uzunchoq miya",
+          "Katta yarimsharlar",
+          "Miyacha"
+        ],
+        "a": 1,
+        "e": "Eng xavfli joy."
+      },
+      {
+        "q": "Skelet muskullarini qaysi nerv sistemasi boshqaradi?",
+        "o": [
+          "Parasimpatik",
+          "Vegetativ",
+          "Simpatik",
+          "Somatik"
+        ],
+        "a": 3,
+        "e": "Vegetativ — ichki organlar."
+      },
+      {
+        "q": "Nutq va tafakkur qaysi bo‘limga bog‘liq?",
+        "o": [
+          "Katta yarimsharlar",
+          "Uzunchoq miya",
+          "Miyacha",
+          "O‘rta miya"
+        ],
+        "a": 0,
+        "e": "Tafakkur, nutq, xotira — yarimsharlarda."
+      },
+      {
+        "q": "Ko‘rish va eshitishga burilish refleksi qaysi bo‘limda?",
+        "o": [
+          "Uzunchoq miya",
+          "Miyacha",
+          "O‘rta miya",
+          "Oraliq miya"
+        ],
+        "a": 2,
+        "e": "O‘rta miya burilish reflekslarini boshqaradi."
+      }
+    ],
+    "13": [
+      {
+        "q": "Qaysi biri shartsiz refleks?",
+        "o": [
+          "Velosiped haydash",
+          "Kitob o‘qish",
+          "Aksirish",
+          "Qo‘ng‘iroqqa so‘lak ajralishi"
+        ],
+        "a": 2,
+        "e": "Shartsiz — tug‘ma."
+      },
+      {
+        "q": "Shartli refleks hosil bo‘lishi uchun befarq signal qachon beriladi?",
+        "o": [
+          "Shartsiz ta’sirdan oldin",
+          "Shartsiz ta’sirdan keyin",
+          "Faqat bir marta",
+          "Umuman kerak emas"
+        ],
+        "a": 0,
+        "e": "Ko‘p marta takrorlanishi kerak."
+      },
+      {
+        "q": "Pavlov tajribasida ovqat berilmasa refleks bilan nima bo‘ladi?",
+        "o": [
+          "O‘zgarmaydi",
+          "Shartsizga aylanadi",
+          "Kuchayadi",
+          "So‘nadi"
+        ],
+        "a": 3,
+        "e": "Shartli refleks mustahkamlanmasa so‘nadi."
+      },
+      {
+        "q": "Faqat odamga xos sistema qaysi?",
+        "o": [
+          "Shartsiz reflekslar",
+          "Ikkinchi signal sistemasi",
+          "Uyqu",
+          "Birinchi signal sistemasi"
+        ],
+        "a": 1,
+        "e": "So‘z va nutq."
+      },
+      {
+        "q": "13–14 yoshdagi o‘smirga qancha uyqu kerak?",
+        "o": [
+          "7–8 soat",
+          "9,5–10 soat",
+          "5–6 soat",
+          "12–14 soat"
+        ],
+        "a": 1,
+        "e": "Kattalarga 7–8 soat."
+      },
+      {
+        "q": "Uyqu nechta sikldan iborat?",
+        "o": [
+          "15",
+          "8–10",
+          "1–2",
+          "4–5"
+        ],
+        "a": 3,
+        "e": "Sekin va tez uyqu almashadi."
+      },
+      {
+        "q": "Quyidagilardan qaysi biri temperament turi?",
+        "o": [
+          "Sangvinik",
+          "Vegetativ",
+          "Parasimpatik",
+          "Somatik"
+        ],
+        "a": 0,
+        "e": "Sangvinik, xolerik, flegmatik, melanxolik."
+      },
+      {
+        "q": "Yodlashning samarali usuli qaysi?",
+        "o": [
+          "1 soat ketma-ket yodlash",
+          "Tunda uxlamay o‘qish",
+          "3 kun 20 daqiqadan takrorlash",
+          "Faqat imtihondan oldin o‘qish"
+        ],
+        "a": 2,
+        "e": "Uyquda miya o‘rganganini mustahkamlaydi."
+      },
+      {
+        "q": "Shartli refleksning barqarorligi qanday?",
+        "o": [
+          "Hammada bir xil",
+          "Nasldan o‘tadi",
+          "So‘nishi mumkin",
+          "Doimiy"
+        ],
+        "a": 2,
+        "e": "Shartsiz refleks doimiy."
+      },
+      {
+        "q": "3 kun davomida 20 daqiqadan takrorlansa, jami necha daqiqa bo‘ladi?",
+        "o": [
+          "60",
+          "20",
+          "120",
+          "23"
+        ],
+        "a": 0,
+        "e": "3 · 20 = 60 daqiqa."
+      }
+    ],
+    "14": [
+      {
+        "q": "Rangni ajratadigan retseptorlar qaysi?",
+        "o": [
+          "Tayoqchalar",
+          "Gavhar",
+          "Shox parda",
+          "Kolbachalar"
+        ],
+        "a": 3,
+        "e": "«Kolbacha — ko‘p rang»."
+      },
+      {
+        "q": "Tasvirni fokuslaydigan qism qaysi?",
+        "o": [
+          "Shishasimon tana",
+          "Gavhar",
+          "To‘r parda",
+          "Qorachiq"
+        ],
+        "a": 1,
+        "e": "Gavhar — ko‘z linzasi."
+      },
+      {
+        "q": "Uzoqni ko‘ra olmaslikda qanday linza taqiladi?",
+        "o": [
+          "Tekis",
+          "Botiq (−)",
+          "Kerak emas",
+          "Qavariq (+)"
+        ],
+        "a": 1,
+        "e": "Tasvir to‘r parda oldida tushadi."
+      },
+      {
+        "q": "Yaqinni ko‘ra olmaslikda tasvir qayerga tushadi?",
+        "o": [
+          "To‘r parda oldiga",
+          "Ko‘r dog‘ga",
+          "Gavharga",
+          "To‘r parda orqasiga"
+        ],
+        "a": 3,
+        "e": "Qavariq (+) linza kerak."
+      },
+      {
+        "q": "Qaysi biri o‘rta quloq suyakchasi?",
+        "o": [
+          "Uzangi",
+          "Yarim doira kanal",
+          "Nog‘ora parda",
+          "Chig‘anoq"
+        ],
+        "a": 0,
+        "e": "Bolg‘acha, sandon, uzangi."
+      },
+      {
+        "q": "Muvozanatni qaysi qism sezadi?",
+        "o": [
+          "Nog‘ora parda",
+          "Quloq suprasi",
+          "Yarim doira kanallar",
+          "Chig‘anoq"
+        ],
+        "a": 2,
+        "e": "Chig‘anoq — eshitish."
+      },
+      {
+        "q": "Qorong‘ida hamma narsa nega kulrang ko‘rinadi?",
+        "o": [
+          "Faqat kolbachalar ishlaydi",
+          "Gavhar yopiladi",
+          "Faqat tayoqchalar ishlaydi",
+          "Ko‘r dog‘ kattalashadi"
+        ],
+        "a": 2,
+        "e": "Tayoqcha — oq-qora, «tun»."
+      },
+      {
+        "q": "Ko‘r dog‘ nima?",
+        "o": [
+          "Ko‘rish nervi chiqadigan joy",
+          "Kolbachalar to‘plami",
+          "Qorachiq",
+          "Gavhar markazi"
+        ],
+        "a": 0,
+        "e": "U yerda retseptor yo‘q."
+      },
+      {
+        "q": "To‘r pardada 120 mln tayoqcha va 6 mln kolbacha bo‘lsa, tayoqcha necha marta ko‘p?",
+        "o": [
+          "126",
+          "6",
+          "114",
+          "20"
+        ],
+        "a": 3,
+        "e": "120 : 6 = 20."
+      },
+      {
+        "q": "«20-20-20» qoidasi nimani anglatadi?",
+        "o": [
+          "20 soat uxlash",
+          "Har 20 daqiqada 20 soniya 6 m uzoqqa qarash",
+          "20 marta ko‘z yumish",
+          "20 cm masofadan o‘qish"
+        ],
+        "a": 1,
+        "e": "Ko‘z charchog‘ini kamaytiradi."
+      }
+    ],
+    "15": [
+      {
+        "q": "Urug‘lanish qayerda bo‘ladi?",
+        "o": [
+          "Yo‘ldoshda",
+          "Tuxum yo‘lida",
+          "Tuxumdonda",
+          "Bachadonda"
+        ],
+        "a": 1,
+        "e": "Zigota keyin bachadonga o‘rnashadi."
+      },
+      {
+        "q": "Homilani nima oziqlantiradi?",
+        "o": [
+          "Urug‘don",
+          "Gipofiz",
+          "Tuxumdon",
+          "Yo‘ldosh"
+        ],
+        "a": 3,
+        "e": "Yo‘ldosh — platsenta."
+      },
+      {
+        "q": "Homiladorlik qancha davom etadi?",
+        "o": [
+          "270–280 kun",
+          "180–200 kun",
+          "360–380 kun",
+          "90–100 kun"
+        ],
+        "a": 0,
+        "e": "Konspekt: 270–280 kun."
+      },
+      {
+        "q": "Bola jinsi kimga bog‘liq?",
+        "o": [
+          "Ovqatlanishga",
+          "Ikkalasiga teng",
+          "Otaga",
+          "Onaga"
+        ],
+        "a": 2,
+        "e": "X yoki Y otadan keladi."
+      },
+      {
+        "q": "Onadan 23, otadan 23 xromosoma kelsa, zigotada nechta bo‘ladi?",
+        "o": [
+          "48",
+          "92",
+          "46",
+          "23"
+        ],
+        "a": 2,
+        "e": "23 + 23 = 46."
+      },
+      {
+        "q": "Ona XX, ota XY bo‘lsa, qiz tug‘ilish ehtimoli qancha?",
+        "o": [
+          "50%",
+          "25%",
+          "100%",
+          "75%"
+        ],
+        "a": 0,
+        "e": "Otadan X yoki Y keladi."
+      },
+      {
+        "q": "Tuxum hujayra qayerda hosil bo‘ladi?",
+        "o": [
+          "Yo‘ldoshda",
+          "Bachadonda",
+          "Urug‘donda",
+          "Tuxumdonda"
+        ],
+        "a": 3,
+        "e": "Spermatozoid — urug‘donda."
+      },
+      {
+        "q": "Otadan Y xromosoma kelsa, kim tug‘iladi?",
+        "o": [
+          "Egizak",
+          "O‘g‘il",
+          "Aniqlab bo‘lmaydi",
+          "Qiz"
+        ],
+        "a": 1,
+        "e": "«Y — yigit»."
+      },
+      {
+        "q": "Ko‘krak yoshi qaysi davr?",
+        "o": [
+          "3–6 yosh",
+          "1 yoshgacha",
+          "7–10 yosh",
+          "12–15 yosh"
+        ],
+        "a": 1,
+        "e": "Chaqaloqlikdan keyingi davr."
+      },
+      {
+        "q": "Homiladorlikda alkogol homilaga qanday ta’sir qiladi?",
+        "o": [
+          "Homilani kuchaytiradi",
+          "Faqat onaga ta’sir qiladi",
+          "Zararsiz",
+          "Yo‘ldosh orqali o‘tib, rivojlanishni buzadi"
+        ],
+        "a": 3,
+        "e": "Nikotin ham shunday ta’sir qiladi."
+      }
+    ]
+  }
+}
