@@ -6,6 +6,7 @@ import { AlertCircle, ArrowRight, BookOpenCheck, Check, Clock, Trash2 } from '..
 import { FiZap as Zap } from 'react-icons/fi'
 import { useMistakesStore } from '../store/useMistakesStore'
 import { formatLocalizedDate } from '../utils/format'
+import { MathText } from '../components/MathText'
 
 export function MistakesPage() {
   const { t, i18n } = useTranslation()
@@ -37,13 +38,13 @@ export function MistakesPage() {
             <span className="pill bg-red-50 text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(`mistakes.subjects.${item.subject}`)}{item.grade && ` · ${item.grade}`}</span>
             {item.topic && <span className="min-w-0 max-w-full truncate text-slate-400">{item.topic}</span>}
           </div>
-          <p className="mt-3 font-semibold leading-7">{item.question}</p>
+          <p className="mt-3 font-semibold leading-7"><MathText text={item.question}/></p>
           {item.imageUrl && <img loading="lazy" src={item.imageUrl} alt="" className="mt-3 max-h-72 w-full rounded-xl object-contain"/>}
           <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
-            <div className="rounded-xl border border-red-200 bg-red-50 p-3 dark:border-red-500/20 dark:bg-red-500/10"><dt className="flex items-center gap-1.5 font-bold text-red-600 dark:text-red-300"><AlertCircle className="h-4 w-4"/>{t('mistakes.yourAnswer')}</dt><dd className="mt-1 break-words">{item.selected ?? <i className="text-slate-500">{t('mistakes.unanswered')}</i>}</dd></div>
-            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3 dark:border-emerald-500/20 dark:bg-emerald-500/10"><dt className="flex items-center gap-1.5 font-bold text-emerald-600 dark:text-emerald-300"><Check className="h-4 w-4"/>{t('mistakes.correctAnswer')}</dt><dd className="mt-1 break-words">{item.correct}</dd></div>
+            <div className="rounded-xl border border-red-200 bg-red-50 p-3 dark:border-red-500/20 dark:bg-red-500/10"><dt className="flex items-center gap-1.5 font-bold text-red-600 dark:text-red-300"><AlertCircle className="h-4 w-4"/>{t('mistakes.yourAnswer')}</dt><dd className="mt-1 break-words">{item.selected != null ? <MathText text={item.selected}/> : <i className="text-slate-500">{t('mistakes.unanswered')}</i>}</dd></div>
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3 dark:border-emerald-500/20 dark:bg-emerald-500/10"><dt className="flex items-center gap-1.5 font-bold text-emerald-600 dark:text-emerald-300"><Check className="h-4 w-4"/>{t('mistakes.correctAnswer')}</dt><dd className="mt-1 break-words"><MathText text={item.correct}/></dd></div>
           </dl>
-          {item.explanation && <div className="mt-3 rounded-xl bg-blue-50 p-4 text-sm leading-6 dark:bg-blue-500/10"><b className="text-blue-700 dark:text-blue-300">{t('mistakes.explanation')}</b><p className="mt-1 text-slate-600 dark:text-slate-300">{item.explanation}</p></div>}
+          {item.explanation && <div className="mt-3 rounded-xl bg-blue-50 p-4 text-sm leading-6 dark:bg-blue-500/10"><b className="text-blue-700 dark:text-blue-300">{t('mistakes.explanation')}</b><p className="mt-1 text-slate-600 dark:text-slate-300"><MathText text={item.explanation}/></p></div>}
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 text-xs text-slate-400 dark:border-slate-800">
             <span className="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5"/>{t('mistakes.missedAt', { date: formatLocalizedDate(item.missedAt, i18n.language) })}{item.missCount > 1 && <b className="text-red-500"> · {t('mistakes.missCount', { count: item.missCount })}</b>}</span>
             <button onClick={() => removeMistake(item.key)} className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 font-bold text-emerald-600 transition hover:bg-emerald-50 dark:hover:bg-emerald-500/10"><Check className="h-4 w-4"/>{t('mistakes.learned')}</button>

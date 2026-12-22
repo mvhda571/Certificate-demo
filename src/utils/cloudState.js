@@ -69,11 +69,12 @@ async function syncAll(userId) {
     else if (state[key]) applyServer(entry, { ...entry.empty, ...state[key] })
     else if (!entry.isEmpty(local)) scheduleUpload(key)
   }
+  for (const entry of entries.values()) entry.load?.().catch(error => console.error('[cloud-state]', error.message))
 }
 
 // pick — serverga yuboriladigan qism; empty — bo'sh holat; isEmpty — yuklashga arziydimi.
-export function registerCloudStore(key, store, { pick, empty, isEmpty }) {
-  const entry = { store, pick, empty, isEmpty, timer: null, applying: false }
+export function registerCloudStore(key, store, { pick, empty, isEmpty, load }) {
+  const entry = { store, pick, empty, isEmpty, load, timer: null, applying: false }
   entries.set(key, entry)
   store.subscribe((state, previous) => {
     if (entry.applying || !currentUserId) return

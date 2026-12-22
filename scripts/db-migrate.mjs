@@ -26,6 +26,7 @@ const migrations = [
   ['014-reports-requests.sql', new URL('../db/migrations/014-reports-requests.sql', import.meta.url)],
   ['015-user-state.sql', new URL('../db/migrations/015-user-state.sql', import.meta.url)],
   ['016-referral-codes.sql', new URL('../db/migrations/016-referral-codes.sql', import.meta.url)],
+  ['017-test-attempts.sql', new URL('../db/migrations/017-test-attempts.sql', import.meta.url)],
 ];
 
 try {

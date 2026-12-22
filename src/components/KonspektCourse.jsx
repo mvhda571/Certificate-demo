@@ -3,6 +3,7 @@ import { HiArrowLeft as FiArrowLeft, HiArrowRight as FiArrowRight, HiArrowsExpan
 import { useTranslation } from 'react-i18next'
 import { ShareResultButtons } from './ShareResultButtons'
 import { wrongAnswers } from '../store/useMistakesStore'
+import { MathText } from './MathText'
 
 const STEPS = [['read', 'konspekt.stepRead', FiBookOpen], ['cards', 'konspekt.stepCards', FiLayers], ['quiz', 'konspekt.stepQuiz', FiEdit]]
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -12,8 +13,8 @@ const MNEMONIC_SECTIONS = ['Eslab qolish hiylasi', 'Как запомнить', 
 
 function Inline({ text }) {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) => part.startsWith('**') && part.endsWith('**')
-    ? <strong key={index} className="font-extrabold text-slate-950 dark:text-white">{part.slice(2, -2)}</strong>
-    : <Fragment key={index}>{part}</Fragment>)
+    ? <strong key={index} className="font-extrabold text-slate-950 dark:text-white"><MathText text={part.slice(2, -2)}/></strong>
+    : <Fragment key={index}><MathText text={part}/></Fragment>)
 }
 
 function MarkdownBlock({ body }) {
@@ -64,7 +65,7 @@ function Flashcards({ cards }) {
     <button type="button" onClick={() => setFlipped(value => !value)} className={`mt-4 grid min-h-56 w-full place-items-center rounded-3xl border-2 p-8 text-center transition ${flipped ? 'border-emerald-400 bg-emerald-50 dark:bg-emerald-500/10' : 'border-orange-300 bg-orange-50 hover:border-orange-400 dark:bg-orange-500/10'}`}>
       <span>
         <span className={`text-xs font-black uppercase tracking-[.25em] ${flipped ? 'text-emerald-600' : 'text-orange-500'}`}>{flipped ? t('konspekt.answer') : t('konspekt.question')}</span>
-        <span className="mt-4 block text-xl font-black leading-snug text-slate-900 dark:text-white sm:text-2xl">{flipped ? card.back : card.front}</span>
+        <span className="mt-4 block text-xl font-black leading-snug text-slate-900 dark:text-white sm:text-2xl"><MathText text={flipped ? card.back : card.front}/></span>
       </span>
     </button>
     <div className="mt-4 flex items-center justify-between gap-3">
@@ -81,20 +82,20 @@ function QuestionList({ questions, answers, onAnswer, checked }) {
     const picked = answers[index]
     const correct = picked === question.answer
     return <div key={`${index}-${question.text}`}>
-      <p className="font-semibold leading-7">{index + 1}. {question.text}</p>
+      <p className="font-semibold leading-7">{index + 1}. <MathText text={question.text}/></p>
       <div className="mt-3 grid gap-2 sm:grid-cols-2">{question.options.map((option, optionIndex) => {
         let tone = 'border-slate-200 hover:border-slate-300 dark:border-slate-700'
         if (!checked && picked === optionIndex) tone = 'border-orange-500 bg-orange-50 text-orange-900 dark:bg-orange-500/10 dark:text-orange-200'
         if (checked && optionIndex === question.answer) tone = 'border-emerald-500 bg-emerald-50 text-emerald-900 dark:bg-emerald-500/10 dark:text-emerald-200'
         if (checked && picked === optionIndex && !correct) tone = 'border-red-400 bg-red-50 text-red-800 dark:bg-red-500/10 dark:text-red-200'
-        return <button type="button" key={option} disabled={checked} onClick={() => onAnswer(index, optionIndex)} className={`rounded-xl border p-3 text-left text-sm transition ${tone}`}>{LETTERS[optionIndex]}. {option}</button>
+        return <button type="button" key={option} disabled={checked} onClick={() => onAnswer(index, optionIndex)} className={`rounded-xl border p-3 text-left text-sm transition ${tone}`}>{LETTERS[optionIndex]}. <MathText text={option}/></button>
       })}</div>
-      {checked && <div className={`mt-3 flex gap-2 rounded-xl px-4 py-3 text-sm leading-6 ${correct ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'bg-red-50 text-red-800 dark:bg-red-500/10 dark:text-red-200'}`}>{correct ? <FiCheck className="mt-1 shrink-0"/> : <FiX className="mt-1 shrink-0"/>}<span><b>{correct ? t('konspekt.correct') : t('konspekt.wrong', { letter: LETTERS[question.answer] })}</b> {question.explanation}</span></div>}
+      {checked && <div className={`mt-3 flex gap-2 rounded-xl px-4 py-3 text-sm leading-6 ${correct ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'bg-red-50 text-red-800 dark:bg-red-500/10 dark:text-red-200'}`}>{correct ? <FiCheck className="mt-1 shrink-0"/> : <FiX className="mt-1 shrink-0"/>}<span><b>{correct ? t('konspekt.correct') : t('konspekt.wrong', { letter: LETTERS[question.answer] })}</b> <MathText text={question.explanation}/></span></div>}
     </div>
   })}</div>
 }
 
-export function KonspektLesson({ topic, done, isLast, midtermAfter, testSize, durationMinutes, notice, onStartTest, onNext, onFinal, onMidterm }) {
+export function KonspektLesson({ topic, done, best = -1, isLast, midtermAfter, testSize, durationMinutes, notice, onStartTest, onNext, onFinal, onMidterm }) {
   const { t } = useTranslation()
   const [step, setStep] = useState('read')
 
@@ -115,8 +116,9 @@ export function KonspektLesson({ topic, done, isLast, midtermAfter, testSize, du
           <span className="flex items-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-semibold dark:bg-slate-900"><FiExpand className="text-orange-500"/> {t('konspekt.fullscreen')}</span>
         </div>
         <p className="mt-5 text-sm leading-6 text-slate-600 dark:text-slate-300">{t('konspekt.quizInfo')}</p>
+        {!done && best >= 0 && <p className="mt-4 rounded-xl bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t('konspekt.needScore', { percent: best })}</p>}
         <div className="mt-6 flex flex-wrap gap-3">
-          <button type="button" onClick={onStartTest} className="btn-primary bg-orange-500 hover:bg-orange-600">{done ? t('konspekt.retakeTest') : t('konspekt.startTest')} <FiArrowRight/></button>
+          <button type="button" onClick={onStartTest} className="btn-primary bg-orange-500 hover:bg-orange-600">{done ? t('konspekt.retakeTest') : best >= 0 ? t('konspekt.redo') : t('konspekt.startTest')} <FiArrowRight/></button>
           {done && midtermAfter && <button type="button" onClick={onMidterm} className="btn-secondary"><FiEdit/> {t('konspekt.midterm')}</button>}
           {done && (isLast ? <button type="button" onClick={onFinal} className="btn-secondary">{t('konspekt.final')} <FiArrowRight/></button> : <button type="button" onClick={onNext} className="btn-secondary">{t('konspekt.nextTopic')} <FiArrowRight/></button>)}
         </div>
@@ -139,7 +141,7 @@ const formatTime = (seconds) => `${String(Math.floor(seconds / 60)).padStart(2, 
  * To'liq ekranda o'tadigan, taymerli test (mavzu testi, oraliq va yakuniy test).
  * exam: { title, subtitle, questions, showWeakTopics }
  */
-export function ProctoredExam({ exam, topics, durationSeconds, onComplete, onClose, onRetry, onOpenTopic, actions = [] }) {
+export function ProctoredExam({ exam, topics, durationSeconds, onComplete, onClose, onRetry, onOpenTopic, actions = [], notice }) {
   const { t } = useTranslation()
   const [answers, setAnswers] = useState({})
   const [checked, setChecked] = useState(false)
@@ -192,6 +194,7 @@ export function ProctoredExam({ exam, topics, durationSeconds, onComplete, onClo
         <div ref={resultCardRef} className="flex flex-wrap items-center gap-5 bg-white p-1 dark:bg-slate-900"><span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-orange-100 text-xl font-black text-orange-600 dark:bg-orange-500/15">{score}/{questions.length}</span><div><p className="text-xs font-bold uppercase tracking-wider text-orange-500">Certificate Academy · {exam.title}</p><p className={`text-xl font-black ${grade.tone}`}>{percent}% · {grade.label}</p><p className="mt-1 text-sm text-slate-500">{grade.text}</p>{remaining === 0 && <p className="mt-1 text-xs font-bold text-red-500">{t('konspekt.timeUp')}</p>}</div></div>
         <ShareResultButtons cardRef={resultCardRef} fileName={`natija-${exam.title}`} shareText={t('konspekt.shareText', { title: exam.title, percent, grade: grade.label })} className="mt-5"/>
         {weakTopics.length > 0 && <div className="mt-5"><p className="text-sm font-bold">{t('konspekt.weakTopics')}</p><div className="mt-3 flex flex-wrap gap-2">{weakTopics.map(topic => <button type="button" key={topic.id} onClick={() => onOpenTopic(topic.id)} className="rounded-xl border border-orange-200 bg-white px-3 py-2 text-left text-xs font-semibold text-orange-700 transition hover:bg-orange-50 dark:border-orange-500/30 dark:bg-slate-900 dark:text-orange-300">{topic.id}. {topic.title}</button>)}</div></div>}
+        {notice && <p className="mt-5 rounded-xl bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{notice}</p>}
         <div className="mt-6 flex flex-wrap gap-3">
           <button type="button" onClick={onRetry} className="btn-secondary"><FiRefresh/> {t('konspekt.retryNew')}</button>
           {actions.map(action => <button type="button" key={action.label} onClick={action.onClick} className={action.primary ? 'btn-primary flex-1 bg-orange-500 hover:bg-orange-600' : 'btn-secondary'}>{action.label} {action.primary && <FiArrowRight/>}</button>)}

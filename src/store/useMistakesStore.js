@@ -31,30 +31,67 @@ function toEntry(item, meta) {
   }
 }
 
+// Bitta urinishni daftarga qo'llash: xatolar qo'shiladi/yangilanadi, to'g'ri yechilganlari olib tashlanadi.
+function applyTest(byKey, { testId, title, errors = [], solvedTexts = [], date }) {
+  const meta = { subject: subjectOf(testId), grade: gradeOf(testId), title, date }
+  const wrong = errors.map(item => toEntry(item, meta)).filter(entry => entry.question)
+  const wrongKeys = new Set(wrong.map(entry => entry.key))
+  solvedTexts.map(text => keyOf(meta.subject, text)).forEach(key => { if (!wrongKeys.has(key)) byKey.delete(key) })
+  wrong.forEach(entry => {
+    const previous = byKey.get(entry.key)
+    byKey.set(entry.key, previous ? { ...previous, ...entry, missCount: previous.missCount + 1 } : entry)
+  })
+}
+const sorted = byKey => [...byKey.values()].sort((a, b) => b.missedAt - a.missedAt)
+
+// Bazaga yoziladigan ko'rinish: savol, o'quvchi javobi, to'g'ri javob (+ natijalar sahifasi uchun asl maydonlar).
+export const mistakeEntries = attempt => (attempt.errors || []).map(item => {
+  const entry = toEntry(item, { subject: subjectOf(attempt.testId), title: attempt.title, date: attempt.date })
+  return { ...item, question: entry.question, selected: entry.selected, correct: entry.correct, topic: entry.topic }
+})
+export const answerRows = (questions, errors) => {
+  const wrong = new Map(errors.map(item => [questionText(item), item]))
+  return questions.map(item => {
+    const options = item.options || []
+    const miss = wrong.get(questionText(item))
+    const correct = item.back || options[item.correctOption ?? item.answer] || ''
+    return { question: questionText(item), selected: miss ? (miss.selectedOption == null ? null : options[miss.selectedOption] ?? null) : correct, correct, isCorrect: !miss }
+  })
+}
+
 export const useMistakesStore = create(persist((set) => ({
   mistakes: [],
-  // Test yakunlanganda chaqiriladi: xatolar qo'shiladi/yangilanadi, endi to'g'ri yechilganlari daftardan olib tashlanadi.
+  // O'quvchi o'zi olib tashlagan xatolar (kalit -> vaqt): daftar bazadan qayta tuzilganda qaytib chiqmaydi.
+  dismissed: {},
   recordTest: ({ testId, title, errors = [], questions = [] }) => set(state => {
-    const meta = { subject: subjectOf(testId), grade: gradeOf(testId), title, date: Date.now() }
-    const wrong = errors.map(item => toEntry(item, meta)).filter(entry => entry.question)
-    const wrongKeys = new Set(wrong.map(entry => entry.key))
-    const solvedKeys = new Set(questions.map(item => keyOf(meta.subject, questionText(item))).filter(key => !wrongKeys.has(key)))
-    const byKey = new Map(state.mistakes.filter(entry => !solvedKeys.has(entry.key)).map(entry => [entry.key, entry]))
-    wrong.forEach(entry => {
-      const previous = byKey.get(entry.key)
-      byKey.set(entry.key, previous ? { ...previous, ...entry, missCount: previous.missCount + 1 } : entry)
-    })
-    return { mistakes: [...byKey.values()].sort((a, b) => b.missedAt - a.missedAt) }
+    const byKey = new Map(state.mistakes.map(entry => [entry.key, entry]))
+    applyTest(byKey, { testId, title, errors, solvedTexts: questions.map(questionText), date: Date.now() })
+    return { mistakes: sorted(byKey) }
   }),
-  removeMistake: key => set(state => ({ mistakes: state.mistakes.filter(entry => entry.key !== key) })),
-  clearMistakes: () => set({ mistakes: [] }),
+  // Kirganda bazadagi barcha urinishlardan (eskidan yangiga) daftar qayta tuziladi; shu brauzerdagi eski yozuvlar saqlanadi.
+  rebuild: attempts => set(state => {
+    const byKey = new Map()
+    const solvedAt = {}
+    ;[...attempts].sort((a, b) => (a.date || Number(a.id) || 0) - (b.date || Number(b.id) || 0)).forEach(attempt => {
+      const date = attempt.date || Number(attempt.id) || Date.now()
+      const solvedTexts = (attempt.answers || []).filter(row => row.isCorrect).map(row => row.question)
+      const subject = subjectOf(attempt.testId)
+      solvedTexts.forEach(text => { solvedAt[keyOf(subject, text)] = date })
+      applyTest(byKey, { testId: attempt.testId, title: attempt.title, errors: attempt.errors || [], solvedTexts, date })
+    })
+    state.mistakes.forEach(entry => { if (!byKey.has(entry.key) && !(solvedAt[entry.key] > entry.missedAt)) byKey.set(entry.key, entry) })
+    for (const [key, entry] of byKey) if ((state.dismissed[key] || 0) >= entry.missedAt) byKey.delete(key)
+    return { mistakes: sorted(byKey) }
+  }),
+  removeMistake: key => set(state => ({ mistakes: state.mistakes.filter(entry => entry.key !== key), dismissed: { ...state.dismissed, [key]: Date.now() } })),
+  clearMistakes: () => set(state => ({ mistakes: [], dismissed: { ...state.dismissed, ...Object.fromEntries(state.mistakes.map(entry => [entry.key, Date.now()])) } })),
 }), { name: 'ncp-mistakes' }))
 
 // Imtihon komponentlari uchun: noto'g'ri javoblar o'quvchi tanlagan variant bilan birga.
 export const wrongAnswers = (questions, answers) => questions.flatMap((question, index) => answers[index] === question.answer ? [] : [{ ...question, selectedOption: answers[index] }])
 
 registerCloudStore('mistakes', useMistakesStore, {
-  pick: ({ mistakes }) => ({ mistakes: mistakes.slice(0, 300) }),
-  empty: { mistakes: [] },
+  pick: ({ mistakes, dismissed }) => ({ mistakes: mistakes.slice(0, 300), dismissed }),
+  empty: { mistakes: [], dismissed: {} },
   isEmpty: ({ mistakes }) => !mistakes.length,
 })

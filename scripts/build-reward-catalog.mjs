@@ -57,7 +57,8 @@ try {
   }
 
   const sorted = Object.fromEntries(Object.entries(lessons).sort(([a], [b]) => a.localeCompare(b)));
-  const catalog = { lessons: sorted, tests: [...tests].sort() };
+  const gated = Object.values(konspektCourses).map((entry) => entry.key).sort();
+  const catalog = { lessons: sorted, tests: [...tests].sort(), gated };
   await writeFile(output, `${JSON.stringify(catalog, null, 1)}\n`);
   console.log(`[reward-catalog] ${Object.keys(sorted).length} ta kurs, ${catalog.tests.length} ta test → server/platform/rewardCatalog.json`);
 } finally {

@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { AlertCircle, BookOpenCheck } from '../components/AppIcons'
 import { HiArrowLeft, HiRefresh } from 'react-icons/hi'
 import { useMistakesStore } from '../store/useMistakesStore'
+import { MathText } from '../components/MathText'
 
 // PRO tarifi ishga tushganda bu yerda 24 ta savolli kengaytirilgan mashq qaytariladi.
 const DRILL_SIZE = 12
@@ -79,7 +80,7 @@ export function WeakTopicsDrillPage() {
 
     {questions.map((question, index) => <article key={question.key} className="card-panel p-5 sm:p-6">
       <div className="flex items-start justify-between gap-3">
-        <h2 className="font-semibold leading-7">{index + 1}. {question.question}</h2>
+        <h2 className="font-semibold leading-7">{index + 1}. <MathText text={question.question}/></h2>
         <span className="pill shrink-0 bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">{t(`mistakes.subjects.${question.subject}`)}</span>
       </div>
       {question.imageUrl && <img loading="lazy" src={question.imageUrl} alt="" className="mt-3 max-h-72 w-full rounded-xl object-contain"/>}
@@ -91,10 +92,10 @@ export function WeakTopicsDrillPage() {
           const stateClass = showState
             ? isCorrectOption ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : selected ? 'border-red-400 bg-red-50 text-red-700 dark:bg-red-500/10 dark:text-red-300' : 'border-slate-200 dark:border-slate-700'
             : selected ? 'border-blue-500 bg-blue-50 text-blue-800 dark:bg-blue-500/10 dark:text-blue-200' : 'border-slate-200 dark:border-slate-700'
-          return <button key={`${option}-${optionIndex}`} disabled={showState} onClick={() => setAnswers({ ...answers, [index]: option })} className={`rounded-xl border p-3 text-left text-sm ${stateClass}`}>{String.fromCharCode(65 + optionIndex)}. {option}</button>
+          return <button key={`${option}-${optionIndex}`} disabled={showState} onClick={() => setAnswers({ ...answers, [index]: option })} className={`rounded-xl border p-3 text-left text-sm ${stateClass}`}>{String.fromCharCode(65 + optionIndex)}. <MathText text={option}/></button>
         })}
       </div>
-      {result && question.explanation && <div className="mt-3 rounded-xl bg-blue-50 p-4 text-sm leading-6 dark:bg-blue-500/10"><b className="text-blue-700 dark:text-blue-300">{t('mistakes.explanation')}</b><p className="mt-1 text-slate-600 dark:text-slate-300">{question.explanation}</p></div>}
+      {result && question.explanation && <div className="mt-3 rounded-xl bg-blue-50 p-4 text-sm leading-6 dark:bg-blue-500/10"><b className="text-blue-700 dark:text-blue-300">{t('mistakes.explanation')}</b><p className="mt-1 text-slate-600 dark:text-slate-300"><MathText text={question.explanation}/></p></div>}
     </article>)}
 
     <div className="flex justify-end">

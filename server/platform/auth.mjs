@@ -10,6 +10,7 @@ import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from
 import { applyReferralCode, applySignupReferral, referrerByCode } from './referral.mjs';
 import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
 import { parseUserStateBody, readUserState, USER_STATE_MAX_CHARS, writeUserState } from './userState.mjs';
+import { ATTEMPT_MAX_CHARS, bestTopicPercent, insertAttempt, isGatedCourse, listAttempts, parseAttemptBody, PASS_PERCENT } from './attempts.mjs';
 
 const RATE_WINDOW_MINUTES = 15;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -549,6 +550,7 @@ async function handle(request, context) {
     '/api/auth/rewards': 'POST',
     '/api/auth/progress': 'GET',
     '/api/auth/state': 'GET, PUT',
+    '/api/auth/attempts': 'GET, POST',
     '/api/leaderboard/live': 'POST',
   }[path];
   if (!allowed) return json(404, { error: 'not_found' });
@@ -601,6 +603,11 @@ async function handle(request, context) {
     if (!user) return json(401, { error: 'unauthenticated' });
     const reward = parseXpReward(await readJson(request));
     if (!reward) throw new HttpError(400, 'invalid_reward');
+    // Konspekt mavzusi faqat shu mavzu testidan eng yaxshi natija >= 70% bo'lsa yakunlanadi (keyingisi ochiladi).
+    if (reward.type === 'lesson' && isGatedCourse(reward.subjectId)
+      && await bestTopicPercent(sql, user.id, reward.subjectId, reward.lessonId) < PASS_PERCENT) {
+      throw new HttpError(403, 'topic_score_required');
+    }
     return json(200, await awardXp(sql, user.id, reward));
   }
   if (path === '/api/auth/state') {
@@ -611,6 +618,15 @@ async function handle(request, context) {
     const parsed = parseUserStateBody(await readJson(request, USER_STATE_MAX_CHARS + 1_000));
     if (!parsed) throw new HttpError(400, 'invalid_state');
     return json(200, await writeUserState(sql, user.id, parsed));
+  }
+  if (path === '/api/auth/attempts') {
+    const user = await findSessionUser(sql, request);
+    if (!user) return json(401, { error: 'unauthenticated' });
+    if (method === 'GET') return json(200, await listAttempts(sql, user.id), { 'Cache-Control': 'no-store' });
+    requireSameOrigin(request);
+    const parsed = parseAttemptBody(await readJson(request, ATTEMPT_MAX_CHARS + 2_000));
+    if (!parsed) throw new HttpError(400, 'invalid_attempt');
+    return json(200, await insertAttempt(sql, user.id, parsed));
   }
   if (path === '/api/auth/progress' && method === 'GET') {
     const user = await findSessionUser(sql, request);
