@@ -451,6 +451,17 @@
    "5",
    "6"
   ],
+  "algebra-10-konspekt": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
   "algebra-7-konspekt": [
    "1",
    "2",
@@ -2173,6 +2184,9 @@
   "adabiyot-9-konspekt-final",
   "adabiyot-9-konspekt-midterm",
   "algebra",
+  "algebra-10-konspekt",
+  "algebra-10-konspekt-final",
+  "algebra-10-konspekt-midterm",
   "algebra-7-konspekt",
   "algebra-7-konspekt-final",
   "algebra-7-konspekt-midterm",
@@ -2339,6 +2353,7 @@
   "adabiyot-7-konspekt",
   "adabiyot-8-konspekt",
   "adabiyot-9-konspekt",
+  "algebra-10-konspekt",
   "algebra-7-konspekt",
   "algebra-8-konspekt",
   "algebra-9-konspekt",

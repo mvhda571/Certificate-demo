@@ -145,6 +145,9 @@ export const konspektCourses = {
   'geometriya-8': { key: 'geometriya-8-konspekt', dir: 'geometriya-8', grade: '8', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Ko‘pburchaklar, o‘rta chiziqlar, simmetriya, yuzlar, Pifagor teoremasi, aylana va vektorlar', midterm: 3,
     ru: { title: 'Геометрия', period: 'Многоугольники, средние линии, симметрия, площади, теорема Пифагора, окружность и векторы' },
     en: { title: 'Geometry', period: 'Polygons, midlines, symmetry, areas, the Pythagorean theorem, circles and vectors' } },
+  'algebra-10': { key: 'algebra-10-konspekt', dir: 'algebra-10', grade: '10', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Funksiyalar, ratsional va irratsional tenglamalar, ko‘rsatkichli va logarifmik funksiyalar, trigonometriya, ehtimollik', midterm: 4,
+    ru: { title: 'Алгебра', period: 'Функции, рациональные и иррациональные уравнения, показательная и логарифмическая функции, тригонометрия, вероятность' },
+    en: { title: 'Algebra', period: 'Functions, rational and irrational equations, exponential and logarithmic functions, trigonometry, probability' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

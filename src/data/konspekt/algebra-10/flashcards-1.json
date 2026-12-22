@@ -1,0 +1,320 @@
+{
+  "1": [
+    [
+      "Funksiya",
+      "Har x ga bitta y mos keladi."
+    ],
+    [
+      "y = f(x − a)",
+      "Grafik a birlik o‘ngga suriladi."
+    ],
+    [
+      "y = f(x) + b",
+      "Grafik b birlik tepaga suriladi."
+    ],
+    [
+      "y = −f(x)",
+      "x o‘qiga nisbatan aks."
+    ],
+    [
+      "y = f(−x)",
+      "y o‘qiga nisbatan aks."
+    ],
+    [
+      "y = |f(x)|",
+      "Manfiy qism tepaga buriladi."
+    ],
+    [
+      "Teskari funksiya",
+      "x va y o‘rnini almashtirib, y ni topish."
+    ],
+    [
+      "Murakkab funksiya",
+      "f(g(x)) — avval g, keyin f."
+    ],
+    [
+      "Xato",
+      "f(x − a) ni chapga surish deb o‘ylash."
+    ]
+  ],
+  "2": [
+    [
+      "Ratsional tenglama",
+      "P(x)/Q(x) = 0 → P(x) = 0 va Q(x) ≠ 0."
+    ],
+    [
+      "Tekshirish",
+      "Maxrajni nolga aylantiradigan ildiz chiqariladi."
+    ],
+    [
+      "Intervallar usuli",
+      "Surat va maxraj nollari o‘qqa qo‘yiladi."
+    ],
+    [
+      "Maxraj nollari",
+      "Doim bo‘sh nuqta."
+    ],
+    [
+      "Sistemalar",
+      "O‘rniga qo‘yish yoki qo‘shish usuli."
+    ],
+    [
+      "Yangi o‘zgaruvchi",
+      "Takrorlanuvchi ifodani t bilan belgilash."
+    ],
+    [
+      "(x − 2)/(x + 3) = 0",
+      "x = 2."
+    ],
+    [
+      "Xato",
+      "Kasrni maxrajga ko‘paytirib, tekshirmaslik."
+    ]
+  ],
+  "3": [
+    [
+      "Irratsional tenglama",
+      "Noma’lum ildiz ostida."
+    ],
+    [
+      "Usul",
+      "Ikkala tomonni darajaga ko‘tarish."
+    ],
+    [
+      "Shart",
+      "√A = B da B ≥ 0 va A ≥ 0."
+    ],
+    [
+      "Tekshirish",
+      "Kvadratga ko‘tarishda begona ildiz paydo bo‘lishi mumkin."
+    ],
+    [
+      "√(x + 3) = 2",
+      "x = 1."
+    ],
+    [
+      "√x = −1",
+      "Yechimi yo‘q."
+    ],
+    [
+      "Yangi o‘zgaruvchi",
+      "t = √x, t ≥ 0."
+    ],
+    [
+      "Xato",
+      "Tekshirmasdan javob yozish."
+    ]
+  ],
+  "4": [
+    [
+      "Ko‘rsatkichli funksiya",
+      "y = aˣ, a > 0, a ≠ 1."
+    ],
+    [
+      "Qiymatlar sohasi",
+      "(0; +∞)."
+    ],
+    [
+      "a > 1",
+      "O‘suvchi."
+    ],
+    [
+      "0 < a < 1",
+      "Kamayuvchi."
+    ],
+    [
+      "Teng asoslar",
+      "aᶠ = aᵍ → f = g."
+    ],
+    [
+      "Tengsizlik",
+      "a > 1 da belgi saqlanadi, 0 < a < 1 da almashadi."
+    ],
+    [
+      "Darajalar",
+      "aᵐ · aⁿ = aᵐ⁺ⁿ."
+    ],
+    [
+      "Xato",
+      "0 < a < 1 da tengsizlik belgisini almashtirmaslik."
+    ]
+  ],
+  "5": [
+    [
+      "Logarifm",
+      "log_a b = c ⇔ aᶜ = b."
+    ],
+    [
+      "Shartlar",
+      "a > 0, a ≠ 1, b > 0."
+    ],
+    [
+      "Asosiy ayniyat",
+      "a^(log_a b) = b."
+    ],
+    [
+      "Ko‘paytma",
+      "log_a(bc) = log_a b + log_a c."
+    ],
+    [
+      "Bo‘linma",
+      "log_a(b/c) = log_a b − log_a c."
+    ],
+    [
+      "Daraja",
+      "log_a bⁿ = n log_a b."
+    ],
+    [
+      "Yangi asos",
+      "log_a b = log_c b / log_c a."
+    ],
+    [
+      "lg va ln",
+      "lg — 10 asosli, ln — e asosli."
+    ],
+    [
+      "Xato",
+      "log(b + c) ni log b + log c deb yozish."
+    ]
+  ],
+  "6": [
+    [
+      "Eng sodda tenglama",
+      "log_a x = b → x = aᵇ."
+    ],
+    [
+      "Teng asoslar",
+      "log_a f = log_a g → f = g > 0."
+    ],
+    [
+      "Aniqlanish sohasi",
+      "Logarifm ostidagi ifoda musbat."
+    ],
+    [
+      "Tengsizlik, a > 1",
+      "log_a f > log_a g → f > g > 0."
+    ],
+    [
+      "Tengsizlik, 0 < a < 1",
+      "Belgi almashadi."
+    ],
+    [
+      "Yangi o‘zgaruvchi",
+      "t = log_a x."
+    ],
+    [
+      "log₂(x − 1) = 3",
+      "x = 9."
+    ],
+    [
+      "Xato",
+      "Aniqlanish sohasini tekshirmaslik."
+    ]
+  ],
+  "7": [
+    [
+      "y = sin x",
+      "D = R, E = [−1; 1], T = 2π, toq."
+    ],
+    [
+      "y = cos x",
+      "D = R, E = [−1; 1], T = 2π, juft."
+    ],
+    [
+      "y = tg x",
+      "x ≠ π/2 + πn, T = π."
+    ],
+    [
+      "Davr",
+      "sin kx va cos kx uchun T = 2π/|k|."
+    ],
+    [
+      "arcsin a",
+      "[−π/2; π/2] dagi sinusi a ga teng burchak."
+    ],
+    [
+      "arccos a",
+      "[0; π] dagi kosinusi a ga teng burchak."
+    ],
+    [
+      "arctg a",
+      "(−π/2; π/2) dagi tangensi a ga teng burchak."
+    ],
+    [
+      "arcsin(1/2)",
+      "π/6."
+    ],
+    [
+      "Xato",
+      "arccos(−a) = −arccos a deb yozish; to‘g‘risi π − arccos a."
+    ]
+  ],
+  "8": [
+    [
+      "sin x = a",
+      "x = (−1)ⁿ arcsin a + πn."
+    ],
+    [
+      "cos x = a",
+      "x = ± arccos a + 2πn."
+    ],
+    [
+      "tg x = a",
+      "x = arctg a + πn."
+    ],
+    [
+      "Xususiy hollar",
+      "sin x = 0 → πn; cos x = 0 → π/2 + πn."
+    ],
+    [
+      "|a| > 1",
+      "sin x = a va cos x = a ning yechimi yo‘q."
+    ],
+    [
+      "Kvadratga keltirish",
+      "t = sin x yoki t = cos x, |t| ≤ 1."
+    ],
+    [
+      "Bir jinsli tenglama",
+      "cos x ga bo‘lib, tg x ga keltirish."
+    ],
+    [
+      "Xato",
+      "cos x = a da faqat bitta ishorani olish."
+    ]
+  ],
+  "9": [
+    [
+      "Klassik ehtimollik",
+      "P(A) = m/n."
+    ],
+    [
+      "Qo‘shish",
+      "Birgalikda bo‘lmagan: P(A + B) = P(A) + P(B)."
+    ],
+    [
+      "Umumiy qo‘shish",
+      "P(A + B) = P(A) + P(B) − P(AB)."
+    ],
+    [
+      "Erkli hodisalar",
+      "P(AB) = P(A) · P(B)."
+    ],
+    [
+      "Qarama-qarshi",
+      "P(Ā) = 1 − P(A)."
+    ],
+    [
+      "Ikki kubik",
+      "36 ta teng imkoniyatli natija."
+    ],
+    [
+      "Yig‘indi 7",
+      "6/36 = 1/6."
+    ],
+    [
+      "Xato",
+      "Erkli bo‘lmagan hodisalarda ko‘paytirish."
+    ]
+  ]
+}

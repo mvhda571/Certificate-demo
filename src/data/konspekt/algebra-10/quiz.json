@@ -1,0 +1,1012 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "y = f(x + 3) grafigi y = f(x) grafigidan qanday hosil qilinadi?",
+        "o": [
+          "3 birlik tepaga surib",
+          "3 birlik pastga surib",
+          "3 birlik chapga surib",
+          "3 birlik o‘ngga surib"
+        ],
+        "a": 2,
+        "e": "f(x − a) da a < 0."
+      },
+      {
+        "q": "y = f(−x) grafigi qanday hosil qilinadi?",
+        "o": [
+          "y o‘qiga nisbatan aks ettirib",
+          "x o‘qiga nisbatan aks ettirib",
+          "Boshga nisbatan aks ettirib",
+          "Surib"
+        ],
+        "a": 0,
+        "e": "x → −x."
+      },
+      {
+        "q": "y = (x − 2)² − 1 parabola uchining koordinatalari qanday?",
+        "o": [
+          "(−1; 2)",
+          "(2; 1)",
+          "(−2; −1)",
+          "(2; −1)"
+        ],
+        "a": 3,
+        "e": "y = x² grafigi surilgan."
+      },
+      {
+        "q": "f(x) = 2x + 3. f(f(1)) nechaga teng?",
+        "o": [
+          "25",
+          "13",
+          "7",
+          "5"
+        ],
+        "a": 1,
+        "e": "f(1) = 5, f(5) = 13."
+      },
+      {
+        "q": "y = 2x + 4 funksiyaga teskari funksiyaning 10 dagi qiymati qancha?",
+        "o": [
+          "24",
+          "3",
+          "6",
+          "4"
+        ],
+        "a": 1,
+        "e": "2x + 4 = 10, x = 3."
+      },
+      {
+        "q": "y = x² funksiya grafigini 3 birlik o‘ngga va 2 birlik tepaga surilsa, x = 0 dagi qiymat qancha?",
+        "o": [
+          "5",
+          "−7",
+          "7",
+          "11"
+        ],
+        "a": 3,
+        "e": "y = (x − 3)² + 2."
+      },
+      {
+        "q": "f(x) = x² − 4. y = |f(x)| funksiyaning x = 0 dagi qiymati qancha?",
+        "o": [
+          "4",
+          "0",
+          "2",
+          "−4"
+        ],
+        "a": 0,
+        "e": "|−4| = 4."
+      },
+      {
+        "q": "y = (x − 3)² − 2 parabola uchining koordinatalari qanday?",
+        "o": [
+          "(−3; −2)",
+          "(3; 2)",
+          "(3; −2)",
+          "(−2; 3)"
+        ],
+        "a": 2,
+        "e": "y = x² grafigi surilgan."
+      },
+      {
+        "q": "f(x) = 3x + 4. f(f(1)) nechaga teng?",
+        "o": [
+          "13",
+          "49",
+          "25",
+          "7"
+        ],
+        "a": 2,
+        "e": "f(1) = 7, f(7) = 25."
+      },
+      {
+        "q": "y = 3x + 5 funksiyaga teskari funksiyaning 17 dagi qiymati qancha?",
+        "o": [
+          "4",
+          "12",
+          "5",
+          "56"
+        ],
+        "a": 0,
+        "e": "3x + 5 = 17, x = 4."
+      }
+    ],
+    "2": [
+      {
+        "q": "(x² − 4)/(x − 2) = 0 tenglamaning ildizi qaysi?",
+        "o": [
+          "x = 2",
+          "x = ±2",
+          "Ildizi yo‘q",
+          "x = −2"
+        ],
+        "a": 3,
+        "e": "x = 2 maxrajni nolga aylantiradi."
+      },
+      {
+        "q": "(x − 2)/(x + 3) = 0 tenglamani yeching.",
+        "o": [
+          "3",
+          "2",
+          "−2",
+          "−3"
+        ],
+        "a": 1,
+        "e": "x − 2 = 0, x ≠ −3."
+      },
+      {
+        "q": "(x − 1)/(x − 5) < 0 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "5",
+          "3",
+          "6",
+          "4"
+        ],
+        "a": 1,
+        "e": "Yechim (1; 5)."
+      },
+      {
+        "q": "x + y = 3, x − y = 1 sistemada xy nechaga teng?",
+        "o": [
+          "3",
+          "1",
+          "4",
+          "2"
+        ],
+        "a": 3,
+        "e": "x = 2, y = 1."
+      },
+      {
+        "q": "x⁴ − 10x² + 9 = 0 tenglamaning eng katta ildizi qaysi?",
+        "o": [
+          "3",
+          "4",
+          "9",
+          "1"
+        ],
+        "a": 0,
+        "e": "t = x²: t = 1 yoki 9."
+      },
+      {
+        "q": "2/x = x − 1 tenglamaning musbat ildizi qaysi?",
+        "o": [
+          "3",
+          "4",
+          "2",
+          "1"
+        ],
+        "a": 2,
+        "e": "x² − 1x − 2 = 0: x = 2 yoki −1."
+      },
+      {
+        "q": "(x − 3)/(x + 4) = 0 tenglamani yeching.",
+        "o": [
+          "−4",
+          "−3",
+          "3",
+          "4"
+        ],
+        "a": 2,
+        "e": "x − 3 = 0, x ≠ −4."
+      },
+      {
+        "q": "(x − 2)/(x − 7) < 0 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "4",
+          "9",
+          "6",
+          "5"
+        ],
+        "a": 0,
+        "e": "Yechim (2; 7)."
+      },
+      {
+        "q": "x + y = 5, x − y = 1 sistemada xy nechaga teng?",
+        "o": [
+          "1",
+          "9",
+          "5",
+          "6"
+        ],
+        "a": 3,
+        "e": "x = 3, y = 2."
+      },
+      {
+        "q": "x⁴ − 29x² + 100 = 0 tenglamaning eng katta ildizi qaysi?",
+        "o": [
+          "2",
+          "5",
+          "25",
+          "10"
+        ],
+        "a": 1,
+        "e": "t = x²: t = 4 yoki 25."
+      }
+    ],
+    "3": [
+      {
+        "q": "√(x − 1) = −3 tenglamaning nechta ildizi bor?",
+        "o": [
+          "Cheksiz ko‘p",
+          "Yo‘q",
+          "2 ta",
+          "1 ta"
+        ],
+        "a": 1,
+        "e": "Arifmetik ildiz manfiy bo‘lmaydi."
+      },
+      {
+        "q": "Irratsional tenglamani yechgandan keyin nima qilish shart?",
+        "o": [
+          "Ishorani almashtirish",
+          "Hech narsa",
+          "Javobni kvadratga ko‘tarish",
+          "Ildizlarni tekshirish"
+        ],
+        "a": 3,
+        "e": "Begona ildizlar chiqarib tashlanadi."
+      },
+      {
+        "q": "√(x + 2) = 3 tenglamani yeching.",
+        "o": [
+          "7",
+          "1",
+          "11",
+          "9"
+        ],
+        "a": 0,
+        "e": "x + 2 = 9."
+      },
+      {
+        "q": "√(2x + 2) = 2 tenglamani yeching.",
+        "o": [
+          "4",
+          "3",
+          "1",
+          "2"
+        ],
+        "a": 2,
+        "e": "2x + 2 = 4."
+      },
+      {
+        "q": "√(x + 6) = x tenglamaning musbat ildizi qaysi?",
+        "o": [
+          "6",
+          "4",
+          "3",
+          "2"
+        ],
+        "a": 2,
+        "e": "x² − x − 6 = 0."
+      },
+      {
+        "q": "x − 3√x + 2 = 0 tenglamaning eng katta ildizi qaysi?",
+        "o": [
+          "4",
+          "2",
+          "1",
+          "3"
+        ],
+        "a": 0,
+        "e": "t = √x: t = 1 yoki 2."
+      },
+      {
+        "q": "√(x − 3) = √(9 − x) tenglamani yeching.",
+        "o": [
+          "12",
+          "9",
+          "3",
+          "6"
+        ],
+        "a": 3,
+        "e": "x − 3 = 9 − x."
+      },
+      {
+        "q": "√(x + 3) = 4 tenglamani yeching.",
+        "o": [
+          "19",
+          "13",
+          "16",
+          "1"
+        ],
+        "a": 1,
+        "e": "x + 3 = 16."
+      },
+      {
+        "q": "√(3x + 3) = 3 tenglamani yeching.",
+        "o": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "a": 1,
+        "e": "3x + 3 = 9."
+      },
+      {
+        "q": "√(x + 12) = x tenglamaning musbat ildizi qaysi?",
+        "o": [
+          "5",
+          "12",
+          "3",
+          "4"
+        ],
+        "a": 3,
+        "e": "x² − x − 12 = 0."
+      }
+    ],
+    "4": [
+      {
+        "q": "y = 2ˣ funksiyaning qiymatlar sohasi qanday?",
+        "o": [
+          "(0; +∞)",
+          "[0; +∞)",
+          "[1; +∞)",
+          "(−∞; +∞)"
+        ],
+        "a": 0,
+        "e": "aˣ doim musbat."
+      },
+      {
+        "q": "y = (1/3)ˣ funksiya qanday?",
+        "o": [
+          "O‘suvchi",
+          "Juft",
+          "Kamayuvchi",
+          "O‘zgarmas"
+        ],
+        "a": 2,
+        "e": "0 < a < 1."
+      },
+      {
+        "q": "2ˣ = 8 tenglamani yeching.",
+        "o": [
+          "5",
+          "2",
+          "3",
+          "4"
+        ],
+        "a": 2,
+        "e": "8 = 2^3."
+      },
+      {
+        "q": "2^(x + 1) = 8 tenglamani yeching.",
+        "o": [
+          "2",
+          "1",
+          "4",
+          "3"
+        ],
+        "a": 0,
+        "e": "x + 1 = 3."
+      },
+      {
+        "q": "2ˣ > 8 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "3",
+          "2",
+          "8",
+          "4"
+        ],
+        "a": 3,
+        "e": "x > 3."
+      },
+      {
+        "q": "4ˣ = 8 tenglamani yeching.",
+        "o": [
+          "4",
+          "3/2",
+          "2",
+          "2/3"
+        ],
+        "a": 1,
+        "e": "Ikkala tomonni bir asosga keltiring."
+      },
+      {
+        "q": "(1/2)ˣ < 4 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "2",
+          "−1",
+          "3",
+          "−2"
+        ],
+        "a": 1,
+        "e": "2^(−x) < 2^2, x > −2."
+      },
+      {
+        "q": "3ˣ = 81 tenglamani yeching.",
+        "o": [
+          "27",
+          "5",
+          "3",
+          "4"
+        ],
+        "a": 3,
+        "e": "81 = 3^4."
+      },
+      {
+        "q": "3^(x + 2) = 243 tenglamani yeching.",
+        "o": [
+          "3",
+          "7",
+          "1",
+          "5"
+        ],
+        "a": 0,
+        "e": "x + 2 = 5."
+      },
+      {
+        "q": "3ˣ > 81 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "3",
+          "81",
+          "5",
+          "4"
+        ],
+        "a": 2,
+        "e": "x > 4."
+      }
+    ],
+    "5": [
+      {
+        "q": "log_a 1 nechaga teng?",
+        "o": [
+          "1",
+          "a",
+          "0",
+          "Aniqlanmagan"
+        ],
+        "a": 2,
+        "e": "a⁰ = 1."
+      },
+      {
+        "q": "log_2 8 nechaga teng?",
+        "o": [
+          "3",
+          "5",
+          "2",
+          "4"
+        ],
+        "a": 0,
+        "e": "2^3 = 8."
+      },
+      {
+        "q": "2^(log_2 5) nechaga teng?",
+        "o": [
+          "10",
+          "3",
+          "2",
+          "5"
+        ],
+        "a": 3,
+        "e": "Asosiy logarifmik ayniyat."
+      },
+      {
+        "q": "lg 4 + lg 25 nechaga teng?",
+        "o": [
+          "29",
+          "2",
+          "3",
+          "20"
+        ],
+        "a": 1,
+        "e": "lg 100."
+      },
+      {
+        "q": "log_2 32 − log_2 8 nechaga teng?",
+        "o": [
+          "6",
+          "2",
+          "3",
+          "5"
+        ],
+        "a": 1,
+        "e": "log_2 4."
+      },
+      {
+        "q": "log_4 16 nechaga teng?",
+        "o": [
+          "3",
+          "1",
+          "4",
+          "2"
+        ],
+        "a": 3,
+        "e": "4^2 = 16."
+      },
+      {
+        "q": "log_3 81 nechaga teng?",
+        "o": [
+          "4",
+          "27",
+          "5",
+          "3"
+        ],
+        "a": 0,
+        "e": "3^4 = 81."
+      },
+      {
+        "q": "3^(log_3 6) nechaga teng?",
+        "o": [
+          "7",
+          "18",
+          "6",
+          "3"
+        ],
+        "a": 2,
+        "e": "Asosiy logarifmik ayniyat."
+      },
+      {
+        "q": "lg 2 + lg 50 nechaga teng?",
+        "o": [
+          "3",
+          "20",
+          "2",
+          "52"
+        ],
+        "a": 2,
+        "e": "lg 100."
+      },
+      {
+        "q": "log_3 2187 − log_3 81 nechaga teng?",
+        "o": [
+          "3",
+          "7",
+          "4",
+          "12"
+        ],
+        "a": 0,
+        "e": "log_3 27."
+      }
+    ],
+    "6": [
+      {
+        "q": "log_(1/2) x > 1 tengsizlikning yechimi qanday?",
+        "o": [
+          "x < 2",
+          "x > 2",
+          "x > 1/2",
+          "0 < x < 1/2"
+        ],
+        "a": 3,
+        "e": "Asos 1 dan kichik — belgi almashadi va x > 0."
+      },
+      {
+        "q": "log_2(x − 1) = 2 tenglamani yeching.",
+        "o": [
+          "6",
+          "5",
+          "4",
+          "3"
+        ],
+        "a": 1,
+        "e": "x − 1 = 4."
+      },
+      {
+        "q": "log_2 x > 3 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "8",
+          "9",
+          "4",
+          "6"
+        ],
+        "a": 1,
+        "e": "x > 8."
+      },
+      {
+        "q": "log₃(2x − 3) = log₃(x + 5) tenglamani yeching.",
+        "o": [
+          "4",
+          "3",
+          "5/2",
+          "8"
+        ],
+        "a": 3,
+        "e": "2x − 3 = x + 5."
+      },
+      {
+        "q": "lg x < 2 va x > 10 shartni qanoatlantiruvchi nechta butun x bor?",
+        "o": [
+          "89",
+          "100",
+          "99",
+          "90"
+        ],
+        "a": 0,
+        "e": "10 < x < 100."
+      },
+      {
+        "q": "log²_2 x − 3 log_2 x + 2 = 0 tenglamaning eng katta ildizi qaysi?",
+        "o": [
+          "2",
+          "5",
+          "4",
+          "3"
+        ],
+        "a": 2,
+        "e": "t = log_2 x: t = 1 yoki 2."
+      },
+      {
+        "q": "log_3(x − 2) = 3 tenglamani yeching.",
+        "o": [
+          "27",
+          "11",
+          "29",
+          "25"
+        ],
+        "a": 2,
+        "e": "x − 2 = 27."
+      },
+      {
+        "q": "log_3 x > 4 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "82",
+          "5",
+          "12",
+          "81"
+        ],
+        "a": 0,
+        "e": "x > 81."
+      },
+      {
+        "q": "log₃(3x − 4) = log₃(x + 7) tenglamani yeching.",
+        "o": [
+          "7/3",
+          "2",
+          "11/3",
+          "11/2"
+        ],
+        "a": 3,
+        "e": "3x − 4 = x + 7."
+      },
+      {
+        "q": "lg x < 3 va x > 20 shartni qanoatlantiruvchi nechta butun x bor?",
+        "o": [
+          "999",
+          "979",
+          "1000",
+          "980"
+        ],
+        "a": 1,
+        "e": "20 < x < 1000."
+      }
+    ],
+    "7": [
+      {
+        "q": "y = cos x qanday funksiya?",
+        "o": [
+          "Na juft, na toq",
+          "Juft",
+          "Davriy emas",
+          "Toq"
+        ],
+        "a": 1,
+        "e": "cos(−x) = cos x."
+      },
+      {
+        "q": "arcsin 2 nechaga teng?",
+        "o": [
+          "π/2",
+          "2π",
+          "0",
+          "Mavjud emas"
+        ],
+        "a": 3,
+        "e": "arcsin a faqat |a| ≤ 1 da aniqlangan."
+      },
+      {
+        "q": "y = sin 2x funksiyaning eng kichik musbat davri qancha?",
+        "o": [
+          "π",
+          "4π",
+          "2π",
+          "π/4"
+        ],
+        "a": 0,
+        "e": "T = 2π/2."
+      },
+      {
+        "q": "y = 2 sin x + 1 funksiyaning eng katta qiymati qancha?",
+        "o": [
+          "2",
+          "−1",
+          "3",
+          "1"
+        ],
+        "a": 2,
+        "e": "sin x = 1 da 2 + 1."
+      },
+      {
+        "q": "y = 3 − 2 cos x funksiyaning eng kichik qiymati qancha?",
+        "o": [
+          "3",
+          "5",
+          "1",
+          "−2"
+        ],
+        "a": 2,
+        "e": "cos x = 1 da 3 − 2."
+      },
+      {
+        "q": "arcsin(1/2) nechaga teng?",
+        "o": [
+          "π/6",
+          "2π/3",
+          "π/4",
+          "π/3"
+        ],
+        "a": 0,
+        "e": "Arkfunksiya qiymatlar oralig‘iga qarang."
+      },
+      {
+        "q": "y = tg 2x funksiyaning eng kichik musbat davri qancha?",
+        "o": [
+          "2π",
+          "π/4",
+          "π",
+          "π/2"
+        ],
+        "a": 3,
+        "e": "T = π/2."
+      },
+      {
+        "q": "y = sin 3x funksiyaning eng kichik musbat davri qancha?",
+        "o": [
+          "π/6",
+          "2π/3",
+          "3π",
+          "6π"
+        ],
+        "a": 1,
+        "e": "T = 2π/3."
+      },
+      {
+        "q": "y = 3 sin x + 2 funksiyaning eng katta qiymati qancha?",
+        "o": [
+          "−1",
+          "5",
+          "3",
+          "2"
+        ],
+        "a": 1,
+        "e": "sin x = 1 da 3 + 2."
+      },
+      {
+        "q": "y = 4 − 3 cos x funksiyaning eng kichik qiymati qancha?",
+        "o": [
+          "7",
+          "−3",
+          "4",
+          "1"
+        ],
+        "a": 3,
+        "e": "cos x = 1 da 4 − 3."
+      }
+    ],
+    "8": [
+      {
+        "q": "cos x = 1,5 tenglamaning nechta yechimi bor?",
+        "o": [
+          "Yo‘q",
+          "1 ta",
+          "2 ta",
+          "Cheksiz ko‘p"
+        ],
+        "a": 0,
+        "e": "|cos x| ≤ 1."
+      },
+      {
+        "q": "sin x = 0 tenglamaning umumiy yechimi qaysi?",
+        "o": [
+          "x = π/2 + 2πn",
+          "x = 2πn",
+          "x = πn",
+          "x = π/2 + πn"
+        ],
+        "a": 2,
+        "e": "Sinus 0, π, 2π, … da nol."
+      },
+      {
+        "q": "sin x = 0 tenglamaning [0; 2π] kesmadagi nechta ildizi bor?",
+        "o": [
+          "4",
+          "1",
+          "3",
+          "2"
+        ],
+        "a": 2,
+        "e": "x = 0, π, …, 2π."
+      },
+      {
+        "q": "cos x = 1 tenglamaning [0; 2π] kesmadagi nechta ildizi bor?",
+        "o": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "a": 0,
+        "e": "x = 0, 2π, …, 2π."
+      },
+      {
+        "q": "cos x = 0 tenglamaning (0; 1π) oraliqdagi nechta ildizi bor?",
+        "o": [
+          "0",
+          "3",
+          "2",
+          "1"
+        ],
+        "a": 3,
+        "e": "x = π/2 + πm."
+      },
+      {
+        "q": "sin x = 1/2 tenglamaning [0; 2π] kesmadagi nechta ildizi bor?",
+        "o": [
+          "3",
+          "2",
+          "4",
+          "1"
+        ],
+        "a": 1,
+        "e": "Har 2π davrda 2 ta ildiz."
+      },
+      {
+        "q": "tg x = 1 tenglamaning (0; 1π) oraliqdagi nechta ildizi bor?",
+        "o": [
+          "2",
+          "1",
+          "0",
+          "3"
+        ],
+        "a": 1,
+        "e": "x = π/4 + πm, har π da bitta."
+      },
+      {
+        "q": "sin x = 0 tenglamaning [0; 3π] kesmadagi nechta ildizi bor?",
+        "o": [
+          "2",
+          "6",
+          "3",
+          "4"
+        ],
+        "a": 3,
+        "e": "x = 0, π, …, 3π."
+      },
+      {
+        "q": "cos x = 1 tenglamaning [0; 4π] kesmadagi nechta ildizi bor?",
+        "o": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "a": 0,
+        "e": "x = 0, 2π, …, 4π."
+      },
+      {
+        "q": "cos x = 0 tenglamaning (0; 2π) oraliqdagi nechta ildizi bor?",
+        "o": [
+          "3",
+          "5",
+          "2",
+          "4"
+        ],
+        "a": 2,
+        "e": "x = π/2 + πm."
+      }
+    ],
+    "9": [
+      {
+        "q": "Ikki kubik tashlanganda nechta teng imkoniyatli natija bor?",
+        "o": [
+          "18",
+          "6",
+          "36",
+          "12"
+        ],
+        "a": 2,
+        "e": "6 · 6."
+      },
+      {
+        "q": "Ikki kubik tashlandi. Ochkolar yig‘indisi 2 bo‘lish ehtimolligi qancha?",
+        "o": [
+          "1/36",
+          "2/18",
+          "1/2",
+          "1/18"
+        ],
+        "a": 0,
+        "e": "1 ta qulay natija 36 tadan."
+      },
+      {
+        "q": "Ikki erkli hodisa ehtimolliklari 0,8 va 0,5. Ikkalasi ham ro‘y berish ehtimolligi qancha?",
+        "o": [
+          "0,3",
+          "0,65",
+          "0,5",
+          "0,4"
+        ],
+        "a": 3,
+        "e": "0,8 · 0,5."
+      },
+      {
+        "q": "Ikki erkli mergan nishonga 0,8 va 0,6 ehtimollik bilan tegizadi. Hech bo‘lmasa bittasi tegizish ehtimolligi qancha?",
+        "o": [
+          "1,3",
+          "0,92",
+          "0,08",
+          "0,48"
+        ],
+        "a": 1,
+        "e": "1 − 0,2 · 0,4."
+      },
+      {
+        "q": "Tanga 2 marta tashlandi. Hammasida gerb tushish ehtimolligi qancha?",
+        "o": [
+          "1/2",
+          "1/4",
+          "2/2",
+          "2/4"
+        ],
+        "a": 1,
+        "e": "(1/2)^2."
+      },
+      {
+        "q": "P(A) = 0,3, P(B) = 0,5, P(AB) = 0,1. P(A + B) nechaga teng?",
+        "o": [
+          "0,8",
+          "0,15",
+          "0,9",
+          "0,7"
+        ],
+        "a": 3,
+        "e": "0,3 + 0,5 − 0,1."
+      },
+      {
+        "q": "Ikki kubik tashlandi. Ochkolar yig‘indisi 3 bo‘lish ehtimolligi qancha?",
+        "o": [
+          "1/18",
+          "1/3",
+          "2/12",
+          "1/12"
+        ],
+        "a": 0,
+        "e": "2 ta qulay natija 36 tadan."
+      },
+      {
+        "q": "Ikki erkli hodisa ehtimolliklari 0,7 va 0,6. Ikkalasi ham ro‘y berish ehtimolligi qancha?",
+        "o": [
+          "0,65",
+          "0,58",
+          "0,42",
+          "0,3"
+        ],
+        "a": 2,
+        "e": "0,7 · 0,6."
+      },
+      {
+        "q": "Ikki erkli mergan nishonga 0,7 va 0,4 ehtimollik bilan tegizadi. Hech bo‘lmasa bittasi tegizish ehtimolligi qancha?",
+        "o": [
+          "0,28",
+          "0,18",
+          "0,82",
+          "1"
+        ],
+        "a": 2,
+        "e": "1 − 0,3 · 0,6."
+      },
+      {
+        "q": "Tanga 3 marta tashlandi. Hammasida gerb tushish ehtimolligi qancha?",
+        "o": [
+          "1/8",
+          "1/3",
+          "3/8",
+          "1/6"
+        ],
+        "a": 0,
+        "e": "(1/2)^3."
+      }
+    ]
+  }
+}

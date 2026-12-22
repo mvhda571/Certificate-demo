@@ -914,6 +914,65 @@
     }
    ]
   },
+  "algebra-10": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Funksiya, uning turlari va grafigini almashtirish",
+     "section": "1-bob. Funksiyalar",
+     "cards": 9
+    },
+    {
+     "id": 2,
+     "title": "Ratsional tenglama, tengsizlik va sistemalar",
+     "section": "2-bob. Ratsional tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Irratsional tenglamalar",
+     "section": "3-bob. Irratsional tenglamalar",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Ko‘rsatkichli funksiya, tenglama va tengsizliklar",
+     "section": "4-bob. Ko‘rsatkichli funksiya",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Logarifm va uning xossalari",
+     "section": "5-bob. Logarifm",
+     "cards": 9
+    },
+    {
+     "id": 6,
+     "title": "Logarifmik tenglama va tengsizliklar",
+     "section": "5-bob. Logarifm",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Trigonometrik funksiyalar va arkfunksiyalar",
+     "section": "6-bob. Trigonometrik funksiyalar",
+     "cards": 9
+    },
+    {
+     "id": 8,
+     "title": "Trigonometrik tenglama va tengsizliklar",
+     "section": "7-bob. Trigonometrik tenglamalar",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Tasodifiy hodisalar va ehtimollik",
+     "section": "8-bob. Ehtimollik",
+     "cards": 8
+    }
+   ]
+  },
   "algebra-7": {
    "langs": [],
    "topics": [
