@@ -1998,6 +1998,47 @@
     }
    ]
   },
+  "geometriya-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Nuqta, to‘g‘ri chiziq, kesma va nur",
+     "section": "1-bob. Boshlang‘ich shakllar",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Burchak turlari, qo‘shni va vertikal burchaklar",
+     "section": "2-bob. Burchaklar",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Uchburchaklar va ularning tenglik alomatlari",
+     "section": "3-bob. Uchburchaklar",
+     "cards": 9
+    },
+    {
+     "id": 4,
+     "title": "Parallel to‘g‘ri chiziqlar",
+     "section": "4-bob. Parallel to‘g‘ri chiziqlar",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Uchburchak tomonlari va burchaklari orasidagi munosabatlar",
+     "section": "5-bob. Tomonlar va burchaklar",
+     "cards": 9
+    },
+    {
+     "id": 6,
+     "title": "Sirkul va chizg‘ich yordamida yasash",
+     "section": "6-bob. Yasashga doir masalalar",
+     "cards": 8
+    }
+   ]
+  },
   "jahon-10": {
    "langs": [
     "ru",

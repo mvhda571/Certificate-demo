@@ -1,0 +1,218 @@
+{
+  "1": [
+    [
+      "Kesma",
+      "Ikki uchi bor."
+    ],
+    [
+      "Nur",
+      "Bitta boshi bor."
+    ],
+    [
+      "To‘g‘ri chiziq",
+      "Na boshi, na oxiri bor."
+    ],
+    [
+      "Ikki nuqta",
+      "Ular orqali faqat bitta to‘g‘ri chiziq o‘tadi."
+    ],
+    [
+      "Ikki to‘g‘ri chiziq",
+      "Ko‘pi bilan bitta nuqtada kesishadi."
+    ],
+    [
+      "C kesmada",
+      "AC + CB = AB."
+    ],
+    [
+      "Kesma o‘rtasi",
+      "Kesmani teng ikkiga bo‘ladi."
+    ],
+    [
+      "Xato",
+      "C kesma davomida bo‘lsa, AC + CB = AB ishlamaydi."
+    ]
+  ],
+  "2": [
+    [
+      "O‘tkir burchak",
+      "90° dan kichik."
+    ],
+    [
+      "To‘g‘ri burchak",
+      "90°."
+    ],
+    [
+      "O‘tmas burchak",
+      "90° va 180° orasida."
+    ],
+    [
+      "Yoyiq burchak",
+      "180°."
+    ],
+    [
+      "Bissektrisa",
+      "Burchakni teng ikkiga bo‘ladi."
+    ],
+    [
+      "Qo‘shni burchaklar",
+      "Yig‘indisi 180°."
+    ],
+    [
+      "Vertikal burchaklar",
+      "Teng."
+    ],
+    [
+      "Perpendikulyar",
+      "90° ostida kesishadi; nuqtadan bitta tushadi."
+    ],
+    [
+      "Xato",
+      "Qo‘shni — yonma-yon (180°), vertikal — qarama-qarshi (teng)."
+    ]
+  ],
+  "3": [
+    [
+      "1-alomat (TBT)",
+      "Ikki tomon va orasidagi burchak teng."
+    ],
+    [
+      "2-alomat (BTB)",
+      "Tomon va unga yopishgan ikki burchak teng."
+    ],
+    [
+      "3-alomat (TTT)",
+      "Uchala tomon teng."
+    ],
+    [
+      "Mediana",
+      "Uchdan qarshi tomon o‘rtasiga."
+    ],
+    [
+      "Bissektrisa",
+      "Burchakni ikkiga bo‘ladi."
+    ],
+    [
+      "Balandlik",
+      "Qarshi tomonga perpendikulyar."
+    ],
+    [
+      "Teng yonli uchburchak",
+      "Asosidagi burchaklar teng."
+    ],
+    [
+      "Asosga tushirilgan mediana",
+      "Bissektrisa va balandlik ham."
+    ],
+    [
+      "BBB alomati",
+      "Yo‘q: uchburchaklar katta-kichik bo‘lishi mumkin."
+    ]
+  ],
+  "4": [
+    [
+      "Parallel chiziqlar",
+      "Hech qachon kesishmaydi."
+    ],
+    [
+      "Mos burchaklar",
+      "Teng."
+    ],
+    [
+      "Ichki almashinuvchi burchaklar",
+      "Teng."
+    ],
+    [
+      "Ichki bir tomonli burchaklar",
+      "Yig‘indisi 180°."
+    ],
+    [
+      "Teskari teorema",
+      "Shartlardan biri bajarilsa, chiziqlar parallel."
+    ],
+    [
+      "Ikki perpendikulyar",
+      "Bir chiziqqa perpendikulyar chiziqlar parallel."
+    ],
+    [
+      "a ∥ b, 65°",
+      "Almashinuvchisi 65°, bir tomonlisi 115°."
+    ],
+    [
+      "Xato",
+      "Parallellik aytilmasa, burchaklarni teng deb olish."
+    ]
+  ],
+  "5": [
+    [
+      "Ichki burchaklar",
+      "Yig‘indisi 180°."
+    ],
+    [
+      "Tashqi burchak",
+      "Qo‘shni bo‘lmagan ikki ichki burchak yig‘indisi."
+    ],
+    [
+      "Uchburchak tengsizligi",
+      "Har tomon qolgan ikkitasi yig‘indisidan kichik."
+    ],
+    [
+      "To‘g‘ri burchakli",
+      "O‘tkir burchaklar yig‘indisi 90°."
+    ],
+    [
+      "30° qarshisidagi katet",
+      "Gipotenuzaning yarmi."
+    ],
+    [
+      "Katta tomon",
+      "Qarshisida katta burchak."
+    ],
+    [
+      "Bissektrisa nuqtasi",
+      "Burchak tomonlaridan teng uzoqlikda."
+    ],
+    [
+      "2 : 3 : 4",
+      "40°, 60°, 80°."
+    ],
+    [
+      "Xato",
+      "Tashqi burchak 360° dan emas, 180° dan ayiriladi."
+    ]
+  ],
+  "6": [
+    [
+      "Yasash qurollari",
+      "Sirkul va chizg‘ich, o‘lchovsiz."
+    ],
+    [
+      "Kesmani teng ikkiga bo‘lish",
+      "Uchlaridan bir xil yoylar, kesishish nuqtalarini tutashtiramiz."
+    ],
+    [
+      "O‘rta perpendikulyar",
+      "Kesma o‘rtasidan unga perpendikulyar."
+    ],
+    [
+      "Bissektrisa yasash",
+      "Uchdan yoy, keyin ikki nuqtadan teng yoylar."
+    ],
+    [
+      "Uch tomon bo‘yicha",
+      "Bir tomon, uchlaridan qolgan tomonlar radiusida yoylar."
+    ],
+    [
+      "Tekshirish",
+      "O‘rta perpendikulyar nuqtasi kesma uchlaridan teng uzoqlikda."
+    ],
+    [
+      "Radius sharti",
+      "Yoylar radiusi kesma yarmidan katta bo‘lsin."
+    ],
+    [
+      "Xato",
+      "Kichik radiusda yoylar kesishmaydi."
+    ]
+  ]
+}

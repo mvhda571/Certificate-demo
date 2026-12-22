@@ -1,0 +1,676 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "2 ta nuqtadan nechta to‘g‘ri chiziq o‘tadi?",
+        "o": [
+          "Cheksiz ko‘p",
+          "Hech qancha",
+          "1 ta",
+          "2 ta"
+        ],
+        "a": 2,
+        "e": "Aksioma."
+      },
+      {
+        "q": "Ikki har xil to‘g‘ri chiziq ko‘pi bilan nechta nuqtada kesishadi?",
+        "o": [
+          "1 ta",
+          "2 ta",
+          "3 ta",
+          "Cheksiz ko‘p"
+        ],
+        "a": 0,
+        "e": "Bittadan ortiq umumiy nuqta bo‘lmaydi."
+      },
+      {
+        "q": "Nurning nechta boshi bor?",
+        "o": [
+          "Cheksiz ko‘p",
+          "Yo‘q",
+          "Ikkita",
+          "Bitta"
+        ],
+        "a": 3,
+        "e": "Kesmaning esa ikki uchi bor."
+      },
+      {
+        "q": "AB = 14 cm, C nuqta AB kesmada, AC = 5 cm. CB necha cm?",
+        "o": [
+          "5 cm",
+          "9 cm",
+          "7 cm",
+          "19 cm"
+        ],
+        "a": 1,
+        "e": "14 − 5 = 9."
+      },
+      {
+        "q": "M — AB kesmaning o‘rtasi, AM = 4,5 cm. AB necha cm?",
+        "o": [
+          "4,5 cm",
+          "9 cm",
+          "2,25 cm",
+          "6,5 cm"
+        ],
+        "a": 1,
+        "e": "AB = 2 · AM."
+      },
+      {
+        "q": "C nuqta AB kesmada, AC = 3 cm, CB = 8 cm. AB necha cm?",
+        "o": [
+          "5,5 cm",
+          "24 cm",
+          "5 cm",
+          "11 cm"
+        ],
+        "a": 3,
+        "e": "AC + CB = 11."
+      },
+      {
+        "q": "AB = 20 cm, M — o‘rtasi, N — AM ning o‘rtasi. AN necha cm?",
+        "o": [
+          "5 cm",
+          "2,5 cm",
+          "15 cm",
+          "10 cm"
+        ],
+        "a": 0,
+        "e": "AM = 10, AN = 5."
+      },
+      {
+        "q": "AB = 16 cm, C nuqta AB kesmada, AC = 6 cm. CB necha cm?",
+        "o": [
+          "22 cm",
+          "6 cm",
+          "10 cm",
+          "8 cm"
+        ],
+        "a": 2,
+        "e": "16 − 6 = 10."
+      },
+      {
+        "q": "M — AB kesmaning o‘rtasi, AM = 5,5 cm. AB necha cm?",
+        "o": [
+          "7,5 cm",
+          "2,75 cm",
+          "11 cm",
+          "5,5 cm"
+        ],
+        "a": 2,
+        "e": "AB = 2 · AM."
+      },
+      {
+        "q": "C nuqta AB kesmada, AC = 4 cm, CB = 9 cm. AB necha cm?",
+        "o": [
+          "13 cm",
+          "36 cm",
+          "6,5 cm",
+          "5 cm"
+        ],
+        "a": 0,
+        "e": "AC + CB = 13."
+      }
+    ],
+    "2": [
+      {
+        "q": "120° li burchak qanday burchak?",
+        "o": [
+          "O‘tkir",
+          "To‘g‘ri",
+          "Yoyiq",
+          "O‘tmas"
+        ],
+        "a": 3,
+        "e": "90° va 180° orasida."
+      },
+      {
+        "q": "Vertikal burchaklar haqida qaysi fikr to‘g‘ri?",
+        "o": [
+          "Biri ikkinchisidan katta",
+          "Ular teng",
+          "Yig‘indisi 90°",
+          "Yig‘indisi 180°"
+        ],
+        "a": 1,
+        "e": "Qarama-qarshi burchaklar teng."
+      },
+      {
+        "q": "48° li burchakka qo‘shni burchak necha gradus?",
+        "o": [
+          "48°",
+          "132°",
+          "312°",
+          "42°"
+        ],
+        "a": 1,
+        "e": "180° − 48°."
+      },
+      {
+        "q": "80° li burchak bissektrisasi hosil qilgan burchaklardan biri necha gradus?",
+        "o": [
+          "80°",
+          "100°",
+          "20°",
+          "40°"
+        ],
+        "a": 3,
+        "e": "80° ÷ 2."
+      },
+      {
+        "q": "Ikki vertikal burchak yig‘indisi 100°. Har biri necha gradus?",
+        "o": [
+          "50°",
+          "80°",
+          "100°",
+          "130°"
+        ],
+        "a": 0,
+        "e": "Vertikal burchaklar teng."
+      },
+      {
+        "q": "Qo‘shni burchaklardan biri ikkinchisidan 20° katta. Kattasi necha gradus?",
+        "o": [
+          "160°",
+          "110°",
+          "100°",
+          "80°"
+        ],
+        "a": 2,
+        "e": "x + x + 20 = 180, x = 80."
+      },
+      {
+        "q": "Ikki chiziq kesishganda bitta burchak 35°. Unga qo‘shni burchak necha gradus?",
+        "o": [
+          "35°",
+          "55°",
+          "145°",
+          "290°"
+        ],
+        "a": 2,
+        "e": "180° − 35°."
+      },
+      {
+        "q": "55° li burchakka qo‘shni burchak necha gradus?",
+        "o": [
+          "125°",
+          "305°",
+          "55°",
+          "35°"
+        ],
+        "a": 0,
+        "e": "180° − 55°."
+      },
+      {
+        "q": "86° li burchak bissektrisasi hosil qilgan burchaklardan biri necha gradus?",
+        "o": [
+          "94°",
+          "21,5°",
+          "86°",
+          "43°"
+        ],
+        "a": 3,
+        "e": "86° ÷ 2."
+      },
+      {
+        "q": "Ikki vertikal burchak yig‘indisi 110°. Har biri necha gradus?",
+        "o": [
+          "125°",
+          "55°",
+          "110°",
+          "70°"
+        ],
+        "a": 1,
+        "e": "Vertikal burchaklar teng."
+      }
+    ],
+    "3": [
+      {
+        "q": "Ikki tomon va orasidagi burchak bo‘yicha tenglik qaysi alomat?",
+        "o": [
+          "BBB alomati",
+          "1-alomat (TBT)",
+          "3-alomat (TTT)",
+          "2-alomat (BTB)"
+        ],
+        "a": 1,
+        "e": "Burchak tomonlar orasida."
+      },
+      {
+        "q": "Uchta burchagi teng uchburchaklar albatta tengmi?",
+        "o": [
+          "Faqat teng yonli bo‘lsa",
+          "Faqat to‘g‘ri burchakli bo‘lsa",
+          "Ha, doim",
+          "Yo‘q"
+        ],
+        "a": 3,
+        "e": "BBB alomati yo‘q."
+      },
+      {
+        "q": "Uchdan qarshi tomon o‘rtasiga tushirilgan kesma nima?",
+        "o": [
+          "Mediana",
+          "Bissektrisa",
+          "Balandlik",
+          "Diagonal"
+        ],
+        "a": 0,
+        "e": "Mediana o‘rtaga boradi."
+      },
+      {
+        "q": "Teng yonli uchburchak perimetri 30 cm, asosi 8 cm. Yon tomoni necha cm?",
+        "o": [
+          "8 cm",
+          "10 cm",
+          "11 cm",
+          "26 cm"
+        ],
+        "a": 2,
+        "e": "(30 − 8) ÷ 2."
+      },
+      {
+        "q": "Teng yonli uchburchak yon tomoni 7, asosi 5. Perimetri qancha?",
+        "o": [
+          "12",
+          "21",
+          "19",
+          "17"
+        ],
+        "a": 2,
+        "e": "7 + 7 + 5."
+      },
+      {
+        "q": "Teng tomonli uchburchak perimetri 27. Tomoni qancha?",
+        "o": [
+          "9",
+          "27",
+          "18",
+          "12"
+        ],
+        "a": 0,
+        "e": "27 ÷ 3."
+      },
+      {
+        "q": "Teng yonli uchburchak uchidagi burchak 40°. Asosidagi burchak necha gradus?",
+        "o": [
+          "80°",
+          "40°",
+          "140°",
+          "70°"
+        ],
+        "a": 3,
+        "e": "(180° − 40°) ÷ 2."
+      },
+      {
+        "q": "Teng yonli uchburchak perimetri 34 cm, asosi 10 cm. Yon tomoni necha cm?",
+        "o": [
+          "11,333333 cm",
+          "12 cm",
+          "10 cm",
+          "29 cm"
+        ],
+        "a": 1,
+        "e": "(34 − 10) ÷ 2."
+      },
+      {
+        "q": "Teng yonli uchburchak yon tomoni 8, asosi 6. Perimetri qancha?",
+        "o": [
+          "20",
+          "22",
+          "14",
+          "24"
+        ],
+        "a": 1,
+        "e": "8 + 8 + 6."
+      },
+      {
+        "q": "Teng tomonli uchburchak perimetri 30. Tomoni qancha?",
+        "o": [
+          "13",
+          "20",
+          "30",
+          "10"
+        ],
+        "a": 3,
+        "e": "30 ÷ 3."
+      }
+    ],
+    "4": [
+      {
+        "q": "Bir chiziqqa perpendikulyar ikki chiziq qanday joylashadi?",
+        "o": [
+          "Parallel",
+          "Perpendikulyar",
+          "Ustma-ust",
+          "Kesishadi"
+        ],
+        "a": 0,
+        "e": "Ichki bir tomonli burchaklar 90° + 90°."
+      },
+      {
+        "q": "a ∥ b, mos burchaklardan biri 50°. Ikkinchisi necha gradus?",
+        "o": [
+          "130°",
+          "80°",
+          "50°",
+          "100°"
+        ],
+        "a": 2,
+        "e": "Mos burchaklar teng."
+      },
+      {
+        "q": "a ∥ b, ichki bir tomonli burchaklardan biri 130°. Ikkinchisi necha gradus?",
+        "o": [
+          "230°",
+          "42°",
+          "50°",
+          "130°"
+        ],
+        "a": 2,
+        "e": "180° − 130°."
+      },
+      {
+        "q": "a ∥ b, ichki almashinuvchi burchaklardan biri 65°. Ikkinchisi necha gradus?",
+        "o": [
+          "65°",
+          "130°",
+          "75°",
+          "115°"
+        ],
+        "a": 0,
+        "e": "Ichki almashinuvchi burchaklar teng."
+      },
+      {
+        "q": "Ichki bir tomonli burchaklar 72° va 113°. Chiziqlar parallelmi?",
+        "o": [
+          "Ha, yig‘indi 180°",
+          "Faqat burchaklar teng bo‘lsa",
+          "Aniqlab bo‘lmaydi",
+          "Yo‘q, yig‘indi 180° emas"
+        ],
+        "a": 3,
+        "e": "72° + 113° = 185°."
+      },
+      {
+        "q": "a ∥ b, mos burchaklardan biri 55°. Ikkinchisi necha gradus?",
+        "o": [
+          "110°",
+          "55°",
+          "75°",
+          "125°"
+        ],
+        "a": 1,
+        "e": "Mos burchaklar teng."
+      },
+      {
+        "q": "a ∥ b, ichki bir tomonli burchaklardan biri 125°. Ikkinchisi necha gradus?",
+        "o": [
+          "37°",
+          "55°",
+          "235°",
+          "125°"
+        ],
+        "a": 1,
+        "e": "180° − 125°."
+      },
+      {
+        "q": "a ∥ b, ichki almashinuvchi burchaklardan biri 69°. Ikkinchisi necha gradus?",
+        "o": [
+          "111°",
+          "138°",
+          "71°",
+          "69°"
+        ],
+        "a": 3,
+        "e": "Ichki almashinuvchi burchaklar teng."
+      },
+      {
+        "q": "Ichki bir tomonli burchaklar 75° va 105°. Chiziqlar parallelmi?",
+        "o": [
+          "Ha, yig‘indi 180°",
+          "Aniqlab bo‘lmaydi",
+          "Faqat burchaklar teng bo‘lsa",
+          "Yo‘q, yig‘indi 180° emas"
+        ],
+        "a": 0,
+        "e": "75° + 105° = 180°."
+      },
+      {
+        "q": "a ∥ b, mos burchaklardan biri 60°. Ikkinchisi necha gradus?",
+        "o": [
+          "70°",
+          "61°",
+          "60°",
+          "120°"
+        ],
+        "a": 2,
+        "e": "Mos burchaklar teng."
+      }
+    ],
+    "5": [
+      {
+        "q": "3, 4 va 8 cm kesmalardan uchburchak yasaladimi?",
+        "o": [
+          "Ha",
+          "Faqat to‘g‘ri burchakli",
+          "Yo‘q, 3 + 4 < 8",
+          "Faqat teng yonli"
+        ],
+        "a": 2,
+        "e": "Uchburchak tengsizligi bajarilmaydi."
+      },
+      {
+        "q": "Uchburchakning ikki burchagi 45° va 70°. Uchinchisi necha gradus?",
+        "o": [
+          "65°",
+          "66°",
+          "245°",
+          "115°"
+        ],
+        "a": 0,
+        "e": "180° − 45° − 70°."
+      },
+      {
+        "q": "Uchburchakning ikki ichki burchagi 40° va 65°. Uchinchisiga qo‘shni tashqi burchak necha gradus?",
+        "o": [
+          "255°",
+          "115°",
+          "75°",
+          "105°"
+        ],
+        "a": 3,
+        "e": "Tashqi burchak = 40° + 65°."
+      },
+      {
+        "q": "Uchburchak burchaklari 2 : 3 : 4 nisbatda. Eng katta burchak necha gradus?",
+        "o": [
+          "40°",
+          "80°",
+          "60°",
+          "105°"
+        ],
+        "a": 1,
+        "e": "1 bo‘lak = 20°."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak gipotenuzasi 14 cm, bir burchagi 30°. Uning qarshisidagi katet necha cm?",
+        "o": [
+          "4,666667 cm",
+          "7 cm",
+          "28 cm",
+          "14 cm"
+        ],
+        "a": 1,
+        "e": "14 ÷ 2."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchakning bir o‘tkir burchagi 35°. Ikkinchisi necha gradus?",
+        "o": [
+          "35°",
+          "125°",
+          "145°",
+          "55°"
+        ],
+        "a": 3,
+        "e": "90° − 35°."
+      },
+      {
+        "q": "Uchburchakning ikki burchagi 48° va 68°. Uchinchisi necha gradus?",
+        "o": [
+          "64°",
+          "116°",
+          "244°",
+          "110°"
+        ],
+        "a": 0,
+        "e": "180° − 48° − 68°."
+      },
+      {
+        "q": "Uchburchakning ikki ichki burchagi 44° va 66°. Uchinchisiga qo‘shni tashqi burchak necha gradus?",
+        "o": [
+          "120°",
+          "250°",
+          "110°",
+          "70°"
+        ],
+        "a": 2,
+        "e": "Tashqi burchak = 44° + 66°."
+      },
+      {
+        "q": "Uchburchak burchaklari 1 : 2 : 3 nisbatda. Eng katta burchak necha gradus?",
+        "o": [
+          "60°",
+          "95°",
+          "90°",
+          "30°"
+        ],
+        "a": 2,
+        "e": "1 bo‘lak = 30°."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak gipotenuzasi 16 cm, bir burchagi 30°. Uning qarshisidagi katet necha cm?",
+        "o": [
+          "8 cm",
+          "16 cm",
+          "32 cm",
+          "5,333333 cm"
+        ],
+        "a": 0,
+        "e": "16 ÷ 2."
+      }
+    ],
+    "6": [
+      {
+        "q": "Kesma o‘rta perpendikulyari kesma bilan qanday burchak hosil qiladi?",
+        "o": [
+          "60°",
+          "180°",
+          "45°",
+          "90°"
+        ],
+        "a": 3,
+        "e": "Perpendikulyar — 90°."
+      },
+      {
+        "q": "Yasashda chizg‘ich nima uchun ishlatiladi?",
+        "o": [
+          "Burchak o‘lchash uchun",
+          "Faqat chiziq chizish uchun",
+          "Yoy chizish uchun",
+          "Uzunlikni o‘lchash uchun"
+        ],
+        "a": 1,
+        "e": "O‘lchov ishlatilmaydi."
+      },
+      {
+        "q": "Yoylar radiusi kesma yarmidan kichik bo‘lsa nima bo‘ladi?",
+        "o": [
+          "O‘rta nuqta topiladi",
+          "Yoylar kesishmaydi",
+          "Bissektrisa hosil bo‘ladi",
+          "Uchburchak yasaladi"
+        ],
+        "a": 1,
+        "e": "Radius yarmidan katta bo‘lishi kerak."
+      },
+      {
+        "q": "Bissektrisa 120° li burchakni qanday ikki burchakka bo‘ladi?",
+        "o": [
+          "60° va 120°",
+          "30° va 90°",
+          "120° va 120°",
+          "60° va 60°"
+        ],
+        "a": 3,
+        "e": "120° ÷ 2 = 60°."
+      },
+      {
+        "q": "AB kesma o‘rta perpendikulyaridagi nuqta A dan 7 cm uzoqlikda. U B dan necha cm uzoqlikda?",
+        "o": [
+          "7 cm",
+          "3,5 cm",
+          "8 cm",
+          "14 cm"
+        ],
+        "a": 0,
+        "e": "O‘rta perpendikulyar nuqtasi uchlardan teng uzoq."
+      },
+      {
+        "q": "2, 3 va 6 cm tomonli uchburchakni yasab bo‘ladimi?",
+        "o": [
+          "Ha, 2 + 3 > 6",
+          "Faqat to‘g‘ri burchakli bo‘lsa",
+          "Yo‘q, 2 + 3 < 6",
+          "Aniqlab bo‘lmaydi"
+        ],
+        "a": 2,
+        "e": "Uchburchak tengsizligi."
+      },
+      {
+        "q": "10 cm kesmani teng ikkiga bo‘lish uchun yoylar radiusi kamida necha cm dan katta bo‘lishi kerak?",
+        "o": [
+          "20 cm",
+          "2,5 cm",
+          "5 cm",
+          "10 cm"
+        ],
+        "a": 2,
+        "e": "Radius kesma yarmidan katta bo‘lishi kerak."
+      },
+      {
+        "q": "12 cm kesma o‘rta perpendikulyar bilan bo‘linganda har bir bo‘lak necha cm?",
+        "o": [
+          "6 cm",
+          "4 cm",
+          "10 cm",
+          "12 cm"
+        ],
+        "a": 0,
+        "e": "12 ÷ 2."
+      },
+      {
+        "q": "Bissektrisa 112° li burchakni qanday ikki burchakka bo‘ladi?",
+        "o": [
+          "112° va 112°",
+          "28° va 84°",
+          "68° va 112°",
+          "56° va 56°"
+        ],
+        "a": 3,
+        "e": "112° ÷ 2 = 56°."
+      },
+      {
+        "q": "AB kesma o‘rta perpendikulyaridagi nuqta A dan 8 cm uzoqlikda. U B dan necha cm uzoqlikda?",
+        "o": [
+          "9 cm",
+          "8 cm",
+          "4 cm",
+          "16 cm"
+        ],
+        "a": 1,
+        "e": "O‘rta perpendikulyar nuqtasi uchlardan teng uzoq."
+      }
+    ]
+  }
+}

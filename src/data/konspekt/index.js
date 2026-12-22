@@ -136,6 +136,9 @@ export const konspektCourses = {
   'algebra-8': { key: 'algebra-8-konspekt', dir: 'algebra-8', grade: '8', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Ratsional ifodalar, ildizlar, tengsizliklar, modul, kvadrat tenglamalar va statistika', midterm: 4,
     ru: { title: 'Алгебра', period: 'Рациональные выражения, корни, неравенства, модуль, квадратные уравнения и статистика' },
     en: { title: 'Algebra', period: 'Rational Expressions, Roots, Inequalities, Absolute Value, Quadratic Equations and Statistics' } },
+  'geometriya-7': { key: 'geometriya-7-konspekt', dir: 'geometriya-7', grade: '7', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Nuqta va chiziqlar, burchaklar, uchburchaklar, parallel chiziqlar va yasashlar', midterm: 3,
+    ru: { title: 'Геометрия', period: 'Точки и прямые, углы, треугольники, параллельные прямые и построения' },
+    en: { title: 'Geometry', period: 'Points and Lines, Angles, Triangles, Parallel Lines and Constructions' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
