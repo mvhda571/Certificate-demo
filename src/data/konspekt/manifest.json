@@ -997,6 +997,233 @@
     }
    ]
   },
+  "biologiya-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Biologiya — hayot haqidagi fan",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Sistematika: organizmlar tasnifi",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Bakteriyalar, protoktistalar, zamburug‘lar",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 10
+    },
+    {
+     "id": 4,
+     "title": "O‘simliklar xilma-xilligi. Sporali o‘simliklar",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 9
+    },
+    {
+     "id": 5,
+     "title": "Urug‘li o‘simliklar",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 9
+    },
+    {
+     "id": 6,
+     "title": "Umurtqasiz hayvonlar",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 9
+    },
+    {
+     "id": 7,
+     "title": "Baliqlar, amfibiyalar, reptiliyalar",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 10
+    },
+    {
+     "id": 8,
+     "title": "Qushlar va sutemizuvchilar",
+     "section": "I bob. Tirik organizmlarning xilma-xilligi",
+     "cards": 10
+    },
+    {
+     "id": 9,
+     "title": "Hujayra — tuzilish birligi",
+     "section": "II bob. Molekula va hujayra",
+     "cards": 10
+    },
+    {
+     "id": 10,
+     "title": "O‘simlik to‘qimalari",
+     "section": "II bob. Molekula va hujayra",
+     "cards": 10
+    },
+    {
+     "id": 11,
+     "title": "Odam va hayvon to‘qimalari",
+     "section": "II bob. Molekula va hujayra",
+     "cards": 9
+    },
+    {
+     "id": 12,
+     "title": "Ildiz",
+     "section": "III bob. Organ va organlar sistemasi",
+     "cards": 9
+    },
+    {
+     "id": 13,
+     "title": "Novda",
+     "section": "III bob. Organ va organlar sistemasi",
+     "cards": 9
+    },
+    {
+     "id": 14,
+     "title": "Gul",
+     "section": "III bob. Organ va organlar sistemasi",
+     "cards": 9
+    },
+    {
+     "id": 15,
+     "title": "Meva",
+     "section": "III bob. Organ va organlar sistemasi",
+     "cards": 9
+    },
+    {
+     "id": 16,
+     "title": "Odam va hayvon organlar sistemasi",
+     "section": "III bob. Organ va organlar sistemasi",
+     "cards": 9
+    },
+    {
+     "id": 17,
+     "title": "Neyron va refleks",
+     "section": "IV bob. Koordinatsiya va o‘z-o‘zini boshqarish",
+     "cards": 8
+    },
+    {
+     "id": 18,
+     "title": "Hayvonlarning nerv sistemasi",
+     "section": "IV bob. Koordinatsiya va o‘z-o‘zini boshqarish",
+     "cards": 9
+    },
+    {
+     "id": 19,
+     "title": "Oziqlanish turlari. O‘simliklarning oziqlanishi",
+     "section": "V bob. Oziqlanish",
+     "cards": 9
+    },
+    {
+     "id": 20,
+     "title": "Hayvonlarning oziqlanishi va hazm sistemasi",
+     "section": "V bob. Oziqlanish",
+     "cards": 9
+    },
+    {
+     "id": 21,
+     "title": "Odamning ovqat hazm qilish sistemasi",
+     "section": "V bob. Oziqlanish",
+     "cards": 9
+    },
+    {
+     "id": 22,
+     "title": "O‘simliklarning nafas olishi",
+     "section": "VI bob. Nafas olish",
+     "cards": 9
+    },
+    {
+     "id": 23,
+     "title": "Odam va hayvonlarning nafas olishi",
+     "section": "VI bob. Nafas olish",
+     "cards": 9
+    },
+    {
+     "id": 24,
+     "title": "O‘simliklarda moddalar transporti",
+     "section": "VII bob. Moddalar transporti",
+     "cards": 9
+    },
+    {
+     "id": 25,
+     "title": "Umurtqasizlarning qon aylanish sistemasi",
+     "section": "VII bob. Moddalar transporti",
+     "cards": 9
+    },
+    {
+     "id": 26,
+     "title": "Umurtqalilarning qon aylanish sistemasi",
+     "section": "VII bob. Moddalar transporti",
+     "cards": 9
+    },
+    {
+     "id": 27,
+     "title": "Ayirish. O‘simliklarda ayirish",
+     "section": "VIII bob. Ayirish",
+     "cards": 9
+    },
+    {
+     "id": 28,
+     "title": "Odam va hayvonlarning ayirishi",
+     "section": "VIII bob. Ayirish",
+     "cards": 9
+    },
+    {
+     "id": 29,
+     "title": "Taksis, tropizm, nastiya",
+     "section": "IX bob. Harakatlanish",
+     "cards": 9
+    },
+    {
+     "id": 30,
+     "title": "Umurtqasizlarning harakatlanish organlari",
+     "section": "IX bob. Harakatlanish",
+     "cards": 9
+    },
+    {
+     "id": 31,
+     "title": "Umurtqalilarning tayanch-harakat sistemasi",
+     "section": "IX bob. Harakatlanish",
+     "cards": 9
+    },
+    {
+     "id": 32,
+     "title": "Organizmlarning ko‘payishi",
+     "section": "X bob. Ko‘payish, o‘sish va rivojlanish",
+     "cards": 9
+    },
+    {
+     "id": 33,
+     "title": "O‘simliklarning individual rivojlanishi",
+     "section": "X bob. Ko‘payish, o‘sish va rivojlanish",
+     "cards": 9
+    },
+    {
+     "id": 34,
+     "title": "Hayvonlarning ko‘payishi",
+     "section": "X bob. Ko‘payish, o‘sish va rivojlanish",
+     "cards": 9
+    },
+    {
+     "id": 35,
+     "title": "Hayvonlarning individual rivojlanishi",
+     "section": "X bob. Ko‘payish, o‘sish va rivojlanish",
+     "cards": 9
+    },
+    {
+     "id": 36,
+     "title": "Tur va populyatsiya. Muhit omillari",
+     "section": "XI bob. Tur, populyatsiya, ekosistema, biosfera",
+     "cards": 9
+    },
+    {
+     "id": 37,
+     "title": "Ekosistema va biosfera",
+     "section": "XI bob. Tur, populyatsiya, ekosistema, biosfera",
+     "cards": 9
+    }
+   ]
+  },
   "fizika-10": {
    "langs": [],
    "topics": [

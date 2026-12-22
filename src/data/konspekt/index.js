@@ -111,6 +111,9 @@ export const konspektCourses = {
   'biologiya-6': { key: 'biologiya-6', dir: 'biologiya-6', grade: '6', subject: 'biologiya', title: 'Biologiya', period: 'O‘simliklar: organlar, fotosintez, ko‘payish, sistematika va oilalar', midterm: 6,
     ru: { title: 'Биология', period: 'Растения: органы, фотосинтез, размножение, систематика и семейства' },
     en: { title: 'Biology', period: 'Plants: Organs, Photosynthesis, Reproduction, Classification and Families' } },
+  'biologiya-7': { key: 'biologiya-7', dir: 'biologiya-7', grade: '7', subject: 'biologiya', title: 'Biologiya', period: 'Tirik organizmlar xilma-xilligi, tuzilishi va hayotiy jarayonlari', midterm: 18,
+    ru: { title: 'Биология', period: 'Разнообразие, строение и жизненные процессы живых организмов' },
+    en: { title: 'Biology', period: 'Diversity, Structure and Life Processes of Living Organisms' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

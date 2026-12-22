@@ -1,0 +1,1420 @@
+{
+  "1": [
+    [
+      "Biologiya so‘zi",
+      "bios — hayot, logos — ta’limot."
+    ],
+    [
+      "Biosfera",
+      "Yerning tirik organizmlar yashaydigan qobig‘i."
+    ],
+    [
+      "Biosferaning yuqori chegarasi",
+      "Ozon qatlami: ultrabinafsha nurlarni to‘sadi."
+    ],
+    [
+      "Biologiya sohalari",
+      "Anatomiya, genetika, mikrobiologiya, ekologiya va boshqalar — 70 ga yaqin."
+    ],
+    [
+      "Kuzatish va tajriba",
+      "Kuzatish — aralashmasdan qayd etish; tajriba — maxsus sharoitda sinash."
+    ],
+    [
+      "Modellashtirish",
+      "Namuna orqali o‘rganish: globus — Yer modeli."
+    ],
+    [
+      "Mikroskop kattalashtirishi",
+      "Okulyar × obyektiv: 10 × 40 = 400 marta."
+    ],
+    [
+      "Xato: bitta tajriba yetarli",
+      "Natija qayta tekshirilib tasdiqlansagina ilmiy dalil bo‘ladi."
+    ]
+  ],
+  "2": [
+    [
+      "Sistematika",
+      "Organizmlarni qarindoshligiga qarab guruhlaydi; guruhlar — taksonlar."
+    ],
+    [
+      "Turlar soni",
+      "~8 mln tur taxmin qilinadi, ~2 mln tasi o‘rganilgan."
+    ],
+    [
+      "O‘simlik taksonlari",
+      "Tur → turkum → oila → tartib → sinf → bo‘lim."
+    ],
+    [
+      "Hayvon taksonlari",
+      "Tur → urug‘ → oila → turkum → sinf → tip."
+    ],
+    [
+      "Binar nomenklatura",
+      "Karl Linney: qo‘sh nom, lotincha oldin turkum, keyin tur."
+    ],
+    [
+      "Prokariotlar",
+      "Yadrosiz organizmlar: bakteriyalar."
+    ],
+    [
+      "Eukariotlar",
+      "Yadroli: protoktistalar, zamburug‘lar, o‘simliklar, hayvonlar."
+    ],
+    [
+      "Kit va akula",
+      "Kit — o‘pkali, 4 kamerali yurakli, issiqqonli sutemizuvchi; akula — baliq."
+    ],
+    [
+      "Xato: «turkum» bir xil daraja",
+      "O‘simlikda turkum oiladan kichik, hayvonda oiladan katta."
+    ]
+  ],
+  "3": [
+    [
+      "Bakteriya shakllari",
+      "Kokk — shar, batsilla — tayoqcha, spirilla — spiral, vibrion — vergul."
+    ],
+    [
+      "Avtotrof bakteriya",
+      "Sianobakteriya."
+    ],
+    [
+      "Geterotrof bakteriyalar",
+      "Chirituvchi, achituvchi, tugunak, parazit."
+    ],
+    [
+      "Oddiy amyoba",
+      "Soxta oyoq bilan harakat qiladi, geterotrof."
+    ],
+    [
+      "Yashil evglena",
+      "Xivchinli; yorug‘da avtotrof, qorong‘ida tayyor modda bilan oziqlanadi."
+    ],
+    [
+      "Tufelka infuzoriyasi",
+      "Kiprikchalar bilan harakat qiladi, geterotrof."
+    ],
+    [
+      "Suvo‘t tanasi",
+      "Tallom; fotosintez organoidi — xromatofor."
+    ],
+    [
+      "Zamburug‘ tanasi",
+      "Mitseliy gifa iplaridan; mevatanasi (oyoqcha + qalpoqcha) spora beradi."
+    ],
+    [
+      "Achitqi",
+      "Bir hujayrali zamburug‘: xamirda CO₂ chiqaradi."
+    ],
+    [
+      "Xato: hamma bakteriya zararli",
+      "Ko‘pi foydali: tuproq hosil qiladi, qatiq, pishloq tayyorlashda ishlaydi."
+    ]
+  ],
+  "4": [
+    [
+      "O‘simlik belgilari",
+      "Ko‘p hujayrali, avtotrof, eukariot."
+    ],
+    [
+      "Parazit o‘simliklar",
+      "Zarpechak, shumg‘iya, raffleziya."
+    ],
+    [
+      "Hayotiy shakllar",
+      "Daraxt, buta (bir nechta poya, 2–3 m), yarimbuta, o‘t."
+    ],
+    [
+      "O‘tlar umri",
+      "Bir yillik (bug‘doy), ikki yillik (sabzi, karam), ko‘p yillik (sebarga)."
+    ],
+    [
+      "Yo‘sinlar",
+      "Ildiz yo‘q — rizoid; o‘tkazuvchi to‘qima yo‘q. Funariya 1–3 cm."
+    ],
+    [
+      "Qirqquloq va qirqbo‘g‘imlar",
+      "Ildizi va o‘tkazuvchi to‘qimasi bor: zuhrasoch, dala qirqbo‘g‘imi."
+    ],
+    [
+      "Sporangiy",
+      "Sporalar yetiladigan joy."
+    ],
+    [
+      "Dala qirqbo‘g‘imi",
+      "Dorivor: qaynatmasi siydik haydovchi."
+    ],
+    [
+      "Xato: rizoid — ildiz",
+      "Rizoid — tuproqqa biriktiruvchi oddiy ipchalar."
+    ]
+  ],
+  "5": [
+    [
+      "Spora va urug‘",
+      "Urug‘da zaxira oziq va himoya po‘sti bor, sporada yo‘q."
+    ],
+    [
+      "Ochiq urug‘lilar",
+      "Urug‘ qubba tangachasida ochiq; suvni traxeidlar o‘tkazadi."
+    ],
+    [
+      "Yopiq urug‘lilar",
+      "Urug‘ meva ichida; o‘tkazuvchi naylar; 300 000 dan ortiq tur."
+    ],
+    [
+      "Ikki urug‘pallali",
+      "O‘q ildiz, patsimon tomir, gul qismlari 4–5 tadan, kambiyli poya."
+    ],
+    [
+      "Bir urug‘pallali",
+      "Popuk ildiz, parallel tomir, gul qismlari 3 tadan, asosan kambiysiz."
+    ],
+    [
+      "Ikki pallali oilalar",
+      "Ra’nodoshlar, karamdoshlar, ituzumdoshlar, burchoqdoshlar, murakkabguldoshlar."
+    ],
+    [
+      "Bir pallali oilalar",
+      "Loladoshlar, piyozdoshlar, bug‘doydoshlar."
+    ],
+    [
+      "Fitonsid",
+      "Qarag‘ay chiqaradi, bakteriyalarni nobud qiladi."
+    ],
+    [
+      "Xato: qubba — meva",
+      "Ochiq urug‘lilarda meva bo‘lmaydi."
+    ]
+  ],
+  "6": [
+    [
+      "Knidariyalar",
+      "Radial simmetriya, 2 qavat: gidra, meduza, aktiniya."
+    ],
+    [
+      "Yassi chuvalchanglar",
+      "3 qavat, ikki tomonlama simmetriya: planariya, jigar qurti."
+    ],
+    [
+      "To‘garak chuvalchanglar",
+      "Duksimon tana: odam askaridasi."
+    ],
+    [
+      "Halqali chuvalchanglar",
+      "Halqalardan iborat: nereida, yomg‘ir chuvalchangi, zuluk."
+    ],
+    [
+      "Bo‘g‘imoyoqlilar",
+      "Xitin qoplam, bo‘g‘imli oyoq: qisqichbaqa, o‘rgimchak, hasharot."
+    ],
+    [
+      "Yurish oyoqlari",
+      "Qisqichbaqa 5, o‘rgimchak 4, hasharot 3 juft."
+    ],
+    [
+      "Murtak qatlamlari",
+      "Ektoderma — tashqi, entoderma — ichki, mezoderma — o‘rta."
+    ],
+    [
+      "Asosiy va oraliq xo‘jayin",
+      "Voyaga yetgan parazit — asosiy, lichinkasi — oraliq xo‘jayinda."
+    ],
+    [
+      "Fanlar",
+      "Araxnologiya — o‘rgimchaklar, entomologiya — hasharotlar."
+    ]
+  ],
+  "7": [
+    [
+      "Xordalilar",
+      "Ichki skelet — xorda yoki umurtqa bor."
+    ],
+    [
+      "Xordalilar kenja tiplari",
+      "Boshskeletsizlar (lansetnik), lichinkaxordalilar (assidiya), umurtqalilar."
+    ],
+    [
+      "Baliqlar",
+      "Suvda; teri tangachali, shilimshiq; suzgich bilan harakat."
+    ],
+    [
+      "Amfibiyalar",
+      "Suv va quruqlik; teri yalang‘och, nam: baqa, triton, salamandra."
+    ],
+    [
+      "Reptiliyalar",
+      "Quruqlik; muguz tangachali quruq teri: kaltakesak, ilon, toshbaqa, timsoh."
+    ],
+    [
+      "Baliq suzgichlari",
+      "Juft — ko‘krak, qorin; toq — orqa, dum, anal."
+    ],
+    [
+      "Tog‘ayli va suyakli baliqlar",
+      "Tog‘ayli — akula, skat; suyakli — losos, zog‘ora."
+    ],
+    [
+      "Ixtiologiya va gerpetologiya",
+      "Baliqlar / amfibiya va reptiliyalar fani."
+    ],
+    [
+      "Baqa va qurbaqa",
+      "Qurbaqa terisi quruqroq, dag‘al, orqa oyog‘i kalta, qurg‘oqchilikka chidamli."
+    ],
+    [
+      "Baliq yoshi",
+      "Tangachadagi yillik halqalardan bilinadi."
+    ]
+  ],
+  "8": [
+    [
+      "Qushlar belgilari",
+      "Issiqqonli, oldingi oyoq — qanot, tishsiz tumshuq."
+    ],
+    [
+      "Pat turlari",
+      "Qoqish (qanot), boshqarish (dum), qoplag‘ich, momiq pat va par."
+    ],
+    [
+      "Quymich bezi",
+      "Dum asosida; moyi patni suvdan himoya qiladi."
+    ],
+    [
+      "Sutemizuvchilar belgilari",
+      "Yungli, bolasini sut bilan boqadi, oyog‘i tana ostida."
+    ],
+    [
+      "Tuxum qo‘yuvchilar",
+      "O‘rdakburun, yexidna: tuxum qo‘yadi, sut beradi."
+    ],
+    [
+      "Xaltalilar",
+      "Kenguru, koala: bola xaltada o‘sadi."
+    ],
+    [
+      "Yo‘ldoshlilar",
+      "Bola bachadonda to‘liq rivojlanadi."
+    ],
+    [
+      "Exolokatsiya",
+      "Ko‘rshapalak tovush chiqarib, aks-sadosini eshitadi."
+    ],
+    [
+      "Ornitologiya va teriologiya",
+      "Qushlar / sutemizuvchilar fani."
+    ],
+    [
+      "Xato: ko‘rshapalak — qush",
+      "Ko‘rshapalak va kit — sutemizuvchi."
+    ]
+  ],
+  "9": [
+    [
+      "Asosiy elementlar",
+      "Uglerod, vodorod, kislorod, azot — 98% dan ortiq."
+    ],
+    [
+      "Organik moddalar",
+      "Uglevod, oqsil, yog‘, nuklein kislota."
+    ],
+    [
+      "Moddalar vazifasi",
+      "Uglevod — energiya, oqsil — qurilish va ferment, yog‘ — zaxira, DNK — irsiy axborot."
+    ],
+    [
+      "Element yetishmasa",
+      "Yod — buqoq, kalsiy — suyak va tish zaif, magniy — fotosintez susayadi."
+    ],
+    [
+      "Ribosoma",
+      "Oqsil sintezi."
+    ],
+    [
+      "Mitoxondriya",
+      "Energiya beradi."
+    ],
+    [
+      "Lizosoma va Golji",
+      "Lizosoma — oziqni parchalaydi; Golji — moddalarni to‘playdi."
+    ],
+    [
+      "Fagotsitoz va pinotsitoz",
+      "Qattiq zarrani yutish / suyuq tomchini yutish."
+    ],
+    [
+      "Somatik hujayra va gameta",
+      "Tana hujayrasi / jinsiy hujayra."
+    ],
+    [
+      "Xato: hayvon hujayrasida devor bor",
+      "Faqat membrana; devor — o‘simlik, zamburug‘, bakteriyada."
+    ]
+  ],
+  "10": [
+    [
+      "Gistologiya",
+      "To‘qimalar haqidagi fan."
+    ],
+    [
+      "Meristema",
+      "Hosil qiluvchi to‘qima: bo‘linish va o‘sish (o‘sish konusi, kambiy)."
+    ],
+    [
+      "Qoplovchi to‘qima",
+      "Himoya: epiderma, periderma, po‘stloq."
+    ],
+    [
+      "Ksilema",
+      "Suv va mineralni pastdan yuqoriga tashiydi."
+    ],
+    [
+      "Floema",
+      "Organik moddani bargdan boshqa organlarga tashiydi."
+    ],
+    [
+      "Mexanik to‘qima",
+      "Kollenxima (tirik), sklerenxima (o‘lik)."
+    ],
+    [
+      "Ajratuvchi to‘qima",
+      "Efir moyi, nektar, smola chiqaradi."
+    ],
+    [
+      "Og‘izcha va yasmiqcha",
+      "Bargda / poyada gaz almashinuvi."
+    ],
+    [
+      "Sklereid",
+      "O‘lik, qalin devorli hujayralar: o‘rik danagi."
+    ],
+    [
+      "Aerenxima",
+      "Suv o‘simliklaridagi havo to‘plovchi to‘qima."
+    ]
+  ],
+  "11": [
+    [
+      "To‘rt to‘qima",
+      "Epiteliy, biriktiruvchi, muskul, nerv."
+    ],
+    [
+      "Epiteliy",
+      "Hujayralar zich, oraliq modda kam: teri, ichak ichi, bezlar."
+    ],
+    [
+      "Biriktiruvchi to‘qima",
+      "Oraliq modda ko‘p: suyak, tog‘ay, qon, limfa, yog‘."
+    ],
+    [
+      "Muskul turlari",
+      "Silliq (ichki organ), skelet (harakat), yurak."
+    ],
+    [
+      "Neyron",
+      "Tana + uzun akson + kalta dendritlar."
+    ],
+    [
+      "Neyrogliya",
+      "Neyronni oziqlantiradi va himoya qiladi."
+    ],
+    [
+      "Qon tarkibi",
+      "Plazma + eritrotsit, leykotsit, trombotsit."
+    ],
+    [
+      "Yog‘ to‘qimasi",
+      "Tyulen va kitni sovuq va zarbadan saqlaydi."
+    ],
+    [
+      "Xato: qon to‘qima emas",
+      "Qon — biriktiruvchi to‘qima: plazmasi ko‘p."
+    ]
+  ],
+  "12": [
+    [
+      "Organlar",
+      "Vegetativ — ildiz, novda; generativ — gul, meva."
+    ],
+    [
+      "Ildiz vazifalari",
+      "Mustahkamlash, suv va mineral so‘rish, zaxira, vegetativ ko‘payish."
+    ],
+    [
+      "Ildiz turlari",
+      "Asosiy (murtakdan), qo‘shimcha (poya, bargdan), yon (boshqa ildizdan)."
+    ],
+    [
+      "O‘q va popuk ildiz",
+      "O‘q — ikki pallalilarda, popuk — bir pallalilarda."
+    ],
+    [
+      "Ildizmeva",
+      "Asosiy ildizdan: sabzi, turp, lavlagi, sholg‘om."
+    ],
+    [
+      "Ildiztugunak",
+      "Yon yoki qo‘shimcha ildizdan: batat, kartoshkagul."
+    ],
+    [
+      "Maxsus ildizlar",
+      "Tayanch (banyan), havo (orxideya), so‘rg‘ich (zarpechak, shumg‘iya)."
+    ],
+    [
+      "Chilpish",
+      "Ildiz uchi chilpilsa, yon ildizlar ko‘payadi, hosil ortadi."
+    ],
+    [
+      "Xato: kartoshka — ildiz",
+      "Kartoshka — novda, batat — ildiz."
+    ]
+  ],
+  "13": [
+    [
+      "Novda tarkibi",
+      "Poya + barg + kurtak."
+    ],
+    [
+      "Poya turlari",
+      "Tik (olma), ilashuvchi (tok, bodring), o‘rmalovchi (qulupnay), o‘raluvchi."
+    ],
+    [
+      "Kurtak",
+      "Boshlang‘ich novda: uchki va yon, vegetativ va generativ."
+    ],
+    [
+      "Barg vazifalari",
+      "Fotosintez, transpiratsiya, gaz almashinuvi."
+    ],
+    [
+      "Oddiy va murakkab barg",
+      "Oddiy — olma, tok; murakkab — atirgul, loviya, yeryong‘oq."
+    ],
+    [
+      "Barg joylashuvi",
+      "Navbat bilan (olma), qarama-qarshi (rayhon), halqasimon (sambitgul)."
+    ],
+    [
+      "O‘zgargan novdalar",
+      "Tugunak (kartoshka), piyozbosh (piyoz, lola), ildizpoya (yalpiz, ajriq), gajak (tok, qovoq)."
+    ],
+    [
+      "Kartoshka — novda",
+      "Ko‘zchalarida kurtak bor, yorug‘da yashillanadi."
+    ],
+    [
+      "Xato: kaktus tikani — novda",
+      "Kaktus tikani — o‘zgargan barg."
+    ]
+  ],
+  "14": [
+    [
+      "Gul",
+      "Shakli o‘zgargan novda, yopiq urug‘lilarning generativ organi."
+    ],
+    [
+      "Gul qismlari",
+      "Gulband, gulo‘rin, gulkosa, gultoj, changchi, urug‘chi."
+    ],
+    [
+      "Urug‘chi",
+      "Tumshuqcha + ustuncha + tuguncha (ichida urug‘kurtak)."
+    ],
+    [
+      "Gulqo‘rg‘on",
+      "Oddiy (lola), murakkab — kosa va toj (olma), yo‘qolgan (tol, terak)."
+    ],
+    [
+      "Bir va ikki uyli",
+      "Bir uyli — makkajo‘xori, bodring; ikki uyli — tol, terak, pista."
+    ],
+    [
+      "Formula harflari",
+      "Gk — gulkosa, Gt — gultoj, Ch — changchi, U — urug‘chi, Og — oddiy gulqo‘rg‘on."
+    ],
+    [
+      "Olma guli formulasi",
+      "Gk₅ Gt₅ Ch∞ U₁."
+    ],
+    [
+      "To‘pgullar",
+      "Shingil — karam, qalqoncha — olma, so‘ta — makkajo‘xori, murakkab soyabon — sabzi."
+    ],
+    [
+      "Xato: kungaboqar — bitta gul",
+      "Bu yuzlab mayda gulli savatcha."
+    ]
+  ],
+  "15": [
+    [
+      "Meva va urug‘",
+      "Tuguncha → meva, urug‘kurtak → urug‘."
+    ],
+    [
+      "Danakli meva",
+      "Ho‘l, bir urug‘li: shaftoli, gilos."
+    ],
+    [
+      "Rezavor meva",
+      "Ho‘l, ko‘p urug‘li: tok, pomidor, ituzum."
+    ],
+    [
+      "Qovoq meva",
+      "Qovun, tarvuz, bodring."
+    ],
+    [
+      "Chatnaydigan quruq mevalar",
+      "Dukkak (mosh), qo‘zoq (karam), ko‘sak (g‘o‘za, lola)."
+    ],
+    [
+      "Chatnamaydigan quruq mevalar",
+      "Don (bug‘doy), pista meva (sachratqi, maxsar), yong‘oq meva."
+    ],
+    [
+      "Meva tarqalishi",
+      "Shamol (qayrag‘och), hayvon (qo‘ytikan), suv (nilufar), o‘zi chatnab."
+    ],
+    [
+      "Velkro",
+      "Qo‘ytikan ilmoqchalaridan olingan g‘oya."
+    ],
+    [
+      "Dukkak va qo‘zoq",
+      "Dukkakda to‘siq yo‘q, qo‘zoqda bor."
+    ]
+  ],
+  "16": [
+    [
+      "Tuzilish zanjiri",
+      "Molekula → hujayra → to‘qima → organ → organlar sistemasi → organizm."
+    ],
+    [
+      "Nafas olish sistemasi",
+      "Burun, traxeya, bronx, o‘pka."
+    ],
+    [
+      "Hazm sistemasi",
+      "Og‘iz, oshqozon, ichak, jigar."
+    ],
+    [
+      "Ayirish sistemasi",
+      "Buyrak, qovuq."
+    ],
+    [
+      "Nerv va endokrin",
+      "Nerv — tez boshqarish; endokrin — gormon bilan boshqarish."
+    ],
+    [
+      "Immun sistema",
+      "Taloq, limfa tuguni, ayrisimon bez."
+    ],
+    [
+      "Jinsiy sistema",
+      "Urug‘don, tuxumdon."
+    ],
+    [
+      "Yugurganda",
+      "Muskul, nafas, qon aylanish va teri birga ishlaydi."
+    ],
+    [
+      "Xato: taloq — hazm organi",
+      "Taloq immun sistemaga kiradi."
+    ]
+  ],
+  "17": [
+    [
+      "Neyron turlari",
+      "Sezuvchi (organdan markazga), oraliq, harakatlantiruvchi (markazdan organga)."
+    ],
+    [
+      "Markaziy va periferik",
+      "Markaziy — bosh va orqa miya; periferik — nervlar va tugunlar."
+    ],
+    [
+      "Refleks",
+      "Markaziy nerv sistemasi ishtirokidagi javob reaksiyasi."
+    ],
+    [
+      "Refleks yoyi",
+      "Retseptor → sezuvchi nerv → nerv markazi → harakatlantiruvchi nerv → ishchi organ."
+    ],
+    [
+      "Shartsiz refleks",
+      "Tug‘ma, umr bo‘yi: so‘lak ajralishi, qorachiq torayishi."
+    ],
+    [
+      "Shartli refleks",
+      "Orttiriladi, takrorlanmasa yo‘qoladi; markazi — bosh miya po‘stlog‘i."
+    ],
+    [
+      "Instinkt",
+      "Murakkab tug‘ma xatti-harakat: uya qurish, bolasiga g‘amxo‘rlik."
+    ],
+    [
+      "Xato: shartli refleks nasldan o‘tadi",
+      "Har kim uni o‘zi hosil qiladi."
+    ]
+  ],
+  "18": [
+    [
+      "To‘rsimon (diffuz)",
+      "Bo‘shliqichlilarda: nerv hujayralari tarqoq."
+    ],
+    [
+      "Narvonsimon",
+      "Yassi va to‘garak chuvalchanglarda: stvollar ko‘ndalang tutashgan."
+    ],
+    [
+      "Zanjirsimon",
+      "Halqali chuvalchang, bo‘g‘imoyoqlilar: har segmentda bir juft tugun."
+    ],
+    [
+      "Naysimon",
+      "Xordalilarda: bosh va orqa miya."
+    ],
+    [
+      "Bosh miya bo‘limlari",
+      "Oldingi, oraliq, o‘rta, uzunchoq miya, miyacha."
+    ],
+    [
+      "Miyacha",
+      "Harakatni boshqaradi: baqada kuchsiz, qush va sutemizuvchida kuchli."
+    ],
+    [
+      "Sutemizuvchi miyasi",
+      "Oldingi miya yarimsharlari po‘stlog‘i eng rivojlangan."
+    ],
+    [
+      "Gidra",
+      "Bir joyiga tegilsa, butun tanasi qisqaradi."
+    ],
+    [
+      "Xato: hasharotda naysimon",
+      "Hasharotda zanjirsimon tip."
+    ]
+  ],
+  "19": [
+    [
+      "Avtotrof va geterotrof",
+      "Anorganikdan organik modda yasaydi / tayyorini oladi."
+    ],
+    [
+      "Golozoy oziqlanish",
+      "Yutib ichida hazm qiladi: hayvon, odam."
+    ],
+    [
+      "Saprofit",
+      "Tashqarida parchalab so‘radi: zamburug‘, bakteriya."
+    ],
+    [
+      "Parazit",
+      "Xo‘jayin hisobiga yashaydi."
+    ],
+    [
+      "O‘simlik oziqlanishi",
+      "Ildizdan — mineral, bargdan — fotosintez."
+    ],
+    [
+      "Azot yetishmasa",
+      "Barg maydalashadi, sarg‘ayadi, o‘sish sekinlashadi."
+    ],
+    [
+      "Fosfor yetishmasa",
+      "Barg to‘q qizil, meva kech pishadi."
+    ],
+    [
+      "Kalsiy yetishmasa",
+      "Ildiz chiriydi, barg cheti qorayadi."
+    ],
+    [
+      "O‘g‘it vaqti",
+      "Bahorda azotli, yozning ikkinchi yarmida fosforli va kaliyli."
+    ]
+  ],
+  "20": [
+    [
+      "Oziq turiga ko‘ra",
+      "O‘txo‘r, yirtqich, hammaxo‘r, parazit."
+    ],
+    [
+      "Gidra hazmi",
+      "Tana bo‘shlig‘i; qoldiq og‘izdan chiqadi."
+    ],
+    [
+      "Yassi chuvalchang",
+      "Uchi berk, shoxlangan ichak."
+    ],
+    [
+      "To‘garak chuvalchang",
+      "Orqa ichak va anal teshik birinchi marta paydo bo‘lgan."
+    ],
+    [
+      "Halqali chuvalchang",
+      "Jig‘ildon, oshqozon, burmali ichak."
+    ],
+    [
+      "Kloaka",
+      "Baqa, reptiliya, qushda ichak oxiri."
+    ],
+    [
+      "Qush oshqozoni",
+      "Bezli va muskulli; tishi yo‘q, ichagi qisqa."
+    ],
+    [
+      "O‘rgimchak",
+      "O‘ljani tashqarida hazm qiladi."
+    ],
+    [
+      "Xato: tasmasimon chuvalchang og‘zi bilan yeydi",
+      "Hazm sistemasi yo‘q, tana yuzasi bilan so‘radi."
+    ]
+  ],
+  "21": [
+    [
+      "Hazm yo‘li",
+      "Og‘iz → halqum → qizilo‘ngach → oshqozon → ingichka ichak → yo‘g‘on ichak → to‘g‘ri ichak."
+    ],
+    [
+      "Parchalash turlari",
+      "Mexanik — tish, oshqozon muskuli; kimyoviy — fermentlar."
+    ],
+    [
+      "Og‘iz",
+      "So‘lak kraxmalni parchalay boshlaydi."
+    ],
+    [
+      "Ingichka ichak",
+      "Oshqozonosti bezi shirasi va o‘t; oziq qonga so‘riladi."
+    ],
+    [
+      "Yo‘g‘on ichak",
+      "Suv so‘riladi."
+    ],
+    [
+      "Jigar",
+      "O‘t ishlab chiqaradi, zaharlarni tozalaydi; o‘t — o‘t pufagida."
+    ],
+    [
+      "Doimiy tishlar",
+      "32: 8 kurak, 4 qoziq, 8 kichik oziq, 12 katta oziq."
+    ],
+    [
+      "Sut tishlari",
+      "20 ta, 6 oylikdan chiqa boshlaydi."
+    ],
+    [
+      "Xato: oziq oshqozonda so‘riladi",
+      "Asosiy so‘rilish — ingichka ichakda."
+    ]
+  ],
+  "22": [
+    [
+      "Nafas olish",
+      "Organik moddani parchalab energiya olish."
+    ],
+    [
+      "Aerob va anaerob",
+      "Kislorod bilan / kislorodsiz (achituvchi bakteriya, parazit chuvalchang)."
+    ],
+    [
+      "Gazlar",
+      "Fotosintez O₂ chiqaradi, CO₂ yutadi; nafas olish — aksincha."
+    ],
+    [
+      "Energiya",
+      "Fotosintezda to‘planadi, nafas olishda ajraladi."
+    ],
+    [
+      "Vaqti va joyi",
+      "Fotosintez — yorug‘da, yashil hujayrada; nafas — doim, hamma tirik hujayrada."
+    ],
+    [
+      "Havo yo‘llari",
+      "Barg og‘izchasi, poya yasmiqchasi, ildiz (tuproq havosi)."
+    ],
+    [
+      "Nafas tezligi",
+      "Yosh organ va unayotgan urug‘ tez, quruq urug‘ juda sekin nafas oladi."
+    ],
+    [
+      "Sham tajribasi",
+      "Qorong‘ida o‘simlikli banka ostidagi sham o‘chadi: o‘simlik kislorod oladi."
+    ],
+    [
+      "Xato: kunduzi nafas olmaydi",
+      "Oladi, faqat fotosintez undan kuchliroq."
+    ]
+  ],
+  "23": [
+    [
+      "Jabra",
+      "Qisqichbaqa, dengiz mollyuskasi, baliq."
+    ],
+    [
+      "Traxeya",
+      "Hasharot, falanga, kana."
+    ],
+    [
+      "O‘pka va traxeya",
+      "O‘rgimchak."
+    ],
+    [
+      "O‘pka va teri",
+      "Baqa."
+    ],
+    [
+      "Qush nafasi",
+      "O‘pka havo xaltalari bilan tutashgan."
+    ],
+    [
+      "Sutemizuvchi nafasi",
+      "Alveolalar va diafragma."
+    ],
+    [
+      "Odam nafas yo‘li",
+      "Burun → halqum → hiqildoq → kekirdak → bronxlar → o‘pka."
+    ],
+    [
+      "Alveola",
+      "Bir qavat devor: O₂ qonga, CO₂ havoga o‘tadi."
+    ],
+    [
+      "Nafas tezligi",
+      "Mayda hayvon tezroq: sichqon 80–230, fil 4–12 marta daqiqada."
+    ]
+  ],
+  "24": [
+    [
+      "Diffuziya",
+      "Molekulalar ko‘p joydan kam joyga o‘tadi."
+    ],
+    [
+      "Osmos",
+      "Suv membrana orqali erigan modda ko‘p tomonga o‘tadi."
+    ],
+    [
+      "Izotonik eritma",
+      "0,9% osh tuzi: eritrotsit o‘zgarmaydi."
+    ],
+    [
+      "Gipertonik eritma",
+      "0,9% dan ko‘p: eritrotsit bujmayadi."
+    ],
+    [
+      "Gipotonik eritma",
+      "0,9% dan kam: eritrotsit shishib yoriladi."
+    ],
+    [
+      "Ildiz tukchasi",
+      "Bitta hujayra, 10–20 kun yashaydi."
+    ],
+    [
+      "Ksilema va floema",
+      "Ksilema naylari — suv; floema elaksimon naylari — organik modda."
+    ],
+    [
+      "Transpiratsiya",
+      "Olingan suvning 90% i bug‘lanadi: sovitadi va suvni tortadi."
+    ],
+    [
+      "Xato: osmosda tuz harakatlanadi",
+      "Suv harakatlanadi."
+    ]
+  ],
+  "25": [
+    [
+      "Arteriya",
+      "Yurakdan chiqadigan tomir."
+    ],
+    [
+      "Vena",
+      "Yurakka keladigan tomir."
+    ],
+    [
+      "Kapillyar",
+      "Eng mayda tomir."
+    ],
+    [
+      "Arterial va venoz qon",
+      "Kislorodli / karbonat angidridli."
+    ],
+    [
+      "Yopiq sistema",
+      "Qon faqat tomirda; birinchi — halqali chuvalchangda."
+    ],
+    [
+      "Ochiq sistema",
+      "Qon tomirdan chiqib, to‘qima suyuqligiga aralashadi."
+    ],
+    [
+      "Hasharot qoni",
+      "Rangsiz, gaz tashimaydi — kislorodni traxeya yetkazadi."
+    ],
+    [
+      "Yurak joyi",
+      "Qisqichbaqada boshko‘krakda, o‘rgimchakda qorinda."
+    ],
+    [
+      "Xato: arteriyada doim arterial qon",
+      "Nom yo‘nalishdan: arteriya — yurakdan chiqadi."
+    ]
+  ],
+  "26": [
+    [
+      "Lansetnik",
+      "Yurak yo‘q, 1 doira: tomirlar o‘zi qisqaradi."
+    ],
+    [
+      "Baliq",
+      "2 kamerali yurak, 1 doira, yurakda venoz qon."
+    ],
+    [
+      "Amfibiya",
+      "3 kamerali yurak, 2 doira, qorinchada qon aralashadi."
+    ],
+    [
+      "Reptiliya",
+      "3 kamerali, chala to‘siqli (timsohda 4), qisman aralash qon."
+    ],
+    [
+      "Qush va sutemizuvchi",
+      "4 kamerali yurak, 2 doira, qon aralashmaydi."
+    ],
+    [
+      "Kichik doira",
+      "O‘ng qorincha → o‘pka → chap bo‘lmacha."
+    ],
+    [
+      "Katta doira",
+      "Chap qorincha → tana → o‘ng bo‘lmacha."
+    ],
+    [
+      "Aorta yoyi",
+      "Qushda o‘ngga, sutemizuvchida chapga."
+    ],
+    [
+      "O‘pka arteriyasi",
+      "Venoz qon oqadi: yurakdan chiqqani uchun arteriya."
+    ]
+  ],
+  "27": [
+    [
+      "Ekskretsiya",
+      "Keraksiz va ortiqcha moddalarni chiqarish."
+    ],
+    [
+      "O‘simlikda ayirish",
+      "Maxsus organ yo‘q: og‘izcha, ajratuvchi to‘qima, xazonrezgilik."
+    ],
+    [
+      "Transpiratsiya",
+      "Suvni bug‘ holida chiqarish."
+    ],
+    [
+      "Guttatsiya",
+      "Suvni tomchi holida chiqarish: tunda, nam joyda."
+    ],
+    [
+      "Xazonrezgilik",
+      "Barg to‘kib, tinim davriga o‘tish."
+    ],
+    [
+      "Ajratiladigan moddalar",
+      "Efir moyi (yalpiz), nektar, smola, kauchuk, fitonsid."
+    ],
+    [
+      "Qisqaruvchi vakuola",
+      "Bir hujayralilar ortiqcha suvni chiqaradi."
+    ],
+    [
+      "Po‘kak qavat",
+      "Kuzda barg bandi tubida hosil bo‘ladi — barg oson uziladi."
+    ],
+    [
+      "Archa",
+      "Barglarini yil davomida asta-sekin almashtiradi."
+    ]
+  ],
+  "28": [
+    [
+      "Protonefridiy",
+      "Yassi chuvalchanglar ayirish organi."
+    ],
+    [
+      "Metanefridiy",
+      "Halqali chuvalchang: har bo‘g‘imda bir juft."
+    ],
+    [
+      "Yashil bezlar",
+      "Qisqichbaqa ayirish organi."
+    ],
+    [
+      "Malpigi naychalari",
+      "O‘rgimchak va hasharot."
+    ],
+    [
+      "Buyrak turlari",
+      "Baliq, amfibiya — tana buyragi; reptiliya, qush, sutemizuvchi — chanoq buyragi."
+    ],
+    [
+      "Qushda qovuq yo‘q",
+      "Tana yengil bo‘lishi uchun."
+    ],
+    [
+      "Odam ayirish yo‘li",
+      "Buyrak → siydik yo‘li → qovuq → siydik chiqarish kanali."
+    ],
+    [
+      "Nefron",
+      "Buyrak ish birligi: qonni filtrlaydi, mochevina va suvni ajratadi."
+    ],
+    [
+      "Xato: siydik qovuqda hosil bo‘ladi",
+      "Buyrakda hosil bo‘ladi, qovuqda faqat to‘planadi."
+    ]
+  ],
+  "29": [
+    [
+      "Taksis",
+      "Erkin ko‘chib harakatlanish: bakteriya, bir hujayralilar."
+    ],
+    [
+      "Tropizm",
+      "Ta’sir yo‘nalishida o‘sish."
+    ],
+    [
+      "Nastiya",
+      "Yo‘nalishga bog‘liq bo‘lmagan harakat."
+    ],
+    [
+      "Fototaksis va xemotaksis",
+      "Yorug‘lik / kimyoviy modda ta’sirida ko‘chish."
+    ],
+    [
+      "Musbat va manfiy",
+      "Musbat — ta’sir tomonga, manfiy — undan qochish."
+    ],
+    [
+      "Geotropizm",
+      "Yer tortishi: ildiz pastga, poya yuqoriga."
+    ],
+    [
+      "Tigmotropizm",
+      "Tegish: tok gajagi simga o‘raladi."
+    ],
+    [
+      "Fotonastiya",
+      "Qoqio‘t, lola tongda, namozshomgul kechqurun ochiladi."
+    ],
+    [
+      "Xato: gul yopilishi — fototropizm",
+      "Yo‘nalish yo‘q — bu nastiya."
+    ]
+  ],
+  "30": [
+    [
+      "Bo‘shliqichlilar",
+      "Teri-muskul hujayralari qisqarishi bilan harakat."
+    ],
+    [
+      "Planariya",
+      "Kipriklar bilan sirpanadi."
+    ],
+    [
+      "Yomg‘ir chuvalchangi",
+      "Halqasimon va bo‘ylama muskul, tuklar."
+    ],
+    [
+      "Nereida",
+      "Parapodiyalar — muskulli o‘simtalar."
+    ],
+    [
+      "Kalmar",
+      "Reaktiv harakat: suvni voronkadan otib chiqaradi."
+    ],
+    [
+      "Xitin",
+      "Tashqi skelet, unga muskul birikadi."
+    ],
+    [
+      "Hasharot oyoqlari",
+      "Chigirtka — sakrovchi, buzoqboshi — qazuvchi, suv qo‘ng‘izi — eshkak."
+    ],
+    [
+      "Parazit hasharotlar",
+      "Burga, bit, qandala qanotini yo‘qotgan."
+    ],
+    [
+      "Muskul qisqarishi",
+      "Halqasimon — tana cho‘ziladi, bo‘ylama — kaltalashadi."
+    ]
+  ],
+  "31": [
+    [
+      "Tayanch-harakat sistemasi",
+      "Skelet + muskullar."
+    ],
+    [
+      "Oldingi oyoq",
+      "Yelka → bilak → panja."
+    ],
+    [
+      "Orqa oyoq",
+      "Son → boldir → tovon, panja."
+    ],
+    [
+      "Baliq skeleti",
+      "Bosh umurtqaga harakatsiz birikkan, qovurg‘a erkin."
+    ],
+    [
+      "Baqa",
+      "Oldingi oyoqda 4, orqada 5 barmoq; qovurg‘a rivojlanmagan."
+    ],
+    [
+      "Kaltakesak",
+      "8 bo‘yin umurtqasi, ko‘krak qafasi paydo bo‘lgan."
+    ],
+    [
+      "Qush skeleti",
+      "Havoli yengil suyak, ko‘krak toj suyagi, qo‘shilgan umurtqalar."
+    ],
+    [
+      "Sutemizuvchi umurtqasi",
+      "5 bo‘lim: bo‘yin, ko‘krak, bel, dumg‘aza, dum."
+    ],
+    [
+      "Xato: tuyaqushda uchish muskuli kuchli",
+      "Uchmaydigan qushda oyoq kuchli."
+    ]
+  ],
+  "32": [
+    [
+      "Irsiyat va o‘zgaruvchanlik",
+      "Belgilar avlodga o‘tishi / avlod farqi; asosi — DNK, xromosoma."
+    ],
+    [
+      "Jinssiz ko‘payish",
+      "Bitta ota-ona; avlod aynan o‘xshash, tez va ko‘p."
+    ],
+    [
+      "Jinsiy ko‘payish",
+      "Gametalar qo‘shiladi → zigota; avlod xilma-xil."
+    ],
+    [
+      "Bakteriya, achitqi, mog‘or",
+      "Binar bo‘linish / kurtaklanish / spora."
+    ],
+    [
+      "Xlamidomonada",
+      "Qulay sharoitda jinssiz, noqulayda jinsiy ko‘payadi."
+    ],
+    [
+      "Qo‘sh urug‘lanish",
+      "1-spermiy + tuxum → murtak; 2-spermiy + markaziy hujayra → endosperm."
+    ],
+    [
+      "Changlanish",
+      "Shamol — mayda, hidsiz gul; hasharot — chiroyli, hidli, nektarli gul."
+    ],
+    [
+      "Payvand",
+      "Payvandust — nav qismi, payvandtag — ildizli tag; kambiy kambiyga tegsin."
+    ],
+    [
+      "Xato: changlanish = urug‘lanish",
+      "Changlanish — chang tushishi, urug‘lanish — hujayra qo‘shilishi."
+    ]
+  ],
+  "33": [
+    [
+      "Ontogenez",
+      "Zigotadan nobud bo‘lguncha rivojlanish."
+    ],
+    [
+      "Ontogenez bosqichlari",
+      "Embriogenez → yuvenil → yetuklik → qarilik."
+    ],
+    [
+      "O‘sish va rivojlanish",
+      "Hujayralar soni ortishi / sifat o‘zgarishi."
+    ],
+    [
+      "Uchki meristema va kambiy",
+      "Bo‘yiga / eniga o‘stiradi."
+    ],
+    [
+      "Auksinlar",
+      "O‘sishni nazorat qiladi."
+    ],
+    [
+      "Kambiy mahsuli",
+      "Ichkariga yog‘ochlik (ksilema), tashqariga lub (floema)."
+    ],
+    [
+      "Unish",
+      "Avval ildizcha, keyin novda chiqadi."
+    ],
+    [
+      "Yillik halqalar",
+      "Janub tomonda enliroq — yo‘nalish topishga yordam beradi."
+    ],
+    [
+      "Xato: o‘sish = rivojlanish",
+      "Barg kattalashdi — o‘sish, gul ochdi — rivojlanish."
+    ]
+  ],
+  "34": [
+    [
+      "Gametalar",
+      "Spermatozoid — urug‘donda, tuxum hujayra — tuxumdonda."
+    ],
+    [
+      "Germafrodit",
+      "Ikkala jinsiy organ bittasida: yassi, halqali chuvalchang, shilliqqurt."
+    ],
+    [
+      "Urug‘lanish",
+      "Tashqi (baqa), ichki (o‘rgimchak, hasharot, qush)."
+    ],
+    [
+      "Chala o‘zgarish",
+      "Tuxum → lichinka → yetuk: chigirtka, suvarak, ninachi, qandala."
+    ],
+    [
+      "To‘liq o‘zgarish",
+      "Tuxum → lichinka → g‘umbak → yetuk: kapalak, qo‘ng‘iz, pashsha, ari."
+    ],
+    [
+      "Itbaliq",
+      "Tashqi jabra, 2 kamerali yurak, 1 doira."
+    ],
+    [
+      "Qush jo‘jalari",
+      "Tovuq, o‘rdak — ko‘zi ochiq, parli; kaptar, chumchuq — yalang‘och."
+    ],
+    [
+      "Gidra",
+      "Yozda kurtaklanadi, kuzda jinsiy ko‘payadi."
+    ],
+    [
+      "Tuxum soni",
+      "G‘amxo‘rlik qancha ko‘p bo‘lsa, tuxum shuncha oz."
+    ]
+  ],
+  "35": [
+    [
+      "Embriogenez bosqichlari",
+      "Maydalanish → blastula → gastrulyatsiya → organogenez."
+    ],
+    [
+      "Blastula",
+      "Bir qavatli murtak."
+    ],
+    [
+      "Gastrulyatsiya",
+      "2, keyin 3 murtak varag‘i hosil bo‘ladi."
+    ],
+    [
+      "Murtak varaqlari",
+      "Ektoderma, mezoderma, entoderma; bo‘shliqichlilarda mezoderma yo‘q."
+    ],
+    [
+      "Postembriogenez",
+      "Voyaga yetguncha → voyaga yetgan → keksaygan davr."
+    ],
+    [
+      "To‘g‘ri rivojlanish",
+      "Yosh organizm kattasiga o‘xshaydi: reptiliya, qush, sutemizuvchi."
+    ],
+    [
+      "Metamorfozli rivojlanish",
+      "Lichinkali: hasharot, amfibiya, jigar qurti."
+    ],
+    [
+      "Metamorfoz foydasi",
+      "Lichinka va katta organizm oziq uchun raqobat qilmaydi."
+    ],
+    [
+      "Xato: noto‘g‘ri rivojlanish — kasallik",
+      "Bu lichinkali rivojlanish nomi."
+    ]
+  ],
+  "36": [
+    [
+      "Tur",
+      "O‘xshash, erkin chatishib nasl beradigan organizmlar yig‘indisi."
+    ],
+    [
+      "Populyatsiya",
+      "Bir hududda yashovchi bir turga mansub organizmlar."
+    ],
+    [
+      "Tur mezonlari",
+      "Morfologik, fiziologik, ekologik."
+    ],
+    [
+      "Abiotik omillar",
+      "Jonsiz: harorat, suv, yorug‘lik."
+    ],
+    [
+      "Biotik omillar",
+      "Tirik organizmlar ta’siri."
+    ],
+    [
+      "Optimum va tolerantlik",
+      "Eng qulay daraja / chidamlilik doirasi (minimum–maksimum)."
+    ],
+    [
+      "Simbioz va antibioz",
+      "Ijobiy / salbiy munosabat."
+    ],
+    [
+      "Dimorfizm va polimorfizm",
+      "Erkak-urg‘ochi farqi / bir turda bir necha shakl."
+    ],
+    [
+      "Xato: ko‘rinishi boshqa — boshqa tur",
+      "Xo‘roz va tovuq bitta tur — nasl beradi."
+    ]
+  ],
+  "37": [
+    [
+      "Ekosistema",
+      "Biotop (jonsiz muhit) + biotsenoz (tirik jamoa)."
+    ],
+    [
+      "Produtsent",
+      "Organik modda yasaydi: yashil o‘simlik, fotosintez va xemosintez bakteriyalari."
+    ],
+    [
+      "Konsument",
+      "Iste’mol qiladi: hayvonlar, parazit o‘simliklar."
+    ],
+    [
+      "Redutsent",
+      "Parchalaydi: saprofit bakteriya, zamburug‘."
+    ],
+    [
+      "Trofik darajalar",
+      "I — o‘simlik, II — o‘txo‘r, III — go‘shtxo‘r, IV — uni yeydigan yirtqich."
+    ],
+    [
+      "Oziq zanjiri va to‘ri",
+      "Bitta yo‘l / ko‘p zanjirlar chatishmasi."
+    ],
+    [
+      "Biosfera",
+      "Troposfera + butun gidrosfera + litosferaning yuqori qismi."
+    ],
+    [
+      "Ozon qatlami",
+      "Stratosferada, ultrabinafsha nurdan saqlaydi."
+    ],
+    [
+      "Xato: zanjir hayvondan boshlanadi",
+      "Odatda o‘simlikdan; strelka yeyuvchiga qaraydi."
+    ]
+  ]
+}
