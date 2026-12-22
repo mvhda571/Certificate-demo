@@ -2946,6 +2946,71 @@
     }
    ]
   },
+  "matematika-6": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Algebra",
+     "section": "1-bob",
+     "cards": 9
+    },
+    {
+     "id": 2,
+     "title": "Oddiy kasrlar",
+     "section": "2-bob",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Nisbatlar",
+     "section": "3-bob",
+     "cards": 9
+    },
+    {
+     "id": 4,
+     "title": "Foizlar",
+     "section": "4-bob",
+     "cards": 9
+    },
+    {
+     "id": 5,
+     "title": "Geometrik shakllardagi burchaklar",
+     "section": "5-bob",
+     "cards": 9
+    },
+    {
+     "id": 6,
+     "title": "Doira va aylana",
+     "section": "6-bob",
+     "cards": 10
+    },
+    {
+     "id": 7,
+     "title": "Tezlik",
+     "section": "7-bob",
+     "cards": 9
+    },
+    {
+     "id": 8,
+     "title": "Hajm",
+     "section": "8-bob",
+     "cards": 10
+    },
+    {
+     "id": 9,
+     "title": "Doiraviy diagrammalar",
+     "section": "9-bob",
+     "cards": 8
+    },
+    {
+     "id": 10,
+     "title": "Fazoviy jismlar va yoyilmalar",
+     "section": "10-bob",
+     "cards": 10
+    }
+   ]
+  },
   "ona-tili-10": {
    "langs": [
     "ru",

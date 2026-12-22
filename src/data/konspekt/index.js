@@ -126,6 +126,10 @@ export const konspektCourses = {
   'biologiya-11': { key: 'biologiya-11', dir: 'biologiya-11', grade: '11', subject: 'biologiya', title: 'Biologiya', period: 'Ekologiya, biosfera va organik olam evolutsiyasi', midterm: 7,
     ru: { title: 'Биология', period: 'Экология, биосфера и эволюция органического мира' },
     en: { title: 'Biology', period: 'Ecology, the Biosphere and the Evolution of Life' } },
+  // Matematika: kalitlar eski mathCurriculum darslari ('matematika-6') bilan aralashmaydi. 7–11-sinfda `track` — algebra | geometriya.
+  'matematika-6': { key: 'matematika-6-konspekt', dir: 'matematika-6', grade: '6', subject: 'matematika', title: 'Matematika', period: 'Algebra, kasrlar, nisbat va foizlar, burchaklar, doira, tezlik va hajm', midterm: 5,
+    ru: { title: 'Математика', period: 'Алгебра, дроби, отношения и проценты, углы, круг, скорость и объём' },
+    en: { title: 'Mathematics', period: 'Algebra, Fractions, Ratios and Percentages, Angles, Circles, Speed and Volume' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

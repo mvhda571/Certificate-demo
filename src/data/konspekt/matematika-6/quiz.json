@@ -1,0 +1,1124 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "8b + 5b − 6b ni soddalashtiring.",
+        "o": [
+          "9b",
+          "13b",
+          "7b",
+          "19b"
+        ],
+        "a": 2,
+        "e": "8 + 5 − 6 = 7, harf o‘zgarmaydi: 7b."
+      },
+      {
+        "q": "x = 4 bo‘lsa, 5x − 7 ning qiymati qancha?",
+        "o": [
+          "13",
+          "47",
+          "27",
+          "3"
+        ],
+        "a": 0,
+        "e": "5 × 4 − 7 = 20 − 7 = 13 (5x — «54» emas)."
+      },
+      {
+        "q": "a = 3 bo‘lsa, 4a + 2a − 5 nechaga teng?",
+        "o": [
+          "1",
+          "23",
+          "61",
+          "13"
+        ],
+        "a": 3,
+        "e": "4a + 2a = 6a; 6 × 3 − 5 = 13."
+      },
+      {
+        "q": "4m + 9 = 37 tenglamani yeching.",
+        "o": [
+          "m = 28",
+          "m = 7",
+          "m = 10",
+          "m = 11,5"
+        ],
+        "a": 1,
+        "e": "4m = 37 − 9 = 28, m = 28 ÷ 4 = 7."
+      },
+      {
+        "q": "Bir son 3 marta oshirildi, keyin undan 8 ayirildi va 25 chiqdi. Son nechaga teng?",
+        "o": [
+          "33",
+          "11",
+          "17",
+          "99"
+        ],
+        "a": 1,
+        "e": "3n − 8 = 25 → 3n = 33 → n = 11."
+      },
+      {
+        "q": "«p dan 7 marta ko‘p sonning 2 ta kami» qaysi ifoda?",
+        "o": [
+          "2p − 7",
+          "7 − 2p",
+          "p + 7 − 2",
+          "7p − 2"
+        ],
+        "a": 3,
+        "e": "«marta ko‘p» — ko‘paytirish (7p), «2 ta kam» — ayirish."
+      },
+      {
+        "q": "5c + 9 − 2c + 4 ni soddalashtiring.",
+        "o": [
+          "3c + 13",
+          "7c + 13",
+          "3c + 5",
+          "16c"
+        ],
+        "a": 0,
+        "e": "Harfli hadlar: 5c − 2c = 3c; sonlar: 9 + 4 = 13."
+      },
+      {
+        "q": "Akasidagi daftarlar Nodiranikidan 3 marta ko‘p, birgalikda 48 ta. Nodirada nechta daftar bor?",
+        "o": [
+          "16",
+          "36",
+          "12",
+          "24"
+        ],
+        "a": 2,
+        "e": "x + 3x = 4x = 48 → x = 12."
+      },
+      {
+        "q": "Qaysi tenglik noto‘g‘ri soddalashtirilgan?",
+        "o": [
+          "2k + 6k − k = 7k",
+          "9t − t = 8t",
+          "4n + 3 = 7n",
+          "3a + 5a = 8a"
+        ],
+        "a": 2,
+        "e": "Harfli 4n va harfsiz 3 qo‘shilmaydi."
+      },
+      {
+        "q": "n = 7 bo‘lsa, 30 − 2n + n ning qiymati qancha?",
+        "o": [
+          "23",
+          "9",
+          "16",
+          "37"
+        ],
+        "a": 0,
+        "e": "30 − 14 + 7 = 23."
+      }
+    ],
+    "2": [
+      {
+        "q": "5/6 ÷ 5 = ?",
+        "o": [
+          "25/6",
+          "1/30",
+          "6",
+          "1/6"
+        ],
+        "a": 3,
+        "e": "5/6 × 1/5 = 5/30 = 1/6."
+      },
+      {
+        "q": "3 ÷ 3/5 = ?",
+        "o": [
+          "15",
+          "5",
+          "1/5",
+          "9/5"
+        ],
+        "a": 1,
+        "e": "3 × 5/3 = 15/3 = 5."
+      },
+      {
+        "q": "5/8 ÷ 5/16 = ?",
+        "o": [
+          "1/2",
+          "2",
+          "5/16",
+          "25/128"
+        ],
+        "a": 1,
+        "e": "5/8 × 16/5 = 80/40 = 2."
+      },
+      {
+        "q": "7/9 ÷ 7/3 = ?",
+        "o": [
+          "3",
+          "49/27",
+          "7/3",
+          "1/3"
+        ],
+        "a": 3,
+        "e": "7/9 × 3/7 = 21/63 = 1/3."
+      },
+      {
+        "q": "2/3 × 3/8 = ?",
+        "o": [
+          "1/4",
+          "6/11",
+          "16/9",
+          "5/11"
+        ],
+        "a": 0,
+        "e": "Surat × surat, maxraj × maxraj: 6/24 = 1/4."
+      },
+      {
+        "q": "Kasrni kasrga bo‘lishda qaysi son ag‘dariladi?",
+        "o": [
+          "Ikkala kasr",
+          "Hech biri — maxrajlar bo‘linadi",
+          "Faqat bo‘luvchi (ikkinchi kasr)",
+          "Faqat birinchi kasr"
+        ],
+        "a": 2,
+        "e": "«Qoldir — almashtir — ag‘dar»: faqat ikkinchisi ag‘dariladi."
+      },
+      {
+        "q": "Qaysi holda bo‘linma bo‘linuvchidan katta chiqadi?",
+        "o": [
+          "1 dan katta songa bo‘linganda",
+          "1 ga bo‘linganda",
+          "1 dan kichik kasrga bo‘linganda",
+          "Hech qachon"
+        ],
+        "a": 2,
+        "e": "Masalan, 2 ÷ 1/2 = 4 > 2."
+      },
+      {
+        "q": "6 litr sharbat 3/4 litrli shishalarga quyildi. Nechta shisha kerak bo‘ldi?",
+        "o": [
+          "8 ta",
+          "24 ta",
+          "18 ta",
+          "4,5 ta"
+        ],
+        "a": 0,
+        "e": "6 ÷ 3/4 = 6 × 4/3 = 8."
+      },
+      {
+        "q": "Kitoblarning 2/5 qismi darslik, qolganining 1/3 qismi ertak, qolgan 48 tasi she’rlar. Jami nechta kitob?",
+        "o": [
+          "80",
+          "144",
+          "180",
+          "120"
+        ],
+        "a": 3,
+        "e": "Qolgan 3/5; ertak 3/5 × 1/3 = 1/5; she’r 3/5 − 1/5 = 2/5 = 48 → 120."
+      },
+      {
+        "q": "Arqonning 3/8 qismi kesildi, qolgan qismi 25 m. Arqon uzunligi qancha?",
+        "o": [
+          "15 m",
+          "40 m",
+          "75 m",
+          "200 m"
+        ],
+        "a": 1,
+        "e": "Qolgan 1 − 3/8 = 5/8 = 25 m → 25 ÷ 5/8 = 40 m."
+      }
+    ],
+    "3": [
+      {
+        "q": "18 : 24 nisbatni qisqartiring.",
+        "o": [
+          "3 : 2",
+          "3 : 4",
+          "2 : 3",
+          "4 : 3"
+        ],
+        "a": 1,
+        "e": "Ikkala son 6 ga bo‘linadi: 3 : 4."
+      },
+      {
+        "q": "Sinfda 12 qiz va 15 o‘g‘il bor. Qizlar : hamma o‘quvchilar = ?",
+        "o": [
+          "5 : 9",
+          "9 : 4",
+          "4 : 5",
+          "4 : 9"
+        ],
+        "a": 3,
+        "e": "Hammasi 27 ta; 12 : 27 = 4 : 9."
+      },
+      {
+        "q": "A soni B ning 5/8 qismi, B = 40. A nechaga teng?",
+        "o": [
+          "25",
+          "64",
+          "15",
+          "8"
+        ],
+        "a": 0,
+        "e": "40 × 5/8 = 25."
+      },
+      {
+        "q": "Lola va Zuhradagi konfetlar nisbati 4 : 9. Zuhrada 20 ta ko‘p. Lolada nechta konfet bor?",
+        "o": [
+          "52",
+          "80",
+          "16",
+          "36"
+        ],
+        "a": 2,
+        "e": "Farq 5 bo‘lak = 20 → 1 bo‘lak = 4; Lola 4 × 4 = 16."
+      },
+      {
+        "q": "A : B = 2 : 3 va B : C = 4 : 5. A : B : C = ?",
+        "o": [
+          "6 : 9 : 15",
+          "8 : 12 : 20",
+          "8 : 12 : 15",
+          "2 : 3 : 5"
+        ],
+        "a": 2,
+        "e": "B ni 12 ga keltiramiz: 8 : 12 va 12 : 15."
+      },
+      {
+        "q": "Qizil : ko‘k sharlar = 3 : 5 edi. 12 ta ko‘k olib tashlangach, nisbat 3 : 2 bo‘ldi. Dastlab nechta ko‘k shar bor edi?",
+        "o": [
+          "20",
+          "8",
+          "32",
+          "12"
+        ],
+        "a": 0,
+        "e": "Qizil o‘zgarmadi (3 bo‘lak). Ko‘k 5 → 2 bo‘lak: 3 bo‘lak = 12, 1 bo‘lak = 4; ko‘k 5 × 4 = 20."
+      },
+      {
+        "q": "Ali : Vali = 5 : 3, ikkalasida jami 64 ta yong‘oq. Ali Valiga nechta bersa, ularniki teng bo‘ladi?",
+        "o": [
+          "32",
+          "24",
+          "16",
+          "8"
+        ],
+        "a": 3,
+        "e": "1 bo‘lak = 64 ÷ 8 = 8: Ali 40, Vali 24. Teng — 32 tadan, Ali 8 ta beradi."
+      },
+      {
+        "q": "Aka va uka yoshlari nisbati 5 : 2. 8 yildan keyin 3 : 2 bo‘ladi. Aka hozir necha yoshda?",
+        "o": [
+          "4",
+          "10",
+          "15",
+          "18"
+        ],
+        "a": 1,
+        "e": "Ayirma o‘zgarmaydi: 3 bo‘lak va 1 bo‘lak → 9 : 6. Aka 5 → 9 bo‘lak: 4 bo‘lak = 8, 1 bo‘lak = 2; aka 10 yosh."
+      },
+      {
+        "q": "A : B = 3 : 7 bo‘lsa, A yig‘indi (A + B) ning qanday qismi?",
+        "o": [
+          "3/7",
+          "3/10",
+          "7/10",
+          "7/3"
+        ],
+        "a": 1,
+        "e": "Jami 3 + 7 = 10 bo‘lak, A — 3 bo‘lak: 3/10."
+      },
+      {
+        "q": "Biri ikkinchisiga narsa berganda nisbat masalasida nima o‘zgarmaydi?",
+        "o": [
+          "Hech narsa",
+          "Ikkinchi miqdor",
+          "Ayirma",
+          "Yig‘indi"
+        ],
+        "a": 3,
+        "e": "Narsa bir kishidan ikkinchisiga o‘tadi, jami o‘zgarmaydi."
+      }
+    ],
+    "4": [
+      {
+        "q": "360 000 so‘mlik kurtka 25% chegirma bilan sotilyapti. Yangi narxi qancha?",
+        "o": [
+          "270 000 so‘m",
+          "335 000 so‘m",
+          "450 000 so‘m",
+          "90 000 so‘m"
+        ],
+        "a": 0,
+        "e": "75% to‘lanadi: 3600 × 75 = 270 000 so‘m."
+      },
+      {
+        "q": "45 nafar o‘quvchi sinfdagilarning 36% ini tashkil qiladi. Sinfda necha o‘quvchi bor?",
+        "o": [
+          "16,2",
+          "81",
+          "125",
+          "162"
+        ],
+        "a": 2,
+        "e": "1% = 45 ÷ 36 = 1,25; 100% = 125."
+      },
+      {
+        "q": "Son 50 dan 65 ga oshdi. Necha foizga oshdi?",
+        "o": [
+          "130%",
+          "23%",
+          "30%",
+          "15%"
+        ],
+        "a": 2,
+        "e": "O‘zgarish 15, dastlabki 50: 15 ÷ 50 × 100% = 30%."
+      },
+      {
+        "q": "Narx 250 000 so‘mdan 200 000 so‘mga tushdi. Chegirma necha foiz?",
+        "o": [
+          "20%",
+          "50%",
+          "80%",
+          "25%"
+        ],
+        "a": 0,
+        "e": "50 000 ÷ 250 000 × 100% = 20% (dastlabki songa bo‘linadi)."
+      },
+      {
+        "q": "35% qaysi oddiy kasrga teng?",
+        "o": [
+          "7/2",
+          "1/35",
+          "3/5",
+          "7/20"
+        ],
+        "a": 3,
+        "e": "35/100 = 7/20."
+      },
+      {
+        "q": "Pulning 40% iga kitob, qolganining 25% iga ruchka olindi. Ruchkaga hamma pulning necha foizi ketdi?",
+        "o": [
+          "65%",
+          "15%",
+          "35%",
+          "25%"
+        ],
+        "a": 1,
+        "e": "Qolgan 60%; 60 × 25 ÷ 100 = 15%."
+      },
+      {
+        "q": "200 soni avval 20% oshdi, keyin 20% kamaydi. Natija qancha?",
+        "o": [
+          "180",
+          "192",
+          "160",
+          "200"
+        ],
+        "a": 1,
+        "e": "200 → 240 → 240 − 48 = 192."
+      },
+      {
+        "q": "640 ning 15% i qancha?",
+        "o": [
+          "9,6",
+          "42,7",
+          "544",
+          "96"
+        ],
+        "a": 3,
+        "e": "1% = 6,4; 15% = 6,4 × 15 = 96."
+      },
+      {
+        "q": "O‘zgarish foizini topishda o‘zgarish miqdori nimaga bo‘linadi?",
+        "o": [
+          "Dastlabki miqdorga",
+          "100 ga",
+          "O‘zgarish miqdorining o‘ziga",
+          "Yangi miqdorga"
+        ],
+        "a": 0,
+        "e": "O‘zgarish ÷ dastlabki × 100%."
+      },
+      {
+        "q": "Narx 15% oshgandan keyin 92 000 so‘m bo‘ldi. Dastlabki narx qancha edi?",
+        "o": [
+          "13 800 so‘m",
+          "105 800 so‘m",
+          "80 000 so‘m",
+          "78 200 so‘m"
+        ],
+        "a": 2,
+        "e": "92 000 so‘m — 115%: 1% = 800, 100% = 80 000 so‘m."
+      }
+    ],
+    "5": [
+      {
+        "q": "Nuqta atrofidagi to‘rt burchak: 75°, 110°, 90° va x. x = ?",
+        "o": [
+          "265°",
+          "5°",
+          "85°",
+          "95°"
+        ],
+        "a": 2,
+        "e": "360° − 75° − 110° − 90° = 85°."
+      },
+      {
+        "q": "Uchburchakning ikki burchagi 47° va 68°. Uchinchisi?",
+        "o": [
+          "65°",
+          "295°",
+          "75°",
+          "115°"
+        ],
+        "a": 0,
+        "e": "180° − 47° − 68° = 65°."
+      },
+      {
+        "q": "Teng yonli uchburchakning asosidagi burchagi 35°. Uchidagi burchak?",
+        "o": [
+          "145°",
+          "35°",
+          "72,5°",
+          "110°"
+        ],
+        "a": 3,
+        "e": "180° − 35° − 35° = 110°."
+      },
+      {
+        "q": "Teng yonli uchburchakning uchidagi burchagi 80°. Asosidagi burchak?",
+        "o": [
+          "100°",
+          "50°",
+          "40°",
+          "80°"
+        ],
+        "a": 1,
+        "e": "(180° − 80°) ÷ 2 = 50°."
+      },
+      {
+        "q": "Ikki to‘g‘ri chiziq kesishdi, burchaklardan biri 132°. Unga vertikal burchak?",
+        "o": [
+          "66°",
+          "132°",
+          "228°",
+          "48°"
+        ],
+        "a": 1,
+        "e": "Vertikal burchaklar teng."
+      },
+      {
+        "q": "Parallelogrammning ikki yonma-yon burchagi ayirmasi 40°. Kattasi?",
+        "o": [
+          "90°",
+          "140°",
+          "70°",
+          "110°"
+        ],
+        "a": 3,
+        "e": "x + y = 180°, x − y = 40° → x = 110°."
+      },
+      {
+        "q": "Trapetsiyaning bir yon tomonidagi burchak 115°. Shu yon tomondagi ikkinchi burchak?",
+        "o": [
+          "65°",
+          "115°",
+          "245°",
+          "75°"
+        ],
+        "a": 0,
+        "e": "180° − 115° = 65°."
+      },
+      {
+        "q": "To‘g‘ri chiziqdagi uch burchak x, 2x va 3x. Eng kattasi?",
+        "o": [
+          "120°",
+          "60°",
+          "90°",
+          "30°"
+        ],
+        "a": 2,
+        "e": "6x = 180° → x = 30°, 3x = 90°."
+      },
+      {
+        "q": "Teng tomonli uchburchak tomonining davomida hosil bo‘lgan qo‘shni (tashqi) burchak?",
+        "o": [
+          "300°",
+          "90°",
+          "120°",
+          "60°"
+        ],
+        "a": 2,
+        "e": "Ichki burchak 60°, to‘g‘ri chiziqda 180° − 60° = 120°."
+      },
+      {
+        "q": "Qaysi burchaklar doim o‘zaro teng?",
+        "o": [
+          "Vertikal burchaklar",
+          "To‘g‘ri chiziqdagi yonma-yon burchaklar",
+          "Trapetsiyaning bir yon tomonidagi burchaklar",
+          "Istalgan uchburchakning ikki burchagi"
+        ],
+        "a": 0,
+        "e": "X harfidagidek qarama-qarshi burchaklar teng."
+      }
+    ],
+    "6": [
+      {
+        "q": "r = 6 cm (π = 3,14). Aylana uzunligi?",
+        "o": [
+          "75,36 cm",
+          "113,04 cm",
+          "18,84 cm",
+          "37,68 cm"
+        ],
+        "a": 3,
+        "e": "2 × 3,14 × 6 = 37,68 cm."
+      },
+      {
+        "q": "d = 28 cm (π = 22/7). Doira yuzi?",
+        "o": [
+          "2464 cm²",
+          "616 cm²",
+          "1232 cm²",
+          "88 cm²"
+        ],
+        "a": 1,
+        "e": "r = 14; 22/7 × 14 × 14 = 616 cm²."
+      },
+      {
+        "q": "Aylana uzunligi 62,8 cm (π = 3,14). Radiusi?",
+        "o": [
+          "20 cm",
+          "10 cm",
+          "5 cm",
+          "31,4 cm"
+        ],
+        "a": 1,
+        "e": "62,8 ÷ 3,14 = 20 = d; r = 10 cm."
+      },
+      {
+        "q": "Radiusi 7 cm yarim doira perimetri (π = 22/7)?",
+        "o": [
+          "44 cm",
+          "29 cm",
+          "22 cm",
+          "36 cm"
+        ],
+        "a": 3,
+        "e": "πd ÷ 2 + d = 22 + 14 = 36 cm."
+      },
+      {
+        "q": "Radiusi 14 cm chorak doira perimetri (π = 22/7)?",
+        "o": [
+          "50 cm",
+          "36 cm",
+          "88 cm",
+          "22 cm"
+        ],
+        "a": 0,
+        "e": "πd ÷ 4 + 2r = 22 + 28 = 50 cm."
+      },
+      {
+        "q": "Radiuslari 12 cm va 5 cm bo‘lgan doiralar orasidagi halqa yuzi (π = 3,14)?",
+        "o": [
+          "153,86 cm²",
+          "21,98 cm²",
+          "373,66 cm²",
+          "530,66 cm²"
+        ],
+        "a": 2,
+        "e": "3,14 × 144 − 3,14 × 25 = 452,16 − 78,5 = 373,66 cm²."
+      },
+      {
+        "q": "Doira yuzi 78,5 cm² (π = 3,14). Radiusi?",
+        "o": [
+          "12,5 cm",
+          "10 cm",
+          "5 cm",
+          "25 cm"
+        ],
+        "a": 2,
+        "e": "78,5 ÷ 3,14 = 25 = r², r = 5 cm."
+      },
+      {
+        "q": "Radius va diametr orasidagi to‘g‘ri bog‘lanish?",
+        "o": [
+          "d = 2r",
+          "d = πr",
+          "d = r²",
+          "r = 2d"
+        ],
+        "a": 0,
+        "e": "Diametr ikki radiusdan iborat."
+      },
+      {
+        "q": "Doira radiusi 3 marta oshsa, yuzi necha marta oshadi?",
+        "o": [
+          "3 marta",
+          "6 marta",
+          "27 marta",
+          "9 marta"
+        ],
+        "a": 3,
+        "e": "S = πr²: (3r)² = 9r²."
+      },
+      {
+        "q": "Tomoni 10 cm kvadratdan radiusi 5 cm doira kesib olindi (π = 3,14). Qolgan yuz?",
+        "o": [
+          "84,3 cm²",
+          "21,5 cm²",
+          "178,5 cm²",
+          "68,6 cm²"
+        ],
+        "a": 1,
+        "e": "100 − 3,14 × 25 = 100 − 78,5 = 21,5 cm²."
+      }
+    ],
+    "7": [
+      {
+        "q": "Avtobus 75 km/h tezlik bilan 4 soat yurdi. Qancha masofa bosdi?",
+        "o": [
+          "79 km",
+          "300 km",
+          "150 km",
+          "18,75 km"
+        ],
+        "a": 1,
+        "e": "75 × 4 = 300 km."
+      },
+      {
+        "q": "210 km ni 70 km/h tezlik bilan necha soatda bosib o‘tiladi?",
+        "o": [
+          "1/3 soat",
+          "2,5 soat",
+          "140 soat",
+          "3 soat"
+        ],
+        "a": 3,
+        "e": "210 ÷ 70 = 3 soat."
+      },
+      {
+        "q": "Velosipedchi 45 minutda 36 km yurdi. Tezligi necha km/h?",
+        "o": [
+          "48 km/h",
+          "81 km/h",
+          "27 km/h",
+          "0,8 km/h"
+        ],
+        "a": 0,
+        "e": "45 minut = 0,75 soat; 36 ÷ 0,75 = 48 km/h."
+      },
+      {
+        "q": "Mashina 120 km ni 2 soatda, keyin 150 km ni 50 km/h tezlik bilan bosdi. O‘rtacha tezlik?",
+        "o": [
+          "135 km/h",
+          "45 km/h",
+          "54 km/h",
+          "55 km/h"
+        ],
+        "a": 2,
+        "e": "150 ÷ 50 = 3 h; (120 + 150) ÷ (2 + 3) = 270 ÷ 5 = 54 km/h."
+      },
+      {
+        "q": "Oralig‘i 360 km bo‘lgan ikki shahardan 70 va 50 km/h tezlik bilan bir-biriga qarab yo‘lga chiqildi. Necha soatda uchrashadi?",
+        "o": [
+          "18 soat",
+          "6 soat",
+          "3 soat",
+          "4 soat"
+        ],
+        "a": 2,
+        "e": "Tezliklar qo‘shiladi: 360 ÷ (70 + 50) = 3 soat."
+      },
+      {
+        "q": "Velosipedchi 12 km/h bilan 18 km oldinda ketyapti. Mototsiklchi uni 48 km/h bilan quvyapti. Necha soatda yetadi?",
+        "o": [
+          "0,5 soat",
+          "0,375 soat",
+          "1,5 soat",
+          "0,3 soat"
+        ],
+        "a": 0,
+        "e": "Quvishda ayiriladi: 18 ÷ (48 − 12) = 0,5 soat."
+      },
+      {
+        "q": "Ikki mashina bir joydan qarama-qarshi tomonga ketdi. 2 soatdan keyin oralari 200 km bo‘ldi. Biri 55 km/h. Ikkinchisi?",
+        "o": [
+          "100 km/h",
+          "72,5 km/h",
+          "145 km/h",
+          "45 km/h"
+        ],
+        "a": 3,
+        "e": "Birgalikda 200 ÷ 2 = 100 km/h; 100 − 55 = 45 km/h."
+      },
+      {
+        "q": "Masofani topish formulasi qaysi?",
+        "o": [
+          "tezlik ÷ vaqt",
+          "tezlik × vaqt",
+          "vaqt ÷ tezlik",
+          "tezlik + vaqt"
+        ],
+        "a": 1,
+        "e": "M–T–V uchburchagida T va V yonma-yon — ko‘paytirish."
+      },
+      {
+        "q": "2,5 soat necha minut?",
+        "o": [
+          "25 minut",
+          "150 minut",
+          "130 minut",
+          "250 minut"
+        ],
+        "a": 1,
+        "e": "2,5 × 60 = 150 minut."
+      },
+      {
+        "q": "Poyezd 90 km/h tezlik bilan 40 minut yurdi. Qancha masofa bosdi?",
+        "o": [
+          "2,25 km",
+          "50 km",
+          "3600 km",
+          "60 km"
+        ],
+        "a": 3,
+        "e": "40 minut = 2/3 soat; 90 × 2/3 = 60 km."
+      }
+    ],
+    "8": [
+      {
+        "q": "O‘lchamlari 7 cm, 3 cm va 5 cm bo‘lgan kuboid hajmi?",
+        "o": [
+          "105 cm³",
+          "15 cm³",
+          "142 cm³",
+          "35 cm³"
+        ],
+        "a": 0,
+        "e": "7 × 3 × 5 = 105 cm³."
+      },
+      {
+        "q": "Qirrasi 6 cm kubning hajmi?",
+        "o": [
+          "72 cm³",
+          "18 cm³",
+          "216 cm³",
+          "36 cm³"
+        ],
+        "a": 2,
+        "e": "6 × 6 × 6 = 216 cm³."
+      },
+      {
+        "q": "Kuboid hajmi 360 cm³, bo‘yi 10 cm, eni 6 cm. Balandligi?",
+        "o": [
+          "60 cm",
+          "344 cm",
+          "6 cm",
+          "36 cm"
+        ],
+        "a": 2,
+        "e": "360 ÷ (10 × 6) = 6 cm."
+      },
+      {
+        "q": "Akvarium tubi 40 cm × 25 cm. Unga 30 litr suv quyildi. Suv balandligi?",
+        "o": [
+          "30 cm",
+          "3 cm",
+          "300 cm",
+          "0,03 cm"
+        ],
+        "a": 0,
+        "e": "30 litr = 30 000 cm³; 30 000 ÷ 1000 = 30 cm."
+      },
+      {
+        "q": "343 ning kub ildizi?",
+        "o": [
+          "9",
+          "114,3",
+          "49",
+          "7"
+        ],
+        "a": 3,
+        "e": "7 × 7 × 7 = 343."
+      },
+      {
+        "q": "√81 = ?",
+        "o": [
+          "27",
+          "9",
+          "6561",
+          "40,5"
+        ],
+        "a": 1,
+        "e": "9 × 9 = 81."
+      },
+      {
+        "q": "Kub qirrasi 2 marta uzaytirildi. Hajmi necha marta oshdi?",
+        "o": [
+          "2 marta",
+          "8 marta",
+          "4 marta",
+          "6 marta"
+        ],
+        "a": 1,
+        "e": "2 × 2 × 2 = 8."
+      },
+      {
+        "q": "2,5 litr necha cm³?",
+        "o": [
+          "25 cm³",
+          "25 000 cm³",
+          "250 cm³",
+          "2500 cm³"
+        ],
+        "a": 3,
+        "e": "1 litr = 1000 cm³ → 2,5 × 1000 = 2500."
+      },
+      {
+        "q": "Hajm qaysi birlikda o‘lchanadi?",
+        "o": [
+          "cm³",
+          "cm²",
+          "Daraja (°)",
+          "cm"
+        ],
+        "a": 0,
+        "e": "Uch o‘lcham ko‘paytiriladi — kub birlik."
+      },
+      {
+        "q": "Kubning hajmi 1000 cm³. Bitta yog‘ining yuzi?",
+        "o": [
+          "10 cm²",
+          "600 cm²",
+          "100 cm²",
+          "166,7 cm²"
+        ],
+        "a": 2,
+        "e": "Qirra 10 cm (10 × 10 × 10 = 1000); yoq 10 × 10 = 100 cm²."
+      }
+    ],
+    "9": [
+      {
+        "q": "120 o‘quvchining 3/8 qismi futbolni tanladi. Necha nafar?",
+        "o": [
+          "320",
+          "75",
+          "45",
+          "40"
+        ],
+        "a": 2,
+        "e": "3/8 × 120 = 45."
+      },
+      {
+        "q": "Diagrammada ulushlar 1/3, 1/4 va 1/6, qolgani — boshqalar. «Boshqalar» ulushi?",
+        "o": [
+          "1/4",
+          "1/12",
+          "5/12",
+          "3/4"
+        ],
+        "a": 0,
+        "e": "1 − 4/12 − 3/12 − 2/12 = 3/12 = 1/4."
+      },
+      {
+        "q": "Doiraning yarmi 72 talabani ko‘rsatadi. Jami nechta talaba?",
+        "o": [
+          "36",
+          "288",
+          "72",
+          "144"
+        ],
+        "a": 3,
+        "e": "Bo‘lakdan butunga: 72 ÷ 1/2 = 144."
+      },
+      {
+        "q": "30% li bo‘lak 54 kishiga teng. Jami necha kishi so‘ralgan?",
+        "o": [
+          "162",
+          "180",
+          "84",
+          "16,2"
+        ],
+        "a": 1,
+        "e": "1% = 1,8; 100% = 180."
+      },
+      {
+        "q": "250 kishining 18% i «tarix» ni tanladi. Necha kishi?",
+        "o": [
+          "232",
+          "45",
+          "4,5",
+          "13,9"
+        ],
+        "a": 1,
+        "e": "250 × 18 ÷ 100 = 45."
+      },
+      {
+        "q": "Doiraning yarmi va choragi birgalikda necha foiz?",
+        "o": [
+          "25%",
+          "50%",
+          "60%",
+          "75%"
+        ],
+        "a": 3,
+        "e": "50% + 25% = 75%."
+      },
+      {
+        "q": "Ulushlar: 45%, 30% va qolgan bo‘lak 50 kishi. Jami necha kishi?",
+        "o": [
+          "200",
+          "250",
+          "125",
+          "150"
+        ],
+        "a": 0,
+        "e": "Qolgan 25% = 50 → 100% = 200."
+      },
+      {
+        "q": "Butundan bo‘lakka o‘tishda nima qilinadi?",
+        "o": [
+          "Ulushlar qo‘shiladi",
+          "100 ayiriladi",
+          "Ulush jami songa ko‘paytiriladi",
+          "Jami son ulushga bo‘linadi"
+        ],
+        "a": 2,
+        "e": "Guruhdagi son = ulush × jami son."
+      },
+      {
+        "q": "Doiraviy diagrammadagi hamma ulushlar yig‘indisi nechaga teng?",
+        "o": [
+          "50%",
+          "360%",
+          "100%",
+          "Guruhlar soniga"
+        ],
+        "a": 2,
+        "e": "Butun doira — hamma narsa: 1 yoki 100%."
+      },
+      {
+        "q": "Oila byudjeti 4 800 000 so‘m, uning 3/8 qismi oziq-ovqatga. Bu qancha?",
+        "o": [
+          "1 800 000 so‘m",
+          "3 000 000 so‘m",
+          "600 000 so‘m",
+          "1 600 000 so‘m"
+        ],
+        "a": 0,
+        "e": "4 800 000 ÷ 8 × 3 = 1 800 000 so‘m."
+      }
+    ],
+    "10": [
+      {
+        "q": "Kubning nechta qirrasi bor?",
+        "o": [
+          "8",
+          "24",
+          "6",
+          "12"
+        ],
+        "a": 3,
+        "e": "Kub — to‘rtburchakli prizma: 3 × 4 = 12 qirra."
+      },
+      {
+        "q": "Uchburchakli prizmaning nechta uchi bor?",
+        "o": [
+          "5",
+          "6",
+          "9",
+          "3"
+        ],
+        "a": 1,
+        "e": "Ikki asosda 3 tadan: 2 × 3 = 6."
+      },
+      {
+        "q": "To‘rtburchakli piramidaning nechta yog‘i bor?",
+        "o": [
+          "6",
+          "5",
+          "8",
+          "4"
+        ],
+        "a": 1,
+        "e": "1 ta asos + 4 ta uchburchak = 5."
+      },
+      {
+        "q": "Beshburchakli prizmaning nechta yog‘i bor?",
+        "o": [
+          "10",
+          "15",
+          "5",
+          "7"
+        ],
+        "a": 3,
+        "e": "2 ta asos + 5 ta yon yoq = 7."
+      },
+      {
+        "q": "Oltiburchakli piramidaning nechta qirrasi bor?",
+        "o": [
+          "12",
+          "6",
+          "7",
+          "18"
+        ],
+        "a": 0,
+        "e": "Asosda 6 ta + uchga boruvchi 6 ta = 12."
+      },
+      {
+        "q": "Qirrasi 3 cm kub yoyilmasining yuzi?",
+        "o": [
+          "36 cm²",
+          "9 cm²",
+          "54 cm²",
+          "27 cm²"
+        ],
+        "a": 2,
+        "e": "6 ta kvadrat: 6 × 3 × 3 = 54 cm²."
+      },
+      {
+        "q": "Uchburchakli piramidaning nechta yog‘i bor?",
+        "o": [
+          "6",
+          "5",
+          "4",
+          "3"
+        ],
+        "a": 2,
+        "e": "1 ta asos + 3 ta yon yoq = 4."
+      },
+      {
+        "q": "Konserva idishi qaysi jismga o‘xshaydi?",
+        "o": [
+          "Silindr",
+          "Konus",
+          "Prizma",
+          "Piramida"
+        ],
+        "a": 0,
+        "e": "Ikki asosi doira, yon sirti egri."
+      },
+      {
+        "q": "Yoyilmada 2 ta uchburchak va 3 ta to‘g‘ri to‘rtburchak bor. Bu qaysi jism?",
+        "o": [
+          "Kub",
+          "To‘rtburchakli piramida",
+          "Uchburchakli piramida",
+          "Uchburchakli prizma"
+        ],
+        "a": 3,
+        "e": "Ikki teng asos (uchburchak) va to‘rtburchak yon yoqlar — prizma."
+      },
+      {
+        "q": "Quyidagilardan qaysi biri prizma emas?",
+        "o": [
+          "Kuboid",
+          "Konus",
+          "Uchburchakli prizma",
+          "Kub"
+        ],
+        "a": 1,
+        "e": "Konusning asosi bitta va yon sirti egri."
+      }
+    ]
+  }
+}
