@@ -1,0 +1,396 @@
+{
+  "1": [
+    [
+      "Tub son",
+      "Faqat 1 ga va o‘ziga bo‘linadi: 2, 3, 5, 7, 11, 13…"
+    ],
+    [
+      "1 soni",
+      "Tub ham, murakkab ham emas."
+    ],
+    [
+      "EKUB",
+      "Umumiy tub ko‘paytuvchilar kichik darajasi bilan."
+    ],
+    [
+      "EKUK",
+      "Hamma tub ko‘paytuvchilar katta darajasi bilan."
+    ],
+    [
+      "24 va 36",
+      "24 = 2³ · 3, 36 = 2² · 3²; EKUB = 12, EKUK = 72."
+    ],
+    [
+      "Tekshirish",
+      "EKUB · EKUK = sonlar ko‘paytmasi: 12 · 72 = 24 · 36."
+    ],
+    [
+      "Ildizlar",
+      "√81 = 9, ∛64 = 4."
+    ],
+    [
+      "EKUB yoki EKUK?",
+      "Bir xil guruhlarga bo‘lish — EKUB, yana birga bo‘lish — EKUK."
+    ],
+    [
+      "Eslab qolish",
+      "EKUB — bo‘lish, kichik; EKUK — karrali, katta."
+    ]
+  ],
+  "2": [
+    [
+      "Bir xil ishora",
+      "Modullar qo‘shiladi, ishora saqlanadi: −3 + (−5) = −8."
+    ],
+    [
+      "Har xil ishora",
+      "Kattasidan kichigi ayiriladi, kattasining ishorasi: −9 + 4 = −5."
+    ],
+    [
+      "Ayirish",
+      "Qarama-qarshi sonni qo‘shish: 3 − (−7) = 10."
+    ],
+    [
+      "Ko‘paytirish ishorasi",
+      "Bir xil — musbat, har xil — manfiy."
+    ],
+    [
+      "Ratsional son",
+      "p/q ko‘rinishida: 1/3, 0,25, −4."
+    ],
+    [
+      "Irratsional son",
+      "Kasr bilan yozilmaydi: √2, π."
+    ],
+    [
+      "Haqiqiy sonlar",
+      "Ratsional va irratsional birga."
+    ],
+    [
+      "−3² va (−3)²",
+      "−9 va 9: birinchisida kvadrat faqat 3 ga tegishli."
+    ]
+  ],
+  "3": [
+    [
+      "Yaxlitlash qoidasi",
+      "O‘ngdagi raqam 0–4 — o‘zgarmaydi, 5–9 — 1 ga oshadi."
+    ],
+    [
+      "Ahamiyatli raqamlar",
+      "Birinchi noldan farqli raqamdan boshlanadi."
+    ],
+    [
+      "0,00407",
+      "Ahamiyatli raqamlari: 4, 0 va 7."
+    ],
+    [
+      "Chamalash",
+      "Har sonni 1 ta ahamiyatli raqamgacha yaxlitlaymiz."
+    ],
+    [
+      "3,746 → o‘ndan birlar",
+      "3,7."
+    ],
+    [
+      "49,2 · 6,1",
+      "Chamalash: 50 · 6 = 300."
+    ],
+    [
+      "Xato: ikki marta yaxlitlash",
+      "3,746 → 3,75 → 3,8 xato; asl sondan bir marta."
+    ],
+    [
+      "Eslab qolish",
+      "To‘rtgacha — tinch, beshdan — tepaga."
+    ]
+  ],
+  "4": [
+    [
+      "aᵐ · aⁿ",
+      "aᵐ⁺ⁿ — ko‘rsatkichlar qo‘shiladi."
+    ],
+    [
+      "aᵐ ÷ aⁿ",
+      "aᵐ⁻ⁿ — ayiriladi (a ≠ 0)."
+    ],
+    [
+      "(aᵐ)ⁿ",
+      "aᵐⁿ — ko‘paytiriladi."
+    ],
+    [
+      "(ab)ⁿ",
+      "aⁿbⁿ."
+    ],
+    [
+      "a⁰",
+      "1 (a ≠ 0)."
+    ],
+    [
+      "Qavs oldida «−»",
+      "Hamma ishora almashadi: a − (b − c) = a − b + c."
+    ],
+    [
+      "(3a²)³",
+      "27a⁶."
+    ],
+    [
+      "Xato: 2³ · 2⁴ = 2¹²",
+      "To‘g‘risi 2⁷: ko‘rsatkichlar qo‘shiladi."
+    ],
+    [
+      "Yoyib yozish",
+      "2³ · 2² = (2·2·2)·(2·2) = 2⁵."
+    ]
+  ],
+  "5": [
+    [
+      "Birhad",
+      "Son va harflar ko‘paytmasi: 5x²y."
+    ],
+    [
+      "Ko‘phad",
+      "Birhadlar yig‘indisi."
+    ],
+    [
+      "O‘xshash hadlar",
+      "Harfiy qismi bir xil: 3x² va −7x²."
+    ],
+    [
+      "Birhad · ko‘phad",
+      "a(b + c) = ab + ac."
+    ],
+    [
+      "Ko‘phad · ko‘phad",
+      "(a + b)(c + d) = ac + ad + bc + bd."
+    ],
+    [
+      "Qavsdan chiqarish",
+      "6x³ − 9x² = 3x²(2x − 3)."
+    ],
+    [
+      "Guruhlash",
+      "ax + ay + 2x + 2y = (x + y)(a + 2)."
+    ],
+    [
+      "Xato: 3x² + 2x = 5x³",
+      "Darajasi har xil hadlar qo‘shilmaydi."
+    ]
+  ],
+  "6": [
+    [
+      "(a + b)²",
+      "a² + 2ab + b²."
+    ],
+    [
+      "(a − b)²",
+      "a² − 2ab + b²."
+    ],
+    [
+      "a² − b²",
+      "(a − b)(a + b)."
+    ],
+    [
+      "(a + b)³",
+      "a³ + 3a²b + 3ab² + b³."
+    ],
+    [
+      "a³ + b³",
+      "(a + b)(a² − ab + b²)."
+    ],
+    [
+      "a³ − b³",
+      "(a − b)(a² + ab + b²)."
+    ],
+    [
+      "101 · 99",
+      "(100 + 1)(100 − 1) = 9999."
+    ],
+    [
+      "Xato: (a + b)² = a² + b²",
+      "2ab yetishmaydi: (3 + 4)² = 49, 9 + 16 = 25."
+    ],
+    [
+      "Eslab qolish",
+      "Birinchining kvadrati, ikkilangan ko‘paytma, ikkinchining kvadrati."
+    ]
+  ],
+  "7": [
+    [
+      "Algebraik kasr",
+      "Harfli oddiy kasr; maxraj nol bo‘lmasin."
+    ],
+    [
+      "Qisqartirish",
+      "Avval surat va maxrajni ko‘paytuvchilarga ajratamiz."
+    ],
+    [
+      "(x² − 9)/(x + 3)",
+      "x − 3 (x ≠ −3)."
+    ],
+    [
+      "Qo‘shish",
+      "Umumiy maxrajga keltiramiz: 2/x + 3/(2x) = 7/(2x)."
+    ],
+    [
+      "Ko‘paytirish",
+      "Surat suratga, maxraj maxrajga."
+    ],
+    [
+      "Bo‘lish",
+      "Ikkinchi kasrni ag‘darib ko‘paytiramiz."
+    ],
+    [
+      "Mumkin bo‘lmagan qiymat",
+      "Maxrajni nolga aylantiradi: 5/(x − 7) da x ≠ 7."
+    ],
+    [
+      "Xato: (x + 3)/3 ni qisqartirish",
+      "Qo‘shiluvchi qisqarmaydi."
+    ],
+    [
+      "Eslab qolish",
+      "Avval ajrat, keyin qisqart."
+    ]
+  ],
+  "8": [
+    [
+      "Tenglama",
+      "Tarozi: ikkala tomonga bir xil ish qilinadi."
+    ],
+    [
+      "Hadni o‘tkazish",
+      "Narigi tomonga o‘tsa ishorasi almashadi (al-jabr)."
+    ],
+    [
+      "ax = b",
+      "a ≠ 0 bo‘lsa, x = b/a."
+    ],
+    [
+      "0 · x = 5",
+      "Ildiz yo‘q."
+    ],
+    [
+      "0 · x = 0",
+      "Cheksiz ko‘p ildiz."
+    ],
+    [
+      "5x − 7 = 2x + 8",
+      "3x = 15, x = 5."
+    ],
+    [
+      "Yig‘indi va farq",
+      "x + x + 8 = 50 → 21 va 29."
+    ],
+    [
+      "Tekshirish",
+      "Topilgan x ni tenglamaga qo‘yib ko‘ring."
+    ]
+  ],
+  "9": [
+    [
+      "Nuqta (x; y)",
+      "Avval abssissa, keyin ordinata."
+    ],
+    [
+      "Chiziqli funksiya",
+      "y = kx + b, grafigi to‘g‘ri chiziq."
+    ],
+    [
+      "k > 0",
+      "Chiziq ko‘tariladi."
+    ],
+    [
+      "k < 0",
+      "Chiziq pasayadi."
+    ],
+    [
+      "k = 0",
+      "Chiziq gorizontal."
+    ],
+    [
+      "b",
+      "Grafik y o‘qini (0; b) nuqtada kesadi."
+    ],
+    [
+      "Parallel chiziqlar",
+      "k lar teng, b lar har xil."
+    ],
+    [
+      "Taksi misoli",
+      "b — o‘tirish haqi, k — har km narxi."
+    ],
+    [
+      "Xato",
+      "(2; 5) va (5; 2) — har xil nuqtalar."
+    ]
+  ],
+  "10": [
+    [
+      "Sistema yechimi",
+      "Ikkala tenglamani to‘g‘ri qiladigan (x; y) juftlik."
+    ],
+    [
+      "O‘rniga qo‘yish",
+      "Bir noma’lumni ifodalab, ikkinchisiga qo‘yamiz."
+    ],
+    [
+      "Qo‘shish usuli",
+      "Qo‘shganda bitta noma’lum yo‘qoladi."
+    ],
+    [
+      "Kesishgan chiziqlar",
+      "1 ta yechim."
+    ],
+    [
+      "Parallel chiziqlar",
+      "Yechim yo‘q."
+    ],
+    [
+      "Ustma-ust chiziqlar",
+      "Cheksiz ko‘p yechim."
+    ],
+    [
+      "x + y = 10, x − y = 4",
+      "(7; 3)."
+    ],
+    [
+      "Xato",
+      "Faqat x ni topib to‘xtash; javob — juftlik."
+    ]
+  ],
+  "11": [
+    [
+      "Qo‘shish qoidasi",
+      "«Yoki» — variantlar qo‘shiladi."
+    ],
+    [
+      "Ko‘paytirish qoidasi",
+      "«Va», «keyin» — variantlar ko‘paytiriladi."
+    ],
+    [
+      "O‘rin almashtirish",
+      "n ta narsani qatorga terish: n!."
+    ],
+    [
+      "n!",
+      "1 · 2 · … · n: 5! = 120."
+    ],
+    [
+      "3 ko‘ylak va 4 shim",
+      "3 · 4 = 12 to‘plam."
+    ],
+    [
+      "1, 2, 3 dan ikki xonali",
+      "Takrorlamasdan 3 · 2 = 6."
+    ],
+    [
+      "Variantlar daraxti",
+      "Kichik masalada chizib ko‘ring."
+    ],
+    [
+      "Xato: «yoki» ni ko‘paytirish",
+      "3 choy yoki 2 sharbat — 5 usul."
+    ]
+  ]
+}

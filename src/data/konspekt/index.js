@@ -130,6 +130,9 @@ export const konspektCourses = {
   'matematika-6': { key: 'matematika-6-konspekt', dir: 'matematika-6', grade: '6', subject: 'matematika', title: 'Matematika', period: 'Algebra, kasrlar, nisbat va foizlar, burchaklar, doira, tezlik va hajm', midterm: 5,
     ru: { title: 'Математика', period: 'Алгебра, дроби, отношения и проценты, углы, круг, скорость и объём' },
     en: { title: 'Mathematics', period: 'Algebra, Fractions, Ratios and Percentages, Angles, Circles, Speed and Volume' } },
+  'algebra-7': { key: 'algebra-7-konspekt', dir: 'algebra-7', grade: '7', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Sonlar, ifodalar, ko‘phadlar, chiziqli tenglama va funksiya, kombinatorika', midterm: 5,
+    ru: { title: 'Алгебра', period: 'Числа, выражения, многочлены, линейные уравнения и функции, комбинаторика' },
+    en: { title: 'Algebra', period: 'Numbers, Expressions, Polynomials, Linear Equations and Functions, Combinatorics' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

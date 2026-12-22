@@ -914,6 +914,77 @@
     }
    ]
   },
+  "algebra-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Tub ko‘paytuvchilar, EKUB va EKUK, ildizlar",
+     "section": "Yangi dastur, 1-bob",
+     "cards": 9
+    },
+    {
+     "id": 2,
+     "title": "Butun, ratsional va haqiqiy sonlar",
+     "section": "Yangi dastur, 2-bob",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Yaxlitlash va chamalash",
+     "section": "Yangi dastur, 3-bob",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Algebraik ifodalar va natural ko‘rsatkichli daraja",
+     "section": "1-bob. Algebraik ifodalar va daraja",
+     "cards": 9
+    },
+    {
+     "id": 5,
+     "title": "Birhad va ko‘phadlar",
+     "section": "1-bob. Algebraik ifodalar va daraja",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Qisqa ko‘paytirish formulalari",
+     "section": "2-bob. Qisqa ko‘paytirish formulalari",
+     "cards": 9
+    },
+    {
+     "id": 7,
+     "title": "Algebraik kasrlar",
+     "section": "3-bob. Algebraik kasrlar",
+     "cards": 9
+    },
+    {
+     "id": 8,
+     "title": "Chiziqli tenglama va matnli masalalar",
+     "section": "4-bob. Chiziqli tenglama",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Koordinatalar sistemasi va chiziqli funksiya",
+     "section": "5-bob. Chiziqli funksiya",
+     "cards": 9
+    },
+    {
+     "id": 10,
+     "title": "Chiziqli tenglamalar sistemasi",
+     "section": "6-bob. Chiziqli tenglamalar sistemasi",
+     "cards": 8
+    },
+    {
+     "id": 11,
+     "title": "Kombinatorika asoslari",
+     "section": "7-bob. Ma’lumotlar bilan ishlash",
+     "cards": 8
+    }
+   ]
+  },
   "biologiya-10": {
    "langs": [],
    "topics": [

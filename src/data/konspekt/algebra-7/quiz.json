@@ -1,0 +1,1236 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Qaysi son tub?",
+        "o": [
+          "21",
+          "1",
+          "13",
+          "15"
+        ],
+        "a": 2,
+        "e": "13 faqat 1 ga va o‘ziga bo‘linadi."
+      },
+      {
+        "q": "1 soni qanday son?",
+        "o": [
+          "Tub ham, murakkab ham emas",
+          "Tub",
+          "Murakkab",
+          "Juft tub"
+        ],
+        "a": 0,
+        "e": "Tub son ta’rifiga 1 kirmaydi."
+      },
+      {
+        "q": "24 va 36 ning EKUB i nechaga teng?",
+        "o": [
+          "13",
+          "24",
+          "72",
+          "12"
+        ],
+        "a": 3,
+        "e": "Umumiy ko‘paytuvchilar kichik darajada: 12."
+      },
+      {
+        "q": "12 va 18 ning EKUK i nechaga teng?",
+        "o": [
+          "216",
+          "36",
+          "72",
+          "6"
+        ],
+        "a": 1,
+        "e": "Hamma ko‘paytuvchilar katta darajada: 36."
+      },
+      {
+        "q": "√81 + ∛8 nechaga teng?",
+        "o": [
+          "18",
+          "11",
+          "7",
+          "13"
+        ],
+        "a": 1,
+        "e": "√81 = 9, ∛8 = 2."
+      },
+      {
+        "q": "14 ta olma va 21 ta nokni eng ko‘p nechta bir xil paketga bo‘lish mumkin?",
+        "o": [
+          "8 ta",
+          "35 ta",
+          "42 ta",
+          "7 ta"
+        ],
+        "a": 3,
+        "e": "Bu EKUB: 7 ta."
+      },
+      {
+        "q": "Bir avtobus har 10 daqiqada, ikkinchisi har 15 daqiqada jo‘naydi. Birga jo‘nagandan keyin necha daqiqadan so‘ng yana birga jo‘naydi?",
+        "o": [
+          "30 daqiqa",
+          "25 daqiqa",
+          "150 daqiqa",
+          "5 daqiqa"
+        ],
+        "a": 0,
+        "e": "Bu EKUK: 30."
+      },
+      {
+        "q": "18 va 30 ning EKUB i nechaga teng?",
+        "o": [
+          "90",
+          "12",
+          "6",
+          "18"
+        ],
+        "a": 2,
+        "e": "Umumiy ko‘paytuvchilar kichik darajada: 6."
+      },
+      {
+        "q": "16 va 40 ning EKUK i nechaga teng?",
+        "o": [
+          "160",
+          "640",
+          "80",
+          "8"
+        ],
+        "a": 2,
+        "e": "Hamma ko‘paytuvchilar katta darajada: 80."
+      },
+      {
+        "q": "√100 + ∛27 nechaga teng?",
+        "o": [
+          "13",
+          "7",
+          "19",
+          "30"
+        ],
+        "a": 0,
+        "e": "√100 = 10, ∛27 = 3."
+      }
+    ],
+    "2": [
+      {
+        "q": "Qaysi son irratsional?",
+        "o": [
+          "√9",
+          "0,25",
+          "−4",
+          "√2"
+        ],
+        "a": 3,
+        "e": "√2 kasr bilan yozilmaydi."
+      },
+      {
+        "q": "√16 qanday son?",
+        "o": [
+          "Kasr ham emas, butun ham emas",
+          "Ratsional",
+          "Manfiy",
+          "Irratsional"
+        ],
+        "a": 1,
+        "e": "√16 = 4."
+      },
+      {
+        "q": "−3 + 7 nechaga teng?",
+        "o": [
+          "−10",
+          "4",
+          "12",
+          "−4"
+        ],
+        "a": 1,
+        "e": "Har xil ishora: 7 − 3 = 4."
+      },
+      {
+        "q": "3 − (−4) nechaga teng?",
+        "o": [
+          "−1",
+          "−7",
+          "2",
+          "7"
+        ],
+        "a": 3,
+        "e": "Qarama-qarshisini qo‘shamiz: 3 + 4."
+      },
+      {
+        "q": "(−2) · (−3) nechaga teng?",
+        "o": [
+          "6",
+          "−5",
+          "5",
+          "−6"
+        ],
+        "a": 0,
+        "e": "Minus karra minus — plus."
+      },
+      {
+        "q": "−2 · (5 − 8) + 12 ÷ (−4) nechaga teng?",
+        "o": [
+          "−9",
+          "6",
+          "3",
+          "9"
+        ],
+        "a": 2,
+        "e": "−2 · (−3) = 6, 12 ÷ (−4) = −3."
+      },
+      {
+        "q": "−3² nechaga teng?",
+        "o": [
+          "9",
+          "−6",
+          "−9",
+          "6"
+        ],
+        "a": 2,
+        "e": "Kvadrat faqat 3 ga tegishli: −9."
+      },
+      {
+        "q": "−4 + 9 nechaga teng?",
+        "o": [
+          "5",
+          "15",
+          "−13",
+          "−5"
+        ],
+        "a": 0,
+        "e": "Har xil ishora: 9 − 4 = 5."
+      },
+      {
+        "q": "4 − (−5) nechaga teng?",
+        "o": [
+          "−9",
+          "2",
+          "−1",
+          "9"
+        ],
+        "a": 3,
+        "e": "Qarama-qarshisini qo‘shamiz: 4 + 5."
+      },
+      {
+        "q": "(−3) · (−4) nechaga teng?",
+        "o": [
+          "−12",
+          "12",
+          "7",
+          "−7"
+        ],
+        "a": 1,
+        "e": "Minus karra minus — plus."
+      }
+    ],
+    "3": [
+      {
+        "q": "0,00407 sonidagi ahamiyatli raqamlar qaysilar?",
+        "o": [
+          "Faqat 4",
+          "4, 0 va 7",
+          "Faqat 4 va 7",
+          "0, 0, 4, 0 va 7"
+        ],
+        "a": 1,
+        "e": "Birinchi noldan farqli raqamdan boshlanadi."
+      },
+      {
+        "q": "3,746 ni o‘ndan birlargacha qanday yaxlitlash xato?",
+        "o": [
+          "Keyingi raqamga qarab",
+          "Faqat bir marta",
+          "Bir marta asl sondan",
+          "Avval 3,75 ga, keyin 3,8 ga"
+        ],
+        "a": 3,
+        "e": "Yaxlitlash bir marta bajariladi."
+      },
+      {
+        "q": "12 473 ni yuzlargacha yaxlitlang.",
+        "o": [
+          "12 500",
+          "12 400",
+          "12 000",
+          "12 470"
+        ],
+        "a": 0,
+        "e": "Yuzlar xonasidan keyingi raqamga qaraymiz: 12 500."
+      },
+      {
+        "q": "2,14 ni o‘ndan birlar xonasigacha yaxlitlang.",
+        "o": [
+          "1,8",
+          "2,3",
+          "2,1",
+          "2"
+        ],
+        "a": 2,
+        "e": "Keyingi raqamga qaraymiz: 2,1."
+      },
+      {
+        "q": "49,2 · 6,1 taxminan nechaga teng (chamalang)?",
+        "o": [
+          "30",
+          "600",
+          "300",
+          "3000"
+        ],
+        "a": 2,
+        "e": "50 · 6 = 300."
+      },
+      {
+        "q": "4467 ni minglargacha yaxlitlang.",
+        "o": [
+          "4000",
+          "5000",
+          "4500",
+          "3000"
+        ],
+        "a": 0,
+        "e": "Yuzlar raqami 4 — o‘zgarmaydi: 4000."
+      },
+      {
+        "q": "15 594 ni yuzlargacha yaxlitlang.",
+        "o": [
+          "15 590",
+          "16 000",
+          "15 500",
+          "15 600"
+        ],
+        "a": 3,
+        "e": "Yuzlar xonasidan keyingi raqamga qaraymiz: 15 600."
+      },
+      {
+        "q": "3,513 ni o‘ndan birlar xonasigacha yaxlitlang.",
+        "o": [
+          "3,7",
+          "3,5",
+          "3,2",
+          "4"
+        ],
+        "a": 1,
+        "e": "Keyingi raqamga qaraymiz: 3,5."
+      },
+      {
+        "q": "19,8 · 4,9 taxminan nechaga teng (chamalang)?",
+        "o": [
+          "1000",
+          "100",
+          "10",
+          "200"
+        ],
+        "a": 1,
+        "e": "20 · 5 = 100."
+      },
+      {
+        "q": "5478 ni minglargacha yaxlitlang.",
+        "o": [
+          "4000",
+          "5500",
+          "6000",
+          "5000"
+        ],
+        "a": 3,
+        "e": "Yuzlar raqami 4 — o‘zgarmaydi: 5000."
+      }
+    ],
+    "4": [
+      {
+        "q": "Qaysi tenglik to‘g‘ri (a ≠ 0)?",
+        "o": [
+          "a⁰ = 1",
+          "a⁰ = a",
+          "a¹ = 1",
+          "a⁰ = 0"
+        ],
+        "a": 0,
+        "e": "Har qanday nolmas son nolinchi darajada 1."
+      },
+      {
+        "q": "2³ · 2² ÷ 2³ nechaga teng?",
+        "o": [
+          "8",
+          "5",
+          "4",
+          "3"
+        ],
+        "a": 2,
+        "e": "2^(3 + 2 − 3) = 2²."
+      },
+      {
+        "q": "x³ · x² = xᵖ bo‘lsa, p nechaga teng?",
+        "o": [
+          "4",
+          "1",
+          "5",
+          "6"
+        ],
+        "a": 2,
+        "e": "Ko‘paytirishda ko‘rsatkichlar qo‘shiladi."
+      },
+      {
+        "q": "(a²)³ = aᵖ bo‘lsa, p nechaga teng?",
+        "o": [
+          "6",
+          "8",
+          "7",
+          "5"
+        ],
+        "a": 0,
+        "e": "Darajani darajaga ko‘tarishda ko‘paytiriladi."
+      },
+      {
+        "q": "5x − (2x − 7) ifodaning x = 2 dagi qiymati qancha?",
+        "o": [
+          "−1",
+          "7",
+          "−8",
+          "13"
+        ],
+        "a": 3,
+        "e": "Qavs ochilganda ishoralar almashadi: 3x + 7."
+      },
+      {
+        "q": "(2a²)³ = Na⁶ bo‘lsa, N nechaga teng?",
+        "o": [
+          "12",
+          "8",
+          "4",
+          "6"
+        ],
+        "a": 1,
+        "e": "2³ = 8."
+      },
+      {
+        "q": "3⁴ · 3³ ÷ 3⁴ nechaga teng?",
+        "o": [
+          "9",
+          "27",
+          "6561",
+          "81"
+        ],
+        "a": 1,
+        "e": "3^(4 + 3 − 4) = 3³."
+      },
+      {
+        "q": "x⁴ · x³ = xᵖ bo‘lsa, p nechaga teng?",
+        "o": [
+          "12",
+          "1",
+          "8",
+          "7"
+        ],
+        "a": 3,
+        "e": "Ko‘paytirishda ko‘rsatkichlar qo‘shiladi."
+      },
+      {
+        "q": "(a³)⁴ = aᵖ bo‘lsa, p nechaga teng?",
+        "o": [
+          "12",
+          "13",
+          "81",
+          "7"
+        ],
+        "a": 0,
+        "e": "Darajani darajaga ko‘tarishda ko‘paytiriladi."
+      },
+      {
+        "q": "6x − (3x − 8) ifodaning x = 3 dagi qiymati qancha?",
+        "o": [
+          "19",
+          "−7",
+          "17",
+          "1"
+        ],
+        "a": 2,
+        "e": "Qavs ochilganda ishoralar almashadi: 3x + 8."
+      }
+    ],
+    "5": [
+      {
+        "q": "O‘xshash hadlar juftini toping.",
+        "o": [
+          "3x² va 3x",
+          "2xy va 2x",
+          "3x² va −7x²",
+          "5a va 5b"
+        ],
+        "a": 2,
+        "e": "Harfiy qismi bir xil bo‘lishi kerak."
+      },
+      {
+        "q": "3x² + 2x ni bitta hadga keltirsa bo‘ladimi?",
+        "o": [
+          "Yo‘q, hadlar o‘xshash emas",
+          "Ha, 6x³",
+          "Ha, 5x²",
+          "Ha, 5x³"
+        ],
+        "a": 0,
+        "e": "Darajalar har xil."
+      },
+      {
+        "q": "(x + 2)(x − 4) = x² + mx + n bo‘lsa, m nechaga teng?",
+        "o": [
+          "−8",
+          "5",
+          "6",
+          "−2"
+        ],
+        "a": 3,
+        "e": "−4x + 2x = −2x."
+      },
+      {
+        "q": "(x + 3)(x + 2) = x² + mx + n bo‘lsa, n nechaga teng?",
+        "o": [
+          "5",
+          "6",
+          "9",
+          "12"
+        ],
+        "a": 1,
+        "e": "Ozod had: 3 · 2."
+      },
+      {
+        "q": "7y² − 2y² + 1y² ni soddalashtiring.",
+        "o": [
+          "12y²",
+          "6y²",
+          "4y²",
+          "10y²"
+        ],
+        "a": 1,
+        "e": "7 − 2 + 1 = 6."
+      },
+      {
+        "q": "4x³ − 6x² ifodada qavsdan chiqariladigan eng katta son ko‘paytuvchi qaysi?",
+        "o": [
+          "6",
+          "3",
+          "4",
+          "2"
+        ],
+        "a": 3,
+        "e": "EKUB(4, 6) = 2."
+      },
+      {
+        "q": "(x + 2)(x + 1) ko‘paytmaning x = 3 dagi qiymati qancha?",
+        "o": [
+          "20",
+          "11",
+          "9",
+          "12"
+        ],
+        "a": 0,
+        "e": "5 · 4 = 20."
+      },
+      {
+        "q": "(x + 3)(x − 5) = x² + mx + n bo‘lsa, m nechaga teng?",
+        "o": [
+          "5",
+          "−15",
+          "−2",
+          "8"
+        ],
+        "a": 2,
+        "e": "−5x + 3x = −2x."
+      },
+      {
+        "q": "(x + 4)(x + 3) = x² + mx + n bo‘lsa, n nechaga teng?",
+        "o": [
+          "16",
+          "24",
+          "12",
+          "7"
+        ],
+        "a": 2,
+        "e": "Ozod had: 4 · 3."
+      },
+      {
+        "q": "8y² − 3y² + 2y² ni soddalashtiring.",
+        "o": [
+          "7y²",
+          "13y²",
+          "3y²",
+          "14y²"
+        ],
+        "a": 0,
+        "e": "8 − 3 + 2 = 7."
+      }
+    ],
+    "6": [
+      {
+        "q": "(a + b)² qaysi ifodaga teng?",
+        "o": [
+          "2a + 2b",
+          "a² + ab + b²",
+          "a² + b²",
+          "a² + 2ab + b²"
+        ],
+        "a": 3,
+        "e": "Ikkilangan ko‘paytma unutilmaydi."
+      },
+      {
+        "q": "101 · 99 ni qisqa ko‘paytirish formulasi bilan hisoblang.",
+        "o": [
+          "10 001",
+          "9999",
+          "9998",
+          "10 000"
+        ],
+        "a": 1,
+        "e": "100² − 1² = 9999."
+      },
+      {
+        "q": "52² − 48² nechaga teng?",
+        "o": [
+          "16",
+          "400",
+          "4",
+          "200"
+        ],
+        "a": 1,
+        "e": "(52 − 48)(52 + 48) = 400."
+      },
+      {
+        "q": "51² ni (50 + 1)² formulasi bilan hisoblang.",
+        "o": [
+          "2602",
+          "2551",
+          "2501",
+          "2601"
+        ],
+        "a": 3,
+        "e": "2500 + 100 + 1 = 2601."
+      },
+      {
+        "q": "(2x + 3)² = 4x² + Nx + 9 bo‘lsa, N nechaga teng?",
+        "o": [
+          "12",
+          "5",
+          "24",
+          "6"
+        ],
+        "a": 0,
+        "e": "2 · 2x · 3 = 12x."
+      },
+      {
+        "q": "4³ − 1³ nechaga teng?",
+        "o": [
+          "27",
+          "15",
+          "63",
+          "51"
+        ],
+        "a": 2,
+        "e": "(4 − 1)(16 + 4 + 1) = 63."
+      },
+      {
+        "q": "52 · 48 ni qisqa ko‘paytirish formulasi bilan hisoblang.",
+        "o": [
+          "2498",
+          "2504",
+          "2496",
+          "2500"
+        ],
+        "a": 2,
+        "e": "50² − 2² = 2496."
+      },
+      {
+        "q": "55² − 47² nechaga teng?",
+        "o": [
+          "816",
+          "8",
+          "204",
+          "64"
+        ],
+        "a": 0,
+        "e": "(55 − 47)(55 + 47) = 816."
+      },
+      {
+        "q": "32² ni (30 + 2)² formulasi bilan hisoblang.",
+        "o": [
+          "904",
+          "964",
+          "1026",
+          "1024"
+        ],
+        "a": 3,
+        "e": "900 + 120 + 4 = 1024."
+      },
+      {
+        "q": "(3x + 4)² = 9x² + Nx + 16 bo‘lsa, N nechaga teng?",
+        "o": [
+          "48",
+          "24",
+          "7",
+          "12"
+        ],
+        "a": 1,
+        "e": "2 · 3x · 4 = 24x."
+      }
+    ],
+    "7": [
+      {
+        "q": "(x + 3)/3 kasrni qisqartirish mumkinmi?",
+        "o": [
+          "Ha, x + 1 ga teng",
+          "Yo‘q, 3 qo‘shiluvchi",
+          "Ha, 3x ga teng",
+          "Ha, x ga teng"
+        ],
+        "a": 1,
+        "e": "Faqat ko‘paytuvchi qisqaradi."
+      },
+      {
+        "q": "3/(x − 2) kasrda x qaysi qiymatni qabul qila olmaydi?",
+        "o": [
+          "−2",
+          "3",
+          "5",
+          "2"
+        ],
+        "a": 3,
+        "e": "x − 2 = 0 bo‘lsa, maxraj nol bo‘ladi."
+      },
+      {
+        "q": "(x² − 4)/(x + 2) ni qisqartirib, x = 5 dagi qiymatini toping.",
+        "o": [
+          "3",
+          "5",
+          "21",
+          "7"
+        ],
+        "a": 0,
+        "e": "Kasr x − 2 ga teng: 5 − 2."
+      },
+      {
+        "q": "1/a + 1/(2a) = N/(2a) bo‘lsa, N nechaga teng?",
+        "o": [
+          "4",
+          "5",
+          "3",
+          "2"
+        ],
+        "a": 2,
+        "e": "1/a = 2/(2a); 2 + 1 = 3."
+      },
+      {
+        "q": "(a²/4) ÷ (a/2) ifodaning a = 4 dagi qiymati qancha?",
+        "o": [
+          "8",
+          "4",
+          "2",
+          "0,5"
+        ],
+        "a": 2,
+        "e": "Natija a · 2/4."
+      },
+      {
+        "q": "4/(x − 4) kasrda x qaysi qiymatni qabul qila olmaydi?",
+        "o": [
+          "4",
+          "8",
+          "5",
+          "−4"
+        ],
+        "a": 0,
+        "e": "x − 4 = 0 bo‘lsa, maxraj nol bo‘ladi."
+      },
+      {
+        "q": "(x² − 9)/(x + 3) ni qisqartirib, x = 7 dagi qiymatini toping.",
+        "o": [
+          "40",
+          "7",
+          "10",
+          "4"
+        ],
+        "a": 3,
+        "e": "Kasr x − 3 ga teng: 7 − 3."
+      },
+      {
+        "q": "1/a + 1/(3a) = N/(3a) bo‘lsa, N nechaga teng?",
+        "o": [
+          "2",
+          "4",
+          "3",
+          "6"
+        ],
+        "a": 1,
+        "e": "1/a = 3/(3a); 3 + 1 = 4."
+      },
+      {
+        "q": "(a²/9) ÷ (a/3) ifodaning a = 18 dagi qiymati qancha?",
+        "o": [
+          "0,666667",
+          "6",
+          "36",
+          "54"
+        ],
+        "a": 1,
+        "e": "Natija a · 3/9."
+      },
+      {
+        "q": "5/(x − 6) kasrda x qaysi qiymatni qabul qila olmaydi?",
+        "o": [
+          "5",
+          "11",
+          "−6",
+          "6"
+        ],
+        "a": 3,
+        "e": "x − 6 = 0 bo‘lsa, maxraj nol bo‘ladi."
+      }
+    ],
+    "8": [
+      {
+        "q": "3(x − 2) = 3x + 1 tenglama nechta ildizga ega?",
+        "o": [
+          "Ildizi yo‘q",
+          "Bitta",
+          "Ikkita",
+          "Cheksiz ko‘p"
+        ],
+        "a": 0,
+        "e": "0 · x = 7 hosil bo‘ladi."
+      },
+      {
+        "q": "0 · x = 0 tenglama nechta ildizga ega?",
+        "o": [
+          "Ikkita",
+          "Bitta",
+          "Cheksiz ko‘p",
+          "Ildizi yo‘q"
+        ],
+        "a": 2,
+        "e": "Har qanday x mos keladi."
+      },
+      {
+        "q": "3x + 3 = 9 tenglamani yeching.",
+        "o": [
+          "x = 6",
+          "x = 5",
+          "x = 2",
+          "x = 4"
+        ],
+        "a": 2,
+        "e": "3x = 6, x = 2."
+      },
+      {
+        "q": "6x − 5 = 2x + 7 tenglamani yeching.",
+        "o": [
+          "x = 3",
+          "x = 0,5",
+          "x = 1,5",
+          "x = 4"
+        ],
+        "a": 0,
+        "e": "4x = 12, x = 3."
+      },
+      {
+        "q": "Ikki sonning yig‘indisi 50, biri ikkinchisidan 8 ta katta. Kichik son qaysi?",
+        "o": [
+          "25",
+          "42",
+          "29",
+          "21"
+        ],
+        "a": 3,
+        "e": "2x + 8 = 50, x = 21."
+      },
+      {
+        "q": "3 ta bir xil daftar va 4000 so‘mlik kitob uchun 10 000 so‘m to‘landi. Bitta daftar narxi qancha?",
+        "o": [
+          "3333,333333 so‘m",
+          "2000 so‘m",
+          "6000 so‘m",
+          "2500 so‘m"
+        ],
+        "a": 1,
+        "e": "3x = 6000, x = 2000."
+      },
+      {
+        "q": "4x + 4 = 16 tenglamani yeching.",
+        "o": [
+          "x = 5",
+          "x = 3",
+          "x = 12",
+          "x = 6"
+        ],
+        "a": 1,
+        "e": "4x = 12, x = 3."
+      },
+      {
+        "q": "7x − 6 = 3x + 10 tenglamani yeching.",
+        "o": [
+          "x = 5",
+          "x = 1,6",
+          "x = 1",
+          "x = 4"
+        ],
+        "a": 3,
+        "e": "4x = 16, x = 4."
+      },
+      {
+        "q": "Ikki sonning yig‘indisi 60, biri ikkinchisidan 10 ta katta. Kichik son qaysi?",
+        "o": [
+          "25",
+          "50",
+          "30",
+          "35"
+        ],
+        "a": 0,
+        "e": "2x + 10 = 60, x = 25."
+      },
+      {
+        "q": "4 ta bir xil daftar va 5000 so‘mlik kitob uchun 15 000 so‘m to‘landi. Bitta daftar narxi qancha?",
+        "o": [
+          "3000 so‘m",
+          "3750 so‘m",
+          "2500 so‘m",
+          "10 000 so‘m"
+        ],
+        "a": 2,
+        "e": "4x = 10 000, x = 2500."
+      }
+    ],
+    "9": [
+      {
+        "q": "y = 4x + 1 va y = 4x − 3 grafiklari qanday joylashgan?",
+        "o": [
+          "Perpendikulyar",
+          "Ustma-ust tushadi",
+          "Parallel",
+          "Kesishadi"
+        ],
+        "a": 2,
+        "e": "k lar teng, b lar har xil."
+      },
+      {
+        "q": "k < 0 bo‘lsa, y = kx + b grafigi qanday?",
+        "o": [
+          "Pasayadi",
+          "Gorizontal",
+          "Vertikal",
+          "Ko‘tariladi"
+        ],
+        "a": 0,
+        "e": "Manfiy k — pasayish."
+      },
+      {
+        "q": "y = 3x − 1 funksiyada x = 2 bo‘lsa, y nechaga teng?",
+        "o": [
+          "7",
+          "1",
+          "3",
+          "5"
+        ],
+        "a": 3,
+        "e": "y = 3 · 2 − 1 = 5."
+      },
+      {
+        "q": "y = 2x + 3 grafigi y o‘qini qaysi nuqtada kesadi?",
+        "o": [
+          "(2; 3)",
+          "(0; 3)",
+          "(0; 2)",
+          "(3; 0)"
+        ],
+        "a": 1,
+        "e": "x = 0 da y = 3."
+      },
+      {
+        "q": "y = 2x − 4 grafigi x o‘qini qaysi nuqtada kesadi?",
+        "o": [
+          "(−2; 0)",
+          "(2; 0)",
+          "(4; 0)",
+          "(0; 2)"
+        ],
+        "a": 1,
+        "e": "y = 0: 2x = 4, x = 2."
+      },
+      {
+        "q": "Taksi: o‘tirish 5000 so‘m, har km 2000 so‘m. 4 km yo‘l qancha turadi?",
+        "o": [
+          "8000 so‘m",
+          "28 000 so‘m",
+          "3000 so‘m",
+          "13 000 so‘m"
+        ],
+        "a": 3,
+        "e": "y = 2000 · 4 + 5000."
+      },
+      {
+        "q": "y = −2x + 6 funksiyada x = 3 bo‘lsa, y nechaga teng?",
+        "o": [
+          "0",
+          "−18",
+          "16",
+          "−12"
+        ],
+        "a": 0,
+        "e": "y = −2 · 3 + 6 = 0."
+      },
+      {
+        "q": "y = 3x + 4 grafigi y o‘qini qaysi nuqtada kesadi?",
+        "o": [
+          "(0; 3)",
+          "(3; 4)",
+          "(0; 4)",
+          "(4; 0)"
+        ],
+        "a": 2,
+        "e": "x = 0 da y = 4."
+      },
+      {
+        "q": "y = 3x − 9 grafigi x o‘qini qaysi nuqtada kesadi?",
+        "o": [
+          "(0; 3)",
+          "(−3; 0)",
+          "(3; 0)",
+          "(9; 0)"
+        ],
+        "a": 2,
+        "e": "y = 0: 3x = 9, x = 3."
+      },
+      {
+        "q": "Taksi: o‘tirish 6000 so‘m, har km 2500 so‘m. 5 km yo‘l qancha turadi?",
+        "o": [
+          "18 500 so‘m",
+          "6500 so‘m",
+          "42 500 so‘m",
+          "12 500 so‘m"
+        ],
+        "a": 0,
+        "e": "y = 2500 · 5 + 6000."
+      }
+    ],
+    "10": [
+      {
+        "q": "Parallel chiziqlar sistemasining nechta yechimi bor?",
+        "o": [
+          "Ikkita",
+          "Cheksiz ko‘p",
+          "Bitta",
+          "Yechimi yo‘q"
+        ],
+        "a": 3,
+        "e": "Chiziqlar kesishmaydi."
+      },
+      {
+        "q": "Ustma-ust tushgan chiziqlar sistemasining nechta yechimi bor?",
+        "o": [
+          "Bitta",
+          "Cheksiz ko‘p",
+          "Yechimi yo‘q",
+          "Ikkita"
+        ],
+        "a": 1,
+        "e": "Har bir nuqta umumiy."
+      },
+      {
+        "q": "x + y = 7 va x − y = 3 sistemani yeching.",
+        "o": [
+          "(6; 1)",
+          "(5; 2)",
+          "(7; 3)",
+          "(2; 5)"
+        ],
+        "a": 1,
+        "e": "2x = 10, x = 5; y = 2."
+      },
+      {
+        "q": "y = 2x va x + y = 6 sistemani yeching.",
+        "o": [
+          "(3; 3)",
+          "(2; 6)",
+          "(4; 2)",
+          "(2; 4)"
+        ],
+        "a": 3,
+        "e": "x + 2x = 6, x = 2."
+      },
+      {
+        "q": "2 ta daftar va 1 ta ruchka 8000 so‘m, 1 ta daftar va 1 ta ruchka 5000 so‘m. Daftar narxi qancha?",
+        "o": [
+          "3000 so‘m",
+          "2000 so‘m",
+          "5000 so‘m",
+          "6000 so‘m"
+        ],
+        "a": 0,
+        "e": "Ayiramiz: daftar 3000 so‘m."
+      },
+      {
+        "q": "2x + y = 7 va x − y = 2 sistemada x nechaga teng?",
+        "o": [
+          "4",
+          "3,5",
+          "3",
+          "1"
+        ],
+        "a": 2,
+        "e": "Qo‘shamiz: 3x = 9."
+      },
+      {
+        "q": "x + y = 9 va x − y = 3 sistemani yeching.",
+        "o": [
+          "(9; 3)",
+          "(7; 2)",
+          "(6; 3)",
+          "(3; 6)"
+        ],
+        "a": 2,
+        "e": "2x = 12, x = 6; y = 3."
+      },
+      {
+        "q": "y = 3x va x + y = 12 sistemani yeching.",
+        "o": [
+          "(3; 9)",
+          "(9; 3)",
+          "(4; 8)",
+          "(3; 12)"
+        ],
+        "a": 0,
+        "e": "x + 3x = 12, x = 3."
+      },
+      {
+        "q": "2 ta daftar va 1 ta ruchka 9500 so‘m, 1 ta daftar va 1 ta ruchka 6000 so‘m. Daftar narxi qancha?",
+        "o": [
+          "7000 so‘m",
+          "6000 so‘m",
+          "2500 so‘m",
+          "3500 so‘m"
+        ],
+        "a": 3,
+        "e": "Ayiramiz: daftar 3500 so‘m."
+      },
+      {
+        "q": "2x + y = 10 va x − y = 2 sistemada x nechaga teng?",
+        "o": [
+          "5",
+          "4",
+          "6",
+          "2"
+        ],
+        "a": 1,
+        "e": "Qo‘shamiz: 3x = 12."
+      }
+    ],
+    "11": [
+      {
+        "q": "«Yoki» bilan bog‘langan tanlovda qaysi qoida ishlatiladi?",
+        "o": [
+          "Ko‘paytirish qoidasi",
+          "Qo‘shish qoidasi",
+          "O‘rin almashtirish",
+          "Ayirish qoidasi"
+        ],
+        "a": 1,
+        "e": "Variantlar qo‘shiladi."
+      },
+      {
+        "q": "2 ta ko‘ylak va 3 ta shimdan nechta kiyim to‘plami tuziladi?",
+        "o": [
+          "7 ta",
+          "8 ta",
+          "5 ta",
+          "6 ta"
+        ],
+        "a": 3,
+        "e": "2 · 3 = 6."
+      },
+      {
+        "q": "3 ta kitob javonga bir qatorda necha usulda teriladi?",
+        "o": [
+          "6 usul",
+          "3 usul",
+          "2 usul",
+          "9 usul"
+        ],
+        "a": 0,
+        "e": "3! = 6."
+      },
+      {
+        "q": "3 ta turli raqamdan takrorlamasdan nechta ikki xonali son tuziladi (0 qatnashmaydi)?",
+        "o": [
+          "9 ta",
+          "7 ta",
+          "6 ta",
+          "5 ta"
+        ],
+        "a": 2,
+        "e": "3 · 2 = 6."
+      },
+      {
+        "q": "4 xil choy yoki 2 xil sharbatdan bittasini necha usulda tanlash mumkin?",
+        "o": [
+          "5 usul",
+          "7 usul",
+          "6 usul",
+          "8 usul"
+        ],
+        "a": 2,
+        "e": "«Yoki» — qo‘shamiz: 6."
+      },
+      {
+        "q": "Menyuda 2 xil sho‘rva, 3 xil asosiy taom va 2 xil ichimlik bor. Har biridan bittadan nechta tushlik tuziladi?",
+        "o": [
+          "12 ta",
+          "8 ta",
+          "24 ta",
+          "7 ta"
+        ],
+        "a": 0,
+        "e": "2 · 3 · 2."
+      },
+      {
+        "q": "3 ta ko‘ylak va 4 ta shimdan nechta kiyim to‘plami tuziladi?",
+        "o": [
+          "7 ta",
+          "81 ta",
+          "13 ta",
+          "12 ta"
+        ],
+        "a": 3,
+        "e": "3 · 4 = 12."
+      },
+      {
+        "q": "4 ta kitob javonga bir qatorda necha usulda teriladi?",
+        "o": [
+          "6 usul",
+          "24 usul",
+          "4 usul",
+          "16 usul"
+        ],
+        "a": 1,
+        "e": "4! = 24."
+      },
+      {
+        "q": "4 ta turli raqamdan takrorlamasdan nechta ikki xonali son tuziladi (0 qatnashmaydi)?",
+        "o": [
+          "8 ta",
+          "12 ta",
+          "24 ta",
+          "16 ta"
+        ],
+        "a": 1,
+        "e": "4 · 3 = 12."
+      },
+      {
+        "q": "5 xil choy yoki 3 xil sharbatdan bittasini necha usulda tanlash mumkin?",
+        "o": [
+          "15 usul",
+          "9 usul",
+          "14 usul",
+          "8 usul"
+        ],
+        "a": 3,
+        "e": "«Yoki» — qo‘shamiz: 8."
+      }
+    ]
+  }
+}
