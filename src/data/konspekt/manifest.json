@@ -973,6 +973,59 @@
     }
    ]
   },
+  "algebra-11": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Limit va hosila tushunchasi",
+     "section": "I bob. Hosila va uning tatbiqlari",
+     "cards": 9
+    },
+    {
+     "id": 2,
+     "title": "Hosilani hisoblash qoidalari va urinma",
+     "section": "I bob. Hosila va uning tatbiqlari",
+     "cards": 9
+    },
+    {
+     "id": 3,
+     "title": "Funksiyani tekshirish va ekstremal masalalar",
+     "section": "I bob. Hosila va uning tatbiqlari",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Boshlang‘ich funksiya va aniqmas integral",
+     "section": "II bob. Integral",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Aniq integral va uning tatbiqlari",
+     "section": "II bob. Integral",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Kombinatorika va Nyuton binomi",
+     "section": "III bob. Ma’lumotlar tahlili va ehtimollik",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Statistika: o‘rta qiymat, dispersiya, korrelyatsiya",
+     "section": "III bob. Ma’lumotlar tahlili va ehtimollik",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Ehtimolliklar ustida amallar va taqsimotlar",
+     "section": "III bob. Ma’lumotlar tahlili va ehtimollik",
+     "cards": 8
+    }
+   ]
+  },
   "algebra-7": {
    "langs": [],
    "topics": [

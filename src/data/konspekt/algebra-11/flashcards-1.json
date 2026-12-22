@@ -1,0 +1,282 @@
+{
+  "1": [
+    [
+      "Limit",
+      "x a ga yaqinlashganda f(x) yaqinlashadigan son."
+    ],
+    [
+      "Uzluksizlik",
+      "lim f(x) = f(a)."
+    ],
+    [
+      "Orttirma",
+      "Δy = f(x₀ + Δx) − f(x₀)."
+    ],
+    [
+      "Hosila",
+      "f′(x₀) = lim Δy/Δx."
+    ],
+    [
+      "Geometrik ma’no",
+      "Urinma burchak koeffitsiyenti."
+    ],
+    [
+      "Fizik ma’no",
+      "Tezlik — yo‘l hosilasi."
+    ],
+    [
+      "Ajoyib limit",
+      "sin x/x → 1 (x → 0)."
+    ],
+    [
+      "0/0",
+      "Ko‘paytuvchilarga ajratib qisqartirish."
+    ],
+    [
+      "Xato",
+      "0/0 ni javob deb yozish."
+    ]
+  ],
+  "2": [
+    [
+      "(xⁿ)′",
+      "n · xⁿ⁻¹."
+    ],
+    [
+      "(C)′",
+      "0."
+    ],
+    [
+      "Yig‘indi",
+      "(u + v)′ = u′ + v′."
+    ],
+    [
+      "Ko‘paytma",
+      "(uv)′ = u′v + uv′."
+    ],
+    [
+      "Bo‘linma",
+      "(u/v)′ = (u′v − uv′)/v²."
+    ],
+    [
+      "Murakkab funksiya",
+      "f(g(x))′ = f′(g) · g′."
+    ],
+    [
+      "Trigonometrik",
+      "(sin x)′ = cos x, (cos x)′ = −sin x."
+    ],
+    [
+      "Urinma",
+      "y = f(x₀) + f′(x₀)(x − x₀)."
+    ],
+    [
+      "Xato",
+      "(uv)′ = u′v′ deb yozish."
+    ]
+  ],
+  "3": [
+    [
+      "O‘sish",
+      "f′(x) > 0 bo‘lgan oraliqda."
+    ],
+    [
+      "Kamayish",
+      "f′(x) < 0 bo‘lgan oraliqda."
+    ],
+    [
+      "Kritik nuqta",
+      "f′(x) = 0 yoki mavjud emas."
+    ],
+    [
+      "Maksimum",
+      "f′ ishorasi + dan − ga o‘tadi."
+    ],
+    [
+      "Minimum",
+      "f′ ishorasi − dan + ga o‘tadi."
+    ],
+    [
+      "Kesmadagi eng katta qiymat",
+      "Uchlar va kritik nuqtalardagi qiymatlar solishtiriladi."
+    ],
+    [
+      "Ekstremal masala",
+      "Funksiya tuzib, hosilasini nolga tenglash."
+    ],
+    [
+      "Xato",
+      "f′ = 0 bo‘lsa doim ekstremum deb o‘ylash (x³ da yo‘q)."
+    ]
+  ],
+  "4": [
+    [
+      "Boshlang‘ich funksiya",
+      "F′(x) = f(x)."
+    ],
+    [
+      "Aniqmas integral",
+      "∫f(x)dx = F(x) + C."
+    ],
+    [
+      "∫xⁿdx",
+      "xⁿ⁺¹/(n + 1) + C, n ≠ −1."
+    ],
+    [
+      "∫dx/x",
+      "ln|x| + C."
+    ],
+    [
+      "∫cos x dx",
+      "sin x + C."
+    ],
+    [
+      "∫sin x dx",
+      "−cos x + C."
+    ],
+    [
+      "∫eˣdx",
+      "eˣ + C."
+    ],
+    [
+      "Xato",
+      "+ C ni unutish."
+    ]
+  ],
+  "5": [
+    [
+      "Nyuton–Leybnits",
+      "∫ₐᵇ f dx = F(b) − F(a)."
+    ],
+    [
+      "Egri chiziqli trapetsiya yuzi",
+      "S = ∫ₐᵇ f(x)dx, f ≥ 0."
+    ],
+    [
+      "Ikki egri chiziq orasida",
+      "∫(f − g)dx."
+    ],
+    [
+      "Xossa",
+      "∫ₐᵃ f dx = 0."
+    ],
+    [
+      "Xossa",
+      "∫ₐᵇ = −∫ᵇₐ."
+    ],
+    [
+      "Hajm",
+      "V = π∫ₐᵇ f²(x)dx."
+    ],
+    [
+      "∫₀¹ x² dx",
+      "1/3."
+    ],
+    [
+      "Xato",
+      "F(a) − F(b) deb ayirish."
+    ]
+  ],
+  "6": [
+    [
+      "Ko‘paytirish qoidasi",
+      "m va n usul → m · n."
+    ],
+    [
+      "O‘rin almashtirish",
+      "Pₙ = n!."
+    ],
+    [
+      "O‘rinlashtirish",
+      "Aₙᵏ = n!/(n − k)!."
+    ],
+    [
+      "Gruppalash",
+      "Cₙᵏ = n!/(k!(n − k)!)."
+    ],
+    [
+      "Simmetriya",
+      "Cₙᵏ = Cₙⁿ⁻ᵏ."
+    ],
+    [
+      "Nyuton binomi",
+      "(a + b)ⁿ = Σ Cₙᵏ aⁿ⁻ᵏ bᵏ."
+    ],
+    [
+      "Koeffitsiyentlar yig‘indisi",
+      "2ⁿ."
+    ],
+    [
+      "Xato",
+      "Tartib muhim bo‘lsa C emas, A ishlatiladi."
+    ]
+  ],
+  "7": [
+    [
+      "O‘rta arifmetik",
+      "Yig‘indi ÷ soni."
+    ],
+    [
+      "Moda",
+      "Eng ko‘p uchraydigan qiymat."
+    ],
+    [
+      "Mediana",
+      "Tartiblangan qatorning o‘rtasi."
+    ],
+    [
+      "Kenglik",
+      "Eng katta − eng kichik."
+    ],
+    [
+      "Dispersiya",
+      "Chetlanishlar kvadratlarining o‘rtachasi."
+    ],
+    [
+      "Standart chetlanish",
+      "√dispersiya."
+    ],
+    [
+      "Korrelyatsiya",
+      "Ikki kattalik bog‘liqligi: −1 dan 1 gacha."
+    ],
+    [
+      "Xato",
+      "Medianani tartiblamasdan topish."
+    ]
+  ],
+  "8": [
+    [
+      "Shartli ehtimollik",
+      "P(A|B) = P(AB)/P(B)."
+    ],
+    [
+      "To‘liq ehtimollik",
+      "P(A) = Σ P(Hᵢ) P(A|Hᵢ)."
+    ],
+    [
+      "Bernulli sxemasi",
+      "Pₙ(k) = Cₙᵏ pᵏ qⁿ⁻ᵏ."
+    ],
+    [
+      "Tasodifiy miqdor",
+      "Har natijaga son mos qo‘yiladi."
+    ],
+    [
+      "Matematik kutilma",
+      "M(X) = Σ xᵢpᵢ."
+    ],
+    [
+      "Ehtimolliklar yig‘indisi",
+      "Taqsimot qatorida 1 ga teng."
+    ],
+    [
+      "Binomial kutilma",
+      "M = np."
+    ],
+    [
+      "Xato",
+      "Taqsimotda ehtimolliklar yig‘indisini tekshirmaslik."
+    ]
+  ]
+}

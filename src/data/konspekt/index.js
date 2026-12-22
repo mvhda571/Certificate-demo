@@ -148,6 +148,9 @@ export const konspektCourses = {
   'algebra-10': { key: 'algebra-10-konspekt', dir: 'algebra-10', grade: '10', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Funksiyalar, ratsional va irratsional tenglamalar, ko‘rsatkichli va logarifmik funksiyalar, trigonometriya, ehtimollik', midterm: 4,
     ru: { title: 'Алгебра', period: 'Функции, рациональные и иррациональные уравнения, показательная и логарифмическая функции, тригонометрия, вероятность' },
     en: { title: 'Algebra', period: 'Functions, rational and irrational equations, exponential and logarithmic functions, trigonometry, probability' } },
+  'algebra-11': { key: 'algebra-11-konspekt', dir: 'algebra-11', grade: '11', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Limit va hosila, funksiyani tekshirish, boshlang‘ich funksiya va integral, kombinatorika, statistika va ehtimollik', midterm: 4,
+    ru: { title: 'Алгебра', period: 'Предел и производная, исследование функции, первообразная и интеграл, комбинаторика, статистика и вероятность' },
+    en: { title: 'Algebra', period: 'Limits and derivatives, function analysis, antiderivatives and integrals, combinatorics, statistics and probability' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
