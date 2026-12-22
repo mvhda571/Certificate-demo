@@ -1,0 +1,726 @@
+{
+  "midterm": [
+    {
+      "t": 1,
+      "q": "«Ekologiya» atamasi qaysi yili kiritilgan?",
+      "o": [
+        "1838",
+        "1866",
+        "1875",
+        "1935"
+      ],
+      "a": 1,
+      "e": "E. Gekkel."
+    },
+    {
+      "t": 1,
+      "q": "50 qush halqalandi; keyin 30 tutildi, 3 tasi halqali. Qushlar soni qancha?",
+      "o": [
+        "80",
+        "1500",
+        "150",
+        "500"
+      ],
+      "a": 3,
+      "e": "50 · 30 : 3."
+    },
+    {
+      "t": 1,
+      "q": "Populyatsiyalarni qaysi bo‘lim o‘rganadi?",
+      "o": [
+        "Demekologiya",
+        "Sinekologiya",
+        "Autekologiya",
+        "Sitologiya"
+      ],
+      "a": 0,
+      "e": "Demos — xalq."
+    },
+    {
+      "t": 1,
+      "q": "Muhit holatini muntazam kuzatish qanday metod?",
+      "o": [
+        "Tamg‘alash",
+        "Laboratoriya tajribasi",
+        "Monitoring",
+        "Modellashtirish"
+      ],
+      "a": 2,
+      "e": "Ekologiya metodlaridan biri."
+    },
+    {
+      "t": 2,
+      "q": "Biogeotsenoz nimalardan iborat?",
+      "o": [
+        "Faqat biotop",
+        "Biosfera + litosfera",
+        "Biotop + biotsenoz",
+        "Faqat biotsenoz"
+      ],
+      "a": 2,
+      "e": "Jonsiz va tirik qism."
+    },
+    {
+      "t": 2,
+      "q": "Ekosistemada energiyaning asosiy manbai nima?",
+      "o": [
+        "Quyosh",
+        "Tuproq",
+        "Redutsentlar",
+        "Suv"
+      ],
+      "a": 0,
+      "e": "Energiya qaytmaydi."
+    },
+    {
+      "t": 2,
+      "q": "O‘lik qoldiqlarni parchalovchilar qanday ataladi?",
+      "o": [
+        "Epifitlar",
+        "Konsumentlar",
+        "Produtsentlar",
+        "Redutsentlar"
+      ],
+      "a": 3,
+      "e": "Bakteriya va zamburug‘lar."
+    },
+    {
+      "t": 2,
+      "q": "Har qanday biogeotsenoz nima hisoblanadi?",
+      "o": [
+        "Populyatsiya",
+        "Ekosistema",
+        "Biotop",
+        "Agrotsenoz"
+      ],
+      "a": 1,
+      "e": "Teskarisi to‘g‘ri emas."
+    },
+    {
+      "t": 3,
+      "q": "Faol suzuvchi suv hayvonlari qanday ataladi?",
+      "o": [
+        "Plankton",
+        "Nekton",
+        "Bentos",
+        "Gidrofit"
+      ],
+      "a": 1,
+      "e": "Baliq, kit."
+    },
+    {
+      "t": 3,
+      "q": "Oqimda suzib yuruvchi mayda organizmlar qanday ataladi?",
+      "o": [
+        "Sukkulent",
+        "Bentos",
+        "Nekton",
+        "Plankton"
+      ],
+      "a": 3,
+      "e": "Faol suzmaydi."
+    },
+    {
+      "t": 3,
+      "q": "Bit qanday parazit?",
+      "o": [
+        "Ektoparazit",
+        "Kommensal",
+        "Simbiont",
+        "Endoparazit"
+      ],
+      "a": 0,
+      "e": "Tanada tashqarida yashaydi."
+    },
+    {
+      "t": 3,
+      "q": "Quruqlik-havo muhitining xususiyati qaysi?",
+      "o": [
+        "O₂ kam, zich",
+        "Qorong‘i, barqaror",
+        "O₂ ko‘p, suv yetishmaydi",
+        "Oziq ko‘p, himoyalangan"
+      ],
+      "a": 2,
+      "e": "Harorat o‘zgaruvchan."
+    },
+    {
+      "t": 4,
+      "q": "Uzun kun o‘simligi qaysi?",
+      "o": [
+        "Saksovul",
+        "Kaktus",
+        "Bug‘doy",
+        "G‘o‘za"
+      ],
+      "a": 2,
+      "e": "G‘o‘za — qisqa kun."
+    },
+    {
+      "t": 4,
+      "q": "Sovuqqonli hayvonlar qanday ataladi?",
+      "o": [
+        "Poykiloterm",
+        "Evribiont",
+        "Geliofit",
+        "Gomoyoterm"
+      ],
+      "a": 0,
+      "e": "Tana harorati muhitga bog‘liq."
+    },
+    {
+      "t": 4,
+      "q": "Tor doirada yashaydigan tur qanday ataladi?",
+      "o": [
+        "Evribiont",
+        "Mezofit",
+        "Efemer",
+        "Stenobiont"
+      ],
+      "a": 3,
+      "e": "Masalan, kolibri."
+    },
+    {
+      "t": 4,
+      "q": "Nam joy o‘simligi qanday ataladi?",
+      "o": [
+        "Sukkulent",
+        "Gigrofit",
+        "Sklerofit",
+        "Kserofit"
+      ],
+      "a": 1,
+      "e": "Mezofit — o‘rtacha nam."
+    },
+    {
+      "t": 5,
+      "q": "Askarida va odam munosabati qaysi?",
+      "o": [
+        "Kommensalizm",
+        "Parazitizm",
+        "Mutualizm",
+        "Yirtqichlik"
+      ],
+      "a": 1,
+      "e": "+ −."
+    },
+    {
+      "t": 5,
+      "q": "Mikoriza qanday munosabat?",
+      "o": [
+        "Raqobat",
+        "Amensalizm",
+        "Parazitizm",
+        "Mutualizm"
+      ],
+      "a": 3,
+      "e": "Zamburug‘ va ildiz."
+    },
+    {
+      "t": 5,
+      "q": "Penitsill bakteriyani o‘ldirishi qanday ataladi?",
+      "o": [
+        "Antibioz",
+        "Neytralizm",
+        "Kommensalizm",
+        "Mutualizm"
+      ],
+      "a": 0,
+      "e": "Antibiotik nomi shundan."
+    },
+    {
+      "t": 5,
+      "q": "Burgut va quyon munosabati qaysi?",
+      "o": [
+        "Raqobat",
+        "Neytralizm",
+        "Yirtqichlik",
+        "Parazitizm"
+      ],
+      "a": 2,
+      "e": "+ −."
+    },
+    {
+      "t": 6,
+      "q": "800 qo‘y: tug‘ildi 300, o‘ldi 100, ketdi 50. Nechta bo‘ldi?",
+      "o": [
+        "1050",
+        "850",
+        "950",
+        "1250"
+      ],
+      "a": 2,
+      "e": "800 + 300 − 100 − 50."
+    },
+    {
+      "t": 6,
+      "q": "40 ga maydonda 200 sug‘ur. Zichlik qancha?",
+      "o": [
+        "5 ta/ga",
+        "240 ta/ga",
+        "0,2 ta/ga",
+        "8000 ta/ga"
+      ],
+      "a": 0,
+      "e": "200 : 40."
+    },
+    {
+      "t": 6,
+      "q": "200 kiyik: tug‘ildi 50, o‘ldi 30, keldi 15, ketdi 5. Nechta bo‘ldi?",
+      "o": [
+        "210",
+        "300",
+        "240",
+        "230"
+      ],
+      "a": 3,
+      "e": "200 + 50 − 30 + 15 − 5."
+    },
+    {
+      "t": 6,
+      "q": "Cheksiz resursdagi o‘sish qanday ataladi?",
+      "o": [
+        "Logistik",
+        "Eksponensial",
+        "Barqaror",
+        "Siklik"
+      ],
+      "a": 1,
+      "e": "Logistik — K gacha."
+    },
+    {
+      "t": 6,
+      "q": "Ko‘p turlarda jinslar nisbati qanday?",
+      "o": [
+        "1 : 3",
+        "1 : 1",
+        "3 : 1",
+        "2 : 1"
+      ],
+      "a": 1,
+      "e": "Jins strukturasi."
+    },
+    {
+      "t": 7,
+      "q": "Burgut 4 kg og‘irlashdi (o‘t → sug‘ur → burgut). Qancha o‘t kerak?",
+      "o": [
+        "4000 kg",
+        "80 kg",
+        "40 kg",
+        "400 kg"
+      ],
+      "a": 3,
+      "e": "4 · 10²."
+    },
+    {
+      "t": 7,
+      "q": "Produtsent 100 000 kJ. I tartib konsumentga qancha o‘tadi?",
+      "o": [
+        "10 000 kJ",
+        "1000 kJ",
+        "90 000 kJ",
+        "100 kJ"
+      ],
+      "a": 0,
+      "e": "10%."
+    },
+    {
+      "t": 7,
+      "q": "Yalpi mahsulot 900 kg, sof mahsulot 600 kg. Nafasga qancha sarflangan?",
+      "o": [
+        "900 kg",
+        "600 kg",
+        "300 kg",
+        "1500 kg"
+      ],
+      "a": 2,
+      "e": "900 − 600."
+    },
+    {
+      "t": 7,
+      "q": "Yirtqich (II tartib konsument) qaysi trofik darajada?",
+      "o": [
+        "I",
+        "V",
+        "III",
+        "II"
+      ],
+      "a": 2,
+      "e": "I — produtsent."
+    },
+    {
+      "t": 7,
+      "q": "O‘simlik mahsuloti qanday ataladi?",
+      "o": [
+        "Birlamchi",
+        "Ikkilamchi",
+        "Uchlamchi",
+        "Sof emas"
+      ],
+      "a": 0,
+      "e": "Geterotrofniki — ikkilamchi."
+    }
+  ],
+  "final": [
+    {
+      "t": 1,
+      "q": "80 kaltakesak tamg‘alandi; keyin 60 tutildi, 12 tasi tamg‘ali. Kaltakesaklar soni qancha?",
+      "o": [
+        "600",
+        "240",
+        "960",
+        "400"
+      ],
+      "a": 3,
+      "e": "80 · 60 : 12."
+    },
+    {
+      "t": 1,
+      "q": "Jamoalar ekologiyasi qanday ataladi?",
+      "o": [
+        "Demekologiya",
+        "Sinekologiya",
+        "Etologiya",
+        "Autekologiya"
+      ],
+      "a": 1,
+      "e": "Turlar munosabati."
+    },
+    {
+      "t": 2,
+      "q": "Ekosistemada organik modda yaratuvchilar qanday ataladi?",
+      "o": [
+        "Redutsentlar",
+        "Produtsentlar",
+        "Konsumentlar",
+        "Parazitlar"
+      ],
+      "a": 1,
+      "e": "Avtotroflar."
+    },
+    {
+      "t": 2,
+      "q": "Energiya ekosistemada nega qaytmaydi?",
+      "o": [
+        "Suvga o‘tadi",
+        "Tuproqda to‘planadi",
+        "Redutsentlar yutadi",
+        "Issiqlik bo‘lib tarqaladi"
+      ],
+      "a": 3,
+      "e": "Quyosh uni yangilaydi."
+    },
+    {
+      "t": 3,
+      "q": "Qaysi muhitda oziq ko‘p, lekin xo‘jayin qarshilik qiladi?",
+      "o": [
+        "Tirik organizm",
+        "Suv",
+        "Quruqlik-havo",
+        "Tuproq"
+      ],
+      "a": 0,
+      "e": "Parazitlar muhiti."
+    },
+    {
+      "t": 3,
+      "q": "Parazitlar nega ko‘p tuxum qo‘yadi?",
+      "o": [
+        "Oziq kam",
+        "Suv ko‘p",
+        "Xo‘jayin topish qiyin",
+        "Yirtqich yo‘q"
+      ],
+      "a": 2,
+      "e": "Ko‘p nasl — moslanish."
+    },
+    {
+      "t": 4,
+      "q": "Tez o‘sib, qurg‘oqchilikkacha urug‘ beradigan o‘simlik qanday ataladi?",
+      "o": [
+        "Ssiofit",
+        "Gigrofit",
+        "Efemer",
+        "Sklerofit"
+      ],
+      "a": 2,
+      "e": "Bahorgi cho‘l o‘simligi."
+    },
+    {
+      "t": 4,
+      "q": "Kun uzunligiga javob qanday ataladi?",
+      "o": [
+        "Fotoperiodizm",
+        "Fototropizm",
+        "Fotoliz",
+        "Fotosintez"
+      ],
+      "a": 0,
+      "e": "Uzun va qisqa kun o‘simliklari."
+    },
+    {
+      "t": 5,
+      "q": "Ikki tur bir-biriga zarar keltiradigan munosabat qaysi?",
+      "o": [
+        "Amensalizm",
+        "Kommensalizm",
+        "Neytralizm",
+        "Raqobat"
+      ],
+      "a": 3,
+      "e": "− −."
+    },
+    {
+      "t": 5,
+      "q": "Ifloslanish qanday antropogen omil?",
+      "o": [
+        "Biotik",
+        "Bilvosita",
+        "Abiotik",
+        "Bevosita"
+      ],
+      "a": 1,
+      "e": "Ov — bevosita."
+    },
+    {
+      "t": 6,
+      "q": "400 baliq: tug‘ildi 250, o‘ldi 180, ketdi 20, keldi 30. Nechta bo‘ldi?",
+      "o": [
+        "440",
+        "480",
+        "400",
+        "520"
+      ],
+      "a": 1,
+      "e": "400 + 250 − 180 − 20 + 30."
+    },
+    {
+      "t": 6,
+      "q": "10 ga maydonda 250 kaltakesak. Zichlik qancha?",
+      "o": [
+        "2500 ta/ga",
+        "2,5 ta/ga",
+        "260 ta/ga",
+        "25 ta/ga"
+      ],
+      "a": 3,
+      "e": "250 : 10."
+    },
+    {
+      "t": 6,
+      "q": "Qarilar ko‘p bo‘lgan populyatsiya qanday?",
+      "o": [
+        "Kamayuvchi",
+        "Eksponensial",
+        "Barqaror",
+        "O‘suvchi"
+      ],
+      "a": 0,
+      "e": "Yoshlar ko‘p — o‘suvchi."
+    },
+    {
+      "t": 7,
+      "q": "Produtsent 600 000 kg, qarchig‘ay 6 kg. Necha qadam (10%) bor?",
+      "o": [
+        "6",
+        "3",
+        "5",
+        "4"
+      ],
+      "a": 2,
+      "e": "600 000 : 6 = 10⁵."
+    },
+    {
+      "t": 7,
+      "q": "II tartib konsument 5 kg. Produtsent biomassasi qancha?",
+      "o": [
+        "50 kg",
+        "5000 kg",
+        "500 kg",
+        "250 kg"
+      ],
+      "a": 2,
+      "e": "5 · 10²."
+    },
+    {
+      "t": 7,
+      "q": "Energiyaning necha foizi keyingi bo‘g‘inga o‘tadi?",
+      "o": [
+        "10%",
+        "50%",
+        "1%",
+        "90%"
+      ],
+      "a": 0,
+      "e": "Lindeman qoidasi."
+    },
+    {
+      "t": 8,
+      "q": "Agrotsenoz nega beqaror?",
+      "o": [
+        "Modda aylanishi yopiq",
+        "Faqat Quyosh energiyasi",
+        "Turlar soni ko‘p",
+        "Turlar soni oz"
+      ],
+      "a": 3,
+      "e": "Inson parvarishi kerak."
+    },
+    {
+      "t": 8,
+      "q": "To‘qay qayerdagi ekosistema?",
+      "o": [
+        "Arktikada",
+        "O‘zbekistonda",
+        "Antarktidada",
+        "Okean tubida"
+      ],
+      "a": 1,
+      "e": "Cho‘l, adir, tog‘ ham."
+    },
+    {
+      "t": 9,
+      "q": "Biosferaning yuqori chegarasi nima?",
+      "o": [
+        "Litosfera",
+        "Ozon qatlami",
+        "Tog‘ cho‘qqilari",
+        "Bulutlar"
+      ],
+      "a": 1,
+      "e": "20–25 km."
+    },
+    {
+      "t": 9,
+      "q": "Fotosintez qaysi funksiyaga kiradi?",
+      "o": [
+        "Parchalash",
+        "Oksidlash-qaytarish",
+        "To‘plash",
+        "Energetik"
+      ],
+      "a": 3,
+      "e": "Quyosh energiyasini to‘playdi."
+    },
+    {
+      "t": 10,
+      "q": "Azot fiksatsiyasini nima amalga oshiradi?",
+      "o": [
+        "Tugunak bakteriya va azotobakter",
+        "Barcha o‘simliklar",
+        "Denitrifikatorlar",
+        "Hayvonlar"
+      ],
+      "a": 0,
+      "e": "Chaqmoq ham."
+    },
+    {
+      "t": 10,
+      "q": "Fosfor qayerga cho‘kadi?",
+      "o": [
+        "Bulutlarga",
+        "Muzliklarga",
+        "Okean tubiga",
+        "Atmosferaga"
+      ],
+      "a": 2,
+      "e": "Cho‘kindi sikl."
+    },
+    {
+      "t": 11,
+      "q": "Milliy bog‘ qo‘riqxonadan nimasi bilan farq qiladi?",
+      "o": [
+        "Faqat bir tur himoyada",
+        "Ov ruxsat etiladi",
+        "Qisman dam olish mumkin",
+        "Himoya umuman yo‘q"
+      ],
+      "a": 2,
+      "e": "Qo‘riqxonada hammasi himoyada."
+    },
+    {
+      "t": 11,
+      "q": "Qaysi biri global ekologik muammo?",
+      "o": [
+        "Cho‘llanish",
+        "Fotosintez",
+        "Suksessiya",
+        "Azot fiksatsiyasi"
+      ],
+      "a": 0,
+      "e": "Isish, kislotali yomg‘ir ham."
+    },
+    {
+      "t": 12,
+      "q": "Ochiq urug‘lilardan keyin qaysi guruh paydo bo‘lgan?",
+      "o": [
+        "Suvo‘tlar",
+        "Riniofitlar",
+        "Qirqquloqlar",
+        "Yopiq urug‘lilar"
+      ],
+      "a": 3,
+      "e": "Gul va meva."
+    },
+    {
+      "t": 12,
+      "q": "Barg qaysi organdan kelib chiqqan?",
+      "o": [
+        "Ildizdan",
+        "Poya o‘simtasidan",
+        "Guldan",
+        "Rizoiddan"
+      ],
+      "a": 1,
+      "e": "Poya birinchi paydo bo‘lgan."
+    },
+    {
+      "t": 13,
+      "q": "Hasharotlarning nerv sistemasi qanday?",
+      "o": [
+        "Tarqoq",
+        "Tugunli",
+        "Naysimon",
+        "Yo‘q"
+      ],
+      "a": 1,
+      "e": "Chuvalchangda ham tugunli."
+    },
+    {
+      "t": 13,
+      "q": "Umurtqalilar skeleti qanday?",
+      "o": [
+        "Kutikula",
+        "Gidroskelet",
+        "Tashqi xitin",
+        "Ichki suyak"
+      ],
+      "a": 3,
+      "e": "Bo‘g‘imoyoqlilarda — tashqi."
+    },
+    {
+      "t": 14,
+      "q": "Qush yuragi necha kamerali?",
+      "o": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "a": 0,
+      "e": "Qon aralashmaydi."
+    },
+    {
+      "t": 14,
+      "q": "Hasharotning qon sistemasi qanday?",
+      "o": [
+        "Yopiq",
+        "Ikki doirali",
+        "Ochiq",
+        "Yo‘q"
+      ],
+      "a": 2,
+      "e": "Gemolimfa."
+    }
+  ]
+}

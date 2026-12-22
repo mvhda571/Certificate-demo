@@ -1,0 +1,558 @@
+{
+  "1": [
+    [
+      "Ekologiya atamasi",
+      "E. Gekkel, 1866: oykos — uy, logos — fan."
+    ],
+    [
+      "Autekologiya",
+      "Organizm va muhit."
+    ],
+    [
+      "Demekologiya",
+      "Populyatsiya ekologiyasi."
+    ],
+    [
+      "Sinekologiya",
+      "Jamoalar ekologiyasi."
+    ],
+    [
+      "Metodlar",
+      "Dala, laboratoriya, modellashtirish, monitoring."
+    ],
+    [
+      "Ekosistema atamasi",
+      "A. Tensli, 1935."
+    ],
+    [
+      "Biogeotsenoz atamasi",
+      "V. N. Sukachev."
+    ],
+    [
+      "Tamg‘alash usuli",
+      "N = tamg‘alangan · tutilgan / tamg‘ali qaytganlar."
+    ],
+    [
+      "Xato: ekologiya — chiqindi tashlamaslik",
+      "Bu tabiatni muhofaza qilish; ekologiya — fan."
+    ]
+  ],
+  "2": [
+    [
+      "Biogeotsenoz",
+      "Biotop + biotsenoz."
+    ],
+    [
+      "Biotop",
+      "Iqlim, tuproq, suv."
+    ],
+    [
+      "Biotsenoz",
+      "O‘simlik, hayvon, mikroorganizm, zamburug‘ jamoasi."
+    ],
+    [
+      "Funksional guruhlar",
+      "Produtsent, konsument, redutsent."
+    ],
+    [
+      "Modda va energiya",
+      "Modda aylanadi, energiya bir tomonga oqadi."
+    ],
+    [
+      "Har ekosistema biogeotsenoz emas",
+      "Akvarium, kosmik kema."
+    ],
+    [
+      "Barqarorlik",
+      "Turlar xilma-xilligi ko‘p — barqarorlik yuqori."
+    ],
+    [
+      "Yopiq banka",
+      "Tashqaridan faqat yorug‘lik keladi."
+    ],
+    [
+      "Redutsentsiz",
+      "Yer qoldiqqa to‘lib, mineral modda yetmaydi."
+    ]
+  ],
+  "3": [
+    [
+      "Suv muhiti",
+      "Zich, O₂ kam, harorat barqaror."
+    ],
+    [
+      "Quruqlik-havo",
+      "O₂ ko‘p, suv yetishmaydi, harorat o‘zgaruvchan."
+    ],
+    [
+      "Tuproq",
+      "Qorong‘i, zich, harorat barqaror."
+    ],
+    [
+      "Tirik organizm",
+      "Oziq ko‘p, himoya; xo‘jayin qarshiligi."
+    ],
+    [
+      "Plankton",
+      "Oqimda suzib yuradi."
+    ],
+    [
+      "Nekton",
+      "Faol suzadi: baliq, kit."
+    ],
+    [
+      "Bentos",
+      "Suv tubida yashaydi."
+    ],
+    [
+      "Gidrofit",
+      "Suv o‘simligi: mexanik to‘qimasi kuchsiz."
+    ],
+    [
+      "Parazitlar",
+      "Ektoparazit (kana, bit), endoparazit (askarida)."
+    ]
+  ],
+  "4": [
+    [
+      "Optimum",
+      "Eng qulay qiymat."
+    ],
+    [
+      "Pessimum",
+      "Noqulay qiymat."
+    ],
+    [
+      "Chidamlilik chegarasi",
+      "Minimumdan maksimumgacha."
+    ],
+    [
+      "Cheklovchi omil",
+      "Optimumdan eng ko‘p og‘gani (Libix bochkasi)."
+    ],
+    [
+      "Evribiont va stenobiont",
+      "Keng doira (kalamush) / tor doira (kolibri)."
+    ],
+    [
+      "Yorug‘likka ko‘ra",
+      "Geliofit — yorug‘sevar, ssiofit — soyasevar."
+    ],
+    [
+      "Fotoperiodizm",
+      "Uzun kun (bug‘doy), qisqa kun (g‘o‘za)."
+    ],
+    [
+      "Haroratga ko‘ra",
+      "Poykiloterm — sovuqqonli, gomoyoterm — issiqqonli."
+    ],
+    [
+      "Namlikka ko‘ra",
+      "Gigrofit, mezofit, kserofit (sukkulent, sklerofit)."
+    ],
+    [
+      "Efemer",
+      "Qurg‘oqchilikkacha tez urug‘ beradi."
+    ]
+  ],
+  "5": [
+    [
+      "Mutualizm",
+      "+ + majburiy: mikoriza, tugunak bakteriya."
+    ],
+    [
+      "Protokooperatsiya",
+      "+ + ixtiyoriy: aktiniya va zohid qisqichbaqa."
+    ],
+    [
+      "Kommensalizm",
+      "+ 0: yopishqoq baliq va akula."
+    ],
+    [
+      "Neytralizm",
+      "0 0: olmaxon va los."
+    ],
+    [
+      "Raqobat",
+      "− −: bo‘ri va tulki."
+    ],
+    [
+      "Amensalizm",
+      "− 0: daraxt soyasidagi o‘t."
+    ],
+    [
+      "Parazitizm va yirtqichlik",
+      "+ −."
+    ],
+    [
+      "Gauze qoidasi",
+      "Bir xil nishadagi ikki tur birga yashay olmaydi."
+    ],
+    [
+      "Ekologik nisha",
+      "Turning «kasbi»; yashash joyi — «manzili»."
+    ],
+    [
+      "Antibioz",
+      "Penitsill bakteriyani o‘ldiradi."
+    ]
+  ],
+  "6": [
+    [
+      "Ko‘rsatkichlar",
+      "Son, zichlik, tug‘ilish, o‘lim, o‘sish sur’ati."
+    ],
+    [
+      "Zichlik",
+      "Maydon yoki hajm birligidagi son."
+    ],
+    [
+      "Jins strukturasi",
+      "Ko‘pincha 1 : 1."
+    ],
+    [
+      "Yosh strukturasi",
+      "Yoshlar ko‘p — o‘suvchi, qarilar ko‘p — kamayuvchi."
+    ],
+    [
+      "Fazoviy struktura",
+      "Tasodifiy, tekis, guruhli."
+    ],
+    [
+      "Son o‘zgarishi",
+      "Nₜ = N₀ + tug‘ilgan − o‘lgan + kelgan − ketgan."
+    ],
+    [
+      "Eksponensial o‘sish",
+      "Cheksiz resursda."
+    ],
+    [
+      "Logistik o‘sish",
+      "Muhit sig‘imi K gacha."
+    ],
+    [
+      "Boshqarilish",
+      "Zichlikka bog‘liq (raqobat) va bog‘liq emas (sovuq)."
+    ]
+  ],
+  "7": [
+    [
+      "Trofik darajalar",
+      "I — produtsent, II — o‘txo‘r (I tartib konsument), III — yirtqich (II tartib)."
+    ],
+    [
+      "10% qoidasi",
+      "R. Lindeman: 10% keyingisiga, 90% nafas, harakat, issiqlikka."
+    ],
+    [
+      "Mahsulot",
+      "Birlamchi — o‘simlik, ikkilamchi — geterotrof."
+    ],
+    [
+      "Sof mahsulot",
+      "Yalpi − nafas olishga sarf."
+    ],
+    [
+      "Piramidalar",
+      "Sonlar, biomassa, energiya."
+    ],
+    [
+      "Energiya piramidasi",
+      "Hech qachon teskari bo‘lmaydi."
+    ],
+    [
+      "Biomassa piramidasi",
+      "Okeanda teskari bo‘lishi mumkin."
+    ],
+    [
+      "Zanjir uzunligi",
+      "4–5 bo‘g‘indan oshmaydi."
+    ],
+    [
+      "Xato: II daraja = II tartib",
+      "II daraja — I tartib konsument."
+    ]
+  ],
+  "8": [
+    [
+      "Tabiiy ekosistema",
+      "Turlar ko‘p, energiya — Quyosh, modda aylanishi yopiq, barqaror."
+    ],
+    [
+      "Agrotsenoz",
+      "Turlar oz, Quyosh + inson mehnati, modda hosil bilan ketadi, beqaror."
+    ],
+    [
+      "Suksessiya",
+      "Ekosistemalarning izchil almashinuvi."
+    ],
+    [
+      "Birlamchi suksessiya",
+      "Qoya, qumda."
+    ],
+    [
+      "Ikkilamchi suksessiya",
+      "Kuygan o‘rmonda."
+    ],
+    [
+      "Klimaks",
+      "Suksessiya yakuni."
+    ],
+    [
+      "O‘zbekiston ekosistemalari",
+      "Cho‘l, adir, tog‘, yaylov, to‘qay, suv havzalari."
+    ],
+    [
+      "Inson ekologiyasi",
+      "Adaptiv tiplar: arktik, tropik, tog‘, cho‘l."
+    ],
+    [
+      "Tog‘liklar",
+      "Qonida gemoglobin ko‘p."
+    ]
+  ],
+  "9": [
+    [
+      "Biosfera atamasi",
+      "E. Zyuss, 1875."
+    ],
+    [
+      "Biosfera ta’limoti",
+      "V. I. Vernadskiy."
+    ],
+    [
+      "Yuqori chegara",
+      "Ozon qatlami, 20–25 km."
+    ],
+    [
+      "Quyi chegara",
+      "Litosferada 3–4 km, okeanda 11 km gacha."
+    ],
+    [
+      "Modda turlari",
+      "Tirik, biogen (ko‘mir, ohaktosh), biokos (tuproq), kos (granit)."
+    ],
+    [
+      "Funksiyalar",
+      "Energetik, gaz, to‘plash, oksidlash-qaytarish, parchalash."
+    ],
+    [
+      "Biomassa",
+      "Quruqlikda o‘simlik, okeanda hayvon ustun."
+    ],
+    [
+      "Ozon",
+      "Ultrabinafsha nurni ushlaydi; freonlar yemiradi."
+    ],
+    [
+      "Laminariya",
+      "Yodni to‘playdi — to‘plash funksiyasi."
+    ]
+  ],
+  "10": [
+    [
+      "Uglerod aylanishi",
+      "CO₂ → fotosintez → organik modda → nafas, chirish, yonish → CO₂."
+    ],
+    [
+      "Azot",
+      "Havoda 78%."
+    ],
+    [
+      "Azot fiksatsiyasi",
+      "Tugunak bakteriya, azotobakter, chaqmoq."
+    ],
+    [
+      "Nitrifikatsiya",
+      "Ammiak → nitrit → nitrat."
+    ],
+    [
+      "Denitrifikatsiya",
+      "Nitrat → N₂."
+    ],
+    [
+      "Kislorod",
+      "Fotosintezda ajraladi, nafas va yonishda sarflanadi."
+    ],
+    [
+      "Suv aylanishi",
+      "Bug‘lanish → kondensatsiya → yog‘in → oqim."
+    ],
+    [
+      "Fosfor",
+      "Cho‘kindi sikl: gaz shakli yo‘q."
+    ],
+    [
+      "Issiqxona effekti",
+      "Neft-ko‘mir yonishidan CO₂ ko‘payadi."
+    ]
+  ],
+  "11": [
+    [
+      "Bosqichlar",
+      "Kimyoviy evolutsiya → biogenez → noogenez."
+    ],
+    [
+      "Noosfera",
+      "Inson aqli ta’siridagi biosfera."
+    ],
+    [
+      "Dastlabki organizmlar",
+      "~3,5 mlrd yil avval: anaerob geterotrof prokariotlar."
+    ],
+    [
+      "Sianobakteriyalar",
+      "O₂ ni ko‘paytirgan."
+    ],
+    [
+      "Global muammolar",
+      "Isish, ozon yemirilishi, kislotali yomg‘ir, cho‘llanish, suv tanqisligi."
+    ],
+    [
+      "Qo‘riqxona",
+      "Hamma narsa himoyada."
+    ],
+    [
+      "Milliy bog‘",
+      "Qisman dam olish mumkin."
+    ],
+    [
+      "Buyurtmaxona",
+      "Ayrim tur, vaqtincha himoya."
+    ],
+    [
+      "O‘zbekiston qo‘riqxonalari",
+      "Chotqol, Zomin, Hisor, Surxon."
+    ],
+    [
+      "Qizil kitob",
+      "Himoyaga muhtoj turlar ro‘yxati."
+    ]
+  ],
+  "12": [
+    [
+      "Filogenez",
+      "Turning tarixiy rivojlanishi."
+    ],
+    [
+      "Ontogenez",
+      "Bitta organizm hayoti."
+    ],
+    [
+      "Tartib",
+      "Suvo‘tlar → riniofitlar → yo‘sin, qirqquloq → ochiq urug‘lilar → yopiq urug‘lilar."
+    ],
+    [
+      "Aromorfozlar",
+      "To‘qimalar, o‘tkazuvchi tizim, ildiz, urug‘, gul va meva, qo‘sh urug‘lanish."
+    ],
+    [
+      "Organlar tarixi",
+      "Poya birinchi; barg — poya o‘simtasidan; ildiz — rizoiddan."
+    ],
+    [
+      "Nasllar",
+      "Gametofit qisqarib, sporofit ustun bo‘lgan."
+    ],
+    [
+      "Aromorfoz",
+      "Katta evolutsion yutuq."
+    ],
+    [
+      "Idioadaptatsiya",
+      "Muayyan muhitga moslanish."
+    ],
+    [
+      "Umumiy degeneratsiya",
+      "Soddalashish: zarpechak."
+    ],
+    [
+      "Urug‘ ustunligi",
+      "Murtak, oziq, po‘st; urug‘lanishga suv kerak emas."
+    ]
+  ],
+  "13": [
+    [
+      "Nerv sistemasi",
+      "Tarqoq (gidra) → tugunli (chuvalchang, hasharot) → naysimon (xordali)."
+    ],
+    [
+      "Bosh miya",
+      "Baliqda o‘rta miya → sutemizuvchida yarimsharlar po‘stlog‘i."
+    ],
+    [
+      "Qoplam",
+      "Epiteliy → kutikula, xitin → ko‘p qavatli teri."
+    ],
+    [
+      "Skelet",
+      "Gidroskelet → tashqi xitin → ichki suyak."
+    ],
+    [
+      "Nafas",
+      "Butun yuza → jabra, traxeya → o‘pka."
+    ],
+    [
+      "Baqa",
+      "O‘pkasi oddiy xalta, terisi ham nafas oladi."
+    ],
+    [
+      "Qush",
+      "Qo‘shaloq nafas: havo xaltachalari."
+    ],
+    [
+      "Gumoral boshqaruv",
+      "Nerv sistemasidan oldin paydo bo‘lgan."
+    ],
+    [
+      "Teri hosilalari",
+      "Tangacha, pat, yung, tirnoq — keratin."
+    ],
+    [
+      "Tullash",
+      "Xitin o‘smaydi, qisqichbaqa tullab o‘sadi."
+    ]
+  ],
+  "14": [
+    [
+      "Halqali chuvalchang",
+      "Yopiq qon sistemasi, metanefridiy."
+    ],
+    [
+      "Hasharot",
+      "Naysimon yurak, ochiq sistema (gemolimfa), Malpigi naychalari."
+    ],
+    [
+      "Baliq",
+      "2 kamerali yurak, 1 doira, yurakda venoz qon."
+    ],
+    [
+      "Baqa",
+      "3 kamerali yurak, 2 doira, aralash qon."
+    ],
+    [
+      "Sudralib yuruvchi",
+      "3 kamerali + chala to‘siq; timsoh — 4."
+    ],
+    [
+      "Qush, sutemizuvchi",
+      "4 kamerali, qon aralashmaydi."
+    ],
+    [
+      "Hazm evolutsiyasi",
+      "Hujayra ichi → bir teshikli → ikki teshikli nay (askaridadan)."
+    ],
+    [
+      "Buyrak evolutsiyasi",
+      "Protonefridiy → metanefridiy → bosh, tana, chanoq buyragi."
+    ],
+    [
+      "Po‘stli tuxum",
+      "Sudralib yuruvchilarni suvdan mustaqil qilgan."
+    ],
+    [
+      "Issiqqonlilik",
+      "4 kamerali yurak → arterial qon → tez almashinuv."
+    ]
+  ]
+}
