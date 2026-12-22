@@ -13,6 +13,7 @@ const subjects = [
   { id: 'adabiyot', title: 'Adabiyot', color: '#f43f5e', total: countLessons(curriculumInfo.adabiyot, grade => findKonspektCourse(grade, null, 'adabiyot')) + konspektTotal('adabiyot') },
   { id: 'tarix', title: 'Tarix', color: '#f97316', total: historyTotal },
   { id: 'fizika', title: 'Fizika', color: '#0ea5e9', total: konspektTotal('fizika') },
+  { id: 'biologiya', title: 'Biologiya', color: '#10b981', total: konspektTotal('biologiya') },
 ]
 
 function SubjectPieChart({ title, color, completed, total }) {

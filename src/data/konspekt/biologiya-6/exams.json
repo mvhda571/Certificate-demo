@@ -1,0 +1,726 @@
+{
+  "midterm": [
+    {
+      "t": 1,
+      "q": "Qaysi qatorda faqat generativ organlar berilgan?",
+      "o": [
+        "Ildiz, poya, barg",
+        "Barg, gul, ildiz",
+        "Poya, meva, ildiz",
+        "Gul, meva, urug‘"
+      ],
+      "a": 3,
+      "e": "Generativ organlar ko‘paytiradi: gul, meva, urug‘."
+    },
+    {
+      "t": 1,
+      "q": "Zaxira modda to‘playdigan plastida qaysi?",
+      "o": [
+        "Yadro",
+        "Leykoplast",
+        "Xromoplast",
+        "Xloroplast"
+      ],
+      "a": 1,
+      "e": "Leykoplast rangsiz, zaxira to‘playdi."
+    },
+    {
+      "t": 1,
+      "q": "Qaysi qatorda o‘simlik hujayrasining qismlari berilgan?",
+      "o": [
+        "Po‘stloq, kambiy, yog‘ochlik, o‘zak",
+        "Qobiq, sitoplazma, yadro, vakuola, plastidalar",
+        "Tumshuqcha, ustuncha, tuguncha",
+        "Qobiq, changdon, yadro, tuguncha"
+      ],
+      "a": 1,
+      "e": "Qolganlari poya va gul qismlari."
+    },
+    {
+      "t": 1,
+      "q": "Xloroplastning asosiy vazifasi nima?",
+      "o": [
+        "Gulga rang berish",
+        "Zaxira to‘plash",
+        "Suv tashish",
+        "Fotosintez"
+      ],
+      "a": 3,
+      "e": "Xloroplast yashil, fotosintez shu yerda."
+    },
+    {
+      "t": 1,
+      "q": "Konspektdagi to‘qimalar ro‘yxatida qaysi to‘qima bor?",
+      "o": [
+        "Hosil qiluvchi",
+        "Qon",
+        "Muskul",
+        "Nerv"
+      ],
+      "a": 0,
+      "e": "O‘simlik to‘qimalari: hosil qiluvchi, qoplovchi, asosiy, mexanik, o‘tkazuvchi."
+    },
+    {
+      "t": 2,
+      "q": "Piyozning ildiz tizimi qanday?",
+      "o": [
+        "Ildizmeva",
+        "Tugunak ildiz",
+        "Popuk",
+        "O‘q"
+      ],
+      "a": 2,
+      "e": "Popuk: bug‘doy, piyoz."
+    },
+    {
+      "t": 2,
+      "q": "Ildiz tukchalari uzilsa, o‘simlikka nima bo‘ladi?",
+      "o": [
+        "Yon ildizlari ko‘payadi",
+        "Hosili ortadi",
+        "Suv so‘ra olmay so‘liydi",
+        "Ildizi tezroq o‘sadi"
+      ],
+      "a": 2,
+      "e": "Suvni tukchalar so‘radi."
+    },
+    {
+      "t": 2,
+      "q": "Ildiz qini qayerda joylashgan?",
+      "o": [
+        "Ildizning eng uchida",
+        "O‘tkazuvchi zona ichida",
+        "Poya bilan chegarada",
+        "So‘ruvchi zonadan yuqorida"
+      ],
+      "a": 0,
+      "e": "Zonalar uchidan boshlanadi: ildiz qini birinchi."
+    },
+    {
+      "t": 2,
+      "q": "G‘o‘zaning ildiz tizimi qanday?",
+      "o": [
+        "Havo ildizlari",
+        "Ildizmeva",
+        "Popuk",
+        "O‘q"
+      ],
+      "a": 3,
+      "e": "O‘q ildiz: g‘o‘za, loviya."
+    },
+    {
+      "t": 2,
+      "q": "Ildizning ikki asosiy vazifasi qaysi?",
+      "o": [
+        "Fotosintez va gaz almashinuvi",
+        "Mahkamlash va suv bilan tuz so‘rish",
+        "Ko‘payish va urug‘ berish",
+        "Organik moddani pastga tashish va yo‘g‘onlashish"
+      ],
+      "a": 1,
+      "e": "Ildiz o‘simlikni bog‘laydi va tuproqdan oziq so‘radi."
+    },
+    {
+      "t": 3,
+      "q": "Kambiy po‘stloq bilan qaysi qatlam orasida joylashgan?",
+      "o": [
+        "Lub",
+        "Yog‘ochlik",
+        "Epidermis",
+        "O‘zak"
+      ],
+      "a": 1,
+      "e": "Tartib: po‘stloq → kambiy → yog‘ochlik → o‘zak."
+    },
+    {
+      "t": 3,
+      "q": "Suv va mineral tuzlarni yuqoriga qaysi qism o‘tkazadi?",
+      "o": [
+        "Po‘stloq",
+        "O‘zak",
+        "Lub",
+        "Yog‘ochlik"
+      ],
+      "a": 3,
+      "e": "«Yog‘ochlik — yuqoriga, lub — pastga»."
+    },
+    {
+      "t": 3,
+      "q": "G‘umay qanday o‘zgargan novdaga ega?",
+      "o": [
+        "Ildizpoya",
+        "Tugunak",
+        "Piyozbosh",
+        "Ildizmeva"
+      ],
+      "a": 0,
+      "e": "Ildizpoya — g‘umayda."
+    },
+    {
+      "t": 3,
+      "q": "G‘o‘za poyasi qaysi turga kiradi?",
+      "o": [
+        "Ilashuvchi",
+        "O‘raluvchi",
+        "Tik",
+        "Yotiq"
+      ],
+      "a": 2,
+      "e": "Tik poya: g‘o‘za."
+    },
+    {
+      "t": 3,
+      "q": "Daraxt kesimida 18 ta keng va 7 ta tor yillik halqa sanaldi. Daraxt taxminan necha yoshda?",
+      "o": [
+        "7 yil",
+        "11 yil",
+        "25 yil",
+        "18 yil"
+      ],
+      "a": 2,
+      "e": "Har halqa bir yil: 18 + 7 = 25."
+    },
+    {
+      "t": 4,
+      "q": "Olma bargi qanday barg?",
+      "o": [
+        "Oddiy",
+        "Murakkab",
+        "O‘troq",
+        "Ninasimon"
+      ],
+      "a": 0,
+      "e": "Oddiy barg — bitta plastinka: olma, terak."
+    },
+    {
+      "t": 4,
+      "q": "Ustunsimon to‘qima bargning qayerida?",
+      "o": [
+        "Bulutsimon to‘qima ostida",
+        "Barg bandida",
+        "Ostki epidermis ostida",
+        "Ustki epidermis ostida"
+      ],
+      "a": 3,
+      "e": "Ustki epidermis → ustunsimon → bulutsimon → ostki epidermis."
+    },
+    {
+      "t": 4,
+      "q": "Kuchli issiqda og‘izchalar qanday holatda bo‘ladi?",
+      "o": [
+        "Kattalashadi",
+        "Yopiladi",
+        "Yo‘qolib ketadi",
+        "Doim ochiq turadi"
+      ],
+      "a": 1,
+      "e": "Og‘izcha deraza kabi: issiqda yopiladi."
+    },
+    {
+      "t": 4,
+      "q": "Bir urug‘pallalilarning barg tomirlanishi qanday?",
+      "o": [
+        "To‘rsimon",
+        "Parallel va yoysimon",
+        "Patsimon",
+        "Tomirsiz"
+      ],
+      "a": 1,
+      "e": "To‘rsimon — ikki urug‘pallalilarda."
+    },
+    {
+      "t": 4,
+      "q": "Murakkab bargda 7 ta bargcha bor. Shu barg qo‘ltig‘ida nechta kurtak bo‘ladi?",
+      "o": [
+        "14",
+        "8",
+        "7",
+        "1"
+      ],
+      "a": 3,
+      "e": "Kurtak faqat butun barg qo‘ltig‘ida: 1 ta."
+    },
+    {
+      "t": 5,
+      "q": "Changdon gulning qaysi qismiga kiradi?",
+      "o": [
+        "Changchiga",
+        "Gulkosaga",
+        "Gultojga",
+        "Urug‘chiga"
+      ],
+      "a": 0,
+      "e": "Changchi = chang ipi + changdon."
+    },
+    {
+      "t": 5,
+      "q": "Qaysi biri to‘pgul turi emas?",
+      "o": [
+        "Shingil",
+        "Soyabon",
+        "Ko‘sak",
+        "Qalqon"
+      ],
+      "a": 2,
+      "e": "Ko‘sak — meva turi."
+    },
+    {
+      "t": 5,
+      "q": "Terakda changchi va urug‘chi gullar qayerda bo‘ladi?",
+      "o": [
+        "Terak gullamaydi",
+        "Bitta gulning ichida",
+        "Turli o‘simliklarda",
+        "Bitta o‘simlikda"
+      ],
+      "a": 2,
+      "e": "Terak — ikki uyli o‘simlik."
+    },
+    {
+      "t": 5,
+      "q": "Olxo‘ri guli formulasi Gk5 Gt5 Ch∞ U1. Gulda nechta urug‘chi bor?",
+      "o": [
+        "1",
+        "10",
+        "ko‘p",
+        "5"
+      ],
+      "a": 0,
+      "e": "U1 — bitta urug‘chi."
+    },
+    {
+      "t": 5,
+      "q": "Gulning rangi va hidi nima uchun kerak?",
+      "o": [
+        "Suvni tejash uchun",
+        "Urug‘ni himoya qilish uchun",
+        "Fotosintez uchun",
+        "Changlatuvchilarni chaqirish uchun"
+      ],
+      "a": 3,
+      "e": "Gul — «to‘yxona»: rang va hid mehmonlarni chaqiradi."
+    },
+    {
+      "t": 6,
+      "q": "Uzum qanday meva?",
+      "o": [
+        "Dukkak",
+        "Rezavor",
+        "Olma meva",
+        "Danakli"
+      ],
+      "a": 1,
+      "e": "Rezavor: pomidor, uzum."
+    },
+    {
+      "t": 6,
+      "q": "No‘xatning mevasi qaysi?",
+      "o": [
+        "Ko‘sak",
+        "Dukkak",
+        "Pista",
+        "Qo‘zoq"
+      ],
+      "a": 1,
+      "e": "Dukkakda to‘siq yo‘q: no‘xat."
+    },
+    {
+      "t": 6,
+      "q": "Pista qog‘ozga ezilganda dog‘ qoldi. Bu nimani bildiradi?",
+      "o": [
+        "Kraxmal borligini",
+        "Suv borligini",
+        "Oqsil borligini",
+        "Yog‘ borligini"
+      ],
+      "a": 3,
+      "e": "Yog‘ qog‘ozda dog‘ qoldiradi."
+    },
+    {
+      "t": 6,
+      "q": "Qovun qanday meva?",
+      "o": [
+        "Qovoq meva",
+        "Don",
+        "Danakli",
+        "Rezavor"
+      ],
+      "a": 0,
+      "e": "Qovoq meva: qovun, bodring."
+    },
+    {
+      "t": 6,
+      "q": "Qaysi biri meva emas?",
+      "o": [
+        "Pomidor",
+        "Qovun",
+        "Sabzi",
+        "Bodring"
+      ],
+      "a": 2,
+      "e": "Sabzida urug‘ yo‘q — u ildizmeva."
+    }
+  ],
+  "final": [
+    {
+      "t": 1,
+      "q": "Pishmagan yashil pomidorda qaysi plastida ko‘p?",
+      "o": [
+        "Xromoplast",
+        "Leykoplast",
+        "Xloroplast",
+        "Vakuola"
+      ],
+      "a": 2,
+      "e": "Yashil rang xloroplastdan; pishganda xromoplastga aylanadi."
+    },
+    {
+      "t": 1,
+      "q": "Vegetativ organlarning vazifasi nima?",
+      "o": [
+        "Oziqlantirish",
+        "Urug‘ tarqatish",
+        "Changlatish",
+        "Ko‘paytirish"
+      ],
+      "a": 0,
+      "e": "Ildiz, poya, barg o‘simlikni oziqlantiradi."
+    },
+    {
+      "t": 1,
+      "q": "Konspektdagi qiyosga ko‘ra o‘simlik «shahar» bo‘lsa, hujayralar nima?",
+      "o": [
+        "Mahallalar",
+        "Shahar devori",
+        "Ko‘chalar",
+        "Uylar"
+      ],
+      "a": 3,
+      "e": "Hujayralar — uylar, to‘qimalar — ko‘chalar, organlar — mahallalar."
+    },
+    {
+      "t": 2,
+      "q": "Loviyaning ildiz tizimi qanday?",
+      "o": [
+        "Popuk",
+        "O‘q",
+        "Tugunak ildiz",
+        "Havo ildizlari"
+      ],
+      "a": 1,
+      "e": "O‘q ildiz: g‘o‘za, loviya."
+    },
+    {
+      "t": 2,
+      "q": "Ildizda so‘ruvchi zonadan yuqorida qaysi zona turadi?",
+      "o": [
+        "Ildiz qini",
+        "O‘tkazuvchi",
+        "Bo‘linuvchi",
+        "O‘suvchi"
+      ],
+      "a": 1,
+      "e": "Eng yuqorida o‘tkazuvchi zona."
+    },
+    {
+      "t": 2,
+      "q": "Sabzi va kartoshka tugunagi haqida to‘g‘ri fikr qaysi?",
+      "o": [
+        "Ikkalasi ham novda",
+        "Sabzi — novda, tugunak — ildiz",
+        "Ikkalasi ham ildiz",
+        "Sabzi — ildiz, tugunak — novda"
+      ],
+      "a": 3,
+      "e": "Tugunakda kurtak bor — novda; sabzi — ildizmeva."
+    },
+    {
+      "t": 3,
+      "q": "Vegetativ kurtakdan nima rivojlanadi?",
+      "o": [
+        "Bargli novda",
+        "Gul",
+        "Meva",
+        "Ildiz"
+      ],
+      "a": 0,
+      "e": "Vegetativ kurtakdan barg, generativ kurtakdan gul."
+    },
+    {
+      "t": 3,
+      "q": "Ikki bo‘g‘im orasidagi qism qanday ataladi?",
+      "o": [
+        "Barg bandi",
+        "Kurtak",
+        "Bo‘g‘im oralig‘i",
+        "Bo‘g‘im"
+      ],
+      "a": 2,
+      "e": "Bo‘g‘im — barg chiqqan joy, oralig‘i — ular orasi."
+    },
+    {
+      "t": 3,
+      "q": "Lub poyaning qaysi qatlamida joylashgan?",
+      "o": [
+        "Yog‘ochlikda",
+        "Kambiyda",
+        "Po‘stloqda",
+        "O‘zakda"
+      ],
+      "a": 2,
+      "e": "Lub po‘stloqda, organik moddani pastga o‘tkazadi."
+    },
+    {
+      "t": 4,
+      "q": "Bargning qismlari qaysi qatorda to‘g‘ri berilgan?",
+      "o": [
+        "Plastinka, band, yon bargchalar",
+        "Chang ipi va changdon",
+        "Po‘stloq, kambiy, o‘zak",
+        "Tumshuqcha, ustuncha, tuguncha"
+      ],
+      "a": 0,
+      "e": "Barg: plastinka, band, ba’zilarida yon bargchalar."
+    },
+    {
+      "t": 4,
+      "q": "Bulutsimon to‘qima qayerda joylashgan?",
+      "o": [
+        "Ostki epidermis ostida",
+        "Barg bandida",
+        "Ustki epidermis ustida",
+        "Ustunsimon to‘qima va ostki epidermis orasida"
+      ],
+      "a": 3,
+      "e": "Tartib: ustki epidermis → ustunsimon → bulutsimon → ostki epidermis."
+    },
+    {
+      "t": 4,
+      "q": "Barg gaz almashinuvini nima orqali amalga oshiradi?",
+      "o": [
+        "Yon bargchalar",
+        "Og‘izchalar",
+        "Kurtaklar",
+        "Barg bandi"
+      ],
+      "a": 1,
+      "e": "Og‘izchalar gaz almashinuvi va bug‘latishni boshqaradi."
+    },
+    {
+      "t": 5,
+      "q": "Qaysi o‘simlik guli ikki jinsli?",
+      "o": [
+        "Bodring",
+        "Olma",
+        "Makkajo‘xori",
+        "Terak"
+      ],
+      "a": 1,
+      "e": "Ikki jinsli: olma, g‘o‘za."
+    },
+    {
+      "t": 5,
+      "q": "«Bir uyli» atamasi nimaga tegishli?",
+      "o": [
+        "Mevaga",
+        "Bitta changchiga",
+        "Bitta gulga",
+        "Butun o‘simlikka"
+      ],
+      "a": 3,
+      "e": "«Uy» — o‘simlik, «jins» — gul haqida."
+    },
+    {
+      "t": 6,
+      "q": "Urug‘dagi oziq modda qayerda to‘planadi?",
+      "o": [
+        "Urug‘palla yoki endospermda",
+        "Faqat murtakda",
+        "Meva danagida",
+        "Urug‘ po‘stida"
+      ],
+      "a": 0,
+      "e": "Urug‘ = po‘st + murtak + oziq modda (urug‘palla yoki endosperm)."
+    },
+    {
+      "t": 6,
+      "q": "Bug‘doy donida nechta urug‘palla bor?",
+      "o": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "a": 2,
+      "e": "Bug‘doy — bir urug‘pallali."
+    },
+    {
+      "t": 7,
+      "q": "Fotosintezda qanday moddalar hosil bo‘ladi?",
+      "o": [
+        "Kislorod va suv",
+        "Kraxmal va azot",
+        "Shakar va kislorod",
+        "Karbonat angidrid va suv"
+      ],
+      "a": 2,
+      "e": "CO₂ + suv + nur → shakar + kislorod."
+    },
+    {
+      "t": 7,
+      "q": "Qaysi biri mineral o‘g‘it?",
+      "o": [
+        "Selitra",
+        "Chirindi",
+        "Barg chirindisi",
+        "Go‘ng"
+      ],
+      "a": 0,
+      "e": "Mineral: selitra, superfosfat."
+    },
+    {
+      "t": 8,
+      "q": "Urug‘ unishi uchun qaysi uch shart zarur?",
+      "o": [
+        "Suv, yorug‘lik, tuproq",
+        "Havo, yorug‘lik, o‘g‘it",
+        "Issiqlik, yorug‘lik, tuproq",
+        "Suv, havo, issiqlik"
+      ],
+      "a": 3,
+      "e": "«Suv, havo, issiq» — yaxshi hammom kabi."
+    },
+    {
+      "t": 8,
+      "q": "Shamol changlatadigan gullar qanday bo‘ladi?",
+      "o": [
+        "Kapalaksimon",
+        "Mayda, changi ko‘p",
+        "Yirik va shirali",
+        "Yorqin va hidli"
+      ],
+      "a": 1,
+      "e": "Terak, makkajo‘xori gullari mayda, changi ko‘p."
+    },
+    {
+      "t": 9,
+      "q": "Oila va turkum o‘rtasidagi bog‘liqlik qanday?",
+      "o": [
+        "Oila va turkum bir xil birlik",
+        "Bir oilaga ko‘p turkum kiradi",
+        "Oila turkumdan kichik",
+        "Bir turkumga ko‘p oila kiradi"
+      ],
+      "a": 1,
+      "e": "Oila turkumdan katta birlik."
+    },
+    {
+      "t": 9,
+      "q": "Qaysi o‘simlik yorug‘sevar?",
+      "o": [
+        "Archa",
+        "Binafsha",
+        "Sfagnum",
+        "Tut"
+      ],
+      "a": 3,
+      "e": "Yorug‘sevar: g‘o‘za, tut."
+    },
+    {
+      "t": 10,
+      "q": "Funariya qaysi guruhga kiradi?",
+      "o": [
+        "Yo‘sinlar",
+        "Ochiq urug‘lilar",
+        "Qirqquloqlar",
+        "Suvo‘tlar"
+      ],
+      "a": 0,
+      "e": "Yo‘sinlar: funariya, sfagnum."
+    },
+    {
+      "t": 10,
+      "q": "Ildizi yo‘q, tanasi tallomdan iborat o‘simlik qaysi?",
+      "o": [
+        "Qirqbo‘g‘im",
+        "Qarag‘ay",
+        "Ulotriks",
+        "Funariya"
+      ],
+      "a": 2,
+      "e": "Tallom — suvo‘tlar tanasi."
+    },
+    {
+      "t": 11,
+      "q": "Lola qaysi sinfga kiradi?",
+      "o": [
+        "Ikki urug‘pallalilar",
+        "Ochiq urug‘lilar",
+        "Bir urug‘pallalilar",
+        "Yo‘sinlar"
+      ],
+      "a": 2,
+      "e": "Bir urug‘pallalilar: bug‘doy, lola."
+    },
+    {
+      "t": 11,
+      "q": "Sarvning urug‘i qayerda joylashadi?",
+      "o": [
+        "Qubbada ochiq",
+        "Ko‘sakda",
+        "Dukkakda",
+        "Meva ichida"
+      ],
+      "a": 0,
+      "e": "Sarv — ochiq urug‘li."
+    },
+    {
+      "t": 12,
+      "q": "Lavlagi qaysi oiladan?",
+      "o": [
+        "Ra’nodoshlar",
+        "Ituzumdoshlar",
+        "Karamdoshlar",
+        "Sho‘radoshlar"
+      ],
+      "a": 3,
+      "e": "Sho‘radoshlar: lavlagi, ismaloq, saksovul."
+    },
+    {
+      "t": 12,
+      "q": "4 gultojbargi «xoch» shaklida joylashgan oila qaysi?",
+      "o": [
+        "Burchoqdoshlar",
+        "Karamdoshlar",
+        "Loladoshlar",
+        "Gulxayridoshlar"
+      ],
+      "a": 1,
+      "e": "«4 barg xoch — karamdosh»."
+    },
+    {
+      "t": 13,
+      "q": "Loladoshlar gulida gulqo‘rg‘on barglari va changchilar jami nechta?",
+      "o": [
+        "3",
+        "12",
+        "9",
+        "6"
+      ],
+      "a": 1,
+      "e": "6 gulqo‘rg‘on barg + 6 changchi = 12."
+    },
+    {
+      "t": 13,
+      "q": "Poxolpoyaning asosiy belgisi qaysi?",
+      "o": [
+        "Yog‘ochlangan",
+        "Bo‘g‘imsiz",
+        "Ichi o‘zak bilan to‘la",
+        "Ichi kovak"
+      ],
+      "a": 3,
+      "e": "Bug‘doydoshlar poyasi — poxolpoya, ichi kovak."
+    }
+  ]
+}

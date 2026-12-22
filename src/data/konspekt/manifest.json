@@ -914,6 +914,89 @@
     }
    ]
   },
+  "biologiya-6": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Gulli o‘simliklar, hujayra va to‘qimalar",
+     "section": "O‘simliklar bilan tanishuv",
+     "cards": 9
+    },
+    {
+     "id": 2,
+     "title": "Ildiz",
+     "section": "Vegetativ organlar",
+     "cards": 10
+    },
+    {
+     "id": 3,
+     "title": "Novda, poya va kurtak",
+     "section": "Vegetativ organlar",
+     "cards": 10
+    },
+    {
+     "id": 4,
+     "title": "Barg",
+     "section": "Vegetativ organlar",
+     "cards": 10
+    },
+    {
+     "id": 5,
+     "title": "Gul va to‘pgullar",
+     "section": "Generativ organlar",
+     "cards": 10
+    },
+    {
+     "id": 6,
+     "title": "Meva va urug‘",
+     "section": "Generativ organlar",
+     "cards": 10
+    },
+    {
+     "id": 7,
+     "title": "Oziqlanish, fotosintez, nafas olish va suv bug‘latish",
+     "section": "O‘simlik hayoti",
+     "cards": 10
+    },
+    {
+     "id": 8,
+     "title": "Ko‘payish, changlanish, urug‘lanish va unib chiqish",
+     "section": "O‘simlik hayoti",
+     "cards": 10
+    },
+    {
+     "id": 9,
+     "title": "Ekologik omillar va o‘simliklar sistematikasi",
+     "section": "Ekologiya va sistematika",
+     "cards": 10
+    },
+    {
+     "id": 10,
+     "title": "Suvo‘tlar, yo‘sinlar, qirqbo‘g‘imlar va qirqquloqlar",
+     "section": "O‘simliklar xilma-xilligi",
+     "cards": 10
+    },
+    {
+     "id": 11,
+     "title": "Ochiq va yopiq urug‘li o‘simliklar",
+     "section": "O‘simliklar xilma-xilligi",
+     "cards": 9
+    },
+    {
+     "id": 12,
+     "title": "Ikki urug‘pallalilar oilalari",
+     "section": "Gulli o‘simliklar oilalari",
+     "cards": 10
+    },
+    {
+     "id": 13,
+     "title": "Bir urug‘pallalilar oilalari va o‘simliklar olamining rivojlanishi",
+     "section": "Gulli o‘simliklar oilalari",
+     "cards": 10
+    }
+   ]
+  },
   "fizika-10": {
    "langs": [],
    "topics": [

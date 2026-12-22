@@ -107,6 +107,10 @@ export const konspektCourses = {
   'fizika-11': { key: 'fizika-11', dir: 'fizika-11', grade: '11', subject: 'fizika', title: 'Fizika', period: 'Magnetizm, to‘lqinlar, optika, kvant, atom va yadro fizikasi', midterm: 4,
     ru: { title: 'Физика', period: 'Магнетизм, волны, оптика, квантовая, атомная и ядерная физика' },
     en: { title: 'Physics', period: 'Magnetism, Waves, Optics, Quantum, Atomic and Nuclear Physics' } },
+  // Biologiya: kalitlar papka nomi bilan bir xil ('biologiya-6'), boshqa fanlar bilan kesishmaydi.
+  'biologiya-6': { key: 'biologiya-6', dir: 'biologiya-6', grade: '6', subject: 'biologiya', title: 'Biologiya', period: 'O‘simliklar: organlar, fotosintez, ko‘payish, sistematika va oilalar', midterm: 6,
+    ru: { title: 'Биология', period: 'Растения: органы, фотосинтез, размножение, систематика и семейства' },
+    en: { title: 'Biology', period: 'Plants: Organs, Photosynthesis, Reproduction, Classification and Families' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
