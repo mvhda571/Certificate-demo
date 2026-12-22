@@ -139,6 +139,9 @@ export const konspektCourses = {
   'geometriya-7': { key: 'geometriya-7-konspekt', dir: 'geometriya-7', grade: '7', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Nuqta va chiziqlar, burchaklar, uchburchaklar, parallel chiziqlar va yasashlar', midterm: 3,
     ru: { title: 'Геометрия', period: 'Точки и прямые, углы, треугольники, параллельные прямые и построения' },
     en: { title: 'Geometry', period: 'Points and Lines, Angles, Triangles, Parallel Lines and Constructions' } },
+  'algebra-9': { key: 'algebra-9-konspekt', dir: 'algebra-9', grade: '9', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Kvadrat funksiya, tengsizliklar, sistemalar, trigonometriya, progressiyalar va ehtimollik', midterm: 4,
+    ru: { title: 'Алгебра', period: 'Квадратичная функция, неравенства, системы, тригонометрия, прогрессии и вероятность' },
+    en: { title: 'Algebra', period: 'Quadratic function, inequalities, systems, trigonometry, progressions and probability' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

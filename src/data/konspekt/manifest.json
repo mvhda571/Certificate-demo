@@ -1038,6 +1038,65 @@
     }
    ]
   },
+  "algebra-9": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Kvadrat funksiya va parabola",
+     "section": "I bob. Kvadrat funksiya va tengsizliklar",
+     "cards": 9
+    },
+    {
+     "id": 2,
+     "title": "Kvadrat tengsizlik va intervallar usuli",
+     "section": "I bob. Kvadrat funksiya va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Funksiyaning aniqlanish sohasi va xossalari",
+     "section": "I bob. Kvadrat funksiya va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Ikkinchi darajali tenglamalar sistemasi",
+     "section": "II bob. Tenglamalar sistemalari",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Radian, birlik aylana va sinus, kosinus, tangens",
+     "section": "III bob. Trigonometriya elementlari",
+     "cards": 9
+    },
+    {
+     "id": 6,
+     "title": "Trigonometrik formulalar",
+     "section": "III bob. Trigonometriya elementlari",
+     "cards": 9
+    },
+    {
+     "id": 7,
+     "title": "Arifmetik progressiya",
+     "section": "IV bob. Progressiyalar",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Geometrik progressiya",
+     "section": "IV bob. Progressiyalar",
+     "cards": 9
+    },
+    {
+     "id": 9,
+     "title": "Hodisalar va ehtimollik",
+     "section": "V bob. Ehtimollik va statistika",
+     "cards": 8
+    }
+   ]
+  },
   "biologiya-10": {
    "langs": [],
    "topics": [

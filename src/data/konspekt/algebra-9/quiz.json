@@ -1,0 +1,1012 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "y = −3x² + 2x + 1 parabolaning tarmoqlari qayerga yo‘nalgan?",
+        "o": [
+          "O‘ngga",
+          "Chapga",
+          "Pastga",
+          "Tepaga"
+        ],
+        "a": 2,
+        "e": "a < 0."
+      },
+      {
+        "q": "y = x² − 4x + 5 parabola uchining abssissasi qancha?",
+        "o": [
+          "2",
+          "−2",
+          "4",
+          "5"
+        ],
+        "a": 0,
+        "e": "x₀ = 4/2 = 2."
+      },
+      {
+        "q": "y = x² − 2x + 3 parabolaning eng kichik qiymati qancha?",
+        "o": [
+          "4",
+          "−1",
+          "3",
+          "2"
+        ],
+        "a": 3,
+        "e": "y(1) = 1 − 2 + 3 = 2."
+      },
+      {
+        "q": "y = x² − 1x − 6 funksiyaning nollarini toping.",
+        "o": [
+          "−3 va 4",
+          "−2 va 3",
+          "−6 va 1",
+          "2 va −3"
+        ],
+        "a": 1,
+        "e": "Viyet: yig‘indi 1, ko‘paytma −6."
+      },
+      {
+        "q": "y = −2x² + 1 funksiyaning eng katta qiymati qancha?",
+        "o": [
+          "−2",
+          "1",
+          "3",
+          "−1"
+        ],
+        "a": 1,
+        "e": "x = 0 da y = 1."
+      },
+      {
+        "q": "y = 2x² + 3x − 2 grafigi y o‘qini qaysi nuqtada kesadi?",
+        "o": [
+          "(0; 2)",
+          "(0; 3)",
+          "(−2; 0)",
+          "(0; −2)"
+        ],
+        "a": 3,
+        "e": "x = 0 da y = −2."
+      },
+      {
+        "q": "y = x² − 6x + 6 parabola uchining abssissasi qancha?",
+        "o": [
+          "3",
+          "6",
+          "4",
+          "−3"
+        ],
+        "a": 0,
+        "e": "x₀ = 6/2 = 3."
+      },
+      {
+        "q": "y = x² − 4x + 4 parabolaning eng kichik qiymati qancha?",
+        "o": [
+          "4",
+          "−2",
+          "0",
+          "8"
+        ],
+        "a": 2,
+        "e": "y(2) = 4 − 8 + 4 = 0."
+      },
+      {
+        "q": "y = x² − 2x − 15 funksiyaning nollarini toping.",
+        "o": [
+          "−15 va 2",
+          "−4 va 6",
+          "−3 va 5",
+          "3 va −5"
+        ],
+        "a": 2,
+        "e": "Viyet: yig‘indi 2, ko‘paytma −15."
+      },
+      {
+        "q": "y = −3x² + 2 funksiyaning eng katta qiymati qancha?",
+        "o": [
+          "2",
+          "5",
+          "−1",
+          "−3"
+        ],
+        "a": 0,
+        "e": "x = 0 da y = 2."
+      }
+    ],
+    "2": [
+      {
+        "q": "x² + 1 > 0 tengsizlikning yechimi qanday?",
+        "o": [
+          "Yechim yo‘q",
+          "x > 1",
+          "x > −1",
+          "Barcha haqiqiy sonlar"
+        ],
+        "a": 3,
+        "e": "x² + 1 doim musbat."
+      },
+      {
+        "q": "Kasrli tengsizlikda maxraj noli qanday belgilanadi?",
+        "o": [
+          "Belgilanmaydi",
+          "Doim bo‘sh nuqta",
+          "Belgi turiga qarab",
+          "Doim to‘la nuqta"
+        ],
+        "a": 1,
+        "e": "Maxraj nol bo‘lmaydi."
+      },
+      {
+        "q": "x² − 5x + 4 < 0 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "3",
+          "2",
+          "5",
+          "4"
+        ],
+        "a": 1,
+        "e": "Yechim (1; 4)."
+      },
+      {
+        "q": "x² − 4 < 0 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "5",
+          "2",
+          "4",
+          "3"
+        ],
+        "a": 3,
+        "e": "Yechim (−2; 2)."
+      },
+      {
+        "q": "x² ≤ 9 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "−3",
+          "−9",
+          "0",
+          "3"
+        ],
+        "a": 0,
+        "e": "−3 ≤ x ≤ 3."
+      },
+      {
+        "q": "x² − 2x − 3 ≤ 0 tengsizlikning eng katta yechimi qaysi?",
+        "o": [
+          "2",
+          "4",
+          "3",
+          "−1"
+        ],
+        "a": 2,
+        "e": "Yechim [−1; 3]."
+      },
+      {
+        "q": "x² − 8x + 12 < 0 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "5",
+          "4",
+          "3",
+          "8"
+        ],
+        "a": 2,
+        "e": "Yechim (2; 6)."
+      },
+      {
+        "q": "x² − 9 < 0 tengsizlikning nechta butun yechimi bor?",
+        "o": [
+          "5",
+          "6",
+          "3",
+          "7"
+        ],
+        "a": 0,
+        "e": "Yechim (−3; 3)."
+      },
+      {
+        "q": "x² ≤ 16 tengsizlikning eng kichik butun yechimi qaysi?",
+        "o": [
+          "0",
+          "−16",
+          "4",
+          "−4"
+        ],
+        "a": 3,
+        "e": "−4 ≤ x ≤ 4."
+      },
+      {
+        "q": "x² − 2x − 8 ≤ 0 tengsizlikning eng katta yechimi qaysi?",
+        "o": [
+          "−2",
+          "4",
+          "3",
+          "8"
+        ],
+        "a": 1,
+        "e": "Yechim [−2; 4]."
+      }
+    ],
+    "3": [
+      {
+        "q": "f(x) = x⁴ + 2 qanday funksiya?",
+        "o": [
+          "Ham juft, ham toq",
+          "Juft",
+          "Na juft, na toq",
+          "Toq"
+        ],
+        "a": 1,
+        "e": "f(−x) = f(x)."
+      },
+      {
+        "q": "f(x) = x³ − x qanday funksiya?",
+        "o": [
+          "Na juft, na toq",
+          "Davriy",
+          "Juft",
+          "Toq"
+        ],
+        "a": 3,
+        "e": "f(−x) = −f(x)."
+      },
+      {
+        "q": "y = 1/(x + 3) funksiya x ning qaysi qiymatida aniqlanmagan?",
+        "o": [
+          "−3",
+          "3",
+          "0",
+          "1"
+        ],
+        "a": 0,
+        "e": "x + 3 ≠ 0."
+      },
+      {
+        "q": "y = √(6 − x) funksiya aniqlangan x ning eng katta qiymati qaysi?",
+        "o": [
+          "0",
+          "5",
+          "6",
+          "−6"
+        ],
+        "a": 2,
+        "e": "6 − x ≥ 0, x ≤ 6."
+      },
+      {
+        "q": "f toq funksiya, f(2) = 5. f(−2) nechaga teng?",
+        "o": [
+          "0",
+          "−2",
+          "−5",
+          "5"
+        ],
+        "a": 2,
+        "e": "f(−x) = −f(x)."
+      },
+      {
+        "q": "f juft funksiya, f(2) = 7. f(−2) nechaga teng?",
+        "o": [
+          "7",
+          "−7",
+          "0",
+          "2"
+        ],
+        "a": 0,
+        "e": "f(−x) = f(x)."
+      },
+      {
+        "q": "y = √(x − 2)/(x − 5) funksiyaning aniqlanish sohasidagi eng kichik butun son qaysi?",
+        "o": [
+          "0",
+          "3",
+          "5",
+          "2"
+        ],
+        "a": 3,
+        "e": "x ≥ 2, x ≠ 5."
+      },
+      {
+        "q": "y = 1/(x + 4) funksiya x ning qaysi qiymatida aniqlanmagan?",
+        "o": [
+          "0",
+          "−4",
+          "1",
+          "4"
+        ],
+        "a": 1,
+        "e": "x + 4 ≠ 0."
+      },
+      {
+        "q": "y = √(7 − x) funksiya aniqlangan x ning eng katta qiymati qaysi?",
+        "o": [
+          "−7",
+          "7",
+          "6",
+          "0"
+        ],
+        "a": 1,
+        "e": "7 − x ≥ 0, x ≤ 7."
+      },
+      {
+        "q": "f toq funksiya, f(3) = 7. f(−3) nechaga teng?",
+        "o": [
+          "−3",
+          "0",
+          "7",
+          "−7"
+        ],
+        "a": 3,
+        "e": "f(−x) = −f(x)."
+      }
+    ],
+    "4": [
+      {
+        "q": "x + y = s, xy = p sistemada x va y qaysi tenglama ildizlari?",
+        "o": [
+          "t² − st + p = 0",
+          "t² − pt + s = 0",
+          "t² + pt − s = 0",
+          "t² + st + p = 0"
+        ],
+        "a": 0,
+        "e": "Viyet teoremasi."
+      },
+      {
+        "q": "x + y = 3, xy = 2 sistemani yeching.",
+        "o": [
+          "(1; 2)",
+          "(3; 2)",
+          "(1; 2) va (2; 1)",
+          "(2; 1) va (1; 2)"
+        ],
+        "a": 2,
+        "e": "t² − 3t + 2 = 0."
+      },
+      {
+        "q": "x² − y² = 8, x − y = 2 sistemada x nechaga teng?",
+        "o": [
+          "8",
+          "4",
+          "3",
+          "1"
+        ],
+        "a": 2,
+        "e": "x + y = 4."
+      },
+      {
+        "q": "y = x², y = 4 sistemada x ning qiymatlari qaysi?",
+        "o": [
+          "2 va −2",
+          "4 va −4",
+          "5 va −4",
+          "2"
+        ],
+        "a": 0,
+        "e": "x² = 4."
+      },
+      {
+        "q": "x² − y² = 8, x + y = 4 bo‘lsa, x − y nechaga teng?",
+        "o": [
+          "4",
+          "8",
+          "3",
+          "2"
+        ],
+        "a": 3,
+        "e": "8 ÷ 4."
+      },
+      {
+        "q": "x + y = 6, xy = 8 sistemani yeching.",
+        "o": [
+          "(3; 3) va (3; 3)",
+          "(2; 4) va (4; 2)",
+          "(6; 8)",
+          "(2; 4)"
+        ],
+        "a": 1,
+        "e": "t² − 6t + 8 = 0."
+      },
+      {
+        "q": "x² − y² = 21, x − y = 3 sistemada x nechaga teng?",
+        "o": [
+          "7",
+          "5",
+          "21",
+          "2"
+        ],
+        "a": 1,
+        "e": "x + y = 7."
+      },
+      {
+        "q": "y = x², y = 9 sistemada x ning qiymatlari qaysi?",
+        "o": [
+          "3",
+          "9 va −9",
+          "6 va −6",
+          "3 va −3"
+        ],
+        "a": 3,
+        "e": "x² = 9."
+      },
+      {
+        "q": "x² − y² = 21, x + y = 7 bo‘lsa, x − y nechaga teng?",
+        "o": [
+          "3",
+          "5",
+          "21",
+          "7"
+        ],
+        "a": 0,
+        "e": "21 ÷ 7."
+      },
+      {
+        "q": "x + y = 9, xy = 18 sistemani yeching.",
+        "o": [
+          "(9; 18)",
+          "(4; 5) va (5; 4)",
+          "(3; 6) va (6; 3)",
+          "(3; 6)"
+        ],
+        "a": 2,
+        "e": "t² − 9t + 18 = 0."
+      }
+    ],
+    "5": [
+      {
+        "q": "sin 200° ning ishorasi qanday?",
+        "o": [
+          "Musbat",
+          "Nol",
+          "Manfiy",
+          "Aniqlab bo‘lmaydi"
+        ],
+        "a": 2,
+        "e": "III chorakda sinus manfiy."
+      },
+      {
+        "q": "Qaysi choraklarda kosinus manfiy?",
+        "o": [
+          "II va III",
+          "III va IV",
+          "I va IV",
+          "I va II"
+        ],
+        "a": 0,
+        "e": "cos — I va IV da musbat."
+      },
+      {
+        "q": "60° necha radian?",
+        "o": [
+          "π/6",
+          "2π/3",
+          "3π",
+          "π/3"
+        ],
+        "a": 3,
+        "e": "60 · π/180."
+      },
+      {
+        "q": "sin α = 3/5, α — II chorak burchagi. cos α nechaga teng?",
+        "o": [
+          "4/5",
+          "−4/5",
+          "−3/5",
+          "5/4"
+        ],
+        "a": 1,
+        "e": "cos²α = 1 − 9/25; II chorakda manfiy."
+      },
+      {
+        "q": "cos α = 8/17, α — I chorak burchagi. sin α nechaga teng?",
+        "o": [
+          "8/15",
+          "15/17",
+          "9/17",
+          "−15/17"
+        ],
+        "a": 1,
+        "e": "sin²α = 1 − 64/289."
+      },
+      {
+        "q": "2 sin 30° + 1 tg 45° nechaga teng?",
+        "o": [
+          "1",
+          "4",
+          "3",
+          "2"
+        ],
+        "a": 3,
+        "e": "2 · 1/2 + 1 · 1."
+      },
+      {
+        "q": "sin α = 5/13, cos α = 12/13. tg α nechaga teng?",
+        "o": [
+          "5/12",
+          "12/5",
+          "5/13",
+          "13/5"
+        ],
+        "a": 0,
+        "e": "tg α = sin α/cos α."
+      },
+      {
+        "q": "150° necha radian?",
+        "o": [
+          "6π/6",
+          "5π/12",
+          "5π/6",
+          "6π/5"
+        ],
+        "a": 2,
+        "e": "150 · π/180."
+      },
+      {
+        "q": "sin α = 5/13, α — II chorak burchagi. cos α nechaga teng?",
+        "o": [
+          "−5/13",
+          "13/12",
+          "−12/13",
+          "12/13"
+        ],
+        "a": 2,
+        "e": "cos²α = 1 − 25/169; II chorakda manfiy."
+      },
+      {
+        "q": "cos α = 7/25, α — I chorak burchagi. sin α nechaga teng?",
+        "o": [
+          "24/25",
+          "−24/25",
+          "18/25",
+          "7/24"
+        ],
+        "a": 0,
+        "e": "sin²α = 1 − 49/625."
+      }
+    ],
+    "6": [
+      {
+        "q": "Keltirish formulalarida 90° da funksiya nomi qanday bo‘ladi?",
+        "o": [
+          "Funksiya nolga teng",
+          "Ishora yo‘qoladi",
+          "O‘zgarmaydi",
+          "Almashadi"
+        ],
+        "a": 3,
+        "e": "90° va 270° da nom almashadi."
+      },
+      {
+        "q": "sin 150° nechaga teng?",
+        "o": [
+          "1",
+          "1/2",
+          "−1",
+          "−1/2"
+        ],
+        "a": 1,
+        "e": "Keltirish formulasi va chorak ishorasi."
+      },
+      {
+        "q": "2 sin 15° cos 15° nechaga teng?",
+        "o": [
+          "−1/2",
+          "1/2",
+          "−1",
+          "0"
+        ],
+        "a": 1,
+        "e": "sin 30°."
+      },
+      {
+        "q": "sin α = 0,6 bo‘lsa, cos 2α nechaga teng?",
+        "o": [
+          "−0,2",
+          "1,2",
+          "0,64",
+          "0,28"
+        ],
+        "a": 3,
+        "e": "1 − 2 · 0,36."
+      },
+      {
+        "q": "sin 10° cos 80° + cos 10° sin 80° nechaga teng?",
+        "o": [
+          "1",
+          "2",
+          "−1",
+          "0"
+        ],
+        "a": 0,
+        "e": "sin(10° + 80°) = sin 90°."
+      },
+      {
+        "q": "cos 120° nechaga teng?",
+        "o": [
+          "1",
+          "−1",
+          "−1/2",
+          "0"
+        ],
+        "a": 2,
+        "e": "Keltirish formulasi va chorak ishorasi."
+      },
+      {
+        "q": "2 sin 45° cos 45° nechaga teng?",
+        "o": [
+          "0",
+          "−1",
+          "1",
+          "−1/2"
+        ],
+        "a": 2,
+        "e": "sin 90°."
+      },
+      {
+        "q": "sin α = 0,8 bo‘lsa, cos 2α nechaga teng?",
+        "o": [
+          "−0,28",
+          "1,6",
+          "−0,6",
+          "0,36"
+        ],
+        "a": 0,
+        "e": "1 − 2 · 0,64."
+      },
+      {
+        "q": "sin 20° cos 70° + cos 20° sin 70° nechaga teng?",
+        "o": [
+          "0",
+          "2",
+          "−1",
+          "1"
+        ],
+        "a": 3,
+        "e": "sin(20° + 70°) = sin 90°."
+      },
+      {
+        "q": "sin 210° nechaga teng?",
+        "o": [
+          "−1",
+          "−1/2",
+          "1",
+          "1/2"
+        ],
+        "a": 1,
+        "e": "Keltirish formulasi va chorak ishorasi."
+      }
+    ],
+    "7": [
+      {
+        "q": "Arifmetik progressiyaning n-hadi formulasi qaysi?",
+        "o": [
+          "aₙ = a₁ · dⁿ⁻¹",
+          "aₙ = a₁ + (n − 1)d",
+          "aₙ = (a₁ + d)n",
+          "aₙ = a₁ + nd"
+        ],
+        "a": 1,
+        "e": "Birinchi haddan n-hadgacha n − 1 qadam."
+      },
+      {
+        "q": "a₁ = 3, d = 2 bo‘lsa, progressiyaning 10-hadi nechaga teng?",
+        "o": [
+          "23",
+          "19",
+          "50",
+          "21"
+        ],
+        "a": 3,
+        "e": "3 + 9 · 2."
+      },
+      {
+        "q": "2, 4, 6, … progressiyaning dastlabki 10 ta hadi yig‘indisi qancha?",
+        "o": [
+          "110",
+          "22",
+          "20",
+          "200"
+        ],
+        "a": 0,
+        "e": "(2 + 20)/2 · 10."
+      },
+      {
+        "q": "Arifmetik progressiyada a₃ = 8, a₇ = 20. a₁ nechaga teng?",
+        "o": [
+          "5",
+          "8",
+          "2",
+          "3"
+        ],
+        "a": 2,
+        "e": "4d = 12, d = 3."
+      },
+      {
+        "q": "7, x, 15 arifmetik progressiya. x nechaga teng?",
+        "o": [
+          "7",
+          "22",
+          "11",
+          "12"
+        ],
+        "a": 2,
+        "e": "(7 + 15)/2."
+      },
+      {
+        "q": "a₁ = 4, d = 3 bo‘lsa, progressiyaning 11-hadi nechaga teng?",
+        "o": [
+          "34",
+          "77",
+          "31",
+          "37"
+        ],
+        "a": 0,
+        "e": "4 + 10 · 3."
+      },
+      {
+        "q": "3, 6, 9, … progressiyaning dastlabki 10 ta hadi yig‘indisi qancha?",
+        "o": [
+          "30",
+          "33",
+          "300",
+          "165"
+        ],
+        "a": 3,
+        "e": "(3 + 30)/2 · 10."
+      },
+      {
+        "q": "Arifmetik progressiyada a₃ = 11, a₇ = 27. a₁ nechaga teng?",
+        "o": [
+          "4",
+          "3",
+          "7",
+          "11"
+        ],
+        "a": 1,
+        "e": "4d = 16, d = 4."
+      },
+      {
+        "q": "8, x, 18 arifmetik progressiya. x nechaga teng?",
+        "o": [
+          "14",
+          "13",
+          "26",
+          "8"
+        ],
+        "a": 1,
+        "e": "(8 + 18)/2."
+      },
+      {
+        "q": "a₁ = 5, d = 4 bo‘lsa, progressiyaning 12-hadi nechaga teng?",
+        "o": [
+          "45",
+          "108",
+          "53",
+          "49"
+        ],
+        "a": 3,
+        "e": "5 + 11 · 4."
+      }
+    ],
+    "8": [
+      {
+        "q": "Cheksiz yig‘indi formulasini qachon ishlatish mumkin?",
+        "o": [
+          "|q| < 1 bo‘lganda",
+          "q > 1 bo‘lganda",
+          "Har doim",
+          "q = 1 bo‘lganda"
+        ],
+        "a": 0,
+        "e": "Faqat cheksiz kamayuvchi progressiyada."
+      },
+      {
+        "q": "Geometrik progressiyada b₁ = 3, q = 2. 4-had nechaga teng?",
+        "o": [
+          "9",
+          "18",
+          "24",
+          "48"
+        ],
+        "a": 2,
+        "e": "3 · 2^3."
+      },
+      {
+        "q": "Geometrik progressiyada b₁ = 1, q = 2. Dastlabki 5 ta had yig‘indisi qancha?",
+        "o": [
+          "16",
+          "15",
+          "31",
+          "32"
+        ],
+        "a": 2,
+        "e": "1(2^5 − 1)."
+      },
+      {
+        "q": "b₁ = 8, q = 1/2 cheksiz kamayuvchi progressiya yig‘indisi qancha?",
+        "o": [
+          "16",
+          "8",
+          "17",
+          "5,333333"
+        ],
+        "a": 0,
+        "e": "8/(1 − 1/2)."
+      },
+      {
+        "q": "4, x, 9 musbat hadli geometrik progressiya. x nechaga teng?",
+        "o": [
+          "5",
+          "36",
+          "6,5",
+          "6"
+        ],
+        "a": 3,
+        "e": "x² = 36."
+      },
+      {
+        "q": "Geometrik progressiyada b₁ = 4, q = 3. 5-had nechaga teng?",
+        "o": [
+          "48",
+          "324",
+          "16",
+          "972"
+        ],
+        "a": 1,
+        "e": "4 · 3^4."
+      },
+      {
+        "q": "Geometrik progressiyada b₁ = 2, q = 2. Dastlabki 6 ta had yig‘indisi qancha?",
+        "o": [
+          "128",
+          "126",
+          "64",
+          "62"
+        ],
+        "a": 1,
+        "e": "2(2^6 − 1)."
+      },
+      {
+        "q": "b₁ = 6, q = 1/3 cheksiz kamayuvchi progressiya yig‘indisi qancha?",
+        "o": [
+          "4,5",
+          "13",
+          "6",
+          "9"
+        ],
+        "a": 3,
+        "e": "6/(1 − 1/3)."
+      },
+      {
+        "q": "2, x, 8 musbat hadli geometrik progressiya. x nechaga teng?",
+        "o": [
+          "4",
+          "16",
+          "6",
+          "5"
+        ],
+        "a": 0,
+        "e": "x² = 16."
+      },
+      {
+        "q": "Geometrik progressiyada b₁ = 5, q = 2. 6-had nechaga teng?",
+        "o": [
+          "320",
+          "50",
+          "160",
+          "15"
+        ],
+        "a": 2,
+        "e": "5 · 2^5."
+      }
+    ],
+    "9": [
+      {
+        "q": "Ikki tanga tashlanganda nechta teng imkoniyatli natija bor?",
+        "o": [
+          "6 ta",
+          "2 ta",
+          "4 ta",
+          "3 ta"
+        ],
+        "a": 2,
+        "e": "GG, GR, RG, RR."
+      },
+      {
+        "q": "Mumkin bo‘lmagan hodisa ehtimolligi qancha?",
+        "o": [
+          "0",
+          "1/2",
+          "−1",
+          "1"
+        ],
+        "a": 0,
+        "e": "Hech qachon ro‘y bermaydi."
+      },
+      {
+        "q": "6 yoqli kubik tashlanganda 1 dan katta son chiqish ehtimolligi qancha?",
+        "o": [
+          "1/6",
+          "2/6",
+          "1",
+          "5/6"
+        ],
+        "a": 3,
+        "e": "5 ta qulay natija 6 tadan."
+      },
+      {
+        "q": "P(A) = 0,35. Qarama-qarshi hodisa ehtimolligi qancha?",
+        "o": [
+          "0,175",
+          "0,65",
+          "1,35",
+          "0,35"
+        ],
+        "a": 1,
+        "e": "1 − 0,35."
+      },
+      {
+        "q": "Qutida 3 ta qizil va 5 ta ko‘k shar bor. Tavakkaliga olingan shar qizil bo‘lish ehtimolligi qancha?",
+        "o": [
+          "5/8",
+          "3/8",
+          "1/3",
+          "3/5"
+        ],
+        "a": 1,
+        "e": "3/8."
+      },
+      {
+        "q": "Tanga 200 marta tashlandi, 96 marta gerb tushdi. Gerbning nisbiy chastotasi qancha?",
+        "o": [
+          "2,083333",
+          "0,62",
+          "9,6",
+          "0,48"
+        ],
+        "a": 3,
+        "e": "96 ÷ 200."
+      },
+      {
+        "q": "6 yoqli kubik tashlanganda 2 dan katta son chiqish ehtimolligi qancha?",
+        "o": [
+          "2/3",
+          "5/6",
+          "1/6",
+          "1/3"
+        ],
+        "a": 0,
+        "e": "4 ta qulay natija 6 tadan."
+      },
+      {
+        "q": "P(A) = 0,2. Qarama-qarshi hodisa ehtimolligi qancha?",
+        "o": [
+          "1,2",
+          "0,1",
+          "0,8",
+          "0,2"
+        ],
+        "a": 2,
+        "e": "1 − 0,2."
+      },
+      {
+        "q": "Qutida 4 ta qizil va 6 ta ko‘k shar bor. Tavakkaliga olingan shar qizil bo‘lish ehtimolligi qancha?",
+        "o": [
+          "2/3",
+          "3/5",
+          "2/5",
+          "1/4"
+        ],
+        "a": 2,
+        "e": "4/10."
+      },
+      {
+        "q": "Tanga 100 marta tashlandi, 42 marta gerb tushdi. Gerbning nisbiy chastotasi qancha?",
+        "o": [
+          "0,42",
+          "4,2",
+          "0,68",
+          "2,380952"
+        ],
+        "a": 0,
+        "e": "42 ÷ 100."
+      }
+    ]
+  }
+}

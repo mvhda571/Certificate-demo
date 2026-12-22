@@ -1,0 +1,324 @@
+{
+  "1": [
+    [
+      "Parabola",
+      "y = ax² + bx + c grafigi."
+    ],
+    [
+      "a > 0",
+      "Tarmoqlar tepaga, eng kichik qiymat bor."
+    ],
+    [
+      "a < 0",
+      "Tarmoqlar pastga, eng katta qiymat bor."
+    ],
+    [
+      "Uchi",
+      "x₀ = −b/(2a), y₀ = y(x₀)."
+    ],
+    [
+      "Simmetriya o‘qi",
+      "x = x₀."
+    ],
+    [
+      "Nollar",
+      "ax² + bx + c = 0 ildizlari."
+    ],
+    [
+      "y o‘qi bilan",
+      "(0; c) nuqtada kesishadi."
+    ],
+    [
+      "y = x² − 4x + 3",
+      "Uchi (2; −1), nollari 1 va 3."
+    ],
+    [
+      "Xato",
+      "x₀ = minus b/(2a)."
+    ]
+  ],
+  "2": [
+    [
+      "Intervallar usuli",
+      "Ildizlar o‘qni bo‘laklarga bo‘ladi, har bo‘lakda ishora o‘zgarmaydi."
+    ],
+    [
+      "Qadamlar",
+      "Bir tomonga o‘tkazish → nollar → ishoralar → javob."
+    ],
+    [
+      "a > 0, D > 0",
+      "Ildizlar orasida manfiy, tashqarisida musbat."
+    ],
+    [
+      "Maxraj noli",
+      "Doim bo‘sh nuqta."
+    ],
+    [
+      "x² − 5x + 6 < 0",
+      "(2; 3)."
+    ],
+    [
+      "(x − 1)/(x + 4) ≥ 0",
+      "(−∞; −4) ∪ [1; +∞)."
+    ],
+    [
+      "x² + 1 > 0",
+      "Barcha haqiqiy sonlar."
+    ],
+    [
+      "Xato",
+      "x² > 9 dan x > 3 deyish; to‘g‘risi x < −3 yoki x > 3."
+    ]
+  ],
+  "3": [
+    [
+      "Aniqlanish sohasi",
+      "Maxraj ≠ 0, juft ildiz ostida ≥ 0."
+    ],
+    [
+      "O‘suvchi",
+      "x oshsa y oshadi."
+    ],
+    [
+      "Kamayuvchi",
+      "x oshsa y kamayadi."
+    ],
+    [
+      "Juft funksiya",
+      "f(−x) = f(x), y o‘qiga simmetrik."
+    ],
+    [
+      "Toq funksiya",
+      "f(−x) = −f(x), boshga simmetrik."
+    ],
+    [
+      "Misollar",
+      "x², |x| — juft; x³, 1/x — toq."
+    ],
+    [
+      "x² + x",
+      "Na juft, na toq."
+    ],
+    [
+      "Xato",
+      "Har funksiya juft yoki toq emas."
+    ]
+  ],
+  "4": [
+    [
+      "O‘rniga qo‘yish",
+      "Bitta tenglama chiziqli bo‘lsa."
+    ],
+    [
+      "Viyet usuli",
+      "x + y = s, xy = p → t² − st + p = 0."
+    ],
+    [
+      "Kvadratlar ayirmasi",
+      "x² − y² = (x − y)(x + y)."
+    ],
+    [
+      "Tengsizlik",
+      "a² + b² ≥ 2ab."
+    ],
+    [
+      "O‘rtalar",
+      "(a + b)/2 ≥ √(ab)."
+    ],
+    [
+      "x + y = 7, xy = 10",
+      "(2; 5), (5; 2)."
+    ],
+    [
+      "x² − y² = 24, x − y = 4",
+      "(5; 1)."
+    ],
+    [
+      "Xato",
+      "Faqat bitta juftlikni yozish."
+    ]
+  ],
+  "5": [
+    [
+      "180°",
+      "π radian."
+    ],
+    [
+      "Gradus → radian",
+      "· π/180."
+    ],
+    [
+      "Birlik aylana",
+      "P(cos α; sin α)."
+    ],
+    [
+      "tg va ctg",
+      "tg α = sin α/cos α, ctg α = cos α/sin α."
+    ],
+    [
+      "Ishoralar",
+      "sin: I, II; cos: I, IV; tg: I, III chorakda musbat."
+    ],
+    [
+      "Asosiy ayniyat",
+      "sin²α + cos²α = 1."
+    ],
+    [
+      "Jadval",
+      "sin 30° = 1/2, cos 60° = 1/2, tg 45° = 1."
+    ],
+    [
+      "150°",
+      "5π/6."
+    ],
+    [
+      "Xato",
+      "Chorakni hisobga olmasdan ildizni musbat olish."
+    ]
+  ],
+  "6": [
+    [
+      "sin(α ± β)",
+      "sin α cos β ± cos α sin β."
+    ],
+    [
+      "cos(α ± β)",
+      "cos α cos β ∓ sin α sin β."
+    ],
+    [
+      "sin 2α",
+      "2 sin α cos α."
+    ],
+    [
+      "cos 2α",
+      "cos²α − sin²α = 1 − 2sin²α."
+    ],
+    [
+      "Juft-toqlik",
+      "sin(−α) = −sin α, cos(−α) = cos α."
+    ],
+    [
+      "Keltirish",
+      "90° va 270° da nom almashadi, 180° va 360° da o‘zgarmaydi."
+    ],
+    [
+      "cos 120°",
+      "−cos 60° = −1/2."
+    ],
+    [
+      "sin 15° cos 15°",
+      "1/4."
+    ],
+    [
+      "Xato",
+      "sin(α + β) ≠ sin α + sin β."
+    ]
+  ],
+  "7": [
+    [
+      "Arifmetik progressiya",
+      "Har had oldingisiga d qo‘shiladi."
+    ],
+    [
+      "n-had",
+      "aₙ = a₁ + (n − 1)d."
+    ],
+    [
+      "Ayirma",
+      "d = aₙ₊₁ − aₙ."
+    ],
+    [
+      "Yig‘indi",
+      "Sₙ = (a₁ + aₙ)/2 · n."
+    ],
+    [
+      "O‘rta had",
+      "aₙ = (aₙ₋₁ + aₙ₊₁)/2."
+    ],
+    [
+      "1 + 2 + … + 100",
+      "5050."
+    ],
+    [
+      "a₃ = 10, a₇ = 26",
+      "d = 4, a₁ = 2."
+    ],
+    [
+      "Xato",
+      "aₙ = a₁ + nd emas, (n − 1)d."
+    ]
+  ],
+  "8": [
+    [
+      "Geometrik progressiya",
+      "Har had oldingisidan q marta farq qiladi."
+    ],
+    [
+      "n-had",
+      "bₙ = b₁ · qⁿ⁻¹."
+    ],
+    [
+      "Yig‘indi",
+      "Sₙ = b₁(qⁿ − 1)/(q − 1)."
+    ],
+    [
+      "O‘rta had",
+      "bₙ² = bₙ₋₁ · bₙ₊₁."
+    ],
+    [
+      "Cheksiz kamayuvchi",
+      "|q| < 1: S = b₁/(1 − q)."
+    ],
+    [
+      "3, 6, 12, …",
+      "6-hadi 96."
+    ],
+    [
+      "8 + 4 + 2 + …",
+      "16."
+    ],
+    [
+      "0,(3)",
+      "1/3."
+    ],
+    [
+      "Xato",
+      "|q| ≥ 1 da cheksiz yig‘indi formulasini ishlatish."
+    ]
+  ],
+  "9": [
+    [
+      "Ehtimollik",
+      "Qulay natijalar ÷ hamma teng imkoniyatli natijalar."
+    ],
+    [
+      "Muqarrar hodisa",
+      "P = 1."
+    ],
+    [
+      "Mumkin bo‘lmagan",
+      "P = 0."
+    ],
+    [
+      "Qarama-qarshi hodisa",
+      "P(Ā) = 1 − P(A)."
+    ],
+    [
+      "Nisbiy chastota",
+      "Ro‘y bergan soni ÷ tajribalar soni."
+    ],
+    [
+      "Kubikda juft",
+      "3/6 = 1/2."
+    ],
+    [
+      "Ikki tanga",
+      "GG, GR, RG, RR — 4 natija."
+    ],
+    [
+      "Xato",
+      "Ikki tangada natijalarni 3 ta deb sanash."
+    ]
+  ]
+}
