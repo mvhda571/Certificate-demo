@@ -1,0 +1,788 @@
+{
+  "topics": {
+    "1": [
+      {
+        "q": "Qavariq ko‘pburchak tashqi burchaklari yig‘indisi qancha?",
+        "o": [
+          "540°",
+          "720°",
+          "360°",
+          "180°"
+        ],
+        "a": 2,
+        "e": "Tomonlar soniga bog‘liq emas."
+      },
+      {
+        "q": "Diagonallari teng parallelogramm qanday shakl?",
+        "o": [
+          "To‘g‘ri to‘rtburchak",
+          "Romb",
+          "Trapetsiya",
+          "Har qanday parallelogramm"
+        ],
+        "a": 0,
+        "e": "Diagonallar tengligi — to‘g‘ri to‘rtburchak belgisi."
+      },
+      {
+        "q": "5 burchakli qavariq ko‘pburchak ichki burchaklari yig‘indisi qancha?",
+        "o": [
+          "720°",
+          "360°",
+          "900°",
+          "540°"
+        ],
+        "a": 3,
+        "e": "180° · 3."
+      },
+      {
+        "q": "Parallelogramm burchaklaridan biri ikkinchisidan 2 marta katta. Kattasi necha gradus?",
+        "o": [
+          "150°",
+          "120°",
+          "90°",
+          "60°"
+        ],
+        "a": 1,
+        "e": "x + 2x = 180°, x = 60°."
+      },
+      {
+        "q": "Romb burchagi 70°. Yonidagi burchak necha gradus?",
+        "o": [
+          "70°",
+          "110°",
+          "290°",
+          "55°"
+        ],
+        "a": 1,
+        "e": "180° − 70°."
+      },
+      {
+        "q": "To‘g‘ri to‘rtburchakning bir diagonali 10 cm. Diagonallar kesishgan nuqtadan uchigacha masofa necha cm?",
+        "o": [
+          "2,5 cm",
+          "20 cm",
+          "10 cm",
+          "5 cm"
+        ],
+        "a": 3,
+        "e": "Diagonallar teng va teng ikkiga bo‘linadi."
+      },
+      {
+        "q": "Qavariq ko‘pburchak ichki burchaklari yig‘indisi 720°. U necha burchakli?",
+        "o": [
+          "6",
+          "2",
+          "8",
+          "4"
+        ],
+        "a": 0,
+        "e": "180°(n − 2) = 720°."
+      },
+      {
+        "q": "6 burchakli qavariq ko‘pburchak ichki burchaklari yig‘indisi qancha?",
+        "o": [
+          "1080°",
+          "360°",
+          "720°",
+          "900°"
+        ],
+        "a": 2,
+        "e": "180° · 4."
+      },
+      {
+        "q": "Parallelogramm burchaklaridan biri ikkinchisidan 3 marta katta. Kattasi necha gradus?",
+        "o": [
+          "90°",
+          "157,5°",
+          "135°",
+          "45°"
+        ],
+        "a": 2,
+        "e": "x + 3x = 180°, x = 45°."
+      },
+      {
+        "q": "Romb burchagi 75°. Yonidagi burchak necha gradus?",
+        "o": [
+          "105°",
+          "285°",
+          "52,5°",
+          "75°"
+        ],
+        "a": 0,
+        "e": "180° − 75°."
+      }
+    ],
+    "2": [
+      {
+        "q": "Kesmani 5 ta teng qismga bo‘lishda qaysi teorema ishlatiladi?",
+        "o": [
+          "Pifagor teoremasi",
+          "Viyet teoremasi",
+          "Geron formulasi",
+          "Fales teoremasi"
+        ],
+        "a": 3,
+        "e": "Parallel chiziqlar teng kesmalar ajratadi."
+      },
+      {
+        "q": "Trapetsiya asoslari 6 va 14 cm. O‘rta chizig‘i necha cm?",
+        "o": [
+          "4 cm",
+          "10 cm",
+          "8 cm",
+          "20 cm"
+        ],
+        "a": 1,
+        "e": "(6 + 14)/2."
+      },
+      {
+        "q": "Trapetsiya o‘rta chizig‘i 11, bir asosi 8. Ikkinchi asosi qancha?",
+        "o": [
+          "19",
+          "14",
+          "11",
+          "3"
+        ],
+        "a": 1,
+        "e": "2 · 11 − 8."
+      },
+      {
+        "q": "Uchburchak tomoni 18. Unga parallel o‘rta chiziq qancha?",
+        "o": [
+          "18",
+          "36",
+          "6",
+          "9"
+        ],
+        "a": 3,
+        "e": "18 ÷ 2."
+      },
+      {
+        "q": "Uchburchak tomonlari 8, 10, 12. O‘rta chiziqlardan tuzilgan uchburchak perimetri qancha?",
+        "o": [
+          "15",
+          "60",
+          "7,5",
+          "30"
+        ],
+        "a": 0,
+        "e": "Har o‘rta chiziq tomonning yarmi."
+      },
+      {
+        "q": "Teng yonli trapetsiyaning bir burchagi 65°. Unga qarama-qarshi burchak necha gradus?",
+        "o": [
+          "55°",
+          "295°",
+          "115°",
+          "65°"
+        ],
+        "a": 2,
+        "e": "180° − 65°."
+      },
+      {
+        "q": "Trapetsiya asoslari 7 va 16 cm. O‘rta chizig‘i necha cm?",
+        "o": [
+          "23 cm",
+          "9 cm",
+          "11,5 cm",
+          "4,5 cm"
+        ],
+        "a": 2,
+        "e": "(7 + 16)/2."
+      },
+      {
+        "q": "Trapetsiya o‘rta chizig‘i 12, bir asosi 9. Ikkinchi asosi qancha?",
+        "o": [
+          "15",
+          "12",
+          "21",
+          "3"
+        ],
+        "a": 0,
+        "e": "2 · 12 − 9."
+      },
+      {
+        "q": "Uchburchak tomoni 20. Unga parallel o‘rta chiziq qancha?",
+        "o": [
+          "40",
+          "6,666667",
+          "20",
+          "10"
+        ],
+        "a": 3,
+        "e": "20 ÷ 2."
+      },
+      {
+        "q": "Uchburchak tomonlari 6, 8, 10. O‘rta chiziqlardan tuzilgan uchburchak perimetri qancha?",
+        "o": [
+          "24",
+          "12",
+          "6",
+          "48"
+        ],
+        "a": 1,
+        "e": "Har o‘rta chiziq tomonning yarmi."
+      }
+    ],
+    "3": [
+      {
+        "q": "Aylananing nechta simmetriya o‘qi bor?",
+        "o": [
+          "4 ta",
+          "Cheksiz ko‘p",
+          "2 ta",
+          "1 ta"
+        ],
+        "a": 1,
+        "e": "Har bir diametr — o‘q."
+      },
+      {
+        "q": "Teng yonli (teng tomonli emas) uchburchakning nechta simmetriya o‘qi bor?",
+        "o": [
+          "3 ta",
+          "Yo‘q",
+          "2 ta",
+          "1 ta"
+        ],
+        "a": 3,
+        "e": "Asosga tushirilgan balandlik."
+      },
+      {
+        "q": "(2; −7) nuqtaga koordinatalar boshiga nisbatan simmetrik nuqta qaysi?",
+        "o": [
+          "(−2; 7)",
+          "(2; 7)",
+          "(−2; −7)",
+          "(−7; 2)"
+        ],
+        "a": 0,
+        "e": "Ikkala koordinata ishorasi almashadi."
+      },
+      {
+        "q": "(3; 5) nuqtaga x o‘qiga nisbatan simmetrik nuqta qaysi?",
+        "o": [
+          "(5; 3)",
+          "(−3; −5)",
+          "(3; −5)",
+          "(−3; 5)"
+        ],
+        "a": 2,
+        "e": "Ordinata ishorasi almashadi."
+      },
+      {
+        "q": "(−1; 4) nuqtaga y o‘qiga nisbatan simmetrik nuqta qaysi?",
+        "o": [
+          "(1; −4)",
+          "(4; −1)",
+          "(1; 4)",
+          "(−1; −4)"
+        ],
+        "a": 2,
+        "e": "Abssissa ishorasi almashadi."
+      },
+      {
+        "q": "Kvadratning nechta simmetriya o‘qi bor?",
+        "o": [
+          "4 ta",
+          "5 ta",
+          "2 ta",
+          "1 ta"
+        ],
+        "a": 0,
+        "e": "Buklaganda ustma-ust tushadigan chiziqlar."
+      },
+      {
+        "q": "A(1; 2) nuqtaga O(3; 4) markazga nisbatan simmetrik nuqta qaysi?",
+        "o": [
+          "(−1; −2)",
+          "(4; 6)",
+          "(2; 2)",
+          "(5; 6)"
+        ],
+        "a": 3,
+        "e": "O — AA₁ kesmaning o‘rtasi."
+      },
+      {
+        "q": "(3; −6) nuqtaga koordinatalar boshiga nisbatan simmetrik nuqta qaysi?",
+        "o": [
+          "(−3; −6)",
+          "(−3; 6)",
+          "(−6; 3)",
+          "(3; 6)"
+        ],
+        "a": 1,
+        "e": "Ikkala koordinata ishorasi almashadi."
+      },
+      {
+        "q": "(4; 6) nuqtaga x o‘qiga nisbatan simmetrik nuqta qaysi?",
+        "o": [
+          "(−4; 6)",
+          "(4; −6)",
+          "(−4; −6)",
+          "(6; 4)"
+        ],
+        "a": 1,
+        "e": "Ordinata ishorasi almashadi."
+      },
+      {
+        "q": "(−2; 5) nuqtaga y o‘qiga nisbatan simmetrik nuqta qaysi?",
+        "o": [
+          "(5; −2)",
+          "(2; −5)",
+          "(−2; −5)",
+          "(2; 5)"
+        ],
+        "a": 3,
+        "e": "Abssissa ishorasi almashadi."
+      }
+    ],
+    "4": [
+      {
+        "q": "Parallelogramm yuzi formulasi qaysi?",
+        "o": [
+          "S = a · h",
+          "S = a · h/2",
+          "S = (a + b) · h",
+          "S = a · b"
+        ],
+        "a": 0,
+        "e": "Balandlik kerak, qiya tomon emas."
+      },
+      {
+        "q": "Uchburchak asosi 12, balandligi 5. Yuzi qancha?",
+        "o": [
+          "60",
+          "17",
+          "30",
+          "15"
+        ],
+        "a": 2,
+        "e": "12 · 5/2."
+      },
+      {
+        "q": "Romb diagonallari 6 va 8. Yuzi qancha?",
+        "o": [
+          "28",
+          "14",
+          "24",
+          "48"
+        ],
+        "a": 2,
+        "e": "6 · 8/2."
+      },
+      {
+        "q": "Trapetsiya asoslari 5 va 9, balandligi 4. Yuzi qancha?",
+        "o": [
+          "28",
+          "45",
+          "8",
+          "56"
+        ],
+        "a": 0,
+        "e": "7 · 4."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak katetlari 7 va 10. Yuzi qancha?",
+        "o": [
+          "70",
+          "17",
+          "17,5",
+          "35"
+        ],
+        "a": 3,
+        "e": "7 · 10/2."
+      },
+      {
+        "q": "Kvadrat yuzi 81. Tomoni qancha?",
+        "o": [
+          "18",
+          "9",
+          "36",
+          "40,5"
+        ],
+        "a": 1,
+        "e": "√81."
+      },
+      {
+        "q": "Parallelogramm tomoni 8, unga tushirilgan balandlik 3. Yuzi qancha?",
+        "o": [
+          "11",
+          "24",
+          "22",
+          "12"
+        ],
+        "a": 1,
+        "e": "8 · 3."
+      },
+      {
+        "q": "Uchburchak asosi 14, balandligi 6. Yuzi qancha?",
+        "o": [
+          "84",
+          "20",
+          "21",
+          "42"
+        ],
+        "a": 3,
+        "e": "14 · 6/2."
+      },
+      {
+        "q": "Romb diagonallari 8 va 10. Yuzi qancha?",
+        "o": [
+          "40",
+          "36",
+          "18",
+          "80"
+        ],
+        "a": 0,
+        "e": "8 · 10/2."
+      },
+      {
+        "q": "Trapetsiya asoslari 6 va 10, balandligi 5. Yuzi qancha?",
+        "o": [
+          "60",
+          "10",
+          "40",
+          "80"
+        ],
+        "a": 2,
+        "e": "8 · 5."
+      }
+    ],
+    "5": [
+      {
+        "q": "Tomonlari 6, 7, 9 bo‘lgan uchburchak to‘g‘ri burchaklimi?",
+        "o": [
+          "Ha",
+          "Faqat teng yonli bo‘lsa",
+          "Yo‘q, 36 + 49 ≠ 81",
+          "Aniqlab bo‘lmaydi"
+        ],
+        "a": 2,
+        "e": "85 ≠ 81."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak katetlari 3 va 4. Gipotenuzasi qancha?",
+        "o": [
+          "5",
+          "6",
+          "25",
+          "7"
+        ],
+        "a": 0,
+        "e": "√(9 + 16)."
+      },
+      {
+        "q": "Gipotenuza 13, bir katet 5. Ikkinchi katet qancha?",
+        "o": [
+          "8",
+          "14",
+          "13,9",
+          "12"
+        ],
+        "a": 3,
+        "e": "√(169 − 25)."
+      },
+      {
+        "q": "To‘g‘ri to‘rtburchak tomonlari 6 va 8. Diagonali qancha?",
+        "o": [
+          "14",
+          "10",
+          "20",
+          "9"
+        ],
+        "a": 1,
+        "e": "Pifagor teoremasi."
+      },
+      {
+        "q": "Tomonlari 13, 14, 15 bo‘lgan uchburchak yuzi qancha?",
+        "o": [
+          "168",
+          "84",
+          "42",
+          "169"
+        ],
+        "a": 1,
+        "e": "Geron: p = 21."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak katetlari 5 va 12. Gipotenuzasi qancha?",
+        "o": [
+          "169",
+          "14",
+          "17",
+          "13"
+        ],
+        "a": 3,
+        "e": "√(25 + 144)."
+      },
+      {
+        "q": "Gipotenuza 17, bir katet 8. Ikkinchi katet qancha?",
+        "o": [
+          "15",
+          "18,8",
+          "9",
+          "17"
+        ],
+        "a": 0,
+        "e": "√(289 − 64)."
+      },
+      {
+        "q": "To‘g‘ri to‘rtburchak tomonlari 9 va 12. Diagonali qancha?",
+        "o": [
+          "14",
+          "30",
+          "15",
+          "21"
+        ],
+        "a": 2,
+        "e": "Pifagor teoremasi."
+      },
+      {
+        "q": "Tomonlari 5, 5, 6 bo‘lgan uchburchak yuzi qancha?",
+        "o": [
+          "16",
+          "24",
+          "12",
+          "25"
+        ],
+        "a": 2,
+        "e": "Geron: p = 8."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak katetlari 8 va 15. Gipotenuzasi qancha?",
+        "o": [
+          "17",
+          "23",
+          "289",
+          "18"
+        ],
+        "a": 0,
+        "e": "√(64 + 225)."
+      }
+    ],
+    "6": [
+      {
+        "q": "Diametrga tiralgan ichki chizilgan burchak necha gradus?",
+        "o": [
+          "60°",
+          "45°",
+          "180°",
+          "90°"
+        ],
+        "a": 3,
+        "e": "Yarim aylana yoyining yarmi."
+      },
+      {
+        "q": "Urinma urinish nuqtasidagi radius bilan qanday burchak hosil qiladi?",
+        "o": [
+          "180°",
+          "90°",
+          "0°",
+          "45°"
+        ],
+        "a": 1,
+        "e": "Urinma radiusga perpendikulyar."
+      },
+      {
+        "q": "Markaziy burchak 80°. O‘sha yoyga tiralgan ichki chizilgan burchak necha gradus?",
+        "o": [
+          "80°",
+          "40°",
+          "160°",
+          "100°"
+        ],
+        "a": 1,
+        "e": "80° ÷ 2."
+      },
+      {
+        "q": "Ichki chizilgan burchak 35°. U tiralgan yoy necha gradus?",
+        "o": [
+          "145°",
+          "17,5°",
+          "35°",
+          "70°"
+        ],
+        "a": 3,
+        "e": "35° · 2."
+      },
+      {
+        "q": "Aylana radiusi 5, vatar markazdan 3 birlik uzoqlikda. Vatar uzunligi qancha?",
+        "o": [
+          "8",
+          "9",
+          "10",
+          "4"
+        ],
+        "a": 0,
+        "e": "Yarim vatar √(25 − 9) = 4."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak katetlari 8 va 15, gipotenuzasi 17. Ichki chizilgan aylana radiusi qancha?",
+        "o": [
+          "8,5",
+          "11,5",
+          "3",
+          "60"
+        ],
+        "a": 2,
+        "e": "r = S/p = 60/20."
+      },
+      {
+        "q": "To‘g‘ri burchakli uchburchak gipotenuzasi 26. Tashqi chizilgan aylana radiusi qancha?",
+        "o": [
+          "52",
+          "6,5",
+          "13",
+          "26"
+        ],
+        "a": 2,
+        "e": "R — gipotenuzaning yarmi."
+      },
+      {
+        "q": "Markaziy burchak 86°. O‘sha yoyga tiralgan ichki chizilgan burchak necha gradus?",
+        "o": [
+          "43°",
+          "172°",
+          "94°",
+          "86°"
+        ],
+        "a": 0,
+        "e": "86° ÷ 2."
+      },
+      {
+        "q": "Ichki chizilgan burchak 39°. U tiralgan yoy necha gradus?",
+        "o": [
+          "39°",
+          "19,5°",
+          "141°",
+          "78°"
+        ],
+        "a": 3,
+        "e": "39° · 2."
+      },
+      {
+        "q": "Aylana radiusi 13, vatar markazdan 5 birlik uzoqlikda. Vatar uzunligi qancha?",
+        "o": [
+          "26",
+          "24",
+          "18",
+          "12"
+        ],
+        "a": 1,
+        "e": "Yarim vatar √(169 − 25) = 12."
+      }
+    ],
+    "7": [
+      {
+        "q": "Skalar ko‘paytmasi 0 ga teng nolmas vektorlar qanday joylashgan?",
+        "o": [
+          "Bir xil yo‘nalgan",
+          "Perpendikulyar",
+          "Teng",
+          "Parallel"
+        ],
+        "a": 1,
+        "e": "cos φ = 0."
+      },
+      {
+        "q": "A(1; 2), B(4; 6). AB vektor koordinatalari qanday?",
+        "o": [
+          "(−3; −4)",
+          "(5; 8)",
+          "(4; 3)",
+          "(3; 4)"
+        ],
+        "a": 3,
+        "e": "Oxiri minus boshi."
+      },
+      {
+        "q": "(5; −12) vektorning uzunligi qancha?",
+        "o": [
+          "13",
+          "169",
+          "7",
+          "17"
+        ],
+        "a": 0,
+        "e": "√(25 + 144)."
+      },
+      {
+        "q": "(1; 2) va (3; 4) vektorlarning skalar ko‘paytmasi qancha?",
+        "o": [
+          "24",
+          "3",
+          "11",
+          "10"
+        ],
+        "a": 2,
+        "e": "1 · 3 + 2 · 4."
+      },
+      {
+        "q": "a(2; 3) va b(−1; 4). a + b vektor koordinatalari qanday?",
+        "o": [
+          "(3; −1)",
+          "(−2; 12)",
+          "(1; 7)",
+          "(7; 1)"
+        ],
+        "a": 2,
+        "e": "Koordinatalar qo‘shiladi."
+      },
+      {
+        "q": "A(2; 2), B(7; 14). AB vektor koordinatalari qanday?",
+        "o": [
+          "(5; 12)",
+          "(12; 5)",
+          "(9; 16)",
+          "(−5; −12)"
+        ],
+        "a": 0,
+        "e": "Oxiri minus boshi."
+      },
+      {
+        "q": "(8; −15) vektorning uzunligi qancha?",
+        "o": [
+          "7",
+          "289",
+          "23",
+          "17"
+        ],
+        "a": 3,
+        "e": "√(64 + 225)."
+      },
+      {
+        "q": "(2; 2) va (3; 5) vektorlarning skalar ko‘paytmasi qancha?",
+        "o": [
+          "17",
+          "16",
+          "35",
+          "6"
+        ],
+        "a": 1,
+        "e": "2 · 3 + 2 · 5."
+      },
+      {
+        "q": "a(3; 3) va b(−1; 5). a + b vektor koordinatalari qanday?",
+        "o": [
+          "(8; 2)",
+          "(2; 8)",
+          "(−3; 15)",
+          "(4; −2)"
+        ],
+        "a": 1,
+        "e": "Koordinatalar qo‘shiladi."
+      },
+      {
+        "q": "A(3; 2), B(11; 17). AB vektor koordinatalari qanday?",
+        "o": [
+          "(14; 19)",
+          "(15; 8)",
+          "(−8; −15)",
+          "(8; 15)"
+        ],
+        "a": 3,
+        "e": "Oxiri minus boshi."
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "1": [
+    [
+      "Ichki burchaklar yig‘indisi",
+      "180°(n − 2)."
+    ],
+    [
+      "Tashqi burchaklar yig‘indisi",
+      "360°."
+    ],
+    [
+      "Parallelogramm",
+      "Qarama-qarshi tomon va burchaklar teng, diagonallar teng ikkiga bo‘linadi."
+    ],
+    [
+      "To‘g‘ri to‘rtburchak",
+      "Qo‘shimcha: diagonallari teng."
+    ],
+    [
+      "Romb",
+      "Diagonallari perpendikulyar, burchaklarni teng ikkiga bo‘ladi."
+    ],
+    [
+      "Kvadrat",
+      "Hamma xossalar birga."
+    ],
+    [
+      "Beshburchak",
+      "540°."
+    ],
+    [
+      "Xato",
+      "Har parallelogramm diagonali teng emas."
+    ]
+  ],
+  "2": [
+    [
+      "Uchburchak o‘rta chizig‘i",
+      "Uchinchi tomonga parallel, uning yarmi."
+    ],
+    [
+      "Trapetsiya o‘rta chizig‘i",
+      "(a + b)/2, asoslarga parallel."
+    ],
+    [
+      "Teng yonli trapetsiya",
+      "Asosidagi burchaklar va diagonallar teng."
+    ],
+    [
+      "Fales teoremasi",
+      "Bir tomonda teng kesmalar — ikkinchi tomonda ham teng."
+    ],
+    [
+      "Asoslar 6 va 14",
+      "O‘rta chiziq 10."
+    ],
+    [
+      "O‘rta chiziqlar uchburchagi",
+      "Perimetri asl perimetrning yarmi."
+    ],
+    [
+      "Kesmani teng bo‘lish",
+      "Fales teoremasi bilan."
+    ],
+    [
+      "Xato",
+      "O‘rta chiziqni a + b deb yozish."
+    ]
+  ],
+  "3": [
+    [
+      "O‘q simmetriyasi",
+      "Ko‘zgu: o‘q kesmaning o‘rta perpendikulyari."
+    ],
+    [
+      "Markaziy simmetriya",
+      "O nuqta AA₁ kesmaning o‘rtasi."
+    ],
+    [
+      "Kvadrat",
+      "4 ta simmetriya o‘qi."
+    ],
+    [
+      "To‘g‘ri to‘rtburchak va romb",
+      "2 tadan o‘q."
+    ],
+    [
+      "Teng tomonli uchburchak",
+      "3 ta o‘q."
+    ],
+    [
+      "Aylana",
+      "Cheksiz ko‘p o‘q."
+    ],
+    [
+      "Parallelogramm",
+      "Markaziy simmetrik, odatda o‘qi yo‘q."
+    ],
+    [
+      "(3; 5) nuqta",
+      "x o‘qiga: (3; −5), y o‘qiga: (−3; 5), boshga: (−3; −5)."
+    ],
+    [
+      "Xato",
+      "To‘g‘ri to‘rtburchak diagonali simmetriya o‘qi emas."
+    ]
+  ],
+  "4": [
+    [
+      "To‘g‘ri to‘rtburchak",
+      "S = ab."
+    ],
+    [
+      "Kvadrat",
+      "S = a²."
+    ],
+    [
+      "Parallelogramm",
+      "S = a · h."
+    ],
+    [
+      "Uchburchak",
+      "S = a · h/2."
+    ],
+    [
+      "To‘g‘ri burchakli uchburchak",
+      "S = ab/2 (katetlar)."
+    ],
+    [
+      "Romb",
+      "S = d₁ · d₂/2."
+    ],
+    [
+      "Trapetsiya",
+      "S = (a + b)/2 · h."
+    ],
+    [
+      "Xato",
+      "Parallelogrammda qiya tomon emas, balandlik olinadi."
+    ]
+  ],
+  "5": [
+    [
+      "Pifagor teoremasi",
+      "c² = a² + b²."
+    ],
+    [
+      "Teskarisi",
+      "a² + b² = c² bo‘lsa, uchburchak to‘g‘ri burchakli."
+    ],
+    [
+      "Katet",
+      "√(c² − a²)."
+    ],
+    [
+      "Teng tomonli uchburchak",
+      "h = a√3/2, S = a²√3/4."
+    ],
+    [
+      "Geron formulasi",
+      "S = √(p(p − a)(p − b)(p − c))."
+    ],
+    [
+      "Pifagor uchliklari",
+      "3-4-5, 5-12-13, 8-15-17, 7-24-25."
+    ],
+    [
+      "13, 14, 15",
+      "S = 84."
+    ],
+    [
+      "Xato",
+      "Katetni topishda ham qo‘shish."
+    ]
+  ],
+  "6": [
+    [
+      "Markaziy burchak",
+      "Tiralgan yoyiga teng."
+    ],
+    [
+      "Ichki chizilgan burchak",
+      "Yoyning yarmi."
+    ],
+    [
+      "Diametrga tiralgan",
+      "90°."
+    ],
+    [
+      "Vatar va diametr",
+      "Perpendikulyar diametr vatarni teng ikkiga bo‘ladi."
+    ],
+    [
+      "Urinma",
+      "Radiusga perpendikulyar."
+    ],
+    [
+      "Ikki urinma",
+      "Bir nuqtadan kesmalari teng."
+    ],
+    [
+      "Ichki chizilgan aylana",
+      "Markazi — bissektrisalar kesishishi; r = S/p."
+    ],
+    [
+      "Tashqi chizilgan aylana",
+      "Markazi — o‘rta perpendikulyarlar kesishishi."
+    ],
+    [
+      "Xato",
+      "Ichki chizilgan burchakni markaziy bilan teng olish."
+    ]
+  ],
+  "7": [
+    [
+      "Vektor",
+      "Yo‘nalishi bor kesma."
+    ],
+    [
+      "Koordinatalar",
+      "AB = (x₂ − x₁; y₂ − y₁)."
+    ],
+    [
+      "Uzunlik",
+      "|a| = √(a₁² + a₂²)."
+    ],
+    [
+      "Amallar",
+      "Koordinatalar bo‘yicha bajariladi."
+    ],
+    [
+      "Uchburchak qoidasi",
+      "AB + BC = AC."
+    ],
+    [
+      "Skalar ko‘paytma",
+      "a₁b₁ + a₂b₂ = |a||b|cos φ."
+    ],
+    [
+      "Perpendikulyarlik",
+      "Skalar ko‘paytma 0."
+    ],
+    [
+      "Kollinear vektorlar",
+      "Koordinatalari proporsional."
+    ],
+    [
+      "Xato",
+      "Doim oxiri minus boshi."
+    ]
+  ]
+}

@@ -142,6 +142,9 @@ export const konspektCourses = {
   'algebra-9': { key: 'algebra-9-konspekt', dir: 'algebra-9', grade: '9', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Kvadrat funksiya, tengsizliklar, sistemalar, trigonometriya, progressiyalar va ehtimollik', midterm: 4,
     ru: { title: 'Алгебра', period: 'Квадратичная функция, неравенства, системы, тригонометрия, прогрессии и вероятность' },
     en: { title: 'Algebra', period: 'Quadratic function, inequalities, systems, trigonometry, progressions and probability' } },
+  'geometriya-8': { key: 'geometriya-8-konspekt', dir: 'geometriya-8', grade: '8', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Ko‘pburchaklar, o‘rta chiziqlar, simmetriya, yuzlar, Pifagor teoremasi, aylana va vektorlar', midterm: 3,
+    ru: { title: 'Геометрия', period: 'Многоугольники, средние линии, симметрия, площади, теорема Пифагора, окружность и векторы' },
+    en: { title: 'Geometry', period: 'Polygons, midlines, symmetry, areas, the Pythagorean theorem, circles and vectors' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

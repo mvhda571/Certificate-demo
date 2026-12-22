@@ -23,6 +23,7 @@ import algebra_7 from '../../src/data/konspekt/algebra-7/quiz.json' with { type:
 import algebra_8 from '../../src/data/konspekt/algebra-8/quiz.json' with { type: 'json' };
 import geometriya_7 from '../../src/data/konspekt/geometriya-7/quiz.json' with { type: 'json' };
 import algebra_9 from '../../src/data/konspekt/algebra-9/quiz.json' with { type: 'json' };
+import geometriya_8 from '../../src/data/konspekt/geometriya-8/quiz.json' with { type: 'json' };
 import jahon_10 from '../../src/data/konspekt/jahon-10/quiz.json' with { type: 'json' };
 import jahon_11 from '../../src/data/konspekt/jahon-11/quiz.json' with { type: 'json' };
 import jahon_7 from '../../src/data/konspekt/jahon-7/quiz.json' with { type: 'json' };
@@ -69,6 +70,7 @@ const KONSPEKT = [
   ['algebra-8', algebra_8],
   ['geometriya-7', geometriya_7],
   ['algebra-9', algebra_9],
+  ['geometriya-8', geometriya_8],
 ];
 
 const MATH_COURSE = /^(matematika|algebra|geometriya)-/;

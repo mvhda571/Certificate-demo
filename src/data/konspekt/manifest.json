@@ -2098,6 +2098,53 @@
     }
    ]
   },
+  "geometriya-8": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Parallelogramm, to‘g‘ri to‘rtburchak, romb, kvadrat",
+     "section": "1-§. To‘rtburchaklar",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Trapetsiya, o‘rta chiziq va Fales teoremasi",
+     "section": "1-§. To‘rtburchaklar",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "O‘qqa nisbatan va markaziy simmetriya",
+     "section": "1-§. To‘rtburchaklar",
+     "cards": 9
+    },
+    {
+     "id": 4,
+     "title": "Ko‘pburchaklarning yuzi",
+     "section": "2-§. Yuzlar",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Pifagor teoremasi va Geron formulasi",
+     "section": "3-§. Pifagor teoremasi",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Aylana, urinma va ichki chizilgan burchak",
+     "section": "4-§. Aylana",
+     "cards": 9
+    },
+    {
+     "id": 7,
+     "title": "Vektorlar",
+     "section": "5-§. Vektorlar",
+     "cards": 9
+    }
+   ]
+  },
   "jahon-10": {
    "langs": [
     "ru",
