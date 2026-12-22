@@ -2257,6 +2257,47 @@
     }
    ]
   },
+  "geometriya-9": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "O‘xshash uchburchaklar",
+     "section": "I bob. O‘xshashlik",
+     "cards": 9
+    },
+    {
+     "id": 2,
+     "title": "Geometrik almashtirishlar va gomotetiya",
+     "section": "I bob. O‘xshashlik",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Sinuslar va kosinuslar teoremasi",
+     "section": "II bob. Tomonlar va burchaklar",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Ichki va tashqi chizilgan, muntazam ko‘pburchaklar",
+     "section": "III bob. Aylana uzunligi va doira yuzi",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Aylana uzunligi, yoy, doira va sektor yuzi",
+     "section": "III bob. Aylana uzunligi va doira yuzi",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Proporsional kesmalar",
+     "section": "IV bob. Metrik munosabatlar",
+     "cards": 8
+    }
+   ]
+  },
   "jahon-10": {
    "langs": [
     "ru",

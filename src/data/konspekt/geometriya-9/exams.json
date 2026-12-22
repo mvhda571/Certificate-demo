@@ -1,0 +1,726 @@
+{
+  "midterm": [
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklar yuzlari 9 va 16. O‘xshashlik koeffitsiyenti (kattasi/kichigi) qancha?",
+      "o": [
+        "3/4",
+        "4/3",
+        "5/3",
+        "16/9"
+      ],
+      "a": 1,
+      "e": "√(S₂/S₁)."
+    },
+    {
+      "t": 2,
+      "q": "(4; 2) nuqta 180° ga koordinatalar boshi atrofida burildi. Yangi nuqta qaysi?",
+      "o": [
+        "(−2; 4)",
+        "(4; −2)",
+        "(−4; 2)",
+        "(−4; −2)"
+      ],
+      "a": 3,
+      "e": "Markaziy simmetriya."
+    },
+    {
+      "t": 3,
+      "q": "Tomonlari 6, 8, 10 bo‘lgan uchburchakning eng katta burchagi necha gradus?",
+      "o": [
+        "90°",
+        "45°",
+        "120°",
+        "60°"
+      ],
+      "a": 0,
+      "e": "36 + 64 = 100."
+    },
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklarda k = 4. Kichigining tomoni 5. Kattasining mos tomoni qancha?",
+      "o": [
+        "80",
+        "5",
+        "20",
+        "9"
+      ],
+      "a": 2,
+      "e": "5 · 4."
+    },
+    {
+      "t": 2,
+      "q": "(3; 4) nuqta (3; −3) vektorga parallel ko‘chirildi. Yangi nuqta qaysi?",
+      "o": [
+        "(0; 7)",
+        "(9; −12)",
+        "(6; 1)",
+        "(1; 7)"
+      ],
+      "a": 2,
+      "e": "Koordinatalarga vektor qo‘shiladi."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 16, b = 10, C = 60°. c tomon qancha?",
+      "o": [
+        "14",
+        "15",
+        "18,9",
+        "26"
+      ],
+      "a": 0,
+      "e": "c² = 256 + 100 − 160."
+    },
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklar k = 4. Kichigining yuzi 7. Kattasining yuzi qancha?",
+      "o": [
+        "11",
+        "56",
+        "28",
+        "112"
+      ],
+      "a": 3,
+      "e": "7 · 16."
+    },
+    {
+      "t": 2,
+      "q": "(4; 3) nuqta koordinatalar boshi atrofida 90° ga (soat miliga qarshi) burildi. Yangi nuqta qaysi?",
+      "o": [
+        "(3; −4)",
+        "(−3; 4)",
+        "(−4; −3)",
+        "(3; 4)"
+      ],
+      "a": 1,
+      "e": "(x; y) → (−y; x)."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 7, b = 8, C = 120°. c tomon qancha?",
+      "o": [
+        "14",
+        "13",
+        "11",
+        "15"
+      ],
+      "a": 1,
+      "e": "c² = 49 + 64 + 56."
+    },
+    {
+      "t": 1,
+      "q": "Uchburchaklar o‘xshash, k = 4. Kichigining perimetri 16. Kattasining perimetri qancha?",
+      "o": [
+        "20",
+        "4",
+        "256",
+        "64"
+      ],
+      "a": 3,
+      "e": "16 · 4."
+    },
+    {
+      "t": 2,
+      "q": "Markazi O(0; 0), k = 4 gomotetiyada (3; −2) nuqta qayerga o‘tadi?",
+      "o": [
+        "(12; −8)",
+        "(7; 2)",
+        "(0,75; −0,5)",
+        "(−12; 8)"
+      ],
+      "a": 0,
+      "e": "Koordinatalar k ga ko‘paytiriladi."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 8, A = 30°. Tashqi chizilgan aylana radiusi qancha?",
+      "o": [
+        "24",
+        "16",
+        "8",
+        "4"
+      ],
+      "a": 2,
+      "e": "2R = 8/sin 30° = 16."
+    },
+    {
+      "t": 1,
+      "q": "Uchburchak tomonlari 6, 8, 12. Unga o‘xshash, eng kichik tomoni 18 bo‘lgan uchburchakning eng katta tomoni qancha?",
+      "o": [
+        "37",
+        "108",
+        "36",
+        "24"
+      ],
+      "a": 2,
+      "e": "k = 3."
+    },
+    {
+      "t": 2,
+      "q": "Yuzi 5 bo‘lgan shakl k = 4 gomotetiyada almashtirildi. Yangi yuz qancha?",
+      "o": [
+        "80",
+        "20",
+        "9",
+        "40"
+      ],
+      "a": 0,
+      "e": "5 · 16."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 6, b = 10, C = 30°. Yuzi qancha?",
+      "o": [
+        "8",
+        "60",
+        "30",
+        "15"
+      ],
+      "a": 3,
+      "e": "½ · 6 · 10 · ½."
+    },
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklar yuzlari 16 va 49. O‘xshashlik koeffitsiyenti (kattasi/kichigi) qancha?",
+      "o": [
+        "4/7",
+        "7/4",
+        "2",
+        "49/16"
+      ],
+      "a": 1,
+      "e": "√(S₂/S₁)."
+    },
+    {
+      "t": 2,
+      "q": "(5; 2) nuqta 180° ga koordinatalar boshi atrofida burildi. Yangi nuqta qaysi?",
+      "o": [
+        "(−2; 5)",
+        "(−5; −2)",
+        "(5; −2)",
+        "(−5; 2)"
+      ],
+      "a": 1,
+      "e": "Markaziy simmetriya."
+    },
+    {
+      "t": 3,
+      "q": "Tomonlari 9, 12, 15 bo‘lgan uchburchakning eng katta burchagi necha gradus?",
+      "o": [
+        "45°",
+        "120°",
+        "60°",
+        "90°"
+      ],
+      "a": 3,
+      "e": "81 + 144 = 225."
+    },
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklarda k = 5. Kichigining tomoni 6. Kattasining mos tomoni qancha?",
+      "o": [
+        "30",
+        "150",
+        "6",
+        "11"
+      ],
+      "a": 0,
+      "e": "6 · 5."
+    },
+    {
+      "t": 2,
+      "q": "(4; 2) nuqta (3; −4) vektorga parallel ko‘chirildi. Yangi nuqta qaysi?",
+      "o": [
+        "(1; 6)",
+        "(12; −8)",
+        "(7; −2)",
+        "(0; 5)"
+      ],
+      "a": 2,
+      "e": "Koordinatalarga vektor qo‘shiladi."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 5, b = 21, C = 60°. c tomon qancha?",
+      "o": [
+        "20",
+        "21,6",
+        "19",
+        "26"
+      ],
+      "a": 2,
+      "e": "c² = 25 + 441 − 105."
+    },
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklar k = 2. Kichigining yuzi 8. Kattasining yuzi qancha?",
+      "o": [
+        "32",
+        "10",
+        "33",
+        "16"
+      ],
+      "a": 0,
+      "e": "8 · 4."
+    },
+    {
+      "t": 2,
+      "q": "(5; 1) nuqta koordinatalar boshi atrofida 90° ga (soat miliga qarshi) burildi. Yangi nuqta qaysi?",
+      "o": [
+        "(1; −5)",
+        "(−5; −1)",
+        "(1; 5)",
+        "(−1; 5)"
+      ],
+      "a": 3,
+      "e": "(x; y) → (−y; x)."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 5, b = 16, C = 120°. c tomon qancha?",
+      "o": [
+        "20",
+        "19",
+        "17",
+        "21"
+      ],
+      "a": 1,
+      "e": "c² = 25 + 256 + 80."
+    },
+    {
+      "t": 1,
+      "q": "Uchburchaklar o‘xshash, k = 5. Kichigining perimetri 18. Kattasining perimetri qancha?",
+      "o": [
+        "23",
+        "90",
+        "3,6",
+        "450"
+      ],
+      "a": 1,
+      "e": "18 · 5."
+    },
+    {
+      "t": 2,
+      "q": "Markazi O(0; 0), k = 2 gomotetiyada (4; −3) nuqta qayerga o‘tadi?",
+      "o": [
+        "(6; −1)",
+        "(2; −1,5)",
+        "(−8; 6)",
+        "(8; −6)"
+      ],
+      "a": 3,
+      "e": "Koordinatalar k ga ko‘paytiriladi."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 10, A = 30°. Tashqi chizilgan aylana radiusi qancha?",
+      "o": [
+        "10",
+        "30",
+        "20",
+        "5"
+      ],
+      "a": 0,
+      "e": "2R = 10/sin 30° = 20."
+    },
+    {
+      "t": 1,
+      "q": "Uchburchak tomonlari 7, 9, 14. Unga o‘xshash, eng kichik tomoni 21 bo‘lgan uchburchakning eng katta tomoni qancha?",
+      "o": [
+        "28",
+        "126",
+        "42",
+        "27"
+      ],
+      "a": 2,
+      "e": "k = 3."
+    },
+    {
+      "t": 2,
+      "q": "Yuzi 6 bo‘lgan shakl k = 2 gomotetiyada almashtirildi. Yangi yuz qancha?",
+      "o": [
+        "12",
+        "8",
+        "24",
+        "25"
+      ],
+      "a": 2,
+      "e": "6 · 4."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 7, b = 6, C = 30°. Yuzi qancha?",
+      "o": [
+        "10,5",
+        "6,5",
+        "42",
+        "21"
+      ],
+      "a": 0,
+      "e": "½ · 7 · 6 · ½."
+    }
+  ],
+  "final": [
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklar yuzlari 25 va 64. O‘xshashlik koeffitsiyenti (kattasi/kichigi) qancha?",
+      "o": [
+        "5/8",
+        "9/5",
+        "64/25",
+        "8/5"
+      ],
+      "a": 3,
+      "e": "√(S₂/S₁)."
+    },
+    {
+      "t": 2,
+      "q": "(6; 2) nuqta 180° ga koordinatalar boshi atrofida burildi. Yangi nuqta qaysi?",
+      "o": [
+        "(−2; 6)",
+        "(−6; −2)",
+        "(6; −2)",
+        "(−6; 2)"
+      ],
+      "a": 1,
+      "e": "Markaziy simmetriya."
+    },
+    {
+      "t": 3,
+      "q": "Tomonlari 7, 24, 25 bo‘lgan uchburchakning eng katta burchagi necha gradus?",
+      "o": [
+        "45°",
+        "90°",
+        "120°",
+        "60°"
+      ],
+      "a": 1,
+      "e": "49 + 576 = 625."
+    },
+    {
+      "t": 4,
+      "q": "Muntazam oltiburchak tashqi chizilgan aylana radiusi 6. Perimetri qancha?",
+      "o": [
+        "72",
+        "6",
+        "18",
+        "36"
+      ],
+      "a": 3,
+      "e": "a = R = 6."
+    },
+    {
+      "t": 5,
+      "q": "Radiuslari 5 va 3 bo‘lgan konsentrik aylanalar orasidagi halqa yuzi qancha?",
+      "o": [
+        "16π",
+        "4π",
+        "34π",
+        "5π"
+      ],
+      "a": 0,
+      "e": "π(25 − 9)."
+    },
+    {
+      "t": 6,
+      "q": "To‘g‘ri burchakli uchburchakda gipotenuza 4, katetning gipotenuzadagi proyeksiyasi 1. Katet qancha?",
+      "o": [
+        "4",
+        "3,9",
+        "2",
+        "3"
+      ],
+      "a": 2,
+      "e": "a² = 4 · 1."
+    },
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklarda k = 2. Kichigining tomoni 7. Kattasining mos tomoni qancha?",
+      "o": [
+        "28",
+        "7",
+        "14",
+        "9"
+      ],
+      "a": 2,
+      "e": "7 · 2."
+    },
+    {
+      "t": 2,
+      "q": "(5; 3) nuqta (3; −1) vektorga parallel ko‘chirildi. Yangi nuqta qaysi?",
+      "o": [
+        "(8; 2)",
+        "(2; 4)",
+        "(15; −3)",
+        "(4; 6)"
+      ],
+      "a": 0,
+      "e": "Koordinatalarga vektor qo‘shiladi."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 7, b = 15, C = 60°. c tomon qancha?",
+      "o": [
+        "14",
+        "16,6",
+        "22",
+        "13"
+      ],
+      "a": 3,
+      "e": "c² = 49 + 225 − 105."
+    },
+    {
+      "t": 4,
+      "q": "Muntazam 8 burchakning ichki burchagi necha gradus?",
+      "o": [
+        "157,5°",
+        "135°",
+        "1080°",
+        "45°"
+      ],
+      "a": 1,
+      "e": "180°(8 − 2)/8."
+    },
+    {
+      "t": 5,
+      "q": "Radiusi 5 bo‘lgan aylana uzunligi qancha?",
+      "o": [
+        "25π",
+        "10π",
+        "5π",
+        "20π"
+      ],
+      "a": 1,
+      "e": "2π · 5."
+    },
+    {
+      "t": 6,
+      "q": "Uchburchakda AB = 12, AC = 18, BC = 20. A burchak bissektrisasi BC ni bo‘lgan kesmalardan BD qancha?",
+      "o": [
+        "9",
+        "10",
+        "12",
+        "8"
+      ],
+      "a": 3,
+      "e": "BD : DC = 4 : 6."
+    },
+    {
+      "t": 1,
+      "q": "O‘xshash uchburchaklar k = 3. Kichigining yuzi 9. Kattasining yuzi qancha?",
+      "o": [
+        "81",
+        "12",
+        "54",
+        "27"
+      ],
+      "a": 0,
+      "e": "9 · 9."
+    },
+    {
+      "t": 2,
+      "q": "(6; 2) nuqta koordinatalar boshi atrofida 90° ga (soat miliga qarshi) burildi. Yangi nuqta qaysi?",
+      "o": [
+        "(2; −6)",
+        "(−6; −2)",
+        "(−2; 6)",
+        "(2; 6)"
+      ],
+      "a": 2,
+      "e": "(x; y) → (−y; x)."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 6, b = 10, C = 120°. c tomon qancha?",
+      "o": [
+        "15",
+        "12",
+        "14",
+        "16"
+      ],
+      "a": 2,
+      "e": "c² = 36 + 100 + 60."
+    },
+    {
+      "t": 4,
+      "q": "Muntazam 8 burchakning markaziy burchagi necha gradus?",
+      "o": [
+        "45°",
+        "22,5°",
+        "90°",
+        "135°"
+      ],
+      "a": 0,
+      "e": "360°/8."
+    },
+    {
+      "t": 5,
+      "q": "Radiusi 4 bo‘lgan doira yuzi qancha?",
+      "o": [
+        "8π",
+        "32π",
+        "4π",
+        "16π"
+      ],
+      "a": 3,
+      "e": "π · 16."
+    },
+    {
+      "t": 6,
+      "q": "Vatarlar E nuqtada kesishadi: AE = 4, EB = 10, CE = 3. ED qancha?",
+      "o": [
+        "40",
+        "13,333333",
+        "7,5",
+        "11"
+      ],
+      "a": 1,
+      "e": "4 · 10 = 3 · ED."
+    },
+    {
+      "t": 1,
+      "q": "Uchburchaklar o‘xshash, k = 2. Kichigining perimetri 20. Kattasining perimetri qancha?",
+      "o": [
+        "22",
+        "40",
+        "10",
+        "80"
+      ],
+      "a": 1,
+      "e": "20 · 2."
+    },
+    {
+      "t": 2,
+      "q": "Markazi O(0; 0), k = 3 gomotetiyada (5; −2) nuqta qayerga o‘tadi?",
+      "o": [
+        "(8; 1)",
+        "(1,666667; −0,666667)",
+        "(−15; 6)",
+        "(15; −6)"
+      ],
+      "a": 3,
+      "e": "Koordinatalar k ga ko‘paytiriladi."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 12, A = 30°. Tashqi chizilgan aylana radiusi qancha?",
+      "o": [
+        "12",
+        "36",
+        "24",
+        "6"
+      ],
+      "a": 0,
+      "e": "2R = 12/sin 30° = 24."
+    },
+    {
+      "t": 4,
+      "q": "Muntazam ko‘pburchakning ichki burchagi 144°. U necha burchakli?",
+      "o": [
+        "9",
+        "20",
+        "10",
+        "12"
+      ],
+      "a": 2,
+      "e": "Tashqi burchak 36°, n = 360/36."
+    },
+    {
+      "t": 5,
+      "q": "Radiusi 18 bo‘lgan aylanada 120° li yoy uzunligi qancha?",
+      "o": [
+        "6π",
+        "108π",
+        "12π",
+        "48π"
+      ],
+      "a": 2,
+      "e": "π · 18 · 120/180."
+    },
+    {
+      "t": 6,
+      "q": "Nuqtadan aylanaga urinma va kesuvchi o‘tkazildi. Kesuvchining tashqi qismi 4, butuni 16. Urinma uzunligi qancha?",
+      "o": [
+        "8",
+        "64",
+        "12",
+        "20"
+      ],
+      "a": 0,
+      "e": "t² = 4 · 16 = 64."
+    },
+    {
+      "t": 1,
+      "q": "Uchburchak tomonlari 8, 10, 16. Unga o‘xshash, eng kichik tomoni 24 bo‘lgan uchburchakning eng katta tomoni qancha?",
+      "o": [
+        "32",
+        "144",
+        "30",
+        "48"
+      ],
+      "a": 3,
+      "e": "k = 3."
+    },
+    {
+      "t": 2,
+      "q": "Yuzi 7 bo‘lgan shakl k = 3 gomotetiyada almashtirildi. Yangi yuz qancha?",
+      "o": [
+        "21",
+        "63",
+        "10",
+        "42"
+      ],
+      "a": 1,
+      "e": "7 · 9."
+    },
+    {
+      "t": 3,
+      "q": "Uchburchakda a = 8, b = 8, C = 30°. Yuzi qancha?",
+      "o": [
+        "8",
+        "16",
+        "64",
+        "32"
+      ],
+      "a": 1,
+      "e": "½ · 8 · 8 · ½."
+    },
+    {
+      "t": 4,
+      "q": "Qavariq 7 burchakning nechta diagonali bor?",
+      "o": [
+        "4",
+        "21",
+        "28",
+        "14"
+      ],
+      "a": 3,
+      "e": "7 · 4/2."
+    },
+    {
+      "t": 5,
+      "q": "Radiusi 6, markaziy burchagi 120° bo‘lgan sektor yuzi qancha?",
+      "o": [
+        "12π",
+        "4π",
+        "36π",
+        "24π"
+      ],
+      "a": 0,
+      "e": "π · 36 · 120/360."
+    },
+    {
+      "t": 6,
+      "q": "To‘g‘ri burchakli uchburchakda balandlik gipotenuzani 1 va 16 kesmalarga bo‘ladi. Balandlik qancha?",
+      "o": [
+        "15",
+        "16",
+        "4",
+        "8,5"
+      ],
+      "a": 2,
+      "e": "h² = 1 · 16."
+    }
+  ]
+}

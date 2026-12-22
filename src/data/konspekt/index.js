@@ -151,6 +151,9 @@ export const konspektCourses = {
   'algebra-11': { key: 'algebra-11-konspekt', dir: 'algebra-11', grade: '11', subject: 'matematika', track: 'algebra', title: 'Algebra', period: 'Limit va hosila, funksiyani tekshirish, boshlang‘ich funksiya va integral, kombinatorika, statistika va ehtimollik', midterm: 4,
     ru: { title: 'Алгебра', period: 'Предел и производная, исследование функции, первообразная и интеграл, комбинаторика, статистика и вероятность' },
     en: { title: 'Algebra', period: 'Limits and derivatives, function analysis, antiderivatives and integrals, combinatorics, statistics and probability' } },
+  'geometriya-9': { key: 'geometriya-9-konspekt', dir: 'geometriya-9', grade: '9', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'O‘xshashlik, geometrik almashtirishlar, sinuslar va kosinuslar teoremasi, muntazam ko‘pburchaklar, aylana va doira', midterm: 3,
+    ru: { title: 'Геометрия', period: 'Подобие, геометрические преобразования, теоремы синусов и косинусов, правильные многоугольники, окружность и круг' },
+    en: { title: 'Geometry', period: 'Similarity, transformations, the laws of sines and cosines, regular polygons, circles and discs' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

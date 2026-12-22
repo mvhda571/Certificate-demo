@@ -1,0 +1,210 @@
+{
+  "1": [
+    [
+      "O‘xshash uchburchaklar",
+      "Burchaklari teng, mos tomonlari proporsional."
+    ],
+    [
+      "O‘xshashlik koeffitsiyenti",
+      "k = a₁/a."
+    ],
+    [
+      "Perimetrlar nisbati",
+      "k."
+    ],
+    [
+      "Yuzlar nisbati",
+      "k²."
+    ],
+    [
+      "Belgi: BB",
+      "Ikki burchagi teng."
+    ],
+    [
+      "Belgi: TBT",
+      "Ikki tomoni proporsional, orasidagi burchak teng."
+    ],
+    [
+      "Belgi: TTT",
+      "Uch tomoni proporsional."
+    ],
+    [
+      "Parallel kesma",
+      "Uchburchakdan o‘xshash uchburchak ajratadi."
+    ],
+    [
+      "Xato",
+      "Yuzlar nisbatini k deb olish."
+    ]
+  ],
+  "2": [
+    [
+      "Parallel ko‘chirish",
+      "(x; y) → (x + a; y + b)."
+    ],
+    [
+      "Burish",
+      "Markaz atrofida burchakka aylantirish."
+    ],
+    [
+      "90° burish",
+      "(x; y) → (−y; x)."
+    ],
+    [
+      "Simmetriya",
+      "Harakat — masofalar saqlanadi."
+    ],
+    [
+      "Gomotetiya",
+      "OA₁ = k · OA."
+    ],
+    [
+      "Gomotetiyada uzunlik",
+      "|k| marta o‘zgaradi."
+    ],
+    [
+      "Gomotetiyada yuz",
+      "k² marta o‘zgaradi."
+    ],
+    [
+      "Xato",
+      "Gomotetiyani harakat deb o‘ylash."
+    ]
+  ],
+  "3": [
+    [
+      "Kosinuslar teoremasi",
+      "c² = a² + b² − 2ab cos C."
+    ],
+    [
+      "Sinuslar teoremasi",
+      "a/sin A = b/sin B = c/sin C = 2R."
+    ],
+    [
+      "Yuz",
+      "S = ½ab sin C."
+    ],
+    [
+      "C = 90°",
+      "Kosinuslar teoremasi Pifagorga aylanadi."
+    ],
+    [
+      "cos C < 0",
+      "C — o‘tmas burchak."
+    ],
+    [
+      "Uchburchakni yechish",
+      "Noma’lum tomon va burchaklarni topish."
+    ],
+    [
+      "cos 60°",
+      "1/2; cos 120° = −1/2."
+    ],
+    [
+      "Xato",
+      "−2ab cos C dagi ishorani unutish."
+    ]
+  ],
+  "4": [
+    [
+      "Muntazam ko‘pburchak",
+      "Tomonlari va burchaklari teng."
+    ],
+    [
+      "Ichki burchak",
+      "180°(n − 2)/n."
+    ],
+    [
+      "Markaziy burchak",
+      "360°/n."
+    ],
+    [
+      "Oltiburchak",
+      "a = R."
+    ],
+    [
+      "Kvadrat",
+      "a = R√2, r = a/2."
+    ],
+    [
+      "Teng tomonli uchburchak",
+      "R = a/√3, r = R/2."
+    ],
+    [
+      "Diagonallar soni",
+      "n(n − 3)/2."
+    ],
+    [
+      "Xato",
+      "Oltiburchakda a = r deb olish."
+    ]
+  ],
+  "5": [
+    [
+      "Aylana uzunligi",
+      "C = 2πR."
+    ],
+    [
+      "Doira yuzi",
+      "S = πR²."
+    ],
+    [
+      "Yoy uzunligi",
+      "l = πRα/180°."
+    ],
+    [
+      "Sektor yuzi",
+      "S = πR²α/360°."
+    ],
+    [
+      "Segment",
+      "Sektor minus uchburchak."
+    ],
+    [
+      "Halqa",
+      "π(R² − r²)."
+    ],
+    [
+      "π",
+      "≈ 3,14."
+    ],
+    [
+      "Xato",
+      "Yuzda R ni kvadratga ko‘tarmaslik."
+    ]
+  ],
+  "6": [
+    [
+      "Bissektrisa xossasi",
+      "Qarshi tomonni yon tomonlarga proporsional bo‘ladi."
+    ],
+    [
+      "Vatarlar",
+      "AE · EB = CE · ED."
+    ],
+    [
+      "Urinma va kesuvchi",
+      "t² = a · b (tashqi qism × butun kesuvchi)."
+    ],
+    [
+      "To‘g‘ri burchakli uchburchak",
+      "h² = p · q."
+    ],
+    [
+      "Katet",
+      "a² = c · p."
+    ],
+    [
+      "Fales umumlashmasi",
+      "Parallel chiziqlar proporsional kesmalar ajratadi."
+    ],
+    [
+      "Bissektrisa 6 va 9 tomonlar",
+      "Kesmalar nisbati 2 : 3."
+    ],
+    [
+      "Xato",
+      "Bissektrisa qarshi tomonni teng bo‘ladi deb o‘ylash."
+    ]
+  ]
+}
