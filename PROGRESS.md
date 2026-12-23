@@ -13,10 +13,10 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [x] 1.7 Daraja prognozi "Taxminiy" (Rasch eslatmasi)
 
 ## 2. Yangi savollar
-- [ ] 2.1 Rasmiy manbalarni ochish (uzbmb.uz, gov.uz/oz/uzbmb; talimxabarlari.uz/84338, /84398 faqat fayl topish uchun)
-- [ ] 2.2 Savol sxemasi: fan, sinf, mavzu, tur, javob, izoh, source_url, status; yangi savol `needs_review`
-- [ ] 2.3 Admin tasdiqlash oqimi (tasdiqlangach o'quvchiga chiqadi)
-- [ ] 2.4 Rasmiy namuna formatida original savollar (matematika, tarix), javoblar ikki marta mustaqil tekshirilgan
+- [~] 2.1 Rasmiy manbalarni ochish (uzbmb.uz, gov.uz/oz/uzbmb; talimxabarlari.uz/84338, /84398 faqat fayl topish uchun)
+- [x] 2.2 Savol sxemasi: fan, sinf, mavzu, tur, javob, izoh, source_url, status; yangi savol `needs_review`
+- [x] 2.3 Admin tasdiqlash oqimi (tasdiqlangach o'quvchiga chiqadi)
+- [~] 2.4 Rasmiy namuna formatida original savollar (matematika, tarix), javoblar ikki marta mustaqil tekshirilgan
 
 ## 3. Bosh sahifa
 - [ ] 3.1 Matn: kimga, nima beradi, qanday ishlaydi, fanlar, imtihon formati, narx, FAQ (faqat ishlaydigan funksiyalar)
@@ -44,3 +44,4 @@ Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda rea
   - tarix konspektlarida 28 ta izoh faqat mnemonika (sabab tushuntirilmagan).
   - Konspekt savollari (matematika ham) faqat tuzilma bo'yicha tekshirildi (javob indeksi, takror, buzuq matn, izoh) — mazmunan qayta yechilmagan.
   - Matematika mock bazasi `scripts/scrape-test-uz-math.mjs` orqali uchinchi tomon saytidan olingan — kelib chiqishi va litsenziyasini egasi tekshirishi kerak.
+- **2.2–2.4:** `server/content/authoredQuestions.json` — 18 ta original savol (matematika: 4 moslashtirish + 6 ochiq; tarix: 5 moslashtirish + 3 ochiq), har birida subject, grade, topic, type, answer, explanation, source_url, source_note, status=`needs_review`. Matematika javoblari qo'lda va `test/authored-questions.test.mjs` da kod bilan mustaqil qayta hisoblangan; tarix faktlari konspekt fayllaridan iqtibos bilan tekshirilgan (source_url — o'sha fayl). Admin → «Savollar» bo'limida tasdiqlash/rad etish (`/api/admin/questions`); tasdiqlangach mock'ga qo'shiladi. **2.4 qisman:** rasmiy namuna ochilmagani uchun format rasmiy deb da'vo qilinmaydi; savollar soni kichik — egasi rasmiy PDF bersa ko'paytiriladi.
