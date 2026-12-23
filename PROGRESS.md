@@ -30,7 +30,7 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [x] 4.4 Reytingda ism-familiya o'rniga standart taxallus
 - [x] 4.5 Buzilgan konspektlarni topish va tuzatish (5-sinf tarix 1-darsdan)
 - [x] 4.6 "Tez orada" fanlar yashirin, "Barcha fanlar" va'dasi realga mos; A+..C va B1..C1 ajratilgan
-- [ ] 4.7 Darslik PDF'lari login'siz ochilmaydi; ro'yxat egasiga
+- [x] 4.7 Darslik PDF'lari login'siz ochilmaydi; ro'yxat egasiga
 - [ ] 4.8 Oferta, maxfiylik, pul qaytarish — "Qoralama, yurist tekshiruvi kerak"
 - [ ] 4.9 Analitika va xatolik monitoringi
 - [ ] 4.10 Yakuniy qayta tekshiruv: test, build, brauzer; API'da javob yo'qligini real so'rov bilan isbotlash
@@ -54,3 +54,32 @@ Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda rea
 - **4.4:** saytdagi jonli reyting va Telegram «🏆 Reyting» endi `O‘quvchi-XXXXX` taxallusini ko'rsatadi (id md5'idan, doimiy), Google rasmi ham ko'rsatilmaydi. O'quvchi o'zini «Bu siz» belgisi bilan taniydi. Admin panel va adminga keladigan xabarlarda ism qoladi (yopiq).
 - **4.5:** 5-sinf tarix (49 dars, `historyPdfNotes.json`): «Kalit iboralar» jadvali har darsda bitta yopishgan satr edi (build skripti qator ko'chishlarini o'chirgan) — matn o'zgartirilmay 3–7 ta alohida faktga bo'lindi; 1, 21, 48-darslardagi uzilgan mnemonika harflari tuzatildi («M oddiy manba» → «Moddiy manba»); noto'g'ri «Sana yoki davr / Shaxs yoki joy» yorliqlari olib tashlandi. Avtomatik yasalgan Progress Test va «Yakuniy Mock Exam» o'chirildi: barcha variantlar to'g'ri fakt edi, mock'da javob doim A, javoblar bundle'da. Bosqich testlari (`milestoneTests.js`): savol «Qaysi ma'lumot «X» mavzusiga tegishli?» bo'ldi, chalg'ituvchilar faqat boshqa mavzudan. Qolgan 48 konspekt kursi skan qilindi (mojibake, bo'sh mavzu, yo'q rasm, toq `$`, takror/oraliqdan tashqari javob) — muammo topilmadi. Eslatma: 5-sinf konspektining asl `.txt` manbasi repoda yo'q, shuning uchun `build-history-notes.mjs` qayta ishga tushirilmadi.
 - **4.6:** «Tez orada» kartalari olib tashlandi (Fanlar sahifasi faqat faol fanlarni chiqaradi; Ona tili va adabiyot sinf/bo'lim tanlashda konspekti yo'q sinf va bo'limlar ko'rinmaydi), ishlatilmay qolgan `soon` matnlari o'chirildi. «Barcha fanlar...» (sinov obunasi matni) → «Platformadagi 5 fan (ona tili va adabiyot, matematika, tarix, fizika, biologiya)...» (uz/ru/en). Daraja shkalalari: profilda A+…C va B1…C1 alohida guruh (optgroup); onboardingda CEFR guruhi faqat «Ingliz tili» tanlanganda chiqadi, aks holda B1–C1 tanlab bo'lmaydi.
+- **4.7:** `netlify/edge-functions/textbooks.mjs` (`/textbooks/*`): sessiya cookie'si `app_sessions` bo'yicha tekshiriladi (API bilan bir xil sha256 xesh), yo'q/eskirgan bo'lsa 401, DB ishlamasa 503 (yopiq holatda qoladi), to'g'ri bo'lsa fayl `context.next()` bilan beriladi va `Cache-Control: private`. Testlar: `test/textbook-gate.test.mjs` (4/4). **Tekshirilmagan:** Netlify CLI o'rnatilmagan, edge bundle faqat deploy'da sinaladi — deploy'dan keyin `curl -I https://certificate-academy.uz/textbooks/tarix-5.pdf` 401 qaytarishi kerak. Eslatma: bir marta ochilgan PDF service worker keshida (`media-cache`) qoladi. Himoyalangan darsliklar (28 ta):
+  - `adabiyot-10-1.pdf` — 2.3 MB
+  - `adabiyot-10-2.pdf` — 1.6 MB
+  - `adabiyot-11-1.pdf` — 4.5 MB
+  - `adabiyot-11-2.pdf` — 3.3 MB
+  - `adabiyot-6-1.pdf` — 1.8 MB
+  - `adabiyot-6-2.pdf` — 1.5 MB
+  - `adabiyot-7.pdf` — 1.7 MB
+  - `adabiyot-9.pdf` — 4.0 MB
+  - `algebra-7-uzb.pdf` — 3.2 MB
+  - `geometriya-7-uzb.pdf` — 9.7 MB
+  - `geometriya-8-uzb.pdf` — 2.8 MB
+  - `geometriya-9-uzb.pdf` — 7.5 MB
+  - `matematika-2qism-11-uzb.pdf` — 3.9 MB
+  - `matematika-6-uzb.pdf` — 3.2 MB
+  - `matematika-6.pdf` — 3.2 MB
+  - `ona-tili-10.pdf` — 5.3 MB
+  - `ona-tili-11-2.pdf` — 2.3 MB
+  - `ona-tili-6.pdf` — 1.3 MB
+  - `ona-tili-7.pdf` — 0.9 MB
+  - `ona-tili-8.pdf` — 1.8 MB
+  - `ona-tili-9.pdf` — 1.5 MB
+  - `tarix-10.pdf` — 1.8 MB
+  - `tarix-11.pdf` — 2.4 MB
+  - `tarix-5.pdf` — 6.9 MB
+  - `tarix-6.pdf` — 7.9 MB
+  - `tarix-7.pdf` — 1.2 MB
+  - `tarix-8.pdf` — 45.4 MB
+  - `tarix-9.pdf` — 6.2 MB
