@@ -290,7 +290,12 @@ export class LabScene {
       let vis = !l.show || l.show()
       if (vis) { tmp.copy(l.at()).project(this.cam); vis = tmp.z < 1 && Math.abs(tmp.x) < 1.1 && Math.abs(tmp.y) < 1.1 }
       l.el.style.display = vis ? 'block' : 'none'
-      if (vis) { l.el.classList.toggle('is-hot', Boolean(l.hot?.())); l.el.style.transform = `translate(${(tmp.x * 0.5 + 0.5) * this.W}px,${(-tmp.y * 0.5 + 0.5) * this.H}px) translate(-50%,-100%)` }
+      if (vis) {
+        // Tor ekranda yozuv chetdan kesilmasin: markazini yarim kengligi + 4px ichkarida ushlaymiz.
+        l.half ||= l.el.offsetWidth / 2
+        const x = Math.max(l.half + 4, Math.min(this.W - l.half - 4, (tmp.x * 0.5 + 0.5) * this.W))
+        l.el.classList.toggle('is-hot', Boolean(l.hot?.())); l.el.style.transform = `translate(${x}px,${(-tmp.y * 0.5 + 0.5) * this.H}px) translate(-50%,-100%)`
+      }
     }
     this.raf = requestAnimationFrame(this.frame)
   }
