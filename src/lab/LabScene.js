@@ -70,9 +70,9 @@ export class LabScene {
     const sun = new THREE.DirectionalLight(0xffffff, 0.7 * PI); sun.position.set(3, 6, 4); s.add(sun)
     const fill = new THREE.DirectionalLight(0xc8d8ff, 0.35 * PI); fill.position.set(-4, 3, -2); s.add(fill)
     const top = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.12, 2.6), std(0xf2f4f9, { roughness: 0.4 })); top.position.set(0, -0.06, 0); s.add(top)
-    const cab = new THREE.Mesh(new THREE.BoxGeometry(5.6, 1.3, 2.4), std(0x2852c4)); cab.position.set(0, -0.77, 0); s.add(cab)
+    const cab = new THREE.Mesh(new THREE.BoxGeometry(5.6, 1.3, 2.4), std(0x047857)); cab.position.set(0, -0.77, 0); s.add(cab)
     for (const x of [-2.1, -0.7, 0.7, 2.1]) {
-      const d = new THREE.Mesh(new THREE.BoxGeometry(1.25, 1.05, 0.04), std(0x3866dd)); d.position.set(x, -0.8, 1.21); s.add(d)
+      const d = new THREE.Mesh(new THREE.BoxGeometry(1.25, 1.05, 0.04), std(0x059669)); d.position.set(x, -0.8, 1.21); s.add(d)
       const h = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.05, 0.05), std(0xdfe5f2, { metalness: 0.6, roughness: 0.3 })); h.position.set(x, -0.4, 1.25); s.add(h)
     }
     // Spirtovka: qizdirganda idish ostiga suriladi.
@@ -95,7 +95,7 @@ export class LabScene {
     // Shisha tayoqcha (aralashtirganda ko'rinadi).
     this.rod = gl(new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 1.25, 10), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.55, roughness: 0.05, depthWrite: false })), 4)
     this.rod.visible = false; s.add(this.rod)
-    this.hintRing = new THREE.Mesh(new THREE.TorusGeometry(0.34, 0.03, 8, 48), new THREE.MeshBasicMaterial({ color: 0xe3307f, transparent: true, opacity: 0.9 }))
+    this.hintRing = new THREE.Mesh(new THREE.TorusGeometry(0.34, 0.03, 8, 48), new THREE.MeshBasicMaterial({ color: 0x10b981, transparent: true, opacity: 0.9 }))
     this.hintRing.rotation.x = -PI / 2; this.hintRing.position.y = 0.02; this.hintRing.visible = false; s.add(this.hintRing)
     this.bubG = new THREE.SphereGeometry(1, 10, 8); this.bubM = new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.8, roughness: 0.1, depthWrite: false })
     this.flkG = new THREE.IcosahedronGeometry(0.02, 0); this.pieceG = new THREE.DodecahedronGeometry(0.045, 0)
@@ -198,6 +198,8 @@ export class LabScene {
 
   // Shishani tanlash yoki tanlovni bekor qilish (teginish rejimi).
   select(b) { this.sel = this.sel === b ? null : b; this.onHint?.({ selected: this.sel?.id || null }) }
+  // Javondan tanlangan shisha: almashtirmaydi, faqat tanlaydi.
+  selectId(id) { this.sel = this.bottles.find((b) => b.id === id) || null; this.onHint?.({ selected: this.sel?.id || null }); return Boolean(this.sel) }
 
   ripple(x, y, z) {
     const r = gl(new THREE.Mesh(this.ringG, new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.85, side: THREE.DoubleSide, depthWrite: false })), 4)

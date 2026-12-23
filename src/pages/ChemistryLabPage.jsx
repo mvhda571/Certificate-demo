@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { HiBeaker, HiCamera, HiFire, HiRefresh, HiSparkles } from 'react-icons/hi'
+import { Link } from 'react-router-dom'
+import { HiArrowLeft, HiArrowsExpand, HiBeaker, HiCamera, HiCollection, HiFire, HiRefresh, HiSparkles, HiX } from 'react-icons/hi'
 import { evalCond, mistakeText, replay } from '../lab/engine'
 import { LabScene } from '../lab/LabScene'
 import { fetchJson } from '../utils/fetchJson'
@@ -8,10 +9,20 @@ import '../lab/lab.css'
 
 const FREE = 'free'
 const newClientId = () => `lab-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
+const fullEl = () => document.fullscreenElement || document.webkitFullscreenElement || null
 const fmt = (x) => (Math.abs(x - Math.round(x)) < 0.05 ? String(Math.round(x)) : x.toFixed(1))
 
 function Stars({ n, size = 'text-base' }) {
   return <span className={`${size} tracking-wider`} aria-label={`${n}/3`}><span className="text-amber-400">{'★'.repeat(n)}</span><span className="text-slate-300 dark:text-slate-600">{'★'.repeat(3 - n)}</span></span>
+}
+
+function ReagentChip({ r, onTable, picked, onPick }) {
+  const { t } = useTranslation()
+  return <button type="button" onClick={onPick} aria-pressed={picked}
+    className={`flex min-h-11 items-center gap-2 rounded-xl border px-3 py-2 text-left text-sm font-semibold transition ${picked ? 'border-emerald-500 bg-emerald-50 text-emerald-700 ring-2 ring-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-200' : onTable ? 'border-emerald-300 dark:border-emerald-700' : 'border-slate-200 hover:border-emerald-300 dark:border-slate-700'}`}>
+    <span className="h-3 w-3 shrink-0 rounded-full" style={{ background: r.band }} />{r.f}<span className="hidden font-normal text-slate-500 sm:inline">{r.n}</span>
+    {onTable && <span className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">{picked ? t('lab.picked') : t('lab.onTable')}</span>}
+  </button>
 }
 
 export function ChemistryLabPage() {
@@ -31,6 +42,11 @@ export function ChemistryLabPage() {
   const [toast, setToast] = useState(null)
   const [snap, setSnap] = useState(null)
   const [heating, setHeating] = useState(false)
+  const [drawer, setDrawer] = useState(false)
+  const [selected, setSelected] = useState(null)
+  const [full, setFull] = useState(false)
+  const [canFull] = useState(() => typeof document !== 'undefined' && Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled))
+  const rootRef = useRef(null)
   const canvasRef = useRef(null)
   const stageRef = useRef(null)
   const labelsRef = useRef(null)
@@ -114,7 +130,7 @@ export function ChemistryLabPage() {
         if (g.step >= experiment.steps.length) finish(experiment)
       }
     },
-    onHint(h) { if ('heating' in h) setHeating(h.heating) },
+    onHint(h) { if ('heating' in h) setHeating(h.heating); if ('selected' in h) setSelected(h.selected) },
   } })
 
   // 3D sahna bir marta yaratiladi.
@@ -139,7 +155,7 @@ export function ChemistryLabPage() {
     const scene = sceneRef.current
     if (!scene || !active) return
     game.current = { actions: [], mistakes: [], seen: new Set(), step: 0, done: false, startedAt: Date.now(), clientId: newClientId() }
-    setStep(0); setDone(null); setLog([]); setToast(null); setHeating(false); setSnap(null)
+    setStep(0); setDone(null); setLog([]); setToast(null); setHeating(false); setSnap(null); setSelected(null)
     scene.load({ vessel: active.vessel, reagents: experiment ? experiment.reagents : freeReagents })
   }, [active, experiment, freeReagents])
 
@@ -153,10 +169,28 @@ export function ChemistryLabPage() {
   }, [experiment, guide, done, step])
 
   const addFreeReagent = (id) => {
-    const next = freeReagents.includes(id) ? freeReagents : [...freeReagents, id].slice(-4)
-    setFreeReagents(next)
-    sceneRef.current?.setReagents(next)
+    if (!freeReagents.includes(id)) {
+      const next = [...freeReagents, id].slice(-4)
+      setFreeReagents(next)
+      sceneRef.current?.setReagents(next)
+    }
+    sceneRef.current?.selectId(id)
   }
+
+  // To'liq ekran: sahna, tugmalar va moddalar paneli birga kattalashadi; Esc bilan ham chiqiladi.
+  useEffect(() => {
+    const sync = () => { setFull(Boolean(fullEl()) && fullEl() === rootRef.current); requestAnimationFrame(() => sceneRef.current?.fly()) }
+    document.addEventListener('fullscreenchange', sync)
+    document.addEventListener('webkitfullscreenchange', sync)
+    return () => { document.removeEventListener('fullscreenchange', sync); document.removeEventListener('webkitfullscreenchange', sync) }
+  }, [])
+  const toggleFull = () => {
+    const el = rootRef.current
+    if (!el) return
+    if (fullEl()) (document.exitFullscreen || document.webkitExitFullscreen)?.call(document)
+    else (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el)?.catch?.(() => note(t('lab.fullError')))
+  }
+  const pickMode = (id) => { setMode(id); setDrawer(id === FREE) }
 
   const hold = (on) => { if (on && !sceneRef.current?.setPour(true)) note(t('lab.pickFirst')); if (!on) sceneRef.current?.setPour(false) }
   const tableReagents = experiment ? experiment.reagents : freeReagents
@@ -169,52 +203,54 @@ export function ChemistryLabPage() {
   }
 
   return <div className="space-y-5 sm:space-y-6">
-    <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,.14),transparent_40%)]">
+    <Link to="/subjects/kimyo" className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft /> {t('lab.backToChem')}</Link>
+    <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.14),transparent_40%)]">
       <p className="eyebrow">{t('lab.eyebrow')}</p>
       <h1 className="page-title">{t('lab.title')}</h1>
       <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('lab.subtitle')}</p>
     </section>
 
     <section aria-label={t('lab.pick')} className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-      <button type="button" onClick={() => setMode(FREE)} aria-pressed={mode === FREE}
-        className={`card-panel flex min-h-[72px] items-center gap-3 p-4 text-left transition ${mode === FREE ? 'border-blue-500 ring-2 ring-blue-500/30' : 'hover:border-blue-300'}`}>
-        <span className="icon-box bg-gradient-to-br from-pink-500 to-blue-600 text-white"><HiSparkles className="h-6 w-6" /></span>
+      <button type="button" onClick={() => pickMode(FREE)} aria-pressed={mode === FREE}
+        className={`card-panel flex min-h-[72px] items-center gap-3 p-4 text-left transition ${mode === FREE ? 'border-emerald-500 ring-2 ring-emerald-500/30' : 'hover:border-emerald-300'}`}>
+        <span className="icon-box bg-gradient-to-br from-emerald-500 to-teal-600 text-white"><HiSparkles className="h-6 w-6" /></span>
         <span className="min-w-0"><b className="block leading-tight">{t('lab.freeTitle')}</b><small className="block text-xs text-slate-500 dark:text-slate-400">{t('lab.freeShort', { n: catalog ? Object.keys(catalog.reagents).length : 0 })}</small></span>
       </button>
-      {experiments.map((e) => <button key={e.id} type="button" onClick={() => setMode(e.id)} aria-pressed={mode === e.id}
-        className={`card-panel flex min-h-[72px] items-center gap-3 p-4 text-left transition ${mode === e.id ? 'border-blue-500 ring-2 ring-blue-500/30' : 'hover:border-blue-300'}`}>
-        <span className="icon-box bg-gradient-to-br from-sky-500 to-indigo-600 text-white"><HiBeaker className="h-6 w-6" /></span>
+      {experiments.map((e) => <button key={e.id} type="button" onClick={() => pickMode(e.id)} aria-pressed={mode === e.id}
+        className={`card-panel flex min-h-[72px] items-center gap-3 p-4 text-left transition ${mode === e.id ? 'border-emerald-500 ring-2 ring-emerald-500/30' : 'hover:border-emerald-300'}`}>
+        <span className="icon-box bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10"><HiBeaker className="h-6 w-6" /></span>
         <span className="min-w-0 flex-1"><b className="block leading-tight">{e.title}</b><small className="block truncate text-xs text-slate-500 dark:text-slate-400">{t('lab.gradeTopic', { grade: e.grade, topic: e.topic })}</small></span>
         <Stars n={results[e.id]?.bestStars || 0} size="text-sm" />
       </button>)}
     </section>
 
+    <div ref={rootRef} className={`lab-root ${full ? 'is-full' : ''}`}>
     <section ref={stageRef} className="lab-stage shadow-[0_8px_30px_rgba(15,23,42,.08)]" aria-label={t('lab.stage')}>
       <canvas ref={canvasRef} />
       <div ref={labelsRef} className="lab-labels" />
       {(!catalog || sceneError) && <div className="lab-overlay absolute inset-0 grid place-items-center p-6 text-center text-sm font-bold text-slate-500">{sceneError || t('lab.loading')}</div>}
       {catalog && active && <div className="lab-overlay absolute left-3 right-3 top-3 max-w-md rounded-2xl border border-slate-200 bg-white/95 px-4 py-3 shadow-lg dark:border-slate-700 dark:bg-slate-900/95">
         {done ? <>
-          <p className="text-sm font-black text-pink-600">{t('lab.finished')}</p>
+          <p className="text-sm font-black text-emerald-600">{t('lab.finished')}</p>
           <Stars n={done.stars} size="text-2xl" />
           <p className="mt-1 text-sm font-bold">{done.completed ? experiment?.result : t('lab.notComplete')} {done.mistakes?.length ? t('lab.mistakesN', { n: done.mistakes.length }) : done.completed ? t('lab.perfect') : ''}</p>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{done.saving ? t('lab.saving') : done.saved ? `${t('lab.saved')}${done.xpAwarded ? ` · +${done.xpAwarded} XP` : ''}` : t('lab.notSaved')}</p>
           <button type="button" className="btn-primary mt-2 py-2" onClick={start}>{t('lab.again')}</button>
         </> : experiment && guide ? <>
-          <div className="flex items-center gap-2 text-sm font-black text-pink-600">
+          <div className="flex items-center gap-2 text-sm font-black text-emerald-600">
             <span>{t('lab.task', { current: Math.min(step + 1, experiment.steps.length), total: experiment.steps.length })}</span>
-            <span className="flex gap-1">{experiment.steps.map((s, k) => <i key={s.t} className={`h-2.5 w-2.5 rounded-full ${k < step ? 'bg-blue-500' : k === step ? 'bg-pink-500' : 'bg-slate-200 dark:bg-slate-700'}`} />)}</span>
+            <span className="flex gap-1">{experiment.steps.map((s, k) => <i key={s.t} className={`h-2.5 w-2.5 rounded-full ${k < step ? 'bg-emerald-300' : k === step ? 'bg-emerald-600 ring-2 ring-emerald-200' : 'bg-slate-200 dark:bg-slate-700'}`} />)}</span>
           </div>
           <p className="mt-1 text-[15px] font-bold leading-snug">{experiment.steps[step]?.t}</p>
         </> : <>
-          <p className="text-sm font-black text-pink-600">{experiment ? t('lab.guideOff') : t('lab.freeTitle')}</p>
+          <p className="text-sm font-black text-emerald-600">{experiment ? t('lab.guideOff') : t('lab.freeTitle')}</p>
           <p className="mt-1 text-[15px] font-bold leading-snug">{t('lab.freeText')}</p>
         </>}
       </div>}
-      <div role="status" aria-live="polite" className={`lab-overlay lab-toast absolute bottom-3 left-3 right-3 mx-auto max-w-lg rounded-2xl px-4 py-3 text-sm font-bold text-white shadow-lg ${toast ? 'opacity-100' : 'translate-y-2 opacity-0'} ${toast?.type === 'bad' ? 'bg-pink-600' : toast?.type === 'ok' ? 'bg-emerald-600' : 'bg-blue-600'}`}>{toast?.text}</div>
+      <div role="status" aria-live="polite" className={`lab-overlay lab-toast absolute bottom-3 left-3 right-3 mx-auto max-w-lg rounded-2xl px-4 py-3 text-sm font-bold text-white shadow-lg ${toast ? 'opacity-100' : 'translate-y-2 opacity-0'} ${toast?.type === 'bad' ? 'bg-rose-600' : toast?.type === 'ok' ? 'bg-emerald-600' : 'bg-slate-800'}`}>{toast?.text}</div>
     </section>
 
-    <section className="card-panel flex flex-wrap gap-2 p-3">
+    <section className="lab-controls card-panel flex flex-wrap gap-2 p-3">
       <button type="button" className="btn-primary lab-hold min-h-11" onPointerDown={() => hold(true)} onPointerUp={() => hold(false)} onPointerLeave={() => hold(false)} onPointerCancel={() => hold(false)}
         onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (!sceneRef.current?.pourOnce()) note(t('lab.pickFirst')) } }} onContextMenu={(e) => e.preventDefault()}>{t('lab.pour')}</button>
       <button type="button" className="btn-secondary lab-hold min-h-11" onPointerDown={() => sceneRef.current?.setStir(true)} onPointerUp={() => sceneRef.current?.setStir(false)} onPointerLeave={() => sceneRef.current?.setStir(false)} onPointerCancel={() => sceneRef.current?.setStir(false)}
@@ -223,35 +259,40 @@ export function ChemistryLabPage() {
       <button type="button" className="btn-secondary min-h-11" onClick={start}><HiRefresh />{mode === FREE ? t('lab.clean') : t('lab.restart')}</button>
       {experiment && <button type="button" aria-pressed={guide} className={`${guide ? 'btn-primary' : 'btn-secondary'} min-h-11`} onClick={() => setGuide((g) => !g)}>{t('lab.guide')}</button>}
       <button type="button" className="btn-secondary min-h-11" onClick={() => sceneRef.current?.fly()}><HiCamera />{t('lab.camera')}</button>
+      <button type="button" aria-expanded={drawer} aria-controls="lab-drawer" className={`${drawer ? 'btn-primary' : 'btn-secondary'} min-h-11`} onClick={() => setDrawer(true)}><HiCollection />{t('lab.materials')}</button>
+      {canFull && <button type="button" aria-pressed={full} className="btn-secondary min-h-11 sm:ml-auto" onClick={toggleFull}>{full ? <HiX /> : <HiArrowsExpand />}{full ? t('lab.exitFullscreen') : t('lab.fullscreen')}</button>}
     </section>
 
-    {mode === FREE && catalog && <section className="card-panel space-y-4 p-5">
-      <div>
-        <h2 className="text-lg font-bold">{t('lab.vessel')}</h2>
-        <div className="mt-2 flex flex-wrap gap-2">{Object.entries(catalog.vessels).map(([id, v]) => <button key={id} type="button" aria-pressed={freeVessel === id} onClick={() => setFreeVessel(id)}
-          className={`${freeVessel === id ? 'btn-primary' : 'btn-secondary'} min-h-11 py-2`}>{v.name} · {t('lab.capacity', { n: v.cap })}</button>)}</div>
+    {catalog && active && drawer && <section id="lab-drawer" className="lab-drawer card-panel p-4 sm:p-5" aria-label={t('lab.materials')}>
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <h2 className="text-lg font-bold">{t('lab.materials')}</h2>
+          <p className="text-sm text-slate-500 dark:text-slate-400">{mode === FREE ? t('lab.shelfHint') : t('lab.drawerGuided')}</p>
+        </div>
+        <button type="button" className="btn-secondary shrink-0 py-2" onClick={() => setDrawer(false)}><HiX />{t('lab.hideMaterials')}</button>
       </div>
-      <div>
-        <h2 className="text-lg font-bold">{t('lab.shelf')}</h2>
-        <p className="text-sm text-slate-500 dark:text-slate-400">{t('lab.shelfHint')}</p>
+      {mode === FREE ? <>
+        <div className="mt-3 flex flex-wrap gap-2">{Object.entries(catalog.vessels).map(([id, v]) => <button key={id} type="button" aria-pressed={freeVessel === id} onClick={() => setFreeVessel(id)}
+          className={`${freeVessel === id ? 'btn-primary' : 'btn-secondary'} min-h-11 py-2`}>{v.name} · {t('lab.capacity', { n: v.cap })}</button>)}</div>
         {Object.entries(catalog.categories).map(([cat, name]) => <div key={cat} className="mt-3">
           <p className="text-xs font-bold uppercase text-slate-400">{name}</p>
-          <div className="mt-1 flex flex-wrap gap-2">{Object.entries(catalog.reagents).filter(([, r]) => r.cat === cat).map(([id, r]) => <button key={id} type="button" onClick={() => addFreeReagent(id)} aria-pressed={freeReagents.includes(id)}
-            className={`flex min-h-11 items-center gap-2 rounded-xl border px-3 py-2 text-left text-sm font-semibold transition ${freeReagents.includes(id) ? 'border-blue-500 bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-200' : 'border-slate-200 hover:border-blue-300 dark:border-slate-700'}`}>
-            <span className="h-3 w-3 shrink-0 rounded-full" style={{ background: r.band }} />{r.f}<span className="hidden font-normal text-slate-500 sm:inline">{r.n}</span>
-          </button>)}</div>
+          <div className="mt-1 flex flex-wrap gap-2">{Object.entries(catalog.reagents).filter(([, r]) => r.cat === cat).map(([id, r]) => <ReagentChip key={id} r={r} onTable={freeReagents.includes(id)} picked={selected === id} onPick={() => addFreeReagent(id)} />)}</div>
         </div>)}
-      </div>
+      </> : <>
+        <div className="mt-3 flex flex-wrap gap-2">{experiment.reagents.map((id) => <ReagentChip key={id} r={catalog.reagents[id]} onTable picked={selected === id} onPick={() => sceneRef.current?.selectId(id)} />)}</div>
+        <button type="button" className="mt-3 text-sm font-bold text-emerald-600 dark:text-emerald-400" onClick={() => pickMode(FREE)}>{t('lab.toFree')}</button>
+      </>}
     </section>}
+    </div>
 
     {catalog && active && <section className="grid gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
       <div className="card-panel p-5 sm:p-6">
         <h2 className="text-2xl font-bold">{experiment ? experiment.title : t('lab.freeTitle')}</h2>
-        {experiment && <p className="mt-2 text-xl font-black text-blue-600 dark:text-blue-400">{experiment.eq}</p>}
+        {experiment && <p className="mt-2 text-xl font-black text-emerald-600 dark:text-emerald-400">{experiment.eq}</p>}
         <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{experiment ? experiment.why : t('lab.freeAbout')}</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {tableReagents.map((id) => <span key={id} className="pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">{catalog.reagents[id].f}: {fmt(snap?.st.added[id] || 0)} {t('lab.portions')}</span>)}
-          <span className="pill bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-200">{t('lab.volume', { vol: fmt(snap?.st.vol || 0), cap: catalog.vessels[active.vessel].cap })}</span>
+          <span className="pill bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-200">{t('lab.volume', { vol: fmt(snap?.st.vol || 0), cap: catalog.vessels[active.vessel].cap })}</span>
         </div>
         <div className="mt-5">
           <div className="relative h-4 rounded-full bg-[linear-gradient(90deg,#e5322d,#f39a1f,#f2d21b,#3fb34f,#1e88c7,#3b47b8,#7b2fa8)]">
@@ -268,7 +309,7 @@ export function ChemistryLabPage() {
       <div className="card-panel p-5 sm:p-6">
         <h2 className="text-lg font-bold">{t('lab.log')}</h2>
         <ul className="mt-3 space-y-2">
-          {log.length ? log.map((item) => <li key={item.id} className={`border-l-4 py-1.5 pl-3 text-sm font-semibold ${item.type === 'bad' ? 'border-pink-500' : item.type === 'ok' ? 'border-emerald-500' : item.type === 'step' ? 'border-blue-500' : 'border-slate-200 dark:border-slate-700'}`}>{item.text}</li>)
+          {log.length ? log.map((item) => <li key={item.id} className={`border-l-4 py-1.5 pl-3 text-sm font-semibold ${item.type === 'bad' ? 'border-rose-500' : item.type === 'ok' ? 'border-emerald-500' : item.type === 'step' ? 'border-teal-400' : 'border-slate-200 dark:border-slate-700'}`}>{item.text}</li>)
             : <li className="text-sm text-slate-500">{t('lab.logEmpty')}</li>}
         </ul>
       </div>

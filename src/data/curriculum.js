@@ -6,7 +6,7 @@ export const subjects = [
   { id: 'tarix', title: 'Tarix', short: '6-11-sinf O‘zbekiston va jahon tarixi', active: true, color: 'from-orange-600 to-rose-700', pdfs: [] },
   { id: 'fizika', title: 'Fizika', short: 'Mexanika, elektr, optika, atom va yadro fizikasi', active: true, color: 'from-sky-500 to-indigo-600', pdfs: [] },
   { id: 'biologiya', title: 'Biologiya', short: 'O‘simliklar, hayvonlar, odam, genetika va ekologiya', active: true, color: 'from-emerald-500 to-lime-600', pdfs: [] },
-  { id: 'kimyo', title: 'Kimyo', short: '3D laboratoriya: 12 ta tajriba va erkin aralashtirish', active: true, color: 'from-pink-500 to-blue-600', pdfs: [], lab: true },
+  { id: 'kimyo', title: 'Kimyo', short: 'Laboratoriya: 12 ta tajriba va erkin aralashtirish', active: true, color: 'from-emerald-500 to-teal-600', pdfs: [], lab: true },
 ]
 
 const common = {
