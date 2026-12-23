@@ -27,7 +27,7 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [x] 4.1 AI Tutor: imtihon faktlari tekshirilgan bazadan, bilmasa "bilmayman"
 - [x] 4.2 AI Tutor kunlik limiti DB'da; "Limit vaqtinchalik xotirada" xabari olib tashlandi
 - [x] 4.3 XP faqat to'g'ri javobga; XP/dars/test/streak bitta manbadan
-- [ ] 4.4 Reytingda ism-familiya o'rniga standart taxallus
+- [x] 4.4 Reytingda ism-familiya o'rniga standart taxallus
 - [ ] 4.5 Buzilgan konspektlarni topish va tuzatish (5-sinf tarix 1-darsdan)
 - [ ] 4.6 "Tez orada" fanlar yashirin, "Barcha fanlar" va'dasi realga mos; A+..C va B1..C1 ajratilgan
 - [ ] 4.7 Darslik PDF'lari login'siz ochilmaydi; ro'yxat egasiga
@@ -51,3 +51,4 @@ Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda rea
 - **4.1:** AI Tutor system prompt'iga «VERIFIED EXAM FACTS» bloki (`server/content/examFormats.mjs` — mock bilan bitta manba) va qoida: imtihon faktlari (narx, sana, chegara ball, tur bo'yicha taqsimot) faqat shu blokdan yoki ochilgan veb-sahifadan; yo'q bo'lsa birinchi gapda «Bilmayman» + uzbmb.uz. Internet ishlamaganda «o'z bilimingdan javob ber» ko'rsatmasi olib tashlandi. Haqiqiy Groq javobi sinalmadi (kalit kerak) — faqat prompt testi.
 - **4.2:** kunlik limit Postgres'da (`app_ai_usage`, migratsiya `db/migrations/019-ai-usage.sql`); atomik band qilish; «Limit vaqtinchalik xotirada» xabari va admin'dagi «xotirada» yozuvi olib tashlandi; `@upstash/redis` bog'liqligi o'chirildi. DB ishlamasa limit «yopiq» ishlaydi (503).
 - **4.3:** XP faqat to'g'ri javobga: sayt testlari (server sessiyasi) va Telegram kunlik testi bitta `XP_PER_CORRECT = 10` (`server/platform/leaderboard.mjs`; bot avval 20 berardi); dars yakunlash 0 XP (progress va streak uchun yoziladi); brauzer test XP'sini da'vo qila olmaydi. Manba: XP/streak — `app_users`, darslar — `app_xp_events`, testlar — `app_test_attempts` (profil, natijalar, reyting, admin shu ma'lumotdan). «O'qib XP to'plang» kabi matnlar tuzatildi. Telegram bot ham `needs_review` savollarni bermaydi (admin tasdiqlagani botda qayta ko'rinmaydi — bot DB qarorlarini o'qimaydi).
+- **4.4:** saytdagi jonli reyting va Telegram «🏆 Reyting» endi `O‘quvchi-XXXXX` taxallusini ko'rsatadi (id md5'idan, doimiy), Google rasmi ham ko'rsatilmaydi. O'quvchi o'zini «Bu siz» belgisi bilan taniydi. Admin panel va adminga keladigan xabarlarda ism qoladi (yopiq).

@@ -1,4 +1,9 @@
+import { createHash } from 'node:crypto';
 import rewardCatalog from './rewardCatalog.json' with { type: 'json' };
+
+// Ochiq reytingda haqiqiy ism va rasm o'rniga standart taxallus. SQL va JS varianti bir xil natija beradi.
+export const PUBLIC_NICKNAME_SQL = `'O‘quvchi-' || upper(substr(md5(id::text), 1, 5))`;
+export const publicNickname = (id) => `O‘quvchi-${createHash('md5').update(String(id)).digest('hex').slice(0, 5).toUpperCase()}`;
 
 const DAILY_XP_LIMIT = 3000;
 // Testlardan bir kunda olinadigan XP chegarasi (Toshkent kuni).

@@ -1,4 +1,5 @@
 import { createRealtime, rawSql } from '@neon/realtime/server';
+import { PUBLIC_NICKNAME_SQL } from './leaderboard.mjs';
 
 let realtime;
 
@@ -44,7 +45,7 @@ export function sealProfileQuery(userId) {
 
 export function sealLeaderboardQuery() {
   const query = rawSql(
-    `SELECT id, display_name AS name, photo_url AS "photoURL", xp,
+    `SELECT id, ${PUBLIC_NICKNAME_SQL} AS name, NULL AS "photoURL", xp,
       streak, last_study_date AS "lastStudyDate"
     FROM app_users
     WHERE status = 'active' AND role = 'student'
