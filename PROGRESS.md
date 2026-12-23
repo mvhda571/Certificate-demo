@@ -31,7 +31,7 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [x] 4.5 Buzilgan konspektlarni topish va tuzatish (5-sinf tarix 1-darsdan)
 - [x] 4.6 "Tez orada" fanlar yashirin, "Barcha fanlar" va'dasi realga mos; A+..C va B1..C1 ajratilgan
 - [x] 4.7 Darslik PDF'lari login'siz ochilmaydi; ro'yxat egasiga
-- [ ] 4.8 Oferta, maxfiylik, pul qaytarish — "Qoralama, yurist tekshiruvi kerak"
+- [!] 4.8 Oferta, maxfiylik, pul qaytarish — "Qoralama, yurist tekshiruvi kerak"
 - [ ] 4.9 Analitika va xatolik monitoringi
 - [ ] 4.10 Yakuniy qayta tekshiruv: test, build, brauzer; API'da javob yo'qligini real so'rov bilan isbotlash
 
@@ -83,3 +83,4 @@ Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda rea
   - `tarix-7.pdf` — 1.2 MB
   - `tarix-8.pdf` — 45.4 MB
   - `tarix-9.pdf` — 6.2 MB
+- **4.8 — TO'SIQ:** Oferta, maxfiylik siyosati va pulni qaytarish sahifalari loyihada umuman yo'q: `src/App.jsx` route'larida, landing footer'ida, locale matnlarida, `public/` HTML'larida va git tarixida (`git log --all`) topilmadi; jonli sayt bosh sahifasida ham havola yo'q. «Qoralama» deb belgilaydigan sahifa yo'q. Huquqiy matnni (yuridik shaxs, STIR, narx, qaytarish muddati) o'zim yozsam to'qima bo'ladi — yozilmadi. Kerak: yurist tayyorlagan matn → keyin `/oferta`, `/maxfiylik`, `/qaytarish` sahifalari «Qoralama, yurist tekshiruvi kerak» belgisi bilan qo'shiladi. Eslatma: Payme/Click odatda ommaviy oferta havolasini talab qiladi.
