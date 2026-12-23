@@ -10,7 +10,7 @@ const gatedCourses = new Set(rewardCatalog.gated || []);
 export const isGatedCourse = (subjectId) => gatedCourses.has(subjectId);
 
 let tableReady = null;
-function ensureTable(sql) {
+export function ensureTable(sql) {
   tableReady ??= (async () => {
     await sql`
       CREATE TABLE IF NOT EXISTS app_test_attempts (

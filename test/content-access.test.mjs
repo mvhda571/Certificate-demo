@@ -14,7 +14,8 @@ const student = (overrides = {}) => ({ id: 'student-1', role: 'student', status:
 const expired = student({ trial_started_at: new Date(Date.now() - 30 * DAY).toISOString(), premium_until: null });
 
 // Test sessiyalari uchun xotiradagi soxta baza: faqat kontent API ishlatadigan so'rovlar.
-function mockSql(user, { clockOffsetSeconds = 0 } = {}) {
+function mockSql(user, { clockOffsetSeconds = 0, failAttemptInserts = 0 } = {}) {
+  let failuresLeft = failAttemptInserts;
   const sessions = new Map();
   const attempts = [];
   const sql = async (strings, ...values) => {
@@ -36,6 +37,11 @@ function mockSql(user, { clockOffsetSeconds = 0 } = {}) {
       if (!row || row.user_id !== userId) return [];
       return [{ ...row, expired: Date.now() + clockOffsetSeconds * 1000 > row.deadline + grace * 1000 }];
     }
+    if (query.includes('UPDATE app_test_sessions SET submitted_at = NULL')) {
+      const row = sessions.get(values[0]);
+      if (row && !row.result) row.submitted_at = null;
+      return [];
+    }
     if (query.includes('UPDATE app_test_sessions SET submitted_at')) {
       const row = sessions.get(values[0]);
       if (!row || row.submitted_at) return [];
@@ -48,7 +54,7 @@ function mockSql(user, { clockOffsetSeconds = 0 } = {}) {
       const [userId, testId, kind] = values;
       return [{ best: attempts.filter((a) => a.userId === userId && a.testId === testId && a.kind === kind).reduce((m, a) => Math.max(m, a.score), 0) }];
     }
-    if (query.includes('INSERT INTO app_test_attempts')) { attempts.push({ userId: values[0], testId: values[2], kind: values[3], score: values[6] }); return []; }
+    if (query.includes('INSERT INTO app_test_attempts')) { if (failuresLeft-- > 0) throw new Error('db hiccup'); attempts.push({ userId: values[0], testId: values[2], kind: values[3], score: values[6] }); return []; }
     if (query.includes('INSERT INTO app_xp_events')) {
       const xp = values.find((v) => typeof v === 'number');
       return [{ xp: 100, streak: 1, last_study_date: null, awarded: xp }];
@@ -130,6 +136,19 @@ test('server grades, returns explanations only after submit, XP only for correct
   const res2 = await (await handleContentRequest(post('/api/tests/submit', { sessionId: second.sessionId, answers: {} }), sql)).json();
   assert.equal(res2.earned, 0);
   assert.equal(res2.xpAwarded, 0);
+});
+
+test('a submit that fails midway can be retried and the result is not lost', async () => {
+  const sql = mockSql(student(), { failAttemptInserts: 1 });
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', variant }), sql)).json();
+  const stored = sql.sessions.get(started.sessionId).questions;
+  const answers = Object.fromEntries(stored.map((q, i) => [String(i), q.answer]));
+  const failed = await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql);
+  assert.equal(failed.status, 500);
+  assert.equal(sql.sessions.get(started.sessionId).submitted_at, null);
+  const retried = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql)).json();
+  assert.equal(retried.alreadySubmitted, undefined);
+  assert.equal(retried.earned, stored.length);
 });
 
 test('answers after the server deadline (+grace) are ignored', async () => {

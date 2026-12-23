@@ -6,7 +6,7 @@ import { buildQuestionSet } from '../../src/utils/quizGenerator.js';
 import { generateExam } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
 import { mockVariantQuestions, isVisible, MOCK_FORMATS } from '../content/questionBank.mjs';
-import { insertAttempt, isGatedCourse, PASS_PERCENT } from './attempts.mjs';
+import { ensureTable as ensureAttemptsTable, insertAttempt, isGatedCourse, PASS_PERCENT } from './attempts.mjs';
 import { awardXp, XP_PER_CORRECT } from './leaderboard.mjs';
 
 export { XP_PER_CORRECT };
@@ -171,10 +171,12 @@ export async function startSession(sql, user, body) {
 }
 
 // Avvalgi eng yaxshi natijadan oshgan to'g'ri javoblar uchungina XP: bir testni qayta-qayta ishlab XP yig'ib bo'lmaydi.
-async function previousBest(sql, userId, testId, kind, topicId) {
+async function previousBest(sql, userId, testId, kind, topicId, sessionId) {
+  await ensureAttemptsTable(sql);
   const [row] = await sql`
     SELECT COALESCE(max(score), 0)::int AS best FROM app_test_attempts
     WHERE user_id = ${userId} AND test_id = ${testId} AND kind = ${kind} AND topic_id IS NOT DISTINCT FROM ${topicId} AND source = 'server'
+      AND client_id <> ${sessionId}
   `;
   return row?.best || 0;
 }
@@ -187,46 +189,58 @@ export async function submitSession(sql, user, body) {
     FROM app_test_sessions WHERE id = ${body.sessionId} AND user_id = ${user.id}
   `;
   if (!session) throw new TestError(404, 'not_found');
-  if (session.submitted_at) return { ...session.result, alreadySubmitted: true };
+  if (session.submitted_at && session.result) return { ...session.result, alreadySubmitted: true };
   // Bir vaqtda kelgan ikki so'rovdan faqat bittasi baholaydi.
-  const [claimed] = await sql`UPDATE app_test_sessions SET submitted_at = now() WHERE id = ${session.id} AND submitted_at IS NULL RETURNING id`;
+  // Natijasiz qolib ketgan da'vo (funksiya yarim yo'lda o'chgan) 60 soniyadan keyin qayta olinadi.
+  const [claimed] = await sql`
+    UPDATE app_test_sessions SET submitted_at = now()
+    WHERE id = ${session.id} AND (submitted_at IS NULL OR (result IS NULL AND submitted_at < now() - interval '60 seconds'))
+    RETURNING id
+  `;
   if (!claimed) {
     const [again] = await sql`SELECT result FROM app_test_sessions WHERE id = ${session.id}`;
     return { ...(again?.result || {}), alreadySubmitted: true };
   }
-  // Vaqt tugagach (grace'dan keyin) kelgan javoblar hisobga olinmaydi.
-  const graded = gradeSession(session.questions, session.expired ? {} : body.answers);
-  const best = await previousBest(sql, user.id, session.test_id, session.kind, session.topic_id);
-  const newCorrect = Math.max(0, graded.earned - best);
-  await insertAttempt(sql, user.id, {
-    clientId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
-    score: graded.earned, total: graded.max, percent: graded.percent, source: 'server', createdAt: null,
-    answersText: JSON.stringify(graded.details.map((d) => ({ index: d.index, selected: d.selected, correct: d.correct }))),
-    mistakesText: JSON.stringify(graded.details.filter((d) => !d.correct).map((d) => ({ text: d.text, topic: d.topic, options: d.options || null, answer: d.answer, explanation: d.explanation }))),
-  });
-  let reward = { awarded: 0 };
   try {
-    // 0 XP bo'lsa ham test kunlik streak'ga hisoblanadi.
-    reward = newCorrect > 0
-      ? await awardXp(sql, user.id, {
-        type: 'test', eventId: `session:${session.id}`, xp: newCorrect * XP_PER_CORRECT,
-        subjectId: session.test_id, lessonId: session.topic_id, lessonTitle: `${session.title} · ${graded.percent}%`,
-      })
-      : await awardXp(sql, user.id, { type: 'study', xp: 0 });
+    // Vaqt tugagach (grace'dan keyin) kelgan javoblar hisobga olinmaydi.
+    const graded = gradeSession(session.questions, session.expired ? {} : body.answers);
+    const best = await previousBest(sql, user.id, session.test_id, session.kind, session.topic_id, session.id);
+    const newCorrect = Math.max(0, graded.earned - best);
+    await insertAttempt(sql, user.id, {
+      clientId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
+      score: graded.earned, total: graded.max, percent: graded.percent, source: 'server', createdAt: null,
+      answersText: JSON.stringify(graded.details.map((d) => ({ index: d.index, selected: d.selected, correct: d.correct }))),
+      mistakesText: JSON.stringify(graded.details.filter((d) => !d.correct).map((d) => ({ text: d.text, topic: d.topic, options: d.options || null, answer: d.answer, explanation: d.explanation }))),
+    });
+    let reward = { awarded: 0 };
+    try {
+      // 0 XP bo'lsa ham test kunlik streak'ga hisoblanadi.
+      reward = newCorrect > 0
+        ? await awardXp(sql, user.id, {
+          type: 'test', eventId: `session:${session.id}`, xp: newCorrect * XP_PER_CORRECT,
+          subjectId: session.test_id, lessonId: session.topic_id, lessonTitle: `${session.title} · ${graded.percent}%`,
+        })
+        : await awardXp(sql, user.id, { type: 'study', xp: 0 });
+    } catch (error) {
+      if (error?.name !== 'DailyXpLimitError') throw error;
+      reward = { awarded: 0, dailyLimit: true };
+    }
+    // Konspekt mavzusi server baholagan testdan >= 70% bo'lsa yakunlanadi (keyingi mavzu ochiladi).
+    const lessonCompleted = session.kind === 'topic' && graded.percent >= PASS_PERCENT && isGatedCourse(session.test_id);
+    if (lessonCompleted) {
+      await awardXp(sql, user.id, { type: 'lesson', eventId: `lesson:${session.test_id}:${session.topic_id}`, xp: 0, subjectId: session.test_id, lessonId: session.topic_id, lessonTitle: session.title }).catch(() => null);
+    }
+    const result = {
+      lessonCompleted,
+      sessionId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
+      ...graded, timedOut: Boolean(session.expired), xpAwarded: reward.awarded || 0, xp: reward.xp ?? null, streak: reward.streak ?? null, dailyLimit: Boolean(reward.dailyLimit),
+    };
+    await sql`UPDATE app_test_sessions SET result = ${JSON.stringify(result)}::jsonb WHERE id = ${session.id}`;
+    return result;
   } catch (error) {
-    if (error?.name !== 'DailyXpLimitError') throw error;
-    reward = { awarded: 0, dailyLimit: true };
+    // Baholash yarim yo'lda uzilsa, sessiya qayta topshirilishi mumkin bo'lsin (natija yo'qolmasin).
+    // Urinish va XP yozuvlari idempotent (ON CONFLICT DO NOTHING), qayta urinish ikki marta yozmaydi.
+    await sql`UPDATE app_test_sessions SET submitted_at = NULL WHERE id = ${session.id} AND result IS NULL`.catch(() => null);
+    throw error;
   }
-  // Konspekt mavzusi server baholagan testdan >= 70% bo'lsa yakunlanadi (keyingi mavzu ochiladi).
-  const lessonCompleted = session.kind === 'topic' && graded.percent >= PASS_PERCENT && isGatedCourse(session.test_id);
-  if (lessonCompleted) {
-    await awardXp(sql, user.id, { type: 'lesson', eventId: `lesson:${session.test_id}:${session.topic_id}`, xp: 0, subjectId: session.test_id, lessonId: session.topic_id, lessonTitle: session.title }).catch(() => null);
-  }
-  const result = {
-    lessonCompleted,
-    sessionId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
-    ...graded, timedOut: Boolean(session.expired), xpAwarded: reward.awarded || 0, xp: reward.xp ?? null, streak: reward.streak ?? null, dailyLimit: Boolean(reward.dailyLimit),
-  };
-  await sql`UPDATE app_test_sessions SET result = ${JSON.stringify(result)}::jsonb WHERE id = ${session.id}`;
-  return result;
 }
