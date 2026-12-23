@@ -3,13 +3,14 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import { HiArrowLeft as FiArrowLeft, HiArrowRight as FiArrowRight, HiBookOpen as FiBookOpen, HiCheck as FiCheck, HiDownload as FiDownload, HiExternalLink as FiExternalLink, HiDocumentText as FiFileText, HiGlobe as FiGlobe, HiLockClosed as FiLock, HiPlay as FiPlay, HiX as FiX } from 'react-icons/hi'
 import { historyGrades } from '../data/historyCurriculum'
 import { useLearningStore } from '../store/useLearningStore'
-import { attemptSaved, bestTopicPercent, useTestStore } from '../store/useTestStore'
+import { bestTopicPercent, useTestStore } from '../store/useTestStore'
 import { TeacherAdvice } from '../components/TeacherAdvice'
-import { KonspektLesson, ProctoredExam } from '../components/KonspektCourse'
+import { KonspektLesson } from '../components/KonspektCourse'
+import { ServerExam } from '../components/ServerExam'
+import { attemptFromResult } from '../utils/examResult'
 import { findKonspektCourse, historyTracks, localize, TEST_DURATION_SECONDS, TOPIC_TEST_SIZE } from '../data/konspekt'
 import { useKonspektCourse } from '../hooks/useKonspektCourse'
 import { useTranslation } from 'react-i18next'
-import { buildQuestionSet } from '../utils/quizGenerator'
 import { ExamProctorModals, useExamProctor } from '../hooks/useExamProctor'
 import { useLessonView } from '../hooks/useLessonView'
 import { LessonBackButton } from '../components/LessonBackButton'
@@ -99,49 +100,33 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
   const openTopic = (id) => { if (!isUnlocked(id)) return; setActiveId(id); setActiveTest(null); lessonView.openLesson() }
   // Test faqat qamrab olgan barcha mavzular yakunlangach ochiladi.
   const examUnlocked = (exam) => !loading && course.topics.slice(0, exam.lastTopic).every(topic => isDone(topic.id))
-  const toErrorLog = (errors, topic) => errors.map((item, index) => ({ ...item, id: `${subjectKey}-${newAttemptId()}-${index}`, topic, front: item.text, back: item.options[item.answer] }))
 
   const programTitle = t('konspekt.program', { grade, title: trackTitle || konspekt?.title || 'tarix' })
   const topicNotice = activeTopic && i18n.language !== 'uz' && !activeTopic.translated ? t('konspekt.notTranslated') : null
 
-  // Har bir urinishda savollar konspektdan yangidan tuziladi, test esa to'liq ekranga rozilikdan keyin boshlanadi.
+  // Savollar, vaqt va baholash serverda (/api/tests/start, /api/tests/submit); test to'liq ekranga rozilikdan keyin boshlanadi.
   const startTest = (kind) => proctor.askStart(() => {
-    if (kind === 'topic') {
-      setActiveTest({
-        kind, topicId: activeTopic.id, attempt: newAttemptId(),
-        title: t('konspekt.topicTestTitle', { id: activeTopic.id, title: activeTopic.title }), subtitle: programTitle,
-        questions: buildQuestionSet({ topics: [activeTopic], allTopics: course.topics, authored: activeTopic.quiz, size: TOPIC_TEST_SIZE, lang: courseLang }),
-      })
-      return
-    }
-    const exam = course[kind]
-    const covered = course.topics.slice(0, exam.lastTopic)
+    const exam = kind === 'topic' ? null : course[kind]
     setActiveTest({
-      kind, attempt: newAttemptId(), showWeakTopics: true,
-      title: exam.title, subtitle: `${programTitle} · ${exam.scope}`,
-      questions: buildQuestionSet({ topics: covered, allTopics: course.topics, authored: [...exam.questions, ...covered.flatMap(topic => topic.quiz)], size: EXAM_SIZES[kind], lang: courseLang }),
+      kind, attempt: newAttemptId(), topicId: kind === 'topic' ? activeTopic.id : undefined,
+      subtitle: exam ? `${programTitle} · ${exam.scope}` : programTitle,
+      start: { source: 'konspekt', key: subjectKey, part: kind, ...(kind === 'topic' ? { topicId: activeTopic.id } : {}), lang: courseLang },
     })
   })
 
-  const submitTest = (score, percent, errors) => {
+  const submitTest = (result) => {
     void proctor.finishExam()
-    if (activeTest.kind === 'topic') {
-      const topic = course.topics.find(item => item.id === activeTest.topicId)
-      // Har urinish saqlanadi (test XP'si serverda mavzu uchun bir marta); mavzu faqat >= 70% da yakunlanadi.
-      completeTest({ id: newAttemptId(), title: activeTest.title, testId: subjectKey, type: 'topic', topicId: topic.id, score, percent, questions: activeTest.questions, errors: toErrorLog(errors, topic.title) })
-      setActiveTest(current => current && { ...current, percent })
-      if (percent >= PASS_PERCENT && !isDone(topic.id)) void attemptSaved().finally(() => completeLesson(subjectKey, topic.id, topic.title))
-      return
-    }
-    completeTest({ id: newAttemptId(), title: `${programTitle}: ${activeTest.title}`, testId: `${subjectKey}-${activeTest.kind}`, type: activeTest.kind, score, percent, questions: activeTest.questions, errors: toErrorLog(errors, activeTest.title) })
+    const topicTitle = activeTest.kind === 'topic' ? course.topics.find(item => item.id === activeTest.topicId)?.title : result.title
+    completeTest(attemptFromResult(result, { title: activeTest.kind === 'topic' ? result.title : `${programTitle}: ${result.title}` }))
+    setActiveTest(current => current && { ...current, percent: result.percent })
+    if (result.lessonCompleted && !isDone(activeTest.topicId)) completeLesson(subjectKey, activeTest.topicId, topicTitle)
   }
 
-  const testActions = () => {
+  const testActions = (result) => {
     if (activeTest?.kind !== 'topic') return []
     const topicId = activeTest.topicId
     const actions = []
-    if (activeTest.percent === undefined) return actions
-    if (Math.max(activeTest.percent, bestOf(topicId)) < PASS_PERCENT) return [{ label: t('konspekt.redo'), primary: true, onClick: () => { setActiveTest(null); startTest('topic') } }]
+    if (Math.max(result.percent, bestOf(topicId)) < PASS_PERCENT) return [{ label: t('konspekt.redo'), primary: true, onClick: () => { setActiveTest(null); startTest('topic') } }]
     if (topicId === course.midterm.lastTopic) actions.push({ label: t('konspekt.midterm'), onClick: () => { setActiveTest(null); startTest('midterm') } })
     if (topicId === course.topics.length) actions.push({ label: t('konspekt.final'), primary: true, onClick: () => { setActiveTest(null); startTest('final') } })
     else actions.push({ label: t('konspekt.nextTopic'), primary: true, onClick: () => openTopic(topicId + 1) })
@@ -163,7 +148,7 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
       </article>}
     </div>
     <ExamProctorModals proctor={proctor}/>
-    {activeTest && <ProctoredExam key={activeTest.attempt} exam={activeTest} topics={course.topics} durationSeconds={TEST_DURATION_SECONDS} onComplete={submitTest} onClose={() => setActiveTest(null)} onRetry={() => { const kind = activeTest.kind; setActiveTest(null); startTest(kind) }} onOpenTopic={openTopic} actions={testActions()} notice={activeTest.kind === 'topic' && activeTest.percent !== undefined && Math.max(activeTest.percent, bestOf(activeTest.topicId)) < PASS_PERCENT ? t('konspekt.needScore', { percent: activeTest.percent }) : null}/>}
+    {activeTest && <ServerExam key={activeTest.attempt} start={activeTest.start} subtitle={activeTest.subtitle} topics={course.topics} onFinished={submitTest} onClose={() => setActiveTest(null)} onRetry={() => { const kind = activeTest.kind; setActiveTest(null); startTest(kind) }} onOpenTopic={openTopic} actions={testActions}/>}
     {exam &&<Exam {...exam} onClose={() => setExam(null)} onComplete={(score, errors) => completeTest({id:Date.now(), title:exam.title, testId:subjectKey, type:exam.type, topicId:exam.lessonId, score, percent:Math.round(score/exam.questions.length*100), questions:exam.questions, errors:errors.map((item,index)=>({...item,id:`${subjectKey}-${Date.now()}-${index}`,topic:active.title,front:item.text,back:item.options[item.answer]}))})}/>} 
     {viewer && <div className="fixed inset-0 z-[80] flex flex-col bg-slate-950/90 p-3 sm:p-6"><div className="mx-auto flex w-full max-w-6xl items-center justify-between rounded-t-2xl bg-white px-4 py-3 dark:bg-slate-900"><b>{grade}-sinf tarix darsligi</b><div className="flex gap-2"><a href={data.pdf} download className="btn-primary"><FiDownload/> Yuklab olish</a><button onClick={() => setViewer(false)} className="icon-button"><FiX/></button></div></div><PdfFrame title={`${grade}-sinf tarix`} src={data.pdf}/></div>}
   </div>

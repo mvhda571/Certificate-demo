@@ -4,16 +4,11 @@ const DAILY_XP_LIMIT = 3000;
 // Testlardan bir kunda olinadigan XP chegarasi (Toshkent kuni).
 export const DAILY_TEST_XP_LIMIT = 1000;
 const LESSON_ID_PATTERN = /^[a-zA-Z0-9._-]{1,100}$/;
-// Test turlari: mavzu/progress testlari qaysi mavzuga tegishli ekanini `topicId` bilan bildiradi.
-const TEST_KINDS = new Set(['test', 'mock', 'midterm', 'final', 'progress', 'topic']);
-const TOPIC_TEST_KINDS = new Set(['progress', 'topic']);
 
 // Katalog `scripts/build-reward-catalog.mjs` bilan frontend ma'lumotlaridan yaratiladi.
 const catalogLessons = new Map(Object.entries(rewardCatalog.lessons).map(([key, ids]) => [key, new Set(ids)]));
-const catalogTests = new Set(rewardCatalog.tests);
 
 export const isKnownLesson = (subjectId, lessonId) => Boolean(catalogLessons.get(subjectId)?.has(String(lessonId)));
-export const isKnownTest = (testId) => catalogTests.has(testId);
 
 export class DailyXpLimitError extends Error {
   constructor() {
@@ -37,31 +32,15 @@ export function parseXpReward(body) {
     return {
       eventId: `lesson:${subjectId}:${lessonId}`,
       type: 'lesson',
-      xp: 100,
+      // XP faqat to'g'ri javoblar uchun: dars yakunlash progress va streak sifatida yoziladi, XP bermaydi.
+      xp: 0,
       subjectId,
       lessonId,
       lessonTitle: lessonTitle || null,
     };
   }
 
-  if (body.type === 'test') {
-    const testId = String(body.testId ?? '');
-    const kind = String(body.kind || 'test');
-    const topicId = body.topicId === undefined || body.topicId === null || body.topicId === '' ? '' : String(body.topicId);
-    if (!isKnownTest(testId) || !TEST_KINDS.has(kind)) return null;
-    if (TOPIC_TEST_KINDS.has(kind) !== Boolean(topicId)) return null;
-    if (topicId && !isKnownLesson(testId, topicId)) return null;
-    if (!Number.isInteger(body.percent) || body.percent < 0 || body.percent > 100) return null;
-    return {
-      eventId: `test:${testId}:${kind}${topicId ? `:${topicId}` : ''}`,
-      type: 'test',
-      xp: Math.round(body.percent * 10),
-      // Admin "So'nggi faollik"da qaysi kurs va qaysi testni ishlaganini ko'rishi uchun.
-      subjectId: testId,
-      lessonId: topicId || null,
-      lessonTitle: `${String(body.title || '').trim().slice(0, 140) || kind} · ${body.percent}%`,
-    };
-  }
+  // Test XP'si brauzerdan qabul qilinmaydi: uni faqat server test sessiyasi (testSessions.mjs) beradi.
   return null;
 }
 
@@ -117,7 +96,7 @@ export async function awardXp(sql, userId, reward) {
       SELECT id, ${reward.eventId}, ${reward.type}, granted.xp,
         ${reward.subjectId || null}, ${reward.lessonId || null}, ${reward.lessonTitle || null}
       FROM granted
-      WHERE granted.xp > 0
+      WHERE (granted.xp > 0 OR ${reward.type} = 'lesson')
         AND CASE
           WHEN xp_day = (now() AT TIME ZONE 'Asia/Tashkent')::date THEN xp_today
           ELSE 0

@@ -1,10 +1,10 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { z } from 'zod';
-import mockQuestions from '../content/mathMockQuestions.json' with { type: 'json' };
-import { examSubjects } from '../../src/data/examSubjects.js';
 import { hasTranslation, konspektCourses } from '../../src/data/konspekt/index.js';
-import { curricula, generateExam } from '../content/examGenerator.mjs';
+import { curricula } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
+import { listMockVariants, reviewQueue, setAdminDecisions } from '../content/questionBank.mjs';
+import { startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { accessState } from './access.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
@@ -12,9 +12,6 @@ import { findSessionUser } from './session.mjs';
 
 // Pullik kontent (konspektlar, darslar, mashq testlari) faqat shu yerdan, obuna serverda tekshirilgandan keyin beriladi.
 // To'g'ri javob va izoh brauzerga faqat test topshirilgandan keyin, natija bilan birga yuboriladi.
-
-const verified = mockQuestions.filter((q) => !q.isSourceError && Number.isInteger(q.correctOption));
-const variantOf = (q) => q.examId || q.variantId;
 
 function json(status, payload) {
   return new Response(JSON.stringify(payload), {
@@ -66,38 +63,58 @@ async function requireAccess(sql, request) {
   return user;
 }
 
-const publicQuestion = ({ id, question, options, questionImageUrl, questionImageAlt, topic }) => ({ id, question, options, questionImageUrl, questionImageAlt, topic });
-
-export function listVariants() {
-  const variants = new Map();
-  for (const q of verified) {
-    const id = variantOf(q);
-    const entry = variants.get(id) || { id, label: q.examLabel || `Variant ${id}`, count: 0 };
-    entry.count += 1;
-    variants.set(id, entry);
-  }
-  return [...variants.values()];
+// Konspekt kursidan test savollarining javobi va izohi olib tashlanadi: testlar faqat /api/tests/start orqali.
+const stripQuestion = ({ text, topicId }) => ({ text, topicId });
+export function publicCourse(course) {
+  return {
+    ...course,
+    topics: course.topics.map((topic) => ({ ...topic, quiz: topic.quiz.map(stripQuestion) })),
+    midterm: { ...course.midterm, questions: [] },
+    final: { ...course.final, questions: [] },
+  };
 }
 
-export function variantQuestions(variantId) {
-  return verified.filter((q) => variantOf(q) === variantId).map(publicQuestion);
-}
-
-// answers: { [questionId]: optionIndex }. Faqat shu variant savollari hisoblanadi.
-export function gradeVariant(variantId, answers) {
-  const questions = verified.filter((q) => variantOf(q) === variantId);
-  const details = questions.map((q) => {
-    const selectedOption = Number.isInteger(answers[q.id]) ? answers[q.id] : null;
-    return { ...publicQuestion(q), selectedOption, correctOption: q.correctOption, explanation: q.explanation || '', correct: selectedOption === q.correctOption };
-  });
-  const correct = details.filter((d) => d.correct).length;
-  return { variantId, total: questions.length, correct, wrong: questions.length - correct, percent: questions.length ? Math.round((correct / questions.length) * 100) : 0, details };
-}
-
-const submitSchema = z.object({
-  variantId: z.string().min(1).max(40),
-  answers: z.record(z.string().max(80), z.number().int().min(0).max(9)).refine((a) => Object.keys(a).length <= 200),
+const startSchema = z.object({
+  source: z.enum(['konspekt', 'exam', 'mock']),
+  key: z.string().max(80).optional(),
+  part: z.enum(['topic', 'midterm', 'final']).optional(),
+  topicId: z.union([z.string().max(20), z.number().int()]).optional(),
+  lang: z.string().max(5).optional(),
+  subject: z.string().max(40).optional(),
+  variant: z.string().max(40).optional(),
 });
+const answerItem = z.union([z.number().int().min(0).max(20), z.string().max(200), z.null()]);
+const testSubmitSchema = z.object({
+  sessionId: z.string().uuid(),
+  answers: z.record(z.string().regex(/^\d{1,3}$/), z.union([answerItem, z.array(answerItem).max(10)])).refine((a) => Object.keys(a).length <= 200),
+});
+
+let reviewTableReady = null;
+function ensureReviewTable(sql) {
+  reviewTableReady ??= sql`
+    CREATE TABLE IF NOT EXISTS question_reviews (
+      question_id text PRIMARY KEY,
+      status text NOT NULL CHECK (status IN ('approved', 'needs_review', 'rejected')),
+      note text NOT NULL DEFAULT '',
+      reviewer_id text REFERENCES app_users(id) ON DELETE SET NULL,
+      reviewed_at timestamptz NOT NULL DEFAULT now()
+    )
+  `.catch((error) => { reviewTableReady = null; throw error; });
+  return reviewTableReady;
+}
+
+// Admin qarorlari (question_reviews) — 60 soniyalik kesh bilan.
+let decisionsLoadedAt = 0;
+async function loadDecisions(sql) {
+  if (Date.now() - decisionsLoadedAt < 60_000) return;
+  decisionsLoadedAt = Date.now();
+  try {
+    setAdminDecisions(await sql`SELECT question_id, status FROM question_reviews`);
+  } catch {
+    // Jadval hali yaratilmagan bo'lsa audit holati ishlatiladi.
+  }
+}
+
 const reportSchema = z.object({
   source: z.enum(['question', 'tutor']),
   questionId: z.string().trim().min(1).max(120),
@@ -118,11 +135,22 @@ async function handle(request, injectedSql) {
 
   if (path === '/api/tests/mock' && method === 'GET') {
     await requireAccess(sql, request);
-    const variantId = url.searchParams.get('variant');
-    if (!variantId) return json(200, { variants: listVariants() });
-    if (!/^[\w-]{1,40}$/.test(variantId)) throw new HttpError(400, 'invalid_input');
-    const questions = variantQuestions(variantId);
-    return questions.length ? json(200, { variantId, questions }) : json(404, { error: 'not_found' });
+    await loadDecisions(sql);
+    const subject = url.searchParams.get('subject') === 'tarix' ? 'tarix' : 'matematika';
+    return json(200, { subject, variants: listMockVariants(subject) });
+  }
+  if (path === '/api/tests/start' && method === 'POST') {
+    const user = await requireAccess(sql, request);
+    const body = await readBody(request, startSchema);
+    await rateLimit(sql, `start:${user.id}`, 60, 60);
+    await loadDecisions(sql);
+    return json(200, await startSession(sql, user, body));
+  }
+  if (path === '/api/tests/submit' && method === 'POST') {
+    const user = await requireUser(sql, request);
+    const body = await readBody(request, testSubmitSchema);
+    await rateLimit(sql, `submit:${user.id}`, 60, 60);
+    return json(200, await submitSession(sql, user, body));
   }
   if (path.startsWith('/api/content/') && method === 'GET') {
     await requireAccess(sql, request);
@@ -130,25 +158,14 @@ async function handle(request, injectedSql) {
     if (path === '/api/content/konspekt') {
       const entry = Object.values(konspektCourses).find((item) => item.key === param('key'));
       if (!entry) throw new HttpError(404, 'not_found');
-      return json(200, loadCourse(entry, hasTranslation(entry, param('lang')) ? param('lang') : 'uz'));
+      return json(200, publicCourse(loadCourse(entry, hasTranslation(entry, param('lang')) ? param('lang') : 'uz')));
     }
     if (path === '/api/content/curriculum') {
       const grades = Object.hasOwn(curricula, param('subject')) ? curricula[param('subject')] : {};
       if (!Object.hasOwn(grades, param('grade'))) throw new HttpError(404, 'not_found');
       return json(200, grades[param('grade')]);
     }
-    if (path === '/api/content/exam' && examSubjects.some(({ id }) => id === param('subject'))) {
-      return json(200, { questions: generateExam(param('subject')) });
-    }
     throw new HttpError(404, 'not_found');
-  }
-  if (path === '/api/tests/mock/submit' && method === 'POST') {
-    const user = await requireAccess(sql, request);
-    const body = await readBody(request, submitSchema);
-    await rateLimit(sql, `submit:${user.id}`, 30, 60);
-    const result = gradeVariant(body.variantId, body.answers);
-    if (!result.total) throw new HttpError(404, 'not_found');
-    return json(200, result);
   }
   if (path === '/api/reports' && method === 'POST') {
     const user = await requireUser(sql, request);
@@ -175,6 +192,24 @@ async function handle(request, injectedSql) {
     `;
     return json(200, { access: accessState(user), payments });
   }
+  // Savollarni tekshirish navbati: needs_review savollar o'quvchiga ko'rinmaydi, admin tasdiqlagach chiqadi.
+  if (path === '/api/admin/questions' && (method === 'GET' || method === 'PATCH')) {
+    const user = await requireUser(sql, request);
+    if (user.role !== 'admin') throw new HttpError(403, 'forbidden');
+    await ensureReviewTable(sql);
+    if (method === 'PATCH') {
+      const body = await readBody(request, z.object({ id: z.string().min(1).max(160), status: z.enum(['approved', 'needs_review', 'rejected']), note: z.string().max(500).default('') }));
+      await sql`
+        INSERT INTO question_reviews (question_id, status, note, reviewer_id) VALUES (${body.id}, ${body.status}, ${body.note}, ${user.id})
+        ON CONFLICT (question_id) DO UPDATE SET status = EXCLUDED.status, note = EXCLUDED.note, reviewer_id = EXCLUDED.reviewer_id, reviewed_at = now()
+      `;
+      decisionsLoadedAt = 0;
+      return json(200, { ok: true });
+    }
+    decisionsLoadedAt = 0;
+    await loadDecisions(sql);
+    return json(200, { questions: reviewQueue() });
+  }
   if (path === '/api/admin/reports' && (method === 'GET' || method === 'PATCH')) {
     const user = await requireUser(sql, request);
     if (user.role !== 'admin') throw new HttpError(403, 'forbidden');
@@ -197,7 +232,7 @@ export async function handleContentRequest(request, sql) {
   try {
     return await handle(request, sql);
   } catch (error) {
-    if (error instanceof HttpError) return json(error.status, { error: error.code });
+    if (error instanceof HttpError || error instanceof TestError) return json(error.status, { error: error.code });
     if (error instanceof DatabaseUnavailableError) return json(503, { error: 'backend_not_configured' });
     console.error('[content] Request failed:', String(error?.message || error).replace(/postgres(?:ql)?:\/\/\S*/gi, '[db]'));
     return json(500, { error: 'internal_error' });

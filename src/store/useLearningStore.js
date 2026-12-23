@@ -1,7 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { useUserStore } from './useUserStore'
-import { notifyLessonXp } from '../utils/rewardNotifications'
 
 // Progress har akkauntniki alohida: `ownerId` — localStorage'dagi progress kimniki. Kirganda
 // serverdagi (app_xp_events) o'qilgan darslar olinadi, shuning uchun boshqa brauzer/qurilmada ham,
@@ -16,13 +15,13 @@ export const useLearningStore = create(persist((set, get) => ({
       void useUserStore.getState().addPoints(0, { type: 'study' })
       return state
     }
-    void useUserStore.getState().addPoints(100, {
+    // Dars yakunlash progress va streak sifatida serverga yoziladi; XP faqat test to'g'ri javoblari uchun.
+    void useUserStore.getState().addPoints(0, {
       type: 'lesson',
       subjectId,
       lessonId: String(lessonId),
       lessonTitle,
     })
-    notifyLessonXp(100)
     return { completed: { ...state.completed, [key]: true } }
   }),
   completeCourse: (subjectId) => set((state) => ({ completedCourses: { ...state.completedCourses, [subjectId]: true } })),
