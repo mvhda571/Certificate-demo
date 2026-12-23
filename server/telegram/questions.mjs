@@ -48,6 +48,8 @@ import ozbekiston_8 from '../../src/data/konspekt/ozbekiston-8/quiz.json' with {
 import ozbekiston_9 from '../../src/data/konspekt/ozbekiston-9/quiz.json' with { type: 'json' };
 import tarix_6 from '../../src/data/konspekt/tarix-6/quiz.json' with { type: 'json' };
 import manifest from '../../src/data/konspekt/manifest.json' with { type: 'json' };
+import { konspektCourses } from '../../src/data/konspekt/index.js';
+import { isVisible } from '../content/questionBank.mjs';
 
 // Bot testlari uchun savollar banki: sayt ma'lumotlaridan olinadi va bitta formatga keltiriladi.
 // { id, subject, topic, question, options[], correct (0-based), explanation, image? }. Yangi savol yaratilmaydi.
@@ -89,6 +91,13 @@ export const courseSubject = (course) => (MATH_COURSE.test(course) ? 'math' : co
 const valid = (q) => q.question.trim() && q.options.length >= 2 && q.options.length <= 6
   && q.options.every((option) => String(option).trim()) && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
 
+// Bot ID'si (papka:mavzu:indeks) -> saytdagi audit ID'si (kurs:q<mavzu>:indeks): needs_review savollar botda ham chiqmaydi.
+const DIR_TO_KEY = Object.fromEntries(Object.values(konspektCourses).filter((entry) => entry.dir).map((entry) => [entry.dir, entry.key]));
+const siteId = (id) => {
+  const [dir, topic, index] = id.split(':');
+  return index === undefined ? id : `${DIR_TO_KEY[dir] || dir}:q${topic}:${index}`;
+};
+
 function buildBank() {
   const bank = [];
   for (const q of mathQuestions) {
@@ -118,7 +127,7 @@ function buildBank() {
       }));
     }
   }
-  return bank.filter(valid);
+  return bank.filter((q) => valid(q) && isVisible(siteId(q.id)));
 }
 
 export const BANK = buildBank();

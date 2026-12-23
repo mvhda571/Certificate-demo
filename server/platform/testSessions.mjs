@@ -7,9 +7,9 @@ import { generateExam } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
 import { mockVariantQuestions, isVisible, MOCK_FORMATS } from '../content/questionBank.mjs';
 import { insertAttempt, isGatedCourse, PASS_PERCENT } from './attempts.mjs';
-import { awardXp } from './leaderboard.mjs';
+import { awardXp, XP_PER_CORRECT } from './leaderboard.mjs';
 
-export const XP_PER_CORRECT = 10;
+export { XP_PER_CORRECT };
 // Tarmoq kechikishi uchun: deadline'dan keyin shuncha soniya ichida kelgan javoblar qabul qilinadi.
 export const SUBMIT_GRACE_SECONDS = 90;
 const TOPIC_SIZE = 15;

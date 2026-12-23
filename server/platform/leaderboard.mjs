@@ -3,6 +3,8 @@ import rewardCatalog from './rewardCatalog.json' with { type: 'json' };
 const DAILY_XP_LIMIT = 3000;
 // Testlardan bir kunda olinadigan XP chegarasi (Toshkent kuni).
 export const DAILY_TEST_XP_LIMIT = 1000;
+// XP faqat to'g'ri javob uchun: sayt testlari va Telegram kunlik testida bir xil qiymat.
+export const XP_PER_CORRECT = 10;
 const LESSON_ID_PATTERN = /^[a-zA-Z0-9._-]{1,100}$/;
 
 // Katalog `scripts/build-reward-catalog.mjs` bilan frontend ma'lumotlaridan yaratiladi.

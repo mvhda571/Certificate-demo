@@ -21,3 +21,10 @@ test('mock questions whose independent solution disagrees or is missing are hidd
     assert.equal(review.questions[q.id]?.status, 'needs_review', `${q.id} not in review file — run npm run audit:questions`);
   }
 });
+
+test('the Telegram bot does not serve questions that are hidden on the site', async () => {
+  const { questionById } = await import('../server/telegram/questions.mjs');
+  assert.equal(questionById('MATH-8033215-51'), null); // mustaqil yechim kalitga mos kelmadi
+  assert.equal(questionById('ozbekiston-9:22:0'), null); // tarix-9:q22:0 — izoh faqat eslatma
+  assert.ok(questionById('ozbekiston-9:22:1'));
+});
