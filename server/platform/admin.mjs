@@ -1,4 +1,5 @@
 import { randomUUID } from 'node:crypto';
+import { getEventsReport } from './events.mjs';
 import { findSessionUser } from './session.mjs';
 import { getAccountQuotas } from '../tutor/quota.mjs';
 import { accessState, trialDays } from './access.mjs';
@@ -430,6 +431,7 @@ export async function handleAdminRequest(request, sql) {
   const allowed = {
     '/api/admin/overview': ['GET'],
     '/api/admin/analytics': ['GET'],
+    '/api/admin/events': ['GET'],
     '/api/admin/users': ['GET'],
     '/api/admin/users/access': ['PATCH'],
     '/api/admin/users/delete': ['DELETE'],
@@ -445,6 +447,7 @@ export async function handleAdminRequest(request, sql) {
 
   if (path === '/api/admin/overview') return getOverview(sql);
   if (path === '/api/admin/analytics') return getAnalytics(request, sql);
+  if (path === '/api/admin/events') return json(200, await getEventsReport(sql));
   if (path === '/api/admin/users') return getUsers(request, sql);
   if (path === '/api/admin/users/access') return grantAccess(request, sql);
   if (path === '/api/admin/users/delete') return deleteUser(request, sql, user);

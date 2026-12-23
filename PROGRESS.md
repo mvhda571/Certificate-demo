@@ -32,7 +32,7 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [x] 4.6 "Tez orada" fanlar yashirin, "Barcha fanlar" va'dasi realga mos; A+..C va B1..C1 ajratilgan
 - [x] 4.7 Darslik PDF'lari login'siz ochilmaydi; ro'yxat egasiga
 - [!] 4.8 Oferta, maxfiylik, pul qaytarish — "Qoralama, yurist tekshiruvi kerak"
-- [ ] 4.9 Analitika va xatolik monitoringi
+- [x] 4.9 Analitika va xatolik monitoringi
 - [ ] 4.10 Yakuniy qayta tekshiruv: test, build, brauzer; API'da javob yo'qligini real so'rov bilan isbotlash
 
 ## To'siqlar va eslatmalar
@@ -84,3 +84,4 @@ Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda rea
   - `tarix-8.pdf` — 45.4 MB
   - `tarix-9.pdf` — 6.2 MB
 - **4.8 — TO'SIQ:** Oferta, maxfiylik siyosati va pulni qaytarish sahifalari loyihada umuman yo'q: `src/App.jsx` route'larida, landing footer'ida, locale matnlarida, `public/` HTML'larida va git tarixida (`git log --all`) topilmadi; jonli sayt bosh sahifasida ham havola yo'q. «Qoralama» deb belgilaydigan sahifa yo'q. Huquqiy matnni (yuridik shaxs, STIR, narx, qaytarish muddati) o'zim yozsam to'qima bo'ladi — yozilmadi. Kerak: yurist tayyorlagan matn → keyin `/oferta`, `/maxfiylik`, `/qaytarish` sahifalari «Qoralama, yurist tekshiruvi kerak» belgisi bilan qo'shiladi. Eslatma: Payme/Click odatda ommaviy oferta havolasini talab qiladi.
+- **4.9:** Birinchi tomon analitika va xato monitoringi (tashqi xizmat/hisob kerak emas). Brauzer: `src/utils/monitoring.js` — sahifa ko'rishlari (route o'zgarganda), `window.onerror`, `unhandledrejection`, React 19 `onUncaughtError/onCaughtError`; navbat bilan `/api/events`ga (`keepalive`), bir yuklanishda ko'pi bilan 10 xil xato, dev rejimda yuborilmaydi; build versiyasi `COMMIT_REF`dan. Server: `server/platform/events.mjs` — faqat o'z origin, IP bo'yicha 30/daq limit, zod tekshiruvi, `app_client_events` jadvali (IP, user id, query/hash saqlanmaydi; uuid/uzun raqamlar `:id`), 90 kunlik saqlash. Admin → «Monitoring» tabi: 7 kunlik top sahifalar va guruhlangan xatolar (stack bilan). Migratsiya `020-client-events.sql` (prod'ga qo'llanmagan). Testlar: `test/client-events.test.mjs` (3/3). Server xatolari hozircha Netlify function log'larida. Ixtiyoriy: Sentry kerak bo'lsa — hisob va DSN siz tomondan.

@@ -4,6 +4,7 @@ import { FiActivity, FiAlertCircle, FiCheckSquare, FiChevronDown, FiCreditCard, 
 import { PaymentCardsPanel, PremiumRequestsPanel } from '../components/PremiumAdminPanels'
 import { QuestionReportsPanel } from '../components/QuestionReportsPanel'
 import { QuestionReviewPanel } from '../components/QuestionReviewPanel'
+import { MonitoringPanel } from '../components/MonitoringPanel'
 import { formatDateTime, formatNumber } from '../utils/format'
 import { premiumErrorText } from '../utils/premium'
 
@@ -20,7 +21,7 @@ const ACCESS = {
   expired: ['Muddati tugagan', 'bg-red-50 text-red-700 dark:bg-red-500/10 dark:text-red-300'],
   admin: ['Admin', 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'],
 }
-const TABS = [['overview', 'Umumiy', FiGrid], ['payments', 'To‘lovlar', FiCreditCard], ['users', 'O‘quvchilar', FiUsers], ['messages', 'Xabarlar', FiMessageSquare], ['reports', 'Xatolar', FiAlertCircle], ['questions', 'Savollar', FiCheckSquare]]
+const TABS = [['overview', 'Umumiy', FiGrid], ['payments', 'To‘lovlar', FiCreditCard], ['users', 'O‘quvchilar', FiUsers], ['messages', 'Xabarlar', FiMessageSquare], ['reports', 'Xatolar', FiAlertCircle], ['questions', 'Savollar', FiCheckSquare], ['monitoring', 'Monitoring', FiActivity]]
 
 const formatDate = value => value ? formatDateTime(value) : '—'
 const countryNames = new Intl.DisplayNames(['uz'], { type: 'region' })
@@ -82,6 +83,7 @@ export function AdminPage() {
     {tab === 'messages' && <MessagesTab onChange={refreshOverview}/>}
     {tab === 'reports' && <QuestionReportsPanel/>}
     {tab === 'questions' && <QuestionReviewPanel/>}
+    {tab === 'monitoring' && <MonitoringPanel/>}
   </div>
 }
 

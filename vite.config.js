@@ -200,6 +200,8 @@ export default defineConfig(({ mode }) => {
     ],
     define: {
       'import.meta.env.VITE_NEON_REALTIME_URL': JSON.stringify(env.VITE_NEON_REALTIME_URL || env.NEON_REALTIME_URL || ''),
+      // Xato monitoringida qaysi deploy ekanini ko'rish uchun (Netlify build'da COMMIT_REF beriladi).
+      'import.meta.env.VITE_RELEASE': JSON.stringify((process.env.COMMIT_REF || '').slice(0, 7)),
     },
     server: {
       headers: {
