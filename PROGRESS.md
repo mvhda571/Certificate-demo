@@ -19,9 +19,9 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [~] 2.4 Rasmiy namuna formatida original savollar (matematika, tarix), javoblar ikki marta mustaqil tekshirilgan
 
 ## 3. Bosh sahifa
-- [ ] 3.1 Matn: kimga, nima beradi, qanday ishlaydi, fanlar, imtihon formati, narx, FAQ (faqat ishlaydigan funksiyalar)
-- [ ] 3.2 Prerender (matn HTML'da), SEO/OG teglar, mobil
-- [ ] 3.3 Logo 1.2MB -> <50KB
+- [x] 3.1 Matn: kimga, nima beradi, qanday ishlaydi, fanlar, imtihon formati, narx, FAQ (faqat ishlaydigan funksiyalar)
+- [x] 3.2 Prerender (matn HTML'da), SEO/OG teglar, mobil
+- [x] 3.3 Logo 1.2MB -> <50KB
 
 ## 4. Boshqa xatolar
 - [ ] 4.1 AI Tutor: imtihon faktlari tekshirilgan bazadan, bilmasa "bilmayman"
@@ -45,3 +45,6 @@ Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda rea
   - Konspekt savollari (matematika ham) faqat tuzilma bo'yicha tekshirildi (javob indeksi, takror, buzuq matn, izoh) — mazmunan qayta yechilmagan.
   - Matematika mock bazasi `scripts/scrape-test-uz-math.mjs` orqali uchinchi tomon saytidan olingan — kelib chiqishi va litsenziyasini egasi tekshirishi kerak.
 - **2.2–2.4:** `server/content/authoredQuestions.json` — 18 ta original savol (matematika: 4 moslashtirish + 6 ochiq; tarix: 5 moslashtirish + 3 ochiq), har birida subject, grade, topic, type, answer, explanation, source_url, source_note, status=`needs_review`. Matematika javoblari qo'lda va `test/authored-questions.test.mjs` da kod bilan mustaqil qayta hisoblangan; tarix faktlari konspekt fayllaridan iqtibos bilan tekshirilgan (source_url — o'sha fayl). Admin → «Savollar» bo'limida tasdiqlash/rad etish (`/api/admin/questions`); tasdiqlangach mock'ga qo'shiladi. **2.4 qisman:** rasmiy namuna ochilmagani uchun format rasmiy deb da'vo qilinmaydi; savollar soni kichik — egasi rasmiy PDF bersa ko'paytiriladi.
+- **3.1:** landing matni haqiqatga moslandi (uz/ru/en): «konspektlar 3 tilda» → faqat bir qismi tarjima qilingani aniq yozildi; «real formatdagi mock» → matematika 45/150, tarix 45/90 va «daraja taxminiy, rasmiy imtihonda Rasch»; «850+» → 1100+ (manifest bo'yicha 1111 mavzu); 5–11-sinf; FAQ'ga imtihon formati va daraja haqida 2 savol. Narxlar o'zgarmadi (30 000 so'm, 10 kun bepul — kodda shunday).
+- **3.2:** `npm run build` endi landing'ni `renderToString` bilan `dist/index.html` ichiga yozadi (`src/prerender.jsx`, `scripts/prerender.mjs`); sessiyasi bor foydalanuvchiga u ko'rsatilmaydi (`theme-init.js` → `.has-session`). OG/Twitter/JSON-LD teglar avvaldan bor edi. Mobil ko'rinish — brauzer sinovi 4.10 da.
+- **3.3:** logo 1 236 649 B → 26 963 B (`public/brand/certificate-logo.png`, 216×144; ko'rsatilish o'lchami ≤48px).

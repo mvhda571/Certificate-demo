@@ -6,3 +6,7 @@ try {
     document.querySelector('meta[name="color-scheme"]').setAttribute('content', 'only dark')
   }
 } catch { /* standart: light */ }
+// Sessiyasi bor foydalanuvchiga prerender qilingan landing ko'rsatilmaydi (App.jsx dagi SESSION_HINT bilan bir xil kalit).
+try {
+  if (localStorage.getItem('ca:had-session') === '1') document.documentElement.classList.add('has-session')
+} catch { /* localStorage yo'q */ }
