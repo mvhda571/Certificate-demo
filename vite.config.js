@@ -7,6 +7,7 @@ import { handleAuthRequest } from './server/platform/auth.mjs'
 import { handleContentRequest } from './server/platform/content.mjs'
 import { handlePaymentsRequest } from './server/platform/payments.mjs'
 import { handlePremiumRequest } from './server/platform/premium.mjs'
+import { handleLabRequest } from './server/platform/lab.mjs'
 import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
 import { SAME_AS } from './src/config/social.js'
 
@@ -36,6 +37,8 @@ const apiRoutes = {
   '/api/auth/attempts': { handle: handleAuthRequest, methods: ['GET', 'POST'] },
   '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/feedback': { handle: handleAuthRequest, methods: ['GET', 'POST'] },
+  '/api/lab/catalog': { handle: handleLabRequest, methods: ['GET'] },
+  '/api/lab/attempts': { handle: handleLabRequest, methods: ['GET', 'POST'] },
   '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/curriculum': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/exam': { handle: handleContentRequest, methods: ['GET'] },

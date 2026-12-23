@@ -44,6 +44,7 @@ const MilestoneController = lazyPage(() => import('./components/MilestoneControl
 const MistakesPage = lazyPage(() => import('./pages/MistakesPage'), 'MistakesPage')
 const WeakTopicsDrillPage = lazyPage(() => import('./pages/WeakTopicsDrillPage'), 'WeakTopicsDrillPage')
 const SubscriptionPage = lazyPage(() => import('./pages/SubscriptionPage'), 'SubscriptionPage')
+const ChemistryLabPage = lazyPage(() => import('./pages/ChemistryLabPage'), 'ChemistryLabPage')
 
 const SESSION_HINT = 'ca:had-session'
 
@@ -162,6 +163,8 @@ function App() {
                   <Route path="/subjects/matematika/grades" element={<MathGradesPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId" element={<MathTrackPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
+                  <Route path="/subjects/kimyo" element={<ChemistryLabPage />} />
+                  <Route path="/lab" element={<Navigate to="/subjects/kimyo" replace />} />
                   <Route path="/subjects/:subjectId" element={<LessonPage />} />
                   <Route path="/subjects/:subjectId/mock" element={<MockTestPage />} />
                   <Route path="/flashcards" element={<FlashcardsPage />} />

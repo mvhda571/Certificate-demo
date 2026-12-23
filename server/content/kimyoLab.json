@@ -1,0 +1,298 @@
+{
+  "version": 1,
+  "vessels": {
+    "probirka": { "name": "Probirka", "cap": 7, "heatable": true },
+    "kolba": { "name": "Kolba", "cap": 12, "heatable": true },
+    "stakan": { "name": "Kimyoviy stakan", "cap": 12, "heatable": true }
+  },
+  "equipment": [
+    { "id": "probirka", "name": "Probirka", "text": "Oz miqdordagi moddalar bilan tajriba qilish va qizdirish uchun shisha naycha." },
+    { "id": "kolba", "name": "Konussimon kolba", "text": "Aralashtirish va titrlash uchun: tor bo'yni suyuqlik sachramasligini ta'minlaydi." },
+    { "id": "stakan", "name": "Kimyoviy stakan", "text": "Eritma tayyorlash va cho'kmani kuzatish uchun, darajalari bor." },
+    { "id": "shtativ", "name": "Shtativ", "text": "Probirkani qisqich bilan ushlab turadi, qizdirganda qo'l kuymaydi." },
+    { "id": "spirtovka", "name": "Spirtovka", "text": "Qizdirish uchun. Olovni qopqoq bilan o'chiriladi, puflanmaydi." },
+    { "id": "tayoqcha", "name": "Shisha tayoqcha", "text": "Eritmani aralashtirish uchun." },
+    { "id": "shisha", "name": "Reaktiv shishalari", "text": "Har bir shishada bitta modda, yorlig'ida nomi va formulasi yozilgan." }
+  ],
+  "categories": { "kislota": "Kislotalar", "ishqor": "Ishqorlar", "tuz": "Tuzlar", "indikator": "Indikatorlar", "metall": "Metallar", "boshqa": "Boshqa moddalar" },
+  "species": {
+    "H": {}, "OH": {}, "Na": {}, "K": {}, "Cl": {}, "SO4": {}, "NO3": {}, "CO3": {}, "Zn": {}, "Ag": {}, "Ba": {}, "Ca": {}, "Mg": {}, "Mn2": {}, "H2O2": {},
+    "Cu": { "color": "#1f6fe8", "k": 1 },
+    "Fe3": { "color": "#d9902a", "k": 1.1 },
+    "Fe2": { "color": "#a8d8a0", "k": 0.5 },
+    "MnO4": { "color": "#7a2fd0", "k": 2.5 },
+    "I2": { "color": "#b5651d", "k": 1.4 },
+    "starch": { "color": "#f4f2ea", "k": 0.15 },
+    "starchI": { "color": "#1a2a6c", "k": 3 },
+    "php": { "ind": "php" }, "mo": { "ind": "mo" }, "lit": { "ind": "lit" }, "ui": { "ind": "ui" },
+    "Zn_s": { "piece": "#9aa3ad", "metal": true },
+    "Mg_s": { "piece": "#cfd4da", "metal": true },
+    "Fe_s": { "piece": "#55595f", "metal": true },
+    "Cu_s": { "piece": "#c46a3a", "metal": true },
+    "CaCO3_s": { "piece": "#efebe1" },
+    "MnO2_s": { "piece": "#2b2b2b" },
+    "CuOH2": { "flake": "#9ccff5" },
+    "FeOH3": { "flake": "#9c4a1a" },
+    "AgCl": { "flake": "#f2f2ec" },
+    "BaSO4": { "flake": "#ffffff" },
+    "CaCO3": { "flake": "#f4f1ea" },
+    "CuO": { "flake": "#1c1c1c" },
+    "CuDep": { "flake": "#c46a3a" }
+  },
+  "reagents": {
+    "hcl": { "n": "Xlorid kislota", "f": "HCl", "cat": "kislota", "kind": "liquid", "adds": { "H": 1, "Cl": 1 }, "col": "#e3f2ff", "band": "#f39a1f", "note": "Kuchli kislota: teriga tegsa, ko'p suv bilan yuving." },
+    "h2so4": { "n": "Sulfat kislota (suyultirilgan)", "f": "H₂SO₄", "cat": "kislota", "kind": "liquid", "adds": { "H": 2, "SO4": 1 }, "col": "#e8f0ff", "band": "#e5322d", "note": "Suyultirganda kislota suvga quyiladi, aksincha emas." },
+    "naoh": { "n": "Natriy gidroksid", "f": "NaOH", "cat": "ishqor", "kind": "liquid", "adds": { "OH": 1, "Na": 1 }, "col": "#d6eaff", "band": "#3d6bff", "note": "O'yuvchi ishqor: ko'zoynak taqing." },
+    "nacl": { "n": "Natriy xlorid (osh tuzi)", "f": "NaCl", "cat": "tuz", "kind": "liquid", "adds": { "Na": 1, "Cl": 1 }, "col": "#e6eef7", "band": "#7a8ca8" },
+    "agno3": { "n": "Kumush nitrat", "f": "AgNO₃", "cat": "tuz", "kind": "liquid", "adds": { "Ag": 1, "NO3": 1 }, "col": "#e9ecef", "band": "#4a4f5a", "note": "Teriga qora dog' qoldiradi." },
+    "bacl2": { "n": "Bariy xlorid", "f": "BaCl₂", "cat": "tuz", "kind": "liquid", "adds": { "Ba": 1, "Cl": 2 }, "col": "#e6f0f5", "band": "#2fb3a0", "note": "Bariy tuzlari zaharli." },
+    "na2so4": { "n": "Natriy sulfat", "f": "Na₂SO₄", "cat": "tuz", "kind": "liquid", "adds": { "Na": 2, "SO4": 1 }, "col": "#e6eef7", "band": "#9b6bd6" },
+    "na2co3": { "n": "Natriy karbonat (soda)", "f": "Na₂CO₃", "cat": "tuz", "kind": "liquid", "adds": { "Na": 2, "CO3": 1 }, "col": "#e6eef7", "band": "#c9a227" },
+    "cacl2": { "n": "Kalsiy xlorid", "f": "CaCl₂", "cat": "tuz", "kind": "liquid", "adds": { "Ca": 1, "Cl": 2 }, "col": "#e6eef7", "band": "#e07a5f" },
+    "cuso4": { "n": "Mis(II) sulfat", "f": "CuSO₄", "cat": "tuz", "kind": "liquid", "adds": { "Cu": 1, "SO4": 1 }, "col": "#1f6fe8", "band": "#0e9fb5", "note": "Zaharli: tatib ko'rilmaydi." },
+    "fecl3": { "n": "Temir(III) xlorid", "f": "FeCl₃", "cat": "tuz", "kind": "liquid", "adds": { "Fe3": 1, "Cl": 3 }, "col": "#d9902a", "band": "#b5651d" },
+    "kmno4": { "n": "Kaliy permanganat", "f": "KMnO₄", "cat": "tuz", "kind": "liquid", "adds": { "K": 1, "MnO4": 1 }, "col": "#7a2fd0", "band": "#5b1f9e" },
+    "h2o2": { "n": "Vodorod peroksid", "f": "H₂O₂", "cat": "boshqa", "kind": "liquid", "adds": { "H2O2": 1 }, "col": "#e3f2ff", "band": "#4fb3ff" },
+    "i2": { "n": "Yod eritmasi", "f": "I₂", "cat": "boshqa", "kind": "liquid", "adds": { "I2": 1 }, "col": "#9a5a1c", "band": "#8a4b14" },
+    "starch": { "n": "Kraxmal eritmasi", "f": "(C₆H₁₀O₅)ₙ", "cat": "boshqa", "kind": "liquid", "adds": { "starch": 1 }, "col": "#f2f1ea", "band": "#b8b19a" },
+    "water": { "n": "Distillangan suv", "f": "H₂O", "cat": "boshqa", "kind": "liquid", "adds": {}, "col": "#dcefff", "band": "#9ad0ff" },
+    "php": { "n": "Fenolftalein", "f": "Fenolftalein", "cat": "indikator", "kind": "liquid", "adds": { "php": 1 }, "col": "#f3efff", "band": "#e3307f" },
+    "mo": { "n": "Metil oranj", "f": "Metil oranj", "cat": "indikator", "kind": "liquid", "adds": { "mo": 1 }, "col": "#ff9a3c", "band": "#ff7a00" },
+    "lit": { "n": "Lakmus", "f": "Lakmus", "cat": "indikator", "kind": "liquid", "adds": { "lit": 1 }, "col": "#8e44ad", "band": "#6c3483" },
+    "ui": { "n": "Universal indikator", "f": "Universal ind.", "cat": "indikator", "kind": "liquid", "adds": { "ui": 1 }, "col": "#3fb34f", "band": "#1e88c7" },
+    "zn": { "n": "Rux bo'lakchalari", "f": "Zn", "cat": "metall", "kind": "solid", "adds": { "Zn_s": 1 }, "band": "#8a94a3" },
+    "mg": { "n": "Magniy lentasi", "f": "Mg", "cat": "metall", "kind": "solid", "adds": { "Mg_s": 1 }, "band": "#b9c0c8" },
+    "fe": { "n": "Temir mixchalari", "f": "Fe", "cat": "metall", "kind": "solid", "adds": { "Fe_s": 1 }, "band": "#55595f" },
+    "cu": { "n": "Mis bo'lakchalari", "f": "Cu", "cat": "metall", "kind": "solid", "adds": { "Cu_s": 1 }, "band": "#c46a3a" },
+    "marble": { "n": "Marmar bo'lakchalari", "f": "CaCO₃", "cat": "boshqa", "kind": "solid", "adds": { "CaCO3_s": 1 }, "band": "#d8d2c4" },
+    "mno2": { "n": "Marganets(IV) oksid", "f": "MnO₂", "cat": "boshqa", "kind": "solid", "adds": { "MnO2_s": 1 }, "band": "#2b2b2b" }
+  },
+  "rules": [
+    { "id": "neut", "in": { "H": 1, "OH": 1 }, "out": {}, "eq": "H⁺ + OH⁻ → H₂O", "note": "Kislota va ishqor neytrallandi: suv hosil bo'ldi, eritma biroz isidi." },
+    { "id": "cuoh", "in": { "Cu": 1, "OH": 2 }, "out": { "CuOH2": 1 }, "eq": "Cu²⁺ + 2OH⁻ → Cu(OH)₂↓", "note": "Havorang cho'kma: mis(II) gidroksid hosil bo'ldi." },
+    { "id": "feoh", "in": { "Fe3": 1, "OH": 3 }, "out": { "FeOH3": 1 }, "eq": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓", "note": "Qo'ng'ir cho'kma: temir(III) gidroksid hosil bo'ldi." },
+    { "id": "agcl", "in": { "Ag": 1, "Cl": 1 }, "out": { "AgCl": 1 }, "eq": "Ag⁺ + Cl⁻ → AgCl↓", "note": "Oq pishloqsimon cho'kma: kumush xlorid. Bu xlorid ioniga sifat reaksiyasi." },
+    { "id": "baso4", "in": { "Ba": 1, "SO4": 1 }, "out": { "BaSO4": 1 }, "eq": "Ba²⁺ + SO₄²⁻ → BaSO₄↓", "note": "Oq cho'kma: bariy sulfat. Bu sulfat ioniga sifat reaksiyasi." },
+    { "id": "caco3p", "in": { "Ca": 1, "CO3": 1 }, "out": { "CaCO3": 1 }, "eq": "Ca²⁺ + CO₃²⁻ → CaCO₃↓", "note": "Oq cho'kma: kalsiy karbonat (bo'r) hosil bo'ldi." },
+    { "id": "co3h", "in": { "CO3": 1, "H": 2 }, "out": {}, "gas": { "CO2": 1 }, "eq": "CO₃²⁻ + 2H⁺ → CO₂↑ + H₂O", "note": "Shiddatli ko'piklanish: karbonat kislotada parchalanib, karbonat angidrid (CO₂) chiqardi." },
+    { "id": "caco3dis", "in": { "CaCO3": 1, "H": 2 }, "out": { "Ca": 1 }, "gas": { "CO2": 1 }, "k": 0.9, "eq": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O", "note": "Kalsiy karbonat cho'kmasi kislotada erib, CO₂ chiqardi." },
+    { "id": "cuohdis", "in": { "CuOH2": 1, "H": 2 }, "out": { "Cu": 1 }, "eq": "Cu(OH)₂ + 2H⁺ → Cu²⁺ + 2H₂O", "note": "Cho'kma kislotada erib ketdi, eritma yana ko'k bo'ldi." },
+    { "id": "feohdis", "in": { "FeOH3": 1, "H": 3 }, "out": { "Fe3": 1 }, "eq": "Fe(OH)₃ + 3H⁺ → Fe³⁺ + 3H₂O", "note": "Qo'ng'ir cho'kma kislotada erib ketdi." },
+    { "id": "marble", "in": { "CaCO3_s": 1, "H": 2 }, "out": { "Ca": 1 }, "gas": { "CO2": 1 }, "k": 0.3, "eq": "CaCO₃ + 2HCl → CaCl₂ + CO₂↑ + H₂O", "note": "Marmar kislotada asta eriydi va CO₂ pufakchalari chiqadi." },
+    { "id": "mg", "in": { "Mg_s": 1, "H": 2 }, "out": { "Mg": 1 }, "gas": { "H2": 1 }, "k": 1.2, "eq": "Mg + 2H⁺ → Mg²⁺ + H₂↑", "note": "Magniy kislotada juda tez eriydi: ko'p vodorod chiqdi." },
+    { "id": "zn", "in": { "Zn_s": 1, "H": 2 }, "out": { "Zn": 1 }, "gas": { "H2": 1 }, "k": 0.25, "eq": "Zn + 2H⁺ → Zn²⁺ + H₂↑", "note": "Rux kislotada eriydi, vodorod pufakchalari chiqyapti." },
+    { "id": "fe", "in": { "Fe_s": 1, "H": 2 }, "out": { "Fe2": 1 }, "gas": { "H2": 1 }, "k": 0.1, "eq": "Fe + 2H⁺ → Fe²⁺ + H₂↑", "note": "Temir kislotada sekin eriydi, eritma och yashil tusga kiradi." },
+    { "id": "fecu", "in": { "Fe_s": 1, "Cu": 1 }, "out": { "Fe2": 1, "CuDep": 1 }, "k": 0.15, "eq": "Fe + CuSO₄ → FeSO₄ + Cu", "note": "Temir misni siqib chiqardi: qizg'ish mis ajraldi, ko'k rang ochilyapti." },
+    { "id": "zncu", "in": { "Zn_s": 1, "Cu": 1 }, "out": { "Zn": 1, "CuDep": 1 }, "k": 0.15, "eq": "Zn + CuSO₄ → ZnSO₄ + Cu", "note": "Rux misni siqib chiqardi: qizg'ish mis ajraldi." },
+    { "id": "kmno4", "in": { "MnO4": 2, "H2O2": 5, "H": 6 }, "out": { "Mn2": 2 }, "gas": { "O2": 5 }, "k": 1.5, "eq": "2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂↑ + 8H₂O", "note": "Permanganatning binafsha rangi yo'qoldi va kislorod chiqdi." },
+    { "id": "h2o2", "in": { "H2O2": 2 }, "out": {}, "gas": { "O2": 1 }, "cat": "MnO2_s", "k": 0.5, "eq": "2H₂O₂ → 2H₂O + O₂↑ (MnO₂ katalizator)", "note": "Vodorod peroksid parchalanib, kislorod ajraldi. MnO₂ sarflanmaydi: u katalizator." },
+    { "id": "starchI", "in": { "starch": 1, "I2": 1 }, "out": { "starchI": 1 }, "eq": "Kraxmal + I₂ → to'q ko'k birikma", "note": "To'q ko'k rang: kraxmal bor ekanini yod shunday ko'rsatadi." },
+    { "id": "cuo", "in": { "CuOH2": 1 }, "out": { "CuO": 1 }, "heat": true, "k": 0.4, "eq": "Cu(OH)₂ → CuO + H₂O (qizdirilganda)", "note": "Qizdirilganda havorang cho'kma qora mis(II) oksidga (CuO) aylandi." }
+  ],
+  "generic": {
+    "spill": "Idish to'lib qoldi, suyuqlik stolga to'kildi! Shishani idish ustida uzoq ushlab turmang."
+  },
+  "experiments": [
+    {
+      "id": "titrlash", "title": "Neytrallanish (titrlash)", "topic": "Kislota va asoslar", "grade": 8, "vessel": "kolba",
+      "reagents": ["naoh", "php", "hcl"], "eq": "NaOH + HCl → NaCl + H₂O",
+      "why": "Fenolftalein ishqorda pushti bo'ladi. Kislota ishqorni neytrallaganda rang yo'qoladi. Kislota ortiqcha bo'lsa, eritma kislotali bo'lib qoladi.",
+      "steps": [
+        { "t": "NaOH dan 4 ulush quying.", "r": "naoh", "done": { "added": { "naoh": ">=4" } } },
+        { "t": "Fenolftaleindan 1 ulush qo'shing.", "r": "php", "done": { "added": { "php": ">=1" } } },
+        { "t": "Kolbani aylantirib aralashtiring: rang pushti bo'ladi.", "r": "stir", "done": { "all": [{ "mixed": true }, { "ph": ">8.2" }] } },
+        { "t": "HCl ni bittalab qo'shib aralashtiring. Pushti rang yo'qolganda to'xtang.", "r": "hcl", "done": { "all": [{ "added": { "hcl": ">0" } }, { "mixed": true }, { "phIn": [6.3, 7.7] }] } }
+      ],
+      "goal": { "all": [{ "added": { "php": ">0" } }, { "phIn": [6.3, 7.7] }] },
+      "mistakes": [
+        { "key": "overH", "when": { "all": [{ "added": { "naoh": ">0" } }, { "ph": "<6" }] }, "t": "Ortiqcha kislota! Eritma kislotali bo'lib qoldi, pushti rang qaytmaydi. Tuzatish uchun bir ulush NaOH qo'shing." },
+        { "key": "hclFirst", "when": { "all": [{ "added": { "hcl": ">0" } }, { "added": { "naoh": "==0" } }] }, "t": "Kolbada ishqor yo'q: kislotani neytrallaydigan narsa yo'q." },
+        { "key": "php3", "when": { "added": { "php": ">=3" } }, "t": "Indikator ko'p bo'ldi. 1–2 ulush yetadi, ortig'i natijani o'zgartirmaydi." },
+        { "key": "naoh8", "when": { "added": { "naoh": ">=8" } }, "t": "NaOH juda ko'p: endi neytrallash uchun ham ko'p kislota kerak bo'ladi." }
+      ],
+      "result": "Zo'r! Eritma neytral bo'ldi: osh tuzi va suv hosil bo'ldi, pH 7."
+    },
+    {
+      "id": "metall-kislota", "title": "Metall + kislota", "topic": "Metallar", "grade": 8, "vessel": "probirka",
+      "reagents": ["zn", "hcl", "cu"], "eq": "Zn + 2HCl → ZnCl₂ + H₂↑",
+      "why": "Faol metallar kislotada erib vodorod chiqaradi. 1 ta rux bo'lakchasiga 2 ulush kislota kerak. Mis esa vodoroddan keyin turadi, u kislotada erimaydi.",
+      "steps": [
+        { "t": "Rux bankasidan probirkaga 2 ta bo'lakcha soling.", "r": "zn", "done": { "added": { "zn": ">=2" } } },
+        { "t": "HCl dan 4 ulush quying.", "r": "hcl", "done": { "added": { "hcl": ">=4" } } },
+        { "t": "Pufakchalarni kuzating: bu vodorod (H₂) gazi.", "r": null, "done": { "gas": { "H2": ">1" } } },
+        { "t": "Reaksiya tugashini kuting.", "r": null, "done": { "all": [{ "gas": { "H2": ">1" } }, { "calm": true }] } }
+      ],
+      "goal": { "all": [{ "added": { "zn": ">0" } }, { "gas": { "H2": ">1" } }] },
+      "mistakes": [
+        { "key": "hcl6", "when": { "added": { "hcl": ">=6" } }, "t": "Kislota ko'p: reaksiya shiddatli ketadi va kislota ortib qoladi." },
+        { "key": "zn5", "when": { "added": { "zn": ">=5" } }, "t": "Rux juda ko'p: kislota hammasini erita olmaydi." }
+      ],
+      "notes": [
+        { "key": "cuNo", "when": { "all": [{ "added": { "cu": ">0" } }, { "sp": { "H": ">0.1" } }] }, "t": "Mis kislotada erimaydi: u faolligi past metall, vodoroddan keyin turadi." },
+        { "key": "znGone", "when": { "all": [{ "added": { "zn": ">0" } }, { "sp": { "Zn_s": "<0.03" } }, { "sp": { "H": ">0.2" } }] }, "t": "Rux to'liq erib ketdi, kislota ortib qoldi." },
+        { "key": "acidGone", "when": { "all": [{ "added": { "hcl": ">0" } }, { "sp": { "H": "<0.03" } }, { "sp": { "Zn_s": ">0.05" } }, { "calm": true }] }, "t": "Kislota tugadi, rux ortib qoldi. Reaksiya to'xtadi." }
+      ],
+      "result": "Zo'r! Rux kislotada eridi va vodorod ajraldi."
+    },
+    {
+      "id": "mis-gidroksid", "title": "Mis(II) gidroksid va qizdirish", "topic": "Asoslar", "grade": 8, "vessel": "probirka",
+      "reagents": ["cuso4", "naoh"], "eq": "CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄",
+      "why": "Mis sulfatga ishqor qo'shilsa, suvda erimaydigan havorang Cu(OH)₂ cho'kadi. Qizdirilsa, u qora CuO ga aylanadi. 1 ulush CuSO₄ ga 2 ulush NaOH kerak.",
+      "steps": [
+        { "t": "CuSO₄ dan probirkaga 2 ulush quying.", "r": "cuso4", "done": { "added": { "cuso4": ">=2" } } },
+        { "t": "NaOH dan 1 ulush qo'shing.", "r": "naoh", "done": { "added": { "naoh": ">=1" } } },
+        { "t": "Probirkani silkitib aralashtiring: havorang cho'kma hosil bo'ladi.", "r": "stir", "done": { "all": [{ "mixed": true }, { "sp": { "CuOH2": ">0.4" } }] } },
+        { "t": "Ko'k rang yo'qolguncha NaOH qo'shing.", "r": "naoh", "done": { "all": [{ "mixed": true }, { "sp": { "Cu": "<0.1" } }, { "sp": { "CuOH2": ">1" } }] } },
+        { "t": "Spirtovkada qizdiring: cho'kma qorayadi.", "r": "heat", "done": { "sp": { "CuO": ">1" } } }
+      ],
+      "goal": { "sp": { "CuO": ">1" } },
+      "mistakes": [
+        { "key": "overOH", "when": { "sp": { "OH": ">0.6" } }, "t": "Ortiqcha NaOH: mis tugadi, eritma ishqoriy bo'lib qoldi. Cho'kma endi ko'paymaydi." },
+        { "key": "cu5", "when": { "added": { "cuso4": ">=5" } }, "t": "CuSO₄ ko'p: unga juda ko'p NaOH kerak bo'ladi, probirka to'lib qoladi." }
+      ],
+      "result": "Zo'r! Cu(OH)₂ hosil bo'ldi va qizdirilganda qora CuO ga aylandi."
+    },
+    {
+      "id": "xlorid-ion", "title": "Xlorid ioniga sifat reaksiyasi", "topic": "Tuzlar", "grade": 9, "vessel": "probirka",
+      "reagents": ["nacl", "agno3"], "eq": "NaCl + AgNO₃ → AgCl↓ + NaNO₃",
+      "why": "Eritmada xlorid ioni bor-yo'qligini kumush nitrat ko'rsatadi: oq pishloqsimon AgCl cho'kmasi tushadi.",
+      "steps": [
+        { "t": "Osh tuzi eritmasidan 2 ulush quying.", "r": "nacl", "done": { "added": { "nacl": ">=2" } } },
+        { "t": "Kumush nitratdan 1 tomchi qo'shing.", "r": "agno3", "done": { "added": { "agno3": ">=1" } } },
+        { "t": "Aralashtiring va oq cho'kmani kuzating.", "r": "stir", "done": { "all": [{ "mixed": true }, { "sp": { "AgCl": ">0.9" } }] } }
+      ],
+      "goal": { "sp": { "AgCl": ">0.9" } },
+      "mistakes": [
+        { "key": "ag4", "when": { "added": { "agno3": ">=4" } }, "t": "Kumush nitrat ko'p: 1–2 tomchi yetadi, u qimmat va teriga dog' qoldiradi." }
+      ],
+      "result": "Zo'r! Oq AgCl cho'kmasi xlorid ioni borligini isbotladi."
+    },
+    {
+      "id": "sulfat-ion", "title": "Sulfat ioniga sifat reaksiyasi", "topic": "Tuzlar", "grade": 9, "vessel": "probirka",
+      "reagents": ["na2so4", "bacl2", "hcl"], "eq": "Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl",
+      "why": "Bariy ioni sulfat ioni bilan oq BaSO₄ cho'kmasini beradi. Bu cho'kma hatto kislotada ham erimaydi.",
+      "steps": [
+        { "t": "Natriy sulfatdan 2 ulush quying.", "r": "na2so4", "done": { "added": { "na2so4": ">=2" } } },
+        { "t": "Bariy xloriddan 1 ulush qo'shing.", "r": "bacl2", "done": { "sp": { "BaSO4": ">0.9" } } },
+        { "t": "HCl qo'shib ko'ring: cho'kma erimaydi.", "r": "hcl", "done": { "all": [{ "added": { "hcl": ">=1" } }, { "mixed": true }] } }
+      ],
+      "goal": { "all": [{ "sp": { "BaSO4": ">0.9" } }, { "added": { "hcl": ">=1" } }] },
+      "mistakes": [
+        { "key": "ba4", "when": { "added": { "bacl2": ">=4" } }, "t": "Bariy tuzlari zaharli: ortiqcha qo'shmang, 1–2 ulush yetadi." }
+      ],
+      "notes": [
+        { "key": "stay", "when": { "all": [{ "added": { "hcl": ">0" } }, { "sp": { "BaSO4": ">0.5" } }] }, "t": "Ko'rdingizmi: BaSO₄ kislotada ham erimaydi." }
+      ],
+      "result": "Zo'r! Oq BaSO₄ cho'kmasi sulfat ioni borligini isbotladi."
+    },
+    {
+      "id": "karbonat", "title": "Karbonat va kislota", "topic": "Tuzlar", "grade": 9, "vessel": "kolba",
+      "reagents": ["na2co3", "hcl", "ui"], "eq": "Na₂CO₃ + 2HCl → 2NaCl + CO₂↑ + H₂O",
+      "why": "Karbonatlar kislotada parchalanib, karbonat angidrid (CO₂) chiqaradi. 1 ulush sodaga 2 ulush kislota kerak.",
+      "steps": [
+        { "t": "Soda eritmasidan 2 ulush quying.", "r": "na2co3", "done": { "added": { "na2co3": ">=2" } } },
+        { "t": "HCl ni bittalab qo'shing va ko'piklanishni kuzating.", "r": "hcl", "done": { "gas": { "CO2": ">0.9" } } },
+        { "t": "Ko'piklanish to'xtaguncha HCl qo'shing.", "r": "hcl", "done": { "all": [{ "sp": { "CO3": "<0.05" } }, { "mixed": true }] } }
+      ],
+      "goal": { "all": [{ "gas": { "CO2": ">1.9" } }] },
+      "mistakes": [
+        { "key": "overH", "when": { "all": [{ "sp": { "CO3": "<0.01" } }, { "ph": "<5" }] }, "t": "Karbonat tugadi, endi kislota ortiqcha qo'shildi: eritma kislotali." }
+      ],
+      "result": "Zo'r! Hamma karbonat parchalanib, CO₂ chiqib ketdi."
+    },
+    {
+      "id": "marmar", "title": "Marmardan CO₂ olish", "topic": "Uglerod va uning birikmalari", "grade": 9, "vessel": "kolba",
+      "reagents": ["marble", "hcl"], "eq": "CaCO₃ + 2HCl → CaCl₂ + CO₂↑ + H₂O",
+      "why": "Laboratoriyada CO₂ marmar bo'lakchalariga xlorid kislota ta'sir ettirib olinadi. Reaksiya sekin va bir tekis boradi.",
+      "steps": [
+        { "t": "Marmardan 2 ta bo'lakcha soling.", "r": "marble", "done": { "added": { "marble": ">=2" } } },
+        { "t": "HCl dan 4 ulush quying.", "r": "hcl", "done": { "added": { "hcl": ">=4" } } },
+        { "t": "CO₂ pufakchalarini kuzating.", "r": null, "done": { "gas": { "CO2": ">1" } } },
+        { "t": "Reaksiya tugashini kuting.", "r": null, "done": { "all": [{ "gas": { "CO2": ">1" } }, { "calm": true }] } }
+      ],
+      "goal": { "gas": { "CO2": ">1" } },
+      "mistakes": [
+        { "key": "hcl8", "when": { "added": { "hcl": ">=8" } }, "t": "Kislota ortiqcha: marmar tugagach u kolbada ishlatilmay qoladi." }
+      ],
+      "result": "Zo'r! Marmardan karbonat angidrid olindi."
+    },
+    {
+      "id": "indikatorlar", "title": "Indikatorlar rangi", "topic": "Kislota va asoslar", "grade": 8, "vessel": "kolba",
+      "reagents": ["ui", "naoh", "hcl", "lit"], "eq": "pH < 7 kislotali · pH = 7 neytral · pH > 7 ishqoriy",
+      "why": "Universal indikator har bir pH da boshqa rangga kiradi: kislotada qizil, neytralda yashil, ishqorda ko'k-binafsha.",
+      "steps": [
+        { "t": "Universal indikatordan 1 ulush quying.", "r": "ui", "done": { "added": { "ui": ">=1" } } },
+        { "t": "NaOH dan 2 ulush qo'shing: rang ko'k-binafsha bo'ladi.", "r": "naoh", "done": { "all": [{ "added": { "naoh": ">=2" } }, { "mixed": true }, { "ph": ">10" }] } },
+        { "t": "HCl qo'shib, rang qizil bo'lguncha kuzating.", "r": "hcl", "done": { "all": [{ "mixed": true }, { "ph": "<4" }] } }
+      ],
+      "goal": { "all": [{ "added": { "ui": ">0" } }, { "added": { "naoh": ">0" } }, { "ph": "<4" }] },
+      "mistakes": [],
+      "notes": [
+        { "key": "green", "when": { "all": [{ "added": { "ui": ">0" } }, { "added": { "hcl": ">0" } }, { "phIn": [6.3, 7.7] }] }, "t": "Yashil rang: eritma hozir neytral, pH 7." }
+      ],
+      "result": "Zo'r! Bitta indikator bilan ishqoriy, neytral va kislotali muhitni ko'rdingiz."
+    },
+    {
+      "id": "orin-olish", "title": "Metallarning o'rin olishi", "topic": "Metallar", "grade": 9, "vessel": "probirka",
+      "reagents": ["cuso4", "fe", "zn"], "eq": "Fe + CuSO₄ → FeSO₄ + Cu",
+      "why": "Faolroq metall kam faol metallni tuzidan siqib chiqaradi. Temir sirtida qizg'ish mis yig'iladi, ko'k rang ochiladi.",
+      "steps": [
+        { "t": "CuSO₄ dan 3 ulush quying.", "r": "cuso4", "done": { "added": { "cuso4": ">=3" } } },
+        { "t": "Temir mixchasidan 2 ta soling.", "r": "fe", "done": { "added": { "fe": ">=2" } } },
+        { "t": "Kuzating: qizg'ish mis ajraladi, ko'k rang ochiladi.", "r": null, "done": { "all": [{ "sp": { "CuDep": ">1.5" } }, { "calm": true }] } }
+      ],
+      "goal": { "sp": { "CuDep": ">1.5" } },
+      "mistakes": [],
+      "result": "Zo'r! Temir misni tuzidan siqib chiqardi."
+    },
+    {
+      "id": "kraxmal-yod", "title": "Kraxmalni yod bilan aniqlash", "topic": "Organik moddalar", "grade": 10, "vessel": "probirka",
+      "reagents": ["starch", "i2"], "eq": "Kraxmal + I₂ → to'q ko'k rang",
+      "why": "Yod kraxmal bilan to'q ko'k birikma hosil qiladi. Shu usulda ovqatda kraxmal bor-yo'qligi tekshiriladi.",
+      "steps": [
+        { "t": "Kraxmal eritmasidan 2 ulush quying.", "r": "starch", "done": { "added": { "starch": ">=2" } } },
+        { "t": "Yod eritmasidan 1 tomchi qo'shing.", "r": "i2", "done": { "added": { "i2": ">=1" } } },
+        { "t": "Aralashtiring: eritma to'q ko'k bo'ladi.", "r": "stir", "done": { "all": [{ "mixed": true }, { "sp": { "starchI": ">0.9" } }] } }
+      ],
+      "goal": { "sp": { "starchI": ">0.9" } },
+      "mistakes": [
+        { "key": "i4", "when": { "added": { "i2": ">=4" } }, "t": "Yod ko'p: rang juda to'q bo'lib ketdi, 1–2 tomchi yetarli." }
+      ],
+      "result": "Zo'r! To'q ko'k rang kraxmal borligini ko'rsatdi."
+    },
+    {
+      "id": "katalizator", "title": "Katalizator: H₂O₂ parchalanishi", "topic": "Kimyoviy reaksiya tezligi", "grade": 8, "vessel": "kolba",
+      "reagents": ["h2o2", "mno2"], "eq": "2H₂O₂ → 2H₂O + O₂↑ (MnO₂)",
+      "why": "Vodorod peroksid o'zi juda sekin parchalanadi. MnO₂ kukuni reaksiyani tezlashtiradi, lekin o'zi sarflanmaydi: bu katalizator.",
+      "steps": [
+        { "t": "Vodorod peroksiddan 3 ulush quying.", "r": "h2o2", "done": { "added": { "h2o2": ">=3" } } },
+        { "t": "MnO₂ kukunidan 1 chimdim soling.", "r": "mno2", "done": { "added": { "mno2": ">=1" } } },
+        { "t": "Kislorod pufakchalarini kuzating.", "r": null, "done": { "gas": { "O2": ">0.6" } } },
+        { "t": "Reaksiya tugashini kuting.", "r": null, "done": { "all": [{ "gas": { "O2": ">1" } }, { "calm": true }] } }
+      ],
+      "goal": { "gas": { "O2": ">1" } },
+      "mistakes": [
+        { "key": "h2o2x", "when": { "added": { "h2o2": ">=9" } }, "t": "Peroksid juda ko'p: ko'pik kolbadan toshishi mumkin." }
+      ],
+      "notes": [
+        { "key": "stays", "when": { "all": [{ "gas": { "O2": ">0.5" } }, { "sp": { "MnO2_s": ">0.5" } }] }, "t": "MnO₂ joyida qoldi: katalizator reaksiyada sarflanmaydi." }
+      ],
+      "result": "Zo'r! Katalizator yordamida kislorod olindi."
+    },
+    {
+      "id": "temir-gidroksid", "title": "Temir(III) gidroksid", "topic": "Asoslar", "grade": 9, "vessel": "probirka",
+      "reagents": ["fecl3", "naoh", "hcl"], "eq": "FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl",
+      "why": "Temir(III) tuziga ishqor qo'shilsa qo'ng'ir Fe(OH)₃ cho'kadi. Bu cho'kma kislotada eriydi. 1 ulush FeCl₃ ga 3 ulush NaOH kerak.",
+      "steps": [
+        { "t": "FeCl₃ dan 1 ulush quying.", "r": "fecl3", "done": { "added": { "fecl3": ">=1" } } },
+        { "t": "Qo'ng'ir cho'kma tushguncha NaOH qo'shing (3 ulush).", "r": "naoh", "done": { "all": [{ "mixed": true }, { "sp": { "FeOH3": ">0.9" } }] } },
+        { "t": "HCl qo'shib cho'kmani eriting.", "r": "hcl", "done": { "all": [{ "added": { "hcl": ">=1" } }, { "mixed": true }, { "sp": { "FeOH3": "<0.05" } }] } }
+      ],
+      "goal": { "all": [{ "added": { "naoh": ">=3" } }, { "added": { "hcl": ">=3" } }, { "sp": { "FeOH3": "<0.05" } }] },
+      "mistakes": [
+        { "key": "overOH", "when": { "all": [{ "sp": { "OH": ">0.6" } }, { "added": { "hcl": "==0" } }] }, "t": "Ortiqcha NaOH: temir tugadi, eritma ishqoriy bo'lib qoldi." }
+      ],
+      "result": "Zo'r! Fe(OH)₃ hosil bo'ldi va kislotada erib ketdi."
+    }
+  ]
+}
