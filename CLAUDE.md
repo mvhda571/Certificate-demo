@@ -1,6 +1,8 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-23)
+## Joriy holat (2026-12-24)
+
+**2026-12-24 (kimyo konspekt, lokal `feat/kimyo-konspekt` branch, push qilinmagan):** manba `~/Downloads/kimyo-konspekt.zip` (7–11-sinf, 132 mavzu: 25/28/27/26/26, .md matni o'zgartirilmagan). Biologiya yo'li bilan: `src/data/konspekt/kimyo-*`, `index.js` (`subject: 'kimyo'`), `PhysicsPage.jsx` `SUBJECTS.kimyo` (laboratoriya kartasi + sinflar), route `/subjects/kimyo[/grade/:gradeId]`; `ChemistrySubjectPage.jsx` olib tashlandi. `flashcards-1.json` — «Tez tekshiruv» savollaridan (mavzuga 3 ta, jami 396). `quiz.json`/`exams.json` YO'Q: testlar kartalardan avtomatik tuziladi (1–4-mavzuda 3/6/9/12 savol, keyin 15). Botda faqat kartalar (`CARD_SUBJECTS`), test bo'limida kimyo yo'q. Test: `test/chemistry-konspekt.test.mjs`. QOLDI: biologiyadagidek qo'lda yozilgan quiz va imtihonlar, so'ng bot `SUBJECTS`.
 
 **2026-12-23 (deploy kutilmoqda):** Netlify oylik krediti tugagan (66 deploy × 15), production deploy'lar «Skipped». Jonli sayt `c506655` da; biologiya laboratoriyasi va undan keyingilar hali chiqmagan. Reja: egasi juma (12-25) kredit paketini oladi → bitta deploy → dushanba (12-28) reklama. Kredit olingach main'ga har push 15 kredit: o'zgarishlarni yig'ib push qiling. Landing matnlari yangilandi (1100+ mavzu, 6 fan, 3D laboratoriya, tillar haqidagi FAQ aniqlashtirildi, uz/ru/en); kimyo laboratoriyasida yozuvlar telefon ekrani chetidan kesilmaydi (`LabScene.js` frame).
 

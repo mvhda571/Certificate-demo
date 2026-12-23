@@ -3452,6 +3452,823 @@
     }
    ]
   },
+  "kimyo-10": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Organik kimyo va tuzilish nazariyasi",
+     "section": "I bob. Organik kimyo asoslari",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Izomeriya va gomologiya",
+     "section": "I bob. Organik kimyo asoslari",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Sinflanish va reaksiya turlari",
+     "section": "I bob. Organik kimyo asoslari",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Xalqaro nomenklatura (IUPAC)",
+     "section": "I bob. Organik kimyo asoslari",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Alkanlar: tuzilishi va olinishi",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Alkanlarning kimyoviy xossalari",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Sikloalkanlar",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Alkenlar",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Alkadiyenlar, kauchuk va rezina",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Alkinlar",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Aromatik uglevodorodlar",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Uglerod atomining gibridlanishi",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Neft, tabiiy gaz va toshko‘mir",
+     "section": "II bob. Uglevodorodlar",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "To‘yingan bir atomli spirtlar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Ko‘p atomli spirtlar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Fenollar va aromatik spirtlar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Aldegidlar va ketonlar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Karbon kislotalar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Oddiy va murakkab efirlar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Yog‘lar va sovun",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Uglevodlar. Monosaxaridlar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "Disaxarid va polisaxaridlar",
+     "section": "III bob. Kislorodli organik birikmalar",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "Nitrobirikmalar va aminlar",
+     "section": "IV bob. Azotli birikmalar va polimerlar",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Aminokislotalar va oqsillar",
+     "section": "IV bob. Azotli birikmalar va polimerlar",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "Yuqori molekulyar birikmalar va tolalar",
+     "section": "IV bob. Azotli birikmalar va polimerlar",
+     "cards": 3
+    },
+    {
+     "id": 26,
+     "title": "Formula topish va sifat reaksiyalari",
+     "section": "IV bob. Azotli birikmalar va polimerlar",
+     "cards": 3
+    }
+   ]
+  },
+  "kimyo-11": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Atom tuzilishi va kvant sonlari",
+     "section": "I bob. Atom tuzilishi va davriy qonun",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Davriy qonun va xossalarning o‘zgarishi",
+     "section": "I bob. Atom tuzilishi va davriy qonun",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Atom tarkibi va yadro reaksiyalari",
+     "section": "I bob. Atom tuzilishi va davriy qonun",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Kimyoviy bog‘lanish va kristall panjaralar",
+     "section": "I bob. Atom tuzilishi va davriy qonun",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Modda miqdori",
+     "section": "II bob. Modda miqdori",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Avogadro qonuni va gazlar aralashmasi",
+     "section": "II bob. Modda miqdori",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Ekvivalent",
+     "section": "II bob. Modda miqdori",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Mendeleyev–Klapeyron tenglamasi",
+     "section": "II bob. Modda miqdori",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Kuchli va kuchsiz elektrolitlar",
+     "section": "III bob. Elektrolitlar",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Dissotsiatsiya darajasi va ionli tenglamalar",
+     "section": "III bob. Elektrolitlar",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Tuzlar gidrolizi va eritma muhiti",
+     "section": "III bob. Elektrolitlar",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Eritma va eruvchanlik",
+     "section": "IV bob. Eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Foiz konsentratsiya",
+     "section": "IV bob. Eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Reaksiyali eritmalar va zichlik",
+     "section": "IV bob. Eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Molyar konsentratsiya",
+     "section": "IV bob. Eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Normal konsentratsiya",
+     "section": "IV bob. Eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Reaksiya tezligi tushunchasi",
+     "section": "V bob. Kimyoviy reaksiya tezligi",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Bosim, hajm, harorat va katalizator ta’siri",
+     "section": "V bob. Kimyoviy reaksiya tezligi",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Qaytar reaksiyalar va muvozanat konstantasi",
+     "section": "VI bob. Kimyoviy muvozanat",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Muvozanatni siljituvchi omillar",
+     "section": "VI bob. Kimyoviy muvozanat",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Muvozanatga doir masalalar",
+     "section": "VI bob. Kimyoviy muvozanat",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "Yarim reaksiya usuli",
+     "section": "VII bob. Oksidlanish-qaytarilish",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "Muhitning ta’siri",
+     "section": "VII bob. Oksidlanish-qaytarilish",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "OQR da ekvivalent massa",
+     "section": "VII bob. Oksidlanish-qaytarilish",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "Suyuqlanma va eritma elektrolizi",
+     "section": "VIII bob. Elektroliz",
+     "cards": 3
+    },
+    {
+     "id": 26,
+     "title": "Faradey qonunlari va masalalar",
+     "section": "VIII bob. Elektroliz",
+     "cards": 3
+    }
+   ]
+  },
+  "kimyo-7": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Kimyo fani va uning rivojlanishi",
+     "section": "I bob. Kimyo faniga kirish",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Ilmiy tadqiqot metodlari",
+     "section": "I bob. Kimyo faniga kirish",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Laboratoriya xavfsizligi va jihozlar",
+     "section": "I bob. Kimyo faniga kirish",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Moddaning agregat holatlari",
+     "section": "II bob. Moddaning tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Modda holatlarining o‘zgarishi",
+     "section": "II bob. Moddaning tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Fizik va kimyoviy hodisalar",
+     "section": "II bob. Moddaning tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Kimyoviy element va kimyoviy belgi",
+     "section": "III bob. Element, atom, modda",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Atom tuzilishi. Izotop, izobar, izoton",
+     "section": "III bob. Element, atom, modda",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Molekula. Oddiy va murakkab moddalar",
+     "section": "III bob. Element, atom, modda",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Valentlik va formula tuzish",
+     "section": "III bob. Element, atom, modda",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Molekulyar massa. Mol va Avogadro soni",
+     "section": "III bob. Element, atom, modda",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Kimyoviy reaksiya tenglamalari",
+     "section": "III bob. Element, atom, modda",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Metallar, metallmaslar va davriy jadval",
+     "section": "III bob. Element, atom, modda",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Havo tarkibi va ifloslanishi",
+     "section": "IV bob. Havo. Kislorod",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Kislorod va yonish",
+     "section": "IV bob. Havo. Kislorod",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Ozon va oksidlar",
+     "section": "IV bob. Havo. Kislorod",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Vodorod",
+     "section": "V bob. Vodorod va kislotalar",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Kislotalar. Kislotali yomg‘ir",
+     "section": "V bob. Vodorod va kislotalar",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Asoslar, indikatorlar va pH",
+     "section": "V bob. Vodorod va kislotalar",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Neytrallanish reaksiyasi va tuzlar",
+     "section": "V bob. Vodorod va kislotalar",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Suv va uning xossalari",
+     "section": "VI bob. Suv, aralashma va eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "Aralashmalar va ularni ajratish",
+     "section": "VI bob. Suv, aralashma va eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "Eritmalar va eruvchanlik",
+     "section": "VI bob. Suv, aralashma va eritmalar",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Inson organizmidagi moddalar va vitaminlar",
+     "section": "VII bob. Kimyo va hayot",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "Foydali qazilmalar va O‘zbekiston konlari",
+     "section": "VII bob. Kimyo va hayot",
+     "cards": 3
+    }
+   ]
+  },
+  "kimyo-8": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Asosiy tushuncha va qonunlar",
+     "section": "I bob. 7-sinf kursini takrorlash",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Noorganik birikmalar sinflari",
+     "section": "I bob. 7-sinf kursini takrorlash",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Davriy qonun va davriy sistema",
+     "section": "II bob. Davriy qonun. Atom tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Atom yadrosi. Izotop va izobarlar",
+     "section": "II bob. Davriy qonun. Atom tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Elektron qavat va qavatchalar",
+     "section": "II bob. Davriy qonun. Atom tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Kichik va katta davr elementlari",
+     "section": "II bob. Davriy qonun. Atom tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Jadvaldagi o‘rniga qarab tavsiflash",
+     "section": "II bob. Davriy qonun. Atom tuzilishi",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Elektromanfiylik va kovalent bog‘lanish",
+     "section": "III bob. Kimyoviy bog‘lanish",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Ionli va metall bog‘lanish",
+     "section": "III bob. Kimyoviy bog‘lanish",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Kristall panjaralar",
+     "section": "III bob. Kimyoviy bog‘lanish",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Oksidlanish darajasi",
+     "section": "III bob. Kimyoviy bog‘lanish",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Oksidlanish-qaytarilish reaksiyalari",
+     "section": "III bob. Kimyoviy bog‘lanish",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Galogenlar. Xlor",
+     "section": "IV bob. Metallmaslar. Galogenlar",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Vodorod xlorid va xlorid kislota",
+     "section": "IV bob. Metallmaslar. Galogenlar",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Avogadro qonuni va molyar hajm",
+     "section": "IV bob. Metallmaslar. Galogenlar",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Ekvivalent qonuni",
+     "section": "IV bob. Metallmaslar. Galogenlar",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Ftor, brom, yod",
+     "section": "IV bob. Metallmaslar. Galogenlar",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Kislorod guruhchasi. Oltingugurt",
+     "section": "V bob. Kislorod guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Vodorod sulfid va oltingugurt oksidlari",
+     "section": "V bob. Kislorod guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Sulfat kislota",
+     "section": "V bob. Kislorod guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Kimyoviy reaksiyalar tezligi",
+     "section": "V bob. Kislorod guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "Kimyoviy muvozanat",
+     "section": "V bob. Kislorod guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "Sanoatda sulfat kislota olish",
+     "section": "V bob. Kislorod guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Azot va ammiak",
+     "section": "VI bob. Azot guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "Azot oksidlari va nitrat kislota",
+     "section": "VI bob. Azot guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 26,
+     "title": "Fosfor va uning birikmalari",
+     "section": "VI bob. Azot guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 27,
+     "title": "Mineral o‘g‘itlar",
+     "section": "VI bob. Azot guruhchasi",
+     "cards": 3
+    },
+    {
+     "id": 28,
+     "title": "Biogen elementlar",
+     "section": "VI bob. Azot guruhchasi",
+     "cards": 3
+    }
+   ]
+  },
+  "kimyo-9": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Kimyoviy bog‘lanish va davriy qonun",
+     "section": "I bob. Takrorlash",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Elektrolitlar va noelektrolitlar",
+     "section": "II bob. Elektrolitik dissotsiatsiya",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Kislota, asos va tuzlarning dissotsiatsiyasi",
+     "section": "II bob. Elektrolitik dissotsiatsiya",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Kuchli va kuchsiz elektrolitlar",
+     "section": "II bob. Elektrolitik dissotsiatsiya",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Ion almashinish reaksiyalari",
+     "section": "II bob. Elektrolitik dissotsiatsiya",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Tuzlar gidrolizi",
+     "section": "II bob. Elektrolitik dissotsiatsiya",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Uglerod va uning allotropiyasi",
+     "section": "III bob. Uglerod guruhi",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Uglerod oksidlari",
+     "section": "III bob. Uglerod guruhi",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Karbonat kislota va karbonatlar",
+     "section": "III bob. Uglerod guruhi",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Kremniy va birikmalari",
+     "section": "III bob. Uglerod guruhi",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Silikat sanoati",
+     "section": "III bob. Uglerod guruhi",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Metallar: tarqalishi va olinishi",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Metallarning xossalari va qotishmalar",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Metallar korroziyasi",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Elektroliz",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Ishqoriy metallar. Natriy va kaliy",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Soda ishlab chiqarish",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Magniy va kalsiy",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Suvning qattiqligi",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Alyuminiy",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Mis, kumush va oltin",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "Rux, kadmiy, simob",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "Xrom va birikmalari",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Marganes va kaliy permanganat",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "Temir va uning birikmalari",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 26,
+     "title": "Cho‘yan va po‘lat",
+     "section": "IV bob. Metallar",
+     "cards": 3
+    },
+    {
+     "id": 27,
+     "title": "Kimyo sanoati va tabiatni asrash",
+     "section": "V bob. Umumlashtirish",
+     "cards": 3
+    }
+   ]
+  },
   "matematika-6": {
    "langs": [],
    "topics": [
