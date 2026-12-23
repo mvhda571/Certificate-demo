@@ -45,6 +45,7 @@ const MistakesPage = lazyPage(() => import('./pages/MistakesPage'), 'MistakesPag
 const WeakTopicsDrillPage = lazyPage(() => import('./pages/WeakTopicsDrillPage'), 'WeakTopicsDrillPage')
 const SubscriptionPage = lazyPage(() => import('./pages/SubscriptionPage'), 'SubscriptionPage')
 const ChemistryLabPage = lazyPage(() => import('./pages/ChemistryLabPage'), 'ChemistryLabPage')
+const ChemistryLabListPage = lazyPage(() => import('./pages/ChemistryLabListPage'), 'ChemistryLabListPage')
 const ChemistrySubjectPage = lazyPage(() => import('./pages/ChemistrySubjectPage'), 'ChemistrySubjectPage')
 
 const SESSION_HINT = 'ca:had-session'
@@ -165,7 +166,8 @@ function App() {
                   <Route path="/subjects/matematika/grade/:gradeId" element={<MathTrackPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
                   <Route path="/subjects/kimyo" element={<ChemistrySubjectPage />} />
-                  <Route path="/subjects/kimyo/laboratoriya" element={<ChemistryLabPage />} />
+                  <Route path="/subjects/kimyo/laboratoriya" element={<ChemistryLabListPage />} />
+                  <Route path="/subjects/kimyo/laboratoriya/:expId" element={<ChemistryLabPage />} />
                   <Route path="/lab" element={<Navigate to="/subjects/kimyo/laboratoriya" replace />} />
                   <Route path="/subjects/:subjectId" element={<LessonPage />} />
                   <Route path="/subjects/:subjectId/mock" element={<MockTestPage />} />

@@ -1,13 +1,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Link } from 'react-router-dom'
-import { HiArrowLeft, HiArrowsExpand, HiBeaker, HiCamera, HiCollection, HiFire, HiRefresh, HiSparkles, HiX } from 'react-icons/hi'
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { HiArrowLeft, HiArrowRight, HiArrowsExpand, HiCamera, HiCollection, HiFire, HiRefresh, HiX } from 'react-icons/hi'
 import { evalCond, mistakeText, replay } from '../lab/engine'
 import { LabScene } from '../lab/LabScene'
 import { fetchJson } from '../utils/fetchJson'
 import '../lab/lab.css'
 
 const FREE = 'free'
+export const LAB_PATH = '/subjects/kimyo/laboratoriya'
+export const FREE_SLUG = 'erkin'
 const newClientId = () => `lab-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
 const fullEl = () => document.fullscreenElement || document.webkitFullscreenElement || null
 const fmt = (x) => (Math.abs(x - Math.round(x)) < 0.05 ? String(Math.round(x)) : x.toFixed(1))
@@ -25,14 +27,20 @@ function ReagentChip({ r, onTable, picked, onPick }) {
   </button>
 }
 
+// Har bir mavzu alohida ochiladi: manzil o'zgarsa sahifa (3D sahna ham) qaytadan yaratiladi.
 export function ChemistryLabPage() {
+  const { expId } = useParams()
+  return <LabView key={expId} expId={expId} />
+}
+
+function LabView({ expId }) {
   const { t } = useTranslation()
+  const navigate = useNavigate()
+  const mode = expId === FREE_SLUG ? FREE : expId
   const [catalog, setCatalog] = useState(null)
   const [loadError, setLoadError] = useState('')
   const [webgl] = useState(() => { try { const c = document.createElement('canvas'); return Boolean(c.getContext('webgl2') || c.getContext('webgl')) } catch { return false } })
   const [sceneFailed, setSceneFailed] = useState(false)
-  const [results, setResults] = useState({})
-  const [mode, setMode] = useState(null)
   const [guide, setGuide] = useState(true)
   const [freeVessel, setFreeVessel] = useState('probirka')
   const [freeReagents, setFreeReagents] = useState(['hcl', 'naoh', 'php', 'cuso4'])
@@ -42,7 +50,7 @@ export function ChemistryLabPage() {
   const [toast, setToast] = useState(null)
   const [snap, setSnap] = useState(null)
   const [heating, setHeating] = useState(false)
-  const [drawer, setDrawer] = useState(false)
+  const [drawer, setDrawer] = useState(expId === FREE_SLUG)
   const [selected, setSelected] = useState(null)
   const [full, setFull] = useState(false)
   const [canFull] = useState(() => typeof document !== 'undefined' && Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled))
@@ -63,11 +71,8 @@ export function ChemistryLabPage() {
   useEffect(() => {
     let alive = true
     fetchJson('/api/lab/catalog', { headers: { Accept: 'application/json' } })
-      .then((data) => { if (alive) { setCatalog(data); setMode((m) => m || data.experiments[0]?.id || FREE) } })
+      .then((data) => { if (alive) setCatalog(data) })
       .catch((error) => { if (alive) setLoadError(error.message) })
-    fetchJson('/api/lab/attempts', { headers: { Accept: 'application/json' }, cache: 'no-store' })
-      .then((data) => { if (alive) setResults(Object.fromEntries(data.results.map((r) => [r.experimentId, r]))) })
-      .catch(() => {})
     return () => { alive = false }
   }, [])
 
@@ -92,7 +97,6 @@ export function ChemistryLabPage() {
         body: JSON.stringify({ clientId: g.clientId, experimentId: exp.id, actions: g.actions, durationSec: Math.round((Date.now() - g.startedAt) / 1000) }),
       })
       setDone({ ...saved, saved: true })
-      setResults((prev) => ({ ...prev, [exp.id]: { ...(prev[exp.id] || {}), experimentId: exp.id, bestStars: saved.bestStars, completed: saved.completed || prev[exp.id]?.completed } }))
     } catch {
       setDone({ ...local, saved: false })
     }
@@ -190,7 +194,8 @@ export function ChemistryLabPage() {
     if (fullEl()) (document.exitFullscreen || document.webkitExitFullscreen)?.call(document)
     else (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el)?.catch?.(() => note(t('lab.fullError')))
   }
-  const pickMode = (id) => { setMode(id); setDrawer(id === FREE) }
+  const toFree = () => navigate(`${LAB_PATH}/${FREE_SLUG}`)
+  const next = experiment ? experiments[experiments.indexOf(experiment) + 1] : null
 
   const hold = (on) => { if (on && !sceneRef.current?.setPour(true)) note(t('lab.pickFirst')); if (!on) sceneRef.current?.setPour(false) }
   const tableReagents = experiment ? experiment.reagents : freeReagents
@@ -198,30 +203,17 @@ export function ChemistryLabPage() {
   const sceneError = !webgl || sceneFailed ? t('lab.error3d') : ''
   const phLabel = ph == null ? t('lab.phEmpty') : `pH ${ph.toFixed(1)} · ${ph > 7.4 ? t('lab.basic') : ph < 6.6 ? t('lab.acidic') : t('lab.neutral')}`
 
+  if (catalog && mode !== FREE && !experiment) return <Navigate to={LAB_PATH} replace />
   if (loadError) {
     return <div className="hero-panel"><h1 className="page-title">{t('lab.title')}</h1><p className="mt-3 text-sm text-rose-600">{loadError === 'subscription_required' ? t('lab.locked') : t('lab.loadError')}</p></div>
   }
 
   return <div className="space-y-5 sm:space-y-6">
-    <Link to="/subjects/kimyo" className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft /> {t('lab.backToChem')}</Link>
+    <Link to={LAB_PATH} className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft /> {t('lab.backToTopics')}</Link>
     <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.14),transparent_40%)]">
-      <p className="eyebrow">{t('lab.eyebrow')}</p>
-      <h1 className="page-title">{t('lab.title')}</h1>
+      <p className="eyebrow">{experiment ? t('lab.gradeTopic', { grade: experiment.grade, topic: experiment.topic }) : t('lab.title')}</p>
+      <h1 className="page-title">{experiment ? experiment.title : t('lab.freeTitle')}</h1>
       <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('lab.subtitle')}</p>
-    </section>
-
-    <section aria-label={t('lab.pick')} className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-      <button type="button" onClick={() => pickMode(FREE)} aria-pressed={mode === FREE}
-        className={`card-panel flex min-h-[72px] items-center gap-3 p-4 text-left transition ${mode === FREE ? 'border-emerald-500 ring-2 ring-emerald-500/30' : 'hover:border-emerald-300'}`}>
-        <span className="icon-box bg-gradient-to-br from-emerald-500 to-teal-600 text-white"><HiSparkles className="h-6 w-6" /></span>
-        <span className="min-w-0"><b className="block leading-tight">{t('lab.freeTitle')}</b><small className="block text-xs text-slate-500 dark:text-slate-400">{t('lab.freeShort', { n: catalog ? Object.keys(catalog.reagents).length : 0 })}</small></span>
-      </button>
-      {experiments.map((e) => <button key={e.id} type="button" onClick={() => pickMode(e.id)} aria-pressed={mode === e.id}
-        className={`card-panel flex min-h-[72px] items-center gap-3 p-4 text-left transition ${mode === e.id ? 'border-emerald-500 ring-2 ring-emerald-500/30' : 'hover:border-emerald-300'}`}>
-        <span className="icon-box bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10"><HiBeaker className="h-6 w-6" /></span>
-        <span className="min-w-0 flex-1"><b className="block leading-tight">{e.title}</b><small className="block truncate text-xs text-slate-500 dark:text-slate-400">{t('lab.gradeTopic', { grade: e.grade, topic: e.topic })}</small></span>
-        <Stars n={results[e.id]?.bestStars || 0} size="text-sm" />
-      </button>)}
     </section>
 
     <div ref={rootRef} className={`lab-root ${full ? 'is-full' : ''}`}>
@@ -235,7 +227,10 @@ export function ChemistryLabPage() {
           <Stars n={done.stars} size="text-2xl" />
           <p className="mt-1 text-sm font-bold">{done.completed ? experiment?.result : t('lab.notComplete')} {done.mistakes?.length ? t('lab.mistakesN', { n: done.mistakes.length }) : done.completed ? t('lab.perfect') : ''}</p>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{done.saving ? t('lab.saving') : done.saved ? `${t('lab.saved')}${done.xpAwarded ? ` · +${done.xpAwarded} XP` : ''}` : t('lab.notSaved')}</p>
-          <button type="button" className="btn-primary mt-2 py-2" onClick={start}>{t('lab.again')}</button>
+          <div className="mt-2 flex flex-wrap gap-2">
+            <button type="button" className="btn-secondary py-2" onClick={start}>{t('lab.again')}</button>
+            {next && <Link to={`${LAB_PATH}/${next.id}`} className="btn-primary py-2">{t('lab.nextTopic')} <HiArrowRight /></Link>}
+          </div>
         </> : experiment && guide ? <>
           <div className="flex items-center gap-2 text-sm font-black text-emerald-600">
             <span>{t('lab.task', { current: Math.min(step + 1, experiment.steps.length), total: experiment.steps.length })}</span>
@@ -280,15 +275,14 @@ export function ChemistryLabPage() {
         </div>)}
       </> : <>
         <div className="mt-3 flex flex-wrap gap-2">{experiment.reagents.map((id) => <ReagentChip key={id} r={catalog.reagents[id]} onTable picked={selected === id} onPick={() => sceneRef.current?.selectId(id)} />)}</div>
-        <button type="button" className="mt-3 text-sm font-bold text-emerald-600 dark:text-emerald-400" onClick={() => pickMode(FREE)}>{t('lab.toFree')}</button>
+        <button type="button" className="mt-3 text-sm font-bold text-emerald-600 dark:text-emerald-400" onClick={toFree}>{t('lab.toFree')}</button>
       </>}
     </section>}
     </div>
 
     {catalog && active && <section className="grid gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
       <div className="card-panel p-5 sm:p-6">
-        <h2 className="text-2xl font-bold">{experiment ? experiment.title : t('lab.freeTitle')}</h2>
-        {experiment && <p className="mt-2 text-xl font-black text-emerald-600 dark:text-emerald-400">{experiment.eq}</p>}
+        {experiment && <p className="text-xl font-black text-emerald-600 dark:text-emerald-400">{experiment.eq}</p>}
         <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{experiment ? experiment.why : t('lab.freeAbout')}</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {tableReagents.map((id) => <span key={id} className="pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">{catalog.reagents[id].f}: {fmt(snap?.st.added[id] || 0)} {t('lab.portions')}</span>)}
