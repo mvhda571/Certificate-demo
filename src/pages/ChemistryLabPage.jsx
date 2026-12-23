@@ -164,7 +164,8 @@ function LabView({ expId }) {
   }, [active, experiment, freeReagents])
 
   // Tajriba yoki erkin rejimdagi idish o'zgarsa, stol qaytadan tayyorlanadi.
-  const startKey = `${mode}:${mode === FREE ? freeVessel : ''}`
+  // Katalog kelgach sahna yaratiladi (yuqoridagi effekt); kalitda katalog bo'lmasa stol bo'sh qolardi.
+  const startKey = `${mode}:${mode === FREE ? freeVessel : ''}:${catalog ? 'ready' : ''}`
   useEffect(() => { start() }, [startKey]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
