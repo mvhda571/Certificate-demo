@@ -4,13 +4,13 @@ Qoidalar: har bosqichdan keyin `npm test` + `npm run build` + commit. `main`ga p
 Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 
 ## 1. Testlar
-- [ ] 1.1 Test API'lari (`/api/content/exam`, `/api/content/konspekt` quiz/exams, `/api/tests/mock`) javob va izohni yubormaydi; server test sessiyasi (`/api/tests/start`, `/api/tests/submit`)
-- [ ] 1.2 Tekshirish, ball, XP faqat serverda (klient `percent` yuborib XP olmaydi); izoh faqat yakunlangach
-- [ ] 1.3 Natija: to'g'ri variant yashil, tanlangan xato qizil, "nega" izohi
-- [ ] 1.4 Taymer: fan bo'yicha rasmiy vaqt, server vaqti (deadline serverda), tugasa avtomatik yakunlash
-- [ ] 1.5 Mock rasmiy format (yopiq + moslashtirish + ochiq): matematika 45/150, tarix 45/90; qolgan fanlar spetsifikatsiyadan
-- [ ] 1.6 Barcha savollar auditi: noto'g'ri javob, takror, buzuq matn, izohsiz; matematika mustaqil qayta yechish; shubhalilar `needs_review` (o'quvchiga ko'rinmaydi)
-- [ ] 1.7 Daraja prognozi "Taxminiy" (Rasch eslatmasi)
+- [x] 1.1 Test API'lari (`/api/content/exam`, `/api/content/konspekt` quiz/exams, `/api/tests/mock`) javob va izohni yubormaydi; server test sessiyasi (`/api/tests/start`, `/api/tests/submit`)
+- [x] 1.2 Tekshirish, ball, XP faqat serverda (klient `percent` yuborib XP olmaydi); izoh faqat yakunlangach
+- [x] 1.3 Natija: to'g'ri variant yashil, tanlangan xato qizil, "nega" izohi
+- [x] 1.4 Taymer: fan bo'yicha rasmiy vaqt, server vaqti (deadline serverda), tugasa avtomatik yakunlash
+- [~] 1.5 Mock rasmiy format (yopiq + moslashtirish + ochiq): matematika 45/150, tarix 45/90; qolgan fanlar spetsifikatsiyadan
+- [x] 1.6 Barcha savollar auditi: noto'g'ri javob, takror, buzuq matn, izohsiz; matematika mustaqil qayta yechish; shubhalilar `needs_review` (o'quvchiga ko'rinmaydi)
+- [x] 1.7 Daraja prognozi "Taxminiy" (Rasch eslatmasi)
 
 ## 2. Yangi savollar
 - [ ] 2.1 Rasmiy manbalarni ochish (uzbmb.uz, gov.uz/oz/uzbmb; talimxabarlari.uz/84338, /84398 faqat fayl topish uchun)
@@ -36,4 +36,11 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [ ] 4.10 Yakuniy qayta tekshiruv: test, build, brauzer; API'da javob yo'qligini real so'rov bilan isbotlash
 
 ## To'siqlar va eslatmalar
-(bu yerga to'silgan bandlar sababi bilan yoziladi)
+Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda real sinov 4.10 da qilinadi. [~] — qisman, sababi pastda.
+
+- **1.5 / 2.1 — rasmiy spetsifikatsiya ochilmadi.** uzbmb.uz: ECONNRESET (www/http variantlari ham); gov.uz/oz/uzbmb — sahifalar faqat JS bilan chiziladi, fayl ro'yxati yo'q; talimxabarlari.uz/84338, /84398 faqat t.me/talimxabarlari_fayllar ga yo'naltiradi (rasmiy emas, ochilmadi); Chrome kengaytmasi ulanmagan. Shuning uchun: matematika 45 savol/150 daqiqa, tarix 45/90 — egasi bergan raqamlar bilan; yopiq/moslashtirish/ochiq **nisbati to'qilmadi** (kodda moslashtirish ≤ yarmi, faqat admin tasdiqlagan savollar). Boshqa fanlar mock formati qo'shilmadi. Egasi rasmiy PDF'ni yuborsa, `server/content/questionBank.mjs` → `MOCK_FORMATS` yangilanadi.
+- **1.6 natija** (`npm run audit:questions`, 2026-12-23): 7547 savol tekshirildi, 78 tasi `needs_review` (o'quvchiga ko'rinmaydi):
+  - matematika mock 479 tasi qo'lda mustaqil yechildi (`test/fixtures/mock-checks.json`): **4 ta kalit xato** (MATH-8001710-43, MATH-8010025-49 — shartda «x butun» yo'q; MATH-8033215-51 — to'g'ri javob 0; MATH-9044419-MAJ-11 — to'g'ri javob 6789); 43 tasi rasm/diagrammasiz tekshirib bo'lmadi; 2 tasi taxminiy-ildizli (matn buzilgan bo'lishi mumkin); 1 tasida ikkita bir xil variant.
+  - tarix konspektlarida 28 ta izoh faqat mnemonika (sabab tushuntirilmagan).
+  - Konspekt savollari (matematika ham) faqat tuzilma bo'yicha tekshirildi (javob indeksi, takror, buzuq matn, izoh) — mazmunan qayta yechilmagan.
+  - Matematika mock bazasi `scripts/scrape-test-uz-math.mjs` orqali uchinchi tomon saytidan olingan — kelib chiqishi va litsenziyasini egasi tekshirishi kerak.

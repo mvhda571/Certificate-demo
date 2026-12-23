@@ -1,1 +1,1464 @@
-{ "generatedAt": null, "questions": {} }
+{
+ "generatedAt": "2026-12-23T16:41:21.467Z",
+ "stats": {
+  "total": 7547,
+  "flagged": 78,
+  "byReason": {
+   "izoh faqat eslatma": 28,
+   "mustaqil yechim boshqa javob berdi": 4,
+   "mustaqil tekshirib bo'lmadi": 42,
+   "shubha: sonli yechimda yagona ildiz ≈ −2,924": 1,
+   "shubha: sonli yechimda yagona ildiz ≈ −4,999": 1,
+   "takror variantlar": 1,
+   "mustaqil tekshirib bo'lmadi: matn noaniq": 1
+  },
+  "bySource": {
+   "tarix-6": {
+    "total": 182,
+    "flagged": 0
+   },
+   "tarix-7": {
+    "total": 175,
+    "flagged": 0
+   },
+   "tarix-7-jahon": {
+    "total": 182,
+    "flagged": 0
+   },
+   "tarix-8": {
+    "total": 173,
+    "flagged": 6
+   },
+   "tarix-8-jahon": {
+    "total": 148,
+    "flagged": 1
+   },
+   "tarix-9": {
+    "total": 171,
+    "flagged": 5
+   },
+   "tarix-9-jahon": {
+    "total": 179,
+    "flagged": 5
+   },
+   "tarix-10": {
+    "total": 134,
+    "flagged": 0
+   },
+   "tarix-10-jahon": {
+    "total": 128,
+    "flagged": 2
+   },
+   "tarix-11": {
+    "total": 117,
+    "flagged": 1
+   },
+   "tarix-11-jahon": {
+    "total": 138,
+    "flagged": 8
+   },
+   "adabiyot-5": {
+    "total": 116,
+    "flagged": 0
+   },
+   "adabiyot-6-konspekt": {
+    "total": 116,
+    "flagged": 0
+   },
+   "adabiyot-7-konspekt": {
+    "total": 142,
+    "flagged": 0
+   },
+   "adabiyot-8-konspekt": {
+    "total": 107,
+    "flagged": 0
+   },
+   "adabiyot-9-konspekt": {
+    "total": 101,
+    "flagged": 0
+   },
+   "adabiyot-10-konspekt": {
+    "total": 101,
+    "flagged": 0
+   },
+   "adabiyot-11-konspekt": {
+    "total": 107,
+    "flagged": 0
+   },
+   "ona-tili-5-konspekt": {
+    "total": 290,
+    "flagged": 0
+   },
+   "ona-tili-6-konspekt": {
+    "total": 362,
+    "flagged": 0
+   },
+   "ona-tili-7-konspekt": {
+    "total": 161,
+    "flagged": 0
+   },
+   "ona-tili-8-konspekt": {
+    "total": 173,
+    "flagged": 0
+   },
+   "ona-tili-9-konspekt": {
+    "total": 188,
+    "flagged": 0
+   },
+   "ona-tili-10-konspekt": {
+    "total": 101,
+    "flagged": 0
+   },
+   "ona-tili-11-konspekt": {
+    "total": 101,
+    "flagged": 0
+   },
+   "fizika-6": {
+    "total": 40,
+    "flagged": 0
+   },
+   "fizika-7": {
+    "total": 35,
+    "flagged": 0
+   },
+   "fizika-8": {
+    "total": 30,
+    "flagged": 0
+   },
+   "fizika-9": {
+    "total": 30,
+    "flagged": 0
+   },
+   "fizika-10": {
+    "total": 35,
+    "flagged": 0
+   },
+   "fizika-11": {
+    "total": 35,
+    "flagged": 0
+   },
+   "biologiya-6": {
+    "total": 190,
+    "flagged": 0
+   },
+   "biologiya-7": {
+    "total": 430,
+    "flagged": 0
+   },
+   "biologiya-8": {
+    "total": 210,
+    "flagged": 0
+   },
+   "biologiya-9": {
+    "total": 220,
+    "flagged": 0
+   },
+   "biologiya-10": {
+    "total": 200,
+    "flagged": 0
+   },
+   "biologiya-11": {
+    "total": 200,
+    "flagged": 0
+   },
+   "matematika-6-konspekt": {
+    "total": 160,
+    "flagged": 0
+   },
+   "algebra-7-konspekt": {
+    "total": 170,
+    "flagged": 0
+   },
+   "algebra-8-konspekt": {
+    "total": 140,
+    "flagged": 0
+   },
+   "geometriya-7-konspekt": {
+    "total": 120,
+    "flagged": 0
+   },
+   "algebra-9-konspekt": {
+    "total": 150,
+    "flagged": 0
+   },
+   "geometriya-8-konspekt": {
+    "total": 130,
+    "flagged": 0
+   },
+   "algebra-10-konspekt": {
+    "total": 150,
+    "flagged": 0
+   },
+   "algebra-11-konspekt": {
+    "total": 140,
+    "flagged": 0
+   },
+   "geometriya-9-konspekt": {
+    "total": 120,
+    "flagged": 0
+   },
+   "geometriya-10-konspekt": {
+    "total": 110,
+    "flagged": 0
+   },
+   "geometriya-11-konspekt": {
+    "total": 130,
+    "flagged": 0
+   },
+   "math-mock": {
+    "total": 479,
+    "flagged": 50
+   }
+  }
+ },
+ "questions": {
+  "tarix-8:q34:2": {
+   "status": "needs_review",
+   "source": "tarix-8",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Uch xonlikning bosh vazirlari to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "Buxoro — Mehtar, Xiva — Mingboshi, Qo‘qon — Qo‘shbegi",
+    "Buxoro — Mingboshi, Xiva — Qo‘shbegi, Qo‘qon — Mehtar",
+    "Buxoro — Qo‘shbegi, Xiva — Mehtar, Qo‘qon — Mingboshi",
+    "Buxoro — Otaliq, Xiva — Qushbegi, Qo‘qon — Dodxoh"
+   ],
+   "answer": 2,
+   "explanation": "«Q-M-M»."
+  },
+  "tarix-8:q36:0": {
+   "status": "needs_review",
+   "source": "tarix-8",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Toshkentning to‘rt dahasi to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "Chorsu, Eski shahar, Yunusobod, Chilonzor",
+    "Ichan qal’a, Dishan qal’a, Ark, Rabot",
+    "Shayxontohur, Beshyog‘och, Ko‘kcha, Sebzor",
+    "Sig‘noq, Arquq, O‘zgan, Suzoq"
+   ],
+   "answer": 2,
+   "explanation": "«Sh-B-K-S»."
+  },
+  "tarix-8:midterm:2": {
+   "status": "needs_review",
+   "source": "tarix-8",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Bobur Samarqandni egallagan yillar to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "1494, 1501, 1504",
+    "1483, 1497, 1512",
+    "1497, 1500, 1511",
+    "1500, 1507, 1510"
+   ],
+   "answer": 2,
+   "explanation": "«97-00-11»."
+  },
+  "tarix-8:midterm:13": {
+   "status": "needs_review",
+   "source": "tarix-8",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Samarqand Registon ansamblining madrasalari to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "Mir Arab, Ko‘kaldosh, Nodir devonbegi",
+    "Ulug‘bek, Sherdor, Tillakori",
+    "Baroqxon, Ko‘kaldosh, Shayboniyxon",
+    "Abdulazizxon, Abdullaxon, Mir Arab"
+   ],
+   "answer": 1,
+   "explanation": "«U-Sh-T»."
+  },
+  "tarix-8:midterm:17": {
+   "status": "needs_review",
+   "source": "tarix-8",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "1837-yilgi harbiy islohot bilan tuzilgan qo‘shin turlari to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "Yangichi, sipohiy, to‘pchi",
+    "Sarboz (piyoda), navkar (otliq), to‘pchi (artilleriya)",
+    "G‘alcha, qora cherik, navkar",
+    "Tug‘chi, g‘ul, borgoh"
+   ],
+   "answer": 1,
+   "explanation": "«S-N-T»."
+  },
+  "tarix-8:final:25": {
+   "status": "needs_review",
+   "source": "tarix-8",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Qo‘qon hukmdorlari to‘g‘ri xronologik tartibda berilgan javobni toping.",
+   "options": [
+    "Olimxon → Norbo‘tabiy → Madalixon → Umarxon",
+    "Umarxon → Olimxon → Norbo‘tabiy → Madalixon",
+    "Madalixon → Umarxon → Olimxon → Norbo‘tabiy",
+    "Norbo‘tabiy → Olimxon → Umarxon → Madalixon"
+   ],
+   "answer": 3,
+   "explanation": "«N-O-U-M»."
+  },
+  "tarix-8-jahon:midterm:17": {
+   "status": "needs_review",
+   "source": "tarix-8-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Boburiylar hukmdorlari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Bobur → Akbar → Humoyun → Avrangzeb",
+    "Humoyun → Bobur → Shoh Jahon → Akbar",
+    "Bobur → Humoyun → Akbar → Shoh Jahon → Avrangzeb",
+    "Akbar → Bobur → Avrangzeb → Shoh Jahon"
+   ],
+   "answer": 2,
+   "explanation": "«B-H-A-J-Sh-A»."
+  },
+  "tarix-9:q22:0": {
+   "status": "needs_review",
+   "source": "tarix-9",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Amudaryo bo‘limining markazi qaysi shahar edi?",
+   "options": [
+    "Petroaleksandrovsk (To‘rtko‘l)",
+    "Nukus",
+    "Chimboy",
+    "Xiva"
+   ],
+   "answer": 0,
+   "explanation": "«P-T»."
+  },
+  "tarix-9:midterm:1": {
+   "status": "needs_review",
+   "source": "tarix-9",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Uch xonlikdagi bosh vazir lavozimlari to‘g‘ri juftlangan javobni toping.",
+   "options": [
+    "Buxoro — Mehtar, Xiva — Mingboshi, Qo‘qon — Qo‘shbegi",
+    "Buxoro — Mingboshi, Xiva — Qo‘shbegi, Qo‘qon — Mehtar",
+    "Buxoro — Qo‘shbegi, Xiva — Mehtar, Qo‘qon — Mingboshi",
+    "Buxoro — Otaliq, Xiva — Inoq, Qo‘qon — Dodxoh"
+   ],
+   "answer": 2,
+   "explanation": "«Q-M-M»."
+  },
+  "tarix-9:final:1": {
+   "status": "needs_review",
+   "source": "tarix-9",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Xonliklarda yer egaligi shakllari to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "Fermer, kolxoz, sovxoz",
+    "Pomeshchik, dehqon, cherkov",
+    "Iqto, suyurg‘ol, timar",
+    "Amlok (davlat), mulk (xususiy), vaqf"
+   ],
+   "answer": 3,
+   "explanation": "«A-M-V»."
+  },
+  "tarix-9:final:16": {
+   "status": "needs_review",
+   "source": "tarix-9",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Qoraqalpoq shoirlari va asarlari to‘g‘ri juftlangan javobni toping.",
+   "options": [
+    "Ajiniyoz — «Shajara», Berdaq — «Bo‘zatov»",
+    "Kunxo‘ja — «Omongeldi», Berdaq — «Qirq qiz»",
+    "Berdaq — «Axmoq podsho», Ajiniyoz — «Qiz Mengesh bilan aytishuv»",
+    "Otash — «Xalq uchun», Ajiniyoz — «Edige»"
+   ],
+   "answer": 2,
+   "explanation": "«B-A-K-O»."
+  },
+  "tarix-9:final:25": {
+   "status": "needs_review",
+   "source": "tarix-9",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Buxoro amirlari to‘g‘ri xronologik tartibda berilgan javobni toping.",
+   "options": [
+    "Olimxon → Abdulahad → Muzaffar",
+    "Abdulahad → Muzaffar → Olimxon",
+    "Muzaffar → Olimxon → Abdulahad",
+    "Muzaffar → Abdulahad → Olimxon"
+   ],
+   "answer": 3,
+   "explanation": "«M-A-O»."
+  },
+  "tarix-9-jahon:q14:1": {
+   "status": "needs_review",
+   "source": "tarix-9-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "«Standard Oil» kompaniyasi asoschisi kim?",
+   "options": [
+    "Morgan",
+    "Rokfeller",
+    "Karnegi",
+    "Ford"
+   ],
+   "answer": 1,
+   "explanation": "«R-M-K-F»."
+  },
+  "tarix-9-jahon:q34:0": {
+   "status": "needs_review",
+   "source": "tarix-9-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "XX asr boshida mustaqil qolgan Afrika davlatlari qaysilar?",
+   "options": [
+    "Efiopiya va Liberiya",
+    "Misr va Sudan",
+    "Jazoir va Tunis",
+    "Kongo va Angola"
+   ],
+   "answer": 0,
+   "explanation": "«E-L»."
+  },
+  "tarix-9-jahon:midterm:0": {
+   "status": "needs_review",
+   "source": "tarix-9-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Monopoliya turlari va ularning mohiyati to‘g‘ri juftlangan javobni toping.",
+   "options": [
+    "Kartel — to‘liq birlashuv, Trest — narx kelishuvi",
+    "Kartel — narx va bozor kelishuvi, Trest — to‘liq birlashuv",
+    "Sindikat — turli tarmoqlar birlashmasi, Konsern — birgalikda sotish",
+    "Konsern — narx kelishuvi, Kartel — birgalikda sotish"
+   ],
+   "answer": 1,
+   "explanation": "«K-S-T-K»."
+  },
+  "tarix-9-jahon:final:8": {
+   "status": "needs_review",
+   "source": "tarix-9-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "AQSh trest «qirollari» va sohalari to‘g‘ri juftlangan javobni toping.",
+   "options": [
+    "Rokfeller — po‘lat, Karnegi — neft",
+    "Ford — bank, Morgan — avtomobil",
+    "Karnegi — avtomobil, Ford — neft",
+    "Rokfeller — neft, Karnegi — po‘lat, Ford — avtomobil"
+   ],
+   "answer": 3,
+   "explanation": "«R-M-K-F»."
+  },
+  "tarix-9-jahon:final:17": {
+   "status": "needs_review",
+   "source": "tarix-9-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Birinchi jahon urushi boshlanishiga oid sanalar to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "Sarayevo — 28-iyun, Serbiyaga urush — 28-iyul, Rossiyaga urush — 1-avgust",
+    "Sarayevo — 28-iyul, Serbiyaga urush — 1-avgust",
+    "Sarayevo — 1-avgust, Rossiyaga urush — 28-iyun",
+    "Sarayevo — 1908, urush — 1912"
+   ],
+   "answer": 0,
+   "explanation": "«28-28-1»."
+  },
+  "tarix-10-jahon:midterm:15": {
+   "status": "needs_review",
+   "source": "tarix-10-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Ittifoqchilar konferensiyalari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Yalta → Tehron → Potsdam",
+    "Tehron (1943) → Yalta (1945-fevral) → Potsdam (1945-yoz)",
+    "Potsdam → Yalta → Tehron",
+    "Tehron → Potsdam → Yalta"
+   ],
+   "answer": 1,
+   "explanation": "«T-Ya-P»."
+  },
+  "tarix-10-jahon:final:2": {
+   "status": "needs_review",
+   "source": "tarix-10-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "SSSR rahbarlari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Xrushchev → Stalin → Brejnev → Gorbachyov",
+    "Lenin → Stalin → Xrushchev → Brejnev → Andropov → Chernenko → Gorbachyov",
+    "Stalin → Brejnev → Xrushchev → Gorbachyov",
+    "Lenin → Xrushchev → Stalin → Gorbachyov"
+   ],
+   "answer": 1,
+   "explanation": "«S-X-B-A-Ch-G»."
+  },
+  "tarix-11:midterm:2": {
+   "status": "needs_review",
+   "source": "tarix-11",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Davlat ramzlari qabul qilingan sanalar to‘g‘ri berilgan javobni toping.",
+   "options": [
+    "Gerb — 1991-yil 18-noyabr, Bayroq — 1992-yil 2-iyul",
+    "Madhiya — 1991-yil, Gerb — 1993-yil",
+    "Bayroq — 1991-yil 18-noyabr, Gerb — 1992-yil 2-iyul, Madhiya — 1992-yil 10-dekabr",
+    "Barchasi 1992-yil 8-dekabrda"
+   ],
+   "answer": 2,
+   "explanation": "«B-G-M»."
+  },
+  "tarix-11-jahon:q15:0": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "BRIKS tarkibiga qaysi davlat kirmaydi?",
+   "options": [
+    "Braziliya",
+    "Hindiston",
+    "Yaponiya",
+    "Janubiy Afrika"
+   ],
+   "answer": 2,
+   "explanation": "B-R-I-K-S."
+  },
+  "tarix-11-jahon:midterm:12": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "AQSh prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Klinton → Bush (ota) → Obama → Bush (o‘g‘il)",
+    "Bush (ota) → Klinton → Bush (o‘g‘il) → Obama → Tramp",
+    "Obama → Klinton → Tramp",
+    "Bush (o‘g‘il) → Klinton → Obama"
+   ],
+   "answer": 1,
+   "explanation": "«B-K-B-O-T»."
+  },
+  "tarix-11-jahon:midterm:14": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Germaniya kanslerlari va ularning siyosati to‘g‘ri juftlangan javobni toping.",
+   "options": [
+    "Kol — Agenda 2010, Shryoder — birlashtirish",
+    "Merkel — birlashtirish kansleri",
+    "Shryoder — atom energetikasidan voz kechish",
+    "Kol — birlashtirish, Shryoder — «Agenda 2010», Merkel — birinchi ayol kansler"
+   ],
+   "answer": 3,
+   "explanation": "«K-Sh-M»."
+  },
+  "tarix-11-jahon:midterm:16": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Fransiya prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Shirak → Mitteran → Makron",
+    "Sarkozi → Shirak → Olland",
+    "Mitteran → Shirak → Sarkozi → Olland → Makron",
+    "Olland → Makron → Sarkozi"
+   ],
+   "answer": 2,
+   "explanation": "«M-Sh-S-O-M»."
+  },
+  "tarix-11-jahon:final:3": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Rossiya prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Putin → Yelsin → Medvedev",
+    "Yelsin → Putin → Medvedev → Putin",
+    "Medvedev → Putin → Yelsin",
+    "Gorbachyov → Medvedev → Putin"
+   ],
+   "answer": 1,
+   "explanation": "«Ye-P-M-P»."
+  },
+  "tarix-11-jahon:final:10": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Britaniya bosh vazirlari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Bler → Meyjor → Kemeron",
+    "Kemeron → Bler → Braun",
+    "Meyjor → Bler → Braun → Kemeron → Mey",
+    "Mey → Kemeron → Bler"
+   ],
+   "answer": 2,
+   "explanation": "«M-B-B-K-M»."
+  },
+  "tarix-11-jahon:final:19": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Eron prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
+   "options": [
+    "Ruhoniy → Xotamiy → Ahmadinajod",
+    "Ahmadinajod → Rafsanjoniy → Ruhoniy",
+    "Xotamiy → Rafsanjoniy → Ruhoniy",
+    "Rafsanjoniy → Xotamiy → Ahmadinajod → Ruhoniy"
+   ],
+   "answer": 3,
+   "explanation": "«R-X-A-R»."
+  },
+  "tarix-11-jahon:final:30": {
+   "status": "needs_review",
+   "source": "tarix-11-jahon",
+   "reasons": [
+    "izoh faqat eslatma (nega tushuntirilmagan)"
+   ],
+   "text": "Boltiqbo‘yi davlatlarining yevroga o‘tish tartibi?",
+   "options": [
+    "Litva → Latviya → Estoniya",
+    "Estoniya (2011) → Latviya (2014) → Litva (2015)",
+    "Latviya → Estoniya → Litva",
+    "Uchalasi 2004-yilda"
+   ],
+   "answer": 1,
+   "explanation": "«E-L-L»."
+  },
+  "MATH-8001710-43": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil yechim boshqa javob berdi (B): x²=10 da a=b=6, ab=36; 35 faqat x butun bo'lsa (shart matnda yo'q)"
+   ],
+   "text": "a=16−x², b=x²−4 va a,b∈N bo‘lsa, ab ning eng katta qiymatini toping.",
+   "options": [
+    "35",
+    "36",
+    "16",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "a+b=12 va x butun bo‘lganda 4<x²<16. Mos kvadrat x²=9, shunda a=7, b=5 va ab=35."
+  },
+  "MATH-8001711-31": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "f(x) funksiya grafigida x=-5, -4, -1 va 0 nuqtalardan qaysi birida hosila eng katta?",
+   "options": [
+    "-5",
+    "-1",
+    "0",
+    "-4"
+   ],
+   "answer": 0,
+   "explanation": "Grafik x=-5 atrofida eng tik o'sadi; qolgan nuqtalarda urinma qiyaligi kichik yoki manfiy."
+  },
+  "MATH-8001711-32": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: Venn diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Venn diagrammasidagi ma'lumotlarga ko'ra (A ∪ B) ∩ C' to'plamni toping.",
+   "options": [
+    "{1,2,6,8,10,12,14}",
+    "{1,2,5,6,7,8,10,12,14,15}",
+    "{1,6,10,12,14}",
+    "{1,2,4,6,8,9,10,12,14}"
+   ],
+   "answer": 0,
+   "explanation": "A yoki B ga kirib, C ga kirmaydigan elementlar 1,2,6,8,10,12,14."
+  },
+  "MATH-8001711-43": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Anvar qayiqda 3 km/soat, quruqlikda 5 km/soat yuradi. Rasmda OA=4 km va yordamchi uchburchak gipotenuzasi 7,5 km. Eng qisqa vaqtli yo'lda quruqlikdagi PB masofani necha daqiqada bosib o'tadi?",
+   "options": [
+    "56",
+    "55",
+    "54",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Vaqt funksiyasini minimallashtirishdan 3-4-5 uchburchak hosil bo'ladi. O'xshashlikda 5 dan 7,5 ga koeffitsiyent 1,5, PB=3·1,5=4,5 km; vaqt 4,5/5·60=54 daqiqa."
+  },
+  "MATH-8001711-54": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Berilgan f(x) grafigi uchun qaysi tenglik to'g'ri?",
+   "options": [
+    "f'(-1)+f(1)=0",
+    "f'(-1)+f(-1)=0",
+    "f'(-2)+f(-1)=0",
+    "f'(-1)+f(0)=0"
+   ],
+   "answer": 3,
+   "explanation": "x=-1 minimum nuqta, demak f'(-1)=0; grafikdan f(0)=0."
+  },
+  "MATH-8010023-32": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "shubha: sonli yechimda yagona ildiz ≈ −2,924 (mos), lekin javob taxminiy qiymat — savol matni buzilgan bo'lishi mumkin"
+   ],
+   "text": "x²·∛x+3^(2-x)=x²·3^(-x)+∛(x+2) tenglamaning barcha haqiqiy ildizlari yig'indisini toping.",
+   "options": [
+    "4",
+    "3",
+    "0",
+    "-2,924 (taxminan)"
+   ],
+   "answer": 3,
+   "explanation": "PDFdagi -3 varianti tenglamani qanoatlantirmaydi. Sonli tekshiruvda yagona ildiz x≈-2,92351; D varianti matematik qiymatga tuzatildi."
+  },
+  "MATH-8010023-35": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Qayiq tezligi 3 km/soat, quruqlikdagi tezlik 5 km/soat, OA=4 km va yordamchi gipotenuza 7,5 km. Optimal yo'lda PB masofada necha daqiqa yuriladi?",
+   "options": [
+    "56",
+    "54",
+    "55",
+    "60"
+   ],
+   "answer": 1,
+   "explanation": "Optimal shart 3-4-5 uchburchak beradi; o'xshashlikdan PB=4,5 km, vaqt 54 daqiqa."
+  },
+  "MATH-8010023-58": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "f'(x) grafigiga ko'ra f(x) funksiya [-3;5] da nechta lokal minimumga ega?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "Oraliqda f' manfiydan musbatga ikki marta o'tadi."
+  },
+  "MATH-8010023-MAJ-11": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β burchaklar uchun qaysi tenglik o'rinli?",
+   "options": [
+    "α+2β=180°",
+    "2α+β=90°",
+    "2α+β=180°",
+    "α+β=90°"
+   ],
+   "answer": 2,
+   "explanation": "Ikki qiya nur simmetrik; to'g'ri chiziq burchaklaridan 2α+β=180°."
+  },
+  "MATH-8010023-MAJ-12": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagrammada 2-korxonaning aprel oyidagi va 3-korxonaning mart oyidagi detallar soni yig'indisini toping.",
+   "options": [
+    "78",
+    "84",
+    "82",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "44+36=80."
+  },
+  "MATH-8010025-39": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Grafikdagi f(x) uchun qaysi tenglik to'g'ri?",
+   "options": [
+    "f'(-1)+f(6)=0",
+    "f'(3)+f(1)=0",
+    "f'(-1)+f(1)=0",
+    "f'(3)+f(2)=0"
+   ],
+   "answer": 0,
+   "explanation": "x=-1 ekstremum, f'(-1)=0; grafikdan f(6)=0."
+  },
+  "MATH-8010025-45": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "shubha: sonli yechimda yagona ildiz ≈ −4,999 (mos), lekin javob taxminiy qiymat — savol matni buzilgan bo'lishi mumkin"
+   ],
+   "text": "x²·⁵√x+5^(2-x)=x²·5^(-x)+⁵√(x+2) tenglamaning barcha haqiqiy ildizlari yig'indisini toping.",
+   "options": [
+    "6",
+    "-4,998935 (taxminan)",
+    "0",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "PDFdagi -5 tenglamani aynan qanoatlantirmaydi. Sonli yechim yagona x≈-4,998934656; B variant matematik qiymatga tuzatildi."
+  },
+  "MATH-8010025-49": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil yechim boshqa javob berdi (C): x²=10 da a=b=6, a²+b²=72; 74 faqat x butun bo'lsa (shart matnda yo'q)"
+   ],
+   "text": "a=16-x², b=x²-4 va a,b∈N bo'lsa, a²+b² ning eng kichik qiymatini toping.",
+   "options": [
+    "96",
+    "108",
+    "72",
+    "74"
+   ],
+   "answer": 3,
+   "explanation": "4<x²<16 va x butun; x²=9, a=7,b=5, yig'indi 74."
+  },
+  "MATH-8010025-MAJ-11": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β burchaklar uchun qaysi tenglik o'rinli?",
+   "options": [
+    "α+β=90°",
+    "2α+β=90°",
+    "α+2β=90°",
+    "2α+β=180°"
+   ],
+   "answer": 1,
+   "explanation": "Kataklar bo'yicha ikki qiya yo'nalishning burchaklari to'ldiruvchi; 2α+β=90°."
+  },
+  "MATH-8010025-MAJ-16": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagrammada 2-korxona aprel va 3-korxona mart ko'rsatkichlari yig'indisini toping.",
+   "options": [
+    "84",
+    "80",
+    "78",
+    "82"
+   ],
+   "answer": 1,
+   "explanation": "44+36=80."
+  },
+  "MATH-8033211-53": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Qayiqda 3 km/soat, quruqlikda 5 km/soat; OA=4 km va yordamchi masofa 7,5 km. Uyga eng kamida necha daqiqada yetadi?",
+   "options": [
+    "77",
+    "150",
+    "145",
+    "154"
+   ],
+   "answer": 3,
+   "explanation": "Optimal yo'lda suv masofa 5 km=100 daqiqa, quruqlik 4,5 km=54 daqiqa; jami154."
+  },
+  "MATH-8033211-MAJ-15": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β uchun qaysi tenglik o'rinli?",
+   "options": [
+    "2α+β=90°",
+    "α+β=90°",
+    "2α+β=180°",
+    "α+2β=90°"
+   ],
+   "answer": 0,
+   "explanation": "Kataklar yo'nalishidan 2α+β=90°."
+  },
+  "MATH-8033211-MAJ-18": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Chizmadagi o'tkir burchakni toping.",
+   "options": [
+    "∠AOD",
+    "∠BOD",
+    "∠AOC",
+    "∠BOC"
+   ],
+   "answer": 1,
+   "explanation": "OB va OD orasidagi burchak 90° dan kichik."
+  },
+  "MATH-8033212-58": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Qayiq tezligi3 km/soat, OA=4 km. Optimal yo'lda suvdan quruqlikka chiqish uchun necha daqiqa ketadi?",
+   "options": [
+    "110",
+    "120",
+    "90",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "Optimal suv yo'li 3-4-5 uchburchakdagi5 km; 5/3 soat=100 daqiqa."
+  },
+  "MATH-8033213-MAJ-11": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β burchaklar uchun qaysi tenglik o'rinli?",
+   "options": [
+    "2α+β=90°",
+    "α+β=90°",
+    "α+2β=180°",
+    "2α+β=180°"
+   ],
+   "answer": 3,
+   "explanation": "Simmetrik qiya chiziqlar va to'g'ri chiziq burchaklaridan 2α+β=180°."
+  },
+  "MATH-8033213-MAJ-17": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagrammada 1-korxona mart va 2-korxona may ko'rsatkichlari yig'indisini toping.",
+   "options": [
+    "88",
+    "86",
+    "92",
+    "84"
+   ],
+   "answer": 0,
+   "explanation": "48+40=88."
+  },
+  "MATH-8033214-MAJ-15": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β uchun qaysi tenglik o'rinli?",
+   "options": [
+    "2α+β=180°",
+    "α+β=90°",
+    "2α+β=90°",
+    "α+2β=90°"
+   ],
+   "answer": 2,
+   "explanation": "Katakli yo'nalishlardan 2α+β=90°."
+  },
+  "MATH-8033215-33": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Berilgan f'(x) grafigi bo'yicha f funksiyaning [-6;6] kesmadagi lokal minimumlari sonini toping.",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "Ikki ichki manfiydan musbatga o'tish va x=6 chegara minimumi: jami 3."
+  },
+  "MATH-8033215-41": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "takror variantlar"
+   ],
+   "text": "(2/(√10-1))^[9x²-(x-2)²]>1 tengsizlikni yeching.",
+   "options": [
+    "(-1/2;2/3)",
+    "(-∞;-1)∪(1/2;+∞)",
+    "(-∞;-1)∪(1/2;+∞)",
+    "(-1;1/2)"
+   ],
+   "answer": 3,
+   "explanation": "Asos 0 bilan 1 orasida; 4(2x-1)(x+1)<0."
+  },
+  "MATH-8033215-45": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Berilgan f va g grafiklari bo‘yicha f(x)>g(x) tengsizlik yechimini tanlang.",
+   "options": [
+    "(-∞;a)∪(b;e)∪(m;+∞)",
+    "(a;n)",
+    "(-∞;a)∪(c;d)∪(n;+∞)",
+    "(a;+∞)"
+   ],
+   "answer": 2,
+   "explanation": "f grafigi g dan x<a, c<x<d va x>n da yuqorida."
+  },
+  "MATH-8033215-51": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil yechim boshqa javob berdi (D): ildizlar −5 va 5 (x=−4 aniqlanish sohasiga kirmaydi), yig'indi 0; kalitdagi −4 noto'g'ri"
+   ],
+   "text": "√(x²+8x+15)+√(x²-x-20)=√(2x²+7x-5) tenglamaning haqiqiy ildizlari yig‘indisini toping.",
+   "options": [
+    "-4",
+    "-7",
+    "-12",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "Aniqlanish sohasi va kvadratlashdan ildizlar yig‘indisi -4."
+  },
+  "MATH-8033215-52": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: Venn diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Venn diagrammada (A'∪B')∩(A∪B) to'plam elementlarini aniqlang.",
+   "options": [
+    "{c,d,e,f,g,h}",
+    "{i,j,k}",
+    "{f,g,h}",
+    "{a,b,i,j,k}"
+   ],
+   "answer": 0,
+   "explanation": "Bu A va B ning simmetrik ayirmasi."
+  },
+  "MATH-8033215-MAJ-14": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β burchaklar uchun qaysi tenglik o‘rinli?",
+   "options": [
+    "2α+β=90°",
+    "α+2β=90°",
+    "2α+β=180°",
+    "α+β=90°"
+   ],
+   "answer": 1,
+   "explanation": "Katak yo‘nalishlaridan α+2β=90°."
+  },
+  "MATH-8033215-MAJ-15": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: matn noaniq (idish sig'imi berilmagan), rasmga bog'liq"
+   ],
+   "text": "1 m balandlikdagi silindrsimon idishga 5 litr suv quyilganda suv sathi x balandlikda. 2,5 litr uchun x ni toping.",
+   "options": [
+    "0,5",
+    "0,4",
+    "0,6",
+    "0,65"
+   ],
+   "answer": 0,
+   "explanation": "Bir xil kesimda yarim hajm yarim balandlik: 0,5 m."
+  },
+  "MATH-8033215-MAJ-20": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: AC qaysi tomon ekani chizmaga bog'liq"
+   ],
+   "text": "ABC to‘g‘ri burchakli uchburchak yuzi 54 cm², katetlardan biri 12 cm. AC ni toping.",
+   "options": [
+    "10",
+    "9",
+    "6",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "12·AC/2=54; AC=9."
+  },
+  "MATH-8033216-MAJ-11": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagrammada 2-korxonaning aprel oyidagi va 3-korxonaning mart oyidagi ishlab chiqarishlari yig'indisini toping.",
+   "options": [
+    "80",
+    "82",
+    "84",
+    "78"
+   ],
+   "answer": 0,
+   "explanation": "44+36=80."
+  },
+  "MATH-8033216-MAJ-13": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β burchaklar uchun qaysi tenglik o‘rinli?",
+   "options": [
+    "α+β=90°",
+    "2α+β=90°",
+    "2α+β=180°",
+    "α+2β=90°"
+   ],
+   "answer": 1,
+   "explanation": "Qiya yo‘nalishlardan 2α+β=90°."
+  },
+  "MATH-8033216-MAJ-14": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Tomoni 4 katak bo‘lgan kvadratdagi bo‘yalgan uchburchak yuzini toping (har katak eni 1 cm).",
+   "options": [
+    "6",
+    "8",
+    "16",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Uchburchak asosi 4, unga balandlik 2; S=4·2/2=4."
+  },
+  "MATH-9044418-47": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Berilgan f(x) grafigi bo‘yicha hosilalar taqqoslanishidan to‘g‘risini tanlang.",
+   "options": [
+    "f'(x12)>f'(x3)",
+    "f'(x8)>f'(x9)",
+    "f'(x9)<f'(x2)",
+    "f'(x12)<f'(x13)"
+   ],
+   "answer": 0,
+   "explanation": "x12 da grafik o‘sadi, x3 da esa qiyalik kichikroq."
+  },
+  "MATH-9044418-MAJ-12": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Chizmadagi shaklning qancha qismi bo‘yalgan?",
+   "options": [
+    "1/3",
+    "3/8",
+    "5/8",
+    "3/7"
+   ],
+   "answer": 1,
+   "explanation": "8 teng uchburchakdan 3 tasi bo‘yalgan."
+  },
+  "MATH-9044419-MAJ-11": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil yechim boshqa javob berdi (A): 9,7,8,6 raqamlaridan eng kichik son 6789; kalitdagi 6897 noto'g'ri"
+   ],
+   "text": "9786 sonining raqamlari o‘rnini almashtirib eng kichik sonni hosil qiling.",
+   "options": [
+    "6789",
+    "6897",
+    "6879",
+    "6987"
+   ],
+   "answer": 1,
+   "explanation": "Nol bo‘lmagan raqamlar o‘sish tartibida: 6879."
+  },
+  "MATH-9047254-MAJ-16": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagramma bo‘yicha 1-korxonaning aprel va 3-korxonaning may ko‘rsatkichlari yig‘indisini toping.",
+   "options": [
+    "80",
+    "78",
+    "79",
+    "77"
+   ],
+   "answer": 2,
+   "explanation": "45+34=79."
+  },
+  "MATH-9047254-MAJ-18": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β uchun to‘g‘ri tenglikni tanlang.",
+   "options": [
+    "α+2β=90°",
+    "α+β=90°",
+    "2α+β=180°",
+    "2α+β=90°"
+   ],
+   "answer": 3,
+   "explanation": "Katak yo‘nalishlaridan 2α+β=90°."
+  },
+  "MATH-9047256-MAJ-13": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagramma bo‘yicha 1-korxonaning aprel va 3-korxonaning may ko‘rsatkichlari yig‘indisini toping.",
+   "options": [
+    "80",
+    "77",
+    "79",
+    "78"
+   ],
+   "answer": 2,
+   "explanation": "45+34=79."
+  },
+  "MATH-9047256-MAJ-14": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli chizmadagi α va β uchun to‘g‘ri tenglikni tanlang.",
+   "options": [
+    "α+β=90°",
+    "α+2β=90°",
+    "2α+β=90°",
+    "2α+β=180°"
+   ],
+   "answer": 2,
+   "explanation": "Katak yo‘nalishlaridan 2α+β=90°."
+  },
+  "MATH-9047258-MAJ-20": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagramma bo‘yicha 2-korxonaning aprel va 3-korxonaning mart ko‘rsatkichlari yig‘indisini toping.",
+   "options": [
+    "84",
+    "80",
+    "78",
+    "82"
+   ],
+   "answer": 1,
+   "explanation": "44+36=80."
+  },
+  "MATH-9063652-32": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Qayiq tezligi 3 km/soat, quruqlikda 5 km/soat; chizmadagi masofalar 4 km va 7,5 km. Uyga eng kamida necha daqiqada yetadi?",
+   "options": [
+    "77",
+    "150",
+    "154",
+    "145"
+   ],
+   "answer": 2,
+   "explanation": "Optimal yo‘lda suvga 100 va quruqlikka 54 daqiqa: jami 154."
+  },
+  "MATH-9063652-35": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: Venn diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Venn diagramma bo‘yicha (A∪B)∩C' elementlarini toping.",
+   "options": [
+    "{3,6,7,8,13,14,15,19}",
+    "{6,8,13,14,15,19}",
+    "{3,6,7,8,13,14,15,16,18,19,20}",
+    "{1,2,3,4,5,6,7,8,9,13,14,15,19}"
+   ],
+   "answer": 0,
+   "explanation": "A yoki B ga kirib, C ga kirmaydigan elementlar birinchi to‘plamni beradi."
+  },
+  "MATH-9063652-38": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: grafiksiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Berilgan f'(x) grafigi bo‘yicha f funksiyaning [-3;5] kesmadagi lokal minimumlari sonini toping.",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "f' manfiydan musbatga bir marta o‘tadi va x=5 kamayuvchi chegara minimumi; jami 2."
+  },
+  "MATH-9063652-MAJ-14": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagramma bo‘yicha 1-korxonaning aprel va 3-korxonaning may ko‘rsatkichlari yig‘indisini toping.",
+   "options": [
+    "77",
+    "79",
+    "78",
+    "80"
+   ],
+   "answer": 1,
+   "explanation": "45+34=79."
+  },
+  "MATH-8001710-MAJ-11": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagramma bo‘yicha 1-korxonaning mart va 2-korxonaning may ko‘rsatkichlari yig‘indisini toping.",
+   "options": [
+    "86",
+    "84",
+    "92",
+    "88"
+   ],
+   "answer": 3,
+   "explanation": "48+40=88."
+  },
+  "MATH-8001710-MAJ-12": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli V shaklidagi chizmada α va β uchun to‘g‘ri tenglikni tanlang.",
+   "options": [
+    "α+β=90°",
+    "α+2β=180°",
+    "2α+β=180°",
+    "2α+β=90°"
+   ],
+   "answer": 2,
+   "explanation": "Simmetrik qiya chiziqlar va to‘g‘ri chiziqdan 2α+β=180°."
+  },
+  "MATH-8001711-MAJ-14": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: diagrammasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Diagrammada palovni yoqtiruvchilar manti yoqtiruvchilardan nechta ko‘p?",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "19-12=7."
+  },
+  "MATH-8001711-MAJ-15": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Katakli V shaklidagi chizmada α va β uchun to‘g‘ri tenglikni tanlang.",
+   "options": [
+    "2α+β=90°",
+    "α+2β=180°",
+    "2α+β=180°",
+    "α+β=90°"
+   ],
+   "answer": 2,
+   "explanation": "2α+β=180°."
+  },
+  "MATH-8001711-MAJ-20": {
+   "status": "needs_review",
+   "source": "math-mock",
+   "reasons": [
+    "mustaqil tekshirib bo'lmadi: rasmli: chizmasiz mustaqil yechib bo'lmadi"
+   ],
+   "text": "Chizmadagi o‘tmas burchakni tanlang.",
+   "options": [
+    "∠AOC",
+    "∠AOD",
+    "∠BOC",
+    "∠BOD"
+   ],
+   "answer": 1,
+   "explanation": "OA va OD nurlari orasidagi ∠AOD o‘tmas."
+  }
+ }
+}
