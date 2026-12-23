@@ -1,0 +1,7 @@
+Bu papkadagi 3D modellar BodyParts3D ma'lumotlar bazasidan olingan:
+BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+Mitsuhashi N. et al. BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids Res. 2009. https://doi.org/10.1093/nar/gkn613
+
+O'zgartirishlar: tanlangan a'zolar birlashtirildi, meshoptimizer bilan soddalashtirildi, koordinatalar 16 bitga kvantlandi (JSON: min, size, p = Uint16 base64 pozitsiyalar, i = indekslar).
+Shu fayllar ham CC BY-SA 2.1 JP litsenziyasi ostida tarqatiladi.

@@ -24,7 +24,7 @@ function json(status, payload, headers = {}) {
 }
 
 let tableReady = null;
-function ensureTable(sql) {
+export function ensureTable(sql) {
   tableReady ??= (async () => {
     await sql`
       CREATE TABLE IF NOT EXISTS app_lab_attempts (

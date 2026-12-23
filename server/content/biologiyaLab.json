@@ -1,0 +1,979 @@
+{
+ "version": 1,
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY-SA 2.1 Japan",
+ "topics": [
+  {
+   "id": "osimlik",
+   "grade": 5,
+   "gradeLabel": "5–6-sinf",
+   "group": "Hujayra",
+   "title": "O'simlik hujayrasi",
+   "desc": "Hujayra devori, xloroplastlar va katta vakuola ichini oching.",
+   "icon": "cell",
+   "parts": [
+    {
+     "id": "devor",
+     "name": "Hujayra devori"
+    },
+    {
+     "id": "membrana",
+     "name": "Hujayra membranasi"
+    },
+    {
+     "id": "vakuola",
+     "name": "Markaziy vakuola"
+    },
+    {
+     "id": "yadro",
+     "name": "Yadro"
+    },
+    {
+     "id": "yadrocha",
+     "name": "Yadrocha"
+    },
+    {
+     "id": "xromatin",
+     "name": "Xromatin"
+    },
+    {
+     "id": "xloroplast",
+     "name": "Xloroplast"
+    },
+    {
+     "id": "mito",
+     "name": "Mitoxondriya"
+    },
+    {
+     "id": "er",
+     "name": "Endoplazmatik to‘r"
+    },
+    {
+     "id": "golji",
+     "name": "Golji apparati"
+    },
+    {
+     "id": "ribosoma",
+     "name": "Ribosomalar"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "xloroplast",
+     "q": "Fotosintez qiladigan organoidni toping."
+    },
+    {
+     "t": "find",
+     "part": "vakuola",
+     "q": "Hujayra shirasi to'plangan eng katta pufakni toping."
+    },
+    {
+     "t": "find",
+     "part": "yadro",
+     "q": "Irsiy axborot saqlanadigan qismni toping."
+    },
+    {
+     "t": "mcq",
+     "q": "Qaysi organoid faqat o'simlik hujayrasida bo'ladi?",
+     "a": [
+      "Mitoxondriya",
+      "Xloroplast",
+      "Ribosoma"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "Hujayra devori asosan nimadan iborat?",
+     "a": [
+      "Selluloza",
+      "Oqsil",
+      "Yog'"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "hayvon",
+   "grade": 5,
+   "gradeLabel": "5–6-sinf",
+   "group": "Hujayra",
+   "title": "Hayvon hujayrasi",
+   "desc": "Mitoxondriya, lizosoma va sentriolalarni topib o‘rganing.",
+   "icon": "acell",
+   "parts": [
+    {
+     "id": "membrana",
+     "name": "Hujayra membranasi"
+    },
+    {
+     "id": "yadro",
+     "name": "Yadro"
+    },
+    {
+     "id": "yadrocha",
+     "name": "Yadrocha"
+    },
+    {
+     "id": "xromatin",
+     "name": "Xromatin"
+    },
+    {
+     "id": "mito",
+     "name": "Mitoxondriya"
+    },
+    {
+     "id": "er",
+     "name": "Donador EPT"
+    },
+    {
+     "id": "silliq",
+     "name": "Silliq EPT"
+    },
+    {
+     "id": "golji",
+     "name": "Golji apparati"
+    },
+    {
+     "id": "lizosoma",
+     "name": "Lizosoma"
+    },
+    {
+     "id": "sentriola",
+     "name": "Hujayra markazi"
+    },
+    {
+     "id": "ribosoma",
+     "name": "Ribosomalar"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "mito",
+     "q": "Hujayraga energiya beradigan organoidni toping."
+    },
+    {
+     "t": "find",
+     "part": "lizosoma",
+     "q": "Hazm qiluvchi fermentlari bor pufakchani toping."
+    },
+    {
+     "t": "find",
+     "part": "sentriola",
+     "q": "Bo'linishda qatnashadigan hujayra markazini toping."
+    },
+    {
+     "t": "mcq",
+     "q": "Hayvon hujayrasida qaysi qism yo‘q?",
+     "a": [
+      "Hujayra devori",
+      "Membrana",
+      "Yadro"
+     ],
+     "c": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Oqsilni qaysi organoid hosil qiladi?",
+     "a": [
+      "Lizosoma",
+      "Ribosoma",
+      "Golji apparati"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "mikroskop",
+   "grade": 5,
+   "gradeLabel": "5–6-sinf",
+   "group": "Hujayra",
+   "title": "Virtual mikroskop",
+   "desc": "Mikroskop qismlari, so'ng piyoz po'sti, qon va bargni okulyardan ko'ring.",
+   "icon": "scope",
+   "parts": [
+    {
+     "id": "okulyar",
+     "name": "Okulyar"
+    },
+    {
+     "id": "tubus",
+     "name": "Tubus"
+    },
+    {
+     "id": "revolver",
+     "name": "Revolver"
+    },
+    {
+     "id": "obyektiv",
+     "name": "Obyektivlar"
+    },
+    {
+     "id": "stolcha",
+     "name": "Predmet stolchasi"
+    },
+    {
+     "id": "preparat",
+     "name": "Preparat"
+    },
+    {
+     "id": "diafragma",
+     "name": "Diafragma"
+    },
+    {
+     "id": "yoritgich",
+     "name": "Yoritgich"
+    },
+    {
+     "id": "makrovint",
+     "name": "Makrovint"
+    },
+    {
+     "id": "mikrovint",
+     "name": "Mikrovint"
+    },
+    {
+     "id": "shtativ",
+     "name": "Shtativ va asos"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "okulyar",
+     "q": "Ko'z bilan qaraladigan qismni toping."
+    },
+    {
+     "t": "find",
+     "part": "obyektiv",
+     "q": "Preparatga eng yaqin turgan linzalarni toping."
+    },
+    {
+     "t": "find",
+     "part": "makrovint",
+     "q": "Taxminiy (katta) fokuslash murvatini toping."
+    },
+    {
+     "t": "check",
+     "q": "Okulyardan qarang: piyoz po'stini 10x obyektivda (100 marta) aniq ko'ring.",
+     "hint": "Tajriba bo'limidagi «Okulyardan qarash» tugmasini bosing, so'ng makro va mikrovintni bura boshlang.",
+     "check": "scope100"
+    },
+    {
+     "t": "mcq",
+     "q": "Okulyar 10x, obyektiv 40x bo‘lsa, umumiy kattalashtirish qancha?",
+     "a": [
+      "50 marta",
+      "400 marta",
+      "4000 marta"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "skelet",
+   "grade": 8,
+   "gradeLabel": "8-sinf",
+   "group": "Odam anatomiyasi",
+   "title": "Odam skeleti",
+   "desc": "Teri ostidagi suyaklarni oching: bosh suyagi, umurtqa, qovurg'alar.",
+   "icon": "bone",
+   "parts": [
+    {
+     "id": "bosh",
+     "name": "Bosh suyagi"
+    },
+    {
+     "id": "jag",
+     "name": "Pastki jag'"
+    },
+    {
+     "id": "umurtqa",
+     "name": "Umurtqa pog'onasi"
+    },
+    {
+     "id": "qovurga",
+     "name": "Qovurg'alar"
+    },
+    {
+     "id": "tosh",
+     "name": "To'sh suyagi"
+    },
+    {
+     "id": "omrov",
+     "name": "O'mrov suyagi"
+    },
+    {
+     "id": "kurak",
+     "name": "Kurak"
+    },
+    {
+     "id": "yelka",
+     "name": "Yelka suyagi"
+    },
+    {
+     "id": "bilak",
+     "name": "Bilak suyaklari"
+    },
+    {
+     "id": "qolp",
+     "name": "Qo'l panjasi"
+    },
+    {
+     "id": "tos",
+     "name": "Tos suyaklari"
+    },
+    {
+     "id": "son",
+     "name": "Son suyagi"
+    },
+    {
+     "id": "tizza",
+     "name": "Tizza qopqog'i"
+    },
+    {
+     "id": "boldir",
+     "name": "Boldir suyaklari"
+    },
+    {
+     "id": "oyoqp",
+     "name": "Oyoq panjasi"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "son",
+     "q": "Tanadagi eng uzun suyakni toping."
+    },
+    {
+     "t": "find",
+     "part": "bosh",
+     "q": "Miyani himoya qiladigan suyakni toping."
+    },
+    {
+     "t": "find",
+     "part": "qovurga",
+     "q": "Yurak va o'pkani o'rab turgan suyaklarni toping."
+    },
+    {
+     "t": "mcq",
+     "q": "Katta yoshdagi odam skeletida taxminan nechta suyak bor?",
+     "a": [
+      "106",
+      "206",
+      "306"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "Qovurg'alar necha juft?",
+     "a": [
+      "10",
+      "12",
+      "14"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "yurak",
+   "grade": 8,
+   "gradeLabel": "8-sinf",
+   "group": "Odam anatomiyasi",
+   "title": "Yurak va qon aylanishi",
+   "desc": "Uruvchi yurakni kesib, kameralar va qon oqimini kuzating.",
+   "icon": "heart",
+   "parts": [
+    {
+     "id": "miokard",
+     "name": "Yurak devori (miokard)"
+    },
+    {
+     "id": "ong_b",
+     "name": "O'ng bo'lmacha"
+    },
+    {
+     "id": "chap_b",
+     "name": "Chap bo'lmacha"
+    },
+    {
+     "id": "ong_q",
+     "name": "O'ng qorincha"
+    },
+    {
+     "id": "chap_q",
+     "name": "Chap qorincha"
+    },
+    {
+     "id": "aorta",
+     "name": "Aorta"
+    },
+    {
+     "id": "opka_a",
+     "name": "O'pka arteriyasi"
+    },
+    {
+     "id": "opka_v",
+     "name": "O'pka venalari"
+    },
+    {
+     "id": "kovak",
+     "name": "Kovak venalar"
+    },
+    {
+     "id": "toj",
+     "name": "Toj arteriyalar"
+    },
+    {
+     "id": "yvena",
+     "name": "Yurak venalari"
+    },
+    {
+     "id": "klapan",
+     "name": "O'pka arteriyasi klapani"
+    },
+    {
+     "id": "sorgich",
+     "name": "So'rg'ichsimon mushaklar"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "chap_q",
+     "q": "Qonni butun tanaga haydaydigan kamerani toping.",
+     "hint": "Maslahat: qatlamni ochib (yurakni kesib), devorning chap pastki ichki qismini bosing."
+    },
+    {
+     "t": "find",
+     "part": "aorta",
+     "q": "Tanadagi eng yirik arteriyani toping."
+    },
+    {
+     "t": "find",
+     "part": "kovak",
+     "q": "Tanadan qonni o'ng bo'lmachaga olib keladigan venalarni toping."
+    },
+    {
+     "t": "mcq",
+     "q": "Tinch holatda yurak bir daqiqada taxminan necha marta uradi?",
+     "a": [
+      "30–40",
+      "60–80",
+      "150–200"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "Kislorodga boy qon tanaga qaysi tomir orqali chiqadi?",
+     "a": [
+      "Aorta",
+      "O'pka arteriyasi",
+      "Kovak vena"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "tana",
+   "grade": 8,
+   "gradeLabel": "8-sinf",
+   "group": "Odam anatomiyasi",
+   "title": "Odam tanasi: hammasi birga",
+   "desc": "Skelet ichida miya, yurak, o'pka va boshqa a'zolar o'z joyida. Qatlamlarni ochib ko'ring.",
+   "icon": "body",
+   "parts": [
+    {
+     "id": "skelet",
+     "name": "Skelet"
+    },
+    {
+     "id": "miya",
+     "name": "Bosh miya"
+    },
+    {
+     "id": "yurak",
+     "name": "Yurak va qon tomirlari"
+    },
+    {
+     "id": "nafas",
+     "name": "O'pka va nafas yo'llari"
+    },
+    {
+     "id": "hazm",
+     "name": "Hazm qilish a'zolari"
+    },
+    {
+     "id": "buyrak",
+     "name": "Ayirish a'zolari"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "yurak",
+     "q": "Qonni butun tanaga haydaydigan a‘zoni toping.",
+     "hint": "Maslahat: qatlamni ochib, skeletni yashiring."
+    },
+    {
+     "t": "find",
+     "part": "miya",
+     "q": "Butun tanani boshqaradigan a‘zoni toping."
+    },
+    {
+     "t": "find",
+     "part": "hazm",
+     "q": "Ovqatni hazm qiladigan a'zolarni toping."
+    },
+    {
+     "t": "mcq",
+     "q": "Diafragma qaysi ikki bo'shliqni ajratadi?",
+     "a": [
+      "Ko'krak va qorin",
+      "Bosh va ko'krak",
+      "Qorin va tos"
+     ],
+     "c": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Qaysi a'zo ko'krak qafasida joylashgan?",
+     "a": [
+      "Jigar",
+      "Yurak",
+      "Buyrak"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "miya",
+   "grade": 8,
+   "gradeLabel": "8-sinf",
+   "group": "Odam anatomiyasi",
+   "title": "Bosh miya",
+   "desc": "Miya bo'laklari, miyacha va miya ustunini o'rtasidan kesib ko'ring.",
+   "icon": "brain",
+   "parts": [
+    {
+     "id": "peshona",
+     "name": "Peshona bo'lagi"
+    },
+    {
+     "id": "tepa",
+     "name": "Tepa bo'lagi"
+    },
+    {
+     "id": "chakka",
+     "name": "Chakka bo'lagi"
+    },
+    {
+     "id": "ensa",
+     "name": "Ensa bo'lagi"
+    },
+    {
+     "id": "oqmodda",
+     "name": "Oq modda"
+    },
+    {
+     "id": "miyacha",
+     "name": "Miyacha"
+    },
+    {
+     "id": "korik",
+     "name": "Varoliy ko'prigi"
+    },
+    {
+     "id": "uzunchoq",
+     "name": "Uzunchoq miya"
+    },
+    {
+     "id": "orta",
+     "name": "O'rta miya"
+    },
+    {
+     "id": "talamus",
+     "name": "Oraliq miya"
+    },
+    {
+     "id": "qadoq",
+     "name": "Qadoqsimon tana"
+    },
+    {
+     "id": "qorincha",
+     "name": "Miya qorinchalari"
+    },
+    {
+     "id": "limbik",
+     "name": "Limbik tizim"
+    },
+    {
+     "id": "yadrolar",
+     "name": "Po'stloq osti yadrolari"
+    },
+    {
+     "id": "korish",
+     "name": "Ko‘ruv nervlari"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "miyacha",
+     "q": "Muvozanatni saqlaydigan qismni toping."
+    },
+    {
+     "t": "find",
+     "part": "ensa",
+     "q": "Ko'rish markazi joylashgan bo'lakni toping."
+    },
+    {
+     "t": "find",
+     "part": "uzunchoq",
+     "q": "Nafas va yurak urishi markazlari joylashgan qismni toping.",
+     "hint": "Maslahat: miya ustunining eng pastki qismiga qarang."
+    },
+    {
+     "t": "mcq",
+     "q": "Bosh miyaning katta yarim sharlari nechta?",
+     "a": [
+      "1 ta",
+      "2 ta",
+      "4 ta"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "Eshitish markazi qaysi bo‘lakda joylashgan?",
+     "a": [
+      "Ensa",
+      "Chakka",
+      "Peshona"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "nafas",
+   "grade": 8,
+   "gradeLabel": "8-sinf",
+   "group": "Odam anatomiyasi",
+   "title": "Nafas olish tizimi",
+   "desc": "Nafas olayotgan o'pka, traxeya va bronxlar daraxti, diafragma.",
+   "icon": "lung",
+   "parts": [
+    {
+     "id": "hiqildoq",
+     "name": "Hiqildoq"
+    },
+    {
+     "id": "traxeya",
+     "name": "Traxeya (kekirdak)"
+    },
+    {
+     "id": "bronx",
+     "name": "Bronxlar daraxti"
+    },
+    {
+     "id": "ong_opka",
+     "name": "O'ng o'pka"
+    },
+    {
+     "id": "chap_opka",
+     "name": "Chap o'pka"
+    },
+    {
+     "id": "diafragma",
+     "name": "Diafragma"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "traxeya",
+     "q": "Havoni o‘pkaga olib boradigan tog‘ayli nayni toping."
+    },
+    {
+     "t": "find",
+     "part": "diafragma",
+     "q": "Nafas olishda asosiy ish bajaradigan gumbazsimon muskulni toping."
+    },
+    {
+     "t": "find",
+     "part": "chap_opka",
+     "q": "Ikki bo'lakdan iborat o'pkani toping.",
+     "hint": "Maslahat: odam bizga qarab turibdi, uning chap tomoni ekranda o'ngda."
+    },
+    {
+     "t": "mcq",
+     "q": "O'ng o'pka necha bo'lakdan iborat?",
+     "a": [
+      "2 ta",
+      "3 ta",
+      "4 ta"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "Gaz almashinuvi o'pkaning qayerida bo'ladi?",
+     "a": [
+      "Bronxlarda",
+      "Alveolalarda",
+      "Traxeyada"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "hazm",
+   "grade": 8,
+   "gradeLabel": "8-sinf",
+   "group": "Odam anatomiyasi",
+   "title": "Hazm qilish tizimi",
+   "desc": "Qizilo'ngachdan to'g'ri ichakkacha: oshqozon, jigar, ichaklar.",
+   "icon": "stomach",
+   "parts": [
+    {
+     "id": "qizilongach",
+     "name": "Qizilo'ngach"
+    },
+    {
+     "id": "oshqozon",
+     "name": "Oshqozon"
+    },
+    {
+     "id": "jigar",
+     "name": "Jigar"
+    },
+    {
+     "id": "otpufak",
+     "name": "O't pufagi"
+    },
+    {
+     "id": "meda_osti",
+     "name": "Me'da osti bezi"
+    },
+    {
+     "id": "onikki",
+     "name": "O'n ikki barmoqli ichak"
+    },
+    {
+     "id": "ingichka",
+     "name": "Ingichka ichak"
+    },
+    {
+     "id": "yogon",
+     "name": "Yo'g'on ichak"
+    },
+    {
+     "id": "korichak",
+     "name": "Chuvalchangsimon o‘simta"
+    },
+    {
+     "id": "togri",
+     "name": "To'g'ri ichak"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "jigar",
+     "q": "Tanadagi eng yirik bezni toping."
+    },
+    {
+     "t": "find",
+     "part": "oshqozon",
+     "q": "Ovqat kislotali shira bilan aralashadigan a‘zoni toping."
+    },
+    {
+     "t": "find",
+     "part": "ingichka",
+     "q": "Moddalar qonga so‘riladigan eng uzun ichakni toping."
+    },
+    {
+     "t": "mcq",
+     "q": "O't suyuqligi qayerda ishlab chiqariladi?",
+     "a": [
+      "O't pufagida",
+      "Jigarda",
+      "Oshqozonda"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "Insulin gormonini qaysi a‘zo ishlab chiqaradi?",
+     "a": [
+      "Me'da osti bezi",
+      "Jigar",
+      "Oshqozon"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "buyrak",
+   "grade": 8,
+   "gradeLabel": "8-sinf",
+   "group": "Odam anatomiyasi",
+   "title": "Ayirish tizimi",
+   "desc": "Buyraklar, siydik yo'llari, qovuq va buyrak usti bezlari.",
+   "icon": "kidney",
+   "parts": [
+    {
+     "id": "buyraklar",
+     "name": "Buyraklar"
+    },
+    {
+     "id": "siydik_yoli",
+     "name": "Siydik yo'llari"
+    },
+    {
+     "id": "qovuq",
+     "name": "Siydik pufagi (qovuq)"
+    },
+    {
+     "id": "usti_bez",
+     "name": "Buyrak usti bezlari"
+    },
+    {
+     "id": "aorta",
+     "name": "Aorta"
+    },
+    {
+     "id": "kovak",
+     "name": "Pastki kovak vena"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "buyraklar",
+     "q": "Qonni filtrlab siydik hosil qiladigan a‘zoni toping."
+    },
+    {
+     "t": "find",
+     "part": "qovuq",
+     "q": "Siydik to‘planadigan a‘zoni toping."
+    },
+    {
+     "t": "find",
+     "part": "usti_bez",
+     "q": "Adrenalin ishlab chiqaradigan bezni toping."
+    },
+    {
+     "t": "mcq",
+     "q": "Buyrakning tuzilish va ish birligi nima?",
+     "a": [
+      "Neyron",
+      "Nefron",
+      "Alveola"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "Siydik buyrakdan qovuqqa nima orqali boradi?",
+     "a": [
+      "Siydik yo'li",
+      "Kovak vena",
+      "Aorta"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "dnk",
+   "grade": 9,
+   "gradeLabel": "9–11-sinf",
+   "group": "Genetika",
+   "title": "DNK molekulasi",
+   "desc": "Qo'sh spiralni aylantiring va replikatsiyada ochilishini ko'ring.",
+   "icon": "dna",
+   "parts": [
+    {
+     "id": "fosfat",
+     "name": "Fosfat guruhi"
+    },
+    {
+     "id": "qand",
+     "name": "Dezoksiriboza (qand)"
+    },
+    {
+     "id": "A",
+     "name": "Adenin (A)"
+    },
+    {
+     "id": "T",
+     "name": "Timin (T)"
+    },
+    {
+     "id": "G",
+     "name": "Guanin (G)"
+    },
+    {
+     "id": "C",
+     "name": "Sitozin (C)"
+    },
+    {
+     "id": "H",
+     "name": "Vodorod bog‘lari"
+    }
+   ],
+   "tasks": [
+    {
+     "t": "find",
+     "part": "A",
+     "q": "Adenin (A) asosini toping.",
+     "hint": "Ranglar: A qizil, T ko‘k, G yashil, C binafsha. Yorliqlarni yoqib ko‘ring."
+    },
+    {
+     "t": "find",
+     "part": "C",
+     "q": "Guanin bilan juftlashadigan asosni toping."
+    },
+    {
+     "t": "find",
+     "part": "fosfat",
+     "q": "Zanjirning tashqi tayanch qismidagi fosfat guruhini toping."
+    },
+    {
+     "t": "mcq",
+     "q": "Adenin qaysi asos bilan juftlashadi?",
+     "a": [
+      "Guanin",
+      "Timin",
+      "Sitozin"
+     ],
+     "c": 1
+    },
+    {
+     "t": "mcq",
+     "q": "DNK molekulasi qanday shaklda?",
+     "a": [
+      "Qo'sh spiral",
+      "Halqa",
+      "Bitta tekis zanjir"
+     ],
+     "c": 0
+    }
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { gsap } from 'gsap'
 import { useTranslation } from 'react-i18next'
-import { HiArrowLeft, HiArrowRight, HiBookOpen } from 'react-icons/hi'
+import { HiArrowLeft, HiArrowRight, HiBookOpen, HiCube } from 'react-icons/hi'
 import { findKonspektCourse, localize } from '../data/konspekt'
 import { HistoryProgram } from './HistoryGradePage'
 
@@ -10,7 +10,7 @@ const GRADES = ['6', '7', '8', '9', '10', '11']
 // Bir sinfga bitta konspekt kursi bo'lgan fanlar (fizika, biologiya). Tailwind klasslari to'liq yozilgan — purge ularni topishi uchun.
 const SUBJECTS = {
   fizika: { path: '/subjects/fizika', i18n: 'physics', count: 'chapters', hero: 'bg-[radial-gradient(circle_at_top_right,rgba(14,165,233,.15),transparent_35%)]', accent: 'text-sky-600', countColor: 'text-sky-500', icon: 'bg-sky-100 text-sky-600 dark:bg-sky-500/10', hover: 'hover:border-sky-300' },
-  biologiya: { path: '/subjects/biologiya', i18n: 'biology', count: 'topics', hero: 'bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.15),transparent_35%)]', accent: 'text-emerald-600', countColor: 'text-emerald-500', icon: 'bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10', hover: 'hover:border-emerald-300' },
+  biologiya: { path: '/subjects/biologiya', i18n: 'biology', count: 'topics', hero: 'bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.15),transparent_35%)]', accent: 'text-emerald-600', countColor: 'text-emerald-500', icon: 'bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10', hover: 'hover:border-emerald-300', lab: '/subjects/biologiya/laboratoriya' },
 }
 
 function KonspektGradesPage({ subject }) {
@@ -23,7 +23,13 @@ function KonspektGradesPage({ subject }) {
   return <div className="space-y-7">
     <Link to="/subjects" className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft/> {t('konspekt.backToSubjects')}</Link>
     <section className={`hero-panel ${ui.hero}`}><p className={`eyebrow ${ui.accent}`}>{t(`${ui.i18n}.subject`)}</p><h1 className="page-title">{t('konspekt.chooseGrade')}</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t(`${ui.i18n}.gradesInfo`)}</p></section>
-    <section ref={grid} className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{courses.map(course => {
+    <section ref={grid} className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{ui.lab && <Link data-grade to={ui.lab} className={`group card-panel p-6 transition hover:-translate-y-1 ${ui.hover} hover:shadow-xl`}>
+        <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white"><HiCube className="h-6 w-6"/></span>
+        <p className={`mt-5 text-xs font-bold uppercase tracking-widest ${ui.countColor}`}>{t('biolab.labCount')}</p>
+        <h2 className="mt-2 text-2xl font-black">{t('biolab.labCard')}</h2>
+        <p className="mt-2 min-h-10 text-sm text-slate-500">{t('biolab.labCardText')}</p>
+        <div className={`mt-5 flex items-center justify-between border-t border-slate-100 pt-4 text-sm font-bold ${ui.accent} dark:border-slate-800`}>{t('biolab.enter')} <HiArrowRight className="transition group-hover:translate-x-1"/></div>
+      </Link>}{courses.map(course => {
       const entry = localize(course, i18n.language)
       return <Link data-grade key={entry.grade} to={`${ui.path}/grade/${entry.grade}`} className={`group card-panel p-6 transition hover:-translate-y-1 ${ui.hover} hover:shadow-xl`}>
         <span className={`grid h-12 w-12 place-items-center rounded-2xl ${ui.icon}`}><HiBookOpen className="h-6 w-6"/></span>

@@ -47,6 +47,8 @@ const SubscriptionPage = lazyPage(() => import('./pages/SubscriptionPage'), 'Sub
 const ChemistryLabPage = lazyPage(() => import('./pages/ChemistryLabPage'), 'ChemistryLabPage')
 const ChemistryLabListPage = lazyPage(() => import('./pages/ChemistryLabListPage'), 'ChemistryLabListPage')
 const ChemistrySubjectPage = lazyPage(() => import('./pages/ChemistrySubjectPage'), 'ChemistrySubjectPage')
+const BiologyLabListPage = lazyPage(() => import('./pages/BiologyLabListPage'), 'BiologyLabListPage')
+const BiologyLabPage = lazyPage(() => import('./pages/BiologyLabPage'), 'BiologyLabPage')
 
 const SESSION_HINT = 'ca:had-session'
 
@@ -155,6 +157,8 @@ function App() {
                   <Route path="/subjects/fizika/grade/:gradeId" element={<PhysicsGradePage />} />
                   <Route path="/subjects/biologiya" element={<BiologyGradesPage />} />
                   <Route path="/subjects/biologiya/grade/:gradeId" element={<BiologyGradePage />} />
+                  <Route path="/subjects/biologiya/laboratoriya" element={<BiologyLabListPage />} />
+                  <Route path="/subjects/biologiya/laboratoriya/:topicId" element={<BiologyLabPage />} />
                   <Route path="/subjects/ona-tili-adabiyot" element={<LanguageLiteratureGradesPage />} />
                   <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId" element={<LanguageLiteratureGradePage />} />
                   <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId/:section" element={<LanguageLiteratureGradePage />} />
