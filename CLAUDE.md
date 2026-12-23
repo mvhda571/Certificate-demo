@@ -37,7 +37,7 @@ Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testla
 
 **Telegramda sinash:** (a) Profil → ulash → botda Start → "Akkaunt ulandi", saytda "Ulangan"; havolani 2-marta ochish → "ishlatilgan". (b) Boshqa Telegram'dan `/start` → 3 namuna savol → "Saytda bepul boshlash". (c) 📝 Test → fan → 5 ta; tugmani 2 marta bosish → bir marta sanaladi; Matematikada rasmli savol. (d) Kunlik test → streak (saytda ham); Xatolarim. (e) 💎 Obuna → karta → chek rasmi → admin chatida tugmalar → Tasdiqlash → o'quvchiga xabar; Rad etish → sabab → o'quvchiga sabab; saytdan tasdiqlansa ham xabar keladi. (f) ⏰ Eslatma vaqti (natija keyingi cron'da). (g) Admin: `/stats`, `/broadcast` → auditoriya → matn → Yuborish → "Yetdi/yetmadi". (h) 🤖 AI Tutor: formulali savol → javob + "Bugun qolgan savollar". (i) ⚙️ Sozlamalar → Русский/English. (j) `/feedback` → admin chatida "Javob yozish" → o'quvchiga javob.
 
-**Sinalmagan (faqat avtomatik testlar + lokal import bilan tekshirilgan):** haqiqiy Telegram API/webhook (token yo'q), Netlify'da scheduled/background funksiyalar va bundle, bot orqali haqiqiy Groq javobi, Upstash'dagi umumiy limit, chek faylini Telegram'dan yuklab olish, 429 `retry_after`, katta broadcast vaqti (background 15 daqiqa chegarasi), Profil kartasi brauzerda (faqat build).
+**Sinalmagan (faqat avtomatik testlar + lokal import bilan tekshirilgan):** haqiqiy Telegram API/webhook (token yo'q), Netlify'da scheduled/background funksiyalar va bundle, bot orqali haqiqiy Groq javobi, chek faylini Telegram'dan yuklab olish, 429 `retry_after`, katta broadcast vaqti (background 15 daqiqa chegarasi), Profil kartasi brauzerda (faqat build).
 
 **Cheklovlar:** botdagi AI Tutor har savolni alohida ko'radi (oldingi suhbat eslanmaydi), internet qidiruvisiz, rasm qabul qilmaydi. Savollar faqat o'zbekcha.
 
@@ -71,7 +71,7 @@ Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testla
 - Rasmli savol (3 tagacha, brauzerda siqiladi) → `qwen/qwen3.8-27b`; rasmlar localStorage'ga yozilmaydi.
 - Ovozli savol: MediaRecorder (60 s) → `/api/transcribe` → Whisper; "Tinglash" (speechSynthesis).
 - IELTS Speaking mashqi: Part 1/2/3, taxminiy band'lar, tuzatishlar.
-- Kunlik limit: 10 savol/kun (Toshkent 00:00), serverda tekshiriladi (Upstash Redis yoki xotira); `GET /api/tutor` qolgan limitni qaytaradi.
+- Kunlik limit: 10 savol/kun (Toshkent 00:00), serverda tekshiriladi (Postgres `app_ai_usage`, `server/tutor/quota.mjs`); `GET /api/tutor` qolgan limitni qaytaradi.
 - Vaqt chegaralari: oqim darhol boshlanadi; internet qidiruvi 7 s ichida javobni boshlamasa, qidiruvsiz javobga o'tiladi (ogohlantirish bilan); butun javob 55 s'da yopiladi; oqim uzilsa frontendda "Qayta urinish".
 - Server kodi: `server/tutor/*`; Netlify: `netlify/functions/*.mjs` + `netlify.toml`; Vercel: `api/*.js`; dev: `vite.config.js` plagini; mock: `npm run mock:groq`; terminal sinovi: `npm run tutor:ask`.
 
@@ -79,14 +79,13 @@ Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testla
 - Haqiqiy mikrofon (faqat Chrome'ning soxta qurilmasi va WAV fayllar bilan sinalgan).
 - Ovoz yozishning 60 soniyada avtomatik to'xtashi.
 - Safari'dagi `audio/mp4` yozuvi.
-- Upstash: faqat soxta REST server bilan sinalgan, haqiqiy bazada emas.
 - Netlify production deploy (lokalda `netlify dev` bilan sinalgan): konspekt fayllari funksiyaga qo'shilgani deploy logidagi `[knowledge] N ta konspekt yuklandi` qatoridan tekshiriladi.
 
 ### Ma'lum cheklovlar
 - O'quvchini ishonchli aniqlash faqat Google bilan kirganda ishlaydi (Google ID token serverda tekshiriladi). Lokal akkauntlar faqat brauzerda, shuning uchun ular IP + qurilma id bo'yicha hisoblanadi — brauzer ma'lumotlarini tozalab yoki boshqa brauzer ochib limitni chetlab o'tish mumkin.
 - Google bilan oldin kirgan o'quvchilarda token saqlanmagan — ular bir marta chiqib, qayta kirishi kerak. Token 7 kundan eski bo'lsa ham qayta kirish kerak.
 - `TUTOR_UNLIMITED_EMAILS` faqat Google bilan kirilganda ishlaydi.
-- Netlify'da xotiradagi hisoblagichlar chaqiruvlar orasida saqlanmaydi (`netlify dev` da tasdiqlangan): Upstash ulanmasa kunlik limit amalda ishlamaydi; IP bo'yicha so'rov limitlari ham faqat bitta funksiya nusxasi ichida ishlaydi.
+- Netlify'da xotiradagi hisoblagichlar chaqiruvlar orasida saqlanmaydi (`netlify dev` da tasdiqlangan): IP bo'yicha so'rov limitlari ham faqat bitta funksiya nusxasi ichida ishlaydi.
 - Netlify funksiya chegaralari (hujjat, 2026-10): oddiy (sinxron) va streaming — 60 s; streaming javob ≤20 MB; buferlangan so'rov/javob ≤6 MB.
 - Groq bepul tarifi: 8000 token/daqiqa; internet qidiruvi buni tez tugatadi.
 - Brauzerlarda odatda o'zbekcha ovoz yo'q — o'zbekcha javoblarda "Bu tilda ovoz mavjud emas".
@@ -100,7 +99,7 @@ Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testla
    - Netlify CLI orqali ham mumkin: `netlify env:set GROQ_API_KEY <qiymat> --scope functions`.
    - Vercel (zaxira): Project → Settings → Environment Variables → Production (va Preview) → Redeploy.
    - ixtiyoriy vaqt sozlamalari: `TUTOR_SEARCH_TIMEOUT_MS` (7000), `TUTOR_MAX_DURATION_MS` (55000).
-3. Upstash'ni ulash: console.upstash.com → Create Database (Redis, Frankfurt `eu-central-1` yaqinroq) → "REST API" bo'limidan `UPSTASH_REDIS_REST_URL` va `UPSTASH_REDIS_REST_TOKEN` ni nusxalab, hosting env'iga qo'yish → redeploy. Netlify'da Functions log'ida `[quota] UPSTASH... yo‘q` ogohlantirishi chiqmasa, ulangan.
+3. AI Tutor kunlik limiti Postgres'da (`app_ai_usage`); Upstash kerak emas.
 4. Avval `feat/ona-tili-10-11` ni `main` ga qo'shish, keyin `feat/ai-tutor` uchun PR ochish (aks holda PR'ga Ona tili commit'lari ham kiradi).
 
 ### Keyingi g'oyalar

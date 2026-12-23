@@ -27,7 +27,6 @@
     "@neon/realtime": "^0.2.2",
     "@neon/realtime-react": "^0.2.0",
     "@neondatabase/serverless": "^1.2.2",
-    "@upstash/redis": "^1.39.0",
     "framer-motion": "^13.1.0",
     "grammy": "^1.48.0",
     "gsap": "^3.15.0",

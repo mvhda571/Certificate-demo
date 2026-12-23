@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { findSessionUser } from './session.mjs';
-import { getAccountQuotas, quotaStorageMode } from '../tutor/quota.mjs';
+import { getAccountQuotas } from '../tutor/quota.mjs';
 import { accessState, trialDays } from './access.mjs';
 import { notifyAdminsFeedback, notifyFeedbackReply } from '../telegram/notify.mjs';
 
@@ -152,7 +152,7 @@ async function getOverview(sql) {
       count(*) FILTER (WHERE premium_until IS NOT NULL)::int AS paid
     FROM app_users u WHERE role = 'student'
   `;
-  return json(200, { overview, recentActivity, subjects, sources, funnel, quotaStorage: quotaStorageMode() });
+  return json(200, { overview, recentActivity, subjects, sources, funnel });
 }
 
 async function getAnalytics(request, sql) {
@@ -324,7 +324,6 @@ async function getUsers(request, sql) {
     total: count.total,
     limit,
     offset,
-    quotaStorage: quotaStorageMode(),
   });
 }
 

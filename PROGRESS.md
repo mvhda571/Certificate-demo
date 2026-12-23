@@ -24,8 +24,8 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [x] 3.3 Logo 1.2MB -> <50KB
 
 ## 4. Boshqa xatolar
-- [ ] 4.1 AI Tutor: imtihon faktlari tekshirilgan bazadan, bilmasa "bilmayman"
-- [ ] 4.2 AI Tutor kunlik limiti DB'da; "Limit vaqtinchalik xotirada" xabari olib tashlandi
+- [x] 4.1 AI Tutor: imtihon faktlari tekshirilgan bazadan, bilmasa "bilmayman"
+- [x] 4.2 AI Tutor kunlik limiti DB'da; "Limit vaqtinchalik xotirada" xabari olib tashlandi
 - [ ] 4.3 XP faqat to'g'ri javobga; XP/dars/test/streak bitta manbadan
 - [ ] 4.4 Reytingda ism-familiya o'rniga standart taxallus
 - [ ] 4.5 Buzilgan konspektlarni topish va tuzatish (5-sinf tarix 1-darsdan)
@@ -48,3 +48,5 @@ Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda rea
 - **3.1:** landing matni haqiqatga moslandi (uz/ru/en): «konspektlar 3 tilda» → faqat bir qismi tarjima qilingani aniq yozildi; «real formatdagi mock» → matematika 45/150, tarix 45/90 va «daraja taxminiy, rasmiy imtihonda Rasch»; «850+» → 1100+ (manifest bo'yicha 1111 mavzu); 5–11-sinf; FAQ'ga imtihon formati va daraja haqida 2 savol. Narxlar o'zgarmadi (30 000 so'm, 10 kun bepul — kodda shunday).
 - **3.2:** `npm run build` endi landing'ni `renderToString` bilan `dist/index.html` ichiga yozadi (`src/prerender.jsx`, `scripts/prerender.mjs`); sessiyasi bor foydalanuvchiga u ko'rsatilmaydi (`theme-init.js` → `.has-session`). OG/Twitter/JSON-LD teglar avvaldan bor edi. Mobil ko'rinish — brauzer sinovi 4.10 da.
 - **3.3:** logo 1 236 649 B → 26 963 B (`public/brand/certificate-logo.png`, 216×144; ko'rsatilish o'lchami ≤48px).
+- **4.1:** AI Tutor system prompt'iga «VERIFIED EXAM FACTS» bloki (`server/content/examFormats.mjs` — mock bilan bitta manba) va qoida: imtihon faktlari (narx, sana, chegara ball, tur bo'yicha taqsimot) faqat shu blokdan yoki ochilgan veb-sahifadan; yo'q bo'lsa birinchi gapda «Bilmayman» + uzbmb.uz. Internet ishlamaganda «o'z bilimingdan javob ber» ko'rsatmasi olib tashlandi. Haqiqiy Groq javobi sinalmadi (kalit kerak) — faqat prompt testi.
+- **4.2:** kunlik limit Postgres'da (`app_ai_usage`, migratsiya `db/migrations/019-ai-usage.sql`); atomik band qilish; «Limit vaqtinchalik xotirada» xabari va admin'dagi «xotirada» yozuvi olib tashlandi; `@upstash/redis` bog'liqligi o'chirildi. DB ishlamasa limit «yopiq» ishlaydi (503).

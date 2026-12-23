@@ -186,7 +186,7 @@ function OverviewTab({ data, onOpen }) {
       </div>
       {analytics?.series?.length > 0 && <ActivityChart series={analytics.series}/>}
     </section>
-    <p className="text-xs text-slate-400">Ma’lumotlar bazasi hajmi: {formatSize(o.database_size_bytes)}{data.quotaStorage && data.quotaStorage !== 'upstash' ? ' · AI limit hisoblagichi xotirada (Upstash ulanmagan)' : ''}</p>
+    <p className="text-xs text-slate-400">Ma’lumotlar bazasi hajmi: {formatSize(o.database_size_bytes)}</p>
   </div>
 }
 
