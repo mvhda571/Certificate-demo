@@ -15,7 +15,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | adabiyot-9 | 0/17 mavzu, test 0, karta 0, imtihon 0/2 | 0/17 mavzu, test 0, karta 0, imtihon 0/2 |
 | algebra-10 | 0/9 mavzu, test 0, karta 0, imtihon 0/2 | 0/9 mavzu, test 0, karta 0, imtihon 0/2 |
 | algebra-11 | 0/8 mavzu, test 0, karta 0, imtihon 0/2 | 0/8 mavzu, test 0, karta 0, imtihon 0/2 |
-| algebra-7 | 0/11 mavzu, test 0, karta 0, imtihon 0/2 | 0/11 mavzu, test 0, karta 0, imtihon 0/2 |
+| algebra-7 | tayyor | tayyor |
 | algebra-8 | 0/8 mavzu, test 0, karta 0, imtihon 0/2 | 0/8 mavzu, test 0, karta 0, imtihon 0/2 |
 | algebra-9 | 0/9 mavzu, test 0, karta 0, imtihon 0/2 | 0/9 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-10 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 |
