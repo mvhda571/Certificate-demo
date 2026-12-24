@@ -12,7 +12,6 @@
     "preview": "vite preview",
     "audit:questions": "node scripts/audit-questions.mjs",
     "scrape:math": "node scripts/scrape-test-uz-math.mjs --pages=3",
-    "api:mock": "node server/mock-test-api.mjs",
     "mock:groq": "node scripts/mock-groq.mjs",
     "tutor:ask": "node scripts/tutor-ask.mjs",
     "telegram:setup": "node scripts/telegram-setup.mjs",

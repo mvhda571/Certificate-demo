@@ -68,7 +68,8 @@ function mockSql(user, { clockOffsetSeconds = 0, failAttemptInserts = 0 } = {}) 
 
 const get = (path) => new Request(`${ORIGIN}${path}`, { headers: { cookie } });
 const post = (path, body) => new Request(`${ORIGIN}${path}`, { method: 'POST', headers: { cookie, origin: ORIGIN, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-const variant = listMockVariants('matematika-dtm')[0].id;
+const variant = listMockVariants('matematika')[0].id;
+const right = (q) => (q.parts ? q.parts.map((p) => p.answer[0]) : q.answer);
 
 const FORBIDDEN_KEYS = ['answer', 'correctOption', 'explanation', 'answerParts', 'a', 'e'];
 function assertNoAnswers(value, where) {
@@ -85,13 +86,12 @@ test('paid test content: anonymous gets 401, expired trial gets 402', async () =
   const response = await handleContentRequest(get('/api/tests/mock'), mockSql(expired));
   assert.equal(response.status, 402);
   assert.equal((await response.json()).error, 'subscription_required');
-  assert.equal((await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), mockSql(expired))).status, 402);
+  assert.equal((await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant }), mockSql(expired))).status, 402);
 });
 
 test('test start sends questions without answers or explanations (all sources)', async () => {
   const bodies = [
     { source: 'mock', subject: 'matematika', variant: '1' },
-    { source: 'mock', subject: 'matematika-dtm', variant },
     { source: 'mock', subject: 'tarix', variant: '1' },
     { source: 'exam', subject: 'tarix' },
     { source: 'exam', subject: 'matematika' },
@@ -119,21 +119,22 @@ test('mock follows the official totals: matematika 45 / 150 min, tarix 45 / 90 m
 
 test('server grades, returns explanations only after submit, XP only for correct answers', async () => {
   const sql = mockSql(student());
-  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant }), sql)).json();
   const stored = sql.sessions.get(started.sessionId).questions;
-  const answers = Object.fromEntries(stored.map((q, i) => [String(i), i === 0 ? (q.answer + 1) % q.options.length : q.answer]));
+  const answers = Object.fromEntries(stored.map((q, i) => [String(i), i === 0 ? (q.answer + 1) % q.options.length : right(q)]));
   const result = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql)).json();
-  assert.equal(result.earned, stored.length - 1);
+  const max = stored.reduce((n, q) => n + (q.parts?.length || 1), 0);
+  assert.equal(result.earned, max - 1);
   assert.equal(result.details[0].correct, false);
   assert.equal(result.details[0].answer, stored[0].answer);
   assert.equal(typeof result.details[1].explanation, 'string');
-  assert.equal(result.xpAwarded, (stored.length - 1) * 10);
+  assert.equal(result.xpAwarded, (max - 1) * 10);
   // Qayta yuborish natijani o'zgartirmaydi va qayta XP bermaydi.
   const again = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers: {} }), sql)).json();
   assert.equal(again.alreadySubmitted, true);
   assert.equal(again.earned, result.earned);
   // Ikkinchi urinish: avvalgi eng yaxshi natijadan oshmagani uchun XP yo'q.
-  const second = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
+  const second = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant }), sql)).json();
   const res2 = await (await handleContentRequest(post('/api/tests/submit', { sessionId: second.sessionId, answers: {} }), sql)).json();
   assert.equal(res2.earned, 0);
   assert.equal(res2.xpAwarded, 0);
@@ -141,22 +142,22 @@ test('server grades, returns explanations only after submit, XP only for correct
 
 test('a submit that fails midway can be retried and the result is not lost', async () => {
   const sql = mockSql(student(), { failAttemptInserts: 1 });
-  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant }), sql)).json();
   const stored = sql.sessions.get(started.sessionId).questions;
-  const answers = Object.fromEntries(stored.map((q, i) => [String(i), q.answer]));
+  const answers = Object.fromEntries(stored.map((q, i) => [String(i), right(q)]));
   const failed = await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql);
   assert.equal(failed.status, 500);
   assert.equal(sql.sessions.get(started.sessionId).submitted_at, null);
   const retried = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql)).json();
   assert.equal(retried.alreadySubmitted, undefined);
-  assert.equal(retried.earned, stored.length);
+  assert.equal(retried.percent, 100);
 });
 
 test('answers after the server deadline (+grace) are ignored', async () => {
   const sql = mockSql(student(), { clockOffsetSeconds: 150 * 60 + 600 });
-  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant }), sql)).json();
   const stored = sql.sessions.get(started.sessionId).questions;
-  const answers = Object.fromEntries(stored.map((q, i) => [String(i), q.answer]));
+  const answers = Object.fromEntries(stored.map((q, i) => [String(i), right(q)]));
   const result = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql)).json();
   assert.equal(result.timedOut, true);
   assert.equal(result.earned, 0);

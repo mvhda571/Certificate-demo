@@ -93,11 +93,25 @@ test('history dates and works, and literature pairs, are found in the lessons', 
   for (const row of Object.values(AB).flat()) for (const answers of [row[3], row[5]]) assert.ok(answers.some((a) => lines.some((l) => l.includes(norm(a)))), answers[0]);
 });
 
-test('DTM variants are a separate mock; a rejected question disappears', () => {
-  assert.ok(listMockVariants('matematika-dtm').some((v) => v.id === '8001710'));
-  assert.deepEqual(mockVariantQuestions('8001710', 'matematika'), []);
-  assert.deepEqual(mockVariantQuestions('random', 'tarix'), []);
-  assert.ok(mockVariantQuestions('8001710', 'matematika-dtm').length > 30);
-  setAdminDecisions([{ question_id: 'MS-MATH-1-1', status: 'rejected' }]);
+test('the dated paper of 23.02.2025 is math variant 1 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[0].label, '1-variant · 23.02.2025');
+  const list = mockVariantQuestions('1');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'CBCABABAABDCCCDABADBCDBBBCBDDBAC');
+  assert.equal(list.filter((q) => q.image).length, 14);
+  assert.ok(list.every((q) => q.id.startsWith('MS-MATH-20250223-')));
+});
+
+test('math answers may be typed with roots and π', () => {
+  for (const given of ['2+2√2+2√3', '2(1+√2+√3)', '2√3 + 2√2 + 2', '2+2sqrt(2)+2*sqrt3']) assert.ok(openMatches(given, ['2+2√2+2√3']), given);
+  assert.ok(openMatches('-√3', ['-√3']) && openMatches('-3/√3', ['-√3']) && !openMatches('√3', ['-√3']));
+  assert.ok(openMatches('π/6', ['π/6', '30']) && openMatches('pi/6', ['π/6', '30']) && openMatches('30°', ['π/6', '30']));
+  assert.ok(!openMatches('1,08', ['13/12']) && openMatches('26/24', ['13/12']));
+  for (const bad of ['', '2+', '(2', '√', '1/0', 'process.exit()', '9^9^9^9']) assert.ok(!openMatches(bad, ['5']), bad);
+});
+
+test('old DTM variants are gone; a rejected question disappears', () => {
+  assert.deepEqual(listMockVariants('matematika-dtm'), []);
+  assert.deepEqual(mockVariantQuestions('8001710', 'matematika-dtm'), []);
+  setAdminDecisions([{ question_id: 'MS-MATH-20250223-1', status: 'rejected' }]);
   try { assert.equal(mockVariantQuestions('1').length, 44); } finally { setAdminDecisions([]); }
 });

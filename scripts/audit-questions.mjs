@@ -5,8 +5,6 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { konspektCourses } from '../src/data/konspekt/index.js';
 import { loadCourse } from '../server/content/lessons.mjs';
 
-const mock = JSON.parse(readFileSync(new URL('../server/content/mathMockQuestions.json', import.meta.url), 'utf8'));
-const mockChecks = JSON.parse(readFileSync(new URL('../test/fixtures/mock-checks.json', import.meta.url), 'utf8'));
 const OUT = new URL('../server/content/questionReview.json', import.meta.url);
 
 const norm = (text) => String(text ?? '').toLowerCase().replace(/[«»"“”'‘’`ʻʼ.,;:!?()\-–—\s]+/g, ' ').trim();
@@ -47,14 +45,14 @@ function checkQuestion({ text, options, answer, explanation }) {
 const results = {};
 const stats = { total: 0, flagged: 0, byReason: {}, bySource: {} };
 const dupIndex = new Map();
-function record(id, source, question, extra = []) {
+function record(id, source, question) {
   stats.total += 1;
   stats.bySource[source] ??= { total: 0, flagged: 0 };
   stats.bySource[source].total += 1;
   // Takror: bitta ro'yxat (mavzu testi yoki oraliq/yakuniy) ichida aynan bir xil savol. Kurslar orasidagi
   // va imtihonning mavzu testidan olingan savollari ataylab takrorlanadi.
   const key = `${question.list}|${norm(question.text)}|${norm(question.options?.[question.answer])}`;
-  const reasons = [...checkQuestion(question), ...extra];
+  const reasons = checkQuestion(question);
   if (dupIndex.has(key)) reasons.push(`takror savol (${dupIndex.get(key)} bilan bir xil)`);
   else dupIndex.set(key, id);
   if (!reasons.length) return;
@@ -71,19 +69,6 @@ for (const entry of Object.values(konspektCourses)) {
   const course = loadCourse(entry);
   for (const topic of course.topics) topic.quiz.forEach((q, i) => record(`${entry.key}:q${topic.id}:${i}`, entry.key, { ...q, list: `${entry.key}:q${topic.id}` }));
   for (const part of ['midterm', 'final']) course[part].questions.forEach((q, i) => record(`${entry.key}:${part}:${i}`, entry.key, { ...q, list: `${entry.key}:${part}` }));
-}
-
-// Matematika mock: har savol mustaqil qayta yechilgan (test/fixtures/mock-checks.json); natija mos kelmasa,
-// shubha bo'lsa yoki yechim yozilmagan bo'lsa — needs_review.
-for (const q of mock) {
-  const extra = [];
-  if (q.isSourceError) extra.push('manbada xato deb belgilangan');
-  const check = mockChecks[q.id];
-  if (!check) extra.push('mustaqil yechim hali yozilmagan');
-  else if (check.answer == null) extra.push(`mustaqil tekshirib bo'lmadi: ${check.doubt || ''}`.trim());
-  else if (check.answer !== q.correctOption) extra.push(`mustaqil yechim boshqa javob berdi (${'ABCD'[check.answer] ?? '?'}): ${check.note || ''}`.trim());
-  else if (check.doubt) extra.push(`shubha: ${check.doubt}`);
-  record(q.id, 'math-mock', { text: q.question, options: q.options, answer: q.correctOption, explanation: q.explanation, list: `math-mock:${q.examId || q.variantId}` }, extra);
 }
 
 writeFileSync(OUT, `${JSON.stringify({ generatedAt: new Date().toISOString(), stats, questions: results }, null, 1)}\n`);

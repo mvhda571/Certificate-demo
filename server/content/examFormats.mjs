@@ -13,5 +13,3 @@ export const MOCK_FORMATS = {
   tarix: { title: title('Tarix'), total: 45, minutes: 90, split: AB },
   'ona-tili': { title: title('Ona tili va adabiyot'), total: 45, minutes: 180, split: `${CLOSED}, 36-44 open short-answer with parts a and b, 45 essay` },
 };
-// DTM kirish imtihoni variantlari — boshqa imtihon, milliy sertifikat bilan aralashtirilmaydi.
-export const DTM_FORMAT = { title: 'Matematika · DTM (kirish imtihoni) variantlari', total: 40, minutes: 90 };

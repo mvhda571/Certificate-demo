@@ -37,13 +37,16 @@ function MatchingQuestion({ question, value = [], onChange, detail }) {
   </div>
 }
 
+const PLACEHOLDERS = { text: 'Javobni yozing', math: 'Masalan: 5/6, 2+3√5 yoki π/3' }
+
 function OpenQuestion({ question, value, onChange, detail }) {
   const parts = question.parts?.length ? question.parts : [{ label: '', text: '' }]
   const values = Array.isArray(value) ? value : [value ?? '']
   return <div className="mt-3 space-y-2">{question.type === 'written' && <p className="rounded-xl bg-slate-50 px-3 py-2 text-xs leading-5 text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">Yechimni qog‘ozda to‘liq yozing, bu yerga har bandning yakuniy javobini kiriting. Haqiqiy imtihonda yechim yo‘li ham baholanadi: test tugagach namunaviy yechim bilan solishtiring.</p>}{parts.map((part, i) => <label key={i} className="block text-sm">
     {part.label && <b className="mr-2">{part.label})</b>}{part.text && <MathText text={part.text}/>}{question.type === 'written' && <span className="ml-1 text-xs text-slate-500">({question.weights[i]} ball)</span>}
-    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder={question.hint === 'text' ? 'Javobni yozing' : 'Masalan: 12, -3 yoki 5/6'} maxLength={200}
+    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder={PLACEHOLDERS[question.hint] || 'Masalan: 12, -3 yoki 5/6'} maxLength={200}
       className={`mt-1 w-full rounded-xl border px-3 py-2 dark:bg-slate-900 ${detail ? (detail.partsCorrect?.[i] ?? detail.correct ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10' : 'border-red-400 bg-red-50 dark:bg-red-500/10') : 'border-slate-300 dark:border-slate-600'}`}/>
+    {question.hint === 'math' && !detail && <span className="mt-1 flex gap-2">{['√', 'π', '^'].map(sign => <button type="button" key={sign} aria-label={`${sign} belgisini qo‘shish`} onClick={event => { const next = [...values]; next[i] = `${values[i] ?? ''}${sign}`; onChange(parts.length === 1 ? next[0] : next); event.currentTarget.closest('label').querySelector('input').focus() }} className="rounded-lg border border-slate-300 px-3 py-1 font-semibold dark:border-slate-600">{sign}</button>)}</span>}
   </label>)}</div>
 }
 
@@ -163,7 +166,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
         return <article key={index}>
           {question.section && question.section !== questions[index - 1]?.section && <p className="mb-3 text-xs font-bold uppercase tracking-wider text-orange-600">{question.section}</p>}
           {question.stem && question.stem !== questions[index - 1]?.stem && <div className="mb-4 whitespace-pre-line rounded-xl bg-slate-50 p-4 text-sm leading-6 dark:bg-slate-800/60"><MathText text={question.stem}/>{question.image && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-60 max-w-full rounded-lg"/>}</div>}
-          <p className="whitespace-pre-line font-semibold leading-7">{question.number || index + 1}. <MathText text={question.text}/></p>
+          <p className="overflow-x-auto overflow-y-hidden whitespace-pre-line pb-1 font-semibold leading-7">{question.number || index + 1}. <MathText text={question.text}/></p>
           {question.image && !question.stem && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-72 max-w-full rounded-xl border border-slate-200 dark:border-slate-700" loading="lazy"/>}
           {question.type === 'single' && <SingleQuestion {...props}/>}
           {question.type === 'matching' && <MatchingQuestion {...props}/>}

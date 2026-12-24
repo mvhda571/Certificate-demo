@@ -7,6 +7,7 @@ import { generateExam } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
 import { mockVariantQuestions, isVisible, mockFormat } from '../content/questionBank.mjs';
 import { ensureTable as ensureAttemptsTable, insertAttempt, isGatedCourse, PASS_PERCENT } from './attempts.mjs';
+import { evalAnswer } from './mathAnswer.mjs';
 import { awardXp, XP_PER_CORRECT } from './leaderboard.mjs';
 
 export { XP_PER_CORRECT };
@@ -104,18 +105,12 @@ export function publicQuestion(question, index) {
 
 // Apostrof turlari (o‘, oʻ, o', o’) bir xil sanaladi; oxiridagi nuqta va qo'shtirnoq e'tiborga olinmaydi.
 const normalizeOpen = (value) => String(value ?? '').trim().toLowerCase().replace(/[‘’ʻʼ`´]/g, "'").replace(/[\s°«»“”"]+/g, '').replace(/[.,;!]+$/, '').replace(/,/g, '.').replace(/[−–]/g, '-');
-function numeric(value) {
-  const text = normalizeOpen(value);
-  const fraction = text.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);
-  if (fraction) return Number(fraction[1]) / Number(fraction[2]);
-  return /^-?\d+(?:\.\d+)?$/.test(text) ? Number(text) : null;
-}
 export function openMatches(given, accepted) {
   const list = Array.isArray(accepted) ? accepted : [accepted];
-  const n = numeric(given);
+  const n = evalAnswer(given);
   return list.some((item) => {
-    const m = numeric(item);
-    return n !== null && m !== null ? Math.abs(n - m) < 1e-9 : normalizeOpen(given) !== '' && normalizeOpen(item) === normalizeOpen(given);
+    const m = evalAnswer(item);
+    return n !== null && m !== null ? Math.abs(n - m) < 1e-9 * Math.max(1, Math.abs(m)) : normalizeOpen(given) !== '' && normalizeOpen(item) === normalizeOpen(given);
   });
 }
 
