@@ -49,7 +49,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | ona-tili-10 | tayyor | tayyor |
 | ona-tili-11 | tayyor | tayyor |
 | ona-tili-5 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 |
-| ona-tili-6 | 0/104 mavzu, test 0, karta 0, imtihon 0/2 | 0/104 mavzu, test 0, karta 0, imtihon 0/2 |
+| ona-tili-6 | tayyor | tayyor |
 | ona-tili-7 | tayyor | tayyor |
 | ona-tili-8 | tayyor | tayyor |
 | ona-tili-9 | tayyor | tayyor |
@@ -102,3 +102,13 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **ona-tili-8, 15- va 22-mavzu:** «bilim manbai» va «hayot manbayi» — ikki xil imlo.
 - **ona-tili-8, 17-mavzu:** «Gap bo‘laklari:; Bosh bo‘laklar:» — ortiqcha tinish belgisi.
 - **ona-tili-8, 21-mavzu:** «U og‘zi qulog‘ida keldi» ibora-kesimga misol qilingan, lekin gapning kesimi — «keldi».
+- **ona-tili-6, 20-mavzu:** eslab qolish hiylasida «supurindi?» ortiqcha so‘roq belgisi bilan.
+- **ona-tili-6, 24-mavzu:** misol «ko‘r → ko‘rsat», lekin qo‘shimchalar ro‘yxatida **-sat** yo‘q.
+- **ona-tili-6, 71-mavzu:** «qishloq» -oq qo‘shimchasiga misol qilingan (aslida qish + loq).
+- **ona-tili-6, 100-mavzu:** «hozir» ham tub ravishlarga, ham «ikki asosni biriktirish»ga misol qilingan.
+- **ona-tili-6, 101-mavzu:** «bolalarcha» -cha qatorida, «mardlarcha, do‘stlarcha» esa -larcha qatorida — bir xil tuzilish ikki joyda.
+- **ona-tili-6, 104-mavzu:** chiziqcha tushib qolgan: «voqeahodisalar», «harakatholatning» (2 joyda).
+- **ona-tili-6, 28-mavzu 20-karta:** «Harakat nomining lug‘aviy turkumi?» — javob «Fe’l»; tekshirish kerak.
+- **ona-tili-6, 62-mavzu 12-karta:** «Ot ismi» → «Ota ismi» bo‘lishi kerak.
+- **ona-tili-6, 63-mavzu 19-karta:** savol va javob bir xil («Joy nomlari»).
+- **ona-tili-6, 84-mavzu 10-karta:** «qanday harf bilan bog‘lanadi?» — javob «Chiziqcha bilan» (harf emas).

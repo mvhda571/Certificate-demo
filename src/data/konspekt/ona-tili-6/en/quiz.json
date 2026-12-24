@@ -1,0 +1,522 @@
+{"topics": {
+ "1": [
+  {"q":"What does Article 24 of the Law “On the State Language” prohibit?","o":["Learning other languages","Treating languages with disdain or hostility","Speaking Russian","Dialect words"],"a":1,"e":"Respect both for the state language and for other languages."},
+  {"q":"Which language is related to Uzbek?","o":["Tajik","Kyrgyz","Russian","Arabic"],"a":1,"e":"Turkic languages: Kazakh, Kyrgyz, Uyghur, Turkmen..."},
+  {"q":"When was the Constitution adopted?","o":["21 October 1989","8 December 1992","1 September 1991","2 September 1993"],"a":1,"e":"The status of the state language was secured."}
+ ],
+ "2": [
+  {"q":"What is the meaning of the dialect word «qashqir»?","o":["Fox","Wolf","Bear","Dog"],"a":1,"e":"Pakki — knife, chakki — drop."},
+  {"q":"The meaning of the idiom «ko‘klarga ko‘tarmoq»?","o":["To fly","To praise","To fear","To drive away"],"a":1,"e":"An idiom has a meaning equal to one word."},
+  {"q":"How many consonant sounds are there?","o":["6","24","26","29"],"a":1,"e":"There are 6 vowels."}
+ ],
+ "3": [
+  {"q":"What is a text?","o":["A single sentence","A set of sentences linked in content and grammar that express one topic","A list of words","A title"],"a":1,"e":"Unity of topic and coherence."},
+  {"q":"According to what is a text given its title?","o":["Its length","Its topic","Its author","The number of sentences"],"a":1,"e":"The topic is what the text is about."},
+  {"q":"By what means are the sentences «Ota hayot beradi. Ustoz esa yashashga o‘rgatadi» linked?","o":["A pronoun","The conjunction «esa»","Repetition","An interjection"],"a":1,"e":"A text by O‘. Hoshimov."}
+ ],
+ "4": [
+  {"q":"How many types of text are there by purpose?","o":["2","3","4","5"],"a":1,"e":"Narrative, descriptive, argumentative."},
+  {"q":"In which text are events told in sequence?","o":["Descriptive","Narrative","Argumentative","Official"],"a":1,"e":"Who? what did they do? what happened next?"},
+  {"q":"To which type does O‘. Hoshimov’s text «Iftixor» belong?","o":["Descriptive","Narrative","Argumentative","Verse"],"a":1,"e":"It tells about an event on a plane."}
+ ],
+ "5": [
+  {"q":"Where is descriptive text mostly used?","o":["In textbooks","In fiction","In documents","In dictionaries"],"a":1,"e":"Rich in adjectives and similes."},
+  {"q":"Who is the author of the line «Chiroylidir go‘yo yosh kelin»?","o":["O‘. Umarbekov","Hamid Olimjon","O‘. Hoshimov","Said Ahmad"],"a":1,"e":"A sample of descriptive text."},
+  {"q":"What is the purpose of a descriptive text?","o":["To prove an idea","To characterise, to depict","To tell about an event","To give a command"],"a":1,"e":"A description of an object or phenomenon."}
+ ],
+ "6": [
+  {"q":"Where is argumentative text mostly used?","o":["In fairy tales","In textbooks and scientific books","In poems","In songs"],"a":1,"e":"It contains evidence and a conclusion."},
+  {"q":"Which creature eats the most?","o":["The ant","The dragonfly","The horsetail","The locust"],"a":1,"e":"40 flies in 2 hours."},
+  {"q":"According to Hoshimov, what ruins a person?","o":["Too much work","Idleness","Lack of time","Tiredness"],"a":1,"e":"A sample of argumentative text."}
+ ],
+ "7": [
+  {"q":"What does morphology study?","o":["The lexical meaning of a word","Grammatical meanings and forms","Sounds","Punctuation marks"],"a":1,"e":"Morphe — form."},
+  {"q":"What are the grammatical meanings in the word «olmalarni»?","o":["Colour and taste","Plural and case","Tense and person","Degree"],"a":1,"e":"-lar, -ni."},
+  {"q":"Which branch studies the naming (lexical) meaning?","o":["Morphology","Lexicology","Syntax","Phonetics"],"a":1,"e":"Lexicology and morphology are closely linked."}
+ ],
+ "8": [
+  {"q":"What does word structure consist of?","o":["Letters","A stem and affixes","Syllables","Sounds"],"a":1,"e":"Ish-chi, ish-siz."},
+  {"q":"What is the stem of the word «do‘stlarimizni»?","o":["Do‘stlar","Do‘st","Do‘stlarimiz","Imiz"],"a":1,"e":"Do‘st + lar + imiz + ni."},
+  {"q":"What is the shared part in the words «suvchi, ishchi, omborchi»?","o":["The stem","The suffix -chi","A syllable","The stress"],"a":1,"e":"A shared affix."}
+ ],
+ "9": [
+  {"q":"What is the main difference between a stem and an affix?","o":["Its length","A stem is used independently, an affix is not","Its stress","No difference"],"a":1,"e":"An affix comes joined to a stem."},
+  {"q":"What is the stem of the word «mevazor»?","o":["Zor","Meva","Mevaz","Mevazor"],"a":1,"e":"-zor is word-forming."},
+  {"q":"What is the function of an affix?","o":["To give an independent meaning","To add a new or additional meaning and to link words","To end the sentence","To give stress"],"a":1,"e":"The stem carries the main meaning."}
+ ],
+ "10": [
+  {"q":"How many kinds of affixes are there by function?","o":["Three","Two","Four","Five"],"a":1,"e":"Word-forming and form-building."},
+  {"q":"Which affix is word-forming?","o":["-lar","-bon","-ni","-imiz"],"a":1,"e":"-bon, -shunos, -paz, be-."},
+  {"q":"What kind of suffix is -lar in the word «gullar»?","o":["Word-forming","Form-building","Verb-forming","Adverb-forming"],"a":1,"e":"The plural is a grammatical meaning."}
+ ],
+ "11": [
+  {"q":"Which word-forming affix comes before the stem?","o":["-chi","Ser-","-zor","-li"],"a":1,"e":"Ser-, be-, no-."},
+  {"q":"The word-forming suffix in the word «o‘chirg‘ich»?","o":["-chir","-g‘ich","-ich","O‘-"],"a":1,"e":"It forms the name of a tool."},
+  {"q":"The suffix in the word «bilimdon»?","o":["-im","-don","-on","-dim"],"a":1,"e":"Bilim + -don."}
+ ],
+ "12": [
+  {"q":"Which word is underived?","o":["Toshloq","Quyoshimiz","Temirchi","Serquyosh"],"a":1,"e":"A form-building suffix does not change the fact that it is underived."},
+  {"q":"Which words share a stem?","o":["Kitob, daftar","Tashvishli, sertashvish, tashvishlanmoq","Oq, qora","Bor, kel"],"a":1,"e":"The shared stem is tashvish."},
+  {"q":"The stem of the words «boshliq, boshla, bebosh»?","o":["Boshl","Bosh","Boshliq","Be"],"a":1,"e":"Words sharing a stem."}
+ ],
+ "13": [
+  {"q":"How many kinds of form-building suffixes are there?","o":["One","Two","Three","Four"],"a":1,"e":"Lexical and syntactic."},
+  {"q":"Which suffix is syntactic form-building?","o":["-lar","-ning","-cha","-roq"],"a":1,"e":"A case ending links the word."},
+  {"q":"Which suffix denotes belonging?","o":["-dagi","-niki","-cha","-ta"],"a":1,"e":"Lexical form-building."}
+ ],
+ "14": [
+  {"q":"Which is the correct order within a word?","o":["Stem + syntactic + word-forming","Stem + word-forming + lexical + syntactic","Stem + lexical + word-forming","Syntactic + stem"],"a":1,"e":"Ish + chi + lar + imiz."},
+  {"q":"How many word-forming suffixes are there in the word «ipakchilikdan»?","o":["One","Two","Three","None"],"a":1,"e":"-chi and -lik."},
+  {"q":"Can a syntactic form-building suffix come before a lexical one?","o":["Yes","No","Sometimes","Only in verbs"],"a":1,"e":"It always comes later."}
+ ],
+ "15": [
+  {"q":"What is classification?","o":["Counting things","Dividing a set into groups on the basis of similar and different features","Making a list","Drawing a picture"],"a":1,"e":"A set is a collection of things."},
+  {"q":"What are «gulobi, obinovvot, shakarpalak»?","o":["Apple varieties","Melon varieties","Grape varieties","Flower varieties"],"a":1,"e":"A set of melons."},
+  {"q":"To which group do «tog‘, qir, adir, jarlik» belong?","o":["Birds","Relief","Crops","Rivers"],"a":1,"e":"Grouping words."}
+ ],
+ "16": [
+  {"q":"Which part of speech is a function word?","o":["Adverb","Conjunction","Pronoun","Numeral"],"a":1,"e":"Postposition, conjunction, particle."},
+  {"q":"Which words belong to the separate words?","o":["Noun, adjective","Interjections, imitative words, modal words","Verb, adverb","Postposition, particle"],"a":1,"e":"They are not parts of the sentence."},
+  {"q":"How many independent parts of speech are there?","o":["3","6","9","12"],"a":1,"e":"Verb, noun, adjective, numeral, pronoun, adverb."}
+ ],
+ "17": [
+  {"q":"What questions does the verb answer?","o":["Kim? nima?","Nima qilmoq? nima bo‘lmoq?","Qanday?","Qancha?"],"a":1,"e":"Action and state."},
+  {"q":"Which form of the verb does the suffix -ma make?","o":["Command","Negative","Plural","Tense"],"a":1,"e":"O‘qima, kelmadi."},
+  {"q":"What is the doer of the action?","o":["A verb suffix","The person or thing performing the action","Tense","Mood"],"a":1,"e":"Usually the subject."}
+ ],
+ "18": [
+  {"q":"Which verb is a state verb?","o":["Chopdi","Sarg‘aydi","Sug‘ordi","Tashladi"],"a":1,"e":"Passing from one state to another."},
+  {"q":"What do action verbs denote?","o":["An inner feeling","An action resulting from physical activity","A colour","A smell"],"a":1,"e":"Chopdi, gapirdi."},
+  {"q":"Why is «qizarmoq» a state verb?","o":["Because it denotes a colour","Because it denotes a thing passing from one state to another","Because of its suffix","Because it is an action"],"a":1,"e":"Ulg‘aymoq, ko‘karmoq too."}
+ ],
+ "19": [
+  {"q":"With a word in which case does a transitive verb combine?","o":["Dative","Accusative","Ablative","Locative"],"a":1,"e":"Kitobni o‘qidi."},
+  {"q":"Which verb is intransitive?","o":["O‘qimoq","Uxlamoq","Yozmoq","Ko‘rmoq"],"a":1,"e":"Uxladi, qaradi, jilmaydi."},
+  {"q":"How does an intransitive verb become transitive?","o":["With -ma","With the causative voice","With the passive voice","With -lar"],"a":1,"e":"Quvonmoq → quvontirmoq."}
+ ],
+ "20": [
+  {"q":"How many voices does the verb have?","o":["3","5","4","6"],"a":1,"e":"Active, reflexive, passive, causative, reciprocal."},
+  {"q":"In which voice is «supurtirdi»?","o":["Passive","Causative","Reciprocal","Reflexive"],"a":1,"e":"Made someone else sweep."},
+  {"q":"In which voice is «o‘qishdi»?","o":["Active","Reciprocal","Passive","Causative"],"a":1,"e":"There is more than one doer."}
+ ],
+ "21": [
+  {"q":"Does the active voice have a special suffix?","o":["Yes, -n","No","Yes, -t","Yes, -sh"],"a":1,"e":"It is the verb stem itself."},
+  {"q":"What is the doer like in the active voice?","o":["Unknown","Known","Many","Absent"],"a":1,"e":"O‘qidi, keldi."},
+  {"q":"The voice of the verb in the sentence «Kampir ho‘kizidan xabar oldi»?","o":["Passive","Active","Causative","Reflexive"],"a":1,"e":"The doer is kampir (\"the old woman\")."}
+ ],
+ "22": [
+  {"q":"On whom does the action fall in the reflexive voice?","o":["Another person","The doer themselves","An unknown person","Many people"],"a":1,"e":"Yuvindi, tarandi."},
+  {"q":"Which reflexive suffix goes on a stem ending in a consonant?","o":["-t","-in, -il","-sh","-dir"],"a":1,"e":"After a vowel -n, -l."},
+  {"q":"In which voice is «maqtandi»?","o":["Passive","Reflexive","Active","Reciprocal"],"a":1,"e":"Praised oneself."}
+ ],
+ "23": [
+  {"q":"What is the doer like in the passive voice?","o":["Known","Unknown","Many","Oneself"],"a":1,"e":"Xat yozildi."},
+  {"q":"In which voice is «taraldi»?","o":["Reflexive","Passive","Active","Causative"],"a":1,"e":"Tarandi is reflexive."},
+  {"q":"If both suffixes can be added to one verb, what does -l denote?","o":["The reflexive","The passive","The causative","The reciprocal"],"a":1,"e":"-n denotes the reflexive."}
+ ],
+ "24": [
+  {"q":"Which is the causative voice of the verb «ko‘r»?","o":["Ko‘rin","Ko‘rsat","Ko‘rish","Ko‘ril"],"a":1,"e":"Ko‘r → ko‘rsat."},
+  {"q":"Which is the causative voice of the verb «yot»?","o":["Yotdir","Yotqiz","Yotish","Yotil"],"a":1,"e":"The suffix -qiz."},
+  {"q":"Who performs the action in the causative voice?","o":["The doer themselves","Another person under the doer’s influence","An unknown person","Nobody"],"a":1,"e":"Yozdirdi — made someone else write."}
+ ],
+ "25": [
+  {"q":"Which causative suffix is added to a stem ending in a vowel?","o":["-dir","-t","-giz","-ar"],"a":1,"e":"O‘qit, ishlat."},
+  {"q":"Which is the causative form of the verb «kel»?","o":["Keldir","Keltir","Kelt","Kelgiz"],"a":1,"e":"An exception."},
+  {"q":"What happens if two causative suffixes are added to a verb?","o":["The meaning is lost","The meaning is intensified","It becomes passive","It becomes a mistake"],"a":1,"e":"O‘qit → o‘qittir."}
+ ],
+ "26": [
+  {"q":"What is the reciprocal suffix after a consonant?","o":["-sh","-ish","-in","-t"],"a":1,"e":"Kelishdi; after a vowel -sh."},
+  {"q":"In what other meaning is the reciprocal voice used?","o":["Command","Respect","Negation","Supposition"],"a":1,"e":"Mehmonlar kirishmadi."},
+  {"q":"In which voice is «ishlashdi»?","o":["Causative","Reciprocal","Passive","Reflexive"],"a":1,"e":"Ishla + sh."}
+ ],
+ "27": [
+  {"q":"How many functional forms does the verb have?","o":["3","4","5","2"],"a":1,"e":"Finite verb, verbal noun, participle, converb."},
+  {"q":"To which part of speech is the participle adapted?","o":["The noun","The adjective","The adverb","The numeral"],"a":1,"e":"O‘qigan, oqar."},
+  {"q":"Which functional form are «o‘qib, kelgach»?","o":["Participle","Converb","Verbal noun","Finite verb"],"a":1,"e":"Adapted to the adverb."}
+ ],
+ "28": [
+  {"q":"Which are the suffixes of the verbal noun?","o":["-gan, -ar","-(i)sh, -(u)v, -moq","-ib, -gach","-la, -a"],"a":1,"e":"Yozmoq, yozish, yozuv."},
+  {"q":"What question does the verbal noun answer?","o":["Qanday?","Nima?","Qachon?","Qancha?"],"a":1,"e":"Adapted to the noun."},
+  {"q":"The verbal noun in the sentence «Vatanni sevmoq imondandir»?","o":["Vatan","Sevmoq","Imon","Imondandir"],"a":1,"e":"The suffix -moq."}
+ ],
+ "29": [
+  {"q":"How is «ishla» + -v written?","o":["Ishlav","Ishlov","Ishluv","Ishlv"],"a":1,"e":"a → o."},
+  {"q":"How is «tani» + -v written?","o":["Taniv","Tanuv","Tanov","Tanv"],"a":1,"e":"i → u."},
+  {"q":"What suffixes does the verbal noun take?","o":["Tense","Possessive, case, plural","Degree","Voice"],"a":1,"e":"Like nouns."}
+ ],
+ "30": [
+  {"q":"How does a participle differ from an adjective?","o":["It denotes colour","It denotes a feature by action and change","It alone is not attached to a noun","No difference"],"a":1,"e":"Katta daryo — oqar daryo."},
+  {"q":"Which suffix is in the word «chiqqan»?","o":["-gan","-qan","-kan","-an"],"a":1,"e":"-qan after q."},
+  {"q":"How is the word «eshitgan» written?","o":["Eshitkan","Eshitgan","Eshitqan","Eshitan"],"a":1,"e":"Although -kan is pronounced, -gan is written."}
+ ],
+ "31": [
+  {"q":"With which suffix is the past participle formed?","o":["-ydigan","-gan (-kan, -qan)","-ayotgan","-ar"],"a":1,"e":"Ishlagan kishi."},
+  {"q":"How is -gan added to the verb «ek»?","o":["Ekgan","Ekkan","Ekqan","Ekan"],"a":1,"e":"-kan after k."},
+  {"q":"How is -gan added to the verb «tug‘»?","o":["Tug‘qan","Tug‘gan","Tugkan","Tuqqan"],"a":1,"e":"After g‘, -gan is written."}
+ ],
+ "32": [
+  {"q":"The suffix of the present participle?","o":["-gan","-(a)yotgan","-ydigan","-ar"],"a":1,"e":"Kelayotgan mashina."},
+  {"q":"In which tense is the participle in «oqar suv»?","o":["Past","Future","Present","Tenseless"],"a":1,"e":"-(a)r — future tense."},
+  {"q":"To what kind of stem is -adigan added?","o":["Ending in a vowel","Ending in a consonant","Any","Only to an adjective"],"a":1,"e":"After a vowel -ydigan."}
+ ],
+ "33": [
+  {"q":"How is the negative form of the participle made?","o":["With -ma after the suffix","With -ma before the suffix","With -siz","With be-"],"a":1,"e":"Aytgan → aytmagan."},
+  {"q":"The negative form of «oqar»?","o":["Oqmagan","Oqmas","Oqmar","Oqsiz"],"a":1,"e":"-(a)r → -mas."},
+  {"q":"The negative form of «o‘qiydigan»?","o":["O‘qimas","O‘qimaydigan","O‘qigansiz","O‘qimagan"],"a":1,"e":"-ma before the suffix."}
+ ],
+ "34": [
+  {"q":"To which part of speech is the converb form of the verb adapted?","o":["The noun","The adverb","The adjective","The numeral"],"a":1,"e":"It denotes a feature of the action."},
+  {"q":"What part of the sentence is the converb most often?","o":["Subject","Adverbial","Attribute","Object"],"a":1,"e":"Shoshilib keldi."},
+  {"q":"Which suffix forms a converb?","o":["-gan","-gach","-moq","-lar"],"a":1,"e":"-(i)b, -a, -gach, -guncha, -gani."}
+ ],
+ "35": [
+  {"q":"What is the meaning of the converb in «ko‘rgani bormoq»?","o":["Time","Purpose","Cause","Manner"],"a":1,"e":"-gani — purpose."},
+  {"q":"The meaning of the converb in «qorong‘i tushguncha»?","o":["Purpose","Time","Manner","Cause"],"a":1,"e":"Until when?"},
+  {"q":"The meaning of the converb in «qo‘rqib kirmadi»?","o":["Time","Cause","Purpose","Place"],"a":1,"e":"For what reason?"}
+ ],
+ "36": [
+  {"q":"How is -gach added to the verb «chiq»?","o":["Chiqgach","Chiqqach","Chiqkach","Chigach"],"a":1,"e":"-qach after q."},
+  {"q":"How is -gach written with the verb «ayt»?","o":["Aytkach","Aytgach","Aytqach","Ayttach"],"a":1,"e":"After a voiceless consonant -gach is written too."},
+  {"q":"How is -guncha added to the verb «ek»?","o":["Ekguncha","Ekkuncha","Ekquncha","Ekuncha"],"a":1,"e":"-kuncha after k."}
+ ],
+ "37": [
+  {"q":"What is the converb that takes an auxiliary verb called?","o":["The main verb","The leading verb","The finite verb","The compound verb"],"a":1,"e":"O‘qiy (boshladi)."},
+  {"q":"What kind of verb is «oldi» in «xatni oldi»?","o":["Auxiliary","Independent","Leading","Defective"],"a":1,"e":"In «o‘qiy oldi» it is auxiliary."},
+  {"q":"To which converb forms is an auxiliary verb added?","o":["-gach, -guncha","-a/-y, -(i)b","-gani","-gancha"],"a":1,"e":"O‘qiy boshladi, o‘qib chiqdi."}
+ ],
+ "38": [
+  {"q":"The auxiliary verb denoting the beginning of an action?","o":["Olmoq","Boshlamoq","Chiqmoq","Turmoq"],"a":1,"e":"Yog‘a boshladi."},
+  {"q":"What meaning does «yozib tashladi» give?","o":["Beginning","Quick and easy performance","Possibility","Duration"],"a":1,"e":"Yubormoq, qo‘ymoq too."},
+  {"q":"To which verb is the tense suffix added?","o":["The leading verb","The auxiliary verb","Both","Neither"],"a":1,"e":"Person-number too."}
+ ],
+ "39": [
+  {"q":"From which pronouns does the suffix -sira form verbs?","o":["Men, biz","Sen, siz","U, ular","Bu, shu"],"a":1,"e":"Sensira, sizsira."},
+  {"q":"Which suffixes form verbs from imitative words?","o":["-la, -a","-illa, -ira","-lan, -lash","-ar"],"a":1,"e":"Chirqilla, yaltira."},
+  {"q":"With which suffix is «qoray» formed?","o":["-a","-(a)y","-la","-sira"],"a":1,"e":"Qora + -y."}
+ ],
+ "40": [
+  {"q":"How is a verb formed from the word «past»?","o":["Pastay","Pasay","Pastla","Pasla"],"a":1,"e":"t is dropped."},
+  {"q":"When is -ulla written instead of -illa?","o":["Always","When it is added to a one-syllable word with u or v","In a polysyllabic word","Never"],"a":1,"e":"Gurulla, shovulla."},
+  {"q":"How is «o‘yin» + -a written?","o":["O‘yina","O‘yna","O‘yinla","O‘yan"],"a":1,"e":"The i of the 2nd syllable is dropped."}
+ ],
+ "41": [
+  {"q":"How many kinds of verbs are there by structure?","o":["2","4","3","5"],"a":1,"e":"Simple, compound, paired, repeated."},
+  {"q":"What kind of verb is «shodlanmoq»?","o":["Simple underived","Simple derived","Compound","Paired"],"a":1,"e":"Shod + -lan."},
+  {"q":"Which verb is simple underived?","o":["Yangilamoq","Qurmoq","Gapirmoq","Tezlamoq"],"a":1,"e":"It has no word-forming suffix."}
+ ],
+ "42": [
+  {"q":"How are the parts of a compound verb written?","o":["As one word","Separately","With a hyphen","In quotation marks"],"a":1,"e":"Parvarish qilmoq."},
+  {"q":"What is the difference between «borib keldi» and «o‘qib chiqdi»?","o":["No difference","In the first both parts have meaning (compound), in the second there is an auxiliary","Both are compound","Both are paired"],"a":1,"e":"O‘qib chiqdi — finished reading."},
+  {"q":"Which is a compound verb?","o":["Yozdi-qo‘ydi","Sayr etmoq","O‘qiy boshladi","Qurmoq"],"a":1,"e":"Noun + et."}
+ ],
+ "43": [
+  {"q":"What meaning do paired verbs give?","o":["Slowness","An action happening quickly and unexpectedly","Possibility","Negation"],"a":1,"e":"Ketdi-qoldi."},
+  {"q":"How are paired verbs written?","o":["As one word","With a hyphen","Separately","With a comma"],"a":1,"e":"Oldi-qo‘ydi."},
+  {"q":"Into which part of speech has «oldi-berdi» passed?","o":["Verb","Noun","Adverb","Adjective"],"a":1,"e":"Bordi-keldi too."}
+ ],
+ "44": [
+  {"q":"To which group does the verb «fahmlamoq» belong?","o":["Speech activity","Mental activity","Physical activity","State"],"a":1,"e":"Thinking, perception."},
+  {"q":"To which group does the verb «pichirlamoq» belong?","o":["Mental","Speech activity","State","Physical"],"a":1,"e":"Connected with speaking."},
+  {"q":"To which group does the verb «xo‘rsinmoq» belong?","o":["Physical","State","Speech","Mental"],"a":1,"e":"State, mood."}
+ ],
+ "45": [
+  {"q":"Which are the relation forms of the verb?","o":["Voice, functional form","Tense, mood, person-number","Plural, possession","Degree"],"a":1,"e":"They adapt the verb to the predicate."},
+  {"q":"With which suffix is the infinitive of the verb formed?","o":["-di","-moq","-sin","-sa"],"a":1,"e":"O‘lchamoq, kesmoq."},
+  {"q":"What kind of suffix is -m in «o‘yladim»?","o":["Tense","Person-number","Voice","Mood"],"a":1,"e":"1st person singular."}
+ ],
+ "46": [
+  {"q":"Which tense does the suffix -moqchi form?","o":["Past","Future","Present","Tenseless"],"a":1,"e":"Kelmoqchi."},
+  {"q":"In which tense is «kelmoqda»?","o":["Past","Present","Future","Indefinite"],"a":1,"e":"-moqda — present tense."},
+  {"q":"How many verb tenses are there?","o":["Two","Three","Four","Five"],"a":1,"e":"Past, present, future."}
+ ],
+ "47": [
+  {"q":"With which suffixes is the past tense formed?","o":["-yap, -moqda","-di, -(i)b, -gan","-a, -y, -ar","-sa"],"a":1,"e":"Aytdi, aytibdi, aytgan."},
+  {"q":"When did a past tense action take place?","o":["Now","Before the moment of speech","Later","Always"],"a":1,"e":"The action is over."},
+  {"q":"In which tense is the sentence «Shotutni bobosi ekkan ekan»?","o":["Present","Past","Future","Indefinite"],"a":1,"e":"-kan + ekan."}
+ ],
+ "48": [
+  {"q":"What does the past tense formed with -di denote?","o":["An action learned by hearsay","An action the speaker saw directly","The future","A supposition"],"a":1,"e":"Qoldim, ko‘rdim."},
+  {"q":"What does the past tense formed with -(i)b denote?","o":["An action one saw","An action known by hearsay","A present action","A command"],"a":1,"e":"Kelibdi."},
+  {"q":"Which person-number suffixes come after -di?","o":["-man, -san","-m, -k, -ng, -ngiz","-miz, -siz","-lar"],"a":1,"e":"Qoldim, qoldik."}
+ ],
+ "49": [
+  {"q":"Which are the defective verbs?","o":["Bor, yo‘q","Edi, emish, ekan","Kerak, shart","Bo‘l, qil"],"a":1,"e":"They come after the leading verb."},
+  {"q":"Which verb carries the person-number suffix in «kelgan ekansan»?","o":["Kelgan","Ekansan","Both","Neither"],"a":1,"e":"It is added to the defective verb."},
+  {"q":"How is «borgandi» formed?","o":["Borgan + di (past tense)","Borgan edi → borgandi","Bor + gandi","Borgan + ekan"],"a":1,"e":"The short form of edi is -di."}
+ ],
+ "50": [
+  {"q":"When does a present tense action happen?","o":["Before","At the moment of speech","Later","Always"],"a":1,"e":"So‘zlayapti, kelmoqda."},
+  {"q":"The suffix in «sochmoqda»?","o":["-yap","-moqda","-ayotir","-di"],"a":1,"e":"A sentence by Tog‘ay Murod."},
+  {"q":"Where does the person-number suffix come in the present tense?","o":["Before the tense suffix","After the tense suffix","Before the stem","It does not appear"],"a":1,"e":"Borayotibman."}
+ ],
+ "51": [
+  {"q":"Which word is written correctly?","o":["Yurayapti","Yuryapti","Yuriyapti","Yuryapdi"],"a":1,"e":"After a consonant «-ayap» is pronounced, but -yap is written."},
+  {"q":"Which suffix is added to a stem ending in a vowel?","o":["-ayotir","-yotir","not -moqda","-ar"],"a":1,"e":"Tinglayotir."},
+  {"q":"Which suffix is added to a stem ending in a consonant?","o":["-yotir","-ayotir","-r","-y"],"a":1,"e":"Yurayotir."}
+ ],
+ "52": [
+  {"q":"What other meaning can a future tense form denote?","o":["A past event","A constant action","A command","Negation"],"a":1,"e":"Akam kollejda o‘qiydi."},
+  {"q":"How does the form -(a)r express the future tense?","o":["With certainty","By way of doubt, supposition","With a command","With a condition"],"a":1,"e":"Ertaga mashina kelar."},
+  {"q":"With which suffix is the negative of the future tense formed?","o":["-ma","-s (kelmas)","-siz","-mi"],"a":1,"e":"Bormasman."}
+ ],
+ "53": [
+  {"q":"How many moods does the verb have?","o":["Two","Three","Four","Five"],"a":1,"e":"Indicative, imperative-optative, conditional."},
+  {"q":"In which mood is «o‘ynasam»?","o":["Indicative","Conditional","Imperative-optative","Indefinite"],"a":1,"e":"-sa — conditional mood."},
+  {"q":"In which mood is the verb in the sentence «Qarilikdan qo‘rqma»?","o":["Indicative","Imperative-optative","Conditional","Indefinite"],"a":1,"e":"A negative command."}
+ ],
+ "54": [
+  {"q":"Does the indicative mood have a special suffix?","o":["Yes, -sa","No","Yes, -sin","Yes, -gin"],"a":1,"e":"Tense + person-number suffixes."},
+  {"q":"What kind of suffix is -y in «o‘ynamayman»?","o":["Person-number","Future tense","Negation","Voice"],"a":1,"e":"O‘yna + ma + y + man."},
+  {"q":"What kind of suffix is -sh in «o‘ylashdi»?","o":["Tense","Reciprocal voice","Person-number","Mood"],"a":1,"e":"A voice of the verb."}
+ ],
+ "55": [
+  {"q":"Which is the 3rd person imperative-optative suffix?","o":["-gin","-sin","-ay","-ylik"],"a":1,"e":"Aytsin, kelsinlar."},
+  {"q":"What meaning does «boringiz» give?","o":["Plural","High respect","Negation","Condition"],"a":1,"e":"-(i)ngiz — high respect."},
+  {"q":"The 1st person plural imperative-optative suffix?","o":["-(a)y","-(a)ylik","-sin","-ng"],"a":1,"e":"Uxlaylik, chiqaylik."}
+ ],
+ "56": [
+  {"q":"With which suffix is the conditional mood formed?","o":["-sin","-sa","-gin","-moq"],"a":1,"e":"-sam, -sang, -sa, -sak."},
+  {"q":"What meaning does «kelgan bo‘lsa kerak» give?","o":["A dream","A supposition, a guess","A command","Negation"],"a":1,"e":"-sa + kerak."},
+  {"q":"Which is the short form of «-sa edi»?","o":["-sadi","-saydi","-sedi","-sa-di"],"a":1,"e":"Bo‘lsaydi, tinsaydi."}
+ ],
+ "57": [
+  {"q":"How is the person meaning expressed in the 3rd person?","o":["With -man","Through the tense suffix","With -ng","With -k"],"a":1,"e":"Keldi, keladi."},
+  {"q":"Which person-number suffixes come after -di and -sa?","o":["-man, -san, -miz, -siz","-m, -ng, -k, -ngiz","-lar","-sin"],"a":1,"e":"Keldim, kelsam."},
+  {"q":"The person-number suffix in «kelaman»?","o":["-m","-man","-a","-aman"],"a":1,"e":"-man after the future tense."}
+ ],
+ "58": [
+  {"q":"What questions does the noun answer?","o":["Qanday?","Kim? nima? qayer?","Qancha?","Nima qilmoq?"],"a":1,"e":"The part of speech that denotes a name."},
+  {"q":"To which meaning group do «terim, ko‘rik» belong?","o":["Person nouns","Activity and process nouns","Place nouns","Thing nouns"],"a":1,"e":"They answer the question nima? (\"what?\")."},
+  {"q":"What question does «paxtazor» answer?","o":["Kim?","Qayer?","Qanday?","Qachon?"],"a":1,"e":"A place noun."}
+ ],
+ "59": [
+  {"q":"What kind of noun is «qo‘lqop» by structure?","o":["Simple","Compound","Paired","Repeated"],"a":1,"e":"Qo‘l + qop."},
+  {"q":"What kind of noun is «tovoq-povoq»?","o":["Paired","Repeated","Compound","Simple"],"a":1,"e":"A repetition with a sound change."},
+  {"q":"What kind of noun is «idish-tovoq»?","o":["Repeated","Paired","Compound","Simple"],"a":1,"e":"Stems close in meaning."}
+ ],
+ "60": [
+  {"q":"Which compound noun is written separately?","o":["Qashqadaryo","Quyi Chirchiq","Beshariq","Kungaboqar"],"a":1,"e":"Its second part is a proper noun."},
+  {"q":"How is «qizilishton» written?","o":["Separately","As one word","With a hyphen","In quotation marks"],"a":1,"e":"A common compound noun."},
+  {"q":"Why is «Beshariq» written as one word?","o":["It is a city name","Its second part is a common noun (ariq)","It is a long word","It is an abbreviation"],"a":1,"e":"Qorqiz, Qashqadaryo too."}
+ ],
+ "61": [
+  {"q":"How are paired nouns written?","o":["As one word","With a hyphen","Separately","With a comma"],"a":1,"e":"Ota-ona, mehr-oqibat."},
+  {"q":"What part of speech is «chelak-chelak» in the sentence «Yomg‘ir chelak-chelak quydi»?","o":["Noun","Adverb","Adjective","Verb"],"a":1,"e":"A repeated noun has become an adverb."},
+  {"q":"What kind of noun is «non-pon»?","o":["Paired","Repeated","Compound","Simple"],"a":1,"e":"A repetition with a sound change."}
+ ],
+ "62": [
+  {"q":"With what letter are proper nouns written?","o":["Small","Capital","In quotation marks","In brackets"],"a":1,"e":"Names of persons, places and things."},
+  {"q":"How is the surname in «Erkin Vohidov» formed?","o":["By leaving the father’s name","By adding -ov to the father’s name","From a pen name","From a place name"],"a":1,"e":"Vohid + -ov."},
+  {"q":"How is the surname in «Usmon Nosir» formed?","o":["With -ov","By leaving the father’s name","A pen name","With -yev"],"a":1,"e":"Nosir is the father’s name."}
+ ],
+ "63": [
+  {"q":"How is «Volgabo‘yi» written?","o":["Separately","As one word","With a hyphen","In quotation marks"],"a":1,"e":"Names with -bo‘yi, -orti, -oldi."},
+  {"q":"How are compound names of countries written?","o":["Only the first word capitalised","Every word with a capital letter","All in small letters","In quotation marks"],"a":1,"e":"Birlashgan Arab Amirliklari."},
+  {"q":"The scholarly term for place names?","o":["Anthroponym","Toponym","Ethnonym","Term"],"a":1,"e":"Studied by toponymy."}
+ ],
+ "64": [
+  {"q":"How is «Xalq ta’limi vazirligi» written?","o":["Every word capitalised","Only the first word with a capital letter","In quotation marks","All in small letters"],"a":1,"e":"Ministries, offices."},
+  {"q":"How is «Birlashgan Millatlar Tashkiloti» written?","o":["Only the first word capitalised","Every word with a capital letter","In quotation marks","With a small letter"],"a":1,"e":"An international organisation."},
+  {"q":"How is the conventional name of an enterprise written?","o":["In brackets","In quotation marks, with a capital letter","With a small letter","With a hyphen"],"a":1,"e":"«Turkiston» saroyi."}
+ ],
+ "65": [
+  {"q":"Which word is capitalised in the names of holidays?","o":["All of them","The first word","The last word","None"],"a":1,"e":"Navro‘z bayrami."},
+  {"q":"Which spelling is correct?","o":["Mustaqillik Kuni","Mustaqillik kuni","mustaqillik kuni","«Mustaqillik kuni»"],"a":1,"e":"Only the first word is capitalised."},
+  {"q":"How many words are capitalised in «Xotira va qadrlash kuni»?","o":["Three","One","Two","Four"],"a":1,"e":"Only «Xotira»."}
+ ],
+ "66": [
+  {"q":"How is «Orol dengizi» written?","o":["Orol Dengizi","Orol dengizi","orol dengizi","«Orol» dengizi"],"a":1,"e":"The first word with a capital letter."},
+  {"q":"What does not belong to bodies of water?","o":["A river","A mountain","A lake","A canal"],"a":1,"e":"River, lake, sea, canal, reservoir."},
+  {"q":"Which sea is on the territory of our republic?","o":["The Caspian Sea","The Aral Sea","The Black Sea","The Mediterranean Sea"],"a":1,"e":"Orol dengizi."}
+ ],
+ "67": [
+  {"q":"With what letter are common nouns written?","o":["Capital","Small","In quotation marks","It varies"],"a":1,"e":"Ota, ketmon, paxtazor."},
+  {"q":"Which word is a proper noun?","o":["Tog‘a","Termiz","Tikanzor","Terim"],"a":1,"e":"An individual name."},
+  {"q":"To which meaning group does «tinchlik» belong?","o":["Person","Activity and process","Thing","Place"],"a":1,"e":"Terim, o‘rim, ko‘rik too."}
+ ],
+ "68": [
+  {"q":"By which feature does «nafaqaxo‘r» name a person?","o":["Age","Social status","Occupation","Origin"],"a":1,"e":"Talaba too."},
+  {"q":"By which feature does «toshkentlik» name a person?","o":["Occupation","Place of residence","Age","Position"],"a":1,"e":"The suffix -lik."},
+  {"q":"What question do person nouns answer?","o":["Nima?","Kim?","Qayer?","Qanday?"],"a":1,"e":"Bola, rais, shifokor."}
+ ],
+ "69": [
+  {"q":"How is «tingla» + -vchi written?","o":["Tinglavchi","Tinglovchi","Tingluvchi","Tinglayvchi"],"a":1,"e":"a → o."},
+  {"q":"How is «o‘qi» + -vchi written?","o":["O‘qivchi","O‘quvchi","O‘qovchi","O‘qiyvchi"],"a":1,"e":"i → u."},
+  {"q":"With what letter is «samarqandlik» written?","o":["With a capital letter","With a small letter","In quotation marks","It varies"],"a":1,"e":"-lik turns a proper noun into a common one."}
+ ],
+ "70": [
+  {"q":"What question do thing nouns answer?","o":["Kim?","Nima?","Qayer?","Qachon?"],"a":1,"e":"Animate and inanimate things."},
+  {"q":"What question do the names of animals answer?","o":["Kim?","Nima?","Qanday?","Qancha?"],"a":1,"e":"Qush, ot, baliq are thing nouns."},
+  {"q":"Which word is an inanimate thing noun?","o":["Ari","Stol","Baliq","Qush"],"a":1,"e":"Kitob, tosh too."}
+ ],
+ "71": [
+  {"q":"How is «bo‘ya» + -q written?","o":["Bo‘yaq","Bo‘yoq","Bo‘yuq","Bo‘yq"],"a":1,"e":"a → o."},
+  {"q":"The suffix in «guldon»?","o":["-on","-don","-dan","-gul"],"a":1,"e":"Qalamdon, choydon."},
+  {"q":"The suffix in «chiqindi»?","o":["-di","-indi","-ndi","-qin"],"a":1,"e":"Supurindi, qirindi."}
+ ],
+ "72": [
+  {"q":"What question do place nouns answer?","o":["Kim?","Qayer?","Qanday?","Qachon?"],"a":1,"e":"They can take the question nima? too."},
+  {"q":"Which suffix forms a place noun?","o":["-chi","-goh","-li","-cha"],"a":1,"e":"Sayilgoh, o‘yingoh."},
+  {"q":"The suffix in «o‘tloq»?","o":["-oq","-loq","-tloq","-q"],"a":1,"e":"Toshloq, qumloq."}
+ ],
+ "73": [
+  {"q":"What kind of noun is «terim»?","o":["A thing noun","An activity and process noun","A person noun","A place noun"],"a":1,"e":"Ter + -im."},
+  {"q":"The suffix in «namgarchilik»?","o":["-chilik","-garchilik","-lik","-gar"],"a":1,"e":"Serobgarchilik too."},
+  {"q":"The suffix in «ko‘rik»?","o":["-k","-ik","-rik","-ko‘"],"a":1,"e":"Ko‘r + -ik."}
+ ],
+ "74": [
+  {"q":"How are abstract nouns grasped?","o":["With the eyes","Through thought and imagination","With the hands","With the ears"],"a":1,"e":"Xayol, aql, go‘zallik."},
+  {"q":"What meaning does -lar give in the word «xayollar»?","o":["Plurality","Emphasis, intensification","Respect","Belittling"],"a":1,"e":"In abstract nouns."},
+  {"q":"Which word is a concrete noun?","o":["Sevinch","Dutor","Aql","O‘y"],"a":1,"e":"Known through the sense organs."}
+ ],
+ "75": [
+  {"q":"Which suffixes form abstract nouns?","o":["-chi, -kor","-lik, -ch, -inch","-zor, -loq","-cha, -choq"],"a":1,"e":"Yaxshilik, sevinch, o‘kinch."},
+  {"q":"The suffix in «qo‘rqinch»?","o":["-ch","-inch","-qinch","-nch"],"a":1,"e":"O‘kinch too."},
+  {"q":"From which word is «ishonch» formed?","o":["Ish","Ishon","Ishonchli","Ishla"],"a":1,"e":"Ishon + -ch."}
+ ],
+ "76": [
+  {"q":"What meaning does -lar give in «Dadamlar keldilar»?","o":["Plurality","Respect","Generalisation","Intensification"],"a":1,"e":"Respect for one person."},
+  {"q":"What meaning does -lar give in «Toshkentlarda bo‘ldim»?","o":["Plurality","Generalisation","Respect","Endearment"],"a":1,"e":"It is added to a proper noun."},
+  {"q":"What suffix does the singular form have?","o":["-lar","It has no special suffix","-cha","-ni"],"a":1,"e":"The form without -lar."}
+ ],
+ "77": [
+  {"q":"Which suffix makes an affectionate form?","o":["-cha","-jon","-choq","-chak"],"a":1,"e":"Ukajon, Anvarxon."},
+  {"q":"What form is «qo‘zichoq»?","o":["Affectionate","Diminutive","Plural","Respectful"],"a":1,"e":"-choq."},
+  {"q":"What does the diminutive form denote?","o":["Tenderness","The smallness of a thing","Plurality","Respect"],"a":1,"e":"Kitobcha."}
+ ],
+ "78": [
+  {"q":"What part of the sentence is an adjective most often?","o":["Subject","Attribute","Adverbial","Object"],"a":1,"e":"Sometimes the predicate."},
+  {"q":"To which part of speech is an adjective attached?","o":["The verb","The noun","The adverb","The numeral"],"a":1,"e":"It denotes a feature."},
+  {"q":"What part of the sentence is the adjective in «Gul chiroyli»?","o":["Attribute","Predicate","Subject","Adverbial"],"a":1,"e":"Chiroyli gul — attribute."}
+ ],
+ "79": [
+  {"q":"How is «havorang» formed?","o":["By adding an affix","By joining words","By repetition","By pairing"],"a":1,"e":"Havo + rang."},
+  {"q":"Which adjective is underived?","o":["Aqlli","Katta","Bahorgi","Kuchsiz"],"a":1,"e":"It has no word-forming affix."},
+  {"q":"In how many ways are derived adjectives formed?","o":["One","Two","Three","Four"],"a":1,"e":"Adding an affix or joining words."}
+ ],
+ "80": [
+  {"q":"Which affix denotes lack?","o":["-li","-siz","-dor","ser-"],"a":1,"e":"No-, be- too."},
+  {"q":"What meaning does -simon give in «odamsimon»?","o":["Possession","Likeness","Inclination","Relation"],"a":1,"e":"Tuxumsimon too."},
+  {"q":"Which affix of possession has no opposite?","o":["-li","-mand","ser-","-dor"],"a":1,"e":"Hunarmand — no opposite is given."}
+ ],
+ "81": [
+  {"q":"What is a simple adjective?","o":["One with two stems","One consisting of a single stem","A repeated one","A paired one"],"a":1,"e":"It may be underived or derived."},
+  {"q":"What kind of adjective is «kuchsiz» by structure?","o":["Compound","Simple","Paired","Repeated"],"a":1,"e":"Simple derived."},
+  {"q":"How many kinds of adjectives are there by structure?","o":["Two","Four","Three","Five"],"a":1,"e":"Simple, compound, paired, repeated."}
+ ],
+ "82": [
+  {"q":"How are compound adjectives mostly written?","o":["Separately","As one word","With a hyphen","In quotation marks"],"a":1,"e":"Toshyurak, kamgap."},
+  {"q":"How is «to‘q qizil» written?","o":["As one word","Separately","With a hyphen","In quotation marks"],"a":1,"e":"Some compound adjectives with a colour meaning."},
+  {"q":"Which is a compound adjective?","o":["Aqlli","Xushmuomala","Katta-kichik","Shirin-shirin"],"a":1,"e":"It has two stems."}
+ ],
+ "83": [
+  {"q":"How are the parts of a paired adjective written?","o":["As one word","With a hyphen","Separately","With a comma"],"a":1,"e":"Katta-kichik."},
+  {"q":"How is it written if the parts are joined by -u, -yu?","o":["As one word","Katta-yu kichik","Katta yu kichik","Kattayu-kichik"],"a":1,"e":"Yakka-yu yagona."},
+  {"q":"What are the parts of a paired adjective like in meaning?","o":["Only identical","Close or opposite","Only opposite","Unrelated"],"a":1,"e":"Oq-qora, achchiq-chuchuk."}
+ ],
+ "84": [
+  {"q":"What meaning does a repeated adjective give?","o":["It weakens the feature","It emphasises and intensifies the feature","Negation","Plurality"],"a":1,"e":"Shirin-shirin."},
+  {"q":"How is a repeated adjective formed?","o":["From two different stems","By exact repetition of one stem","With an affix","By joining words"],"a":1,"e":"Katta-katta."},
+  {"q":"How is a repeated adjective written?","o":["As one word","With a hyphen","Separately","In quotation marks"],"a":1,"e":"Oppoq-oppoq."}
+ ],
+ "85": [
+  {"q":"Does a relative adjective take -roq?","o":["Yes","No","Sometimes","Only in the plural"],"a":1,"e":"Qishkiroq is impossible."},
+  {"q":"Which adjective is qualitative?","o":["Qishki","Shirin","Devoriy","Derazali"],"a":1,"e":"It denotes a feature directly."},
+  {"q":"How does a relative adjective express a feature?","o":["Directly","In relation to another concept","By degree","By repetition"],"a":1,"e":"Qishki — in relation to winter."}
+ ],
+ "86": [
+  {"q":"With which suffix is the comparative degree formed?","o":["-mtir","-roq","-ish","-cha"],"a":1,"e":"Kattaroq."},
+  {"q":"In which degree is «qip-qizil»?","o":["Plain","Superlative","Comparative","Diminutive"],"a":1,"e":"Repetition of the first syllable."},
+  {"q":"In which degree is «sarg‘ish»?","o":["Superlative","Diminutive","Comparative","Plain"],"a":1,"e":"-ish, -(i)mtir — for colours."}
+ ],
+ "87": [
+  {"q":"To which meaning group does «nordon» belong?","o":["Colour","Taste","Smell","Volume"],"a":1,"e":"Shirin, achchiq, sho‘r."},
+  {"q":"To which meaning group does «qo‘lansa» belong?","o":["Taste","Smell","Colour","Property"],"a":1,"e":"Xushbo‘y, badbo‘y."},
+  {"q":"To which meaning group does «tog‘li» belong?","o":["Volume and measure","Place and time","Property","Smell"],"a":1,"e":"Qishki, ichki, tashqi."}
+ ],
+ "88": [
+  {"q":"When is an adjective used as a noun?","o":["When it takes the plural","When the noun it is attached to is omitted","When it is a predicate","When it takes a degree"],"a":1,"e":"The meaning is carried by the adjective."},
+  {"q":"Which word is used as a noun in «Yaxshidan ot qoladi»?","o":["Ot","Yaxshi","Qoladi","None"],"a":1,"e":"Yaxshi (odam) → yaxshi."},
+  {"q":"What suffixes does an adjective used as a noun take?","o":["Degree","Possessive, case, plural","Tense","Voice"],"a":1,"e":"It has the function of a noun."}
+ ],
+ "89": [
+  {"q":"What questions does the numeral answer?","o":["Qanday?","Qancha? necha? nechanchi?","Kim?","Qachon?"],"a":1,"e":"Count and order."},
+  {"q":"What kind of figure is «V»?","o":["Arabic","Roman","A Latin letter","A fraction"],"a":1,"e":"Besh = 5 = V."},
+  {"q":"How are numerals expressed in writing?","o":["Only as words","As a word, an Arabic or a Roman figure","Only in figures","In letters"],"a":1,"e":"Besh, 5, V."}
+ ],
+ "90": [
+  {"q":"Into what groups are numerals divided by meaning?","o":["Simple and compound","Quantitative and ordinal","Arabic and Roman","Whole and fractional"],"a":1,"e":"Quantitative numerals are divided into six types."},
+  {"q":"What kind of numeral is «ikkitadan»?","o":["Piece","Distributive","Collective","Approximate"],"a":1,"e":"-tadan."},
+  {"q":"What kind of numeral is «uchdan bir»?","o":["Distributive","Fractional","Approximate","Ordinal"],"a":1,"e":"With the ablative case."}
+ ],
+ "91": [
+  {"q":"Into what kinds are cardinal numerals divided by structure?","o":["Whole and fractional","Simple and compound","Arabic and Roman","Even and odd"],"a":1,"e":"Bir is simple, o‘n besh is compound."},
+  {"q":"How are numerals for hundreds formed?","o":["A tens numeral + yuz","A unit numeral + yuz","Yuz + -ta","Yuz + -inchi"],"a":1,"e":"Ikki yuz, besh yuz."},
+  {"q":"What kind of cardinal numeral is «yuz yigirma»?","o":["Simple","Compound","Fractional","Ordinal"],"a":1,"e":"Made of several words."}
+ ],
+ "92": [
+  {"q":"With which suffix is a piece numeral formed?","o":["-tadan","-ta","-tacha","-ov"],"a":1,"e":"Beshta."},
+  {"q":"When is the word «nafar» used?","o":["For animals","For people","For plants","For liquids"],"a":1,"e":"Besh nafar o‘quvchi."},
+  {"q":"When is the word «tup» used?","o":["For people","For plants","For animals","For weight"],"a":1,"e":"Uch tup olma."}
+ ],
+ "93": [
+  {"q":"What does an approximate numeral show?","o":["An exact quantity","An approximate quantity","Order","A part"],"a":1,"e":"O‘ntacha, o‘nlab."},
+  {"q":"What kind of numeral is «ikki-uch»?","o":["A paired numeral","An approximate numeral","A distributive numeral","A fractional numeral"],"a":1,"e":"Pairing numerals."},
+  {"q":"The suffix in «yuzlarcha»?","o":["-lab","-larcha","-tacha","-cha"],"a":1,"e":"Minglarcha too."}
+ ],
+ "94": [
+  {"q":"How is «ikki» + -ala written?","o":["Ikkiala","Ikkala","Ikkila","Ikala"],"a":1,"e":"i is dropped."},
+  {"q":"To which numerals are -ov, -ala added?","o":["To all","From two to ten","Only to hundreds","Only to thousands"],"a":1,"e":"Uchov, beshala."},
+  {"q":"How is «yetti» + -ov written?","o":["Yettiov","Yettov","Yetov","Yettiyov"],"a":1,"e":"i is dropped."}
+ ],
+ "95": [
+  {"q":"With which suffix is a distributive numeral formed?","o":["-ta","-tadan","-tacha","-ala"],"a":1,"e":"Ikkitadan."},
+  {"q":"What part of the sentence is a distributive numeral most often?","o":["Subject","Adverbial or attribute","Predicate","Vocative"],"a":1,"e":"Ikkitadan olma berildi."},
+  {"q":"Which numeral takes the question «Nechtadan?»?","o":["Piece","Distributive","Approximate","Ordinal"],"a":1,"e":"Equal sharing for each."}
+ ],
+ "96": [
+  {"q":"Which fraction does «chorak» denote?","o":["1/2","1/4","1/8","1/3"],"a":1,"e":"To‘rtdan bir."},
+  {"q":"Which fraction does «nimchorak» denote?","o":["1/4","1/8","1/2","1/16"],"a":1,"e":"Sakkizdan bir."},
+  {"q":"In which case is the whole put in a fractional numeral?","o":["Dative","Ablative","Accusative","Genitive"],"a":1,"e":"O‘ndan bir."}
+ ],
+ "97": [
+  {"q":"Which is the measure word in «ikki metr mato»?","o":["Ikki","Metr","Mato","None"],"a":1,"e":"It shows the measure."},
+  {"q":"What measure does «sotix» denote?","o":["Weight","Surface (area)","Time","Volume"],"a":1,"e":"Gektar, kvadrat metr too."},
+  {"q":"Where does a measure word come?","o":["At the start of the sentence","Between a cardinal numeral and the name of a thing","At the end of the sentence","After the verb"],"a":1,"e":"Besh kilo olma."}
+ ],
+ "98": [
+  {"q":"With which suffix are ordinal numerals formed?","o":["-ta","-(i)nchi","-tadan","-ov"],"a":1,"e":"Birinchi, ikkinchi."},
+  {"q":"Is a hyphen put after an ordinal numeral written in Roman figures?","o":["Yes","No","Sometimes","Only for a century"],"a":1,"e":"XXI asr."},
+  {"q":"Which spelling is correct?","o":["9 sinf","9-sinf","9sinf","IX-sinf"],"a":1,"e":"A hyphen with an Arabic figure."}
+ ],
+ "99": [
+  {"q":"To which part of speech is an adverb attached?","o":["The noun","The verb","The numeral","The pronoun"],"a":1,"e":"It denotes a feature of an action."},
+  {"q":"What part of speech is «tez» in «tez yurdi»?","o":["Adjective","Adverb","Verb","Noun"],"a":1,"e":"Tez poyezd — adjective."},
+  {"q":"What kind of adverb is «olg‘a»?","o":["Of time","Of place","Of manner","Of measure"],"a":1,"e":"Where to?"}
+ ],
+ "100": [
+  {"q":"How is «bugun» formed?","o":["By adding an affix","By joining two stems","By repetition","By pairing"],"a":1,"e":"Bu + kun."},
+  {"q":"How is «yonma-yon» formed?","o":["By pairing","By repetition","With an affix","By joining"],"a":1,"e":"Birma-bir too."},
+  {"q":"Which is an underived adverb?","o":["Do‘stona","Tez","Yangicha","Erta-indin"],"a":1,"e":"Kecha, hozir too."}
+ ],
+ "101": [
+  {"q":"The suffix in «tasodifan»?","o":["-fan","-an","-dan","-ifan"],"a":1,"e":"Majburan too."},
+  {"q":"Can «to‘satdan» be divided into parts?","o":["Yes","No, -dan has merged with the stem","Only in writing","Only in pronunciation"],"a":1,"e":"Tubdan, rostdan too."},
+  {"q":"The suffix in «mardlarcha»?","o":["-lar","-larcha","-cha","-archa"],"a":1,"e":"Do‘stlarcha too."}
+ ],
+ "102": [
+  {"q":"What kind of adverb is «jo‘rttaga»?","o":["Of manner","Of purpose and cause","Of time","Of place"],"a":1,"e":"Ataylab, qasddan."},
+  {"q":"What kind of adverb is «hamisha»?","o":["Of place","Of time","Of measure","Of manner"],"a":1,"e":"When?"},
+  {"q":"Which adverbs are not very many?","o":["Of manner","Of purpose and cause","Of time","Of place"],"a":1,"e":"Ataylab, noiloj..."}
+ ],
+ "103": [
+  {"q":"In which person is an autobiography written?","o":["The third","The first","The second","The plural"],"a":1,"e":"About one’s own life."},
+  {"q":"Where in an application is it shown to whom it is written?","o":["At the bottom","In the top right corner","In the middle","On the left side"],"a":1,"e":"Then from whom."},
+  {"q":"What is the meaning of the word «ariza»?","o":["News","Request, appeal","Congratulation","Invitation"],"a":1,"e":"The most widespread business paper."}
+ ],
+ "104": [
+  {"q":"What does a syntactic form-building suffix do?","o":["It makes a new word","It links a word to another word","It gives a degree","It makes a diminutive"],"a":1,"e":"Possession, case, person-number."},
+  {"q":"What is a leading verb?","o":["The main part of speech","The converb that takes an auxiliary verb","The predicate","The infinitive"],"a":1,"e":"O‘qiy (boshladi)."},
+  {"q":"What are measure words?","o":["Numerals","Words that stand between a numeral and a thing and show the measure","Fractional numerals","Ordinal numerals"],"a":1,"e":"Kilo, metr, tup."}
+ ]
+}}

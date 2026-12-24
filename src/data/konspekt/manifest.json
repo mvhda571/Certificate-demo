@@ -5142,7 +5142,10 @@
    ]
   },
   "ona-tili-6": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
