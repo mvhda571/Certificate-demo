@@ -24,12 +24,12 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | biologiya-7 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-8 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-9 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 |
-| fizika-10 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 |
+| fizika-10 | tayyor | tayyor |
 | fizika-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 |
 | fizika-6 | tayyor | tayyor |
 | fizika-7 | tayyor | tayyor |
 | fizika-8 | tayyor | tayyor |
-| fizika-9 | 0/6 mavzu, test 0, karta 0, imtihon 0/0 | 0/6 mavzu, test 0, karta 0, imtihon 0/0 |
+| fizika-9 | tayyor | tayyor |
 | geometriya-10 | 0/5 mavzu, test 0, karta 0, imtihon 0/2 | 0/5 mavzu, test 0, karta 0, imtihon 0/2 |
 | geometriya-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
 | geometriya-7 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 |
