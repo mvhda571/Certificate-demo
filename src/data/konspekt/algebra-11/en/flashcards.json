@@ -1,0 +1,84 @@
+{
+ "1": [
+  ["Limit","The number that f(x) approaches as x approaches a."],
+  ["Continuity","lim f(x) = f(a)."],
+  ["Increment","Δy = f(x₀ + Δx) − f(x₀)."],
+  ["Derivative","f′(x₀) = lim Δy/Δx."],
+  ["Geometric meaning","The slope of the tangent."],
+  ["Physical meaning","Velocity is the derivative of distance."],
+  ["Remarkable limit","sin x/x → 1 (x → 0)."],
+  ["0/0","Factorise and cancel."],
+  ["Mistake","Writing 0/0 as the answer."]
+ ],
+ "2": [
+  ["(xⁿ)′","n · xⁿ⁻¹."],
+  ["(C)′","0."],
+  ["Sum","(u + v)′ = u′ + v′."],
+  ["Product","(uv)′ = u′v + uv′."],
+  ["Quotient","(u/v)′ = (u′v − uv′)/v²."],
+  ["Composite function","f(g(x))′ = f′(g) · g′."],
+  ["Trigonometric","(sin x)′ = cos x, (cos x)′ = −sin x."],
+  ["Tangent","y = f(x₀) + f′(x₀)(x − x₀)."],
+  ["Mistake","Writing (uv)′ = u′v′."]
+ ],
+ "3": [
+  ["Increase","On an interval where f′(x) > 0."],
+  ["Decrease","On an interval where f′(x) < 0."],
+  ["Critical point","f′(x) = 0 or does not exist."],
+  ["Maximum","The sign of f′ changes from + to −."],
+  ["Minimum","The sign of f′ changes from − to +."],
+  ["Greatest value on a closed interval","The values at the endpoints and at the critical points are compared."],
+  ["Extremum problem","Form a function and set its derivative equal to zero."],
+  ["Mistake","Thinking that there is always an extremum when f′ = 0 (for x³ there is none)."]
+ ],
+ "4": [
+  ["Antiderivative","F′(x) = f(x)."],
+  ["Indefinite integral","∫f(x)dx = F(x) + C."],
+  ["∫xⁿdx","xⁿ⁺¹/(n + 1) + C, n ≠ −1."],
+  ["∫dx/x","ln|x| + C."],
+  ["∫cos x dx","sin x + C."],
+  ["∫sin x dx","−cos x + C."],
+  ["∫eˣdx","eˣ + C."],
+  ["Mistake","Forgetting + C."]
+ ],
+ "5": [
+  ["Newton–Leibniz","∫ₐᵇ f dx = F(b) − F(a)."],
+  ["Area of a curvilinear trapezium","S = ∫ₐᵇ f(x)dx, f ≥ 0."],
+  ["Between two curves","∫(f − g)dx."],
+  ["Property","∫ₐᵃ f dx = 0."],
+  ["Property","∫ₐᵇ = −∫ᵇₐ."],
+  ["Volume","V = π∫ₐᵇ f²(x)dx."],
+  ["∫₀¹ x² dx","1/3."],
+  ["Mistake","Subtracting as F(a) − F(b)."]
+ ],
+ "6": [
+  ["Multiplication rule","m and n ways → m · n."],
+  ["Permutation","Pₙ = n!."],
+  ["Arrangements","Aₙᵏ = n!/(n − k)!."],
+  ["Combinations","Cₙᵏ = n!/(k!(n − k)!)."],
+  ["Symmetry","Cₙᵏ = Cₙⁿ⁻ᵏ."],
+  ["Newton's binomial","(a + b)ⁿ = Σ Cₙᵏ aⁿ⁻ᵏ bᵏ."],
+  ["Sum of the coefficients","2ⁿ."],
+  ["Mistake","If order matters, A is used, not C."]
+ ],
+ "7": [
+  ["Arithmetic mean","Sum ÷ number of values."],
+  ["Mode","The most frequent value."],
+  ["Median","The middle of the ordered data set."],
+  ["Range","Greatest − smallest."],
+  ["Variance","The mean of the squared deviations."],
+  ["Standard deviation","√variance."],
+  ["Correlation","The relationship between two quantities: from −1 to 1."],
+  ["Mistake","Finding the median without ordering the values."]
+ ],
+ "8": [
+  ["Conditional probability","P(A|B) = P(AB)/P(B)."],
+  ["Total probability","P(A) = Σ P(Hᵢ) P(A|Hᵢ)."],
+  ["Bernoulli scheme","Pₙ(k) = Cₙᵏ pᵏ qⁿ⁻ᵏ."],
+  ["Random variable","A number is assigned to each outcome."],
+  ["Expected value","M(X) = Σ xᵢpᵢ."],
+  ["Sum of the probabilities","In a distribution table it equals 1."],
+  ["Binomial expected value","M = np."],
+  ["Mistake","Not checking the sum of the probabilities in a distribution."]
+ ]
+}
