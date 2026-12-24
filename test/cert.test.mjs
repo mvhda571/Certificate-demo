@@ -136,6 +136,15 @@ test('the paper of 24.05.2025 (shift 2) is math variant 4 and matches the publis
   for (const wrong of ['0', 'm<0', 'm>5', '(5;∞)', '[0;+∞)']) assert.ok(!openMatches(wrong, interval), wrong);
 });
 
+test('the paper of 25.05.2025 (shift 1) is math variant 5 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[4].label, '5-variant · 25.05.2025, 1-smena');
+  const list = mockVariantQuestions('5');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'DBBCBCDBABAADBBABDABABCACDBCDABD');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'BEC');
+  const written = [['6', '15'], ['-π/12', '6'], ['3,5', '4'], ['6', '54'], ['8,5', '10,5'], ['15√3', '2√19'], ['168', '1,5'], ['6√3', '1/5'], ['24√3', '2√3/3'], ['22,5', '120']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+});
+
 test('math answers may be typed with roots and π', () => {
   for (const given of ['2+2√2+2√3', '2(1+√2+√3)', '2√3 + 2√2 + 2', '2+2sqrt(2)+2*sqrt3']) assert.ok(openMatches(given, ['2+2√2+2√3']), given);
   assert.ok(openMatches('-√3', ['-√3']) && openMatches('-3/√3', ['-√3']) && !openMatches('√3', ['-√3']));

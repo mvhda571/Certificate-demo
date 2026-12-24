@@ -4029,104 +4029,105 @@
   },
   {
    "id": "5",
+   "date": "25.05.2025, 1-smena",
    "questions": [
     {
-     "id": "MS-MATH-5-1",
+     "id": "MS-MATH-20250525-1-1",
      "number": 1,
      "section": "Sonlar va amallar",
-     "topic": "Bo‘luvchilar va karralilar",
+     "topic": "Bo‘linish va tub ko‘paytuvchilar",
      "weights": [
       1.3
      ],
      "type": "single",
-     "text": "360 sonining 20 ga karrali bo‘lgan natural bo‘luvchilari nechta?",
+     "text": "$42^n$ $(n\\in\\mathbb N)$ son $n$ ning qanday eng kichik qiymatida $49^5\\cdot12^3$ soniga qoldiqsiz bo‘linadi?",
      "options": [
-      "$8$",
-      "$6$",
-      "$18$",
-      "$24$"
-     ],
-     "answer": 1,
-     "explanation": "$360:20=18=2^{1}\\cdot 3^{2}$. Izlangan bo‘luvchilar soni 18 ning bo‘luvchilari soniga teng: $(1+1)(2+1)=6$."
-    },
-    {
-     "id": "MS-MATH-5-2",
-     "number": 2,
-     "section": "Sonlar va amallar",
-     "topic": "Qoldiqli bo‘lish",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "$17^{57}+12^{50}$ yig‘indini 10 ga bo‘lgandagi qoldiqni toping.",
-     "options": [
-      "$7$",
-      "$3$",
       "$5$",
-      "$1$"
+      "$8$",
+      "$9$",
+      "$10$"
      ],
      "answer": 3,
-     "explanation": "Oxirgi raqamlar 4 davr bilan takrorlanadi: 17 uchun 7, 9, 3, 1; 12 uchun 2, 4, 8, 6. $57$ ni 4 ga bo‘lsak qoldiq 1, demak birinchi had 7 bilan; $50$ da qoldiq 2, ikkinchi had 4 bilan tugaydi. $7+4=11$, qoldiq 1."
+     "explanation": "$49^5\\cdot12^3=2^6\\cdot3^3\\cdot7^{10}$, $42^n=2^n\\cdot3^n\\cdot7^n$. Bo‘linishi uchun $n\\ge10$."
     },
     {
-     "id": "MS-MATH-5-3",
+     "id": "MS-MATH-20250525-1-2",
+     "number": 2,
+     "section": "Sonlar va amallar",
+     "topic": "Faktorial va ildizlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Hisoblang.\n$\\sqrt{\\dfrac{2026!}{2025!+2024!}}-\\sqrt{\\dfrac{10!}{9!+8!}}$",
+     "options": [
+      "$43$",
+      "$42$",
+      "$44$",
+      "$45$"
+     ],
+     "answer": 1,
+     "explanation": "$\\dfrac{2026!}{2024!\\,(2025+1)}=2025$, $\\dfrac{10!}{8!\\,(9+1)}=9$. $45-3=42$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-3",
      "number": 3,
      "section": "Algebraik shakl almashtirishlar",
-     "topic": "Foiz va aralashmalar",
+     "topic": "Ishga oid masalalar",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "Massasi 80 g bo‘lgan 20% li tuz eritmasiga 45% li eritmadan qo‘shib, 40% li eritma hosil qilindi. 45% li eritmadan necha gramm qo‘shilgan?",
+     "text": "1 soatda Anvar 20 ta detal, Sardor 21 ta detal ishlab chiqaradi. Ular bir xil miqdorda detal yasashdi, Sardor esa ishni 10 daqiqa oldin tugatdi. Har biri nechtadan detal yasagan?",
      "options": [
-      "$300$",
-      "$360$",
-      "$320$",
-      "$340$"
+      "$60$",
+      "$70$",
+      "$80$",
+      "$90$"
      ],
-     "answer": 2,
-     "explanation": "$20\\cdot 80+45m=40(80+m)$, bundan $5m=1600$, $m=320$ g."
+     "answer": 1,
+     "explanation": "$\\dfrac x{20}-\\dfrac x{21}=\\dfrac16$, $\\dfrac x{420}=\\dfrac16$, $x=70$."
     },
     {
-     "id": "MS-MATH-5-4",
+     "id": "MS-MATH-20250525-1-4",
      "number": 4,
      "section": "Algebraik shakl almashtirishlar",
-     "topic": "Harakatga oid masalalar",
+     "topic": "Foizga oid masalalar",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "Kater daryo oqimi bo‘ylab 48 km masofani 3 soatda, oqimga qarshi shu masofani 4 soatda bosib o‘tdi. Katerning turg‘un suvdagi tezligini (km/soat) toping.",
+     "text": "Zavodda 1 oyda 4020 ta avtomobil ishlab chiqarildi. Bu bir oylik rejaning 120% ini tashkil etadi. Zavodda rejadan tashqari nechta avtomobil ishlab chiqarilgan?",
      "options": [
-      "$15$",
-      "$12$",
-      "$14$",
-      "$16$"
+      "$804$",
+      "$700$",
+      "$670$",
+      "$750$"
      ],
      "answer": 2,
-     "explanation": "Oqim bo‘ylab tezlik $16$, oqimga qarshi $12$ km/soat. Turg‘un suvdagi tezlik ular o‘rta arifmetigi: $\\dfrac{16+12}{2}=14$."
+     "explanation": "Reja $4020:1{,}2=3350$. Ortiqcha $4020-3350=670$."
     },
     {
-     "id": "MS-MATH-5-5",
+     "id": "MS-MATH-20250525-1-5",
      "number": 5,
      "section": "Algebraik shakl almashtirishlar",
-     "topic": "Ildizli ifodalar",
+     "topic": "Qisqa ko‘paytirish formulalari",
      "weights": [
       1.3
      ],
      "type": "single",
-     "text": "Soddalashtiring: $\\sqrt{13+2\\sqrt{40}}-\\sqrt{13-2\\sqrt{40}}$.",
+     "text": "Hisoblang.\n$\\dfrac{2^{98}+1}{2^{49}+2^{25}+1}$",
      "options": [
-      "$2\\sqrt{5}$",
-      "$\\sqrt{5}$",
-      "$4\\sqrt{2}$",
-      "$2\\sqrt{2}$"
+      "$2^{50}-2^{24}+1$",
+      "$2^{49}-2^{25}+1$",
+      "$2^{49}+2^{25}+1$",
+      "$2^{50}+2^{24}+1$"
      ],
-     "answer": 0,
-     "explanation": "$13\\pm2\\sqrt{40}=(\\sqrt{8}\\pm\\sqrt{5})^2$. Ifoda $(\\sqrt{8}+\\sqrt{5})-(\\sqrt{8}-\\sqrt{5})=2\\sqrt{5}$."
+     "answer": 1,
+     "explanation": "$2^{98}+1=(2^{49}+1)^2-2^{50}=(2^{49}+1-2^{25})(2^{49}+1+2^{25})$. Javob $2^{49}-2^{25}+1$."
     },
     {
-     "id": "MS-MATH-5-6",
+     "id": "MS-MATH-20250525-1-6",
      "number": 6,
      "section": "Algebraik shakl almashtirishlar",
      "topic": "Ildizlarni taqqoslash",
@@ -4134,37 +4135,37 @@
       1.3
      ],
      "type": "single",
-     "text": "$a=\\sqrt{6},\\ b=\\sqrt[3]{11},\\ c=\\sqrt[6]{76}$ sonlarni o‘sish tartibida joylashtiring.",
+     "text": "Sonlarni kamayish tartibida yozing: $a=\\sqrt[6]{26}$, $b=\\sqrt[3]5$, $c=\\sqrt3$.",
      "options": [
-      "$c<b<a$",
-      "$c<a<b$",
-      "$a<b<c$",
-      "$b<c<a$"
+      "$c>b>a$",
+      "$a>b>c$",
+      "$c>a>b$",
+      "$a>c>b$"
      ],
-     "answer": 0,
-     "explanation": "6-darajaga ko‘taramiz: $a^6=6^3=216,\\ b^6=11^2=121,\\ c^6=76$. Demak, $c<b<a$."
+     "answer": 2,
+     "explanation": "6-darajaga ko‘taramiz: $a^6=26$, $b^6=25$, $c^6=27$. Demak $c>a>b$."
     },
     {
-     "id": "MS-MATH-5-7",
+     "id": "MS-MATH-20250525-1-7",
      "number": 7,
      "section": "Algebraik shakl almashtirishlar",
-     "topic": "Irratsional ifodalar",
+     "topic": "Qisqa ko‘paytirish formulalari",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "Hisoblang: $\\left(\\dfrac1{\\sqrt{27}-5}-\\dfrac1{\\sqrt{27}+5}\\right)\\cdot 5$.",
+     "text": "Agar $2025^3-2023^3=a$ bo‘lsa, $\\sqrt{\\dfrac{a-2}6}$ ni toping.",
      "options": [
-      "$-25$",
-      "$\\dfrac{25}{2}$",
-      "$\\dfrac{25}{26}$",
-      "$25$"
+      "$2021$",
+      "$2025$",
+      "$2023$",
+      "$2024$"
      ],
      "answer": 3,
-     "explanation": "Umumiy maxraj: $(\\sqrt{27}-5)(\\sqrt{27}+5)=27-25=2$. Surat: $(\\sqrt{27}+5)-(\\sqrt{27}-5)=10$. Javob: $\\dfrac{10\\cdot 5}{2}=25$."
+     "explanation": "$n=2024$ desak, $(n+1)^3-(n-1)^3=6n^2+2$. $\\sqrt{\\dfrac{6n^2}6}=n=2024$."
     },
     {
-     "id": "MS-MATH-5-8",
+     "id": "MS-MATH-20250525-1-8",
      "number": 8,
      "section": "Algebraik shakl almashtirishlar",
      "topic": "Arifmetik progressiya",
@@ -4172,132 +4173,132 @@
       2.2
      ],
      "type": "single",
-     "text": "Arifmetik progressiyada $a_{6}+a_{12}=66$. Dastlabki 17 ta hadining yig‘indisini toping.",
+     "text": "Agar arifmetik progressiyada $a_1+a_m=90$ va $S_m=270$ ga teng bo‘lsa, $m$ ning qiymatini toping.",
      "options": [
-      "$528$",
-      "$561$",
-      "$1122$",
-      "$594$"
+      "$5$",
+      "$6$",
+      "$8$",
+      "$9$"
      ],
      "answer": 1,
-     "explanation": "$6+12=17+1$ bo‘lgani uchun $a_1+a_{17}=66$. $S_{17}=\\dfrac{66}2\\cdot 17=561$."
+     "explanation": "$S_m=\\dfrac{a_1+a_m}2\\cdot m=45m=270$, $m=6$."
     },
     {
-     "id": "MS-MATH-5-9",
+     "id": "MS-MATH-20250525-1-9",
      "number": 9,
      "section": "Algebraik shakl almashtirishlar",
-     "topic": "Cheksiz kamayuvchi geometrik progressiya",
+     "topic": "Arifmetik va geometrik progressiya",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "Cheksiz kamayuvchi geometrik progressiyaning birinchi hadi 5 ga, yig‘indisi $10$ ga teng. Shu progressiya hadlari kvadratlarining yig‘indisini toping.",
+     "text": "Arifmetik va geometrik progressiya hadlari uchun $a_1=b_1=1$, $a_9=b_9$ va $a_1+a_2+a_3+\\ldots+a_9=369$ bo‘lsa, $b_7$ ni toping.",
      "options": [
-      "$100$",
-      "$20$",
-      "$50$",
-      "$\\dfrac{100}{3}$"
-     ],
-     "answer": 3,
-     "explanation": "$\\dfrac{5}{1-q}=10$, bundan $q=\\frac1{2}$. Kvadratlar ham progressiya: $\\dfrac{b_1^2}{1-q^2}=\\dfrac{25}{1-\\frac1{4}}=\\dfrac{100}{3}$."
-    },
-    {
-     "id": "MS-MATH-5-10",
-     "number": 10,
-     "section": "Algebraik shakl almashtirishlar",
-     "topic": "Qisqa ko‘paytirish formulalari",
-     "weights": [
-      1.3
-     ],
-     "type": "single",
-     "text": "$x-y=4$ va $xy=12$ bo‘lsa, $x^3-y^3$ ning qiymatini toping.",
-     "options": [
-      "$112$",
-      "$64$",
-      "$208$",
-      "$160$"
-     ],
-     "answer": 2,
-     "explanation": "$x^3-y^3=(x-y)((x-y)^2+3xy)$: $4(16+36)=208$."
-    },
-    {
-     "id": "MS-MATH-5-11",
-     "number": 11,
-     "section": "Algebraik shakl almashtirishlar",
-     "topic": "Algebraik kasrlar",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "$a=13$, $b=2$ bo‘lganda $\\left(\\dfrac{a}{a-b}-\\dfrac{b}{a+b}\\right)\\cdot\\dfrac{(a-b)^2}{a^2+b^2}$ ifodaning qiymatini toping.",
-     "options": [
-      "$\\dfrac{2}{15}$",
-      "$\\dfrac{1}{15}$",
-      "$\\dfrac{15}{11}$",
-      "$\\dfrac{11}{15}$"
-     ],
-     "answer": 3,
-     "explanation": "Qavs ichi: $\\dfrac{a^2+ab-ab+b^2}{(a-b)(a+b)}=\\dfrac{a^2+b^2}{(a-b)(a+b)}$. Ko‘paytma $\\dfrac{a-b}{a+b}$ ga teng: $\\dfrac{11}{15}$."
-    },
-    {
-     "id": "MS-MATH-5-12",
-     "number": 12,
-     "section": "Algebraik shakl almashtirishlar",
-     "topic": "Ikkilangan burchak formulalari",
-     "weights": [
-      1.3
-     ],
-     "type": "single",
-     "text": "$\\sin\\alpha-\\cos\\alpha=\\dfrac{5}{4}$ bo‘lsa, $\\sin2\\alpha$ ni toping.",
-     "options": [
-      "$\\dfrac{9}{16}$",
-      "$-\\dfrac{9}{16}$",
-      "$\\dfrac{25}{16}$",
-      "$-\\dfrac{9}{32}$"
-     ],
-     "answer": 1,
-     "explanation": "Kvadratga ko‘taramiz: $1-\\sin2\\alpha=\\dfrac{25}{16}$, demak $\\sin2\\alpha=-\\dfrac{9}{16}$."
-    },
-    {
-     "id": "MS-MATH-5-13",
-     "number": 13,
-     "section": "Algebraik shakl almashtirishlar",
-     "topic": "Ikkilangan burchak formulalari",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "$\\sin\\alpha=-\\dfrac{3}{5}$ va $\\pi<\\alpha<\\frac{3\\pi}2$ bo‘lsa, $\\operatorname{tg}2\\alpha$ ni toping.",
-     "options": [
-      "$\\dfrac{24}{7}$",
-      "$-\\dfrac{24}{7}$",
-      "$\\dfrac{3}{2}$",
-      "$\\dfrac{24}{25}$"
+      "$27$",
+      "$54$",
+      "$36$",
+      "$48$"
      ],
      "answer": 0,
-     "explanation": "$\\cos\\alpha=-\\dfrac{4}{5}$ (chorak ishorasi), $\\operatorname{tg}\\alpha=\\dfrac{3}{4}$. $\\operatorname{tg}2\\alpha=\\dfrac{2\\operatorname{tg}\\alpha}{1-\\operatorname{tg}^2\\alpha}=\\dfrac{24}{7}$."
+     "explanation": "$\\dfrac{1+a_9}2\\cdot9=369$, $a_9=81$. $q^8=81$, $q^2=3$, $b_7=q^6=27$."
     },
     {
-     "id": "MS-MATH-5-14",
-     "number": 14,
-     "section": "Tenglama va tengsizliklar",
-     "topic": "Bir jinsli ko‘rsatkichli tenglamalar",
+     "id": "MS-MATH-20250525-1-10",
+     "number": 10,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Darajalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Agar $\\left(\\dfrac1{125}\\right)^{a^2+4ab}=\\left(\\sqrt[3]{625}\\right)^{3a^2-10ab}$ tenglik o‘rinli bo‘lsa, $\\dfrac ab$ ni toping $(a\\ne0)$.",
+     "options": [
+      "$\\dfrac{2}{21}$",
+      "$\\dfrac{4}{21}$",
+      "$\\dfrac{5}{21}$",
+      "$\\dfrac{8}{21}$"
+     ],
+     "answer": 1,
+     "explanation": "$5^{-3(a^2+4ab)}=5^{\\frac43(3a^2-10ab)}$. $-9a^2-36ab=12a^2-40ab$, $21a^2=4ab$, $\\dfrac ab=\\dfrac4{21}$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-11",
+     "number": 11,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Algebraik ayniyatlar",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "$45\\cdot 25^x-152\\cdot 15^x+75\\cdot 9^x=0$ tenglama ildizlari yig‘indisini toping.",
+     "text": "Agar $a+b+c=0$ va $a^2+b^2+c^2=1$ bo‘lsa, $a^4+b^4+c^4$ ning qiymatini toping.",
      "options": [
-      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{8}$",
+      "$2$"
+     ],
+     "answer": 0,
+     "explanation": "$ab+bc+ca=-\\dfrac12$, $a^2b^2+b^2c^2+c^2a^2=\\dfrac14-2abc(a+b+c)=\\dfrac14$. $a^4+b^4+c^4=1-2\\cdot\\dfrac14=\\dfrac12$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-12",
+     "number": 12,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Teskari trigonometrik funksiyalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Hisoblang.\n$\\arcsin\\left(-\\dfrac{\\sqrt3}2\\right)+\\operatorname{arctg}\\left(\\dfrac{\\sqrt3}3\\right)$",
+     "options": [
+      "$-\\dfrac\\pi6$",
+      "$\\dfrac\\pi6$",
+      "$\\dfrac\\pi3$",
+      "$-\\dfrac\\pi3$"
+     ],
+     "answer": 0,
+     "explanation": "$-\\dfrac\\pi3+\\dfrac\\pi6=-\\dfrac\\pi6$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-13",
+     "number": 13,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Trigonometrik ifodalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Agar $\\sin\\alpha-\\cos\\alpha=\\dfrac1{\\sqrt5}$, $\\alpha\\in\\left(0;\\dfrac\\pi2\\right)$ bo‘lsa, $\\sin2\\alpha-\\cos2\\alpha$ ning qiymatini toping.",
+     "options": [
+      "$\\dfrac{1}{5}$",
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{6}{5}$",
+      "$\\dfrac{7}{5}$"
+     ],
+     "answer": 3,
+     "explanation": "$1-\\sin2\\alpha=\\dfrac15$, $\\sin2\\alpha=\\dfrac45$. $\\sin\\alpha>\\cos\\alpha$, demak $\\alpha>\\dfrac\\pi4$ va $\\cos2\\alpha=-\\dfrac35$. $\\dfrac45+\\dfrac35=\\dfrac75$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-14",
+     "number": 14,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Ko‘rsatkichli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Tenglama nechta yechimga ega?\n$222^{3x}+222^x=222$",
+     "options": [
+      "Haqiqiy yechimi yo‘q",
       "$1$",
-      "$0$",
+      "$2$",
       "$3$"
      ],
      "answer": 1,
-     "explanation": "$9^x$ ga bo‘lib, $t=\\left(\\frac{5}{3}\\right)^x$ deymiz: $45t^2-152t+75=0$, $t_1=\\dfrac{3}{5},\\ t_2=\\dfrac{25}{9}$. $x_1=-1,\\ x_2=2$, yig‘indi 1."
+     "explanation": "$t=222^x>0$: $t^3+t=222$. Chap tomon o‘suvchi, $t=6$ yagona yechim — 1 ta."
     },
     {
-     "id": "MS-MATH-5-15",
+     "id": "MS-MATH-20250525-1-15",
      "number": 15,
      "section": "Tenglama va tengsizliklar",
      "topic": "Logarifmik tenglamalar",
@@ -4305,303 +4306,313 @@
       2.2
      ],
      "type": "single",
-     "text": "$\\log_{6}(x-2)+\\log_{6}(x+14)=2$ tenglamaning haqiqiy ildizlari yig‘indisini toping.",
+     "text": "Tenglama nechta haqiqiy ildizga ega?\n$\\left(\\dfrac14\\right)^{\\frac{\\log_{12}\\log_8x}{\\log_{12}0{,}25}}=\\log_{\\frac18}3$",
      "options": [
-      "$-12$",
-      "$5$",
-      "$-16$",
-      "$4$"
+      "Cheksiz ko‘p",
+      "Haqiqiy ildizga ega emas",
+      "$1$",
+      "$2$"
      ],
-     "answer": 3,
-     "explanation": "$(x-2)(x+14)=36$, ildizlar $4$ va $-16$. Aniqlanish sohasi $x>2$, shuning uchun $-16$ chet ildiz. Javob: 4."
+     "answer": 1,
+     "explanation": "Daraja ko‘rsatkichi $\\log_{\\frac14}(\\log_8x)$, chap tomon $\\log_8x$ va u musbat bo‘lishi shart. O‘ng tomon $\\log_{\\frac18}3<0$ — ildiz yo‘q."
     },
     {
-     "id": "MS-MATH-5-16",
+     "id": "MS-MATH-20250525-1-16",
      "number": 16,
      "section": "Tenglama va tengsizliklar",
-     "topic": "Viyet teoremasi",
+     "topic": "Modul va ildizli tenglamalar",
      "weights": [
       1.3
      ],
      "type": "single",
-     "text": "$x_1$ va $x_2$ — $2x^2-9x-4=0$ tenglama ildizlari. $x_1^2+x_2^2$ ni toping.",
+     "text": "$|x-4|-\\sqrt{4x+17}=-3$ tenglamaning haqiqiy ildizlari yig‘indisini toping.",
      "options": [
-      "$\\dfrac{81}{4}$",
-      "$89$",
-      "$\\dfrac{65}{4}$",
-      "$\\dfrac{97}{4}$"
-     ],
-     "answer": 3,
-     "explanation": "$x_1+x_2=\\dfrac{9}{2},\\ x_1x_2=-2$. $(x_1+x_2)^2-2x_1x_2=\\dfrac{81}{4}-2\\cdot\\left(-2\\right)=\\dfrac{97}{4}$."
-    },
-    {
-     "id": "MS-MATH-5-17",
-     "number": 17,
-     "section": "Tenglama va tengsizliklar",
-     "topic": "Modulli tenglamalar",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "$|x+5|+|x+2|=9$ tenglama ildizlari ko‘paytmasini toping.",
-     "options": [
-      "$-7$",
+      "$10$",
       "$8$",
-      "$-8$",
-      "$10$"
-     ],
-     "answer": 2,
-     "explanation": "$x<-5$ da $-7-2x=9$, $x=-8$; $x>-2$ da $2x+7=9$, $x=1$; oraliqda chap tomon 3 ga teng — ildiz yo‘q. Ko‘paytma: $-8$."
-    },
-    {
-     "id": "MS-MATH-5-18",
-     "number": 18,
-     "section": "Tenglama va tengsizliklar",
-     "topic": "Logarifmik tengsizliklar",
-     "weights": [
-      1.3
-     ],
-     "type": "single",
-     "text": "$\\log_{\\frac1{3}}(x-2)\\ge -2$ tengsizlikni yeching.",
-     "options": [
-      "$[2;\\,11]$",
-      "$(-\\infty;\\,11]$",
-      "$[11;\\,+\\infty)$",
-      "$(2;\\,11]$"
-     ],
-     "answer": 3,
-     "explanation": "Asos 1 dan kichik, tengsizlik belgisi almashadi: $0<x-2\\le 9$. Yechim: $(2;11]$."
-    },
-    {
-     "id": "MS-MATH-5-19",
-     "number": 19,
-     "section": "Tenglama va tengsizliklar",
-     "topic": "Oraliqlar usuli",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "$\\dfrac{(x-2)(x+8)^2}{x+6}\\le0$ tengsizlikning butun yechimlari yig‘indisini toping.",
-     "options": [
-      "$-12$",
-      "$-26$",
-      "$-22$",
-      "$-20$"
-     ],
-     "answer": 3,
-     "explanation": "$(x+8)^2\\ge0$, shuning uchun $-6<x\\le 2$; bundan tashqari $x=-8$ da ifoda 0 ga teng — u ham yechim. Butun yechimlar: -5 dan 2 gacha va -8. Yig‘indi -20."
-    },
-    {
-     "id": "MS-MATH-5-20",
-     "number": 20,
-     "section": "Funksiyalar",
-     "topic": "Funksiyaning davri",
-     "weights": [
-      1.3
-     ],
-     "type": "single",
-     "text": "$y=\\cos^22x-3$ funksiyaning eng kichik musbat davrini toping.",
-     "options": [
-      "$\\dfrac{\\pi}{2}$",
-      "$2\\pi$",
-      "$\\dfrac{\\pi}{4}$",
-      "$\\pi$"
+      "$26$",
+      "$2$"
      ],
      "answer": 0,
-     "explanation": "$\\cos^22x=\\dfrac{1+\\cos 4x}2$, davri $\\dfrac{2\\pi}{4}$."
+     "explanation": "$x\\ge4$: $x-1=\\sqrt{4x+17}$, $x=8$. $x<4$: $7-x=\\sqrt{4x+17}$, $x=2$. Yig‘indi 10."
     },
     {
-     "id": "MS-MATH-5-21",
-     "number": 21,
-     "section": "Funksiyalar",
-     "topic": "Teskari funksiya",
+     "id": "MS-MATH-20250525-1-17",
+     "number": 17,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tenglamalar",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "$f(x)=\\dfrac{3x-5}{2x+4}$ funksiyaga teskari funksiyaning $x=2$ dagi qiymatini, ya’ni $f^{-1}(2)$ ni toping.",
+     "text": "Tenglamaning haqiqiy ildizlari yig‘indisini toping (agar ildiz bitta bo‘lsa, shu ildizni toping).\n$x\\sqrt x-4x+3\\sqrt x=4x-16\\sqrt x+12$",
+     "options": [
+      "$25$",
+      "$26$",
+      "$17$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explanation": "$t=\\sqrt x$: $t^3-8t^2+19t-12=(t-1)(t-3)(t-4)=0$. $x=1;9;16$, yig‘indi 26."
+    },
+    {
+     "id": "MS-MATH-20250525-1-18",
+     "number": 18,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tengsizliklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$[-20;20]$ kesmada tengsizlik nechta butun yechimga ega?\n$\\sqrt{x^2-10x+16}<2x-4$",
+     "options": [
+      "$10$",
+      "$11$",
+      "$12$",
+      "$13$"
+     ],
+     "answer": 3,
+     "explanation": "$2x-4>0$ va $x^2-10x+16\\ge0$ dan $x\\ge8$. Kvadratga oshirsak, $3x^2-6x>0$ — bajariladi. $8,9,\\ldots,20$ — 13 ta."
+    },
+    {
+     "id": "MS-MATH-20250525-1-19",
+     "number": 19,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tengsizliklar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Nechta natural son $\\sqrt{x^2+9}<5$ tengsizlikni qanoatlantiradi?",
      "options": [
       "$3$",
-      "$13$",
-      "$-13$",
-      "$\\dfrac{1}{8}$"
+      "$4$",
+      "$5$",
+      "$6$"
      ],
-     "answer": 2,
-     "explanation": "$f(x)=2$ tenglamani yechamiz: $3x-5=2\\cdot(2x+4)$, bundan $x=-13$."
+     "answer": 0,
+     "explanation": "$x^2<16$, natural yechimlar $1;2;3$ — 3 ta."
     },
     {
-     "id": "MS-MATH-5-22",
-     "number": 22,
-     "section": "Matematik analiz asoslari",
-     "topic": "Eng katta va eng kichik qiymat",
+     "id": "MS-MATH-20250525-1-20",
+     "number": 20,
+     "section": "Funksiyalar",
+     "topic": "Murakkab funksiya",
      "weights": [
-      2.2
+      1.3
      ],
      "type": "single",
-     "text": "$f(x)=x^3-3x+6$ funksiyaning $[-2;\\,3]$ kesmadagi eng katta qiymatini toping.",
+     "text": "Agar $g(x)=6x-5$, $g(f(x))=x^2$ ga teng bo‘lsa, $f(2)$ ni toping.",
      "options": [
-      "$4$",
-      "$6$",
-      "$24$",
-      "$8$"
+      "$1$",
+      "$\\dfrac{3}{2}$",
+      "$2$",
+      "$\\dfrac{5}{2}$"
      ],
-     "answer": 2,
-     "explanation": "$f'(x)=3x^2-3=0$, $x=\\pm 1$. $f(-1)=8,\\ f(1)=4,\\ f(-2)=4,\\ f(3)=24$. Eng kattai: 24."
+     "answer": 1,
+     "explanation": "$6f(x)-5=x^2$, $f(x)=\\dfrac{x^2+5}6$, $f(2)=\\dfrac32$."
     },
     {
-     "id": "MS-MATH-5-23",
-     "number": 23,
+     "id": "MS-MATH-20250525-1-21",
+     "number": 21,
      "section": "Matematik analiz asoslari",
      "topic": "Aniq integral",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "Integralni hisoblang: $\\displaystyle\\int_{-1}^{0}(2x^2+3x+5)\\,dx$.",
+     "text": "Aniq integralni hisoblang.\n$\\displaystyle\\int_{\\frac\\pi2}^{\\frac{2\\pi}3}\\dfrac{dx}{1+\\sin x+\\cos x}$",
      "options": [
-      "$-\\dfrac{25}{6}$",
-      "$\\dfrac{31}{6}$",
-      "$\\dfrac{25}{6}$",
-      "$-\\dfrac{23}{6}$"
+      "$\\ln\\dfrac{\\sqrt3+1}2$",
+      "$\\ln\\dfrac{\\sqrt3-1}2$",
+      "$\\ln\\dfrac{\\sqrt3+2}2$",
+      "$\\ln\\dfrac{\\sqrt3}2$"
      ],
-     "answer": 2,
-     "explanation": "Boshlang‘ich funksiya $F(x)=\\dfrac{2}{3}x^3+\\dfrac{3}{2}x^2+5x$. $F(0)-F(-1)=\\dfrac{25}{6}$."
+     "answer": 0,
+     "explanation": "$t=\\operatorname{tg}\\dfrac x2$: $\\displaystyle\\int\\dfrac{dt}{1+t}=\\ln|1+t|$. $\\ln(1+\\sqrt3)-\\ln2=\\ln\\dfrac{\\sqrt3+1}2$."
     },
     {
-     "id": "MS-MATH-5-24",
+     "id": "MS-MATH-20250525-1-22",
+     "number": 22,
+     "section": "Funksiyalar",
+     "topic": "Murakkab funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Agar $f(x)$ va $g(x)$ funksiyalar uchun $g(x)=\\dfrac{x+1}x$ va $g(f(x))=\\dfrac{x-1}{x-2}$ bo‘lsa, $f(2023)$ ni toping.",
+     "options": [
+      "$2$",
+      "$2021$",
+      "$2023$",
+      "$2025$"
+     ],
+     "answer": 1,
+     "explanation": "$g(f)=1+\\dfrac1f=1+\\dfrac1{x-2}$, demak $f(x)=x-2$, $f(2023)=2021$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-23",
+     "number": 23,
+     "section": "Matematik analiz asoslari",
+     "topic": "Eng katta va eng kichik qiymat",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Funksiyaning $\\left[-\\dfrac\\pi3;\\dfrac{3\\pi}2\\right]$ oraliqdagi eng kichik qiymatini toping.\n$f(x)=\\dfrac{\\cos^2x+6\\cos x+9}{\\sin^2x}$",
+     "options": [
+      "$5$",
+      "$9$",
+      "$8$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explanation": "$c=\\cos x$: $f=\\dfrac{(c+3)^2}{1-c^2}$. Hosila nolga teng: $1+3c=0$, $c=-\\dfrac13$. $f=\\dfrac{64/9}{8/9}=8$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-24",
      "number": 24,
+     "section": "Geometriya",
+     "topic": "Doira va to‘g‘ri to‘rtburchak",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Rasmda aylana va to‘g‘ri to‘rtburchak tasvirlangan. Aylana bilan chegaralangan soha yuzining to‘g‘ri to‘rtburchak yuziga nisbatini toping.",
+     "options": [
+      "$\\dfrac\\pi2$",
+      "$\\dfrac\\pi3$",
+      "$\\dfrac\\pi4$",
+      "$\\pi$"
+     ],
+     "answer": 0,
+     "explanation": "To‘rtburchak tomonlari $2r$ va $r$. $\\dfrac{\\pi r^2}{2r^2}=\\dfrac\\pi2$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20260%20250%22%20width%3D%22260%22%20height%3D%22250%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22260%22%20height%3D%22250%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22125%22%20r%3D%2295%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Cpolygon%20points%3D%2235%2C30%20225%2C30%20225%2C125%2035%2C125%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M45%2030%20V40%20H35%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M215%2030%20V40%20H225%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M45%20125%20V115%20H35%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M215%20125%20V115%20H225%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22125%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3C%2Fsvg%3E",
+     "imageAlt": "Aylana va tomonlaridan biri diametr, qarshi tomoni aylanaga urinuvchi to‘g‘ri to‘rtburchak"
+    },
+    {
+     "id": "MS-MATH-20250525-1-25",
+     "number": 25,
+     "section": "Geometriya",
+     "topic": "Uchburchak bissektrisalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$ABC$ uchburchakda $BC=8$, $AB=13$ va $\\angle AOB=150^\\circ$ ($O$ — ichki chizilgan aylana markazi) bo‘lsa, $ABC$ uchburchak yuzini toping.",
+     "options": [
+      "$28$",
+      "$12\\sqrt3$",
+      "$14\\sqrt3$",
+      "$24$"
+     ],
+     "answer": 2,
+     "explanation": "$\\angle AOB=90^\\circ+\\dfrac{\\angle C}2$, $\\angle C=120^\\circ$. $169=b^2+64+8b$, $b=7$. $S=\\dfrac12\\cdot7\\cdot8\\cdot\\dfrac{\\sqrt3}2=14\\sqrt3$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20340%20225%22%20width%3D%22340%22%20height%3D%22225%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22340%22%20height%3D%22225%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2227.5%2C38.44555433772325%20315%2C190%20115%2C190%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22146.69872981077808%22%20r%3D%2243.30127018922193%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M27.5%2038.4%20L140.0%20146.7%20L315.0%20190.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22146.69872981077808%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M130.6%2C137.7%20A13%2013%200%200%201%20152.6%2C149.8%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20style%3D%22stroke%3A%23d22%22%2F%3E%3Ctext%20x%3D%2217%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22327%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22105%22%20y%3D%22207%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22131%22%20y%3D%22165%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EO%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%3E13%3C%2Ftext%3E%3Ctext%20x%3D%22215%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%3E8%3C%2Ftext%3E%3Ctext%20x%3D%22150%22%20y%3D%22131%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%3E150%C2%B0%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABC uchburchak, O — ichki aylana markazi, AOB burchak 150 gradus, AB = 13, BC = 8"
+    },
+    {
+     "id": "MS-MATH-20250525-1-26",
+     "number": 26,
+     "section": "Geometriya",
+     "topic": "Parallelogramm yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$ABCD$ parallelogrammning $A$ va $B$ burchak bissektrisalari $F$ nuqtada kesishadi. Agar parallelogramm yuzi 48 ga teng bo‘lsa, $AFD$ uchburchak yuzini toping.",
+     "options": [
+      "$21$",
+      "$18$",
+      "$15$",
+      "$12$"
+     ],
+     "answer": 3,
+     "explanation": "Bissektrisada yotgan $F$ nuqta $AD$, $AB$ va $BC$ dan teng uzoqlikda, demak undan $AD$ gacha masofa $\\dfrac h2$. $S_{AFD}=\\dfrac12\\cdot AD\\cdot\\dfrac h2=\\dfrac{48}4=12$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20365%20230%22%20width%3D%22365%22%20height%3D%22230%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22365%22%20height%3D%22230%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cpattern%20id%3D%22h%22%20width%3D%225%22%20height%3D%225%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cline%20x1%3D%221%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%225%22%20stroke%3D%22%23111%22%20stroke-width%3D%221%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M35.0%20200.0%20L156.9%20117.5%20L277.0%20200.0z%22%20fill%3D%22url(%23h)%22%20stroke%3D%22none%22%2F%3E%3Cpolygon%20points%3D%2235%2C200%20101%2C35%20343%2C35%20277%2C200%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M277.0%20200.0%20L156.9%20117.5%20L35.0%20200.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22101%22%20y1%3D%2235%22%20x2%3D%22156.85521931771933%22%20y2%3D%22117.5%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M44.7%2C175.9%20A26%2026%200%200%201%2056.5%2C185.4%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20style%3D%22stroke%3A%23d22%22%2F%3E%3Cpath%20d%3D%22M60.7%2C182.6%20A31%2031%200%200%201%2066.0%2C200.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20style%3D%22stroke%3A%23d22%22%2F%3E%3Cpath%20d%3D%22M113.3%2C53.2%20A22%2022%200%200%201%2092.8%2C55.4%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20style%3D%22stroke%3A%23d22%22%2F%3E%3Cpath%20d%3D%22M128.0%2C35.0%20A27%2027%200%200%201%20116.1%2C57.4%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20style%3D%22stroke%3A%23d22%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%22212%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%2296%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22353%22%20y%3D%2232%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22284%22%20y%3D%22214%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%22110%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCD parallelogramm, A va B burchak bissektrisalari F da kesishadi, AFD uchburchak shtrixlangan"
+    },
+    {
+     "id": "MS-MATH-20250525-1-27",
+     "number": 27,
+     "section": "Geometriya",
+     "topic": "Muntazam uchburchak",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Muntazam $ABC$ uchburchak ichidan $F$ nuqta olingan. Bunda $F$ nuqtadan $AC$ va $BC$ tomonlargacha bo‘lgan eng qisqa masofalar teng. $F$ nuqtadan $AB$ tomongacha bo‘lgan eng qisqa masofa 1 ga teng. Agar $AB=4\\sqrt3$ bo‘lsa, $F$ nuqtadan $AC$ tomongacha bo‘lgan eng qisqa masofani toping.",
+     "options": [
+      "$5$",
+      "$2{,}5$",
+      "$3$",
+      "$3{,}5$"
+     ],
+     "answer": 1,
+     "explanation": "Ichki nuqtadan tomonlargacha masofalar yig‘indisi balandlikka teng: $\\dfrac{4\\sqrt3\\cdot\\sqrt3}2=6$. $1+2d=6$, $d=2{,}5$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-28",
+     "number": 28,
      "section": "Geometriya",
      "topic": "Muntazam ko‘pburchaklar",
      "weights": [
-      1.3
-     ],
-     "type": "single",
-     "text": "Muntazam ko‘pburchakning ichki burchagi tashqi burchagidan 3 marta katta. Uning diagonallari soni nechta?",
-     "options": [
-      "$28$",
-      "$20$",
-      "$8$",
-      "$40$"
-     ],
-     "answer": 1,
-     "explanation": "Tashqi burchak $x$, ichki $3x$: $4x=180^\\circ$. Tomonlar soni $360^\\circ:x=8$. Diagonallar: $\\dfrac{8\\cdot 5}2=20$."
-    },
-    {
-     "id": "MS-MATH-5-25",
-     "number": 25,
-     "section": "Geometriya",
-     "topic": "To‘g‘ri burchakli uchburchak",
-     "weights": [
-      1.3
-     ],
-     "type": "single",
-     "text": "To‘g‘ri burchakli uchburchakning to‘g‘ri burchagidan tushirilgan balandlik gipotenuzani 3 cm va 27 cm li kesmalarga ajratadi. Uchburchak yuzini ($cm^2$) toping.",
-     "options": [
-      "$270$",
-      "$81$",
-      "$144$",
-      "$135$"
-     ],
-     "answer": 3,
-     "explanation": "$h=\\sqrt{3\\cdot 27}=9$. $S=\\dfrac{(3+27)\\cdot 9}2=135$."
-    },
-    {
-     "id": "MS-MATH-5-26",
-     "number": 26,
-     "section": "Geometriya",
-     "topic": "Urinuvchi aylanalar",
-     "weights": [
       2.2
      ],
      "type": "single",
-     "text": "Radiuslari 3 cm va 27 cm bo‘lgan aylanalar tashqi ravishda urinadi. Ularning umumiy tashqi urinmasi urinish nuqtalari orasidagi masofani (cm) toping.",
+     "text": "Rasmda muntazam sakkizburchak tasvirlangan. $\\dfrac{S_2}{S_1}$ nisbatni toping.",
      "options": [
-      "$30$",
-      "$20$",
-      "$9$",
-      "$18$"
+      "$\\sqrt2+1$",
+      "$\\sqrt2+2$",
+      "$\\sqrt2+3$",
+      "$\\sqrt2+4$"
      ],
-     "answer": 3,
-     "explanation": "Markazlar orasi $3+27=30$, radiuslar farqi 24. $\\sqrt{30^2-24^2}=2\\sqrt{3\\cdot 27}=18$."
+     "answer": 2,
+     "explanation": "Tomon $a$ bo‘lsa, $S_1=\\dfrac12\\cdot a\\cdot\\dfrac a{\\sqrt2}=\\dfrac{\\sqrt2}4a^2$, $S_2=\\dfrac{2+3\\sqrt2}4a^2$. $\\dfrac{S_2}{S_1}=\\dfrac{2+3\\sqrt2}{\\sqrt2}=\\sqrt2+3$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20260%20250%22%20width%3D%22260%22%20height%3D%22250%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22260%22%20height%3D%22250%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cpattern%20id%3D%22h%22%20width%3D%225%22%20height%3D%225%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cline%20x1%3D%221%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%225%22%20stroke%3D%22%23111%22%20stroke-width%3D%221%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M170.2%2028.0%20L227.0%2084.8%20L146.6%2084.8z%22%20fill%3D%22url(%23h)%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M33.0%2084.8%20L33.0%20165.2%20L89.8%20222.0%20L146.6%2084.8z%22%20fill%3D%22url(%23h)%22%20stroke%3D%22none%22%2F%3E%3Cpolygon%20points%3D%22227.00735091368512%2C84.81823960166557%20170.18176039833443%2C27.9926490863149%2089.81823960166558%2C27.9926490863149%2032.9926490863149%2C84.81823960166557%2032.99264908631487%2C165.18176039833438%2089.8182396016656%2C222.00735091368512%20170.18176039833446%2C222.00735091368512%20227.00735091368512%2C165.1817603983344%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2232.9926490863149%22%20y1%3D%2284.81823960166557%22%20x2%3D%22227.00735091368512%22%20y2%3D%2284.81823960166557%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22170.18176039833443%22%20y1%3D%2227.9926490863149%22%20x2%3D%2289.8182396016656%22%20y2%3D%22222.00735091368512%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Crect%20x%3D%22168%22%20y%3D%2258%22%20width%3D%2222%22%20height%3D%2218%22%20fill%3D%22%23fff%22%2F%3E%3Ctext%20x%3D%22179%22%20y%3D%2272%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ES%E2%82%81%3C%2Ftext%3E%3Crect%20x%3D%2267%22%20y%3D%22121%22%20width%3D%2222%22%20height%3D%2218%22%20fill%3D%22%23fff%22%2F%3E%3Ctext%20x%3D%2278%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ES%E2%82%82%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Muntazam sakkizburchak, ikki diagonali kesishib, S₁ uchburchak va S₂ to‘rtburchakni ajratadi"
     },
     {
-     "id": "MS-MATH-5-27",
-     "number": 27,
-     "section": "Geometriya",
-     "topic": "Trapetsiya yuzi",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "Trapetsiya diagonallari kesishib, asoslariga yopishgan uchburchaklar hosil qiladi. Ularning yuzlari 4 va 49 ga teng. Trapetsiya yuzini toping.",
-     "options": [
-      "$81$",
-      "$67$",
-      "$106$",
-      "$53$"
-     ],
-     "answer": 0,
-     "explanation": "Yon tomonlarga yopishgan ikki uchburchakning har biri yuzi $\\sqrt{4\\cdot 49}=14$. $S=4+49+2\\cdot 14=81$."
-    },
-    {
-     "id": "MS-MATH-5-28",
-     "number": 28,
-     "section": "Geometriya",
-     "topic": "Rombga ichki chizilgan doira",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "Diagonallari 80 va 150 ga teng rombga ichki chizilgan doira yuzini toping.",
-     "options": [
-      "$\\dfrac{360000}{17}\\pi$",
-      "$\\dfrac{360000}{289}\\pi$",
-      "$\\dfrac{1440000}{289}\\pi$",
-      "$1600\\pi$"
-     ],
-     "answer": 1,
-     "explanation": "Tomon $\\sqrt{40^2+75^2}=85$. $r=\\dfrac{S}{2a}=\\dfrac{6000}{170}=\\dfrac{600}{17}$. Doira yuzi $\\dfrac{360000}{289}\\pi$."
-    },
-    {
-     "id": "MS-MATH-5-29",
+     "id": "MS-MATH-20250525-1-29",
      "number": 29,
      "section": "Geometriya",
-     "topic": "Perpendikulyar va og‘ma",
+     "topic": "Koordinatalar usuli",
      "weights": [
       2.2
      ],
      "type": "single",
-     "text": "Nuqtadan tekislikka uzunliklari 17 cm va 25 cm bo‘lgan ikki og‘ma tushirilgan. Og‘malar proyeksiyalarining ayirmasi 12 cm. Nuqtadan tekislikkacha bo‘lgan masofani (cm) toping.",
+     "text": "Rasmda muntazam oltiburchak tasvirlangan. $E$ nuqta koordinatalarining ko‘paytmasini toping.",
      "options": [
-      "$15$",
-      "$16$",
-      "$14$",
-      "$8$"
-     ],
-     "answer": 0,
-     "explanation": "Proyeksiyalar $x$ va $x+12$: $17^2-x^2=25^2-(x+12)^2$, $x=8$. $h=\\sqrt{17^2-8^2}=15$."
-    },
-    {
-     "id": "MS-MATH-5-30",
-     "number": 30,
-     "section": "Geometriya",
-     "topic": "Vektorlarning perpendikulyarligi",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "text": "$\\vec a(4;\\,2;\\,1)$ va $\\vec b(-3;\\,3;\\,-2)$ vektorlar berilgan. $k$ ning qanday qiymatida $\\vec a+k\\vec b$ vektor $\\vec b$ vektorga perpendikulyar bo‘ladi?",
-     "options": [
-      "$\\dfrac{8}{21}$",
-      "$\\dfrac{11}{4}$",
-      "$-\\dfrac{4}{11}$",
-      "$\\dfrac{4}{11}$"
+      "$8$",
+      "$9$",
+      "$9\\sqrt3$",
+      "$12\\sqrt3$"
      ],
      "answer": 3,
-     "explanation": "$(\\vec a+k\\vec b)\\cdot\\vec b=0$: $-8+22k=0$, $k=\\dfrac{4}{11}$."
+     "explanation": "$D$ ning ordinatasi 6: $a\\sqrt3=6$, $a=2\\sqrt3$. $E(2a;3)=(4\\sqrt3;3)$, ko‘paytma $12\\sqrt3$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20330%20260%22%20width%3D%22330%22%20height%3D%22260%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22330%22%20height%3D%22260%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2225%22%20y1%3D%22220%22%20x2%3D%22300%22%20y2%3D%22220%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M296%20216%20L305%20220%20L296%20224z%22%20fill%3D%22%23111%22%2F%3E%3Cline%20x1%3D%2260%22%20y1%3D%22245%22%20x2%3D%2260%22%20y2%3D%2218%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M56%2021%20L60%2012%20L64%2021z%22%20fill%3D%22%23111%22%2F%3E%3Cpolygon%20points%3D%22108.49742261192856%2C220%2060%2C136%20108.49742261192856%2C52%20205.4922678357857%2C52%20253.98969044771425%2C136%20205.4922678357857%2C220%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ccircle%20cx%3D%22205.4922678357857%22%20cy%3D%2252%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22253.98969044771425%22%20cy%3D%22136%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ctext%20x%3D%22108.49742261192856%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%2247%22%20y%3D%22141%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22100.49742261192856%22%20y%3D%2244%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22239.4922678357857%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%3ED(x%3B%206)%3C%2Ftext%3E%3Ctext%20x%3D%22267.9896904477142%22%20y%3D%22141%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%3C%2Ftext%3E%3Ctext%20x%3D%22205.4922678357857%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%22302%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ex%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCDEF muntazam oltiburchak: A va F Ox o‘qida, B Oy o‘qida, D(x; 6)"
     },
     {
-     "id": "MS-MATH-5-31",
+     "id": "MS-MATH-20250525-1-30",
+     "number": 30,
+     "section": "Geometriya",
+     "topic": "Uch perpendikulyar haqidagi teorema",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Uchburchakning tomonlari 10, 17 va 21 ga teng. Uchburchakning katta burchagi uchidan uchburchak tekisligiga perpendikulyar o‘tkazilgan bo‘lib, uning uzunligi 15 ga teng. Bu perpendikulyarning tekislik bilan kesishmagan uchidan uchburchakning katta tomonigacha bo‘lgan masofani aniqlang.",
+     "options": [
+      "$17$",
+      "$16$",
+      "$18$",
+      "$20$"
+     ],
+     "answer": 0,
+     "explanation": "$S=\\sqrt{24\\cdot14\\cdot7\\cdot3}=84$, katta tomonga balandlik $\\dfrac{168}{21}=8$. Masofa $\\sqrt{15^2+8^2}=17$."
+    },
+    {
+     "id": "MS-MATH-20250525-1-31",
      "number": 31,
      "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
      "topic": "To‘plamlar",
@@ -4609,18 +4620,20 @@
       2.2
      ],
      "type": "single",
-     "text": "1 dan 250 gacha bo‘lgan natural sonlardan nechtasi 10 ga ham, 15 ga ham bo‘linmaydi?",
+     "text": "Rasmdagi ma’lumotlar asosida $(A\\cup B)\\cap C$ ning qism to‘plamlari sonini toping.",
      "options": [
-      "$209$",
-      "$217$",
-      "$210$",
-      "$242$"
+      "$32$",
+      "$64$",
+      "$128$",
+      "$256$"
      ],
      "answer": 1,
-     "explanation": "10 ga 25 ta, 15 ga 16 ta, ikkalasiga (EKUK = 30) 8 ta son bo‘linadi. $250-(25+16-8)=217$."
+     "explanation": "$(A\\cup B)\\cap C=\\{j;h;e;g;l;k\\}$ — 6 ta element. $2^6=64$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20335%20245%22%20width%3D%22335%22%20height%3D%22245%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22335%22%20height%3D%22245%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%2295%22%20r%3D%2270%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%22205%22%20cy%3D%2295%22%20r%3D%2270%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%22167%22%20cy%3D%22160%22%20r%3D%2270%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%2266%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22270%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22243%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2278%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ea%3C%2Ftext%3E%3Ctext%20x%3D%22105%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Eb%3C%2Ftext%3E%3Ctext%20x%3D%2284%22%20y%3D%22122%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ec%3C%2Ftext%3E%3Ctext%20x%3D%22167%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ed%3C%2Ftext%3E%3Ctext%20x%3D%22225%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ei%3C%2Ftext%3E%3Ctext%20x%3D%22252%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ef%3C%2Ftext%3E%3Ctext%20x%3D%22158%22%20y%3D%22114%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Eh%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22140%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ee%3C%2Ftext%3E%3Ctext%20x%3D%22116%22%20y%3D%22144%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ej%3C%2Ftext%3E%3Ctext%20x%3D%22213%22%20y%3D%22126%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Eg%3C%2Ftext%3E%3Ctext%20x%3D%22203%22%20y%3D%22151%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3El%3C%2Ftext%3E%3Ctext%20x%3D%22223%22%20y%3D%22144%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ek%3C%2Ftext%3E%3Ctext%20x%3D%22126%22%20y%3D%22186%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Em%3C%2Ftext%3E%3Ctext%20x%3D%22168%22%20y%3D%22192%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3En%3C%2Ftext%3E%3Ctext%20x%3D%22204%22%20y%3D%22196%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Eo%3C%2Ftext%3E%3Ctext%20x%3D%22148%22%20y%3D%22217%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ep%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Eyler–Venn diagrammasi: faqat A da a, b, c; faqat B da i, f; A va B da d; A va C da j; B va C da g, l, k; uchalasida h, e; faqat C da m, n, o, p"
     },
     {
-     "id": "MS-MATH-5-32",
+     "id": "MS-MATH-20250525-1-32",
      "number": 32,
      "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
      "topic": "Kombinatorika",
@@ -4628,114 +4641,120 @@
       2.2
      ],
      "type": "single",
-     "text": "0, 1, 2, 3, 4 raqamlaridan foydalanib, raqamlari takrorlanmaydigan nechta 4 xonali toq son tuzish mumkin?",
+     "text": "Seyf maxfiy 6 xonali kod bilan ochiladi. Kodlar raqamlardan iborat. Seyf kodi ko‘pi bilan necha xil bo‘lishi mumkin?",
      "options": [
-      "$48$",
-      "$36$",
-      "$60$",
-      "$72$"
-     ],
-     "answer": 1,
-     "explanation": "Oxirgi raqam toq: 2 xil; birinchi raqam 0 emas: 3 xil; qolganlari 6 xil. Jami $2\\cdot 3\\cdot 6=36$."
-    },
-    {
-     "id": "MS-MATH-5-33",
-     "number": 33,
-     "section": "Geometriya",
-     "topic": "Uchburchak elementlari",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "stem": "Uchburchakning tomonlari 17 cm, 25 cm va 28 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
-     "text": "Eng katta tomonga tushirilgan balandlikni (cm) toping.",
-     "options": [
-      "$261$",
-      "$210$",
-      "$\\dfrac{420}{17}$",
-      "$6$",
-      "$\\dfrac{85}{6}$",
-      "$15$"
-     ],
-     "answer": 5,
-     "explanation": "Geron formulasi bo‘yicha $S=210$. $h=\\dfrac{2S}{28}=15$."
-    },
-    {
-     "id": "MS-MATH-5-34",
-     "number": 34,
-     "section": "Geometriya",
-     "topic": "Uchburchak elementlari",
-     "weights": [
-      2.2
-     ],
-     "type": "single",
-     "stem": "Uchburchakning tomonlari 17 cm, 25 cm va 28 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
-     "text": "Ichki chizilgan aylana radiusini (cm) toping.",
-     "options": [
-      "$261$",
-      "$210$",
-      "$\\dfrac{420}{17}$",
-      "$6$",
-      "$\\dfrac{85}{6}$",
-      "$15$"
+      "$10^5$",
+      "$9\\cdot10^5$",
+      "$10!$",
+      "$10^6$"
      ],
      "answer": 3,
-     "explanation": "$r=\\dfrac Sp=\\dfrac{210}{35}=6$."
+     "explanation": "Kodning har bir xonasida 10 xil raqam bo‘lishi mumkin: $10^6$."
     },
     {
-     "id": "MS-MATH-5-35",
-     "number": 35,
+     "id": "MS-MATH-20250525-1-33",
+     "number": 33,
      "section": "Geometriya",
-     "topic": "Uchburchak elementlari",
+     "topic": "Prizmada kesimlar",
      "weights": [
       2.2
      ],
      "type": "single",
-     "stem": "Uchburchakning tomonlari 17 cm, 25 cm va 28 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
-     "text": "Eng katta tomonga o‘tkazilgan mediana uzunligining kvadratini toping.",
+     "text": "$ACD_1F_1$ to‘rtburchak yuzini toping.",
      "options": [
-      "$261$",
-      "$210$",
-      "$\\dfrac{420}{17}$",
-      "$6$",
-      "$\\dfrac{85}{6}$",
-      "$15$"
+      "$12$",
+      "$4\\sqrt6$",
+      "$8$",
+      "$3\\sqrt6$",
+      "$3\\sqrt7$",
+      "$4\\sqrt7$"
      ],
-     "answer": 0,
-     "explanation": "$m^2=\\dfrac{2\\cdot 17^2+2\\cdot 25^2-28^2}4=261$."
+     "answer": 1,
+     "explanation": "$AC\\perp CD_1$, demak bu to‘g‘ri to‘rtburchak. $AC=2\\sqrt3$, $CD_1=2\\sqrt2$, $S=4\\sqrt6$.",
+     "stem": "Rasmda qirralari 2 ga teng bo‘lgan muntazam oltiburchakli prizma tasvirlangan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20295%22%20width%3D%22300%22%20height%3D%22295%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22295%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2250%2C85%20120.78460969082656%2C36.502577388071415%20220.78460969082653%2C36.502577388071444%20250%2C85%20179.21539030917347%2C133.49742261192858%2079.2153903091735%2C133.49742261192858%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M50.0%20215.0%20L79.2%20263.5%20L179.2%20263.5%20L250.0%20215.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M50.0%20215.0%20L120.8%20166.5%20L220.8%20166.5%20L250.0%20215.0%20M120.8%2036.5%20L120.8%20166.5%20M220.8%2036.5%20L220.8%20166.5%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%2250%22%20y1%3D%2285%22%20x2%3D%2250%22%20y2%3D%22215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22250%22%20y1%3D%2285%22%20x2%3D%22250%22%20y2%3D%22215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22179.21539030917347%22%20y1%3D%22133.49742261192858%22%20x2%3D%22179.21539030917347%22%20y2%3D%22263.4974226119286%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2279.2153903091735%22%20y1%3D%22133.49742261192858%22%20x2%3D%2279.2153903091735%22%20y2%3D%22263.4974226119286%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2237.0%22%20y%3D%2289.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22112.8%22%20y%3D%2232.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22228.8%22%20y%3D%2232.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22264.0%22%20y%3D%2289.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22191.2%22%20y%3D%22148.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%3C%2Ftext%3E%3Ctext%20x%3D%2267.2%22%20y%3D%22148.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%3C%2Ftext%3E%3Ctext%20x%3D%2235.0%22%20y%3D%22220.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22134.8%22%20y%3D%22160.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22207.8%22%20y%3D%22160.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22266.0%22%20y%3D%22220.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22187.2%22%20y%3D%22281.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%2271.2%22%20y%3D%22281.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%E2%82%81%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCDEFA₁B₁C₁D₁E₁F₁ muntazam oltiburchakli prizma, ustki asosi ABCDEF"
     },
     {
-     "id": "MS-MATH-5-36",
+     "id": "MS-MATH-20250525-1-34",
+     "number": 34,
+     "section": "Geometriya",
+     "topic": "Prizmada kesimlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$B_1CDE_1$ to‘rtburchak yuzini toping.",
+     "options": [
+      "$12$",
+      "$4\\sqrt6$",
+      "$8$",
+      "$3\\sqrt6$",
+      "$3\\sqrt7$",
+      "$4\\sqrt7$"
+     ],
+     "answer": 4,
+     "explanation": "Trapetsiya: asoslari $CD=2$ va $B_1E_1=4$, balandligi $\\sqrt{3+4}=\\sqrt7$. $S=\\dfrac{2+4}2\\cdot\\sqrt7=3\\sqrt7$.",
+     "stem": "Rasmda qirralari 2 ga teng bo‘lgan muntazam oltiburchakli prizma tasvirlangan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20295%22%20width%3D%22300%22%20height%3D%22295%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22295%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2250%2C85%20120.78460969082656%2C36.502577388071415%20220.78460969082653%2C36.502577388071444%20250%2C85%20179.21539030917347%2C133.49742261192858%2079.2153903091735%2C133.49742261192858%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M50.0%20215.0%20L79.2%20263.5%20L179.2%20263.5%20L250.0%20215.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M50.0%20215.0%20L120.8%20166.5%20L220.8%20166.5%20L250.0%20215.0%20M120.8%2036.5%20L120.8%20166.5%20M220.8%2036.5%20L220.8%20166.5%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%2250%22%20y1%3D%2285%22%20x2%3D%2250%22%20y2%3D%22215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22250%22%20y1%3D%2285%22%20x2%3D%22250%22%20y2%3D%22215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22179.21539030917347%22%20y1%3D%22133.49742261192858%22%20x2%3D%22179.21539030917347%22%20y2%3D%22263.4974226119286%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2279.2153903091735%22%20y1%3D%22133.49742261192858%22%20x2%3D%2279.2153903091735%22%20y2%3D%22263.4974226119286%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2237.0%22%20y%3D%2289.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22112.8%22%20y%3D%2232.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22228.8%22%20y%3D%2232.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22264.0%22%20y%3D%2289.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22191.2%22%20y%3D%22148.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%3C%2Ftext%3E%3Ctext%20x%3D%2267.2%22%20y%3D%22148.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%3C%2Ftext%3E%3Ctext%20x%3D%2235.0%22%20y%3D%22220.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22134.8%22%20y%3D%22160.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22207.8%22%20y%3D%22160.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22266.0%22%20y%3D%22220.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22187.2%22%20y%3D%22281.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%2271.2%22%20y%3D%22281.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%E2%82%81%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCDEFA₁B₁C₁D₁E₁F₁ muntazam oltiburchakli prizma, ustki asosi ABCDEF"
+    },
+    {
+     "id": "MS-MATH-20250525-1-35",
+     "number": 35,
+     "section": "Geometriya",
+     "topic": "Prizmada kesimlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$ABD_1E_1$ to‘rtburchak yuzini toping.",
+     "options": [
+      "$12$",
+      "$4\\sqrt6$",
+      "$8$",
+      "$3\\sqrt6$",
+      "$3\\sqrt7$",
+      "$4\\sqrt7$"
+     ],
+     "answer": 2,
+     "explanation": "$AB\\parallel D_1E_1$ va $AB\\perp BD_1$. $BD_1=\\sqrt{BD^2+DD_1^2}=\\sqrt{12+4}=4$. $S=2\\cdot4=8$.",
+     "stem": "Rasmda qirralari 2 ga teng bo‘lgan muntazam oltiburchakli prizma tasvirlangan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20295%22%20width%3D%22300%22%20height%3D%22295%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22295%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2250%2C85%20120.78460969082656%2C36.502577388071415%20220.78460969082653%2C36.502577388071444%20250%2C85%20179.21539030917347%2C133.49742261192858%2079.2153903091735%2C133.49742261192858%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M50.0%20215.0%20L79.2%20263.5%20L179.2%20263.5%20L250.0%20215.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M50.0%20215.0%20L120.8%20166.5%20L220.8%20166.5%20L250.0%20215.0%20M120.8%2036.5%20L120.8%20166.5%20M220.8%2036.5%20L220.8%20166.5%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%2250%22%20y1%3D%2285%22%20x2%3D%2250%22%20y2%3D%22215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22250%22%20y1%3D%2285%22%20x2%3D%22250%22%20y2%3D%22215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22179.21539030917347%22%20y1%3D%22133.49742261192858%22%20x2%3D%22179.21539030917347%22%20y2%3D%22263.4974226119286%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2279.2153903091735%22%20y1%3D%22133.49742261192858%22%20x2%3D%2279.2153903091735%22%20y2%3D%22263.4974226119286%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2237.0%22%20y%3D%2289.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22112.8%22%20y%3D%2232.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22228.8%22%20y%3D%2232.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22264.0%22%20y%3D%2289.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22191.2%22%20y%3D%22148.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%3C%2Ftext%3E%3Ctext%20x%3D%2267.2%22%20y%3D%22148.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%3C%2Ftext%3E%3Ctext%20x%3D%2235.0%22%20y%3D%22220.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22134.8%22%20y%3D%22160.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22207.8%22%20y%3D%22160.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22266.0%22%20y%3D%22220.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%22187.2%22%20y%3D%22281.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%2271.2%22%20y%3D%22281.5%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%E2%82%81%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCDEFA₁B₁C₁D₁E₁F₁ muntazam oltiburchakli prizma, ustki asosi ABCDEF"
+    },
+    {
+     "id": "MS-MATH-20250525-1-36",
      "number": 36,
      "section": "Tenglama va tengsizliklar",
-     "topic": "Parametrli tenglamalar",
+     "topic": "Parametrli sistemalar",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "$x^2-2(a-2)x+a^2+1=0$ kvadrat tenglama berilgan ($a$ — parametr).",
+     "text": "Tenglamalar sistemasi berilgan bo‘lsin.\n$\\begin{cases}x^2+y^2=36\\\\|x|+y=a\\end{cases}$",
      "parts": [
       {
        "label": "a",
-       "text": "Tenglama yagona ildizga ega bo‘ladigan $a$ ning qiymatini toping.",
+       "text": "Sistema 3 ta yechimga ega bo‘ladigan $a$ lar yig‘indisini toping (agar bitta bo‘lsa, o‘zini toping).",
        "answer": [
-        "3/4"
+        "6"
        ]
       },
       {
        "label": "b",
-       "text": "$a$ ning shu qiymatida tenglamaning ildizini toping.",
+       "text": "Sistema 4 ta yechimga ega bo‘ladigan $a$ ning butun qiymatlari yig‘indisini toping.",
        "answer": [
-        "-5/4"
+        "15"
        ]
       }
      ],
-     "explanation": "$\\frac D4=(a-2)^2-a^2-1=-4a+4-1=0$, $a=\\dfrac{3}{4}$. Ildiz $x=a-2=-\\dfrac{5}{4}$.",
+     "explanation": "$y=a-|x|$ — uchi $(0;a)$ da bo‘lgan burchak. $a=6$ da yechimlar $(0;6)$, $(\\pm6;0)$ — 3 ta. 4 ta yechim $6<a<6\\sqrt2\\approx8{,}49$ da: $7+8=15$.",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-37",
+     "id": "MS-MATH-20250525-1-37",
      "number": 37,
      "section": "Tenglama va tengsizliklar",
      "topic": "Trigonometrik tenglamalar",
@@ -4744,266 +4763,276 @@
       1.7
      ],
      "type": "open",
-     "text": "$2\\cos^2x-5\\cos x-3=0$ tenglama berilgan.",
+     "text": "Tenglama berilgan.\n$\\dfrac{0{,}5-\\cos2x}{\\cos2x-\\sin x-1}=\\cos2x+\\sin x-1$",
      "parts": [
       {
        "label": "a",
-       "text": "Eng kichik musbat ildizini gradusda toping.",
+       "text": "Tenglamaning eng kichik musbat va eng katta manfiy yechimlari yig‘indisini toping.",
        "answer": [
-        "120"
+        "-π/12"
        ]
       },
       {
        "label": "b",
-       "text": "Tenglamaning $[0;\\,3\\pi]$ kesmadagi ildizlari nechta?",
+       "text": "Tenglama $[-\\pi;\\pi]$ oraliqda nechta yechimga ega?",
        "answer": [
-        "3"
+        "6"
        ]
       }
      ],
-     "explanation": "$\\cos x=-\\dfrac{1}{2}$ yoki $\\cos x=3$ (yechimi yo‘q). Eng kichik musbat ildiz $120^\\circ$; $[0;3\\pi]$ da 3 ta ildiz bor.",
+     "explanation": "$s=\\sin x$: $0{,}5-\\cos2x=(\\cos2x-1)^2-s^2$, $8s^4-6s^2+1=0$, $s^2=\\dfrac12$ yoki $\\dfrac14$. Maxraj uchun $s\\ne0$, $s\\ne-\\dfrac12$. $x=\\pm\\dfrac\\pi4,\\pm\\dfrac{3\\pi}4,\\dfrac\\pi6,\\dfrac{5\\pi}6$ — 6 ta. $\\dfrac\\pi6-\\dfrac\\pi4=-\\dfrac\\pi{12}$.",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-38",
+     "id": "MS-MATH-20250525-1-38",
      "number": 38,
      "section": "Funksiyalar",
-     "topic": "Modulli funksiya",
+     "topic": "Kvadrat funksiya",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "$f(x)=|x+4|+|x-2|$ funksiya berilgan.",
+     "text": "Rasmda $f(x)=ax^2+bx+c$ va $g(x)=k\\sqrt{x+l}$ funksiyalar grafiklari berilgan. $f(x)$ funksiya $Ox$ o‘qini $(m;0)$ va $(5;0)$ nuqtalarda kesib o‘tadi, parabola uchi $(2;-4{,}5)$. $f(x)$ va $g(x)$ grafiklari $(0;n)$ va $(m;0)$ nuqtalarda kesishadi.",
      "parts": [
       {
        "label": "a",
-       "text": "Funksiyaning eng kichik qiymatini toping.",
+       "text": "$f(-2)$ ni toping.",
+       "answer": [
+        "3.5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$\\dfrac{a-b-l-c}{k-m-n}$ ni toping.",
+       "answer": [
+        "4"
+       ]
+      }
+     ],
+     "explanation": "$f(x)=\\dfrac12(x-2)^2-4{,}5$, $m=-1$, $n=f(0)=-2{,}5$. $f(-2)=8-4{,}5=3{,}5$. $g(-1)=0$ dan $l=1$, $g(0)=k=-2{,}5$. $a=0{,}5$, $b=-2$, $c=-2{,}5$: $\\dfrac{0{,}5+2-1+2{,}5}{-2{,}5+1+2{,}5}=4$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20345%20270%22%20width%3D%22345%22%20height%3D%22270%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22345%22%20height%3D%22270%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%22112%22%20x2%3D%22318%22%20y2%3D%22112%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M314%20108%20L323%20112%20L314%20116z%22%20fill%3D%22%23111%22%2F%3E%3Cline%20x1%3D%22110%22%20y1%3D%22255%22%20x2%3D%22110%22%20y2%3D%2218%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M106%2021%20L110%2012%20L114%2021z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M43.7%2029.5%20L48.1%2041.9%20L52.4%2054.0%20L56.8%2065.6%20L61.2%2076.9%20L65.5%2087.7%20L69.9%2098.1%20L74.2%20108.1%20L78.6%20117.7%20L83.0%20126.8%20L87.3%20135.6%20L91.7%20144.0%20L96.1%20151.9%20L100.4%20159.4%20L104.8%20166.5%20L109.2%20173.2%20L113.5%20179.5%20L117.9%20185.4%20L122.2%20190.9%20L126.6%20195.9%20L131.0%20200.6%20L135.3%20204.8%20L139.7%20208.6%20L144.1%20212.0%20L148.4%20215.0%20L152.8%20217.6%20L157.1%20219.8%20L161.5%20221.6%20L165.9%20222.9%20L170.2%20223.8%20L174.6%20224.4%20L179.0%20224.5%20L183.3%20224.2%20L187.7%20223.5%20L192.1%20222.4%20L196.4%20220.8%20L200.8%20218.9%20L205.1%20216.5%20L209.5%20213.8%20L213.9%20210.6%20L218.2%20207.0%20L222.6%20203.0%20L227.0%20198.6%20L231.3%20193.8%20L235.7%20188.5%20L240.1%20182.9%20L244.4%20176.8%20L248.8%20170.3%20L253.1%20163.4%20L257.5%20156.2%20L261.9%20148.4%20L266.2%20140.3%20L270.6%20131.8%20L275.0%20122.8%20L279.3%20113.5%20L283.7%20103.7%20L288.0%2093.5%20L292.4%2083.0%20L296.8%2072.0%20L301.1%2060.5%20L305.5%2048.7%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M76.0%20112.0%20L76.1%20114.4%20L76.2%20116.8%20L76.5%20119.3%20L76.8%20121.7%20L77.3%20124.1%20L77.8%20126.5%20L78.5%20128.9%20L79.3%20131.4%20L80.1%20133.8%20L81.1%20136.2%20L82.2%20138.6%20L83.3%20141.0%20L84.6%20143.5%20L86.0%20145.9%20L87.5%20148.3%20L89.1%20150.7%20L90.7%20153.2%20L92.5%20155.6%20L94.4%20158.0%20L96.4%20160.4%20L98.5%20162.8%20L100.7%20165.3%20L103.0%20167.7%20L105.4%20170.1%20L107.9%20172.5%20L110.5%20174.9%20L113.2%20177.4%20L116.0%20179.8%20L118.9%20182.2%20L121.9%20184.6%20L125.0%20187.0%20L128.2%20189.5%20L131.5%20191.9%20L135.0%20194.3%20L138.5%20196.7%20L142.1%20199.1%20L145.8%20201.6%20L149.6%20204.0%20L153.6%20206.4%20L157.6%20208.8%20L161.7%20211.2%20L166.0%20213.7%20L170.3%20216.1%20L174.7%20218.5%20L179.3%20220.9%20L183.9%20223.3%20L188.7%20225.8%20L193.5%20228.2%20L198.5%20230.6%20L203.5%20233.0%20L208.7%20235.5%20L213.9%20237.9%20L219.3%20240.3%20L224.7%20242.7%20L230.3%20245.1%20L235.9%20247.6%20L241.7%20250.0%20L247.6%20252.4%20L253.5%20254.8%20L259.6%20257.2%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20style%3D%22stroke%3A%23d22%22%2F%3E%3Ccircle%20cx%3D%2276%22%20cy%3D%22112%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22280%22%20cy%3D%22112%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22174.5%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22178%22%20cy%3D%22224.5%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%22130%22%20text-anchor%3D%22middle%22%3E(m%3B%200)%3C%2Ftext%3E%3Ctext%20x%3D%22254%22%20y%3D%22104%22%20text-anchor%3D%22middle%22%3E(5%3B%200)%3C%2Ftext%3E%3Ctext%20x%3D%2282%22%20y%3D%22184%22%20text-anchor%3D%22middle%22%3E(0%3B%20n)%3C%2Ftext%3E%3Ctext%20x%3D%22176%22%20y%3D%22246%22%20text-anchor%3D%22middle%22%3E(2%3B%20%E2%88%924%2C5)%3C%2Ftext%3E%3Ctext%20x%3D%22284%22%20y%3D%2252%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ef(x)%3C%2Ftext%3E%3Ctext%20x%3D%22284%22%20y%3D%22240%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%20fill%3D%22%23d22%22%3Eg(x)%3C%2Ftext%3E%3Ctext%20x%3D%2298%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%22320%22%20y%3D%22130%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ex%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "f(x) parabola va g(x) ildizli funksiya grafiklari, (m; 0) va (0; n) nuqtalarda kesishadi",
+     "hint": "math"
+    },
+    {
+     "id": "MS-MATH-20250525-1-39",
+     "number": 39,
+     "section": "Matematik analiz asoslari",
+     "topic": "Yuqori tartibli hosilalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$f(x)$ funksiya uchun $f(0)=1$, $f'(0)=2$ va $f''(x)=4f'(x)-3f(x)+1$ berilgan ($f''(x)$ va $f^{IV}(x)$ — $f(x)$ funksiyaning mos ravishda ikkinchi va to‘rtinchi tartibli hosilalari).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$f''(0)$ ni toping.",
        "answer": [
         "6"
        ]
       },
       {
        "label": "b",
-       "text": "$f(x)\\le 10$ tengsizlikning butun yechimlari nechta?",
+       "text": "$f^{IV}(0)$ ni toping.",
        "answer": [
-        "11"
+        "54"
        ]
       }
      ],
-     "explanation": "$f(x)$ — -4 va 2 nuqtalargacha masofalar yig‘indisi, eng kichigi 6. $f(x)\\le 10$: $-6\\le x\\le 4$, 11 ta butun son.",
+     "explanation": "$f''(0)=4\\cdot2-3\\cdot1+1=6$. $f'''=4f''-3f'$: $24-6=18$. $f^{IV}=4f'''-3f''=72-18=54$.",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-39",
-     "number": 39,
-     "section": "Matematik analiz asoslari",
-     "topic": "Hosila grafigi va ekstremumlar",
-     "weights": [
-      1.5,
-      1.7
-     ],
-     "type": "open",
-     "text": "Rasmda $(a;\\,b)$ oraliqda aniqlangan $f(x)$ funksiyaning $f'(x)$ hosilasi grafigi tasvirlangan.",
-     "parts": [
-      {
-       "label": "a",
-       "text": "$f(x)$ funksiyaning maksimum nuqtalari nechta?",
-       "answer": [
-        "2"
-       ]
-      },
-      {
-       "label": "b",
-       "text": "$f(x)$ funksiyaning minimum nuqtalari nechta?",
-       "answer": [
-        "3"
-       ]
-      }
-     ],
-     "explanation": "Maksimumda $f'$ ishorasi “+” dan “−” ga, minimumda “−” dan “+” ga o‘zgaradi. Grafik o‘qqa urinib o‘tgan nuqtada ishora o‘zgarmaydi — u ekstremum emas. Maksimum: 2 ta, minimum: 3 ta.",
-     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20460%20220%22%20width%3D%22460%22%20height%3D%22220%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22460%22%20height%3D%22220%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2210%22%20y1%3D%22110%22%20x2%3D%22452%22%20y2%3D%22110%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0L6%2C3L0%2C6z%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cline%20x1%3D%22170%22%20y1%3D%22212%22%20x2%3D%22170%22%20y2%3D%228%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M50.0%2C166.0L53.0%2C165.3L56.0%2C163.3L59.0%2C159.9L62.0%2C155.3L65.0%2C149.6L68.0%2C142.9L71.0%2C135.4L74.0%2C127.3L77.0%2C118.8L80.0%2C110.0L80.0%2C110.0L83.0%2C97.8L86.0%2C85.9L89.0%2C74.6L92.0%2C64.2L95.0%2C54.8L98.0%2C46.9L101.0%2C40.5L104.0%2C35.8L107.0%2C33.0L110.0%2C32.0L113.0%2C33.9L116.0%2C39.4L119.0%2C48.1L122.0%2C58.9L125.0%2C71.0L128.0%2C83.1L131.0%2C93.9L134.0%2C102.6L137.0%2C108.1L140.0%2C110.0L140.0%2C110.0L143.0%2C108.3L146.0%2C103.3L149.0%2C95.6L152.0%2C85.8L155.0%2C75.0L158.0%2C64.2L161.0%2C54.4L164.0%2C46.7L167.0%2C41.7L170.0%2C40.0L173.0%2C40.9L176.0%2C43.4L179.0%2C47.6L182.0%2C53.4L185.0%2C60.5L188.0%2C68.9L191.0%2C78.2L194.0%2C88.4L197.0%2C99.0L200.0%2C110.0L200.0%2C110.0L203.0%2C118.1L206.0%2C126.1L209.0%2C133.6L212.0%2C140.6L215.0%2C146.8L218.0%2C152.1L221.0%2C156.3L224.0%2C159.5L227.0%2C161.4L230.0%2C162.0L233.0%2C161.4L236.0%2C159.5L239.0%2C156.3L242.0%2C152.1L245.0%2C146.8L248.0%2C140.6L251.0%2C133.6L254.0%2C126.1L257.0%2C118.1L260.0%2C110.0L260.0%2C110.0L263.0%2C98.4L266.0%2C87.1L269.0%2C76.4L272.0%2C66.5L275.0%2C57.7L278.0%2C50.1L281.0%2C44.1L284.0%2C39.6L287.0%2C36.9L290.0%2C36.0L293.0%2C36.9L296.0%2C39.6L299.0%2C44.1L302.0%2C50.1L305.0%2C57.7L308.0%2C66.5L311.0%2C76.4L314.0%2C87.1L317.0%2C98.4L320.0%2C110.0L320.0%2C110.0L323.0%2C120.6L326.0%2C131.0L329.0%2C140.9L332.0%2C150.0L335.0%2C158.1L338.0%2C165.0L341.0%2C170.6L344.0%2C174.7L347.0%2C177.2L350.0%2C178.0L353.0%2C177.2L356.0%2C174.7L359.0%2C170.6L362.0%2C165.0L365.0%2C158.1L368.0%2C150.0L371.0%2C140.9L374.0%2C131.0L377.0%2C120.6L380.0%2C110.0L380.0%2C110.0L383.0%2C101.1L386.0%2C92.4L389.0%2C84.1L392.0%2C76.5L395.0%2C69.7L398.0%2C63.9L401.0%2C59.2L404.0%2C55.8L407.0%2C53.7L410.0%2C53.0%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%2F%3E%3Ctext%20x%3D%22446%22%20y%3D%22130%22%20text-anchor%3D%22middle%22%3Ex%3C%2Ftext%3E%3Ctext%20x%3D%22184%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%2250%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Ea%3C%2Ftext%3E%3Ctext%20x%3D%22410%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Eb%3C%2Ftext%3E%3C%2Fsvg%3E",
-     "imageAlt": "f hosilasining grafigi",
-     "hint": "math"
-    },
-    {
-     "id": "MS-MATH-5-40",
+     "id": "MS-MATH-20250525-1-40",
      "number": 40,
      "section": "Matematik analiz asoslari",
-     "topic": "Hosila yordamida optimallashtirish",
+     "topic": "Urinma va parabola",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "Tomoni 12 cm bo‘lgan kvadrat kartonning burchaklaridan bir xil kvadratlar kesib olinib, qolgan qismidan usti ochiq quti yasaldi.",
+     "text": "Rasmda berilgan ma’lumotlardan foydalanib ($y=k_1x+l_1$ to‘g‘ri chiziq parabolaga $(0;6)$ nuqtada urinadi va $y=k_2x+l_2$ to‘g‘ri chiziqqa perpendikulyar),",
      "parts": [
       {
        "label": "a",
-       "text": "Quti hajmi eng katta bo‘lishi uchun kesilgan kvadrat tomoni necha cm bo‘lishi kerak?",
+       "text": "$B$ nuqta koordinatalari yig‘indisini toping.",
        "answer": [
-        "2"
+        "8.5"
        ]
       },
       {
        "label": "b",
-       "text": "Qutining eng katta hajmini ($cm^3$) toping.",
+       "text": "Bo‘yalgan soha (uchburchak) yuzini toping.",
        "answer": [
-        "128"
+        "10.5"
        ]
       }
      ],
-     "explanation": "$V(x)=x(12-2x)^2$, $V'(x)=(12-2x)(12-6x)=0$, $x=2$. $V=2\\cdot 8^2=128$.",
+     "explanation": "$k_2=-\\dfrac12$, demak $k_1=2$. $f(0)=6$, $f'(0)=2$, $f(6)=0$: $f(x)=-\\dfrac12x^2+2x+6$. $-\\dfrac12x^2+2x+6=6-\\dfrac x2$ dan $B(5;3{,}5)$, yig‘indi $8{,}5$. $S=\\dfrac12\\cdot6\\cdot3{,}5=10{,}5$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20395%20270%22%20width%3D%22395%22%20height%3D%22270%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22395%22%20height%3D%22270%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cpattern%20id%3D%22h%22%20width%3D%225%22%20height%3D%225%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cline%20x1%3D%221%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%225%22%20stroke%3D%22%23111%22%20stroke-width%3D%221%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M105.0%20210.0%20L205.0%20140.0%20L225.0%20210.0z%22%20fill%3D%22url(%23h)%22%20stroke%3D%22none%22%2F%3E%3Cline%20x1%3D%2215%22%20y1%3D%22210%22%20x2%3D%22375%22%20y2%3D%22210%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M371%20206%20L380%20210%20L371%20214z%22%20fill%3D%22%23111%22%2F%3E%3Cline%20x1%3D%22105%22%20y1%3D%22260%22%20x2%3D%22105%22%20y2%3D%2218%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M101%2021%20L105%2012%20L109%2021z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M54.0%20257.0%20L57.0%20243.6%20L60.0%20230.6%20L63.0%20218.1%20L66.0%20206.0%20L69.0%20194.4%20L72.0%20183.2%20L75.0%20172.5%20L78.0%20162.2%20L81.0%20152.4%20L84.0%20143.0%20L87.0%20134.1%20L90.0%20125.6%20L93.0%20117.6%20L96.0%20110.0%20L99.0%20102.9%20L102.0%2096.2%20L105.0%2090.0%20L108.0%2084.2%20L111.0%2078.9%20L114.0%2074.0%20L117.0%2069.6%20L120.0%2065.6%20L123.0%2062.1%20L126.0%2059.0%20L129.0%2056.4%20L132.0%2054.2%20L135.0%2052.5%20L138.0%2051.2%20L141.0%2050.4%20L144.0%2050.0%20L147.0%2050.1%20L150.0%2050.6%20L153.0%2051.6%20L156.0%2053.0%20L159.0%2054.9%20L162.0%2057.2%20L165.0%2060.0%20L168.0%2063.2%20L171.0%2066.9%20L174.0%2071.0%20L177.0%2075.6%20L180.0%2080.6%20L183.0%2086.1%20L186.0%2092.0%20L189.0%2098.4%20L192.0%20105.2%20L195.0%20112.5%20L198.0%20120.2%20L201.0%20128.4%20L204.0%20137.0%20L207.0%20146.1%20L210.0%20155.6%20L213.0%20165.6%20L216.0%20176.0%20L219.0%20186.9%20L222.0%20198.2%20L225.0%20210.0%20L228.0%20222.2%20L231.0%20234.9%20L234.0%20248.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20style%3D%22stroke%3A%23d22%22%2F%3E%3Cline%20x1%3D%2227%22%20y1%3D%22246%22%20x2%3D%22131%22%20y2%3D%2238%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%2260%22%20x2%3D%22365%22%20y2%3D%22220%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22105%22%20y1%3D%22210%22%20x2%3D%22205%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22205%22%20y1%3D%22140%22%20x2%3D%22225%22%20y2%3D%22210%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M115.0%2095.0%20L120.0%2085.0%20L110.0%2080.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%2290%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22205%22%20cy%3D%22140%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22210%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22345%22%20cy%3D%22210%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%22110%22%20text-anchor%3D%22middle%22%3E(0%3B%206)%3C%2Ftext%3E%3Ctext%20x%3D%22214%22%20y%3D%22134%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%2295%22%20y%3D%22226%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EO%3C%2Ftext%3E%3Ctext%20x%3D%22256%22%20y%3D%22228%22%20text-anchor%3D%22middle%22%3E(6%3B%200)%3C%2Ftext%3E%3Ctext%20x%3D%22340%22%20y%3D%22228%22%20text-anchor%3D%22middle%22%3E(12%3B%200)%3C%2Ftext%3E%3Ctext%20x%3D%22180%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ey%20%3D%20k%E2%82%81x%20%2B%20l%E2%82%81%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ey%20%3D%20k%E2%82%82x%20%2B%20l%E2%82%82%3C%2Ftext%3E%3Ctext%20x%3D%22262%22%20y%3D%2298%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ey%20%3D%20ax%C2%B2%20%2B%20bx%20%2B%20c%3C%2Ftext%3E%3Ctext%20x%3D%2293%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%22384%22%20y%3D%22228%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3Ex%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Parabola, unga (0; 6) nuqtada urinma va urinmaga perpendikulyar to‘g‘ri chiziq (12; 0) dan o‘tadi; O, B va (6; 0) uchli uchburchak shtrixlangan",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-41",
+     "id": "MS-MATH-20250525-1-41",
      "number": 41,
      "section": "Geometriya",
-     "topic": "Urinma va kesuvchi",
+     "topic": "Muntazam uchburchak",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "Aylana tashqarisidagi $A$ nuqtadan $AB$ urinma va aylanani $C$ va $D$ nuqtalarda kesuvchi to‘g‘ri chiziq o‘tkazilgan ($C$ nuqta $A$ va $D$ orasida). $AB=18$ cm, $AC=9$ cm.",
+     "text": "$ABC$ muntazam uchburchak, $O$ — uning markazi. $OC=\\dfrac{14}{\\sqrt3}$, $PB=10$ va $AP=6$ bo‘lsa,",
      "parts": [
       {
        "label": "a",
-       "text": "$CD$ vatar uzunligini (cm) toping.",
+       "text": "Bo‘yalgan soha ($ABP$ uchburchak) yuzini toping.",
        "answer": [
-        "27"
+        "15√3"
        ]
       },
       {
        "label": "b",
-       "text": "$ABC$ uchburchak yuzi 18 $cm^2$ bo‘lsa, $ABD$ uchburchak yuzini ($cm^2$) toping.",
+       "text": "$PC$ ning uzunligini toping.",
        "answer": [
-        "72"
+        "2√19"
        ]
       }
      ],
-     "explanation": "$AB^2=AC\\cdot AD$: $AD=324:9=36$, $CD=36-9=27$. $ABC$ va $ABD$ uchburchaklarning $B$ dan tushirilgan balandligi umumiy: $\\dfrac{S_{ABD}}{S_{ABC}}=\\dfrac{AD}{AC}=4$, $S_{ABD}=72$.",
+     "explanation": "$AB=OC\\cdot\\sqrt3=14$. Geron formulasi (14, 10, 6): $\\sqrt{15\\cdot1\\cdot5\\cdot9}=15\\sqrt3$. $\\cos\\angle PAB=\\dfrac{11}{14}$, $\\cos\\angle PAC=\\cos(60^\\circ-\\angle PAB)=\\dfrac{13}{14}$. $PC^2=36+196-156=76$, $PC=2\\sqrt{19}$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20310%20265%22%20width%3D%22310%22%20height%3D%22265%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22310%22%20height%3D%22265%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cpattern%20id%3D%22h%22%20width%3D%225%22%20height%3D%225%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cline%20x1%3D%221%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%225%22%20stroke%3D%22%23111%22%20stroke-width%3D%221%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M35.0%20235.0%20L154.0%2028.9%20L129.7%20197.1z%22%20fill%3D%22url(%23h)%22%20stroke%3D%22none%22%2F%3E%3Cpolygon%20points%3D%2235%2C235%20154%2C28.885953899303615%20273%2C235%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ccircle%20cx%3D%22154%22%20cy%3D%22166.29531796643454%22%20r%3D%2268.70468203356548%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M35.0%20235.0%20L129.7%20197.1%20L154.0%2028.9%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22129.71428571428572%22%20y1%3D%22197.1423180631374%22%20x2%3D%22273%22%20y2%3D%22235%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22154%22%20y1%3D%22166.29531796643454%22%20x2%3D%22273%22%20y2%3D%22235%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ccircle%20cx%3D%22154%22%20cy%3D%22166.29531796643454%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ccircle%20cx%3D%22129.71428571428572%22%20cy%3D%22197.1423180631374%22%20r%3D%223.2%22%20fill%3D%22%23111%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%22249%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22154%22%20y%3D%2220%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22287%22%20y%3D%22249%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22166%22%20y%3D%22160%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EO%3C%2Ftext%3E%3Ctext%20x%3D%22128%22%20y%3D%22215%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABC muntazam uchburchak, O markaz, ichki aylana, P nuqta; ABP uchburchak shtrixlangan",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-42",
+     "id": "MS-MATH-20250525-1-42",
      "number": 42,
      "section": "Geometriya",
-     "topic": "Aylanaga tashqi chizilgan trapetsiya",
+     "topic": "Tashqi chizilgan to‘rtburchak",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "Teng yonli trapetsiyaga aylana ichki chizilgan. Trapetsiya asoslari 6 cm va 24 cm.",
+     "text": "Tomonlari 13, 13, 15, 15 bo‘lgan qavariq to‘rtburchakka aylana ichki chizilgan. Diagonallardan biri diagonallar kesishish nuqtasida $5:9$ nisbatda bo‘linadi.",
      "parts": [
       {
        "label": "a",
-       "text": "Trapetsiyaning yon tomonini (cm) toping.",
+       "text": "To‘rtburchakning yuzini toping.",
        "answer": [
-        "15"
+        "168"
        ]
       },
       {
        "label": "b",
-       "text": "Trapetsiya yuzini ($cm^2$) toping.",
+       "text": "Diagonallar kesishish nuqtasidan aylana markazigacha bo‘lgan masofani toping.",
        "answer": [
-        "180"
+        "1.5"
        ]
       }
      ],
-     "explanation": "Tashqi chizilgan to‘rtburchakda qarama-qarshi tomonlar yig‘indisi teng: yon tomon $\\dfrac{6+24}2=15$. $h=\\sqrt{6\\cdot 24}=12$, $S=180$.",
+     "explanation": "Bu deltoid: $\\sqrt{169-h^2}:\\sqrt{225-h^2}=5:9$, $h=12$. Diagonallar $5+9=14$ va $24$, $S=168$. $r=\\dfrac{168}{28}=6$, markaz 13 li tomonlar uchidan $6\\cdot\\dfrac{13}{12}=6{,}5$ masofada: $6{,}5-5=1{,}5$.",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-43",
+     "id": "MS-MATH-20250525-1-43",
      "number": 43,
      "section": "Geometriya",
-     "topic": "Aylana va to‘g‘ri chiziq",
+     "topic": "Muntazam oltiburchak",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "$x^2+y^2-10x+2y+22=0$ aylana va $8x+6y+6=0$ to‘g‘ri chiziq berilgan.",
+     "text": "Rasmda muntazam $ABCDEF$ oltiburchak berilgan.",
      "parts": [
       {
        "label": "a",
-       "text": "Aylana radiusini toping.",
+       "text": "Muntazam oltiburchakning tomoni 4 ga teng bo‘lsa, $PDC$ uchburchak yuzini toping.",
        "answer": [
-        "2"
+        "6√3"
        ]
       },
       {
        "label": "b",
-       "text": "Aylana nuqtalaridan to‘g‘ri chiziqqacha bo‘lgan eng qisqa masofani toping.",
+       "text": "$EPF$ uchburchak yuzining $ABCP$ to‘rtburchak yuziga nisbatini toping.",
        "answer": [
-        "2"
+        "1/5"
        ]
       }
      ],
-     "explanation": "$(x-5)^2+(y+1)^2=4$, markaz $(5;-1)$, $R=2$. Markazdan to‘g‘ri chiziqqacha $\\dfrac{|40-6+6|}{10}=4$. Eng qisqa masofa $4-2=2$.",
+     "explanation": "Markaz $(0;0)$: $F(-4;0)$, $C(4;0)$, $E(-2;2\\sqrt3)$, $P(-2;0)$. $S_{PDC}=\\dfrac12\\cdot6\\cdot2\\sqrt3=6\\sqrt3$. $S_{EPF}=2\\sqrt3$, $S_{ABCP}=\\dfrac{4+6}2\\cdot2\\sqrt3=10\\sqrt3$. Nisbat $\\dfrac15$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20280%20235%22%20width%3D%22280%22%20height%3D%22235%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22280%22%20height%3D%22235%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cpattern%20id%3D%22h%22%20width%3D%225%22%20height%3D%225%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cline%20x1%3D%221%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%225%22%20stroke%3D%22%23111%22%20stroke-width%3D%221%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M90.0%2028.4%20L90.0%20115.0%20L40.0%20115.0z%22%20fill%3D%22url(%23h)%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M90.0%20115.0%20L190.0%2028.4%20L240.0%20115.0z%22%20fill%3D%22url(%23h)%22%20stroke%3D%22none%22%2F%3E%3Cpolygon%20points%3D%2289.99999999999996%2C201.60254037844385%20190%2C201.60254037844385%20240%2C115%20190%2C28.397459621556138%2090.00000000000003%2C28.397459621556123%2040%2C114.99999999999999%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2290.00000000000003%22%20y1%3D%2228.397459621556123%22%20x2%3D%2289.99999999999996%22%20y2%3D%22201.60254037844385%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2240%22%20y1%3D%22114.99999999999999%22%20x2%3D%22240%22%20y2%3D%22115%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2290%22%20y1%3D%22115%22%20x2%3D%22190%22%20y2%3D%2228.397459621556138%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2283.0%22%20y%3D%22218.7%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22197.0%22%20y%3D%22218.7%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22254.0%22%20y%3D%22120.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%22197.0%22%20y%3D%2221.3%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%2283.0%22%20y%3D%2221.3%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%3C%2Ftext%3E%3Ctext%20x%3D%2226.0%22%20y%3D%22120.0%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%3C%2Ftext%3E%3Ctext%20x%3D%2280%22%20y%3D%22131%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCDEF muntazam oltiburchak, AE va FC diagonallar P da kesishadi; EPF va PDC uchburchaklar shtrixlangan",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-44",
+     "id": "MS-MATH-20250525-1-44",
      "number": 44,
      "section": "Geometriya",
-     "topic": "Konusga ichki chizilgan silindr",
+     "topic": "Kesik piramida va kub",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "Asosining radiusi 9 cm, balandligi 18 cm bo‘lgan konusga silindr ichki chizilgan (silindrning pastki asosi konus asosida yotadi).",
+     "text": "Muntazam oltiburchakli kesik piramidaning ichida kub joylashgan. Kubning yuqori asosi kesik piramidaning yuqori asosida (uchlari shu asos tomonlarida yotadi), kubning pastki asosi piramidaning pastki asosida joylashgan. Kesik piramidaning kichik asosi yuzi katta asosi yuzidan 4 marta kichik.",
      "parts": [
       {
        "label": "a",
-       "text": "Silindr balandligi 2 cm bo‘lsa, uning asos radiusini (cm) toping.",
+       "text": "Kesik piramidaning kichik asosining tomoni $1+\\sqrt3$ ga teng bo‘lsa, kub hajmini toping.",
        "answer": [
-        "8"
+        "24√3"
        ]
       },
       {
        "label": "b",
-       "text": "Shunday silindrlarning eng katta hajmi $V$ bo‘lsa, $\\dfrac V\\pi$ ni toping.",
+       "text": "Kubning to‘la sirti $24-12\\sqrt3$ ga teng bo‘lsa, kesik piramida katta asosining tomonini toping.",
        "answer": [
-        "216"
+        "2√3/3"
        ]
       }
      ],
-     "explanation": "O‘xshashlik: $r=\\dfrac{9(18-h)}{18}$, $h=2$ da $r=8$. $V(h)=\\pi r^2h$ hosilasi $h=\\frac{H}3=6$ da nol: $\\dfrac V\\pi=\\left(\\frac23\\cdot 9\\right)^2\\cdot 6=216$.",
+     "explanation": "Asoslar tomonlari $b$ va $2b$. Oltiburchakka ichki chizilgan kvadrat tomoni $x=b(3-\\sqrt3)$. $x=(1+\\sqrt3)(3-\\sqrt3)=2\\sqrt3$, $V=24\\sqrt3$. $6x^2=24-12\\sqrt3$, $x=\\sqrt3-1$, $b=\\dfrac1{\\sqrt3}$, $2b=\\dfrac{2\\sqrt3}3$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20350%20240%22%20width%3D%22350%22%20height%3D%22240%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22350%22%20height%3D%22240%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M119.2%20111.6%20L197.8%20111.6%20L230.8%2081.2%20L152.2%2081.2z%22%20fill%3D%22%234fc3f7%22%20fill-opacity%3D%220.45%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M119.2%20190.2%20L197.8%20190.2%20L197.8%20111.6%20L119.2%20111.6z%22%20fill%3D%22%234fc3f7%22%20fill-opacity%3D%220.7%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M197.8%20190.2%20L230.8%20159.8%20L230.8%2081.2%20L197.8%20111.6z%22%20fill%3D%22%234fc3f7%22%20fill-opacity%3D%220.6%22%20stroke%3D%22none%22%2F%3E%3Cpolygon%20points%3D%22119.21023553303058%2C111.60254037844386%20197.8230854637602%2C111.60254037844386%20230.78976446696942%2C81.17175976009692%20152.1769145362398%2C81.17175976009692%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpolygon%20points%3D%22119.21023553303058%2C190.21539030917347%20197.8230854637602%2C190.21539030917347%20197.8230854637602%2C111.60254037844386%20119.21023553303058%2C111.60254037844386%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M197.8%20190.2%20L230.8%20159.8%20L230.8%2081.2%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M119.2%20190.2%20L152.2%20159.8%20L230.8%20159.8%20M152.2%20159.8%20L152.2%2081.2%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpolygon%20points%3D%22237%2C96.38715006927039%20228.5166604983954%2C75.60254037844386%20166.5166604983954%2C75.60254037844386%20113%2C96.38715006927039%20121.48333950160458%2C117.17175976009692%20183.4833395016046%2C117.17175976009692%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M51.0%20175.0%20L68.0%20216.6%20L192.0%20216.6%20L299.0%20175.0%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M299.0%20175.0%20L282.0%20133.4%20L158.0%20133.4%20L51.0%20175.0%20M228.5%2075.6%20L282.0%20133.4%20M166.5%2075.6%20L158.0%20133.4%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22237%22%20y1%3D%2296.38715006927039%22%20x2%3D%22299%22%20y2%3D%22175%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22113%22%20y1%3D%2296.38715006927039%22%20x2%3D%2251.00000000000001%22%20y2%3D%22175%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22121.48333950160458%22%20y1%3D%22117.17175976009692%22%20x2%3D%2267.96667900320915%22%20y2%3D%22216.56921938165306%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22183.4833395016046%22%20y1%3D%22117.17175976009692%22%20x2%3D%22191.9666790032092%22%20y2%3D%22216.56921938165306%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3C%2Fsvg%3E",
+     "imageAlt": "Muntazam oltiburchakli kesik piramida va uning ichidagi kub",
      "hint": "math"
     },
     {
-     "id": "MS-MATH-5-45",
+     "id": "MS-MATH-20250525-1-45",
      "number": 45,
-     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
-     "topic": "Statistika",
+     "section": "Geometriya",
+     "topic": "Eng qisqa yo‘l",
      "weights": [
       1.5,
       1.7
      ],
      "type": "open",
-     "text": "Yetti o‘quvchining test ballari: 11; 4; 3; 3; 13; 15; $x$. Ballarning o‘rta arifmetigi 9 ga teng.",
+     "text": "Maktab o‘quvchisi uyidan maktabgacha yo‘l kartasi ko‘rsatilgan. Maktabdan daryogacha bo‘lgan masofa $AB=30$ km, daryodagi ko‘prik uzunligi $DE=20$ km (ko‘prikning qalinligi hisobga olinmasin) va daryodan uygacha masofa $FC=50$ km. Agar maktabdan uygacha to‘g‘ri chiziq bo‘yicha masofa $AC=20\\sqrt{34}$ km bo‘lsa va o‘quvchi ko‘prik orqali eng qisqa yo‘ldan yursa,",
      "parts": [
       {
        "label": "a",
-       "text": "$x$ ni toping.",
+       "text": "$BD$ ni toping.",
        "answer": [
-        "14"
+        "22.5"
        ]
       },
       {
        "label": "b",
-       "text": "Shu yetti ballning medianasini toping.",
+       "text": "$AD$, $DE$ va $EC$ oraliqlar yig‘indisini toping.",
        "answer": [
-        "11"
+        "120"
        ]
       }
      ],
-     "explanation": "$x=7\\cdot 9-49=14$. O‘sish tartibida: 3; 3; 4; 11; 13; 14; 15. O‘rtadagi (4-) son — 11.",
+     "explanation": "Gorizontal masofa $\\sqrt{13600-100^2}=60$. Ko‘prikni «olib tashlasak», eng qisqa yo‘l — to‘g‘ri chiziq: $BD=60\\cdot\\dfrac{30}{80}=22{,}5$. $AD+DE+EC=37{,}5+20+62{,}5=120$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20370%20325%22%20width%3D%22370%22%20height%3D%22325%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22370%22%20height%3D%22325%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%22121%22%20width%3D%22340%22%20height%3D%2244%22%20fill%3D%22%2393cbdc%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22121%22%20width%3D%2220%22%20height%3D%2244%22%20fill%3D%22%23a5a5a5%22%2F%3E%3Cline%20x1%3D%2270%22%20y1%3D%2255%22%20x2%3D%2270%22%20y2%3D%22121%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M70.0%2055.0%20L66.0%2064.0%20L74.0%2064.0z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M70.0%20121.0%20L66.0%20112.0%20L74.0%20112.0z%22%20fill%3D%22%23111%22%2F%3E%3Cline%20x1%3D%2270%22%20y1%3D%22121%22%20x2%3D%22160%22%20y2%3D%22121%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M70.0%20121.0%20L79.0%20125.0%20L79.0%20117.0z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M160.0%20121.0%20L151.0%20125.0%20L151.0%20117.0z%22%20fill%3D%22%23111%22%2F%3E%3Cline%20x1%3D%22160%22%20y1%3D%22121%22%20x2%3D%22160%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M160.0%20121.0%20L156.0%20130.0%20L164.0%20130.0z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M160.0%20165.0%20L156.0%20156.0%20L164.0%20156.0z%22%20fill%3D%22%23111%22%2F%3E%3Cline%20x1%3D%22160%22%20y1%3D%22165%22%20x2%3D%22310%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M160.0%20165.0%20L169.0%20169.0%20L169.0%20161.0z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M310.0%20165.0%20L301.0%20169.0%20L301.0%20161.0z%22%20fill%3D%22%23111%22%2F%3E%3Cline%20x1%3D%22310%22%20y1%3D%22165%22%20x2%3D%22310%22%20y2%3D%22275%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpath%20d%3D%22M310.0%20165.0%20L306.0%20174.0%20L314.0%20174.0z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M310.0%20275.0%20L306.0%20266.0%20L314.0%20266.0z%22%20fill%3D%22%23111%22%2F%3E%3Crect%20x%3D%2248%22%20y%3D%2214%22%20width%3D%2244%22%20height%3D%2228%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M53%2019h7v6h-7z%20M66.500%2019h7v6h-7z%20M80%2019h7v6h-7z%20M53%2030h7v6h-7z%20M80%2030h7v6h-7z%20M66%2030h8v12h-8z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M285%20297%20L310%20280%20L335%20297%20V315%20H285z%22%20fill%3D%22%23111%22%2F%3E%3Cpath%20d%3D%22M292%20300h9v8h-9z%20M306%20300h8v15h-8z%20M319%20300h9v8h-9z%22%20fill%3D%22%23fff%22%2F%3E%3Ctext%20x%3D%2256%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%2258%22%20y%3D%22138%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22160%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22156%22%20y%3D%22183%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EE%3C%2Ftext%3E%3Ctext%20x%3D%22324%22%20y%3D%22180%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EF%3C%2Ftext%3E%3Ctext%20x%3D%22324%22%20y%3D%22274%22%20text-anchor%3D%22middle%22%20font-style%3D%22italic%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2252%22%20y%3D%2293%22%20text-anchor%3D%22middle%22%3E30%3C%2Ftext%3E%3Ctext%20x%3D%22144%22%20y%3D%22148%22%20text-anchor%3D%22middle%22%3E20%3C%2Ftext%3E%3Ctext%20x%3D%22294%22%20y%3D%22224%22%20text-anchor%3D%22middle%22%3E50%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Xarita: A maktab, daryo, DE ko‘prik, C uy; AB = 30, DE = 20, FC = 50",
      "hint": "math"
     }
    ]
