@@ -1,0 +1,72 @@
+{
+ "1": [
+  ["Coordinates in space","The axes Ox, Oy, Oz, a point (x; y; z)."],
+  ["Distance","d = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²)."],
+  ["Midpoint","((x₁ + x₂)/2; (y₁ + y₂)/2; (z₁ + z₂)/2)."],
+  ["Distance to the origin","√(x² + y² + z²)."],
+  ["The Oxy plane","z = 0."],
+  ["A point on the Oz axis","(0; 0; z)."],
+  ["Equation of a sphere","(x − a)² + (y − b)² + (z − c)² = R²."],
+  ["Mistake","Forgetting the third coordinate."]
+ ],
+ "2": [
+  ["Coordinates of a vector","AB = (x₂ − x₁; y₂ − y₁; z₂ − z₁)."],
+  ["Length","|a| = √(a₁² + a₂² + a₃²)."],
+  ["Addition","The coordinates are added."],
+  ["Multiplying by a number","Every coordinate is multiplied."],
+  ["Scalar product","a₁b₁ + a₂b₂ + a₃b₃."],
+  ["Perpendicularity","The scalar product is 0."],
+  ["Collinearity","The coordinates are proportional."],
+  ["Mistake","Thinking that a scalar product is a vector — it is a number."]
+ ],
+ "3": [
+  ["Volume of a prism","V = S_base · h."],
+  ["Lateral surface area (right prism)","S_lat = P_base · h."],
+  ["Total surface area","S_lat + 2S_base."],
+  ["Cube","V = a³, S = 6a²."],
+  ["Rectangular parallelepiped","V = abc."],
+  ["Diagonal","d = √(a² + b² + c²)."],
+  ["Diagonal of a cube","a√3."],
+  ["Mistake","Adding the bases to the lateral surface area."]
+ ],
+ "4": [
+  ["Cylinder","Formed by rotating a rectangle about one of its sides."],
+  ["Volume","V = πR²H."],
+  ["Lateral surface area","S_lat = 2πRH."],
+  ["Total surface area","2πR(R + H)."],
+  ["Axial section","A 2R × H rectangle."],
+  ["Equilateral cylinder","H = 2R, the axial section is a square."],
+  ["Net","The lateral surface is a rectangle 2πR × H."],
+  ["Mistake","Using 2πR in the volume."]
+ ],
+ "5": [
+  ["Volume of a pyramid","V = S_base · h/3."],
+  ["Regular pyramid","Its base is a regular polygon and the height falls on the centre."],
+  ["Apothem","The height of a lateral face."],
+  ["Lateral surface area (regular)","½ · P_base · apothem."],
+  ["Volume of a truncated pyramid","V = h/3 · (S₁ + S₂ + √(S₁S₂))."],
+  ["Lateral surface area of a truncated pyramid","½(P₁ + P₂) · apothem."],
+  ["Tetrahedron","A triangular pyramid."],
+  ["Mistake","Forgetting 1/3 in the volume."]
+ ],
+ "6": [
+  ["Cone","Formed by rotating a right-angled triangle about one of its legs."],
+  ["Slant height","l = √(R² + H²)."],
+  ["Volume","V = πR²H/3."],
+  ["Lateral surface area","πRl."],
+  ["Total surface area","πR(R + l)."],
+  ["Axial section","An isosceles triangle with base 2R."],
+  ["Volume of a truncated cone","πh/3 · (R² + Rr + r²)."],
+  ["Mistake","Putting H in place of l in the lateral surface area."]
+ ],
+ "7": [
+  ["Sphere","The points at a distance of R from the centre."],
+  ["Ball","A solid bounded by a sphere."],
+  ["Surface area of a sphere","S = 4πR²."],
+  ["Volume of a ball","V = 4πR³/3."],
+  ["Section","A circle of radius r = √(R² − d²)."],
+  ["Great circle","A section through the centre, r = R."],
+  ["Tangent plane","Perpendicular to the radius."],
+  ["Mistake","Using R² in the volume."]
+ ]
+}

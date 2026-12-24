@@ -31,7 +31,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | fizika-8 | tayyor | tayyor |
 | fizika-9 | tayyor | tayyor |
 | geometriya-10 | tayyor | tayyor |
-| geometriya-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
+| geometriya-11 | tayyor | tayyor |
 | geometriya-7 | tayyor | tayyor |
 | geometriya-8 | tayyor | tayyor |
 | geometriya-9 | tayyor | tayyor |
