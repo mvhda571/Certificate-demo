@@ -1,0 +1,64 @@
+/* Fizika 3D laboratoriyasi: biolab.css (.bl) ustiga qo'shimchalar. */
+.fl{--em:#0ea5e9;--em2:#0369a1;--emsoft:#e0f2fe}
+.dark .fl{--em2:#7dd3fc;--emsoft:#0c4a6e}
+.fl .btn.pri{background:#0369a1}
+.fl .btn:disabled{opacity:.45;cursor:default}
+.fl .btn.danger{background:#fff1f2;color:#be123c;text-align:left}
+.dark .fl .btn.danger{background:#4c0519;color:#fecdd3}
+.fl .stage{background:radial-gradient(circle at 50% 30%,#54708c 0%,#2a3d52 48%,#131d29 100%)}
+.fl .lbl{font-weight:600;transition:none}
+.fl .lbl.dim{background:rgba(15,23,42,.72);font-size:11px;padding:2px 7px;border-color:transparent}
+.fl .lbl.val{background:#0c4a6e;font-size:13px;font-variant-numeric:tabular-nums}
+.fl .leads{position:absolute;inset:0;width:100%;height:100%}
+.fl .leads line{stroke:rgba(255,255,255,.7);stroke-width:1.3}
+.fl .leads circle{fill:#fff}
+.fl .lbl.sel{background:#0369a1;border-color:#7dd3fc}
+.fl .tl{position:absolute;left:12px;top:12px;right:64px;max-width:430px;display:grid;gap:8px;z-index:3;pointer-events:none}
+.fl .tl>*{pointer-events:auto}
+.fl .task{position:static;max-width:none;max-height:min(46vh,380px);overflow:auto}
+.fl .guide{display:flex;gap:10px;align-items:flex-start;background:var(--card);border-radius:16px;padding:10px 14px;font-size:14px;font-weight:600;line-height:1.4;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.fl .guide .n{flex:none;background:#0369a1;color:#fff;border-radius:8px;padding:1px 8px;font-size:12px;line-height:20px}
+.fl .task .opts .go{background:#0369a1;color:#fff;text-align:center;font-weight:700}
+.fl .task .ord button:disabled{background:var(--emsoft);color:var(--em2);opacity:1}
+.fl .task form.num{display:flex;gap:8px;align-items:center;margin-top:8px;font-weight:600}
+.fl .task form.num input{flex:1;min-width:70px;width:80px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 12px;font-size:16px;min-height:44px}
+.fl .small{font-size:14px;color:var(--mute);margin:4px 0 0;line-height:1.5}
+.fl .formula{margin:10px 0 0;padding:9px 12px;border-radius:12px;background:var(--soft);font-family:"Cambria Math",Cambria,Georgia,serif;font-size:16px;overflow-wrap:anywhere}
+.fl .panel .mode{display:contents}
+.fl .panel{scrollbar-width:thin}
+.fl .info,.fl .info p{color:var(--ink)}
+.fl .info{z-index:2}
+.fl .info b.k{display:inline;font-size:14px;color:var(--ink)}
+.fl .info .btn{margin-top:10px}
+.fl .info.bad{border-top:4px solid #e11d48}.fl .info.bad>b{color:#e11d48}
+.fl .info.warn{border-top:4px solid #f59e0b}.fl .info.warn>b{color:#b45309}
+.fl .steps{margin:12px 0 0;padding-left:22px;display:grid;gap:7px;font-size:14px;line-height:1.45;color:var(--mute)}
+.fl .steps li::marker{font-weight:700}
+.fl .steps li.done{color:var(--ink)}
+.fl .steps li.now{color:var(--em2);font-weight:600}
+.fl .acts.col{display:grid}
+.fl .diag{margin:0 0 10px;font-size:14px;font-weight:600;line-height:1.45}
+.fl .meas{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.fl .meas th{text-align:left;color:var(--mute);font-weight:600}
+.fl .meas td,.fl .meas th{padding:5px 4px;border-bottom:1px solid var(--line)}
+.fl .meas td:not(:first-child),.fl .meas th:not(:first-child){text-align:right;white-space:nowrap}
+.fl .scheme{display:block;width:100%;max-height:240px}
+.fl .scheme *{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.fl .scheme .f{fill:var(--ink)}
+.fl .scheme text{fill:var(--ink);stroke:none;font:700 14px Inter,system-ui,sans-serif;text-anchor:middle}
+.fl .scheme text.s{font-size:12px}
+.fl .ctl{display:grid;gap:4px;margin-bottom:12px;font-size:14px}
+.fl .ctl .ln,.fl .ln{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.fl input[type=range]{width:100%;accent-color:#0369a1;height:28px}
+.fl select{width:100%;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:12px;padding:9px 12px;font-size:15px;min-height:44px}
+.fl .hud .vals{display:flex;flex-wrap:wrap;gap:6px}
+.fl .hud{position:absolute;left:12px;bottom:12px;display:grid;justify-items:start;gap:6px;max-width:calc(100% - 24px);pointer-events:none;z-index:1}
+.fl .hud span{background:rgba(10,20,32,.82);color:#e2f3ff;border-radius:10px;padding:5px 10px;font-size:13px;font-variant-numeric:tabular-nums}
+.fl .hud b{color:#7dd3fc}
+.fl .hud canvas{background:rgba(10,20,32,.85);border-radius:12px;width:min(300px,80%);height:auto}
+.fl .warnbar{background:#fffbeb;color:#92400e;border:1px solid #fde68a;border-radius:14px;padding:9px 14px;font-size:14px;font-weight:600}
+.dark .fl .warnbar{background:#451a03;color:#fde68a;border-color:#78350f}
+.fl .icb.off{opacity:.45}
+.fl .parts button.sel{background:#0369a1;border-color:#0369a1}
+.fl .toast{background:rgba(3,105,161,.96);text-align:center;max-width:86%}
+@media(max-width:900px){.fl .stage{height:58vh}.fl .task{max-height:44vh}.fl .guide{font-size:13px;padding:8px 11px}.fl .info{max-height:52%}}
