@@ -1,0 +1,85 @@
+{
+ "1": [
+  ["Order of simplifying","Factorising → common denominator → operations → reducing."],
+  ["1/(x − 2) − 1/(x + 2)","4/(x² − 4)."],
+  ["y = k/x","Its graph is a hyperbola, x ≠ 0."],
+  ["k > 0","The hyperbola is in quadrants I and III."],
+  ["k < 0","The hyperbola is in quadrants II and IV."],
+  ["Inverse proportionality","y decreases as many times as x increases: xy = k."],
+  ["Finding k","If it passes through the point (2, 6), then k = 12."],
+  ["Mistake","When subtracting, put the numerator in brackets: −(x − 2) = −x + 2."]
+ ],
+ "2": [
+  ["ⁿ√a","a^(1/n)."],
+  ["ⁿ√(aᵐ)","a^(m/n) (a > 0)."],
+  ["a⁻ⁿ","1/aⁿ."],
+  ["√(ab)","√a · √b."],
+  ["√(a²)","|a|."],
+  ["8^(2/3)","(∛8)² = 4."],
+  ["√72","6√2."],
+  ["Rationalising the denominator","6/√3 = 2√3."],
+  ["Mistake: √(a + b) = √a + √b","√(9 + 16) = 5, but 3 + 4 = 7."]
+ ],
+ "3": [
+  ["a > b","a + c > b + c."],
+  ["c > 0","ac > bc."],
+  ["c < 0","ac < bc — the sign is reversed."],
+  ["Addition","a > b, c > d → a + c > b + d."],
+  ["System","The common part of the solutions."],
+  ["Strict sign","Open point, ( )."],
+  ["Non-strict sign","Filled point, [ ]."],
+  ["7 − 2x > 1","x < 3."],
+  ["Mistake","Not reversing the sign when dividing by a negative number."]
+ ],
+ "4": [
+  ["|a|","The distance from a to zero; it is never negative."],
+  ["|a|, a ≥ 0","a."],
+  ["|a|, a < 0","−a."],
+  ["|x| = c (c > 0)","x = c or x = −c."],
+  ["|x| = c (c < 0)","No solutions."],
+  ["|x| < c","−c < x < c."],
+  ["|x| > c","x < −c or x > c."],
+  ["|x − 3| = 5","x = 8 or x = −2."],
+  ["Mistake","Forgetting −7 in |x| = 7."]
+ ],
+ "5": [
+  ["Absolute error","|exact − approximate|."],
+  ["Relative error","Absolute error ÷ |approximate|, in per cent."],
+  ["a ± h","a − h ≤ x ≤ a + h."],
+  ["Standard form","a · 10ⁿ, 1 ≤ a < 10."],
+  ["45 000","4.5 · 10⁴."],
+  ["0.0032","3.2 · 10⁻³."],
+  ["80 ± 1 cm","Relative error 1.25%."],
+  ["Quality","Quality is shown by the relative error."]
+ ],
+ "6": [
+  ["Discriminant","D = b² − 4ac."],
+  ["D > 0","Two roots: x = (−b ± √D)/(2a)."],
+  ["D = 0","One root: x = −b/(2a)."],
+  ["D < 0","No real roots."],
+  ["ax² + bx = 0","x(ax + b) = 0."],
+  ["ax² + c = 0","x² = −c/a."],
+  ["2x² − 5x + 2 = 0","D = 9; x = 2 and 1/2."],
+  ["Mistake","Dividing x² = 6x by x — x = 0 is lost."]
+ ],
+ "7": [
+  ["Vieta","x² + px + q = 0: x₁ + x₂ = −p, x₁x₂ = q."],
+  ["General case","Sum −b/a, product c/a."],
+  ["Factorising","ax² + bx + c = a(x − x₁)(x − x₂)."],
+  ["Biquadratic","ax⁴ + bx² + c = 0, x² = t (t ≥ 0)."],
+  ["x² − 7x + 12 = 0","3 and 4."],
+  ["x⁴ − 5x² + 4 = 0","x = ±1, ±2."],
+  ["Area problem","x(x + 3) = 40 → 5 and 8."],
+  ["Mistake","The sum is −p: in x² − 7x + 12 it is +7."]
+ ],
+ "8": [
+  ["Mean","Sum ÷ number of numbers."],
+  ["Median","The middle number in the ordered row."],
+  ["Median of an even number of numbers","Half the sum of the two middle ones."],
+  ["Mode","The number repeated most often."],
+  ["Range","Greatest − smallest."],
+  ["Choices one after another","The options are multiplied."],
+  ["Three-digit numbers from 0, 1, 2, 3","3 · 3 · 2 = 18."],
+  ["Mistake","Finding the median without putting the numbers in order."]
+ ]
+}
