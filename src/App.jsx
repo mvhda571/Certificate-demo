@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { trackPage } from './utils/monitoring'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './components/Sidebar'
 import { PageHeader } from './components/PageHeader'
@@ -75,6 +76,13 @@ function SubjectMilestones() {
   return pathname.startsWith('/subjects/') ? <MilestoneController /> : null
 }
 
+// Har bir sahifa ochilishi analitikaga (yo'l faqat, query/hashsiz).
+function PageViews() {
+  const { pathname } = useLocation()
+  useEffect(() => { trackPage(pathname) }, [pathname])
+  return null
+}
+
 function App() {
   const { darkMode, language } = useThemeStore()
   const [examFullscreen, setExamFullscreen] = useState(Boolean(document.fullscreenElement))
@@ -134,6 +142,7 @@ function App() {
 
   return (
     <BrowserRouter>
+      <PageViews />
       <div className="min-h-screen bg-[#F8FAFC] text-slate-950 transition-colors dark:bg-slate-950 dark:text-slate-100">
         <div className={`mx-auto flex min-h-screen max-w-[1600px] ${examFullscreen ? 'p-0' : 'gap-6 p-3 sm:p-5 lg:p-8'}`}>
           {!examFullscreen && <Sidebar />}

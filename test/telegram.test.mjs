@@ -180,7 +180,8 @@ test('rating shows the top students and exam date saves to the same column as th
 
   await bot.handleUpdate(textUpdate(20, 42, '🏆 Reyting'));
   const text = calls.find(({ method }) => method === 'sendMessage').payload.text;
-  assert.match(text, /🥇 &lt;Vali&gt; — 900 XP/);
+  assert.match(text, /🥇 O‘quvchi-[0-9A-F]{5} — 900 XP/);
+  assert.doesNotMatch(text, /Vali/); // haqiqiy ism ochiq reytingda ko'rinmaydi
   assert.match(text, /7-o‘rin/);
 
   session = { ...session, state: 'exam' };

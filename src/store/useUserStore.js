@@ -142,10 +142,18 @@ export const useUserStore = create(persist((set, get) => {
     if (!response.ok) throw new Error('logout_failed')
     set({ isAuthenticated: false, authStatus: 'ready', authError: '', googleCredential: '', profile: emptyProfile, points: 0, pointsSyncStatus: 'idle', streakCelebration: 0, realtimeStatus: 'idle' })
   },
+  // Test natijasi (server javobi) bo'yicha XP va streak — yagona manba server.
+  applyServerReward: (result) => set((state) => {
+    const streak = Number(result?.streak)
+    if (Number.isFinite(streak) && streak > (Number(state.profile.streak) || 0)) notifyStreak(streak)
+    return {
+      points: Number.isFinite(Number(result?.xp)) && result?.xp !== null ? Number(result.xp) : state.points,
+      profile: Number.isFinite(streak) && result?.streak !== null ? { ...state.profile, streak } : state.profile,
+    }
+  }),
   addPoints: (points, reward) => {
-    const expectedPoints = reward?.type === 'lesson' ? 100
-      : reward?.type === 'study' ? 0
-        : Math.round((Number(reward?.percent) || 0) * 10)
+    // Dars va o'qish XP bermaydi (XP faqat server baholagan to'g'ri javoblar uchun).
+    const expectedPoints = reward?.type === 'lesson' || reward?.type === 'study' ? 0 : null
     if (points !== expectedPoints) {
       console.error('[leaderboard] Reward amount did not match the reward type.')
       set({ pointsSyncStatus: 'error' })

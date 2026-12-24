@@ -10,7 +10,7 @@ const order = (q, s) => ({ t: 'order', q, s });
 const P = (id, label, min, max, step, v, unit = '') => ({ id, label, min, max, step, v, unit });
 const S = (id, label, opts, v = 0) => ({ id, label, min: 0, max: opts.length - 1, step: 1, v, opts });
 
-const G6 = '6-sinf', G7 = '7-sinf', G8 = '8-sinf', G9 = '9-sinf', G10 = '10-sinf', G11 = '11-sinf', UNI = 'Universitet, 2-kurs', ROB = 'Robototexnika', DEV = 'Qurilmalar ichi va ta\'mirlash';
+const G6 = '6-sinf', G7 = '7-sinf', G8 = '8-sinf', G9 = '9-sinf', G10 = '10-sinf', G11 = '11-sinf', ROB = 'Robototexnika', DEV = 'Qurilmalar ichi va ta\'mirlash';
 const PLANETS = ['Yer (9,81)', 'Oy (1,62)', 'Mars (3,71)', 'Yupiter (24,8)'];
 
 const B = (x, z, o = {}) => ({ id: 'B1', k: 'battery', x, z, ...o });
@@ -250,21 +250,21 @@ export const topics = [
       set('toxta', 'Seziyda fototokni teskari kuchlanish bilan to\'xtating.', 'Nur elektron chiqarsin, lekin U manfiy bo\'lsin.'),
       mcq('Yorug\'lik kuchi oshirilsa, elektronlarning maksimal kinetik energiyasi...', ['oshadi', 'o\'zgarmaydi', 'kamayadi'], 1),
       num('Foton energiyasi 5 eV, chiqish ishi 2,3 eV. E_k qancha?', 2.7, 0.03, 'eV')] },
-  { id: 'nyuton', type: 'exp', exp: 'nyuton', gradeLabel: UNI, group: 'Umumiy fizika praktikumi', title: 'Nyuton halqalari', desc: 'Halqa radiusidan linza egrilik radiusini toping.',
+  { id: 'nyuton', type: 'exp', exp: 'nyuton', gradeLabel: G11, group: 'Optika va kvant', title: 'Nyuton halqalari', desc: 'Halqa radiusidan linza egrilik radiusini toping.',
     about: 'Yassi-qavariq linza shisha plastinka ustida turadi, orasidagi yupqa havo qatlamida interferensiya bo\'ladi. Qaytgan nurda markaz qorong\'i, chunki plastinkadan qaytishda yarim to\'lqin yo\'qoladi.', formula: 'r_m = √(m·λ·R)  (qorong\'i halqalar)',
     params: [P('lam', 'To\'lqin uzunligi', 400, 700, 5, 590, 'nm'), P('R', 'Linza egrilik radiusi', 0.5, 5, 0.1, 1, 'm')],
     tasks: [set('ikkimm', '5-qorong\'i halqa radiusini 2,00 mm qiling (±0,05).', 'r₅² = 5λR.'),
       num('λ = 600 nm, 4-qorong\'i halqa radiusi 3 mm. R qancha?', 3.75, 0.05, 'm'),
       mcq('Qaytgan nurda markaziy dog\' nega qorong\'i?', ['Linza kir', 'Plastinkadan qaytishda faza π ga o\'zgaradi', 'Yorug\'lik yutiladi'], 1),
       mcq('Halqalar chetga borgan sari nega zichlashadi?', ['r ~ √m, qo\'shni halqalar orasi kamayadi', 'λ kamayadi', 'Linza yupqalashadi'], 0)] },
-  { id: 'rlc', type: 'exp', exp: 'rlc', gradeLabel: UNI, group: 'Umumiy fizika praktikumi', title: 'RLC zanjirda kuchlanishlar rezonansi', desc: 'Chastotani o\'zgartirib rezonansni toping.',
+  { id: 'rlc', type: 'exp', exp: 'rlc', gradeLabel: G11, group: 'Elektromagnetizm', title: 'RLC zanjirda kuchlanishlar rezonansi', desc: 'Chastotani o\'zgartirib rezonansni toping.',
     about: 'Ketma-ket RLC zanjirda ω chastota ω₀ ga teng bo\'lganda induktiv va sig\'im qarshiliklar bir-birini yo\'q qiladi, Z = R bo\'ladi va tok eng katta qiymatga chiqadi. Radio qabulqilgich shu asosda sozlanadi.', formula: 'Z = √(R² + (ωL − 1/ωC)²);  f₀ = 1 / 2π√(LC)',
     params: [P('f', 'Chastota', 10, 200, 0.5, 100, 'Hz'), P('R', 'Qarshilik R', 5, 100, 5, 10, 'Ω'), P('L', 'Induktivlik L', 50, 300, 10, 100, 'mH'), P('C', 'Sig\'im C', 20, 200, 10, 100, 'μF')],
     tasks: [set('rezonans', 'Zanjirni rezonansga sozlang.', 'X_L = X_C bo\'lsin.'),
       num('L = 100 mH, C = 100 μF. Rezonans chastotasi necha Hz?', 50.3, 0.6, 'Hz'),
       mcq('Rezonansda to\'liq qarshilik Z...', ['eng katta', 'R ga teng, eng kichik', 'nol'], 1),
       mcq('Aktiv qarshilik R kamaysa, asllik Q...', ['oshadi', 'kamayadi', 'o\'zgarmaydi'], 0)] },
-  { id: 'lorentz', type: 'exp', exp: 'lorentz', gradeLabel: UNI, group: 'Umumiy fizika praktikumi', title: 'Elektronning solishtirma zaryadi e/m', desc: 'Magnit maydonda elektron dastasini aylana qiling.',
+  { id: 'lorentz', type: 'exp', exp: 'lorentz', gradeLabel: G11, group: 'Elektromagnetizm', title: 'Elektronning solishtirma zaryadi e/m', desc: 'Magnit maydonda elektron dastasini aylana qiling.',
     about: 'Lorens kuchi tezlikka doim tik, shuning uchun elektron aylana bo\'ylab harakatlanadi. Radiusni o\'lchab e/m topiladi (Gelmgols g\'altaklari bilan klassik tajriba).', formula: 'r = mυ / eB;  e/m = 2U / (B²r²)',
     params: [P('U', 'Tezlatuvchi kuchlanish', 100, 400, 10, 200, 'V'), P('B', 'Magnit induksiya', 0.5, 2, 0.05, 1, 'mT')],
     tasks: [set('besh', 'Aylana radiusini 5,0 sm qiling (±0,15).', ''),
@@ -354,7 +354,7 @@ export const topics = [
     tasks: [find('drayver', '220 V ni LED uchun barqaror tokka aylantiradigan qismni toping.'), find('radiator', 'LED larni sovitadigan qismni toping.'), mcq('Bitta LED kuysa, nega butun lampa o\'chadi?', ['LED lar ketma-ket ulangan', 'LED lar parallel ulangan', 'Kolba qorayadi'], 0), num('75 W lampa o\'rniga 10 W LED kuniga 5 soat yonsa, 30 kunda necha kW·soat tejaladi?', 9.75, 0.1, 'kW·soat')] },
 ];
 
-const rank = [G6, G7, G8, G9, G10, G11, UNI, ROB, DEV];
+const rank = [G6, G7, G8, G9, G10, G11, ROB, DEV];
 topics.sort((a, b) => rank.indexOf(a.gradeLabel) - rank.indexOf(b.gradeLabel));
 for (const t of topics) if (t.parts) t.parts = t.parts.map(([id, name, info]) => ({ id, name, info }));
 

@@ -4,7 +4,9 @@ import { handleTutorRequest, normalizeSubject } from '../server/tutor/handler.mj
 import { handleTranscribeRequest } from '../server/tutor/transcribe.mjs';
 import { isUnlimited } from '../server/tutor/identity.mjs';
 import { getClientIp, isSameOrigin } from '../server/tutor/http.mjs';
-import { reserveTranscription } from '../server/tutor/quota.mjs';
+import { reserveTranscription, setQuotaDatabase } from '../server/tutor/quota.mjs';
+import { fakeUsageSql } from './fixtures/fakeUsageSql.mjs';
+const usageSql = fakeUsageSql();
 import { toVercelHandler } from '../server/tutor/vercelAdapter.mjs';
 import { upsertGoogleAccount } from '../server/platform/auth.mjs';
 import { INSTRUCTION_HIERARCHY } from '../server/tutor/prompt.mjs';
@@ -65,9 +67,8 @@ test('transcription requires the same origin and a signed-in user', async () => 
 
 test('transcription has its own daily limit per account', () => withEnv({
   TRANSCRIBE_DAILY_LIMIT: '2',
-  UPSTASH_REDIS_REST_URL: undefined,
-  UPSTASH_REDIS_REST_TOKEN: undefined,
 }, async () => {
+  setQuotaDatabase(() => usageSql)
   const student = { id: `u:transcribe-${Date.now()}`, kind: 'account', email: 'a@example.com', emailVerified: true };
   assert.equal((await reserveTranscription(student)).allowed, true);
   const second = await reserveTranscription(student);

@@ -27,6 +27,10 @@ const migrations = [
   ['015-user-state.sql', new URL('../db/migrations/015-user-state.sql', import.meta.url)],
   ['016-referral-codes.sql', new URL('../db/migrations/016-referral-codes.sql', import.meta.url)],
   ['017-test-attempts.sql', new URL('../db/migrations/017-test-attempts.sql', import.meta.url)],
+  ['018-lab-attempts.sql', new URL('../db/migrations/018-lab-attempts.sql', import.meta.url)],
+  ['018-test-sessions-reviews.sql', new URL('../db/migrations/018-test-sessions-reviews.sql', import.meta.url)],
+  ['019-ai-usage.sql', new URL('../db/migrations/019-ai-usage.sql', import.meta.url)],
+  ['020-client-events.sql', new URL('../db/migrations/020-client-events.sql', import.meta.url)],
 ];
 
 try {

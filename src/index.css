@@ -81,3 +81,8 @@ select {
 @keyframes subject-float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
 .subject-float { animation: subject-float 6s ease-in-out infinite }
 @media (prefers-reduced-motion: reduce) { .subject-float { animation: none } }
+
+/* Prerender qilingan landing (scripts/prerender.mjs): animatsiya boshlang'ich holati (opacity:0) matnni yashirmasin;
+   sessiyasi bor foydalanuvchiga React yuklanguncha ko'rsatilmaydi. */
+[data-prerender] [style*="opacity:0"] { opacity: 1 !important; transform: none !important; }
+.has-session [data-prerender] { display: none; }

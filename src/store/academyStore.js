@@ -1,8 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { registerCloudStore } from '../utils/cloudState'
-import { useUserStore } from './useUserStore'
-import { notifyTestReward } from '../utils/rewardNotifications'
 
 const DAY_MS = 24 * 60 * 60 * 1000
 // "Bilaman" deb ketma-ket belgilangan safar soni ortgani sayin, keyingi ko'rish
@@ -33,20 +31,11 @@ export const useAcademyStore = create(
       }),
       toggleQuest: (id) => set((state) => ({ dailyQuests: { ...state.dailyQuests, [id]: !state.dailyQuests[id] } })),
       toggleSound: () => set((state) => ({ soundEnabled: !state.soundEnabled })),
-      saveTest: (result) => set((state) => {
-        const xpEarned = Math.round((Math.max(0, result.score) / Math.max(1, result.total || 40)) * 1000)
-        const percent = Math.round((Math.max(0, result.score) / Math.max(1, result.total || 40)) * 100)
-        void useUserStore.getState().addPoints(xpEarned, {
-          type: 'test',
-          percent,
-          testId: String(result.testId || ''),
-          kind: result.type || 'test',
-        })
-        notifyTestReward(percent, xpEarned)
-        return ({
-        completedTests: [{ ...result, xpEarned }, ...state.completedTests].slice(0, 10),
+      // Brauzerda baholangan eski testlar XP bermaydi (XP faqat server test sessiyasidan).
+      saveTest: (result) => set((state) => ({
+        completedTests: [{ ...result, xpEarned: 0 }, ...state.completedTests].slice(0, 10),
         errorBank: result.errors,
-      })}),
+      })),
     }),
     { name: 'certificate-academy' },
   ),

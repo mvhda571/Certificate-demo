@@ -92,12 +92,13 @@ test('finishing the daily test adds XP through the site XP events, once per day'
     ['UPDATE telegram_sessions', () => [{ chat_id: 42 }]],
     ['INSERT INTO telegram_quiz_answers', () => []],
     ['INSERT INTO telegram_sessions', () => []],
-    ['INSERT INTO app_xp_events', (values) => { reward = values; return [{ xp: 20, streak: 1, last_study_date: '2026-12-18', awarded: 20 }]; }],
+    ['INSERT INTO app_xp_events', (values) => { reward = values; return [{ xp: 10, streak: 1, last_study_date: '2026-12-18', awarded: 10 }]; }],
   ]);
   const bot = createBot({ sql });
   const calls = fakeApi(bot);
   await bot.handleUpdate(callbackUpdate(14, 42, `qa:abcdef12:0:${question.correct}`));
 
   assert.ok(reward.some((value) => String(value).startsWith('tg-daily:')));
-  assert.ok(calls.some(({ payload }) => /\+20 XP/.test(payload.text || '')));
+  assert.ok(reward.includes(10), 'XP = 1 correct * XP_PER_CORRECT');
+  assert.ok(calls.some(({ payload }) => /\+10 XP/.test(payload.text || '')));
 });

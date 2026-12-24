@@ -1,42 +1,31 @@
-import { Redis } from '@upstash/redis';
+import { getDatabase } from '../platform/db.mjs';
 import { isUnlimited } from './identity.mjs';
 
-// Har bir o'quvchiga kunlik savollar limiti. Kun Toshkent vaqti (UTC+5) bilan 00:00 da yangilanadi.
+// Har bir o'quvchiga kunlik savollar limiti — Postgres'da (app_ai_usage), barcha server nusxalari uchun umumiy.
+// Kun Toshkent vaqti (UTC+5) bilan 00:00 da yangilanadi.
 const TASHKENT_OFFSET_MS = 5 * 60 * 60 * 1000;
-const KEY_TTL_SECONDS = 48 * 60 * 60;
-const REDIS_RETRY_DELAY_MS = 30 * 1000;
 
-let redis;
-let warnedMemory = false;
-let redisUnavailableUntil = 0;
-const memory = new Map();
-
-function store() {
-  if (redis !== undefined) return redis;
-  const url = process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN;
-  redis = url && token ? new Redis({ url, token }) : null;
-  if (!redis && !warnedMemory) {
-    console.warn('[quota] UPSTASH_REDIS_REST_URL/TOKEN yo‘q — kunlik limit xotirada saqlanadi (server qayta ishga tushsa nolga tushadi, nusxalar o‘rtasida umumiy emas).');
-    warnedMemory = true;
-  }
-  return redis;
+let database = () => getDatabase();
+let tableReady = null;
+// Testlar uchun: soxta SQL funksiyasini ulash.
+export function setQuotaDatabase(factory) {
+  database = factory;
+  tableReady = null;
 }
 
-function markRedisUnavailable(operation, error) {
-  if (Date.now() >= redisUnavailableUntil) {
-    console.error(`[quota] Upstash ${operation} failed (${error?.name || 'Error'}); temporarily using per-instance memory. Daily limits may not be shared across server instances.`);
-  }
-  redisUnavailableUntil = Date.now() + REDIS_RETRY_DELAY_MS;
-}
-
-function memoryStorageMode() {
-  return store() ? 'memory-fallback' : 'memory';
-}
-
-function activeStore() {
-  const client = store();
-  return client && Date.now() >= redisUnavailableUntil ? client : null;
+async function db() {
+  const sql = database();
+  tableReady ||= sql`
+    CREATE TABLE IF NOT EXISTS app_ai_usage (
+      student_id text NOT NULL,
+      day date NOT NULL,
+      kind text NOT NULL,
+      count integer NOT NULL DEFAULT 0,
+      PRIMARY KEY (student_id, day, kind)
+    )
+  `.catch((error) => { tableReady = null; throw error; });
+  await tableReady;
+  return sql;
 }
 
 export function dailyLimit() {
@@ -44,8 +33,9 @@ export function dailyLimit() {
   return Number.isFinite(value) && value > 0 ? value : 10;
 }
 
-export function quotaStorageMode() {
-  return store() ? (Date.now() < redisUnavailableUntil ? 'memory-fallback' : 'upstash') : 'memory';
+export function transcribeDailyLimit() {
+  const value = Number.parseInt(process.env.TRANSCRIBE_DAILY_LIMIT, 10);
+  return Number.isFinite(value) && value > 0 ? value : 20;
 }
 
 export function tashkentDay(now = Date.now()) {
@@ -59,62 +49,30 @@ export function nextReset(now = Date.now()) {
   return new Date(local.getTime() - TASHKENT_OFFSET_MS).toISOString();
 }
 
-const quotaKey = (student, now) => `tutor:${student.id}:${tashkentDay(now)}`;
-
-async function readCount(key) {
-  const client = activeStore();
-  if (client) {
-    try {
-      return { count: Number(await client.get(key)) || 0, storage: 'upstash' };
-    } catch (error) {
-      markRedisUnavailable('read', error);
-    }
-  }
-  const entry = memory.get(key);
-  return {
-    count: entry && entry.expiresAt > Date.now() ? entry.count : 0,
-    storage: memoryStorageMode(),
-  };
+async function usedToday(student, kind, now) {
+  const sql = await db();
+  const [row] = await sql`SELECT count FROM app_ai_usage WHERE student_id = ${student.id} AND day = ${tashkentDay(now)} AND kind = ${kind}`;
+  return Number(row?.count) || 0;
 }
 
-async function increment(key) {
-  const client = activeStore();
-  if (client) {
-    try {
-      const count = await client.incr(key);
-      if (count === 1) {
-        try {
-          await client.expire(key, KEY_TTL_SECONDS);
-        } catch (error) {
-          console.error(`[quota] Upstash expiry update failed (${error?.name || 'Error'}); quota count was still recorded.`);
-        }
-      }
-      return { count, storage: 'upstash' };
-    } catch (error) {
-      markRedisUnavailable('increment', error);
-    }
-  }
-  const entry = memory.get(key);
-  const count = (entry && entry.expiresAt > Date.now() ? entry.count : 0) + 1;
-  memory.set(key, { count, expiresAt: Date.now() + KEY_TTL_SECONDS * 1000 });
-  return { count, storage: memoryStorageMode() };
+// Limitdan oshmasa hisobni bittaga oshiradi (bitta atomik so'rov); limit tugagan bo'lsa null.
+async function take(student, kind, limit, day) {
+  const sql = await db();
+  const [row] = await sql`
+    INSERT INTO app_ai_usage (student_id, day, kind, count) VALUES (${student.id}, ${day}, ${kind}, 1)
+    ON CONFLICT (student_id, day, kind) DO UPDATE SET count = app_ai_usage.count + 1
+    WHERE app_ai_usage.count < ${limit}
+    RETURNING count
+  `;
+  return row ? Number(row.count) : null;
 }
 
-async function decrement(key, storage) {
-  if (storage === 'upstash') {
-    try {
-      await store().decr(key);
-      return;
-    } catch (error) {
-      markRedisUnavailable('decrement', error);
-      return;
-    }
-  }
-  const entry = memory.get(key);
-  if (entry && entry.count > 0) entry.count -= 1;
+async function giveBack(student, kind, day) {
+  const sql = await db();
+  await sql`UPDATE app_ai_usage SET count = GREATEST(count - 1, 0) WHERE student_id = ${student.id} AND day = ${day} AND kind = ${kind}`;
 }
 
-function describe(count, now, unlimited, storage) {
+function describe(count, now, unlimited) {
   const limit = dailyLimit();
   return {
     limit,
@@ -122,16 +80,13 @@ function describe(count, now, unlimited, storage) {
     remaining: unlimited ? null : Math.max(0, limit - count),
     resetAt: nextReset(now),
     unlimited,
-    storage,
   };
 }
 
 export async function getQuota(student) {
   const now = Date.now();
-  const unlimited = isUnlimited(student);
-  if (unlimited) return describe(0, now, true, quotaStorageMode());
-  const result = await readCount(quotaKey(student, now));
-  return describe(result.count, now, false, result.storage);
+  if (isUnlimited(student)) return describe(0, now, true);
+  return describe(await usedToday(student, 'tutor', now), now, false);
 }
 
 const accountStudent = (account) => ({
@@ -142,106 +97,53 @@ const accountStudent = (account) => ({
   premiumUntil: account.premium_until || null,
 });
 
+// Admin ro'yxati uchun: bir so'rovda barcha ko'rsatilgan o'quvchilarning bugungi AI savollari.
 export async function getAccountQuotas(accounts) {
   const now = Date.now();
-  const client = activeStore();
-  if (!client) {
-    return accounts.map((account) => {
-      const student = accountStudent(account);
-      const unlimited = isUnlimited(student);
-      return {
-        available: false,
-        source: memoryStorageMode(),
-        limit: dailyLimit(),
-        used: null,
-        remaining: null,
-        resetAt: nextReset(now),
-        unlimited,
-      };
-    });
-  }
-
-  const records = accounts.map((account) => {
-    const student = accountStudent(account);
-    return { student, unlimited: isUnlimited(student) };
-  });
-  const limitedIndexes = records
-    .map((record, index) => record.unlimited ? -1 : index)
-    .filter((index) => index >= 0);
-  const keys = limitedIndexes.map((index) => quotaKey(records[index].student, now));
-  let values = [];
+  const students = accounts.map(accountStudent);
+  let counts = new Map();
   try {
-    values = keys.length ? await client.mget(...keys) : [];
+    const sql = await db();
+    const rows = students.length
+      ? await sql`SELECT student_id, count FROM app_ai_usage WHERE day = ${tashkentDay(now)} AND kind = 'tutor' AND student_id = ANY(${students.map((s) => s.id)})`
+      : [];
+    counts = new Map(rows.map((row) => [row.student_id, Number(row.count) || 0]));
   } catch (error) {
-    markRedisUnavailable('multi-read', error);
-    return records.map((record) => ({
-      available: false,
-      source: 'memory-fallback',
-      limit: dailyLimit(),
-      used: null,
-      remaining: null,
-      resetAt: nextReset(now),
-      unlimited: record.unlimited,
-    }));
+    console.error('[quota] admin read failed:', error?.message);
+    return students.map((student) => ({ available: false, limit: dailyLimit(), used: null, remaining: null, resetAt: nextReset(now), unlimited: isUnlimited(student) }));
   }
-  const counts = new Map(limitedIndexes.map((index, valueIndex) => [index, Number(values[valueIndex]) || 0]));
+  return students.map((student) => {
+    const unlimited = isUnlimited(student);
+    return { available: true, ...describe(unlimited ? 0 : counts.get(student.id) || 0, now, unlimited) };
+  });
+}
 
-  return records.map((record, index) => ({
-    available: true,
-    source: 'upstash',
-    ...describe(record.unlimited ? 0 : counts.get(index) || 0, now, record.unlimited, 'upstash'),
-  }));
+function reservation(student, kind, day) {
+  let released = false;
+  return async () => {
+    if (released) return;
+    released = true;
+    await giveBack(student, kind, day);
+  };
 }
 
 // Savolni oldindan band qiladi. Groq xato bersa release() chaqiriladi va savol hisobdan chiqadi.
 export async function reserveQuestion(student) {
   const now = Date.now();
-  if (isUnlimited(student)) {
-    return { allowed: true, quota: describe(0, now, true, quotaStorageMode()), release: async () => {} };
-  }
-  const key = quotaKey(student, now);
-  const result = await increment(key);
-  if (result.count > dailyLimit()) {
-    await decrement(key, result.storage);
-    return { allowed: false, quota: describe(dailyLimit(), now, false, result.storage), release: async () => {} };
-  }
-  let released = false;
-  return {
-    allowed: true,
-    quota: describe(result.count, now, false, result.storage),
-    release: async () => {
-      if (released) return;
-      released = true;
-      await decrement(key, result.storage);
-    },
-  };
+  if (isUnlimited(student)) return { allowed: true, quota: describe(0, now, true), release: async () => {} };
+  const day = tashkentDay(now);
+  const count = await take(student, 'tutor', dailyLimit(), day);
+  if (count === null) return { allowed: false, quota: describe(dailyLimit(), now, false), release: async () => {} };
+  return { allowed: true, quota: describe(count, now, false), release: reservation(student, 'tutor', day) };
 }
 
 // Ovozni matnga aylantirish uchun alohida kunlik limit (Whisper so'rovlari ham pullik/limitli).
-export function transcribeDailyLimit() {
-  const value = Number.parseInt(process.env.TRANSCRIBE_DAILY_LIMIT, 10);
-  return Number.isFinite(value) && value > 0 ? value : 20;
-}
-
 export async function reserveTranscription(student) {
   const now = Date.now();
   const limit = transcribeDailyLimit();
   if (isUnlimited(student)) return { allowed: true, limit, remaining: null, release: async () => {} };
-  const key = `transcribe:${student.id}:${tashkentDay(now)}`;
-  const result = await increment(key);
-  if (result.count > limit) {
-    await decrement(key, result.storage);
-    return { allowed: false, limit, remaining: 0, resetAt: nextReset(now), release: async () => {} };
-  }
-  let released = false;
-  return {
-    allowed: true,
-    limit,
-    remaining: limit - result.count,
-    release: async () => {
-      if (released) return;
-      released = true;
-      await decrement(key, result.storage);
-    },
-  };
+  const day = tashkentDay(now);
+  const count = await take(student, 'transcribe', limit, day);
+  if (count === null) return { allowed: false, limit, remaining: 0, resetAt: nextReset(now), release: async () => {} };
+  return { allowed: true, limit, remaining: limit - count, release: reservation(student, 'transcribe', day) };
 }
