@@ -1,6 +1,6 @@
 // Ona tili va adabiyot: 4–13-variantlar uchun qo'shimcha qoliplar. Hammasi original; qoidalar ona-tili-5…11 konspektlariga mos.
 // Qator: [savol, to'g'ri javob, [uchta xato javob], izoh].
-import { T, tq } from './kit.mjs';
+import { T, tq, stmt, match3 } from './kit.mjs';
 const QS = (topic, rows) => rows.map(([q, ok, bad, e]) => T(topic, (r) => tq(r, q, ok, bad, e)));
 
 const IMLO = 'Barcha so‘zlari imlo jihatdan to‘g‘ri yozilgan qatorni toping.';
@@ -149,4 +149,37 @@ const s12 = QS('O‘zlashtirma gap va lug‘aviy qatlamlar', [
   ['«Qani, ketdik!» – dedi akam shoshilib. Ushbu gapdagi muallif gapini toping.', 'dedi akam shoshilib', ['qani, ketdik', 'akam shoshilib', 'ketdik, dedi akam'], 'Ko‘chirma gap — «Qani, ketdik!», muallif gapi — dedi akam shoshilib.'],
   ['Ko‘hna so‘z va uning hozirgi muqobili to‘g‘ri berilgan qatorni toping.', 'yig‘och – daraxt', ['yaburg‘oq – yong‘oq', 'yipor – ipak', 'yemish – yelim'], '«Qisasi Rabg‘uziy»da: yig‘och — daraxt, yaburg‘oq — yaproq, yipor — ifor, yemish — yegulik, meva.']]);
 
-export const onaTili = { 1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8, 9: s9, 10: s10, 11: s11, 12: s12 };
+// ---- Adabiyot (13–17): juftlik va faktlar adabiyot-5…11 konspektlaridan ----
+const s13 = QS('Adabiyot nazariyasi', [
+  ['Tarixiy voqea, afsonaviy yoki adabiy qahramon nomini tilga olib, unga ishora qilish san’atini toping.', 'talmeh', ['tazod', 'tajnis', 'tashxis'], 'Talmeh — Yusuf, Sulaymon, Farhod kabi nomlar va ular bilan bog‘liq voqealarga ishora.'],
+  ['Hodisaga shoirona, real bo‘lmagan sabab ko‘rsatish san’atini toping.', 'husni ta’lil', ['irsoli masal', 'tardi aks', 'ta’did'], 'Masalan, gulning qizilligi uning uyalgani bilan izohlansa — husni ta’lil.'],
+  ['Ma’no jihatidan bir-biriga bog‘liq so‘zlarni (bog‘, gul, bulbul) birga qo‘llash san’atini toping.', 'tanosub', ['tazod', 'talmeh', 'husni ta’lil'], 'Tanosub — aloqador tushunchalarni yonma-yon keltirish.'],
+  ['O‘xshatish vositasi va asosi tushirib qoldirilgan, qisqartirilgan o‘xshatish qanday nomlanadi?', 'istiora', ['tashbih', 'mubolag‘a', 'tanosub'], 'Istiorada faqat o‘xshatilgan narsa qoladi: masalan, lab o‘rnida «la’l».'],
+  ['Kishining vafoti munosabati bilan g‘am-alamni ifodalovchi lirik janrni toping.', 'marsiya', ['munozara', 'chiston', 'fard'], 'Marsiya janrining qadimiy namunasi — Alp Er To‘nga haqidagi marsiya.'],
+  ['Bir baytdan iborat mustaqil she’r janrini toping.', 'fard', ['qit’a', 'tuyuq', 'ruboiy'], 'Fard — «yakka, yagona» degani; bir baytli janr.'],
+  ['Ruboiyga xos belgini toping.', 'Hazaj bahrining maxsus vaznlarida yoziladi.', ['Qofiyasida tajnis qo‘llanishi shart.', 'Faqat bir baytdan iborat bo‘ladi.', 'Birinchi bayti doim qofiyasiz bo‘ladi.'], 'Tajnis — tuyuq sharti, bir bayt — fard belgisi; ruboiy a-a-b-a yoki a-a-a-a qofiyalanadi.'],
+  ['Qofiyadosh so‘zlardagi tirgak tovush qanday nomlanadi?', 'raviy', ['radif', 'rukn', 'hijo'], 'Raviy — qofiyaning tirgagi; radif — qofiyadan keyin takrorlanadigan so‘z.'],
+  ['Fojiaviy va kulgili unsurlar uyg‘unlashgan drama janrini toping.', 'tragikomediya', ['tragediya', 'komediya', 'munozara'], 'Bunga «Temir xotin» asari misol bo‘ladi.'],
+  ['Barmoq vaznining asosiy o‘lchovini toping.', 'misralardagi bo‘g‘inlar soni', ['hijolarning cho‘ziq-qisqaligi', 'qofiyaning radif bilan kelishi', 'misralarning bandlarga bo‘linishi'], 'Barmoqda misralardagi bo‘g‘inlar soni teng; hijolar sifati — aruz o‘lchovi.'],
+  ['Uch kitobdan iborat roman shaklini toping.', 'trilogiya', ['dilogiya', 'tetralogiya', 'epopeya'], 'Masalan, Said Ahmadning «Ufq» asari — trilogiya.']]);
+export const HERO2 = [['Zebi', '«Kecha va kunduz»'], ['Farida', '«Choliqushi»'], ['Inod', '«Otning egasi»'], ['Qobil bobo', '«O‘g‘ri»'], ['Unsin', '«Dahshat»'], ['Ochil bobo', '«Chinor»'], ['Nayman ona', '«Asrga tatigulik kun»'], ['Sarsonboy ota', '«Qiyomat qarz»'], ['Mosye Amel', '«So‘nggi saboq»'], ['Qora amma', '«Ikki eshik orasi»'], ['Klavdiy', '«Hamlet»']];
+export const BOOKS2 = [['«Choliqushi»', 'Rashod Nuri Guntekin'], ['«Navoiy»', 'Oybek'], ['«Tanho qayiq»', 'Erkin A’zam'], ['«Ufq»', 'Said Ahmad'], ['«Ikki eshik orasi»', 'O‘tkir Hoshimov'], ['«Ruhlar isyoni»', 'Erkin Vohidov'], ['«Jaloliddin Manguberdi»', 'Maqsud Shayxzoda'], ['«Shubxa»', 'Robindranat Thakur'], ['«Otning egasi»', 'Shukur Xolmirzayev'], ['«Zarbulmasal»', 'Gulxaniy'], ['«Qiyomat qarz»', 'O‘lmas Umarbekov'], ['«Sohibqiron»', 'Abdulla Oripov']];
+const s14 = [T('Asar qahramonlari', (r) => match3(r, 'Qahramonlarni asarlar bilan moslashtiring.', HERO2))];
+const s15 = [T('Asar va muallif', (r) => match3(r, 'Asarlarni mualliflari bilan moslashtiring.', BOOKS2))];
+const s16 = [T('Badiiy asar mazmuni', (r) => stmt(r, 'Asarlar mazmuniga oid to‘g‘ri hukmlarni toping.', [
+  '«Rustamxon» dostonida Rustam shohlikdan voz kechib, onasi yoniga qaytadi', '«Otning egasi»da Inod otini poraxo‘rga bermay, o‘zi otadi', '«Qiyomat qarz»da Sarsonboy ota urushda bedarak ketgan odamning qo‘ylarini boqadi', '«Temir xotin»da robot Alomat ortiqcha mehnatdan ishdan chiqadi', '«Shubxa» hikoyasining qahramoni — tug‘ma soqov qiz', '«Abulfayzxon»da saroy fitnalari va taxt uchun kurash tasvirlangan', '«Hayotga muhabbat»da Bill oyog‘ini chiqarib olgan sherigini tashlab ketadi'], [
+  '«Dahshat» hikoyasida Unsin sog‘-omon ota-onasi yoniga qaytadi', '«Ufq»da Ikromjon o‘g‘lining armiyadan qochganini ma’qullaydi', '«Kecha va kunduz» — Abdulla Qodiriyning tarixiy romani', '«Tanho qayiq» Ikkinchi jahon urushi voqealariga bag‘ishlangan', '«Jaloliddin Manguberdi»da Muhammad Xorazmshoh bosqinchilarga qarshi mardona jang qiladi', '«O‘g‘ri» hikoyasida amaldorlar Qobil boboga ho‘kizini topib berishadi', '«So‘nggi saboq»da muallim nemis tilidan birinchi darsini o‘tadi']))];
+const s17 = QS('Mumtoz adabiyot va folklor', [
+  ['Turkiy so‘zlar arab tilida izohlangan «Devonu lug‘ot at-turk» muallifini toping.', 'Mahmud Koshg‘ariy', ['Yusuf Xos Hojib', 'Nosiruddin Rabg‘uziy', 'Ahmad Yassaviy'], 'Mahmud Koshg‘ariy — birinchi turkiy tilshunos.'],
+  ['Alisher Navoiy «Xamsa»sining ikkinchi dostonini toping.', '«Farhod va Shirin»', ['«Hayrat ul-abror»', '«Layli va Majnun»', '«Sab’ai sayyor»'], 'Tartib: «Hayrat ul-abror», «Farhod va Shirin», «Layli va Majnun», «Sab’ai sayyor», «Saddi Iskandariy».'],
+  ['Alisher Navoiy turkiy tilning fors tilidan qolishmasligini qaysi asarida isbotlagan?', '«Muhokamat ul-lug‘atayn»', ['«Majolis un-nafois»', '«Mahbub ul-qulub»', '«Mezon ul-avzon»'], '«Majolis un-nafois» — ijodkorlar haqida, «Mezon ul-avzon» — aruz ilmi, «Mahbub ul-qulub» — pandnoma.'],
+  ['Shoira Nodiraning boshqa taxalluslari berilgan qatorni toping.', 'Komila, Maknuna', ['Uvaysiy, Mahzuna', 'Foniy, Komila', 'Maknuna, Furqat'], 'O‘zbekcha she’rlarida Nodira va Komila, forsiyda Maknuna taxallusini qo‘llagan.'],
+  ['«Qutadg‘u bilig» asaridagi Kuntug‘di obrazi nimaning ramzi?', 'adolat', ['davlat', 'aql', 'qanoat'], 'Kuntug‘di — adolat, Oyto‘ldi — davlat, O‘gdulmish — aql, O‘zg‘urmish — qanoat.'],
+  ['Alisher Navoiy «o‘z zamonasining malik ul-kalomi» deb ta’riflagan shoirni toping.', 'Lutfiy', ['Atoyi', 'Mashrab', 'Ogahiy'], 'Malik ul-kalom — so‘z podshosi; Navoiy Lutfiyni ustozi deb bilgan.'],
+  ['«Ta’viz ul-oshiqin» devoni muallifini toping.', 'Ogahiy', ['Furqat', 'Turdi Farog‘iy', 'Muqimiy'], '«Oshiqlar tumori» ma’nosidagi bu devon Muhammad Rizo Ogahiyga tegishli.'],
+  ['O‘zbek adabiyotidagi ilk g‘azal — «Kun hamalga kirdi...» muallifini toping.', 'Nosiruddin Rabg‘uziy', ['Mavlono Lutfiy', 'Alisher Navoiy', 'Zahiriddin Muhammad Bobur'], 'G‘azal «Qisasi Rabg‘uziy» muallifiniki, unda taxallus ham ilk bor qo‘llangan.'],
+  ['«Boburnoma»dagi qorli yo‘l lavhasida Bobur nega dastlab g‘orga kirmaydi?', 'Yigitlari qorda qolganida o‘zi panada o‘tirishni muruvvatdan emas deb biladi.', ['G‘or ichida dushman pistirma qo‘ygan deb gumon qiladi.', 'Yo‘lboshlovchi bilan birga tunda yo‘lni davom ettirmoqchi bo‘ladi.', 'G‘orning tor va sovuq ekanini oldindan biladi.'], 'Bobur qiyinchilikni yigitlari bilan baham ko‘radi: «Do‘stlar bilan birga bo‘lgan o‘lim to‘ydir».'],
+  ['«Alpomish» dostonida Barchin qo‘ygan shartlar qatoriga kirmaydigan sinovni toping.', 'suzish', ['poyga', 'kurash', 'nishona urish'], 'Barchin shartlari: ot poygasi, kamondan nishona urish va kurash.'],
+  ['Gulxaniyning «Zarbulmasal» asarida voqealar kimlar tilidan hikoya qilinadi?', 'qushlar va hayvonlar', ['xon va vazirlar', 'gul va daraxtlar', 'baxshi va shogirdlar'], 'Asar majoziy: yomon amaldorlar qushlar va hayvonlar obrazida tanqid qilingan.']]);
+
+export const onaTili = { 1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8, 9: s9, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17 };

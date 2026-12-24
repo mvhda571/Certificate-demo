@@ -7,7 +7,7 @@ Branch: `feat/cert-10-variant`. Matematika (16), fizika (14), kimyo (14), biolog
 Har o'rin 13 variantga takrorsiz yetishi kerak: hozir har birida 3 tadan savol bor, demak kamida 10 tadan yangi.
 
 - [x] 1–12: jadvaldan yasaladigan qoliplar (to'g'ri/xato yozilgan so'zlar; qo'shib/ajratib/chiziqcha bilan; sinonim/antonim/paronim juftlari; iboralar; uslubiy xato gaplar; tinish belgisi; fe'l shakllari; nisbatlar; kelishiklar; moslashuv/boshqaruv/bitishuv; qo'shma gap turlari; eskirgan so'zlar)
-- [ ] 13 va 17: nazariya, mumtoz adabiyot (14–16 yetarli)
+- [x] 13 va 17: nazariya, mumtoz adabiyot (14–16 yetarli)
 - [ ] 18–22: 10 ta original ilmiy-ommabop matn (120–180 so'z, xatboshilari raqamlangan) × 5 savol
 - [ ] 23–27: 10 ta original hikoya parchasi × 5 savol
 - [ ] 28–32: 10 ta mumtoz she'r parchasi × 5 savol
