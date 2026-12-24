@@ -111,7 +111,7 @@ function HeroCard({ items, active }) {
   </div>
 }
 
-export function LandingPage({ onStart, onLogin }) {
+export function LandingPage({ onStart, onLogin, onDemo }) {
   const { t } = useTranslation()
   const { darkMode, toggleDarkMode } = useThemeStore()
   const reduce = useReducedMotion()
@@ -184,9 +184,9 @@ export function LandingPage({ onStart, onLogin }) {
             <motion.p initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.16, duration: 0.5 }} className="mt-5 max-w-xl text-base leading-7 text-slate-600 dark:text-slate-300 sm:text-lg sm:leading-8">{t('landing.hero.subtitle')}</motion.p>
             <motion.div initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.24, duration: 0.5 }} className="mt-8 flex flex-col gap-3 sm:flex-row">
               <button type="button" onClick={onStart} className={DARK_BTN}>{t('landing.hero.primary')} <FiArrowRight/></button>
-              <button type="button" onClick={onLogin} className="inline-flex items-center justify-center rounded-xl bg-white/80 px-8 py-4 text-sm font-semibold text-slate-800 transition hover:bg-white dark:bg-white/10 dark:text-white">{t('landing.hero.secondary')}</button>
+              <button type="button" onClick={onDemo} className="inline-flex items-center justify-center rounded-xl bg-white/80 px-8 py-4 text-sm font-semibold text-slate-800 transition hover:bg-white dark:bg-white/10 dark:text-white">{t('landing.hero.demo')}</button>
             </motion.div>
-            <p className="mt-3 text-sm text-slate-500">{t('landing.hero.note')}</p>
+            <p className="mt-3 text-sm text-slate-500">{t('landing.hero.note')} · <button type="button" onClick={onLogin} className="font-semibold text-slate-800 underline underline-offset-4 dark:text-slate-200">{t('landing.hero.secondary')}</button></p>
           </div>
           <motion.div initial={reduce ? false : { opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.2, duration: 0.6 }}>
             <HeroCard items={tabs} active={slide}/>

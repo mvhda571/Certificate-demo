@@ -5,5 +5,5 @@ import i18n from './i18n'
 import { LandingPage } from './components/LandingPage'
 
 export function render() {
-  return renderToString(<I18nextProvider i18n={i18n}><LandingPage onStart={() => {}} onLogin={() => {}}/></I18nextProvider>)
+  return renderToString(<I18nextProvider i18n={i18n}><LandingPage onStart={() => {}} onLogin={() => {}} onDemo={() => {}}/></I18nextProvider>)
 }

@@ -2,11 +2,12 @@ import { createHash, randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import { hasTranslation, isPro, konspektCourses } from '../../src/data/konspekt/index.js';
 import { curricula } from '../content/examGenerator.mjs';
+import { DEMO_COUNT, DEMO_SUBJECTS, demoQuestions } from '../content/demo.mjs';
 import { loadCourse } from '../content/lessons.mjs';
 import { listMockVariants, mockFormat, reviewQueue, setAdminDecisions } from '../content/questionBank.mjs';
 import { answerQuestion, loadBank, nextQuestion, publicPracticeQuestion, topicProgress } from '../content/practice.mjs';
 import { readServerState, saveServerState } from './userState.mjs';
-import { startSession, submitSession, TestError } from './testSessions.mjs';
+import { gradeSession, publicQuestion, startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
@@ -91,6 +92,8 @@ const testSubmitSchema = z.object({
   answers: z.record(z.string().regex(/^\d{1,3}$/), z.union([answerItem, z.array(answerItem).max(10)])).refine((a) => Object.keys(a).length <= 200),
 });
 
+const demoSchema = z.object({ subject: z.enum(DEMO_SUBJECTS), answers: z.array(z.number().int().min(0).max(5).nullable()).max(DEMO_COUNT) });
+
 const practiceSchema = z.object({
   key: z.string().max(80),
   topicId: z.number().int(),
@@ -168,6 +171,18 @@ async function handle(request, injectedSql) {
   const url = new URL(request.url);
   const path = url.pathname;
   const method = request.method.toUpperCase();
+  // Ro'yxatdan o'tmagan mehmon uchun: doim bir xil 5 ta savol, natija hech qayerga yozilmaydi.
+  if (path === '/api/tests/demo') {
+    if (method === 'POST') {
+      const { subject, answers } = await readBody(request, demoSchema);
+      const { details, earned, max } = gradeSession(demoQuestions(subject).map((q) => ({ ...q, weights: null })), answers);
+      return json(200, { details, earned, max });
+    }
+    if (method !== 'GET') return json(405, { error: 'method_not_allowed' });
+    const questions = demoQuestions(url.searchParams.get('subject'));
+    if (!questions.length) throw new HttpError(404, 'not_found');
+    return json(200, { questions: questions.map(publicQuestion) });
+  }
   const sql = injectedSql || getDatabase();
 
   if (path === '/api/tests/mock' && method === 'GET') {

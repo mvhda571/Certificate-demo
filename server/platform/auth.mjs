@@ -1,11 +1,13 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { verifyGoogleIdToken } from '../tutor/identity.mjs';
-import { accessState } from './access.mjs';
+import { accessState, needsEmailCode } from './access.mjs';
 import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
+import { confirmEmailCode, isEmailCodeSkipped, RESEND_SECONDS, sendEmailCode } from './emailVerify.mjs';
+import { emailEnabled } from './mailer.mjs';
 import { consumeResetCode, sendResetCode } from './passwordReset.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
 import { applyReferralCode, applySignupReferral, referrerByCode } from './referral.mjs';
@@ -78,6 +80,7 @@ function userView(row) {
     streak: Number(row.streak) || 0,
     lastStudyDate,
     onboarded: row.onboarding_completed,
+    emailCodeRequired: needsEmailCode(row),
     authProvider: row.google_subject ? 'google' : 'local',
   };
 }
@@ -107,9 +110,9 @@ function digest(value) {
   return createHash('sha256').update(value).digest('hex');
 }
 
-async function enforceRateLimit(sql, request, route, email = '') {
+async function enforceRateLimit(sql, request, route, email = '', ipLimit = 20) {
   const ipKey = `auth:${route}:ip:${digest(getClientIp(request))}`;
-  const checks = [[ipKey, 20]];
+  const checks = [[ipKey, ipLimit]];
   if (email) checks.push([`auth:${route}:email:${digest(email)}`, 8]);
 
   for (const [bucketKey, limit] of checks) {
@@ -247,6 +250,7 @@ async function updateProfile(sql, user, body) {
     if (result === 'not_allowed') throw new HttpError(409, 'referral_not_allowed');
   }
   const onboardingUpdate = Object.hasOwn(body, 'prepReason') || Object.hasOwn(body, 'targetGrade');
+  if (onboardingUpdate && needsEmailCode(user) && !(await isEmailCodeSkipped(sql, user.id))) throw new HttpError(403, 'email_not_verified');
   const [row] = await sql`
     UPDATE app_users
     SET display_name = ${update.displayName ?? user.display_name},
@@ -458,7 +462,28 @@ async function changePassword(request, sql) {
   return json(200, { ok: true });
 }
 
-// { email } — ulangan Telegram'ga kod yuboradi; { email, code, newPassword } — parolni almashtiradi.
+// {} — emailga kod yuboradi; { code } — tasdiqlaydi. Sinf bitta Wi-Fi'dan kirishi mumkin, shuning uchun IP limiti kengroq.
+async function verifyEmail(request, sql) {
+  requireSameOrigin(request);
+  const user = await findSessionUser(sql, request);
+  if (!user) throw new HttpError(401, 'unauthenticated');
+  const body = await readJson(request);
+  if (!needsEmailCode(user)) return json(200, { user: userView(user) });
+  if (body.code === undefined) {
+    await enforceRateLimit(sql, request, 'verify-send', user.email, 200);
+    const status = await sendEmailCode(sql, user, body.lang);
+    if (status === 'invalid') throw new HttpError(400, 'invalid_email');
+    return json(200, { ok: true, skipped: status === 'skipped', resendSeconds: RESEND_SECONDS });
+  }
+  const code = String(body.code).replace(/\s/g, '');
+  if (!/^\d{6}$/.test(code)) throw new HttpError(400, 'invalid_code');
+  await enforceRateLimit(sql, request, 'verify-confirm', user.email, 200);
+  const verified = await confirmEmailCode(sql, user.id, code);
+  if (!verified) throw new HttpError(400, 'invalid_code');
+  return json(200, { user: userView(verified) });
+}
+
+// { email } — ulangan Telegram'ga (va email xizmati yoqilgan bo'lsa, emailga) kod yuboradi; { email, code, newPassword } — parolni almashtiradi.
 // Birinchi javob doim bir xil: bu email ro'yxatda bormi, yo'qmi — aytilmaydi.
 async function resetPassword(request, sql) {
   requireSameOrigin(request);
@@ -467,8 +492,8 @@ async function resetPassword(request, sql) {
   if (!EMAIL_PATTERN.test(email) || email.length > 254) throw new HttpError(400, 'invalid_email');
   if (body.code === undefined) {
     await enforceRateLimit(sql, request, 'reset-send', email);
-    await sendResetCode(sql, email).catch((error) => console.error('[auth] reset code failed:', redactDatabaseUrlFromMessage(error?.message || error)));
-    return json(200, { ok: true });
+    await sendResetCode(sql, email, body.lang).catch((error) => console.error('[auth] reset code failed:', redactDatabaseUrlFromMessage(error?.message || error)));
+    return json(200, { ok: true, email: emailEnabled() });
   }
   const code = String(body.code).replace(/\s/g, '');
   const newPassword = String(body.newPassword || '');
@@ -572,6 +597,7 @@ async function handle(request, context) {
     '/api/auth/profile': 'GET, PATCH',
     '/api/auth/password': 'PATCH',
     '/api/auth/reset': 'POST',
+    '/api/auth/verify': 'POST',
     '/api/auth/avatar': 'PUT, DELETE',
     '/api/avatar': 'GET',
     '/api/auth/profile/live': 'POST',
@@ -612,6 +638,7 @@ async function handle(request, context) {
     const updated = await updateProfile(sql, user, await readJson(request));
     return json(200, { user: userView(updated) });
   }
+  if (path === '/api/auth/verify') return verifyEmail(request, sql);
   if (path === '/api/auth/reset') return resetPassword(request, sql);
   if (path === '/api/auth/password' && method === 'PATCH') return changePassword(request, sql);
   if (path === '/api/auth/avatar' || path === '/api/avatar') {

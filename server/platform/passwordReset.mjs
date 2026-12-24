@@ -1,7 +1,8 @@
-// Parolni tiklash: email xizmati yo'q, shuning uchun 6 xonali bir martalik kod akkauntga ulangan Telegram chatiga boradi.
+// Parolni tiklash: 6 xonali bir martalik kod akkauntga ulangan Telegram chatiga va (email xizmati yoqilgan bo'lsa) emailga boradi.
 // Akkaunt bor-yo'qligi javobda aytilmaydi. Bazada faqat kodning hash'i turadi.
 import { createHash, randomInt } from 'node:crypto';
 import { notifyUser } from '../telegram/notify.mjs';
+import { emailEnabled, sendCodeEmail } from './mailer.mjs';
 import { t } from '../telegram/texts.mjs';
 
 export const RESET_TTL_MINUTES = 10;
@@ -21,20 +22,25 @@ function ensureTable(sql) {
   return tableReady;
 }
 
-export async function sendResetCode(sql, email) {
+export async function sendResetCode(sql, email, lang) {
   await ensureTable(sql);
   const [user] = await sql`
-    SELECT u.id FROM app_users u JOIN telegram_accounts ta ON ta.user_id = u.id
-    WHERE u.email = ${email} AND u.status = 'active' AND NOT ta.blocked
+    SELECT u.id, (ta.user_id IS NOT NULL) AS linked
+    FROM app_users u LEFT JOIN telegram_accounts ta ON ta.user_id = u.id AND NOT ta.blocked
+    WHERE u.email = ${email} AND u.status = 'active'
   `;
-  if (!user) return false;
+  if (!user || (!user.linked && !emailEnabled())) return false;
   const code = String(randomInt(0, 1_000_000)).padStart(6, '0');
   await sql`
     INSERT INTO app_password_resets (user_id, code_hash, attempts, expires_at)
     VALUES (${user.id}, ${hashCode(user.id, code)}, 0, now() + (${RESET_TTL_MINUTES} * interval '1 minute'))
     ON CONFLICT (user_id) DO UPDATE SET code_hash = EXCLUDED.code_hash, attempts = 0, expires_at = EXCLUDED.expires_at
   `;
-  return notifyUser(sql, user.id, (lang) => ({ text: t(lang, 'passwordResetCode', { code, minutes: RESET_TTL_MINUTES }) }));
+  const results = await Promise.all([
+    user.linked && notifyUser(sql, user.id, (chatLang) => ({ text: t(chatLang, 'passwordResetCode', { code, minutes: RESET_TTL_MINUTES }) })),
+    emailEnabled() && sendCodeEmail({ to: email, code, minutes: RESET_TTL_MINUTES, lang }).then((status) => status === 'sent'),
+  ]);
+  return results.some(Boolean);
 }
 
 // Kod to'g'ri bo'lsa foydalanuvchi id'si va kod bir martada sarflanadi; aks holda null.

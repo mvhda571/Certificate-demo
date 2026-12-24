@@ -11,7 +11,7 @@ function fakeDb({ linked = true } = {}) {
   const sql = async (strings, ...values) => {
     const text = strings.join('?');
     if (text.includes('CREATE TABLE')) return [];
-    if (text.includes('SELECT u.id')) return linked && values[0] === 'a@b.uz' ? [{ id: 'u1' }] : [];
+    if (text.includes('SELECT u.id')) return values[0] === 'a@b.uz' ? [{ id: 'u1', linked }] : [];
     if (text.includes('SELECT chat_id')) return [{ chat_id: 7, language: 'uz' }];
     if (text.includes('INSERT INTO app_password_resets')) { state.row = { hash: values[1], attempts: 0 }; return []; }
     if (text.includes('UPDATE app_password_resets')) return state.row && values[0] === 'a@b.uz' && state.row.attempts < values[1] ? (state.row.attempts += 1, [{ user_id: 'u1' }]) : [];

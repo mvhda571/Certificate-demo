@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
@@ -6,12 +6,17 @@ import { FiArrowLeft, FiArrowRight, FiBookOpen, FiCheckCircle, FiCpu, FiEye, FiE
 import { useUserStore } from '../store/useUserStore'
 import { useThemeStore } from '../store/themeStore'
 import { useGoogleAuth } from '../hooks/useGoogleAuth'
+import { fetchJson } from '../utils/fetchJson'
 import { registerAccount, saveOnboarding, verifyAccount } from '../utils/localAccounts'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { OnboardingSteps } from './OnboardingSteps'
 import { ResetPassword } from './ResetPassword'
+import { VerifyEmail } from './VerifyEmail'
 import { LandingPage } from './LandingPage'
+
+// Formulalar kutubxonasi (KaTeX) faqat sinov savollari ochilganda yuklanadi.
+const DemoTest = lazy(() => import('./DemoTest').then((module) => ({ default: module.DemoTest })))
 
 const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '' }
 const fade = { initial: { opacity: 0, y: 12 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: -12 }, transition: { duration: 0.22 } }
@@ -145,7 +150,7 @@ export function AuthGate({ initialAccount = null }) {
   const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
   const authError = useUserStore((state) => state.authError)
   // Sessiyasi bor, lekin onboarding'ni tugatmagan foydalanuvchi (masalan, Google bilan kirgan) to'g'ridan-to'g'ri savollarga qaytadi.
-  const [stage, setStage] = useState(initialAccount ? 'onboarding' : 'landing')
+  const [stage, setStage] = useState(initialAccount ? (initialAccount.emailCodeRequired ? 'verify' : 'onboarding') : 'landing')
   const [authMode, setAuthMode] = useState('register')
   const [resetEmail, setResetEmail] = useState(null)
   const [account, setAccount] = useState(initialAccount)
@@ -158,7 +163,7 @@ export function AuthGate({ initialAccount = null }) {
     setCredential(googleCredential)
     const skipOnboarding = signedInAccount.onboarded || signedInAccount.role === 'admin'
     setReturning(signedInAccount.onboarded)
-    setStage(skipOnboarding ? 'welcome' : 'onboarding')
+    setStage(skipOnboarding ? 'welcome' : signedInAccount.emailCodeRequired ? 'verify' : 'onboarding')
   }
 
   const handleOnboarded = async (answers) => {
@@ -176,7 +181,13 @@ export function AuthGate({ initialAccount = null }) {
   }
 
   const openAuth = (mode) => { setAuthMode(mode); setStage('auth') }
-  if (stage === 'landing') return <LandingPage onStart={() => openAuth('register')} onLogin={() => openAuth('login')}/>
+  const changeEmail = async () => {
+    await fetchJson('/api/auth/logout', { method: 'POST' }).catch(() => {})
+    setAccount(null)
+    openAuth('register')
+  }
+  if (stage === 'demo') return <Suspense fallback={<p className="grid min-h-screen place-items-center text-sm text-slate-500">{t('demo.loading')}</p>}><DemoTest onStart={() => openAuth('register')} onBack={() => setStage('landing')}/></Suspense>
+  if (stage === 'landing') return <LandingPage onDemo={() => setStage('demo')} onStart={() => openAuth('register')} onLogin={() => openAuth('login')}/>
 
   return <div className="fixed inset-0 z-[100] flex min-h-screen flex-col overflow-y-auto bg-slate-100 transition-colors dark:bg-slate-950">
     <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,.18),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,.15),transparent_38%)]"/>
@@ -189,6 +200,7 @@ export function AuthGate({ initialAccount = null }) {
             <button type="button" onClick={() => { setResetEmail(null); setStage('landing') }} className="inline-flex w-fit items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-white/70 dark:text-slate-300 dark:hover:bg-slate-800"><FiArrowLeft/> {t('landing.back')}</button>
             {resetEmail === null ? <AuthForm key={authMode} initialMode={authMode} onSignedIn={handleSignedIn} onForgot={setResetEmail}/> : <ResetPassword initialEmail={resetEmail} onBack={() => { setAuthMode('login'); setResetEmail(null) }}/>}
           </div>}
+          {stage === 'verify' && <VerifyEmail email={account.email} onVerified={(verified) => { setAccount(verified); setStage('onboarding') }} onSkipped={() => setStage('onboarding')} onChangeEmail={changeEmail}/>}
           {stage === 'onboarding' && <OnboardingSteps name={account.firstName} onComplete={handleOnboarded}/>}
           {stage === 'welcome' && <Welcome account={account} returning={returning} onStart={enterApp}/>}
         </motion.div>
