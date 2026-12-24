@@ -47,6 +47,8 @@ const SubscriptionPage = lazyPage(() => import('./pages/SubscriptionPage'), 'Sub
 const ChemistryLabPage = lazyPage(() => import('./pages/ChemistryLabPage'), 'ChemistryLabPage')
 const ChemistryLabListPage = lazyPage(() => import('./pages/ChemistryLabListPage'), 'ChemistryLabListPage')
 const ChemistrySubjectPage = lazyPage(() => import('./pages/ChemistrySubjectPage'), 'ChemistrySubjectPage')
+const PhysicsLabListPage = lazyPage(() => import('./pages/PhysicsLabListPage'), 'PhysicsLabListPage')
+const PhysicsLabPage = lazyPage(() => import('./pages/PhysicsLabPage'), 'PhysicsLabPage')
 const BiologyLabListPage = lazyPage(() => import('./pages/BiologyLabListPage'), 'BiologyLabListPage')
 const BiologyLabPage = lazyPage(() => import('./pages/BiologyLabPage'), 'BiologyLabPage')
 
@@ -157,6 +159,8 @@ function App() {
                   <Route path="/subjects/fizika/grade/:gradeId" element={<PhysicsGradePage />} />
                   <Route path="/subjects/biologiya" element={<BiologyGradesPage />} />
                   <Route path="/subjects/biologiya/grade/:gradeId" element={<BiologyGradePage />} />
+                  <Route path="/subjects/fizika/laboratoriya" element={<PhysicsLabListPage />} />
+                  <Route path="/subjects/fizika/laboratoriya/:topicId" element={<PhysicsLabPage />} />
                   <Route path="/subjects/biologiya/laboratoriya" element={<BiologyLabListPage />} />
                   <Route path="/subjects/biologiya/laboratoriya/:topicId" element={<BiologyLabPage />} />
                   <Route path="/subjects/ona-tili-adabiyot" element={<LanguageLiteratureGradesPage />} />
