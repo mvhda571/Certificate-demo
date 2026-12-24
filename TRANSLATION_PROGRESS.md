@@ -8,7 +8,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | --- | --- | --- |
 | adabiyot-10 | tayyor | tayyor |
 | adabiyot-11 | tayyor | tayyor |
-| adabiyot-5 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
+| adabiyot-5 | tayyor | tayyor |
 | adabiyot-6 | tayyor | tayyor |
 | adabiyot-7 | tayyor | tayyor |
 | adabiyot-8 | tayyor | tayyor |
@@ -88,3 +88,6 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **adabiyot-9**, 15-mavzu: Shekspirning o'g'li «Hamlet» deb yozilgan; tarixiy ismi — Hamnet (egizagi Judit).
 - adabiyot-7, 27-mavzu kartasi: “Abdulla Qahhor qanday ustoz?” — javobi “Oz so‘zda ko‘p ma’no…”, ehtimol “usta” bo‘lishi kerak. Tarjimada “mahoratli usta” ma’nosi berildi, asl matnga tegilmadi.
 - adabiyot-7, oraliq imtihon 1-mavzu: to‘g‘ri variant «Bo‘l!», konspekt va izohda esa «Yaral!» («Kun!»). Tarjimada variant o‘zicha qoldirildi.
+- adabiyot-5, 4-mavzu: «Al-jome’ as-sahih»da 7397 hadis deyilgan, adabiyot-9 da esa 7275 — ikki darslik konspektida son har xil.
+- adabiyot-5, 14-mavzu: durroj «qirg‘ovul, kaptarning bir turi» deb izohlangan — ikkisi boshqa-boshqa qush.
+- adabiyot-5, 12-mavzu: Mirtemirning familiyasi «Tursunov», tug‘ilgan qishlog‘i «Iqon»; adabiyot-8 da «Tursunmat o‘g‘li», «Eski Iqon».

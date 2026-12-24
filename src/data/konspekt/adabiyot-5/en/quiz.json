@@ -1,0 +1,112 @@
+{"topics": {
+ "1": [
+  {"q":"What is the main tool of literature?","o":["Colour and paint","The artistic word","Melody and tune","Movement and gesture"],"a":1,"e":"Literature expresses a person’s dreams, hopes and yearnings by means of the artistic word."},
+  {"q":"In which line are only genres of prose (epic) given?","o":["Poem, fable, ghazal","Comedy, tragedy, drama","Fairy tale, short story, novella, novel","Interlude, rubai, dastan"],"a":2,"e":"The genres of prose: fairy tale, short story, essay, novella, novel."},
+  {"q":"What is the creator of a dramatic work called?","o":["Poet","Prose writer","Dramatist","Bakhshi"],"a":2,"e":"Poetry — poet, prose — writer (prose writer), drama — dramatist."}
+ ],
+ "2": [
+  {"q":"What does the word “maqol” mean in Arabic?","o":["Wisdom","Word","Conclusion","Lesson"],"a":1,"e":"“Maqol” is Arabic for “word”; a proverb is also called “the word of the fathers”."},
+  {"q":"What is the main feature that distinguishes a proverb from a riddle?","o":["Having rhyme","Being short","Giving a conclusion, a judgement","Being folk art"],"a":2,"e":"A riddle also has rhyme but no conclusion — it has mystery; a proverb gives a judgement."},
+  {"q":"Who is the author of “Zarbulmasal”, in which more than 400 proverbs are quoted?","o":["Muqimiy","Gulxaniy","Avloniy","Navoi"],"a":1,"e":"In Gulxaniy’s “Zarbulmasal” more than 400 proverbs are quoted in the voices of Yapaloqqush and Boyo‘g‘li."}
+ ],
+ "3": [
+  {"q":"What is the riddle called in classical literature?","o":["Chiston","Rubai","Fable","Qit’a"],"a":0,"e":"The chiston (Persian for riddle) is a small lyric genre of classical literature in the form of question and answer."},
+  {"q":"To which type by structure does the riddle “Bir daraxtda o‘n ikki shox...” (“On one tree twelve branches...”) belong?","o":["About one object","About many objects","Modern","A prose chiston"],"a":1,"e":"The answer is the year, months and days: it is about several objects."},
+  {"q":"What is the answer to the riddle “Shahari bor, odami yo‘q, daryosi bor, suvi yo‘q” (“It has cities but no people, rivers but no water”)?","o":["A picture","A map","A book","A dream"],"a":1,"e":"A map has cities and rivers but neither people nor water."}
+ ],
+ "4": [
+  {"q":"How many hadiths are included in “Al-Jami’ as-Sahih”?","o":["600 thousand","7397","1000","16 thousand"],"a":1,"e":"Over 16 years Imam al-Bukhari selected 7397 out of 600 thousand hadiths."},
+  {"q":"What is the “document” of a hadith — who said it, when and in what circumstances — called?","o":["Matn","Sanad","Raviy","Sunna"],"a":1,"e":"The structure of a hadith: sanad (document) + matn (content)."},
+  {"q":"Where did Imam al-Bukhari die?","o":["In Bukhara","In Mecca","In the village of Khartang near Samarkand","In Baghdad"],"a":2,"e":"He died on 31 August 870 in the village of Khartang (Payariq district)."}
+ ],
+ "5": [
+  {"q":"What does the expression “Aesopian language” mean?","o":["The ancient Greek language","Expressing a thought allegorically and ironically","The dialect of slaves","Speech in verse"],"a":1,"e":"Aesopian language is a way of expressing a thought not directly but allegorically and ironically."},
+  {"q":"Which is the idea of the fable “The Deer and the Vineyard”?","o":["Cut your coat according to your cloth","Repay good with good","Do not hurry when choosing a friend","Trickery ruins the trickster"],"a":1,"e":"The deer eats the leaves of the vineyard that hid it and is punished — “Qilmish — qidirmish” (“As you sow, so shall you reap”)."},
+  {"q":"In which answer are Aesop’s followers correctly given?","o":["Goethe and Voltaire","La Fontaine and Krylov","Homer and Dante","Pushkin and Lermontov"],"a":1,"e":"Aesop’s tradition was continued by the Frenchman J. La Fontaine and the Russian I. Krylov."}
+ ],
+ "6": [
+  {"q":"What is a fairy tale called in Bukhara?","o":["Varsaki","Cho‘pchak","Ushuk","Matal"],"a":2,"e":"Ushuk — Bukhara, varsaki — Khorezm, cho‘pchak — Tashkent, matal — Surxondaryo, Samarkand, Fergana."},
+  {"q":"What do the heroes say about the meat at the feast?","o":["The meat is poisoned","It is the meat of a lamb suckled by a dog","It is venison from the hunt","It is stale meat"],"a":1,"e":"The heroes guess that the meat is of a lamb suckled by a dog, and this proves true."},
+  {"q":"Who got the youngest hero thrown into the dungeon?","o":["The padishah’s daughter","The envious vizier","The gardener","His eldest brother"],"a":1,"e":"The youngest hero saves the padishah from a snake, but the padishah heeds the envious vizier and throws him into the dungeon."}
+ ],
+ "7": [
+  {"q":"What genre is “Oygul and Baxtiyor”?","o":["A novel","A fairy-tale dastan","A historical drama","A novella"],"a":1,"e":"Hamid Olimjon wrote the fairy-tale dastan in 1937 on the basis of a folk tale."},
+  {"q":"Who put Oygul in a chest and set it afloat on the river?","o":["Darxon","Baxtiyor","The palace slave Tarlon","The padishah of Jurjon"],"a":2,"e":"To save Oygul, the palace slave Tarlon puts her in a chest and sets it afloat on the river."},
+  {"q":"What does the poet express through the words “xirs” and “hirs”?","o":["Baxtiyor’s strength","The khan’s lust, by comparing him to a beast","Oygul’s beauty","A picture of nature"],"a":1,"e":"Xirs — bear, hirs — lust: the cruel khan is compared to a wild beast."}
+ ],
+ "8": [
+  {"q":"Who are the heroes of the tales of the Brothers Grimm?","o":["Kings and princes","Ordinary people: the poor, shepherds, soldiers","Only animals","Legendary strongmen"],"a":1,"e":"In the Grimms’ tales the heroes are mostly ordinary people."},
+  {"q":"What does Hans squeeze in the contest of squeezing water out of a stone?","o":["A stone","A cheese","A little bird","Bread"],"a":1,"e":"Instead of a stone Hans squeezes a cheese and gets water out of it."},
+  {"q":"How does “The Brave Little Tailor” differ from other tales?","o":["The hero becomes a padishah","The hero goes on living by quiet, honest work","The hero dies","The tale ends with magic things"],"a":1,"e":"Hans does not take the throne; he remains an ordinary craftsman and goes on tailoring."}
+ ],
+ "9": [
+  {"q":"About whose childhood is the novella “Light in the Darkness”?","o":["Babur’s","Alisher Navoi’s","Ulugh Beg’s","Husayn Boyqaro’s"],"a":1,"e":"Mirkarim Osim’s novella was written on the eve of the 525th anniversary of Navoi’s birth."},
+  {"q":"Whom does Alisher meet in the village of Taft?","o":["Mavlono Lutfiy","Sharafiddin Ali Yazdiy","Qosim Anvor","Shohrux"],"a":1,"e":"6-year-old Alisher talks boldly with Sharafiddin Ali Yazdiy, author of “Zafarnoma”, and receives his blessing."},
+  {"q":"Who is the “light” in the title of the novella?","o":["Shohrux","The young Alisher","Sharafiddin Ali Yazdiy","Husayn"],"a":1,"e":"The darkness is war and struggles for the throne, the light is Navoi, who shone in that age."}
+ ],
+ "10": [
+  {"q":"Who led the children who completely smashed the lamp?","o":["Ahmad","Qosim the lame","Tursunqul aka","Muso"],"a":1,"e":"The lamp is completely smashed under the leadership of the nasty Qosim the lame."},
+  {"q":"Why did the children stop breaking the lamp?","o":["The old lamplighter beat them","Their parents punished them","Because of the old man’s gentle words and realising that old people need the light","The lamp was taken away"],"a":2,"e":"The old lamplighter hits no one and speaks with kindness — the children come to their senses."},
+  {"q":"In which line are Oybek’s novels given?","o":["“Sacred Blood”, “Navoi”, “The Sun Will Not Darken”","“Between Two Doors”, “Navoi”, “Childhood”","“Days Gone By”, “The Scorpion from the Altar”","“Where There Is Light There Is Shadow”, “Sacred Blood”"],"a":0,"e":"Oybek’s novels: “Sacred Blood” (1940), “Navoi” (1944), “The Sun Will Not Darken” (1958)."}
+ ],
+ "11": [
+  {"q":"From which work is the excerpt “A Child’s Heart Is a Padishah” taken?","o":["“The Old Lamplighter”","“Childhood”","“Navoi”","“The Affairs of the World”"],"a":1,"e":"This excerpt is from Oybek’s novella “Childhood” about his own childhood."},
+  {"q":"What does the expression “A child’s heart is gold” mean?","o":["A child needs gold","A child’s soul is pure and precious","A handalak is expensive","A child is capricious"],"a":1,"e":"The grandfather holds a child’s soul to be as precious as gold."},
+  {"q":"What does Muso ask his grandfather for?","o":["A melon","A handalak","A toy","Bread"],"a":1,"e":"Seeing his friend A’zam’s handalak, Muso says, “Buva, handalak...” (“Grandad, a handalak...”)"}
+ ],
+ "12": [
+  {"q":"What is Mirtemir’s first poem called?","o":["“In the Embrace of the Rays”","“The Voice of My Tanbur”","“The Cloud”","“Dawn”"],"a":1,"e":"“The Voice of My Tanbur” was written in 1926, when the poet was 16; his first collection is “In the Embrace of the Rays” (1928)."},
+  {"q":"What is original about the poem “Dew”?","o":["It is in the form of a rubai","The word “shudring” (“dew”) does not occur in a single line","It is a prose poem","It contains only questions"],"a":1,"e":"Dew is depicted only through similes — the word itself is not used."},
+  {"q":"Which Kyrgyz epic did Mirtemir translate?","o":["“Alpomish”","“Manas”","“Forty Girls”","“Go‘ro‘g‘li”"],"a":1,"e":"“Manas” is the Kyrgyz epic; “Forty Girls” is a Karakalpak dastan."}
+ ],
+ "13": [
+  {"q":"What unites the stories in the novella “The Affairs of the World”?","o":["One city","The image of the Mother","The theme of war","One event"],"a":1,"e":"The stories, each with its own plot, are united by the image of the Mother — Hakima aya."},
+  {"q":"In what is the mother’s selflessness seen in “Patterned Socks”?","o":["She spends her pension on presents","On a snowy night, barefoot in galoshes, she runs with her son to Hoji buvi","She sings a lullaby","She has an inscription put on a gravestone"],"a":1,"e":"To save her son the mother lets her feet be frostbitten and suffers pain all her life."},
+  {"q":"Who thought highly of O‘tkir Hoshimov’s novella “The Air of the Steppe” and wrote him a letter?","o":["Oybek","Abdulla Qahhor","Said Ahmad","G‘afur G‘ulom"],"a":1,"e":"Abdulla Qahhor thought highly of the young writer’s novella."}
+ ],
+ "14": [
+  {"q":"From which dastan is the story “The Lion and the Durroj”?","o":["“Lison ut-tayr”","“Hayrat ul-abror”","“Farhod va Shirin”","“Saddi Iskandariy”"],"a":1,"e":"The story is from the 10th maqolat of “Hayrat ul-abror”, the first dastan of the “Khamsa”."},
+  {"q":"Why did the durroj perish?","o":["The lion ate it","Because it made a habit of lying, the lion did not believe it even when it cried the truth","It froze in winter","It was protecting its young"],"a":1,"e":"When the durroj, which always cried false alarms, was caught in a snare, the lion thought it was lying again."},
+  {"q":"Which is Navoi’s Persian pen name and its meaning?","o":["Navoiy — melody","Foniy — transient","Lutfiy — delicate","Zullisonayn — bilingual"],"a":1,"e":"In Turkic “Navoiy” (navo — melody), in Persian “Foniy” (temporary, transient)."}
+ ],
+ "15": [
+  {"q":"What is a rubai?","o":["A poem of five lines","A quatrain in the poetry of the East","A prose story","A long dastan"],"a":1,"e":"The rubai is a quatrain written in a special metre of aruz."},
+  {"q":"Where did Babur die?","o":["In Kabul","In Andijan","In Agra","In Samarkand"],"a":2,"e":"Babur died on 26 December 1530 in Agra; by his will his remains were moved to Kabul."},
+  {"q":"What is the main theme of Babur’s rubais?","o":["Hunting and battle","Longing for the homeland, life in a foreign land","The seasons","Satire and laughter"],"a":1,"e":"Babur’s rubais sing of longing for the homeland, the torment of exile and the trials of life."}
+ ],
+ "16": [
+  {"q":"Who is the founder of the sayohatnoma genre in Uzbek literature?","o":["Furqat","Zavqiy","Muqimiy","Tajalliy"],"a":2,"e":"Muqimiy is the founder of the sayohatnoma genre; after him Zavqiy, Furqat and Tajalliy also wrote in it."},
+  {"q":"In which answer is the structure of a sayohatnoma correct?","o":["Exposition — climax — denouement","Introduction — travel memories — conclusion","Question — answer","Dedication — refrain"],"a":1,"e":"A sayohatnoma: 1) introduction (the reason for the journey), 2) travel memories, 3) conclusion."},
+  {"q":"What was Muqimiy’s main profession?","o":["Baking","Calligraphy","Farming","Trade"],"a":1,"e":"Muqimiy was born into a baker’s family, but his main profession was calligraphy."}
+ ],
+ "17": [
+  {"q":"Which is the conclusion of the story “The Slave Who Had Never Seen a River”?","o":["A craft is a flowing spring","The value of well-being is known to those who have seen misfortune","A snake is better than a foolish child","Peace is better than battle"],"a":1,"e":"The slave who was thrown into the water and pulled out came to value the calm on the ship."},
+  {"q":"About what kind of person is the line “Tovus oyog‘idan boshqasin ko‘rmas” (“Sees nothing of the peacock but its feet”)?","o":["A generous person","A fault-finder who sees only faults","A hard-working person","A traveller"],"a":1,"e":"A fault-finder sees not the beauty of the peacock but only its ugly feet."},
+  {"q":"When were Saadi’s “Bustan” and “Gulistan” written?","o":["1189 and 1292","1257 and 1258","1441 and 1501","1209 and 1210"],"a":1,"e":"“Bustan” was written in 1257, “Gulistan” in 1258."}
+ ],
+ "18": [
+  {"q":"How is the hadith “Hubbul-vatani minal-imoni” translated?","o":["Knowledge is part of faith","Love of the homeland is part of faith","Upbringing is life","Friendship is part of faith"],"a":1,"e":"Avloniy quotes this hadith in the article “Loving the Homeland”."},
+  {"q":"Which newspaper did Avloniy print in his own house in 1907?","o":["“Taraqqiy”","“Xurshid”","“Shuhrat”","“Turon”"],"a":2,"e":"The newspaper “Shuhrat” came out on 4 December 1907; “Turon” is the name of a society and theatre."},
+  {"q":"What is the tiger said to have whispered in the ear in the story “The False Friend”?","o":["Climb the tree","Do not travel with a coward who abandons you in time of trouble","Do not fear the tiger","Save your friend"],"a":1,"e":"The story calls on us to beware of a cowardly friend."}
+ ],
+ "19": [
+  {"q":"To whom is the dastan “The Call” dedicated?","o":["To the poet’s mother","To the poet’s father","To his teacher","To his uncle"],"a":1,"e":"“Yurak qonim bilan bitgan dostonim Sizga bag‘ishladim, Otajon!” (“The dastan written with my heart’s blood I have dedicated to you, dear Father!”)"},
+  {"q":"About which event is the dastan “The Call”?","o":["The invasion of Genghis","The Second World War","The wars of the Kokand Khanate","The cotton harvest"],"a":1,"e":"The dastan is about the calamities of the Second World War and is partly autobiographical."},
+  {"q":"Which work by Goethe did Erkin Vohidov translate?","o":["“The Divine Comedy”","“Faust”","“Manas”","“Eugene Onegin”"],"a":1,"e":"“Faust” was translated by Erkin Vohidov, “The Divine Comedy” by Abdulla Oripov."}
+ ],
+ "20": [
+  {"q":"When was the qasida “Uzbekistan” written?","o":["In 1941","In 1965","In 1968","In 1991"],"a":2,"e":"The qasida was written in 1968 — at a time when the slogan “The USSR is our only Homeland” held sway."},
+  {"q":"About whom is the line “Temur tig‘i yetmagan joyni Qalam bilan oldi ...” (“The places Temur’s sword did not reach ... took with the pen”)?","o":["Ulugh Beg","Beruni","Alisher Navoi","Babur"],"a":2,"e":"Navoi is exalted as the conqueror of the realm of the word."},
+  {"q":"With which scholar is the line “Kolumbda bor alamim manim” (“I have a grievance against Columbus”) connected?","o":["Ulugh Beg","Beruni","Ibn Sina","Al-Khwarizmi"],"a":1,"e":"Beruni foretold America ~500 years before Columbus."}
+ ],
+ "21": [
+  {"q":"Which poet was the first to call the homeland “Vatanjon”?","o":["Erkin Vohidov","Anvar Obidjon","Abdulla Oripov","Mirtemir"],"a":1,"e":"In Anvar Obidjon’s poem “Vatanjon” (2011) the homeland is addressed with such affection."},
+  {"q":"What is the main conclusion of the poem “Peaceful Days”?","o":["History consists only of wars","Every peaceful day of the land is an unparalleled historical event","Peace keeps itself","War is inevitable"],"a":1,"e":"The poet compares peace to fragile glass and calls on us to protect it."},
+  {"q":"Which of these is a work by Anvar Obidjon?","o":["“The Terrible Meshpolvon”","“Mitti yulduz”","“The Breath of Dawn”","“In the Embrace of the Rays”"],"a":0,"e":"“Mitti yulduz” is by A. Oripov, “The Breath of Dawn” by E. Vohidov, “In the Embrace of the Rays” by Mirtemir."}
+ ],
+ "22": [
+  {"q":"What does the word “Hellados” mean?","o":["The sea","Hellas — Greece","Friendship","The name of a ship"],"a":1,"e":"“Hellados” is Greek for Hellas, that is, Greece; this inscription was on Yanguli’s chest."},
+  {"q":"How did Yanguli win a moral victory over Jamol?","o":["He knocked him down","Knowing that Jamol’s mother was dead, he did not answer the insult","He broke his violin","He spoke ill of him to the children"],"a":1,"e":"Koka: “He has beaten you, Jamol!” — Yanguli showed nobility."},
+  {"q":"What is the homeland for Yanguli?","o":["Only Greece","Sukhumi, his friends — the homeland is in the heart","His father’s house","The ship “Poseidon”"],"a":1,"e":"“The homeland is deeper inside, right in the heart itself!”"}
+ ]
+}}
