@@ -54,7 +54,7 @@ export const SUBJECTS = {
   kimyo: { prefix: 'KIM', variants: 14, templates: withMore(templatesOf(kimyo), science.kimyo), weights: scienceWeights, section: ranges([[13, K.gen], [19, K.inorg], [29, K.org], [32, K.an], [35, K.match], [37, K.gen], [38, K.inorg], [40, K.org], [43, 'Yozma ish']]) },
   biologiya: { prefix: 'BIO', variants: 13, templates: withMore(templatesOf(biologiya), science.biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
   tarix: { prefix: 'TAR', variants: 13, templates: withMore(templatesOf(tarix), moreTarix), weights: historyWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
-  'ona-tili': { prefix: 'ONA', variants: 3, templates: withMoreAfter3(templatesOf(onaTili), moreOnaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
+  'ona-tili': { prefix: 'ONA', variants: 13, templates: withMoreAfter3(templatesOf(onaTili), moreOnaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
 };
 export const slotsOf = (subject) => Object.keys(SUBJECTS[subject].templates).map(Number).sort((a, b) => a - b);
 

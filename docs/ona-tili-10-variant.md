@@ -1,6 +1,6 @@
 # Ona tili va adabiyot: 10 ta yangi variant (4–13) — ish rejasi
 
-Branch: `feat/cert-10-variant`. Matematika (16), fizika (14), kimyo (14), biologiya (13), tarix (13) tayyor. Qolgani shu fan.
+Branch: `feat/cert-10-variant`. Matematika (16), fizika (14), kimyo (14), biologiya (13), tarix (13) tayyor. Ona tili ham tugadi: 13 variant (2026-12-24).
 
 ## Nima qilish kerak
 `scripts/cert/more-ona-tili.mjs` yarating (namuna: `more-tarix.mjs`), `blueprint.mjs` da `withMore(templatesOf(onaTili), moreOnaTili)` qilib ulang, `variants: 3` → `13`, `node scripts/build-cert.mjs ona-tili`, `npm test`.
