@@ -4,6 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import katex from 'katex';
 import { build, buildVariants, questionKey, slotsOf, SUBJECTS, verify } from '../scripts/cert/blueprint.mjs';
 import { AB, BOOK, EV } from '../scripts/cert/tarix.mjs';
+import { MORE_AB, PEOPLE } from '../scripts/cert/more-tarix.mjs';
 import { BOOKS, HERO } from '../scripts/cert/ona-tili.mjs';
 import { items as tarix1 } from '../scripts/cert/papers/tarix-1.mjs';
 import { items as onaTili1 } from '../scripts/cert/papers/ona-tili-1.mjs';
@@ -96,6 +97,11 @@ test('history dates and works, and literature pairs, are found in the lessons', 
   const paired = (texts, [a, b]) => assert.ok(texts.some((t) => t.includes(bare(a)) && words(b).some((w) => t.includes(w))), `${a} — ${b}`);
   Object.values(BOOK).flat().forEach((row) => paired(lines, row));
   const literature = read(/^adabiyot-/); [...HERO, ...BOOKS].forEach((row) => paired(literature, row));
+  // Yangi ochiq savollar: har ikki javob va savoldagi yil konspektda bitta mavzu ichida uchrashi shart.
+  const topics = read(/^(tarix|ozbekiston|jahon)-/); const lost = [];
+  for (const [n, rows] of Object.entries(MORE_AB)) for (const row of rows) for (const [ask, answers] of [[row[1], row[2]], [row[3], row[4]]]) { const years = [...`${row[0]} ${ask}`.matchAll(/\d{3,4}/g)].map((x) => x[0]); if (!topics.some((t) => answers.some((a) => t.includes(norm(a))) && (!years.length || years.some((y) => t.includes(y))))) lost.push(`${n}: ${row[0]} → ${answers[0]}`); }
+  for (const [name, text] of Object.values(PEOPLE).flat()) { const years = [...text.matchAll(/\d{3,4}/g)].map((x) => x[0]); if (!topics.some((t) => t.includes(norm(name)) && years.every((y) => t.includes(y)))) lost.push(`${name}: ${text}`); }
+  assert.deepEqual(lost, []);
   for (const row of Object.values(AB).flat()) for (const answers of [row[3], row[5]]) assert.ok(answers.some((a) => lines.some((l) => l.includes(norm(a)))), answers[0]);
 });
 

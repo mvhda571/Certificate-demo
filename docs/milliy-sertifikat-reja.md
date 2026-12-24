@@ -1,5 +1,7 @@
 # Milliy sertifikat: test tuzilmasi va mavzular
 
+Variantlar soni (2026-12-24): matematika 16, fizika 14, kimyo 14, biologiya 13, tarix 13, ona tili 3 (yana 10 tasi rejada). Quyidagi jadvallarda qo‘shimcha qoliplar (`more-science.mjs`, `more-tarix.mjs`) mavzulari to‘liq ko‘rsatilmagan.
+
 ## Matematika (tayyor)
 
 Manba: rasmiy spetsifikatsiya https://uzbmb.uz/upload/file/pdf/mtt/Matematika.pdf va rasmiy namunaviy test https://uzbmb.uz/upload/file/pdf/milliytest/matem.pdf (2026-12-24 da ko‘rilgan). 45 topshiriq, 150 daqiqa, jami 100 xom ball. Yakuniy ball Rasch modeli bilan hisoblanadi; yangiroq spetsifikatsiyada topshiriq ballari ko‘rsatilmagan, shuning uchun ballar taxminiy yo‘l-yo‘riq.
