@@ -20,7 +20,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | algebra-9 | tayyor | tayyor |
 | biologiya-10 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-11 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 |
-| biologiya-6 | 0/13 mavzu, test 0, karta 0, imtihon 0/2 | 0/13 mavzu, test 0, karta 0, imtihon 0/2 |
+| biologiya-6 | tayyor | tayyor |
 | biologiya-7 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-8 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-9 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 |
