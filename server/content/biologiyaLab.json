@@ -3395,7 +3395,7 @@
     {
       "id": "bakteriya",
       "grade": 10,
-      "gradeLabel": "9–11-sinf va universitet",
+      "gradeLabel": "9–11-sinf",
       "group": "Hujayra va molekulyar biologiya",
       "title": "Bakteriya va bakteriofag",
       "desc": "Prokariot hujayrani oching va virus o'z DNKsini qanday kiritishini ko'ring.",
@@ -3504,7 +3504,7 @@
     {
       "id": "membrana",
       "grade": 10,
-      "gradeLabel": "9–11-sinf va universitet",
+      "gradeLabel": "9–11-sinf",
       "group": "Hujayra va molekulyar biologiya",
       "title": "Hujayra membranasi: moddalar tashilishi",
       "desc": "Suyuq mozaika modeli: lipid qo'sh qavat, kanal, tashuvchi oqsil va natriy-kaliy nasosi.",
@@ -3623,7 +3623,7 @@
     {
       "id": "organoid",
       "grade": 10,
-      "gradeLabel": "9–11-sinf va universitet",
+      "gradeLabel": "9–11-sinf",
       "group": "Hujayra va molekulyar biologiya",
       "title": "Mitoxondriya va xloroplast",
       "desc": "Ikki energiya organoidini yonma-yon oching: fotosintez va hujayra nafasi bir-birini qanday to'ldiradi.",
@@ -3757,7 +3757,7 @@
     {
       "id": "mitoz",
       "grade": 10,
-      "gradeLabel": "9–11-sinf va universitet",
+      "gradeLabel": "9–11-sinf",
       "group": "Hujayra va molekulyar biologiya",
       "title": "Mitoz bosqichlari",
       "desc": "Xromosomalarning zichlashishi, tizilishi, ajralishi va hujayraning ikkiga bo'linishi.",
@@ -3857,7 +3857,7 @@
     {
       "id": "dnk",
       "grade": 10,
-      "gradeLabel": "9–11-sinf va universitet",
+      "gradeLabel": "9–11-sinf",
       "group": "Hujayra va molekulyar biologiya",
       "title": "DNK molekulasi",
       "desc": "Qo'sh spiralni aylantiring va replikatsiyada ochilishini ko'ring.",
@@ -3940,7 +3940,7 @@
     {
       "id": "oqsil",
       "grade": 10,
-      "gradeLabel": "9–11-sinf va universitet",
+      "gradeLabel": "9–11-sinf",
       "group": "Hujayra va molekulyar biologiya",
       "title": "Oqsil sintezi (translatsiya)",
       "desc": "Ribosoma iRNKni o'qib, aminokislotalardan zanjir yig'ishini kodonma-kodon kuzating.",
