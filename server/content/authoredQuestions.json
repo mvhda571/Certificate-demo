@@ -1,486 +1,219 @@
 {
- "questions": [
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-M1",
-   "grade": "7",
-   "topic": "Chiziqli tenglamalar",
-   "type": "matching",
-   "text": "Har bir tenglamani uning ildizi bilan moslang.",
-   "prompts": [
-    "2x + 5 = 11",
-    "3x − 7 = 8",
-    "x/4 = 2",
-    "5 − x = 9"
-   ],
-   "options": [
-    "8",
-    "−4",
-    "−3",
-    "5",
-    "2",
-    "3"
-   ],
-   "answer": [
-    5,
-    3,
-    0,
-    1
-   ],
-   "explanation": "2x = 6 → x = 3; 3x = 15 → x = 5; x = 2·4 = 8; −x = 4 → x = −4."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-M2",
-   "grade": "10",
-   "topic": "Logarifmlar",
-   "type": "matching",
-   "text": "Har bir ifodani uning qiymati bilan moslang.",
-   "prompts": [
-    "log₂32",
-    "log₃81",
-    "lg 0,001",
-    "log₅√5"
-   ],
-   "options": [
-    "5",
-    "3",
-    "−3",
-    "2",
-    "4",
-    "1/2"
-   ],
-   "answer": [
-    0,
-    4,
-    2,
-    5
-   ],
-   "explanation": "2⁵ = 32; 3⁴ = 81; 10⁻³ = 0,001; 5^(1/2) = √5."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-M3",
-   "grade": "8",
-   "topic": "Yuzalar",
-   "type": "matching",
-   "text": "Har bir shaklni uning yuzi bilan moslang.",
-   "prompts": [
-    "Tomoni 6 bo‘lgan kvadrat",
-    "Tomonlari 4 va 7 bo‘lgan to‘g‘ri to‘rtburchak",
-    "Asosi 10, balandligi 5 bo‘lgan uchburchak",
-    "Radiusi 3 bo‘lgan doira"
-   ],
-   "options": [
-    "28",
-    "25",
-    "36",
-    "50",
-    "9π",
-    "6π"
-   ],
-   "answer": [
-    2,
-    0,
-    1,
-    4
-   ],
-   "explanation": "6² = 36; 4·7 = 28; 10·5/2 = 25; π·3² = 9π."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-M4",
-   "grade": "9",
-   "topic": "Progressiyalar",
-   "type": "matching",
-   "text": "Har bir topshiriqni javobi bilan moslang.",
-   "prompts": [
-    "a₁ = 3, d = 4 arifmetik progressiyaning a₅ hadi",
-    "b₁ = 2, q = 3 geometrik progressiyaning b₄ hadi",
-    "1 + 2 + … + 10 yig‘indi",
-    "a₁ = 10, d = −3 arifmetik progressiyaning a₆ hadi"
-   ],
-   "options": [
-    "54",
-    "−8",
-    "55",
-    "19",
-    "−5",
-    "23"
-   ],
-   "answer": [
-    3,
-    0,
-    2,
-    4
-   ],
-   "explanation": "a₅ = 3 + 4·4 = 19; b₄ = 2·3³ = 54; 10·11/2 = 55; a₆ = 10 + 5·(−3) = −5."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-O1",
-   "grade": "8",
-   "topic": "Kvadrat tenglamalar",
-   "type": "open",
-   "text": "x² − 5x + 6 = 0 tenglamaning ildizlari x₁ < x₂.",
-   "parts": [
+  "questions": [
     {
-     "label": "a",
-     "text": "x₁ ni toping",
-     "answer": [
-      "2"
-     ]
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-M1",
+      "grade": "9",
+      "topic": "Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
+      "type": "matching",
+      "text": "Voqeani uning yili bilan moslang.",
+      "prompts": [
+        "Toshkentning bosib olinishi",
+        "Turkiston general-gubernatorligining tuzilishi",
+        "Buxoro amirligi ustidan protektorat o‘rnatilishi",
+        "Gandimiyon shartnomasi (Xiva)"
+      ],
+      "options": [
+        "1873",
+        "1868",
+        "1867",
+        "1865",
+        "1876",
+        "1898"
+      ],
+      "answer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "explanation": "Toshkent 1865-yil 17-iyunda taslim bo‘ldi; general-gubernatorlik 1867-yilda tuzildi; Buxoro 1868-yilda protektoratga aylandi; Gandimiyon shartnomasi 1873-yil 12-avgustda imzolandi.",
+      "source_url": "src/data/konspekt/ozbekiston-9/06-toshkentning-bosib-olinishi.md"
     },
     {
-     "label": "b",
-     "text": "x₂ ni toping",
-     "answer": [
-      "3"
-     ]
-    }
-   ],
-   "explanation": "x² − 5x + 6 = (x − 2)(x − 3), demak x₁ = 2, x₂ = 3."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-O2",
-   "grade": "9",
-   "topic": "Arifmetik progressiya",
-   "type": "open",
-   "text": "Arifmetik progressiyada a₃ = 7 va a₇ = 19.",
-   "parts": [
-    {
-     "label": "a",
-     "text": "Ayirmasi d ni toping",
-     "answer": [
-      "3"
-     ]
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-M2",
+      "grade": "9",
+      "topic": "Jadidchilik",
+      "type": "matching",
+      "text": "Shaxsni unga tegishli ta’rif bilan moslang.",
+      "prompts": [
+        "Ismoil G‘aspirali",
+        "Mahmudxo‘ja Behbudiy",
+        "Abdulla Avloniy"
+      ],
+      "options": [
+        "Jadidchilik harakatining asoschisi, 1884-yilda Boqchasaroyda birinchi jadid maktabini ochgan",
+        "Toshkent mudofaasida halok bo‘lgan Qo‘qon lashkarboshisi",
+        "«O‘rta Osiyo jadidlarining otasi»",
+        "«Turkiy Guliston yoxud axloq» asarining muallifi"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "G‘aspirali — harakat asoschisi; Behbudiy «O‘rta Osiyo jadidlarining otasi» deb atalgan; Avloniy «Turkiy Guliston yoxud axloq»ni yozgan. To‘rtinchi ta’rif Alimqulga tegishli.",
+      "source_url": "src/data/konspekt/ozbekiston-9/26-jadidchilik-harakati-namoyandalari-va-ularning-faoliyati.md"
     },
     {
-     "label": "b",
-     "text": "a₁₀ ni toping",
-     "answer": [
-      "28"
-     ]
-    }
-   ],
-   "explanation": "a₇ − a₃ = 4d = 12 → d = 3; a₁ = 7 − 2·3 = 1; a₁₀ = 1 + 9·3 = 28."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-O3",
-   "grade": "10",
-   "topic": "Trigonometriya",
-   "type": "open",
-   "text": "sin²15° + cos²15° + tg45° ifodaning qiymatini toping.",
-   "answer": [
-    "2"
-   ],
-   "explanation": "sin²α + cos²α = 1 va tg45° = 1, jami 2."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-O4",
-   "grade": "8",
-   "topic": "Pifagor teoremasi",
-   "type": "open",
-   "text": "Tomonlari 6 va 8 bo‘lgan to‘g‘ri to‘rtburchakning diagonalini toping.",
-   "answer": [
-    "10"
-   ],
-   "explanation": "d = √(6² + 8²) = √100 = 10."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-O5",
-   "grade": "10",
-   "topic": "Ko‘rsatkichli tenglamalar",
-   "type": "open",
-   "text": "2^(x+1) = 32 tenglamani yeching.",
-   "answer": [
-    "4"
-   ],
-   "explanation": "32 = 2⁵, demak x + 1 = 5, x = 4."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "matematika",
-   "source_url": null,
-   "source_note": "Original savol (platforma uchun yozilgan). Javob qo'lda va test/authored-questions.test.mjs da kod bilan ikki marta mustaqil tekshirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-MATH-O6",
-   "grade": "11",
-   "topic": "Kombinatorika",
-   "type": "open",
-   "text": "5 ta turli kitob javonga bir qatorga teriladi.",
-   "parts": [
-    {
-     "label": "a",
-     "text": "Jami necha usulda terish mumkin?",
-     "answer": [
-      "120"
-     ]
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-M3",
+      "grade": "7–9",
+      "topic": "Xalq qo‘zg‘olonlari",
+      "type": "matching",
+      "text": "Qo‘zg‘olonni uning rahbari bilan moslang.",
+      "prompts": [
+        "585–586-yillardagi Buxoro qo‘zg‘oloni",
+        "«Oq kiyimlilar» qo‘zg‘oloni (769–783)",
+        "1875-yilgi Qo‘qon qo‘zg‘oloni",
+        "1898-yilgi Andijon qo‘zg‘oloni"
+      ],
+      "options": [
+        "Po‘latxon (Mulla Is’hoq)",
+        "Abruy",
+        "Muqanna",
+        "Dukchi eshon (Muhammad Ali)",
+        "Alimqul"
+      ],
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "explanation": "Abruy — 585–586-yillar, Buxoro; Muqanna — «Oq kiyimlilar»; Po‘latxon — 1875-yil Qo‘qon; Dukchi eshon — 1898-yil Andijon.",
+      "source_url": "src/data/konspekt/ozbekiston-9/18-andijon-qozgoloni.md"
     },
     {
-     "label": "b",
-     "text": "Ma’lum 2 ta kitob yonma-yon turadigan usullar soni nechta?",
-     "answer": [
-      "48"
-     ]
-    }
-   ],
-   "explanation": "a) 5! = 120. b) Ikki kitobni bitta blok deb olamiz: 4!·2! = 48."
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-M1",
-   "grade": "9",
-   "topic": "Rossiya imperiyasining O‘rta Osiyoni bosib olishi",
-   "type": "matching",
-   "text": "Voqeani uning yili bilan moslang.",
-   "prompts": [
-    "Toshkentning bosib olinishi",
-    "Turkiston general-gubernatorligining tuzilishi",
-    "Buxoro amirligi ustidan protektorat o‘rnatilishi",
-    "Gandimiyon shartnomasi (Xiva)"
-   ],
-   "options": [
-    "1873",
-    "1868",
-    "1867",
-    "1865",
-    "1876",
-    "1898"
-   ],
-   "answer": [
-    3,
-    2,
-    1,
-    0
-   ],
-   "explanation": "Toshkent 1865-yil 17-iyunda taslim bo‘ldi; general-gubernatorlik 1867-yilda tuzildi; Buxoro 1868-yilda protektoratga aylandi; Gandimiyon shartnomasi 1873-yil 12-avgustda imzolandi.",
-   "source_url": "src/data/konspekt/ozbekiston-9/06-toshkentning-bosib-olinishi.md"
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-M2",
-   "grade": "9",
-   "topic": "Jadidchilik",
-   "type": "matching",
-   "text": "Shaxsni unga tegishli ta’rif bilan moslang.",
-   "prompts": [
-    "Ismoil G‘aspirali",
-    "Mahmudxo‘ja Behbudiy",
-    "Abdulla Avloniy"
-   ],
-   "options": [
-    "Jadidchilik harakatining asoschisi, 1884-yilda Boqchasaroyda birinchi jadid maktabini ochgan",
-    "Toshkent mudofaasida halok bo‘lgan Qo‘qon lashkarboshisi",
-    "«O‘rta Osiyo jadidlarining otasi»",
-    "«Turkiy Guliston yoxud axloq» asarining muallifi"
-   ],
-   "answer": [
-    0,
-    2,
-    3
-   ],
-   "explanation": "G‘aspirali — harakat asoschisi; Behbudiy «O‘rta Osiyo jadidlarining otasi» deb atalgan; Avloniy «Turkiy Guliston yoxud axloq»ni yozgan. To‘rtinchi ta’rif Alimqulga tegishli.",
-   "source_url": "src/data/konspekt/ozbekiston-9/26-jadidchilik-harakati-namoyandalari-va-ularning-faoliyati.md"
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-M3",
-   "grade": "7–9",
-   "topic": "Xalq qo‘zg‘olonlari",
-   "type": "matching",
-   "text": "Qo‘zg‘olonni uning rahbari bilan moslang.",
-   "prompts": [
-    "585–586-yillardagi Buxoro qo‘zg‘oloni",
-    "«Oq kiyimlilar» qo‘zg‘oloni (769–783)",
-    "1875-yilgi Qo‘qon qo‘zg‘oloni",
-    "1898-yilgi Andijon qo‘zg‘oloni"
-   ],
-   "options": [
-    "Po‘latxon (Mulla Is’hoq)",
-    "Abruy",
-    "Muqanna",
-    "Dukchi eshon (Muhammad Ali)",
-    "Alimqul"
-   ],
-   "answer": [
-    1,
-    2,
-    0,
-    3
-   ],
-   "explanation": "Abruy — 585–586-yillar, Buxoro; Muqanna — «Oq kiyimlilar»; Po‘latxon — 1875-yil Qo‘qon; Dukchi eshon — 1898-yil Andijon.",
-   "source_url": "src/data/konspekt/ozbekiston-9/18-andijon-qozgoloni.md"
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-M4",
-   "grade": "7–8",
-   "topic": "Davlat boshqaruvi unvon va mansablari",
-   "type": "matching",
-   "text": "Unvon yoki mansabni uning ma’nosi bilan moslang.",
-   "prompts": [
-    "Mehtar",
-    "Mingboshi",
-    "Ixshid"
-   ],
-   "options": [
-    "Qo‘qon xonligida bosh vazir va bosh qo‘mondon",
-    "Sug‘d hukmdorining unvoni",
-    "Xiva xonligida bosh vazir",
-    "Somoniylar davlatining poytaxti"
-   ],
-   "answer": [
-    2,
-    0,
-    1
-   ],
-   "explanation": "Mehtar — Xivada bosh vazir; Mingboshi — Qo‘qonda bosh vazir va bosh qo‘mondon; Ixshid — Sug‘d hukmdori unvoni.",
-   "source_url": "src/data/konspekt/ozbekiston-8/25-xiva-xonligida-davlat-boshqaruvi.md"
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-M5",
-   "grade": "7",
-   "topic": "Ilk o‘rta asrlar",
-   "type": "matching",
-   "text": "Davlat yoki voqeani unga tegishli ma’lumot bilan moslang.",
-   "prompts": [
-    "Turk xoqonligi",
-    "O‘g‘uzlar davlati",
-    "Talas jangi"
-   ],
-   "options": [
-    "751-yilda Xitoy qo‘shinlari yengilgan",
-    "552-yilda Bumin xoqon deb e’lon qilingan",
-    "1868-yil 2-iyunda Samarqandda bo‘lgan",
-    "Poytaxti — Yangikent"
-   ],
-   "answer": [
-    1,
-    3,
-    0
-   ],
-   "explanation": "Turk xoqonligi — 552-yil, Bumin; O‘g‘uzlar poytaxti — Yangikent; Talas jangi — 751-yil.",
-   "source_url": "src/data/konspekt/ozbekiston-7/12-qarluqlar-oguzlar-tohiriylar.md"
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-O1",
-   "grade": "7",
-   "topic": "Turk xoqonligi",
-   "type": "open",
-   "text": "Turk xoqonligi qaysi yilda tuzilgan (Bumin xoqon deb e’lon qilingan)? Yilni raqam bilan yozing.",
-   "answer": [
-    "552"
-   ],
-   "explanation": "Konspekt bo‘yicha: 552-yilda Bumin «xoqon» deb e’lon qilindi.",
-   "source_url": "src/data/konspekt/ozbekiston-7/04-orta-osiyo-xalqlari-turk-xoqonligi-davrida.md"
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-O2",
-   "grade": "7",
-   "topic": "Abbosiylar davri",
-   "type": "open",
-   "text": "Talas jangi qaysi yilda bo‘lgan? Yilni raqam bilan yozing.",
-   "answer": [
-    "751"
-   ],
-   "explanation": "751-yil Talas jangida Abu Muslim yuborgan qo‘shin Xitoy qo‘shinlarini yengdi.",
-   "source_url": "src/data/konspekt/ozbekiston-7/11-abbosiylar-davrida-xuroson-va-movarounnahr.md"
-  },
-  {
-   "status": "needs_review",
-   "created": "2026-12-23",
-   "subject": "tarix",
-   "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
-   "id": "NEW-TARIX-O3",
-   "grade": "9",
-   "topic": "Toshkentning bosib olinishi",
-   "type": "open",
-   "text": "Toshkentning bosib olinishi haqida.",
-   "parts": [
-    {
-     "label": "a",
-     "text": "Toshkent qaysi yilda bosib olingan?",
-     "answer": [
-      "1865"
-     ]
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-M4",
+      "grade": "7–8",
+      "topic": "Davlat boshqaruvi unvon va mansablari",
+      "type": "matching",
+      "text": "Unvon yoki mansabni uning ma’nosi bilan moslang.",
+      "prompts": [
+        "Mehtar",
+        "Mingboshi",
+        "Ixshid"
+      ],
+      "options": [
+        "Qo‘qon xonligida bosh vazir va bosh qo‘mondon",
+        "Sug‘d hukmdorining unvoni",
+        "Xiva xonligida bosh vazir",
+        "Somoniylar davlatining poytaxti"
+      ],
+      "answer": [
+        2,
+        0,
+        1
+      ],
+      "explanation": "Mehtar — Xivada bosh vazir; Mingboshi — Qo‘qonda bosh vazir va bosh qo‘mondon; Ixshid — Sug‘d hukmdori unvoni.",
+      "source_url": "src/data/konspekt/ozbekiston-8/25-xiva-xonligida-davlat-boshqaruvi.md"
     },
     {
-     "label": "b",
-     "text": "Shaharni himoya qilib halok bo‘lgan Qo‘qon lashkarboshisi kim?",
-     "answer": [
-      "Alimqul",
-      "Alimqul amirlashkar",
-      "Amirlashkar Alimqul"
-     ]
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-M5",
+      "grade": "7",
+      "topic": "Ilk o‘rta asrlar",
+      "type": "matching",
+      "text": "Davlat yoki voqeani unga tegishli ma’lumot bilan moslang.",
+      "prompts": [
+        "Turk xoqonligi",
+        "O‘g‘uzlar davlati",
+        "Talas jangi"
+      ],
+      "options": [
+        "751-yilda Xitoy qo‘shinlari yengilgan",
+        "552-yilda Bumin xoqon deb e’lon qilingan",
+        "1868-yil 2-iyunda Samarqandda bo‘lgan",
+        "Poytaxti — Yangikent"
+      ],
+      "answer": [
+        1,
+        3,
+        0
+      ],
+      "explanation": "Turk xoqonligi — 552-yil, Bumin; O‘g‘uzlar poytaxti — Yangikent; Talas jangi — 751-yil.",
+      "source_url": "src/data/konspekt/ozbekiston-7/12-qarluqlar-oguzlar-tohiriylar.md"
+    },
+    {
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-O1",
+      "grade": "7",
+      "topic": "Turk xoqonligi",
+      "type": "open",
+      "text": "Turk xoqonligi qaysi yilda tuzilgan (Bumin xoqon deb e’lon qilingan)? Yilni raqam bilan yozing.",
+      "answer": [
+        "552"
+      ],
+      "explanation": "Konspekt bo‘yicha: 552-yilda Bumin «xoqon» deb e’lon qilindi.",
+      "source_url": "src/data/konspekt/ozbekiston-7/04-orta-osiyo-xalqlari-turk-xoqonligi-davrida.md"
+    },
+    {
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-O2",
+      "grade": "7",
+      "topic": "Abbosiylar davri",
+      "type": "open",
+      "text": "Talas jangi qaysi yilda bo‘lgan? Yilni raqam bilan yozing.",
+      "answer": [
+        "751"
+      ],
+      "explanation": "751-yil Talas jangida Abu Muslim yuborgan qo‘shin Xitoy qo‘shinlarini yengdi.",
+      "source_url": "src/data/konspekt/ozbekiston-7/11-abbosiylar-davrida-xuroson-va-movarounnahr.md"
+    },
+    {
+      "status": "needs_review",
+      "created": "2026-12-23",
+      "subject": "tarix",
+      "source_note": "Original savol; faktlar platforma konspektidan (darslik asosida) olingan va ikkinchi marta umumiy tarixiy ma'lumot bilan solishtirilgan. Rasmiy namuna ochilmagani uchun format tasdiqlanmagan.",
+      "id": "NEW-TARIX-O3",
+      "grade": "9",
+      "topic": "Toshkentning bosib olinishi",
+      "type": "open",
+      "text": "Toshkentning bosib olinishi haqida.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Toshkent qaysi yilda bosib olingan?",
+          "answer": [
+            "1865"
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Shaharni himoya qilib halok bo‘lgan Qo‘qon lashkarboshisi kim?",
+          "answer": [
+            "Alimqul",
+            "Alimqul amirlashkar",
+            "Amirlashkar Alimqul"
+          ]
+        }
+      ],
+      "explanation": "1865-yil mayda Alimqul halok bo‘ldi, 17-iyunda Toshkent taslim bo‘ldi.",
+      "source_url": "src/data/konspekt/ozbekiston-9/06-toshkentning-bosib-olinishi.md"
     }
-   ],
-   "explanation": "1865-yil mayda Alimqul halok bo‘ldi, 17-iyunda Toshkent taslim bo‘ldi.",
-   "source_url": "src/data/konspekt/ozbekiston-9/06-toshkentning-bosib-olinishi.md"
-  }
- ]
+  ]
 }

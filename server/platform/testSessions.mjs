@@ -5,7 +5,7 @@ import { konspektCourses } from '../../src/data/konspekt/index.js';
 import { buildQuestionSet } from '../../src/utils/quizGenerator.js';
 import { generateExam } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
-import { mockVariantQuestions, isVisible, MOCK_FORMATS } from '../content/questionBank.mjs';
+import { mockVariantQuestions, isVisible, mockFormat } from '../content/questionBank.mjs';
 import { ensureTable as ensureAttemptsTable, insertAttempt, isGatedCourse, PASS_PERCENT } from './attempts.mjs';
 import { awardXp, XP_PER_CORRECT } from './leaderboard.mjs';
 
@@ -84,7 +84,7 @@ function examQuestions(body) {
 
 function mockQuestions(body) {
   const subject = body.subject || 'matematika';
-  const format = MOCK_FORMATS[subject];
+  const format = mockFormat(subject);
   const questions = format ? mockVariantQuestions(body.variant, subject) : [];
   if (!questions.length) throw new TestError(404, 'not_found');
   return { testId: `mock-${subject}-${body.variant}`, kind: 'mock', topicId: null, title: `${format.title} · ${body.variant}`, duration: format.minutes * 60, questions, format: subject };
@@ -94,12 +94,14 @@ function mockQuestions(body) {
 export function publicQuestion(question, index) {
   const type = question.type || 'single';
   const base = { index, id: question.id ? String(question.id) : null, type, text: question.text, topic: question.topic || null, image: question.image || null, imageAlt: question.imageAlt || null };
+  // Milliy sertifikat variantlari: rasmiy topshiriq raqami, bo'lim va 33–35 uchun umumiy shart.
+  if (question.number) Object.assign(base, { number: question.number, section: question.section, stem: question.stem || null, weights: question.weights });
   if (type === 'single') return { ...base, options: question.options };
   if (type === 'matching') return { ...base, prompts: question.prompts, options: question.options };
   return { ...base, parts: question.parts?.map((part) => ({ label: part.label, text: part.text })) || null };
 }
 
-const normalizeOpen = (value) => String(value ?? '').trim().toLowerCase().replace(/\s+/g, '').replace(/,/g, '.').replace(/[−–]/g, '-');
+const normalizeOpen = (value) => String(value ?? '').trim().toLowerCase().replace(/[\s°]+/g, '').replace(/,/g, '.').replace(/[−–]/g, '-');
 function numeric(value) {
   const text = normalizeOpen(value);
   const fraction = text.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);
@@ -132,6 +134,22 @@ export function gradeQuestion(question, given) {
   return { max: parts.length, earned: partsCorrect.filter(Boolean).length, selected, partsCorrect };
 }
 
+// Rasmiy ballar bo'lsa (weights): foiz va bo'limlar kesimi shu ballar bilan hisoblanadi.
+function weighted(questions, details) {
+  if (!questions.length || !questions.every((q) => q.weights)) return null;
+  const sections = new Map();
+  questions.forEach((q, i) => {
+    const got = q.weights.reduce((sum, w, k) => sum + ((details[i].partsCorrect ? details[i].partsCorrect[k] : details[i].correct) ? w : 0), 0);
+    const row = sections.get(q.section) || { name: q.section, earned: 0, max: 0 };
+    row.earned += got; row.max += q.weights.reduce((a, b) => a + b, 0);
+    sections.set(q.section, row);
+  });
+  const round = (n) => Math.round(n * 10) / 10;
+  const rows = [...sections.values()];
+  const points = rows.reduce((a, r) => a + r.earned, 0); const maxPoints = rows.reduce((a, r) => a + r.max, 0);
+  return { points: round(points), maxPoints: round(maxPoints), percent: Math.round((points / maxPoints) * 100), sections: rows.map((r) => ({ name: r.name, earned: round(r.earned), max: round(r.max) })) };
+}
+
 export function gradeSession(questions, answers) {
   const details = questions.map((question, index) => {
     const { max, earned, selected, partsCorrect = null } = gradeQuestion(question, answers?.[index]);
@@ -142,7 +160,7 @@ export function gradeSession(questions, answers) {
   });
   const max = details.reduce((sum, item) => sum + item.max, 0);
   const earned = details.reduce((sum, item) => sum + item.earned, 0);
-  return { details, max, earned, correct: details.filter((item) => item.correct).length, total: details.length, percent: max ? Math.round((earned / max) * 100) : 0 };
+  return { details, max, earned, correct: details.filter((item) => item.correct).length, total: details.length, percent: max ? Math.round((earned / max) * 100) : 0, ...weighted(questions, details) };
 }
 
 function pickQuestions(body) {

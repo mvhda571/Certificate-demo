@@ -68,7 +68,7 @@ function mockSql(user, { clockOffsetSeconds = 0, failAttemptInserts = 0 } = {}) 
 
 const get = (path) => new Request(`${ORIGIN}${path}`, { headers: { cookie } });
 const post = (path, body) => new Request(`${ORIGIN}${path}`, { method: 'POST', headers: { cookie, origin: ORIGIN, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-const variant = listMockVariants('matematika')[0].id;
+const variant = listMockVariants('matematika-dtm')[0].id;
 
 const FORBIDDEN_KEYS = ['answer', 'correctOption', 'explanation', 'answerParts', 'a', 'e'];
 function assertNoAnswers(value, where) {
@@ -85,12 +85,13 @@ test('paid test content: anonymous gets 401, expired trial gets 402', async () =
   const response = await handleContentRequest(get('/api/tests/mock'), mockSql(expired));
   assert.equal(response.status, 402);
   assert.equal((await response.json()).error, 'subscription_required');
-  assert.equal((await handleContentRequest(post('/api/tests/start', { source: 'mock', variant }), mockSql(expired))).status, 402);
+  assert.equal((await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), mockSql(expired))).status, 402);
 });
 
 test('test start sends questions without answers or explanations (all sources)', async () => {
   const bodies = [
-    { source: 'mock', subject: 'matematika', variant },
+    { source: 'mock', subject: 'matematika', variant: '1' },
+    { source: 'mock', subject: 'matematika-dtm', variant },
     { source: 'mock', subject: 'tarix', variant: 'random' },
     { source: 'exam', subject: 'tarix' },
     { source: 'exam', subject: 'matematika' },
@@ -107,10 +108,10 @@ test('test start sends questions without answers or explanations (all sources)',
   }
 });
 
-test('mock follows the official totals: matematika ≤45 / 150 min, tarix 45 / 90 min', async () => {
-  const math = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant }), mockSql(student()))).json();
+test('mock follows the official totals: matematika 45 / 150 min, tarix 45 / 90 min', async () => {
+  const math = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant: '1' }), mockSql(student()))).json();
   assert.equal(math.durationSeconds, 150 * 60);
-  assert.ok(math.questions.length <= 45);
+  assert.equal(math.questions.length, 45);
   const tarix = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'tarix', variant: 'random' }), mockSql(student()))).json();
   assert.equal(tarix.durationSeconds, 90 * 60);
   assert.equal(tarix.questions.length, 45);
@@ -118,7 +119,7 @@ test('mock follows the official totals: matematika ≤45 / 150 min, tarix 45 / 9
 
 test('server grades, returns explanations only after submit, XP only for correct answers', async () => {
   const sql = mockSql(student());
-  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', variant }), sql)).json();
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
   const stored = sql.sessions.get(started.sessionId).questions;
   const answers = Object.fromEntries(stored.map((q, i) => [String(i), i === 0 ? (q.answer + 1) % q.options.length : q.answer]));
   const result = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql)).json();
@@ -132,7 +133,7 @@ test('server grades, returns explanations only after submit, XP only for correct
   assert.equal(again.alreadySubmitted, true);
   assert.equal(again.earned, result.earned);
   // Ikkinchi urinish: avvalgi eng yaxshi natijadan oshmagani uchun XP yo'q.
-  const second = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', variant }), sql)).json();
+  const second = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
   const res2 = await (await handleContentRequest(post('/api/tests/submit', { sessionId: second.sessionId, answers: {} }), sql)).json();
   assert.equal(res2.earned, 0);
   assert.equal(res2.xpAwarded, 0);
@@ -140,7 +141,7 @@ test('server grades, returns explanations only after submit, XP only for correct
 
 test('a submit that fails midway can be retried and the result is not lost', async () => {
   const sql = mockSql(student(), { failAttemptInserts: 1 });
-  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', variant }), sql)).json();
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
   const stored = sql.sessions.get(started.sessionId).questions;
   const answers = Object.fromEntries(stored.map((q, i) => [String(i), q.answer]));
   const failed = await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql);
@@ -153,7 +154,7 @@ test('a submit that fails midway can be retried and the result is not lost', asy
 
 test('answers after the server deadline (+grace) are ignored', async () => {
   const sql = mockSql(student(), { clockOffsetSeconds: 150 * 60 + 600 });
-  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', variant }), sql)).json();
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika-dtm', variant }), sql)).json();
   const stored = sql.sessions.get(started.sessionId).questions;
   const answers = Object.fromEntries(stored.map((q, i) => [String(i), q.answer]));
   const result = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers }), sql)).json();

@@ -42,7 +42,7 @@ function OpenQuestion({ question, value, onChange, detail }) {
   const values = Array.isArray(value) ? value : [value ?? '']
   return <div className="mt-3 space-y-2">{parts.map((part, i) => <label key={i} className="block text-sm">
     {part.label && <b className="mr-2">{part.label})</b>}{part.text && <MathText text={part.text}/>}
-    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder="Javobingiz" maxLength={200}
+    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder="Masalan: 12, -3 yoki 5/6" maxLength={200}
       className={`mt-1 w-full rounded-xl border px-3 py-2 dark:bg-slate-900 ${detail ? (detail.partsCorrect?.[i] ?? detail.correct ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10' : 'border-red-400 bg-red-50 dark:bg-red-500/10') : 'border-slate-300 dark:border-slate-600'}`}/>
   </label>)}</div>
 }
@@ -61,6 +61,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
   const [submitting, setSubmitting] = useState(false)
   const [remaining, setRemaining] = useState(null)
   const resultCardRef = useRef(null)
+  const scrollRef = useRef(null)
   const startKey = JSON.stringify(start)
 
   useEffect(() => {
@@ -81,7 +82,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
       const graded = await fetchJson('/api/tests/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sessionId: session.sessionId, answers }) })
       setResult(graded)
       onFinished?.(graded, session)
-      window.scrollTo({ top: 0 })
+      scrollRef.current?.scrollTo({ top: 0 })
     } catch (failure) { setError(failure.message) } finally { setSubmitting(false) }
   }, [answers, onFinished, result, session, submitting])
 
@@ -99,7 +100,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
     return () => window.clearInterval(timer)
   }, [result, session])
 
-  const shell = children => <div className="fixed inset-0 z-[90] overflow-y-auto bg-slate-100 dark:bg-slate-950">{children}</div>
+  const shell = children => <div ref={scrollRef} className="fixed inset-0 z-[90] overflow-y-auto bg-slate-100 dark:bg-slate-950">{children}</div>
   if (!session) return shell(<div className="mx-auto max-w-xl p-8 text-center">
     {error ? <><p className="font-semibold text-red-600">{apiErrorText(error)}</p><button type="button" onClick={onClose} className="btn-secondary mt-4">Yopish</button></> : <p className="text-slate-500">Savollar yuklanmoqda…</p>}
   </div>)
@@ -127,7 +128,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
       {!result && <p className="mb-4 text-xs text-slate-500">Vaqt: {Math.round(session.durationSeconds / 60)} daqiqa. Vaqt tugasa test avtomatik yakunlanadi. To‘g‘ri javob va izohlar test yakunlangach ko‘rsatiladi.</p>}
       {result && <div className="mb-8 rounded-3xl bg-white p-6 shadow-sm dark:bg-slate-900">
         <div ref={resultCardRef} className="flex flex-wrap items-center gap-5 bg-white p-1 dark:bg-slate-900">
-          <span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-orange-100 text-xl font-black text-orange-600 dark:bg-orange-500/15">{result.earned}/{result.max}</span>
+          <span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-orange-100 text-xl font-black text-orange-600 dark:bg-orange-500/15">{result.maxPoints ? result.points : `${result.earned}/${result.max}`}</span>
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-orange-500">Certificate Academy · {session.title}</p>
             <p className="text-xl font-black">{result.percent}% · {grade ? `Taxminiy daraja: ${grade}` : 'Taxminan sertifikat darajasiga yetmadi'}</p>
@@ -136,6 +137,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
             {result.timedOut && <p className="mt-1 text-xs font-bold text-red-500">Vaqt tugadi — kechikib yuborilgan javoblar hisobga olinmadi.</p>}
           </div>
         </div>
+        {result.sections && <div className="mt-5"><p className="text-sm font-bold">Bo‘limlar bo‘yicha natija ({result.points} / {result.maxPoints} ball)</p><ul className="mt-3 space-y-2">{result.sections.map(row => <li key={row.name} className="text-sm"><div className="flex justify-between gap-3"><span>{row.name}</span><b className="shrink-0">{row.earned} / {row.max}</b></div><div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-orange-500" style={{ width: `${row.earned / row.max * 100}%` }}/></div></li>)}</ul></div>}
         <ShareResultButtons cardRef={resultCardRef} fileName={`natija-${session.title}`} shareText={`Certificate Academy: ${session.title} — ${result.percent}%`} className="mt-5"/>
         {weakTopics.length > 0 && onOpenTopic && <div className="mt-5"><p className="text-sm font-bold">Takrorlash kerak bo‘lgan mavzular</p><div className="mt-3 flex flex-wrap gap-2">{weakTopics.map(topic => <button type="button" key={topic.id} onClick={() => onOpenTopic(topic.id)} className="rounded-xl border border-orange-200 bg-white px-3 py-2 text-left text-xs font-semibold text-orange-700 hover:bg-orange-50 dark:border-orange-500/30 dark:bg-slate-900 dark:text-orange-300">{topic.id}. {topic.title}</button>)}</div></div>}
         <div className="mt-6 flex flex-wrap gap-3">
@@ -150,8 +152,10 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
         const detail = details[index]
         const props = { question, value: answers[index], onChange: value => setAnswers(current => ({ ...current, [index]: value })), detail }
         return <article key={index}>
-          <p className="font-semibold leading-7">{index + 1}. <MathText text={question.text}/></p>
-          {question.image && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-72 rounded-xl border border-slate-200 dark:border-slate-700" loading="lazy"/>}
+          {question.section && question.section !== questions[index - 1]?.section && <p className="mb-3 text-xs font-bold uppercase tracking-wider text-orange-600">{question.section}</p>}
+          {question.stem && question.stem !== questions[index - 1]?.stem && <div className="mb-4 rounded-xl bg-slate-50 p-4 text-sm leading-6 dark:bg-slate-800/60"><MathText text={question.stem}/>{question.image && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-60 max-w-full rounded-lg"/>}</div>}
+          <p className="font-semibold leading-7">{question.number || index + 1}. <MathText text={question.text}/></p>
+          {question.image && !question.stem && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-72 max-w-full rounded-xl border border-slate-200 dark:border-slate-700" loading="lazy"/>}
           {question.type === 'single' && <SingleQuestion {...props}/>}
           {question.type === 'matching' && <MatchingQuestion {...props}/>}
           {question.type === 'open' && <OpenQuestion {...props}/>}

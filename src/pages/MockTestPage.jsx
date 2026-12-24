@@ -9,11 +9,12 @@ import { ExamProctorModals, useExamProctor } from '../hooks/useExamProctor'
 import { ServerExam } from '../components/ServerExam'
 import { attemptFromResult } from '../utils/examResult'
 
-// Rasmiy jami son va vaqt (Milliy sertifikat): matematika 45 savol / 150 daqiqa, tarix 45 savol / 90 daqiqa.
+// Matematika — rasmiy spetsifikatsiya bo'yicha 45 topshiriq; DTM variantlari boshqa imtihon, shuning uchun alohida.
 // Savollar, vaqt va baholash serverda; brauzerga javoblar faqat test yakunlangach keladi.
 const MOCK_SUBJECTS = [
-  { id: 'matematika', title: 'Matematika', total: 45, minutes: 150 },
-  { id: 'tarix', title: 'Tarix', total: 45, minutes: 90 },
+  { id: 'matematika', title: 'Matematika', total: 45, minutes: 150, badge: 'Milliy sertifikat formati', note: '1–32: bitta javobli test. 33–35: moslashtirish (A–F). 36–45: a va b bandli yozma javob. Savollar rasmiy spetsifikatsiya bo‘limlari va ballari bo‘yicha tuzilgan.' },
+  { id: 'tarix', title: 'Tarix', total: 45, minutes: 90, badge: 'Mavzular bo‘yicha mock', note: 'Savollar 6–11-sinf mavzularidan. Vaqt va savollar soni milliy sertifikatdagidek, lekin savol turlari hali unga moslashtirilmagan.' },
+  { id: 'matematika-dtm', title: 'Matematika (DTM)', total: 40, minutes: 90, badge: 'DTM kirish imtihoni variantlari', note: 'Bu milliy sertifikat emas: OTMga kirish imtihoni variantlari, faqat yopiq testlar.' },
 ]
 
 export function MockTestPage() {
@@ -46,15 +47,15 @@ export function MockTestPage() {
 
   if (view === 'platform-subjects') return <div className="space-y-6"><button onClick={() => setView('catalog')} className="btn-secondary">← Orqaga</button><section className="hero-panel"><p className="eyebrow">Sinov testi</p><h1 className="page-title">Fanni tanlang</h1><p className="mt-3 text-sm text-slate-500">Har bir testda 20 ta aralashtirilgan savol, 40 daqiqa.</p></section><div className="grid gap-5 sm:grid-cols-2">{examSubjects.map(item => <Link key={item.id} to={`/tests/${item.id}`} className="card-panel p-6 transition hover:-translate-y-1 hover:border-emerald-400"><h2 className="text-xl font-black">{item.title}</h2><p className="mt-2 text-sm text-slate-500">20 savol · 40 daqiqa</p><span className="btn-primary mt-5">Testni ochish</span></Link>)}</div></div>
 
-  if (view === 'subjects') return <div className="space-y-6"><button onClick={() => setView('catalog')} className="btn-secondary">← Orqaga</button><section className="hero-panel"><p className="eyebrow">Milliy sertifikat formati</p><h1 className="page-title">Fanni tanlang</h1><p className="mt-3 text-sm text-slate-500">Hozircha matematika va tarix. Boshqa fanlar rasmiy spetsifikatsiya tekshirilgach qo‘shiladi.</p></section><div className="grid gap-4 sm:grid-cols-2">{MOCK_SUBJECTS.map(item => <button key={item.id} onClick={() => { setVariants(null); setSubject(item); setError(''); setView('variants') }} className="card-panel p-6 text-left hover:border-blue-500"><b className="text-xl">{item.title}</b><p className="mt-2 text-sm text-slate-500">{item.total} savol · {item.minutes} daqiqa</p></button>)}</div></div>
+  if (view === 'subjects') return <div className="space-y-6"><button onClick={() => setView('catalog')} className="btn-secondary">← Orqaga</button><section className="hero-panel"><p className="eyebrow">Milliy sertifikat formati</p><h1 className="page-title">Fanni tanlang</h1><p className="mt-3 text-sm text-slate-500">Matematika rasmiy formatda. Boshqa fanlar rasmiy spetsifikatsiya tekshirilgach qo‘shiladi.</p></section><div className="grid gap-4 sm:grid-cols-2">{MOCK_SUBJECTS.map(item => <button key={item.id} onClick={() => { setVariants(null); setSubject(item); setError(''); setView('variants') }} className="card-panel p-6 text-left hover:border-blue-500"><b className="text-xl">{item.title}</b><p className="mt-2 text-sm font-semibold text-blue-600">{item.badge}</p><p className="mt-2 text-sm text-slate-500">{item.total} savol · {item.minutes} daqiqa</p></button>)}</div></div>
 
   return <div className="space-y-6">
     <ExamProctorModals proctor={proctor}/>
     <button onClick={() => setView('subjects')} className="btn-secondary">← Fanlarga qaytish</button>
-    <section className="hero-panel"><p className="eyebrow text-blue-600">{subject.title} · {subject.total} savol · {subject.minutes} daqiqa</p><h1 className="page-title">Variantni tanlang</h1><p className="mt-3 text-sm text-slate-500">Faqat tekshiruvdan o‘tgan savollar kiritiladi. Tartib: yopiq test, moslashtirish, ochiq savollar (tasdiqlanganlari bo‘lsa). Natijadagi daraja taxminiy — haqiqiy imtihonda Rasch modeli ishlatiladi.</p></section>
+    <section className="hero-panel"><p className="eyebrow text-blue-600">{subject.title} · {subject.total} savol · {subject.minutes} daqiqa</p><h1 className="page-title">Variantni tanlang</h1><p className="mt-3 text-sm text-slate-500">{subject.note} Natijadagi daraja taxminiy — haqiqiy imtihonda Rasch modeli ishlatiladi.</p></section>
     {errorBox}
     {!variants?.length ? <div role="status" className="card-panel p-8 text-center"><p className="font-bold">{variants == null ? 'Variantlar yuklanmoqda...' : 'Hozircha variant yo‘q.'}</p></div>
       : <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{variants.map(variant => <button key={variant.id} onClick={() => startVariant(variant)} className="card-panel p-6 text-left transition hover:-translate-y-1 hover:border-blue-400"><b className="text-lg">{variant.label}</b><p className="mt-2 text-sm text-slate-500">{variant.count} savol · {subject.minutes} daqiqa</p><span className="btn-primary mt-5">Boshlash</span></button>)}</div>}
-    {exam && <ServerExam key={exam.key} start={exam.start} subtitle={`${subject.title} · Milliy sertifikat formati`} onFinished={finished} onClose={() => setExam(null)} onRetry={() => startVariant(exam.variant)}/>}
+    {exam && <ServerExam key={exam.key} start={exam.start} subtitle={`${subject.title} · ${subject.badge}`} onFinished={finished} onClose={() => setExam(null)} onRetry={() => startVariant(exam.variant)}/>}
   </div>
 }

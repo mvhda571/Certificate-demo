@@ -136,7 +136,8 @@ async function handle(request, injectedSql) {
   if (path === '/api/tests/mock' && method === 'GET') {
     await requireAccess(sql, request);
     await loadDecisions(sql);
-    const subject = url.searchParams.get('subject') === 'tarix' ? 'tarix' : 'matematika';
+    const requested = url.searchParams.get('subject');
+    const subject = ['tarix', 'matematika-dtm'].includes(requested) ? requested : 'matematika';
     return json(200, { subject, variants: listMockVariants(subject) });
   }
   if (path === '/api/tests/start' && method === 'POST') {

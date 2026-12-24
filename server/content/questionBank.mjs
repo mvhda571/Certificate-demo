@@ -5,7 +5,8 @@ import review from './questionReview.json' with { type: 'json' };
 import authored from './authoredQuestions.json' with { type: 'json' };
 import { konspektCourses, courseSubject } from '../../src/data/konspekt/index.js';
 import { loadCourse } from './lessons.mjs';
-import { MOCK_FORMATS } from './examFormats.mjs';
+import certMath from './certMathVariants.json' with { type: 'json' };
+import { DTM_FORMAT, MOCK_FORMATS } from './examFormats.mjs';
 
 // Admin qarorlari bazadan yuklanadi va audit holatidan ustun turadi (approved / needs_review / rejected).
 const adminDecisions = new Map();
@@ -53,10 +54,11 @@ function tarixPool() {
   }).filter((question) => isVisible(question.id));
 }
 
-// Variantlar: matematika — manba variantlari (asosiy + majburiy qism birga), tarix — tasodifiy variant.
+// Variantlar: matematika — rasmiy spetsifikatsiya bo'yicha tuzilgan original variantlar (scripts/build-cert-math.mjs),
+// matematika-dtm — eski DTM variantlari (asosiy + majburiy qism birga), tarix — tasodifiy variant.
 export function listMockVariants(subject = 'matematika') {
   if (subject === 'tarix') return [{ id: 'random', label: 'Tasodifiy variant', count: MOCK_FORMATS.tarix.total }];
-  const extra = authoredVisible('matematika', 'matching').length + authoredVisible('matematika', 'open').length;
+  if (subject === 'matematika') return certMath.variants.map((v) => ({ id: v.id, label: `${v.id}-variant`, count: v.questions.filter((q) => isVisible(q.id)).length }));
   const variants = new Map();
   for (const q of mockPool) {
     if (!isVisible(q.id)) continue;
@@ -65,22 +67,22 @@ export function listMockVariants(subject = 'matematika') {
     entry.count += 1;
     variants.set(id, entry);
   }
-  return [...variants.values()].map((v) => ({ ...v, count: Math.min(MOCK_FORMATS.matematika.total, v.count + extra) }));
+  return [...variants.values()];
 }
 
-// Mock tartibi: yopiq savollar, so'ng moslashtirish, so'ng ochiq savollar (faqat tasdiqlanganlari), jami ≤ formatdagi son.
+export const mockFormat = (subject) => (subject === 'matematika-dtm' ? DTM_FORMAT : Object.hasOwn(MOCK_FORMATS, subject) ? MOCK_FORMATS[subject] : null);
+
+// Tarix tartibi: yopiq savollar, so'ng moslashtirish, so'ng ochiq savollar (faqat tasdiqlanganlari), jami ≤ formatdagi son.
 export function mockVariantQuestions(variant, subject = 'matematika') {
-  const format = MOCK_FORMATS[subject];
-  if (!format || !/^[\w-]{1,40}$/.test(String(variant || ''))) return [];
+  if (!mockFormat(subject) || !/^[\w-]{1,40}$/.test(String(variant || ''))) return [];
+  if (subject === 'matematika') return (certMath.variants.find((v) => v.id === String(variant))?.questions || []).filter((q) => isVisible(q.id));
+  if (subject === 'matematika-dtm') return mockPool.filter((q) => baseVariant(q) === variant && isVisible(q.id)).map(mockToQuestion);
+  const format = MOCK_FORMATS.tarix;
   const matching = shuffle(authoredVisible(subject, 'matching'));
   const open = shuffle(authoredVisible(subject, 'open'));
-  const closed = subject === 'tarix'
-    ? shuffle(tarixPool()).slice(0, Math.max(0, format.total - matching.length - open.length))
-    : mockPool.filter((q) => baseVariant(q) === variant && isVisible(q.id)).map(mockToQuestion);
-  if (!closed.length) return [];
+  const closed = shuffle(tarixPool()).slice(0, Math.max(0, format.total - matching.length - open.length));
   const room = Math.max(0, format.total - closed.length);
-  const extras = [...matching.slice(0, Math.ceil(room / 2)), ...open].slice(0, room);
-  return [...closed, ...extras];
+  return [...closed, ...[...matching.slice(0, Math.ceil(room / 2)), ...open].slice(0, room)];
 }
 
 export const authoredQuestions = () => authored.questions;

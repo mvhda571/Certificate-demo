@@ -1,0 +1,5844 @@
+{
+ "source": "https://uzbmb.uz/upload/file/pdf/mtt/Matematika.pdf",
+ "note": "Original savollar; tuzilma, bo‘lim va ballar rasmiy spetsifikatsiyadan.",
+ "variants": [
+  {
+   "id": "1",
+   "questions": [
+    {
+     "id": "MS-MATH-1-1",
+     "number": 1,
+     "section": "Sonlar va amallar",
+     "topic": "Bo‘luvchilar va karralilar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "720 sonining 12 ga karrali bo‘lgan natural bo‘luvchilari nechta?",
+     "options": [
+      "$14$",
+      "$18$",
+      "$12$",
+      "$30$"
+     ],
+     "answer": 2,
+     "explanation": "$720:12=60=2^{2}\\cdot 3^{1}\\cdot 5^{1}$. Izlangan bo‘luvchilar soni 60 ning bo‘luvchilari soniga teng: $(2+1)(1+1)(1+1)=12$."
+    },
+    {
+     "id": "MS-MATH-1-2",
+     "number": 2,
+     "section": "Sonlar va amallar",
+     "topic": "Qoldiqli bo‘lish",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$13^{70}+8^{83}$ yig‘indini 10 ga bo‘lgandagi qoldiqni toping.",
+     "options": [
+      "$7$",
+      "$3$",
+      "$5$",
+      "$1$"
+     ],
+     "answer": 3,
+     "explanation": "Oxirgi raqamlar 4 davr bilan takrorlanadi: 13 uchun 3, 9, 7, 1; 8 uchun 8, 4, 2, 6. $70$ ni 4 ga bo‘lsak qoldiq 2, demak birinchi had 9 bilan; $83$ da qoldiq 3, ikkinchi had 2 bilan tugaydi. $9+2=11$, qoldiq 1."
+    },
+    {
+     "id": "MS-MATH-1-3",
+     "number": 3,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Foiz va aralashmalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Massasi 160 g bo‘lgan 10% li tuz eritmasiga 45% li eritmadan qo‘shib, 31% li eritma hosil qilindi. 45% li eritmadan necha gramm qo‘shilgan?",
+     "options": [
+      "$220$",
+      "$280$",
+      "$260$",
+      "$240$"
+     ],
+     "answer": 3,
+     "explanation": "$10\\cdot 160+45m=31(160+m)$, bundan $14m=3360$, $m=240$ g."
+    },
+    {
+     "id": "MS-MATH-1-4",
+     "number": 4,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Harakatga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Kater daryo oqimi bo‘ylab 60 km masofani 2 soatda, oqimga qarshi shu masofani 2,5 soatda bosib o‘tdi. Katerning turg‘un suvdagi tezligini (km/soat) toping.",
+     "options": [
+      "$24$",
+      "$30$",
+      "$28$",
+      "$27$"
+     ],
+     "answer": 3,
+     "explanation": "Oqim bo‘ylab tezlik $30$, oqimga qarshi $24$ km/soat. Turg‘un suvdagi tezlik ular o‘rta arifmetigi: $\\dfrac{30+24}{2}=27$."
+    },
+    {
+     "id": "MS-MATH-1-5",
+     "number": 5,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ildizli ifodalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Soddalashtiring: $\\sqrt{13+2\\sqrt{42}}+\\sqrt{13-2\\sqrt{42}}$.",
+     "options": [
+      "$2\\sqrt{7}$",
+      "$\\sqrt{7}$",
+      "$\\sqrt{6}$",
+      "$2\\sqrt{6}$"
+     ],
+     "answer": 0,
+     "explanation": "$13\\pm2\\sqrt{42}=(\\sqrt{7}\\pm\\sqrt{6})^2$. Ifoda $(\\sqrt{7}+\\sqrt{6})+(\\sqrt{7}-\\sqrt{6})=2\\sqrt{7}$."
+    },
+    {
+     "id": "MS-MATH-1-6",
+     "number": 6,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ildizlarni taqqoslash",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$a=\\sqrt{5},\\ b=\\sqrt[3]{6},\\ c=\\sqrt[6]{148}$ sonlarni o‘sish tartibida joylashtiring.",
+     "options": [
+      "$a<b<c$",
+      "$b<a<c$",
+      "$c<a<b$",
+      "$b<c<a$"
+     ],
+     "answer": 1,
+     "explanation": "6-darajaga ko‘taramiz: $a^6=5^3=125,\\ b^6=6^2=36,\\ c^6=148$. Demak, $b<a<c$."
+    },
+    {
+     "id": "MS-MATH-1-7",
+     "number": 7,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ratsional ko‘rsatkichli daraja",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$x=3^{12}$ bo‘lsa, $\\dfrac{x^{\\frac{2}{3}}\\cdot\\sqrt[6]{x}}{x^{\\frac{5}{12}}}$ ifodaning qiymatini toping.",
+     "options": [
+      "$243$",
+      "$81$",
+      "$2187$",
+      "$729$"
+     ],
+     "answer": 0,
+     "explanation": "Ko‘rsatkichlar: $\\frac{2}{3}+\\frac{1}{6}-\\frac{5}{12}=\\dfrac{5}{12}$. $(3^{12})^{\\frac{5}{12}}=3^{5}=243$."
+    },
+    {
+     "id": "MS-MATH-1-8",
+     "number": 8,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Arifmetik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Arifmetik progressiyada $a_{3}+a_{15}=48$. Dastlabki 17 ta hadining yig‘indisini toping.",
+     "options": [
+      "$816$",
+      "$408$",
+      "$432$",
+      "$384$"
+     ],
+     "answer": 1,
+     "explanation": "$3+15=17+1$ bo‘lgani uchun $a_1+a_{17}=48$. $S_{17}=\\dfrac{48}2\\cdot 17=408$."
+    },
+    {
+     "id": "MS-MATH-1-9",
+     "number": 9,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Cheksiz kamayuvchi geometrik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Cheksiz kamayuvchi geometrik progressiyaning birinchi hadi 10 ga, yig‘indisi $\\dfrac{25}{2}$ ga teng. Shu progressiya hadlari kvadratlarining yig‘indisini toping.",
+     "options": [
+      "$\\dfrac{625}{4}$",
+      "$125$",
+      "$\\dfrac{1250}{13}$",
+      "$\\dfrac{625}{6}$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{10}{1-q}=\\dfrac{25}{2}$, bundan $q=\\frac1{5}$. Kvadratlar ham progressiya: $\\dfrac{b_1^2}{1-q^2}=\\dfrac{100}{1-\\frac1{25}}=\\dfrac{625}{6}$."
+    },
+    {
+     "id": "MS-MATH-1-10",
+     "number": 10,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Qisqa ko‘paytirish formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x-y=7$ va $xy=30$ bo‘lsa, $x^3-y^3$ ning qiymatini toping.",
+     "options": [
+      "$973$",
+      "$553$",
+      "$763$",
+      "$343$"
+     ],
+     "answer": 0,
+     "explanation": "$x^3-y^3=(x-y)((x-y)^2+3xy)$: $7(49+90)=973$."
+    },
+    {
+     "id": "MS-MATH-1-11",
+     "number": 11,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Algebraik kasrlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$a=33$, $b=23$ bo‘lganda $\\left(\\dfrac{a}{a-b}-\\dfrac{b}{a+b}\\right)\\cdot\\dfrac{(a-b)^2}{a^2+b^2}$ ifodaning qiymatini toping.",
+     "options": [
+      "$\\dfrac{23}{56}$",
+      "$\\dfrac{5}{28}$",
+      "$\\dfrac{28}{5}$",
+      "$\\dfrac{1}{56}$"
+     ],
+     "answer": 1,
+     "explanation": "Qavs ichi: $\\dfrac{a^2+ab-ab+b^2}{(a-b)(a+b)}=\\dfrac{a^2+b^2}{(a-b)(a+b)}$. Ko‘paytma $\\dfrac{a-b}{a+b}$ ga teng: $\\dfrac{5}{28}$."
+    },
+    {
+     "id": "MS-MATH-1-12",
+     "number": 12,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ikkilangan burchak formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\sin\\alpha-\\cos\\alpha=\\dfrac{6}{5}$ bo‘lsa, $\\sin2\\alpha$ ni toping.",
+     "options": [
+      "$-\\dfrac{11}{50}$",
+      "$-\\dfrac{11}{25}$",
+      "$\\dfrac{36}{25}$",
+      "$\\dfrac{11}{25}$"
+     ],
+     "answer": 1,
+     "explanation": "Kvadratga ko‘taramiz: $1-\\sin2\\alpha=\\dfrac{36}{25}$, demak $\\sin2\\alpha=-\\dfrac{11}{25}$."
+    },
+    {
+     "id": "MS-MATH-1-13",
+     "number": 13,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ikkilangan burchak formulalari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sin\\alpha=-\\dfrac{15}{17}$ va $\\pi<\\alpha<\\frac{3\\pi}2$ bo‘lsa, $\\operatorname{tg}2\\alpha$ ni toping.",
+     "options": [
+      "$-\\dfrac{240}{161}$",
+      "$\\dfrac{240}{289}$",
+      "$\\dfrac{240}{161}$",
+      "$\\dfrac{15}{4}$"
+     ],
+     "answer": 0,
+     "explanation": "$\\cos\\alpha=-\\dfrac{8}{17}$ (chorak ishorasi), $\\operatorname{tg}\\alpha=\\dfrac{15}{8}$. $\\operatorname{tg}2\\alpha=\\dfrac{2\\operatorname{tg}\\alpha}{1-\\operatorname{tg}^2\\alpha}=-\\dfrac{240}{161}$."
+    },
+    {
+     "id": "MS-MATH-1-14",
+     "number": 14,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Bir jinsli ko‘rsatkichli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$5\\cdot 25^x-7\\cdot 10^x+2\\cdot 4^x=0$ tenglama ildizlari yig‘indisini toping.",
+     "options": [
+      "$1$",
+      "$-2$",
+      "$-1$",
+      "$0$"
+     ],
+     "answer": 2,
+     "explanation": "$4^x$ ga bo‘lib, $t=\\left(\\frac{5}{2}\\right)^x$ deymiz: $5t^2-7t+2=0$, $t_1=\\dfrac{2}{5},\\ t_2=1$. $x_1=-1,\\ x_2=0$, yig‘indi -1."
+    },
+    {
+     "id": "MS-MATH-1-15",
+     "number": 15,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\log_{6}(x+2)+\\log_{6}(x+37)=2$ tenglamaning haqiqiy ildizlari yig‘indisini toping.",
+     "options": [
+      "$-38$",
+      "$-39$",
+      "$-1$",
+      "$0$"
+     ],
+     "answer": 2,
+     "explanation": "$(x+2)(x+37)=36$, ildizlar $-1$ va $-38$. Aniqlanish sohasi $x>-2$, shuning uchun $-38$ chet ildiz. Javob: -1."
+    },
+    {
+     "id": "MS-MATH-1-16",
+     "number": 16,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Viyet teoremasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x_1$ va $x_2$ — $3x^2-8x-5=0$ tenglama ildizlari. $x_1^2+x_2^2$ ni toping.",
+     "options": [
+      "$74$",
+      "$\\dfrac{34}{9}$",
+      "$\\dfrac{94}{9}$",
+      "$\\dfrac{64}{9}$"
+     ],
+     "answer": 2,
+     "explanation": "$x_1+x_2=\\dfrac{8}{3},\\ x_1x_2=-\\dfrac{5}{3}$. $(x_1+x_2)^2-2x_1x_2=\\dfrac{64}{9}-2\\cdot\\left(-\\dfrac{5}{3}\\right)=\\dfrac{94}{9}$."
+    },
+    {
+     "id": "MS-MATH-1-17",
+     "number": 17,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sqrt{x+1}=x-5$ tenglamaning barcha haqiqiy ildizlari yig‘indisini toping.",
+     "options": [
+      "$11$",
+      "$9$",
+      "$8$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explanation": "Kvadratga ko‘tarsak, $x^2-11x+24=0$, ildizlar 8 va 3. Shart $x\\ge 5$: 3 chet ildiz. Javob: 8."
+    },
+    {
+     "id": "MS-MATH-1-18",
+     "number": 18,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tengsizliklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\log_{\\frac1{3}}(x-3)\\ge -2$ tengsizlikni yeching.",
+     "options": [
+      "$[3;\\,12]$",
+      "$(-\\infty;\\,12]$",
+      "$(3;\\,12]$",
+      "$[12;\\,+\\infty)$"
+     ],
+     "answer": 2,
+     "explanation": "Asos 1 dan kichik, tengsizlik belgisi almashadi: $0<x-3\\le 9$. Yechim: $(3;12]$."
+    },
+    {
+     "id": "MS-MATH-1-19",
+     "number": 19,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Oraliqlar usuli",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\dfrac{(x-6)(x-8)^2}{x+4}\\le0$ tengsizlikning butun yechimlari yig‘indisini toping.",
+     "options": [
+      "$19$",
+      "$15$",
+      "$17$",
+      "$23$"
+     ],
+     "answer": 3,
+     "explanation": "$(x-8)^2\\ge0$, shuning uchun $-4<x\\le 6$; bundan tashqari $x=8$ da ifoda 0 ga teng — u ham yechim. Butun yechimlar: -3 dan 6 gacha va 8. Yig‘indi 23."
+    },
+    {
+     "id": "MS-MATH-1-20",
+     "number": 20,
+     "section": "Funksiyalar",
+     "topic": "Funksiyaning davri",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$y=\\sin 3x\\cdot\\cos 3x$ funksiyaning eng kichik musbat davrini toping.",
+     "options": [
+      "$2\\pi$",
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{\\pi}{6}$"
+     ],
+     "answer": 1,
+     "explanation": "$\\sin 3x\\cos 3x=\\frac12\\sin 6x$, davri $\\dfrac{2\\pi}{6}$."
+    },
+    {
+     "id": "MS-MATH-1-21",
+     "number": 21,
+     "section": "Funksiyalar",
+     "topic": "Teskari funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=\\dfrac{3x-5}{x+1}$ funksiyaga teskari funksiyaning $x=1$ dagi qiymatini, ya’ni $f^{-1}(1)$ ni toping.",
+     "options": [
+      "$-3$",
+      "$3$",
+      "$2$",
+      "$-1$"
+     ],
+     "answer": 1,
+     "explanation": "$f(x)=1$ tenglamani yechamiz: $3x-5=1\\cdot(x+1)$, bundan $x=3$."
+    },
+    {
+     "id": "MS-MATH-1-22",
+     "number": 22,
+     "section": "Matematik analiz asoslari",
+     "topic": "Eng katta va eng kichik qiymat",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=x^3-3x+6$ funksiyaning $[-1;\\,3]$ kesmadagi eng kichik qiymatini toping.",
+     "options": [
+      "$8$",
+      "$24$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explanation": "$f'(x)=3x^2-3=0$, $x=\\pm 1$. $f(-1)=8,\\ f(1)=4,\\ f(-1)=8,\\ f(3)=24$. Eng kichiki: 4."
+    },
+    {
+     "id": "MS-MATH-1-23",
+     "number": 23,
+     "section": "Matematik analiz asoslari",
+     "topic": "Aniq integral",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Integralni hisoblang: $\\displaystyle\\int_{0}^{3}(x^2-x+5)\\,dx$.",
+     "options": [
+      "$-\\dfrac{39}{2}$",
+      "$\\dfrac{119}{6}$",
+      "$\\dfrac{39}{2}$",
+      "$\\dfrac{41}{2}$"
+     ],
+     "answer": 2,
+     "explanation": "Boshlang‘ich funksiya $F(x)=\\dfrac{1}{3}x^3-\\dfrac{1}{2}x^2+5x$. $F(3)-F(0)=\\dfrac{39}{2}$."
+    },
+    {
+     "id": "MS-MATH-1-24",
+     "number": 24,
+     "section": "Geometriya",
+     "topic": "Muntazam ko‘pburchaklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Muntazam ko‘pburchakning ichki burchagi tashqi burchagidan 5 marta katta. Uning diagonallari soni nechta?",
+     "options": [
+      "$108$",
+      "$54$",
+      "$12$",
+      "$66$"
+     ],
+     "answer": 1,
+     "explanation": "Tashqi burchak $x$, ichki $5x$: $6x=180^\\circ$. Tomonlar soni $360^\\circ:x=12$. Diagonallar: $\\dfrac{12\\cdot 9}2=54$."
+    },
+    {
+     "id": "MS-MATH-1-25",
+     "number": 25,
+     "section": "Geometriya",
+     "topic": "To‘g‘ri burchakli uchburchak",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "To‘g‘ri burchakli uchburchakning to‘g‘ri burchagidan tushirilgan balandlik gipotenuzani 36 cm va 64 cm li kesmalarga ajratadi. Uchburchak yuzini ($cm^2$) toping.",
+     "options": [
+      "$2304$",
+      "$1152$",
+      "$2400$",
+      "$4800$"
+     ],
+     "answer": 2,
+     "explanation": "$h=\\sqrt{36\\cdot 64}=48$. $S=\\dfrac{(36+64)\\cdot 48}2=2400$."
+    },
+    {
+     "id": "MS-MATH-1-26",
+     "number": 26,
+     "section": "Geometriya",
+     "topic": "Urinuvchi aylanalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Radiuslari 9 cm va 36 cm bo‘lgan aylanalar tashqi ravishda urinadi. Ularning umumiy tashqi urinmasi urinish nuqtalari orasidagi masofani (cm) toping.",
+     "options": [
+      "$18$",
+      "$36$",
+      "$38$",
+      "$45$"
+     ],
+     "answer": 1,
+     "explanation": "Markazlar orasi $9+36=45$, radiuslar farqi 27. $\\sqrt{45^2-27^2}=2\\sqrt{9\\cdot 36}=36$."
+    },
+    {
+     "id": "MS-MATH-1-27",
+     "number": 27,
+     "section": "Geometriya",
+     "topic": "Trapetsiya yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Trapetsiya diagonallari kesishib, asoslariga yopishgan uchburchaklar hosil qiladi. Ularning yuzlari 25 va 64 ga teng. Trapetsiya yuzini toping.",
+     "options": [
+      "$129$",
+      "$89$",
+      "$178$",
+      "$169$"
+     ],
+     "answer": 3,
+     "explanation": "Yon tomonlarga yopishgan ikki uchburchakning har biri yuzi $\\sqrt{25\\cdot 64}=40$. $S=25+64+2\\cdot 40=169$."
+    },
+    {
+     "id": "MS-MATH-1-28",
+     "number": 28,
+     "section": "Geometriya",
+     "topic": "Rombga ichki chizilgan doira",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Diagonallari 32 va 60 ga teng rombga ichki chizilgan doira yuzini toping.",
+     "options": [
+      "$256\\pi$",
+      "$\\dfrac{57600}{17}\\pi$",
+      "$\\dfrac{230400}{289}\\pi$",
+      "$\\dfrac{57600}{289}\\pi$"
+     ],
+     "answer": 3,
+     "explanation": "Tomon $\\sqrt{16^2+30^2}=34$. $r=\\dfrac{S}{2a}=\\dfrac{960}{68}=\\dfrac{240}{17}$. Doira yuzi $\\dfrac{57600}{289}\\pi$."
+    },
+    {
+     "id": "MS-MATH-1-29",
+     "number": 29,
+     "section": "Geometriya",
+     "topic": "Perpendikulyar va og‘ma",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Nuqtadan tekislikka uzunliklari 10 cm va 17 cm bo‘lgan ikki og‘ma tushirilgan. Og‘malar proyeksiyalarining ayirmasi 9 cm. Nuqtadan tekislikkacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$8$",
+      "$9$",
+      "$7$",
+      "$6$"
+     ],
+     "answer": 0,
+     "explanation": "Proyeksiyalar $x$ va $x+9$: $10^2-x^2=17^2-(x+9)^2$, $x=6$. $h=\\sqrt{10^2-6^2}=8$."
+    },
+    {
+     "id": "MS-MATH-1-30",
+     "number": 30,
+     "section": "Geometriya",
+     "topic": "Vektorlarning perpendikulyarligi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\vec a(2;\\,2;\\,1)$ va $\\vec b(-2;\\,4;\\,0)$ vektorlar berilgan. $k$ ning qanday qiymatida $\\vec a+k\\vec b$ vektor $\\vec b$ vektorga perpendikulyar bo‘ladi?",
+     "options": [
+      "$-5$",
+      "$-\\dfrac{1}{5}$",
+      "$\\dfrac{1}{5}$",
+      "$-\\dfrac{4}{9}$"
+     ],
+     "answer": 1,
+     "explanation": "$(\\vec a+k\\vec b)\\cdot\\vec b=0$: $4+20k=0$, $k=-\\dfrac{1}{5}$."
+    },
+    {
+     "id": "MS-MATH-1-31",
+     "number": 31,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "To‘plamlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "1 dan 100 gacha bo‘lgan natural sonlardan nechtasi 4 ga ham, 10 ga ham bo‘linmaydi?",
+     "options": [
+      "$65$",
+      "$67$",
+      "$95$",
+      "$70$"
+     ],
+     "answer": 3,
+     "explanation": "4 ga 25 ta, 10 ga 10 ta, ikkalasiga (EKUK = 20) 5 ta son bo‘linadi. $100-(25+10-5)=70$."
+    },
+    {
+     "id": "MS-MATH-1-32",
+     "number": 32,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Kombinatorika",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "0, 1, 2, 3, 4 raqamlaridan foydalanib, raqamlari takrorlanmaydigan nechta 3 xonali toq son tuzish mumkin?",
+     "options": [
+      "$24$",
+      "$36$",
+      "$30$",
+      "$18$"
+     ],
+     "answer": 3,
+     "explanation": "Oxirgi raqam toq: 2 xil; birinchi raqam 0 emas: 3 xil; qolganlari 3 xil. Jami $2\\cdot 3\\cdot 3=18$."
+    },
+    {
+     "id": "MS-MATH-1-33",
+     "number": 33,
+     "section": "Geometriya",
+     "topic": "Muntazam to‘rtburchakli piramida",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "$SABCD$ muntazam to‘rtburchakli piramidada asos tomoni 10 cm, balandligi 12 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Piramida hajmini ($cm^3$) toping.",
+     "options": [
+      "$\\dfrac{60}{13}$",
+      "$260$",
+      "$\\dfrac{10}{3}$",
+      "$400$",
+      "$200$",
+      "$120$"
+     ],
+     "answer": 3,
+     "explanation": "$V=\\frac13\\cdot 10^2\\cdot 12=400$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20280%20230%22%20width%3D%22280%22%20height%3D%22230%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22280%22%20height%3D%22230%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C190%20180%2C190%20250%2C140%20140%2C25%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22180%22%20y2%3D%22190%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22190%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22250%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22140%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ctext%20x%3D%22140%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3ES%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22185%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22264%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22132%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%3EO%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "SABCD piramida, O — asos markazi"
+    },
+    {
+     "id": "MS-MATH-1-34",
+     "number": 34,
+     "section": "Geometriya",
+     "topic": "Muntazam to‘rtburchakli piramida",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "$SABCD$ muntazam to‘rtburchakli piramidada asos tomoni 10 cm, balandligi 12 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Piramida yon sirtini ($cm^2$) toping.",
+     "options": [
+      "$\\dfrac{60}{13}$",
+      "$260$",
+      "$\\dfrac{10}{3}$",
+      "$400$",
+      "$200$",
+      "$120$"
+     ],
+     "answer": 1,
+     "explanation": "Apofema $\\sqrt{12^2+5^2}=13$. $S_{yon}=\\frac12\\cdot 4\\cdot 10\\cdot 13=260$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20280%20230%22%20width%3D%22280%22%20height%3D%22230%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22280%22%20height%3D%22230%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C190%20180%2C190%20250%2C140%20140%2C25%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22180%22%20y2%3D%22190%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22190%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22250%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22140%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ctext%20x%3D%22140%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3ES%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22185%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22264%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22132%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%3EO%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "SABCD piramida, O — asos markazi"
+    },
+    {
+     "id": "MS-MATH-1-35",
+     "number": 35,
+     "section": "Geometriya",
+     "topic": "Muntazam to‘rtburchakli piramida",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "$SABCD$ muntazam to‘rtburchakli piramidada asos tomoni 10 cm, balandligi 12 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Piramidaga ichki chizilgan shar radiusini (cm) toping.",
+     "options": [
+      "$\\dfrac{60}{13}$",
+      "$260$",
+      "$\\dfrac{10}{3}$",
+      "$400$",
+      "$200$",
+      "$120$"
+     ],
+     "answer": 2,
+     "explanation": "$r=\\dfrac{3V}{S_{to‘la}}=\\dfrac{1200}{260+100}=\\dfrac{10}{3}$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20280%20230%22%20width%3D%22280%22%20height%3D%22230%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22280%22%20height%3D%22230%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C190%20180%2C190%20250%2C140%20140%2C25%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22180%22%20y2%3D%22190%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22190%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22250%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22140%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ctext%20x%3D%22140%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3ES%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22185%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22264%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22132%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%3EO%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "SABCD piramida, O — asos markazi"
+    },
+    {
+     "id": "MS-MATH-1-36",
+     "number": 36,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Modulli tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$|x^2-8x+2|=9$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tenglamaning haqiqiy ildizlari nechta?",
+       "answer": [
+        "4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Haqiqiy ildizlar yig‘indisini toping.",
+       "answer": [
+        "16"
+       ]
+      }
+     ],
+     "explanation": "$x^2-8x+2=9$ — 2 ta ildiz, $x^2-8x+2=-9$ — 2 ta ildiz. Ildizlar $x=4$ ga nisbatan simmetrik, shuning uchun yig‘indi $4\\cdot 4=16$."
+    },
+    {
+     "id": "MS-MATH-1-37",
+     "number": 37,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Trigonometrik tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$2\\cos^2x-7\\cos x+3=0$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Eng kichik musbat ildizini gradusda toping.",
+       "answer": [
+        "60"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tenglamaning $[0;\\,4\\pi]$ kesmadagi ildizlari nechta?",
+       "answer": [
+        "4"
+       ]
+      }
+     ],
+     "explanation": "$\\cos x=\\dfrac{1}{2}$ yoki $\\cos x=3$ (yechimi yo‘q). Eng kichik musbat ildiz $60^\\circ$; $[0;4\\pi]$ da 4 ta ildiz bor."
+    },
+    {
+     "id": "MS-MATH-1-38",
+     "number": 38,
+     "section": "Funksiyalar",
+     "topic": "Modulli funksiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$f(x)=|x-1|+|x-7|$ funksiya berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Funksiyaning eng kichik qiymatini toping.",
+       "answer": [
+        "6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$f(x)\\le 8$ tengsizlikning butun yechimlari nechta?",
+       "answer": [
+        "9"
+       ]
+      }
+     ],
+     "explanation": "$f(x)$ — 1 va 7 nuqtalargacha masofalar yig‘indisi, eng kichigi 6. $f(x)\\le 8$: $0\\le x\\le 8$, 9 ta butun son."
+    },
+    {
+     "id": "MS-MATH-1-39",
+     "number": 39,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosila grafigi va ekstremumlar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Rasmda $(a;\\,b)$ oraliqda aniqlangan $f(x)$ funksiyaning $f'(x)$ hosilasi grafigi tasvirlangan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$f(x)$ funksiyaning maksimum nuqtalari nechta?",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$f(x)$ funksiyaning minimum nuqtalari nechta?",
+       "answer": [
+        "2"
+       ]
+      }
+     ],
+     "explanation": "Maksimumda $f'$ ishorasi “+” dan “−” ga, minimumda “−” dan “+” ga o‘zgaradi. Grafik o‘qqa urinib o‘tgan nuqtada ishora o‘zgarmaydi — u ekstremum emas. Maksimum: 2 ta, minimum: 2 ta.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20220%22%20width%3D%22400%22%20height%3D%22220%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22400%22%20height%3D%22220%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2210%22%20y1%3D%22110%22%20x2%3D%22392%22%20y2%3D%22110%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0L6%2C3L0%2C6z%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cline%20x1%3D%22170%22%20y1%3D%22212%22%20x2%3D%22170%22%20y2%3D%228%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M50.0%2C50.0L53.0%2C50.7L56.0%2C52.9L59.0%2C56.5L62.0%2C61.5L65.0%2C67.6L68.0%2C74.7L71.0%2C82.8L74.0%2C91.5L77.0%2C100.6L80.0%2C110.0L80.0%2C110.0L83.0%2C120.2L86.0%2C130.1L89.0%2C139.5L92.0%2C148.2L95.0%2C156.0L98.0%2C162.6L101.0%2C167.9L104.0%2C171.8L107.0%2C174.2L110.0%2C175.0L113.0%2C174.2L116.0%2C171.8L119.0%2C167.9L122.0%2C162.6L125.0%2C156.0L128.0%2C148.2L131.0%2C139.5L134.0%2C130.1L137.0%2C120.2L140.0%2C110.0L140.0%2C110.0L143.0%2C99.0L146.0%2C88.4L149.0%2C78.2L152.0%2C68.9L155.0%2C60.5L158.0%2C53.4L161.0%2C47.6L164.0%2C43.4L167.0%2C40.9L170.0%2C40.0L173.0%2C40.9L176.0%2C43.4L179.0%2C47.6L182.0%2C53.4L185.0%2C60.5L188.0%2C68.9L191.0%2C78.2L194.0%2C88.4L197.0%2C99.0L200.0%2C110.0L200.0%2C110.0L203.0%2C121.9L206.0%2C133.5L209.0%2C144.5L212.0%2C154.7L215.0%2C163.7L218.0%2C171.5L221.0%2C177.7L224.0%2C182.3L227.0%2C185.1L230.0%2C186.0L233.0%2C185.1L236.0%2C182.3L239.0%2C177.7L242.0%2C171.5L245.0%2C163.7L248.0%2C154.7L251.0%2C144.5L254.0%2C133.5L257.0%2C121.9L260.0%2C110.0L260.0%2C110.0L263.0%2C99.8L266.0%2C89.9L269.0%2C80.5L272.0%2C71.8L275.0%2C64.0L278.0%2C57.4L281.0%2C52.1L284.0%2C48.2L287.0%2C45.8L290.0%2C45.0L293.0%2C46.6L296.0%2C51.2L299.0%2C58.4L302.0%2C67.5L305.0%2C77.5L308.0%2C87.5L311.0%2C96.6L314.0%2C103.8L317.0%2C108.4L320.0%2C110.0L320.0%2C110.0L323.0%2C108.4L326.0%2C103.8L329.0%2C96.6L332.0%2C87.5L335.0%2C77.5L338.0%2C67.5L341.0%2C58.4L344.0%2C51.2L347.0%2C46.6L350.0%2C45.0%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%2F%3E%3Ctext%20x%3D%22386%22%20y%3D%22130%22%20text-anchor%3D%22middle%22%3Ex%3C%2Ftext%3E%3Ctext%20x%3D%22184%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%2250%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Ea%3C%2Ftext%3E%3Ctext%20x%3D%22350%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Eb%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "f hosilasining grafigi"
+    },
+    {
+     "id": "MS-MATH-1-40",
+     "number": 40,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosila yordamida optimallashtirish",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Tomoni 42 cm bo‘lgan kvadrat kartonning burchaklaridan bir xil kvadratlar kesib olinib, qolgan qismidan usti ochiq quti yasaldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Quti hajmi eng katta bo‘lishi uchun kesilgan kvadrat tomoni necha cm bo‘lishi kerak?",
+       "answer": [
+        "7"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qutining eng katta hajmini ($cm^3$) toping.",
+       "answer": [
+        "5488"
+       ]
+      }
+     ],
+     "explanation": "$V(x)=x(42-2x)^2$, $V'(x)=(42-2x)(42-6x)=0$, $x=7$. $V=7\\cdot 28^2=5488$."
+    },
+    {
+     "id": "MS-MATH-1-41",
+     "number": 41,
+     "section": "Geometriya",
+     "topic": "Urinma va kesuvchi",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Aylana tashqarisidagi $A$ nuqtadan $AB$ urinma va aylanani $C$ va $D$ nuqtalarda kesuvchi to‘g‘ri chiziq o‘tkazilgan ($C$ nuqta $A$ va $D$ orasida). $AB=18$ cm, $AC=6$ cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$CD$ vatar uzunligini (cm) toping.",
+       "answer": [
+        "48"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$ABC$ uchburchak yuzi 12 $cm^2$ bo‘lsa, $ABD$ uchburchak yuzini ($cm^2$) toping.",
+       "answer": [
+        "108"
+       ]
+      }
+     ],
+     "explanation": "$AB^2=AC\\cdot AD$: $AD=324:6=54$, $CD=54-6=48$. $ABC$ va $ABD$ uchburchaklarning $B$ dan tushirilgan balandligi umumiy: $\\dfrac{S_{ABD}}{S_{ABC}}=\\dfrac{AD}{AC}=9$, $S_{ABD}=108$."
+    },
+    {
+     "id": "MS-MATH-1-42",
+     "number": 42,
+     "section": "Geometriya",
+     "topic": "Aylanaga tashqi chizilgan trapetsiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Teng yonli trapetsiyaga aylana ichki chizilgan. Trapetsiya asoslari 9 cm va 25 cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Trapetsiyaning yon tomonini (cm) toping.",
+       "answer": [
+        "17"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Trapetsiya yuzini ($cm^2$) toping.",
+       "answer": [
+        "255"
+       ]
+      }
+     ],
+     "explanation": "Tashqi chizilgan to‘rtburchakda qarama-qarshi tomonlar yig‘indisi teng: yon tomon $\\dfrac{9+25}2=17$. $h=\\sqrt{9\\cdot 25}=15$, $S=255$."
+    },
+    {
+     "id": "MS-MATH-1-43",
+     "number": 43,
+     "section": "Geometriya",
+     "topic": "Aylana va to‘g‘ri chiziq",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$x^2+y^2+8x-2y+13=0$ aylana va $8x+6y+66=0$ to‘g‘ri chiziq berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Aylana radiusini toping.",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Aylana nuqtalaridan to‘g‘ri chiziqqacha bo‘lgan eng qisqa masofani toping.",
+       "answer": [
+        "2"
+       ]
+      }
+     ],
+     "explanation": "$(x+4)^2+(y-1)^2=4$, markaz $(-4;1)$, $R=2$. Markazdan to‘g‘ri chiziqqacha $\\dfrac{|-32+6+66|}{10}=4$. Eng qisqa masofa $4-2=2$."
+    },
+    {
+     "id": "MS-MATH-1-44",
+     "number": 44,
+     "section": "Geometriya",
+     "topic": "Konusga ichki chizilgan silindr",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Asosining radiusi 12 cm, balandligi 15 cm bo‘lgan konusga silindr ichki chizilgan (silindrning pastki asosi konus asosida yotadi).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Silindr balandligi 12 cm bo‘lsa, uning asos radiusini (cm) toping.",
+       "answer": [
+        "12/5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shunday silindrlarning eng katta hajmi $V$ bo‘lsa, $\\dfrac V\\pi$ ni toping.",
+       "answer": [
+        "320"
+       ]
+      }
+     ],
+     "explanation": "O‘xshashlik: $r=\\dfrac{12(15-h)}{15}$, $h=12$ da $r=\\dfrac{12}{5}$. $V(h)=\\pi r^2h$ hosilasi $h=\\frac{H}3=5$ da nol: $\\dfrac V\\pi=\\left(\\frac23\\cdot 12\\right)^2\\cdot 5=320$."
+    },
+    {
+     "id": "MS-MATH-1-45",
+     "number": 45,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ehtimollik",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Qutida 4 ta oq va 5 ta qora shar bor.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tavakkaliga olingan 2 ta sharning turli rangda bo‘lish ehtimolini toping.",
+       "answer": [
+        "5/9"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tavakkaliga olingan 3 ta shar ichida kamida bittasi qora bo‘lish ehtimolini toping.",
+       "answer": [
+        "20/21"
+       ]
+      }
+     ],
+     "explanation": "a) $\\dfrac{4\\cdot 5}{C_{9}^2}=\\dfrac{5}{9}$. b) Qarama-qarshi hodisa — uchalasi oq: $1-\\dfrac{C_{4}^3}{C_{9}^3}=1-\\dfrac{1}{21}=\\dfrac{20}{21}$."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "questions": [
+    {
+     "id": "MS-MATH-2-1",
+     "number": 1,
+     "section": "Sonlar va amallar",
+     "topic": "EKUB va EKUK",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Ikki natural sonning EKUBi 11 ga, EKUKi 462 ga teng. Shu sonlar yig‘indisining eng kichik qiymatini toping.",
+     "options": [
+      "$143$",
+      "$154$",
+      "$473$",
+      "$132$"
+     ],
+     "answer": 0,
+     "explanation": "Sonlar $11m$ va $11n$, bunda $mn=42$, EKUB(m, n) = 1. $m+n$ eng kichik bo‘lishi uchun $m=6,\\ n=7$: $11\\cdot(6+7)=143$."
+    },
+    {
+     "id": "MS-MATH-2-2",
+     "number": 2,
+     "section": "Sonlar va amallar",
+     "topic": "Davriy o‘nli kasrlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Hisoblang: $(0,(63)+0,4(1))\\cdot 11$.",
+     "options": [
+      "$\\dfrac{104}{9}$",
+      "$\\dfrac{1037}{90}$",
+      "$\\dfrac{671}{90}$",
+      "$\\dfrac{10747}{900}$"
+     ],
+     "answer": 1,
+     "explanation": "$0,(63)=\\dfrac{7}{11}$, $0,4(1)=\\dfrac{41-4}{90}=\\dfrac{37}{90}$. Yig‘indini 11 ga ko‘paytirsak: $\\dfrac{1037}{90}$."
+    },
+    {
+     "id": "MS-MATH-2-3",
+     "number": 3,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Foizga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Mahsulot narxi avval 10% ga oshirildi, keyin yangi narx 30% ga tushirildi. Shundan so‘ng u 369 600 so‘m bo‘ldi. Mahsulotning dastlabki narxi necha so‘m bo‘lgan?",
+     "options": [
+      "462 000",
+      "460 000",
+      "500 000",
+      "480 000"
+     ],
+     "answer": 3,
+     "explanation": "Dastlabki narx $x$ bo‘lsin: $x\\cdot 1,1\\cdot 0,7=369600$, bundan $x=480000$ so‘m."
+    },
+    {
+     "id": "MS-MATH-2-4",
+     "number": 4,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ishga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Bir ishni birinchi usta 30 soatda, ikkinchi usta 40 soatda bajaradi. Ular 3 soat birga ishlagach, birinchi usta ketdi. Qolgan ishni ikkinchi usta necha soatda tugatadi?",
+     "options": [
+      "$37$",
+      "$34$",
+      "$33$",
+      "$32$"
+     ],
+     "answer": 2,
+     "explanation": "Birgalikda bajarilgan qism: $3\\left(\\frac1{30}+\\frac1{40}\\right)=\\dfrac{7}{40}$. Qolgani $\\dfrac{33}{40}$, ikkinchi ustaga $\\dfrac{33}{40}\\cdot 40=33$ soat kerak."
+    },
+    {
+     "id": "MS-MATH-2-5",
+     "number": 5,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Maxrajni irratsionallikdan qutqarish",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Yig‘indini hisoblang: $\\dfrac1{\\sqrt{1}+\\sqrt{2}}+\\dfrac1{\\sqrt{2}+\\sqrt{3}}+\\ldots+\\dfrac1{\\sqrt{80}+\\sqrt{81}}$.",
+     "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explanation": "$\\dfrac1{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k$. Oraliq hadlar qisqaradi: $\\sqrt{81}-\\sqrt{1}=9-1=8$."
+    },
+    {
+     "id": "MS-MATH-2-6",
+     "number": 6,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Darajalarni taqqoslash",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$a=3^{20},\\ b=2^{30},\\ c=7^{10}$ sonlarni o‘sish tartibida joylashtiring.",
+     "options": [
+      "$b<c<a$",
+      "$a<b<c$",
+      "$c<a<b$",
+      "$c<b<a$"
+     ],
+     "answer": 3,
+     "explanation": "Umumiy ko‘rsatkich 10: $a=(3^{2})^{10}=9^{10},\\ b=8^{10},\\ c=7^{10}$. Asoslarni taqqoslaymiz: $c<b<a$."
+    },
+    {
+     "id": "MS-MATH-2-7",
+     "number": 7,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Irratsional ifodalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Hisoblang: $\\left(\\dfrac1{\\sqrt{12}-3}-\\dfrac1{\\sqrt{12}+3}\\right)\\cdot 4$.",
+     "options": [
+      "$8$",
+      "$\\dfrac{8}{7}$",
+      "$-8$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explanation": "Umumiy maxraj: $(\\sqrt{12}-3)(\\sqrt{12}+3)=12-9=3$. Surat: $(\\sqrt{12}+3)-(\\sqrt{12}-3)=6$. Javob: $\\dfrac{6\\cdot 4}{3}=8$."
+    },
+    {
+     "id": "MS-MATH-2-8",
+     "number": 8,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Arifmetik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Arifmetik progressiyaning dastlabki $n$ ta hadi yig‘indisi $S_n=4n^2+5n$ formula bilan berilgan. Progressiyaning 10-hadini toping.",
+     "options": [
+      "$89$",
+      "$81$",
+      "$450$",
+      "$73$"
+     ],
+     "answer": 1,
+     "explanation": "$a_{10}=S_{10}-S_{9}=450-369=81$."
+    },
+    {
+     "id": "MS-MATH-2-9",
+     "number": 9,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Geometrik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Geometrik progressiyada $b_2=27$, $b_5=729$. Dastlabki 5 ta hadining yig‘indisini toping.",
+     "options": [
+      "$1080$",
+      "$3276$",
+      "$1098$",
+      "$1089$"
+     ],
+     "answer": 3,
+     "explanation": "$q^3=\\dfrac{b_5}{b_2}=27$, $q=3$, $b_1=9$. $S_{5}=\\dfrac{9(3^{5}-1)}{3-1}=1089$."
+    },
+    {
+     "id": "MS-MATH-2-10",
+     "number": 10,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Qisqa ko‘paytirish formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x+\\dfrac1x=3$ bo‘lsa, $x^3+\\dfrac1{x^3}$ ning qiymatini toping.",
+     "options": [
+      "$27$",
+      "$18$",
+      "$24$",
+      "$36$"
+     ],
+     "answer": 1,
+     "explanation": "$\\left(x+\\frac1x\\right)^3=x^3+\\frac1{x^3}+3\\left(x+\\frac1x\\right)$, demak $3^3-3\\cdot 3=18$."
+    },
+    {
+     "id": "MS-MATH-2-11",
+     "number": 11,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ko‘phadlar, Bezu teoremasi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$P(x)=x^3+ax^2+2x+4$ ko‘phadni $x+3$ ga bo‘lganda qoldiq -47 ga teng. $a$ ning qiymatini toping.",
+     "options": [
+      "$-3$",
+      "$2$",
+      "$-1$",
+      "$-2$"
+     ],
+     "answer": 3,
+     "explanation": "Bezu teoremasiga ko‘ra $P(-3)=-47$: $-27+9a-6+4=-47$, bundan $a=-2$."
+    },
+    {
+     "id": "MS-MATH-2-12",
+     "number": 12,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Trigonometrik ifodalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\operatorname{tg}\\alpha=3$ bo‘lsa, $\\dfrac{4\\sin\\alpha+5\\cos\\alpha}{5\\sin\\alpha-5\\cos\\alpha}$ ning qiymatini toping.",
+     "options": [
+      "$\\dfrac{7}{20}$",
+      "$\\dfrac{17}{20}$",
+      "$\\dfrac{17}{10}$",
+      "$-\\dfrac{19}{10}$"
+     ],
+     "answer": 2,
+     "explanation": "Surat va maxrajni $\\cos\\alpha$ ga bo‘lamiz: $\\dfrac{4\\operatorname{tg}\\alpha+5}{5\\operatorname{tg}\\alpha-5}=\\dfrac{17}{10}$."
+    },
+    {
+     "id": "MS-MATH-2-13",
+     "number": 13,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Trigonometrik ayniyatlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sin2\\alpha=\\dfrac{1}{3}$ bo‘lsa, $\\sin^{4}\\alpha+\\cos^{4}\\alpha$ ning qiymatini toping.",
+     "options": [
+      "$\\dfrac{35}{36}$",
+      "$\\dfrac{8}{9}$",
+      "$\\dfrac{17}{18}$",
+      "$\\dfrac{19}{18}$"
+     ],
+     "answer": 2,
+     "explanation": "$\\sin^4\\alpha+\\cos^4\\alpha=1-2\\sin^2\\alpha\\cos^2\\alpha=1-\\frac12\\sin^22\\alpha$ $=\\dfrac{17}{18}$."
+    },
+    {
+     "id": "MS-MATH-2-14",
+     "number": 14,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Ko‘rsatkichli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$4^x-34\\cdot 2^x+64=0$ tenglama ildizlari yig‘indisini toping.",
+     "options": [
+      "$34$",
+      "$8$",
+      "$6$",
+      "$7$"
+     ],
+     "answer": 2,
+     "explanation": "$2^x=t>0$: $t^2-34t+64=0$, $t_1=2,\\ t_2=32$. $x_1=1,\\ x_2=5$, yig‘indi 6."
+    },
+    {
+     "id": "MS-MATH-2-15",
+     "number": 15,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\log_{2}^2x-2\\log_{2}x-3=0$ tenglama ildizlari ko‘paytmasini toping.",
+     "options": [
+      "$4$",
+      "$-3$",
+      "$8$",
+      "$2$"
+     ],
+     "answer": 0,
+     "explanation": "$\\log_{2}x=t$: $t_1+t_2=2$. $x_1x_2=2^{t_1+t_2}=2^{2}=4$."
+    },
+    {
+     "id": "MS-MATH-2-16",
+     "number": 16,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Viyet teoremasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x_1$ va $x_2$ — $x^2-8x+5=0$ tenglama ildizlari. $\\dfrac{x_1}{x_2}+\\dfrac{x_2}{x_1}$ ni toping.",
+     "options": [
+      "$\\dfrac{74}{5}$",
+      "$\\dfrac{54}{5}$",
+      "$\\dfrac{59}{5}$",
+      "$\\dfrac{64}{5}$"
+     ],
+     "answer": 1,
+     "explanation": "$x_1+x_2=8,\\ x_1x_2=5$. $\\dfrac{(x_1+x_2)^2-2x_1x_2}{x_1x_2}=\\dfrac{64-10}{5}=\\dfrac{54}{5}$."
+    },
+    {
+     "id": "MS-MATH-2-17",
+     "number": 17,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Modulli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$|x+3|+|x-4|=11$ tenglama ildizlari ko‘paytmasini toping.",
+     "options": [
+      "$1$",
+      "$-30$",
+      "$-12$",
+      "$30$"
+     ],
+     "answer": 1,
+     "explanation": "$x<-3$ da $1-2x=11$, $x=-5$; $x>4$ da $2x-1=11$, $x=6$; oraliqda chap tomon 7 ga teng — ildiz yo‘q. Ko‘paytma: $-30$."
+    },
+    {
+     "id": "MS-MATH-2-18",
+     "number": 18,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tengsizliklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\sqrt{4x-12}<2$ tengsizlikni yeching.",
+     "options": [
+      "$(-\\infty;\\,4)$",
+      "$[3;\\,4)$",
+      "$[3;\\,4]$",
+      "$(3;\\,4)$"
+     ],
+     "answer": 1,
+     "explanation": "Ikki shart: $4x-12\\ge0$, ya’ni $x\\ge 3$, va $4x-12<4$, ya’ni $x<4$. Yechim: $[3;4)$."
+    },
+    {
+     "id": "MS-MATH-2-19",
+     "number": 19,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Ko‘rsatkichli tengsizliklar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\left(\\dfrac1{2}\\right)^{x^2-2x}\\ge 2^{-3}$ tengsizlikning butun yechimlari nechta?",
+     "options": [
+      "$6$",
+      "$5$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explanation": "$2^{-(x^2-2x)}\\ge 2^{-3}$, ya’ni $x^2-2x-3\\le0$, $-1\\le x\\le 3$. Butun yechimlar soni 5."
+    },
+    {
+     "id": "MS-MATH-2-20",
+     "number": 20,
+     "section": "Funksiyalar",
+     "topic": "Juft va toq funksiyalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Quyidagi funksiyalardan qaysi biri toq funksiya?",
+     "options": [
+      "$y=\\sin x+\\cos x$",
+      "$y=x^3+1$",
+      "$y=x\\sin x$",
+      "$y=\\dfrac{\\sin x}{x^2+1}$"
+     ],
+     "answer": 3,
+     "explanation": "Toq funksiyada $f(-x)=-f(x)$. $y=\\dfrac{\\sin x}{x^2+1}$ uchun bu tenglik bajariladi, qolganlarida bajarilmaydi."
+    },
+    {
+     "id": "MS-MATH-2-21",
+     "number": 21,
+     "section": "Funksiyalar",
+     "topic": "Murakkab funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(3x+3)=x^2-3x+4$ bo‘lsa, $f(12)$ ni toping.",
+     "options": [
+      "$112$",
+      "$4$",
+      "$6$",
+      "$2$"
+     ],
+     "answer": 1,
+     "explanation": "$3x+3=12$ dan $x=3$. $f(12)=3^2-3\\cdot 3+4=4$."
+    },
+    {
+     "id": "MS-MATH-2-22",
+     "number": 22,
+     "section": "Matematik analiz asoslari",
+     "topic": "Urinma tenglamasi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=x^3-x^2-2x$ funksiya grafigiga $x_0=1$ abssissali nuqtada o‘tkazilgan urinma tenglamasini toping.",
+     "options": [
+      "$y=-x-1$",
+      "$y=x-1$",
+      "$y=-x-2$",
+      "$y=-x+1$"
+     ],
+     "answer": 0,
+     "explanation": "$f'(x)=3x^2-2x-2$, $f'(1)=-1$, $f(1)=-2$. $y=-1(x-1)-2$, ya’ni $y=-x-1$."
+    },
+    {
+     "id": "MS-MATH-2-23",
+     "number": 23,
+     "section": "Matematik analiz asoslari",
+     "topic": "Boshlang‘ich funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=3x-2$ funksiyaning grafigi $(2;\\,-1)$ nuqtadan o‘tuvchi boshlang‘ich funksiyasi $F(x)$ bo‘lsa, $F(4)$ ni toping.",
+     "options": [
+      "$14$",
+      "$15$",
+      "$13$",
+      "$12$"
+     ],
+     "answer": 2,
+     "explanation": "$F(x)=\\dfrac{3}{2}x^2-2x+C$. $F(2)=-1$ shartdan $C=-3$. $F(4)=13$."
+    },
+    {
+     "id": "MS-MATH-2-24",
+     "number": 24,
+     "section": "Geometriya",
+     "topic": "Uchburchak burchaklari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Uchburchakning bir burchagi $54^\\circ$. Qolgan ikki burchagi bissektrisalari kesishganda hosil bo‘lgan o‘tmas burchakni toping.",
+     "options": [
+      "$117^\\circ$",
+      "$126^\\circ$",
+      "$153^\\circ$",
+      "$144^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": "$180^\\circ-\\dfrac{180^\\circ-54^\\circ}2=90^\\circ+27^\\circ=117^\\circ$."
+    },
+    {
+     "id": "MS-MATH-2-25",
+     "number": 25,
+     "section": "Geometriya",
+     "topic": "Uchburchak bissektrisasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$ABC$ uchburchakda $AB=6$, $BC=8$, $AC=7$. $BD$ — bissektrisa. $DC$ kesma uzunligini toping.",
+     "options": [
+      "$6$",
+      "$3$",
+      "$5$",
+      "$4$"
+     ],
+     "answer": 3,
+     "explanation": "$AD:DC=AB:BC=3:4$. $DC=7\\cdot\\dfrac{4}{7}=4$."
+    },
+    {
+     "id": "MS-MATH-2-26",
+     "number": 26,
+     "section": "Geometriya",
+     "topic": "Ichki va tashqi chizilgan aylanalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Tomonlari 13, 20 va 21 ga teng uchburchakka tashqi chizilgan aylana radiusini toping.",
+     "options": [
+      "$\\dfrac{65}{3}$",
+      "$\\dfrac{65}{12}$",
+      "$\\dfrac{14}{3}$",
+      "$\\dfrac{65}{6}$"
+     ],
+     "answer": 3,
+     "explanation": "Geron formulasi: $p=27$, $S=\\sqrt{27\\cdot 14\\cdot 7\\cdot 6}=126$. $R=\\dfrac{abc}{4S}=\\dfrac{5460}{504}=\\dfrac{65}{6}$."
+    },
+    {
+     "id": "MS-MATH-2-27",
+     "number": 27,
+     "section": "Geometriya",
+     "topic": "Parallelogramm yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$ABCD$ parallelogrammning yuzi 168 ga teng. $BC$ tomonda $E$ nuqta $BE:EC=3:1$ nisbatda olingan. $AE$ va $BD$ kesmalar $F$ nuqtada kesishadi. $BEF$ uchburchak yuzini toping.",
+     "options": [
+      "$27$",
+      "$29$",
+      "$54$",
+      "$28$"
+     ],
+     "answer": 0,
+     "explanation": "$\\triangle BEF\\sim\\triangle DAF$, $k=\\dfrac{BE}{AD}=\\dfrac{3}{4}$. $S_{ABE}=\\dfrac{3}{4}\\cdot\\dfrac{168}2=63$, $EF:EA=3:7$, shuning uchun $S_{BEF}=63\\cdot\\dfrac{3}{7}=27$."
+    },
+    {
+     "id": "MS-MATH-2-28",
+     "number": 28,
+     "section": "Geometriya",
+     "topic": "Doira va halqa yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Ikki konsentrik aylanadan kattasining 10 cm li vatari kichigiga urinadi. Aylanalar orasidagi halqa yuzini ($cm^2$) toping.",
+     "options": [
+      "$10\\pi$",
+      "$100\\pi$",
+      "$50\\pi$",
+      "$25\\pi$"
+     ],
+     "answer": 3,
+     "explanation": "$R^2-r^2=\\left(\\frac{10}2\\right)^2=25$ (Pifagor). $S=\\pi(R^2-r^2)=25\\pi$."
+    },
+    {
+     "id": "MS-MATH-2-29",
+     "number": 29,
+     "section": "Geometriya",
+     "topic": "Nuqtadan tekislikkacha masofa",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Nuqta tomonlari 12 cm va 16 cm bo‘lgan to‘g‘ri to‘rtburchakning har bir uchidan 26 cm masofada yotadi. Nuqtadan to‘rtburchak tekisligigacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$26$",
+      "$23$",
+      "$24$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explanation": "Nuqta proyeksiyasi — diagonallar kesishish nuqtasi. Diagonal 20, yarmi 10. $h=\\sqrt{26^2-10^2}=24$."
+    },
+    {
+     "id": "MS-MATH-2-30",
+     "number": 30,
+     "section": "Geometriya",
+     "topic": "Vektorlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$|\\vec a|=5$, $|\\vec b|=2$, vektorlar orasidagi burchak $120^\\circ$. $|3\\vec a+\\vec b|$ ni toping.",
+     "options": [
+      "$\\sqrt{199}$",
+      "$\\sqrt{229}$",
+      "$\\sqrt{259}$",
+      "$\\sqrt{89}$"
+     ],
+     "answer": 0,
+     "explanation": "$|3\\vec a+\\vec b|^2=9\\cdot 25+2\\cdot 3\\cdot 5\\cdot 2\\cos 120^\\circ+4=199$, uzunlik $\\sqrt{199}$."
+    },
+    {
+     "id": "MS-MATH-2-31",
+     "number": 31,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ma’lumotlar tahlili",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "9 ta sonning o‘rta arifmetigi 29 ga teng. Ulardan biri olib tashlangach, qolganlarining o‘rta arifmetigi 30 ga teng bo‘ldi. Olib tashlangan sonni toping.",
+     "options": [
+      "$30$",
+      "$12$",
+      "$28$",
+      "$21$"
+     ],
+     "answer": 3,
+     "explanation": "$9\\cdot 29-8\\cdot 30=261-240=21$."
+    },
+    {
+     "id": "MS-MATH-2-32",
+     "number": 32,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ehtimollik",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Guruhda 7 nafar qiz va 3 nafar o‘g‘il bola bor. Tasodifiy tanlangan 3 nafar o‘quvchining roppa-rosa 2 nafari qiz bo‘lish ehtimolini toping.",
+     "options": [
+      "$\\dfrac{21}{40}$",
+      "$\\dfrac{7}{40}$",
+      "$\\dfrac{7}{24}$",
+      "$\\dfrac{2}{3}$"
+     ],
+     "answer": 0,
+     "explanation": "$\\dfrac{C_{7}^2\\cdot C_{3}^1}{C_{10}^3}=\\dfrac{21\\cdot 3}{120}=\\dfrac{21}{40}$."
+    },
+    {
+     "id": "MS-MATH-2-33",
+     "number": 33,
+     "section": "Geometriya",
+     "topic": "Uchburchak elementlari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Uchburchakning tomonlari 15 cm, 26 cm va 37 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eng katta tomonga tushirilgan balandlikni (cm) toping.",
+     "options": [
+      "$156$",
+      "$\\dfrac{185}{8}$",
+      "$\\dfrac{312}{37}$",
+      "$4$",
+      "$2$",
+      "$\\dfrac{433}{4}$"
+     ],
+     "answer": 2,
+     "explanation": "Geron formulasi bo‘yicha $S=156$. $h=\\dfrac{2S}{37}=\\dfrac{312}{37}$."
+    },
+    {
+     "id": "MS-MATH-2-34",
+     "number": 34,
+     "section": "Geometriya",
+     "topic": "Uchburchak elementlari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Uchburchakning tomonlari 15 cm, 26 cm va 37 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Ichki chizilgan aylana radiusini (cm) toping.",
+     "options": [
+      "$156$",
+      "$\\dfrac{185}{8}$",
+      "$\\dfrac{312}{37}$",
+      "$4$",
+      "$2$",
+      "$\\dfrac{433}{4}$"
+     ],
+     "answer": 3,
+     "explanation": "$r=\\dfrac Sp=\\dfrac{156}{39}=4$."
+    },
+    {
+     "id": "MS-MATH-2-35",
+     "number": 35,
+     "section": "Geometriya",
+     "topic": "Uchburchak elementlari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Uchburchakning tomonlari 15 cm, 26 cm va 37 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eng katta tomonga o‘tkazilgan mediana uzunligining kvadratini toping.",
+     "options": [
+      "$156$",
+      "$\\dfrac{185}{8}$",
+      "$\\dfrac{312}{37}$",
+      "$4$",
+      "$2$",
+      "$\\dfrac{433}{4}$"
+     ],
+     "answer": 5,
+     "explanation": "$m^2=\\dfrac{2\\cdot 15^2+2\\cdot 26^2-37^2}4=\\dfrac{433}{4}$."
+    },
+    {
+     "id": "MS-MATH-2-36",
+     "number": 36,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Parametrli tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$x^2-2(a-4)x+a^2-4=0$ kvadrat tenglama berilgan ($a$ — parametr).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tenglama yagona ildizga ega bo‘ladigan $a$ ning qiymatini toping.",
+       "answer": [
+        "5/2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$a$ ning shu qiymatida tenglamaning ildizini toping.",
+       "answer": [
+        "-3/2"
+       ]
+      }
+     ],
+     "explanation": "$\\frac D4=(a-4)^2-a^2+4=-8a+16+4=0$, $a=\\dfrac{5}{2}$. Ildiz $x=a-4=-\\dfrac{3}{2}$."
+    },
+    {
+     "id": "MS-MATH-2-37",
+     "number": 37,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Trigonometrik tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$\\cos 5x=\\cos x$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Eng kichik musbat ildizini gradusda toping.",
+       "answer": [
+        "60"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tenglamaning $[0;\\,2\\pi]$ kesmadagi ildizlari nechta?",
+       "answer": [
+        "9"
+       ]
+      }
+     ],
+     "explanation": "$x=\\dfrac{2\\pi k}{4}$ yoki $x=\\dfrac{2\\pi k}{6}$. Eng kichik musbati $\\dfrac{360^\\circ}{6}=60^\\circ$. $[0;2\\pi]$ da ikki to‘plamning takrorlanmagan ildizlari 9 ta."
+    },
+    {
+     "id": "MS-MATH-2-38",
+     "number": 38,
+     "section": "Funksiyalar",
+     "topic": "Kvadrat funksiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$f(x)=-x^2-5x+6$ funksiya berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Funksiyaning eng katta qiymatini toping.",
+       "answer": [
+        "49/4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Grafikning koordinata o‘qlari bilan kesishgan uchta nuqtasi hosil qilgan uchburchak yuzini toping.",
+       "answer": [
+        "21"
+       ]
+      }
+     ],
+     "explanation": "Uchi $x_0=-\\dfrac{5}{2}$, $f(x_0)=\\dfrac{49}{4}$. Nollari -6 va 1, $f(0)=6$: $S=\\dfrac{7\\cdot 6}2=21$."
+    },
+    {
+     "id": "MS-MATH-2-39",
+     "number": 39,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosilaning fizik ma’nosi",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Moddiy nuqta to‘g‘ri chiziq bo‘ylab $s(t)=t^3-12t^2+51t$ qonun bo‘yicha harakatlanadi ($s$ — metr, $t$ — sekund).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$t=3$ s dagi oniy tezlikni (m/s) toping.",
+       "answer": [
+        "6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Harakat davomidagi eng kichik tezlikni (m/s) toping.",
+       "answer": [
+        "3"
+       ]
+      }
+     ],
+     "explanation": "$v(t)=s'(t)=3t^2-24t+51$, $v(3)=6$. $v'(t)=6t-24=0$, $t=4$, $v(4)=3$."
+    },
+    {
+     "id": "MS-MATH-2-40",
+     "number": 40,
+     "section": "Matematik analiz asoslari",
+     "topic": "Integral yordamida yuza",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$y=x^2-x-4$ parabola va $y=-2x-2$ to‘g‘ri chiziq berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Grafiklar kesishish nuqtalari abssissalarining yig‘indisini toping.",
+       "answer": [
+        "-1"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Grafiklar bilan chegaralangan shakl yuzini toping.",
+       "answer": [
+        "9/2"
+       ]
+      }
+     ],
+     "explanation": "$x^2+x-2=0$, $x_1=-2,\\ x_2=1$. $S=\\displaystyle\\int_{-2}^{1}(-2x-2-y_{par})\\,dx=\\dfrac{(x_2-x_1)^3}6=\\dfrac{9}{2}$."
+    },
+    {
+     "id": "MS-MATH-2-41",
+     "number": 41,
+     "section": "Geometriya",
+     "topic": "To‘g‘ri burchakli uchburchak va aylanalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "To‘g‘ri burchakli uchburchakning katetlari 32 cm va 60 cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Ichki chizilgan aylana radiusini (cm) toping.",
+       "answer": [
+        "12"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ichki va tashqi chizilgan aylanalar markazlari orasidagi masofaning kvadratini toping.",
+       "answer": [
+        "340"
+       ]
+      }
+     ],
+     "explanation": "Gipotenuza 68, $r=\\dfrac{32+60-68}2=12$, $R=34$. Eyler formulasi: $d^2=R^2-2Rr=340$."
+    },
+    {
+     "id": "MS-MATH-2-42",
+     "number": 42,
+     "section": "Geometriya",
+     "topic": "To‘rtburchaklar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$ABCD$ to‘g‘ri to‘rtburchak shaklidagi qog‘ozda $AB=8$ cm, $BC=12$ cm. Qog‘oz $AC$ diagonal bo‘ylab buklandi, bunda $BC$ va $AD$ tomonlar $E$ nuqtada kesishdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$AE$ kesma uzunligini (cm) toping.",
+       "answer": [
+        "26/3"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ikki qavat bo‘lib qolgan $AEC$ uchburchak yuzini ($cm^2$) toping.",
+       "answer": [
+        "104/3"
+       ]
+      }
+     ],
+     "explanation": "$AE=EC=x$ (diagonaldagi burchaklar teng). $x^2=8^2+(12-x)^2$, $x=\\dfrac{26}{3}$. $S=\\dfrac{AE\\cdot CD}2=\\dfrac{104}{3}$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20190%22%20width%3D%22320%22%20height%3D%22190%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22320%22%20height%3D%22190%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C160%20290%2C160%20290%2C40%2030%2C40%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpolygon%20points%3D%2230%2C160%20290%2C160%20290%2C40%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22160%22%20x2%3D%22290%22%20y2%3D%2240%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%22176%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22176%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22302%22%20y%3D%2236%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%2236%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCD to‘g‘ri to‘rtburchak va AC diagonal"
+    },
+    {
+     "id": "MS-MATH-2-43",
+     "number": 43,
+     "section": "Geometriya",
+     "topic": "Koordinatalar usuli",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Uchlari $A(-2;\\,-1)$, $B(1;\\,3)$, $C(0;\\,7)$ nuqtalarda bo‘lgan uchburchak berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Uchburchak yuzini toping.",
+       "answer": [
+        "8"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$C$ uchidan $AB$ tomonga tushirilgan balandlikni toping.",
+       "answer": [
+        "16/5"
+       ]
+      }
+     ],
+     "explanation": "$\\vec{AB}(3;4)$, $\\vec{AC}(2;8)$. $S=\\frac12|3\\cdot(8)-4\\cdot(2)|=8$. $AB=5$, $h=\\dfrac{2S}{AB}=\\dfrac{16}{5}$."
+    },
+    {
+     "id": "MS-MATH-2-44",
+     "number": 44,
+     "section": "Geometriya",
+     "topic": "Parallelepiped",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$ABCDA_1B_1C_1D_1$ to‘g‘ri burchakli parallelepipedda $AB=2$, $AD=10$, $AA_1=11$.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$AC_1$ diagonal uzunligini toping.",
+       "answer": [
+        "15"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uchlari $A,\\ C,\\ B_1,\\ D_1$ nuqtalarda bo‘lgan piramida hajmini toping.",
+       "answer": [
+        "220/3"
+       ]
+      }
+     ],
+     "explanation": "$AC_1=\\sqrt{2^2+10^2+11^2}=15$. Parallelepipeddan hajmi $\\frac16abc$ bo‘lgan 4 ta burchak piramida olib tashlanadi: $V=abc-\\frac46abc=\\dfrac{220}3$."
+    },
+    {
+     "id": "MS-MATH-2-45",
+     "number": 45,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Statistika",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Yetti o‘quvchining test ballari: 15; 18; 3; 13; 13; 5; $x$. Ballarning o‘rta arifmetigi 10 ga teng.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$x$ ni toping.",
+       "answer": [
+        "3"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shu yetti ballning medianasini toping.",
+       "answer": [
+        "13"
+       ]
+      }
+     ],
+     "explanation": "$x=7\\cdot 10-67=3$. O‘sish tartibida: 3; 3; 5; 13; 13; 15; 18. O‘rtadagi (4-) son — 13."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "questions": [
+    {
+     "id": "MS-MATH-3-1",
+     "number": 1,
+     "section": "Sonlar va amallar",
+     "topic": "Bo‘luvchilar va karralilar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "1080 sonining 20 ga karrali bo‘lgan natural bo‘luvchilari nechta?",
+     "options": [
+      "$10$",
+      "$24$",
+      "$8$",
+      "$32$"
+     ],
+     "answer": 2,
+     "explanation": "$1080:20=54=2^{1}\\cdot 3^{3}$. Izlangan bo‘luvchilar soni 54 ning bo‘luvchilari soniga teng: $(1+1)(3+1)=8$."
+    },
+    {
+     "id": "MS-MATH-3-2",
+     "number": 2,
+     "section": "Sonlar va amallar",
+     "topic": "Qoldiqli bo‘lish",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$13^{50}+8^{75}$ yig‘indini 10 ga bo‘lgandagi qoldiqni toping.",
+     "options": [
+      "$1$",
+      "$7$",
+      "$3$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explanation": "Oxirgi raqamlar 4 davr bilan takrorlanadi: 13 uchun 3, 9, 7, 1; 8 uchun 8, 4, 2, 6. $50$ ni 4 ga bo‘lsak qoldiq 2, demak birinchi had 9 bilan; $75$ da qoldiq 3, ikkinchi had 2 bilan tugaydi. $9+2=11$, qoldiq 1."
+    },
+    {
+     "id": "MS-MATH-3-3",
+     "number": 3,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Foiz va aralashmalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Massasi 180 g bo‘lgan 25% li tuz eritmasiga 50% li eritmadan qo‘shib, 35% li eritma hosil qilindi. 50% li eritmadan necha gramm qo‘shilgan?",
+     "options": [
+      "$140$",
+      "$120$",
+      "$160$",
+      "$100$"
+     ],
+     "answer": 1,
+     "explanation": "$25\\cdot 180+50m=35(180+m)$, bundan $15m=1800$, $m=120$ g."
+    },
+    {
+     "id": "MS-MATH-3-4",
+     "number": 4,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Harakatga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Kater daryo oqimi bo‘ylab 64 km masofani 4 soatda, oqimga qarshi shu masofani 8 soatda bosib o‘tdi. Katerning turg‘un suvdagi tezligini (km/soat) toping.",
+     "options": [
+      "$12$",
+      "$16$",
+      "$8$",
+      "$13$"
+     ],
+     "answer": 0,
+     "explanation": "Oqim bo‘ylab tezlik $16$, oqimga qarshi $8$ km/soat. Turg‘un suvdagi tezlik ular o‘rta arifmetigi: $\\dfrac{16+8}{2}=12$."
+    },
+    {
+     "id": "MS-MATH-3-5",
+     "number": 5,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ildizli ifodalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Soddalashtiring: $\\sqrt{15+2\\sqrt{26}}+\\sqrt{15-2\\sqrt{26}}$.",
+     "options": [
+      "$\\sqrt{2}$",
+      "$2\\sqrt{13}$",
+      "$2\\sqrt{2}$",
+      "$\\sqrt{13}$"
+     ],
+     "answer": 1,
+     "explanation": "$15\\pm2\\sqrt{26}=(\\sqrt{13}\\pm\\sqrt{2})^2$. Ifoda $(\\sqrt{13}+\\sqrt{2})+(\\sqrt{13}-\\sqrt{2})=2\\sqrt{13}$."
+    },
+    {
+     "id": "MS-MATH-3-6",
+     "number": 6,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ildizlarni taqqoslash",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$a=\\sqrt{3},\\ b=\\sqrt[3]{4},\\ c=\\sqrt[6]{86}$ sonlarni o‘sish tartibida joylashtiring.",
+     "options": [
+      "$c<a<b$",
+      "$b<a<c$",
+      "$b<c<a$",
+      "$a<b<c$"
+     ],
+     "answer": 1,
+     "explanation": "6-darajaga ko‘taramiz: $a^6=3^3=27,\\ b^6=4^2=16,\\ c^6=86$. Demak, $b<a<c$."
+    },
+    {
+     "id": "MS-MATH-3-7",
+     "number": 7,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Logarifmik ifodalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\lg2=a$, $\\lg3=b$ bo‘lsa, $\\log_{5}12$ ni $a$ va $b$ orqali ifodalang.",
+     "options": [
+      "$\\dfrac{1-a}{2a+b}$",
+      "$\\dfrac{2a+b}{1+a}$",
+      "$\\dfrac{a+2b}{1-a}$",
+      "$\\dfrac{2a+b}{1-a}$"
+     ],
+     "answer": 3,
+     "explanation": "$\\lg12=\\lg(2^{2}\\cdot3^{1})=2a+b$; $\\lg5=\\lg\\frac{10}2=1-a$. $\\log_{5}12=\\dfrac{\\lg12}{\\lg5}=\\dfrac{2a+b}{1-a}$."
+    },
+    {
+     "id": "MS-MATH-3-8",
+     "number": 8,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Arifmetik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Arifmetik progressiyada $a_{4}+a_{16}=110$. Dastlabki 19 ta hadining yig‘indisini toping.",
+     "options": [
+      "$1100$",
+      "$2090$",
+      "$1045$",
+      "$990$"
+     ],
+     "answer": 2,
+     "explanation": "$4+16=19+1$ bo‘lgani uchun $a_1+a_{19}=110$. $S_{19}=\\dfrac{110}2\\cdot 19=1045$."
+    },
+    {
+     "id": "MS-MATH-3-9",
+     "number": 9,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Cheksiz kamayuvchi geometrik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Cheksiz kamayuvchi geometrik progressiyaning birinchi hadi 7 ga, yig‘indisi $14$ ga teng. Shu progressiya hadlari kvadratlarining yig‘indisini toping.",
+     "options": [
+      "$98$",
+      "$\\dfrac{196}{3}$",
+      "$\\dfrac{196}{5}$",
+      "$196$"
+     ],
+     "answer": 1,
+     "explanation": "$\\dfrac{7}{1-q}=14$, bundan $q=\\frac1{2}$. Kvadratlar ham progressiya: $\\dfrac{b_1^2}{1-q^2}=\\dfrac{49}{1-\\frac1{4}}=\\dfrac{196}{3}$."
+    },
+    {
+     "id": "MS-MATH-3-10",
+     "number": 10,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Qisqa ko‘paytirish formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x-y=2$ va $xy=24$ bo‘lsa, $x^3-y^3$ ning qiymatini toping.",
+     "options": [
+      "$152$",
+      "$104$",
+      "$56$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explanation": "$x^3-y^3=(x-y)((x-y)^2+3xy)$: $2(4+72)=152$."
+    },
+    {
+     "id": "MS-MATH-3-11",
+     "number": 11,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Algebraik kasrlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$a=35$, $b=27$ bo‘lganda $\\left(\\dfrac{a}{a-b}-\\dfrac{b}{a+b}\\right)\\cdot\\dfrac{(a-b)^2}{a^2+b^2}$ ifodaning qiymatini toping.",
+     "options": [
+      "$\\dfrac{1}{62}$",
+      "$\\dfrac{27}{62}$",
+      "$\\dfrac{4}{31}$",
+      "$\\dfrac{31}{4}$"
+     ],
+     "answer": 2,
+     "explanation": "Qavs ichi: $\\dfrac{a^2+ab-ab+b^2}{(a-b)(a+b)}=\\dfrac{a^2+b^2}{(a-b)(a+b)}$. Ko‘paytma $\\dfrac{a-b}{a+b}$ ga teng: $\\dfrac{4}{31}$."
+    },
+    {
+     "id": "MS-MATH-3-12",
+     "number": 12,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ikkilangan burchak formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\sin\\alpha+\\cos\\alpha=\\dfrac{2}{3}$ bo‘lsa, $\\sin2\\alpha$ ni toping.",
+     "options": [
+      "$-\\dfrac{5}{18}$",
+      "$-\\dfrac{5}{9}$",
+      "$\\dfrac{4}{9}$",
+      "$\\dfrac{5}{9}$"
+     ],
+     "answer": 1,
+     "explanation": "Kvadratga ko‘taramiz: $1+\\sin2\\alpha=\\dfrac{4}{9}$, demak $\\sin2\\alpha=-\\dfrac{5}{9}$."
+    },
+    {
+     "id": "MS-MATH-3-13",
+     "number": 13,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ikkilangan burchak formulalari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sin\\alpha=\\dfrac{4}{5}$ va $\\frac{\\pi}2<\\alpha<\\pi$ bo‘lsa, $\\operatorname{tg}2\\alpha$ ni toping.",
+     "options": [
+      "$-\\dfrac{24}{25}$",
+      "$-\\dfrac{24}{7}$",
+      "$\\dfrac{24}{7}$",
+      "$-\\dfrac{8}{3}$"
+     ],
+     "answer": 2,
+     "explanation": "$\\cos\\alpha=-\\dfrac{3}{5}$ (chorak ishorasi), $\\operatorname{tg}\\alpha=-\\dfrac{4}{3}$. $\\operatorname{tg}2\\alpha=\\dfrac{2\\operatorname{tg}\\alpha}{1-\\operatorname{tg}^2\\alpha}=\\dfrac{24}{7}$."
+    },
+    {
+     "id": "MS-MATH-3-14",
+     "number": 14,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Bir jinsli ko‘rsatkichli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$8\\cdot 9^x-30\\cdot 6^x+27\\cdot 4^x=0$ tenglama ildizlari yig‘indisini toping.",
+     "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$2$"
+     ],
+     "answer": 1,
+     "explanation": "$4^x$ ga bo‘lib, $t=\\left(\\frac{3}{2}\\right)^x$ deymiz: $8t^2-30t+27=0$, $t_1=\\dfrac{3}{2},\\ t_2=\\dfrac{9}{4}$. $x_1=1,\\ x_2=2$, yig‘indi 3."
+    },
+    {
+     "id": "MS-MATH-3-15",
+     "number": 15,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\log_{3}(x-6)+\\log_{3}(x+2)=2$ tenglamaning haqiqiy ildizlari yig‘indisini toping.",
+     "options": [
+      "$7$",
+      "$-3$",
+      "$4$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explanation": "$(x-6)(x+2)=9$, ildizlar $7$ va $-3$. Aniqlanish sohasi $x>6$, shuning uchun $-3$ chet ildiz. Javob: 7."
+    },
+    {
+     "id": "MS-MATH-3-16",
+     "number": 16,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Viyet teoremasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x_1$ va $x_2$ — $4x^2-7x-4=0$ tenglama ildizlari. $x_1^2+x_2^2$ ni toping.",
+     "options": [
+      "$\\dfrac{81}{16}$",
+      "$\\dfrac{17}{16}$",
+      "$\\dfrac{49}{16}$",
+      "$57$"
+     ],
+     "answer": 0,
+     "explanation": "$x_1+x_2=\\dfrac{7}{4},\\ x_1x_2=-1$. $(x_1+x_2)^2-2x_1x_2=\\dfrac{49}{16}-2\\cdot\\left(-1\\right)=\\dfrac{81}{16}$."
+    },
+    {
+     "id": "MS-MATH-3-17",
+     "number": 17,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Yangi o‘zgaruvchi kiritish",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$(x^2+2x)^2-2(x^2+2x)-24=0$ tenglama haqiqiy ildizlarining ko‘paytmasini toping.",
+     "options": [
+      "$4$",
+      "$6$",
+      "$-6$",
+      "$-24$"
+     ],
+     "answer": 2,
+     "explanation": "$x^2+2x=t$: $t_1=-4,\\ t_2=6$. $x^2+2x+4=0$ da $D<0$, haqiqiy ildiz yo‘q. $x^2+2x-6=0$ da ko‘paytma $-6$."
+    },
+    {
+     "id": "MS-MATH-3-18",
+     "number": 18,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tengsizliklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\log_{\\frac1{3}}(x-1)\\ge -2$ tengsizlikni yeching.",
+     "options": [
+      "$(-\\infty;\\,10]$",
+      "$(1;\\,10]$",
+      "$[1;\\,10]$",
+      "$[10;\\,+\\infty)$"
+     ],
+     "answer": 1,
+     "explanation": "Asos 1 dan kichik, tengsizlik belgisi almashadi: $0<x-1\\le 9$. Yechim: $(1;10]$."
+    },
+    {
+     "id": "MS-MATH-3-19",
+     "number": 19,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Oraliqlar usuli",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\dfrac{(x-3)(x+7)^2}{x+5}\\le0$ tengsizlikning butun yechimlari yig‘indisini toping.",
+     "options": [
+      "$-11$",
+      "$-4$",
+      "$-14$",
+      "$-16$"
+     ],
+     "answer": 0,
+     "explanation": "$(x+7)^2\\ge0$, shuning uchun $-5<x\\le 3$; bundan tashqari $x=-7$ da ifoda 0 ga teng — u ham yechim. Butun yechimlar: -4 dan 3 gacha va -7. Yig‘indi -11."
+    },
+    {
+     "id": "MS-MATH-3-20",
+     "number": 20,
+     "section": "Funksiyalar",
+     "topic": "Funksiyaning davri",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$y=\\cos^23x-3$ funksiyaning eng kichik musbat davrini toping.",
+     "options": [
+      "$\\dfrac{\\pi}{3}$",
+      "$2\\pi$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{\\pi}{6}$"
+     ],
+     "answer": 0,
+     "explanation": "$\\cos^23x=\\dfrac{1+\\cos 6x}2$, davri $\\dfrac{2\\pi}{6}$."
+    },
+    {
+     "id": "MS-MATH-3-21",
+     "number": 21,
+     "section": "Funksiyalar",
+     "topic": "Teskari funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=\\dfrac{2x-7}{2x+3}$ funksiyaga teskari funksiyaning $x=6$ dagi qiymatini, ya’ni $f^{-1}(6)$ ni toping.",
+     "options": [
+      "$\\dfrac{5}{2}$",
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac{11}{10}$",
+      "$-\\dfrac{5}{2}$"
+     ],
+     "answer": 3,
+     "explanation": "$f(x)=6$ tenglamani yechamiz: $2x-7=6\\cdot(2x+3)$, bundan $x=-\\dfrac{5}{2}$."
+    },
+    {
+     "id": "MS-MATH-3-22",
+     "number": 22,
+     "section": "Matematik analiz asoslari",
+     "topic": "Eng katta va eng kichik qiymat",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=x^3-3x+5$ funksiyaning $[-1;\\,3]$ kesmadagi eng kichik qiymatini toping.",
+     "options": [
+      "$7$",
+      "$23$",
+      "$3$",
+      "$5$"
+     ],
+     "answer": 2,
+     "explanation": "$f'(x)=3x^2-3=0$, $x=\\pm 1$. $f(-1)=7,\\ f(1)=3,\\ f(-1)=7,\\ f(3)=23$. Eng kichiki: 3."
+    },
+    {
+     "id": "MS-MATH-3-23",
+     "number": 23,
+     "section": "Matematik analiz asoslari",
+     "topic": "Aniq integral",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Integralni hisoblang: $\\displaystyle\\int_{-1}^{1}(3x^2+x+3)\\,dx$.",
+     "options": [
+      "$9$",
+      "$-8$",
+      "$\\dfrac{4}{3}$",
+      "$8$"
+     ],
+     "answer": 3,
+     "explanation": "Boshlang‘ich funksiya $F(x)=x^3+\\dfrac{1}{2}x^2+3x$. $F(1)-F(-1)=8$."
+    },
+    {
+     "id": "MS-MATH-3-24",
+     "number": 24,
+     "section": "Geometriya",
+     "topic": "Muntazam ko‘pburchaklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Muntazam ko‘pburchakning ichki burchagi tashqi burchagidan 6 marta katta. Uning diagonallari soni nechta?",
+     "options": [
+      "$77$",
+      "$154$",
+      "$91$",
+      "$14$"
+     ],
+     "answer": 0,
+     "explanation": "Tashqi burchak $x$, ichki $6x$: $7x=180^\\circ$. Tomonlar soni $360^\\circ:x=14$. Diagonallar: $\\dfrac{14\\cdot 11}2=77$."
+    },
+    {
+     "id": "MS-MATH-3-25",
+     "number": 25,
+     "section": "Geometriya",
+     "topic": "To‘g‘ri burchakli uchburchak",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "To‘g‘ri burchakli uchburchakning to‘g‘ri burchagidan tushirilgan balandlik gipotenuzani 18 cm va 32 cm li kesmalarga ajratadi. Uchburchak yuzini ($cm^2$) toping.",
+     "options": [
+      "$1200$",
+      "$288$",
+      "$576$",
+      "$600$"
+     ],
+     "answer": 3,
+     "explanation": "$h=\\sqrt{18\\cdot 32}=24$. $S=\\dfrac{(18+32)\\cdot 24}2=600$."
+    },
+    {
+     "id": "MS-MATH-3-26",
+     "number": 26,
+     "section": "Geometriya",
+     "topic": "Urinuvchi aylanalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Radiuslari 3 cm va 12 cm bo‘lgan aylanalar tashqi ravishda urinadi. Ularning umumiy tashqi urinmasi urinish nuqtalari orasidagi masofani (cm) toping.",
+     "options": [
+      "$6$",
+      "$14$",
+      "$12$",
+      "$15$"
+     ],
+     "answer": 2,
+     "explanation": "Markazlar orasi $3+12=15$, radiuslar farqi 9. $\\sqrt{15^2-9^2}=2\\sqrt{3\\cdot 12}=12$."
+    },
+    {
+     "id": "MS-MATH-3-27",
+     "number": 27,
+     "section": "Geometriya",
+     "topic": "Trapetsiya yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Trapetsiya diagonallari kesishib, asoslariga yopishgan uchburchaklar hosil qiladi. Ularning yuzlari 4 va 36 ga teng. Trapetsiya yuzini toping.",
+     "options": [
+      "$64$",
+      "$40$",
+      "$80$",
+      "$52$"
+     ],
+     "answer": 0,
+     "explanation": "Yon tomonlarga yopishgan ikki uchburchakning har biri yuzi $\\sqrt{4\\cdot 36}=12$. $S=4+36+2\\cdot 12=64$."
+    },
+    {
+     "id": "MS-MATH-3-28",
+     "number": 28,
+     "section": "Geometriya",
+     "topic": "Rombga ichki chizilgan doira",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Diagonallari 6 va 8 ga teng rombga ichki chizilgan doira yuzini toping.",
+     "options": [
+      "$\\dfrac{144}{25}\\pi$",
+      "$\\dfrac{144}{5}\\pi$",
+      "$\\dfrac{576}{25}\\pi$",
+      "$9\\pi$"
+     ],
+     "answer": 0,
+     "explanation": "Tomon $\\sqrt{3^2+4^2}=5$. $r=\\dfrac{S}{2a}=\\dfrac{24}{10}=\\dfrac{12}{5}$. Doira yuzi $\\dfrac{144}{25}\\pi$."
+    },
+    {
+     "id": "MS-MATH-3-29",
+     "number": 29,
+     "section": "Geometriya",
+     "topic": "Perpendikulyar va og‘ma",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Nuqtadan tekislikka uzunliklari 25 cm va 30 cm bo‘lgan ikki og‘ma tushirilgan. Og‘malar proyeksiyalarining ayirmasi 11 cm. Nuqtadan tekislikkacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$25$",
+      "$24$",
+      "$7$",
+      "$23$"
+     ],
+     "answer": 1,
+     "explanation": "Proyeksiyalar $x$ va $x+11$: $25^2-x^2=30^2-(x+11)^2$, $x=7$. $h=\\sqrt{25^2-7^2}=24$."
+    },
+    {
+     "id": "MS-MATH-3-30",
+     "number": 30,
+     "section": "Geometriya",
+     "topic": "Vektorlarning perpendikulyarligi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\vec a(-1;\\,4;\\,3)$ va $\\vec b(2;\\,4;\\,-2)$ vektorlar berilgan. $k$ ning qanday qiymatida $\\vec a+k\\vec b$ vektor $\\vec b$ vektorga perpendikulyar bo‘ladi?",
+     "options": [
+      "$-\\dfrac{4}{13}$",
+      "$\\dfrac{1}{3}$",
+      "$-3$",
+      "$-\\dfrac{1}{3}$"
+     ],
+     "answer": 3,
+     "explanation": "$(\\vec a+k\\vec b)\\cdot\\vec b=0$: $8+24k=0$, $k=-\\dfrac{1}{3}$."
+    },
+    {
+     "id": "MS-MATH-3-31",
+     "number": 31,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "To‘plamlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "1 dan 150 gacha bo‘lgan natural sonlardan nechtasi 4 ga ham, 6 ga ham bo‘linmaydi?",
+     "options": [
+      "$88$",
+      "$138$",
+      "$94$",
+      "$100$"
+     ],
+     "answer": 3,
+     "explanation": "4 ga 37 ta, 6 ga 25 ta, ikkalasiga (EKUK = 12) 12 ta son bo‘linadi. $150-(37+25-12)=100$."
+    },
+    {
+     "id": "MS-MATH-3-32",
+     "number": 32,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Kombinatorika",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "0, 1, 2, 3, 4, 5 raqamlaridan foydalanib, raqamlari takrorlanmaydigan nechta 4 xonali toq son tuzish mumkin?",
+     "options": [
+      "$360$",
+      "$156$",
+      "$144$",
+      "$180$"
+     ],
+     "answer": 2,
+     "explanation": "Oxirgi raqam toq: 3 xil; birinchi raqam 0 emas: 4 xil; qolganlari 12 xil. Jami $3\\cdot 4\\cdot 12=144$."
+    },
+    {
+     "id": "MS-MATH-3-33",
+     "number": 33,
+     "section": "Geometriya",
+     "topic": "Konus",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Konus asosining radiusi 12 cm, balandligi 5 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Konusning hajmi $V\\ (cm^3)$ bo‘lsa, $\\dfrac V\\pi$ ni toping.",
+     "options": [
+      "$240$",
+      "$\\dfrac{12}{5}$",
+      "$156$",
+      "$1872$",
+      "$312$",
+      "$300$"
+     ],
+     "answer": 0,
+     "explanation": "$\\dfrac V\\pi=\\dfrac{12^2\\cdot 5}3=240$."
+    },
+    {
+     "id": "MS-MATH-3-34",
+     "number": 34,
+     "section": "Geometriya",
+     "topic": "Konus",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Konus asosining radiusi 12 cm, balandligi 5 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Konusning to‘la sirti $S\\ (cm^2)$ bo‘lsa, $\\dfrac S\\pi$ ni toping.",
+     "options": [
+      "$240$",
+      "$\\dfrac{12}{5}$",
+      "$156$",
+      "$1872$",
+      "$312$",
+      "$300$"
+     ],
+     "answer": 5,
+     "explanation": "Yasovchi $l=13$. $\\dfrac S\\pi=12(12+13)=300$."
+    },
+    {
+     "id": "MS-MATH-3-35",
+     "number": 35,
+     "section": "Geometriya",
+     "topic": "Konus",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Konus asosining radiusi 12 cm, balandligi 5 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Konusga ichki chizilgan shar radiusini (cm) toping.",
+     "options": [
+      "$240$",
+      "$\\dfrac{12}{5}$",
+      "$156$",
+      "$1872$",
+      "$312$",
+      "$300$"
+     ],
+     "answer": 1,
+     "explanation": "O‘q kesimiga ichki chizilgan aylana radiusi: $r=\\dfrac{12\\cdot 5}{12+13}=\\dfrac{12}{5}$."
+    },
+    {
+     "id": "MS-MATH-3-36",
+     "number": 36,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Yuqori darajali tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$(x+1)(x+2)(x+5)(x+6)=437$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tenglamaning haqiqiy ildizlari nechta?",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Haqiqiy ildizlar ko‘paytmasini toping.",
+       "answer": [
+        "-13"
+       ]
+      }
+     ],
+     "explanation": "$(x^2+7x+6)(x^2+7x+10)=437$. $y=x^2+7x+6$ desak, $y(y+4)=437$, $y=19$ yoki $y=-23$. Birinchisida $D>0$: $x^2+7x-13=0$, 2 ta ildiz, ko‘paytmasi -13; ikkinchisida $D<0$."
+    },
+    {
+     "id": "MS-MATH-3-37",
+     "number": 37,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Trigonometrik tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$2\\sin^2x-5\\sin x-3=0$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Eng kichik musbat ildizini gradusda toping.",
+       "answer": [
+        "210"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tenglamaning $[0;\\,4\\pi]$ kesmadagi ildizlari nechta?",
+       "answer": [
+        "4"
+       ]
+      }
+     ],
+     "explanation": "$\\sin x=-\\dfrac{1}{2}$ yoki $\\sin x=3$ (yechimi yo‘q). Eng kichik musbat ildiz $210^\\circ$; $[0;4\\pi]$ da 4 ta ildiz bor."
+    },
+    {
+     "id": "MS-MATH-3-38",
+     "number": 38,
+     "section": "Funksiyalar",
+     "topic": "Modulli funksiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$f(x)=|x+3|+|x-3|$ funksiya berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Funksiyaning eng kichik qiymatini toping.",
+       "answer": [
+        "6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$f(x)\\le 10$ tengsizlikning butun yechimlari nechta?",
+       "answer": [
+        "11"
+       ]
+      }
+     ],
+     "explanation": "$f(x)$ — -3 va 3 nuqtalargacha masofalar yig‘indisi, eng kichigi 6. $f(x)\\le 10$: $-5\\le x\\le 5$, 11 ta butun son."
+    },
+    {
+     "id": "MS-MATH-3-39",
+     "number": 39,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosila grafigi va ekstremumlar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Rasmda $(a;\\,b)$ oraliqda aniqlangan $f(x)$ funksiyaning $f'(x)$ hosilasi grafigi tasvirlangan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$f(x)$ funksiyaning maksimum nuqtalari nechta?",
+       "answer": [
+        "1"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$f(x)$ funksiyaning minimum nuqtalari nechta?",
+       "answer": [
+        "2"
+       ]
+      }
+     ],
+     "explanation": "Maksimumda $f'$ ishorasi “+” dan “−” ga, minimumda “−” dan “+” ga o‘zgaradi. Grafik o‘qqa urinib o‘tgan nuqtada ishora o‘zgarmaydi — u ekstremum emas. Maksimum: 1 ta, minimum: 2 ta.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20340%20220%22%20width%3D%22340%22%20height%3D%22220%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22340%22%20height%3D%22220%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2210%22%20y1%3D%22110%22%20x2%3D%22332%22%20y2%3D%22110%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0L6%2C3L0%2C6z%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cline%20x1%3D%22170%22%20y1%3D%22212%22%20x2%3D%22170%22%20y2%3D%228%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M50.0%2C180.0L53.0%2C179.1L56.0%2C176.6L59.0%2C172.4L62.0%2C166.6L65.0%2C159.5L68.0%2C151.1L71.0%2C141.8L74.0%2C131.6L77.0%2C121.0L80.0%2C110.0L80.0%2C110.0L83.0%2C102.8L86.0%2C95.8L89.0%2C89.1L92.0%2C83.0L95.0%2C77.5L98.0%2C72.8L101.0%2C69.0L104.0%2C66.3L107.0%2C64.6L110.0%2C64.0L113.0%2C64.6L116.0%2C66.3L119.0%2C69.0L122.0%2C72.8L125.0%2C77.5L128.0%2C83.0L131.0%2C89.1L134.0%2C95.8L137.0%2C102.8L140.0%2C110.0L140.0%2C110.0L143.0%2C122.0L146.0%2C133.8L149.0%2C145.0L152.0%2C155.3L155.0%2C164.4L158.0%2C172.3L161.0%2C178.6L164.0%2C183.2L167.0%2C186.1L170.0%2C187.0L173.0%2C185.1L176.0%2C179.6L179.0%2C171.1L182.0%2C160.4L185.0%2C148.5L188.0%2C136.6L191.0%2C125.9L194.0%2C117.4L197.0%2C111.9L200.0%2C110.0L200.0%2C110.0L203.0%2C111.7L206.0%2C116.8L209.0%2C124.6L212.0%2C134.5L215.0%2C145.5L218.0%2C156.5L221.0%2C166.4L224.0%2C174.2L227.0%2C179.3L230.0%2C181.0L233.0%2C180.1L236.0%2C177.5L239.0%2C173.3L242.0%2C167.4L245.0%2C160.2L248.0%2C151.7L251.0%2C142.2L254.0%2C131.9L257.0%2C121.1L260.0%2C110.0L260.0%2C110.0L263.0%2C99.5L266.0%2C89.3L269.0%2C79.6L272.0%2C70.6L275.0%2C62.6L278.0%2C55.8L281.0%2C50.3L284.0%2C46.3L287.0%2C43.8L290.0%2C43.0%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%2F%3E%3Ctext%20x%3D%22326%22%20y%3D%22130%22%20text-anchor%3D%22middle%22%3Ex%3C%2Ftext%3E%3Ctext%20x%3D%22184%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%2250%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Ea%3C%2Ftext%3E%3Ctext%20x%3D%22290%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Eb%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "f hosilasining grafigi"
+    },
+    {
+     "id": "MS-MATH-3-40",
+     "number": 40,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosila yordamida optimallashtirish",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Tomoni 6 cm bo‘lgan kvadrat kartonning burchaklaridan bir xil kvadratlar kesib olinib, qolgan qismidan usti ochiq quti yasaldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Quti hajmi eng katta bo‘lishi uchun kesilgan kvadrat tomoni necha cm bo‘lishi kerak?",
+       "answer": [
+        "1"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qutining eng katta hajmini ($cm^3$) toping.",
+       "answer": [
+        "16"
+       ]
+      }
+     ],
+     "explanation": "$V(x)=x(6-2x)^2$, $V'(x)=(6-2x)(6-6x)=0$, $x=1$. $V=1\\cdot 4^2=16$."
+    },
+    {
+     "id": "MS-MATH-3-41",
+     "number": 41,
+     "section": "Geometriya",
+     "topic": "Urinma va kesuvchi",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Aylana tashqarisidagi $A$ nuqtadan $AB$ urinma va aylanani $C$ va $D$ nuqtalarda kesuvchi to‘g‘ri chiziq o‘tkazilgan ($C$ nuqta $A$ va $D$ orasida). $AB=16$ cm, $AC=8$ cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$CD$ vatar uzunligini (cm) toping.",
+       "answer": [
+        "24"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$ABC$ uchburchak yuzi 16 $cm^2$ bo‘lsa, $ABD$ uchburchak yuzini ($cm^2$) toping.",
+       "answer": [
+        "64"
+       ]
+      }
+     ],
+     "explanation": "$AB^2=AC\\cdot AD$: $AD=256:8=32$, $CD=32-8=24$. $ABC$ va $ABD$ uchburchaklarning $B$ dan tushirilgan balandligi umumiy: $\\dfrac{S_{ABD}}{S_{ABC}}=\\dfrac{AD}{AC}=4$, $S_{ABD}=64$."
+    },
+    {
+     "id": "MS-MATH-3-42",
+     "number": 42,
+     "section": "Geometriya",
+     "topic": "Aylanaga tashqi chizilgan trapetsiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Teng yonli trapetsiyaga aylana ichki chizilgan. Trapetsiya asoslari 12 cm va 48 cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Trapetsiyaning yon tomonini (cm) toping.",
+       "answer": [
+        "30"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Trapetsiya yuzini ($cm^2$) toping.",
+       "answer": [
+        "720"
+       ]
+      }
+     ],
+     "explanation": "Tashqi chizilgan to‘rtburchakda qarama-qarshi tomonlar yig‘indisi teng: yon tomon $\\dfrac{12+48}2=30$. $h=\\sqrt{12\\cdot 48}=24$, $S=720$."
+    },
+    {
+     "id": "MS-MATH-3-43",
+     "number": 43,
+     "section": "Geometriya",
+     "topic": "Aylana va to‘g‘ri chiziq",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$x^2+y^2+2x-2y-23=0$ aylana va $6x+8y+68=0$ to‘g‘ri chiziq berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Aylana radiusini toping.",
+       "answer": [
+        "5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Aylana nuqtalaridan to‘g‘ri chiziqqacha bo‘lgan eng qisqa masofani toping.",
+       "answer": [
+        "2"
+       ]
+      }
+     ],
+     "explanation": "$(x+1)^2+(y-1)^2=25$, markaz $(-1;1)$, $R=5$. Markazdan to‘g‘ri chiziqqacha $\\dfrac{|-6+8+68|}{10}=7$. Eng qisqa masofa $7-5=2$."
+    },
+    {
+     "id": "MS-MATH-3-44",
+     "number": 44,
+     "section": "Geometriya",
+     "topic": "Konusga ichki chizilgan silindr",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Asosining radiusi 15 cm, balandligi 6 cm bo‘lgan konusga silindr ichki chizilgan (silindrning pastki asosi konus asosida yotadi).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Silindr balandligi 4 cm bo‘lsa, uning asos radiusini (cm) toping.",
+       "answer": [
+        "5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shunday silindrlarning eng katta hajmi $V$ bo‘lsa, $\\dfrac V\\pi$ ni toping.",
+       "answer": [
+        "200"
+       ]
+      }
+     ],
+     "explanation": "O‘xshashlik: $r=\\dfrac{15(6-h)}{6}$, $h=4$ da $r=5$. $V(h)=\\pi r^2h$ hosilasi $h=\\frac{H}3=2$ da nol: $\\dfrac V\\pi=\\left(\\frac23\\cdot 15\\right)^2\\cdot 2=200$."
+    },
+    {
+     "id": "MS-MATH-3-45",
+     "number": 45,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Matematik modellashtirish",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Do‘kon tannarxi 30 ming so‘m bo‘lgan kitobni 45 ming so‘mdan sotganda bir oyda 90 ta kitob sotiladi. Narx har 1 ming so‘mga oshirilganda sotuv 2 taga kamayadi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Narx 51 ming so‘m bo‘lsa, oylik foyda necha ming so‘m bo‘ladi?",
+       "answer": [
+        "1638"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Oylik foyda eng katta bo‘lishi uchun kitob narxi necha ming so‘m bo‘lishi kerak?",
+       "answer": [
+        "60"
+       ]
+      }
+     ],
+     "explanation": "Narx $x$ ming so‘mga oshsa, foyda $f(x)=(15+x)(90-2x)$. $f(6)=1638$. Parabola uchi $x=15$, narx $45+15=60$ ming so‘m."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "questions": [
+    {
+     "id": "MS-MATH-4-1",
+     "number": 1,
+     "section": "Sonlar va amallar",
+     "topic": "EKUB va EKUK",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Ikki natural sonning EKUBi 7 ga, EKUKi 294 ga teng. Shu sonlar yig‘indisining eng kichik qiymatini toping.",
+     "options": [
+      "$91$",
+      "$84$",
+      "$98$",
+      "$301$"
+     ],
+     "answer": 0,
+     "explanation": "Sonlar $7m$ va $7n$, bunda $mn=42$, EKUB(m, n) = 1. $m+n$ eng kichik bo‘lishi uchun $m=6,\\ n=7$: $7\\cdot(6+7)=91$."
+    },
+    {
+     "id": "MS-MATH-4-2",
+     "number": 2,
+     "section": "Sonlar va amallar",
+     "topic": "Davriy o‘nli kasrlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Hisoblang: $(0,(27)+0,3(8))\\cdot 22$.",
+     "options": [
+      "$\\dfrac{130}{9}$",
+      "$\\dfrac{131}{9}$",
+      "$\\dfrac{6853}{450}$",
+      "$\\dfrac{308}{45}$"
+     ],
+     "answer": 1,
+     "explanation": "$0,(27)=\\dfrac{3}{11}$, $0,3(8)=\\dfrac{38-3}{90}=\\dfrac{7}{18}$. Yig‘indini 22 ga ko‘paytirsak: $\\dfrac{131}{9}$."
+    },
+    {
+     "id": "MS-MATH-4-3",
+     "number": 3,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Foizga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Mahsulot narxi avval 10% ga oshirildi, keyin yangi narx 20% ga tushirildi. Shundan so‘ng u 246 400 so‘m bo‘ldi. Mahsulotning dastlabki narxi necha so‘m bo‘lgan?",
+     "options": [
+      "300 000",
+      "260 000",
+      "280 000",
+      "274 000"
+     ],
+     "answer": 2,
+     "explanation": "Dastlabki narx $x$ bo‘lsin: $x\\cdot 1,1\\cdot 0,8=246400$, bundan $x=280000$ so‘m."
+    },
+    {
+     "id": "MS-MATH-4-4",
+     "number": 4,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ishga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Bir ishni birinchi usta 12 soatda, ikkinchi usta 24 soatda bajaradi. Ular 3 soat birga ishlagach, birinchi usta ketdi. Qolgan ishni ikkinchi usta necha soatda tugatadi?",
+     "options": [
+      "$14$",
+      "$21$",
+      "$15$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explanation": "Birgalikda bajarilgan qism: $3\\left(\\frac1{12}+\\frac1{24}\\right)=\\dfrac{3}{8}$. Qolgani $\\dfrac{5}{8}$, ikkinchi ustaga $\\dfrac{5}{8}\\cdot 24=15$ soat kerak."
+    },
+    {
+     "id": "MS-MATH-4-5",
+     "number": 5,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Maxrajni irratsionallikdan qutqarish",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Yig‘indini hisoblang: $\\dfrac1{\\sqrt{4}+\\sqrt{5}}+\\dfrac1{\\sqrt{5}+\\sqrt{6}}+\\ldots+\\dfrac1{\\sqrt{80}+\\sqrt{81}}$.",
+     "options": [
+      "$9$",
+      "$7$",
+      "$11$",
+      "$8$"
+     ],
+     "answer": 1,
+     "explanation": "$\\dfrac1{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k$. Oraliq hadlar qisqaradi: $\\sqrt{81}-\\sqrt{4}=9-2=7$."
+    },
+    {
+     "id": "MS-MATH-4-6",
+     "number": 6,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Darajalarni taqqoslash",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$a=13^{20},\\ b=3^{60},\\ c=2^{80}$ sonlarni o‘sish tartibida joylashtiring.",
+     "options": [
+      "$b<c<a$",
+      "$a<b<c$",
+      "$c<a<b$",
+      "$a<c<b$"
+     ],
+     "answer": 3,
+     "explanation": "Umumiy ko‘rsatkich 20: $a=(13^{1})^{20}=13^{20},\\ b=27^{20},\\ c=16^{20}$. Asoslarni taqqoslaymiz: $a<c<b$."
+    },
+    {
+     "id": "MS-MATH-4-7",
+     "number": 7,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ratsional ko‘rsatkichli daraja",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$x=2^{12}$ bo‘lsa, $\\dfrac{x^{\\frac{3}{4}}\\cdot\\sqrt[6]{x}}{x^{\\frac{5}{12}}}$ ifodaning qiymatini toping.",
+     "options": [
+      "$128$",
+      "$256$",
+      "$64$",
+      "$32$"
+     ],
+     "answer": 2,
+     "explanation": "Ko‘rsatkichlar: $\\frac{3}{4}+\\frac{1}{6}-\\frac{5}{12}=\\dfrac{1}{2}$. $(2^{12})^{\\frac{1}{2}}=2^{6}=64$."
+    },
+    {
+     "id": "MS-MATH-4-8",
+     "number": 8,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Arifmetik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Arifmetik progressiyaning dastlabki $n$ ta hadi yig‘indisi $S_n=5n^2-6n$ formula bilan berilgan. Progressiyaning 15-hadini toping.",
+     "options": [
+      "$1035$",
+      "$129$",
+      "$139$",
+      "$149$"
+     ],
+     "answer": 2,
+     "explanation": "$a_{15}=S_{15}-S_{14}=1035-896=139$."
+    },
+    {
+     "id": "MS-MATH-4-9",
+     "number": 9,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Geometrik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Geometrik progressiyada $b_2=-12$, $b_5=96$. Dastlabki 5 ta hadining yig‘indisini toping.",
+     "options": [
+      "$-126$",
+      "$60$",
+      "$66$",
+      "$72$"
+     ],
+     "answer": 2,
+     "explanation": "$q^3=\\dfrac{b_5}{b_2}=-8$, $q=-2$, $b_1=6$. $S_{5}=\\dfrac{6((-2)^{5}-1)}{-2-1}=66$."
+    },
+    {
+     "id": "MS-MATH-4-10",
+     "number": 10,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Qisqa ko‘paytirish formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x+\\dfrac1x=5$ bo‘lsa, $x^3+\\dfrac1{x^3}$ ning qiymatini toping.",
+     "options": [
+      "$110$",
+      "$125$",
+      "$120$",
+      "$140$"
+     ],
+     "answer": 0,
+     "explanation": "$\\left(x+\\frac1x\\right)^3=x^3+\\frac1{x^3}+3\\left(x+\\frac1x\\right)$, demak $5^3-3\\cdot 5=110$."
+    },
+    {
+     "id": "MS-MATH-4-11",
+     "number": 11,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ko‘phadlar, Bezu teoremasi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$P(x)=x^3+ax^2+6x-1$ ko‘phadni $x-3$ ga bo‘lganda qoldiq -10 ga teng. $a$ ning qiymatini toping.",
+     "options": [
+      "$-6$",
+      "$-5$",
+      "$-7$",
+      "$6$"
+     ],
+     "answer": 0,
+     "explanation": "Bezu teoremasiga ko‘ra $P(3)=-10$: $27+9a+18-1=-10$, bundan $a=-6$."
+    },
+    {
+     "id": "MS-MATH-4-12",
+     "number": 12,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Trigonometrik ifodalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\operatorname{tg}\\alpha=5$ bo‘lsa, $\\dfrac{4\\sin\\alpha+3\\cos\\alpha}{4\\sin\\alpha-6\\cos\\alpha}$ ning qiymatini toping.",
+     "options": [
+      "$\\dfrac{23}{26}$",
+      "$\\dfrac{23}{14}$",
+      "$\\dfrac{17}{26}$",
+      "$-\\dfrac{19}{26}$"
+     ],
+     "answer": 1,
+     "explanation": "Surat va maxrajni $\\cos\\alpha$ ga bo‘lamiz: $\\dfrac{4\\operatorname{tg}\\alpha+3}{4\\operatorname{tg}\\alpha-6}=\\dfrac{23}{14}$."
+    },
+    {
+     "id": "MS-MATH-4-13",
+     "number": 13,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Trigonometrik ayniyatlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sin2\\alpha=\\dfrac{3}{4}$ bo‘lsa, $\\sin^{4}\\alpha+\\cos^{4}\\alpha$ ning qiymatini toping.",
+     "options": [
+      "$\\dfrac{23}{32}$",
+      "$\\dfrac{55}{64}$",
+      "$\\dfrac{41}{32}$",
+      "$\\dfrac{7}{16}$"
+     ],
+     "answer": 0,
+     "explanation": "$\\sin^4\\alpha+\\cos^4\\alpha=1-2\\sin^2\\alpha\\cos^2\\alpha=1-\\frac12\\sin^22\\alpha$ $=\\dfrac{23}{32}$."
+    },
+    {
+     "id": "MS-MATH-4-14",
+     "number": 14,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Ko‘rsatkichli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$9^x-36\\cdot 3^x+243=0$ tenglama ildizlari yig‘indisini toping.",
+     "options": [
+      "$6$",
+      "$7$",
+      "$5$",
+      "$36$"
+     ],
+     "answer": 2,
+     "explanation": "$3^x=t>0$: $t^2-36t+243=0$, $t_1=9,\\ t_2=27$. $x_1=2,\\ x_2=3$, yig‘indi 5."
+    },
+    {
+     "id": "MS-MATH-4-15",
+     "number": 15,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\log_{2}^2x-4\\log_{2}x+3=0$ tenglama ildizlari ko‘paytmasini toping.",
+     "options": [
+      "$4$",
+      "$10$",
+      "$3$",
+      "$16$"
+     ],
+     "answer": 3,
+     "explanation": "$\\log_{2}x=t$: $t_1+t_2=4$. $x_1x_2=2^{t_1+t_2}=2^{4}=16$."
+    },
+    {
+     "id": "MS-MATH-4-16",
+     "number": 16,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Viyet teoremasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x_1$ va $x_2$ — $x^2-3x-3=0$ tenglama ildizlari. $\\dfrac{x_1}{x_2}+\\dfrac{x_2}{x_1}$ ni toping.",
+     "options": [
+      "$-4$",
+      "$-1$",
+      "$-5$",
+      "$-3$"
+     ],
+     "answer": 2,
+     "explanation": "$x_1+x_2=3,\\ x_1x_2=-3$. $\\dfrac{(x_1+x_2)^2-2x_1x_2}{x_1x_2}=\\dfrac{9+6}{-3}=-5$."
+    },
+    {
+     "id": "MS-MATH-4-17",
+     "number": 17,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sqrt{x+33}=x+3$ tenglamaning barcha haqiqiy ildizlari yig‘indisini toping.",
+     "options": [
+      "$4$",
+      "$3$",
+      "$-5$",
+      "$-8$"
+     ],
+     "answer": 1,
+     "explanation": "Kvadratga ko‘tarsak, $x^2+5x-24=0$, ildizlar 3 va -8. Shart $x\\ge -3$: -8 chet ildiz. Javob: 3."
+    },
+    {
+     "id": "MS-MATH-4-18",
+     "number": 18,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tengsizliklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\sqrt{2x+4}<4$ tengsizlikni yeching.",
+     "options": [
+      "$[-2;\\,6)$",
+      "$(-\\infty;\\,6)$",
+      "$(-2;\\,6)$",
+      "$[-2;\\,6]$"
+     ],
+     "answer": 0,
+     "explanation": "Ikki shart: $2x+4\\ge0$, ya’ni $x\\ge -2$, va $2x+4<16$, ya’ni $x<6$. Yechim: $[-2;6)$."
+    },
+    {
+     "id": "MS-MATH-4-19",
+     "number": 19,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Ko‘rsatkichli tengsizliklar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\left(\\dfrac1{2}\\right)^{x^2-6x}\\ge 2^{-7}$ tengsizlikning butun yechimlari nechta?",
+     "options": [
+      "$9$",
+      "$10$",
+      "$7$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explanation": "$2^{-(x^2-6x)}\\ge 2^{-7}$, ya’ni $x^2-6x-7\\le0$, $-1\\le x\\le 7$. Butun yechimlar soni 9."
+    },
+    {
+     "id": "MS-MATH-4-20",
+     "number": 20,
+     "section": "Funksiyalar",
+     "topic": "Juft va toq funksiyalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Quyidagi funksiyalardan qaysi biri toq funksiya?",
+     "options": [
+      "$y=\\sin^2x$",
+      "$y=3^x+3^{-x}$",
+      "$y=2^x-2^{-x}$",
+      "$y=x^3+1$"
+     ],
+     "answer": 2,
+     "explanation": "Toq funksiyada $f(-x)=-f(x)$. $y=2^x-2^{-x}$ uchun bu tenglik bajariladi, qolganlarida bajarilmaydi."
+    },
+    {
+     "id": "MS-MATH-4-21",
+     "number": 21,
+     "section": "Funksiyalar",
+     "topic": "Murakkab funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(3x-3)=x^2-4x-2$ bo‘lsa, $f(-9)$ ni toping.",
+     "options": [
+      "$115$",
+      "$8$",
+      "$10$",
+      "$12$"
+     ],
+     "answer": 2,
+     "explanation": "$3x-3=-9$ dan $x=-2$. $f(-9)=(-2)^2-4\\cdot (-2)-2=10$."
+    },
+    {
+     "id": "MS-MATH-4-22",
+     "number": 22,
+     "section": "Matematik analiz asoslari",
+     "topic": "Urinma tenglamasi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=x^3-3x^2-3x$ funksiya grafigiga $x_0=-1$ abssissali nuqtada o‘tkazilgan urinma tenglamasini toping.",
+     "options": [
+      "$y=6x+5$",
+      "$y=-6x+5$",
+      "$y=6x-1$",
+      "$y=6x-5$"
+     ],
+     "answer": 0,
+     "explanation": "$f'(x)=3x^2-6x-3$, $f'(-1)=6$, $f(-1)=-1$. $y=6(x+1)-1$, ya’ni $y=6x+5$."
+    },
+    {
+     "id": "MS-MATH-4-23",
+     "number": 23,
+     "section": "Matematik analiz asoslari",
+     "topic": "Boshlang‘ich funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=2x-3$ funksiyaning grafigi $(2;\\,4)$ nuqtadan o‘tuvchi boshlang‘ich funksiyasi $F(x)$ bo‘lsa, $F(4)$ ni toping.",
+     "options": [
+      "$2$",
+      "$11$",
+      "$10$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explanation": "$F(x)=x^2-3x+C$. $F(2)=4$ shartdan $C=6$. $F(4)=10$."
+    },
+    {
+     "id": "MS-MATH-4-24",
+     "number": 24,
+     "section": "Geometriya",
+     "topic": "Uchburchak burchaklari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Uchburchakning bir burchagi $20^\\circ$. Qolgan ikki burchagi bissektrisalari kesishganda hosil bo‘lgan o‘tmas burchakni toping.",
+     "options": [
+      "$160^\\circ$",
+      "$100^\\circ$",
+      "$170^\\circ$",
+      "$110^\\circ$"
+     ],
+     "answer": 1,
+     "explanation": "$180^\\circ-\\dfrac{180^\\circ-20^\\circ}2=90^\\circ+10^\\circ=100^\\circ$."
+    },
+    {
+     "id": "MS-MATH-4-25",
+     "number": 25,
+     "section": "Geometriya",
+     "topic": "Uchburchak bissektrisasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$ABC$ uchburchakda $AB=16$, $BC=20$, $AC=9$. $BD$ — bissektrisa. $DC$ kesma uzunligini toping.",
+     "options": [
+      "$4$",
+      "$7$",
+      "$6$",
+      "$5$"
+     ],
+     "answer": 3,
+     "explanation": "$AD:DC=AB:BC=4:5$. $DC=9\\cdot\\dfrac{5}{9}=5$."
+    },
+    {
+     "id": "MS-MATH-4-26",
+     "number": 26,
+     "section": "Geometriya",
+     "topic": "Ichki va tashqi chizilgan aylanalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Tomonlari 9, 10 va 17 ga teng uchburchakka tashqi chizilgan aylana radiusini toping.",
+     "options": [
+      "$\\dfrac{85}{16}$",
+      "$2$",
+      "$\\dfrac{85}{4}$",
+      "$\\dfrac{85}{8}$"
+     ],
+     "answer": 3,
+     "explanation": "Geron formulasi: $p=18$, $S=\\sqrt{18\\cdot 9\\cdot 8\\cdot 1}=36$. $R=\\dfrac{abc}{4S}=\\dfrac{1530}{144}=\\dfrac{85}{8}$."
+    },
+    {
+     "id": "MS-MATH-4-27",
+     "number": 27,
+     "section": "Geometriya",
+     "topic": "Parallelogramm yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$ABCD$ parallelogrammning yuzi 70 ga teng. $BC$ tomonda $E$ nuqta $BE:EC=2:3$ nisbatda olingan. $AE$ va $BD$ kesmalar $F$ nuqtada kesishadi. $BEF$ uchburchak yuzini toping.",
+     "options": [
+      "$5$",
+      "$6$",
+      "$4$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explanation": "$\\triangle BEF\\sim\\triangle DAF$, $k=\\dfrac{BE}{AD}=\\dfrac{2}{5}$. $S_{ABE}=\\dfrac{2}{5}\\cdot\\dfrac{70}2=14$, $EF:EA=2:7$, shuning uchun $S_{BEF}=14\\cdot\\dfrac{2}{7}=4$."
+    },
+    {
+     "id": "MS-MATH-4-28",
+     "number": 28,
+     "section": "Geometriya",
+     "topic": "Doira va halqa yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Ikki konsentrik aylanadan kattasining 22 cm li vatari kichigiga urinadi. Aylanalar orasidagi halqa yuzini ($cm^2$) toping.",
+     "options": [
+      "$242\\pi$",
+      "$22\\pi$",
+      "$484\\pi$",
+      "$121\\pi$"
+     ],
+     "answer": 3,
+     "explanation": "$R^2-r^2=\\left(\\frac{22}2\\right)^2=121$ (Pifagor). $S=\\pi(R^2-r^2)=121\\pi$."
+    },
+    {
+     "id": "MS-MATH-4-29",
+     "number": 29,
+     "section": "Geometriya",
+     "topic": "Nuqtadan tekislikkacha masofa",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Nuqta tomonlari 10 cm va 24 cm bo‘lgan to‘g‘ri to‘rtburchakning har bir uchidan 85 cm masofada yotadi. Nuqtadan to‘rtburchak tekisligigacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$83$",
+      "$86$",
+      "$84$",
+      "$72$"
+     ],
+     "answer": 2,
+     "explanation": "Nuqta proyeksiyasi — diagonallar kesishish nuqtasi. Diagonal 26, yarmi 13. $h=\\sqrt{85^2-13^2}=84$."
+    },
+    {
+     "id": "MS-MATH-4-30",
+     "number": 30,
+     "section": "Geometriya",
+     "topic": "Vektorlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$|\\vec a|=2$, $|\\vec b|=3$, vektorlar orasidagi burchak $60^\\circ$. $|3\\vec a-\\vec b|$ ni toping.",
+     "options": [
+      "$3\\sqrt{5}$",
+      "$9$",
+      "$3\\sqrt{7}$",
+      "$3\\sqrt{3}$"
+     ],
+     "answer": 3,
+     "explanation": "$|3\\vec a-\\vec b|^2=9\\cdot 4-2\\cdot 3\\cdot 2\\cdot 3\\cos 60^\\circ+9=27$, uzunlik $3\\sqrt{3}$."
+    },
+    {
+     "id": "MS-MATH-4-31",
+     "number": 31,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ma’lumotlar tahlili",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "11 ta sonning o‘rta arifmetigi 14 ga teng. Ulardan biri olib tashlangach, qolganlarining o‘rta arifmetigi 12 ga teng bo‘ldi. Olib tashlangan sonni toping.",
+     "options": [
+      "$16$",
+      "$45$",
+      "$12$",
+      "$34$"
+     ],
+     "answer": 3,
+     "explanation": "$11\\cdot 14-10\\cdot 12=154-120=34$."
+    },
+    {
+     "id": "MS-MATH-4-32",
+     "number": 32,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ehtimollik",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Guruhda 5 nafar qiz va 6 nafar o‘g‘il bola bor. Tasodifiy tanlangan 3 nafar o‘quvchining roppa-rosa 2 nafari qiz bo‘lish ehtimolini toping.",
+     "options": [
+      "$\\dfrac{5}{11}$",
+      "$\\dfrac{2}{33}$",
+      "$\\dfrac{2}{3}$",
+      "$\\dfrac{4}{11}$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{C_{5}^2\\cdot C_{6}^1}{C_{11}^3}=\\dfrac{10\\cdot 6}{165}=\\dfrac{4}{11}$."
+    },
+    {
+     "id": "MS-MATH-4-33",
+     "number": 33,
+     "section": "Geometriya",
+     "topic": "Muntazam to‘rtburchakli piramida",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "$SABCD$ muntazam to‘rtburchakli piramidada asos tomoni 24 cm, balandligi 16 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Piramida hajmini ($cm^3$) toping.",
+     "options": [
+      "$\\dfrac{48}{11}$",
+      "$960$",
+      "$\\dfrac{48}{5}$",
+      "$3072$",
+      "$1920$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explanation": "$V=\\frac13\\cdot 24^2\\cdot 16=3072$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20280%20230%22%20width%3D%22280%22%20height%3D%22230%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22280%22%20height%3D%22230%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C190%20180%2C190%20250%2C140%20140%2C25%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22180%22%20y2%3D%22190%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22190%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22250%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22140%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ctext%20x%3D%22140%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3ES%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22185%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22264%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22132%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%3EO%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "SABCD piramida, O — asos markazi"
+    },
+    {
+     "id": "MS-MATH-4-34",
+     "number": 34,
+     "section": "Geometriya",
+     "topic": "Muntazam to‘rtburchakli piramida",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "$SABCD$ muntazam to‘rtburchakli piramidada asos tomoni 24 cm, balandligi 16 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Piramida yon sirtini ($cm^2$) toping.",
+     "options": [
+      "$\\dfrac{48}{11}$",
+      "$960$",
+      "$\\dfrac{48}{5}$",
+      "$3072$",
+      "$1920$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explanation": "Apofema $\\sqrt{16^2+12^2}=20$. $S_{yon}=\\frac12\\cdot 4\\cdot 24\\cdot 20=960$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20280%20230%22%20width%3D%22280%22%20height%3D%22230%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22280%22%20height%3D%22230%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C190%20180%2C190%20250%2C140%20140%2C25%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22180%22%20y2%3D%22190%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22190%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22250%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22140%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ctext%20x%3D%22140%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3ES%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22185%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22264%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22132%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%3EO%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "SABCD piramida, O — asos markazi"
+    },
+    {
+     "id": "MS-MATH-4-35",
+     "number": 35,
+     "section": "Geometriya",
+     "topic": "Muntazam to‘rtburchakli piramida",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "$SABCD$ muntazam to‘rtburchakli piramidada asos tomoni 24 cm, balandligi 16 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Piramidaga ichki chizilgan shar radiusini (cm) toping.",
+     "options": [
+      "$\\dfrac{48}{11}$",
+      "$960$",
+      "$\\dfrac{48}{5}$",
+      "$3072$",
+      "$1920$",
+      "$6$"
+     ],
+     "answer": 5,
+     "explanation": "$r=\\dfrac{3V}{S_{to‘la}}=\\dfrac{9216}{960+576}=6$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20280%20230%22%20width%3D%22280%22%20height%3D%22230%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22280%22%20height%3D%22230%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C190%20180%2C190%20250%2C140%20140%2C25%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22180%22%20y2%3D%22190%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22190%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22250%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cline%20x1%3D%22140%22%20y1%3D%2225%22%20x2%3D%22140%22%20y2%3D%22165%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ctext%20x%3D%22140%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3ES%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22185%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22264%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22132%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%3EO%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "SABCD piramida, O — asos markazi"
+    },
+    {
+     "id": "MS-MATH-4-36",
+     "number": 36,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Modulli tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$|x^2-8x+2|=2$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tenglamaning haqiqiy ildizlari nechta?",
+       "answer": [
+        "4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Haqiqiy ildizlar yig‘indisini toping.",
+       "answer": [
+        "16"
+       ]
+      }
+     ],
+     "explanation": "$x^2-8x+2=2$ — 2 ta ildiz, $x^2-8x+2=-2$ — 2 ta ildiz. Ildizlar $x=4$ ga nisbatan simmetrik, shuning uchun yig‘indi $4\\cdot 4=16$."
+    },
+    {
+     "id": "MS-MATH-4-37",
+     "number": 37,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Trigonometrik tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$\\cos 7x=\\cos 5x$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Eng kichik musbat ildizini gradusda toping.",
+       "answer": [
+        "30"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tenglamaning $[0;\\,2\\pi]$ kesmadagi ildizlari nechta?",
+       "answer": [
+        "13"
+       ]
+      }
+     ],
+     "explanation": "$x=\\dfrac{2\\pi k}{2}$ yoki $x=\\dfrac{2\\pi k}{12}$. Eng kichik musbati $\\dfrac{360^\\circ}{12}=30^\\circ$. $[0;2\\pi]$ da ikki to‘plamning takrorlanmagan ildizlari 13 ta."
+    },
+    {
+     "id": "MS-MATH-4-38",
+     "number": 38,
+     "section": "Funksiyalar",
+     "topic": "Kvadrat funksiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$f(x)=-x^2-x+12$ funksiya berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Funksiyaning eng katta qiymatini toping.",
+       "answer": [
+        "49/4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Grafikning koordinata o‘qlari bilan kesishgan uchta nuqtasi hosil qilgan uchburchak yuzini toping.",
+       "answer": [
+        "42"
+       ]
+      }
+     ],
+     "explanation": "Uchi $x_0=-\\dfrac{1}{2}$, $f(x_0)=\\dfrac{49}{4}$. Nollari -4 va 3, $f(0)=12$: $S=\\dfrac{7\\cdot 12}2=42$."
+    },
+    {
+     "id": "MS-MATH-4-39",
+     "number": 39,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosilaning fizik ma’nosi",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Moddiy nuqta to‘g‘ri chiziq bo‘ylab $s(t)=t^3-9t^2+31t$ qonun bo‘yicha harakatlanadi ($s$ — metr, $t$ — sekund).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$t=4$ s dagi oniy tezlikni (m/s) toping.",
+       "answer": [
+        "7"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Harakat davomidagi eng kichik tezlikni (m/s) toping.",
+       "answer": [
+        "4"
+       ]
+      }
+     ],
+     "explanation": "$v(t)=s'(t)=3t^2-18t+31$, $v(4)=7$. $v'(t)=6t-18=0$, $t=3$, $v(3)=4$."
+    },
+    {
+     "id": "MS-MATH-4-40",
+     "number": 40,
+     "section": "Matematik analiz asoslari",
+     "topic": "Integral yordamida yuza",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$y=x^2-5x+9$ parabola va $y=x+4$ to‘g‘ri chiziq berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Grafiklar kesishish nuqtalari abssissalarining yig‘indisini toping.",
+       "answer": [
+        "6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Grafiklar bilan chegaralangan shakl yuzini toping.",
+       "answer": [
+        "32/3"
+       ]
+      }
+     ],
+     "explanation": "$x^2-6x+5=0$, $x_1=1,\\ x_2=5$. $S=\\displaystyle\\int_{1}^{5}(x+4-y_{par})\\,dx=\\dfrac{(x_2-x_1)^3}6=\\dfrac{32}{3}$."
+    },
+    {
+     "id": "MS-MATH-4-41",
+     "number": 41,
+     "section": "Geometriya",
+     "topic": "To‘g‘ri burchakli uchburchak va aylanalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "To‘g‘ri burchakli uchburchakning katetlari 28 cm va 96 cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Ichki chizilgan aylana radiusini (cm) toping.",
+       "answer": [
+        "12"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ichki va tashqi chizilgan aylanalar markazlari orasidagi masofaning kvadratini toping.",
+       "answer": [
+        "1300"
+       ]
+      }
+     ],
+     "explanation": "Gipotenuza 100, $r=\\dfrac{28+96-100}2=12$, $R=50$. Eyler formulasi: $d^2=R^2-2Rr=1300$."
+    },
+    {
+     "id": "MS-MATH-4-42",
+     "number": 42,
+     "section": "Geometriya",
+     "topic": "To‘rtburchaklar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$ABCD$ to‘g‘ri to‘rtburchak shaklidagi qog‘ozda $AB=8$ cm, $BC=16$ cm. Qog‘oz $AC$ diagonal bo‘ylab buklandi, bunda $BC$ va $AD$ tomonlar $E$ nuqtada kesishdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$AE$ kesma uzunligini (cm) toping.",
+       "answer": [
+        "10"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ikki qavat bo‘lib qolgan $AEC$ uchburchak yuzini ($cm^2$) toping.",
+       "answer": [
+        "40"
+       ]
+      }
+     ],
+     "explanation": "$AE=EC=x$ (diagonaldagi burchaklar teng). $x^2=8^2+(16-x)^2$, $x=10$. $S=\\dfrac{AE\\cdot CD}2=40$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20190%22%20width%3D%22320%22%20height%3D%22190%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22320%22%20height%3D%22190%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C160%20290%2C160%20290%2C40%2030%2C40%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpolygon%20points%3D%2230%2C160%20290%2C160%20290%2C40%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22160%22%20x2%3D%22290%22%20y2%3D%2240%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%22176%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22176%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22302%22%20y%3D%2236%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%2236%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCD to‘g‘ri to‘rtburchak va AC diagonal"
+    },
+    {
+     "id": "MS-MATH-4-43",
+     "number": 43,
+     "section": "Geometriya",
+     "topic": "Koordinatalar usuli",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Uchlari $A(-5;\\,-3)$, $B(-1;\\,0)$, $C(-1;\\,-5)$ nuqtalarda bo‘lgan uchburchak berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Uchburchak yuzini toping.",
+       "answer": [
+        "10"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$C$ uchidan $AB$ tomonga tushirilgan balandlikni toping.",
+       "answer": [
+        "4"
+       ]
+      }
+     ],
+     "explanation": "$\\vec{AB}(4;3)$, $\\vec{AC}(4;-2)$. $S=\\frac12|4\\cdot(-2)-3\\cdot(4)|=10$. $AB=5$, $h=\\dfrac{2S}{AB}=4$."
+    },
+    {
+     "id": "MS-MATH-4-44",
+     "number": 44,
+     "section": "Geometriya",
+     "topic": "Parallelepiped",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$ABCDA_1B_1C_1D_1$ to‘g‘ri burchakli parallelepipedda $AB=4$, $AD=4$, $AA_1=7$.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$AC_1$ diagonal uzunligini toping.",
+       "answer": [
+        "9"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uchlari $A,\\ C,\\ B_1,\\ D_1$ nuqtalarda bo‘lgan piramida hajmini toping.",
+       "answer": [
+        "112/3"
+       ]
+      }
+     ],
+     "explanation": "$AC_1=\\sqrt{4^2+4^2+7^2}=9$. Parallelepipeddan hajmi $\\frac16abc$ bo‘lgan 4 ta burchak piramida olib tashlanadi: $V=abc-\\frac46abc=\\dfrac{112}3$."
+    },
+    {
+     "id": "MS-MATH-4-45",
+     "number": 45,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ehtimollik",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Qutida 6 ta oq va 3 ta qora shar bor.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tavakkaliga olingan 2 ta sharning turli rangda bo‘lish ehtimolini toping.",
+       "answer": [
+        "1/2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tavakkaliga olingan 3 ta shar ichida kamida bittasi qora bo‘lish ehtimolini toping.",
+       "answer": [
+        "16/21"
+       ]
+      }
+     ],
+     "explanation": "a) $\\dfrac{6\\cdot 3}{C_{9}^2}=\\dfrac{1}{2}$. b) Qarama-qarshi hodisa — uchalasi oq: $1-\\dfrac{C_{6}^3}{C_{9}^3}=1-\\dfrac{5}{21}=\\dfrac{16}{21}$."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "questions": [
+    {
+     "id": "MS-MATH-5-1",
+     "number": 1,
+     "section": "Sonlar va amallar",
+     "topic": "Bo‘luvchilar va karralilar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "360 sonining 20 ga karrali bo‘lgan natural bo‘luvchilari nechta?",
+     "options": [
+      "$8$",
+      "$6$",
+      "$18$",
+      "$24$"
+     ],
+     "answer": 1,
+     "explanation": "$360:20=18=2^{1}\\cdot 3^{2}$. Izlangan bo‘luvchilar soni 18 ning bo‘luvchilari soniga teng: $(1+1)(2+1)=6$."
+    },
+    {
+     "id": "MS-MATH-5-2",
+     "number": 2,
+     "section": "Sonlar va amallar",
+     "topic": "Qoldiqli bo‘lish",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$17^{57}+12^{50}$ yig‘indini 10 ga bo‘lgandagi qoldiqni toping.",
+     "options": [
+      "$7$",
+      "$3$",
+      "$5$",
+      "$1$"
+     ],
+     "answer": 3,
+     "explanation": "Oxirgi raqamlar 4 davr bilan takrorlanadi: 17 uchun 7, 9, 3, 1; 12 uchun 2, 4, 8, 6. $57$ ni 4 ga bo‘lsak qoldiq 1, demak birinchi had 7 bilan; $50$ da qoldiq 2, ikkinchi had 4 bilan tugaydi. $7+4=11$, qoldiq 1."
+    },
+    {
+     "id": "MS-MATH-5-3",
+     "number": 3,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Foiz va aralashmalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Massasi 80 g bo‘lgan 20% li tuz eritmasiga 45% li eritmadan qo‘shib, 40% li eritma hosil qilindi. 45% li eritmadan necha gramm qo‘shilgan?",
+     "options": [
+      "$300$",
+      "$360$",
+      "$320$",
+      "$340$"
+     ],
+     "answer": 2,
+     "explanation": "$20\\cdot 80+45m=40(80+m)$, bundan $5m=1600$, $m=320$ g."
+    },
+    {
+     "id": "MS-MATH-5-4",
+     "number": 4,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Harakatga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Kater daryo oqimi bo‘ylab 48 km masofani 3 soatda, oqimga qarshi shu masofani 4 soatda bosib o‘tdi. Katerning turg‘un suvdagi tezligini (km/soat) toping.",
+     "options": [
+      "$15$",
+      "$12$",
+      "$14$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explanation": "Oqim bo‘ylab tezlik $16$, oqimga qarshi $12$ km/soat. Turg‘un suvdagi tezlik ular o‘rta arifmetigi: $\\dfrac{16+12}{2}=14$."
+    },
+    {
+     "id": "MS-MATH-5-5",
+     "number": 5,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ildizli ifodalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Soddalashtiring: $\\sqrt{13+2\\sqrt{40}}-\\sqrt{13-2\\sqrt{40}}$.",
+     "options": [
+      "$2\\sqrt{5}$",
+      "$\\sqrt{5}$",
+      "$4\\sqrt{2}$",
+      "$2\\sqrt{2}$"
+     ],
+     "answer": 0,
+     "explanation": "$13\\pm2\\sqrt{40}=(\\sqrt{8}\\pm\\sqrt{5})^2$. Ifoda $(\\sqrt{8}+\\sqrt{5})-(\\sqrt{8}-\\sqrt{5})=2\\sqrt{5}$."
+    },
+    {
+     "id": "MS-MATH-5-6",
+     "number": 6,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ildizlarni taqqoslash",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$a=\\sqrt{6},\\ b=\\sqrt[3]{11},\\ c=\\sqrt[6]{76}$ sonlarni o‘sish tartibida joylashtiring.",
+     "options": [
+      "$c<b<a$",
+      "$c<a<b$",
+      "$a<b<c$",
+      "$b<c<a$"
+     ],
+     "answer": 0,
+     "explanation": "6-darajaga ko‘taramiz: $a^6=6^3=216,\\ b^6=11^2=121,\\ c^6=76$. Demak, $c<b<a$."
+    },
+    {
+     "id": "MS-MATH-5-7",
+     "number": 7,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Irratsional ifodalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Hisoblang: $\\left(\\dfrac1{\\sqrt{27}-5}-\\dfrac1{\\sqrt{27}+5}\\right)\\cdot 5$.",
+     "options": [
+      "$-25$",
+      "$\\dfrac{25}{2}$",
+      "$\\dfrac{25}{26}$",
+      "$25$"
+     ],
+     "answer": 3,
+     "explanation": "Umumiy maxraj: $(\\sqrt{27}-5)(\\sqrt{27}+5)=27-25=2$. Surat: $(\\sqrt{27}+5)-(\\sqrt{27}-5)=10$. Javob: $\\dfrac{10\\cdot 5}{2}=25$."
+    },
+    {
+     "id": "MS-MATH-5-8",
+     "number": 8,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Arifmetik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Arifmetik progressiyada $a_{6}+a_{12}=66$. Dastlabki 17 ta hadining yig‘indisini toping.",
+     "options": [
+      "$528$",
+      "$561$",
+      "$1122$",
+      "$594$"
+     ],
+     "answer": 1,
+     "explanation": "$6+12=17+1$ bo‘lgani uchun $a_1+a_{17}=66$. $S_{17}=\\dfrac{66}2\\cdot 17=561$."
+    },
+    {
+     "id": "MS-MATH-5-9",
+     "number": 9,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Cheksiz kamayuvchi geometrik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Cheksiz kamayuvchi geometrik progressiyaning birinchi hadi 5 ga, yig‘indisi $10$ ga teng. Shu progressiya hadlari kvadratlarining yig‘indisini toping.",
+     "options": [
+      "$100$",
+      "$20$",
+      "$50$",
+      "$\\dfrac{100}{3}$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{5}{1-q}=10$, bundan $q=\\frac1{2}$. Kvadratlar ham progressiya: $\\dfrac{b_1^2}{1-q^2}=\\dfrac{25}{1-\\frac1{4}}=\\dfrac{100}{3}$."
+    },
+    {
+     "id": "MS-MATH-5-10",
+     "number": 10,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Qisqa ko‘paytirish formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x-y=4$ va $xy=12$ bo‘lsa, $x^3-y^3$ ning qiymatini toping.",
+     "options": [
+      "$112$",
+      "$64$",
+      "$208$",
+      "$160$"
+     ],
+     "answer": 2,
+     "explanation": "$x^3-y^3=(x-y)((x-y)^2+3xy)$: $4(16+36)=208$."
+    },
+    {
+     "id": "MS-MATH-5-11",
+     "number": 11,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Algebraik kasrlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$a=13$, $b=2$ bo‘lganda $\\left(\\dfrac{a}{a-b}-\\dfrac{b}{a+b}\\right)\\cdot\\dfrac{(a-b)^2}{a^2+b^2}$ ifodaning qiymatini toping.",
+     "options": [
+      "$\\dfrac{2}{15}$",
+      "$\\dfrac{1}{15}$",
+      "$\\dfrac{15}{11}$",
+      "$\\dfrac{11}{15}$"
+     ],
+     "answer": 3,
+     "explanation": "Qavs ichi: $\\dfrac{a^2+ab-ab+b^2}{(a-b)(a+b)}=\\dfrac{a^2+b^2}{(a-b)(a+b)}$. Ko‘paytma $\\dfrac{a-b}{a+b}$ ga teng: $\\dfrac{11}{15}$."
+    },
+    {
+     "id": "MS-MATH-5-12",
+     "number": 12,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ikkilangan burchak formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\sin\\alpha-\\cos\\alpha=\\dfrac{5}{4}$ bo‘lsa, $\\sin2\\alpha$ ni toping.",
+     "options": [
+      "$\\dfrac{9}{16}$",
+      "$-\\dfrac{9}{16}$",
+      "$\\dfrac{25}{16}$",
+      "$-\\dfrac{9}{32}$"
+     ],
+     "answer": 1,
+     "explanation": "Kvadratga ko‘taramiz: $1-\\sin2\\alpha=\\dfrac{25}{16}$, demak $\\sin2\\alpha=-\\dfrac{9}{16}$."
+    },
+    {
+     "id": "MS-MATH-5-13",
+     "number": 13,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ikkilangan burchak formulalari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sin\\alpha=-\\dfrac{3}{5}$ va $\\pi<\\alpha<\\frac{3\\pi}2$ bo‘lsa, $\\operatorname{tg}2\\alpha$ ni toping.",
+     "options": [
+      "$\\dfrac{24}{7}$",
+      "$-\\dfrac{24}{7}$",
+      "$\\dfrac{3}{2}$",
+      "$\\dfrac{24}{25}$"
+     ],
+     "answer": 0,
+     "explanation": "$\\cos\\alpha=-\\dfrac{4}{5}$ (chorak ishorasi), $\\operatorname{tg}\\alpha=\\dfrac{3}{4}$. $\\operatorname{tg}2\\alpha=\\dfrac{2\\operatorname{tg}\\alpha}{1-\\operatorname{tg}^2\\alpha}=\\dfrac{24}{7}$."
+    },
+    {
+     "id": "MS-MATH-5-14",
+     "number": 14,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Bir jinsli ko‘rsatkichli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$45\\cdot 25^x-152\\cdot 15^x+75\\cdot 9^x=0$ tenglama ildizlari yig‘indisini toping.",
+     "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explanation": "$9^x$ ga bo‘lib, $t=\\left(\\frac{5}{3}\\right)^x$ deymiz: $45t^2-152t+75=0$, $t_1=\\dfrac{3}{5},\\ t_2=\\dfrac{25}{9}$. $x_1=-1,\\ x_2=2$, yig‘indi 1."
+    },
+    {
+     "id": "MS-MATH-5-15",
+     "number": 15,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\log_{6}(x-2)+\\log_{6}(x+14)=2$ tenglamaning haqiqiy ildizlari yig‘indisini toping.",
+     "options": [
+      "$-12$",
+      "$5$",
+      "$-16$",
+      "$4$"
+     ],
+     "answer": 3,
+     "explanation": "$(x-2)(x+14)=36$, ildizlar $4$ va $-16$. Aniqlanish sohasi $x>2$, shuning uchun $-16$ chet ildiz. Javob: 4."
+    },
+    {
+     "id": "MS-MATH-5-16",
+     "number": 16,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Viyet teoremasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x_1$ va $x_2$ — $2x^2-9x-4=0$ tenglama ildizlari. $x_1^2+x_2^2$ ni toping.",
+     "options": [
+      "$\\dfrac{81}{4}$",
+      "$89$",
+      "$\\dfrac{65}{4}$",
+      "$\\dfrac{97}{4}$"
+     ],
+     "answer": 3,
+     "explanation": "$x_1+x_2=\\dfrac{9}{2},\\ x_1x_2=-2$. $(x_1+x_2)^2-2x_1x_2=\\dfrac{81}{4}-2\\cdot\\left(-2\\right)=\\dfrac{97}{4}$."
+    },
+    {
+     "id": "MS-MATH-5-17",
+     "number": 17,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Modulli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$|x+5|+|x+2|=9$ tenglama ildizlari ko‘paytmasini toping.",
+     "options": [
+      "$-7$",
+      "$8$",
+      "$-8$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explanation": "$x<-5$ da $-7-2x=9$, $x=-8$; $x>-2$ da $2x+7=9$, $x=1$; oraliqda chap tomon 3 ga teng — ildiz yo‘q. Ko‘paytma: $-8$."
+    },
+    {
+     "id": "MS-MATH-5-18",
+     "number": 18,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tengsizliklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\log_{\\frac1{3}}(x-2)\\ge -2$ tengsizlikni yeching.",
+     "options": [
+      "$[2;\\,11]$",
+      "$(-\\infty;\\,11]$",
+      "$[11;\\,+\\infty)$",
+      "$(2;\\,11]$"
+     ],
+     "answer": 3,
+     "explanation": "Asos 1 dan kichik, tengsizlik belgisi almashadi: $0<x-2\\le 9$. Yechim: $(2;11]$."
+    },
+    {
+     "id": "MS-MATH-5-19",
+     "number": 19,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Oraliqlar usuli",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\dfrac{(x-2)(x+8)^2}{x+6}\\le0$ tengsizlikning butun yechimlari yig‘indisini toping.",
+     "options": [
+      "$-12$",
+      "$-26$",
+      "$-22$",
+      "$-20$"
+     ],
+     "answer": 3,
+     "explanation": "$(x+8)^2\\ge0$, shuning uchun $-6<x\\le 2$; bundan tashqari $x=-8$ da ifoda 0 ga teng — u ham yechim. Butun yechimlar: -5 dan 2 gacha va -8. Yig‘indi -20."
+    },
+    {
+     "id": "MS-MATH-5-20",
+     "number": 20,
+     "section": "Funksiyalar",
+     "topic": "Funksiyaning davri",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$y=\\cos^22x-3$ funksiyaning eng kichik musbat davrini toping.",
+     "options": [
+      "$\\dfrac{\\pi}{2}$",
+      "$2\\pi$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\pi$"
+     ],
+     "answer": 0,
+     "explanation": "$\\cos^22x=\\dfrac{1+\\cos 4x}2$, davri $\\dfrac{2\\pi}{4}$."
+    },
+    {
+     "id": "MS-MATH-5-21",
+     "number": 21,
+     "section": "Funksiyalar",
+     "topic": "Teskari funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=\\dfrac{3x-5}{2x+4}$ funksiyaga teskari funksiyaning $x=2$ dagi qiymatini, ya’ni $f^{-1}(2)$ ni toping.",
+     "options": [
+      "$3$",
+      "$13$",
+      "$-13$",
+      "$\\dfrac{1}{8}$"
+     ],
+     "answer": 2,
+     "explanation": "$f(x)=2$ tenglamani yechamiz: $3x-5=2\\cdot(2x+4)$, bundan $x=-13$."
+    },
+    {
+     "id": "MS-MATH-5-22",
+     "number": 22,
+     "section": "Matematik analiz asoslari",
+     "topic": "Eng katta va eng kichik qiymat",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=x^3-3x+6$ funksiyaning $[-2;\\,3]$ kesmadagi eng katta qiymatini toping.",
+     "options": [
+      "$4$",
+      "$6$",
+      "$24$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explanation": "$f'(x)=3x^2-3=0$, $x=\\pm 1$. $f(-1)=8,\\ f(1)=4,\\ f(-2)=4,\\ f(3)=24$. Eng kattai: 24."
+    },
+    {
+     "id": "MS-MATH-5-23",
+     "number": 23,
+     "section": "Matematik analiz asoslari",
+     "topic": "Aniq integral",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Integralni hisoblang: $\\displaystyle\\int_{-1}^{0}(2x^2+3x+5)\\,dx$.",
+     "options": [
+      "$-\\dfrac{25}{6}$",
+      "$\\dfrac{31}{6}$",
+      "$\\dfrac{25}{6}$",
+      "$-\\dfrac{23}{6}$"
+     ],
+     "answer": 2,
+     "explanation": "Boshlang‘ich funksiya $F(x)=\\dfrac{2}{3}x^3+\\dfrac{3}{2}x^2+5x$. $F(0)-F(-1)=\\dfrac{25}{6}$."
+    },
+    {
+     "id": "MS-MATH-5-24",
+     "number": 24,
+     "section": "Geometriya",
+     "topic": "Muntazam ko‘pburchaklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Muntazam ko‘pburchakning ichki burchagi tashqi burchagidan 3 marta katta. Uning diagonallari soni nechta?",
+     "options": [
+      "$28$",
+      "$20$",
+      "$8$",
+      "$40$"
+     ],
+     "answer": 1,
+     "explanation": "Tashqi burchak $x$, ichki $3x$: $4x=180^\\circ$. Tomonlar soni $360^\\circ:x=8$. Diagonallar: $\\dfrac{8\\cdot 5}2=20$."
+    },
+    {
+     "id": "MS-MATH-5-25",
+     "number": 25,
+     "section": "Geometriya",
+     "topic": "To‘g‘ri burchakli uchburchak",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "To‘g‘ri burchakli uchburchakning to‘g‘ri burchagidan tushirilgan balandlik gipotenuzani 3 cm va 27 cm li kesmalarga ajratadi. Uchburchak yuzini ($cm^2$) toping.",
+     "options": [
+      "$270$",
+      "$81$",
+      "$144$",
+      "$135$"
+     ],
+     "answer": 3,
+     "explanation": "$h=\\sqrt{3\\cdot 27}=9$. $S=\\dfrac{(3+27)\\cdot 9}2=135$."
+    },
+    {
+     "id": "MS-MATH-5-26",
+     "number": 26,
+     "section": "Geometriya",
+     "topic": "Urinuvchi aylanalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Radiuslari 3 cm va 27 cm bo‘lgan aylanalar tashqi ravishda urinadi. Ularning umumiy tashqi urinmasi urinish nuqtalari orasidagi masofani (cm) toping.",
+     "options": [
+      "$30$",
+      "$20$",
+      "$9$",
+      "$18$"
+     ],
+     "answer": 3,
+     "explanation": "Markazlar orasi $3+27=30$, radiuslar farqi 24. $\\sqrt{30^2-24^2}=2\\sqrt{3\\cdot 27}=18$."
+    },
+    {
+     "id": "MS-MATH-5-27",
+     "number": 27,
+     "section": "Geometriya",
+     "topic": "Trapetsiya yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Trapetsiya diagonallari kesishib, asoslariga yopishgan uchburchaklar hosil qiladi. Ularning yuzlari 4 va 49 ga teng. Trapetsiya yuzini toping.",
+     "options": [
+      "$81$",
+      "$67$",
+      "$106$",
+      "$53$"
+     ],
+     "answer": 0,
+     "explanation": "Yon tomonlarga yopishgan ikki uchburchakning har biri yuzi $\\sqrt{4\\cdot 49}=14$. $S=4+49+2\\cdot 14=81$."
+    },
+    {
+     "id": "MS-MATH-5-28",
+     "number": 28,
+     "section": "Geometriya",
+     "topic": "Rombga ichki chizilgan doira",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Diagonallari 80 va 150 ga teng rombga ichki chizilgan doira yuzini toping.",
+     "options": [
+      "$\\dfrac{360000}{17}\\pi$",
+      "$\\dfrac{360000}{289}\\pi$",
+      "$\\dfrac{1440000}{289}\\pi$",
+      "$1600\\pi$"
+     ],
+     "answer": 1,
+     "explanation": "Tomon $\\sqrt{40^2+75^2}=85$. $r=\\dfrac{S}{2a}=\\dfrac{6000}{170}=\\dfrac{600}{17}$. Doira yuzi $\\dfrac{360000}{289}\\pi$."
+    },
+    {
+     "id": "MS-MATH-5-29",
+     "number": 29,
+     "section": "Geometriya",
+     "topic": "Perpendikulyar va og‘ma",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Nuqtadan tekislikka uzunliklari 17 cm va 25 cm bo‘lgan ikki og‘ma tushirilgan. Og‘malar proyeksiyalarining ayirmasi 12 cm. Nuqtadan tekislikkacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$15$",
+      "$16$",
+      "$14$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explanation": "Proyeksiyalar $x$ va $x+12$: $17^2-x^2=25^2-(x+12)^2$, $x=8$. $h=\\sqrt{17^2-8^2}=15$."
+    },
+    {
+     "id": "MS-MATH-5-30",
+     "number": 30,
+     "section": "Geometriya",
+     "topic": "Vektorlarning perpendikulyarligi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\vec a(4;\\,2;\\,1)$ va $\\vec b(-3;\\,3;\\,-2)$ vektorlar berilgan. $k$ ning qanday qiymatida $\\vec a+k\\vec b$ vektor $\\vec b$ vektorga perpendikulyar bo‘ladi?",
+     "options": [
+      "$\\dfrac{8}{21}$",
+      "$\\dfrac{11}{4}$",
+      "$-\\dfrac{4}{11}$",
+      "$\\dfrac{4}{11}$"
+     ],
+     "answer": 3,
+     "explanation": "$(\\vec a+k\\vec b)\\cdot\\vec b=0$: $-8+22k=0$, $k=\\dfrac{4}{11}$."
+    },
+    {
+     "id": "MS-MATH-5-31",
+     "number": 31,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "To‘plamlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "1 dan 250 gacha bo‘lgan natural sonlardan nechtasi 10 ga ham, 15 ga ham bo‘linmaydi?",
+     "options": [
+      "$209$",
+      "$217$",
+      "$210$",
+      "$242$"
+     ],
+     "answer": 1,
+     "explanation": "10 ga 25 ta, 15 ga 16 ta, ikkalasiga (EKUK = 30) 8 ta son bo‘linadi. $250-(25+16-8)=217$."
+    },
+    {
+     "id": "MS-MATH-5-32",
+     "number": 32,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Kombinatorika",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "0, 1, 2, 3, 4 raqamlaridan foydalanib, raqamlari takrorlanmaydigan nechta 4 xonali toq son tuzish mumkin?",
+     "options": [
+      "$48$",
+      "$36$",
+      "$60$",
+      "$72$"
+     ],
+     "answer": 1,
+     "explanation": "Oxirgi raqam toq: 2 xil; birinchi raqam 0 emas: 3 xil; qolganlari 6 xil. Jami $2\\cdot 3\\cdot 6=36$."
+    },
+    {
+     "id": "MS-MATH-5-33",
+     "number": 33,
+     "section": "Geometriya",
+     "topic": "Uchburchak elementlari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Uchburchakning tomonlari 17 cm, 25 cm va 28 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eng katta tomonga tushirilgan balandlikni (cm) toping.",
+     "options": [
+      "$261$",
+      "$210$",
+      "$\\dfrac{420}{17}$",
+      "$6$",
+      "$\\dfrac{85}{6}$",
+      "$15$"
+     ],
+     "answer": 5,
+     "explanation": "Geron formulasi bo‘yicha $S=210$. $h=\\dfrac{2S}{28}=15$."
+    },
+    {
+     "id": "MS-MATH-5-34",
+     "number": 34,
+     "section": "Geometriya",
+     "topic": "Uchburchak elementlari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Uchburchakning tomonlari 17 cm, 25 cm va 28 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Ichki chizilgan aylana radiusini (cm) toping.",
+     "options": [
+      "$261$",
+      "$210$",
+      "$\\dfrac{420}{17}$",
+      "$6$",
+      "$\\dfrac{85}{6}$",
+      "$15$"
+     ],
+     "answer": 3,
+     "explanation": "$r=\\dfrac Sp=\\dfrac{210}{35}=6$."
+    },
+    {
+     "id": "MS-MATH-5-35",
+     "number": 35,
+     "section": "Geometriya",
+     "topic": "Uchburchak elementlari",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Uchburchakning tomonlari 17 cm, 25 cm va 28 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eng katta tomonga o‘tkazilgan mediana uzunligining kvadratini toping.",
+     "options": [
+      "$261$",
+      "$210$",
+      "$\\dfrac{420}{17}$",
+      "$6$",
+      "$\\dfrac{85}{6}$",
+      "$15$"
+     ],
+     "answer": 0,
+     "explanation": "$m^2=\\dfrac{2\\cdot 17^2+2\\cdot 25^2-28^2}4=261$."
+    },
+    {
+     "id": "MS-MATH-5-36",
+     "number": 36,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Parametrli tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$x^2-2(a-2)x+a^2+1=0$ kvadrat tenglama berilgan ($a$ — parametr).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tenglama yagona ildizga ega bo‘ladigan $a$ ning qiymatini toping.",
+       "answer": [
+        "3/4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$a$ ning shu qiymatida tenglamaning ildizini toping.",
+       "answer": [
+        "-5/4"
+       ]
+      }
+     ],
+     "explanation": "$\\frac D4=(a-2)^2-a^2-1=-4a+4-1=0$, $a=\\dfrac{3}{4}$. Ildiz $x=a-2=-\\dfrac{5}{4}$."
+    },
+    {
+     "id": "MS-MATH-5-37",
+     "number": 37,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Trigonometrik tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$2\\cos^2x-5\\cos x-3=0$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Eng kichik musbat ildizini gradusda toping.",
+       "answer": [
+        "120"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tenglamaning $[0;\\,3\\pi]$ kesmadagi ildizlari nechta?",
+       "answer": [
+        "3"
+       ]
+      }
+     ],
+     "explanation": "$\\cos x=-\\dfrac{1}{2}$ yoki $\\cos x=3$ (yechimi yo‘q). Eng kichik musbat ildiz $120^\\circ$; $[0;3\\pi]$ da 3 ta ildiz bor."
+    },
+    {
+     "id": "MS-MATH-5-38",
+     "number": 38,
+     "section": "Funksiyalar",
+     "topic": "Modulli funksiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$f(x)=|x+4|+|x-2|$ funksiya berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Funksiyaning eng kichik qiymatini toping.",
+       "answer": [
+        "6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$f(x)\\le 10$ tengsizlikning butun yechimlari nechta?",
+       "answer": [
+        "11"
+       ]
+      }
+     ],
+     "explanation": "$f(x)$ — -4 va 2 nuqtalargacha masofalar yig‘indisi, eng kichigi 6. $f(x)\\le 10$: $-6\\le x\\le 4$, 11 ta butun son."
+    },
+    {
+     "id": "MS-MATH-5-39",
+     "number": 39,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosila grafigi va ekstremumlar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Rasmda $(a;\\,b)$ oraliqda aniqlangan $f(x)$ funksiyaning $f'(x)$ hosilasi grafigi tasvirlangan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$f(x)$ funksiyaning maksimum nuqtalari nechta?",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$f(x)$ funksiyaning minimum nuqtalari nechta?",
+       "answer": [
+        "3"
+       ]
+      }
+     ],
+     "explanation": "Maksimumda $f'$ ishorasi “+” dan “−” ga, minimumda “−” dan “+” ga o‘zgaradi. Grafik o‘qqa urinib o‘tgan nuqtada ishora o‘zgarmaydi — u ekstremum emas. Maksimum: 2 ta, minimum: 3 ta.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20460%20220%22%20width%3D%22460%22%20height%3D%22220%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22460%22%20height%3D%22220%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2210%22%20y1%3D%22110%22%20x2%3D%22452%22%20y2%3D%22110%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0L6%2C3L0%2C6z%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cline%20x1%3D%22170%22%20y1%3D%22212%22%20x2%3D%22170%22%20y2%3D%228%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M50.0%2C166.0L53.0%2C165.3L56.0%2C163.3L59.0%2C159.9L62.0%2C155.3L65.0%2C149.6L68.0%2C142.9L71.0%2C135.4L74.0%2C127.3L77.0%2C118.8L80.0%2C110.0L80.0%2C110.0L83.0%2C97.8L86.0%2C85.9L89.0%2C74.6L92.0%2C64.2L95.0%2C54.8L98.0%2C46.9L101.0%2C40.5L104.0%2C35.8L107.0%2C33.0L110.0%2C32.0L113.0%2C33.9L116.0%2C39.4L119.0%2C48.1L122.0%2C58.9L125.0%2C71.0L128.0%2C83.1L131.0%2C93.9L134.0%2C102.6L137.0%2C108.1L140.0%2C110.0L140.0%2C110.0L143.0%2C108.3L146.0%2C103.3L149.0%2C95.6L152.0%2C85.8L155.0%2C75.0L158.0%2C64.2L161.0%2C54.4L164.0%2C46.7L167.0%2C41.7L170.0%2C40.0L173.0%2C40.9L176.0%2C43.4L179.0%2C47.6L182.0%2C53.4L185.0%2C60.5L188.0%2C68.9L191.0%2C78.2L194.0%2C88.4L197.0%2C99.0L200.0%2C110.0L200.0%2C110.0L203.0%2C118.1L206.0%2C126.1L209.0%2C133.6L212.0%2C140.6L215.0%2C146.8L218.0%2C152.1L221.0%2C156.3L224.0%2C159.5L227.0%2C161.4L230.0%2C162.0L233.0%2C161.4L236.0%2C159.5L239.0%2C156.3L242.0%2C152.1L245.0%2C146.8L248.0%2C140.6L251.0%2C133.6L254.0%2C126.1L257.0%2C118.1L260.0%2C110.0L260.0%2C110.0L263.0%2C98.4L266.0%2C87.1L269.0%2C76.4L272.0%2C66.5L275.0%2C57.7L278.0%2C50.1L281.0%2C44.1L284.0%2C39.6L287.0%2C36.9L290.0%2C36.0L293.0%2C36.9L296.0%2C39.6L299.0%2C44.1L302.0%2C50.1L305.0%2C57.7L308.0%2C66.5L311.0%2C76.4L314.0%2C87.1L317.0%2C98.4L320.0%2C110.0L320.0%2C110.0L323.0%2C120.6L326.0%2C131.0L329.0%2C140.9L332.0%2C150.0L335.0%2C158.1L338.0%2C165.0L341.0%2C170.6L344.0%2C174.7L347.0%2C177.2L350.0%2C178.0L353.0%2C177.2L356.0%2C174.7L359.0%2C170.6L362.0%2C165.0L365.0%2C158.1L368.0%2C150.0L371.0%2C140.9L374.0%2C131.0L377.0%2C120.6L380.0%2C110.0L380.0%2C110.0L383.0%2C101.1L386.0%2C92.4L389.0%2C84.1L392.0%2C76.5L395.0%2C69.7L398.0%2C63.9L401.0%2C59.2L404.0%2C55.8L407.0%2C53.7L410.0%2C53.0%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%2F%3E%3Ctext%20x%3D%22446%22%20y%3D%22130%22%20text-anchor%3D%22middle%22%3Ex%3C%2Ftext%3E%3Ctext%20x%3D%22184%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%2250%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Ea%3C%2Ftext%3E%3Ctext%20x%3D%22410%22%20y%3D%22128%22%20text-anchor%3D%22middle%22%3Eb%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "f hosilasining grafigi"
+    },
+    {
+     "id": "MS-MATH-5-40",
+     "number": 40,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosila yordamida optimallashtirish",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Tomoni 12 cm bo‘lgan kvadrat kartonning burchaklaridan bir xil kvadratlar kesib olinib, qolgan qismidan usti ochiq quti yasaldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Quti hajmi eng katta bo‘lishi uchun kesilgan kvadrat tomoni necha cm bo‘lishi kerak?",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qutining eng katta hajmini ($cm^3$) toping.",
+       "answer": [
+        "128"
+       ]
+      }
+     ],
+     "explanation": "$V(x)=x(12-2x)^2$, $V'(x)=(12-2x)(12-6x)=0$, $x=2$. $V=2\\cdot 8^2=128$."
+    },
+    {
+     "id": "MS-MATH-5-41",
+     "number": 41,
+     "section": "Geometriya",
+     "topic": "Urinma va kesuvchi",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Aylana tashqarisidagi $A$ nuqtadan $AB$ urinma va aylanani $C$ va $D$ nuqtalarda kesuvchi to‘g‘ri chiziq o‘tkazilgan ($C$ nuqta $A$ va $D$ orasida). $AB=18$ cm, $AC=9$ cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$CD$ vatar uzunligini (cm) toping.",
+       "answer": [
+        "27"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$ABC$ uchburchak yuzi 18 $cm^2$ bo‘lsa, $ABD$ uchburchak yuzini ($cm^2$) toping.",
+       "answer": [
+        "72"
+       ]
+      }
+     ],
+     "explanation": "$AB^2=AC\\cdot AD$: $AD=324:9=36$, $CD=36-9=27$. $ABC$ va $ABD$ uchburchaklarning $B$ dan tushirilgan balandligi umumiy: $\\dfrac{S_{ABD}}{S_{ABC}}=\\dfrac{AD}{AC}=4$, $S_{ABD}=72$."
+    },
+    {
+     "id": "MS-MATH-5-42",
+     "number": 42,
+     "section": "Geometriya",
+     "topic": "Aylanaga tashqi chizilgan trapetsiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Teng yonli trapetsiyaga aylana ichki chizilgan. Trapetsiya asoslari 6 cm va 24 cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Trapetsiyaning yon tomonini (cm) toping.",
+       "answer": [
+        "15"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Trapetsiya yuzini ($cm^2$) toping.",
+       "answer": [
+        "180"
+       ]
+      }
+     ],
+     "explanation": "Tashqi chizilgan to‘rtburchakda qarama-qarshi tomonlar yig‘indisi teng: yon tomon $\\dfrac{6+24}2=15$. $h=\\sqrt{6\\cdot 24}=12$, $S=180$."
+    },
+    {
+     "id": "MS-MATH-5-43",
+     "number": 43,
+     "section": "Geometriya",
+     "topic": "Aylana va to‘g‘ri chiziq",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$x^2+y^2-10x+2y+22=0$ aylana va $8x+6y+6=0$ to‘g‘ri chiziq berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Aylana radiusini toping.",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Aylana nuqtalaridan to‘g‘ri chiziqqacha bo‘lgan eng qisqa masofani toping.",
+       "answer": [
+        "2"
+       ]
+      }
+     ],
+     "explanation": "$(x-5)^2+(y+1)^2=4$, markaz $(5;-1)$, $R=2$. Markazdan to‘g‘ri chiziqqacha $\\dfrac{|40-6+6|}{10}=4$. Eng qisqa masofa $4-2=2$."
+    },
+    {
+     "id": "MS-MATH-5-44",
+     "number": 44,
+     "section": "Geometriya",
+     "topic": "Konusga ichki chizilgan silindr",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Asosining radiusi 9 cm, balandligi 18 cm bo‘lgan konusga silindr ichki chizilgan (silindrning pastki asosi konus asosida yotadi).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Silindr balandligi 2 cm bo‘lsa, uning asos radiusini (cm) toping.",
+       "answer": [
+        "8"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shunday silindrlarning eng katta hajmi $V$ bo‘lsa, $\\dfrac V\\pi$ ni toping.",
+       "answer": [
+        "216"
+       ]
+      }
+     ],
+     "explanation": "O‘xshashlik: $r=\\dfrac{9(18-h)}{18}$, $h=2$ da $r=8$. $V(h)=\\pi r^2h$ hosilasi $h=\\frac{H}3=6$ da nol: $\\dfrac V\\pi=\\left(\\frac23\\cdot 9\\right)^2\\cdot 6=216$."
+    },
+    {
+     "id": "MS-MATH-5-45",
+     "number": 45,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Statistika",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Yetti o‘quvchining test ballari: 11; 4; 3; 3; 13; 15; $x$. Ballarning o‘rta arifmetigi 9 ga teng.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$x$ ni toping.",
+       "answer": [
+        "14"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shu yetti ballning medianasini toping.",
+       "answer": [
+        "11"
+       ]
+      }
+     ],
+     "explanation": "$x=7\\cdot 9-49=14$. O‘sish tartibida: 3; 3; 4; 11; 13; 14; 15. O‘rtadagi (4-) son — 11."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "questions": [
+    {
+     "id": "MS-MATH-6-1",
+     "number": 1,
+     "section": "Sonlar va amallar",
+     "topic": "EKUB va EKUK",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Ikki natural sonning EKUBi 9 ga, EKUKi 378 ga teng. Shu sonlar yig‘indisining eng kichik qiymatini toping.",
+     "options": [
+      "$108$",
+      "$126$",
+      "$387$",
+      "$117$"
+     ],
+     "answer": 3,
+     "explanation": "Sonlar $9m$ va $9n$, bunda $mn=42$, EKUB(m, n) = 1. $m+n$ eng kichik bo‘lishi uchun $m=6,\\ n=7$: $9\\cdot(6+7)=117$."
+    },
+    {
+     "id": "MS-MATH-6-2",
+     "number": 2,
+     "section": "Sonlar va amallar",
+     "topic": "Davriy o‘nli kasrlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Hisoblang: $(0,(45)+0,6(4))\\cdot 33$.",
+     "options": [
+      "$\\dfrac{109}{3}$",
+      "$\\dfrac{544}{15}$",
+      "$\\dfrac{257}{15}$",
+      "$\\dfrac{2299}{60}$"
+     ],
+     "answer": 1,
+     "explanation": "$0,(45)=\\dfrac{5}{11}$, $0,6(4)=\\dfrac{64-6}{90}=\\dfrac{29}{45}$. Yig‘indini 33 ga ko‘paytirsak: $\\dfrac{544}{15}$."
+    },
+    {
+     "id": "MS-MATH-6-3",
+     "number": 3,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Foizga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Mahsulot narxi avval 25% ga oshirildi, keyin yangi narx 30% ga tushirildi. Shundan so‘ng u 262 500 so‘m bo‘ldi. Mahsulotning dastlabki narxi necha so‘m bo‘lgan?",
+     "options": [
+      "320 000",
+      "280 000",
+      "300 000",
+      "276 000"
+     ],
+     "answer": 2,
+     "explanation": "Dastlabki narx $x$ bo‘lsin: $x\\cdot 1,25\\cdot 0,7=262500$, bundan $x=300000$ so‘m."
+    },
+    {
+     "id": "MS-MATH-6-4",
+     "number": 4,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ishga oid masalalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Bir ishni birinchi usta 24 soatda, ikkinchi usta 36 soatda bajaradi. Ular 2 soat birga ishlagach, birinchi usta ketdi. Qolgan ishni ikkinchi usta necha soatda tugatadi?",
+     "options": [
+      "$31$",
+      "$34$",
+      "$30$",
+      "$32$"
+     ],
+     "answer": 0,
+     "explanation": "Birgalikda bajarilgan qism: $2\\left(\\frac1{24}+\\frac1{36}\\right)=\\dfrac{5}{36}$. Qolgani $\\dfrac{31}{36}$, ikkinchi ustaga $\\dfrac{31}{36}\\cdot 36=31$ soat kerak."
+    },
+    {
+     "id": "MS-MATH-6-5",
+     "number": 5,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Maxrajni irratsionallikdan qutqarish",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Yig‘indini hisoblang: $\\dfrac1{\\sqrt{25}+\\sqrt{26}}+\\dfrac1{\\sqrt{26}+\\sqrt{27}}+\\ldots+\\dfrac1{\\sqrt{143}+\\sqrt{144}}$.",
+     "options": [
+      "$17$",
+      "$12$",
+      "$7$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explanation": "$\\dfrac1{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k$. Oraliq hadlar qisqaradi: $\\sqrt{144}-\\sqrt{25}=12-5=7$."
+    },
+    {
+     "id": "MS-MATH-6-6",
+     "number": 6,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Darajalarni taqqoslash",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$a=2^{60},\\ b=3^{40},\\ c=7^{20}$ sonlarni o‘sish tartibida joylashtiring.",
+     "options": [
+      "$c<a<b$",
+      "$b<a<c$",
+      "$a<c<b$",
+      "$c<b<a$"
+     ],
+     "answer": 0,
+     "explanation": "Umumiy ko‘rsatkich 20: $a=(2^{3})^{20}=8^{20},\\ b=9^{20},\\ c=7^{20}$. Asoslarni taqqoslaymiz: $c<a<b$."
+    },
+    {
+     "id": "MS-MATH-6-7",
+     "number": 7,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Logarifmik ifodalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\lg2=a$, $\\lg3=b$ bo‘lsa, $\\log_{5}432$ ni $a$ va $b$ orqali ifodalang.",
+     "options": [
+      "$\\dfrac{4a+3b}{1+a}$",
+      "$\\dfrac{1-a}{4a+3b}$",
+      "$\\dfrac{3a+4b}{1-a}$",
+      "$\\dfrac{4a+3b}{1-a}$"
+     ],
+     "answer": 3,
+     "explanation": "$\\lg432=\\lg(2^{4}\\cdot3^{3})=4a+3b$; $\\lg5=\\lg\\frac{10}2=1-a$. $\\log_{5}432=\\dfrac{\\lg432}{\\lg5}=\\dfrac{4a+3b}{1-a}$."
+    },
+    {
+     "id": "MS-MATH-6-8",
+     "number": 8,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Arifmetik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Arifmetik progressiyaning dastlabki $n$ ta hadi yig‘indisi $S_n=2n^2-n$ formula bilan berilgan. Progressiyaning 9-hadini toping.",
+     "options": [
+      "$37$",
+      "$33$",
+      "$153$",
+      "$29$"
+     ],
+     "answer": 1,
+     "explanation": "$a_{9}=S_{9}-S_{8}=153-120=33$."
+    },
+    {
+     "id": "MS-MATH-6-9",
+     "number": 9,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Geometrik progressiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Geometrik progressiyada $b_2=21$, $b_5=567$. Dastlabki 5 ta hadining yig‘indisini toping.",
+     "options": [
+      "$847$",
+      "$2548$",
+      "$840$",
+      "$854$"
+     ],
+     "answer": 0,
+     "explanation": "$q^3=\\dfrac{b_5}{b_2}=27$, $q=3$, $b_1=7$. $S_{5}=\\dfrac{7(3^{5}-1)}{3-1}=847$."
+    },
+    {
+     "id": "MS-MATH-6-10",
+     "number": 10,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Qisqa ko‘paytirish formulalari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x+\\dfrac1x=9$ bo‘lsa, $x^3+\\dfrac1{x^3}$ ning qiymatini toping.",
+     "options": [
+      "$720$",
+      "$729$",
+      "$702$",
+      "$756$"
+     ],
+     "answer": 2,
+     "explanation": "$\\left(x+\\frac1x\\right)^3=x^3+\\frac1{x^3}+3\\left(x+\\frac1x\\right)$, demak $9^3-3\\cdot 9=702$."
+    },
+    {
+     "id": "MS-MATH-6-11",
+     "number": 11,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Ko‘phadlar, Bezu teoremasi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$P(x)=x^3+ax^2+2x+1$ ko‘phadni $x+2$ ga bo‘lganda qoldiq 1 ga teng. $a$ ning qiymatini toping.",
+     "options": [
+      "$-3$",
+      "$4$",
+      "$2$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explanation": "Bezu teoremasiga ko‘ra $P(-2)=1$: $-8+4a-4+1=1$, bundan $a=3$."
+    },
+    {
+     "id": "MS-MATH-6-12",
+     "number": 12,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Trigonometrik ifodalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\operatorname{tg}\\alpha=4$ bo‘lsa, $\\dfrac{3\\sin\\alpha+6\\cos\\alpha}{3\\sin\\alpha-7\\cos\\alpha}$ ning qiymatini toping.",
+     "options": [
+      "$-\\dfrac{27}{25}$",
+      "$\\dfrac{18}{5}$",
+      "$\\dfrac{6}{19}$",
+      "$\\dfrac{18}{19}$"
+     ],
+     "answer": 1,
+     "explanation": "Surat va maxrajni $\\cos\\alpha$ ga bo‘lamiz: $\\dfrac{3\\operatorname{tg}\\alpha+6}{3\\operatorname{tg}\\alpha-7}=\\dfrac{18}{5}$."
+    },
+    {
+     "id": "MS-MATH-6-13",
+     "number": 13,
+     "section": "Algebraik shakl almashtirishlar",
+     "topic": "Trigonometrik ayniyatlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\sin2\\alpha=\\dfrac{2}{3}$ bo‘lsa, $\\sin^{6}\\alpha+\\cos^{6}\\alpha$ ning qiymatini toping.",
+     "options": [
+      "$\\dfrac{11}{9}$",
+      "$\\dfrac{5}{9}$",
+      "$\\dfrac{2}{3}$",
+      "$\\dfrac{8}{9}$"
+     ],
+     "answer": 2,
+     "explanation": "$\\sin^6\\alpha+\\cos^6\\alpha=1-3\\sin^2\\alpha\\cos^2\\alpha=1-\\frac34\\sin^22\\alpha$ $=\\dfrac{2}{3}$."
+    },
+    {
+     "id": "MS-MATH-6-14",
+     "number": 14,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Ko‘rsatkichli tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$4^x-9\\cdot 2^x+8=0$ tenglama ildizlari yig‘indisini toping.",
+     "options": [
+      "$9$",
+      "$4$",
+      "$5$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explanation": "$2^x=t>0$: $t^2-9t+8=0$, $t_1=1,\\ t_2=8$. $x_1=0,\\ x_2=3$, yig‘indi 3."
+    },
+    {
+     "id": "MS-MATH-6-15",
+     "number": 15,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Logarifmik tenglamalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\log_{3}^2x-\\log_{3}x-2=0$ tenglama ildizlari ko‘paytmasini toping.",
+     "options": [
+      "$9$",
+      "$1$",
+      "$-2$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explanation": "$\\log_{3}x=t$: $t_1+t_2=1$. $x_1x_2=3^{t_1+t_2}=3^{1}=3$."
+    },
+    {
+     "id": "MS-MATH-6-16",
+     "number": 16,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Viyet teoremasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$x_1$ va $x_2$ — $x^2-9x-1=0$ tenglama ildizlari. $\\dfrac{x_1}{x_2}+\\dfrac{x_2}{x_1}$ ni toping.",
+     "options": [
+      "$-83$",
+      "$-79$",
+      "$-82$",
+      "$-81$"
+     ],
+     "answer": 0,
+     "explanation": "$x_1+x_2=9,\\ x_1x_2=-1$. $\\dfrac{(x_1+x_2)^2-2x_1x_2}{x_1x_2}=\\dfrac{81+2}{-1}=-83$."
+    },
+    {
+     "id": "MS-MATH-6-17",
+     "number": 17,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Yangi o‘zgaruvchi kiritish",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$(x^2+3x)^2+3(x^2+3x)-28=0$ tenglama haqiqiy ildizlarining ko‘paytmasini toping.",
+     "options": [
+      "$-28$",
+      "$7$",
+      "$-4$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explanation": "$x^2+3x=t$: $t_1=-7,\\ t_2=4$. $x^2+3x+7=0$ da $D<0$, haqiqiy ildiz yo‘q. $x^2+3x-4=0$ da ko‘paytma $-4$."
+    },
+    {
+     "id": "MS-MATH-6-18",
+     "number": 18,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Irratsional tengsizliklar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$\\sqrt{4x-8}<4$ tengsizlikni yeching.",
+     "options": [
+      "$(2;\\,6)$",
+      "$[2;\\,6)$",
+      "$[2;\\,6]$",
+      "$(-\\infty;\\,6)$"
+     ],
+     "answer": 1,
+     "explanation": "Ikki shart: $4x-8\\ge0$, ya’ni $x\\ge 2$, va $4x-8<16$, ya’ni $x<6$. Yechim: $[2;6)$."
+    },
+    {
+     "id": "MS-MATH-6-19",
+     "number": 19,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Ko‘rsatkichli tengsizliklar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$\\left(\\dfrac1{3}\\right)^{x^2+x}\\ge 3^{-20}$ tengsizlikning butun yechimlari nechta?",
+     "options": [
+      "$11$",
+      "$8$",
+      "$9$",
+      "$10$"
+     ],
+     "answer": 3,
+     "explanation": "$3^{-(x^2+x)}\\ge 3^{-20}$, ya’ni $x^2+x-20\\le0$, $-5\\le x\\le 4$. Butun yechimlar soni 10."
+    },
+    {
+     "id": "MS-MATH-6-20",
+     "number": 20,
+     "section": "Funksiyalar",
+     "topic": "Juft va toq funksiyalar",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Quyidagi funksiyalardan qaysi biri toq funksiya?",
+     "options": [
+      "$y=\\ln\\dfrac{3-x}{3+x}$",
+      "$y=x^3+1$",
+      "$y=x^2+x$",
+      "$y=x\\sin x$"
+     ],
+     "answer": 0,
+     "explanation": "Toq funksiyada $f(-x)=-f(x)$. $y=\\ln\\dfrac{3-x}{3+x}$ uchun bu tenglik bajariladi, qolganlarida bajarilmaydi."
+    },
+    {
+     "id": "MS-MATH-6-21",
+     "number": 21,
+     "section": "Funksiyalar",
+     "topic": "Murakkab funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(2x-3)=x^2-2x+4$ bo‘lsa, $f(5)$ ni toping.",
+     "options": [
+      "$14$",
+      "$12$",
+      "$19$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explanation": "$2x-3=5$ dan $x=4$. $f(5)=4^2-2\\cdot 4+4=12$."
+    },
+    {
+     "id": "MS-MATH-6-22",
+     "number": 22,
+     "section": "Matematik analiz asoslari",
+     "topic": "Urinma tenglamasi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=x^3-x^2-2x$ funksiya grafigiga $x_0=-2$ abssissali nuqtada o‘tkazilgan urinma tenglamasini toping.",
+     "options": [
+      "$y=14x-8$",
+      "$y=14x+20$",
+      "$y=14x-20$",
+      "$y=-14x+20$"
+     ],
+     "answer": 1,
+     "explanation": "$f'(x)=3x^2-2x-2$, $f'(-2)=14$, $f(-2)=-8$. $y=14(x+2)-8$, ya’ni $y=14x+20$."
+    },
+    {
+     "id": "MS-MATH-6-23",
+     "number": 23,
+     "section": "Matematik analiz asoslari",
+     "topic": "Boshlang‘ich funksiya",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$f(x)=4x+4$ funksiyaning grafigi $(0;\\,-1)$ nuqtadan o‘tuvchi boshlang‘ich funksiyasi $F(x)$ bo‘lsa, $F(2)$ ni toping.",
+     "options": [
+      "$16$",
+      "$14$",
+      "$17$",
+      "$15$"
+     ],
+     "answer": 3,
+     "explanation": "$F(x)=2x^2+4x+C$. $F(0)=-1$ shartdan $C=-1$. $F(2)=15$."
+    },
+    {
+     "id": "MS-MATH-6-24",
+     "number": 24,
+     "section": "Geometriya",
+     "topic": "Uchburchak burchaklari",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "Uchburchakning bir burchagi $82^\\circ$. Qolgan ikki burchagi bissektrisalari kesishganda hosil bo‘lgan o‘tmas burchakni toping.",
+     "options": [
+      "$139^\\circ$",
+      "$131^\\circ$",
+      "$172^\\circ$",
+      "$98^\\circ$"
+     ],
+     "answer": 1,
+     "explanation": "$180^\\circ-\\dfrac{180^\\circ-82^\\circ}2=90^\\circ+41^\\circ=131^\\circ$."
+    },
+    {
+     "id": "MS-MATH-6-25",
+     "number": 25,
+     "section": "Geometriya",
+     "topic": "Uchburchak bissektrisasi",
+     "weights": [
+      1.3
+     ],
+     "type": "single",
+     "text": "$ABC$ uchburchakda $AB=9$, $BC=12$, $AC=7$. $BD$ — bissektrisa. $DC$ kesma uzunligini toping.",
+     "options": [
+      "$6$",
+      "$4$",
+      "$3$",
+      "$5$"
+     ],
+     "answer": 1,
+     "explanation": "$AD:DC=AB:BC=3:4$. $DC=7\\cdot\\dfrac{4}{7}=4$."
+    },
+    {
+     "id": "MS-MATH-6-26",
+     "number": 26,
+     "section": "Geometriya",
+     "topic": "Ichki va tashqi chizilgan aylanalar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Tomonlari 10, 17 va 21 ga teng uchburchakka tashqi chizilgan aylana radiusini toping.",
+     "options": [
+      "$\\dfrac{85}{8}$",
+      "$\\dfrac{7}{2}$",
+      "$\\dfrac{85}{16}$",
+      "$\\dfrac{85}{4}$"
+     ],
+     "answer": 0,
+     "explanation": "Geron formulasi: $p=24$, $S=\\sqrt{24\\cdot 14\\cdot 7\\cdot 3}=84$. $R=\\dfrac{abc}{4S}=\\dfrac{3570}{336}=\\dfrac{85}{8}$."
+    },
+    {
+     "id": "MS-MATH-6-27",
+     "number": 27,
+     "section": "Geometriya",
+     "topic": "Parallelogramm yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$ABCD$ parallelogrammning yuzi 80 ga teng. $BC$ tomonda $E$ nuqta $BE:EC=3:2$ nisbatda olingan. $AE$ va $BD$ kesmalar $F$ nuqtada kesishadi. $BEF$ uchburchak yuzini toping.",
+     "options": [
+      "$10$",
+      "$11$",
+      "$18$",
+      "$9$"
+     ],
+     "answer": 3,
+     "explanation": "$\\triangle BEF\\sim\\triangle DAF$, $k=\\dfrac{BE}{AD}=\\dfrac{3}{5}$. $S_{ABE}=\\dfrac{3}{5}\\cdot\\dfrac{80}2=24$, $EF:EA=3:8$, shuning uchun $S_{BEF}=24\\cdot\\dfrac{3}{8}=9$."
+    },
+    {
+     "id": "MS-MATH-6-28",
+     "number": 28,
+     "section": "Geometriya",
+     "topic": "Doira va halqa yuzi",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Ikki konsentrik aylanadan kattasining 12 cm li vatari kichigiga urinadi. Aylanalar orasidagi halqa yuzini ($cm^2$) toping.",
+     "options": [
+      "$144\\pi$",
+      "$36\\pi$",
+      "$72\\pi$",
+      "$12\\pi$"
+     ],
+     "answer": 1,
+     "explanation": "$R^2-r^2=\\left(\\frac{12}2\\right)^2=36$ (Pifagor). $S=\\pi(R^2-r^2)=36\\pi$."
+    },
+    {
+     "id": "MS-MATH-6-29",
+     "number": 29,
+     "section": "Geometriya",
+     "topic": "Nuqtadan tekislikkacha masofa",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Nuqta tomonlari 24 cm va 18 cm bo‘lgan to‘g‘ri to‘rtburchakning har bir uchidan 17 cm masofada yotadi. Nuqtadan to‘rtburchak tekisligigacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$10$",
+      "$2$",
+      "$8$",
+      "$7$"
+     ],
+     "answer": 2,
+     "explanation": "Nuqta proyeksiyasi — diagonallar kesishish nuqtasi. Diagonal 30, yarmi 15. $h=\\sqrt{17^2-15^2}=8$."
+    },
+    {
+     "id": "MS-MATH-6-30",
+     "number": 30,
+     "section": "Geometriya",
+     "topic": "Vektorlar",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "$|\\vec a|=5$, $|\\vec b|=3$, vektorlar orasidagi burchak $60^\\circ$. $|3\\vec a-\\vec b|$ ni toping.",
+     "options": [
+      "$3\\sqrt{26}$",
+      "$3\\sqrt{21}$",
+      "$3\\sqrt{11}$",
+      "$3\\sqrt{31}$"
+     ],
+     "answer": 1,
+     "explanation": "$|3\\vec a-\\vec b|^2=9\\cdot 25-2\\cdot 3\\cdot 5\\cdot 3\\cos 60^\\circ+9=189$, uzunlik $3\\sqrt{21}$."
+    },
+    {
+     "id": "MS-MATH-6-31",
+     "number": 31,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ma’lumotlar tahlili",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "9 ta sonning o‘rta arifmetigi 22 ga teng. Ulardan biri olib tashlangach, qolganlarining o‘rta arifmetigi 21 ga teng bo‘ldi. Olib tashlangan sonni toping.",
+     "options": [
+      "$39$",
+      "$30$",
+      "$23$",
+      "$21$"
+     ],
+     "answer": 1,
+     "explanation": "$9\\cdot 22-8\\cdot 21=198-168=30$."
+    },
+    {
+     "id": "MS-MATH-6-32",
+     "number": 32,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Ehtimollik",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "text": "Guruhda 6 nafar qiz va 5 nafar o‘g‘il bola bor. Tasodifiy tanlangan 3 nafar o‘quvchining roppa-rosa 2 nafari qiz bo‘lish ehtimolini toping.",
+     "options": [
+      "$\\dfrac{4}{11}$",
+      "$\\dfrac{5}{11}$",
+      "$\\dfrac{2}{3}$",
+      "$\\dfrac{1}{11}$"
+     ],
+     "answer": 1,
+     "explanation": "$\\dfrac{C_{6}^2\\cdot C_{5}^1}{C_{11}^3}=\\dfrac{15\\cdot 5}{165}=\\dfrac{5}{11}$."
+    },
+    {
+     "id": "MS-MATH-6-33",
+     "number": 33,
+     "section": "Geometriya",
+     "topic": "Konus",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Konus asosining radiusi 15 cm, balandligi 8 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Konusning hajmi $V\\ (cm^3)$ bo‘lsa, $\\dfrac V\\pi$ ni toping.",
+     "options": [
+      "$480$",
+      "$495$",
+      "$\\dfrac{15}{4}$",
+      "$3825$",
+      "$1800$",
+      "$600$"
+     ],
+     "answer": 5,
+     "explanation": "$\\dfrac V\\pi=\\dfrac{15^2\\cdot 8}3=600$."
+    },
+    {
+     "id": "MS-MATH-6-34",
+     "number": 34,
+     "section": "Geometriya",
+     "topic": "Konus",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Konus asosining radiusi 15 cm, balandligi 8 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Konusning to‘la sirti $S\\ (cm^2)$ bo‘lsa, $\\dfrac S\\pi$ ni toping.",
+     "options": [
+      "$480$",
+      "$495$",
+      "$\\dfrac{15}{4}$",
+      "$3825$",
+      "$1800$",
+      "$600$"
+     ],
+     "answer": 0,
+     "explanation": "Yasovchi $l=17$. $\\dfrac S\\pi=15(15+17)=480$."
+    },
+    {
+     "id": "MS-MATH-6-35",
+     "number": 35,
+     "section": "Geometriya",
+     "topic": "Konus",
+     "weights": [
+      2.2
+     ],
+     "type": "single",
+     "stem": "Konus asosining radiusi 15 cm, balandligi 8 cm. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Konusga ichki chizilgan shar radiusini (cm) toping.",
+     "options": [
+      "$480$",
+      "$495$",
+      "$\\dfrac{15}{4}$",
+      "$3825$",
+      "$1800$",
+      "$600$"
+     ],
+     "answer": 2,
+     "explanation": "O‘q kesimiga ichki chizilgan aylana radiusi: $r=\\dfrac{15\\cdot 8}{15+17}=\\dfrac{15}{4}$."
+    },
+    {
+     "id": "MS-MATH-6-36",
+     "number": 36,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Yuqori darajali tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$(x+4)(x+5)(x+10)(x+11)=112$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tenglamaning haqiqiy ildizlari nechta?",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Haqiqiy ildizlar ko‘paytmasini toping.",
+       "answer": [
+        "36"
+       ]
+      }
+     ],
+     "explanation": "$(x^2+15x+44)(x^2+15x+50)=112$. $y=x^2+15x+44$ desak, $y(y+6)=112$, $y=8$ yoki $y=-14$. Birinchisida $D>0$: $x^2+15x+36=0$, 2 ta ildiz, ko‘paytmasi 36; ikkinchisida $D<0$."
+    },
+    {
+     "id": "MS-MATH-6-37",
+     "number": 37,
+     "section": "Tenglama va tengsizliklar",
+     "topic": "Trigonometrik tenglamalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$\\cos 7x=\\cos 3x$ tenglama berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Eng kichik musbat ildizini gradusda toping.",
+       "answer": [
+        "36"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Tenglamaning $[0;\\,2\\pi]$ kesmadagi ildizlari nechta?",
+       "answer": [
+        "13"
+       ]
+      }
+     ],
+     "explanation": "$x=\\dfrac{2\\pi k}{4}$ yoki $x=\\dfrac{2\\pi k}{10}$. Eng kichik musbati $\\dfrac{360^\\circ}{10}=36^\\circ$. $[0;2\\pi]$ da ikki to‘plamning takrorlanmagan ildizlari 13 ta."
+    },
+    {
+     "id": "MS-MATH-6-38",
+     "number": 38,
+     "section": "Funksiyalar",
+     "topic": "Kvadrat funksiya",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$f(x)=-x^2-4x+5$ funksiya berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Funksiyaning eng katta qiymatini toping.",
+       "answer": [
+        "9"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Grafikning koordinata o‘qlari bilan kesishgan uchta nuqtasi hosil qilgan uchburchak yuzini toping.",
+       "answer": [
+        "15"
+       ]
+      }
+     ],
+     "explanation": "Uchi $x_0=-2$, $f(x_0)=9$. Nollari -5 va 1, $f(0)=5$: $S=\\dfrac{6\\cdot 5}2=15$."
+    },
+    {
+     "id": "MS-MATH-6-39",
+     "number": 39,
+     "section": "Matematik analiz asoslari",
+     "topic": "Hosilaning fizik ma’nosi",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Moddiy nuqta to‘g‘ri chiziq bo‘ylab $s(t)=t^3-15t^2+80t$ qonun bo‘yicha harakatlanadi ($s$ — metr, $t$ — sekund).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$t=1$ s dagi oniy tezlikni (m/s) toping.",
+       "answer": [
+        "53"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Harakat davomidagi eng kichik tezlikni (m/s) toping.",
+       "answer": [
+        "5"
+       ]
+      }
+     ],
+     "explanation": "$v(t)=s'(t)=3t^2-30t+80$, $v(1)=53$. $v'(t)=6t-30=0$, $t=5$, $v(5)=5$."
+    },
+    {
+     "id": "MS-MATH-6-40",
+     "number": 40,
+     "section": "Matematik analiz asoslari",
+     "topic": "Integral yordamida yuza",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$y=x^2-6x+4$ parabola va $y=-x+4$ to‘g‘ri chiziq berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Grafiklar kesishish nuqtalari abssissalarining yig‘indisini toping.",
+       "answer": [
+        "5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Grafiklar bilan chegaralangan shakl yuzini toping.",
+       "answer": [
+        "125/6"
+       ]
+      }
+     ],
+     "explanation": "$x^2-5x=0$, $x_1=0,\\ x_2=5$. $S=\\displaystyle\\int_{0}^{5}(-x+4-y_{par})\\,dx=\\dfrac{(x_2-x_1)^3}6=\\dfrac{125}{6}$."
+    },
+    {
+     "id": "MS-MATH-6-41",
+     "number": 41,
+     "section": "Geometriya",
+     "topic": "To‘g‘ri burchakli uchburchak va aylanalar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "To‘g‘ri burchakli uchburchakning katetlari 80 cm va 84 cm.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Ichki chizilgan aylana radiusini (cm) toping.",
+       "answer": [
+        "24"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ichki va tashqi chizilgan aylanalar markazlari orasidagi masofaning kvadratini toping.",
+       "answer": [
+        "580"
+       ]
+      }
+     ],
+     "explanation": "Gipotenuza 116, $r=\\dfrac{80+84-116}2=24$, $R=58$. Eyler formulasi: $d^2=R^2-2Rr=580$."
+    },
+    {
+     "id": "MS-MATH-6-42",
+     "number": 42,
+     "section": "Geometriya",
+     "topic": "To‘rtburchaklar",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$ABCD$ to‘g‘ri to‘rtburchak shaklidagi qog‘ozda $AB=6$ cm, $BC=8$ cm. Qog‘oz $AC$ diagonal bo‘ylab buklandi, bunda $BC$ va $AD$ tomonlar $E$ nuqtada kesishdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$AE$ kesma uzunligini (cm) toping.",
+       "answer": [
+        "25/4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ikki qavat bo‘lib qolgan $AEC$ uchburchak yuzini ($cm^2$) toping.",
+       "answer": [
+        "75/4"
+       ]
+      }
+     ],
+     "explanation": "$AE=EC=x$ (diagonaldagi burchaklar teng). $x^2=6^2+(8-x)^2$, $x=\\dfrac{25}{4}$. $S=\\dfrac{AE\\cdot CD}2=\\dfrac{75}{4}$.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20190%22%20width%3D%22320%22%20height%3D%22190%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22320%22%20height%3D%22190%22%20fill%3D%22%23fff%22%2F%3E%3Cpolygon%20points%3D%2230%2C160%20290%2C160%20290%2C40%2030%2C40%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpolygon%20points%3D%2230%2C160%20290%2C160%20290%2C40%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%22160%22%20x2%3D%22290%22%20y2%3D%2240%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%22176%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22176%22%20text-anchor%3D%22middle%22%3ED%3C%2Ftext%3E%3Ctext%20x%3D%22302%22%20y%3D%2236%22%20text-anchor%3D%22middle%22%3EC%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%2236%22%20text-anchor%3D%22middle%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "ABCD to‘g‘ri to‘rtburchak va AC diagonal"
+    },
+    {
+     "id": "MS-MATH-6-43",
+     "number": 43,
+     "section": "Geometriya",
+     "topic": "Koordinatalar usuli",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Uchlari $A(0;\\,-4)$, $B(5;\\,8)$, $C(7;\\,-1)$ nuqtalarda bo‘lgan uchburchak berilgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Uchburchak yuzini toping.",
+       "answer": [
+        "69/2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "$C$ uchidan $AB$ tomonga tushirilgan balandlikni toping.",
+       "answer": [
+        "69/13"
+       ]
+      }
+     ],
+     "explanation": "$\\vec{AB}(5;12)$, $\\vec{AC}(7;3)$. $S=\\frac12|5\\cdot(3)-12\\cdot(7)|=\\dfrac{69}{2}$. $AB=13$, $h=\\dfrac{2S}{AB}=\\dfrac{69}{13}$."
+    },
+    {
+     "id": "MS-MATH-6-44",
+     "number": 44,
+     "section": "Geometriya",
+     "topic": "Parallelepiped",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "$ABCDA_1B_1C_1D_1$ to‘g‘ri burchakli parallelepipedda $AB=2$, $AD=6$, $AA_1=9$.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "$AC_1$ diagonal uzunligini toping.",
+       "answer": [
+        "11"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uchlari $A,\\ C,\\ B_1,\\ D_1$ nuqtalarda bo‘lgan piramida hajmini toping.",
+       "answer": [
+        "36"
+       ]
+      }
+     ],
+     "explanation": "$AC_1=\\sqrt{2^2+6^2+9^2}=11$. Parallelepipeddan hajmi $\\frac16abc$ bo‘lgan 4 ta burchak piramida olib tashlanadi: $V=abc-\\frac46abc=\\dfrac{108}3=36$."
+    },
+    {
+     "id": "MS-MATH-6-45",
+     "number": 45,
+     "section": "To‘plam, mulohazalar, kombinatorika va ehtimollik",
+     "topic": "Matematik modellashtirish",
+     "weights": [
+      1.5,
+      1.7
+     ],
+     "type": "open",
+     "text": "Do‘kon tannarxi 20 ming so‘m bo‘lgan kitobni 40 ming so‘mdan sotganda bir oyda 80 ta kitob sotiladi. Narx har 1 ming so‘mga oshirilganda sotuv 2 taga kamayadi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Narx 45 ming so‘m bo‘lsa, oylik foyda necha ming so‘m bo‘ladi?",
+       "answer": [
+        "1750"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Oylik foyda eng katta bo‘lishi uchun kitob narxi necha ming so‘m bo‘lishi kerak?",
+       "answer": [
+        "50"
+       ]
+      }
+     ],
+     "explanation": "Narx $x$ ming so‘mga oshsa, foyda $f(x)=(20+x)(80-2x)$. $f(5)=1750$. Parabola uchi $x=10$, narx $40+10=50$ ming so‘m."
+    }
+   ]
+  }
+ ]
+}
