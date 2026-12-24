@@ -1,15 +1,13 @@
 // Matematika, 23.02.2025 sanali 2-variant (egasi bergan rasmlardan). Chizmalar qaytadan chizilgan, yechimlar o'zimizniki.
 // 3, 10, 21, 22, 26-savollar 1-variantda ham bor, shuning uchun o'sha yerdan olinadi.
 import { integral, label, line, poly, svg } from '../kit.mjs';
-import { ab, arrow, circle, deg, dot, hatch, it, m, mcq, nums, path, plot, RED, right, shade } from './kit.mjs';
+import { ab, arrow, circle, crossings, deg, dot, hatch, it, m, mcq, nums, path, plot, range, RED, right, shade, sum } from './kit.mjs';
 import { items as first } from './math-2025-02-23.mjs';
 
 const { PI, cos, hypot, log, sin, sqrt, tan } = Math;
 const R = String.raw;
 const EQ = { section: 'Tenglama va tengsizliklar' };
 const FN = { section: 'Funksiyalar' };
-const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
-const sum = (list) => list.reduce((a, b) => a + b, 0);
 const BLUE = 'style="stroke:#1aa7e8"';
 const turned = (x, y, angle, s, color = '#111') => `<text fill="${color}" x="${x}" y="${y}" text-anchor="middle" font-style="italic" font-size="14" transform="rotate(${angle} ${x} ${y})">${s}</text>`;
 
@@ -35,7 +33,6 @@ const arith = (from, step, to) => sum(range(0, (to - from) / step).map((k) => fr
 const x2 = arith(1, 3, 301);
 const geo = (b, q, n) => sum(range(0, n - 1).map((k) => b * q ** k));
 if (geo(2, 3, 4) !== 80 || geo(2, 3, 8) !== 6560 || geo(-4, -3, 8) !== 6560 || geo(-4, -3, 6) !== geo(2, 3, 6)) throw new Error('9-savol');
-const crossings = (f, a, b, n = 200000) => { let count = 0; let prev = f(a); for (let i = 1; i <= n; i += 1) { const v = f(a + ((b - a) * i) / n); if (prev * v < 0) count += 1; prev = v; } return count; };
 const al = 0.7;
 const samples = [-5, -1.5, -1, 0, 1, 1.5, 2, 3].map((x) => [x, x * x * 3 ** x + 9 > 3 ** x + 9 * x * x + 1e-12]);
 const code = (inside) => sum(samples.map(([x], i) => (inside(x) ? 2 ** i : 0)));

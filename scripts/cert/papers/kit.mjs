@@ -1,6 +1,6 @@
 // Sanali variantlar uchun umumiy asboblar. Yopiq savolda javob harfi qo'lda yozilmaydi: `truth` hisoblanadi va unga teng yagona variant tanlanadi.
 
-const { PI, abs, hypot } = Math;
+const { PI, abs, cos, hypot, sin } = Math;
 export const R = String.raw;
 export const deg = (x) => (x * PI) / 180;
 export const close = (a, b) => abs(a - b) < 1e-9 * Math.max(1, abs(b));
@@ -33,3 +33,17 @@ export const right = (x, y, sx = 1, sy = -1) => path(`M${x + 10 * sx} ${y} V${y 
 export const arrow = (x, y, dir) => ({ up: `<path d="M${x - 4} ${y + 9} L${x} ${y} L${x + 4} ${y + 9}z" fill="#111"/>`, right: `<path d="M${x - 9} ${y - 4} L${x} ${y} L${x - 9} ${y + 4}z" fill="#111"/>` })[dir];
 export const plot = (f, a, b, X, Y, n = 60) => Array.from({ length: n + 1 }, (_, i) => { const x = a + ((b - a) * i) / n; return `${X(x).toFixed(1)} ${Y(f(x)).toFixed(1)}`; });
 
+// ---- Hisob yordamchilari ----
+export const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+export const sum = (list) => list.reduce((a, b) => a + b, 0);
+export const DASH = 'stroke-dasharray="5 4"';
+export const frac = (a, b) => R`\dfrac{${a}}{${b}}`;
+export const area = (pts) => abs(sum(pts.map(([x, y], i) => { const [u, v] = pts[(i + 1) % pts.length]; return x * v - u * y; }))) / 2;
+export const cross = ([a, b], [c, d]) => { const den = (a[0] - b[0]) * (c[1] - d[1]) - (a[1] - b[1]) * (c[0] - d[0]); const p = a[0] * b[1] - a[1] * b[0]; const q = c[0] * d[1] - c[1] * d[0]; return [(p * (c[0] - d[0]) - (a[0] - b[0]) * q) / den, (p * (c[1] - d[1]) - (a[1] - b[1]) * q) / den]; };
+export const d3 = (l) => l.map((p) => p.map((v) => v.toFixed(1)).join(' ')).join(' L');
+// To'plam/oraliq javoblari: sinov nuqtalarida tegishlilik kodi
+export const setCode = (xs, inside) => sum(xs.map((x, i) => (inside(x) ? 2 ** i : 0)));
+// Muntazam ko'pburchak uchlari (gradusda)
+export const ngon = (r, angles, [cx, cy] = [0, 0], up = 1) => angles.map((a) => [cx + r * cos(deg(a)), cy + up * r * sin(deg(a))]);
+export const crossings = (f, a, b, n = 200000) => { let count = 0; let prev = f(a); for (let i = 1; i <= n; i += 1) { const v = f(a + ((b - a) * i) / n); if (prev * v < 0) count += 1; prev = v; } return count; };
+export const deriv = (f, x, h = 1e-4) => (f(x + h) - f(x - h)) / (2 * h);

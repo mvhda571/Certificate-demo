@@ -2,7 +2,9 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 
 ## Joriy holat (2026-12-24)
 
-**2026-12-24 (matematika 3-variant — 24.05.2025, 1-smena, main'da, deploy kredit kutmoqda):** `scripts/cert/papers/math-2025-05-24-1.mjs`, 1–45 javoblari egasi bergan kalitga mos (test bor), 11 ta chizma qayta chizilgan. KEYINGI QADAM: keyingi variant (masalan 2-smena) → 4-variant. 4–6-variantlar hozircha generatordan.
+**2026-12-24 (matematika 4-variant — 24.05.2025, 2-smena, main'da, deploy kredit kutmoqda):** `scripts/cert/papers/math-2025-05-24-2.mjs`, 1–45 javoblari egasi bergan kalitga mos (test bor), 11 ta chizma qayta chizilgan. 36b javobi oraliq: `m>0`, `(0;∞)`, `(0;+∞)` qabul qilinadi. Hisob va chizma yordamchilari `papers/kit.mjs` da umumiy. KEYINGI QADAM: keyingi variant rasmlari → 5-variant (5–6 hozircha generatordan).
+
+**2026-12-24 (matematika 3-variant — 24.05.2025, 1-smena, main'da, deploy kredit kutmoqda):** `scripts/cert/papers/math-2025-05-24-1.mjs`, 1–45 javoblari egasi bergan kalitga mos (test bor), 11 ta chizma qayta chizilgan.
 
 **2026-12-24 (matematika 2-variant — 23.02.2025, ikkinchi qog'oz, main'da, deploy kredit kutmoqda):** `scripts/cert/papers/math-2025-02-23-2.mjs`, 1–45 javoblari egasi bergan kalitga mos (test bor), chizmalar qayta chizilgan. 3, 10, 21, 22, 26-savollar 1-variant bilan bir xil (manbada ham shunday). 42-savolda masofalar «teng» emas, «proporsional» deb yozildi: manbadagi shartda bunday shakl mavjud emas, javoblar o'zgarmaydi. Umumiy asboblar `papers/kit.mjs`. Savolda `section` yozilsa, raqam bo'yicha bo'limdan ustun turadi.
 

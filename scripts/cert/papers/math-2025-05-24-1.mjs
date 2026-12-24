@@ -1,6 +1,6 @@
 // Matematika, 24.05.2025 sanali variant, 1-smena (egasi bergan rasmlardan). Chizmalar qaytadan chizilgan, yechimlar o'zimizniki.
 import { integral, label, line, poly, svg } from '../kit.mjs';
-import { ab, arc, arrow, circle, deg, dot, hatch, it, m, mcq, nums, path, plot, shade } from './kit.mjs';
+import { ab, arc, area, arrow, circle, cross, crossings, d3, DASH, deg, deriv, dot, frac, hatch, it, m, mcq, ngon, nums, path, plot, range, setCode, shade, sum } from './kit.mjs';
 
 const { PI, abs, cos, hypot, log, sin, sqrt } = Math;
 const R = String.raw;
@@ -8,17 +8,6 @@ const EQ = { section: 'Tenglama va tengsizliklar' };
 const FN = { section: 'Funksiyalar' };
 const ALG = { section: 'Algebraik shakl almashtirishlar' };
 const GEO = { section: 'Geometriya' };
-const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
-const sum = (list) => list.reduce((a, b) => a + b, 0);
-const DASH = 'stroke-dasharray="5 4"';
-const frac = (a, b) => R`\dfrac{${a}}{${b}}`;
-const area = (pts) => abs(sum(pts.map(([x, y], i) => { const [u, v] = pts[(i + 1) % pts.length]; return x * v - u * y; }))) / 2;
-const cross = ([a, b], [c, d]) => { const den = (a[0] - b[0]) * (c[1] - d[1]) - (a[1] - b[1]) * (c[0] - d[0]); const p = a[0] * b[1] - a[1] * b[0]; const q = c[0] * d[1] - c[1] * d[0]; return [(p * (c[0] - d[0]) - (a[0] - b[0]) * q) / den, (p * (c[1] - d[1]) - (a[1] - b[1]) * q) / den]; };
-const d3 = (l) => l.map((p) => p.map((v) => v.toFixed(1)).join(' ')).join(' L');
-// To'plam/oraliq javoblari: sinov nuqtalarida tegishlilik kodi
-const setCode = (xs, inside) => sum(xs.map((x, i) => (inside(x) ? 2 ** i : 0)));
-// Muntazam ko'pburchak uchlari (gradusda)
-const ngon = (r, angles, [cx, cy] = [0, 0], up = 1) => angles.map((a) => [cx + r * cos(deg(a)), cy + up * r * sin(deg(a))]);
 const OCT = [202.5, 157.5, 112.5, 67.5, 22.5, -22.5, -67.5, -112.5]; // A..H
 const octK = (P) => cross([P[0], P[3]], [P[1], P[5]]);
 const HEX = [0, 60, 120, 180, 240, 300]; // A..F
@@ -47,8 +36,6 @@ const pic = {
 
 // ---- Mustaqil hisoblar ----
 const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-const crossings = (f, a, b, n = 200000) => { let count = 0; let prev = f(a); for (let i = 1; i <= n; i += 1) { const v = f(a + ((b - a) * i) / n); if (prev * v < 0) count += 1; prev = v; } return count; };
-const deriv = (f, x, h = 1e-4) => (f(x + h) - f(x - h)) / (2 * h);
 const P12 = 2 ** 3 * 5 ** 3 * 7 ** 2;
 const oct = ngon(1, OCT);
 const hex = ngon(4, HEX);

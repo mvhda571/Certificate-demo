@@ -9,10 +9,11 @@ import * as onaTili from './ona-tili.mjs';
 import { paper as math20250223 } from './papers/math-2025-02-23.mjs';
 import { paper as math20250223v2 } from './papers/math-2025-02-23-2.mjs';
 import { paper as math20250524s1 } from './papers/math-2025-05-24-1.mjs';
+import { paper as math20250524s2 } from './papers/math-2025-05-24-2.mjs';
 import { rng, Retry } from './kit.mjs';
 
 // Sanali variantlar: tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
-export const PAPERS = { matematika: [math20250223, math20250223v2, math20250524s1] };
+export const PAPERS = { matematika: [math20250223, math20250223v2, math20250524s1, math20250524s2] };
 
 // Bo'limlar: [oxirgi topshiriq raqami, nomi] ketma-ketligi.
 const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
