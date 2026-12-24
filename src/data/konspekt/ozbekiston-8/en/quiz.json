@@ -1,0 +1,202 @@
+{"topics": {
+ "1": [
+  {"q":"Who founded the \"Uzbek Ulus\"?","o":["Shaybani Khan","Abulkhair Khan","Batu Khan","Davlat Shaykh"],"a":1,"e":"Abulkhair Khan founded it in 1428; he was Shaybani Khan's grandfather."},
+  {"q":"To which city did Abulkhair Khan move the capital in 1446?","o":["Samarkand","Urgench","Sighnaq","Turkestan"],"a":2,"e":"After taking the cities of the middle Syr Darya, he moved the capital to Sighnaq."},
+  {"q":"Which state was founded by the tribes that broke away after Abulkhair Khan's death?","o":["The Kokand Khanate","The Nogai Horde","The Khiva Khanate","The Kazakh Khanate"],"a":3,"e":"The Kazakh Khanate was formed under Janibek and Kerei (after 1468)."}
+ ],
+ "2": [
+  {"q":"Who ruled Khorasan from 1469?","o":["Sultan Husayn Bayqara","Sultan Ahmad Mirza","Abu Said Mirza","Umar Shaykh Mirza"],"a":0,"e":"Husayn Bayqara (1469–1506), with his capital at Herat."},
+  {"q":"Which ruler reunited the Timurid state to some extent in 1458?","o":["Shahrukh","Abu Said Mirza","Ulugbek","Babur"],"a":1,"e":"Abu Said Mirza took Khorasan as well."},
+  {"q":"When did Babur first take Samarkand?","o":["1494","1500","1497","1511"],"a":2,"e":"1497 was the first time; then in 1500 and 1511."}
+ ],
+ "3": [
+  {"q":"When and where was Babur born?","o":["1494, Samarkand","1483, Herat","1501, Kabul","14 February 1483, Andijan"],"a":3,"e":"His father was Umar Shaykh Mirza, the ruler of Fergana."},
+  {"q":"In which battle was Babur defeated in 1501?","o":["The Battle of Saripul","The Battle of Kul-i Malik","The Battle of Merv","The Battle of Panipat"],"a":0,"e":"The Battle of Saripul was followed by a six-month siege."},
+  {"q":"When did Babur take Kabul?","o":["1501","1504","1507","1511"],"a":1,"e":"After leaving Samarkand he made for Kabul by way of Badakhshan."}
+ ],
+ "4": [
+  {"q":"In which battle was Shaybani Khan killed?","o":["The Battle of Saripul","The Battle of Akhsi","The Battle of Merv","The Battle of Kul-i Malik"],"a":2,"e":"In 1510, against the Iranian shah Ismail Safavi."},
+  {"q":"In which year did Shaybani Khan take Herat and put an end to the Timurid state?","o":["1503","1505","1510","1507"],"a":3,"e":"The currency reform was also carried out in 1507."},
+  {"q":"What is tulgama?","o":["A manoeuvre of going round the enemy and striking from the rear","A weapon that hurls stones","A military tax","A siege tower"],"a":0,"e":"A battle tactic used by Shaybani Khan."}
+ ],
+ "5": [
+  {"q":"Who moved the capital from Samarkand to Bukhara?","o":["Kuchkunji Khan","Ubaydullah Khan","Abdullah Khan II","Abu Said"],"a":1,"e":"In 1533 — the state came to be called the \"Bukhara Khanate\"."},
+  {"q":"When was the Battle of Kul-i Malik?","o":["1510","1511","28 April 1512","1533"],"a":2,"e":"The Shaybanids defeated Babur and the Safavids and regained the throne."},
+  {"q":"When was the Mir-i Arab Madrasa built?","o":["1512–1515","1556–1560","1619–1636","1533–1536"],"a":3,"e":"Ubaydullah Khan dedicated his victory to his mentor Mir-i Arab."}
+ ],
+ "6": [
+  {"q":"When was Abdullah Khan II officially proclaimed khan?","o":["1583","1556","1557","1598"],"a":0,"e":"After the death of his father Iskandar Khan."},
+  {"q":"Which religious force supported Abdullah Khan II?","o":["The Naqshbandis","The Juybari shaykhs","The Yasavis","The Chodak khojas"],"a":1,"e":"Khoja Muhammad Islam and Abu Bakr Sad were shaykh ul-Islams."},
+  {"q":"What was Abdullah Khan II's state called in Russia?","o":["\"The Golden Horde\"","\"Little Bukhara\"","\"Great Bukhara\"","\"Bukhoroi Sharif\""],"a":2,"e":"Under Abdullah Khan II the khanate reached the height of its power."}
+ ],
+ "7": [
+  {"q":"When did the Ashtarkhanid dynasty begin?","o":["1598","1556","1611","1601"],"a":3,"e":"1601–1756 is the Ashtarkhanid era."},
+  {"q":"Who was the first Ashtarkhanid ruler?","o":["Baqi Muhammad","Din Muhammad","Imamquli Khan","Janibek Sultan"],"a":0,"e":"Baqi Muhammad (1601–1605) was Janibek Sultan's second son."},
+  {"q":"What is the other name of the Ashtarkhanids?","o":["The Mangits","The Janids","The Arabshahids","The Mings"],"a":1,"e":"Janids — from the name of Janibek Sultan."}
+ ],
+ "8": [
+  {"q":"What was the essence of the currency reform of 1708?","o":["Gold coins were minted","Copper money was abolished","4 new coins were minted from one old coin","Paper money was introduced"],"a":2,"e":"The silver content fell, so prices rose."},
+  {"q":"When did the Fergana Valley break away from Bukhara?","o":["1706","1711","1740","1709"],"a":3,"e":"The Kokand Khanate was formed in Fergana."},
+  {"q":"Who subdued the Bukhara Khanate in 1740?","o":["Nadir Shah, the shah of Iran","Ismail Safavi","Abbas I","The khan of Khiva"],"a":0,"e":"The Mangit emir Muhammad Hakim Biy helped him."}
+ ],
+ "9": [
+  {"q":"What was the lowest administrative unit in the Bukhara Khanate?","o":["The province","The amlok","The district","The beklik"],"a":1,"e":"\"Province → district → amlok → village\"."},
+  {"q":"What was the chief judge called?","o":["Shaykh ul-Islam","Rais","Qozikalon","Devonbegi"],"a":2,"e":"The qozikalon was in charge of the courts."},
+  {"q":"Which post was the highest after the khan in the Bukhara Khanate?","o":["Parvonachi","Kokaldosh","Mirob","Otaliq"],"a":3,"e":"The otaliq was first the tutor of a prince, later the emir of emirs."}
+ ],
+ "10": [
+  {"q":"What was the main weapon of the Bukhara Khanate's army?","o":["The bow and arrow","The musket","The cannon","The naftandoz"],"a":0,"e":"The bow and arrow was used both in attack and in defence."},
+  {"q":"What was the siege weapon that hurled stones called?","o":["Naftandoz","Manjaniq","Borgoh","Tug"],"a":1,"e":"\"Manjaniq — stones, naftandoz — naphtha\"."},
+  {"q":"What was the unit that guarded the state banner called?","o":["The senior ghulams","The navkariya","The standard-bearers' unit (tugchi)","The sarbozes"],"a":2,"e":"The senior and junior ghulams, in turn, protected the khan."}
+ ],
+ "11": [
+  {"q":"What was the earlier iqta called under the Shaybanids?","o":["Waqf","Mulki khos","Soyurgal","Tankho"],"a":3,"e":"\"Tankho = the old iqta\"."},
+  {"q":"What part of mulki kholis land was free of tax?","o":["1/3","2/3","All of it","Half"],"a":0,"e":"The buyer left 2/3 of the land to the state."},
+  {"q":"What is the famous dam in the Nurota district called?","o":["Shohobod","The Abdullah Khan Dam","Ulughnahr","Toqi Zargaron"],"a":1,"e":"Its arches could be opened and closed from the top of the dam."}
+ ],
+ "12": [
+  {"q":"What was the main tax in the Bukhara Khanate?","o":["Zakat","Jizya","Kharaj","Zobitona"],"a":2,"e":"Kharaj was 30–40% of the income from irrigated land."},
+  {"q":"Who was the English merchant-envoy who came to Bukhara in 1558?","o":["Alexander Burnes","Stoddart","Moorcroft","Anthony Jenkinson"],"a":3,"e":"He was sent by the \"Muscovy Company\"."},
+  {"q":"Which ruler of India wrote a letter to Abdullah Khan II in 1586?","o":["Akbar Shah","Babur","Humayun","Aurangzeb"],"a":0,"e":"He voiced concern about the Ottomans' conquest of Iran."}
+ ],
+ "13": [
+  {"q":"Who built the Sher-Dor and Tilya-Kori madrasas?","o":["Abdullah Khan II","Yalangtush Bahadur","Ubaydullah Khan","Nadir Devonbegi"],"a":1,"e":"On the Registan in Samarkand, opposite the Ulugbek Madrasa."},
+  {"q":"Who wrote the \"Abdulla-nama\"?","o":["Muhammad Salih","Kamaliddin Binai","Hafiz Tanish al-Bukhari","Muhammad Haydar"],"a":2,"e":"The work's other name is \"Sharaf-nama-yi Shahi\"."},
+  {"q":"Under whom was the Bukhara hospital \"Dar ush-Shifa\" built?","o":["Imamquli Khan","Ubaydullah Khan","Abdullah Khan II","Subhanquli Khan"],"a":3,"e":"The khan himself wrote the book \"Subhani Medicine\"."}
+ ],
+ "14": [
+  {"q":"When did the Mangit dynasty come to power?","o":["1756","1747","1740","1785"],"a":0,"e":"The Bukhara Khanate came to be called the Emirate of Bukhara."},
+  {"q":"Why did the Mangits take the title \"emir\" and not \"khan\"?","o":["Because the shah of Iran forbade it","Because they were not descended from Genghis Khan","At the demand of the clergy","At the demand of Russia"],"a":1,"e":"Only descendants of Genghis Khan took the title of khan."},
+  {"q":"Which emir lived like a dervish?","o":["Emir Haydar","Emir Nasrullah","Emir Shahmurad","Daniyal Biy"],"a":2,"e":"Shahmurad (1785–1800) carried loads at the bazaar and made knife sheaths."}
+ ],
+ "15": [
+  {"q":"What were the years of Emir Nasrullah's reign?","o":["1800–1826","1785–1800","1860–1885","1826–1860"],"a":3,"e":"\"Nasrullah — from '26 to '60\"."},
+  {"q":"When were Shahrisabz and Kitob subdued?","o":["1856","1837","1842","1821"],"a":0,"e":"Emir Nasrullah subdued them after a long struggle."},
+  {"q":"Where did the Kipchak uprising of 1821 take place?","o":["In Merv","In Miyankal","In Shahrisabz","In Karshi"],"a":1,"e":"The cause was taxes collected ahead of time and conscription into the qora cherik."}
+ ],
+ "16": [
+  {"q":"What was the chief minister called in the Emirate of Bukhara?","o":["Otaliq","Mehtar","Qushbegi","Mingboshi"],"a":2,"e":"The qushbegi was the vaziri buzruk (grand vizier)."},
+  {"q":"Who was the head of the night watch and police in the emirate?","o":["The rais","The zakotchi","The mirzaboshi","The mirshab"],"a":3,"e":"\"Mirshab — mir + shab (night)\"."},
+  {"q":"Into which administrative units was the Emirate of Bukhara divided?","o":["Bekliks","Governorates","Satrapies","Uluses"],"a":0,"e":"Bekliks were divided into amloks, and amloks into villages."}
+ ],
+ "17": [
+  {"q":"What was a regular infantry soldier called in the Emirate of Bukhara?","o":["Navkar","Sarboz","Topchi","Ghalcha"],"a":1,"e":"At first there were 800 sarbozes."},
+  {"q":"What was the army raised from the population in wartime called?","o":["Navkariya","Sarboz","Qora cherik","Janissary"],"a":2,"e":"They went back home once peace was restored."},
+  {"q":"When was the military reform carried out in the Emirate of Bukhara?","o":["1805","1826","1842","1837"],"a":3,"e":"Emir Nasrullah created a regular army of 3 branches."}
+ ],
+ "18": [
+  {"q":"Which form of land grant increased under the Mangits?","o":["Tankho","Waqf","Mulki kholis","Soyurgal"],"a":0,"e":"The holder of a tankho received part of the tax collected from the land."},
+  {"q":"What class replaced the peasant communities under the Mangits?","o":["Serfs","Tenant farmers","Commercial farmers","Slaves"],"a":1,"e":"A tenant farmer worked rented land."},
+  {"q":"How many hectares was the smallest tankho?","o":["10–15 hectares","1 hectare","3–5 hectares","50 hectares"],"a":2,"e":"36–60 tanobs (3–5 hectares)."}
+ ],
+ "19": [
+  {"q":"During which years was Bukhara the capital?","o":["1500–1868","1601–1756","1756–1868","1533–1920"],"a":3,"e":"It was the capital for 387 years."},
+  {"q":"Under whom did the restoration of Samarkand begin?","o":["Emir Shahmurad","Emir Haydar","Abdullah Khan II","Emir Nasrullah"],"a":0,"e":"Starting in 1780."},
+  {"q":"When was the Bukharan merchants' lodge built in Orenburg?","o":["1797","1804","1832","1858"],"a":1,"e":"Russia was the emirate's main trading partner."}
+ ],
+ "20": [
+  {"q":"Who was the Englishman who came to Bukhara in 1832?","o":["Anthony Jenkinson","N. Ignatyev","Alexander Burnes","Florio Beneveni"],"a":2,"e":"He introduced himself as an Armenian merchant."},
+  {"q":"What is meant by \"the Great Game\"?","o":["The war between Bukhara and Khiva","The trade between China and Kokand","The rivalry of Iran and Turkey","The rivalry of Britain and Russia for Central Asia"],"a":3,"e":"In the 19th century Bukhara became an arena of this rivalry."},
+  {"q":"Who led the Russian embassy that came to Bukhara in 1858?","o":["Colonel N. Ignatyev","V. Perovsky","G. Danilevsky","M. Tevkelev"],"a":0,"e":"It dealt with trade privileges and the safety of Russian merchants."}
+ ],
+ "21": [
+  {"q":"Who wrote the epic \"Husn-u Dil\"?","o":["Vola","Muhammadniyoz Nishoti","Ahmad Donish","Turdi Faroghi"],"a":1,"e":"The epic was written in 1778."},
+  {"q":"Which Bukharan scholar was a forerunner of Jadid ideas?","o":["Mujrim Obid","Hoziq","Ahmad Donish","Muhammad Yaqub"],"a":2,"e":"Ahmad Donish (1827–1897) criticised the emirate's system of rule."},
+  {"q":"Who was the famous blind Bukharan poet?","o":["Nishoti","Mashrab","Gulkhaniy","Vola"],"a":3,"e":"Vola (1770–1842) was a poet with a strong will and memory."}
+ ],
+ "22": [
+  {"q":"When was the Khiva Khanate formed?","o":["1512","1500","1510","1709"],"a":0,"e":"It was the second Uzbek state in Central Asia."},
+  {"q":"Who was the first khan of the Khiva Khanate?","o":["Arab Muhammad Khan","Ilbars Khan","Abulghazi Khan","Eltuzar"],"a":1,"e":"Ilbars Khan was invited from Dasht-i Kipchak."},
+  {"q":"By what other name are the Khivan Shaybanids known?","o":["The Qongirats","The Ashtarkhanids","The Arabshahids","The Mangits"],"a":2,"e":"Descendants of Arabshah ibn Pulad; they ruled until 1770."}
+ ],
+ "23": [
+  {"q":"Why was the capital moved from Urgench to Khiva?","o":["Urgench burned down","Iran captured it","There was an earthquake","The Amu Darya changed its course and Urgench was left without water"],"a":3,"e":"Under Arab Muhammad Khan (1602–1623)."},
+  {"q":"Who wrote \"Shajara-yi Turk\"?","o":["Abulghazi Bahadur Khan","Munis","Ogahiy","Asfandiyar Khan"],"a":0,"e":"Abulghazi was both a khan and a historian."},
+  {"q":"Whose Russian expedition was destroyed in Khiva in 1717?","o":["Perovsky's","Bekovich-Cherkassky's","Ignatyev's","Danilevsky's"],"a":1,"e":"Under Shergazi Khan (1715–1727)."}
+ ],
+ "24": [
+  {"q":"Who was the first khan of the Qongirat dynasty?","o":["Muhammad Amin Inaq","Avaz Inaq","Eltuzar","Allakuli Khan"],"a":2,"e":"Eltuzar declared himself khan in 1804."},
+  {"q":"Who drove the Turkmens out of Khiva in 1770?","o":["Eltuzar","Muhammad Rahim Khan I","Abulghazi Khan","Muhammad Amin Inaq"],"a":3,"e":"He took power with Bukhara's help."},
+  {"q":"To what number did Muhammad Rahim Khan I reduce the officials?","o":["From 360 to 100","From 500 to 200","From 100 to 30","From 200 to 50"],"a":0,"e":"He abolished the posts of biy, otaliq and inaq and set up 3 divans."}
+ ],
+ "25": [
+  {"q":"What was the chief minister called in the Khiva Khanate?","o":["Qushbegi","Mehtar","Mingboshi","Otaliq"],"a":1,"e":"The mehtar governed the south along the Amu Darya."},
+  {"q":"How many divans did Muhammad Rahim Khan I set up?","o":["2","5","3","7"],"a":2,"e":"The economic, socio-political and military divans."},
+  {"q":"Who governed the north along the Amu Darya in Khiva?","o":["The mehtar","The devonbegi","The mirob","The qushbegi"],"a":3,"e":"\"Mehtar — south, qushbegi — north\"."}
+ ],
+ "26": [
+  {"q":"What is Khiva's inner city called?","o":["Itchan Qala","Dishan Qala","Kohna Ark","Tosh-Hovli"],"a":0,"e":"The outer city is Dishan Qala."},
+  {"q":"Who built the city of New Urgench?","o":["Arab Muhammad Khan","Abulghazi Bahadur Khan","Allakuli Khan","Muhammad Rahim Khan I"],"a":1,"e":"It was built in 1646 as a trading city."},
+  {"q":"What is qazuv?","o":["A land tax","Military service","The duty of digging and cleaning canals","A trade duty"],"a":2,"e":"The population performed the qazuv duty every year."}
+ ],
+ "27": [
+  {"q":"When was the Khivan–Russian \"Act of Obligations\" signed?","o":["1839","1845","1858","27 December 1842"],"a":3,"e":"The envoy G. Danilevsky secured its signing."},
+  {"q":"Which Russian general marched on Khiva in 1839?","o":["V. Perovsky","N. Ignatyev","Bekovich-Cherkassky","N. Muravyov"],"a":0,"e":"The expedition failed because of the harsh winter."},
+  {"q":"When did Khiva finally annex Merv?","o":["1822","1845","1806","1873"],"a":1,"e":"After a long struggle with Bukhara."}
+ ],
+ "28": [
+  {"q":"Who began the work \"Firdaws ul-Iqbal\"?","o":["Ogahiy","Abulghazi","Shermuhammad Munis","Hamadani"],"a":2,"e":"Munis began it and Ogahiy continued it."},
+  {"q":"When was Muhammadrizo Ogahiy born?","o":["1800","1829","1778","1809"],"a":3,"e":"He was born in the village of Qiyot into a mirob's family."},
+  {"q":"What is Munis's treatise on calligraphy called?","o":["\"Savodi Ta'lim\"","\"Riyoz ud-Davla\"","\"Shajara-yi Turk\"","\"Zubdat ut-Tavorikh\""],"a":0,"e":"It was written in 1804."}
+ ],
+ "29": [
+  {"q":"How many years of history does \"Firdaws ul-Iqbal\" cover?","o":["100 years","300 years","150 years","500 years"],"a":1,"e":"1572–1825."},
+  {"q":"Who was the Russian envoy who came to Khiva in 1725?","o":["Ivan Khokhlov","N. Muravyov","Florio Beneveni","G. Danilevsky"],"a":2,"e":"The order is \"Kh-B-M-D-I\"."},
+  {"q":"When was the archive of the Khivan khan's chancellery taken to St Petersburg?","o":["1842","1858","1920","1873"],"a":3,"e":"After the conquest of Khiva."}
+ ],
+ "30": [
+  {"q":"When did the Karakalpaks move to the lower Syr Darya?","o":["1556","1598","1723","1811"],"a":0,"e":"After the Nogai Horde broke up."},
+  {"q":"Who led the Karakalpak uprising of 1827?","o":["Ernazar Alakoz","Aydos Biy","Berdaq","Jiyen Jirov"],"a":1,"e":"Allakuli Khan's army put down the uprising."},
+  {"q":"In which document is the name \"Karakalpak\" first recorded?","o":["\"Shajara-yi Turk\"","\"Firdaws ul-Iqbal\"","Abdullah Khan II's charter","The Act of Obligations"],"a":2,"e":"The charter of 1598 is evidence that they were a separate people."}
+ ],
+ "31": [
+  {"q":"Who is the founder of Karakalpak literature?","o":["Ajiniyaz","Kunkhoja","Jiyen Jirov","Berdaq"],"a":3,"e":"Berdaq — Berdimurat Qargaboy-uli (1827–1900)."},
+  {"q":"Which is the Karakalpaks' famous heroic epic?","o":["\"Qirq Qiz\"","\"Husn-u Dil\"","\"Shahzoda Hasan\"","\"Zarbulmasal\""],"a":0,"e":"The heroism of forty maidens led by Guloyim."},
+  {"q":"What is a singer of epics who plays the qobiz called?","o":["Bakhshi","Zhyrau (jirov)","Otinoyi","Mudarris"],"a":1,"e":"Bakhshis performed with the dutar."}
+ ],
+ "32": [
+  {"q":"When was the Kokand Khanate formed?","o":["1512","1756","1709","1805"],"a":2,"e":"It was the third Uzbek state in Central Asia."},
+  {"q":"Who founded the Kokand Khanate?","o":["Alim Khan","Abdurahim Biy","Narbuta Biy","Shahrukh Biy"],"a":3,"e":"Shahrukh Biy was from the Ming tribe."},
+  {"q":"Which ruler made Kokand the capital of the khanate?","o":["Abdurahim Biy","Irdana Biy","Abdukarim Biy","Umar Khan"],"a":0,"e":"He continued the building work begun by his father."}
+ ],
+ "33": [
+  {"q":"Which ruler was the first in Kokand to take the title of khan?","o":["Narbuta Biy","Alim Khan","Umar Khan","Madali Khan"],"a":1,"e":"Alim Khan declared himself khan in 1805."},
+  {"q":"When was Kokand's own money, the fals, first minted?","o":["1805","1709","1776","1817"],"a":2,"e":"Under Narbuta Biy."},
+  {"q":"Under whom was Tashkent annexed to the Kokand Khanate?","o":["Umar Khan","Madali Khan","Narbuta Biy","Alim Khan"],"a":3,"e":"In 1809–1810."}
+ ],
+ "34": [
+  {"q":"Who acted as commander-in-chief and chief minister in the Kokand Khanate?","o":["The mingboshi","The qushbegi","The dodkhoh","The mehtar"],"a":0,"e":"All executive power was in the hands of the mingboshi."},
+  {"q":"What was the official who received petitions called?","o":["Rais","Dodkhoh","Parvonachi","Mirzaboshi"],"a":1,"e":"The dodkhoh received petitions and complaints."},
+  {"q":"Find the answer that gives the chief ministers of the three khanates correctly.","o":["Bukhara — mehtar, Khiva — mingboshi, Kokand — qushbegi","Bukhara — mingboshi, Khiva — qushbegi, Kokand — mehtar","Bukhara — qushbegi, Khiva — mehtar, Kokand — mingboshi","Bukhara — otaliq, Khiva — qushbegi, Kokand — dodkhoh"],"a":2,"e":"\"Q-M-M\"."}
+ ],
+ "35": [
+  {"q":"Who created the regular army in Kokand?","o":["Umar Khan","Madali Khan","Narbuta Biy","Alim Khan"],"a":3,"e":"A regular army of 10 thousand men was created in 1805."},
+  {"q":"What were the mountain Tajiks recruited into Alim Khan's army called?","o":["Ghalchas","Sarbozes","Navkars","Qora cherik"],"a":0,"e":"They were paid a salary."},
+  {"q":"In which khanate was a regular army created first?","o":["In the Emirate of Bukhara","In the Kokand Khanate","In the Khiva Khanate","In all three at the same time"],"a":1,"e":"Kokand (1805) was 32 years ahead of Bukhara (1837)."}
+ ],
+ "36": [
+  {"q":"Find the answer that gives Tashkent's four dahas correctly.","o":["Chorsu, Eski Shahar, Yunusobod, Chilonzor","Itchan Qala, Dishan Qala, Ark, Rabot","Shaykhantahur, Beshyogoch, Kokcha, Sebzor","Sighnaq, Arquq, Uzgen, Suzaq"],"a":2,"e":"\"Sh-B-K-S\"."},
+  {"q":"When was the single Tashkent beklik formed?","o":["1723","1758","1810","1784"],"a":3,"e":"Under the leadership of Yunus Khoja."},
+  {"q":"Which canal was dug under Umar Khan?","o":["Shahrikhonsoy","Polvon","Shohobod","Yarmish"],"a":0,"e":"Polvon, Shohobod and Yarmish are canals of Khorezm."}
+ ],
+ "37": [
+  {"q":"When and where was the Kokand–China treaty signed?","o":["1825, in Kashgar","1832, in Beijing","1842, in Kokand","1759, in Yarkand"],"a":1,"e":"Kokand gained the right to trade and collect duties in East Turkestan."},
+  {"q":"Which Kokand khan supported East Turkestan's liberation struggle?","o":["Alim Khan","Umar Khan","Madali Khan","Sherali Khan"],"a":2,"e":"In 1825 (Jahangir Khoja)."},
+  {"q":"When did China conquer East Turkestan?","o":["1709–1710","1825–1829","1840–1842","1755–1759"],"a":3,"e":"Having destroyed the Dzungars, it became Kokand's neighbour."}
+ ],
+ "38": [
+  {"q":"What was Umar Khan's pen name?","o":["Amiri","Nodira","Fazliy","Makhmur"],"a":0,"e":"About 70 poets gathered at his court."},
+  {"q":"Who compiled the anthology \"Majmua-yi Shoiron\"?","o":["Gulkhaniy","Fazliy Namangoniy","Hakimkhan Tura","Uvaysiy"],"a":1,"e":"In 1821, from the poems of 63 poets."},
+  {"q":"Whose wife was Nodira Begim?","o":["Alim Khan's","Madali Khan's","Umar Khan's","Narbuta Biy's"],"a":2,"e":"Nodira (Mohlaroyim) was executed in 1842."}
+ ],
+ "39": [
+  {"q":"How many mullahs studied in Kokand's madrasas in 1841?","o":["100","500","5000","1000"],"a":3,"e":"Kokand was a major centre of education."},
+  {"q":"What was a madrasa teacher called?","o":["Mudarris","Maktabdor","Otinoyi","Mirzo"],"a":0,"e":"A maktabdor (domla) was a teacher at a maktab."},
+  {"q":"Find the answer that gives the madrasa levels correctly from bottom to top.","o":["A'lo – Avsat – Adno","Adno – Avsat – A'lo","Avsat – Adno – A'lo","Adno – A'lo – Avsat"],"a":1,"e":"\"A-A-A\" — lower, middle, higher."}
+ ],
+ "40": [
+  {"q":"Why did the Great Silk Road decline?","o":["Because of the Mongol invasion","Because China closed the road","Because world trade moved to sea routes","Because a railway was built"],"a":2,"e":"After the Great Geographical Discoveries."},
+  {"q":"What was the main consequence of the Uzbek khanates falling behind?","o":["Conquest by Iran","Dependence on China","Unification into a single state","Conquest by the Russian Empire"],"a":3,"e":"1865 — Tashkent, 1868 — Bukhara, 1873 — Khiva, 1876 — Kokand."},
+  {"q":"When was the Kokand Khanate abolished?","o":["1876","1865","1868","1873"],"a":0,"e":"Bukhara (1868) and Khiva (1873) became protectorates."}
+ ]
+}}
