@@ -32,15 +32,15 @@ export function MistakesPage() {
       {mistakes.length >= 3 && <Link to="/mistakes/drill" className="group card-panel flex items-center gap-4 border-amber-200 p-5 transition hover:border-amber-400 dark:border-amber-500/20"><span className="icon-box bg-amber-50 text-amber-500 dark:bg-amber-500/10"><Zap/></span><div className="min-w-0 flex-1"><h2 className="font-bold">{t('mistakes.drill.cta')}</h2><p className="mt-1 text-sm text-slate-500">{t('mistakes.drill.ctaHint')}</p></div><ArrowRight className="h-5 w-5 shrink-0 text-amber-500 transition group-hover:translate-x-1"/></Link>}
       <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1">{['all', ...Object.keys(counts)].map(key => <button key={key} onClick={() => setSubject(key)} className={`pill shrink-0 whitespace-nowrap border transition ${activeSubject === key ? 'border-red-500 bg-red-500 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-red-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>{key === 'all' ? t('mistakes.all') : t(`mistakes.subjects.${key}`)} · {key === 'all' ? mistakes.length : counts[key]}</button>)}</div>
       <p className="text-sm font-semibold text-slate-500">{t('mistakes.count', { count: visible.length })}</p>
-      <div className="grid gap-4">
-        <AnimatePresence initial={false}>{visible.map((item, index) => <motion.article key={item.key} layout initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0, transition: { delay: Math.min(index, 8) * .04 } }} exit={{ opacity: 0, scale: .97 }} className="card-panel p-5 sm:p-6">
+      <div className="grid grid-cols-1 gap-4">
+        <AnimatePresence initial={false}>{visible.map((item, index) => <motion.article key={item.key} layout initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0, transition: { delay: Math.min(index, 8) * .04 } }} exit={{ opacity: 0, scale: .97 }} className="card-panel min-w-0 p-5 [overflow-wrap:anywhere] sm:p-6">
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="pill bg-red-50 text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(`mistakes.subjects.${item.subject}`)}{item.grade && ` · ${item.grade}`}</span>
             {item.topic && <span className="min-w-0 max-w-full truncate text-slate-400">{item.topic}</span>}
           </div>
           <p className="mt-3 font-semibold leading-7"><MathText text={item.question}/></p>
           {item.imageUrl && <img loading="lazy" src={item.imageUrl} alt="" className="mt-3 max-h-72 w-full rounded-xl object-contain"/>}
-          <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
+          <dl className="mt-4 grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
             <div className="rounded-xl border border-red-200 bg-red-50 p-3 dark:border-red-500/20 dark:bg-red-500/10"><dt className="flex items-center gap-1.5 font-bold text-red-600 dark:text-red-300"><AlertCircle className="h-4 w-4"/>{t('mistakes.yourAnswer')}</dt><dd className="mt-1 break-words">{item.selected != null ? <MathText text={item.selected}/> : <i className="text-slate-500">{t('mistakes.unanswered')}</i>}</dd></div>
             <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3 dark:border-emerald-500/20 dark:bg-emerald-500/10"><dt className="flex items-center gap-1.5 font-bold text-emerald-600 dark:text-emerald-300"><Check className="h-4 w-4"/>{t('mistakes.correctAnswer')}</dt><dd className="mt-1 break-words"><MathText text={item.correct}/></dd></div>
           </dl>
