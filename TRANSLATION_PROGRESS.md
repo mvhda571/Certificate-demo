@@ -55,7 +55,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | ona-tili-9 | tayyor | tayyor |
 | ozbekiston-10 | tayyor | tayyor |
 | ozbekiston-11 | tayyor | tayyor |
-| ozbekiston-7 | 0/42 mavzu, test 0, karta 0, imtihon 0/2 | 0/42 mavzu, test 0, karta 0, imtihon 0/2 |
+| ozbekiston-7 | tayyor | tayyor |
 | ozbekiston-8 | tayyor | tayyor |
 | ozbekiston-9 | tayyor | tayyor |
 | pro-biologiya | tayyor | 0/11 mavzu, test 0, karta 0, imtihon 0/2 |
@@ -91,3 +91,6 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - adabiyot-5, 4-mavzu: «Al-jome’ as-sahih»da 7397 hadis deyilgan, adabiyot-9 da esa 7275 — ikki darslik konspektida son har xil.
 - adabiyot-5, 14-mavzu: durroj «qirg‘ovul, kaptarning bir turi» deb izohlangan — ikkisi boshqa-boshqa qush.
 - adabiyot-5, 12-mavzu: Mirtemirning familiyasi «Tursunov», tug‘ilgan qishlog‘i «Iqon»; adabiyot-8 da «Tursunmat o‘g‘li», «Eski Iqon».
+- **ozbekiston-7, 22-mavzu:** matnda Nasaviy asarini 1241-yilda «yozdi», sanalar jadvalida esa shu yili «yoza boshladi» deyilgan.
+- **ozbekiston-7, 28-mavzu:** «Al-jome’ as-sahih»dagi hadislar soni 7275, adabiyot-5 da esa 7397.
+- **ozbekiston-7 va pro-tarix:** Mahmud G‘aznaviy hukmronligi 997–1030 (7-sinf) va 998–1030 (Pro); Shohrux 1409–1447 va 1405–1447; Turk xoqonligining bo‘linishi «VI asrning 80-yillari oxiri» va «603-yil» deb har xil berilgan.

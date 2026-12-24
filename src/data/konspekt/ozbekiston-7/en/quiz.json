@@ -1,0 +1,212 @@
+{"topics": {
+ "1": [
+  {"q":"Whom did the word “dehqan” denote in the early Middle Ages?","o":["An ordinary tiller","The ruler of a village, a member of the property-owning class","The dependent village population","A soldier on guard"],"a":1,"e":"At that time a dehqan was the ruler of a village, a property owner; an ordinary tiller was a kashovarz."},
+  {"q":"What was the soldier guarding a dehqan’s estate called?","o":["Kadivar","Kashovarz","Chokar","Barzikar"],"a":2,"e":"Each big landowner had from 30 to more than 100 chokars."},
+  {"q":"What was the village population dependent on a dehqan called?","o":["Kadivar","Chokar","Ikhshid","Yabghu"],"a":0,"e":"The kadivar were the village population dependent on a dehqan."}
+ ],
+ "2": [
+  {"q":"Which dynasty ruled Khorezm in the 4th–10th centuries?","o":["The Samanids","The Ma’munids","The Kidarites","The Afrighids"],"a":3,"e":"The Afrighid dynasty ruled in the 4th–10th centuries; its symbols were the eagle and the falcon."},
+  {"q":"To which city did Afrigh move the capital in 305 AD?","o":["Toprak-kala","Kat","Gurganj","Samarkand"],"a":1,"e":"In 305 the Khorezmshah Afrigh moved his residence to the ancient city of Kat."},
+  {"q":"Where was the centre of the Chionite state?","o":["In the Zarafshan oasis","In the Fergana valley","In Khorezm","In the Tashkent oasis"],"a":0,"e":"The centre of the Chionite state was in the Zarafshan oasis."}
+ ],
+ "3": [
+  {"q":"Which Sasanian shah was killed in the war with the Hephthalites?","o":["Khosrow I","Cyrus II","Peroz","Darius I"],"a":2,"e":"In 484 Shah Peroz was killed in the war with the Hephthalites, and Iran paid tribute to the Hephthalites."},
+  {"q":"When did the Hephthalite state fall?","o":["456","484","552","563–567"],"a":3,"e":"It fell under the blows of the Turkic Khaganate and the Sasanians in 563–567."},
+  {"q":"How long did the Hephthalite state exist?","o":["More than 120 years","50 years","300 years","20 years"],"a":0,"e":"From the 420s to the 570s — more than 120 years."}
+ ],
+ "4": [
+  {"q":"When and by whom was the Turkic Khaganate founded?","o":["552, Bumin","563, Istami","618, Tong Yabghu","555, Khosrow I"],"a":0,"e":"In 552 Bumin was proclaimed khagan."},
+  {"q":"Who led the western campaigns of the Turkic Khaganate?","o":["Bumin","Abruy","Istami","Peroz"],"a":2,"e":"The western campaigns were led by Bumin’s younger brother Istami."},
+  {"q":"When did the Turkic Khaganate split into Eastern and Western parts?","o":["In the middle of the 5th century","At the end of the 580s","At the beginning of the 7th century","In the middle of the 8th century"],"a":1,"e":"As a result of internal strife the khaganate split in two at the end of the 580s."}
+ ],
+ "5": [
+  {"q":"Who was the strongest ruler of the Western Turkic Khaganate?","o":["Bumin","Istami","Abruy","Tong Yabghu"],"a":3,"e":"Tong Yabghu (618–630) reformed the government and appointed tuduns."},
+  {"q":"Under whose leadership was there an uprising in Bukhara in 585–586?","o":["Muqanna","Abruy","Devashtich","Mahmud Torobiy"],"a":1,"e":"The Abruy uprising was against poverty and oppression."},
+  {"q":"What was the khagan’s overseer of the local rulers called?","o":["Tudun","Yabghu","Ikhshid","Chokar"],"a":0,"e":"The tudun was the khagan’s representative; yabghu was the title after the khagan."}
+ ],
+ "6": [
+  {"q":"Into how many local principalities was our land divided in the 5th–7th centuries?","o":["5","10","More than 15","More than 50"],"a":2,"e":"Our land was divided into more than 15 local principalities."},
+  {"q":"What was the title of the ruler of Sogdia?","o":["Yabghu","Khagan","Tudun","Ikhshid"],"a":3,"e":"The ruler of Sogdia was called the ikhshid; the centre was Samarkand."},
+  {"q":"On the coins of which principality is there a picture of a queen who took part in government with the rank of a vizier?","o":["Chach","Sogdia","Khorezm","Tokharistan"],"a":0,"e":"On the coins of Chach a queen is depicted together with the ruler."}
+ ],
+ "7": [
+  {"q":"On the basis of which script were the Sogdian and Khorezmian scripts formed?","o":["Bactrian","Aramaic","Runic (Kok-Turk)","Arabic"],"a":1,"e":"The Sogdian and Khorezmian scripts were formed on the basis of Aramaic, the Tokharian on the basis of Bactrian."},
+  {"q":"What was the outer suburb of a town, where craftsmen and merchants lived, called?","o":["Ark","Shahristan","Kuhandiz","Rabad"],"a":3,"e":"A town: ark (kuhandiz) → shahristan → rabad."},
+  {"q":"Where was one of the centres of Christianity in Central Asia?","o":["Urgut (Samarkand)","Varakhsha","Quva","Binkat"],"a":0,"e":"The Urgut district of Samarkand was one of the centres of Christianity."}
+ ],
+ "8": [
+  {"q":"Which Arab commander conquered Movarounnahr?","o":["Abu Muslim","Qutayba ibn Muslim","Nasr ibn Sayyar","Ubaydullah ibn Ziyad"],"a":1,"e":"Qutayba ibn Muslim began his campaigns in 705."},
+  {"q":"When did the Arabs occupy Bukhara and Samarkand?","o":["651 and 673","705 and 709","709 and 712","710 and 720"],"a":2,"e":"709 — Bukhara, 712 — Samarkand."},
+  {"q":"What does the word “Movarounnahr” mean?","o":["“Between two rivers”","“Beyond the mountains”","“The land of Sogdia”","“What lies beyond the river”"],"a":3,"e":"The Arabs called the land beyond the Amu Darya Movarounnahr."}
+ ],
+ "9": [
+  {"q":"What was the poll tax on those who had not accepted Islam called?","o":["Kharaj","Jizya","Ushr","Zakat"],"a":1,"e":"Jizya is the poll tax; kharaj is the land tax."},
+  {"q":"What was the tax equal to one tenth of the harvest called?","o":["Ushr","Kharaj","Kalon","Qopchur"],"a":0,"e":"Ushr is Arabic for “one tenth”."},
+  {"q":"Who turned the Zoroastrian temple in Bukhara into a congregational mosque?","o":["Abu Muslim","Umar ibn Abd al-Aziz","Nasr ibn Sayyar","Qutayba ibn Muslim"],"a":3,"e":"Qutayba turned the temple into a mosque and destroyed the books in the Sogdian script."}
+ ],
+ "10": [
+  {"q":"Who was the leader of the uprising of the “people in white clothes”?","o":["Devashtich","Ghurak","Muqanna","Abu Muslim"],"a":2,"e":"Muqanna (Hashim ibn Hakim) was called “the Veiled One” because he wore a veil over his face."},
+  {"q":"In which years was the uprising of the “people in white clothes” (according to the textbook)?","o":["769–783","720–738","747–749","806–810"],"a":0,"e":"The uprising took place in 769–783 and ended with the siege of the fortress of Som."},
+  {"q":"Which ruler of Panjikent was involved in the Sogdian uprising of 720?","o":["Ghurak","Muqanna","Nasr ibn Sayyar","Devashtich"],"a":3,"e":"Devashtich defended himself in a fortress on Mount Mugh and was executed."}
+ ],
+ "11": [
+  {"q":"Who led the uprising that overthrew the Umayyads and brought the Abbasids to power?","o":["Muqanna","Abu Muslim","Rafi ibn al-Layth","Tahir"],"a":1,"e":"The uprising of Abu Muslim took place in 747–749."},
+  {"q":"What was the result of the Battle of Talas in 751?","o":["The Chinese forces were defeated and driven out of the region","The Arabs were driven out of Samarkand","Abu Muslim was killed","The Turkic Khaganate was founded"],"a":0,"e":"After the Battle of Talas the secret of making paper also came to Central Asia."},
+  {"q":"Where did the capital of the Caliphate move under the Abbasids?","o":["To Mecca","To Merv","To Baghdad","To Bukhara"],"a":2,"e":"The capital moved from Damascus to Baghdad."}
+ ],
+ "12": [
+  {"q":"In which years did the Tahirid dynasty rule?","o":["865–999","821–873","750–1258","977–1186"],"a":1,"e":"In 821 Tahir became governor, in 873 the Saffarids put an end to the Tahirids."},
+  {"q":"Which town was the capital of the Oghuz state?","o":["Yangikent","Kat","Nishapur","Taraz"],"a":0,"e":"The Oghuz state was in the Syr Darya basin and on the shores of the Aral, with its capital at Yangikent."},
+  {"q":"Who ended the rule of the Tahirids?","o":["The Samanids","The Karakhanids","The Ghaznavids","The Saffarids (Ya’qub and Amr ibn al-Layth)"],"a":3,"e":"In 873 the Saffarids seized Nishapur."}
+ ],
+ "13": [
+  {"q":"Which city was the capital of the Samanid state?","o":["Samarkand","Nishapur","Bukhara","Ghazna"],"a":2,"e":"The capital of the Samanids was Bukhara."},
+  {"q":"When did Ismail Samani unite Movarounnahr?","o":["865","888","900","999"],"a":1,"e":"In 888 Ismail Samani united the whole of Movarounnahr."},
+  {"q":"Whom did Ismail Samani defeat in 900, occupying Khorasan?","o":["The Saffarid Amr ibn al-Layth","Tahir","Nasr Ilek Khan","Mahmud of Ghazna"],"a":0,"e":"The Saffarid Amr ibn al-Layth, incited by the caliph, was defeated in 900."}
+ ],
+ "14": [
+  {"q":"Under the Samanids, what was the document that made it possible to hand over money in one town and receive it in another called?","o":["Yarliq","Cheque","Suyurghal","Iqta"],"a":1,"e":"The cheque is the ancestor of today’s bank cheque."},
+  {"q":"What was the main occupation of the population under the Samanids?","o":["Nomadic herding","Seafaring","Hunting","Irrigated farming"],"a":3,"e":"Most of the population was engaged in irrigated farming."},
+  {"q":"When was tax collected twice from the population?","o":["942","961","976","888"],"a":0,"e":"The treasury was empty and in 942 tax was collected twice from the population — a sign of crisis."}
+ ],
+ "15": [
+  {"q":"Who was the most powerful ruler of the Ghaznavids?","o":["Alptegin","Sabuktegin","Mas’ud of Ghazna","Mahmud of Ghazna"],"a":3,"e":"Under Mahmud of Ghazna (997–1030) the state became one of the most powerful in the East."},
+  {"q":"When did Mahmud of Ghazna seize Khorezm?","o":["1004","1017","1040","999"],"a":1,"e":"In 1017 Khorezm was added to the Ghaznavid realm."},
+  {"q":"When was the Ghaznavid state completely abolished?","o":["1040","1097","1186","1231"],"a":2,"e":"After the defeat at Dandanaqan it weakened and in 1186 was abolished."}
+ ],
+ "16": [
+  {"q":"Who was the founder of the Karakhanid state?","o":["Nasr Ilek Khan","Satuq Bughra Khan","Harun Bughra Khan","Ismail Samani"],"a":1,"e":"Abd al-Karim Satuq Bughra Khan was the founder, who accepted Islam."},
+  {"q":"Who occupied Bukhara in 999 and put an end to the Samanids?","o":["Nasr Ilek Khan","Mahmud of Ghazna","Nasr II","Alptegin"],"a":0,"e":"A trap: Nasr Ilek Khan was a Karakhanid, Nasr II a Samanid ruler."},
+  {"q":"What is a landholding given in return for service called?","o":["Waqf","Mulki devon","Kalon","Iqta"],"a":3,"e":"Iqta spread widely from the 11th century; barzikars worked on it."}
+ ],
+ "17": [
+  {"q":"Who united Khorezm in 995?","o":["Ma’mun ibn Muhammad","Atsiz","Takash","Afrigh"],"a":0,"e":"The emir of Gurganj Ma’mun ibn Muhammad occupied Kat and took the title of Khorezmshah."},
+  {"q":"With the name of which ruler is the struggle for the independence of Khorezm linked?","o":["Qutbiddin Muhammad","Alouddin Muhammad","Atsiz","Il-Arslan"],"a":2,"e":"Atsiz (1127–1156) fought for the independence of Khorezm."},
+  {"q":"In which years did the Anushteginid (Khorezmshah) dynasty rule?","o":["995–1017","1040–1097","1220–1231","1097–1231"],"a":3,"e":"The Anushteginids ruled in 1097–1231."}
+ ],
+ "18": [
+  {"q":"When was Temujin proclaimed Genghis Khan?","o":["1155","1206","1218","1227"],"a":1,"e":"At the kurultai on the River Onon in 1206."},
+  {"q":"Which governor of Otrar massacred the Mongol trade caravan?","o":["Qaracha Hajib","Temur Malik","Ghayir Khan (Inalchuq)","Mahmud Yalavach"],"a":2,"e":"Ghayir Khan accused the merchants of spying and massacred them."},
+  {"q":"When did the Otrar tragedy happen?","o":["1218","1216","1219","1220"],"a":0,"e":"In 1218 a caravan with 450 merchants was massacred — it became the pretext for war."}
+ ],
+ "19": [
+  {"q":"How long did the siege of Otrar last?","o":["2 weeks","1 month","1 year","5 months"],"a":3,"e":"The siege that began in the autumn of 1219 lasted 5 months."},
+  {"q":"Who led the defence of Khujand?","o":["Temur Malik","Ghayir Khan","Jaloliddin","Qaracha Hajib"],"a":0,"e":"The governor of Khujand Temur Malik put up a heroic defence."},
+  {"q":"Which sheikh was killed with weapon in hand in the defence of Urgench?","o":["Ahmad Yassaviy","Bahauddin Naqshband","Najmiddin Kubro","Khoja Ahror"],"a":2,"e":"Najmiddin Kubro, founder of the Kubraviya order, was killed in 1221."}
+ ],
+ "20": [
+  {"q":"Where did Muhammad Khorezmshah die?","o":["In Urgench","On the island of Ashura in the Caspian Sea","In Nishapur","In Bukhara"],"a":1,"e":"He died on the island of Ashura in December 1220, leaving the throne to Jaloliddin."},
+  {"q":"Which battle was Jaloliddin’s first major victory over the Mongols?","o":["The Battle of the Sind","The Battle of Isfahan","The Battle of Garni","The Battle of Parwan (1221)"],"a":3,"e":"The Battle of Parwan (Afghanistan) was the first major defeat of the Mongols."},
+  {"q":"When was the battle on the River Sind?","o":["25 November 1221","December 1220","September 1227","1231"],"a":0,"e":"When defeated, Jaloliddin leapt with his horse into the river and crossed it."}
+ ],
+ "21": [
+  {"q":"When was Jaloliddin Manguberdi killed?","o":["1221","1227","1231","1241"],"a":2,"e":"He was killed in 1231, when the Mongols invaded Azerbaijan."},
+  {"q":"Where did Jaloliddin defeat a Mongol army in 1227?","o":["Near Isfahan","Near Basra","At Erzincan","At Garni"],"a":0,"e":"In September 1227 the Mongols (Taynal Noyan) were defeated near Isfahan."},
+  {"q":"When was Georgia completely occupied?","o":["1224","1225","1230","1226"],"a":3,"e":"In 1226 Georgia (Tiflis) was completely occupied."}
+ ],
+ "22": [
+  {"q":"Who is the author of the most important source on Jaloliddin?","o":["Ibn al-Athir","Juvayni","Shihabiddin Nasavi","Rashid ad-Din"],"a":2,"e":"Nasavi was Jaloliddin’s secretary; he wrote his work in 1241."},
+  {"q":"When was the 800th anniversary of Jaloliddin’s birth celebrated?","o":["1999","1996","1944","2000"],"a":0,"e":"It was widely celebrated in 1999, and a monument was set up in Urgench."},
+  {"q":"Who is the author of the drama “Jaloliddin Manguberdi”?","o":["Abdulla Qodiriy","Maqsud Shayxzoda","Alisher Navoi","Nasavi"],"a":1,"e":"Maqsud Shayxzoda’s drama was written in 1944."}
+ ],
+ "23": [
+  {"q":"When was the Chagatai Ulus formed?","o":["1206","1218","1224","1238"],"a":2,"e":"In 1224 Genghis Khan divided the lands among his sons."},
+  {"q":"What was the 2.5% tax on livestock called?","o":["Kalon","Qopchur","Kharaj","Jizya"],"a":1,"e":"Qopchur was taken from the nomads, kalon from the settled farmers (1/10 of the harvest)."},
+  {"q":"Who was the leader of the Bukhara uprising of 1238?","o":["Mahmud Torobiy","Mahmud Yalavach","Mas’udbek","Abruy"],"a":0,"e":"The craftsman (sieve-maker) Mahmud Torobiy was killed in battle."}
+ ],
+ "24": [
+  {"q":"When was Mas’udbek’s monetary reform carried out?","o":["1238","1318","1348","1271"],"a":3,"e":"In 1271 good-quality silver coins were minted."},
+  {"q":"Which khan had the town of Qarshi built?","o":["Kebek","Tughluq Temur","Chagatai","Ilyas Khoja"],"a":0,"e":"Kebek (1318–1326) — in Mongolian “qarshi” means palace."},
+  {"q":"What were the lands belonging to mosques and madrasas called?","o":["Mulki devon","Mulki inju","Mulki waqf","Iqta"],"a":2,"e":"Mulki waqf was the land of religious institutions."}
+ ],
+ "25": [
+  {"q":"In which centuries were the Uzbek people formed?","o":["4th–6th centuries","9th–12th centuries","14th–15th centuries","1st–3rd centuries"],"a":1,"e":"In the 9th–12th centuries the formation of the Uzbek people was completed."},
+  {"q":"To the period of which state does the “Kaunchi culture” belong?","o":["The Kangju state","The Samanids","The Kushan Empire","The Hephthalites"],"a":0,"e":"In the Kangju period the anthropological type took its full shape."},
+  {"q":"Since when has our land been called “Turkestan”?","o":["Since the 9th century","Since the 12th century","Since the 4th century","Since the 7th century"],"a":3,"e":"The name “Turkestan” appeared in the 7th century."}
+ ],
+ "26": [
+  {"q":"Who is the author of “Al-jabr”?","o":["Ahmad al-Farghani","Abu Rayhan Beruni","Muhammad al-Khwarizmi","Abu Nasr Farabi"],"a":2,"e":"Al-Khwarizmi was head of the Bayt ul-hikma; the words “algebra” and “algorithm” are linked with him."},
+  {"q":"When was the “Ma’mun Academy” in Khorezm founded?","o":["1004","1017","861","999"],"a":0,"e":"In 1004 in Gurganj; in 1017 its work came to an end."},
+  {"q":"Which scholar was called “the Second Teacher” after Aristotle?","o":["Ibn Sina","Beruni","Al-Khwarizmi","Abu Nasr Farabi"],"a":3,"e":"Farabi was called “Muallimi soniy”."}
+ ],
+ "27": [
+  {"q":"Who is the author of “Kutadgu Bilig”?","o":["Mahmud Kashgari","Yusuf Khass Hajib","Ahmad Yugnaki","Zamakhshari"],"a":1,"e":"He began it in 1069 in Balasaghun and finished it in 1070 in Kashgar."},
+  {"q":"When was “Diwan Lughat al-Turk” finished?","o":["1069","1072","1144","1056"],"a":1,"e":"Mahmud Kashgari finished it in Baghdad in 1072."},
+  {"q":"Which scholar received the title “Teacher of Arabs and non-Arabs”?","o":["Zamakhshari","Farabi","Ahmad Yugnaki","Maturidi"],"a":0,"e":"Mahmud az-Zamakhshari (1075–1144) was a great scholar of Arabic grammar."}
+ ],
+ "28": [
+  {"q":"How many hadiths are included in “Al-Jami’ as-Sahih”?","o":["1018","7275","3000","750"],"a":1,"e":"Imam al-Bukhari’s work includes 7275 hadiths."},
+  {"q":"Who is the author of “Hidoya”?","o":["At-Tirmidhi","Al-Maturidi","Imam al-Bukhari","Burhaniddin al-Marghinani"],"a":3,"e":"The four-volume work on fiqh by al-Marghinani, who was born in Rishton."},
+  {"q":"Where and when did the Naqshbandiya order arise?","o":["In Bukhara, in the 14th century","In Khorezm, at the end of the 12th century","In Turkestan, in the 12th century","In Samarkand, in the 10th century"],"a":0,"e":"Yasaviya — Turkestan (12th), Kubraviya — Khorezm (end of the 12th), Naqshbandiya — Bukhara (14th)."}
+ ],
+ "29": [
+  {"q":"Which is the famous 10th-century mausoleum of fired brick in Bukhara?","o":["Gur-e-Amir","Shohizinda","The Mausoleum of Ismail Samani","Minorai Kalon"],"a":2,"e":"In the Mausoleum of Ismail Samani the brick itself serves as ornament."},
+  {"q":"What is the ancient reservoir in the Nurota mountains called?","o":["Khonbandi","Obirahmat","Chirchiq","Bulung‘ur"],"a":0,"e":"Khonbandi held 1.5 million m³ of water."},
+  {"q":"Which melodies later became the basis of the “Shashmaqom”?","o":["Only folk songs","European melodies","Military marches","Rost, Buzruk, Navo and others"],"a":3,"e":"The tunes “Rost”, “Buzruk”, “Navo”, “Ushshoq” and “Sipohon” became the foundation of the Shashmaqom."}
+ ],
+ "30": [
+  {"q":"When and where was Amir Temur born?","o":["9 April 1336, Khoja Ilghor","10 April 1370, Balkh","22 May 1336, Samarkand","18 February 1405, Otrar"],"a":0,"e":"In the village of Khoja Ilghor in the region of Kesh (Yakkabog‘ district)."},
+  {"q":"When and where did the “Battle of the Mud” take place?","o":["1363, near Kunduz","1370, in Balkh","22 May 1365, on the Chirchiq","1360, in Samarkand"],"a":2,"e":"A heavy downpour turned the field into mud; Temur and Husayn were defeated."},
+  {"q":"Which mudarris was the leader of the Samarkand Sarbadars?","o":["Abu Bakr Kalaviy","Mavlonozoda Samarqandiy","Amir Husayn","Ilyas Khoja"],"a":1,"e":"Mavlonozoda Samarqandiy was a mudarris; Abu Bakr Kalaviy a craftsman."}
+ ],
+ "31": [
+  {"q":"When was Amir Temur proclaimed supreme ruler?","o":["1365","In April 1370","1381","1388"],"a":1,"e":"After Balkh surrendered on 10 April 1370 he was proclaimed supreme ruler at a kurultai."},
+  {"q":"What does the title “Kuragan” mean?","o":["Great commander","Just ruler","The khan’s son-in-law","Sahibqiran"],"a":2,"e":"Temur married a princess of the house of Genghis and received the title “Kuragan”."},
+  {"q":"When was Khorezm finally subdued?","o":["1388","1372","1381","1395"],"a":0,"e":"From 1372 there were 5 campaigns, and in 1388 Khorezm was finally subdued."}
+ ],
+ "32": [
+  {"q":"When was the Battle of Ankara?","o":["15 April 1395","18 February 1405","27 November 1404","20 July 1402"],"a":3,"e":"In the Battle of Ankara the Ottoman sultan Bayezid I was defeated."},
+  {"q":"What were the post stations built throughout the realm called?","o":["Caravanserais","Yamkhanas","Divans","Uluses"],"a":1,"e":"At each yamkhana stood 50–200 horses."},
+  {"q":"When and where did Amir Temur die?","o":["18 February 1405, Otrar","1404, Samarkand","1402, Ankara","18 March 1405, Shahrisabz"],"a":0,"e":"He died in Otrar in a bitter winter, during the campaign against China."}
+ ],
+ "33": [
+  {"q":"Which envoy of Castile came to Samarkand in 1404?","o":["Perondino","Christopher Marlowe","Ruy González de Clavijo","Pero Mexía"],"a":2,"e":"Clavijo described Temur’s court in his “Diaries”."},
+  {"q":"Which sultan of Egypt had relations with Amir Temur?","o":["Barquq","Bayezid","Saladin","Tokhtamysh"],"a":0,"e":"Official relations with Barquq began in 1385."},
+  {"q":"Which of these does NOT belong to the four powerful states of the end of the 14th century?","o":["Amir Temur’s state","The Ottomans (Turkey)","The Golden Horde","Castile"],"a":3,"e":"The four powers: Temur’s state, Turkey, Egypt, the Golden Horde."}
+ ],
+ "34": [
+  {"q":"Which year was declared the “Year of Amir Temur” in Uzbekistan?","o":["1999","1996","1991","2000"],"a":1,"e":"In 1996 the 660th anniversary of Temur’s birth was celebrated (1336 + 660 = 1996)."},
+  {"q":"Who is the author of the stage play “Tamburlaine the Great”?","o":["Christopher Marlowe","Perondino","Clavijo","Voltaire"],"a":0,"e":"The English dramatist Christopher Marlowe."},
+  {"q":"What was Amir Temur’s importance for Europe?","o":["He conquered Europe","He brought Christianity to Europe","He broke off relations with Europe","He saved Europe from the threat of the Ottomans and the Golden Horde"],"a":3,"e":"By defeating Tokhtamysh and Bayezid he saved Europe from two threats."}
+ ],
+ "35": [
+  {"q":"Who was the heir to the throne according to Amir Temur’s will?","o":["Khalil Sultan","Shahrukh","Pir Muhammad","Miranshah"],"a":2,"e":"His grandson Pir Muhammad (Jahangir’s son) had been made heir."},
+  {"q":"Which Temurid seized Samarkand without any right on 18 March 1405?","o":["Khalil Sultan","Ulugh Beg","Pir Muhammad","Abu Said"],"a":0,"e":"Miranshah’s son Khalil Sultan."},
+  {"q":"Where did Shahrukh move the capital?","o":["To Samarkand","To Bukhara","To Shahrisabz","To Herat"],"a":3,"e":"Shahrukh (1409–1447) moved the capital to Herat and left Ulugh Beg in Samarkand."}
+ ],
+ "36": [
+  {"q":"At what age was Ulugh Beg appointed governor of Movarounnahr?","o":["At 18","At 15","At 20","At 12"],"a":1,"e":"In 1409 the 15-year-old Ulugh Beg was appointed governor (he was born in 1394)."},
+  {"q":"Where has Ulugh Beg’s “zafarnoma” (victory inscription) been preserved?","o":["In the Ilono‘tti gorge near Jizzakh","On the Registan in Samarkand","In Shahrisabz","In Herat"],"a":0,"e":"A sign of victory in the Moghulistan campaign of 1425."},
+  {"q":"Who had Ulugh Beg executed?","o":["Abu Said","Shahrukh","Khalil Sultan","His son Abdullatif"],"a":3,"e":"In 1449; Abdullatif went down in history as “Padarkush”."}
+ ],
+ "37": [
+  {"q":"Which Temurid united the realm for a time in 1457?","o":["Husayn Bayqara","Abu Said","Sultan Ahmad","Abdullatif"],"a":1,"e":"In 1457 Abu Said also took Herat."},
+  {"q":"In which years did Husayn Bayqara rule and where was his capital?","o":["1469–1506, Herat","1451–1469, Samarkand","1409–1447, Herat","1469–1494, Samarkand"],"a":0,"e":"Husayn Bayqara entered Herat on 24 March 1469."},
+  {"q":"Which Naqshbandiya sheikh reconciled the rival Temurids?","o":["Bahauddin Naqshband","Najmiddin Kubro","Ahmad Yassaviy","Khoja Ubaydullah Ahror"],"a":3,"e":"Khoja Ahror reconciled the rivals during the siege of Samarkand in 1454."}
+ ],
+ "38": [
+  {"q":"Which was the most developed branch of crafts in the Temurid period?","o":["Pottery","Arms-making","Shipbuilding","Glass-making"],"a":0,"e":"The most developed branch was pottery."},
+  {"q":"Which Samarkand product was famous throughout the East?","o":["Samarkand silk","Samarkand paper","Samarkand glass","Samarkand iron"],"a":1,"e":"Samarkand paper was also exported to other countries."},
+  {"q":"When was Ulugh Beg’s reform of copper money (fulus) carried out?","o":["1409","1420","1428","1449"],"a":2,"e":"In 1428; the building of the observatory also falls in these years."}
+ ],
+ "39": [
+  {"q":"Which is the correct order in which Ulugh Beg’s madrasas were built?","o":["Samarkand → Bukhara → G‘ijduvon","Bukhara (1417) → Samarkand (1420) → G‘ijduvon (1433)","G‘ijduvon → Samarkand → Bukhara","Bukhara → G‘ijduvon → Samarkand"],"a":1,"e":"“B-S-G‘ = 17-20-33”."},
+  {"q":"How many storeys and cells did the Ulugh Beg madrasa in Samarkand have?","o":["2 storeys, 50 cells","1 storey, 20 cells","3 storeys, 100 cells","2 storeys, 1018 cells"],"a":0,"e":"The madrasa on Registan Square is two storeys high, with 50 cells."},
+  {"q":"Which scholar was Ulugh Beg’s pupil?","o":["Qozizoda Rumiy","Jamshid Koshiy","Abdurazzoq Samarqandiy","Ali Qushchi"],"a":3,"e":"Ali Qushchi was Ulugh Beg’s pupil."}
+ ],
+ "40": [
+  {"q":"When was Ulugh Beg’s observatory built (according to the textbook)?","o":["1409–1412","1424–1429","1447–1449","1404–1405"],"a":1,"e":"The observatory was built on a hill by the Obirahmat canal."},
+  {"q":"How many fixed stars are given in the table of “Ziji jadidi Ko‘ragoniy”?","o":["1018","7275","10 000","750"],"a":0,"e":"The place and position of 1018 stars were determined."},
+  {"q":"By which canal was Ulugh Beg’s observatory built?","o":["Bulung‘ur","Chirchiq","Khonbandi","Obirahmat"],"a":3,"e":"By the Obirahmat canal near Samarkand."}
+ ],
+ "41": [
+  {"q":"Who is the author of the “Khamsa”?","o":["Lutfiy","Abdurahman Jami","Alisher Navoi","Khondamir"],"a":2,"e":"Alisher Navoi (1441–1501) is the author of the “Khamsa” (five dastans)."},
+  {"q":"Who is the author of “Habib us-siyar”?","o":["Khondamir","Mirkhond","Sharafiddin Ali Yazdiy","Hofizi Abru"],"a":0,"e":"Khondamir was Mirkhond’s grandson."},
+  {"q":"Which poet did Navoi call “Malik ul-kalom”?","o":["Jami","Babur","Yazdiy","Lutfiy"],"a":3,"e":"Lutfiy (1366–1465) was a master of the ghazal."}
+ ],
+ "42": [
+  {"q":"Who invented the nastaliq script?","o":["Sultonali Mashhadiy","Mir Ali Tabrizi","Kamoliddin Behzod","Baysunghur Mirza"],"a":1,"e":"Mir Ali Tabrizi (1330–1404)."},
+  {"q":"Who was the great representative of the fine art of the 15th century, the founder of the Herat school?","o":["Kamoliddin Behzod","Mir Ali Tabrizi","Navoi","Jami"],"a":0,"e":"Behzod (1455–1536) painted portraits of Husayn Bayqara and Navoi."},
+  {"q":"What was the craftsman who bound books called?","o":["Khattot","Musavvir","Lavvoh","Sahhof"],"a":3,"e":"Khattot — writing, musavvir — pictures, lavvoh — decoration, sahhof — binding."}
+ ]
+}}
