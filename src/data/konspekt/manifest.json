@@ -1157,7 +1157,10 @@
    ]
   },
   "algebra-9": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
