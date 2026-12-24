@@ -6001,7 +6001,10 @@
    ]
   },
   "ona-tili-8": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,

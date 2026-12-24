@@ -51,7 +51,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | ona-tili-5 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 |
 | ona-tili-6 | 0/104 mavzu, test 0, karta 0, imtihon 0/2 | 0/104 mavzu, test 0, karta 0, imtihon 0/2 |
 | ona-tili-7 | tayyor | tayyor |
-| ona-tili-8 | 0/41 mavzu, test 0, karta 0, imtihon 0/2 | 0/41 mavzu, test 0, karta 0, imtihon 0/2 |
+| ona-tili-8 | tayyor | tayyor |
 | ona-tili-9 | tayyor | tayyor |
 | ozbekiston-10 | tayyor | tayyor |
 | ozbekiston-11 | tayyor | tayyor |
