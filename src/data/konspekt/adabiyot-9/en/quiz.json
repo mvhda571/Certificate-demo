@@ -1,0 +1,87 @@
+{"topics": {
+ "1": [
+  {"q":"How does literature differ from the other arts?","o":["It is created only with words","It uses paint","It exists only in verse","It exists only orally"],"a":0,"e":"Sculpture — stone, painting — paint, music — an instrument; literature — the word."},
+  {"q":"What is the oldest form of literature?","o":["The novel","Folklore","The ghazal","Drama"],"a":1,"e":"Folklore: dastan, fairy tale, song, proverb, riddle."},
+  {"q":"Into which kinds are works of literature divided?","o":["Lyric, epic, dramatic","Historical, scientific, political","Prose, scientific, verse","Oral, written, scientific"],"a":0,"e":"The literary kinds are the lyric, the epic and drama."}
+ ],
+ "2": [
+  {"q":"Who performed the version of “Alpomish” in the textbook?","o":["Ergash Jumanbulbul o‘g‘li","Fozil Yo‘ldosh o‘g‘li","Po‘lkan shoir","Islom shoir"],"a":1,"e":"Fozil shoir’s version is considered the most accomplished."},
+  {"q":"Why does Hakimbek receive the name “Alpomish”?","o":["He killed a dragon","He shot the bow of his grandfather Alpinbiy","He was never beaten in wrestling","He conquered the Kalmyk land"],"a":1,"e":"At seven he lifts and shoots a fourteen-batman bow."},
+  {"q":"Why does Boysari move to the Kalmyk land?","o":["Because of famine","Because of the quarrel over zakat","Because of war","To give Barchin in marriage"],"a":1,"e":"Boybo‘ri demanded zakat from his brother."}
+ ],
+ "3": [
+  {"q":"Who is the author of the first Turkic “Khamsa”?","o":["Nizami Ganjavi","Alisher Navoi","Khusrav Dehlavi","Abdurahman Jami"],"a":1,"e":"Written in 1483–1485."},
+  {"q":"What did Navoi call “Farhad and Shirin”?","o":["“The dastan of wonder”","“The dastan of passion”","“The dastan of love”","“The dastan of justice”"],"a":1,"e":"The second dastan of the “Khamsa”."},
+  {"q":"In what does Farhad see the land of Arman?","o":["In a dream","In Iskandar’s mirror","In a painting","In a book"],"a":1,"e":"In the mirror he sees a beautiful woman and falls sick with love."}
+ ],
+ "4": [
+  {"q":"What does the title of Khoja’s “Miftoh ul-adl” mean?","o":["“The Key to Justice”","“The Garden of Knowledge”","“The Flower Garden”","“The Way to the Goal”"],"a":0,"e":"A collection of tales written in 1508–1510."},
+  {"q":"For what does the hermit ask to exchange the reward of twenty pilgrimages?","o":["The king’s treasury","The reward of the king’s one hour of justice","A post at the palace","A year of worship"],"a":1,"e":"An hour of justice is worth more than worship."},
+  {"q":"Where is Khoja buried?","o":["In Herat","In Bukhara, beside the grave of Bahouddin Naqshband","In Balkh","In Nisa"],"a":1,"e":"He died in 1547."}
+ ],
+ "5": [
+  {"q":"What is Ogahiy’s diwan called?","o":["“Firdavs ul-iqbol”","“Ta’viz ul-oshiqin”","“Badoye’ ul-vasat”","“Riyoz ud-davla”"],"a":1,"e":"“The Lovers’ Amulet”."},
+  {"q":"Who brought Ogahiy up?","o":["His father Erniyozbek","His uncle Munis","Feruz","Muhammad Rahimxon"],"a":1,"e":"Munis was a poet and historian."},
+  {"q":"What does the lyric depict?","o":["Historical events","A person’s inner experiences and feelings","Stage action","Scientific discoveries"],"a":1,"e":"From the Greek “lyra” — a musical instrument."}
+ ],
+ "6": [
+  {"q":"What does the word “furqat” mean?","o":["Joy","Separation","Patience","Love"],"a":1,"e":"The pen name became the poet’s fate."},
+  {"q":"Where did Furqat spend the end of his life?","o":["In Istanbul","In Yarkand","In Mecca","In Tashkent"],"a":1,"e":"He lived in Yarkand from 1893 and died in 1909."},
+  {"q":"What does the hunter in the musaddas symbolise?","o":["A lover","A cruel power","Freedom","The homeland"],"a":1,"e":"The prey is a person deprived of freedom."}
+ ],
+ "7": [
+  {"q":"Which is Imam al-Bukhari’s most famous work?","o":["“At-Tarikh al-Kabir”","“Al-Jami’ as-Sahih”","“Birr al-Walidayn”","“Al-Adab al-Mufrad”"],"a":1,"e":"“Sahih al-Bukhari” — 7275 hadiths."},
+  {"q":"What is the information on through whom, when and how a hadith was spoken called?","o":["Matn","Sanad","Rawi","Osor"],"a":1,"e":"The matn is the content of the hadith."},
+  {"q":"Where did Imam al-Bukhari die?","o":["In Bukhara","In the village of Khartang near Samarkand","In Mecca","In Nishapur"],"a":1,"e":"On 31 August 870."}
+ ],
+ "8": [
+  {"q":"What is especially important about the novel “Navoiy”?","o":["The first Uzbek novel","The first major prose work about Navoi in world literature","A novel in verse","A trilogy"],"a":1,"e":"Oybek wrote it during the war years."},
+  {"q":"Which quality of Navoi does the episode with the seal show?","o":["Wealth","Modesty and a sense of responsibility","Warlikeness","Poetic gift"],"a":1,"e":"He stamps the seal for the first time as keeper of the seal."},
+  {"q":"Who awakened Oybek’s love of literature?","o":["His father","His mother Shahodatbonu","Cho‘lpon","Zarifa Saidnosirova"],"a":1,"e":"Oybek was born in the Govkush mahalla."}
+ ],
+ "9": [
+  {"q":"Who leads an army against his father in “Ulugh Beg’s Treasure”?","o":["Abdulaziz","Abdullatif","Abu Said Mirzo","Sayid Abbos"],"a":1,"e":"Out of love of power he raises the blade against his father."},
+  {"q":"Where does Abdullatif want to send his father?","o":["To Herat","On the hajj to Mecca","To Bukhara","To Kashgar"],"a":1,"e":"But Sayid Abbos comes forward demanding revenge."},
+  {"q":"When was Odil Yoqubov chairman of the Writers’ Union?","o":["1970–1980","1989–1996","1996–2009","1980–1985"],"a":1,"e":"In 1996–2009 Abdulla Oripov held the post."}
+ ],
+ "10": [
+  {"q":"With whom does the conversation that opens the “Sohibqiron” excerpt take place?","o":["Yassawi","A barber","Emir Husayn","Bayezid"],"a":1,"e":"“Sartaroshga bosh egar, ha, jahongirlar ham”."},
+  {"q":"Of which important text is Abdulla Oripov the author?","o":["The Constitution","The State Anthem of Uzbekistan","The edition of “Alpomish”","The spelling rules"],"a":1,"e":"He is a Hero of Uzbekistan (1998)."},
+  {"q":"Which was Abdulla Oripov’s first collection?","o":["“My Eyes Are on Your Road”","“Mitti yulduz”","“Wonder”","“Hajj Notebook”"],"a":1,"e":"It came out in 1965."}
+ ],
+ "11": [
+  {"q":"What is a nation’s last treasure in the poem “The Very Last Treasure”?","o":["Gold","National pride","Land","Language"],"a":1,"e":"“Bu g‘ururdir! U — har qalbning qa’rida!”"},
+  {"q":"In which genre is “Avvalgilarg‘a o‘xshamas” written?","o":["Rubai","Mukhammas (taxmis)","Tuyuq","Qasida"],"a":1,"e":"It is based on a ghazal by Navoi."},
+  {"q":"In which region was Omon Matjon born?","o":["Khorezm","Qashqadaryo","Sirdaryo","Jizzakh"],"a":0,"e":"In the village of Bog‘olon, Gurlan district."}
+ ],
+ "12": [
+  {"q":"What does the poet refuse in the poem “Just So”?","o":["Love","A half-hearted, superficial attitude to life","Creative work","Her mother"],"a":1,"e":"“To write just so is death to a poet”."},
+  {"q":"On what is the poem “Begim, sizni tabiat...” based?","o":["A personal diary","A legend","A historical document","A folk song"],"a":1,"e":"It is about the loyalty of a childless woman."},
+  {"q":"Of which magazine was Halima Xudoyberdiyeva editor-in-chief?","o":["“Yoshlik”","“Saodat”","“Sharq yulduzi”","“Gulxan”"],"a":1,"e":"From 1985."}
+ ],
+ "13": [
+  {"q":"What is being a poet, in Shavkat Rahmon’s belief?","o":["A craft","A translation of the word courage","A profession","A game"],"a":1,"e":"He wrote courageous, fiery poems."},
+  {"q":"What kind of person does the ant in “Tong ochar ko‘zlarin...” symbolise?","o":["A hard-working hero","One indifferent to beauty who only works","A lazy one","A poet"],"a":1,"e":"“Dunyoni qilma ko‘p masxara”."},
+  {"q":"Which Spanish poet did Shavkat Rahmon translate?","o":["Cervantes","Lorca","Neruda","Lope de Vega"],"a":1,"e":"He learned Spanish and translated directly."}
+ ],
+ "14": [
+  {"q":"Who is Alomat in “The Iron Woman”?","o":["A neighbour","A robot woman","Qumri’s mother","A scientist"],"a":1,"e":"Olimjon leaves her as an experiment."},
+  {"q":"Where does Qumri go when she leaves home?","o":["To her father’s","To her mother’s","To a neighbour’s","To the city"],"a":1,"e":"The textbook has a separate question on this detail."},
+  {"q":"In which genre is “The Iron Woman” written?","o":["Tragedy","Serious comedy","Drama","Opera"],"a":1,"e":"A tragic picture is shown in a comic way."}
+ ],
+ "15": [
+  {"q":"How does Hamlet expose Claudius?","o":["With a letter","With a “play within a play”","In a duel","With the ghost’s help"],"a":1,"e":"The actors play out the murder of his father."},
+  {"q":"Who first translated “Hamlet” into Uzbek?","o":["Jamol Kamol","Cho‘lpon","Oybek","G‘afur G‘ulom"],"a":1,"e":"Later Jamol Kamol translated it from the original."},
+  {"q":"How many sonnets did Shakespeare write?","o":["36","100","154","200"],"a":2,"e":"36 is the number of his dramatic works."}
+ ],
+ "16": [
+  {"q":"Who is a mankurt?","o":["A brave warrior","A slave deprived of memory","A nomadic herdsman","A fairy-tale bird"],"a":1,"e":"The Zhuan’zhuan turned captives into mankurts."},
+  {"q":"Into which bird does the mother’s white kerchief turn?","o":["A swan","The bird Donenbai","An eagle","A falcon"],"a":1,"e":"“Your father’s name is Donenbai!”"},
+  {"q":"What is pathos?","o":["The length of a work","The ardent feeling and elevated spirit that fills a work","Verse metre","Composition"],"a":1,"e":"Greek “pathos” — passion, feeling."}
+ ],
+ "17": [
+  {"q":"In which language does Olzhas Suleimenov write?","o":["Kazakh","Russian","Uzbek","English"],"a":1,"e":"But he deeply expresses the Kazakh national spirit."},
+  {"q":"Who translated “What Mambet Batyr Said before His Execution”?","o":["Azim Suyun","Shavkat Rahmon","Sirojiddin Sayyid","Abdulla Oripov"],"a":1,"e":"“Argamak” — Azim Suyun, “Night Comparisons” — Sirojiddin Sayyid."},
+  {"q":"What does the book “Az i Ya” argue?","o":["The secrets of space","That the Turks are an ancient civilised people","Kazakh dastans","The history of the Russian language"],"a":1,"e":"A popular-scholarly book by Olzhas Suleimenov."}
+ ]
+}}

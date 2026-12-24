@@ -208,104 +208,108 @@ Manba: rasmiy spetsifikatsiya https://uzbmb.uz/upload/file/pdf/mtt/Matematika.pd
 
 ## Tarix (tayyor)
 
-3 variant, 45 topshiriq, 90 daqiqa. Tuzilma infoedu.uz sharhidan (rasmiy PDF o‘qib bo‘lmadi). Ballar taxminiy: yopiq 2, yozma band 1.5. Sana, asar va javoblar konspekt bilan avtomatik solishtiriladi (`test/cert.test.mjs`).
+3 variant, 45 topshiriq, 90 daqiqa. Tuzilma va har topshiriq balli rasmiy spetsifikatsiyadan (https://static.oliygoh.uz/uploads/4/Tarix%20-%20test%20spetsifikatsiyasi.pdf, 2026-12-24 da ko‘rilgan): siyosiy 70,2, ijtimoiy-iqtisodiy 12,7, moslashtirish 6,6, madaniy 10,5, jami 100. Yangiroq spetsifikatsiyada topshiriq ballari ko‘rsatilmagan. 2026-yil noyabrdagi namunaviy testning PDF fayli ochilmadi.
+
+1-variant qo‘lda yozilgan (`scripts/cert/papers/tarix-1.mjs`): xarita, Eyler–Venn, 2 ta jadval, diagramma. Har savoldagi `src` faktlari konspektning bitta satrida topilishi testda tekshiriladi. 2–3-variantlar qoliplardan.
 
 | № | Bo‘lim | Tur | Ball | Variantlardagi mavzular |
 |---|---|---|---|---|
-| 1 | Siyosiy tarix | Yopiq (A–D) | 2 | Qadimgi davr: tarixiy shaxslar |
-| 2 | Siyosiy tarix | Yopiq (A–D) | 2 | Qadimgi davr: xronologiya |
-| 3 | Siyosiy tarix | Yopiq (A–D) | 2 | Qadimgi davlatlar; Qadimgi davr sanalari |
-| 4 | Siyosiy tarix | Yopiq (A–D) | 2 | Arab xalifaligi davri; Ilk o‘rta asrlar |
-| 5 | Siyosiy tarix | Yopiq (A–D) | 2 | O‘rta asrlar: tarixiy shaxslar |
-| 6 | Siyosiy tarix | Yopiq (A–D) | 2 | O‘rta asrlar O‘zbekiston tarixi: xronologiya |
-| 7 | Siyosiy tarix | Yopiq (A–D) | 2 | Sulolalar va davlatlar |
-| 8 | Siyosiy tarix | Yopiq (A–D) | 2 | Amir Temur va Temuriylar: xronologiya; Amir Temur va Temuriylar |
-| 9 | Siyosiy tarix | Yopiq (A–D) | 2 | Jahon tarixi: o‘rta asrlar |
-| 10 | Siyosiy tarix | Yopiq (A–D) | 2 | Jahon tarixi: o‘rta asrlar xronologiyasi |
-| 11 | Siyosiy tarix | Yopiq (A–D) | 2 | Xonliklar davri: tarixiy shaxslar |
-| 12 | Siyosiy tarix | Yopiq (A–D) | 2 | Xonliklar davri: xronologiya |
-| 13 | Siyosiy tarix | Yopiq (A–D) | 2 | Buxoro, Xiva va Qo‘qon; Xonliklar davri sanalari |
-| 14 | Siyosiy tarix | Yopiq (A–D) | 2 | Jahon tarixi: yangi davr xronologiyasi |
-| 15 | Siyosiy tarix | Yopiq (A–D) | 2 | Jahon tarixi: yangi davr; Jahon tarixi: yangi davr sanalari |
-| 16 | Siyosiy tarix | Yopiq (A–D) | 2 | Rossiya imperiyasi bosqini: xronologiya |
-| 17 | Siyosiy tarix | Yopiq (A–D) | 2 | Turkiston Rossiya imperiyasi davrida; Shartnomalar va oqibatlari |
-| 18 | Siyosiy tarix | Yopiq (A–D) | 2 | 1917–1924-yillar; XX asr O‘zbekiston tarixi: xronologiya |
-| 19 | Siyosiy tarix | Yopiq (A–D) | 2 | Jahon tarixi: eng yangi davr xronologiyasi; Jahon tarixi: eng yangi davr sanalari |
-| 20 | Siyosiy tarix | Yopiq (A–D) | 2 | Mustaqil O‘zbekiston sanalari; Mustaqil O‘zbekiston: xronologiya |
-| 21 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2 | Ilk o‘rta asrlar jamiyati; Yer egaligi shakllari |
-| 22 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2 | Soliq va majburiyatlar |
-| 23 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2 | Xonliklar iqtisodiyoti; Mansab va vazifalar |
-| 24 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2 | Turkiston iqtisodiyoti (XIX asr oxiri – XX asr boshi) |
-| 25 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2 | Sovet davri iqtisodiyoti; Jahon iqtisodiyoti |
-| 26 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2 | Mustaqillik yillari iqtisodiyoti |
-| 27 | Madaniyat tarixi | Yopiq (A–D) | 2 | IX–XII asrlar madaniyati |
-| 28 | Madaniyat tarixi | Yopiq (A–D) | 2 | IX–XII asrlar ilm-fani |
-| 29 | Madaniyat tarixi | Yopiq (A–D) | 2 | Temuriylar davri madaniyati; Tasavvuf va diniy bilimlar |
-| 30 | Madaniyat tarixi | Yopiq (A–D) | 2 | Xonliklar davri madaniyati |
-| 31 | Madaniyat tarixi | Yopiq (A–D) | 2 | Jadidchilik; Sovet davri madaniyati |
-| 32 | Madaniyat tarixi | Yopiq (A–D) | 2 | Fan va texnika; Jahon madaniyati |
-| 33 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Moslashtirish: jang va g‘olib; Moslashtirish: qo‘zg‘olonlar; Moslashtirish: hukmdor va sulola |
-| 34 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Moslashtirish: jang va g‘olib; Moslashtirish: qo‘zg‘olonlar; Moslashtirish: hukmdor va sulola |
-| 35 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Moslashtirish: jang va g‘olib; Moslashtirish: qo‘zg‘olonlar; Moslashtirish: hukmdor va sulola |
-| 36 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Qadimgi davr; Qadimgi Rim |
-| 37 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Somoniylar; Ilk o‘rta asrlar; Arab xalifaligi davri |
-| 38 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Xorazmshohlar; Amir Temur; Temuriylar |
-| 39 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Buxoro xonligi; Buxoro amirligi; Shayboniylar |
-| 40 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Bosqin davri |
-| 41 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | XX asr boshi; Istiqlolchilik harakati |
-| 42 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Jahon tarixi: o‘rta asrlar |
-| 43 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Jahon tarixi: yangi davr |
-| 44 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.5 | Jahon tarixi: eng yangi davr |
-| 45 | Ijtimoiy-iqtisodiy tarix | Yozma (a, b) | 1.5 + 1.5 | Ijtimoiy-iqtisodiy tarix |
+| 1 | Siyosiy tarix | Yopiq (A–D) | 1.3 | O‘rta Osiyo Ahamoniylar davrida; Qadimgi davr: tarixiy shaxslar |
+| 2 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Yunon-fors urushlari; Qadimgi davr: xronologiya |
+| 3 | Siyosiy tarix | Yopiq (A–D) | 1.3 | Qadimgi Davan davlati; Qadimgi davr sanalari; Qadimgi davlatlar |
+| 4 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Qadimgi Xitoy; Ilk o‘rta asrlar; Arab xalifaligi davri |
+| 5 | Siyosiy tarix | Yopiq (A–D) | 3.2 | Qadimgi Rim; O‘rta asrlar: tarixiy shaxslar |
+| 6 | Siyosiy tarix | Yopiq (A–D) | 3.2 | O‘rta asrlar: O‘zbekiston va jahon; O‘rta asrlar O‘zbekiston tarixi: xronologiya |
+| 7 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Qoraxoniylar davlati; Sulolalar va davlatlar |
+| 8 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Jaloliddin Manguberdi; Amir Temur va Temuriylar; Amir Temur va Temuriylar: xronologiya |
+| 9 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Amir Temur davlati; Jahon tarixi: o‘rta asrlar |
+| 10 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Temuriylar; Jahon tarixi: o‘rta asrlar xronologiyasi |
+| 11 | Siyosiy tarix | Yopiq (A–D) | 3.2 | Somoniylar va Buxoro xonligi; Xonliklar davri: tarixiy shaxslar |
+| 12 | Siyosiy tarix | Yopiq (A–D) | 1.3 | Angliya o‘rta asrlarda; Xonliklar davri: xronologiya |
+| 13 | Siyosiy tarix | Yopiq (A–D) | 3.2 | Xonliklar: xarita bilan ishlash; Xonliklar davri sanalari; Buxoro, Xiva va Qo‘qon |
+| 14 | Siyosiy tarix | Yopiq (A–D) | 1.3 | Reformatsiya; Jahon tarixi: yangi davr xronologiyasi |
+| 15 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Buyuk fransuz inqilobi; Jahon tarixi: yangi davr sanalari; Jahon tarixi: yangi davr |
+| 16 | Siyosiy tarix | Yopiq (A–D) | 3.2 | XIX asr: O‘zbekiston va jahon; Rossiya imperiyasi bosqini: xronologiya |
+| 17 | Siyosiy tarix | Yopiq (A–D) | 2.2 | Rossiya imperiyasi bosqini; Shartnomalar va oqibatlari; Turkiston Rossiya imperiyasi davrida |
+| 18 | Siyosiy tarix | Yopiq (A–D) | 2.2 | 1916-yilgi qo‘zg‘olon; XX asr O‘zbekiston tarixi: xronologiya; 1917–1924-yillar |
+| 19 | Siyosiy tarix | Yopiq (A–D) | 3.2 | Jahon urushlari oralig‘i; Jahon tarixi: eng yangi davr sanalari; Jahon tarixi: eng yangi davr xronologiyasi |
+| 20 | Siyosiy tarix | Yopiq (A–D) | 3.2 | Mustaqillik arafasi va dastlabki yillari; Mustaqil O‘zbekiston: xronologiya; Mustaqil O‘zbekiston sanalari |
+| 21 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 1.3 | Ilk o‘rta asrlar jamiyati; Yer egaligi shakllari |
+| 22 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2.2 | Yer egaligi va majburiyatlar; Soliq va majburiyatlar |
+| 23 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2.2 | Pul islohotlari; Mansab va vazifalar; Xonliklar iqtisodiyoti |
+| 24 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 1.3 | Turkistonda temiryo‘llar; Turkiston iqtisodiyoti (XIX asr oxiri – XX asr boshi) |
+| 25 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 1.3 | Yoqilg‘i sanoati; Jahon iqtisodiyoti; Sovet davri iqtisodiyoti |
+| 26 | Ijtimoiy-iqtisodiy tarix | Yopiq (A–D) | 2.2 | Sovet davri iqtisodiy siyosati; Mustaqillik yillari iqtisodiyoti |
+| 27 | Madaniy tarix | Yopiq (A–D) | 2.2 | IX–XII asrlar madaniyati |
+| 28 | Madaniy tarix | Yopiq (A–D) | 1.3 | IX–XII asrlar ilm-fani |
+| 29 | Madaniy tarix | Yopiq (A–D) | 1.3 | Temuriylar davri san’ati; Tasavvuf va diniy bilimlar; Temuriylar davri madaniyati |
+| 30 | Madaniy tarix | Yopiq (A–D) | 2.2 | Me’moriy yodgorliklar; Xonliklar davri madaniyati |
+| 31 | Madaniy tarix | Yopiq (A–D) | 2.2 | Sovet davri madaniy siyosati; Sovet davri madaniyati; Jadidchilik |
+| 32 | Madaniy tarix | Yopiq (A–D) | 1.3 | Urush yillarida fan; Jahon madaniyati; Fan va texnika |
+| 33 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2.2 | Shartnomalar va oqibatlari; Moslashtirish: qo‘zg‘olonlar; Moslashtirish: hukmdor va sulola |
+| 34 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2.2 | Shartnomalar va oqibatlari; Moslashtirish: qo‘zg‘olonlar; Moslashtirish: hukmdor va sulola |
+| 35 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2.2 | Shartnomalar va oqibatlari; Moslashtirish: qo‘zg‘olonlar; Moslashtirish: hukmdor va sulola |
+| 36 | Siyosiy tarix | Yozma (a, b) | 1.1 + 1.1 | Kushon davlati; Qadimgi Rim; Qadimgi davr |
+| 37 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.7 | Mo‘g‘ul bosqini; Ilk o‘rta asrlar; Arab xalifaligi davri |
+| 38 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.7 | Ulug‘bekning ilmiy merosi; Amir Temur; Temuriylar |
+| 39 | Siyosiy tarix | Yozma (a, b) | 1.5 + 1.7 | Buxoro amirligi; Shayboniylar |
+| 40 | Siyosiy tarix | Yozma (a, b) | 1.1 + 1.1 | Xiva xonligi va Rossiya; Bosqin davri |
+| 41 | Siyosiy tarix | Yozma (a, b) | 1.1 + 1.1 | Buxoro Xalq Sovet Respublikasi; XX asr boshi; Istiqlolchilik harakati |
+| 42 | Siyosiy tarix | Yozma (a, b) | 1.1 + 1.1 | Yuz yillik urush; Jahon tarixi: o‘rta asrlar |
+| 43 | Siyosiy tarix | Yozma (a, b) | 1.1 + 1.1 | AQShda fuqarolar urushi; Jahon tarixi: yangi davr |
+| 44 | Siyosiy tarix | Yozma (a, b) | 1.1 + 1.1 | Birinchi jahon urushi; Jahon tarixi: eng yangi davr |
+| 45 | Ijtimoiy-iqtisodiy tarix | Yozma (a, b) | 1.1 + 1.1 | Paxta yakkahokimligi; Ijtimoiy-iqtisodiy tarix |
 
 ## Ona tili va adabiyot (tayyor)
 
-3 variant, 45 topshiriq, 180 daqiqa. Tuzilma infoedu.uz sharhidan (rasmiy PDF o‘qib bo‘lmadi). Ballar taxminiy: yopiq 2, yozma band 1.5; esse avtomatik baholanmaydi. Nasriy matnlar original, she’rlar Navoiy va Boburdan.
+3 variant, 45 topshiriq, 180 daqiqa. Tuzilma agentlikning 2026-yil noyabrdagi namunaviy testidan: 1–12 til, 13–17 asarlar, 18–22 ilmiy-ommabop matn, 23–27 badiiy matn, 28–32 g‘azal, 33–35 moslashtirish, 36–39 bitta javobli, 40–44 a/b, 45 esse. Esse talablari agentlik mezonidan (12 mezon, 24 ball). Yopiq va ochiq topshiriq ballari taxminiy (rasmiy ball topilmadi); esse avtomatik baholanmaydi.
+
+1-variant qo‘lda yozilgan (`scripts/cert/papers/ona-tili-1.mjs`), 2–3-variantlar qoliplardan (36–39 ham a/b).
 
 | № | Bo‘lim | Tur | Ball | Variantlardagi mavzular |
 |---|---|---|---|---|
 | 1 | Ona tili | Yopiq (A–D) | 2 | Imlo qoidalari |
-| 2 | Ona tili | Yopiq (A–D) | 2 | Qo‘shimchalar va qo‘shma so‘zlar imlosi |
-| 3 | Ona tili | Yopiq (A–D) | 2 | Lug‘at boyligi: so‘zlarning ma’no munosabati |
-| 4 | Ona tili | Yopiq (A–D) | 2 | Iboralar |
-| 5 | Ona tili | Yopiq (A–D) | 2 | Til birliklari uslubiyati |
-| 6 | Ona tili | Yopiq (A–D) | 2 | Tinish belgilari |
-| 7 | Ona tili | Yopiq (A–D) | 2 | So‘z tarkibi va yasalishi. Fe’lning vazifa shakllari |
-| 8 | Ona tili | Yopiq (A–D) | 2 | Fe’l nisbatlari |
-| 9 | Ona tili | Yopiq (A–D) | 2 | Kelishik shakllari |
-| 10 | Ona tili | Yopiq (A–D) | 2 | Gap bo‘laklari va so‘z birikmasi |
-| 11 | Ona tili | Yopiq (A–D) | 2 | Qo‘shma gaplar |
-| 12 | Ona tili | Yopiq (A–D) | 2 | O‘zlashtirma gap va lug‘aviy qatlamlar |
-| 13 | Adabiyot | Yopiq (A–D) | 2 | Adabiyot nazariyasi |
-| 14 | Adabiyot | Yopiq (A–D) | 2 | Asar qahramonlari |
-| 15 | Adabiyot | Yopiq (A–D) | 2 | Asar va muallif |
-| 16 | Adabiyot | Yopiq (A–D) | 2 | Badiiy asar mazmuni |
-| 17 | Adabiyot | Yopiq (A–D) | 2 | Mumtoz adabiyot va folklor |
-| 18 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
-| 19 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
-| 20 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
-| 21 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
-| 22 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
-| 23 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Mumtoz she’r tahlili |
-| 24 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Mumtoz she’r tahlili |
-| 25 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Mumtoz she’r tahlili |
-| 26 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Mumtoz she’r tahlili |
-| 27 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Mumtoz she’r tahlili |
-| 28 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Publitsistik matn; Axborot matni va jadval; Ilmiy-ommabop matn |
-| 29 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Publitsistik matn; Axborot matni va jadval; Ilmiy-ommabop matn |
-| 30 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Publitsistik matn; Axborot matni va jadval; Ilmiy-ommabop matn |
-| 31 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Publitsistik matn; Axborot matni va jadval; Ilmiy-ommabop matn |
-| 32 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Publitsistik matn; Axborot matni va jadval; Ilmiy-ommabop matn |
-| 33 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Badiiy tasvir vositalari; Asar va janr; Ergash gap turlari |
-| 34 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Badiiy tasvir vositalari; Asar va janr; Ergash gap turlari |
-| 35 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Badiiy tasvir vositalari; Asar va janr; Ergash gap turlari |
-| 36 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | So‘z tarkibi |
-| 37 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Leksikologiya |
-| 38 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Morfologiya |
-| 39 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Sintaksis: gap bo‘laklari |
-| 40 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Sintaksis: qo‘shma gap |
-| 41 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Mumtoz she’r tahlili |
-| 42 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Badiiy asar tahlili |
-| 43 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Badiiy san’atlar |
-| 44 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Jahon adabiyoti |
+| 2 | Ona tili | Yopiq (A–D) | 2 | Imlo qoidalari; Qo‘shimchalar va qo‘shma so‘zlar imlosi |
+| 3 | Ona tili | Yopiq (A–D) | 2 | Sinonimlar; Lug‘at boyligi: so‘zlarning ma’no munosabati |
+| 4 | Ona tili | Yopiq (A–D) | 2 | Antonimlar; Iboralar |
+| 5 | Ona tili | Yopiq (A–D) | 2 | So‘z yasalishi uslubiyati; Til birliklari uslubiyati |
+| 6 | Ona tili | Yopiq (A–D) | 2 | So‘z qo‘llash; Tinish belgilari |
+| 7 | Ona tili | Yopiq (A–D) | 2 | So‘z tarkibi; So‘z tarkibi va yasalishi. Fe’lning vazifa shakllari |
+| 8 | Ona tili | Yopiq (A–D) | 2 | Fe’l; Fe’l nisbatlari |
+| 9 | Ona tili | Yopiq (A–D) | 2 | Ot; Kelishik shakllari |
+| 10 | Ona tili | Yopiq (A–D) | 2 | So‘z birikmasi; Gap bo‘laklari va so‘z birikmasi |
+| 11 | Ona tili | Yopiq (A–D) | 2 | Gap qurilishi; Qo‘shma gaplar |
+| 12 | Ona tili | Yopiq (A–D) | 2 | Tinish belgilari; O‘zlashtirma gap va lug‘aviy qatlamlar |
+| 13 | Adabiyot | Yopiq (A–D) | 2 | Abdulla Qodiriy. «O‘tkan kunlar»; Adabiyot nazariyasi |
+| 14 | Adabiyot | Yopiq (A–D) | 2 | Mahmudxo‘ja Behbudiy. «Padarkush»; Asar qahramonlari |
+| 15 | Adabiyot | Yopiq (A–D) | 2 | Abdurauf Fitrat. «Abulfayzxon»; Asar va muallif |
+| 16 | Adabiyot | Yopiq (A–D) | 2 | Chingiz Aytmatov. «Asrga tatigulik kun»; Badiiy asar mazmuni |
+| 17 | Adabiyot | Yopiq (A–D) | 2 | Anton Chexov. «Garov»; Mumtoz adabiyot va folklor |
+| 18 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Ilmiy-ommabop matn; Publitsistik matn; Axborot matni va jadval |
+| 19 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Ilmiy-ommabop matn; Publitsistik matn; Axborot matni va jadval |
+| 20 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Ilmiy-ommabop matn; Publitsistik matn; Axborot matni va jadval |
+| 21 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Ilmiy-ommabop matn; Publitsistik matn; Axborot matni va jadval |
+| 22 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Matn tuzilishi; Publitsistik matn; Axborot matni va jadval |
+| 23 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
+| 24 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
+| 25 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
+| 26 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
+| 27 | O‘qish savodxonligi | Yopiq (A–D) | 2 | Badiiy matn tahlili |
+| 28 | O‘qish savodxonligi | Yopiq (A–D) | 2 | G‘azal tahlili; Mumtoz she’r tahlili |
+| 29 | O‘qish savodxonligi | Yopiq (A–D) | 2 | G‘azal tahlili; Mumtoz she’r tahlili |
+| 30 | O‘qish savodxonligi | Yopiq (A–D) | 2 | G‘azal tahlili; Mumtoz she’r tahlili |
+| 31 | O‘qish savodxonligi | Yopiq (A–D) | 2 | G‘azal tahlili; Mumtoz she’r tahlili |
+| 32 | O‘qish savodxonligi | Yopiq (A–D) | 2 | G‘azal tahlili; Mumtoz she’r tahlili |
+| 33 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Qo‘shma gap turlari; Asar va janr; Ergash gap turlari |
+| 34 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Qo‘shma gap turlari; Asar va janr; Ergash gap turlari |
+| 35 | Moslashtirish topshiriqlari | Moslashtirish (A–F) | 2 | Qo‘shma gap turlari; Asar va janr; Ergash gap turlari |
+| 36 | Lingvistik va badiiy tahlil | Qisqa javob | 2 | Ibora va so‘z; So‘z tarkibi |
+| 37 | Lingvistik va badiiy tahlil | Qisqa javob | 2 | Tinish belgilari; Leksikologiya |
+| 38 | Lingvistik va badiiy tahlil | Qisqa javob | 2 | Qo‘shimchalar uslubiyati; Morfologiya |
+| 39 | Lingvistik va badiiy tahlil | Qisqa javob | 2 | Gap bo‘laklari; Sintaksis: gap bo‘laklari |
+| 40 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Gap bo‘laklari; Sintaksis: qo‘shma gap |
+| 41 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Qo‘shma gap yasash; Mumtoz she’r tahlili |
+| 42 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Badiiy san’at; Badiiy asar tahlili |
+| 43 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Qofiya va radif; Badiiy san’atlar |
+| 44 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Mumtoz she’r janrlari; Jahon adabiyoti |
 | 45 | Esse | Esse | — | Esse |
