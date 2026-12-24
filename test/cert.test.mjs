@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import katex from 'katex';
-import { build, buildVariants, questionKey, slotsOf, SUBJECTS, verify } from '../scripts/cert/blueprint.mjs';
+import { build, buildVariants, questionKey, slotsOf, SUBJECTS, templatesFor, verify } from '../scripts/cert/blueprint.mjs';
 import { AB, BOOK, EV } from '../scripts/cert/tarix.mjs';
 import { MORE_AB, PEOPLE } from '../scripts/cert/more-tarix.mjs';
 import { BOOKS, HERO } from '../scripts/cert/ona-tili.mjs';
@@ -20,8 +20,8 @@ const partsOf = (q) => q.parts || (q.answer ? [{ label: '', text: '', answer: q.
 const rightAnswers = (list) => Object.fromEntries(list.map((q, i) => [i, q.type === 'single' ? q.answer : q.type === 'essay' ? 'esse' : q.parts ? q.parts.map((p) => p.answer[0]) : q.answer[0]]));
 
 test('every template answer matches its check, for all subjects (20 seeds each)', () => {
-  for (const subject of subjects) for (const slot of slotsOf(subject)) SUBJECTS[subject].templates[slot].forEach((_, i) => {
-    for (let seed = 1; seed <= 20; seed += 1) for (const item of build(subject, slot, i, seed).items) {
+  for (const subject of subjects) for (const slot of slotsOf(subject)) for (const list of new Set([SUBJECTS[subject].templates[slot], templatesFor(subject, slot, SUBJECTS[subject].variants)])) list.forEach((_, i) => {
+    for (let seed = 1; seed <= 20; seed += 1) for (const item of build(subject, slot, i, seed, list).items) {
       assert.ok(item.chk.length, `${subject} ${slot}/${i} tekshiruvsiz`);
       assert.deepEqual(verify(item), [], `${subject} ${slot}/${i} #${seed}: ${item.text}`);
       if (item.options) assert.equal(new Set(item.options).size, item.options.length, `${subject} ${slot}/${i}: ${item.text}`);

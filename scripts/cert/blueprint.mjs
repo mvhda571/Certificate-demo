@@ -14,6 +14,7 @@ import { paper as math20250525s1 } from './papers/math-2025-05-25-1.mjs';
 import { tarix as moreTarix } from './more-tarix.mjs';
 import { onaTili as moreOnaTili } from './more-ona-tili.mjs';
 import * as science from './more-science.mjs';
+import * as late from './late-science.mjs';
 import { paper as tarix1 } from './papers/tarix-1.mjs';
 import { paper as onaTili1 } from './papers/ona-tili-1.mjs';
 import { rng, Retry } from './kit.mjs';
@@ -49,17 +50,27 @@ const K = { gen: 'Umumiy kimyo', inorg: 'Anorganik kimyo', org: 'Organik kimyo',
 const H = { pol: 'Siyosiy tarix', eco: 'Ijtimoiy-iqtisodiy tarix', cult: 'Madaniy tarix', match: 'Moslashtirish topshiriqlari' };
 
 export const SUBJECTS = {
-  matematika: { prefix: 'MATH', variants: 16, templates: templatesOf(algebra, geometry), weights: mathWeights, section: ranges([[2, M.num], [13, M.alg], [19, M.eq], [21, M.fn], [23, M.an], [30, M.geo], [32, M.data], [35, M.geo], [37, M.eq], [38, M.fn], [40, M.an], [44, M.geo], [45, M.data]]) },
-  fizika: { prefix: 'FIZ', variants: 14, templates: withMore(templatesOf(fizika), science.fizika), weights: evenWeights, section: ranges([[10, P.mech], [15, P.mol], [25, P.el], [28, P.opt], [31, P.q], [35, P.logic], [38, P.mech], [40, P.mol], [42, P.el], [44, P.opt], [45, P.q]]) },
-  kimyo: { prefix: 'KIM', variants: 14, templates: withMore(templatesOf(kimyo), science.kimyo), weights: scienceWeights, section: ranges([[13, K.gen], [19, K.inorg], [29, K.org], [32, K.an], [35, K.match], [37, K.gen], [38, K.inorg], [40, K.org], [43, 'Yozma ish']]) },
-  biologiya: { prefix: 'BIO', variants: 13, templates: withMore(templatesOf(biologiya), science.biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
+  matematika: { prefix: 'MATH', variants: 26, templates: templatesOf(algebra, geometry), weights: mathWeights, section: ranges([[2, M.num], [13, M.alg], [19, M.eq], [21, M.fn], [23, M.an], [30, M.geo], [32, M.data], [35, M.geo], [37, M.eq], [38, M.fn], [40, M.an], [44, M.geo], [45, M.data]]) },
+  fizika: { prefix: 'FIZ', variants: 24, templates: withMore(templatesOf(fizika), science.fizika), weights: evenWeights, section: ranges([[10, P.mech], [15, P.mol], [25, P.el], [28, P.opt], [31, P.q], [35, P.logic], [38, P.mech], [40, P.mol], [42, P.el], [44, P.opt], [45, P.q]]) },
+  kimyo: { prefix: 'KIM', variants: 24, templates: withMore(templatesOf(kimyo), science.kimyo), weights: scienceWeights, section: ranges([[13, K.gen], [19, K.inorg], [29, K.org], [32, K.an], [35, K.match], [37, K.gen], [38, K.inorg], [40, K.org], [43, 'Yozma ish']]) },
+  biologiya: { prefix: 'BIO', variants: 23, templates: withMore(templatesOf(biologiya), science.biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
   tarix: { prefix: 'TAR', variants: 13, templates: withMore(templatesOf(tarix), moreTarix), weights: historyWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
   'ona-tili': { prefix: 'ONA', variants: 13, templates: withMoreAfter3(templatesOf(onaTili), moreOnaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
 };
+// Ikkinchi to'lqin (2026-12-24): shu raqamdan keyingi variantlar. Oldingi variantlar o'zgarmaydi.
+// O'rinda 10 ta va undan ko'p yangi qolip bo'lsa, faqat yangilari; kam bo'lsa, yangilari eskilari bilan aralash; bo'lmasa, eskilari ishlatiladi.
+export const LATE = {
+  matematika: { after: 16, more: late.matematika }, fizika: { after: 14, more: late.fizika }, kimyo: { after: 14, more: late.kimyo },
+  biologiya: { after: 13, more: late.biologiya }, tarix: { after: 13, more: {} }, 'ona-tili': { after: 13, more: {} },
+};
+export const templatesFor = (subject, slot, v) => {
+  const base = SUBJECTS[subject].templates[slot]; const { after, more } = LATE[subject]; const extra = more[slot] || [];
+  return v <= after || !extra.length ? base : extra.length >= 10 ? extra : [...extra, ...base];
+};
 export const slotsOf = (subject) => Object.keys(SUBJECTS[subject].templates).map(Number).sort((a, b) => a - b);
 
-export function build(subject, slot, templateIndex, seed) {
-  const make = SUBJECTS[subject].templates[slot][templateIndex];
+export function build(subject, slot, templateIndex, seed, list = SUBJECTS[subject].templates[slot]) {
+  const make = list[templateIndex];
   for (let i = 0; i < 6000; i += 1) {
     try { return { topic: make.topic, items: [make(rng(seed * 7919 + slot * 104729 + i * 1299709))].flat() }; } catch (e) { if (!(e instanceof Retry)) throw e; }
   }
@@ -87,13 +98,14 @@ const fromPaper = (subject, { idPrefix, date, items }, id) => {
   }) };
 };
 export function buildVariants(subject, total = SUBJECTS[subject].variants) {
-  const { prefix, templates, weights, section } = SUBJECTS[subject];
+  const { prefix, weights, section } = SUBJECTS[subject]; const { after } = LATE[subject];
   const seen = new Set();
   return Array.from({ length: total }, (_, index) => {
     const v = index + 1;
     const questions = slotsOf(subject).flatMap((slot) => {
+      const list = templatesFor(subject, slot, v); const start = v > after && (LATE[subject].more[slot] || []).length ? v - after - 1 : v + slot;
       for (let attempt = 0; attempt < 200; attempt += 1) {
-        const { topic, items } = build(subject, slot, (v + slot + Math.floor(attempt / 40)) % templates[slot].length, v + attempt * 101);
+        const { topic, items } = build(subject, slot, (start + Math.floor(attempt / 40)) % list.length, v + attempt * 101, list);
         const keys = items.map(questionKey);
         if (keys.some((key) => seen.has(key))) continue;
         keys.forEach((key) => seen.add(key));
