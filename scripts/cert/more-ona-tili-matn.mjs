@@ -220,3 +220,80 @@ Ertalab havo ochildi. Kechagi so‘qmoqning uchi jarlikda tugagan, cho‘qqiga y
     ['Anvar Rustam qaytganda uni koyimaydi. Bu uning qaysi xislatini ko‘rsatadi?', 'vazminligini', ['loqaydligini', 'jur’atsizligini', 'takabburligini'], 'U Rustam xatosini o‘zi anglaganini tushunadi.'],
     ['Matnning asosiy g‘oyasini toping.', 'Vaqtida to‘xtay bilish ham jasorat.', ['Cho‘qqiga yolg‘iz chiqqan kishi yutadi.', 'Tog‘da faqat xaritaga ishonish kerak.', 'Do‘stning xatosini darrov yuziga solish kerak.'], 'Oldinga intilgan Rustam emas, to‘xtagan Anvar haq bo‘lib chiqadi.']]),
 ];
+
+// Har satr konspektda aynan bor (test tekshiradi); «…» — tushirib qoldirilgan satrlar o'rni.
+export const VERSES = {
+  turdi: ['Tor ko‘ngulluk beklar, man-man demang, kenglik qiling,', 'To‘qson ikki bovli o‘zbak yurtidur, tenglik qiling.', '', 'Birni Qipchoq-u Xitoy-u, birni Yuz, Nayman demang,', 'Qirq-u Yuz, Ming son bo‘lub, bir xon oyinlik qiling.', '', 'Bir yaqodin bosh chiqorib, barcha bir to‘ng‘a kirib,', 'Bir o‘ngurluk, bir tirizlik, bir yaqo, yenglik qiling.'],
+  atoyi: ['Jamoling vasfini qildim chamanda,', 'Qizardi gul uyottin anjumanda.', '', 'Tamanno qilg‘ali la’lingni ko‘nglum,', 'Kishi bilmas oni kim, qoldi qanda.', '', 'Uzun sochingdin uzmasmen ko‘ngulni,', 'Ayog‘ing qanda bo‘lsa boshim anda.'],
+  saddi: ['Agar qilmadi el himoyat sanga,', 'O‘zungdin keraktur shikoyat sanga.', '', 'Ayol-u vatan uzra to joni bor,', 'Kishi harb etar toki imkoni bor.', '', 'Ani angla mufliski, yo‘q himmati,', 'Chu yo‘q himmati, yo‘q aning hurmati.', '', 'Birovkim erur rostliqdin yiroq,', 'Aningdek kishi bo‘lmag‘on yaxshiroq.'],
+  avaz: ['Har tilni biluv emdi bani odama jondur,', 'Til vositai robitai olamiyondur.', '…', 'Ochinglar, millati vayronni obod etgusi maktab…', 'Baloyi jahl-u nodonlikni barbod etgusi maktab.'],
+  muqimiy: ['Unda bo‘lus G‘ozi dedi,', 'Ham mufti, ham qozi dedi.', 'Yurt barcha norozi dedi,', 'Qilg‘on ishi ozor ekan.', '…', 'Zulm bilan ellig‘-u yuzni olur,', 'Boz tanobini duchandon solur.'],
+  alp: ['Alp Er To‘nga o‘ldimu?', 'Esiz, ajun qaldumu?', 'O‘zlak o‘chin aldumu?', 'Emdi yurak yirtulur.'],
+  saba: ['Har kishikim birovga qozg‘oy choh,', 'Tushgay ul choh aro o‘zi nogoh.', '', 'Yuqori dilbar-u, quyi bedil,', 'Bir-biridin vale ikov g‘ofil.', '', 'Shohni derlar sipoh birlan shoh,', 'Shoh emasdur yo‘q ersa anda sipoh.', '', 'Sen agar zohir etting itlikni,', 'Men senga ko‘rguzay yigitlikni.'],
+  hayrat: ['Har kishikim rostni bexost der,', 'Aytsa yolg‘on dog‘i el rost der.', '', 'Kimki jahon ahlida inson erur,', 'Bilki, nishoni anga iymon erur.', '', 'Odamiy ersang, demagil odami,', 'Oniki yo‘q xalq g‘amidin g‘ami.'],
+  hamza: ['Bizni Turkiston eli dardiga darmon istamas,', 'Zulmat ichra kechsa umri, mohi tobon istamas.', '…', 'Uxlama ko‘p, o‘zbek eli, asri taraqqiy vaqtida.'],
+  bobur: ['Ko‘pdin berikim, yor-u diyorim yo‘qdur…', 'Keldim bu sori o‘z ixtiyorim birla,', 'Lekin borurimda ixtiyorim yo‘qdur.', '', 'Tole yo‘qi jonimg‘a balolig‘ bo‘ldi…', 'O‘z yerni qo‘yub Hind sori yuzlandim,', 'Yo rab, netayin, ne yuz qarolig‘ bo‘ldi.'],
+};
+const poem = (key, what, author, note, rows) => passage('Mumtoz she’r tahlili', `${what} o‘qing va 28–32-topshiriqlarni bajaring.\n\n${VERSES[key].join('\n')}\n(${author})${note ? `\n\nLug‘at: ${note}.` : ''}`, rows);
+export const s28 = [
+  poem('turdi', 'G‘azaldan olingan baytlarni', 'Turdi Farog‘iy', 'bov — urug‘; o‘ngur, tiriz — to‘nning qismlari', [
+    ['G‘azal kimlarga murojaat tarzida yozilgan?', 'beklarga', ['shoirlarga', 'dehqonlarga', 'savdogarlarga'], 'Birinchi misradayoq «Tor ko‘ngulluk beklar» deb murojaat qilingan.'],
+    ['Baytlarda ilgari surilgan asosiy g‘oyani toping.', 'Manmanlikni tashlab, ahil bo‘lish kerak.', ['Har bir urug‘ alohida xonlik qurishi kerak.', 'Beklar boylik to‘plashda bellashishi kerak.', 'Yurtni tashlab, tinch joy izlash kerak.'], 'Shoir urug‘larga bo‘linishni qoralab, tenglik va birlikka chaqiradi.'],
+    ['3-baytda to‘n qismlari (yaqo, o‘ngur, tiriz, yeng) nima maqsadda sanalgan?', 'birlikni ramziy ifodalash uchun', ['boylarning kiyimini hajv qilish uchun', 'tikuvchilik hunarini maqtash uchun', 'qashshoqlikni tasvirlash uchun'], 'Turli qismlar bir to‘nni hosil qilganidek, urug‘lar bir xalq bo‘lib birlashishi kerak.'],
+    ['Baytlardagi radifni toping.', 'qiling', ['demang', 'kenglik', 'bir'], 'Kenglik, tenglik, oyinlik, yenglik — qofiya; «qiling» — aynan takrorlangan radif.'],
+    ['1-baytda o‘zaro zid qo‘yilgan tushunchalarni toping.', 'torlik va kenglik', ['beklik va xonlik', 'yurt va urug‘', 'to‘qson va ikki'], '«Tor ko‘ngulluk» — «kenglik qiling»: tazod.']]),
+  poem('atoyi', 'G‘azaldan olingan baytlarni', 'Atoyi', 'vasf — ta’rif; anjuman — yig‘in; tamanno qilmoq — istamoq', [
+    ['1-baytda gulning qizarishiga qanday sabab ko‘rsatilgan?', 'yor jamoli ta’rifini eshitib uyalgani', ['quyosh nuri uni kuydirgani', 'bahor fasli yetib kelgani', 'bulbul uning yoniga qo‘ngani'], '«Qizardi gul uyottin»: gul yor oldida o‘z husnidan uyalgan.'],
+    ['1-baytda hodisaga shoirona sabab topishga asoslangan qaysi san’at qo‘llangan?', 'husni ta’lil', ['irsoli masal', 'tardi aks', 'tajnis'], 'Gul tabiatan qizil, shoir esa buni uyat bilan izohlaydi — husni ta’lil.'],
+    ['2-baytda «la’l» so‘zi nimani anglatadi?', 'yorning labini', ['yorning uzugini', 'yorning ko‘zini', 'oshiqning yuragini'], 'La’l — qizil qimmatbaho tosh; mumtoz she’riyatda lab uchun istiora.'],
+    ['3-baytda zid ma’noli so‘zlar yordamida tazod hosil qilgan juftlikni toping.', 'ayoq – bosh', ['uzun – soch', 'qanda – anda', 'ko‘ngul – soch'], '«Ayog‘ing qanda bo‘lsa, boshim anda».'],
+    ['3-baytning mazmunini toping.', 'Oshiq yorga umrbod sodiq qoladi.', ['Oshiq yordan ko‘ngil uzib, ketadi.', 'Yor oshiqni o‘z yoniga chaqiradi.', 'Oshiq yorning sochini kesmoqchi bo‘ladi.'], 'Ko‘ngil uzmaslik va boshini yor oyog‘i yetgan joyga qo‘yish — sadoqat ifodasi.']]),
+  poem('saddi', 'Dostondan olingan baytlarni', 'Alisher Navoiy, «Saddi Iskandariy»', 'harb — jang; muflis — qashshoq; himmat — oliyjanoblik, saxovat', [
+    ['1-baytda qanday fikr ilgari surilgan?', 'El qo‘llamasa, inson aybni o‘zidan izlashi kerak.', ['El himoya qilmasa, undan yuz o‘girish kerak.', 'Inson doim eldan yordam so‘rashi kerak.', 'Shikoyatni faqat hukmdorga aytish kerak.'], '«O‘zungdin keraktur shikoyat sanga» — o‘zingdan shikoyat qil.'],
+    ['2-baytga ko‘ra inson nima uchun so‘nggi imkonigacha kurashadi?', 'oilasi va yurti uchun', ['mol-dunyosi uchun', 'shon-shuhrati uchun', 'taxt va toji uchun'], '«Ayol-u vatan uzra» — oila va vatan himoyasi.'],
+    ['3-baytga ko‘ra kim haqiqiy qashshoq hisoblanadi?', 'himmati yo‘q odam', ['uyi yo‘q odam', 'ilmi yo‘q odam', 'do‘sti yo‘q odam'], '«Ani angla mufliski, yo‘q himmati».'],
+    ['4-baytda qaysi illat qoralangan?', 'yolg‘onchilik', ['xasislik', 'dangasalik', 'maqtanchoqlik'], 'Rostlikdan yiroq odam haqida aytilgan.'],
+    ['Har bir bayt misralarining o‘zaro qofiyalanishi (a-a, b-b, d-d) qaysi she’riy shaklga xos?', 'masnaviy', ['ruboiy', 'g‘azal', 'tuyuq'], 'Himoyat–shikoyat, joni–imkoni, himmati–hurmati, yiroq–yaxshiroq: dostonlar masnaviyda yoziladi.']]),
+  poem('avaz', 'She’riy parchalarni', 'Avaz O‘tar, «Til» va «Maktab» she’rlaridan', 'robita — aloqa; olamiyon — olam ahli; jahl — johillik', [
+    ['Birinchi parchada til bilish nimaga tenglashtirilgan?', 'inson uchun jonga', ['bitmas xazinaga', 'yorug‘ quyoshga', 'mevali daraxtga'], '«Har tilni biluv emdi bani odama jondur».'],
+    ['«Til vositai robitai olamiyondur» misrasining ma’nosini toping.', 'Til odamlarni bir-biriga bog‘laydi.', ['Til faqat olimlarga kerak.', 'Til insonni xatardan saqlaydi.', 'Til vaqt o‘tishi bilan o‘zgaradi.'], 'Robita — aloqa, olamiyon — olam ahli.'],
+    ['Shoir fikricha, maktab nimani barbod qiladi?', 'johillik va nodonlikni', ['qashshoqlik va ochlikni', 'yolg‘izlik va g‘amni', 'eski shahar va qal’alarni'], '«Baloyi jahl-u nodonlikni barbod etgusi maktab».'],
+    ['«Vayron – obod» so‘zlari orqali qaysi san’at hosil qilingan?', 'tazod', ['tajnis', 'talmeh', 'tashbih'], 'Vayron va obod — zid ma’noli so‘zlar.'],
+    ['Ikkala parchani birlashtiradigan mavzuni toping.', 'ma’rifatga chaqiriq', ['tabiat go‘zalligi', 'yor sog‘inchi', 'saroy hayoti'], 'Til o‘rganish va maktab — ma’rifatparvarlik g‘oyalari.']]),
+  poem('muqimiy', 'She’riy parchalarni', 'Muqimiy, «Sayohatnoma» va «Tanobchilar»dan', 'bo‘lus — volost boshlig‘i; tanob — yer o‘lchovi; boz — yana', [
+    ['Birinchi parchada bo‘lusga qanday baho berilgan?', 'xalqqa ozor beruvchi amaldor', ['adolatli va saxiy qozi', 'yurt obodligi uchun kuyinuvchi', 'soddadil, ishonuvchan odam'], '«Yurt barcha norozi», «Qilg‘on ishi ozor ekan».'],
+    ['«Duchandon» so‘zining ma’nosini toping.', 'ikki baravar', ['juda arzon', 'vaqtincha', 'yashirincha'], 'Tanobchilar yer o‘lchamini ikki baravar oshirib yozgan.'],
+    ['Birinchi parchaning qofiyalanish tartibini toping.', 'a-a-a-b', ['a-b-a-b', 'a-a-b-a', 'a-b-b-a'], 'G‘ozi, qozi, norozi qofiyadosh («dedi» — radif), to‘rtinchi misra ochiq.'],
+    ['Tanobchilarning vazifasini toping.', 'yerni o‘lchab, soliq belgilash', ['bozorda narx-navoni nazorat qilish', 'nizolarni sudda ko‘rib chiqish', 'yo‘l va ko‘priklar qurdirish'], 'Tanob — yer o‘lchovi; tanobchilar yerga qarab soliq solgan.'],
+    ['Ikkala parchada shoir asosan nimani tanqid qiladi?', 'amaldorlarning zulmini', ['dehqonlarning yalqovligini', 'yo‘llarning yomonligini', 'shoirlarning maqtanchoqligini'], 'Bo‘lus va tanobchilar xalqqa jabr qiluvchi amaldorlar sifatida ko‘rsatilgan.']]),
+  poem('alp', 'To‘rtlikni', '«Devonu lug‘ot at-turk»dan', 'esiz — yomon; o‘zlak — zamon, taqdir; o‘ch — qasos', [
+    ['To‘rtlikning janrini toping.', 'marsiya', ['munozara', 'chiston', 'qasida'], 'Qahramon o‘limi munosabati bilan qayg‘u ifodalangan.'],
+    ['«Ajun» so‘zining ma’nosini toping.', 'dunyo', ['ajal', 'yurak', 'dushman'], '«Esiz, ajun qaldumu?» — yomon dunyo qoldimi?'],
+    ['To‘rtlikning qofiyalanish tartibini toping.', 'a-a-a-b', ['a-a-b-a', 'a-b-a-b', 'a-a-b-b'], 'O‘ldimu, qaldumu, aldumu — qofiyadosh, to‘rtinchi misra ochiq.'],
+    ['To‘rtlik misralari necha bo‘g‘indan iborat?', '7', ['5', '8', '11'], 'Alp-Er-To‘n-ga-o‘l-di-mu: 7 bo‘g‘in, turog‘i 4+3.'],
+    ['Birinchi uch misradagi so‘roq gaplar nimaga xizmat qiladi?', 'yo‘qotish iztirobini kuchaytirishga', ['noma’lum voqeani aniqlashga', 'suhbatdoshni sinab ko‘rishga', 'topishmoq javobini so‘rashga'], 'Javob kutilmaydi: so‘roqlar hayrat va qayg‘uni ifodalaydi.']]),
+  poem('saba', 'Dostondan olingan baytlarni', 'Alisher Navoiy, «Sab’ai sayyor»', 'choh — chuqur; bedil — oshiq; sipoh — qo‘shin; zohir etmoq — ko‘rsatmoq', [
+    ['1-bayt mazmuniga mos maqolni toping.', 'Birovga choh qazisang, o‘zing yiqilasan.', ['Ko‘p o‘ylagan yo‘ldan qolar.', 'Birniki mingga, mingniki tumanga.', 'Bir bolaga yetti qo‘shni ota-ona.'], 'Baytda shu maqol she’rga solingan — irsoli masal.'],
+    ['2-baytda tazod hosil qilgan so‘zlarni toping.', 'yuqori – quyi', ['dilbar – bedil', 'bir – ikov', 'vale – g‘ofil'], 'Yuqori va quyi — o‘rin jihatdan zid tushunchalar.'],
+    ['2-baytdagi «vale» so‘zining ma’nosini toping.', 'lekin', ['agar', 'chunki', 'go‘yo'], 'Vale — ammo, lekin: ikkisi bir-biridan bexabar.'],
+    ['3-baytning mazmunini toping.', 'Shohni qo‘shini shoh qiladi.', ['Shoh qo‘shinsiz ham qudratli.', 'Qo‘shin shohdan qo‘rqishi kerak.', 'Shoh jangga yolg‘iz chiqishi kerak.'], 'Sipohi yo‘q shoh — shoh emas.'],
+    ['4-baytda lirik qahramon yomonlikka qanday javob berishini aytadi?', 'mardlik bilan', ['yolg‘on bilan', 'qochish bilan', 'sukut bilan'], '«Men senga ko‘rguzay yigitlikni» — itlikka qarshi yigitlik, mardlik.']]),
+  poem('hayrat', 'Hikmatli baytlarni', 'Alisher Navoiy', 'nishon — belgi; oniki — uni kim(ning)', [
+    ['1-baytga ko‘ra doim rost gapiradigan odam yolg‘on aytib qo‘ysa, nima bo‘ladi?', 'El uni ham rost deb qabul qiladi.', ['El undan darrov yuz o‘giradi.', 'El uni jazolashni talab qiladi.', 'El uning rost gapiga ham ishonmaydi.'], '«Aytsa yolg‘on dog‘i el rost der».'],
+    ['1-baytdagi «dog‘i» so‘zining ma’nosini toping.', 'ham', ['izi', 'faqat', 'balki'], '«Yolg‘on dog‘i» — yolg‘on ham.'],
+    ['2-baytga ko‘ra insonning belgisi nima?', 'iymon', ['boylik', 'jasorat', 'nasab'], '«Bilki, nishoni anga iymon erur».'],
+    ['3-baytning mazmunini toping.', 'Xalq g‘amini yemagan kishi odam hisoblanmaydi.', ['Xalqning g‘ami ko‘p, unga aralashmaslik kerak.', 'Odam o‘z g‘amini xalqdan yashirishi kerak.', 'Xalq ichida yurgan kishining g‘ami bo‘lmaydi.'], 'Xalq g‘amidan g‘ami yo‘q kimsani odam dema, deyilgan.'],
+    ['2-baytda qofiyadosh bo‘lib kelgan so‘zlarni toping.', 'inson – iymon', ['erur – erur', 'jahon – nishon', 'kimki – bilki'], '«Erur» — radif, undan oldingi inson va iymon — qofiya.']]),
+  poem('hamza', 'She’riy parchani', 'Hamza Hakimzoda Niyoziy, «Dardiga darmon istamas»', 'mohi tobon — porloq oy; asri taraqqiy — taraqqiyot asri', [
+    ['She’rda «zulmat» so‘zi nimaning ramzi bo‘lib kelgan?', 'jaholat va qoloqlikning', ['kechki salqin havoning', 'uzoq davom etgan qishning', 'yor bilan ayriliqning'], 'Shoir millatning ilmsizlik zulmatida qolganidan kuyinadi.'],
+    ['Birinchi ikki misradagi radifni toping.', 'istamas', ['darmon', 'tobon', 'umri'], 'Darmon – tobon qofiyadosh, «istamas» — radif.'],
+    ['«Uxlama ko‘p, o‘zbek eli» misrasidagi «uxlama» so‘zi qanday ma’noda qo‘llangan?', 'g‘aflatda qolma', ['kasal bo‘lma', 'shovqin qilma', 'ishdan qochma'], 'Ko‘chma ma’noda: uyg‘on, taraqqiyotdan orqada qolma.'],
+    ['Shoirning xalqqa munosabatini toping.', 'kuyunchaklik', ['befarqlik', 'nafrat', 'xushomad'], 'U millat dardini o‘z dardi deb biladi va uyg‘onishga chorlaydi.'],
+    ['She’rning yetakchi g‘oyasi qaysi yo‘nalishga xos?', 'ma’rifatparvarlik', ['tasavvufiy ishq', 'tabiat tasviri', 'saroy madhiyasi'], 'Hamza — jadid shoiri; she’r ilm va taraqqiyotga undaydi.']]),
+  poem('bobur', 'Ruboiylardan olingan parchalarni', 'Zahiriddin Muhammad Bobur', 'sori — tomon; tole — baxt, omad', [
+    ['Parchalarda yetakchi bo‘lgan kayfiyatni toping.', 'yurt sog‘inchi va iztirob', ['g‘alaba quvonchi va g‘urur', 'bahor shodligi va umid', 'raqibga nafrat va g‘azab'], 'Yor-u diyorsizlik, o‘z yerini tark etish iztirobi ifodalangan.'],
+    ['«Diyor» so‘zining ma’nosini toping.', 'yurt', ['do‘st', 'oila', 'boylik'], 'Yor-u diyor — yaqinlar va vatan.'],
+    ['Birinchi parchada kelish va ketish haqida nima deyilgan?', 'Kelish o‘z ixtiyorida bo‘lgan, ketish esa emas.', ['Kelish ham, ketish ham o‘z ixtiyorida bo‘lgan.', 'Kelishga majbur bo‘lgan, ketishi esa oson.', 'Kelganidan xursand, ketishni o‘ylamaydi.'], '«Keldim… o‘z ixtiyorim birla, Lekin borurimda ixtiyorim yo‘qdur».'],
+    ['Birinchi parchada qofiyadosh bo‘lib kelgan so‘zlarni toping.', 'diyorim – ixtiyorim', ['keldim – borurim', 'yo‘qdur – birla', 'yor – sori'], '«Yo‘qdur» — radif, undan oldingi diyorim va ixtiyorim — qofiya.'],
+    ['Ikkinchi parchada lirik qahramon nimadan afsuslanadi?', 'o‘z yurtini tark etib, Hindga yuz burganidan', ['Hind yurtini egallay olmaganidan', 'she’r yozishni kech boshlaganidan', 'do‘stlari bilan safarga chiqmaganidan'], '«O‘z yerni qo‘yub Hind sori yuzlandim… ne yuz qarolig‘ bo‘ldi».']]),
+];
