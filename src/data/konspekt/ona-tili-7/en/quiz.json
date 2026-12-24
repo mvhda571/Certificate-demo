@@ -1,0 +1,187 @@
+{"topics": {
+ "1": [
+  {"q":"What is speech?","o":["A list of words","The use of language in practice","The rules of grammar","The alphabet"],"a":1,"e":"Oral or written."},
+  {"q":"How do language and speech differ?","o":["They do not differ","Language is common, each person's speech is their own","Speech is common, language is personal","Language is only written"],"a":1,"e":"The speech of people who speak the same language varies."},
+  {"q":"«Til — dilning ...» (\"Language is the ... of the heart\")","o":["mirror","key","spirit","wealth"],"a":1,"e":"A saying of the wise."}
+ ],
+ "2": [
+  {"q":"Which consonant is voiceless?","o":["b","q","z","ng"],"a":1,"e":"p, f, k, t, s, sh, ch, x, h, q."},
+  {"q":"How are consonants divided by manner of articulation?","o":["Labial, lingual, glottal","Plosive, fricative, affricate","Voiced, voiceless","Open, closed"],"a":1,"e":"By place — labial, lingual, glottal."},
+  {"q":"How do loanwords appear?","o":["They are newly created","They come from other languages as a result of ties between peoples","They are taken from a dialect","They are revived"],"a":1,"e":"Lexicology review."}
+ ],
+ "3": [
+  {"q":"Where can it be seen that a word is used figuratively?","o":["In the dictionary","In the text","In the alphabet","In the syllable"],"a":1,"e":"Within the text."},
+  {"q":"Which word is used figuratively in «Armiyamiz — ona yurt qalqonidir» (\"Our army is the shield of the homeland\")?","o":["Armiya (\"army\")","Qalqon (\"shield\")","Yurt (\"land\")","Ona (\"mother\")"],"a":1,"e":"In the sense of protection."},
+  {"q":"Which word is a synonym of «hayot» (\"life\")?","o":["O‘lim (\"death\")","Umr (\"life\")","Yo‘l (\"road\")","Vaqt (\"time\")"],"a":1,"e":"Synonyms remove repetition."}
+ ],
+ "4": [
+  {"q":"What are the homonymous meanings of the word «o‘t»?","o":["Fire, water, air","Fire, grass, to pass","Horse, dog, prize","Only fire"],"a":1,"e":"Homonyms."},
+  {"q":"Why are antonyms used in a text?","o":["For repetition","For contrast and to strengthen an idea","For rhyme","For tajnis"],"a":1,"e":"Yaxshidan ot qoladi, yomondan — dod."},
+  {"q":"Where are homonyms widely used?","o":["In documents","In wordplay, tajnis, tuyuq","In a scientific article","In a dictionary"],"a":1,"e":"For artistic devices."}
+ ],
+ "5": [
+  {"q":"Into how many types are pronouns divided by meaning?","o":["5","7","4","9"],"a":1,"e":"Personal, reflexive, demonstrative, interrogative, determinative, negative, indefinite."},
+  {"q":"Does a pronoun have a definite naming meaning?","o":["Yes","No","Sometimes","Only personal ones"],"a":1,"e":"It is determined from the text."},
+  {"q":"What does «shuki» stand for in «Istagim shuki, doimo tinchlik bo‘lsin» (\"My wish is this: may there always be peace\")?","o":["A word","A sentence","A phrase","A numeral"],"a":1,"e":"The pronoun stands in place of a sentence."}
+ ],
+ "6": [
+  {"q":"How is «shu» + -ga written?","o":["Shuga","Shunga","Shuyga","Shunnga"],"a":1,"e":"n is inserted."},
+  {"q":"Which demonstrative pronoun points to a distant thing?","o":["Bu","O‘sha","Shu","Mana"],"a":1,"e":"U, o‘sha, ana."},
+  {"q":"How is «mana bu» written?","o":["As one word","Separately","With a hyphen","In quotation marks"],"a":1,"e":"In oral speech: manovi."}
+ ],
+ "7": [
+  {"q":"What does «biz» show in the singular sense?","o":["Respect","Modesty","Plurality","Pride"],"a":1,"e":"Biz g‘olib chiqdik = men."},
+  {"q":"How is «men» + -ning written?","o":["Menning","Mening","Mennig","Meninng"],"a":1,"e":"One n is dropped."},
+  {"q":"What is the plural of the respectful «siz»?","o":["Biz","Sizlar","Ular","Sizlarlar"],"a":1,"e":"-lar is added."}
+ ],
+ "8": [
+  {"q":"Which pronoun is reflexive?","o":["Men","O‘z","U","Biz"],"a":1,"e":"It is used with possessive suffixes."},
+  {"q":"What meaning does the phrase «mening o‘zim» (\"I myself\") have?","o":["Supposition","Emphasis","Negation","Question"],"a":1,"e":"Personal + reflexive pronoun."},
+  {"q":"Whose line is «O‘zligingni unutma!» (\"Do not forget who you are!\")?","o":["Muhammad Yusuf's","Iqbol Mirzo's","Erkin Vohidov's","Abdulla Oripov's"],"a":1,"e":"Iqbol Mirzo."}
+ ],
+ "9": [
+  {"q":"What does the interrogative pronoun «Nega?» (\"Why?\") ask about?","o":["Time","Cause, purpose","Place","Quantity"],"a":1,"e":"Nima uchun? (\"What for?\")"},
+  {"q":"Which mark is placed at the end of a sentence with an interrogative pronoun?","o":["Full stop","Question mark","Exclamation mark","Comma"],"a":1,"e":"An interrogative sentence."},
+  {"q":"What does the pronoun «Qancha?» (\"How much?\") ask about?","o":["A quality","Quantity","A person","Place"],"a":1,"e":"Also necha?"}
+ ],
+ "10": [
+  {"q":"What meaning does the word «har» give?","o":["Generalisation","Singling out","Negation","Indefiniteness"],"a":1,"e":"Har kim, har bir."},
+  {"q":"Which pronoun has a generalising meaning?","o":["Har kim","Barcha","Kimdir","Hech kim"],"a":1,"e":"Hamma, bari, butun."},
+  {"q":"How are pronouns with «har» written?","o":["As one word","Separately","With a hyphen","In quotation marks"],"a":1,"e":"Har kim, har bir."}
+ ],
+ "11": [
+  {"q":"How are indefinite pronouns formed?","o":["With the word hech","By adding alla- or -dir","With the word har","By adding -lar"],"a":1,"e":"Allakim, kimdir."},
+  {"q":"With which affix does the word «narsa» become an indefinite pronoun?","o":["-dir","Alla-","Hech","Har"],"a":1,"e":"Allanarsa."},
+  {"q":"To which type of pronouns does «birov» belong?","o":["Personal","Indefinite","Determinative","Interrogative"],"a":1,"e":"It can be replaced by the word kimdir."}
+ ],
+ "12": [
+  {"q":"With which word are negative pronouns formed?","o":["Har","Hech","Alla","Bir"],"a":1,"e":"Hech kim, hech narsa."},
+  {"q":"What is the predicate of a sentence with a negative pronoun usually like?","o":["Affirmative","Negative","Interrogative","Imperative"],"a":1,"e":"Hech kim kelmadi."},
+  {"q":"How is «hech kim» written?","o":["As one word","Separately","With a hyphen","In quotation marks"],"a":1,"e":"A compound pronoun."}
+ ],
+ "13": [
+  {"q":"How are compound pronouns written?","o":["As one word","Separately","With a hyphen","In brackets"],"a":1,"e":"Hech kim, har bir."},
+  {"q":"What kind of pronoun is «sen-men»?","o":["Repeated","Paired","Compound","Simple"],"a":1,"e":"Pronouns close in meaning."},
+  {"q":"What kind of pronoun is «kim-kim»?","o":["Paired","Repeated","Compound","Indefinite"],"a":1,"e":"Exact repetition."}
+ ],
+ "14": [
+  {"q":"Which parts of speech are called nominals?","o":["Verb, adverb","Noun, adjective, numeral, pronoun","Postposition, conjunction","Interjection, imitative word"],"a":1,"e":"They change for possession and case."},
+  {"q":"What are the suffixes -man, -san, -dir?","o":["Plural","Suffixes that make a nominal a predicate (copula)","Possessive","Case"],"a":1,"e":"A relational form."},
+  {"q":"Which suffix makes a lexical form?","o":["-ning","-roq","-ni","-dir"],"a":1,"e":"Degree is a lexical form."}
+ ],
+ "15": [
+  {"q":"How is the word «terak» (\"poplar\") written with a possessive suffix?","o":["Teraki","Teragi","Terakki","Terag‘i"],"a":1,"e":"k → g."},
+  {"q":"How is «o‘g‘il» (\"son\") + a possessive suffix written?","o":["O‘g‘ili","O‘g‘li","O‘g‘uli","O‘g‘ilsi"],"a":1,"e":"i is dropped."},
+  {"q":"What does -i mean in «Toshkent shahri» (\"the city of Tashkent\")?","o":["Possession","Relation","Plurality","Respect"],"a":1,"e":"In the names of cities and regions."}
+ ],
+ "16": [
+  {"q":"How many cases are there in Uzbek?","o":["5","6","7","8"],"a":1,"e":"Nominative, genitive, accusative, dative, locative, ablative."},
+  {"q":"To which word is a case ending added?","o":["To the head word","To the dependent word","To the predicate","To the verb"],"a":1,"e":"For linking."},
+  {"q":"What is declension?","o":["The changing of a verb","The changing of nominals for possession and case","Word formation","Conjugation"],"a":1,"e":"Nominals are declined."}
+ ],
+ "17": [
+  {"q":"Which ending does the nominative case have?","o":["-ning","It has no special ending","-ni","-da"],"a":1,"e":"An unmarked form."},
+  {"q":"What is «Toshkent» in «Toshkent, munchalar go‘zalsan!» (\"Tashkent, how beautiful you are!\")?","o":["Subject","Vocative","Predicate","Adverbial"],"a":1,"e":"In the nominative case."},
+  {"q":"Which function does the nominative case NOT perform in a sentence?","o":["Subject","Direct object","Nominal predicate","Vocative"],"a":1,"e":"The direct object takes the accusative case."}
+ ],
+ "18": [
+  {"q":"Which word is the possessed in «Vatanning kelajagi» (\"the future of the homeland\")?","o":["Vatanning","Kelajagi","Both","Neither"],"a":1,"e":"The word linked to the possessor."},
+  {"q":"Which part of the sentence is a word in the genitive case?","o":["Object","Possessive attribute","Adverbial","Subject"],"a":1,"e":"It shows possession."},
+  {"q":"Which ending is omitted in «Maktab hovlisi» (\"the school yard\")?","o":["-ni","-ning","-da","-ga"],"a":1,"e":"The genitive ending."}
+ ],
+ "19": [
+  {"q":"To which verb is the accusative case always linked?","o":["Intransitive","Transitive","Auxiliary","Defective"],"a":1,"e":"Direct object."},
+  {"q":"In which case is -ni not omitted?","o":["Kitob o‘qidim","Alisherni ko‘rdim","Non yedim","Xat yozdim"],"a":1,"e":"With proper names, pronouns, participles."},
+  {"q":"What meaning does «Uzumdan yemoq» (\"to eat some of the grapes\") have?","o":["The whole","A part","An indefinite quantity","A definite thing"],"a":1,"e":"Ablative case."}
+ ],
+ "20": [
+  {"q":"How is «yurak» (\"heart\") + -ga written?","o":["Yurakga","Yurakka","Yuragga","Yuraga"],"a":1,"e":"After k — -ka."},
+  {"q":"Which part of the sentence is «Toshkentga» in «Toshkentga bordik» (\"We went to Tashkent\")?","o":["Object","Adverbial of place","Adverbial of time","Subject"],"a":1,"e":"Qayerga? (\"Where to?\")"},
+  {"q":"Which part of the sentence is «do‘stimga» in «Do‘stimga xat yozdim» (\"I wrote a letter to my friend\")?","o":["Adverbial of place","Object","Attribute","Subject"],"a":1,"e":"Kimga? (\"To whom?\")"}
+ ],
+ "21": [
+  {"q":"What is the ending of the locative case?","o":["-ga","-da","-dan","-ni"],"a":1,"e":"Qayerda? qachon? (\"Where? when?\")"},
+  {"q":"Which part of the sentence is «kuzda» in «Kuzda keldi» (\"He came in autumn\")?","o":["Adverbial of place","Adverbial of time","Object","Subject"],"a":1,"e":"Added to a noun of time."},
+  {"q":"Which part of the sentence is «sizda» in «Kitob sizdami?» (\"Do you have the book?\")?","o":["Adverbial","Object","Subject","Predicate"],"a":1,"e":"Kimda? (\"On whom?\")"}
+ ],
+ "22": [
+  {"q":"What kind of adverbial is «quvonchdan» in «Quvonchdan yig‘ladi» (\"He wept for joy\")?","o":["Of place","Of cause","Of time","Of purpose"],"a":1,"e":"Nima sababdan? (\"For what reason?\")"},
+  {"q":"What meaning does the ablative case have in «Temirdan qattiq» (\"harder than iron\")?","o":["Place","Comparison","Time","Cause"],"a":1,"e":"Also shamoldan tez (\"faster than the wind\")."},
+  {"q":"What is the ending of the ablative case?","o":["-da","-dan","-ga","-ning"],"a":1,"e":"Qayerdan? kimdan? (\"Where from? from whom?\")"}
+ ],
+ "23": [
+  {"q":"What is a copula?","o":["A conjunction","A means that makes a nominal predicate agree with the subject","A postposition","A case"],"a":1,"e":"-man, -dir, bo‘lmoq, edi."},
+  {"q":"What is the copula in «U shifokordir» (\"He is a doctor\")?","o":["U","-dir","Shifokor","Nothing"],"a":1,"e":"Third person."},
+  {"q":"Which word acts as a copula?","o":["Bilan","Hisoblanmoq","Chunki","Faqat"],"a":1,"e":"Also bo‘lmoq, sanalmoq."}
+ ],
+ "24": [
+  {"q":"Can function words be a part of the sentence?","o":["Yes","No","Sometimes","Only the postposition"],"a":1,"e":"They have no naming meaning."},
+  {"q":"Which of these is a function part of speech?","o":["Adverb","Particle","Pronoun","Numeral"],"a":1,"e":"Postposition, conjunction, particle."},
+  {"q":"Which words belong to a separate group?","o":["Noun, adjective","Interjections, imitative words, modal words","Postposition, particle","Verb, adverb"],"a":1,"e":"Separate word groups."}
+ ],
+ "25": [
+  {"q":"Which of these is a pure postposition?","o":["Ust","Bilan","Old","Keyin"],"a":1,"e":"It has completely lost its naming meaning."},
+  {"q":"What kind of word is «ust» in «Stol ustida» (\"on the table\")?","o":["A pure postposition","A functional postposition","A noun","An adverb"],"a":1,"e":"It comes from a noun."},
+  {"q":"From which part of speech is the functional postposition «bo‘ylab» (\"along\") formed?","o":["A noun","A verb","An adverb","An adjective"],"a":1,"e":"Also qarab, ko‘ra, deb."}
+ ],
+ "26": [
+  {"q":"What meaning does the postposition «haqida» have?","o":["Cause","Topic","Direction","Limit"],"a":1,"e":"Also to‘g‘risida."},
+  {"q":"With which postposition is the suffix -dek synonymous?","o":["Uchun","Kabi","Bilan","Tomon"],"a":1,"e":"Tog‘dek — tog‘ kabi."},
+  {"q":"Which postposition is used with a word in the ablative case?","o":["Bilan","Keyin","Ko‘ra","Uchun"],"a":1,"e":"Darsdan keyin (\"after the lesson\")."}
+ ],
+ "27": [
+  {"q":"Into which types are coordinating conjunctions divided?","o":["Causal, conditional","Copulative, adversative, disjunctive, negative","Pure, functional","Single, repeated"],"a":1,"e":"Subordinating ones are separate."},
+  {"q":"Which conjunction is subordinating?","o":["Va","Chunki","Ammo","Yoki"],"a":1,"e":"Chunki, ya’ni, agar."},
+  {"q":"What kind of word is «ham» in «O‘lsa ham nomi o‘chmaydi» (\"Even if he dies, his name will not fade\")?","o":["A conjunction","A particle","A postposition","A modal word"],"a":1,"e":"A functional word."}
+ ],
+ "28": [
+  {"q":"Which punctuation mark is placed before adversative conjunctions?","o":["Full stop","Comma","Dash","Colon"],"a":1,"e":"Ammo, lekin, biroq."},
+  {"q":"In which form is the predicate when na...na is a conjunction?","o":["Negative","Affirmative","Interrogative","Imperative"],"a":1,"e":"Dilbar na o‘qidi, na yozdi."},
+  {"q":"How are -u (-yu), -da written?","o":["As one word","With a hyphen","Separately","With a comma"],"a":1,"e":"Keldi-yu, ketdi-da."}
+ ],
+ "29": [
+  {"q":"What kind of conjunction is «ya’ni» (\"that is\")?","o":["Causal","Explanatory","Conditional","Adversative"],"a":1,"e":"There is always a comma before it."},
+  {"q":"Which conjunction is conditional?","o":["Chunki","Agar","Ya’ni","Lekin"],"a":1,"e":"Also agarda, basharti."},
+  {"q":"What kind of conjunction is «negaki» (\"since\")?","o":["Conditional","Causal","Explanatory","Disjunctive"],"a":1,"e":"A synonym of chunki."}
+ ],
+ "30": [
+  {"q":"When are -u (-yu), -da conjunctions?","o":["Always","If \"va\" can be put in their place","Never","At the end of the sentence"],"a":1,"e":"Otherwise — a particle."},
+  {"q":"Which of these is a particle of supposition?","o":["-mi","-dir","-ku","faqat"],"a":1,"e":"Kelgandir (\"he has probably come\")."},
+  {"q":"Which of these is a limiting particle?","o":["Hatto","Faqat","Go‘yo","Sira"],"a":1,"e":"Also -gina, atigi."}
+ ],
+ "31": [
+  {"q":"How is the particle -mi written?","o":["With a hyphen","As one word","Separately","In quotation marks"],"a":1,"e":"Keldingizmi?"},
+  {"q":"How is the particle -oq (-yoq) written?","o":["With a hyphen","As one word","Separately","With a comma"],"a":1,"e":"Ertalaboq."},
+  {"q":"Of which suffix is the particle of supposition -dir a homonym?","o":["-dan","The third-person predicative suffix -dir","-da","-ni"],"a":1,"e":"The particle of supposition is unstressed."}
+ ],
+ "32": [
+  {"q":"Which of these is an imperative interjection?","o":["Oh","Tss","Voy","Uf"],"a":1,"e":"Hey, hoy, chu, kisht."},
+  {"q":"Which mark is usually placed after an interjection?","o":["Full stop","Comma","Dash","Bracket"],"a":1,"e":"Oh, qanday go‘zal!"},
+  {"q":"Is a comma placed after «ey» in «Ey qotil» (\"Hey murderer\")?","o":["Yes","No","Sometimes","Only in poetry"],"a":1,"e":"The interjection stands before a vocative."}
+ ],
+ "33": [
+  {"q":"What kind of imitative word is «lip-lip»?","o":["Imitation of sound","Imitation of state","Interjection","Modal word"],"a":1,"e":"The state of a lamp (flickering)."},
+  {"q":"How are repeated imitative words written?","o":["As one word","With a hyphen","Separately","With a comma"],"a":1,"e":"Gumbur-gumbur."},
+  {"q":"Which animal's voice does «g‘a-g‘a» imitate?","o":["A dog's","A duck's","A cat's","A sheep's"],"a":1,"e":"Imitation of sound."}
+ ],
+ "34": [
+  {"q":"What meaning does the modal word «shekilli» (\"it seems\") have?","o":["Certainty","Supposition","Regret","Conclusion"],"a":1,"e":"Also ehtimol, aftidan."},
+  {"q":"How are modal words set off in a sentence?","o":["By brackets","By a comma","By a dash","They are not set off"],"a":1,"e":"As a parenthetical word."},
+  {"q":"Which modal word has the meaning of conclusion?","o":["Albatta","Xullas","Attang","Masalan"],"a":1,"e":"Also demak, umuman."}
+ ],
+ "35": [
+  {"q":"What are key units?","o":["Punctuation marks","Words and sentences that ensure the unity of meaning of a text","Headings","Figures"],"a":1,"e":"The basis for reproduction."},
+  {"q":"At which stage of retelling is the plan made?","o":["The first","The third","The second","The fourth"],"a":1,"e":"Reading → key units → plan → telling."},
+  {"q":"Whose words are \"Words should be bought by the tonne and sold by the gram\"?","o":["Oybek's","Abdulla Qahhor's","Cho‘lpon's","Navoi's"],"a":1,"e":"Speak briefly."}
+ ],
+ "36": [
+  {"q":"What is a reference (tavsifnoma)?","o":["A letter of request","A document officially assessing a person's activity","A document confirming a fact","A document of trust"],"a":1,"e":"It is issued by the head."},
+  {"q":"Why is a certificate (ma’lumotnoma) written?","o":["To make a request","To confirm a fact","To congratulate","To invite"],"a":1,"e":"Place of residence, of study."},
+  {"q":"What is a power of attorney (ishonchnoma)?","o":["A congratulation","A document giving another person the right to do something on one's behalf","An application","A description"],"a":1,"e":"For collecting wages, a parcel."}
+ ],
+ "37": [
+  {"q":"What is the word the possessor is linked to called?","o":["The possessor","The possessed","The copula","The postposition"],"a":1,"e":"From the glossary."},
+  {"q":"What do modal words express?","o":["Sound","The speaker's attitude","Action","Quantity"],"a":1,"e":"Certainty, supposition, regret."},
+  {"q":"What is the changing of nominals for possession and case called?","o":["Conjugation","Declension","Word formation","Comparison"],"a":1,"e":"Declension."}
+ ]
+}}

@@ -5771,7 +5771,10 @@
    ]
   },
   "ona-tili-7": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
