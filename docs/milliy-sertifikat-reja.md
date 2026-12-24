@@ -1,5 +1,7 @@
 # Milliy sertifikat: test tuzilmasi va mavzular
 
+Variantlar soni (2026-12-25): matematika 26, fizika 24, kimyo 24, biologiya 23, tarix 23, ona tili 23. Oxirgi 10 tasi `late-*.mjs` qoliplaridan (`blueprint.mjs` `LATE`). Quyidagi jadvallarda qo‘shimcha qoliplar (`more-science.mjs`, `more-tarix.mjs`, `more-ona-tili.mjs`, `more-ona-tili-matn.mjs`) mavzulari to‘liq ko‘rsatilmagan.
+
 ## Matematika (tayyor)
 
 Manba: rasmiy spetsifikatsiya https://uzbmb.uz/upload/file/pdf/mtt/Matematika.pdf va rasmiy namunaviy test https://uzbmb.uz/upload/file/pdf/milliytest/matem.pdf (2026-12-24 da ko‘rilgan). 45 topshiriq, 150 daqiqa, jami 100 xom ball. Yakuniy ball Rasch modeli bilan hisoblanadi; yangiroq spetsifikatsiyada topshiriq ballari ko‘rsatilmagan, shuning uchun ballar taxminiy yo‘l-yo‘riq.
@@ -262,7 +264,7 @@ Manba: rasmiy spetsifikatsiya https://uzbmb.uz/upload/file/pdf/mtt/Matematika.pd
 
 ## Ona tili va adabiyot (tayyor)
 
-3 variant, 45 topshiriq, 180 daqiqa. Tuzilma agentlikning 2026-yil noyabrdagi namunaviy testidan: 1–12 til, 13–17 asarlar, 18–22 ilmiy-ommabop matn, 23–27 badiiy matn, 28–32 g‘azal, 33–35 moslashtirish, 36–39 bitta javobli, 40–44 a/b, 45 esse. Esse talablari agentlik mezonidan (12 mezon, 24 ball). Yopiq va ochiq topshiriq ballari taxminiy (rasmiy ball topilmadi); esse avtomatik baholanmaydi.
+23 variant, 45 topshiriq, 180 daqiqa. Tuzilma agentlikning 2026-yil noyabrdagi namunaviy testidan: 1–12 til, 13–17 asarlar, 18–22 ilmiy-ommabop matn, 23–27 badiiy matn, 28–32 g‘azal, 33–35 moslashtirish, 36–39 bitta javobli, 40–44 a/b, 45 esse. Esse talablari agentlik mezonidan (12 mezon, 24 ball). Yopiq va ochiq topshiriq ballari taxminiy (rasmiy ball topilmadi); esse avtomatik baholanmaydi.
 
 1-variant qo‘lda yozilgan (`scripts/cert/papers/ona-tili-1.mjs`), 2–3-variantlar qoliplardan (36–39 ham a/b).
 
