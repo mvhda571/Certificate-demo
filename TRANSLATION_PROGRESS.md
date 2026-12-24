@@ -10,7 +10,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | adabiyot-11 | tayyor | tayyor |
 | adabiyot-5 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
 | adabiyot-6 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
-| adabiyot-7 | 0/30 mavzu, test 0, karta 0, imtihon 0/2 | 0/30 mavzu, test 0, karta 0, imtihon 0/2 |
+| adabiyot-7 | tayyor | tayyor |
 | adabiyot-8 | tayyor | tayyor |
 | adabiyot-9 | tayyor | tayyor |
 | algebra-10 | tayyor | tayyor |
@@ -86,3 +86,5 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **biologiya-7**, 22-mavzu testi («Qaysi urug‘ eng sekin nafas oladi?»): variantlar orasida urug‘ bo‘lmaganlar bor («Yosh barg», «O‘sayotgan ildiz»). Javob to‘g‘ri, lekin savol «qaysi biri» deb so‘ralgani ma’qul.
 - **adabiyot-10**, 3-mavzu (va imtihon/karta): Turk xoqonligi «545-yilda tashkil topgan» deyilgan; ko'p manbalarda 551–552-yil. 6-mavzu: «Muhokamat ul-lug'atayn» 1498-yil deyilgan; ko'p manbalarda 1499-yil. Darslik bilan solishtirish kerak.
 - **adabiyot-9**, 15-mavzu: Shekspirning o'g'li «Hamlet» deb yozilgan; tarixiy ismi — Hamnet (egizagi Judit).
+- adabiyot-7, 27-mavzu kartasi: “Abdulla Qahhor qanday ustoz?” — javobi “Oz so‘zda ko‘p ma’no…”, ehtimol “usta” bo‘lishi kerak. Tarjimada “mahoratli usta” ma’nosi berildi, asl matnga tegilmadi.
+- adabiyot-7, oraliq imtihon 1-mavzu: to‘g‘ri variant «Bo‘l!», konspekt va izohda esa «Yaral!» («Kun!»). Tarjimada variant o‘zicha qoldirildi.
