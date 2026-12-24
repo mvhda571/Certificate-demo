@@ -5,6 +5,7 @@ import katex from 'katex';
 import { build, buildVariants, questionKey, slotsOf, SUBJECTS, templatesFor, verify } from '../scripts/cert/blueprint.mjs';
 import { AB, BOOK, EV } from '../scripts/cert/tarix.mjs';
 import { MORE_AB, PEOPLE } from '../scripts/cert/more-tarix.mjs';
+import { LATE_AB, LATE_MATCH, LATE_PEOPLE } from '../scripts/cert/late-tarix.mjs';
 import { BOOKS, HERO } from '../scripts/cert/ona-tili.mjs';
 import { AB2, BOOKS2, HERO2, VERSE41 } from '../scripts/cert/more-ona-tili.mjs';
 import { VERSES } from '../scripts/cert/more-ona-tili-matn.mjs';
@@ -105,8 +106,11 @@ test('history dates and works, and literature pairs, are found in the lessons', 
   for (const row of [...AB2[42], ...AB2[44]]) for (const answers of [row[2], row[4]]) assert.ok(answers.some((a) => literature.some((l) => l.includes(norm(a)))), answers[0]);
   // Yangi ochiq savollar: har ikki javob va savoldagi yil konspektda bitta mavzu ichida uchrashi shart.
   const topics = read(/^(tarix|ozbekiston|jahon)-/); const lost = [];
-  for (const [n, rows] of Object.entries(MORE_AB)) for (const row of rows) for (const [ask, answers] of [[row[1], row[2]], [row[3], row[4]]]) { const years = [...`${row[0]} ${ask}`.matchAll(/\d{3,4}/g)].map((x) => x[0]); if (!topics.some((t) => answers.some((a) => t.includes(norm(a))) && (!years.length || years.some((y) => t.includes(y))))) lost.push(`${n}: ${row[0]} → ${answers[0]}`); }
-  for (const [name, text] of Object.values(PEOPLE).flat()) { const years = [...text.matchAll(/\d{3,4}/g)].map((x) => x[0]); if (!topics.some((t) => t.includes(norm(name)) && years.every((y) => t.includes(y)))) lost.push(`${name}: ${text}`); }
+  for (const [n, rows] of [...Object.entries(MORE_AB), ...Object.entries(LATE_AB)]) for (const row of rows) for (const [ask, answers] of [[row[1], row[2]], [row[3], row[4]]]) { const years = [...`${row[0]} ${ask}`.matchAll(/\d{3,4}/g)].map((x) => x[0]); if (!topics.some((t) => answers.some((a) => t.includes(norm(a))) && (!years.length || years.some((y) => t.includes(y))))) lost.push(`${n}: ${row[0]} → ${answers[0]}`); }
+  for (const [name, text] of [...Object.values(PEOPLE), ...Object.values(LATE_PEOPLE)].flat()) { const years = [...text.matchAll(/\d{3,4}/g)].map((x) => x[0]); if (!topics.some((t) => t.includes(norm(name)) && years.every((y) => t.includes(y)))) lost.push(`${name}: ${text}`); }
+  // Moslashtirish jadvallari: juftlikning ikki tomoni bitta mavzuda uchrashi shart.
+  const key = (x) => norm(x).replace(/[«»]|\(.*?\)/g, '').split(/[ -]+/).filter((w) => w.length > 2).map((w) => w.slice(0, 5));
+  for (const [, , , rows] of LATE_MATCH) for (const [a, b] of rows) if (!topics.some((t) => key(a).filter((w) => t.includes(w)).length >= Math.min(2, key(a).length) && key(b).every((w) => t.includes(w)))) lost.push(`${a} — ${b}`);
   assert.deepEqual(lost, []);
   for (const row of Object.values(AB).flat()) for (const answers of [row[3], row[5]]) assert.ok(answers.some((a) => lines.some((l) => l.includes(norm(a)))), answers[0]);
 });
