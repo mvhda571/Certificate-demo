@@ -12,6 +12,7 @@ import { paper as math20250524s1 } from './papers/math-2025-05-24-1.mjs';
 import { paper as math20250524s2 } from './papers/math-2025-05-24-2.mjs';
 import { paper as math20250525s1 } from './papers/math-2025-05-25-1.mjs';
 import { tarix as moreTarix } from './more-tarix.mjs';
+import { onaTili as moreOnaTili } from './more-ona-tili.mjs';
 import * as science from './more-science.mjs';
 import { paper as tarix1 } from './papers/tarix-1.mjs';
 import { paper as onaTili1 } from './papers/ona-tili-1.mjs';
@@ -24,6 +25,13 @@ export const PAPERS = { matematika: [math20250223, math20250223v2, math20250524s
 const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
 // more: qo'shimcha qoliplar {o'rin: [qolip, ...]}
 const withMore = (base, more) => Object.fromEntries(Object.entries(base).map(([n, list]) => [n, [...list, ...(more[n] || [])]]));
+// Yangi qoliplar 1–3-variantlarni o'zgartirmaydi: v ≤ 3 da eski qolip, keyingi variantlarda yangilari navbat bilan ((v + o'rin) % uzunlik o'rniga qo'yiladi).
+const withMoreAfter3 = (base, more) => Object.fromEntries(Object.entries(base).map(([n, list]) => {
+  const extra = more[n] || []; if (!extra.length) return [n, list];
+  const size = Math.max(13, 3 + extra.length); const out = [];
+  for (let v = 1; v <= size; v += 1) out[(v + Number(n)) % size] = v <= 3 ? list[(v + Number(n)) % list.length] : extra[(v - 4) % extra.length];
+  return [n, out];
+}));
 const templatesOf = (...modules) => Object.fromEntries(modules.flatMap(Object.entries).filter(([k]) => /^s\d+$/.test(k)).map(([k, v]) => [Number(k.slice(1)), v]));
 const EASY = new Set([1, 5, 6, 10, 12, 16, 18, 20, 24, 25]);
 // Matematika ballari rasmiy; qolganlarida topshiriq ballari e'lon qilinmagan, shuning uchun jami 100 ga keltirilgan taxminiy ball.
@@ -46,7 +54,7 @@ export const SUBJECTS = {
   kimyo: { prefix: 'KIM', variants: 14, templates: withMore(templatesOf(kimyo), science.kimyo), weights: scienceWeights, section: ranges([[13, K.gen], [19, K.inorg], [29, K.org], [32, K.an], [35, K.match], [37, K.gen], [38, K.inorg], [40, K.org], [43, 'Yozma ish']]) },
   biologiya: { prefix: 'BIO', variants: 13, templates: withMore(templatesOf(biologiya), science.biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
   tarix: { prefix: 'TAR', variants: 13, templates: withMore(templatesOf(tarix), moreTarix), weights: historyWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
-  'ona-tili': { prefix: 'ONA', variants: 3, templates: templatesOf(onaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
+  'ona-tili': { prefix: 'ONA', variants: 3, templates: withMoreAfter3(templatesOf(onaTili), moreOnaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
 };
 export const slotsOf = (subject) => Object.keys(SUBJECTS[subject].templates).map(Number).sort((a, b) => a - b);
 
