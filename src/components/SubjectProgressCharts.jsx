@@ -14,6 +14,7 @@ const subjects = [
   { id: 'tarix', title: 'Tarix', color: '#f97316', total: historyTotal },
   { id: 'fizika', title: 'Fizika', color: '#0ea5e9', total: konspektTotal('fizika') },
   { id: 'biologiya', title: 'Biologiya', color: '#10b981', total: konspektTotal('biologiya') },
+  { id: 'kimyo', title: 'Kimyo', color: '#14b8a6', total: konspektTotal('kimyo') },
 ]
 
 function SubjectPieChart({ title, color, completed, total }) {

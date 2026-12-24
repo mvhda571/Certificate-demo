@@ -86,7 +86,7 @@ const KONSPEKT = [
 ];
 
 const MATH_COURSE = /^(matematika|algebra|geometriya)-/;
-export const courseSubject = (course) => (MATH_COURSE.test(course) ? 'math' : course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : course.startsWith('biologiya') ? 'biologiya' : 'tarix');
+export const courseSubject = (course) => (MATH_COURSE.test(course) ? 'math' : course.startsWith('ona-tili') ? 'ona-tili' : course.startsWith('adabiyot') ? 'adabiyot' : course.startsWith('fizika') ? 'fizika' : course.startsWith('biologiya') ? 'biologiya' : course.startsWith('kimyo') ? 'kimyo' : 'tarix');
 
 const valid = (q) => q.question.trim() && q.options.length >= 2 && q.options.length <= 6
   && q.options.every((option) => String(option).trim()) && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
