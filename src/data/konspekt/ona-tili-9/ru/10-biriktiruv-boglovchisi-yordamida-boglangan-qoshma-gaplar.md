@@ -15,7 +15,7 @@ slug: 10-biriktiruv-boglovchisi-yordamida-boglangan-qoshma-gaplar
 ## Правило
 Соединительный союз (va, hamda) связывает части сложного предложения, находящиеся в отношениях **времени** и **причины-следствия**.
 
-- При отношении причины-следствия перед второй частью можно поставить слово **natijada** («в результате»): Anor so‘zlar va Zaynab qalbi tol bargiday dir-dir qaltirar. (Хамид Олимджан) → Anor so‘zlar, (va) natijada Zaynab qalbi tol bargiday dir-dir qaltirar.
+- При отношении причины-следствия перед второй частью можно поставить слово **natijada** («в результате»): Anor so‘zlar va Zaynab qalbi tol bargiday dir-dir qaltirar. (Хамид Алимджан) → Anor so‘zlar, (va) natijada Zaynab qalbi tol bargiday dir-dir qaltirar.
 
 ## Запомните
 - Иногда частицы **-u (-yu), -da** тоже выполняют роль соединительных союзов: Qo‘ng‘iroq chalindi-yu, bolalar sinfga kirishdi. («Прозвенел звонок, и дети вошли в класс».)
