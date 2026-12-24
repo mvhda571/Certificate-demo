@@ -9,6 +9,7 @@ import { RealtimeProvider } from '@neon/realtime-react'
 import { realtimeClient } from './realtime/client'
 import { registerSW } from 'virtual:pwa-register'
 import { startCloudSync } from './utils/cloudState'
+import { reportError, startMonitoring } from './utils/monitoring'
 import './store/useTestStore'
 import './store/useMistakesStore'
 import './store/academyStore'
@@ -45,8 +46,15 @@ const telegramLogin = tgWebAppData
   : Promise.resolve()
 
 startCloudSync()
+startMonitoring()
 
-telegramLogin.finally(() => createRoot(document.getElementById('root')).render(
+// React render xatolari ham monitoringga tushadi (konsolga yozish saqlanadi).
+const rootOptions = {
+  onUncaughtError: (error) => { console.error(error); reportError(error, 'react') },
+  onCaughtError: (error) => { console.error(error); reportError(error, 'react-boundary') },
+}
+
+telegramLogin.finally(() => createRoot(document.getElementById('root'), rootOptions).render(
   <StrictMode>
     <I18nextProvider i18n={i18n}>
       {realtimeClient

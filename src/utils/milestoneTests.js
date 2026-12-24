@@ -17,14 +17,16 @@ export function generateMilestoneQuestions(lessons, total) {
     const lesson = validLessons[index % validLessons.length]
     const answers = lessonAnswers(lesson).filter(Boolean)
     const correct = answers[Math.floor(Math.random() * answers.length)]
-    const candidates = shuffle([...new Set(answerPool.filter(answer => answer !== correct))])
+    // Chalg'ituvchilar faqat boshqa mavzulardan: shu mavzuning boshqa faktlari ham to'g'ri javob bo'lib qolardi.
+    const own = new Set(answers)
+    const candidates = shuffle([...new Set(answerPool.filter(answer => !own.has(answer)))])
     const distractors = candidates.length ? Array.from({ length: Math.min(3, candidates.length) }, (_, offset) => candidates[offset % candidates.length]) : []
     while (distractors.length < 3) distractors.push(`Bu “${lesson.title}” mavzusiga tegishli bo‘lmagan xulosa ${distractors.length + 1}`)
     const options = shuffle([correct, ...distractors])
     return {
       id: `milestone-${index + 1}`,
       topic: lesson.title,
-      text: `${lesson.title} mavzusi bo‘yicha to‘g‘ri qoida yoki xulosani belgilang.`,
+      text: `Qaysi ma’lumot «${lesson.title}» mavzusiga tegishli?`,
       options,
       answer: options.indexOf(correct),
       explanation: correct,

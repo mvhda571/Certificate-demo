@@ -1,6 +1,6 @@
 import { randomBytes } from 'node:crypto';
 import { InlineKeyboard } from 'grammy';
-import { awardXp, DailyXpLimitError } from '../platform/leaderboard.mjs';
+import { awardXp, DailyXpLimitError, XP_PER_CORRECT } from '../platform/leaderboard.mjs';
 import { tashkentDay } from '../tutor/quota.mjs';
 import { dailyQuestions, drillQuestions, questionById, pickQuestions, SUBJECTS, topicTitle, weakTopics } from './questions.mjs';
 import { advanceSession, getSession, setSession } from './store.mjs';
@@ -70,8 +70,8 @@ async function finishQuiz(ctx, data) {
     }
   }
   if (data.mode === 'daily' && ctx.account) {
-    // Kunlik test: har to'g'ri javob 20 XP, kuniga bir marta (event_id), saytdagi XP limitlari bilan bir xil yo'l.
-    const xp = data.correct * 20;
+    // Kunlik test: har to'g'ri javob XP_PER_CORRECT (saytdagi bilan bir xil), kuniga bir marta (event_id).
+    const xp = data.correct * XP_PER_CORRECT;
     let result = xp > 0
       ? await awardXp(ctx.sql, ctx.account.id, {
         eventId: `tg-daily:${tashkentDay()}`, type: 'test', xp, subjectId: 'telegram', lessonTitle: `Telegram kunlik test · ${percent}%`,

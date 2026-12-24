@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
+import { getEventsReport } from './events.mjs';
 import { findSessionUser } from './session.mjs';
-import { getAccountQuotas, quotaStorageMode } from '../tutor/quota.mjs';
+import { getAccountQuotas } from '../tutor/quota.mjs';
 import { accessState, trialDays } from './access.mjs';
 import { notifyAdminsFeedback, notifyFeedbackReply } from '../telegram/notify.mjs';
 
@@ -152,7 +153,7 @@ async function getOverview(sql) {
       count(*) FILTER (WHERE premium_until IS NOT NULL)::int AS paid
     FROM app_users u WHERE role = 'student'
   `;
-  return json(200, { overview, recentActivity, subjects, sources, funnel, quotaStorage: quotaStorageMode() });
+  return json(200, { overview, recentActivity, subjects, sources, funnel });
 }
 
 async function getAnalytics(request, sql) {
@@ -324,7 +325,6 @@ async function getUsers(request, sql) {
     total: count.total,
     limit,
     offset,
-    quotaStorage: quotaStorageMode(),
   });
 }
 
@@ -431,6 +431,7 @@ export async function handleAdminRequest(request, sql) {
   const allowed = {
     '/api/admin/overview': ['GET'],
     '/api/admin/analytics': ['GET'],
+    '/api/admin/events': ['GET'],
     '/api/admin/users': ['GET'],
     '/api/admin/users/access': ['PATCH'],
     '/api/admin/users/delete': ['DELETE'],
@@ -446,6 +447,7 @@ export async function handleAdminRequest(request, sql) {
 
   if (path === '/api/admin/overview') return getOverview(sql);
   if (path === '/api/admin/analytics') return getAnalytics(request, sql);
+  if (path === '/api/admin/events') return json(200, await getEventsReport(sql));
   if (path === '/api/admin/users') return getUsers(request, sql);
   if (path === '/api/admin/users/access') return grantAccess(request, sql);
   if (path === '/api/admin/users/delete') return deleteUser(request, sql, user);

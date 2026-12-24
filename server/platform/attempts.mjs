@@ -10,7 +10,7 @@ const gatedCourses = new Set(rewardCatalog.gated || []);
 export const isGatedCourse = (subjectId) => gatedCourses.has(subjectId);
 
 let tableReady = null;
-function ensureTable(sql) {
+export function ensureTable(sql) {
   tableReady ??= (async () => {
     await sql`
       CREATE TABLE IF NOT EXISTS app_test_attempts (
@@ -32,6 +32,8 @@ function ensureTable(sql) {
     `;
     await sql`CREATE INDEX IF NOT EXISTS app_test_attempts_user_created_idx ON app_test_attempts (user_id, created_at DESC)`;
     await sql`CREATE INDEX IF NOT EXISTS app_test_attempts_topic_idx ON app_test_attempts (user_id, test_id, topic_id)`;
+    // 'server' — server baholagan urinish (test sessiyasi); 'client' — eski, brauzer yuborgan tarix (gating va XP'ga hisoblanmaydi).
+    await sql`ALTER TABLE app_test_attempts ADD COLUMN IF NOT EXISTS source text NOT NULL DEFAULT 'client'`;
   })().catch((error) => { tableReady = null; throw error; });
   return tableReady;
 }
@@ -62,9 +64,9 @@ export function parseAttemptBody(body) {
 export async function insertAttempt(sql, userId, attempt) {
   await ensureTable(sql);
   await sql`
-    INSERT INTO app_test_attempts (user_id, client_id, test_id, kind, topic_id, title, score, total, percent, answers, mistakes, created_at)
+    INSERT INTO app_test_attempts (user_id, client_id, test_id, kind, topic_id, title, score, total, percent, answers, mistakes, source, created_at)
     VALUES (${userId}, ${attempt.clientId}, ${attempt.testId}, ${attempt.kind}, ${attempt.topicId}, ${attempt.title},
-      ${attempt.score}, ${attempt.total}, ${attempt.percent}, ${attempt.answersText}::jsonb, ${attempt.mistakesText}::jsonb,
+      ${attempt.score}, ${attempt.total}, ${attempt.percent}, ${attempt.answersText}::jsonb, ${attempt.mistakesText}::jsonb, ${attempt.source === 'server' ? 'server' : 'client'},
       COALESCE(${attempt.createdAt}::timestamptz, now()))
     ON CONFLICT (user_id, client_id) DO NOTHING
   `;
@@ -91,7 +93,7 @@ export async function bestTopicPercent(sql, userId, testId, topicId) {
   await ensureTable(sql);
   const [row] = await sql`
     SELECT COALESCE(max(percent), 0)::int AS best FROM app_test_attempts
-    WHERE user_id = ${userId} AND test_id = ${testId} AND topic_id = ${String(topicId)} AND kind = 'topic'
+    WHERE user_id = ${userId} AND test_id = ${testId} AND topic_id = ${String(topicId)} AND kind = 'topic' AND source = 'server'
   `;
   return row?.best || 0;
 }

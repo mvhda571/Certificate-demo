@@ -1,4 +1,5 @@
 import { findRelevantNotes } from './knowledge.mjs';
+import { MOCK_FORMATS } from '../content/examFormats.mjs';
 import {
   IELTS_SPEAKING_PROMPT,
   INSTRUCTION_HIERARCHY,
@@ -6,6 +7,7 @@ import {
   TUTOR_SYSTEM_PROMPT,
   WEB_SEARCH_ON,
   WEB_SEARCH_UNAVAILABLE,
+  verifiedExamFacts,
   WEB_SEARCH_WITH_IMAGES,
 } from './prompt.mjs';
 import { createRateLimiter, groqBaseUrl, isSameOrigin, jsonResponse, retryAfterSeconds } from './http.mjs';
@@ -450,6 +452,7 @@ export async function handleTutorRequest(request, internal = {}) {
     : [
       TUTOR_SYSTEM_PROMPT,
       INSTRUCTION_HIERARCHY,
+      verifiedExamFacts(MOCK_FORMATS),
       `Selected subject: ${subject}.`,
       ...(attempt.search === 'browser' || attempt.search === 'compound' ? [WEB_SEARCH_ON] : []),
       ...(attempt.search === 'unavailable' ? [attempt.vision ? WEB_SEARCH_WITH_IMAGES : WEB_SEARCH_UNAVAILABLE] : []),

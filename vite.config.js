@@ -47,9 +47,10 @@ const apiRoutes = {
   '/api/fizlab/attempts': { handle: handleFizLabRequest, methods: ['GET', 'POST'] },
   '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/curriculum': { handle: handleContentRequest, methods: ['GET'] },
-  '/api/content/exam': { handle: handleContentRequest, methods: ['GET'] },
   '/api/tests/mock': { handle: handleContentRequest, methods: ['GET'] },
-  '/api/tests/mock/submit': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/tests/start': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/tests/submit': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/admin/questions': { handle: handleContentRequest, methods: ['GET', 'PATCH'] },
   '/api/reports': { handle: handleContentRequest, methods: ['POST'] },
   '/api/subject-requests': { handle: handleContentRequest, methods: ['POST'] },
   '/api/me/payments': { handle: handleContentRequest, methods: ['GET'] },
@@ -208,6 +209,8 @@ export default defineConfig(({ mode }) => {
     ],
     define: {
       'import.meta.env.VITE_NEON_REALTIME_URL': JSON.stringify(env.VITE_NEON_REALTIME_URL || env.NEON_REALTIME_URL || ''),
+      // Xato monitoringida qaysi deploy ekanini ko'rish uchun (Netlify build'da COMMIT_REF beriladi).
+      'import.meta.env.VITE_RELEASE': JSON.stringify((process.env.COMMIT_REF || '').slice(0, 7)),
     },
     server: {
       headers: {

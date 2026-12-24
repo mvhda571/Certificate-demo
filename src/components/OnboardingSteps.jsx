@@ -211,11 +211,14 @@ export function OnboardingSteps({ name, onComplete }) {
   const focusHeading = useRef(false)
 
   const noteMissing = reason === 'other' && !reasonNote.trim()
+  // CEFR (B1–C1) faqat chet tili uchun: fan darajalari (A+–C) bilan aralashtirilmaydi.
+  const wantsLanguage = subjects.includes('ingliz-tili')
+  const languageLevel = LANGUAGE_LEVELS.some(item => item.id === level)
   const canContinue = [
     Boolean(learnerStage),
     subjects.length > 0,
     Boolean(reason) && !noteMissing,
-    Boolean(level),
+    Boolean(level) && (!languageLevel || wantsLanguage),
     goals.length > 0 && Boolean(source),
     !saving,
   ][step]
@@ -304,10 +307,10 @@ export function OnboardingSteps({ name, onComplete }) {
               <p className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-400">{t('auth.onboarding.subjectLevelsTitle')}</p>
               <OptionGroup label={t('auth.onboarding.subjectLevelsTitle')} options={SUBJECT_LEVELS} value={levelKind === 'subject' ? level : ''} onChange={setLevel} onConfirm={next} renderOption={(option, selected) => <LevelOption option={option} selected={selected} kind="subject"/>}/>
             </div>
-            <div>
+            {wantsLanguage && <div>
               <p className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-400"><FiGlobe aria-hidden="true"/>{t('auth.languageLevels')}</p>
               <OptionGroup label={t('auth.languageLevels')} options={LANGUAGE_LEVELS} columns="sm:grid-cols-3" value={levelKind === 'language' ? level : ''} onChange={setLevel} onConfirm={next} renderOption={(option, selected) => <LevelOption option={option} selected={selected} kind="language"/>}/>
-            </div>
+            </div>}
           </div>}
 
           {step === 4 && <div className="mt-6 space-y-6">

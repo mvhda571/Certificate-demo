@@ -13,7 +13,9 @@ import { compressAvatar, getAccess, premiumErrorText } from '../utils/premium'
 const STAGES = ['grade9', 'grade10', 'grade11', 'graduate', 'student', 'adult']
 const SUBJECTS = ['ona-tili-adabiyot', 'matematika', 'tarix', 'ingliz-tili', 'fizika', 'kimyo', 'biologiya', 'boshqa']
 const REASONS = [['university', 'reasonUniversity'], ['bonus', 'reasonBonus'], ['check', 'reasonCheck'], ['career', 'reasonCareer'], ['other', 'reasonOther']]
-const GRADES = ['A+', 'A', 'B+', 'B', 'C+', 'C', 'B1', 'B2', 'C1']
+// Ikki alohida shkala: Milliy sertifikat fan darajalari va chet tili CEFR darajalari.
+const SUBJECT_GRADES = ['A+', 'A', 'B+', 'B', 'C+', 'C']
+const LANGUAGE_GRADES = ['B1', 'B2', 'C1']
 const GOALS = [['konspekt', 'Konspekt o‘qish'], ['tests', 'Test ishlash'], ['mock', 'Imtihon simulyatsiyasi'], ['tutor', 'AI Tutor'], ['flashcards', 'Flashcardlar'], ['mistakes', 'Xatolar ustida ishlash']]
 
 const ERRORS = {
@@ -199,7 +201,7 @@ function GoalsSection({ profile }) {
     </div>
     <div><p className="mb-2 text-sm font-semibold">Platformadan eng ko‘p nima kerak?</p><div className="grid grid-cols-2 gap-2 sm:grid-cols-3">{GOALS.map(([id, label]) => <Chip key={id} selected={form.platformGoals.includes(id)} onClick={() => toggle('platformGoals', id)}>{label}</Chip>)}</div></div>
     <div className="grid gap-4 sm:grid-cols-2">
-      <Field label="Maqsad daraja"><select value={form.targetGrade} onChange={event => setForm(current => ({ ...current, targetGrade: event.target.value }))} className="form-input">{GRADES.map(grade => <option key={grade}>{grade}</option>)}</select></Field>
+      <Field label="Maqsad daraja"><select value={form.targetGrade} onChange={event => setForm(current => ({ ...current, targetGrade: event.target.value }))} className="form-input"><optgroup label="Fanlar (Milliy sertifikat)">{SUBJECT_GRADES.map(grade => <option key={grade}>{grade}</option>)}</optgroup><optgroup label="Chet tili (CEFR)">{LANGUAGE_GRADES.map(grade => <option key={grade}>{grade}</option>)}</optgroup></select></Field>
       <Field label="Imtihon sanasi (ixtiyoriy)" hint="Bosh sahifada imtihongacha qolgan kunlar ko‘rinadi."><input type="date" value={form.examDate} onChange={event => setForm(current => ({ ...current, examDate: event.target.value }))} className="form-input"/></Field>
     </div>
     <button disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiCheck/> {saving ? 'Saqlanmoqda...' : 'Saqlash'}</button>

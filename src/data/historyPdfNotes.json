@@ -5,7 +5,11 @@
       "title": "Tarixiy manbalar",
       "summary": "Tarix — o'tmish haqidagi fan bo'lib, faqat tarixiy manbalar asosida yaratiladi. Manbalarsiz tarix — dalilsiz hikoya, xolos.",
       "facts": [
-        "Tarix (arabcha) \"o'tmish\", \"o'tgan voqealar haqida hikoya\" Moddiy manba mehnat qurollari, suyak qoldiqlari, tangalar, muhrlar, binolar Yozma manba bitiklar, qo'lyozmalar, kitoblar, arxiv hujjatlari «Avesto» O'zbekiston tarixiga oid eng qadimgi yozma manba Arxiv eski hujjatlar saqlanadigan joy"
+        "Tarix (arabcha) \"o'tmish\", \"o'tgan voqealar haqida hikoya\"",
+        "Moddiy manba mehnat qurollari, suyak qoldiqlari, tangalar, muhrlar, binolar",
+        "Yozma manba bitiklar, qo'lyozmalar, kitoblar, arxiv hujjatlari",
+        "«Avesto» O'zbekiston tarixiga oid eng qadimgi yozma manba",
+        "Arxiv eski hujjatlar saqlanadigan joy"
       ],
       "quickQuestions": [
         "Tarixiy manbalar necha turga bo'linadi va ular qaysilar?",
@@ -13,7 +17,7 @@
         "Arxeolog kim bilan, manbashunos kim bilan shug'ullanadi?"
       ],
       "teacherAdvice": {
-        "essence": "«M va Y — ikki egiz aka-uka» : M oddiy manba = M avjud ashyo (ushlab ko'rasan); Y ozma manba = Y ozilgan so'z (o'qiysan). \"Ushlab ko'rish mumkinmi yoki o'qish mumkinmi?\" — javob turni aniqlaydi.",
+        "essence": "«M va Y — ikki egiz aka-uka» : Moddiy manba = Mavjud ashyo (ushlab ko'rasan); Yozma manba = Yozilgan so'z (o'qiysan). \"Ushlab ko'rish mumkinmi yoki o'qish mumkinmi?\" — javob turni aniqlaydi.",
         "trap": "«Avesto»ni oddiy afsona deb emas, O'zbekiston tarixiga oid eng qadimgi YOZMA manba sifatida biling — uni moddiy manba deb belgilash keng tarqalgan xato!",
         "practical": "Odamlar o'tmishda narsalar yaratgan va yozib qoldirgan ⇒ bu izlar yer ostida yoki arxivlarda saqlanib qolgan ⇒ arxeolog va manbashunos olimlar ularni topib o'rganadi ⇒ tarix fani yaraladi"
       },
@@ -24,7 +28,9 @@
       "title": "Kalendarlar tarixidan",
       "summary": "Kalendar — vaqtni kun, hafta, oy va yillarga bo'lib hisoblash tizimi. Insoniyat tarixida 3 ta asosiy kalendar bosqichma-bosqich bir-birining xatosini tuzatib yaratilgan.",
       "facts": [
-        "Misr kalendari Nil toshqiniga qarab · 365 kun = 12 oy×30+5 bayram kuni · 6 soatga yanglishgan Yuliy kalendari Yuliy Sezar, mil.avv. 46-yil · har 4 yilda 366 kun, baribir har 400 yilda 3 kun xato qoladi Grigorian kalendari Rim papasi Grigoriy XIII, 1582-yil · hozir ham ishlatiladi, 10 kunlik farq bir yo'la olib tashlangan"
+        "Misr kalendari Nil toshqiniga qarab · 365 kun = 12 oy×30+5 bayram kuni · 6 soatga yanglishgan",
+        "Yuliy kalendari Yuliy Sezar, mil.avv. 46-yil · har 4 yilda 366 kun, baribir har 400 yilda 3 kun xato qoladi",
+        "Grigorian kalendari Rim papasi Grigoriy XIII, 1582-yil · hozir ham ishlatiladi, 10 kunlik farq bir yo'la olib tashlangan"
       ],
       "quickQuestions": [
         "Yuliy kalendari qachon va kim tomonidan joriy etilgan?",
@@ -43,7 +49,11 @@
       "title": "Tarixda yil hisobi",
       "summary": "Dunyoda turli xalqlar yil hisobini turlicha yuritgan — biz milodiy yil hisobidan foydalanamiz, ajdodlarimiz esa hijriy, sug'diy, xorazmiy, muchal hisoblardan ham foydalangan.",
       "facts": [
-        "Milod (arabcha) \"tug'ilish\" — Iso payg'ambar tug'ilgan yil asos Miloddan avvalgi Iso tug'ilishidan oldingi voqealar Hijriy yil hisobi Muhammad (s.a.v.)ning Makkadan Madinaga hijrati (milodiy 622-yil, 16-iyul ) Xronologiya yun. \"xronos\"(vaqt)+\"logos\"(fan) — voqealar vaqtini aniqlovchi fan Muchal 12 ta hayvon nomi bilan atalgan 12 yillik yil hisobi"
+        "Milod (arabcha) \"tug'ilish\" — Iso payg'ambar tug'ilgan yil asos",
+        "Miloddan avvalgi Iso tug'ilishidan oldingi voqealar",
+        "Hijriy yil hisobi Muhammad (s.a.v.)ning Makkadan Madinaga hijrati (milodiy 622-yil, 16-iyul)",
+        "Xronologiya yun. \"xronos\"(vaqt)+\"logos\"(fan) — voqealar vaqtini aniqlovchi fan",
+        "Muchal 12 ta hayvon nomi bilan atalgan 12 yillik yil hisobi"
       ],
       "quickQuestions": [
         "\"Miloddan avvalgi\" iborasi nimani anglatadi va sonlar nega teskari hisoblanadi?",
@@ -62,7 +72,11 @@
       "title": "Dunyo xaritasi tarixi",
       "summary": "Xarita va globus — tarix hamda geografiyani o'rganishning asosiy vositalari. Ularning yaratilishida bizning ajdodlarimiz — Beruniy va Ulug'bek — ham katta hissa qo'shgan.",
       "facts": [
-        "Eratosfen (yunon) Yer meridiani yoyini hisoblab, birinchi xaritani tuzdi, mil.avv. III asr Ptolemey (yunon) o'z davri uchun muhim xarita Abu Rayhon Beruniy mukammal globus yaratdi Mirzo Ulug'bek rasadxonasi yanada mukammal globus (keyin yo'q qilingan), XV asr, Samarqand Martin Bexaym (nemis) \"Yer olmasi\" globusi, XV asr oxiri"
+        "Eratosfen (yunon) Yer meridiani yoyini hisoblab, birinchi xaritani tuzdi, mil.avv. III asr",
+        "Ptolemey (yunon) o'z davri uchun muhim xarita",
+        "Abu Rayhon Beruniy mukammal globus yaratdi",
+        "Mirzo Ulug'bek rasadxonasi yanada mukammal globus (keyin yo'q qilingan), XV asr, Samarqand",
+        "Martin Bexaym (nemis) \"Yer olmasi\" globusi, XV asr oxiri"
       ],
       "quickQuestions": [
         "Birinchi bo'lib yer yuzining xaritasini kim va qachon tuzgan?",
@@ -81,7 +95,11 @@
       "title": "Eng qadimgi odamlar va ularning manzilgohlari",
       "summary": "Odamzod bosqichma-bosqich hozirgi qiyofasiga kelgan. Bu jarayonda O'zbekiston hududi ham muhim o'rin tutadi — jahonga mashhur Teshiktosh g'ori aynan shu yerda.",
       "facts": [
-        "«Ishbilarmon odam» Janubiy/Sharqiy Afrika — dastlabki tosh mehnat qurolini yasagan Pitekantrop / Sinantrop Yava (Indoneziya) / Xitoy — sinantrop olovdan foydalanishni bilgan Neandertal Germaniya, Teshiktosh (Surxondaryo) · mil.avv. 100–40 ming yillik Kromanyon Fransiya · mil.avv. 40–12 ming yillik · \"aql-idrokli odam\" O'zbekistonda Siyobcha soyi (Samarqand), Ko'lbuloq (Angren) — kromanyon zamondoshlari"
+        "«Ishbilarmon odam» Janubiy/Sharqiy Afrika — dastlabki tosh mehnat qurolini yasagan",
+        "Pitekantrop / Sinantrop Yava (Indoneziya) / Xitoy — sinantrop olovdan foydalanishni bilgan",
+        "Neandertal Germaniya, Teshiktosh (Surxondaryo) · mil.avv. 100–40 ming yillik",
+        "Kromanyon Fransiya · mil.avv. 40–12 ming yillik · \"aql-idrokli odam\"",
+        "O'zbekistonda Siyobcha soyi (Samarqand), Ko'lbuloq (Angren) — kromanyon zamondoshlari"
       ],
       "quickQuestions": [
         "\"Ishbilarmon odam\" atamasi kimlarga nisbatan qo'llanilgan?",
@@ -100,7 +118,11 @@
       "title": "Qadimgi odamlarning turmush tarzi",
       "summary": "Odamlar mehnat qurollarini takomillashtirib, o'zlashtiruvchi xo'jalikdan (tabiatdan tayyor oladigan) ishlab chiqaruvchi xo'jalikka (o'zi yaratadigan) o'tishdi.",
       "facts": [
-        "O'zlashtiruvchi xo'jalik termachilik va ovchilik (tayyor mahsulotni oladi) Ishlab chiqaruvchi xo'jalik dehqonchilik va chorvachilik (o'zi yaratadi) O'troq hayot bir joyda doimiy yashash, asosi — dehqonchilik Bronza mis va qalay aralashmasidan qotishma Kromanyon ixtirolari pichoq, nayza, igna, o'q-yoy, itni qo'lga o'rgatish"
+        "O'zlashtiruvchi xo'jalik termachilik va ovchilik (tayyor mahsulotni oladi)",
+        "Ishlab chiqaruvchi xo'jalik dehqonchilik va chorvachilik (o'zi yaratadi)",
+        "O'troq hayot bir joyda doimiy yashash, asosi — dehqonchilik",
+        "Bronza mis va qalay aralashmasidan qotishma",
+        "Kromanyon ixtirolari pichoq, nayza, igna, o'q-yoy, itni qo'lga o'rgatish"
       ],
       "quickQuestions": [
         "\"O'zlashtiruvchi xo'jalik\" va \"ishlab chiqaruvchi xo'jalik\" ta'rifini bering. Chorvachilik qanday vujudga kelgan?",
@@ -118,7 +140,11 @@
       "title": "Arxeologiya tarixidan",
       "summary": "Arxeologiya — o'tmishni moddiy manbalar asosida o'rganuvchi fan. O'zbek olimlari bu sohada shaharlarimiz yoshini aniqlashda katta ishlar qilishgan.",
       "facts": [
-        "Samarqand 2750 yosh Qarshi, Shahrisabz 2700 yosh Buxoro, Xiva 2500 yosh Toshkent 2200 yosh Asoschilari Muso Saidjonov, Yahyo G'ulomov · suvosti arxeologiyasi — Jak Iv Kusto (akvalang)"
+        "Samarqand 2750 yosh",
+        "Qarshi, Shahrisabz 2700 yosh",
+        "Buxoro, Xiva 2500 yosh",
+        "Toshkent 2200 yosh",
+        "Asoschilari Muso Saidjonov, Yahyo G'ulomov · suvosti arxeologiyasi — Jak Iv Kusto (akvalang)"
       ],
       "quickQuestions": [
         "Arxeologiya nimani o'rganadi va so'zning ma'nosi nima?",
@@ -137,7 +163,12 @@
       "title": "Qoyatosh suratlari",
       "summary": "Qoyatosh suratlari — yozuv paydo bo'lishidan oldingi ibtidoiy san'at namunalari bo'lib, qadimgi odamlarning turmush tarzi va e'tiqodi haqida hikoya qiladi.",
       "facts": [
-        "Altamira Ispaniya Lasko Fransiya Kapovaya Boshqirdiston (Ural) Sarmishsoy Navoiy viloyati · YUNESKO ro'yxatida · \"Ochiq osmon ostidagi muzey\" Zarautsoy O'zbekiston, muhofaza ostida Sana mil.avv. 15–8-ming yilliklar, kromanyon odamlari · O'zbekistonda 100+ yodgorlik"
+        "Altamira Ispaniya",
+        "Lasko Fransiya",
+        "Kapovaya Boshqirdiston (Ural)",
+        "Sarmishsoy Navoiy viloyati · YUNESKO ro'yxatida · \"Ochiq osmon ostidagi muzey\"",
+        "Zarautsoy O'zbekiston, muhofaza ostida",
+        "Sana mil.avv. 15–8-ming yilliklar, kromanyon odamlari · O'zbekistonda 100+ yodgorlik"
       ],
       "quickQuestions": [
         "Qoyatosh suratlari qaysi davrda va kim tomonidan yaratilgan?",
@@ -155,7 +186,12 @@
       "title": "Yozuv — insoniyatning buyuk kashfiyoti",
       "summary": "Yozuv aloqa vositasi bo'lib, eslatuvchi belgilar → buyumli → rasmli → so'z yozuvi → alifboli yozuv bosqichlarini bosib o'tgan.",
       "facts": [
-        "Iyeroglif rasmli-belgili yozuv (Misr, Xitoy) Mixxat loy taxtachaga o'yilgan yozuv (Shumer) Finikiy alifbosi mil.avv. 2-ming yillik o'rtasi · 22 harf · dunyoning ilk alifbosi · o'ngdan chapga Lotin alifbosi mil.avv. IV–III asr Kirillitsa IX asr, Kirill va Mefodiy, yunon alifbosi asosida Sug'd alifbosi 23 harf, O'zbekistonda ~ming yil qo'llangan"
+        "Iyeroglif rasmli-belgili yozuv (Misr, Xitoy)",
+        "Mixxat loy taxtachaga o'yilgan yozuv (Shumer)",
+        "Finikiy alifbosi mil.avv. 2-ming yillik o'rtasi · 22 harf · dunyoning ilk alifbosi · o'ngdan chapga",
+        "Lotin alifbosi mil.avv. IV–III asr",
+        "Kirillitsa IX asr, Kirill va Mefodiy, yunon alifbosi asosida",
+        "Sug'd alifbosi 23 harf, O'zbekistonda ~ming yil qo'llangan"
       ],
       "quickQuestions": [
         "Yozuvning qanday turlari mavjud bo'lgan?",
@@ -174,7 +210,12 @@
       "title": "«Avesto» — ajdodlarimiz yaratgan ilk yozma tarixiy manba",
       "summary": "«Avesto» — zardushtiylik dinining muqaddas kitobi va O'zbekiston tarixiga oid eng qadimgi yozma manba, mil.avv. IX–VIII asrlarda Xorazmda yaratilgan.",
       "facts": [
-        "Zardushtiylik mil.avv. IX–VIII asr, Xorazm, asoschisi — Zardusht «Avesto» \"qat'iy o'rnatilgan qonun-qoidalar\" · 2700 yil oldin yaratilgan Ahuramazda / Axriman ezgulik xudosi / yovuzlik homiysi Uch ustun ezgu fikr, ezgu so'z, ezgu amal Muqaddas 4 unsur olov, tuproq, suv, havo 2700 yillik 1999-y. YUNESKO qarori, 2001-yilda nishonlangan"
+        "Zardushtiylik mil.avv. IX–VIII asr, Xorazm, asoschisi — Zardusht",
+        "«Avesto» \"qat'iy o'rnatilgan qonun-qoidalar\" · 2700 yil oldin yaratilgan",
+        "Ahuramazda / Axriman ezgulik xudosi / yovuzlik homiysi",
+        "Uch ustun ezgu fikr, ezgu so'z, ezgu amal",
+        "Muqaddas 4 unsur olov, tuproq, suv, havo",
+        "2700 yillik 1999-y. YUNESKO qarori, 2001-yilda nishonlangan"
       ],
       "quickQuestions": [
         "«Avesto» qachon va qayerda yaratilgan?",
@@ -192,7 +233,12 @@
       "title": "Muzeylar",
       "summary": "Muzeylar — tarixiy yodgorliklarni saqlaydigan, o'rganadigan va xalqqa namoyish qiladigan muassasalar. Ular dastlab ibodatxonalarda tashkil etilgan.",
       "facts": [
-        "Luvr Parij · 1546-yilda qurilgan (avval qirol saroyi), dunyodagi eng katta muzey Ermitaj Sankt-Peterburg Britaniya muzeyi London Uffitsi Italiya Temuriylar tarixi davlat muzeyi Toshkent, 1996-yil, balandligi 31 m, 3 qavat O'zbekiston tarixi davlat muzeyi Toshkent, 250 000+ yodgorlik"
+        "Luvr Parij · 1546-yilda qurilgan (avval qirol saroyi), dunyodagi eng katta muzey",
+        "Ermitaj Sankt-Peterburg",
+        "Britaniya muzeyi London",
+        "Uffitsi Italiya",
+        "Temuriylar tarixi davlat muzeyi Toshkent, 1996-yil, balandligi 31 m, 3 qavat",
+        "O'zbekiston tarixi davlat muzeyi Toshkent, 250 000+ yodgorlik"
       ],
       "quickQuestions": [
         "Muzeylar dastlab qayerda tashkil etilgan va Yevropada qachon rivojlangan?",
@@ -211,7 +257,10 @@
       "title": "Yevropa va Amerikada dastlabki sivilizatsiyalar",
       "summary": "Yevropada Krit va Mikena, Amerikada Mayya va Inklar ilk madaniyat o'choqlari bo'lgan.",
       "facts": [
-        "Krit Yunoniston oroli · mil.avv. 3–2 ming yillik · Yevropadagi birinchi davlat Mikena Peloponnes yarim oroli · mil.avv. 2-ming yillik, Krit ta'sirida Mayya Markaziy Amerika, Yukatan · Tikal shahri, 365 zinali piramida, 300 belgili iyeroglif Inklar Peru · \"Quyosh o'g'illari\" · kipu yozuvi (tugunli ip)"
+        "Krit Yunoniston oroli · mil.avv. 3–2 ming yillik · Yevropadagi birinchi davlat",
+        "Mikena Peloponnes yarim oroli · mil.avv. 2-ming yillik, Krit ta'sirida",
+        "Mayya Markaziy Amerika, Yukatan · Tikal shahri, 365 zinali piramida, 300 belgili iyeroglif",
+        "Inklar Peru · \"Quyosh o'g'illari\" · kipu yozuvi (tugunli ip)"
       ],
       "quickQuestions": [
         "Yevropadagi birinchi davlat qayerda va qachon tashkil topgan?",
@@ -230,7 +279,11 @@
       "title": "Qadimgi shaharlarning paydo bo'lishi",
       "summary": "Shaharlar hunarmandchilik va savdoning rivojlanishi natijasida, dastlab Sharqda (mil.avv. 5–3 ming yillik) paydo bo'lgan.",
       "facts": [
-        "Memfis Qadimgi Misr poytaxti, Menes qurgan Bobil Mesopotamiya · \"Xudoning darvozasi\" · Xammurapi, Navuxodonosor II Nineviya Ossuriya poytaxti · mil.avv. 612-yil Bobil tomonidan yakson etilgan Afina / Sparta Yunoniston Rim Italiya, mil.avv. 753-yil da asos solingan"
+        "Memfis Qadimgi Misr poytaxti, Menes qurgan",
+        "Bobil Mesopotamiya · \"Xudoning darvozasi\" · Xammurapi, Navuxodonosor II",
+        "Nineviya Ossuriya poytaxti · mil.avv. 612-yil Bobil tomonidan yakson etilgan",
+        "Afina / Sparta Yunoniston",
+        "Rim Italiya, mil.avv. 753-yil da asos solingan"
       ],
       "quickQuestions": [
         "Dunyoda shaharlar dastlab qaysi hududlarda va qachon paydo bo'lgan?",
@@ -249,7 +302,10 @@
       "title": "Dunyoning qadimgi davlatlari",
       "summary": "Davlat — hududda uyushgan jamiyatni qonun kuchi bilan boshqaruvchi tashkilot. Dastlabki davlatlar Misr, Mesopotamiya, Xitoy va Hindistonda tashkil topgan.",
       "facts": [
-        "Misr Menes birlashtirgan, mil.avv. 4-ming yillik boshi Bobil Xammurapi, mil.avv. 2-ming yillik Xitoy (Sin davlati) Sin Shi Xuandi , mil.avv. III asr · choy, kompas kashfiyoti Hindiston Ashoka , mil.avv. III asr · \"0\" (nol) va 10 raqam kashfiyoti"
+        "Misr Menes birlashtirgan, mil.avv. 4-ming yillik boshi",
+        "Bobil Xammurapi, mil.avv. 2-ming yillik",
+        "Xitoy (Sin davlati) Sin Shi Xuandi, mil.avv. III asr · choy, kompas kashfiyoti",
+        "Hindiston Ashoka, mil.avv. III asr · \"0\" (nol) va 10 raqam kashfiyoti"
       ],
       "quickQuestions": [
         "Davlat tushunchasiga ta'rif bering. Xitoy va Hindistonni yagona davlatga birlashtirgan hukmdorlarni ayting. Hindlarning ilm-fanga qo'shgan eng katta hissasi nima?"
@@ -266,7 +322,13 @@
       "title": "Qadimgi dunyoning yetti mo'jizasi",
       "summary": "O'rtayer dengizi atrofidagi 7 ta ulug'vor inshoot \"yetti mo'jiza\" deb ataladi. Bugungacha ulardan faqat bittasi saqlanib qolgan.",
       "facts": [
-        "Misr ehromlari yagona saqlanib qolgan mo'jiza Semiramida osma bog'lari Ossuriya , malika Semiramida, mil.avv. VIII asr Zevs haykali Olimpiya, balandligi 12 m Artemida ibodatxonasi Efes shahri Gelios haykali (Rodos kolossi) balandligi 35 m, 12 yilda qurilgan Aleksandriya mayog'i mil.avv. 283-yil, balandligi 120 m Galikarnas maqbarasi mil.avv. 353-yil, hukmdor Mavsol xotirasiga"
+        "Misr ehromlari yagona saqlanib qolgan mo'jiza",
+        "Semiramida osma bog'lari Ossuriya, malika Semiramida, mil.avv. VIII asr",
+        "Zevs haykali Olimpiya, balandligi 12 m",
+        "Artemida ibodatxonasi Efes shahri",
+        "Gelios haykali (Rodos kolossi) balandligi 35 m, 12 yilda qurilgan",
+        "Aleksandriya mayog'i mil.avv. 283-yil, balandligi 120 m",
+        "Galikarnas maqbarasi mil.avv. 353-yil, hukmdor Mavsol xotirasiga"
       ],
       "quickQuestions": [
         "Yetti mo'jizadan hozirgacha qaysi biri saqlanib qolgan?",
@@ -285,7 +347,12 @@
       "title": "O'zbekiston hududidagi qadimgi davlatlar",
       "summary": "Saklar, massagetlar va sug'dlar — bizning qadimgi ajdodlarimiz. Ular yashagan hududlarda Xorazm, Baqtriya va Sug'd davlatlari vujudga kelgan.",
       "facts": [
-        "Saklar Sirdaryo bo'ylari, Toshkent, Farg'ona Massagetlar Amudaryo quyi oqimi · qurollari oltin va misdan (Gerodot) Sug'dlar Zarafshon, Qashqadaryo Xorazm davlati mil.avv. VII asr, 2700 yillik tarix, markazi Ko'zaliqir, keyin Tuproqqal'a Baqtriya davlati Janubiy O'zbekiston, poytaxti Baqtra, Qiziltepa (Surxondaryo) Sug'd davlati markazi Afrosiyob (Samarqand)"
+        "Saklar Sirdaryo bo'ylari, Toshkent, Farg'ona",
+        "Massagetlar Amudaryo quyi oqimi · qurollari oltin va misdan (Gerodot)",
+        "Sug'dlar Zarafshon, Qashqadaryo",
+        "Xorazm davlati mil.avv. VII asr, 2700 yillik tarix, markazi Ko'zaliqir, keyin Tuproqqal'a",
+        "Baqtriya davlati Janubiy O'zbekiston, poytaxti Baqtra, Qiziltepa (Surxondaryo)",
+        "Sug'd davlati markazi Afrosiyob (Samarqand)"
       ],
       "quickQuestions": [
         "Saklar, massagetlar va sug'dlar qaysi hududlarda yashagan?",
@@ -304,7 +371,11 @@
       "title": "Tangalar — tarix guvohi",
       "summary": "Savdo-sotiqning rivojlanishi ayirboshlash vositasi — pulning yaratilishini zaruriyatga aylantirdi. Metalldan ishlangan dastlabki pul — tanga shu tariqa paydo bo'ldi.",
       "facts": [
-        "Tanga (turkiy: tamg'a) maxsus ramzli, og'irlik va qiymatga ega metall pul Ilk tanga mil.avv. VIII–VII asr, Lidiya davlati — \"starter\" nomi bilan Doro I «darik» 8,4 gramm sof oltindan yasalgan Tanga nima haqida guvohlik beradi metall/boylik · og'irlik/sifat · hukmdor ismi/yillari · qaysi davlatlar bilan savdo qilingani O'zbekiston so'mi 1994-yil 1-iyuldan muomalaga kiritildi"
+        "Tanga (turkiy: tamg'a) maxsus ramzli, og'irlik va qiymatga ega metall pul",
+        "Ilk tanga mil.avv. VIII–VII asr, Lidiya davlati — \"starter\" nomi bilan",
+        "Doro I «darik» 8,4 gramm sof oltindan yasalgan",
+        "Tanga nima haqida guvohlik beradi metall/boylik · og'irlik/sifat · hukmdor ismi/yillari · qaysi davlatlar bilan savdo qilingani",
+        "O'zbekiston so'mi 1994-yil 1-iyuldan muomalaga kiritildi"
       ],
       "quickQuestions": [
         "Pul paydo bo'lguniga qadar savdo ishlari qanday amalga oshirilgan?",
@@ -323,7 +394,10 @@
       "title": "Savdo yo'llari",
       "summary": "Savdo-sotiq davlat iqtisodiy taraqqiyotiga katta ta'sir ko'rsatgan — bu qadimda muhim savdo yo'llari ochilishiga olib keldi.",
       "facts": [
-        "«La'l yo'li» mil.avv. 3–2-ming yillik · Pomirdan Eron, Mesopotamiya, Misrgacha · la'l (lojuvard) toshi tashilgan «Shoh yo'li» Doro I asos solgan · O'rtayer dengizi ↔ Eron ↔ Baqtriya ↔ Hindiston Buyuk Ipak yo'li mil.avv. II asr · uzunligi 12000 km · Xitoy (Sian) → Samarqand → ikki tarmoq · 17 asr xizmat qildi Dengiz savdo yo'li finikiyaliklar ochgan, O'rtayer dengizi orqali"
+        "«La'l yo'li» mil.avv. 3–2-ming yillik · Pomirdan Eron, Mesopotamiya, Misrgacha · la'l (lojuvard) toshi tashilgan",
+        "«Shoh yo'li» Doro I asos solgan · O'rtayer dengizi ↔ Eron ↔ Baqtriya ↔ Hindiston",
+        "Buyuk Ipak yo'li mil.avv. II asr · uzunligi 12000 km · Xitoy (Sian) → Samarqand → ikki tarmoq · 17 asr xizmat qildi",
+        "Dengiz savdo yo'li finikiyaliklar ochgan, O'rtayer dengizi orqali"
       ],
       "quickQuestions": [
         "Nega qadimgi davrlarda ham savdo yo'llari ochilgan?",
@@ -341,7 +415,10 @@
       "title": "Yangi dengiz savdo yo'llarining ochilishi",
       "summary": "XV asr oxiri – XVI asr boshida Yevropada xomashyo va pulga (oltin-kumush) ehtiyoj ortdi, Usmoniylar Sharq yo'llarini nazorat qilardi — bu yangi dengiz yo'llari izlashga majbur qildi.",
       "facts": [
-        "Xristofor Kolumb Ispaniya xizmatida · 1492-yil 12-oktabr — Amerika qit'asini kashf etdi Vasko da Gama Portugaliya · 1498-yil, Hindistonga dengiz yo'lini ochdi Buyuk geografik kashfiyotlar odamlarga noma'lum yangi yerlarning izlab topilishi Angliya kashfiyotlardan keyin eng muhim dengiz savdo davlatiga aylandi, London — yirik port"
+        "Xristofor Kolumb Ispaniya xizmatida · 1492-yil 12-oktabr — Amerika qit'asini kashf etdi",
+        "Vasko da Gama Portugaliya · 1498-yil, Hindistonga dengiz yo'lini ochdi",
+        "Buyuk geografik kashfiyotlar odamlarga noma'lum yangi yerlarning izlab topilishi",
+        "Angliya kashfiyotlardan keyin eng muhim dengiz savdo davlatiga aylandi, London — yirik port"
       ],
       "quickQuestions": [
         "Qanday omillar yangi dengiz yo'llari ochilishiga sabab bo'ldi?",
@@ -360,7 +437,10 @@
       "title": "Ishlab chiqarish texnikasining paydo bo'lishi",
       "summary": "Texnika — inson qo'l mehnatini keskin kamaytiradigan mehnat quroli. Sanoatda texnika XVIII asrda dastlab Angliyada paydo bo'ldi.",
       "facts": [
-        "Jon Key (1733) to'quv dastgohi — mehnat unumdorligini 2 baravar oshirdi Jeyms Xargrivs «Jenni» mexanik urchuq — bir vaqtda 15–18 ip yigiradi Edmund Kartrayt mexanik to'quv texnikasi — unumdorlikni 40 baravar oshirdi Jeyms Uatt birinchi bug' mashinasi (dvigatel) — suv qaynatish orqali harakat"
+        "Jon Key (1733) to'quv dastgohi — mehnat unumdorligini 2 baravar oshirdi",
+        "Jeyms Xargrivs «Jenni» mexanik urchuq — bir vaqtda 15–18 ip yigiradi",
+        "Edmund Kartrayt mexanik to'quv texnikasi — unumdorlikni 40 baravar oshirdi",
+        "Jeyms Uatt birinchi bug' mashinasi (dvigatel) — suv qaynatish orqali harakat"
       ],
       "quickQuestions": [
         "«Ishlab chiqarish texnikasi» tushunchasining mazmunini izohlab bering. XVIII asrda Angliyada texnika sohasida buyuk ixtirolarga nima sabab bo'ldi?",
@@ -378,14 +458,18 @@
       "title": "Transport vositalarining ixtiro etilishi",
       "summary": "Bug' mashinasidan foydalanish kengaydi — bu dengiz va quruqlik transportida buyuk ixtirolarga olib keldi.",
       "facts": [
-        "Robert Fulton (1807) birinchi paroxod «Klermont», AQSH, tezligi 8 km/soat Jorj Stefenson (1814) birinchi parovoz , Angliya · 1825-yil — birinchi temiryo'l Aleksandr Mojayskiy (1885) rus olimi, ikkita bug' dvigateli o'rnatilgan birinchi samolyot Aka-uka Raytlar (1903) AQSH · birinchi haqiqiy parvoz (uchib-qo'nish), 12 soniya, 30 metr Igor Sikorskiy (1913) birinchi 4 dvigatelli samolyot «Rus pahlavoni»"
+        "Robert Fulton (1807) birinchi paroxod «Klermont», AQSH, tezligi 8 km/soat",
+        "Jorj Stefenson (1814) birinchi parovoz, Angliya · 1825-yil — birinchi temiryo'l",
+        "Aleksandr Mojayskiy (1885) rus olimi, ikkita bug' dvigateli o'rnatilgan birinchi samolyot",
+        "Aka-uka Raytlar (1903) AQSH · birinchi haqiqiy parvoz (uchib-qo'nish), 12 soniya, 30 metr",
+        "Igor Sikorskiy (1913) birinchi 4 dvigatelli samolyot «Rus pahlavoni»"
       ],
       "quickQuestions": [
         "R. Fulton va J. Stefensonlar ixtirolari haqida so'zlab bering. Angliyada dastlabki temiryo'llar qurilishiga nima sabab bo'lgan?",
         "Samolyotning yaratilishi tarixi haqida nimalarni bilib oldingiz?"
       ],
       "teacherAdvice": {
-        "essence": "«Suv-Quruqlik-Havo» — F-S-R zanjiri : F ulton (suv/paroxod) → S tefenson (quruqlik/parovoz) → R aytlar (havo/samolyot) — transport uch muhitni bosib o'tgan.",
+        "essence": "«Suv-Quruqlik-Havo» — F-S-R zanjiri : Fulton (suv/paroxod) → Stefenson (quruqlik/parovoz) → Raytlar (havo/samolyot) — transport uch muhitni bosib o'tgan.",
         "trap": "Mojayskiy (1885, bug' dvigateli bilan) va aka-uka Raytlar (1903, benzin dvigateli, haqiqiy uchish- qo'nish )ni chalkashtirmang — ikkalasi ham \"birinchi samolyot\" deyiladi, lekin turli mezon bo'yicha!",
         "practical": "Bug' mashinasi kemasozlikka tatbiq etiladi ⇒ paroxod yaratiladi (Fulton) ⇒ xomashyoni tez tashish zarurati ⇒ parovoz va temiryo'l yaratiladi (Stefenson) ⇒ osmonga parvoz orzusi ⇒ samolyot ixtiro qilinadi (Mojayskiy, Raytlar)"
       },
@@ -396,7 +480,10 @@
       "title": "Aloqa vositalarining ixtiro etilishi",
       "summary": "Uzoq masofaga tezkor xabar yuborish ehtiyoji telegraf, telefon va radioning ixtiro etilishiga olib keldi.",
       "facts": [
-        "Pavel Shilling (1832) rus olimi · birinchi telegraf, nuqta-tire tizimi Semyuel Morze (1837) AQSH · Morze alifbosi (nuqta va tire) · \"SOS\" = ···–––··· Aleksandr Bell (1876) birinchi telefon apparati Aleksandr Popov (1895) rus olimi · birinchi radio , dastlab 250 m, keyin 150 km masofaga"
+        "Pavel Shilling (1832) rus olimi · birinchi telegraf, nuqta-tire tizimi",
+        "Semyuel Morze (1837) AQSH · Morze alifbosi (nuqta va tire) · \"SOS\" = ···–––···",
+        "Aleksandr Bell (1876) birinchi telefon apparati",
+        "Aleksandr Popov (1895) rus olimi · birinchi radio, dastlab 250 m, keyin 150 km masofaga"
       ],
       "quickQuestions": [
         "Telegrafning ixtiro qilinishi qanday ahamiyatga ega bo'ldi?",
@@ -414,7 +501,12 @@
       "title": "Maktab — bilim o'chog'i",
       "summary": "Maktab — xat-savod va turli fanlarni o'rgatadigan, tarbiya beradigan joy. O'rta Osiyoda maktabxona, qorixona va madrasa bosqichma-bosqich ta'lim bergan.",
       "facts": [
-        "«Maktab» (arabcha) \"o'qish joyi\", \"yozishga o'rgatadigan joy\" «Pedagog» (yunoncha) \"bola yetaklovchi kishi\" Maktabxona 5–8 yosh, 5–8 yil · domla (o'g'il bolalar) / otinoyi (qiz bolalar) Qorixona 10 yoshdan, 3–4 yil · Qur'oni Karimni yod olish Madrasa 7–12 yil · birinchisi X asrda Buxoroda · mudarris o'qitgan Xorazm Ma'mun akademiyasi 1004-yil, Ma'mun ibn Ma'mun · Beruniy, Ibn Sino faoliyat yuritgan · 14 yil faoliyat ko'rsatgan"
+        "«Maktab» (arabcha) \"o'qish joyi\", \"yozishga o'rgatadigan joy\"",
+        "«Pedagog» (yunoncha) \"bola yetaklovchi kishi\"",
+        "Maktabxona 5–8 yosh, 5–8 yil · domla (o'g'il bolalar) / otinoyi (qiz bolalar)",
+        "Qorixona 10 yoshdan, 3–4 yil · Qur'oni Karimni yod olish",
+        "Madrasa 7–12 yil · birinchisi X asrda Buxoroda · mudarris o'qitgan",
+        "Xorazm Ma'mun akademiyasi 1004-yil, Ma'mun ibn Ma'mun · Beruniy, Ibn Sino faoliyat yuritgan · 14 yil faoliyat ko'rsatgan"
       ],
       "quickQuestions": [
         "Dastlabki maktablar haqida nimalarni bilib oldingiz?",
@@ -432,7 +524,10 @@
       "title": "Yurtimizning buyuk allomalari",
       "summary": "IX–XII asrlarda yurtimizda ilm-fan yuksak taraqqiyotga erishdi. Al-Xorazmiy, Ahmad al-Farg'oniy, Beruniy va Ibn Sino jahon ilm-fani taraqqiyotiga ulkan hissa qo'shdilar.",
       "facts": [
-        "Al-Xorazmiy (783–850) Xiva · algebra fani asoschisi, «Al-jabr val muqobala» · \"algoritm\" so'zi uning nomidan Ahmad al-Farg'oniy (797–865) Farg'ona, Quva · «Astronomiya asoslari» · Yevropada \"Alfraganus\" Abu Rayhon Beruniy (973–1048) Xorazm, Kat · «Hindiston», «Qadimgi xalqlardan qolgan yodgorliklar» Abu Ali ibn Sino (980–1037) Buxoro, Afshona · «Tib qonunlari» · Yevropada \"Avitsenna\""
+        "Al-Xorazmiy (783–850) Xiva · algebra fani asoschisi, «Al-jabr val muqobala» · \"algoritm\" so'zi uning nomidan",
+        "Ahmad al-Farg'oniy (797–865) Farg'ona, Quva · «Astronomiya asoslari» · Yevropada \"Alfraganus\"",
+        "Abu Rayhon Beruniy (973–1048) Xorazm, Kat · «Hindiston», «Qadimgi xalqlardan qolgan yodgorliklar»",
+        "Abu Ali ibn Sino (980–1037) Buxoro, Afshona · «Tib qonunlari» · Yevropada \"Avitsenna\""
       ],
       "quickQuestions": [
         "Al-Xorazmiyning matematika fani taraqqiyotida tutgan o'rni nimalar bilan belgilanadi?",
@@ -450,7 +545,12 @@
       "title": "Mirzo Ulug'bek va uning akademiyasi",
       "summary": "XIV–XV asrlar — Vatanimiz ilm-fani va madaniyati taraqqiyotida oltin asr. Amir Temurning nabirasi Mirzo Ulug'bek buyuk astronom va ilm-fan homiysi bo'ldi.",
       "facts": [
-        "Mirzo Ulug'bek 1394-yilda tug'ildi · Movarounnahrda 40 yil hukmronlik qildi Ustozlari Mavlono Ahmad va Qozizoda Rumiy Ulug'bek rasadxonasi Samarqand · osmon jismlarini kuzatish «Ulug'bek ziji» 1018 ta yulduzning o'rni va holati sharhlangan asar Ulug'bek akademiyasi Xorazm Ma'mun akademiyasidan 4 asrdan ko'proq keyin · yurtimizdagi ikkinchi akademiya Madrasalar Buxoro, Samarqand, G'ijduvon · 3 ta madrasa qurdirgan"
+        "Mirzo Ulug'bek 1394-yilda tug'ildi · Movarounnahrda 40 yil hukmronlik qildi",
+        "Ustozlari Mavlono Ahmad va Qozizoda Rumiy",
+        "Ulug'bek rasadxonasi Samarqand · osmon jismlarini kuzatish",
+        "«Ulug'bek ziji» 1018 ta yulduzning o'rni va holati sharhlangan asar",
+        "Ulug'bek akademiyasi Xorazm Ma'mun akademiyasidan 4 asrdan ko'proq keyin · yurtimizdagi ikkinchi akademiya",
+        "Madrasalar Buxoro, Samarqand, G'ijduvon · 3 ta madrasa qurdirgan"
       ],
       "quickQuestions": [],
       "teacherAdvice": {
@@ -465,7 +565,11 @@
       "title": "Yurt obodonchiligi, adabiyot va san'at",
       "summary": "Amir Temur davrida Samarqand dunyoning go'zal shahriga aylandi. Alisher Navoiy va Kamoliddin Behzod bu davr adabiyoti va san'atining cho'qqisi bo'ldi.",
       "facts": [
-        "Go'ri Amir maqbarasi Amir Temur va Temuriylar sulolaviy xilxonasi, 1405-yildan Bibixonim masjidi Amir Temur turmush o'rtog'i nomiga Alisher Navoiy (1441–1501) Hirot · o'zbek adabiy tilining asoschisi · «Xamsa» (birinchi turkiy beshlik) «Ma'nolar xazinasi» Navoiyning 4 qismli devoni (turkiy she'rlar) Kamoliddin Behzod (1455–1536) buyuk miniatyurachi rassom, Navoiy zamondoshi · «Behzod akademiyasi»"
+        "Go'ri Amir maqbarasi Amir Temur va Temuriylar sulolaviy xilxonasi, 1405-yildan",
+        "Bibixonim masjidi Amir Temur turmush o'rtog'i nomiga",
+        "Alisher Navoiy (1441–1501) Hirot · o'zbek adabiy tilining asoschisi · «Xamsa» (birinchi turkiy beshlik)",
+        "«Ma'nolar xazinasi» Navoiyning 4 qismli devoni (turkiy she'rlar)",
+        "Kamoliddin Behzod (1455–1536) buyuk miniatyurachi rassom, Navoiy zamondoshi · «Behzod akademiyasi»"
       ],
       "quickQuestions": [
         "Amir Temur Samarqandni obodonlashtirish borasida qanday ishlar qilgan?",
@@ -484,7 +588,10 @@
       "title": "Yevropada ilm-fan kashfiyotlari",
       "summary": "XVI asrdan boshlab Yevropada astronomiya sohasida buyuk kashfiyotlar amalga oshirildi — Kopernik, Bruno va Galiley Yerning Quyosh atrofida aylanishini isbotladilar.",
       "facts": [
-        "Ptolemey qoidasi (eski) Yer olam markazi, Quyosh Yer atrofida aylanadi Nikolay Kopernik (Polsha) 30 yillik kuzatish · Quyosh — olam markazi , Yer Quyosh atrofida aylanadi Jordano Bruno (Italiya) olam cheksiz, yulduzlar — uzoqdagi quyoshlar · 1600-yilda gulxanda yoqib kuydirildi Galileo Galiley (Italiya) teleskop yordamida Kopernik nazariyasini isbotladi · 1633-yilda ta'qib qilindi"
+        "Ptolemey qoidasi (eski) Yer olam markazi, Quyosh Yer atrofida aylanadi",
+        "Nikolay Kopernik (Polsha) 30 yillik kuzatish · Quyosh — olam markazi, Yer Quyosh atrofida aylanadi",
+        "Jordano Bruno (Italiya) olam cheksiz, yulduzlar — uzoqdagi quyoshlar · 1600-yilda gulxanda yoqib kuydirildi",
+        "Galileo Galiley (Italiya) teleskop yordamida Kopernik nazariyasini isbotladi · 1633-yilda ta'qib qilindi"
       ],
       "quickQuestions": [
         "Yevropa olimlari astronomiya ilmi rivojiga qanday hissa qo'shdilar?",
@@ -503,7 +610,10 @@
       "title": "Turkiston ma'rifatparvarlari",
       "summary": "XIX asr oxiri — XX asr boshida Turkistonda ma'rifatparvarlik harakati — jadidchilik — vujudga keldi. Jadidlar yurtni ilm orqali ozod va obod qilishni maqsad qilishgan.",
       "facts": [
-        "Jadid (arabcha) \"yangi\" — yangilik tarafdori Mahmudxo'ja Behbudiy 1875, Samarqand · jadidchilik asoschisi · «Padarkush» sahna asari, «Samarqand» gazetasi Abdulla Avloniy 1878, Toshkent · «Turkiy guliston yoxud axloq» darsligi, «Turon» teatri Munavvarqori Abdurashidxonov 1878, Toshkent · yangi usul maktabi (1901) · jadidlar yo'lboshchisi, 1931-yilda otib tashlangan"
+        "Jadid (arabcha) \"yangi\" — yangilik tarafdori",
+        "Mahmudxo'ja Behbudiy 1875, Samarqand · jadidchilik asoschisi · «Padarkush» sahna asari, «Samarqand» gazetasi",
+        "Abdulla Avloniy 1878, Toshkent · «Turkiy guliston yoxud axloq» darsligi, «Turon» teatri",
+        "Munavvarqori Abdurashidxonov 1878, Toshkent · yangi usul maktabi (1901) · jadidlar yo'lboshchisi, 1931-yilda otib tashlangan"
       ],
       "quickQuestions": [
         "Turkistonda ma'rifatparvarlik harakatini vujudga keltirgan sabablarni ayting. Jadidlar nega yangi usul maktablarini tashkil etishdan boshlaganlar?"
@@ -520,7 +630,10 @@
       "title": "To'maris va Shiroq jasorati",
       "summary": "Mil.avv. VI asrda Fors (Ahamoniylar) shohlari Turonni bo'ysundirmoqchi bo'lgan. Massaget malikasi To'maris va sak jangchisi Shiroq bunga qarshi jasorat ko'rsatgan.",
       "facts": [
-        "Kir II Ahamoniylar shohi · mil.avv. 530-yil massagetlarga hujum qildi To'maris massaget malikasi · o'g'li Sparganis hiyla bilan asirga olinadi · jangda Kir II o'ldiriladi Doro I mil.avv. 519-yil saklarga qarshi yurish qildi Shiroq sak jangchisi · o'z quloq-burnini kesib, Doro qo'shinini cho'lga adashtirib olib bordi, jonini fido qildi"
+        "Kir II Ahamoniylar shohi · mil.avv. 530-yil massagetlarga hujum qildi",
+        "To'maris massaget malikasi · o'g'li Sparganis hiyla bilan asirga olinadi · jangda Kir II o'ldiriladi",
+        "Doro I mil.avv. 519-yil saklarga qarshi yurish qildi",
+        "Shiroq sak jangchisi · o'z quloq-burnini kesib, Doro qo'shinini cho'lga adashtirib olib bordi, jonini fido qildi"
       ],
       "quickQuestions": [
         "Ahamoniylar kimlar edi va ular qachon Turonga bostirib kelganlar?",
@@ -538,7 +651,10 @@
       "title": "Spitamenning qahramonligi",
       "summary": "Mil.avv. IV asrda Makedoniyalik Aleksandr O'rta Osiyoni bosib oldi. Sug'diyonalik lashkarboshi Spitamen 3 yil davomida bosqinchilarga qarshi mardonavor kurashdi.",
       "facts": [
-        "Makedoniyalik Aleksandr mil.avv. 356–323 · mil.avv. 329-yilda Baqtriya va Marokandani (Samarqand) egalladi Spitamen sug'diyonalik lashkarboshi · \"Qoplon\" laqabli · 3 yil ozodlik kurashi olib bordi Kurash yakuni mil.avv. 328-yilda Spitamen xoinlar yordamida hiyla bilan mahv etildi Aleksandr taqdiri 33 yoshida bezgak kasalidan vafot etdi, davlati parchalandi"
+        "Makedoniyalik Aleksandr mil.avv. 356–323 · mil.avv. 329-yilda Baqtriya va Marokandani (Samarqand) egalladi",
+        "Spitamen sug'diyonalik lashkarboshi · \"Qoplon\" laqabli · 3 yil ozodlik kurashi olib bordi",
+        "Kurash yakuni mil.avv. 328-yilda Spitamen xoinlar yordamida hiyla bilan mahv etildi",
+        "Aleksandr taqdiri 33 yoshida bezgak kasalidan vafot etdi, davlati parchalandi"
       ],
       "quickQuestions": [
         "Makedoniyalik Aleksandr Vatanimizni bosib olishdan qanday maqsad ko'zlagan edi?",
@@ -557,7 +673,11 @@
       "title": "Arablarga qarshi xalq ozodlik kurashi",
       "summary": "VIII asrda arablar Movarounnahrni bosib oldi va mustamlakachilik zulmini o'rnatdi. Bunga qarshi 769-yilda Muqanna boshchiligida yirik qo'zg'olon ko'tarildi.",
       "facts": [
-        "Qutayba ibn Muslim arab sarkardasi, bosqinchilikka rahbarlik qildi, yurt 715-yilda bosib olindi Movarounnahr arablar bergan nom, \"daryoning narigi tomoni\" Muqanna (Hoshim ibn Hakim) yuzini doim niqob bilan bekitib yurgan «Oq kiyimlilar qo'zg'oloni» 769–783-yillar · qo'zg'olonchilar oq kiyim kiyishgan Yakuni Som qal'asi qamal qilinib, qo'zg'olon bostirildi · Muqanna tandirga o'zini tashlab halok bo'ldi"
+        "Qutayba ibn Muslim arab sarkardasi, bosqinchilikka rahbarlik qildi, yurt 715-yilda bosib olindi",
+        "Movarounnahr arablar bergan nom, \"daryoning narigi tomoni\"",
+        "Muqanna (Hoshim ibn Hakim) yuzini doim niqob bilan bekitib yurgan",
+        "«Oq kiyimlilar qo'zg'oloni» 769–783-yillar · qo'zg'olonchilar oq kiyim kiyishgan",
+        "Yakuni Som qal'asi qamal qilinib, qo'zg'olon bostirildi · Muqanna tandirga o'zini tashlab halok bo'ldi"
       ],
       "quickQuestions": [
         "Vatanimiz qaysi jihatlari bilan arablar e'tiborini o'ziga tortgan edi?",
@@ -576,7 +696,12 @@
       "title": "Jaloliddin Manguberdi xalqimizning milliy qahramoni",
       "summary": "1219-yilda Chingizxon Xorazmshohlar davlatiga hujum qildi. Sulton Alouddin Muhammadning o'g'li Jaloliddin Manguberdi mo'g'ullarga qarshi mardonavor kurash olib bordi.",
       "facts": [
-        "Chingizxon (Temuchin) 1206-yilda Mo'g'ul ulusiga asos soldi Alouddin Muhammad Xorazmshoh sultoni · mudofaani har bir shaharga alohida topshirib xato qildi Najmiddin Kubro Urganch mudofaasiga rahbarlik qildi, \"Yo Vatan, yo sharafli o'lim\" · jangda halok bo'ldi Jaloliddin Manguberdi 1198–1231 · Parvon jangi (1221) — mo'g'ullar ustidan birinchi yirik g'alaba Sind jangi 1221-yil 24–26-noyabr · hal qiluvchi jang, Jaloliddin mag'lub bo'ladi «Jaloliddin Manguberdi» ordeni 2000-yilda ta'sis etilgan"
+        "Chingizxon (Temuchin) 1206-yilda Mo'g'ul ulusiga asos soldi",
+        "Alouddin Muhammad Xorazmshoh sultoni · mudofaani har bir shaharga alohida topshirib xato qildi",
+        "Najmiddin Kubro Urganch mudofaasiga rahbarlik qildi, \"Yo Vatan, yo sharafli o'lim\" · jangda halok bo'ldi",
+        "Jaloliddin Manguberdi 1198–1231 · Parvon jangi (1221) — mo'g'ullar ustidan birinchi yirik g'alaba",
+        "Sind jangi 1221-yil 24–26-noyabr · hal qiluvchi jang, Jaloliddin mag'lub bo'ladi",
+        "«Jaloliddin Manguberdi» ordeni 2000-yilda ta'sis etilgan"
       ],
       "quickQuestions": [
         "Chingizxon tuzgan mo'g'ullar davlati haqida nimalarni bilib oldingiz?",
@@ -594,7 +719,11 @@
       "title": "Sohibqiron Amir Temur",
       "summary": "Amir Temur 1336-yilda Shahrisabz yaqinida tug'ilib, mo'g'ullardan ozodlik kurashi orqali 1370-yilda qudratli davlatga asos soldi va Yevropa xaloskoriga aylandi.",
       "facts": [
-        "Tug'ilgan sana/joy 1336-yil 9-aprel, Xoja Ilg'or qishlog'i (Shahrisabz yaqini) Davlat asos solingan sana 1370-yil 9-aprel , Samarqand poytaxt To'xtamishxon ustidan g'alaba 1395-yil · Oltin O'rdani zaiflashtirdi, Rusni mo'g'ul zulmidan ozod bo'lishini tezlashtirdi Anqara jangi 1402-yil · Usmoniylar sultoni Boyazidni tor-mor etdi · \"Yevropa xaloskori\" nomini oldi Yubiley 1996-yil — tavalludining 660 yilligi YUNESKO tomonidan nishonlandi"
+        "Tug'ilgan sana/joy 1336-yil 9-aprel, Xoja Ilg'or qishlog'i (Shahrisabz yaqini)",
+        "Davlat asos solingan sana 1370-yil 9-aprel, Samarqand poytaxt",
+        "To'xtamishxon ustidan g'alaba 1395-yil · Oltin O'rdani zaiflashtirdi, Rusni mo'g'ul zulmidan ozod bo'lishini tezlashtirdi",
+        "Anqara jangi 1402-yil · Usmoniylar sultoni Boyazidni tor-mor etdi · \"Yevropa xaloskori\" nomini oldi",
+        "Yubiley 1996-yil — tavalludining 660 yilligi YUNESKO tomonidan nishonlandi"
       ],
       "quickQuestions": [
         "Amir Temur kurash maydoniga chiqqan davrda Vatanimizda ahvol qanday edi?",
@@ -613,7 +742,12 @@
       "title": "Rossiya imperiyasi va Sovet mustamlakachiligi",
       "summary": "XIX asrda Rossiya imperiyasi O'rta Osiyo xonliklarini bosib oldi. 1917-yildan keyin bu mustamlakachilik Sovet Rossiyasi ko'rinishida davom etdi, salkam 130 yil davom etdi.",
       "facts": [
-        "Bosqinning boshlanishi 1864-yil, Aleksandr II farmoni bilan Toshkent bosib olinishi 1865-yil, general Chernyayev · Mulla Alimqul mudofaani boshqargan Buxoro / Xiva 1868 / 1873-yillar · Rossiyaga tobe davlatlarga aylantirildi Qo'qon xonligi tugatilishi 1876-yil , Aleksandr II farmoni · Farg'ona oblasti tuzildi Andijon qo'zg'oloni 1898-yil, Muhammadali Eshon boshchiligida Sovet mustamlakachiligi 1917-yildan · Madaminbek, Shermuhammadbek boshchiligidagi kurash \"bosmachilar\" deb atalgan"
+        "Bosqinning boshlanishi 1864-yil, Aleksandr II farmoni bilan",
+        "Toshkent bosib olinishi 1865-yil, general Chernyayev · Mulla Alimqul mudofaani boshqargan",
+        "Buxoro / Xiva 1868 / 1873-yillar · Rossiyaga tobe davlatlarga aylantirildi",
+        "Qo'qon xonligi tugatilishi 1876-yil, Aleksandr II farmoni · Farg'ona oblasti tuzildi",
+        "Andijon qo'zg'oloni 1898-yil, Muhammadali Eshon boshchiligida",
+        "Sovet mustamlakachiligi 1917-yildan · Madaminbek, Shermuhammadbek boshchiligidagi kurash \"bosmachilar\" deb atalgan"
       ],
       "quickQuestions": [
         "Nega Rossiya imperiyasi yurtimizni bosib olishni rejalashtirgan?",
@@ -631,7 +765,12 @@
       "title": "O'zbekistonning tarixiy shaharlari",
       "summary": "Samarqand, Buxoro, Xiva, Shahrisabz, Qarshi va Termiz — O'zbekistonning eng qadimgi va jahon merosiga kiritilgan shaharlari.",
       "facts": [
-        "Samarqand 2750 yosh (2007-yilda nishonlangan) · \"Dunyoning husni\", \"abadiy shahar\" Buxoro 2500 yosh (1997) · \"Ezgulik shahri\" Xiva 2500 yosh (1997) · \"Ming gumbaz shahri\", Ichan qal'a — 1990-yil YUNESKO Shahrisabz 2700 yosh (2002) · avvalgi nomi Kesh, Amir Temur tug'ilgan yer Qarshi 2700 yosh (2006) · avvalgi nomlari Naxshab, Navtaka, Nasaf Termiz 2500 yosh (2002) · \"narigi sohildagi manzil\", Imom at-Termiziy vatani"
+        "Samarqand 2750 yosh (2007-yilda nishonlangan) · \"Dunyoning husni\", \"abadiy shahar\"",
+        "Buxoro 2500 yosh (1997) · \"Ezgulik shahri\"",
+        "Xiva 2500 yosh (1997) · \"Ming gumbaz shahri\", Ichan qal'a — 1990-yil YUNESKO",
+        "Shahrisabz 2700 yosh (2002) · avvalgi nomi Kesh, Amir Temur tug'ilgan yer",
+        "Qarshi 2700 yosh (2006) · avvalgi nomlari Naxshab, Navtaka, Nasaf",
+        "Termiz 2500 yosh (2002) · \"narigi sohildagi manzil\", Imom at-Termiziy vatani"
       ],
       "quickQuestions": [
         "Samarqand va Buxoro shaharlari haqidagi ma'lumotlarni taqqoslang. Xiva shahrining Ichan qal'asi haqida nimalarni bilib oldingiz?",
@@ -649,7 +788,12 @@
       "title": "O'zbekiston poytaxti Toshkent — 2200 yoshda",
       "summary": "Toshkent 2200 yillik tarixga ega. Turli davrlarda Shi, Choch, Shosh, Binkat nomlari bilan atalgan, mustaqillik yillarida jahon miqyosidagi go'zal poytaxtga aylandi.",
       "facts": [
-        "Qadimgi nomi \"Ming o'rik tepa\" · VI asrda Choch viloyatining markazi Xitoy manbalarida \"Shi\" — \"Tosh shahar\" ma'nosida Arablardan keyingi nomlar Choch, Shosh, Shoshkent, Binkat 2200 yillik 2009-yilda YUNESKO qarori bilan nishonlandi, \"Mustaqillik\" ordeni bilan mukofotlandi Mustaqillik va ezgulik monumenti 1992-yil, 2005-yilda \"Baxtiyor ona\" haykali qo'shildi 2007-yil Islom madaniyati poytaxti deb e'lon qilindi"
+        "Qadimgi nomi \"Ming o'rik tepa\" · VI asrda Choch viloyatining markazi",
+        "Xitoy manbalarida \"Shi\" — \"Tosh shahar\" ma'nosida",
+        "Arablardan keyingi nomlar Choch, Shosh, Shoshkent, Binkat",
+        "2200 yillik 2009-yilda YUNESKO qarori bilan nishonlandi, \"Mustaqillik\" ordeni bilan mukofotlandi",
+        "Mustaqillik va ezgulik monumenti 1992-yil, 2005-yilda \"Baxtiyor ona\" haykali qo'shildi",
+        "2007-yil Islom madaniyati poytaxti deb e'lon qilindi"
       ],
       "quickQuestions": [
         "Toshkentning o'tmish tarixi haqida nimalarni bilib oldingiz?",
@@ -667,7 +811,11 @@
       "title": "O'zbekistonning tarixiy-me'moriy yodgorliklari",
       "summary": "Ismoil Somoniy maqbarasi, Minorayi Kalon, Registon majmuasi, Oqsaroy va Ichan qal'a — O'zbekiston me'morchiligining jahon miqyosidagi durdonalari.",
       "facts": [
-        "Ismoil Somoniy maqbarasi IX asr, Buxoro · to'rt tomoni bir xil, pishiq g'ishtdan Minorayi Kalon 1127-yil, Arslonxon qurdirgan · balandligi 50 metr , 104 ta zina Registon majmuasi Ulug'bek (XV asr), Sherdor va Tillakori (Yalangto'sh Bahodir, XVII asr) madrasalari Oqsaroy Shahrisabz, Amir Temur onasiga bag'ishlab qurdirgan Ichan qal'a Xiva · 54 ta obida · 1990-yil YUNESKO \"Jahon madaniyati merosi\""
+        "Ismoil Somoniy maqbarasi IX asr, Buxoro · to'rt tomoni bir xil, pishiq g'ishtdan",
+        "Minorayi Kalon 1127-yil, Arslonxon qurdirgan · balandligi 50 metr, 104 ta zina",
+        "Registon majmuasi Ulug'bek (XV asr), Sherdor va Tillakori (Yalangto'sh Bahodir, XVII asr) madrasalari",
+        "Oqsaroy Shahrisabz, Amir Temur onasiga bag'ishlab qurdirgan",
+        "Ichan qal'a Xiva · 54 ta obida · 1990-yil YUNESKO \"Jahon madaniyati merosi\""
       ],
       "quickQuestions": [
         "Ismoil Somoniy maqbarasi va Minorayi Kalon haqida so'zlab bering. Oqsaroy haqida nimalarni bilib oldingiz?",
@@ -685,7 +833,12 @@
       "title": "Birinchi jahon urushi",
       "summary": "Dunyoni qayta bo'lish uchun kurashuvchi ikki ittifoq — «Uchlar ittifoqi» va «Antanta» — o'rtasidagi ziddiyat Birinchi jahon urushiga olib keldi.",
       "facts": [
-        "«Uchlar ittifoqi» Germaniya, Avstriya-Vengriya, Italiya «Antanta» Buyuk Britaniya, Fransiya, Rossiya Boshlanishi 1914-yil , Avstriya-Vengriyaning Serbiyaga hujumi Yangi qurollar suvosti kemasi, xlorli gaz, tanklar · \"Luzitaniya\" kemasi cho'kishi Tugashi 1918-yil kuzida Germaniya taslim bo'ldi · 3 imperiya (Germaniya, Avstriya-Vengriya, Usmoniylar) parchalandi Oqibat 10 mln halok, 20 mln yarador · Rossiyada Romanovlar sulolasi ag'darildi"
+        "«Uchlar ittifoqi» Germaniya, Avstriya-Vengriya, Italiya",
+        "«Antanta» Buyuk Britaniya, Fransiya, Rossiya",
+        "Boshlanishi 1914-yil, Avstriya-Vengriyaning Serbiyaga hujumi",
+        "Yangi qurollar suvosti kemasi, xlorli gaz, tanklar · \"Luzitaniya\" kemasi cho'kishi",
+        "Tugashi 1918-yil kuzida Germaniya taslim bo'ldi · 3 imperiya (Germaniya, Avstriya-Vengriya, Usmoniylar) parchalandi",
+        "Oqibat 10 mln halok, 20 mln yarador · Rossiyada Romanovlar sulolasi ag'darildi"
       ],
       "quickQuestions": [
         "Qanday sabablar Birinchi jahon urushining yuz berishiga olib keldi?",
@@ -703,7 +856,10 @@
       "title": "Birinchi jahon urushi va Turkiston",
       "summary": "Urush yillarida Rossiyaning Turkistonga zulmi kuchaydi. 1916-yilgi mardikorlikka safarbarlik farmoni butun o'lka bo'ylab xalq qo'zg'oloniga sabab bo'ldi.",
       "facts": [
-        "Sabab 1916-yil, Nikolay II farmoni · 19–43 yoshli erkaklar mardikorlikka safarbar etildi Toshkent qo'zg'oloni Rizvonbibi Ahmadjonova — faol ishtirokchi, otib tashlangan Jizzax qo'zg'oloni eng keskin tus oldi · rahbarlari — Nazirxo'ja Abdusalomov, Abdurahmon jevachi Natija rejadagi 11 ming o'rniga jami 120 ming+ kishi yuborildi (2 barobar kam)"
+        "Sabab 1916-yil, Nikolay II farmoni · 19–43 yoshli erkaklar mardikorlikka safarbar etildi",
+        "Toshkent qo'zg'oloni Rizvonbibi Ahmadjonova — faol ishtirokchi, otib tashlangan",
+        "Jizzax qo'zg'oloni eng keskin tus oldi · rahbarlari — Nazirxo'ja Abdusalomov, Abdurahmon jevachi",
+        "Natija rejadagi 11 ming o'rniga jami 120 ming+ kishi yuborildi (2 barobar kam)"
       ],
       "quickQuestions": [
         "Birinchi jahon urushi nega Turkistonga ta'sir etmay qolmadi?",
@@ -722,7 +878,12 @@
       "title": "Ikkinchi jahon urushi",
       "summary": "Adolf Gitler boshchiligidagi Germaniya dunyo hukmronligiga intildi. Bu tarixdagi eng dahshatli, 6 yil davom etgan urushga olib keldi.",
       "facts": [
-        "Boshlanishi 1939-yil 1-sentabr , Germaniyaning Polshaga hujumi SSSRga hujum 1941-yil 22-iyun Germaniya taslim bo'lishi 1945-yil 8-may — \"G'alaba kuni\" Yaponiya taslim bo'lishi 1945-yil 2-sentabr · urush tugadi Oqibat 60+ davlat qatnashdi · 60 mln halok, 90 mln yarador · 16 mln lagerlarda halok bo'ldi Xalqaro sud 1946-yil, 12 nafar jinoyatchi o'lim jazosiga hukm qilindi"
+        "Boshlanishi 1939-yil 1-sentabr, Germaniyaning Polshaga hujumi",
+        "SSSRga hujum 1941-yil 22-iyun",
+        "Germaniya taslim bo'lishi 1945-yil 8-may — \"G'alaba kuni\"",
+        "Yaponiya taslim bo'lishi 1945-yil 2-sentabr · urush tugadi",
+        "Oqibat 60+ davlat qatnashdi · 60 mln halok, 90 mln yarador · 16 mln lagerlarda halok bo'ldi",
+        "Xalqaro sud 1946-yil, 12 nafar jinoyatchi o'lim jazosiga hukm qilindi"
       ],
       "quickQuestions": [
         "Gitler Germaniyasining maqsadi nima edi?",
@@ -740,7 +901,12 @@
       "title": "Gitler Germaniyasi ustidan qozonilgan g‘alabaga O‘zbekistonning qo‘shgan hissasi",
       "summary": "Ikkinchi jahon urushi yillarida O'zbekiston frontni qurol-yarog', oziq-ovqat bilan ta'minladi, million yetim va ko'chirilganlarni bag'riga oldi, 1,5 mln jangchi yubordi.",
       "facts": [
-        "Frontga yuborilgan jangchilar 1,5 mln.dan ortiq · 500 ming halok, 60 ming nogiron bo'ldi Ko'chirilgan korxonalar 100 dan ortiq · yana 280 ta yangi qurildi Ko'chirilgan aholi 1 mln.dan ortiq, shundan 200 ming yetim bola Shomahmudovlar oilasi Toshkent · 16 nafar turli millat bolasini farzandlikka oldi «Sovet Ittifoqi Qahramoni» 338 nafar o'zbekistonlik askar sazovor bo'ldi Xotira kuni 9-may — «Xotira va qadrlash kuni» (1998-yildan)"
+        "Frontga yuborilgan jangchilar 1,5 mln.dan ortiq · 500 ming halok, 60 ming nogiron bo'ldi",
+        "Ko'chirilgan korxonalar 100 dan ortiq · yana 280 ta yangi qurildi",
+        "Ko'chirilgan aholi 1 mln.dan ortiq, shundan 200 ming yetim bola",
+        "Shomahmudovlar oilasi Toshkent · 16 nafar turli millat bolasini farzandlikka oldi",
+        "«Sovet Ittifoqi Qahramoni» 338 nafar o'zbekistonlik askar sazovor bo'ldi",
+        "Xotira kuni 9-may — «Xotira va qadrlash kuni» (1998-yildan)"
       ],
       "quickQuestions": [
         "Urush yillarida o'zbekistonlik ishchilar ko'rsatgan mehnat jasoratlari haqida so'zlab bering. O'zbekiston xalqining ko'rsatgan bag'rikengligi va saxovatpeshaligi haqida nimalarni bilib oldingiz?"
@@ -757,7 +923,12 @@
       "title": "Birlashgan Millatlar Tashkiloti (BMT)",
       "summary": "Ikkinchi jahon urushidan keyin dunyoda tinchlikni ta'minlash maqsadida 1945-yilda BMT tuzildi. O'zbekiston 1992-yildan uning teng huquqli a'zosi.",
       "facts": [
-        "BMT tuzilgan sana 1945-yil 24-oktabr Shtab kvartirasi Nyu-York, AQSH Asosiy maqsadlar tinchlikni ta'minlash, do'stlik, ocharchilik/kasallik/ savodsizlikka qarshi kurash, ekologiya, inson huquqlari O'zbekiston BMTga a'zo bo'lgan sana 1992-yil 2-mart Karimov BMTda 1993-yilda Bosh Assambleya 48-sessiyasida ilk nutq YUNESKO Parij · 1998-yilda Karimov Ibn Sino nomidagi oltin medal bilan mukofotlandi"
+        "BMT tuzilgan sana 1945-yil 24-oktabr",
+        "Shtab kvartirasi Nyu-York, AQSH",
+        "Asosiy maqsadlar tinchlikni ta'minlash, do'stlik, ocharchilik/kasallik/ savodsizlikka qarshi kurash, ekologiya, inson huquqlari",
+        "O'zbekiston BMTga a'zo bo'lgan sana 1992-yil 2-mart",
+        "Karimov BMTda 1993-yilda Bosh Assambleya 48-sessiyasida ilk nutq",
+        "YUNESKO Parij · 1998-yilda Karimov Ibn Sino nomidagi oltin medal bilan mukofotlandi"
       ],
       "quickQuestions": [
         "AQSH nima maqsadda Yaponiyaga atom bombasi tashladi?",
@@ -775,7 +946,12 @@
       "title": "BMT va dunyo bolalari",
       "summary": "BMT 1946-yilda YUNISEF (Bolalarga yordam ko'rsatish xalqaro jamg'armasi)ni tuzdi. U dunyo bolalarining sog'lig'i, ta'limi va huquqlarini himoya qiladi.",
       "facts": [
-        "YUNISEF tuzilgan sana 1946-yil Nobel mukofoti 1965-yilda YUNISEF taqdirlandi «Bola huquqlari to'g'risida» Konvensiya BMT tomonidan 1989-yilda qabul qilindi · 18 yoshgacha — bola O'zbekiston Konvensiyaga qo'shildi 1994-yilda YUNISEF a'zosi bo'ldi O'zbekiston qonuni 2007-yil, «Bola huquqlarining kafolatlari to'g'risida» YUNISEF yordami yiliga 3 mln. bola hayotini saqlab qoladi, 140+ davlat a'zo"
+        "YUNISEF tuzilgan sana 1946-yil",
+        "Nobel mukofoti 1965-yilda YUNISEF taqdirlandi",
+        "«Bola huquqlari to'g'risida» Konvensiya BMT tomonidan 1989-yilda qabul qilindi · 18 yoshgacha — bola",
+        "O'zbekiston Konvensiyaga qo'shildi 1994-yilda YUNISEF a'zosi bo'ldi",
+        "O'zbekiston qonuni 2007-yil, «Bola huquqlarining kafolatlari to'g'risida»",
+        "YUNISEF yordami yiliga 3 mln. bola hayotini saqlab qoladi, 140+ davlat a'zo"
       ],
       "quickQuestions": [
         "BMTning dunyo bolalari huquqlarini himoya qilish borasidagi faoliyati haqida nimalarni bilib oldingiz?",
@@ -793,7 +969,12 @@
       "title": "O'zbekiston mustaqilligining qo'lga kiritilishi",
       "summary": "1990-yilda O'zbekistonda Prezidentlik lavozimi ta'sis etildi. 1991-yil 31-avgustda Davlat Mustaqilligi e'lon qilindi va 1-sentabr Mustaqillik kuni deb belgilandi.",
       "facts": [
-        "Prezidentlik ta'sis etilgan sana 1990-yil 24-mart · Islom Karimov saylandi «Mustaqillik Deklaratsiyasi» 1990-yilda qabul qilindi Davlat Mustaqilligi qonuni 1991-yil 31-avgust Mustaqillik kuni 1-sentabr (1991-yildan) Prezident saylovi 1991-yil 29-dekabr, muqobillik asosida Davlat ramzlari Bayroq — 1991-yil 18-noyabr, Gerb — 1992-yil 2-iyul, Madhiya — 1992- yil 10-dekabr"
+        "Prezidentlik ta'sis etilgan sana 1990-yil 24-mart · Islom Karimov saylandi",
+        "«Mustaqillik Deklaratsiyasi» 1990-yilda qabul qilindi",
+        "Davlat Mustaqilligi qonuni 1991-yil 31-avgust",
+        "Mustaqillik kuni 1-sentabr (1991-yildan)",
+        "Prezident saylovi 1991-yil 29-dekabr, muqobillik asosida",
+        "Davlat ramzlari Bayroq — 1991-yil 18-noyabr, Gerb — 1992-yil 2-iyul, Madhiya — 1992- yil 10-dekabr"
       ],
       "quickQuestions": [
         "O'zbekistonda Prezidentlik lavozimining ta'sis etilishi haqida so'zlab bering. O'zbekiston Respublikasi Davlat mustaqilligining e'lon qilinishi jarayoni qanday kechdi?",
@@ -811,7 +992,11 @@
       "title": "O'zbekiston iqtisodiyotidagi yutuqlar",
       "summary": "Mustaqillik yillarida O'zbekiston g'alla va neft mustaqilligiga erishdi, o'z paxtasi va zamonaviy sanoati bilan dunyoda tan olindi.",
       "facts": [
-        "G'alla mustaqilligi 2003-yil · 5 mln 100 ming tonna g'alla (1991 yilgadan 5,5 marta ko'p) Neft mustaqilligi 1995-yildan · Farg'ona va Buxoro neftni qayta ishlash zavodlari 2014-yil g'alla 8 mln tonnadan ortiq yetishtirildi Paxta tolasi 1 tonna xomashyodan 320–350 kg tola, 3500 kv.m gazlama Asaka avtomobil zavodi 1996-yil 26-mart, birinchi avtomobil — O'zbekiston 28-avtomobil ishlab chiqaruvchi davlat"
+        "G'alla mustaqilligi 2003-yil · 5 mln 100 ming tonna g'alla (1991 yilgadan 5,5 marta ko'p)",
+        "Neft mustaqilligi 1995-yildan · Farg'ona va Buxoro neftni qayta ishlash zavodlari",
+        "2014-yil g'alla 8 mln tonnadan ortiq yetishtirildi",
+        "Paxta tolasi 1 tonna xomashyodan 320–350 kg tola, 3500 kv.m gazlama",
+        "Asaka avtomobil zavodi 1996-yil 26-mart, birinchi avtomobil — O'zbekiston 28-avtomobil ishlab chiqaruvchi davlat"
       ],
       "quickQuestions": [
         "Nima uchun O'zbekistonda g'alla mustaqilligini ta'minlash zarur edi?",
@@ -830,7 +1015,13 @@
       "title": "Ma'naviy va ma'rifiy yuksalish",
       "summary": "Mustaqillik yillarida o'zbek tili, Navro'z, diniy bayramlar va buyuk bobolarimiz nomi tiklandi. Millatlararo va diniy bag'rikenglik mustahkamlandi.",
       "facts": [
-        "O'zbek tiliga davlat tili maqomi 1989-yil (mustaqillikdan oldin!) Navro'z qayta tiklanishi 1990-yil , 21-mart — milliy bayram va dam olish kuni Qurbon / Ramazon hayiti 1991 / 1992-yillardan dam olish kuni deb belgilandi Alisher Navoiy 550 yillik 1991-yil Amir Temur 660 yillik 1996-yil O'zbekistonda tillar 7 tilda ta'lim (o'zbek, qoraqalpoq, rus, tojik, turkman, qozoq, qirg'iz) Diniy tashkilotlar 15 dan ortiq turli e'tiqod"
+        "O'zbek tiliga davlat tili maqomi 1989-yil (mustaqillikdan oldin!)",
+        "Navro'z qayta tiklanishi 1990-yil, 21-mart — milliy bayram va dam olish kuni",
+        "Qurbon / Ramazon hayiti 1991 / 1992-yillardan dam olish kuni deb belgilandi",
+        "Alisher Navoiy 550 yillik 1991-yil",
+        "Amir Temur 660 yillik 1996-yil",
+        "O'zbekistonda tillar 7 tilda ta'lim (o'zbek, qoraqalpoq, rus, tojik, turkman, qozoq, qirg'iz)",
+        "Diniy tashkilotlar 15 dan ortiq turli e'tiqod"
       ],
       "quickQuestions": [
         "«Qadriyat» so'zining ma'nosiga izoh bering. Nega qadriyatlarni tiklash zarur edi?",
@@ -848,7 +1039,11 @@
       "title": "O'zbekiston va jahon",
       "summary": "Mustaqil O'zbekiston Rossiya, Xitoy, Yaponiya, Janubiy Koreya, AQSH bilan hamkorlik qiladi hamda MDH va ShHT kabi mintaqaviy tashkilotlarga a'zo.",
       "facts": [
-        "MDH Mustaqil Davlatlar Hamdo'stligi · 1991-yil , 11 davlat ShHT Shanxay Hamkorlik Tashkiloti · Xitoy, Rossiya, Qozog'iston, Tojikiston, Qirg'iziston, O'zbekiston «Uch yovuz kuch» terrorchilik, ayirmachilik, ekstremizm Asaka-Daewoo hamkorligi 1996-yil, Janubiy Koreya bilan avtomobil zavodi Xitoy bilan savdo aylanmasi 2013-yilda 5 mlrd. AQSH dollaridan oshdi"
+        "MDH Mustaqil Davlatlar Hamdo'stligi · 1991-yil, 11 davlat",
+        "ShHT Shanxay Hamkorlik Tashkiloti · Xitoy, Rossiya, Qozog'iston, Tojikiston, Qirg'iziston, O'zbekiston",
+        "«Uch yovuz kuch» terrorchilik, ayirmachilik, ekstremizm",
+        "Asaka-Daewoo hamkorligi 1996-yil, Janubiy Koreya bilan avtomobil zavodi",
+        "Xitoy bilan savdo aylanmasi 2013-yilda 5 mlrd. AQSH dollaridan oshdi"
       ],
       "quickQuestions": [
         "O'zbekistonning Osiyodagi asosiy savdo-iqtisodiy hamkorlari bo'lgan davlatlar bilan munosabatlariga oid ma'lumotlarni qayd eting. Mustaqil Davlatlar Hamdo'stligi qanday maqsadda tuzilgan?",
@@ -866,14 +1061,19 @@
       "title": "Dunyo xavfsizligiga tahdid",
       "summary": "Mintaqaviy mojarolar, xalqaro terrorchilik, diniy ekstremizm va ekologik muammolar (Orol fojiasi) — bugungi insoniyat tinchligiga soladigan asosiy xavflar.",
       "facts": [
-        "Mintaqaviy mojaro davlatlar orasidagi yoki bir davlat ichidagi nizo (mas. Afg'oniston) 11-sentabr 2001-yil, AQSH, \"Savdo markazi\" binolari vayron qilindi Beslan fojiasi 2004-yil, Rossiya O'zbekistondagi voqealar 1999-yil 16-fevral — Toshkentda suiqasd · 2005-yil — Andijon voqealari Orol fojiasi 40 yilda dengiz hajmi 7 marta, suvi 13 marta kamaydi «Orolni qutqarish xalqaro jamg'armasi» Markaziy Osiyoning 5 davlati tashabbusi bilan"
+        "Mintaqaviy mojaro davlatlar orasidagi yoki bir davlat ichidagi nizo (mas. Afg'oniston)",
+        "11-sentabr 2001-yil, AQSH, \"Savdo markazi\" binolari vayron qilindi",
+        "Beslan fojiasi 2004-yil, Rossiya",
+        "O'zbekistondagi voqealar 1999-yil 16-fevral — Toshkentda suiqasd · 2005-yil — Andijon voqealari",
+        "Orol fojiasi 40 yilda dengiz hajmi 7 marta, suvi 13 marta kamaydi",
+        "«Orolni qutqarish xalqaro jamg'armasi» Markaziy Osiyoning 5 davlati tashabbusi bilan"
       ],
       "quickQuestions": [
         "Mintaqaviy mojarolar va uning insoniyatga solayotgan xavfi haqida so'zlab bering. Xalqaro terrorchilikning insoniyat tinchligiga solayotgan xavfi haqida nimalarni bilib oldingiz?",
         "«Orol fojiasi» nima va uning oqibatlarini kamaytirish borasida qanday ishlar amalga oshirilmoqda?"
       ],
       "teacherAdvice": {
-        "essence": "«4 xavf — M-T-D-E» : M intaqaviy mojaro, T errorchilik, D iniy ekstremizm, E kologik muammo (Orol) — to'rttasi bir-biriga ta'sir qiladigan zanjir hosil qiladi.",
+        "essence": "«4 xavf — M-T-D-E» : Mintaqaviy mojaro, Terrorchilik, Diniy ekstremizm, Ekologik muammo (Orol) — to'rttasi bir-biriga ta'sir qiladigan zanjir hosil qiladi.",
         "trap": "1999-yil (Toshkentdagi suiqasd) va 2005-yil (Andijon voqealari)ni ketma-ket ikki alohida voqea sifatida eslang — ular bir yilda emas, 6 yil farq bilan sodir bo'lgan!",
         "practical": "Mintaqaviy mojarolar qochoqlar va giyohvand moddalar muammosini keltirib chiqaradi ⇒ bu terrorchilik va ekstremizm kuchayishiga zamin yaratadi ⇒ ayni paytda insonning tabiatga nooqilona munosabati ekologik falokatlarga (Orol) olib keladi"
       },
@@ -884,7 +1084,12 @@
       "title": "XXI asr — ilm-fan va taraqqiyot asri",
       "summary": "Ilm-fan va texnika taraqqiyoti (ilmiy-texnika inqilobi) davlatlar rivojlanishining bosh omiliga aylandi. O'zbekiston iqtidorli yoshlarni qo'llab-quvvatlash orqali ilm-fanni rivojlantirmoqda.",
       "facts": [
-        "Ilm-fan va texnika inqilobi XX–XXI asr yutuqlari Nanotexnologiya \"milliardning bir bo'lagi\" — texnologiyalarni mittilashtirish «Umid» jamg'armasi 1997-yil, iqtidorli yoshlarni chet elda o'qitish «Iste'dod» jamg'armasi Prezident jamg'armasi, yosh olimlarni qo'llab-quvvatlash Stipendiyalar Prezident, «Navoiy», «Beruniy», «Kamolot» Alfred Nobel shvetsiyalik ixtirochi, Nobel mukofoti asoschisi"
+        "Ilm-fan va texnika inqilobi XX–XXI asr yutuqlari",
+        "Nanotexnologiya \"milliardning bir bo'lagi\" — texnologiyalarni mittilashtirish",
+        "«Umid» jamg'armasi 1997-yil, iqtidorli yoshlarni chet elda o'qitish",
+        "«Iste'dod» jamg'armasi Prezident jamg'armasi, yosh olimlarni qo'llab-quvvatlash",
+        "Stipendiyalar Prezident, «Navoiy», «Beruniy», «Kamolot»",
+        "Alfred Nobel shvetsiyalik ixtirochi, Nobel mukofoti asoschisi"
       ],
       "quickQuestions": [
         "Nima uchun XXI asr ilm va taraqqiyot asri deb yuritiladi?",
