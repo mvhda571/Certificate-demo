@@ -23,6 +23,6 @@ export function TestDetailPage() {
     {attempt === 0 && <section className="card-panel p-8 text-center"><h1 className="text-2xl font-black">{subject.title} · sinov testi</h1><p className="mt-2 text-sm text-slate-500">20 savol · 40 daqiqa. Vaqt server bo‘yicha hisoblanadi.</p><button onClick={() => askStart(() => setAttempt(Date.now()))} className="btn-primary mt-5">Testni boshlash</button></section>}
     {attempt > 0 && <ServerExam key={attempt} start={{ source: 'exam', subject: id }} subtitle={`${subject.title} · sinov testi`}
       onFinished={result => { void proctor.finishExam(); completeTest(attemptFromResult(result, { title: `${subject.title} sinov testi` })) }}
-      onClose={close} onRetry={() => proctor.askStart(() => setAttempt(Date.now()))}/>}
+      onClose={close} onExit={proctor.confirmExit} onRetry={() => proctor.askStart(() => setAttempt(Date.now()))}/>}
   </>
 }

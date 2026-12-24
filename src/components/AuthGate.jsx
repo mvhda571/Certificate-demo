@@ -10,6 +10,7 @@ import { registerAccount, saveOnboarding, verifyAccount } from '../utils/localAc
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { OnboardingSteps } from './OnboardingSteps'
+import { ResetPassword } from './ResetPassword'
 import { LandingPage } from './LandingPage'
 
 const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '' }
@@ -35,7 +36,7 @@ function Field({ icon: Icon, children }) {
   return <label className="relative block"><Icon className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"/>{children}</label>
 }
 
-function AuthForm({ onSignedIn, initialMode = 'register' }) {
+function AuthForm({ onSignedIn, onForgot, initialMode = 'register' }) {
   const { t } = useTranslation()
   const [mode, setMode] = useState(initialMode)
   const [form, setForm] = useState(EMPTY_FORM)
@@ -53,7 +54,7 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
 
   const submit = async (event) => {
     event.preventDefault()
-    if (mode === 'register' && form.password.length < 12) return setError('errPassword')
+    if (mode === 'register' && form.password.length < 8) return setError('errPassword')
     setLoading(true)
     const result = mode === 'register' ? await registerAccount(form) : await verifyAccount(form)
     setLoading(false)
@@ -109,11 +110,12 @@ function AuthForm({ onSignedIn, initialMode = 'register' }) {
             </div>}
             <Field icon={FiMail}><input required type="email" autoComplete="email" value={form.email} onChange={update('email')} className={INPUT} placeholder={t('auth.email')} aria-label={t('auth.email')}/></Field>
             <Field icon={FiLock}>
-              <input required minLength={mode === 'register' ? 12 : undefined} maxLength={128} type={showPassword ? 'text' : 'password'} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} value={form.password} onChange={update('password')} className={`${INPUT} pr-11`} placeholder={mode === 'register' ? t('auth.passwordPh') : t('auth.password')} aria-label={t('auth.password')}/>
+              <input required minLength={mode === 'register' ? 8 : undefined} maxLength={128} type={showPassword ? 'text' : 'password'} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} value={form.password} onChange={update('password')} className={`${INPUT} pr-11`} placeholder={mode === 'register' ? t('auth.passwordPh') : t('auth.password')} aria-label={t('auth.password')}/>
               <button type="button" onClick={() => setShowPassword((value) => !value)} aria-label={passwordToggleLabel} title={passwordToggleLabel} className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1.5 text-slate-400 transition hover:text-slate-700 dark:hover:text-white">{showPassword ? <FiEyeOff/> : <FiEye/>}</button>
             </Field>
             {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(`auth.${error}`)}</p>}
             <button disabled={loading} className="btn-primary w-full rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 py-3.5 shadow-lg shadow-emerald-500/25 hover:from-emerald-600 hover:to-teal-600 disabled:cursor-wait disabled:opacity-70">{mode === 'register' ? t('auth.signUpButton') : t('auth.signInButton')} <FiArrowRight/></button>
+            {mode === 'login' && <button type="button" onClick={() => onForgot(form.email)} className="block w-full text-center text-sm font-bold text-emerald-600">{t('reset.link')}</button>}
             <p className="pt-1 text-center text-sm text-slate-500">{mode === 'register' ? t('auth.haveAccount') : t('auth.noAccount')} <button type="button" onClick={() => changeMode(mode === 'register' ? 'login' : 'register')} className="font-bold text-emerald-600 hover:underline dark:text-emerald-400">{mode === 'register' ? t('auth.signIn') : t('auth.signUp')}</button></p>
           </form>
         </motion.div>
@@ -145,6 +147,7 @@ export function AuthGate({ initialAccount = null }) {
   // Sessiyasi bor, lekin onboarding'ni tugatmagan foydalanuvchi (masalan, Google bilan kirgan) to'g'ridan-to'g'ri savollarga qaytadi.
   const [stage, setStage] = useState(initialAccount ? 'onboarding' : 'landing')
   const [authMode, setAuthMode] = useState('register')
+  const [resetEmail, setResetEmail] = useState(null)
   const [account, setAccount] = useState(initialAccount)
   const [credential, setCredential] = useState('')
   const [returning, setReturning] = useState(false)
@@ -183,8 +186,8 @@ export function AuthGate({ initialAccount = null }) {
       <AnimatePresence mode="wait">
         <motion.div key={stage} {...fade} className="flex w-full justify-center">
           {stage === 'auth' && <div className="flex w-full max-w-5xl flex-col gap-2">
-            <button type="button" onClick={() => setStage('landing')} className="inline-flex w-fit items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-white/70 dark:text-slate-300 dark:hover:bg-slate-800"><FiArrowLeft/> {t('landing.back')}</button>
-            <AuthForm key={authMode} initialMode={authMode} onSignedIn={handleSignedIn}/>
+            <button type="button" onClick={() => { setResetEmail(null); setStage('landing') }} className="inline-flex w-fit items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-white/70 dark:text-slate-300 dark:hover:bg-slate-800"><FiArrowLeft/> {t('landing.back')}</button>
+            {resetEmail === null ? <AuthForm key={authMode} initialMode={authMode} onSignedIn={handleSignedIn} onForgot={setResetEmail}/> : <ResetPassword initialEmail={resetEmail} onBack={() => { setAuthMode('login'); setResetEmail(null) }}/>}
           </div>}
           {stage === 'onboarding' && <OnboardingSteps name={account.firstName} onComplete={handleOnboarded}/>}
           {stage === 'welcome' && <Welcome account={account} returning={returning} onStart={enterApp}/>}

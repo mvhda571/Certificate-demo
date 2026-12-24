@@ -8,9 +8,11 @@ const BLOCK_SIZE = 8;
 const PARALLELIZATION = 1;
 const MAX_MEMORY = 64 * 1024 * 1024;
 
+export const PASSWORD_MIN_LENGTH = 8;
+
 export function isValidPassword(password) {
   return typeof password === 'string'
-    && password.length >= 12
+    && password.length >= PASSWORD_MIN_LENGTH
     && Buffer.byteLength(password, 'utf8') <= 128;
 }
 

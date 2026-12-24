@@ -99,8 +99,8 @@ export function KonspektLesson({ topic, done, best = -1, isLast, midtermAfter, t
         {!done && best >= 0 && <p className="mt-4 rounded-xl bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t('konspekt.needScore', { percent: best })}</p>}
         <div className="mt-6 flex flex-wrap gap-3">
           <button type="button" onClick={onStartTest} className="btn-primary bg-orange-500 hover:bg-orange-600">{done ? t('konspekt.retakeTest') : best >= 0 ? t('konspekt.redo') : t('konspekt.startTest')} <FiArrowRight/></button>
-          {done && midtermAfter && <button type="button" onClick={onMidterm} className="btn-secondary"><FiEdit/> {t('konspekt.midterm')}</button>}
-          {done && (isLast ? <button type="button" onClick={onFinal} className="btn-secondary">{t('konspekt.final')} <FiArrowRight/></button> : <button type="button" onClick={onNext} className="btn-secondary">{t('konspekt.nextTopic')} <FiArrowRight/></button>)}
+          {midtermAfter && <button type="button" onClick={onMidterm} className="btn-secondary"><FiEdit/> {t('konspekt.midterm')}</button>}
+          {(isLast ? <button type="button" onClick={onFinal} className="btn-secondary">{t('konspekt.final')} <FiArrowRight/></button> : <button type="button" onClick={onNext} className="btn-secondary">{t('konspekt.nextTopic')} <FiArrowRight/></button>)}
         </div>
       </div>}
     </div>

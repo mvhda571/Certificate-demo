@@ -2,6 +2,7 @@
 // Baholash, ball, XP va vaqt (deadline) faqat serverda; izoh va to'g'ri javob test yakunlangach qaytadi.
 import { randomUUID } from 'node:crypto';
 import { isPro, konspektCourses } from '../../src/data/konspekt/index.js';
+import { answerText, selectedText } from '../../src/utils/examResult.js';
 import { buildQuestionSet } from '../../src/utils/quizGenerator.js';
 import { generateExam } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
@@ -229,8 +230,8 @@ export async function submitSession(sql, user, body) {
     await insertAttempt(sql, user.id, {
       clientId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
       score: graded.earned, total: graded.max, percent: graded.percent, source: 'server', createdAt: null,
-      answersText: JSON.stringify(graded.details.map((d) => ({ index: d.index, selected: d.type === 'essay' ? null : d.selected, correct: d.correct }))),
-      mistakesText: JSON.stringify(graded.details.filter((d) => !d.correct).map((d) => ({ text: d.text, topic: d.topic, options: d.options || null, answer: d.answer, explanation: d.explanation }))),
+      answersText: JSON.stringify(graded.details.map((d) => ({ index: d.index, question: d.text, selected: d.type === 'essay' ? null : d.selected, correct: d.correct, isCorrect: d.correct }))),
+      mistakesText: JSON.stringify(graded.details.filter((d) => !d.correct).map((d) => ({ text: d.text, topic: d.topic, options: d.options || null, answer: d.answer, back: answerText(d), selectedOption: typeof d.selected === 'number' ? d.selected : null, selectedText: selectedText(d), explanation: d.explanation }))),
     });
     let reward = { awarded: 0 };
     try {

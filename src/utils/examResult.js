@@ -1,6 +1,7 @@
 export const LETTERS = 'ABCDEFGHIJ'
 
-// Taxminiy daraja: haqiqiy imtihonda ball Rasch modeli bilan hisoblanadi, bu foiz bo'yicha taxmin xolos.
+// Taxminiy daraja: rasmiy chegaralar 75 ballik shkalada (A+ 70, A 65, B+ 60, B 55, C+ 50, C 46), bu yerda ular foizga o'tkazilgan.
+// Haqiqiy imtihonda ball Rasch modeli bilan hisoblanadi, shuning uchun bu taxmin xolos.
 export function estimateGrade(percent) {
   if (percent >= 93) return 'A+'
   if (percent >= 86) return 'A'
@@ -18,10 +19,18 @@ export function answerText(detail) {
   return parts.map(value => (Array.isArray(value) ? value[0] : value)).join('; ')
 }
 
+// O'quvchi javobi matn ko'rinishida; javob berilmagan bo'lsa null.
+export function selectedText(detail) {
+  if (detail.type === 'single') return detail.selected == null ? null : detail.options[detail.selected] ?? null
+  if (!Array.isArray(detail.selected)) return null
+  if (detail.type === 'matching') return detail.selected.every(value => value == null) ? null : detail.selected.map((value, i) => `${i + 1}–${value == null ? '?' : LETTERS[value]}`).join(', ')
+  return detail.selected.some(value => String(value ?? '').trim()) ? detail.selected.map(value => String(value ?? '').trim() || '—').join('; ') : null
+}
+
 // Server natijasidan xatolar daftari va urinishlar tarixi uchun yozuv.
 export function attemptFromResult(result, extra = {}) {
   const errors = result.details.filter(d => !d.correct).map((d, i) => ({
-    id: `${result.sessionId}-${i}`, text: d.text, options: d.options || [], answer: d.answer, selectedOption: typeof d.selected === 'number' ? d.selected : null,
+    id: `${result.sessionId}-${i}`, text: d.text, options: d.options || [], answer: d.answer, selectedOption: typeof d.selected === 'number' ? d.selected : null, selectedText: selectedText(d),
     explanation: d.explanation, topic: d.topic, topicId: d.topicId, front: d.text, back: answerText(d),
   }))
   return {

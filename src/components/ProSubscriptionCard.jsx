@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { FiAlertTriangle, FiCheck, FiClock, FiCopy, FiCreditCard, FiGift, FiStar, FiUpload, FiX } from 'react-icons/fi'
 import { useUserStore } from '../store/useUserStore'
@@ -13,31 +14,30 @@ async function fetchPremiumInfo() {
   return data
 }
 
-const BASE_FEATURES = ['Barcha fanlar konspekti', 'Mavzu testlari, oraliq va yakuniy test', 'Flashcardlar va xatolar daftari', 'AI Tutor — kuniga 10 ta savol']
-
 // Holat qatori: sinov (qolgan kunlar), faol obuna yoki tugagan.
 export function AccessStatus({ access, compact = false }) {
+  const { t } = useTranslation()
   if (access.status === 'trial') {
     const total = access.trialDays || 10
     const percent = Math.max(4, Math.min(100, (access.daysLeft / total) * 100))
     return <div className={`rounded-2xl border border-emerald-200 bg-emerald-50 p-4 dark:border-emerald-500/30 dark:bg-emerald-500/10 ${compact ? '' : 'sm:p-5'}`}>
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <p className="flex items-center gap-2 font-bold text-emerald-800 dark:text-emerald-200"><FiGift/> Bepul sinov: {access.daysLeft} kun qoldi</p>
-        <p className="text-xs text-emerald-700 dark:text-emerald-300">{formatLongDate(access.endsAt)} gacha</p>
+        <p className="flex items-center gap-2 font-bold text-emerald-800 dark:text-emerald-200"><FiGift/> {t('sub.trialLeft', { count: access.daysLeft })}</p>
+        <p className="text-xs text-emerald-700 dark:text-emerald-300">{t('sub.until', { date: formatLongDate(access.endsAt) })}</p>
       </div>
       <div className="mt-3 h-2 overflow-hidden rounded-full bg-white dark:bg-slate-800"><span className="block h-full rounded-full bg-emerald-500" style={{ width: `${percent}%` }}/></div>
     </div>
   }
   if (access.status === 'paid') {
     return <div className="rounded-2xl border border-blue-200 bg-blue-50 p-4 dark:border-blue-500/30 dark:bg-blue-500/10">
-      <p className="flex items-center gap-2 font-bold text-blue-800 dark:text-blue-200"><FiCheck/> Obuna faol — {formatLongDate(access.endsAt)} gacha</p>
-      <p className="mt-1 text-xs text-blue-700 dark:text-blue-300">Yana {access.daysLeft} kun. Muddat tugashidan oldin uzaytirsangiz, kunlar qo‘shilib ketadi.</p>
+      <p className="flex items-center gap-2 font-bold text-blue-800 dark:text-blue-200"><FiCheck/> {t('sub.active', { date: formatLongDate(access.endsAt) })}</p>
+      <p className="mt-1 text-xs text-blue-700 dark:text-blue-300">{t('sub.activeText', { count: access.daysLeft })}</p>
     </div>
   }
   if (access.status === 'expired') {
     return <div role="alert" className="rounded-2xl border border-red-200 bg-red-50 p-4 dark:border-red-500/30 dark:bg-red-500/10">
-      <p className="flex items-center gap-2 font-bold text-red-700 dark:text-red-300"><FiAlertTriangle/> Bepul sinov muddati tugadi</p>
-      <p className="mt-1 text-sm text-red-700/90 dark:text-red-200/90">Darslar, testlar va AI Tutor’dan foydalanishni davom ettirish uchun oylik obunani faollashtiring. Natijalaringiz va XP saqlanib qoladi.</p>
+      <p className="flex items-center gap-2 font-bold text-red-700 dark:text-red-300"><FiAlertTriangle/> {t('sub.ended')}</p>
+      <p className="mt-1 text-sm text-red-700/90 dark:text-red-200/90">{t('sub.endedText')}</p>
     </div>
   }
   return null
@@ -45,14 +45,16 @@ export function AccessStatus({ access, compact = false }) {
 
 // Header'dagi kichik belgi: sinovda qolgan kunlar yoki tugaganini ko'rsatadi.
 export function AccessChip() {
+  const { t } = useTranslation()
   const profile = useUserStore(state => state.profile)
   const access = getAccess(profile)
-  if (access.status === 'trial') return <Link to="/subscription" className="hidden shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-100 dark:bg-emerald-500/10 dark:text-emerald-300 sm:inline-flex"><FiGift/> Sinov: {access.daysLeft} kun</Link>
-  if (access.status === 'expired') return <Link to="/subscription" className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-red-50 px-3 py-1.5 text-xs font-bold text-red-600 transition hover:bg-red-100 dark:bg-red-500/10 dark:text-red-300"><FiAlertTriangle/> Obuna kerak</Link>
+  if (access.status === 'trial') return <Link to="/subscription" className="hidden shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-100 dark:bg-emerald-500/10 dark:text-emerald-300 sm:inline-flex"><FiGift/> {t('sub.trialChip', { count: access.daysLeft })}</Link>
+  if (access.status === 'expired') return <Link to="/subscription" className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-red-50 px-3 py-1.5 text-xs font-bold text-red-600 transition hover:bg-red-100 dark:bg-red-500/10 dark:text-red-300"><FiAlertTriangle/><span className="sr-only sm:not-sr-only">{t('sub.needed')}</span></Link>
   return null
 }
 
 export function SubscriptionPanel() {
+  const { t } = useTranslation()
   const profile = useUserStore(state => state.profile)
   const refreshUser = useUserStore(state => state.refreshUser)
   const [info, setInfo] = useState(null)
@@ -83,33 +85,33 @@ export function SubscriptionPanel() {
 
   return <section className="space-y-4">
     <AccessStatus access={access}/>
-    {pending && <p className="flex items-start gap-2 rounded-2xl bg-amber-50 p-4 text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-200"><FiClock className="mt-0.5 shrink-0"/>To‘lovingiz tekshirilmoqda. Odatda 24 soat ichida javob beramiz — tasdiqlangach obuna o‘zi yoqiladi.</p>}
-    {rejected && <p className="rounded-2xl bg-red-50 p-4 text-sm text-red-700 dark:bg-red-500/10 dark:text-red-300">Oldingi so‘rov rad etildi{request.adminNote ? `: ${request.adminNote}` : '.'} Qayta yuborishingiz mumkin.</p>}
+    {pending && <p className="flex items-start gap-2 rounded-2xl bg-amber-50 p-4 text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-200"><FiClock className="mt-0.5 shrink-0"/>{t('sub.pending')}</p>}
+    {rejected && <p className="rounded-2xl bg-red-50 p-4 text-sm text-red-700 dark:bg-red-500/10 dark:text-red-300">{t('sub.rejected', { note: request.adminNote ? `: ${request.adminNote}` : '', interpolation: { escapeValue: false } })}</p>}
     {loadError && <p role="alert" className="text-sm text-red-600">{loadError}</p>}
 
     <div className="grid gap-4 lg:grid-cols-3">
       <PlanCard
-        icon={FiGift} tone="emerald" title="Bepul sinov" price="0 so‘m" period={`${access.trialDays || 10} kun`}
-        badge={access.status === 'trial' ? 'Hozirgi' : ''}
-        features={BASE_FEATURES}
-        footer={<p className="text-center text-xs text-slate-500">Ro‘yxatdan o‘tganda avtomatik boshlanadi. Karta kerak emas.</p>}
+        icon={FiGift} tone="emerald" title={t('sub.trialName')} price={t('sub.som', { price: 0 })} period={t('sub.daysCount', { count: access.trialDays || 10 })}
+        badge={access.status === 'trial' ? t('sub.current') : ''}
+        features={t('sub.trialFeatures', { returnObjects: true })}
+        footer={<p className="text-center text-xs text-slate-500">{t('sub.trialFoot')}</p>}
       />
       <PlanCard
-        icon={FiStar} tone="blue" title="Standart" price={`${formatNumber(price)} so‘m`} period={`${days} kun`}
-        badge={access.status === 'paid' ? 'Faol' : 'Tavsiya'} highlighted
-        features={['Sinovdagi hamma narsa', ...BASE_FEATURES.slice(1, 3), 'Har kuni cheklovsiz o‘qish']}
+        icon={FiStar} tone="blue" title={t('sub.standard')} price={t('sub.som', { price: formatNumber(price) })} period={t('sub.daysCount', { count: days })}
+        badge={access.status === 'paid' ? t('sub.activeBadge') : t('sub.recommended')} highlighted
+        features={t('sub.standardFeatures', { returnObjects: true })}
         footer={info && !pending
           ? info.cards.length > 0
-            ? <button type="button" onClick={() => setOpen(true)} className="btn-primary w-full justify-center">{access.status === 'paid' ? 'Muddatni uzaytirish' : 'Obuna bo‘lish'}</button>
-            : <p className="text-center text-xs text-slate-500">To‘lov kartasi hali qo‘shilmagan. Administrator tez orada qo‘shadi.</p>
-          : pending ? <p className="text-center text-xs font-semibold text-amber-700 dark:text-amber-300">Chek tekshirilmoqda…</p> : null}
+            ? <button type="button" onClick={() => setOpen(true)} className="btn-primary w-full justify-center">{access.status === 'paid' ? t('sub.extend') : t('sub.buy')}</button>
+            : <p className="text-center text-xs text-slate-500">{t('sub.noCard')}</p>
+          : pending ? <p className="text-center text-xs font-semibold text-amber-700 dark:text-amber-300">{t('sub.checking')}</p> : null}
       />
     </div>
 
     <div className="card-panel p-5">
-      <h3 className="font-bold">To‘lov qanday ishlaydi?</h3>
+      <h3 className="font-bold">{t('sub.how')}</h3>
       <ol className="mt-3 grid gap-3 text-sm sm:grid-cols-3">
-        {['“Obuna bo‘lish” tugmasini bosing va ko‘rsatilgan kartaga pul o‘tkazing.', 'To‘lov chekining skrinshotini yuklang.', 'Administrator 24 soat ichida tekshiradi — tasdiqlangach obuna o‘zi yoqiladi.'].map((text, index) => <li key={text} className="flex gap-3 rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-emerald-500 text-xs font-black text-white">{index + 1}</span><span className="text-slate-600 dark:text-slate-300">{text}</span></li>)}
+        {t('sub.steps', { returnObjects: true }).map((text, index) => <li key={text} className="flex gap-3 rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-emerald-500 text-xs font-black text-white">{index + 1}</span><span className="text-slate-600 dark:text-slate-300">{text}</span></li>)}
       </ol>
     </div>
     {open && info && <CheckoutDialog info={info} onClose={() => setOpen(false)} onSubmitted={() => { setOpen(false); setReloadKey(key => key + 1) }}/>}

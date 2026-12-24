@@ -2,6 +2,7 @@
 // Narx, kunlar va limitlar matnga yozilmaydi — ular koddan (premiumPriceSom, trialDays, dailyLimit) parametr bo'lib keladi.
 
 const uz = {
+  passwordResetCode: '🔐 Parolni tiklash kodi: <b>{code}</b>\nKod {minutes} daqiqa amal qiladi. Uni hech kimga bermang. Siz so‘ramagan bo‘lsangiz, bu xabarga e’tibor bermang.',
   menuTest: '📝 Test',
   menuStats: '📊 Natijam',
   menuTutor: '🤖 AI Tutor',
@@ -215,6 +216,7 @@ const uz = {
 };
 
 const ru = {
+  passwordResetCode: '🔐 Код для сброса пароля: <b>{code}</b>\nКод действует {minutes} минут. Никому его не сообщайте. Если вы его не запрашивали, просто проигнорируйте сообщение.',
   menuTest: '📝 Тест',
   menuStats: '📊 Мои результаты',
   menuTutor: '🤖 AI Tutor',
@@ -428,6 +430,7 @@ const ru = {
 };
 
 const en = {
+  passwordResetCode: '🔐 Password reset code: <b>{code}</b>\nIt is valid for {minutes} minutes. Do not share it. If you did not request it, ignore this message.',
   menuTest: '📝 Test',
   menuStats: '📊 My results',
   menuTutor: '🤖 AI Tutor',

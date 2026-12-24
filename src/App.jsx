@@ -151,7 +151,7 @@ function App() {
     <BrowserRouter>
       <PageViews />
       <div className="min-h-screen bg-[#F8FAFC] text-slate-950 transition-colors dark:bg-slate-950 dark:text-slate-100">
-        <div className={`mx-auto flex min-h-screen max-w-[1600px] ${examFullscreen ? 'p-0' : 'gap-6 p-3 sm:p-5 lg:p-8'}`}>
+        <div className={`mx-auto flex min-h-screen max-w-[1600px] ${examFullscreen ? 'p-0' : 'p-3 sm:p-5 lg:gap-6 lg:p-8'}`}>
           {!examFullscreen && <Sidebar />}
 
           {/* Pastki menyu ostida kontent qolib ketmasligi uchun mobil ekranda pastdan joy qoldiriladi. */}

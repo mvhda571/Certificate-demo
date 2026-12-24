@@ -17,7 +17,7 @@ function toEntry(item, meta) {
     key: keyOf(meta.subject, text),
     question: text,
     options,
-    selected: item.selectedOption == null ? null : options[item.selectedOption] ?? null,
+    selected: item.selectedText ?? (item.selectedOption == null ? null : options[item.selectedOption] ?? null),
     correct: item.back || options[correctIndex] || '',
     explanation: item.explanation || '',
     imageUrl: item.questionImageUrl || '',
