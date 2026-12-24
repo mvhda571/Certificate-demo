@@ -1,5 +1,5 @@
 // Milliy sertifikat formatlari. Manbalar va aniqlik darajasi: docs/milliy-sertifikat-reja.md
-// (matematika, kimyo, biologiya — rasmiy spetsifikatsiya; fizika, tarix, ona tili — ikkilamchi sharhlar).
+// (matematika, kimyo, biologiya, tarix — rasmiy spetsifikatsiya; ona tili — rasmiy namuna; fizika — ikkilamchi sharhlar).
 // Mock imtihon ham, AI Tutor'ning "tasdiqlangan faktlari" ham shu yerdan oladi.
 const CLOSED = 'tasks 1-32 closed single-answer (4 options), 33-35 matching (shared options A-F)';
 const AB = `${CLOSED}, 36-45 open short-answer with parts a and b`;
@@ -11,5 +11,5 @@ export const MOCK_FORMATS = {
   kimyo: { title: title('Kimyo'), total: 43, minutes: 180, split: SCIENCE },
   biologiya: { title: title('Biologiya'), total: 43, minutes: 180, split: SCIENCE },
   tarix: { title: title('Tarix'), total: 45, minutes: 90, split: AB },
-  'ona-tili': { title: title('Ona tili va adabiyot'), total: 45, minutes: 180, split: `${CLOSED}, 36-44 open short-answer with parts a and b, 45 essay` },
+  'ona-tili': { title: title('Ona tili va adabiyot'), total: 45, minutes: 180, split: `${CLOSED}, 36-39 open short-answer, 40-44 open short-answer with parts a and b, 45 essay` },
 };

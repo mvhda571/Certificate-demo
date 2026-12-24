@@ -11,10 +11,12 @@ import { paper as math20250223v2 } from './papers/math-2025-02-23-2.mjs';
 import { paper as math20250524s1 } from './papers/math-2025-05-24-1.mjs';
 import { paper as math20250524s2 } from './papers/math-2025-05-24-2.mjs';
 import { paper as math20250525s1 } from './papers/math-2025-05-25-1.mjs';
+import { paper as tarix1 } from './papers/tarix-1.mjs';
+import { paper as onaTili1 } from './papers/ona-tili-1.mjs';
 import { rng, Retry } from './kit.mjs';
 
-// Sanali variantlar: tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
-export const PAPERS = { matematika: [math20250223, math20250223v2, math20250524s1, math20250524s2, math20250525s1] };
+// Qo'lda yozilgan variantlar (`date` bo'lsa — sanali): tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
+export const PAPERS = { matematika: [math20250223, math20250223v2, math20250524s1, math20250524s2, math20250525s1], tarix: [tarix1], 'ona-tili': [onaTili1] };
 
 // Bo'limlar: [oxirgi topshiriq raqami, nomi] ketma-ketligi.
 const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
@@ -22,21 +24,24 @@ const templatesOf = (...modules) => Object.fromEntries(modules.flatMap(Object.en
 const EASY = new Set([1, 5, 6, 10, 12, 16, 18, 20, 24, 25]);
 // Matematika ballari rasmiy; qolganlarida topshiriq ballari e'lon qilinmagan, shuning uchun jami 100 ga keltirilgan taxminiy ball.
 const mathWeights = (n, item) => (item.type === 'open' ? [1.5, 1.7] : [EASY.has(n) ? 1.3 : 2.2]);
-const evenWeights = (n, item) => (item.type === 'essay' ? [] : item.type === 'open' ? [1.5, 1.5] : [2]);
+const evenWeights = (n, item) => (item.type === 'essay' ? [] : item.type === 'open' && item.parts ? [1.5, 1.5] : [2]);
+// Tarix ballari rasmiy spetsifikatsiyadan: siyosiy 70,2; ijtimoiy-iqtisodiy 12,7; moslashtirish 6,6; madaniyat 10,5 — jami 100.
+const T13 = new Set([1, 3, 12, 14, 21, 24, 25, 28, 29, 32]); const T32 = new Set([5, 6, 11, 13, 16, 19, 20, 37, 38, 39]);
+const historyWeights = (n) => (n >= 36 ? (T32.has(n) ? [1.5, 1.7] : [1.1, 1.1]) : [T13.has(n) ? 1.3 : T32.has(n) ? 3.2 : 2.2]);
 // Kimyo va biologiya: 40 ta test 75 ball, uchta yozma ish 75 ball.
 const scienceWeights = (n, item) => (item.type === 'written' ? item.points : [1.875]);
 
 const M = { num: 'Sonlar va amallar', alg: 'Algebraik shakl almashtirishlar', eq: 'Tenglama va tengsizliklar', fn: 'Funksiyalar', an: 'Matematik analiz asoslari', geo: 'Geometriya', data: 'To‘plam, mulohazalar, kombinatorika va ehtimollik' };
 const P = { mech: 'Mexanika', mol: 'Molekulyar fizika va termodinamika', el: 'Elektr va magnetizm', opt: 'Optika va nisbiylik nazariyasi', q: 'Kvant, atom va yadro fizikasi', logic: 'Mantiqiy va moslashtirish topshiriqlari' };
 const K = { gen: 'Umumiy kimyo', inorg: 'Anorganik kimyo', org: 'Organik kimyo', an: 'Kimyoviy tahlil', match: 'Moslashtirish topshiriqlari' };
-const H = { pol: 'Siyosiy tarix', eco: 'Ijtimoiy-iqtisodiy tarix', cult: 'Madaniyat tarixi', match: 'Moslashtirish topshiriqlari' };
+const H = { pol: 'Siyosiy tarix', eco: 'Ijtimoiy-iqtisodiy tarix', cult: 'Madaniy tarix', match: 'Moslashtirish topshiriqlari' };
 
 export const SUBJECTS = {
   matematika: { prefix: 'MATH', variants: 6, templates: templatesOf(algebra, geometry), weights: mathWeights, section: ranges([[2, M.num], [13, M.alg], [19, M.eq], [21, M.fn], [23, M.an], [30, M.geo], [32, M.data], [35, M.geo], [37, M.eq], [38, M.fn], [40, M.an], [44, M.geo], [45, M.data]]) },
   fizika: { prefix: 'FIZ', variants: 4, templates: templatesOf(fizika), weights: evenWeights, section: ranges([[10, P.mech], [15, P.mol], [25, P.el], [28, P.opt], [31, P.q], [35, P.logic], [38, P.mech], [40, P.mol], [42, P.el], [44, P.opt], [45, P.q]]) },
   kimyo: { prefix: 'KIM', variants: 4, templates: templatesOf(kimyo), weights: scienceWeights, section: ranges([[13, K.gen], [19, K.inorg], [29, K.org], [32, K.an], [35, K.match], [37, K.gen], [38, K.inorg], [40, K.org], [43, 'Yozma ish']]) },
   biologiya: { prefix: 'BIO', variants: 3, templates: templatesOf(biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
-  tarix: { prefix: 'TAR', variants: 3, templates: templatesOf(tarix), weights: evenWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
+  tarix: { prefix: 'TAR', variants: 3, templates: templatesOf(tarix), weights: historyWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
   'ona-tili': { prefix: 'ONA', variants: 3, templates: templatesOf(onaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
 };
 export const slotsOf = (subject) => Object.keys(SUBJECTS[subject].templates).map(Number).sort((a, b) => a - b);
@@ -64,7 +69,7 @@ const hintOf = (subject, item) => (item.type !== 'open' && item.type !== 'writte
 // Sanali variantni saqlanadigan ko'rinishga o'tkazadi.
 const fromPaper = (subject, { idPrefix, date, items }, id) => {
   const { weights, section } = SUBJECTS[subject];
-  return { id, date, questions: items.map(({ chk, topic, ...item }, i) => {
+  return { id, date, questions: items.map(({ chk, src, topic, ...item }, i) => {
     if (!chk.length || verify({ chk }).length) throw new Error(`javob tekshiruvdan o'tmadi: ${idPrefix}-${i + 1}`);
     return { id: `${idPrefix}-${i + 1}`, number: i + 1, section: section(i + 1), topic, weights: weights(i + 1, item), ...item, ...hintOf(subject, item) };
   }) };

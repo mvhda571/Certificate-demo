@@ -5,6 +5,8 @@ import katex from 'katex';
 import { build, buildVariants, questionKey, slotsOf, SUBJECTS, verify } from '../scripts/cert/blueprint.mjs';
 import { AB, BOOK, EV } from '../scripts/cert/tarix.mjs';
 import { BOOKS, HERO } from '../scripts/cert/ona-tili.mjs';
+import { items as tarix1 } from '../scripts/cert/papers/tarix-1.mjs';
+import { items as onaTili1 } from '../scripts/cert/papers/ona-tili-1.mjs';
 import { listMockVariants, mockVariantQuestions, setAdminDecisions } from '../server/content/questionBank.mjs';
 import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
 import { gradeSession, openMatches, publicQuestion } from '../server/platform/testSessions.mjs';
@@ -33,12 +35,14 @@ test('variants follow the exam structure and never repeat a question', () => {
       const list = mockVariantQuestions(id, subject);
       assert.equal(count, total, subject);
       assert.deepEqual(list.map((q) => q.number), Array.from({ length: total }, (_, i) => i + 1), subject);
-      assert.equal(Math.round(list.flatMap((q) => q.weights).reduce((a, b) => a + b, 0) * 10) / 10, science ? 150 : subject === 'ona-tili' ? 97 : 100, subject);
+      assert.equal(Math.round(list.flatMap((q) => q.weights).reduce((a, b) => a + b, 0) * 10) / 10, science ? 150 : subject === 'ona-tili' ? (id === '1' ? 93 : 97) : 100, `${subject} ${id}`);
       for (const q of list) {
         const n = q.number;
         if (n <= 35) { assert.equal(q.type, 'single', q.id); assert.equal(q.options.length, n <= 32 ? 4 : 6, q.id); assert.equal(new Set(q.options).size, q.options.length, q.id); assert.ok(q.options[q.answer], q.id); }
         else if (science) { assert.equal(q.type, n <= 40 ? 'open' : 'written', q.id); assert.equal(q.weights.length, partsOf(q).length, q.id); }
         else if (subject === 'ona-tili' && n === 45) assert.equal(q.type, 'essay');
+        // Rasmiy ona tili namunasida 36–39 bitta javobli, 40–44 a/b bandli.
+        else if (subject === 'ona-tili' && id === '1' && n <= 39) assert.ok(!q.parts && q.answer.length && q.weights.length === 1, q.id);
         else assert.deepEqual(q.parts.map((p) => p.label), ['a', 'b'], q.id);
         if (n >= 33 && n <= 35) assert.equal(q.stem, list[32].stem);
         assert.ok(partsOf(q).every((p) => p.type === 'single' || q.type === 'single' || (p.answer.length && p.answer.every((a) => openMatches(a, p.answer)))), q.id);
@@ -93,6 +97,24 @@ test('history dates and works, and literature pairs, are found in the lessons', 
   Object.values(BOOK).flat().forEach((row) => paired(lines, row));
   const literature = read(/^adabiyot-/); [...HERO, ...BOOKS].forEach((row) => paired(literature, row));
   for (const row of Object.values(AB).flat()) for (const answers of [row[3], row[5]]) assert.ok(answers.some((a) => lines.some((l) => l.includes(norm(a)))), answers[0]);
+});
+
+test('hand-written history and literature papers: every fact is found on one line of the lessons', () => {
+  const norm = (s) => String(s).toLowerCase().replace(/[‘’ʻʼ`´']/g, '‘').replace(/[*«»"“”]/g, '');
+  const root = new URL('../src/data/konspekt/', import.meta.url);
+  const lines = (re) => readdirSync(root).filter((d) => re.test(d)).flatMap((d) => readdirSync(new URL(`${d}/`, root)).filter((f) => f.endsWith('.md')).flatMap((f) => readFileSync(new URL(`${d}/${f}`, root), 'utf8').split('\n').map(norm)));
+  const missing = [];
+  for (const [items, text] of [[tarix1, lines(/^(tarix|ozbekiston|jahon)-/)], [onaTili1, lines(/^adabiyot-/)]]) for (const [i, q] of items.entries()) for (const words of q.src) if (!text.some((l) => words.every((w) => l.includes(norm(w))))) missing.push(`${i + 1}: ${words.join(' + ')}`);
+  assert.deepEqual(missing, []);
+  assert.ok(tarix1.every((q) => q.src.length), 'tarix: manbasiz savol');
+});
+
+test('history points follow the official table and answers are spread evenly', () => {
+  const list = mockVariantQuestions('1', 'tarix');
+  const sum = (name) => Math.round(list.filter((q) => q.section === name).flatMap((q) => q.weights).reduce((a, b) => a + b, 0) * 10) / 10;
+  assert.deepEqual(['Siyosiy tarix', 'Ijtimoiy-iqtisodiy tarix', 'Moslashtirish topshiriqlari', 'Madaniy tarix'].map(sum), [70.2, 12.7, 6.6, 10.5]);
+  for (const subject of ['tarix', 'ona-tili']) { const n = [0, 0, 0, 0]; mockVariantQuestions('1', subject).slice(0, 32).forEach((q) => { n[q.answer] += 1; }); assert.deepEqual(n, [8, 8, 8, 8], subject); }
+  assert.equal(list.filter((q) => q.image).length, 5);
 });
 
 test('the dated paper of 23.02.2025 is math variant 1 and matches the published answer key', () => {
