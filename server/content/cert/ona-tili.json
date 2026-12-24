@@ -5,7 +5,7 @@
    "id": "1",
    "questions": [
     {
-     "id": "MS-ONA-1-1",
+     "id": "MS-ONA-A1-1",
      "number": 1,
      "section": "Ona tili",
      "topic": "Imlo qoidalari",
@@ -15,978 +15,925 @@
      "type": "single",
      "text": "Barcha so‘zlari imlo jihatdan to‘g‘ri yozilgan qatorni toping.",
      "options": [
-      "mudofaa, manfaat, madbuot",
-      "mudofaa, manfat, matbuot",
-      "mudofa, manfaat, matbuot",
-      "mudofaa, manfaat, matbuot"
-     ],
-     "answer": 3,
-     "explanation": "To‘g‘risi: mudofaa, manfaat, matbuot."
-    },
-    {
-     "id": "MS-ONA-1-2",
-     "number": 2,
-     "section": "Ona tili",
-     "topic": "Qo‘shimchalar va qo‘shma so‘zlar imlosi",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Barcha so‘zlari chiziqcha bilan yozilishi kerak bo‘lgan qatorni toping.",
-     "options": [
-      "kun botar, ota ona, asta sekin",
-      "temir yo‘l, qop qora, ota ona",
-      "ota ona, qop qora, besh olti",
-      "bel bog‘, besh olti, katta kichik"
-     ],
-     "answer": 2,
-     "explanation": "Ota-ona, qop-qora, besh-olti. Temir yo‘l ajratib, belbog‘ va kunbotar qo‘shib yoziladi."
-    },
-    {
-     "id": "MS-ONA-1-3",
-     "number": 3,
-     "section": "Ona tili",
-     "topic": "Lug‘at boyligi: so‘zlarning ma’no munosabati",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Paronim so‘zlar juftini toping.",
-     "options": [
-      "abzal – afzal",
-      "katta – ulkan",
-      "chehra – yuz",
-      "achchiq – shirin"
+      "taassurot, mutolaa, jur’at",
+      "taasurot, mas’ul, jur’at",
+      "mutolaa, jur’at, ma’sul",
+      "taassurot, mutola, mas’ul"
      ],
      "answer": 0,
-     "explanation": "Paronimlar talaffuzi o‘xshash, ma’nosi har xil so‘zlar: abzal (ot anjomi) – afzal (yaxshiroq)."
+     "explanation": "To‘g‘ri shakllar: taassurot, mutolaa, jur’at, mas’ul. Qolgan qatorlarda «mutola», «ma’sul», «taasurot» xato yozilgan."
     },
     {
-     "id": "MS-ONA-1-4",
-     "number": 4,
+     "id": "MS-ONA-A1-2",
+     "number": 2,
      "section": "Ona tili",
-     "topic": "Iboralar",
+     "topic": "Imlo qoidalari",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Ko‘klarga ko‘tarmoq» iborasining ma’nosini toping.",
+     "text": "Gapning qaysi raqamli qismida imlo xatosi bor?\n(1) Ertalab bobom bog‘ga chiqib, (2) qurib qolgan shoxlarni kesdi, (3) gullarning tagini yumshatdi (4) va choshgohda bozorga ketti.",
      "options": [
-      "yordam bermoq",
-      "orzu qilmoq",
-      "yuqoriga ko‘tarilmoq",
-      "haddan ortiq maqtamoq"
+      "2",
+      "1",
+      "3",
+      "4"
      ],
      "answer": 3,
-     "explanation": "Ko‘klarga ko‘tarmoq — maqtamoq."
+     "explanation": "Talaffuzda «ketti» eshitilsa ham, «ketdi» yoziladi (ket + -di)."
     },
     {
-     "id": "MS-ONA-1-5",
-     "number": 5,
+     "id": "MS-ONA-A1-3",
+     "number": 3,
      "section": "Ona tili",
-     "topic": "Til birliklari uslubiyati",
+     "topic": "Sinonimlar",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Uslubiy jihatdan to‘g‘ri tuzilgan gapni toping.",
+     "text": "O‘zaro ma’nodosh so‘zlar juftini toping.",
      "options": [
-      "U do‘stini ishondi.",
-      "Biz tabiatni asrashimiz kerak.",
-      "Biz tabiatdan asrashimiz kerak.",
-      "Men uni yordam berdim."
+      "tub – tup",
+      "asr – asir",
+      "viqor – ulug‘vorlik",
+      "azim – azm"
      ],
-     "answer": 1,
-     "explanation": "Asramoq fe’li tushum kelishigini, ishonmoq va yordam bermoq jo‘nalish kelishigini talab qiladi."
+     "answer": 2,
+     "explanation": "Viqor va ulug‘vorlik — ma’nodosh. Qolganlari shaklan o‘xshash, ma’nosi har xil so‘zlar (paronimlar)."
     },
     {
-     "id": "MS-ONA-1-6",
+     "id": "MS-ONA-A1-4",
+     "number": 4,
+     "section": "Ona tili",
+     "topic": "Antonimlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "So‘zlarning zid ma’noli jufti noto‘g‘ri berilgan qatorni toping.",
+     "options": [
+      "saxiy – baxil",
+      "sergak – hushyor",
+      "tanqis – mo‘l",
+      "mag‘rur – kamtar"
+     ],
+     "answer": 1,
+     "explanation": "Sergak va hushyor — ma’nodosh so‘zlar, qolgan juftliklar zid ma’noli."
+    },
+    {
+     "id": "MS-ONA-A1-5",
+     "number": 5,
+     "section": "Ona tili",
+     "topic": "So‘z yasalishi uslubiyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "So‘z yasovchi qo‘shimcha noto‘g‘ri qo‘llangan gapni toping.",
+     "options": [
+      "Qo‘shnimiz yoshligidan savdogar bo‘lgan.",
+      "Bog‘da yodgorlikni haykaltarosh ko‘zdan kechirdi.",
+      "Taqinchoqni mashhur zargar yasagan.",
+      "Buvim mahallaning mohir tikuvgari edi."
+     ],
+     "answer": 3,
+     "explanation": "Tik- fe’lidan kasb oti -uvchi bilan yasaladi: tikuvchi. Savdogar, zargar, haykaltarosh — to‘g‘ri."
+    },
+    {
+     "id": "MS-ONA-A1-6",
      "number": 6,
+     "section": "Ona tili",
+     "topic": "So‘z qo‘llash",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "So‘z noo‘rin qo‘llangan gapni toping.",
+     "options": [
+      "Bu taklif avvalgisidan afzalroq.",
+      "Ustaxonada egar-abzal ta’mirlanadi.",
+      "Chavandoz otga yangi afzal urdi.",
+      "Sog‘liq boylikdan afzal."
+     ],
+     "answer": 2,
+     "explanation": "Ot anjomi — abzal; «afzal» esa «yaxshi, ustun» ma’nosini bildiradi. Bu so‘zlar paronim."
+    },
+    {
+     "id": "MS-ONA-A1-7",
+     "number": 7,
+     "section": "Ona tili",
+     "topic": "So‘z tarkibi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«Do‘stlarimdan» so‘zi haqidagi noto‘g‘ri hukmni toping.",
+     "options": [
+      "Egalik qo‘shimchasi birinchi shaxs birlikni bildiradi.",
+      "Tarkibida ko‘plik qo‘shimchasi bor.",
+      "Tarkibida so‘z yasovchi qo‘shimcha bor.",
+      "So‘z chiqish kelishigida qo‘llangan."
+     ],
+     "answer": 2,
+     "explanation": "Do‘st + -lar (ko‘plik) + -im (egalik) + -dan (chiqish kelishigi): hammasi shakl yasovchi qo‘shimcha."
+    },
+    {
+     "id": "MS-ONA-A1-8",
+     "number": 8,
+     "section": "Ona tili",
+     "topic": "Fe’l",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«O‘qituvchi o‘quvchilarga she’r yodlatdi» gapidagi fe’l haqidagi noto‘g‘ri hukmni toping.",
+     "options": [
+      "O‘timli fe’l hisoblanadi.",
+      "Hozirgi zamon shaklida qo‘llangan.",
+      "Bo‘lishli shaklda qo‘llangan.",
+      "Orttirma nisbatda qo‘llangan."
+     ],
+     "answer": 1,
+     "explanation": "Yodla + -t (orttirma nisbat) + -di (o‘tgan zamon). Nimani yodlatdi? — she’r(ni): o‘timli."
+    },
+    {
+     "id": "MS-ONA-A1-9",
+     "number": 9,
+     "section": "Ona tili",
+     "topic": "Ot",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«O‘zbekistonning go‘zal shaharlari sayyohlarni o‘ziga tortadi» gapi haqidagi noto‘g‘ri hukmni toping.",
+     "options": [
+      "«Shaharlari» so‘zi egalik qo‘shimchasini olgan.",
+      "«Sayyohlarni» so‘zi tushum kelishigida.",
+      "Gapdagi barcha otlar turdosh ot.",
+      "Gapda qaratqich kelishigidagi ot bor."
+     ],
+     "answer": 2,
+     "explanation": "O‘zbekiston — atoqli ot. O‘zbekistonning (qaratqich) shaharlari (qaralmish, egalik qo‘shimchasi bilan)."
+    },
+    {
+     "id": "MS-ONA-A1-10",
+     "number": 10,
+     "section": "Ona tili",
+     "topic": "So‘z birikmasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ikkala birikma ham boshqaruv yo‘li bilan bog‘langan qatorni toping.",
+     "options": [
+      "tez yurmoq, bog‘ning guli",
+      "onaning mehri, uyga kirmoq",
+      "ishdan qaytmoq, do‘st uchun qilmoq",
+      "oqil odam, xatni yozmoq"
+     ],
+     "answer": 2,
+     "explanation": "Boshqaruvda tobe so‘z kelishik yoki ko‘makchi bilan keladi. Onaning mehri, bog‘ning guli — moslashuv; oqil odam, tez yurmoq — bitishuv."
+    },
+    {
+     "id": "MS-ONA-A1-11",
+     "number": 11,
+     "section": "Ona tili",
+     "topic": "Gap qurilishi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«Daraxtlar kurtak chiqardi, lekin tog‘larda hali qor erimagan edi» gapi haqidagi noto‘g‘ri hukmni toping.",
+     "options": [
+      "Qismlari zidlov bog‘lovchisi bilan bog‘langan.",
+      "Har bir qismining o‘z egasi bor.",
+      "Ergashgan qo‘shma gap hisoblanadi.",
+      "Ikki sodda gapdan tashkil topgan."
+     ],
+     "answer": 2,
+     "explanation": "«Lekin» — zidlov bog‘lovchisi, gap — bog‘langan qo‘shma gap. Egalari: daraxtlar, qor."
+    },
+    {
+     "id": "MS-ONA-A1-12",
+     "number": 12,
      "section": "Ona tili",
      "topic": "Tinish belgilari",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Tinish belgisi to‘g‘ri qo‘llangan gapni toping.",
-     "options": [
-      "Baxtimizga o‘sha, kuni havo ochiq bo‘ldi.",
-      "Baxtimizga o‘sha kuni havo ochiq, bo‘ldi.",
-      "Baxtimizga, o‘sha kuni havo ochiq bo‘ldi.",
-      "Baxtimizga o‘sha kuni, havo ochiq bo‘ldi."
-     ],
-     "answer": 2,
-     "explanation": "«Baxtimizga» — kirish so‘z, u vergul bilan ajratiladi."
-    },
-    {
-     "id": "MS-ONA-1-7",
-     "number": 7,
-     "section": "Ona tili",
-     "topic": "So‘z tarkibi va yasalishi. Fe’lning vazifa shakllari",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Ravishdosh qatnashgan gapni toping.",
-     "options": [
-      "U kuldi va javob berdi.",
-      "Kulgan bola javob berdi.",
-      "U kulib javob berdi.",
-      "Kulish salomatlikka foydali."
-     ],
-     "answer": 2,
-     "explanation": "«Kulib» — ravishdosh, ravish holi vazifasida."
-    },
-    {
-     "id": "MS-ONA-1-8",
-     "number": 8,
-     "section": "Ona tili",
-     "topic": "Fe’l nisbatlari",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Majhul nisbatdagi fe’l qatnashgan gapni toping.",
-     "options": [
-      "Xat kecha yozildi.",
-      "Ular birga xat yozishdi.",
-      "U kecha xat yozdi.",
-      "U singlisiga xat yozdirdi."
-     ],
-     "answer": 0,
-     "explanation": "-il qo‘shimchasi majhul nisbat hosil qilgan: harakat bajaruvchisi noma’lum."
-    },
-    {
-     "id": "MS-ONA-1-9",
-     "number": 9,
-     "section": "Ona tili",
-     "topic": "Kelishik shakllari",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Tushum kelishigi belgisiz qo‘llangan gapni toping.",
-     "options": [
-      "Kitob stol ustida turibdi.",
-      "Kitobni javonga qo‘ydim.",
-      "Kitobning muqovasi chiroyli.",
-      "Dam olish kuni kitob o‘qidim."
-     ],
-     "answer": 3,
-     "explanation": "«Kitob(ni) o‘qidim» — vositasiz to‘ldiruvchi belgisiz qo‘llangan."
-    },
-    {
-     "id": "MS-ONA-1-10",
-     "number": 10,
-     "section": "Ona tili",
-     "topic": "Gap bo‘laklari va so‘z birikmasi",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Moslashuv yo‘li bilan bog‘langan so‘z birikmasini toping.",
-     "options": [
-      "maktabning bog‘i",
-      "chiroyli gul",
-      "tez yurmoq",
-      "kitobni o‘qimoq"
-     ],
-     "answer": 0,
-     "explanation": "Qaratqich va qaralmish moslashuv yo‘li bilan bog‘lanadi. Kitobni o‘qimoq — boshqaruv, qolganlari — bitishuv."
-    },
-    {
-     "id": "MS-ONA-1-11",
-     "number": 11,
-     "section": "Ona tili",
-     "topic": "Qo‘shma gaplar",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "«Agar vaqtida kelsang, birga boramiz» gapining turini toping.",
-     "options": [
-      "bog‘langan qo‘shma gap",
-      "shart ergash gapli qo‘shma gap",
-      "sabab ergash gapli qo‘shma gap",
-      "bog‘lovchisiz qo‘shma gap"
-     ],
-     "answer": 1,
-     "explanation": "-sa qo‘shimchasi va «agar» bog‘lovchisi shart ma’nosini bildiradi."
-    },
-    {
-     "id": "MS-ONA-1-12",
-     "number": 12,
-     "section": "Ona tili",
-     "topic": "O‘zlashtirma gap va lug‘aviy qatlamlar",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Barcha so‘zlari tarixiy so‘z (istorizm) bo‘lgan qatorni toping.",
-     "options": [
-      "qozikalon, vazirlik, bino",
-      "qozikalon, mirshab, sadoq",
-      "suv, non, sadoq",
-      "kompyuter, internet, sayt"
-     ],
-     "answer": 1,
-     "explanation": "Bu so‘zlar bildirgan tushunchalarning o‘zi hozir yo‘q."
-    },
-    {
-     "id": "MS-ONA-1-13",
-     "number": 13,
-     "section": "Adabiyot",
-     "topic": "Adabiyot nazariyasi",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "She’rda maqol va hikmatli so‘z keltirish san’atini toping.",
-     "options": [
-      "irsoli masal",
-      "tanosub",
-      "tashbih",
-      "mubolag‘a"
-     ],
-     "answer": 0,
-     "explanation": "Irsoli masal — misrada maqol yoki hikmat qo‘llash."
-    },
-    {
-     "id": "MS-ONA-1-14",
-     "number": 14,
-     "section": "Adabiyot",
-     "topic": "Asar qahramonlari",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Qahramonlarni asarlar bilan moslashtiring.\n1) Alomat;\n2) Ikromjon;\n3) Go‘ro‘g‘li.\na) «Temir xotin»;\nb) «Ufq»;\nc) «Go‘ro‘g‘lining tug‘ilishi».",
-     "options": [
-      "1–a, 2–b, 3–c",
-      "1–a, 2–c, 3–b",
-      "1–b, 2–c, 3–a",
-      "1–c, 2–a, 3–b"
-     ],
-     "answer": 0,
-     "explanation": "Alomat — «Temir xotin»; Ikromjon — «Ufq»; Go‘ro‘g‘li — «Go‘ro‘g‘lining tug‘ilishi»."
-    },
-    {
-     "id": "MS-ONA-1-15",
-     "number": 15,
-     "section": "Adabiyot",
-     "topic": "Asar va muallif",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Chinor»;\n2) «Abulfayzxon»;\n3) «Temir xotin».\na) Abdurauf Fitrat;\nb) Asqad Muxtor;\nc) Sharof Boshbekov.",
-     "options": [
-      "1–b, 2–a, 3–c",
-      "1–a, 2–c, 3–b",
-      "1–c, 2–b, 3–a",
-      "1–a, 2–b, 3–c"
-     ],
-     "answer": 0,
-     "explanation": "«Chinor» — Asqad Muxtor; «Abulfayzxon» — Abdurauf Fitrat; «Temir xotin» — Sharof Boshbekov."
-    },
-    {
-     "id": "MS-ONA-1-16",
-     "number": 16,
-     "section": "Adabiyot",
-     "topic": "Badiiy asar mazmuni",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Asarlar mazmuniga oid to‘g‘ri hukmlarni toping.\n1) «Padarkush» — roman janridagi asar;\n2) «Oq kema»da oq kema bola orzulari va diydorning ramzi;\n3) «Asrga tatigulik kun»dagi manqurt — xotirasidan mahrum qilingan qul;\n4) «Mehrobdan chayon»ning bosh qahramoni — Otabek.",
+     "text": "Vergul bir xil qoida asosida qo‘yilgan gaplarni aniqlang.\n1) Azizlar, vaqtni qadrlang.\n2) Shubhasiz, mehnat insonni ulug‘laydi.\n3) Bog‘da olma, nok, shaftoli pishdi.\n4) Dildora, kitobingni olib kel.\n5) Quyosh chiqdi, qushlar sayradi.",
      "options": [
       "1, 4",
-      "3, 4",
-      "2, 3",
-      "1, 3"
-     ],
-     "answer": 2,
-     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) «Padarkush» — roman janridagi asar; 4) «Mehrobdan chayon»ning bosh qahramoni — Otabek."
-    },
-    {
-     "id": "MS-ONA-1-17",
-     "number": 17,
-     "section": "Adabiyot",
-     "topic": "Mumtoz adabiyot va folklor",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Alisher Navoiyning turkiy tildagi to‘rt devonini birlashtirgan majmua nomini toping.",
-     "options": [
-      "«Mahbub ul-qulub»",
-      "«Xamsa»",
-      "«Xazoyin ul-maoniy»",
-      "«Muhokamat ul-lug‘atayn»"
-     ],
-     "answer": 2,
-     "explanation": "«Xazoyin ul-maoniy» to‘rt devondan iborat."
-    },
-    {
-     "id": "MS-ONA-1-18",
-     "number": 18,
-     "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "O‘tirgan yo‘lovchilarning «band» bo‘lib qolishi nimani anglatadi?",
-     "options": [
-      "ular kampirni tanishmasdi",
-      "ular kampirni ko‘rmaganga olishdi",
-      "ular keyingi bekatda tushmoqchi edi",
-      "ularning ishi juda ko‘p edi"
-     ],
-     "answer": 1,
-     "explanation": "Qo‘shtirnoq so‘zning kinoya bilan qo‘llanganini ko‘rsatadi.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
-    },
-    {
-     "id": "MS-ONA-1-19",
-     "number": 19,
-     "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Yigitning «do‘xtir shunday degan» deyishidan maqsadi nima?",
-     "options": [
-      "o‘zining sog‘lomligini isbotlash",
-      "kampirni hijolatdan chiqarish",
-      "shifokorni maqtash",
-      "boshqalarni uyaltirish"
-     ],
-     "answer": 1,
-     "explanation": "U kampir o‘zini noqulay his qilmasligi uchun shunday dedi.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
-    },
-    {
-     "id": "MS-ONA-1-20",
-     "number": 20,
-     "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Nega avtobus ichi jimib qoldi?",
-     "options": [
-      "haydovchi tanbeh berdi",
-      "yo‘lovchilar o‘z xatti-harakatidan uyaldi",
-      "hamma imtihonni o‘ylayotgan edi",
-      "avtobus to‘xtab qoldi"
-     ],
-     "answer": 1,
-     "explanation": "Keyin uch kishi o‘rnidan turgani uyalganini ko‘rsatadi.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
-    },
-    {
-     "id": "MS-ONA-1-21",
-     "number": 21,
-     "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Matnda yigitning ma’naviy qiyofasi asosan qanday yo‘l bilan ochilgan?",
-     "options": [
-      "muallifning ochiq bahosi orqali",
-      "tashqi ko‘rinishining batafsil tasviri orqali",
-      "boshqalarning u haqidagi hikoyasi orqali",
-      "uning xatti-harakati va gapi orqali"
-     ],
-     "answer": 3,
-     "explanation": "Muallif baho bermaydi, harakat va nutqni ko‘rsatadi.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
-    },
-    {
-     "id": "MS-ONA-1-22",
-     "number": 22,
-     "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Matn mazmuniga eng mos sarlavhani toping.",
-     "options": [
-      "«Imtihon oldidan»",
-      "«Og‘ir sumka»",
-      "«Bir o‘rindiq sabog‘i»",
-      "«Shahar avtobuslari tarixi»"
-     ],
-     "answer": 2,
-     "explanation": "Voqea markazida joy berish va undan chiqqan saboq turadi.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
-    },
-    {
-     "id": "MS-ONA-1-23",
-     "number": 23,
-     "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "text": "Ruboiyning asosiy mavzusini toping.",
-     "options": [
-      "vatan sog‘inchi, g‘urbat",
-      "do‘stlik",
-      "ilm olish",
-      "bahor tasviri"
+      "2, 4",
+      "3, 5",
+      "1, 2"
      ],
      "answer": 0,
-     "explanation": "G‘urbat — vatandan uzoqda bo‘lish.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
+     "explanation": "1 va 4 — undalma. 2 — kirish so‘z, 3 — uyushiq bo‘laklar, 5 — bog‘lovchisiz qo‘shma gap qismlari."
     },
     {
-     "id": "MS-ONA-1-24",
+     "id": "MS-ONA-A1-13",
+     "number": 13,
+     "section": "Adabiyot",
+     "topic": "Abdulla Qodiriy. «O‘tkan kunlar»",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«O‘tkan kunlar» romanidagi nikoh kechasi tasviriga oid to‘g‘ri hukmni toping.",
+     "options": [
+      "Kumush kuyovning kimligini oldindan bilmagani uchun uni ko‘rib hayratlanadi.",
+      "Otabek nikohdan so‘ng Kumushning kimligini Homiddan so‘raydi.",
+      "Kumush to‘y oldidan sevinchini Oftob oyimdan yashirolmaydi.",
+      "Kumush kuyov Otabek ekanini Hasanalidan eshitib, to‘yga xursandlik bilan rozi bo‘ladi."
+     ],
+     "answer": 0,
+     "explanation": "Kumush kimga uzatilayotganini bilmay yig‘laydi, kuyovni ko‘rgach esa «Siz o‘shami?» deydi."
+    },
+    {
+     "id": "MS-ONA-A1-14",
+     "number": 14,
+     "section": "Adabiyot",
+     "topic": "Mahmudxo‘ja Behbudiy. «Padarkush»",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«Padarkush» dramasiga oid to‘g‘ri hukmni toping.",
+     "options": [
+      "Boyni o‘g‘li uyga boshlab kelgan o‘g‘rilar o‘ldiradi.",
+      "Boyni o‘g‘li Toshmurod o‘z qo‘li bilan o‘ldiradi.",
+      "Asar komediya janrida yozilgan.",
+      "Ziyoli boyga o‘g‘lini savdogarlikka o‘rgatishni maslahat beradi."
+     ],
+     "answer": 0,
+     "explanation": "Toshmurod Tangriqul va sheriklarini uyiga boshlab keladi, Boyni ular o‘ldiradi. Asar — fojia; Ziyoli o‘qitishga undaydi."
+    },
+    {
+     "id": "MS-ONA-A1-15",
+     "number": 15,
+     "section": "Adabiyot",
+     "topic": "Abdurauf Fitrat. «Abulfayzxon»",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«Abulfayzxon» fojiasida Qozi Nizom va Mir Vafoning shaxmat o‘yini nimaga ishora qiladi?",
+     "options": [
+      "Nodirshohning harbiy mahoratiga",
+      "saroydagi siyosiy o‘yinlarga",
+      "xonning ilm-fanga qiziqishiga",
+      "saroy ahlining bekorchiligiga"
+     ],
+     "answer": 1,
+     "explanation": "Shaxmat o‘yini — saroydagi siyosiy o‘yinlar va fitnalar ramzi."
+    },
+    {
+     "id": "MS-ONA-A1-16",
+     "number": 16,
+     "section": "Adabiyot",
+     "topic": "Chingiz Aytmatov. «Asrga tatigulik kun»",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«Asrga tatigulik kun» romaniga oid noto‘g‘ri hukmni toping.",
+     "options": [
+      "Manqurt faqat egasiga itoat qiladigan kishiga aylantiriladi.",
+      "Sobitjon ajdodlar udumini e’zozlovchi obraz sifatida tasvirlangan.",
+      "Nayman ona o‘g‘lining xotirasini qaytarishga urinadi.",
+      "Edigey do‘stini Ona Bayit qabristoniga dafn etish uchun yo‘lga chiqadi."
+     ],
+     "answer": 1,
+     "explanation": "Sobitjon — ma’lumotli, ammo udumlarni mensimaydigan «zamonaviy manqurt»."
+    },
+    {
+     "id": "MS-ONA-A1-17",
+     "number": 17,
+     "section": "Adabiyot",
+     "topic": "Anton Chexov. «Garov»",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "«Garov» hikoyasining yechimiga oid to‘g‘ri hukmni toping.",
+     "options": [
+      "Bankir va’dasida turib, qarzga botsa ham, pulni huquqshunosga topshiradi.",
+      "Huquqshunos muddatni to‘liq o‘tab, ikki millionni oladi.",
+      "Huquqshunos muddat tugashidan bir necha soat oldin chiqib ketib, puldan voz kechadi.",
+      "Bankir huquqshunosni o‘ldirib, garovdan qutuladi."
+     ],
+     "answer": 2,
+     "explanation": "Mahbus maktubida pulni rad etadi va muddatdan 5 soat oldin chiqib ketadi."
+    },
+    {
+     "id": "MS-ONA-A1-18",
+     "number": 18,
+     "section": "O‘qish savodxonligi",
+     "topic": "Ilmiy-ommabop matn",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Matn mazmuniga mos hukmni toping.",
+     "options": [
+      "O‘rkachning kichrayishi tuya uzoq och qolganini bildiradi.",
+      "Tuyaning tana harorati kun davomida o‘zgarmaydi.",
+      "Tuya suvni o‘rkachida zaxira qilib saqlaydi.",
+      "Ikki o‘rkachli tuyalar asosan Afrikada boqiladi."
+     ],
+     "answer": 0,
+     "explanation": "1-xatboshida o‘rkach yog‘dan iboratligi va och qolganda kichrayishi aytilgan.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\n(1) Ko‘pchilik tuyaning o‘rkachida suv saqlanadi, deb o‘ylaydi. Aslida o‘rkach yog‘dan iborat: ozuqa topilmaganda tuya shu zaxira hisobiga quvvat oladi. Shuning uchun uzoq och qolgan tuyaning o‘rkachi kichrayib, bir tomonga og‘ib qoladi.\n(2) Tuya suvsizlikka boshqa yo‘l bilan chidaydi. Uning tana harorati kun davomida bir necha darajaga ko‘tarilib-tushishi mumkin, shu bois u kech terlaydi va suvni kam yo‘qotadi. Suvga yetganda esa chanqagan tuya o‘n-o‘n besh daqiqada yuz litrdan ortiq suv ichib yuboradi.\n(3) Boshqa ko‘p sutemizuvchi uchun birdaniga bunchalik ko‘p suv ichish xavfli. Tuyaning qizil qon tanachalari esa oval shaklda bo‘lib, suv ko‘payganda yorilmasdan kengaya oladi.\n(4) Cho‘l bo‘ronida tuya burun teshiklarini yumib oladi, ikki qator uzun kipriklari ko‘zini qumdan asraydi. Keng tovoni qumga botib ketishiga yo‘l qo‘ymaydi. Baliqlar suvda erigan kisloroddan nafas oladi.\n(5) Bir o‘rkachli tuyalar asosan Arabiston va Afrikada, ikki o‘rkachlilari Markaziy Osiyoda boqiladi. Asrlar davomida karvonlar ularsiz yo‘lga chiqmagan. «Cho‘l kemasi» degan nom shundan qolgan."
+    },
+    {
+     "id": "MS-ONA-A1-19",
+     "number": 19,
+     "section": "O‘qish savodxonligi",
+     "topic": "Ilmiy-ommabop matn",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Matnda keltirilmagan ma’lumotni toping.",
+     "options": [
+      "tuya qon tanachalarining shakli",
+      "tuyaning o‘rtacha necha yil yashashi",
+      "tuya bir marta icha oladigan suv miqdori",
+      "bir o‘rkachli tuyalar tarqalgan hududlar"
+     ],
+     "answer": 1,
+     "explanation": "Tuyaning umri haqida ma’lumot yo‘q; qolganlari 2-, 5- va 3-xatboshida berilgan.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\n(1) Ko‘pchilik tuyaning o‘rkachida suv saqlanadi, deb o‘ylaydi. Aslida o‘rkach yog‘dan iborat: ozuqa topilmaganda tuya shu zaxira hisobiga quvvat oladi. Shuning uchun uzoq och qolgan tuyaning o‘rkachi kichrayib, bir tomonga og‘ib qoladi.\n(2) Tuya suvsizlikka boshqa yo‘l bilan chidaydi. Uning tana harorati kun davomida bir necha darajaga ko‘tarilib-tushishi mumkin, shu bois u kech terlaydi va suvni kam yo‘qotadi. Suvga yetganda esa chanqagan tuya o‘n-o‘n besh daqiqada yuz litrdan ortiq suv ichib yuboradi.\n(3) Boshqa ko‘p sutemizuvchi uchun birdaniga bunchalik ko‘p suv ichish xavfli. Tuyaning qizil qon tanachalari esa oval shaklda bo‘lib, suv ko‘payganda yorilmasdan kengaya oladi.\n(4) Cho‘l bo‘ronida tuya burun teshiklarini yumib oladi, ikki qator uzun kipriklari ko‘zini qumdan asraydi. Keng tovoni qumga botib ketishiga yo‘l qo‘ymaydi. Baliqlar suvda erigan kisloroddan nafas oladi.\n(5) Bir o‘rkachli tuyalar asosan Arabiston va Afrikada, ikki o‘rkachlilari Markaziy Osiyoda boqiladi. Asrlar davomida karvonlar ularsiz yo‘lga chiqmagan. «Cho‘l kemasi» degan nom shundan qolgan."
+    },
+    {
+     "id": "MS-ONA-A1-20",
+     "number": 20,
+     "section": "O‘qish savodxonligi",
+     "topic": "Ilmiy-ommabop matn",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "2- va 3-xatboshidan qanday xulosa chiqarish mumkin?",
+     "options": [
+      "Istalgan sutemizuvchi birdaniga yuz litr suv icha oladi.",
+      "Tuya umuman terlamaydi, shuning uchun unga suv deyarli kerak bo‘lmaydi.",
+      "Tuya faqat salqin paytda suv ichgani uchun uzoq yashaydi.",
+      "Tuya suvni kam yo‘qotadi, topganda esa ko‘p ichishga tanasi moslashgan."
+     ],
+     "answer": 3,
+     "explanation": "Kech terlash suvni tejaydi, oval qon tanachalari esa ko‘p suv ichishga imkon beradi.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\n(1) Ko‘pchilik tuyaning o‘rkachida suv saqlanadi, deb o‘ylaydi. Aslida o‘rkach yog‘dan iborat: ozuqa topilmaganda tuya shu zaxira hisobiga quvvat oladi. Shuning uchun uzoq och qolgan tuyaning o‘rkachi kichrayib, bir tomonga og‘ib qoladi.\n(2) Tuya suvsizlikka boshqa yo‘l bilan chidaydi. Uning tana harorati kun davomida bir necha darajaga ko‘tarilib-tushishi mumkin, shu bois u kech terlaydi va suvni kam yo‘qotadi. Suvga yetganda esa chanqagan tuya o‘n-o‘n besh daqiqada yuz litrdan ortiq suv ichib yuboradi.\n(3) Boshqa ko‘p sutemizuvchi uchun birdaniga bunchalik ko‘p suv ichish xavfli. Tuyaning qizil qon tanachalari esa oval shaklda bo‘lib, suv ko‘payganda yorilmasdan kengaya oladi.\n(4) Cho‘l bo‘ronida tuya burun teshiklarini yumib oladi, ikki qator uzun kipriklari ko‘zini qumdan asraydi. Keng tovoni qumga botib ketishiga yo‘l qo‘ymaydi. Baliqlar suvda erigan kisloroddan nafas oladi.\n(5) Bir o‘rkachli tuyalar asosan Arabiston va Afrikada, ikki o‘rkachlilari Markaziy Osiyoda boqiladi. Asrlar davomida karvonlar ularsiz yo‘lga chiqmagan. «Cho‘l kemasi» degan nom shundan qolgan."
+    },
+    {
+     "id": "MS-ONA-A1-21",
+     "number": 21,
+     "section": "O‘qish savodxonligi",
+     "topic": "Ilmiy-ommabop matn",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Muallif 1-xatboshini nima maqsadda keng tarqalgan fikr bilan boshlagan?",
+     "options": [
+      "o‘quvchini tuya boqishga qiziqtirish va uning foydasini tushuntirish uchun",
+      "tuya haqidagi rivoyatni hikoya qilib berish uchun",
+      "noto‘g‘ri tasavvurni ko‘rsatib, uni dalil bilan rad etish uchun",
+      "xalq orasidagi fikrning to‘g‘riligini isbotlash uchun"
+     ],
+     "answer": 2,
+     "explanation": "«Aslida» so‘zidan keyin noto‘g‘ri tasavvur rad etilib, to‘g‘ri izoh beriladi.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\n(1) Ko‘pchilik tuyaning o‘rkachida suv saqlanadi, deb o‘ylaydi. Aslida o‘rkach yog‘dan iborat: ozuqa topilmaganda tuya shu zaxira hisobiga quvvat oladi. Shuning uchun uzoq och qolgan tuyaning o‘rkachi kichrayib, bir tomonga og‘ib qoladi.\n(2) Tuya suvsizlikka boshqa yo‘l bilan chidaydi. Uning tana harorati kun davomida bir necha darajaga ko‘tarilib-tushishi mumkin, shu bois u kech terlaydi va suvni kam yo‘qotadi. Suvga yetganda esa chanqagan tuya o‘n-o‘n besh daqiqada yuz litrdan ortiq suv ichib yuboradi.\n(3) Boshqa ko‘p sutemizuvchi uchun birdaniga bunchalik ko‘p suv ichish xavfli. Tuyaning qizil qon tanachalari esa oval shaklda bo‘lib, suv ko‘payganda yorilmasdan kengaya oladi.\n(4) Cho‘l bo‘ronida tuya burun teshiklarini yumib oladi, ikki qator uzun kipriklari ko‘zini qumdan asraydi. Keng tovoni qumga botib ketishiga yo‘l qo‘ymaydi. Baliqlar suvda erigan kisloroddan nafas oladi.\n(5) Bir o‘rkachli tuyalar asosan Arabiston va Afrikada, ikki o‘rkachlilari Markaziy Osiyoda boqiladi. Asrlar davomida karvonlar ularsiz yo‘lga chiqmagan. «Cho‘l kemasi» degan nom shundan qolgan."
+    },
+    {
+     "id": "MS-ONA-A1-22",
+     "number": 22,
+     "section": "O‘qish savodxonligi",
+     "topic": "Matn tuzilishi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Qaysi xatboshida mavzuga aloqasi bo‘lmagan gap qo‘llangan?",
+     "options": [
+      "5",
+      "4",
+      "2",
+      "3"
+     ],
+     "answer": 1,
+     "explanation": "4-xatboshidagi baliqlar haqidagi gap tuyaning cho‘lga moslashuvi mavzusiga aloqador emas.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\n(1) Ko‘pchilik tuyaning o‘rkachida suv saqlanadi, deb o‘ylaydi. Aslida o‘rkach yog‘dan iborat: ozuqa topilmaganda tuya shu zaxira hisobiga quvvat oladi. Shuning uchun uzoq och qolgan tuyaning o‘rkachi kichrayib, bir tomonga og‘ib qoladi.\n(2) Tuya suvsizlikka boshqa yo‘l bilan chidaydi. Uning tana harorati kun davomida bir necha darajaga ko‘tarilib-tushishi mumkin, shu bois u kech terlaydi va suvni kam yo‘qotadi. Suvga yetganda esa chanqagan tuya o‘n-o‘n besh daqiqada yuz litrdan ortiq suv ichib yuboradi.\n(3) Boshqa ko‘p sutemizuvchi uchun birdaniga bunchalik ko‘p suv ichish xavfli. Tuyaning qizil qon tanachalari esa oval shaklda bo‘lib, suv ko‘payganda yorilmasdan kengaya oladi.\n(4) Cho‘l bo‘ronida tuya burun teshiklarini yumib oladi, ikki qator uzun kipriklari ko‘zini qumdan asraydi. Keng tovoni qumga botib ketishiga yo‘l qo‘ymaydi. Baliqlar suvda erigan kisloroddan nafas oladi.\n(5) Bir o‘rkachli tuyalar asosan Arabiston va Afrikada, ikki o‘rkachlilari Markaziy Osiyoda boqiladi. Asrlar davomida karvonlar ularsiz yo‘lga chiqmagan. «Cho‘l kemasi» degan nom shundan qolgan."
+    },
+    {
+     "id": "MS-ONA-A1-23",
+     "number": 23,
+     "section": "O‘qish savodxonligi",
+     "topic": "Badiiy matn tahlili",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Bolaning «tirnog‘i tekis devorga tegib, qirs etgani» nimani oshkor qiladi?",
+     "options": [
+      "kitoblar devorga chizilgan rasm ekanini",
+      "bola izlagan kitob olib ketilganini",
+      "javonlar juda baland o‘rnatilganini",
+      "kitoblar bir-biriga yopishib qolganini"
+     ],
+     "answer": 0,
+     "explanation": "Kitob o‘rnida tekis devor bor, kaftda esa bo‘yoq yuqi qolgan: kitoblar chizilgan.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nMudir xonaga kirib, devorga boshdan oyoq razm soldi. Kechagina bo‘m-bo‘sh turgan javonlar endi ming xil muqovadan yashnab turardi.\n— Qoyil! — dedi u kaftlarini ishqab. — Bir kechada-ya! Komissiya og‘zini ochib qoladi.\nKomissiya chindan ham og‘zini ochib qoldi. Rais ko‘zoynagini artib, daftariga «Kitoblar soni — 5000 ta» deb yozdi. Mudir kamtarona yerga qaradi. Kotiba raisga gul tutdi. Suratchi hammani javon oldiga tizdi.\nShu payt eshikdan to‘qqiz yoshlar chamasi bola mo‘raladi:\n— Amaki, «Zumrad va Qimmat» bormi?\nMudir jilmaydi: «Bor-da, bolam, bor!» Bola yugurib borib, sariq muqovaga qo‘l cho‘zdi. Tirnog‘i tekis devorga tegib, qirs etdi. U yonidagisiga urindi, keyin yana biriga. Kaftida ko‘k bo‘yoq yuqi qoldi.\nXona suv quygandek jim bo‘ldi. Rais yo‘talib, ko‘zoynagini cho‘ntagiga soldi.\n— Bo‘yoq hali qurimabdi, — dedi u mudirga sekingina. — Ertaga qurisa, kelib imzolaymiz."
+    },
+    {
+     "id": "MS-ONA-A1-24",
      "number": 24,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Oltun qafas» nimaning ramzi?",
+     "text": "«Xona suv quygandek jim bo‘ldi» gapidagi o‘xshatish qanday holatni ifodalaydi?",
      "options": [
-      "kuz fasli",
-      "ona yurt",
-      "shohlar xazinasi",
-      "begona yurtdagi boy, lekin erkin bo‘lmagan hayot"
+      "xonaga tomdan birdan suv quyilib, hamma ho‘l bo‘lganini",
+      "sir ochilgach, hammaning noqulay ahvolda qolganini",
+      "bolaning baqirganidan hamma cho‘chiganini",
+      "komissiya ishini tugatib, tarqala boshlaganini"
      ],
-     "answer": 3,
-     "explanation": "Boylik ham vatan o‘rnini bosa olmaydi.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
+     "answer": 1,
+     "explanation": "Yolg‘on fosh bo‘lgach, yig‘ilganlar nima deyishni bilmay qoladi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nMudir xonaga kirib, devorga boshdan oyoq razm soldi. Kechagina bo‘m-bo‘sh turgan javonlar endi ming xil muqovadan yashnab turardi.\n— Qoyil! — dedi u kaftlarini ishqab. — Bir kechada-ya! Komissiya og‘zini ochib qoladi.\nKomissiya chindan ham og‘zini ochib qoldi. Rais ko‘zoynagini artib, daftariga «Kitoblar soni — 5000 ta» deb yozdi. Mudir kamtarona yerga qaradi. Kotiba raisga gul tutdi. Suratchi hammani javon oldiga tizdi.\nShu payt eshikdan to‘qqiz yoshlar chamasi bola mo‘raladi:\n— Amaki, «Zumrad va Qimmat» bormi?\nMudir jilmaydi: «Bor-da, bolam, bor!» Bola yugurib borib, sariq muqovaga qo‘l cho‘zdi. Tirnog‘i tekis devorga tegib, qirs etdi. U yonidagisiga urindi, keyin yana biriga. Kaftida ko‘k bo‘yoq yuqi qoldi.\nXona suv quygandek jim bo‘ldi. Rais yo‘talib, ko‘zoynagini cho‘ntagiga soldi.\n— Bo‘yoq hali qurimabdi, — dedi u mudirga sekingina. — Ertaga qurisa, kelib imzolaymiz."
     },
     {
-     "id": "MS-ONA-1-25",
+     "id": "MS-ONA-A1-25",
      "number": 25,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Ruboiydagi «oshyon» so‘zining ma’nosini toping.",
+     "text": "Raisning oxirgi gapi uning qanday kishi ekanini ko‘rsatadi?",
      "options": [
-      "do‘st",
-      "osmon",
-      "uya",
-      "gulzor"
+      "bolaning gapiga ishonmay, uni koyigan",
+      "xatoni tuzatishni qat’iy talab qiladigan",
+      "aldanganini hali ham sezmagan",
+      "aldovni bilib turib, unga sherik bo‘ladigan"
      ],
-     "answer": 2,
-     "explanation": "Oshyon — in, uya.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
+     "answer": 3,
+     "explanation": "Rais kitob yo‘qligini emas, bo‘yoq qurimaganini kamchilik deydi: demak, yolg‘onni tasdiqlashga tayyor.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nMudir xonaga kirib, devorga boshdan oyoq razm soldi. Kechagina bo‘m-bo‘sh turgan javonlar endi ming xil muqovadan yashnab turardi.\n— Qoyil! — dedi u kaftlarini ishqab. — Bir kechada-ya! Komissiya og‘zini ochib qoladi.\nKomissiya chindan ham og‘zini ochib qoldi. Rais ko‘zoynagini artib, daftariga «Kitoblar soni — 5000 ta» deb yozdi. Mudir kamtarona yerga qaradi. Kotiba raisga gul tutdi. Suratchi hammani javon oldiga tizdi.\nShu payt eshikdan to‘qqiz yoshlar chamasi bola mo‘raladi:\n— Amaki, «Zumrad va Qimmat» bormi?\nMudir jilmaydi: «Bor-da, bolam, bor!» Bola yugurib borib, sariq muqovaga qo‘l cho‘zdi. Tirnog‘i tekis devorga tegib, qirs etdi. U yonidagisiga urindi, keyin yana biriga. Kaftida ko‘k bo‘yoq yuqi qoldi.\nXona suv quygandek jim bo‘ldi. Rais yo‘talib, ko‘zoynagini cho‘ntagiga soldi.\n— Bo‘yoq hali qurimabdi, — dedi u mudirga sekingina. — Ertaga qurisa, kelib imzolaymiz."
     },
     {
-     "id": "MS-ONA-1-26",
+     "id": "MS-ONA-A1-26",
      "number": 26,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Ruboiyning radifini toping.",
+     "text": "Matnga oid to‘g‘ri hukmni toping.",
      "options": [
-      "oshyon",
-      "gul bitsa",
-      "bo‘lmas emish",
-      "shodmon"
+      "Kitoblar sonini mudir sanab chiqqan.",
+      "Mudir bolani xonaga kiritmaslikka urinadi.",
+      "Komissiya ertasi kuni hujjatga imzo chekadi.",
+      "Haqiqatni bilmagan holda bola ochib beradi."
      ],
-     "answer": 2,
-     "explanation": "Qofiyadan keyin aynan takrorlangan so‘zlar — radif.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
+     "answer": 3,
+     "explanation": "Bola shunchaki kitob so‘raydi va beixtiyor aldovni fosh qiladi. Imzo chekilgani aytilmagan, faqat va’da qilingan.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nMudir xonaga kirib, devorga boshdan oyoq razm soldi. Kechagina bo‘m-bo‘sh turgan javonlar endi ming xil muqovadan yashnab turardi.\n— Qoyil! — dedi u kaftlarini ishqab. — Bir kechada-ya! Komissiya og‘zini ochib qoladi.\nKomissiya chindan ham og‘zini ochib qoldi. Rais ko‘zoynagini artib, daftariga «Kitoblar soni — 5000 ta» deb yozdi. Mudir kamtarona yerga qaradi. Kotiba raisga gul tutdi. Suratchi hammani javon oldiga tizdi.\nShu payt eshikdan to‘qqiz yoshlar chamasi bola mo‘raladi:\n— Amaki, «Zumrad va Qimmat» bormi?\nMudir jilmaydi: «Bor-da, bolam, bor!» Bola yugurib borib, sariq muqovaga qo‘l cho‘zdi. Tirnog‘i tekis devorga tegib, qirs etdi. U yonidagisiga urindi, keyin yana biriga. Kaftida ko‘k bo‘yoq yuqi qoldi.\nXona suv quygandek jim bo‘ldi. Rais yo‘talib, ko‘zoynagini cho‘ntagiga soldi.\n— Bo‘yoq hali qurimabdi, — dedi u mudirga sekingina. — Ertaga qurisa, kelib imzolaymiz."
     },
     {
-     "id": "MS-ONA-1-27",
+     "id": "MS-ONA-A1-27",
      "number": 27,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Ruboiyning qofiyalanish tartibini toping.",
+     "text": "Matnda asosan nima tanqid qilingan?",
      "options": [
-      "a-a-a-b",
-      "a-a-b-a",
-      "a-b-a-b",
-      "a-b-b-a"
+      "ko‘zbo‘yamachilik va unga ko‘z yumish",
+      "kutubxonalarga mablag‘ ajratilmasligi",
+      "bolalarning kitobga beparvoligi",
+      "bo‘yoqchilarning sifatsiz ishi"
      ],
-     "answer": 1,
-     "explanation": "1-, 2- va 4-misralar qofiyadosh, 3-misra ochiq.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
+     "answer": 0,
+     "explanation": "Hajviy matnda mudirning ko‘zbo‘yamachiligi va raisning unga sherikligi kulgi ostiga olingan.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nMudir xonaga kirib, devorga boshdan oyoq razm soldi. Kechagina bo‘m-bo‘sh turgan javonlar endi ming xil muqovadan yashnab turardi.\n— Qoyil! — dedi u kaftlarini ishqab. — Bir kechada-ya! Komissiya og‘zini ochib qoladi.\nKomissiya chindan ham og‘zini ochib qoldi. Rais ko‘zoynagini artib, daftariga «Kitoblar soni — 5000 ta» deb yozdi. Mudir kamtarona yerga qaradi. Kotiba raisga gul tutdi. Suratchi hammani javon oldiga tizdi.\nShu payt eshikdan to‘qqiz yoshlar chamasi bola mo‘raladi:\n— Amaki, «Zumrad va Qimmat» bormi?\nMudir jilmaydi: «Bor-da, bolam, bor!» Bola yugurib borib, sariq muqovaga qo‘l cho‘zdi. Tirnog‘i tekis devorga tegib, qirs etdi. U yonidagisiga urindi, keyin yana biriga. Kaftida ko‘k bo‘yoq yuqi qoldi.\nXona suv quygandek jim bo‘ldi. Rais yo‘talib, ko‘zoynagini cho‘ntagiga soldi.\n— Bo‘yoq hali qurimabdi, — dedi u mudirga sekingina. — Ertaga qurisa, kelib imzolaymiz."
     },
     {
-     "id": "MS-ONA-1-28",
+     "id": "MS-ONA-A1-28",
      "number": 28,
      "section": "O‘qish savodxonligi",
-     "topic": "Publitsistik matn",
+     "topic": "G‘azal tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Muallif bir jo‘mrakdan bir yilda qancha suv isrof bo‘lishini aytadi?",
+     "text": "1-baytda «qaro» va «balo» so‘zlarining o‘rin almashib takrorlanishiga asoslangan she’riy san’atni toping.",
      "options": [
-      "ming litrga yaqin",
-      "bir hovuz",
-      "olti litr",
-      "ikki tonnadan ko‘proq"
+      "tajohil ul-orif",
+      "talmeh",
+      "irsoli masal",
+      "tardi aks"
      ],
      "answer": 3,
-     "explanation": "Sutkada olti litr, yilda ikki tonnadan oshadi.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
+     "explanation": "«Ne balo qaro — qaro balo»: takrorlangan so‘zlar o‘rni almashgan — tardi aks.",
+     "stem": "G‘azaldan olingan baytlarni o‘qing va 28–32-topshiriqlarni bajaring.\n\n(1) Ko‘zung ne balo qaro bo‘lubtur,\nKim, jong‘a qaro balo bo‘lubtur.\n\n(2) Majmu’i davoni dard qildi,\nDardingki, manga davo bo‘lubtur.\n\n(3) Begona bo‘lubtur oshnodin,\nBegonag‘a oshno bo‘lubtur.\n\n(4) Boqiy topar ulki, bo‘ldi foniy,\nRahravg‘a baqo fano bo‘lubtur.\n(Alisher Navoiy)\n\nLug‘at: majmu’i — barcha, jami; oshno — yaqin kishi, do‘st; boqiy — abadiy; foniy — o‘tkinchi, o‘zligidan kechgan; rahrav — yo‘lchi, tariqat yo‘lovchisi."
     },
     {
-     "id": "MS-ONA-1-29",
+     "id": "MS-ONA-A1-29",
      "number": 29,
      "section": "O‘qish savodxonligi",
-     "topic": "Publitsistik matn",
+     "topic": "G‘azal tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Oxirgi gap qanday maqsadda qo‘llangan?",
+     "text": "2-baytning mazmunini toping.",
      "options": [
-      "yangi ma’lumot berish uchun",
-      "aniq javob olish uchun",
-      "suv narxini so‘rash uchun",
-      "o‘quvchini o‘ylantirish va harakatga chorlash uchun"
+      "Tabib bergan davo oshiqning dardini yengillatgan.",
+      "Barcha davo oshiqqa dard, yorning dardi esa davo bo‘lgan.",
+      "Oshiq dardiga hech kimdan davo topa olmagan.",
+      "Yorning o‘zi ham og‘ir dardga chalinib, oshiqdan davo so‘ragan."
      ],
-     "answer": 3,
-     "explanation": "Bu — ritorik so‘roq gap.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
+     "answer": 1,
+     "explanation": "Dard barcha davoni dardga aylantirgan; oshiq uchun yorning dardi — davo.",
+     "stem": "G‘azaldan olingan baytlarni o‘qing va 28–32-topshiriqlarni bajaring.\n\n(1) Ko‘zung ne balo qaro bo‘lubtur,\nKim, jong‘a qaro balo bo‘lubtur.\n\n(2) Majmu’i davoni dard qildi,\nDardingki, manga davo bo‘lubtur.\n\n(3) Begona bo‘lubtur oshnodin,\nBegonag‘a oshno bo‘lubtur.\n\n(4) Boqiy topar ulki, bo‘ldi foniy,\nRahravg‘a baqo fano bo‘lubtur.\n(Alisher Navoiy)\n\nLug‘at: majmu’i — barcha, jami; oshno — yaqin kishi, do‘st; boqiy — abadiy; foniy — o‘tkinchi, o‘zligidan kechgan; rahrav — yo‘lchi, tariqat yo‘lovchisi."
     },
     {
-     "id": "MS-ONA-1-30",
+     "id": "MS-ONA-A1-30",
      "number": 30,
      "section": "O‘qish savodxonligi",
-     "topic": "Publitsistik matn",
+     "topic": "G‘azal tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matnda «katta minbarlar» birikmasi nimani anglatadi?",
+     "text": "3-baytda «begona» va «oshno» so‘zlari yordamida qaysi san’at yuzaga kelgan?",
      "options": [
-      "suv inshootlarini",
-      "baland binolarni",
-      "maktab sahnasini",
-      "rasmiy yig‘ilish va chiqishlarni"
+      "talmeh",
+      "tashbeh",
+      "husni ta’lil",
+      "tazod"
      ],
      "answer": 3,
-     "explanation": "Ko‘chma ma’noda: ko‘pchilik oldidagi rasmiy nutq.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
+     "explanation": "Begona – oshno: zid ma’noli so‘zlar — tazod.",
+     "stem": "G‘azaldan olingan baytlarni o‘qing va 28–32-topshiriqlarni bajaring.\n\n(1) Ko‘zung ne balo qaro bo‘lubtur,\nKim, jong‘a qaro balo bo‘lubtur.\n\n(2) Majmu’i davoni dard qildi,\nDardingki, manga davo bo‘lubtur.\n\n(3) Begona bo‘lubtur oshnodin,\nBegonag‘a oshno bo‘lubtur.\n\n(4) Boqiy topar ulki, bo‘ldi foniy,\nRahravg‘a baqo fano bo‘lubtur.\n(Alisher Navoiy)\n\nLug‘at: majmu’i — barcha, jami; oshno — yaqin kishi, do‘st; boqiy — abadiy; foniy — o‘tkinchi, o‘zligidan kechgan; rahrav — yo‘lchi, tariqat yo‘lovchisi."
     },
     {
-     "id": "MS-ONA-1-31",
+     "id": "MS-ONA-A1-31",
      "number": 31,
      "section": "O‘qish savodxonligi",
-     "topic": "Publitsistik matn",
+     "topic": "G‘azal tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Muallifning asosiy fikrini toping.",
+     "text": "Berilgan baytlarda uchramaydigan unsurni toping.",
      "options": [
-      "Hovuzlarni ko‘paytirish kerak.",
-      "Suvni tejash har kimning o‘z uyidan boshlanadi.",
-      "Suv tanqisligi bo‘rttirilgan muammo.",
-      "Jo‘mraklarni faqat usta almashtirishi mumkin."
+      "«kabi», «yanglig‘» vositalari bilan hosil qilingan o‘xshatish",
+      "yorga murojaat",
+      "zid ma’noli so‘zlar",
+      "har baytda takrorlanuvchi radif"
      ],
-     "answer": 1,
-     "explanation": "Muallif: «uni tejash oshxonadagi jo‘mrakdan boshlanadi».",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
+     "answer": 0,
+     "explanation": "Baytlarda o‘xshatish vositasi yo‘q. Radif — «bo‘lubtur»; «ko‘zung», «darding» — yorga murojaat; begona – oshno, boqiy – foniy — zid so‘zlar.",
+     "stem": "G‘azaldan olingan baytlarni o‘qing va 28–32-topshiriqlarni bajaring.\n\n(1) Ko‘zung ne balo qaro bo‘lubtur,\nKim, jong‘a qaro balo bo‘lubtur.\n\n(2) Majmu’i davoni dard qildi,\nDardingki, manga davo bo‘lubtur.\n\n(3) Begona bo‘lubtur oshnodin,\nBegonag‘a oshno bo‘lubtur.\n\n(4) Boqiy topar ulki, bo‘ldi foniy,\nRahravg‘a baqo fano bo‘lubtur.\n(Alisher Navoiy)\n\nLug‘at: majmu’i — barcha, jami; oshno — yaqin kishi, do‘st; boqiy — abadiy; foniy — o‘tkinchi, o‘zligidan kechgan; rahrav — yo‘lchi, tariqat yo‘lovchisi."
     },
     {
-     "id": "MS-ONA-1-32",
+     "id": "MS-ONA-A1-32",
      "number": 32,
      "section": "O‘qish savodxonligi",
-     "topic": "Publitsistik matn",
+     "topic": "G‘azal tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matnda hisob-kitob keltirilishidan maqsad nima?",
+     "text": "4-baytda qanday g‘oya ilgari surilgan?",
      "options": [
-      "suv narxini oshirish",
-      "o‘quvchining matematik bilimini tekshirish",
-      "kichik isrofning katta zararini dalillash",
-      "jo‘mrak turlarini solishtirish"
-     ],
-     "answer": 2,
-     "explanation": "Raqamlar fikrni isbotlashga xizmat qiladi.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
-    },
-    {
-     "id": "MS-ONA-1-33",
-     "number": 33,
-     "section": "Moslashtirish topshiriqlari",
-     "topic": "Badiiy tasvir vositalari",
-     "weights": [
-      2
-     ],
-     "type": "single",
-     "stem": "Misollar (33–35) va badiiy san’atlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
-     "text": "«Ko‘z yoshim daryo bo‘lib oqdi, shahar suv ostida qoldi»",
-     "options": [
-      "tashxis (jonlantirish)",
-      "tanosub",
-      "irsoli masal",
-      "mubolag‘a",
-      "tashbih",
-      "tazod"
+      "Yo‘lga chiqqan kishi hamrohini tanlashi kerak.",
+      "Umr o‘tkinchi, shuning uchun uni faqat shodlikda o‘tkazish kerak.",
+      "Dunyo boyligi insonni abadiy qiladi.",
+      "O‘zligidan kechgan kishigina abadiylikka erishadi."
      ],
      "answer": 3,
-     "explanation": "«Ko‘z yoshim daryo bo‘lib oqdi, shahar suv ostida qoldi» — mubolag‘a."
+     "explanation": "Foniy bo‘lgan boqiylikni topadi; yo‘lchi uchun fano — baqodir. Bu — tasavvufiy g‘oya.",
+     "stem": "G‘azaldan olingan baytlarni o‘qing va 28–32-topshiriqlarni bajaring.\n\n(1) Ko‘zung ne balo qaro bo‘lubtur,\nKim, jong‘a qaro balo bo‘lubtur.\n\n(2) Majmu’i davoni dard qildi,\nDardingki, manga davo bo‘lubtur.\n\n(3) Begona bo‘lubtur oshnodin,\nBegonag‘a oshno bo‘lubtur.\n\n(4) Boqiy topar ulki, bo‘ldi foniy,\nRahravg‘a baqo fano bo‘lubtur.\n(Alisher Navoiy)\n\nLug‘at: majmu’i — barcha, jami; oshno — yaqin kishi, do‘st; boqiy — abadiy; foniy — o‘tkinchi, o‘zligidan kechgan; rahrav — yo‘lchi, tariqat yo‘lovchisi."
     },
     {
-     "id": "MS-ONA-1-34",
-     "number": 34,
+     "id": "MS-ONA-A1-33",
+     "number": 33,
      "section": "Moslashtirish topshiriqlari",
-     "topic": "Badiiy tasvir vositalari",
+     "topic": "Qo‘shma gap turlari",
      "weights": [
       2
      ],
      "type": "single",
-     "stem": "Misollar (33–35) va badiiy san’atlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
-     "text": "Bir misrada bog‘, gul, bulbul, chaman so‘zlarining yonma-yon kelishi",
+     "stem": "Gaplar (33–35) va ularning sintaktik tavsifi (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Qayerda ahillik bo‘lsa, o‘sha yerda baraka bo‘ladi.",
      "options": [
-      "tashxis (jonlantirish)",
-      "tanosub",
-      "irsoli masal",
-      "mubolag‘a",
-      "tashbih",
-      "tazod"
+      "bog‘lovchisiz qo‘shma gap",
+      "hol ergash gapli qo‘shma gap",
+      "kesim ergash gapli qo‘shma gap",
+      "aniqlovchi ergash gapli qo‘shma gap",
+      "to‘ldiruvchi ergash gapli qo‘shma gap",
+      "ega ergash gapli qo‘shma gap"
      ],
      "answer": 1,
-     "explanation": "Bir misrada bog‘, gul, bulbul, chaman so‘zlarining yonma-yon kelishi — tanosub."
+     "explanation": "Qayerda ahillik bo‘lsa, o‘sha yerda baraka bo‘ladi. — hol ergash gapli qo‘shma gap."
     },
     {
-     "id": "MS-ONA-1-35",
-     "number": 35,
+     "id": "MS-ONA-A1-34",
+     "number": 34,
      "section": "Moslashtirish topshiriqlari",
-     "topic": "Badiiy tasvir vositalari",
+     "topic": "Qo‘shma gap turlari",
      "weights": [
       2
      ],
      "type": "single",
-     "stem": "Misollar (33–35) va badiiy san’atlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
-     "text": "«Zar qadrini zargar bilur, deydilar» (she’rda maqol keltirilgan)",
+     "stem": "Gaplar (33–35) va ularning sintaktik tavsifi (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Shunga ishonamanki, mehnating zoye ketmaydi.",
      "options": [
-      "tashxis (jonlantirish)",
-      "tanosub",
-      "irsoli masal",
-      "mubolag‘a",
-      "tashbih",
-      "tazod"
+      "bog‘lovchisiz qo‘shma gap",
+      "hol ergash gapli qo‘shma gap",
+      "kesim ergash gapli qo‘shma gap",
+      "aniqlovchi ergash gapli qo‘shma gap",
+      "to‘ldiruvchi ergash gapli qo‘shma gap",
+      "ega ergash gapli qo‘shma gap"
      ],
-     "answer": 2,
-     "explanation": "«Zar qadrini zargar bilur, deydilar» (she’rda maqol keltirilgan) — irsoli masal."
+     "answer": 4,
+     "explanation": "Shunga ishonamanki, mehnating zoye ketmaydi. — to‘ldiruvchi ergash gapli qo‘shma gap."
     },
     {
-     "id": "MS-ONA-1-36",
+     "id": "MS-ONA-A1-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Qo‘shma gap turlari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Gaplar (33–35) va ularning sintaktik tavsifi (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Shunday insonlar borki, ularning so‘zi dilga malham bo‘ladi.",
+     "options": [
+      "bog‘lovchisiz qo‘shma gap",
+      "hol ergash gapli qo‘shma gap",
+      "kesim ergash gapli qo‘shma gap",
+      "aniqlovchi ergash gapli qo‘shma gap",
+      "to‘ldiruvchi ergash gapli qo‘shma gap",
+      "ega ergash gapli qo‘shma gap"
+     ],
+     "answer": 3,
+     "explanation": "Shunday insonlar borki, ularning so‘zi dilga malham bo‘ladi. — aniqlovchi ergash gapli qo‘shma gap."
+    },
+    {
+     "id": "MS-ONA-A1-36",
      "number": 36,
      "section": "Lingvistik va badiiy tahlil",
-     "topic": "So‘z tarkibi",
+     "topic": "Ibora va so‘z",
      "weights": [
-      1.5,
-      1.5
+      2
      ],
      "type": "open",
-     "text": "«Singlisi» so‘zi berilgan.",
-     "parts": [
-      {
-       "label": "a",
-       "text": "So‘zning qo‘shimchasiz to‘liq shaklini yozing.",
-       "answer": [
-        "singil"
-       ]
-      },
-      {
-       "label": "b",
-       "text": "Qo‘shimcha qo‘shilganda yuz bergan fonetik hodisani yozing.",
-       "answer": [
-        "tovush tushishi",
-        "tushish",
-        "unli tushishi",
-        "tovush tushish"
-       ]
-      }
+     "text": "«Bosh qotirmoq», «o‘y surmoq», «xayolga cho‘mmoq» iboralari uchun umumiy ma’nodosh bo‘ladigan bitta fe’lni yozing (-moq shaklida).",
+     "answer": [
+      "o‘ylamoq",
+      "o‘ylanmoq",
+      "fikrlamoq"
      ],
-     "explanation": "Singil + -si: ikkinchi bo‘g‘indagi «i» tushadi.",
+     "explanation": "Uchala ibora ham «o‘ylamoq» ma’nosiga ega.",
      "hint": "text"
     },
     {
-     "id": "MS-ONA-1-37",
+     "id": "MS-ONA-A1-37",
      "number": 37,
      "section": "Lingvistik va badiiy tahlil",
-     "topic": "Leksikologiya",
+     "topic": "Tinish belgilari",
      "weights": [
-      1.5,
-      1.5
+      2
      ],
      "type": "open",
-     "text": "1) Tosh ot. 2) Ot kishnadi.",
-     "parts": [
-      {
-       "label": "a",
-       "text": "Ikkala gapda qo‘llangan shakldosh so‘zni yozing.",
-       "answer": [
-        "ot"
-       ]
-      },
-      {
-       "label": "b",
-       "text": "Bu so‘z birinchi gapda qaysi so‘z turkumiga mansub?",
-       "answer": [
-        "fe’l",
-        "fel",
-        "fe’l so‘z turkumi"
-       ]
-      }
+     "text": "Qavs o‘rniga qo‘yilishi kerak bo‘lgan tinish belgisining nomini yozing.\nBayramga hamma yig‘ildi ( ) bobom, buvim, amakim va jiyanlarim.",
+     "answer": [
+      "ikki nuqta",
+      ":"
      ],
-     "explanation": "Ot — omonim: 1-gapda fe’l, 2-gapda ot.",
+     "explanation": "Umumlashtiruvchi so‘z (hamma) uyushiq bo‘laklardan oldin kelgan — ikki nuqta qo‘yiladi.",
      "hint": "text"
     },
     {
-     "id": "MS-ONA-1-38",
+     "id": "MS-ONA-A1-38",
      "number": 38,
      "section": "Lingvistik va badiiy tahlil",
-     "topic": "Morfologiya",
+     "topic": "Qo‘shimchalar uslubiyati",
      "weights": [
-      1.5,
-      1.5
+      2
      ],
      "type": "open",
-     "text": "Bog‘da ochilgan gullar hammani quvontirdi.",
-     "parts": [
-      {
-       "label": "a",
-       "text": "Gapdagi sifatdoshni yozing.",
-       "answer": [
-        "ochilgan"
-       ]
-      },
-      {
-       "label": "b",
-       "text": "Orttirma nisbatdagi fe’lni yozing.",
-       "answer": [
-        "quvontirdi"
-       ]
-      }
+     "text": "«Tanlovda o‘nta o‘quvchilar qatnashdi» gapida noo‘rin qo‘llangan qo‘shimchani yozing.",
+     "answer": [
+      "-lar",
+      "lar"
      ],
-     "explanation": "Ochilgan — sifatdosh; quvon+tir+di — orttirma nisbat.",
+     "explanation": "Sondan keyin ko‘plik qo‘shimchasi ortiqcha: o‘nta o‘quvchi.",
      "hint": "text"
     },
     {
-     "id": "MS-ONA-1-39",
+     "id": "MS-ONA-A1-39",
      "number": 39,
      "section": "Lingvistik va badiiy tahlil",
-     "topic": "Sintaksis: gap bo‘laklari",
+     "topic": "Gap bo‘laklari",
      "weights": [
-      1.5,
-      1.5
+      2
      ],
      "type": "open",
-     "text": "Qattiq sovuqdan daraxt shoxlari qotib qoldi.",
-     "parts": [
-      {
-       "label": "a",
-       "text": "Gapning egasini yozing.",
-       "answer": [
-        "shoxlari",
-        "daraxt shoxlari"
-       ]
-      },
-      {
-       "label": "b",
-       "text": "«Sovuqdan» so‘zi qanday hol? (ma’no turini yozing)",
-       "answer": [
-        "sabab",
-        "sabab holi"
-       ]
-      }
+     "text": "Yashil ko‘ylak kiydi quvnab dalalar,\nYo‘llarga nur sochdi tong — oltin mash’al.\nBirinchi misradagi «dalalar» so‘zi gapda qaysi bo‘lak vazifasida kelgan?",
+     "answer": [
+      "ega",
+      "ega vazifasida"
      ],
-     "explanation": "Nima qotib qoldi? — shoxlari; nima sababdan? — sovuqdan.",
+     "explanation": "Nima kiydi? — dalalar. So‘z tartibi o‘zgargan (inversiya), lekin «dalalar» — ega.",
      "hint": "text"
     },
     {
-     "id": "MS-ONA-1-40",
+     "id": "MS-ONA-A1-40",
      "number": 40,
      "section": "Lingvistik va badiiy tahlil",
-     "topic": "Sintaksis: qo‘shma gap",
+     "topic": "Gap bo‘laklari",
      "weights": [
       1.5,
       1.5
      ],
      "type": "open",
-     "text": "Kim halol mehnat qilsa, u hurmat topadi.",
+     "text": "Onamning mehrli qo‘llari va duolari menga kuch beradi.",
      "parts": [
       {
        "label": "a",
-       "text": "Ergash gapdagi nisbiy so‘zni yozing.",
+       "text": "«Mehrli» so‘zi qaysi so‘zni aniqlab kelgan?",
        "answer": [
-        "kim"
+        "qo‘llari",
+        "qo‘llarni",
+        "qo‘l"
        ]
       },
       {
        "label": "b",
-       "text": "Bosh gapda unga mos kelgan so‘zni yozing.",
+       "text": "«Qo‘llari» so‘zi bilan uyushib kelgan so‘zni yozing.",
        "answer": [
-        "u"
+        "duolari",
+        "duo"
        ]
       }
      ],
-     "explanation": "Kim – u: nisbiy so‘zlar.",
+     "explanation": "Qanday qo‘llari? — mehrli; qo‘llari va duolari — uyushiq ega.",
      "hint": "text"
     },
     {
-     "id": "MS-ONA-1-41",
+     "id": "MS-ONA-A1-41",
      "number": 41,
      "section": "Lingvistik va badiiy tahlil",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Qo‘shma gap yasash",
      "weights": [
       1.5,
       1.5
      ],
      "type": "open",
-     "text": "Har kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.",
+     "text": "1) Uning nutqi juda ravon.\n2) U ko‘p kitob o‘qiydi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Ikkinchi gapni birinchisiga ergashtirib bog‘laydigan bitta bog‘lovchini yozing.",
+       "answer": [
+        "chunki",
+        "negaki",
+        "zero",
+        "zeroki"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Hosil bo‘lgan gapda bu bog‘lovchi qanday ma’no munosabatini bildiradi?",
+       "answer": [
+        "sabab",
+        "sabab munosabati",
+        "sabab ma’nosi"
+       ]
+      }
+     ],
+     "explanation": "Uning nutqi juda ravon, chunki u ko‘p kitob o‘qiydi: sabab munosabati.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-ONA-A1-42",
+     "number": 42,
+     "section": "Lingvistik va badiiy tahlil",
+     "topic": "Badiiy san’at",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Xazon yaprog‘i yanglig‘ gul yuzung hajrida sarg‘ardim. (Bobur)",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Misrada o‘xshatishni yuzaga keltirgan ko‘makchi (vosita) so‘zni yozing.",
+       "answer": [
+        "yanglig‘"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Lirik qahramon o‘zini nimaga o‘xshatgan? (ikki so‘z)",
+       "answer": [
+        "xazon yaprog‘i",
+        "xazon yaprog‘iga",
+        "xazon yaproq",
+        "xazon bargi"
+       ]
+      }
+     ],
+     "explanation": "Oshiq hijronda xazon yaprog‘idek sarg‘ayganini aytadi: tashbeh.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-ONA-A1-43",
+     "number": 43,
+     "section": "Lingvistik va badiiy tahlil",
+     "topic": "Qofiya va radif",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Har kimki atog‘a ko‘p rioyat qilg‘ay,\nO‘g‘lidin anga bu ish siroyat qilg‘ay. (Alisher Navoiy)",
      "parts": [
       {
        "label": "a",
        "text": "Baytdagi radifni yozing.",
        "answer": [
-        "topqusidur"
+        "qilg‘ay"
        ]
       },
       {
        "label": "b",
-       "text": "«Vafo» so‘ziga zid ma’noda qo‘llangan so‘zni yozing.",
+       "text": "«Rioyat» va «siroyat» qofiyasidagi raviy (tirgak) harfni yozing.",
        "answer": [
-        "jafo"
+        "t",
+        "t harfi"
        ]
       }
      ],
-     "explanation": "Topqusidur — radif; vafo va jafo — zid ma’noli, o‘zaro qofiyadosh so‘zlar.",
+     "explanation": "Qilg‘ay — radif; rioyat – siroyat qofiyasida raviy — «t».",
      "hint": "text"
     },
     {
-     "id": "MS-ONA-1-42",
-     "number": 42,
-     "section": "Lingvistik va badiiy tahlil",
-     "topic": "Badiiy asar tahlili",
-     "weights": [
-      1.5,
-      1.5
-     ],
-     "type": "open",
-     "text": "«Sariq devni minib» asari bolalar adabiyotining mashhur namunasidir.",
-     "parts": [
-      {
-       "label": "a",
-       "text": "Asar muallifini yozing.",
-       "answer": [
-        "Xudoyberdi To‘xtaboyev",
-        "To‘xtaboyev",
-        "X. To‘xtaboyev"
-       ]
-      },
-      {
-       "label": "b",
-       "text": "Asar bosh qahramonining ismini yozing.",
-       "answer": [
-        "Hoshimjon",
-        "Hoshim"
-       ]
-      }
-     ],
-     "explanation": "Muallif — Xudoyberdi To‘xtaboyev, qahramon — Hoshimjon.",
-     "hint": "text"
-    },
-    {
-     "id": "MS-ONA-1-43",
-     "number": 43,
-     "section": "Lingvistik va badiiy tahlil",
-     "topic": "Badiiy san’atlar",
-     "weights": [
-      1.5,
-      1.5
-     ],
-     "type": "open",
-     "text": "Shamol daraxtlarga ertak aytib berardi.",
-     "parts": [
-      {
-       "label": "a",
-       "text": "Gapda qo‘llangan badiiy san’atni yozing.",
-       "answer": [
-        "tashxis",
-        "jonlantirish"
-       ]
-      },
-      {
-       "label": "b",
-       "text": "Insonga xos harakat nimaga ko‘chirilgan? (bir so‘z)",
-       "answer": [
-        "shamol",
-        "shamolga"
-       ]
-      }
-     ],
-     "explanation": "Shamolga insonga xos «ertak aytish» ko‘chirilgan.",
-     "hint": "text"
-    },
-    {
-     "id": "MS-ONA-1-44",
+     "id": "MS-ONA-A1-44",
      "number": 44,
      "section": "Lingvistik va badiiy tahlil",
-     "topic": "Jahon adabiyoti",
+     "topic": "Mumtoz she’r janrlari",
      "weights": [
       1.5,
       1.5
      ],
      "type": "open",
-     "text": "«Hamlet» asari dunyo sahnalarida to‘rt asrdan beri qo‘yib kelinadi.",
+     "text": "Faqat turkiy she’riyatga xos bo‘lgan bu to‘rtlik ramali musaddasi mahzuf (maqsur) vaznida yoziladi va a-a-b-a tarzida qofiyalanadi.",
      "parts": [
       {
        "label": "a",
-       "text": "Asar muallifini yozing.",
+       "text": "Janr nomini yozing.",
        "answer": [
-        "Uilyam Shekspir",
-        "Shekspir",
-        "U. Shekspir"
+        "tuyuq"
        ]
       },
       {
        "label": "b",
-       "text": "Asar janrini yozing.",
+       "text": "Uning qofiyasida qo‘llanishi shart bo‘lgan, shakldosh so‘zlarga asoslangan san’atni yozing.",
        "answer": [
-        "tragediya",
-        "fojia"
+        "tajnis",
+        "jinos"
        ]
       }
      ],
-     "explanation": "Uilyam Shekspirning tragediyasi (fojiasi).",
+     "explanation": "Tuyuq qofiyasida tajnis — shakldosh so‘zlar qo‘llanadi.",
      "hint": "text"
     },
     {
-     "id": "MS-ONA-1-45",
+     "id": "MS-ONA-A1-45",
      "number": 45,
      "section": "Esse",
      "topic": "Esse",
      "weights": [],
      "type": "essay",
-     "text": "Quyidagi mavzuda esse yozing (kamida 100 so‘z). Fikringizni kamida ikkita dalil bilan asoslang va xulosa chiqaring.\n\nBa’zilar kasb tanlashda daromadni, boshqalar qiziqishni birinchi o‘ringa qo‘yadi. Sizningcha, qaysi biri muhimroq?",
-     "explanation": "Baholash mezonlari: topshiriq shartiga moslik; kirish, asosiy qism va xulosaning izchilligi; fikrning dalil va misollar bilan asoslanishi; imlo va tinish belgilari; so‘z qo‘llash aniqligi va so‘z boyligi. 100 so‘zdan kam yoki mavzudan chetga chiqqan ish past baholanadi. Esseni ustozingizga ko‘rsating yoki AI Tutor’dan fikr so‘rang."
+     "text": "Berilgan vaziyatni o‘qing va esse yozing (kamida 100 so‘z).\n\nAyrim ota-onalar maktabda telefondan foydalanishni butunlay taqiqlash kerak, chunki u darsga xalaqit beradi, deb hisoblaydi. Boshqalar esa telefon — zamonaviy o‘quv vositasi, uni taqiqlash emas, to‘g‘ri foydalanishga o‘rgatish kerak, deydi. Siz qanday fikrdasiz?\n\nTalablar: publitsistik uslubda yozing. Kirish (2–3 gap): vaziyat matnini aynan ko‘chirmang. Asosiy qism (kamida 3 xatboshi): ikkala tomonning qarashi va o‘z fikringizni hayotiy misollar bilan dalillang. Xulosa (2–3 gap): fikrlaringizni umumlashtiring. Reja va epigraf yozilmaydi.",
+     "explanation": "Haqiqiy imtihonda esse 12 mezon bo‘yicha, har biri 0–2 balldan, jami 24 ball bilan baholanadi: uslub, tuzilish, dalillash, izchillik, imlo, tinish belgilari va boshqalar. 100 so‘zdan kam, mavzuga mos bo‘lmagan yoki ko‘chirilgan esse tekshirilmaydi va atigi 2 ball oladi. Esseni ustozingizga ko‘rsating yoki AI Tutor’dan fikr so‘rang."
     }
    ]
   },
@@ -1320,301 +1267,301 @@
      "id": "MS-ONA-2-18",
      "number": 18,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Publitsistik matn",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Usta shogirdiga nega bir hafta bir xil ish buyurgan?",
+     "text": "Muallif bir jo‘mrakdan bir yilda qancha suv isrof bo‘lishini aytadi?",
      "options": [
-      "boshqa ish yo‘qligi uchun",
-      "uni jazolash uchun",
-      "yog‘och ko‘p bo‘lgani uchun",
-      "hunarning asosini puxta egallashi uchun"
+      "olti litr",
+      "bir hovuz",
+      "ming litrga yaqin",
+      "ikki tonnadan ko‘proq"
      ],
      "answer": 3,
-     "explanation": "Sifatli tayyorlanmagan taxtada yaxshi naqsh chiqmaydi.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
+     "explanation": "Sutkada olti litr, yilda ikki tonnadan oshadi.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
     },
     {
      "id": "MS-ONA-2-19",
      "number": 19,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Publitsistik matn",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Toqati toq bo‘ldi» iborasining ma’nosini toping.",
+     "text": "Oxirgi gap qanday maqsadda qo‘llangan?",
      "options": [
-      "yolg‘iz qoldi",
-      "sabri tugadi",
-      "xursand bo‘ldi",
-      "juda charchadi"
+      "yangi ma’lumot berish uchun",
+      "o‘quvchini o‘ylantirish va harakatga chorlash uchun",
+      "suv narxini so‘rash uchun",
+      "aniq javob olish uchun"
      ],
      "answer": 1,
-     "explanation": "Toqati toq bo‘lmoq — chidamay qolmoq.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
+     "explanation": "Bu — ritorik so‘roq gap.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
     },
     {
      "id": "MS-ONA-2-20",
      "number": 20,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Publitsistik matn",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Usta Sardorning e’tiroziga qanday javob berdi?",
+     "text": "Matnda «katta minbarlar» birikmasi nimani anglatadi?",
      "options": [
-      "uni ishdan haydadi",
-      "uzoq nasihat qildi",
-      "e’tibor bermadi",
-      "amalda ko‘rsatib tushuntirdi"
+      "maktab sahnasini",
+      "suv inshootlarini",
+      "baland binolarni",
+      "rasmiy yig‘ilish va chiqishlarni"
      ],
      "answer": 3,
-     "explanation": "U ikki taxtada naqsh o‘yib farqini ko‘rsatdi.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
+     "explanation": "Ko‘chma ma’noda: ko‘pchilik oldidagi rasmiy nutq.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
     },
     {
      "id": "MS-ONA-2-21",
      "number": 21,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Publitsistik matn",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Bu safar uni hech kim majburlamadi» gapi nimani bildiradi?",
+     "text": "Muallifning asosiy fikrini toping.",
      "options": [
-      "Sardor ishning mohiyatini anglab yetdi",
-      "Sardor ustadan xafa bo‘ldi",
-      "usta charchab qoldi",
-      "Sardor ishni tashlab ketdi"
+      "Suvni tejash har kimning o‘z uyidan boshlanadi.",
+      "Jo‘mraklarni faqat usta almashtirishi mumkin.",
+      "Suv tanqisligi bo‘rttirilgan muammo.",
+      "Hovuzlarni ko‘paytirish kerak."
      ],
      "answer": 0,
-     "explanation": "U endi ishni ongli ravishda bajarmoqda.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
+     "explanation": "Muallif: «uni tejash oshxonadagi jo‘mrakdan boshlanadi».",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
     },
     {
      "id": "MS-ONA-2-22",
      "number": 22,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Publitsistik matn",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matn mazmuniga mos maqolni toping.",
+     "text": "Matnda hisob-kitob keltirilishidan maqsad nima?",
      "options": [
-      "Uying tor bo‘lsa ham, ko‘ngling keng bo‘lsin.",
-      "Ko‘p gap – eshakka yuk.",
-      "Sabr qilgan murodiga yetar.",
-      "Mehmon otangdan ulug‘."
+      "jo‘mrak turlarini solishtirish",
+      "o‘quvchining matematik bilimini tekshirish",
+      "kichik isrofning katta zararini dalillash",
+      "suv narxini oshirish"
      ],
      "answer": 2,
-     "explanation": "Matn sabr va mehnat bilan hunar egallash haqida.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
+     "explanation": "Raqamlar fikrni isbotlashga xizmat qiladi.",
+     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nJo‘mrakdan tomayotgan suvga ko‘pincha e’tibor bermaymiz. Keling, hisoblab ko‘raylik: sekundiga bir tomchi tomsa va o‘n besh tomchi bir millilitr bo‘lsa, bir sutkada olti litrga yaqin suv isrof bo‘ladi. Bir yilda bu ikki tonnadan oshadi. Ming xonadonda bittadan jo‘mrak tomsa-chi? Bir kichik hovuz to‘ladi! Suv tanqisligi haqida katta minbarlardan gapirish oson, ammo uni tejash oshxonadagi jo‘mrakdan boshlanadi. Eskirgan rezina halqani almashtirish besh daqiqa vaqt oladi. Shu besh daqiqani topa olmasak, kelajak haqidagi gaplarimizning qadri qancha?"
     },
     {
      "id": "MS-ONA-2-23",
      "number": 23,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Ruboiyning asosiy g‘oyasini toping.",
+     "text": "O‘tirgan yo‘lovchilarning «band» bo‘lib qolishi nimani anglatadi?",
      "options": [
-      "Ilm izlagan kishi yo‘lda qolmaydi.",
-      "Inson qilgan ishiga yarasha javob oladi.",
-      "Dunyo o‘tkinchi, hech narsaga bog‘lanma.",
-      "Vatandan uzoqda baxt yo‘q."
+      "ular kampirni tanishmasdi",
+      "ular kampirni ko‘rmaganga olishdi",
+      "ularning ishi juda ko‘p edi",
+      "ular keyingi bekatda tushmoqchi edi"
      ],
      "answer": 1,
-     "explanation": "Vafoga vafo, jafoga jafo qaytadi.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
+     "explanation": "Qo‘shtirnoq so‘zning kinoya bilan qo‘llanganini ko‘rsatadi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
     },
     {
      "id": "MS-ONA-2-24",
      "number": 24,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Ruboiyda qofiyadosh bo‘lib kelgan so‘zlarni toping.",
+     "text": "Yigitning «do‘xtir shunday degan» deyishidan maqsadi nima?",
      "options": [
-      "vafo, jafo, jazo",
-      "qilsa, bo‘lsa, topsa",
-      "yaxshi, yomon, kishi",
-      "har, hargiz, hech"
+      "kampirni hijolatdan chiqarish",
+      "o‘zining sog‘lomligini isbotlash",
+      "boshqalarni uyaltirish",
+      "shifokorni maqtash"
      ],
      "answer": 0,
-     "explanation": "Radif — «topqusidur», undan oldingi so‘zlar qofiyadosh.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
+     "explanation": "U kampir o‘zini noqulay his qilmasligi uchun shunday dedi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
     },
     {
      "id": "MS-ONA-2-25",
      "number": 25,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Vafo – jafo», «yaxshi – yomon» so‘zlari orqali hosil bo‘lgan san’atni toping.",
+     "text": "Nega avtobus ichi jimib qoldi?",
      "options": [
-      "tajnis",
-      "irsoli masal",
-      "tashbih",
-      "tazod"
+      "avtobus to‘xtab qoldi",
+      "hamma imtihonni o‘ylayotgan edi",
+      "haydovchi tanbeh berdi",
+      "yo‘lovchilar o‘z xatti-harakatidan uyaldi"
      ],
      "answer": 3,
-     "explanation": "Zid ma’noli so‘zlar qarshilantirilgan.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
+     "explanation": "Keyin uch kishi o‘rnidan turgani uyalganini ko‘rsatadi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
     },
     {
      "id": "MS-ONA-2-26",
      "number": 26,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Hargiz» so‘zining ma’nosini toping.",
+     "text": "Matnda yigitning ma’naviy qiyofasi asosan qanday yo‘l bilan ochilgan?",
      "options": [
-      "har doim",
-      "ba’zan",
-      "hech qachon",
-      "albatta"
+      "muallifning ochiq bahosi orqali",
+      "tashqi ko‘rinishining batafsil tasviri orqali",
+      "uning xatti-harakati va gapi orqali",
+      "boshqalarning u haqidagi hikoyasi orqali"
      ],
      "answer": 2,
-     "explanation": "Hargiz — hech qachon, aslo.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
+     "explanation": "Muallif baho bermaydi, harakat va nutqni ko‘rsatadi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
     },
     {
      "id": "MS-ONA-2-27",
      "number": 27,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Topqusidur» fe’lining hozirgi adabiy tildagi shaklini toping.",
+     "text": "Matn mazmuniga eng mos sarlavhani toping.",
      "options": [
-      "topdi",
-      "topadi",
-      "topgan edi",
-      "topsin"
+      "«Imtihon oldidan»",
+      "«Bir o‘rindiq sabog‘i»",
+      "«Shahar avtobuslari tarixi»",
+      "«Og‘ir sumka»"
      ],
      "answer": 1,
-     "explanation": "-g‘usi/-qusi — kelasi zamon shakli.",
-     "stem": "Ruboiyni o‘qing va 23–27-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
+     "explanation": "Voqea markazida joy berish va undan chiqqan saboq turadi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nAvtobusda joy yo‘q edi. Nodira derazaga suyanib, qo‘lidagi og‘ir sumkani bir qo‘lidan ikkinchisiga olar, ertangi imtihonni o‘ylardi. Keyingi bekatda bir kampir chiqdi. O‘tirganlar birdan telefoniga, derazaga, gazetaga «band» bo‘lib qolishdi. Shunda orqa o‘rindiqdan qo‘ltiqtayoqli yigit turdi: «Xolajon, bu yerga o‘ting». Kampir hijolat bo‘ldi: «Voy bolam, o‘zing-ku…» Yigit jilmaydi: «Menga tik turish foydali, do‘xtir shunday degan». Avtobus ichi jimib qoldi. Birin-ketin uch kishi o‘rnidan turdi. Nodira yigitga qaradi: u derazadan tashqariga tikilib, hech nima bo‘lmagandek kulib turardi."
     },
     {
      "id": "MS-ONA-2-28",
      "number": 28,
      "section": "O‘qish savodxonligi",
-     "topic": "Axborot matni va jadval",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Hisobotga ko‘ra ilmiy-ommabop kitoblar badiiy kitoblardan ko‘p o‘qilgan sinfni toping.",
+     "text": "Ruboiyning asosiy mavzusini toping.",
      "options": [
-      "7-sinf",
-      "9-sinf",
-      "8-sinf",
-      "7- va 8-sinflar"
+      "bahor tasviri",
+      "vatan sog‘inchi, g‘urbat",
+      "ilm olish",
+      "do‘stlik"
      ],
      "answer": 1,
-     "explanation": "9-sinf: 80 > 60.",
-     "stem": "Matn va jadvalni o‘qing, 28–32-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
+     "explanation": "G‘urbat — vatandan uzoqda bo‘lish.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
     },
     {
      "id": "MS-ONA-2-29",
      "number": 29,
      "section": "O‘qish savodxonligi",
-     "topic": "Axborot matni va jadval",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "7-sinfda o‘qilgan kitoblarning qancha qismini badiiy kitoblar tashkil etadi?",
+     "text": "«Oltun qafas» nimaning ramzi?",
      "options": [
-      "yarmini",
-      "uchdan ikki qismini",
-      "to‘rtdan bir qismini",
-      "to‘rtdan uch qismini"
+      "shohlar xazinasi",
+      "kuz fasli",
+      "ona yurt",
+      "begona yurtdagi boy, lekin erkin bo‘lmagan hayot"
      ],
      "answer": 3,
-     "explanation": "120 : 160 = 3/4.",
-     "stem": "Matn va jadvalni o‘qing, 28–32-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
+     "explanation": "Boylik ham vatan o‘rnini bosa olmaydi.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
     },
     {
      "id": "MS-ONA-2-30",
      "number": 30,
      "section": "O‘qish savodxonligi",
-     "topic": "Axborot matni va jadval",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Kutubxonachi qaysi fikrga qo‘shilmaydi?",
+     "text": "Ruboiydagi «oshyon» so‘zining ma’nosini toping.",
      "options": [
-      "o‘quvchilarning tanlovi o‘zgaryapti",
-      "ilmiy-ommabop kitoblarga qiziqish ortyapti",
-      "yuqori sinf o‘quvchilari shunchaki kamroq o‘qiyapti",
-      "badiiy asar so‘z boyligini oshiradi"
+      "osmon",
+      "gulzor",
+      "uya",
+      "do‘st"
      ],
      "answer": 2,
-     "explanation": "U bu fikrni «to‘liq to‘g‘ri emas» deydi.",
-     "stem": "Matn va jadvalni o‘qing, 28–32-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
+     "explanation": "Oshyon — in, uya.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
     },
     {
      "id": "MS-ONA-2-31",
      "number": 31,
      "section": "O‘qish savodxonligi",
-     "topic": "Axborot matni va jadval",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Biroq» so‘zi matnda qanday vazifani bajaradi?",
+     "text": "Ruboiyning radifini toping.",
      "options": [
-      "sababni ko‘rsatadi",
-      "fikrni xulosalaydi",
-      "oldingi fikrga zid fikrni bog‘laydi",
-      "misol keltiradi"
+      "shodmon",
+      "oshyon",
+      "bo‘lmas emish",
+      "gul bitsa"
      ],
      "answer": 2,
-     "explanation": "Biroq — zidlov bog‘lovchisi.",
-     "stem": "Matn va jadvalni o‘qing, 28–32-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
+     "explanation": "Qofiyadan keyin aynan takrorlangan so‘zlar — radif.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
     },
     {
      "id": "MS-ONA-2-32",
      "number": 32,
      "section": "O‘qish savodxonligi",
-     "topic": "Axborot matni va jadval",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matndan qanday xulosa chiqarish mumkin?",
+     "text": "Ruboiyning qofiyalanish tartibini toping.",
      "options": [
-      "7-sinfda faqat badiiy kitob o‘qiladi.",
-      "Yuqori sinflarda badiiy kitob o‘qishni ham qo‘llab-quvvatlash kerak.",
-      "Kutubxonaga ilmiy kitoblar kerak emas.",
-      "9-sinf o‘quvchilari umuman kitob o‘qimaydi."
+      "a-b-b-a",
+      "a-a-b-a",
+      "a-b-a-b",
+      "a-a-a-b"
      ],
      "answer": 1,
-     "explanation": "Kutubxonachi badiiy asarning ahamiyatini ta’kidlaydi.",
-     "stem": "Matn va jadvalni o‘qing, 28–32-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
+     "explanation": "1-, 2- va 4-misralar qofiyadosh, 3-misra ochiq.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nG‘urbatda g‘arib shodmon bo‘lmas emish,\nEl anga shafiqu mehribon bo‘lmas emish.\nOltun qafas ichra gar qizil gul bitsa,\nBulbulg‘a tikondek oshyon bo‘lmas emish.\n(Alisher Navoiy)"
     },
     {
      "id": "MS-ONA-2-33",
@@ -2317,301 +2264,301 @@
      "id": "MS-ONA-3-18",
      "number": 18,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Axborot matni va jadval",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Otaning o‘rikni kesmoqchi bo‘lishiga nima sabab bo‘lgan?",
+     "text": "Hisobotga ko‘ra ilmiy-ommabop kitoblar badiiy kitoblardan ko‘p o‘qilgan sinfni toping.",
      "options": [
-      "hovliga yangi uy qurilishi",
-      "daraxtga kasallik tushib, mevasi achchiq bo‘lib qolgani",
-      "daraxt uch yildan beri gullamagani va joy egallab turgani",
-      "bobosi shuni so‘ragani"
+      "8-sinf",
+      "7-sinf",
+      "9-sinf",
+      "7- va 8-sinflar"
      ],
      "answer": 2,
-     "explanation": "Ota: «Uch yildan beri bitta ham gul ko‘rmadik, quruq shoxi hovlini to‘sib yotibdi».",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nBobom hovlidagi keksa o‘rikni kesishga hech ko‘nmasdi. «Uch yildan beri bitta ham gul ko‘rmadik, quruq shoxi hovlini to‘sib yotibdi», – derdi otam. Bobom esa indamay daraxt tagini yumshatar, suv quyar, po‘stlog‘ini oqlardi. To‘rtinchi bahorda men maktabdan qaytib, darvoza oldida to‘xtab qoldim: eng past shoxda uchta oppoq gul ochilgan edi. Bobom daraxtga suyanib turardi. «Ko‘rdingmi, – dedi u ohista, – u ham bizdan xafa bo‘lib yurgan ekan». O‘sha yozda o‘rik uch dona meva qildi. Otam birinchisini bobomga uzatdi-da: «Kechiring, dada», – dedi."
+     "explanation": "9-sinf: 80 > 60.",
+     "stem": "Matn va jadvalni o‘qing, 18–22-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
     },
     {
      "id": "MS-ONA-3-19",
      "number": 19,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Axborot matni va jadval",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Bobo xarakteridagi qaysi xislat matnda yetakchi?",
+     "text": "7-sinfda o‘qilgan kitoblarning qancha qismini badiiy kitoblar tashkil etadi?",
      "options": [
-      "sabr va mehr",
-      "loqaydlik",
-      "xasislik",
-      "jahldorlik"
+      "to‘rtdan uch qismini",
+      "uchdan ikki qismini",
+      "to‘rtdan bir qismini",
+      "yarmini"
      ],
      "answer": 0,
-     "explanation": "U indamay daraxtni parvarishlashda davom etgan.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nBobom hovlidagi keksa o‘rikni kesishga hech ko‘nmasdi. «Uch yildan beri bitta ham gul ko‘rmadik, quruq shoxi hovlini to‘sib yotibdi», – derdi otam. Bobom esa indamay daraxt tagini yumshatar, suv quyar, po‘stlog‘ini oqlardi. To‘rtinchi bahorda men maktabdan qaytib, darvoza oldida to‘xtab qoldim: eng past shoxda uchta oppoq gul ochilgan edi. Bobom daraxtga suyanib turardi. «Ko‘rdingmi, – dedi u ohista, – u ham bizdan xafa bo‘lib yurgan ekan». O‘sha yozda o‘rik uch dona meva qildi. Otam birinchisini bobomga uzatdi-da: «Kechiring, dada», – dedi."
+     "explanation": "120 : 160 = 3/4.",
+     "stem": "Matn va jadvalni o‘qing, 18–22-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
     },
     {
      "id": "MS-ONA-3-20",
      "number": 20,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Axborot matni va jadval",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«U ham bizdan xafa bo‘lib yurgan ekan» gapida qaysi tasviriy vosita qo‘llangan?",
+     "text": "Kutubxonachi qaysi fikrga qo‘shilmaydi?",
      "options": [
-      "mubolag‘a",
-      "jonlantirish (tashxis)",
-      "tazod",
-      "irsoli masal"
+      "o‘quvchilarning tanlovi o‘zgaryapti",
+      "yuqori sinf o‘quvchilari shunchaki kamroq o‘qiyapti",
+      "badiiy asar so‘z boyligini oshiradi",
+      "ilmiy-ommabop kitoblarga qiziqish ortyapti"
      ],
      "answer": 1,
-     "explanation": "Daraxtga insonga xos his berilgan.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nBobom hovlidagi keksa o‘rikni kesishga hech ko‘nmasdi. «Uch yildan beri bitta ham gul ko‘rmadik, quruq shoxi hovlini to‘sib yotibdi», – derdi otam. Bobom esa indamay daraxt tagini yumshatar, suv quyar, po‘stlog‘ini oqlardi. To‘rtinchi bahorda men maktabdan qaytib, darvoza oldida to‘xtab qoldim: eng past shoxda uchta oppoq gul ochilgan edi. Bobom daraxtga suyanib turardi. «Ko‘rdingmi, – dedi u ohista, – u ham bizdan xafa bo‘lib yurgan ekan». O‘sha yozda o‘rik uch dona meva qildi. Otam birinchisini bobomga uzatdi-da: «Kechiring, dada», – dedi."
+     "explanation": "U bu fikrni «to‘liq to‘g‘ri emas» deydi.",
+     "stem": "Matn va jadvalni o‘qing, 18–22-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
     },
     {
      "id": "MS-ONA-3-21",
      "number": 21,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Axborot matni va jadval",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Otaning «Kechiring, dada» deyishidan qanday xulosa chiqadi?",
+     "text": "«Biroq» so‘zi matnda qanday vazifani bajaradi?",
      "options": [
-      "u otasining haq bo‘lganini tan oldi",
-      "u daraxtni baribir kesmoqchi",
-      "u meva kamligidan xafa",
-      "u otasidan ruxsat so‘ramoqda"
+      "oldingi fikrga zid fikrni bog‘laydi",
+      "sababni ko‘rsatadi",
+      "fikrni xulosalaydi",
+      "misol keltiradi"
      ],
      "answer": 0,
-     "explanation": "U shoshqaloqligi uchun uzr so‘ramoqda.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nBobom hovlidagi keksa o‘rikni kesishga hech ko‘nmasdi. «Uch yildan beri bitta ham gul ko‘rmadik, quruq shoxi hovlini to‘sib yotibdi», – derdi otam. Bobom esa indamay daraxt tagini yumshatar, suv quyar, po‘stlog‘ini oqlardi. To‘rtinchi bahorda men maktabdan qaytib, darvoza oldida to‘xtab qoldim: eng past shoxda uchta oppoq gul ochilgan edi. Bobom daraxtga suyanib turardi. «Ko‘rdingmi, – dedi u ohista, – u ham bizdan xafa bo‘lib yurgan ekan». O‘sha yozda o‘rik uch dona meva qildi. Otam birinchisini bobomga uzatdi-da: «Kechiring, dada», – dedi."
+     "explanation": "Biroq — zidlov bog‘lovchisi.",
+     "stem": "Matn va jadvalni o‘qing, 18–22-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
     },
     {
      "id": "MS-ONA-3-22",
      "number": 22,
      "section": "O‘qish savodxonligi",
-     "topic": "Badiiy matn tahlili",
+     "topic": "Axborot matni va jadval",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matnning asosiy g‘oyasini toping.",
+     "text": "Matndan qanday xulosa chiqarish mumkin?",
      "options": [
-      "Maktab hayotga tayyorlaydi.",
-      "Mevali daraxt faqat boy hovlida o‘sadi.",
-      "Mehr va sabr samarasiz qolmaydi.",
-      "Keksa daraxtlarni o‘z vaqtida kesish kerak."
+      "7-sinfda faqat badiiy kitob o‘qiladi.",
+      "9-sinf o‘quvchilari umuman kitob o‘qimaydi.",
+      "Yuqori sinflarda badiiy kitob o‘qishni ham qo‘llab-quvvatlash kerak.",
+      "Kutubxonaga ilmiy kitoblar kerak emas."
      ],
      "answer": 2,
-     "explanation": "Bobo mehri daraxtni qayta jonlantirgan.",
-     "stem": "Matnni o‘qing va 18–22-topshiriqlarni bajaring.\n\nBobom hovlidagi keksa o‘rikni kesishga hech ko‘nmasdi. «Uch yildan beri bitta ham gul ko‘rmadik, quruq shoxi hovlini to‘sib yotibdi», – derdi otam. Bobom esa indamay daraxt tagini yumshatar, suv quyar, po‘stlog‘ini oqlardi. To‘rtinchi bahorda men maktabdan qaytib, darvoza oldida to‘xtab qoldim: eng past shoxda uchta oppoq gul ochilgan edi. Bobom daraxtga suyanib turardi. «Ko‘rdingmi, – dedi u ohista, – u ham bizdan xafa bo‘lib yurgan ekan». O‘sha yozda o‘rik uch dona meva qildi. Otam birinchisini bobomga uzatdi-da: «Kechiring, dada», – dedi."
+     "explanation": "Kutubxonachi badiiy asarning ahamiyatini ta’kidlaydi.",
+     "stem": "Matn va jadvalni o‘qing, 18–22-topshiriqlarni bajaring.\n\nMaktab kutubxonasi yil yakunida o‘quvchilar o‘qigan kitoblar hisobotini e’lon qildi.\n7-sinf: badiiy – 120, ilmiy-ommabop – 40, jami 160 ta.\n8-sinf: badiiy – 90, ilmiy-ommabop – 70, jami 160 ta.\n9-sinf: badiiy – 60, ilmiy-ommabop – 80, jami 140 ta.\nKutubxonachi izohi: «Yuqori sinfga o‘tgan sari bolalar kamroq o‘qiyapti, degan fikr to‘liq to‘g‘ri emas. Ularning tanlovi o‘zgaryapti: badiiy kitob o‘rnini ko‘proq ilmiy-ommabop nashrlar egallamoqda. Biroq badiiy asarsiz so‘z boyligi ham, hamdardlik tuyg‘usi ham to‘liq shakllanmaydi»."
     },
     {
      "id": "MS-ONA-3-23",
      "number": 23,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Qit’aning asosiy g‘oyasini toping.",
+     "text": "Usta shogirdiga nega bir hafta bir xil ish buyurgan?",
      "options": [
-      "Safar qilish inson uchun zarar.",
-      "Hammomga tez-tez borish foydali.",
-      "Inson kasb-hunar va kamolot egallashi zarur.",
-      "Dunyodan voz kechish kerak."
+      "yog‘och ko‘p bo‘lgani uchun",
+      "boshqa ish yo‘qligi uchun",
+      "hunarning asosini puxta egallashi uchun",
+      "uni jazolash uchun"
      ],
      "answer": 2,
-     "explanation": "Shoir kamolga yetmay o‘tishni qoralaydi.",
-     "stem": "Qit’ani o‘qing va 23–27-topshiriqlarni bajaring.\n\nKamol et kasbkim, olam uyidin\nSenga farz o‘lmag‘ay g‘amnok chiqmoq,\nJahondin notamom o‘tmak biaynih\nErur hammomdin nopok chiqmoq.\n(Alisher Navoiy)"
+     "explanation": "Sifatli tayyorlanmagan taxtada yaxshi naqsh chiqmaydi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
     },
     {
      "id": "MS-ONA-3-24",
      "number": 24,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Shoir dunyodan kamolga yetmay o‘tishni nimaga o‘xshatadi?",
+     "text": "«Toqati toq bo‘ldi» iborasining ma’nosini toping.",
      "options": [
-      "hammomdan yuvinmay chiqishga",
-      "safardan kech qaytishga",
-      "uydan g‘amgin chiqishga",
-      "bog‘dan gulsiz ketishga"
+      "sabri tugadi",
+      "yolg‘iz qoldi",
+      "juda charchadi",
+      "xursand bo‘ldi"
      ],
      "answer": 0,
-     "explanation": "«Hammomdin nopok chiqmoq» — imkoniyat bo‘la turib undan foydalanmaslik.",
-     "stem": "Qit’ani o‘qing va 23–27-topshiriqlarni bajaring.\n\nKamol et kasbkim, olam uyidin\nSenga farz o‘lmag‘ay g‘amnok chiqmoq,\nJahondin notamom o‘tmak biaynih\nErur hammomdin nopok chiqmoq.\n(Alisher Navoiy)"
+     "explanation": "Toqati toq bo‘lmoq — chidamay qolmoq.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
     },
     {
      "id": "MS-ONA-3-25",
      "number": 25,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "«Notamom» so‘zi matnda qaysi ma’noda qo‘llangan?",
+     "text": "Usta Sardorning e’tiroziga qanday javob berdi?",
      "options": [
-      "bemor",
-      "kambag‘al",
-      "sayohatchi",
-      "kamolga yetmagan"
+      "uni ishdan haydadi",
+      "uzoq nasihat qildi",
+      "e’tibor bermadi",
+      "amalda ko‘rsatib tushuntirdi"
      ],
      "answer": 3,
-     "explanation": "Notamom — to‘lmagan, yetuk bo‘lmagan.",
-     "stem": "Qit’ani o‘qing va 23–27-topshiriqlarni bajaring.\n\nKamol et kasbkim, olam uyidin\nSenga farz o‘lmag‘ay g‘amnok chiqmoq,\nJahondin notamom o‘tmak biaynih\nErur hammomdin nopok chiqmoq.\n(Alisher Navoiy)"
+     "explanation": "U ikki taxtada naqsh o‘yib farqini ko‘rsatdi.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
     },
     {
      "id": "MS-ONA-3-26",
      "number": 26,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Qit’ada yetakchi bo‘lgan badiiy san’atni toping.",
+     "text": "«Bu safar uni hech kim majburlamadi» gapi nimani bildiradi?",
      "options": [
-      "tashbih (o‘xshatish)",
-      "mubolag‘a",
-      "tajnis",
-      "tashxis"
+      "Sardor ishning mohiyatini anglab yetdi",
+      "usta charchab qoldi",
+      "Sardor ishni tashlab ketdi",
+      "Sardor ustadan xafa bo‘ldi"
      ],
      "answer": 0,
-     "explanation": "Dunyo hammomga, notamomlik nopoklikka o‘xshatilgan.",
-     "stem": "Qit’ani o‘qing va 23–27-topshiriqlarni bajaring.\n\nKamol et kasbkim, olam uyidin\nSenga farz o‘lmag‘ay g‘amnok chiqmoq,\nJahondin notamom o‘tmak biaynih\nErur hammomdin nopok chiqmoq.\n(Alisher Navoiy)"
+     "explanation": "U endi ishni ongli ravishda bajarmoqda.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
     },
     {
      "id": "MS-ONA-3-27",
      "number": 27,
      "section": "O‘qish savodxonligi",
-     "topic": "Mumtoz she’r tahlili",
+     "topic": "Badiiy matn tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matndagi «biaynih» so‘zining ma’nosini toping.",
+     "text": "Matn mazmuniga mos maqolni toping.",
      "options": [
-      "balki",
-      "xuddi, aynan",
-      "afsuski",
-      "hech qachon"
+      "Ko‘p gap – eshakka yuk.",
+      "Sabr qilgan murodiga yetar.",
+      "Mehmon otangdan ulug‘.",
+      "Uying tor bo‘lsa ham, ko‘ngling keng bo‘lsin."
      ],
      "answer": 1,
-     "explanation": "Biaynih — aynan o‘zi, xuddi.",
-     "stem": "Qit’ani o‘qing va 23–27-topshiriqlarni bajaring.\n\nKamol et kasbkim, olam uyidin\nSenga farz o‘lmag‘ay g‘amnok chiqmoq,\nJahondin notamom o‘tmak biaynih\nErur hammomdin nopok chiqmoq.\n(Alisher Navoiy)"
+     "explanation": "Matn sabr va mehnat bilan hunar egallash haqida.",
+     "stem": "Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\nUsta Rahim shogirdiga birinchi kuni faqat bitta ish buyurdi: «Shu yog‘ochni silliqla». Sardor kun bo‘yi silliqladi. Ertasiga ham, indiniga ham shu ish. Bir hafta o‘tgach, toqati toq bo‘ldi: «Usta, men o‘ymakorlikni o‘rganay deb kelganman, taxta silliqlagani emas!» Usta indamay ikki bo‘lak yog‘ochni qo‘ydi. Birini Sardor silliqlagan, ikkinchisi g‘adir-budir edi. Ikkalasiga bir xil gul chizib, o‘ya boshladi. G‘adir-budir taxtada iskana sirg‘alib, gulning bargi sinib tushdi. Silliq taxtada esa naqsh jonlanib ketgandek bo‘ldi. Sardor o‘zi silliqlagan taxtani qo‘liga oldi-yu, yana ishga o‘tirdi. Bu safar uni hech kim majburlamadi."
     },
     {
      "id": "MS-ONA-3-28",
      "number": 28,
      "section": "O‘qish savodxonligi",
-     "topic": "Ilmiy-ommabop matn",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Asalari raqsining qaysi belgisi masofani bildiradi?",
+     "text": "Ruboiyning asosiy g‘oyasini toping.",
      "options": [
-      "tebranish davomiyligi",
-      "raqsning tezligi va ovozi",
-      "uyadagi o‘rni",
-      "sakkiz raqamining kattaligi"
+      "Inson qilgan ishiga yarasha javob oladi.",
+      "Dunyo o‘tkinchi, hech narsaga bog‘lanma.",
+      "Ilm izlagan kishi yo‘lda qolmaydi.",
+      "Vatandan uzoqda baxt yo‘q."
      ],
      "answer": 0,
-     "explanation": "Gulzor uzoq bo‘lsa, raqs uzoqroq davom etadi.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nAsalarilar bir-biriga yo‘lni «raqs» yordamida tushuntiradi. Oziq topib qaytgan ari uya ichida sakkiz raqamiga o‘xshash harakat qiladi. Harakatning o‘rta chizig‘i quyoshga nisbatan yo‘nalishni, tebranish davomiyligi esa masofani bildiradi: gulzor qancha uzoq bo‘lsa, raqs shuncha uzoq davom etadi. Bu hodisani o‘rgangan olim Karl fon Frish 1973-yilda Nobel mukofotiga sazovor bo‘lgan. Qizig‘i, bulutli kunda ham arilar adashmaydi: ular osmonning ochiq qismidagi yorug‘likdan quyosh o‘rnini aniqlay oladi. Shunday qilib, mitti hasharot murakkab axborotni so‘zsiz yetkazadi."
+     "explanation": "Vafoga vafo, jafoga jafo qaytadi.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
     },
     {
      "id": "MS-ONA-3-29",
      "number": 29,
      "section": "O‘qish savodxonligi",
-     "topic": "Ilmiy-ommabop matn",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matnga ko‘ra bulutli kunda arilar nega adashmaydi?",
+     "text": "Ruboiyda qofiyadosh bo‘lib kelgan so‘zlarni toping.",
      "options": [
-      "gul hidiga qarab yuradi",
-      "bulutli kunda umuman uchmaydi",
-      "osmonning ochiq qismidagi yorug‘likdan quyosh o‘rnini topadi",
-      "faqat uyaga yaqin joyda uchadi"
+      "qilsa, bo‘lsa, topsa",
+      "yaxshi, yomon, kishi",
+      "vafo, jafo, jazo",
+      "har, hargiz, hech"
      ],
      "answer": 2,
-     "explanation": "Bu matnning beshinchi gapida aytilgan.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nAsalarilar bir-biriga yo‘lni «raqs» yordamida tushuntiradi. Oziq topib qaytgan ari uya ichida sakkiz raqamiga o‘xshash harakat qiladi. Harakatning o‘rta chizig‘i quyoshga nisbatan yo‘nalishni, tebranish davomiyligi esa masofani bildiradi: gulzor qancha uzoq bo‘lsa, raqs shuncha uzoq davom etadi. Bu hodisani o‘rgangan olim Karl fon Frish 1973-yilda Nobel mukofotiga sazovor bo‘lgan. Qizig‘i, bulutli kunda ham arilar adashmaydi: ular osmonning ochiq qismidagi yorug‘likdan quyosh o‘rnini aniqlay oladi. Shunday qilib, mitti hasharot murakkab axborotni so‘zsiz yetkazadi."
+     "explanation": "Radif — «topqusidur», undan oldingi so‘zlar qofiyadosh.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
     },
     {
      "id": "MS-ONA-3-30",
      "number": 30,
      "section": "O‘qish savodxonligi",
-     "topic": "Ilmiy-ommabop matn",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matnda «raqs» so‘zi nima uchun qo‘shtirnoqqa olingan?",
+     "text": "«Vafo – jafo», «yaxshi – yomon» so‘zlari orqali hosil bo‘lgan san’atni toping.",
      "options": [
-      "eskirgan so‘z bo‘lgani uchun",
-      "ko‘chirma gap bo‘lgani uchun",
-      "asar nomi bo‘lgani uchun",
-      "ko‘chma ma’noda qo‘llangani uchun"
+      "irsoli masal",
+      "tajnis",
+      "tashbih",
+      "tazod"
      ],
      "answer": 3,
-     "explanation": "Ari harakati raqsga o‘xshatilgan.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nAsalarilar bir-biriga yo‘lni «raqs» yordamida tushuntiradi. Oziq topib qaytgan ari uya ichida sakkiz raqamiga o‘xshash harakat qiladi. Harakatning o‘rta chizig‘i quyoshga nisbatan yo‘nalishni, tebranish davomiyligi esa masofani bildiradi: gulzor qancha uzoq bo‘lsa, raqs shuncha uzoq davom etadi. Bu hodisani o‘rgangan olim Karl fon Frish 1973-yilda Nobel mukofotiga sazovor bo‘lgan. Qizig‘i, bulutli kunda ham arilar adashmaydi: ular osmonning ochiq qismidagi yorug‘likdan quyosh o‘rnini aniqlay oladi. Shunday qilib, mitti hasharot murakkab axborotni so‘zsiz yetkazadi."
+     "explanation": "Zid ma’noli so‘zlar qarshilantirilgan.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
     },
     {
      "id": "MS-ONA-3-31",
      "number": 31,
      "section": "O‘qish savodxonligi",
-     "topic": "Ilmiy-ommabop matn",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matn qaysi uslubga xos?",
+     "text": "«Hargiz» so‘zining ma’nosini toping.",
      "options": [
-      "badiiy",
-      "ilmiy-ommabop",
-      "rasmiy",
-      "so‘zlashuv"
+      "ba’zan",
+      "hech qachon",
+      "har doim",
+      "albatta"
      ],
      "answer": 1,
-     "explanation": "Ilmiy ma’lumot sodda tilda bayon qilingan.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nAsalarilar bir-biriga yo‘lni «raqs» yordamida tushuntiradi. Oziq topib qaytgan ari uya ichida sakkiz raqamiga o‘xshash harakat qiladi. Harakatning o‘rta chizig‘i quyoshga nisbatan yo‘nalishni, tebranish davomiyligi esa masofani bildiradi: gulzor qancha uzoq bo‘lsa, raqs shuncha uzoq davom etadi. Bu hodisani o‘rgangan olim Karl fon Frish 1973-yilda Nobel mukofotiga sazovor bo‘lgan. Qizig‘i, bulutli kunda ham arilar adashmaydi: ular osmonning ochiq qismidagi yorug‘likdan quyosh o‘rnini aniqlay oladi. Shunday qilib, mitti hasharot murakkab axborotni so‘zsiz yetkazadi."
+     "explanation": "Hargiz — hech qachon, aslo.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
     },
     {
      "id": "MS-ONA-3-32",
      "number": 32,
      "section": "O‘qish savodxonligi",
-     "topic": "Ilmiy-ommabop matn",
+     "topic": "Mumtoz she’r tahlili",
      "weights": [
       2
      ],
      "type": "single",
-     "text": "Matnning asosiy fikrini toping.",
+     "text": "«Topqusidur» fe’lining hozirgi adabiy tildagi shaklini toping.",
      "options": [
-      "Nobel mukofoti faqat biologlarga beriladi.",
-      "Asalarilar faqat quyoshli kunda ishlaydi.",
-      "Asalarilar axborotni harakat orqali aniq yetkaza oladi.",
-      "Gulzor uyadan uzoq bo‘lmasligi kerak."
+      "topgan edi",
+      "topdi",
+      "topadi",
+      "topsin"
      ],
      "answer": 2,
-     "explanation": "Oxirgi gap matnni xulosalaydi.",
-     "stem": "Matnni o‘qing va 28–32-topshiriqlarni bajaring.\n\nAsalarilar bir-biriga yo‘lni «raqs» yordamida tushuntiradi. Oziq topib qaytgan ari uya ichida sakkiz raqamiga o‘xshash harakat qiladi. Harakatning o‘rta chizig‘i quyoshga nisbatan yo‘nalishni, tebranish davomiyligi esa masofani bildiradi: gulzor qancha uzoq bo‘lsa, raqs shuncha uzoq davom etadi. Bu hodisani o‘rgangan olim Karl fon Frish 1973-yilda Nobel mukofotiga sazovor bo‘lgan. Qizig‘i, bulutli kunda ham arilar adashmaydi: ular osmonning ochiq qismidagi yorug‘likdan quyosh o‘rnini aniqlay oladi. Shunday qilib, mitti hasharot murakkab axborotni so‘zsiz yetkazadi."
+     "explanation": "-g‘usi/-qusi — kelasi zamon shakli.",
+     "stem": "Ruboiyni o‘qing va 28–32-topshiriqlarni bajaring.\n\nHar kimki vafo qilsa, vafo topqusidur,\nHar kimki jafo qilsa, jafo topqusidur.\nYaxshi kishi ko‘rmagay yomonlig‘ hargiz,\nHar kimki yomon bo‘lsa, jazo topqusidur.\n(Zahiriddin Muhammad Bobur)"
     },
     {
      "id": "MS-ONA-3-33",
