@@ -18,7 +18,7 @@ In the mid-19th century literature, history writing and architecture developed i
 - **Ogahiy** (Muhammad Rizo Ernazarbiy o‘g‘li, **1809–1874**) — knew Arabic, Persian and Turkish; wrote the history of Khorezm for **1812–1872**; made many translations.
 - Architecture: the Allakulikhan Madrasa, the **Muhammad Aminkhan Madrasa (1851–1855)** — the largest madrasa in Khiva, the Tash-Hauli Palace.
 
-**Bukhara:** **Ahmad Donish** — in **1857** travelled with Emir Nasrulla's envoys to Moscow and St Petersburg; in **1865**, invited by Emir Muzaffar, joined an embassy again. Seeing Bukhara's backwardness, he wrote about the need for reform — a founder of **enlightenment (ma’rifatparvarlik)**.
+**Bukhara:** **Ahmad Donish** — in **1857** travelled with Emir Nasrullah's envoys to Moscow and St Petersburg; in **1865**, invited by Emir Muzaffar, joined an embassy again. Seeing Bukhara's backwardness, he wrote about the need for reform — a founder of **enlightenment (ma’rifatparvarlik)**.
 
 **Kokand:** the court historian **Muhammad Yunus** — in **1859** wrote "Xudoyqul anvar" (on the reign of Muhammad Alikhan); poets **Nodira, Uvaysiy, Gulxaniy, Maxmur, Muqimiy** (later).
 

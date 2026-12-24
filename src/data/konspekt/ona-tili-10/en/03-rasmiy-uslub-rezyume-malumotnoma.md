@@ -10,10 +10,10 @@ slug: 03-rasmiy-uslub-rezyume-malumotnoma
 # Topic 3. Official Style. CV — Personal Record
 
 ## Main idea
-The **official style** is based on a strict template, precision and unambiguity; coloured words and figurative meanings are not used. A **CV — personal record** is required from job applicants: the front side contains personal details and work history, the back side — close relatives. (Textbook: topic 3, pp. 12–16)
+The **official style** is based on a strict template, precision and unambiguity; coloured words and figurative meanings are not used. A **CV (personal record)** is required from job applicants: the front side contains personal details and work history, the back side — close relatives. (Textbook: topic 3, pp. 12–16)
 
 ## Theory
-A **CV — personal record (ma’lumotnoma)** is an official document required from job applicants and one of the genres of the official style.
+A **CV (personal record, ma’lumotnoma)** is an official document required from job applicants and one of the genres of the official style.
 
 | Page | Content |
 |---|---|
