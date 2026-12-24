@@ -2044,7 +2044,10 @@
    ]
   },
   "fizika-7": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -2091,7 +2094,10 @@
    ]
   },
   "fizika-8": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
