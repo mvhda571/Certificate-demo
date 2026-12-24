@@ -242,7 +242,9 @@ function realColors(c, on) {
 function resetView() {
   const cv = L.cam;
   controls.target.set(...cv.target);
-  const k = camera.aspect < 1 ? Math.min(1.6, 1 / Math.sqrt(camera.aspect)) : 1;
+  let k = camera.aspect < 1 ? Math.min(1.6, 1 / Math.sqrt(camera.aspect)) : 1;
+  // Keng sahna (halfW — yarim kengligi) tor telefon ekraniga ham to'liq sig'sin.
+  if (cv.halfW) k = Math.max(k, cv.halfW / (Math.tan(camera.fov * Math.PI / 360) * camera.aspect) / V(...cv.pos).distanceTo(controls.target));
   camera.position.set(...cv.pos).sub(controls.target).multiplyScalar(k).add(controls.target);
   L.focus = controls.target.clone();
   controls.update();

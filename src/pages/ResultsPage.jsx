@@ -45,7 +45,7 @@ function AttemptHistory({ attempt, locale, t }) {
 
 function ErrorAccordion({ error, index, t }) {
   const [open, setOpen] = useState(false)
-  const selected = error.selectedOption == null ? t('resultsPage.unanswered') : error.options?.[error.selectedOption]
+  const selected = error.selectedText ?? (error.selectedOption == null ? t('resultsPage.unanswered') : error.options?.[error.selectedOption])
   const correct = error.back || error.options?.[error.correctOption]
   return <article className="overflow-hidden rounded-2xl border border-red-200 bg-white dark:border-red-500/20 dark:bg-slate-900">
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full items-start justify-between gap-4 p-4 text-left">

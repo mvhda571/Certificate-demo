@@ -6,6 +6,7 @@ import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
+import { consumeResetCode, sendResetCode } from './passwordReset.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
 import { applyReferralCode, applySignupReferral, referrerByCode } from './referral.mjs';
 import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
@@ -457,6 +458,32 @@ async function changePassword(request, sql) {
   return json(200, { ok: true });
 }
 
+// { email } — ulangan Telegram'ga kod yuboradi; { email, code, newPassword } — parolni almashtiradi.
+// Birinchi javob doim bir xil: bu email ro'yxatda bormi, yo'qmi — aytilmaydi.
+async function resetPassword(request, sql) {
+  requireSameOrigin(request);
+  const body = await readJson(request);
+  const email = normalizeEmail(body.email);
+  if (!EMAIL_PATTERN.test(email) || email.length > 254) throw new HttpError(400, 'invalid_email');
+  if (body.code === undefined) {
+    await enforceRateLimit(sql, request, 'reset-send', email);
+    await sendResetCode(sql, email).catch((error) => console.error('[auth] reset code failed:', redactDatabaseUrlFromMessage(error?.message || error)));
+    return json(200, { ok: true });
+  }
+  const code = String(body.code).replace(/\s/g, '');
+  const newPassword = String(body.newPassword || '');
+  if (!/^\d{6}$/.test(code)) throw new HttpError(400, 'invalid_code');
+  if (!isValidPassword(newPassword)) throw new HttpError(400, 'weak_password');
+  await enforceRateLimit(sql, request, 'reset-confirm', email);
+  const passwordHash = await hashPassword(newPassword);
+  const userId = await consumeResetCode(sql, email, code);
+  if (!userId) throw new HttpError(400, 'invalid_code');
+  await sql`UPDATE app_users SET password_hash = ${passwordHash}, updated_at = now() WHERE id = ${userId} AND status = 'active'`;
+  await revokeAllSessions(sql, userId, 'password_change');
+  await clearEmailRateLimit(sql, 'login', email);
+  return json(200, { ok: true });
+}
+
 // Profil rasmi: brauzer 256px JPEG/PNG/WebP ga siqib data URL yuboradi; bazada base64, photo_url esa
 // /api/avatar?u=<id>&v=<vaqt> — reyting va realtime profil shu manzilni ishlatadi.
 const AVATAR_MAX_BYTES = 150_000;
@@ -544,6 +571,7 @@ async function handle(request, context) {
     '/api/auth/me': 'GET',
     '/api/auth/profile': 'GET, PATCH',
     '/api/auth/password': 'PATCH',
+    '/api/auth/reset': 'POST',
     '/api/auth/avatar': 'PUT, DELETE',
     '/api/avatar': 'GET',
     '/api/auth/profile/live': 'POST',
@@ -584,6 +612,7 @@ async function handle(request, context) {
     const updated = await updateProfile(sql, user, await readJson(request));
     return json(200, { user: userView(updated) });
   }
+  if (path === '/api/auth/reset') return resetPassword(request, sql);
   if (path === '/api/auth/password' && method === 'PATCH') return changePassword(request, sql);
   if (path === '/api/auth/avatar' || path === '/api/avatar') {
     const user = await findSessionUser(sql, request);

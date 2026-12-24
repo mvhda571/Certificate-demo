@@ -13,7 +13,7 @@ const STAGES = [
   { id: 'student', icon: FiUsers },
   { id: 'adult', icon: FiBriefcase },
 ]
-const SUBJECTS = ['ona-tili-adabiyot', 'matematika', 'tarix', 'ingliz-tili', 'fizika', 'kimyo', 'biologiya', 'boshqa']
+const SUBJECTS = ['ona-tili-adabiyot', 'matematika', 'tarix', 'fizika', 'kimyo', 'biologiya', 'boshqa']
 
 // Tayyorlanish sabablari va maqsad darajalari. Qiymatlar (id) backend'dagi PREP_REASONS/TARGET_GRADES bilan bir xil.
 const REASONS = [

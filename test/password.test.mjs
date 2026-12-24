@@ -2,9 +2,9 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { hashPassword, isValidPassword, verifyPassword } from '../server/platform/password.mjs';
 
-test('password policy requires at least 12 characters and no more than 128 UTF-8 bytes', () => {
-  assert.equal(isValidPassword('short-pass'), false);
-  assert.equal(isValidPassword('twelve-chars'), true);
+test('password policy requires at least 8 characters and no more than 128 UTF-8 bytes', () => {
+  assert.equal(isValidPassword('7-chars'), false);
+  assert.equal(isValidPassword('8-chars!'), true);
   assert.equal(isValidPassword('é'.repeat(65)), false);
 });
 

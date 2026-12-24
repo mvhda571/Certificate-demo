@@ -33,6 +33,7 @@ const apiRoutes = {
   '/api/auth/profile/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/auth/profile': { handle: handleAuthRequest, methods: ['GET', 'PATCH'] },
   '/api/auth/password': { handle: handleAuthRequest, methods: ['PATCH'] },
+  '/api/auth/reset': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/auth/rewards': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/auth/progress': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/auth/state': { handle: handleAuthRequest, methods: ['GET', 'PUT'] },

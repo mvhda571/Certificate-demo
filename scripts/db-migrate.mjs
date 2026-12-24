@@ -31,6 +31,7 @@ const migrations = [
   ['018-test-sessions-reviews.sql', new URL('../db/migrations/018-test-sessions-reviews.sql', import.meta.url)],
   ['019-ai-usage.sql', new URL('../db/migrations/019-ai-usage.sql', import.meta.url)],
   ['020-client-events.sql', new URL('../db/migrations/020-client-events.sql', import.meta.url)],
+  ['021-password-resets.sql', new URL('../db/migrations/021-password-resets.sql', import.meta.url)],
 ];
 
 try {

@@ -286,7 +286,7 @@ B.suvarak = c => {
 
 /* ---------- yuraklar evolyutsiyasi ---------- */
 B.yuraklar = c => {
-  c.cam = { pos: [0, 0.3, 12.2], target: [0, 0, 0], min: 3, max: 24 };
+  c.cam = { pos: [0, 0.3, 12.2], target: [0, 0, 0], min: 3, max: 46, halfW: 6.9 };
   const OX = 0xc21f1f, DE = 0x4b2f86, MX = 0x8a2a5c, wallC = 0x8f3a34;
   const slice = z => z - 0.02;
   const build = (id, x0, s, outer, chambers, extra, sep) => {

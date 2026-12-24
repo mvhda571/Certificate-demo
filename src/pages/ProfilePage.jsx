@@ -236,7 +236,7 @@ function SecuritySection({ profile }) {
     } catch (error) {
       const messages = {
         invalid_current_password: 'Joriy parol noto‘g‘ri.',
-        weak_password: 'Yangi parol kamida 12 belgidan iborat bo‘lishi kerak.',
+        weak_password: 'Yangi parol kamida 8 belgidan iborat bo‘lishi kerak.',
         password_unchanged: 'Yangi parol joriy paroldan farq qilishi kerak.',
         password_not_set: 'Bu akkauntda parol o‘rnatilmagan — Google orqali kiring.',
         rate_limited: 'Urinishlar ko‘payib ketdi. Birozdan keyin qayta urinib ko‘ring.',
@@ -261,11 +261,11 @@ function SecuritySection({ profile }) {
     {profile.authProvider === 'google'
       ? <section className="card-panel p-5 sm:p-6"><h2 className="text-lg font-bold">Parol</h2><p className="mt-1 text-sm text-slate-500">Siz Google orqali kirgansiz — parol Google akkauntingizda boshqariladi.</p></section>
       : <form onSubmit={submit} className="card-panel space-y-4 p-5 sm:p-6">
-        <div><h2 className="text-lg font-bold">Parolni o‘zgartirish</h2><p className="text-sm text-slate-500">Yangi parol kamida 12 belgidan iborat bo‘lsin.</p></div>
+        <div><h2 className="text-lg font-bold">Parolni o‘zgartirish</h2><p className="text-sm text-slate-500">Yangi parol kamida 8 belgidan iborat bo‘lsin.</p></div>
         <div className="grid gap-4 sm:grid-cols-3">
           <Field label="Joriy parol"><input type="password" autoComplete="current-password" required maxLength={128} value={form.currentPassword} onChange={set('currentPassword')} className="form-input"/></Field>
-          <Field label="Yangi parol"><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={form.newPassword} onChange={set('newPassword')} className="form-input"/></Field>
-          <Field label="Qayta kiriting"><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={form.confirmPassword} onChange={set('confirmPassword')} className="form-input"/></Field>
+          <Field label="Yangi parol"><input type="password" autoComplete="new-password" required minLength={8} maxLength={128} value={form.newPassword} onChange={set('newPassword')} className="form-input"/></Field>
+          <Field label="Qayta kiriting"><input type="password" autoComplete="new-password" required minLength={8} maxLength={128} value={form.confirmPassword} onChange={set('confirmPassword')} className="form-input"/></Field>
         </div>
         {status.text && <p role="status" className={`text-sm ${status.type === 'error' ? 'text-red-600' : 'text-emerald-600'}`}>{status.text}</p>}
         <button disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiKey/> {saving ? 'Saqlanmoqda...' : 'Parolni yangilash'}</button>

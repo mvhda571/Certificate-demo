@@ -1,0 +1,55 @@
+// Parolni tiklash: email xizmati yo'q, shuning uchun 6 xonali bir martalik kod akkauntga ulangan Telegram chatiga boradi.
+// Akkaunt bor-yo'qligi javobda aytilmaydi. Bazada faqat kodning hash'i turadi.
+import { createHash, randomInt } from 'node:crypto';
+import { notifyUser } from '../telegram/notify.mjs';
+import { t } from '../telegram/texts.mjs';
+
+export const RESET_TTL_MINUTES = 10;
+export const RESET_MAX_ATTEMPTS = 5;
+const hashCode = (userId, code) => createHash('sha256').update(`${userId}:${code}`).digest('hex');
+
+let tableReady = null;
+function ensureTable(sql) {
+  tableReady ??= sql`
+    CREATE TABLE IF NOT EXISTS app_password_resets (
+      user_id text PRIMARY KEY REFERENCES app_users(id) ON DELETE CASCADE,
+      code_hash char(64) NOT NULL,
+      attempts integer NOT NULL DEFAULT 0,
+      expires_at timestamptz NOT NULL
+    )
+  `.catch((error) => { tableReady = null; throw error; });
+  return tableReady;
+}
+
+export async function sendResetCode(sql, email) {
+  await ensureTable(sql);
+  const [user] = await sql`
+    SELECT u.id FROM app_users u JOIN telegram_accounts ta ON ta.user_id = u.id
+    WHERE u.email = ${email} AND u.status = 'active' AND NOT ta.blocked
+  `;
+  if (!user) return false;
+  const code = String(randomInt(0, 1_000_000)).padStart(6, '0');
+  await sql`
+    INSERT INTO app_password_resets (user_id, code_hash, attempts, expires_at)
+    VALUES (${user.id}, ${hashCode(user.id, code)}, 0, now() + (${RESET_TTL_MINUTES} * interval '1 minute'))
+    ON CONFLICT (user_id) DO UPDATE SET code_hash = EXCLUDED.code_hash, attempts = 0, expires_at = EXCLUDED.expires_at
+  `;
+  return notifyUser(sql, user.id, (lang) => ({ text: t(lang, 'passwordResetCode', { code, minutes: RESET_TTL_MINUTES }) }));
+}
+
+// Kod to'g'ri bo'lsa foydalanuvchi id'si va kod bir martada sarflanadi; aks holda null.
+// Urinish tekshirishdan OLDIN sanaladi: parallel so'rovlar bilan ham 5 tadan ortiq taxmin qilib bo'lmaydi.
+export async function consumeResetCode(sql, email, code) {
+  await ensureTable(sql);
+  const [row] = await sql`
+    UPDATE app_password_resets r SET attempts = r.attempts + 1
+    FROM app_users u
+    WHERE u.id = r.user_id AND u.email = ${email} AND u.status = 'active' AND r.expires_at > now() AND r.attempts < ${RESET_MAX_ATTEMPTS}
+    RETURNING r.user_id
+  `;
+  if (!row) return null;
+  const [used] = await sql`
+    DELETE FROM app_password_resets WHERE user_id = ${row.user_id} AND code_hash = ${hashCode(row.user_id, code)} RETURNING user_id
+  `;
+  return used?.user_id || null;
+}
