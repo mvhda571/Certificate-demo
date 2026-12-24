@@ -24,12 +24,12 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | biologiya-7 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-8 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-9 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 |
-| fizika-10 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
-| fizika-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
-| fizika-6 | 0/8 mavzu, test 0, karta 0, imtihon 0/2 | 0/8 mavzu, test 0, karta 0, imtihon 0/2 |
-| fizika-7 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
-| fizika-8 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 |
-| fizika-9 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 |
+| fizika-10 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 |
+| fizika-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 |
+| fizika-6 | tayyor | tayyor |
+| fizika-7 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 |
+| fizika-8 | 0/6 mavzu, test 0, karta 0, imtihon 0/0 | 0/6 mavzu, test 0, karta 0, imtihon 0/0 |
+| fizika-9 | 0/6 mavzu, test 0, karta 0, imtihon 0/0 | 0/6 mavzu, test 0, karta 0, imtihon 0/0 |
 | geometriya-10 | 0/5 mavzu, test 0, karta 0, imtihon 0/2 | 0/5 mavzu, test 0, karta 0, imtihon 0/2 |
 | geometriya-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
 | geometriya-7 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 |
@@ -40,11 +40,11 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | jahon-7 | tayyor | tayyor |
 | jahon-8 | tayyor | tayyor |
 | jahon-9 | tayyor | tayyor |
-| kimyo-10 | 0/26 mavzu, test 0, karta 0, imtihon 0/2 | 0/26 mavzu, test 0, karta 0, imtihon 0/2 |
-| kimyo-11 | 0/26 mavzu, test 0, karta 0, imtihon 0/2 | 0/26 mavzu, test 0, karta 0, imtihon 0/2 |
-| kimyo-7 | 0/25 mavzu, test 0, karta 0, imtihon 0/2 | 0/25 mavzu, test 0, karta 0, imtihon 0/2 |
-| kimyo-8 | 0/28 mavzu, test 0, karta 0, imtihon 0/2 | 0/28 mavzu, test 0, karta 0, imtihon 0/2 |
-| kimyo-9 | 0/27 mavzu, test 0, karta 0, imtihon 0/2 | 0/27 mavzu, test 0, karta 0, imtihon 0/2 |
+| kimyo-10 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-11 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-7 | 0/25 mavzu, test 0, karta 0, imtihon 0/0 | 0/25 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-8 | 0/28 mavzu, test 0, karta 0, imtihon 0/0 | 0/28 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-9 | 0/27 mavzu, test 0, karta 0, imtihon 0/0 | 0/27 mavzu, test 0, karta 0, imtihon 0/0 |
 | matematika-6 | 0/10 mavzu, test 0, karta 0, imtihon 0/2 | 0/10 mavzu, test 0, karta 0, imtihon 0/2 |
 | ona-tili-10 | tayyor | tayyor |
 | ona-tili-11 | tayyor | tayyor |
