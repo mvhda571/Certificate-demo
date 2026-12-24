@@ -97,6 +97,9 @@ test('the dated paper of 23.02.2025 is math variant 1 and matches the published 
   assert.equal(listMockVariants('matematika')[0].label, '1-variant · 23.02.2025');
   const list = mockVariantQuestions('1');
   assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'CBCABABAABDCCCDABADBCDBBBCBDDBAC');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'ACF');
+  const written = [['4', '2+2√2+2√3'], ['-√3', 'π/6'], ['4', '-2'], ['3', '6'], ['12', '13/12'], ['12', '150'], ['48/5', '5/7'], ['√7', '25'], ['3', '864'], ['132', '120']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
   assert.equal(list.filter((q) => q.image).length, 14);
   assert.ok(list.every((q) => q.id.startsWith('MS-MATH-20250223-')));
 });
