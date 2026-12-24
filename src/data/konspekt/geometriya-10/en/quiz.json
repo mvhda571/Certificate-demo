@@ -1,0 +1,62 @@
+{"topics": {
+ "1": [
+  {"q":"What is a statement accepted without proof called?","o":["Corollary","Definition","Axiom","Theorem"],"a":2,"e":"Axioms are the foundation of a theory."},
+  {"q":"What changes places in a converse theorem?","o":["The condition and the conclusion","Only the condition","Only the conclusion","Nothing"],"a":0,"e":"The converse statement."},
+  {"q":"Is the converse of the statement “Vertical angles are equal” true?","o":["It cannot be determined","Only for a right angle","Yes, always","None"],"a":3,"e":"Equal angles do not have to be vertical."},
+  {"q":"4 points are given in a plane (no three of them on one straight line). How many straight lines pass through them?","o":["12","6","4","16"],"a":1,"e":"4 · 3/2."},
+  {"q":"There are 4 straight lines in a plane, no two are parallel and no three pass through one point. How many points of intersection are there?","o":["4","6","12","7"],"a":1,"e":"C(4, 2)."},
+  {"q":"4 rays come out of one point. How many angles do they form (apart from straight angles)?","o":["8","16","4","6"],"a":3,"e":"Every two rays make one angle."},
+  {"q":"When two straight lines intersect, one angle is 30°. How many degrees is the angle adjacent to it?","o":["150°","75°","330°","30°"],"a":0,"e":"180° − 30°."},
+  {"q":"A ladder is 5 m long and its lower end is 3 m from the wall. At what height does the ladder rest against the wall?","o":["2 m","8 m","4 m","5.8 m"],"a":2,"e":"√(25 − 9)."},
+  {"q":"5 points are given in a plane (no three of them on one straight line). How many straight lines pass through them?","o":["5","20","10","25"],"a":2,"e":"5 · 4/2."},
+  {"q":"There are 5 straight lines in a plane, no two are parallel and no three pass through one point. How many points of intersection are there?","o":["10","20","11","5"],"a":0,"e":"C(5, 2)."}
+ ],
+ "2": [
+  {"q":"How many planes pass through three points that are not on one straight line?","o":["Two","Infinitely many","None","Only one"],"a":3,"e":"An axiom of solid geometry."},
+  {"q":"How do two planes that have a common point intersect?","o":["They do not intersect","Along a straight line","Along a segment","At one point"],"a":1,"e":"An axiom of solid geometry."},
+  {"q":"How many edges does a prism with a 3-sided base have?","o":["5","9","12","6"],"a":1,"e":"3 in each of the two bases and 3 lateral edges."},
+  {"q":"How many edges does a pyramid with a 3-sided base have?","o":["4","9","3","6"],"a":3,"e":"3 in the base, 3 lateral edges."},
+  {"q":"How many faces does a prism with a 3-sided base have?","o":["5","4","6","3"],"a":0,"e":"3 lateral faces and 2 bases."},
+  {"q":"A convex polyhedron has 8 vertices and 6 faces. How many edges does it have?","o":["24","16","12","14"],"a":2,"e":"Euler: Q = U + Y − 2."},
+  {"q":"4 points are given in space (no four of them in one plane). How many planes can be drawn through them?","o":["6","12","4","5"],"a":2,"e":"C(4, 3)."},
+  {"q":"How many edges does a prism with a 4-sided base have?","o":["12","16","6","8"],"a":0,"e":"4 in each of the two bases and 4 lateral edges."},
+  {"q":"How many edges does a pyramid with a 4-sided base have?","o":["12","4","5","8"],"a":3,"e":"4 in the base, 4 lateral edges."},
+  {"q":"How many faces does a prism with a 4-sided base have?","o":["4","6","8","5"],"a":1,"e":"4 lateral faces and 2 bases."}
+ ],
+ "3": [
+  {"q":"How many edges of a cube are parallel to a given edge?","o":["1","3","2","4"],"a":1,"e":"One of the four parallel edges is the edge itself."},
+  {"q":"How many edges of a cube are skew to a given edge?","o":["6","8","3","4"],"a":3,"e":"12 − 1 − 3 − 4 intersecting = 4."},
+  {"q":"In a regular prism with a 3-sided base, how many edges are parallel to a given lateral edge?","o":["2","3","6","1"],"a":0,"e":"All the lateral edges are parallel."},
+  {"q":"The edge of a tetrahedron is 6. What is the segment joining the midpoints of two sides of one face?","o":["1.5","12","3","6"],"a":2,"e":"A midline is half of a side."},
+  {"q":"In the cube ABCDA₁B₁C₁D₁, how many degrees is the angle between the lines AB₁ and BC₁ (diagonals of faces)?","o":["45°","0°","60°","90°"],"a":2,"e":"Translate the lines so that they meet at one point."},
+  {"q":"One of two parallel segments between two parallel planes is 10. What is the other?","o":["10","4","6","20"],"a":0,"e":"Parallel segments between parallel planes are equal."},
+  {"q":"Two parallel planes cross the sides of an angle. On one side the segments are 3 and 6, on the other the first segment is 5. What is the second?","o":["7","15","8","10"],"a":3,"e":"The segments are proportional."},
+  {"q":"In a regular prism with a 4-sided base, how many edges are parallel to a given lateral edge?","o":["8","3","2","4"],"a":1,"e":"All the lateral edges are parallel."},
+  {"q":"The edge of a tetrahedron is 8. What is the segment joining the midpoints of two sides of one face?","o":["8","4","16","2"],"a":1,"e":"A midline is half of a side."},
+  {"q":"In the cube ABCDA₁B₁C₁D₁, how many degrees is the angle between the lines AA₁ and BC?","o":["0°","45°","60°","90°"],"a":3,"e":"Translate the lines so that they meet at one point."}
+ ],
+ "4": [
+  {"q":"What is the distance from a point to a plane?","o":["The length of the perpendicular","The length of the projection","The longest oblique line","The length of any oblique line"],"a":0,"e":"The perpendicular is the shortest."},
+  {"q":"The perpendicular from a point to a plane is 3, the oblique line is 5. What is the projection of the oblique line?","o":["2","8","4","5"],"a":2,"e":"√(25 − 9)."},
+  {"q":"A point is at a distance of 5 from a plane. The projection of an oblique line is 12. What is the length of the oblique line?","o":["14","7","13","17"],"a":2,"e":"√(25 + 144)."},
+  {"q":"The side of a square is 30, and a perpendicular of length 8 is raised from its centre to its plane. What is the distance from the end of the perpendicular to a side of the square?","o":["17","34","15","23"],"a":0,"e":"√(64 + 225) — the theorem of three perpendiculars."},
+  {"q":"Two oblique lines are equal, each 10. The point is at a distance of 8 from the plane. What is the sum of the lengths of the projections?","o":["6","20","14","12"],"a":3,"e":"Each projection is √(100 − 64) = 6."},
+  {"q":"An oblique line is drawn from a point to a plane at an angle of 30°. The point is at a distance of 3 from the plane. What is the length of the oblique line?","o":["1.5","6","12","3"],"a":1,"e":"sin 30° = 1/2."},
+  {"q":"The perpendicular from a point to a plane is 5, the oblique line is 13. What is the projection of the oblique line?","o":["18","12","13","8"],"a":1,"e":"√(169 − 25)."},
+  {"q":"A point is at a distance of 8 from a plane. The projection of an oblique line is 15. What is the length of the oblique line?","o":["23","7","18","17"],"a":3,"e":"√(64 + 225)."},
+  {"q":"The side of a square is 16, and a perpendicular of length 6 is raised from its centre to its plane. What is the distance from the end of the perpendicular to a side of the square?","o":["10","8","20","14"],"a":0,"e":"√(36 + 64) — the theorem of three perpendiculars."},
+  {"q":"Two oblique lines are equal, each 15. The point is at a distance of 12 from the plane. What is the sum of the lengths of the projections?","o":["30","21","18","9"],"a":2,"e":"Each projection is √(225 − 144) = 9."}
+ ],
+ "5": [
+  {"q":"What is the area of the projection if the plane of a polygon is perpendicular to the projection plane?","o":["S","S/2","0","2S"],"a":2,"e":"cos 90° = 0."},
+  {"q":"The plane of a polygon of area 10 makes an angle of 60° with the projection plane. What is the area of the projection?","o":["5","2.5","20","10"],"a":0,"e":"10 · cos 60°."},
+  {"q":"The area of the projection of a polygon is 9, the angle between the planes is 60°. What is the area of the polygon?","o":["9","27","4.5","18"],"a":3,"e":"9 ÷ cos 60°."},
+  {"q":"A dihedral angle is 30°. A point on one face is at a distance of 3 from the plane of the other face. What is the distance from the point to the edge?","o":["3","6","1.5","9"],"a":1,"e":"d = h ÷ sin 30°."},
+  {"q":"A dihedral angle is 30°. A point on one face is at a distance of 8 from the edge. What is the distance from the point to the plane of the other face?","o":["2","4","16","8"],"a":1,"e":"8 · sin 30°."},
+  {"q":"The area of the projection of a square with side 4 is 8. How many degrees is the angle between the planes?","o":["45°","90°","30°","60°"],"a":3,"e":"cos φ = 1/2."},
+  {"q":"The plane of a polygon of area 14 makes an angle of 60° with the projection plane. What is the area of the projection?","o":["7","14","28","3.5"],"a":0,"e":"14 · cos 60°."},
+  {"q":"The area of the projection of a polygon is 12, the angle between the planes is 60°. What is the area of the polygon?","o":["36","12","24","6"],"a":2,"e":"12 ÷ cos 60°."},
+  {"q":"A dihedral angle is 30°. A point on one face is at a distance of 4 from the plane of the other face. What is the distance from the point to the edge?","o":["2","12","8","4"],"a":2,"e":"d = h ÷ sin 30°."},
+  {"q":"A dihedral angle is 30°. A point on one face is at a distance of 10 from the edge. What is the distance from the point to the plane of the other face?","o":["5","10","20","2.5"],"a":0,"e":"10 · sin 30°."}
+ ]
+}}

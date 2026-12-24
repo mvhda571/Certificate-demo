@@ -1,0 +1,53 @@
+{
+ "1": [
+  ["Definition","Explaining a new concept through known concepts."],
+  ["Axiom","A statement accepted without proof."],
+  ["Theorem","A statement that is proved: a condition and a conclusion."],
+  ["Converse theorem","The condition and the conclusion change places."],
+  ["Proof by contradiction","Denying the conclusion and reaching a contradiction."],
+  ["Solving a problem","Drawing → known and unknown → plan → check."],
+  ["Number of segments","From n points — n(n − 1)/2."],
+  ["Mistake","Thinking that a converse theorem is always true."]
+ ],
+ "2": [
+  ["Solid geometry","Studies figures in space."],
+  ["Axiom 1","One plane passes through three points that are not on one straight line."],
+  ["Axiom 2","If two points of a line lie in a plane, the whole line lies in it."],
+  ["Axiom 3","If two planes have a common point, they intersect along a straight line."],
+  ["Polyhedron","A solid whose faces are polygons."],
+  ["Euler's formula","U − Q + Y = 2."],
+  ["Prism with an n-sided base","2n vertices, 3n edges, n + 2 faces."],
+  ["Pyramid with an n-sided base","n + 1 vertices, 2n edges, n + 1 faces."],
+  ["Mistake","Thinking that a plane passes through any four points."]
+ ],
+ "3": [
+  ["Parallel lines","They lie in one plane and do not intersect."],
+  ["Skew lines","They do not lie in one plane."],
+  ["A line parallel to a plane","If it is parallel to some line in the plane."],
+  ["Parallel planes","Two intersecting lines of one are parallel to the other."],
+  ["Intersecting plane","It crosses two parallel planes along parallel lines."],
+  ["Parallel segments between parallel planes","They are equal."],
+  ["Angle between skew lines","It is measured after a parallel translation."],
+  ["Mistake","Thinking that lines that do not intersect are always parallel."]
+ ],
+ "4": [
+  ["Test for perpendicularity","If the line is perpendicular to two intersecting lines in the plane."],
+  ["Perpendicular and oblique line","The perpendicular is the shortest distance."],
+  ["Projection","From the foot of the oblique line to the foot of the perpendicular."],
+  ["Pythagoras","oblique² = perpendicular² + projection²."],
+  ["Theorem of three perpendiculars","A line perpendicular to the projection is also perpendicular to the oblique line."],
+  ["Equal oblique lines","Their projections are equal too."],
+  ["Distance from a point to a plane","The length of the perpendicular."],
+  ["Mistake","Taking the oblique line as the distance."]
+ ],
+ "5": [
+  ["Dihedral angle","Two half-planes with a common edge."],
+  ["Plane angle of a dihedral angle","The angle between rays perpendicular to the edge at one point."],
+  ["Perpendicular planes","The dihedral angle is 90°."],
+  ["Orthogonal projection","The set of the feet of the perpendiculars."],
+  ["Area of a projection","S′ = S · cos φ."],
+  ["φ = 60°","S′ = S/2."],
+  ["φ = 90°","S′ = 0 (it becomes a segment)."],
+  ["Mistake","Writing S′ = S · sin φ."]
+ ]
+}
