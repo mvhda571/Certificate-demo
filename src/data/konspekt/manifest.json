@@ -1317,7 +1317,10 @@
    ]
   },
   "biologiya-11": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
