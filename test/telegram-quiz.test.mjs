@@ -10,14 +10,13 @@ const student = (extra = {}) => ({
   trial_started_at: new Date().toISOString(), premium_until: null, xp: 0, streak: 0, ...extra,
 });
 
-test('question bank merges math mock questions and konspekt quizzes into one valid format', () => {
+test('question bank brings all konspekt quizzes into one valid format', () => {
   assert.ok(BANK.length > 1000);
   for (const subject of SUBJECTS) assert.ok(BANK.some((q) => q.subject === subject), subject);
   for (const q of BANK) {
     assert.ok(q.correct >= 0 && q.correct < q.options.length, q.id);
     assert.equal(typeof q.question, 'string');
   }
-  assert.ok(BANK.some((q) => q.image?.startsWith('/mock-question-images/')));
 });
 
 test('daily set is the same for everyone on a day and changes between days', () => {

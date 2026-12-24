@@ -25,11 +25,10 @@ try {
     load('/src/data/historyCurriculum.js'),
     load('/src/data/examSubjects.js'),
   ]);
-  const [math, uzbek, literature, mathMock] = await Promise.all([
+  const [math, uzbek, literature] = await Promise.all([
     load('/src/data/mathCurriculum.json'),
     load('/src/data/uzbekCurriculum.json'),
     load('/src/data/literatureCurriculum.json'),
-    load('/server/content/mathMockQuestions.json'),
   ]).then((modules) => modules.map((module) => module.default));
 
   const lessons = {};
@@ -51,10 +50,6 @@ try {
     tests.add(`${entry.key}-final`);
   }
   for (const subject of examSubjects) tests.add(subject.id);
-  for (const question of mathMock) {
-    const variant = question.examId || question.variantId;
-    if (variant) tests.add(`math-uzbmb-${variant}`);
-  }
 
   const sorted = Object.fromEntries(Object.entries(lessons).sort(([a], [b]) => a.localeCompare(b)));
   const gated = Object.values(konspektCourses).map((entry) => entry.key).sort();

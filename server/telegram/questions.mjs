@@ -1,4 +1,3 @@
-import mathQuestions from '../content/mathMockQuestions.json' with { type: 'json' };
 import adabiyot_10 from '../../src/data/konspekt/adabiyot-10/quiz.json' with { type: 'json' };
 import adabiyot_11 from '../../src/data/konspekt/adabiyot-11/quiz.json' with { type: 'json' };
 import adabiyot_5 from '../../src/data/konspekt/adabiyot-5/quiz.json' with { type: 'json' };
@@ -100,19 +99,6 @@ const siteId = (id) => {
 
 function buildBank() {
   const bank = [];
-  for (const q of mathQuestions) {
-    if (q.isSourceError) continue;
-    bank.push({
-      id: String(q.id),
-      subject: 'math',
-      topic: q.topic ? `math:${q.topic}` : null,
-      question: String(q.question || ''),
-      options: (q.options || []).map(String),
-      correct: q.correctOption,
-      explanation: String(q.explanation || ''),
-      image: q.questionImageUrl || null,
-    });
-  }
   for (const [course, data] of KONSPEKT) {
     for (const [topic, list] of Object.entries(data.topics || {})) {
       list.forEach((q, index) => bank.push({
@@ -136,11 +122,10 @@ const BY_SUBJECT = Object.fromEntries(SUBJECTS.map((subject) => [subject, BANK.f
 
 export const questionById = (id) => BY_ID.get(String(id)) || null;
 
-// Mavzu nomi: matematikada savolning o'zidagi mavzu, konspektda manifest.json dagi sarlavha (sinf bilan).
+// Mavzu nomi: manifest.json dagi sarlavha (sinf bilan).
 export function topicTitle(topic) {
   const [course, ...rest] = String(topic || '').split(':');
   const id = rest.join(':');
-  if (course === 'math') return id;
   const found = manifest.courses[course]?.topics.find((item) => String(item.id) === id);
   const grade = course.match(/(\d+)$/)?.[1];
   return found ? `${found.title}${grade ? ` (${grade}-sinf)` : ''}` : topic;

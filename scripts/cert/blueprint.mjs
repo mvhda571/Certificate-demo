@@ -6,7 +6,15 @@ import * as kimyo from './kimyo.mjs';
 import * as biologiya from './biologiya.mjs';
 import * as tarix from './tarix.mjs';
 import * as onaTili from './ona-tili.mjs';
+import { paper as math20250223 } from './papers/math-2025-02-23.mjs';
+import { paper as math20250223v2 } from './papers/math-2025-02-23-2.mjs';
+import { paper as math20250524s1 } from './papers/math-2025-05-24-1.mjs';
+import { paper as math20250524s2 } from './papers/math-2025-05-24-2.mjs';
+import { paper as math20250525s1 } from './papers/math-2025-05-25-1.mjs';
 import { rng, Retry } from './kit.mjs';
+
+// Sanali variantlar: tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
+export const PAPERS = { matematika: [math20250223, math20250223v2, math20250524s1, math20250524s2, math20250525s1] };
 
 // Bo'limlar: [oxirgi topshiriq raqami, nomi] ketma-ketligi.
 const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
@@ -49,8 +57,18 @@ export const questionKey = (item) => [item.stem, item.text, item.image, ...(item
 
 // Javobi son bo'lmagan yozma topshiriq: javob maydonida boshqa ko'rsatma chiqadi.
 const textual = (item) => [item.answer, ...(item.parts || []).map((p) => p.answer)].flat().some((a) => typeof a === 'string' && !/^-?[\d./]+$/.test(a));
+// Matematikada javob ildiz yoki π bilan ham yozilishi mumkin.
+const hintOf = (subject, item) => (item.type !== 'open' && item.type !== 'written' ? {} : subject === 'matematika' ? { hint: 'math' } : textual(item) ? { hint: 'text' } : {});
 
 // Variantlar ketma-ket quriladi: bir xil savol ikki variantda takrorlanmaydi, har savol tekshiruvdan o'tishi shart.
+// Sanali variantni saqlanadigan ko'rinishga o'tkazadi.
+const fromPaper = (subject, { idPrefix, date, items }, id) => {
+  const { weights, section } = SUBJECTS[subject];
+  return { id, date, questions: items.map(({ chk, topic, ...item }, i) => {
+    if (!chk.length || verify({ chk }).length) throw new Error(`javob tekshiruvdan o'tmadi: ${idPrefix}-${i + 1}`);
+    return { id: `${idPrefix}-${i + 1}`, number: i + 1, section: section(i + 1), topic, weights: weights(i + 1, item), ...item, ...hintOf(subject, item) };
+  }) };
+};
 export function buildVariants(subject, total = SUBJECTS[subject].variants) {
   const { prefix, templates, weights, section } = SUBJECTS[subject];
   const seen = new Set();
@@ -65,11 +83,11 @@ export function buildVariants(subject, total = SUBJECTS[subject].variants) {
         return items.map((item, k) => {
           if (verify(item).length) throw new Error(`javob tekshiruvdan o'tmadi: ${item.text}`);
           const n = slot + k; const rest = Object.fromEntries(Object.entries(item).filter(([name, value]) => name !== 'chk' && name !== 'points' && value !== undefined));
-          return { id: `MS-${prefix}-${v}-${n}`, number: n, section: section(n), topic, weights: weights(n, item), ...rest, ...(textual(item) ? { hint: 'text' } : {}) };
+          return { id: `MS-${prefix}-${v}-${n}`, number: n, section: section(n), topic, weights: weights(n, item), ...rest, ...hintOf(subject, item) };
         });
       }
       throw new Error(`takrorlanmas savol topilmadi: ${subject} ${slot}`);
     });
     return { id: String(v), questions };
-  });
+  }).map((variant, i) => (PAPERS[subject]?.[i] ? fromPaper(subject, PAPERS[subject][i], variant.id) : variant));
 }

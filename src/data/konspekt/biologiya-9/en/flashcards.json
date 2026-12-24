@@ -1,0 +1,178 @@
+{
+ "1": [
+  ["Features of life","Cellular structure, metabolism, growth, reproduction, heredity, irritability, self-regulation."],
+  ["Features together","Life is having all the features together."],
+  ["Levels of organisation","Molecule → cell → tissue and organ → organism → population-species → biogeocoenosis → biosphere."],
+  ["Open system","An organism exchanges matter and energy with the environment."],
+  ["Population","A group of one species living together."],
+  ["Biogeocoenosis","The unity of living organisms and the non-living environment — an ecosystem."],
+  ["Icicle","It grows but is not alive: it does not reproduce or exchange matter."],
+  ["Mistake: a population has several species","A population is only one species."]
+ ],
+ "2": [
+  ["Virus","A non-cellular form of life: DNA or RNA + capsid."],
+  ["Capsid","The protein coat of a virus."],
+  ["Reproduction of a virus","Only in a living cell."],
+  ["Bacteriophage","A virus of bacteria."],
+  ["HIV","Attacks leucocytes and lowers immunity."],
+  ["Prokaryote","The nucleus is not formed, DNA is circular (nucleoid), there are ribosomes."],
+  ["Reproduction of a bacterium","Dividing in two: if every 20 minutes, in 2 hours 2⁶ = 64."],
+  ["Cyanobacteria","Photosynthesising prokaryotes."],
+  ["Antibiotic and virus","An antibiotic does not act on a virus."]
+ ],
+ "3": [
+  ["Plant cell","Wall of cellulose, storage — starch, autotroph."],
+  ["Fungal cell","Wall of chitin, storage — glycogen, feeds by absorbing."],
+  ["Animal cell","No wall, storage — glycogen, feeds by swallowing."],
+  ["Growth","Plant and fungus — all life long, animal — limited."],
+  ["Mycelium","The body of a fungus — of threads called hyphae."],
+  ["Mycorrhiza","A partnership of a fungus and a tree root."],
+  ["Lichen","A partnership of a fungus + an alga."],
+  ["Penicillin","1928, A. Fleming discovered it in penicillium mould."],
+  ["Mistake: a lichen is one organism","It is a partnership of two organisms."]
+ ],
+ "4": [
+  ["R. Hooke","1665, the term “cell”."],
+  ["Schleiden and Schwann","1838–1839, cell theory."],
+  ["R. Virchow","“A cell forms from a cell”."],
+  ["Organelles without a membrane","Ribosome, cell centre."],
+  ["Single-membrane organelles","Endoplasmic reticulum, Golgi, lysosome."],
+  ["Double-membrane organelles","Mitochondrion, plastids; the nuclear envelope is double too."],
+  ["Mitochondrion","ATP synthesis, cristae inside."],
+  ["Nucleolus","Forms ribosomes."],
+  ["Plasmolysis","In salt water the cytoplasm comes away from the wall; in pure water — deplasmolysis."],
+  ["Chromosomes","A human has 46, an unfertilised sex cell 23."]
+ ],
+ "5": [
+  ["Macroelements","O, C, H, N together ~98%."],
+  ["Microelements","Fe — haemoglobin, I — thyroxine, Mg — chlorophyll, Co — B₁₂, Zn — insulin."],
+  ["Water","~70–80% of the cell; polar, with hydrogen bonds."],
+  ["Hydrophilic and hydrophobic","Dissolves in water (salt, sugar) / does not dissolve (fat)."],
+  ["Monosaccharides","Glucose, fructose, ribose."],
+  ["Disaccharides","Sucrose, lactose, maltose."],
+  ["Polysaccharides","Starch, glycogen, cellulose, chitin."],
+  ["Energy","1 g of carbohydrate — 17.6 kJ, 1 g of lipid — 38.9 kJ."],
+  ["Mistake: cellulose is digested","Humans have no enzyme that breaks it down."]
+ ],
+ "6": [
+  ["Amino acids","20 kinds; joined by a peptide bond."],
+  ["Peptide bond","1 molecule of water is released when each bond forms."],
+  ["Primary structure","The sequence of amino acids."],
+  ["Secondary structure","α-helix, hydrogen bonds."],
+  ["Tertiary and quaternary","A globule / several globules (haemoglobin — 4)."],
+  ["Denaturation","Breaking of the structure by heat or acid; peptide bonds are kept."],
+  ["Renaturation","Recovery if the primary structure is kept."],
+  ["Functions","Collagen — building, amylase — enzyme, haemoglobin — transport, antibody — protection, insulin — hormone."],
+  ["Simple and complex protein","Only amino acids / has an additional part (glycoprotein)."]
+ ],
+ "7": [
+  ["DNA","2 chains, deoxyribose, A T G C; stores hereditary information."],
+  ["RNA","1 chain, ribose, A U G C; carries information."],
+  ["Complementarity","A=T (2 hydrogen bonds), G≡C (3 hydrogen bonds)."],
+  ["Chargaff's rule","A = T, G = C, A + G = T + C."],
+  ["Model of DNA","Watson and Crick, 1953."],
+  ["Types of RNA","mRNA, tRNA, rRNA."],
+  ["ATP","Adenine + ribose + 3 phosphates."],
+  ["Energy of ATP","40 kJ is released when one phosphate breaks off."],
+  ["Mistake: T in RNA","RNA has U instead of T."]
+ ],
+ "8": [
+  ["Metabolism","Assimilation + dissimilation."],
+  ["Preparatory stage","Digestive tract, lysosome: polymer → monomer, no ATP."],
+  ["Glycolysis","In the cytoplasm: 2 lactic acids, 2 ATP, 200 kJ."],
+  ["Oxygen stage","In the mitochondrion: CO₂, H₂O, 36 ATP, 2600 kJ."],
+  ["Total","1 glucose → 38 ATP; 2800 kJ in all, 1520 kJ in ATP."],
+  ["Alcoholic fermentation","Yeast: glucose → 2 alcohol + 2CO₂ + 2 ATP."],
+  ["Burning muscles","Oxygen runs short, lactic acid builds up."],
+  ["Efficiency of glycolysis","40% of 200 kJ is in ATP."],
+  ["Mistake: ATP only at the oxygen stage","Glycolysis gives 2 as well."]
+ ],
+ "9": [
+  ["Light stage","In the thylakoid: photolysis, O₂, ATP and NADP·H."],
+  ["Photolysis","The splitting of water in light."],
+  ["Dark stage","In the stroma: CO₂ → glucose (the Calvin cycle)."],
+  ["Equation of photosynthesis","6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."],
+  ["The rate depends on","Light, CO₂, temperature, water."],
+  ["Chemosynthesis","Uses the energy of oxidising inorganic substances."],
+  ["Chemosynthesisers","Nitrifying, sulfur and iron bacteria."],
+  ["S. N. Winogradsky","Discovered chemosynthesis."],
+  ["Mistake: O₂ is released from CO₂","The oxygen is from water (photolysis)."]
+ ],
+ "10": [
+  ["Transcription","In the nucleus: DNA → mRNA."],
+  ["Translation","In the ribosome: mRNA → protein."],
+  ["Complementary copying","A→U, T→A, G→C, C→G."],
+  ["Triplet (codon)","3 nucleotides = 1 amino acid."],
+  ["Number of codons","64: 61 with meaning, 3 stop."],
+  ["Properties of the code","Triplet, degenerate, universal, continuous, non-overlapping."],
+  ["tRNA","A “cloverleaf”; its anticodon matches the codon."],
+  ["Length of a gene","Number of nucleotides · 0.34 nm."],
+  ["Mistake: the codon is in DNA","The codon is in mRNA, the anticodon in tRNA."]
+ ],
+ "11": [
+  ["Interphase","G₁ → S (DNA doubles) → G₂."],
+  ["Prophase","The nuclear envelope dissolves."],
+  ["Metaphase","The chromosomes are on the equator."],
+  ["Anaphase","The chromosomes move to the poles."],
+  ["Telophase","2 nuclei form."],
+  ["Mitosis","1 division, 2 cells, 2n → 2n; body cells."],
+  ["Meiosis","2 divisions, 4 cells, 2n → n; sex cells."],
+  ["Crossing over","In prophase I of meiosis."],
+  ["Mistake: DNA doubles during division","Earlier, in the S period of interphase."]
+ ],
+ "12": [
+  ["Asexual reproduction","Division, budding, spores, vegetative; the offspring are like the mother."],
+  ["Parthenogenesis","From an unfertilised egg: male honeybees."],
+  ["Embryonic period","Zygote → cleavage → blastula → gastrula → neurula → organs."],
+  ["Ectoderm","Nervous system, epidermis, sense organs."],
+  ["Endoderm","Gut epithelium, liver, pancreas, lungs."],
+  ["Mesoderm","Muscle, bone, blood, heart, kidneys."],
+  ["Postembryonic development","Direct (human, bird) and with metamorphosis (frog, butterfly)."],
+  ["Biogenetic law","Haeckel, Müller: ontogenesis briefly repeats phylogenesis."],
+  ["Twins","From one zygote — exactly alike, from two — like ordinary brothers and sisters."]
+ ],
+ "13": [
+  ["Dominant and recessive","A — shows, a — hides."],
+  ["Homozygote and heterozygote","AA, aa / Aa."],
+  ["Genotype and phenotype","The set of genes / the appearance."],
+  ["1st law","AA × aa → all F₁ are Aa."],
+  ["2nd law","Aa × Aa → phenotype 3 : 1, genotype 1 : 2 : 1."],
+  ["3rd law","AaBb × AaBb → 9 : 3 : 3 : 1."],
+  ["Incomplete dominance","Aa — an intermediate trait; 1 : 2 : 1 in F₂."],
+  ["Test cross","Unknown × aa."],
+  ["Mistake: 3 : 1 is an exact number","It is the probability for each child."]
+ ],
+ "14": [
+  ["Complementary action","Two dominant genes together give a new trait: 9:7, 9:3:3:1."],
+  ["Epistasis","One gene suppresses another: 13:3, 12:3:1."],
+  ["Polymery","Several genes strengthen one trait: 15:1."],
+  ["Pleiotropy","One gene affects several traits."],
+  ["Morgan's law","Genes of one chromosome are inherited together."],
+  ["Morganid","1% crossing over = 1 morganid."],
+  ["Sex chromosomes","Human: ♀ XX, ♂ XY; birds: ♀ ZW, ♂ ZZ."],
+  ["Traits linked to X","Haemophilia, colour blindness — more often in men."],
+  ["Mistake: haemophilia from father to son","A father gives his son only Y."]
+ ],
+ "15": [
+  ["Modification variability","The genotype does not change, not inherited, on a mass scale."],
+  ["Mutation variability","The genotype changes, inherited, random."],
+  ["Reaction norm","Milk yield — wide, fat content — narrow."],
+  ["Types of mutation","Gene, chromosome, genome."],
+  ["Chromosome mutations","Deletion, duplication, inversion, translocation."],
+  ["Genome mutations","Polyploidy (3n, 4n), aneuploidy (2n ± 1)."],
+  ["Mutagens","Radiation, chemical substances, viruses."],
+  ["Methods of human genetics","Genealogical, twin, cytogenetic, biochemical."],
+  ["Chromosome disorders","Down — 47 (3 in pair 21), Turner — 45 (X0), Klinefelter — 47 (XXY)."]
+ ],
+ "16": [
+  ["Selective breeding","Creating new varieties, breeds, strains."],
+  ["Variety, breed, strain","Plant / animal / microorganism."],
+  ["Vavilov's centres","South America — potato, Ethiopia — coffee, Central America — maize."],
+  ["Law of homologous series","Similar changes are found in related species."],
+  ["Methods of breeding","Selection, hybridisation, polyploidy, artificial mutagenesis."],
+  ["Heterosis","An F₁ hybrid is stronger than its parents; then it fades."],
+  ["Biotechnology","Genetic engineering, cell culture, microbiological synthesis."],
+  ["Mule","A hybrid of a horse and a donkey: strong, has no offspring."],
+  ["In Uzbekistan","Cotton breeding, Karakul sheep."]
+ ]
+}

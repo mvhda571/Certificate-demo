@@ -1,0 +1,168 @@
+{
+ "1": [
+  ["Anatomy","The science of the structure of the body."],
+  ["Physiology","Studies the work of organs."],
+  ["Hygiene","The science of keeping healthy."],
+  ["Epithelial tissue","Covers the skin and inner surfaces."],
+  ["Connective tissue","Bone, cartilage, fat, blood."],
+  ["Types of muscle","Skeletal — voluntary; smooth and cardiac — involuntary."],
+  ["Homeostasis","Constancy of the internal environment: temperature, pressure, sugar."],
+  ["Ways of control","Nervous and humoral."],
+  ["Mistake: cardiac muscle is voluntary","It is striated, but does not obey the will."]
+ ],
+ "2": [
+  ["Endocrine gland","Its product goes straight into the blood."],
+  ["Exocrine gland","Through a duct: sweat, saliva."],
+  ["Mixed glands","The pancreas and the sex glands."],
+  ["Pituitary","Growth hormone: too little — dwarfism, too much — gigantism."],
+  ["Thyroid gland","Thyroxine (with iodine); if iodine is lacking — goitre."],
+  ["Parathyroid gland","Parathyroid hormone — calcium metabolism."],
+  ["Insulin and glucagon","Insulin lowers sugar, glucagon raises it."],
+  ["Adrenaline","Adrenal gland: gathers strength in danger."],
+  ["Mistake: insulin raises sugar","It lowers it; if too little — diabetes."]
+ ],
+ "3": [
+  ["Number of bones","206: 85 pairs, 36 unpaired."],
+  ["Backbone","7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 4–5 coccygeal."],
+  ["Immovable joining","The sutures of the skull."],
+  ["Semi-movable joining","Vertebrae."],
+  ["Joint","A movable joining: knee, elbow."],
+  ["Composition of bone","Organic — flexibility, mineral salts — hardness."],
+  ["Growth of bone","Periosteum — in width, cartilage part — in length."],
+  ["Red bone marrow","Forms blood cells."],
+  ["Aid for a fracture","Keep it still, a splint including the two neighbouring joints, 103."]
+ ],
+ "4": [
+  ["Tendon","Attaches skeletal muscle to bone."],
+  ["Actin and myosin","Proteins of the muscle fibre; ATP is needed for contraction."],
+  ["Antagonists","The biceps bends, the triceps straightens."],
+  ["Static work","Holding a load — tires faster."],
+  ["Cause of fatigue","Oxygen runs short, lactic acid builds up."],
+  ["Scoliosis","Sideways curving of the backbone."],
+  ["Kyphosis","Stooping."],
+  ["Flat feet","A wet foot leaves a full print."],
+  ["Mistake: lying completely still when in pain","Light movement speeds up recovery."]
+ ],
+ "5": [
+  ["Volume of blood","~5 l in an adult: plasma ~55%, cells ~45%."],
+  ["Erythrocyte","~5 million/mm³, no nucleus, carries gas with haemoglobin."],
+  ["Leucocyte","6–8 thousand/mm³, with a nucleus, phagocytosis."],
+  ["Thrombocyte","200–400 thousand/mm³, blood clotting."],
+  ["Blood clotting","Fibrinogen → fibrin; calcium and vitamin K are needed."],
+  ["Blood groups","I (0), II (A), III (B), IV (AB); rhesus + or −."],
+  ["Vaccine","A weakened pathogen — beforehand."],
+  ["Serum","Ready-made antibodies — when already infected."],
+  ["Transfusion rule","Only blood of one's own group with a matching rhesus."]
+ ],
+ "6": [
+  ["Heart chambers","2 atria, 2 ventricles; the left ventricle has the thickest wall."],
+  ["Stroke volume","65–70 ml in one contraction."],
+  ["Cardiac output","About 5 litres."],
+  ["Systemic circuit","Left ventricle → aorta → body → venae cavae → right atrium."],
+  ["Pulmonary circuit","Right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium."],
+  ["Automaticity","The heart contracts by an impulse that arises in itself."],
+  ["Normal pressure","About 120/80 mm."],
+  ["Arterial bleeding","Bright red, spurting: press hard, a tourniquet if needed, write down the time."],
+  ["Mistake: an artery always has arterial blood","The pulmonary artery has venous blood."]
+ ],
+ "7": [
+  ["Airway","Nose → larynx → trachea → bronchi → alveoli."],
+  ["Larynx","The vocal cords are here."],
+  ["Pleura","The membrane of the lungs."],
+  ["Lobes of the lungs","Right — 3, left — 2."],
+  ["Vital capacity","500 + 1500 + 1500 = 3500 ml."],
+  ["Composition of air","Inhaled: O₂ 21%, CO₂ 0.03%; exhaled: O₂ ~16%, CO₂ ~4%."],
+  ["Respiratory centre","In the medulla; excited by CO₂ in the blood."],
+  ["Breathing muscles","The diaphragm and intercostal muscles."],
+  ["Mistake: the lung contracts by itself","The lung has no muscles."]
+ ],
+ "8": [
+  ["Mouth","Salivary amylase breaks down starch."],
+  ["Stomach","Hydrochloric acid kills microbes, pepsin breaks down protein."],
+  ["Duodenum","Pancreatic juice and bile flow in."],
+  ["Small intestine","Breakdown is completed, absorption in the villi."],
+  ["Large intestine","Water is absorbed, bacteria form vitamin K."],
+  ["End products","protein → amino acids, carbohydrate → glucose, fat → glycerol and fatty acids."],
+  ["Absorption route","Amino acids and glucose — into the blood, fat — mainly into the lymph."],
+  ["Pavlov","Proved the nervous and humoral control of juice secretion."],
+  ["Mistake: digestion ends in the stomach","The main process is in the small intestine."]
+ ],
+ "9": [
+  ["Assimilation","Synthesis, energy is used."],
+  ["Dissimilation","Breakdown, energy is released."],
+  ["Energy value","1 g of protein or carbohydrate — 4.1 kcal, 1 g of fat — 9.3 kcal."],
+  ["Vitamin A","If lacking, night blindness; carotene in carrots."],
+  ["Vitamin B₁","Beriberi; grain husk, pulses."],
+  ["Vitamin C","Scurvy; rose hips, lemon."],
+  ["Vitamin D","Rickets; forms in the skin in sunlight."],
+  ["Fat-soluble","A, D, E, K; water-soluble — group B and C."],
+  ["Mistake: the more vitamins, the better","Surplus A and D poison the body."]
+ ],
+ "10": [
+  ["Epidermis","The surface layer, constantly renewed."],
+  ["Dermis","Vessels, nerves, glands, hair roots."],
+  ["Subcutaneous fat layer","Keeps heat in."],
+  ["Functions of the skin","Protection, sensation, excretion, heat control, synthesis of vitamin D."],
+  ["Melanin","The colour pigment, protection from ultraviolet."],
+  ["In heat and cold","In heat vessels widen, sweat increases; in cold they narrow."],
+  ["For a burn","10–20 minutes of cool running water, a clean cloth; do not break the blister."],
+  ["For frostbite","Warm slowly in a warm room, do not rub with snow."],
+  ["Mistake: putting oil on a burn","It holds the heat and makes the burn deeper."]
+ ],
+ "11": [
+  ["Excretory system","Kidney → ureter → bladder → urethra."],
+  ["Nephron","The working unit; 2–2.5 million in two kidneys."],
+  ["Filtration","From the capillary knot into the capsule: ~100 l of primary urine a day."],
+  ["Primary urine","Has glucose, no protein."],
+  ["Reabsorption","98.5–99% returns to the blood."],
+  ["Secondary urine","1–1.5 l a day, much urea."],
+  ["Other excretory organs","Skin, lungs, intestine."],
+  ["Test signs","Sugar in urine — diabetes, protein — kidney disease."],
+  ["Mistake: primary and secondary urine are the same","Primary urine is plasma without protein."]
+ ],
+ "12": [
+  ["Central and peripheral","Brain and spinal cord / nerves and ganglia."],
+  ["Somatic nervous system","Skeletal muscles, voluntary."],
+  ["Autonomic nervous system","Sympathetic — speeds up, parasympathetic — calms."],
+  ["Spinal cord","31 pairs of nerves; reflex and conducting."],
+  ["Medulla","Breathing, heart, swallowing, coughing."],
+  ["Cerebellum","Balance and precision of movement."],
+  ["Diencephalon","Temperature, hunger, thirst; controls the pituitary."],
+  ["Zones of the cortex","Occipital — sight, temporal — hearing, frontal — movement, parietal — skin sensation."],
+  ["Mistake: the sympathetic slows the heart","It speeds it up and slows digestion."]
+ ],
+ "13": [
+  ["Unconditioned reflex","Inborn, the same in all, permanent: sucking, sneezing."],
+  ["Conditioned reflex","Forms during life, can fade."],
+  ["Condition for forming","The neutral signal before the unconditioned one, many times."],
+  ["Signal systems","1st — sensation; 2nd — word and speech (only in humans)."],
+  ["Types of memory","Visual, verbal-logical, motor, emotional."],
+  ["Sleep","4–5 cycles: slow and rapid sleep."],
+  ["Amount of sleep","Adults 7–8 hours, age 13–14 9.5–10 hours."],
+  ["Temperaments","Sanguine, choleric, phlegmatic, melancholic."],
+  ["Mistake: preparing without sleep","Without sleep memory is not fixed."]
+ ],
+ "14": [
+  ["Analyser","Receptor + sensory nerve + centre in the cortex."],
+  ["Path in the eye","Cornea → pupil → lens → vitreous body → retina."],
+  ["Lens","Focuses the image."],
+  ["Rods","110–125 million: dim light, black and white."],
+  ["Cones","6–7 million: colour."],
+  ["Blind spot","The place where the optic nerve leaves."],
+  ["Myopia","The image is in front of the retina — a concave (−) lens."],
+  ["Ear","Eardrum → hammer, anvil, stirrup → cochlea."],
+  ["Balance","Semicircular canals."],
+  ["The 20-20-20 rule","Every 20 minutes look 6 m away for 20 seconds."]
+ ],
+ "15": [
+  ["Gametes","Sperm — in the testis, egg cell — in the ovary."],
+  ["Chromosomes","23 each from father and mother → 46."],
+  ["Fertilisation","In the oviduct; the zygote settles in the womb."],
+  ["Placenta","Feeds the fetus, gives it oxygen."],
+  ["Pregnancy","270–280 days."],
+  ["The child's sex","Depends on the father: X — girl, Y — boy."],
+  ["Adolescence","Fast growth under the influence of hormones — natural."],
+  ["Harmful substances","Alcohol and nicotine pass to the fetus through the placenta."],
+  ["Mistake: the sex depends on the mother","The father's Y chromosome decides."]
+ ]
+}

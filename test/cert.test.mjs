@@ -28,7 +28,8 @@ test('variants follow the exam structure and never repeat a question', () => {
   for (const subject of subjects) {
     const science = typesOf[subject] === 'science'; const seen = new Set(); const total = MOCK_FORMATS[subject].total;
     assert.equal(listMockVariants(subject).length, SUBJECTS[subject].variants);
-    for (const { id, count } of listMockVariants(subject)) {
+    for (const { id, count, label } of listMockVariants(subject)) {
+      const dated = label.includes('·');
       const list = mockVariantQuestions(id, subject);
       assert.equal(count, total, subject);
       assert.deepEqual(list.map((q) => q.number), Array.from({ length: total }, (_, i) => i + 1), subject);
@@ -42,7 +43,8 @@ test('variants follow the exam structure and never repeat a question', () => {
         if (n >= 33 && n <= 35) assert.equal(q.stem, list[32].stem);
         assert.ok(partsOf(q).every((p) => p.type === 'single' || q.type === 'single' || (p.answer.length && p.answer.every((a) => openMatches(a, p.answer)))), q.id);
         assert.ok(q.explanation, q.id);
-        const key = questionKey(q); assert.ok(!seen.has(key), `takror: ${q.id} ${key}`); seen.add(key);
+        // Sanali (o'tgan imtihon) variantlarida bir xil savol uchrashi mumkin, lekin bitta variant ichida emas.
+        const key = (dated ? `${id}|` : '') + questionKey(q); assert.ok(!seen.has(key), `takror: ${q.id} ${key}`); seen.add(key);
         for (const text of [q.stem, q.text, q.explanation, ...(q.options || []), ...(q.parts || []).map((p) => p.text)]) {
           assert.doesNotMatch(String(text ?? ''), /undefined|NaN|\+-|--/, q.id);
           for (const [, tex] of String(text || '').matchAll(/\$([^$]+)\$/g)) assert.doesNotThrow(() => katex.renderToString(tex, { throwOnError: true, strict: 'ignore' }), `${q.id}: ${tex}`);
@@ -93,11 +95,67 @@ test('history dates and works, and literature pairs, are found in the lessons', 
   for (const row of Object.values(AB).flat()) for (const answers of [row[3], row[5]]) assert.ok(answers.some((a) => lines.some((l) => l.includes(norm(a)))), answers[0]);
 });
 
-test('DTM variants are a separate mock; a rejected question disappears', () => {
-  assert.ok(listMockVariants('matematika-dtm').some((v) => v.id === '8001710'));
-  assert.deepEqual(mockVariantQuestions('8001710', 'matematika'), []);
-  assert.deepEqual(mockVariantQuestions('random', 'tarix'), []);
-  assert.ok(mockVariantQuestions('8001710', 'matematika-dtm').length > 30);
-  setAdminDecisions([{ question_id: 'MS-MATH-1-1', status: 'rejected' }]);
+test('the dated paper of 23.02.2025 is math variant 1 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[0].label, '1-variant · 23.02.2025');
+  const list = mockVariantQuestions('1');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'CBCABABAABDCCCDABADBCDBBBCBDDBAC');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'ACF');
+  const written = [['4', '2+2√2+2√3'], ['-√3', 'π/6'], ['4', '-2'], ['3', '6'], ['12', '13/12'], ['12', '150'], ['48/5', '5/7'], ['√7', '25'], ['3', '864'], ['132', '120']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+  assert.equal(list.filter((q) => q.image).length, 14);
+  assert.ok(list.every((q) => q.id.startsWith('MS-MATH-20250223-')));
+});
+
+test('the second paper of 23.02.2025 is math variant 2 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[1].label, '2-variant · 23.02.2025');
+  const list = mockVariantQuestions('2');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'BACCCBDADDCCACDCBBDCBBDCABCACCBA');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'BFC');
+  const written = [['4', '8/3'], ['4', '6π'], ['32√3/9', '4√7/3'], ['2/3', '1/4'], ['8', '13,5'], ['25/4', '0,5'], ['4', '37/5'], ['2√3', '√35'], ['√6/3', '√3'], ['11 500 000', '1 800 000']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+});
+
+test('the paper of 24.05.2025 (shift 1) is math variant 3 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[2].label, '3-variant · 24.05.2025, 1-smena');
+  const list = mockVariantQuestions('3');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'BCDACABDBCABDACBADCBADCBADCBABCA');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'DBF');
+  const written = [['3', '0'], ['3', '-2'], ['-1', '5'], ['0', '3'], ['8√2/5', '9√2/8'], ['17', '1'], ['24', '42'], ['8√3/3', '4√3/3'], ['81√3', '72'], ['2√7', '4']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+});
+
+test('the paper of 24.05.2025 (shift 2) is math variant 4 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[3].label, '4-variant · 24.05.2025, 2-smena');
+  const list = mockVariantQuestions('4');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'BACDAAADBBBBDBBCAADABDAAABAABACB');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'CBA');
+  const written = [['0', '(0; +∞)'], ['2', '3'], ['-1/4', '2'], ['-1', '-3'], ['16/3', '4π'], ['4√10', '5√2'], ['4√65/65', '63'], ['1/3', '6√3'], ['6', '9√3π/2'], ['3', '12√3']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+  const interval = list[35].parts[1].answer;
+  for (const given of ['m > 0', '(0;∞)', '(0, +∞)']) assert.ok(openMatches(given, interval), given);
+  for (const wrong of ['0', 'm<0', 'm>5', '(5;∞)', '[0;+∞)']) assert.ok(!openMatches(wrong, interval), wrong);
+});
+
+test('the paper of 25.05.2025 (shift 1) is math variant 5 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[4].label, '5-variant · 25.05.2025, 1-smena');
+  const list = mockVariantQuestions('5');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'DBBCBCDBABAADBBABDABABCACDBCDABD');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'BEC');
+  const written = [['6', '15'], ['-π/12', '6'], ['3,5', '4'], ['6', '54'], ['8,5', '10,5'], ['15√3', '2√19'], ['168', '1,5'], ['6√3', '1/5'], ['24√3', '2√3/3'], ['22,5', '120']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+});
+
+test('math answers may be typed with roots and π', () => {
+  for (const given of ['2+2√2+2√3', '2(1+√2+√3)', '2√3 + 2√2 + 2', '2+2sqrt(2)+2*sqrt3']) assert.ok(openMatches(given, ['2+2√2+2√3']), given);
+  assert.ok(openMatches('-√3', ['-√3']) && openMatches('-3/√3', ['-√3']) && !openMatches('√3', ['-√3']));
+  assert.ok(openMatches('π/6', ['π/6', '30']) && openMatches('pi/6', ['π/6', '30']) && openMatches('30°', ['π/6', '30']));
+  assert.ok(!openMatches('1,08', ['13/12']) && openMatches('26/24', ['13/12']));
+  for (const bad of ['', '2+', '(2', '√', '1/0', 'process.exit()', '9^9^9^9']) assert.ok(!openMatches(bad, ['5']), bad);
+});
+
+test('old DTM variants are gone; a rejected question disappears', () => {
+  assert.deepEqual(listMockVariants('matematika-dtm'), []);
+  assert.deepEqual(mockVariantQuestions('8001710', 'matematika-dtm'), []);
+  setAdminDecisions([{ question_id: 'MS-MATH-20250223-1', status: 'rejected' }]);
   try { assert.equal(mockVariantQuestions('1').length, 44); } finally { setAdminDecisions([]); }
 });

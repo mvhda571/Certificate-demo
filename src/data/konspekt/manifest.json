@@ -1,7 +1,10 @@
 {
  "courses": {
   "adabiyot-10": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -1225,7 +1228,10 @@
    ]
   },
   "biologiya-10": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -1314,7 +1320,10 @@
    ]
   },
   "biologiya-11": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -1403,7 +1412,10 @@
    ]
   },
   "biologiya-6": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -1486,7 +1498,10 @@
    ]
   },
   "biologiya-7": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -1713,7 +1728,10 @@
    ]
   },
   "biologiya-8": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -1808,7 +1826,10 @@
    ]
   },
   "biologiya-9": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -3501,7 +3522,10 @@
    ]
   },
   "kimyo-10": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -3662,7 +3686,10 @@
    ]
   },
   "kimyo-11": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -3981,7 +4008,10 @@
    ]
   },
   "kimyo-8": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,
@@ -4154,7 +4184,10 @@
    ]
   },
   "kimyo-9": {
-   "langs": [],
+   "langs": [
+    "ru",
+    "en"
+   ],
    "topics": [
     {
      "id": 1,

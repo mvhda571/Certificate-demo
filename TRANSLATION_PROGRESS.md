@@ -6,7 +6,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 ## Kurslar
 | Kurs | ru | en |
 | --- | --- | --- |
-| adabiyot-10 | 0/17 mavzu, test 0, karta 0, imtihon 0/2 | 0/17 mavzu, test 0, karta 0, imtihon 0/2 |
+| adabiyot-10 | tayyor | tayyor |
 | adabiyot-11 | tayyor | tayyor |
 | adabiyot-5 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
 | adabiyot-6 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
@@ -18,12 +18,12 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | algebra-7 | tayyor | tayyor |
 | algebra-8 | tayyor | tayyor |
 | algebra-9 | tayyor | tayyor |
-| biologiya-10 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 |
-| biologiya-11 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 | 0/14 mavzu, test 0, karta 0, imtihon 0/2 |
-| biologiya-6 | 0/13 mavzu, test 0, karta 0, imtihon 0/2 | 0/13 mavzu, test 0, karta 0, imtihon 0/2 |
-| biologiya-7 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 |
-| biologiya-8 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 |
-| biologiya-9 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 |
+| biologiya-10 | tayyor | tayyor |
+| biologiya-11 | tayyor | tayyor |
+| biologiya-6 | tayyor | tayyor |
+| biologiya-7 | tayyor | tayyor |
+| biologiya-8 | tayyor | tayyor |
+| biologiya-9 | tayyor | tayyor |
 | fizika-10 | tayyor | tayyor |
 | fizika-11 | tayyor | tayyor |
 | fizika-6 | tayyor | tayyor |
@@ -40,11 +40,11 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | jahon-7 | tayyor | tayyor |
 | jahon-8 | tayyor | tayyor |
 | jahon-9 | tayyor | tayyor |
-| kimyo-10 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-11 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-10 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-11 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 |
 | kimyo-7 | 25/25 mavzu, test 0, karta 0, imtihon 0/0 | 25/25 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-8 | 0/28 mavzu, test 0, karta 0, imtihon 0/0 | 0/28 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-9 | 0/27 mavzu, test 0, karta 0, imtihon 0/0 | 0/27 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-8 | 28/28 mavzu, test 0, karta 0, imtihon 0/0 | 28/28 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-9 | 27/27 mavzu, test 0, karta 0, imtihon 0/0 | 27/27 mavzu, test 0, karta 0, imtihon 0/0 |
 | matematika-6 | tayyor | tayyor |
 | ona-tili-10 | tayyor | tayyor |
 | ona-tili-11 | tayyor | tayyor |
@@ -83,3 +83,5 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - `fizika-11`, 4-mavzu, «Modulyatsiya» kartasi: matn «(diod — detektorli priyomnik, A.» da uzilib qolgan (A. S. Popov). Tarjimada uzilgan ism olib tashlandi, qavs yopildi.
 - `fizika-11`, 6-mavzu: Quyosh uchun T ≈ 6300 K deyilgan. Odatda sirt temperaturasi ≈ 5800 K beriladi. Tarjimada 6300 qoldirildi.
 - `algebra-7`, yakuniy imtihon, «7500 ni minglargacha yaxlitlang» izohi: «Yuzlar raqami 4 — o‘zgarmaydi: 8000» deyilgan. Yuzlar raqami 5, xona 1 ga oshadi; javobning o‘zi (8000) to‘g‘ri.
+- **biologiya-7**, 22-mavzu testi («Qaysi urug‘ eng sekin nafas oladi?»): variantlar orasida urug‘ bo‘lmaganlar bor («Yosh barg», «O‘sayotgan ildiz»). Javob to‘g‘ri, lekin savol «qaysi biri» deb so‘ralgani ma’qul.
+- **adabiyot-10**, 3-mavzu (va imtihon/karta): Turk xoqonligi «545-yilda tashkil topgan» deyilgan; ko'p manbalarda 551–552-yil. 6-mavzu: «Muhokamat ul-lug'atayn» 1498-yil deyilgan; ko'p manbalarda 1499-yil. Darslik bilan solishtirish kerak.

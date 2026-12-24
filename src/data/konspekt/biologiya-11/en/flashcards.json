@@ -1,0 +1,162 @@
+{
+ "1": [
+  ["The term ecology","E. Haeckel, 1866: oikos — home, logos — science."],
+  ["Autecology","The organism and the environment."],
+  ["Demecology","The ecology of populations."],
+  ["Synecology","The ecology of communities."],
+  ["Methods","Field, laboratory, modelling, monitoring."],
+  ["The term ecosystem","A. Tansley, 1935."],
+  ["The term biogeocoenosis","V. N. Sukachev."],
+  ["Marking method","N = marked · caught / recaptured with a mark."],
+  ["Mistake: ecology is not dropping litter","That is nature protection; ecology is a science."]
+ ],
+ "2": [
+  ["Biogeocoenosis","Biotope + biocoenosis."],
+  ["Biotope","Climate, soil, water."],
+  ["Biocoenosis","A community of plants, animals, microorganisms, fungi."],
+  ["Functional groups","Producer, consumer, decomposer."],
+  ["Matter and energy","Matter cycles, energy flows one way."],
+  ["Not every ecosystem is a biogeocoenosis","Aquarium, spaceship."],
+  ["Stability","Greater diversity of species — higher stability."],
+  ["Closed jar","Only light comes from outside."],
+  ["Without decomposers","The ground fills with remains and minerals run short."]
+ ],
+ "3": [
+  ["Water environment","Dense, little O₂, stable temperature."],
+  ["Land and air","Much O₂, water is short, changeable temperature."],
+  ["Soil","Dark, dense, stable temperature."],
+  ["Living organism","Much food, protection; host resistance."],
+  ["Plankton","Drifts in the current."],
+  ["Nekton","Swims actively: fish, whale."],
+  ["Benthos","Lives on the bottom."],
+  ["Hydrophyte","A water plant: its mechanical tissue is weak."],
+  ["Parasites","Ectoparasite (tick, louse), endoparasite (ascaris)."]
+ ],
+ "4": [
+  ["Optimum","The most favourable value."],
+  ["Pessimum","An unfavourable value."],
+  ["Limits of tolerance","From the minimum to the maximum."],
+  ["Limiting factor","The one furthest from the optimum (Liebig's barrel)."],
+  ["Eurybiont and stenobiont","Wide range (rat) / narrow range (hummingbird)."],
+  ["By light","Heliophyte — light-loving, sciophyte — shade-loving."],
+  ["Photoperiodism","Long day (wheat), short day (cotton)."],
+  ["By temperature","Poikilotherm — cold-blooded, homoiotherm — warm-blooded."],
+  ["By moisture","Hygrophyte, mesophyte, xerophyte (succulent, sclerophyte)."],
+  ["Ephemeral","Gives seed quickly before the drought."]
+ ],
+ "5": [
+  ["Mutualism","+ + obligatory: mycorrhiza, nodule bacteria."],
+  ["Protocooperation","+ + optional: sea anemone and hermit crab."],
+  ["Commensalism","+ 0: remora and shark."],
+  ["Neutralism","0 0: squirrel and elk."],
+  ["Competition","− −: wolf and fox."],
+  ["Amensalism","− 0: grass in the shade of a tree."],
+  ["Parasitism and predation","+ −."],
+  ["Gause's rule","Two species in the same niche cannot live together."],
+  ["Ecological niche","The “profession” of a species; its habitat is its “address”."],
+  ["Antibiosis","Penicillium kills bacteria."]
+ ],
+ "6": [
+  ["Measures","Number, density, birth rate, death rate, growth rate."],
+  ["Density","Number per unit of area or volume."],
+  ["Sex structure","Usually 1 : 1."],
+  ["Age structure","Many young — growing, many old — declining."],
+  ["Spatial structure","Random, even, grouped."],
+  ["Change in number","Nₜ = N₀ + born − died + arrived − left."],
+  ["Exponential growth","With an unlimited resource."],
+  ["Logistic growth","Up to the carrying capacity K."],
+  ["Regulation","Density-dependent (competition) and independent (cold)."]
+ ],
+ "7": [
+  ["Trophic levels","I — producer, II — herbivore (consumer of order I), III — predator (order II)."],
+  ["The 10% rule","R. Lindeman: 10% to the next, 90% to respiration, movement, heat."],
+  ["Production","Primary — plants, secondary — heterotrophs."],
+  ["Net production","Gross − spent on respiration."],
+  ["Pyramids","Numbers, biomass, energy."],
+  ["Energy pyramid","Never inverted."],
+  ["Biomass pyramid","Can be inverted in the ocean."],
+  ["Length of a chain","No more than 4–5 links."],
+  ["Mistake: level II = order II","Level II is a consumer of order I."]
+ ],
+ "8": [
+  ["Natural ecosystem","Many species, energy — the Sun, closed cycling of matter, stable."],
+  ["Agrocoenosis","Few species, Sun + human labour, matter leaves with the harvest, unstable."],
+  ["Succession","The consecutive change of ecosystems."],
+  ["Primary succession","On rock, sand."],
+  ["Secondary succession","In a burnt forest."],
+  ["Climax","The end of succession."],
+  ["Ecosystems of Uzbekistan","Desert, foothills (adyr), mountains, pasture, riverside forest (tugai), water bodies."],
+  ["Human ecology","Adaptive types: arctic, tropical, mountain, desert."],
+  ["Mountain people","Much haemoglobin in their blood."]
+ ],
+ "9": [
+  ["The term biosphere","E. Suess, 1875."],
+  ["Doctrine of the biosphere","V. I. Vernadsky."],
+  ["Upper limit","The ozone layer, 20–25 km."],
+  ["Lower limit","3–4 km in the lithosphere, down to 11 km in the ocean."],
+  ["Kinds of matter","Living, biogenic (coal, limestone), bio-inert (soil), inert (granite)."],
+  ["Functions","Energy, gas, concentration, redox, breakdown."],
+  ["Biomass","Plants prevail on land, animals in the ocean."],
+  ["Ozone","Stops ultraviolet rays; freons destroy it."],
+  ["Laminaria","Gathers iodine — the concentration function."]
+ ],
+ "10": [
+  ["Carbon cycle","CO₂ → photosynthesis → organic matter → respiration, decay, burning → CO₂."],
+  ["Nitrogen","78% of the air."],
+  ["Nitrogen fixation","Nodule bacteria, azotobacter, lightning."],
+  ["Nitrification","Ammonia → nitrite → nitrate."],
+  ["Denitrification","Nitrate → N₂."],
+  ["Oxygen","Released in photosynthesis, used in respiration and burning."],
+  ["Water cycle","Evaporation → condensation → precipitation → run-off."],
+  ["Phosphorus","A sedimentary cycle: it has no gas form."],
+  ["Greenhouse effect","CO₂ increases from burning oil and coal."]
+ ],
+ "11": [
+  ["Stages","Chemical evolution → biogenesis → noogenesis."],
+  ["Noosphere","The biosphere under the influence of human reason."],
+  ["First organisms","~3.5 billion years ago: anaerobic heterotrophic prokaryotes."],
+  ["Cyanobacteria","Increased O₂."],
+  ["Global problems","Warming, ozone destruction, acid rain, desertification, water shortage."],
+  ["Nature reserve","Everything is protected."],
+  ["National park","Recreation is partly possible."],
+  ["Wildlife sanctuary","A particular species, protection for a time."],
+  ["Nature reserves of Uzbekistan","Chatkal, Zaamin, Hissar, Surkhan."],
+  ["Red Book","A list of species in need of protection."]
+ ],
+ "12": [
+  ["Phylogenesis","The historical development of a species."],
+  ["Ontogenesis","The life of one organism."],
+  ["Order","Algae → rhyniophytes → mosses, ferns → gymnosperms → angiosperms."],
+  ["Aromorphoses","Tissues, conducting system, root, seed, flower and fruit, double fertilisation."],
+  ["History of organs","Stem first; leaf — from an outgrowth of the stem; root — from a rhizoid."],
+  ["Generations","The gametophyte was reduced, the sporophyte became dominant."],
+  ["Aromorphosis","A major evolutionary advance."],
+  ["Idioadaptation","An adaptation to a particular environment."],
+  ["General degeneration","Simplification: dodder."],
+  ["Advantage of the seed","Embryo, food, coat; fertilisation needs no water."]
+ ],
+ "13": [
+  ["Nervous system","Diffuse (hydra) → ganglionic (worms, insects) → tubular (chordates)."],
+  ["Brain","Midbrain in fish → cortex of the hemispheres in mammals."],
+  ["Covering","Epithelium → cuticle, chitin → multilayer skin."],
+  ["Skeleton","Hydroskeleton → external chitin → internal bone."],
+  ["Breathing","Whole surface → gills, tracheae → lungs."],
+  ["Frog","Its lungs are a simple sac, its skin breathes too."],
+  ["Bird","Double breathing: air sacs."],
+  ["Humoral regulation","Appeared before the nervous system."],
+  ["Derivatives of the skin","Scales, feathers, hair, claws — keratin."],
+  ["Moulting","Chitin does not grow, a crayfish grows by moulting."]
+ ],
+ "14": [
+  ["Annelid worms","Closed circulatory system, metanephridia."],
+  ["Insects","Tubular heart, open system (haemolymph), Malpighian tubules."],
+  ["Fish","2-chambered heart, 1 circuit, venous blood in the heart."],
+  ["Frog","3-chambered heart, 2 circuits, mixed blood."],
+  ["Reptiles","3 chambers + an incomplete septum; crocodile — 4."],
+  ["Birds, mammals","4 chambers, the blood does not mix."],
+  ["Evolution of digestion","Inside the cell → one opening → a tube with two openings (from ascaris)."],
+  ["Evolution of the kidney","Protonephridia → metanephridia → head, trunk, pelvic kidney."],
+  ["Egg with a shell","Made reptiles independent of water."],
+  ["Warm-bloodedness","4-chambered heart → arterial blood → fast metabolism."]
+ ]
+}

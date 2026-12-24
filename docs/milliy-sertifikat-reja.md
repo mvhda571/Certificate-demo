@@ -52,7 +52,7 @@ Manba: rasmiy spetsifikatsiya https://uzbmb.uz/upload/file/pdf/mtt/Matematika.pd
 | 44 | Geometriya | Yozma (a, b) | 1.5 + 1.7 | Konusga ichki chizilgan silindr; Parallelepiped |
 | 45 | To‘plam, mulohazalar, kombinatorika va ehtimollik | Yozma (a, b) | 1.5 + 1.7 | Ehtimollik; Statistika; Matematik modellashtirish |
 
-Savollar original (rasmiy testdan ko‘chirilmagan). Qoliplar: `scripts/cert/`, qurish: `node scripts/build-cert.mjs [fan]`. Yozma bandlarda yakuniy javob tekshiriladi, yechim yo‘li emas.
+1- va 2-variantlar (matematika) — 23.02.2025, 3- va 4-variantlar — 24.05.2025 (1- va 2-smena), 5-variant — 25.05.2025 (1-smena) sanali variantlar, egasi bergan rasmlardan. Qolgan savollar original. Qoliplar: `scripts/cert/`, qurish: `node scripts/build-cert.mjs [fan]`. Yozma bandlarda yakuniy javob tekshiriladi, yechim yo‘li emas.
 
 ## Fizika (tayyor)
 

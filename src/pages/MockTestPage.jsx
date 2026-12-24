@@ -9,7 +9,7 @@ import { ExamProctorModals, useExamProctor } from '../hooks/useExamProctor'
 import { ServerExam } from '../components/ServerExam'
 import { attemptFromResult } from '../utils/examResult'
 
-// Milliy sertifikat fanlari (tuzilma: docs/milliy-sertifikat-reja.md); DTM variantlari boshqa imtihon, shuning uchun alohida.
+// Milliy sertifikat fanlari (tuzilma: docs/milliy-sertifikat-reja.md).
 // Savollar, vaqt va baholash serverda; brauzerga javoblar faqat test yakunlangach keladi.
 const CLOSED = '1–32: bitta javobli test. 33–35: moslashtirish (A–F).'
 const SCIENCE = '36–40: qisqa yozma javob. 41–43: yozma ish (to‘liq yechim).'
@@ -20,7 +20,6 @@ const MOCK_SUBJECTS = [
   { id: 'biologiya', title: 'Biologiya', total: 43, minutes: 180, badge: 'Milliy sertifikat formati', note: `${CLOSED} ${SCIENCE}` },
   { id: 'tarix', title: 'Tarix', total: 45, minutes: 90, badge: 'Milliy sertifikat formati', note: `${CLOSED} 36–45: a va b bandli yozma javob. O‘zbekiston va jahon tarixi, 6–11-sinf.` },
   { id: 'ona-tili', title: 'Ona tili va adabiyot', total: 45, minutes: 180, badge: 'Milliy sertifikat formati', note: `${CLOSED} 18–32: matn bilan ishlash. 36–44: a va b bandli yozma javob. 45: esse (avtomatik baholanmaydi).` },
-  { id: 'matematika-dtm', title: 'Matematika (DTM)', total: 40, minutes: 90, badge: 'DTM kirish imtihoni variantlari', note: 'Bu milliy sertifikat emas: OTMga kirish imtihoni variantlari, faqat yopiq testlar.' },
 ]
 
 export function MockTestPage() {

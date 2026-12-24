@@ -1,0 +1,159 @@
+{
+ "1": [
+  ["Macroelements","C, O, H, N — 98%; P, Ca, Na, K, Cl, Mg, Fe, S — ~1.9%."],
+  ["Microelements","I, Zn, Cu, F, Co — in very small amounts."],
+  ["Properties of water","Polar, with hydrogen bonds: high heat capacity, surface tension, a good solvent."],
+  ["Pentoses","Ribose, deoxyribose."],
+  ["Hexoses","Glucose, fructose, galactose."],
+  ["Disaccharides","Sucrose = glucose + fructose, lactose = glucose + galactose, maltose = 2 glucose."],
+  ["Polysaccharides","Starch, glycogen — storage; cellulose, chitin — support."],
+  ["Lipids","Fat (triglyceride), phospholipid, steroid, wax."],
+  ["Phospholipid double layer","The head loves water, the tail avoids it — the basis of the membrane."],
+  ["Cholesterol","Needed for membranes and hormones, the excess is harmful."]
+ ],
+ "2": [
+  ["Peptide bonds","Amino acids − 1 (in one chain)."],
+  ["Chargaff","A = T, G = C; A + G = 50%."],
+  ["Hydrogen bonds","2A + 3G."],
+  ["Turn of the helix","10 pairs of nucleotides, 3.4 nm."],
+  ["Between nucleotides","0.34 nm."],
+  ["Phosphodiester bonds","Nucleotides − 1 in one chain."],
+  ["Share of RNA","rRNA ~80%, tRNA ~15%, mRNA ~3–5%."],
+  ["Length of DNA","Number of pairs · 0.34 nm."],
+  ["Mistake: taking all the nucleotides","For length the number of pairs is taken."]
+ ],
+ "3": [
+  ["Fluid mosaic model","A phospholipid double layer + proteins."],
+  ["Diffusion","Energy is not needed: O₂, CO₂."],
+  ["Osmosis","Water passing through the membrane to the side with more salt."],
+  ["Facilitated diffusion","Through a protein, without energy: glucose."],
+  ["Active transport","ATP is needed: the Na⁺/K⁺ pump."],
+  ["Endocytosis","Phagocytosis (solid), pinocytosis (liquid)."],
+  ["Prokaryote","70S ribosome, circular DNA, plasmid, mesosome."],
+  ["Eukaryote","80S ribosome, linear DNA + histone."],
+  ["Physiological saline","0.9% NaCl — isotonic."],
+  ["Mitochondrion and chloroplast","Have their own DNA and ribosomes."]
+ ],
+ "4": [
+  ["The basis","180 g (1 mol) of glucose → 38 ATP."],
+  ["Glycolysis","2 ATP; 200 kJ, 80 kJ in ATP, 120 kJ of heat."],
+  ["Oxygen stage","36 ATP; 2600 kJ, 1440 kJ in ATP, 1160 kJ of heat."],
+  ["Total","2800 kJ: 1520 kJ in ATP, 1280 kJ of heat."],
+  ["1 mol of ATP","40 kJ."],
+  ["Gases","6 mol of O₂ is used, 6 mol of CO₂ is released."],
+  ["Water","44 mol: 38 from ATP synthesis, 6 from oxidation."],
+  ["Incomplete breakdown","As far as glycolysis — only 2 ATP."],
+  ["Mistake: multiplying incompletely broken down glucose by 38","It is multiplied by 2."]
+ ],
+ "5": [
+  ["Central rule","DNA → RNA → protein."],
+  ["Replication","Semi-conservative; the enzyme is DNA polymerase."],
+  ["Transcription","RNA polymerase; splicing in eukaryotes."],
+  ["Splicing","Introns are cut out, exons are joined."],
+  ["Initiation","The AUG codon, methionine."],
+  ["Termination","UAA, UAG, UGA."],
+  ["Polysome","Several ribosomes on one mRNA."],
+  ["Gene","A part of DNA that determines one protein or RNA."],
+  ["Calculation","1 amino acid ≈ 110, 1 nucleotide ≈ 345 units of mass."],
+  ["Mistake: both chains of the new DNA are new","One is old, one is new."]
+ ],
+ "6": [
+  ["n and c","n — the set of chromosomes, c — the amount of DNA."],
+  ["Interphase G₁","2n2c."],
+  ["G₂, prophase, metaphase (mitosis)","2n4c."],
+  ["Anaphase of mitosis","4n4c."],
+  ["Telophase of mitosis","2n2c in each nucleus."],
+  ["Meiosis I","Reductional: homologous chromosomes separate; telophase I — 1n2c."],
+  ["Meiosis II","Equational: chromatids separate; telophase II — 1n1c."],
+  ["Prophase I","Conjugation and crossing over."],
+  ["Combinations","2ⁿ: in humans 2²³ ≈ 8.4 million."]
+ ],
+ "7": [
+  ["Periods of gametogenesis","Multiplication (mitosis) → growth → maturation (meiosis) → formation."],
+  ["Formation period","Only in spermatogenesis."],
+  ["Spermatogenesis","4 spermatozoa from 1 cell."],
+  ["Oogenesis","1 egg + 3 polar bodies from 1 cell."],
+  ["Fertilisation","External (fish, frog), internal (reptile, bird, mammal)."],
+  ["Alternation of generations","Gametophyte (n) and sporophyte (2n)."],
+  ["Dominant generation","In moss — gametophyte; in ferns and seed plants — sporophyte."],
+  ["Embryo sac","7 cells, 8 nuclei — a gametophyte."],
+  ["Endosperm","3n."]
+ ],
+ "8": [
+  ["Complete dominance","Aa shows trait A: pea colour."],
+  ["Incomplete dominance","Aa is intermediate: pink four o'clock flower."],
+  ["Codominance","Both show: blood group IV."],
+  ["Blood groups","I — ii, II — IᴬIᴬ/Iᴬi, III — IᴮIᴮ/Iᴮi, IV — IᴬIᴮ."],
+  ["Multiple alleles","More than two variants of a gene: Iᴬ, Iᴮ, i."],
+  ["Pleiotropy","One gene — many traits: sickle-cell anaemia."],
+  ["Lethal gene","Aa × Aa → 2 : 1 (AA dies)."],
+  ["Shirazi Karakul","Aa: 2 grey : 1 black."],
+  ["Difference","Intermediate — mixed paint; codominant — two different spots."]
+ ],
+ "9": [
+  ["A man's single X","There is no second copy to hide a defect."],
+  ["XX–XY","Human, drosophila."],
+  ["ZW–ZZ","Birds, butterflies: the female is heterogametic."],
+  ["XX–X0","Grasshopper."],
+  ["Recessive, linked to X","Haemophilia (h), colour blindness (d)."],
+  ["Linked to Y","Only from father to son."],
+  ["For a daughter to be ill","The father is ill, the mother at least a carrier."],
+  ["Colour-blind father × healthy mother","The daughters are carriers, the sons are healthy."],
+  ["Carrier mother × healthy father","25% of the children, 50% of the sons."]
+ ],
+ "10": [
+  ["Modification","Not inherited, within the reaction norm."],
+  ["Variation series","The average value is the most frequent."],
+  ["Average value","M = Σ(v · p) / n."],
+  ["Combinative","Crossing over, independent assortment, random fertilisation."],
+  ["Gene mutation","Substitution, loss, insertion."],
+  ["Chromosome mutation","Deletion, duplication, inversion (180°), translocation."],
+  ["Genome mutation","Polyploidy; monosomy (2n − 1), trisomy (2n + 1)."],
+  ["Somatic and generative","Does not pass by sexual reproduction / passes."],
+  ["Usefulness of mutations","Most are harmful or neutral, some are useful."]
+ ],
+ "11": [
+  ["Genetic engineering","“Cut and paste”: restriction enzyme — scissors, ligase — glue, plasmid — carrier."],
+  ["Stages","Isolate the gene → join it to a vector → put it into a cell → multiply and select."],
+  ["Restriction enzyme","Cuts DNA at a particular sequence."],
+  ["Ends","Sticky (EcoRI) or blunt (HpaI)."],
+  ["Recombinant DNA","DNA joined from different sources."],
+  ["GMO","A transgenic organism with a foreign gene."],
+  ["Cell engineering","Cell culture, hybridoma, cloning."],
+  ["Insulin","Produced by a bacterium with an inserted human gene."],
+  ["Dolly the sheep","1996, cloned from the nucleus of a body cell."]
+ ],
+ "12": [
+  ["Ecosystem","Biotope (non-living environment) + biocoenosis (living community)."],
+  ["Producer","An autotroph: makes organic matter."],
+  ["Consumer","A consumer of order I, II, III."],
+  ["Decomposer","Bacteria, fungi: break down remains."],
+  ["Factors","Abiotic, biotic, anthropogenic."],
+  ["Limiting factor","The one furthest from the norm (Liebig)."],
+  ["The 10% rule","~10% of the energy passes to the next link."],
+  ["Types of chain","Grazing — from a plant, detritus — from dead remains."],
+  ["Arrow","Points to the eater."]
+ ],
+ "13": [
+  ["Unit of evolution","Population."],
+  ["Factors","Hereditary variability, population waves, drift, isolation, struggle, selection."],
+  ["Natural selection","The only directing factor."],
+  ["Genetic drift","A random change in a small group."],
+  ["Hardy–Weinberg","p + q = 1; p² + 2pq + q² = 1."],
+  ["Genotypes","p² — AA, 2pq — Aa, q² — aa."],
+  ["Conditions","A large population, free interbreeding, no mutation, migration or selection."],
+  ["Order of calculation","First take the root of q²."],
+  ["Albinism 1 : 10 000","q = 0.01; carriers ≈ 2%."]
+ ],
+ "14": [
+  ["Directional selection","The average trait shifts."],
+  ["Stabilising selection","The average is kept."],
+  ["Disruptive selection","The two extremes remain."],
+  ["Adaptations","Protective colouring, warning colouring, mimicry."],
+  ["Relativity of adaptation","If the environment changes, its benefit is lost."],
+  ["Criteria of a species","Morphological, physiological, genetic, ecological, geographical, biochemical."],
+  ["Allopatric speciation","Through a geographical barrier."],
+  ["Sympatric speciation","In one area: polyploidy, ecological separation."],
+  ["Divergence and convergence","Homologous / analogous organs."]
+ ]
+}
