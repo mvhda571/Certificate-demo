@@ -25,7 +25,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | biologiya-8 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 | 0/15 mavzu, test 0, karta 0, imtihon 0/2 |
 | biologiya-9 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 | 0/16 mavzu, test 0, karta 0, imtihon 0/2 |
 | fizika-10 | tayyor | tayyor |
-| fizika-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 | 0/7 mavzu, test 0, karta 0, imtihon 0/0 |
+| fizika-11 | tayyor | tayyor |
 | fizika-6 | tayyor | tayyor |
 | fizika-7 | tayyor | tayyor |
 | fizika-8 | tayyor | tayyor |
@@ -67,3 +67,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 ## Asl matnda topilgan xatolar (tuzatilmagan)
 
 - `tarix-6`, 42-mavzu (konspekt, test, karta va imtihonda ham): Oktavian «Avgust» laqabini mil. avv. 29-yilda olgan deyilgan. Odatda bu sana mil. avv. 27-yil. Tarjimada asl matndagidek 29 qoldirildi.
+- `fizika-11`, 2-mavzu, «Magnetiklar» kartasi: matn «(μ >> 1, kuchli magnitlanadi.» da uzilib qolgan, qavs yopilmagan. Tarjimada faqat qavs yopildi.
+- `fizika-11`, 4-mavzu, «Modulyatsiya» kartasi: matn «(diod — detektorli priyomnik, A.» da uzilib qolgan (A. S. Popov). Tarjimada uzilgan ism olib tashlandi, qavs yopildi.
+- `fizika-11`, 6-mavzu: Quyosh uchun T ≈ 6300 K deyilgan. Odatda sirt temperaturasi ≈ 5800 K beriladi. Tarjimada 6300 qoldirildi.
+- `algebra-7`, yakuniy imtihon, «7500 ni minglargacha yaxlitlang» izohi: «Yuzlar raqami 4 — o‘zgarmaydi: 8000» deyilgan. Yuzlar raqami 5, xona 1 ga oshadi; javobning o‘zi (8000) to‘g‘ri.
