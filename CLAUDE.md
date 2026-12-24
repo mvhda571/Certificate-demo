@@ -1,6 +1,8 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-24)
+## Joriy holat (2026-12-25)
+
+**2026-12-25 (har fandan yana 10 ta to'liq mock variant, `feat/cert-10-variant` branch, main'ga QO'SHILMAGAN):** egasi so'radi. Endi matematika 26, fizika 24, kimyo 24, biologiya 23, tarix 23, ona tili va adabiyot 23: jami 143 variant, 6341 topshiriq. Yangi qoliplar: `scripts/cert/late-science.mjs`, `late-tarix.mjs`, `late-ona-tili.mjs`, `late-ona-tili-matn.mjs`; ulanishi `blueprint.mjs` `LATE` (`after` dan keyingi variantlarga ta'sir qiladi, oldingi variantlar o'zgarmagan). Aniq fanlarda ko'p o'rinlarda eski qoliplar yangi sonlar bilan ishlatilgan. Tarix faktlari va mumtoz satrlar konspektda borligi testda tekshiriladi. Sinalmagan: fan o'qituvchilari ko'rigi, haqiqiy telefon. KEYINGI QADAM: egasi aytganda branchni main'ga qo'shish, so'ng bitta deploy.
 
 **2026-12-24 (ona tili va adabiyot 4–13-variantlar, `feat/cert-10-variant` branch, main'ga QO'SHILMAGAN):** 13 variant, 585 topshiriq; 6 fanning hammasi tugadi (har biriga 10 tadan). Qoliplar `scripts/cert/more-ona-tili.mjs` (1–17, 33–45) va `more-ona-tili-matn.mjs` (18–32: 10 original axborot matni, 10 original hikoya parchasi, 10 mumtoz she'r parchasi). `blueprint.mjs` `withMoreAfter3`: 1–3-variantlar o'zgarmagan. She'r satrlari, qahramon/muallif juftliklari va 42, 44-javoblar konspektda borligi testda tekshiriladi. Sinalmagan: ona tili o'qituvchisi ko'rigi (nasriy matnlar va yozma javoblarning muqobillari). KEYINGI QADAM: o'qituvchilar ko'rigi, so'ng egasi aytganda branchni main'ga qo'shish.
 
