@@ -115,6 +115,27 @@ test('the second paper of 23.02.2025 is math variant 2 and matches the published
   written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
 });
 
+test('the paper of 24.05.2025 (shift 1) is math variant 3 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[2].label, '3-variant · 24.05.2025, 1-smena');
+  const list = mockVariantQuestions('3');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'BCDACABDBCABDACBADCBADCBADCBABCA');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'DBF');
+  const written = [['3', '0'], ['3', '-2'], ['-1', '5'], ['0', '3'], ['8√2/5', '9√2/8'], ['17', '1'], ['24', '42'], ['8√3/3', '4√3/3'], ['81√3', '72'], ['2√7', '4']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+});
+
+test('the paper of 24.05.2025 (shift 2) is math variant 4 and matches the published answer key', () => {
+  assert.equal(listMockVariants('matematika')[3].label, '4-variant · 24.05.2025, 2-smena');
+  const list = mockVariantQuestions('4');
+  assert.equal(list.slice(0, 32).map((q) => 'ABCD'[q.answer]).join(''), 'BACDAAADBBBBDBBCAADABDAAABAABACB');
+  assert.equal(list.slice(32, 35).map((q) => 'ABCDEF'[q.answer]).join(''), 'CBA');
+  const written = [['0', '(0; +∞)'], ['2', '3'], ['-1/4', '2'], ['-1', '-3'], ['16/3', '4π'], ['4√10', '5√2'], ['4√65/65', '63'], ['1/3', '6√3'], ['6', '9√3π/2'], ['3', '12√3']];
+  written.forEach((pair, i) => pair.forEach((answer, k) => assert.ok(openMatches(answer, list[35 + i].parts[k].answer), `${36 + i}${'ab'[k]}: ${answer}`)));
+  const interval = list[35].parts[1].answer;
+  for (const given of ['m > 0', '(0;∞)', '(0, +∞)']) assert.ok(openMatches(given, interval), given);
+  for (const wrong of ['0', 'm<0', 'm>5', '(5;∞)', '[0;+∞)']) assert.ok(!openMatches(wrong, interval), wrong);
+});
+
 test('math answers may be typed with roots and π', () => {
   for (const given of ['2+2√2+2√3', '2(1+√2+√3)', '2√3 + 2√2 + 2', '2+2sqrt(2)+2*sqrt3']) assert.ok(openMatches(given, ['2+2√2+2√3']), given);
   assert.ok(openMatches('-√3', ['-√3']) && openMatches('-3/√3', ['-√3']) && !openMatches('√3', ['-√3']));
