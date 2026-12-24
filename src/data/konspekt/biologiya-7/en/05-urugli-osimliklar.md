@@ -19,6 +19,7 @@ A spore is a traveller who set out empty-handed. A seed is a traveller with food
 | Place of the seed | On a cone scale, open | Inside a fruit, closed |
 | Carries water | Tracheids | Conducting vessels |
 | Example | Juniper, pine, giant sequoia | Apple, wheat, tulip |
+
 | | Dicots | Monocots |
 | --- | --- | --- |
 | Root | Mostly taproot | Mostly fibrous |

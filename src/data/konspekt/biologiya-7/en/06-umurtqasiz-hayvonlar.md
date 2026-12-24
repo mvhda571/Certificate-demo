@@ -20,6 +20,7 @@ The staircase of evolution: bag → ribbon → tube → jointed tube → armoure
 | Roundworms | Spindle-shaped body | Human ascaris |
 | Segmented worms | Made of rings | Nereis, earthworm, leech |
 | Arthropods | Chitin cover, jointed legs | Crayfish, spider, insect |
+
 | | Crayfish | Spider | Insect |
 | --- | --- | --- | --- |
 | Body | Cephalothorax, abdomen | Cephalothorax, abdomen | Head, thorax, abdomen |

@@ -21,6 +21,7 @@ The words and sentences that ensure the unity of meaning of a text are **key uni
 2. Mark the key words and sentences.
 3. Make a plan.
 4. Retell in your own words according to the plan.
+
 - When a **descriptive text** is retold, the features of things and phenomena and the figurative devices are kept.
 
 ## Example
