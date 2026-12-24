@@ -43,7 +43,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | kimyo-10 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 |
 | kimyo-11 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 | 0/26 mavzu, test 0, karta 0, imtihon 0/0 |
 | kimyo-7 | 25/25 mavzu, test 0, karta 0, imtihon 0/0 | 25/25 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-8 | 0/28 mavzu, test 0, karta 0, imtihon 0/0 | 0/28 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-8 | 28/28 mavzu, test 0, karta 0, imtihon 0/0 | 28/28 mavzu, test 0, karta 0, imtihon 0/0 |
 | kimyo-9 | 0/27 mavzu, test 0, karta 0, imtihon 0/0 | 0/27 mavzu, test 0, karta 0, imtihon 0/0 |
 | matematika-6 | tayyor | tayyor |
 | ona-tili-10 | tayyor | tayyor |
