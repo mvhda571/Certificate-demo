@@ -39,8 +39,9 @@ try {
   for (const [, url] of migrations) {
     const migration = await readFile(fileURLToPath(url), 'utf8');
     const statements = migration
+      .replace(/^\s*--.*$/gm, '') // izohlar avval olib tashlanadi: izoh ichida ham ';' bo'lishi mumkin
       .split(';')
-      .map(statement => statement.replace(/^\s*--.*$/gm, '').trim())
+      .map(statement => statement.trim())
       .filter(Boolean);
     for (const statement of statements) {
       await sql.query(statement);
