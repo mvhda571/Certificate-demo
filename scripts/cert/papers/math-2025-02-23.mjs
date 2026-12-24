@@ -1,39 +1,9 @@
 // Matematika, 23.02.2025 sanali variant (egasi bergan rasmlardan). Chizmalar qaytadan chizilgan, yechimlar o'zimizniki.
-// Yopiq savolda javob harfi qo'lda yozilmaydi: `truth` hisoblanadi va unga teng yagona variant tanlanadi.
 import { integral, label, line, poly, svg } from '../kit.mjs';
+import { deg, close, m, mcq, nums, ab, RED, path, circle, dot, it, red, hatch, shade, arc, right, arrow, plot } from './kit.mjs';
 
 const { PI, abs, asin, cos, hypot, log, sin, sqrt, tan } = Math;
 const R = String.raw;
-const deg = (x) => (x * PI) / 180;
-const close = (a, b) => abs(a - b) < 1e-9 * Math.max(1, abs(b));
-const m = (s) => `$${s}$`;
-// options: [ko'rinishi, qiymati]
-function mcq(topic, text, options, truth, explanation, extra = {}) {
-  const hits = options.flatMap(([, v], i) => (close(v, truth) ? [i] : []));
-  if (hits.length !== 1) throw new Error(`yagona javob topilmadi: ${text}`);
-  return { topic, type: 'single', text, options: options.map(([s]) => s), answer: hits[0], explanation, chk: [[options[hits[0]][1], truth]], ...extra };
-}
-const nums = (...list) => list.map((v) => [m(String(v).replace('.', '{,}')), v]);
-const ab = (topic, text, a, b, explanation, chk, extra = {}) => ({ topic, type: 'open', text, parts: [a, b].map(([t, ans], i) => ({ label: 'ab'[i], text: t, answer: [ans].flat().map(String) })), explanation, chk, ...extra });
-
-// ---- Chizma yordamchilari ----
-const RED = 'style="stroke:#d22"';
-const path = (d, extra = '') => `<path d="${d}" fill="none" stroke="#111" stroke-width="1.8" ${extra}/>`;
-const circle = (x, y, r, color = '#111') => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${color}" stroke-width="1.8"/>`;
-const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#111"/>`;
-const it = (x, y, s) => `<text x="${x}" y="${y}" text-anchor="middle" font-style="italic">${s}</text>`;
-const red = (x, y, s) => `<text x="${x}" y="${y}" text-anchor="middle" font-style="italic" fill="#d22">${s}</text>`;
-const hatch = '<defs><pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse"><line x1="1" y1="0" x2="1" y2="5" stroke="#111" stroke-width="1"/></pattern></defs>';
-const shade = (d) => `<path d="${d}" fill="url(#h)" stroke="none"/>`;
-// Burchak yoyi: uchi P, tomonlari A va B ga qaragan
-function arc([px, py], [ax, ay], [bx, by], r) {
-  const p = (x, y) => { const k = r / hypot(x - px, y - py); return [px + (x - px) * k, py + (y - py) * k].map((v) => v.toFixed(1)); };
-  const cross = (ax - px) * (by - py) - (ay - py) * (bx - px);
-  return path(`M${p(ax, ay)} A${r} ${r} 0 0 ${cross > 0 ? 1 : 0} ${p(bx, by)}`, RED);
-}
-const right = (x, y, sx = 1, sy = -1) => path(`M${x + 10 * sx} ${y} V${y + 10 * sy} H${x}`);
-const arrow = (x, y, dir) => ({ up: `<path d="M${x - 4} ${y + 9} L${x} ${y} L${x + 4} ${y + 9}z" fill="#111"/>`, right: `<path d="M${x - 9} ${y - 4} L${x} ${y} L${x - 9} ${y + 4}z" fill="#111"/>` })[dir];
-const plot = (f, a, b, X, Y, n = 60) => Array.from({ length: n + 1 }, (_, i) => { const x = a + ((b - a) * i) / n; return `${X(x).toFixed(1)} ${Y(f(x)).toFixed(1)}`; });
 
 const pic = {
   24: svg(300, 220, `${poly([[50, 190], [250, 190], [150, 25]])}${circle(150, 133.7, 56.3)}${it(38, 203, 'A')}${it(262, 203, 'C')}${it(150, 17, 'B')}${it(150, 210, 'E')}${it(90, 100, 'F')}${it(211, 100, 'D')}`),

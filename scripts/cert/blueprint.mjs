@@ -7,10 +7,11 @@ import * as biologiya from './biologiya.mjs';
 import * as tarix from './tarix.mjs';
 import * as onaTili from './ona-tili.mjs';
 import { paper as math20250223 } from './papers/math-2025-02-23.mjs';
+import { paper as math20250223v2 } from './papers/math-2025-02-23-2.mjs';
 import { rng, Retry } from './kit.mjs';
 
 // Sanali variantlar: tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
-export const PAPERS = { matematika: [math20250223] };
+export const PAPERS = { matematika: [math20250223, math20250223v2] };
 
 // Bo'limlar: [oxirgi topshiriq raqami, nomi] ketma-ketligi.
 const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
