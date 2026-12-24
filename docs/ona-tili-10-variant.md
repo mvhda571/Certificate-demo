@@ -11,9 +11,9 @@ Har o'rin 13 variantga takrorsiz yetishi kerak: hozir har birida 3 tadan savol b
 - [x] 18–22: 10 ta original ilmiy-ommabop matn (120–180 so'z, xatboshilari raqamlangan) × 5 savol
 - [x] 23–27: 10 ta original hikoya parchasi × 5 savol
 - [x] 28–32: 10 ta mumtoz she'r parchasi × 5 savol
-- [ ] 33–35: yana 4–5 mavzu
-- [ ] 36–44: har biriga 10 tadan a/b savol
-- [ ] 45: 10 ta esse vaziyati (ikki qarash + «Siz qanday fikrdasiz?», talablar 1-variantdagidek)
+- [x] 33–35: yana 4–5 mavzu
+- [x] 36–44: har biriga 10 tadan a/b savol
+- [x] 45: 10 ta esse vaziyati (ikki qarash + «Siz qanday fikrdasiz?», talablar 1-variantdagidek)
 
 ## Qoidalar
 - Hammasi original. Haqiqiy imtihon variantlari va boshqa saytlardan ko'chirilmaydi. Zamonaviy (1929-yildan keyingi) asarlardan matn keltirilmaydi, faqat mazmuni haqida so'raladi.
