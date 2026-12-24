@@ -30,11 +30,14 @@ export function BiologyLabListPage() {
     return () => { alive = false }
   }, [])
 
-  // Mavzular sinflar bo'yicha guruhlanadi (katalogdagi tartib saqlanadi).
+  // Mavzular sinf va bo'lim bo'yicha guruhlanadi (katalogdagi tartib saqlanadi).
   const grades = useMemo(() => {
     const map = new Map()
-    for (const topic of catalog?.topics || []) map.set(topic.gradeLabel, [...(map.get(topic.gradeLabel) || []), topic])
-    return [...map.entries()]
+    for (const topic of catalog?.topics || []) {
+      const key = `${topic.gradeLabel}|${topic.group}`
+      map.set(key, [...(map.get(key) || []), topic])
+    }
+    return [...map.values()]
   }, [catalog])
 
   useEffect(() => {
@@ -54,8 +57,8 @@ export function BiologyLabListPage() {
     {loadError ? <p className="hero-panel text-sm text-rose-600">{loadError === 'subscription_required' ? t('biolab.locked') : t('biolab.loadError')}</p>
       : !catalog ? <p className="text-sm font-bold text-slate-500">{t('biolab.loading')}</p>
       : <div ref={grid} className="space-y-7">
-        {grades.map(([grade, list], index) => <section key={grade} aria-labelledby={`biolab-grade-${index}`}>
-          <h2 id={`biolab-grade-${index}`} className="text-lg font-bold">{grade} <span className="text-sm font-semibold text-slate-500">· {list[0].group}</span></h2>
+        {grades.map((list, index) => <section key={`${list[0].gradeLabel}|${list[0].group}`} aria-labelledby={`biolab-grade-${index}`}>
+          <h2 id={`biolab-grade-${index}`} className="text-lg font-bold">{list[0].gradeLabel} <span className="text-sm font-semibold text-slate-500">· {list[0].group}</span></h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {list.map((topic) => <Link data-topic key={topic.id} to={`${BIOLAB_PATH}/${topic.id}`} className={card}>
               <div className="flex items-start justify-between gap-3">

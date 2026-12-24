@@ -9,6 +9,7 @@ import { handlePaymentsRequest } from './server/platform/payments.mjs'
 import { handlePremiumRequest } from './server/platform/premium.mjs'
 import { handleLabRequest } from './server/platform/lab.mjs'
 import { handleBioLabRequest } from './server/platform/biolab.mjs'
+import { handleFizLabRequest } from './server/platform/fizlab.mjs'
 import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
 import { SAME_AS } from './src/config/social.js'
 
@@ -42,6 +43,8 @@ const apiRoutes = {
   '/api/lab/attempts': { handle: handleLabRequest, methods: ['GET', 'POST'] },
   '/api/biolab/catalog': { handle: handleBioLabRequest, methods: ['GET'] },
   '/api/biolab/attempts': { handle: handleBioLabRequest, methods: ['GET', 'POST'] },
+  '/api/fizlab/catalog': { handle: handleFizLabRequest, methods: ['GET'] },
+  '/api/fizlab/attempts': { handle: handleFizLabRequest, methods: ['GET', 'POST'] },
   '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/curriculum': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/exam': { handle: handleContentRequest, methods: ['GET'] },

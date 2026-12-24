@@ -1,116 +1,17 @@
 // Biologiya 3D laboratoriyasi: sahna, qismlar, qatlamlar, yorliqlar, topshiriqlar va mikroskop.
 // Sahifa (BiologyLabPage.jsx) bu modulni bo'sh <div> ichiga o'rnatadi; DOM'ni shu modul o'zi boshqaradi.
+// Yangi mavzular: animals.js (hayvonlar), human.js (odam to'qimalari), micro.js (o'simlik, hujayra); umumiy asboblar kit.js.
 // Haqiqiy a'zolar modeli: BodyParts3D (CC BY-SA 2.1 JP), public/biolab/models/*.json.
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 
-const V = (x, y, z) => new THREE.Vector3(x, y, z);
-const UP = V(0, 1, 0);
-let seed = 7;
-const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
-const rr = (a, b) => a + (b - a) * rnd();
-const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-
-/* ---------- materials and geometry helpers ---------- */
-function hash2(x, y) { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); }
-function vnoise(x, y, px) {
-  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, w = a => ((a % px) + px) % px;
-  const a = hash2(w(xi), yi), b = hash2(w(xi + 1), yi), c = hash2(w(xi), yi + 1), d = hash2(w(xi + 1), yi + 1);
-  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
-  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
-}
-function fbm(x, y, px, oct = 5) { let s = 0, a = 0.5, f = 1; for (let i = 0; i < oct; i++) { s += a * vnoise(x * f, y * f, px * f); a *= 0.5; f *= 2; } return s; }
-const texCache = {};
-function tex(kind) {
-  if (texCache[kind]) return texCache[kind];
-  const W = 256, cv = document.createElement('canvas'); cv.width = cv.height = W;
-  const ctx = cv.getContext('2d'), img = ctx.createImageData(W, W), d = img.data;
-  for (let y = 0; y < W; y++) for (let x = 0; x < W; x++) {
-    const u = x / W, v = y / W;
-    let g;
-    if (kind === 'fiber') g = 0.55 * fbm(u * 24 + v * 5, v * 3, 24, 4) + 0.45 * fbm(u * 10, v * 10, 10, 5);
-    else if (kind === 'bone') { g = 0.6 + 0.4 * fbm(u * 12, v * 12, 12, 5); const pit = fbm(u * 48, v * 48, 48, 2); if (pit > 0.66) g -= (pit - 0.66) * 2.2; }
-    else if (kind === 'blotch') g = fbm(u * 6, v * 6, 6, 4);
-    else g = fbm(u * 14, v * 14, 14, 5);
-    const c = Math.max(0, Math.min(255, g * 255)), i = (y * W + x) * 4;
-    d[i] = d[i + 1] = d[i + 2] = c; d[i + 3] = 255;
-  }
-  ctx.putImageData(img, 0, 0);
-  const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.NoColorSpace;
-  return (texCache[kind] = t);
-}
-function applyRim(mat) {
-  const k = mat.userData.rim; if (!k) return mat;
-  mat.onBeforeCompile = sh => {
-    sh.fragmentShader = sh.fragmentShader.replace('#include <dithering_fragment>', `#include <dithering_fragment>
-      float frr = pow(1.0 - abs(dot(normalize(normal), normalize(vViewPosition))), 2.4);
-      gl_FragColor.rgb += frr * ${k.toFixed(2)} * 0.45 * diffuseColor.rgb;
-      gl_FragColor.a = clamp(gl_FragColor.a + frr * ${k.toFixed(2)}, 0.0, 1.0);`);
-  };
-  mat.customProgramCacheKey = () => 'rim' + k;
-  return mat;
-}
-function M(color, o = {}) {
-  const transparent = o.op != null;
-  const m = new THREE.MeshPhysicalMaterial({
-    color, roughness: o.r ?? 0.5, metalness: o.m ?? 0,
-    clearcoat: o.cc ?? 0, clearcoatRoughness: o.ccr ?? 0.3,
-    sheen: o.sh ?? 0, sheenColor: new THREE.Color(o.shc ?? 0xffffff), sheenRoughness: 0.6,
-    transparent, opacity: o.op ?? 1, depthWrite: !transparent || o.op > 0.6,
-    side: o.ds ? THREE.DoubleSide : THREE.FrontSide,
-    emissive: new THREE.Color(o.e ?? 0x000000), emissiveIntensity: o.ei ?? 1,
-  });
-  if (o.bump) { m.bumpMap = tex(o.bump); m.bumpScale = o.bs ?? 1.5; }
-  if (o.rmap) m.roughnessMap = tex(o.rmap);
-  if (o.rim) { m.userData.rim = o.rim; applyRim(m); }
-  return m;
-}
-function shadowDisc(r, y) {
-  const cv = document.createElement('canvas'); cv.width = cv.height = 128;
-  const ctx = cv.getContext('2d'), g = ctx.createRadialGradient(64, 64, 4, 64, 64, 64);
-  g.addColorStop(0, 'rgba(0,0,0,.55)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-  ctx.fillStyle = g; ctx.fillRect(0, 0, 128, 128);
-  const m = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false });
-  const o = new THREE.Mesh(new THREE.PlaneGeometry(r * 2, r * 2), m); o.rotation.x = -Math.PI / 2; o.position.y = y; o.raycast = () => {};
-  return o;
-}
-function noise3(x, y, z) {
-  return Math.sin(x * 1.7 + Math.sin(y * 2.3)) * Math.sin(y * 1.9 + Math.sin(z * 2.1)) * Math.sin(z * 1.3 + Math.sin(x * 2.7))
-    + 0.5 * Math.sin(x * 3.1 + y * 2.2) * Math.sin(z * 2.9 - y * 1.4);
-}
-function organic(g, amp, freq, sd = 0) {
-  const p = g.attributes.position, v = new THREE.Vector3();
-  for (let i = 0; i < p.count; i++) {
-    v.fromBufferAttribute(p, i);
-    const l = v.length() || 1;
-    const d = amp * noise3(v.x * freq + sd, v.y * freq + sd * 1.3, v.z * freq - sd);
-    v.multiplyScalar((l + d) / l);
-    p.setXYZ(i, v.x, v.y, v.z);
-  }
-  g.computeVertexNormals();
-  return g;
-}
-const blob = (r, seg, amp, freq, sd) => organic(new THREE.SphereGeometry(r, seg, Math.round(seg * 0.75)), amp, freq, sd);
-const tubeG = (pts, r, seg = 64, rs = 12) => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), seg, r, rs, false);
-function mesh(g, m, pos, rot, scl) {
-  const o = new THREE.Mesh(g, m);
-  if (pos) o.position.copy(pos);
-  if (rot) o.rotation.set(rot[0], rot[1], rot[2]);
-  if (scl != null) typeof scl === 'number' ? o.scale.setScalar(scl) : o.scale.set(scl[0], scl[1], scl[2]);
-  return o;
-}
-const CYL = new THREE.CylinderGeometry(1, 1, 1, 14);
-function between(o, a, b) {
-  const d = b.clone().sub(a), len = d.length() || 1e-4;
-  o.position.copy(a).addScaledVector(d, 0.5);
-  o.quaternion.setFromUnitVectors(UP, d.normalize());
-  o.scale.y = len;
-  return o;
-}
-function rod(a, b, r, m) { const o = new THREE.Mesh(CYL, m); o.scale.set(r, 1, r); return between(o, a, b); }
-
+import { V, rnd, rr, setSeed, esc, applyRim, M, shadowDisc, organic, blob, tubeG, mesh, between, rod, CYL, cavity, T } from './kit.js';
+import animals from './animals.js';
+import micro from './micro.js';
+import human from './human.js';
+import extra from './extra.js';
 
 const starStr = n => '★'.repeat(n) + '☆'.repeat(3 - n);
 const TEMPLATE = `<section id="lab" class="lab">
@@ -151,6 +52,7 @@ const TEMPLATE = `<section id="lab" class="lab">
       <div class="card"><h3>Qismlar</h3><div class="parts" id="parts"></div></div>
       <div class="card layer" id="layerCard"><h3>Qatlamlar</h3><div class="now" id="layerNow"></div><input type="range" id="layer" min="0" max="1" value="0" aria-label="Qatlamlarni ochish"><div class="ln"><span>Butun</span><span>Ichki tuzilish</span></div></div>
       <div class="card" id="actCard"><h3>Tajriba</h3><div class="acts" id="acts"></div></div>
+      <div class="card" id="realCard"><h3>Haqiqiy hayotda qanday bo'ladi</h3><ul id="real" class="real"></ul></div>
       <div class="card"><h3>Qanday ishlatiladi</h3><p style="margin:0;font-size:14px;color:var(--mute)">Bir barmoq bilan aylantiring, ikki barmoq bilan kattalashtiring yoki suring. Qismni bossangiz, uning vazifasi chiqadi.</p><p id="credit" style="margin:8px 0 0;font-size:12px;color:var(--mute)" hidden></p></div>
     </aside>
   </div>
@@ -180,7 +82,7 @@ function initGL() {
   }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.0;
+  renderer.toneMappingExposure = 0.82;
   renderer.localClippingEnabled = true;
   renderer.setClearColor(0x000000, 0);
   renderer.domElement.className = 'gl';
@@ -188,9 +90,9 @@ function initGL() {
   scene = new THREE.Scene();
   const pm = new THREE.PMREMGenerator(renderer);
   env = pm.fromScene(new RoomEnvironment(), 0.04).texture;
-  scene.environment = env;
-  scene.add(new THREE.HemisphereLight(0xcfe3ff, 0x2a1c12, 0.55));
-  const key = new THREE.DirectionalLight(0xffffff, 1.7); key.position.set(5, 8, 7); scene.add(key);
+  scene.environment = env; scene.environmentIntensity = 0.5;
+  scene.add(new THREE.HemisphereLight(0xe6eefc, 0x3a2a20, 0.7));
+  const key = new THREE.DirectionalLight(0xfff6ea, 2.1); key.position.set(5, 8, 7); scene.add(key);
   const rim = new THREE.DirectionalLight(0x8fd3ff, 0.9); rim.position.set(-6, 3, -7); scene.add(rim);
   camera = new THREE.PerspectiveCamera(40, 1, 0.05, 200);
   controls = new OrbitControls(camera, renderer.domElement);
@@ -216,7 +118,7 @@ function resize() {
 let L = null; // current lab
 const labelsEl = $('labels');
 
-function makeCtx() {
+function makeCtx(meta) {
   const root = new THREE.Group();
   const parts = new Map();
   const ctx = {
@@ -236,8 +138,13 @@ function makeCtx() {
       });
       return obj;
     },
+    // Yangi mavzularda nom va izoh katalogdan (biologiyaLab.json) olinadi; opt — qism sozlamalari.
+    opt(id, o) { const p = parts.get(id); p.shell = !!o.shell; if (o.virtual) { p.virtual = true; p.anchor = o.anchor; p.mr = o.mr; } },
+    part2(id, o) { this.opt(id, o); },
+    anat, anatGeo, BP3D,
     wobble(obj, amp = 0.05) { ctx.wob.push({ obj, base: obj.position.clone(), ph: rnd() * 6.28, amp }); },
   };
+  for (const p of meta.parts) if (p.info) ctx.part(p.id, p.name, p.info);
   return ctx;
 }
 function disposeLab() {
@@ -259,13 +166,16 @@ async function openLab(id) {
   $('lgrade').textContent = meta.gradeLabel + ' · ' + meta.group;
   if (!initGL()) return;
   disposeLab();
-  seed = 7;
+  setSeed(7);
   const ctx = makeCtx(meta);
   $('loading').hidden = false; $('loading').textContent = '3D model yuklanmoqda…';
   try { await BUILD[id](ctx); } catch (e) { $('loading').textContent = "Model yuklanmadi: " + (e.message || e); return; }
   if (tok !== openToken || destroyed) return;
   const builderCheck = (ctx.tasks || []).find(x => x.t === 'check');
   ctx.tasks = (meta.tasks || []).map(t => (t.t === 'check' ? { ...t, fn: builderCheck ? builderCheck.fn : () => false } : t));
+  if (ctx.after) ctx.after();
+  ctx.relabel = () => renderActs();
+  if (ctx.real) ctx.actions.push({ label: "Haqiqiy rangda ko'rish", label2: "O'quv rangiga qaytish", toggle: true, on: false, fn: a => realColors(ctx, !a.on) });
   scene.add(ctx.root);
   const cp = ctx.clip || [0, 0, -1, 0.05];
   clipPlane.normal.set(cp[0], cp[1], cp[2]); clipPlane.constant = cp[3];
@@ -304,12 +214,30 @@ async function openLab(id) {
   $('layer').max = ctx.layers.length; $('layer').value = 0;
   setLayer(0);
   $('actCard').hidden = !ctx.actions.length;
-  $('acts').innerHTML = ctx.actions.map((a, i) => `<button class="btn${a.on ? ' on' : ''}" data-i="${i}">${esc(a.label)}</button>`).join('');
+  renderActs();
+  $('realCard').hidden = !(meta.real || []).length;
+  $('real').innerHTML = (meta.real || []).map(x => `<li>${esc(x)}</li>`).join('');
   $('info').hidden = true; $('task').hidden = true; $('scope').hidden = true;
   $('taskBtn').textContent = 'Topshiriq';
   $('loading').hidden = true;
   $('credit').textContent = ctx.credit || ''; $('credit').hidden = !ctx.credit;
   resize();
+}
+function renderActs() {
+  if (!L) return;
+  $('acts').innerHTML = L.actions.map((a, i) => `<button class="btn${a.on ? ' on' : ''}" data-i="${i}">${esc(a.on && a.label2 ? a.label2 : a.label)}</button>`).join('');
+}
+// «Haqiqiy rang»: atlaslardagi shartli ranglar (ko'k vena, rangli organoid) o'rniga tirik to'qimadagi rang.
+const VENOUS = { [0x3b4f9f]: 0x521820, [0x3a4fa3]: 0x521820, [0x5a4fa8]: 0x5a1c26 };
+function realColors(c, on) {
+  for (const p of c.parts.values()) for (const m of p.mats.values()) {
+    const u = m.userData; u.col0 ??= m.color.getHex(); u.op0 ??= m.opacity;
+    const t = c.real[p.id], to = t && typeof t === 'object' ? t.c : t;
+    m.color.setHex(on ? to ?? VENOUS[u.col0] ?? u.col0 : u.col0);
+    m.opacity = on && t && t.op != null && m.transparent ? t.op : u.op0;
+    if (on && to != null) { u.em1 ??= u.em0.clone(); u.em0.setHex(0); } else if (u.em1) u.em0.copy(u.em1);
+    m.emissive.copy(u.em0);
+  }
 }
 function resetView() {
   const cv = L.cam;
@@ -578,7 +506,7 @@ function checkFind(id, t) {
 /* =====================================================================
    BUILDERS
    ===================================================================== */
-const BUILD = {};
+const BUILD = { ...animals, ...micro, ...human, ...extra };
 
 function mitoObj(r = 0.22, len = 0.62) {
   const g = new THREE.Group();
@@ -702,6 +630,7 @@ BUILD.osimlik = c => {
     if (vq > 1.05 && p.distanceTo(N) > 1.3) free.push(p);
   }
   ribosomes(c, free.concat(ribER));
+  c.real = { devor: 0xe8ecdc, membrana: 0xe9ece4, vakuola: 0xf1f4f2, yadro: 0xd9d8cc, yadrocha: 0xb9b6a8, xromatin: 0xd0cdc0, mito: 0xcfcabc, er: { c: 0xd8d5ca, op: 0.25 }, golji: 0xd4d0c4, ribosoma: 0xb5b0a2, xloroplast: 0x4f9a35 };
   c.layers = [{ name: 'Hujayra devori', parts: ['devor'], mode: 'hide' }, { name: 'Membrana', parts: ['membrana'], mode: 'hide' }, { name: 'Yadro qobig‘i', parts: ['yadro'], mode: 'hide' }];
   c.tasks = [
     { t: 'find', part: 'xloroplast', q: 'Fotosintez qiladigan organoidni toping.' },
@@ -766,6 +695,7 @@ BUILD.hayvon = c => {
     if (p.length() < 3.7 && p.distanceTo(N) > 1.45) free.push(p);
   }
   ribosomes(c, free.concat(ribER));
+  c.real = { membrana: 0xe9e8e2, yadro: 0xd9d8cc, yadrocha: 0xb9b6a8, xromatin: 0xd0cdc0, mito: 0xcfcabc, er: { c: 0xd8d5ca, op: 0.25 }, silliq: { c: 0xd8d5ca, op: 0.3 }, golji: 0xd4d0c4, lizosoma: 0xc9c4b6, sentriola: 0xc4c0b4, ribosoma: 0xb5b0a2 };
   c.layers = [{ name: 'Membrana', parts: ['membrana'], mode: 'hide' }, { name: 'Yadro qobig‘i', parts: ['yadro'], mode: 'hide' }];
   c.tasks = [
     { t: 'find', part: 'mito', q: 'Hujayraga energiya beradigan organoidni toping.' },
@@ -790,12 +720,24 @@ function anatGeo(d, o) {
   let ind = idx;
   if (o.clip) {
     const r2 = (o.clip * o.s) ** 2, keep = [];
-    for (let t = 0; t < idx.length; t += 3) { const a = idx[t] * 3; if (pos[a] ** 2 + pos[a + 1] ** 2 + pos[a + 2] ** 2 < r2) keep.push(idx[t], idx[t + 1], idx[t + 2]); }
+    for (let t = 0; t < idx.length; t += 3) { const a = idx[t] * 3; if (pos[a] ** 2 + pos[a + 1] ** 2 + pos[a + 2] ** 2 < r2 * 3) keep.push(idx[t], idx[t + 1], idx[t + 2]); }
     ind = n < 65536 ? new Uint16Array(keep) : new Uint32Array(keep);
   }
   const g = new THREE.BufferGeometry();
   g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setIndex(new THREE.BufferAttribute(ind, 1)); g.computeVertexNormals();
-  return g;
+  return cavity(g);
+}
+// Yurak yuzasidagi yog': toj tomirlariga yaqin nuqtalar (aF.x = 0..1).
+function nearFat(g, list, R) {
+  const H = new Map(), key = (x, y, z) => Math.floor(x / R) + ',' + Math.floor(y / R) + ',' + Math.floor(z / R);
+  for (const q of list) { const a = q.attributes.position.array; for (let i = 0; i < a.length; i += 9) { const k = key(a[i], a[i + 1], a[i + 2]); (H.get(k) || H.set(k, []).get(k)).push(a[i], a[i + 1], a[i + 2]); } }
+  const p = g.attributes.position.array, f = new Float32Array(p.length);
+  for (let i = 0; i < p.length; i += 3) {
+    let b = R * R; const X = Math.floor(p[i] / R), Y = Math.floor(p[i + 1] / R), Z = Math.floor(p[i + 2] / R);
+    for (let x = X - 1; x <= X + 1; x++) for (let y = Y - 1; y <= Y + 1; y++) for (let z = Z - 1; z <= Z + 1; z++) { const l = H.get(x + ',' + y + ',' + z); if (l) for (let k = 0; k < l.length; k += 3) b = Math.min(b, (l[k] - p[i]) ** 2 + (l[k + 1] - p[i + 1]) ** 2 + (l[k + 2] - p[i + 2]) ** 2); }
+    f[i] = 1 - Math.sqrt(b) / R;
+  }
+  g.setAttribute('aF', new THREE.BufferAttribute(f, 3));
 }
 const BP3D = "3D modellar: BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 Japan litsenziyasi. Haqiqiy odam MRI tasvirlari asosida yasalgan; veb uchun soddalashtirildi.";
 
@@ -818,19 +760,22 @@ BUILD.yurak = async c => {
   c.part('sorgich', "So'rg'ichsimon mushaklar", "So'rg'ichsimon mushaklar — qorinchalar ichidagi mushak bo'rtiqlari. Paylar orqali tavaqali klapanlarni ushlab, ular bo'lmachaga ag'darilib ketishiga yo'l qo'ymaydi.");
   const d = await anat('yurak');
   const O = { s: S, c: [21.4, -121.9, 1237.0] }, OC = { s: S, c: O.c, clip: 74 };
-  const muscle = M(0x7a1414, { r: 0.52, cc: 0.75, ccr: 0.18, sh: 0.2, shc: 0xff9a9a, e: 0x140101, ei: 0.4 });
-  const art = M(0xb72b2b, { r: 0.42, cc: 0.75, ccr: 0.2, sh: 0.3, e: 0x300000, ei: 0.3 });
-  const vein = M(0x3b4f9f, { r: 0.42, cc: 0.7, ccr: 0.2, sh: 0.3, e: 0x0b1440, ei: 0.3 });
+  const cut = { clipR: 74 * S }, os = { ds: true, r: 0.32, cc: 0.8, ccr: 0.22 };
+  const muscle = T(0x7c211b, { v: 0.3, f: 1.6, bf: 5, b: 0.03, fat: 0xd9b25e, cav: 0.6 }, { r: 0.34, cc: 0.85, ccr: 0.2 });
+  const art = T(0xb0473a, { v: 0.18, f: 2, ...cut }, os), vein = T(0x3b4f9f, { v: 0.2, f: 2, ...cut }, os);
   const vg = new THREE.Group(); c.root.add(vg);
-  c.add('miokard', new THREE.Mesh(anatGeo(d.miokard, O), muscle), vg);
-  c.add('sorgich', new THREE.Mesh(anatGeo(d.sorgich, O), M(0xb83a3a, { r: 0.5, cc: 0.5 })), vg);
-  c.add('toj', new THREE.Mesh(anatGeo(d.toj, O), M(0xd03232, { r: 0.35, cc: 0.8, e: 0x400000, ei: 0.3 })), vg);
-  c.add('yvena', new THREE.Mesh(anatGeo(d.yvena, O), M(0x5a4fa8, { r: 0.4, cc: 0.7 })), vg);
-  c.add('klapan', new THREE.Mesh(anatGeo(d.klapan, O), M(0xf1e3cf, { r: 0.5, sh: 0.6 })));
+  const toj = anatGeo(d.toj, O), mio = anatGeo(d.miokard, O), yv = anatGeo(d.yvena, O);
+  nearFat(mio, [toj, yv], 0.17);
+  c.add('miokard', new THREE.Mesh(mio, muscle), vg);
+  c.add('sorgich', new THREE.Mesh(anatGeo(d.sorgich, O), T(0xa03a32, { v: 0.25, f: 3 })), vg);
+  c.add('toj', new THREE.Mesh(toj, T(0xa8231f, { v: 0.15 }, { r: 0.28, cc: 0.9 })), vg);
+  c.add('yvena', new THREE.Mesh(yv, T(0x5a4fa8, { v: 0.15 }, { r: 0.28, cc: 0.9 })), vg);
+  c.add('klapan', new THREE.Mesh(anatGeo(d.klapan, O), T(0xe9d8c0, { v: 0.15 })));
   c.add('aorta', new THREE.Mesh(anatGeo(d.aorta, OC), art));
   c.add('opka_a', new THREE.Mesh(anatGeo(d.opka_a, OC), vein));
-  c.add('opka_v', new THREE.Mesh(anatGeo(d.opka_v, OC), M(0xc9433f, { r: 0.42, cc: 0.7, ccr: 0.2 })));
+  c.add('opka_v', new THREE.Mesh(anatGeo(d.opka_v, OC), T(0xb5423a, { v: 0.18, f: 2, ...cut }, os)));
   c.add('kovak', new THREE.Mesh(anatGeo(d.kovak, OC), vein));
+  c.real = { aorta: 0xd9b9a0, toj: 0xa8453a, opka_v: 0x9c4a44 };
   const chambers = ['ong_b', 'chap_b', 'ong_q', 'chap_q'];
   c.region = (id, p) => {
     if (id !== 'miokard' || !c.parts.get('miokard').cut) return null;
@@ -878,7 +823,7 @@ BUILD.skelet = async c => {
   };
   for (const k in info) c.part(k, info[k][0], info[k][1]);
   const d = await anat('skelet');
-  const bm = M(0xe6dcc6, { r: 0.62, cc: 0.15, ccr: 0.4, sh: 0.35, shc: 0xfff4dc });
+  const bm = T(0xd8c9a6, { v: 0.22, f: 5, spot: 0.25, sc: 0x8f7a52, s0: 0.55, s1: 0.75, bf: 40, b: 0.01, cav: 0.75 }, { r: 0.55, cc: 0.2, ccr: 0.45 });
   const O = { s: 0.0054, c: [0, -115, 790] };
   for (const k in info) c.add(k, new THREE.Mesh(anatGeo(d[k], O), bm));
   c.root.add(shadowDisc(1.5, (-4 - 790) * 0.0054 - 0.01));
@@ -902,23 +847,25 @@ function organTopic(spec) {
     for (const p of spec.parts) {
       let parent;
       if (p.g) { if (!groups[p.g]) { groups[p.g] = new THREE.Group(); c.root.add(groups[p.g]); } parent = groups[p.g]; }
-      const mat = M(p.col, Object.assign({ r: 0.55, cc: 0.55, ccr: 0.28, sh: 0.3 }, p.m || {}));
+      const mat = T(p.col, Object.assign({ v: 0.28, f: 2.5, bf: 10, b: 0.022, cav: 0.65 }, spec.t, p.t), Object.assign({ r: 0.36, cc: 0.7, ccr: 0.25 }, p.m || {}));
       c.add(p.id, new THREE.Mesh(anatGeo(d[p.id], { s: spec.s, c: spec.c, clip: p.clip }), mat), parent);
     }
     c.layers = spec.layers || []; c.tasks = spec.tasks; c.credit = BP3D; c.clip = spec.clip;
+    if (spec.real) c.real = spec.real;
     if (spec.extra) spec.extra(c, groups);
   };
 }
+const BRAIN = { vein: 0.6, vf: 1.1, vc: 0x8a1f24, cav: 1.0, f: 3 };
 BUILD.miya = organTopic({
   file: 'miya', s: 0.028, c: [0, -90, 1556], cam: { pos: [5.2, 1.7, 6.6], target: [0, 0, 0], min: 2.5, max: 20 },
   clip: [-1, 0, 0, 0.0],
   parts: [
-    { id: 'peshona', col: 0xd8958a, m: { r: 0.6, cc: 0.6, ccr: 0.3, sh: 0.15 }, name: "Peshona bo'lagi", info: "Peshona bo'lagi — fikrlash, reja tuzish, qaror qabul qilish va ixtiyoriy harakatlarni boshqaradi. Oldingi markaziy pushtada harakat markazi joylashgan." },
-    { id: 'tepa', col: 0xd09aa0, m: { r: 0.6, cc: 0.6, ccr: 0.3, sh: 0.15 }, name: "Tepa bo'lagi", info: "Tepa bo'lagi — teri sezgilari (tegish, og'riq, harorat) shu yerda qabul qilinadi; fazoda mo'ljal olishga yordam beradi." },
-    { id: 'chakka', col: 0xd49c84, m: { r: 0.6, cc: 0.6, ccr: 0.3, sh: 0.15 }, name: "Chakka bo'lagi", info: "Chakka bo'lagi — eshitish markazi joylashgan; nutqni tushunish va xotirada qatnashadi." },
-    { id: 'ensa', col: 0xcc9298, m: { r: 0.6, cc: 0.6, ccr: 0.3, sh: 0.15 }, name: "Ensa bo'lagi", info: "Ensa bo'lagi — ko'rish markazi. Ko'zdan kelgan signallar shu yerda tasvirga aylanadi." },
+    { id: 'peshona', col: 0xc9877a, t: BRAIN, name: "Peshona bo'lagi", info: "Peshona bo'lagi — fikrlash, reja tuzish, qaror qabul qilish va ixtiyoriy harakatlarni boshqaradi. Oldingi markaziy pushtada harakat markazi joylashgan." },
+    { id: 'tepa', col: 0xc58a86, t: BRAIN, name: "Tepa bo'lagi", info: "Tepa bo'lagi — teri sezgilari (tegish, og'riq, harorat) shu yerda qabul qilinadi; fazoda mo'ljal olishga yordam beradi." },
+    { id: 'chakka', col: 0xc98d74, t: BRAIN, name: "Chakka bo'lagi", info: "Chakka bo'lagi — eshitish markazi joylashgan; nutqni tushunish va xotirada qatnashadi." },
+    { id: 'ensa', col: 0xbd8482, t: BRAIN, name: "Ensa bo'lagi", info: "Ensa bo'lagi — ko'rish markazi. Ko'zdan kelgan signallar shu yerda tasvirga aylanadi." },
     { id: 'oqmodda', col: 0xf1e9df, name: 'Oq modda', info: "Oq modda — nerv tolalaridan iborat. Kulrang po'stloq ostida joylashib, miya qismlari orasida signallarni o'tkazadi." },
-    { id: 'miyacha', col: 0xc98a80, m: { r: 0.6, cc: 0.6, ccr: 0.3, sh: 0.15 }, name: 'Miyacha', info: "Miyacha — harakatlar muvofiqligi va muvozanatni saqlaydi. Masalan, velosiped haydash yoki yozishdagi aniq harakatlarni boshqaradi." },
+    { id: 'miyacha', col: 0xc98a80, t: BRAIN, name: 'Miyacha', info: "Miyacha — harakatlar muvofiqligi va muvozanatni saqlaydi. Masalan, velosiped haydash yoki yozishdagi aniq harakatlarni boshqaradi." },
     { id: 'korik', col: 0xe3b5a6, name: "Varoliy ko'prigi", info: "Varoliy ko'prigi — bosh miya, orqa miya va miyacha orasida signallarni o'tkazadi; nafasni boshqarishda qatnashadi." },
     { id: 'uzunchoq', col: 0xe8bfae, name: 'Uzunchoq miya', info: "Uzunchoq miya — hayot uchun muhim markazlar shu yerda: nafas olish, yurak urishi, yutish, yo'tal va aksirish reflekslari." },
     { id: 'orta', col: 0xdcab9c, name: "O'rta miya", info: "O'rta miya — yorug'lik yoki tovush tomonga burilish kabi mo'ljal reflekslari va muskul tonusini boshqaradi." },
@@ -941,15 +888,16 @@ BUILD.miya = organTopic({
     { t: 'mcq', q: 'Eshitish markazi qaysi bo‘lakda joylashgan?', a: ['Ensa', 'Chakka', 'Peshona'], c: 1 },
   ],
 });
+const LUNG = { v: 0.25, vein: 0.55, vf: 1.6, vc: 0x5d2a35, spot: 0.35, sc: 0x5a4a52, s0: 0.6, s1: 0.75, bf: 16, b: 0.03 }, GUT = { vein: 0.6, vf: 2.2, vc: 0x9a2a2a, cav: 0.9 };
 BUILD.nafas = organTopic({
   file: 'nafas', s: 0.018, c: [0, -110, 1215], cam: { pos: [0, 0.5, 13], target: [0, 0, 0], min: 3, max: 24 },
   parts: [
-    { id: 'hiqildoq', col: 0xe8d8c2, m: { r: 0.45, sh: 0.5 }, name: 'Hiqildoq', info: "Hiqildoq — havo yo'li va ovoz hosil qiluvchi a'zo. Bu yerda qalqonsimon tog'ay ko'rinadi, ichida ovoz paychalari bor." },
-    { id: 'traxeya', col: 0xeedcc6, m: { r: 0.45, sh: 0.5 }, name: 'Traxeya (kekirdak)', info: "Traxeya — uzunligi 10–12 sm bo'lgan nay. Yarim halqa tog'aylar uni doim ochiq tutadi. Pastda ikkita bosh bronxga bo'linadi." },
-    { id: 'bronx', g: 'lung', col: 0xf1e2cf, m: { r: 0.45, sh: 0.5 }, name: 'Bronxlar daraxti', info: "Bronxlar — traxeyadan o'pkaga kiruvchi naylar. O'pka ichida daraxtdek shoxlanib, eng mayda bronxiolalargacha bo'linadi." },
-    { id: 'ong_opka', g: 'lung', col: 0xd98e8a, m: { r: 0.75, cc: 0.35, sh: 0.6, shc: 0xffd6d6 }, name: "O'ng o'pka", info: "O'ng o'pka — uch bo'lakdan iborat (yuqori, o'rta, pastki). Mayda pufakchalar (alveolalar)da qonga kislorod o'tadi, karbonat angidrid chiqariladi." },
-    { id: 'chap_opka', g: 'lung', col: 0xd48a86, m: { r: 0.75, cc: 0.35, sh: 0.6, shc: 0xffd6d6 }, name: "Chap o'pka", info: "Chap o'pka — ikki bo'lakdan iborat, chunki uning yonida yurak joylashgan va joy kamroq." },
-    { id: 'diafragma', g: 'dia', col: 0xa33434, m: { r: 0.55, cc: 0.6, sh: 0.3, ds: true }, name: 'Diafragma', info: "Diafragma — ko'krak va qorin bo'shlig'ini ajratuvchi gumbazsimon muskul. Qisqarganda pastga tushadi va havo o'pkaga so'riladi; bo'shashganda havo chiqadi." },
+    { id: 'hiqildoq', col: 0xe8d8c2, m: { r: 0.4 }, name: 'Hiqildoq', info: "Hiqildoq — havo yo'li va ovoz hosil qiluvchi a'zo. Bu yerda qalqonsimon tog'ay ko'rinadi, ichida ovoz paychalari bor." },
+    { id: 'traxeya', col: 0xeedcc6, m: { r: 0.4 }, name: 'Traxeya (kekirdak)', info: "Traxeya — uzunligi 10–12 sm bo'lgan nay. Yarim halqa tog'aylar uni doim ochiq tutadi. Pastda ikkita bosh bronxga bo'linadi." },
+    { id: 'bronx', g: 'lung', col: 0xf1e2cf, m: { r: 0.4 }, name: 'Bronxlar daraxti', info: "Bronxlar — traxeyadan o'pkaga kiruvchi naylar. O'pka ichida daraxtdek shoxlanib, eng mayda bronxiolalargacha bo'linadi." },
+    { id: 'ong_opka', g: 'lung', col: 0xc97a76, m: { r: 0.5, cc: 0.5 }, t: LUNG, name: "O'ng o'pka", info: "O'ng o'pka — uch bo'lakdan iborat (yuqori, o'rta, pastki). Mayda pufakchalar (alveolalar)da qonga kislorod o'tadi, karbonat angidrid chiqariladi." },
+    { id: 'chap_opka', g: 'lung', col: 0xc47672, m: { r: 0.5, cc: 0.5 }, t: LUNG, name: "Chap o'pka", info: "Chap o'pka — ikki bo'lakdan iborat, chunki uning yonida yurak joylashgan va joy kamroq." },
+    { id: 'diafragma', g: 'dia', col: 0x8f2f2a, m: { ds: true }, t: { v: 0.35 }, name: 'Diafragma', info: "Diafragma — ko'krak va qorin bo'shlig'ini ajratuvchi gumbazsimon muskul. Qisqarganda pastga tushadi va havo o'pkaga so'riladi; bo'shashganda havo chiqadi." },
   ],
   layers: [{ name: "O'pkalar", parts: ['ong_opka', 'chap_opka'], mode: 'hide' }],
   extra: (c, g) => {
@@ -974,13 +922,13 @@ BUILD.hazm = organTopic({
   file: 'hazm', s: 0.0128, c: [-3, -110, 1086], cam: { pos: [0, 0.3, 12.5], target: [0, 0, 0], min: 3, max: 24 },
   parts: [
     { id: 'qizilongach', col: 0xd98282, name: "Qizilo'ngach", info: "Qizilo'ngach — halqum va oshqozonni bog'lovchi muskulli nay (taxminan 25 sm). To'lqinsimon qisqarib, ovqatni oshqozonga suradi." },
-    { id: 'oshqozon', col: 0xe39a8f, name: 'Oshqozon', info: "Oshqozon — ovqat bu yerda oshqozon shirasi (xlorid kislota va pepsin) bilan aralashadi, oqsillar hazm bo'la boshlaydi. Ovqat 3–5 soat turadi." },
-    { id: 'jigar', col: 0x7a2a20, m: { r: 0.4, cc: 0.8, ccr: 0.2, sh: 0.2 }, name: 'Jigar', info: "Jigar — tanadagi eng yirik bez (taxminan 1,5 kg). O't suyuqligi ishlab chiqaradi, zaharli moddalarni zararsizlantiradi va glikogen saqlaydi." },
+    { id: 'oshqozon', col: 0xcf8d7e, t: GUT, name: 'Oshqozon', info: "Oshqozon — ovqat bu yerda oshqozon shirasi (xlorid kislota va pepsin) bilan aralashadi, oqsillar hazm bo'la boshlaydi. Ovqat 3–5 soat turadi." },
+    { id: 'jigar', col: 0x5e221a, m: { r: 0.26, cc: 0.9, ccr: 0.16 }, t: { spot: 0.3, sc: 0x34100c, f: 4 }, name: 'Jigar', info: "Jigar — tanadagi eng yirik bez (taxminan 1,5 kg). O't suyuqligi ishlab chiqaradi, zaharli moddalarni zararsizlantiradi va glikogen saqlaydi." },
     { id: 'otpufak', col: 0x557d3b, m: { r: 0.35, cc: 0.8 }, name: "O't pufagi", info: "O't pufagi — jigar ishlab chiqargan o'tni yig'adi va yog'li ovqat kelganda ichakka chiqaradi. O't yog'larni mayda tomchilarga ajratadi." },
     { id: 'meda_osti', col: 0xe8c39a, m: { r: 0.6, sh: 0.4 }, name: "Me'da osti bezi", info: "Me'da osti bezi — hazm shirasini ichakka chiqaradi, qonga esa insulin gormonini ajratadi." },
     { id: 'onikki', col: 0xe0a090, name: "O'n ikki barmoqli ichak", info: "O'n ikki barmoqli ichak — ingichka ichakning boshlanishi. Bu yerga o't va me'da osti bezi shirasi quyiladi." },
-    { id: 'ingichka', col: 0xe8a898, name: 'Ingichka ichak', info: "Ingichka ichak — uzunligi 5–6 metr. Ovqat oxirigacha hazm bo'ladi va foydali moddalar vorsinkalar orqali qonga so'riladi." },
-    { id: 'yogon', col: 0xd6a07c, name: "Yo'g'on ichak", info: "Yo'g'on ichak — suv va tuzlar so'riladi, hazm bo'lmagan qoldiqlardan najas hosil bo'ladi. Bu yerda foydali bakteriyalar yashaydi." },
+    { id: 'ingichka', col: 0xcf8f7f, t: GUT, name: 'Ingichka ichak', info: "Ingichka ichak — uzunligi 5–6 metr. Ovqat oxirigacha hazm bo'ladi va foydali moddalar vorsinkalar orqali qonga so'riladi." },
+    { id: 'yogon', col: 0xbd8a6c, t: GUT, name: "Yo'g'on ichak", info: "Yo'g'on ichak — suv va tuzlar so'riladi, hazm bo'lmagan qoldiqlardan najas hosil bo'ladi. Bu yerda foydali bakteriyalar yashaydi." },
     { id: 'korichak', col: 0xd29a76, name: 'Chuvalchangsimon o‘simta', info: "Chuvalchangsimon o'simta (appendiks) — ko'richakdagi kichik o'simta. Immunitetda qatnashadi; yallig'lansa appenditsit bo'ladi." },
     { id: 'togri', col: 0xc98070, name: "To'g'ri ichak", info: "To'g'ri ichak — yo'g'on ichakning oxirgi qismi; najas chiqarilgunga qadar shu yerda to'planadi." },
   ],
@@ -994,9 +942,10 @@ BUILD.hazm = organTopic({
   ],
 });
 BUILD.buyrak = organTopic({
+  real: { siydik_yoli: 0xdcc7a8, aorta: 0xd2ab94 },
   file: 'buyrak', s: 0.0172, c: [-5, -95, 1046], cam: { pos: [0, 0.3, 12], target: [0, 0, 0], min: 3, max: 24 },
   parts: [
-    { id: 'buyraklar', col: 0x8b2b2b, m: { r: 0.4, cc: 0.8, ccr: 0.2, sh: 0.2 }, name: 'Buyraklar', info: "Buyraklar — loviyasimon juft a'zo. Qonni filtrlab, ortiqcha suv, tuz va zararli moddalarni siydik sifatida ajratadi. Har bir buyrakda 1 millionga yaqin nefron bor." },
+    { id: 'buyraklar', col: 0x6e221c, m: { r: 0.26, cc: 0.9, ccr: 0.16 }, t: { vein: 0.25, vf: 3, vc: 0x35090b }, name: 'Buyraklar', info: "Buyraklar — loviyasimon juft a'zo. Qonni filtrlab, ortiqcha suv, tuz va zararli moddalarni siydik sifatida ajratadi. Har bir buyrakda 1 millionga yaqin nefron bor." },
     { id: 'siydik_yoli', col: 0xead2b2, name: "Siydik yo'llari", info: "Siydik yo'llari — buyrakdan qovuqqa siydikni olib boruvchi ingichka naylar (25–30 sm)." },
     { id: 'qovuq', col: 0xe3a7a0, name: 'Siydik pufagi (qovuq)', info: "Siydik pufagi — siydik to'planadigan muskulli xalta; 300–500 ml siydik sig'adi." },
     { id: 'usti_bez', col: 0xd9a440, name: 'Buyrak usti bezlari', info: "Buyrak usti bezlari — buyraklar ustidagi endokrin bezlar. Adrenalin gormonini ishlab chiqaradi; u xavf paytida yurak urishini tezlashtiradi." },
@@ -1031,7 +980,7 @@ BUILD.tana = async c => {
     for (const k in data[i]) {
       if (sy.skip && sy.skip.includes(k)) continue;
       const col = (sy.col && sy.col[k]) || sy.def;
-      mats[col] ||= M(col, sy.id === 'skelet' ? { r: 0.62, cc: 0.15, ccr: 0.4, sh: 0.35, shc: 0xfff4dc } : { r: 0.5, cc: 0.6, ccr: 0.25, sh: 0.25 });
+      mats[col] ||= M(col, sy.id === 'skelet' ? { r: 0.55, cc: 0.2, tis: { v: 0.22, f: 5, bf: 40, b: 0.008, cav: 0.75 } } : { r: 0.36, cc: 0.7, ccr: 0.25, tis: { v: 0.28, f: 6, bf: 24, b: 0.01, cav: 0.8 } });
       g.add(new THREE.Mesh(anatGeo(data[i][k], O), mats[col]));
     }
     c.add(sy.id, g);
@@ -1199,7 +1148,7 @@ BUILD.mikroskop = c => {
 
 // microscope eyepiece view (2D canvas)
 function genSlide(kind) {
-  seed = kind === 'piyoz' ? 11 : kind === 'qon' ? 23 : 37;
+  setSeed(kind === 'piyoz' ? 11 : kind === 'qon' ? 23 : 37);
   const S = [];
   if (kind === 'piyoz') {
     for (let r = -1; r < 15; r++) {
@@ -1339,10 +1288,19 @@ on(document, 'fullscreenchange', () => {
 /* ---------- loop ---------- */
 const clock = new THREE.Clock();
 let raf = 0;
+// Sekin qurilmada tasvir aniqligi bosqichma-bosqich tushiriladi, shunda model qotmaydi.
+let slow = 0, frames = 0, warm = 0;
+function adaptQuality(raw) {
+  if (opts.testHook || raw > 0.5 || ++warm < 20) return;
+  slow += raw; if (++frames < 30) return;
+  const avg = slow / frames, pr = renderer.getPixelRatio(); slow = frames = 0;
+  if (avg > 0.036 && pr > 0.75) { renderer.setPixelRatio(Math.max(0.75, pr * 0.78)); resize(); }
+}
 function loop() {
   raf = requestAnimationFrame(loop);
   if (!L || $('lab').hidden) return;
-  const dt = Math.min(clock.getDelta(), 0.05);
+  const raw = clock.getDelta(), dt = Math.min(raw, 0.05);
+  adaptQuality(raw);
   L.t += dt;
   if (L.focus) {
     const d = L.focus.clone().sub(controls.target);

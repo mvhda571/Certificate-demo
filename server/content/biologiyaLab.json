@@ -1,979 +1,4040 @@
 {
- "version": 1,
- "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY-SA 2.1 Japan",
- "topics": [
-  {
-   "id": "osimlik",
-   "grade": 5,
-   "gradeLabel": "5–6-sinf",
-   "group": "Hujayra",
-   "title": "O'simlik hujayrasi",
-   "desc": "Hujayra devori, xloroplastlar va katta vakuola ichini oching.",
-   "icon": "cell",
-   "parts": [
+  "version": 3,
+  "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY-SA 2.1 Japan",
+  "topics": [
     {
-     "id": "devor",
-     "name": "Hujayra devori"
+      "id": "osimlik",
+      "grade": 5,
+      "gradeLabel": "5–6-sinf",
+      "group": "Hujayra",
+      "title": "O'simlik hujayrasi",
+      "desc": "Hujayra devori, xloroplastlar va katta vakuola ichini oching.",
+      "icon": "cell",
+      "parts": [
+        {
+          "id": "devor",
+          "name": "Hujayra devori"
+        },
+        {
+          "id": "membrana",
+          "name": "Hujayra membranasi"
+        },
+        {
+          "id": "vakuola",
+          "name": "Markaziy vakuola"
+        },
+        {
+          "id": "yadro",
+          "name": "Yadro"
+        },
+        {
+          "id": "yadrocha",
+          "name": "Yadrocha"
+        },
+        {
+          "id": "xromatin",
+          "name": "Xromatin"
+        },
+        {
+          "id": "xloroplast",
+          "name": "Xloroplast"
+        },
+        {
+          "id": "mito",
+          "name": "Mitoxondriya"
+        },
+        {
+          "id": "er",
+          "name": "Endoplazmatik to‘r"
+        },
+        {
+          "id": "golji",
+          "name": "Golji apparati"
+        },
+        {
+          "id": "ribosoma",
+          "name": "Ribosomalar"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "xloroplast",
+          "q": "Fotosintez qiladigan organoidni toping."
+        },
+        {
+          "t": "find",
+          "part": "vakuola",
+          "q": "Hujayra shirasi to'plangan eng katta pufakni toping."
+        },
+        {
+          "t": "find",
+          "part": "yadro",
+          "q": "Irsiy axborot saqlanadigan qismni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Qaysi organoid faqat o'simlik hujayrasida bo'ladi?",
+          "a": [
+            "Mitoxondriya",
+            "Xloroplast",
+            "Ribosoma"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Hujayra devori asosan nimadan iborat?",
+          "a": [
+            "Selluloza",
+            "Oqsil",
+            "Yog'"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Mikroskopda organoidlar bunchalik rang-barang emas: faqat xloroplastlar yashil. «Haqiqiy rangda ko'rish» tugmasini bosib solishtiring.",
+        "Piyoz po'stida xloroplast yo'q, chunki u yorug'likda o'smaydi. Xloroplastni ko'rish uchun elodeya yoki moxbargni oling.",
+        "Maktab mikroskopida devor, yadro, vakuola va xloroplast ko'rinadi. Ribosoma, EPT va Golji faqat elektron mikroskopda ko'rinadi.",
+        "Hujayra yassi ko'rinadi, chunki mikroskop bir vaqtda faqat bitta tekislikni aniq ko'rsatadi."
+      ]
     },
     {
-     "id": "membrana",
-     "name": "Hujayra membranasi"
+      "id": "hayvon",
+      "grade": 5,
+      "gradeLabel": "5–6-sinf",
+      "group": "Hujayra",
+      "title": "Hayvon hujayrasi",
+      "desc": "Mitoxondriya, lizosoma va sentriolalarni topib o‘rganing.",
+      "icon": "acell",
+      "parts": [
+        {
+          "id": "membrana",
+          "name": "Hujayra membranasi"
+        },
+        {
+          "id": "yadro",
+          "name": "Yadro"
+        },
+        {
+          "id": "yadrocha",
+          "name": "Yadrocha"
+        },
+        {
+          "id": "xromatin",
+          "name": "Xromatin"
+        },
+        {
+          "id": "mito",
+          "name": "Mitoxondriya"
+        },
+        {
+          "id": "er",
+          "name": "Donador EPT"
+        },
+        {
+          "id": "silliq",
+          "name": "Silliq EPT"
+        },
+        {
+          "id": "golji",
+          "name": "Golji apparati"
+        },
+        {
+          "id": "lizosoma",
+          "name": "Lizosoma"
+        },
+        {
+          "id": "sentriola",
+          "name": "Hujayra markazi"
+        },
+        {
+          "id": "ribosoma",
+          "name": "Ribosomalar"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "mito",
+          "q": "Hujayraga energiya beradigan organoidni toping."
+        },
+        {
+          "t": "find",
+          "part": "lizosoma",
+          "q": "Hazm qiluvchi fermentlari bor pufakchani toping."
+        },
+        {
+          "t": "find",
+          "part": "sentriola",
+          "q": "Bo'linishda qatnashadigan hujayra markazini toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Hayvon hujayrasida qaysi qism yo‘q?",
+          "a": [
+            "Hujayra devori",
+            "Membrana",
+            "Yadro"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Oqsilni qaysi organoid hosil qiladi?",
+          "a": [
+            "Lizosoma",
+            "Ribosoma",
+            "Golji apparati"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Lunj epiteliysi hujayrasi mikroskopda deyarli shaffof. Metilen ko'ki tomizilsa, yadro ko'k nuqta bo'lib ko'rinadi.",
+        "Modeldagi ranglar shartli. «Haqiqiy rangda ko'rish» tugmasi tirik hujayraga yaqin rangni ko'rsatadi.",
+        "Hujayralar shakli har xil va ko'pincha buklangan bo'ladi, dumaloq shakl shart emas.",
+        "Namuna olishda toza paxta tayoqchasi ishlating va uni darhol tashlang."
+      ]
     },
     {
-     "id": "vakuola",
-     "name": "Markaziy vakuola"
+      "id": "mikroskop",
+      "grade": 5,
+      "gradeLabel": "5–6-sinf",
+      "group": "Hujayra",
+      "title": "Virtual mikroskop",
+      "desc": "Mikroskop qismlari, so'ng piyoz po'sti, qon va bargni okulyardan ko'ring.",
+      "icon": "scope",
+      "parts": [
+        {
+          "id": "okulyar",
+          "name": "Okulyar"
+        },
+        {
+          "id": "tubus",
+          "name": "Tubus"
+        },
+        {
+          "id": "revolver",
+          "name": "Revolver"
+        },
+        {
+          "id": "obyektiv",
+          "name": "Obyektivlar"
+        },
+        {
+          "id": "stolcha",
+          "name": "Predmet stolchasi"
+        },
+        {
+          "id": "preparat",
+          "name": "Preparat"
+        },
+        {
+          "id": "diafragma",
+          "name": "Diafragma"
+        },
+        {
+          "id": "yoritgich",
+          "name": "Yoritgich"
+        },
+        {
+          "id": "makrovint",
+          "name": "Makrovint"
+        },
+        {
+          "id": "mikrovint",
+          "name": "Mikrovint"
+        },
+        {
+          "id": "shtativ",
+          "name": "Shtativ va asos"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "okulyar",
+          "q": "Ko'z bilan qaraladigan qismni toping."
+        },
+        {
+          "t": "find",
+          "part": "obyektiv",
+          "q": "Preparatga eng yaqin turgan linzalarni toping."
+        },
+        {
+          "t": "find",
+          "part": "makrovint",
+          "q": "Taxminiy (katta) fokuslash murvatini toping."
+        },
+        {
+          "t": "check",
+          "q": "Okulyardan qarang: piyoz po'stini 10x obyektivda (100 marta) aniq ko'ring.",
+          "hint": "Tajriba bo'limidagi «Okulyardan qarash» tugmasini bosing, so'ng makro va mikrovintni bura boshlang.",
+          "check": "scope100"
+        },
+        {
+          "t": "mcq",
+          "q": "Okulyar 10x, obyektiv 40x bo‘lsa, umumiy kattalashtirish qancha?",
+          "a": [
+            "50 marta",
+            "400 marta",
+            "4000 marta"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Tasvir teskari ko'rinadi: preparatni o'ngga sursangiz, tasvir chapga ketadi.",
+        "Doim eng kichik obyektivdan boshlang. 40x obyektivda makrovintni burmang, oynani sindirishi mumkin.",
+        "Qora halqali yumaloq pufakcha — hujayra emas, havo. Qoplag'ich oynani qiya tushirsangiz, u kamayadi.",
+        "Avval xira doira ko'rinishi normal. Sekin fokuslang va yorug'likni kamaytirib ko'ring."
+      ]
     },
     {
-     "id": "yadro",
-     "name": "Yadro"
+      "id": "barg",
+      "grade": 6,
+      "gradeLabel": "6-sinf",
+      "group": "O'simliklar",
+      "title": "Barg ichki tuzilishi",
+      "desc": "Bargni kesib, og'izchalar, xloroplastlar va tomirlarni ko'ring.",
+      "icon": "leaf",
+      "parts": [
+        {
+          "id": "kutikula",
+          "name": "Kutikula",
+          "info": "Kutikula — epidermis ustidagi mumsimon yupqa qavat. Bargdan ortiqcha suv bug'lanishini kamaytiradi, yaltiroqlik beradi."
+        },
+        {
+          "id": "ustki",
+          "name": "Ustki epidermis",
+          "info": "Ustki epidermis — zich joylashgan rangsiz, tiniq hujayralar. Bargni himoya qiladi va yorug'likni ichkariga o'tkazadi. Odatda xloroplasti bo'lmaydi."
+        },
+        {
+          "id": "ustunsimon",
+          "name": "Ustunsimon to'qima",
+          "info": "Ustunsimon to'qima — tik joylashgan uzun hujayralar. Xloroplastlari ko'p, fotosintezning asosiy qismi shu yerda boradi."
+        },
+        {
+          "id": "bulut",
+          "name": "Bulutsimon to'qima",
+          "info": "Bulutsimon to'qima — siyrak joylashgan hujayralar. Oralaridagi havo bo'shliqlari orqali karbonat angidrid va kislorod harakatlanadi."
+        },
+        {
+          "id": "xloroplast",
+          "name": "Xloroplastlar",
+          "info": "Xloroplastlar — ichida xlorofill bor yashil plastidalar. Yorug'lik energiyasi hisobiga suv va karbonat angidriddan glyukoza hosil qiladi."
+        },
+        {
+          "id": "pastki",
+          "name": "Pastki epidermis",
+          "info": "Pastki epidermis — bargning pastki himoya qavati. Ko'p o'simliklarda og'izchalarning asosiy qismi shu tomonda bo'ladi."
+        },
+        {
+          "id": "ogizcha",
+          "name": "Og'izcha",
+          "info": "Og'izcha — ikkita loviyasimon tutashtiruvchi hujayra va ular orasidagi tirqish. Hujayralar suvga to'lsa ochiladi, suv kamaysa yopiladi. Ularda xloroplast bor."
+        },
+        {
+          "id": "ksilema",
+          "name": "Ksilema (naylar)",
+          "info": "Ksilema — ildizdan bargga suv va mineral tuzlarni olib keladi. Bargda tomirning ustki qismida joylashadi."
+        },
+        {
+          "id": "floema",
+          "name": "Floema (elaksimon naylar)",
+          "info": "Floema — bargda hosil bo'lgan organik moddalarni o'simlikning boshqa qismlariga tarqatadi. Tomirning pastki qismida joylashadi."
+        },
+        {
+          "id": "qin",
+          "name": "Tomir qini",
+          "info": "Tomir qini — o'tkazuvchi bog'lamni o'rab turgan hujayralar. Moddalar tomirdan to'qimaga shu hujayralar orqali o'tadi."
+        },
+        {
+          "id": "co2",
+          "name": "Karbonat angidrid (CO₂)",
+          "info": "Qizil zarralar — og'izcha orqali bargga kirayotgan karbonat angidrid. Rangi shartli, gazning o'zi rangsiz."
+        },
+        {
+          "id": "suv",
+          "name": "Suv bug'i",
+          "info": "Ko'k zarralar — og'izchadan chiqayotgan suv bug'i. Bu jarayon transpiratsiya deyiladi va suvni ildizdan yuqoriga tortib turadi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "ustunsimon",
+          "q": "Fotosintezning asosiy qismi boradigan to‘qimani toping."
+        },
+        {
+          "t": "find",
+          "part": "ogizcha",
+          "q": "Gaz almashinuvi bo'ladigan tuzilmani toping.",
+          "hint": "Maslahat: modelni pastdan aylantirib qarang."
+        },
+        {
+          "t": "find",
+          "part": "ksilema",
+          "q": "Ildizdan suv olib keladigan naylarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Og'izcha qachon yopiladi?",
+          "a": [
+            "Suv yetishmaganda",
+            "Suv ko'p bo'lganda",
+            "Hech qachon yopilmaydi"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Suvning barg orqali bug'lanishi nima deyiladi?",
+          "a": [
+            "Fotosintez",
+            "Transpiratsiya",
+            "Fermentatsiya"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Barg qalinligi odatda 0,2–0,3 mm. Kesmani faqat mikroskopda ko'rasiz, shuning uchun preparat juda yupqa kesiladi.",
+        "Tirik kesmada faqat xloroplastlar yashil, boshqa hujayralar deyarli rangsiz. Tayyor preparatdagi qizil, ko'k yoki yashil rang bo'yoqdan hosil bo'ladi.",
+        "Hujayralar bunchalik tekis turmaydi: kesma qiyshiq yoki yirtilgan bo'lishi mumkin, bu normal holat.",
+        "Og'izchani ko'rish uchun barg pastidagi yupqa po'stni pinset bilan shilib, bir tomchi suvga qo'ying."
+      ]
     },
     {
-     "id": "yadrocha",
-     "name": "Yadrocha"
+      "id": "gul",
+      "grade": 6,
+      "gradeLabel": "6-sinf",
+      "group": "O'simliklar",
+      "title": "Gulning tuzilishi",
+      "desc": "Gulni qismlarga ajrating va changlanishdan keyin chang nayi o'sishini kuzating.",
+      "icon": "flower",
+      "parts": [
+        {
+          "id": "gultoj",
+          "name": "Gultojbarglar",
+          "info": "Gultojbarglar — rangi va hidi bilan hasharotlarni jalb qiladi. Hammasi birga gultoj deyiladi."
+        },
+        {
+          "id": "gulkosa",
+          "name": "Gulkosachabarglar",
+          "info": "Gulkosachabarglar — odatda yashil. G'unchani ochilguncha himoya qiladi."
+        },
+        {
+          "id": "gulorni",
+          "name": "Gul o'rni",
+          "info": "Gul o'rni — gulbandning kengaygan qismi, gulning hamma qismi shu yerga birikadi."
+        },
+        {
+          "id": "gulband",
+          "name": "Gulband",
+          "info": "Gulband — gulni novdaga biriktirib turadi, u orqali suv va ozuqa keladi."
+        },
+        {
+          "id": "chang_ip",
+          "name": "Changchi ipi",
+          "info": "Changchi ipi — changdonni ko'tarib turadi. Changchi changchi ipi va changdondan iborat."
+        },
+        {
+          "id": "changdon",
+          "name": "Changdon",
+          "info": "Changdon — chang donalari yetiladigan qism. Yetilgach yoriladi va chang sochiladi."
+        },
+        {
+          "id": "chang",
+          "name": "Chang donalari",
+          "info": "Chang donalari — ichida erkak gametalar (spermiylar) hosil bo'ladi. Shamol yoki hasharot orqali urug'chi tumshuqchasiga tushadi."
+        },
+        {
+          "id": "tumshuqcha",
+          "name": "Urug'chi tumshuqchasi",
+          "info": "Tumshuqcha — urug'chining yuqori, yopishqoq qismi. Chang donalari shu yerga yopishadi."
+        },
+        {
+          "id": "ustuncha",
+          "name": "Ustuncha",
+          "info": "Ustuncha — tumshuqcha bilan tugunchani bog'laydi. Chang nayi shu orqali pastga o'sadi."
+        },
+        {
+          "id": "tuguncha",
+          "name": "Tuguncha",
+          "info": "Tuguncha — urug'chining kengaygan pastki qismi. Urug'lanishdan keyin undan meva rivojlanadi."
+        },
+        {
+          "id": "urugkurtak",
+          "name": "Urug'kurtak",
+          "info": "Urug'kurtak — tuguncha ichida joylashgan, unda tuxum hujayra bo'ladi. Urug'langandan keyin urug'ga aylanadi."
+        },
+        {
+          "id": "chang_nayi",
+          "name": "Chang nayi",
+          "info": "Chang nayi — chang donasidan o'sib chiqib, ikkita spermiyni urug'kurtakka yetkazadi. Yopiq urug'lilarda qo'sh urug'lanish sodir bo'ladi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "changdon",
+          "q": "Chang yetiladigan qismni toping."
+        },
+        {
+          "t": "find",
+          "part": "tumshuqcha",
+          "q": "Chang tushadigan yopishqoq qismni toping."
+        },
+        {
+          "t": "find",
+          "part": "tuguncha",
+          "q": "Mevaga aylanadigan qismni toping.",
+          "hint": "Maslahat: gultojbarglar va changchilarni yashiring."
+        },
+        {
+          "t": "mcq",
+          "q": "Urug'kurtakdan nima hosil bo'ladi?",
+          "a": [
+            "Urug'",
+            "Barg",
+            "Ildiz"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Yopiq urug'lilarga xos urug'lanish qaysi?",
+          "a": [
+            "Tashqi urug'lanish",
+            "Qo'sh urug'lanish",
+            "Partenogenez"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Model olcha, o'rik, olma kabi ra'nodoshlar gulining umumiy tuzilishini ko'rsatadi: 5 gulkosachabarg, 5 gultojbarg, ko'p changchi.",
+        "Haqiqiy olcha guli 2–3 sm. Urug'chini igna yoki tig' bilan uzunasiga yorib, ichini lupada ko'rasiz.",
+        "Lola, atirgul yoki no'xatda qismlar soni va shakli boshqacha: lolada 6 ta changchi bor.",
+        "Chang nayini oddiy ko'z bilan ko'rib bo'lmaydi: u shakarli eritmada unib chiqadi va mikroskopda ko'rinadi. Animatsiya bir necha soatlik jarayonni tezlashtiradi."
+      ]
     },
     {
-     "id": "xromatin",
-     "name": "Xromatin"
+      "id": "ildiz",
+      "grade": 6,
+      "gradeLabel": "6-sinf",
+      "group": "O'simliklar",
+      "title": "Ildiz tuzilishi va zonalari",
+      "desc": "Ildiz uchini kesib, zonalarni, tukchalarni va suv yo'lini ko'ring.",
+      "icon": "root",
+      "parts": [
+        {
+          "id": "qin",
+          "name": "Ildiz qini",
+          "info": "Ildiz qini — ildiz uchini tuproq zarralaridan himoya qiladi. Hujayralari doim yemirilib, yangilanib turadi va shilliq ajratib, ildizning tuproqda siljishini osonlashtiradi."
+        },
+        {
+          "id": "bolinish",
+          "name": "Bo'linish zonasi",
+          "info": "Bo'linish zonasi — mayda, tez bo'linuvchi hosil qiluvchi to'qima (meristema) hujayralari. Ildizning yangi hujayralari shu yerda paydo bo'ladi."
+        },
+        {
+          "id": "yadro",
+          "name": "Hujayra yadrolari",
+          "info": "Yadrolar — bo'linish zonasida hujayraga nisbatan yirik. Mitozni aynan piyoz ildizining shu qismida kuzatadilar."
+        },
+        {
+          "id": "osish",
+          "name": "O'sish (cho'zilish) zonasi",
+          "info": "O'sish zonasi — hujayralar cho'zilib kattalashadi va ildiz uchini tuproqqa chuqurroq suradi."
+        },
+        {
+          "id": "soruvchi",
+          "name": "So'ruvchi zona",
+          "info": "So'ruvchi zona — ildiz tukchalari joylashgan qism. Suv va mineral tuzlarning asosiy qismi shu yerda so'riladi."
+        },
+        {
+          "id": "tukcha",
+          "name": "Ildiz tukchalari",
+          "info": "Ildiz tukchasi — epidermis hujayrasining bitta uzun o'simtasi. Yuzani juda kattalashtiradi, bir necha kundan bir necha haftagacha yashaydi."
+        },
+        {
+          "id": "otkazuvchi",
+          "name": "O'tkazuvchi zona",
+          "info": "O'tkazuvchi zona — so'rilgan suv poyaga ko'tariladi, bargdan esa organik moddalar keladi. Yon ildizlar shu zonada paydo bo'ladi."
+        },
+        {
+          "id": "epidermis",
+          "name": "Epidermis (po‘st)",
+          "info": "Epidermis — ildizning bir qavatli tashqi qoplami. Unda qalin kutikula bo'lmaydi, shuning uchun suv oson o'tadi."
+        },
+        {
+          "id": "postloq",
+          "name": "Birlamchi po'stloq",
+          "info": "Birlamchi po'stloq — yirik, siyrak hujayralar. Suv shu qavat orqali markazga o'tadi, zaxira kraxmal ham to'planishi mumkin."
+        },
+        {
+          "id": "endoderma",
+          "name": "Endoderma",
+          "info": "Endoderma — po'stloqning eng ichki qavati. Hujayra devoridagi suv o'tkazmaydigan Kaspari belbog'i moddalarni hujayra ichidan o'tishga majbur qiladi, ya'ni saralaydi."
+        },
+        {
+          "id": "ksilema",
+          "name": "Ksilema (naylar)",
+          "info": "Ksilema — suv va mineral tuzlarni yuqoriga olib chiqadi. Naylari o'lik, bo'sh hujayralardan iborat. Ildizda markazda yulduzsimon joylashadi."
+        },
+        {
+          "id": "floema",
+          "name": "Floema",
+          "info": "Floema — bargda hosil bo'lgan shakarlarni ildizga olib keladi. Ildizda ksilema «nurlari» orasida joylashadi."
+        },
+        {
+          "id": "suv",
+          "name": "Suv harakati",
+          "info": "Ko'k tomchilar — suv yo'li: tukcha → po'stloq → endoderma → ksilema → poya. Suv osmos va barglardagi bug'lanish kuchi hisobiga ko'tariladi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "tukcha",
+          "q": "Suv so'radigan uzun o'simtalarni toping."
+        },
+        {
+          "t": "find",
+          "part": "qin",
+          "q": "Ildiz uchini himoya qiladigan qismni toping."
+        },
+        {
+          "t": "find",
+          "part": "ksilema",
+          "q": "Suvni yuqoriga olib chiqadigan naylarni toping.",
+          "hint": "Maslahat: kesimning markaziga qarang."
+        },
+        {
+          "t": "mcq",
+          "q": "Ildiz hujayralari qaysi zonada bo'linadi?",
+          "a": [
+            "So'ruvchi zonada",
+            "Bo'linish zonasida",
+            "O'tkazuvchi zonada"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Ildiz tukchasi nima?",
+          "a": [
+            "Bitta hujayraning o'simtasi",
+            "Yosh yon ildiz",
+            "O'tkazuvchi nay"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Ildiz tukchasi 0,1–1 mm, oq momiqqa o'xshaydi. Nam qog'ozda undirilgan bug'doy yoki turp urug'ida oddiy ko'z bilan ko'rinadi.",
+        "O'simlikni tuproqdan sug'urib olsangiz, tukchalar uzilib qoladi. Shuning uchun ko'chat tuprog'i bilan ko'chiriladi.",
+        "Haqiqiy ildiz kesimi deyarli rangsiz. Sariq, qizil va ko'k ranglar bo'yoqdan yoki modeldan.",
+        "Zonalar orasida aniq chiziq yo'q, ular asta-sekin bir-biriga o'tadi. Modelda ildiz bo'yi qisqartirilgan."
+      ]
     },
     {
-     "id": "xloroplast",
-     "name": "Xloroplast"
+      "id": "chuvalchang",
+      "grade": 7,
+      "gradeLabel": "7-sinf",
+      "group": "Hayvonlar",
+      "title": "Yomg'ir chuvalchangi: yorib ko'rish",
+      "desc": "Orqa devorni oching: 5 juft «yurak», jig'ildon, muskulli oshqozon va nerv zanjiri.",
+      "icon": "worm",
+      "parts": [
+        {
+          "id": "teri",
+          "name": "Orqa teri-muskul devori",
+          "info": "Teri-muskul xaltasi — teri, halqasimon va bo'ylama muskullardan iborat. Chuvalchang teri orqali nafas oladi, shuning uchun terisi doim nam bo'ladi."
+        },
+        {
+          "id": "devor",
+          "name": "Tana devori va halqalar",
+          "info": "Tana ko'p halqalardan (segmentlardan) iborat, voyaga yetganida 100 tadan ortiq bo'lishi mumkin."
+        },
+        {
+          "id": "belbog",
+          "name": "Belbog‘",
+          "info": "Belbog' — voyaga yetgan chuvalchangda bo'ladigan qalinlashgan qism (taxminan 32–37-halqalar). Shilliq ajratib, tuxumlar uchun pilla hosil qiladi."
+        },
+        {
+          "id": "ogiz",
+          "name": "Og'iz oldi bo'lagi",
+          "info": "Og'iz oldi bo'lagi — birinchi halqa oldidagi o'simta, og'izni yopib turadi va tuproqni paypaslaydi."
+        },
+        {
+          "id": "tukcha",
+          "name": "Tukchalar",
+          "info": "Tukchalar — har halqada 4 juft mayda qattiq tukcha. Harakatlanganda tuproqqa tayanch bo'ladi."
+        },
+        {
+          "id": "tosiq",
+          "name": "Halqalararo to'siqlar",
+          "info": "To'siqlar — tana bo'shlig'ini bo'lmalarga ajratuvchi yupqa pardalar. Yorishda ularni igna bilan ehtiyotkorlik bilan ajratiladi."
+        },
+        {
+          "id": "halqum",
+          "name": "Halqum",
+          "info": "Halqum — qalin muskulli devori bilan ovqatni (tuproq va chirindini) so'rib oladi."
+        },
+        {
+          "id": "qizilongach",
+          "name": "Qizilo'ngach",
+          "info": "Qizilo'ngach — halqum va jig'ildonni bog'laydi. Uni 5 juft yurak halqa bo'lib o'rab turadi."
+        },
+        {
+          "id": "jigildon",
+          "name": "Jig'ildon",
+          "info": "Jig'ildon — yupqa devorli xalta, ovqat vaqtincha to'planadi. Taxminan 15–16-halqalarda."
+        },
+        {
+          "id": "oshqozon",
+          "name": "Muskulli oshqozon",
+          "info": "Muskulli oshqozon — qalin devorli, ovqatni tuproqdagi qum donalari yordamida maydalaydi. Taxminan 17–18-halqalarda."
+        },
+        {
+          "id": "ichak",
+          "name": "Ichak",
+          "info": "Ichak — tananing oxirigacha cho'zilgan. Ovqat hazm bo'ladi va qonga so'riladi; ichki burmasi (tiflozol) yuzani kattalashtiradi."
+        },
+        {
+          "id": "yuraklar",
+          "name": "«Yuraklar» (5 juft)",
+          "info": "5 juft halqasimon tomir — qisqarib, qonni orqa tomirdan qorin tomirga haydaydi. Shuning uchun «yurak» deb ataladi."
+        },
+        {
+          "id": "orqa_tomir",
+          "name": "Orqa qon tomiri",
+          "info": "Orqa qon tomiri — ichak ustida to'q qizil chiziq bo'lib ko'rinadi. Qonni oldinga haydaydi. Qon aylanish tizimi yopiq."
+        },
+        {
+          "id": "qorin_tomir",
+          "name": "Qorin qon tomiri",
+          "info": "Qorin qon tomiri — ichak ostida joylashgan, qonni orqaga olib boradi."
+        },
+        {
+          "id": "urug",
+          "name": "Urug' pufaklari",
+          "info": "Urug' pufaklari — oqish xaltachalar. Chuvalchang germafrodit: erkak va urg'ochi jinsiy a'zolar bitta tanada, lekin ikki chuvalchang bir-birini urug'lantiradi."
+        },
+        {
+          "id": "nerv",
+          "name": "Nerv zanjiri",
+          "info": "Nerv tizimi — halqum usti tuguni («miya») va qorin nerv zanjiridan iborat. Har halqada bitta nerv tuguni bor."
+        },
+        {
+          "id": "nefridiy",
+          "name": "Nefridiylar",
+          "info": "Nefridiylar — ayirish a'zolari. Deyarli har halqada bir juft mayda egri naycha bo'ladi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "yuraklar",
+          "q": "Qonni haydaydigan 5 juft halqasimon tomirni toping.",
+          "hint": "Maslahat: qatlamni ochib, orqa devorni yashiring."
+        },
+        {
+          "t": "find",
+          "part": "oshqozon",
+          "q": "Ovqatni maydalaydigan muskulli a‘zoni toping."
+        },
+        {
+          "t": "find",
+          "part": "nerv",
+          "q": "Qorin nerv zanjirini toping.",
+          "hint": "Maslahat: ichakni ham yashiring."
+        },
+        {
+          "t": "mcq",
+          "q": "Yomg'ir chuvalchangi nima orqali nafas oladi?",
+          "a": [
+            "O'pka",
+            "Teri",
+            "Jabra"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Chuvalchangning qon aylanish tizimi qanday?",
+          "a": [
+            "Yopiq",
+            "Ochiq",
+            "Qon tomiri yo'q"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Haqiqiy chuvalchang 10–25 sm uzunlikda va 5–8 mm yo'g'onlikda. A'zolar juda mayda, shuning uchun lupa ishlatiladi.",
+        "Yorish orqa tomondan boshlanadi: qaychi uchini yuqoriga qaratib, faqat devorni kesing, aks holda ichak teshiladi.",
+        "Ichak ichidan tuproq chiqishi normal. Ranglar modeldagidan xiraroq: hamma narsa jigarrang va kulrangga yaqin, orqa tomir to'q qizil bo'ladi.",
+        "Spirtda saqlangan namuna qattiq, oqargan va o'tkir hidli bo'ladi. Qo'lqop kiying, xona shamollatilsin."
+      ]
     },
     {
-     "id": "mito",
-     "name": "Mitoxondriya"
+      "id": "suvarak",
+      "grade": 7,
+      "gradeLabel": "7-sinf",
+      "group": "Hayvonlar",
+      "title": "Hasharot: suvarak",
+      "desc": "Qanotlar va xitin qoplamni oching: jig'ildon, Malpigi naychalari, nay yurak va traxeyalar.",
+      "icon": "bug",
+      "parts": [
+        {
+          "id": "qanot",
+          "name": "Ustki qanotlar",
+          "info": "Ustki qanotlar — qalin, tomirli. Yupqa ostki (uchuvchi) qanotlarni va qorinni yopib turadi."
+        },
+        {
+          "id": "kokrak",
+          "name": "Oldingi ko‘krak qalqoni",
+          "info": "Oldingi ko'krak qalqoni (pronotum) — boshni ustidan yopib turadi. Hasharotlar tanasi bosh, ko'krak va qorindan iborat."
+        },
+        {
+          "id": "bosh",
+          "name": "Bosh",
+          "info": "Bosh — og'iz a'zolari, bir juft mo'ylov va murakkab ko'zlar joylashgan. Suvarakning og'iz apparati kemiruvchi tipda."
+        },
+        {
+          "id": "koz",
+          "name": "Murakkab ko'zlar",
+          "info": "Murakkab (fasetli) ko'z — juda ko'p mayda ko'zchalardan (ommatidiylardan) iborat."
+        },
+        {
+          "id": "moylov",
+          "name": "Mo'ylovlar",
+          "info": "Mo'ylovlar — hid va paypaslash a'zosi. Uzun, ko'p bo'g'imli."
+        },
+        {
+          "id": "oyoq",
+          "name": "Yuradigan oyoqlar (3 juft)",
+          "info": "Oyoqlar — 3 juft, bo'g'imlarga bo'lingan, tikanchalari bor. Uchala juft ko'krakka birikkan. Bu hasharotlarning asosiy belgisi."
+        },
+        {
+          "id": "tergit",
+          "name": "Orqa xitin plastinkalar",
+          "info": "Tergitlar — qorinning ustki xitin plastinkalari. Xitin qoplam tashqi skelet vazifasini bajaradi, o'sish uchun hasharot tullaydi."
+        },
+        {
+          "id": "qorin",
+          "name": "Qorin tomondagi plastinkalar",
+          "info": "Sternitlar — tananing pastki xitin plastinkalari. Yon tomonlarida nafas teshiklari bor."
+        },
+        {
+          "id": "serka",
+          "name": "Serkalar",
+          "info": "Serkalar — qorin oxiridagi bir juft o'simta. Havo tebranishini sezadi, xavfni erta bilishga yordam beradi."
+        },
+        {
+          "id": "yog",
+          "name": "Yog‘ tanasi",
+          "info": "Yog' tanasi — oq, g'ovak to'qima, a'zolar orasini to'ldiradi. Ozuqa zaxirasi va moddalar almashinuvi joyi."
+        },
+        {
+          "id": "yurak",
+          "name": "Yurak (orqa nay)",
+          "info": "Yurak — orqa tomonda joylashgan 13 bo'lmali nay. Gemolimfani oldinga haydaydi. Qon aylanish tizimi ochiq."
+        },
+        {
+          "id": "jigildon",
+          "name": "Jig'ildon",
+          "info": "Jig'ildon — qizilo'ngachning kengaygan qismi, ovqat to'planadi. Old ichakning eng katta qismi."
+        },
+        {
+          "id": "chaynov",
+          "name": "Muskulli oshqozon",
+          "info": "Muskulli oshqozon — ichida 6 ta xitin tish bor, ovqatni maydalaydi."
+        },
+        {
+          "id": "osimta",
+          "name": "Ko'r o'simtalar (8 ta)",
+          "info": "8 ta ko'r o'simta — o'rta ichak boshlanishida joylashgan, hazm fermentlarini ajratadi."
+        },
+        {
+          "id": "orta_ichak",
+          "name": "O'rta ichak",
+          "info": "O'rta ichak — ovqat hazm bo'ladigan va so'riladigan qism."
+        },
+        {
+          "id": "malpigi",
+          "name": "Malpigi naychalari",
+          "info": "Malpigi naychalari — sariq ipsimon ayirish a'zolari, 100–150 tacha. O'rta va orqa ichak chegarasida ochiladi, siydik kislotani chiqaradi."
+        },
+        {
+          "id": "keyingi_ichak",
+          "name": "Orqa ichak",
+          "info": "Orqa ichak — suv qayta so'riladi, qoldiq quruq bo'lakchalar holida chiqariladi."
+        },
+        {
+          "id": "sulak",
+          "name": "So‘lak bezlari",
+          "info": "So'lak bezlari — jig'ildon yonida joylashgan oqish bezlar."
+        },
+        {
+          "id": "traxeya",
+          "name": "Traxeyalar",
+          "info": "Traxeyalar — butun tanaga tarqalgan havo naychalari. Kislorodni to'g'ridan-to'g'ri hujayralarga yetkazadi, shuning uchun gemolimfa kislorod tashimaydi."
+        },
+        {
+          "id": "nerv",
+          "name": "Qorin nerv zanjiri",
+          "info": "Nerv tizimi — bosh tugunlari va qorin tomondagi nerv zanjiridan iborat."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "malpigi",
+          "q": "Ayirish a'zosi bo'lgan sariq naychalarni toping.",
+          "hint": "Maslahat: qanot va orqa plastinkalarni yashiring."
+        },
+        {
+          "t": "find",
+          "part": "jigildon",
+          "q": "Ovqat to‘planadigan katta xaltani toping."
+        },
+        {
+          "t": "find",
+          "part": "traxeya",
+          "q": "Kislorodni hujayralarga yetkazadigan naychalarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Hasharotlarda nechta oyoq bor?",
+          "a": [
+            "6 ta",
+            "8 ta",
+            "10 ta"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Suvarakning qon aylanish tizimi qanday?",
+          "a": [
+            "Yopiq",
+            "Ochiq",
+            "Ikki doirali"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Amerika suvaragi 3–5 sm. A'zolarini ko'rish uchun namuna suv ostida, lupa bilan yoriladi: suvda a'zolar suzib, bir-biridan ajraladi.",
+        "Ochganda birinchi bo'lib oq yog' tanasi ko'rinadi. Uni pinset bilan tozalamaguncha boshqa a'zolar deyarli ko'rinmaydi.",
+        "Gemolimfa rangsiz, qizil qon chiqmaydi. Traxeyalar kumushdek yaltiraydi, chunki ichida havo bor.",
+        "Malpigi naychalari soch tolasidan ingichka: modelda ular aniq ko'rinishi uchun yo'g'onroq qilingan."
+      ]
     },
     {
-     "id": "er",
-     "name": "Endoplazmatik to‘r"
+      "id": "baliq",
+      "grade": 7,
+      "gradeLabel": "7-sinf",
+      "group": "Hayvonlar",
+      "title": "Suyakli baliq: olabug'a",
+      "desc": "Jabra qopqog'i va yon devorni oching: jabralar, ikki kamerali yurak, suzgich pufak.",
+      "icon": "fish",
+      "parts": [
+        {
+          "id": "teri",
+          "name": "Teri va tangachalar",
+          "info": "Teri — ustini suyak tangachalar va shilliq qoplaydi. Shilliq ishqalanishni kamaytiradi va mikroblardan himoya qiladi."
+        },
+        {
+          "id": "yon",
+          "name": "Yon devor (teri va muskul)",
+          "info": "Yon devor — teri va tana muskullari. Olabug'aning yonida to'q ko'ndalang yo'llar bor, ular o'simliklar orasida yashirinishga yordam beradi."
+        },
+        {
+          "id": "qopqoq",
+          "name": "Jabra qopqog'i",
+          "info": "Jabra qopqog'i — jabralarni yopib turadigan suyak plastinka. U harakatlanib, jabralardan suv o'tishini ta'minlaydi. Tog'ayli baliqlarda bo'lmaydi."
+        },
+        {
+          "id": "koz",
+          "name": "Ko'zlar",
+          "info": "Ko'zlar — qovog'i yo'q, gavhari shar shaklida, yaqinni yaxshi ko'radi."
+        },
+        {
+          "id": "ogiz",
+          "name": "Og'iz",
+          "info": "Og'iz — olabug'a yirtqich, jag'larida mayda tishlari ko'p."
+        },
+        {
+          "id": "yonchiziq",
+          "name": "Yon chiziq",
+          "info": "Yon chiziq — suv oqimi va tebranishini sezuvchi a'zo. Baliq qorong'ida ham to'siq va o'ljani sezadi."
+        },
+        {
+          "id": "orqa_suzgich",
+          "name": "Orqa suzgichlar (2 ta)",
+          "info": "Orqa suzgichlar — tanani tik tutadi. Olabug'ada ikkita: oldingisi tikanli, keyingisi yumshoq nurli."
+        },
+        {
+          "id": "dum",
+          "name": "Dum suzgich",
+          "info": "Dum suzgich — asosiy harakat a'zosi, baliqni oldinga itaradi."
+        },
+        {
+          "id": "anal",
+          "name": "Anal suzgich",
+          "info": "Anal suzgich — anal teshik orqasida joylashgan toq suzgich, muvozanat saqlaydi."
+        },
+        {
+          "id": "juft",
+          "name": "Juft suzgichlar",
+          "info": "Ko'krak va qorin suzgichlari — juft. Burilish, to'xtash va muvozanat uchun. Quruqlikdagi umurtqalilarning oyoqlariga to'g'ri keladi."
+        },
+        {
+          "id": "jabra",
+          "name": "Jabralar",
+          "info": "Jabralar — 4 juft jabra yoyi va qizil jabra yaproqchalari. Yaproqchalardagi kapillyarlarga suvdan kislorod o'tadi."
+        },
+        {
+          "id": "yurak",
+          "name": "Yurak (2 kamerali)",
+          "info": "Yurak — bitta bo'lmacha va bitta qorinchadan iborat. Yurakdan faqat vena qoni o'tadi, qon aylanish doirasi bitta."
+        },
+        {
+          "id": "jigar",
+          "name": "Jigar",
+          "info": "Jigar — yirik qizg'ish-jigarrang bez. O't ishlab chiqaradi va zaxira moddalar to'playdi."
+        },
+        {
+          "id": "ot",
+          "name": "O't pufagi",
+          "info": "O't pufagi — yashil xaltacha. Yorganda teshilsa, atrofni yashilga bo'yaydi va achchiq qiladi."
+        },
+        {
+          "id": "oshqozon",
+          "name": "Oshqozon",
+          "info": "Oshqozon — yirtqich baliqlarda yaxshi rivojlangan. Zog'orabaliq kabi baliqlarda oshqozon bo'lmaydi."
+        },
+        {
+          "id": "ortiq",
+          "name": "Pilorik o'simtalar",
+          "info": "Pilorik o'simtalar — oshqozon va ichak chegarasidagi ko'r naychalar. Olabug'ada 3 ta. Hazm va so'rilish yuzasini kattalashtiradi."
+        },
+        {
+          "id": "ichak",
+          "name": "Ichak",
+          "info": "Ichak — yirtqich baliqda kalta, o'simlikxo'r baliqda uzun bo'ladi."
+        },
+        {
+          "id": "taloq",
+          "name": "Taloq",
+          "info": "Taloq — to'q qizil kichik a'zo, qon hujayralarini hosil qilish va saqlashda qatnashadi."
+        },
+        {
+          "id": "pufak",
+          "name": "Suzgich pufak",
+          "info": "Suzgich pufak — gaz bilan to'la kumushrang xalta. Hajmi o'zgarib, baliqning suvda turli chuqurlikda turishiga yordam beradi."
+        },
+        {
+          "id": "buyrak",
+          "name": "Buyraklar",
+          "info": "Buyraklar — umurtqa pog'onasi ostida cho'zilgan to'q qizil tasma."
+        },
+        {
+          "id": "uvildiriq",
+          "name": "Uvildiriq",
+          "info": "Uvildiriq — urg'ochi baliqning tuxumlari. Ko'payish davrida qorin bo'shlig'ining katta qismini egallaydi."
+        },
+        {
+          "id": "umurtqa",
+          "name": "Umurtqa pog'onasi",
+          "info": "Umurtqa pog'onasi — tananing tayanchi, orqa miyani himoya qiladi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "jabra",
+          "q": "Baliqning nafas olish a'zosini toping.",
+          "hint": "Maslahat: jabra qopqog'ini yashiring."
+        },
+        {
+          "t": "find",
+          "part": "pufak",
+          "q": "Baliqni suvda muvozanatda ushlab turadigan gazli xaltani toping."
+        },
+        {
+          "t": "find",
+          "part": "yurak",
+          "q": "Ikki kamerali yurakni toping.",
+          "hint": "Maslahat: u jabralar ostida, qorin tomonda."
+        },
+        {
+          "t": "mcq",
+          "q": "Baliq yuragi necha kamerali?",
+          "a": [
+            "2",
+            "3",
+            "4"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Yon chiziq nimani sezadi?",
+          "a": [
+            "Suv tebranishini",
+            "Rangni",
+            "Haroratni"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Yangi baliqda jabralar to'q qizil bo'ladi. Kulrang yoki jigarrang jabra baliq eskirganini bildiradi.",
+        "Yurak kutilganidan ancha kichik va juda oldinda, deyarli «tomoq» ostida joylashgan.",
+        "A'zolar orasida oq yog' va yupqa pardalar bo'ladi, modelda ular ko'rsatilmagan. Suzgich pufak umurtqaga yopishib turadi va oson yoriladi.",
+        "Qaychini anal teshikdan boshga qarab, uchini yuqoriga ko'tarib yuriting. O't pufagini teshib qo'ymang.",
+        "Suzgichlar va jabra qopqog'i tikanli: qo'lqop kiying, ishdan keyin qo'lni sovunlab yuving."
+      ]
     },
     {
-     "id": "golji",
-     "name": "Golji apparati"
+      "id": "qurbaqa",
+      "grade": 7,
+      "gradeLabel": "7-sinf",
+      "group": "Hayvonlar",
+      "title": "Baqa: ichki a'zolar",
+      "desc": "Haqiqiy darsdagidek vannada yoring: teri, muskul, uch bo'lakli jigar, uch kamerali yurak, buyraklar.",
+      "icon": "frog",
+      "parts": [
+        {
+          "id": "teri",
+          "name": "Teri",
+          "info": "Teri — yalang'och, nam va shilliqli. Baqa o'pkadan tashqari teri orqali ham nafas oladi. Orqasi yashil-qo'ng'ir, qorni och rangda."
+        },
+        {
+          "id": "qorin_teri",
+          "name": "Qorin terisi",
+          "info": "Qorin terisi — muskullarga hamma joyda yopishmagan, ostida limfa bo'shliqlari bor. Shuning uchun terisi oson ajraladi."
+        },
+        {
+          "id": "qorin_muskul",
+          "name": "Qorin muskullari",
+          "info": "Qorin muskullari — a'zolarni ushlab turadi. O'rtasidagi oq chiziq bo'ylab ehtiyotkorlik bilan kesiladi."
+        },
+        {
+          "id": "koz",
+          "name": "Ko'zlar",
+          "info": "Ko'zlar — boshning ustida bo'rtib turadi. Uchinchi qovog'i (pirpiratuvchi parda) tiniq bo'lib, suv ostida ko'zni himoya qiladi."
+        },
+        {
+          "id": "nogora",
+          "name": "Nog'ora parda",
+          "info": "Nog'ora parda — ko'z orqasidagi doira. Tovush tebranishini o'rta quloqqa o'tkazadi."
+        },
+        {
+          "id": "yurak",
+          "name": "Yurak (3 kamerali)",
+          "info": "Yurak — ikki bo'lmacha va bitta qorinchadan iborat. Qorinchada qon qisman aralashadi. Ikkita qon aylanish doirasi bor."
+        },
+        {
+          "id": "opka",
+          "name": "O'pkalar",
+          "info": "O'pkalar — ikkita yupqa devorli, elastik xalta. Baqada diafragma va qovurg'a yo'q, havoni og'iz bo'shlig'i yordamida «yutadi»."
+        },
+        {
+          "id": "jigar",
+          "name": "Jigar (3 bo'lakli)",
+          "info": "Jigar — qorin bo'shlig'idagi eng katta a'zo, to'q jigarrang, uch bo'lakdan iborat. O't ishlab chiqaradi."
+        },
+        {
+          "id": "ot",
+          "name": "O't pufagi",
+          "info": "O't pufagi — jigar bo'laklari orasidagi yashil xaltacha, o'tni to'playdi."
+        },
+        {
+          "id": "oshqozon",
+          "name": "Oshqozon",
+          "info": "Oshqozon — chap tomonda joylashgan egilgan xalta. Ovqat shu yerda hazm bo'la boshlaydi."
+        },
+        {
+          "id": "ingichka",
+          "name": "Ingichka ichak",
+          "info": "Ingichka ichak — burmalar hosil qilib joylashgan, charvi pardasi bilan ushlab turiladi. Ovqat hazm bo'ladi va so'riladi."
+        },
+        {
+          "id": "yogon",
+          "name": "Yo'g'on ichak",
+          "info": "Yo'g'on ichak — kloakaga ochiladi. Kloakaga siydik va jinsiy yo'llar ham ochiladi."
+        },
+        {
+          "id": "meda_osti",
+          "name": "Me'da osti bezi",
+          "info": "Me'da osti bezi — oshqozon va ichak orasidagi sarg'ish yupqa bez. Hazm fermentlari va insulin ajratadi."
+        },
+        {
+          "id": "taloq",
+          "name": "Taloq",
+          "info": "Taloq — charvi pardasidagi no'xatdek to'q qizil tanacha. Qon hujayralarini saqlaydi va filtrlaydi."
+        },
+        {
+          "id": "yog",
+          "name": "Yog‘ tanalari",
+          "info": "Yog' tanalari — barmoqsimon sariq-to'q sariq tuzilmalar. Qishki uyqu va ko'payish davri uchun energiya zaxirasi."
+        },
+        {
+          "id": "buyrak",
+          "name": "Buyraklar",
+          "info": "Buyraklar — umurtqaning ikki yonida cho'zilgan to'q qizil a'zolar. Ustidagi sarg'ish chiziq — buyrak usti bezi."
+        },
+        {
+          "id": "qovuq",
+          "name": "Siydik pufagi",
+          "info": "Siydik pufagi — yupqa devorli, ikki bo'lakli. Quruqlikda suv zaxirasi sifatida ham xizmat qiladi."
+        },
+        {
+          "id": "umurtqa",
+          "name": "Umurtqa pog'onasi",
+          "info": "Umurtqa pog'onasi — baqada bor-yo'g'i 9 ta umurtqa va dum suyagidan (urostil) iborat."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "jigar",
+          "q": "Qorin bo'shlig'idagi eng katta a'zoni toping.",
+          "hint": "Maslahat: qatlamni ikki marta oching: avval teri, keyin muskul."
+        },
+        {
+          "t": "find",
+          "part": "yurak",
+          "q": "Uch kamerali yurakni toping."
+        },
+        {
+          "t": "find",
+          "part": "buyrak",
+          "q": "Umurtqa yonidagi ayirish a'zolarini toping.",
+          "hint": "Maslahat: hazm a'zolarini yashiring."
+        },
+        {
+          "t": "mcq",
+          "q": "Baqa yuragida nechta qorincha bor?",
+          "a": [
+            "1 ta",
+            "2 ta",
+            "3 ta"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Baqa nima orqali nafas oladi?",
+          "a": [
+            "Faqat jabra",
+            "O'pka va teri",
+            "Faqat o'pka"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Yangi namunada a'zolar nam, yaltiroq va qizg'ish. Formalin yoki spirtda saqlangan namunada hammasi qattiq, kulrang-qo'ng'ir va o'tkir hidli bo'ladi: ranglarga emas, shakl va joylashuvga qarab toping.",
+        "Urg'ochi baqada bahorda qorin bo'shlig'ini qora-oq uvildiriq to'ldirib turadi. Avval uni olib tashlamaguncha boshqa a'zolar ko'rinmaydi.",
+        "Jigarni ko'pincha o'pka deb adashadilar. O'pka kichikroq, jigar ostida va ancha och rangda.",
+        "Yurak tirik namunada ajratilgandan keyin ham bir muddat urishi mumkin, chunki impuls yurakning o'zida hosil bo'ladi.",
+        "Yorish faqat o'qituvchi nazoratida, maxsus tayyorlangan namunada qilinadi. Qo'lqop va ko'zoynak kiying, tabiatdan baqa tutmang. Ko'ngil aynisa, tashqariga chiqib toza havo oling: bu ko'pchilikda bo'ladi."
+      ]
     },
     {
-     "id": "ribosoma",
-     "name": "Ribosomalar"
+      "id": "kaptar",
+      "grade": 7,
+      "gradeLabel": "7-sinf",
+      "group": "Hayvonlar",
+      "title": "Qush: kaptar",
+      "desc": "Uchishga moslashgan tana: kuchli ko'krak muskullari, kil, havo xaltalari va ikki bo'limli oshqozon.",
+      "icon": "bird",
+      "parts": [
+        {
+          "id": "pat",
+          "name": "Tana va pat qoplami",
+          "info": "Tana suyri shaklda, patlar bilan qoplangan. Patlar issiqlikni saqlaydi. Terisi yupqa va quruq, dum asosida patlarni moylovchi bez bor (kaptarda kuchsiz rivojlangan)."
+        },
+        {
+          "id": "patlar",
+          "name": "Qoqish va dum patlari",
+          "info": "Qoqish patlari — qanotda, uchish kuchini hosil qiladi. Dum patlari burilish va qo'nishda rul vazifasini bajaradi."
+        },
+        {
+          "id": "teri",
+          "name": "Qorin terisi va patlari",
+          "info": "Qorin terisi yupqa. Yorishdan oldin patlar ho'llanadi yoki yulib olinadi."
+        },
+        {
+          "id": "tumshuq",
+          "name": "Tumshuq",
+          "info": "Tumshuq — shox moddadan iborat, tishlari yo'q. Bu tanani yengillashtiradi. Asosidagi oqish qalinlashma mum deyiladi."
+        },
+        {
+          "id": "koz",
+          "name": "Ko'zlar",
+          "info": "Ko'zlar — juda yaxshi rivojlangan, ranglarni aniq ajratadi. Uchinchi qovog'i bor."
+        },
+        {
+          "id": "oyoq",
+          "name": "Oyoqlar",
+          "info": "Oyoqlar — 4 barmoqli, uchi tirnoqli, tangachalar bilan qoplangan. Tangachalar sudralib yuruvchilardan qolgan belgi."
+        },
+        {
+          "id": "kokrak_m",
+          "name": "Katta ko'krak muskullari",
+          "info": "Katta ko'krak muskullari — qanotni pastga tushiradi, tananing eng yirik muskullari. Ostida qanotni ko'taruvchi kichik ko'krak muskuli bor."
+        },
+        {
+          "id": "kil",
+          "name": "To'sh suyagi va kil",
+          "info": "Kil — to'sh suyagining baland qirrasi. Uchish muskullari shu yerga birikadi. Tuyaqushda kil bo'lmaydi."
+        },
+        {
+          "id": "jigildon",
+          "name": "Jig'ildon (ikki bo'lakli)",
+          "info": "Jig'ildon — qizilo'ngachning kengaygan qismi, don yumshaydi. Kaptarda ikki bo'lakli va jo'jalarni boqish uchun «qush suti» ajratadi."
+        },
+        {
+          "id": "kekirdak",
+          "name": "Kekirdak (traxeya)",
+          "info": "Kekirdak — tog'ay halqali nafas yo'li. Pastki uchida sayrash a'zosi — pastki hiqildoq (sirinks) joylashgan."
+        },
+        {
+          "id": "qizilongach",
+          "name": "Qizilo'ngach",
+          "info": "Qizilo'ngach — ovqatni jig'ildonga, undan oshqozonga olib boradi."
+        },
+        {
+          "id": "yurak",
+          "name": "Yurak (4 kamerali)",
+          "info": "Yurak — 4 kamerali, tanaga nisbatan yirik. Arterial va vena qoni aralashmaydi. Tinch holatda ham juda tez uradi."
+        },
+        {
+          "id": "opka",
+          "name": "O'pkalar",
+          "info": "O'pkalar — kichik, zich va g'ovak, orqa devorga yopishgan. Havo ulardan faqat bir yo'nalishda oqadi."
+        },
+        {
+          "id": "havo",
+          "name": "Havo xaltalari (9 ta)",
+          "info": "Havo xaltalari — yupqa tiniq pardali, odatda 9 ta. Nafas olganda ham, chiqarganda ham o'pkadan toza havo o'tishini ta'minlaydi (qo'sh nafas) va tanani sovitadi."
+        },
+        {
+          "id": "jigar",
+          "name": "Jigar",
+          "info": "Jigar — ikki bo'lakli, yirik. Kaptarda o't pufagi bo'lmaydi, o't to'g'ridan-to'g'ri ichakka quyiladi."
+        },
+        {
+          "id": "bezli",
+          "name": "Bezli oshqozon",
+          "info": "Bezli oshqozon — ovqatga kislota va pepsin fermenti ajraladi."
+        },
+        {
+          "id": "muskulli",
+          "name": "Muskulli oshqozon",
+          "info": "Muskulli oshqozon — qalin devorli. Yutilgan mayda toshchalar yordamida donni maydalaydi, tish vazifasini bajaradi."
+        },
+        {
+          "id": "ichak",
+          "name": "Ichak",
+          "info": "Ichak — nisbatan qisqa, kloaka bilan tugaydi. Qoldiq uzoq saqlanmaydi, bu og'irlikni kamaytiradi."
+        },
+        {
+          "id": "meda_osti",
+          "name": "Me'da osti bezi",
+          "info": "Me'da osti bezi — o'n ikki barmoqli ichak qovuzlog'i orasida joylashgan."
+        },
+        {
+          "id": "buyrak",
+          "name": "Buyraklar (uch bo'lakli)",
+          "info": "Buyraklar — uch bo'lakli, tos suyagi chuqurchasida. Siydik pufagi yo'q, siydik kislotasi oq bo'tqa holida chiqadi."
+        },
+        {
+          "id": "umurtqa",
+          "name": "Umurtqa pog'onasi",
+          "info": "Umurtqa pog'onasi — bo'yin qismi juda harakatchan, qolgan qismi asosan birikib ketgan. Ko'p suyaklari ichi havoli."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "kil",
+          "q": "Uchish muskullari birikadigan suyak qirrasini toping.",
+          "hint": "Maslahat: teri va muskullarni oching."
+        },
+        {
+          "t": "find",
+          "part": "muskulli",
+          "q": "Donni toshchalar yordamida maydalaydigan a'zoni toping."
+        },
+        {
+          "t": "find",
+          "part": "havo",
+          "q": "Qo'sh nafasni ta'minlaydigan tiniq xaltalarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Qushning qaysi moslanishi og'irlikni kamaytiradi?",
+          "a": [
+            "Ichi havoli suyaklar",
+            "Qalin yog' qatlami",
+            "Katta siydik pufagi"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Kaptar yuragi necha kamerali?",
+          "a": [
+            "2",
+            "3",
+            "4"
+          ],
+          "c": 2
+        }
+      ],
+      "real": [
+        "Teri ostida darhol to'q qizil katta muskul ko'rinadi. A'zolarga yetish uchun muskul va to'sh suyagini kesib ko'tarish kerak.",
+        "Havo xaltalari juda yupqa: kesish bilan yorilib, xuddi yo'qdek bo'lib qoladi. Ko'rmasangiz xavotir olmang.",
+        "Muskulli oshqozonni kessangiz, ichidan toshcha va don chiqadi, ichki pardasi sariq-yashil va qattiq.",
+        "O'pkani qidirib adashmang: u kichik, och qizil va qovurg'alarga yopishib turadi.",
+        "Ko'chadagi yoki o'lik topilgan qushga tegmang, u kasallik yuqtirishi mumkin. Tovuqni do'kondan olib, oshxonada ham shu a'zolarni ko'rish mumkin."
+      ]
+    },
+    {
+      "id": "quyon",
+      "grade": 7,
+      "gradeLabel": "7-sinf",
+      "group": "Hayvonlar",
+      "title": "Sutemizuvchi: quyon",
+      "desc": "Diafragma, 4 kamerali yurak va o'simlikxo'rga xos ulkan ko'richakni ko'ring.",
+      "icon": "rabbit",
+      "parts": [
+        {
+          "id": "mo",
+          "name": "Tana va mo'yna",
+          "info": "Tana — mo'yna bilan qoplangan. Yung issiqlikni saqlaydi. Bu, sut bilan boqish va doimiy tana harorati bilan birga sutemizuvchilarning belgisi."
+        },
+        {
+          "id": "teri",
+          "name": "Qorin terisi",
+          "info": "Qorin terisi — ostidagi muskuldan oson ajraladi. Yorishdan oldin yungi ho'llanadi."
+        },
+        {
+          "id": "muskul",
+          "name": "Qorin va ko'krak muskullari",
+          "info": "Muskul devori — ko'krak va qorin a'zolarini yopib turadi, o'rtasidagi oq chiziq bo'ylab kesiladi."
+        },
+        {
+          "id": "quloq",
+          "name": "Quloq suprasi",
+          "info": "Quloq suprasi — faqat sutemizuvchilarda rivojlangan. Quyonda tovushni ushlaydi va ortiqcha issiqlikni chiqaradi."
+        },
+        {
+          "id": "koz",
+          "name": "Ko'zlar",
+          "info": "Ko'zlar — boshning ikki yonida, deyarli har tomonni ko'radi. Bu yirtqichdan saqlanishga yordam beradi."
+        },
+        {
+          "id": "qovurga",
+          "name": "Qovurg'alar",
+          "info": "Qovurg'alar — ko'krak qafasini hosil qiladi. Nafas olishda ko'tarilib tushadi."
+        },
+        {
+          "id": "yurak",
+          "name": "Yurak (4 kamerali)",
+          "info": "Yurak — 4 kamerali, ikki qon aylanish doirasi bor. Quyonda daqiqasiga 180–250 marta uradi."
+        },
+        {
+          "id": "opka",
+          "name": "O'pkalar",
+          "info": "O'pkalar — bo'laklarga bo'lingan, och pushti, g'ovak. Ichi alveolalardan iborat."
+        },
+        {
+          "id": "diafragma",
+          "name": "Diafragma",
+          "info": "Diafragma — ko'krak va qorin bo'shlig'ini ajratuvchi muskul. Faqat sutemizuvchilarga xos, nafas olishning asosiy muskuli."
+        },
+        {
+          "id": "jigar",
+          "name": "Jigar va o't pufagi",
+          "info": "Jigar — bir necha bo'lakli, diafragma ostida. O't pufagi yashil, jigar ostida."
+        },
+        {
+          "id": "oshqozon",
+          "name": "Oshqozon",
+          "info": "Oshqozon — bir kamerali, yupqa devorli. Quyonda deyarli doim ovqat bilan to'la bo'ladi."
+        },
+        {
+          "id": "taloq",
+          "name": "Taloq",
+          "info": "Taloq — oshqozon yonidagi uzunchoq to'q qizil a'zo. Qonni filtrlaydi, immunitetda qatnashadi."
+        },
+        {
+          "id": "ingichka",
+          "name": "Ingichka ichak",
+          "info": "Ingichka ichak — uzun, ovqat hazm bo'ladi va qonga so'riladi."
+        },
+        {
+          "id": "kor",
+          "name": "Ko'richak",
+          "info": "Ko'richak — quyonda hazm yo'lining eng katta qismi. Ichidagi bakteriyalar sellulozani parchalaydi. Devori burmali."
+        },
+        {
+          "id": "osimta",
+          "name": "Chuvalchangsimon o'simta",
+          "info": "Chuvalchangsimon o'simta (appendiks) — ko'richakning uchi. Quyonda yirik, limfoid to'qimaga boy."
+        },
+        {
+          "id": "yogon",
+          "name": "Yo'g'on ichak",
+          "info": "Yo'g'on ichak — suv so'riladi va dumaloq najas hosil bo'ladi. Quyon ko'richakdan chiqqan yumshoq najasni qayta yeb, vitamin va oqsil oladi."
+        },
+        {
+          "id": "buyrak",
+          "name": "Buyraklar",
+          "info": "Buyraklar — loviyasimon, bel sohasida. O'ng buyrak chapidan oldinroqda (boshga yaqinroq) joylashgan."
+        },
+        {
+          "id": "siydik",
+          "name": "Siydik yo'llari va pufagi",
+          "info": "Siydik yo'llari orqali siydik pufagiga tushadi. Quyon siydigi loyqa va sarg'ish yoki qizg'ish bo'lishi mumkin."
+        },
+        {
+          "id": "umurtqa",
+          "name": "Umurtqa pog'onasi",
+          "info": "Umurtqa pog'onasi — bo'yin qismida, deyarli barcha sutemizuvchilardagi kabi, 7 ta umurtqa bor."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "diafragma",
+          "q": "Faqat sutemizuvchilarga xos nafas muskulini toping.",
+          "hint": "Maslahat: teri, muskul va qovurg'alarni oching."
+        },
+        {
+          "t": "find",
+          "part": "kor",
+          "q": "Selluloza parchalanadigan eng katta ichakni toping."
+        },
+        {
+          "t": "find",
+          "part": "buyrak",
+          "q": "Siydik hosil qiladigan a'zolarni toping.",
+          "hint": "Maslahat: hazm a'zolarini yashiring."
+        },
+        {
+          "t": "mcq",
+          "q": "Quyonda ko'richak nega katta?",
+          "a": [
+            "O'simlik ovqatini hazm qilish uchun",
+            "Havo saqlash uchun",
+            "Qon hosil qilish uchun"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Sutemizuvchining bo'ynida odatda nechta umurtqa bor?",
+          "a": [
+            "5",
+            "7",
+            "12"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Qorin ochilganda birinchi bo'lib kulrang-yashil, burmali katta ko'richak ko'rinadi. U shishgan yoki kasal emas, normal holati shunday.",
+        "Ichak ichida ovqat va gaz bo'ladi, hidi kuchli. Ichakni teshib qo'ymang, xona shamollatilsin.",
+        "Diafragma yupqa va tiniqroq: qornini ochganda ortida o'pkani ko'rasiz. Teshilsa, o'pka puchayib qoladi.",
+        "Darsda ko'pincha quyon o'rniga kalamush ishlatiladi. Tuzilishi o'xshash, lekin kalamushda o't pufagi yo'q.",
+        "Maktabda tayyor preparat yoki model yetarli. Uy hayvoniga hech qachon zarar yetkazmang."
+      ]
+    },
+    {
+      "id": "yuraklar",
+      "grade": 7,
+      "gradeLabel": "7-sinf",
+      "group": "Hayvonlar",
+      "title": "Yurak evolyutsiyasi: 5 sinf",
+      "desc": "Baliqdan sutemizuvchigacha: kameralar soni va qon aralashishini yonma-yon solishtiring.",
+      "icon": "hearts",
+      "parts": [
+        {
+          "id": "baliq",
+          "name": "Baliq: 2 kamera",
+          "info": "Baliq yuragi: 1 bo'lmacha + 1 qorincha. Yurakdan faqat vena qoni (binafsha) o'tadi. Qon jabrada kislorodga to'yinadi, qon aylanish doirasi bitta."
+        },
+        {
+          "id": "amfibiya",
+          "name": "Suvda va quruqda yashovchi: 3 kamera",
+          "info": "Baqa yuragi: 2 bo'lmacha + 1 qorincha. Qorinchada arterial va vena qoni qisman aralashadi. Doirasi ikkita."
+        },
+        {
+          "id": "reptiliya",
+          "name": "Sudralib yuruvchi: 3 kamera, chala to'siq",
+          "info": "Kaltakesak yuragi: 2 bo'lmacha + chala to'siqli qorincha. Qon kamroq aralashadi. Istisno: timsohda to'siq to'liq, yuragi 4 kamerali."
+        },
+        {
+          "id": "qush",
+          "name": "Qush: 4 kamera, o‘ng aorta yoyi",
+          "info": "Qush yuragi: 2 bo'lmacha + 2 qorincha, qon aralashmaydi. Aorta yoyi o'ng tomonga buriladi. Tana harorati doimiy."
+        },
+        {
+          "id": "sutemizuvchi",
+          "name": "Sutemizuvchi: 4 kamera, chap aorta yoyi",
+          "info": "Sutemizuvchi yuragi: 2 bo'lmacha + 2 qorincha, qon aralashmaydi. Aorta yoyi chap tomonga buriladi. Chap qorincha devori qalinroq."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "baliq",
+          "q": "Ikki kamerali yurakni toping."
+        },
+        {
+          "t": "find",
+          "part": "reptiliya",
+          "q": "Qorinchasida chala to'siq bor yurakni toping."
+        },
+        {
+          "t": "find",
+          "part": "qush",
+          "q": "Aorta yoyi o‘ngga burilgan to‘rt kamerali yurakni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Qaysi hayvonda qon qorinchada aralashadi?",
+          "a": [
+            "Baqa",
+            "Kaptar",
+            "Mushuk"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Qaysi sudralib yuruvchining yuragi 4 kamerali?",
+          "a": [
+            "Kaltakesak",
+            "Timsoh",
+            "Toshbaqa"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Bu taqqoslash modeli: yuraklar bir xil kattalikda chizilgan. Aslida baqa yuragi 1 sm atrofida, otniki esa futbol to'pidan katta.",
+        "Qizil va binafsha ranglar shartli: arterial qon och qizil, vena qoni to'q olcharang bo'ladi, ko'k yoki binafsha qon yo'q.",
+        "Model o'rtasidan kesib ko'rsatilgan: chizmalardagidek, hayvonning o'ng tomoni ekranda chapda.",
+        "Qo'y yoki mol yuragini go'sht do'konidan olib, to'rt kamerasini darsda ko'rish mumkin."
+      ]
+    },
+    {
+      "id": "skelet",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Odam skeleti",
+      "desc": "Teri ostidagi suyaklarni oching: bosh suyagi, umurtqa, qovurg'alar.",
+      "icon": "bone",
+      "parts": [
+        {
+          "id": "bosh",
+          "name": "Bosh suyagi"
+        },
+        {
+          "id": "jag",
+          "name": "Pastki jag'"
+        },
+        {
+          "id": "umurtqa",
+          "name": "Umurtqa pog'onasi"
+        },
+        {
+          "id": "qovurga",
+          "name": "Qovurg'alar"
+        },
+        {
+          "id": "tosh",
+          "name": "To'sh suyagi"
+        },
+        {
+          "id": "omrov",
+          "name": "O'mrov suyagi"
+        },
+        {
+          "id": "kurak",
+          "name": "Kurak"
+        },
+        {
+          "id": "yelka",
+          "name": "Yelka suyagi"
+        },
+        {
+          "id": "bilak",
+          "name": "Bilak suyaklari"
+        },
+        {
+          "id": "qolp",
+          "name": "Qo'l panjasi"
+        },
+        {
+          "id": "tos",
+          "name": "Tos suyaklari"
+        },
+        {
+          "id": "son",
+          "name": "Son suyagi"
+        },
+        {
+          "id": "tizza",
+          "name": "Tizza qopqog'i"
+        },
+        {
+          "id": "boldir",
+          "name": "Boldir suyaklari"
+        },
+        {
+          "id": "oyoqp",
+          "name": "Oyoq panjasi"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "son",
+          "q": "Tanadagi eng uzun suyakni toping."
+        },
+        {
+          "t": "find",
+          "part": "bosh",
+          "q": "Miyani himoya qiladigan suyakni toping."
+        },
+        {
+          "t": "find",
+          "part": "qovurga",
+          "q": "Yurak va o'pkani o'rab turgan suyaklarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Katta yoshdagi odam skeletida taxminan nechta suyak bor?",
+          "a": [
+            "106",
+            "206",
+            "306"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Qovurg'alar necha juft?",
+          "a": [
+            "10",
+            "12",
+            "14"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Tirik suyak oppoq emas: u sarg'ish-pushti, nam va ichida qizil ilik bor. Oq rang tozalangan namunada bo'ladi.",
+        "Sinfdagi plastmassa skeletda suyaklar sim bilan bog'langan. Tanada ularni paylar va tog'aylar ushlab turadi.",
+        "Yangi tug'ilgan bolada suyak bo'laklari ko'proq (270 atrofida), keyin ular birikib 206 taga yetadi."
+      ]
+    },
+    {
+      "id": "muskul",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Muskullar tizimi",
+      "desc": "Haqiqiy skan asosidagi muskullar: qatlamlarni ochib, suyakkacha tushing.",
+      "icon": "muscle",
+      "parts": [
+        {
+          "id": "mimika",
+          "name": "Mimika muskullari",
+          "info": "Mimika muskullari — yuz ifodasini hosil qiladi. Bir uchi suyakka, ikkinchisi teriga birikadi."
+        },
+        {
+          "id": "chaynov",
+          "name": "Chaynov muskullari",
+          "info": "Chaynov va chakka muskullari — pastki jag'ni ko'taradi. Tishni qissangiz, chakkangizda qattiqlashganini sezasiz."
+        },
+        {
+          "id": "boyin",
+          "name": "To'sh-o'mrov-so'rg'ichsimon muskul",
+          "info": "Bo'yin yonidagi muskul — boshni egadi va buradi. Boshni yonga bursangiz, bo'yinda aniq ko'rinadi."
+        },
+        {
+          "id": "trapetsiya",
+          "name": "Trapetsiyasimon muskul",
+          "info": "Trapetsiyasimon muskul — bo'yin va orqaning yuqori qismida. Kurakni ko'taradi, yaqinlashtiradi va tushiradi."
+        },
+        {
+          "id": "delta",
+          "name": "Deltasimon muskul",
+          "info": "Deltasimon muskul — yelkani qoplaydi, qo'lni yon tomonga ko'taradi."
+        },
+        {
+          "id": "kokrak",
+          "name": "Katta ko'krak muskuli",
+          "info": "Katta ko'krak muskuli — qo'lni tanaga yaqinlashtiradi va ichkariga buradi."
+        },
+        {
+          "id": "tishsimon",
+          "name": "Oldingi tishsimon muskul",
+          "info": "Oldingi tishsimon muskul — qovurg'alardan kurakka boradi, kurakni oldinga tortadi."
+        },
+        {
+          "id": "bitseps",
+          "name": "Yelkaning ikki boshli muskuli (bitseps)",
+          "info": "Bitseps — qo'lni tirsakdan bukadi. Tritsepsga qarama-qarshi ishlaydi (antagonist)."
+        },
+        {
+          "id": "tritseps",
+          "name": "Yelkaning uch boshli muskuli (tritseps)",
+          "info": "Tritseps — qo'lni tirsakdan yozadi. Yelkaning orqa tomonida."
+        },
+        {
+          "id": "bilak",
+          "name": "Bilak muskullari",
+          "info": "Bilak muskullari — uzun paylar orqali kaft va barmoqlarni bukadi va yozadi."
+        },
+        {
+          "id": "qorin",
+          "name": "Qorinning to'g'ri muskuli",
+          "info": "Qorinning to'g'ri muskuli — gavdani oldinga bukadi. Ko'ndalang paylar uni bo'laklarga ajratadi."
+        },
+        {
+          "id": "qiya",
+          "name": "Qorinning tashqi qiyshiq muskuli",
+          "info": "Tashqi qiyshiq muskul — gavdani buradi va yonga egadi, qorin a'zolarini ushlab turadi."
+        },
+        {
+          "id": "orqa",
+          "name": "Orqaning serbar muskuli",
+          "info": "Orqaning serbar muskuli — ko'tarilgan qo'lni pastga va orqaga tortadi. Turnikda tortilishda asosiy ish bajaradi."
+        },
+        {
+          "id": "dumba",
+          "name": "Dumba muskullari",
+          "info": "Dumba muskullari — tananing eng yirik muskullaridan. Sonni yozadi, tik turish va zinadan chiqishda ishlaydi."
+        },
+        {
+          "id": "tortbosh",
+          "name": "Sonning to'rt boshli muskuli",
+          "info": "To'rt boshli muskul — oyoqni tizzadan yozadi. Sonning old tomonida, to'rtta boshdan iborat."
+        },
+        {
+          "id": "tikuvchi",
+          "name": "Tikuvchi muskul",
+          "info": "Tikuvchi muskul — odam tanasidagi eng uzun muskul. Sonni qiya kesib o'tadi."
+        },
+        {
+          "id": "ikkibosh",
+          "name": "Sonning orqa muskullari",
+          "info": "Sonning ikki boshli, yarim payli va yarim pardali muskullari — oyoqni tizzadan bukadi."
+        },
+        {
+          "id": "yaqin",
+          "name": "Sonni yaqinlashtiruvchi muskullar",
+          "info": "Yaqinlashtiruvchi muskullar — sonning ichki tomonida, oyoqlarni bir-biriga yaqinlashtiradi."
+        },
+        {
+          "id": "boldir",
+          "name": "Boldir muskuli",
+          "info": "Boldir va kambalasimon muskullar — tovonni ko'taradi, yurish, yugurish va sakrashda ishlaydi."
+        },
+        {
+          "id": "oldboldir",
+          "name": "Boldirning oldingi va yon muskullari",
+          "info": "Oldingi va yon muskullar — oyoq panjasini yuqoriga ko'taradi va buradi."
+        },
+        {
+          "id": "axill",
+          "name": "Axill payi",
+          "info": "Axill (tovon) payi — tanadagi eng yo'g'on va kuchli pay. Boldir muskulini tovon suyagiga biriktiradi."
+        },
+        {
+          "id": "pay",
+          "name": "Pay va fassiyalar",
+          "info": "Pay va fassiyalar — zich biriktiruvchi to'qima, oqish rangda. Cho'zilmaydi, muskul kuchini suyakka uzatadi."
+        },
+        {
+          "id": "boshqa",
+          "name": "Boshqa muskullar",
+          "info": "Odam tanasida 600 dan ortiq skelet muskuli bor. Bu yerda kaft, panja, kurak va bo'yinning mayda muskullari."
+        },
+        {
+          "id": "suyak",
+          "name": "Skelet",
+          "info": "Skelet — muskullar birikadigan tayanch. Muskul faqat tortadi, itara olmaydi, shuning uchun ular juft-juft ishlaydi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "bitseps",
+          "q": "Qo‘lni tirsakdan bukadigan muskulni toping.",
+          "hint": "Maslahat: yuza qatlamni oching."
+        },
+        {
+          "t": "find",
+          "part": "axill",
+          "q": "Tanadagi eng yo‘g‘on payni toping.",
+          "hint": "Maslahat: modelni orqa tomonga aylantiring."
+        },
+        {
+          "t": "find",
+          "part": "tortbosh",
+          "q": "Oyoqni tizzadan yozadigan muskulni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Bitsepsning antagonisti qaysi muskul?",
+          "a": [
+            "Tritseps",
+            "Deltasimon",
+            "Trapetsiyasimon"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Tanadagi eng uzun muskul qaysi?",
+          "a": [
+            "Tikuvchi muskul",
+            "Boldir muskuli",
+            "To'g'ri muskul"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Tirik muskul to'q qizil va nam, paylar yaltiroq oq bo'ladi. Buni mol yoki qo'y go'shtida ko'rishingiz mumkin.",
+        "Haqiqiy tanada muskullar ustini teri, sariq yog' qatlami va oq fassiya qoplaydi. Bu modelda ular olib tashlangan.",
+        "Anatomiya muzeyidagi namunalar formalin tufayli kulrang-jigarrang va quruqroq ko'rinadi.",
+        "Model bitta katta yoshli odamning skani asosida. Har odamda muskul hajmi va mayda tafsilotlari farq qiladi."
+      ]
+    },
+    {
+      "id": "tana",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Odam tanasi: hammasi birga",
+      "desc": "Skelet ichida miya, yurak, o'pka va boshqa a'zolar o'z joyida. Qatlamlarni ochib ko'ring.",
+      "icon": "body",
+      "parts": [
+        {
+          "id": "skelet",
+          "name": "Skelet"
+        },
+        {
+          "id": "miya",
+          "name": "Bosh miya"
+        },
+        {
+          "id": "yurak",
+          "name": "Yurak va qon tomirlari"
+        },
+        {
+          "id": "nafas",
+          "name": "O'pka va nafas yo'llari"
+        },
+        {
+          "id": "hazm",
+          "name": "Hazm qilish a'zolari"
+        },
+        {
+          "id": "buyrak",
+          "name": "Ayirish a'zolari"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "yurak",
+          "q": "Qonni butun tanaga haydaydigan a‘zoni toping.",
+          "hint": "Maslahat: qatlamni ochib, skeletni yashiring."
+        },
+        {
+          "t": "find",
+          "part": "miya",
+          "q": "Butun tanani boshqaradigan a‘zoni toping."
+        },
+        {
+          "t": "find",
+          "part": "hazm",
+          "q": "Ovqatni hazm qiladigan a'zolarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Diafragma qaysi ikki bo'shliqni ajratadi?",
+          "a": [
+            "Ko'krak va qorin",
+            "Bosh va ko'krak",
+            "Qorin va tos"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Qaysi a'zo ko'krak qafasida joylashgan?",
+          "a": [
+            "Jigar",
+            "Yurak",
+            "Buyrak"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Haqiqiy tanada a'zolar zich joylashgan, orasida yog', pardalar va suyuqlik bor. Bo'sh joy deyarli yo'q.",
+        "Bu modelda teri, muskul va yog' ko'rsatilmagan. Muskullarni alohida mavzuda ko'ring.",
+        "A'zolarning kattaligi va joyi har odamda biroz farq qiladi."
+      ]
+    },
+    {
+      "id": "yurak",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Yurak va qon aylanishi",
+      "desc": "Uruvchi yurakni kesib, kameralar va qon oqimini kuzating.",
+      "icon": "heart",
+      "parts": [
+        {
+          "id": "miokard",
+          "name": "Yurak devori (miokard)"
+        },
+        {
+          "id": "ong_b",
+          "name": "O'ng bo'lmacha"
+        },
+        {
+          "id": "chap_b",
+          "name": "Chap bo'lmacha"
+        },
+        {
+          "id": "ong_q",
+          "name": "O'ng qorincha"
+        },
+        {
+          "id": "chap_q",
+          "name": "Chap qorincha"
+        },
+        {
+          "id": "aorta",
+          "name": "Aorta"
+        },
+        {
+          "id": "opka_a",
+          "name": "O'pka arteriyasi"
+        },
+        {
+          "id": "opka_v",
+          "name": "O'pka venalari"
+        },
+        {
+          "id": "kovak",
+          "name": "Kovak venalar"
+        },
+        {
+          "id": "toj",
+          "name": "Toj arteriyalar"
+        },
+        {
+          "id": "yvena",
+          "name": "Yurak venalari"
+        },
+        {
+          "id": "klapan",
+          "name": "O'pka arteriyasi klapani"
+        },
+        {
+          "id": "sorgich",
+          "name": "So'rg'ichsimon mushaklar"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "chap_q",
+          "q": "Qonni butun tanaga haydaydigan kamerani toping.",
+          "hint": "Maslahat: qatlamni ochib (yurakni kesib), devorning chap pastki ichki qismini bosing."
+        },
+        {
+          "t": "find",
+          "part": "aorta",
+          "q": "Tanadagi eng yirik arteriyani toping."
+        },
+        {
+          "t": "find",
+          "part": "kovak",
+          "q": "Tanadan qonni o'ng bo'lmachaga olib keladigan venalarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Tinch holatda yurak bir daqiqada taxminan necha marta uradi?",
+          "a": [
+            "30–40",
+            "60–80",
+            "150–200"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Kislorodga boy qon tanaga qaysi tomir orqali chiqadi?",
+          "a": [
+            "Aorta",
+            "O'pka arteriyasi",
+            "Kovak vena"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Haqiqiy yurak musht kattaligida, 250–350 g. Yuzasida sariq yog' ko'p bo'ladi, bu normal.",
+        "Qon ko'k bo'lmaydi: vena qoni to'q olcharang. «Haqiqiy rangda ko'rish» tugmasini bosing.",
+        "Qo'y yoki mol yuragini kesganda qotgan qora qon laxtalari chiqadi, avval suv bilan yuviladi.",
+        "Klapan iplari oq va juda pishiq. Chap qorincha devori o'ngnikidan taxminan uch barobar qalin, buni barmoq bilan sezasiz."
+      ]
+    },
+    {
+      "id": "miya",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Bosh miya",
+      "desc": "Miya bo'laklari, miyacha va miya ustunini o'rtasidan kesib ko'ring.",
+      "icon": "brain",
+      "parts": [
+        {
+          "id": "peshona",
+          "name": "Peshona bo'lagi"
+        },
+        {
+          "id": "tepa",
+          "name": "Tepa bo'lagi"
+        },
+        {
+          "id": "chakka",
+          "name": "Chakka bo'lagi"
+        },
+        {
+          "id": "ensa",
+          "name": "Ensa bo'lagi"
+        },
+        {
+          "id": "oqmodda",
+          "name": "Oq modda"
+        },
+        {
+          "id": "miyacha",
+          "name": "Miyacha"
+        },
+        {
+          "id": "korik",
+          "name": "Varoliy ko'prigi"
+        },
+        {
+          "id": "uzunchoq",
+          "name": "Uzunchoq miya"
+        },
+        {
+          "id": "orta",
+          "name": "O'rta miya"
+        },
+        {
+          "id": "talamus",
+          "name": "Oraliq miya"
+        },
+        {
+          "id": "qadoq",
+          "name": "Qadoqsimon tana"
+        },
+        {
+          "id": "qorincha",
+          "name": "Miya qorinchalari"
+        },
+        {
+          "id": "limbik",
+          "name": "Limbik tizim"
+        },
+        {
+          "id": "yadrolar",
+          "name": "Po'stloq osti yadrolari"
+        },
+        {
+          "id": "korish",
+          "name": "Ko‘ruv nervlari"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "miyacha",
+          "q": "Muvozanatni saqlaydigan qismni toping."
+        },
+        {
+          "t": "find",
+          "part": "ensa",
+          "q": "Ko'rish markazi joylashgan bo'lakni toping."
+        },
+        {
+          "t": "find",
+          "part": "uzunchoq",
+          "q": "Nafas va yurak urishi markazlari joylashgan qismni toping.",
+          "hint": "Maslahat: miya ustunining eng pastki qismiga qarang."
+        },
+        {
+          "t": "mcq",
+          "q": "Bosh miyaning katta yarim sharlari nechta?",
+          "a": [
+            "1 ta",
+            "2 ta",
+            "4 ta"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Eshitish markazi qaysi bo‘lakda joylashgan?",
+          "a": [
+            "Ensa",
+            "Chakka",
+            "Peshona"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Tirik miya pushti-kulrang va yumshoq, quyuq jeledek. Muzeydagi miya formalinda qotgani uchun och jigarrang va qattiq.",
+        "Miya bo'laklari tabiatda har xil rangda emas, chegaralarini egatlar bo'yicha topasiz.",
+        "Ustini uch qavat parda va ko'p qon tomirlari qoplaydi, kesishdan oldin ular shilib olinadi.",
+        "Kesganda po'stloq kulrang, ichi oq ko'rinadi."
+      ]
+    },
+    {
+      "id": "nafas",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Nafas olish tizimi",
+      "desc": "Nafas olayotgan o'pka, traxeya va bronxlar daraxti, diafragma.",
+      "icon": "lung",
+      "parts": [
+        {
+          "id": "hiqildoq",
+          "name": "Hiqildoq"
+        },
+        {
+          "id": "traxeya",
+          "name": "Traxeya (kekirdak)"
+        },
+        {
+          "id": "bronx",
+          "name": "Bronxlar daraxti"
+        },
+        {
+          "id": "ong_opka",
+          "name": "O'ng o'pka"
+        },
+        {
+          "id": "chap_opka",
+          "name": "Chap o'pka"
+        },
+        {
+          "id": "diafragma",
+          "name": "Diafragma"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "traxeya",
+          "q": "Havoni o‘pkaga olib boradigan tog‘ayli nayni toping."
+        },
+        {
+          "t": "find",
+          "part": "diafragma",
+          "q": "Nafas olishda asosiy ish bajaradigan gumbazsimon muskulni toping."
+        },
+        {
+          "t": "find",
+          "part": "chap_opka",
+          "q": "Ikki bo'lakdan iborat o'pkani toping.",
+          "hint": "Maslahat: odam bizga qarab turibdi, uning chap tomoni ekranda o'ngda."
+        },
+        {
+          "t": "mcq",
+          "q": "O'ng o'pka necha bo'lakdan iborat?",
+          "a": [
+            "2 ta",
+            "3 ta",
+            "4 ta"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Gaz almashinuvi o'pkaning qayerida bo'ladi?",
+          "a": [
+            "Bronxlarda",
+            "Alveolalarda",
+            "Traxeyada"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Sog'lom o'pka pushti va g'ovak, bosganda gubkadek qaytadi. Shahar aholisi va chekuvchilarda qora dog'lar bo'ladi.",
+        "Ko'krak qafasi ochilganda o'pka puchayib, kichrayib qoladi, chunki uni cho'zib turgan bosim yo'qoladi.",
+        "Traxeya halqalari orqa tomonda ochiq, shuning uchun qizilo'ngach ovqat o'tganda kengaya oladi."
+      ]
+    },
+    {
+      "id": "hazm",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Hazm qilish tizimi",
+      "desc": "Qizilo'ngachdan to'g'ri ichakkacha: oshqozon, jigar, ichaklar.",
+      "icon": "stomach",
+      "parts": [
+        {
+          "id": "qizilongach",
+          "name": "Qizilo'ngach"
+        },
+        {
+          "id": "oshqozon",
+          "name": "Oshqozon"
+        },
+        {
+          "id": "jigar",
+          "name": "Jigar"
+        },
+        {
+          "id": "otpufak",
+          "name": "O't pufagi"
+        },
+        {
+          "id": "meda_osti",
+          "name": "Me'da osti bezi"
+        },
+        {
+          "id": "onikki",
+          "name": "O'n ikki barmoqli ichak"
+        },
+        {
+          "id": "ingichka",
+          "name": "Ingichka ichak"
+        },
+        {
+          "id": "yogon",
+          "name": "Yo'g'on ichak"
+        },
+        {
+          "id": "korichak",
+          "name": "Chuvalchangsimon o‘simta"
+        },
+        {
+          "id": "togri",
+          "name": "To'g'ri ichak"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "jigar",
+          "q": "Tanadagi eng yirik bezni toping."
+        },
+        {
+          "t": "find",
+          "part": "oshqozon",
+          "q": "Ovqat kislotali shira bilan aralashadigan a‘zoni toping."
+        },
+        {
+          "t": "find",
+          "part": "ingichka",
+          "q": "Moddalar qonga so‘riladigan eng uzun ichakni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "O't suyuqligi qayerda ishlab chiqariladi?",
+          "a": [
+            "O't pufagida",
+            "Jigarda",
+            "Oshqozonda"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Insulin gormonini qaysi a‘zo ishlab chiqaradi?",
+          "a": [
+            "Me'da osti bezi",
+            "Jigar",
+            "Oshqozon"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Ichaklar tirik holda nam, yaltiroq va pushti-kulrang bo'ladi, ustida mayda qon tomirlari ko'rinadi. Ular o'z-o'zidan qimirlaydi (peristaltika).",
+        "Ichaklar tartibsiz emas: ularni charvi pardasi ushlab turadi. Old tomondan sariq yog'li charvi yopib turadi, modelda u yo'q.",
+        "Ingichka ichak o'limdan keyin bo'shashib, 6–7 metrga cho'ziladi. Tirik odamda 3–5 metr atrofida.",
+        "Hid va ichidagi ovqat qoldig'i normal holat. Darsda faqat veterinariya tekshiruvidan o'tgan hayvon a'zolari ishlatiladi.",
+        "Ichak ichki devorini «Ichak ichi: vorsinkalar» mavzusida yaqindan ko'ring."
+      ]
+    },
+    {
+      "id": "buyrak",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "Odam anatomiyasi",
+      "title": "Ayirish tizimi",
+      "desc": "Buyraklar, siydik yo'llari, qovuq va buyrak usti bezlari.",
+      "icon": "kidney",
+      "parts": [
+        {
+          "id": "buyraklar",
+          "name": "Buyraklar"
+        },
+        {
+          "id": "siydik_yoli",
+          "name": "Siydik yo'llari"
+        },
+        {
+          "id": "qovuq",
+          "name": "Siydik pufagi (qovuq)"
+        },
+        {
+          "id": "usti_bez",
+          "name": "Buyrak usti bezlari"
+        },
+        {
+          "id": "aorta",
+          "name": "Aorta"
+        },
+        {
+          "id": "kovak",
+          "name": "Pastki kovak vena"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "buyraklar",
+          "q": "Qonni filtrlab siydik hosil qiladigan a‘zoni toping."
+        },
+        {
+          "t": "find",
+          "part": "qovuq",
+          "q": "Siydik to‘planadigan a‘zoni toping."
+        },
+        {
+          "t": "find",
+          "part": "usti_bez",
+          "q": "Adrenalin ishlab chiqaradigan bezni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Buyrakning tuzilish va ish birligi nima?",
+          "a": [
+            "Neyron",
+            "Nefron",
+            "Alveola"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Siydik buyrakdan qovuqqa nima orqali boradi?",
+          "a": [
+            "Siydik yo'li",
+            "Kovak vena",
+            "Aorta"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Buyrak atrofida qalin oq yog' qatlami bo'ladi, avval uni tozalash kerak.",
+        "Haqiqiy buyrak to'q qizil-jigarrang, silliq va yaltiroq parda bilan qoplangan. Uzunligi 10–12 sm.",
+        "Uzunasiga kesilsa, po'stloq, piramidalar va jom ko'rinadi. Ichki tuzilishini «Nefron» mavzusida ko'ring.",
+        "O'ng buyrak chapidan biroz pastroq, chunki ustida jigar bor."
+      ]
+    },
+    {
+      "id": "teri",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "Teri tuzilishi",
+      "desc": "Epidermis, derma, soch, ter va yog' bezlari, tomirlar va sezgi retseptorlari.",
+      "icon": "skin",
+      "parts": [
+        {
+          "id": "shox_qavat",
+          "name": "Shox qavat",
+          "info": "Shox qavat — o'lik, yassi hujayralardan iborat. Doim qipiqlanib, yangilanib turadi, suv va mikroblarni o'tkazmaydi."
+        },
+        {
+          "id": "epidermis",
+          "name": "Epidermis",
+          "info": "Epidermis — terining ustki qavati, qon tomiri yo'q. Pastki qatlamida hujayralar bo'linadi va melanin pigmenti hosil bo'ladi."
+        },
+        {
+          "id": "derma",
+          "name": "Asl teri (derma)",
+          "info": "Derma — kollagen va elastin tolalari teriga mustahkamlik va egiluvchanlik beradi. Qon tomirlari, bezlar, soch ildizi va retseptorlar shu yerda."
+        },
+        {
+          "id": "yog",
+          "name": "Teri osti yog' qavati",
+          "info": "Yog' qavati (gipoderma) — issiqlikni saqlaydi, zarbni yumshatadi va energiya zaxirasi hisoblanadi."
+        },
+        {
+          "id": "soch",
+          "name": "Soch va soch ildizi",
+          "info": "Soch — shox moddadan (keratindan) iborat. Ildizi soch xaltachasida, pastki kengaygan qismi (piyozcha) hisobiga o'sadi."
+        },
+        {
+          "id": "yog_bezi",
+          "name": "Yog' bezi",
+          "info": "Yog' bezi — soch xaltachasiga ochiladi. Teri yog'i soch va terini yumshatadi. Yo'li to'silsa, husnbuzar paydo bo'ladi."
+        },
+        {
+          "id": "muskul",
+          "name": "Sochni ko'taruvchi muskul",
+          "info": "Sochni ko'taruvchi muskul — sovqotganda yoki qo'rqqanda qisqaradi va «tuk tikrayadi»."
+        },
+        {
+          "id": "ter_bezi",
+          "name": "Ter bezi",
+          "info": "Ter bezi — koptokchadek o'ralgan naycha. Ter bug'lanib, tanani sovitadi va suv, tuz hamda ozroq mochevinani chiqaradi."
+        },
+        {
+          "id": "tomir",
+          "name": "Qon tomirlari",
+          "info": "Teri tomirlari — issiqda kengayib issiqlik chiqaradi (yuz qizaradi), sovuqda torayib issiqlikni saqlaydi."
+        },
+        {
+          "id": "retseptor",
+          "name": "Nervlar va retseptorlar",
+          "info": "Retseptorlar — tegish, bosim, harorat va og'riqni sezadi. Chuqurdagi qatlamli tanacha (Pachini) bosim va tebranishni sezadi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "ter_bezi",
+          "q": "Tanani sovitishda qatnashadigan bezni toping."
+        },
+        {
+          "t": "find",
+          "part": "epidermis",
+          "q": "Qon tomiri bo‘lmagan, melanin hosil qiladigan qavatni toping."
+        },
+        {
+          "t": "find",
+          "part": "yog_bezi",
+          "q": "Soch xaltachasiga ochiladigan bezni toping.",
+          "hint": "Maslahat: derma ichini oching."
+        },
+        {
+          "t": "mcq",
+          "q": "Teriga rang beruvchi pigment qaysi?",
+          "a": [
+            "Gemoglobin",
+            "Melanin",
+            "Xlorofill"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Issiqda teri tomirlari nima qiladi?",
+          "a": [
+            "Kengayadi",
+            "Torayadi",
+            "O'zgarmaydi"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Terining qalinligi joyiga qarab 0,5 mm dan (qovoq) 4 mm gacha (tovon, orqa). Model juda kattalashtirilgan bo'lak.",
+        "Mikroskop preparatida ranglar boshqacha: gematoksilin-eozin bo'yog'ida epidermis binafsha, derma pushti, yog' hujayralari esa oq bo'shliq bo'lib ko'rinadi.",
+        "Bitta kesmada soch ildizi, ter bezi va yog' bezi birga chiqishi shart emas, odatda ularning faqat bo'laklari ko'rinadi.",
+        "Ko'k tomir bu yerda venani bildiradi. Haqiqiy vena qoni to'q qizil: «Haqiqiy rangda ko'rish» tugmasini bosing."
+      ]
+    },
+    {
+      "id": "qon",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "Qon tarkibi",
+      "desc": "Tomir ichiga kiring: eritrotsitlar, besh xil leykotsit, trombotsitlar va plazma.",
+      "icon": "blood",
+      "parts": [
+        {
+          "id": "devor",
+          "name": "Tomir devori",
+          "info": "Tomir devori — muskul va biriktiruvchi to'qimadan iborat. Arteriyada qalin, venada yupqaroq."
+        },
+        {
+          "id": "endoteliy",
+          "name": "Endoteliy",
+          "info": "Endoteliy — tomir ichini qoplagan bir qavat yassi hujayralar. Silliqligi qon ivib qolmasligiga yordam beradi. Kapillyar devori faqat shu qavatdan iborat."
+        },
+        {
+          "id": "plazma",
+          "name": "Plazma",
+          "info": "Plazma — qonning suyuq qismi (55% atrofida). 90% dan ko'prog'i suv, qolgani oqsillar, glyukoza, tuzlar va gormonlar."
+        },
+        {
+          "id": "eritrotsit",
+          "name": "Eritrotsitlar",
+          "info": "Eritrotsitlar — ikki tomoni botiq, yadrosiz hujayralar (7–8 mkm). 1 mm³ qonda 4–6 million. Gemoglobin kislorodni tashiydi. 120 kun atrofida yashaydi."
+        },
+        {
+          "id": "trombotsit",
+          "name": "Trombotsitlar",
+          "info": "Trombotsitlar — hujayra bo'laklari, yadrosi yo'q. 1 mm³ qonda 150–400 ming. Jarohatda qon ivishini boshlab beradi."
+        },
+        {
+          "id": "neytrofil",
+          "name": "Neytrofil",
+          "info": "Neytrofil — eng ko'p leykotsit (50–70%). Yadrosi 3–5 bo'lakli. Bakteriyalarni yutib yo'q qiladi (fagotsitoz)."
+        },
+        {
+          "id": "limfotsit",
+          "name": "Limfotsit",
+          "info": "Limfotsit — yadrosi yirik va dumaloq (leykotsitlarning 20–40%). B-limfotsitlar antitana hosil qiladi, T-limfotsitlar zararlangan hujayralarni yo'q qiladi."
+        },
+        {
+          "id": "monotsit",
+          "name": "Monotsit",
+          "info": "Monotsit — eng yirik leykotsit, yadrosi loviyasimon. To'qimaga chiqib, makrofagga aylanadi."
+        },
+        {
+          "id": "eozinofil",
+          "name": "Eozinofil",
+          "info": "Eozinofil — donachalari to'q sariq-qizil bo'yaladi, yadrosi ikki bo'lakli. Parazitlarga qarshi kurashadi, allergiyada ko'payadi."
+        },
+        {
+          "id": "bazofil",
+          "name": "Bazofil",
+          "info": "Bazofil — eng kam uchraydigan leykotsit (1% gacha), donachalari to'q binafsha. Gistamin ajratib, yallig'lanishni kuchaytiradi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "eritrotsit",
+          "q": "Kislorod tashuvchi hujayralarni toping."
+        },
+        {
+          "t": "find",
+          "part": "trombotsit",
+          "q": "Qon ivishini boshlaydigan mayda bo‘lakchalarni toping."
+        },
+        {
+          "t": "find",
+          "part": "limfotsit",
+          "q": "Yirik dumaloq yadroli, antitana hosil qiluvchi hujayrani toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Eritrotsitda nima yo'q?",
+          "a": [
+            "Gemoglobin",
+            "Yadro",
+            "Membrana"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Eng ko'p uchraydigan leykotsit qaysi?",
+          "a": [
+            "Neytrofil",
+            "Bazofil",
+            "Monotsit"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Mikroskopda bo'yalmagan leykotsit deyarli ko'rinmaydi. Binafsha yadro va rangli donachalar bo'yoqdan (Romanovskiy–Gimza) hosil bo'ladi.",
+        "Surtmada 500–1000 ta eritrotsitga bitta leykotsit to'g'ri keladi, uni qidirish kerak. Modelda hammasi bir joyga yig'ilgan.",
+        "Eritrotsit yakka holda och sarg'ish-pushti ko'rinadi. Qon to'q qizil, chunki ular juda ko'p.",
+        "Darsda faqat tayyor preparat ishlating. Birovning qoniga qo'lqopsiz tegmang, ignani hech qachon boshqa odam bilan almashmang.",
+        "Qonni ko'rganda bosh aylanishi mumkin, bu ko'pchilikda uchraydi: o'tiring va boshqa tomonga qarang."
+      ]
+    },
+    {
+      "id": "koz",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "Ko'z tuzilishi",
+      "desc": "Ko'zni o'rtasidan kesing, yorug'likni o'zgartirib qorachiqni kuzating.",
+      "icon": "eye",
+      "parts": [
+        {
+          "id": "sklera",
+          "name": "Oqsil parda (sklera)",
+          "info": "Oqsil parda — ko'zning mustahkam tashqi qobig'i, shaklini saqlaydi va himoya qiladi."
+        },
+        {
+          "id": "shox",
+          "name": "Shox parda",
+          "info": "Shox parda — tiniq old qism, qon tomiri yo'q. Yorug'likni eng kuchli sindiradigan qism."
+        },
+        {
+          "id": "rangdor",
+          "name": "Rangdor parda",
+          "info": "Rangdor parda — ko'z rangini belgilaydi (melanin miqdoriga bog'liq). Muskullari qorachiqni toraytiradi yoki kengaytiradi."
+        },
+        {
+          "id": "qorachiq",
+          "name": "Qorachiq",
+          "info": "Qorachiq — rangdor parda o'rtasidagi teshik. Yorug'da torayadi, qorong'ida kengayadi."
+        },
+        {
+          "id": "gavhar",
+          "name": "Gavhar",
+          "info": "Gavhar — tiniq, ikki tomoni qavariq linza. Yaqinga qaraganda qavariqlashadi, uzoqqa qaraganda yassilashadi (akkomodatsiya)."
+        },
+        {
+          "id": "kiprik",
+          "name": "Kipriksimon tana",
+          "info": "Kipriksimon tana — muskuli va ingichka paylari orqali gavharning qavariqligini o'zgartiradi, ko'z ichi suyuqligini ham hosil qiladi."
+        },
+        {
+          "id": "shisha",
+          "name": "Shishasimon tana",
+          "info": "Shishasimon tana — ko'z ichini to'ldirib turgan tiniq, iviqsimon modda. Ko'z shaklini saqlaydi."
+        },
+        {
+          "id": "tomirli",
+          "name": "Tomirli parda",
+          "info": "Tomirli parda — qon tomirlariga boy, to'rsimon pardani oziqlantiradi. Qora pigmenti ortiqcha yorug'likni yutadi."
+        },
+        {
+          "id": "tor",
+          "name": "To'rsimon parda",
+          "info": "To'rsimon parda — tayoqchalar (qorong'ida ko'rish, 90–120 million) va kolbachalar (rang ajratish, 4,5–6 million) joylashgan."
+        },
+        {
+          "id": "sariq",
+          "name": "Sariq dog'",
+          "info": "Sariq dog' — kolbachalar eng zich joylashgan, eng aniq ko'rish joyi."
+        },
+        {
+          "id": "nerv",
+          "name": "Ko'ruv nervi",
+          "info": "Ko'ruv nervi — signallarni miyaning ensa bo'lagiga olib boradi. Nerv chiqqan joyda retseptor yo'q, u «ko'r dog'» deyiladi."
+        },
+        {
+          "id": "muskullar",
+          "name": "Ko'z muskullari",
+          "info": "Ko'z muskullari — 6 ta muskul ko'z soqqasini harakatlantiradi. Modelda 4 ta to'g'ri muskul ko'rsatilgan."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "gavhar",
+          "q": "Yorug'likni to'rsimon pardaga yig'uvchi linzani toping."
+        },
+        {
+          "t": "find",
+          "part": "tor",
+          "q": "Yorug'likni sezuvchi pardani toping.",
+          "hint": "Maslahat: qatlamni ochib, ko'zni kesing."
+        },
+        {
+          "t": "find",
+          "part": "nerv",
+          "q": "Signalni miyaga olib boradigan nervni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Qorong'ida qorachiq nima qiladi?",
+          "a": [
+            "Torayadi",
+            "Kengayadi",
+            "Yo'qoladi"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Rang ajratuvchi retseptorlar qaysi?",
+          "a": [
+            "Tayoqchalar",
+            "Kolbachalar",
+            "Neyronlar"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Ko'z soqqasining diametri taxminan 24 mm. Mol ko'zi ham shunga o'xshash tuzilgan, lekin kattaroq, darslarda ko'pincha shu ishlatiladi.",
+        "Yorganda qora suyuqlik oqishi mumkin: bu qon emas, tomirli pardadagi pigment.",
+        "Gavhar tirik ko'zda butunlay tiniq. Saqlangan namunada esa qattiq, sarg'ish yoki oq sharchadek bo'ladi. Kataraktada ham gavhar xiralashadi.",
+        "To'rsimon parda yupqa, ho'l qog'ozdek va oson ko'chib tushadi. Faqat ko'ruv nervi oldida mahkam turadi.",
+        "Mol ko'zida yaltiroq ko'kimtir qatlam (tapetum) bor. Odamda u bo'lmaydi."
+      ]
+    },
+    {
+      "id": "quloq",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "Quloq va eshitish",
+      "desc": "Tovush yuboring: nog'ora parda, eshitish suyakchalari va chig'anoqdagi yo'lini kuzating.",
+      "icon": "ear",
+      "parts": [
+        {
+          "id": "supra",
+          "name": "Quloq suprasi",
+          "info": "Quloq suprasi — elastik tog'aydan iborat, tovushni yig'ib, eshitish yo'liga yo'naltiradi. Model haqiqiy odam skani asosida."
+        },
+        {
+          "id": "yol",
+          "name": "Tashqi eshitish yo'li",
+          "info": "Tashqi eshitish yo'li — 2,5 sm atrofida. Mayda tukchalar va quloq kiri chang hamda mikroblarni ushlab qoladi."
+        },
+        {
+          "id": "suyak",
+          "name": "Chakka suyagi",
+          "info": "Chakka suyagi — o'rta va ichki quloqni ichiga olib, himoya qiladi. Bu yerda faqat eshitish yo'li atrofi ko'rsatilgan."
+        },
+        {
+          "id": "nogora",
+          "name": "Nog'ora parda",
+          "info": "Nog'ora parda — tashqi va o'rta quloq chegarasidagi yupqa parda. Tovush to'lqinidan tebranadi."
+        },
+        {
+          "id": "bolgacha",
+          "name": "Bolg'acha",
+          "info": "Bolg'acha — nog'ora pardaga birikkan birinchi eshitish suyakchasi."
+        },
+        {
+          "id": "sandon",
+          "name": "Sandoncha",
+          "info": "Sandoncha — bolg'acha va uzangi orasidagi suyakcha."
+        },
+        {
+          "id": "uzangi",
+          "name": "Uzangi",
+          "info": "Uzangi — tanadagi eng kichik suyak (3 mm atrofida). Tebranishni ichki quloqning oval darchasiga uzatadi."
+        },
+        {
+          "id": "yevstaxiy",
+          "name": "Yevstaxiy nayi",
+          "info": "Yevstaxiy nayi — o'rta quloqni burun-halqum bilan bog'laydi va bosimni tenglashtiradi. Samolyotda yutinganda quloq «ochilishi» shundan."
+        },
+        {
+          "id": "dahliz",
+          "name": "Dahliz",
+          "info": "Dahliz — ichki quloqning o'rta qismi. Undagi otolitli apparat boshning holatini va to'g'ri chiziqli harakatni sezadi."
+        },
+        {
+          "id": "yarim",
+          "name": "Yarim doira kanallar (3 ta)",
+          "info": "Yarim doira kanallar — uch tekislikda joylashgan, ichi suyuqlik bilan to'la. Bosh burilishini sezadi, muvozanat a'zosi. Eshitishda qatnashmaydi."
+        },
+        {
+          "id": "chiganoq",
+          "name": "Chig'anoq",
+          "info": "Chig'anoq — 2,5 aylana buralgan, suyuqlik bilan to'la kanal. Tebranish shu yerda nerv signaliga aylanadi. Modelda yon devori ochilgan."
+        },
+        {
+          "id": "korti",
+          "name": "Korti a'zosi (tukli hujayralar)",
+          "info": "Korti a'zosi — eshitish retseptorlari, ya'ni tukli hujayralar joylashgan. Kuchli shovqin ularni nobud qiladi va ular odamda qayta tiklanmaydi."
+        },
+        {
+          "id": "nerv",
+          "name": "Eshitish-muvozanat nervi",
+          "info": "Nerv — signalni miyaga, eshitish markazi joylashgan chakka bo'lagiga olib boradi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "nogora",
+          "q": "Tovushdan birinchi bo'lib tebranadigan pardani toping."
+        },
+        {
+          "t": "find",
+          "part": "uzangi",
+          "q": "Tanadagi eng kichik suyakni toping."
+        },
+        {
+          "t": "find",
+          "part": "yarim",
+          "q": "Muvozanatni sezadigan kanallarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Eshitish retseptorlari qayerda joylashgan?",
+          "a": [
+            "Nog'ora pardada",
+            "Chig'anoqda",
+            "Yevstaxiy nayida"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Yevstaxiy nayi nima uchun kerak?",
+          "a": [
+            "Bosimni tenglashtirish uchun",
+            "Tovushni kuchaytirish uchun",
+            "Quloq kiri ajratish uchun"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Eshitish suyakchalari juda mayda: uchalasi bitta tanga ustiga bemalol sig'adi. Modelda ular ancha kattalashtirilgan.",
+        "Shifokor otoskop bilan qaraganda faqat eshitish yo'li va marvariddek kulrang nog'ora pardani ko'radi, ichkarisi ko'rinmaydi.",
+        "Chig'anoq suyak ichiga botib turadi, model kabi alohida «salyangoz» bo'lib ko'rinmaydi.",
+        "Quloqqa cho'p yoki gugurt tiqmang: nog'ora parda yupqa va teshilishi mumkin. Quloqchinni ham juda baland qo'ymang."
+      ]
+    },
+    {
+      "id": "vorsinka",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "Ichak ichi: vorsinkalar",
+      "desc": "Ingichka ichak devorini yaqindan ko'ring va ozuqa qonga qanday o'tishini kuzating.",
+      "icon": "villi",
+      "parts": [
+        {
+          "id": "epiteliy",
+          "name": "Vorsinka epiteliysi",
+          "info": "Epiteliy — vorsinka ustini qoplagan bir qavat so'ruvchi hujayralar (enterotsitlar). Ular ozuqani ushlab, ichkariga o'tkazadi. 3–5 kunda yangilanadi."
+        },
+        {
+          "id": "mikro",
+          "name": "Mikrovorsinkalar",
+          "info": "Mikrovorsinkalar — har bir so'ruvchi hujayra ustidagi juda mayda o'simtalar (taxminan 1 mkm). Burma, vorsinka va mikrovorsinkalar so'rilish yuzasini 600 martagacha oshiradi."
+        },
+        {
+          "id": "qadah",
+          "name": "Qadahsimon hujayralar",
+          "info": "Qadahsimon hujayralar — shilliq ajratadi. Shilliq ichak devorini himoya qiladi va ovqat siljishini osonlashtiradi."
+        },
+        {
+          "id": "kapillyar",
+          "name": "Qon kapillyarlari",
+          "info": "Qon kapillyarlari — glyukoza va aminokislotalar shu yerga so'riladi. So'ng qon darvoza venasi orqali jigarga boradi."
+        },
+        {
+          "id": "limfa",
+          "name": "Limfa tomiri",
+          "info": "Limfa tomiri — vorsinka o'rtasida joylashgan. Yog'lar qayta hosil bo'lib, avval limfaga, keyin qonga o'tadi."
+        },
+        {
+          "id": "kripta",
+          "name": "Kriptalar",
+          "info": "Kriptalar — vorsinkalar orasidagi chuqurchalar. Ichak shirasi ajratadi, tubidagi o'zak hujayralar epiteliyni yangilaydi."
+        },
+        {
+          "id": "shilliq",
+          "name": "Shilliq qavat",
+          "info": "Shilliq qavat — ichakning eng ichki qavati. Vorsinkalar shu qavatning o'simtalari."
+        },
+        {
+          "id": "shilliq_osti",
+          "name": "Shilliq osti qavati",
+          "info": "Shilliq osti qavati — yirik qon va limfa tomirlari hamda nerv chigallari joylashgan biriktiruvchi to'qima."
+        },
+        {
+          "id": "muskul_h",
+          "name": "Halqasimon muskul",
+          "info": "Halqasimon muskul — ichakni toraytiradi. Bo'ylama muskul bilan navbatma-navbat qisqarib, ovqatni suradi (peristaltika)."
+        },
+        {
+          "id": "muskul_b",
+          "name": "Bo'ylama muskul",
+          "info": "Bo'ylama muskul — ichakni qisqartiradi. Bu silliq muskul, ixtiyorimizga bo'ysunmaydi."
+        },
+        {
+          "id": "seroz",
+          "name": "Seroz parda",
+          "info": "Seroz parda — ichakning tashqi silliq qoplami. Nam yuzasi ichaklarning bir-biriga ishqalanishini kamaytiradi."
+        },
+        {
+          "id": "glyukoza",
+          "name": "Glyukoza va aminokislotalar",
+          "info": "Oq zarralar — glyukoza va aminokislotalar. Epiteliydan o'tib, qon kapillyarlariga tushadi."
+        },
+        {
+          "id": "yogtomchi",
+          "name": "Yog' tomchilari",
+          "info": "Sariq zarralar — yog' tomchilari. Epiteliyda qayta yig'ilib, limfa tomiriga o'tadi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "limfa",
+          "q": "Yog'lar so'riladigan tomirni toping."
+        },
+        {
+          "t": "find",
+          "part": "kapillyar",
+          "q": "Glyukoza so'riladigan tomirlarni toping."
+        },
+        {
+          "t": "find",
+          "part": "qadah",
+          "q": "Shilliq ajratadigan hujayralarni toping.",
+          "hint": "Maslahat: ular vorsinka kesimidagi och ko‘k donachalar."
+        },
+        {
+          "t": "mcq",
+          "q": "Vorsinkalar qaysi ichakda bo'ladi?",
+          "a": [
+            "Ingichka ichakda",
+            "Yo'g'on ichakda",
+            "To'g'ri ichakda"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Ichakdan so'rilgan glyukoza avval qaysi a'zoga boradi?",
+          "a": [
+            "Jigarga",
+            "Miyaga",
+            "Buyrakka"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Vorsinka 0,5–1 mm. Qo'y yoki mol ichagini yuvib, suvga solsangiz, ichki yuzasi baxmaldek ko'rinadi: har bir «tuki» bitta vorsinka.",
+        "Haqiqiy ichak ichi nam, pushti-qizil va shilliq bilan qoplangan. Ichida ovqat bo'tqasi, gaz va o't tufayli sarg'ish-yashil rang bo'ladi, hidi ham bor. Bu tabiiy holat.",
+        "Mikroskop preparatida vorsinkalar ko'pincha qiyshiq kesilgan bo'ladi, shuning uchun ba'zilari alohida orolchaga o'xshaydi.",
+        "Limfa tomiri modelda sarg'ish rangda, amalda u rangsiz. Yog'li ovqatdan keyin sutdek oqaradi."
+      ]
+    },
+    {
+      "id": "alveola",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "O'pka alveolalari",
+      "desc": "O'pka pufakchalarida kislorod qonga, karbonat angidrid havoga qanday o'tadi.",
+      "icon": "alveoli",
+      "parts": [
+        {
+          "id": "bronxiola",
+          "name": "Bronxiola",
+          "info": "Bronxiola — eng mayda havo naychasi, tog'ayi yo'q. Uning uchida alveolalar to'dasi joylashgan."
+        },
+        {
+          "id": "muskul",
+          "name": "Silliq muskul halqalari",
+          "info": "Silliq muskul — bronxiola kengligini boshqaradi. Bronxial astmada qisilib, nafas olishni qiyinlashtiradi."
+        },
+        {
+          "id": "alveola",
+          "name": "Alveolalar",
+          "info": "Alveolalar — devori bir qavat yupqa hujayradan iborat pufakchalar. Ikkala o'pkada 300–500 million, umumiy yuzasi 70 m² atrofida."
+        },
+        {
+          "id": "kapillyar",
+          "name": "Kapillyarlar to'ri",
+          "info": "Kapillyarlar — alveolani to'rdek o'rab turadi. Ko'k qismda vena qoni, qizil qismda kislorodga to'yingan arterial qon."
+        },
+        {
+          "id": "arteriya",
+          "name": "O'pka arteriyasi shoxi",
+          "info": "O'pka arteriyasi shoxi — alveolaga kislorodi kam vena qonini olib keladi."
+        },
+        {
+          "id": "vena",
+          "name": "O'pka venasi shoxi",
+          "info": "O'pka venasi shoxi — kislorodga to'yingan qonni yurakka olib ketadi."
+        },
+        {
+          "id": "parda",
+          "name": "Alveola va kapillyar devori",
+          "info": "Kattalashtirilgan devor — gazlar orasidagi to'siq 1 mkm dan ham yupqa, shuning uchun gazlar diffuziya yo'li bilan tez o'tadi."
+        },
+        {
+          "id": "eritrotsit",
+          "name": "Eritrotsitlar",
+          "info": "Eritrotsitlar — ikki tomoni botiq, yadrosiz qizil qon hujayralari. Gemoglobini kislorodni biriktiradi. Kapillyardan bittalab o'tadi."
+        },
+        {
+          "id": "kislorod",
+          "name": "Kislorod (O₂)",
+          "info": "Qizil zarralar — alveoladan qonga o'tayotgan kislorod."
+        },
+        {
+          "id": "karbonat",
+          "name": "Karbonat angidrid (CO₂)",
+          "info": "Ko'k zarralar — qondan alveolaga o'tayotgan karbonat angidrid. U nafas chiqarganda tashqariga chiqadi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "alveola",
+          "q": "Gaz almashinuvi bo‘ladigan pufakchalarni toping."
+        },
+        {
+          "t": "find",
+          "part": "vena",
+          "q": "Kislorodga boy qonni yurakka olib ketadigan tomirni toping.",
+          "hint": "Maslahat: rangiga e‘tibor bering."
+        },
+        {
+          "t": "find",
+          "part": "eritrotsit",
+          "q": "Kislorod tashuvchi hujayralarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Gazlar alveola devoridan qanday o'tadi?",
+          "a": [
+            "Diffuziya",
+            "Peristaltika",
+            "Filtratsiya"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Kislorodni qaysi oqsil biriktiradi?",
+          "a": [
+            "Insulin",
+            "Gemoglobin",
+            "Pepsin"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Bitta alveola taxminan 0,2 mm, ko'zga ko'rinmaydi. O'pka bo'lagini kesganda siz g'ovak, yumshoq gubkani ko'rasiz.",
+        "Mikroskopda alveolalar uzum boshidek emas, kesilgan to'rga o'xshaydi: oq bo'shliqlar orasida yupqa pushti devorlar.",
+        "Sog'lom o'pka bo'lagi suvda cho'kmaydi, chunki ichida doim havo qoladi. Chekuvchi va shahar aholisi o'pkasida qora dog'lar bo'lishi mumkin.",
+        "Kapillyarlar amalda ancha zich: ular alveola yuzasini deyarli to'liq qoplaydi."
+      ]
+    },
+    {
+      "id": "nefron",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "Nefron: siydik hosil bo‘lishi",
+      "desc": "Buyrakning ish birligi: koptokcha, kapsula, Genle qovuzlog'i va yig'uvchi nay.",
+      "icon": "nephron",
+      "parts": [
+        {
+          "id": "keltiruvchi",
+          "name": "Olib keluvchi arteriola",
+          "info": "Olib keluvchi arteriola — koptokchaga qon olib keladi. Olib ketuvchisidan yo'g'onroq, shuning uchun koptokchada bosim yuqori bo'ladi."
+        },
+        {
+          "id": "koptokcha",
+          "name": "Kapillyarlar koptokchasi",
+          "info": "Koptokcha — kapillyarlar chigali. Bosim ta'sirida qondan suv va mayda moddalar filtrlanadi. Oqsil va qon hujayralari o'tmaydi."
+        },
+        {
+          "id": "kapsula",
+          "name": "Bouman kapsulasi",
+          "info": "Kapsula — koptokchani o'rab olgan ikki devorli kosacha. Birlamchi siydik shu yerda to'planadi (sutkasiga 150–180 litr)."
+        },
+        {
+          "id": "olib_ketuvchi",
+          "name": "Olib ketuvchi arteriola",
+          "info": "Olib ketuvchi arteriola — koptokchadan chiqib, naychalarni o'rab oluvchi ikkinchi kapillyarlar to'rini hosil qiladi."
+        },
+        {
+          "id": "proksimal",
+          "name": "Proksimal egri naycha",
+          "info": "Birinchi egri naycha — glyukoza va aminokislotalarning hammasi, suv va tuzlarning katta qismi (65% atrofida) qonga qayta so'riladi."
+        },
+        {
+          "id": "genle",
+          "name": "Genle qovuzlog'i",
+          "info": "Genle qovuzlog'i — buyrakning mag'iz qavatiga tushadi. Pastga tushuvchi qismida suv, ko'tariluvchi qismida tuzlar qayta so'riladi."
+        },
+        {
+          "id": "distal",
+          "name": "Distal egri naycha",
+          "info": "Ikkinchi egri naycha — tuz va suv miqdori gormonlar yordamida aniq sozlanadi, ortiqcha ionlar ajratiladi."
+        },
+        {
+          "id": "yiguvchi",
+          "name": "Yig'uvchi nay",
+          "info": "Yig'uvchi nay — ko'p nefronlardan siydik yig'adi. Antidiuretik gormon (vazopressin) ta'sirida suv qayta so'riladi. Ikkilamchi siydik sutkasiga 1,5 litr atrofida."
+        },
+        {
+          "id": "kapillyar",
+          "name": "Naycha atrofi kapillyarlari",
+          "info": "Naycha atrofi kapillyarlari — qayta so'rilgan suv, glyukoza va tuzlarni qonga qaytaradi."
+        },
+        {
+          "id": "vena",
+          "name": "Venula",
+          "info": "Venula — tozalangan qonni buyrak venasiga olib boradi."
+        },
+        {
+          "id": "filtrat",
+          "name": "Filtrat (siydik)",
+          "info": "Sariq zarralar — filtrat yo'li: kapsula → naychalar → yig'uvchi nay."
+        },
+        {
+          "id": "qon",
+          "name": "Qon oqimi",
+          "info": "Qizil zarralar — qon yo'li: olib keluvchi arteriola → koptokcha → olib ketuvchi arteriola."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "koptokcha",
+          "q": "Qon filtrlanadigan kapillyarlar chigalini toping."
+        },
+        {
+          "t": "find",
+          "part": "genle",
+          "q": "Mag'iz qavatga tushadigan qovuzloqni toping."
+        },
+        {
+          "t": "find",
+          "part": "yiguvchi",
+          "q": "Ko'p nefrondan siydik yig'adigan nayni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Sog'lom odam siydigida nima bo'lmasligi kerak?",
+          "a": [
+            "Suv",
+            "Glyukoza",
+            "Mochevina"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Birlamchi siydik sutkada qancha hosil bo‘ladi?",
+          "a": [
+            "1,5 litr",
+            "15 litr",
+            "150–180 litr"
+          ],
+          "c": 2
+        }
+      ],
+      "real": [
+        "Nefron soch tolasidan ingichka. Uni buyrak kesmasida alohida ko'rib bo'lmaydi, chunki naychalar bir-biriga o'ralgan.",
+        "Buyrakni uzunasiga kesganda ko'rasiz: tashqarida och jigarrang po'stloq, ichida to'q uchburchak piramidalar (mag'iz) va oq jom.",
+        "Mikroskopda koptokchalar yumaloq to'q dog', naychalar esa halqacha bo'lib ko'rinadi.",
+        "Mol yoki qo'y buyragida bu qavatlar aniq ko'rinadi. O'ziga xos hidi normal, yaxshilab yuving."
+      ]
+    },
+    {
+      "id": "neyron",
+      "grade": 8,
+      "gradeLabel": "8-sinf",
+      "group": "A'zolarning ichki tuzilishi",
+      "title": "Neyron va sinaps",
+      "desc": "Impuls yuboring: miyelin bo'ylab sakrashi va sinapsda mediator ajralishini ko'ring.",
+      "icon": "neuron",
+      "parts": [
+        {
+          "id": "tana",
+          "name": "Neyron tanasi",
+          "info": "Neyron tanasi (soma) — yadro va organoidlar joylashgan. Kelgan signallarni qo'shib, javob berish-bermaslikni «hal qiladi»."
+        },
+        {
+          "id": "yadro",
+          "name": "Yadro",
+          "info": "Yadro — irsiy axborot saqlanadi. Yirik yadrochasi neyronda oqsil ko'p hosil bo'lishini bildiradi."
+        },
+        {
+          "id": "dendrit",
+          "name": "Dendritlar",
+          "info": "Dendritlar — kalta, ko'p shoxlangan o'simtalar. Boshqa neyronlardan signal qabul qilib, tanaga olib keladi."
+        },
+        {
+          "id": "akson",
+          "name": "Akson",
+          "info": "Akson — bitta uzun o'simta. Impulsni tanadan boshqa hujayraga olib boradi. Uzunligi 1 metrdan oshishi mumkin."
+        },
+        {
+          "id": "miyelin",
+          "name": "Miyelin qobig‘i",
+          "info": "Miyelin qobig'i — yog'simon izolyatsiya qatlami. Impulsni tezlashtiradi, sekundiga 100 metrdan oshishi mumkin."
+        },
+        {
+          "id": "shvann",
+          "name": "Shvann hujayrasi yadrosi",
+          "info": "Shvann hujayrasi — akson atrofiga ko'p marta o'ralib, miyelin qobig'ini hosil qiladi."
+        },
+        {
+          "id": "ranve",
+          "name": "Ranvye bo'g'imlari",
+          "info": "Ranvye bo'g'imlari — miyelin uzilgan joylar. Impuls bo'g'imdan bo'g'imga «sakrab» o'tadi."
+        },
+        {
+          "id": "uch",
+          "name": "Akson uchlari",
+          "info": "Akson uchlari — shoxlanib, boshqa neyron, muskul yoki bez hujayralari bilan sinaps hosil qiladi."
+        },
+        {
+          "id": "sinaps",
+          "name": "Sinaps oldi qismi",
+          "info": "Sinaps oldi qismi (kattalashtirilgan) — impuls kelganda kalsiy ionlari kiradi va pufakchalar ichidagi mediator chiqariladi."
+        },
+        {
+          "id": "pufakcha",
+          "name": "Sinaptik pufakchalar",
+          "info": "Sinaptik pufakchalar — ichida mediator bor, masalan, atsetilxolin."
+        },
+        {
+          "id": "mito",
+          "name": "Mitoxondriyalar",
+          "info": "Mitoxondriyalar — mediator hosil qilish va qayta yig'ish uchun energiya (ATF) beradi."
+        },
+        {
+          "id": "mediator",
+          "name": "Mediator molekulalari",
+          "info": "Mediator — sinaps tirqishidan o'tib, keyingi hujayra retseptoriga birikadi. Shuning uchun signal faqat bir tomonga yuradi."
+        },
+        {
+          "id": "retseptor",
+          "name": "Retseptorlar",
+          "info": "Retseptorlar — mediatorni taniydigan oqsillar. Birikkanda ion kanallari ochiladi va yangi signal boshlanadi."
+        },
+        {
+          "id": "keyingi",
+          "name": "Keyingi hujayra",
+          "info": "Sinapsdan keyingi hujayra — neyron, muskul yoki bez hujayrasi bo'lishi mumkin."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "dendrit",
+          "q": "Signal qabul qiladigan kalta shoxlangan o‘simtalarni toping."
+        },
+        {
+          "t": "find",
+          "part": "miyelin",
+          "q": "Impulsni tezlashtiradigan yog‘simon qobiqni toping."
+        },
+        {
+          "t": "find",
+          "part": "pufakcha",
+          "q": "Ichida mediator bor pufakchalarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Impuls neyron bo‘ylab qaysi tartibda yuradi?",
+          "a": [
+            "Dendrit → tana → akson",
+            "Akson → tana → dendrit",
+            "Tana → dendrit → akson"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Sinapsda signal qanday uzatiladi?",
+          "a": [
+            "Faqat issiqlik bilan",
+            "Mediator (kimyoviy modda) orqali",
+            "Qon orqali"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Neyron tanasi 10–100 mkm, tirik holda rangsiz. Preparatda u kumush yoki ko'k bo'yoq bilan bo'yaladi, shuning uchun qora yoki binafsha ko'rinadi.",
+        "Mikroskopda bitta neyronni boshidan oxirigacha ko'rib bo'lmaydi: akson juda uzun, kesmada faqat bo'lagi tushadi.",
+        "Nerv esa ko'zga ko'rinadi: oq, pishiq ipga o'xshaydi. U minglab aksonlar bog'lamidir.",
+        "Modeldagi sinaps neyronga nisbatan bir necha yuz marta kattalashtirilgan. Tirqish bor-yo'g'i 20–40 nanometr, uni faqat elektron mikroskop ko'rsatadi. Animatsiya ham juda sekinlashtirilgan."
+      ]
+    },
+    {
+      "id": "bakteriya",
+      "grade": 10,
+      "gradeLabel": "9–11-sinf va universitet",
+      "group": "Hujayra va molekulyar biologiya",
+      "title": "Bakteriya va bakteriofag",
+      "desc": "Prokariot hujayrani oching va virus o'z DNKsini qanday kiritishini ko'ring.",
+      "icon": "bacteria",
+      "parts": [
+        {
+          "id": "kapsula",
+          "name": "Kapsula",
+          "info": "Kapsula — shilimshiq tashqi qavat. Bakteriyani qurib qolish va immun hujayralardan himoya qiladi. Hamma bakteriyada ham bo'lmaydi."
+        },
+        {
+          "id": "devor",
+          "name": "Hujayra devori",
+          "info": "Hujayra devori — peptidoglikan (murein)dan iborat. Penitsillin aynan uning hosil bo'lishini buzadi. Gram usulida bo'yash shu qavatga asoslangan."
+        },
+        {
+          "id": "membrana",
+          "name": "Plazmatik membrana",
+          "info": "Membrana — moddalar tashilishi va nafas olish fermentlari shu yerda, chunki bakteriyada mitoxondriya yo'q."
+        },
+        {
+          "id": "sitoplazma",
+          "name": "Sitoplazma",
+          "info": "Sitoplazma — fermentlar va ribosomalar joylashgan ichki muhit. Membranali organoidlari yo'q."
+        },
+        {
+          "id": "nukleoid",
+          "name": "Nukleoid (halqasimon DNK)",
+          "info": "Nukleoid — bitta halqasimon DNK molekulasi. Yadro qobig'i yo'q, shuning uchun bakteriya prokariot hisoblanadi."
+        },
+        {
+          "id": "plazmida",
+          "name": "Plazmidalar",
+          "info": "Plazmidalar — kichik qo'shimcha halqasimon DNK. Ko'pincha antibiotikka chidamlilik genlarini tashiydi, gen muhandisligida vektor sifatida ishlatiladi."
+        },
+        {
+          "id": "ribosoma",
+          "name": "Ribosomalar (70S)",
+          "info": "70S ribosomalar — oqsil sintezlaydi. Eukariotlarnikidan (80S) kichikroq, shuning uchun ayrim antibiotiklar faqat bakteriyaga ta'sir qiladi."
+        },
+        {
+          "id": "pili",
+          "name": "Pili (tukchalar)",
+          "info": "Pili — yuzaga yopishish uchun. Maxsus jinsiy pili orqali plazmida boshqa bakteriyaga o'tadi (konyugatsiya)."
+        },
+        {
+          "id": "xivchin",
+          "name": "Xivchinlar",
+          "info": "Xivchinlar — flagellin oqsilidan iborat, asosidagi «motor» yordamida parrakdek aylanadi."
+        },
+        {
+          "id": "fag",
+          "name": "Bakteriofag (T4)",
+          "info": "Bakteriofag — bakteriyani zararlaydigan virus. Oqsil qobiqli boshcha, dumcha va oyoqchalardan iborat. Hujayra tuzilishiga ega emas."
+        },
+        {
+          "id": "fag_dnk",
+          "name": "Fag DNKsi",
+          "info": "Fag DNKsi — dumcha orqali hujayraga kiritiladi, oqsil qobig'i tashqarida qoladi. Bakteriya yangi faglar yasay boshlaydi va yorilib ketadi (lizis)."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "nukleoid",
+          "q": "Bakteriyaning asosiy irsiy moddasini toping."
+        },
+        {
+          "t": "find",
+          "part": "plazmida",
+          "q": "Gen muhandisligida vektor sifatida ishlatiladigan DNKni toping."
+        },
+        {
+          "t": "find",
+          "part": "fag",
+          "q": "Bakteriyani zararlaydigan virusni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Bakteriyada nima yo'q?",
+          "a": [
+            "Ribosoma",
+            "Yadro qobig'i",
+            "Membrana"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Penitsillin nimaning hosil bo'lishini buzadi?",
+          "a": [
+            "Hujayra devorining",
+            "Ribosomaning",
+            "Xivchinning"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Tayoqchasimon bakteriya 1–5 mkm. Maktab mikroskopida (400×) mayda chiziqcha yoki nuqta ko'rinadi, ichki tuzilishi ko'rinmaydi.",
+        "Gram usulida bo'yalganda bakteriyalar binafsha (grammusbat) yoki pushti (grammanfiy) ko'rinadi. Tirik holda rangsiz.",
+        "Fag taxminan 0,2 mkm: uni faqat elektron mikroskop ko'rsatadi, tasvirlar esa oq-qora bo'ladi. Ranglarni olimlar keyin qo'shadi.",
+        "Laboratoriyada bakteriya alohida emas, Petri idishidagi koloniya (millionlab hujayra) sifatida ko'rinadi. Idishni ochmang va hidlamang."
+      ]
+    },
+    {
+      "id": "membrana",
+      "grade": 10,
+      "gradeLabel": "9–11-sinf va universitet",
+      "group": "Hujayra va molekulyar biologiya",
+      "title": "Hujayra membranasi: moddalar tashilishi",
+      "desc": "Suyuq mozaika modeli: lipid qo'sh qavat, kanal, tashuvchi oqsil va natriy-kaliy nasosi.",
+      "icon": "membrane",
+      "parts": [
+        {
+          "id": "bosh",
+          "name": "Fosfolipid boshchalari",
+          "info": "Fosfolipid boshchalari — gidrofil (suvni «yoqtiradi»), membrananing ikki tashqi tomoniga qaragan."
+        },
+        {
+          "id": "dum",
+          "name": "Yog‘ kislota dumchalari",
+          "info": "Yog' kislota dumchalari — gidrofob (suvdan qochadi), qo'sh qavatning ichida joylashadi. Ion va qutbli moddalarni o'tkazmaydi."
+        },
+        {
+          "id": "xolesterin",
+          "name": "Xolesterin",
+          "info": "Xolesterin — hayvon hujayrasi membranasida bo'ladi, uning mustahkamligi va oquvchanligini sozlaydi."
+        },
+        {
+          "id": "kanal",
+          "name": "Kanal oqsil",
+          "info": "Kanal oqsil — ionlar gradient bo'yicha, energiya sarflamay o'tadi (yengillashgan diffuziya). Kanallar ochilib-yopiladi."
+        },
+        {
+          "id": "tashuvchi",
+          "name": "Tashuvchi oqsil",
+          "info": "Tashuvchi oqsil — glyukozani biriktirib, shaklini o'zgartirib o'tkazadi. Konsentratsiya bo'yicha bo'lsa, energiya sarflanmaydi."
+        },
+        {
+          "id": "nasos",
+          "name": "Natriy-kaliy nasosi",
+          "info": "Natriy-kaliy nasosi — faol tashish: 1 ATF hisobiga 3 ta Na⁺ ni tashqariga, 2 ta K⁺ ni ichkariga o'tkazadi."
+        },
+        {
+          "id": "gliko",
+          "name": "Glikoproteinlar",
+          "info": "Glikoproteinlar — hujayraning «pasporti» va retseptorlar. Qon guruhlari va immunitet shularga bog'liq."
+        },
+        {
+          "id": "uglevod",
+          "name": "Uglevod zanjirlari (glikokaliks)",
+          "info": "Glikokaliks — faqat tashqi tomondagi uglevod zanjirlari, hujayralar bir-birini tanishi uchun."
+        },
+        {
+          "id": "sitoskelet",
+          "name": "Sitoskelet iplari",
+          "info": "Sitoskelet iplari — membranaga ichkaridan tayanch bo'lib, hujayra shaklini saqlaydi."
+        },
+        {
+          "id": "kislorod",
+          "name": "Kislorod",
+          "info": "Kislorod kabi mayda, qutbsiz molekulalar lipid qavatdan to'g'ridan-to'g'ri o'tadi (oddiy diffuziya)."
+        },
+        {
+          "id": "ion",
+          "name": "Ionlar",
+          "info": "Ionlar — zaryadli bo'lgani uchun lipid qavatdan o'ta olmaydi, faqat kanal yoki nasos orqali o'tadi."
+        },
+        {
+          "id": "glyukoza",
+          "name": "Glyukoza",
+          "info": "Glyukoza — yirik qutbli molekula, tashuvchi oqsil yordamida o'tadi."
+        },
+        {
+          "id": "natriy",
+          "name": "Natriy ionlari (faol tashish)",
+          "info": "Natriy ionlari — nasos ularni konsentratsiyaga qarshi, tashqariga chiqaradi. Buning uchun ATF sarflanadi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "nasos",
+          "q": "ATF sarflab ion tashiydigan oqsilni toping."
+        },
+        {
+          "t": "find",
+          "part": "dum",
+          "q": "Suvdan qochadigan (gidrofob) qismni toping."
+        },
+        {
+          "t": "find",
+          "part": "kanal",
+          "q": "Ionlar gradient bo‘yicha o‘tadigan oqsilni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Kislorod membranadan qanday o'tadi?",
+          "a": [
+            "Nasos orqali",
+            "Oddiy diffuziya",
+            "Ekzotsitoz"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Na⁺/K⁺ nasosi bir siklda nechta Na⁺ chiqaradi?",
+          "a": [
+            "2 ta",
+            "3 ta",
+            "5 ta"
+          ],
+          "c": 1
+        }
+      ],
+      "real": [
+        "Membrana qalinligi 7–10 nanometr. Oddiy mikroskopda ko'rinmaydi, siz faqat hujayra chegarasini ko'rasiz.",
+        "Elektron mikroskopda u ikkita to'q chiziq va orasida och yo'l bo'lib ko'rinadi. Ranglar va sharchalar faqat modelda.",
+        "Lipidlar bir joyda qotib turmaydi, ular doim siljib yuradi. Aniq ko'rinishi uchun modelda to'xtatilgan.",
+        "Tajribada membrana ishini plazmolizdan bilasiz: piyoz po'stiga tuzli suv tomizsangiz, ichki qismi devordan ajraladi."
+      ]
+    },
+    {
+      "id": "organoid",
+      "grade": 10,
+      "gradeLabel": "9–11-sinf va universitet",
+      "group": "Hujayra va molekulyar biologiya",
+      "title": "Mitoxondriya va xloroplast",
+      "desc": "Ikki energiya organoidini yonma-yon oching: fotosintez va hujayra nafasi bir-birini qanday to'ldiradi.",
+      "icon": "organelle",
+      "parts": [
+        {
+          "id": "m_tashqi",
+          "name": "Mitoxondriya tashqi membranasi",
+          "info": "Tashqi membrana — silliq, mayda molekulalarni oson o'tkazadi."
+        },
+        {
+          "id": "krista",
+          "name": "Ichki membrana va kristalar",
+          "info": "Kristalar — ichki membrananing burmalari, yuzani kattalashtiradi. Elektron tashish zanjiri shu yerda joylashgan."
+        },
+        {
+          "id": "matriks",
+          "name": "Matriks",
+          "info": "Matriks — mitoxondriyaning ichki muhiti. Krebs sikli shu yerda boradi. O'z DNKsi va ribosomalari bor."
+        },
+        {
+          "id": "atf_sintaza",
+          "name": "ATF-sintaza",
+          "info": "ATF-sintaza — vodorod ionlari oqimi hisobiga aylanib, ADF dan ATF hosil qiluvchi ferment. Xloroplast tilakoidlarida ham bor."
+        },
+        {
+          "id": "x_tashqi",
+          "name": "Xloroplastning qo‘sh membranasi",
+          "info": "Xloroplast ham ikki membranali. Ichki membranasi moddalar o'tishini boshqaradi."
+        },
+        {
+          "id": "grana",
+          "name": "Granalar (tilakoidlar)",
+          "info": "Grana — tilakoid xaltachalar to'plami. Xlorofill shu yerda, fotosintezning yorug'lik bosqichi boradi: suv parchalanadi, kislorod ajraladi."
+        },
+        {
+          "id": "lamella",
+          "name": "Stroma tilakoidlari",
+          "info": "Stroma tilakoidlari (lamellalar) — granalarni bir-biriga bog'laydi."
+        },
+        {
+          "id": "stroma",
+          "name": "Stroma",
+          "info": "Stroma — xloroplastning ichki muhiti. Fotosintezning qorong'ilik bosqichi (Kalvin sikli) boradi: karbonat angidriddan glyukoza hosil bo'ladi."
+        },
+        {
+          "id": "kraxmal",
+          "name": "Kraxmal donasi",
+          "info": "Kraxmal donasi — ortiqcha glyukozaning vaqtinchalik zaxirasi. Yod ta'sirida ko'karadi."
+        },
+        {
+          "id": "dnk",
+          "name": "O'z DNKsi",
+          "info": "Halqasimon DNK — ikkala organoidda ham bor. Bu ular qadimda erkin yashagan bakteriyalar bo'lgan degan simbioz nazariyasini tasdiqlaydi."
+        },
+        {
+          "id": "ribosoma",
+          "name": "Ribosomalar",
+          "info": "70S tipidagi ribosomalar — bakteriyalarnikiga o'xshash. O'z oqsillarining bir qismini sintezlaydi."
+        },
+        {
+          "id": "nur",
+          "name": "Yorug'lik energiyasi",
+          "info": "Yorug'lik — xlorofill uni yutadi, energiyasi kimyoviy energiyaga aylanadi."
+        },
+        {
+          "id": "kislorod",
+          "name": "Kislorod",
+          "info": "Kislorod — xloroplastda ajraladi, mitoxondriyada sarflanadi."
+        },
+        {
+          "id": "glyukoza",
+          "name": "Glyukoza",
+          "info": "Glyukoza — xloroplastda hosil bo'ladi. Avval sitoplazmada piruvatgacha parchalanadi (glikoliz), so'ng mitoxondriyada oxirigacha oksidlanadi."
+        },
+        {
+          "id": "co2",
+          "name": "Karbonat angidrid",
+          "info": "Karbonat angidrid — mitoxondriyada ajraladi, xloroplastda ishlatiladi."
+        },
+        {
+          "id": "atf",
+          "name": "ATF",
+          "info": "ATF — hujayraning universal energiya manbai. Uning asosiy qismi mitoxondriyada hosil bo'ladi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "krista",
+          "q": "Mitoxondriya ichki membranasining burmalarini toping."
+        },
+        {
+          "t": "find",
+          "part": "grana",
+          "q": "Xlorofill joylashgan tilakoid to'plamlarini toping."
+        },
+        {
+          "t": "find",
+          "part": "stroma",
+          "q": "Kalvin sikli boradigan muhitni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Fotosintezda kislorod nimadan ajraladi?",
+          "a": [
+            "Suvdan",
+            "Karbonat angidriddan",
+            "Glyukozadan"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Krebs sikli qayerda boradi?",
+          "a": [
+            "Matriksda",
+            "Granada",
+            "Golji apparatida"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Mitoxondriya 1–10 mkm: maktab mikroskopida deyarli ko'rinmaydi. Kristalarni faqat elektron mikroskop ko'rsatadi, tasviri esa oq-qora.",
+        "Xloroplastni moxbarg yoki elodeyada 400× kattalashtirishda yashil donacha bo'lib ko'rasiz, granalari ko'rinmaydi.",
+        "O'simlik hujayrasida ikkalasi ham bor. O'simlik kechayu kunduz nafas oladi, fotosintez esa faqat yorug'da boradi.",
+        "Tirik hujayrada mitoxondriya qotib turmaydi: cho'ziladi, bo'linadi va qo'shilib ketadi."
+      ]
+    },
+    {
+      "id": "mitoz",
+      "grade": 10,
+      "gradeLabel": "9–11-sinf va universitet",
+      "group": "Hujayra va molekulyar biologiya",
+      "title": "Mitoz bosqichlari",
+      "desc": "Xromosomalarning zichlashishi, tizilishi, ajralishi va hujayraning ikkiga bo'linishi.",
+      "icon": "mitosis",
+      "parts": [
+        {
+          "id": "membrana",
+          "name": "Hujayra membranasi",
+          "info": "Membrana — telofazada hayvon hujayrasi o'rtasidan torayib, ikkiga ajraladi (sitokinez). O'simlik hujayrasida esa o'rtada to'siq hosil bo'ladi."
+        },
+        {
+          "id": "qobiq",
+          "name": "Yadro qobig‘i",
+          "info": "Yadro qobig'i — profaza oxirida parchalanadi, telofazada ikkita yangi yadro atrofida qayta hosil bo'ladi."
+        },
+        {
+          "id": "yadrocha",
+          "name": "Yadrocha",
+          "info": "Yadrocha — profazada yo'qoladi, telofazada qayta paydo bo'ladi."
+        },
+        {
+          "id": "xromatin",
+          "name": "Xromatin",
+          "info": "Xromatin — interfazadagi yoyilgan DNK. Bo'linishdan oldin S davrida DNK ikki hissa ortadi."
+        },
+        {
+          "id": "xromosoma",
+          "name": "Xromosomalar",
+          "info": "Xromosomalar — zichlashgan DNK. Har biri ikki xromatiddan iborat. Modelda 2n = 4: qizil va ko'k ranglar ota va onadan kelganini bildiradi."
+        },
+        {
+          "id": "sentromera",
+          "name": "Sentromera",
+          "info": "Sentromera — ikki xromatidani bog'lab turadi, urchuq iplari shu joyga birikadi."
+        },
+        {
+          "id": "sentriola",
+          "name": "Sentriolalar",
+          "info": "Sentriolalar — hujayra qutblariga tarqalib, bo'linish urchug'ini tashkil qiladi. Gulli o'simliklarda bo'lmaydi."
+        },
+        {
+          "id": "urchuq",
+          "name": "Bo'linish urchug'i",
+          "info": "Bo'linish urchug'i — mikronaychalardan iborat iplar. Anafazada qisqarib, xromatidalarni qutblarga tortadi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "xromosoma",
+          "q": "Zichlashgan DNKni toping.",
+          "hint": "Maslahat: «Bosqich» tugmasini bosib, profazaga o'ting."
+        },
+        {
+          "t": "find",
+          "part": "sentriola",
+          "q": "Qutblarga tarqaladigan tuzilmalarni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Xromosomalar hujayra o'rtasida qaysi bosqichda tiziladi?",
+          "a": [
+            "Profaza",
+            "Metafaza",
+            "Anafaza"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "Xromatidalar qutblarga qaysi bosqichda tortiladi?",
+          "a": [
+            "Anafaza",
+            "Telofaza",
+            "Interfaza"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "2n = 4 hujayra mitozdan keyin qanday hujayralar beradi?",
+          "a": [
+            "2 ta hujayra, 2n = 4",
+            "4 ta hujayra, n = 2",
+            "2 ta hujayra, n = 2"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "Darsda mitoz ko'pincha piyoz ildizi uchida ko'riladi. Hujayralar to'rtburchak va sentriolasiz bo'ladi, bu modelda esa hayvon hujayrasi.",
+        "Ko'pchilik hujayralar interfazada turadi. Metafaza yoki anafazani topish uchun ko'p hujayralarni birma-bir qarab chiqish kerak.",
+        "Xromosomalar atsetokarmin yoki orsein bilan bo'yalganda to'q qizil-binafsha chiziqchalar bo'lib ko'rinadi, X shakli kamdan-kam aniq bilinadi.",
+        "Bo'linish aslida 1–2 soat davom etadi. Odamda 46 ta xromosoma bor, modelda tushunarli bo'lishi uchun 4 ta."
+      ]
+    },
+    {
+      "id": "dnk",
+      "grade": 10,
+      "gradeLabel": "9–11-sinf va universitet",
+      "group": "Hujayra va molekulyar biologiya",
+      "title": "DNK molekulasi",
+      "desc": "Qo'sh spiralni aylantiring va replikatsiyada ochilishini ko'ring.",
+      "icon": "dna",
+      "parts": [
+        {
+          "id": "fosfat",
+          "name": "Fosfat guruhi"
+        },
+        {
+          "id": "qand",
+          "name": "Dezoksiriboza (qand)"
+        },
+        {
+          "id": "A",
+          "name": "Adenin (A)"
+        },
+        {
+          "id": "T",
+          "name": "Timin (T)"
+        },
+        {
+          "id": "G",
+          "name": "Guanin (G)"
+        },
+        {
+          "id": "C",
+          "name": "Sitozin (C)"
+        },
+        {
+          "id": "H",
+          "name": "Vodorod bog‘lari"
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "A",
+          "q": "Adenin (A) asosini toping.",
+          "hint": "Ranglar: A qizil, T ko‘k, G yashil, C binafsha. Yorliqlarni yoqib ko‘ring."
+        },
+        {
+          "t": "find",
+          "part": "C",
+          "q": "Guanin bilan juftlashadigan asosni toping."
+        },
+        {
+          "t": "find",
+          "part": "fosfat",
+          "q": "Zanjirning tashqi tayanch qismidagi fosfat guruhini toping."
+        },
+        {
+          "t": "mcq",
+          "q": "Adenin qaysi asos bilan juftlashadi?",
+          "a": [
+            "Guanin",
+            "Timin",
+            "Sitozin"
+          ],
+          "c": 1
+        },
+        {
+          "t": "mcq",
+          "q": "DNK molekulasi qanday shaklda?",
+          "a": [
+            "Qo'sh spiral",
+            "Halqa",
+            "Bitta tekis zanjir"
+          ],
+          "c": 0
+        }
+      ],
+      "real": [
+        "DNKni qulupnay yoki banandan sovun, tuz va sovuq spirt yordamida ajratish mumkin. Oq, cho'ziluvchan iplar chiqadi.",
+        "Ko'zga ko'ringan ip bitta molekula emas, millionlab DNK molekulasi to'plami. Spiralni oddiy mikroskop ko'rsatmaydi.",
+        "A, T, G, C ranglari shartli, asoslarning o'zi rangsiz.",
+        "DNK yo'g'onligi 2 nanometr, lekin bitta odam hujayrasidagi DNK uzunligi 2 metr atrofida."
+      ]
+    },
+    {
+      "id": "oqsil",
+      "grade": 10,
+      "gradeLabel": "9–11-sinf va universitet",
+      "group": "Hujayra va molekulyar biologiya",
+      "title": "Oqsil sintezi (translatsiya)",
+      "desc": "Ribosoma iRNKni o'qib, aminokislotalardan zanjir yig'ishini kodonma-kodon kuzating.",
+      "icon": "ribosome",
+      "parts": [
+        {
+          "id": "katta",
+          "name": "Ribosoma katta subbirligi",
+          "info": "Katta subbirlik — peptid bog'ini hosil qiladi. Bu ishni oqsil emas, ribosoma RNKsi bajaradi (ribozim). Yangi zanjir uning tunnelidan chiqadi."
+        },
+        {
+          "id": "kichik",
+          "name": "Ribosoma kichik subbirligi",
+          "info": "Kichik subbirlik — iRNKni ushlab turadi va kodon-antikodon mosligini tekshiradi."
+        },
+        {
+          "id": "irnk",
+          "name": "iRNK (axborot RNK)",
+          "info": "iRNK — DNKdan ko'chirilgan axborot. Har uch nukleotid (kodon) bitta aminokislotani bildiradi. T o'rniga U bo'ladi."
+        },
+        {
+          "id": "start",
+          "name": "Start-kodon (AUG)",
+          "info": "AUG — sintez boshlanadigan kodon, metionin aminokislotasini bildiradi."
+        },
+        {
+          "id": "stop",
+          "name": "Stop-kodon (UAA)",
+          "info": "UAA — to'xtash belgisi (UAG va UGA ham). Aminokislotani bildirmaydi, sintez tugab, oqsil ajraladi."
+        },
+        {
+          "id": "trnk",
+          "name": "tRNK (tashuvchi RNK)",
+          "info": "tRNK — aminokislotani ribosomaga olib keladi. Fazoda L harfiga o'xshaydi, sxemada beda bargi shaklida chiziladi."
+        },
+        {
+          "id": "antikodon",
+          "name": "Antikodon",
+          "info": "Antikodon — tRNKdagi uch nukleotid. iRNK kodoniga komplementar: A–U, G–C."
+        },
+        {
+          "id": "aminokislota",
+          "name": "Aminokislotalar",
+          "info": "Aminokislotalar — oqsilning «g'ishtlari», 20 xil. Bu yerda ketma-ketlik: Met – Ala – Lys – Gly – Ser."
+        },
+        {
+          "id": "peptid",
+          "name": "Peptid bog'lari",
+          "info": "Peptid bog'i — bir aminokislotaning karboksil guruhi bilan ikkinchisining amin guruhi orasida hosil bo'ladi, suv ajraladi."
+        }
+      ],
+      "tasks": [
+        {
+          "t": "find",
+          "part": "trnk",
+          "q": "Aminokislotani ribosomaga olib keladigan molekulani toping."
+        },
+        {
+          "t": "find",
+          "part": "irnk",
+          "q": "DNKdan ko'chirilgan axborot molekulasini toping."
+        },
+        {
+          "t": "find",
+          "part": "start",
+          "q": "Sintez boshlanadigan kodonni toping."
+        },
+        {
+          "t": "mcq",
+          "q": "GCU kodoniga qaysi antikodon mos keladi?",
+          "a": [
+            "CGA",
+            "GCU",
+            "CGT"
+          ],
+          "c": 0
+        },
+        {
+          "t": "mcq",
+          "q": "Bitta aminokislotani nechta nukleotid kodlaydi?",
+          "a": [
+            "1 ta",
+            "2 ta",
+            "3 ta"
+          ],
+          "c": 2
+        }
+      ],
+      "real": [
+        "Ribosoma 20–30 nanometr. Uni darsda ko'rib bo'lmaydi, shaklini olimlar krio-elektron mikroskop va rentgen yordamida aniqlagan.",
+        "Harflar va ranglar shartli. Nukleotidlarda rang yo'q.",
+        "Bu yerda bitta aminokislota bir necha soniyada ulanadi. Tirik bakteriyada esa sekundiga 20 tagacha ulanadi.",
+        "Bitta iRNKda bir vaqtning o'zida ko'p ribosoma ishlaydi (polisoma). Modelda bittasi ko'rsatilgan."
+      ]
     }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "xloroplast",
-     "q": "Fotosintez qiladigan organoidni toping."
-    },
-    {
-     "t": "find",
-     "part": "vakuola",
-     "q": "Hujayra shirasi to'plangan eng katta pufakni toping."
-    },
-    {
-     "t": "find",
-     "part": "yadro",
-     "q": "Irsiy axborot saqlanadigan qismni toping."
-    },
-    {
-     "t": "mcq",
-     "q": "Qaysi organoid faqat o'simlik hujayrasida bo'ladi?",
-     "a": [
-      "Mitoxondriya",
-      "Xloroplast",
-      "Ribosoma"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "Hujayra devori asosan nimadan iborat?",
-     "a": [
-      "Selluloza",
-      "Oqsil",
-      "Yog'"
-     ],
-     "c": 0
-    }
-   ]
-  },
-  {
-   "id": "hayvon",
-   "grade": 5,
-   "gradeLabel": "5–6-sinf",
-   "group": "Hujayra",
-   "title": "Hayvon hujayrasi",
-   "desc": "Mitoxondriya, lizosoma va sentriolalarni topib o‘rganing.",
-   "icon": "acell",
-   "parts": [
-    {
-     "id": "membrana",
-     "name": "Hujayra membranasi"
-    },
-    {
-     "id": "yadro",
-     "name": "Yadro"
-    },
-    {
-     "id": "yadrocha",
-     "name": "Yadrocha"
-    },
-    {
-     "id": "xromatin",
-     "name": "Xromatin"
-    },
-    {
-     "id": "mito",
-     "name": "Mitoxondriya"
-    },
-    {
-     "id": "er",
-     "name": "Donador EPT"
-    },
-    {
-     "id": "silliq",
-     "name": "Silliq EPT"
-    },
-    {
-     "id": "golji",
-     "name": "Golji apparati"
-    },
-    {
-     "id": "lizosoma",
-     "name": "Lizosoma"
-    },
-    {
-     "id": "sentriola",
-     "name": "Hujayra markazi"
-    },
-    {
-     "id": "ribosoma",
-     "name": "Ribosomalar"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "mito",
-     "q": "Hujayraga energiya beradigan organoidni toping."
-    },
-    {
-     "t": "find",
-     "part": "lizosoma",
-     "q": "Hazm qiluvchi fermentlari bor pufakchani toping."
-    },
-    {
-     "t": "find",
-     "part": "sentriola",
-     "q": "Bo'linishda qatnashadigan hujayra markazini toping."
-    },
-    {
-     "t": "mcq",
-     "q": "Hayvon hujayrasida qaysi qism yo‘q?",
-     "a": [
-      "Hujayra devori",
-      "Membrana",
-      "Yadro"
-     ],
-     "c": 0
-    },
-    {
-     "t": "mcq",
-     "q": "Oqsilni qaysi organoid hosil qiladi?",
-     "a": [
-      "Lizosoma",
-      "Ribosoma",
-      "Golji apparati"
-     ],
-     "c": 1
-    }
-   ]
-  },
-  {
-   "id": "mikroskop",
-   "grade": 5,
-   "gradeLabel": "5–6-sinf",
-   "group": "Hujayra",
-   "title": "Virtual mikroskop",
-   "desc": "Mikroskop qismlari, so'ng piyoz po'sti, qon va bargni okulyardan ko'ring.",
-   "icon": "scope",
-   "parts": [
-    {
-     "id": "okulyar",
-     "name": "Okulyar"
-    },
-    {
-     "id": "tubus",
-     "name": "Tubus"
-    },
-    {
-     "id": "revolver",
-     "name": "Revolver"
-    },
-    {
-     "id": "obyektiv",
-     "name": "Obyektivlar"
-    },
-    {
-     "id": "stolcha",
-     "name": "Predmet stolchasi"
-    },
-    {
-     "id": "preparat",
-     "name": "Preparat"
-    },
-    {
-     "id": "diafragma",
-     "name": "Diafragma"
-    },
-    {
-     "id": "yoritgich",
-     "name": "Yoritgich"
-    },
-    {
-     "id": "makrovint",
-     "name": "Makrovint"
-    },
-    {
-     "id": "mikrovint",
-     "name": "Mikrovint"
-    },
-    {
-     "id": "shtativ",
-     "name": "Shtativ va asos"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "okulyar",
-     "q": "Ko'z bilan qaraladigan qismni toping."
-    },
-    {
-     "t": "find",
-     "part": "obyektiv",
-     "q": "Preparatga eng yaqin turgan linzalarni toping."
-    },
-    {
-     "t": "find",
-     "part": "makrovint",
-     "q": "Taxminiy (katta) fokuslash murvatini toping."
-    },
-    {
-     "t": "check",
-     "q": "Okulyardan qarang: piyoz po'stini 10x obyektivda (100 marta) aniq ko'ring.",
-     "hint": "Tajriba bo'limidagi «Okulyardan qarash» tugmasini bosing, so'ng makro va mikrovintni bura boshlang.",
-     "check": "scope100"
-    },
-    {
-     "t": "mcq",
-     "q": "Okulyar 10x, obyektiv 40x bo‘lsa, umumiy kattalashtirish qancha?",
-     "a": [
-      "50 marta",
-      "400 marta",
-      "4000 marta"
-     ],
-     "c": 1
-    }
-   ]
-  },
-  {
-   "id": "skelet",
-   "grade": 8,
-   "gradeLabel": "8-sinf",
-   "group": "Odam anatomiyasi",
-   "title": "Odam skeleti",
-   "desc": "Teri ostidagi suyaklarni oching: bosh suyagi, umurtqa, qovurg'alar.",
-   "icon": "bone",
-   "parts": [
-    {
-     "id": "bosh",
-     "name": "Bosh suyagi"
-    },
-    {
-     "id": "jag",
-     "name": "Pastki jag'"
-    },
-    {
-     "id": "umurtqa",
-     "name": "Umurtqa pog'onasi"
-    },
-    {
-     "id": "qovurga",
-     "name": "Qovurg'alar"
-    },
-    {
-     "id": "tosh",
-     "name": "To'sh suyagi"
-    },
-    {
-     "id": "omrov",
-     "name": "O'mrov suyagi"
-    },
-    {
-     "id": "kurak",
-     "name": "Kurak"
-    },
-    {
-     "id": "yelka",
-     "name": "Yelka suyagi"
-    },
-    {
-     "id": "bilak",
-     "name": "Bilak suyaklari"
-    },
-    {
-     "id": "qolp",
-     "name": "Qo'l panjasi"
-    },
-    {
-     "id": "tos",
-     "name": "Tos suyaklari"
-    },
-    {
-     "id": "son",
-     "name": "Son suyagi"
-    },
-    {
-     "id": "tizza",
-     "name": "Tizza qopqog'i"
-    },
-    {
-     "id": "boldir",
-     "name": "Boldir suyaklari"
-    },
-    {
-     "id": "oyoqp",
-     "name": "Oyoq panjasi"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "son",
-     "q": "Tanadagi eng uzun suyakni toping."
-    },
-    {
-     "t": "find",
-     "part": "bosh",
-     "q": "Miyani himoya qiladigan suyakni toping."
-    },
-    {
-     "t": "find",
-     "part": "qovurga",
-     "q": "Yurak va o'pkani o'rab turgan suyaklarni toping."
-    },
-    {
-     "t": "mcq",
-     "q": "Katta yoshdagi odam skeletida taxminan nechta suyak bor?",
-     "a": [
-      "106",
-      "206",
-      "306"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "Qovurg'alar necha juft?",
-     "a": [
-      "10",
-      "12",
-      "14"
-     ],
-     "c": 1
-    }
-   ]
-  },
-  {
-   "id": "yurak",
-   "grade": 8,
-   "gradeLabel": "8-sinf",
-   "group": "Odam anatomiyasi",
-   "title": "Yurak va qon aylanishi",
-   "desc": "Uruvchi yurakni kesib, kameralar va qon oqimini kuzating.",
-   "icon": "heart",
-   "parts": [
-    {
-     "id": "miokard",
-     "name": "Yurak devori (miokard)"
-    },
-    {
-     "id": "ong_b",
-     "name": "O'ng bo'lmacha"
-    },
-    {
-     "id": "chap_b",
-     "name": "Chap bo'lmacha"
-    },
-    {
-     "id": "ong_q",
-     "name": "O'ng qorincha"
-    },
-    {
-     "id": "chap_q",
-     "name": "Chap qorincha"
-    },
-    {
-     "id": "aorta",
-     "name": "Aorta"
-    },
-    {
-     "id": "opka_a",
-     "name": "O'pka arteriyasi"
-    },
-    {
-     "id": "opka_v",
-     "name": "O'pka venalari"
-    },
-    {
-     "id": "kovak",
-     "name": "Kovak venalar"
-    },
-    {
-     "id": "toj",
-     "name": "Toj arteriyalar"
-    },
-    {
-     "id": "yvena",
-     "name": "Yurak venalari"
-    },
-    {
-     "id": "klapan",
-     "name": "O'pka arteriyasi klapani"
-    },
-    {
-     "id": "sorgich",
-     "name": "So'rg'ichsimon mushaklar"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "chap_q",
-     "q": "Qonni butun tanaga haydaydigan kamerani toping.",
-     "hint": "Maslahat: qatlamni ochib (yurakni kesib), devorning chap pastki ichki qismini bosing."
-    },
-    {
-     "t": "find",
-     "part": "aorta",
-     "q": "Tanadagi eng yirik arteriyani toping."
-    },
-    {
-     "t": "find",
-     "part": "kovak",
-     "q": "Tanadan qonni o'ng bo'lmachaga olib keladigan venalarni toping."
-    },
-    {
-     "t": "mcq",
-     "q": "Tinch holatda yurak bir daqiqada taxminan necha marta uradi?",
-     "a": [
-      "30–40",
-      "60–80",
-      "150–200"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "Kislorodga boy qon tanaga qaysi tomir orqali chiqadi?",
-     "a": [
-      "Aorta",
-      "O'pka arteriyasi",
-      "Kovak vena"
-     ],
-     "c": 0
-    }
-   ]
-  },
-  {
-   "id": "tana",
-   "grade": 8,
-   "gradeLabel": "8-sinf",
-   "group": "Odam anatomiyasi",
-   "title": "Odam tanasi: hammasi birga",
-   "desc": "Skelet ichida miya, yurak, o'pka va boshqa a'zolar o'z joyida. Qatlamlarni ochib ko'ring.",
-   "icon": "body",
-   "parts": [
-    {
-     "id": "skelet",
-     "name": "Skelet"
-    },
-    {
-     "id": "miya",
-     "name": "Bosh miya"
-    },
-    {
-     "id": "yurak",
-     "name": "Yurak va qon tomirlari"
-    },
-    {
-     "id": "nafas",
-     "name": "O'pka va nafas yo'llari"
-    },
-    {
-     "id": "hazm",
-     "name": "Hazm qilish a'zolari"
-    },
-    {
-     "id": "buyrak",
-     "name": "Ayirish a'zolari"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "yurak",
-     "q": "Qonni butun tanaga haydaydigan a‘zoni toping.",
-     "hint": "Maslahat: qatlamni ochib, skeletni yashiring."
-    },
-    {
-     "t": "find",
-     "part": "miya",
-     "q": "Butun tanani boshqaradigan a‘zoni toping."
-    },
-    {
-     "t": "find",
-     "part": "hazm",
-     "q": "Ovqatni hazm qiladigan a'zolarni toping."
-    },
-    {
-     "t": "mcq",
-     "q": "Diafragma qaysi ikki bo'shliqni ajratadi?",
-     "a": [
-      "Ko'krak va qorin",
-      "Bosh va ko'krak",
-      "Qorin va tos"
-     ],
-     "c": 0
-    },
-    {
-     "t": "mcq",
-     "q": "Qaysi a'zo ko'krak qafasida joylashgan?",
-     "a": [
-      "Jigar",
-      "Yurak",
-      "Buyrak"
-     ],
-     "c": 1
-    }
-   ]
-  },
-  {
-   "id": "miya",
-   "grade": 8,
-   "gradeLabel": "8-sinf",
-   "group": "Odam anatomiyasi",
-   "title": "Bosh miya",
-   "desc": "Miya bo'laklari, miyacha va miya ustunini o'rtasidan kesib ko'ring.",
-   "icon": "brain",
-   "parts": [
-    {
-     "id": "peshona",
-     "name": "Peshona bo'lagi"
-    },
-    {
-     "id": "tepa",
-     "name": "Tepa bo'lagi"
-    },
-    {
-     "id": "chakka",
-     "name": "Chakka bo'lagi"
-    },
-    {
-     "id": "ensa",
-     "name": "Ensa bo'lagi"
-    },
-    {
-     "id": "oqmodda",
-     "name": "Oq modda"
-    },
-    {
-     "id": "miyacha",
-     "name": "Miyacha"
-    },
-    {
-     "id": "korik",
-     "name": "Varoliy ko'prigi"
-    },
-    {
-     "id": "uzunchoq",
-     "name": "Uzunchoq miya"
-    },
-    {
-     "id": "orta",
-     "name": "O'rta miya"
-    },
-    {
-     "id": "talamus",
-     "name": "Oraliq miya"
-    },
-    {
-     "id": "qadoq",
-     "name": "Qadoqsimon tana"
-    },
-    {
-     "id": "qorincha",
-     "name": "Miya qorinchalari"
-    },
-    {
-     "id": "limbik",
-     "name": "Limbik tizim"
-    },
-    {
-     "id": "yadrolar",
-     "name": "Po'stloq osti yadrolari"
-    },
-    {
-     "id": "korish",
-     "name": "Ko‘ruv nervlari"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "miyacha",
-     "q": "Muvozanatni saqlaydigan qismni toping."
-    },
-    {
-     "t": "find",
-     "part": "ensa",
-     "q": "Ko'rish markazi joylashgan bo'lakni toping."
-    },
-    {
-     "t": "find",
-     "part": "uzunchoq",
-     "q": "Nafas va yurak urishi markazlari joylashgan qismni toping.",
-     "hint": "Maslahat: miya ustunining eng pastki qismiga qarang."
-    },
-    {
-     "t": "mcq",
-     "q": "Bosh miyaning katta yarim sharlari nechta?",
-     "a": [
-      "1 ta",
-      "2 ta",
-      "4 ta"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "Eshitish markazi qaysi bo‘lakda joylashgan?",
-     "a": [
-      "Ensa",
-      "Chakka",
-      "Peshona"
-     ],
-     "c": 1
-    }
-   ]
-  },
-  {
-   "id": "nafas",
-   "grade": 8,
-   "gradeLabel": "8-sinf",
-   "group": "Odam anatomiyasi",
-   "title": "Nafas olish tizimi",
-   "desc": "Nafas olayotgan o'pka, traxeya va bronxlar daraxti, diafragma.",
-   "icon": "lung",
-   "parts": [
-    {
-     "id": "hiqildoq",
-     "name": "Hiqildoq"
-    },
-    {
-     "id": "traxeya",
-     "name": "Traxeya (kekirdak)"
-    },
-    {
-     "id": "bronx",
-     "name": "Bronxlar daraxti"
-    },
-    {
-     "id": "ong_opka",
-     "name": "O'ng o'pka"
-    },
-    {
-     "id": "chap_opka",
-     "name": "Chap o'pka"
-    },
-    {
-     "id": "diafragma",
-     "name": "Diafragma"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "traxeya",
-     "q": "Havoni o‘pkaga olib boradigan tog‘ayli nayni toping."
-    },
-    {
-     "t": "find",
-     "part": "diafragma",
-     "q": "Nafas olishda asosiy ish bajaradigan gumbazsimon muskulni toping."
-    },
-    {
-     "t": "find",
-     "part": "chap_opka",
-     "q": "Ikki bo'lakdan iborat o'pkani toping.",
-     "hint": "Maslahat: odam bizga qarab turibdi, uning chap tomoni ekranda o'ngda."
-    },
-    {
-     "t": "mcq",
-     "q": "O'ng o'pka necha bo'lakdan iborat?",
-     "a": [
-      "2 ta",
-      "3 ta",
-      "4 ta"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "Gaz almashinuvi o'pkaning qayerida bo'ladi?",
-     "a": [
-      "Bronxlarda",
-      "Alveolalarda",
-      "Traxeyada"
-     ],
-     "c": 1
-    }
-   ]
-  },
-  {
-   "id": "hazm",
-   "grade": 8,
-   "gradeLabel": "8-sinf",
-   "group": "Odam anatomiyasi",
-   "title": "Hazm qilish tizimi",
-   "desc": "Qizilo'ngachdan to'g'ri ichakkacha: oshqozon, jigar, ichaklar.",
-   "icon": "stomach",
-   "parts": [
-    {
-     "id": "qizilongach",
-     "name": "Qizilo'ngach"
-    },
-    {
-     "id": "oshqozon",
-     "name": "Oshqozon"
-    },
-    {
-     "id": "jigar",
-     "name": "Jigar"
-    },
-    {
-     "id": "otpufak",
-     "name": "O't pufagi"
-    },
-    {
-     "id": "meda_osti",
-     "name": "Me'da osti bezi"
-    },
-    {
-     "id": "onikki",
-     "name": "O'n ikki barmoqli ichak"
-    },
-    {
-     "id": "ingichka",
-     "name": "Ingichka ichak"
-    },
-    {
-     "id": "yogon",
-     "name": "Yo'g'on ichak"
-    },
-    {
-     "id": "korichak",
-     "name": "Chuvalchangsimon o‘simta"
-    },
-    {
-     "id": "togri",
-     "name": "To'g'ri ichak"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "jigar",
-     "q": "Tanadagi eng yirik bezni toping."
-    },
-    {
-     "t": "find",
-     "part": "oshqozon",
-     "q": "Ovqat kislotali shira bilan aralashadigan a‘zoni toping."
-    },
-    {
-     "t": "find",
-     "part": "ingichka",
-     "q": "Moddalar qonga so‘riladigan eng uzun ichakni toping."
-    },
-    {
-     "t": "mcq",
-     "q": "O't suyuqligi qayerda ishlab chiqariladi?",
-     "a": [
-      "O't pufagida",
-      "Jigarda",
-      "Oshqozonda"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "Insulin gormonini qaysi a‘zo ishlab chiqaradi?",
-     "a": [
-      "Me'da osti bezi",
-      "Jigar",
-      "Oshqozon"
-     ],
-     "c": 0
-    }
-   ]
-  },
-  {
-   "id": "buyrak",
-   "grade": 8,
-   "gradeLabel": "8-sinf",
-   "group": "Odam anatomiyasi",
-   "title": "Ayirish tizimi",
-   "desc": "Buyraklar, siydik yo'llari, qovuq va buyrak usti bezlari.",
-   "icon": "kidney",
-   "parts": [
-    {
-     "id": "buyraklar",
-     "name": "Buyraklar"
-    },
-    {
-     "id": "siydik_yoli",
-     "name": "Siydik yo'llari"
-    },
-    {
-     "id": "qovuq",
-     "name": "Siydik pufagi (qovuq)"
-    },
-    {
-     "id": "usti_bez",
-     "name": "Buyrak usti bezlari"
-    },
-    {
-     "id": "aorta",
-     "name": "Aorta"
-    },
-    {
-     "id": "kovak",
-     "name": "Pastki kovak vena"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "buyraklar",
-     "q": "Qonni filtrlab siydik hosil qiladigan a‘zoni toping."
-    },
-    {
-     "t": "find",
-     "part": "qovuq",
-     "q": "Siydik to‘planadigan a‘zoni toping."
-    },
-    {
-     "t": "find",
-     "part": "usti_bez",
-     "q": "Adrenalin ishlab chiqaradigan bezni toping."
-    },
-    {
-     "t": "mcq",
-     "q": "Buyrakning tuzilish va ish birligi nima?",
-     "a": [
-      "Neyron",
-      "Nefron",
-      "Alveola"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "Siydik buyrakdan qovuqqa nima orqali boradi?",
-     "a": [
-      "Siydik yo'li",
-      "Kovak vena",
-      "Aorta"
-     ],
-     "c": 0
-    }
-   ]
-  },
-  {
-   "id": "dnk",
-   "grade": 9,
-   "gradeLabel": "9–11-sinf",
-   "group": "Genetika",
-   "title": "DNK molekulasi",
-   "desc": "Qo'sh spiralni aylantiring va replikatsiyada ochilishini ko'ring.",
-   "icon": "dna",
-   "parts": [
-    {
-     "id": "fosfat",
-     "name": "Fosfat guruhi"
-    },
-    {
-     "id": "qand",
-     "name": "Dezoksiriboza (qand)"
-    },
-    {
-     "id": "A",
-     "name": "Adenin (A)"
-    },
-    {
-     "id": "T",
-     "name": "Timin (T)"
-    },
-    {
-     "id": "G",
-     "name": "Guanin (G)"
-    },
-    {
-     "id": "C",
-     "name": "Sitozin (C)"
-    },
-    {
-     "id": "H",
-     "name": "Vodorod bog‘lari"
-    }
-   ],
-   "tasks": [
-    {
-     "t": "find",
-     "part": "A",
-     "q": "Adenin (A) asosini toping.",
-     "hint": "Ranglar: A qizil, T ko‘k, G yashil, C binafsha. Yorliqlarni yoqib ko‘ring."
-    },
-    {
-     "t": "find",
-     "part": "C",
-     "q": "Guanin bilan juftlashadigan asosni toping."
-    },
-    {
-     "t": "find",
-     "part": "fosfat",
-     "q": "Zanjirning tashqi tayanch qismidagi fosfat guruhini toping."
-    },
-    {
-     "t": "mcq",
-     "q": "Adenin qaysi asos bilan juftlashadi?",
-     "a": [
-      "Guanin",
-      "Timin",
-      "Sitozin"
-     ],
-     "c": 1
-    },
-    {
-     "t": "mcq",
-     "q": "DNK molekulasi qanday shaklda?",
-     "a": [
-      "Qo'sh spiral",
-      "Halqa",
-      "Bitta tekis zanjir"
-     ],
-     "c": 0
-    }
-   ]
-  }
- ]
+  ]
 }
