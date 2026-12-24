@@ -2,7 +2,7 @@
 // matn berilmasa, kartalar soni manifestdan olinadi — Sidebar belgisiga shuning o'zi yetarli.
 import { curriculum } from '../data/curriculum'
 import { historyGrades } from '../data/historyCurriculum'
-import { curriculumInfo, hasTranslation, konspektCourses, localize } from '../data/konspekt'
+import { curriculumInfo, hasTranslation, isPro, konspektCourses, localize } from '../data/konspekt'
 import { curriculumUrl, konspektUrl } from './useContent'
 
 const blank = count => Array.from({ length: count || 0 }, () => '')
@@ -23,7 +23,7 @@ function curriculumCards(completed, loaded, lang) {
   const label = konspektLabel[lang] || konspektLabel.uz
   Object.entries(curriculum).forEach(([subject, lessons]) => lessons.forEach(lesson => { if (completed[`${subject}:${lesson.id}`]) factsOf(lesson).slice(0, 2).forEach((fact, index) => cards.push({ id: `${subject}-${lesson.id}-${index}`, subject, front: lesson.title, back: fact, source: 'Dars mavzusi' })) }))
   // Mavzu kartalari faqat o'quvchi shu mavzuni yakunlagandan keyin qo'shiladi; matni — joriy tildagi kursdan.
-  Object.values(konspektCourses).forEach(entry => { const { key, grade, title, course } = localize(entry, lang); (loaded[key] || course).topics.forEach(topic => { if (completed[`${key}:${topic.id}`]) cardsOf(topic).forEach((card, index) => cards.push({ id: `${key}-konspekt-${topic.id}-${index}`, subject: label(title, grade, topic.id), front: card.front, back: card.back, source: topic.title })) }) })
+  Object.values(konspektCourses).forEach(entry => { const { key, grade, title, course } = localize(entry, lang); (loaded[key] || course).topics.forEach(topic => { if (completed[`${key}:${topic.id}`]) cardsOf(topic).forEach((card, index) => cards.push({ id: `${key}-konspekt-${topic.id}-${index}`, subject: isPro(entry) ? `${title} · ${topic.id}` : label(title, grade, topic.id), front: card.front, back: card.back, source: topic.title })) }) })
   Object.entries(historyGrades).forEach(([grade, data]) => data.lessons.forEach(lesson => { if (completed[`tarix-${grade}:${lesson.id}`]) factsOf(lesson).slice(0, 2).forEach((fact, index) => cards.push({ id: `tarix-${grade}-${lesson.id}-${index}`, subject: `Tarix ${grade}`, front: lesson.title, back: fact, source: 'PDF mavzusi' })) }))
   ;Object.entries(curriculumInfo).forEach(([subject, grades]) => Object.entries(grades).forEach(([grade, info]) => (loaded[`${subject}-${grade}`] || info).lessons.forEach(lesson => { if (completed[`${subject}-${grade}:${lesson.id}`]) factsOf(lesson).slice(0, 2).forEach((fact, index) => cards.push({ id: `${subject}-${grade}-${lesson.id}-${index}`, subject: `${subject} ${grade}`, front: lesson.title, back: fact, source: 'PDF mavzusi' })) })))
   return cards

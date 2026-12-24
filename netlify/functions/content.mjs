@@ -2,4 +2,4 @@ import { handleContentRequest } from '../../server/platform/content.mjs';
 
 export default async (request) => handleContentRequest(request);
 
-export const config = { path: ['/api/content/konspekt', '/api/content/curriculum', '/api/tests/mock', '/api/tests/start', '/api/tests/submit', '/api/admin/questions', '/api/reports', '/api/subject-requests', '/api/me/payments', '/api/admin/reports'] };
+export const config = { path: ['/api/content/konspekt', '/api/content/curriculum', '/api/pro/practice', '/api/tests/mock', '/api/tests/start', '/api/tests/submit', '/api/admin/questions', '/api/reports', '/api/subject-requests', '/api/me/payments', '/api/admin/reports'] };

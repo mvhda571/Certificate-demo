@@ -1,0 +1,1302 @@
+{
+ "midterm": [
+  {
+   "q": "muskul qisqarishi — qaysi modda vazifasi?",
+   "o": [
+    "Kraxmal",
+    "Xitin",
+    "Fosfolipid",
+    "Aktin va miozin"
+   ],
+   "a": 3,
+   "e": "Aktin va miozin — muskul qisqarishi.",
+   "t": 1
+  },
+  {
+   "q": "Temir (Fe) qaysi modda tarkibida?",
+   "o": [
+    "tiroksin gormoni",
+    "xlorofill",
+    "gemoglobin",
+    "B₁₂ vitamini"
+   ],
+   "a": 2,
+   "e": "Temir (Fe) — gemoglobin.",
+   "t": 1
+  },
+  {
+   "q": "Antitana vazifasi?",
+   "o": [
+    "muskul qisqarishi",
+    "begona moddani zararsizlantirish",
+    "kislorod tashish",
+    "zamburug‘ devori va bo‘g‘imoyoqlilar qoplami"
+   ],
+   "a": 1,
+   "e": "Antitana — begona moddani zararsizlantirish.",
+   "t": 1
+  },
+  {
+   "q": "“Ribosomali, oqsil tashish” — qaysi biriga mos?",
+   "o": [
+    "Donador endoplazmatik to‘r",
+    "Sentriola",
+    "Mitoxondriya",
+    "Xloroplast"
+   ],
+   "a": 0,
+   "e": "Donador endoplazmatik to‘r — Ribosomali, oqsil tashish.",
+   "t": 2
+  },
+  {
+   "q": "“Bo‘linish dugini hosil qilishda qatnashadi” — qaysi biriga mos?",
+   "o": [
+    "Silliq endoplazmatik to‘r",
+    "Ribosoma",
+    "Vakuola",
+    "Sentriola"
+   ],
+   "a": 3,
+   "e": "Sentriola — Bo‘linish dugini hosil qilishda qatnashadi.",
+   "t": 2
+  },
+  {
+   "q": "Ribosoma qanday organoid?",
+   "o": [
+    "membranasiz",
+    "bir membranali",
+    "uch membranali",
+    "ikki membranali"
+   ],
+   "a": 0,
+   "e": "Ribosoma — membranasiz.",
+   "t": 2
+  },
+  {
+   "q": "“Gradient bo‘yicha, oqsilsiz va energiyasiz” — qaysi biriga mos?",
+   "o": [
+    "Oddiy diffuziya",
+    "Raqobatli ingibitor",
+    "Fagotsitoz",
+    "Ekzotsitoz"
+   ],
+   "a": 0,
+   "e": "Oddiy diffuziya — Gradient bo‘yicha, oqsilsiz va energiyasiz.",
+   "t": 3
+  },
+  {
+   "q": "“Pufakcha orqali moddani tashqariga chiqarish” — qaysi biriga mos?",
+   "o": [
+    "Raqobatli ingibitor",
+    "Oddiy diffuziya",
+    "Yengillashgan diffuziya",
+    "Ekzotsitoz"
+   ],
+   "a": 3,
+   "e": "Ekzotsitoz — Pufakcha orqali moddani tashqariga chiqarish.",
+   "t": 3
+  },
+  {
+   "q": "“Fagotsitoz” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Gradient bo‘yicha, oqsilsiz va energiyasiz",
+    "Quyuq eritmada sitoplazmaning devordan ajralishi",
+    "Qattiq zarrachani qamrab olish",
+    "Gradientga qarshi, ATP sarflab"
+   ],
+   "a": 2,
+   "e": "Fagotsitoz — Qattiq zarrachani qamrab olish.",
+   "t": 3
+  },
+  {
+   "q": "“2 + 36 = 38” — qaysi biriga mos?",
+   "o": [
+    "Darslikdagi ATP hisobi",
+    "Krebs sikli",
+    "Spirtli bijg‘ish",
+    "Assimilyatsiya"
+   ],
+   "a": 0,
+   "e": "Darslikdagi ATP hisobi — 2 + 36 = 38.",
+   "t": 4
+  },
+  {
+   "q": "Dissimilyatsiyada 12 mol CO₂ va 6 mol sut kislota hosil bo‘ldi. Jami necha mol glukoza parchalangan?",
+   "o": [
+    "18",
+    "8",
+    "2",
+    "5"
+   ],
+   "a": 3,
+   "e": "To‘liq 12/6 = 2, chala 6/2 = 3. Jami 5.",
+   "t": 4
+  },
+  {
+   "q": "Dissimilyatsiyada 12 mol CO₂ va 2 mol sut kislota hosil bo‘ldi. Jami necha mol glukoza parchalangan?",
+   "o": [
+    "14",
+    "4",
+    "3",
+    "2"
+   ],
+   "a": 2,
+   "e": "To‘liq 12/6 = 2, chala 2/2 = 1. Jami 3.",
+   "t": 4
+  },
+  {
+   "q": "90 g glukoza (M = 180) sintezlandi. Ajralgan O₂ massasi, g?",
+   "o": [
+    "132",
+    "16",
+    "48",
+    "96"
+   ],
+   "a": 3,
+   "e": "n = 0,5 mol, gaz 3 mol: 96 g.",
+   "t": 5
+  },
+  {
+   "q": "“Fotoliz” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Makkajo‘xori, shakarqamish",
+    "Tayyor organik modda bilan oziqlanadi",
+    "Kaktus, ananas: CO₂ ni tunda to‘playdi",
+    "Yorug‘likda suvning parchalanishi"
+   ],
+   "a": 3,
+   "e": "Fotoliz — Yorug‘likda suvning parchalanishi.",
+   "t": 5
+  },
+  {
+   "q": "“Tilakoidda: O₂, ATP, NADPH hosil bo‘ladi” — qaysi biriga mos?",
+   "o": [
+    "Xemosintez",
+    "RuBisCO",
+    "Yorug‘lik bosqichi",
+    "C₄ o‘simliklar"
+   ],
+   "a": 2,
+   "e": "Yorug‘lik bosqichi — Tilakoidda: O₂, ATP, NADPH hosil bo‘ladi.",
+   "t": 5
+  },
+  {
+   "q": "“tRNK” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "DNK asosida RNK sintezi",
+    "tRNK dagi uch nukleotid",
+    "Stop kodonlar",
+    "Aminokislota tashiydi"
+   ],
+   "a": 3,
+   "e": "tRNK — Aminokislota tashiydi.",
+   "t": 6
+  },
+  {
+   "q": "DNK bo‘lagida 3000 nukleotid bor, G = 35%. Vodorod bog‘lar soni?",
+   "o": [
+    "4050",
+    "3450",
+    "1950",
+    "4150"
+   ],
+   "a": 0,
+   "e": "A–T juft 450, G–S juft 1050: 2·450 + 3·1050 = 4050.",
+   "t": 6
+  },
+  {
+   "q": "Gen uzunligi 204 nm (intron va stop kodonsiz). Oqsilda nechta peptid bog‘ bor?",
+   "o": [
+    "200",
+    "600",
+    "199",
+    "201"
+   ],
+   "a": 2,
+   "e": "204/0,34 = 600 juft, /3 = 200 aminokislota, peptid bog‘ 199.",
+   "t": 6
+  },
+  {
+   "q": "“Gomologik xromosomalar ajraladi” — qaysi biriga mos?",
+   "o": [
+    "Profaza I",
+    "Mitoz profazasi",
+    "Anafaza I",
+    "Sitokinez"
+   ],
+   "a": 2,
+   "e": "Anafaza I — Gomologik xromosomalar ajraladi.",
+   "t": 7
+  },
+  {
+   "q": "“Konyugatsiya va krossingover” — qaysi biriga mos?",
+   "o": [
+    "Profaza I",
+    "S davri",
+    "Mitoz profazasi",
+    "Mitoz anafazasi"
+   ],
+   "a": 0,
+   "e": "Profaza I — Konyugatsiya va krossingover.",
+   "t": 7
+  },
+  {
+   "q": "2n = 24 bo‘lgan organizmda meyoz I dan keyin bitta hujayrada nechta xromatida bo‘ladi?",
+   "o": [
+    "24",
+    "48",
+    "12",
+    "96"
+   ],
+   "a": 0,
+   "e": "N xromosoma, har birida 2 xromatida: 24.",
+   "t": 7
+  },
+  {
+   "q": "Aa × aa natijasi?",
+   "o": [
+    "3 : 1",
+    "1 : 1",
+    "1 : 1 : 1 : 1",
+    "9 : 3 : 3 : 1"
+   ],
+   "a": 1,
+   "e": "Aa × aa — 1 : 1.",
+   "t": 8
+  },
+  {
+   "q": "9 : 3 : 3 : 1 qaysi chatishtirishda chiqadi?",
+   "o": [
+    "Aa × Aa (chala dominantlik, fenotip)",
+    "Aa × Aa (to‘liq dominantlik, fenotip)",
+    "AaBb × AaBb (mustaqil, fenotip)",
+    "AaBb × aabb (mustaqil)"
+   ],
+   "a": 2,
+   "e": "AaBb × AaBb (mustaqil, fenotip) — 9 : 3 : 3 : 1.",
+   "t": 8
+  },
+  {
+   "q": "“Ikkala allel to‘liq namoyon bo‘ladi: IV qon guruhi” — qaysi biriga mos?",
+   "o": [
+    "Genotip",
+    "Fenotip",
+    "Kodominantlik",
+    "Gomozigota"
+   ],
+   "a": 2,
+   "e": "Kodominantlik — Ikkala allel to‘liq namoyon bo‘ladi: IV qon guruhi.",
+   "t": 8
+  },
+  {
+   "q": "Tahliliy chatishtirishda 400 avloddan 48 tasi rekombinant. Genlar orasidagi masofa, morganida?",
+   "o": [
+    "48",
+    "88",
+    "6",
+    "12"
+   ],
+   "a": 3,
+   "e": "48/400·100 = 12.",
+   "t": 9
+  },
+  {
+   "q": "“Gemofiliya va daltonizm” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Bir gen bir necha belgiga ta’sir qiladi",
+    "X ga birikkan retsessiv belgilar",
+    "Y xromosoma orqali otadan o‘g‘ilga",
+    "Faqat ona orqali"
+   ],
+   "a": 1,
+   "e": "Gemofiliya va daltonizm — X ga birikkan retsessiv belgilar.",
+   "t": 9
+  },
+  {
+   "q": "“Bir gen bir necha belgiga ta’sir qiladi” — qaysi biriga mos?",
+   "o": [
+    "Gemofiliya va daltonizm",
+    "Mitoxondrial irsiyat",
+    "Pleyotropiya",
+    "Morganida"
+   ],
+   "a": 2,
+   "e": "Pleyotropiya — Bir gen bir necha belgiga ta’sir qiladi.",
+   "t": 9
+  },
+  {
+   "q": "“Xromosomalar soni o‘zgarishi, masalan poliploidiya” — qaysi biriga mos?",
+   "o": [
+    "Genom mutatsiyasi",
+    "Kombinativ o‘zgaruvchanlik",
+    "Gen mutatsiyasi",
+    "Geterozis"
+   ],
+   "a": 0,
+   "e": "Genom mutatsiyasi — Xromosomalar soni o‘zgarishi, masalan poliploidiya.",
+   "t": 10
+  },
+  {
+   "q": "“Gomologik qatorlar qonuni” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "N. Vavilov: yaqin turlarda o‘xshash o‘zgaruvchanlik",
+    "Yaqin qarindosh chatishtirish",
+    "Belgining muhitga qarab o‘zgarish chegarasi",
+    "Birinchi avlod duragaylarining kuchliligi"
+   ],
+   "a": 0,
+   "e": "Gomologik qatorlar qonuni — N. Vavilov: yaqin turlarda o‘xshash o‘zgaruvchanlik.",
+   "t": 10
+  },
+  {
+   "q": "“Belgining muhitga qarab o‘zgarish chegarasi” — qaysi biriga mos?",
+   "o": [
+    "Gomologik qatorlar qonuni",
+    "Modifikatsion o‘zgaruvchanlik",
+    "Reaksiya normasi",
+    "Gen mutatsiyasi"
+   ],
+   "a": 2,
+   "e": "Reaksiya normasi — Belgining muhitga qarab o‘zgarish chegarasi.",
+   "t": 10
+  },
+  {
+   "q": "Populyatsiyada 98 AA, 76 Aa, 14 aa. A allel chastotasi?",
+   "o": [
+    "13/47",
+    "49/94",
+    "87/94",
+    "34/47"
+   ],
+   "a": 3,
+   "e": "(2·98 + 76)/(2·188) = 34/47.",
+   "t": 11
+  },
+  {
+   "q": "Retsessiv belgi populyatsiyaning 25% ida uchraydi. Geterozigotalar necha foiz?",
+   "o": [
+    "50",
+    "25",
+    "55",
+    "51"
+   ],
+   "a": 0,
+   "e": "q = 0,5, p = 0,5. 2pq = 50%.",
+   "t": 11
+  },
+  {
+   "q": "“Ikki chet belgini saqlaydi” — qaysi biriga mos?",
+   "o": [
+    "Harakatlantiruvchi tanlanish",
+    "Genlar dreyfi",
+    "Dizruptiv tanlanish",
+    "Hardi–Vaynberg"
+   ],
+   "a": 2,
+   "e": "Dizruptiv tanlanish — Ikki chet belgini saqlaydi.",
+   "t": 11
+  },
+  {
+   "q": "“Vazifasi bir: qush va kapalak qanoti” — qaysi biriga mos?",
+   "o": [
+    "Gomologik a’zolar",
+    "Rudiment",
+    "Konvergensiya",
+    "Analogik a’zolar"
+   ],
+   "a": 3,
+   "e": "Analogik a’zolar — Vazifasi bir: qush va kapalak qanoti.",
+   "t": 12
+  },
+  {
+   "q": "“Geografik tur hosil bo‘lish” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Belgilarning ajralishi",
+    "To‘siq bilan ajralgan populyatsiyalarda",
+    "Ajdod belgisining ayrim individda paydo bo‘lishi",
+    "Kelib chiqishi bir: odam qo‘li va kit suzgichi"
+   ],
+   "a": 1,
+   "e": "Geografik tur hosil bo‘lish — To‘siq bilan ajralgan populyatsiyalarda.",
+   "t": 12
+  },
+  {
+   "q": "“Kelib chiqishi bir: odam qo‘li va kit suzgichi” — qaysi biriga mos?",
+   "o": [
+    "Analogik a’zolar",
+    "Aromorfoz",
+    "Gomologik a’zolar",
+    "Geografik tur hosil bo‘lish"
+   ],
+   "a": 2,
+   "e": "Gomologik a’zolar — Kelib chiqishi bir: odam qo‘li va kit suzgichi.",
+   "t": 12
+  },
+  {
+   "q": "40 hayvon belgilandi. Keyin 50 tutildi, 10 tasi belgili. Populyatsiya soni?",
+   "o": [
+    "90",
+    "80",
+    "500",
+    "200"
+   ],
+   "a": 3,
+   "e": "40·50/10 = 200.",
+   "t": 13
+  },
+  {
+   "q": "“Parchalovchi: bakteriya, zamburug‘” — qaysi biriga mos?",
+   "o": [
+    "Kommensalizm",
+    "Ikkilamchi suksessiya",
+    "Lindeman qoidasi",
+    "Redutsent"
+   ],
+   "a": 3,
+   "e": "Redutsent — Parchalovchi: bakteriya, zamburug‘.",
+   "t": 13
+  },
+  {
+   "q": "“Biriga foydali, boshqasiga befarq” — qaysi biriga mos?",
+   "o": [
+    "Kommensalizm",
+    "Redutsent",
+    "Lindeman qoidasi",
+    "Parazitizm"
+   ],
+   "a": 0,
+   "e": "Kommensalizm — Biriga foydali, boshqasiga befarq.",
+   "t": 13
+  }
+ ],
+ "final": [
+  {
+   "q": "o‘simlikda zaxira uglevod — qaysi modda vazifasi?",
+   "o": [
+    "Aktin va miozin",
+    "Kraxmal",
+    "Xitin",
+    "Gemoglobin"
+   ],
+   "a": 1,
+   "e": "Kraxmal — o‘simlikda zaxira uglevod.",
+   "t": 1
+  },
+  {
+   "q": "Gemoglobin vazifasi?",
+   "o": [
+    "kislorod tashish",
+    "membrana qo‘sh qavatini hosil qiladi",
+    "o‘simlikda zaxira uglevod",
+    "tog‘ay va payga mustahkamlik berish"
+   ],
+   "a": 0,
+   "e": "Gemoglobin — kislorod tashish.",
+   "t": 1
+  },
+  {
+   "q": "zamburug‘ devori va bo‘g‘imoyoqlilar qoplami — qaysi modda vazifasi?",
+   "o": [
+    "Xitin",
+    "Glikogen",
+    "Aktin va miozin",
+    "Gemoglobin"
+   ],
+   "a": 0,
+   "e": "Xitin — zamburug‘ devori va bo‘g‘imoyoqlilar qoplami.",
+   "t": 1
+  },
+  {
+   "q": "“Yadrocha” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Lipid va uglevod sintezi",
+    "rRNK sintezi va ribosoma qismlari yig‘ilishi",
+    "Fotosintez",
+    "Oqsil sintezi"
+   ],
+   "a": 1,
+   "e": "Yadrocha — rRNK sintezi va ribosoma qismlari yig‘ilishi.",
+   "t": 2
+  },
+  {
+   "q": "“Ribosoma” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Oqsil sintezi",
+    "rRNK sintezi va ribosoma qismlari yig‘ilishi",
+    "Fotosintez",
+    "Bo‘linish dugini hosil qilishda qatnashadi"
+   ],
+   "a": 0,
+   "e": "Ribosoma — Oqsil sintezi.",
+   "t": 2
+  },
+  {
+   "q": "“Lizosoma” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Oqsil sintezi",
+    "Hujayra ichida hazm qilish",
+    "ATP sintezi, kislorodli bosqich",
+    "O‘simlik hujayrasida hujayra shirasi saqlanadi"
+   ],
+   "a": 1,
+   "e": "Lizosoma — Hujayra ichida hazm qilish.",
+   "t": 2
+  },
+  {
+   "q": "“Fagotsitoz” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Gradient bo‘yicha, oqsilsiz va energiyasiz",
+    "Quyuq eritmada sitoplazmaning devordan ajralishi",
+    "Qattiq zarrachani qamrab olish",
+    "Gradientga qarshi, ATP sarflab"
+   ],
+   "a": 2,
+   "e": "Fagotsitoz — Qattiq zarrachani qamrab olish.",
+   "t": 3
+  },
+  {
+   "q": "“Turgor” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ferment ishiga kerak organik molekulalar",
+    "Suvga to‘yingan hujayraning ichki bosimi",
+    "Pufakcha orqali moddani tashqariga chiqarish",
+    "Quyuq eritmada sitoplazmaning devordan ajralishi"
+   ],
+   "a": 1,
+   "e": "Turgor — Suvga to‘yingan hujayraning ichki bosimi.",
+   "t": 3
+  },
+  {
+   "q": "“Gradientga qarshi, ATP sarflab” — qaysi biriga mos?",
+   "o": [
+    "Faol transport",
+    "Kofermentlar",
+    "Plazmoliz",
+    "Pinotsitoz"
+   ],
+   "a": 0,
+   "e": "Faol transport — Gradientga qarshi, ATP sarflab.",
+   "t": 3
+  },
+  {
+   "q": "“Spirtli bijg‘ish” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ichki membranada, O₂ suvga aylanadi",
+    "Etanol va CO₂ hosil bo‘ladi",
+    "Murakkab moddalar sintezi, energiya sarflanadi",
+    "2 + 36 = 38"
+   ],
+   "a": 1,
+   "e": "Spirtli bijg‘ish — Etanol va CO₂ hosil bo‘ladi.",
+   "t": 4
+  },
+  {
+   "q": "“Murakkab moddalar sintezi, energiya sarflanadi” — qaysi biriga mos?",
+   "o": [
+    "Sut kislotali bijg‘ish",
+    "Glikoliz",
+    "Assimilyatsiya",
+    "Krebs sikli"
+   ],
+   "a": 2,
+   "e": "Assimilyatsiya — Murakkab moddalar sintezi, energiya sarflanadi.",
+   "t": 4
+  },
+  {
+   "q": "“Moddalar parchalanishi, energiya ajraladi” — qaysi biriga mos?",
+   "o": [
+    "Spirtli bijg‘ish",
+    "Dissimilyatsiya",
+    "Sut kislotali bijg‘ish",
+    "Glikoliz"
+   ],
+   "a": 1,
+   "e": "Dissimilyatsiya — Moddalar parchalanishi, energiya ajraladi.",
+   "t": 4
+  },
+  {
+   "q": "900 g glukoza (M = 180) sintezlandi. Ajralgan O₂ massasi, g?",
+   "o": [
+    "960",
+    "1320",
+    "160",
+    "480"
+   ],
+   "a": 0,
+   "e": "n = 5 mol, gaz 30 mol: 960 g.",
+   "t": 5
+  },
+  {
+   "q": "“Yorug‘lik bosqichi” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "CO₂ ni biriktiruvchi ferment",
+    "Tilakoidda: O₂, ATP, NADPH hosil bo‘ladi",
+    "Anorganik moddani oksidlab energiya olish: nitrifikatsiya bakteriyalari",
+    "Makkajo‘xori, shakarqamish"
+   ],
+   "a": 1,
+   "e": "Yorug‘lik bosqichi — Tilakoidda: O₂, ATP, NADPH hosil bo‘ladi.",
+   "t": 5
+  },
+  {
+   "q": "“Stromada: CO₂ dan uglevod hosil bo‘ladi” — qaysi biriga mos?",
+   "o": [
+    "Kalvin sikli",
+    "C₄ o‘simliklar",
+    "CAM o‘simliklar",
+    "Avtotrof"
+   ],
+   "a": 0,
+   "e": "Kalvin sikli — Stromada: CO₂ dan uglevod hosil bo‘ladi.",
+   "t": 5
+  },
+  {
+   "q": "Gen uzunligi 510 nm (intron va stop kodonsiz). Oqsilda nechta peptid bog‘ bor?",
+   "o": [
+    "500",
+    "499",
+    "1500",
+    "501"
+   ],
+   "a": 1,
+   "e": "510/0,34 = 1500 juft, /3 = 500 aminokislota, peptid bog‘ 499.",
+   "t": 6
+  },
+  {
+   "q": "“Intronlarni kesib, ekzonlarni ulash” — qaysi biriga mos?",
+   "o": [
+    "Replikatsiya",
+    "Chargaff qoidasi",
+    "Translyatsiya",
+    "Splaysing"
+   ],
+   "a": 3,
+   "e": "Splaysing — Intronlarni kesib, ekzonlarni ulash.",
+   "t": 6
+  },
+  {
+   "q": "DNK bo‘lagida 2400 nukleotid bor, G = 10%. Vodorod bog‘lar soni?",
+   "o": [
+    "3360",
+    "2160",
+    "2740",
+    "2640"
+   ],
+   "a": 3,
+   "e": "A–T juft 960, G–S juft 240: 2·960 + 3·240 = 2640.",
+   "t": 6
+  },
+  {
+   "q": "“Apoptoz” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Konyugatsiya va krossingover",
+    "Dasturlangan hujayra o‘limi",
+    "DNK ikki hissa ortadi",
+    "Xromosomalar spirallashadi, yadro qobig‘i yo‘qoladi"
+   ],
+   "a": 1,
+   "e": "Apoptoz — Dasturlangan hujayra o‘limi.",
+   "t": 7
+  },
+  {
+   "q": "“DNK ikki hissa ortadi” — qaysi biriga mos?",
+   "o": [
+    "Mitoz anafazasi",
+    "S davri",
+    "Sitokinez",
+    "Telofaza"
+   ],
+   "a": 1,
+   "e": "S davri — DNK ikki hissa ortadi.",
+   "t": 7
+  },
+  {
+   "q": "“Telofaza” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "DNK ikki hissa ortadi",
+    "Dasturlangan hujayra o‘limi",
+    "Xromosomalar spirallashadi, yadro qobig‘i yo‘qoladi",
+    "Yangi yadrolar hosil bo‘ladi"
+   ],
+   "a": 3,
+   "e": "Telofaza — Yangi yadrolar hosil bo‘ladi.",
+   "t": 7
+  },
+  {
+   "q": "“Tahliliy chatishtirish” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Tashqi va ichki belgilar yig‘indisi",
+    "Har xil allellar: Aa",
+    "Bir xil allellar: AA yoki aa",
+    "Retsessiv gomozigota bilan chatishtirish"
+   ],
+   "a": 3,
+   "e": "Tahliliy chatishtirish — Retsessiv gomozigota bilan chatishtirish.",
+   "t": 8
+  },
+  {
+   "q": "“Organizmning genlari yig‘indisi” — qaysi biriga mos?",
+   "o": [
+    "Genotip",
+    "Gomozigota",
+    "Tahliliy chatishtirish",
+    "Fenotip"
+   ],
+   "a": 0,
+   "e": "Genotip — Organizmning genlari yig‘indisi.",
+   "t": 8
+  },
+  {
+   "q": "Aa × Aa (to‘liq dominantlik, fenotip) natijasi?",
+   "o": [
+    "1 : 2 : 1",
+    "1 : 1 : 1 : 1",
+    "3 : 1",
+    "9 : 3 : 3 : 1"
+   ],
+   "a": 2,
+   "e": "Aa × Aa (to‘liq dominantlik, fenotip) — 3 : 1.",
+   "t": 8
+  },
+  {
+   "q": "“Letal gen” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Y xromosoma orqali otadan o‘g‘ilga",
+    "Ma’lum genotipda nobud qiladi, nisbat 2 : 1 bo‘ladi",
+    "Bir gen bir necha belgiga ta’sir qiladi",
+    "1% krossingoverga teng masofa"
+   ],
+   "a": 1,
+   "e": "Letal gen — Ma’lum genotipda nobud qiladi, nisbat 2 : 1 bo‘ladi.",
+   "t": 9
+  },
+  {
+   "q": "“Faqat ona orqali” — qaysi biriga mos?",
+   "o": [
+    "Letal gen",
+    "Mitoxondrial irsiyat",
+    "Gollandrik belgi",
+    "Birikish guruhlari soni"
+   ],
+   "a": 1,
+   "e": "Mitoxondrial irsiyat — Faqat ona orqali.",
+   "t": 9
+  },
+  {
+   "q": "A va B genlar orasi 6 morganida. AB//ab organizmda AB gametalar necha foiz?",
+   "o": [
+    "47",
+    "6",
+    "94",
+    "3"
+   ],
+   "a": 0,
+   "e": "Nokrossover 94% ikki teng qismga bo‘linadi: 47%.",
+   "t": 9
+  },
+  {
+   "q": "“Xromosomalar soni o‘zgarishi, masalan poliploidiya” — qaysi biriga mos?",
+   "o": [
+    "Genom mutatsiyasi",
+    "Kombinativ o‘zgaruvchanlik",
+    "Gen mutatsiyasi",
+    "Geterozis"
+   ],
+   "a": 0,
+   "e": "Genom mutatsiyasi — Xromosomalar soni o‘zgarishi, masalan poliploidiya.",
+   "t": 10
+  },
+  {
+   "q": "“Gomologik qatorlar qonuni” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "N. Vavilov: yaqin turlarda o‘xshash o‘zgaruvchanlik",
+    "Yaqin qarindosh chatishtirish",
+    "Belgining muhitga qarab o‘zgarish chegarasi",
+    "Birinchi avlod duragaylarining kuchliligi"
+   ],
+   "a": 0,
+   "e": "Gomologik qatorlar qonuni — N. Vavilov: yaqin turlarda o‘xshash o‘zgaruvchanlik.",
+   "t": 10
+  },
+  {
+   "q": "“Belgining muhitga qarab o‘zgarish chegarasi” — qaysi biriga mos?",
+   "o": [
+    "Gomologik qatorlar qonuni",
+    "Modifikatsion o‘zgaruvchanlik",
+    "Gen mutatsiyasi",
+    "Reaksiya normasi"
+   ],
+   "a": 3,
+   "e": "Reaksiya normasi — Belgining muhitga qarab o‘zgarish chegarasi.",
+   "t": 10
+  },
+  {
+   "q": "Populyatsiyada 114 AA, 60 Aa, 10 aa. A allel chastotasi?",
+   "o": [
+    "5/23",
+    "57/92",
+    "87/92",
+    "18/23"
+   ],
+   "a": 3,
+   "e": "(2·114 + 60)/(2·184) = 18/23.",
+   "t": 11
+  },
+  {
+   "q": "Populyatsiyada 70 AA, 76 Aa, 18 aa. A allel chastotasi?",
+   "o": [
+    "14/41",
+    "27/41",
+    "35/82",
+    "73/82"
+   ],
+   "a": 1,
+   "e": "(2·70 + 76)/(2·164) = 27/41.",
+   "t": 11
+  },
+  {
+   "q": "Retsessiv belgi populyatsiyaning 16% ida uchraydi. Geterozigotalar necha foiz?",
+   "o": [
+    "48",
+    "36",
+    "24",
+    "40"
+   ],
+   "a": 0,
+   "e": "q = 0,4, p = 0,6. 2pq = 48%.",
+   "t": 11
+  },
+  {
+   "q": "“Kelib chiqishi bir: odam qo‘li va kit suzgichi” — qaysi biriga mos?",
+   "o": [
+    "Gomologik a’zolar",
+    "Analogik a’zolar",
+    "Aromorfoz",
+    "Geografik tur hosil bo‘lish"
+   ],
+   "a": 0,
+   "e": "Gomologik a’zolar — Kelib chiqishi bir: odam qo‘li va kit suzgichi.",
+   "t": 12
+  },
+  {
+   "q": "“To‘siq bilan ajralgan populyatsiyalarda” — qaysi biriga mos?",
+   "o": [
+    "Biogenetik qonun",
+    "Geografik tur hosil bo‘lish",
+    "Gomologik a’zolar",
+    "Rudiment"
+   ],
+   "a": 1,
+   "e": "Geografik tur hosil bo‘lish — To‘siq bilan ajralgan populyatsiyalarda.",
+   "t": 12
+  },
+  {
+   "q": "“Atavizm” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ontogenez filogenezning qisqa takrori",
+    "To‘siq bilan ajralgan populyatsiyalarda",
+    "Ajdod belgisining ayrim individda paydo bo‘lishi",
+    "Tuzilish darajasini ko‘taruvchi yirik o‘zgarish"
+   ],
+   "a": 2,
+   "e": "Atavizm — Ajdod belgisining ayrim individda paydo bo‘lishi.",
+   "t": 12
+  },
+  {
+   "q": "Produtsentlarda 30 000 kJ energiya bor. II tartibli konsumentga qancha yetadi, kJ?",
+   "o": [
+    "3000",
+    "30",
+    "300",
+    "1500"
+   ],
+   "a": 2,
+   "e": "2 ta o‘tish, har birida 10 ga bo‘linadi: 300.",
+   "t": 13
+  },
+  {
+   "q": "“Parazitizm” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Jonsiz joyda (qoya, lava) boshlanadi",
+    "Buzilgan jamoa o‘rnida, tuproq bor",
+    "Turning muhitdagi o‘rni va vazifasi",
+    "Biri ikkinchisi hisobiga yashaydi"
+   ],
+   "a": 3,
+   "e": "Parazitizm — Biri ikkinchisi hisobiga yashaydi.",
+   "t": 13
+  },
+  {
+   "q": "Produtsentlarda 80 000 kJ energiya bor. II tartibli konsumentga qancha yetadi, kJ?",
+   "o": [
+    "8000",
+    "800",
+    "80",
+    "4000"
+   ],
+   "a": 1,
+   "e": "2 ta o‘tish, har birida 10 ga bo‘linadi: 800.",
+   "t": 13
+  },
+  {
+   "q": "Bakteriya har 30 daqiqada bo‘linadi. 10 tadan 2 soatda nechta bo‘ladi?",
+   "o": [
+    "80",
+    "320",
+    "161",
+    "160"
+   ],
+   "a": 3,
+   "e": "4 marta bo‘linadi: 10·2⁴ = 160.",
+   "t": 14
+  },
+  {
+   "q": "Gripp qo‘zg‘atuvchisi?",
+   "o": [
+    "bakteriya",
+    "yumaloq chuvalchang",
+    "zamburug‘",
+    "virus"
+   ],
+   "a": 3,
+   "e": "Gripp — virus.",
+   "t": 14
+  },
+  {
+   "q": "“Bakteriofag” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Yorug‘da avtotrof, qorong‘ida geterotrof",
+    "Bakteriyani zararlaydigan virus",
+    "Noqulay sharoitga chidash shakli",
+    "Anofeles"
+   ],
+   "a": 1,
+   "e": "Bakteriofag — Bakteriyani zararlaydigan virus.",
+   "t": 14
+  },
+  {
+   "q": "“Ksilema” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Suv va mineral moddani yuqoriga olib chiqadi",
+    "Gaz almashinuvi va suv bug‘latish",
+    "Shakli o‘zgargan ildiz: sabzi",
+    "Hujayra cho‘zilishini tezlashtiruvchi gormon"
+   ],
+   "a": 0,
+   "e": "Ksilema — Suv va mineral moddani yuqoriga olib chiqadi.",
+   "t": 15
+  },
+  {
+   "q": "“Floema” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Shakli o‘zgargan ildiz: sabzi",
+    "Hujayra cho‘zilishini tezlashtiruvchi gormon",
+    "Suv va mineral moddani yuqoriga olib chiqadi",
+    "Organik moddani bargdan tashiydi"
+   ],
+   "a": 3,
+   "e": "Floema — Organik moddani bargdan tashiydi.",
+   "t": 15
+  },
+  {
+   "q": "“Suv shimish yuzasini oshiradi” — qaysi biriga mos?",
+   "o": [
+    "Ildiz tukchalari",
+    "Fototropizm",
+    "Auksin",
+    "Ildizmeva"
+   ],
+   "a": 0,
+   "e": "Ildiz tukchalari — Suv shimish yuzasini oshiradi.",
+   "t": 15
+  },
+  {
+   "q": "soxta meva (olma) mevali o‘simlik?",
+   "o": [
+    "Olma",
+    "Karam",
+    "Pomidor",
+    "O‘rik"
+   ],
+   "a": 0,
+   "e": "Olma — soxta meva (olma).",
+   "t": 16
+  },
+  {
+   "q": "No‘xat qaysi oilaga kiradi?",
+   "o": [
+    "ituzumdoshlar",
+    "dukkakdoshlar",
+    "karamdoshlar",
+    "gulxayridoshlar"
+   ],
+   "a": 1,
+   "e": "No‘xat — dukkakdoshlar.",
+   "t": 16
+  },
+  {
+   "q": "Olma mevasi qanday?",
+   "o": [
+    "don",
+    "soxta meva (olma)",
+    "rezavor",
+    "dukkak"
+   ],
+   "a": 1,
+   "e": "Olma — soxta meva (olma).",
+   "t": 16
+  },
+  {
+   "q": "Qisqichbaqasimonlar ning belgisi?",
+   "o": [
+    "1 juft oyoq, o‘pka",
+    "4 juft yurish oyog‘i, mo‘ylovi yo‘q",
+    "3 juft yurish oyog‘i, traxeya",
+    "2 juft mo‘ylov, jabra"
+   ],
+   "a": 3,
+   "e": "Qisqichbaqasimonlar — 2 juft mo‘ylov, jabra.",
+   "t": 17
+  },
+  {
+   "q": "O‘rgimchaksimonlar ning belgisi?",
+   "o": [
+    "2 juft mo‘ylov, jabra",
+    "4 juft yurish oyog‘i, mo‘ylovi yo‘q",
+    "1 juft oyoq, o‘pka",
+    "3 juft yurish oyog‘i, traxeya"
+   ],
+   "a": 1,
+   "e": "O‘rgimchaksimonlar — 4 juft yurish oyog‘i, mo‘ylovi yo‘q.",
+   "t": 17
+  },
+  {
+   "q": "Chigirtka qaysi tipga kiradi?",
+   "o": [
+    "mollyuskalar",
+    "yumaloq chuvalchanglar",
+    "bo‘g‘imoyoqlilar",
+    "yassi chuvalchanglar"
+   ],
+   "a": 2,
+   "e": "Chigirtka — bo‘g‘imoyoqlilar.",
+   "t": 17
+  },
+  {
+   "q": "4 kamerali, chap aorta yoyi yurakli hayvon?",
+   "o": [
+    "Baliq",
+    "Kaptar",
+    "Baqa",
+    "Quyon"
+   ],
+   "a": 3,
+   "e": "Quyon — 4 kamerali, chap aorta yoyi.",
+   "t": 18
+  },
+  {
+   "q": "kitsimonlar vakili?",
+   "o": [
+    "Quyon",
+    "Kenguru",
+    "Ko‘rshapalak",
+    "Kit"
+   ],
+   "a": 3,
+   "e": "Kit — kitsimonlar.",
+   "t": 18
+  },
+  {
+   "q": "xaltalilar vakili?",
+   "o": [
+    "Ko‘rshapalak",
+    "Quyon",
+    "Kenguru",
+    "Bo‘ri"
+   ],
+   "a": 2,
+   "e": "Kenguru — xaltalilar.",
+   "t": 18
+  },
+  {
+   "q": "A va B antigenli guruh?",
+   "o": [
+    "III (B)",
+    "II (A)",
+    "IV (AB)",
+    "I (0)"
+   ],
+   "a": 2,
+   "e": "IV (AB) — A va B.",
+   "t": 19
+  },
+  {
+   "q": "“Kislorod tashiydi, yetilgani yadrosiz” — qaysi biriga mos?",
+   "o": [
+    "Rezus-omil",
+    "Eritrotsit",
+    "Trombotsit",
+    "Fibrinogen"
+   ],
+   "a": 1,
+   "e": "Eritrotsit — Kislorod tashiydi, yetilgani yadrosiz.",
+   "t": 19
+  },
+  {
+   "q": "“Plazma” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Suyak hujayrasi",
+    "Qonning suyuq qismi, taxminan 55%",
+    "Himoya vazifasi",
+    "Bo‘g‘im yuzalarini moylaydi"
+   ],
+   "a": 1,
+   "e": "Plazma — Qonning suyuq qismi, taxminan 55%.",
+   "t": 19
+  },
+  {
+   "q": "“O‘ng qorinchadan boshlanib, chap bo‘lmachada tugaydi” — qaysi biriga mos?",
+   "o": [
+    "Katta qon aylanish doirasi",
+    "Kichik qon aylanish doirasi",
+    "O‘pka arteriyasi",
+    "Diafragma"
+   ],
+   "a": 1,
+   "e": "Kichik qon aylanish doirasi — O‘ng qorinchadan boshlanib, chap bo‘lmachada tugaydi.",
+   "t": 20
+  },
+  {
+   "q": "Yurak har qisqarishda 90 ml qon haydaydi, puls 120. Daqiqalik hajm, l?",
+   "o": [
+    "10 800",
+    "5,4",
+    "10,8",
+    "11,8"
+   ],
+   "a": 2,
+   "e": "90·120 = 10 800 ml = 10,8 l.",
+   "t": 20
+  },
+  {
+   "q": "Yurak har qisqarishda 90 ml qon haydaydi, puls 75. Daqiqalik hajm, l?",
+   "o": [
+    "6750",
+    "3,38",
+    "7,75",
+    "6,75"
+   ],
+   "a": 3,
+   "e": "90·75 = 6750 ml = 6,75 l.",
+   "t": 20
+  },
+  {
+   "q": "Tripsin nimani parchalaydi?",
+   "o": [
+    "oqsil (oshqozonda)",
+    "yog‘",
+    "oqsil (ichakda)",
+    "kraxmal"
+   ],
+   "a": 2,
+   "e": "Tripsin — oqsil (ichakda).",
+   "t": 21
+  },
+  {
+   "q": "oqsil (ichakda) ni parchalovchi ferment?",
+   "o": [
+    "Laktaza",
+    "Amilaza",
+    "Pepsin",
+    "Tripsin"
+   ],
+   "a": 3,
+   "e": "Tripsin — oqsil (ichakda).",
+   "t": 21
+  },
+  {
+   "q": "Pepsin nimani parchalaydi?",
+   "o": [
+    "oqsil (oshqozonda)",
+    "sut shakari",
+    "kraxmal",
+    "yog‘"
+   ],
+   "a": 0,
+   "e": "Pepsin — oqsil (oshqozonda).",
+   "t": 21
+  },
+  {
+   "q": "Adrenalin qaysi bez gormoni?",
+   "o": [
+    "epifiz",
+    "buyrak usti bezi mag‘iz qismi",
+    "qalqon oldi bezlari",
+    "me’da osti bezi"
+   ],
+   "a": 1,
+   "e": "Adrenalin — buyrak usti bezi mag‘iz qismi.",
+   "t": 22
+  },
+  {
+   "q": "“Yurakni tezlashtiradi, qorachiqni kengaytiradi” — qaysi biriga mos?",
+   "o": [
+    "Parasimpatik bo‘lim",
+    "Simpatik bo‘lim",
+    "Kolbachalar",
+    "Tayoqchalar"
+   ],
+   "a": 1,
+   "e": "Simpatik bo‘lim — Yurakni tezlashtiradi, qorachiqni kengaytiradi.",
+   "t": 22
+  },
+  {
+   "q": "“Rang ko‘rish” — qaysi biriga mos?",
+   "o": [
+    "Kolbachalar",
+    "Simpatik bo‘lim",
+    "Tayoqchalar",
+    "Parasimpatik bo‘lim"
+   ],
+   "a": 0,
+   "e": "Kolbachalar — Rang ko‘rish.",
+   "t": 22
+  },
+  {
+   "q": "“Tabiiy passiv immunitet” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Antitana ishlab chiqarishga javobgar",
+    "Ikkilamchi javobni tezlashtiradi",
+    "Zararsiz moddaga haddan ortiq immun javob",
+    "Ona suti va yo‘ldosh orqali"
+   ],
+   "a": 3,
+   "e": "Tabiiy passiv immunitet — Ona suti va yo‘ldosh orqali.",
+   "t": 23
+  },
+  {
+   "q": "“Sun’iy passiv immunitet” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ikkilamchi javobni tezlashtiradi",
+    "Tayyor zardob yuborilganda",
+    "Antitana ishlab chiqarishga javobgar",
+    "Chechakka qarshi emlashni boshlagan"
+   ],
+   "a": 1,
+   "e": "Sun’iy passiv immunitet — Tayyor zardob yuborilganda.",
+   "t": 23
+  },
+  {
+   "q": "“Chechakka qarshi emlashni boshlagan” — qaysi biriga mos?",
+   "o": [
+    "Allergiya",
+    "Edvard Jenner",
+    "B-limfotsitlar",
+    "T-killerlar"
+   ],
+   "a": 1,
+   "e": "Edvard Jenner — Chechakka qarshi emlashni boshlagan.",
+   "t": 23
+  }
+ ]
+}

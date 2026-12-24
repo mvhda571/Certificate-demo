@@ -1,0 +1,1124 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "3²⁰²⁶ ning oxirgi raqami?",
+    "o": [
+     "1",
+     "3",
+     "9",
+     "7"
+    ],
+    "a": 2,
+    "e": "2026 = 4·506 + 2, 3² = 9."
+   },
+   {
+    "q": "600 sonining natural bo‘luvchilari soni?",
+    "o": [
+     "12",
+     "24",
+     "20",
+     "18"
+    ],
+    "a": 1,
+    "e": "2³·3·5²: 4·2·3."
+   },
+   {
+    "q": "5¹⁰⁰ ni 11 ga bo‘lgandagi qoldiq?",
+    "o": [
+     "1",
+     "5",
+     "10",
+     "0"
+    ],
+    "a": 0,
+    "e": "5¹⁰ ≡ 1 (mod 11)."
+   },
+   {
+    "q": "50! nechta nol bilan tugaydi?",
+    "o": [
+     "10",
+     "11",
+     "13",
+     "12"
+    ],
+    "a": 3,
+    "e": "10 + 2."
+   },
+   {
+    "q": "|(1 + 2i)(2 − i)| nechaga teng?",
+    "o": [
+     "5",
+     "25",
+     "3",
+     "4"
+    ],
+    "a": 0,
+    "e": "√5·√5 = 5."
+   },
+   {
+    "q": "EKUB = 6, EKUK = 180, sonlardan biri 36. Ikkinchisi?",
+    "o": [
+     "90",
+     "30",
+     "18",
+     "60"
+    ],
+    "a": 1,
+    "e": "6·180/36 = 30."
+   },
+   {
+    "q": "7²⁰²⁵ ning oxirgi raqami?",
+    "o": [
+     "9",
+     "1",
+     "3",
+     "7"
+    ],
+    "a": 3,
+    "e": "2025 = 4·506 + 1."
+   },
+   {
+    "q": "EKUK(12, 18, 20)?",
+    "o": [
+     "90",
+     "360",
+     "180",
+     "60"
+    ],
+    "a": 2,
+    "e": "2²·3²·5."
+   },
+   {
+    "q": "(2 + 3i)(2 − 3i) = ?",
+    "o": [
+     "4",
+     "13",
+     "−5",
+     "12"
+    ],
+    "a": 1,
+    "e": "4 + 9."
+   },
+   {
+    "q": "0,(36) oddiy kasrda?",
+    "o": [
+     "4/11",
+     "9/25",
+     "3/11",
+     "36/100"
+    ],
+    "a": 0,
+    "e": "36/99."
+   }
+  ],
+  "2": [
+   {
+    "q": "x² − 7x + 5 = 0 uchun x₁² + x₂²?",
+    "o": [
+     "44",
+     "49",
+     "59",
+     "39"
+    ],
+    "a": 3,
+    "e": "49 − 10 = 39."
+   },
+   {
+    "q": "|2x − 1| = 7 ildizlari yig‘indisi?",
+    "o": [
+     "−3",
+     "7",
+     "1",
+     "4"
+    ],
+    "a": 2,
+    "e": "4 va −3."
+   },
+   {
+    "q": "x² + 6x + a = 0 bitta ildizga ega bo‘lishi uchun a?",
+    "o": [
+     "6",
+     "36",
+     "−9",
+     "9"
+    ],
+    "a": 3,
+    "e": "36 − 4a = 0."
+   },
+   {
+    "q": "|x + 2| + |x − 3| ning eng kichik qiymati?",
+    "o": [
+     "6",
+     "0",
+     "5",
+     "1"
+    ],
+    "a": 2,
+    "e": "|−2 − 3| = 5."
+   },
+   {
+    "q": "√(x + 7) = x − 5 tenglama ildizi?",
+    "o": [
+     "2",
+     "9",
+     "11",
+     "7"
+    ],
+    "a": 1,
+    "e": "x² − 11x + 18 = 0; x ≥ 5 dan 9."
+   },
+   {
+    "q": "(x − 3)/(x + 2) < 0 ning butun yechimlari soni?",
+    "o": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "a": 0,
+    "e": "−2 < x < 3: −1, 0, 1, 2."
+   },
+   {
+    "q": "x² − 10x + c = 0 da x₁ − x₂ = 4. c?",
+    "o": [
+     "25",
+     "21",
+     "24",
+     "16"
+    ],
+    "a": 1,
+    "e": "x = 7 va 3."
+   },
+   {
+    "q": "|x − 2| ≤ 3 ning butun yechimlari soni?",
+    "o": [
+     "5",
+     "3",
+     "7",
+     "6"
+    ],
+    "a": 2,
+    "e": "−1 dan 5 gacha."
+   },
+   {
+    "q": "2/x + 1/(x + 1) da x qaysi qiymatlarni ola olmaydi?",
+    "o": [
+     "0 va −1",
+     "0 va 1",
+     "faqat 0",
+     "1 va −1"
+    ],
+    "a": 0,
+    "e": "Maxraj nol bo‘lmasin."
+   },
+   {
+    "q": "a + b = 10 (a, b > 0) bo‘lsa, ab ning eng katta qiymati?",
+    "o": [
+     "20",
+     "24",
+     "100",
+     "25"
+    ],
+    "a": 3,
+    "e": "a = b = 5."
+   }
+  ],
+  "3": [
+   {
+    "q": "5sinx − 12cosx ning eng katta qiymati?",
+    "o": [
+     "13",
+     "17",
+     "7",
+     "12"
+    ],
+    "a": 0,
+    "e": "√(25 + 144) = 13."
+   },
+   {
+    "q": "sinα − cosα = 0,6 bo‘lsa, sin2α?",
+    "o": [
+     "0,36",
+     "0,8",
+     "−0,64",
+     "0,64"
+    ],
+    "a": 3,
+    "e": "1 − sin2α = 0,36."
+   },
+   {
+    "q": "sin2x = cosx tenglamaning [0; 2π) dagi ildizlari soni?",
+    "o": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "a": 2,
+    "e": "cosx = 0: 2 ta; sinx = 1/2: 2 ta."
+   },
+   {
+    "q": "cosα = 0,8 bo‘lsa, cos2α?",
+    "o": [
+     "1,6",
+     "0,28",
+     "0,36",
+     "0,64"
+    ],
+    "a": 1,
+    "e": "2·0,64 − 1."
+   },
+   {
+    "q": "sin75° + sin15° nechaga teng?",
+    "o": [
+     "$\\frac{\\sqrt6}{2}$",
+     "1",
+     "$\\frac{\\sqrt2}{2}$",
+     "$\\frac{\\sqrt3}{2}$"
+    ],
+    "a": 0,
+    "e": "2sin45°·cos30° = √6/2."
+   },
+   {
+    "q": "tgα = 2 bo‘lsa, sin2α?",
+    "o": [
+     "1",
+     "0,8",
+     "0,6",
+     "0,4"
+    ],
+    "a": 1,
+    "e": "2·2/(1 + 4) = 0,8."
+   },
+   {
+    "q": "sin120° · tg60° nechaga teng?",
+    "o": [
+     "3",
+     "1",
+     "1,5",
+     "0,5"
+    ],
+    "a": 2,
+    "e": "√3/2·√3."
+   },
+   {
+    "q": "cosα = −0,6, α II chorakda. sinα?",
+    "o": [
+     "0,6",
+     "−0,8",
+     "0,4",
+     "0,8"
+    ],
+    "a": 3,
+    "e": "√(1 − 0,36)."
+   },
+   {
+    "q": "sin²15° + cos²15° + tg45°?",
+    "o": [
+     "1,5",
+     "1",
+     "0",
+     "2"
+    ],
+    "a": 3,
+    "e": "1 + 1."
+   },
+   {
+    "q": "2sinx = 1 ning [0; 2π] dagi ildizlari soni?",
+    "o": [
+     "3",
+     "1",
+     "2",
+     "4"
+    ],
+    "a": 2,
+    "e": "π/6 va 5π/6."
+   }
+  ],
+  "4": [
+   {
+    "q": "a₁ = 5, d = 4. S₂₀?",
+    "o": [
+     "900",
+     "860",
+     "810",
+     "81"
+    ],
+    "a": 1,
+    "e": "a₂₀ = 81; (5 + 81)·10."
+   },
+   {
+    "q": "b₁ = 3, q = 2. Dastlabki 6 hadi yig‘indisi?",
+    "o": [
+     "189",
+     "96",
+     "192",
+     "381"
+    ],
+    "a": 0,
+    "e": "3(64 − 1)."
+   },
+   {
+    "q": "18 + 6 + 2 + … cheksiz yig‘indisi?",
+    "o": [
+     "26",
+     "54",
+     "36",
+     "27"
+    ],
+    "a": 3,
+    "e": "18/(1 − 1/3)."
+   },
+   {
+    "q": "log₄8 nechaga teng?",
+    "o": [
+     "1,5",
+     "2",
+     "0,5",
+     "3"
+    ],
+    "a": 0,
+    "e": "3/2."
+   },
+   {
+    "q": "lg2 = a bo‘lsa, lg5 = ?",
+    "o": [
+     "a/2",
+     "1 − a",
+     "5a",
+     "1 + a"
+    ],
+    "a": 1,
+    "e": "lg(10/2) = 1 − lg2."
+   },
+   {
+    "q": "1² + 2² + … + 20² = ?",
+    "o": [
+     "44 100",
+     "2890",
+     "2870",
+     "2100"
+    ],
+    "a": 2,
+    "e": "20·21·41/6."
+   },
+   {
+    "q": "2, 6, 18, … ning 6-hadi?",
+    "o": [
+     "486",
+     "162",
+     "324",
+     "1458"
+    ],
+    "a": 0,
+    "e": "2·3⁵."
+   },
+   {
+    "q": "a₅ = 20, a₁₀ = 45. d?",
+    "o": [
+     "9",
+     "4",
+     "25",
+     "5"
+    ],
+    "a": 3,
+    "e": "25/5."
+   },
+   {
+    "q": "log₂(log₃81) = ?",
+    "o": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "a": 2,
+    "e": "log₂4."
+   },
+   {
+    "q": "1 dan 100 gacha juft sonlar yig‘indisi?",
+    "o": [
+     "5050",
+     "2550",
+     "2500",
+     "2600"
+    ],
+    "a": 1,
+    "e": "2·(50·51/2)."
+   }
+  ],
+  "5": [
+   {
+    "q": "f = x³ − 12x ning maksimum qiymati (lokal)?",
+    "o": [
+     "16",
+     "2",
+     "−16",
+     "8"
+    ],
+    "a": 0,
+    "e": "x = −2: −8 + 24 = 16."
+   },
+   {
+    "q": "y = x³ − 2x ga x₀ = 2 da urinmaning burchak koeffitsienti?",
+    "o": [
+     "8",
+     "10",
+     "4",
+     "12"
+    ],
+    "a": 1,
+    "e": "3·4 − 2."
+   },
+   {
+    "q": "f = sin3x bo‘lsa, f′(0)?",
+    "o": [
+     "−3",
+     "1",
+     "3",
+     "0"
+    ],
+    "a": 2,
+    "e": "3cos0 = 3."
+   },
+   {
+    "q": "Perimetri 40 bo‘lgan to‘g‘ri to‘rtburchakning eng katta yuzi?",
+    "o": [
+     "96",
+     "80",
+     "400",
+     "100"
+    ],
+    "a": 3,
+    "e": "10×10 kvadrat."
+   },
+   {
+    "q": "lim(x→0) sin5x/(2x) nechaga teng?",
+    "o": [
+     "5",
+     "2,5",
+     "1",
+     "0,4"
+    ],
+    "a": 1,
+    "e": "5/2."
+   },
+   {
+    "q": "f = x⁴ − 4x³ nechta burilish nuqtasiga ega?",
+    "o": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "a": 2,
+    "e": "f″ = 12x(x − 2) ikki nuqtada ishora almashadi."
+   },
+   {
+    "q": "f = 5x⁴ − 2x, f′(1)?",
+    "o": [
+     "18",
+     "5",
+     "20",
+     "3"
+    ],
+    "a": 0,
+    "e": "20 − 2."
+   },
+   {
+    "q": "s = t³ − 6t² + 9t. Jism birinchi marta qachon to‘xtaydi (s)?",
+    "o": [
+     "6",
+     "2",
+     "3",
+     "1"
+    ],
+    "a": 3,
+    "e": "3(t − 1)(t − 3) = 0."
+   },
+   {
+    "q": "f = x² − 8x + 3 qaysi oraliqda kamayadi?",
+    "o": [
+     "(−∞; 4)",
+     "(−∞; 8)",
+     "(4; ∞)",
+     "(0; 3)"
+    ],
+    "a": 0,
+    "e": "f′ = 2x − 8 < 0."
+   },
+   {
+    "q": "f = ln(3x) bo‘lsa, f′(2)?",
+    "o": [
+     "1/6",
+     "0,5",
+     "1,5",
+     "3"
+    ],
+    "a": 1,
+    "e": "1/x."
+   }
+  ],
+  "6": [
+   {
+    "q": "∫₀³ x² dx nechaga teng?",
+    "o": [
+     "3",
+     "6",
+     "9",
+     "27"
+    ],
+    "a": 2,
+    "e": "27/3."
+   },
+   {
+    "q": "y = 4 − x² va Ox bilan chegaralangan yuza (uchlik kasrda)?",
+    "o": [
+     "8",
+     "64/3",
+     "16/3",
+     "32/3"
+    ],
+    "a": 3,
+    "e": "4³/6 = 32/3."
+   },
+   {
+    "q": "∫₀¹ (2x + 1)³ dx = ?",
+    "o": [
+     "10",
+     "80",
+     "5",
+     "20"
+    ],
+    "a": 0,
+    "e": "(81 − 1)/8."
+   },
+   {
+    "q": "v = 4t m/s. Dastlabki 5 s dagi yo‘l, m?",
+    "o": [
+     "100",
+     "20",
+     "25",
+     "50"
+    ],
+    "a": 3,
+    "e": "2t² = 50."
+   },
+   {
+    "q": "f = x² ning [0; 3] dagi o‘rtacha qiymati?",
+    "o": [
+     "9",
+     "3",
+     "4,5",
+     "1,5"
+    ],
+    "a": 1,
+    "e": "9/3 = 3."
+   },
+   {
+    "q": "∫₋₂² (x³ + 3) dx = ?",
+    "o": [
+     "8",
+     "0",
+     "12",
+     "6"
+    ],
+    "a": 2,
+    "e": "x³ toq — 0, 3·4 = 12."
+   },
+   {
+    "q": "∫₁² (3x² + 1)dx = ?",
+    "o": [
+     "9",
+     "8",
+     "7",
+     "12"
+    ],
+    "a": 1,
+    "e": "x³ + x: 10 − 2."
+   },
+   {
+    "q": "∫₀^π/2 cosx dx = ?",
+    "o": [
+     "π",
+     "0",
+     "2",
+     "1"
+    ],
+    "a": 3,
+    "e": "sin(π/2)."
+   },
+   {
+    "q": "y = x³, Ox va x = 2 orasidagi yuza?",
+    "o": [
+     "4",
+     "16",
+     "2",
+     "8"
+    ],
+    "a": 0,
+    "e": "16/4."
+   },
+   {
+    "q": "F′ = 2x, F(1) = 5. F(3)?",
+    "o": [
+     "14",
+     "11",
+     "13",
+     "9"
+    ],
+    "a": 2,
+    "e": "x² + 4."
+   }
+  ],
+  "7": [
+   {
+    "q": "10 kishidan 2 kishilik navbatchi juftlik necha usulda tanlanadi?",
+    "o": [
+     "45",
+     "90",
+     "20",
+     "100"
+    ],
+    "a": 0,
+    "e": "C₁₀² = 45."
+   },
+   {
+    "q": "0, 1, 2, 3 raqamlaridan (takrorsiz) nechta 3 xonali son tuziladi?",
+    "o": [
+     "12",
+     "27",
+     "18",
+     "24"
+    ],
+    "a": 2,
+    "e": "3·3·2."
+   },
+   {
+    "q": "Ikki mergan 0,8 va 0,7 ehtimol bilan tegizadi. Kamida bittasi tegizishi?",
+    "o": [
+     "0,75",
+     "0,94",
+     "0,56",
+     "1,5"
+    ],
+    "a": 1,
+    "e": "1 − 0,2·0,3."
+   },
+   {
+    "q": "(x + 2)⁵ yoyilmasida x³ oldidagi koeffitsient?",
+    "o": [
+     "10",
+     "20",
+     "80",
+     "40"
+    ],
+    "a": 3,
+    "e": "C₅²·2² = 40."
+   },
+   {
+    "q": "2, 4, 4, 6 sonlarining dispersiyasi?",
+    "o": [
+     "8",
+     "4",
+     "1",
+     "2"
+    ],
+    "a": 3,
+    "e": "O‘rtacha 4; (4 + 0 + 0 + 4)/4."
+   },
+   {
+    "q": "Qutida 3 oq, 2 qora shar. Ketma-ket ikkita olindi (qaytarmasdan). Ikkalasi oq bo‘lish ehtimoli?",
+    "o": [
+     "0,36",
+     "0,3",
+     "0,1",
+     "0,6"
+    ],
+    "a": 1,
+    "e": "3/5·2/4."
+   },
+   {
+    "q": "6 kishi qatorga necha usulda turadi?",
+    "o": [
+     "720",
+     "36",
+     "120",
+     "6"
+    ],
+    "a": 0,
+    "e": "6!."
+   },
+   {
+    "q": "12 kishi bir-biri bilan bir marta qo‘l siqishdi. Nechta qo‘l siqish?",
+    "o": [
+     "132",
+     "144",
+     "66",
+     "24"
+    ],
+    "a": 2,
+    "e": "C₁₂²."
+   },
+   {
+    "q": "Kubik tashlandi. Tub son chiqish ehtimoli?",
+    "o": [
+     "2/3",
+     "1/3",
+     "1/2",
+     "1/6"
+    ],
+    "a": 2,
+    "e": "2, 3, 5."
+   },
+   {
+    "q": "3, 5, 7, 9, 11 medianasi?",
+    "o": [
+     "35",
+     "7",
+     "9",
+     "5"
+    ],
+    "a": 1,
+    "e": "O‘rtadagi son."
+   }
+  ],
+  "8": [
+   {
+    "q": "Tomonlari 5, 12, 13 uchburchakda ichki chizilgan aylana radiusi?",
+    "o": [
+     "2",
+     "2,5",
+     "3",
+     "6,5"
+    ],
+    "a": 0,
+    "e": "(5 + 12 − 13)/2."
+   },
+   {
+    "q": "a(2; −1; 3), b(4; k; 1) perpendikulyar bo‘lsa, k?",
+    "o": [
+     "5",
+     "−11",
+     "8",
+     "11"
+    ],
+    "a": 3,
+    "e": "8 − k + 3 = 0."
+   },
+   {
+    "q": "Tomonlari 7 va 8, orasidagi burchak 60°. Uchinchi tomon kvadrati?",
+    "o": [
+     "57",
+     "113",
+     "169",
+     "85"
+    ],
+    "a": 0,
+    "e": "49 + 64 − 56."
+   },
+   {
+    "q": "Kesuvchining tashqi qismi 4, ichki qismi 5. Urinma uzunligi?",
+    "o": [
+     "5",
+     "6",
+     "4,5",
+     "9"
+    ],
+    "a": 1,
+    "e": "4·9 = 36."
+   },
+   {
+    "q": "Asosi 6, balandligi 4 muntazam to‘rtburchakli piramida hajmi?",
+    "o": [
+     "24",
+     "144",
+     "48",
+     "72"
+    ],
+    "a": 2,
+    "e": "36·4/3."
+   },
+   {
+    "q": "Shu piramidaning (asos 6, balandlik 4) yon sirti?",
+    "o": [
+     "48",
+     "72",
+     "96",
+     "60"
+    ],
+    "a": 3,
+    "e": "Apofema 5: 4·6·5/2."
+   },
+   {
+    "q": "Radiusi 3 bo‘lgan shar hajmi (π birlikda)?",
+    "o": [
+     "36",
+     "12",
+     "27",
+     "108"
+    ],
+    "a": 0,
+    "e": "4·27/3."
+   },
+   {
+    "q": "Muntazam oltiburchak ichki burchagi, °?",
+    "o": [
+     "60",
+     "108",
+     "120",
+     "135"
+    ],
+    "a": 2,
+    "e": "180·4/6."
+   },
+   {
+    "q": "Uchburchak tomonlari 3, 4, 6. U qanday?",
+    "o": [
+     "O‘tkir burchakli",
+     "To‘g‘ri burchakli",
+     "Mavjud emas",
+     "O‘tmas burchakli"
+    ],
+    "a": 3,
+    "e": "9 + 16 < 36."
+   },
+   {
+    "q": "Silindr R = 2, h = 5. Yon sirti (π birlikda)?",
+    "o": [
+     "10",
+     "20",
+     "28",
+     "40"
+    ],
+    "a": 1,
+    "e": "2·2·5."
+   }
+  ],
+  "9": [
+   {
+    "q": "f(x) = 3x − 2, g(x) = x² bo‘lsa, f(g(2))?",
+    "o": [
+     "4",
+     "8",
+     "16",
+     "10"
+    ],
+    "a": 3,
+    "e": "g(2) = 4, 3·4 − 2."
+   },
+   {
+    "q": "5 elementli to‘plamning qism to‘plamlari soni?",
+    "o": [
+     "16",
+     "10",
+     "32",
+     "25"
+    ],
+    "a": 2,
+    "e": "2⁵."
+   },
+   {
+    "q": "y = x² − 6x + 11 ning eng kichik qiymati?",
+    "o": [
+     "2",
+     "11",
+     "3",
+     "−2"
+    ],
+    "a": 0,
+    "e": "(x − 3)² + 2."
+   },
+   {
+    "q": "40 kishidan 25 tasi ingliz, 20 tasi rus tilini biladi, 3 tasi hech birini. Ikkalasini biladiganlar?",
+    "o": [
+     "12",
+     "8",
+     "15",
+     "5"
+    ],
+    "a": 1,
+    "e": "25 + 20 − 37."
+   },
+   {
+    "q": "y = lg(x − 4) aniqlanish sohasi?",
+    "o": [
+     "(−∞; 4)",
+     "[4; ∞)",
+     "(0; ∞)",
+     "(4; ∞)"
+    ],
+    "a": 3,
+    "e": "x − 4 > 0."
+   },
+   {
+    "q": "Qaysi funksiya juft?",
+    "o": [
+     "x³",
+     "x² + cosx",
+     "x + sinx",
+     "x² + x"
+    ],
+    "a": 1,
+    "e": "f(−x) = f(x)."
+   },
+   {
+    "q": "y = 5 − 2cosx ning eng katta qiymati?",
+    "o": [
+     "10",
+     "3",
+     "7",
+     "5"
+    ],
+    "a": 2,
+    "e": "cosx = −1 da 5 + 2."
+   },
+   {
+    "q": "f(x) = 2x + 6 ga teskari funksiyaning x = 10 dagi qiymati?",
+    "o": [
+     "2",
+     "5",
+     "26",
+     "8"
+    ],
+    "a": 0,
+    "e": "(10 − 6)/2."
+   },
+   {
+    "q": "\"Hamma o‘quvchi keldi\" inkori qaysi?",
+    "o": [
+     "Hamma kelmadi",
+     "Hech kim kelmadi",
+     "Bitta o‘quvchi keldi",
+     "Kamida bitta o‘quvchi kelmadi"
+    ],
+    "a": 3,
+    "e": "Umumiy tasdiq bitta misol bilan rad etiladi."
+   },
+   {
+    "q": "y = tg4x ning eng kichik musbat davri (π birlikda)?",
+    "o": [
+     "4",
+     "1/4",
+     "2",
+     "1/2"
+    ],
+    "a": 1,
+    "e": "π/4."
+   }
+  ],
+  "10": [
+   {
+    "q": "2^(x+1) = 32 tenglama ildizi?",
+    "o": [
+     "5",
+     "16",
+     "4",
+     "3"
+    ],
+    "a": 2,
+    "e": "x + 1 = 5."
+   },
+   {
+    "q": "9ˣ − 10·3ˣ + 9 = 0 ildizlari yig‘indisi?",
+    "o": [
+     "2",
+     "10",
+     "0",
+     "9"
+    ],
+    "a": 0,
+    "e": "x = 0 va x = 2."
+   },
+   {
+    "q": "log₃(2x − 1) = 2 ildizi?",
+    "o": [
+     "4",
+     "5",
+     "9",
+     "3,5"
+    ],
+    "a": 1,
+    "e": "2x − 1 = 9."
+   },
+   {
+    "q": "Ikki ishchi ishni 10 va 15 kunda bajaradi. Birga necha kunda?",
+    "o": [
+     "25",
+     "5",
+     "12,5",
+     "6"
+    ],
+    "a": 3,
+    "e": "1/10 + 1/15 = 1/6."
+   },
+   {
+    "q": "Narx 30% oshdi, keyin 10% kamaydi. Jami o‘zgarish, %?",
+    "o": [
+     "17",
+     "20",
+     "13",
+     "27"
+    ],
+    "a": 0,
+    "e": "1,3·0,9 = 1,17."
+   },
+   {
+    "q": "400 g 5% li eritmaga 100 g tuzli suv (30%) qo‘shildi. Yangi foiz?",
+    "o": [
+     "12",
+     "17,5",
+     "10",
+     "35"
+    ],
+    "a": 2,
+    "e": "(20 + 30)/500."
+   },
+   {
+    "q": "Oralig‘i 180 km bo‘lgan ikki mashina bir-biriga 50 va 70 km/soat bilan yurdi. Necha soatda uchrashadi?",
+    "o": [
+     "2",
+     "9",
+     "1,5",
+     "3"
+    ],
+    "a": 2,
+    "e": "180/120."
+   },
+   {
+    "q": "lg x + lg(x + 3) = 1 ildizi?",
+    "o": [
+     "−5",
+     "7",
+     "5",
+     "2"
+    ],
+    "a": 3,
+    "e": "x² + 3x − 10 = 0, x > 0."
+   },
+   {
+    "q": "(1/2)ˣ > 8 yechimi?",
+    "o": [
+     "x > −3",
+     "x < −3",
+     "x < 3",
+     "x > 3"
+    ],
+    "a": 1,
+    "e": "Asos 1 dan kichik, ishora almashadi."
+   },
+   {
+    "q": "Quvib yetish: 60 km/soat mashina 30 km oldindagi 45 km/soat mashinaga necha soatda yetadi?",
+    "o": [
+     "2",
+     "3",
+     "1",
+     "0,5"
+    ],
+    "a": 0,
+    "e": "30/15."
+   }
+  ]
+ }
+}

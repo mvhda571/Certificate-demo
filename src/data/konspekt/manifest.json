@@ -7547,6 +7547,1452 @@
     }
    ]
   },
+  "pro-biologiya": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Fermentlar: ish mexanizmi, kinetikasi va boshqarilishi",
+     "section": "Hujayra biologiyasi",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Hujayra nafas olishi: glikolizdan ATP sintazagacha",
+     "section": "Hujayra biologiyasi",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Fotosintez: yorug‘lik bosqichi, Kalvin sikli, C₄ va CAM o‘simliklar",
+     "section": "Hujayra biologiyasi",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "DNK, gen ekspressiyasi va CRISPR: masalalar bilan",
+     "section": "Molekulyar biologiya",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Genetika masalalari: birikkan irsiylanish, epistaz va shajara",
+     "section": "Genetika",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Populyatsion genetika: Hardi–Vaynberg qonuni va mikroevolutsiya",
+     "section": "Genetika va evolutsiya",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Odam fiziologiyasi: nerv impulsi, sinaps va immunitet",
+     "section": "Odam va uning salomatligi",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Ekologiya hisoblari: energiya oqimi va populyatsiya o‘sishi",
+     "section": "Ekologiya",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Viruslar, bakteriyalar, zamburug‘lar va o‘simliklar bo‘limlari",
+     "section": "Tirik organizmlar xilma-xilligi",
+     "cards": 8
+    },
+    {
+     "id": 10,
+     "title": "Hayvonot olami: qiyosiy jadval va evolutsion yo‘nalish",
+     "section": "Tirik organizmlar xilma-xilligi",
+     "cards": 8
+    },
+    {
+     "id": 11,
+     "title": "Hujayra bo‘linishi, gametogenez va individual rivojlanish",
+     "section": "Hujayra biologiyasi",
+     "cards": 8
+    }
+   ]
+  },
+  "pro-biologiya-toplam": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Hujayraning kimyoviy tarkibi",
+     "section": "Hujayra va organizm",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Hujayra organoidlari",
+     "section": "Hujayra va organizm",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Fermentlar va moddalar tashilishi",
+     "section": "Hujayra va organizm",
+     "cards": 12
+    },
+    {
+     "id": 4,
+     "title": "Energiya almashinuvi",
+     "section": "Hujayra va organizm",
+     "cards": 10
+    },
+    {
+     "id": 5,
+     "title": "Fotosintez va xemosintez",
+     "section": "Hujayra va organizm",
+     "cards": 11
+    },
+    {
+     "id": 6,
+     "title": "DNK, RNK va oqsil sintezi",
+     "section": "Molekulyar biologiya",
+     "cards": 14
+    },
+    {
+     "id": 7,
+     "title": "Mitoz va meyoz",
+     "section": "Molekulyar biologiya",
+     "cards": 11
+    },
+    {
+     "id": 8,
+     "title": "Mendel qonunlari",
+     "section": "Genetika",
+     "cards": 13
+    },
+    {
+     "id": 9,
+     "title": "Genlarning o‘zaro ta’siri va birikkan irsiylanish",
+     "section": "Genetika",
+     "cards": 12
+    },
+    {
+     "id": 10,
+     "title": "O‘zgaruvchanlik va seleksiya",
+     "section": "Genetika",
+     "cards": 11
+    },
+    {
+     "id": 11,
+     "title": "Populyatsiya genetikasi",
+     "section": "Genetika",
+     "cards": 10
+    },
+    {
+     "id": 12,
+     "title": "Evolutsiya",
+     "section": "Evolutsiya va ekologiya",
+     "cards": 13
+    },
+    {
+     "id": 13,
+     "title": "Ekologiya",
+     "section": "Evolutsiya va ekologiya",
+     "cards": 13
+    },
+    {
+     "id": 14,
+     "title": "Viruslar, bakteriyalar, bir hujayralilar",
+     "section": "Organizmlar olami",
+     "cards": 14
+    },
+    {
+     "id": 15,
+     "title": "O‘simlik to‘qima va a’zolari",
+     "section": "Organizmlar olami",
+     "cards": 13
+    },
+    {
+     "id": 16,
+     "title": "O‘simlik bo‘limlari va oilalari",
+     "section": "Organizmlar olami",
+     "cards": 20
+    },
+    {
+     "id": 17,
+     "title": "Umurtqasizlar",
+     "section": "Organizmlar olami",
+     "cards": 14
+    },
+    {
+     "id": 18,
+     "title": "Umurtqalilar",
+     "section": "Organizmlar olami",
+     "cards": 16
+    },
+    {
+     "id": 19,
+     "title": "Odam: tayanch, muskul, qon",
+     "section": "Odam",
+     "cards": 14
+    },
+    {
+     "id": 20,
+     "title": "Odam: qon aylanish, nafas, ayirish",
+     "section": "Odam",
+     "cards": 12
+    },
+    {
+     "id": 21,
+     "title": "Hazm, moddalar almashinuvi, vitaminlar",
+     "section": "Odam",
+     "cards": 16
+    },
+    {
+     "id": 22,
+     "title": "Nerv sistemasi, sezgi, gormonlar",
+     "section": "Odam",
+     "cards": 17
+    },
+    {
+     "id": 23,
+     "title": "Immunitet va kasalliklar",
+     "section": "Odam",
+     "cards": 12
+    },
+    {
+     "id": 24,
+     "title": "Molekulyar biologiya usullari",
+     "section": "Chuqur bo‘lim",
+     "cards": 12
+    },
+    {
+     "id": 25,
+     "title": "Gen ekspressiyasi va hujayra signali",
+     "section": "Chuqur bo‘lim",
+     "cards": 13
+    },
+    {
+     "id": 26,
+     "title": "Biokimyo va fiziologiya chuqur",
+     "section": "Chuqur bo‘lim",
+     "cards": 13
+    }
+   ]
+  },
+  "pro-fizika": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Kinematika: hosila yordamida va gorizontga burchak ostida otilgan jism",
+     "section": "Mexanika",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Dinamika va qattiq jismning aylanma harakati",
+     "section": "Mexanika",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Mexanik tebranishlar va to‘lqinlar",
+     "section": "Mexanika",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Molekulyar fizika va termodinamika: jarayonlar, Karno sikli, entropiya",
+     "section": "Molekulyar fizika",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Elektr: kondensatorlar va Kirxgof qoidalari",
+     "section": "Elektr va magnetizm",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Magnit maydon, elektromagnit induksiya va o‘zgaruvchan tok",
+     "section": "Elektr va magnetizm",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Optika va kvant fizikasi: linza, interferensiya, fotoeffekt, Bor modeli",
+     "section": "Optika va kvant fizikasi",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Nisbiylik nazariyasi, yadro fizikasi va neytrino",
+     "section": "Yadro va zamonaviy fizika",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Statika, gidrostatika va Bernulli tenglamasi",
+     "section": "Mexanika",
+     "cards": 8
+    },
+    {
+     "id": 10,
+     "title": "Turli muhitlarda tok, yarimo‘tkazgichlar va elektromagnit to‘lqinlar",
+     "section": "Elektr va magnetizm",
+     "cards": 8
+    }
+   ]
+  },
+  "pro-fizika-toplam": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Kinematika",
+     "section": "Mexanika",
+     "cards": 10
+    },
+    {
+     "id": 2,
+     "title": "Aylanma harakat",
+     "section": "Mexanika",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Dinamika",
+     "section": "Mexanika",
+     "cards": 10
+    },
+    {
+     "id": 4,
+     "title": "Saqlanish qonunlari",
+     "section": "Mexanika",
+     "cards": 12
+    },
+    {
+     "id": 5,
+     "title": "Statika va suyuqliklar",
+     "section": "Mexanika",
+     "cards": 10
+    },
+    {
+     "id": 6,
+     "title": "Tebranish va to‘lqin",
+     "section": "Mexanika",
+     "cards": 11
+    },
+    {
+     "id": 7,
+     "title": "Molekulyar-kinetik nazariya",
+     "section": "Molekulyar fizika",
+     "cards": 10
+    },
+    {
+     "id": 8,
+     "title": "Gaz qonunlari",
+     "section": "Molekulyar fizika",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Termodinamika",
+     "section": "Molekulyar fizika",
+     "cards": 10
+    },
+    {
+     "id": 10,
+     "title": "Issiqlik balansi va fazaviy o‘tishlar",
+     "section": "Molekulyar fizika",
+     "cards": 11
+    },
+    {
+     "id": 11,
+     "title": "Elektrostatika",
+     "section": "Elektr va magnetizm",
+     "cards": 11
+    },
+    {
+     "id": 12,
+     "title": "Kondensatorlar",
+     "section": "Elektr va magnetizm",
+     "cards": 9
+    },
+    {
+     "id": 13,
+     "title": "O‘zgarmas tok",
+     "section": "Elektr va magnetizm",
+     "cards": 13
+    },
+    {
+     "id": 14,
+     "title": "Turli muhitlarda tok",
+     "section": "Elektr va magnetizm",
+     "cards": 13
+    },
+    {
+     "id": 15,
+     "title": "Magnit maydon",
+     "section": "Elektr va magnetizm",
+     "cards": 11
+    },
+    {
+     "id": 16,
+     "title": "Elektromagnit induksiya",
+     "section": "Elektr va magnetizm",
+     "cards": 9
+    },
+    {
+     "id": 17,
+     "title": "O‘zgaruvchan tok va elektromagnit to‘lqinlar",
+     "section": "Elektr va magnetizm",
+     "cards": 12
+    },
+    {
+     "id": 18,
+     "title": "Geometrik optika",
+     "section": "Optika",
+     "cards": 12
+    },
+    {
+     "id": 19,
+     "title": "To‘lqin optikasi",
+     "section": "Optika",
+     "cards": 11
+    },
+    {
+     "id": 20,
+     "title": "Maxsus nisbiylik nazariyasi",
+     "section": "Optika",
+     "cards": 10
+    },
+    {
+     "id": 21,
+     "title": "Kvant optikasi",
+     "section": "Kvant fizikasi",
+     "cards": 11
+    },
+    {
+     "id": 22,
+     "title": "Atom fizikasi",
+     "section": "Kvant fizikasi",
+     "cards": 11
+    },
+    {
+     "id": 23,
+     "title": "Yadro fizikasi",
+     "section": "Kvant fizikasi",
+     "cards": 13
+    },
+    {
+     "id": 24,
+     "title": "Qattiq jism aylanishi",
+     "section": "Chuqur bo‘lim",
+     "cards": 12
+    },
+    {
+     "id": 25,
+     "title": "Entropiya va real gazlar",
+     "section": "Chuqur bo‘lim",
+     "cards": 11
+    },
+    {
+     "id": 26,
+     "title": "Maksvell tenglamalari",
+     "section": "Chuqur bo‘lim",
+     "cards": 11
+    },
+    {
+     "id": 27,
+     "title": "Kvant mexanikasi asoslari",
+     "section": "Chuqur bo‘lim",
+     "cards": 11
+    }
+   ]
+  },
+  "pro-kimyo": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Atom tuzilishi: kvant sonlar va elektron konfiguratsiya",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Kimyoviy bog‘: gibridlanish, molekula shakli va molekulyar orbitallar",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Termokimyo: Gess qonuni, entropiya va Gibbs energiyasi",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Kimyoviy kinetika: tezlik qonuni, tartib va faollanish energiyasi",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Kimyoviy muvozanat: Kc, Kp va muvozanat hisoblari",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Eritmalar: pH, bufer eritmalar, gidroliz va eruvchanlik ko‘paytmasi",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Elektrokimyo: galvanik element, Nernst tenglamasi va elektroliz",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Kompleks birikmalar va noma’lum moddani aniqlash",
+     "section": "Anorganik kimyo va tahlil",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Organik kimyo: reaksiya mexanizmlari va optik izomeriya",
+     "section": "Organik kimyo",
+     "cards": 8
+    },
+    {
+     "id": 10,
+     "title": "Davriy sistema: tuzilishi, xossalar o‘zgarishi va eslab qolish",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 11,
+     "title": "Gaz qonunlari, ekvivalent va modda formulasini topish",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 12,
+     "title": "Metallar va metallmaslar: asosiy reaksiyalar, OVR balansi",
+     "section": "Anorganik kimyo",
+     "cards": 8
+    },
+    {
+     "id": 13,
+     "title": "Kislorodli va azotli organik birikmalar, polimerlar",
+     "section": "Organik kimyo",
+     "cards": 8
+    }
+   ]
+  },
+  "pro-kimyo-toplam": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Modda miqdori va asosiy qonunlar",
+     "section": "Umumiy kimyo",
+     "cards": 10
+    },
+    {
+     "id": 2,
+     "title": "Atom tuzilishi",
+     "section": "Umumiy kimyo",
+     "cards": 10
+    },
+    {
+     "id": 3,
+     "title": "Davriy qonun",
+     "section": "Umumiy kimyo",
+     "cards": 10
+    },
+    {
+     "id": 4,
+     "title": "Kimyoviy bog‘lanish",
+     "section": "Umumiy kimyo",
+     "cards": 17
+    },
+    {
+     "id": 5,
+     "title": "Kristall panjaralar va dispers sistemalar",
+     "section": "Umumiy kimyo",
+     "cards": 16
+    },
+    {
+     "id": 6,
+     "title": "Termokimyo",
+     "section": "Umumiy kimyo",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Kimyoviy kinetika",
+     "section": "Umumiy kimyo",
+     "cards": 10
+    },
+    {
+     "id": 8,
+     "title": "Kimyoviy muvozanat",
+     "section": "Umumiy kimyo",
+     "cards": 9
+    },
+    {
+     "id": 9,
+     "title": "Eritmalar va konsentratsiya",
+     "section": "Umumiy kimyo",
+     "cards": 10
+    },
+    {
+     "id": 10,
+     "title": "Dissotsiatsiya, pH va gidroliz",
+     "section": "Umumiy kimyo",
+     "cards": 11
+    },
+    {
+     "id": 11,
+     "title": "Oksidlanish-qaytarilish",
+     "section": "Umumiy kimyo",
+     "cards": 16
+    },
+    {
+     "id": 12,
+     "title": "Elektroliz va galvanik element",
+     "section": "Umumiy kimyo",
+     "cards": 12
+    },
+    {
+     "id": 13,
+     "title": "Oksid, asos, kislota, tuz",
+     "section": "Anorganik kimyo",
+     "cards": 18
+    },
+    {
+     "id": 14,
+     "title": "Ishqoriy va ishqoriy-yer metallar",
+     "section": "Anorganik kimyo",
+     "cards": 17
+    },
+    {
+     "id": 15,
+     "title": "Al, Zn, Fe, Cr, Cu",
+     "section": "Anorganik kimyo",
+     "cards": 18
+    },
+    {
+     "id": 16,
+     "title": "Galogenlar, kislorod, oltingugurt",
+     "section": "Anorganik kimyo",
+     "cards": 13
+    },
+    {
+     "id": 17,
+     "title": "Azot va fosfor",
+     "section": "Anorganik kimyo",
+     "cards": 18
+    },
+    {
+     "id": 18,
+     "title": "Uglerod va kremniy",
+     "section": "Anorganik kimyo",
+     "cards": 11
+    },
+    {
+     "id": 19,
+     "title": "Alkan, alken, alkin, alkadiyen",
+     "section": "Organik kimyo",
+     "cards": 14
+    },
+    {
+     "id": 20,
+     "title": "Aromatik uglevodorodlar va yoqilg‘i",
+     "section": "Organik kimyo",
+     "cards": 12
+    },
+    {
+     "id": 21,
+     "title": "Spirt, fenol, aldegid, keton",
+     "section": "Organik kimyo",
+     "cards": 15
+    },
+    {
+     "id": 22,
+     "title": "Karbon kislota, efir, yog‘",
+     "section": "Organik kimyo",
+     "cards": 13
+    },
+    {
+     "id": 23,
+     "title": "Uglevod, amin, aminokislota, oqsil",
+     "section": "Organik kimyo",
+     "cards": 16
+    },
+    {
+     "id": 24,
+     "title": "Polimerlar",
+     "section": "Organik kimyo",
+     "cards": 14
+    },
+    {
+     "id": 25,
+     "title": "Sifat reaksiyalari va laboratoriya",
+     "section": "Kimyoviy tahlil",
+     "cards": 18
+    },
+    {
+     "id": 26,
+     "title": "Kimyoviy termodinamika",
+     "section": "Chuqur bo‘lim",
+     "cards": 11
+    },
+    {
+     "id": 27,
+     "title": "Eritmalarning umumiy xossalari",
+     "section": "Chuqur bo‘lim",
+     "cards": 10
+    },
+    {
+     "id": 28,
+     "title": "Koordinatsion birikmalar va kristall maydon",
+     "section": "Chuqur bo‘lim",
+     "cards": 13
+    },
+    {
+     "id": 29,
+     "title": "Tahlilning zamonaviy usullari",
+     "section": "Chuqur bo‘lim",
+     "cards": 11
+    },
+    {
+     "id": 30,
+     "title": "Organik mexanizmlar va stereokimyo",
+     "section": "Chuqur bo‘lim",
+     "cards": 12
+    }
+   ]
+  },
+  "pro-matematika": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Sonlar nazariyasi va kompleks sonlar",
+     "section": "Sonlar va amallar",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Parametrli va modulli tenglama, tengsizliklar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Trigonometriya: formulalar va tenglamalar",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Progressiyalar, daraja va logarifm",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Hosila: funksiyani tekshirish va ekstremal masalalar",
+     "section": "Matematik analiz",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Integral va uning tatbiqlari",
+     "section": "Matematik analiz",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Kombinatorika, ehtimollik va statistika",
+     "section": "To‘plam, kombinatorika, ehtimollik",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Geometriya: uchburchak, aylana, fazoviy jismlar va vektorlar",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Funksiya xossalari va to‘plamlar",
+     "section": "Funksiyalar",
+     "cards": 8
+    },
+    {
+     "id": 10,
+     "title": "Ko‘rsatkichli va logarifmik tenglamalar, matnli masalalar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    }
+   ]
+  },
+  "pro-matematika-toplam": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Natural sonlar va bo‘linish belgilari",
+     "section": "Sonlar va amallar",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "EKUB, EKUK va qoldiqli bo‘lish",
+     "section": "Sonlar va amallar",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Oddiy va davriy kasrlar",
+     "section": "Sonlar va amallar",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Butun, irratsional sonlar va o‘rtacha qiymat",
+     "section": "Sonlar va amallar",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Kompleks sonlar",
+     "section": "Sonlar va amallar",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Darajalar",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "Ildizlar",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Qisqa ko‘paytirish va ko‘phadlar",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 9,
+     "title": "Algebraik kasrlar",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 10,
+     "title": "Foiz va proporsiya",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 11,
+     "title": "Arifmetik progressiya",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 12,
+     "title": "Geometrik progressiya",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 13,
+     "title": "Logarifm",
+     "section": "Algebraik almashtirishlar",
+     "cards": 8
+    },
+    {
+     "id": 14,
+     "title": "Trigonometrik qiymatlar va keltirish",
+     "section": "Trigonometriya",
+     "cards": 8
+    },
+    {
+     "id": 15,
+     "title": "Trigonometrik ayniyatlar",
+     "section": "Trigonometriya",
+     "cards": 8
+    },
+    {
+     "id": 16,
+     "title": "Chiziqli tenglama va sistemalar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 17,
+     "title": "Kvadrat tenglama va Viyet teoremasi",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 18,
+     "title": "Ratsional va irratsional tenglamalar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 19,
+     "title": "Modul",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 20,
+     "title": "Ko‘rsatkichli va logarifmik tenglamalar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 21,
+     "title": "Trigonometrik tenglamalar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 22,
+     "title": "Tengsizliklar va intervallar usuli",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 23,
+     "title": "Ko‘rsatkichli, logarifmik, irratsional tengsizliklar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 24,
+     "title": "Matnli masalalar",
+     "section": "Tenglama va tengsizliklar",
+     "cards": 8
+    },
+    {
+     "id": 25,
+     "title": "Funksiya: aniqlanish va qiymatlar sohasi",
+     "section": "Funksiyalar",
+     "cards": 8
+    },
+    {
+     "id": 26,
+     "title": "Kvadrat funksiya, juft-toqlik, davr",
+     "section": "Funksiyalar",
+     "cards": 8
+    },
+    {
+     "id": 27,
+     "title": "Limitlar",
+     "section": "Matematik analiz",
+     "cards": 8
+    },
+    {
+     "id": 28,
+     "title": "Hosila",
+     "section": "Matematik analiz",
+     "cards": 8
+    },
+    {
+     "id": 29,
+     "title": "Hosila tatbiqi",
+     "section": "Matematik analiz",
+     "cards": 8
+    },
+    {
+     "id": 30,
+     "title": "Integral",
+     "section": "Matematik analiz",
+     "cards": 8
+    },
+    {
+     "id": 31,
+     "title": "Burchaklar va uchburchak",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 32,
+     "title": "To‘g‘ri burchakli uchburchak, sinus va kosinus teoremalari",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 33,
+     "title": "To‘rtburchak va ko‘pburchaklar",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 34,
+     "title": "Aylana va doira",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 35,
+     "title": "Prizma va piramida",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 36,
+     "title": "Silindr, konus, shar",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 37,
+     "title": "Koordinatalar va vektorlar",
+     "section": "Geometriya",
+     "cards": 8
+    },
+    {
+     "id": 38,
+     "title": "To‘plamlar va mantiq",
+     "section": "To‘plam, ehtimollik",
+     "cards": 8
+    },
+    {
+     "id": 39,
+     "title": "Kombinatorika va Nyuton binomi",
+     "section": "To‘plam, ehtimollik",
+     "cards": 8
+    },
+    {
+     "id": 40,
+     "title": "Ehtimollik va statistika",
+     "section": "To‘plam, ehtimollik",
+     "cards": 8
+    },
+    {
+     "id": 41,
+     "title": "Matritsa va determinant",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    },
+    {
+     "id": 42,
+     "title": "Chuqur limitlar: e soni va Lopital",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    },
+    {
+     "id": 43,
+     "title": "Sonli va darajali qatorlar",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    },
+    {
+     "id": 44,
+     "title": "Ko‘p o‘zgaruvchili funksiya",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    },
+    {
+     "id": 45,
+     "title": "Differensial tenglamalar",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    },
+    {
+     "id": 46,
+     "title": "Integrallash usullari",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    },
+    {
+     "id": 47,
+     "title": "Analitik geometriya: vektor ko‘paytma, tekislik, egri chiziqlar",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    },
+    {
+     "id": 48,
+     "title": "Muavr, Ferma, tasodifiy miqdorlar",
+     "section": "Chuqur bo‘lim",
+     "cards": 8
+    }
+   ]
+  },
+  "pro-ona-tili": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Fonetika, so‘z tarkibi va so‘z turkumlari tahlili",
+     "section": "Ona tili",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Sintaksis: gap bo‘laklari, qo‘shma gap va tinish belgilari",
+     "section": "Ona tili",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Mumtoz adabiyot: aruz, she’riy san’atlar va esse yozish",
+     "section": "Adabiyot",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Leksikologiya, frazeologiya va imlo qoidalari",
+     "section": "Ona tili",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Adabiy tur va janrlar, XX asr o‘zbek adabiyoti",
+     "section": "Adabiyot",
+     "cards": 8
+    }
+   ]
+  },
+  "pro-ona-tili-toplam": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Fonetika",
+     "section": "Ona tili",
+     "cards": 13
+    },
+    {
+     "id": 2,
+     "title": "Imlo",
+     "section": "Ona tili",
+     "cards": 14
+    },
+    {
+     "id": 3,
+     "title": "Leksikologiya",
+     "section": "Ona tili",
+     "cards": 15
+    },
+    {
+     "id": 4,
+     "title": "Frazeologiya",
+     "section": "Ona tili",
+     "cards": 12
+    },
+    {
+     "id": 5,
+     "title": "So‘z tarkibi va yasalishi",
+     "section": "Ona tili",
+     "cards": 13
+    },
+    {
+     "id": 6,
+     "title": "Ot, sifat, son",
+     "section": "Ona tili",
+     "cards": 17
+    },
+    {
+     "id": 7,
+     "title": "Olmosh va ravish",
+     "section": "Ona tili",
+     "cards": 14
+    },
+    {
+     "id": 8,
+     "title": "Fe’l",
+     "section": "Ona tili",
+     "cards": 17
+    },
+    {
+     "id": 9,
+     "title": "Yordamchi va alohida so‘zlar",
+     "section": "Ona tili",
+     "cards": 12
+    },
+    {
+     "id": 10,
+     "title": "So‘z birikmasi va gap bo‘laklari",
+     "section": "Ona tili",
+     "cards": 14
+    },
+    {
+     "id": 11,
+     "title": "Gap turlari",
+     "section": "Ona tili",
+     "cards": 13
+    },
+    {
+     "id": 12,
+     "title": "Tinish belgilari",
+     "section": "Ona tili",
+     "cards": 10
+    },
+    {
+     "id": 13,
+     "title": "Nutq uslublari",
+     "section": "Ona tili",
+     "cards": 11
+    },
+    {
+     "id": 14,
+     "title": "Adabiyot nazariyasi",
+     "section": "Adabiyot",
+     "cards": 14
+    },
+    {
+     "id": 15,
+     "title": "Badiiy san’atlar",
+     "section": "Adabiyot",
+     "cards": 13
+    },
+    {
+     "id": 16,
+     "title": "Aruz va mumtoz janrlar",
+     "section": "Adabiyot",
+     "cards": 17
+    },
+    {
+     "id": 17,
+     "title": "Mumtoz adabiyot",
+     "section": "Adabiyot",
+     "cards": 19
+    },
+    {
+     "id": 18,
+     "title": "Xalq og‘zaki ijodi",
+     "section": "Adabiyot",
+     "cards": 15
+    },
+    {
+     "id": 19,
+     "title": "XX asr va zamonaviy adabiyot",
+     "section": "Adabiyot",
+     "cards": 18
+    },
+    {
+     "id": 20,
+     "title": "Tilshunoslik asoslari",
+     "section": "Chuqur bo‘lim",
+     "cards": 15
+    }
+   ]
+  },
+  "pro-tarix": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Qadimgi va ilk o‘rta asr O‘rta Osiyo davlatlari: davrlar va belgilar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 8
+    },
+    {
+     "id": 2,
+     "title": "Amir Temur va Temuriylar: yurishlar, boshqaruv, fan",
+     "section": "O‘zbekiston tarixi",
+     "cards": 8
+    },
+    {
+     "id": 3,
+     "title": "Uch xonlik: Buxoro, Xiva, Qo‘qon — qiyosiy jadval",
+     "section": "O‘zbekiston tarixi",
+     "cards": 8
+    },
+    {
+     "id": 4,
+     "title": "Jadidchilik, 1916-yil qo‘zg‘oloni va 1917–1925-yillar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 8
+    },
+    {
+     "id": 5,
+     "title": "Jahon urushlari va sovuq urush: sabab, burilish, oqibat",
+     "section": "Jahon tarixi",
+     "cards": 8
+    },
+    {
+     "id": 6,
+     "title": "Mustaqil O‘zbekiston: asosiy sanalar va tashqi siyosat",
+     "section": "O‘zbekiston tarixi",
+     "cards": 8
+    },
+    {
+     "id": 7,
+     "title": "O‘rta asr allomalari: kim, qachon, qaysi asar",
+     "section": "Madaniyat tarixi",
+     "cards": 8
+    },
+    {
+     "id": 8,
+     "title": "Jahon tarixi: o‘rta asrlardan XIX asrgacha burilish nuqtalari",
+     "section": "Jahon tarixi",
+     "cards": 8
+    }
+   ]
+  },
+  "pro-tarix-toplam": {
+   "langs": [],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Ibtidoiy davr yodgorliklari",
+     "section": "O‘zbekiston tarixi",
+     "cards": 15
+    },
+    {
+     "id": 2,
+     "title": "Qadimgi davlatlar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 15
+    },
+    {
+     "id": 3,
+     "title": "Ilk o‘rta asrlar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 13
+    },
+    {
+     "id": 4,
+     "title": "Arab xalifaligi va Somoniylar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 13
+    },
+    {
+     "id": 5,
+     "title": "Qoraxoniylar, G‘aznaviylar, Xorazmshohlar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 13
+    },
+    {
+     "id": 6,
+     "title": "Mo‘g‘ullar davri va Amir Temur",
+     "section": "O‘zbekiston tarixi",
+     "cards": 17
+    },
+    {
+     "id": 7,
+     "title": "Temuriylar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 14
+    },
+    {
+     "id": 8,
+     "title": "O‘rta asr allomalari",
+     "section": "O‘zbekiston tarixi",
+     "cards": 16
+    },
+    {
+     "id": 9,
+     "title": "Shayboniylar va Ashtarxoniylar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 13
+    },
+    {
+     "id": 10,
+     "title": "Uch xonlik",
+     "section": "O‘zbekiston tarixi",
+     "cards": 16
+    },
+    {
+     "id": 11,
+     "title": "Rossiya bosqini va mustamlaka davri",
+     "section": "O‘zbekiston tarixi",
+     "cards": 14
+    },
+    {
+     "id": 12,
+     "title": "Jadidlar va 1917–1925-yillar",
+     "section": "O‘zbekiston tarixi",
+     "cards": 15
+    },
+    {
+     "id": 13,
+     "title": "Sovet davri",
+     "section": "O‘zbekiston tarixi",
+     "cards": 14
+    },
+    {
+     "id": 14,
+     "title": "Mustaqil O‘zbekiston",
+     "section": "O‘zbekiston tarixi",
+     "cards": 14
+    },
+    {
+     "id": 15,
+     "title": "Qadimgi Sharq",
+     "section": "Jahon tarixi",
+     "cards": 14
+    },
+    {
+     "id": 16,
+     "title": "Yunoniston va Rim",
+     "section": "Jahon tarixi",
+     "cards": 16
+    },
+    {
+     "id": 17,
+     "title": "O‘rta asrlar jahoni",
+     "section": "Jahon tarixi",
+     "cards": 16
+    },
+    {
+     "id": 18,
+     "title": "Uyg‘onish, kashfiyotlar, reformatsiya",
+     "section": "Jahon tarixi",
+     "cards": 17
+    },
+    {
+     "id": 19,
+     "title": "Inqiloblar davri",
+     "section": "Jahon tarixi",
+     "cards": 16
+    },
+    {
+     "id": 20,
+     "title": "XIX asr – XX asr boshi",
+     "section": "Jahon tarixi",
+     "cards": 15
+    },
+    {
+     "id": 21,
+     "title": "Jahon urushlari",
+     "section": "Jahon tarixi",
+     "cards": 16
+    },
+    {
+     "id": 22,
+     "title": "1945-yildan keyingi dunyo",
+     "section": "Jahon tarixi",
+     "cards": 18
+    },
+    {
+     "id": 23,
+     "title": "Manbashunoslik va tarix usullari",
+     "section": "Chuqur bo‘lim",
+     "cards": 14
+    }
+   ]
+  },
   "tarix-6": {
    "langs": [
     "ru",

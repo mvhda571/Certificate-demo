@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react'
 import { fetchJson } from '../utils/fetchJson'
+import { useUserStore } from '../store/useUserStore'
 
 // Darslar sahifalar orasida qayta yuklanmaydi; xato bo'lgan so'rov esa eslab qolinmaydi.
 const cache = new Map()
+// Akkaunt yoki obuna holati almashsa, oldingi huquq bilan olingan darslar ko'rsatilmaydi.
+useUserStore.subscribe(({ profile }, { profile: previous }) => { if (profile.userId !== previous.userId || profile.access?.status !== previous.access?.status) cache.clear() })
 const NOTHING = { data: [], error: null }
 function load(url) {
   if (!cache.has(url)) cache.set(url, fetchJson(url).catch(error => { cache.delete(url); throw error }))

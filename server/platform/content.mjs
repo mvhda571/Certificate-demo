@@ -1,12 +1,14 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { z } from 'zod';
-import { hasTranslation, konspektCourses } from '../../src/data/konspekt/index.js';
+import { hasTranslation, isPro, konspektCourses } from '../../src/data/konspekt/index.js';
 import { curricula } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
 import { listMockVariants, mockFormat, reviewQueue, setAdminDecisions } from '../content/questionBank.mjs';
+import { answerQuestion, loadBank, nextQuestion, publicPracticeQuestion, topicProgress } from '../content/practice.mjs';
+import { readServerState, saveServerState } from './userState.mjs';
 import { startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
-import { accessState } from './access.mjs';
+import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { findSessionUser } from './session.mjs';
 
@@ -89,6 +91,40 @@ const testSubmitSchema = z.object({
   answers: z.record(z.string().regex(/^\d{1,3}$/), z.union([answerItem, z.array(answerItem).max(10)])).refine((a) => Object.keys(a).length <= 200),
 });
 
+const practiceSchema = z.object({
+  key: z.string().max(80),
+  topicId: z.number().int(),
+  answer: z.object({ id: z.string().uuid(), option: z.number().int().min(0).max(3) }).optional(),
+});
+
+const courseByKey = (key) => Object.values(konspektCourses).find((item) => item.key === key);
+function practiceBank(key) {
+  const entry = courseByKey(key);
+  const bank = isPro(entry) && entry.grade === 'toplam' ? loadBank(entry.dir) : null;
+  if (!bank) throw new HttpError(404, 'not_found');
+  return bank;
+}
+
+// Mashq: javob (bo'lsa) baholanadi va shu mavzudan keyingi savol javobsiz qaytariladi.
+async function practice(sql, user, { key, topicId, answer }) {
+  const topic = practiceBank(key).find((item) => item.id === topicId);
+  if (!topic) throw new HttpError(404, 'not_found');
+  if (!canOpenProTopic(accessState(user), topicId)) throw new HttpError(402, 'subscription_required');
+  const stateKey = `practice:${key}`;
+  const before = await readServerState(sql, user.id, stateKey) || { n: 0, u: {}, cur: null };
+  let state = before;
+  let result = null;
+  if (answer && state.cur?.id === answer.id && state.cur.t === topicId) ({ state, result } = answerQuestion(state, topic, answer.option));
+  state = nextQuestion(state, topic);
+  if (state !== before && !(await saveServerState(sql, user.id, stateKey, before.cur?.id ?? null, state))) {
+    // Parallel so'rov (ikki marta bosish, ikkinchi tab) oldinroq yozgan: saqlangan holat ko'rsatiladi.
+    state = await readServerState(sql, user.id, stateKey);
+    result = null;
+  }
+  const current = state.cur?.t === topicId ? state : { ...state, cur: null };
+  return { result, question: publicPracticeQuestion(current, topic), progress: topicProgress(state, topic) };
+}
+
 let reviewTableReady = null;
 function ensureReviewTable(sql) {
   reviewTableReady ??= sql`
@@ -141,8 +177,10 @@ async function handle(request, injectedSql) {
     return json(200, { subject, variants: listMockVariants(subject) });
   }
   if (path === '/api/tests/start' && method === 'POST') {
-    const user = await requireAccess(sql, request);
+    const user = await requireUser(sql, request);
     const body = await readBody(request, startSchema);
+    // Pro kursning ochiq mavzusini startSession tekshiradi; qolgan hamma testlar faol huquq talab qiladi.
+    if (!(body.source === 'konspekt' && isPro(courseByKey(body.key))) && !accessState(user).active) throw new HttpError(402, 'subscription_required');
     await rateLimit(sql, `start:${user.id}`, 60, 60);
     await loadDecisions(sql);
     return json(200, await startSession(sql, user, body));
@@ -153,13 +191,31 @@ async function handle(request, injectedSql) {
     await rateLimit(sql, `submit:${user.id}`, 60, 60);
     return json(200, await submitSession(sql, user, body));
   }
+  if (path === '/api/pro/practice' && method === 'GET') {
+    const user = await requireUser(sql, request);
+    const key = url.searchParams.get('key') || '';
+    const bank = practiceBank(key);
+    const state = await readServerState(sql, user.id, `practice:${key}`) || { u: {} };
+    const access = accessState(user);
+    return json(200, { topics: bank.map((topic) => ({ id: topic.id, locked: !canOpenProTopic(access, topic.id), ...topicProgress(state, topic) })) });
+  }
+  if (path === '/api/pro/practice' && method === 'POST') {
+    const user = await requireUser(sql, request);
+    const body = await readBody(request, practiceSchema);
+    await rateLimit(sql, `practice:${user.id}`, 1000, 60);
+    return json(200, await practice(sql, user, body));
+  }
   if (path.startsWith('/api/content/') && method === 'GET') {
-    await requireAccess(sql, request);
+    const user = await requireUser(sql, request);
+    const access = accessState(user);
     const param = (name) => url.searchParams.get(name) || '';
+    const pro = path === '/api/content/konspekt' && isPro(courseByKey(param('key')));
+    if (!pro && !access.active) throw new HttpError(402, 'subscription_required');
     if (path === '/api/content/konspekt') {
-      const entry = Object.values(konspektCourses).find((item) => item.key === param('key'));
+      const entry = courseByKey(param('key'));
       if (!entry) throw new HttpError(404, 'not_found');
-      return json(200, publicCourse(loadCourse(entry, hasTranslation(entry, param('lang')) ? param('lang') : 'uz')));
+      const course = loadCourse(entry, hasTranslation(entry, param('lang')) ? param('lang') : 'uz');
+      return json(200, publicCourse(pro ? proCourseFor(access, course) : course));
     }
     if (path === '/api/content/curriculum') {
       const grades = Object.hasOwn(curricula, param('subject')) ? curricula[param('subject')] : {};

@@ -1,0 +1,1634 @@
+{
+ "1": [
+  [
+   "Mol",
+   "6,02·10²³ ta zarracha tutgan modda miqdori"
+  ],
+  [
+   "Molyar massa",
+   "1 mol moddaning massasi, g/mol"
+  ],
+  [
+   "Molyar hajm (n.sh.)",
+   "22,4 l/mol, faqat gazlar uchun"
+  ],
+  [
+   "Avogadro qonuni",
+   "Bir xil sharoitda teng hajmli gazlarda molekulalar soni teng"
+  ],
+  [
+   "Massa saqlanish qonuni",
+   "Reaksiyagacha va keyingi moddalar massasi teng"
+  ],
+  [
+   "Tarkib doimiyligi qonuni",
+   "Molekulyar tuzilishli toza moddaning tarkibi olinish usuliga bog‘liq emas"
+  ],
+  [
+   "Nisbiy zichlik",
+   "Bir gaz massasining shunday hajmli boshqa gaz massasiga nisbati"
+  ],
+  [
+   "Ekvivalent",
+   "1 mol vodorod atomi bilan birikadigan yoki uning o‘rnini oladigan miqdor"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "22,4 l ni suv yoki qattiq moddaga qo‘llash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Har masalada birinchi qadam: hammasini molga o‘tkazing."
+  ]
+ ],
+ "2": [
+  [
+   "Izotoplar",
+   "Protonlari teng, neytronlari har xil atomlar"
+  ],
+  [
+   "Izobarlar",
+   "Massa soni teng, protonlari har xil atomlar"
+  ],
+  [
+   "Izotonlar",
+   "Neytronlari soni teng, protonlari har xil atomlar"
+  ],
+  [
+   "Izoelektron zarrachalar",
+   "Elektronlari soni teng atom va ionlar"
+  ],
+  [
+   "Pauli prinsipi",
+   "Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi"
+  ],
+  [
+   "Hund qoidasi",
+   "Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi"
+  ],
+  [
+   "Klechkovskiy qoidasi",
+   "Avval n + l yig‘indisi kichik pog‘onacha to‘ladi"
+  ],
+  [
+   "Orbital",
+   "Elektron bo‘lish ehtimoli katta bo‘lgan fazo qismi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Fe²⁺ da avval 3d elektronini olib tashlash: aslida 4s ketadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Izo-top — tartib bir, izo-bar — \"og‘irligi\" bir."
+  ]
+ ],
+ "3": [
+  [
+   "Davr raqami",
+   "Elektron pog‘onalar soni"
+  ],
+  [
+   "Bosh guruhcha raqami",
+   "Tashqi pog‘onadagi elektronlar soni"
+  ],
+  [
+   "Ionlanish energiyasi",
+   "Atomdan elektronni uzib olish uchun sarflanadigan energiya"
+  ],
+  [
+   "Elektronga moyillik",
+   "Atom elektron biriktirganda energiya o‘zgarishi"
+  ],
+  [
+   "Elektromanfiylik",
+   "Atomning bog‘dagi elektronlarni o‘ziga tortish xususiyati"
+  ],
+  [
+   "Guruhda pastga",
+   "Atom radiusi va metallik xossa ortadi"
+  ],
+  [
+   "Davrda o‘ngga",
+   "Radius kamayadi, metallmaslik xossasi kuchayadi"
+  ],
+  [
+   "Lantanoid siqilishi",
+   "4f to‘lgani sari radiusning asta kichrayishi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Yonaki guruhcha metallarida tashqi elektronni guruh raqamiga tenglash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Eng kuchli metall — pastki chap burchak, eng kuchli metallmas — yuqori o‘ng (ftor)."
+  ]
+ ],
+ "4": [
+  [
+   "Qutbsiz kovalent bog‘",
+   "Bir xil metallmas atomlari orasida: H₂, N₂"
+  ],
+  [
+   "Qutbli kovalent bog‘",
+   "Har xil metallmas atomlari orasida: HCl, H₂O"
+  ],
+  [
+   "Ion bog‘",
+   "Qarama-qarshi zaryadli ionlar tortishuvi: NaCl"
+  ],
+  [
+   "Metall bog‘",
+   "Metall kationlari va umumiy erkin elektronlar orasida"
+  ],
+  [
+   "Vodorod bog‘",
+   "F, O yoki N bilan bog‘langan H ning boshqa F, O, N ga tortilishi"
+  ],
+  [
+   "Donor-akseptor bog‘",
+   "Umumiy juftni bitta atom beradi: NH₄⁺"
+  ],
+  [
+   "σ-bog‘",
+   "Orbitallar yadrolararo chiziq bo‘ylab qoplanadi"
+  ],
+  [
+   "π-bog‘",
+   "Orbitallar yadrolararo chiziqning ikki yonida qoplanadi"
+  ],
+  [
+   "CO₂",
+   "chiziqli"
+  ],
+  [
+   "H₂O",
+   "burchakli"
+  ],
+  [
+   "NH₃",
+   "trigonal piramida"
+  ],
+  [
+   "CH₄",
+   "tetraedr"
+  ],
+  [
+   "BF₃",
+   "tekis uchburchak"
+  ],
+  [
+   "SF₆",
+   "oktaedr"
+  ],
+  [
+   "PCl₅",
+   "trigonal bipiramida"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Qutbli bog‘i bor molekulani doim qutbli deyish: CO₂ qutbsiz."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Uch bog‘ = 1σ + 2π: birinchisi doim σ."
+  ]
+ ],
+ "5": [
+  [
+   "Olmos",
+   "atom"
+  ],
+  [
+   "Osh tuzi",
+   "ion"
+  ],
+  [
+   "Mis",
+   "metall"
+  ],
+  [
+   "Quruq muz (CO₂)",
+   "molekulyar"
+  ],
+  [
+   "Tuman",
+   "suyuqlik gazda (aerozol)"
+  ],
+  [
+   "Tutun",
+   "qattiq zarracha gazda (aerozol)"
+  ],
+  [
+   "Sut",
+   "suyuqlik suyuqlikda (emulsiya)"
+  ],
+  [
+   "Loyqa suv",
+   "qattiq zarracha suyuqlikda (suspenziya)"
+  ],
+  [
+   "Ko‘pik",
+   "gaz suyuqlikda"
+  ],
+  [
+   "Tindal effekti",
+   "Kolloid eritmadan o‘tgan nur yo‘lining ko‘rinishi"
+  ],
+  [
+   "Koagulyatsiya",
+   "Kolloid zarrachalarning yiriklashib cho‘kishi"
+  ],
+  [
+   "Chin eritma",
+   "Zarrachalari 1 nm dan kichik bir jinsli sistema"
+  ],
+  [
+   "Kolloid eritma",
+   "Zarrachalari taxminan 1–100 nm bo‘lgan sistema"
+  ],
+  [
+   "Amorf modda",
+   "Aniq suyuqlanish harorati yo‘q qattiq modda"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Quruq muzni suv muzi deb o‘ylash: u CO₂."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Qattiq va qiyin suyuqlanadigan — atom panjara; hidi bor yoki uchuvchan — molekulyar."
+  ]
+ ],
+ "6": [
+  [
+   "Ekzotermik reaksiya",
+   "Issiqlik ajraladi, ΔH < 0"
+  ],
+  [
+   "Endotermik reaksiya",
+   "Issiqlik yutiladi, ΔH > 0"
+  ],
+  [
+   "Gess qonuni",
+   "Issiqlik effekti reaksiya yo‘liga bog‘liq emas"
+  ],
+  [
+   "Hosil bo‘lish issiqligi",
+   "Oddiy moddalardan 1 mol birikma hosil bo‘lgandagi effekt"
+  ],
+  [
+   "Yonish issiqligi",
+   "1 mol modda to‘liq yongandagi effekt"
+  ],
+  [
+   "Bog‘ energiyasi",
+   "1 mol bog‘ni uzish uchun kerak energiya"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Oddiy modda hosil bo‘lish issiqligini 0 dan farqli olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Bog‘ uziladi — energiya ketadi, bog‘ hosil bo‘ladi — energiya keladi."
+  ]
+ ],
+ "7": [
+  [
+   "Reaksiya tezligi",
+   "Vaqt birligida konsentratsiya o‘zgarishi"
+  ],
+  [
+   "Massalar ta’siri qonuni",
+   "Tezlik reagentlar konsentratsiyalari ko‘paytmasiga proporsional"
+  ],
+  [
+   "Vant-Goff qoidasi",
+   "Har 10 °C da tezlik odatda 2–4 marta ortadi"
+  ],
+  [
+   "Faollanish energiyasi",
+   "Samarali to‘qnashuv uchun kerak eng kam ortiqcha energiya"
+  ],
+  [
+   "Katalizator",
+   "Faollanish energiyasini kamaytiradi, o‘zi sarflanmaydi"
+  ],
+  [
+   "Ingibitor",
+   "Reaksiyani sekinlashtiruvchi modda"
+  ],
+  [
+   "Gomogen reaksiya",
+   "Bir fazada butun hajmda boradi"
+  ],
+  [
+   "Geterogen reaksiya",
+   "Fazalar chegarasida, sirtda boradi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Qattiq modda konsentratsiyasini tezlik ifodasiga yozish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "30° farq — γ uch marta ko‘paytiriladi: γ³."
+  ]
+ ],
+ "8": [
+  [
+   "Kimyoviy muvozanat",
+   "To‘g‘ri va teskari reaksiya tezliklari tenglashgan holat"
+  ],
+  [
+   "Le Shatelye prinsipi",
+   "Sistema tashqi ta’sirni kamaytiradigan tomonga siljiydi"
+  ],
+  [
+   "Harorat oshirilsa",
+   "Muvozanat endotermik tomonga siljiydi"
+  ],
+  [
+   "Bosim oshirilsa",
+   "Gaz mollari kam tomonga siljiydi"
+  ],
+  [
+   "Mahsulot chiqarib turilsa",
+   "Muvozanat o‘ngga siljiydi"
+  ],
+  [
+   "Katalizator qo‘shilsa",
+   "Muvozanat siljimaydi, tezroq qaror topadi"
+  ],
+  [
+   "Muvozanat konstantasi",
+   "Faqat haroratga bog‘liq kattalik"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Konsentratsiya o‘zgarsa K o‘zgaradi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Muvozanat \"o‘jar\": siz isitsangiz, u sovitadi."
+  ]
+ ],
+ "9": [
+  [
+   "Massa ulushi",
+   "Erigan modda massasi / eritma massasi"
+  ],
+  [
+   "Molyar konsentratsiya",
+   "1 litr eritmadagi modda moli"
+  ],
+  [
+   "Molyal konsentratsiya",
+   "1 kg erituvchidagi modda moli"
+  ],
+  [
+   "Normal konsentratsiya",
+   "1 litr eritmadagi modda ekvivalenti"
+  ],
+  [
+   "To‘yingan eritma",
+   "Shu haroratda modda boshqa erimaydigan eritma"
+  ],
+  [
+   "Eruvchanlik",
+   "100 g suvda eriydigan eng ko‘p modda massasi"
+  ],
+  [
+   "Kristallogidrat",
+   "Tarkibida kristallizatsiya suvi bor tuz"
+  ],
+  [
+   "Gazlar eruvchanligi",
+   "Harorat pasaysa va bosim oshsa ortadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Eritma massasi o‘rniga suv massasini olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Suyultirganda erigan modda massasi o‘zgarmaydi: m₁ω₁ = m₂ω₂."
+  ]
+ ],
+ "10": [
+  [
+   "Dissotsiatsiya darajasi",
+   "Ionlarga ajralgan molekulalar ulushi"
+  ],
+  [
+   "Kuchli elektrolit",
+   "Eritmada deyarli to‘liq ionlarga ajraladi: HCl, NaOH, NaCl"
+  ],
+  [
+   "Kuchsiz elektrolit",
+   "Qisman ajraladi: CH₃COOH, NH₃·H₂O"
+  ],
+  [
+   "Bufer eritma",
+   "pH ini oz kislota yoki ishqor qo‘shilganda deyarli o‘zgartirmaydi"
+  ],
+  [
+   "Gidroliz",
+   "Tuz ionlarining suv bilan ta’sirlashib muhitni o‘zgartirishi"
+  ],
+  [
+   "Na₂CO₃",
+   "ishqoriy"
+  ],
+  [
+   "NH₄Cl",
+   "kislotali"
+  ],
+  [
+   "NaNO₃",
+   "neytral"
+  ],
+  [
+   "Elektrolit",
+   "Eritmasi yoki suyuqlanmasi tok o‘tkazadigan modda"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Hamma tuz eritmasini neytral deb hisoblash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Kim kuchli bo‘lsa, muhit o‘shaniki\"."
+  ]
+ ],
+ "11": [
+  [
+   "Oksidlovchi",
+   "Elektron oladi, oksidlanish darajasi pasayadi"
+  ],
+  [
+   "Qaytaruvchi",
+   "Elektron beradi, oksidlanish darajasi ortadi"
+  ],
+  [
+   "Disproporsiyalanish",
+   "Bitta element atomlari ham oksidlanadi, ham qaytariladi"
+  ],
+  [
+   "Ichki molekulyar OVR",
+   "Oksidlovchi va qaytaruvchi atom bitta moddada: KClO₃ parchalanishi"
+  ],
+  [
+   "Molekulalararo OVR",
+   "Oksidlovchi va qaytaruvchi atom har xil moddada"
+  ],
+  [
+   "kislotali",
+   "Mn²⁺"
+  ],
+  [
+   "neytral",
+   "MnO₂"
+  ],
+  [
+   "kuchli ishqoriy",
+   "MnO₄²⁻"
+  ],
+  [
+   "KMnO₄ (Mn)",
+   "+7"
+  ],
+  [
+   "K₂Cr₂O₇ (Cr)",
+   "+6"
+  ],
+  [
+   "H₂O₂ (O)",
+   "−1"
+  ],
+  [
+   "OF₂ (O)",
+   "+2"
+  ],
+  [
+   "HNO₃ (N)",
+   "+5"
+  ],
+  [
+   "NH₃ (N)",
+   "−3"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "H₂O₂ da kislorodni −2 deb olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Oksidlovchi — \"oluvchi\" (elektron oladi), qaytaruvchi — \"qaytarib beruvchi\"."
+  ]
+ ],
+ "12": [
+  [
+   "Anod",
+   "Oksidlanish boradigan elektrod"
+  ],
+  [
+   "Katod",
+   "Qaytarilish boradigan elektrod"
+  ],
+  [
+   "Galvanik element",
+   "Kimyoviy energiyani elektr energiyasiga aylantiradi"
+  ],
+  [
+   "Elektroliz",
+   "Tok ta’sirida boradigan oksidlanish-qaytarilish jarayoni"
+  ],
+  [
+   "Protektor himoya",
+   "Temirga undan faolroq metall ulash"
+  ],
+  [
+   "Faradey qonuni",
+   "Ajralgan modda massasi o‘tgan zaryadga proporsional"
+  ],
+  [
+   "NaCl",
+   "H₂ va Cl₂"
+  ],
+  [
+   "CuCl₂",
+   "Cu va Cl₂"
+  ],
+  [
+   "AgNO₃",
+   "Ag va O₂"
+  ],
+  [
+   "Na₂SO₄",
+   "H₂ va O₂"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Eritmadan natriy metali ajraladi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Anod–Oksidlanish (unlilar), Katod–Qaytarilish (undoshlar)."
+  ]
+ ],
+ "13": [
+  [
+   "Na₂O",
+   "asosli oksid"
+  ],
+  [
+   "SO₃",
+   "kislotali oksid"
+  ],
+  [
+   "ZnO",
+   "amfoter oksid"
+  ],
+  [
+   "CO",
+   "tuz hosil qilmaydigan oksid"
+  ],
+  [
+   "Na₂O₂",
+   "oksid emas, peroksid"
+  ],
+  [
+   "NaHCO₃",
+   "nordon"
+  ],
+  [
+   "Mg(OH)Cl",
+   "asosli"
+  ],
+  [
+   "KAl(SO₄)₂",
+   "qo‘sh"
+  ],
+  [
+   "CaCl(OCl)",
+   "aralash"
+  ],
+  [
+   "K₄[Fe(CN)₆]",
+   "kompleks"
+  ],
+  [
+   "H₂SO₃",
+   "sulfit"
+  ],
+  [
+   "H₂SO₄",
+   "sulfat"
+  ],
+  [
+   "H₂S",
+   "sulfid"
+  ],
+  [
+   "HNO₂",
+   "nitrit"
+  ],
+  [
+   "HNO₃",
+   "nitrat"
+  ],
+  [
+   "HClO₄",
+   "perxlorat"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "CO ni kislotali oksid deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"-it\" — kislorod kam, \"-at\" — kislorod ko‘p, \"-id\" — kislorodsiz."
+  ]
+ ],
+ "14": [
+  [
+   "Ichimlik sodasi",
+   "NaHCO₃"
+  ],
+  [
+   "Kir sodasi (suvsiz)",
+   "Na₂CO₃"
+  ],
+  [
+   "O‘yuvchi natriy",
+   "NaOH"
+  ],
+  [
+   "Potash",
+   "K₂CO₃"
+  ],
+  [
+   "So‘ndirilmagan ohak",
+   "CaO"
+  ],
+  [
+   "So‘ndirilgan ohak",
+   "Ca(OH)₂"
+  ],
+  [
+   "Gips",
+   "CaSO₄·2H₂O"
+  ],
+  [
+   "Ohaktosh",
+   "CaCO₃"
+  ],
+  [
+   "Li⁺",
+   "to‘q qizil"
+  ],
+  [
+   "Na⁺",
+   "sariq"
+  ],
+  [
+   "K⁺",
+   "binafsha"
+  ],
+  [
+   "Ba²⁺",
+   "yashil-sariq"
+  ],
+  [
+   "Ca²⁺",
+   "g‘isht-qizil"
+  ],
+  [
+   "Muvaqqat qattiqlik",
+   "Ca va Mg gidrokarbonatlari, qaynatish bilan yo‘qoladi"
+  ],
+  [
+   "Doimiy qattiqlik",
+   "Ca va Mg sulfat, xloridlari; soda bilan yo‘qotiladi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Natriyni suv ostida saqlash mumkin deyish: kerosin ostida saqlanadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Natriy — \"nur sariq\" (ko‘cha chirog‘i), kaliy — \"ko‘k-binafsha\"."
+  ]
+ ],
+ "15": [
+  [
+   "Fe + Cl₂",
+   "FeCl₃"
+  ],
+  [
+   "Fe + HCl",
+   "FeCl₂ va H₂"
+  ],
+  [
+   "Al + NaOH + H₂O",
+   "Na[Al(OH)₄] va H₂"
+  ],
+  [
+   "Cu + kons. HNO₃",
+   "Cu(NO₃)₂, NO₂, H₂O"
+  ],
+  [
+   "Cu + suyul. HNO₃",
+   "Cu(NO₃)₂, NO, H₂O"
+  ],
+  [
+   "Cu + kons. H₂SO₄",
+   "CuSO₄, SO₂, H₂O"
+  ],
+  [
+   "Bronza",
+   "mis va qalay"
+  ],
+  [
+   "Latun",
+   "mis va rux"
+  ],
+  [
+   "Cho‘yan",
+   "temir va 2% dan ko‘p uglerod"
+  ],
+  [
+   "Po‘lat",
+   "temir va 2% gacha uglerod"
+  ],
+  [
+   "Dyuralyumin",
+   "alyuminiy, mis, magniy"
+  ],
+  [
+   "Cu(OH)₂",
+   "havorang"
+  ],
+  [
+   "Fe(OH)₃",
+   "qo‘ng‘ir"
+  ],
+  [
+   "Fe(OH)₂",
+   "oqish-yashil"
+  ],
+  [
+   "CrO₄²⁻ eritmasi",
+   "sariq"
+  ],
+  [
+   "Cr₂O₇²⁻ eritmasi",
+   "to‘q sariq (zarg‘aldoq)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Mis suyultirilgan HCl da eriydi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Kons. HNO₃ — NO₂ (ikki kislorod, \"kuchli\"), suyul. — NO."
+  ]
+ ],
+ "16": [
+  [
+   "F₂",
+   "och sariq gaz"
+  ],
+  [
+   "Cl₂",
+   "sariq-yashil gaz"
+  ],
+  [
+   "Br₂",
+   "qizil-qo‘ng‘ir suyuqlik"
+  ],
+  [
+   "I₂",
+   "to‘q kulrang kristall"
+  ],
+  [
+   "O₃",
+   "o‘ziga xos hidli havorang gaz"
+  ],
+  [
+   "H₂S",
+   "palag‘da tuxum hidli gaz"
+  ],
+  [
+   "Allotropiya",
+   "Bitta element bir necha oddiy modda hosil qilishi"
+  ],
+  [
+   "Kontakt usuli",
+   "H₂SO₄ ishlab chiqarish, katalizator V₂O₅"
+  ],
+  [
+   "Oleum",
+   "SO₃ ning konsentrlangan H₂SO₄ dagi eritmasi"
+  ],
+  [
+   "Eng kuchli galogenvodorod kislotasi",
+   "HI"
+  ],
+  [
+   "Shishani yemiradigan kislota",
+   "HF"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "H₂SO₄ ni suyultirishda suvni kislotaga quyish. Xavfli, faqat kislota suvga."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Kislotani suvga quy\" — k alifboda s dan oldin."
+  ]
+ ],
+ "17": [
+  [
+   "Kuldiruvchi gaz",
+   "N₂O"
+  ],
+  [
+   "Qo‘ng‘ir gaz",
+   "NO₂"
+  ],
+  [
+   "Ammiakli selitra",
+   "NH₄NO₃"
+  ],
+  [
+   "Chili selitrasi",
+   "NaNO₃"
+  ],
+  [
+   "Karbamid",
+   "CO(NH₂)₂"
+  ],
+  [
+   "Oddiy superfosfat asosi",
+   "Ca(H₂PO₄)₂ va CaSO₄"
+  ],
+  [
+   "Gaber jarayoni",
+   "N₂ va H₂ dan ammiak olish"
+  ],
+  [
+   "Ostvald jarayoni",
+   "Ammiakni katalitik oksidlab HNO₃ olish"
+  ],
+  [
+   "Oq fosfor",
+   "Zaharli, qorong‘ida nurlanadi, suv ostida saqlanadi"
+  ],
+  [
+   "Qizil fosfor",
+   "Zaharsizroq, gugurt qutisi yonida ishlatiladi"
+  ],
+  [
+   "Zar suvi",
+   "3 hajm kons. HCl va 1 hajm kons. HNO₃"
+  ],
+  [
+   "NaNO₃",
+   "NaNO₂ va O₂"
+  ],
+  [
+   "Cu(NO₃)₂",
+   "CuO, NO₂, O₂"
+  ],
+  [
+   "AgNO₃",
+   "Ag, NO₂, O₂"
+  ],
+  [
+   "NH₄NO₃",
+   "N₂O va H₂O"
+  ],
+  [
+   "NH₄NO₂",
+   "N₂ va H₂O"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Nitrat kislota metall bilan H₂ beradi deyish (odatda bermaydi)."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Nitrat parchalanishi: Mg gacha — nitrit, Mg–Cu — oksid, Cu dan keyin — metall."
+  ]
+ ],
+ "18": [
+  [
+   "Olmos",
+   "Atom panjarali, sp³, tok o‘tkazmaydi"
+  ],
+  [
+   "Grafit",
+   "Qavatli, sp², tok o‘tkazadi"
+  ],
+  [
+   "Fulleren",
+   "C₆₀, sharsimon molekula"
+  ],
+  [
+   "Is gazi (CO)",
+   "Zaharli, gemoglobin bilan mustahkam birikadi"
+  ],
+  [
+   "Karbonat angidrid",
+   "Ohakli suvni loyqalatadi, yonishni qo‘llamaydi"
+  ],
+  [
+   "Adsorbsiya",
+   "Modda sirtiga boshqa moddaning yutilishi"
+  ],
+  [
+   "Silikagel",
+   "Namni yutadigan g‘ovak SiO₂"
+  ],
+  [
+   "Oddiy shisha",
+   "Na₂O·CaO·6SiO₂"
+  ],
+  [
+   "Kvars",
+   "Kristall SiO₂"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "CO va CO₂ ning ta’sirini aralashtirish: CO zaharli gaz."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Grafit — \"qavat-qavat\" sirpanadi, shuning uchun qalam yozadi."
+  ]
+ ],
+ "19": [
+  [
+   "Alkanlar",
+   "CₙH₂ₙ₊₂"
+  ],
+  [
+   "Alkenlar",
+   "CₙH₂ₙ"
+  ],
+  [
+   "Alkinlar",
+   "CₙH₂ₙ₋₂"
+  ],
+  [
+   "Benzol gomologlari",
+   "CₙH₂ₙ₋₆"
+  ],
+  [
+   "Gomologlar",
+   "Tarkibi CH₂ ga farq qiladigan o‘xshash moddalar"
+  ],
+  [
+   "Izomerlar",
+   "Formulasi bir xil, tuzilishi har xil moddalar"
+  ],
+  [
+   "Markovnikov qoidasi",
+   "HX ning vodorodi H ko‘proq uglerodga birikadi"
+  ],
+  [
+   "Kucherov reaksiyasi",
+   "Alkinga suv birikishi, atsetilendan aldegid"
+  ],
+  [
+   "Vyurs reaksiyasi",
+   "Galogenalkan va natriydan uzunroq alkan olish"
+  ],
+  [
+   "Vagner reaksiyasi",
+   "Alkenning KMnO₄ bilan yumshoq oksidlanib diol berishi"
+  ],
+  [
+   "Kreking",
+   "Uzun zanjirli uglevodorodning qisqalariga parchalanishi"
+  ],
+  [
+   "Tabiiy kauchuk",
+   "Izoprenning sis-polimeri"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Sikloalkan va alken formulasi bir xil ekanini unutish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Bromli suv rangsizlandi — qo‘sh yoki uch bog‘ bor."
+  ]
+ ],
+ "20": [
+  [
+   "Benzol",
+   "C₆H₆, oltita uglerodi sp² holatda"
+  ],
+  [
+   "Toluol",
+   "Metilbenzol"
+  ],
+  [
+   "Stirol",
+   "Vinilbenzol, polimer monomeri"
+  ],
+  [
+   "Kumol",
+   "Izopropilbenzol, fenol va aseton manbai"
+  ],
+  [
+   "Zelinskiy reaksiyasi",
+   "Atsetilenning faol ko‘mirda trimerlanib benzol berishi"
+  ],
+  [
+   "Orto/para yo‘naltiruvchilar",
+   "−OH, −NH₂, −CH₃, galogenlar"
+  ],
+  [
+   "Meta yo‘naltiruvchilar",
+   "−NO₂, −COOH, −CHO, −SO₃H"
+  ],
+  [
+   "Oktan soni",
+   "Benzinning detonatsiyaga chidamliligi"
+  ],
+  [
+   "Reforming",
+   "Alkanlarni aromatik va tarmoqlangan uglevodorodga aylantirish"
+  ],
+  [
+   "Rektifikatsiya",
+   "Neftni qaynash haroratiga qarab fraksiyalarga ajratish"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Benzol bromli suvni oson rangsizlantiradi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Kislorod-uglerodli qo‘sh bog‘ halqaga ulansa — meta\"."
+  ]
+ ],
+ "21": [
+  [
+   "Birlamchi spirt oksidlansa",
+   "aldegid"
+  ],
+  [
+   "Ikkilamchi spirt oksidlansa",
+   "keton"
+  ],
+  [
+   "Aldegid oksidlansa",
+   "karbon kislota"
+  ],
+  [
+   "Glitserin",
+   "Cu(OH)₂ bilan to‘q ko‘k eritma"
+  ],
+  [
+   "Fenol",
+   "FeCl₃ bilan binafsha rang"
+  ],
+  [
+   "Aldegid",
+   "Kumush ko‘zgu"
+  ],
+  [
+   "Etanol",
+   "Yod va ishqor bilan sariq cho‘kma (yodoform)"
+  ],
+  [
+   "Formalin",
+   "Formaldegidning taxminan 40% li suvli eritmasi"
+  ],
+  [
+   "Metanol",
+   "Kuchli zahar, ko‘rlikka olib keladi"
+  ],
+  [
+   "Etilenglikol",
+   "Antifriz tarkibidagi zaharli ikki atomli spirt"
+  ],
+  [
+   "Aseton",
+   "Eng oddiy keton"
+  ],
+  [
+   "Efir hosil bo‘lishi",
+   "Spirtning 140 °C da molekulalararo suv yo‘qotishi"
+  ],
+  [
+   "Etilen hosil bo‘lishi",
+   "Etanolning 170 °C da ichki molekulyar suv yo‘qotishi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Metanolni etanoldan hidi bilan ajratib bo‘ladi deyish. Bo‘lmaydi va u o‘ldiradi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Spirt → Aldegid → Kislota: SAK."
+  ]
+ ],
+ "22": [
+  [
+   "Chumoli kislota",
+   "HCOOH"
+  ],
+  [
+   "Sirka kislota",
+   "CH₃COOH"
+  ],
+  [
+   "Oksalat kislota",
+   "HOOC–COOH"
+  ],
+  [
+   "Palmitin kislota",
+   "C₁₅H₃₁COOH"
+  ],
+  [
+   "Stearin kislota",
+   "C₁₇H₃₅COOH"
+  ],
+  [
+   "Olein kislota",
+   "C₁₇H₃₃COOH"
+  ],
+  [
+   "Eterifikatsiya",
+   "Kislota va spirtdan murakkab efir hosil bo‘lishi"
+  ],
+  [
+   "Sovunlanish",
+   "Yog‘ning ishqoriy gidrolizi"
+  ],
+  [
+   "Gidrogenlash",
+   "Suyuq yog‘ni vodorod bilan qattiq yog‘ga aylantirish"
+  ],
+  [
+   "Yog‘lar",
+   "Glitserin va yuqori karbon kislotalar efirlari"
+  ],
+  [
+   "Sovun",
+   "Yuqori karbon kislotalarning Na yoki K tuzlari"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Chumoli kislota kumush ko‘zgu bermaydi deyish: beradi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "17-33 — olein (bitta qo‘sh bog‘), 17-35 — stearin (to‘yingan)."
+  ]
+ ],
+ "23": [
+  [
+   "Saxaroza",
+   "glukoza va fruktoza"
+  ],
+  [
+   "Maltoza",
+   "ikki molekula glukoza"
+  ],
+  [
+   "Laktoza",
+   "glukoza va galaktoza"
+  ],
+  [
+   "Oqsil",
+   "aminokislotalar"
+  ],
+  [
+   "Yog‘",
+   "glitserin va yog‘ kislotalar"
+  ],
+  [
+   "Kraxmal",
+   "α-glukoza qoldiqlaridan, yod bilan ko‘karadi"
+  ],
+  [
+   "Sellyuloza",
+   "β-glukoza qoldiqlaridan, to‘g‘ri zanjirli tola"
+  ],
+  [
+   "Peptid bog‘",
+   "Bir aminokislota COOH va ikkinchisi NH₂ orasida"
+  ],
+  [
+   "Biuret reaksiyasi",
+   "Peptid bog‘ga binafsha rang"
+  ],
+  [
+   "Ksantoprotein reaksiyasi",
+   "Aromatik aminokislotaga HNO₃ bilan sariq rang"
+  ],
+  [
+   "Zinin reaksiyasi",
+   "Nitrobenzolni anilinga qaytarish"
+  ],
+  [
+   "Anilin",
+   "Ammiakdan kuchsizroq asos"
+  ],
+  [
+   "Birlamchi tuzilish",
+   "Aminokislotalar ketma-ketligi"
+  ],
+  [
+   "Ikkilamchi tuzilish",
+   "α-spiral va β-qatlam, vodorod bog‘lar"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Denaturatsiyada aminokislotalar ketma-ketligi buziladi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "MaLSa: Maltoza — glukoza+glukoza, Laktoza — +galaktoza, Saxaroza — +fruktoza."
+  ]
+ ],
+ "24": [
+  [
+   "Polietilen",
+   "etilen"
+  ],
+  [
+   "Polivinilxlorid",
+   "vinilxlorid"
+  ],
+  [
+   "Teflon",
+   "tetraftoretilen"
+  ],
+  [
+   "Polistirol",
+   "stirol"
+  ],
+  [
+   "Butadiyenli kauchuk",
+   "butadiyen-1,3"
+  ],
+  [
+   "Lavsan",
+   "tereftal kislota va etilenglikol"
+  ],
+  [
+   "Kapron",
+   "kaprolaktam"
+  ],
+  [
+   "Polimerlanish",
+   "Qo‘shimcha mahsulotsiz birikish"
+  ],
+  [
+   "Polikondensatlanish",
+   "Kichik molekula ajralib boradigan birikish"
+  ],
+  [
+   "Vulkanizatsiya",
+   "Kauchukni oltingugurt bilan qizdirib rezina olish"
+  ],
+  [
+   "Polimerlanish darajasi",
+   "Zanjirdagi takrorlanuvchi bo‘g‘inlar soni"
+  ],
+  [
+   "Termoreaktiv polimer",
+   "Qizdirilganda qayta suyuqlanmaydi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Teflonda vodorod bor deyish: u faqat C va F dan iborat."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Kondensat — suv tomchisi: polikondensatlanishda ko‘pincha suv chiqadi."
+  ]
+ ],
+ "25": [
+  [
+   "SO₄²⁻",
+   "BaCl₂ — kislotada erimaydigan oq cho‘kma"
+  ],
+  [
+   "Cl⁻",
+   "AgNO₃ — oq, NH₃ da eriydigan cho‘kma"
+  ],
+  [
+   "I⁻",
+   "AgNO₃ — sariq cho‘kma"
+  ],
+  [
+   "Fe³⁺",
+   "KSCN — qizil rang"
+  ],
+  [
+   "Fe²⁺",
+   "K₃[Fe(CN)₆] — to‘q ko‘k cho‘kma"
+  ],
+  [
+   "NH₄⁺",
+   "ishqor va qizdirish — o‘tkir hidli gaz"
+  ],
+  [
+   "CO₃²⁻",
+   "kislota — ohakli suvni loyqalatuvchi gaz"
+  ],
+  [
+   "Qum va suv",
+   "filtrlash"
+  ],
+  [
+   "Osh tuzi eritmasidan tuz",
+   "bug‘latish"
+  ],
+  [
+   "Spirt va suv",
+   "distillash"
+  ],
+  [
+   "Yog‘ va suv",
+   "ajratgich voronka"
+  ],
+  [
+   "Temir va oltingugurt kukuni",
+   "magnit"
+  ],
+  [
+   "Byuretka",
+   "titrlashda aniq hajm quyish"
+  ],
+  [
+   "Pipetka",
+   "aniq hajmni o‘lchab olish"
+  ],
+  [
+   "O‘lchov kolbasi",
+   "aniq konsentratsiyali eritma tayyorlash"
+  ],
+  [
+   "Menzurka",
+   "taxminiy hajmni o‘lchash"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Moddani hidlashda idishga engashish: havoni qo‘l bilan yelpib hidlanadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "AgCl oq, AgBr och sariq, AgI sariq — pastga borgan sari sarg‘ayadi."
+  ]
+ ],
+ "26": [
+  [
+   "Birinchi qonun",
+   "ΔU = Q − A (A — sistema bajargan ish)"
+  ],
+  [
+   "Entalpiya",
+   "H = U + pV"
+  ],
+  [
+   "Entropiya",
+   "Sistema mikroholatlari sonining o‘lchovi, S = k·lnW"
+  ],
+  [
+   "Ikkinchi qonun",
+   "Yakkalangan sistemada entropiya kamaymaydi"
+  ],
+  [
+   "Uchinchi qonun",
+   "Ideal kristall entropiyasi 0 K da nolga teng"
+  ],
+  [
+   "Gibbs energiyasi",
+   "G = H − TS"
+  ],
+  [
+   "Muvozanat bilan bog‘lanish",
+   "ΔG° = −RT·lnK"
+  ],
+  [
+   "Kirxgof tenglamasi",
+   "Issiqlik effektining haroratga bog‘liqligi"
+  ],
+  [
+   "Vant-Goff tenglamasi",
+   "Muvozanat konstantasining haroratga bog‘liqligi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "ΔG < 0 bo‘lsa reaksiya tez ketadi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "K > 1 bo‘lsa lnK musbat, ΔG° manfiy: o‘ngga \"qulay\"."
+  ]
+ ],
+ "27": [
+  [
+   "Raul qonuni",
+   "Erituvchi bug‘ bosimi uning mol ulushiga proporsional"
+  ],
+  [
+   "Ebullioskopiya",
+   "Qaynash harorati ortishi: ΔT = Kb·m"
+  ],
+  [
+   "Krioskopiya",
+   "Muzlash harorati pasayishi: ΔT = Kf·m"
+  ],
+  [
+   "Osmotik bosim",
+   "π = CRT"
+  ],
+  [
+   "Izotonik koeffitsient",
+   "Elektrolitda zarrachalar soni ortishini hisobga oladi, i"
+  ],
+  [
+   "Osmos",
+   "Erituvchining yarim o‘tkazgich pardadan quyuqroq eritmaga o‘tishi"
+  ],
+  [
+   "Genri qonuni",
+   "Gaz eruvchanligi uning bosimiga proporsional"
+  ],
+  [
+   "Azeotrop",
+   "Tarkibi o‘zgarmay qaynaydigan aralashma"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Kolligativ xossada molyarlik emas, molyallik ishlatiladi (ΔT uchun)."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Yo‘lga tuz sepish — krioskopiya: suv 0 °C dan pastda muzlaydi."
+  ]
+ ],
+ "28": [
+  [
+   "Koordinatsion son",
+   "Markaziy ionga bog‘langan donor atomlar soni"
+  ],
+  [
+   "Bidentat ligand",
+   "Ikki donor atomi bilan bog‘lanadi: etilendiamin"
+  ],
+  [
+   "Xelat",
+   "Halqa hosil qilgan kompleks"
+  ],
+  [
+   "Kuchli maydon ligandi",
+   "d-orbitallarni ko‘p ajratadi: CN⁻, CO"
+  ],
+  [
+   "Kuchsiz maydon ligandi",
+   "d-orbitallarni kam ajratadi: I⁻, Cl⁻"
+  ],
+  [
+   "Yuqori spinli kompleks",
+   "Toq elektronlari ko‘p, Δ kichik"
+  ],
+  [
+   "Past spinli kompleks",
+   "Elektronlari juftlashgan, Δ katta"
+  ],
+  [
+   "Barqarorlik konstantasi",
+   "Kompleks hosil bo‘lish muvozanat konstantasi"
+  ],
+  [
+   "Gemoglobin markazi",
+   "Fe²⁺ ioni"
+  ],
+  [
+   "B₁₂ vitamini markazi",
+   "kobalt ioni"
+  ],
+  [
+   "Xlorofill markazi",
+   "Mg²⁺ ioni"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Koordinatsion sonni ligandlar soniga doim tenglash: bidentat 2 ta o‘rin oladi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "CN⁻ kuchli \"qisadi\" — elektronlar juftlashadi, past spin."
+  ]
+ ],
+ "29": [
+  [
+   "Xromatografiya",
+   "Moddalarni ikki faza orasida turlicha taqsimlanishiga qarab ajratish"
+  ],
+  [
+   "Mass-spektrometriya",
+   "Ionlarni m/z nisbati bo‘yicha aniqlash"
+  ],
+  [
+   "IQ-spektroskopiya",
+   "Bog‘ tebranishlari orqali funksional guruhni aniqlash"
+  ],
+  [
+   "YaMR-spektroskopiya",
+   "Magnit maydonda yadrolar orqali tuzilishni aniqlash"
+  ],
+  [
+   "UB va ko‘rinadigan spektroskopiya",
+   "Elektron o‘tishlar, konsentratsiyani o‘lchash"
+  ],
+  [
+   "Buger–Lambert–Ber qonuni",
+   "A = ε·l·c"
+  ],
+  [
+   "Titrlash",
+   "Aniq konsentratsiyali eritma bilan miqdorni topish"
+  ],
+  [
+   "Ekvivalent nuqta",
+   "Reagentlar ekvivalent miqdorda bo‘lgan payt"
+  ],
+  [
+   "Rentgen tuzilish tahlili",
+   "Kristalldagi atomlar joylashuvini aniqlash"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Indikator rangi o‘zgargan nuqta doim aniq ekvivalent nuqta deb o‘ylash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "IQ — \"qanday guruh\", YaMR — \"qanday joylashgan\", massa — \"qancha og‘ir\"."
+  ]
+ ],
+ "30": [
+  [
+   "Nukleofil",
+   "Elektron juft beruvchi zarracha"
+  ],
+  [
+   "Elektrofil",
+   "Elektron juft qabul qiluvchi zarracha"
+  ],
+  [
+   "SN1",
+   "Ikki bosqichli, karbokation orqali o‘rin olish"
+  ],
+  [
+   "SN2",
+   "Bir bosqichli, orqadan hujumli o‘rin olish"
+  ],
+  [
+   "E1 va E2",
+   "Ajralish (eliminatsiya) reaksiyalari"
+  ],
+  [
+   "Enantiomerlar",
+   "Bir-birining ustma-ust tushmaydigan ko‘zgu aksi"
+  ],
+  [
+   "Diastereomerlar",
+   "Ko‘zgu aksi bo‘lmagan stereoizomerlar"
+  ],
+  [
+   "Ratsemat",
+   "Enantiomerlarning teng aralashmasi, optik faol emas"
+  ],
+  [
+   "Xiral markaz",
+   "To‘rt xil o‘rinbosarli uglerod"
+  ],
+  [
+   "Rezonans",
+   "Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "SN2 uchlamchi uglerodda oson boradi deyish: u yerda joy tor."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "1 — \"bitta modda tezlikni belgilaydi\", 2 — \"ikkalasi\"."
+  ]
+ ]
+}

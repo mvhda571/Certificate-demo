@@ -1,0 +1,1460 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "n = 4 pog‘onada nechta orbital bor?",
+    "o": [
+     "8",
+     "32",
+     "16",
+     "4"
+    ],
+    "a": 2,
+    "e": "Orbitallar soni n² = 16."
+   },
+   {
+    "q": "Cr atomida asosiy holatda nechta toq elektron bor?",
+    "o": [
+     "5",
+     "2",
+     "4",
+     "6"
+    ],
+    "a": 3,
+    "e": "3d⁵4s¹: 5 + 1 = 6."
+   },
+   {
+    "q": "Fe²⁺ ionining elektron formulasi qaysi?",
+    "o": [
+     "[Ar]3d⁶",
+     "[Ar]3d⁸",
+     "[Ar]3d⁴4s²",
+     "[Ar]3d⁵4s¹"
+    ],
+    "a": 0,
+    "e": "Avval 4s elektronlari ketadi."
+   },
+   {
+    "q": "Qaysi zarracha Ne bilan izoelektron emas?",
+    "o": [
+     "Na⁺",
+     "Cl⁻",
+     "Mg²⁺",
+     "F⁻"
+    ],
+    "a": 1,
+    "e": "Cl⁻ da 18 ta elektron, Ne da 10 ta."
+   },
+   {
+    "q": "Izoelektron O²⁻, F⁻, Na⁺, Mg²⁺ ichida radiusi eng kichigi qaysi?",
+    "o": [
+     "Na⁺",
+     "O²⁻",
+     "F⁻",
+     "Mg²⁺"
+    ],
+    "a": 3,
+    "e": "Yadro zaryadi eng katta, shuning uchun elektronlar kuchliroq tortiladi."
+   },
+   {
+    "q": "Qaysi kvant sonlar to‘plami mumkin emas?",
+    "o": [
+     "n = 2, l = 2, m = 0",
+     "n = 3, l = 1, m = 1",
+     "n = 4, l = 0, m = 0",
+     "n = 3, l = 2, m = −1"
+    ],
+    "a": 0,
+    "e": "l ning eng katta qiymati n − 1, ya’ni n = 2 da l ≤ 1."
+   },
+   {
+    "q": "3d pog‘onachada ko‘pi bilan nechta elektron bo‘ladi?",
+    "o": [
+     "14",
+     "10",
+     "6",
+     "18"
+    ],
+    "a": 1,
+    "e": "5 ta orbital, har birida 2 ta."
+   },
+   {
+    "q": "Mn atomida (Z = 25) nechta toq elektron bor?",
+    "o": [
+     "2",
+     "7",
+     "5",
+     "3"
+    ],
+    "a": 2,
+    "e": "3d⁵4s²."
+   },
+   {
+    "q": "Qaysi pog‘onacha 5s dan keyin to‘ladi?",
+    "o": [
+     "5p",
+     "6s",
+     "4f",
+     "4d"
+    ],
+    "a": 3,
+    "e": "n + l: 4d — 6, 5p — 6; n kichigi oldin."
+   },
+   {
+    "q": "l = 2 bo‘lsa, m nechta qiymat oladi?",
+    "o": [
+     "5",
+     "3",
+     "2",
+     "7"
+    ],
+    "a": 0,
+    "e": "−2, −1, 0, 1, 2."
+   }
+  ],
+  "2": [
+   {
+    "q": "H₂O molekulasida kislorod qanday gibridlangan?",
+    "o": [
+     "gibridlanmagan",
+     "sp",
+     "sp³",
+     "sp²"
+    ],
+    "a": 2,
+    "e": "2 ta σ-bog‘ va 2 ta juft: sterik son 4."
+   },
+   {
+    "q": "C₂H₄ da nechta σ-bog‘ bor?",
+    "o": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "a": 1,
+    "e": "4 ta C–H va 1 ta C–C σ-bog‘."
+   },
+   {
+    "q": "Qaysi molekula qutbli?",
+    "o": [
+     "BF₃",
+     "NH₃",
+     "CCl₄",
+     "CO₂"
+    ],
+    "a": 1,
+    "e": "NH₃ piramida shaklida, dipollar yo‘qolmaydi."
+   },
+   {
+    "q": "O₂⁻ (superoksid) ionida bog‘ tartibi nechaga teng?",
+    "o": [
+     "2,5",
+     "1",
+     "1,5",
+     "2"
+    ],
+    "a": 2,
+    "e": "(8 − 5)/2 = 1,5."
+   },
+   {
+    "q": "Qaysi qatorda bog‘ burchagi kamayadi?",
+    "o": [
+     "CH₄, NH₃, H₂O",
+     "NH₃, CH₄, H₂O",
+     "H₂O, NH₃, CH₄",
+     "H₂O, CH₄, NH₃"
+    ],
+    "a": 0,
+    "e": "Taqsimlanmagan juftlar soni ortgani sari burchak kichrayadi."
+   },
+   {
+    "q": "SF₆ molekulasining shakli qanday?",
+    "o": [
+     "Tetraedr",
+     "Trigonal bipiramida",
+     "Tekis kvadrat",
+     "Oktaedr"
+    ],
+    "a": 3,
+    "e": "6 ta σ-bog‘, taqsimlanmagan juft yo‘q."
+   },
+   {
+    "q": "NH₄⁺ ionida azot qanday gibridlangan?",
+    "o": [
+     "sp²",
+     "gibridlanmagan",
+     "sp³",
+     "sp"
+    ],
+    "a": 2,
+    "e": "4 ta σ-bog‘, juft yo‘q."
+   },
+   {
+    "q": "CO₂ molekulasida nechta π-bog‘ bor?",
+    "o": [
+     "0",
+     "2",
+     "1",
+     "4"
+    ],
+    "a": 1,
+    "e": "O=C=O: 2σ va 2π."
+   },
+   {
+    "q": "Benzol molekulasida nechta σ-bog‘ bor?",
+    "o": [
+     "12",
+     "15",
+     "6",
+     "9"
+    ],
+    "a": 0,
+    "e": "6 ta C–C va 6 ta C–H."
+   },
+   {
+    "q": "Qaysi moddada molekulalararo vodorod bog‘ bor?",
+    "o": [
+     "CH₄",
+     "CH₃OCH₃",
+     "H₂S",
+     "C₂H₅OH"
+    ],
+    "a": 3,
+    "e": "O bilan bog‘langan H."
+   }
+  ],
+  "3": [
+   {
+    "q": "ΔH = −92 kJ, ΔS = −0,2 kJ/K. Reaksiya qaysi haroratdan pastda o‘z-o‘zidan borishi mumkin?",
+    "o": [
+     "230 K",
+     "184 K",
+     "920 K",
+     "460 K"
+    ],
+    "a": 3,
+    "e": "T = ΔH/ΔS = 92/0,2 = 460 K."
+   },
+   {
+    "q": "C + O₂ → CO₂ (ΔH = −394 kJ), CO + ½O₂ → CO₂ (ΔH = −283 kJ). C + ½O₂ → CO uchun ΔH qancha?",
+    "o": [
+     "+111 kJ",
+     "−111 kJ",
+     "−677 kJ",
+     "−172 kJ"
+    ],
+    "a": 1,
+    "e": "−394 − (−283) = −111 kJ."
+   },
+   {
+    "q": "Qaysi jarayonda entropiya kamayadi?",
+    "o": [
+     "N₂ + 3H₂ → 2NH₃",
+     "CaCO₃ → CaO + CO₂",
+     "Muzning erishi",
+     "2H₂O₂ → 2H₂O + O₂"
+    ],
+    "a": 0,
+    "e": "Gaz mollari 4 dan 2 ga kamayadi."
+   },
+   {
+    "q": "H–H 436, Cl–Cl 242, H–Cl 431 kJ/mol. H₂ + Cl₂ → 2HCl uchun ΔH?",
+    "o": [
+     "−431 kJ",
+     "+184 kJ",
+     "−184 kJ",
+     "−247 kJ"
+    ],
+    "a": 2,
+    "e": "436 + 242 − 2·431 = −184 kJ."
+   },
+   {
+    "q": "ΔH = +50 kJ, ΔS = +100 J/K, T = 300 K. ΔG qancha?",
+    "o": [
+     "−29 950 kJ",
+     "−20 kJ",
+     "+80 kJ",
+     "+20 kJ"
+    ],
+    "a": 3,
+    "e": "50 − 300·0,1 = 20 kJ."
+   },
+   {
+    "q": "Qaysi holatda reaksiya har qanday haroratda o‘z-o‘zidan borishi mumkin?",
+    "o": [
+     "ΔH > 0, ΔS > 0",
+     "ΔH < 0, ΔS < 0",
+     "ΔH < 0, ΔS > 0",
+     "ΔH > 0, ΔS < 0"
+    ],
+    "a": 2,
+    "e": "Ikkala had ham ΔG ni manfiy qiladi."
+   },
+   {
+    "q": "2H₂ + O₂ → 2H₂O + 572 kJ. 9 g suv hosil bo‘lsa, necha kJ ajraladi?",
+    "o": [
+     "286",
+     "143",
+     "572",
+     "71,5"
+    ],
+    "a": 1,
+    "e": "0,5 mol·286."
+   },
+   {
+    "q": "ΔH = 0, ΔS > 0 bo‘lgan jarayon (ideal gazlar aralashishi) qanday?",
+    "o": [
+     "O‘z-o‘zidan boradi",
+     "Bormaydi",
+     "Faqat sovuqda boradi",
+     "Muvozanatda"
+    ],
+    "a": 0,
+    "e": "ΔG = −TΔS < 0."
+   },
+   {
+    "q": "N₂ + O₂ → 2NO, ΔH = +180 kJ. NO ning hosil bo‘lish entalpiyasi, kJ/mol?",
+    "o": [
+     "90",
+     "360",
+     "−90",
+     "180"
+    ],
+    "a": 0,
+    "e": "180/2."
+   },
+   {
+    "q": "C ning yonish issiqligi 394 kJ/mol. 6 g C yonsa, kJ?",
+    "o": [
+     "788",
+     "394",
+     "197",
+     "98,5"
+    ],
+    "a": 2,
+    "e": "0,5·394."
+   }
+  ],
+  "4": [
+   {
+    "q": "γ = 2 bo‘lsa, harorat 40 °C ga oshganda tezlik necha marta ortadi?",
+    "o": [
+     "8",
+     "16",
+     "80",
+     "4"
+    ],
+    "a": 1,
+    "e": "2⁴ = 16."
+   },
+   {
+    "q": "N₂ + 3H₂ → 2NH₃ elementar deb olinsa, bosim 2 marta oshganda to‘g‘ri reaksiya tezligi necha marta ortadi?",
+    "o": [
+     "8",
+     "2",
+     "4",
+     "16"
+    ],
+    "a": 3,
+    "e": "2·2³ = 16."
+   },
+   {
+    "q": "A moddaning konsentratsiyasi 20 s da 0,8 dan 0,2 mol/l gacha kamaydi. O‘rtacha tezlik, mol/(l·s)?",
+    "o": [
+     "0,3",
+     "0,05",
+     "0,03",
+     "0,04"
+    ],
+    "a": 2,
+    "e": "(0,8 − 0,2)/20 = 0,03."
+   },
+   {
+    "q": "Birinchi tartibli reaksiyada 3 ta yarim yemirilish davridan keyin necha foiz modda qoladi?",
+    "o": [
+     "33,3%",
+     "12,5%",
+     "6,25%",
+     "25%"
+    ],
+    "a": 1,
+    "e": "(1/2)³ = 12,5%."
+   },
+   {
+    "q": "[A] 3 marta oshganda tezlik 9 marta ortsa, A bo‘yicha tartib nechaga teng?",
+    "o": [
+     "1",
+     "9",
+     "3",
+     "2"
+    ],
+    "a": 3,
+    "e": "3² = 9."
+   },
+   {
+    "q": "Tezlik 27 marta kamayishi uchun γ = 3 bo‘lganda haroratni necha gradusga pasaytirish kerak?",
+    "o": [
+     "30",
+     "9",
+     "20",
+     "27"
+    ],
+    "a": 0,
+    "e": "3³ = 27, demak 3·10 = 30."
+   },
+   {
+    "q": "υ = k[A][B]². B 3 marta, A 2 marta oshirilsa, tezlik necha marta ortadi?",
+    "o": [
+     "6",
+     "36",
+     "12",
+     "18"
+    ],
+    "a": 3,
+    "e": "2·9."
+   },
+   {
+    "q": "20 °C da reaksiya 80 s, γ = 2. 50 °C da necha sekund?",
+    "o": [
+     "10",
+     "5",
+     "40",
+     "20"
+    ],
+    "a": 0,
+    "e": "80/2³."
+   },
+   {
+    "q": "k = 0,0693 1/min (birinchi tartib). Yarim yemirilish davri, min?",
+    "o": [
+     "6,93",
+     "1",
+     "10",
+     "100"
+    ],
+    "a": 2,
+    "e": "0,693/0,0693."
+   },
+   {
+    "q": "Qattiq modda maydalansa, tezlik nega ortadi?",
+    "o": [
+     "Harorat ortadi",
+     "Yuza ortadi",
+     "Konstanta kamayadi",
+     "Ea ortadi"
+    ],
+    "a": 1,
+    "e": "To‘qnashuv joyi ko‘payadi."
+   }
+  ],
+  "5": [
+   {
+    "q": "A + B ⇄ C uchun muvozanatda [A] = 0,2, [B] = 0,5, [C] = 0,4 mol/l. Kc?",
+    "o": [
+     "0,25",
+     "1,1",
+     "0,04",
+     "4"
+    ],
+    "a": 3,
+    "e": "0,4/(0,2·0,5) = 4."
+   },
+   {
+    "q": "Bosim oshirilganda qaysi muvozanat siljimaydi?",
+    "o": [
+     "H₂ + Cl₂ ⇄ 2HCl",
+     "2SO₂ + O₂ ⇄ 2SO₃",
+     "N₂O₄ ⇄ 2NO₂",
+     "N₂ + 3H₂ ⇄ 2NH₃"
+    ],
+    "a": 0,
+    "e": "Ikki tomonda gaz mollari teng."
+   },
+   {
+    "q": "N₂ + 3H₂ ⇄ 2NH₃ uchun Δn nechaga teng?",
+    "o": [
+     "−1",
+     "−2",
+     "4",
+     "2"
+    ],
+    "a": 1,
+    "e": "2 − (1 + 3) = −2."
+   },
+   {
+    "q": "Reaksiya uchun K = 25. Teskari reaksiyaniki?",
+    "o": [
+     "0,2",
+     "5",
+     "0,04",
+     "25"
+    ],
+    "a": 2,
+    "e": "1/25 = 0,04."
+   },
+   {
+    "q": "2NO + O₂ ⇄ 2NO₂ da muvozanatda [NO] = 0,1, [NO₂] = 0,3, [O₂] = 0,4. Boshlang‘ich [NO] qancha (NO₂ bo‘lmagan)?",
+    "o": [
+     "0,3",
+     "0,4",
+     "0,7",
+     "0,25"
+    ],
+    "a": 1,
+    "e": "0,1 + 0,3 = 0,4."
+   },
+   {
+    "q": "CaCO₃(q) ⇄ CaO(q) + CO₂(g) uchun Kc qaysi?",
+    "o": [
+     "[CO₂]",
+     "[CaO]/[CaCO₃]",
+     "1/[CO₂]",
+     "[CaO][CO₂]/[CaCO₃]"
+    ],
+    "a": 0,
+    "e": "Toza qattiq moddalar ifodaga kirmaydi."
+   },
+   {
+    "q": "Kc = 0,5 bo‘lgan A ⇄ B da muvozanatda [A] = 4 mol/l. [B]?",
+    "o": [
+     "8",
+     "4,5",
+     "0,125",
+     "2"
+    ],
+    "a": 3,
+    "e": "0,5·4."
+   },
+   {
+    "q": "2A ⇄ B uchun K = 9. 4A ⇄ 2B uchun K?",
+    "o": [
+     "3",
+     "18",
+     "81",
+     "9"
+    ],
+    "a": 2,
+    "e": "Tenglama 2 ga ko‘paytirildi: K²."
+   },
+   {
+    "q": "N₂O₄ ⇄ 2NO₂ − Q. NO₂ ni ko‘paytirish uchun?",
+    "o": [
+     "Sovitish",
+     "Bosimni oshirish",
+     "Katalizator qo‘shish",
+     "Isitish"
+    ],
+    "a": 3,
+    "e": "Endotermik tomonga siljiydi."
+   },
+   {
+    "q": "Muvozanatda [SO₂] = 0,2, [SO₃] = 0,6. Boshida SO₃ bo‘lmasa, SO₂ ning necha foizi o‘zgargan?",
+    "o": [
+     "25",
+     "75",
+     "33",
+     "60"
+    ],
+    "a": 1,
+    "e": "0,6/0,8."
+   }
+  ],
+  "6": [
+   {
+    "q": "0,005 M Ca(OH)₂ eritmasida (to‘liq dissotsilanadi) pH?",
+    "o": [
+     "12",
+     "2",
+     "13",
+     "11,7"
+    ],
+    "a": 0,
+    "e": "[OH⁻] = 0,01 M, pOH = 2, pH = 12."
+   },
+   {
+    "q": "98% li H₂SO₄ (ρ = 1,84 g/ml) ning molyar konsentratsiyasi, mol/l?",
+    "o": [
+     "36,8",
+     "1,84",
+     "18,4",
+     "9,2"
+    ],
+    "a": 2,
+    "e": "10·98·1,84/98 = 18,4."
+   },
+   {
+    "q": "pH 2 dan 4 ga o‘zgarsa, [H⁺] necha marta kamayadi?",
+    "o": [
+     "1000",
+     "100",
+     "2",
+     "20"
+    ],
+    "a": 1,
+    "e": "10⁴⁻² = 100."
+   },
+   {
+    "q": "pKa = 5, [A⁻]/[HA] = 10 bo‘lsa, bufer pH i?",
+    "o": [
+     "6",
+     "15",
+     "5",
+     "4"
+    ],
+    "a": 0,
+    "e": "5 + lg10 = 6."
+   },
+   {
+    "q": "Qaysi tuz eritmasi kislotali muhitga ega?",
+    "o": [
+     "KNO₃",
+     "CH₃COONa",
+     "NH₄Cl",
+     "Na₂CO₃"
+    ],
+    "a": 2,
+    "e": "Kuchsiz asos va kuchli kislota tuzi."
+   },
+   {
+    "q": "100 ml 0,2 M HCl va 100 ml 0,1 M NaOH aralashtirildi. [H⁺], mol/l?",
+    "o": [
+     "0,15",
+     "0,1",
+     "0,01",
+     "0,05"
+    ],
+    "a": 3,
+    "e": "(0,02 − 0,01)/0,2 = 0,05."
+   },
+   {
+    "q": "50 g 20% li eritmaga 150 g suv qo‘shildi. Yangi foiz?",
+    "o": [
+     "5",
+     "4",
+     "6,7",
+     "10"
+    ],
+    "a": 0,
+    "e": "10/200."
+   },
+   {
+    "q": "0,5 l eritmada 20 g NaOH (M = 40) bor. Molyarlik?",
+    "o": [
+     "0,5",
+     "1",
+     "2",
+     "40"
+    ],
+    "a": 1,
+    "e": "0,5/0,5."
+   },
+   {
+    "q": "0,1 M kuchsiz kislota α = 1% dissotsilangan. pH?",
+    "o": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "a": 3,
+    "e": "[H⁺] = 0,001."
+   },
+   {
+    "q": "Qaysi juftlik bufer eritma hosil qiladi?",
+    "o": [
+     "NaOH va KOH",
+     "HNO₃ va KNO₃",
+     "NH₃ va NH₄Cl",
+     "HCl va NaCl"
+    ],
+    "a": 2,
+    "e": "Kuchsiz asos va uning tuzi."
+   }
+  ],
+  "7": [
+   {
+    "q": "AgNO₃ eritmasidan 965 Kl zaryad o‘tdi. Necha gramm Ag ajraldi (M = 108)?",
+    "o": [
+     "10,8",
+     "2,16",
+     "0,54",
+     "1,08"
+    ],
+    "a": 3,
+    "e": "108·965/96 500 = 1,08 g."
+   },
+   {
+    "q": "E°(Ag⁺/Ag) = +0,80 V, E°(Zn²⁺/Zn) = −0,76 V. Elementning E° si?",
+    "o": [
+     "2,36 V",
+     "1,56 V",
+     "0,04 V",
+     "−1,56 V"
+    ],
+    "a": 1,
+    "e": "0,80 − (−0,76) = 1,56 V."
+   },
+   {
+    "q": "K₂SO₄ eritmasi elektrolizida (inert elektrod) qanday gazlar chiqadi?",
+    "o": [
+     "H₂ va O₂",
+     "K va O₂",
+     "faqat O₂",
+     "H₂ va SO₂"
+    ],
+    "a": 0,
+    "e": "Aslida suv parchalanadi."
+   },
+   {
+    "q": "2 mol Al olish uchun Al³⁺ dan necha mol elektron kerak?",
+    "o": [
+     "1,5",
+     "3",
+     "6",
+     "2"
+    ],
+    "a": 2,
+    "e": "2·3 = 6."
+   },
+   {
+    "q": "Suv elektrolizida katodda 4 mol gaz ajralsa, anodda necha mol gaz ajraladi?",
+    "o": [
+     "2",
+     "1",
+     "8",
+     "4"
+    ],
+    "a": 0,
+    "e": "2H₂O → 2H₂ + O₂."
+   },
+   {
+    "q": "Temir quvurni himoya qilish uchun qaysi metall protektor bo‘la oladi?",
+    "o": [
+     "Ag",
+     "Mg",
+     "Cu",
+     "Sn"
+    ],
+    "a": 1,
+    "e": "U temirdan faolroq, avval o‘zi yemiriladi."
+   },
+   {
+    "q": "CuCl₂ eritmasidan 0,2 mol elektron o‘tdi. Necha gramm Cu (64)?",
+    "o": [
+     "3,2",
+     "12,8",
+     "64",
+     "6,4"
+    ],
+    "a": 3,
+    "e": "0,1 mol."
+   },
+   {
+    "q": "10 A tok 965 s o‘tdi. Necha mol elektron?",
+    "o": [
+     "1",
+     "0,01",
+     "0,1",
+     "9,65"
+    ],
+    "a": 2,
+    "e": "9650/96 500."
+   },
+   {
+    "q": "Suyuqlantirilgan NaCl elektrolizida katodda nima ajraladi?",
+    "o": [
+     "O₂",
+     "Na",
+     "H₂",
+     "Cl₂"
+    ],
+    "a": 1,
+    "e": "Suv yo‘q, metall ajraladi."
+   },
+   {
+    "q": "Qaysi metall kislotadan vodorod siqib chiqarmaydi (HCl)?",
+    "o": [
+     "Zn",
+     "Fe",
+     "Mg",
+     "Cu"
+    ],
+    "a": 3,
+    "e": "Aktivlik qatorida H dan keyin."
+   }
+  ],
+  "8": [
+   {
+    "q": "K₄[Fe(CN)₆] da temirning oksidlanish darajasi?",
+    "o": [
+     "+2",
+     "+4",
+     "+3",
+     "+6"
+    ],
+    "a": 0,
+    "e": "4·(+1) + x + 6·(−1) = 0."
+   },
+   {
+    "q": "[Cu(NH₃)₄]SO₄ da koordinatsion son?",
+    "o": [
+     "5",
+     "2",
+     "4",
+     "6"
+    ],
+    "a": 2,
+    "e": "4 ta NH₃ ligand."
+   },
+   {
+    "q": "23,3 g BaSO₄ (M = 233) cho‘kmasi necha gramm Na₂SO₄ (M = 142) dan hosil bo‘ladi?",
+    "o": [
+     "28,4",
+     "14,2",
+     "7,1",
+     "23,3"
+    ],
+    "a": 1,
+    "e": "0,1 mol·142 = 14,2 g."
+   },
+   {
+    "q": "Qaysi gidroksid ortiqcha NaOH da eriydi?",
+    "o": [
+     "Fe(OH)₂",
+     "Mg(OH)₂",
+     "Zn(OH)₂",
+     "Ca(OH)₂"
+    ],
+    "a": 2,
+    "e": "Zn(OH)₂ amfoter."
+   },
+   {
+    "q": "[Cr(H₂O)₄Cl₂]Cl ning 1 moliga ortiqcha AgNO₃ qo‘shilganda tashqi sferadan necha mol AgCl cho‘kadi?",
+    "o": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "a": 0,
+    "e": "Tashqi sferada 1 ta Cl⁻ bor."
+   },
+   {
+    "q": "Fe²⁺ ni aniqlash uchun qaysi reaktiv ishlatiladi?",
+    "o": [
+     "AgNO₃",
+     "BaCl₂",
+     "KSCN",
+     "K₃[Fe(CN)₆]"
+    ],
+    "a": 3,
+    "e": "To‘q ko‘k cho‘kma hosil bo‘ladi."
+   },
+   {
+    "q": "Qaysi ion alangani sariq rangga bo‘yaydi?",
+    "o": [
+     "K⁺",
+     "Cu²⁺",
+     "Ca²⁺",
+     "Na⁺"
+    ],
+    "a": 3,
+    "e": "K⁺ — binafsha, Ca²⁺ — g‘isht-qizil."
+   },
+   {
+    "q": "[Zn(OH)₄]²⁻ da ruxning koordinatsion soni?",
+    "o": [
+     "6",
+     "4",
+     "3",
+     "2"
+    ],
+    "a": 1,
+    "e": "4 ta OH⁻."
+   },
+   {
+    "q": "CO₂ ohakli suvdan ortiqcha o‘tkazilsa, loyqa nega yo‘qoladi?",
+    "o": [
+     "Ca(HCO₃)₂ hosil bo‘ladi",
+     "Ca(OH)₂ cho‘kadi",
+     "CO₂ uchib ketadi",
+     "CaO hosil bo‘ladi"
+    ],
+    "a": 0,
+    "e": "Gidrokarbonat eruvchan."
+   },
+   {
+    "q": "K₃[Fe(CN)₆] ning 1 molida necha mol ion bor (eritmada)?",
+    "o": [
+     "9",
+     "10",
+     "4",
+     "2"
+    ],
+    "a": 2,
+    "e": "3K⁺ va 1 kompleks anion."
+   }
+  ],
+  "9": [
+   {
+    "q": "Buten-1 ga HCl birikkanda asosiy mahsulot?",
+    "o": [
+     "1,2-dixlorbutan",
+     "1-xlorbutan",
+     "2-xlorbuten-1",
+     "2-xlorbutan"
+    ],
+    "a": 3,
+    "e": "Ikkilamchi karbokation barqarorroq."
+   },
+   {
+    "q": "3 ta xiral markazi bor moddada ko‘pi bilan nechta stereoizomer bo‘ladi?",
+    "o": [
+     "6",
+     "8",
+     "9",
+     "3"
+    ],
+    "a": 1,
+    "e": "2³ = 8."
+   },
+   {
+    "q": "Qaysi modda S_N1 mexanizmi bo‘yicha eng oson reaksiyaga kirishadi?",
+    "o": [
+     "2-brom-2-metilpropan",
+     "1-brompropan",
+     "Brommetan",
+     "Brometan"
+    ],
+    "a": 0,
+    "e": "Uchlamchi karbokation hosil qiladi."
+   },
+   {
+    "q": "Nitrobenzol nitrolanganda asosiy mahsulot?",
+    "o": [
+     "p-dinitrobenzol",
+     "o-dinitrobenzol",
+     "m-dinitrobenzol",
+     "1,3,5-trinitrobenzol"
+    ],
+    "a": 2,
+    "e": "−NO₂ meta yo‘naltiruvchi."
+   },
+   {
+    "q": "Qaysi moddada xiral uglerod bor?",
+    "o": [
+     "(CH₃)₂CHOH",
+     "CH₂(OH)COOH",
+     "CH₃CH₂COOH",
+     "CH₃CH(OH)COOH"
+    ],
+    "a": 3,
+    "e": "Sut kislotada C-2 da H, OH, CH₃, COOH."
+   },
+   {
+    "q": "5,6 g alken 16 g Br₂ (M = 160) ni biriktirdi. Alkenning molyar massasi, g/mol?",
+    "o": [
+     "70",
+     "28",
+     "56",
+     "42"
+    ],
+    "a": 2,
+    "e": "5,6/0,1 = 56, ya’ni C₄H₈."
+   },
+   {
+    "q": "C₅H₁₂ ning nechta tuzilish izomeri bor?",
+    "o": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 1,
+    "e": "Pentan, izopentan, neopentan."
+   },
+   {
+    "q": "Atsetilenga suv birikkanda (Kucherov) nima hosil bo‘ladi?",
+    "o": [
+     "Sirka aldegidi",
+     "Aseton",
+     "Etanol",
+     "Sirka kislota"
+    ],
+    "a": 0,
+    "e": "Hg²⁺ tuzi katalizator."
+   },
+   {
+    "q": "Toluol molekulasida nechta vodorod atomi bor?",
+    "o": [
+     "7",
+     "8",
+     "10",
+     "6"
+    ],
+    "a": 1,
+    "e": "C₆H₅–CH₃."
+   },
+   {
+    "q": "Buten-2 ning sis va trans shakllari qanday izomeriya?",
+    "o": [
+     "Geometrik",
+     "Optik",
+     "Tuzilish",
+     "Holat"
+    ],
+    "a": 0,
+    "e": "Qo‘sh bog‘ atrofida aylanish yo‘q."
+   }
+  ],
+  "10": [
+   {
+    "q": "³¹P atomida nechta neytron bor (Z = 15)?",
+    "o": [
+     "15",
+     "31",
+     "16",
+     "46"
+    ],
+    "a": 2,
+    "e": "31 − 15 = 16."
+   },
+   {
+    "q": "3-davr VII bosh guruhcha elementining yuqori oksidi qaysi?",
+    "o": [
+     "SO₃",
+     "P₂O₅",
+     "Cl₂O",
+     "Cl₂O₇"
+    ],
+    "a": 3,
+    "e": "Xlor, darajasi +7."
+   },
+   {
+    "q": "Qaysi atomning radiusi eng katta?",
+    "o": [
+     "K",
+     "Li",
+     "Mg",
+     "Na"
+    ],
+    "a": 0,
+    "e": "Guruhda pastda, davrda chapda."
+   },
+   {
+    "q": "Qaysi qatorda elektromanfiylik ortadi?",
+    "o": [
+     "F, Cl, Br, I",
+     "F, O, N, C",
+     "O, S, Se, Te",
+     "C, N, O, F"
+    ],
+    "a": 3,
+    "e": "Davrda chapdan o‘ngga ortadi."
+   },
+   {
+    "q": "Tashqi pog‘onasi 3s²3p³ bo‘lgan element?",
+    "o": [
+     "Alyuminiy",
+     "Oltingugurt",
+     "Fosfor",
+     "Azot"
+    ],
+    "a": 2,
+    "e": "3-davr, V guruh."
+   },
+   {
+    "q": "Mis ⁶³Cu 70% va ⁶⁵Cu 30% dan iborat bo‘lsa, o‘rtacha massa?",
+    "o": [
+     "64,4",
+     "63,6",
+     "64",
+     "63,3"
+    ],
+    "a": 1,
+    "e": "63·0,7 + 65·0,3."
+   },
+   {
+    "q": "Al³⁺ ionida nechta elektron bor?",
+    "o": [
+     "16",
+     "13",
+     "10",
+     "3"
+    ],
+    "a": 2,
+    "e": "13 − 3 = 10."
+   },
+   {
+    "q": "Selenning quyi oksidlanish darajasi (VI guruh)?",
+    "o": [
+     "−1",
+     "−6",
+     "−3",
+     "−2"
+    ],
+    "a": 3,
+    "e": "6 − 8 = −2."
+   },
+   {
+    "q": "Qaysi element f-blokka kiradi?",
+    "o": [
+     "Simob",
+     "Uran",
+     "Bariy",
+     "Oltin"
+    ],
+    "a": 1,
+    "e": "U aktinoid."
+   },
+   {
+    "q": "RH₃ formulali uchuvchan birikma hosil qiluvchi element qaysi guruhda?",
+    "o": [
+     "V",
+     "III",
+     "IV",
+     "VI"
+    ],
+    "a": 0,
+    "e": "Masalan, NH₃, PH₃."
+   }
+  ],
+  "11": [
+   {
+    "q": "8 g CH₄ (n.sh.) hajmi, l?",
+    "o": [
+     "5,6",
+     "11,2",
+     "22,4",
+     "8"
+    ],
+    "a": 1,
+    "e": "0,5·22,4."
+   },
+   {
+    "q": "H₂ ga nisbatan zichligi 22 bo‘lgan gazning molyar massasi?",
+    "o": [
+     "11",
+     "22",
+     "88",
+     "44"
+    ],
+    "a": 3,
+    "e": "22·2."
+   },
+   {
+    "q": "9 g metall 8 g kislorod bilan birikdi. Metall ekvivalenti?",
+    "o": [
+     "18",
+     "27",
+     "9",
+     "8"
+    ],
+    "a": 2,
+    "e": "E(O) = 8, demak E = 9."
+   },
+   {
+    "q": "Al₂(SO₄)₃ (M = 342) ekvivalenti?",
+    "o": [
+     "57",
+     "171",
+     "342",
+     "114"
+    ],
+    "a": 0,
+    "e": "342/(2·3) = 57."
+   },
+   {
+    "q": "Azot 46,67%, kislorod 53,33% bo‘lgan oksid?",
+    "o": [
+     "NO₂",
+     "N₂O",
+     "N₂O₃",
+     "NO"
+    ],
+    "a": 3,
+    "e": "46,67/14 : 53,33/16 = 1 : 1."
+   },
+   {
+    "q": "6,02·10²² ta suv molekulasi necha gramm?",
+    "o": [
+     "3,6",
+     "0,18",
+     "1,8",
+     "18"
+    ],
+    "a": 2,
+    "e": "0,1 mol·18."
+   },
+   {
+    "q": "20 g CaCO₃ dan (unum 90%) necha litr CO₂ (n.sh.) olinadi?",
+    "o": [
+     "4,98",
+     "4,032",
+     "2,24",
+     "4,48"
+    ],
+    "a": 1,
+    "e": "0,2·22,4·0,9."
+   },
+   {
+    "q": "2 mol H₂ va 2 mol O₂ dan necha mol suv hosil bo‘ladi?",
+    "o": [
+     "2",
+     "3",
+     "1",
+     "4"
+    ],
+    "a": 0,
+    "e": "H₂ cheklaydi."
+   },
+   {
+    "q": "CO va CO₂ aralashmasining o‘rtacha M si 36. CO ning hajmiy ulushi, %?",
+    "o": [
+     "50",
+     "75",
+     "25",
+     "36"
+    ],
+    "a": 0,
+    "e": "28x + 44(1 − x) = 36."
+   },
+   {
+    "q": "Kristallogidrat CuSO₄·5H₂O (M = 250) da suv necha foiz?",
+    "o": [
+     "64",
+     "90",
+     "20",
+     "36"
+    ],
+    "a": 3,
+    "e": "90/250."
+   }
+  ],
+  "12": [
+   {
+    "q": "3Cu + 8HNO₃ → … tenglamasida nechta HNO₃ molekulasi oksidlovchi bo‘ladi?",
+    "o": [
+     "3",
+     "8",
+     "2",
+     "6"
+    ],
+    "a": 2,
+    "e": "6 tasi tuz hosil qiladi, 2 tasi NO ga aylanadi."
+   },
+   {
+    "q": "Qaysi metall sovuq suv bilan shiddatli reaksiyaga kirishadi?",
+    "o": [
+     "Fe",
+     "K",
+     "Cu",
+     "Zn"
+    ],
+    "a": 1,
+    "e": "Ishqoriy metall."
+   },
+   {
+    "q": "5,4 g Al (M = 27) ortiqcha NaOH eritmasida necha litr H₂ beradi?",
+    "o": [
+     "4,48",
+     "6,72",
+     "2,24",
+     "3,36"
+    ],
+    "a": 1,
+    "e": "0,2·1,5·22,4."
+   },
+   {
+    "q": "MnO₄⁻ → Mn²⁺ da nechta elektron olinadi?",
+    "o": [
+     "2",
+     "3",
+     "7",
+     "5"
+    ],
+    "a": 3,
+    "e": "+7 dan +2 ga."
+   },
+   {
+    "q": "Rux plastinka CuSO₄ eritmasiga tushirilsa, massasi qanday o‘zgaradi (Zn 65, Cu 64)?",
+    "o": [
+     "Kamayadi",
+     "Ikki marta ortadi",
+     "Ortadi",
+     "O‘zgarmaydi"
+    ],
+    "a": 0,
+    "e": "Har molda 1 g kamayadi."
+   },
+   {
+    "q": "Doimiy qattiqlikni nima yo‘qotadi?",
+    "o": [
+     "Qaynatish",
+     "HCl",
+     "Na₂CO₃",
+     "NaCl"
+    ],
+    "a": 2,
+    "e": "Ca²⁺ CaCO₃ bo‘lib cho‘kadi."
+   },
+   {
+    "q": "Qaysi modda faqat qaytaruvchi bo‘la oladi (S bo‘yicha)?",
+    "o": [
+     "H₂S",
+     "H₂SO₄",
+     "SO₂",
+     "S"
+    ],
+    "a": 0,
+    "e": "Oltingugurt eng quyi darajada, −2."
+   },
+   {
+    "q": "Olmos va grafit nima deb ataladi?",
+    "o": [
+     "Izotoplar",
+     "Gomologlar",
+     "Allotrop shakllar",
+     "Izomerlar"
+    ],
+    "a": 2,
+    "e": "Bitta elementning turli oddiy moddalari."
+   },
+   {
+    "q": "K₂Cr₂O₇ da xromning oksidlanish darajasi?",
+    "o": [
+     "+7",
+     "+12",
+     "+3",
+     "+6"
+    ],
+    "a": 3,
+    "e": "(14 − 2)/2 = 6."
+   },
+   {
+    "q": "Kontakt usulida SO₂ → SO₃ katalizatori?",
+    "o": [
+     "MnO₂",
+     "V₂O₅",
+     "Ni",
+     "Fe"
+    ],
+    "a": 1,
+    "e": "Sulfat kislota ishlab chiqarishda."
+   }
+  ],
+  "13": [
+   {
+    "q": "Qaysi modda kumush ko‘zgu reaksiyasini bermaydi?",
+    "o": [
+     "Sirka aldegidi",
+     "Saxaroza",
+     "Glukoza",
+     "Chumoli kislota"
+    ],
+    "a": 1,
+    "e": "Unda erkin aldegid guruhi yo‘q."
+   },
+   {
+    "q": "Qaysi modda kuchliroq asos?",
+    "o": [
+     "C₆H₅OH",
+     "NH₃",
+     "C₆H₅NH₂",
+     "CH₃NH₂"
+    ],
+    "a": 3,
+    "e": "Metil guruhi elektron beradi."
+   },
+   {
+    "q": "Propanol-2 oksidlansa nima hosil bo‘ladi?",
+    "o": [
+     "Propan kislota",
+     "Propen",
+     "Aseton",
+     "Propanal"
+    ],
+    "a": 2,
+    "e": "Ikkilamchi spirt — keton."
+   },
+   {
+    "q": "Polipropilen M = 84 000 bo‘lsa, polimerlanish darajasi (monomer M = 42)?",
+    "o": [
+     "2000",
+     "3000",
+     "1000",
+     "4200"
+    ],
+    "a": 0,
+    "e": "84 000/42."
+   },
+   {
+    "q": "4 ta aminokislotadan tetrapeptid hosil bo‘lganda necha molekula suv ajraladi?",
+    "o": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "a": 3,
+    "e": "n − 1."
+   },
+   {
+    "q": "Fenol etanoldan nimasi bilan farq qiladi?",
+    "o": [
+     "NaOH bilan reaksiyaga kirishadi",
+     "Na bilan reaksiyaga kirishadi",
+     "Tarkibida OH bor",
+     "Yonadi"
+    ],
+    "a": 0,
+    "e": "Fenol kuchsiz kislota."
+   },
+   {
+    "q": "0,1 mol glukoza kumush ko‘zgu reaksiyasida necha gramm Ag beradi (108)?",
+    "o": [
+     "10,8",
+     "21,6",
+     "5,4",
+     "43,2"
+    ],
+    "a": 1,
+    "e": "0,2 mol Ag."
+   },
+   {
+    "q": "Yog‘larning gidrolizida qaysi spirt hosil bo‘ladi?",
+    "o": [
+     "Etanol",
+     "Etilenglikol",
+     "Glitserin",
+     "Metanol"
+    ],
+    "a": 2,
+    "e": "Uch atomli spirt."
+   },
+   {
+    "q": "Qaysi kislota eng kuchli?",
+    "o": [
+     "C₂H₅COOH",
+     "CH₃COOH",
+     "CH₂ClCOOH",
+     "CCl₃COOH"
+    ],
+    "a": 3,
+    "e": "Uchta Cl elektronni kuchli tortadi."
+   },
+   {
+    "q": "Tarkibi C₂H₆O bo‘lgan izomerlar soni?",
+    "o": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "a": 1,
+    "e": "Etanol va dimetil efir."
+   }
+  ]
+ }
+}

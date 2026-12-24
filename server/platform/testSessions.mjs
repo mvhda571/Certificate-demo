@@ -1,11 +1,12 @@
 // Server test sessiyasi: savollar serverda tanlanadi va saqlanadi, brauzerga javob/izohsiz yuboriladi.
 // Baholash, ball, XP va vaqt (deadline) faqat serverda; izoh va to'g'ri javob test yakunlangach qaytadi.
 import { randomUUID } from 'node:crypto';
-import { konspektCourses } from '../../src/data/konspekt/index.js';
+import { isPro, konspektCourses } from '../../src/data/konspekt/index.js';
 import { buildQuestionSet } from '../../src/utils/quizGenerator.js';
 import { generateExam } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
 import { mockVariantQuestions, isVisible, mockFormat } from '../content/questionBank.mjs';
+import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
 import { ensureTable as ensureAttemptsTable, insertAttempt, isGatedCourse, PASS_PERCENT } from './attempts.mjs';
 import { awardXp, XP_PER_CORRECT } from './leaderboard.mjs';
 
@@ -49,10 +50,13 @@ const lang = (value) => (['uz', 'ru', 'en'].includes(value) ? value : 'uz');
 // Konspekt savollariga barqaror id: tekshiruv holati (needs_review) shu id bo'yicha.
 const authoredWithIds = (entry, list, prefix) => list.map((question, index) => ({ ...question, id: `${entry.key}:${prefix}:${index}` }));
 
-function konspektQuestions(body) {
+function konspektQuestions(body, access) {
   const entry = Object.values(konspektCourses).find((item) => item.key === body.key);
   if (!entry) throw new TestError(404, 'not_found');
-  const course = loadCourse(entry, lang(body.lang));
+  // Pro: oraliq va yakuniy test ham yopiq mavzulardan tuziladi, shuning uchun obunasiz faqat 1-mavzu testi ochiq.
+  if (isPro(entry) && !canOpenProTopic(access, body.part === 'topic' ? body.topicId : null)) throw new TestError(402, 'subscription_required');
+  const loaded = loadCourse(entry, lang(body.lang));
+  const course = isPro(entry) ? proCourseFor(access, loaded) : loaded;
   const visible = (list) => list.filter((question) => isVisible(question.id));
   if (body.part === 'topic') {
     const topic = course.topics.find((item) => String(item.id) === String(body.topicId));
@@ -166,8 +170,8 @@ export function gradeSession(questions, answers) {
   return { details, max, earned, correct: details.filter((item) => item.correct && item.max).length, total: details.filter((item) => item.max).length, percent: max ? Math.round((earned / max) * 100) : 0, ...weighted(questions, details) };
 }
 
-function pickQuestions(body) {
-  if (body.source === 'konspekt') return konspektQuestions(body);
+function pickQuestions(body, access) {
+  if (body.source === 'konspekt') return konspektQuestions(body, access);
   if (body.source === 'exam') return examQuestions(body);
   if (body.source === 'mock') return mockQuestions(body);
   throw new TestError(400, 'invalid_input');
@@ -175,7 +179,7 @@ function pickQuestions(body) {
 
 export async function startSession(sql, user, body) {
   await ensureTable(sql);
-  const picked = pickQuestions(body);
+  const picked = pickQuestions(body, accessState(user));
   if (!picked.questions.length) throw new TestError(404, 'not_found');
   const id = randomUUID();
   const [row] = await sql`

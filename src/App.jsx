@@ -54,14 +54,20 @@ const ChemistryGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'Chemis
 const BiologyLabListPage = lazyPage(() => import('./pages/BiologyLabListPage'), 'BiologyLabListPage')
 const BiologyLabPage = lazyPage(() => import('./pages/BiologyLabPage'), 'BiologyLabPage')
 
+const ProSubjectsPage = lazyPage(() => import('./pages/ProPage'), 'ProSubjectsPage')
+const ProSubjectPage = lazyPage(() => import('./pages/ProPage'), 'ProSubjectPage')
+const ProCoursePage = lazyPage(() => import('./pages/ProPage'), 'ProCoursePage')
+const ProPracticePage = lazyPage(() => import('./pages/ProPracticePage'), 'ProPracticePage')
+
 const SESSION_HINT = 'ca:had-session'
 
 function PageFallback() {
   return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">Yuklanmoqda...</div>
 }
 
-// Bepul sinov tugagan va obuna to'lanmagan o'quvchiga faqat profil, obuna va adminga yozish ochiq qoladi.
-const OPEN_WITHOUT_ACCESS = ['/profile', '/subscription', '/feedback', '/analytics']
+// Bepul sinov tugagan va obuna to'lanmagan o'quvchiga faqat profil, obuna, adminga yozish va Pro darsliklarning 1-mavzulari
+// (qolganini server yopadi) ochiq qoladi.
+const OPEN_WITHOUT_ACCESS = ['/pro', '/profile', '/subscription', '/feedback', '/analytics']
 
 function AccessGuard({ children }) {
   const location = useLocation()
@@ -190,6 +196,11 @@ function App() {
                   <Route path="/lab" element={<Navigate to="/subjects/kimyo/laboratoriya" replace />} />
                   <Route path="/subjects/:subjectId" element={<LessonPage />} />
                   <Route path="/subjects/:subjectId/mock" element={<MockTestPage />} />
+                  <Route path="/pro" element={<ProSubjectsPage />} />
+                  <Route path="/pro/:fan" element={<ProSubjectPage />} />
+                  <Route path="/pro/:fan/mashq" element={<ProPracticePage />} />
+                  <Route path="/pro/:fan/mashq/:topicId" element={<ProPracticePage />} />
+                  <Route path="/pro/:fan/:kind" element={<ProCoursePage />} />
                   <Route path="/flashcards" element={<FlashcardsPage />} />
                   <Route path="/tests" element={<MockTestPage />} />
                   <Route path="/tests/mock" element={<MockTestPage />} />

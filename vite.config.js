@@ -47,6 +47,7 @@ const apiRoutes = {
   '/api/fizlab/attempts': { handle: handleFizLabRequest, methods: ['GET', 'POST'] },
   '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/curriculum': { handle: handleContentRequest, methods: ['GET'] },
+  '/api/pro/practice': { handle: handleContentRequest, methods: ['GET', 'POST'] },
   '/api/tests/mock': { handle: handleContentRequest, methods: ['GET'] },
   '/api/tests/start': { handle: handleContentRequest, methods: ['POST'] },
   '/api/tests/submit': { handle: handleContentRequest, methods: ['POST'] },
@@ -183,7 +184,8 @@ export default defineConfig(({ mode }) => {
           runtimeCaching: [
             {
               // Bir marta ochilgan darslar offline ham ishlaydi; internet bor bo'lsa har doim serverdan (obuna tekshiriladi).
-              urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/api/content/'),
+              // Pro kurslar qurilmada saqlanmaydi: umumiy telefonda boshqa akkaunt offline holda yopiq mavzuni ocha olardi.
+              urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/api/content/') && !url.searchParams.get('key')?.startsWith('pro-'),
               handler: 'NetworkFirst',
               options: { cacheName: 'lesson-cache', expiration: { maxEntries: 60, maxAgeSeconds: 60 * 60 * 24 * 30 }, cacheableResponse: { statuses: [200] } },
             },

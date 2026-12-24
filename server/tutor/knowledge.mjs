@@ -89,7 +89,8 @@ async function collectMarkdown(directory) {
 }
 
 async function loadKnowledge() {
-  const files = await collectMarkdown(notesRoot);
+  // Pro darsliklar kiritilmaydi: AI Tutor sinovdagi o'quvchiga ham ochiq, yopiq mavzu matni javobga chiqib ketardi.
+  const files = (await collectMarkdown(notesRoot)).filter((file) => !path.relative(notesRoot, file).startsWith('pro-'));
   // Tarjimalar bilan 1600+ fayl bor: hammasini birdan ochish Netlify'da EMFILE (too many open files) beradi.
   const documents = [];
   for (let index = 0; index < files.length; index += 50) {

@@ -1,0 +1,3344 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "tarak + i → taragi so‘zida qaysi tovush hodisasi bor?",
+    "o": [
+     "urg‘u ko‘chishi",
+     "tovush ortishi",
+     "tovush almashishi",
+     "tovush tushishi"
+    ],
+    "a": 2,
+    "e": "tarak + i → taragi — tovush almashishi."
+   },
+   {
+    "q": "“Unli bilan tugaydi” — qaysi biriga mos?",
+    "o": [
+     "Logik urg‘u",
+     "Ochiq bo‘g‘in",
+     "Lablanmagan unlilar",
+     "Unlilar soni"
+    ],
+    "a": 1,
+    "e": "Ochiq bo‘g‘in — Unli bilan tugaydi."
+   },
+   {
+    "q": "“Unlilar soni” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "6 ta: a, i, o, u, e, o‘",
+     "Gapda muhim so‘zni ajratib aytish",
+     "i, e, a",
+     "m, n, ng, l, r (ovoz shovqindan ustun)"
+    ],
+    "a": 0,
+    "e": "Unlilar soni — 6 ta: a, i, o, u, e, o‘."
+   },
+   {
+    "q": "“Undosh bilan tugaydi” — qaysi biriga mos?",
+    "o": [
+     "Ochiq bo‘g‘in",
+     "Yopiq bo‘g‘in",
+     "Sonor undoshlar",
+     "Undoshlar soni"
+    ],
+    "a": 1,
+    "e": "Yopiq bo‘g‘in — Undosh bilan tugaydi."
+   },
+   {
+    "q": "“Ochiq bo‘g‘in” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Unli bilan tugaydi",
+     "Gapda muhim so‘zni ajratib aytish",
+     "6 ta: a, i, o, u, e, o‘",
+     "24 ta"
+    ],
+    "a": 0,
+    "e": "Ochiq bo‘g‘in — Unli bilan tugaydi."
+   },
+   {
+    "q": "“24 ta” — qaysi biriga mos?",
+    "o": [
+     "Undoshlar soni",
+     "Sonor undoshlar",
+     "Unlilar soni",
+     "Ochiq bo‘g‘in"
+    ],
+    "a": 0,
+    "e": "Undoshlar soni — 24 ta."
+   },
+   {
+    "q": "“Lablangan unlilar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Gapda muhim so‘zni ajratib aytish",
+     "24 ta",
+     "6 ta: a, i, o, u, e, o‘",
+     "u, o‘, o"
+    ],
+    "a": 3,
+    "e": "Lablangan unlilar — u, o‘, o."
+   },
+   {
+    "q": "“m, n, ng, l, r (ovoz shovqindan ustun)” — qaysi biriga mos?",
+    "o": [
+     "Logik urg‘u",
+     "Sonor undoshlar",
+     "Lablangan unlilar",
+     "Ochiq bo‘g‘in"
+    ],
+    "a": 1,
+    "e": "Sonor undoshlar — m, n, ng, l, r (ovoz shovqindan ustun)."
+   },
+   {
+    "q": "singil + im → singlim so‘zida qaysi tovush hodisasi bor?",
+    "o": [
+     "urg‘u ko‘chishi",
+     "tovush almashishi",
+     "tovush ortishi",
+     "tovush tushishi"
+    ],
+    "a": 3,
+    "e": "singil + im → singlim — tovush tushishi."
+   },
+   {
+    "q": "“i, e, a” — qaysi biriga mos?",
+    "o": [
+     "Logik urg‘u",
+     "Yopiq bo‘g‘in",
+     "Lablangan unlilar",
+     "Lablanmagan unlilar"
+    ],
+    "a": 3,
+    "e": "Lablanmagan unlilar — i, e, a."
+   },
+   {
+    "q": "“Sonor undoshlar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Gapda muhim so‘zni ajratib aytish",
+     "m, n, ng, l, r (ovoz shovqindan ustun)",
+     "24 ta",
+     "i, e, a"
+    ],
+    "a": 1,
+    "e": "Sonor undoshlar — m, n, ng, l, r (ovoz shovqindan ustun)."
+   },
+   {
+    "q": "“u, o‘, o” — qaysi biriga mos?",
+    "o": [
+     "Ochiq bo‘g‘in",
+     "Lablanmagan unlilar",
+     "Undoshlar soni",
+     "Lablangan unlilar"
+    ],
+    "a": 3,
+    "e": "Lablangan unlilar — u, o‘, o."
+   },
+   {
+    "q": "“Yopiq bo‘g‘in” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Undosh bilan tugaydi",
+     "6 ta: a, i, o, u, e, o‘",
+     "i, e, a",
+     "m, n, ng, l, r (ovoz shovqindan ustun)"
+    ],
+    "a": 0,
+    "e": "Yopiq bo‘g‘in — Undosh bilan tugaydi."
+   },
+   {
+    "q": "“Gapda muhim so‘zni ajratib aytish” — qaysi biriga mos?",
+    "o": [
+     "Undoshlar soni",
+     "Logik urg‘u",
+     "Lablanmagan unlilar",
+     "Sonor undoshlar"
+    ],
+    "a": 1,
+    "e": "Logik urg‘u — Gapda muhim so‘zni ajratib aytish."
+   },
+   {
+    "q": "“Lablanmagan unlilar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Undosh bilan tugaydi",
+     "6 ta: a, i, o, u, e, o‘",
+     "24 ta",
+     "i, e, a"
+    ],
+    "a": 3,
+    "e": "Lablanmagan unlilar — i, e, a."
+   }
+  ],
+  "2": [
+   {
+    "q": "“Tutuq belgisi undoshdan keyin” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Unlini cho‘ziqroq aytishni bildiradi: ma’no",
+     "Bo‘g‘inni ajratadi: san’at",
+     "Bosh harf bilan",
+     "Chiziqcha bilan: 5-sinf"
+    ],
+    "a": 1,
+    "e": "Tutuq belgisi undoshdan keyin — Bo‘g‘inni ajratadi: san’at."
+   },
+   {
+    "q": "“Chiziqcha bilan: 5-sinf” — qaysi biriga mos?",
+    "o": [
+     "Muassasa nomining birinchi so‘zi",
+     "Tutuq belgisi undoshdan keyin",
+     "Tutuq belgisi unlidan keyin",
+     "Arab raqamli tartib son"
+    ],
+    "a": 3,
+    "e": "Arab raqamli tartib son — Chiziqcha bilan: 5-sinf."
+   },
+   {
+    "q": "“ota-ona” qanday yoziladi?",
+    "o": [
+     "chiziqcha bilan yoziladi",
+     "ajratib yoziladi",
+     "qo‘shib yoziladi",
+     "qisqartirib yoziladi"
+    ],
+    "a": 0,
+    "e": "ota-ona — chiziqcha bilan yoziladi."
+   },
+   {
+    "q": "alohida so‘z sifatida yuklama?",
+    "o": [
+     "-chi",
+     "-mi",
+     "faqat",
+     "-ku"
+    ],
+    "a": 2,
+    "e": "faqat — alohida so‘z sifatida."
+   },
+   {
+    "q": "“Tutuq belgisi unlidan keyin” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bosh harf bilan",
+     "Chiziqcha bilan: 5-sinf",
+     "Unlini cho‘ziqroq aytishni bildiradi: ma’no",
+     "Chiziqchasiz: V sinf"
+    ],
+    "a": 2,
+    "e": "Tutuq belgisi unlidan keyin — Unlini cho‘ziqroq aytishni bildiradi: ma’no."
+   },
+   {
+    "q": "“Chiziqchasiz: V sinf” — qaysi biriga mos?",
+    "o": [
+     "Rim raqamli tartib son",
+     "Muassasa nomining birinchi so‘zi",
+     "Arab raqamli tartib son",
+     "Tutuq belgisi unlidan keyin"
+    ],
+    "a": 0,
+    "e": "Rim raqamli tartib son — Chiziqchasiz: V sinf."
+   },
+   {
+    "q": "-mi yuklamasi qanday yoziladi?",
+    "o": [
+     "alohida so‘z sifatida",
+     "qavs ichida",
+     "qo‘shib",
+     "chiziqcha bilan"
+    ],
+    "a": 2,
+    "e": "-mi — qo‘shib."
+   },
+   {
+    "q": "“Bo‘g‘inni ajratadi: san’at” — qaysi biriga mos?",
+    "o": [
+     "Tutuq belgisi undoshdan keyin",
+     "Muassasa nomining birinchi so‘zi",
+     "Rim raqamli tartib son",
+     "Tutuq belgisi unlidan keyin"
+    ],
+    "a": 0,
+    "e": "Tutuq belgisi undoshdan keyin — Bo‘g‘inni ajratadi: san’at."
+   },
+   {
+    "q": "“Rim raqamli tartib son” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Chiziqcha bilan: 5-sinf",
+     "Unlini cho‘ziqroq aytishni bildiradi: ma’no",
+     "Bo‘g‘inni ajratadi: san’at",
+     "Chiziqchasiz: V sinf"
+    ],
+    "a": 3,
+    "e": "Rim raqamli tartib son — Chiziqchasiz: V sinf."
+   },
+   {
+    "q": "“Unlini cho‘ziqroq aytishni bildiradi: ma’no” — qaysi biriga mos?",
+    "o": [
+     "Muassasa nomining birinchi so‘zi",
+     "Tutuq belgisi undoshdan keyin",
+     "Arab raqamli tartib son",
+     "Tutuq belgisi unlidan keyin"
+    ],
+    "a": 3,
+    "e": "Tutuq belgisi unlidan keyin — Unlini cho‘ziqroq aytishni bildiradi: ma’no."
+   },
+   {
+    "q": "“Muassasa nomining birinchi so‘zi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bo‘g‘inni ajratadi: san’at",
+     "Bosh harf bilan",
+     "Unlini cho‘ziqroq aytishni bildiradi: ma’no",
+     "Chiziqchasiz: V sinf"
+    ],
+    "a": 1,
+    "e": "Muassasa nomining birinchi so‘zi — Bosh harf bilan."
+   },
+   {
+    "q": "“Bosh harf bilan” — qaysi biriga mos?",
+    "o": [
+     "Muassasa nomining birinchi so‘zi",
+     "Tutuq belgisi unlidan keyin",
+     "Tutuq belgisi undoshdan keyin",
+     "Arab raqamli tartib son"
+    ],
+    "a": 0,
+    "e": "Muassasa nomining birinchi so‘zi — Bosh harf bilan."
+   },
+   {
+    "q": "“kungaboqar” qanday yoziladi?",
+    "o": [
+     "chiziqcha bilan yoziladi",
+     "ajratib yoziladi",
+     "qisqartirib yoziladi",
+     "qo‘shib yoziladi"
+    ],
+    "a": 3,
+    "e": "kungaboqar — qo‘shib yoziladi."
+   },
+   {
+    "q": "qo‘shib yuklama?",
+    "o": [
+     "faqat",
+     "-mi",
+     "-chi",
+     "-ku"
+    ],
+    "a": 1,
+    "e": "-mi — qo‘shib."
+   },
+   {
+    "q": "“har kim” qanday yoziladi?",
+    "o": [
+     "ajratib yoziladi",
+     "qo‘shib yoziladi",
+     "qisqartirib yoziladi",
+     "chiziqcha bilan yoziladi"
+    ],
+    "a": 0,
+    "e": "har kim — ajratib yoziladi."
+   }
+  ],
+  "3": [
+   {
+    "q": "“Paronim” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ma’nosi zid so‘zlar: issiq, sovuq",
+     "Ma’lum hududdagina ishlatiladigan so‘z",
+     "Shakli bir, ma’nosi bog‘lanmagan so‘zlar",
+     "Talaffuzi yaqin so‘zlar: abzal, afzal"
+    ],
+    "a": 3,
+    "e": "Paronim — Talaffuzi yaqin so‘zlar: abzal, afzal."
+   },
+   {
+    "q": "“Yangi paydo bo‘lgan so‘z” — qaysi biriga mos?",
+    "o": [
+     "Neologizm",
+     "Ko‘p ma’noli so‘z",
+     "Sinekdoxa",
+     "Metonimiya"
+    ],
+    "a": 0,
+    "e": "Neologizm — Yangi paydo bo‘lgan so‘z."
+   },
+   {
+    "q": "“Ko‘p ma’noli so‘z” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qism va butun asosida ko‘chish: beshta tirnoq (farzand)",
+     "O‘xshashlik asosida ko‘chish",
+     "Yangi paydo bo‘lgan so‘z",
+     "Ma’nolari o‘zaro bog‘langan so‘z"
+    ],
+    "a": 3,
+    "e": "Ko‘p ma’noli so‘z — Ma’nolari o‘zaro bog‘langan so‘z."
+   },
+   {
+    "q": "“Qism va butun asosida ko‘chish: beshta tirnoq (farzand)” — qaysi biriga mos?",
+    "o": [
+     "Sinekdoxa",
+     "Metonimiya",
+     "Paronim",
+     "Antonim"
+    ],
+    "a": 0,
+    "e": "Sinekdoxa — Qism va butun asosida ko‘chish: beshta tirnoq (farzand)."
+   },
+   {
+    "q": "“Tarixiy so‘z” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Yangi paydo bo‘lgan so‘z",
+     "Tushunchasi bor, nomi eskirgan: lashkar",
+     "Tushunchasining o‘zi yo‘qolgan: omoch",
+     "Shakli bir, ma’nosi bog‘lanmagan so‘zlar"
+    ],
+    "a": 2,
+    "e": "Tarixiy so‘z — Tushunchasining o‘zi yo‘qolgan: omoch."
+   },
+   {
+    "q": "“Ma’lum hududdagina ishlatiladigan so‘z” — qaysi biriga mos?",
+    "o": [
+     "Sheva so‘zi",
+     "Paronim",
+     "Atama",
+     "Omonim"
+    ],
+    "a": 0,
+    "e": "Sheva so‘zi — Ma’lum hududdagina ishlatiladigan so‘z."
+   },
+   {
+    "q": "“Neologizm” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Yangi paydo bo‘lgan so‘z",
+     "Talaffuzi yaqin so‘zlar: abzal, afzal",
+     "Tushunchasining o‘zi yo‘qolgan: omoch",
+     "Tushunchasi bor, nomi eskirgan: lashkar"
+    ],
+    "a": 0,
+    "e": "Neologizm — Yangi paydo bo‘lgan so‘z."
+   },
+   {
+    "q": "“Tushunchasining o‘zi yo‘qolgan: omoch” — qaysi biriga mos?",
+    "o": [
+     "Atama",
+     "Tarixiy so‘z",
+     "Metonimiya",
+     "Arxaizm"
+    ],
+    "a": 1,
+    "e": "Tarixiy so‘z — Tushunchasining o‘zi yo‘qolgan: omoch."
+   },
+   {
+    "q": "“Arxaizm” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tushunchasi bor, nomi eskirgan: lashkar",
+     "Ma’nolari o‘zaro bog‘langan so‘z",
+     "Tushunchasining o‘zi yo‘qolgan: omoch",
+     "Bog‘liqlik asosida ko‘chish: Navoiyni o‘qidim"
+    ],
+    "a": 0,
+    "e": "Arxaizm — Tushunchasi bor, nomi eskirgan: lashkar."
+   },
+   {
+    "q": "“Talaffuzi yaqin so‘zlar: abzal, afzal” — qaysi biriga mos?",
+    "o": [
+     "Antonim",
+     "Neologizm",
+     "Paronim",
+     "Ko‘p ma’noli so‘z"
+    ],
+    "a": 2,
+    "e": "Paronim — Talaffuzi yaqin so‘zlar: abzal, afzal."
+   },
+   {
+    "q": "“Sinonim” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ma’nosi yaqin so‘zlar: yuz, chehra",
+     "Tushunchasi bor, nomi eskirgan: lashkar",
+     "Yangi paydo bo‘lgan so‘z",
+     "Ma’nosi zid so‘zlar: issiq, sovuq"
+    ],
+    "a": 0,
+    "e": "Sinonim — Ma’nosi yaqin so‘zlar: yuz, chehra."
+   },
+   {
+    "q": "“O‘xshashlik asosida ko‘chish” — qaysi biriga mos?",
+    "o": [
+     "Tarixiy so‘z",
+     "Arxaizm",
+     "Metafora",
+     "Neologizm"
+    ],
+    "a": 2,
+    "e": "Metafora — O‘xshashlik asosida ko‘chish."
+   },
+   {
+    "q": "“Antonim” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ma’nosi yaqin so‘zlar: yuz, chehra",
+     "Yangi paydo bo‘lgan so‘z",
+     "Ma’nosi zid so‘zlar: issiq, sovuq",
+     "Fan yoki soha tushunchasini bildiruvchi bir ma’noli so‘z"
+    ],
+    "a": 2,
+    "e": "Antonim — Ma’nosi zid so‘zlar: issiq, sovuq."
+   },
+   {
+    "q": "“Ma’nolari o‘zaro bog‘langan so‘z” — qaysi biriga mos?",
+    "o": [
+     "Ko‘p ma’noli so‘z",
+     "Omonim",
+     "Atama",
+     "Neologizm"
+    ],
+    "a": 0,
+    "e": "Ko‘p ma’noli so‘z — Ma’nolari o‘zaro bog‘langan so‘z."
+   },
+   {
+    "q": "“Sinekdoxa” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bog‘liqlik asosida ko‘chish: Navoiyni o‘qidim",
+     "Tushunchasining o‘zi yo‘qolgan: omoch",
+     "Ma’lum hududdagina ishlatiladigan so‘z",
+     "Qism va butun asosida ko‘chish: beshta tirnoq (farzand)"
+    ],
+    "a": 3,
+    "e": "Sinekdoxa — Qism va butun asosida ko‘chish: beshta tirnoq (farzand)."
+   }
+  ],
+  "4": [
+   {
+    "q": "“Tili bir qarich” iborasining ma’nosi?",
+    "o": [
+     "ko‘p va betgachopar gapiradi",
+     "umidi puchga chiqdi",
+     "xafa bo‘ldi",
+     "juda xursand"
+    ],
+    "a": 0,
+    "e": "Tili bir qarich — ko‘p va betgachopar gapiradi."
+   },
+   {
+    "q": "“juda tez” ma’nosidagi ibora?",
+    "o": [
+     "Ko‘ngli tog‘dek ko‘tarildi",
+     "Ko‘z ochib yumguncha",
+     "Qo‘l uchida",
+     "Tili bir qarich"
+    ],
+    "a": 1,
+    "e": "Ko‘z ochib yumguncha — juda tez."
+   },
+   {
+    "q": "“Ko‘ngli tog‘dek ko‘tarildi” iborasining ma’nosi?",
+    "o": [
+     "juda tez",
+     "juda xursand",
+     "ruhlandi",
+     "beparvo, chala"
+    ],
+    "a": 2,
+    "e": "Ko‘ngli tog‘dek ko‘tarildi — ruhlandi."
+   },
+   {
+    "q": "“ko‘p va betgachopar gapiradi” ma’nosidagi ibora?",
+    "o": [
+     "Ko‘z ochib yumguncha",
+     "Ilonning yog‘ini yalagan",
+     "Tili bir qarich",
+     "Og‘zi qulog‘ida"
+    ],
+    "a": 2,
+    "e": "Tili bir qarich — ko‘p va betgachopar gapiradi."
+   },
+   {
+    "q": "“Yer yorilmadi, yerga kirmadi” iborasining ma’nosi?",
+    "o": [
+     "juda xursand",
+     "qattiq uyaldi",
+     "saxiy",
+     "juda ayyor"
+    ],
+    "a": 1,
+    "e": "Yer yorilmadi, yerga kirmadi — qattiq uyaldi."
+   },
+   {
+    "q": "“juda ayyor” ma’nosidagi ibora?",
+    "o": [
+     "Qo‘li ochiq",
+     "Dili siyoh bo‘ldi",
+     "Yer yorilmadi, yerga kirmadi",
+     "Ilonning yog‘ini yalagan"
+    ],
+    "a": 3,
+    "e": "Ilonning yog‘ini yalagan — juda ayyor."
+   },
+   {
+    "q": "“Qo‘l uchida” iborasining ma’nosi?",
+    "o": [
+     "juda tez",
+     "xafa bo‘ldi",
+     "beparvo, chala",
+     "qattiq uyaldi"
+    ],
+    "a": 2,
+    "e": "Qo‘l uchida — beparvo, chala."
+   },
+   {
+    "q": "“qattiq uyaldi” ma’nosidagi ibora?",
+    "o": [
+     "Ilonning yog‘ini yalagan",
+     "Qo‘l uchida",
+     "Qo‘li ochiq",
+     "Yer yorilmadi, yerga kirmadi"
+    ],
+    "a": 3,
+    "e": "Yer yorilmadi, yerga kirmadi — qattiq uyaldi."
+   },
+   {
+    "q": "“Qo‘li ochiq” iborasining ma’nosi?",
+    "o": [
+     "beparvo, chala",
+     "juda tez",
+     "ruhlandi",
+     "saxiy"
+    ],
+    "a": 3,
+    "e": "Qo‘li ochiq — saxiy."
+   },
+   {
+    "q": "“saxiy” ma’nosidagi ibora?",
+    "o": [
+     "Qo‘li ochiq",
+     "Dili siyoh bo‘ldi",
+     "Og‘zi qulog‘ida",
+     "Tili bir qarich"
+    ],
+    "a": 0,
+    "e": "Qo‘li ochiq — saxiy."
+   },
+   {
+    "q": "“Dili siyoh bo‘ldi” iborasining ma’nosi?",
+    "o": [
+     "juda tez",
+     "juda xursand",
+     "ko‘p va betgachopar gapiradi",
+     "xafa bo‘ldi"
+    ],
+    "a": 3,
+    "e": "Dili siyoh bo‘ldi — xafa bo‘ldi."
+   },
+   {
+    "q": "“xafa bo‘ldi” ma’nosidagi ibora?",
+    "o": [
+     "Dili siyoh bo‘ldi",
+     "Ilonning yog‘ini yalagan",
+     "Tarvuzi qo‘ltig‘idan tushdi",
+     "Og‘zi qulog‘ida"
+    ],
+    "a": 0,
+    "e": "Dili siyoh bo‘ldi — xafa bo‘ldi."
+   },
+   {
+    "q": "“Tarvuzi qo‘ltig‘idan tushdi” iborasining ma’nosi?",
+    "o": [
+     "xafa bo‘ldi",
+     "juda tez",
+     "ko‘p va betgachopar gapiradi",
+     "umidi puchga chiqdi"
+    ],
+    "a": 3,
+    "e": "Tarvuzi qo‘ltig‘idan tushdi — umidi puchga chiqdi."
+   },
+   {
+    "q": "“juda xursand” ma’nosidagi ibora?",
+    "o": [
+     "Yer yorilmadi, yerga kirmadi",
+     "Og‘zi qulog‘ida",
+     "Ko‘ngli tog‘dek ko‘tarildi",
+     "Ilonning yog‘ini yalagan"
+    ],
+    "a": 1,
+    "e": "Og‘zi qulog‘ida — juda xursand."
+   },
+   {
+    "q": "“Og‘zi qulog‘ida” iborasining ma’nosi?",
+    "o": [
+     "ruhlandi",
+     "xafa bo‘ldi",
+     "juda xursand",
+     "umidi puchga chiqdi"
+    ],
+    "a": 2,
+    "e": "Og‘zi qulog‘ida — juda xursand."
+   }
+  ],
+  "5": [
+   {
+    "q": "“Sodda yasama so‘z” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "oqqush",
+     "gulchi",
+     "qop-qop",
+     "ota-ona"
+    ],
+    "a": 1,
+    "e": "Sodda yasama so‘z — gulchi."
+   },
+   {
+    "q": "“Boshqa turkumga ko‘chish: yaxshi (sifat) — yaxshilar (ot)” — qaysi biriga mos?",
+    "o": [
+     "Affiksatsiya",
+     "Sintaktik shakl yasovchi",
+     "Konversiya",
+     "Kompozitsiya"
+    ],
+    "a": 2,
+    "e": "Konversiya — Boshqa turkumga ko‘chish: yaxshi (sifat) — yaxshilar (ot)."
+   },
+   {
+    "q": "“Lug‘aviy shakl yasovchi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "So‘zlarni bog‘laydi: kelishik, egalik, shaxs-son",
+     "Qo‘shimcha qo‘shib yasash: gulzor",
+     "Yangi so‘z hosil qiladi: ishchi",
+     "Ma’noga qo‘shimcha bezak beradi: kitobcha"
+    ],
+    "a": 3,
+    "e": "Lug‘aviy shakl yasovchi — Ma’noga qo‘shimcha bezak beradi: kitobcha."
+   },
+   {
+    "q": "“ota-ona” — qaysi biriga mos?",
+    "o": [
+     "Takror so‘z",
+     "Sodda yasama so‘z",
+     "Juft so‘z",
+     "Qo‘shma so‘z"
+    ],
+    "a": 2,
+    "e": "Juft so‘z — ota-ona."
+   },
+   {
+    "q": "“Kompozitsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Boshqa turkumga ko‘chish: yaxshi (sifat) — yaxshilar (ot)",
+     "Yangi so‘z hosil qiladi: ishchi",
+     "So‘z qo‘shib yasash: ko‘zoynak",
+     "Ma’noga qo‘shimcha bezak beradi: kitobcha"
+    ],
+    "a": 2,
+    "e": "Kompozitsiya — So‘z qo‘shib yasash: ko‘zoynak."
+   },
+   {
+    "q": "“qop-qop” — qaysi biriga mos?",
+    "o": [
+     "Qo‘shma so‘z",
+     "Takror so‘z",
+     "Sodda yasama so‘z",
+     "Juft so‘z"
+    ],
+    "a": 1,
+    "e": "Takror so‘z — qop-qop."
+   },
+   {
+    "q": "“Qo‘shma so‘z” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "oqqush",
+     "gulchi",
+     "ota-ona",
+     "qop-qop"
+    ],
+    "a": 0,
+    "e": "Qo‘shma so‘z — oqqush."
+   },
+   {
+    "q": "“So‘zlarni bog‘laydi: kelishik, egalik, shaxs-son” — qaysi biriga mos?",
+    "o": [
+     "So‘z yasovchi qo‘shimcha",
+     "Konversiya",
+     "Lug‘aviy shakl yasovchi",
+     "Sintaktik shakl yasovchi"
+    ],
+    "a": 3,
+    "e": "Sintaktik shakl yasovchi — So‘zlarni bog‘laydi: kelishik, egalik, shaxs-son."
+   },
+   {
+    "q": "“O‘zak” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "So‘zning ma’no anglatuvchi bo‘linmas qismi",
+     "Boshqa turkumga ko‘chish: yaxshi (sifat) — yaxshilar (ot)",
+     "So‘z qo‘shib yasash: ko‘zoynak",
+     "Qo‘shimcha qo‘shib yasash: gulzor"
+    ],
+    "a": 0,
+    "e": "O‘zak — So‘zning ma’no anglatuvchi bo‘linmas qismi."
+   },
+   {
+    "q": "“Qo‘shimcha qo‘shib yasash: gulzor” — qaysi biriga mos?",
+    "o": [
+     "Affiksatsiya",
+     "So‘z yasovchi qo‘shimcha",
+     "Sintaktik shakl yasovchi",
+     "Lug‘aviy shakl yasovchi"
+    ],
+    "a": 0,
+    "e": "Affiksatsiya — Qo‘shimcha qo‘shib yasash: gulzor."
+   },
+   {
+    "q": "“Takror so‘z” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "oqqush",
+     "gulchi",
+     "ota-ona",
+     "qop-qop"
+    ],
+    "a": 3,
+    "e": "Takror so‘z — qop-qop."
+   },
+   {
+    "q": "“gulchi” — qaysi biriga mos?",
+    "o": [
+     "Sodda yasama so‘z",
+     "Qo‘shma so‘z",
+     "Juft so‘z",
+     "Takror so‘z"
+    ],
+    "a": 0,
+    "e": "Sodda yasama so‘z — gulchi."
+   },
+   {
+    "q": "“Sintaktik shakl yasovchi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Yangi so‘z hosil qiladi: ishchi",
+     "So‘zlarni bog‘laydi: kelishik, egalik, shaxs-son",
+     "So‘zning ma’no anglatuvchi bo‘linmas qismi",
+     "Qo‘shimcha qo‘shib yasash: gulzor"
+    ],
+    "a": 1,
+    "e": "Sintaktik shakl yasovchi — So‘zlarni bog‘laydi: kelishik, egalik, shaxs-son."
+   },
+   {
+    "q": "“oqqush” — qaysi biriga mos?",
+    "o": [
+     "Takror so‘z",
+     "Juft so‘z",
+     "Qo‘shma so‘z",
+     "Sodda yasama so‘z"
+    ],
+    "a": 2,
+    "e": "Qo‘shma so‘z — oqqush."
+   },
+   {
+    "q": "“Konversiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "So‘zlarni bog‘laydi: kelishik, egalik, shaxs-son",
+     "Yangi so‘z hosil qiladi: ishchi",
+     "Boshqa turkumga ko‘chish: yaxshi (sifat) — yaxshilar (ot)",
+     "Qo‘shimcha qo‘shib yasash: gulzor"
+    ],
+    "a": 2,
+    "e": "Konversiya — Boshqa turkumga ko‘chish: yaxshi (sifat) — yaxshilar (ot)."
+   }
+  ],
+  "6": [
+   {
+    "q": "kattaroq qaysi daraja?",
+    "o": [
+     "ozaytirma",
+     "orttirma",
+     "qiyosiy",
+     "oddiy"
+    ],
+    "a": 2,
+    "e": "kattaroq — qiyosiy."
+   },
+   {
+    "q": "tartib son songa misol?",
+    "o": [
+     "beshtacha",
+     "beshinchi",
+     "beshtadan",
+     "beshov"
+    ],
+    "a": 1,
+    "e": "beshinchi — tartib son."
+   },
+   {
+    "q": "beshdan bir qanday son?",
+    "o": [
+     "tartib son",
+     "jamlovchi son",
+     "kasr son",
+     "chama son"
+    ],
+    "a": 2,
+    "e": "beshdan bir — kasr son."
+   },
+   {
+    "q": "tushum kelishigi qo‘shimchasi?",
+    "o": [
+     "-dan",
+     "-ning",
+     "-da",
+     "-ni"
+    ],
+    "a": 3,
+    "e": "-ni — tushum."
+   },
+   {
+    "q": "eng katta qaysi daraja?",
+    "o": [
+     "ozaytirma",
+     "qiyosiy",
+     "orttirma",
+     "oddiy"
+    ],
+    "a": 2,
+    "e": "eng katta — orttirma."
+   },
+   {
+    "q": "jamlovchi son songa misol?",
+    "o": [
+     "beshov",
+     "beshdan bir",
+     "beshinchi",
+     "beshta"
+    ],
+    "a": 0,
+    "e": "beshov — jamlovchi son."
+   },
+   {
+    "q": "beshta qanday son?",
+    "o": [
+     "taqsim son",
+     "dona son",
+     "tartib son",
+     "jamlovchi son"
+    ],
+    "a": 1,
+    "e": "beshta — dona son."
+   },
+   {
+    "q": "taqsim son songa misol?",
+    "o": [
+     "beshov",
+     "beshta",
+     "beshtadan",
+     "beshdan bir"
+    ],
+    "a": 2,
+    "e": "beshtadan — taqsim son."
+   },
+   {
+    "q": "beshov qanday son?",
+    "o": [
+     "chama son",
+     "jamlovchi son",
+     "dona son",
+     "tartib son"
+    ],
+    "a": 1,
+    "e": "beshov — jamlovchi son."
+   },
+   {
+    "q": "ozaytirma darajadagi sifat?",
+    "o": [
+     "katta",
+     "oqish",
+     "eng katta",
+     "kattaroq"
+    ],
+    "a": 1,
+    "e": "oqish — ozaytirma."
+   },
+   {
+    "q": "katta qaysi daraja?",
+    "o": [
+     "qiyosiy",
+     "oddiy",
+     "ozaytirma",
+     "orttirma"
+    ],
+    "a": 1,
+    "e": "katta — oddiy."
+   },
+   {
+    "q": "qiyosiy darajadagi sifat?",
+    "o": [
+     "eng katta",
+     "oqish",
+     "katta",
+     "kattaroq"
+    ],
+    "a": 3,
+    "e": "kattaroq — qiyosiy."
+   },
+   {
+    "q": "beshtacha qanday son?",
+    "o": [
+     "jamlovchi son",
+     "chama son",
+     "taqsim son",
+     "dona son"
+    ],
+    "a": 1,
+    "e": "beshtacha — chama son."
+   },
+   {
+    "q": "chiqish kelishigi qo‘shimchasi?",
+    "o": [
+     "-ni",
+     "-ga",
+     "-ning",
+     "-dan"
+    ],
+    "a": 3,
+    "e": "-dan — chiqish."
+   },
+   {
+    "q": "-ning qo‘shimchasi qaysi kelishik?",
+    "o": [
+     "tushum",
+     "o‘rin-payt",
+     "jo‘nalish",
+     "qaratqich"
+    ],
+    "a": 3,
+    "e": "-ning — qaratqich."
+   }
+  ],
+  "7": [
+   {
+    "q": "hamma qaysi olmosh?",
+    "o": [
+     "bo‘lishsizlik",
+     "ko‘rsatish",
+     "belgilash",
+     "so‘roq"
+    ],
+    "a": 2,
+    "e": "hamma — belgilash."
+   },
+   {
+    "q": "gumon olmoshi?",
+    "o": [
+     "allakim",
+     "hamma",
+     "kim",
+     "hech kim"
+    ],
+    "a": 0,
+    "e": "allakim — gumon."
+   },
+   {
+    "q": "atayin qanday ravish?",
+    "o": [
+     "o‘rin",
+     "maqsad",
+     "miqdor-daraja",
+     "holat"
+    ],
+    "a": 1,
+    "e": "atayin — maqsad."
+   },
+   {
+    "q": "bo‘lishsizlik olmoshi?",
+    "o": [
+     "hech kim",
+     "kim",
+     "o‘z",
+     "shu"
+    ],
+    "a": 0,
+    "e": "hech kim — bo‘lishsizlik."
+   },
+   {
+    "q": "hech kim qaysi olmosh?",
+    "o": [
+     "gumon",
+     "ko‘rsatish",
+     "bo‘lishsizlik",
+     "so‘roq"
+    ],
+    "a": 2,
+    "e": "hech kim — bo‘lishsizlik."
+   },
+   {
+    "q": "o‘zlik olmoshi?",
+    "o": [
+     "allakim",
+     "men",
+     "hech kim",
+     "o‘z"
+    ],
+    "a": 3,
+    "e": "o‘z — o‘zlik."
+   },
+   {
+    "q": "men qaysi olmosh?",
+    "o": [
+     "bo‘lishsizlik",
+     "so‘roq",
+     "belgilash",
+     "kishilik"
+    ],
+    "a": 3,
+    "e": "men — kishilik."
+   },
+   {
+    "q": "payt ravishi?",
+    "o": [
+     "kecha",
+     "ko‘p",
+     "uzoqda",
+     "atayin"
+    ],
+    "a": 0,
+    "e": "kecha — payt."
+   },
+   {
+    "q": "tez qanday ravish?",
+    "o": [
+     "miqdor-daraja",
+     "payt",
+     "holat",
+     "o‘rin"
+    ],
+    "a": 2,
+    "e": "tez — holat."
+   },
+   {
+    "q": "maqsad ravishi?",
+    "o": [
+     "atayin",
+     "tez",
+     "ko‘p",
+     "uzoqda"
+    ],
+    "a": 0,
+    "e": "atayin — maqsad."
+   },
+   {
+    "q": "o‘z qaysi olmosh?",
+    "o": [
+     "so‘roq",
+     "o‘zlik",
+     "kishilik",
+     "gumon"
+    ],
+    "a": 1,
+    "e": "o‘z — o‘zlik."
+   },
+   {
+    "q": "belgilash olmoshi?",
+    "o": [
+     "kim",
+     "hamma",
+     "shu",
+     "hech kim"
+    ],
+    "a": 1,
+    "e": "hamma — belgilash."
+   },
+   {
+    "q": "shu qaysi olmosh?",
+    "o": [
+     "gumon",
+     "belgilash",
+     "ko‘rsatish",
+     "bo‘lishsizlik"
+    ],
+    "a": 2,
+    "e": "shu — ko‘rsatish."
+   },
+   {
+    "q": "o‘rin ravishi?",
+    "o": [
+     "atayin",
+     "tez",
+     "ko‘p",
+     "uzoqda"
+    ],
+    "a": 3,
+    "e": "uzoqda — o‘rin."
+   },
+   {
+    "q": "ko‘p qanday ravish?",
+    "o": [
+     "miqdor-daraja",
+     "maqsad",
+     "o‘rin",
+     "holat"
+    ],
+    "a": 0,
+    "e": "ko‘p — miqdor-daraja."
+   }
+  ],
+  "8": [
+   {
+    "q": "yuvdi qaysi nisbat?",
+    "o": [
+     "aniq",
+     "birgalik",
+     "majhul",
+     "o‘zlik"
+    ],
+    "a": 0,
+    "e": "yuvdi — aniq."
+   },
+   {
+    "q": "ijro (xabar) maylidagi fe’l?",
+    "o": [
+     "borsa",
+     "boring",
+     "boraman",
+     "bormoqchi"
+    ],
+    "a": 2,
+    "e": "boraman — ijro (xabar)."
+   },
+   {
+    "q": "o‘qigan (kitob) qaysi shakl?",
+    "o": [
+     "buyruq mayli",
+     "ravishdosh",
+     "harakat nomi",
+     "sifatdosh"
+    ],
+    "a": 3,
+    "e": "o‘qigan (kitob) — sifatdosh."
+   },
+   {
+    "q": "shart maylidagi fe’l?",
+    "o": [
+     "borsa",
+     "boring",
+     "bormoqchi",
+     "boraman"
+    ],
+    "a": 0,
+    "e": "borsa — shart."
+   },
+   {
+    "q": "yuvindi qaysi nisbat?",
+    "o": [
+     "orttirma",
+     "aniq",
+     "birgalik",
+     "o‘zlik"
+    ],
+    "a": 3,
+    "e": "yuvindi — o‘zlik."
+   },
+   {
+    "q": "birgalik nisbatdagi fe’l?",
+    "o": [
+     "yuvdirdi",
+     "yuvindi",
+     "yuvildi",
+     "yuvishdi"
+    ],
+    "a": 3,
+    "e": "yuvishdi — birgalik."
+   },
+   {
+    "q": "o‘qib qaysi shakl?",
+    "o": [
+     "ravishdosh",
+     "harakat nomi",
+     "sifatdosh",
+     "buyruq mayli"
+    ],
+    "a": 0,
+    "e": "o‘qib — ravishdosh."
+   },
+   {
+    "q": "aniq nisbatdagi fe’l?",
+    "o": [
+     "yuvdi",
+     "yuvishdi",
+     "yuvildi",
+     "yuvdirdi"
+    ],
+    "a": 0,
+    "e": "yuvdi — aniq."
+   },
+   {
+    "q": "boraman qaysi mayl?",
+    "o": [
+     "ijro (xabar)",
+     "buyruq-istak",
+     "shart",
+     "maqsad"
+    ],
+    "a": 0,
+    "e": "boraman — ijro (xabar)."
+   },
+   {
+    "q": "maqsad maylidagi fe’l?",
+    "o": [
+     "boring",
+     "borsa",
+     "bormoqchi",
+     "boraman"
+    ],
+    "a": 2,
+    "e": "bormoqchi — maqsad."
+   },
+   {
+    "q": "o‘qish qaysi shakl?",
+    "o": [
+     "sifatdosh",
+     "buyruq mayli",
+     "ravishdosh",
+     "harakat nomi"
+    ],
+    "a": 3,
+    "e": "o‘qish — harakat nomi."
+   },
+   {
+    "q": "buyruq-istak maylidagi fe’l?",
+    "o": [
+     "boring",
+     "bormoqchi",
+     "borsa",
+     "boraman"
+    ],
+    "a": 0,
+    "e": "boring — buyruq-istak."
+   },
+   {
+    "q": "yuvdirdi qaysi nisbat?",
+    "o": [
+     "birgalik",
+     "aniq",
+     "orttirma",
+     "majhul"
+    ],
+    "a": 2,
+    "e": "yuvdirdi — orttirma."
+   },
+   {
+    "q": "o‘zlik nisbatdagi fe’l?",
+    "o": [
+     "yuvdirdi",
+     "yuvindi",
+     "yuvishdi",
+     "yuvildi"
+    ],
+    "a": 1,
+    "e": "yuvindi — o‘zlik."
+   },
+   {
+    "q": "yuvildi qaysi nisbat?",
+    "o": [
+     "orttirma",
+     "aniq",
+     "majhul",
+     "birgalik"
+    ],
+    "a": 2,
+    "e": "yuvildi — majhul."
+   }
+  ],
+  "9": [
+   {
+    "q": "yoki qaysi turkum?",
+    "o": [
+     "taqlid so‘z",
+     "ko‘makchi",
+     "ayiruv bog‘lovchisi",
+     "so‘roq-taajjub yuklamasi"
+    ],
+    "a": 2,
+    "e": "yoki — ayiruv bog‘lovchisi."
+   },
+   {
+    "q": "so‘roq-taajjub yuklamasi ga misol?",
+    "o": [
+     "ammo",
+     "nahotki",
+     "uchun",
+     "taq-tuq"
+    ],
+    "a": 1,
+    "e": "nahotki — so‘roq-taajjub yuklamasi."
+   },
+   {
+    "q": "taq-tuq qaysi turkum?",
+    "o": [
+     "ergashtiruvchi bog‘lovchi (sabab)",
+     "taqlid so‘z",
+     "zidlov bog‘lovchisi",
+     "so‘roq-taajjub yuklamasi"
+    ],
+    "a": 1,
+    "e": "taq-tuq — taqlid so‘z."
+   },
+   {
+    "q": "modal so‘z ga misol?",
+    "o": [
+     "taq-tuq",
+     "albatta",
+     "nahotki",
+     "ammo"
+    ],
+    "a": 1,
+    "e": "albatta — modal so‘z."
+   },
+   {
+    "q": "va qaysi turkum?",
+    "o": [
+     "ko‘makchi",
+     "biriktiruv bog‘lovchisi",
+     "modal so‘z",
+     "ayiruv bog‘lovchisi"
+    ],
+    "a": 1,
+    "e": "va — biriktiruv bog‘lovchisi."
+   },
+   {
+    "q": "undov so‘z ga misol?",
+    "o": [
+     "ofarin",
+     "ammo",
+     "uchun",
+     "faqat"
+    ],
+    "a": 0,
+    "e": "ofarin — undov so‘z."
+   },
+   {
+    "q": "chunki qaysi turkum?",
+    "o": [
+     "zidlov bog‘lovchisi",
+     "ergashtiruvchi bog‘lovchi (sabab)",
+     "taqlid so‘z",
+     "biriktiruv bog‘lovchisi"
+    ],
+    "a": 1,
+    "e": "chunki — ergashtiruvchi bog‘lovchi (sabab)."
+   },
+   {
+    "q": "ergashtiruvchi bog‘lovchi (sabab) ga misol?",
+    "o": [
+     "chunki",
+     "nahotki",
+     "albatta",
+     "taq-tuq"
+    ],
+    "a": 0,
+    "e": "chunki — ergashtiruvchi bog‘lovchi (sabab)."
+   },
+   {
+    "q": "faqat qaysi turkum?",
+    "o": [
+     "so‘roq-taajjub yuklamasi",
+     "taqlid so‘z",
+     "undov so‘z",
+     "ayiruv-chegaralov yuklamasi"
+    ],
+    "a": 3,
+    "e": "faqat — ayiruv-chegaralov yuklamasi."
+   },
+   {
+    "q": "zidlov bog‘lovchisi ga misol?",
+    "o": [
+     "ammo",
+     "taq-tuq",
+     "nahotki",
+     "uchun"
+    ],
+    "a": 0,
+    "e": "ammo — zidlov bog‘lovchisi."
+   },
+   {
+    "q": "nahotki qaysi turkum?",
+    "o": [
+     "ayiruv bog‘lovchisi",
+     "so‘roq-taajjub yuklamasi",
+     "zidlov bog‘lovchisi",
+     "ko‘makchi"
+    ],
+    "a": 1,
+    "e": "nahotki — so‘roq-taajjub yuklamasi."
+   },
+   {
+    "q": "taqlid so‘z ga misol?",
+    "o": [
+     "albatta",
+     "yoki",
+     "taq-tuq",
+     "uchun"
+    ],
+    "a": 2,
+    "e": "taq-tuq — taqlid so‘z."
+   },
+   {
+    "q": "ofarin qaysi turkum?",
+    "o": [
+     "undov so‘z",
+     "zidlov bog‘lovchisi",
+     "ko‘makchi",
+     "biriktiruv bog‘lovchisi"
+    ],
+    "a": 0,
+    "e": "ofarin — undov so‘z."
+   },
+   {
+    "q": "biriktiruv bog‘lovchisi ga misol?",
+    "o": [
+     "va",
+     "nahotki",
+     "chunki",
+     "uchun"
+    ],
+    "a": 0,
+    "e": "va — biriktiruv bog‘lovchisi."
+   },
+   {
+    "q": "albatta qaysi turkum?",
+    "o": [
+     "ergashtiruvchi bog‘lovchi (sabab)",
+     "ayiruv-chegaralov yuklamasi",
+     "undov so‘z",
+     "modal so‘z"
+    ],
+    "a": 3,
+    "e": "albatta — modal so‘z."
+   }
+  ],
+  "10": [
+   {
+    "q": "“Aniqlovchi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Nutq qaratilgan shaxs",
+     "Qanday? kimning? otni aniqlaydi",
+     "Kim? nima? bosh kelishikda",
+     "Jo‘nalish, o‘rin-payt, chiqish kelishigi yoki ko‘makchi bilan"
+    ],
+    "a": 1,
+    "e": "Aniqlovchi — Qanday? kimning? otni aniqlaydi."
+   },
+   {
+    "q": "“Qanday? kimning? otni aniqlaydi” — qaysi biriga mos?",
+    "o": [
+     "Kesim",
+     "Kirish so‘z",
+     "Aniqlovchi",
+     "Vositasiz to‘ldiruvchi"
+    ],
+    "a": 2,
+    "e": "Aniqlovchi — Qanday? kimning? otni aniqlaydi."
+   },
+   {
+    "q": "“Kesim” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Kim? nima? bosh kelishikda",
+     "Tushum kelishigida",
+     "Gapiruvchining munosabati: ehtimol",
+     "Gapning markazi, hukm bildiradi"
+    ],
+    "a": 3,
+    "e": "Kesim — Gapning markazi, hukm bildiradi."
+   },
+   {
+    "q": "“Gapning markazi, hukm bildiradi” — qaysi biriga mos?",
+    "o": [
+     "Vositasiz to‘ldiruvchi",
+     "Vositali to‘ldiruvchi",
+     "Kesim",
+     "Hol"
+    ],
+    "a": 2,
+    "e": "Kesim — Gapning markazi, hukm bildiradi."
+   },
+   {
+    "q": "“Kirish so‘z” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Kim? nima? bosh kelishikda",
+     "Qachon? qayerda? qanday qilib?",
+     "Tushum kelishigida",
+     "Gapiruvchining munosabati: ehtimol"
+    ],
+    "a": 3,
+    "e": "Kirish so‘z — Gapiruvchining munosabati: ehtimol."
+   },
+   {
+    "q": "“Jo‘nalish, o‘rin-payt, chiqish kelishigi yoki ko‘makchi bilan” — qaysi biriga mos?",
+    "o": [
+     "Hol",
+     "Vositali to‘ldiruvchi",
+     "Aniqlovchi",
+     "Undalma"
+    ],
+    "a": 1,
+    "e": "Vositali to‘ldiruvchi — Jo‘nalish, o‘rin-payt, chiqish kelishigi yoki ko‘makchi bilan."
+   },
+   {
+    "q": "chiroyli gul — qanday bog‘lanish?",
+    "o": [
+     "boshqaruv",
+     "bitishuv",
+     "tenglanish",
+     "moslashuv"
+    ],
+    "a": 1,
+    "e": "chiroyli gul — bitishuv."
+   },
+   {
+    "q": "“Qachon? qayerda? qanday qilib?” — qaysi biriga mos?",
+    "o": [
+     "Aniqlovchi",
+     "Hol",
+     "Ega",
+     "Kirish so‘z"
+    ],
+    "a": 1,
+    "e": "Hol — Qachon? qayerda? qanday qilib?."
+   },
+   {
+    "q": "“Vositali to‘ldiruvchi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Gapning markazi, hukm bildiradi",
+     "Jo‘nalish, o‘rin-payt, chiqish kelishigi yoki ko‘makchi bilan",
+     "Tushum kelishigida",
+     "Kim? nima? bosh kelishikda"
+    ],
+    "a": 1,
+    "e": "Vositali to‘ldiruvchi — Jo‘nalish, o‘rin-payt, chiqish kelishigi yoki ko‘makchi bilan."
+   },
+   {
+    "q": "“Gapiruvchining munosabati: ehtimol” — qaysi biriga mos?",
+    "o": [
+     "Aniqlovchi",
+     "Kirish so‘z",
+     "Vositasiz to‘ldiruvchi",
+     "Vositali to‘ldiruvchi"
+    ],
+    "a": 1,
+    "e": "Kirish so‘z — Gapiruvchining munosabati: ehtimol."
+   },
+   {
+    "q": "“Ega” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tushum kelishigida",
+     "Kim? nima? bosh kelishikda",
+     "Gapning markazi, hukm bildiradi",
+     "Qachon? qayerda? qanday qilib?"
+    ],
+    "a": 1,
+    "e": "Ega — Kim? nima? bosh kelishikda."
+   },
+   {
+    "q": "“Tushum kelishigida” — qaysi biriga mos?",
+    "o": [
+     "Aniqlovchi",
+     "Vositasiz to‘ldiruvchi",
+     "Undalma",
+     "Ega"
+    ],
+    "a": 1,
+    "e": "Vositasiz to‘ldiruvchi — Tushum kelishigida."
+   },
+   {
+    "q": "“Hol” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qanday? kimning? otni aniqlaydi",
+     "Qachon? qayerda? qanday qilib?",
+     "Jo‘nalish, o‘rin-payt, chiqish kelishigi yoki ko‘makchi bilan",
+     "Kim? nima? bosh kelishikda"
+    ],
+    "a": 1,
+    "e": "Hol — Qachon? qayerda? qanday qilib?."
+   },
+   {
+    "q": "“Kim? nima? bosh kelishikda” — qaysi biriga mos?",
+    "o": [
+     "Ega",
+     "Kesim",
+     "Vositali to‘ldiruvchi",
+     "Hol"
+    ],
+    "a": 0,
+    "e": "Ega — Kim? nima? bosh kelishikda."
+   },
+   {
+    "q": "“Vositasiz to‘ldiruvchi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qachon? qayerda? qanday qilib?",
+     "Gapiruvchining munosabati: ehtimol",
+     "Nutq qaratilgan shaxs",
+     "Tushum kelishigida"
+    ],
+    "a": 3,
+    "e": "Vositasiz to‘ldiruvchi — Tushum kelishigida."
+   }
+  ],
+  "11": [
+   {
+    "q": "“Shaxsi topilgan gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Egasi kesimdagi shaxs-sondan bilinadi: Keldim.",
+     "Javob talab qilmaydigan, ichida javobi bor so‘roq",
+     "Faqat ohang bilan",
+     "Xabar bildiradi"
+    ],
+    "a": 0,
+    "e": "Shaxsi topilgan gap — Egasi kesimdagi shaxs-sondan bilinadi: Keldim."
+   },
+   {
+    "q": "“va, ammo, yoki kabi teng bog‘lovchilar bilan” — qaysi biriga mos?",
+    "o": [
+     "Darak gap",
+     "Ergashgan qo‘shma gap",
+     "Bog‘langan qo‘shma gap",
+     "Ko‘chirma gap"
+    ],
+    "a": 2,
+    "e": "Bog‘langan qo‘shma gap — va, ammo, yoki kabi teng bog‘lovchilar bilan."
+   },
+   {
+    "q": "“Ergashgan qo‘shma gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "chunki, agar, -ki kabi vositalar bilan",
+     "Predmet yoki hodisani nomlaydi: Bahor.",
+     "va, ammo, yoki kabi teng bog‘lovchilar bilan",
+     "Xabar bildiradi"
+    ],
+    "a": 0,
+    "e": "Ergashgan qo‘shma gap — chunki, agar, -ki kabi vositalar bilan."
+   },
+   {
+    "q": "“Egasi kesimdagi shaxs-sondan bilinadi: Keldim.” — qaysi biriga mos?",
+    "o": [
+     "Ritorik so‘roq gap",
+     "Ko‘chirma gap",
+     "Shaxsi topilgan gap",
+     "Darak gap"
+    ],
+    "a": 2,
+    "e": "Shaxsi topilgan gap — Egasi kesimdagi shaxs-sondan bilinadi: Keldim."
+   },
+   {
+    "q": "“Ritorik so‘roq gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "va, ammo, yoki kabi teng bog‘lovchilar bilan",
+     "Xabar bildiradi",
+     "Javob talab qilmaydigan, ichida javobi bor so‘roq",
+     "Egasi kesimdagi shaxs-sondan bilinadi: Keldim."
+    ],
+    "a": 2,
+    "e": "Ritorik so‘roq gap — Javob talab qilmaydigan, ichida javobi bor so‘roq."
+   },
+   {
+    "q": "“Predmet yoki hodisani nomlaydi: Bahor.” — qaysi biriga mos?",
+    "o": [
+     "Ergashgan qo‘shma gap",
+     "Buyruq gap",
+     "Ko‘chirma gap",
+     "Atov gap"
+    ],
+    "a": 3,
+    "e": "Atov gap — Predmet yoki hodisani nomlaydi: Bahor."
+   },
+   {
+    "q": "“Bog‘langan qo‘shma gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Xabar bildiradi",
+     "va, ammo, yoki kabi teng bog‘lovchilar bilan",
+     "Javob talab qilmaydigan, ichida javobi bor so‘roq",
+     "Undash, iltimos bildiradi"
+    ],
+    "a": 1,
+    "e": "Bog‘langan qo‘shma gap — va, ammo, yoki kabi teng bog‘lovchilar bilan."
+   },
+   {
+    "q": "“chunki, agar, -ki kabi vositalar bilan” — qaysi biriga mos?",
+    "o": [
+     "Ergashgan qo‘shma gap",
+     "Ritorik so‘roq gap",
+     "Atov gap",
+     "Ko‘chirma gap"
+    ],
+    "a": 0,
+    "e": "Ergashgan qo‘shma gap — chunki, agar, -ki kabi vositalar bilan."
+   },
+   {
+    "q": "“Bog‘lovchisiz qo‘shma gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "O‘zganing o‘zgarishsiz keltirilgan gapi",
+     "Javob talab qilmaydigan, ichida javobi bor so‘roq",
+     "Faqat ohang bilan",
+     "Undash, iltimos bildiradi"
+    ],
+    "a": 2,
+    "e": "Bog‘lovchisiz qo‘shma gap — Faqat ohang bilan."
+   },
+   {
+    "q": "“O‘zganing o‘zgarishsiz keltirilgan gapi” — qaysi biriga mos?",
+    "o": [
+     "Buyruq gap",
+     "Ergashgan qo‘shma gap",
+     "Ko‘chirma gap",
+     "Shaxsi topilgan gap"
+    ],
+    "a": 2,
+    "e": "Ko‘chirma gap — O‘zganing o‘zgarishsiz keltirilgan gapi."
+   },
+   {
+    "q": "“Buyruq gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "O‘zganing o‘zgarishsiz keltirilgan gapi",
+     "Undash, iltimos bildiradi",
+     "chunki, agar, -ki kabi vositalar bilan",
+     "Faqat ohang bilan"
+    ],
+    "a": 1,
+    "e": "Buyruq gap — Undash, iltimos bildiradi."
+   },
+   {
+    "q": "“Javob talab qilmaydigan, ichida javobi bor so‘roq” — qaysi biriga mos?",
+    "o": [
+     "Bog‘lovchisiz qo‘shma gap",
+     "Shaxsi topilgan gap",
+     "Darak gap",
+     "Ritorik so‘roq gap"
+    ],
+    "a": 3,
+    "e": "Ritorik so‘roq gap — Javob talab qilmaydigan, ichida javobi bor so‘roq."
+   },
+   {
+    "q": "“Darak gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "chunki, agar, -ki kabi vositalar bilan",
+     "Xabar bildiradi",
+     "Javob talab qiladi",
+     "Egasi kesimdagi shaxs-sondan bilinadi: Keldim."
+    ],
+    "a": 1,
+    "e": "Darak gap — Xabar bildiradi."
+   },
+   {
+    "q": "“Faqat ohang bilan” — qaysi biriga mos?",
+    "o": [
+     "Bog‘langan qo‘shma gap",
+     "Bog‘lovchisiz qo‘shma gap",
+     "Shaxsi topilgan gap",
+     "Atov gap"
+    ],
+    "a": 1,
+    "e": "Bog‘lovchisiz qo‘shma gap — Faqat ohang bilan."
+   },
+   {
+    "q": "“Ko‘chirma gap” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Undash, iltimos bildiradi",
+     "O‘zganing o‘zgarishsiz keltirilgan gapi",
+     "Javob talab qilmaydigan, ichida javobi bor so‘roq",
+     "Predmet yoki hodisani nomlaydi: Bahor."
+    ],
+    "a": 1,
+    "e": "Ko‘chirma gap — O‘zganing o‘zgarishsiz keltirilgan gapi."
+   }
+  ],
+  "12": [
+   {
+    "q": "Qaysi belgi qo‘yiladi: umumlashtiruvchi so‘z uyushiq bo‘laklardan oldin kelsa?",
+    "o": [
+     "vergul",
+     "ikki nuqta",
+     "tire",
+     "ikki tomondan vergul"
+    ],
+    "a": 1,
+    "e": "umumlashtiruvchi so‘z uyushiq bo‘laklardan oldin kelsa — ikki nuqta."
+   },
+   {
+    "q": "ikki nuqta qachon qo‘yiladi?",
+    "o": [
+     "ko‘chirma gapda muallif gapi oldin kelsa",
+     "qo‘shimcha izoh berilsa",
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan oldin kelsa",
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa"
+    ],
+    "a": 2,
+    "e": "umumlashtiruvchi so‘z uyushiq bo‘laklardan oldin kelsa — ikki nuqta."
+   },
+   {
+    "q": "Qaysi belgi qo‘yiladi: kirish so‘z gap o‘rtasida kelsa?",
+    "o": [
+     "nuqtali vergul",
+     "ko‘p nuqta",
+     "ikki tomondan vergul",
+     "ikki nuqta va qo‘shtirnoq"
+    ],
+    "a": 2,
+    "e": "kirish so‘z gap o‘rtasida kelsa — ikki tomondan vergul."
+   },
+   {
+    "q": "ikki tomondan vergul qachon qo‘yiladi?",
+    "o": [
+     "ko‘chirma gapda muallif gapi oldin kelsa",
+     "undalma gap boshida his-hayajonsiz kelsa",
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa",
+     "kirish so‘z gap o‘rtasida kelsa"
+    ],
+    "a": 3,
+    "e": "kirish so‘z gap o‘rtasida kelsa — ikki tomondan vergul."
+   },
+   {
+    "q": "Qaysi belgi qo‘yiladi: murakkab sanoq qismlari orasida?",
+    "o": [
+     "ikki nuqta va qo‘shtirnoq",
+     "nuqtali vergul",
+     "vergul",
+     "tire"
+    ],
+    "a": 1,
+    "e": "murakkab sanoq qismlari orasida — nuqtali vergul."
+   },
+   {
+    "q": "vergul qachon qo‘yiladi?",
+    "o": [
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa",
+     "undalma gap boshida his-hayajonsiz kelsa",
+     "qo‘shimcha izoh berilsa",
+     "fikr tugallanmay qolsa"
+    ],
+    "a": 1,
+    "e": "undalma gap boshida his-hayajonsiz kelsa — vergul."
+   },
+   {
+    "q": "Qaysi belgi qo‘yiladi: undalma gap boshida his-hayajonsiz kelsa?",
+    "o": [
+     "ikki nuqta va qo‘shtirnoq",
+     "vergul",
+     "ko‘p nuqta",
+     "ikki tomondan vergul"
+    ],
+    "a": 1,
+    "e": "undalma gap boshida his-hayajonsiz kelsa — vergul."
+   },
+   {
+    "q": "ikki nuqta va qo‘shtirnoq qachon qo‘yiladi?",
+    "o": [
+     "ko‘chirma gapda muallif gapi oldin kelsa",
+     "qo‘shimcha izoh berilsa",
+     "fikr tugallanmay qolsa",
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa"
+    ],
+    "a": 0,
+    "e": "ko‘chirma gapda muallif gapi oldin kelsa — ikki nuqta va qo‘shtirnoq."
+   },
+   {
+    "q": "Qaysi belgi qo‘yiladi: umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa?",
+    "o": [
+     "nuqtali vergul",
+     "ko‘p nuqta",
+     "tire",
+     "ikki nuqta va qo‘shtirnoq"
+    ],
+    "a": 2,
+    "e": "umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa — tire."
+   },
+   {
+    "q": "qavs qachon qo‘yiladi?",
+    "o": [
+     "ko‘chirma gapda muallif gapi oldin kelsa",
+     "qo‘shimcha izoh berilsa",
+     "kirish so‘z gap o‘rtasida kelsa",
+     "fikr tugallanmay qolsa"
+    ],
+    "a": 1,
+    "e": "qo‘shimcha izoh berilsa — qavs."
+   },
+   {
+    "q": "Qaysi belgi qo‘yiladi: qo‘shimcha izoh berilsa?",
+    "o": [
+     "nuqtali vergul",
+     "qavs",
+     "ikki nuqta va qo‘shtirnoq",
+     "ikki nuqta"
+    ],
+    "a": 1,
+    "e": "qo‘shimcha izoh berilsa — qavs."
+   },
+   {
+    "q": "ko‘p nuqta qachon qo‘yiladi?",
+    "o": [
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan oldin kelsa",
+     "fikr tugallanmay qolsa",
+     "ko‘chirma gapda muallif gapi oldin kelsa",
+     "murakkab sanoq qismlari orasida"
+    ],
+    "a": 1,
+    "e": "fikr tugallanmay qolsa — ko‘p nuqta."
+   },
+   {
+    "q": "Qaysi belgi qo‘yiladi: fikr tugallanmay qolsa?",
+    "o": [
+     "ko‘p nuqta",
+     "vergul",
+     "tire",
+     "ikki tomondan vergul"
+    ],
+    "a": 0,
+    "e": "fikr tugallanmay qolsa — ko‘p nuqta."
+   },
+   {
+    "q": "tire qachon qo‘yiladi?",
+    "o": [
+     "ko‘chirma gapda muallif gapi oldin kelsa",
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa",
+     "umumlashtiruvchi so‘z uyushiq bo‘laklardan oldin kelsa",
+     "qo‘shimcha izoh berilsa"
+    ],
+    "a": 1,
+    "e": "umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa — tire."
+   },
+   {
+    "q": "Qaysi belgi qo‘yiladi: ko‘chirma gapda muallif gapi oldin kelsa?",
+    "o": [
+     "nuqtali vergul",
+     "ikki nuqta",
+     "vergul",
+     "ikki nuqta va qo‘shtirnoq"
+    ],
+    "a": 3,
+    "e": "ko‘chirma gapda muallif gapi oldin kelsa — ikki nuqta va qo‘shtirnoq."
+   }
+  ],
+  "13": [
+   {
+    "q": "“Taqriz” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Asarga baho beruvchi matn",
+     "Gazeta, chiqish, ta’sirchan xabar",
+     "Atamalar, aniqlik, dalil",
+     "Ariza, qonun, qolip iboralar"
+    ],
+    "a": 0,
+    "e": "Taqriz — Asarga baho beruvchi matn."
+   },
+   {
+    "q": "“Gazeta, chiqish, ta’sirchan xabar” — qaysi biriga mos?",
+    "o": [
+     "Dalil",
+     "Publitsistik uslub",
+     "So‘zlashuv uslubi",
+     "Taqriz"
+    ],
+    "a": 1,
+    "e": "Publitsistik uslub — Gazeta, chiqish, ta’sirchan xabar."
+   },
+   {
+    "q": "“Dalil” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Fikrni isbotlovchi misol yoki fakt",
+     "Gazeta, chiqish, ta’sirchan xabar",
+     "Erkin, qisqa, kundalik muloqot",
+     "Obrazlilik, ko‘chma ma’no"
+    ],
+    "a": 0,
+    "e": "Dalil — Fikrni isbotlovchi misol yoki fakt."
+   },
+   {
+    "q": "“Asoslanishi kerak bo‘lgan asosiy fikr” — qaysi biriga mos?",
+    "o": [
+     "Tezis",
+     "Rasmiy uslub",
+     "Annotatsiya",
+     "So‘zlashuv uslubi"
+    ],
+    "a": 0,
+    "e": "Tezis — Asoslanishi kerak bo‘lgan asosiy fikr."
+   },
+   {
+    "q": "“Annotatsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Obrazlilik, ko‘chma ma’no",
+     "Asar mazmunining juda qisqa bayoni",
+     "Asarga baho beruvchi matn",
+     "Asoslanishi kerak bo‘lgan asosiy fikr"
+    ],
+    "a": 1,
+    "e": "Annotatsiya — Asar mazmunining juda qisqa bayoni."
+   },
+   {
+    "q": "“Ariza, qonun, qolip iboralar” — qaysi biriga mos?",
+    "o": [
+     "Tezis",
+     "Rasmiy uslub",
+     "Dalil",
+     "Ilmiy uslub"
+    ],
+    "a": 1,
+    "e": "Rasmiy uslub — Ariza, qonun, qolip iboralar."
+   },
+   {
+    "q": "“Rasmiy uslub” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Atamalar, aniqlik, dalil",
+     "Ariza, qonun, qolip iboralar",
+     "Obrazlilik, ko‘chma ma’no",
+     "Fikrni isbotlovchi misol yoki fakt"
+    ],
+    "a": 1,
+    "e": "Rasmiy uslub — Ariza, qonun, qolip iboralar."
+   },
+   {
+    "q": "“Asar mazmunining juda qisqa bayoni” — qaysi biriga mos?",
+    "o": [
+     "Tezis",
+     "Dalil",
+     "Annotatsiya",
+     "Badiiy uslub"
+    ],
+    "a": 2,
+    "e": "Annotatsiya — Asar mazmunining juda qisqa bayoni."
+   },
+   {
+    "q": "“Publitsistik uslub” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ariza, qonun, qolip iboralar",
+     "Asoslanishi kerak bo‘lgan asosiy fikr",
+     "Fikrni isbotlovchi misol yoki fakt",
+     "Gazeta, chiqish, ta’sirchan xabar"
+    ],
+    "a": 3,
+    "e": "Publitsistik uslub — Gazeta, chiqish, ta’sirchan xabar."
+   },
+   {
+    "q": "“Asarga baho beruvchi matn” — qaysi biriga mos?",
+    "o": [
+     "Tezis",
+     "Rasmiy uslub",
+     "Dalil",
+     "Taqriz"
+    ],
+    "a": 3,
+    "e": "Taqriz — Asarga baho beruvchi matn."
+   },
+   {
+    "q": "“Tezis” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Asoslanishi kerak bo‘lgan asosiy fikr",
+     "Fikrni isbotlovchi misol yoki fakt",
+     "Gazeta, chiqish, ta’sirchan xabar",
+     "Erkin, qisqa, kundalik muloqot"
+    ],
+    "a": 0,
+    "e": "Tezis — Asoslanishi kerak bo‘lgan asosiy fikr."
+   },
+   {
+    "q": "“Atamalar, aniqlik, dalil” — qaysi biriga mos?",
+    "o": [
+     "Publitsistik uslub",
+     "Ilmiy uslub",
+     "Dalil",
+     "Tezis"
+    ],
+    "a": 1,
+    "e": "Ilmiy uslub — Atamalar, aniqlik, dalil."
+   },
+   {
+    "q": "“Ilmiy uslub” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Asarga baho beruvchi matn",
+     "Obrazlilik, ko‘chma ma’no",
+     "Ariza, qonun, qolip iboralar",
+     "Atamalar, aniqlik, dalil"
+    ],
+    "a": 3,
+    "e": "Ilmiy uslub — Atamalar, aniqlik, dalil."
+   },
+   {
+    "q": "“Obrazlilik, ko‘chma ma’no” — qaysi biriga mos?",
+    "o": [
+     "So‘zlashuv uslubi",
+     "Badiiy uslub",
+     "Publitsistik uslub",
+     "Ilmiy uslub"
+    ],
+    "a": 1,
+    "e": "Badiiy uslub — Obrazlilik, ko‘chma ma’no."
+   },
+   {
+    "q": "“So‘zlashuv uslubi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Gazeta, chiqish, ta’sirchan xabar",
+     "Erkin, qisqa, kundalik muloqot",
+     "Asoslanishi kerak bo‘lgan asosiy fikr",
+     "Asar mazmunining juda qisqa bayoni"
+    ],
+    "a": 1,
+    "e": "So‘zlashuv uslubi — Erkin, qisqa, kundalik muloqot."
+   }
+  ],
+  "14": [
+   {
+    "q": "“Monolog” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir qahramonning uzoq nutqi",
+     "Sahna uchun, dialog asosida",
+     "Voqeani hikoya qiladi: roman, qissa",
+     "Ziddiyat natijasi"
+    ],
+    "a": 0,
+    "e": "Monolog — Bir qahramonning uzoq nutqi."
+   },
+   {
+    "q": "“Obrazga asos bo‘lgan real shaxs” — qaysi biriga mos?",
+    "o": [
+     "Prototip",
+     "Ekspozitsiya",
+     "Remarka",
+     "Yechim"
+    ],
+    "a": 0,
+    "e": "Prototip — Obrazga asos bo‘lgan real shaxs."
+   },
+   {
+    "q": "“Yechim” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ziddiyat natijasi",
+     "His-tuyg‘uni ifodalaydi",
+     "Dramada muallif izohi",
+     "Ziddiyatning eng yuqori nuqtasi"
+    ],
+    "a": 0,
+    "e": "Yechim — Ziddiyat natijasi."
+   },
+   {
+    "q": "“Dramada muallif izohi” — qaysi biriga mos?",
+    "o": [
+     "Ekspozitsiya",
+     "Remarka",
+     "Dramatik tur",
+     "Lirik tur"
+    ],
+    "a": 1,
+    "e": "Remarka — Dramada muallif izohi."
+   },
+   {
+    "q": "“Peyzaj” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "His-tuyg‘uni ifodalaydi",
+     "Tabiat tasviri",
+     "Obrazga asos bo‘lgan real shaxs",
+     "Ziddiyat natijasi"
+    ],
+    "a": 1,
+    "e": "Peyzaj — Tabiat tasviri."
+   },
+   {
+    "q": "“Ziddiyat natijasi” — qaysi biriga mos?",
+    "o": [
+     "Yechim",
+     "Lirik tur",
+     "Tugun",
+     "Ekspozitsiya"
+    ],
+    "a": 0,
+    "e": "Yechim — Ziddiyat natijasi."
+   },
+   {
+    "q": "“Prototip” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "His-tuyg‘uni ifodalaydi",
+     "Ziddiyat natijasi",
+     "Obrazga asos bo‘lgan real shaxs",
+     "Voqeani hikoya qiladi: roman, qissa"
+    ],
+    "a": 2,
+    "e": "Prototip — Obrazga asos bo‘lgan real shaxs."
+   },
+   {
+    "q": "“Tabiat tasviri” — qaysi biriga mos?",
+    "o": [
+     "Yechim",
+     "Monolog",
+     "Remarka",
+     "Peyzaj"
+    ],
+    "a": 3,
+    "e": "Peyzaj — Tabiat tasviri."
+   },
+   {
+    "q": "“Portret” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Voqeagacha bo‘lgan holat tasviri",
+     "His-tuyg‘uni ifodalaydi",
+     "Qahramon tashqi ko‘rinishi tasviri",
+     "Obrazga asos bo‘lgan real shaxs"
+    ],
+    "a": 2,
+    "e": "Portret — Qahramon tashqi ko‘rinishi tasviri."
+   },
+   {
+    "q": "“Ziddiyatning boshlanishi” — qaysi biriga mos?",
+    "o": [
+     "Portret",
+     "Peyzaj",
+     "Kulminatsiya",
+     "Tugun"
+    ],
+    "a": 3,
+    "e": "Tugun — Ziddiyatning boshlanishi."
+   },
+   {
+    "q": "“Remarka” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Obrazga asos bo‘lgan real shaxs",
+     "Ziddiyatning boshlanishi",
+     "Ziddiyatning eng yuqori nuqtasi",
+     "Dramada muallif izohi"
+    ],
+    "a": 3,
+    "e": "Remarka — Dramada muallif izohi."
+   },
+   {
+    "q": "“Voqeagacha bo‘lgan holat tasviri” — qaysi biriga mos?",
+    "o": [
+     "Ekspozitsiya",
+     "Kulminatsiya",
+     "Dramatik tur",
+     "Epik tur"
+    ],
+    "a": 0,
+    "e": "Ekspozitsiya — Voqeagacha bo‘lgan holat tasviri."
+   },
+   {
+    "q": "“Dramatik tur” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Obrazga asos bo‘lgan real shaxs",
+     "Voqeani hikoya qiladi: roman, qissa",
+     "Sahna uchun, dialog asosida",
+     "His-tuyg‘uni ifodalaydi"
+    ],
+    "a": 2,
+    "e": "Dramatik tur — Sahna uchun, dialog asosida."
+   },
+   {
+    "q": "“Sahna uchun, dialog asosida” — qaysi biriga mos?",
+    "o": [
+     "Kulminatsiya",
+     "Dramatik tur",
+     "Epik tur",
+     "Monolog"
+    ],
+    "a": 1,
+    "e": "Dramatik tur — Sahna uchun, dialog asosida."
+   },
+   {
+    "q": "“Tugun” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Sahna uchun, dialog asosida",
+     "Qahramon tashqi ko‘rinishi tasviri",
+     "Tabiat tasviri",
+     "Ziddiyatning boshlanishi"
+    ],
+    "a": 3,
+    "e": "Tugun — Ziddiyatning boshlanishi."
+   }
+  ],
+  "15": [
+   {
+    "q": "“Tazod” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "O‘xshatilgan narsaning o‘zini ishlatish",
+     "Shakldosh so‘zlar o‘yini",
+     "Zid tushunchalarni qo‘llash",
+     "Bir so‘zni ikki ma’noga ishora qilib qo‘llash"
+    ],
+    "a": 2,
+    "e": "Tazod — Zid tushunchalarni qo‘llash."
+   },
+   {
+    "q": "“O‘xshatilgan narsaning o‘zini ishlatish” — qaysi biriga mos?",
+    "o": [
+     "Tashbeh",
+     "Iyhom",
+     "Tanosub",
+     "Istiora"
+    ],
+    "a": 3,
+    "e": "Istiora — O‘xshatilgan narsaning o‘zini ishlatish."
+   },
+   {
+    "q": "“Tanosub” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir sohaga oid so‘zlarni jamlash",
+     "Maqol yoki hikmat keltirish",
+     "Hodisaga shoirona chiroyli sabab",
+     "Bo‘rttirib tasvirlash"
+    ],
+    "a": 0,
+    "e": "Tanosub — Bir sohaga oid so‘zlarni jamlash."
+   },
+   {
+    "q": "“O‘xshatish: -dek, -day, kabi” — qaysi biriga mos?",
+    "o": [
+     "Tashbeh",
+     "Istiora",
+     "Husni ta’lil",
+     "Iyhom"
+    ],
+    "a": 0,
+    "e": "Tashbeh — O‘xshatish: -dek, -day, kabi."
+   },
+   {
+    "q": "“Husni ta’lil” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "O‘xshatilgan narsaning o‘zini ishlatish",
+     "Hodisaga shoirona chiroyli sabab",
+     "Jonsizga inson xususiyatini berish",
+     "Zid tushunchalarni qo‘llash"
+    ],
+    "a": 1,
+    "e": "Husni ta’lil — Hodisaga shoirona chiroyli sabab."
+   },
+   {
+    "q": "“Bo‘rttirib tasvirlash” — qaysi biriga mos?",
+    "o": [
+     "Mubolag‘a",
+     "Irsoli masal",
+     "Istiora",
+     "Tashbeh"
+    ],
+    "a": 0,
+    "e": "Mubolag‘a — Bo‘rttirib tasvirlash."
+   },
+   {
+    "q": "“Istiora” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir so‘zni ikki ma’noga ishora qilib qo‘llash",
+     "Zid tushunchalarni qo‘llash",
+     "Bo‘rttirib tasvirlash",
+     "O‘xshatilgan narsaning o‘zini ishlatish"
+    ],
+    "a": 3,
+    "e": "Istiora — O‘xshatilgan narsaning o‘zini ishlatish."
+   },
+   {
+    "q": "“Zid tushunchalarni qo‘llash” — qaysi biriga mos?",
+    "o": [
+     "Tashxis",
+     "Tazod",
+     "Tanosub",
+     "Irsoli masal"
+    ],
+    "a": 1,
+    "e": "Tazod — Zid tushunchalarni qo‘llash."
+   },
+   {
+    "q": "“Tashxis” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Maqol yoki hikmat keltirish",
+     "Zid tushunchalarni qo‘llash",
+     "Jonsizga inson xususiyatini berish",
+     "Shakldosh so‘zlar o‘yini"
+    ],
+    "a": 2,
+    "e": "Tashxis — Jonsizga inson xususiyatini berish."
+   },
+   {
+    "q": "“Jonsizga inson xususiyatini berish” — qaysi biriga mos?",
+    "o": [
+     "Istiora",
+     "Tanosub",
+     "Tashxis",
+     "Tajnis"
+    ],
+    "a": 2,
+    "e": "Tashxis — Jonsizga inson xususiyatini berish."
+   },
+   {
+    "q": "“Talmeh” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Zid tushunchalarni qo‘llash",
+     "Mashhur voqea yoki shaxsga ishora",
+     "Shakldosh so‘zlar o‘yini",
+     "Bir sohaga oid so‘zlarni jamlash"
+    ],
+    "a": 1,
+    "e": "Talmeh — Mashhur voqea yoki shaxsga ishora."
+   },
+   {
+    "q": "“Maqol yoki hikmat keltirish” — qaysi biriga mos?",
+    "o": [
+     "Irsoli masal",
+     "Tashbeh",
+     "Husni ta’lil",
+     "Istiora"
+    ],
+    "a": 0,
+    "e": "Irsoli masal — Maqol yoki hikmat keltirish."
+   },
+   {
+    "q": "“Irsoli masal” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir so‘zni ikki ma’noga ishora qilib qo‘llash",
+     "Maqol yoki hikmat keltirish",
+     "Hodisaga shoirona chiroyli sabab",
+     "O‘xshatish: -dek, -day, kabi"
+    ],
+    "a": 1,
+    "e": "Irsoli masal — Maqol yoki hikmat keltirish."
+   },
+   {
+    "q": "“Bir so‘zni ikki ma’noga ishora qilib qo‘llash” — qaysi biriga mos?",
+    "o": [
+     "Iyhom",
+     "Talmeh",
+     "Tanosub",
+     "Istiora"
+    ],
+    "a": 0,
+    "e": "Iyhom — Bir so‘zni ikki ma’noga ishora qilib qo‘llash."
+   },
+   {
+    "q": "“Mubolag‘a” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bo‘rttirib tasvirlash",
+     "Bir sohaga oid so‘zlarni jamlash",
+     "O‘xshatish: -dek, -day, kabi",
+     "Bir so‘zni ikki ma’noga ishora qilib qo‘llash"
+    ],
+    "a": 0,
+    "e": "Mubolag‘a — Bo‘rttirib tasvirlash."
+   }
+  ],
+  "16": [
+   {
+    "q": "Masnaviy belgisi?",
+    "o": [
+     "har bayti alohida qofiyalanadi",
+     "4 misra, a-a-b-a, hazaj bahrida",
+     "bandi 6 misrali",
+     "bandi 5 misrali"
+    ],
+    "a": 0,
+    "e": "Masnaviy — har bayti alohida qofiyalanadi."
+   },
+   {
+    "q": "har bayti alohida qofiyalanadi — qaysi janr?",
+    "o": [
+     "G‘azal",
+     "Masnaviy",
+     "Tuyuq",
+     "Muxammas"
+    ],
+    "a": 1,
+    "e": "Masnaviy — har bayti alohida qofiyalanadi."
+   },
+   {
+    "q": "“Rukn” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bo‘g‘in",
+     "G‘azalning oxirgi, taxallusli bayti",
+     "Hijolar guruhi",
+     "G‘azalning birinchi bayti"
+    ],
+    "a": 2,
+    "e": "Rukn — Hijolar guruhi."
+   },
+   {
+    "q": "ramal bahrining asosiy rukni?",
+    "o": [
+     "foilotun",
+     "mustaf’ilun",
+     "faulun",
+     "mafoiylun"
+    ],
+    "a": 0,
+    "e": "foilotun — ramal."
+   },
+   {
+    "q": "G‘azal belgisi?",
+    "o": [
+     "bandi 6 misrali",
+     "4 misra, a-a-b-a, hazaj bahrida",
+     "a-a, b-a, v-a qofiyalanadi",
+     "4 misra, tajnisli qofiya, ramal bahrida"
+    ],
+    "a": 2,
+    "e": "G‘azal — a-a, b-a, v-a qofiyalanadi."
+   },
+   {
+    "q": "“Hijolar guruhi” — qaysi biriga mos?",
+    "o": [
+     "Rukn",
+     "Hijo",
+     "Matla’",
+     "Radif"
+    ],
+    "a": 0,
+    "e": "Rukn — Hijolar guruhi."
+   },
+   {
+    "q": "Musaddas belgisi?",
+    "o": [
+     "a-a, b-a, v-a qofiyalanadi",
+     "har bayti alohida qofiyalanadi",
+     "bandi 6 misrali",
+     "4 misra, a-a-b-a, hazaj bahrida"
+    ],
+    "a": 2,
+    "e": "Musaddas — bandi 6 misrali."
+   },
+   {
+    "q": "rajaz bahrining asosiy rukni?",
+    "o": [
+     "faulun",
+     "mustaf’ilun",
+     "mafoiylun",
+     "foilotun"
+    ],
+    "a": 1,
+    "e": "mustaf’ilun — rajaz."
+   },
+   {
+    "q": "Muxammas belgisi?",
+    "o": [
+     "bandi 5 misrali",
+     "4 misra, tajnisli qofiya, ramal bahrida",
+     "bandi 6 misrali",
+     "a-a, b-a, v-a qofiyalanadi"
+    ],
+    "a": 0,
+    "e": "Muxammas — bandi 5 misrali."
+   },
+   {
+    "q": "a-a, b-a, v-a qofiyalanadi — qaysi janr?",
+    "o": [
+     "Muxammas",
+     "G‘azal",
+     "Musaddas",
+     "Masnaviy"
+    ],
+    "a": 1,
+    "e": "G‘azal — a-a, b-a, v-a qofiyalanadi."
+   },
+   {
+    "q": "foilotun qaysi bahr asosi?",
+    "o": [
+     "ramal",
+     "mutaqorib",
+     "rajaz",
+     "hazaj"
+    ],
+    "a": 0,
+    "e": "foilotun — ramal."
+   },
+   {
+    "q": "“G‘azalning oxirgi, taxallusli bayti” — qaysi biriga mos?",
+    "o": [
+     "Hijo",
+     "Maqta’",
+     "Rukn",
+     "Matla’"
+    ],
+    "a": 1,
+    "e": "Maqta’ — G‘azalning oxirgi, taxallusli bayti."
+   },
+   {
+    "q": "faulun qaysi bahr asosi?",
+    "o": [
+     "rajaz",
+     "ramal",
+     "mutaqorib",
+     "hazaj"
+    ],
+    "a": 2,
+    "e": "faulun — mutaqorib."
+   },
+   {
+    "q": "bandi 6 misrali — qaysi janr?",
+    "o": [
+     "G‘azal",
+     "Ruboiy",
+     "Masnaviy",
+     "Musaddas"
+    ],
+    "a": 3,
+    "e": "Musaddas — bandi 6 misrali."
+   },
+   {
+    "q": "“Radif” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "G‘azalning oxirgi, taxallusli bayti",
+     "Hijolar guruhi",
+     "Bo‘g‘in",
+     "Qofiyadan keyin takrorlanuvchi so‘z"
+    ],
+    "a": 3,
+    "e": "Radif — Qofiyadan keyin takrorlanuvchi so‘z."
+   }
+  ],
+  "17": [
+   {
+    "q": "\"Zarbulmasal\" muallifi?",
+    "o": [
+     "Zahiriddin Muhammad Bobur",
+     "Abulg‘oziy Bahodirxon",
+     "Alisher Navoiy",
+     "Gulxaniy"
+    ],
+    "a": 3,
+    "e": "\"Zarbulmasal\" — Gulxaniy."
+   },
+   {
+    "q": "“Xamsa”ning beshinchi dostoni?",
+    "o": [
+     "\"Saddi Iskandariy\"",
+     "\"Farhod va Shirin\"",
+     "\"Layli va Majnun\"",
+     "\"Sab’ai sayyor\""
+    ],
+    "a": 0,
+    "e": "\"Saddi Iskandariy\" — beshinchi."
+   },
+   {
+    "q": "\"Sab’ai sayyor\" — “Xamsa”ning nechanchi dostoni?",
+    "o": [
+     "birinchi",
+     "to‘rtinchi",
+     "ikkinchi",
+     "uchinchi"
+    ],
+    "a": 1,
+    "e": "\"Sab’ai sayyor\" — to‘rtinchi."
+   },
+   {
+    "q": "“Xamsa”ning uchinchi dostoni?",
+    "o": [
+     "\"Hayrat ul-abror\"",
+     "\"Layli va Majnun\"",
+     "\"Saddi Iskandariy\"",
+     "\"Farhod va Shirin\""
+    ],
+    "a": 1,
+    "e": "\"Layli va Majnun\" — uchinchi."
+   },
+   {
+    "q": "“\"Lison ut-tayr\"” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qushlar haqidagi tasavvufiy doston",
+     "Turkiy va forsiy tillar qiyosi",
+     "Navoiyning forsiy taxallusi",
+     "Navoiyning shoirlar haqidagi tazkirasi"
+    ],
+    "a": 0,
+    "e": "\"Lison ut-tayr\" — Qushlar haqidagi tasavvufiy doston."
+   },
+   {
+    "q": "Gulxaniy qaysi asar muallifi?",
+    "o": [
+     "\"Zarbulmasal\"",
+     "\"Muhabbatnoma\"",
+     "\"Hibat ul-haqoyiq\"",
+     "\"Xamsa\" (turkiy)"
+    ],
+    "a": 0,
+    "e": "\"Zarbulmasal\" — Gulxaniy."
+   },
+   {
+    "q": "\"Muhabbatnoma\" muallifi?",
+    "o": [
+     "Xorazmiy",
+     "Yusuf Xos Hojib",
+     "Zahiriddin Muhammad Bobur",
+     "Alisher Navoiy"
+    ],
+    "a": 0,
+    "e": "\"Muhabbatnoma\" — Xorazmiy."
+   },
+   {
+    "q": "“Navoiyning shoirlar haqidagi tazkirasi” — qaysi biriga mos?",
+    "o": [
+     "\"Mezon ul-avzon\"",
+     "\"Lison ut-tayr\"",
+     "Foniy",
+     "\"Majolis un-nafois\""
+    ],
+    "a": 3,
+    "e": "\"Majolis un-nafois\" — Navoiyning shoirlar haqidagi tazkirasi."
+   },
+   {
+    "q": "\"Saddi Iskandariy\" — “Xamsa”ning nechanchi dostoni?",
+    "o": [
+     "to‘rtinchi",
+     "beshinchi",
+     "uchinchi",
+     "birinchi"
+    ],
+    "a": 1,
+    "e": "\"Saddi Iskandariy\" — beshinchi."
+   },
+   {
+    "q": "Adib Ahmad Yugnakiy qaysi asar muallifi?",
+    "o": [
+     "\"Hibat ul-haqoyiq\"",
+     "\"Shajarayi turk\"",
+     "\"Zarbulmasal\"",
+     "\"Boburnoma\""
+    ],
+    "a": 0,
+    "e": "\"Hibat ul-haqoyiq\" — Adib Ahmad Yugnakiy."
+   },
+   {
+    "q": "\"Layli va Majnun\" — “Xamsa”ning nechanchi dostoni?",
+    "o": [
+     "birinchi",
+     "ikkinchi",
+     "to‘rtinchi",
+     "uchinchi"
+    ],
+    "a": 3,
+    "e": "\"Layli va Majnun\" — uchinchi."
+   },
+   {
+    "q": "Zahiriddin Muhammad Bobur qaysi asar muallifi?",
+    "o": [
+     "\"Boburnoma\"",
+     "\"Muhabbatnoma\"",
+     "\"Zarbulmasal\"",
+     "\"Qutadg‘u bilig\""
+    ],
+    "a": 0,
+    "e": "\"Boburnoma\" — Zahiriddin Muhammad Bobur."
+   },
+   {
+    "q": "\"Qutadg‘u bilig\" muallifi?",
+    "o": [
+     "Gulxaniy",
+     "Yusuf Xos Hojib",
+     "Xorazmiy",
+     "Zahiriddin Muhammad Bobur"
+    ],
+    "a": 1,
+    "e": "\"Qutadg‘u bilig\" — Yusuf Xos Hojib."
+   },
+   {
+    "q": "“Xamsa”ning ikkinchi dostoni?",
+    "o": [
+     "\"Farhod va Shirin\"",
+     "\"Hayrat ul-abror\"",
+     "\"Saddi Iskandariy\"",
+     "\"Sab’ai sayyor\""
+    ],
+    "a": 0,
+    "e": "\"Farhod va Shirin\" — ikkinchi."
+   },
+   {
+    "q": "\"Hibat ul-haqoyiq\" muallifi?",
+    "o": [
+     "Adib Ahmad Yugnakiy",
+     "Yusuf Xos Hojib",
+     "Gulxaniy",
+     "Zahiriddin Muhammad Bobur"
+    ],
+    "a": 0,
+    "e": "\"Hibat ul-haqoyiq\" — Adib Ahmad Yugnakiy."
+   }
+  ],
+  "18": [
+   {
+    "q": "“Topishmoq” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tarixiy shaxs yoki joy haqidagi hikoya",
+     "Baxshi do‘mbira bilan kuylaydigan yirik asar",
+     "Yashirin belgilar orqali so‘raladi",
+     "Tugal hukmli qisqa hikmat"
+    ],
+    "a": 2,
+    "e": "Topishmoq — Yashirin belgilar orqali so‘raladi."
+   },
+   {
+    "q": "“So‘z o‘yiniga asoslangan hozirjavoblik” — qaysi biriga mos?",
+    "o": [
+     "Fozil Yo‘ldosh o‘g‘li",
+     "Topishmoq",
+     "Askiya",
+     "Rivoyat"
+    ],
+    "a": 2,
+    "e": "Askiya — So‘z o‘yiniga asoslangan hozirjavoblik."
+   },
+   {
+    "q": "“Fozil Yo‘ldosh o‘g‘li” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "\"Alpomish\"ni kuylagan mashhur baxshi",
+     "So‘z o‘yiniga asoslangan hozirjavoblik",
+     "Tugal hukmli qisqa hikmat",
+     "Baxshi do‘mbira bilan kuylaydigan yirik asar"
+    ],
+    "a": 0,
+    "e": "Fozil Yo‘ldosh o‘g‘li — \"Alpomish\"ni kuylagan mashhur baxshi."
+   },
+   {
+    "q": "“Tarixiy shaxs yoki joy haqidagi hikoya” — qaysi biriga mos?",
+    "o": [
+     "Latifa",
+     "Go‘ro‘g‘li",
+     "Rivoyat",
+     "Alla"
+    ],
+    "a": 2,
+    "e": "Rivoyat — Tarixiy shaxs yoki joy haqidagi hikoya."
+   },
+   {
+    "q": "“Doston” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tarixiy shaxs yoki joy haqidagi hikoya",
+     "Tugal hukmli qisqa hikmat",
+     "Baxshi do‘mbira bilan kuylaydigan yirik asar",
+     "So‘z o‘yiniga asoslangan hozirjavoblik"
+    ],
+    "a": 2,
+    "e": "Doston — Baxshi do‘mbira bilan kuylaydigan yirik asar."
+   },
+   {
+    "q": "“Chambil yurti qahramoni” — qaysi biriga mos?",
+    "o": [
+     "Rivoyat",
+     "Maqol",
+     "Go‘ro‘g‘li",
+     "Askiya"
+    ],
+    "a": 2,
+    "e": "Go‘ro‘g‘li — Chambil yurti qahramoni."
+   },
+   {
+    "q": "“Afsona” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "To‘y qo‘shig‘i",
+     "Tarixiy shaxs yoki joy haqidagi hikoya",
+     "Chambil yurti qahramoni",
+     "Xayoliy uydirmaga asoslangan hikoya"
+    ],
+    "a": 3,
+    "e": "Afsona — Xayoliy uydirmaga asoslangan hikoya."
+   },
+   {
+    "q": "“Xayoliy uydirmaga asoslangan hikoya” — qaysi biriga mos?",
+    "o": [
+     "Maqol",
+     "Afsona",
+     "Askiya",
+     "Go‘ro‘g‘li"
+    ],
+    "a": 1,
+    "e": "Afsona — Xayoliy uydirmaga asoslangan hikoya."
+   },
+   {
+    "q": "“Askiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tugal hukmli qisqa hikmat",
+     "So‘z o‘yiniga asoslangan hozirjavoblik",
+     "\"Alpomish\"ni kuylagan mashhur baxshi",
+     "Xayoliy uydirmaga asoslangan hikoya"
+    ],
+    "a": 1,
+    "e": "Askiya — So‘z o‘yiniga asoslangan hozirjavoblik."
+   },
+   {
+    "q": "“Bolani uxlatish qo‘shig‘i” — qaysi biriga mos?",
+    "o": [
+     "Latifa",
+     "Afsona",
+     "Fozil Yo‘ldosh o‘g‘li",
+     "Alla"
+    ],
+    "a": 3,
+    "e": "Alla — Bolani uxlatish qo‘shig‘i."
+   },
+   {
+    "q": "“Maqol” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "\"Alpomish\"ni kuylagan mashhur baxshi",
+     "Kutilmagan yechimli kulgili hikoya",
+     "Tugal hukmli qisqa hikmat",
+     "Baxshi do‘mbira bilan kuylaydigan yirik asar"
+    ],
+    "a": 2,
+    "e": "Maqol — Tugal hukmli qisqa hikmat."
+   },
+   {
+    "q": "“\"Alpomish\"ni kuylagan mashhur baxshi” — qaysi biriga mos?",
+    "o": [
+     "Fozil Yo‘ldosh o‘g‘li",
+     "Latifa",
+     "Maqol",
+     "Yor-yor"
+    ],
+    "a": 0,
+    "e": "Fozil Yo‘ldosh o‘g‘li — \"Alpomish\"ni kuylagan mashhur baxshi."
+   },
+   {
+    "q": "“Alpomish” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qo‘ng‘irot urug‘i qahramoni, Barchinning yori",
+     "Bolani uxlatish qo‘shig‘i",
+     "Tarixiy shaxs yoki joy haqidagi hikoya",
+     "So‘z o‘yiniga asoslangan hozirjavoblik"
+    ],
+    "a": 0,
+    "e": "Alpomish — Qo‘ng‘irot urug‘i qahramoni, Barchinning yori."
+   },
+   {
+    "q": "“Tugal hukmli qisqa hikmat” — qaysi biriga mos?",
+    "o": [
+     "Go‘ro‘g‘li",
+     "Maqol",
+     "Askiya",
+     "Doston"
+    ],
+    "a": 1,
+    "e": "Maqol — Tugal hukmli qisqa hikmat."
+   },
+   {
+    "q": "“Latifa” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Chambil yurti qahramoni",
+     "Yashirin belgilar orqali so‘raladi",
+     "Baxshi do‘mbira bilan kuylaydigan yirik asar",
+     "Kutilmagan yechimli kulgili hikoya"
+    ],
+    "a": 3,
+    "e": "Latifa — Kutilmagan yechimli kulgili hikoya."
+   }
+  ],
+  "19": [
+   {
+    "q": "\"Ufq\" muallifi?",
+    "o": [
+     "Abdulla Qodiriy",
+     "Pirimqul Qodirov",
+     "Abdulla Qahhor",
+     "Said Ahmad"
+    ],
+    "a": 3,
+    "e": "\"Ufq\" — Said Ahmad."
+   },
+   {
+    "q": "O‘tkir Hoshimov asari?",
+    "o": [
+     "\"Sinchalak\"",
+     "\"Shaytanat\"",
+     "\"Dunyoning ishlari\"",
+     "\"O‘tkan kunlar\""
+    ],
+    "a": 2,
+    "e": "\"Dunyoning ishlari\" — O‘tkir Hoshimov."
+   },
+   {
+    "q": "\"O‘tkan kunlar\" muallifi?",
+    "o": [
+     "Abdulla Qodiriy",
+     "Abdulla Qahhor",
+     "Pirimqul Qodirov",
+     "Odil Yoqubov"
+    ],
+    "a": 0,
+    "e": "\"O‘tkan kunlar\" — Abdulla Qodiriy."
+   },
+   {
+    "q": "G‘afur G‘ulom asari?",
+    "o": [
+     "\"Qutlug‘ qon\"",
+     "\"O‘tkan kunlar\"",
+     "\"Sinchalak\"",
+     "\"Shum bola\""
+    ],
+    "a": 3,
+    "e": "\"Shum bola\" — G‘afur G‘ulom."
+   },
+   {
+    "q": "\"Lolazor\" muallifi?",
+    "o": [
+     "Oybek",
+     "Murod Muhammad Do‘st",
+     "G‘afur G‘ulom",
+     "Pirimqul Qodirov"
+    ],
+    "a": 1,
+    "e": "\"Lolazor\" — Murod Muhammad Do‘st."
+   },
+   {
+    "q": "Oybek asari?",
+    "o": [
+     "\"Dunyoning ishlari\"",
+     "\"Ulug‘bek xazinasi\"",
+     "\"Kecha va kunduz\"",
+     "\"Qutlug‘ qon\""
+    ],
+    "a": 3,
+    "e": "\"Qutlug‘ qon\" — Oybek."
+   },
+   {
+    "q": "Anvar va Ra’no qaysi asar qahramoni?",
+    "o": [
+     "\"Mehrobdan chayon\" (Qodiriy)",
+     "\"O‘tkan kunlar\" (Qodiriy)",
+     "\"Qutlug‘ qon\" (Oybek)",
+     "\"Kecha va kunduz\" (Cho‘lpon)"
+    ],
+    "a": 0,
+    "e": "Anvar va Ra’no — \"Mehrobdan chayon\" (Qodiriy)."
+   },
+   {
+    "q": "\"O‘tkan kunlar\" (Qodiriy) qahramoni?",
+    "o": [
+     "Yo‘lchi",
+     "Otabek",
+     "Saida",
+     "Anvar va Ra’no"
+    ],
+    "a": 1,
+    "e": "Otabek — \"O‘tkan kunlar\" (Qodiriy)."
+   },
+   {
+    "q": "Otabek qaysi asar qahramoni?",
+    "o": [
+     "\"Qutlug‘ qon\" (Oybek)",
+     "\"Mehrobdan chayon\" (Qodiriy)",
+     "\"Sinchalak\" (Qahhor)",
+     "\"O‘tkan kunlar\" (Qodiriy)"
+    ],
+    "a": 3,
+    "e": "Otabek — \"O‘tkan kunlar\" (Qodiriy)."
+   },
+   {
+    "q": "Murod Muhammad Do‘st asari?",
+    "o": [
+     "\"Lolazor\"",
+     "\"Ulug‘bek xazinasi\"",
+     "\"Shaytanat\"",
+     "\"Yulduzli tunlar\""
+    ],
+    "a": 0,
+    "e": "\"Lolazor\" — Murod Muhammad Do‘st."
+   },
+   {
+    "q": "\"Qutlug‘ qon\" muallifi?",
+    "o": [
+     "Cho‘lpon",
+     "Oybek",
+     "Abdulla Qahhor",
+     "Abdulla Qodiriy"
+    ],
+    "a": 1,
+    "e": "\"Qutlug‘ qon\" — Oybek."
+   },
+   {
+    "q": "Odil Yoqubov asari?",
+    "o": [
+     "\"Qutlug‘ qon\"",
+     "\"Shaytanat\"",
+     "\"Ulug‘bek xazinasi\"",
+     "\"Lolazor\""
+    ],
+    "a": 2,
+    "e": "\"Ulug‘bek xazinasi\" — Odil Yoqubov."
+   },
+   {
+    "q": "\"Shaytanat\" muallifi?",
+    "o": [
+     "Abdulla Qahhor",
+     "Tohir Malik",
+     "Odil Yoqubov",
+     "Murod Muhammad Do‘st"
+    ],
+    "a": 1,
+    "e": "\"Shaytanat\" — Tohir Malik."
+   },
+   {
+    "q": "Cho‘lpon asari?",
+    "o": [
+     "\"Kecha va kunduz\"",
+     "\"Sinchalak\"",
+     "\"O‘tkan kunlar\"",
+     "\"Ulug‘bek xazinasi\""
+    ],
+    "a": 0,
+    "e": "\"Kecha va kunduz\" — Cho‘lpon."
+   },
+   {
+    "q": "\"Sinchalak\" muallifi?",
+    "o": [
+     "Tohir Malik",
+     "Abdulla Qodiriy",
+     "Odil Yoqubov",
+     "Abdulla Qahhor"
+    ],
+    "a": 3,
+    "e": "\"Sinchalak\" — Abdulla Qahhor."
+   }
+  ],
+  "20": [
+   {
+    "q": "“Sintagma” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ma’noning eng kichik bo‘lagi",
+     "Ma’noli eng kichik qism",
+     "Lug‘aviy birlik sifatidagi so‘z",
+     "Birliklarning ketma-ket (gorizontal) bog‘lanishi"
+    ],
+    "a": 3,
+    "e": "Sintagma — Birliklarning ketma-ket (gorizontal) bog‘lanishi."
+   },
+   {
+    "q": "“Bir-birini almashtiruvchi shakllar qatori: kelishiklar” — qaysi biriga mos?",
+    "o": [
+     "Pragmatika",
+     "Leksema",
+     "Sinxroniya",
+     "Paradigma"
+    ],
+    "a": 3,
+    "e": "Paradigma — Bir-birini almashtiruvchi shakllar qatori: kelishiklar."
+   },
+   {
+    "q": "“Pragmatika” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Til hodisalarining hududiy tarqalishini o‘rganish",
+     "Ma’noning eng kichik bo‘lagi",
+     "Nutq vaziyati va gapiruvchi maqsadini o‘rganish",
+     "Qo‘shimcha bir necha ma’noni birga bildiradi: rus tili"
+    ],
+    "a": 2,
+    "e": "Pragmatika — Nutq vaziyati va gapiruvchi maqsadini o‘rganish."
+   },
+   {
+    "q": "“Birliklarning ketma-ket (gorizontal) bog‘lanishi” — qaysi biriga mos?",
+    "o": [
+     "Paradigma",
+     "Areal lingvistika",
+     "Pragmatika",
+     "Sintagma"
+    ],
+    "a": 3,
+    "e": "Sintagma — Birliklarning ketma-ket (gorizontal) bog‘lanishi."
+   },
+   {
+    "q": "“Agglyutinativ til” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qo‘shimchalar o‘zakka ketma-ket ulanadi: o‘zbek tili",
+     "Bir-birini almashtiruvchi shakllar qatori: kelishiklar",
+     "Til hodisalarining hududiy tarqalishini o‘rganish",
+     "Turkiy, mo‘g‘ul, tungus tillari qarindoshligi haqidagi faraz"
+    ],
+    "a": 0,
+    "e": "Agglyutinativ til — Qo‘shimchalar o‘zakka ketma-ket ulanadi: o‘zbek tili."
+   },
+   {
+    "q": "“Qo‘shimchalar o‘zakka ketma-ket ulanadi: o‘zbek tili” — qaysi biriga mos?",
+    "o": [
+     "Areal lingvistika",
+     "Agglyutinativ til",
+     "Oltoy nazariyasi",
+     "Fonema"
+    ],
+    "a": 1,
+    "e": "Agglyutinativ til — Qo‘shimchalar o‘zakka ketma-ket ulanadi: o‘zbek tili."
+   },
+   {
+    "q": "“Diaxroniya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Nutq vaziyati va gapiruvchi maqsadini o‘rganish",
+     "Tilni tarixiy rivojlanishda o‘rganish",
+     "Birliklarning ketma-ket (gorizontal) bog‘lanishi",
+     "Til hodisalarining hududiy tarqalishini o‘rganish"
+    ],
+    "a": 1,
+    "e": "Diaxroniya — Tilni tarixiy rivojlanishda o‘rganish."
+   },
+   {
+    "q": "“Nutq vaziyati va gapiruvchi maqsadini o‘rganish” — qaysi biriga mos?",
+    "o": [
+     "Sema",
+     "Pragmatika",
+     "Agglyutinativ til",
+     "Sintagma"
+    ],
+    "a": 1,
+    "e": "Pragmatika — Nutq vaziyati va gapiruvchi maqsadini o‘rganish."
+   },
+   {
+    "q": "“Fonema” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Nutq vaziyati va gapiruvchi maqsadini o‘rganish",
+     "So‘z ma’nosini farqlaydigan eng kichik tovush birligi",
+     "Bir-birini almashtiruvchi shakllar qatori: kelishiklar",
+     "Birliklarning ketma-ket (gorizontal) bog‘lanishi"
+    ],
+    "a": 1,
+    "e": "Fonema — So‘z ma’nosini farqlaydigan eng kichik tovush birligi."
+   },
+   {
+    "q": "“Ma’noning eng kichik bo‘lagi” — qaysi biriga mos?",
+    "o": [
+     "Sema",
+     "Sintagma",
+     "Diaxroniya",
+     "Oltoy nazariyasi"
+    ],
+    "a": 0,
+    "e": "Sema — Ma’noning eng kichik bo‘lagi."
+   },
+   {
+    "q": "“Areal lingvistika” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tilni tarixiy rivojlanishda o‘rganish",
+     "Til hodisalarining hududiy tarqalishini o‘rganish",
+     "Nutq vaziyati va gapiruvchi maqsadini o‘rganish",
+     "Qo‘shimcha bir necha ma’noni birga bildiradi: rus tili"
+    ],
+    "a": 1,
+    "e": "Areal lingvistika — Til hodisalarining hududiy tarqalishini o‘rganish."
+   },
+   {
+    "q": "“Turkiy, mo‘g‘ul, tungus tillari qarindoshligi haqidagi faraz” — qaysi biriga mos?",
+    "o": [
+     "Diaxroniya",
+     "Fonema",
+     "Sintagma",
+     "Oltoy nazariyasi"
+    ],
+    "a": 3,
+    "e": "Oltoy nazariyasi — Turkiy, mo‘g‘ul, tungus tillari qarindoshligi haqidagi faraz."
+   },
+   {
+    "q": "“Sinxroniya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tilni ma’lum bir davr holatida o‘rganish",
+     "Turkiy, mo‘g‘ul, tungus tillari qarindoshligi haqidagi faraz",
+     "Tilni tarixiy rivojlanishda o‘rganish",
+     "Ma’noning eng kichik bo‘lagi"
+    ],
+    "a": 0,
+    "e": "Sinxroniya — Tilni ma’lum bir davr holatida o‘rganish."
+   },
+   {
+    "q": "“Til hodisalarining hududiy tarqalishini o‘rganish” — qaysi biriga mos?",
+    "o": [
+     "Areal lingvistika",
+     "Oltoy nazariyasi",
+     "Flektiv til",
+     "Diaxroniya"
+    ],
+    "a": 0,
+    "e": "Areal lingvistika — Til hodisalarining hududiy tarqalishini o‘rganish."
+   },
+   {
+    "q": "“Sema” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Lug‘aviy birlik sifatidagi so‘z",
+     "Ma’noli eng kichik qism",
+     "Ma’noning eng kichik bo‘lagi",
+     "Qo‘shimcha bir necha ma’noni birga bildiradi: rus tili"
+    ],
+    "a": 2,
+    "e": "Sema — Ma’noning eng kichik bo‘lagi."
+   }
+  ]
+ }
+}

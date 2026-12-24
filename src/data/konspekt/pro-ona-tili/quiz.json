@@ -1,0 +1,564 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Qaysi so‘zda tovush tushishi bor?",
+    "o": [
+     "gullar",
+     "o‘rni",
+     "kitobi",
+     "taragi"
+    ],
+    "a": 1,
+    "e": "o‘rin + i → o‘rni."
+   },
+   {
+    "q": "\"Xat yozildi\" gapida fe’l qaysi nisbatda?",
+    "o": [
+     "Majhul",
+     "Aniq",
+     "O‘zlik",
+     "Orttirma"
+    ],
+    "a": 0,
+    "e": "Bajaruvchi noma’lum."
+   },
+   {
+    "q": "Qaysi qatorda faqat yordamchi so‘zlar berilgan?",
+    "o": [
+     "besh, ham, sari",
+     "men, bilan, ammo",
+     "uchun, va, faqat",
+     "tez, lekin, kabi"
+    ],
+    "a": 2,
+    "e": "Ko‘makchi, bog‘lovchi, yuklama."
+   },
+   {
+    "q": "\"Ishchilarga\" so‘zida so‘z yasovchi qo‘shimcha qaysi?",
+    "o": [
+     "-lar",
+     "-larga",
+     "-ga",
+     "-chi"
+    ],
+    "a": 3,
+    "e": "ish → ishchi yangi so‘z."
+   },
+   {
+    "q": "\"o‘qish foydali\" birikmasida \"o‘qish\" qanday shakl?",
+    "o": [
+     "Buyruq mayli",
+     "Sifatdosh",
+     "Ravishdosh",
+     "Harakat nomi"
+    ],
+    "a": 3,
+    "e": "Harakatning nomini bildiradi."
+   },
+   {
+    "q": "Qaysi juftlik omonim?",
+    "o": [
+     "ot (hayvon) — ot (ism)",
+     "ko‘z (odam) — ko‘z (uzuk)",
+     "bosh (odam) — bosh (ko‘cha)",
+     "til (a’zo) — til (nutq)"
+    ],
+    "a": 0,
+    "e": "Qolganlarida ma’nolar bog‘langan."
+   },
+   {
+    "q": "\"Qalamdon\" so‘zida nechta morfema (ma’noli qism) bor?",
+    "o": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "a": 2,
+    "e": "qalam + -don."
+   },
+   {
+    "q": "\"Singlim\" so‘zida qanday tovush hodisasi bor?",
+    "o": [
+     "Tovush almashishi",
+     "Tovush tushishi",
+     "Hodisa yo‘q",
+     "Tovush ortishi"
+    ],
+    "a": 1,
+    "e": "singil + im → singlim."
+   },
+   {
+    "q": "\"U kitobni o‘qiyotgan edi.\" gapida zamon?",
+    "o": [
+     "Aniqlab bo‘lmaydi",
+     "Hozirgi",
+     "Kelasi",
+     "O‘tgan"
+    ],
+    "a": 3,
+    "e": "\"edi\" o‘tgan zamonni bildiradi."
+   },
+   {
+    "q": "Qaysi so‘z olmosh?",
+    "o": [
+     "ko‘p",
+     "tez",
+     "hamma",
+     "besh"
+    ],
+    "a": 2,
+    "e": "Belgilash olmoshi."
+   }
+  ],
+  "2": [
+   {
+    "q": "Qaysi birikma boshqaruv usulida bog‘langan?",
+    "o": [
+     "mening uyim",
+     "kitobni o‘qimoq",
+     "juda chiroyli",
+     "katta uy"
+    ],
+    "a": 1,
+    "e": "Fe’l tushum kelishigini talab qilgan."
+   },
+   {
+    "q": "Qaysi gap qo‘shma gap?",
+    "o": [
+     "Yomg‘ir tindi va quyosh chiqdi.",
+     "Bolalar o‘ynadi va kuldi.",
+     "Karim, Salim va Nodir keldi.",
+     "Biz tog‘ga chiqdik."
+    ],
+    "a": 0,
+    "e": "Ikki ega, ikki kesim."
+   },
+   {
+    "q": "\"Olma, anor, uzum — bari pishdi.\" gapida nega tire qo‘yilgan?",
+    "o": [
+     "Umumlashtiruvchi so‘z keyin kelgan",
+     "Ko‘chirma gap bor",
+     "Ot kesim bor",
+     "Undalma bor"
+    ],
+    "a": 0,
+    "e": "\"Bari\" — umumlashtiruvchi so‘z."
+   },
+   {
+    "q": "\"Do‘stim, menga yordam ber.\" gapida \"do‘stim\" qanday birlik?",
+    "o": [
+     "Ega",
+     "To‘ldiruvchi",
+     "Undalma",
+     "Aniqlovchi"
+    ],
+    "a": 2,
+    "e": "Gap bo‘lagi emas."
+   },
+   {
+    "q": "\"Agar vaqtim bo‘lsa, boraman.\" gapida ergash gap turi?",
+    "o": [
+     "Payt",
+     "Shart",
+     "Sabab",
+     "Maqsad"
+    ],
+    "a": 1,
+    "e": "-sa va \"agar\" shartni bildiradi."
+   },
+   {
+    "q": "\"Toshkent — O‘zbekiston poytaxti.\" gapida kesim qaysi?",
+    "o": [
+     "O‘zbekiston",
+     "Toshkent",
+     "kesim yo‘q",
+     "poytaxti (ot kesim)"
+    ],
+    "a": 3,
+    "e": "Ot bilan ifodalangan, bog‘lama tushgan."
+   },
+   {
+    "q": "Qaysi gapda undalma bor?",
+    "o": [
+     "Bolalar jim o‘tirdi.",
+     "Bu — bolalar.",
+     "Bolalarni chaqirdim.",
+     "Bolalar, jim o‘tiring!"
+    ],
+    "a": 3,
+    "e": "Murojaat qilinyapti."
+   },
+   {
+    "q": "\"Afsuski, u kelmadi.\" gapida \"afsuski\" qanday birlik?",
+    "o": [
+     "Ega",
+     "Kirish so‘z",
+     "Undalma",
+     "Hol"
+    ],
+    "a": 1,
+    "e": "Gapiruvchi munosabatini bildiradi."
+   },
+   {
+    "q": "Gap \"Kim? Nima?\" so‘rog‘iga javob bergan bo‘lagi?",
+    "o": [
+     "Aniqlovchi",
+     "Hol",
+     "Ega",
+     "Kesim"
+    ],
+    "a": 2,
+    "e": "Bosh kelishikda."
+   },
+   {
+    "q": "\"Kech kirdi, ammo issiq pasaymadi.\" qo‘shma gap turi?",
+    "o": [
+     "Bog‘langan",
+     "Ergashgan",
+     "Sodda gap",
+     "Bog‘lovchisiz"
+    ],
+    "a": 0,
+    "e": "\"ammo\" — zidlov bog‘lovchisi."
+   }
+  ],
+  "3": [
+   {
+    "q": "\"Xamsa\" dostonlaridan biri qaysi?",
+    "o": [
+     "\"Boburnoma\"",
+     "\"Lison ut-tayr\"",
+     "\"Mahbub ul-qulub\"",
+     "\"Sab’ai sayyor\""
+    ],
+    "a": 3,
+    "e": "\"Lison ut-tayr\" alohida doston."
+   },
+   {
+    "q": "Foilotun rukni qaysi bahrning asosi?",
+    "o": [
+     "Mutaqorib",
+     "Hazaj",
+     "Ramal",
+     "Rajaz"
+    ],
+    "a": 2,
+    "e": "Chizmasi: — V — —."
+   },
+   {
+    "q": "\"Yig‘ladim shodlikda, kuldim qayg‘uda\" misrasida asosiy san’at?",
+    "o": [
+     "Tashbeh",
+     "Tazod",
+     "Talmeh",
+     "Tajnis"
+    ],
+    "a": 1,
+    "e": "Zid tushunchalar yonma-yon."
+   },
+   {
+    "q": "Maqol yoki hikmatli gapni she’rga kiritish qaysi san’at?",
+    "o": [
+     "Irsoli masal",
+     "Istiora",
+     "Mubolag‘a",
+     "Tanosub"
+    ],
+    "a": 0,
+    "e": "\"Masal keltirish\" demakdir."
+   },
+   {
+    "q": "Ruboiy nechta misradan iborat?",
+    "o": [
+     "2",
+     "5",
+     "4",
+     "6"
+    ],
+    "a": 2,
+    "e": "Qofiyasi odatda a-a-b-a."
+   },
+   {
+    "q": "Essening xulosa qismida nimadan saqlanish kerak?",
+    "o": [
+     "Yangi dalil kiritishdan",
+     "Tezisga qaytishdan",
+     "Fikrni jamlashdan",
+     "Qisqa yozishdan"
+    ],
+    "a": 0,
+    "e": "Xulosa aytilganlarni yakunlaydi."
+   },
+   {
+    "q": "Tashbehda o‘xshatish vositasi qaysi?",
+    "o": [
+     "-mi",
+     "-ning",
+     "-lar",
+     "-dek"
+    ],
+    "a": 3,
+    "e": "-day, kabi, go‘yo ham."
+   },
+   {
+    "q": "Muxammasning har bandi necha misra?",
+    "o": [
+     "4",
+     "5",
+     "6",
+     "2"
+    ],
+    "a": 1,
+    "e": "\"Xamsa\" — besh."
+   },
+   {
+    "q": "\"Boburnoma\" qaysi janrga yaqin?",
+    "o": [
+     "Memuar",
+     "G‘azal",
+     "Doston",
+     "Tragediya"
+    ],
+    "a": 0,
+    "e": "Muallif o‘z hayotini yozgan."
+   },
+   {
+    "q": "Gulxaniy qaysi asar muallifi?",
+    "o": [
+     "\"Xamsa\"",
+     "\"Qutadg‘u bilig\"",
+     "\"Hibat ul-haqoyiq\"",
+     "\"Zarbulmasal\""
+    ],
+    "a": 3,
+    "e": "Maqollarga boy majoziy asar."
+   }
+  ],
+  "4": [
+   {
+    "q": "Qaysi qatorda antonimlar berilgan?",
+    "o": [
+     "yod — yot",
+     "yoz — yoz",
+     "achchiq — shirin",
+     "chehra — yuz"
+    ],
+    "a": 2,
+    "e": "Zid ma’noli so‘zlar."
+   },
+   {
+    "q": "\"Qozon qaynayapti\" qaysi ko‘chimga misol?",
+    "o": [
+     "Sinekdoxa",
+     "Metonimiya",
+     "Metafora",
+     "Vazifadoshlik"
+    ],
+    "a": 1,
+    "e": "Idish ichidagi taom o‘rnida."
+   },
+   {
+    "q": "Qaysi so‘z chiziqcha bilan yoziladi?",
+    "o": [
+     "kungaboqar",
+     "har kim",
+     "baland-past",
+     "sotib oldi"
+    ],
+    "a": 2,
+    "e": "Juft so‘z."
+   },
+   {
+    "q": "Qaysi so‘z tarixiy so‘z?",
+    "o": [
+     "lashkar",
+     "yasovul",
+     "kompyuter",
+     "mirrix"
+    ],
+    "a": 1,
+    "e": "Bu lavozimning o‘zi yo‘qolgan."
+   },
+   {
+    "q": "\"Og‘zi qulog‘ida\" iborasi nimani bildiradi?",
+    "o": [
+     "Ko‘p gapiradi",
+     "Yaxshi eshitadi",
+     "Juda xafa",
+     "Juda xursand"
+    ],
+    "a": 3,
+    "e": "Kulib turish holati."
+   },
+   {
+    "q": "Qaysi juftlik paronim?",
+    "o": [
+     "adib — adip",
+     "katta — ulkan",
+     "ot — ot",
+     "oq — qora"
+    ],
+    "a": 0,
+    "e": "Talaffuzi yaqin."
+   },
+   {
+    "q": "Qaysi yozuv to‘g‘ri?",
+    "o": [
+     "V-sinf",
+     "5 sinf",
+     "V sinf",
+     "5-chi sinf"
+    ],
+    "a": 2,
+    "e": "Rim raqamidan keyin chiziqcha qo‘yilmaydi."
+   },
+   {
+    "q": "\"Stolning oyog‘i\" birikmasida \"oyoq\" qaysi ma’noda?",
+    "o": [
+     "Ko‘chma",
+     "Sheva",
+     "Tarixiy",
+     "O‘z"
+    ],
+    "a": 0,
+    "e": "O‘xshashlik — metafora."
+   },
+   {
+    "q": "Qaysi so‘zda tutuq belgisi to‘g‘ri qo‘yilgan?",
+    "o": [
+     "s’anat",
+     "sana’t",
+     "sanat’",
+     "san’at"
+    ],
+    "a": 3,
+    "e": "Undoshdan keyin bo‘g‘in ajratadi."
+   },
+   {
+    "q": "Maqol iboradan nimasi bilan farq qiladi?",
+    "o": [
+     "Faqat she’rda keladi",
+     "Tugal hukm bildiradi",
+     "Ko‘chma ma’noda bo‘lmaydi",
+     "Bitta so‘zga teng"
+    ],
+    "a": 1,
+    "e": "Maqol — to‘liq gap."
+   }
+  ],
+  "5": [
+   {
+    "q": "\"Mehrobdan chayon\" muallifi kim?",
+    "o": [
+     "Cho‘lpon",
+     "Abdulla Qodiriy",
+     "Abdulla Qahhor",
+     "Oybek"
+    ],
+    "a": 1,
+    "e": "Bosh qahramonlari — Anvar va Ra’no."
+   },
+   {
+    "q": "Qaysi asar dramatik turga kiradi?",
+    "o": [
+     "\"O‘g‘ri\"",
+     "\"Yulduzli tunlar\"",
+     "\"Dunyoning ishlari\"",
+     "\"Temir xotin\""
+    ],
+    "a": 3,
+    "e": "Sharof Boshbekov komediyasi."
+   },
+   {
+    "q": "Voqealar boshlanishiga turtki beradigan syujet bo‘lagi?",
+    "o": [
+     "Tugun",
+     "Ekspozitsiya",
+     "Kulminatsiya",
+     "Yechim"
+    ],
+    "a": 0,
+    "e": "Ziddiyat shu yerda boshlanadi."
+   },
+   {
+    "q": "\"Kecha va kunduz\" romani muallifi?",
+    "o": [
+     "Fitrat",
+     "G‘afur G‘ulom",
+     "Cho‘lpon",
+     "Hamza"
+    ],
+    "a": 2,
+    "e": "Bosh qahramoni Zebi."
+   },
+   {
+    "q": "\"Shum bola\" asari muallifi?",
+    "o": [
+     "Oybek",
+     "G‘afur G‘ulom",
+     "Said Ahmad",
+     "Xudoyberdi To‘xtaboyev"
+    ],
+    "a": 1,
+    "e": "Qissa."
+   },
+   {
+    "q": "Masal janriga xos belgi?",
+    "o": [
+     "Hayvonlar orqali saboq berish",
+     "Besh misrali band",
+     "Sahna uchun yozilishi",
+     "Tajnisli qofiya"
+    ],
+    "a": 0,
+    "e": "Gulxaniy \"Zarbulmasal\"ida ham uchraydi."
+   },
+   {
+    "q": "Oybek qaysi tarixiy shaxs haqida roman yozgan?",
+    "o": [
+     "Amir Temur",
+     "Bobur",
+     "Ulug‘bek",
+     "Alisher Navoiy"
+    ],
+    "a": 3,
+    "e": "\"Navoiy\" romani."
+   },
+   {
+    "q": "\"Ulug‘bek xazinasi\" romani muallifi?",
+    "o": [
+     "Muhammad Ali",
+     "Oybek",
+     "Odil Yoqubov",
+     "Pirimqul Qodirov"
+    ],
+    "a": 2,
+    "e": "Tarixiy roman."
+   },
+   {
+    "q": "Bir qahramon hayotining ma’lum davri tasvirlangan o‘rta hajmli epik janr?",
+    "o": [
+     "Masal",
+     "Hikoya",
+     "Qissa",
+     "Roman"
+    ],
+    "a": 2,
+    "e": "Hikoyadan katta, romandan kichik."
+   },
+   {
+    "q": "\"Bemor\" hikoyasining asosiy muammosi?",
+    "o": [
+     "Urush",
+     "Qashshoqlik va jaholat",
+     "Sayohat",
+     "Sevgi rashki"
+    ],
+    "a": 1,
+    "e": "Sotiboldi va uning xasta xotini."
+   }
+  ]
+ }
+}

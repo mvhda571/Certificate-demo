@@ -1,0 +1,1438 @@
+{
+ "1": [
+  [
+   "Glikogen",
+   "hayvon hujayrasida zaxira uglevod"
+  ],
+  [
+   "Kraxmal",
+   "o‘simlikda zaxira uglevod"
+  ],
+  [
+   "Xitin",
+   "zamburug‘ devori va bo‘g‘imoyoqlilar qoplami"
+  ],
+  [
+   "Fosfolipid",
+   "membrana qo‘sh qavatini hosil qiladi"
+  ],
+  [
+   "Gemoglobin",
+   "kislorod tashish"
+  ],
+  [
+   "Kollagen",
+   "tog‘ay va payga mustahkamlik berish"
+  ],
+  [
+   "Antitana",
+   "begona moddani zararsizlantirish"
+  ],
+  [
+   "Aktin va miozin",
+   "muskul qisqarishi"
+  ],
+  [
+   "Temir (Fe)",
+   "gemoglobin"
+  ],
+  [
+   "Magniy (Mg)",
+   "xlorofill"
+  ],
+  [
+   "Yod (I)",
+   "tiroksin gormoni"
+  ],
+  [
+   "Kobalt (Co)",
+   "B₁₂ vitamini"
+  ],
+  [
+   "Rux (Zn)",
+   "insulin zaxira shakli"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Hamma oqsil ferment deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Fe — qon qizil, Mg — barg yashil."
+  ]
+ ],
+ "2": [
+  [
+   "Ribosoma",
+   "Oqsil sintezi"
+  ],
+  [
+   "Mitoxondriya",
+   "ATP sintezi, kislorodli bosqich"
+  ],
+  [
+   "Lizosoma",
+   "Hujayra ichida hazm qilish"
+  ],
+  [
+   "Golji majmuasi",
+   "Moddalarni to‘plash, o‘zgartirish, chiqarish"
+  ],
+  [
+   "Donador endoplazmatik to‘r",
+   "Ribosomali, oqsil tashish"
+  ],
+  [
+   "Silliq endoplazmatik to‘r",
+   "Lipid va uglevod sintezi"
+  ],
+  [
+   "Xloroplast",
+   "Fotosintez"
+  ],
+  [
+   "Yadrocha",
+   "rRNK sintezi va ribosoma qismlari yig‘ilishi"
+  ],
+  [
+   "Sentriola",
+   "Bo‘linish dugini hosil qilishda qatnashadi"
+  ],
+  [
+   "Vakuola",
+   "O‘simlik hujayrasida hujayra shirasi saqlanadi"
+  ],
+  [
+   "Ribosoma",
+   "membranasiz"
+  ],
+  [
+   "Lizosoma",
+   "bir membranali"
+  ],
+  [
+   "Mitoxondriya",
+   "ikki membranali"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Prokariotda ribosoma yo‘q deyish: bor, 70S."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Ikki membranali va o‘z DNK si bor: mitoxondriya, plastida (va yadro)."
+  ]
+ ],
+ "3": [
+  [
+   "Oddiy diffuziya",
+   "Gradient bo‘yicha, oqsilsiz va energiyasiz"
+  ],
+  [
+   "Yengillashgan diffuziya",
+   "Gradient bo‘yicha, tashuvchi oqsil bilan"
+  ],
+  [
+   "Faol transport",
+   "Gradientga qarshi, ATP sarflab"
+  ],
+  [
+   "Fagotsitoz",
+   "Qattiq zarrachani qamrab olish"
+  ],
+  [
+   "Pinotsitoz",
+   "Suyuqlik tomchisini qamrab olish"
+  ],
+  [
+   "Ekzotsitoz",
+   "Pufakcha orqali moddani tashqariga chiqarish"
+  ],
+  [
+   "Plazmoliz",
+   "Quyuq eritmada sitoplazmaning devordan ajralishi"
+  ],
+  [
+   "Turgor",
+   "Suvga to‘yingan hujayraning ichki bosimi"
+  ],
+  [
+   "Raqobatli ingibitor",
+   "Fermentning faol markazini egallaydi"
+  ],
+  [
+   "Kofermentlar",
+   "Ferment ishiga kerak organik molekulalar"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Osmosni erigan modda harakati deyish: suv harakatlanadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Natriy-kaliy nasosi: 3 chiqadi, 2 kiradi."
+  ]
+ ],
+ "4": [
+  [
+   "Assimilyatsiya",
+   "Murakkab moddalar sintezi, energiya sarflanadi"
+  ],
+  [
+   "Dissimilyatsiya",
+   "Moddalar parchalanishi, energiya ajraladi"
+  ],
+  [
+   "Glikoliz",
+   "Sitoplazmada, glukozadan 2 piruvat"
+  ],
+  [
+   "Krebs sikli",
+   "Mitoxondriya matriksida, CO₂ ajraladi"
+  ],
+  [
+   "Elektron tashish zanjiri",
+   "Ichki membranada, O₂ suvga aylanadi"
+  ],
+  [
+   "Spirtli bijg‘ish",
+   "Etanol va CO₂ hosil bo‘ladi"
+  ],
+  [
+   "Sut kislotali bijg‘ish",
+   "Glukozadan 2 sut kislota"
+  ],
+  [
+   "Darslikdagi ATP hisobi",
+   "2 + 36 = 38"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Kislorodli bosqichda 38 ATP deyish: 36."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Sitoplazma 2, mitoxondriya 36\"."
+  ]
+ ],
+ "5": [
+  [
+   "Yorug‘lik bosqichi",
+   "Tilakoidda: O₂, ATP, NADPH hosil bo‘ladi"
+  ],
+  [
+   "Kalvin sikli",
+   "Stromada: CO₂ dan uglevod hosil bo‘ladi"
+  ],
+  [
+   "Fotoliz",
+   "Yorug‘likda suvning parchalanishi"
+  ],
+  [
+   "RuBisCO",
+   "CO₂ ni biriktiruvchi ferment"
+  ],
+  [
+   "C₄ o‘simliklar",
+   "Makkajo‘xori, shakarqamish"
+  ],
+  [
+   "CAM o‘simliklar",
+   "Kaktus, ananas: CO₂ ni tunda to‘playdi"
+  ],
+  [
+   "Xemosintez",
+   "Anorganik moddani oksidlab energiya olish: nitrifikatsiya bakteriyalari"
+  ],
+  [
+   "Avtotrof",
+   "Organik moddani o‘zi sintezlaydi"
+  ],
+  [
+   "Geterotrof",
+   "Tayyor organik modda bilan oziqlanadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "O₂ CO₂ dan ajraladi deyish: suvdan."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Tilakoid — yorug‘lik, stroma — shakar."
+  ]
+ ],
+ "6": [
+  [
+   "Replikatsiya",
+   "DNK ning ikki hissa ko‘payishi"
+  ],
+  [
+   "Transkripsiya",
+   "DNK asosida RNK sintezi"
+  ],
+  [
+   "Translyatsiya",
+   "mRNK asosida oqsil sintezi"
+  ],
+  [
+   "Kodon",
+   "mRNK dagi uch nukleotid"
+  ],
+  [
+   "Antikodon",
+   "tRNK dagi uch nukleotid"
+  ],
+  [
+   "Splaysing",
+   "Intronlarni kesib, ekzonlarni ulash"
+  ],
+  [
+   "AUG",
+   "Start kodon, metionin"
+  ],
+  [
+   "UAA, UAG, UGA",
+   "Stop kodonlar"
+  ],
+  [
+   "tRNK",
+   "Aminokislota tashiydi"
+  ],
+  [
+   "rRNK",
+   "Ribosoma tarkibiga kiradi"
+  ],
+  [
+   "mRNK",
+   "Oqsil haqidagi axborotni ribosomaga yetkazadi"
+  ],
+  [
+   "Chargaff qoidasi",
+   "A = T, G = S"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Uzunlikni jami nukleotid soniga ko‘paytirish: juftlar soniga ko‘paytiriladi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "A–T ikkita, G–S uchta vodorod bog‘."
+  ]
+ ],
+ "7": [
+  [
+   "Mitoz profazasi",
+   "Xromosomalar spirallashadi, yadro qobig‘i yo‘qoladi"
+  ],
+  [
+   "Metafaza",
+   "Xromosomalar ekvatorda tiziladi"
+  ],
+  [
+   "Mitoz anafazasi",
+   "Xromatidalar ajralib, qutblarga tortiladi"
+  ],
+  [
+   "Telofaza",
+   "Yangi yadrolar hosil bo‘ladi"
+  ],
+  [
+   "Profaza I",
+   "Konyugatsiya va krossingover"
+  ],
+  [
+   "Anafaza I",
+   "Gomologik xromosomalar ajraladi"
+  ],
+  [
+   "S davri",
+   "DNK ikki hissa ortadi"
+  ],
+  [
+   "Sitokinez",
+   "Sitoplazmaning bo‘linishi"
+  ],
+  [
+   "Apoptoz",
+   "Dasturlangan hujayra o‘limi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Krossingover meyoz II da boradi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "PMAT: polvon maydonda arqon tortadi."
+  ]
+ ],
+ "8": [
+  [
+   "Aa × Aa (to‘liq dominantlik, fenotip)",
+   "3 : 1"
+  ],
+  [
+   "Aa × Aa (chala dominantlik, fenotip)",
+   "1 : 2 : 1"
+  ],
+  [
+   "AaBb × AaBb (mustaqil, fenotip)",
+   "9 : 3 : 3 : 1"
+  ],
+  [
+   "AaBb × aabb (mustaqil)",
+   "1 : 1 : 1 : 1"
+  ],
+  [
+   "Aa × aa",
+   "1 : 1"
+  ],
+  [
+   "Gomozigota",
+   "Bir xil allellar: AA yoki aa"
+  ],
+  [
+   "Geterozigota",
+   "Har xil allellar: Aa"
+  ],
+  [
+   "Genotip",
+   "Organizmning genlari yig‘indisi"
+  ],
+  [
+   "Fenotip",
+   "Tashqi va ichki belgilar yig‘indisi"
+  ],
+  [
+   "Tahliliy chatishtirish",
+   "Retsessiv gomozigota bilan chatishtirish"
+  ],
+  [
+   "Kodominantlik",
+   "Ikkala allel to‘liq namoyon bo‘ladi: IV qon guruhi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "\"O‘g‘il kasal\" va \"kasal o‘g‘il\" ehtimolini aralashtirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Gametalar turi — 2ⁿ, n — geterozigota juftlar."
+  ]
+ ],
+ "9": [
+  [
+   "9 : 7",
+   "komplementar ta’sir"
+  ],
+  [
+   "12 : 3 : 1",
+   "dominant epistaz"
+  ],
+  [
+   "15 : 1",
+   "nokumulyativ polimeriya"
+  ],
+  [
+   "Pleyotropiya",
+   "Bir gen bir necha belgiga ta’sir qiladi"
+  ],
+  [
+   "Morganida",
+   "1% krossingoverga teng masofa"
+  ],
+  [
+   "Birikish guruhlari soni",
+   "Gaploid xromosomalar soniga teng"
+  ],
+  [
+   "Gemofiliya va daltonizm",
+   "X ga birikkan retsessiv belgilar"
+  ],
+  [
+   "Gollandrik belgi",
+   "Y xromosoma orqali otadan o‘g‘ilga"
+  ],
+  [
+   "Mitoxondrial irsiyat",
+   "Faqat ona orqali"
+  ],
+  [
+   "Letal gen",
+   "Ma’lum genotipda nobud qiladi, nisbat 2 : 1 bo‘ladi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Ota X-genini o‘g‘liga beradi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Komplementar — \"to‘ldiradi\", epistaz — \"bosadi\", polimeriya — \"bittasi yetadi\"."
+  ]
+ ],
+ "10": [
+  [
+   "Modifikatsion o‘zgaruvchanlik",
+   "Muhit ta’sirida, irsiylanmaydi"
+  ],
+  [
+   "Kombinativ o‘zgaruvchanlik",
+   "Genlarning yangi birikishi"
+  ],
+  [
+   "Gen mutatsiyasi",
+   "Nukleotidlar ketma-ketligi o‘zgarishi"
+  ],
+  [
+   "Xromosoma mutatsiyasi",
+   "Xromosoma bo‘lagi yo‘qolishi, ag‘darilishi, ko‘chishi"
+  ],
+  [
+   "Genom mutatsiyasi",
+   "Xromosomalar soni o‘zgarishi, masalan poliploidiya"
+  ],
+  [
+   "Reaksiya normasi",
+   "Belgining muhitga qarab o‘zgarish chegarasi"
+  ],
+  [
+   "Geterozis",
+   "Birinchi avlod duragaylarining kuchliligi"
+  ],
+  [
+   "Inbriding",
+   "Yaqin qarindosh chatishtirish"
+  ],
+  [
+   "Gomologik qatorlar qonuni",
+   "N. Vavilov: yaqin turlarda o‘xshash o‘zgaruvchanlik"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Qoraygan teri bolaga o‘tadi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Gen — harf, xromosoma — sahifa, genom — butun kitoblar soni."
+  ]
+ ],
+ "11": [
+  [
+   "Hardi–Vaynberg",
+   "p² + 2pq + q² = 1"
+  ],
+  [
+   "Genlar dreyfi",
+   "Kichik populyatsiyada chastotaning tasodifiy o‘zgarishi"
+  ],
+  [
+   "Genlar oqimi",
+   "Migratsiya orqali allel almashinuvi"
+  ],
+  [
+   "Stabillashtiruvchi tanlanish",
+   "O‘rtacha belgini saqlaydi"
+  ],
+  [
+   "Harakatlantiruvchi tanlanish",
+   "O‘rtachani bir tomonga siljitadi"
+  ],
+  [
+   "Dizruptiv tanlanish",
+   "Ikki chet belgini saqlaydi"
+  ],
+  [
+   "Asoschi samarasi",
+   "Yangi populyatsiyani oz individ boshlashi"
+  ],
+  [
+   "Shisha bo‘g‘zi samarasi",
+   "Son keskin kamayib, xilma-xillik yo‘qolishi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Dominant fenotipni p² deb olish: p² + 2pq."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Doim retsessivdan boshlang: q² → q → p."
+  ]
+ ],
+ "12": [
+  [
+   "Divergensiya",
+   "Belgilarning ajralishi"
+  ],
+  [
+   "Konvergensiya",
+   "Uzoq turlarning o‘xshash muhitda o‘xshab qolishi"
+  ],
+  [
+   "Gomologik a’zolar",
+   "Kelib chiqishi bir: odam qo‘li va kit suzgichi"
+  ],
+  [
+   "Analogik a’zolar",
+   "Vazifasi bir: qush va kapalak qanoti"
+  ],
+  [
+   "Rudiment",
+   "Ahamiyatini yo‘qotgan a’zo: ko‘richak o‘simtasi"
+  ],
+  [
+   "Atavizm",
+   "Ajdod belgisining ayrim individda paydo bo‘lishi"
+  ],
+  [
+   "Aromorfoz",
+   "Tuzilish darajasini ko‘taruvchi yirik o‘zgarish"
+  ],
+  [
+   "Idioadaptatsiya",
+   "Muayyan muhitga xususiy moslanish"
+  ],
+  [
+   "Biogenetik qonun",
+   "Ontogenez filogenezning qisqa takrori"
+  ],
+  [
+   "Geografik tur hosil bo‘lish",
+   "To‘siq bilan ajralgan populyatsiyalarda"
+  ],
+  [
+   "Mimikriya",
+   "Himoyasiz turning himoyalangan turga o‘xshashi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Rudiment hammada bor, atavizm ayrim odamda."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "GOmolog — GEnetik kelib chiqish, ANalog — ANiq vazifa."
+  ]
+ ],
+ "13": [
+  [
+   "Produtsent",
+   "Organik modda yaratuvchi: o‘simlik"
+  ],
+  [
+   "Konsument",
+   "Tayyor organik modda iste’molchisi"
+  ],
+  [
+   "Redutsent",
+   "Parchalovchi: bakteriya, zamburug‘"
+  ],
+  [
+   "Lindeman qoidasi",
+   "Keyingi pog‘onaga o‘rtacha 10% energiya"
+  ],
+  [
+   "Mutualizm",
+   "Ikkala tomonga foydali"
+  ],
+  [
+   "Kommensalizm",
+   "Biriga foydali, boshqasiga befarq"
+  ],
+  [
+   "Parazitizm",
+   "Biri ikkinchisi hisobiga yashaydi"
+  ],
+  [
+   "Limitlovchi omil",
+   "Eng yetishmayotgan yoki me’yordan oshgan omil"
+  ],
+  [
+   "Ekologik nisha",
+   "Turning muhitdagi o‘rni va vazifasi"
+  ],
+  [
+   "Birlamchi suksessiya",
+   "Jonsiz joyda (qoya, lava) boshlanadi"
+  ],
+  [
+   "Ikkilamchi suksessiya",
+   "Buzilgan jamoa o‘rnida, tuproq bor"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Energiya aylanadi deyish: modda aylanadi, energiya oqadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Yuqoriga — 10 ga bo‘l, pastga — 10 ga ko‘paytir."
+  ]
+ ],
+ "14": [
+  [
+   "Gripp",
+   "virus"
+  ],
+  [
+   "Sil",
+   "bakteriya"
+  ],
+  [
+   "Bezgak",
+   "bir hujayrali (plazmodiy)"
+  ],
+  [
+   "Kal kasalligi",
+   "zamburug‘"
+  ],
+  [
+   "Askaridoz",
+   "yumaloq chuvalchang"
+  ],
+  [
+   "Bakteriofag",
+   "Bakteriyani zararlaydigan virus"
+  ],
+  [
+   "Kapsid",
+   "Virusning oqsil qobig‘i"
+  ],
+  [
+   "Spora (bakteriyada)",
+   "Noqulay sharoitga chidash shakli"
+  ],
+  [
+   "Sianobakteriya",
+   "Fotosintez qiluvchi prokariot"
+  ],
+  [
+   "Infuzoriya tufelka",
+   "Ikki yadroli, kipriklar bilan harakatlanadi"
+  ],
+  [
+   "Yashil evglena",
+   "Yorug‘da avtotrof, qorong‘ida geterotrof"
+  ],
+  [
+   "Bezgak chivini",
+   "Anofeles"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Virusni antibiotik bilan davolash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Bakteriya sporasi — himoya, zamburug‘ sporasi — ko‘payish."
+  ]
+ ],
+ "15": [
+  [
+   "Ksilema",
+   "Suv va mineral moddani yuqoriga olib chiqadi"
+  ],
+  [
+   "Floema",
+   "Organik moddani bargdan tashiydi"
+  ],
+  [
+   "Kambiy",
+   "Poyaning eniga o‘sishini ta’minlaydi"
+  ],
+  [
+   "Og‘izchalar",
+   "Gaz almashinuvi va suv bug‘latish"
+  ],
+  [
+   "Ildiz tukchalari",
+   "Suv shimish yuzasini oshiradi"
+  ],
+  [
+   "Transpiratsiya",
+   "Barg orqali suv bug‘lanishi"
+  ],
+  [
+   "Ildizpoya",
+   "Yer ostida gorizontal o‘suvchi novda: ajriq"
+  ],
+  [
+   "Ildizmeva",
+   "Shakli o‘zgargan ildiz: sabzi"
+  ],
+  [
+   "Piyozbosh",
+   "Poyasi kalta, zaxirasi etdor barglarda"
+  ],
+  [
+   "Fototropizm",
+   "Yorug‘likka qarab o‘sish"
+  ],
+  [
+   "Auksin",
+   "Hujayra cho‘zilishini tezlashtiruvchi gormon"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Kartoshka tugunagini ildizmeva deyish: u novda."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "KSilema — KO‘tariladi (suv), FLoema — \"FOyda\" (shakar) pastga."
+  ]
+ ],
+ "16": [
+  [
+   "Karam",
+   "karamdoshlar"
+  ],
+  [
+   "Olma",
+   "ra’nodoshlar"
+  ],
+  [
+   "No‘xat",
+   "dukkakdoshlar"
+  ],
+  [
+   "Kartoshka",
+   "ituzumdoshlar"
+  ],
+  [
+   "Kungaboqar",
+   "qoqio‘tdoshlar"
+  ],
+  [
+   "Bug‘doy",
+   "bug‘doydoshlar"
+  ],
+  [
+   "Lola",
+   "loladoshlar"
+  ],
+  [
+   "G‘o‘za",
+   "gulxayridoshlar"
+  ],
+  [
+   "Olma",
+   "soxta meva (olma)"
+  ],
+  [
+   "O‘rik",
+   "danakli"
+  ],
+  [
+   "No‘xat",
+   "dukkak"
+  ],
+  [
+   "Karam",
+   "qo‘zoq"
+  ],
+  [
+   "Kungaboqar",
+   "pistacha"
+  ],
+  [
+   "Bug‘doy",
+   "don"
+  ],
+  [
+   "Pomidor",
+   "rezavor"
+  ],
+  [
+   "Qo‘sh urug‘lanish",
+   "2n murtak va 3n endosperm"
+  ],
+  [
+   "Yo‘sinda ustun nasl",
+   "Gametofit (n)"
+  ],
+  [
+   "Qirqquloqda ustun nasl",
+   "Sporofit (2n)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "No‘xat mevasini qo‘zoq deyish: dukkak."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Dukkakda to‘siq yo‘q, qo‘zoqda to‘siq bor."
+  ]
+ ],
+ "17": [
+  [
+   "Gidra",
+   "kovakichlilar"
+  ],
+  [
+   "Planariya",
+   "yassi chuvalchanglar"
+  ],
+  [
+   "Askarida",
+   "yumaloq chuvalchanglar"
+  ],
+  [
+   "Yomg‘ir chuvalchangi",
+   "halqali chuvalchanglar"
+  ],
+  [
+   "Shilliqqurt",
+   "mollyuskalar"
+  ],
+  [
+   "Chigirtka",
+   "bo‘g‘imoyoqlilar"
+  ],
+  [
+   "Dengiz yulduzi",
+   "ignaterililar"
+  ],
+  [
+   "Hasharotlar",
+   "3 juft yurish oyog‘i, traxeya"
+  ],
+  [
+   "O‘rgimchaksimonlar",
+   "4 juft yurish oyog‘i, mo‘ylovi yo‘q"
+  ],
+  [
+   "Qisqichbaqasimonlar",
+   "2 juft mo‘ylov, jabra"
+  ],
+  [
+   "Kapalak",
+   "to‘liq o‘zgarish"
+  ],
+  [
+   "Suvarak",
+   "chala o‘zgarish"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "O‘rgimchakni hasharot deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Yopiq qon aylanish — halqali chuvalchang, ochiq — bo‘g‘imoyoqli."
+  ]
+ ],
+ "18": [
+  [
+   "Baliq",
+   "2 kamerali"
+  ],
+  [
+   "Baqa",
+   "3 kamerali, to‘siqsiz"
+  ],
+  [
+   "Kaltakesak",
+   "3 kamerali, qorinchada chala to‘siq"
+  ],
+  [
+   "Kaptar",
+   "4 kamerali, o‘ng aorta yoyi"
+  ],
+  [
+   "Quyon",
+   "4 kamerali, chap aorta yoyi"
+  ],
+  [
+   "Ko‘rshapalak",
+   "qo‘lqanotlilar"
+  ],
+  [
+   "Kit",
+   "kitsimonlar"
+  ],
+  [
+   "Quyon",
+   "quyonsimonlar"
+  ],
+  [
+   "Bo‘ri",
+   "yirtqichlar"
+  ],
+  [
+   "Yexidna",
+   "bir teshiklilar"
+  ],
+  [
+   "Kenguru",
+   "xaltalilar"
+  ],
+  [
+   "Amniotlar",
+   "Reptiliya, qush, sutemizuvchi"
+  ],
+  [
+   "Yon chiziq",
+   "Baliqda suv oqimini sezish"
+  ],
+  [
+   "Qo‘sh nafas",
+   "Qushda havo ikki marta o‘pkadan o‘tadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Pingvin qush emas deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Timsoh — reptiliya, lekin yuragi 4 kamerali."
+  ]
+ ],
+ "19": [
+  [
+   "Eritrotsit",
+   "Kislorod tashiydi, yetilgani yadrosiz"
+  ],
+  [
+   "Leykotsit",
+   "Himoya vazifasi"
+  ],
+  [
+   "Trombotsit",
+   "Qon ivishida qatnashadi"
+  ],
+  [
+   "Plazma",
+   "Qonning suyuq qismi, taxminan 55%"
+  ],
+  [
+   "Fibrinogen",
+   "Ivishda ipsimon oqsilga aylanadi"
+  ],
+  [
+   "Rezus-omil",
+   "Eritrotsit sirtidagi antigen"
+  ],
+  [
+   "Osteotsit",
+   "Suyak hujayrasi"
+  ],
+  [
+   "Sinovial suyuqlik",
+   "Bo‘g‘im yuzalarini moylaydi"
+  ],
+  [
+   "I (0)",
+   "A ham, B ham yo‘q"
+  ],
+  [
+   "II (A)",
+   "A"
+  ],
+  [
+   "III (B)",
+   "B"
+  ],
+  [
+   "IV (AB)",
+   "A va B"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "I guruh hammadan qon oladi deyish: u hammaga beradi, faqat I dan oladi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "IV — \"hammadan oladi\", I — \"hammaga beradi\" (eritrotsit bo‘yicha)."
+  ]
+ ],
+ "20": [
+  [
+   "Katta qon aylanish doirasi",
+   "Chap qorinchadan boshlanib, o‘ng bo‘lmachada tugaydi"
+  ],
+  [
+   "Kichik qon aylanish doirasi",
+   "O‘ng qorinchadan boshlanib, chap bo‘lmachada tugaydi"
+  ],
+  [
+   "O‘pka arteriyasi",
+   "Venoz qon oqadi"
+  ],
+  [
+   "O‘pka venasi",
+   "Arterial qon oqadi"
+  ],
+  [
+   "Alveola",
+   "O‘pkada gaz almashinuvi joyi"
+  ],
+  [
+   "Diafragma",
+   "Asosiy nafas muskuli"
+  ],
+  [
+   "O‘pkaning tiriklik sig‘imi",
+   "Chuqur nafasdan keyin chiqariladigan eng ko‘p havo"
+  ],
+  [
+   "Nefron",
+   "Buyrakning tuzilish va ish birligi"
+  ],
+  [
+   "Birlamchi siydik",
+   "Kuniga taxminan 150–180 l"
+  ],
+  [
+   "Ikkilamchi siydik",
+   "Kuniga taxminan 1,5 l"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Hamma arteriyada arterial qon oqadi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Arteriya — yurakdan ketadi, vena — yurakka keladi."
+  ]
+ ],
+ "21": [
+  [
+   "Vitamin A",
+   "shabko‘rlik"
+  ],
+  [
+   "Vitamin B₁",
+   "beri-beri"
+  ],
+  [
+   "Vitamin C",
+   "singa (lavsha)"
+  ],
+  [
+   "Vitamin D",
+   "raxit"
+  ],
+  [
+   "Vitamin B₁₂",
+   "kamqonlik"
+  ],
+  [
+   "Vitamin K",
+   "qon ivishi buzilishi"
+  ],
+  [
+   "Vitamin PP (B₃)",
+   "pellagra"
+  ],
+  [
+   "Amilaza",
+   "kraxmal"
+  ],
+  [
+   "Pepsin",
+   "oqsil (oshqozonda)"
+  ],
+  [
+   "Tripsin",
+   "oqsil (ichakda)"
+  ],
+  [
+   "Lipaza",
+   "yog‘"
+  ],
+  [
+   "Laktaza",
+   "sut shakari"
+  ],
+  [
+   "O‘t suyuqligi",
+   "Yog‘ni mayda tomchilarga ajratadi, fermenti yo‘q"
+  ],
+  [
+   "Ingichka ichak vorsinkalari",
+   "So‘rilish yuzasini oshiradi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "O‘t suyuqligi yog‘ni ferment sifatida parchalaydi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Yog‘da eriydigan vitaminlar: A, D, E, K."
+  ]
+ ],
+ "22": [
+  [
+   "Insulin",
+   "me’da osti bezi"
+  ],
+  [
+   "Tiroksin",
+   "qalqonsimon bez"
+  ],
+  [
+   "Adrenalin",
+   "buyrak usti bezi mag‘iz qismi"
+  ],
+  [
+   "O‘sish gormoni",
+   "gipofiz"
+  ],
+  [
+   "Melatonin",
+   "epifiz"
+  ],
+  [
+   "Parathormon",
+   "qalqon oldi bezlari"
+  ],
+  [
+   "Miyacha",
+   "harakat muvozanati va muvofiqligi"
+  ],
+  [
+   "Uzunchoq miya",
+   "nafas va yurak markazlari"
+  ],
+  [
+   "Gipotalamus",
+   "harorat, ochlik, chanqoq"
+  ],
+  [
+   "Ensa bo‘lagi",
+   "ko‘rish"
+  ],
+  [
+   "Chakka bo‘lagi",
+   "eshitish"
+  ],
+  [
+   "Tayoqchalar",
+   "Qorong‘ida ko‘rish"
+  ],
+  [
+   "Kolbachalar",
+   "Rang ko‘rish"
+  ],
+  [
+   "Simpatik bo‘lim",
+   "Yurakni tezlashtiradi, qorachiqni kengaytiradi"
+  ],
+  [
+   "Parasimpatik bo‘lim",
+   "Yurakni sekinlashtiradi, hazmni kuchaytiradi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Insulin qondagi glukozani oshiradi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Simpatik — \"stress\", parasimpatik — \"dam olish\"."
+  ]
+ ],
+ "23": [
+  [
+   "Tabiiy faol immunitet",
+   "Kasallikdan keyin hosil bo‘ladi"
+  ],
+  [
+   "Sun’iy faol immunitet",
+   "Vaksinadan keyin hosil bo‘ladi"
+  ],
+  [
+   "Tabiiy passiv immunitet",
+   "Ona suti va yo‘ldosh orqali"
+  ],
+  [
+   "Sun’iy passiv immunitet",
+   "Tayyor zardob yuborilganda"
+  ],
+  [
+   "B-limfotsitlar",
+   "Antitana ishlab chiqarishga javobgar"
+  ],
+  [
+   "T-killerlar",
+   "Zararlangan hujayrani yo‘q qiladi"
+  ],
+  [
+   "Xotira hujayralari",
+   "Ikkilamchi javobni tezlashtiradi"
+  ],
+  [
+   "Allergiya",
+   "Zararsiz moddaga haddan ortiq immun javob"
+  ],
+  [
+   "Autoimmun kasallik",
+   "Immunitet o‘z to‘qimasiga hujum qiladi"
+  ],
+  [
+   "Edvard Jenner",
+   "Chechakka qarshi emlashni boshlagan"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Zardobni vaksina bilan aralashtirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Faol — o‘zi ishlaydi, passiv — tayyor oladi."
+  ]
+ ],
+ "24": [
+  [
+   "PZR (PCR)",
+   "DNK bo‘lagini probirkada ko‘paytirish"
+  ],
+  [
+   "Gel-elektroforez",
+   "DNK bo‘laklarini uzunligiga qarab ajratish"
+  ],
+  [
+   "Restriktaza",
+   "DNK ni ma’lum ketma-ketlikda kesuvchi ferment"
+  ],
+  [
+   "Ligaza",
+   "DNK bo‘laklarini ulovchi ferment"
+  ],
+  [
+   "Plazmida",
+   "Bakteriyadagi kichik halqali DNK, vektor"
+  ],
+  [
+   "CRISPR–Cas9",
+   "Yo‘naltiruvchi RNK bilan DNK ni kesish"
+  ],
+  [
+   "Sekvenirlash",
+   "Nukleotidlar ketma-ketligini o‘qish"
+  ],
+  [
+   "IFA (ELISA)",
+   "Antigen–antitana asosida moddani aniqlash"
+  ],
+  [
+   "GFP",
+   "Yashil nurlanuvchi oqsil, belgi sifatida"
+  ],
+  [
+   "Teskari transkripsiya",
+   "RNK dan DNK olish"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "PZR da oddiy polimeraza ishlatiladi deyish: issiqqa chidamlisi (Taq) kerak."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Restriktaza — qaychi, ligaza — yelim."
+  ]
+ ],
+ "25": [
+  [
+   "Promotor",
+   "RNK polimeraza birikadigan joy"
+  ],
+  [
+   "Operator",
+   "Repressor birikadigan joy"
+  ],
+  [
+   "Enhanser",
+   "Transkripsiyani uzoqdan kuchaytiruvchi ketma-ketlik"
+  ],
+  [
+   "DNK metillanishi",
+   "Odatda genni susaytiradi"
+  ],
+  [
+   "mikroRNK",
+   "mRNK ga birikib oqsil sintezini susaytiradi"
+  ],
+  [
+   "Ligand (signalda)",
+   "Retseptorga birikuvchi signal molekulasi"
+  ],
+  [
+   "sAMF",
+   "Ikkilamchi vositachi"
+  ],
+  [
+   "Kinaza",
+   "Oqsilga fosfat guruhi qo‘shuvchi ferment"
+  ],
+  [
+   "Onkogen",
+   "Haddan ortiq faollashib o‘smaga olib keluvchi gen"
+  ],
+  [
+   "O‘sma supressori",
+   "Bo‘linishni to‘xtatuvchi gen: p53"
+  ],
+  [
+   "Epigenetika",
+   "DNK ketma-ketligi o‘zgarmay gen faolligi o‘zgarishi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Hamma hujayrada har xil DNK bor deyish: DNK deyarli bir xil, ishlayotgan genlar boshqa."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Lak-operon: laktoza kelsa — \"eshik ochiladi\"."
+  ]
+ ],
+ "26": [
+  [
+   "Asetil-KoA",
+   "Krebs sikliga kiruvchi ikki uglerodli birikma"
+  ],
+  [
+   "Oksaloatsetat",
+   "Asetil-KoA bilan sitrat hosil qiladi"
+  ],
+  [
+   "Beta-oksidlanish",
+   "Yog‘ kislotalarini asetil-KoA gacha parchalash"
+  ],
+  [
+   "Glyukoneogenez",
+   "Uglevod bo‘lmagan moddadan glukoza sintezi"
+  ],
+  [
+   "Ornitin sikli",
+   "Jigarda ammiakni mochevinaga aylantirish"
+  ],
+  [
+   "Xemiosmos",
+   "H⁺ gradienti hisobiga ATP sintezi"
+  ],
+  [
+   "Bor effekti",
+   "pH pasaysa gemoglobin kislorodni osonroq beradi"
+  ],
+  [
+   "Km doimiysi",
+   "Tezlik yarim bo‘ladigan substrat konsentratsiyasi"
+  ],
+  [
+   "Saltator o‘tkazish",
+   "Impulsning Ranvye bo‘g‘imlari orasida sakrashi"
+  ],
+  [
+   "Atsetilxolin",
+   "Nerv-muskul sinapsi mediatori"
+  ],
+  [
+   "Sarkomer",
+   "Muskul qisqarish birligi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Zamonaviy 30–32 ATP bahoni maktab masalasida ishlatish: u yerda 38."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Karnitin — yog‘ kislotani mitoxondriyaga \"olib kiradigan aravacha\"."
+  ]
+ ]
+}

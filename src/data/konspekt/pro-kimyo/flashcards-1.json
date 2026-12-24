@@ -1,0 +1,444 @@
+{
+ "1": [
+  [
+   "Pauli prinsipi",
+   "Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi."
+  ],
+  [
+   "Hund qoidasi",
+   "Elektronlar pog‘onachada avval bittadan, parallel spin bilan joylashadi."
+  ],
+  [
+   "Klechkovskiy qoidasi",
+   "n + l kichigi oldin to‘ladi; teng bo‘lsa, n kichigi oldin."
+  ],
+  [
+   "Cr konfiguratsiyasi",
+   "[Ar]3d⁵4s¹"
+  ],
+  [
+   "Fe³⁺ konfiguratsiyasi",
+   "[Ar]3d⁵, 5 ta toq elektron."
+  ],
+  [
+   "4-pog‘onada ko‘pi bilan nechta elektron bor?",
+   "32 ta"
+  ],
+  [
+   "Cu ning tashqi konfiguratsiyasi?",
+   "3d¹⁰4s¹"
+  ],
+  [
+   "l = 3 qaysi pog‘onacha?",
+   "f"
+  ]
+ ],
+ "2": [
+  [
+   "Sterik son",
+   "σ-bog‘lar + taqsimlanmagan juftlar soni."
+  ],
+  [
+   "σ va π: uch bog’",
+   "1σ + 2π"
+  ],
+  [
+   "Bog‘ tartibi formulasi",
+   "(bog‘lovchi − bo‘shashtiruvchi elektronlar) / 2"
+  ],
+  [
+   "Nega O₂ paramagnit?",
+   "Molekulyar orbitallarida 2 ta toq elektron bor."
+  ],
+  [
+   "CO₂ nega qutbsiz?",
+   "Chiziqli va simmetrik, bog‘ dipollari bir-birini yo‘qotadi."
+  ],
+  [
+   "NH₃ ning shakli?",
+   "Trigonal piramida"
+  ],
+  [
+   "N₂ da bog‘ tartibi?",
+   "3"
+  ],
+  [
+   "BF₃ da gibridlanish?",
+   "sp²"
+  ]
+ ],
+ "3": [
+  [
+   "Gess qonuni",
+   "Reaksiya issiqligi faqat boshlang‘ich va oxirgi holatga bog‘liq."
+  ],
+  [
+   "ΔG < 0 nimani bildiradi?",
+   "Doimiy T va p da jarayon o‘z-o‘zidan borishi mumkin."
+  ],
+  [
+   "Q va ΔH bog‘lanishi",
+   "Q = −ΔH"
+  ],
+  [
+   "Entropiya tartibi",
+   "qattiq < suyuq < gaz"
+  ],
+  [
+   "ΔH > 0 va ΔS > 0",
+   "Reaksiya yuqori haroratda mumkin bo‘ladi."
+  ],
+  [
+   "ΔG formulasi?",
+   "ΔG = ΔH − TΔS"
+  ],
+  [
+   "Ekzotermikda ΔH ishorasi?",
+   "Manfiy"
+  ],
+  [
+   "O₂ gazining hosil bo‘lish entalpiyasi?",
+   "0"
+  ]
+ ],
+ "4": [
+  [
+   "Vant-Goff qoidasi",
+   "υ₂ = υ₁·γ^((t₂ − t₁)/10)"
+  ],
+  [
+   "Arrenius tenglamasi",
+   "k = A·e^(−Ea/RT)"
+  ],
+  [
+   "Cheklovchi bosqich",
+   "Ko‘p bosqichli reaksiyaning eng sekin bosqichi."
+  ],
+  [
+   "Katalizator nima qiladi?",
+   "Ea ni kamaytiradi, muvozanatni siljitmaydi."
+  ],
+  [
+   "Birinchi tartib belgisi",
+   "t½ boshlang‘ich konsentratsiyaga bog‘liq emas."
+  ],
+  [
+   "Katalizator ΔH ni o‘zgartiradimi?",
+   "Yo‘q"
+  ],
+  [
+   "Birinchi tartibda t½ formulasi?",
+   "0,693/k"
+  ],
+  [
+   "Reaksiya tartibi qanday aniqlanadi?",
+   "Tajribada"
+  ]
+ ],
+ "5": [
+  [
+   "Kc ifodasi",
+   "Mahsulotlar ko‘paytmasi / boshlang‘ich moddalar ko‘paytmasi, koeffitsient — daraja."
+  ],
+  [
+   "Kp va Kc",
+   "Kp = Kc·(RT)^Δn"
+  ],
+  [
+   "Q < K",
+   "Reaksiya o‘ngga boradi."
+  ],
+  [
+   "Bosim oshsa",
+   "Gaz mollari kam tomonga siljiydi."
+  ],
+  [
+   "Teskari reaksiya konstantasi",
+   "1/K"
+  ],
+  [
+   "K nimaga bog‘liq?",
+   "Haroratga"
+  ],
+  [
+   "Q > K bo‘lsa, siljish qaysi tomonga?",
+   "Chapga"
+  ],
+  [
+   "Katalizator muvozanatni siljitadimi?",
+   "Yo‘q"
+  ]
+ ],
+ "6": [
+  [
+   "Suvning ion ko‘paytmasi (25 °C)",
+   "10⁻¹⁴"
+  ],
+  [
+   "Bufer eritma",
+   "Kuchsiz kislota va uning tuzi; oz kislota yoki ishqor qo‘shilsa pH kam o‘zgaradi."
+  ],
+  [
+   "Genderson–Xasselbax",
+   "pH = pKa + lg([A⁻]/[HA])"
+  ],
+  [
+   "Cho‘kma sharti",
+   "Ionlar konsentratsiyalari ko‘paytmasi > Ksp"
+  ],
+  [
+   "Foizdan molyarga",
+   "C = 10·ω·ρ/M"
+  ],
+  [
+   "0,001 M HNO₃ da pH?",
+   "3"
+  ],
+  [
+   "Na₂CO₃ eritmasi muhiti?",
+   "Ishqoriy"
+  ],
+  [
+   "[A⁻] = [HA] bo‘lsa pH?",
+   "pKa ga teng"
+  ]
+ ],
+ "7": [
+  [
+   "Faradey qonuni",
+   "m = M·I·t/(z·F)"
+  ],
+  [
+   "EYuK",
+   "E°(katod) − E°(anod)"
+  ],
+  [
+   "Nernst (25 °C)",
+   "E = E° − (0,059/z)·lgQ"
+  ],
+  [
+   "NaCl eritmasi elektrolizi",
+   "H₂, Cl₂ va NaOH"
+  ],
+  [
+   "Protektor himoya",
+   "Temirga faolroq metall (Zn, Mg) ulash."
+  ],
+  [
+   "Katodda qanday jarayon boradi?",
+   "Qaytarilish"
+  ],
+  [
+   "AgNO₃ eritmasi elektrolizida anodda nima chiqadi?",
+   "O₂"
+  ],
+  [
+   "Daniel elementi EYuK i?",
+   "1,10 V"
+  ]
+ ],
+ "8": [
+  [
+   "Ligand",
+   "Markaziy ionga elektron juft berib birikkan ion yoki molekula."
+  ],
+  [
+   "SO₄²⁻ ga sifat reaksiyasi",
+   "BaCl₂ — kislotada erimaydigan oq cho‘kma."
+  ],
+  [
+   "Al(OH)₃ va ishqor",
+   "Ortiqcha ishqorda eriydi, chunki amfoter."
+  ],
+  [
+   "[Cu(NH₃)₄]²⁺ rangi",
+   "To‘q ko‘k"
+  ],
+  [
+   "AgCl va AgI farqi",
+   "AgCl NH₃ eritmasida eriydi, AgI amalda erimaydi."
+  ],
+  [
+   "Fe³⁺ uchun reaktiv?",
+   "KSCN, qizil rang"
+  ],
+  [
+   "K₃[Fe(CN)₆] da Fe ning oksidlanish darajasi?",
+   "+3"
+  ],
+  [
+   "BaSO₄ kislotada eriydimi?",
+   "Yo‘q"
+  ]
+ ],
+ "9": [
+  [
+   "Markovnikov qoidasi",
+   "HX ning H atomi vodorodi ko‘proq uglerodga birikadi."
+  ],
+  [
+   "Zaysev qoidasi",
+   "Ajralishda ko‘proq almashingan alken hosil bo‘ladi."
+  ],
+  [
+   "Xiral uglerod",
+   "To‘rt xil o‘rinbosarli uglerod atomi."
+  ],
+  [
+   "S_N1 tezligi",
+   "υ = k[RX], nukleofilga bog‘liq emas."
+  ],
+  [
+   "Orto/para yo‘naltiruvchilar",
+   "−OH, −NH₂, −CH₃, galogenlar"
+  ],
+  [
+   "−NO₂ qaysi holatga yo‘naltiradi?",
+   "Meta"
+  ],
+  [
+   "Eng barqaror karbokation?",
+   "Uchlamchi"
+  ],
+  [
+   "S_N2 da konfiguratsiya?",
+   "Aylanadi"
+  ]
+ ],
+ "10": [
+  [
+   "Davr raqami",
+   "Elektron pog‘onalar soni"
+  ],
+  [
+   "Guruh raqami (bosh guruhcha)",
+   "Tashqi pog‘onadagi elektronlar soni"
+  ],
+  [
+   "Metallmas quyi darajasi",
+   "Guruh raqami − 8"
+  ],
+  [
+   "Diagonal o‘xshashlik",
+   "Li–Mg, Be–Al, B–Si"
+  ],
+  [
+   "Neytronlar soni",
+   "N = A − Z"
+  ],
+  [
+   "Guruhda pastga radius qanday o‘zgaradi?",
+   "Ortadi"
+  ],
+  [
+   "Eng elektromanfiy element?",
+   "Ftor"
+  ],
+  [
+   "V guruh yuqori oksidi formulasi?",
+   "R₂O₅"
+  ]
+ ],
+ "11": [
+  [
+   "Mol formulalari",
+   "n = m/M = V/22,4 = N/N_A"
+  ],
+  [
+   "Ekvivalentlar qonuni",
+   "m₁/E₁ = m₂/E₂"
+  ],
+  [
+   "Nisbiy zichlik (H₂)",
+   "D = M/2"
+  ],
+  [
+   "Unum",
+   "amaliy massa / nazariy massa · 100%"
+  ],
+  [
+   "Cheklovchi reagent",
+   "n/koeffitsient qiymati eng kichik modda"
+  ],
+  [
+   "11,2 l gaz (n.sh.) necha mol?",
+   "0,5 mol"
+  ],
+  [
+   "H₂SO₄ ekvivalenti?",
+   "49"
+  ],
+  [
+   "Havoning o‘rtacha molyar massasi?",
+   "29 g/mol"
+  ]
+ ],
+ "12": [
+  [
+   "Fe + HCl",
+   "FeCl₂ + H₂"
+  ],
+  [
+   "Cu + konsentrlangan HNO₃",
+   "Cu(NO₃)₂ + NO₂ + H₂O"
+  ],
+  [
+   "Passivlanadigan metallar",
+   "Fe, Al, Cr (sovuq kons. H₂SO₄, HNO₃ da)"
+  ],
+  [
+   "Gaber usuli",
+   "N₂ + 3H₂ ⇄ 2NH₃, Fe katalizator"
+  ],
+  [
+   "KMnO₄ neytral muhitda",
+   "MnO₂, qo‘ng‘ir cho‘kma"
+  ],
+  [
+   "Fe + Cl₂ mahsuloti?",
+   "FeCl₃"
+  ],
+  [
+   "KMnO₄ kislotali muhitda nimaga aylanadi?",
+   "Mn²⁺"
+  ],
+  [
+   "Muvaqqat qattiqlik qanday yo‘qoladi?",
+   "Qaynatib"
+  ]
+ ],
+ "13": [
+  [
+   "Kumush ko‘zgu beradi",
+   "Aldegidlar, glukoza, chumoli kislota"
+  ],
+  [
+   "Biuret reaksiyasi",
+   "Peptid bog‘ — binafsha rang"
+  ],
+  [
+   "Kraxmalga reaktiv",
+   "Yod, ko‘k rang"
+  ],
+  [
+   "Polikondensatlanish",
+   "Kichik molekula (ko‘pincha suv) ajralishi bilan boradi"
+  ],
+  [
+   "Eterifikatsiya",
+   "Kislota + spirt ⇄ murakkab efir + suv"
+  ],
+  [
+   "Fenolga FeCl₃ qo‘shilsa?",
+   "Binafsha rang"
+  ],
+  [
+   "Ikkilamchi spirt oksidlansa?",
+   "Keton"
+  ],
+  [
+   "Yog‘ + ishqor?",
+   "Glitserin va sovun"
+  ]
+ ]
+}

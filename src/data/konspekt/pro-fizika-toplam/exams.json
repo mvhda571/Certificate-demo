@@ -1,0 +1,1302 @@
+{
+ "midterm": [
+  {
+   "q": "Jism 10 m/s bilan gorizontga 90° burchak ostida otildi (g = 10). Eng katta balandlik, m?",
+   "o": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "a": 0,
+   "e": "H = v₀²sin²α/(2g) = 5 m.",
+   "t": 1
+  },
+  {
+   "q": "v₀ = 6 m/s, a = 5 m/s². 8 s dagi yo‘l, m?",
+   "o": [
+    "208",
+    "368",
+    "46",
+    "48"
+   ],
+   "a": 0,
+   "e": "6·8 + 5·64/2 = 208 m.",
+   "t": 1
+  },
+  {
+   "q": "Jism 10 m/s bilan gorizontga 30° burchak ostida otildi (g = 10). Eng katta balandlik, m?",
+   "o": [
+    "2,5",
+    "5",
+    "1,25",
+    "2,25"
+   ],
+   "a": 2,
+   "e": "H = v₀²sin²α/(2g) = 1,25 m.",
+   "t": 1
+  },
+  {
+   "q": "R = 2 m, ω = 12 rad/s. Markazga intilma tezlanish, m/s²?",
+   "o": [
+    "288",
+    "24",
+    "6",
+    "576"
+   ],
+   "a": 0,
+   "e": "ω²R = 288.",
+   "t": 2
+  },
+  {
+   "q": "R = 3 m, ω = 12 rad/s. Chiziqli tezlik, m/s?",
+   "o": [
+    "36",
+    "432",
+    "4",
+    "72"
+   ],
+   "a": 0,
+   "e": "ωR = 36.",
+   "t": 2
+  },
+  {
+   "q": "R = 2 m, ω = 12 rad/s. Chiziqli tezlik, m/s?",
+   "o": [
+    "24",
+    "288",
+    "6",
+    "48"
+   ],
+   "a": 0,
+   "e": "ωR = 24.",
+   "t": 2
+  },
+  {
+   "q": "Gorizontal sirtda 9 kg jismga 18 N kuch ta’sir qilmoqda, μ = 0,1 (g = 10). Tezlanish, m/s²?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "a": 0,
+   "e": "(18 − 0,1·9·10)/9 = 1.",
+   "t": 3
+  },
+  {
+   "q": "“Tayanchga ta’sir kuchi nolga teng holat” — qaysi biriga mos?",
+   "o": [
+    "Guk qonuni",
+    "Nyuton 2-qonuni",
+    "Ishqalanish kuchi",
+    "Vaznsizlik"
+   ],
+   "a": 3,
+   "e": "Vaznsizlik — Tayanchga ta’sir kuchi nolga teng holat.",
+   "t": 3
+  },
+  {
+   "q": "“Nyuton 3-qonuni” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ta’sir va aks ta’sir teng va qarama-qarshi",
+    "F = kx",
+    "F = μN",
+    "F = ma"
+   ],
+   "a": 0,
+   "e": "Nyuton 3-qonuni — Ta’sir va aks ta’sir teng va qarama-qarshi.",
+   "t": 3
+  },
+  {
+   "q": "1 kg va 4 m/s jism tinch turgan 8 kg jismga yopishib qoldi. Umumiy tezlik, m/s?",
+   "o": [
+    "0,5",
+    "0,44",
+    "2",
+    "4"
+   ],
+   "a": 1,
+   "e": "1·4/(1 + 8) = 0,44.",
+   "t": 4
+  },
+  {
+   "q": "“N = A/t = F·v” — qaysi biriga mos?",
+   "o": [
+    "Impuls",
+    "Quvvat",
+    "Ish",
+    "Noelastik to‘qnashuv"
+   ],
+   "a": 1,
+   "e": "Quvvat — N = A/t = F·v.",
+   "t": 4
+  },
+  {
+   "q": "“Tashqi kuchlar yig‘indisi 0 bo‘lgan sistemada” — qaysi biriga mos?",
+   "o": [
+    "Kinetik energiya",
+    "Impuls saqlanishi",
+    "Potensial energiya (og‘irlik)",
+    "Noelastik to‘qnashuv"
+   ],
+   "a": 1,
+   "e": "Impuls saqlanishi — Tashqi kuchlar yig‘indisi 0 bo‘lgan sistemada.",
+   "t": 4
+  },
+  {
+   "q": "Jism havoda 78 N, suvda 68 N (g = 10). Zichligi, kg/m³?",
+   "o": [
+    "7800",
+    "6800",
+    "128",
+    "15 600"
+   ],
+   "a": 0,
+   "e": "F_A = 10 N. ρ = 1000·78/10 = 7800.",
+   "t": 5
+  },
+  {
+   "q": "Suvda 37 m chuqurlikdagi gidrostatik bosim (g = 10), kPa?",
+   "o": [
+    "37",
+    "3700",
+    "470",
+    "370"
+   ],
+   "a": 3,
+   "e": "1000·10·37 Pa = 370 kPa. Atmosfera bosimi hisobga olinmagan.",
+   "t": 5
+  },
+  {
+   "q": "“Arximed kuchi” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "p + ρv²/2 + ρgh = const",
+    "Siqib chiqarilgan suyuqlik og‘irligiga teng",
+    "S₁v₁ = S₂v₂",
+    "Jism zichligi suyuqliknikidan kichik"
+   ],
+   "a": 1,
+   "e": "Arximed kuchi — Siqib chiqarilgan suyuqlik og‘irligiga teng.",
+   "t": 5
+  },
+  {
+   "q": "To‘lqin tezligi 1500 m/s, uzunligi 1,7 m. Chastota, Hz?",
+   "o": [
+    "2550",
+    "1764,8",
+    "0,0011",
+    "882,4"
+   ],
+   "a": 3,
+   "e": "ν = v/λ = 882,4 Hz.",
+   "t": 6
+  },
+  {
+   "q": "“Muvozanatdan eng katta og‘ish” — qaysi biriga mos?",
+   "o": [
+    "To‘lqin uzunligi",
+    "Bo‘ylama to‘lqin",
+    "Rezonans",
+    "Amplituda"
+   ],
+   "a": 3,
+   "e": "Amplituda — Muvozanatdan eng katta og‘ish.",
+   "t": 6
+  },
+  {
+   "q": "To‘lqin tezligi 340 m/s, uzunligi 1,7 m. Chastota, Hz?",
+   "o": [
+    "200",
+    "578",
+    "400",
+    "0,005"
+   ],
+   "a": 0,
+   "e": "ν = v/λ = 200 Hz.",
+   "t": 6
+  },
+  {
+   "q": "“p = (1/3)n·m₀·v²” — qaysi biriga mos?",
+   "o": [
+    "Absolyut nol",
+    "Temperatura ma’nosi",
+    "MKT asosiy tenglamasi",
+    "O‘rtacha kvadratik tezlik"
+   ],
+   "a": 2,
+   "e": "MKT asosiy tenglamasi — p = (1/3)n·m₀·v².",
+   "t": 7
+  },
+  {
+   "q": "Harorat 127 °C. Kelvinda?",
+   "o": [
+    "227",
+    "146",
+    "400",
+    "673"
+   ],
+   "a": 2,
+   "e": "127 + 273 = 400.",
+   "t": 7
+  },
+  {
+   "q": "Harorat -23 °C. Kelvinda?",
+   "o": [
+    "77",
+    "250",
+    "296",
+    "523"
+   ],
+   "a": 1,
+   "e": "−23 + 273 = 250.",
+   "t": 7
+  },
+  {
+   "q": "p = const. 27 °C da 8 l gaz 327 °C gacha isitildi. Yangi hajm, l?",
+   "o": [
+    "96,89",
+    "9",
+    "16",
+    "32"
+   ],
+   "a": 2,
+   "e": "8·600/300 = 16 l. Harorat kelvinda.",
+   "t": 8
+  },
+  {
+   "q": "T = const. Gaz 28 l dan 7 l gacha siqildi, dastlabki bosim 100 kPa. Oxirgi bosim, kPa?",
+   "o": [
+    "25",
+    "104",
+    "800",
+    "400"
+   ],
+   "a": 3,
+   "e": "p₁V₁ = p₂V₂: 100·4 = 400.",
+   "t": 8
+  },
+  {
+   "q": "“8,31 J/(mol·K)” — qaysi biriga mos?",
+   "o": [
+    "Gey-Lyussak qonuni",
+    "Mendeleyev–Klapeyron tenglamasi",
+    "Sharl qonuni",
+    "Universal gaz doimiysi"
+   ],
+   "a": 3,
+   "e": "Universal gaz doimiysi — 8,31 J/(mol·K).",
+   "t": 8
+  },
+  {
+   "q": "Isitgich 227 °C, sovitgich 27 °C. Karno FIK, %?",
+   "o": [
+    "40",
+    "88,1",
+    "60",
+    "20"
+   ],
+   "a": 0,
+   "e": "(500 − 300)/500 = 40%.",
+   "t": 9
+  },
+  {
+   "q": "Isitgich 627 °C, sovitgich 177 °C. Karno FIK, %?",
+   "o": [
+    "71,8",
+    "50",
+    "55",
+    "25"
+   ],
+   "a": 1,
+   "e": "(900 − 450)/900 = 50%.",
+   "t": 9
+  },
+  {
+   "q": "Bir atomli gaz izobarik kengayib 900 J ish bajardi. Olingan issiqlik, J?",
+   "o": [
+    "1350",
+    "900",
+    "1800",
+    "2250"
+   ],
+   "a": 3,
+   "e": "ΔU = 1,5A = 1350, Q = 2,5A = 2250 J.",
+   "t": 9
+  },
+  {
+   "q": "4 kg 0 °C muzni 20 °C suvga aylantirish uchun issiqlik, kJ (λ = 330 kJ/kg, c = 4,2)?",
+   "o": [
+    "1320",
+    "336",
+    "1656",
+    "1824"
+   ],
+   "a": 2,
+   "e": "4·330 + 4·4,2·20 = 1656 kJ.",
+   "t": 10
+  },
+  {
+   "q": "1 kg 0 °C muzni 10 °C suvga aylantirish uchun issiqlik, kJ (λ = 330 kJ/kg, c = 4,2)?",
+   "o": [
+    "372",
+    "330",
+    "42",
+    "414"
+   ],
+   "a": 0,
+   "e": "1·330 + 1·4,2·10 = 372 kJ.",
+   "t": 10
+  },
+  {
+   "q": "2 kg 70 °C li suv 1 kg 10 °C li suv bilan aralashdi (isrofsiz). Oxirgi harorat, °C?",
+   "o": [
+    "40",
+    "50",
+    "60",
+    "30"
+   ],
+   "a": 1,
+   "e": "(2·70 + 1·10)/3 = 50.",
+   "t": 10
+  },
+  {
+   "q": "“φ = kq/r” — qaysi biriga mos?",
+   "o": [
+    "Nuqtaviy zaryad maydoni",
+    "Kulon qonuni",
+    "Elementar zaryad",
+    "Nuqtaviy zaryad potensiali"
+   ],
+   "a": 3,
+   "e": "Nuqtaviy zaryad potensiali — φ = kq/r.",
+   "t": 11
+  },
+  {
+   "q": "“Nuqtaviy zaryad potensiali” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "1,6·10⁻¹⁹ Kl",
+    "E = kq/r²",
+    "F = k|q₁q₂|/(εr²)",
+    "φ = kq/r"
+   ],
+   "a": 3,
+   "e": "Nuqtaviy zaryad potensiali — φ = kq/r.",
+   "t": 11
+  },
+  {
+   "q": "q = 3 nKl zaryaddan 0,3 m masofadagi maydon kuchlanganligi (k = 9·10⁹), V/m?",
+   "o": [
+    "90",
+    "300",
+    "600",
+    "33,33"
+   ],
+   "a": 1,
+   "e": "kq/r² = 9·3/0,09 = 300.",
+   "t": 11
+  },
+  {
+   "q": "C = 20 mkF, U = 300 V. Kondensator energiyasi, mJ?",
+   "o": [
+    "1800",
+    "3",
+    "900",
+    "450"
+   ],
+   "a": 2,
+   "e": "CU²/2 = 900 mJ.",
+   "t": 12
+  },
+  {
+   "q": "C = 1 mkF, U = 400 V. Kondensator energiyasi, mJ?",
+   "o": [
+    "160",
+    "80",
+    "0,2",
+    "40"
+   ],
+   "a": 1,
+   "e": "CU²/2 = 80 mJ.",
+   "t": 12
+  },
+  {
+   "q": "“Manbadan uzilgan kondensator” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "q o‘zgarmas",
+    "C = q/U",
+    "1/C = 1/C₁ + 1/C₂, q bir xil",
+    "U o‘zgarmas"
+   ],
+   "a": 0,
+   "e": "Manbadan uzilgan kondensator — q o‘zgarmas.",
+   "t": 12
+  },
+  {
+   "q": "“Qisqa tutashuv toki” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ketma-ket ulanadi, qarshiligi kichik",
+    "I = q/t",
+    "E/r",
+    "I = U/R"
+   ],
+   "a": 2,
+   "e": "Qisqa tutashuv toki — E/r.",
+   "t": 13
+  },
+  {
+   "q": "“Tok bir xil, kuchlanishlar qo‘shiladi” — qaysi biriga mos?",
+   "o": [
+    "Ketma-ket ulashda",
+    "Ampermetr",
+    "Joul–Lens qonuni",
+    "Butun zanjir uchun Om"
+   ],
+   "a": 0,
+   "e": "Ketma-ket ulashda — Tok bir xil, kuchlanishlar qo‘shiladi.",
+   "t": 13
+  },
+  {
+   "q": "“I = E/(R + r)” — qaysi biriga mos?",
+   "o": [
+    "Qisqa tutashuv toki",
+    "Solishtirma qarshilik",
+    "Butun zanjir uchun Om",
+    "Parallel ulashda"
+   ],
+   "a": 2,
+   "e": "Butun zanjir uchun Om — I = E/(R + r).",
+   "t": 13
+  }
+ ],
+ "final": [
+  {
+   "q": "v₀ = 3 m/s, a = 3 m/s². 8 s dagi yo‘l, m?",
+   "o": [
+    "216",
+    "27",
+    "120",
+    "24"
+   ],
+   "a": 2,
+   "e": "3·8 + 3·64/2 = 120 m.",
+   "t": 1
+  },
+  {
+   "q": "“Boshlang‘ich va oxirgi nuqtani tutashtiruvchi vektor” — qaysi biriga mos?",
+   "o": [
+    "x(t) grafigi og‘maligi",
+    "v(t) grafigi ostidagi yuza",
+    "Erkin tushish",
+    "Ko‘chish"
+   ],
+   "a": 3,
+   "e": "Ko‘chish — Boshlang‘ich va oxirgi nuqtani tutashtiruvchi vektor.",
+   "t": 1
+  },
+  {
+   "q": "“Tezlanish” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Boshlang‘ich va oxirgi nuqtani tutashtiruvchi vektor",
+    "O‘lchamini shu masalada hisobga olmasa bo‘ladigan jism",
+    "Faqat og‘irlik kuchi ta’siridagi harakat",
+    "Tezlikning vaqt birligidagi o‘zgarishi"
+   ],
+   "a": 3,
+   "e": "Tezlanish — Tezlikning vaqt birligidagi o‘zgarishi.",
+   "t": 1
+  },
+  {
+   "q": "“Moduli o‘zgarmas, yo‘nalishi o‘zgaradi” — qaysi biriga mos?",
+   "o": [
+    "Tekis aylanma harakatda tezlik",
+    "Chiziqli tezlik",
+    "Davr",
+    "Burchak tezlik"
+   ],
+   "a": 0,
+   "e": "Tekis aylanma harakatda tezlik — Moduli o‘zgarmas, yo‘nalishi o‘zgaradi.",
+   "t": 2
+  },
+  {
+   "q": "“Davr” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Moduli o‘zgarmas, yo‘nalishi o‘zgaradi",
+    "Vaqt birligidagi aylanishlar soni",
+    "Bir marta to‘liq aylanish vaqti",
+    "a = v²/R"
+   ],
+   "a": 2,
+   "e": "Davr — Bir marta to‘liq aylanish vaqti.",
+   "t": 2
+  },
+  {
+   "q": "R = 3 m, ω = 8 rad/s. Markazga intilma tezlanish, m/s²?",
+   "o": [
+    "24",
+    "192",
+    "2,67",
+    "384"
+   ],
+   "a": 1,
+   "e": "ω²R = 192.",
+   "t": 2
+  },
+  {
+   "q": "“F = ma” — qaysi biriga mos?",
+   "o": [
+    "Butun olam tortishishi",
+    "Nyuton 3-qonuni",
+    "Guk qonuni",
+    "Nyuton 2-qonuni"
+   ],
+   "a": 3,
+   "e": "Nyuton 2-qonuni — F = ma.",
+   "t": 3
+  },
+  {
+   "q": "Gorizontal sirtda 9 kg jismga 36 N kuch ta’sir qilmoqda, μ = 0,3 (g = 10). Tezlanish, m/s²?",
+   "o": [
+    "4",
+    "7",
+    "2",
+    "1"
+   ],
+   "a": 3,
+   "e": "(36 − 0,3·9·10)/9 = 1.",
+   "t": 3
+  },
+  {
+   "q": "Gorizontal sirtda 3 kg jismga 21 N kuch ta’sir qilmoqda, μ = 0,4 (g = 10). Tezlanish, m/s²?",
+   "o": [
+    "7",
+    "3",
+    "11",
+    "4"
+   ],
+   "a": 1,
+   "e": "(21 − 0,4·3·10)/3 = 3.",
+   "t": 3
+  },
+  {
+   "q": "“Impuls ham, kinetik energiya ham saqlanadi” — qaysi biriga mos?",
+   "o": [
+    "Kinetik energiya",
+    "Kuch impulsi",
+    "Potensial energiya (prujina)",
+    "Elastik to‘qnashuv"
+   ],
+   "a": 3,
+   "e": "Elastik to‘qnashuv — Impuls ham, kinetik energiya ham saqlanadi.",
+   "t": 4
+  },
+  {
+   "q": "“Potensial energiya (og‘irlik)” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "FΔt = Δp",
+    "mgh",
+    "kx²/2",
+    "p = mv"
+   ],
+   "a": 1,
+   "e": "Potensial energiya (og‘irlik) — mgh.",
+   "t": 4
+  },
+  {
+   "q": "“mgh” — qaysi biriga mos?",
+   "o": [
+    "Noelastik to‘qnashuv",
+    "Impuls saqlanishi",
+    "Elastik to‘qnashuv",
+    "Potensial energiya (og‘irlik)"
+   ],
+   "a": 3,
+   "e": "Potensial energiya (og‘irlik) — mgh.",
+   "t": 4
+  },
+  {
+   "q": "Suvda 22 m chuqurlikdagi gidrostatik bosim (g = 10), kPa?",
+   "o": [
+    "22",
+    "2200",
+    "220",
+    "320"
+   ],
+   "a": 2,
+   "e": "1000·10·22 Pa = 220 kPa. Atmosfera bosimi hisobga olinmagan.",
+   "t": 5
+  },
+  {
+   "q": "Jism havoda 50 N, suvda 30 N (g = 10). Zichligi, kg/m³?",
+   "o": [
+    "1500",
+    "400",
+    "2500",
+    "5000"
+   ],
+   "a": 2,
+   "e": "F_A = 20 N. ρ = 1000·50/20 = 2500.",
+   "t": 5
+  },
+  {
+   "q": "Suvda 25 m chuqurlikdagi gidrostatik bosim (g = 10), kPa?",
+   "o": [
+    "250",
+    "25",
+    "2500",
+    "350"
+   ],
+   "a": 0,
+   "e": "1000·10·25 Pa = 250 kPa. Atmosfera bosimi hisobga olinmagan.",
+   "t": 5
+  },
+  {
+   "q": "To‘lqin tezligi 200 m/s, uzunligi 4 m. Chastota, Hz?",
+   "o": [
+    "800",
+    "50",
+    "100",
+    "0,02"
+   ],
+   "a": 1,
+   "e": "ν = v/λ = 50 Hz.",
+   "t": 6
+  },
+  {
+   "q": "k = 900 N/m, m = 1 kg, A = 0,1 m. Eng katta tezlik, m/s?",
+   "o": [
+    "90",
+    "3",
+    "30",
+    "1,5"
+   ],
+   "a": 1,
+   "e": "ω = √(900/1) = 30. v = Aω = 3.",
+   "t": 6
+  },
+  {
+   "q": "“Rezonans” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Tashqi chastota xususiysiga yaqinlashganda amplituda keskin ortishi",
+    "20 kHz dan yuqori chastotali tovush",
+    "16–20 Hz dan past chastotali tovush",
+    "Muvozanatdan eng katta og‘ish"
+   ],
+   "a": 0,
+   "e": "Rezonans — Tashqi chastota xususiysiga yaqinlashganda amplituda keskin ortishi.",
+   "t": 6
+  },
+  {
+   "q": "“Ideal gaz” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "1,38·10⁻²³ J/K",
+    "Muallaq zarrachalarning tartibsiz harakati",
+    "Molekulalarining o‘lchami va o‘zaro tortishishi hisobga olinmaydi",
+    "Molekulalar o‘rtacha kinetik energiyasining o‘lchovi, E = 3kT/2"
+   ],
+   "a": 2,
+   "e": "Ideal gaz — Molekulalarining o‘lchami va o‘zaro tortishishi hisobga olinmaydi.",
+   "t": 7
+  },
+  {
+   "q": "Gaz harorati 250 K dan 1000 K ga oshdi. Molekulalar o‘rtacha kvadratik tezligi necha marta ortdi?",
+   "o": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "a": 3,
+   "e": "v ~ √T: √4 = 2.",
+   "t": 7
+  },
+  {
+   "q": "“−273,15 °C” — qaysi biriga mos?",
+   "o": [
+    "O‘rtacha kvadratik tezlik",
+    "MKT asosiy tenglamasi",
+    "Bolsman doimiysi",
+    "Absolyut nol"
+   ],
+   "a": 3,
+   "e": "Absolyut nol — −273,15 °C.",
+   "t": 7
+  },
+  {
+   "q": "“V = const: p/T = const” — qaysi biriga mos?",
+   "o": [
+    "Dalton qonuni",
+    "Boyl–Mariott qonuni",
+    "Sharl qonuni",
+    "Universal gaz doimiysi"
+   ],
+   "a": 2,
+   "e": "Sharl qonuni — V = const: p/T = const.",
+   "t": 8
+  },
+  {
+   "q": "p = const. 27 °C da 2 l gaz 127 °C gacha isitildi. Yangi hajm, l?",
+   "o": [
+    "9,41",
+    "3",
+    "2,67",
+    "5,33"
+   ],
+   "a": 2,
+   "e": "2·400/300 = 2,67 l. Harorat kelvinda.",
+   "t": 8
+  },
+  {
+   "q": "p = const. 27 °C da 12 l gaz 177 °C gacha isitildi. Yangi hajm, l?",
+   "o": [
+    "18",
+    "78,67",
+    "13",
+    "36"
+   ],
+   "a": 0,
+   "e": "12·450/300 = 18 l. Harorat kelvinda.",
+   "t": 8
+  },
+  {
+   "q": "Bir atomli gaz izobarik kengayib 100 J ish bajardi. Olingan issiqlik, J?",
+   "o": [
+    "250",
+    "150",
+    "100",
+    "200"
+   ],
+   "a": 0,
+   "e": "ΔU = 1,5A = 150, Q = 2,5A = 250 J.",
+   "t": 9
+  },
+  {
+   "q": "Gazga 1000 J issiqlik berildi, u 700 J ish bajardi. Ichki energiya o‘zgarishi, J?",
+   "o": [
+    "1700",
+    "−300",
+    "700",
+    "300"
+   ],
+   "a": 3,
+   "e": "ΔU = Q − A = 300 J.",
+   "t": 9
+  },
+  {
+   "q": "Bir atomli gaz izobarik kengayib 200 J ish bajardi. Olingan issiqlik, J?",
+   "o": [
+    "300",
+    "200",
+    "400",
+    "500"
+   ],
+   "a": 3,
+   "e": "ΔU = 1,5A = 300, Q = 2,5A = 500 J.",
+   "t": 9
+  },
+  {
+   "q": "“Sirt taranglik kuchi” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Bug‘ bosimi / to‘yingan bug‘ bosimi·100%",
+    "Q = qm",
+    "Q = λm, harorat o‘zgarmaydi",
+    "F = σl"
+   ],
+   "a": 3,
+   "e": "Sirt taranglik kuchi — F = σl.",
+   "t": 10
+  },
+  {
+   "q": "“F = σl” — qaysi biriga mos?",
+   "o": [
+    "Sirt taranglik kuchi",
+    "Qaynash sharti",
+    "Suyuqlanish issiqligi",
+    "Isitish issiqligi"
+   ],
+   "a": 0,
+   "e": "Sirt taranglik kuchi — F = σl.",
+   "t": 10
+  },
+  {
+   "q": "1 kg 0 °C muzni 30 °C suvga aylantirish uchun issiqlik, kJ (λ = 330 kJ/kg, c = 4,2)?",
+   "o": [
+    "330",
+    "126",
+    "498",
+    "456"
+   ],
+   "a": 3,
+   "e": "1·330 + 1·4,2·30 = 456 kJ.",
+   "t": 10
+  },
+  {
+   "q": "q = 7 nKl zaryaddan 2 m masofadagi maydon kuchlanganligi (k = 9·10⁹), V/m?",
+   "o": [
+    "15,8",
+    "31,5",
+    "31,6",
+    "1,76"
+   ],
+   "a": 0,
+   "e": "kq/r² = 9·7/4 = 15,8.",
+   "t": 11
+  },
+  {
+   "q": "Zaryadlardan biri 2 marta orttirildi, masofa 3 marta kamaydi. Kulon kuchi necha marta ortadi?",
+   "o": [
+    "6",
+    "0,22",
+    "11",
+    "18"
+   ],
+   "a": 3,
+   "e": "2·3² = 18.",
+   "t": 11
+  },
+  {
+   "q": "q = 9 nKl zaryaddan 2 m masofadagi maydon kuchlanganligi (k = 9·10⁹), V/m?",
+   "o": [
+    "40,5",
+    "20,2",
+    "40,4",
+    "2,24"
+   ],
+   "a": 1,
+   "e": "kq/r² = 9·9/4 = 20,2.",
+   "t": 11
+  },
+  {
+   "q": "“q o‘zgarmas” — qaysi biriga mos?",
+   "o": [
+    "Sig‘im",
+    "Manbadan uzilgan kondensator",
+    "Yassi kondensator",
+    "Energiya"
+   ],
+   "a": 1,
+   "e": "Manbadan uzilgan kondensator — q o‘zgarmas.",
+   "t": 12
+  },
+  {
+   "q": "12 va 24 mkF kondensatorlar ketma-ket ulandi. Umumiy sig‘im, mkF?",
+   "o": [
+    "36",
+    "18",
+    "13",
+    "8"
+   ],
+   "a": 3,
+   "e": "12·24/(12 + 24) = 8.",
+   "t": 12
+  },
+  {
+   "q": "C = 2 mkF, U = 300 V. Kondensator energiyasi, mJ?",
+   "o": [
+    "90",
+    "180",
+    "0,3",
+    "45"
+   ],
+   "a": 0,
+   "e": "CU²/2 = 90 mJ.",
+   "t": 12
+  },
+  {
+   "q": "“P = UI” — qaysi biriga mos?",
+   "o": [
+    "Tok quvvati",
+    "Parallel ulashda",
+    "Ketma-ket ulashda",
+    "Solishtirma qarshilik"
+   ],
+   "a": 0,
+   "e": "Tok quvvati — P = UI.",
+   "t": 13
+  },
+  {
+   "q": "“Parallel ulanadi, qarshiligi katta” — qaysi biriga mos?",
+   "o": [
+    "Voltmetr",
+    "Ampermetr",
+    "Tok quvvati",
+    "Butun zanjir uchun Om"
+   ],
+   "a": 0,
+   "e": "Voltmetr — Parallel ulanadi, qarshiligi katta.",
+   "t": 13
+  },
+  {
+   "q": "“Solishtirma qarshilik” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "R = ρl/S dagi ρ",
+    "I = U/R",
+    "Parallel ulanadi, qarshiligi katta",
+    "Kuchlanish bir xil, toklar qo‘shiladi"
+   ],
+   "a": 0,
+   "e": "Solishtirma qarshilik — R = ρl/S dagi ρ.",
+   "t": 13
+  },
+  {
+   "q": "“Diod” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Qizigan metalldan elektron chiqishi",
+    "Signalni kuchaytiradi yoki kalit bo‘ladi",
+    "Tokni bir tomonga o‘tkazadi",
+    "Kritik haroratdan pastda R = 0"
+   ],
+   "a": 2,
+   "e": "Diod — Tokni bir tomonga o‘tkazadi.",
+   "t": 14
+  },
+  {
+   "q": "“Signalni kuchaytiradi yoki kalit bo‘ladi” — qaysi biriga mos?",
+   "o": [
+    "O‘ta o‘tkazuvchanlik",
+    "Diod",
+    "n-tur yarimo‘tkazgich",
+    "Tranzistor"
+   ],
+   "a": 3,
+   "e": "Tranzistor — Signalni kuchaytiradi yoki kalit bo‘ladi.",
+   "t": 14
+  },
+  {
+   "q": "Metall da tok tashuvchi nima?",
+   "o": [
+    "erkin elektronlar",
+    "ionlar va elektronlar",
+    "elektronlar va teshiklar",
+    "musbat va manfiy ionlar"
+   ],
+   "a": 0,
+   "e": "Metall — erkin elektronlar.",
+   "t": 14
+  },
+  {
+   "q": "Magnit induksiyasi 5 marta oshirildi. Magnit maydondagi aylanish davri necha marta o‘zgaradi (yangi/eski)?",
+   "o": [
+    "5",
+    "1",
+    "1/5",
+    "25"
+   ],
+   "a": 2,
+   "e": "T = 2πm/(qB) ~ 1/B.",
+   "t": 15
+  },
+  {
+   "q": "B = 0,2 T, I = 1 A, l = 2 m, tok va maydon orasidagi burchak 30°. Amper kuchi, N?",
+   "o": [
+    "0,4",
+    "0,1",
+    "0,2",
+    "1,2"
+   ],
+   "a": 2,
+   "e": "BIl·sin30° = 0,2.",
+   "t": 15
+  },
+  {
+   "q": "“F = qvB·sinα” — qaysi biriga mos?",
+   "o": [
+    "Bir yo‘nalgan parallel toklar",
+    "To‘g‘ri tok maydoni",
+    "Magnit oqimi",
+    "Lorens kuchi"
+   ],
+   "a": 3,
+   "e": "Lorens kuchi — F = qvB·sinα.",
+   "t": 15
+  },
+  {
+   "q": "500 o‘ramli g‘altakda magnit oqimi 0,2 s da 0,04 Vb ga o‘zgardi. EYuK, V?",
+   "o": [
+    "0,2",
+    "4",
+    "100",
+    "200"
+   ],
+   "a": 2,
+   "e": "500·0,04/0,2 = 100.",
+   "t": 16
+  },
+  {
+   "q": "“Uyurma toklar” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "U₁/U₂ = N₁/N₂",
+    "E = −LΔI/Δt",
+    "LI²/2",
+    "Yaxlit metallda induksiyalanadigan Fuko toklari"
+   ],
+   "a": 3,
+   "e": "Uyurma toklar — Yaxlit metallda induksiyalanadigan Fuko toklari.",
+   "t": 16
+  },
+  {
+   "q": "200 o‘ramli g‘altakda magnit oqimi 0,1 s da 0,01 Vb ga o‘zgardi. EYuK, V?",
+   "o": [
+    "0,1",
+    "0,2",
+    "20",
+    "40"
+   ],
+   "a": 2,
+   "e": "200·0,01/0,1 = 20.",
+   "t": 16
+  },
+  {
+   "q": "LC konturda sig‘im 9 marta oshdi. Tebranish davri necha marta ortadi?",
+   "o": [
+    "9",
+    "6",
+    "4",
+    "3"
+   ],
+   "a": 3,
+   "e": "T ~ √C: √9 = 3.",
+   "t": 17
+  },
+  {
+   "q": "“Modulyatsiya” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "XL = ωL",
+    "Yuqori chastotali to‘lqinni signal bilan o‘zgartirish",
+    "Z = √(R² + (XL − XC)²)",
+    "T = 2π√(LC)"
+   ],
+   "a": 1,
+   "e": "Modulyatsiya — Yuqori chastotali to‘lqinni signal bilan o‘zgartirish.",
+   "t": 17
+  },
+  {
+   "q": "“E va B o‘zaro tik, ko‘ndalang to‘lqin” — qaysi biriga mos?",
+   "o": [
+    "Sig‘im qarshiligi",
+    "Quvvat koeffitsienti",
+    "To‘la qarshilik",
+    "Elektromagnit to‘lqin"
+   ],
+   "a": 3,
+   "e": "Elektromagnit to‘lqin — E va B o‘zaro tik, ko‘ndalang to‘lqin.",
+   "t": 17
+  },
+  {
+   "q": "“Uzoqdan ko‘rish” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "1/F = 1/d + 1/f",
+    "Tushish burchagi qaytish burchagiga teng",
+    "Yig‘uvchi linza bilan tuzatiladi",
+    "n = c/v"
+   ],
+   "a": 2,
+   "e": "Uzoqdan ko‘rish — Yig‘uvchi linza bilan tuzatiladi.",
+   "t": 18
+  },
+  {
+   "q": "“n₁sinα = n₂sinβ” — qaysi biriga mos?",
+   "o": [
+    "Yaqindan ko‘rish",
+    "Yassi ko‘zgu tasviri",
+    "Sinish qonuni",
+    "Uzoqdan ko‘rish"
+   ],
+   "a": 2,
+   "e": "Sinish qonuni — n₁sinα = n₂sinβ.",
+   "t": 18
+  },
+  {
+   "q": "Linzaning optik kuchi −4 dptr. Fokus masofasi, sm?",
+   "o": [
+    "25",
+    "−2,5",
+    "−40",
+    "−25"
+   ],
+   "a": 3,
+   "e": "F = 1/D = −0,25 m = −25 sm.",
+   "t": 18
+  },
+  {
+   "q": "“d·sinφ = kλ” — qaysi biriga mos?",
+   "o": [
+    "Difraksion panjara",
+    "Qutblanish",
+    "Dispersiya",
+    "Malyus qonuni"
+   ],
+   "a": 0,
+   "e": "Difraksion panjara — d·sinφ = kλ.",
+   "t": 19
+  },
+  {
+   "q": "“Bryuster burchagi” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "tgα = n, qaytgan nur to‘liq qutblanadi",
+    "I = I₀cos²α",
+    "Sindirish ko‘rsatkichining to‘lqin uzunligiga bog‘liqligi",
+    "Yo‘llar farqi (2k + 1)λ/2"
+   ],
+   "a": 0,
+   "e": "Bryuster burchagi — tgα = n, qaytgan nur to‘liq qutblanadi.",
+   "t": 19
+  },
+  {
+   "q": "Difraksion panjarada 1 mm da 250 chiziq, λ = 500 nm. Ko‘rinadigan eng katta tartib?",
+   "o": [
+    "9",
+    "8",
+    "7",
+    "17"
+   ],
+   "a": 1,
+   "e": "d = 4000 nm. k ≤ d/λ = 8, demak 8.",
+   "t": 19
+  },
+  {
+   "q": "v = 0,8c. Kemada 60 yil o‘tsa, Yerdagi kuzatuvchi uchun necha yil o‘tadi?",
+   "o": [
+    "36",
+    "100",
+    "60",
+    "48"
+   ],
+   "a": 1,
+   "e": "√(1 − 0,64) = 0,6. 60/0,6 = 100.",
+   "t": 20
+  },
+  {
+   "q": "“l = l₀√(1 − v²/c²)” — qaysi biriga mos?",
+   "o": [
+    "Tezliklarni qo‘shish",
+    "Vaqt sekinlashishi",
+    "Tinchlikdagi energiya",
+    "Uzunlik qisqarishi"
+   ],
+   "a": 3,
+   "e": "Uzunlik qisqarishi — l = l₀√(1 − v²/c²).",
+   "t": 20
+  },
+  {
+   "q": "“Tinchlikdagi energiya” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Fizika qonunlari hamma inersial sistemada bir xil",
+    "E₀ = mc²",
+    "u = (u′ + v)/(1 + u′v/c²)",
+    "E² = (pc)² + (mc²)²"
+   ],
+   "a": 1,
+   "e": "Tinchlikdagi energiya — E₀ = mc².",
+   "t": 20
+  },
+  {
+   "q": "λ = 310 nm nur chiqish ishi 2,5 eV metallga tushdi (hc = 1240 eV·nm). Elektronning eng katta energiyasi, eV?",
+   "o": [
+    "4",
+    "6,5",
+    "1,5",
+    "2,5"
+   ],
+   "a": 2,
+   "e": "4 − 2,5 = 1,5 eV.",
+   "t": 21
+  },
+  {
+   "q": "“E = hν = hc/λ” — qaysi biriga mos?",
+   "o": [
+    "Yorug‘lik bosimi",
+    "Foton impulsi",
+    "To‘xtatuvchi kuchlanish",
+    "Foton energiyasi"
+   ],
+   "a": 3,
+   "e": "Foton energiyasi — E = hν = hc/λ.",
+   "t": 21
+  },
+  {
+   "q": "λ = 400 nm nur chiqish ishi 2,1 eV metallga tushdi (hc = 1240 eV·nm). Elektronning eng katta energiyasi, eV?",
+   "o": [
+    "3,1",
+    "5,2",
+    "1",
+    "2,1"
+   ],
+   "a": 2,
+   "e": "3,1 − 2,1 = 1 eV.",
+   "t": 21
+  },
+  {
+   "q": "Vodorod atomida elektron n = 2 dan n = 1 ga o‘tdi. Foton energiyasi, eV?",
+   "o": [
+    "10,2",
+    "3,4",
+    "6,8",
+    "13,6"
+   ],
+   "a": 0,
+   "e": "13,6·(1/1 − 1/4) ≈ 10,2 eV.",
+   "t": 22
+  },
+  {
+   "q": "“hν = Em − En” — qaysi biriga mos?",
+   "o": [
+    "Vodorod energiyasi",
+    "Bor 2-postulati",
+    "Rezerford tajribasi",
+    "Pashen seriyasi"
+   ],
+   "a": 1,
+   "e": "Bor 2-postulati — hν = Em − En.",
+   "t": 22
+  },
+  {
+   "q": "“n = 2 pog‘onaga o‘tishlar, ko‘rinadigan soha” — qaysi biriga mos?",
+   "o": [
+    "Vodorod energiyasi",
+    "De Broyl to‘lqini",
+    "Balmer seriyasi",
+    "Bor 1-postulati"
+   ],
+   "a": 2,
+   "e": "Balmer seriyasi — n = 2 pog‘onaga o‘tishlar, ko‘rinadigan soha.",
+   "t": 22
+  },
+  {
+   "q": "“Geyger hisoblagichi” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Zarracha izini to‘yingan bug‘da ko‘rsatadi",
+    "A 4 ga, Z 2 ga kamayadi",
+    "Yadrolarning yarmi yemiriladigan vaqt",
+    "Ionlashtiruvchi zarrachalarni qayd qiladi"
+   ],
+   "a": 3,
+   "e": "Geyger hisoblagichi — Ionlashtiruvchi zarrachalarni qayd qiladi.",
+   "t": 23
+  },
+  {
+   "q": "T = 14 kun, boshida 160 g. 28 kunda necha gramm yemiriladi?",
+   "o": [
+    "40",
+    "80",
+    "121",
+    "120"
+   ],
+   "a": 3,
+   "e": "2 davr: 160/2² = 40 g qoladi.",
+   "t": 23
+  },
+  {
+   "q": "“A 4 ga, Z 2 ga kamayadi” — qaysi biriga mos?",
+   "o": [
+    "Bo‘linish reaksiyasi",
+    "Termoyadro sintezi",
+    "Zanjir reaksiya",
+    "α-yemirilish"
+   ],
+   "a": 3,
+   "e": "α-yemirilish — A 4 ga, Z 2 ga kamayadi.",
+   "t": 23
+  }
+ ]
+}

@@ -9,7 +9,7 @@ import { answerText, estimateGrade, LETTERS } from '../utils/examResult'
 
 const formatTime = seconds => `${Math.floor(seconds / 3600)}:${String(Math.floor(seconds / 60) % 60).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`
 
-function SingleQuestion({ question, value, onChange, detail }) {
+export function SingleQuestion({ question, value, onChange, detail }) {
   return <div className="mt-3 grid gap-2 sm:grid-cols-2">{question.options.map((option, optionIndex) => {
     let tone = 'border-slate-200 hover:border-slate-300 dark:border-slate-700'
     if (!detail && value === optionIndex) tone = 'border-orange-500 bg-orange-50 text-orange-900 dark:bg-orange-500/10 dark:text-orange-200'

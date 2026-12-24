@@ -48,7 +48,7 @@ export function BottomNav() {
 
   return <div className="lg:hidden">
     <nav aria-label={t('bottomNav.label')} className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200/70 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-lg dark:border-slate-800 dark:bg-slate-900/95">
-      <div className={`mx-auto grid h-16 max-w-xl ${isAdmin ? 'grid-cols-2' : 'grid-cols-5'}`}>
+      <div className={`mx-auto grid h-16 max-w-xl ${isAdmin ? 'grid-cols-3' : 'grid-cols-5'}`}>
         {visiblePrimaryTabs.map(([label, to, Icon]) => <NavLink key={to} to={to} end={to === '/'} className={({ isActive }) => tabClass(isActive)}>
           {({ isActive }) => <TabContent Icon={Icon} label={t(isAdmin ? label : `bottomNav.${PRIMARY[to]}`)} active={isActive}/>}
         </NavLink>)}

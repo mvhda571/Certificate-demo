@@ -35,6 +35,26 @@ export function parseUserStateBody(body) {
   return { key: body.key, text };
 }
 
+// Faqat server yozadigan holat (Pro mashq progressi): kalit USER_STATE_KEYS da yo'q, brauzer uni o'qiy ham, yoza ham olmaydi.
+export async function readServerState(sql, userId, key) {
+  await ensureTable(sql);
+  const [row] = await sql`SELECT data FROM app_user_state WHERE user_id = ${userId} AND key = ${key}`;
+  return row?.data || null;
+}
+
+// Joriy savol (cur.id) o'zgarmagan bo'lsagina yozadi: bitta javob ikki marta sanalmaydi. false — boshqa so'rov oldinroq yozgan.
+export async function saveServerState(sql, userId, key, previousId, data) {
+  await ensureTable(sql);
+  const rows = await sql`
+    INSERT INTO app_user_state (user_id, key, data, updated_at)
+    VALUES (${userId}, ${key}, ${JSON.stringify(data)}::jsonb, now())
+    ON CONFLICT (user_id, key) DO UPDATE SET data = EXCLUDED.data, updated_at = now()
+    WHERE app_user_state.data->'cur'->>'id' IS NOT DISTINCT FROM ${previousId}::text
+    RETURNING key
+  `;
+  return rows.length > 0;
+}
+
 export async function writeUserState(sql, userId, { key, text }) {
   await ensureTable(sql);
   await sql`

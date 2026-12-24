@@ -1,0 +1,342 @@
+{
+ "1": [
+  [
+   "Bo‘luvchilar soni (n = pᵃqᵇ)",
+   "(a + 1)(b + 1)"
+  ],
+  [
+   "Ferma kichik teoremasi",
+   "aᵖ⁻¹ ≡ 1 (mod p), a soni p ga bo‘linmaydi"
+  ],
+  [
+   "Kompleks son moduli",
+   "√(a² + b²)"
+  ],
+  [
+   "Muavr formulasi",
+   "zⁿ = rⁿ(cos nφ + i·sin nφ)"
+  ],
+  [
+   "EKUB va EKUK",
+   "Ko‘paytmasi a·b ga teng"
+  ],
+  [
+   "i²⁰²⁶ = ?",
+   "−1"
+  ],
+  [
+   "|3 − 4i| = ?",
+   "5"
+  ],
+  [
+   "7⁴ ning oxirgi raqami?",
+   "1"
+  ]
+ ],
+ "2": [
+  [
+   "x₁² + x₂²",
+   "(x₁ + x₂)² − 2x₁x₂"
+  ],
+  [
+   "|x − a| + |x − b| minimumi",
+   "|a − b|"
+  ],
+  [
+   "Koshi tengsizligi",
+   "(a + b)/2 ≥ √(ab), a, b ≥ 0"
+  ],
+  [
+   "Ikki musbat ildiz sharti",
+   "D ≥ 0, yig‘indi > 0, ko‘paytma > 0"
+  ],
+  [
+   "√f = g",
+   "g ≥ 0 va f = g²"
+  ],
+  [
+   "|x| < 3 ning butun yechimlari soni?",
+   "5 ta"
+  ],
+  [
+   "x² − 5x + 1 = 0 da ildizlar yig‘indisi?",
+   "5"
+  ],
+  [
+   "√f = g da qaysi shart unutilmasin?",
+   "g ≥ 0"
+  ]
+ ],
+ "3": [
+  [
+   "sin2α",
+   "2sinα·cosα"
+  ],
+  [
+   "Yordamchi burchak amplitudasi",
+   "√(a² + b²)"
+  ],
+  [
+   "arcsin x + arccos x",
+   "π/2"
+  ],
+  [
+   "1 + tg²α",
+   "1/cos²α"
+  ],
+  [
+   "cosx = a yechimi",
+   "x = ±arccos a + 2πn"
+  ],
+  [
+   "sin(π − α) = ?",
+   "sinα"
+  ],
+  [
+   "tg45° = ?",
+   "1"
+  ],
+  [
+   "cos2x davri?",
+   "π"
+  ]
+ ],
+ "4": [
+  [
+   "Arifmetik progressiya yig‘indisi",
+   "(a₁ + aₙ)n/2"
+  ],
+  [
+   "Cheksiz kamayuvchi geometrik yig‘indi",
+   "b₁/(1 − q)"
+  ],
+  [
+   "Asosni almashtirish",
+   "logₐb = log_c b/log_c a"
+  ],
+  [
+   "Murakkab foiz",
+   "S₀(1 + r)ⁿ"
+  ],
+  [
+   "1² + … + n²",
+   "n(n + 1)(2n + 1)/6"
+  ],
+  [
+   "log₂32 = ?",
+   "5"
+  ],
+  [
+   "1 + 1/2 + 1/4 + … = ?",
+   "2"
+  ],
+  [
+   "3^(log₃7) = ?",
+   "7"
+  ]
+ ],
+ "5": [
+  [
+   "Urinma tenglamasi",
+   "y = f(x₀) + f′(x₀)(x − x₀)"
+  ],
+  [
+   "Murakkab funksiya hosilasi",
+   "f′(g(x))·g′(x)"
+  ],
+  [
+   "f″ > 0",
+   "Grafik botiq (kosa shaklida)"
+  ],
+  [
+   "Lopital qoidasi",
+   "0/0 yoki ∞/∞ da lim f/g = lim f′/g′"
+  ],
+  [
+   "Bo‘linma hosilasi",
+   "(u′v − uv′)/v²"
+  ],
+  [
+   "(e²ˣ)′ = ?",
+   "2e²ˣ"
+  ],
+  [
+   "Minimumda f′ ishorasi qanday o‘zgaradi?",
+   "Manfiydan musbatga"
+  ],
+  [
+   "(x·lnx)′ = ?",
+   "lnx + 1"
+  ]
+ ],
+ "6": [
+  [
+   "Nyuton–Leybnits",
+   "F(b) − F(a)"
+  ],
+  [
+   "Bo‘laklab integrallash",
+   "uv − ∫v du"
+  ],
+  [
+   "Aylanish jismi hajmi",
+   "π∫f²(x)dx"
+  ],
+  [
+   "Toq funksiya, simmetrik oraliq",
+   "Integral 0"
+  ],
+  [
+   "O‘rtacha qiymat",
+   "∫f dx/(b − a)"
+  ],
+  [
+   "∫₀^π sinx dx = ?",
+   "2"
+  ],
+  [
+   "∫₋₁¹ x³dx = ?",
+   "0"
+  ],
+  [
+   "∫₁ᵉ dx/x = ?",
+   "1"
+  ]
+ ],
+ "7": [
+  [
+   "Cₙᵏ",
+   "n!/(k!(n − k)!)"
+  ],
+  [
+   "\"Kamida bittasi\"",
+   "1 − P(hech biri)"
+  ],
+  [
+   "Bayes formulasi",
+   "P(H|A) = P(H)·P(A|H)/P(A)"
+  ],
+  [
+   "Bernulli formulasi",
+   "Cₙᵏpᵏ(1 − p)ⁿ⁻ᵏ"
+  ],
+  [
+   "Dispersiya",
+   "E(X²) − (E(X))²"
+  ],
+  [
+   "C₅² = ?",
+   "10"
+  ],
+  [
+   "Ikki kubikda yig‘indi 7 ehtimoli?",
+   "1/6"
+  ],
+  [
+   "(a + b)⁴ koeffitsientlari yig‘indisi?",
+   "16"
+  ]
+ ],
+ "8": [
+  [
+   "To‘g‘ri burchakli uchburchakda r",
+   "(a + b − c)/2"
+  ],
+  [
+   "Urinma va kesuvchi",
+   "t² = tashqi qism · butun kesuvchi"
+  ],
+  [
+   "Mediana m_a",
+   "½√(2b² + 2c² − a²)"
+  ],
+  [
+   "Skalyar ko‘paytma 0",
+   "Vektorlar perpendikulyar"
+  ],
+  [
+   "O‘xshash jismlar hajmi",
+   "k³ nisbatda"
+  ],
+  [
+   "6, 8, 10 uchburchakda r?",
+   "2"
+  ],
+  [
+   "Yarim aylanaga tiralgan ichki burchak?",
+   "90°"
+  ],
+  [
+   "Shar radiusi 2 marta oshsa, hajm?",
+   "8 marta"
+  ]
+ ],
+ "9": [
+  [
+   "Ikki to‘plam birlashmasi",
+   "n(A) + n(B) − n(A∩B)"
+  ],
+  [
+   "Teskari funksiya grafigi",
+   "y = x to‘g‘ri chiziqqa simmetrik"
+  ],
+  [
+   "Parabola uchi",
+   "x₀ = −b/(2a)"
+  ],
+  [
+   "f(x − a)",
+   "Grafik a ga o‘ngga siljiydi"
+  ],
+  [
+   "Kontrapozitsiya",
+   "\"B emas bo‘lsa, A emas\""
+  ],
+  [
+   "x³ juftmi, toqmi?",
+   "Toq"
+  ],
+  [
+   "4 elementli to‘plamning qism to‘plamlari?",
+   "16 ta"
+  ],
+  [
+   "cos2x davri?",
+   "π"
+  ]
+ ],
+ "10": [
+  [
+   "Birgalikda ish vaqti",
+   "1/t = 1/t₁ + 1/t₂"
+  ],
+  [
+   "Aralashma tenglamasi",
+   "m₁c₁ + m₂c₂ = (m₁ + m₂)c"
+  ],
+  [
+   "Kvadratga keltirish",
+   "t = aˣ, t > 0"
+  ],
+  [
+   "Oqim tezligi",
+   "(v_bo‘ylab − v_qarshi)/2"
+  ],
+  [
+   "10% va yana 10% oshish",
+   "1,1² = 1,21, ya’ni 21%"
+  ],
+  [
+   "3ˣ = 81?",
+   "4"
+  ],
+  [
+   "log₅(x) = 2?",
+   "25"
+  ],
+  [
+   "25% oshgan narx eski holiga qaytishi uchun necha foiz kamayishi kerak?",
+   "20%"
+  ]
+ ]
+}

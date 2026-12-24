@@ -1,0 +1,342 @@
+{
+ "1": [
+  [
+   "Tezlik hosila orqali",
+   "v = dx/dt"
+  ],
+  [
+   "Uchish uzoqligi",
+   "L = v₀²sin2α/g"
+  ],
+  [
+   "Normal tezlanish",
+   "aₙ = v²/R = ω²R"
+  ],
+  [
+   "Yarim yo‘llar o‘rtacha tezligi",
+   "2v₁v₂/(v₁ + v₂)"
+  ],
+  [
+   "Eng yuqori nuqtadagi tezlik",
+   "v₀cosα"
+  ],
+  [
+   "Eng katta uzoqlik burchagi?",
+   "45°"
+  ],
+  [
+   "v(t) grafigi ostidagi yuza nima?",
+   "Ko‘chish"
+  ],
+  [
+   "Normal tezlanish formulasi?",
+   "v²/R"
+  ]
+ ],
+ "2": [
+  [
+   "Inersiya momenti: halqa",
+   "mR²"
+  ],
+  [
+   "Inersiya momenti: yaxlit shar",
+   "2mR²/5"
+  ],
+  [
+   "Impuls momenti",
+   "L = Jω"
+  ],
+  [
+   "Liftda yuqoriga tezlanish",
+   "P = m(g + a)"
+  ],
+  [
+   "Dumalash energiyasi",
+   "mv²/2 + Jω²/2"
+  ],
+  [
+   "Yaxlit disk inersiya momenti?",
+   "mR²/2"
+  ],
+  [
+   "Aylanma harakat asosiy qonuni?",
+   "M = Jε"
+  ],
+  [
+   "Noelastik to‘qnashuvda nima saqlanadi?",
+   "Impuls"
+  ]
+ ],
+ "3": [
+  [
+   "v_max",
+   "Aω"
+  ],
+  [
+   "Rezonans sharti",
+   "Majburlovchi chastota ≈ xususiy chastota"
+  ],
+  [
+   "Parallel prujinalar",
+   "k = k₁ + k₂"
+  ],
+  [
+   "To‘lqin tezligi",
+   "v = λν"
+  ],
+  [
+   "Tebranish energiyasi",
+   "E = kA²/2"
+  ],
+  [
+   "Matematik mayatnik davri?",
+   "2π√(l/g)"
+  ],
+  [
+   "Qo‘shni tugunlar orasi?",
+   "λ/2"
+  ],
+  [
+   "Manba uzoqlashsa chastota?",
+   "Kamayadi"
+  ]
+ ],
+ "4": [
+  [
+   "Termodinamika birinchi qonuni",
+   "Q = ΔU + A"
+  ],
+  [
+   "Karno FIK i",
+   "(T₁ − T₂)/T₁, kelvinda"
+  ],
+  [
+   "Adiabata tenglamasi",
+   "pV^γ = const"
+  ],
+  [
+   "Bir atomli gaz U",
+   "(3/2)νRT"
+  ],
+  [
+   "Ikkinchi qonun",
+   "Yakkalangan sistemada entropiya kamaymaydi."
+  ],
+  [
+   "Adiabatik kengayishda harorat?",
+   "Pasayadi"
+  ],
+  [
+   "Izotermikda ideal gaz ΔU si?",
+   "0"
+  ],
+  [
+   "Mayer munosabati?",
+   "Cp − Cv = R"
+  ]
+ ],
+ "5": [
+  [
+   "Kondensator energiyasi",
+   "CU²/2 = q²/(2C)"
+  ],
+  [
+   "Kirxgof 2-qoidasi",
+   "Yopiq konturda ΣE = ΣIR"
+  ],
+  [
+   "Vaqt doimiysi",
+   "τ = RC"
+  ],
+  [
+   "Ketma-ket kondensatorlar",
+   "1/C = 1/C₁ + 1/C₂, zaryadlari teng"
+  ],
+  [
+   "Gauss teoremasi",
+   "Yopiq sirt orqali oqim q/ε₀"
+  ],
+  [
+   "Uzilgan kondensatorda nima saqlanadi?",
+   "Zaryad"
+  ],
+  [
+   "Kirxgof 1-qoidasi qaysi qonunga asoslangan?",
+   "Zaryad saqlanishi"
+  ],
+  [
+   "Eng katta foydali quvvat sharti?",
+   "R = r"
+  ]
+ ],
+ "6": [
+  [
+   "Zarracha aylanasi radiusi",
+   "R = mv/(qB)"
+  ],
+  [
+   "Lens qoidasi",
+   "Induksion tok oqim o‘zgarishiga qarshilik qiladi."
+  ],
+  [
+   "Sig‘im qarshiligi",
+   "X_C = 1/(ωC)"
+  ],
+  [
+   "Ta’sir etuvchi kuchlanish",
+   "U₀/√2"
+  ],
+  [
+   "G‘altak energiyasi",
+   "LI²/2"
+  ],
+  [
+   "Tomson formulasi?",
+   "T = 2π√(LC)"
+  ],
+  [
+   "Rezonansda Z nimaga teng?",
+   "R ga"
+  ],
+  [
+   "Lorens kuchi bajargan ish?",
+   "0"
+  ]
+ ],
+ "7": [
+  [
+   "Eynshteyn tenglamasi",
+   "hν = A + mv²/2"
+  ],
+  [
+   "Interferensiya max sharti",
+   "Δ = kλ"
+  ],
+  [
+   "De Broyl to‘lqini",
+   "λ = h/(mv)"
+  ],
+  [
+   "Vodorod energiyasi",
+   "Eₙ = −13,6/n² eV"
+  ],
+  [
+   "To‘la ichki qaytish",
+   "sinα₀ = 1/n"
+  ],
+  [
+   "Foton energiyasi?",
+   "hν"
+  ],
+  [
+   "Linza formulasi?",
+   "1/F = 1/d + 1/f"
+  ],
+  [
+   "Balmer seriyasi qaysi pog‘onaga?",
+   "n = 2"
+  ]
+ ],
+ "8": [
+  [
+   "Yemirilish qonuni",
+   "N = N₀·2^(−t/T)"
+  ],
+  [
+   "α-yemirilish",
+   "A − 4, Z − 2"
+  ],
+  [
+   "Lorens ko‘paytuvchisi",
+   "γ = 1/√(1 − v²/c²)"
+  ],
+  [
+   "Bog‘lanish energiyasi",
+   "E = Δm·c²"
+  ],
+  [
+   "Sintezda nega energiya ajraladi?",
+   "Nuklonga to‘g‘ri keladigan bog‘lanish energiyasi ortadi."
+  ],
+  [
+   "β⁻ da Z qanday o‘zgaradi?",
+   "1 ga ortadi"
+  ],
+  [
+   "1 m.a.b. necha MeV?",
+   "≈ 931,5"
+  ],
+  [
+   "v = 0,6c da uzunlik ulushi?",
+   "0,8"
+  ]
+ ],
+ "9": [
+  [
+   "Muvozanat shartlari",
+   "ΣF = 0 va ΣM = 0"
+  ],
+  [
+   "Bernulli tenglamasi",
+   "p + ρv²/2 + ρgh = const"
+  ],
+  [
+   "Torrichelli formulasi",
+   "v = √(2gh)"
+  ],
+  [
+   "Arximed kuchi",
+   "ρ_suyuqlik·g·V_botgan"
+  ],
+  [
+   "Gidravlik press",
+   "F₁/S₁ = F₂/S₂"
+  ],
+  [
+   "10 m suv ustuni bosimi (g = 10)?",
+   "100 kPa"
+  ],
+  [
+   "Tor joyda oqim tezligi?",
+   "Ortadi"
+  ],
+  [
+   "Kuch momenti birligi?",
+   "N·m"
+  ]
+ ],
+ "10": [
+  [
+   "Donor aralashma",
+   "V guruh elementlari, n-tur"
+  ],
+  [
+   "Akseptor aralashma",
+   "III guruh elementlari, p-tur"
+  ],
+  [
+   "Diod",
+   "Tokni bir tomonga o‘tkazadi"
+  ],
+  [
+   "Radiolokatsiya",
+   "s = ct/2"
+  ],
+  [
+   "O‘ta o‘tkazuvchanlik",
+   "Kritik haroratdan pastda R = 0"
+  ],
+  [
+   "Kremniyga fosfor qo‘shilsa qaysi tur?",
+   "n-tur"
+  ],
+  [
+   "Metall qizisa qarshilik?",
+   "Ortadi"
+  ],
+  [
+   "Eng qisqa to‘lqin?",
+   "Gamma"
+  ]
+ ]
+}

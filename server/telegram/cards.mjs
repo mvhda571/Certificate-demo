@@ -22,6 +22,7 @@ export function loadDecks() {
   if (decks) return decks;
   decks = {};
   for (const course of Object.keys(manifest.courses)) {
+    if (course.startsWith('pro-')) continue; // Pro kartalar faqat saytda, mavzu huquqi tekshirilib beriladi
     const folder = path.join(notesRoot, course);
     let names = [];
     try {

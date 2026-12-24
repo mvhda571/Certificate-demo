@@ -1,0 +1,1634 @@
+{
+ "1": [
+  [
+   "3 va 9 ga bo‘linish",
+   "Raqamlar yig‘indisi 3 (yoki 9) ga bo‘linadi"
+  ],
+  [
+   "4 va 25 ga bo‘linish",
+   "Oxirgi ikki raqamdan tuzilgan son 4 (yoki 25) ga bo‘linadi"
+  ],
+  [
+   "11 ga bo‘linish",
+   "Toq va juft o‘rindagi raqamlar yig‘indilari farqi 11 ga bo‘linadi"
+  ],
+  [
+   "Bo‘luvchilar soni",
+   "n = pᵃ·qᵇ bo‘lsa, (a + 1)(b + 1)"
+  ],
+  [
+   "Oxirgi raqam",
+   "2, 3, 7, 8 darajalarida 4 qadamda takrorlanadi"
+  ],
+  [
+   "n! oxiridagi nollar",
+   "[n/5] + [n/25] + [n/125] + …"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Bo‘luvchilar sonida 1 va sonning o‘zini unutish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Ko‘rsatkichni 4 ga bo‘ling; qoldiq 0 bo‘lsa, to‘rtinchi qadamni oling."
+  ]
+ ],
+ "2": [
+  [
+   "EKUB",
+   "Umumiy tub ko‘paytuvchilar, eng kichik darajada"
+  ],
+  [
+   "EKUK",
+   "Hamma tub ko‘paytuvchilar, eng katta darajada"
+  ],
+  [
+   "Bog‘lanish",
+   "EKUB(a; b)·EKUK(a; b) = a·b"
+  ],
+  [
+   "Qoldiqli bo‘lish",
+   "a = bq + r, 0 ≤ r < b"
+  ],
+  [
+   "Bir xil qoldiq",
+   "a ga ham, b ga ham bo‘lganda r qolsa, son = EKUK·k + r"
+  ],
+  [
+   "Qachon EKUK?",
+   "\"Yana birga uchrashadi\" degan masalada"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Qoldiq bo‘luvchidan katta chiqsa, hisob noto‘g‘ri."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "EKUB — \"bo‘lib tarqatish\", EKUK — \"birga uchrashish\"."
+  ]
+ ],
+ "3": [
+  [
+   "Qo‘shish",
+   "Umumiy maxraj — maxrajlar EKUK i"
+  ],
+  [
+   "Sof davriy 0,(ab)",
+   "ab/99"
+  ],
+  [
+   "Aralash davriy 0,a(b)",
+   "(ab − a)/90"
+  ],
+  [
+   "Bo‘lish",
+   "Ikkinchi kasrni ag‘darib ko‘paytirish"
+  ],
+  [
+   "Teleskopik",
+   "1/(n(n + k)) = (1/k)(1/n − 1/(n + k))"
+  ],
+  [
+   "Chekli o‘nli kasr",
+   "Maxrajda faqat 2 va 5 ko‘paytuvchi bo‘lsa"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Suratlarni ham, maxrajlarni ham qo‘shib yuborish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Davrda nechta raqam — shuncha 9, davrgacha nechta raqam — shuncha 0."
+  ]
+ ],
+ "4": [
+  [
+   "Ishoralar",
+   "Bir xil — musbat, har xil — manfiy (ko‘paytirishda)"
+  ],
+  [
+   "Tartib",
+   "Qavs, daraja, ko‘paytirish va bo‘lish, keyin qo‘shish"
+  ],
+  [
+   "O‘rta arifmetik",
+   "Yig‘indi / soni"
+  ],
+  [
+   "Standart shakl",
+   "a·10ⁿ, 1 ≤ a < 10"
+  ],
+  [
+   "√m ni baholash",
+   "a² < m < (a + 1)² bo‘lsa, a < √m < a + 1"
+  ],
+  [
+   "Irratsional son",
+   "Cheksiz davriymas kasr: √2, π, e"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "−a − b·(−c) da ikkinchi ishorani yo‘qotish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "O‘rtacha berilsa, darhol yig‘indiga o‘ting: yig‘indi = o‘rtacha·soni."
+  ]
+ ],
+ "5": [
+  [
+   "Mavhum birlik",
+   "i² = −1, i³ = −i, i⁴ = 1"
+  ],
+  [
+   "Ko‘paytirish",
+   "(a + bi)(c + di) = (ac − bd) + (ad + bc)i"
+  ],
+  [
+   "Modul",
+   "|a + bi| = √(a² + b²)"
+  ],
+  [
+   "Qo‘shma son",
+   "a − bi; ko‘paytmasi a² + b²"
+  ],
+  [
+   "Bo‘lish",
+   "Surat va maxrajni maxrajning qo‘shmasiga ko‘paytirish"
+  ],
+  [
+   "D < 0",
+   "Ildizlar qo‘shma juft: p ± qi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "i² ni +1 deb olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "i darajasi — soat: ko‘rsatkichni 4 ga bo‘lib, qoldiqqa qarang."
+  ]
+ ],
+ "6": [
+  [
+   "Ko‘paytirish",
+   "aᵐ·aⁿ = aᵐ⁺ⁿ"
+  ],
+  [
+   "Darajani darajaga",
+   "(aᵐ)ⁿ = aᵐⁿ"
+  ],
+  [
+   "Manfiy ko‘rsatkich",
+   "a⁻ⁿ = 1/aⁿ"
+  ],
+  [
+   "Kasr ko‘rsatkich",
+   "a^(m/n) = ⁿ√(aᵐ)"
+  ],
+  [
+   "aˣ + a⁻ˣ = s",
+   "a²ˣ + a⁻²ˣ = s² − 2"
+  ],
+  [
+   "Yig‘indini soddalashtirish",
+   "Eng kichik darajani qavsdan chiqarish"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "aᵐ + aⁿ ni aᵐ⁺ⁿ deb yozish. Yig‘indida ko‘rsatkichlar qo‘shilmaydi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Avval hammasini bitta asosga keltiring: 8 = 2³, 27 = 3³."
+  ]
+ ],
+ "7": [
+  [
+   "√(a²b)",
+   "|a|√b"
+  ],
+  [
+   "√a·√b",
+   "√(ab), a, b ≥ 0"
+  ],
+  [
+   "Maxrajdan qutulish",
+   "Qo‘shmasi √a + √b ga ko‘paytirish"
+  ],
+  [
+   "Murakkab ildiz",
+   "√(a + b ± 2√(ab)) = √a ± √b (a ≥ b)"
+  ],
+  [
+   "ⁿ√a",
+   "a^(1/n)"
+  ],
+  [
+   "√(x²)",
+   "|x|, x emas"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "√(a + b) = √a + √b deb yozish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Murakkab ildizda ikkita son qidiring: yig‘indisi — butun qism, ko‘paytmasi — ildiz osti."
+  ]
+ ],
+ "8": [
+  [
+   "a² − b²",
+   "(a − b)(a + b)"
+  ],
+  [
+   "(a ± b)²",
+   "a² ± 2ab + b²"
+  ],
+  [
+   "a³ ± b³",
+   "(a ± b)(a² ∓ ab + b²)"
+  ],
+  [
+   "a³ + b³ yig‘indi orqali",
+   "(a + b)³ − 3ab(a + b)"
+  ],
+  [
+   "Bezu teoremasi",
+   "P(x) ni x − a ga bo‘lgandagi qoldiq P(a)"
+  ],
+  [
+   "x − 1/x = s",
+   "x² + 1/x² = s² + 2"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "(a + b)² = a² + b² deb 2ab ni yo‘qotish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "a + b va ab ma’lum bo‘lsa, a va b ni topish shart emas."
+  ]
+ ],
+ "9": [
+  [
+   "Qisqartirish",
+   "Avval ko‘paytuvchilarga ajrating, keyin qisqartiring"
+  ],
+  [
+   "x² − (a + b)x + ab",
+   "(x − a)(x − b)"
+  ],
+  [
+   "Nisbat berilsa",
+   "Surat va maxrajni bir xil songa bo‘ling"
+  ],
+  [
+   "Sodda kasrlar",
+   "P/((x − a)(x − b)) = A/(x − a) + B/(x − b)"
+  ],
+  [
+   "A ni topish",
+   "x = a qo‘yib, (x − a) ni \"yopib\" hisoblash"
+  ],
+  [
+   "Aniqlanish",
+   "Maxraj 0 bo‘lgan qiymatlar chiqariladi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Qo‘shiluvchini qisqartirish: (x + 3)/3 ≠ x. Faqat ko‘paytuvchi qisqaradi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Kasr murakkab ko‘rinsa — ko‘paytuvchilarga ajrating, ko‘pi yo‘qoladi."
+  ]
+ ],
+ "10": [
+  [
+   "a% oshish",
+   "·(1 + a/100)"
+  ],
+  [
+   "a% kamayish",
+   "·(1 − a/100)"
+  ],
+  [
+   "Ketma-ket o‘zgarish",
+   "Ko‘paytuvchilar ko‘paytiriladi"
+  ],
+  [
+   "Nisbatda bo‘lish",
+   "Bir ulush = N/(a + b + c)"
+  ],
+  [
+   "Necha foiz?",
+   "qism/butun·100%"
+  ],
+  [
+   "Teskari masala",
+   "A dan q% katta bo‘lsa, q/(100 + q)·100% kichik"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "+20% va −20% bir-birini yo‘qotadi deyish: natija −4%."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Boshlang‘ich qiymatni 100 deb oling."
+  ]
+ ],
+ "11": [
+  [
+   "n-had",
+   "aₙ = a₁ + (n − 1)d"
+  ],
+  [
+   "Yig‘indi",
+   "Sₙ = (a₁ + aₙ)·n/2"
+  ],
+  [
+   "Ayirma",
+   "d = (aₘ − aₖ)/(m − k)"
+  ],
+  [
+   "O‘rta had",
+   "aₙ = (aₙ₋₁ + aₙ₊₁)/2"
+  ],
+  [
+   "Yig‘indidan had",
+   "aₙ = Sₙ − Sₙ₋₁"
+  ],
+  [
+   "Hadlar soni",
+   "(oxirgi − birinchi)/d + 1"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "(n − 1) o‘rniga n ga ko‘paytirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Qadamlar soni doim hadlar sonidan bitta kam."
+  ]
+ ],
+ "12": [
+  [
+   "n-had",
+   "bₙ = b₁·qⁿ⁻¹"
+  ],
+  [
+   "Yig‘indi",
+   "Sₙ = b₁(qⁿ − 1)/(q − 1)"
+  ],
+  [
+   "Cheksiz kamayuvchi",
+   "S = b₁/(1 − q), |q| < 1"
+  ],
+  [
+   "O‘rta had",
+   "bₙ² = bₙ₋₁·bₙ₊₁"
+  ],
+  [
+   "Maxraj",
+   "q = bₙ₊₁/bₙ"
+  ],
+  [
+   "Ikki had orqali",
+   "bₘ/bₖ = qᵐ⁻ᵏ"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Cheksiz yig‘indini |q| ≥ 1 da qo‘llash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Arifmetikda qo‘shasiz, geometrikda ko‘paytirasiz."
+  ]
+ ],
+ "13": [
+  [
+   "Ta’rif",
+   "logₐb = c ⇔ aᶜ = b"
+  ],
+  [
+   "Ko‘paytma",
+   "logₐ(xy) = logₐx + logₐy"
+  ],
+  [
+   "Bo‘linma",
+   "logₐ(x/y) = logₐx − logₐy"
+  ],
+  [
+   "Daraja",
+   "logₐxᵏ = k·logₐx"
+  ],
+  [
+   "Asosni almashtirish",
+   "logₐb = log_c b/log_c a"
+  ],
+  [
+   "Asosiy ayniyat",
+   "a^(logₐb) = b"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "log(x − y) = logx − logy deb yozish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Qaysi daraja?\" deb so‘rang: log₂8 — 2 ning qaysi darajasi 8?"
+  ]
+ ],
+ "14": [
+  [
+   "Asosiy ayniyat",
+   "sin²α + cos²α = 1"
+  ],
+  [
+   "Radian",
+   "180° = π"
+  ],
+  [
+   "180° ± α, 360° ± α",
+   "Funksiya nomi o‘zgarmaydi"
+  ],
+  [
+   "90° ± α, 270° ± α",
+   "sin ↔ cos, tg ↔ ctg"
+  ],
+  [
+   "Ishoralar",
+   "I — hammasi, II — sin, III — tg, IV — cos musbat"
+  ],
+  [
+   "tg orqali kasr",
+   "Surat va maxrajni cosα ga bo‘lish"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Chorak ishorasini unutish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Gorizontal o‘q — nomi qoladi, vertikal o‘q — nomi almashadi\"."
+  ]
+ ],
+ "15": [
+  [
+   "sin(α ± β)",
+   "sinα·cosβ ± cosα·sinβ"
+  ],
+  [
+   "cos(α ± β)",
+   "cosα·cosβ ∓ sinα·sinβ"
+  ],
+  [
+   "sin2α",
+   "2sinα·cosα"
+  ],
+  [
+   "cos2α",
+   "1 − 2sin²α = 2cos²α − 1"
+  ],
+  [
+   "Daraja pasaytirish",
+   "sin²α = (1 − cos2α)/2"
+  ],
+  [
+   "a·sinx + b·cosx",
+   "Eng katta qiymati √(a² + b²)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Eng katta qiymatni a + b deb olish: sin va cos bir vaqtda 1 bo‘lmaydi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Uchlik (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25) ni yodlang."
+  ]
+ ],
+ "16": [
+  [
+   "ax = b, a ≠ 0",
+   "Bitta yechim x = b/a"
+  ],
+  [
+   "0·x = 0",
+   "Cheksiz ko‘p yechim"
+  ],
+  [
+   "0·x = b, b ≠ 0",
+   "Yechim yo‘q"
+  ],
+  [
+   "Sistema yechimsiz",
+   "a₁/a₂ = b₁/b₂ ≠ c₁/c₂"
+  ],
+  [
+   "Sistema cheksiz yechimli",
+   "a₁/a₂ = b₁/b₂ = c₁/c₂"
+  ],
+  [
+   "Usullar",
+   "O‘rniga qo‘yish, qo‘shish, Kramer"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Parametrli tenglamada a = 0 holatini tekshirmaslik."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Ko‘pincha x va y emas, x + y so‘raladi: tenglamalarni qo‘shib ko‘ring."
+  ]
+ ],
+ "17": [
+  [
+   "Diskriminant",
+   "D = b² − 4ac"
+  ],
+  [
+   "Ildizlar",
+   "x = (−b ± √D)/(2a)"
+  ],
+  [
+   "Viyet",
+   "x₁ + x₂ = −b/a, x₁x₂ = c/a"
+  ],
+  [
+   "x₁² + x₂²",
+   "S² − 2P"
+  ],
+  [
+   "(x₁ − x₂)²",
+   "S² − 4P"
+  ],
+  [
+   "Bitta ildiz",
+   "D = 0"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Viyetda −b/a dagi minusni yo‘qotish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "a + b + c = 0 bo‘lsa, ildizlardan biri 1, ikkinchisi c/a."
+  ]
+ ],
+ "18": [
+  [
+   "Kasr = 0",
+   "Surat 0 va maxraj 0 emas"
+  ],
+  [
+   "√f = g",
+   "g ≥ 0 va f = g²"
+  ],
+  [
+   "√f = √g",
+   "f = g va f ≥ 0"
+  ],
+  [
+   "Bikvadrat",
+   "t = x², t ≥ 0"
+  ],
+  [
+   "Chet ildiz",
+   "Shartga mos kelmaydigan ildiz, tashlab yuboriladi"
+  ],
+  [
+   "√f + √g = 0",
+   "f = 0 va g = 0"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Kvadratga oshirgandan keyin tekshirmaslik."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Topilgan ildizni boshlang‘ich tenglamaga qo‘yib ko‘ring, 5 soniya ketadi."
+  ]
+ ],
+ "19": [
+  [
+   "|f| = a, a > 0",
+   "f = a yoki f = −a"
+  ],
+  [
+   "|f| < a",
+   "−a < f < a"
+  ],
+  [
+   "|f| > a",
+   "f < −a yoki f > a"
+  ],
+  [
+   "|f| = g",
+   "g ≥ 0 sharti bilan f = ±g"
+  ],
+  [
+   "|x − a| + |x − b|",
+   "Eng kichik qiymati |a − b|"
+  ],
+  [
+   "|f| = |g|",
+   "f = g yoki f = −g"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "|f| = g da g ≥ 0 shartini unutish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "|x − a| — x dan a gacha masofa. Son o‘qini chizing."
+  ]
+ ],
+ "20": [
+  [
+   "aᶠ = aᵍ",
+   "f = g"
+  ],
+  [
+   "a²ˣ + p·aˣ + q = 0",
+   "t = aˣ, t > 0"
+  ],
+  [
+   "logₐf = b",
+   "f = aᵇ"
+  ],
+  [
+   "logₐf + logₐg",
+   "logₐ(fg), f > 0 va g > 0"
+  ],
+  [
+   "aᶠ = b",
+   "f = logₐb"
+  ],
+  [
+   "Tekshirish",
+   "Logarifm ostidagi har ifoda musbat"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "t ning manfiy qiymatini tashlamaslik."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Katta sonni darhol asos darajasida yozing: 32 = 2⁵, 81 = 3⁴."
+  ]
+ ],
+ "21": [
+  [
+   "sinx = a",
+   "x = (−1)ⁿarcsin a + πn, |a| ≤ 1"
+  ],
+  [
+   "cosx = a",
+   "x = ±arccos a + 2πn, |a| ≤ 1"
+  ],
+  [
+   "tgx = a",
+   "x = arctg a + πn"
+  ],
+  [
+   "Kvadratga keltirish",
+   "t = sinx yoki t = cosx, |t| ≤ 1"
+  ],
+  [
+   "a·sinx + b·cosx = c",
+   "Yechim bor ⇔ a² + b² ≥ c²"
+  ],
+  [
+   "kx argument",
+   "[0; 2π) da ildizlar k marta ko‘payadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "|t| > 1 bo‘lgan ildizni qoldirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Ildizlar sonini formuladan emas, birlik aylanadan sanang."
+  ]
+ ],
+ "22": [
+  [
+   "Manfiy songa bo‘lish",
+   "Tengsizlik belgisi almashadi"
+  ],
+  [
+   "Intervallar usuli",
+   "Nollarni o‘qqa qo‘yib, ishoralarni aniqlash"
+  ],
+  [
+   "Juft daraja",
+   "Bu nuqtada ishora almashmaydi"
+  ],
+  [
+   "Kasr ≤ 0",
+   "Surat noli kiradi, maxraj noli kirmaydi"
+  ],
+  [
+   "(x − a)(x − b) < 0",
+   "a < x < b (a < b)"
+  ],
+  [
+   "Butun yechimlar",
+   "[a; b] da b − a + 1 ta"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Noma’lum ifodaga ko‘paytirib yuborish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Eng o‘ng oraliqdan boshlang: bosh koeffitsient musbat bo‘lsa, u yerda plyus."
+  ]
+ ],
+ "23": [
+  [
+   "Asos a > 1",
+   "Belgi saqlanadi"
+  ],
+  [
+   "Asos 0 < a < 1",
+   "Belgi almashadi"
+  ],
+  [
+   "logₐf < b, a > 1",
+   "0 < f < aᵇ"
+  ],
+  [
+   "√f < g",
+   "f ≥ 0, g > 0, f < g²"
+  ],
+  [
+   "√f > g",
+   "g < 0, f ≥ 0 yoki g ≥ 0, f > g²"
+  ],
+  [
+   "Doim",
+   "Avval aniqlanish sohasi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "log(f) < b da f > 0 ni unutib, ortiqcha yechim yozish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "1 dan kichik asos — \"teskari oyna\": belgini ag‘daradi."
+  ]
+ ],
+ "24": [
+  [
+   "Qarama-qarshi harakat",
+   "Tezliklar qo‘shiladi"
+  ],
+  [
+   "Quvib yetish",
+   "Tezliklar ayiriladi"
+  ],
+  [
+   "Daryo",
+   "Oqim bo‘ylab v + u, qarshi v − u"
+  ],
+  [
+   "Birga ishlash",
+   "1/t = 1/a + 1/b"
+  ],
+  [
+   "Aralashma",
+   "m₁c₁ + m₂c₂ = (m₁ + m₂)c"
+  ],
+  [
+   "O‘rtacha tezlik",
+   "Jami yo‘l / jami vaqt"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "O‘rtacha tezlikni tezliklar o‘rtachasi deb olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Uch ustunli jadval chizing: tezlik, vaqt, yo‘l. Tenglama o‘zi chiqadi."
+  ]
+ ],
+ "25": [
+  [
+   "Maxraj",
+   "≠ 0"
+  ],
+  [
+   "Juft ildiz osti",
+   "≥ 0"
+  ],
+  [
+   "Logarifm osti",
+   "> 0"
+  ],
+  [
+   "Murakkab funksiya",
+   "f(g(x)): avval ichkarisi hisoblanadi"
+  ],
+  [
+   "Teskari funksiya",
+   "y = f(x) dan x ni topish"
+  ],
+  [
+   "c + a·sinx sohasi",
+   "[c − |a|; c + |a|]"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "f(g(x)) va g(f(x)) ni bir xil deb olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Teskari funksiya qiymati so‘ralsa, formulani topmang: f(x) = son tenglamasini yeching."
+  ]
+ ],
+ "26": [
+  [
+   "Parabola uchi",
+   "x₀ = −b/(2a), y₀ = f(x₀)"
+  ],
+  [
+   "Juft",
+   "f(−x) = f(x), Oy ga simmetrik"
+  ],
+  [
+   "Toq",
+   "f(−x) = −f(x), koordinata boshiga simmetrik"
+  ],
+  [
+   "sin kx, cos kx davri",
+   "2π/|k|"
+  ],
+  [
+   "tg kx davri",
+   "π/|k|"
+  ],
+  [
+   "Kesmada qiymatlar",
+   "Uch va ikki chetni solishtirish"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Uch kesma ichida yotishini tekshirmaslik."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "juft·juft = juft, toq·toq = juft, juft·toq = toq — ishoralar qoidasidek."
+  ]
+ ],
+ "27": [
+  [
+   "x → ∞ da ko‘phadlar",
+   "Eng yuqori darajalar nisbati"
+  ],
+  [
+   "0/0",
+   "Ko‘paytuvchini qisqartirish yoki qo‘shmaga ko‘paytirish"
+  ],
+  [
+   "Birinchi ajoyib limit",
+   "sinx/x → 1 (x → 0)"
+  ],
+  [
+   "tgx/x",
+   "→ 1 (x → 0)"
+  ],
+  [
+   "(1 − cos ax)/x²",
+   "→ a²/2 (x → 0)"
+  ],
+  [
+   "Uzluksiz funksiya",
+   "Limit — shunchaki qiymati"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "0/0 ni darhol \"0\" yoki \"mavjud emas\" deb yozish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Kichik x da sin(ax) ni ax ga, tg(ax) ni ax ga almashtiring."
+  ]
+ ],
+ "28": [
+  [
+   "(xⁿ)′",
+   "n·xⁿ⁻¹"
+  ],
+  [
+   "(uv)′",
+   "u′v + uv′"
+  ],
+  [
+   "(u/v)′",
+   "(u′v − uv′)/v²"
+  ],
+  [
+   "f(g(x))′",
+   "f′(g)·g′"
+  ],
+  [
+   "(sinx)′, (cosx)′",
+   "cosx, −sinx"
+  ],
+  [
+   "(eˣ)′, (lnx)′",
+   "eˣ, 1/x"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Murakkab funksiyada ichki hosilani unutish: (sin3x)′ = 3cos3x."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Tashqarisidan boshla, ichkarisiga ko‘paytir\"."
+  ]
+ ],
+ "29": [
+  [
+   "Urinma",
+   "y = f(x₀) + f′(x₀)(x − x₀)"
+  ],
+  [
+   "O‘sish",
+   "f′ > 0"
+  ],
+  [
+   "Maksimum",
+   "f′ plyusdan minusga o‘tadi"
+  ],
+  [
+   "Minimum",
+   "f′ minusdan plyusga o‘tadi"
+  ],
+  [
+   "Kesmada ekstremum",
+   "Kritik nuqtalar va chetlar solishtiriladi"
+  ],
+  [
+   "Tezlik va tezlanish",
+   "v = s′, a = v′"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Ekstremum nuqtasi (x) bilan ekstremum qiymatini (y) aralashtirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Savolni qayta o‘qing: x so‘ralganmi yoki f(x)?"
+  ]
+ ],
+ "30": [
+  [
+   "∫xⁿdx",
+   "xⁿ⁺¹/(n + 1) + C, n ≠ −1"
+  ],
+  [
+   "∫dx/x",
+   "ln|x| + C"
+  ],
+  [
+   "Nyuton–Leybnits",
+   "F(b) − F(a)"
+  ],
+  [
+   "Yuza",
+   "∫(yuqori − past)dx"
+  ],
+  [
+   "Parabola va to‘g‘ri chiziq",
+   "|a|(x₂ − x₁)³/6"
+  ],
+  [
+   "Yo‘l",
+   "∫v dt (v ≥ 0)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "F(0) ni doim 0 deb o‘ylash: e⁰ = 1, cos0 = 1."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Javobni hosila olib tekshiring."
+  ]
+ ],
+ "31": [
+  [
+   "Burchaklar yig‘indisi",
+   "180°"
+  ],
+  [
+   "Tashqi burchak",
+   "Ikki qo‘shni bo‘lmagan ichki burchak yig‘indisi"
+  ],
+  [
+   "Uchburchak tengsizligi",
+   "|a − b| < c < a + b"
+  ],
+  [
+   "Geron",
+   "S = √(p(p − a)(p − b)(p − c))"
+  ],
+  [
+   "r va R",
+   "r = S/p, R = abc/(4S)"
+  ],
+  [
+   "Bissektrisa",
+   "Qarshi tomonni yon tomonlar nisbatida bo‘ladi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "p — perimetr emas, yarim perimetr."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "13, 14, 15 uchburchak yuzi 84 — tez-tez uchraydi."
+  ]
+ ],
+ "32": [
+  [
+   "Pifagor",
+   "a² + b² = c²"
+  ],
+  [
+   "Gipotenuzaga balandlik",
+   "h = ab/c"
+  ],
+  [
+   "Ichki aylana",
+   "r = (a + b − c)/2, R = c/2"
+  ],
+  [
+   "Katet va proyeksiya",
+   "a² = c·aₚ"
+  ],
+  [
+   "Kosinuslar",
+   "c² = a² + b² − 2ab·cosγ"
+  ],
+  [
+   "Sinuslar",
+   "a/sinα = 2R"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "120° da kosinus manfiy: −2ab·cos120° = +ab."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "60° bo‘lsa \"−ab\", 120° bo‘lsa \"+ab\" — tayyor qisqa formula."
+  ]
+ ],
+ "33": [
+  [
+   "Ko‘pburchak ichki burchaklari",
+   "180°(n − 2)"
+  ],
+  [
+   "Diagonallar soni",
+   "n(n − 3)/2"
+  ],
+  [
+   "Romb",
+   "S = d₁d₂/2, diagonallari perpendikulyar"
+  ],
+  [
+   "Trapetsiya",
+   "S = (a + b)h/2, o‘rta chiziq (a + b)/2"
+  ],
+  [
+   "Parallelogramm",
+   "S = ab·sinα"
+  ],
+  [
+   "Diagonallar",
+   "d₁² + d₂² = 2(a² + b²)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Trapetsiyada yon tomonni balandlik deb olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Teng yonli trapetsiyada balandlik tushiring: chetda (a − b)/2 qoladi."
+  ]
+ ],
+ "34": [
+  [
+   "Yoy uzunligi",
+   "πRα/180"
+  ],
+  [
+   "Sektor yuzi",
+   "πR²α/360"
+  ],
+  [
+   "Ichki chizilgan burchak",
+   "Tiralgan yoyning yarmi"
+  ],
+  [
+   "Vatar",
+   "2√(R² − d²)"
+  ],
+  [
+   "Urinma va kesuvchi",
+   "t² = tashqi·butun"
+  ],
+  [
+   "Ichki to‘rtburchak",
+   "Qarama-qarshi burchaklar yig‘indisi 180°"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Kesuvchida t² = tashqi·ichki deb yozish. Butun uzunlik kerak."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Diametrga tiralgan burchak doim 90°."
+  ]
+ ],
+ "35": [
+  [
+   "Prizma hajmi",
+   "S_asos·h"
+  ],
+  [
+   "Piramida hajmi",
+   "S_asos·h/3"
+  ],
+  [
+   "Parallelepiped diagonali",
+   "√(a² + b² + c²)"
+  ],
+  [
+   "Muntazam piramida yon sirti",
+   "P_asos·apofema/2"
+  ],
+  [
+   "Muntazam uchburchak yuzi",
+   "a²√3/4"
+  ],
+  [
+   "O‘xshash jismlar",
+   "Yuzalar k², hajmlar k³"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Apofema bilan balandlikni aralashtirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Piramida — prizmaning uchdan biri."
+  ]
+ ],
+ "36": [
+  [
+   "Silindr",
+   "V = πR²h, S_yon = 2πRh"
+  ],
+  [
+   "Konus",
+   "V = πR²h/3, S_yon = πRl"
+  ],
+  [
+   "Yasovchi",
+   "l = √(R² + h²)"
+  ],
+  [
+   "Shar",
+   "V = 4πR³/3, S = 4πR²"
+  ],
+  [
+   "Shar : silindr (ichki)",
+   "2 : 3"
+  ],
+  [
+   "Eritib quyish",
+   "Hajm saqlanadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Diametr berilganda uni radius deb olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Shar hajmining hosilasi — sirti: (4πR³/3)′ = 4πR²."
+  ]
+ ],
+ "37": [
+  [
+   "Masofa",
+   "√((x₂ − x₁)² + (y₂ − y₁)²)"
+  ],
+  [
+   "Kesma o‘rtasi",
+   "Koordinatalar o‘rtachasi"
+  ],
+  [
+   "Skalyar ko‘paytma",
+   "x₁x₂ + y₁y₂ + z₁z₂ = |a||b|cosφ"
+  ],
+  [
+   "Perpendikulyar",
+   "Skalyar ko‘paytma 0"
+  ],
+  [
+   "Aylana",
+   "(x − a)² + (y − b)² = R²"
+  ],
+  [
+   "Nuqtadan tekislikka",
+   "|Ax₀ + By₀ + Cz₀ + D|/√(A² + B² + C²)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "(x − 3)² dan markaz −3 deb o‘qish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Parallel — nisbat teng, perpendikulyar — yig‘indi 0."
+  ]
+ ],
+ "38": [
+  [
+   "Ikki to‘plam",
+   "|A∪B| = |A| + |B| − |A∩B|"
+  ],
+  [
+   "Uch to‘plam",
+   "yakkalar − juftliklar + uchlik"
+  ],
+  [
+   "Qism to‘plamlar",
+   "2ⁿ"
+  ],
+  [
+   "\"Hamma\" inkori",
+   "Kamida bittasi unday emas"
+  ],
+  [
+   "\"A va B\" inkori",
+   "A emas yoki B emas"
+  ],
+  [
+   "\"A bo‘lsa, B\" inkori",
+   "A va B emas"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "\"Hamma keldi\" inkori \"hech kim kelmadi\" emas."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Eyler–Venn doiralarini ichkaridan (umumiy qismdan) to‘ldiring."
+  ]
+ ],
+ "39": [
+  [
+   "Guruhlash",
+   "C = n!/(k!(n − k)!), tartib muhim emas"
+  ],
+  [
+   "O‘rinlashtirish",
+   "A = n!/(n − k)!, tartib muhim"
+  ],
+  [
+   "Takrorli almashtirish",
+   "n!/(k₁!k₂!…)"
+  ],
+  [
+   "Binom hadi",
+   "C(n; k)·aⁿ⁻ᵏ·bᵏ"
+  ],
+  [
+   "Koeffitsientlar yig‘indisi",
+   "x = 1 qo‘yiladi"
+  ],
+  [
+   "Ko‘paytirish qoidasi",
+   "Bosqichlar soni ko‘paytiriladi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Son tuzishda birinchi raqam 0 bo‘lishini hisobga olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Cheklovi bor joydan boshlang (birinchi yoki oxirgi raqam)."
+  ]
+ ],
+ "40": [
+  [
+   "Klassik",
+   "Qulay / jami"
+  ],
+  [
+   "Kamida bittasi",
+   "1 − hech biri"
+  ],
+  [
+   "Erkli hodisalar",
+   "P(AB) = P(A)·P(B)"
+  ],
+  [
+   "Mediana",
+   "Tartiblangan qatorning o‘rtasi"
+  ],
+  [
+   "Dispersiya",
+   "Chetlanishlar kvadratlarining o‘rtachasi"
+  ],
+  [
+   "Moda",
+   "Eng ko‘p uchragan qiymat"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Medianani tartiblamasdan olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "\"Kamida\" so‘zini ko‘rsangiz, teskarisidan boring."
+  ]
+ ],
+ "41": [
+  [
+   "2×2 determinant",
+   "ad − bc"
+  ],
+  [
+   "3×3 determinant",
+   "Birinchi qator bo‘yicha yoyish, ishoralar + − +"
+  ],
+  [
+   "Ko‘paytirish",
+   "Qator ustunga; AB ≠ BA"
+  ],
+  [
+   "Teskari matritsa",
+   "Faqat det ≠ 0 bo‘lsa mavjud"
+  ],
+  [
+   "Kramer",
+   "x = Δx/Δ, y = Δy/Δ"
+  ],
+  [
+   "Xos sonlar",
+   "det(A − λE) = 0; yig‘indisi iz, ko‘paytmasi det"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Matritsalarni mos elementlab ko‘paytirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Yo‘l — \"qator yuradi, ustun kutadi\"."
+  ]
+ ],
+ "42": [
+  [
+   "Ikkinchi ajoyib limit",
+   "(1 + 1/x)ˣ → e (x → ∞)"
+  ],
+  [
+   "(1 + a/x)^(kx)",
+   "→ e^(ak)"
+  ],
+  [
+   "Lopital",
+   "0/0 yoki ∞/∞ da lim f/g = lim f′/g′"
+  ],
+  [
+   "eˣ yoyilmasi",
+   "1 + x + x²/2 + x³/6 + …"
+  ],
+  [
+   "sinx yoyilmasi",
+   "x − x³/6 + …"
+  ],
+  [
+   "1^∞ turi",
+   "Avval ln olinadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Lopitalda kasrdan (u/v)′ olish. Surat va maxraj alohida hosilalanadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "1^∞ ni ko‘rsangiz, javobda deyarli doim e bo‘ladi."
+  ]
+ ],
+ "43": [
+  [
+   "Zaruriy shart",
+   "Umumiy had 0 ga intiladi (yetarli emas)"
+  ],
+  [
+   "Σ1/nᵖ",
+   "p > 1 da yaqinlashadi"
+  ],
+  [
+   "Dalamber",
+   "lim |aₙ₊₁/aₙ| < 1 — yaqinlashadi"
+  ],
+  [
+   "Leybnits",
+   "Ishorasi almashuvchi, moduli kamayib 0 ga intiladi"
+  ],
+  [
+   "Shartli yaqinlashish",
+   "Qator yaqinlashadi, modullari qatori yo‘q"
+  ],
+  [
+   "Yaqinlashish radiusi",
+   "R = lim |aₙ/aₙ₊₁|"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Had 0 ga intilsa, yaqinlashadi deyish: garmonik qator uzoqlashadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Faktorial yoki daraja bo‘lsa Dalamber, n ning darajasi bo‘lsa p-qator."
+  ]
+ ],
+ "44": [
+  [
+   "∂z/∂x",
+   "y o‘zgarmas deb olinadi"
+  ],
+  [
+   "Gradient",
+   "(∂f/∂x; ∂f/∂y), eng tez o‘sish yo‘nalishi"
+  ],
+  [
+   "Kritik nuqta",
+   "Ikkala xususiy hosila 0"
+  ],
+  [
+   "Minimum sharti",
+   "AC − B² > 0 va A > 0"
+  ],
+  [
+   "Egar nuqta",
+   "AC − B² < 0"
+  ],
+  [
+   "Lagranj",
+   "Shartli ekstremum: ∇f = λ∇g"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "y ni ham birga hosilalab yuborish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Bitta harfni \"muzlating\", qolgani oddiy hosila."
+  ]
+ ],
+ "45": [
+  [
+   "y′ = ky",
+   "y = Ce^(kx)"
+  ],
+  [
+   "Boshlang‘ich shart",
+   "C ni topish uchun x = 0 qo‘yiladi"
+  ],
+  [
+   "Ikki xil ildiz",
+   "C₁e^(k₁x) + C₂e^(k₂x)"
+  ],
+  [
+   "Karrali ildiz",
+   "(C₁ + C₂x)e^(kx)"
+  ],
+  [
+   "Mavhum ildiz ±wi",
+   "C₁cos wx + C₂sin wx"
+  ],
+  [
+   "Yarim yemirilish",
+   "y = y₀·2^(−t/T)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Karrali ildizda x ko‘paytuvchini unutish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "y″ → k², y′ → k, y → 1: differensial tenglama kvadrat tenglamaga aylanadi."
+  ]
+ ],
+ "46": [
+  [
+   "Bo‘laklab",
+   "∫u dv = uv − ∫v du"
+  ],
+  [
+   "u ni tanlash",
+   "Logarifm, ko‘phad, keyin trigonometriya va eˣ"
+  ],
+  [
+   "Sodda kasrlar",
+   "1/((x − a)(x − b)) = (1/(a − b))(1/(x − a) − 1/(x − b))"
+  ],
+  [
+   "Xosmas integral",
+   "Chegarani b → ∞ limit bilan olish"
+  ],
+  [
+   "∫dx/xᵖ, 1 dan ∞ gacha",
+   "p > 1 da 1/(p − 1)"
+  ],
+  [
+   "Ikki karrali",
+   "Avval ichki, keyin tashqi integral"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "∫x·f dx ni ∫x dx·∫f dx deb hisoblash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Natijani hosila olib tekshirish 10 soniya oladi."
+  ]
+ ],
+ "47": [
+  [
+   "Vektor ko‘paytma",
+   "Ikkalasiga perpendikulyar; moduli — parallelogramm yuzi"
+  ],
+  [
+   "Aralash ko‘paytma",
+   "Moduli — parallelepiped hajmi"
+  ],
+  [
+   "Tetraedr hajmi",
+   "|aralash ko‘paytma|/6"
+  ],
+  [
+   "Tekislik",
+   "A(x − x₀) + B(y − y₀) + C(z − z₀) = 0"
+  ],
+  [
+   "Ellips",
+   "x²/a² + y²/b² = 1, c² = a² − b²"
+  ],
+  [
+   "Parabola",
+   "y² = 2px, fokus (p/2; 0)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "a × b = b × a deyish: ishorasi qarama-qarshi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Vektor ko‘paytmani tekshiring: har ikki vektorga skalyar ko‘paytmasi 0."
+  ]
+ ],
+ "48": [
+  [
+   "Muavr",
+   "(r(cosφ + i·sinφ))ⁿ = rⁿ(cos nφ + i·sin nφ)"
+  ],
+  [
+   "Ferma kichik teoremasi",
+   "aᵖ⁻¹ ≡ 1 (mod p)"
+  ],
+  [
+   "Binomial taqsimot",
+   "E = np, D = np(1 − p)"
+  ],
+  [
+   "Shartli ehtimollik",
+   "P(A|B) = P(AB)/P(B)"
+  ],
+  [
+   "Bayes",
+   "P(H|A) = P(H)P(A|H)/P(A)"
+  ],
+  [
+   "Matematik kutilma",
+   "E = Σxᵢpᵢ"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Test 95% aniq bo‘lsa, musbat natija 95% kasallik deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Bayesda 10 000 odamni tasavvur qiling va sanang."
+  ]
+ ]
+}

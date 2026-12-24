@@ -175,6 +175,43 @@ export const konspektCourses = {
   'geometriya-11': { key: 'geometriya-11-konspekt', dir: 'geometriya-11', grade: '11', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Fazoda koordinatalar va vektorlar, prizma, silindr, piramida, konus, sfera va shar', midterm: 3,
     ru: { title: 'Геометрия', period: 'Координаты и векторы в пространстве, призма, цилиндр, пирамида, конус, сфера и шар' },
     en: { title: 'Geometry', period: 'Coordinates and vectors in space, prisms, cylinders, pyramids, cones, spheres and balls' } },
+  // Pro darsliklar: `track` — fan, `grade` — 'kitob' | 'toplam'. Obunasiz faqat 1-mavzu ochiq (server/platform/access.mjs).
+  'pro-matematika': { key: 'pro-matematika', dir: 'pro-matematika', grade: 'kitob', subject: 'pro', track: 'matematika', title: 'Pro matematika', period: 'Pro matematika: kitob', midterm: 5,
+    ru: { title: 'Pro математика', period: 'Pro математика: книга' },
+    en: { title: 'Pro Mathematics', period: 'Pro Mathematics: book' } },
+  'pro-matematika-toplam': { key: 'pro-matematika-toplam', dir: 'pro-matematika-toplam', grade: 'toplam', subject: 'pro', track: 'matematika', title: 'Pro matematika to‘plami', period: 'Pro matematika: to‘plam', midterm: 24,
+    ru: { title: 'Pro математика: сборник', period: 'Pro математика: сборник' },
+    en: { title: 'Pro Mathematics collection', period: 'Pro Mathematics: collection' } },
+  'pro-kimyo': { key: 'pro-kimyo', dir: 'pro-kimyo', grade: 'kitob', subject: 'pro', track: 'kimyo', title: 'Pro kimyo', period: 'Pro kimyo: kitob', midterm: 7,
+    ru: { title: 'Pro химия', period: 'Pro химия: книга' },
+    en: { title: 'Pro Chemistry', period: 'Pro Chemistry: book' } },
+  'pro-kimyo-toplam': { key: 'pro-kimyo-toplam', dir: 'pro-kimyo-toplam', grade: 'toplam', subject: 'pro', track: 'kimyo', title: 'Pro kimyo to‘plami', period: 'Pro kimyo: to‘plam', midterm: 14,
+    ru: { title: 'Pro химия: сборник', period: 'Pro химия: сборник' },
+    en: { title: 'Pro Chemistry collection', period: 'Pro Chemistry: collection' } },
+  'pro-fizika': { key: 'pro-fizika', dir: 'pro-fizika', grade: 'kitob', subject: 'pro', track: 'fizika', title: 'Pro fizika', period: 'Pro fizika: kitob', midterm: 5,
+    ru: { title: 'Pro физика', period: 'Pro физика: книга' },
+    en: { title: 'Pro Physics', period: 'Pro Physics: book' } },
+  'pro-fizika-toplam': { key: 'pro-fizika-toplam', dir: 'pro-fizika-toplam', grade: 'toplam', subject: 'pro', track: 'fizika', title: 'Pro fizika to‘plami', period: 'Pro fizika: to‘plam', midterm: 13,
+    ru: { title: 'Pro физика: сборник', period: 'Pro физика: сборник' },
+    en: { title: 'Pro Physics collection', period: 'Pro Physics: collection' } },
+  'pro-biologiya': { key: 'pro-biologiya', dir: 'pro-biologiya', grade: 'kitob', subject: 'pro', track: 'biologiya', title: 'Pro biologiya', period: 'Pro biologiya: kitob', midterm: 6,
+    ru: { title: 'Pro биология', period: 'Pro биология: книга' },
+    en: { title: 'Pro Biology', period: 'Pro Biology: book' } },
+  'pro-biologiya-toplam': { key: 'pro-biologiya-toplam', dir: 'pro-biologiya-toplam', grade: 'toplam', subject: 'pro', track: 'biologiya', title: 'Pro biologiya to‘plami', period: 'Pro biologiya: to‘plam', midterm: 13,
+    ru: { title: 'Pro биология: сборник', period: 'Pro биология: сборник' },
+    en: { title: 'Pro Biology collection', period: 'Pro Biology: collection' } },
+  'pro-tarix': { key: 'pro-tarix', dir: 'pro-tarix', grade: 'kitob', subject: 'pro', track: 'tarix', title: 'Pro tarix', period: 'Pro tarix: kitob', midterm: 4,
+    ru: { title: 'Pro история', period: 'Pro история: книга' },
+    en: { title: 'Pro History', period: 'Pro History: book' } },
+  'pro-tarix-toplam': { key: 'pro-tarix-toplam', dir: 'pro-tarix-toplam', grade: 'toplam', subject: 'pro', track: 'tarix', title: 'Pro tarix to‘plami', period: 'Pro tarix: to‘plam', midterm: 12,
+    ru: { title: 'Pro история: сборник', period: 'Pro история: сборник' },
+    en: { title: 'Pro History collection', period: 'Pro History: collection' } },
+  'pro-ona-tili': { key: 'pro-ona-tili', dir: 'pro-ona-tili', grade: 'kitob', subject: 'pro', track: 'ona-tili', title: 'Pro ona tili', period: 'Pro ona tili: kitob', midterm: 3,
+    ru: { title: 'Pro родной язык', period: 'Pro родной язык: книга' },
+    en: { title: 'Pro Uzbek language', period: 'Pro Uzbek language: book' } },
+  'pro-ona-tili-toplam': { key: 'pro-ona-tili-toplam', dir: 'pro-ona-tili-toplam', grade: 'toplam', subject: 'pro', track: 'ona-tili', title: 'Pro ona tili to‘plami', period: 'Pro ona tili: to‘plam', midterm: 11,
+    ru: { title: 'Pro родной язык: сборник', period: 'Pro родной язык: сборник' },
+    en: { title: 'Pro Uzbek language collection', period: 'Pro Uzbek language: collection' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
@@ -186,6 +223,8 @@ for (const entry of Object.values(konspektCourses)) {
 export const curriculumInfo = manifest.curriculum
 
 export const hasTranslation = (entry, lang) => Boolean(entry && manifest.courses[entry.dir].langs.includes(lang))
+
+export const isPro = entry => entry?.subject === 'pro'
 
 export const courseSubject = entry => entry.subject || 'tarix'
 

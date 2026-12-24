@@ -1,7 +1,7 @@
 import math from '../../src/data/mathCurriculum.json' with { type: 'json' };
 import uzbek from '../../src/data/uzbekCurriculum.json' with { type: 'json' };
 import literature from '../../src/data/literatureCurriculum.json' with { type: 'json' };
-import { courseSubject, konspektCourses } from '../../src/data/konspekt/index.js';
+import { courseSubject, isPro, konspektCourses } from '../../src/data/konspekt/index.js';
 import { loadCourse } from './lessons.mjs';
 import { isVisible } from './questionBank.mjs';
 
@@ -21,7 +21,7 @@ const shuffle = values => {
 // Matematikada 8–11-sinf: milliy sertifikat darajasidan ancha oson 6–7-sinf savollari kirmaydi.
 const MIN_GRADE = { matematika: 8 }
 const pool = subject => Object.values(konspektCourses)
-  .filter(entry => courseSubject(entry) === subject && Number(entry.grade) >= (MIN_GRADE[subject] || 0))
+  .filter(entry => !isPro(entry) && courseSubject(entry) === subject && Number(entry.grade) >= (MIN_GRADE[subject] || 0))
   .flatMap(entry => loadCourse(entry).topics.flatMap(topic => topic.quiz.map((question, index) => ({
     id: `${entry.key}:q${topic.id}:${index}`, text: question.text, options: question.options, answer: question.answer, explanation: question.explanation,
     grade: entry.grade, topic: `${entry.title}: ${topic.title}`,

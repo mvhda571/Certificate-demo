@@ -1,0 +1,1220 @@
+{
+ "1": [
+  [
+   "Moddiy nuqta",
+   "O‘lchamini shu masalada hisobga olmasa bo‘ladigan jism"
+  ],
+  [
+   "Ko‘chish",
+   "Boshlang‘ich va oxirgi nuqtani tutashtiruvchi vektor"
+  ],
+  [
+   "Yo‘l",
+   "Trayektoriya uzunligi, skalyar"
+  ],
+  [
+   "Tezlanish",
+   "Tezlikning vaqt birligidagi o‘zgarishi"
+  ],
+  [
+   "v(t) grafigi ostidagi yuza",
+   "Ko‘chish"
+  ],
+  [
+   "x(t) grafigi og‘maligi",
+   "Tezlik"
+  ],
+  [
+   "Erkin tushish",
+   "Faqat og‘irlik kuchi ta’siridagi harakat"
+  ],
+  [
+   "Otilgan jism",
+   "Gorizontal o‘qda tekis, vertikal o‘qda tezlanuvchan harakat"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Eng yuqori nuqtada tezlanish 0 deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "km/soat dan m/s ga — 3,6 ga bo‘lish."
+  ]
+ ],
+ "2": [
+  [
+   "Davr",
+   "Bir marta to‘liq aylanish vaqti"
+  ],
+  [
+   "Chastota",
+   "Vaqt birligidagi aylanishlar soni"
+  ],
+  [
+   "Burchak tezlik",
+   "ω = 2π/T"
+  ],
+  [
+   "Chiziqli tezlik",
+   "v = ωR"
+  ],
+  [
+   "Markazga intilma tezlanish",
+   "a = v²/R"
+  ],
+  [
+   "Tekis aylanma harakatda tezlik",
+   "Moduli o‘zgarmas, yo‘nalishi o‘zgaradi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Tekis aylanma harakatda tezlanish yo‘q deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Bitta tasma bilan ulangan g‘ildiraklarda v teng, bitta o‘qda ω teng."
+  ]
+ ],
+ "3": [
+  [
+   "Nyuton 1-qonuni",
+   "Teng ta’sir etuvchi 0 bo‘lsa, tezlik o‘zgarmaydi"
+  ],
+  [
+   "Nyuton 2-qonuni",
+   "F = ma"
+  ],
+  [
+   "Nyuton 3-qonuni",
+   "Ta’sir va aks ta’sir teng va qarama-qarshi"
+  ],
+  [
+   "Guk qonuni",
+   "F = kx"
+  ],
+  [
+   "Butun olam tortishishi",
+   "F = Gm₁m₂/r²"
+  ],
+  [
+   "Ishqalanish kuchi",
+   "F = μN"
+  ],
+  [
+   "Vaznsizlik",
+   "Tayanchga ta’sir kuchi nolga teng holat"
+  ],
+  [
+   "Birinchi kosmik tezlik",
+   "Sayyora sirti yaqinida aylana bo‘ylab uchish tezligi, v = √(gR)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Uchinchi qonun kuchlari bir-birini muvozanatlaydi deyish: ular ikki xil jismga qo‘yilgan."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Lift yuqoriga tezlansa — \"ezadi\", pastga tezlansa — \"yengillashadi\"."
+  ]
+ ],
+ "4": [
+  [
+   "Impuls",
+   "p = mv"
+  ],
+  [
+   "Kuch impulsi",
+   "FΔt = Δp"
+  ],
+  [
+   "Ish",
+   "A = F·s·cosα"
+  ],
+  [
+   "Quvvat",
+   "N = A/t = F·v"
+  ],
+  [
+   "Kinetik energiya",
+   "mv²/2"
+  ],
+  [
+   "Potensial energiya (og‘irlik)",
+   "mgh"
+  ],
+  [
+   "Potensial energiya (prujina)",
+   "kx²/2"
+  ],
+  [
+   "Impuls saqlanishi",
+   "Tashqi kuchlar yig‘indisi 0 bo‘lgan sistemada"
+  ],
+  [
+   "Elastik to‘qnashuv",
+   "Impuls ham, kinetik energiya ham saqlanadi"
+  ],
+  [
+   "Noelastik to‘qnashuv",
+   "Impuls saqlanadi, kinetik energiya kamayadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Impulsni skalyardek qo‘shish: yo‘nalish ishorasi bor."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Tezlik 2 marta — energiya 4 marta, impuls 2 marta."
+  ]
+ ],
+ "5": [
+  [
+   "Kuch momenti",
+   "M = F·d"
+  ],
+  [
+   "Muvozanat sharti",
+   "Kuchlar va momentlar yig‘indisi 0"
+  ],
+  [
+   "Gidrostatik bosim",
+   "p = ρgh"
+  ],
+  [
+   "Paskal qonuni",
+   "Bosim suyuqlikda hamma tomonga bir xil uzatiladi"
+  ],
+  [
+   "Arximed kuchi",
+   "Siqib chiqarilgan suyuqlik og‘irligiga teng"
+  ],
+  [
+   "Bernulli tenglamasi",
+   "p + ρv²/2 + ρgh = const"
+  ],
+  [
+   "Uzluksizlik tenglamasi",
+   "S₁v₁ = S₂v₂"
+  ],
+  [
+   "Suzish sharti",
+   "Jism zichligi suyuqliknikidan kichik"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Bosimni idish shakliga bog‘lash."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Tor — tez — statik bosim past."
+  ]
+ ],
+ "6": [
+  [
+   "Amplituda",
+   "Muvozanatdan eng katta og‘ish"
+  ],
+  [
+   "Prujinali mayatnik davri",
+   "T = 2π√(m/k)"
+  ],
+  [
+   "Matematik mayatnik davri",
+   "T = 2π√(l/g)"
+  ],
+  [
+   "Rezonans",
+   "Tashqi chastota xususiysiga yaqinlashganda amplituda keskin ortishi"
+  ],
+  [
+   "Ko‘ndalang to‘lqin",
+   "Tebranish tarqalishga tik"
+  ],
+  [
+   "Bo‘ylama to‘lqin",
+   "Tebranish tarqalish yo‘nalishida: havoda tovush"
+  ],
+  [
+   "To‘lqin uzunligi",
+   "Bir davrda bosib o‘tilgan masofa"
+  ],
+  [
+   "Ultratovush",
+   "20 kHz dan yuqori chastotali tovush"
+  ],
+  [
+   "Infratovush",
+   "16–20 Hz dan past chastotali tovush"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Mayatnik davri massaga bog‘liq deyish (matematik mayatnikda yo‘q)."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Prujina g ni, mayatnik m ni \"bilmaydi\"."
+  ]
+ ],
+ "7": [
+  [
+   "Broun harakati",
+   "Muallaq zarrachalarning tartibsiz harakati"
+  ],
+  [
+   "Diffuziya",
+   "Moddalarning o‘z-o‘zidan aralashishi"
+  ],
+  [
+   "MKT asosiy tenglamasi",
+   "p = (1/3)n·m₀·v²"
+  ],
+  [
+   "Temperatura ma’nosi",
+   "Molekulalar o‘rtacha kinetik energiyasining o‘lchovi, E = 3kT/2"
+  ],
+  [
+   "Ideal gaz",
+   "Molekulalarining o‘lchami va o‘zaro tortishishi hisobga olinmaydi"
+  ],
+  [
+   "O‘rtacha kvadratik tezlik",
+   "√(3RT/M)"
+  ],
+  [
+   "Absolyut nol",
+   "−273,15 °C"
+  ],
+  [
+   "Bolsman doimiysi",
+   "1,38·10⁻²³ J/K"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Selsiyda harorat 2 marta oshsa energiya 2 marta oshadi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Gaz formulalarida T — doim kelvin."
+  ]
+ ],
+ "8": [
+  [
+   "Boyl–Mariott qonuni",
+   "T = const: pV = const"
+  ],
+  [
+   "Gey-Lyussak qonuni",
+   "p = const: V/T = const"
+  ],
+  [
+   "Sharl qonuni",
+   "V = const: p/T = const"
+  ],
+  [
+   "Mendeleyev–Klapeyron tenglamasi",
+   "pV = (m/M)RT"
+  ],
+  [
+   "Dalton qonuni",
+   "Aralashma bosimi parsial bosimlar yig‘indisiga teng"
+  ],
+  [
+   "Universal gaz doimiysi",
+   "8,31 J/(mol·K)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "°C ni to‘g‘ridan-to‘g‘ri nisbatga qo‘yish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Izo-TERM — T, izo-BAR — p (barometr), izo-XOR — V."
+  ]
+ ],
+ "9": [
+  [
+   "Izoxorik jarayon",
+   "A = 0, Q = ΔU"
+  ],
+  [
+   "Izotermik jarayon",
+   "ΔU = 0, Q = A"
+  ],
+  [
+   "Adiabatik jarayon",
+   "Q = 0, A = −ΔU"
+  ],
+  [
+   "Izobarik jarayon",
+   "A = pΔV"
+  ],
+  [
+   "Birinchi qonun",
+   "Q = ΔU + A"
+  ],
+  [
+   "Ikkinchi qonun",
+   "Issiqlik o‘z-o‘zidan sovuqdan issiqqa o‘tmaydi"
+  ],
+  [
+   "Issiqlik mashinasi FIK",
+   "(Q₁ − Q₂)/Q₁"
+  ],
+  [
+   "Karno FIK",
+   "(T₁ − T₂)/T₁"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Karno formulasiga Selsiy qo‘yish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Adiabata — \"termos\": issiqlik kirmaydi va chiqmaydi."
+  ]
+ ],
+ "10": [
+  [
+   "Isitish issiqligi",
+   "Q = cmΔt"
+  ],
+  [
+   "Suyuqlanish issiqligi",
+   "Q = λm, harorat o‘zgarmaydi"
+  ],
+  [
+   "Bug‘lanish issiqligi",
+   "Q = rm"
+  ],
+  [
+   "Yonish issiqligi",
+   "Q = qm"
+  ],
+  [
+   "Nisbiy namlik",
+   "Bug‘ bosimi / to‘yingan bug‘ bosimi·100%"
+  ],
+  [
+   "Shudring nuqtasi",
+   "Bug‘ to‘yinadigan harorat"
+  ],
+  [
+   "Qaynash sharti",
+   "To‘yingan bug‘ bosimi tashqi bosimga tenglashadi"
+  ],
+  [
+   "Sirt taranglik kuchi",
+   "F = σl"
+  ],
+  [
+   "Kapillyar ko‘tarilish",
+   "h = 2σ/(ρgr)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Suyuqlanish paytida harorat oshadi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Tog‘da bosim past — suv 100 °C dan pastda qaynaydi."
+  ]
+ ],
+ "11": [
+  [
+   "Maydon kuchlanganligi",
+   "E = F/q"
+  ],
+  [
+   "Potensial",
+   "φ = W/q"
+  ],
+  [
+   "Kuchlanish va maydon",
+   "U = Ed (bir jinsli maydon)"
+  ],
+  [
+   "O‘tkazgich ichida",
+   "Muvozanatda E = 0"
+  ],
+  [
+   "Superpozitsiya",
+   "Maydonlar vektor qo‘shiladi"
+  ],
+  [
+   "Kulon qonuni",
+   "F = k|q₁q₂|/(εr²)"
+  ],
+  [
+   "Nuqtaviy zaryad maydoni",
+   "E = kq/r²"
+  ],
+  [
+   "Nuqtaviy zaryad potensiali",
+   "φ = kq/r"
+  ],
+  [
+   "Elementar zaryad",
+   "1,6·10⁻¹⁹ Kl"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "E ni 1/r, φ ni 1/r² ga proporsional deyish. Aksincha."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Kuch va E — r², energiya va φ — r."
+  ]
+ ],
+ "12": [
+  [
+   "Sig‘im",
+   "C = q/U"
+  ],
+  [
+   "Yassi kondensator",
+   "C = εε₀S/d"
+  ],
+  [
+   "Parallel ulash",
+   "C = C₁ + C₂, U bir xil"
+  ],
+  [
+   "Ketma-ket ulash",
+   "1/C = 1/C₁ + 1/C₂, q bir xil"
+  ],
+  [
+   "Energiya",
+   "CU²/2"
+  ],
+  [
+   "Manbadan uzilgan kondensator",
+   "q o‘zgarmas"
+  ],
+  [
+   "Manbaga ulangan kondensator",
+   "U o‘zgarmas"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Rezistor qoidasini kondensatorga ko‘chirish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Qoplama orasini ochsangiz sig‘im kamayadi."
+  ]
+ ],
+ "13": [
+  [
+   "Tok kuchi",
+   "I = q/t"
+  ],
+  [
+   "Zanjir qismi uchun Om",
+   "I = U/R"
+  ],
+  [
+   "Butun zanjir uchun Om",
+   "I = E/(R + r)"
+  ],
+  [
+   "Solishtirma qarshilik",
+   "R = ρl/S dagi ρ"
+  ],
+  [
+   "Joul–Lens qonuni",
+   "Q = I²Rt"
+  ],
+  [
+   "Tok quvvati",
+   "P = UI"
+  ],
+  [
+   "Ketma-ket ulashda",
+   "Tok bir xil, kuchlanishlar qo‘shiladi"
+  ],
+  [
+   "Parallel ulashda",
+   "Kuchlanish bir xil, toklar qo‘shiladi"
+  ],
+  [
+   "Ampermetr",
+   "Ketma-ket ulanadi, qarshiligi kichik"
+  ],
+  [
+   "Voltmetr",
+   "Parallel ulanadi, qarshiligi katta"
+  ],
+  [
+   "Qisqa tutashuv toki",
+   "E/r"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Parallel ulashda umumiy qarshilik kattalashadi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Ampermetr \"yo‘l ustida\", voltmetr \"yonida\" turadi."
+  ]
+ ],
+ "14": [
+  [
+   "Metall",
+   "erkin elektronlar"
+  ],
+  [
+   "Elektrolit eritmasi",
+   "musbat va manfiy ionlar"
+  ],
+  [
+   "Ionlangan gaz",
+   "ionlar va elektronlar"
+  ],
+  [
+   "Yarimo‘tkazgich",
+   "elektronlar va teshiklar"
+  ],
+  [
+   "n-tur yarimo‘tkazgich",
+   "Donor aralashma, asosiy tashuvchi elektron"
+  ],
+  [
+   "p-tur yarimo‘tkazgich",
+   "Akseptor aralashma, asosiy tashuvchi teshik"
+  ],
+  [
+   "Diod",
+   "Tokni bir tomonga o‘tkazadi"
+  ],
+  [
+   "Tranzistor",
+   "Signalni kuchaytiradi yoki kalit bo‘ladi"
+  ],
+  [
+   "O‘ta o‘tkazuvchanlik",
+   "Kritik haroratdan pastda R = 0"
+  ],
+  [
+   "Termistor",
+   "Qarshiligi haroratga kuchli bog‘liq asbob"
+  ],
+  [
+   "Termoelektron emissiya",
+   "Qizigan metalldan elektron chiqishi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Yarimo‘tkazgich qizisa qarshiligi ortadi deyish: kamayadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Pozitiv — p, negativ — n."
+  ]
+ ],
+ "15": [
+  [
+   "Amper kuchi",
+   "F = BIl·sinα"
+  ],
+  [
+   "Lorens kuchi",
+   "F = qvB·sinα"
+  ],
+  [
+   "Zarracha aylana radiusi",
+   "R = mv/(qB)"
+  ],
+  [
+   "Zarracha davri",
+   "T = 2πm/(qB), tezlikka bog‘liq emas"
+  ],
+  [
+   "To‘g‘ri tok maydoni",
+   "B = μ₀I/(2πr)"
+  ],
+  [
+   "Magnit oqimi",
+   "Φ = BS·cosα"
+  ],
+  [
+   "Bir yo‘nalgan parallel toklar",
+   "Tortishadi"
+  ],
+  [
+   "Qarama-qarshi parallel toklar",
+   "Itarishadi"
+  ],
+  [
+   "Ferromagnetik",
+   "Magnit maydonni juda kuchaytiruvchi modda: temir"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Lorens kuchi tezlik modulini oshiradi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Magnit kuch faqat \"buradi\", tezlatmaydi."
+  ]
+ ],
+ "16": [
+  [
+   "Faradey qonuni",
+   "E = −NΔΦ/Δt"
+  ],
+  [
+   "Lens qoidasi",
+   "Induksion tok o‘z sababiga qarshilik qiladi"
+  ],
+  [
+   "Harakatdagi o‘tkazgich EYuK",
+   "E = Blv·sinα"
+  ],
+  [
+   "O‘zinduksiya",
+   "E = −LΔI/Δt"
+  ],
+  [
+   "G‘altak energiyasi",
+   "LI²/2"
+  ],
+  [
+   "Uyurma toklar",
+   "Yaxlit metallda induksiyalanadigan Fuko toklari"
+  ],
+  [
+   "Transformator",
+   "U₁/U₂ = N₁/N₂"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Katta oqim — katta EYuK deyish: oqimning o‘zgarish tezligi muhim."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Lens — \"o‘jar bola\": oqim oshsa, qarshi chiqadi."
+  ]
+ ],
+ "17": [
+  [
+   "Tomson formulasi",
+   "T = 2π√(LC)"
+  ],
+  [
+   "Induktiv qarshilik",
+   "XL = ωL"
+  ],
+  [
+   "Sig‘im qarshiligi",
+   "XC = 1/(ωC)"
+  ],
+  [
+   "To‘la qarshilik",
+   "Z = √(R² + (XL − XC)²)"
+  ],
+  [
+   "Kuchlanishlar rezonansi",
+   "XL = XC, Z = R"
+  ],
+  [
+   "Ta’sir etuvchi tok",
+   "I₀/√2"
+  ],
+  [
+   "Quvvat koeffitsienti",
+   "cosφ = R/Z"
+  ],
+  [
+   "Modulyatsiya",
+   "Yuqori chastotali to‘lqinni signal bilan o‘zgartirish"
+  ],
+  [
+   "Detektorlash",
+   "Modulyatsiyalangan to‘lqindan signalni ajratish"
+  ],
+  [
+   "Elektromagnit to‘lqin",
+   "E va B o‘zaro tik, ko‘ndalang to‘lqin"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "220 V ni amplituda deb olish: amplituda ≈ 311 V."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Chastota oshsa: g‘altak \"to‘sadi\", kondensator \"o‘tkazadi\"."
+  ]
+ ],
+ "18": [
+  [
+   "Qaytish qonuni",
+   "Tushish burchagi qaytish burchagiga teng"
+  ],
+  [
+   "Sinish qonuni",
+   "n₁sinα = n₂sinβ"
+  ],
+  [
+   "Sindirish ko‘rsatkichi",
+   "n = c/v"
+  ],
+  [
+   "To‘la ichki qaytish",
+   "Zichroq muhitdan, burchak chegaradan katta bo‘lganda"
+  ],
+  [
+   "Yupqa linza formulasi",
+   "1/F = 1/d + 1/f"
+  ],
+  [
+   "Optik kuch",
+   "D = 1/F, dioptriya"
+  ],
+  [
+   "Yassi ko‘zgu tasviri",
+   "Mavhum, to‘g‘ri, teng"
+  ],
+  [
+   "Yig‘uvchi linzada d < F",
+   "Mavhum, kattalashgan tasvir"
+  ],
+  [
+   "Yaqindan ko‘rish",
+   "Sochuvchi linza bilan tuzatiladi"
+  ],
+  [
+   "Uzoqdan ko‘rish",
+   "Yig‘uvchi linza bilan tuzatiladi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "d ni santimetrda, D ni dioptriyada qo‘yish: metrga o‘tkazing."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Miopiya — minus linza."
+  ]
+ ],
+ "19": [
+  [
+   "Interferensiya",
+   "Kogerent to‘lqinlar qo‘shilib kuchayishi va susayishi"
+  ],
+  [
+   "Maksimum sharti",
+   "Yo‘llar farqi kλ"
+  ],
+  [
+   "Minimum sharti",
+   "Yo‘llar farqi (2k + 1)λ/2"
+  ],
+  [
+   "Difraksiya",
+   "To‘lqinning to‘siqni aylanib o‘tishi"
+  ],
+  [
+   "Difraksion panjara",
+   "d·sinφ = kλ"
+  ],
+  [
+   "Dispersiya",
+   "Sindirish ko‘rsatkichining to‘lqin uzunligiga bog‘liqligi"
+  ],
+  [
+   "Qutblanish",
+   "Yorug‘lik ko‘ndalang to‘lqin ekanining isboti"
+  ],
+  [
+   "Malyus qonuni",
+   "I = I₀cos²α"
+  ],
+  [
+   "Bryuster burchagi",
+   "tgα = n, qaytgan nur to‘liq qutblanadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Kamalakni interferensiya deyish: u dispersiya va qaytish natijasi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Sovun pufagi — interferensiya, kamalak — dispersiya, CD disk — difraksiya."
+  ]
+ ],
+ "20": [
+  [
+   "Nisbiylik prinsipi",
+   "Fizika qonunlari hamma inersial sistemada bir xil"
+  ],
+  [
+   "Ikkinchi postulat",
+   "Yorug‘likning vakuumdagi tezligi kuzatuvchiga bog‘liq emas"
+  ],
+  [
+   "Vaqt sekinlashishi",
+   "t = t₀/√(1 − v²/c²)"
+  ],
+  [
+   "Uzunlik qisqarishi",
+   "l = l₀√(1 − v²/c²)"
+  ],
+  [
+   "Tinchlikdagi energiya",
+   "E₀ = mc²"
+  ],
+  [
+   "Tezliklarni qo‘shish",
+   "u = (u′ + v)/(1 + u′v/c²)"
+  ],
+  [
+   "Energiya va impuls",
+   "E² = (pc)² + (mc²)²"
+  ],
+  [
+   "Foton",
+   "Tinchlikdagi massasi 0, tezligi c"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "0,5c + 0,5c = c deyish: 0,8c chiqadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Harakatdagi soat — sekin, harakatdagi chizg‘ich — kalta."
+  ]
+ ],
+ "21": [
+  [
+   "Foton energiyasi",
+   "E = hν = hc/λ"
+  ],
+  [
+   "Foton impulsi",
+   "p = h/λ"
+  ],
+  [
+   "Fotoeffekt tenglamasi",
+   "hν = A + mv²/2"
+  ],
+  [
+   "Qizil chegara",
+   "Fotoeffekt boshlanadigan eng kichik chastota, ν = A/h"
+  ],
+  [
+   "To‘xtatuvchi kuchlanish",
+   "eU = mv²/2"
+  ],
+  [
+   "Intensivlik oshsa",
+   "Fotoelektronlar soni ortadi"
+  ],
+  [
+   "Chastota oshsa",
+   "Fotoelektronlar energiyasi ortadi"
+  ],
+  [
+   "Kompton effekti",
+   "Fotonning elektronda sochilib to‘lqin uzunligi ortishi"
+  ],
+  [
+   "Yorug‘lik bosimi",
+   "Lebedev tajribada o‘lchagan"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Yorqin qizil nur har qanday metalldan elektron chiqaradi deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Soni — intensivlik, kuchi — chastota."
+  ]
+ ],
+ "22": [
+  [
+   "Rezerford tajribasi",
+   "Atom yadrosi borligini ko‘rsatgan"
+  ],
+  [
+   "Bor 1-postulati",
+   "Atom statsionar holatda nurlanmaydi"
+  ],
+  [
+   "Bor 2-postulati",
+   "hν = Em − En"
+  ],
+  [
+   "Vodorod energiyasi",
+   "−13,6/n² eV"
+  ],
+  [
+   "Balmer seriyasi",
+   "n = 2 pog‘onaga o‘tishlar, ko‘rinadigan soha"
+  ],
+  [
+   "Layman seriyasi",
+   "n = 1 pog‘onaga o‘tishlar, ultrabinafsha"
+  ],
+  [
+   "Pashen seriyasi",
+   "n = 3 pog‘onaga o‘tishlar, infraqizil"
+  ],
+  [
+   "Lazer",
+   "Majburiy nurlanishga asoslangan kogerent manba"
+  ],
+  [
+   "De Broyl to‘lqini",
+   "λ = h/(mv)"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Elektron yadro atrofida uchib yurganda doim nurlanadi deyish (Borga ko‘ra yo‘q)."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Seriyalar: L-1, B-2, P-3."
+  ]
+ ],
+ "23": [
+  [
+   "α-yemirilish",
+   "A 4 ga, Z 2 ga kamayadi"
+  ],
+  [
+   "β⁻-yemirilish",
+   "Z 1 ga ortadi, A o‘zgarmaydi"
+  ],
+  [
+   "γ-nurlanish",
+   "A va Z o‘zgarmaydi"
+  ],
+  [
+   "Yarim yemirilish davri",
+   "Yadrolarning yarmi yemiriladigan vaqt"
+  ],
+  [
+   "Massa defekti",
+   "Nuklonlar massasi yig‘indisi − yadro massasi"
+  ],
+  [
+   "Bo‘linish reaksiyasi",
+   "Og‘ir yadroning neytron ta’sirida bo‘linishi"
+  ],
+  [
+   "Termoyadro sintezi",
+   "Yengil yadrolarning qo‘shilishi"
+  ],
+  [
+   "Zanjir reaksiya",
+   "Ajralgan neytronlar yangi bo‘linishlarni keltirib chiqaradi"
+  ],
+  [
+   "Sekinlashtirgich",
+   "Reaktorda neytronlarni sekinlashtiradi: grafit, og‘ir suv"
+  ],
+  [
+   "Geyger hisoblagichi",
+   "Ionlashtiruvchi zarrachalarni qayd qiladi"
+  ],
+  [
+   "Vilson kamerasi",
+   "Zarracha izini to‘yingan bug‘da ko‘rsatadi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Ikki yarim davrda modda tugaydi deyish: 1/4 qismi qoladi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "α — qog‘oz, β — alyuminiy, γ — qalin qo‘rg‘oshin to‘sadi."
+  ]
+ ],
+ "24": [
+  [
+   "Inersiya momenti",
+   "J = Σmr²"
+  ],
+  [
+   "Yaxlit disk",
+   "J = mR²/2"
+  ],
+  [
+   "Yaxlit shar",
+   "J = 2mR²/5"
+  ],
+  [
+   "Halqa",
+   "J = mR²"
+  ],
+  [
+   "Sterjen, o‘rtasi atrofida",
+   "J = ml²/12"
+  ],
+  [
+   "Shteyner teoremasi",
+   "J = J₀ + md²"
+  ],
+  [
+   "Aylanma harakat qonuni",
+   "M = Jε"
+  ],
+  [
+   "Impuls momenti",
+   "L = Jω"
+  ],
+  [
+   "Aylanish energiyasi",
+   "Jω²/2"
+  ],
+  [
+   "Giroskop pretsessiyasi",
+   "Aylanuvchi jism o‘qining sekin burilishi"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Dumalashda faqat mv²/2 ni hisobga olish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Massa o‘qdan uzoq — J katta: halqa diskdan \"qaysar\"."
+  ]
+ ],
+ "25": [
+  [
+   "Entropiya o‘zgarishi",
+   "ΔS = ∫dQ/T"
+  ],
+  [
+   "Bolsman formulasi",
+   "S = k·lnW"
+  ],
+  [
+   "Adiabata tenglamasi",
+   "pV^γ = const"
+  ],
+  [
+   "Mayer munosabati",
+   "Cp − Cv = R"
+  ],
+  [
+   "Van-der-Vaals tenglamasi",
+   "(p + a/V²)(V − b) = RT, 1 mol uchun"
+  ],
+  [
+   "Joul–Tomson effekti",
+   "Real gazning kengayib sovishi yoki isishi"
+  ],
+  [
+   "Kritik nuqta",
+   "Suyuqlik va bug‘ farqi yo‘qoladigan holat"
+  ],
+  [
+   "Maksvell taqsimoti",
+   "Molekulalarning tezliklar bo‘yicha taqsimoti"
+  ],
+  [
+   "Erkinlik darajasi energiyasi",
+   "Har biriga kT/2"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Adiabatik jarayonda T = const deyish."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "γ = (i + 2)/i: bir atomli 5/3, ikki atomli 7/5."
+  ]
+ ],
+ "26": [
+  [
+   "Gauss qonuni (E)",
+   "Yopiq sirtdan E oqimi q/ε₀"
+  ],
+  [
+   "Gauss qonuni (B)",
+   "Yopiq sirtdan B oqimi 0, magnit zaryad yo‘q"
+  ],
+  [
+   "Faradey qonuni",
+   "O‘zgaruvchi B uyurmali E ni hosil qiladi"
+  ],
+  [
+   "Amper–Maksvell qonuni",
+   "Tok va o‘zgaruvchi E uyurmali B ni hosil qiladi"
+  ],
+  [
+   "Siljish toki",
+   "ε₀·dΦ_E/dt"
+  ],
+  [
+   "Yorug‘lik tezligi",
+   "c = 1/√(ε₀μ₀)"
+  ],
+  [
+   "Poynting vektori",
+   "Energiya oqimi zichligi, S = E × H"
+  ],
+  [
+   "Cheksiz tekislik maydoni",
+   "E = σ/(2ε₀)"
+  ],
+  [
+   "Uzun solenoid maydoni",
+   "B = μ₀nI"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Elektrostatik maydon chiziqlari ham yopiq deyish: ular zaryadda boshlanadi."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "To‘rtta tenglama: ikkitasi \"manba\" (Gauss), ikkitasi \"uyurma\"."
+  ]
+ ],
+ "27": [
+  [
+   "To‘lqin funksiyasi moduli kvadrati",
+   "Zarrachani topish ehtimoli zichligi"
+  ],
+  [
+   "Geyzenberg noaniqligi",
+   "Δx·Δp ≥ ħ/2"
+  ],
+  [
+   "Shryodinger tenglamasi",
+   "Kvant holatining vaqt bo‘yicha o‘zgarishini beradi"
+  ],
+  [
+   "Tunnel effekti",
+   "Zarrachaning energiyasidan baland to‘siqdan o‘tishi"
+  ],
+  [
+   "Potensial quti energiyasi",
+   "E_n = n²h²/(8mL²)"
+  ],
+  [
+   "Spin",
+   "Zarrachaning xususiy impuls momenti"
+  ],
+  [
+   "Fermionlar",
+   "Yarim butun spinli, Pauli prinsipiga bo‘ysunadi"
+  ],
+  [
+   "Bozonlar",
+   "Butun spinli, bir holatda ko‘p bo‘la oladi: foton"
+  ],
+  [
+   "Kvant chigalligi",
+   "Zarrachalar holati alohida tasvirlab bo‘lmaydigan bog‘lanish"
+  ],
+  [
+   "Xato qayerda ko‘p bo‘ladi?",
+   "Noaniqlik — asbob xatosi deyish: bu tabiat qonuni."
+  ],
+  [
+   "Eslab qolish hiylasi",
+   "Fermion — \"yolg‘izlikni sevadi\", bozon — \"to‘planadi\"."
+  ]
+ ]
+}

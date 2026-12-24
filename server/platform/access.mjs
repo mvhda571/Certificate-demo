@@ -20,3 +20,15 @@ export function accessState(row, now = Date.now()) {
   if (trialEndsAt.getTime() > now) return { ...base, status: 'trial', active: true, endsAt: trialEndsAt.toISOString() };
   return { ...base, status: 'expired', active: false, endsAt: null };
 }
+
+// Pro darsliklar: admin va obunachi hammasini, sinovdagi va muddati tugagan o'quvchi har kursning faqat 1-mavzusini ochadi.
+export const canOpenProTopic = (access, topicId) => access.status === 'admin' || access.status === 'paid' || Number(topicId) === 1;
+
+// Yopiq mavzulardan faqat nomi qoladi: matn, karta va savollar bu yerdan keyin hech qayerga (jumladan test variantlariga) o'tmaydi.
+export function proCourseFor(access, course) {
+  return {
+    ...course,
+    topics: course.topics.map((topic) => (canOpenProTopic(access, topic.id) ? topic
+      : { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true })),
+  };
+}

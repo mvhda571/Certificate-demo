@@ -1,0 +1,1182 @@
+{
+ "midterm": [
+  {
+   "q": "“Dehqonchilik va chorvachilik” — qaysi biriga mos?",
+   "o": [
+    "O‘zlashtiruvchi xo‘jalik",
+    "Ishlab chiqaruvchi xo‘jalik",
+    "Patriarxat",
+    "Matriarxat"
+   ],
+   "a": 1,
+   "e": "Ishlab chiqaruvchi xo‘jalik — Dehqonchilik va chorvachilik.",
+   "t": 1
+  },
+  {
+   "q": "“Patriarxat” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ona urug‘i davri",
+    "Ota urug‘i davri",
+    "Termachilik va ovchilik",
+    "Dehqonchilik va chorvachilik"
+   ],
+   "a": 1,
+   "e": "Patriarxat — Ota urug‘i davri.",
+   "t": 1
+  },
+  {
+   "q": "neolit yodgorligi?",
+   "o": [
+    "Obishir",
+    "Joytun",
+    "Sopollitepa",
+    "Selung‘ur"
+   ],
+   "a": 1,
+   "e": "Joytun — neolit.",
+   "t": 1
+  },
+  {
+   "q": "Diodot kim?",
+   "o": [
+    "Aleksandrga qarshi kurash yetakchisi",
+    "Kushon davlatining eng kuchli hukmdori",
+    "Yunon-Baqtriya davlatining asoschisi",
+    "Doro I qo‘shinini cho‘lga boshlab ketgan cho‘pon"
+   ],
+   "a": 2,
+   "e": "Diodot — Yunon-Baqtriya davlatining asoschisi.",
+   "t": 2
+  },
+  {
+   "q": "Amudaryoning quyi oqimi hududidagi davlat?",
+   "o": [
+    "Xorazm",
+    "Baqtriya",
+    "Qang‘",
+    "Davan"
+   ],
+   "a": 0,
+   "e": "Xorazm — Amudaryoning quyi oqimi.",
+   "t": 2
+  },
+  {
+   "q": "Doro I qo‘shinini cho‘lga boshlab ketgan cho‘pon kim edi?",
+   "o": [
+    "Spitamen",
+    "Shiroq",
+    "Kanishka",
+    "Diodot"
+   ],
+   "a": 1,
+   "e": "Shiroq — Doro I qo‘shinini cho‘lga boshlab ketgan cho‘pon.",
+   "t": 2
+  },
+  {
+   "q": "585–586 qaysi voqea?",
+   "o": [
+    "Turk xoqonligi tashkil topishi",
+    "Xoqonlikning ikkiga bo‘linishi",
+    "Abruy qo‘zg‘oloni",
+    "Eftaliylarning Perozni yengishi"
+   ],
+   "a": 2,
+   "e": "Abruy qo‘zg‘oloni — 585–586.",
+   "t": 3
+  },
+  {
+   "q": "Turk xoqonligi tashkil topishi qachon?",
+   "o": [
+    "585–586",
+    "603",
+    "552",
+    "484"
+   ],
+   "a": 2,
+   "e": "Turk xoqonligi tashkil topishi — 552.",
+   "t": 3
+  },
+  {
+   "q": "“Afshin” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Sug‘d va Farg‘ona hukmdori unvoni",
+    "Erkin ziroatchi",
+    "Yirik yer egasi",
+    "Ustrushona hukmdori unvoni"
+   ],
+   "a": 3,
+   "e": "Afshin — Ustrushona hukmdori unvoni.",
+   "t": 3
+  },
+  {
+   "q": "“\"Oq kiyimlilar\" qo‘zg‘oloni rahbari” — qaysi biriga mos?",
+   "o": [
+    "Vaqf",
+    "Muqanna",
+    "Zakot",
+    "Jizya"
+   ],
+   "a": 1,
+   "e": "Muqanna — \"Oq kiyimlilar\" qo‘zg‘oloni rahbari.",
+   "t": 4
+  },
+  {
+   "q": "“Markaziy boshqaruv idorasi” — qaysi biriga mos?",
+   "o": [
+    "Xiroj",
+    "Vaqf",
+    "Muqanna",
+    "Devon"
+   ],
+   "a": 3,
+   "e": "Devon — Markaziy boshqaruv idorasi.",
+   "t": 4
+  },
+  {
+   "q": "“Zakot” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Yer solig‘i",
+    "Musulmon mulkidan olinadigan soliq",
+    "G‘ayridinlardan olinadigan jon solig‘i",
+    "\"Oq kiyimlilar\" qo‘zg‘oloni rahbari"
+   ],
+   "a": 1,
+   "e": "Zakot — Musulmon mulkidan olinadigan soliq.",
+   "t": 4
+  },
+  {
+   "q": "998–1030 yillarda kim hukmronlik qilgan?",
+   "o": [
+    "Mahmud G‘aznaviy",
+    "Jaloliddin Manguberdi",
+    "Alovuddin Muhammad",
+    "Takash"
+   ],
+   "a": 0,
+   "e": "Mahmud G‘aznaviy — 998–1030.",
+   "t": 5
+  },
+  {
+   "q": "1402 qaysi voqea?",
+   "o": [
+    "Hindiston yurishi",
+    "Anqara jangi",
+    "Terek jangi",
+    "Temurning hokimiyatga kelishi"
+   ],
+   "a": 1,
+   "e": "Anqara jangi — 1402.",
+   "t": 6
+  },
+  {
+   "q": "Amir Temur tug‘ilishi (an’anaviy sana) qachon?",
+   "o": [
+    "1395",
+    "1398",
+    "1405",
+    "1336"
+   ],
+   "a": 3,
+   "e": "Amir Temur tug‘ilishi (an’anaviy sana) — 1336.",
+   "t": 6
+  },
+  {
+   "q": "“\"Temur tuzuklari\"” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Oltin O‘rda xoni, Temurning raqibi",
+    "Anqara jangida asir tushgan sulton",
+    "Xizmat evaziga soliq huquqi bilan berilgan yer",
+    "Davlat boshqaruvi va harbiy san’at haqidagi asar"
+   ],
+   "a": 3,
+   "e": "\"Temur tuzuklari\" — Davlat boshqaruvi va harbiy san’at haqidagi asar.",
+   "t": 6
+  },
+  {
+   "q": "Shayboniyxonning Hirotni olishi qachon?",
+   "o": [
+    "1507",
+    "1526",
+    "1469",
+    "1558"
+   ],
+   "a": 0,
+   "e": "Shayboniyxonning Hirotni olishi — 1507.",
+   "t": 7
+  },
+  {
+   "q": "“Hirot miniatyurachisi” — qaysi biriga mos?",
+   "o": [
+    "Zahiriddin Muhammad Bobur",
+    "Kamoliddin Behzod",
+    "Gavharshodbegim",
+    "Mirxond"
+   ],
+   "a": 1,
+   "e": "Kamoliddin Behzod — Hirot miniatyurachisi.",
+   "t": 7
+  },
+  {
+   "q": "Husayn Boyqaro hukmronligi?",
+   "o": [
+    "1469–1506",
+    "1409–1449",
+    "1451–1469",
+    "1405–1447"
+   ],
+   "a": 0,
+   "e": "Husayn Boyqaro — 1469–1506.",
+   "t": 7
+  },
+  {
+   "q": "Imom al-Buxoriy asari?",
+   "o": [
+    "\"Qonuni Mas’udiy\"",
+    "\"Devonu lug‘otit turk\"",
+    "\"Al-Jome’ as-sahih\"",
+    "\"Tib qonunlari\""
+   ],
+   "a": 2,
+   "e": "Imom al-Buxoriy — \"Al-Jome’ as-sahih\".",
+   "t": 8
+  },
+  {
+   "q": "Mahmud Koshg‘ariy asari?",
+   "o": [
+    "\"Al-Mufassal\"",
+    "\"Qonuni Mas’udiy\"",
+    "\"Devonu lug‘otit turk\"",
+    "\"Al-jabr va-l-muqobala\""
+   ],
+   "a": 2,
+   "e": "Mahmud Koshg‘ariy — \"Devonu lug‘otit turk\".",
+   "t": 8
+  },
+  {
+   "q": "\"Qonuni Mas’udiy\" muallifi?",
+   "o": [
+    "Forobiy",
+    "Zamaxshariy",
+    "Mahmud Koshg‘ariy",
+    "Beruniy"
+   ],
+   "a": 3,
+   "e": "Beruniy — \"Qonuni Mas’udiy\".",
+   "t": 8
+  },
+  {
+   "q": "Buxoroda Ashtarxoniylar hokimiyati boshlanishi qachon?",
+   "o": [
+    "1583–1598",
+    "1601",
+    "1740",
+    "1512"
+   ],
+   "a": 1,
+   "e": "Buxoroda Ashtarxoniylar hokimiyati boshlanishi — 1601.",
+   "t": 9
+  },
+  {
+   "q": "1512 qaysi voqea?",
+   "o": [
+    "Shayboniyxonning Marv yaqinida halok bo‘lishi",
+    "Abdullaxon II hukmronligi",
+    "G‘ijduvon jangi",
+    "Buxoroda Ashtarxoniylar hokimiyati boshlanishi"
+   ],
+   "a": 2,
+   "e": "G‘ijduvon jangi — 1512.",
+   "t": 9
+  },
+  {
+   "q": "Eron shohi Nodirshoh bosqini qachon?",
+   "o": [
+    "1601",
+    "1583–1598",
+    "1740",
+    "1510"
+   ],
+   "a": 2,
+   "e": "Eron shohi Nodirshoh bosqini — 1740.",
+   "t": 9
+  },
+  {
+   "q": "Xiva xoni, \"Shajarayi turk\" muallifi hukmdor?",
+   "o": [
+    "Abulg‘oziy Bahodirxon",
+    "Nasrullo",
+    "Said Olimxon",
+    "Umarxon"
+   ],
+   "a": 0,
+   "e": "Abulg‘oziy Bahodirxon — Xiva xoni, \"Shajarayi turk\" muallifi.",
+   "t": 10
+  },
+  {
+   "q": "Minglar sulolasi qayerda hukmronlik qilgan?",
+   "o": [
+    "Hirot",
+    "Xiva",
+    "Buxoro",
+    "Qo‘qon"
+   ],
+   "a": 3,
+   "e": "Minglar — Qo‘qon.",
+   "t": 10
+  },
+  {
+   "q": "“Vaqf yeri” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Davlat yeri",
+    "Diniy muassasa yeri",
+    "1558-yilda Buxoroga kelgan ingliz elchisi",
+    "Xususiy yer"
+   ],
+   "a": 1,
+   "e": "Vaqf yeri — Diniy muassasa yeri.",
+   "t": 10
+  },
+  {
+   "q": "1898 qaysi voqea?",
+   "o": [
+    "Dukchi eshon qo‘zg‘oloni",
+    "Xiva bilan Gandimiyon shartnomasi",
+    "Mardikorlik farmoni va qo‘zg‘olon",
+    "Turkiston general-gubernatorligi tuzilishi"
+   ],
+   "a": 0,
+   "e": "Dukchi eshon qo‘zg‘oloni — 1898.",
+   "t": 11
+  },
+  {
+   "q": "1873 qaysi voqea?",
+   "o": [
+    "Xiva bilan Gandimiyon shartnomasi",
+    "Toshkentning bosib olinishi",
+    "Samarqandning bosib olinishi",
+    "Turkiston general-gubernatorligi tuzilishi"
+   ],
+   "a": 0,
+   "e": "Xiva bilan Gandimiyon shartnomasi — 1873.",
+   "t": 11
+  },
+  {
+   "q": "1867 qaysi voqea?",
+   "o": [
+    "Xiva bilan Gandimiyon shartnomasi",
+    "Qo‘qon xonligining tugatilishi",
+    "Turkiston general-gubernatorligi tuzilishi",
+    "Mardikorlik farmoni va qo‘zg‘olon"
+   ],
+   "a": 2,
+   "e": "Turkiston general-gubernatorligi tuzilishi — 1867.",
+   "t": 11
+  },
+  {
+   "q": "Fitrat, Cho‘lpon, Qodiriy qatl etilishi qachon?",
+   "o": [
+    "1918-yil fevral",
+    "1918-yil aprel",
+    "1917-yil noyabr",
+    "1938-yil oktabr"
+   ],
+   "a": 3,
+   "e": "Fitrat, Cho‘lpon, Qodiriy qatl etilishi — 1938-yil oktabr.",
+   "t": 12
+  },
+  {
+   "q": "1920-yil sentabr qaysi voqea?",
+   "o": [
+    "Fitrat, Cho‘lpon, Qodiriy qatl etilishi",
+    "Turkiston Muxtoriyati e’lon qilinishi",
+    "Buxoro amirligi ag‘darilishi",
+    "Turkiston ASSR tuzilishi"
+   ],
+   "a": 2,
+   "e": "Buxoro amirligi ag‘darilishi — 1920-yil sentabr.",
+   "t": 12
+  },
+  {
+   "q": "Turkiston Muxtoriyati e’lon qilinishi qachon?",
+   "o": [
+    "1918-yil fevral",
+    "1920-yil sentabr",
+    "1917-yil noyabr",
+    "1938-yil oktabr"
+   ],
+   "a": 2,
+   "e": "Turkiston Muxtoriyati e’lon qilinishi — 1917-yil noyabr.",
+   "t": 12
+  }
+ ],
+ "final": [
+  {
+   "q": "Teshiktosh yodgorligi qaysi davrga oid?",
+   "o": [
+    "ilk paleolit",
+    "bronza davri",
+    "o‘rta paleolit",
+    "mezolit"
+   ],
+   "a": 2,
+   "e": "Teshiktosh — o‘rta paleolit.",
+   "t": 1
+  },
+  {
+   "q": "ov manzarasi tasvirlangan qoyatosh rasmlari — qaysi yodgorlik?",
+   "o": [
+    "Zarautsoy",
+    "Kaltaminor",
+    "Sopollitepa",
+    "Teshiktosh"
+   ],
+   "a": 0,
+   "e": "Zarautsoy — ov manzarasi tasvirlangan qoyatosh rasmlari.",
+   "t": 1
+  },
+  {
+   "q": "“Ishlab chiqaruvchi xo‘jalik” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Dehqonchilik va chorvachilik",
+    "Ota urug‘i davri",
+    "Ona urug‘i davri",
+    "Termachilik va ovchilik"
+   ],
+   "a": 0,
+   "e": "Ishlab chiqaruvchi xo‘jalik — Dehqonchilik va chorvachilik.",
+   "t": 1
+  },
+  {
+   "q": "Davan qayerda joylashgan?",
+   "o": [
+    "Amudaryoning quyi oqimi",
+    "Amudaryoning yuqori oqimi",
+    "Farg‘ona vodiysi",
+    "Sirdaryoning o‘rta oqimi"
+   ],
+   "a": 2,
+   "e": "Davan — Farg‘ona vodiysi.",
+   "t": 2
+  },
+  {
+   "q": "Spitamen kim?",
+   "o": [
+    "Doro I qo‘shinini cho‘lga boshlab ketgan cho‘pon",
+    "Aleksandrga qarshi kurash yetakchisi",
+    "Yunon-Baqtriya davlatining asoschisi",
+    "Kushon davlatining eng kuchli hukmdori"
+   ],
+   "a": 1,
+   "e": "Spitamen — Aleksandrga qarshi kurash yetakchisi.",
+   "t": 2
+  },
+  {
+   "q": "Kanishka kim?",
+   "o": [
+    "massagetlar malikasi",
+    "Aleksandrga qarshi kurash yetakchisi",
+    "Doro I qo‘shinini cho‘lga boshlab ketgan cho‘pon",
+    "Kushon davlatining eng kuchli hukmdori"
+   ],
+   "a": 3,
+   "e": "Kanishka — Kushon davlatining eng kuchli hukmdori.",
+   "t": 2
+  },
+  {
+   "q": "“Kashovarz” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Ustrushona hukmdori unvoni",
+    "Yirik yer egasi",
+    "Erkin ziroatchi",
+    "Hokimning shaxsiy qo‘riqchi jangchisi"
+   ],
+   "a": 2,
+   "e": "Kashovarz — Erkin ziroatchi.",
+   "t": 3
+  },
+  {
+   "q": "“Turk xoqonligi asoschisi” — qaysi biriga mos?",
+   "o": [
+    "Kadivar",
+    "Afshin",
+    "Dehqon (ilk o‘rta asrda)",
+    "Bumin"
+   ],
+   "a": 3,
+   "e": "Bumin — Turk xoqonligi asoschisi.",
+   "t": 3
+  },
+  {
+   "q": "552 qaysi voqea?",
+   "o": [
+    "Abruy qo‘zg‘oloni",
+    "Xoqonlikning ikkiga bo‘linishi",
+    "Eftaliylarning Perozni yengishi",
+    "Turk xoqonligi tashkil topishi"
+   ],
+   "a": 3,
+   "e": "Turk xoqonligi tashkil topishi — 552.",
+   "t": 3
+  },
+  {
+   "q": "“Xiroj” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Musulmon mulkidan olinadigan soliq",
+    "Diniy muassasaga ajratilgan mulk",
+    "Yer solig‘i",
+    "Markaziy boshqaruv idorasi"
+   ],
+   "a": 2,
+   "e": "Xiroj — Yer solig‘i.",
+   "t": 4
+  },
+  {
+   "q": "“Diniy muassasaga ajratilgan mulk” — qaysi biriga mos?",
+   "o": [
+    "Hojib",
+    "Zakot",
+    "Vaqf",
+    "Devon"
+   ],
+   "a": 2,
+   "e": "Vaqf — Diniy muassasaga ajratilgan mulk.",
+   "t": 4
+  },
+  {
+   "q": "“G‘ayridinlardan olinadigan jon solig‘i” — qaysi biriga mos?",
+   "o": [
+    "Hojib",
+    "Jizya",
+    "Xiroj",
+    "Devon"
+   ],
+   "a": 1,
+   "e": "Jizya — G‘ayridinlardan olinadigan jon solig‘i.",
+   "t": 4
+  },
+  {
+   "q": "998–1030 yillarda kim hukmronlik qilgan?",
+   "o": [
+    "Jaloliddin Manguberdi",
+    "Alovuddin Muhammad",
+    "Mahmud G‘aznaviy",
+    "Takash"
+   ],
+   "a": 2,
+   "e": "Mahmud G‘aznaviy — 998–1030.",
+   "t": 5
+  },
+  {
+   "q": "1336 qaysi voqea?",
+   "o": [
+    "Temur vafoti",
+    "Amir Temur tug‘ilishi (an’anaviy sana)",
+    "Mahmud Tarobiy qo‘zg‘oloni",
+    "Anqara jangi"
+   ],
+   "a": 1,
+   "e": "Amir Temur tug‘ilishi (an’anaviy sana) — 1336.",
+   "t": 6
+  },
+  {
+   "q": "“Davlat boshqaruvi va harbiy san’at haqidagi asar” — qaysi biriga mos?",
+   "o": [
+    "Boyazid I",
+    "Sarbadorlar",
+    "Suyurg‘ol",
+    "\"Temur tuzuklari\""
+   ],
+   "a": 3,
+   "e": "\"Temur tuzuklari\" — Davlat boshqaruvi va harbiy san’at haqidagi asar.",
+   "t": 6
+  },
+  {
+   "q": "Qunduzcha jangi qachon?",
+   "o": [
+    "1370",
+    "1238",
+    "1398",
+    "1391"
+   ],
+   "a": 3,
+   "e": "Qunduzcha jangi — 1391.",
+   "t": 6
+  },
+  {
+   "q": "Panipat jangi qachon?",
+   "o": [
+    "1526",
+    "1469",
+    "1507",
+    "1558"
+   ],
+   "a": 0,
+   "e": "Panipat jangi — 1526.",
+   "t": 7
+  },
+  {
+   "q": "“Kamoliddin Behzod” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Hirot miniatyurachisi",
+    "Otasi Ulug‘bekka qarshi chiqqan shahzoda",
+    "Shohruxning rafiqasi",
+    "\"Ravzat us-safo\" muallifi"
+   ],
+   "a": 0,
+   "e": "Kamoliddin Behzod — Hirot miniatyurachisi.",
+   "t": 7
+  },
+  {
+   "q": "1451–1469 yillarda kim hukmronlik qilgan?",
+   "o": [
+    "Shohrux",
+    "Ulug‘bek (Movarounnahr)",
+    "Husayn Boyqaro",
+    "Abu Said"
+   ],
+   "a": 3,
+   "e": "Abu Said — 1451–1469.",
+   "t": 7
+  },
+  {
+   "q": "\"Al-jabr va-l-muqobala\" muallifi?",
+   "o": [
+    "Al-Xorazmiy",
+    "Mahmud Koshg‘ariy",
+    "Narshaxiy",
+    "Forobiy"
+   ],
+   "a": 0,
+   "e": "Al-Xorazmiy — \"Al-jabr va-l-muqobala\".",
+   "t": 8
+  },
+  {
+   "q": "\"Qutadg‘u bilig\" muallifi?",
+   "o": [
+    "Imom al-Buxoriy",
+    "Zamaxshariy",
+    "Narshaxiy",
+    "Yusuf Xos Hojib"
+   ],
+   "a": 3,
+   "e": "Yusuf Xos Hojib — \"Qutadg‘u bilig\".",
+   "t": 8
+  },
+  {
+   "q": "\"Devonu lug‘otit turk\" muallifi?",
+   "o": [
+    "Narshaxiy",
+    "Mahmud Koshg‘ariy",
+    "Ibn Sino",
+    "Marg‘inoniy"
+   ],
+   "a": 1,
+   "e": "Mahmud Koshg‘ariy — \"Devonu lug‘otit turk\".",
+   "t": 8
+  },
+  {
+   "q": "“Xizmat evaziga beriladigan yer daromadi” — qaysi biriga mos?",
+   "o": [
+    "Abdullaxon II",
+    "Tanho",
+    "Yalangto‘sh Bahodir",
+    "Imomqulixon"
+   ],
+   "a": 1,
+   "e": "Tanho — Xizmat evaziga beriladigan yer daromadi.",
+   "t": 9
+  },
+  {
+   "q": "1740 qaysi voqea?",
+   "o": [
+    "Eron shohi Nodirshoh bosqini",
+    "Shayboniyxonning Marv yaqinida halok bo‘lishi",
+    "Abdullaxon II hukmronligi",
+    "G‘ijduvon jangi"
+   ],
+   "a": 0,
+   "e": "Eron shohi Nodirshoh bosqini — 1740.",
+   "t": 9
+  },
+  {
+   "q": "“Imomqulixon” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Buxoroni poytaxtga aylantirgan Shayboniy",
+    "Sherdor va Tillakori madrasalarini qurdirgan",
+    "Mamlakatni qayta birlashtirgan Shayboniy",
+    "Registondagi Sherdor davrida hukmdor Ashtarxoniy"
+   ],
+   "a": 3,
+   "e": "Imomqulixon — Registondagi Sherdor davrida hukmdor Ashtarxoniy.",
+   "t": 9
+  },
+  {
+   "q": "Said Olimxon kim?",
+   "o": [
+    "Buxoroning oxirgi amiri",
+    "Buxoro amiri, 1785–1800",
+    "Qo‘qonda uch marta taxtga chiqqan xon",
+    "Xiva xoni, \"Shajarayi turk\" muallifi"
+   ],
+   "a": 0,
+   "e": "Said Olimxon — Buxoroning oxirgi amiri.",
+   "t": 10
+  },
+  {
+   "q": "Xiva xoni Muhammad Rahimxon II hukmdor?",
+   "o": [
+    "Abulg‘oziy Bahodirxon",
+    "Feruz",
+    "Nasrullo",
+    "Umarxon"
+   ],
+   "a": 1,
+   "e": "Feruz — Xiva xoni Muhammad Rahimxon II.",
+   "t": 10
+  },
+  {
+   "q": "Feruz kim?",
+   "o": [
+    "Xiva xoni, \"Shajarayi turk\" muallifi",
+    "Xiva xoni Muhammad Rahimxon II",
+    "Buxoroning oxirgi amiri",
+    "Buxoro amiri, 1785–1800"
+   ],
+   "a": 1,
+   "e": "Feruz — Xiva xoni Muhammad Rahimxon II.",
+   "t": 10
+  },
+  {
+   "q": "“Birinchi Turkiston general-gubernatori” — qaysi biriga mos?",
+   "o": [
+    "Chernyayev",
+    "Kaufman",
+    "Po‘latxon",
+    "Protektorat"
+   ],
+   "a": 1,
+   "e": "Kaufman — Birinchi Turkiston general-gubernatori.",
+   "t": 11
+  },
+  {
+   "q": "Dukchi eshon qo‘zg‘oloni qachon?",
+   "o": [
+    "1916",
+    "1898",
+    "1873",
+    "1876"
+   ],
+   "a": 1,
+   "e": "Dukchi eshon qo‘zg‘oloni — 1898.",
+   "t": 11
+  },
+  {
+   "q": "“Mardikorlik” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Front orti ishlariga majburiy safarbarlik",
+    "Qo‘qondagi qo‘zg‘olon yetakchisi",
+    "Toshkentni olgan general",
+    "Ichki boshqaruv saqlanib, tashqi siyosat boshqa davlatda"
+   ],
+   "a": 0,
+   "e": "Mardikorlik — Front orti ishlariga majburiy safarbarlik.",
+   "t": 11
+  },
+  {
+   "q": "\"Abulfayzxon\" muallifi yoki noshiri?",
+   "o": [
+    "Munavvarqori Abdurashidxonov",
+    "Abdurauf Fitrat",
+    "Abdulla Qodiriy",
+    "Cho‘lpon"
+   ],
+   "a": 1,
+   "e": "\"Abulfayzxon\" — Abdurauf Fitrat.",
+   "t": 12
+  },
+  {
+   "q": "Abdurauf Fitrat nima bilan mashhur?",
+   "o": [
+    "\"Kecha va kunduz\"",
+    "\"Padarkush\"",
+    "\"O‘tkan kunlar\"",
+    "\"Abulfayzxon\""
+   ],
+   "a": 3,
+   "e": "\"Abulfayzxon\" — Abdurauf Fitrat.",
+   "t": 12
+  },
+  {
+   "q": "1917-yil noyabr qaysi voqea?",
+   "o": [
+    "Turkiston ASSR tuzilishi",
+    "Turkiston Muxtoriyati e’lon qilinishi",
+    "Muxtoriyatning tugatilishi",
+    "Milliy-hududiy chegaralanish"
+   ],
+   "a": 1,
+   "e": "Turkiston Muxtoriyati e’lon qilinishi — 1917-yil noyabr.",
+   "t": 12
+  },
+  {
+   "q": "Paxta yakkahokimligi nima?",
+   "o": [
+    "1980-yillardagi ommaviy ta’qiblar",
+    "O‘ziga to‘q dehqonlarni mulkidan mahrum etish",
+    "Ekin maydonlarining asosan paxtaga berilishi",
+    "1927-yilda boshlangan ayollar ozodligi kampaniyasi"
+   ],
+   "a": 2,
+   "e": "Paxta yakkahokimligi — Ekin maydonlarining asosan paxtaga berilishi.",
+   "t": 13
+  },
+  {
+   "q": "Ekin maydonlarining asosan paxtaga berilishi qanday ataladi?",
+   "o": [
+    "Kollektivlashtirish",
+    "Paxta yakkahokimligi",
+    "\"Hujum\" harakati",
+    "\"Quloq\" qilish"
+   ],
+   "a": 1,
+   "e": "Paxta yakkahokimligi — Ekin maydonlarining asosan paxtaga berilishi.",
+   "t": 13
+  },
+  {
+   "q": "1927-yilda boshlangan ayollar ozodligi kampaniyasi qanday ataladi?",
+   "o": [
+    "\"Hujum\" harakati",
+    "\"Paxta ishi\"",
+    "Kollektivlashtirish",
+    "\"Quloq\" qilish"
+   ],
+   "a": 0,
+   "e": "\"Hujum\" harakati — 1927-yilda boshlangan ayollar ozodligi kampaniyasi.",
+   "t": 13
+  },
+  {
+   "q": "1991-yil 31-avgust qaysi voqea?",
+   "o": [
+    "Mustaqillik e’lon qilinishi",
+    "BMTga a’zolik",
+    "Davlat bayrog‘i qabul qilinishi",
+    "Davlat madhiyasi qabul qilinishi"
+   ],
+   "a": 0,
+   "e": "Mustaqillik e’lon qilinishi — 1991-yil 31-avgust.",
+   "t": 14
+  },
+  {
+   "q": "1992-yil 10-dekabr qaysi voqea?",
+   "o": [
+    "So‘mning joriy etilishi",
+    "Davlat bayrog‘i qabul qilinishi",
+    "Yangi tahrirdagi Konstitutsiya referendumi",
+    "Davlat madhiyasi qabul qilinishi"
+   ],
+   "a": 3,
+   "e": "Davlat madhiyasi qabul qilinishi — 1992-yil 10-dekabr.",
+   "t": 14
+  },
+  {
+   "q": "Yangi tahrirdagi Konstitutsiya referendumi qachon?",
+   "o": [
+    "1992-yil 2-iyul",
+    "2023-yil 30-aprel",
+    "1992-yil 10-dekabr",
+    "1992-yil 2-mart"
+   ],
+   "a": 1,
+   "e": "Yangi tahrirdagi Konstitutsiya referendumi — 2023-yil 30-aprel.",
+   "t": 14
+  },
+  {
+   "q": "Buyuk devor qaysi davlatga tegishli?",
+   "o": [
+    "Mesopotamiya",
+    "Finikiya",
+    "Xitoy",
+    "Hindiston"
+   ],
+   "a": 2,
+   "e": "Buyuk devor — Xitoy.",
+   "t": 15
+  },
+  {
+   "q": "Mixxat qaysi davlatga tegishli?",
+   "o": [
+    "Xitoy",
+    "Mesopotamiya",
+    "Misr",
+    "Ahamoniylar Eroni"
+   ],
+   "a": 1,
+   "e": "Mixxat — Mesopotamiya.",
+   "t": 15
+  },
+  {
+   "q": "Finikiya dagi yodgorlik yoki kashfiyot?",
+   "o": [
+    "Behistun bitigi",
+    "Kasta tuzumi",
+    "Purpur bo‘yoq va harfli alifbo",
+    "Xeops ehromi"
+   ],
+   "a": 2,
+   "e": "Purpur bo‘yoq va harfli alifbo — Finikiya.",
+   "t": 15
+  },
+  {
+   "q": "mil. avv. 44 qaysi voqea?",
+   "o": [
+    "Rimning afsonaviy tashkil topishi",
+    "Birinchi Olimpiya o‘yinlari",
+    "Marafon jangi",
+    "Sezarning o‘ldirilishi"
+   ],
+   "a": 3,
+   "e": "Sezarning o‘ldirilishi — mil. avv. 44.",
+   "t": 16
+  },
+  {
+   "q": "“Rimdagi qullar qo‘zg‘oloni yetakchisi” — qaysi biriga mos?",
+   "o": [
+    "Solon",
+    "Spartak",
+    "Plebey",
+    "Patritsiy"
+   ],
+   "a": 1,
+   "e": "Spartak — Rimdagi qullar qo‘zg‘oloni yetakchisi.",
+   "t": 16
+  },
+  {
+   "q": "“Afina demokratiyasi gullagan davr rahbari” — qaysi biriga mos?",
+   "o": [
+    "Plebey",
+    "Likurg",
+    "Spartak",
+    "Perikl"
+   ],
+   "a": 3,
+   "e": "Perikl — Afina demokratiyasi gullagan davr rahbari.",
+   "t": 16
+  },
+  {
+   "q": "“Vassal” haqida qaysi biri to‘g‘ri?",
+   "o": [
+    "Senyorga xizmat qilishga qasamyod qilgan",
+    "Yuz yillik urushdagi fransuz qahramoni",
+    "Konstantinopolni olgan Usmonli sultoni",
+    "Bir kasb hunarmandlari uyushmasi"
+   ],
+   "a": 0,
+   "e": "Vassal — Senyorga xizmat qilishga qasamyod qilgan.",
+   "t": 17
+  },
+  {
+   "q": "Hijrat qachon?",
+   "o": [
+    "1453",
+    "1096",
+    "622",
+    "1337–1453"
+   ],
+   "a": 2,
+   "e": "Hijrat — 622.",
+   "t": 17
+  },
+  {
+   "q": "1215 qaysi voqea?",
+   "o": [
+    "Buyuk Karlning imperator bo‘lishi",
+    "Verden shartnomasi",
+    "Xristian cherkovi bo‘linishi",
+    "Buyuk erkinlik xartiyasi"
+   ],
+   "a": 3,
+   "e": "Buyuk erkinlik xartiyasi — 1215.",
+   "t": 17
+  },
+  {
+   "q": "Servantes asari yoki kashfiyoti?",
+   "o": [
+    "\"Don Kixot\"",
+    "Geliotsentrik nazariya",
+    "Yevropada bosma dastgoh",
+    "\"Dovud\" haykali"
+   ],
+   "a": 0,
+   "e": "Servantes — \"Don Kixot\".",
+   "t": 18
+  },
+  {
+   "q": "1648 qaysi voqea?",
+   "o": [
+    "Vasko da Gamaning Hindistonga borishi",
+    "Vestfal sulhi",
+    "Birinchi dunyo aylana sayohati",
+    "Angliya \"Yengilmas armada\"ni yengishi"
+   ],
+   "a": 1,
+   "e": "Vestfal sulhi — 1648.",
+   "t": 18
+  },
+  {
+   "q": "Atsteklar davlatini bosib olish kimniki?",
+   "o": [
+    "Kortes",
+    "Leonardo da Vinchi",
+    "Makiavelli",
+    "Kopernik"
+   ],
+   "a": 0,
+   "e": "Kortes — Atsteklar davlatini bosib olish.",
+   "t": 18
+  },
+  {
+   "q": "“Hokimiyat bo‘linishi g‘oyasi” — qaysi biriga mos?",
+   "o": [
+    "Monteskyo",
+    "Jorj Vashington",
+    "Kromvel",
+    "Tomas Jefferson"
+   ],
+   "a": 0,
+   "e": "Monteskyo — Hokimiyat bo‘linishi g‘oyasi.",
+   "t": 19
+  },
+  {
+   "q": "“Angliya respublikasi lord-protektori” — qaysi biriga mos?",
+   "o": [
+    "Kromvel",
+    "Jorj Vashington",
+    "Russo",
+    "Tomas Jefferson"
+   ],
+   "a": 0,
+   "e": "Kromvel — Angliya respublikasi lord-protektori.",
+   "t": 19
+  },
+  {
+   "q": "Angliyada Huquqlar to‘g‘risidagi bill qachon?",
+   "o": [
+    "1789",
+    "1689",
+    "1649",
+    "1813"
+   ],
+   "a": 1,
+   "e": "Angliyada Huquqlar to‘g‘risidagi bill — 1689.",
+   "t": 19
+  },
+  {
+   "q": "Rus-yapon urushi qachon?",
+   "o": [
+    "1904–1905",
+    "1868",
+    "1871",
+    "1911"
+   ],
+   "a": 0,
+   "e": "Rus-yapon urushi — 1904–1905.",
+   "t": 20
+  },
+  {
+   "q": "1869 qaysi voqea?",
+   "o": [
+    "Uchlar ittifoqi tuzilishi",
+    "Rossiyada krepostnoylik bekor qilinishi",
+    "AQSh fuqarolar urushi",
+    "Suvaysh kanali ochilishi"
+   ],
+   "a": 3,
+   "e": "Suvaysh kanali ochilishi — 1869.",
+   "t": 20
+  },
+  {
+   "q": "1882 qaysi voqea?",
+   "o": [
+    "Rossiyada krepostnoylik bekor qilinishi",
+    "AQSh fuqarolar urushi",
+    "Yaponiyada Meydzi davri boshlanishi",
+    "Uchlar ittifoqi tuzilishi"
+   ],
+   "a": 3,
+   "e": "Uchlar ittifoqi tuzilishi — 1882.",
+   "t": 20
+  },
+  {
+   "q": "Normandiya desanti qachon?",
+   "o": [
+    "1943-yil fevral",
+    "1914-yil iyun",
+    "1939-yil sentabr",
+    "1944-yil iyun"
+   ],
+   "a": 3,
+   "e": "Normandiya desanti — 1944-yil iyun.",
+   "t": 21
+  },
+  {
+   "q": "Myunxen kelishuvi qachon?",
+   "o": [
+    "1938-yil sentabr",
+    "1943-yil fevral",
+    "1914-yil iyun",
+    "1941-yil dekabr"
+   ],
+   "a": 0,
+   "e": "Myunxen kelishuvi — 1938-yil sentabr.",
+   "t": 21
+  },
+  {
+   "q": "1933-yil yanvar qaysi voqea?",
+   "o": [
+    "Gitlerning kansler bo‘lishi",
+    "Stalingrad jangi tugashi",
+    "Pirl-Xarbor hujumi",
+    "Versal shartnomasi"
+   ],
+   "a": 0,
+   "e": "Gitlerning kansler bo‘lishi — 1933-yil yanvar.",
+   "t": 21
+  },
+  {
+   "q": "NATO tuzilishi qachon?",
+   "o": [
+    "1969",
+    "1945",
+    "1949",
+    "1975"
+   ],
+   "a": 2,
+   "e": "NATO tuzilishi — 1949.",
+   "t": 22
+  },
+  {
+   "q": "1945 qaysi voqea?",
+   "o": [
+    "BMT Nizomi kuchga kirishi",
+    "Berlin devori qulashi",
+    "Varshava shartnomasi tashkiloti",
+    "Xelsinki yakunlovchi akti"
+   ],
+   "a": 0,
+   "e": "BMT Nizomi kuchga kirishi — 1945.",
+   "t": 22
+  },
+  {
+   "q": "1962 qaysi voqea?",
+   "o": [
+    "Karib inqirozi",
+    "Xelsinki yakunlovchi akti",
+    "Yevropa Ittifoqi haqidagi Maastrixt shartnomasi imzolanishi",
+    "BMT Nizomi kuchga kirishi"
+   ],
+   "a": 0,
+   "e": "Karib inqirozi — 1962.",
+   "t": 22
+  }
+ ]
+}

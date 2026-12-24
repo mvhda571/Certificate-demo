@@ -1,0 +1,376 @@
+{
+ "1": [
+  [
+   "Ferment nimani kamaytiradi?",
+   "Faollanish energiyasini"
+  ],
+  [
+   "Km",
+   "Tezlik Vmax ning yarmiga teng bo‘ladigan substrat konsentratsiyasi."
+  ],
+  [
+   "Koferment",
+   "Ferment ishiga kerak organik molekula, masalan NAD⁺."
+  ],
+  [
+   "Denaturatsiya",
+   "Oqsil fazoviy tuzilishining buzilishi."
+  ],
+  [
+   "Teskari bog‘lanish",
+   "Oxirgi mahsulot yo‘l boshidagi fermentni sekinlashtiradi."
+  ],
+  [
+   "υ = Vmax/2 da [S] nimaga teng?",
+   "Km ga"
+  ],
+  [
+   "Raqobatli ingibitor Vmax ni o‘zgartiradimi?",
+   "Yo‘q"
+  ],
+  [
+   "Katalitik RNK nima deyiladi?",
+   "Ribozim"
+  ]
+ ],
+ "2": [
+  [
+   "Glikoliz sof foydasi",
+   "2 ATP va 2 NADH"
+  ],
+  [
+   "Xemiosmos",
+   "H⁺ gradienti energiyasi hisobiga ATP sintezi."
+  ],
+  [
+   "Darslikdagi ATP hisobi",
+   "2 + 36 = 38"
+  ],
+  [
+   "Hozirgi ilmiy baho",
+   "Bir glukozadan ≈ 30–32 ATP"
+  ],
+  [
+   "Spirtli bijg‘ish mahsulotlari",
+   "2 etanol va 2 CO₂"
+  ],
+  [
+   "Glikoliz qayerda boradi?",
+   "Sitoplazmada"
+  ],
+  [
+   "Oxirgi elektron akseptori?",
+   "Kislorod"
+  ],
+  [
+   "Bir glukozadan Krebs siklida nechta FADH₂?",
+   "2 ta"
+  ]
+ ],
+ "3": [
+  [
+   "RuBisCO vazifasi",
+   "CO₂ ni ribulozabisfosfatga biriktiradi."
+  ],
+  [
+   "Yorug‘lik bosqichi mahsulotlari",
+   "ATP, NADPH, O₂"
+  ],
+  [
+   "Fotonafas olish",
+   "RuBisCO O₂ ni biriktirganda yuz beradi, mahsuldorlikni kamaytiradi."
+  ],
+  [
+   "CAM o‘simliklar",
+   "CO₂ ni tunda to‘playdi: kaktus, ananas."
+  ],
+  [
+   "Bir glukoza uchun sarf",
+   "18 ATP va 12 NADPH"
+  ],
+  [
+   "O₂ nimadan ajraladi?",
+   "Suvdan"
+  ],
+  [
+   "Kalvin sikli qayerda boradi?",
+   "Stromada"
+  ],
+  [
+   "Makkajo‘xori qaysi turga kiradi?",
+   "C₄"
+  ]
+ ],
+ "4": [
+  [
+   "Chargaff qoidasi",
+   "A = T, G = S"
+  ],
+  [
+   "Splaysing",
+   "Intronlar kesilib, ekzonlar ulanishi."
+  ],
+  [
+   "Okazaki bo‘laklari",
+   "Orqada qoluvchi zanjirning qisqa bo‘laklari."
+  ],
+  [
+   "Cas9 vazifasi",
+   "Yo‘naltiruvchi RNK ko‘rsatgan joyda DNK ni kesadi."
+  ],
+  [
+   "Lak-operon qachon ishlaydi?",
+   "Laktoza bo‘lib, repressor operatordan ajralganda."
+  ],
+  [
+   "Stop kodonlar soni?",
+   "3 ta"
+  ],
+  [
+   "G–S orasida nechta vodorod bog‘?",
+   "3 ta"
+  ],
+  [
+   "DNK polimeraza yo‘nalishi?",
+   "5′→3′"
+  ]
+ ],
+ "5": [
+  [
+   "Tahliliy chatishtirish",
+   "Retsessiv gomozigota bilan chatishtirish."
+  ],
+  [
+   "Krossingover foizi",
+   "Rekombinantlar / jami · 100%"
+  ],
+  [
+   "Dominant epistaz nisbatlari",
+   "12 : 3 : 1 yoki 13 : 3"
+  ],
+  [
+   "Mitoxondrial irsiyat",
+   "Ona orqali beriladi."
+  ],
+  [
+   "Sis holat AB//ab gametalari",
+   "AB va ab ko‘p, Ab va aB kam (krossover)."
+  ],
+  [
+   "AaBbCc nechta gameta turi beradi?",
+   "8 ta"
+  ],
+  [
+   "1 morganida nimaga teng?",
+   "1% krossingoverga"
+  ],
+  [
+   "9 : 7 qaysi ta’sir?",
+   "Komplementar"
+  ]
+ ],
+ "6": [
+  [
+   "Hardi–Vaynberg tenglamasi",
+   "p² + 2pq + q² = 1"
+  ],
+  [
+   "Genlar dreyfi",
+   "Kichik populyatsiyada allel chastotasining tasodifiy o‘zgarishi."
+  ],
+  [
+   "Asoschi samarasi",
+   "Yangi populyatsiyani oz sonli individlar boshlaganda yuz beradi."
+  ],
+  [
+   "Dizruptiv tanlanish",
+   "Belgining ikki chet shakli saqlanadi."
+  ],
+  [
+   "Dominant fenotip ulushi",
+   "p² + 2pq = 1 − q²"
+  ],
+  [
+   "aa = 4% bo‘lsa q?",
+   "0,2"
+  ],
+  [
+   "Genlar dreyfi qayerda kuchli?",
+   "Kichik populyatsiyada"
+  ],
+  [
+   "Stabillashtiruvchi tanlanish nimani saqlaydi?",
+   "O‘rtacha belgini"
+  ]
+ ],
+ "7": [
+  [
+   "Tinchlik potensiali",
+   "Taxminan −70 mV"
+  ],
+  [
+   "Natriy-kaliy nasosi",
+   "3 Na⁺ tashqariga, 2 K⁺ ichkariga, 1 ATP"
+  ],
+  [
+   "Passiv immunitet",
+   "Tayyor antitana olish: zardob, ona suti."
+  ],
+  [
+   "Sinapsda Ca²⁺ vazifasi",
+   "Mediator pufakchalari ajralishini boshlaydi."
+  ],
+  [
+   "T-xelper belgisi",
+   "CD4⁺"
+  ],
+  [
+   "Depolyarizatsiyada qaysi ion kiradi?",
+   "Na⁺"
+  ],
+  [
+   "Antitanani qaysi hujayralar ishlaydi?",
+   "B-limfotsitdan hosil bo‘lgan plazmatik hujayralar"
+  ],
+  [
+   "Emlash qanday immunitet?",
+   "Sun’iy faol"
+  ]
+ ],
+ "8": [
+  [
+   "Lindeman qoidasi",
+   "Keyingi pog‘onaga o‘rtacha 10% energiya o‘tadi."
+  ],
+  [
+   "Logistik o‘sish",
+   "dN/dt = rN(1 − N/K)"
+  ],
+  [
+   "Qayta tutish formulasi",
+   "N = M·C/R"
+  ],
+  [
+   "Bioakkumulyatsiya",
+   "Zaharning yuqori pog‘onalarda to‘planishi."
+  ],
+  [
+   "Eng tez o‘sish nuqtasi",
+   "N = K/2"
+  ],
+  [
+   "Sof mahsulot nimaga teng?",
+   "Yalpi mahsulot − nafas olish"
+  ],
+  [
+   "K nima?",
+   "Muhit sig‘imi"
+  ],
+  [
+   "Ozon nimadan saqlaydi?",
+   "UB nurlardan"
+  ]
+ ],
+ "9": [
+  [
+   "Qo‘sh urug‘lanish natijasi",
+   "2n murtak va 3n endosperm"
+  ],
+  [
+   "Bir pallalilar belgisi",
+   "Popuk ildiz, parallel tomirlanish"
+  ],
+  [
+   "Teskari transkriptaza",
+   "RNK asosida DNK sintezlaydi"
+  ],
+  [
+   "Yo‘sinda ustun nasl",
+   "Gametofit (n)"
+  ],
+  [
+   "Lishaynik",
+   "Zamburug‘ va suvo‘ti simbiozi"
+  ],
+  [
+   "Endosperm (yopiq urug‘li) to‘plami?",
+   "3n"
+  ],
+  [
+   "Zamburug‘ devori nimadan?",
+   "Xitindan"
+  ],
+  [
+   "Virusga antibiotik ta’sir qiladimi?",
+   "Yo‘q"
+  ]
+ ],
+ "10": [
+  [
+   "Baliq yuragi",
+   "2 kamera, venoz qon"
+  ],
+  [
+   "Amniotlar",
+   "Reptiliya, qush, sutemizuvchi"
+  ],
+  [
+   "Gomologik a’zolar",
+   "Kelib chiqishi bir, vazifasi har xil bo‘lishi mumkin"
+  ],
+  [
+   "Chala o‘zgarish",
+   "G‘umbak bosqichi yo‘q: chigirtka, qandala"
+  ],
+  [
+   "Halqali chuvalchang qon aylanishi",
+   "Yopiq"
+  ],
+  [
+   "Baqa yuragi necha kamerali?",
+   "3"
+  ],
+  [
+   "O‘rgimchakda necha juft yurish oyog‘i?",
+   "4"
+  ],
+  [
+   "Kapalak rivojlanishi?",
+   "To‘liq o‘zgarish"
+  ]
+ ],
+ "11": [
+  [
+   "Meyoz natijasi",
+   "4 ta gaploid hujayra"
+  ],
+  [
+   "Mezoderma hosilalari",
+   "Muskul, suyak, qon, buyrak"
+  ],
+  [
+   "Mustaqil taqsimlanish xillari",
+   "2ⁿ"
+  ],
+  [
+   "Apoptoz",
+   "Dasturlangan hujayra o‘limi"
+  ],
+  [
+   "Daun sindromi kariotipi",
+   "47 xromosoma, 21-juftlikda uchta"
+  ],
+  [
+   "Krossingover qaysi fazada?",
+   "Profaza I"
+  ],
+  [
+   "Bitta ovotsitdan nechta tuxum hujayra?",
+   "1"
+  ],
+  [
+   "Nerv sistemasi qaysi varaqdan?",
+   "Ektodermadan"
+  ]
+ ]
+}

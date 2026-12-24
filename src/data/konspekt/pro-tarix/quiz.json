@@ -1,0 +1,900 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Mil. avv. 530-yildan milodiy 552-yilgacha necha yil o‘tgan?",
+    "o": [
+     "22",
+     "1083",
+     "1082",
+     "1081"
+    ],
+    "a": 3,
+    "e": "530 + 552 − 1 = 1081."
+   },
+   {
+    "q": "Qutayba ibn Muslim davrida Samarqand qachon egallangan?",
+    "o": [
+     "676-yil",
+     "712-yil",
+     "751-yil",
+     "709-yil"
+    ],
+    "a": 1,
+    "e": "Buxoro 709, Samarqand 712."
+   },
+   {
+    "q": "Qaysi davlat Farg‘ona vodiysida joylashgan?",
+    "o": [
+     "Davan",
+     "Kushon",
+     "Yunon-Baqtriya",
+     "Qang’"
+    ],
+    "a": 0,
+    "e": "Xitoy manbalarida tulporlari bilan tilga olinadi."
+   },
+   {
+    "q": "Turk xoqonligi asoschisi kim?",
+    "o": [
+     "Diodot",
+     "Kanishka",
+     "Bumin",
+     "Takash"
+    ],
+    "a": 2,
+    "e": "552-yil."
+   },
+   {
+    "q": "Qaysi juftlik to‘g‘ri?",
+    "o": [
+     "Mahmud G‘aznaviy — 998–1030",
+     "Jaloliddin — 1200–1220",
+     "Takash — 892–907",
+     "Ismoil Somoniy — 1172–1200"
+    ],
+    "a": 0,
+    "e": "Qolganlarida sanalar almashtirilgan."
+   },
+   {
+    "q": "Abruy qo‘zg‘oloni qayerda bo‘lgan?",
+    "o": [
+     "Xorazmda",
+     "Farg‘onada",
+     "Buxoro vohasida",
+     "Choch vohasida"
+    ],
+    "a": 2,
+    "e": "585–586-yillar."
+   },
+   {
+    "q": "Xitoy manbalarida \"samoviy otlar\" qaysi davlat bilan bog‘langan?",
+    "o": [
+     "Sug‘d",
+     "Davan",
+     "Baqtriya",
+     "Xorazm"
+    ],
+    "a": 1,
+    "e": "Farg‘ona vodiysi."
+   },
+   {
+    "q": "Xorazmshoh Alovuddin Muhammad necha yil hukmronlik qilgan (1200–1220)?",
+    "o": [
+     "30",
+     "11",
+     "28",
+     "20"
+    ],
+    "a": 3,
+    "e": "1220 − 1200."
+   },
+   {
+    "q": "Muqanna qo‘zg‘oloni qaysi asrda bo‘lgan?",
+    "o": [
+     "X",
+     "XII",
+     "VIII",
+     "VI"
+    ],
+    "a": 2,
+    "e": "Arab xalifaligiga qarshi."
+   },
+   {
+    "q": "Kushonlar davrida qaysi din keng tarqalgan?",
+    "o": [
+     "Buddizm",
+     "Yahudiylik",
+     "Islom",
+     "Xristianlik"
+    ],
+    "a": 0,
+    "e": "Fayoztepa va Qoratepa yodgorliklari."
+   }
+  ],
+  "2": [
+   {
+    "q": "Yetti yillik yurish qaysi yillarda bo‘lgan?",
+    "o": [
+     "1370–1377",
+     "1399–1404",
+     "1386–1388",
+     "1392–1396"
+    ],
+    "a": 1,
+    "e": "Anqara jangi ham shu davrda."
+   },
+   {
+    "q": "Terek jangi bilan Anqara jangi orasida necha yil bor?",
+    "o": [
+     "4",
+     "11",
+     "9",
+     "7"
+    ],
+    "a": 3,
+    "e": "1402 − 1395 = 7."
+   },
+   {
+    "q": "\"Ziji Ulug‘bek\"da nechta yulduz koordinatasi berilgan?",
+    "o": [
+     "1449",
+     "1018",
+     "365",
+     "508"
+    ],
+    "a": 1,
+    "e": "Jadval qo‘lda, asboblar yordamida tuzilgan."
+   },
+   {
+    "q": "Qaysi olim Ulug‘bek rasadxonasida ishlagan?",
+    "o": [
+     "Ali Qushchi",
+     "Beruniy",
+     "Farg‘oniy",
+     "Al-Xorazmiy"
+    ],
+    "a": 0,
+    "e": "Qolganlari ancha oldin yashagan."
+   },
+   {
+    "q": "Shayboniyxon Hirotni qachon egallagan?",
+    "o": [
+     "1501",
+     "1526",
+     "1469",
+     "1507"
+    ],
+    "a": 3,
+    "e": "Husayn Boyqaro vafotidan keyingi yil."
+   },
+   {
+    "q": "\"Zafarnoma\" mualliflaridan biri kim?",
+    "o": [
+     "Davlatshoh",
+     "Ibn Arabshoh",
+     "Nizomiddin Shomiy",
+     "Klavixo"
+    ],
+    "a": 2,
+    "e": "Ikkinchisi — Sharafuddin Ali Yazdiy."
+   },
+   {
+    "q": "Uch yillik va yetti yillik yurishlar boshlanishi orasida necha yil?",
+    "o": [
+     "6",
+     "7",
+     "10",
+     "13"
+    ],
+    "a": 3,
+    "e": "1399 − 1386."
+   },
+   {
+    "q": "Temur davlatining poytaxti?",
+    "o": [
+     "Buxoro",
+     "Hirot",
+     "Samarqand",
+     "Kesh"
+    ],
+    "a": 2,
+    "e": "Hirot — Shohrux poytaxti."
+   },
+   {
+    "q": "Alisher Navoiy qaysi hukmdor davrida yashab ijod qilgan?",
+    "o": [
+     "Husayn Boyqaro",
+     "Shohrux",
+     "Abdullaxon II",
+     "Shayboniyxon"
+    ],
+    "a": 0,
+    "e": "Hirotda."
+   },
+   {
+    "q": "Bobur asos solgan davlat qayerda edi?",
+    "o": [
+     "Eronda",
+     "Hindistonda",
+     "Turkiyada",
+     "Xitoyda"
+    ],
+    "a": 1,
+    "e": "1526-yildan."
+   }
+  ],
+  "3": [
+   {
+    "q": "Qo‘qon xonligi necha yil mavjud bo‘lgan (1709–1876)?",
+    "o": [
+     "267",
+     "157",
+     "176",
+     "167"
+    ],
+    "a": 3,
+    "e": "1876 − 1709."
+   },
+   {
+    "q": "Qaysi davlat Rossiya protektorati bo‘lmay, butunlay tugatilgan?",
+    "o": [
+     "Buxoro amirligi",
+     "Xiva xonligi",
+     "Qo‘qon xonligi",
+     "Buxoro va Xiva"
+    ],
+    "a": 2,
+    "e": "1876-yilda Farg‘ona viloyatiga aylantirilgan."
+   },
+   {
+    "q": "Shohmurod qaysi sulola vakili?",
+    "o": [
+     "Ashtarxoniylar",
+     "Mang‘itlar",
+     "Minglar",
+     "Qo‘ng‘irotlar"
+    ],
+    "a": 1,
+    "e": "Buxoro, 1785-yildan."
+   },
+   {
+    "q": "Xivaning Rossiya bilan shartnomasi qachon tuzilgan?",
+    "o": [
+     "1873",
+     "1876",
+     "1868",
+     "1865"
+    ],
+    "a": 0,
+    "e": "12-avgust."
+   },
+   {
+    "q": "Umarxondan keyin Qo‘qon taxtiga kim o‘tirgan?",
+    "o": [
+     "Xudoyorxon",
+     "Olimxon",
+     "Sheralixon",
+     "Muhammad Alixon"
+    ],
+    "a": 3,
+    "e": "1822-yil."
+   },
+   {
+    "q": "Toshkent Rossiya qo‘shinlari tomonidan qachon egallangan?",
+    "o": [
+     "1865",
+     "1860",
+     "1873",
+     "1868"
+    ],
+    "a": 0,
+    "e": "General Chernyayev qo‘shini."
+   },
+   {
+    "q": "Buxoroning oxirgi amiri kim?",
+    "o": [
+     "Nasrullo",
+     "Olimxon",
+     "Muzaffar",
+     "Abdulahad"
+    ],
+    "a": 1,
+    "e": "1910–1920."
+   },
+   {
+    "q": "Feruz taxallusi bilan ijod qilgan xon?",
+    "o": [
+     "Umarxon",
+     "Xudoyorxon",
+     "Muhammad Rahimxon II",
+     "Abulg‘oziy"
+    ],
+    "a": 2,
+    "e": "Umarxonning taxallusi — Amiriy."
+   },
+   {
+    "q": "Umarxonning rafiqasi, shoira kim?",
+    "o": [
+     "Dilshod Barno",
+     "Anbar Otin",
+     "Uvaysiy",
+     "Nodira"
+    ],
+    "a": 3,
+    "e": "Mohlaroyim."
+   },
+   {
+    "q": "Nasrulloh necha yil hukmronlik qilgan (1827–1860)?",
+    "o": [
+     "33",
+     "43",
+     "30",
+     "23"
+    ],
+    "a": 0,
+    "e": "1860 − 1827."
+   }
+  ],
+  "4": [
+   {
+    "q": "Birinchi o‘zbek dramasi hisoblangan \"Padarkush\" muallifi kim?",
+    "o": [
+     "Hamza",
+     "Avloniy",
+     "Behbudiy",
+     "Fitrat"
+    ],
+    "a": 2,
+    "e": "Asar savodsizlik fojiasi haqida."
+   },
+   {
+    "q": "1916-yil qo‘zg‘olonining bevosita sababi nima?",
+    "o": [
+     "Muxtoriyatning tugatilishi",
+     "Mardikorlikka safarbarlik farmoni",
+     "Paxta narxi oshishi",
+     "Yangi maktablar ochilishi"
+    ],
+    "a": 1,
+    "e": "Farmon 25-iyunda chiqqan."
+   },
+   {
+    "q": "Turkiston Muxtoriyati taxminan necha oy yashagan?",
+    "o": [
+     "24",
+     "8",
+     "3",
+     "12"
+    ],
+    "a": 2,
+    "e": "1917-yil noyabr – 1918-yil fevral."
+   },
+   {
+    "q": "Shaxs va uning faoliyati qaysi juftlikda to‘g‘ri berilgan?",
+    "o": [
+     "Munavvarqori — \"Xurshid\" gazetasi",
+     "Behbudiy — \"Turkiy guliston\"",
+     "Fitrat — \"Oyina\" jurnali",
+     "Avloniy — \"Padarkush\""
+    ],
+    "a": 0,
+    "e": "Qolganlarida mualliflar almashtirilgan."
+   },
+   {
+    "q": "Buxoro Xalq Sovet Respublikasi qachon e’lon qilingan?",
+    "o": [
+     "1917-yil noyabr",
+     "1924-yil oktabr",
+     "1918-yil aprel",
+     "1920-yil oktabr"
+    ],
+    "a": 3,
+    "e": "Amirlik sentabrda ag‘darilgan."
+   },
+   {
+    "q": "O‘zbekiston SSR qachon rasman e’lon qilingan?",
+    "o": [
+     "1936-yil",
+     "1925-yil",
+     "1920-yil",
+     "1918-yil"
+    ],
+    "a": 1,
+    "e": "Fevraldagi qurultoyda."
+   },
+   {
+    "q": "\"Usuli jadid\" maktablarida o‘qitish qaysi usulda edi?",
+    "o": [
+     "Rasm usulida",
+     "Faqat arabcha",
+     "Tovush usulida",
+     "Yod oldirish usulida"
+    ],
+    "a": 2,
+    "e": "Savod tezroq chiqadi."
+   },
+   {
+    "q": "Buxoro amirligi qaysi yili ag‘darilgan?",
+    "o": [
+     "1920",
+     "1924",
+     "1917",
+     "1868"
+    ],
+    "a": 0,
+    "e": "Sentabr."
+   },
+   {
+    "q": "\"O‘tkan kunlar\" muallifi qaysi yilda qatl etilgan?",
+    "o": [
+     "1931",
+     "1938",
+     "1919",
+     "1945"
+    ],
+    "a": 1,
+    "e": "Fitrat va Cho‘lpon bilan bir kunda."
+   },
+   {
+    "q": "Behbudiy tug‘ilgan yil (1875) bilan vafoti (1919) orasida necha yil?",
+    "o": [
+     "45",
+     "54",
+     "34",
+     "44"
+    ],
+    "a": 3,
+    "e": "1919 − 1875."
+   }
+  ],
+  "5": [
+   {
+    "q": "NATO tuzilishidan Varshava shartnomasigacha necha yil o‘tgan?",
+    "o": [
+     "10",
+     "6",
+     "4",
+     "8"
+    ],
+    "a": 1,
+    "e": "1955 − 1949."
+   },
+   {
+    "q": "Qaysi voqea ikkinchi jahon urushigacha bo‘lgan?",
+    "o": [
+     "Tehron konferensiyasi",
+     "Pirl-Xarbor",
+     "Yalta konferensiyasi",
+     "Myunxen kelishuvi"
+    ],
+    "a": 3,
+    "e": "1938-yil sentabr."
+   },
+   {
+    "q": "Qaysi davlat 1915-yilda Antanta tomoniga o‘tgan?",
+    "o": [
+     "Bolgariya",
+     "Avstriya-Vengriya",
+     "Italiya",
+     "Usmonli imperiyasi"
+    ],
+    "a": 2,
+    "e": "U avval Uchlar ittifoqida edi."
+   },
+   {
+    "q": "AQSh ikkinchi jahon urushiga qaysi voqeadan keyin kirdi?",
+    "o": [
+     "Pirl-Xarbor hujumi",
+     "Stalingrad jangi",
+     "Normandiya desanti",
+     "Myunxen kelishuvi"
+    ],
+    "a": 0,
+    "e": "1941-yil 7-dekabr."
+   },
+   {
+    "q": "Berlin devori necha yil turgan (1961–1989)?",
+    "o": [
+     "28",
+     "18",
+     "38",
+     "30"
+    ],
+    "a": 0,
+    "e": "1989 − 1961."
+   },
+   {
+    "q": "Birinchi jahon urushining asl sabablaridan biri qaysi?",
+    "o": [
+     "Sovuq urush",
+     "Saraevo suiqasdi",
+     "Versal shartnomasi",
+     "Mustamlakalar uchun raqobat"
+    ],
+    "a": 3,
+    "e": "Suiqasd — bahona."
+   },
+   {
+    "q": "Ikkinchi jahon urushi qaysi davlatga hujumdan boshlangan?",
+    "o": [
+     "Fransiya",
+     "SSSR",
+     "Polsha",
+     "Chexoslovakiya"
+    ],
+    "a": 2,
+    "e": "1939-yil 1-sentabr."
+   },
+   {
+    "q": "Marshall rejasi nimaga qaratilgan?",
+    "o": [
+     "Yaponiyani bosib olishga",
+     "Yevropa iqtisodini tiklashga",
+     "Kosmosga uchishga",
+     "NATOni tarqatishga"
+    ],
+    "a": 1,
+    "e": "AQSh yordami."
+   },
+   {
+    "q": "Xirosimaga atom bombasi qachon tashlangan?",
+    "o": [
+     "1944-yil 6-iyun",
+     "1945-yil 9-may",
+     "1945-yil 6-avgust",
+     "1941-yil 7-dekabr"
+    ],
+    "a": 2,
+    "e": "Nagasaki — 9-avgust."
+   },
+   {
+    "q": "Millatlar Ligasi qaysi urushdan keyin tuzilgan?",
+    "o": [
+     "Ikkinchi jahon urushi",
+     "Birinchi jahon urushi",
+     "Qrim urushi",
+     "Koreya urushi"
+    ],
+    "a": 1,
+    "e": "BMT ning o‘tmishdoshi."
+   }
+  ],
+  "6": [
+   {
+    "q": "Konstitutsiya qabul qilinishidan yangi tahrir referendumigacha necha to‘liq yil o‘tgan?",
+    "o": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "a": 3,
+    "e": "1992-yil dekabr – 2023-yil aprel."
+   },
+   {
+    "q": "O‘zbekiston gerbi haqidagi qonun qachon qabul qilingan?",
+    "o": [
+     "1992-yil 2-iyul",
+     "1992-yil 10-dekabr",
+     "1994-yil 1-iyul",
+     "1991-yil 18-noyabr"
+    ],
+    "a": 0,
+    "e": "Bayroq 1991-yil noyabrda."
+   },
+   {
+    "q": "Mustaqillik haqidagi referendum qachon o‘tkazilgan?",
+    "o": [
+     "1991-yil 1-sentabr",
+     "1991-yil 31-avgust",
+     "1992-yil 8-dekabr",
+     "1991-yil 29-dekabr"
+    ],
+    "a": 3,
+    "e": "Prezident saylovi bilan bir kunda."
+   },
+   {
+    "q": "Oliy Majlisning yuqori palatasi qaysi?",
+    "o": [
+     "Qonunchilik palatasi",
+     "Senat",
+     "Vazirlar Mahkamasi",
+     "Xalq deputatlari kengashi"
+    ],
+    "a": 1,
+    "e": "Hududlar vakilligi palatasi."
+   },
+   {
+    "q": "Milliy valyuta so‘m nechanchi yilda joriy etilgan?",
+    "o": [
+     "1994",
+     "1991",
+     "1996",
+     "1992"
+    ],
+    "a": 0,
+    "e": "1-iyul."
+   },
+   {
+    "q": "Qaysi voqea mustaqillikdan oldin bo‘lgan?",
+    "o": [
+     "BMTga a’zolik",
+     "So‘mning joriy etilishi",
+     "O‘zbek tiliga davlat tili maqomi berilishi",
+     "Konstitutsiya qabul qilinishi"
+    ],
+    "a": 2,
+    "e": "1989-yil 21-oktabr."
+   },
+   {
+    "q": "O‘zbekiston madhiyasi qachon qabul qilingan?",
+    "o": [
+     "1991-yil 18-noyabr",
+     "1993-yil 1-iyul",
+     "1992-yil 10-dekabr",
+     "1992-yil 2-iyul"
+    ],
+    "a": 2,
+    "e": "Konstitutsiyadan ikki kun keyin."
+   },
+   {
+    "q": "Konstitutsiya kuni qachon nishonlanadi?",
+    "o": [
+     "8-dekabr",
+     "21-mart",
+     "1-sentabr",
+     "9-may"
+    ],
+    "a": 0,
+    "e": "1992-yilda qabul qilingan."
+   },
+   {
+    "q": "O‘zbekiston Oliy Majlisining quyi palatasi?",
+    "o": [
+     "Kengash",
+     "Qonunchilik palatasi",
+     "Senat",
+     "Hokimlik"
+    ],
+    "a": 1,
+    "e": "Deputatlardan iborat."
+   },
+   {
+    "q": "Mustaqillikdan so‘m joriy bo‘lguncha necha yil o‘tgan (1991–1994)?",
+    "o": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "a": 3,
+    "e": "1994 − 1991."
+   }
+  ],
+  "7": [
+   {
+    "q": "Ibn Sino necha yil yashagan (980–1037)?",
+    "o": [
+     "57",
+     "75",
+     "47",
+     "67"
+    ],
+    "a": 0,
+    "e": "1037 − 980."
+   },
+   {
+    "q": "\"Qonuni Mas’udiy\" muallifi kim?",
+    "o": [
+     "Forobiy",
+     "Farg‘oniy",
+     "Ibn Sino",
+     "Beruniy"
+    ],
+    "a": 3,
+    "e": "Astronomiyaga oid asar."
+   },
+   {
+    "q": "Qaysi alloma hadisshunos?",
+    "o": [
+     "Forobiy",
+     "Imom al-Buxoriy",
+     "Zamaxshariy",
+     "Farg‘oniy"
+    ],
+    "a": 1,
+    "e": "\"Al-Jome’ as-sahih\" muallifi."
+   },
+   {
+    "q": "\"Qutadg‘u bilig\" muallifi?",
+    "o": [
+     "Adib Ahmad Yugnakiy",
+     "Ahmad Yassaviy",
+     "Yusuf Xos Hojib",
+     "Mahmud Koshg‘ariy"
+    ],
+    "a": 2,
+    "e": "1069–1070-yillar."
+   },
+   {
+    "q": "Nil daryosi suvini o‘lchash inshooti kim bilan bog‘liq?",
+    "o": [
+     "Abu Rayhon Beruniy",
+     "Ulug‘bek",
+     "Ahmad al-Farg‘oniy",
+     "Muso al-Xorazmiy"
+    ],
+    "a": 2,
+    "e": "Yevropada Alfraganus nomi bilan tanilgan."
+   },
+   {
+    "q": "Bahouddin Naqshband qaysi asrda yashagan?",
+    "o": [
+     "XIV",
+     "XII",
+     "X",
+     "XVI"
+    ],
+    "a": 0,
+    "e": "1318–1389."
+   },
+   {
+    "q": "\"Hidoya\" muallifi qaysi shahardan?",
+    "o": [
+     "Buxoro",
+     "Marg‘ilon",
+     "Xiva",
+     "Termiz"
+    ],
+    "a": 1,
+    "e": "Marg‘inoniy — nisbasi shundan."
+   },
+   {
+    "q": "Mo‘g‘ullarga qarshi Gurganj himoyasida halok bo‘lgan so‘fiy?",
+    "o": [
+     "Xoja Ahror",
+     "Naqshband",
+     "Ahmad Yassaviy",
+     "Najmiddin Kubro"
+    ],
+    "a": 3,
+    "e": "1221-yil."
+   },
+   {
+    "q": "Algebra atamasi qaysi asar nomidan olingan?",
+    "o": [
+     "\"Al-Mufassal\"",
+     "\"Hindiston\"",
+     "\"Tib qonunlari\"",
+     "\"Al-jabr va-l-muqobala\""
+    ],
+    "a": 3,
+    "e": "Al-Xorazmiy asari."
+   },
+   {
+    "q": "Qaysi alloma eng avval yashagan?",
+    "o": [
+     "Beruniy",
+     "Forobiy",
+     "Al-Xorazmiy",
+     "Zamaxshariy"
+    ],
+    "a": 2,
+    "e": "783–850."
+   }
+  ],
+  "8": [
+   {
+    "q": "Kolumb sayohatidan Lyuter tezislarigacha necha yil o‘tgan?",
+    "o": [
+     "17",
+     "25",
+     "15",
+     "35"
+    ],
+    "a": 1,
+    "e": "1517 − 1492."
+   },
+   {
+    "q": "Hindistonga dengiz yo‘lini kim ochgan?",
+    "o": [
+     "Vasko da Gama",
+     "Amerigo Vespuchchi",
+     "Magellan",
+     "Kolumb"
+    ],
+    "a": 0,
+    "e": "1498-yil."
+   },
+   {
+    "q": "Qaysi voqea birinchi bo‘lgan?",
+    "o": [
+     "Yuz yillik urush",
+     "Buyuk erkinlik xartiyasi",
+     "Reformatsiya",
+     "Konstantinopolning olinishi"
+    ],
+    "a": 1,
+    "e": "1215-yil."
+   },
+   {
+    "q": "AQSh Mustaqillik deklaratsiyasi qachon qabul qilingan?",
+    "o": [
+     "1789-yil",
+     "1865-yil",
+     "1783-yil",
+     "1776-yil"
+    ],
+    "a": 3,
+    "e": "4-iyul."
+   },
+   {
+    "q": "Napoleon qaysi jangda uzil-kesil yengilgan?",
+    "o": [
+     "Vaterloo",
+     "Marengo",
+     "Austerlits",
+     "Borodino"
+    ],
+    "a": 0,
+    "e": "1815-yil."
+   },
+   {
+    "q": "Islom taqvimi qaysi voqeadan boshlanadi?",
+    "o": [
+     "Makka fathidan",
+     "Xalifalik tuzilishidan",
+     "Hijratdan",
+     "Badr jangidan"
+    ],
+    "a": 2,
+    "e": "622-yil."
+   },
+   {
+    "q": "Sanoat inqilobi avval qaysi mamlakatda boshlangan?",
+    "o": [
+     "Germaniya",
+     "Fransiya",
+     "AQSh",
+     "Angliya"
+    ],
+    "a": 3,
+    "e": "XVIII asr ikkinchi yarmi."
+   },
+   {
+    "q": "Germaniya imperiyasi qaysi urushdan keyin e’lon qilingan?",
+    "o": [
+     "Yuz yillik urush",
+     "Fransiya–Prussiya urushi",
+     "O‘ttiz yillik urush",
+     "Qrim urushi"
+    ],
+    "a": 1,
+    "e": "1871-yil."
+   },
+   {
+    "q": "G‘arbiy Rim qulashidan Konstantinopol olinishigacha necha yil?",
+    "o": [
+     "877",
+     "967",
+     "977",
+     "1077"
+    ],
+    "a": 2,
+    "e": "1453 − 476."
+   },
+   {
+    "q": "1689-yilgi bill nimani mustahkamlagan?",
+    "o": [
+     "Parlament huquqlarini",
+     "Qullikni",
+     "Qirolning mutlaq hokimiyatini",
+     "Cherkov yerlarini"
+    ],
+    "a": 0,
+    "e": "Angliyada konstitutsion monarxiyaga yo‘l."
+   }
+  ]
+ }
+}

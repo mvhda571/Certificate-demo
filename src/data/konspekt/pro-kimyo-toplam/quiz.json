@@ -1,0 +1,5014 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "“Ekvivalent” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "22,4 l/mol, faqat gazlar uchun",
+     "Reaksiyagacha va keyingi moddalar massasi teng",
+     "1 mol vodorod atomi bilan birikadigan yoki uning o‘rnini oladigan miqdor",
+     "Bir gaz massasining shunday hajmli boshqa gaz massasiga nisbati"
+    ],
+    "a": 2,
+    "e": "Ekvivalent — 1 mol vodorod atomi bilan birikadigan yoki uning o‘rnini oladigan miqdor."
+   },
+   {
+    "q": "“6,02·10²³ ta zarracha tutgan modda miqdori” — qaysi biriga mos?",
+    "o": [
+     "Ekvivalent",
+     "Molyar hajm (n.sh.)",
+     "Mol",
+     "Tarkib doimiyligi qonuni"
+    ],
+    "a": 2,
+    "e": "Mol — 6,02·10²³ ta zarracha tutgan modda miqdori."
+   },
+   {
+    "q": "56 g N₂ (M = 28) n.sh. da necha litr hajm egallaydi?",
+    "o": [
+     "44,8",
+     "11,2",
+     "56",
+     "89,6"
+    ],
+    "a": 0,
+    "e": "n = 56/28 = 2 mol. V = 2·22,4 = 44,8 l."
+   },
+   {
+    "q": "Hajmi bo‘yicha 40% CH₄ (M = 16) va 60% H₂ (M = 2) aralashmasining o‘rtacha molyar massasi?",
+    "o": [
+     "9",
+     "10,4",
+     "18",
+     "7,6"
+    ],
+    "a": 3,
+    "e": "0,4·16 + 0,6·2 = 7,6."
+   },
+   {
+    "q": "Modda tarkibi: 52,2% C, 13% H, qolgani O. M = 46. Formulasi?",
+    "o": [
+     "CH₂O₂",
+     "C₂H₆O",
+     "C₆H₁₂O₆",
+     "CH₄O"
+    ],
+    "a": 1,
+    "e": "C: 46·52,2/100/12 ≈ 2; H: ≈ 6; O: ≈ 1."
+   },
+   {
+    "q": "“Nisbiy zichlik” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir gaz massasining shunday hajmli boshqa gaz massasiga nisbati",
+     "1 mol vodorod atomi bilan birikadigan yoki uning o‘rnini oladigan miqdor",
+     "6,02·10²³ ta zarracha tutgan modda miqdori",
+     "Bir xil sharoitda teng hajmli gazlarda molekulalar soni teng"
+    ],
+    "a": 0,
+    "e": "Nisbiy zichlik — Bir gaz massasining shunday hajmli boshqa gaz massasiga nisbati."
+   },
+   {
+    "q": "“Bir xil sharoitda teng hajmli gazlarda molekulalar soni teng” — qaysi biriga mos?",
+    "o": [
+     "Massa saqlanish qonuni",
+     "Avogadro qonuni",
+     "Mol",
+     "Nisbiy zichlik"
+    ],
+    "a": 1,
+    "e": "Avogadro qonuni — Bir xil sharoitda teng hajmli gazlarda molekulalar soni teng."
+   },
+   {
+    "q": "2,8 g N₂ (M = 28) n.sh. da necha litr hajm egallaydi?",
+    "o": [
+     "2,24",
+     "224",
+     "2,8",
+     "4,48"
+    ],
+    "a": 0,
+    "e": "n = 2,8/28 = 0,1 mol. V = 0,1·22,4 = 2,24 l."
+   },
+   {
+    "q": "Hajmi bo‘yicha 75% NO₂ (M = 46) va 25% CO₂ (M = 44) aralashmasining o‘rtacha molyar massasi?",
+    "o": [
+     "45",
+     "44,5",
+     "45,5",
+     "90"
+    ],
+    "a": 2,
+    "e": "0,75·46 + 0,25·44 = 45,5."
+   },
+   {
+    "q": "Modda tarkibi: 54,5% C, 9,1% H, qolgani O. M = 88. Formulasi?",
+    "o": [
+     "C₂H₄O₂",
+     "C₃H₈O₃",
+     "CH₄O",
+     "C₄H₈O₂"
+    ],
+    "a": 3,
+    "e": "C: 88·54,5/100/12 ≈ 4; H: ≈ 8; O: ≈ 2."
+   },
+   {
+    "q": "“Molyar massa” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "1 mol vodorod atomi bilan birikadigan yoki uning o‘rnini oladigan miqdor",
+     "1 mol moddaning massasi, g/mol",
+     "Reaksiyagacha va keyingi moddalar massasi teng",
+     "Bir xil sharoitda teng hajmli gazlarda molekulalar soni teng"
+    ],
+    "a": 1,
+    "e": "Molyar massa — 1 mol moddaning massasi, g/mol."
+   },
+   {
+    "q": "“Molekulyar tuzilishli toza moddaning tarkibi olinish usuliga bog‘liq emas” — qaysi biriga mos?",
+    "o": [
+     "Massa saqlanish qonuni",
+     "Molyar massa",
+     "Mol",
+     "Tarkib doimiyligi qonuni"
+    ],
+    "a": 3,
+    "e": "Tarkib doimiyligi qonuni — Molekulyar tuzilishli toza moddaning tarkibi olinish usuliga bog‘liq emas."
+   },
+   {
+    "q": "44,8 l (n.sh.) H₂S massasi (M = 34), g?",
+    "o": [
+     "68",
+     "17",
+     "44,8",
+     "136"
+    ],
+    "a": 0,
+    "e": "n = 44,8/22,4 = 2 mol. m = 2·34 = 68 g."
+   },
+   {
+    "q": "Hajmi bo‘yicha 60% H₂ (M = 2) va 40% CH₄ (M = 16) aralashmasining o‘rtacha molyar massasi?",
+    "o": [
+     "9",
+     "7,6",
+     "10,4",
+     "18"
+    ],
+    "a": 1,
+    "e": "0,6·2 + 0,4·16 = 7,6."
+   },
+   {
+    "q": "Modda tarkibi: 37,5% C, 12,5% H, qolgani O. M = 32. Formulasi?",
+    "o": [
+     "CH₄O",
+     "C₂H₄O₂",
+     "C₂H₆O",
+     "C₄H₈O₂"
+    ],
+    "a": 0,
+    "e": "C: 32·37,5/100/12 ≈ 1; H: ≈ 4; O: ≈ 1."
+   }
+  ],
+  "2": [
+   {
+    "q": "“Pauli prinsipi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi",
+     "Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi",
+     "Neytronlari soni teng, protonlari har xil atomlar",
+     "Protonlari teng, neytronlari har xil atomlar"
+    ],
+    "a": 1,
+    "e": "Pauli prinsipi — Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi."
+   },
+   {
+    "q": "“Avval n + l yig‘indisi kichik pog‘onacha to‘ladi” — qaysi biriga mos?",
+    "o": [
+     "Izotoplar",
+     "Pauli prinsipi",
+     "Klechkovskiy qoidasi",
+     "Izoelektron zarrachalar"
+    ],
+    "a": 2,
+    "e": "Klechkovskiy qoidasi — Avval n + l yig‘indisi kichik pog‘onacha to‘ladi."
+   },
+   {
+    "q": "Ca²⁺ ionida (Z = 20, A = 40) nechta elektron bor?",
+    "o": [
+     "18",
+     "22",
+     "20",
+     "19"
+    ],
+    "a": 0,
+    "e": "20 − 2 = 18."
+   },
+   {
+    "q": "“Izobarlar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Elektron bo‘lish ehtimoli katta bo‘lgan fazo qismi",
+     "Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi",
+     "Massa soni teng, protonlari har xil atomlar",
+     "Neytronlari soni teng, protonlari har xil atomlar"
+    ],
+    "a": 2,
+    "e": "Izobarlar — Massa soni teng, protonlari har xil atomlar."
+   },
+   {
+    "q": "“Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi” — qaysi biriga mos?",
+    "o": [
+     "Izotonlar",
+     "Izobarlar",
+     "Pauli prinsipi",
+     "Hund qoidasi"
+    ],
+    "a": 2,
+    "e": "Pauli prinsipi — Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi."
+   },
+   {
+    "q": "Cl⁻ ionida (Z = 17, A = 35) nechta elektron bor?",
+    "o": [
+     "18",
+     "16",
+     "17",
+     "19"
+    ],
+    "a": 0,
+    "e": "17 + 1 = 18."
+   },
+   {
+    "q": "“Izotonlar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Elektronlari soni teng atom va ionlar",
+     "Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi",
+     "Neytronlari soni teng, protonlari har xil atomlar",
+     "Avval n + l yig‘indisi kichik pog‘onacha to‘ladi"
+    ],
+    "a": 2,
+    "e": "Izotonlar — Neytronlari soni teng, protonlari har xil atomlar."
+   },
+   {
+    "q": "“Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi” — qaysi biriga mos?",
+    "o": [
+     "Hund qoidasi",
+     "Klechkovskiy qoidasi",
+     "Orbital",
+     "Izotoplar"
+    ],
+    "a": 0,
+    "e": "Hund qoidasi — Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi."
+   },
+   {
+    "q": "Al³⁺ ionida (Z = 13, A = 27) nechta elektron bor?",
+    "o": [
+     "16",
+     "13",
+     "10",
+     "14"
+    ],
+    "a": 2,
+    "e": "13 − 3 = 10."
+   },
+   {
+    "q": "“Hund qoidasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Avval n + l yig‘indisi kichik pog‘onacha to‘ladi",
+     "Massa soni teng, protonlari har xil atomlar",
+     "Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi",
+     "Neytronlari soni teng, protonlari har xil atomlar"
+    ],
+    "a": 2,
+    "e": "Hund qoidasi — Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi."
+   },
+   {
+    "q": "“Elektron bo‘lish ehtimoli katta bo‘lgan fazo qismi” — qaysi biriga mos?",
+    "o": [
+     "Hund qoidasi",
+     "Izobarlar",
+     "Orbital",
+     "Izoelektron zarrachalar"
+    ],
+    "a": 2,
+    "e": "Orbital — Elektron bo‘lish ehtimoli katta bo‘lgan fazo qismi."
+   },
+   {
+    "q": "Cu²⁺ ionida (Z = 29, A = 64) nechta elektron bor?",
+    "o": [
+     "31",
+     "29",
+     "35",
+     "27"
+    ],
+    "a": 3,
+    "e": "29 − 2 = 27."
+   },
+   {
+    "q": "“Orbital” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Protonlari teng, neytronlari har xil atomlar",
+     "Atomda to‘rttala kvant soni bir xil ikki elektron bo‘lmaydi",
+     "Elektron bo‘lish ehtimoli katta bo‘lgan fazo qismi",
+     "Pog‘onachada elektronlar avval bittadan, parallel spin bilan joylashadi"
+    ],
+    "a": 2,
+    "e": "Orbital — Elektron bo‘lish ehtimoli katta bo‘lgan fazo qismi."
+   },
+   {
+    "q": "“Neytronlari soni teng, protonlari har xil atomlar” — qaysi biriga mos?",
+    "o": [
+     "Izoelektron zarrachalar",
+     "Izotonlar",
+     "Izobarlar",
+     "Hund qoidasi"
+    ],
+    "a": 1,
+    "e": "Izotonlar — Neytronlari soni teng, protonlari har xil atomlar."
+   },
+   {
+    "q": "Fe³⁺ ionida (Z = 26, A = 56) nechta elektron bor?",
+    "o": [
+     "29",
+     "26",
+     "30",
+     "23"
+    ],
+    "a": 3,
+    "e": "26 − 3 = 23."
+   }
+  ],
+  "3": [
+   {
+    "q": "“Guruhda pastga” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Atom elektron biriktirganda energiya o‘zgarishi",
+     "Atom radiusi va metallik xossa ortadi",
+     "4f to‘lgani sari radiusning asta kichrayishi",
+     "Radius kamayadi, metallmaslik xossasi kuchayadi"
+    ],
+    "a": 1,
+    "e": "Guruhda pastga — Atom radiusi va metallik xossa ortadi."
+   },
+   {
+    "q": "“Atom radiusi va metallik xossa ortadi” — qaysi biriga mos?",
+    "o": [
+     "Guruhda pastga",
+     "Elektromanfiylik",
+     "Bosh guruhcha raqami",
+     "Ionlanish energiyasi"
+    ],
+    "a": 0,
+    "e": "Guruhda pastga — Atom radiusi va metallik xossa ortadi."
+   },
+   {
+    "q": "Brom izotoplari: 79 (50%) va 81 (50%). O‘rtacha atom massasi?",
+    "o": [
+     "80,4",
+     "80",
+     "80,6",
+     "79"
+    ],
+    "a": 1,
+    "e": "79·0,5 + 81·0,5 = 80."
+   },
+   {
+    "q": "“Elektronga moyillik” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "4f to‘lgani sari radiusning asta kichrayishi",
+     "Atom radiusi va metallik xossa ortadi",
+     "Tashqi pog‘onadagi elektronlar soni",
+     "Atom elektron biriktirganda energiya o‘zgarishi"
+    ],
+    "a": 3,
+    "e": "Elektronga moyillik — Atom elektron biriktirganda energiya o‘zgarishi."
+   },
+   {
+    "q": "“Atomning bog‘dagi elektronlarni o‘ziga tortish xususiyati” — qaysi biriga mos?",
+    "o": [
+     "Ionlanish energiyasi",
+     "Davrda o‘ngga",
+     "Elektromanfiylik",
+     "Elektronga moyillik"
+    ],
+    "a": 2,
+    "e": "Elektromanfiylik — Atomning bog‘dagi elektronlarni o‘ziga tortish xususiyati."
+   },
+   {
+    "q": "Mis izotoplari: 63 (70%) va 65 (30%). O‘rtacha atom massasi?",
+    "o": [
+     "64",
+     "64,4",
+     "63,6",
+     "63"
+    ],
+    "a": 2,
+    "e": "63·0,7 + 65·0,3 = 63,6."
+   },
+   {
+    "q": "“Ionlanish energiyasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Radius kamayadi, metallmaslik xossasi kuchayadi",
+     "Elektron pog‘onalar soni",
+     "Atomdan elektronni uzib olish uchun sarflanadigan energiya",
+     "Atom radiusi va metallik xossa ortadi"
+    ],
+    "a": 2,
+    "e": "Ionlanish energiyasi — Atomdan elektronni uzib olish uchun sarflanadigan energiya."
+   },
+   {
+    "q": "“4f to‘lgani sari radiusning asta kichrayishi” — qaysi biriga mos?",
+    "o": [
+     "Guruhda pastga",
+     "Elektronga moyillik",
+     "Ionlanish energiyasi",
+     "Lantanoid siqilishi"
+    ],
+    "a": 3,
+    "e": "Lantanoid siqilishi — 4f to‘lgani sari radiusning asta kichrayishi."
+   },
+   {
+    "q": "Bor izotoplari: 10 (20%) va 11 (80%). O‘rtacha atom massasi?",
+    "o": [
+     "10,8",
+     "10,5",
+     "10,2",
+     "10"
+    ],
+    "a": 0,
+    "e": "10·0,2 + 11·0,8 = 10,8."
+   },
+   {
+    "q": "“Davrda o‘ngga” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tashqi pog‘onadagi elektronlar soni",
+     "Atom elektron biriktirganda energiya o‘zgarishi",
+     "Radius kamayadi, metallmaslik xossasi kuchayadi",
+     "4f to‘lgani sari radiusning asta kichrayishi"
+    ],
+    "a": 2,
+    "e": "Davrda o‘ngga — Radius kamayadi, metallmaslik xossasi kuchayadi."
+   },
+   {
+    "q": "“Tashqi pog‘onadagi elektronlar soni” — qaysi biriga mos?",
+    "o": [
+     "Elektronga moyillik",
+     "Elektromanfiylik",
+     "Bosh guruhcha raqami",
+     "Davr raqami"
+    ],
+    "a": 2,
+    "e": "Bosh guruhcha raqami — Tashqi pog‘onadagi elektronlar soni."
+   },
+   {
+    "q": "Xlor izotoplari: 35 (75%) va 37 (25%). O‘rtacha atom massasi?",
+    "o": [
+     "35,5",
+     "36",
+     "36,5",
+     "35"
+    ],
+    "a": 0,
+    "e": "35·0,75 + 37·0,25 = 35,5."
+   },
+   {
+    "q": "“Bosh guruhcha raqami” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Atom radiusi va metallik xossa ortadi",
+     "Elektron pog‘onalar soni",
+     "Atom elektron biriktirganda energiya o‘zgarishi",
+     "Tashqi pog‘onadagi elektronlar soni"
+    ],
+    "a": 3,
+    "e": "Bosh guruhcha raqami — Tashqi pog‘onadagi elektronlar soni."
+   },
+   {
+    "q": "“Atom elektron biriktirganda energiya o‘zgarishi” — qaysi biriga mos?",
+    "o": [
+     "Elektronga moyillik",
+     "Ionlanish energiyasi",
+     "Lantanoid siqilishi",
+     "Guruhda pastga"
+    ],
+    "a": 0,
+    "e": "Elektronga moyillik — Atom elektron biriktirganda energiya o‘zgarishi."
+   },
+   {
+    "q": "Litiy izotoplari: 6 (10%) va 7 (90%). O‘rtacha atom massasi?",
+    "o": [
+     "6,5",
+     "6,9",
+     "6,1",
+     "6"
+    ],
+    "a": 1,
+    "e": "6·0,1 + 7·0,9 = 6,9."
+   }
+  ],
+  "4": [
+   {
+    "q": "“Metall bog‘” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "F, O yoki N bilan bog‘langan H ning boshqa F, O, N ga tortilishi",
+     "Metall kationlari va umumiy erkin elektronlar orasida",
+     "Bir xil metallmas atomlari orasida: H₂, N₂",
+     "Orbitallar yadrolararo chiziq bo‘ylab qoplanadi"
+    ],
+    "a": 1,
+    "e": "Metall bog‘ — Metall kationlari va umumiy erkin elektronlar orasida."
+   },
+   {
+    "q": "“Qarama-qarshi zaryadli ionlar tortishuvi: NaCl” — qaysi biriga mos?",
+    "o": [
+     "Vodorod bog‘",
+     "σ-bog‘",
+     "Ion bog‘",
+     "Donor-akseptor bog‘"
+    ],
+    "a": 2,
+    "e": "Ion bog‘ — Qarama-qarshi zaryadli ionlar tortishuvi: NaCl."
+   },
+   {
+    "q": "CO₂ molekulasining shakli?",
+    "o": [
+     "oktaedr",
+     "tekis uchburchak",
+     "trigonal piramida",
+     "chiziqli"
+    ],
+    "a": 3,
+    "e": "CO₂ — chiziqli."
+   },
+   {
+    "q": "“Metall kationlari va umumiy erkin elektronlar orasida” — qaysi biriga mos?",
+    "o": [
+     "σ-bog‘",
+     "Metall bog‘",
+     "Qutbsiz kovalent bog‘",
+     "Qutbli kovalent bog‘"
+    ],
+    "a": 1,
+    "e": "Metall bog‘ — Metall kationlari va umumiy erkin elektronlar orasida."
+   },
+   {
+    "q": "“Qutbli kovalent bog‘” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Har xil metallmas atomlari orasida: HCl, H₂O",
+     "Umumiy juftni bitta atom beradi: NH₄⁺",
+     "Orbitallar yadrolararo chiziqning ikki yonida qoplanadi",
+     "Qarama-qarshi zaryadli ionlar tortishuvi: NaCl"
+    ],
+    "a": 0,
+    "e": "Qutbli kovalent bog‘ — Har xil metallmas atomlari orasida: HCl, H₂O."
+   },
+   {
+    "q": "Molekulasi “trigonal bipiramida” shaklida bo‘lgan modda?",
+    "o": [
+     "PCl₅",
+     "CH₄",
+     "BF₃",
+     "H₂O"
+    ],
+    "a": 0,
+    "e": "PCl₅ — trigonal bipiramida."
+   },
+   {
+    "q": "“Donor-akseptor bog‘” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Har xil metallmas atomlari orasida: HCl, H₂O",
+     "Orbitallar yadrolararo chiziq bo‘ylab qoplanadi",
+     "Orbitallar yadrolararo chiziqning ikki yonida qoplanadi",
+     "Umumiy juftni bitta atom beradi: NH₄⁺"
+    ],
+    "a": 3,
+    "e": "Donor-akseptor bog‘ — Umumiy juftni bitta atom beradi: NH₄⁺."
+   },
+   {
+    "q": "Molekulasi “trigonal piramida” shaklida bo‘lgan modda?",
+    "o": [
+     "NH₃",
+     "CO₂",
+     "SF₆",
+     "H₂O"
+    ],
+    "a": 0,
+    "e": "NH₃ — trigonal piramida."
+   },
+   {
+    "q": "SF₆ molekulasining shakli?",
+    "o": [
+     "burchakli",
+     "oktaedr",
+     "trigonal bipiramida",
+     "chiziqli"
+    ],
+    "a": 1,
+    "e": "SF₆ — oktaedr."
+   },
+   {
+    "q": "Molekulasi “chiziqli” shaklida bo‘lgan modda?",
+    "o": [
+     "H₂O",
+     "CH₄",
+     "CO₂",
+     "NH₃"
+    ],
+    "a": 2,
+    "e": "CO₂ — chiziqli."
+   },
+   {
+    "q": "“Ion bog‘” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Metall kationlari va umumiy erkin elektronlar orasida",
+     "Orbitallar yadrolararo chiziqning ikki yonida qoplanadi",
+     "Qarama-qarshi zaryadli ionlar tortishuvi: NaCl",
+     "F, O yoki N bilan bog‘langan H ning boshqa F, O, N ga tortilishi"
+    ],
+    "a": 2,
+    "e": "Ion bog‘ — Qarama-qarshi zaryadli ionlar tortishuvi: NaCl."
+   },
+   {
+    "q": "“Bir xil metallmas atomlari orasida: H₂, N₂” — qaysi biriga mos?",
+    "o": [
+     "Qutbli kovalent bog‘",
+     "Ion bog‘",
+     "Vodorod bog‘",
+     "Qutbsiz kovalent bog‘"
+    ],
+    "a": 3,
+    "e": "Qutbsiz kovalent bog‘ — Bir xil metallmas atomlari orasida: H₂, N₂."
+   },
+   {
+    "q": "“σ-bog‘” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir xil metallmas atomlari orasida: H₂, N₂",
+     "Umumiy juftni bitta atom beradi: NH₄⁺",
+     "Har xil metallmas atomlari orasida: HCl, H₂O",
+     "Orbitallar yadrolararo chiziq bo‘ylab qoplanadi"
+    ],
+    "a": 3,
+    "e": "σ-bog‘ — Orbitallar yadrolararo chiziq bo‘ylab qoplanadi."
+   },
+   {
+    "q": "Molekulasi “tekis uchburchak” shaklida bo‘lgan modda?",
+    "o": [
+     "H₂O",
+     "BF₃",
+     "CH₄",
+     "NH₃"
+    ],
+    "a": 1,
+    "e": "BF₃ — tekis uchburchak."
+   },
+   {
+    "q": "PCl₅ molekulasining shakli?",
+    "o": [
+     "trigonal bipiramida",
+     "tetraedr",
+     "tekis uchburchak",
+     "trigonal piramida"
+    ],
+    "a": 0,
+    "e": "PCl₅ — trigonal bipiramida."
+   }
+  ],
+  "5": [
+   {
+    "q": "Quruq muz (CO₂) qanday kristall panjaraga ega?",
+    "o": [
+     "ion",
+     "molekulyar",
+     "metall",
+     "atom"
+    ],
+    "a": 1,
+    "e": "Quruq muz (CO₂) — molekulyar."
+   },
+   {
+    "q": "“qattiq zarracha gazda (aerozol)” ga misol?",
+    "o": [
+     "Loyqa suv",
+     "Sut",
+     "Tuman",
+     "Tutun"
+    ],
+    "a": 3,
+    "e": "Tutun — qattiq zarracha gazda (aerozol)."
+   },
+   {
+    "q": "Ko‘pik — qanday sistema?",
+    "o": [
+     "qattiq zarracha gazda (aerozol)",
+     "suyuqlik suyuqlikda (emulsiya)",
+     "qattiq zarracha suyuqlikda (suspenziya)",
+     "gaz suyuqlikda"
+    ],
+    "a": 3,
+    "e": "Ko‘pik — gaz suyuqlikda."
+   },
+   {
+    "q": "“Kolloid zarrachalarning yiriklashib cho‘kishi” — qaysi biriga mos?",
+    "o": [
+     "Kolloid eritma",
+     "Tindal effekti",
+     "Koagulyatsiya",
+     "Chin eritma"
+    ],
+    "a": 2,
+    "e": "Koagulyatsiya — Kolloid zarrachalarning yiriklashib cho‘kishi."
+   },
+   {
+    "q": "“Koagulyatsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Aniq suyuqlanish harorati yo‘q qattiq modda",
+     "Zarrachalari taxminan 1–100 nm bo‘lgan sistema",
+     "Zarrachalari 1 nm dan kichik bir jinsli sistema",
+     "Kolloid zarrachalarning yiriklashib cho‘kishi"
+    ],
+    "a": 3,
+    "e": "Koagulyatsiya — Kolloid zarrachalarning yiriklashib cho‘kishi."
+   },
+   {
+    "q": "“atom” kristall panjarali modda?",
+    "o": [
+     "Quruq muz (CO₂)",
+     "Mis",
+     "Olmos",
+     "Osh tuzi"
+    ],
+    "a": 2,
+    "e": "Olmos — atom."
+   },
+   {
+    "q": "Loyqa suv — qanday sistema?",
+    "o": [
+     "gaz suyuqlikda",
+     "suyuqlik gazda (aerozol)",
+     "qattiq zarracha suyuqlikda (suspenziya)",
+     "qattiq zarracha gazda (aerozol)"
+    ],
+    "a": 2,
+    "e": "Loyqa suv — qattiq zarracha suyuqlikda (suspenziya)."
+   },
+   {
+    "q": "“ion” kristall panjarali modda?",
+    "o": [
+     "Quruq muz (CO₂)",
+     "Mis",
+     "Olmos",
+     "Osh tuzi"
+    ],
+    "a": 3,
+    "e": "Osh tuzi — ion."
+   },
+   {
+    "q": "Olmos qanday kristall panjaraga ega?",
+    "o": [
+     "molekulyar",
+     "ion",
+     "metall",
+     "atom"
+    ],
+    "a": 3,
+    "e": "Olmos — atom."
+   },
+   {
+    "q": "“suyuqlik gazda (aerozol)” ga misol?",
+    "o": [
+     "Ko‘pik",
+     "Tuman",
+     "Loyqa suv",
+     "Sut"
+    ],
+    "a": 1,
+    "e": "Tuman — suyuqlik gazda (aerozol)."
+   },
+   {
+    "q": "Sut — qanday sistema?",
+    "o": [
+     "suyuqlik suyuqlikda (emulsiya)",
+     "qattiq zarracha gazda (aerozol)",
+     "gaz suyuqlikda",
+     "suyuqlik gazda (aerozol)"
+    ],
+    "a": 0,
+    "e": "Sut — suyuqlik suyuqlikda (emulsiya)."
+   },
+   {
+    "q": "“Aniq suyuqlanish harorati yo‘q qattiq modda” — qaysi biriga mos?",
+    "o": [
+     "Chin eritma",
+     "Tindal effekti",
+     "Kolloid eritma",
+     "Amorf modda"
+    ],
+    "a": 3,
+    "e": "Amorf modda — Aniq suyuqlanish harorati yo‘q qattiq modda."
+   },
+   {
+    "q": "“Tindal effekti” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Zarrachalari 1 nm dan kichik bir jinsli sistema",
+     "Kolloid eritmadan o‘tgan nur yo‘lining ko‘rinishi",
+     "Aniq suyuqlanish harorati yo‘q qattiq modda",
+     "Kolloid zarrachalarning yiriklashib cho‘kishi"
+    ],
+    "a": 1,
+    "e": "Tindal effekti — Kolloid eritmadan o‘tgan nur yo‘lining ko‘rinishi."
+   },
+   {
+    "q": "“metall” kristall panjarali modda?",
+    "o": [
+     "Osh tuzi",
+     "Quruq muz (CO₂)",
+     "Olmos",
+     "Mis"
+    ],
+    "a": 3,
+    "e": "Mis — metall."
+   },
+   {
+    "q": "Tutun — qanday sistema?",
+    "o": [
+     "gaz suyuqlikda",
+     "suyuqlik gazda (aerozol)",
+     "qattiq zarracha gazda (aerozol)",
+     "qattiq zarracha suyuqlikda (suspenziya)"
+    ],
+    "a": 2,
+    "e": "Tutun — qattiq zarracha gazda (aerozol)."
+   }
+  ],
+  "6": [
+   {
+    "q": "“Ekzotermik reaksiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Issiqlik ajraladi, ΔH < 0",
+     "1 mol modda to‘liq yongandagi effekt",
+     "1 mol bog‘ni uzish uchun kerak energiya",
+     "Issiqlik effekti reaksiya yo‘liga bog‘liq emas"
+    ],
+    "a": 0,
+    "e": "Ekzotermik reaksiya — Issiqlik ajraladi, ΔH < 0."
+   },
+   {
+    "q": "“Oddiy moddalardan 1 mol birikma hosil bo‘lgandagi effekt” — qaysi biriga mos?",
+    "o": [
+     "Endotermik reaksiya",
+     "Ekzotermik reaksiya",
+     "Yonish issiqligi",
+     "Hosil bo‘lish issiqligi"
+    ],
+    "a": 3,
+    "e": "Hosil bo‘lish issiqligi — Oddiy moddalardan 1 mol birikma hosil bo‘lgandagi effekt."
+   },
+   {
+    "q": "1 mol vodorod yonganda 286 kJ issiqlik ajraladi. 4 g vodorod (M = 2) yonsa, kJ?",
+    "o": [
+     "1144",
+     "143",
+     "572",
+     "573"
+    ],
+    "a": 2,
+    "e": "n = 4/2 = 2 mol. 2·286 = 572 kJ."
+   },
+   {
+    "q": "A → B, ΔH = −160 kJ; C → B, ΔH = 320 kJ. A → C uchun ΔH, kJ?",
+    "o": [
+     "160",
+     "480",
+     "−480",
+     "−160"
+    ],
+    "a": 2,
+    "e": "Ikkinchi tenglama teskari yoziladi, ishorasi almashadi: −160 − 320 = −480."
+   },
+   {
+    "q": "“Endotermik reaksiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Oddiy moddalardan 1 mol birikma hosil bo‘lgandagi effekt",
+     "1 mol bog‘ni uzish uchun kerak energiya",
+     "Issiqlik yutiladi, ΔH > 0",
+     "Issiqlik effekti reaksiya yo‘liga bog‘liq emas"
+    ],
+    "a": 2,
+    "e": "Endotermik reaksiya — Issiqlik yutiladi, ΔH > 0."
+   },
+   {
+    "q": "“Issiqlik ajraladi, ΔH < 0” — qaysi biriga mos?",
+    "o": [
+     "Endotermik reaksiya",
+     "Yonish issiqligi",
+     "Gess qonuni",
+     "Ekzotermik reaksiya"
+    ],
+    "a": 3,
+    "e": "Ekzotermik reaksiya — Issiqlik ajraladi, ΔH < 0."
+   },
+   {
+    "q": "1 mol magniy yonganda 602 kJ issiqlik ajraladi. 12 g magniy (M = 24) yonsa, kJ?",
+    "o": [
+     "7224",
+     "1204",
+     "301",
+     "602"
+    ],
+    "a": 2,
+    "e": "n = 12/24 = 0,5 mol. 0,5·602 = 301 kJ."
+   },
+   {
+    "q": "A → B, ΔH = 290 kJ; C → B, ΔH = −360 kJ. A → C uchun ΔH, kJ?",
+    "o": [
+     "−70",
+     "−650",
+     "650",
+     "70"
+    ],
+    "a": 2,
+    "e": "Ikkinchi tenglama teskari yoziladi, ishorasi almashadi: 290 − (−360) = 650."
+   },
+   {
+    "q": "“Bog‘ energiyasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Issiqlik yutiladi, ΔH > 0",
+     "Oddiy moddalardan 1 mol birikma hosil bo‘lgandagi effekt",
+     "1 mol bog‘ni uzish uchun kerak energiya",
+     "Issiqlik ajraladi, ΔH < 0"
+    ],
+    "a": 2,
+    "e": "Bog‘ energiyasi — 1 mol bog‘ni uzish uchun kerak energiya."
+   },
+   {
+    "q": "“1 mol bog‘ni uzish uchun kerak energiya” — qaysi biriga mos?",
+    "o": [
+     "Yonish issiqligi",
+     "Ekzotermik reaksiya",
+     "Bog‘ energiyasi",
+     "Hosil bo‘lish issiqligi"
+    ],
+    "a": 2,
+    "e": "Bog‘ energiyasi — 1 mol bog‘ni uzish uchun kerak energiya."
+   },
+   {
+    "q": "1 mol etan yonganda 1560 kJ issiqlik ajraladi. 7,5 g etan (M = 30) yonsa, kJ?",
+    "o": [
+     "11 700",
+     "6240",
+     "390",
+     "780"
+    ],
+    "a": 2,
+    "e": "n = 7,5/30 = 0,25 mol. 0,25·1560 = 390 kJ."
+   },
+   {
+    "q": "A → B, ΔH = −270 kJ; C → B, ΔH = 190 kJ. A → C uchun ΔH, kJ?",
+    "o": [
+     "−80",
+     "460",
+     "80",
+     "−460"
+    ],
+    "a": 3,
+    "e": "Ikkinchi tenglama teskari yoziladi, ishorasi almashadi: −270 − 190 = −460."
+   },
+   {
+    "q": "“Gess qonuni” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "1 mol modda to‘liq yongandagi effekt",
+     "Oddiy moddalardan 1 mol birikma hosil bo‘lgandagi effekt",
+     "Issiqlik effekti reaksiya yo‘liga bog‘liq emas",
+     "Issiqlik yutiladi, ΔH > 0"
+    ],
+    "a": 2,
+    "e": "Gess qonuni — Issiqlik effekti reaksiya yo‘liga bog‘liq emas."
+   },
+   {
+    "q": "“Issiqlik effekti reaksiya yo‘liga bog‘liq emas” — qaysi biriga mos?",
+    "o": [
+     "Ekzotermik reaksiya",
+     "Gess qonuni",
+     "Yonish issiqligi",
+     "Hosil bo‘lish issiqligi"
+    ],
+    "a": 1,
+    "e": "Gess qonuni — Issiqlik effekti reaksiya yo‘liga bog‘liq emas."
+   },
+   {
+    "q": "1 mol magniy yonganda 602 kJ issiqlik ajraladi. 72 g magniy (M = 24) yonsa, kJ?",
+    "o": [
+     "43 344",
+     "200,7",
+     "3612",
+     "1806"
+    ],
+    "a": 3,
+    "e": "n = 72/24 = 3 mol. 3·602 = 1806 kJ."
+   }
+  ],
+  "7": [
+   {
+    "q": "“Reaksiya tezligi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tezlik reagentlar konsentratsiyalari ko‘paytmasiga proporsional",
+     "Vaqt birligida konsentratsiya o‘zgarishi",
+     "Bir fazada butun hajmda boradi",
+     "Fazalar chegarasida, sirtda boradi"
+    ],
+    "a": 1,
+    "e": "Reaksiya tezligi — Vaqt birligida konsentratsiya o‘zgarishi."
+   },
+   {
+    "q": "“Har 10 °C da tezlik odatda 2–4 marta ortadi” — qaysi biriga mos?",
+    "o": [
+     "Geterogen reaksiya",
+     "Gomogen reaksiya",
+     "Massalar ta’siri qonuni",
+     "Vant-Goff qoidasi"
+    ],
+    "a": 3,
+    "e": "Vant-Goff qoidasi — Har 10 °C da tezlik odatda 2–4 marta ortadi."
+   },
+   {
+    "q": "γ = 2. Harorat 40 °C dan 60 °C ga oshsa, tezlik necha marta ortadi?",
+    "o": [
+     "6",
+     "4",
+     "8",
+     "20"
+    ],
+    "a": 1,
+    "e": "2² = 4."
+   },
+   {
+    "q": "υ = k[A]²[B]² (gazlar). Bosim 2 marta oshsa, tezlik necha marta ortadi?",
+    "o": [
+     "8",
+     "16",
+     "4",
+     "2"
+    ],
+    "a": 1,
+    "e": "2⁴ = 16."
+   },
+   {
+    "q": "“Vant-Goff qoidasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir fazada butun hajmda boradi",
+     "Har 10 °C da tezlik odatda 2–4 marta ortadi",
+     "Fazalar chegarasida, sirtda boradi",
+     "Vaqt birligida konsentratsiya o‘zgarishi"
+    ],
+    "a": 1,
+    "e": "Vant-Goff qoidasi — Har 10 °C da tezlik odatda 2–4 marta ortadi."
+   },
+   {
+    "q": "“Tezlik reagentlar konsentratsiyalari ko‘paytmasiga proporsional” — qaysi biriga mos?",
+    "o": [
+     "Massalar ta’siri qonuni",
+     "Gomogen reaksiya",
+     "Vant-Goff qoidasi",
+     "Katalizator"
+    ],
+    "a": 0,
+    "e": "Massalar ta’siri qonuni — Tezlik reagentlar konsentratsiyalari ko‘paytmasiga proporsional."
+   },
+   {
+    "q": "γ = 4. Harorat 50 °C dan 70 °C ga oshsa, tezlik necha marta ortadi?",
+    "o": [
+     "8",
+     "64",
+     "20",
+     "16"
+    ],
+    "a": 3,
+    "e": "4² = 16."
+   },
+   {
+    "q": "υ = k[A][B]³ (gazlar). Bosim 2 marta oshsa, tezlik necha marta ortadi?",
+    "o": [
+     "8",
+     "16",
+     "2",
+     "17"
+    ],
+    "a": 1,
+    "e": "2⁴ = 16."
+   },
+   {
+    "q": "“Katalizator” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Fazalar chegarasida, sirtda boradi",
+     "Faollanish energiyasini kamaytiradi, o‘zi sarflanmaydi",
+     "Vaqt birligida konsentratsiya o‘zgarishi",
+     "Har 10 °C da tezlik odatda 2–4 marta ortadi"
+    ],
+    "a": 1,
+    "e": "Katalizator — Faollanish energiyasini kamaytiradi, o‘zi sarflanmaydi."
+   },
+   {
+    "q": "“Fazalar chegarasida, sirtda boradi” — qaysi biriga mos?",
+    "o": [
+     "Geterogen reaksiya",
+     "Faollanish energiyasi",
+     "Massalar ta’siri qonuni",
+     "Ingibitor"
+    ],
+    "a": 0,
+    "e": "Geterogen reaksiya — Fazalar chegarasida, sirtda boradi."
+   },
+   {
+    "q": "γ = 4. Harorat 10 °C dan 40 °C ga oshsa, tezlik necha marta ortadi?",
+    "o": [
+     "12",
+     "64",
+     "256",
+     "30"
+    ],
+    "a": 1,
+    "e": "4³ = 64."
+   },
+   {
+    "q": "υ = k[A][B]² (gazlar). Bosim 2 marta oshsa, tezlik necha marta ortadi?",
+    "o": [
+     "8",
+     "6",
+     "2",
+     "9"
+    ],
+    "a": 0,
+    "e": "2³ = 8."
+   },
+   {
+    "q": "“Massalar ta’siri qonuni” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Faollanish energiyasini kamaytiradi, o‘zi sarflanmaydi",
+     "Samarali to‘qnashuv uchun kerak eng kam ortiqcha energiya",
+     "Tezlik reagentlar konsentratsiyalari ko‘paytmasiga proporsional",
+     "Reaksiyani sekinlashtiruvchi modda"
+    ],
+    "a": 2,
+    "e": "Massalar ta’siri qonuni — Tezlik reagentlar konsentratsiyalari ko‘paytmasiga proporsional."
+   },
+   {
+    "q": "“Vaqt birligida konsentratsiya o‘zgarishi” — qaysi biriga mos?",
+    "o": [
+     "Massalar ta’siri qonuni",
+     "Reaksiya tezligi",
+     "Gomogen reaksiya",
+     "Ingibitor"
+    ],
+    "a": 1,
+    "e": "Reaksiya tezligi — Vaqt birligida konsentratsiya o‘zgarishi."
+   },
+   {
+    "q": "γ = 4. Harorat 10 °C dan 50 °C ga oshsa, tezlik necha marta ortadi?",
+    "o": [
+     "16",
+     "1024",
+     "40",
+     "256"
+    ],
+    "a": 3,
+    "e": "4⁴ = 256."
+   }
+  ],
+  "8": [
+   {
+    "q": "“Mahsulot chiqarib turilsa” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Muvozanat endotermik tomonga siljiydi",
+     "Gaz mollari kam tomonga siljiydi",
+     "Muvozanat o‘ngga siljiydi",
+     "To‘g‘ri va teskari reaksiya tezliklari tenglashgan holat"
+    ],
+    "a": 2,
+    "e": "Mahsulot chiqarib turilsa — Muvozanat o‘ngga siljiydi."
+   },
+   {
+    "q": "“Muvozanat endotermik tomonga siljiydi” — qaysi biriga mos?",
+    "o": [
+     "Kimyoviy muvozanat",
+     "Katalizator qo‘shilsa",
+     "Harorat oshirilsa",
+     "Le Shatelye prinsipi"
+    ],
+    "a": 2,
+    "e": "Harorat oshirilsa — Muvozanat endotermik tomonga siljiydi."
+   },
+   {
+    "q": "N₂ + 3H₂ ⇄ 2NH₃ muvozanatida [N₂] = 6, [H₂] = 10, [NH₃] = 10 mol/l. Boshlang‘ich [H₂]?",
+    "o": [
+     "20",
+     "40",
+     "25",
+     "15"
+    ],
+    "a": 2,
+    "e": "10 mol NH₃ uchun 15 mol H₂ sarflangan. 10 + 15 = 25."
+   },
+   {
+    "q": "H₂ + I₂ ⇄ 2HI. Boshida H₂ va I₂ 1 mol/l dan, Kc = 9. Muvozanatda [HI], mol/l?",
+    "o": [
+     "0,6",
+     "0,4",
+     "1,2",
+     "1,5"
+    ],
+    "a": 2,
+    "e": "(2x)²/(1 − x)² = 9, 2x/(1 − x) = 3, x = 0,6. [HI] = 1,2."
+   },
+   {
+    "q": "“Le Shatelye prinsipi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Gaz mollari kam tomonga siljiydi",
+     "Sistema tashqi ta’sirni kamaytiradigan tomonga siljiydi",
+     "Faqat haroratga bog‘liq kattalik",
+     "Muvozanat endotermik tomonga siljiydi"
+    ],
+    "a": 1,
+    "e": "Le Shatelye prinsipi — Sistema tashqi ta’sirni kamaytiradigan tomonga siljiydi."
+   },
+   {
+    "q": "“Muvozanat o‘ngga siljiydi” — qaysi biriga mos?",
+    "o": [
+     "Harorat oshirilsa",
+     "Le Shatelye prinsipi",
+     "Katalizator qo‘shilsa",
+     "Mahsulot chiqarib turilsa"
+    ],
+    "a": 3,
+    "e": "Mahsulot chiqarib turilsa — Muvozanat o‘ngga siljiydi."
+   },
+   {
+    "q": "N₂ + 3H₂ ⇄ 2NH₃ muvozanatida [N₂] = 1, [H₂] = 10, [NH₃] = 8 mol/l. Boshlang‘ich [H₂]?",
+    "o": [
+     "18",
+     "34",
+     "14",
+     "22"
+    ],
+    "a": 3,
+    "e": "8 mol NH₃ uchun 12 mol H₂ sarflangan. 10 + 12 = 22."
+   },
+   {
+    "q": "H₂ + I₂ ⇄ 2HI. Boshida H₂ va I₂ 1 mol/l dan, Kc = 25. Muvozanatda [HI], mol/l?",
+    "o": [
+     "0,71",
+     "0,29",
+     "1,43",
+     "1,67"
+    ],
+    "a": 2,
+    "e": "(2x)²/(1 − x)² = 25, 2x/(1 − x) = 5, x = 0,71. [HI] = 1,43."
+   },
+   {
+    "q": "“Harorat oshirilsa” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Sistema tashqi ta’sirni kamaytiradigan tomonga siljiydi",
+     "Faqat haroratga bog‘liq kattalik",
+     "Muvozanat siljimaydi, tezroq qaror topadi",
+     "Muvozanat endotermik tomonga siljiydi"
+    ],
+    "a": 3,
+    "e": "Harorat oshirilsa — Muvozanat endotermik tomonga siljiydi."
+   },
+   {
+    "q": "“Sistema tashqi ta’sirni kamaytiradigan tomonga siljiydi” — qaysi biriga mos?",
+    "o": [
+     "Harorat oshirilsa",
+     "Le Shatelye prinsipi",
+     "Mahsulot chiqarib turilsa",
+     "Muvozanat konstantasi"
+    ],
+    "a": 1,
+    "e": "Le Shatelye prinsipi — Sistema tashqi ta’sirni kamaytiradigan tomonga siljiydi."
+   },
+   {
+    "q": "N₂ + 3H₂ ⇄ 2NH₃ muvozanatida [N₂] = 5, [H₂] = 8, [NH₃] = 12 mol/l. Boshlang‘ich [H₂]?",
+    "o": [
+     "20",
+     "26",
+     "44",
+     "14"
+    ],
+    "a": 1,
+    "e": "12 mol NH₃ uchun 18 mol H₂ sarflangan. 8 + 18 = 26."
+   },
+   {
+    "q": "H₂ + I₂ ⇄ 2HI. Boshida H₂ va I₂ 1 mol/l dan, Kc = 49. Muvozanatda [HI], mol/l?",
+    "o": [
+     "0,78",
+     "0,22",
+     "1,75",
+     "1,56"
+    ],
+    "a": 3,
+    "e": "(2x)²/(1 − x)² = 49, 2x/(1 − x) = 7, x = 0,78. [HI] = 1,56."
+   },
+   {
+    "q": "“Muvozanat konstantasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Gaz mollari kam tomonga siljiydi",
+     "Sistema tashqi ta’sirni kamaytiradigan tomonga siljiydi",
+     "To‘g‘ri va teskari reaksiya tezliklari tenglashgan holat",
+     "Faqat haroratga bog‘liq kattalik"
+    ],
+    "a": 3,
+    "e": "Muvozanat konstantasi — Faqat haroratga bog‘liq kattalik."
+   },
+   {
+    "q": "“To‘g‘ri va teskari reaksiya tezliklari tenglashgan holat” — qaysi biriga mos?",
+    "o": [
+     "Katalizator qo‘shilsa",
+     "Kimyoviy muvozanat",
+     "Muvozanat konstantasi",
+     "Harorat oshirilsa"
+    ],
+    "a": 1,
+    "e": "Kimyoviy muvozanat — To‘g‘ri va teskari reaksiya tezliklari tenglashgan holat."
+   },
+   {
+    "q": "N₂ + 3H₂ ⇄ 2NH₃ muvozanatida [N₂] = 1, [H₂] = 10, [NH₃] = 4 mol/l. Boshlang‘ich [H₂]?",
+    "o": [
+     "14",
+     "16",
+     "22",
+     "12"
+    ],
+    "a": 1,
+    "e": "4 mol NH₃ uchun 6 mol H₂ sarflangan. 10 + 6 = 16."
+   }
+  ],
+  "9": [
+   {
+    "q": "“Normal konsentratsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Shu haroratda modda boshqa erimaydigan eritma",
+     "1 litr eritmadagi modda ekvivalenti",
+     "Tarkibida kristallizatsiya suvi bor tuz",
+     "Erigan modda massasi / eritma massasi"
+    ],
+    "a": 1,
+    "e": "Normal konsentratsiya — 1 litr eritmadagi modda ekvivalenti."
+   },
+   {
+    "q": "“1 litr eritmadagi modda ekvivalenti” — qaysi biriga mos?",
+    "o": [
+     "Molyar konsentratsiya",
+     "Kristallogidrat",
+     "Normal konsentratsiya",
+     "Massa ulushi"
+    ],
+    "a": 2,
+    "e": "Normal konsentratsiya — 1 litr eritmadagi modda ekvivalenti."
+   },
+   {
+    "q": "200 g 20% li eritmaga 50 g suv qo‘shildi. Yangi foiz?",
+    "o": [
+     "80",
+     "10",
+     "16",
+     "15"
+    ],
+    "a": 2,
+    "e": "Tuz 40 g. 40/250·100 = 16%."
+   },
+   {
+    "q": "40% li NaOH (ρ = 1,43 g/ml, M = 40) molyar konsentratsiyasi, mol/l?",
+    "o": [
+     "1,43",
+     "10",
+     "28,6",
+     "14,3"
+    ],
+    "a": 3,
+    "e": "C = 10ωρ/M = 10·40·1,43/40 ≈ 14,3."
+   },
+   {
+    "q": "“Molyar konsentratsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Shu haroratda modda boshqa erimaydigan eritma",
+     "Harorat pasaysa va bosim oshsa ortadi",
+     "1 litr eritmadagi modda moli",
+     "1 litr eritmadagi modda ekvivalenti"
+    ],
+    "a": 2,
+    "e": "Molyar konsentratsiya — 1 litr eritmadagi modda moli."
+   },
+   {
+    "q": "“1 litr eritmadagi modda moli” — qaysi biriga mos?",
+    "o": [
+     "Molyal konsentratsiya",
+     "To‘yingan eritma",
+     "Kristallogidrat",
+     "Molyar konsentratsiya"
+    ],
+    "a": 3,
+    "e": "Molyar konsentratsiya — 1 litr eritmadagi modda moli."
+   },
+   {
+    "q": "100 g 15% li eritmaga 200 g suv qo‘shildi. Yangi foiz?",
+    "o": [
+     "5",
+     "7,5",
+     "10",
+     "6"
+    ],
+    "a": 0,
+    "e": "Tuz 15 g. 15/300·100 = 5%."
+   },
+   {
+    "q": "63% li HNO₃ (ρ = 1,4 g/ml, M = 63) molyar konsentratsiyasi, mol/l?",
+    "o": [
+     "1,4",
+     "10",
+     "14",
+     "28"
+    ],
+    "a": 2,
+    "e": "C = 10ωρ/M = 10·63·1,4/63 ≈ 14."
+   },
+   {
+    "q": "“To‘yingan eritma” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "1 kg erituvchidagi modda moli",
+     "1 litr eritmadagi modda moli",
+     "Shu haroratda modda boshqa erimaydigan eritma",
+     "Erigan modda massasi / eritma massasi"
+    ],
+    "a": 2,
+    "e": "To‘yingan eritma — Shu haroratda modda boshqa erimaydigan eritma."
+   },
+   {
+    "q": "“Harorat pasaysa va bosim oshsa ortadi” — qaysi biriga mos?",
+    "o": [
+     "Eruvchanlik",
+     "Molyar konsentratsiya",
+     "Normal konsentratsiya",
+     "Gazlar eruvchanligi"
+    ],
+    "a": 3,
+    "e": "Gazlar eruvchanligi — Harorat pasaysa va bosim oshsa ortadi."
+   },
+   {
+    "q": "300 g 10% li eritmaga 50 g suv qo‘shildi. Yangi foiz?",
+    "o": [
+     "60",
+     "5",
+     "8,57",
+     "9,57"
+    ],
+    "a": 2,
+    "e": "Tuz 30 g. 30/350·100 = 8,57%."
+   },
+   {
+    "q": "49% li H₂SO₄ (ρ = 1,4 g/ml, M = 98) molyar konsentratsiyasi, mol/l?",
+    "o": [
+     "0,7",
+     "7",
+     "5",
+     "14"
+    ],
+    "a": 1,
+    "e": "C = 10ωρ/M = 10·49·1,4/98 ≈ 7."
+   },
+   {
+    "q": "“Eruvchanlik” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "1 litr eritmadagi modda ekvivalenti",
+     "Shu haroratda modda boshqa erimaydigan eritma",
+     "1 kg erituvchidagi modda moli",
+     "100 g suvda eriydigan eng ko‘p modda massasi"
+    ],
+    "a": 3,
+    "e": "Eruvchanlik — 100 g suvda eriydigan eng ko‘p modda massasi."
+   },
+   {
+    "q": "“Erigan modda massasi / eritma massasi” — qaysi biriga mos?",
+    "o": [
+     "Massa ulushi",
+     "Molyar konsentratsiya",
+     "Kristallogidrat",
+     "Molyal konsentratsiya"
+    ],
+    "a": 0,
+    "e": "Massa ulushi — Erigan modda massasi / eritma massasi."
+   },
+   {
+    "q": "400 g 15% li eritmaga 200 g suv qo‘shildi. Yangi foiz?",
+    "o": [
+     "10",
+     "30",
+     "7,5",
+     "9"
+    ],
+    "a": 0,
+    "e": "Tuz 60 g. 60/600·100 = 10%."
+   }
+  ],
+  "10": [
+   {
+    "q": "“Bufer eritma” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "pH ini oz kislota yoki ishqor qo‘shilganda deyarli o‘zgartirmaydi",
+     "Tuz ionlarining suv bilan ta’sirlashib muhitni o‘zgartirishi",
+     "Qisman ajraladi: CH₃COOH, NH₃·H₂O",
+     "Eritmada deyarli to‘liq ionlarga ajraladi: HCl, NaOH, NaCl"
+    ],
+    "a": 0,
+    "e": "Bufer eritma — pH ini oz kislota yoki ishqor qo‘shilganda deyarli o‘zgartirmaydi."
+   },
+   {
+    "q": "“Eritmada deyarli to‘liq ionlarga ajraladi: HCl, NaOH, NaCl” — qaysi biriga mos?",
+    "o": [
+     "Gidroliz",
+     "Kuchli elektrolit",
+     "Bufer eritma",
+     "Kuchsiz elektrolit"
+    ],
+    "a": 1,
+    "e": "Kuchli elektrolit — Eritmada deyarli to‘liq ionlarga ajraladi: HCl, NaOH, NaCl."
+   },
+   {
+    "q": "0,0001 M HNO₃ eritmasining pH qiymati?",
+    "o": [
+     "10",
+     "5",
+     "4",
+     "2"
+    ],
+    "a": 2,
+    "e": "[H⁺] = 10⁻⁴, pH = 4."
+   },
+   {
+    "q": "600 ml 0,05 M HCl va 400 ml 0,05 M NaOH aralashtirildi. pH (0,1 gacha)?",
+    "o": [
+     "12",
+     "7",
+     "2",
+     "3"
+    ],
+    "a": 2,
+    "e": "Ortiqcha H⁺: 0,01 mol 1 l da. pH ≈ 2, pH ≈ 2."
+   },
+   {
+    "q": "“Kuchli elektrolit” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tuz ionlarining suv bilan ta’sirlashib muhitni o‘zgartirishi",
+     "Qisman ajraladi: CH₃COOH, NH₃·H₂O",
+     "Eritmada deyarli to‘liq ionlarga ajraladi: HCl, NaOH, NaCl",
+     "Ionlarga ajralgan molekulalar ulushi"
+    ],
+    "a": 2,
+    "e": "Kuchli elektrolit — Eritmada deyarli to‘liq ionlarga ajraladi: HCl, NaOH, NaCl."
+   },
+   {
+    "q": "“Ionlarga ajralgan molekulalar ulushi” — qaysi biriga mos?",
+    "o": [
+     "Bufer eritma",
+     "Kuchsiz elektrolit",
+     "Dissotsiatsiya darajasi",
+     "Kuchli elektrolit"
+    ],
+    "a": 2,
+    "e": "Dissotsiatsiya darajasi — Ionlarga ajralgan molekulalar ulushi."
+   },
+   {
+    "q": "0,001 M HNO₃ eritmasining pH qiymati?",
+    "o": [
+     "3",
+     "11",
+     "4",
+     "1"
+    ],
+    "a": 0,
+    "e": "[H⁺] = 10⁻³, pH = 3."
+   },
+   {
+    "q": "600 ml 0,5 M HCl va 400 ml 0,5 M NaOH aralashtirildi. pH (0,1 gacha)?",
+    "o": [
+     "13",
+     "7",
+     "2",
+     "1"
+    ],
+    "a": 3,
+    "e": "Ortiqcha H⁺: 0,1 mol 1 l da. pH ≈ 1, pH ≈ 1."
+   },
+   {
+    "q": "“Gidroliz” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ionlarga ajralgan molekulalar ulushi",
+     "Qisman ajraladi: CH₃COOH, NH₃·H₂O",
+     "Tuz ionlarining suv bilan ta’sirlashib muhitni o‘zgartirishi",
+     "pH ini oz kislota yoki ishqor qo‘shilganda deyarli o‘zgartirmaydi"
+    ],
+    "a": 2,
+    "e": "Gidroliz — Tuz ionlarining suv bilan ta’sirlashib muhitni o‘zgartirishi."
+   },
+   {
+    "q": "“pH ini oz kislota yoki ishqor qo‘shilganda deyarli o‘zgartirmaydi” — qaysi biriga mos?",
+    "o": [
+     "Gidroliz",
+     "Kuchsiz elektrolit",
+     "Bufer eritma",
+     "Dissotsiatsiya darajasi"
+    ],
+    "a": 2,
+    "e": "Bufer eritma — pH ini oz kislota yoki ishqor qo‘shilganda deyarli o‘zgartirmaydi."
+   },
+   {
+    "q": "0,01 M NaOH eritmasining pH qiymati?",
+    "o": [
+     "2",
+     "12",
+     "13",
+     "10"
+    ],
+    "a": 1,
+    "e": "pOH = 2, pH = 14 − 2 = 12."
+   },
+   {
+    "q": "450 ml 0,5 M HCl va 550 ml 0,5 M NaOH aralashtirildi. pH (0,1 gacha)?",
+    "o": [
+     "12,7",
+     "1,3",
+     "7",
+     "13,7"
+    ],
+    "a": 0,
+    "e": "Ortiqcha OH⁻: 0,05 mol 1 l da. pOH ≈ 1,3, pH ≈ 12,7."
+   },
+   {
+    "q": "NaNO₃ eritmasining muhiti?",
+    "o": [
+     "neytral",
+     "kislotali",
+     "amfoter",
+     "ishqoriy"
+    ],
+    "a": 0,
+    "e": "NaNO₃ — neytral."
+   },
+   {
+    "q": "“Tuz ionlarining suv bilan ta’sirlashib muhitni o‘zgartirishi” — qaysi biriga mos?",
+    "o": [
+     "Kuchsiz elektrolit",
+     "Dissotsiatsiya darajasi",
+     "Gidroliz",
+     "Bufer eritma"
+    ],
+    "a": 2,
+    "e": "Gidroliz — Tuz ionlarining suv bilan ta’sirlashib muhitni o‘zgartirishi."
+   },
+   {
+    "q": "0,01 M HNO₃ eritmasining pH qiymati?",
+    "o": [
+     "12",
+     "3",
+     "0",
+     "2"
+    ],
+    "a": 3,
+    "e": "[H⁺] = 10⁻², pH = 2."
+   }
+  ],
+  "11": [
+   {
+    "q": "HNO₃ (N) da belgilangan elementning oksidlanish darajasi?",
+    "o": [
+     "−1",
+     "+6",
+     "+5",
+     "+7"
+    ],
+    "a": 2,
+    "e": "HNO₃ (N) — +5."
+   },
+   {
+    "q": "“Elektron oladi, oksidlanish darajasi pasayadi” — qaysi biriga mos?",
+    "o": [
+     "Ichki molekulyar OVR",
+     "Molekulalararo OVR",
+     "Qaytaruvchi",
+     "Oksidlovchi"
+    ],
+    "a": 3,
+    "e": "Oksidlovchi — Elektron oladi, oksidlanish darajasi pasayadi."
+   },
+   {
+    "q": "Cu + HNO₃(suyul.) → Cu(NO₃)₂ + NO + H₂O tenglamadagi hamma koeffitsientlar yig‘indisi?",
+    "o": [
+     "19",
+     "22",
+     "20",
+     "21"
+    ],
+    "a": 2,
+    "e": "3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O. Yig‘indi 20."
+   },
+   {
+    "q": "NH₃ (N) da belgilangan elementning oksidlanish darajasi?",
+    "o": [
+     "+6",
+     "−3",
+     "+7",
+     "+5"
+    ],
+    "a": 1,
+    "e": "NH₃ (N) — −3."
+   },
+   {
+    "q": "Oksidlanish darajasi +2 bo‘lgan holat?",
+    "o": [
+     "KMnO₄ (Mn)",
+     "OF₂ (O)",
+     "K₂Cr₂O₇ (Cr)",
+     "H₂O₂ (O)"
+    ],
+    "a": 1,
+    "e": "OF₂ (O) — +2."
+   },
+   {
+    "q": "KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O tenglamadagi hamma koeffitsientlar yig‘indisi?",
+    "o": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "a": 3,
+    "e": "2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O. Yig‘indi 35."
+   },
+   {
+    "q": "“Disproporsiyalanish” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Oksidlovchi va qaytaruvchi atom bitta moddada: KClO₃ parchalanishi",
+     "Elektron oladi, oksidlanish darajasi pasayadi",
+     "Oksidlovchi va qaytaruvchi atom har xil moddada",
+     "Bitta element atomlari ham oksidlanadi, ham qaytariladi"
+    ],
+    "a": 3,
+    "e": "Disproporsiyalanish — Bitta element atomlari ham oksidlanadi, ham qaytariladi."
+   },
+   {
+    "q": "Oksidlanish darajasi +5 bo‘lgan holat?",
+    "o": [
+     "NH₃ (N)",
+     "H₂O₂ (O)",
+     "HNO₃ (N)",
+     "K₂Cr₂O₇ (Cr)"
+    ],
+    "a": 2,
+    "e": "HNO₃ (N) — +5."
+   },
+   {
+    "q": "Al + Fe₂O₃ → Al₂O₃ + Fe tenglamadagi hamma koeffitsientlar yig‘indisi?",
+    "o": [
+     "5",
+     "6",
+     "8",
+     "7"
+    ],
+    "a": 1,
+    "e": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe. Yig‘indi 6."
+   },
+   {
+    "q": "“Molekulalararo OVR” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bitta element atomlari ham oksidlanadi, ham qaytariladi",
+     "Elektron beradi, oksidlanish darajasi ortadi",
+     "Oksidlovchi va qaytaruvchi atom bitta moddada: KClO₃ parchalanishi",
+     "Oksidlovchi va qaytaruvchi atom har xil moddada"
+    ],
+    "a": 3,
+    "e": "Molekulalararo OVR — Oksidlovchi va qaytaruvchi atom har xil moddada."
+   },
+   {
+    "q": "Oksidlanish darajasi +6 bo‘lgan holat?",
+    "o": [
+     "K₂Cr₂O₇ (Cr)",
+     "HNO₃ (N)",
+     "H₂O₂ (O)",
+     "KMnO₄ (Mn)"
+    ],
+    "a": 0,
+    "e": "K₂Cr₂O₇ (Cr) — +6."
+   },
+   {
+    "q": "Cu + H₂SO₄(kons.) → CuSO₄ + SO₂ + H₂O tenglamadagi hamma koeffitsientlar yig‘indisi?",
+    "o": [
+     "7",
+     "6",
+     "9",
+     "8"
+    ],
+    "a": 0,
+    "e": "Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O. Yig‘indi 7."
+   },
+   {
+    "q": "“Ichki molekulyar OVR” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Elektron oladi, oksidlanish darajasi pasayadi",
+     "Oksidlovchi va qaytaruvchi atom bitta moddada: KClO₃ parchalanishi",
+     "Oksidlovchi va qaytaruvchi atom har xil moddada",
+     "Elektron beradi, oksidlanish darajasi ortadi"
+    ],
+    "a": 1,
+    "e": "Ichki molekulyar OVR — Oksidlovchi va qaytaruvchi atom bitta moddada: KClO₃ parchalanishi."
+   },
+   {
+    "q": "“Oksidlovchi va qaytaruvchi atom bitta moddada: KClO₃ parchalanishi” — qaysi biriga mos?",
+    "o": [
+     "Disproporsiyalanish",
+     "Molekulalararo OVR",
+     "Ichki molekulyar OVR",
+     "Qaytaruvchi"
+    ],
+    "a": 2,
+    "e": "Ichki molekulyar OVR — Oksidlovchi va qaytaruvchi atom bitta moddada: KClO₃ parchalanishi."
+   },
+   {
+    "q": "H₂S + O₂ → SO₂ + H₂O tenglamadagi hamma koeffitsientlar yig‘indisi?",
+    "o": [
+     "9",
+     "8",
+     "11",
+     "10"
+    ],
+    "a": 0,
+    "e": "2H₂S + 3O₂ → 2SO₂ + 2H₂O. Yig‘indi 9."
+   }
+  ],
+  "12": [
+   {
+    "q": "“Faradey qonuni” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Tok ta’sirida boradigan oksidlanish-qaytarilish jarayoni",
+     "Ajralgan modda massasi o‘tgan zaryadga proporsional",
+     "Temirga undan faolroq metall ulash",
+     "Oksidlanish boradigan elektrod"
+    ],
+    "a": 1,
+    "e": "Faradey qonuni — Ajralgan modda massasi o‘tgan zaryadga proporsional."
+   },
+   {
+    "q": "“Tok ta’sirida boradigan oksidlanish-qaytarilish jarayoni” — qaysi biriga mos?",
+    "o": [
+     "Elektroliz",
+     "Anod",
+     "Katod",
+     "Faradey qonuni"
+    ],
+    "a": 0,
+    "e": "Elektroliz — Tok ta’sirida boradigan oksidlanish-qaytarilish jarayoni."
+   },
+   {
+    "q": "CuCl₂ eritmasidan 5 A tok 7720 s o‘tdi. Katodda ajralgan metall massasi (M = 64), g?",
+    "o": [
+     "12,8",
+     "25,6",
+     "6,4",
+     "19,2"
+    ],
+    "a": 0,
+    "e": "n(e) = It/F = 0,4 mol. m = 64·0,4/2 = 12,8 g."
+   },
+   {
+    "q": "E°(Zn²⁺/Zn) = −0,76 V, E°(Ag⁺/Ag) = 0,8 V. Galvanik element EYuK, V?",
+    "o": [
+     "0,04",
+     "−1,56",
+     "1,9",
+     "1,56"
+    ],
+    "a": 3,
+    "e": "E(katod) − E(anod) = 0,8 − (−0,76) = 1,56 V."
+   },
+   {
+    "q": "“Anod” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Oksidlanish boradigan elektrod",
+     "Temirga undan faolroq metall ulash",
+     "Kimyoviy energiyani elektr energiyasiga aylantiradi",
+     "Ajralgan modda massasi o‘tgan zaryadga proporsional"
+    ],
+    "a": 0,
+    "e": "Anod — Oksidlanish boradigan elektrod."
+   },
+   {
+    "q": "“Qaytarilish boradigan elektrod” — qaysi biriga mos?",
+    "o": [
+     "Elektroliz",
+     "Faradey qonuni",
+     "Katod",
+     "Protektor himoya"
+    ],
+    "a": 2,
+    "e": "Katod — Qaytarilish boradigan elektrod."
+   },
+   {
+    "q": "AgNO₃ eritmasidan 2 A tok 4825 s o‘tdi. Katodda ajralgan metall massasi (M = 108), g?",
+    "o": [
+     "10,8",
+     "21,6",
+     "5,4",
+     "11,8"
+    ],
+    "a": 0,
+    "e": "n(e) = It/F = 0,1 mol. m = 108·0,1/1 = 10,8 g."
+   },
+   {
+    "q": "E°(Zn²⁺/Zn) = −0,76 V, E°(Fe²⁺/Fe) = −0,44 V. Galvanik element EYuK, V?",
+    "o": [
+     "0,32",
+     "1,2",
+     "−0,32",
+     "0,66"
+    ],
+    "a": 0,
+    "e": "E(katod) − E(anod) = −0,44 − (−0,76) = 0,32 V."
+   },
+   {
+    "q": "“Elektroliz” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Kimyoviy energiyani elektr energiyasiga aylantiradi",
+     "Ajralgan modda massasi o‘tgan zaryadga proporsional",
+     "Qaytarilish boradigan elektrod",
+     "Tok ta’sirida boradigan oksidlanish-qaytarilish jarayoni"
+    ],
+    "a": 3,
+    "e": "Elektroliz — Tok ta’sirida boradigan oksidlanish-qaytarilish jarayoni."
+   },
+   {
+    "q": "“Oksidlanish boradigan elektrod” — qaysi biriga mos?",
+    "o": [
+     "Faradey qonuni",
+     "Anod",
+     "Elektroliz",
+     "Protektor himoya"
+    ],
+    "a": 1,
+    "e": "Anod — Oksidlanish boradigan elektrod."
+   },
+   {
+    "q": "CuCl₂ eritmasidan 10 A tok 965 s o‘tdi. Katodda ajralgan metall massasi (M = 64), g?",
+    "o": [
+     "3,2",
+     "6,4",
+     "1,6",
+     "9,6"
+    ],
+    "a": 0,
+    "e": "n(e) = It/F = 0,1 mol. m = 64·0,1/2 = 3,2 g."
+   },
+   {
+    "q": "E°(Ni²⁺/Ni) = −0,25 V, E°(Ag⁺/Ag) = 0,8 V. Galvanik element EYuK, V?",
+    "o": [
+     "0,55",
+     "−1,05",
+     "1,39",
+     "1,05"
+    ],
+    "a": 3,
+    "e": "E(katod) − E(anod) = 0,8 − (−0,25) = 1,05 V."
+   },
+   {
+    "q": "“Katod” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qaytarilish boradigan elektrod",
+     "Oksidlanish boradigan elektrod",
+     "Ajralgan modda massasi o‘tgan zaryadga proporsional",
+     "Temirga undan faolroq metall ulash"
+    ],
+    "a": 0,
+    "e": "Katod — Qaytarilish boradigan elektrod."
+   },
+   {
+    "q": "Elektrolizda H₂ va Cl₂ ajraladigan eritma?",
+    "o": [
+     "CuCl₂",
+     "AgNO₃",
+     "NaCl",
+     "Na₂SO₄"
+    ],
+    "a": 2,
+    "e": "NaCl — H₂ va Cl₂."
+   },
+   {
+    "q": "AgNO₃ eritmasidan 2 A tok 9650 s o‘tdi. Katodda ajralgan metall massasi (M = 108), g?",
+    "o": [
+     "43,2",
+     "10,8",
+     "32,4",
+     "21,6"
+    ],
+    "a": 3,
+    "e": "n(e) = It/F = 0,2 mol. m = 108·0,2/1 = 21,6 g."
+   }
+  ],
+  "13": [
+   {
+    "q": "K₄[Fe(CN)₆] qanday tuz?",
+    "o": [
+     "nordon",
+     "kompleks",
+     "aralash",
+     "qo‘sh"
+    ],
+    "a": 1,
+    "e": "K₄[Fe(CN)₆] — kompleks."
+   },
+   {
+    "q": "asosli tuzga misol?",
+    "o": [
+     "Mg(OH)Cl",
+     "NaHCO₃",
+     "KAl(SO₄)₂",
+     "K₄[Fe(CN)₆]"
+    ],
+    "a": 0,
+    "e": "Mg(OH)Cl — asosli."
+   },
+   {
+    "q": "H₂SO₃ kislotaning tuzi qanday ataladi?",
+    "o": [
+     "sulfid",
+     "nitrat",
+     "sulfit",
+     "sulfat"
+    ],
+    "a": 2,
+    "e": "H₂SO₃ — sulfit."
+   },
+   {
+    "q": "nordon tuzga misol?",
+    "o": [
+     "NaHCO₃",
+     "CaCl(OCl)",
+     "Mg(OH)Cl",
+     "K₄[Fe(CN)₆]"
+    ],
+    "a": 0,
+    "e": "NaHCO₃ — nordon."
+   },
+   {
+    "q": "HNO₂ kislotaning tuzi qanday ataladi?",
+    "o": [
+     "nitrit",
+     "sulfat",
+     "sulfit",
+     "nitrat"
+    ],
+    "a": 0,
+    "e": "HNO₂ — nitrit."
+   },
+   {
+    "q": "“perxlorat” qaysi kislota tuzi?",
+    "o": [
+     "HClO₄",
+     "HNO₃",
+     "H₂SO₃",
+     "HNO₂"
+    ],
+    "a": 0,
+    "e": "HClO₄ — perxlorat."
+   },
+   {
+    "q": "Na₂O₂ qanday oksid?",
+    "o": [
+     "oksid emas, peroksid",
+     "asosli oksid",
+     "tuz hosil qilmaydigan oksid",
+     "amfoter oksid"
+    ],
+    "a": 0,
+    "e": "Na₂O₂ — oksid emas, peroksid."
+   },
+   {
+    "q": "“nitrat” qaysi kislota tuzi?",
+    "o": [
+     "HNO₂",
+     "H₂SO₃",
+     "H₂SO₄",
+     "HNO₃"
+    ],
+    "a": 3,
+    "e": "HNO₃ — nitrat."
+   },
+   {
+    "q": "CO qanday oksid?",
+    "o": [
+     "oksid emas, peroksid",
+     "tuz hosil qilmaydigan oksid",
+     "kislotali oksid",
+     "amfoter oksid"
+    ],
+    "a": 1,
+    "e": "CO — tuz hosil qilmaydigan oksid."
+   },
+   {
+    "q": "Qaysi modda tuz hosil qilmaydigan oksid?",
+    "o": [
+     "Na₂O",
+     "ZnO",
+     "SO₃",
+     "CO"
+    ],
+    "a": 3,
+    "e": "CO — tuz hosil qilmaydigan oksid."
+   },
+   {
+    "q": "H₂SO₄ kislotaning tuzi qanday ataladi?",
+    "o": [
+     "sulfid",
+     "nitrit",
+     "perxlorat",
+     "sulfat"
+    ],
+    "a": 3,
+    "e": "H₂SO₄ — sulfat."
+   },
+   {
+    "q": "“sulfat” qaysi kislota tuzi?",
+    "o": [
+     "HNO₃",
+     "HNO₂",
+     "H₂S",
+     "H₂SO₄"
+    ],
+    "a": 3,
+    "e": "H₂SO₄ — sulfat."
+   },
+   {
+    "q": "HNO₃ kislotaning tuzi qanday ataladi?",
+    "o": [
+     "nitrit",
+     "sulfit",
+     "nitrat",
+     "perxlorat"
+    ],
+    "a": 2,
+    "e": "HNO₃ — nitrat."
+   },
+   {
+    "q": "Qaysi modda oksid emas, peroksid?",
+    "o": [
+     "Na₂O₂",
+     "SO₃",
+     "CO",
+     "Na₂O"
+    ],
+    "a": 0,
+    "e": "Na₂O₂ — oksid emas, peroksid."
+   },
+   {
+    "q": "Na₂O qanday oksid?",
+    "o": [
+     "asosli oksid",
+     "kislotali oksid",
+     "oksid emas, peroksid",
+     "amfoter oksid"
+    ],
+    "a": 0,
+    "e": "Na₂O — asosli oksid."
+   }
+  ],
+  "14": [
+   {
+    "q": "Ichimlik sodasi formulasi?",
+    "o": [
+     "Ca(OH)₂",
+     "CaCO₃",
+     "NaHCO₃",
+     "K₂CO₃"
+    ],
+    "a": 2,
+    "e": "Ichimlik sodasi — NaHCO₃."
+   },
+   {
+    "q": "Alangani binafsha rangga bo‘yovchi ion qaysi?",
+    "o": [
+     "Na⁺",
+     "Ba²⁺",
+     "K⁺",
+     "Li⁺"
+    ],
+    "a": 2,
+    "e": "K⁺ — binafsha."
+   },
+   {
+    "q": "46 g Na (M = 23) suv bilan reaksiyaga kirishdi. Necha litr H₂ (n.sh.)?",
+    "o": [
+     "44,8",
+     "11,2",
+     "24,64",
+     "22,4"
+    ],
+    "a": 3,
+    "e": "2Na → H₂: n(H₂) = 2/2. V = 22,4 l."
+   },
+   {
+    "q": "Potash formulasi?",
+    "o": [
+     "NaHCO₃",
+     "CaO",
+     "K₂CO₃",
+     "Ca(OH)₂"
+    ],
+    "a": 2,
+    "e": "Potash — K₂CO₃."
+   },
+   {
+    "q": "NaOH qanday nomlanadi?",
+    "o": [
+     "O‘yuvchi natriy",
+     "Ohaktosh",
+     "So‘ndirilmagan ohak",
+     "Gips"
+    ],
+    "a": 0,
+    "e": "O‘yuvchi natriy — NaOH."
+   },
+   {
+    "q": "19,5 g K (M = 39) suv bilan reaksiyaga kirishdi. Necha litr H₂ (n.sh.)?",
+    "o": [
+     "11,2",
+     "5,6",
+     "2,8",
+     "7,84"
+    ],
+    "a": 1,
+    "e": "2K → H₂: n(H₂) = 0,5/2. V = 5,6 l."
+   },
+   {
+    "q": "Kir sodasi (suvsiz) formulasi?",
+    "o": [
+     "CaCO₃",
+     "Na₂CO₃",
+     "CaSO₄·2H₂O",
+     "K₂CO₃"
+    ],
+    "a": 1,
+    "e": "Kir sodasi (suvsiz) — Na₂CO₃."
+   },
+   {
+    "q": "Alangani yashil-sariq rangga bo‘yovchi ion qaysi?",
+    "o": [
+     "K⁺",
+     "Li⁺",
+     "Na⁺",
+     "Ba²⁺"
+    ],
+    "a": 3,
+    "e": "Ba²⁺ — yashil-sariq."
+   },
+   {
+    "q": "14 g Li (M = 7) suv bilan reaksiyaga kirishdi. Necha litr H₂ (n.sh.)?",
+    "o": [
+     "22,4",
+     "44,8",
+     "11,2",
+     "24,64"
+    ],
+    "a": 0,
+    "e": "2Li → H₂: n(H₂) = 2/2. V = 22,4 l."
+   },
+   {
+    "q": "So‘ndirilgan ohak formulasi?",
+    "o": [
+     "Ca(OH)₂",
+     "CaSO₄·2H₂O",
+     "Na₂CO₃",
+     "CaCO₃"
+    ],
+    "a": 0,
+    "e": "So‘ndirilgan ohak — Ca(OH)₂."
+   },
+   {
+    "q": "Alangani g‘isht-qizil rangga bo‘yovchi ion qaysi?",
+    "o": [
+     "Ca²⁺",
+     "Ba²⁺",
+     "Na⁺",
+     "K⁺"
+    ],
+    "a": 0,
+    "e": "Ca²⁺ — g‘isht-qizil."
+   },
+   {
+    "q": "7 g Li (M = 7) suv bilan reaksiyaga kirishdi. Necha litr H₂ (n.sh.)?",
+    "o": [
+     "11,2",
+     "22,4",
+     "5,6",
+     "13,44"
+    ],
+    "a": 0,
+    "e": "2Li → H₂: n(H₂) = 1/2. V = 11,2 l."
+   },
+   {
+    "q": "Ohaktosh formulasi?",
+    "o": [
+     "K₂CO₃",
+     "CaCO₃",
+     "Ca(OH)₂",
+     "NaOH"
+    ],
+    "a": 1,
+    "e": "Ohaktosh — CaCO₃."
+   },
+   {
+    "q": "Na₂CO₃ qanday nomlanadi?",
+    "o": [
+     "So‘ndirilgan ohak",
+     "Kir sodasi (suvsiz)",
+     "So‘ndirilmagan ohak",
+     "Potash"
+    ],
+    "a": 1,
+    "e": "Kir sodasi (suvsiz) — Na₂CO₃."
+   },
+   {
+    "q": "78 g K (M = 39) suv bilan reaksiyaga kirishdi. Necha litr H₂ (n.sh.)?",
+    "o": [
+     "44,8",
+     "22,4",
+     "11,2",
+     "24,64"
+    ],
+    "a": 1,
+    "e": "2K → H₂: n(H₂) = 2/2. V = 22,4 l."
+   }
+  ],
+  "15": [
+   {
+    "q": "Dyuralyumin asosan nimadan iborat?",
+    "o": [
+     "temir va 2% dan ko‘p uglerod",
+     "alyuminiy, mis, magniy",
+     "mis va rux",
+     "temir va 2% gacha uglerod"
+    ],
+    "a": 1,
+    "e": "Dyuralyumin — alyuminiy, mis, magniy."
+   },
+   {
+    "q": "qo‘ng‘ir rangli modda?",
+    "o": [
+     "Fe(OH)₂",
+     "Cr₂O₇²⁻ eritmasi",
+     "Fe(OH)₃",
+     "CrO₄²⁻ eritmasi"
+    ],
+    "a": 2,
+    "e": "Fe(OH)₃ — qo‘ng‘ir."
+   },
+   {
+    "q": "17 g Fe va Cu aralashmasi ortiqcha HCl dan 2,24 l H₂ (n.sh.) chiqardi. Mis massasi, g?",
+    "o": [
+     "5,6",
+     "11,4",
+     "14,2",
+     "12,4"
+    ],
+    "a": 1,
+    "e": "Faqat Fe reaksiyaga kirishadi: 0,1·56 = 5,6 g. 17 − 5,6 = 11,4 g."
+   },
+   {
+    "q": "Temir plastinka CuSO₄ eritmasiga tushirilgach massasi 3,2 g ortdi. Cho‘kkan mis massasi, g?",
+    "o": [
+     "25,6",
+     "3,2",
+     "22,4",
+     "51,2"
+    ],
+    "a": 0,
+    "e": "1 mol da 64 − 56 = 8 g ortadi. 3,2/8 = 0,4 mol, 25,6 g."
+   },
+   {
+    "q": "Po‘lat asosan nimadan iborat?",
+    "o": [
+     "mis va rux",
+     "mis va qalay",
+     "temir va 2% dan ko‘p uglerod",
+     "temir va 2% gacha uglerod"
+    ],
+    "a": 3,
+    "e": "Po‘lat — temir va 2% gacha uglerod."
+   },
+   {
+    "q": "Na[Al(OH)₄] va H₂ qaysi reaksiyada hosil bo‘ladi?",
+    "o": [
+     "Al + NaOH + H₂O",
+     "Fe + Cl₂",
+     "Cu + suyul. HNO₃",
+     "Fe + HCl"
+    ],
+    "a": 0,
+    "e": "Al + NaOH + H₂O — Na[Al(OH)₄] va H₂."
+   },
+   {
+    "q": "21 g Fe va Cu aralashmasi ortiqcha HCl dan 5,6 l H₂ (n.sh.) chiqardi. Mis massasi, g?",
+    "o": [
+     "14",
+     "8",
+     "7",
+     "9"
+    ],
+    "a": 2,
+    "e": "Faqat Fe reaksiyaga kirishadi: 0,25·56 = 14 g. 21 − 14 = 7 g."
+   },
+   {
+    "q": "Temir plastinka CuSO₄ eritmasiga tushirilgach massasi 1,6 g ortdi. Cho‘kkan mis massasi, g?",
+    "o": [
+     "1,6",
+     "11,2",
+     "12,8",
+     "25,6"
+    ],
+    "a": 2,
+    "e": "1 mol da 64 − 56 = 8 g ortadi. 1,6/8 = 0,2 mol, 12,8 g."
+   },
+   {
+    "q": "Fe + Cl₂ mahsuloti?",
+    "o": [
+     "FeCl₂ va H₂",
+     "Cu(NO₃)₂, NO₂, H₂O",
+     "FeCl₃",
+     "CuSO₄, SO₂, H₂O"
+    ],
+    "a": 2,
+    "e": "Fe + Cl₂ — FeCl₃."
+   },
+   {
+    "q": "FeCl₃ qaysi reaksiyada hosil bo‘ladi?",
+    "o": [
+     "Fe + Cl₂",
+     "Cu + suyul. HNO₃",
+     "Al + NaOH + H₂O",
+     "Cu + kons. H₂SO₄"
+    ],
+    "a": 0,
+    "e": "Fe + Cl₂ — FeCl₃."
+   },
+   {
+    "q": "19 g Fe va Cu aralashmasi ortiqcha HCl dan 5,6 l H₂ (n.sh.) chiqardi. Mis massasi, g?",
+    "o": [
+     "5",
+     "14",
+     "12",
+     "6"
+    ],
+    "a": 0,
+    "e": "Faqat Fe reaksiyaga kirishadi: 0,25·56 = 14 g. 19 − 14 = 5 g."
+   },
+   {
+    "q": "Temir plastinka CuSO₄ eritmasiga tushirilgach massasi 4 g ortdi. Cho‘kkan mis massasi, g?",
+    "o": [
+     "4",
+     "28",
+     "64",
+     "32"
+    ],
+    "a": 3,
+    "e": "1 mol da 64 − 56 = 8 g ortadi. 4/8 = 0,5 mol, 32 g."
+   },
+   {
+    "q": "Cr₂O₇²⁻ eritmasi ning rangi?",
+    "o": [
+     "oqish-yashil",
+     "sariq",
+     "qo‘ng‘ir",
+     "to‘q sariq (zarg‘aldoq)"
+    ],
+    "a": 3,
+    "e": "Cr₂O₇²⁻ eritmasi — to‘q sariq (zarg‘aldoq)."
+   },
+   {
+    "q": "CuSO₄, SO₂, H₂O qaysi reaksiyada hosil bo‘ladi?",
+    "o": [
+     "Cu + suyul. HNO₃",
+     "Cu + kons. H₂SO₄",
+     "Cu + kons. HNO₃",
+     "Fe + Cl₂"
+    ],
+    "a": 1,
+    "e": "Cu + kons. H₂SO₄ — CuSO₄, SO₂, H₂O."
+   },
+   {
+    "q": "29 g Fe va Cu aralashmasi ortiqcha HCl dan 4,48 l H₂ (n.sh.) chiqardi. Mis massasi, g?",
+    "o": [
+     "17,8",
+     "11,2",
+     "23,4",
+     "18,8"
+    ],
+    "a": 0,
+    "e": "Faqat Fe reaksiyaga kirishadi: 0,2·56 = 11,2 g. 29 − 11,2 = 17,8 g."
+   }
+  ],
+  "16": [
+   {
+    "q": "“Oleum” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "SO₃ ning konsentrlangan H₂SO₄ dagi eritmasi",
+     "HF",
+     "Bitta element bir necha oddiy modda hosil qilishi",
+     "H₂SO₄ ishlab chiqarish, katalizator V₂O₅"
+    ],
+    "a": 0,
+    "e": "Oleum — SO₃ ning konsentrlangan H₂SO₄ dagi eritmasi."
+   },
+   {
+    "q": "Oddiy sharoitda o‘ziga xos hidli havorang gaz bo‘lgan modda?",
+    "o": [
+     "Cl₂",
+     "Br₂",
+     "I₂",
+     "O₃"
+    ],
+    "a": 3,
+    "e": "O₃ — o‘ziga xos hidli havorang gaz."
+   },
+   {
+    "q": "H₂S oddiy sharoitda qanday?",
+    "o": [
+     "och sariq gaz",
+     "to‘q kulrang kristall",
+     "sariq-yashil gaz",
+     "palag‘da tuxum hidli gaz"
+    ],
+    "a": 3,
+    "e": "H₂S — palag‘da tuxum hidli gaz."
+   },
+   {
+    "q": "“SO₃ ning konsentrlangan H₂SO₄ dagi eritmasi” — qaysi biriga mos?",
+    "o": [
+     "Kontakt usuli",
+     "Oleum",
+     "Allotropiya",
+     "Eng kuchli galogenvodorod kislotasi"
+    ],
+    "a": 1,
+    "e": "Oleum — SO₃ ning konsentrlangan H₂SO₄ dagi eritmasi."
+   },
+   {
+    "q": "I₂ oddiy sharoitda qanday?",
+    "o": [
+     "to‘q kulrang kristall",
+     "palag‘da tuxum hidli gaz",
+     "och sariq gaz",
+     "qizil-qo‘ng‘ir suyuqlik"
+    ],
+    "a": 0,
+    "e": "I₂ — to‘q kulrang kristall."
+   },
+   {
+    "q": "“Bitta element bir necha oddiy modda hosil qilishi” — qaysi biriga mos?",
+    "o": [
+     "Allotropiya",
+     "Shishani yemiradigan kislota",
+     "Oleum",
+     "Kontakt usuli"
+    ],
+    "a": 0,
+    "e": "Allotropiya — Bitta element bir necha oddiy modda hosil qilishi."
+   },
+   {
+    "q": "“Eng kuchli galogenvodorod kislotasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "HF",
+     "SO₃ ning konsentrlangan H₂SO₄ dagi eritmasi",
+     "HI",
+     "H₂SO₄ ishlab chiqarish, katalizator V₂O₅"
+    ],
+    "a": 2,
+    "e": "Eng kuchli galogenvodorod kislotasi — HI."
+   },
+   {
+    "q": "“HI” — qaysi biriga mos?",
+    "o": [
+     "Eng kuchli galogenvodorod kislotasi",
+     "Allotropiya",
+     "Kontakt usuli",
+     "Shishani yemiradigan kislota"
+    ],
+    "a": 0,
+    "e": "Eng kuchli galogenvodorod kislotasi — HI."
+   },
+   {
+    "q": "F₂ oddiy sharoitda qanday?",
+    "o": [
+     "och sariq gaz",
+     "o‘ziga xos hidli havorang gaz",
+     "to‘q kulrang kristall",
+     "sariq-yashil gaz"
+    ],
+    "a": 0,
+    "e": "F₂ — och sariq gaz."
+   },
+   {
+    "q": "Oddiy sharoitda och sariq gaz bo‘lgan modda?",
+    "o": [
+     "Cl₂",
+     "F₂",
+     "H₂S",
+     "I₂"
+    ],
+    "a": 1,
+    "e": "F₂ — och sariq gaz."
+   },
+   {
+    "q": "Br₂ oddiy sharoitda qanday?",
+    "o": [
+     "palag‘da tuxum hidli gaz",
+     "to‘q kulrang kristall",
+     "o‘ziga xos hidli havorang gaz",
+     "qizil-qo‘ng‘ir suyuqlik"
+    ],
+    "a": 3,
+    "e": "Br₂ — qizil-qo‘ng‘ir suyuqlik."
+   },
+   {
+    "q": "Oddiy sharoitda qizil-qo‘ng‘ir suyuqlik bo‘lgan modda?",
+    "o": [
+     "Br₂",
+     "Cl₂",
+     "I₂",
+     "F₂"
+    ],
+    "a": 0,
+    "e": "Br₂ — qizil-qo‘ng‘ir suyuqlik."
+   },
+   {
+    "q": "“Allotropiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "HF",
+     "H₂SO₄ ishlab chiqarish, katalizator V₂O₅",
+     "HI",
+     "Bitta element bir necha oddiy modda hosil qilishi"
+    ],
+    "a": 3,
+    "e": "Allotropiya — Bitta element bir necha oddiy modda hosil qilishi."
+   },
+   {
+    "q": "“HF” — qaysi biriga mos?",
+    "o": [
+     "Shishani yemiradigan kislota",
+     "Allotropiya",
+     "Eng kuchli galogenvodorod kislotasi",
+     "Oleum"
+    ],
+    "a": 0,
+    "e": "Shishani yemiradigan kislota — HF."
+   },
+   {
+    "q": "“Shishani yemiradigan kislota” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "SO₃ ning konsentrlangan H₂SO₄ dagi eritmasi",
+     "HF",
+     "H₂SO₄ ishlab chiqarish, katalizator V₂O₅",
+     "HI"
+    ],
+    "a": 1,
+    "e": "Shishani yemiradigan kislota — HF."
+   }
+  ],
+  "17": [
+   {
+    "q": "“Gaber jarayoni” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ammiakni katalitik oksidlab HNO₃ olish",
+     "Zaharli, qorong‘ida nurlanadi, suv ostida saqlanadi",
+     "N₂ va H₂ dan ammiak olish",
+     "Zaharsizroq, gugurt qutisi yonida ishlatiladi"
+    ],
+    "a": 2,
+    "e": "Gaber jarayoni — N₂ va H₂ dan ammiak olish."
+   },
+   {
+    "q": "“3 hajm kons. HCl va 1 hajm kons. HNO₃” — qaysi biriga mos?",
+    "o": [
+     "Zar suvi",
+     "Oq fosfor",
+     "Qizil fosfor",
+     "Gaber jarayoni"
+    ],
+    "a": 0,
+    "e": "Zar suvi — 3 hajm kons. HCl va 1 hajm kons. HNO₃."
+   },
+   {
+    "q": "140 g N₂ dan (unum 25%) necha gramm NH₃ olinadi?",
+    "o": [
+     "42,5",
+     "170",
+     "21,2",
+     "59,5"
+    ],
+    "a": 0,
+    "e": "n(N₂) = 5, n(NH₃) = 10. 10·17·0,25 = 42,5 g."
+   },
+   {
+    "q": "Karbamid formulasi?",
+    "o": [
+     "NO₂",
+     "CO(NH₂)₂",
+     "Ca(H₂PO₄)₂ va CaSO₄",
+     "NH₄NO₃"
+    ],
+    "a": 1,
+    "e": "Karbamid — CO(NH₂)₂."
+   },
+   {
+    "q": "NO₂ qanday nomlanadi?",
+    "o": [
+     "Oddiy superfosfat asosi",
+     "Qo‘ng‘ir gaz",
+     "Ammiakli selitra",
+     "Chili selitrasi"
+    ],
+    "a": 1,
+    "e": "Qo‘ng‘ir gaz — NO₂."
+   },
+   {
+    "q": "140 g N₂ dan (unum 50%) necha gramm NH₃ olinadi?",
+    "o": [
+     "170",
+     "42,5",
+     "102",
+     "85"
+    ],
+    "a": 3,
+    "e": "n(N₂) = 5, n(NH₃) = 10. 10·17·0,5 = 85 g."
+   },
+   {
+    "q": "“Oq fosfor” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "3 hajm kons. HCl va 1 hajm kons. HNO₃",
+     "Zaharli, qorong‘ida nurlanadi, suv ostida saqlanadi",
+     "Ammiakni katalitik oksidlab HNO₃ olish",
+     "Zaharsizroq, gugurt qutisi yonida ishlatiladi"
+    ],
+    "a": 1,
+    "e": "Oq fosfor — Zaharli, qorong‘ida nurlanadi, suv ostida saqlanadi."
+   },
+   {
+    "q": "Qizdirilganda CuO, NO₂, O₂ beradigan tuz?",
+    "o": [
+     "NH₄NO₂",
+     "Cu(NO₃)₂",
+     "NaNO₃",
+     "AgNO₃"
+    ],
+    "a": 1,
+    "e": "Cu(NO₃)₂ — CuO, NO₂, O₂."
+   },
+   {
+    "q": "56 g N₂ dan (unum 20%) necha gramm NH₃ olinadi?",
+    "o": [
+     "13,6",
+     "68",
+     "6,8",
+     "30,6"
+    ],
+    "a": 0,
+    "e": "n(N₂) = 2, n(NH₃) = 4. 4·17·0,2 = 13,6 g."
+   },
+   {
+    "q": "Chili selitrasi formulasi?",
+    "o": [
+     "NH₄NO₃",
+     "N₂O",
+     "NaNO₃",
+     "CO(NH₂)₂"
+    ],
+    "a": 2,
+    "e": "Chili selitrasi — NaNO₃."
+   },
+   {
+    "q": "NH₄NO₃ qanday nomlanadi?",
+    "o": [
+     "Ammiakli selitra",
+     "Karbamid",
+     "Chili selitrasi",
+     "Oddiy superfosfat asosi"
+    ],
+    "a": 0,
+    "e": "Ammiakli selitra — NH₄NO₃."
+   },
+   {
+    "q": "56 g N₂ dan (unum 50%) necha gramm NH₃ olinadi?",
+    "o": [
+     "34",
+     "68",
+     "17",
+     "51"
+    ],
+    "a": 0,
+    "e": "n(N₂) = 2, n(NH₃) = 4. 4·17·0,5 = 34 g."
+   },
+   {
+    "q": "Oddiy superfosfat asosi formulasi?",
+    "o": [
+     "CO(NH₂)₂",
+     "Ca(H₂PO₄)₂ va CaSO₄",
+     "NaNO₃",
+     "NH₄NO₃"
+    ],
+    "a": 1,
+    "e": "Oddiy superfosfat asosi — Ca(H₂PO₄)₂ va CaSO₄."
+   },
+   {
+    "q": "“Zaharsizroq, gugurt qutisi yonida ishlatiladi” — qaysi biriga mos?",
+    "o": [
+     "Qizil fosfor",
+     "Oq fosfor",
+     "Zar suvi",
+     "Ostvald jarayoni"
+    ],
+    "a": 0,
+    "e": "Qizil fosfor — Zaharsizroq, gugurt qutisi yonida ishlatiladi."
+   },
+   {
+    "q": "280 g N₂ dan (unum 50%) necha gramm NH₃ olinadi?",
+    "o": [
+     "340",
+     "170",
+     "85",
+     "187"
+    ],
+    "a": 1,
+    "e": "n(N₂) = 10, n(NH₃) = 20. 20·17·0,5 = 170 g."
+   }
+  ],
+  "18": [
+   {
+    "q": "“Karbonat angidrid” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ohakli suvni loyqalatadi, yonishni qo‘llamaydi",
+     "Na₂O·CaO·6SiO₂",
+     "Qavatli, sp², tok o‘tkazadi",
+     "Modda sirtiga boshqa moddaning yutilishi"
+    ],
+    "a": 0,
+    "e": "Karbonat angidrid — Ohakli suvni loyqalatadi, yonishni qo‘llamaydi."
+   },
+   {
+    "q": "“C₆₀, sharsimon molekula” — qaysi biriga mos?",
+    "o": [
+     "Oddiy shisha",
+     "Is gazi (CO)",
+     "Kvars",
+     "Fulleren"
+    ],
+    "a": 3,
+    "e": "Fulleren — C₆₀, sharsimon molekula."
+   },
+   {
+    "q": "“Is gazi (CO)” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ohakli suvni loyqalatadi, yonishni qo‘llamaydi",
+     "Zaharli, gemoglobin bilan mustahkam birikadi",
+     "Kristall SiO₂",
+     "Namni yutadigan g‘ovak SiO₂"
+    ],
+    "a": 1,
+    "e": "Is gazi (CO) — Zaharli, gemoglobin bilan mustahkam birikadi."
+   },
+   {
+    "q": "“Atom panjarali, sp³, tok o‘tkazmaydi” — qaysi biriga mos?",
+    "o": [
+     "Olmos",
+     "Fulleren",
+     "Karbonat angidrid",
+     "Adsorbsiya"
+    ],
+    "a": 0,
+    "e": "Olmos — Atom panjarali, sp³, tok o‘tkazmaydi."
+   },
+   {
+    "q": "“Silikagel” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Zaharli, gemoglobin bilan mustahkam birikadi",
+     "Modda sirtiga boshqa moddaning yutilishi",
+     "Kristall SiO₂",
+     "Namni yutadigan g‘ovak SiO₂"
+    ],
+    "a": 3,
+    "e": "Silikagel — Namni yutadigan g‘ovak SiO₂."
+   },
+   {
+    "q": "“Zaharli, gemoglobin bilan mustahkam birikadi” — qaysi biriga mos?",
+    "o": [
+     "Oddiy shisha",
+     "Is gazi (CO)",
+     "Silikagel",
+     "Olmos"
+    ],
+    "a": 1,
+    "e": "Is gazi (CO) — Zaharli, gemoglobin bilan mustahkam birikadi."
+   },
+   {
+    "q": "“Olmos” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Na₂O·CaO·6SiO₂",
+     "Kristall SiO₂",
+     "Atom panjarali, sp³, tok o‘tkazmaydi",
+     "C₆₀, sharsimon molekula"
+    ],
+    "a": 2,
+    "e": "Olmos — Atom panjarali, sp³, tok o‘tkazmaydi."
+   },
+   {
+    "q": "“Qavatli, sp², tok o‘tkazadi” — qaysi biriga mos?",
+    "o": [
+     "Grafit",
+     "Oddiy shisha",
+     "Silikagel",
+     "Is gazi (CO)"
+    ],
+    "a": 0,
+    "e": "Grafit — Qavatli, sp², tok o‘tkazadi."
+   },
+   {
+    "q": "“Grafit” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Zaharli, gemoglobin bilan mustahkam birikadi",
+     "Atom panjarali, sp³, tok o‘tkazmaydi",
+     "C₆₀, sharsimon molekula",
+     "Qavatli, sp², tok o‘tkazadi"
+    ],
+    "a": 3,
+    "e": "Grafit — Qavatli, sp², tok o‘tkazadi."
+   },
+   {
+    "q": "“Na₂O·CaO·6SiO₂” — qaysi biriga mos?",
+    "o": [
+     "Fulleren",
+     "Oddiy shisha",
+     "Adsorbsiya",
+     "Silikagel"
+    ],
+    "a": 1,
+    "e": "Oddiy shisha — Na₂O·CaO·6SiO₂."
+   },
+   {
+    "q": "“Oddiy shisha” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Na₂O·CaO·6SiO₂",
+     "Qavatli, sp², tok o‘tkazadi",
+     "Namni yutadigan g‘ovak SiO₂",
+     "Kristall SiO₂"
+    ],
+    "a": 0,
+    "e": "Oddiy shisha — Na₂O·CaO·6SiO₂."
+   },
+   {
+    "q": "“Ohakli suvni loyqalatadi, yonishni qo‘llamaydi” — qaysi biriga mos?",
+    "o": [
+     "Fulleren",
+     "Karbonat angidrid",
+     "Olmos",
+     "Oddiy shisha"
+    ],
+    "a": 1,
+    "e": "Karbonat angidrid — Ohakli suvni loyqalatadi, yonishni qo‘llamaydi."
+   },
+   {
+    "q": "“Adsorbsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Na₂O·CaO·6SiO₂",
+     "C₆₀, sharsimon molekula",
+     "Modda sirtiga boshqa moddaning yutilishi",
+     "Namni yutadigan g‘ovak SiO₂"
+    ],
+    "a": 2,
+    "e": "Adsorbsiya — Modda sirtiga boshqa moddaning yutilishi."
+   },
+   {
+    "q": "“Modda sirtiga boshqa moddaning yutilishi” — qaysi biriga mos?",
+    "o": [
+     "Karbonat angidrid",
+     "Is gazi (CO)",
+     "Adsorbsiya",
+     "Olmos"
+    ],
+    "a": 2,
+    "e": "Adsorbsiya — Modda sirtiga boshqa moddaning yutilishi."
+   },
+   {
+    "q": "“Kvars” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Kristall SiO₂",
+     "Ohakli suvni loyqalatadi, yonishni qo‘llamaydi",
+     "Namni yutadigan g‘ovak SiO₂",
+     "Qavatli, sp², tok o‘tkazadi"
+    ],
+    "a": 0,
+    "e": "Kvars — Kristall SiO₂."
+   }
+  ],
+  "19": [
+   {
+    "q": "Alkanlar umumiy formulasi?",
+    "o": [
+     "CₙH₂ₙ₋₆",
+     "CₙH₂ₙ₋₂",
+     "CₙH₂ₙ₊₂",
+     "CₙH₂ₙ"
+    ],
+    "a": 2,
+    "e": "Alkanlar — CₙH₂ₙ₊₂."
+   },
+   {
+    "q": "Umumiy formulasi CₙH₂ₙ bo‘lgan sinf?",
+    "o": [
+     "Alkinlar",
+     "Alkenlar",
+     "Benzol gomologlari",
+     "Alkanlar"
+    ],
+    "a": 1,
+    "e": "Alkenlar — CₙH₂ₙ."
+   },
+   {
+    "q": "Molyar massasi 28 g/mol bo‘lgan alken formulasi?",
+    "o": [
+     "C₂H₄",
+     "C₂H₆",
+     "C₃H₆",
+     "C₄H₈"
+    ],
+    "a": 0,
+    "e": "14n = 28, n = 2."
+   },
+   {
+    "q": "1 l C₂H₄ to‘liq yonishi uchun necha litr O₂ kerak (bir xil sharoit)?",
+    "o": [
+     "1,5",
+     "6",
+     "4",
+     "3"
+    ],
+    "a": 3,
+    "e": "1 hajmga 3 hajm O₂ ketadi: 3 l."
+   },
+   {
+    "q": "“Vagner reaksiyasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Izoprenning sis-polimeri",
+     "Alkenning KMnO₄ bilan yumshoq oksidlanib diol berishi",
+     "Formulasi bir xil, tuzilishi har xil moddalar",
+     "Uzun zanjirli uglevodorodning qisqalariga parchalanishi"
+    ],
+    "a": 1,
+    "e": "Vagner reaksiyasi — Alkenning KMnO₄ bilan yumshoq oksidlanib diol berishi."
+   },
+   {
+    "q": "“Alkenning KMnO₄ bilan yumshoq oksidlanib diol berishi” — qaysi biriga mos?",
+    "o": [
+     "Vagner reaksiyasi",
+     "Gomologlar",
+     "Vyurs reaksiyasi",
+     "Kreking"
+    ],
+    "a": 0,
+    "e": "Vagner reaksiyasi — Alkenning KMnO₄ bilan yumshoq oksidlanib diol berishi."
+   },
+   {
+    "q": "Molyar massasi 40 g/mol bo‘lgan alkin formulasi?",
+    "o": [
+     "C₃H₄",
+     "C₃H₆",
+     "C₄H₆",
+     "C₅H₈"
+    ],
+    "a": 0,
+    "e": "14n − 2 = 40, n = 3."
+   },
+   {
+    "q": "5 l C₃H₈ to‘liq yonishi uchun necha litr O₂ kerak (bir xil sharoit)?",
+    "o": [
+     "12,5",
+     "55",
+     "30",
+     "25"
+    ],
+    "a": 3,
+    "e": "1 hajmga 5 hajm O₂ ketadi: 25 l."
+   },
+   {
+    "q": "“Izomerlar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Izoprenning sis-polimeri",
+     "Tarkibi CH₂ ga farq qiladigan o‘xshash moddalar",
+     "Formulasi bir xil, tuzilishi har xil moddalar",
+     "Uzun zanjirli uglevodorodning qisqalariga parchalanishi"
+    ],
+    "a": 2,
+    "e": "Izomerlar — Formulasi bir xil, tuzilishi har xil moddalar."
+   },
+   {
+    "q": "Umumiy formulasi CₙH₂ₙ₋₂ bo‘lgan sinf?",
+    "o": [
+     "Alkinlar",
+     "Benzol gomologlari",
+     "Alkenlar",
+     "Alkanlar"
+    ],
+    "a": 0,
+    "e": "Alkinlar — CₙH₂ₙ₋₂."
+   },
+   {
+    "q": "Molyar massasi 44 g/mol bo‘lgan alkan formulasi?",
+    "o": [
+     "C₃H₆",
+     "C₄H₁₀",
+     "C₂H₆",
+     "C₃H₈"
+    ],
+    "a": 3,
+    "e": "14n + 2 = 44, n = 3."
+   },
+   {
+    "q": "10 l C₃H₆ to‘liq yonishi uchun necha litr O₂ kerak (bir xil sharoit)?",
+    "o": [
+     "22,5",
+     "45",
+     "90",
+     "55"
+    ],
+    "a": 1,
+    "e": "1 hajmga 4,5 hajm O₂ ketadi: 45 l."
+   },
+   {
+    "q": "Alkenlar umumiy formulasi?",
+    "o": [
+     "CₙH₂ₙ₋₆",
+     "CₙH₂ₙ₋₂",
+     "CₙH₂ₙ",
+     "CₙH₂ₙ₊₂"
+    ],
+    "a": 2,
+    "e": "Alkenlar — CₙH₂ₙ."
+   },
+   {
+    "q": "“Izoprenning sis-polimeri” — qaysi biriga mos?",
+    "o": [
+     "Tabiiy kauchuk",
+     "Izomerlar",
+     "Vyurs reaksiyasi",
+     "Vagner reaksiyasi"
+    ],
+    "a": 0,
+    "e": "Tabiiy kauchuk — Izoprenning sis-polimeri."
+   },
+   {
+    "q": "Molyar massasi 84 g/mol bo‘lgan alken formulasi?",
+    "o": [
+     "C₆H₁₄",
+     "C₇H₁₄",
+     "C₆H₁₂",
+     "C₅H₁₀"
+    ],
+    "a": 2,
+    "e": "14n = 84, n = 6."
+   }
+  ],
+  "20": [
+   {
+    "q": "“Reforming” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Atsetilenning faol ko‘mirda trimerlanib benzol berishi",
+     "Alkanlarni aromatik va tarmoqlangan uglevodorodga aylantirish",
+     "−OH, −NH₂, −CH₃, galogenlar",
+     "Benzinning detonatsiyaga chidamliligi"
+    ],
+    "a": 1,
+    "e": "Reforming — Alkanlarni aromatik va tarmoqlangan uglevodorodga aylantirish."
+   },
+   {
+    "q": "“−OH, −NH₂, −CH₃, galogenlar” — qaysi biriga mos?",
+    "o": [
+     "Orto/para yo‘naltiruvchilar",
+     "Stirol",
+     "Oktan soni",
+     "Zelinskiy reaksiyasi"
+    ],
+    "a": 0,
+    "e": "Orto/para yo‘naltiruvchilar — −OH, −NH₂, −CH₃, galogenlar."
+   },
+   {
+    "q": "“Zelinskiy reaksiyasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "−NO₂, −COOH, −CHO, −SO₃H",
+     "Neftni qaynash haroratiga qarab fraksiyalarga ajratish",
+     "Atsetilenning faol ko‘mirda trimerlanib benzol berishi",
+     "Benzinning detonatsiyaga chidamliligi"
+    ],
+    "a": 2,
+    "e": "Zelinskiy reaksiyasi — Atsetilenning faol ko‘mirda trimerlanib benzol berishi."
+   },
+   {
+    "q": "“Izopropilbenzol, fenol va aseton manbai” — qaysi biriga mos?",
+    "o": [
+     "Benzol",
+     "Kumol",
+     "Toluol",
+     "Stirol"
+    ],
+    "a": 1,
+    "e": "Kumol — Izopropilbenzol, fenol va aseton manbai."
+   },
+   {
+    "q": "“Meta yo‘naltiruvchilar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Benzinning detonatsiyaga chidamliligi",
+     "−NO₂, −COOH, −CHO, −SO₃H",
+     "Metilbenzol",
+     "Atsetilenning faol ko‘mirda trimerlanib benzol berishi"
+    ],
+    "a": 1,
+    "e": "Meta yo‘naltiruvchilar — −NO₂, −COOH, −CHO, −SO₃H."
+   },
+   {
+    "q": "“Atsetilenning faol ko‘mirda trimerlanib benzol berishi” — qaysi biriga mos?",
+    "o": [
+     "Stirol",
+     "Toluol",
+     "Reforming",
+     "Zelinskiy reaksiyasi"
+    ],
+    "a": 3,
+    "e": "Zelinskiy reaksiyasi — Atsetilenning faol ko‘mirda trimerlanib benzol berishi."
+   },
+   {
+    "q": "“Oktan soni” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Izopropilbenzol, fenol va aseton manbai",
+     "Atsetilenning faol ko‘mirda trimerlanib benzol berishi",
+     "Neftni qaynash haroratiga qarab fraksiyalarga ajratish",
+     "Benzinning detonatsiyaga chidamliligi"
+    ],
+    "a": 3,
+    "e": "Oktan soni — Benzinning detonatsiyaga chidamliligi."
+   },
+   {
+    "q": "“Alkanlarni aromatik va tarmoqlangan uglevodorodga aylantirish” — qaysi biriga mos?",
+    "o": [
+     "Benzol",
+     "Stirol",
+     "Zelinskiy reaksiyasi",
+     "Reforming"
+    ],
+    "a": 3,
+    "e": "Reforming — Alkanlarni aromatik va tarmoqlangan uglevodorodga aylantirish."
+   },
+   {
+    "q": "“Benzol” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "C₆H₆, oltita uglerodi sp² holatda",
+     "−NO₂, −COOH, −CHO, −SO₃H",
+     "Vinilbenzol, polimer monomeri",
+     "−OH, −NH₂, −CH₃, galogenlar"
+    ],
+    "a": 0,
+    "e": "Benzol — C₆H₆, oltita uglerodi sp² holatda."
+   },
+   {
+    "q": "“−NO₂, −COOH, −CHO, −SO₃H” — qaysi biriga mos?",
+    "o": [
+     "Toluol",
+     "Orto/para yo‘naltiruvchilar",
+     "Meta yo‘naltiruvchilar",
+     "Reforming"
+    ],
+    "a": 2,
+    "e": "Meta yo‘naltiruvchilar — −NO₂, −COOH, −CHO, −SO₃H."
+   },
+   {
+    "q": "“Stirol” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "C₆H₆, oltita uglerodi sp² holatda",
+     "Neftni qaynash haroratiga qarab fraksiyalarga ajratish",
+     "Vinilbenzol, polimer monomeri",
+     "Metilbenzol"
+    ],
+    "a": 2,
+    "e": "Stirol — Vinilbenzol, polimer monomeri."
+   },
+   {
+    "q": "“Vinilbenzol, polimer monomeri” — qaysi biriga mos?",
+    "o": [
+     "Meta yo‘naltiruvchilar",
+     "Rektifikatsiya",
+     "Orto/para yo‘naltiruvchilar",
+     "Stirol"
+    ],
+    "a": 3,
+    "e": "Stirol — Vinilbenzol, polimer monomeri."
+   },
+   {
+    "q": "“Orto/para yo‘naltiruvchilar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "−NO₂, −COOH, −CHO, −SO₃H",
+     "−OH, −NH₂, −CH₃, galogenlar",
+     "Neftni qaynash haroratiga qarab fraksiyalarga ajratish",
+     "Vinilbenzol, polimer monomeri"
+    ],
+    "a": 1,
+    "e": "Orto/para yo‘naltiruvchilar — −OH, −NH₂, −CH₃, galogenlar."
+   },
+   {
+    "q": "“Neftni qaynash haroratiga qarab fraksiyalarga ajratish” — qaysi biriga mos?",
+    "o": [
+     "Kumol",
+     "Orto/para yo‘naltiruvchilar",
+     "Stirol",
+     "Rektifikatsiya"
+    ],
+    "a": 3,
+    "e": "Rektifikatsiya — Neftni qaynash haroratiga qarab fraksiyalarga ajratish."
+   },
+   {
+    "q": "“Kumol” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Neftni qaynash haroratiga qarab fraksiyalarga ajratish",
+     "Vinilbenzol, polimer monomeri",
+     "Alkanlarni aromatik va tarmoqlangan uglevodorodga aylantirish",
+     "Izopropilbenzol, fenol va aseton manbai"
+    ],
+    "a": 3,
+    "e": "Kumol — Izopropilbenzol, fenol va aseton manbai."
+   }
+  ],
+  "21": [
+   {
+    "q": "Birlamchi spirt oksidlansa nimaga aylanadi?",
+    "o": [
+     "aldegid",
+     "alken",
+     "keton",
+     "karbon kislota"
+    ],
+    "a": 0,
+    "e": "Birlamchi spirt oksidlansa — aldegid."
+   },
+   {
+    "q": "“Antifriz tarkibidagi zaharli ikki atomli spirt” — qaysi biriga mos?",
+    "o": [
+     "Metanol",
+     "Etilenglikol",
+     "Formalin",
+     "Etilen hosil bo‘lishi"
+    ],
+    "a": 1,
+    "e": "Etilenglikol — Antifriz tarkibidagi zaharli ikki atomli spirt."
+   },
+   {
+    "q": "12 g to‘yingan bir atomli spirt ortiqcha Na bilan 2,24 l H₂ (n.sh.) berdi. Spirt formulasi?",
+    "o": [
+     "C₂H₅OH",
+     "C₄H₉OH",
+     "CH₃OH",
+     "C₃H₇OH"
+    ],
+    "a": 3,
+    "e": "n(spirt) = 2n(H₂) = 0,2. M = 60 = 14n + 18, n = 3."
+   },
+   {
+    "q": "Aldegid uchun sifat reaksiyasi?",
+    "o": [
+     "Kumush ko‘zgu",
+     "Yod va ishqor bilan sariq cho‘kma (yodoform)",
+     "Cu(OH)₂ bilan to‘q ko‘k eritma",
+     "FeCl₃ bilan binafsha rang"
+    ],
+    "a": 0,
+    "e": "Aldegid — Kumush ko‘zgu."
+   },
+   {
+    "q": "Kumush ko‘zgu qaysi modda belgisi?",
+    "o": [
+     "Glitserin",
+     "Aldegid",
+     "Fenol",
+     "Etanol"
+    ],
+    "a": 1,
+    "e": "Aldegid — Kumush ko‘zgu."
+   },
+   {
+    "q": "6,4 g to‘yingan bir atomli spirt ortiqcha Na bilan 2,24 l H₂ (n.sh.) berdi. Spirt formulasi?",
+    "o": [
+     "CH₃OH",
+     "C₂H₅OH",
+     "C₃H₇OH",
+     "C₄H₉OH"
+    ],
+    "a": 0,
+    "e": "n(spirt) = 2n(H₂) = 0,2. M = 32 = 14n + 18, n = 1."
+   },
+   {
+    "q": "“Metanol” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Kuchli zahar, ko‘rlikka olib keladi",
+     "Eng oddiy keton",
+     "Antifriz tarkibidagi zaharli ikki atomli spirt",
+     "Spirtning 140 °C da molekulalararo suv yo‘qotishi"
+    ],
+    "a": 0,
+    "e": "Metanol — Kuchli zahar, ko‘rlikka olib keladi."
+   },
+   {
+    "q": "“Etanolning 170 °C da ichki molekulyar suv yo‘qotishi” — qaysi biriga mos?",
+    "o": [
+     "Etilenglikol",
+     "Etilen hosil bo‘lishi",
+     "Efir hosil bo‘lishi",
+     "Aseton"
+    ],
+    "a": 1,
+    "e": "Etilen hosil bo‘lishi — Etanolning 170 °C da ichki molekulyar suv yo‘qotishi."
+   },
+   {
+    "q": "16 g to‘yingan bir atomli spirt ortiqcha Na bilan 5,6 l H₂ (n.sh.) berdi. Spirt formulasi?",
+    "o": [
+     "C₂H₅OH",
+     "C₃H₇OH",
+     "C₄H₉OH",
+     "CH₃OH"
+    ],
+    "a": 3,
+    "e": "n(spirt) = 2n(H₂) = 0,5. M = 32 = 14n + 18, n = 1."
+   },
+   {
+    "q": "Fenol uchun sifat reaksiyasi?",
+    "o": [
+     "Yod va ishqor bilan sariq cho‘kma (yodoform)",
+     "Cu(OH)₂ bilan to‘q ko‘k eritma",
+     "FeCl₃ bilan binafsha rang",
+     "Kumush ko‘zgu"
+    ],
+    "a": 2,
+    "e": "Fenol — FeCl₃ bilan binafsha rang."
+   },
+   {
+    "q": "“Eng oddiy keton” — qaysi biriga mos?",
+    "o": [
+     "Etilenglikol",
+     "Formalin",
+     "Efir hosil bo‘lishi",
+     "Aseton"
+    ],
+    "a": 3,
+    "e": "Aseton — Eng oddiy keton."
+   },
+   {
+    "q": "14,8 g to‘yingan bir atomli spirt ortiqcha Na bilan 2,24 l H₂ (n.sh.) berdi. Spirt formulasi?",
+    "o": [
+     "C₃H₇OH",
+     "C₅H₁₁OH",
+     "C₂H₅OH",
+     "C₄H₉OH"
+    ],
+    "a": 3,
+    "e": "n(spirt) = 2n(H₂) = 0,2. M = 74 = 14n + 18, n = 4."
+   },
+   {
+    "q": "“Aseton” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Etanolning 170 °C da ichki molekulyar suv yo‘qotishi",
+     "Eng oddiy keton",
+     "Spirtning 140 °C da molekulalararo suv yo‘qotishi",
+     "Kuchli zahar, ko‘rlikka olib keladi"
+    ],
+    "a": 1,
+    "e": "Aseton — Eng oddiy keton."
+   },
+   {
+    "q": "Cu(OH)₂ bilan to‘q ko‘k eritma qaysi modda belgisi?",
+    "o": [
+     "Aldegid",
+     "Glitserin",
+     "Fenol",
+     "Etanol"
+    ],
+    "a": 1,
+    "e": "Glitserin — Cu(OH)₂ bilan to‘q ko‘k eritma."
+   },
+   {
+    "q": "3,2 g to‘yingan bir atomli spirt ortiqcha Na bilan 1,12 l H₂ (n.sh.) berdi. Spirt formulasi?",
+    "o": [
+     "C₂H₅OH",
+     "C₃H₇OH",
+     "CH₃OH",
+     "C₄H₉OH"
+    ],
+    "a": 2,
+    "e": "n(spirt) = 2n(H₂) = 0,1. M = 32 = 14n + 18, n = 1."
+   }
+  ],
+  "22": [
+   {
+    "q": "“Yog‘lar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Glitserin va yuqori karbon kislotalar efirlari",
+     "Kislota va spirtdan murakkab efir hosil bo‘lishi",
+     "Suyuq yog‘ni vodorod bilan qattiq yog‘ga aylantirish",
+     "Yuqori karbon kislotalarning Na yoki K tuzlari"
+    ],
+    "a": 0,
+    "e": "Yog‘lar — Glitserin va yuqori karbon kislotalar efirlari."
+   },
+   {
+    "q": "HCOOH qaysi kislota?",
+    "o": [
+     "Chumoli kislota",
+     "Stearin kislota",
+     "Sirka kislota",
+     "Palmitin kislota"
+    ],
+    "a": 0,
+    "e": "Chumoli kislota — HCOOH."
+   },
+   {
+    "q": "120 g sirka kislota va ortiqcha etanoldan (unum 50%) necha gramm etilatsetat (M = 88) olinadi?",
+    "o": [
+     "176",
+     "88",
+     "60",
+     "96,8"
+    ],
+    "a": 1,
+    "e": "n = 2 mol. 88·2·0,5 = 88 g."
+   },
+   {
+    "q": "“Eterifikatsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Suyuq yog‘ni vodorod bilan qattiq yog‘ga aylantirish",
+     "Yog‘ning ishqoriy gidrolizi",
+     "Yuqori karbon kislotalarning Na yoki K tuzlari",
+     "Kislota va spirtdan murakkab efir hosil bo‘lishi"
+    ],
+    "a": 3,
+    "e": "Eterifikatsiya — Kislota va spirtdan murakkab efir hosil bo‘lishi."
+   },
+   {
+    "q": "“Kislota va spirtdan murakkab efir hosil bo‘lishi” — qaysi biriga mos?",
+    "o": [
+     "Eterifikatsiya",
+     "Sovun",
+     "Gidrogenlash",
+     "Sovunlanish"
+    ],
+    "a": 0,
+    "e": "Eterifikatsiya — Kislota va spirtdan murakkab efir hosil bo‘lishi."
+   },
+   {
+    "q": "12 g sirka kislota va ortiqcha etanoldan (unum 80%) necha gramm etilatsetat (M = 88) olinadi?",
+    "o": [
+     "17,6",
+     "9,6",
+     "14,08",
+     "22,88"
+    ],
+    "a": 2,
+    "e": "n = 0,2 mol. 88·0,2·0,8 = 14,08 g."
+   },
+   {
+    "q": "“Gidrogenlash” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Yuqori karbon kislotalarning Na yoki K tuzlari",
+     "Suyuq yog‘ni vodorod bilan qattiq yog‘ga aylantirish",
+     "Kislota va spirtdan murakkab efir hosil bo‘lishi",
+     "Glitserin va yuqori karbon kislotalar efirlari"
+    ],
+    "a": 1,
+    "e": "Gidrogenlash — Suyuq yog‘ni vodorod bilan qattiq yog‘ga aylantirish."
+   },
+   {
+    "q": "C₁₇H₃₃COOH qaysi kislota?",
+    "o": [
+     "Palmitin kislota",
+     "Chumoli kislota",
+     "Olein kislota",
+     "Oksalat kislota"
+    ],
+    "a": 2,
+    "e": "Olein kislota — C₁₇H₃₃COOH."
+   },
+   {
+    "q": "60 g sirka kislota va ortiqcha etanoldan (unum 60%) necha gramm etilatsetat (M = 88) olinadi?",
+    "o": [
+     "88",
+     "36",
+     "61,6",
+     "52,8"
+    ],
+    "a": 3,
+    "e": "n = 1 mol. 88·1·0,6 = 52,8 g."
+   },
+   {
+    "q": "Stearin kislota formulasi?",
+    "o": [
+     "C₁₅H₃₁COOH",
+     "HOOC–COOH",
+     "HCOOH",
+     "C₁₇H₃₅COOH"
+    ],
+    "a": 3,
+    "e": "Stearin kislota — C₁₇H₃₅COOH."
+   },
+   {
+    "q": "“Yog‘ning ishqoriy gidrolizi” — qaysi biriga mos?",
+    "o": [
+     "Sovunlanish",
+     "Yog‘lar",
+     "Gidrogenlash",
+     "Sovun"
+    ],
+    "a": 0,
+    "e": "Sovunlanish — Yog‘ning ishqoriy gidrolizi."
+   },
+   {
+    "q": "30 g sirka kislota va ortiqcha etanoldan (unum 75%) necha gramm etilatsetat (M = 88) olinadi?",
+    "o": [
+     "44",
+     "33",
+     "22,5",
+     "41,8"
+    ],
+    "a": 1,
+    "e": "n = 0,5 mol. 88·0,5·0,75 = 33 g."
+   },
+   {
+    "q": "Oksalat kislota formulasi?",
+    "o": [
+     "HCOOH",
+     "C₁₇H₃₃COOH",
+     "CH₃COOH",
+     "HOOC–COOH"
+    ],
+    "a": 3,
+    "e": "Oksalat kislota — HOOC–COOH."
+   },
+   {
+    "q": "“Glitserin va yuqori karbon kislotalar efirlari” — qaysi biriga mos?",
+    "o": [
+     "Yog‘lar",
+     "Eterifikatsiya",
+     "Sovun",
+     "Sovunlanish"
+    ],
+    "a": 0,
+    "e": "Yog‘lar — Glitserin va yuqori karbon kislotalar efirlari."
+   },
+   {
+    "q": "12 g sirka kislota va ortiqcha etanoldan (unum 50%) necha gramm etilatsetat (M = 88) olinadi?",
+    "o": [
+     "8,8",
+     "17,6",
+     "6",
+     "9,8"
+    ],
+    "a": 0,
+    "e": "n = 0,2 mol. 88·0,2·0,5 = 8,8 g."
+   }
+  ],
+  "23": [
+   {
+    "q": "Yog‘ gidrolizidan nima hosil bo‘ladi?",
+    "o": [
+     "glitserin va yog‘ kislotalar",
+     "ikki molekula glukoza",
+     "glukoza va fruktoza",
+     "glukoza va galaktoza"
+    ],
+    "a": 0,
+    "e": "Yog‘ — glitserin va yog‘ kislotalar."
+   },
+   {
+    "q": "“Peptid bog‘ga binafsha rang” — qaysi biriga mos?",
+    "o": [
+     "Peptid bog‘",
+     "Biuret reaksiyasi",
+     "Anilin",
+     "Zinin reaksiyasi"
+    ],
+    "a": 1,
+    "e": "Biuret reaksiyasi — Peptid bog‘ga binafsha rang."
+   },
+   {
+    "q": "6 ta alanindan (M = 89) hosil bo‘lgan chiziqli peptidning molyar massasi?",
+    "o": [
+     "534",
+     "426",
+     "444",
+     "480"
+    ],
+    "a": 2,
+    "e": "6·89 − 5·18 = 444."
+   },
+   {
+    "q": "“Zinin reaksiyasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Aromatik aminokislotaga HNO₃ bilan sariq rang",
+     "Aminokislotalar ketma-ketligi",
+     "Nitrobenzolni anilinga qaytarish",
+     "β-glukoza qoldiqlaridan, to‘g‘ri zanjirli tola"
+    ],
+    "a": 2,
+    "e": "Zinin reaksiyasi — Nitrobenzolni anilinga qaytarish."
+   },
+   {
+    "q": "“Bir aminokislota COOH va ikkinchisi NH₂ orasida” — qaysi biriga mos?",
+    "o": [
+     "Peptid bog‘",
+     "Anilin",
+     "Ksantoprotein reaksiyasi",
+     "Ikkilamchi tuzilish"
+    ],
+    "a": 0,
+    "e": "Peptid bog‘ — Bir aminokislota COOH va ikkinchisi NH₂ orasida."
+   },
+   {
+    "q": "5 ta alanindan (M = 89) hosil bo‘lgan chiziqli peptidning molyar massasi?",
+    "o": [
+     "373",
+     "445",
+     "355",
+     "409"
+    ],
+    "a": 0,
+    "e": "5·89 − 4·18 = 373."
+   },
+   {
+    "q": "“Sellyuloza” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "β-glukoza qoldiqlaridan, to‘g‘ri zanjirli tola",
+     "Ammiakdan kuchsizroq asos",
+     "Nitrobenzolni anilinga qaytarish",
+     "Peptid bog‘ga binafsha rang"
+    ],
+    "a": 0,
+    "e": "Sellyuloza — β-glukoza qoldiqlaridan, to‘g‘ri zanjirli tola."
+   },
+   {
+    "q": "“Aminokislotalar ketma-ketligi” — qaysi biriga mos?",
+    "o": [
+     "Anilin",
+     "Zinin reaksiyasi",
+     "Birlamchi tuzilish",
+     "Ksantoprotein reaksiyasi"
+    ],
+    "a": 2,
+    "e": "Birlamchi tuzilish — Aminokislotalar ketma-ketligi."
+   },
+   {
+    "q": "3 ta valindan (M = 117) hosil bo‘lgan chiziqli peptidning molyar massasi?",
+    "o": [
+     "351",
+     "297",
+     "316",
+     "315"
+    ],
+    "a": 3,
+    "e": "3·117 − 2·18 = 315."
+   },
+   {
+    "q": "Saxaroza gidrolizidan nima hosil bo‘ladi?",
+    "o": [
+     "ikki molekula glukoza",
+     "glitserin va yog‘ kislotalar",
+     "glukoza va fruktoza",
+     "aminokislotalar"
+    ],
+    "a": 2,
+    "e": "Saxaroza — glukoza va fruktoza."
+   },
+   {
+    "q": "Gidrolizda glukoza va galaktoza beradigan modda?",
+    "o": [
+     "Laktoza",
+     "Maltoza",
+     "Oqsil",
+     "Saxaroza"
+    ],
+    "a": 0,
+    "e": "Laktoza — glukoza va galaktoza."
+   },
+   {
+    "q": "4 ta glitsindan (M = 75) hosil bo‘lgan chiziqli peptidning molyar massasi?",
+    "o": [
+     "300",
+     "228",
+     "246",
+     "282"
+    ],
+    "a": 2,
+    "e": "4·75 − 3·18 = 246."
+   },
+   {
+    "q": "“Anilin” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir aminokislota COOH va ikkinchisi NH₂ orasida",
+     "Ammiakdan kuchsizroq asos",
+     "α-spiral va β-qatlam, vodorod bog‘lar",
+     "Nitrobenzolni anilinga qaytarish"
+    ],
+    "a": 1,
+    "e": "Anilin — Ammiakdan kuchsizroq asos."
+   },
+   {
+    "q": "Gidrolizda glukoza va fruktoza beradigan modda?",
+    "o": [
+     "Saxaroza",
+     "Oqsil",
+     "Laktoza",
+     "Maltoza"
+    ],
+    "a": 0,
+    "e": "Saxaroza — glukoza va fruktoza."
+   },
+   {
+    "q": "3 ta glitsindan (M = 75) hosil bo‘lgan chiziqli peptidning molyar massasi?",
+    "o": [
+     "189",
+     "225",
+     "171",
+     "190"
+    ],
+    "a": 0,
+    "e": "3·75 − 2·18 = 189."
+   }
+  ],
+  "24": [
+   {
+    "q": "Butadiyenli kauchuk monomeri?",
+    "o": [
+     "butadiyen-1,3",
+     "etilen",
+     "kaprolaktam",
+     "tetraftoretilen"
+    ],
+    "a": 0,
+    "e": "Butadiyenli kauchuk — butadiyen-1,3."
+   },
+   {
+    "q": "tereftal kislota va etilenglikol dan olinadigan polimer?",
+    "o": [
+     "Teflon",
+     "Polietilen",
+     "Lavsan",
+     "Butadiyenli kauchuk"
+    ],
+    "a": 2,
+    "e": "Lavsan — tereftal kislota va etilenglikol."
+   },
+   {
+    "q": "Polietilen molyar massasi 14 000. Polimerlanish darajasi (monomer M = 28)?",
+    "o": [
+     "1000",
+     "500",
+     "250",
+     "600"
+    ],
+    "a": 1,
+    "e": "14 000/28 = 500."
+   },
+   {
+    "q": "Polietilen monomeri?",
+    "o": [
+     "etilen",
+     "tereftal kislota va etilenglikol",
+     "tetraftoretilen",
+     "vinilxlorid"
+    ],
+    "a": 0,
+    "e": "Polietilen — etilen."
+   },
+   {
+    "q": "tetraftoretilen dan olinadigan polimer?",
+    "o": [
+     "Kapron",
+     "Teflon",
+     "Lavsan",
+     "Polietilen"
+    ],
+    "a": 1,
+    "e": "Teflon — tetraftoretilen."
+   },
+   {
+    "q": "Teflon molyar massasi 50 000. Polimerlanish darajasi (monomer M = 100)?",
+    "o": [
+     "1000",
+     "250",
+     "500",
+     "600"
+    ],
+    "a": 2,
+    "e": "50 000/100 = 500."
+   },
+   {
+    "q": "“Vulkanizatsiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qo‘shimcha mahsulotsiz birikish",
+     "Zanjirdagi takrorlanuvchi bo‘g‘inlar soni",
+     "Kauchukni oltingugurt bilan qizdirib rezina olish",
+     "Qizdirilganda qayta suyuqlanmaydi"
+    ],
+    "a": 2,
+    "e": "Vulkanizatsiya — Kauchukni oltingugurt bilan qizdirib rezina olish."
+   },
+   {
+    "q": "“Kauchukni oltingugurt bilan qizdirib rezina olish” — qaysi biriga mos?",
+    "o": [
+     "Polikondensatlanish",
+     "Termoreaktiv polimer",
+     "Vulkanizatsiya",
+     "Polimerlanish darajasi"
+    ],
+    "a": 2,
+    "e": "Vulkanizatsiya — Kauchukni oltingugurt bilan qizdirib rezina olish."
+   },
+   {
+    "q": "Polietilen molyar massasi 56 000. Polimerlanish darajasi (monomer M = 28)?",
+    "o": [
+     "2000",
+     "4000",
+     "1000",
+     "2100"
+    ],
+    "a": 0,
+    "e": "56 000/28 = 2000."
+   },
+   {
+    "q": "“Polikondensatlanish” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Qizdirilganda qayta suyuqlanmaydi",
+     "Kichik molekula ajralib boradigan birikish",
+     "Kauchukni oltingugurt bilan qizdirib rezina olish",
+     "Qo‘shimcha mahsulotsiz birikish"
+    ],
+    "a": 1,
+    "e": "Polikondensatlanish — Kichik molekula ajralib boradigan birikish."
+   },
+   {
+    "q": "“Kichik molekula ajralib boradigan birikish” — qaysi biriga mos?",
+    "o": [
+     "Polikondensatlanish",
+     "Polimerlanish",
+     "Termoreaktiv polimer",
+     "Polimerlanish darajasi"
+    ],
+    "a": 0,
+    "e": "Polikondensatlanish — Kichik molekula ajralib boradigan birikish."
+   },
+   {
+    "q": "Polistirol molyar massasi 104 000. Polimerlanish darajasi (monomer M = 104)?",
+    "o": [
+     "2000",
+     "500",
+     "1100",
+     "1000"
+    ],
+    "a": 3,
+    "e": "104 000/104 = 1000."
+   },
+   {
+    "q": "“Termoreaktiv polimer” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Kichik molekula ajralib boradigan birikish",
+     "Qizdirilganda qayta suyuqlanmaydi",
+     "Zanjirdagi takrorlanuvchi bo‘g‘inlar soni",
+     "Qo‘shimcha mahsulotsiz birikish"
+    ],
+    "a": 1,
+    "e": "Termoreaktiv polimer — Qizdirilganda qayta suyuqlanmaydi."
+   },
+   {
+    "q": "stirol dan olinadigan polimer?",
+    "o": [
+     "Polivinilxlorid",
+     "Polistirol",
+     "Teflon",
+     "Lavsan"
+    ],
+    "a": 1,
+    "e": "Polistirol — stirol."
+   },
+   {
+    "q": "Polietilen molyar massasi 42 000. Polimerlanish darajasi (monomer M = 28)?",
+    "o": [
+     "1500",
+     "3000",
+     "750",
+     "1600"
+    ],
+    "a": 0,
+    "e": "42 000/28 = 1500."
+   }
+  ],
+  "25": [
+   {
+    "q": "Cl⁻ ioniga reaktiv va belgi?",
+    "o": [
+     "kislota — ohakli suvni loyqalatuvchi gaz",
+     "K₃[Fe(CN)₆] — to‘q ko‘k cho‘kma",
+     "AgNO₃ — oq, NH₃ da eriydigan cho‘kma",
+     "KSCN — qizil rang"
+    ],
+    "a": 2,
+    "e": "Cl⁻ — AgNO₃ — oq, NH₃ da eriydigan cho‘kma."
+   },
+   {
+    "q": "distillash usuli nimaga mos?",
+    "o": [
+     "Osh tuzi eritmasidan tuz",
+     "Spirt va suv",
+     "Temir va oltingugurt kukuni",
+     "Yog‘ va suv"
+    ],
+    "a": 1,
+    "e": "Spirt va suv — distillash."
+   },
+   {
+    "q": "46,6 g BaSO₄ (M = 233) cho‘kmasi hosil bo‘ldi. Eritmada necha gramm Na₂SO₄ (M = 142) bo‘lgan?",
+    "o": [
+     "46,6",
+     "56,8",
+     "49,7",
+     "28,4"
+    ],
+    "a": 3,
+    "e": "n = 0,2 mol, 0,2·142 = 28,4 g."
+   },
+   {
+    "q": "Fe³⁺ ioniga reaktiv va belgi?",
+    "o": [
+     "BaCl₂ — kislotada erimaydigan oq cho‘kma",
+     "KSCN — qizil rang",
+     "kislota — ohakli suvni loyqalatuvchi gaz",
+     "AgNO₃ — oq, NH₃ da eriydigan cho‘kma"
+    ],
+    "a": 1,
+    "e": "Fe³⁺ — KSCN — qizil rang."
+   },
+   {
+    "q": "ishqor va qizdirish — o‘tkir hidli gaz — qaysi ionni ko‘rsatadi?",
+    "o": [
+     "CO₃²⁻",
+     "SO₄²⁻",
+     "NH₄⁺",
+     "Cl⁻"
+    ],
+    "a": 2,
+    "e": "NH₄⁺ — ishqor va qizdirish — o‘tkir hidli gaz."
+   },
+   {
+    "q": "50 g CaCO₃ (M = 100) cho‘kmasi hosil bo‘ldi. Eritmada necha gramm Na₂CO₃ (M = 106) bo‘lgan?",
+    "o": [
+     "53",
+     "50",
+     "106",
+     "68,9"
+    ],
+    "a": 0,
+    "e": "n = 0,5 mol, 0,5·106 = 53 g."
+   },
+   {
+    "q": "Temir va oltingugurt kukuni qanday usulda ajratiladi?",
+    "o": [
+     "bug‘latish",
+     "distillash",
+     "magnit",
+     "ajratgich voronka"
+    ],
+    "a": 2,
+    "e": "Temir va oltingugurt kukuni — magnit."
+   },
+   {
+    "q": "magnit usuli nimaga mos?",
+    "o": [
+     "Temir va oltingugurt kukuni",
+     "Osh tuzi eritmasidan tuz",
+     "Yog‘ va suv",
+     "Qum va suv"
+    ],
+    "a": 0,
+    "e": "Temir va oltingugurt kukuni — magnit."
+   },
+   {
+    "q": "14,35 g AgCl (M = 143,5) cho‘kmasi hosil bo‘ldi. Eritmada necha gramm NaCl (M = 58,5) bo‘lgan?",
+    "o": [
+     "5,85",
+     "14,35",
+     "11,7",
+     "14,62"
+    ],
+    "a": 0,
+    "e": "n = 0,1 mol, 0,1·58,5 = 5,85 g."
+   },
+   {
+    "q": "Pipetka nimaga ishlatiladi?",
+    "o": [
+     "aniq konsentratsiyali eritma tayyorlash",
+     "titrlashda aniq hajm quyish",
+     "taxminiy hajmni o‘lchash",
+     "aniq hajmni o‘lchab olish"
+    ],
+    "a": 3,
+    "e": "Pipetka — aniq hajmni o‘lchab olish."
+   },
+   {
+    "q": "filtrlash usuli nimaga mos?",
+    "o": [
+     "Osh tuzi eritmasidan tuz",
+     "Qum va suv",
+     "Temir va oltingugurt kukuni",
+     "Spirt va suv"
+    ],
+    "a": 1,
+    "e": "Qum va suv — filtrlash."
+   },
+   {
+    "q": "116,5 g BaSO₄ (M = 233) cho‘kmasi hosil bo‘ldi. Eritmada necha gramm Na₂SO₄ (M = 142) bo‘lgan?",
+    "o": [
+     "71",
+     "116,5",
+     "142",
+     "92,3"
+    ],
+    "a": 0,
+    "e": "n = 0,5 mol, 0,5·142 = 71 g."
+   },
+   {
+    "q": "Qum va suv qanday usulda ajratiladi?",
+    "o": [
+     "bug‘latish",
+     "magnit",
+     "filtrlash",
+     "ajratgich voronka"
+    ],
+    "a": 2,
+    "e": "Qum va suv — filtrlash."
+   },
+   {
+    "q": "K₃[Fe(CN)₆] — to‘q ko‘k cho‘kma — qaysi ionni ko‘rsatadi?",
+    "o": [
+     "I⁻",
+     "Fe²⁺",
+     "NH₄⁺",
+     "Fe³⁺"
+    ],
+    "a": 1,
+    "e": "Fe²⁺ — K₃[Fe(CN)₆] — to‘q ko‘k cho‘kma."
+   },
+   {
+    "q": "116,5 g BaSO₄ (M = 233) cho‘kmasi hosil bo‘ldi. Eritmada necha gramm H₂SO₄ (M = 98) bo‘lgan?",
+    "o": [
+     "116,5",
+     "98",
+     "63,7",
+     "49"
+    ],
+    "a": 3,
+    "e": "n = 0,5 mol, 0,5·98 = 49 g."
+   }
+  ],
+  "26": [
+   {
+    "q": "“Kirxgof tenglamasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ideal kristall entropiyasi 0 K da nolga teng",
+     "H = U + pV",
+     "Issiqlik effektining haroratga bog‘liqligi",
+     "Sistema mikroholatlari sonining o‘lchovi, S = k·lnW"
+    ],
+    "a": 2,
+    "e": "Kirxgof tenglamasi — Issiqlik effektining haroratga bog‘liqligi."
+   },
+   {
+    "q": "“Issiqlik effektining haroratga bog‘liqligi” — qaysi biriga mos?",
+    "o": [
+     "Vant-Goff tenglamasi",
+     "Ikkinchi qonun",
+     "Kirxgof tenglamasi",
+     "Birinchi qonun"
+    ],
+    "a": 2,
+    "e": "Kirxgof tenglamasi — Issiqlik effektining haroratga bog‘liqligi."
+   },
+   {
+    "q": "ΔH = 190 kJ, ΔS = 160 J/K. Reaksiya qaysi haroratdan (K) yuqorida o‘z-o‘zidan borishi mumkin?",
+    "o": [
+     "1,188",
+     "1187,5",
+     "842,1",
+     "593,8"
+    ],
+    "a": 1,
+    "e": "ΔG = 0: T = 190000/160 = 1187,5 K."
+   },
+   {
+    "q": "ΔH = −200 kJ, ΔS = 30 J/K, T = 1000 K. ΔG, kJ?",
+    "o": [
+     "−170",
+     "−30 200",
+     "230",
+     "−230"
+    ],
+    "a": 3,
+    "e": "−200 − 1000·0,03 = −230 kJ. Borishi mumkin."
+   },
+   {
+    "q": "“Vant-Goff tenglamasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Muvozanat konstantasining haroratga bog‘liqligi",
+     "G = H − TS",
+     "Issiqlik effektining haroratga bog‘liqligi",
+     "Yakkalangan sistemada entropiya kamaymaydi"
+    ],
+    "a": 0,
+    "e": "Vant-Goff tenglamasi — Muvozanat konstantasining haroratga bog‘liqligi."
+   },
+   {
+    "q": "“H = U + pV” — qaysi biriga mos?",
+    "o": [
+     "Gibbs energiyasi",
+     "Entalpiya",
+     "Muvozanat bilan bog‘lanish",
+     "Entropiya"
+    ],
+    "a": 1,
+    "e": "Entalpiya — H = U + pV."
+   },
+   {
+    "q": "ΔH = 50 kJ, ΔS = 250 J/K. Reaksiya qaysi haroratdan (K) yuqorida o‘z-o‘zidan borishi mumkin?",
+    "o": [
+     "0,2",
+     "5000",
+     "100",
+     "200"
+    ],
+    "a": 3,
+    "e": "ΔG = 0: T = 50000/250 = 200 K."
+   },
+   {
+    "q": "ΔH = −100 kJ, ΔS = 190 J/K, T = 1000 K. ΔG, kJ?",
+    "o": [
+     "90",
+     "−190 100",
+     "290",
+     "−290"
+    ],
+    "a": 3,
+    "e": "−100 − 1000·0,19 = −290 kJ. Borishi mumkin."
+   },
+   {
+    "q": "“Gibbs energiyasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Yakkalangan sistemada entropiya kamaymaydi",
+     "H = U + pV",
+     "ΔG° = −RT·lnK",
+     "G = H − TS"
+    ],
+    "a": 3,
+    "e": "Gibbs energiyasi — G = H − TS."
+   },
+   {
+    "q": "“G = H − TS” — qaysi biriga mos?",
+    "o": [
+     "Gibbs energiyasi",
+     "Muvozanat bilan bog‘lanish",
+     "Entropiya",
+     "Entalpiya"
+    ],
+    "a": 0,
+    "e": "Gibbs energiyasi — G = H − TS."
+   },
+   {
+    "q": "ΔH = 160 kJ, ΔS = 125 J/K. Reaksiya qaysi haroratdan (K) yuqorida o‘z-o‘zidan borishi mumkin?",
+    "o": [
+     "1280",
+     "1,28",
+     "781,2",
+     "640"
+    ],
+    "a": 0,
+    "e": "ΔG = 0: T = 160000/125 = 1280 K."
+   },
+   {
+    "q": "ΔH = −80 kJ, ΔS = 30 J/K, T = 300 K. ΔG, kJ?",
+    "o": [
+     "−71",
+     "−9080",
+     "−89",
+     "89"
+    ],
+    "a": 2,
+    "e": "−80 − 300·0,03 = −89 kJ. Borishi mumkin."
+   },
+   {
+    "q": "“Birinchi qonun” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Muvozanat konstantasining haroratga bog‘liqligi",
+     "ΔU = Q − A (A — sistema bajargan ish)",
+     "H = U + pV",
+     "Yakkalangan sistemada entropiya kamaymaydi"
+    ],
+    "a": 1,
+    "e": "Birinchi qonun — ΔU = Q − A (A — sistema bajargan ish)."
+   },
+   {
+    "q": "“ΔG° = −RT·lnK” — qaysi biriga mos?",
+    "o": [
+     "Muvozanat bilan bog‘lanish",
+     "Entropiya",
+     "Ikkinchi qonun",
+     "Kirxgof tenglamasi"
+    ],
+    "a": 0,
+    "e": "Muvozanat bilan bog‘lanish — ΔG° = −RT·lnK."
+   },
+   {
+    "q": "ΔH = 40 kJ, ΔS = 250 J/K. Reaksiya qaysi haroratdan (K) yuqorida o‘z-o‘zidan borishi mumkin?",
+    "o": [
+     "0,16",
+     "6250",
+     "80",
+     "160"
+    ],
+    "a": 3,
+    "e": "ΔG = 0: T = 40000/250 = 160 K."
+   }
+  ],
+  "27": [
+   {
+    "q": "“Osmos” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Erituvchi bug‘ bosimi uning mol ulushiga proporsional",
+     "Elektrolitda zarrachalar soni ortishini hisobga oladi, i",
+     "Erituvchining yarim o‘tkazgich pardadan quyuqroq eritmaga o‘tishi",
+     "Tarkibi o‘zgarmay qaynaydigan aralashma"
+    ],
+    "a": 2,
+    "e": "Osmos — Erituvchining yarim o‘tkazgich pardadan quyuqroq eritmaga o‘tishi."
+   },
+   {
+    "q": "“Erituvchi bug‘ bosimi uning mol ulushiga proporsional” — qaysi biriga mos?",
+    "o": [
+     "Raul qonuni",
+     "Ebullioskopiya",
+     "Krioskopiya",
+     "Genri qonuni"
+    ],
+    "a": 0,
+    "e": "Raul qonuni — Erituvchi bug‘ bosimi uning mol ulushiga proporsional."
+   },
+   {
+    "q": "1000 g suvda 0,2 mol glukoza eritildi. Muzlash harorati (Kf = 1,86), °C?",
+    "o": [
+     "0,372",
+     "−0,104",
+     "−0,744",
+     "−0,372"
+    ],
+    "a": 3,
+    "e": "m = 0,2 mol/kg, ΔT = 0,372. t = −0,372 °C."
+   },
+   {
+    "q": "0,05 M glukoza eritmasining 310 K dagi osmotik bosimi taxminan, kPa?",
+    "o": [
+     "129",
+     "258",
+     "16",
+     "387"
+    ],
+    "a": 0,
+    "e": "π = iCRT = 1·0,05·8,314·310 ≈ 129 kPa."
+   },
+   {
+    "q": "“Izotonik koeffitsient” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Erituvchi bug‘ bosimi uning mol ulushiga proporsional",
+     "Elektrolitda zarrachalar soni ortishini hisobga oladi, i",
+     "Muzlash harorati pasayishi: ΔT = Kf·m",
+     "Tarkibi o‘zgarmay qaynaydigan aralashma"
+    ],
+    "a": 1,
+    "e": "Izotonik koeffitsient — Elektrolitda zarrachalar soni ortishini hisobga oladi, i."
+   },
+   {
+    "q": "“Muzlash harorati pasayishi: ΔT = Kf·m” — qaysi biriga mos?",
+    "o": [
+     "Azeotrop",
+     "Osmos",
+     "Osmotik bosim",
+     "Krioskopiya"
+    ],
+    "a": 3,
+    "e": "Krioskopiya — Muzlash harorati pasayishi: ΔT = Kf·m."
+   },
+   {
+    "q": "200 g suvda 1 mol glukoza eritildi. Muzlash harorati (Kf = 1,86), °C?",
+    "o": [
+     "9,3",
+     "−9,3",
+     "−2,6",
+     "−18,6"
+    ],
+    "a": 1,
+    "e": "m = 5 mol/kg, ΔT = 9,3. t = −9,3 °C."
+   },
+   {
+    "q": "0,05 M NaCl (to‘liq dissotsilanadi) eritmasining 310 K dagi osmotik bosimi taxminan, kPa?",
+    "o": [
+     "129",
+     "31",
+     "258",
+     "774"
+    ],
+    "a": 2,
+    "e": "π = iCRT = 2·0,05·8,314·310 ≈ 258 kPa."
+   },
+   {
+    "q": "“Osmotik bosim” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "π = CRT",
+     "Erituvchining yarim o‘tkazgich pardadan quyuqroq eritmaga o‘tishi",
+     "Muzlash harorati pasayishi: ΔT = Kf·m",
+     "Erituvchi bug‘ bosimi uning mol ulushiga proporsional"
+    ],
+    "a": 0,
+    "e": "Osmotik bosim — π = CRT."
+   },
+   {
+    "q": "“Erituvchining yarim o‘tkazgich pardadan quyuqroq eritmaga o‘tishi” — qaysi biriga mos?",
+    "o": [
+     "Genri qonuni",
+     "Osmos",
+     "Ebullioskopiya",
+     "Osmotik bosim"
+    ],
+    "a": 1,
+    "e": "Osmos — Erituvchining yarim o‘tkazgich pardadan quyuqroq eritmaga o‘tishi."
+   },
+   {
+    "q": "500 g suvda 0,1 mol glukoza eritildi. Muzlash harorati (Kf = 1,86), °C?",
+    "o": [
+     "0,372",
+     "−0,104",
+     "−0,372",
+     "−0,744"
+    ],
+    "a": 2,
+    "e": "m = 0,2 mol/kg, ΔT = 0,372. t = −0,372 °C."
+   },
+   {
+    "q": "0,5 M NaCl (to‘liq dissotsilanadi) eritmasining 273 K dagi osmotik bosimi taxminan, kPa?",
+    "o": [
+     "2270",
+     "1135",
+     "273",
+     "6810"
+    ],
+    "a": 0,
+    "e": "π = iCRT = 2·0,5·8,314·273 ≈ 2270 kPa."
+   },
+   {
+    "q": "“Genri qonuni” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Erituvchining yarim o‘tkazgich pardadan quyuqroq eritmaga o‘tishi",
+     "Elektrolitda zarrachalar soni ortishini hisobga oladi, i",
+     "Erituvchi bug‘ bosimi uning mol ulushiga proporsional",
+     "Gaz eruvchanligi uning bosimiga proporsional"
+    ],
+    "a": 3,
+    "e": "Genri qonuni — Gaz eruvchanligi uning bosimiga proporsional."
+   },
+   {
+    "q": "“Tarkibi o‘zgarmay qaynaydigan aralashma” — qaysi biriga mos?",
+    "o": [
+     "Genri qonuni",
+     "Izotonik koeffitsient",
+     "Osmotik bosim",
+     "Azeotrop"
+    ],
+    "a": 3,
+    "e": "Azeotrop — Tarkibi o‘zgarmay qaynaydigan aralashma."
+   },
+   {
+    "q": "200 g suvda 0,1 mol glukoza eritildi. Muzlash harorati (Kf = 1,86), °C?",
+    "o": [
+     "0,93",
+     "−0,93",
+     "−0,26",
+     "−1,86"
+    ],
+    "a": 1,
+    "e": "m = 0,5 mol/kg, ΔT = 0,93. t = −0,93 °C."
+   }
+  ],
+  "28": [
+   {
+    "q": "“Bidentat ligand” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ikki donor atomi bilan bog‘lanadi: etilendiamin",
+     "kobalt ioni",
+     "Toq elektronlari ko‘p, Δ kichik",
+     "Elektronlari juftlashgan, Δ katta"
+    ],
+    "a": 0,
+    "e": "Bidentat ligand — Ikki donor atomi bilan bog‘lanadi: etilendiamin."
+   },
+   {
+    "q": "“d-orbitallarni ko‘p ajratadi: CN⁻, CO” — qaysi biriga mos?",
+    "o": [
+     "Xlorofill markazi",
+     "Kuchli maydon ligandi",
+     "Xelat",
+     "Barqarorlik konstantasi"
+    ],
+    "a": 1,
+    "e": "Kuchli maydon ligandi — d-orbitallarni ko‘p ajratadi: CN⁻, CO."
+   },
+   {
+    "q": "“Kuchsiz maydon ligandi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "d-orbitallarni ko‘p ajratadi: CN⁻, CO",
+     "d-orbitallarni kam ajratadi: I⁻, Cl⁻",
+     "Elektronlari juftlashgan, Δ katta",
+     "Kompleks hosil bo‘lish muvozanat konstantasi"
+    ],
+    "a": 1,
+    "e": "Kuchsiz maydon ligandi — d-orbitallarni kam ajratadi: I⁻, Cl⁻."
+   },
+   {
+    "q": "“Halqa hosil qilgan kompleks” — qaysi biriga mos?",
+    "o": [
+     "Gemoglobin markazi",
+     "B₁₂ vitamini markazi",
+     "Kuchli maydon ligandi",
+     "Xelat"
+    ],
+    "a": 3,
+    "e": "Xelat — Halqa hosil qilgan kompleks."
+   },
+   {
+    "q": "“Yuqori spinli kompleks” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Toq elektronlari ko‘p, Δ kichik",
+     "Kompleks hosil bo‘lish muvozanat konstantasi",
+     "d-orbitallarni kam ajratadi: I⁻, Cl⁻",
+     "Mg²⁺ ioni"
+    ],
+    "a": 0,
+    "e": "Yuqori spinli kompleks — Toq elektronlari ko‘p, Δ kichik."
+   },
+   {
+    "q": "“Kompleks hosil bo‘lish muvozanat konstantasi” — qaysi biriga mos?",
+    "o": [
+     "Past spinli kompleks",
+     "Kuchli maydon ligandi",
+     "Xelat",
+     "Barqarorlik konstantasi"
+    ],
+    "a": 3,
+    "e": "Barqarorlik konstantasi — Kompleks hosil bo‘lish muvozanat konstantasi."
+   },
+   {
+    "q": "“Xelat” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Halqa hosil qilgan kompleks",
+     "Fe²⁺ ioni",
+     "d-orbitallarni ko‘p ajratadi: CN⁻, CO",
+     "Kompleks hosil bo‘lish muvozanat konstantasi"
+    ],
+    "a": 0,
+    "e": "Xelat — Halqa hosil qilgan kompleks."
+   },
+   {
+    "q": "“Toq elektronlari ko‘p, Δ kichik” — qaysi biriga mos?",
+    "o": [
+     "B₁₂ vitamini markazi",
+     "Past spinli kompleks",
+     "Yuqori spinli kompleks",
+     "Kuchsiz maydon ligandi"
+    ],
+    "a": 2,
+    "e": "Yuqori spinli kompleks — Toq elektronlari ko‘p, Δ kichik."
+   },
+   {
+    "q": "“Gemoglobin markazi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Mg²⁺ ioni",
+     "Markaziy ionga bog‘langan donor atomlar soni",
+     "Elektronlari juftlashgan, Δ katta",
+     "Fe²⁺ ioni"
+    ],
+    "a": 3,
+    "e": "Gemoglobin markazi — Fe²⁺ ioni."
+   },
+   {
+    "q": "“d-orbitallarni kam ajratadi: I⁻, Cl⁻” — qaysi biriga mos?",
+    "o": [
+     "Kuchsiz maydon ligandi",
+     "Xelat",
+     "Bidentat ligand",
+     "Gemoglobin markazi"
+    ],
+    "a": 0,
+    "e": "Kuchsiz maydon ligandi — d-orbitallarni kam ajratadi: I⁻, Cl⁻."
+   },
+   {
+    "q": "“Barqarorlik konstantasi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Kompleks hosil bo‘lish muvozanat konstantasi",
+     "Halqa hosil qilgan kompleks",
+     "Toq elektronlari ko‘p, Δ kichik",
+     "kobalt ioni"
+    ],
+    "a": 0,
+    "e": "Barqarorlik konstantasi — Kompleks hosil bo‘lish muvozanat konstantasi."
+   },
+   {
+    "q": "“Mg²⁺ ioni” — qaysi biriga mos?",
+    "o": [
+     "Koordinatsion son",
+     "Xlorofill markazi",
+     "Barqarorlik konstantasi",
+     "Gemoglobin markazi"
+    ],
+    "a": 1,
+    "e": "Xlorofill markazi — Mg²⁺ ioni."
+   },
+   {
+    "q": "“Xlorofill markazi” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "kobalt ioni",
+     "Halqa hosil qilgan kompleks",
+     "Fe²⁺ ioni",
+     "Mg²⁺ ioni"
+    ],
+    "a": 3,
+    "e": "Xlorofill markazi — Mg²⁺ ioni."
+   },
+   {
+    "q": "“Markaziy ionga bog‘langan donor atomlar soni” — qaysi biriga mos?",
+    "o": [
+     "Barqarorlik konstantasi",
+     "Past spinli kompleks",
+     "Kuchli maydon ligandi",
+     "Koordinatsion son"
+    ],
+    "a": 3,
+    "e": "Koordinatsion son — Markaziy ionga bog‘langan donor atomlar soni."
+   },
+   {
+    "q": "“Past spinli kompleks” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Elektronlari juftlashgan, Δ katta",
+     "Ikki donor atomi bilan bog‘lanadi: etilendiamin",
+     "kobalt ioni",
+     "Kompleks hosil bo‘lish muvozanat konstantasi"
+    ],
+    "a": 0,
+    "e": "Past spinli kompleks — Elektronlari juftlashgan, Δ katta."
+   }
+  ],
+  "29": [
+   {
+    "q": "“UB va ko‘rinadigan spektroskopiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Elektron o‘tishlar, konsentratsiyani o‘lchash",
+     "Ionlarni m/z nisbati bo‘yicha aniqlash",
+     "Bog‘ tebranishlari orqali funksional guruhni aniqlash",
+     "A = ε·l·c"
+    ],
+    "a": 0,
+    "e": "UB va ko‘rinadigan spektroskopiya — Elektron o‘tishlar, konsentratsiyani o‘lchash."
+   },
+   {
+    "q": "“Ionlarni m/z nisbati bo‘yicha aniqlash” — qaysi biriga mos?",
+    "o": [
+     "UB va ko‘rinadigan spektroskopiya",
+     "Mass-spektrometriya",
+     "Xromatografiya",
+     "Rentgen tuzilish tahlili"
+    ],
+    "a": 1,
+    "e": "Mass-spektrometriya — Ionlarni m/z nisbati bo‘yicha aniqlash."
+   },
+   {
+    "q": "ε = 500 l/(mol·sm), l = 1 sm, c = 0,001 mol/l. Optik zichlik A?",
+    "o": [
+     "1",
+     "0,8",
+     "0,5",
+     "1,5"
+    ],
+    "a": 2,
+    "e": "A = εlc = 0,5."
+   },
+   {
+    "q": "10 ml HCl ni titrlashga 20 ml 0,05 M NaOH ketdi. HCl konsentratsiyasi, M?",
+    "o": [
+     "0,2",
+     "0,1",
+     "0,025",
+     "0,05"
+    ],
+    "a": 1,
+    "e": "n(NaOH) = 1 mmol, kislota 1 mmol. C = 0,1 M."
+   },
+   {
+    "q": "“YaMR-spektroskopiya” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Aniq konsentratsiyali eritma bilan miqdorni topish",
+     "Reagentlar ekvivalent miqdorda bo‘lgan payt",
+     "Magnit maydonda yadrolar orqali tuzilishni aniqlash",
+     "Elektron o‘tishlar, konsentratsiyani o‘lchash"
+    ],
+    "a": 2,
+    "e": "YaMR-spektroskopiya — Magnit maydonda yadrolar orqali tuzilishni aniqlash."
+   },
+   {
+    "q": "“Moddalarni ikki faza orasida turlicha taqsimlanishiga qarab ajratish” — qaysi biriga mos?",
+    "o": [
+     "Rentgen tuzilish tahlili",
+     "Xromatografiya",
+     "Mass-spektrometriya",
+     "IQ-spektroskopiya"
+    ],
+    "a": 1,
+    "e": "Xromatografiya — Moddalarni ikki faza orasida turlicha taqsimlanishiga qarab ajratish."
+   },
+   {
+    "q": "ε = 1000 l/(mol·sm), l = 1 sm, c = 0,001 mol/l. Optik zichlik A?",
+    "o": [
+     "2",
+     "1,3",
+     "3",
+     "1"
+    ],
+    "a": 3,
+    "e": "A = εlc = 1."
+   },
+   {
+    "q": "10 ml HCl ni titrlashga 40 ml 0,2 M NaOH ketdi. HCl konsentratsiyasi, M?",
+    "o": [
+     "0,8",
+     "1,6",
+     "0,05",
+     "0,4"
+    ],
+    "a": 0,
+    "e": "n(NaOH) = 8 mmol, kislota 8 mmol. C = 0,8 M."
+   },
+   {
+    "q": "“Ekvivalent nuqta” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Aniq konsentratsiyali eritma bilan miqdorni topish",
+     "A = ε·l·c",
+     "Reagentlar ekvivalent miqdorda bo‘lgan payt",
+     "Magnit maydonda yadrolar orqali tuzilishni aniqlash"
+    ],
+    "a": 2,
+    "e": "Ekvivalent nuqta — Reagentlar ekvivalent miqdorda bo‘lgan payt."
+   },
+   {
+    "q": "“A = ε·l·c” — qaysi biriga mos?",
+    "o": [
+     "IQ-spektroskopiya",
+     "Buger–Lambert–Ber qonuni",
+     "YaMR-spektroskopiya",
+     "UB va ko‘rinadigan spektroskopiya"
+    ],
+    "a": 1,
+    "e": "Buger–Lambert–Ber qonuni — A = ε·l·c."
+   },
+   {
+    "q": "ε = 1000 l/(mol·sm), l = 1 sm, c = 0,0005 mol/l. Optik zichlik A?",
+    "o": [
+     "1",
+     "2",
+     "0,8",
+     "0,5"
+    ],
+    "a": 3,
+    "e": "A = εlc = 0,5."
+   },
+   {
+    "q": "25 ml H₂SO₄ ni titrlashga 25 ml 0,05 M NaOH ketdi. H₂SO₄ konsentratsiyasi, M?",
+    "o": [
+     "0,05",
+     "0,125",
+     "0,0125",
+     "0,025"
+    ],
+    "a": 3,
+    "e": "n(NaOH) = 1,25 mmol, kislota 0,625 mmol. C = 0,025 M."
+   },
+   {
+    "q": "“Rentgen tuzilish tahlili” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Magnit maydonda yadrolar orqali tuzilishni aniqlash",
+     "Kristalldagi atomlar joylashuvini aniqlash",
+     "A = ε·l·c",
+     "Moddalarni ikki faza orasida turlicha taqsimlanishiga qarab ajratish"
+    ],
+    "a": 1,
+    "e": "Rentgen tuzilish tahlili — Kristalldagi atomlar joylashuvini aniqlash."
+   },
+   {
+    "q": "“Elektron o‘tishlar, konsentratsiyani o‘lchash” — qaysi biriga mos?",
+    "o": [
+     "Xromatografiya",
+     "Buger–Lambert–Ber qonuni",
+     "UB va ko‘rinadigan spektroskopiya",
+     "Rentgen tuzilish tahlili"
+    ],
+    "a": 2,
+    "e": "UB va ko‘rinadigan spektroskopiya — Elektron o‘tishlar, konsentratsiyani o‘lchash."
+   },
+   {
+    "q": "ε = 200 l/(mol·sm), l = 1 sm, c = 0,0005 mol/l. Optik zichlik A?",
+    "o": [
+     "0,2",
+     "0,1",
+     "0,4",
+     "1,1"
+    ],
+    "a": 1,
+    "e": "A = εlc = 0,1."
+   }
+  ],
+  "30": [
+   {
+    "q": "“E1 va E2” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir bosqichli, orqadan hujumli o‘rin olish",
+     "Ajralish (eliminatsiya) reaksiyalari",
+     "Bir-birining ustma-ust tushmaydigan ko‘zgu aksi",
+     "Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash"
+    ],
+    "a": 1,
+    "e": "E1 va E2 — Ajralish (eliminatsiya) reaksiyalari."
+   },
+   {
+    "q": "“To‘rt xil o‘rinbosarli uglerod” — qaysi biriga mos?",
+    "o": [
+     "Nukleofil",
+     "SN2",
+     "Rezonans",
+     "Xiral markaz"
+    ],
+    "a": 3,
+    "e": "Xiral markaz — To‘rt xil o‘rinbosarli uglerod."
+   },
+   {
+    "q": "“Diastereomerlar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash",
+     "Ko‘zgu aksi bo‘lmagan stereoizomerlar",
+     "Enantiomerlarning teng aralashmasi, optik faol emas",
+     "Ajralish (eliminatsiya) reaksiyalari"
+    ],
+    "a": 1,
+    "e": "Diastereomerlar — Ko‘zgu aksi bo‘lmagan stereoizomerlar."
+   },
+   {
+    "q": "“Ko‘zgu aksi bo‘lmagan stereoizomerlar” — qaysi biriga mos?",
+    "o": [
+     "Diastereomerlar",
+     "Enantiomerlar",
+     "Rezonans",
+     "Nukleofil"
+    ],
+    "a": 0,
+    "e": "Diastereomerlar — Ko‘zgu aksi bo‘lmagan stereoizomerlar."
+   },
+   {
+    "q": "“Xiral markaz” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Ikki bosqichli, karbokation orqali o‘rin olish",
+     "Ko‘zgu aksi bo‘lmagan stereoizomerlar",
+     "To‘rt xil o‘rinbosarli uglerod",
+     "Enantiomerlarning teng aralashmasi, optik faol emas"
+    ],
+    "a": 2,
+    "e": "Xiral markaz — To‘rt xil o‘rinbosarli uglerod."
+   },
+   {
+    "q": "“Elektron juft beruvchi zarracha” — qaysi biriga mos?",
+    "o": [
+     "Nukleofil",
+     "SN1",
+     "E1 va E2",
+     "Xiral markaz"
+    ],
+    "a": 0,
+    "e": "Nukleofil — Elektron juft beruvchi zarracha."
+   },
+   {
+    "q": "“SN2” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir bosqichli, orqadan hujumli o‘rin olish",
+     "Elektron juft qabul qiluvchi zarracha",
+     "Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash",
+     "To‘rt xil o‘rinbosarli uglerod"
+    ],
+    "a": 0,
+    "e": "SN2 — Bir bosqichli, orqadan hujumli o‘rin olish."
+   },
+   {
+    "q": "“Bir-birining ustma-ust tushmaydigan ko‘zgu aksi” — qaysi biriga mos?",
+    "o": [
+     "Xiral markaz",
+     "Enantiomerlar",
+     "E1 va E2",
+     "Ratsemat"
+    ],
+    "a": 1,
+    "e": "Enantiomerlar — Bir-birining ustma-ust tushmaydigan ko‘zgu aksi."
+   },
+   {
+    "q": "“Enantiomerlar” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Enantiomerlarning teng aralashmasi, optik faol emas",
+     "Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash",
+     "To‘rt xil o‘rinbosarli uglerod",
+     "Bir-birining ustma-ust tushmaydigan ko‘zgu aksi"
+    ],
+    "a": 3,
+    "e": "Enantiomerlar — Bir-birining ustma-ust tushmaydigan ko‘zgu aksi."
+   },
+   {
+    "q": "“Bir bosqichli, orqadan hujumli o‘rin olish” — qaysi biriga mos?",
+    "o": [
+     "SN2",
+     "Xiral markaz",
+     "Diastereomerlar",
+     "SN1"
+    ],
+    "a": 0,
+    "e": "SN2 — Bir bosqichli, orqadan hujumli o‘rin olish."
+   },
+   {
+    "q": "“Ratsemat” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash",
+     "Elektron juft beruvchi zarracha",
+     "Enantiomerlarning teng aralashmasi, optik faol emas",
+     "Ikki bosqichli, karbokation orqali o‘rin olish"
+    ],
+    "a": 2,
+    "e": "Ratsemat — Enantiomerlarning teng aralashmasi, optik faol emas."
+   },
+   {
+    "q": "“Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash” — qaysi biriga mos?",
+    "o": [
+     "SN2",
+     "Rezonans",
+     "Enantiomerlar",
+     "Nukleofil"
+    ],
+    "a": 1,
+    "e": "Rezonans — Bitta tuzilishni bir nechta chegaraviy formula bilan ifodalash."
+   },
+   {
+    "q": "“Nukleofil” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Bir-birining ustma-ust tushmaydigan ko‘zgu aksi",
+     "Ajralish (eliminatsiya) reaksiyalari",
+     "Elektron juft beruvchi zarracha",
+     "To‘rt xil o‘rinbosarli uglerod"
+    ],
+    "a": 2,
+    "e": "Nukleofil — Elektron juft beruvchi zarracha."
+   },
+   {
+    "q": "“Ajralish (eliminatsiya) reaksiyalari” — qaysi biriga mos?",
+    "o": [
+     "Elektrofil",
+     "SN2",
+     "E1 va E2",
+     "Enantiomerlar"
+    ],
+    "a": 2,
+    "e": "E1 va E2 — Ajralish (eliminatsiya) reaksiyalari."
+   },
+   {
+    "q": "“Elektrofil” haqida qaysi biri to‘g‘ri?",
+    "o": [
+     "Elektron juft beruvchi zarracha",
+     "Elektron juft qabul qiluvchi zarracha",
+     "Enantiomerlarning teng aralashmasi, optik faol emas",
+     "Bir bosqichli, orqadan hujumli o‘rin olish"
+    ],
+    "a": 1,
+    "e": "Elektrofil — Elektron juft qabul qiluvchi zarracha."
+   }
+  ]
+ }
+}
