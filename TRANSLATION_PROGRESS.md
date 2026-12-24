@@ -33,7 +33,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | geometriya-10 | 0/5 mavzu, test 0, karta 0, imtihon 0/2 | 0/5 mavzu, test 0, karta 0, imtihon 0/2 |
 | geometriya-11 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
 | geometriya-7 | tayyor | tayyor |
-| geometriya-8 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 | 0/7 mavzu, test 0, karta 0, imtihon 0/2 |
+| geometriya-8 | tayyor | tayyor |
 | geometriya-9 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 | 0/6 mavzu, test 0, karta 0, imtihon 0/2 |
 | jahon-10 | tayyor | tayyor |
 | jahon-11 | tayyor | tayyor |

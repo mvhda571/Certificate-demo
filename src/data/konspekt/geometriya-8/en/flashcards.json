@@ -1,0 +1,75 @@
+{
+ "1": [
+  ["Sum of the interior angles","180°(n − 2)."],
+  ["Sum of the exterior angles","360°."],
+  ["Parallelogram","Opposite sides and angles are equal, the diagonals bisect each other."],
+  ["Rectangle","In addition: the diagonals are equal."],
+  ["Rhombus","The diagonals are perpendicular and bisect the angles."],
+  ["Square","All the properties together."],
+  ["Pentagon","540°."],
+  ["Mistake","Not every parallelogram has equal diagonals."]
+ ],
+ "2": [
+  ["Midline of a triangle","Parallel to the third side and half of it."],
+  ["Midline of a trapezium","(a + b)/2, parallel to the bases."],
+  ["Isosceles trapezium","The base angles and the diagonals are equal."],
+  ["Thales' theorem","Equal segments on one side mean equal segments on the other."],
+  ["Bases 6 and 14","The midline is 10."],
+  ["Triangle of midlines","Its perimeter is half the original perimeter."],
+  ["Dividing a segment equally","Using Thales' theorem."],
+  ["Mistake","Writing the midline as a + b."]
+ ],
+ "3": [
+  ["Axial symmetry","A mirror: the axis is the perpendicular bisector of the segment."],
+  ["Central symmetry","The point O is the midpoint of the segment AA₁."],
+  ["Square","4 axes of symmetry."],
+  ["Rectangle and rhombus","2 axes each."],
+  ["Equilateral triangle","3 axes."],
+  ["Circle","Infinitely many axes."],
+  ["Parallelogram","It has central symmetry and usually no axis."],
+  ["The point (3, 5)","About the x-axis: (3, −5), y: (−3, 5), about the origin: (−3, −5)."],
+  ["Mistake","A diagonal of a rectangle is not an axis of symmetry."]
+ ],
+ "4": [
+  ["Rectangle","S = ab."],
+  ["Square","S = a²."],
+  ["Parallelogram","S = a · h."],
+  ["Triangle","S = a · h/2."],
+  ["Right-angled triangle","S = ab/2 (legs)."],
+  ["Rhombus","S = d₁ · d₂/2."],
+  ["Trapezium","S = (a + b)/2 · h."],
+  ["Mistake","In a parallelogram we take the height, not the slanted side."]
+ ],
+ "5": [
+  ["Pythagoras' theorem","c² = a² + b²."],
+  ["Converse","If a² + b² = c², the triangle is right-angled."],
+  ["Leg","√(c² − a²)."],
+  ["Equilateral triangle","h = a√3/2, S = a²√3/4."],
+  ["Heron's formula","S = √(p(p − a)(p − b)(p − c))."],
+  ["Pythagorean triples","3-4-5, 5-12-13, 8-15-17, 7-24-25."],
+  ["13, 14, 15","S = 84."],
+  ["Mistake","Adding when finding a leg as well."]
+ ],
+ "6": [
+  ["Central angle","Equal to the arc it stands on."],
+  ["Inscribed angle","Half the arc."],
+  ["Standing on a diameter","90°."],
+  ["Chord and diameter","A perpendicular diameter bisects the chord."],
+  ["Tangent","Perpendicular to the radius."],
+  ["Two tangents","The segments from one point are equal."],
+  ["Inscribed circle","Its centre is the intersection of the bisectors; r = S/p."],
+  ["Circumscribed circle","Its centre is the intersection of the perpendicular bisectors."],
+  ["Mistake","Taking the inscribed angle as equal to the central angle."]
+ ],
+ "7": [
+  ["Vector","A segment that has a direction."],
+  ["Coordinates","AB = (x₂ − x₁, y₂ − y₁)."],
+  ["Length","|a| = √(a₁² + a₂²)."],
+  ["Operations","They are done by coordinates."],
+  ["Triangle rule","AB + BC = AC."],
+  ["Scalar product","a₁b₁ + a₂b₂ = |a||b|cos φ."],
+  ["Perpendicularity","The scalar product is 0."],
+  ["Collinear vectors","Their coordinates are proportional."],
+  ["Mistake","Always end minus start."]
+ ]
+}
