@@ -87,3 +87,6 @@
 .bl .stage{height:62vh;min-height:360px}
 }
 @media(prefers-reduced-motion:reduce){.bl *{transition:none!important}}
+.bl .real{margin:0;padding:0 0 0 18px;font-size:14px;line-height:1.5;color:var(--ink)}
+.bl .real li{margin:0 0 7px}
+.bl .real li::marker{color:var(--em)}
