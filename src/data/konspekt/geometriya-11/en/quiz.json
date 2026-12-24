@@ -1,0 +1,86 @@
+{"topics": {
+ "1": [
+  {"q":"Which coordinate of a point in the Oxy plane is zero?","o":["y","All of them","z","x"],"a":2,"e":"Oxy: z = 0."},
+  {"q":"What is the distance from the point (1; 2; 2) to the origin?","o":["3","5","9","4"],"a":0,"e":"√(1 + 4 + 4)."},
+  {"q":"What is the distance between the points A(1; 1; 2) and B(2; 5; 10)?","o":["18","11","13","9"],"a":3,"e":"√(1 + 16 + 64)."},
+  {"q":"What are the coordinates of the midpoint of the segment A(2; −4; 6) and B(6; 4; 4)?","o":["(8; 0; 10)","(4; 0; 5)","(4; −4; 5)","(4; 8; −2)"],"a":1,"e":"The arithmetic mean of the coordinates."},
+  {"q":"What is the radius of the sphere (x − 1)² + (y − 2)² + (z + 3)² = 16?","o":["16","4","6","8"],"a":1,"e":"R² = 16."},
+  {"q":"What is the distance from the point M(3; 4; 5) to the Oxy plane?","o":["7","4","3","5"],"a":3,"e":"|z|."},
+  {"q":"What is the distance from the point (2; 3; 6) to the origin?","o":["7","49","8","11"],"a":0,"e":"√(4 + 9 + 36)."},
+  {"q":"What is the distance between the points A(2; 1; 2) and B(4; 7; 11)?","o":["17","13","11","22"],"a":2,"e":"√(4 + 36 + 81)."},
+  {"q":"What are the coordinates of the midpoint of the segment A(3; −4; 8) and B(7; 4; 6)?","o":["(5; −4; 7)","(10; 0; 14)","(5; 0; 7)","(4; 8; −2)"],"a":2,"e":"The arithmetic mean of the coordinates."},
+  {"q":"What is the radius of the sphere (x − 2)² + (y − 2)² + (z + 4)² = 25?","o":["5","8","10","25"],"a":0,"e":"R² = 25."}
+ ],
+ "2": [
+  {"q":"What is the result of a scalar product?","o":["Vector","A point","A plane","A number"],"a":3,"e":"The sum of the products of the coordinates is a number."},
+  {"q":"What is the length of the vector a(1; −2; 2)?","o":["5","3","9","1"],"a":1,"e":"√(1 + 4 + 4)."},
+  {"q":"What is the scalar product of the vectors a(1; 2; −1) and b(3; −1; 2)?","o":["3","−1","−5","1"],"a":1,"e":"a₁b₁ + a₂b₂ + a₃b₃."},
+  {"q":"a(2; 1; −3), b(−1; 4; 2). What are the coordinates of the vector 2a + b?","o":["(0; 9; 1)","(2; 10; −2)","(5; −2; −8)","(3; 6; −4)"],"a":3,"e":"By coordinates."},
+  {"q":"If the vectors a(2; 2; m) and b(2; −2; 1) are perpendicular, what is m?","o":["0","4","−2","2"],"a":0,"e":"4 − 4 + m = 0."},
+  {"q":"A(1; 0; 2), B(3; −3; 6). What are the coordinates of the vector AB?","o":["(4; −3; 8)","(−3; 2; 4)","(2; −3; 4)","(−2; 3; −4)"],"a":2,"e":"End minus start."},
+  {"q":"What is the length of the vector a(2; −3; 6)?","o":["5","49","7","11"],"a":2,"e":"√(4 + 9 + 36)."},
+  {"q":"What is the scalar product of the vectors a(2; 2; −1) and b(3; −1; 3)?","o":["1","−3","6","3"],"a":0,"e":"a₁b₁ + a₂b₂ + a₃b₃."},
+  {"q":"a(2; 2; −3), b(−1; 4; 3). What are the coordinates of the vector 3a + b?","o":["(3; 18; 0)","(7; 2; −12)","(−1; 14; 6)","(5; 10; −6)"],"a":3,"e":"By coordinates."},
+  {"q":"If the vectors a(3; 2; m) and b(2; −3; 1) are perpendicular, what is m?","o":["3","0","−3","6"],"a":1,"e":"6 − 6 + m = 0."}
+ ],
+ "3": [
+  {"q":"If the edge of a cube is made 2 times as long, how many times as large is its volume?","o":["6 times","8 times","4 times","2 times"],"a":1,"e":"2³ = 8."},
+  {"q":"What is the volume of a cube with edge 2?","o":["4","6","24","8"],"a":3,"e":"2³."},
+  {"q":"What is the total surface area of a cube with edge 2?","o":["24","8","16","25"],"a":0,"e":"6 · 4."},
+  {"q":"The dimensions of a rectangular parallelepiped are 1, 2, 2. What is its diagonal?","o":["2","4","3","5"],"a":2,"e":"√(1 + 4 + 4)."},
+  {"q":"The base side of a regular quadrangular prism is 3, its height is 5. What is its lateral surface area?","o":["30","78","60","45"],"a":2,"e":"4 · 3 · 5."},
+  {"q":"The base of a right prism is a right-angled triangle with legs 3 and 4, its height is 4. What is its volume?","o":["24","48","14","6"],"a":0,"e":"6 · 4."},
+  {"q":"What is the volume of a cube with edge 3?","o":["28","9","54","27"],"a":3,"e":"3³."},
+  {"q":"What is the total surface area of a cube with edge 3?","o":["36","54","55","27"],"a":1,"e":"6 · 9."},
+  {"q":"The dimensions of a rectangular parallelepiped are 2, 3, 6. What is its diagonal?","o":["11","7","8","36"],"a":1,"e":"√(4 + 9 + 36)."},
+  {"q":"The base side of a regular quadrangular prism is 4, its height is 6. What is its lateral surface area?","o":["128","48","97","96"],"a":3,"e":"4 · 4 · 6."}
+ ],
+ "4": [
+  {"q":"What figure is the axial section of an equilateral cylinder?","o":["Square","Circle","Trapezium","Rhombus"],"a":0,"e":"H = 2R."},
+  {"q":"The radius of a cylinder is 2, its height is 3. What is its volume?","o":["13π","6π","12π","24π"],"a":2,"e":"π · 4 · 3."},
+  {"q":"The radius of a cylinder is 2, its height is 4. What is its lateral surface area?","o":["24π","8π","16π","17π"],"a":2,"e":"2π · 2 · 4."},
+  {"q":"The radius of a cylinder is 1, its height is 3. What is its total surface area?","o":["8π","3π","4π","6π"],"a":0,"e":"2π · 1 · 4."},
+  {"q":"The radius of a cylinder is 2, its height is 5. What is the area of its axial section?","o":["10","40","9","20"],"a":3,"e":"4 · 5."},
+  {"q":"The radius of an equilateral cylinder is 2. What is its volume?","o":["9π","16π","32π","8π"],"a":1,"e":"H = 4, V = π · 4 · 4."},
+  {"q":"The radius of a cylinder is 3, its height is 4. What is its volume?","o":["12π","36π","72π","24π"],"a":1,"e":"π · 9 · 4."},
+  {"q":"The radius of a cylinder is 3, its height is 5. What is its lateral surface area?","o":["45π","15π","48π","30π"],"a":3,"e":"2π · 3 · 5."},
+  {"q":"The radius of a cylinder is 2, its height is 4. What is its total surface area?","o":["24π","12π","17π","16π"],"a":0,"e":"2π · 2 · 6."},
+  {"q":"The radius of a cylinder is 3, its height is 6. What is the area of its axial section?","o":["72","12","36","18"],"a":2,"e":"6 · 6."}
+ ],
+ "5": [
+  {"q":"What part of the volume of a prism with the same base and height is the volume of a pyramid?","o":["1/2 of it","They are equal","1/3 of it","2/3 of it"],"a":2,"e":"V = Sh/3."},
+  {"q":"The base side of a regular quadrangular pyramid is 3, its height is 4. What is its volume?","o":["12","4","18","36"],"a":0,"e":"9 · 4/3."},
+  {"q":"The base side of a regular quadrangular pyramid is 4, its apothem is 5. What is its lateral surface area?","o":["20","56","80","40"],"a":3,"e":"½ · 16 · 5."},
+  {"q":"The height of a regular quadrangular pyramid is 3, its base side is 8. What is its apothem?","o":["7","5","10","6"],"a":1,"e":"√(9 + 16)."},
+  {"q":"The areas of the bases of a truncated pyramid are 4 and 16, its height is 3. What is its volume?","o":["24","28","30","20"],"a":1,"e":"3/3 · (4 + 16 + 8)."},
+  {"q":"The base area of a pyramid is 6, its height is 4. What is its volume?","o":["12","10","24","8"],"a":3,"e":"6 · 4/3."},
+  {"q":"The base side of a regular quadrangular pyramid is 4, its height is 6. What is its volume?","o":["32","96","48","8"],"a":0,"e":"16 · 6/3."},
+  {"q":"The base side of a regular quadrangular pyramid is 6, its apothem is 6. What is its lateral surface area?","o":["108","36","72","144"],"a":2,"e":"½ · 24 · 6."},
+  {"q":"The height of a regular quadrangular pyramid is 5, its base side is 24. What is its apothem?","o":["26","14","13","17"],"a":2,"e":"√(25 + 144)."},
+  {"q":"The areas of the bases of a truncated pyramid are 9 and 36, its height is 6. What is its volume?","o":["126","90","135","108"],"a":0,"e":"6/3 · (9 + 36 + 18)."}
+ ],
+ "6": [
+  {"q":"Which is the formula for the lateral surface area of a cone?","o":["πRH","2πRl","πR²","πRl"],"a":3,"e":"l is the slant height."},
+  {"q":"The radius of a cone is 3, its height is 4. What is its slant height?","o":["6","5","4","7"],"a":1,"e":"√(9 + 16)."},
+  {"q":"The radius of a cone is 5, its height is 12. What is its volume?","o":["300π","100π","20π","200π"],"a":1,"e":"π · 25 · 12/3."},
+  {"q":"The radius of a cone is 6, its slant height is 10. What is its lateral surface area?","o":["120π","96π","48π","60π"],"a":3,"e":"π · 6 · 10."},
+  {"q":"The radius of a cone is 8, its slant height is 17. What is its total surface area?","o":["200π","64π","184π","136π"],"a":0,"e":"π · 8 · (8 + 17)."},
+  {"q":"The radius of a cone is 9, its height is 12. What is the area of its axial section?","o":["216","54","108","81"],"a":2,"e":"½ · 18 · 12."},
+  {"q":"The radius of a cone is 5, its height is 12. What is its slant height?","o":["12","14","13","17"],"a":2,"e":"√(25 + 144)."},
+  {"q":"The radius of a cone is 6, its height is 8. What is its volume?","o":["96π","16π","192π","288π"],"a":0,"e":"π · 36 · 8/3."},
+  {"q":"The radius of a cone is 8, its slant height is 17. What is its lateral surface area?","o":["120π","200π","272π","136π"],"a":3,"e":"π · 8 · 17."},
+  {"q":"The radius of a cone is 9, its slant height is 15. What is its total surface area?","o":["189π","216π","81π","135π"],"a":1,"e":"π · 9 · (9 + 15)."}
+ ],
+ "7": [
+  {"q":"If the radius of a ball is made 2 times as long, how many times as large is its volume?","o":["4 times","8 times","6 times","2 times"],"a":1,"e":"V ~ R³."},
+  {"q":"What is the surface area of a sphere of radius 2?","o":["4π","8π","9π","16π"],"a":3,"e":"4π · 4."},
+  {"q":"What is the volume of a ball of radius 3?","o":["36π","18π","27π","37π"],"a":0,"e":"4π · 27/3."},
+  {"q":"The radius of a ball is 5. What is the radius of the section at a distance of 3 from the centre?","o":["5","3","4","2"],"a":2,"e":"√(25 − 9)."},
+  {"q":"The radius of a ball is 13. What is the area of the section at a distance of 5 from the centre?","o":["169π","64π","144π","24π"],"a":2,"e":"π · 144."},
+  {"q":"The area of a great circle of a ball is 4π. What is the surface area of the sphere?","o":["16π","32π","4π","8π"],"a":0,"e":"Area of the sphere = 4 · area of a great circle."},
+  {"q":"What is the surface area of a sphere of radius 3?","o":["18π","12π","9π","36π"],"a":3,"e":"4π · 9."},
+  {"q":"What is the volume of a ball of radius 6?","o":["144π","288π","216π","145π"],"a":1,"e":"4π · 216/3."},
+  {"q":"The radius of a ball is 13. What is the radius of the section at a distance of 5 from the centre?","o":["5","12","13","8"],"a":1,"e":"√(169 − 25)."},
+  {"q":"The radius of a ball is 10. What is the area of the section at a distance of 6 from the centre?","o":["16π","17π","100π","64π"],"a":3,"e":"π · 64."}
+ ]
+}}

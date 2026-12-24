@@ -1,0 +1,75 @@
+{
+ "1": [
+  ["Electrified body","A body that attracts other bodies after being rubbed. In electrification electrons pass from one body to another, and the total charge is conserved."],
+  ["Electric charge q","The degree of electrification; its unit is the coulomb (C). Atom = positive nucleus (protons, neutrons) + electrons."],
+  ["Elementary charge","The smallest charge, equal to the charge of the electron: e = 1.6·10⁻¹⁹ C. Any charge is a multiple of e."],
+  ["Coulomb's law","The force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance: F = k·|q₁||q₂| / r², k = 9·10⁹ N·m²/C²."],
+  ["Electric field","Matter around a charge; the field of charges at rest is an electrostatic field. Field strength E = F / q (N/C); the lines of force leave a positive charge and enter a negative one."],
+  ["Capacitor","A device for storing charge: two plates separated by a dielectric. Capacitance C = q / U, its unit is the farad (F; in practice μF, nF, pF)."],
+  ["Electricity in nature","Lightning — a spark discharge between clouds or between a cloud and the Earth. Protection — a lightning rod."],
+  ["Electroscope","An instrument that shows that there is charge."],
+  ["Electrometer","An instrument that shows the size of a charge."],
+  ["Capacitance","C = q / U, its unit is the farad"],
+  ["Interaction of charges","Like charges repel, unlike charges attract."],
+  ["Lightning rod","A means of protection from lightning."]
+ ],
+ "2": [
+  ["Electric current","The ordered movement of charged particles (\"current\" — flow). Its direction is taken as the direction in which positive charges move. A current of constant size is direct current."],
+  ["Conditions for current","Free charges and an electric field (a current source). Sources: galvanic cell (Volta), accumulator, thermocouple, photocell, generator."],
+  ["Current strength","The charge that passes through the cross-section of a conductor per unit of time: I = q / t, its unit is the ampere (A). An ammeter is connected in series in the circuit."],
+  ["Voltage","A quantity equal to the work done when a charge of 1 C passes: U = A / q, its unit is the volt (V). A voltmeter is connected in parallel with the consumer."],
+  ["Electrical resistance","The property of a conductor to resist the passage of current; its unit is the ohm (Ω). R = ρl / S; ρ — resistivity (Ω·mm²/m)."],
+  ["Ohm's law (for a section of a circuit)","Current is directly proportional to voltage and inversely proportional to resistance: I = U / R. Hence R = U / I — a way to find resistance with an ammeter and a voltmeter."],
+  ["Resistor","An element with a definite resistance; a rheostat has variable resistance and regulates the current; a potentiometer is a voltage divider."],
+  ["Series connection","I = I₁ = I₂; U = U₁ + U₂; R = R₁ + R₂. If one consumer is disconnected, the whole circuit stops."],
+  ["Parallel connection","U = U₁ = U₂; I = I₁ + I₂; 1/R = 1/R₁ + 1/R₂ (for two equal R, Rumumiy = R/2, where Rumumiy is the total resistance). Each consumer works independently."],
+  ["Rheostat","A device with variable resistance that regulates the current."]
+ ],
+ "3": [
+  ["Work of current","A = UIt = I²Rt = U²t / R; its unit is J or W·s (1 J = 1 A·1 V·1 s). In practice kW·h (1 kW·h = 3.6·10⁶ J), measured with an electricity meter."],
+  ["Power of current","P = A / t = UI; its unit is the watt (W, named after J. Watt). The power of a light bulb is found from the product of the ammeter and voltmeter readings."],
+  ["Joule–Lenz law","The heat released in a conductor Q = I²Rt."],
+  ["Electric heating appliances","Iron, kettle, cooker — the heating element is made of an alloy with high resistivity (nichrome). The filament of an incandescent lamp is tungsten."],
+  ["Short circuit","A sharp drop in resistance and an excessive rise in current; fire hazard. Protection — a fuse (melting, automatic)."],
+  ["Electrical safety","An electric shock is the passage of a dangerous current through the body. Do not work with a damaged wire or wet hands, earth the appliance, disconnect it from the mains before repair."],
+  ["Nichrome","An alloy with high resistivity from which heaters are made."],
+  ["Filament of an incandescent lamp","It is made of tungsten."],
+  ["How appliances are connected in a home","In parallel, 220 V."],
+  ["Fuse","Breaks the circuit in a short circuit and protects it."]
+ ],
+ "4": [
+  ["Electrolysis","The release of a substance on the electrodes when current passes through an electrolyte."],
+  ["Faraday's first law","The mass of the substance released is proportional to the charge passed: m = kq = kIt; k — electrochemical equivalent (mg/C)."],
+  ["Faraday's second law","k = M / (F·Z); F = e·NA ≈ 96 500 C/mol — Faraday constant, Z — valency, M — molar mass."],
+  ["Current in gases","A gas discharge; the carriers are electrons and ions. Recombination — an ion and an electron joining to form a neutral atom; the maximum current is the saturation current."],
+  ["Types of self-sustained discharge","Spark (lightning), corona (around pointed wires), arc (welding, searchlight), glow (advertising lamps, at low pressure)."],
+  ["Electrolytes","Substances that break up into ions and conduct current."],
+  ["Recombination","An ion and an electron joining to form a neutral atom."],
+  ["Electroplating","Coating a surface with nickel, chromium or gold."],
+  ["Electroforming","Making a metal copy from a matrix."]
+ ],
+ "5": [
+  ["Permanent magnet","A body that keeps its magnetisation for a long time (natural and artificial). Two poles: north (N) and south (S); like poles repel."],
+  ["Magnetic field","Matter around a magnet and a current; the lines of force are directed from N to S and are closed."],
+  ["Oersted's experiment","There is a magnetic field around a current-carrying conductor; its direction is found by the corkscrew (right-hand screw) rule."],
+  ["Electromagnet","A coil of insulated wire wound on an iron core. Its pulling force is proportional to the current and the number of turns per unit of length; when the current is cut off, the magnetisation disappears."],
+  ["Electromagnetic relay","A device that switches a high-current circuit on and off by means of a low-current circuit (automation, alarm systems)."],
+  ["Direct-current electric motor","A current-carrying frame rotates in a magnetic field; the commutator keeps reversing the direction of the current. It turns electrical energy into mechanical energy."],
+  ["Corkscrew rule","Finds the direction of the magnetic field of a current."],
+  ["Left-hand rule","Finds the direction of the force acting on a current-carrying conductor."],
+  ["Magnetic poles","North (N) and south (S)."],
+  ["Compass","An instrument based on the Earth's magnetic field."]
+ ],
+ "6": [
+  ["Electromagnetic induction (Faraday, 1831)","The appearance of a current in a closed conductor when the lines of force of a changing magnetic field cross it. The field that produces this current is an induced electric field."],
+  ["Alternating current","A current whose size and direction change periodically; in the Uzbekistan grid the frequency is 50 Hz."],
+  ["Induction current generator","Turns mechanical energy into electrical energy: a coil rotating in a magnetic field (rotor and stator)."],
+  ["Power stations","Thermal (fuel), hydroelectric (water flow), nuclear, solar and wind stations."],
+  ["Transformer","Changes the voltage of alternating current: a steel core + two windings. k = U₁/U₂ = N₁/N₂ = I₂/I₁. k > 1 — step-down, k < 1 — step-up."],
+  ["Power transmission networks","For long-distance transmission the voltage is raised, the current falls and heat losses in the wires (I²R) fall; before the consumer the voltage is lowered."],
+  ["Modern means of communication","Telephone, radio, television, mobile phones, the Internet (computers that receive information are clients). Nanotechnology is work with structures at the level of atoms."],
+  ["Step-down transformer","Transformation ratio k > 1."],
+  ["Step-up transformer","Transformation ratio k < 1."],
+  ["Current frequency in the Uzbekistan grid","50 Hz."]
+ ]
+}

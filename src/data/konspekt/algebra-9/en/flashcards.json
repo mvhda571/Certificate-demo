@@ -1,0 +1,96 @@
+{
+ "1": [
+  ["Parabola","The graph of y = ax² + bx + c."],
+  ["a > 0","Branches upwards, there is a smallest value."],
+  ["a < 0","Branches downwards, there is a greatest value."],
+  ["Vertex","x₀ = −b/(2a), y₀ = y(x₀)."],
+  ["Axis of symmetry","x = x₀."],
+  ["Zeros","The roots of ax² + bx + c = 0."],
+  ["With the y-axis","It crosses at the point (0, c)."],
+  ["y = x² − 4x + 3","Vertex (2, −1), zeros 1 and 3."],
+  ["Mistake","x₀ = minus b/(2a)."]
+ ],
+ "2": [
+  ["Interval method","The roots divide the axis into parts; in each part the sign does not change."],
+  ["Steps","Moving to one side → zeros → signs → answer."],
+  ["a > 0, D > 0","Negative between the roots, positive outside."],
+  ["Zero of the denominator","Always an open point."],
+  ["x² − 5x + 6 < 0","(2, 3)."],
+  ["(x − 1)/(x + 4) ≥ 0","(−∞, −4) ∪ [1, +∞)."],
+  ["x² + 1 > 0","All real numbers."],
+  ["Mistake","Concluding x > 3 from x² > 9; the correct answer is x < −3 or x > 3."]
+ ],
+ "3": [
+  ["Domain","Denominator ≠ 0, under an even root ≥ 0."],
+  ["Increasing","As x increases, y increases."],
+  ["Decreasing","As x increases, y decreases."],
+  ["Even function","f(−x) = f(x), y is the axis of symmetry."],
+  ["Odd function","f(−x) = −f(x), symmetric about the origin."],
+  ["Examples","x², |x| — even; x³, 1/x — odd."],
+  ["x² + x","Neither even nor odd."],
+  ["Mistake","Not every function is even or odd."]
+ ],
+ "4": [
+  ["Substitution","If one equation is linear."],
+  ["Vieta's method","x + y = s, xy = p → t² − st + p = 0."],
+  ["Difference of squares","x² − y² = (x − y)(x + y)."],
+  ["Inequality","a² + b² ≥ 2ab."],
+  ["Means","(a + b)/2 ≥ √(ab)."],
+  ["x + y = 7, xy = 10","(2, 5), (5, 2)."],
+  ["x² − y² = 24, x − y = 4","(5, 1)."],
+  ["Mistake","Writing only one pair."]
+ ],
+ "5": [
+  ["180°","π radians."],
+  ["Degrees → radians","· π/180."],
+  ["Unit circle","P(cos α; sin α)."],
+  ["tan and cot","tan α = sin α/cos α, cot α = cos α/sin α."],
+  ["Signs","sin: I, II; cos: I, IV; tan: I, III — the quadrants where the function is positive."],
+  ["Basic identity","sin²α + cos²α = 1."],
+  ["Table","sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1."],
+  ["150°","5π/6."],
+  ["Mistake","Taking the positive root without considering the quadrant."]
+ ],
+ "6": [
+  ["sin(α ± β)","sin α cos β ± cos α sin β."],
+  ["cos(α ± β)","cos α cos β ∓ sin α sin β."],
+  ["sin 2α","2 sin α cos α."],
+  ["cos 2α","cos²α − sin²α = 1 − 2sin²α."],
+  ["Even and odd","sin(−α) = −sin α, cos(−α) = cos α."],
+  ["Reduction","At 90° and 270° the name changes, at 180° and 360° it does not."],
+  ["cos 120°","−cos 60° = −1/2."],
+  ["sin 15° cos 15°","1/4."],
+  ["Mistake","sin(α + β) ≠ sin α + sin β."]
+ ],
+ "7": [
+  ["Arithmetic progression","d is added to each previous term."],
+  ["nth term","aₙ = a₁ + (n − 1)d."],
+  ["Common difference","d = aₙ₊₁ − aₙ."],
+  ["Sum","Sₙ = (a₁ + aₙ)/2 · n."],
+  ["Middle term","aₙ = (aₙ₋₁ + aₙ₊₁)/2."],
+  ["1 + 2 + … + 100","5050."],
+  ["a₃ = 10, a₇ = 26","d = 4, a₁ = 2."],
+  ["Mistake","Not aₙ = a₁ + nd but (n − 1)d."]
+ ],
+ "8": [
+  ["Geometric progression","Each term is q times the previous one."],
+  ["nth term","bₙ = b₁ · qⁿ⁻¹."],
+  ["Sum","Sₙ = b₁(qⁿ − 1)/(q − 1)."],
+  ["Middle term","bₙ² = bₙ₋₁ · bₙ₊₁."],
+  ["Infinitely decreasing","|q| < 1: S = b₁/(1 − q)."],
+  ["3, 6, 12, …","The 6th term is 96."],
+  ["8 + 4 + 2 + …","16."],
+  ["0,(3)","1/3."],
+  ["Mistake","Using the infinite sum formula when |q| ≥ 1."]
+ ],
+ "9": [
+  ["Probability","Favourable outcomes ÷ all equally likely outcomes."],
+  ["Certain event","P = 1."],
+  ["Impossible event","P = 0."],
+  ["Opposite event","P(Ā) = 1 − P(A)."],
+  ["Relative frequency","Number of times it happened ÷ number of trials."],
+  ["Even number on a die","3/6 = 1/2."],
+  ["Two coins","HH, HT, TH, TT — 4 outcomes."],
+  ["Mistake","Counting 3 outcomes for two coins."]
+ ]
+}

@@ -1,0 +1,44 @@
+{"topics": {
+ "1": [
+  {"q":"What is the elementary charge?","o":["9·10⁹ C","6.02·10²³ C","1 C","1.6·10⁻¹⁹ C"],"a":3,"e":"Any charge is a multiple of it."},
+  {"q":"If the distance between charges increases 3 times, how does the Coulomb force change?","o":["It decreases 9 times","It decreases 3 times","It increases 9 times","It does not change"],"a":0,"e":"The force is inversely proportional to the square of the distance."},
+  {"q":"Which instrument shows the size of a charge?","o":["Ammeter","Electrometer","Barometer","Rheostat"],"a":1,"e":"An electroscope only shows that there is charge."},
+  {"q":"Which is the formula for capacitance?","o":["C = U / q","C = q · U","C = q / U","C = F / q"],"a":2,"e":"Its unit is the farad (F)."},
+  {"q":"How are the field strength lines directed?","o":["From the negative charge to the positive","Along a closed circle","Randomly","From the positive charge to the negative"],"a":3,"e":"They leave the positive charge and enter the negative one."}
+ ],
+ "2": [
+  {"q":"Which is Ohm's law (for a section of a circuit)?","o":["I = U / R","I = U · R","I = R / U","I = q · t"],"a":0,"e":"Current is directly proportional to voltage and inversely proportional to resistance."},
+  {"q":"If R₁ = 4 Ω and R₂ = 6 Ω are connected in series, what is the total resistance?","o":["2.4 Ω","10 Ω","24 Ω","2 Ω"],"a":1,"e":"R = R₁ + R₂ = 10 Ω."},
+  {"q":"If two 6 Ω resistances are connected in parallel, what is the total resistance?","o":["12 Ω","6 Ω","3 Ω","36 Ω"],"a":2,"e":"For equal resistances R/2 = 3 Ω."},
+  {"q":"How is a voltmeter connected in a circuit?","o":["In series with the consumer","Only in series with the switch","It is not connected in the circuit","In parallel with the consumer"],"a":3,"e":"An ammeter is connected in series."},
+  {"q":"What produces the current in metals?","o":["Free electrons","Positive ions","Negative ions","Neutrons"],"a":0,"e":"Ions vibrate at the nodes of the crystal lattice."}
+ ],
+ "3": [
+  {"q":"Which is the Joule–Lenz law?","o":["Q = IRt","Q = I²Rt","Q = cmΔt","Q = U/R"],"a":1,"e":"The amount of heat released in a conductor."},
+  {"q":"What is the power of an appliance carrying a current of 2 A at a voltage of 220 V?","o":["110 W","222 W","440 W","880 W"],"a":2,"e":"P = UI = 220 · 2 = 440 W."},
+  {"q":"How many joules is 1 kW·h?","o":["3.6·10³ J","1000 J","36 J","3.6·10⁶ J"],"a":3,"e":"1000 W · 3600 s."},
+  {"q":"How are electrical appliances connected in a home?","o":["In parallel","In series","Only in series in pairs","In series without a fuse"],"a":0,"e":"In a parallel connection each works independently."},
+  {"q":"What is the filament of an incandescent lamp made of?","o":["Copper","Tungsten","Aluminium","Rubber"],"a":1,"e":"Nichrome is used in heaters."}
+ ],
+ "4": [
+  {"q":"What is electrolysis?","o":["The ionisation of a gas","The melting of a metal","The release of a substance on the electrodes when current passes through an electrolyte","The escape of an electron into a vacuum"],"a":2,"e":"It is described by Faraday's laws."},
+  {"q":"Which is Faraday's first law?","o":["m = k / It","m = UIt","m = ρV","m = kIt"],"a":3,"e":"m = kq and q = It."},
+  {"q":"To which electrode do positive ions move?","o":["To the cathode","To the anode","To both","They do not move"],"a":0,"e":"The cathode is negatively charged."},
+  {"q":"Which type of self-sustained discharge is lightning?","o":["Arc","Spark","Corona","Glow"],"a":1,"e":"The arc discharge is used in welding."},
+  {"q":"What is coating a surface with nickel or chromium called?","o":["Electroforming","Refining","Electroplating","Recombination"],"a":2,"e":"In electroforming a metal copy is made."}
+ ],
+ "5": [
+  {"q":"How are the lines of force of a magnetic field directed (outside the magnet)?","o":["From S to N","Only upwards","They have no direction","From N to S"],"a":3,"e":"The lines of force are closed."},
+  {"q":"Who showed that there is a magnetic field around a current-carrying conductor?","o":["Oersted","Faraday","Coulomb","Hooke"],"a":0,"e":"Its direction is found by the corkscrew rule."},
+  {"q":"By which rule is the direction of the force acting on a current-carrying conductor in a magnetic field found?","o":["The corkscrew rule","The left-hand rule","The rule of moments","The parallelogram rule"],"a":1,"e":"The corkscrew rule finds the direction of the field."},
+  {"q":"How can the pulling force of an electromagnet be increased?","o":["By cutting off the current","By reducing the number of turns","By increasing the current","By removing the iron core"],"a":2,"e":"The force is proportional to the current and the number of turns."},
+  {"q":"What does the commutator do in a direct-current motor?","o":["It raises the voltage","It stores charge","It cools the magnet","It keeps reversing the direction of the current"],"a":3,"e":"This makes the frame rotate continuously."}
+ ],
+ "6": [
+  {"q":"Who discovered electromagnetic induction?","o":["Faraday","Newton","Ohm","Volta"],"a":0,"e":"In 1831."},
+  {"q":"What is the frequency of alternating current in the Uzbekistan grid?","o":["60 Hz","50 Hz","220 Hz","100 Hz"],"a":1,"e":"The voltage is 220 V."},
+  {"q":"If in a transformer N₁ = 1000 and N₂ = 100, what is k?","o":["0.1","100","10","900"],"a":2,"e":"k = N₁/N₂ = 10, step-down."},
+  {"q":"Why is the voltage raised when electrical energy is transmitted over long distances?","o":["To increase the current","To change the frequency","To heat the wires","To reduce heat losses in the wires"],"a":3,"e":"The current falls, and I²R falls too."},
+  {"q":"What energy conversion does a generator perform?","o":["Mechanical energy into electrical energy","Electrical energy into mechanical energy","Heat into light","Light into sound"],"a":0,"e":"In a motor it is the reverse."}
+ ]
+}}

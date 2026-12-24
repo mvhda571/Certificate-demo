@@ -1,0 +1,58 @@
+{"topics": {
+ "1": [
+  {"q":"What does a physical quantity consist of?","o":["A numerical value and a unit","Only a numerical value","Only a unit","A formula and a graph"],"a":0,"e":"For example, 45 minutes."},
+  {"q":"What is the base unit of length in the SI?","o":["Kilometre","Metre","Centimetre","Millimetre"],"a":1,"e":"SI base units: metre, kilogram, second."},
+  {"q":"How many metres is 1 μm?","o":["10⁻³ m","10⁻⁹ m","10⁻⁶ m","10⁻² m"],"a":2,"e":"1 μm = 10⁻⁶ m, 1 nm = 10⁻⁹ m."},
+  {"q":"What is the measurement error usually taken to be equal to?","o":["Twice the scale division","The measuring limit","Zero","Half a scale division"],"a":3,"e":"The result is written as A = a ± Δa."},
+  {"q":"What is the largest value an instrument can measure called?","o":["Measuring limit","Scale division","Measurement error","Average value"],"a":0,"e":"A scale division is the interval between two neighbouring marks."}
+ ],
+ "2": [
+  {"q":"Which formula is used to find density?","o":["ρ = m · V","ρ = m / V","ρ = V / m","ρ = F / S"],"a":1,"e":"Density is the mass of a unit of volume."},
+  {"q":"What is the density of a body with a mass of 200 g and a volume of 100 cm³?","o":["0.5 g/cm³","20 g/cm³","2 g/cm³","300 g/cm³"],"a":2,"e":"ρ = m / V = 200 / 100 = 2 g/cm³."},
+  {"q":"In which medium is diffusion fastest?","o":["In liquids","In solids","The same in all","In gases"],"a":3,"e":"It is fast in gases, slow in liquids and very slow in solids."},
+  {"q":"In which state does a substance keep its volume but not its shape?","o":["Liquid","Solid","Gas","None of them"],"a":0,"e":"A liquid takes the shape of its container."},
+  {"q":"What is mass a measure of?","o":["Speed","Inertia","Pressure","Temperature"],"a":1,"e":"The unit of mass is the kilogram."}
+ ],
+ "3": [
+  {"q":"Which formula is used to calculate pressure?","o":["p = F · S","p = S / F","p = F / S","p = m / V"],"a":2,"e":"Its unit is the pascal: Pa = N/m²."},
+  {"q":"What does hydrostatic pressure NOT depend on?","o":["The density of the liquid","The height of the liquid","The value of g","The shape of the container"],"a":3,"e":"p = ρgh."},
+  {"q":"What does a body do if the Archimedes force is greater than its weight?","o":["It rises to the surface","It sinks","It stays suspended","It sticks to the bottom of the container"],"a":0,"e":"When FA > P, the body rises to the surface."},
+  {"q":"What is normal atmospheric pressure equal to?","o":["100 mmHg","760 mmHg","1000 mmHg","133.3 mmHg"],"a":1,"e":"1 atm = 760 mmHg = 101 325 Pa."},
+  {"q":"How many m/s is 36 km/h?","o":["36 m/s","3.6 m/s","10 m/s","129.6 m/s"],"a":2,"e":"36 / 3.6 = 10 m/s."}
+ ],
+ "4": [
+  {"q":"Which formula is used to find the moment of force?","o":["M = F / l","M = m · g","M = F / S","M = F · l"],"a":3,"e":"l is the lever arm, the unit is N·m."},
+  {"q":"How many times does a movable pulley gain in force?","o":["2 times","4 times","It gives no gain","10 times"],"a":0,"e":"F = mg/2."},
+  {"q":"What is a fixed pulley used for?","o":["To gain in work","To change the direction of the force","To reduce the mass","To reduce the force 2 times"],"a":1,"e":"A fixed pulley gives no gain in force."},
+  {"q":"What does the golden rule of mechanics state?","o":["We gain both in force and in distance","Efficiency is always 100%","As many times as we gain in force, we lose the same number of times in distance","Force is always equal to mass"],"a":2,"e":"No machine gives a gain in work."},
+  {"q":"Which statement about efficiency is correct?","o":["Always greater than 100%","Always equal to 100%","It is negative","Always less than 100%"],"a":3,"e":"Part of the work is spent on friction."}
+ ],
+ "5": [
+  {"q":"In which temperature range does the volume of water decrease when it is heated?","o":["From 0 to 4 °C","From 10 to 20 °C","From 50 to 60 °C","From 90 to 100 °C"],"a":0,"e":"This is called the anomaly of water."},
+  {"q":"How is heat transferred in empty space?","o":["Convection","Radiation","Conduction","Diffusion"],"a":1,"e":"This is how the Sun's heat reaches the Earth."},
+  {"q":"What is convection?","o":["Heat transfer through collisions of particles","Heat transfer by rays in empty space","Heat transfer through the mixing of layers of liquid and gas","The melting of a solid"],"a":2,"e":"A heating radiator and wind are examples."},
+  {"q":"How many degrees Celsius is absolute zero?","o":["0 °C","−100 °C","−373.15 °C","−273.15 °C"],"a":3,"e":"This is the lowest temperature."},
+  {"q":"Which surface absorbs more thermal radiation?","o":["Black","White","Shiny","Mirror-like"],"a":0,"e":"A white surface reflects the rays."}
+ ],
+ "6": [
+  {"q":"How do like charges interact?","o":["They attract","They repel","They do not interact","They first attract, then repel"],"a":1,"e":"Unlike charges attract."},
+  {"q":"Why is an atom neutral?","o":["There is no charge in an atom","It consists only of neutrons","The charges of protons and electrons are numerically equal","Electrons do not move"],"a":2,"e":"Positive and negative charges balance each other."},
+  {"q":"Which instrument measures current?","o":["Voltmeter","Barometer","Dynamometer","Ammeter"],"a":3,"e":"Its unit is the ampere (A)."},
+  {"q":"Which substance is a dielectric?","o":["Rubber","Copper","Iron","Aluminium"],"a":0,"e":"Glass, rubber and plastic do not conduct charge."},
+  {"q":"Above what voltage is it considered dangerous to life?","o":["3 V","36 V","1.5 V","9 V"],"a":1,"e":"The voltage in the home supply is 220 V."}
+ ],
+ "7": [
+  {"q":"What is the speed of light in a vacuum?","o":["225 000 km/s","200 000 km/s","300 000 km/s","343 m/s"],"a":2,"e":"This is the greatest speed."},
+  {"q":"If light falls at an angle of 40°, what is the angle of reflection?","o":["50°","80°","20°","40°"],"a":3,"e":"The angle of reflection equals the angle of incidence."},
+  {"q":"What is the image in a plane mirror like?","o":["Virtual, upright, equal to the object","Real, inverted, smaller","Real, upright, larger","Virtual, inverted, smaller"],"a":0,"e":"The right and left sides are swapped."},
+  {"q":"What is the optical power of a lens with a focal length of 0.5 m?","o":["0.5 dptr","2 dptr","5 dptr","1 dptr"],"a":1,"e":"D = 1 / F = 1 / 0.5 = 2 dptr."},
+  {"q":"Into how many colours does a prism split white light?","o":["3","5","7","12"],"a":2,"e":"From red to violet."}
+ ],
+ "8": [
+  {"q":"Which frequencies does the human ear hear?","o":["1 Hz – 16 Hz","20 000 Hz – 50 000 Hz","100 Hz – 1000 Hz","16 Hz – 20 000 Hz"],"a":3,"e":"Below is infrasound, above is ultrasound."},
+  {"q":"Where does sound not travel?","o":["In a vacuum","In water","In air","In metal"],"a":0,"e":"Sound travels only in a medium."},
+  {"q":"What does the pitch of a sound depend on?","o":["Amplitude","Frequency","Mass","Pressure"],"a":1,"e":"Loudness depends on amplitude."},
+  {"q":"If an echo is heard after 2 s, what is the distance to the obstacle (υ = 340 m/s)?","o":["680 m","170 m","340 m","1360 m"],"a":2,"e":"s = υt / 2 = 340 · 2 / 2 = 340 m."},
+  {"q":"Which instrument measures the depth of the sea with sound?","o":["Tuning fork","Barometer","Resonator","Echo sounder"],"a":3,"e":"It uses reflected sound."}
+ ]
+}}

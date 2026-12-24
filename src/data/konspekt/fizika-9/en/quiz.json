@@ -1,0 +1,44 @@
+{"topics": {
+ "1": [
+  {"q":"What is the Avogadro constant?","o":["1.38·10⁻²³ J/K","6.02·10²³ mol⁻¹","8.31 J/(mol·K)","1.66·10⁻²⁷ kg"],"a":1,"e":"The number of molecules in 1 mole."},
+  {"q":"How many kelvins is 27 °C?","o":["246 K","27 K","300 K","327 K"],"a":2,"e":"T = t + 273 = 300 K."},
+  {"q":"Which relationship holds in an isothermal process?","o":["V/T = const","p/T = const","p/V = const","pV = const"],"a":3,"e":"The Boyle–Mariotte law."},
+  {"q":"Which is the Mendeleev–Clapeyron equation?","o":["pV = (m/M)RT","p = ρgh","pV = mgh","p = F/S"],"a":0,"e":"R = 8.31 J/(mol·K)."},
+  {"q":"If the absolute temperature increases 2 times at constant pressure, how does the volume of the gas change?","o":["It decreases 2 times","It increases 2 times","It increases 4 times","It does not change"],"a":1,"e":"In an isobaric process V/T = const."}
+ ],
+ "2": [
+  {"q":"Which is the first law of thermodynamics?","o":["Q = ΔU · A","Q = A − ΔU²","Q = ΔU + A","Q = cm"],"a":2,"e":"Heat is spent on changing the internal energy and on work."},
+  {"q":"How much heat is needed to warm 2 kg of water by 10 °C (c = 4200 J/(kg·°C))?","o":["42 000 J","8400 J","21 000 J","84 000 J"],"a":3,"e":"Q = cmΔt = 4200 · 2 · 10."},
+  {"q":"What is an adiabatic process?","o":["A process without heat exchange","A process at constant temperature","A process at constant pressure","A process at constant volume"],"a":0,"e":"In it A = −ΔU."},
+  {"q":"A gas received 300 J of heat and did 100 J of work. How did its internal energy change?","o":["It increased by 400 J","It increased by 200 J","It decreased by 200 J","It did not change"],"a":1,"e":"ΔU = Q − A = 200 J."},
+  {"q":"Which law states that heat does not pass by itself from a cold body to a hot body?","o":["The first law of thermodynamics","Charles's law","The second law of thermodynamics","Pascal's law"],"a":2,"e":"Clausius's statement."}
+ ],
+ "3": [
+  {"q":"How many strokes does an internal combustion engine work in?","o":["2","3","6","4"],"a":3,"e":"Intake, compression, power stroke, exhaust."},
+  {"q":"If T1 = 500 K and T2 = 300 K, what is the efficiency of an ideal engine?","o":["40%","60%","20%","80%"],"a":0,"e":"η = (500 − 300) / 500 = 0.4."},
+  {"q":"How does fuel burn in a diesel engine?","o":["From an electric spark","It ignites by itself in hot compressed air","From a ray of sunlight","It does not burn"],"a":1,"e":"A spark is needed in a petrol engine."},
+  {"q":"If a heat engine receives 1000 J from the heater and gives 700 J to the cooler, what is its efficiency?","o":["70%","50%","30%","3%"],"a":2,"e":"η = (1000 − 700) / 1000 = 0.3."},
+  {"q":"Which are the main parts of a heat engine?","o":["Rotor, stator, commutator","Cathode, anode, electrolyte","Lens, prism, mirror","Heater, working substance, cooler"],"a":3,"e":"The working substance is gas or steam."}
+ ],
+ "4": [
+  {"q":"What happens to the temperature of a crystalline solid while it melts?","o":["It does not change","It rises quickly","It falls","It first rises, then falls"],"a":0,"e":"A crystal melts at a definite melting temperature."},
+  {"q":"Which is an example of an amorphous solid?","o":["Table salt","Glass","Iron","Ice"],"a":1,"e":"Amorphous solids have no definite melting point."},
+  {"q":"If the external pressure decreases, how does the boiling temperature change?","o":["It rises","It does not change","It falls","It becomes zero"],"a":2,"e":"On a high mountain water boils at a lower temperature."},
+  {"q":"If the absolute humidity is 8 g/m³ and that of saturated vapour is 16 g/m³, what is the relative humidity?","o":["8%","200%","24%","50%"],"a":3,"e":"φ = 8 / 16 · 100% = 50%."},
+  {"q":"Which instrument determines the dew point?","o":["Hygrometer","Manometer","Voltmeter","Dynamometer"],"a":0,"e":"Air humidity is also measured with a psychrometer."}
+ ],
+ "5": [
+  {"q":"Which is the thin lens formula?","o":["F = d + f","1/F = 1/d + 1/f","1/F = d · f","F = d / f"],"a":1,"e":"d is the distance to the object, f is the distance to the image."},
+  {"q":"What is the absolute refractive index of water?","o":["1.5","1","1.33","2.4"],"a":2,"e":"That of glass is about 1.5."},
+  {"q":"Glasses with which lenses are worn for short-sightedness?","o":["Converging","Plane","Prismatic","Diverging"],"a":3,"e":"The image forms in front of the retina."},
+  {"q":"Which device uses total internal reflection?","o":["Optical fibre","Barometer","Capacitor","Generator"],"a":0,"e":"It is also used in prism binoculars."},
+  {"q":"Where is the object placed when a magnifying glass is used?","o":["At a distance d > 2F","At a distance d < F","At a distance d = 2F","At a distance F < d < 2F"],"a":1,"e":"A magnified virtual upright image forms."}
+ ],
+ "6": [
+  {"q":"How many fundamental interactions are there in nature?","o":["2","3","4","7"],"a":2,"e":"Gravitational, electromagnetic, strong, weak."},
+  {"q":"Whose name is the mechanical picture linked with?","o":["Maxwell","Faraday","Einstein","Newton"],"a":3,"e":"The electromagnetic picture is linked with the names of Faraday and Maxwell."},
+  {"q":"What is the world considered to consist of?","o":["Matter and field","Only matter","Only field","Only liquid"],"a":0,"e":"The modern physical picture."},
+  {"q":"Which of these is NOT a fundamental interaction?","o":["Gravitational","Friction","Strong","Weak"],"a":1,"e":"The fourth is electromagnetic."},
+  {"q":"In which century was the electromagnetic picture formed?","o":["In the 15th century","In the 17th century","In the 19th century","In the 21st century"],"a":2,"e":"On the basis of the work of Faraday and Maxwell."}
+ ]
+}}

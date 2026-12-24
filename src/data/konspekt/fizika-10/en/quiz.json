@@ -1,0 +1,51 @@
+{"topics": {
+ "1": [
+  {"q":"Which formula gives the acceleration of free fall at a height h above the Earth's surface?","o":["g = GM / R","g = GMh","g = G / (R + h)","g = GM / (R + h)²"],"a":3,"e":"As height increases, g decreases."},
+  {"q":"What is the reaction force on an inclined plane with angle α?","o":["N = mg·cos α","N = mg·sin α","N = mg","N = mg·tg α"],"a":0,"e":"The force of friction F = μmg·cos α."},
+  {"q":"What is the weight of a car moving over a convex bridge?","o":["P = m(g + υ²/R)","P = m(g − υ²/R)","P = mg","P = mυ²/R"],"a":1,"e":"In a concave place the weight increases."},
+  {"q":"Which are the two conditions for the equilibrium of a body?","o":["Mass 0 and speed 0","Only equal forces","The sum of the forces is 0 and the sum of the moments is 0","Only a large acceleration"],"a":2,"e":"The second is called the rule of moments."},
+  {"q":"What is the resultant of perpendicular forces of 6 N and 8 N?","o":["14 N","2 N","48 N","10 N"],"a":3,"e":"√(6² + 8²) = 10 N."}
+ ],
+ "2": [
+  {"q":"Which formula gives the period of a simple pendulum?","o":["T = 2π√(l/g)","T = 2π√(m/k)","T = 2π√(g/l)","T = l/g"],"a":0,"e":"Huygens' formula."},
+  {"q":"If the mass of a spring pendulum increases 4 times, how does its period change?","o":["It increases 4 times","It increases 2 times","It decreases 2 times","It does not change"],"a":1,"e":"T = 2π√(m/k)."},
+  {"q":"When does resonance occur?","o":["When the amplitude is zero","When the mass decreases","When the frequency of the external force equals the natural frequency","When the oscillation stops"],"a":2,"e":"The amplitude increases sharply."},
+  {"q":"What is the wavelength of a sound with a speed of 340 m/s and a frequency of 170 Hz?","o":["0.5 m","510 m","170 m","2 m"],"a":3,"e":"λ = υ / ν = 340 / 170 = 2 m."},
+  {"q":"What does a mechanical wave carry?","o":["Energy","Matter","Mass","Charge"],"a":0,"e":"Matter is not carried along with the wave."}
+ ],
+ "3": [
+  {"q":"According to Bernoulli's equation, what is the pressure where the flow speed is high?","o":["High","Low","It does not change","Infinite"],"a":1,"e":"p + ρυ²/2 + ρgh = const."},
+  {"q":"If the cross-sectional area of a pipe becomes 2 times smaller, how does the flow speed change?","o":["It decreases 2 times","It increases 4 times","It increases 2 times","It does not change"],"a":2,"e":"S1υ1 = S2υ2."},
+  {"q":"What is flow in layers called?","o":["Turbulent flow","Magnus effect","Convection","Laminar flow"],"a":3,"e":"Flow with mixing is turbulent."},
+  {"q":"Which effect explains the motion of a \"curved\" ball?","o":["Magnus effect","Photoelectric effect","Resonance","Diffraction"],"a":0,"e":"A sideways force acts on a rotating body."},
+  {"q":"Which equation explains the lift of an aeroplane wing?","o":["Ohm's law","Bernoulli's equation","Hooke's law","Faraday's law"],"a":1,"e":"Where the speed is high, the pressure is low."}
+ ],
+ "4": [
+  {"q":"What is the field strength inside a charged sphere?","o":["kq/r²","kq/r","0","Infinite"],"a":2,"e":"Outside, E = kq / r²."},
+  {"q":"Which is the formula for the capacitance of a parallel-plate capacitor?","o":["C = ε0εd / S","C = U / q","C = kq / r","C = ε0εS / d"],"a":3,"e":"If the plates are brought closer, the capacitance increases."},
+  {"q":"Which formula gives the energy of a capacitor?","o":["W = CU²/2","W = CU","W = LI²/2","W = C/U"],"a":0,"e":"It is also equal to qU/2."},
+  {"q":"If E = 200 V/m and d = 0.5 m in a uniform field, what is the voltage?","o":["400 V","100 V","200.5 V","50 V"],"a":1,"e":"U = Ed = 200 · 0.5 = 100 V."},
+  {"q":"How are the lines of force positioned relative to an equipotential surface?","o":["Parallel","At an angle of 45°","Perpendicular","At random"],"a":2,"e":"When a charge is moved along the surface, the work is zero."}
+ ],
+ "5": [
+  {"q":"Which is Ohm's law for a complete circuit?","o":["I = ℰ · R","I = ℰ / R − r","I = U · r","I = ℰ / (R + r)"],"a":3,"e":"r is the internal resistance of the source."},
+  {"q":"If ℰ = 12 V, R = 5 Ω, r = 1 Ω, what is the current?","o":["2 A","2.4 A","12 A","0.5 A"],"a":0,"e":"I = 12 / (5 + 1) = 2 A."},
+  {"q":"How is the short-circuit current found?","o":["I = ℰ / R","I = ℰ / r","I = ℰ · r","I = 0"],"a":1,"e":"The external resistance is close to zero."},
+  {"q":"If the temperature rises, how does the resistance of a metal change?","o":["It decreases","It does not change","It increases","It becomes zero"],"a":2,"e":"R = R0(1 + αt)."},
+  {"q":"Which is the formula for current density?","o":["j = I · S","j = U / R","j = q / t","j = I / S"],"a":3,"e":"Its unit is A/m²."}
+ ],
+ "6": [
+  {"q":"Which are the main carriers in a semiconductor with a donor impurity?","o":["Electrons","Holes","Protons","Ions"],"a":0,"e":"This is an n-type semiconductor."},
+  {"q":"How does the resistance of a semiconductor change when it is heated?","o":["It increases","It drops sharply","It does not change","It becomes infinite"],"a":1,"e":"In metals, on the contrary, it increases."},
+  {"q":"Which phenomenon produces current carriers in a vacuum?","o":["Electrolysis","Dissociation","Thermionic emission","Recombination"],"a":2,"e":"A heated cathode emits electrons."},
+  {"q":"What property does a diode have?","o":["It conducts current equally in both directions","It does not conduct current at all","It raises the voltage","It conducts current almost only in one direction"],"a":3,"e":"It is used as a rectifier."},
+  {"q":"Which are the three parts of a transistor?","o":["Emitter, base, collector","Anode, cathode, grid","Rotor, stator, core","Heater, gas, cooler"],"a":0,"e":"A device with two p–n junctions."}
+ ],
+ "7": [
+  {"q":"Which is the formula for the Ampère force?","o":["F = qE","F = IBl·sin α","F = kΔl","F = qυ/B"],"a":1,"e":"Its direction is found by the left-hand rule."},
+  {"q":"How do parallel currents in the same direction interact?","o":["They repel","They do not interact","They attract","They rotate"],"a":2,"e":"Opposite currents repel."},
+  {"q":"If a current of 3 A flows perpendicular to the field through a conductor 2 m long in a field B = 0.5 T, what is the force?","o":["6 N","1.5 N","12 N","3 N"],"a":3,"e":"F = IBl = 3 · 0.5 · 2 = 3 N."},
+  {"q":"What is the unit of magnetic flux?","o":["Weber","Tesla","Henry","Farad"],"a":0,"e":"Φ = BS·cos α."},
+  {"q":"Which is an example of a ferromagnetic substance?","o":["Copper","Iron","Water","Glass"],"a":1,"e":"Nickel and cobalt are also ferromagnetic."}
+ ]
+}}

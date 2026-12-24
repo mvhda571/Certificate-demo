@@ -1,0 +1,51 @@
+{"topics": {
+ "1": [
+  {"q":"Which is the formula for the Lorentz force?","o":["F = IBl·sin α","F = qE/υ","F = qυB·sin α","F = mg"],"a":2,"e":"The action of a magnetic field on a moving charge."},
+  {"q":"Which statement about the Lorentz force is correct?","o":["It always speeds the particle up","It always slows the particle down","It acts on a charge at rest","It does no work and only changes the direction"],"a":3,"e":"The force is perpendicular to the velocity."},
+  {"q":"If the field becomes 2 times stronger, how does the radius of the particle's circle change?","o":["It decreases 2 times","It increases 2 times","It decreases 4 times","It does not change"],"a":0,"e":"R = mυ / (qB)."},
+  {"q":"Which formula gives the magnetic field of a straight current?","o":["B = μ0I / (2R)","B = μ0I / (2πd)","B = μ0μNI / l","B = μ0I·d"],"a":1,"e":"At the centre of a ring B = μ0I / (2R), in a solenoid B = μ0μNI / l."},
+  {"q":"What is the unit of magnetic induction?","o":["Weber","Henry","Tesla","Volt"],"a":2,"e":"The unit of magnetic flux is the weber."}
+ ],
+ "2": [
+  {"q":"Which formula expresses Faraday's law?","o":["ℰi = Φ · t","ℰi = LI","ℰi = IR","ℰi = −ΔΦ / Δt"],"a":3,"e":"Lenz's rule explains the minus sign."},
+  {"q":"If the magnetic flux changes by 0.6 Wb in 0.2 s, what is the absolute value of the EMF?","o":["3 V","0.12 V","0.8 V","30 V"],"a":0,"e":"0.6 / 0.2 = 3 V."},
+  {"q":"If a current of 3 A flows through a coil with an inductance of 2 H, what is the energy of the magnetic field?","o":["6 J","9 J","18 J","3 J"],"a":1,"e":"W = LI²/2 = 2 · 9 / 2 = 9 J."},
+  {"q":"What is the unit of inductance?","o":["Farad","Tesla","Henry","Ohm"],"a":2,"e":"Φ = LI."},
+  {"q":"What happens to a ferromagnetic material above the Curie point?","o":["Its magnetisation increases","It becomes superconducting","It melts and evaporates","It loses its ferromagnetic property"],"a":3,"e":"Each ferromagnetic material has its own Curie point."}
+ ],
+ "3": [
+  {"q":"Which is Thomson's formula?","o":["T = 2π√(LC)","T = 2π√(l/g)","T = LC","T = 2π / √(LC)"],"a":0,"e":"The period of an oscillating circuit."},
+  {"q":"What is the effective value of an alternating current with amplitude Im?","o":["Im · √2","Im / √2","Im / 2","2Im"],"a":1,"e":"For voltage too, U = Um / √2."},
+  {"q":"Which is the resonance condition in a series RLC circuit?","o":["R = 0","XL = 2XC","XL = XC","XC = 0"],"a":2,"e":"In this case Z = R and the current is maximal."},
+  {"q":"If R = 3 Ω and XL − XC = 4 Ω, what is the impedance?","o":["7 Ω","1 Ω","12 Ω","5 Ω"],"a":3,"e":"Z = √(3² + 4²) = 5 Ω."},
+  {"q":"How does capacitive reactance change when the frequency increases?","o":["It decreases","It increases","It does not change","It is always zero"],"a":0,"e":"XC = 1 / (ωC)."}
+ ],
+ "4": [
+  {"q":"Which is the condition for a maximum in interference?","o":["Δd = (2k + 1)λ/2","Δd = kλ","Δd = λ/4","Δd = λ/2"],"a":1,"e":"The condition for a minimum is Δd = (2k + 1)λ/2."},
+  {"q":"Which phenomenon proves that light is a transverse wave?","o":["Dispersion","Diffraction","Polarisation","Interference"],"a":2,"e":"The vector E oscillates in one plane."},
+  {"q":"If a radar signal returns after 2·10⁻⁴ s, what is the distance to the target?","o":["60 km","15 km","300 km","30 km"],"a":3,"e":"s = ct / 2 = 3·10⁸ · 2·10⁻⁴ / 2 = 3·10⁴ m."},
+  {"q":"Which phenomenon is the formation of a spectrum in a prism?","o":["Dispersion","Diffraction","Polarisation","Modulation"],"a":0,"e":"The refractive index depends on the wavelength."},
+  {"q":"Which radiation is linked with the formation of vitamin D and disinfection?","o":["Infrared","Ultraviolet","X-rays","Radio waves"],"a":1,"e":"Infrared rays give heat."}
+ ],
+ "5": [
+  {"q":"Which is the relationship between mass and energy?","o":["E = mυ²/2","E = mgh","E = mc²","E = hν/c"],"a":2,"e":"Einstein's formula."},
+  {"q":"According to the theory of relativity, what does the speed of light in a vacuum depend on?","o":["The speed of the source","The speed of the observer","The colour of the light","It does not depend on the source or the observer"],"a":3,"e":"This is the second postulate."},
+  {"q":"What happens to the length of a body moving at high speed relative to an observer at rest?","o":["It contracts","It becomes longer","It does not change","It becomes infinite"],"a":0,"e":"l = l0√(1 − υ²/c²)."},
+  {"q":"Which particle has zero rest mass?","o":["Electron","Photon","Proton","Neutron"],"a":1,"e":"It is called a massless particle."},
+  {"q":"When was the special theory of relativity created?","o":["In 1687","In 1831","In 1905","In 1928"],"a":2,"e":"Its author is Albert Einstein."}
+ ],
+ "6": [
+  {"q":"Which formula gives the energy of a photon?","o":["E = h/ν","E = mgh","E = kT","E = hν"],"a":3,"e":"h is the Planck constant."},
+  {"q":"How is the red limit of the photoelectric effect found?","o":["ν0 = A / h","ν0 = h / A","ν0 = A · h","ν0 = c / h"],"a":0,"e":"A is the work function."},
+  {"q":"What does the energy of photoelectrons depend on?","o":["The light intensity","The light frequency","The illumination time","The surface area"],"a":1,"e":"Intensity affects the number of electrons."},
+  {"q":"If the photon energy is 5 eV and the work function is 3 eV, what is the kinetic energy of the electron?","o":["8 eV","15 eV","2 eV","1.7 eV"],"a":2,"e":"hν = A + Ek, Ek = 5 − 3 = 2 eV."},
+  {"q":"Who measured light pressure in an experiment?","o":["Stoletov","Planck","Wien","Lebedev"],"a":3,"e":"The pressure arises from the momentum of photons."}
+ ],
+ "7": [
+  {"q":"How do isotopes differ?","o":["In the number of neutrons","In the number of protons","In the charge number","In the sign of the nuclear charge"],"a":0,"e":"The same Z, different A."},
+  {"q":"How does a nucleus change in α-decay?","o":["A does not change, Z increases by 1","A decreases by 4, Z by 2","A decreases by 2, Z by 4","Nothing changes"],"a":1,"e":"An α-particle is a helium nucleus."},
+  {"q":"If the half-life is 5 days, what fraction of the nuclei remains after 10 days?","o":["1/2","1/8","1/4","1/10"],"a":2,"e":"N = N0·2^(−t/T) = N0/4."},
+  {"q":"How many neutrons are there in a uranium-235 nucleus (Z = 92)?","o":["92","235","327","143"],"a":3,"e":"N = A − Z = 235 − 92 = 143."},
+  {"q":"Which emission is a laser beam based on?","o":["Stimulated","Spontaneous","Thermal","Radioactive"],"a":0,"e":"Its beam is coherent and monochromatic."}
+ ]
+}}

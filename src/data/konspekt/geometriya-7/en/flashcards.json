@@ -1,0 +1,65 @@
+{
+ "1": [
+  ["Line segment","Has two endpoints."],
+  ["Ray","Has one starting point."],
+  ["Straight line","Has neither a beginning nor an end."],
+  ["Two points","Only one straight line passes through them."],
+  ["Two straight lines","They intersect at one point at most."],
+  ["C on a segment","AC + CB = AB."],
+  ["Midpoint of a segment","Divides the segment into two equal parts."],
+  ["Mistake","If C is on the extension of the segment, AC + CB = AB does not work."]
+ ],
+ "2": [
+  ["Acute angle","Less than 90°."],
+  ["Right angle","90°."],
+  ["Obtuse angle","Between 90° and 180°."],
+  ["Straight angle","180°."],
+  ["Bisector","Divides an angle into two equal parts."],
+  ["Adjacent angles","Their sum is 180°."],
+  ["Vertical angles","They are equal."],
+  ["Perpendicular","They intersect at 90°; only one can be dropped from a point."],
+  ["Mistake","Adjacent — side by side (180°), vertical — opposite (equal)."]
+ ],
+ "3": [
+  ["Test 1 (SAS)","Two sides and the angle between them are equal."],
+  ["Test 2 (ASA)","A side and the two angles adjacent to it are equal."],
+  ["Test 3 (SSS)","All three sides are equal."],
+  ["Median","From a vertex to the midpoint of the opposite side."],
+  ["Bisector","Divides the angle in two."],
+  ["Altitude","Perpendicular to the opposite side."],
+  ["Isosceles triangle","The base angles are equal."],
+  ["The median drawn to the base","It is also the bisector and the altitude."],
+  ["The AAA test","No: the triangles can be large and small."]
+ ],
+ "4": [
+  ["Parallel lines","They never intersect."],
+  ["Corresponding angles","They are equal."],
+  ["Alternate interior angles","They are equal."],
+  ["Co-interior angles","Their sum is 180°."],
+  ["Converse theorem","If one of the conditions holds, the lines are parallel."],
+  ["Two perpendiculars","Lines perpendicular to the same line are parallel."],
+  ["a ∥ b, 65°","The alternate angle is 65°, the co-interior angle is 115°."],
+  ["Mistake","Taking the angles as equal when the lines are not stated to be parallel."]
+ ],
+ "5": [
+  ["Interior angles","Their sum is 180°."],
+  ["Exterior angle","The sum of the two interior angles not adjacent to it."],
+  ["Triangle inequality","Each side is less than the sum of the other two."],
+  ["Right-angled triangle","The sum of the acute angles is 90°."],
+  ["Leg opposite 30°","Half the hypotenuse."],
+  ["The greater side","The greater angle lies opposite it."],
+  ["A point on the bisector","It is equidistant from the sides of the angle."],
+  ["2 : 3 : 4","40°, 60°, 80°."],
+  ["Mistake","The exterior angle is found by subtracting from 180°, not from 360°."]
+ ],
+ "6": [
+  ["Construction tools","Compasses and a ruler, without measuring."],
+  ["Bisecting a segment","Equal arcs from the endpoints; we join the points of intersection."],
+  ["Perpendicular bisector","Perpendicular to the segment through its midpoint."],
+  ["Constructing a bisector","An arc from the vertex, then equal arcs from the two points."],
+  ["By three sides","One side, then arcs from its endpoints with the radii of the other sides."],
+  ["Check","A point of the perpendicular bisector is equidistant from the endpoints of the segment."],
+  ["Radius condition","The radius of the arcs must be greater than half the segment."],
+  ["Mistake","With a small radius the arcs do not intersect."]
+ ]
+}

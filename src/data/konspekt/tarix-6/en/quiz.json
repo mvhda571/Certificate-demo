@@ -1,0 +1,222 @@
+{"topics": {
+ "1": [
+  {"q":"What is the oldest written source on the history of Central Asia?","o":["The \"Histories\"","The \"Avesta\"","The \"Geography\"","\"The Anabasis of Alexander\""],"a":1,"e":"The \"Avesta\" is the sacred book of the Zoroastrians and the oldest written source on the history of Central Asia."},
+  {"q":"Who is called the \"father of history\"?","o":["Strabo","Arrian","Quintus Curtius Rufus","Herodotus"],"a":3,"e":"The Greek historian Herodotus (5th century BC) is the author of the \"Histories\" in nine books."},
+  {"q":"Which specialist studies human bones and outward appearance?","o":["Anthropologist","Archaeologist","Ethnographer","Geographer"],"a":0,"e":"An anthropologist studies human bones and outward appearance; an archaeologist carries out excavations, and an ethnographer studies customs."}
+ ],
+ "2": [
+  {"q":"What was found in the Teshik-Tash cave?","o":["A Cro-Magnon site","The skeletal remains of a Neanderthal child","The oldest cave drawings","Bronze weapons"],"a":1,"e":"The skeletal remains of an 8–9-year-old Neanderthal child were found in the Teshik-Tash cave in Surkhandarya."},
+  {"q":"Which human type lived in the Middle Palaeolithic?","o":["Cro-Magnon","Pithecanthropus","Neanderthal","Australopithecus"],"a":2,"e":"The Middle Palaeolithic (100–40 thousand years BC) was the age of the Neanderthal."},
+  {"q":"What is the belief that some animal or plant is the ancestor of the clan?","o":["Animism","Fetishism","Zoroastrianism","Totemism"],"a":3,"e":"Totemism is regarding an animal or plant as the ancestor of the clan. Animism is the belief that there is a spirit in everything."}
+ ],
+ "3": [
+  {"q":"In which period were the bow and arrow invented?","o":["In the Mesolithic","In the Neolithic","In the Late Palaeolithic","In the Eneolithic"],"a":0,"e":"In the Mesolithic (12–7 thousand years BC) the bow and arrow were invented and the domestication of animals began."},
+  {"q":"Which period do the Machay, Obishir and Zarautsoy sites belong to?","o":["Neolithic","Bronze Age","Mesolithic","Early Palaeolithic"],"a":2,"e":"Obishir, Kushilish, Machay and Zarautsoy are Mesolithic sites in Uzbekistan."},
+  {"q":"In which period did the transition to a producing economy (farming and animal husbandry) take place?","o":["In the Mesolithic","In the Neolithic","In the Late Palaeolithic","In the Iron Age"],"a":1,"e":"In the Neolithic people began to produce goods themselves and moved to a settled way of life."}
+ ],
+ "4": [
+  {"q":"What does the word \"Eneolithic\" mean?","o":["New Stone Age","Middle Stone Age","Iron Age","Copper-Stone Age"],"a":3,"e":"Eneolithic comes from the Latin \"aeneus\" (copper) and the Greek \"lithos\" (stone), that is, the Copper-Stone Age."},
+  {"q":"Bronze is an alloy of which metals?","o":["Copper and tin","Copper and iron","Gold and silver","Iron and tin"],"a":0,"e":"Bronze is an alloy of copper and tin; it is much harder than copper."},
+  {"q":"Which period does the Zamonbobo settlement in Bukhara region belong to?","o":["Neolithic","Iron Age","Bronze Age","Mesolithic"],"a":2,"e":"Zamonbobo is a Bronze Age monument; grains of wheat and barley were found there."}
+ ],
+ "5": [
+  {"q":"Which people were the first to use iron?","o":["The Egyptians","The Hittites in Asia Minor","The Sumerians","The Persians"],"a":1,"e":"The Hittites in Asia Minor were the first to use iron (14th–13th centuries BC)."},
+  {"q":"Which period do the first iron tools in Central Asia date to?","o":["14th–13th centuries BC","4th century BC","4th millennium BC","9th–8th centuries BC"],"a":3,"e":"The first iron tools in Central Asia date to the 9th–8th centuries BC."},
+  {"q":"What is military democracy?","o":["The period of transition to statehood, governed by elected military chiefs","A community governed only by women","A centralised state ruled by a pharaoh","The people's assembly in Athens"],"a":0,"e":"The order in which a union of tribes was led by elected military chiefs is military democracy, the stage of transition to early statehood."}
+ ],
+ "6": [
+  {"q":"Which ruler united Egypt into a single state?","o":["Ahmose","Khufu","Menes","Cambyses II"],"a":2,"e":"In 3000 BC Menes, ruler of Upper Egypt, created a united Egypt."},
+  {"q":"Which city was the capital of united Egypt?","o":["Memphis","Thebes","Babylon","Susa"],"a":0,"e":"The capital of the Egypt united by Menes was Memphis."},
+  {"q":"What were a region and its governor called in Ancient Egypt?","o":["Satrapy and satrap","Polis and strategos","Nome and nomarch","Varna and Brahmin"],"a":2,"e":"In Egypt a region was called a \"nome\" and its governor a \"nomarch\"."}
+ ],
+ "7": [
+  {"q":"Which pharaoh drove the Hyksos out of Egypt?","o":["Menes","Ahmose","Tutankhamun","Khufu"],"a":1,"e":"Pharaoh Ahmose drove out the Hyksos and founded the New Kingdom period."},
+  {"q":"When was Egypt conquered by the Persians?","o":["539 BC","530 BC","330 BC","525 BC"],"a":3,"e":"In 525 BC Cambyses II conquered Egypt."},
+  {"q":"Whose son was the Persian king Cambyses II, who conquered Egypt?","o":["Cyrus II","Darius I","Xerxes","Cyaxares"],"a":0,"e":"Cambyses II was the son of Cyrus II. Cyrus II was killed in battle with the Massagetae in 530 BC."}
+ ],
+ "8": [
+  {"q":"Who was the chief god of the ancient Egyptians?","o":["Osiris","Ptah","Amun-Ra","Thoth"],"a":2,"e":"The Sun god Amun-Ra was considered the chief deity and patron of the pharaohs."},
+  {"q":"Who is the god of the world of the dead?","o":["Osiris","Set","Hapi","Maat"],"a":0,"e":"Osiris is the god of the world of the dead; according to legend, he taught the Egyptians farming."},
+  {"q":"Why was the pharaoh's power considered \"divine\"?","o":["Because he was elected by the priests","Because he was considered the son of the Sun god","Because he had a pyramid built","Because he was the god of the Nile"],"a":1,"e":"The Egyptians regarded the pharaoh as the son of the Sun god."}
+ ],
+ "9": [
+  {"q":"For whom was the largest pyramid built?","o":["Tutankhamun","Menkaure","Khafre","Khufu (Cheops)"],"a":3,"e":"The largest pyramid is the pyramid of Khufu (Cheops), 147 m high."},
+  {"q":"How many days did the process of mummification last?","o":["40 days","70 days","30 days","100 days"],"a":1,"e":"The Egyptians mummified the body for 70 days."},
+  {"q":"Whose famous tomb was preserved unplundered?","o":["Tutankhamun","Khufu","Menes","Ahmose"],"a":0,"e":"The tomb of the young pharaoh Tutankhamun is the most famous find preserved unplundered."}
+ ],
+ "10": [
+  {"q":"How many Egyptian hieroglyphs were there?","o":["22","24","750","365"],"a":2,"e":"The signs of Egyptian writing — hieroglyphs — number 750."},
+  {"q":"Who was the first to read Egyptian writing, and when?","o":["Schliemann, 1877","Richthofen, 1877","Herodotus, 5th century BC","Champollion, 1822"],"a":3,"e":"In 1822 the French scholar Jean-François Champollion read Egyptian writing with the help of the Rosetta Stone."},
+  {"q":"In which languages is the text on the Rosetta Stone written?","o":["Ancient Egyptian and ancient Greek","Latin and Greek","Sumerian and Akkadian","Persian and Egyptian"],"a":0,"e":"The same text is written on the Rosetta Stone in the ancient Egyptian and ancient Greek languages."}
+ ],
+ "11": [
+  {"q":"Between which rivers does Mesopotamia lie?","o":["The Nile and the Jordan","The Tigris and the Euphrates","The Indus and the Ganges","The Huang He and the Yangtze"],"a":1,"e":"Mesopotamia is \"the land between two rivers\", that is, between the Tigris and the Euphrates."},
+  {"q":"Which people invented cuneiform?","o":["The Phoenicians","The Egyptians","The Sumerians","The Akkadians"],"a":2,"e":"In the 4th millennium BC the Sumerians invented cuneiform, which was pressed into a clay tablet."},
+  {"q":"Who united the cities of Sumer and Akkad?","o":["Sargon I","Hammurabi","Gilgamesh","Nebuchadnezzar II"],"a":0,"e":"In the 2nd half of the 3rd millennium BC Sargon I, king of Akkad, united Sumer and Akkad."}
+ ],
+ "12": [
+  {"q":"What is the meaning of the word \"Babylon\"?","o":["\"The land between two rivers\"","\"Upper city\"","\"Gate of the gods\"","\"Tree of Life\""],"a":2,"e":"Babylon means \"gate of the gods\"."},
+  {"q":"Who was the author of the laws based on the principle \"an eye for an eye, a tooth for a tooth\"?","o":["Draco","Solon","Sargon I","Hammurabi"],"a":3,"e":"The laws of Hammurabi (18th century BC) were carved on a stone pillar and set up in all the cities."},
+  {"q":"When did Babylon pass into the hands of the Persians?","o":["539 BC","525 BC","605 BC","330 BC"],"a":0,"e":"In 539 BC the Persian army conquered Babylon."}
+ ],
+ "13": [
+  {"q":"Who created the alphabet of 22 consonants?","o":["The Greeks","The Phoenicians","The Sumerians","The Romans"],"a":1,"e":"The Phoenicians created an alphabet of 22 letters in the 10th century BC; the Greek and Latin alphabets came from it."},
+  {"q":"In whose time was the largest library of clay tablets collected in Nineveh?","o":["Hammurabi","Cyrus II","Ashurbanipal","Sargon I"],"a":2,"e":"The largest library was collected in Nineveh under Ashurbanipal, king of Assyria."},
+  {"q":"When and by whom was Assyria crushed?","o":["539 BC, the Persians","605 BC, Babylon and Media","525 BC, Cambyses II","1200 BC, the Dorians"],"a":1,"e":"In 605 BC Assyria was crushed by the armies of Babylon and Media."}
+ ],
+ "14": [
+  {"q":"Who founded the Achaemenid state?","o":["Darius I","Cambyses II","Xerxes","Cyrus II"],"a":3,"e":"In 558 BC Cyrus II united all the Persians."},
+  {"q":"Which ruler divided the state into satrapies and introduced a single gold coin?","o":["Darius I","Cyrus II","Cyaxares","Alexander"],"a":0,"e":"Darius I (from 522 BC) carried out reforms of satrapies, taxes, gold coinage and roads."},
+  {"q":"When did Alexander the Great conquer the Persian state?","o":["329 BC","323 BC","330 BC","338 BC"],"a":2,"e":"In 330 BC Alexander the Great conquered the Persian state."}
+ ],
+ "15": [
+  {"q":"Which were the largest ancient cities of the Indus valley?","o":["Pataliputra and Magadha","Mohenjo-daro and Harappa","Ur and Uruk","Memphis and Thebes"],"a":1,"e":"In the 3rd millennium BC the cities of Mohenjo-daro and Harappa appeared in the Indus valley."},
+  {"q":"What was the caste of warriors called in Ancient India?","o":["Brahmins","Vaishyas","Shudras","Kshatriyas"],"a":3,"e":"Kshatriyas were warriors; Brahmins were priests; Vaishyas were farmers and traders; Shudras were servants."},
+  {"q":"What was the lowest group, which did not belong to any caste, called?","o":["Chandalas","Helots","Metics","Plebeians"],"a":0,"e":"The \"Chandalas\" (\"untouchables\") did not belong to any caste."}
+ ],
+ "16": [
+  {"q":"Who was the founder of Buddhism?","o":["Chandragupta","Ashoka","Siddhartha Gautama","Confucius"],"a":2,"e":"In the 6th century BC Prince Siddhartha Gautama received the name Buddha (\"the enlightened one\") and founded Buddhism."},
+  {"q":"Which answer correctly gives the founder and the capital of the Maurya state?","o":["Chandragupta, Pataliputra","Ashoka, Mohenjo-daro","Kanishka, Peshawar","Buddha, Harappa"],"a":0,"e":"The Maurya state was founded by Chandragupta, and its capital was Pataliputra."},
+  {"q":"Which of the following is NOT an invention of the Indians?","o":["Zero","Chess","Modern numerals","The compass"],"a":3,"e":"The compass is a Chinese invention. The Indians invented numerals, zero and chess."}
+ ],
+ "17": [
+  {"q":"Along which rivers did the civilisation of Ancient China appear?","o":["The Indus and the Ganges","The Tigris and the Euphrates","The Huang He and the Yangtze","The Amu Darya and the Syr Darya"],"a":2,"e":"The civilisation of Ancient China took shape along the Huang He and Yangtze rivers."},
+  {"q":"Which state was formed in China after the Shang state?","o":["Han","Zhou","Qin","Maurya"],"a":1,"e":"The Zhou tribe seized the lands of Shang and created the Zhou state."},
+  {"q":"Which Chinese philosopher created a teaching about respect for elders, good conduct and knowledge?","o":["Confucius","Liu Bang","Wu Di","Qin Shi Huang"],"a":0,"e":"Confucius was a philosopher who lived in the 6th–5th centuries BC."}
+ ],
+ "18": [
+  {"q":"Which ruler united China into a single state in 221 BC?","o":["Liu Bang","Wu Di","Confucius","Qin Shi Huang"],"a":3,"e":"Qin Shi Huang (\"the first emperor of Qin\") united China in 221 BC."},
+  {"q":"Who led the uprising that overthrew the Qin dynasty and founded the Han dynasty?","o":["Liu Bang","Zhang Qian","Wu Di","Spartacus"],"a":0,"e":"In 206 BC an uprising led by the peasant Liu Bang brought the Han dynasty to power."},
+  {"q":"What was the largest uprising in China in the 2nd century AD called?","o":["\"White Turban\"","\"Red Banner\"","\"Yellow Turbans\"","\"Many Kingdoms\""],"a":2,"e":"The \"Yellow Turbans\" uprising was the largest revolt of the 2nd century AD."}
+ ],
+ "19": [
+  {"q":"In which oases was Sogdia (Sogdiana) located?","o":["The Surkhan oasis","The Zarafshan and Kashkadarya oases","The lower reaches of the Amu Darya","The Fergana Valley"],"a":1,"e":"Sogdia was in the Zarafshan and Kashkadarya oases, and its centre was Marakanda (Samarkand)."},
+  {"q":"Afrasiab is the ancient site of which city?","o":["Bukhara","Karshi","Termez","Samarkand"],"a":3,"e":"Afrasiab is the ruins of ancient Samarkand."},
+  {"q":"What was the ancient name of the Amu Darya?","o":["Oxus","Polytimetus","Jaxartes","Tiber"],"a":0,"e":"The ancient name of the Amu Darya is Oxus. Polytimetus is the ancient name of the Zarafshan."}
+ ],
+ "20": [
+  {"q":"Who is the god of good and light in Zoroastrianism?","o":["Ahriman","Amun-Ra","Ahura Mazda","Zeus"],"a":2,"e":"Ahura Mazda is the god of good and light; Ahriman is the force of evil and darkness."},
+  {"q":"Into how many books were the sermons of Zoroaster collected in the 3rd century BC?","o":["12","21","9","30"],"a":1,"e":"The sermons of Zoroaster were collected into 21 books and formed the basis of the \"Avesta\"."},
+  {"q":"Which three good things must a person choose in Zoroastrianism?","o":["Good thoughts, good words, good deeds","Fire, water, earth","Hunting, farming, animal husbandry","Prayer, fasting, sacrifice"],"a":0,"e":"The main requirement of Zoroastrianism: good thoughts, good words, good deeds."}
+ ],
+ "21": [
+  {"q":"On which peninsula was Ancient Greece located?","o":["Apennine","Asia Minor","Balkan","Arabian"],"a":2,"e":"Ancient Greece was located in the south of the Balkan Peninsula."},
+  {"q":"Where did the first civilisation in Greece appear?","o":["In Athens and Sparta","On the island of Crete and in Mycenae","In Troy","In Macedonia"],"a":1,"e":"In the 2nd millennium BC the first city-states appeared on the island of Crete (Knossos) and in Mycenae."},
+  {"q":"Who destroyed the Mycenaean state around 1200 BC?","o":["The Persians","The Macedonians","The Romans","The Dorians"],"a":3,"e":"The Dorian tribes, who came from the north, destroyed Mycenae."}
+ ],
+ "22": [
+  {"q":"What was a \"polis\" in Ancient Greece?","o":["A city-state","A military force","A temple","A public square"],"a":0,"e":"A polis is an independent state made up of a city and its surroundings."},
+  {"q":"What were the state slaves bound to the land in Sparta called?","o":["Metics","Perioeci","Helots","Hoplites"],"a":2,"e":"Helots were state slaves in Sparta; the perioeci were a free population without rights."},
+  {"q":"What is the meaning of the word \"Acropolis\"?","o":["\"Rule of the people\"","\"Upper city\"","\"Place for shows\"","\"All the gods\""],"a":1,"e":"The Acropolis is the \"upper city\", a fortress on a hill."}
+ ],
+ "23": [
+  {"q":"When were the Greek colonies founded?","o":["In the 2nd millennium BC","In the 5th–4th centuries BC","In the 1st century AD","In the 8th–6th centuries BC"],"a":3,"e":"The Greeks founded colonies on the shores of the Mediterranean and Black Seas in the 8th–6th centuries BC."},
+  {"q":"Which of the following is NOT a Greek colony on the Black Sea?","o":["Olbia","Chersonesus","Carthage","Panticapaeum"],"a":2,"e":"Carthage was a state in North Africa founded by the Phoenicians. Olbia, Chersonesus and Panticapaeum were Greek colonies."},
+  {"q":"How many letters did the Greek alphabet have?","o":["24","22","26","750"],"a":0,"e":"The Greek alphabet, based on the Phoenician alphabet, has 24 letters."}
+ ],
+ "24": [
+  {"q":"Who was the author of the laws said to be \"written not in ink but in blood\"?","o":["Solon","Draco","Pericles","Hammurabi"],"a":1,"e":"The laws of Draco of 621 BC were very harsh."},
+  {"q":"Who abolished debt slavery and introduced democracy in Athens?","o":["Pericles","Draco","Solon","Demosthenes"],"a":2,"e":"In 594 BC the reforms of Solon replaced aristocracy with democracy."},
+  {"q":"How many times was Pericles elected strategos?","o":["15 times","5 times","12 times","20 times"],"a":0,"e":"Pericles was elected strategos 15 times (443–429 BC — the Age of Pericles)."}
+ ],
+ "25": [
+  {"q":"When was the Battle of Marathon?","o":["480 BC","479 BC","449 BC","490 BC"],"a":3,"e":"In 490 BC the Athenians defeated the Persians in the valley of Marathon."},
+  {"q":"In which battle did the Spartan king Leonidas and 300 Spartans die?","o":["Thermopylae","Salamis","Plataea","Marathon"],"a":0,"e":"In the Battle of Thermopylae in 480 BC Leonidas and 300 Spartans fought to the end."},
+  {"q":"Which was the decisive sea battle of the Greco-Persian Wars?","o":["Plataea","Thermopylae","Salamis","Chaeronea"],"a":2,"e":"In 480 BC Greek triremes crushed the Persian fleet in the strait of Salamis."}
+ ],
+ "26": [
+  {"q":"Which Macedonian king conquered Greece?","o":["Alexander","Philip II","Xerxes","Leonidas"],"a":1,"e":"Philip II, king of Macedonia, defeated the Greeks at the Battle of Chaeronea in 338 BC."},
+  {"q":"When was the Battle of Chaeronea?","o":["337 BC","330 BC","329 BC","338 BC"],"a":3,"e":"The Battle of Chaeronea was in 338 BC; a year later (337) the League of Corinth was formed."},
+  {"q":"Which Athenian orator called on the Greeks to unite against Macedonia?","o":["Demosthenes","Socrates","Pericles","Solon"],"a":0,"e":"The speeches of Demosthenes are called \"philippics\"."}
+ ],
+ "27": [
+  {"q":"When were the first Olympic Games held?","o":["753 BC","776 BC","AD 394","1896"],"a":1,"e":"The first Olympic Games were held in honour of Zeus in 776 BC."},
+  {"q":"What were the winners of the Olympic Games awarded?","o":["A gold coin","A silver cup","An olive wreath","Land"],"a":2,"e":"Winners were awarded a wreath woven from olive branches."},
+  {"q":"What is the original meaning of the word \"pedagogue\"?","o":["One who accompanies a child on the way","A school teacher","A wrestling master","A writer of books"],"a":0,"e":"The slave who took a child to school and back was called a \"pedagogue\"."}
+ ],
+ "28": [
+  {"q":"What is Homer's epic the \"Iliad\" about?","o":["The return of Odysseus home","The Olympic Games","The labours of Heracles","The Trojan War"],"a":3,"e":"The \"Iliad\" is about the last, tenth year of the Trojan War; the \"Odyssey\" is about the return of Odysseus."},
+  {"q":"Who found the place where Troy had stood?","o":["Heinrich Schliemann","Champollion","Richthofen","Herodotus"],"a":0,"e":"At the end of the 19th century the German scholar Heinrich Schliemann found Troy."},
+  {"q":"Who was the author of the decorations of the Parthenon and the statue of Zeus at Olympia?","o":["Myron","Sophocles","Phidias","Archimedes"],"a":2,"e":"The sculptor Phidias was the author of the Parthenon decorations and the statue of Zeus."}
+ ],
+ "29": [
+  {"q":"Who was the teacher of Alexander the Great?","o":["Socrates","Aristotle","Plato","Diogenes"],"a":1,"e":"The chain: Socrates → Plato → Aristotle → Alexander."},
+  {"q":"Which philosopher believed that \"everything is made of atoms\"?","o":["Heraclitus","Diogenes","Socrates","Democritus"],"a":3,"e":"Democritus believed that everything is made of tiny particles — atoms."},
+  {"q":"Which scholar discovered the law of the lever?","o":["Archimedes","Herodotus","Aristotle","Heraclitus"],"a":0,"e":"Archimedes: \"Give me a place to stand, and I will move the Earth!\""}
+ ],
+ "30": [
+  {"q":"Where were the Greek gods believed to live?","o":["On the Acropolis","On Mount Olympus","On the island of Crete","On Mount Parnassus"],"a":1,"e":"The Greeks believed that the gods lived on Mount Olympus."},
+  {"q":"How many labours did Heracles perform?","o":["7","10","12","300"],"a":2,"e":"Heracles performed 12 labours (for example, he defeated the Nemean lion)."},
+  {"q":"Who was the Greek god of blacksmithing and crafts?","o":["Hephaestus","Poseidon","Apollo","Hades"],"a":0,"e":"Hephaestus is the god of blacksmithing; in Rome his equivalent is Vulcan."}
+ ],
+ "31": [
+  {"q":"In battle with whom was Cyrus II killed in 530 BC?","o":["The Saka, the shepherd Shirak","The people of Margiana, Frada","The Massagetae, Queen Tomyris","The Macedonians, Alexander"],"a":2,"e":"Tomyris, queen of the Massagetae, took revenge and crushed the army of Cyrus II."},
+  {"q":"Who led the uprising that broke out in Margiana in 522 BC?","o":["Frada","Spitamenes","Shirak","Bessus"],"a":0,"e":"In the first year of the reign of Darius I the uprising of Frada broke out in Margiana."},
+  {"q":"Which Greek author recorded the feat of Shirak?","o":["Herodotus","Arrian","Strabo","Polyaenus"],"a":3,"e":"The feat of the shepherd Shirak was recorded by the Greek author Polyaenus."}
+ ],
+ "32": [
+  {"q":"When did Alexander the Great take Marakanda?","o":["334 BC","329 BC","328 BC","323 BC"],"a":1,"e":"In 329 BC the Greco-Macedonian troops took Marakanda."},
+  {"q":"Who led the uprising against the Greco-Macedonian invaders?","o":["Spitamenes","Tomyris","Diodotus","Frada"],"a":0,"e":"The Sogdian noble Spitamenes led the uprising and died in 328 BC."},
+  {"q":"Where was Alexandria Eschate built?","o":["By the Zarafshan, near Samarkand","By the Amu Darya, near Termez","By the Syr Darya, near Khujand","In the Nile delta"],"a":2,"e":"Alexandria Eschate (\"Alexandria the Farthest\") was built on the Syr Darya, near Khujand."}
+ ],
+ "33": [
+  {"q":"Which state was Central Asia part of after the death of Alexander?","o":["The Achaemenids","The Kushan state","The Roman Empire","The Seleucid state"],"a":3,"e":"After 323 BC Central Asia was part of the Seleucid state, founded by the general Seleucus."},
+  {"q":"Who founded the Greco-Bactrian state?","o":["Diodotus","Demetrius","Euthydemus","Seleucus"],"a":0,"e":"Around 250 BC Diodotus declared himself king and created the Greco-Bactrian state."},
+  {"q":"Who conquered Greco-Bactria in the 140s–130s BC?","o":["The Parthians","The Xiongnu","The Yuezhi","The Romans"],"a":2,"e":"The nomadic Yuezhi tribes conquered Greco-Bactria."}
+ ],
+ "34": [
+  {"q":"What is the state of Kang called in Chinese sources?","o":["Davan","Kangju","Yuezhi","Guishuang"],"a":1,"e":"In Chinese sources the state of Kang is called Kangju; its centre was the Tashkent oasis."},
+  {"q":"Where was the state of Davan located and what was it famous for?","o":["Khorezm, Toprak-kala","The Tashkent oasis, Kanka","Surkhandarya, Dalverzintepa","The Fergana Valley, \"heavenly horses\""],"a":3,"e":"Davan was in the Fergana Valley, was famous for its \"heavenly horses\", and its capital was Ershi."},
+  {"q":"Which famous city of Khorezm flourished in the 2nd–3rd centuries AD?","o":["Toprak-kala","Ershi","Marakanda","Bactra"],"a":0,"e":"Toprak-kala was a city of Khorezm with a magnificent palace (2nd–3rd centuries AD)."}
+ ],
+ "35": [
+  {"q":"Who was the first ruler of the Kushan state?","o":["Kanishka","Vima Kadphises","Kujula Kadphises","Demetrius"],"a":2,"e":"The order of rulers: Kujula Kadphises → Vima Kadphises → Kanishka."},
+  {"q":"Where was the capital of the Kushan state moved under Kanishka?","o":["To Peshawar","To Bactra","To Marakanda","To Pataliputra"],"a":0,"e":"Kanishka moved the capital from Bactria to Peshawar (modern Pakistan)."},
+  {"q":"Which religion that came from India spread widely in Central Asia in the Kushan period?","o":["Christianity","Zoroastrianism","Confucianism","Buddhism"],"a":3,"e":"Buddhism survived in Central Asia until the 8th century AD."}
+ ],
+ "36": [
+  {"q":"When did the Great Silk Road come into being?","o":["In the 2nd century BC","In the 16th century AD","In the 6th century BC","In 1877"],"a":0,"e":"The Great Silk Road appeared in the 2nd century BC and was active until the 16th century AD."},
+  {"q":"Who gave the name \"Silk Road\"?","o":["Zhang Qian","Heinrich Schliemann","Ferdinand Richthofen","Herodotus"],"a":2,"e":"The German geographer F. Richthofen gave the name \"Silk Road\" in 1877."},
+  {"q":"Which product from Fergana was famous along the Great Silk Road?","o":["Silk fabrics","Thoroughbred horses","Rubies","Camels"],"a":1,"e":"Thoroughbred horses were taken from Fergana, camels from Bactria, rubies from Badakhshan and silk from China."}
+ ],
+ "37": [
+  {"q":"According to legend, when was the city of Rome founded?","o":["509 BC","776 BC","753 BC","1200 BC"],"a":2,"e":"According to legend, Romulus and Remus founded Rome in 753 BC."},
+  {"q":"On which river is Rome located?","o":["The Tiber","The Nile","The Danube","The Po"],"a":0,"e":"Rome is on the Apennine Peninsula, on the River Tiber."},
+  {"q":"When was Rome declared a republic?","o":["753 BC","49 BC","29 BC","509 BC"],"a":3,"e":"After the last king, Tarquin the Proud, was driven out, Rome became a republic in 509 BC."}
+ ],
+ "38": [
+  {"q":"How many consuls were elected in the Roman Republic, and for how long?","o":["1, for life","2, for 1 year","3, for 5 years","12, for 1 year"],"a":1,"e":"The People's Assembly elected 2 consuls for 1 year from among the patricians."},
+  {"q":"How many people made up the Roman Senate?","o":["300","500","12","100"],"a":0,"e":"The Senate was made up of 300 people."},
+  {"q":"Where does the modern word \"candidate\" come from?","o":["From the name of the consuls' bodyguards","From the name of the Senate building","From \"candida\", the white clothes of candidates","From the name of the tribunes of the people"],"a":2,"e":"At elections candidates wore white clothes called \"candida\"."}
+ ],
+ "39": [
+  {"q":"Who was the chief god of the Romans?","o":["Mars","Neptune","Mercury","Jupiter"],"a":3,"e":"Jupiter was the chief god of Rome, the equivalent of the Greek Zeus."},
+  {"q":"What were the priestesses who kept the sacred fire burning in the temple of Vesta called?","o":["Vestals","Augurs","Pontiffs","Lictors"],"a":0,"e":"The Vestals kept the sacred fire; the augurs foretold the future from the flight of birds."},
+  {"q":"What was the structure that brought clean water to the city of Rome called?","o":["Forum","Amphitheatre","Aqueduct","Ziggurat"],"a":2,"e":"An aqueduct is a bridge that carries water."}
+ ],
+ "40": [
+  {"q":"Who was the famous general of Carthage?","o":["Scipio","Hannibal","Spartacus","Caesar"],"a":1,"e":"Hannibal crossed the Alps with war elephants and invaded Italy."},
+  {"q":"When was the Battle of Cannae and who won it?","o":["216 BC, Hannibal","202 BC, Scipio","146 BC, Rome","216 BC, Scipio"],"a":0,"e":"In 216 BC Hannibal crushed the Romans near Cannae."},
+  {"q":"Where and by whom was Hannibal defeated?","o":["At Cannae, Caesar","At Carthage, Octavian","At Rome, Pompey","At Zama, Scipio"],"a":3,"e":"In 202 BC Scipio defeated Hannibal near Zama."}
+ ],
+ "41": [
+  {"q":"Who led the largest slave uprising in Rome?","o":["Spitamenes","Brutus","Spartacus","Alaric"],"a":2,"e":"The Spartacus uprising took place in 74–71 BC."},
+  {"q":"In which years was the Spartacus uprising?","o":["74–71 BC","49–44 BC","216–202 BC","31–29 BC"],"a":0,"e":"The uprising began in 74 BC and was put down in the spring of 71."},
+  {"q":"Where was the camp of Spartacus and his supporters?","o":["In the Colosseum","On Mount Vesuvius","In the Alps","On the island of Sicily"],"a":1,"e":"The rebels set up camp on Mount Vesuvius."}
+ ],
+ "42": [
+  {"q":"When was Julius Caesar killed?","o":["49 BC","31 BC","29 BC","44 BC"],"a":3,"e":"In 44 BC senators who supported the republic (among them Brutus) killed Caesar."},
+  {"q":"Who was the first Roman emperor?","o":["Octavian Augustus","Julius Caesar","Mark Antony","Trajan"],"a":0,"e":"In 29 BC Octavian received the title of emperor and the name Augustus."},
+  {"q":"What does the expression \"to cross the Rubicon\" mean?","o":["To be defeated in war","To drown in a river","To make an irreversible decision","To make peace"],"a":2,"e":"In 49 BC Caesar crossed the Rubicon and openly defied the Senate — an irreversible decision."}
+ ],
+ "43": [
+  {"q":"When was the Roman Empire divided into Western and Eastern parts?","o":["330","395","410","476"],"a":1,"e":"In 395, after the death of Emperor Theodosius, the empire was divided in two."},
+  {"q":"Who captured and plundered Rome in 410?","o":["The Goths led by Alaric","The Huns led by Attila","The Vandals","The Persians"],"a":0,"e":"In 410 the Goths led by Alaric captured Rome."},
+  {"q":"When did the Western Roman Empire fall?","o":["395","455","330","476"],"a":3,"e":"476 is the fall of the Western Roman Empire and the end of ancient history."}
+ ],
+ "44": [
+  {"q":"What is the Pantheon?","o":["An amphitheatre for gladiators","The temple of all the gods","The central square of Rome","A water channel"],"a":1,"e":"Pantheon — \"Pan\" (all) + \"theon\" (god), the temple of all the gods."},
+  {"q":"When and where did Christianity appear?","o":["6th century BC, India","1st century AD, Palestine","1st millennium BC, Central Asia","4th century AD, Constantinople"],"a":1,"e":"Christianity appeared in the 1st century AD in Palestine, which was under Roman rule."},
+  {"q":"Which Roman historian wrote about Alexander's campaigns?","o":["Quintus Curtius Rufus","Livy","Plutarch","Herodotus"],"a":0,"e":"Quintus Curtius Rufus is the author of \"The History of Alexander the Great\", an important source for the history of Central Asia."}
+ ]
+}}

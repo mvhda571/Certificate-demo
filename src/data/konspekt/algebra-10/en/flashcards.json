@@ -1,0 +1,95 @@
+{
+ "1": [
+  ["Function","Exactly one y corresponds to each x."],
+  ["y = f(x − a)","The graph shifts a units to the right."],
+  ["y = f(x) + b","The graph shifts b units up."],
+  ["y = −f(x)","Reflection in the x-axis."],
+  ["y = f(−x)","Reflection in the y-axis."],
+  ["y = |f(x)|","The negative part is turned upwards."],
+  ["Inverse function","Swap x and y and find y."],
+  ["Composite function","f(g(x)) — first g, then f."],
+  ["Mistake","Thinking that f(x − a) is a shift to the left."]
+ ],
+ "2": [
+  ["Rational equation","P(x)/Q(x) = 0 → P(x) = 0 and Q(x) ≠ 0."],
+  ["Check","A root that makes the denominator zero is excluded."],
+  ["Interval method","The zeros of the numerator and the denominator are marked on the axis."],
+  ["Zeros of the denominator","Always an open point."],
+  ["Systems","The substitution or addition method."],
+  ["New variable","Denote the repeated expression by t."],
+  ["(x − 2)/(x + 3) = 0","x = 2."],
+  ["Mistake","Multiplying the fraction by the denominator without checking."]
+ ],
+ "3": [
+  ["Irrational equation","The unknown is under a root."],
+  ["Method","Raising both sides to a power."],
+  ["Condition","In √A = B, B ≥ 0 and A ≥ 0."],
+  ["Check","Squaring can produce an extraneous root."],
+  ["√(x + 3) = 2","x = 1."],
+  ["√x = −1","No solutions."],
+  ["New variable","t = √x, t ≥ 0."],
+  ["Mistake","Writing the answer without checking."]
+ ],
+ "4": [
+  ["Exponential function","y = aˣ, a > 0, a ≠ 1."],
+  ["Range","(0, +∞)."],
+  ["a > 1","Increasing."],
+  ["0 < a < 1","Decreasing."],
+  ["Equal bases","aᶠ = aᵍ → f = g."],
+  ["Inequality","When a > 1 the sign is kept, when 0 < a < 1 it changes."],
+  ["Powers","aᵐ · aⁿ = aᵐ⁺ⁿ."],
+  ["Mistake","Not changing the inequality sign when 0 < a < 1."]
+ ],
+ "5": [
+  ["Logarithm","log_a b = c ⇔ aᶜ = b."],
+  ["Conditions","a > 0, a ≠ 1, b > 0."],
+  ["Basic identity","a^(log_a b) = b."],
+  ["Product","log_a(bc) = log_a b + log_a c."],
+  ["Quotient","log_a(b/c) = log_a b − log_a c."],
+  ["Power","log_a bⁿ = n log_a b."],
+  ["New base","log_a b = log_c b / log_c a."],
+  ["lg and ln","lg — base 10, ln — base e."],
+  ["Mistake","Writing log(b + c) as log b + log c."]
+ ],
+ "6": [
+  ["Simplest equation","log_a x = b → x = aᵇ."],
+  ["Equal bases","log_a f = log_a g → f = g > 0."],
+  ["Domain","The expression under the logarithm is positive."],
+  ["Inequality, a > 1","log_a f > log_a g → f > g > 0."],
+  ["Inequality, 0 < a < 1","The sign changes."],
+  ["New variable","t = log_a x."],
+  ["log₂(x − 1) = 3","x = 9."],
+  ["Mistake","Not checking the domain."]
+ ],
+ "7": [
+  ["y = sin x","D = R, E = [−1, 1], T = 2π, odd."],
+  ["y = cos x","D = R, E = [−1, 1], T = 2π, even."],
+  ["y = tan x","x ≠ π/2 + πn, T = π."],
+  ["Period","For sin kx and cos kx, T = 2π/|k|."],
+  ["arcsin a","The angle in [−π/2, π/2] whose sine is a."],
+  ["arccos a","The angle in [0, π] whose cosine is a."],
+  ["arctan a","The angle in (−π/2, π/2) whose tangent is a."],
+  ["arcsin(1/2)","π/6."],
+  ["Mistake","Writing arccos(−a) = −arccos a; the correct answer is π − arccos a."]
+ ],
+ "8": [
+  ["sin x = a","x = (−1)ⁿ arcsin a + πn."],
+  ["cos x = a","x = ± arccos a + 2πn."],
+  ["tan x = a","x = arctan a + πn."],
+  ["Special cases","sin x = 0 → πn; cos x = 0 → π/2 + πn."],
+  ["|a| > 1","sin x = a and cos x = a have no solutions."],
+  ["Reducing to a quadratic","t = sin x or t = cos x, |t| ≤ 1."],
+  ["Homogeneous equation","Dividing by cos x and reducing to tan x."],
+  ["Mistake","Taking only one sign in cos x = a."]
+ ],
+ "9": [
+  ["Classical probability","P(A) = m/n."],
+  ["Addition","Mutually exclusive: P(A + B) = P(A) + P(B)."],
+  ["General addition","P(A + B) = P(A) + P(B) − P(AB)."],
+  ["Independent events","P(AB) = P(A) · P(B)."],
+  ["Opposite event","P(Ā) = 1 − P(A)."],
+  ["Two dice","36 equally likely outcomes."],
+  ["Sum 7","6/36 = 1/6."],
+  ["Mistake","Multiplying when the events are not independent."]
+ ]
+}

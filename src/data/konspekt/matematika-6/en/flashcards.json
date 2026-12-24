@@ -1,0 +1,114 @@
+{
+ "1": [
+  ["Algebraic expression","An expression containing a letter: x + 1, 5q, n − 4. The letter is an unknown number."],
+  ["“more than” and “times as many”","“more than” — addition (x + 3), “times as many” — multiplication (3x)."],
+  ["How is 5 × q written?","5q. And 1 × q is written simply as q."],
+  ["Rule for like terms","Only terms with the same letter are added and subtracted: 7b − 2b = 5b."],
+  ["Mistake: 6a + 4 = 10a","Terms with and without a letter cannot be added. 6a + 4 stays as it is."],
+  ["Value of an expression","A number is put in place of the letter: if m = 3, then 4m + 1 = 4 × 3 + 1 = 13."],
+  ["Mistake: 3a when a = 5","3a = 3 × 5 = 15, not “35”."],
+  ["Rule for solving an equation","We leave the letter alone by doing the inverse operation: subtraction for addition, division for multiplication."],
+  ["Reverse order","The last operation done is undone first: 3x + 2 = 11 → 3x = 9 → x = 3."]
+ ],
+ "2": [
+  ["Multiplying fractions","Numerator by numerator, denominator by denominator: 2/5 × 3/4 = 6/20 = 3/10."],
+  ["Reciprocal","The number turned upside down: the reciprocal of 3/7 is 7/3, 5 has the reciprocal 1/5."],
+  ["Rule for division","The first stays the same, the sign ÷ becomes ×, the second is flipped."],
+  ["“Keep — change — flip”","3/5 ÷ 1/2 = 3/5 × 2/1 = 6/5."],
+  ["Fraction ÷ natural number","4/7 ÷ 2 = 4/7 × 1/2 = 2/7."],
+  ["Natural number ÷ fraction","3 ÷ 1/4 = 3 × 4 = 12 (3 contains 12 quarters)."],
+  ["Mistake: flipping the first fraction","Only the divisor (the second number) is flipped."],
+  ["Check yourself","If you divide by a fraction less than 1, the answer gets larger: 5 ÷ 1/2 = 10."],
+  ["A part “of the rest”","First find the rest: 1 − 1/3 = 2/3, then 1/2 of it = 1/3."]
+ ],
+ "3": [
+  ["Ratio","It compares quantities in parts: 2 pears, 5 apples → pears : apples = 2 : 5."],
+  ["Order matters","The number for the word said first is written first: apples : pears = 5 : 2."],
+  ["Ratio and fraction","If pears : apples = 2 : 5, then pears are 2/5 of the apples and 2/7 of all the fruit."],
+  ["Simplifying a ratio","Both sides are divided by the same number: 6 : 15 = 2 : 5."],
+  ["The “1 part” method","If 3 parts = 18, then 1 part = 6, 5 parts = 30."],
+  ["Ratio of three quantities","Bring the common quantity to the LCM: A : B = 1 : 2, B : C = 3 : 4 → 3 : 6 : 8."],
+  ["If only one changes","The second quantity does not change — make its parts equal."],
+  ["If one gives to the other","The sum does not change — make the total numbers of parts equal."],
+  ["If the same is added to both","The difference does not change (for example, in age problems) — make the parts of the difference equal."]
+ ],
+ "4": [
+  ["Per cent","One hundredth: 1% = 1/100. The whole is always 100%."],
+  ["Per cent — fraction — decimal","75% = 3/4 = 0.75; 40% = 2/5 = 0.4."],
+  ["The “1%” method","First find 1%, then multiply by the percentage you need: 7% of 300 = 3 × 7 = 21."],
+  ["Discounted price","The part paid is 100% − discount: 10% discount → 90% is paid."],
+  ["Finding the number itself","Part ÷ per cent × 100: if 30 is 60%, the whole = 30 ÷ 60 × 100 = 50."],
+  ["Percentage change","Change ÷ original amount × 100%: from 40 to 50 → 10 ÷ 40 × 100% = 25%."],
+  ["Mistake: dividing by the new number","We always divide by the original number."],
+  ["Percentage of the rest","20% was spent; 50% of the rest is 80% × 50% = 40% of the total."],
+  ["An increase followed by a decrease","100 → 10% increase, 110 → 10% decrease, 99. The result is not equal to the original number."]
+ ],
+ "5": [
+  ["Angles on a straight line","Their sum is 180°: the angle next to 120° is 60°."],
+  ["Angles around a point","Their sum is 360°: 100°, 150° and x → x = 110°."],
+  ["Vertical angles","Angles opposite each other where two straight lines intersect are equal."],
+  ["Angles of a triangle","Their sum is 180°: 30° and 100° → the third is 50°."],
+  ["Equilateral triangle","Each angle is 180° ÷ 3 = 60°."],
+  ["Isosceles triangle","The two base angles are equal. Vertex angle 20° → base angles (180° − 20°) ÷ 2 = 80°."],
+  ["Parallelogram and rhombus","Opposite angles are equal, the sum of neighbouring angles is 180°."],
+  ["Trapezium","The sum of the two angles at one lateral side is 180°."],
+  ["Plan for a hard problem","Write the angles on the drawing, mark the equal sides, start with a triangle that has two known angles."]
+ ],
+ "6": [
+  ["Circumference and disc","The circumference is the boundary line (a ring), the disc includes the inside (a coin)."],
+  ["Radius and diameter","d = 2r: if r = 4 cm, then d = 8 cm."],
+  ["π (pi)","The ratio of the circumference to the diameter: ≈ 3.14 or 22/7."],
+  ["Circumference","C = πd = 2πr. d = 2 cm → 3.14 × 2 = 6.28 cm."],
+  ["Area of a circle","S = πr². r = 2 cm → 3.14 × 4 = 12.56 cm²."],
+  ["Perimeter of a semicircle","πd ÷ 2 + d — do not forget to add the diameter."],
+  ["Perimeter of a quarter circle","πd ÷ 4 + 2r — the two radii are part of the perimeter too."],
+  ["Which π?","If r or d is divisible by 7 — 22/7, otherwise 3.14 (use the value given in the problem)."],
+  ["Compound figure","Shaded area = large area − small area."],
+  ["Units","Area is in cm² (the formula has r²), length is in cm (the formula has no square)."]
+ ],
+ "7": [
+  ["Speed","Speed = distance ÷ time: 100 km in 2 h → 50 km/h."],
+  ["Distance","Distance = speed × time: 40 km/h × 2 h = 80 km."],
+  ["Time","Time = distance ÷ speed: 90 km ÷ 30 km/h = 3 h."],
+  ["The D–S–T triangle","D (distance) at the top, S (speed) and T (time) at the bottom. Side by side — multiplication, one above the other — division."],
+  ["Watch the units","If the speed is in km/h, the time is in hours: 15 min = 0.25 h."],
+  ["Average speed","Total distance ÷ total time."],
+  ["Mistake: averaging the speeds","(v₁ + v₂) ÷ 2 is usually not the average speed — the times are different."],
+  ["Towards each other / in opposite directions","The speeds are added: 4 and 6 km/h → the distance changes by 10 km every hour."],
+  ["Catching up","The speeds are subtracted: 50 and 30 km/h → the gap shrinks by 20 km every hour."]
+ ],
+ "8": [
+  ["Volume","How many unit cubes fit inside a solid: cubes in one layer × number of layers."],
+  ["Cuboid","A brick-shaped solid (a rectangular parallelepiped)."],
+  ["Volume of a cuboid","length × width × height: 2 × 3 × 4 = 24 cm³."],
+  ["If the base is known","Volume = base area × height: 10 cm² × 3 cm = 30 cm³."],
+  ["Unknown edge","Volume ÷ product of the other two edges: 60 ÷ (3 × 4) = 5 cm."],
+  ["Volume of a cube","edge × edge × edge: 2 cm → 8 cm³."],
+  ["Litre","1 litre = 1000 cm³."],
+  ["Square root and cube root","√49 = 7 (7 × 7 = 49); 8 has the cube root 2 (2 × 2 × 2 = 8)."],
+  ["The row of cubes","1, 8, 27, 64, 125, 216 — the cubes of the numbers from 1 to 6."],
+  ["Mistake: when an edge becomes 2 times as long","The volume becomes not 2 but 2 × 2 × 2 = 8 times as large."]
+ ],
+ "9": [
+  ["Pie chart","The whole circle is everything (1 or 100%), each part is the share of one group."],
+  ["The largest part","It shows the largest group."],
+  ["Sum of the shares","The sum of all the shares is 1 or 100%."],
+  ["Half and quarter","A half circle = 1/2 = 50%, a quarter circle = 1/4 = 25%."],
+  ["Number in a group","Share × total number: 1/4 of 40 = 10."],
+  ["Unknown share","1 − the other shares: 1 − 1/2 − 1/4 = 1/4."],
+  ["From a part to the whole","Part ÷ share: if a quarter = 25, the whole = 25 ÷ 1/4 = 100."],
+  ["Remember","From the whole to a part we multiply; from a part to the whole we divide by the share."]
+ ],
+ "10": [
+  ["Cone","Its base is 1 circle, its lateral surface is curved and it has an apex (an ice cream cone)."],
+  ["Cylinder","Its bases are 2 circles, its lateral surface is curved (a tin can)."],
+  ["Prism","Its bases are 2 equal polygons, its lateral faces are rectangles (a triangular tent)."],
+  ["Pyramid","Its base is 1 polygon, its lateral faces are triangles meeting at one apex (the pyramids of Egypt)."],
+  ["Cube and cuboid","They are prisms too: 2 equal bases, all faces flat."],
+  ["Net","A solid cut along its edges and laid out flat."],
+  ["Net of a cube","6 equal squares; when folded, no two may overlap."],
+  ["Net of a triangular prism","2 triangles and 3 rectangles."],
+  ["Net of a quadrangular pyramid","1 quadrilateral and 4 triangles."],
+  ["Prism or pyramid?","A prism is the same at the top and the bottom; a “p”yramid has a “p”eak, a single point."]
+ ]
+}

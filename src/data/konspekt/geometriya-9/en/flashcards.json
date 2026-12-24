@@ -1,0 +1,63 @@
+{
+ "1": [
+  ["Similar triangles","Their angles are equal and corresponding sides are proportional."],
+  ["Similarity ratio","k = a₁/a."],
+  ["Ratio of the perimeters","k."],
+  ["Ratio of the areas","k²."],
+  ["Test AA","Two angles are equal."],
+  ["Test AA","Two sides are proportional and the angle between them is equal."],
+  ["Test AA","Three sides are proportional."],
+  ["Parallel segment","It cuts off a similar triangle from the triangle."],
+  ["Mistake","Taking the ratio of the areas as k."]
+ ],
+ "2": [
+  ["Translation","(x, y) → (x + a, y + b)."],
+  ["Rotation","Turning by an angle about a centre."],
+  ["Rotation by 90°","(x, y) → (−y, x)."],
+  ["Symmetry","A motion — distances are preserved."],
+  ["Homothety","OA₁ = k · OA."],
+  ["Length under a homothety","It changes by a factor of |k|."],
+  ["Area under a homothety","It changes by a factor of k²."],
+  ["Mistake","Thinking that a homothety is a motion."]
+ ],
+ "3": [
+  ["Cosine rule","c² = a² + b² − 2ab cos C."],
+  ["Sine rule","a/sin A = b/sin B = c/sin C = 2R."],
+  ["Area","S = ½ab sin C."],
+  ["C = 90°","The cosine rule turns into Pythagoras' theorem."],
+  ["cos C < 0","C is an obtuse angle."],
+  ["Solving a triangle","Finding the unknown sides and angles."],
+  ["cos 60°","1/2; cos 120° = −1/2."],
+  ["Mistake","Forgetting the sign in −2ab cos C."]
+ ],
+ "4": [
+  ["Regular polygon","Its sides and angles are equal."],
+  ["Interior angle","180°(n − 2)/n."],
+  ["Central angle","360°/n."],
+  ["Hexagon","a = R."],
+  ["Square","a = R√2, r = a/2."],
+  ["Equilateral triangle","R = a/√3, r = R/2."],
+  ["Number of diagonals","n(n − 3)/2."],
+  ["Mistake","Taking a = r in a hexagon."]
+ ],
+ "5": [
+  ["Circumference","C = 2πR."],
+  ["Area of a circle","S = πR²."],
+  ["Arc length","l = πRα/180°."],
+  ["Area of a sector","S = πR²α/360°."],
+  ["Segment","Sector minus triangle."],
+  ["Ring","π(R² − r²)."],
+  ["π","≈ 3.14."],
+  ["Mistake","Not squaring R in the area."]
+ ],
+ "6": [
+  ["Bisector property","It divides the opposite side in proportion to the adjacent sides."],
+  ["Chords","AE · EB = CE · ED."],
+  ["Tangent and secant","t² = a · b (external part × whole secant)."],
+  ["Right-angled triangle","h² = p · q."],
+  ["Leg","a² = c · p."],
+  ["Generalised Thales' theorem","Parallel lines cut off proportional segments."],
+  ["Bisector, sides 6 and 9","The ratio of the segments is 2 : 3."],
+  ["Mistake","Thinking that a bisector divides the opposite side into equal parts."]
+ ]
+}

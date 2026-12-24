@@ -1,0 +1,87 @@
+{
+ "1": [
+  ["Reference body","The body relative to which motion is observed. Reference frame = reference body + coordinate system + time count (clock)."],
+  ["Motion is relative","A person walking at 1 m/s on a platform moves at 10 + 1 = 11 m/s relative to the Earth."],
+  ["Kinematics","The branch that studies motion without considering its causes (force, mass)."],
+  ["Point mass","A body whose size and shape are not taken into account. Translational motion — all points of the body move in the same way."],
+  ["Trajectory","The line of motion; path s — the length of the trajectory (scalar); displacement — the directed segment joining the initial and final positions (vector)."],
+  ["Vectors are added by the triangle or parallelogram rule","The sum of perpendicular displacements of 4 m and 3 m is not 7 m but 5 m. Subtraction: the tails are placed at one point and a vector is drawn from the tip of the second vector to the tip of the first."],
+  ["Reference frame","A reference body, a coordinate system and a clock."],
+  ["Displacement","The directed segment joining the initial and final positions."],
+  ["Scalar quantity","It has only a numerical value: mass, time, path."],
+  ["Vector quantity","It has a numerical value and a direction: force, velocity, displacement."],
+  ["Projection","The \"shadow\" of a vector on an axis."],
+  ["Galaxy","A system of stars."]
+ ],
+ "2": [
+  ["Uniform motion","The same path is covered in any equal times. Speed: υ = s / t; s = υt; t = s / υ."],
+  ["Units","1 m/s = 3.6 km/h (90 km/h = 25 m/s); 1 km/s = 1000 m/s. Speed is measured with a speedometer."],
+  ["Graphs","In uniform motion υ(t) is a horizontal line and the area under it equals the path; s(t) is a straight line from the origin (the greater the speed, the steeper it is)."],
+  ["Non-uniform motion","The speed changes. Average speed υo‘r = total path / total time. Instantaneous speed is the speed at a given moment: υ ≈ Δs / Δt (Δt is very small)."],
+  ["Uniformly accelerated motion","The speed changes by the same amount in equal times."],
+  ["Acceleration","a = (υ − υ0) / t (m/s²; 1 m/s² = 100 cm/s²). In decelerated motion a < 0."],
+  ["υ(t) graph","A sloping straight line; the area of the trapezium under it equals the path. The s(t) graph is a parabola."],
+  ["Free fall","Motion only under the Earth's attraction. g ≈ 9.8 m/s² (9.83 at the pole, 9.78 at the equator; taken as 10 in problems), always directed downwards."],
+  ["Free fall formulas","υ = υ0 + gt; h = υ0t + gt²/2; when υ0 = 0, υ = gt, h = gt²/2."],
+  ["A body thrown vertically upwards","υ = υ0 − gt; at the highest point υ = 0; time of rise t = υ0/g, height h = υ0²/(2g). The time of fall equals the time of rise, and the body returns with the speed at which it was thrown."]
+ ],
+ "3": [
+  ["Uniform circular motion","Equal arcs are covered in equal times; the magnitude of the velocity does not change, its direction does."],
+  ["Linear speed","υ = Δs / Δt = 2πR / T."],
+  ["Period T","The time of one revolution (s); frequency of rotation ν = 1/T (1/s). Relationship: υ = ωR."],
+  ["Centripetal acceleration","a = υ²/R = ω²R, always directed towards the centre of the circle."],
+  ["Angular velocity","ω = Δφ / Δt = 2π / T (rad/s)"],
+  ["Frequency of rotation","ν = 1/T — the number of revolutions per unit of time"],
+  ["Angle of rotation","Δφ = Δs / R, measured in radians"],
+  ["How many degrees is 1 radian?","≈ 57°."],
+  ["How many radians is 180°?","π rad."],
+  ["Relationship between linear speed and angular velocity","υ = ωR"]
+ ],
+ "4": [
+  ["Dynamics","Studies how changes in motion depend on force and mass. Its basic laws are Newton's three laws (1687)."],
+  ["Force","A vector quantity that describes the action of one body on another and gives acceleration; its unit is N (1 kN = 1000 N); it is measured with a dynamometer."],
+  ["Resultant force","Forces in the same direction are added (3 + 5 = 8 N), opposite forces are subtracted (5 − 3 = 2 N). If the sum is zero, there is equilibrium."],
+  ["Inertia","The property of keeping a state of rest or uniform straight-line motion when other bodies do not act. Braking distance is the path covered while stopping."],
+  ["Newton's first law (law of inertia)","If no force acts on a body or the sum of the forces is zero, it stays at rest or moves uniformly in a straight line."],
+  ["Mass","The measure of inertia (kg). The standard is a platinum-iridium cylinder. Mass of a system m = m1 + m2 + … + mn."],
+  ["Newton's second law","Acceleration is directly proportional to force and inversely proportional to mass: a = F / m, that is, F = ma."],
+  ["Newton's third law (law of reaction)","Two bodies act on each other with forces equal in magnitude and opposite in direction along one straight line: F1 = −F2. Hence a1 / a2 = m2 / m1."],
+  ["Centripetal force","Fi = mυ²/R. Equal and opposite to it is the centrifugal force Fq (water does not spill from a rotating bucket)."],
+  ["Deformation","Elastic (the shape is restored) and plastic (it is not restored). The elastic force is directed opposite to the external force."],
+  ["Hooke's law (1660)","Fel = kΔl; Δl = l − l0 — absolute extension; k = Fel / Δl — stiffness (N/m). The law holds up to the elastic limit."]
+ ],
+ "5": [
+  ["Law of universal gravitation","The force of attraction between two bodies is directly proportional to the product of their masses and inversely proportional to the square of the distance: F = G·m1m2 / r², G = 6.67·10⁻¹¹ N·m²/kg²."],
+  ["Force of gravity","F = mg — the force with which the Earth attracts a body; the body attracts the Earth with the same force."],
+  ["Weight of a body P","The force with which a body acts on its support or suspension; at rest P = mg. The reaction of the support is the reaction force N."],
+  ["Artificial satellite of the Earth","A rocket or spacecraft that orbits the Earth."],
+  ["Cosmic velocities","I — υ = √(gR) ≈ 7.9 km/s (circular orbit); II ≈ 11.2 km/s (escape from the Earth's attraction); III ≈ 16.7 km/s (escape from the Solar System)."],
+  ["Force of friction","F = μN; μ — coefficient of friction."],
+  ["Weightlessness","The state in which the weight of a body is zero: when a = g, P = 0"],
+  ["Reaction force","The reaction of the support on the body."],
+  ["Second cosmic velocity","≈ 11.2 km/s — the speed of escape from the Earth's attraction."]
+ ],
+ "6": [
+  ["Momentum of a body","p = mυ (kg·m/s), a vector."],
+  ["The change in momentum per unit of time equals the acting force","FΔt = Δp (impulse of the force)."],
+  ["Closed system","The bodies interact only with one another, and external forces are balanced."],
+  ["Law of conservation of momentum","In a closed system the sum of the momenta does not change: m1υ1 + m2υ2 = m1υ1′ + m2υ2′."],
+  ["Jet propulsion","The motion of the remaining part of a body in the opposite direction when a part of it is thrown out in one direction: 0 = m1υ1′ + m2υ2′ (balloon, Segner wheel)."],
+  ["Rocket","A flying system that moves by jet force; the basis of space travel."],
+  ["Unit of momentum","kg·m/s."],
+  ["Impulse of a force","FΔt — equals the change in the momentum of the body."],
+  ["What is the sum of the momenta after a collision in a closed system?","It does not change."],
+  ["Examples of jet propulsion","Rocket, balloon, Segner wheel."]
+ ],
+ "7": [
+  ["Mechanical work","A = Fs·cos α (J; 1 kJ = 10³ J, 1 MJ = 10⁶ J)."],
+  ["Energy","The ability of a body to do work (J). Types: mechanical, thermal, electrical, light, nuclear, chemical."],
+  ["Potential energy","Energy that depends on the relative position of bodies: Ep = mgh; for a deformed spring Ep = kx²/2."],
+  ["Kinetic energy","The energy of motion: Ek = mυ²/2. Work equals the change in kinetic energy: A = Ek2 − Ek1."],
+  ["Law of conservation of mechanical energy","In a closed system without friction Ek + Ep = const (in a falling body Ep → Ek, in a body thrown up the reverse)."],
+  ["Power","N = A / t (W; 1 W = 1 J/s; named after J. Watt). A = Nt; units of energy — watt-second (W·s), kW·h."],
+  ["Efficiency","η = Afoydali / Asarflangan · 100% (Afoydali — useful work, Asarflangan — work spent)."],
+  ["Absolute error","The difference between the measured value and the average."],
+  ["Energy of a deformed spring","Ep = kx²/2"]
+ ]
+}

@@ -1,0 +1,74 @@
+{"topics": {
+ "1": [
+  {"q":"How many straight lines pass through 2 points?","o":["Infinitely many","None","1","2"],"a":2,"e":"An axiom."},
+  {"q":"At how many points at most do two different straight lines intersect?","o":["1","2","3","Infinitely many"],"a":0,"e":"There cannot be more than one common point."},
+  {"q":"How many starting points does a ray have?","o":["Infinitely many","None","Two","One"],"a":3,"e":"A line segment, however, has two endpoints."},
+  {"q":"AB = 14 cm, the point C is on the segment AB, AC = 5 cm. How many centimetres is CB?","o":["5 cm","9 cm","7 cm","19 cm"],"a":1,"e":"14 − 5 = 9."},
+  {"q":"M is the midpoint of the segment AB, AM = 4.5 cm. How many centimetres is AB?","o":["4.5 cm","9 cm","2.25 cm","6.5 cm"],"a":1,"e":"AB = 2 · AM."},
+  {"q":"The point C is on the segment AB, AC = 3 cm, CB = 8 cm. How many centimetres is AB?","o":["5.5 cm","24 cm","5 cm","11 cm"],"a":3,"e":"AC + CB = 11."},
+  {"q":"AB = 20 cm, M is the midpoint, N is the midpoint of AM. How many centimetres is AN?","o":["5 cm","2.5 cm","15 cm","10 cm"],"a":0,"e":"AM = 10, AN = 5."},
+  {"q":"AB = 16 cm, the point C is on the segment AB, AC = 6 cm. How many centimetres is CB?","o":["22 cm","6 cm","10 cm","8 cm"],"a":2,"e":"16 − 6 = 10."},
+  {"q":"M is the midpoint of the segment AB, AM = 5.5 cm. How many centimetres is AB?","o":["7.5 cm","2.75 cm","11 cm","5.5 cm"],"a":2,"e":"AB = 2 · AM."},
+  {"q":"The point C is on the segment AB, AC = 4 cm, CB = 9 cm. How many centimetres is AB?","o":["13 cm","36 cm","6.5 cm","5 cm"],"a":0,"e":"AC + CB = 13."}
+ ],
+ "2": [
+  {"q":"What kind of angle is an angle of 120°?","o":["Acute","Right","Straight","Obtuse"],"a":3,"e":"Between 90° and 180°."},
+  {"q":"Which statement about vertical angles is correct?","o":["One is greater than the other","They are equal","Their sum is 90°","Their sum is 180°"],"a":1,"e":"Opposite angles are equal."},
+  {"q":"How many degrees is the angle adjacent to an angle of 48°?","o":["48°","132°","312°","42°"],"a":1,"e":"180° − 48°."},
+  {"q":"How many degrees is one of the angles formed by the bisector of an angle of 80°?","o":["80°","100°","20°","40°"],"a":3,"e":"80° ÷ 2."},
+  {"q":"The sum of two vertical angles is 100°. How many degrees is each?","o":["50°","80°","100°","130°"],"a":0,"e":"Vertical angles are equal."},
+  {"q":"One of two adjacent angles is 20° greater than the other. How many degrees is the greater one?","o":["160°","110°","100°","80°"],"a":2,"e":"x + x + 20 = 180, x = 80."},
+  {"q":"When two straight lines intersect, one angle is 35°. How many degrees is the angle adjacent to it?","o":["35°","55°","145°","290°"],"a":2,"e":"180° − 35°."},
+  {"q":"How many degrees is the angle adjacent to an angle of 55°?","o":["125°","305°","55°","35°"],"a":0,"e":"180° − 55°."},
+  {"q":"How many degrees is one of the angles formed by the bisector of an angle of 86°?","o":["94°","21.5°","86°","43°"],"a":3,"e":"86° ÷ 2."},
+  {"q":"The sum of two vertical angles is 110°. How many degrees is each?","o":["125°","55°","110°","70°"],"a":1,"e":"Vertical angles are equal."}
+ ],
+ "3": [
+  {"q":"Which test is congruence by two sides and the angle between them?","o":["The AAA test","Test 1 (SAS)","Test 3 (SSS)","Test 2 (ASA)"],"a":1,"e":"The angle is between the sides."},
+  {"q":"Are triangles with three equal angles always congruent?","o":["Only if they are isosceles","Only if they are right-angled","Yes, always","None"],"a":3,"e":"There is no AAA test."},
+  {"q":"What is the segment drawn from a vertex to the midpoint of the opposite side?","o":["Median","Bisector","Altitude","Diagonal"],"a":0,"e":"A median goes to the midpoint."},
+  {"q":"The perimeter of an isosceles triangle is 30 cm and its base is 8 cm. How many centimetres is the lateral side?","o":["8 cm","10 cm","11 cm","26 cm"],"a":2,"e":"(30 − 8) ÷ 2."},
+  {"q":"The lateral side of an isosceles triangle is 7 and its base is 5. What is its perimeter?","o":["12","21","19","17"],"a":2,"e":"7 + 7 + 5."},
+  {"q":"The perimeter of an equilateral triangle is 27. What is its side?","o":["9","27","18","12"],"a":0,"e":"27 ÷ 3."},
+  {"q":"The vertex angle of an isosceles triangle is 40°. How many degrees is a base angle?","o":["80°","40°","140°","70°"],"a":3,"e":"(180° − 40°) ÷ 2."},
+  {"q":"The perimeter of an isosceles triangle is 34 cm and its base is 10 cm. How many centimetres is the lateral side?","o":["11.333333 cm","12 cm","10 cm","29 cm"],"a":1,"e":"(34 − 10) ÷ 2."},
+  {"q":"The lateral side of an isosceles triangle is 8 and its base is 6. What is its perimeter?","o":["20","22","14","24"],"a":1,"e":"8 + 8 + 6."},
+  {"q":"The perimeter of an equilateral triangle is 30. What is its side?","o":["13","20","30","10"],"a":3,"e":"30 ÷ 3."}
+ ],
+ "4": [
+  {"q":"How are two straight lines perpendicular to the same line positioned?","o":["Parallel","Perpendicular","They coincide","They intersect"],"a":0,"e":"The co-interior angles are 90° + 90°."},
+  {"q":"a ∥ b, one of the corresponding angles is 50°. How many degrees is the other?","o":["130°","80°","50°","100°"],"a":2,"e":"Corresponding angles are equal."},
+  {"q":"a ∥ b, one of the co-interior angles is 130°. How many degrees is the other?","o":["230°","42°","50°","130°"],"a":2,"e":"180° − 130°."},
+  {"q":"a ∥ b, one of the alternate interior angles is 65°. How many degrees is the other?","o":["65°","130°","75°","115°"],"a":0,"e":"Alternate interior angles are equal."},
+  {"q":"The co-interior angles are 72° and 113°. Are the lines parallel?","o":["Yes, the sum is 180°","Only if the angles are equal","It cannot be determined","No, the sum is not 180°"],"a":3,"e":"72° + 113° = 185°."},
+  {"q":"a ∥ b, one of the corresponding angles is 55°. How many degrees is the other?","o":["110°","55°","75°","125°"],"a":1,"e":"Corresponding angles are equal."},
+  {"q":"a ∥ b, one of the co-interior angles is 125°. How many degrees is the other?","o":["37°","55°","235°","125°"],"a":1,"e":"180° − 125°."},
+  {"q":"a ∥ b, one of the alternate interior angles is 69°. How many degrees is the other?","o":["111°","138°","71°","69°"],"a":3,"e":"Alternate interior angles are equal."},
+  {"q":"The co-interior angles are 75° and 105°. Are the lines parallel?","o":["Yes, the sum is 180°","It cannot be determined","Only if the angles are equal","No, the sum is not 180°"],"a":0,"e":"75° + 105° = 180°."},
+  {"q":"a ∥ b, one of the corresponding angles is 60°. How many degrees is the other?","o":["70°","61°","60°","120°"],"a":2,"e":"Corresponding angles are equal."}
+ ],
+ "5": [
+  {"q":"Can a triangle be made from segments of 3, 4 and 8 cm?","o":["Yes","Only a right-angled one","No, 3 + 4 < 8","Only an isosceles one"],"a":2,"e":"The triangle inequality does not hold."},
+  {"q":"Two angles of a triangle are 45° and 70°. How many degrees is the third?","o":["65°","66°","245°","115°"],"a":0,"e":"180° − 45° − 70°."},
+  {"q":"Two interior angles of a triangle are 40° and 65°. How many degrees is the exterior angle adjacent to the third?","o":["255°","115°","75°","105°"],"a":3,"e":"The exterior angle = 40° + 65°."},
+  {"q":"The angles of a triangle are in the ratio 2 : 3 : 4. How many degrees is the largest angle?","o":["40°","80°","60°","105°"],"a":1,"e":"1 part = 20°."},
+  {"q":"The hypotenuse of a right-angled triangle is 14 cm and one angle is 30°. How many centimetres is the leg opposite it?","o":["4.666667 cm","7 cm","28 cm","14 cm"],"a":1,"e":"14 ÷ 2."},
+  {"q":"One acute angle of a right-angled triangle is 35°. How many degrees is the other?","o":["35°","125°","145°","55°"],"a":3,"e":"90° − 35°."},
+  {"q":"Two angles of a triangle are 48° and 68°. How many degrees is the third?","o":["64°","116°","244°","110°"],"a":0,"e":"180° − 48° − 68°."},
+  {"q":"Two interior angles of a triangle are 44° and 66°. How many degrees is the exterior angle adjacent to the third?","o":["120°","250°","110°","70°"],"a":2,"e":"The exterior angle = 44° + 66°."},
+  {"q":"The angles of a triangle are in the ratio 1 : 2 : 3. How many degrees is the largest angle?","o":["60°","95°","90°","30°"],"a":2,"e":"1 part = 30°."},
+  {"q":"The hypotenuse of a right-angled triangle is 16 cm and one angle is 30°. How many centimetres is the leg opposite it?","o":["8 cm","16 cm","32 cm","5.333333 cm"],"a":0,"e":"16 ÷ 2."}
+ ],
+ "6": [
+  {"q":"What angle does the perpendicular bisector of a segment make with the segment?","o":["60°","180°","45°","90°"],"a":3,"e":"Perpendicular means 90°."},
+  {"q":"What is a ruler used for in constructions?","o":["To measure angles","Only to draw lines","To draw arcs","To measure length"],"a":1,"e":"No measuring is used."},
+  {"q":"What happens if the radius of the arcs is less than half the segment?","o":["The midpoint is found","The arcs do not intersect","A bisector is formed","A triangle is constructed"],"a":1,"e":"The radius must be greater than half."},
+  {"q":"Into which two angles does a bisector divide an angle of 120°?","o":["60° and 120°","30° and 90°","120° and 120°","60° and 60°"],"a":3,"e":"120° ÷ 2 = 60°."},
+  {"q":"A point on the perpendicular bisector of the segment AB is 7 cm from A. How many centimetres is it from B?","o":["7 cm","3.5 cm","8 cm","14 cm"],"a":0,"e":"A point of the perpendicular bisector is equidistant from the endpoints."},
+  {"q":"Can a triangle with sides 2, 3 and 6 cm be constructed?","o":["Yes, 2 + 3 > 6","Only if they are right-angled","No, 2 + 3 < 6","It cannot be determined"],"a":2,"e":"The triangle inequality."},
+  {"q":"The radius of the arcs must be greater than how many centimetres to bisect a segment of 10 cm?","o":["20 cm","2.5 cm","5 cm","10 cm"],"a":2,"e":"The radius must be greater than half the segment."},
+  {"q":"If a segment of 12 cm is divided by its perpendicular bisector, how many centimetres is each part?","o":["6 cm","4 cm","10 cm","12 cm"],"a":0,"e":"12 ÷ 2."},
+  {"q":"Into which two angles does a bisector divide an angle of 112°?","o":["112° and 112°","28° and 84°","68° and 112°","56° and 56°"],"a":3,"e":"112° ÷ 2 = 56°."},
+  {"q":"A point on the perpendicular bisector of the segment AB is 8 cm from A. How many centimetres is it from B?","o":["9 cm","8 cm","4 cm","16 cm"],"a":1,"e":"A point of the perpendicular bisector is equidistant from the endpoints."}
+ ]
+}}

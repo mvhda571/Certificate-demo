@@ -1,0 +1,51 @@
+{"topics": {
+ "1": [
+  {"q":"What does a reference frame consist of?","o":["A reference body, a coordinate system and a clock","Only a clock","Force and mass","Trajectory and path"],"a":0,"e":"Motion is observed relative to the reference body."},
+  {"q":"Which quantity is a vector?","o":["Mass","Displacement","Time","Path"],"a":1,"e":"A vector has a numerical value and a direction."},
+  {"q":"What is the sum of perpendicular displacements of 3 m and 4 m?","o":["7 m","1 m","5 m","12 m"],"a":2,"e":"√(3² + 4²) = 5 m."},
+  {"q":"What is a body whose size and shape are not taken into account called?","o":["Reference body","Rigid body","Vector","Point mass"],"a":3,"e":"This is a simplified model."},
+  {"q":"What does kinematics study?","o":["Motion without considering its causes","The causes of motion","The equilibrium of bodies","Thermal phenomena"],"a":0,"e":"The causes are studied by dynamics."}
+ ],
+ "2": [
+  {"q":"How many m/s is 90 km/h?","o":["90 m/s","25 m/s","9 m/s","324 m/s"],"a":1,"e":"90 / 3.6 = 25 m/s."},
+  {"q":"Which is the formula for acceleration?","o":["a = s / t","a = υ · t","a = (υ − υ0) / t","a = m / F"],"a":2,"e":"Its unit is m/s²."},
+  {"q":"What path does a body cover in 5 s if it starts from rest with an acceleration of 2 m/s²?","o":["10 m","50 m","5 m","25 m"],"a":3,"e":"s = at²/2 = 2 · 25 / 2 = 25 m."},
+  {"q":"How high does a body thrown vertically upwards at 20 m/s rise (g = 10 m/s²)?","o":["20 m","40 m","10 m","200 m"],"a":0,"e":"h = υ0²/(2g) = 400 / 20 = 20 m."},
+  {"q":"What does the area under the υ(t) graph equal?","o":["Acceleration","The path covered","Time","Force"],"a":1,"e":"This is true for both uniform and uniformly accelerated motion."}
+ ],
+ "3": [
+  {"q":"Which is the formula for centripetal acceleration?","o":["a = υ/R","a = R/υ²","a = υ²/R","a = υ·R"],"a":2,"e":"It is also equal to ω²R."},
+  {"q":"How are period and frequency related?","o":["ν = T","ν = 2πT","ν = T²","ν = 1/T"],"a":3,"e":"The period is the time of one revolution."},
+  {"q":"If a body makes 5 revolutions in 1 s, what is its period?","o":["0.2 s","5 s","0.5 s","2 s"],"a":0,"e":"T = 1/ν = 1/5 = 0.2 s."},
+  {"q":"Which is the relationship between linear speed and angular velocity?","o":["υ = ω/R","υ = ωR","υ = R/ω","υ = ω + R"],"a":1,"e":"ω is the angular velocity, rad/s."},
+  {"q":"What changes in uniform circular motion?","o":["The magnitude of the velocity","The radius of the circle","The direction of the velocity","The period"],"a":2,"e":"The magnitude of the velocity does not change."}
+ ],
+ "4": [
+  {"q":"Which is the formula of Newton's second law?","o":["F = m/a","F = mg/a","F = mυ","F = ma"],"a":3,"e":"Acceleration is directly proportional to force and inversely proportional to mass."},
+  {"q":"If a force of 20 N acts on a body with a mass of 5 kg, what is its acceleration?","o":["4 m/s²","100 m/s²","0.25 m/s²","15 m/s²"],"a":0,"e":"a = F / m = 20 / 5 = 4 m/s²."},
+  {"q":"What are the action and reaction forces like according to Newton's third law?","o":["Equal and in the same direction","Equal and opposite in direction","Different and opposite","One is always zero"],"a":1,"e":"F1 = −F2."},
+  {"q":"Which formula expresses Hooke's law?","o":["Fel = k/Δl","Fel = mg","Fel = kΔl","Fel = μN"],"a":2,"e":"k is the stiffness, N/m."},
+  {"q":"If a spring with a stiffness of 100 N/m is stretched by 0.1 m, what is the elastic force?","o":["1000 N","1 N","100 N","10 N"],"a":3,"e":"F = kΔl = 100 · 0.1 = 10 N."}
+ ],
+ "5": [
+  {"q":"What is the first cosmic velocity?","o":["≈ 7.9 km/s","≈ 11.2 km/s","≈ 16.7 km/s","≈ 3 km/s"],"a":0,"e":"This is the speed of motion around the Earth in a circular orbit."},
+  {"q":"If the distance between two bodies increases 2 times, how does the force of attraction change?","o":["It decreases 2 times","It decreases 4 times","It increases 4 times","It does not change"],"a":1,"e":"The force is inversely proportional to the square of the distance."},
+  {"q":"When is weightlessness observed?","o":["When rising with upward acceleration","When at rest","When moving down with acceleration a = g","When moving uniformly"],"a":2,"e":"P = m(g − a) = 0."},
+  {"q":"Which is the formula for the force of friction?","o":["F = N/μ","F = kΔl","F = ma²","F = μN"],"a":3,"e":"μ is the coefficient of friction."},
+  {"q":"Which type of friction is the smallest?","o":["Rolling","Sliding","Static","All are equal"],"a":0,"e":"That is why ball bearings are used."}
+ ],
+ "6": [
+  {"q":"Which is the formula for the momentum of a body?","o":["p = m/υ","p = mυ","p = mυ²/2","p = Ft²"],"a":1,"e":"Its unit is kg·m/s; it is a vector quantity."},
+  {"q":"What is the momentum of a body with a mass of 2 kg and a speed of 3 m/s?","o":["9 kg·m/s","1.5 kg·m/s","6 kg·m/s","5 kg·m/s"],"a":2,"e":"p = mυ = 2 · 3 = 6 kg·m/s."},
+  {"q":"In which system is the sum of the momenta conserved?","o":["In any system","Only in a system at rest","Only in a single body","In a closed system"],"a":3,"e":"The external forces must be balanced."},
+  {"q":"What motion is a rocket an example of?","o":["Jet propulsion","Oscillatory","Uniform circular","Chaotic"],"a":0,"e":"When one part is thrown out, the remaining part moves in the opposite direction."},
+  {"q":"What is FΔt called in the expression FΔt = Δp?","o":["Power","Impulse of the force","Moment of force","Kinetic energy"],"a":1,"e":"It equals the change in the momentum of the body."}
+ ],
+ "7": [
+  {"q":"Which is the formula for kinetic energy?","o":["Ek = mgh","Ek = kx²/2","Ek = mυ²/2","Ek = mυ"],"a":2,"e":"The energy of motion."},
+  {"q":"What potential energy does a body with a mass of 2 kg have at a height of 5 m (g = 10 m/s²)?","o":["10 J","50 J","20 J","100 J"],"a":3,"e":"Ep = mgh = 2 · 10 · 5 = 100 J."},
+  {"q":"What does 1 W equal?","o":["1 J/s","1 N·s","1 J·s","1 N/m"],"a":0,"e":"Power N = A / t."},
+  {"q":"How does the energy of a freely falling body change?","o":["Kinetic energy turns into potential energy","Potential energy turns into kinetic energy","The total energy increases","Both decrease"],"a":1,"e":"Without friction Ek + Ep = const."},
+  {"q":"If a force is perpendicular to the displacement, what is its work?","o":["Fs","Fs/2","0","2Fs"],"a":2,"e":"A = Fs·cos α, cos 90° = 0."}
+ ]
+}}
