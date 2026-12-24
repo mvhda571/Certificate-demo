@@ -11,6 +11,7 @@ import { V, rnd, rr, setSeed, esc, applyRim, M, shadowDisc, organic, blob, tubeG
 import animals from './animals.js';
 import micro from './micro.js';
 import human from './human.js';
+import extra from './extra.js';
 
 const starStr = n => '★'.repeat(n) + '☆'.repeat(3 - n);
 const TEMPLATE = `<section id="lab" class="lab">
@@ -505,7 +506,7 @@ function checkFind(id, t) {
 /* =====================================================================
    BUILDERS
    ===================================================================== */
-const BUILD = { ...animals, ...micro, ...human };
+const BUILD = { ...animals, ...micro, ...human, ...extra };
 
 function mitoObj(r = 0.22, len = 0.62) {
   const g = new THREE.Group();
@@ -1287,10 +1288,19 @@ on(document, 'fullscreenchange', () => {
 /* ---------- loop ---------- */
 const clock = new THREE.Clock();
 let raf = 0;
+// Sekin qurilmada tasvir aniqligi bosqichma-bosqich tushiriladi, shunda model qotmaydi.
+let slow = 0, frames = 0, warm = 0;
+function adaptQuality(raw) {
+  if (opts.testHook || raw > 0.5 || ++warm < 20) return;
+  slow += raw; if (++frames < 30) return;
+  const avg = slow / frames, pr = renderer.getPixelRatio(); slow = frames = 0;
+  if (avg > 0.036 && pr > 0.75) { renderer.setPixelRatio(Math.max(0.75, pr * 0.78)); resize(); }
+}
 function loop() {
   raf = requestAnimationFrame(loop);
   if (!L || $('lab').hidden) return;
-  const dt = Math.min(clock.getDelta(), 0.05);
+  const raw = clock.getDelta(), dt = Math.min(raw, 0.05);
+  adaptQuality(raw);
   L.t += dt;
   if (L.focus) {
     const d = L.focus.clone().sub(controls.target);

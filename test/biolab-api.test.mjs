@@ -33,8 +33,8 @@ const wrong = (task) => (task.t === 'mcq' ? (task.c + 1) % task.a.length : 'xato
 const perfect = (topic) => topic.tasks.map((task, i) => ({ i, a: correct(task) }));
 
 test('biologiya katalogi: har mavzu to\'g\'ri tuzilgan', () => {
-  assert.equal(catalog.topics.length, 28);
-  assert.equal(new Set(catalog.topics.map((t) => t.id)).size, 28);
+  assert.equal(catalog.topics.length, 35);
+  assert.equal(new Set(catalog.topics.map((t) => t.id)).size, 35);
   for (const topic of catalog.topics) {
     const parts = new Set(topic.parts.map((p) => p.id));
     assert.equal(topic.tasks.length, 5, topic.id);
@@ -75,7 +75,7 @@ test('biologiya lab API: kirish va obuna tekshiriladi', async () => {
   assert.equal((await handleBioLabRequest(get('/api/biolab/catalog'), mockSql(expired))).status, 402);
   const response = await handleBioLabRequest(get('/api/biolab/catalog'), mockSql(student()));
   assert.equal(response.status, 200);
-  assert.equal((await response.json()).topics.length, 28);
+  assert.equal((await response.json()).topics.length, 35);
   const results = await (await handleBioLabRequest(get('/api/biolab/attempts'), mockSql(student()))).json();
   assert.deepEqual(results.results.map((r) => [r.topicId, r.bestStars]), [['yurak', 2]]);
 });

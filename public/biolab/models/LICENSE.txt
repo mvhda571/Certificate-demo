@@ -3,7 +3,7 @@ BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribu
 https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
 Mitsuhashi N. et al. BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids Res. 2009. https://doi.org/10.1093/nar/gkn613
 
-muskul.json shu bazaning GitHub nusxasidagi STL fayllardan tayyorlandi: https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+muskul.json va quloq.json (quloq suprasi) shu bazaning GitHub nusxasidagi STL fayllardan tayyorlandi: https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
 
 O'zgartirishlar: tanlangan a'zolar birlashtirildi, meshoptimizer bilan soddalashtirildi, koordinatalar 16 bitga kvantlandi (JSON: min, size, p = Uint16 base64 pozitsiyalar, i = indekslar).
 Shu fayllar ham CC BY-SA 2.1 JP litsenziyasi ostida tarqatiladi.
