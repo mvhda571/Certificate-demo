@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { gsap } from 'gsap'
 import { useTranslation } from 'react-i18next'
 import { HiArrowLeft, HiArrowRight, HiBeaker, HiSparkles } from 'react-icons/hi'
+import { gradeLabel } from '../lab/grades'
 import { fetchJson } from '../utils/fetchJson'
 
 // 3D sahna (three.js) bu sahifada yuklanmaydi: mavzu tanlangandagina laboratoriya ochiladi.
@@ -55,7 +56,7 @@ export function ChemistryLabListPage() {
       : !catalog ? <p className="text-sm font-bold text-slate-500">{t('lab.loading')}</p>
       : <div ref={grid} className="space-y-7">
         {grades.map(([grade, list]) => <section key={grade} aria-labelledby={`lab-grade-${grade}`}>
-          <h2 id={`lab-grade-${grade}`} className="text-lg font-bold">{t('lab.gradeHeading', { grade })}</h2>
+          <h2 id={`lab-grade-${grade}`} className="text-lg font-bold">{gradeLabel(t, grade)}</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {list.map((e) => <Link data-topic key={e.id} to={`${LAB_PATH}/${e.id}`} className={card}>
               <div className="flex items-start justify-between gap-3">

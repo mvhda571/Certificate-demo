@@ -56,7 +56,8 @@ export function parseLabAttempt(body) {
   const actions = [];
   for (const action of body.actions) {
     if (action?.type === 'pour' && allowed.has(action.r)) actions.push({ type: 'pour', r: action.r });
-    else if (action?.type === 'heat') actions.push({ type: 'heat' });
+    else if (action?.type === 'heat' || action?.type === 'spark') actions.push({ type: action.type });
+    else if (action?.type === 'flame' && (action.r == null || allowed.has(action.r))) actions.push(action.r == null ? { type: 'flame' } : { type: 'flame', r: action.r });
     else return null;
   }
   const duration = Number(body.durationSec);

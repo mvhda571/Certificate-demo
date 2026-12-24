@@ -1,8 +1,8 @@
 /* Kimyo laboratoriyasi 3D sahnasi: plitkali devor, yorliqlar va ustki qatlamlar. */
 .lab-stage {
   position: relative; height: clamp(400px, 64vh, 660px); overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none;
-  border-radius: 1.5rem; background-color: #e3f5ed;
-  background-image: linear-gradient(#cfeadd 1px, transparent 1px), linear-gradient(90deg, #cfeadd 1px, transparent 1px), linear-gradient(#f8fafc, #e3f5ed);
+  border-radius: 1.5rem; background-color: #8fb3aa;
+  background-image: linear-gradient(rgb(255 255 255 / .22) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / .22) 1px, transparent 1px), radial-gradient(ellipse at 50% 30%, #b9d3cb, #6f968d);
   background-size: 46px 46px, 46px 46px, 100% 100%;
 }
 .dark .lab-stage {

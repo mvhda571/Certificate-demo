@@ -34,7 +34,7 @@ test('kimyo lab API: kirish va obuna tekshiriladi', async () => {
   const response = await handleLabRequest(get('/api/lab/catalog'), mockSql(student()));
   assert.equal(response.status, 200);
   const catalog = await response.json();
-  assert.equal(catalog.experiments.length, 12);
+  assert.equal(catalog.experiments.length, 37);
 });
 
 test('kimyo lab API: noto\'g\'ri so\'rovlar rad etiladi', () => {
