@@ -1,7 +1,7 @@
 // Ona tili va adabiyot: 4–13-variantlar uchun qo'shimcha qoliplar. Hammasi original; qoidalar ona-tili-5…11 konspektlariga mos.
 // Qator: [savol, to'g'ri javob, [uchta xato javob], izoh].
 import { T, tq, stmt, match3 } from './kit.mjs';
-import { s18 } from './more-ona-tili-matn.mjs';
+import { s18, s23 } from './more-ona-tili-matn.mjs';
 const QS = (topic, rows) => rows.map(([q, ok, bad, e]) => T(topic, (r) => tq(r, q, ok, bad, e)));
 
 const IMLO = 'Barcha so‘zlari imlo jihatdan to‘g‘ri yozilgan qatorni toping.';
@@ -183,4 +183,4 @@ const s17 = QS('Mumtoz adabiyot va folklor', [
   ['«Alpomish» dostonida Barchin qo‘ygan shartlar qatoriga kirmaydigan sinovni toping.', 'suzish', ['poyga', 'kurash', 'nishona urish'], 'Barchin shartlari: ot poygasi, kamondan nishona urish va kurash.'],
   ['Gulxaniyning «Zarbulmasal» asarida voqealar kimlar tilidan hikoya qilinadi?', 'qushlar va hayvonlar', ['xon va vazirlar', 'gul va daraxtlar', 'baxshi va shogirdlar'], 'Asar majoziy: yomon amaldorlar qushlar va hayvonlar obrazida tanqid qilingan.']]);
 
-export const onaTili = { 1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8, 9: s9, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18 };
+export const onaTili = { 1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8, 9: s9, 10: s10, 11: s11, 12: s12, 13: s13, 14: s14, 15: s15, 16: s16, 17: s17, 18: s18, 23: s23 };

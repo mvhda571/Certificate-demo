@@ -9,7 +9,7 @@ Har o'rin 13 variantga takrorsiz yetishi kerak: hozir har birida 3 tadan savol b
 - [x] 1–12: jadvaldan yasaladigan qoliplar (to'g'ri/xato yozilgan so'zlar; qo'shib/ajratib/chiziqcha bilan; sinonim/antonim/paronim juftlari; iboralar; uslubiy xato gaplar; tinish belgisi; fe'l shakllari; nisbatlar; kelishiklar; moslashuv/boshqaruv/bitishuv; qo'shma gap turlari; eskirgan so'zlar)
 - [x] 13 va 17: nazariya, mumtoz adabiyot (14–16 yetarli)
 - [x] 18–22: 10 ta original ilmiy-ommabop matn (120–180 so'z, xatboshilari raqamlangan) × 5 savol
-- [ ] 23–27: 10 ta original hikoya parchasi × 5 savol
+- [x] 23–27: 10 ta original hikoya parchasi × 5 savol
 - [ ] 28–32: 10 ta mumtoz she'r parchasi × 5 savol
 - [ ] 33–35: yana 4–5 mavzu
 - [ ] 36–44: har biriga 10 tadan a/b savol

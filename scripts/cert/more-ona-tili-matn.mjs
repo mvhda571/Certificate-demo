@@ -13,7 +13,7 @@ export const s18 = [
     ['Muzning suv yuzasida suzishiga sabab nima?', 'muzning suvdan yengil bo‘lishi', ['suvning doim harakatda bo‘lishi', 'muz ichida havo pufakchalari ko‘pligi', 'ko‘l tubidagi suvning issiqligi'], '2-xatboshi: hajm ortadi, shuning uchun muz suvdan yengil bo‘ladi.'],
     ['Matnda muz nimaga o‘xshatilgan?', 'ko‘rpaga', ['shisha idishga', 'ko‘prikka', 'devorga'], '3-xatboshi: «Muz yuzada ko‘rpa kabi yotadi».'],
     ['4-xatboshidagi «Agar muz cho‘kkanida edi» faraz qilishdan muallifning maqsadi nima?', 'suv xossasining tabiat uchun ahamiyatini ko‘rsatish', ['kelajakda ko‘llar yo‘q bo‘lib ketishidan ogohlantirish', 'muz aslida cho‘kishini isbotlash', 'baliqlarni ko‘paytirish usulini tushuntirish'], 'Teskari holatni tasavvur qildirib, xossaning qanchalik muhimligi ta’kidlangan.'],
-    ['«Injiqlik» so‘zi nima uchun qo‘shtirnoqqa olingan?', 'suvga nisbatan ko‘chma ma’noda qo‘llangani uchun', ['boshqa kishining gapi bo‘lgani uchun', 'eskirgan so‘z bo‘lgani uchun', 'asar nomi bo‘lgani uchun'], 'Injiqlik — odamga xos xususiyat, bu yerda suvning odatdan tashqari xossasi nazarda tutilgan.']]),
+    ['«Injiqlik» so‘zi nima uchun qo‘shtirnoqqa olingan?', 'suvga nisbatan ko‘chma ma’noda qo‘llangani uchun', ['boshqa kishining gapi bo‘lgani uchun', 'eskirgan, bugun ishlatilmaydigan so‘z bo‘lgani uchun', 'asar nomi bo‘lgani uchun'], 'Injiqlik — odamga xos xususiyat, bu yerda suvning odatdan tashqari xossasi nazarda tutilgan.']]),
   info(`(1) Daraxt kesilsa, to‘nkasida ketma-ket halqalar ko‘rinadi. Mo‘tadil iqlimda har yili bitta halqa qo‘shiladi: bahorda och rangli keng qatlam, yoz oxirida to‘q rangli tor qatlam o‘sadi. Halqalarni sanab, daraxtning yoshini bilish mumkin.
 (2) Lekin halqa faqat yoshni aytmaydi. Yog‘in mo‘l kelgan yili daraxt tez o‘sadi va halqa keng bo‘ladi, qurg‘oqchil yili esa ingichka chiqadi. Yong‘in yoki kasallik ham iz qoldiradi. Shu tariqa daraxt o‘ziga xos kundalik yuritadi.
 (3) Bir hududdagi daraxtlarda keng va tor halqalar bir xil tartibda takrorlanadi. Olimlar tirik daraxt halqalarini eski binolardagi yog‘och to‘sinlar bilan solishtirib, o‘sha to‘sin qaysi yili kesilganini aniqlaydilar. Temir yo‘llar shaharlarni bir-biriga bog‘laydi.
@@ -21,7 +21,7 @@ export const s18 = [
     ['Matnga ko‘ra ingichka halqa nimadan darak beradi?', 'yil qurg‘oqchil kelganidan', ['daraxt keksayganidan', 'yog‘in mo‘l bo‘lganidan', 'bahor erta kelganidan'], '2-xatboshi: qurg‘oqchil yili halqa ingichka chiqadi.'],
     ['Eski binodagi to‘sinning kesilgan yili qanday aniqlanadi?', 'halqalari tirik daraxtnikiga solishtiriladi', ['yog‘ochning og‘irligi o‘lchanadi', 'binoni qurgan ustaning yozuvi qidiriladi', 'to‘sinning rangi yangi yog‘ochga qiyoslanadi'], '3-xatboshida halqalar tartibini solishtirish usuli bayon qilingan.'],
     ['Qaysi xatboshida mavzuga aloqasi bo‘lmagan gap qo‘llangan?', '3', ['1', '2', '4'], 'Temir yo‘llar haqidagi gap daraxt halqalari mavzusiga aloqador emas.'],
-    ['«Daraxt o‘ziga xos kundalik yuritadi» gapining ma’nosini toping.', 'Daraxt halqalarida o‘tgan yillar sharoiti iz qoldiradi.', ['Olimlar daraxt haqida har kuni yozib boradilar.', 'Daraxt har kuni bir xil miqdorda o‘sadi.', 'Daraxt po‘stlog‘iga odamlar yozuv qoldiradi.'], 'Yog‘in, qurg‘oqchilik, yong‘in izlari halqalarda saqlanadi — kundalikdagi yozuvdek.'],
+    ['«Daraxt o‘ziga xos kundalik yuritadi» gapining ma’nosini toping.', 'Daraxt halqalarida o‘tgan yillar sharoiti iz qoldiradi.', ['Olimlar har bir daraxt haqida har kuni kuzatuv yozib boradilar.', 'Daraxt har kuni bir xil miqdorda o‘sadi.', 'Daraxt po‘stlog‘iga odamlar yozuv qoldiradi.'], 'Yog‘in, qurg‘oqchilik, yong‘in izlari halqalarda saqlanadi — kundalikdagi yozuvdek.'],
     ['4-xatboshida qanday fikr bildirilgan?', 'Namuna olish daraxtni nobud qilmaydi.', ['Namuna olingan daraxt tez quriydi.', 'Yoshni bilish uchun daraxtni kesish shart.', 'Namuna faqat po‘stloqdan olinadi.'], 'Ingichka namuna olinadi, daraxt yarasini o‘zi bitiradi.']]),
   info(`(1) Ko‘rshapalak ko‘r emas, uning ko‘zi bor. Ammo zim-ziyo g‘orda ko‘zdan foyda kam, shu bois ko‘p turlari yo‘lni quloq yordamida topadi.
 (2) Uchayotgan ko‘rshapalak og‘zi yoki burnidan juda ingichka tovush chiqaradi. Tovush to‘siqqa urilib qaytadi, jonivor aks sadoga qarab narsaning uzoqligini, kattaligini, hatto qaysi tomonga harakatlanayotganini biladi. Bu tovushlarning ko‘pini odam qulog‘i eshitmaydi.
@@ -39,7 +39,7 @@ export const s18 = [
     ['Matnga ko‘ra rasadxona asbobi nega juda katta qurilgan?', 'o‘lchash aniqligini oshirish uchun', ['shaharning ko‘rkini oshirish uchun', 'yulduzlarni kattalashtirib ko‘rish uchun', 'yer ostini tekshirish uchun'], 'Durbin bo‘lmagani uchun aniqlikka asbobni kattalashtirib erishilgan.'],
     ['Matn mazmuniga mos hukmni toping.', 'Jadvalda mingdan ortiq yulduz qayd etilgan.', ['Rasadxona hozirgacha butun saqlangan.', 'Kuzatishlar durbin yordamida olib borilgan.', 'Yil uzunligi bir kunga yaqin xato bilan topilgan.'], '3-xatboshida mingdan ortiq yulduz va bir daqiqaga yaqin farq haqida aytilgan.'],
     ['«Ilm g‘ishtdan mustahkamroq ekan» gapining ma’nosini toping.', 'Bino yo‘qolsa ham, ilmiy meros yashab qoldi.', ['Rasadxona sifatsiz g‘ishtdan qurilgan edi.', 'Olimlar binokorlikni ham yaxshi bilishgan.', 'Jadvallar g‘ishtga o‘yib yozilgani uchun saqlangan.'], 'Bino vayron bo‘ldi, jadvallar esa ko‘chirilib tarqaldi.'],
-    ['2-xatboshining vazifasini toping.', '1-xatboshida aytilgan fikrni izohlash', ['yangi tarixiy shaxsni tanishtirish', '1-xatboshidagi fikrni inkor etish', 'matnni xulosalash'], 'Unda katta asbob nega aniqroq ekani tushuntirilgan.'],
+    ['2-xatboshining vazifasini toping.', '1-xatboshida aytilgan fikrni izohlash', ['matnga yangi tarixiy shaxsni olib kirish', '1-xatboshidagi fikrni inkor etish', 'matnni xulosalash'], 'Unda katta asbob nega aniqroq ekani tushuntirilgan.'],
     ['Matnda keltirilmagan ma’lumotni toping.', 'rasadxonada ishlagan olimlarning ismlari', ['rasadxona qurilgan shahar', 'asbob radiusining taxminiy o‘lchami', 'rasadxona qoldiqlari topilgan davr'], 'Ulug‘bekdan boshqa olimlar tilga olinmagan.']]),
   info(`(1) Yozda shahar markazidan qishloqqa chiqqan odam havo salqinlashganini darrov sezadi. Farq ba’zan besh-olti darajaga yetadi. Olimlar bu hodisani «shahar issiqlik oroli» deb ataydi.
 (2) Sabablardan biri — asfalt va beton. Ular kunduzi quyosh issiqligini yutib, kechasi asta-sekin qaytaradi, shu sababli shaharda tun ham dim o‘tadi. Avtomobillar va konditsionerlarning tashqariga chiqargan issig‘i vaziyatni yanada og‘irlashtiradi.
@@ -49,7 +49,7 @@ export const s18 = [
     ['Matnga ko‘ra daraxt havoni qanday sovitadi?', 'namni bug‘latib va soya tashlab', ['issiq havoni yutib va changni ushlab', 'shamolni kuchaytirib va yomg‘ir chaqirib', 'tuproqni quritib va barg to‘kib'], '3-xatboshida bug‘lanish va soya tilga olingan.'],
     ['Muallif konditsionerga qanday munosabatda?', 'Uni muammoning to‘liq yechimi deb bilmaydi.', ['Uni har bir ko‘chaga o‘rnatishni taklif qiladi.', 'Uni daraxtdan foydaliroq deb hisoblaydi.', 'Uning issiqlikka ta’siri yo‘q deb o‘ylaydi.'], 'Konditsioner xonani sovitib, ko‘chani isitadi — 4-xatboshi.'],
     ['«Shahar issiqlik oroli» birikmasida «orol» so‘zi nimani anglatadi?', 'atrofidan issiqroq bo‘lgan hududni', ['suv bilan o‘ralgan quruqlikni', 'shahar markazidagi bog‘ni', 'aholisi kam bo‘lgan joyni'], 'Ko‘chma ma’no: shahar salqinroq atrof ichida ajralib turadi.'],
-    ['Matnning asosiy fikrini toping.', 'Shaharni salqin saqlashda daraxtlar hal qiluvchi ahamiyatga ega.', ['Odamlar shahardan qishloqqa ko‘chib ketishi kerak.', 'Asfalt yo‘llarning hammasini olib tashlash zarur.', 'Tomni oq rangga bo‘yash daraxt ekishdan muhimroq.'], '4-xatboshi: ko‘chani daraxtzor qilish — zarurat.']]),
+    ['Matnning asosiy fikrini toping.', 'Shaharni salqin saqlashda daraxtlar juda muhim.', ['Odamlar shahardan qishloqqa ko‘chib ketishi kerak.', 'Asfalt yo‘llarning hammasini olib tashlash zarur.', 'Tomni oq rangga bo‘yash daraxt ekishdan muhimroq.'], '4-xatboshi: ko‘chani daraxtzor qilish — zarurat.']]),
   info(`(1) Biz umrimizning qariyb uchdan bir qismini uyquda o‘tkazamiz. Bir qarashda bu bekor ketgan vaqtdek tuyuladi. Tadqiqotlar esa aksini ko‘rsatmoqda: tana dam olayotganda miya ishlashda davom etadi.
 (2) Kunduzi o‘rganilgan ma’lumot uyqu paytida saralanadi va mustahkamlanadi. Tajribalarda yangi so‘zlarni yodlab, so‘ng yaxshi uxlagan talabalar tuni bilan bedor o‘tirganlarga qaraganda ko‘proq so‘zni eslagan.
 (3) O‘smirlarga sutkada sakkiz-o‘n soat uyqu tavsiya etiladi. Biroq telefon ekranining yorug‘ligi miyaga «hali kunduz» degan xabar yuboradi, natijada uyqu keltiruvchi modda kechroq ajraladi.
@@ -67,12 +67,12 @@ export const s18 = [
     ['Asalarilar nega sharbatni qanotlari bilan yelpiydi?', 'ortiqcha suvini bug‘latish uchun', ['uyaga havo kiritish uchun', 'boshqa hasharotlarni haydash uchun', 'sharbat hidini tarqatish uchun'], '3-xatboshi: yelpib, ortiqcha suvini bug‘latadi.'],
     ['Muallif asalning donador bo‘lib qolishi haqida qanday fikrda?', 'Bu — tabiiy hol.', ['Bu — sifatsizlik belgisi.', 'Bu — achish boshlanishi.', 'Bu — shakar qo‘shilganining dalili.'], '4-xatboshi: buzilgani emas, tabiiy hol.'],
     ['«Bu tabiiy konserva» deyilganda nima nazarda tutilgan?', 'mum bilan yopilgan katakcha', ['maqbaradan topilgan idish', 'gul ichidagi sharbat', 'ochiq qolgan asal idishi'], 'Katakcha mum qopqoq bilan yopilib, asal saqlanadi.'],
-    ['Matnda qaysi savolga javob berilmagan?', 'Bitta asalari umri davomida qancha asal yig‘adi?', ['Ochiq qolgan asal nega achiydi?', 'Asal nega yillab buzilmaydi?', 'Tayyor asal uyada qanday saqlanadi?'], 'Yig‘iladigan asal miqdori haqida ma’lumot yo‘q.']]),
+    ['Matnda qaysi savolga javob berilmagan?', 'Bitta asalari umri davomida qancha asal yig‘adi?', ['Qopqog‘i ochiq qolgan asal nega suyulib, achiy boshlaydi?', 'Asal nega yillab buzilmaydi?', 'Tayyor asal uyada qanday saqlanadi?'], 'Yig‘iladigan asal miqdori haqida ma’lumot yo‘q.']]),
   info(`(1) Qog‘oz Xitoyda kashf etilgan. VIII asrda bu hunar Samarqandga yetib keldi va shahar tez orada qog‘ozi bilan nom qozondi.
 (2) Samarqandlik ustalar tut daraxti novdalarining ichki po‘stlog‘idan foydalanishgan. Po‘stloq qaynatilgan, suv tegirmoni harakatga keltirgan to‘qmoqlar bilan uzoq tuyilgan, so‘ng to‘rli qolipda yupqa yoyib quritilgan. Oxirida varaq silliq tosh yoki chig‘anoq bilan ishqalab sayqallangan.
 (3) Sayqallangan qog‘ozda qamish qalam ravon yurgan, siyoh yoyilib ketmagan. Shu bois xattotlar uni juda qadrlagan. Bugungi bosma qog‘oz arzon, ammo tarkibidagi moddalar tufayli bir necha o‘n yilda sarg‘ayib, mo‘rtlashishi mumkin. Tut qog‘ozi esa asrlarga chidagan.
 (4) Bugun Samarqand yaqinidagi ustaxonada bu hunar qayta tiklangan. Sayyohlar charxpalak ovozini tinglab, varaq qanday tug‘ilishini ko‘radilar. Qadimiy kitoblarni ta’mirlashda ham shunday qog‘oz asqotadi.`, [
-    ['Samarqand qog‘ozi nimadan tayyorlangan?', 'tut novdasining po‘stlog‘idan', ['qamish poyasidan', 'paxta tolasidan', 'tut bargidan'], '2-xatboshida tut novdalarining ichki po‘stlog‘i ko‘rsatilgan.'],
+    ['Samarqand qog‘ozi nimadan tayyorlangan?', 'tut novdasining po‘stlog‘idan', ['qamish poyasidan', 'paxta tolasidan', 'paxta va tut bargi aralashmasidan'], '2-xatboshida tut novdalarining ichki po‘stlog‘i ko‘rsatilgan.'],
     ['Qog‘oz tayyorlash bosqichlari to‘g‘ri tartibda berilgan qatorni toping.', 'qaynatish, tuyish, yoyib quritish, sayqallash', ['tuyish, qaynatish, sayqallash, yoyib quritish', 'yoyib quritish, qaynatish, tuyish, sayqallash', 'qaynatish, sayqallash, tuyish, yoyib quritish'], 'Tartib 2-xatboshida berilgan.'],
     ['Xattotlar Samarqand qog‘ozini nega qadrlagan?', 'Qalam ravon yurgan va siyoh yoyilmagan.', ['U boshqa qog‘ozlardan arzon bo‘lgan.', 'U turli ranglarda ishlab chiqarilgan.', 'Uni yuvib, qayta ishlatish mumkin bo‘lgan.'], '3-xatboshining birinchi va ikkinchi gaplari.'],
     ['3-xatboshida bosma qog‘oz nima maqsadda tilga olingan?', 'tut qog‘ozining chidamliligini ta’kidlash uchun', ['bosma qog‘ozning tarixini yoritish uchun', 'tut qog‘ozining qimmatligini tanqid qilish uchun', 'bosma kitoblardan voz kechishga chaqirish uchun'], 'Ikki qog‘oz umri qiyoslangan.'],
@@ -82,7 +82,7 @@ export const s18 = [
 (3) Shuning uchun boshlovchi almashib turadi: charchagani orqaga o‘tadi, o‘rnini boshqasi egallaydi. Yosh qushlar yo‘lni kattalarga ergashib o‘rganadi. Turnalar qichqirib uchishi ham bejiz emas — tovush galani tarqalib ketishdan saqlaydi.
 (4) Qushlar yo‘l topishda quyosh, yulduzlar va yerning magnit maydonidan foydalanadi, degan dalillar ko‘p. Shunga qaramay, bu «xarita» qanday ishlashi oxirigacha o‘rganilmagan. Osmondagi oddiy burchak ortida fizika ham, hamjihatlik ham bor.`, [
     ['Orqadagi qush nima hisobiga kamroq kuch sarflaydi?', 'oldingi qush ko‘targan havo oqimi hisobiga', ['boshlovchidan sekinroq uchishi hisobiga', 'quyosh issig‘idan foydalanishi hisobiga', 'qanotining kattaroq bo‘lishi hisobiga'], '2-xatboshida havoning yuqoriga ko‘tarilishi tushuntirilgan.'],
-    ['Boshlovchining almashib turishiga sabab nima?', 'uning boshqalardan ko‘proq charchashi', ['uning yo‘lni bilmasligi', 'yosh qushlarning unga ergashmasligi', 'galaning ikkiga bo‘linishi'], 'Eng og‘ir ish boshlovchiga tushadi, charchagani orqaga o‘tadi.'],
+    ['Boshlovchining almashib turishiga sabab nima?', 'uning boshqalardan ko‘proq charchashi', ['uning yo‘lni bilmasligi', 'yosh qushlarning unga ergashmasligi', 'galaning yo‘lda ikkiga bo‘linib ketishi'], 'Eng og‘ir ish boshlovchiga tushadi, charchagani orqaga o‘tadi.'],
     ['Matnda «oxirigacha o‘rganilmagan» deb nima haqida aytilgan?', 'qushlarning yo‘l topish usuli', ['burchak shaklida uchish foydasi', 'qichqiriqning vazifasi', 'yosh qushlarning ergashishi'], '4-xatboshi: «xarita» qanday ishlashi haqida.'],
     ['1-xatboshidagi so‘roq gapning vazifasini toping.', 'matnda yoritiladigan masalani qo‘yish', ['o‘quvchining bilimini baholash', 'muallifning shubhasini rad etish', 'matnni yakunlash'], 'Keyingi xatboshilar shu savolga javob beradi.'],
     ['Oxirgi gapdagi «hamjihatlik» so‘zi qaysi ma’lumot bilan bog‘liq?', 'og‘ir vazifani navbat bilan bajarish', ['yulduzlarga qarab uchish', 'kuzda issiq o‘lkaga ketish', 'havoning yuqoriga ko‘tarilishi'], 'Boshlovchi almashib, qushlar bir-biriga yordam beradi.']]),
@@ -90,9 +90,133 @@ export const s18 = [
 (2) Plastik chirib tuproqqa aylanmaydi. Quyosh va shamol ta’sirida u tobora mayda bo‘laklarga parchalanadi. Mayda zarralar suvga, undan baliqqa, baliqdan esa dasturxonimizga yetib keladi.
 (3) Qayta ishlash muammoni qisman yengillashtiradi, lekin hamma plastik ham qayta ishlanavermaydi: ayrim turlarini saralash qiyin, iflos idishni esa avval yuvish kerak. Shuning uchun mutaxassislar uchta qadamni aynan shu tartibda tavsiya qiladi: kamroq ishlat, takror ishlat, qayta ishla.
 (4) Buvilarimiz bozorga to‘qima to‘rva bilan borishgan. Biz buni eskilik deb kulganmiz. Endi esa dunyoning katta do‘konlari «ekologik yangilik» deb aynan o‘sha to‘rvani sotmoqda.`, [
-    ['Muallif 1-xatboshida nimani qarshi qo‘ygan?', 'xaltaning xizmat vaqti va axlatda yotish muddatini', ['do‘kon bilan uy orasidagi masofani', 'arzon va qimmat xaltalarni', 'qog‘oz va plastik xaltalarni'], 'O‘n-o‘n besh daqiqa va yuz yillar qiyoslangan.'],
+    ['Muallif 1-xatboshida nimani qarshi qo‘ygan?', 'xaltaning xizmat vaqti va axlatda yotish muddatini', ['do‘kon bilan uy orasidagi masofani', 'arzon va qimmat xaltalarni', 'qog‘oz xaltaning narxi va plastik xaltaning sifatini'], 'O‘n-o‘n besh daqiqa va yuz yillar qiyoslangan.'],
     ['Matnga ko‘ra plastik vaqt o‘tishi bilan nimaga aylanadi?', 'mayda zarralarga', ['unumdor tuproqqa', 'zararsiz gazga', 'suvda eriydigan tuzga'], '2-xatboshi: tobora mayda bo‘laklarga parchalanadi.'],
     ['Mutaxassislar tavsiyasida birinchi o‘rinda nima turadi?', 'plastikni kamroq ishlatish', ['plastikni qayta ishlash', 'plastikni takror ishlatish', 'plastikni saralash'], 'Tartib: kamroq ishlat, takror ishlat, qayta ishla.'],
     ['4-xatboshida qanday ohang sezilib turadi?', 'yengil kinoya', ['tantanavor maqtov', 'qayg‘uli marsiya', 'befarq hisobot'], 'Eskilik deb kulingan to‘rva «yangilik» bo‘lib qaytgani kinoya bilan aytilgan.'],
-    ['Matndan qanday xulosa chiqadi?', 'Muammoni kamaytirish kundalik odatdan boshlanadi.', ['Qayta ishlash muammoni to‘liq hal qiladi.', 'Plastik faqat dengizlar uchun xavfli.', 'Plastikni quyoshda qoldirsa, u zararsizlanadi.'], 'Kamroq ishlatish va to‘rva misoli kundalik tanlov muhimligini ko‘rsatadi.']]),
+    ['Matndan qanday xulosa chiqadi?', 'Muammoni kamaytirish kundalik odatdan boshlanadi.', ['Qayta ishlash bu muammoni o‘zi to‘liq hal qiladi.', 'Plastik faqat dengizlar uchun xavfli.', 'Plastikni quyoshda qoldirsa, u zararsizlanadi.'], 'Kamroq ishlatish va to‘rva misoli kundalik tanlov muhimligini ko‘rsatadi.']]),
+];
+
+const prose = (text, rows) => passage('Badiiy matn tahlili', `Matnni o‘qing va 23–27-topshiriqlarni bajaring.\n\n${text}`, rows);
+export const s23 = [
+  prose(`Zilola kelganida buvisi eski sandiqni ochib o‘tirgan ekan. Sandiqdan naftalin va qurigan rayhon hidi taraldi.
+— Mana bu ro‘molni bobong Buxorodan keltirgan, — dedi buvisi. — Bir marta o‘radim, xolos.
+— Nega? Shunday chiroyli-ku!
+— Asradim-da, bolam. To‘yga o‘rayman dedim, to‘yda yomg‘ir yog‘di. Hayitga dedim, bobong kasal bo‘lib qoldi. Keyin… — Buvisi ro‘molning chetini silab, jim qoldi.
+Zilola ro‘molni yoydi. Yuzi yap-yangi, buklangan joylari esa o‘zidan so‘kilib ketgan edi.
+Buvisi uzoq qarab turdi. So‘ng sandiqning tagidan atlas ko‘ylaklik oldi-da, nabirasiga tutqazdi:
+— Ertagayoq tikuvchiga olib bor. Bayramni kutma.`, [
+    ['Ro‘mol nima sababdan yaroqsiz bo‘lib qolgan?', 'yillab taxlangan holda yotgani uchun', ['ko‘p o‘ralgani uchun', 'to‘yda yomg‘irda ho‘l bo‘lgani uchun', 'yuvganda yirtilgani uchun'], 'Yuzi yangi, faqat buklangan joylari so‘kilgan: u asrab yotqizilgan.'],
+    ['Buvining «Keyin…» deb jim qolishi nimani anglatadi?', 'bobo vafot etganini va xotira og‘irligini', ['voqeaning davomini unutib qo‘yganini', 'nabirasining o‘rinsiz savolidan xafa bo‘lganini', 'ro‘molni kimdir so‘rab olganini'], 'Bobo kasal bo‘lgani aytilib, gap uzilgan: davomi aytilmasa ham tushunarli.'],
+    ['Buvining oxirgi gapi qaysi fikrni ifodalaydi?', 'Yaxshi narsani keyinga qoldirmaslik kerak.', ['Bayramga oldindan tayyorlanish kerak.', 'Eski narsalarni tashlab yuborish kerak.', 'Qimmatbaho matoni sandiqda ehtiyot qilib saqlash kerak.'], '«Bayramni kutma» — buvi o‘z tajribasidan chiqargan xulosa.'],
+    ['Matnda buvi xarakteridagi o‘zgarish qaysi lahzada ko‘rinadi?', 'so‘kilgan ro‘molga uzoq qarab turganidan keyin', ['sandiqni ochib o‘tirganida', 'bobo haqida so‘z boshlaganida', 'nabirasi uyga kirib, sandiq yoniga o‘tirgan paytda'], 'Shundan so‘ng u asrab yurgan atlasni berib yuboradi.'],
+    ['Ro‘mol obrazi nimaning ramzi bo‘lib kelgan?', 'kechiktirilgan quvonchning', ['boylikka o‘chlikning', 'uzoq safar sog‘inchining', 'unutilgan hunarning'], 'Buvi quvonchni «to‘yga», «hayitga» deb qoldiravergan.']]),
+  prose(`Sinfga yangi bola keldi. Ismi Temur ekan. Birinchi kuniyoq hamma uning tuflisiga qaradi: bir poyi qora ip bilan, ikkinchisi jigarrang ip bilan tikilgan edi.
+— Moda shunaqami? — dedi Bahrom orqadan. Kimdir qiqirlab kuldi. Temur eshitmaganga oldi.
+Payshanba kuni jismoniy tarbiya darsida Bahromning krossovkasi og‘zini ochib qoldi. Ertaga musobaqa edi. Bahrom krossovkani tortib-tortib ko‘rdi-yu, devorga suyanib o‘tirib qoldi.
+Temur indamay yoniga cho‘kkaladi. Cho‘ntagidan kichkina g‘altak bilan bigiz chiqardi.
+— Dadam etikdo‘z, — dedi u ip o‘tkaza turib. — Qora ip qolmabdi. Jigarrangiga rozimisan?
+Bahrom qulog‘igacha qizardi. Ertasi kuni u marraga birinchi bo‘lib yetib keldi. Oyog‘idagi krossovkaning bir poyi jigarrang ip bilan tikilgan, u esa ipni hech kimdan yashirmasdi.`, [
+    ['Bahrom nima uchun «qulog‘igacha qizardi»?', 'Temurni masxara qilganidan uyaldi', ['ipning rangi yoqmadi', 'musobaqada yutqazishdan qo‘rqdi', 'yugurib, charchagan edi'], 'U kulgan narsa — har xil ip — endi o‘ziga yordam sifatida taklif qilindi.'],
+    ['Temurning «Jigarrangiga rozimisan?» degan savoli uning qaysi xislatini ko‘rsatadi?', 'kek saqlamasligini', ['maqtanchoqligini', 'qo‘rqoqligini', 'xasisligini'], 'U ta’na qilmaydi, faqat yordam taklif qiladi.'],
+    ['Bahromning ipni yashirmagani nimani bildiradi?', 'uning munosabati o‘zgarganini', ['ip rangini payqamaganini', 'yangi krossovka so‘ramoqchi ekanini', 'modaga ergashganini'], 'Avval kulgan bola endi ipdan uyalmaydi.'],
+    ['Matnda qaysi tafsilot ikki marta qo‘llanib, asar g‘oyasini ochishga xizmat qilgan?', 'rangi har xil ip', ['musobaqa marrasi', 'devorga suyanish', 'orqadan aytilgan gap'], 'Boshida masxara, oxirida minnatdorlik belgisi bo‘lib kelgan.'],
+    ['Matn mazmuniga mos maqolni toping.', 'Yomonlikka yaxshilik — er kishining ishi.', ['Shoshgan qiz erga yolchimas.', 'Ko‘rpangga qarab oyoq uzat.', 'Yer haydasang kuz hayda, kuz haydamasang yuz hayda.'], 'Temur masxaraga yaxshilik bilan javob qaytaradi.']]),
+  prose(`Qishloqqa yo‘l tushadigan bo‘ldi. Muhandis xaritani kapotga yoyib, chizg‘ich bilan to‘g‘ri chiziq tortdi. Chiziq Ernazar otaning yong‘og‘i ustidan o‘tdi.
+— Yangi ko‘chat ekib beramiz, ota. O‘nta, — dedi muhandis.
+Ota xaritaga emas, yong‘oqqa qaradi.
+— O‘nta bo‘lsa, yaxshi. Faqat bittasini bugun ek, o‘g‘lim. Men soyasida bir choy ichay, keyin mana bunisini kesarsan.
+Muhandis kuldi. Keyin kulgisi yuzida qotib qoldi. U yong‘oqqa qaradi: tanasiga uch kishining qulochi yetmas, shoxida bolalar argimchoq solgan, tagidagi so‘rida choynak bug‘lanib turardi.
+U xaritani qayta yoydi. O‘chirg‘ich oldi. Chiziq yong‘oqqa yetganda biroz egildi-yu, aylanib o‘tib, yana to‘g‘rilandi.`, [
+    ['Ernazar ota taklifining asl ma’nosini toping.', 'Ko‘chat katta daraxt o‘rnini darrov bosa olmaydi.', ['O‘nta ko‘chat juda kam, ko‘proq kerak.', 'Choy ichib bo‘lgach, daraxtni kesish mumkin.', 'Ko‘chatlarni muhandis o‘z qo‘li bilan ekib berishi shart.'], 'Bugun ekilgan ko‘chat soyasida choy ichib bo‘lmaydi — ota shuni kinoya bilan anglatadi.'],
+    ['Muhandisning «kulgisi yuzida qotib qolgani» nimani bildiradi?', 'gapning tagidagi haqiqatni tushunganini', ['otaning gapidan ranjiganini', 'qurilish ishlari kechikishidan xavotirga tushganini', 'yong‘oqdan qo‘rqqanini'], 'Shundan keyin u yong‘oqqa razm solib, chizig‘ini o‘zgartiradi.'],
+    ['Matn oxirida nima sodir bo‘ladi?', 'Yo‘l yong‘oqni aylanib o‘tadigan bo‘ladi.', ['Yo‘l qurilishi butunlay to‘xtatiladi.', 'Yong‘oq o‘rniga o‘nta ko‘chat ekiladi.', 'Ota o‘ylab ko‘rib, yong‘oqni kesishga rozi bo‘ladi.'], 'Chiziq daraxt yonida egilib, uni aylanib o‘tgan.'],
+    ['Ota o‘z fikrini qanday yo‘l bilan yetkazadi?', 'hazil aralash qochirim bilan', ['baland ovozda talab qilib', 'boshidan o‘tganini uzoq hikoya qilib', 'idoraga shikoyat yozib'], 'U rozidek ko‘rinib, bajarib bo‘lmaydigan shart qo‘yadi.'],
+    ['Yong‘oq tasviri (qulochga sig‘mas tana, argimchoq, so‘ridagi choynak) nima maqsadda berilgan?', 'daraxt qishloq hayotining bir qismi ekanini ko‘rsatish', ['daraxt qarib, xavfli bo‘lib qolganini bildirish', 'muhandisning xatosini oqlash', 'qishloqda ish yo‘qligini tanqid qilish'], 'Tafsilotlar daraxt atrofida avlodlar hayoti kechayotganini sezdiradi.']]),
+  prose(`Oyim har kuni soat to‘qqizda derazaning chirog‘ini yoqib qo‘yardi. Akam harbiyda edi, qaytishiga hali yarim yil bor.
+— Tok bekorga ketyapti, — derdim men.
+— Ketsa ketar, — derdi oyim.
+Bir kuni kechqurun kuchli shamol turdi, butun mahallada chiroq o‘chdi. Oyim qorong‘ida timirskilanib, eski kerosin chiroqni topdi, shishasini artib, derazaga qo‘ydi.
+Oradan bir soat o‘tib, eshik taqilladi. Ostonada notanish kishi turardi, egni shalabbo.
+— Kechirasizlar, yo‘ldan adashdim. Butun ko‘chada faqat sizlarda chiroq bor ekan.
+Oyim unga choy quydi, akamning choponini berdi. Mehmon ketgach, men derazaga qaradim. Shu kundan boshlab soat to‘qqizda chiroqni o‘zim yoqadigan bo‘ldim.`, [
+    ['Oyim chiroqni nima uchun yoqib qo‘yadi?', 'askar o‘g‘lini kutgani ramzi sifatida', ['ko‘chadan o‘tganlarga yo‘l ko‘rsatish uchun', 'qorong‘idan qo‘rqib, uxlay olmagani uchun', 'kenja farzandi dars qilishi uchun'], 'Akaning harbiydaligi chiroq haqidagi gapdan keyin darrov aytilgan.'],
+    ['«Ketsa ketar» javobidan onaning qanday kayfiyati anglashiladi?', 'uning uchun umid tokdan qimmatroq ekani', ['pulni tejashni bilmasligi', 'farzandining bu gapidan qattiq ranjigani', 'chiroqni o‘chirishni unutgani'], 'Ona izoh bermaydi, lekin odatidan voz kechmaydi.'],
+    ['Notanish kishi voqeasi matnda qanday vazifani bajaradi?', 'chiroq birovga ham najot bo‘lishini ko‘rsatadi', ['akaning qaytib kelganini bildiradi', 'mahallada tunda yurish xavfli ekanini isbotlaydi', 'onaning ehtiyotsizligini fosh etadi'], 'Adashgan odam faqat shu chiroqni ko‘rib, yo‘l topgan.'],
+    ['Hikoya qiluvchi oxirida nega chiroqni o‘zi yoqadigan bo‘ladi?', 'onasining odati ma’nosini tushunadi', ['onasi unga shuni buyuradi', 'adashgan mehmonning qaytib kelishini kutadi', 'tok narxi arzonlashadi'], 'Avval «tok bekorga ketyapti» degan bola endi chiroq qadrini anglagan.'],
+    ['Matnda voqea kimning tilidan hikoya qilingan?', 'oilaning kenja farzandi', ['harbiydagi aka', 'adashgan yo‘lovchi', 'voqeada qatnashmagan muallif'], '«Oyim», «akam», «derdim men» so‘zlari hikoyachi oila farzandi ekanini ko‘rsatadi.']]),
+  prose(`Majlis roppa-rosa uch soat davom etdi. Kun tartibida bitta masala bor edi: «Ish vaqtidan unumli foydalanish».
+Direktor bir soat gapirdi. O‘rinbosari direktorning gapiga qo‘shilishini yana bir soat tushuntirdi. Uchinchi soatda so‘zga chiqqanlar ikkalasiga ham qo‘shildi.
+Qorovul Sotvoldi aka eshikdan bosh suqdi:
+— Kechirasizlar, tashqarida yuk mashinasi turibdi. Uch soatdan beri. Haydovchi: «Imzo qo‘yadigan odam bormi?» deyapti.
+— Ko‘rmayapsizmi, band-ku! — dedi o‘rinbosar.
+— Ko‘ryapman, — dedi Sotvoldi aka. — Unga ham shunday dedim: «Vaqtdan unumli foydalanishyapti», dedim.
+Hech kim kulmadi. Kotiba qalamini to‘xtatib so‘radi:
+— Buni bayonnomaga yozaymi?`, [
+    ['Matndagi kulgi nimaga asoslangan?', 'majlis mavzusi bilan amaldagi ish o‘rtasidagi ziddiyatga', ['haydovchining savodsizligiga', 'kotibaning sekin yozishiga', 'qorovulning ruxsatsiz kirib, majlisni bo‘lib qo‘yganiga'], 'Vaqtni tejash haqida uch soatlab majlis qilinib, ish to‘xtab qolgan.'],
+    ['Sotvoldi akaning oxirgi gapida qaysi ohang bor?', 'kinoya', ['qo‘rquv', 'xushomad', 'afsus'], 'U vaqt bekor ketayotganini teskari ma’noda aytadi.'],
+    ['«Uchinchi soatda so‘zga chiqqanlar ikkalasiga ham qo‘shildi» gapi nimani ko‘rsatadi?', 'chiqishlarda yangi fikr aytilmaganini', ['masala tortishuvsiz, tezda hal etilganini', 'xodimlar qizg‘in bahslashganini', 'direktor fikri rad etilganini'], 'Hamma oldingi gapni takrorlagan.'],
+    ['Kotibaning savoli qanday taassurot uyg‘otadi?', 'rasmiyatchilik haqiqatni payqashga ham xalaqit berishini', ['kotiba qorovulni gapi uchun jazolamoqchi ekanini, unga qarshi chiqishini', 'majlis juda foydali o‘tganini', 'bayonnoma umuman yuritilmaganini'], 'U tanqidning mazmunini emas, yozish-yozmaslikni o‘ylaydi.'],
+    ['Matnda qanday illat tanqid qilingan?', 'ish o‘rniga quruq gapbozlik', ['ichki intizomning qattiqligi', 'haydovchilarning mas’uliyatsizligi', 'qariyalarga hurmatsizlik'], 'Hajviya majlisbozlikni kulgi ostiga oladi.']]),
+  prose(`Shahlo pianino oldida o‘tirib, notaga qarardi. Bir hafta oldin tanlovda ikkinchi o‘rin olgan, shundan beri klavishga qo‘l tekkizmagan edi.
+Pastki qavatdan ovoz keldi. Kimdir xirgoyi qilyapti — o‘sha tanlovda chalgan kuyi. Bir joyida adashdi, qaytadan boshladi. Yana adashdi.
+Shahlo tushib, eshikni qiya ochdi. Oshxonada yangi ko‘chib kelgan qo‘shni ayol pol yuvardi.
+— Voy, xalaqit berdimmi? — dedi ayol xijolat bo‘lib. — Bir hafta oldin devordan eshitilgandi. Har kuni kutaman, chalinmayapti. O‘zimcha eslashga urinyapman-u, o‘rtasi esimdan chiqib qolibdi.
+Shahlo indamay yuqoriga chiqdi. Pianinoning qopqog‘ini ko‘tardi. Derazani ham ochib qo‘ydi.
+Kuy o‘rtasiga yetganda pastda chelakning taqillashi tindi.`, [
+    ['Shahlo nima sababdan bir hafta pianino chalmagan?', 'birinchi o‘rin ololmaganidan ko‘ngli cho‘kkan', ['qo‘lini jarohatlab qo‘ygan', 'yangi tanlov uchun kuy notasini topolmagan', 'qo‘shnilar shovqindan shikoyat qilgan'], 'Tanlovda ikkinchi o‘rin olganidan beri klavishga qo‘l tekkizmagan.'],
+    ['Qo‘shni ayolning gapi Shahloga nimani anglatadi?', 'uning san’ati kimgadir kerakligini', ['tanlov natijasini qayta ko‘rish kerakligini', 'devorlar juda yupqa ekanini', 'kuyni qisqartirish kerakligini'], 'Ayol har kuni kuyni kutgan va o‘zi eslashga uringan.'],
+    ['Shahloning derazani ham ochib qo‘yishidan maqsad nima?', 'kuy pastdagi ayolga yaxshi eshitilishi', ['xonani tezroq shamollatish', 'ko‘chadagi odamlarni uyga taklif qilish', 'ayolning ishiga xalaqit berish'], 'U endi tinglovchisi uchun chaladi.'],
+    ['«Chelakning taqillashi tindi» tafsiloti nimani bildiradi?', 'ayol ishini to‘xtatib, kuyni tinglayotganini', ['ayol xafa bo‘lib, ishini tashlab ketganini', 'polni yuvib tugatganini', 'suv tugab qolganini'], 'Aynan esdan chiqqan joy — kuy o‘rtasida ayol jim bo‘lib quloq soladi.'],
+    ['Matnning asosiy g‘oyasini toping.', 'San’atning qadri o‘rin bilan emas, tinglovchi qalbi bilan o‘lchanadi.', ['Tanlovda birinchi o‘rin olmagan odam musiqani tashlab, boshqa kasb tanlashi kerak.', 'Musiqa bilan shug‘ullanish uchun alohida xona kerak.', 'Qo‘shnilar bilan kelishib yashash har kimning burchi.'], 'Sovrin ko‘nglini to‘ldirmagan qizni oddiy tinglovchining mehri qaytaradi.']]),
+  prose(`Dadam menga soat sovg‘a qildi. «Kech qolmaydigan bo‘lasan endi», dedi. Haqiqatan ham kech qolmay qo‘ydim: soat besh daqiqa oldin yurardi.
+Bir kuni soatni to‘g‘rilab qo‘ydim. Ertasiga darsga kech qoldim, indiniga ham.
+— Soating buzildimi? — so‘radi dadam.
+— Yo‘q, to‘g‘riladim.
+Dadam kulib yubordi.
+— Men uni ataylab oldin yurgizib qo‘ygandim. Bobong menga ham shunday qilgan.
+— Demak, bobom sizni aldagan-da?
+— Aldagan, — dedi dadam. — Yigirma yil. Men ham bilardim aldayotganini. — U soatimni olib, yana besh daqiqa oldinga surdi. — Gap soatda emas, bolam. Kimdir seni kutib qolmasin degan odam shu besh daqiqani o‘zi topadi.`, [
+    ['Bola soatni to‘g‘rilagach, nega darsga kech qola boshladi?', 'Avval uni soatning oldin yurishi qutqarib turgan edi.', ['Soat to‘g‘rilangach, butunlay buzilib qoldi.', 'Dadasi uni ertalab barvaqt uyg‘otmaydigan bo‘lib qoldi.', 'Dars vaqti besh daqiqa oldinga surildi.'], 'Besh daqiqalik zaxira yo‘qolgach, bolaning odati oshkor bo‘ldi.'],
+    ['Dadaning «Men ham bilardim aldayotganini» degan gapi nimani anglatadi?', 'u vaqtida kelishni ongli odatga aylantirgan', ['u otasidan bir umr xafa bo‘lib yurgan', 'u soatni otasidan yashirib to‘g‘rilab qo‘ygan', 'u otasining gapiga ishonmagan'], 'Bilsa ham soatni o‘zgartirmagan, chunki maqsadini tushungan.'],
+    ['«Shu besh daqiqani o‘zi topadi» gapidagi asosiy fikrni toping.', 'Aniqlik boshqalarni hurmat qilishdan boshlanadi.', ['Soatni har kuni tekshirib turish kerak.', 'Har bir ishni besh daqiqada bajarib bo‘lsa bo‘ladi.', 'Shoshilgan odam ko‘proq ish qiladi.'], '«Kimdir seni kutib qolmasin» — boshqaning vaqtini qadrlash.'],
+    ['Matnda qaysi munosabat avloddan avlodga o‘tgani ko‘rsatilgan?', 'farzandga hiyla bilan bo‘lsa ham mas’uliyat o‘rgatish', ['kattalarning gapini tekshirmasdan ishonmaslik', 'qimmatbaho buyumlarni yig‘ish', 'darsga kech qolish odati'], 'Bobo dadaga, dada bolaga bir xil usulni qo‘llagan.'],
+    ['Bola bilan dadaning suhbati qanday ruhda kechadi?', 'samimiy va hazilomuz', ['keskin va tahdidli', 'rasmiy va sovuq', 'g‘amgin va umidsiz'], 'Dada kulib yuboradi, koyimasdan tushuntiradi.']]),
+  prose(`Suv toshqini tungi soat ikkida keldi. Soy bo‘yidagi uylardan odamlar qo‘liga ilingan narsasini olib, tepalikka chopishdi. Kimdir televizor ko‘targan, kimdir gilam.
+O‘qituvchi Hakima opa tepalikka eng oxirida chiqdi. Qo‘ltig‘ida ikki bog‘lam daftar bor edi.
+— Shu paytda-ya, opa! — dedi qo‘shnisi. — Tilla-pilla qoldimi?
+— Qoldi, — dedi Hakima opa hansirab. — Bolalar insho yozgan edi. Hali tekshirmagandim.
+Tongga borib suv qaytdi. Loyqa bosgan sinfxonada dars bo‘lmadi. Hakima opa bolalarni maktab zinasiga o‘tqazib, daftarlarni bittalab tarqatdi. Insho mavzusi doskada emas, muqovaning ustida turardi: «Mening eng qimmat narsam».
+Qo‘shnining o‘g‘li o‘zinikini ochib, qizil siyoh bilan yozilgan bitta so‘zni o‘qidi: «Ishonaman».`, [
+    ['Hakima opa toshqin paytida nimani olib chiqadi?', 'o‘quvchilarining daftarlarini', ['oilaviy taqinchoqlarini', 'maktabning muhim hujjatlarini', 'o‘zi yozgan kitobini'], 'Tilla taqinchoqlari qolgan, qo‘ltig‘ida ikki bog‘lam daftar bor edi.'],
+    ['Odamlarning televizor va gilam ko‘targani nima maqsadda tilga olingan?', 'opaning tanlovini boshqalarnikiga qiyoslash uchun', ['qishloq aholisining boy yashashini ko‘rsatish uchun', 'toshqin kuchsiz bo‘lganini bildirish uchun', 'odamlarni ochko‘zlikda ayblash uchun'], 'Hamma buyum olganda, opa bolalar mehnatini olgan.'],
+    ['Insho mavzusi matn g‘oyasiga qanday bog‘lanadi?', 'Opaning o‘zi eng qimmat narsasi nimaligini amalda ko‘rsatgan.', ['O‘quvchilar uyidagi eng qimmat buyumlar narxini hisoblab yozishgan.', 'Opa mavzuni toshqindan keyin o‘zgartirgan.', 'Mavzu bolalarga juda qiyin bo‘lgan.'], 'Opa uchun eng qimmati — o‘quvchilari va ularning mehnati.'],
+    ['Matn voqealaridan qaysi biri birinchi sodir bo‘lgan?', 'bolalarning insho yozishi', ['odamlarning tepalikka chopishi', 'daftarlarning tarqatilishi', 'suvning qaytishi'], 'Toshqin kelganda insholar allaqachon yozilgan edi.'],
+    ['«Ishonaman» so‘zi qizil siyohda yozilgani nimani bildiradi?', 'opa ishni tekshirib, bolaga ishonch bildirganini', ['bola o‘z inshosiga yashirincha o‘zi baho qo‘yganini', 'insho xatolarga to‘la ekanini', 'daftar boshqa bolaniki ekanini'], 'Qizil siyoh — o‘qituvchi belgisi; baho o‘rniga ishonch so‘zi yozilgan.']]),
+  prose(`Otabek bozorda anor sotardi. O‘n uch yoshda, tarozidan endigina bo‘yi oshgan.
+Qora ko‘zoynakli xaridor to‘xtadi:
+— Shirinmi?
+— Bu yog‘i shirin, — dedi Otabek, — anavi qutidagisi nordonroq.
+Qo‘shni sotuvchi uning yengidan tortdi: «Esing joyidami, hammasi shirin de!»
+Xaridor nordonidan ikki kilo oldi. «Onam nordonini yaxshi ko‘radi», dedi-da, ketdi.
+Bir soatdan so‘ng u yana uch kishini boshlab keldi.
+— Mana shu bola, — dedi u. — Shirinini so‘rasangiz, shirinini beradi.
+Kechga borib Otabekning qutilari bo‘shadi. Qo‘shni sotuvchi anorlarini latta bilan artib, o‘zicha g‘udrandi: «Meniki ham shirin edi-ku…»`, [
+    ['Qo‘shni sotuvchi Otabekka qanday maslahat beradi?', 'mol sifatini yashirishni', ['narxni arzonlashtirishni', 'nordon anorni tashlab yuborishni', 'xaridorga qo‘shimcha anor berishni'], '«Hammasi shirin de!» — yolg‘on gapirishga undash.'],
+    ['Xaridorning uch kishini boshlab kelishiga nima sabab bo‘ldi?', 'bolaning rostgo‘yligi', ['anorning juda arzonligi', 'bolaga rahmi kelgani', 'boshqa sotuvchi yo‘qligi'], 'U «Shirinini so‘rasangiz, shirinini beradi» deydi.'],
+    ['Qo‘shni sotuvchining oxirgi gapidan nima anglashiladi?', 'u mag‘lubiyati sababini tushunib yetmagan', ['u Otabekka yordam bermoqchi', 'uning anorlari chindan ham nordon va chirigan', 'u bozordan butunlay ketmoqchi'], 'U hamon gap anorning shirinligida deb o‘ylaydi, ishonchda ekanini payqamaydi.'],
+    ['«Tarozidan endigina bo‘yi oshgan» tasviri nimaga ishora qiladi?', 'Otabekning hali bola ekaniga', ['tarozining juda balandligiga', 'savdoning yaxshi ketayotganiga', 'Otabekning kasalmandligiga'], 'Yosh bolaning kattadan ko‘ra halolroq chiqqani ta’kidlanadi.'],
+    ['Matn mazmuniga mos maqolni toping.', 'To‘g‘ri o‘zar, egri to‘zar.', ['Tomchi tosh teshar.', 'Suv kelsa simirar, tosh kelsa kemirar.', 'Bugungi ishni ertaga qo‘yma.'], 'Rost gapirgan bolaning savdosi yurishadi.']]),
+  prose(`Tog‘ yo‘lida tuman tushdi. Guruh boshlig‘i Anvar qo‘lini ko‘tardi:
+— To‘xtaymiz. Shu yerda tunaymiz.
+— Cho‘qqi yuz qadam qoldi-ku! — dedi Rustam. — Xarita aytib turibdi. Men boraman.
+— Xarita tumanni bilmaydi, — dedi Anvar.
+Rustam qo‘l siltab, oldinga yurdi. O‘n qadam, yigirma qadam… Oyog‘i ostidan bir tosh ko‘chib, dumalab ketdi. Rustam uning yerga urilganini eshitmoqchi bo‘lib, quloq soldi. Ovoz ancha keyin, juda pastdan keldi.
+Rustam orqaga, o‘z izini paypaslab qaytdi. Chodir oldida Anvar ikkita piyolaga choy quyib o‘tirardi. Ikkinchisini indamay uzatdi.
+Ertalab havo ochildi. Kechagi so‘qmoqning uchi jarlikda tugagan, cho‘qqiga yo‘l esa butunlay boshqa tomondan ketgan ekan.`, [
+    ['Toshning ovozi «juda pastdan» kelishi Rustamga nimani anglatadi?', 'oldinda jarlik borligini', ['cho‘qqiga oz qolganini', 'pastdan yordam kelayotganini', 'yomg‘ir boshlanganini'], 'Ovozning kech va pastdan kelishi chuqurlikni bildiradi.'],
+    ['«Xarita tumanni bilmaydi» gapining ma’nosini toping.', 'Qog‘ozdagi bilim vaziyatni hisobga olmaydi.', ['Xarita noto‘g‘ri chizilgan, uni tashlash kerak.', 'Tumanda xaritani o‘qib bo‘lmaydi.', 'Tog‘da xaritadan foydalanish qat’iyan man etilgan.'], 'Anvar sharoitni xaritadan ustun qo‘yadi.'],
+    ['Anvarning ikkita piyolaga choy quyib o‘tirgani nimadan darak beradi?', 'Rustamning qaytishiga ishonganidan', ['juda chanqaganidan', 'boshqa guruhdan mehmon kutayotganidan', 'Rustamdan xafa ekanidan'], 'U ikkinchi piyolani oldindan tayyorlab qo‘ygan.'],
+    ['Anvar Rustam qaytganda uni koyimaydi. Bu uning qaysi xislatini ko‘rsatadi?', 'vazminligini', ['loqaydligini', 'jur’atsizligini', 'takabburligini'], 'U Rustam xatosini o‘zi anglaganini tushunadi.'],
+    ['Matnning asosiy g‘oyasini toping.', 'Vaqtida to‘xtay bilish ham jasorat.', ['Cho‘qqiga yolg‘iz chiqqan kishi yutadi.', 'Tog‘da faqat xaritaga ishonish kerak.', 'Do‘stning xatosini darrov yuziga solish kerak.'], 'Oldinga intilgan Rustam emas, to‘xtagan Anvar haq bo‘lib chiqadi.']]),
 ];
