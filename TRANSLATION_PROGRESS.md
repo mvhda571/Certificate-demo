@@ -50,7 +50,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | ona-tili-11 | tayyor | tayyor |
 | ona-tili-5 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 |
 | ona-tili-6 | 0/104 mavzu, test 0, karta 0, imtihon 0/2 | 0/104 mavzu, test 0, karta 0, imtihon 0/2 |
-| ona-tili-7 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 | 0/37 mavzu, test 0, karta 0, imtihon 0/2 |
+| ona-tili-7 | tayyor | tayyor |
 | ona-tili-8 | 0/41 mavzu, test 0, karta 0, imtihon 0/2 | 0/41 mavzu, test 0, karta 0, imtihon 0/2 |
 | ona-tili-9 | tayyor | tayyor |
 | ozbekiston-10 | tayyor | tayyor |
@@ -94,3 +94,11 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **ozbekiston-7, 22-mavzu:** matnda Nasaviy asarini 1241-yilda «yozdi», sanalar jadvalida esa shu yili «yoza boshladi» deyilgan.
 - **ozbekiston-7, 28-mavzu:** «Al-jome’ as-sahih»dagi hadislar soni 7275, adabiyot-5 da esa 7397.
 - **ozbekiston-7 va pro-tarix:** Mahmud G‘aznaviy hukmronligi 997–1030 (7-sinf) va 998–1030 (Pro); Shohrux 1409–1447 va 1405–1447; Turk xoqonligining bo‘linishi «VI asrning 80-yillari oxiri» va «603-yil» deb har xil berilgan.
+- **ona-tili-7, 17-mavzu (karta):** «Bosh kelishik qaysi kelishiklar qatorida birinchi? | Birinchi.» — savol noto‘g‘ri tuzilgan.
+- **ona-tili-7, 21-mavzu (karta):** «-da … qanday yoziladi? | -da (asliday)» — «asliday» tushunarsiz (ehtimol «aslidek»).
+- **ona-tili-7, 26-mavzu (karta):** «Kechgacha qadar» — chegara ma’nosi ikki marta berilgan (-gacha va qadar).
+- **ona-tili-7, 37-mavzu:** jadvalda «o‘xshatishqiyoslash» — chiziqcha tushib qolgan («o‘xshatish-qiyoslash»).
+- **ona-tili-8, 4- va 10-mavzu:** 4-mavzuda ilmiy matn ham sub’ektiv, hissiyotga yo‘nalgan «ijodiy-tavsifiy» turga kiritilgan, 10-mavzuda esa ilmiy bayon xolis deyilgan.
+- **ona-tili-8, 15- va 22-mavzu:** «bilim manbai» va «hayot manbayi» — ikki xil imlo.
+- **ona-tili-8, 17-mavzu:** «Gap bo‘laklari:; Bosh bo‘laklar:» — ortiqcha tinish belgisi.
+- **ona-tili-8, 21-mavzu:** «U og‘zi qulog‘ida keldi» ibora-kesimga misol qilingan, lekin gapning kesimi — «keldi».
