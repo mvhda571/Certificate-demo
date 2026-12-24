@@ -6,7 +6,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 ## Kurslar
 | Kurs | ru | en |
 | --- | --- | --- |
-| adabiyot-10 | 0/17 mavzu, test 0, karta 0, imtihon 0/2 | 0/17 mavzu, test 0, karta 0, imtihon 0/2 |
+| adabiyot-10 | tayyor | tayyor |
 | adabiyot-11 | tayyor | tayyor |
 | adabiyot-5 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
 | adabiyot-6 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
@@ -72,3 +72,4 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - `fizika-11`, 6-mavzu: Quyosh uchun T ≈ 6300 K deyilgan. Odatda sirt temperaturasi ≈ 5800 K beriladi. Tarjimada 6300 qoldirildi.
 - `algebra-7`, yakuniy imtihon, «7500 ni minglargacha yaxlitlang» izohi: «Yuzlar raqami 4 — o‘zgarmaydi: 8000» deyilgan. Yuzlar raqami 5, xona 1 ga oshadi; javobning o‘zi (8000) to‘g‘ri.
 - **biologiya-7**, 22-mavzu testi («Qaysi urug‘ eng sekin nafas oladi?»): variantlar orasida urug‘ bo‘lmaganlar bor («Yosh barg», «O‘sayotgan ildiz»). Javob to‘g‘ri, lekin savol «qaysi biri» deb so‘ralgani ma’qul.
+- **adabiyot-10**, 3-mavzu (va imtihon/karta): Turk xoqonligi «545-yilda tashkil topgan» deyilgan; ko'p manbalarda 551–552-yil. 6-mavzu: «Muhokamat ul-lug'atayn» 1498-yil deyilgan; ko'p manbalarda 1499-yil. Darslik bilan solishtirish kerak.
