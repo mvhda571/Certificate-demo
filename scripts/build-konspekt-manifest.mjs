@@ -11,9 +11,12 @@ export function buildManifest() {
   const courses = {};
   for (const item of readdirSync(`${data}konspekt`, { withFileTypes: true })) {
     if (!item.isDirectory()) continue;
+    const langs = ['ru', 'en'].filter((lang) => existsSync(`${data}konspekt/${item.name}/${lang}`));
+    // Pro mashq sahifasi mavzu nomini kurs matnisiz ko'rsatadi, shuning uchun nomning tarjimasi ham shu yerda.
+    const names = item.name.startsWith('pro-') ? langs.map((lang) => [lang, new Map(readCourse(item.name, 1, lang).topics.map(({ id, title }) => [id, { title }]))]) : [];
     courses[item.name] = {
-      langs: ['ru', 'en'].filter((lang) => existsSync(`${data}konspekt/${item.name}/${lang}`)),
-      topics: readCourse(item.name, 1).topics.map(({ id, title, section, flashcards }) => ({ id, title, section, cards: flashcards.length })),
+      langs,
+      topics: readCourse(item.name, 1).topics.map(({ id, title, section, flashcards }) => ({ id, title, section, cards: flashcards.length, ...Object.fromEntries(names.map(([lang, byId]) => [lang, byId.get(id)])) })),
     };
   }
   const curriculum = {};

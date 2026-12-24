@@ -14,20 +14,22 @@ const RETURN_AFTER = 3;
 
 // Birlik (unit) — mustaqil yopiladigan qism: hisobda butun tur, faktda bitta savol.
 const cache = new Map();
-export function loadBank(dir) {
-  if (!cache.has(dir)) {
-    const file = path.join(notesRoot, dir, 'masalalar-bazasi.json');
-    if (!existsSync(file)) return null;
+// Tarjima bazasi tuzilishi o'zbekchasi bilan bir xil: progress kalitlari tilga bog'liq emas. Tarjimasi yo'q til — o'zbekcha.
+export function loadBank(dir, lang = 'uz') {
+  const key = `${dir}:${lang}`;
+  if (!cache.has(key)) {
+    const file = path.join(notesRoot, dir, lang === 'uz' ? '' : lang, 'masalalar-bazasi.json');
+    if (!existsSync(file)) return lang === 'uz' ? null : loadBank(dir);
     const raw = JSON.parse(readFileSync(file, 'utf8'));
     const allCalc = Array.isArray(raw); // matematika bazasi: `c` yo'q, hammasi hisob
-    cache.set(dir, (allCalc ? raw : raw.t).map((topic) => ({
+    cache.set(key, (allCalc ? raw : raw.t).map((topic) => ({
       id: topic.i,
       units: topic.k.flatMap((type, index) => (allCalc || type.c === 1
         ? [{ id: `${topic.i}:${index}`, calc: true, items: type.v }]
         : type.v.map((item, itemIndex) => ({ id: `${topic.i}:${index}:${itemIndex}`, calc: false, items: [item] })))),
     })));
   }
-  return cache.get(dir);
+  return cache.get(key);
 }
 
 // state: { n: javoblar soni, u: { [unit]: yozuv }, last: oxirgi unit, cur: javob kutayotgan savol }.

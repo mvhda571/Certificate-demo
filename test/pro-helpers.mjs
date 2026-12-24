@@ -37,13 +37,13 @@ export function mockSql(account, states = new Map()) {
 export const get = (path) => new Request(`${ORIGIN}${path}`, { headers: { cookie } });
 export const post = (path, body) => new Request(`${ORIGIN}${path}`, { method: 'POST', headers: { cookie, origin: ORIGIN, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
 export const call = async (request, sql) => { const response = await handleContentRequest(request, sql); return { status: response.status, body: await response.json() }; };
-export const practice = (sql, key, topicId, answer) => call(post('/api/pro/practice', { key, topicId, answer }), sql);
+export const practice = (sql, key, topicId, answer, lang) => call(post('/api/pro/practice', { key, topicId, answer, lang }), sql);
 
 export const courses = Object.values(konspektCourses).filter(isPro);
 
 // Yopiq mavzularda bor, ochiq 1-mavzu va mavzu nomlarida yo'q matnlar.
-export function secretsOf(entry) {
-  const [first, ...closed] = loadCourse(entry).topics;
+export function secretsOf(entry, lang) {
+  const [first, ...closed] = loadCourse(entry, lang).topics;
   const open = JSON.stringify([first, entry.course.topics]);
   const texts = closed.flatMap((topic) => [
     ...topic.sections.map((section) => section.body), ...topic.flashcards.flatMap((card) => [card.front, card.back]),

@@ -6,7 +6,7 @@ import { ContentStatus } from '../components/ContentStatus'
 import { MathText } from '../components/MathText'
 import { ProLock } from '../components/ProLock'
 import { SingleQuestion } from '../components/ServerExam'
-import { findKonspektCourse } from '../data/konspekt'
+import { findKonspektCourse, localize } from '../data/konspekt'
 import { apiErrorText } from '../utils/apiErrors'
 import { fetchJson } from '../utils/fetchJson'
 
@@ -24,6 +24,7 @@ function Progress({ progress }) {
 }
 
 function TopicList({ fan, entry }) {
+  const { i18n } = useTranslation()
   const [data, setData] = useState(null)
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)
@@ -35,7 +36,7 @@ function TopicList({ fan, entry }) {
   if (!data) return <section className={panelClass}><ContentStatus error={error} retry={() => { setError(''); setAttempt(value => value + 1) }}/></section>
   return <section className="grid gap-3 md:grid-cols-2">{data.topics.map(topic => <Link key={topic.id} to={`/pro/${fan}/mashq/${topic.id}`} className="card-panel flex items-center gap-4 p-4 transition hover:border-orange-300">
     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-slate-100 text-sm font-black dark:bg-slate-800">{topic.locked ? <HiLockClosed/> : topic.id}</span>
-    <span className="min-w-0 flex-1"><b className="block text-sm">{entry.course.topics.find(item => item.id === topic.id)?.title}</b>{!topic.locked && <span className="mt-2 block"><Progress progress={topic}/></span>}</span>
+    <span className="min-w-0 flex-1"><b className="block text-sm">{localize(entry.course.topics.find(item => item.id === topic.id), i18n.language)?.title}</b>{!topic.locked && <span className="mt-2 block"><Progress progress={topic}/></span>}</span>
   </Link>)}</section>
 }
 
@@ -48,7 +49,8 @@ function ResultNote({ result }) {
   </div>
 }
 
-function Runner({ entry, topicId }) {
+function Runner({ entry, topic, lang }) {
+  const topicId = topic.id
   const { t } = useTranslation()
   // question — ekrandagi savol; next — javobdan keyin serverdan kelgan keyingi holat.
   const [view, setView] = useState(null)
@@ -58,11 +60,11 @@ function Runner({ entry, topicId }) {
   const [attempt, setAttempt] = useState(0)
   useEffect(() => {
     let alive = true
-    send({ key: entry.key, topicId }).then(value => { if (alive) setView(value) }, failure => { if (alive) setError(failure.message) })
+    send({ key: entry.key, topicId, lang }).then(value => { if (alive) setView(value) }, failure => { if (alive) setError(failure.message) })
     return () => { alive = false }
-  }, [entry.key, topicId, attempt])
+  }, [entry.key, topicId, lang, attempt])
 
-  if (error === 'subscription_required') return <section className={panelClass}><ProLock title={entry.course.topics.find(topic => topic.id === topicId)?.title}/></section>
+  if (error === 'subscription_required') return <section className={panelClass}><ProLock title={topic.title}/></section>
   if (!view) return <section className={panelClass}><ContentStatus error={error} retry={() => { setError(''); setAttempt(value => value + 1) }}/></section>
 
   const { question } = view
@@ -72,7 +74,7 @@ function Runner({ entry, topicId }) {
     setSelected(option)
     setError('')
     try {
-      const value = await send({ key: entry.key, topicId, answer: { id: question.id, option } })
+      const value = await send({ key: entry.key, topicId, lang, answer: { id: question.id, option } })
       // Natijasiz javob: savolga boshqa tabda javob berilgan — joriy savolga o'tamiz.
       if (value.result) setNext(value)
       else advance(value)
@@ -92,15 +94,15 @@ function Runner({ entry, topicId }) {
 }
 
 export function ProPracticePage() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { fan, topicId } = useParams()
   const entry = findKonspektCourse('toplam', fan, 'pro')
   if (!entry) return <Navigate to="/pro" replace/>
-  const topic = entry.course.topics.find(item => String(item.id) === topicId)
+  const topic = localize(entry.course.topics.find(item => String(item.id) === topicId), i18n.language)
   if (topicId && !topic) return <Navigate to={`/pro/${fan}/mashq`} replace/>
   return <div className="space-y-6">
     <Link to={topic ? `/pro/${fan}/mashq` : `/pro/${fan}/toplam`} className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft/> {t(topic ? 'pro.practice.backToTopics' : 'pro.collection')}</Link>
     <section className="hero-panel"><p className="eyebrow text-orange-600">{t(`pro.subjects.${fan}`)} · {t('pro.practice.title')}</p><h1 className="page-title">{topic?.title || t('pro.practice.topics')}</h1>{!topic && <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('pro.practice.info')}</p>}</section>
-    {topic ? <Runner key={topic.id} entry={entry} topicId={topic.id}/> : <TopicList key={entry.key} fan={fan} entry={entry}/>}
+    {topic ? <Runner key={`${topic.id}:${i18n.language}`} entry={entry} topic={topic} lang={i18n.language}/> : <TopicList key={entry.key} fan={fan} entry={entry}/>}
   </div>
 }

@@ -94,20 +94,21 @@ const testSubmitSchema = z.object({
 const practiceSchema = z.object({
   key: z.string().max(80),
   topicId: z.number().int(),
+  lang: z.enum(['uz', 'ru', 'en']).default('uz'),
   answer: z.object({ id: z.string().uuid(), option: z.number().int().min(0).max(3) }).optional(),
 });
 
 const courseByKey = (key) => Object.values(konspektCourses).find((item) => item.key === key);
-function practiceBank(key) {
+function practiceBank(key, lang) {
   const entry = courseByKey(key);
-  const bank = isPro(entry) && entry.grade === 'toplam' ? loadBank(entry.dir) : null;
+  const bank = isPro(entry) && entry.grade === 'toplam' ? loadBank(entry.dir, lang) : null;
   if (!bank) throw new HttpError(404, 'not_found');
   return bank;
 }
 
 // Mashq: javob (bo'lsa) baholanadi va shu mavzudan keyingi savol javobsiz qaytariladi.
-async function practice(sql, user, { key, topicId, answer }) {
-  const topic = practiceBank(key).find((item) => item.id === topicId);
+async function practice(sql, user, { key, topicId, lang, answer }) {
+  const topic = practiceBank(key, lang).find((item) => item.id === topicId);
   if (!topic) throw new HttpError(404, 'not_found');
   if (!canOpenProTopic(accessState(user), topicId)) throw new HttpError(402, 'subscription_required');
   const stateKey = `practice:${key}`;

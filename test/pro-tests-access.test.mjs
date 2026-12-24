@@ -3,9 +3,9 @@ import test from 'node:test';
 import { call, courses, expired, full, limited, mockSql, post, secretsOf } from './pro-helpers.mjs';
 
 test('test API: trial va expired faqat 1-mavzu testini boshlaydi, variantlarda yopiq matn yo‘q', async () => {
-  for (const entry of courses) {
-    const start = (account, extra) => call(post('/api/tests/start', { source: 'konspekt', key: entry.key, ...extra }), mockSql(account));
-    const secrets = secretsOf(entry);
+  for (const [entry, lang] of courses.flatMap((item) => [[item, 'uz'], [item, 'ru']])) {
+    const start = (account, extra) => call(post('/api/tests/start', { source: 'konspekt', key: entry.key, lang, ...extra }), mockSql(account));
+    const secrets = secretsOf(entry, lang);
     for (const account of Object.values(limited)) {
       for (const extra of [{ part: 'topic', topicId: 2 }, { part: 'topic', topicId: '2' }, { part: 'topic' }, { part: 'midterm' }, { part: 'final' }, { part: 'midterm', topicId: 1 }]) {
         const { status, body } = await start(account, extra);

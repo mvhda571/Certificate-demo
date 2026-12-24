@@ -58,6 +58,18 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | ozbekiston-7 | 0/42 mavzu, test 0, karta 0, imtihon 0/2 | 0/42 mavzu, test 0, karta 0, imtihon 0/2 |
 | ozbekiston-8 | tayyor | tayyor |
 | ozbekiston-9 | tayyor | tayyor |
+| pro-biologiya | tayyor | 0/11 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-biologiya-toplam | tayyor | 0/26 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-fizika | tayyor | 0/10 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-fizika-toplam | tayyor | 0/27 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-kimyo | tayyor | 0/13 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-kimyo-toplam | tayyor | 0/30 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-matematika | tayyor | 0/10 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-matematika-toplam | tayyor | 0/48 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-ona-tili | tayyor | 0/5 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-ona-tili-toplam | tayyor | 0/20 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-tarix | tayyor | 0/8 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-tarix-toplam | tayyor | 0/23 mavzu, test 0, karta 0, imtihon 0/2 |
 | tarix-6 | tayyor | tayyor |
 
 ## Interfeys matnlari

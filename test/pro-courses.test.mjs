@@ -18,10 +18,11 @@ test('12 ta pro kurs: midterm, savollar to‘plami va exams.json siz kurslar', (
     assert.equal(konspektCourses[`pro-${fan}`].midterm, book);
     assert.equal(konspektCourses[`pro-${fan}-toplam`].midterm, collection);
   }
-  for (const entry of courses) {
-    const course = loadCourse(entry);
+  for (const [entry, lang] of courses.flatMap((item) => [[item, 'uz'], [item, 'ru']])) {
+    const course = loadCourse(entry, lang);
+    assert.ok(lang === 'uz' || course.topics.every((topic) => topic.translated), entry.key);
     assert.deepEqual(course.topics.map((topic) => topic.id), course.topics.map((_, index) => index + 1), entry.key);
-    const build = (topics, size, allTopics = course.topics) => buildQuestionSet({ topics, allTopics, authored: topics.flatMap((topic) => topic.quiz), size });
+    const build = (topics, size, allTopics = course.topics) => buildQuestionSet({ topics, allTopics, authored: topics.flatMap((topic) => topic.quiz), size, lang });
     const sets = [...course.topics.map((topic) => [build([topic], 15), 15]), [build(course.topics.slice(0, course.midterm.lastTopic), 20), 20], [build(course.topics, 30), 30],
       [build([course.topics[0]], 15, [course.topics[0]]), 15]]; // oxirgisi — obunasiz o'quvchi: faqat 1-mavzu ma'lumoti bilan
     for (const [set, size] of sets) {
@@ -32,17 +33,18 @@ test('12 ta pro kurs: midterm, savollar to‘plami va exams.json siz kurslar', (
 });
 
 test('konspekt API: trial va expired yopiq mavzu matnini ololmaydi, paid va admin hammasini oladi', async () => {
-  for (const entry of courses) {
-    const path = `/api/content/konspekt?key=${entry.key}&lang=uz`;
-    const secrets = secretsOf(entry);
+  for (const [entry, lang] of courses.flatMap((item) => [[item, 'uz'], [item, 'ru']])) {
+    const path = `/api/content/konspekt?key=${entry.key}&lang=${lang}`;
+    const secrets = secretsOf(entry, lang);
     assert.ok(secrets.length > 50, entry.key);
     assert.equal((await call(get(path), mockSql(null))).status, 401);
     for (const [name, account] of Object.entries(limited)) {
       const { status, body } = await call(get(path), mockSql(account));
       assert.equal(status, 200);
       const [first, ...rest] = body.topics;
+      assert.equal(/[а-я]{4}/i.test(first.title), lang === 'ru');
       assert.ok(first.sections.length && first.flashcards.length && first.quiz.length && !first.locked);
-      for (const topic of rest) assert.deepEqual(topic, { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true });
+      for (const topic of rest) assert.deepEqual(topic, { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true, ...(lang === 'ru' && { translated: true }) });
       const text = JSON.stringify(body);
       assert.equal(secrets.find((secret) => text.includes(secret)), undefined, `${name} ${entry.key}`);
     }
@@ -57,7 +59,7 @@ test('yon yo‘llar: sinov testi, AI Tutor, bot kartalari va eski kurslar pro ma
   assert.equal((await call(post('/api/tests/start', { source: 'exam', subject: 'pro' }), mockSql(trial))).status, 404);
   assert.equal(generateExam('kimyo', 5000).some((question) => question.id.startsWith('pro-')), false);
   assert.equal(Object.keys(loadDecks()).some((course) => course.startsWith('pro-')), false);
-  for (const question of ['Nernst tenglamasi va elektroliz', 'Kristall maydon nazariyasi koordinatsion birikmalar', 'Mustaqil masalalar javoblari']) {
+  for (const question of ['Nernst tenglamasi va elektroliz', 'Kristall maydon nazariyasi koordinatsion birikmalar', 'Mustaqil masalalar javoblari', 'Уравнение Нернста и электролиз']) {
     assert.equal((await findRelevantNotes(question, 50)).some((note) => note.file.startsWith('pro-')), false);
   }
   assert.equal(parseUserStateBody({ key: 'practice:pro-kimyo-toplam', data: {} }), null);

@@ -29,6 +29,6 @@ export function proCourseFor(access, course) {
   return {
     ...course,
     topics: course.topics.map((topic) => (canOpenProTopic(access, topic.id) ? topic
-      : { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true })),
+      : { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true, ...(topic.translated && { translated: true }) })),
   };
 }
