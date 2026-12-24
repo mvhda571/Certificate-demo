@@ -1,0 +1,112 @@
+{"topics": {
+ "1": [
+  {"q":"From which word is “adabiyot” (literature) taken?","o":["Adab — knowledge","Odob (good manners)","Adib — writer","Abad — eternal"],"a":1,"e":"In the East literature was regarded as a source that guides a person towards good conduct."},
+  {"q":"To whom does the thought “Adabiyot yashasa — millat yashaydi” (“If literature lives, the nation lives”) belong?","o":["Abdulla Qahhor","Cho‘lpon","G‘afur G‘ulom","Abdulla Avloniy"],"a":1,"e":"These are Cho‘lpon’s famous words; Qahhor said that literature is stronger than the atom."},
+  {"q":"How are poets and writers defined?","o":["Teachers of the people","Engineers of the human soul","Soldiers of the word","Lamps of the nation"],"a":1,"e":"Literature is “the study of the human being”, writers are “engineers of the human soul”."}
+ ],
+ "2": [
+  {"q":"What is Sariboy’s habitual question in “The Mischievous Boy”?","o":["“Xo‘sh?” (“Well?”)","“Innaykeyin?” (“And then?”)","“Rostmi?” (“Really?”)","“Nega?” (“Why?”)"],"a":1,"e":"Sariboy whipped a servant who found no answer."},
+  {"q":"For what reason does the Mischievous Boy leave home?","o":["Because his father drove him out","Because he had upset his mother","Because of hunger","In order to travel"],"a":1,"e":"The 14-year-old boy, who has lost his father, upsets his mother and leaves home."},
+  {"q":"Why does Sariboy believe the Mischievous Boy’s lies?","o":["Because the boy is truthful","Because only wealth interests him","Because he is ill","Because witnesses confirmed them"],"a":1,"e":"Stinginess and greed have blinded Sariboy."}
+ ],
+ "3": [
+  {"q":"What does the word “do‘nan” mean?","o":["A one-year-old foal","A four-year-old horse","An old horse","A racehorse"],"a":1,"e":"A do‘nan is a four-year-old horse."},
+  {"q":"Why does the father give the horse to the guest?","o":["Because the guest paid money","According to custom","Because the horse fell ill","Because the boy agreed"],"a":1,"e":"When a guest is charmed by a horse, by custom it is given as a gift."},
+  {"q":"Who is the main narrator of “The Tale of Seven Corn Loaves”?","o":["Toshtemir","Baxshilla maxsum","Turob To‘la","The guest from Chorpo‘lat"],"a":1,"e":"The grandfather Baxshilla maxsum tells the stories to his grandson Toshtemir."}
+ ],
+ "4": [
+  {"q":"What is the property of the magic cap found by Hoshimjon?","o":["It carries one through the air","It makes the wearer invisible","It gives knowledge","It fulfils wishes"],"a":1,"e":"Whoever puts on the cap made of white wool becomes invisible."},
+  {"q":"Why is Hoshimjon exposed whatever profession he takes up?","o":["Because the cap got lost","Because of his ignorance","Because of his laziness","Because he fell ill"],"a":1,"e":"The idea of the novel: without knowledge no profession can be mastered."},
+  {"q":"Into how many languages has “Riding the Yellow Dev” been translated?","o":["Into 12 languages","Into 24 languages","Into 40 languages","Into 7 languages"],"a":1,"e":"The novel has been translated into 24 languages and won the praise of Gianni Rodari."}
+ ],
+ "5": [
+  {"q":"What did Gianni Rodari bring that was new to the art of the tale?","o":["He wrote tales in verse","He gave each tale three different endings","He told tales over the telephone","He created picture tales"],"a":1,"e":"In “Tales with Three Endings” every tale has three different endings."},
+  {"q":"Which ending of “The Puppy Who Could Not Bark” does the author support?","o":["The first","The second","The third","None of them"],"a":2,"e":"“A person first of all needs a good teacher” — in the third ending a hunting dog helps."},
+  {"q":"Which international award did Rodari win?","o":["The Nobel Prize","The H. C. Andersen gold medal","The Pulitzer Prize","The Goncourt Prize"],"a":1,"e":"The most prestigious award in children’s literature."}
+ ],
+ "6": [
+  {"q":"What genre is “The Land Surveyors”?","o":["A lyric ghazal","A satirical verse story","Travel notes","A dastan"],"a":1,"e":"Muqimiy satirises bribe-taking officials."},
+  {"q":"Which artistic device is in the line “Xo‘ja — chiroq yog‘i, Hakimjon — pilik” (“Xo‘ja is the lamp oil, Hakimjon the wick”)?","o":["Hyperbole","Simile","Contrast","Epithet"],"a":1,"e":"The two surveyors are likened to lamp oil and a wick."},
+  {"q":"Who are the tanobchilar (land surveyors)?","o":["Farmers","Officials who measured land and set the tax","Merchants","Judges"],"a":1,"e":"Sulton Alixo‘ja and Hakimjon rob the farmer by doubling the measure of the land."}
+ ],
+ "7": [
+  {"q":"How does satire differ from humour?","o":["In being written in verse","In exposing vices mercilessly and sharply","In having no laughter","In its brevity"],"a":1,"e":"Humour criticises shortcomings with light, friendly laughter."},
+  {"q":"Which work by Gogol is a comic play?","o":["“The Government Inspector”","“The Twelve Chairs”","“The Crooked Mirror”","“The Draught”"],"a":0,"e":"“The Twelve Chairs” is a novel by Ilf and Petrov, “The Crooked Mirror” a story by Chekhov."},
+  {"q":"Which of these is NOT a comic writer of classical literature?","o":["Gulxaniy","Maxmur","Zavqiy","Said Ahmad"],"a":3,"e":"Said Ahmad is a comic writer of today’s literature."}
+ ],
+ "8": [
+  {"q":"Who is Sotiboldi, the hero of “The Sick Woman”?","o":["A bai","A servant of Abdug‘aniboy","A healer","A doctor"],"a":1,"e":"Sotiboldi is a servant of Abdug‘aniboy, who trades in cottonseed husks and oilcake."},
+  {"q":"With which words does the story end?","o":["“Mummy is well again”","“Xudoyo, ayamdi daydiga davo beygin...” (“Dear God, give a cure for my mummy’s illness...”)","“We’ll go to the doctor”","“It’s all over”"],"a":1,"e":"The four-year-old girl, not knowing that her mother has died, prays as usual."},
+  {"q":"Where was Abdulla Qahhor born?","o":["In Tashkent","In the village of Asht near Kokand","In Jizzakh","In Andijan"],"a":1,"e":"Born on 17 September 1907 into a blacksmith’s family."}
+ ],
+ "9": [
+  {"q":"About which period is the story “Ice Cream”?","o":["The First World War","The repressions of the 1930s","The years of independence","The tsarist colony"],"a":1,"e":"The period of Stalin’s repressions, told by a 10-year-old boy."},
+  {"q":"Who insulted the boy as “a wolf cub born of a wolf”?","o":["The investigator","The secretary of the city Komsomol committee","The teacher","The old man next door"],"a":1,"e":"The young neighbour who used to fawn on the father turns into an enemy after the disaster."},
+  {"q":"What does the title of the story express?","o":["The boy’s favourite food","The father’s regret that he could not buy his son ice cream","Summer","The bazaar"],"a":1,"e":"Ice cream is a symbol of the father’s helpless, wretched state."}
+ ],
+ "10": [
+  {"q":"Which images are used in the poem “On Modesty”?","o":["A rose and a nightingale","A teapot and a piyola","The sun and the moon","A mountain and a river"],"a":1,"e":"The teapot bows to the piyola, and a person kisses the piyola on the brow."},
+  {"q":"Why is the qasida “My Uzbek” considered an act of creative courage?","o":["Because it is very long","Because in Soviet times it was dedicated to the poet’s own people","Because it was written in Persian","Because it was dedicated to a padishah"],"a":1,"e":"At a time when all nations were called “the Soviet people”, the qasida was dedicated to the Uzbek people."},
+  {"q":"In which poet’s circle did Erkin Vohidov learn the secrets of writing?","o":["G‘afur G‘ulom","G‘ayratiy","Oybek","Uyg‘un"],"a":1,"e":"Having lost his parents early, the poet grew up in his uncle’s care and attended G‘ayratiy’s circle."}
+ ],
+ "11": [
+  {"q":"Who is killed by the wire in “The Last Victim of the War”?","o":["A strawberry thief","Shoikrom’s mother Umri xola","Shone’mat","Xadicha"],"a":1,"e":"Shoikrom’s own mother touches the live wire he laid for thieves."},
+  {"q":"Why did Umri xola secretly pick the strawberries?","o":["To sell them and earn money","To get milk for her sick son Shone’mat","To give them to her grandchildren","To give them to a neighbour"],"a":1,"e":"The mother exchanged the strawberries for milk."},
+  {"q":"Why is Umri xola the “last victim” of the war?","o":["Because she was killed at the front","Because she died in the days when the war ended","Because she was the oldest","Because she was caught in a bombing"],"a":1,"e":"On the way back from the funeral people say: “Urush tamom bo‘pti...” (“The war is over, they say...”)."}
+ ],
+ "12": [
+  {"q":"At whom are the words “I know this dog” aimed in “Qoplon”?","o":["At the dog Qoplon","At Qurbonboy","At the new director","At Tillayev’s wife"],"a":1,"e":"The dog recognises its old master and wags its tail, but Qurbonboy does not look — the dog is more faithful than he is."},
+  {"q":"Which was Said Ahmad’s first comic story?","o":["“Qoplon”","“The Fan”","“The Former One”","“The Gift”"],"a":1,"e":"“The Fan” was published in the magazine “Mushtum” when he was 16."},
+  {"q":"What kind of comic work is the story “The Former One”?","o":["Satirical","Humorous","Tragic","Fantastic"],"a":1,"e":"Far from bitter satire, it makes fun of love of pomp with light laughter."}
+ ],
+ "13": [
+  {"q":"Who brought “The Moabit Notebook” out of captivity?","o":["Julius Fučík","The Belgian André Timmermans","Musa Jalil’s wife","A German guard"],"a":1,"e":"André Timmermans brought out the notebook into which 60 of the 115 poems had been copied."},
+  {"q":"In which prison was Musa Jalil held?","o":["Butyrka","Moabit in Berlin","Warsaw","Volkhov"],"a":1,"e":"Taken prisoner on the Volkhov, he was then held in the Moabit prison in Berlin."},
+  {"q":"What is the main idea of the poem “Do Not Believe It”?","o":["The torments of love","Patriotism, loyalty, steadfastness","The beauty of nature","Memories of childhood"],"a":1,"e":"The poet answers the suspicion of treachery and meets death bravely."}
+ ],
+ "14": [
+  {"q":"To which type of folk song does “Boychechak” belong?","o":["Ritual","Work","Seasonal","Lyric"],"a":2,"e":"A seasonal song sung in spring."},
+  {"q":"What type of song is “Yor-yor”?","o":["A ritual song","A work song","A seasonal song","A children’s song"],"a":0,"e":"“Yor-yor”, “Kelinsalom” and “Kuyovsalom” are songs of the wedding ritual."},
+  {"q":"Where did folk songs arise?","o":["At court","In the process of work","In the madrasa","In the theatre"],"a":1,"e":"Folk songs arose in the process of work."}
+ ],
+ "15": [
+  {"q":"What does the title “Mahbub ul-qulub” mean?","o":["“The Wonder of the Good”","“Beloved of Hearts”","“The Language of Birds”","“The Garden of Generosity”"],"a":1,"e":"Navoi wrote this book of counsel in 1500, at the end of his life."},
+  {"q":"With what does Navoi compare the generous person and the miser?","o":["The generous — a falcon, the miser — a kite","The generous — a cloud, the miser — an ant","The generous — the sun, the miser — the moon","The generous — a river, the miser — a desert"],"a":1,"e":"The magnanimous — a falcon, the mean-spirited — a kite; the generous — a cloud, the miser — an ant."},
+  {"q":"What is the meaning of the saying “Tilga ixtiyorsiz — elga e’tiborsiz”?","o":["One should know many languages","A person who does not hold their tongue loses the respect of the people","Being silent is bad","One should speak only one’s mother tongue"],"a":1,"e":"Navoi likens a chatterer to a dog that barks all night."}
+ ],
+ "16": [
+  {"q":"What kind of work is understood by “Zarbulmasal”?","o":["A historical dastan","A collection of fables and proverbs","A diwan of ghazals","Travel notes"],"a":1,"e":"A critical-satirical, allegorical work by Gulxaniy."},
+  {"q":"What is the conclusion of the fable “The Monkey and the Carpenter”?","o":["Everyone with their equal","Taking on work you cannot do brings disgrace","The nature of the wicked does not change","Be patient"],"a":1,"e":"The monkey that imitated the carpenter gets caught in the saw-cut."},
+  {"q":"With what is the pen name Gulxaniy connected?","o":["With his growing flowers","With his being a stoker (lighting the gulxan) in a bathhouse","With his being a court poet","With his being a nuker"],"a":1,"e":"Gulxan — hearth; Gulxaniy’s second pen name is Jur’at."}
+ ],
+ "17": [
+  {"q":"What is the meaning of the phrase “Til vositai robitai olamiyondur”?","o":["Language is the hardest subject","Language is the means of communication that links the people of the world","Only the mother tongue is needed","Language is an art"],"a":1,"e":"Avaz O‘tar calls on the young to learn foreign languages."},
+  {"q":"What is Avaz O‘tar’s diwan called?","o":["“Saodat ul-iqbol”","“The Diwan of Muqimiy”","“Pages of Life”","“Bideh”"],"a":0,"e":"The diwan contains ghazals, mukhammas, masnavis, mustazods, rubais and qit’as."},
+  {"q":"What trade did Avaz O‘tar follow after leaving the court?","o":["Calligraphy","The barber’s trade","Baking","Teaching"],"a":1,"e":"Like his father, he worked as a barber."}
+ ],
+ "18": [
+  {"q":"Who is the judge in the dispute of Zeal, Reason and Heart in Abai’s “Word 17”?","o":["Language","Knowledge","Conscience","The father"],"a":1,"e":"Knowledge: if all three unite, a person becomes perfect; let the heart lead."},
+  {"q":"What was Abai’s real name?","o":["Ibrohim","Ahmad","Qunanbai","Chingiz"],"a":0,"e":"Abai is a pen name; his real name was Ibrohim Qunanbaiuly."},
+  {"q":"Who translated “The Book of Words” into Uzbek?","o":["Mirtemir","Nosir Fozilov","Uyg‘un","Erkin Vohidov"],"a":1,"e":"Mirtemir and Uyg‘un translated Abai’s long poems."}
+ ],
+ "19": [
+  {"q":"Of what is the “garden the size of a palm” a symbol in “The Gardens Are in Full Bloom”?","o":["The family","The homeland","Childhood","School"],"a":1,"e":"The different trees in the garden are different nations gathered in one Uzbekistan."},
+  {"q":"Which is the main artistic device in the poem “Spring Has Come Asking for You”?","o":["Hyperbole","Personification","Irony","Tazod"],"a":1,"e":"Spring is personified as having come in search of Hamid Olimjon."},
+  {"q":"To whom is the Zulfiya State Prize awarded?","o":["To elderly poets","To talented girls","To teachers","To journalists"],"a":1,"e":"The prize is awarded to talented girls."}
+ ],
+ "20": [
+  {"q":"About whom is the novel “Starry Nights”?","o":["Amir Temur","Babur","Ulugh Beg","Navoi"],"a":1,"e":"The novel’s second title is also “Babur”."},
+  {"q":"Why did “Starry Nights” lie unpublished for 6 years?","o":["For lack of paper","Because it was accused of “glorifying tyrant padishahs”","Because the author was ill","Because a translation was awaited"],"a":1,"e":"Soviet ideologists put pressure on it."},
+  {"q":"Who is the traitor and self-seeker in the novel?","o":["Qosimbek","Ali Do‘stbek","Xo‘ja Abdulla","Babur"],"a":1,"e":"Qosimbek is a loyal adviser, Ali Do‘stbek a traitor."}
+ ],
+ "21": [
+  {"q":"Why did Bo‘ri polvon not accept his son’s victory?","o":["Because he did not like his son","Because the victory was unfair","Because the referee made a mistake","Because the opponent was a relative"],"a":1,"e":"For Bo‘ri polvon honesty is above winning."},
+  {"q":"In what style is “The Stars Burn for Ever” written?","o":["In a scientific style","In the style of folklore","In an official style","In verse style"],"a":1,"e":"As if a tale were being told to fellow villagers, in the tone of the Surxon dialect."},
+  {"q":"By whom is Tilovberdi beaten?","o":["By Bo‘ri polvon","By Abray polvon","By Nasim polvon","By Ziyodulla"],"a":1,"e":"When his father makes him wrestle again, Tilovberdi is beaten by Abray polvon."}
+ ],
+ "22": [
+  {"q":"Of which region was Ibroyim Yusupov People’s Poet?","o":["Khorezm","Karakalpakstan","Surxondaryo","Fergana"],"a":1,"e":"He is People’s Poet of Uzbekistan and Karakalpakstan, born in Chimboy."},
+  {"q":"To what is life likened in “Dear Old Paths”?","o":["A road","A flowing river","A garden","A book"],"a":1,"e":"A minute gone does not return — life is a flowing river."},
+  {"q":"What truth is there in the lines about the donkey and the apple tree?","o":["The usefulness of the donkey","Indifference to dear things, the change of time","A rule of gardening","A joke"],"a":1,"e":"A tree dear to the poet is to another “an apple tree that’s about to rot”."}
+ ]
+}}

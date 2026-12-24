@@ -9,7 +9,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | adabiyot-10 | tayyor | tayyor |
 | adabiyot-11 | tayyor | tayyor |
 | adabiyot-5 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
-| adabiyot-6 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 | 0/22 mavzu, test 0, karta 0, imtihon 0/2 |
+| adabiyot-6 | tayyor | tayyor |
 | adabiyot-7 | tayyor | tayyor |
 | adabiyot-8 | tayyor | tayyor |
 | adabiyot-9 | tayyor | tayyor |
