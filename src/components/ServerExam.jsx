@@ -166,7 +166,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
         return <article key={index}>
           {question.section && question.section !== questions[index - 1]?.section && <p className="mb-3 text-xs font-bold uppercase tracking-wider text-orange-600">{question.section}</p>}
           {question.stem && question.stem !== questions[index - 1]?.stem && <div className="mb-4 whitespace-pre-line rounded-xl bg-slate-50 p-4 text-sm leading-6 dark:bg-slate-800/60"><MathText text={question.stem}/>{question.image && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-60 max-w-full rounded-lg"/>}</div>}
-          <p className="overflow-x-auto overflow-y-hidden whitespace-pre-line pb-1 font-semibold leading-7">{question.number || index + 1}. <MathText text={question.text}/></p>
+          <p className="-mt-2 overflow-x-auto overflow-y-hidden whitespace-pre-line pb-1 pt-2 font-semibold leading-7">{question.number || index + 1}. <MathText text={question.text}/></p>
           {question.image && !question.stem && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-72 max-w-full rounded-xl border border-slate-200 dark:border-slate-700" loading="lazy"/>}
           {question.type === 'single' && <SingleQuestion {...props}/>}
           {question.type === 'matching' && <MatchingQuestion {...props}/>}
