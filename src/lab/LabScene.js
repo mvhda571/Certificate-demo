@@ -96,6 +96,10 @@ export class LabScene {
     this.bindPointer()
     this.resizeObserver = new ResizeObserver(() => this.resize()); this.resizeObserver.observe(stage); this.resize()
     const [p, t] = this.viewOf(); this.cam.position.copy(p); this.ctl.target.copy(t)
+    // Shader'lar oldindan tayyorlanadi: birinchi portlash yoki ko'pik paytida ekran qotib qolmasin.
+    this.thick.prepare(); try { this.renderer.compileAsync(this.scene, this.cam).catch(() => {}) } catch { /* eski brauzer: birinchi kadrda tayyorlanadi */ }
+    this.onLost = (e) => { e.preventDefault(); this.lost = true }; this.onRestored = () => { this.lost = false }
+    canvas.addEventListener('webglcontextlost', this.onLost); canvas.addEventListener('webglcontextrestored', this.onRestored)
     this.last = performance.now()
     this.frame = this.frame.bind(this)
     this.raf = requestAnimationFrame(this.frame)
@@ -487,8 +491,19 @@ export class LabScene {
   // Bir kadr: kimyo, ko'rinish va yorliqlar.
   frame(now) {
     const dt = Math.min(0.05, Math.max(0, (now - this.last) / 1000)); this.last = now
-    this.step(dt); this.draw()
+    // Bitta kadrdagi xato butun laboratoriyani to'xtatib qo'ymasin: keyingi kadr har doim rejalashtiriladi.
     this.raf = requestAnimationFrame(this.frame)
+    try { this.step(dt) } catch (error) { this.stream.visible = false; if (!this.failed) { this.failed = true; console.error('[lab] kadr xatosi:', error) } }
+    if (!this.lost) this.draw()
+    this.adapt(dt)
+  }
+
+  // Sekin qurilmada tasvir aniqligi bosqichma-bosqich pasayadi, harakat esa ravon qoladi.
+  adapt(dt) {
+    this.slowF = (this.slowF || 0) * 0.95 + dt * 0.05; this.adaptT = (this.adaptT || 0) + 1
+    if (this.adaptT < 70 || this.slowF < 0.034 || document.hidden) return
+    const now = this.renderer.getPixelRatio(); if (now <= 0.6) return
+    this.adaptT = 0; this.renderer.setPixelRatio(Math.max(0.6, now * 0.75)); this.resize(); this.thick.lite = true
   }
 
   step(real) {
@@ -592,10 +607,10 @@ export class LabScene {
       } else b.tick = 0.15
     }
     // Oqim: shisha og'zidan sirtgacha egri suyuqlik ustuni.
-    const f = this.bottles.find((b) => b.flow > 0 && b.g.rotation.z < -1.35); this.stream.visible = Boolean(f); this.pouring = f ? 1 : 0
+    const f = this.bottles.find((b) => b.flow > 0 && b.g.rotation.z < -1.35 && b.g.localToWorld(V(0, b.my, 0)).y > (this.vis > 0.05 ? this.surfaceY() : vs.g.position.y + 0.04) + 0.03); this.stream.visible = Boolean(f); this.pouring = f ? 1 : 0
     if (f) {
       const a = f.g.localToWorld(V(0, f.my, 0)); const y = this.vis > 0.05 ? this.surfaceY() : vs.g.position.y + 0.04; const top = f.flow < 0.18 ? a.y - (a.y - y) * (1 - f.flow / 0.18) : a.y
-      const pts = []; for (let k = 0; k <= 7; k++) { const u = k / 7; const yy = top + (y - top) * u; const w = (a.y - yy) / Math.max(0.01, a.y - y); pts.push(V(a.x + (0.01 - a.x) * Math.sqrt(w), yy, a.z * (1 - w) + Math.sin(this.t * 30 + k) * 0.003)) }
+      const pts = []; for (let k = 0; k <= 7; k++) { const u = k / 7; const yy = top + (y - top) * u; const w = clamp((a.y - yy) / Math.max(0.01, a.y - y), 0, 1); pts.push(V(a.x + (0.01 - a.x) * Math.sqrt(w), yy, a.z * (1 - w) + Math.sin(this.t * 30 + k) * 0.003)) }
       this.stream.geometry.dispose(); this.stream.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 12, 0.017, 8); this.stream.material.color.set(f.R.col)
       if (Math.random() < dt * 12) this.ripple(0.01, y, 0); if (this.vis > 0.3 && Math.random() < dt * 30) this.bubbles.emit({ x: (Math.random() - 0.5) * 0.08, y: Math.max(0.05, vs.L - Math.random() * 0.2), z: (Math.random() - 0.5) * 0.08 }, 0.006 + Math.random() * 0.006)
     }
@@ -747,6 +762,7 @@ export class LabScene {
     window.removeEventListener('pointerup', this.onUp)
     window.removeEventListener('pointercancel', this.onUp)
     this.canvas.removeEventListener('touchstart', this.blockTouch)
+    this.canvas.removeEventListener('webglcontextlost', this.onLost); this.canvas.removeEventListener('webglcontextrestored', this.onRestored)
     this.canvas.removeEventListener('touchmove', this.blockTouch)
     this.ctl.dispose(); this.audio.close(); this.env.dispose()
     this.renderer.dispose()

@@ -128,11 +128,11 @@ export class Bubbles {
 let foamTex
 function foamTexture() {
   if (foamTex) return foamTex
-  const n = 192; const c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'); const im = x.createImageData(n, n)
-  const pts = Array.from({ length: 260 }, () => [rnd(n), rnd(n), rnd(0.7, 1.5)])
+  const n = 128; const c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'); const im = x.createImageData(n, n)
+  const pts = Array.from({ length: 116 }, () => [rnd(n), rnd(n), rnd(0.7, 1.5)])
   for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
     let a = 1e9; let b = 1e9
-    for (const [px, py, w] of pts) { let dx = Math.abs(i - px); let dy = Math.abs(j - py); if (dx > n / 2) dx = n - dx; if (dy > n / 2) dy = n - dy; const d = Math.hypot(dx, dy) * w; if (d < a) { b = a; a = d } else if (d < b) b = d }
+    for (const [px, py, w] of pts) { let dx = Math.abs(i - px); let dy = Math.abs(j - py); if (dx > n / 2) dx = n - dx; if (dy > n / 2) dy = n - dy; const d = Math.sqrt(dx * dx + dy * dy) * w; if (d < a) { b = a; a = d } else if (d < b) b = d }
     const e = clamp((b - a) / 5, 0, 1); const v = 150 + 105 * (e * (1 - clamp(a / 13, 0, 1) * 0.55)); const k = (j * n + i) * 4; im.data[k] = im.data[k + 1] = im.data[k + 2] = v; im.data[k + 3] = 255
   }
   x.putImageData(im, 0, 0); foamTex = new THREE.CanvasTexture(c); foamTex.wrapS = foamTex.wrapT = THREE.RepeatWrapping
@@ -158,8 +158,11 @@ const BOX = 1.45 // ko'pik hisoblanadigan kub yarim tomoni (sahna birligida)
 export class ThickFoam {
   constructor(scene) { this.scene = scene; this.fill = 0; this.in = []; this.out = []; this.acc = 0; this.c = new THREE.Color('#ffffff'); this.res = (navigator.hardwareConcurrency || 4) > 4 ? 54 : 46 }
   // Bo'laklar yaxlit yuzaga birlashtiriladi (marching cubes): "to'p-to'p" emas, tish pastasidek uzluksiz ustun chiqadi.
+  prepare() {
+    if (!this.mc) { this.mc = new MarchingCubes(this.res, creamMaterial(), false, false, 60000); this.mc.isolation = 30; this.mc.scale.setScalar(BOX); this.mc.position.set(0, BOX - 0.09, 0); this.mc.frustumCulled = false; this.mc.renderOrder = 3; this.mc.visible = false; this.scene.add(this.mc) }
+  }
   build() {
-    if (!this.mc) { this.mc = new MarchingCubes(this.res, creamMaterial(), false, false, 60000); this.mc.isolation = 30; this.mc.scale.setScalar(BOX); this.mc.position.set(0, BOX - 0.09, 0); this.mc.frustumCulled = false; this.mc.renderOrder = 3; this.scene.add(this.mc) }
+    this.prepare()
     const { mc } = this; mc.visible = this.out.length > 0; if (!mc.visible) return
     mc.reset(); const k = 1 / (2 * BOX)
     for (const b of this.out) { const d = b.r * 1.12 * k; mc.addBall(b.x * k + 0.5, (b.y - mc.position.y) * k + 0.5, b.z * k + 0.5, d * d * 42, 12) }
@@ -190,7 +193,7 @@ export class ThickFoam {
     }
     this.fill += (Math.min(v.mouth + 0.02, y) - this.fill) * Math.min(1, dt * 10)
     this.solve(dt, v, oy)
-    this.tick = !this.tick; if (this.tick || this.res > 50) this.build()
+    this.tick = (this.tick || 0) + 1; const calm = !this.in.length && !this.out.some((b) => Math.abs(b.vy) + Math.abs(b.vx) + Math.abs(b.vz) > 0.12); if (this.tick % (calm ? 6 : this.lite ? 3 : this.res > 50 ? 1 : 2) === 0 || !this.out.length) this.build()
   }
   solve(dt, v, oy) {
     const L = this.out
