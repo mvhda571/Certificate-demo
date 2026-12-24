@@ -8,7 +8,7 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 - [x] 1.2 Tekshirish, ball, XP faqat serverda (klient `percent` yuborib XP olmaydi); izoh faqat yakunlangach
 - [x] 1.3 Natija: to'g'ri variant yashil, tanlangan xato qizil, "nega" izohi
 - [x] 1.4 Taymer: fan bo'yicha rasmiy vaqt, server vaqti (deadline serverda), tugasa avtomatik yakunlash
-- [~] 1.5 Mock rasmiy format (yopiq + moslashtirish + ochiq): matematika 45/150, tarix 45/90; qolgan fanlar spetsifikatsiyadan
+- [x] 1.5 Mock milliy sertifikat formatida 6 fan (23 variant); fizika, tarix, ona tili tuzilmasi ikkilamchi manbadan
 - [x] 1.6 Barcha savollar auditi: noto'g'ri javob, takror, buzuq matn, izohsiz; matematika mustaqil qayta yechish; shubhalilar `needs_review` (o'quvchiga ko'rinmaydi)
 - [x] 1.7 Daraja prognozi "Taxminiy" (Rasch eslatmasi)
 
@@ -39,6 +39,7 @@ Sessiya uzilsa: shu fayldagi birinchi belgilanmagan banddan davom eting.
 Belgilar: [x] — kod + avtomatik test (`npm test`) + build o'tdi; brauzerda real sinov 4.10 da qilinadi. [~] — qisman, sababi pastda.
 
 - **1.5 / 2.1 / 2.4 yangilandi (2026-12-24):** matematika bo'yicha rasmiy spetsifikatsiya va namunaviy test PDF'i o'qildi, 6 ta to'liq variant tuzildi (`docs/milliy-sertifikat-reja.md`). Boshqa fanlar hali qolgan. Quyidagi yozuv — eski holat.
+- **2026-12-24, davomi:** fizika, kimyo, biologiya, tarix, ona tili va adabiyot variantlari qo'shildi (`scripts/cert/`, `server/content/cert/`). `authoredQuestions.json` olib tashlandi, uning o'rnini shu variantlar egalladi.
 - **1.5 / 2.1 — rasmiy spetsifikatsiya ochilmadi.** uzbmb.uz: ECONNRESET (www/http variantlari ham); gov.uz/oz/uzbmb — sahifalar faqat JS bilan chiziladi, fayl ro'yxati yo'q; talimxabarlari.uz/84338, /84398 faqat t.me/talimxabarlari_fayllar ga yo'naltiradi (rasmiy emas, ochilmadi); Chrome kengaytmasi ulanmagan. Shuning uchun: matematika 45 savol/150 daqiqa, tarix 45/90 — egasi bergan raqamlar bilan; yopiq/moslashtirish/ochiq **nisbati to'qilmadi** (kodda moslashtirish ≤ yarmi, faqat admin tasdiqlagan savollar). Boshqa fanlar mock formati qo'shilmadi. Egasi rasmiy PDF'ni yuborsa, `server/content/questionBank.mjs` → `MOCK_FORMATS` yangilanadi.
 - **1.6 natija** (`npm run audit:questions`, 2026-12-23): 7547 savol tekshirildi, 78 tasi `needs_review` (o'quvchiga ko'rinmaydi):
   - matematika mock 479 tasi qo'lda mustaqil yechildi (`test/fixtures/mock-checks.json`): **4 ta kalit xato** (MATH-8001710-43, MATH-8010025-49 — shartda «x butun» yo'q; MATH-8033215-51 — to'g'ri javob 0; MATH-9044419-MAJ-11 — to'g'ri javob 6789); 43 tasi rasm/diagrammasiz tekshirib bo'lmadi; 2 tasi taxminiy-ildizli (matn buzilgan bo'lishi mumkin); 1 tasida ikkita bir xil variant.

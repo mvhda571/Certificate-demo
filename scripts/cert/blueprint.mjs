@@ -1,43 +1,74 @@
-// Rasmiy spetsifikatsiya bo'yicha 45 topshiriq o'rni (uzbmb.uz/upload/file/pdf/mtt/Matematika.pdf).
-import * as A from './algebra.mjs';
-import * as G from './geometry.mjs';
+// Milliy sertifikat fanlari: topshiriq o'rinlari, bo'limlari va ballari (manbalar: docs/milliy-sertifikat-reja.md).
+import * as algebra from './algebra.mjs';
+import * as geometry from './geometry.mjs';
+import * as fizika from './fizika.mjs';
+import * as kimyo from './kimyo.mjs';
+import * as biologiya from './biologiya.mjs';
+import * as tarix from './tarix.mjs';
+import * as onaTili from './ona-tili.mjs';
 import { rng, Retry } from './kit.mjs';
 
-export const SECTIONS = { numbers: 'Sonlar va amallar', algebra: 'Algebraik shakl almashtirishlar', equations: 'Tenglama va tengsizliklar', functions: 'Funksiyalar', analysis: 'Matematik analiz asoslari', geometry: 'Geometriya', data: 'To‘plam, mulohazalar, kombinatorika va ehtimollik' };
+// Bo'limlar: [oxirgi topshiriq raqami, nomi] ketma-ketligi.
+const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
+const templatesOf = (...modules) => Object.fromEntries(modules.flatMap(Object.entries).filter(([k]) => /^s\d+$/.test(k)).map(([k, v]) => [Number(k.slice(1)), v]));
 const EASY = new Set([1, 5, 6, 10, 12, 16, 18, 20, 24, 25]);
-const sectionOf = (n) => (n <= 2 ? 'numbers' : n <= 13 ? 'algebra' : n <= 19 ? 'equations' : n <= 21 ? 'functions' : n <= 23 ? 'analysis' : n <= 30 ? 'geometry' : n <= 32 ? 'data' : n <= 35 ? 'geometry' : n <= 37 ? 'equations' : n === 38 ? 'functions' : n <= 40 ? 'analysis' : n <= 44 ? 'geometry' : 'data');
-export const templates = Object.fromEntries([...Object.entries(A), ...Object.entries(G)].filter(([k]) => /^s\d+$/.test(k)).map(([k, v]) => [Number(k.slice(1)), v]));
-export const slots = Object.keys(templates).map(Number).sort((a, b) => a - b);
+// Matematika ballari rasmiy; qolganlarida topshiriq ballari e'lon qilinmagan, shuning uchun jami 100 ga keltirilgan taxminiy ball.
+const mathWeights = (n, item) => (item.type === 'open' ? [1.5, 1.7] : [EASY.has(n) ? 1.3 : 2.2]);
+const evenWeights = (n, item) => (item.type === 'essay' ? [] : item.type === 'open' ? [1.5, 1.5] : [2]);
+// Kimyo va biologiya: 40 ta test 75 ball, uchta yozma ish 75 ball.
+const scienceWeights = (n, item) => (item.type === 'written' ? item.points : [1.875]);
 
-export function build(slot, templateIndex, seed) {
-  const make = templates[slot][templateIndex];
-  for (let i = 0; i < 4000; i += 1) {
+const M = { num: 'Sonlar va amallar', alg: 'Algebraik shakl almashtirishlar', eq: 'Tenglama va tengsizliklar', fn: 'Funksiyalar', an: 'Matematik analiz asoslari', geo: 'Geometriya', data: 'To‘plam, mulohazalar, kombinatorika va ehtimollik' };
+const P = { mech: 'Mexanika', mol: 'Molekulyar fizika va termodinamika', el: 'Elektr va magnetizm', opt: 'Optika va nisbiylik nazariyasi', q: 'Kvant, atom va yadro fizikasi', logic: 'Mantiqiy va moslashtirish topshiriqlari' };
+const K = { gen: 'Umumiy kimyo', inorg: 'Anorganik kimyo', org: 'Organik kimyo', an: 'Kimyoviy tahlil', match: 'Moslashtirish topshiriqlari' };
+const H = { pol: 'Siyosiy tarix', eco: 'Ijtimoiy-iqtisodiy tarix', cult: 'Madaniyat tarixi', match: 'Moslashtirish topshiriqlari' };
+
+export const SUBJECTS = {
+  matematika: { prefix: 'MATH', variants: 6, templates: templatesOf(algebra, geometry), weights: mathWeights, section: ranges([[2, M.num], [13, M.alg], [19, M.eq], [21, M.fn], [23, M.an], [30, M.geo], [32, M.data], [35, M.geo], [37, M.eq], [38, M.fn], [40, M.an], [44, M.geo], [45, M.data]]) },
+  fizika: { prefix: 'FIZ', variants: 4, templates: templatesOf(fizika), weights: evenWeights, section: ranges([[10, P.mech], [15, P.mol], [25, P.el], [28, P.opt], [31, P.q], [35, P.logic], [38, P.mech], [40, P.mol], [42, P.el], [44, P.opt], [45, P.q]]) },
+  kimyo: { prefix: 'KIM', variants: 4, templates: templatesOf(kimyo), weights: scienceWeights, section: ranges([[13, K.gen], [19, K.inorg], [29, K.org], [32, K.an], [35, K.match], [37, K.gen], [38, K.inorg], [40, K.org], [43, 'Yozma ish']]) },
+  biologiya: { prefix: 'BIO', variants: 3, templates: templatesOf(biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
+  tarix: { prefix: 'TAR', variants: 3, templates: templatesOf(tarix), weights: evenWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
+  'ona-tili': { prefix: 'ONA', variants: 3, templates: templatesOf(onaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
+};
+export const slotsOf = (subject) => Object.keys(SUBJECTS[subject].templates).map(Number).sort((a, b) => a - b);
+
+export function build(subject, slot, templateIndex, seed) {
+  const make = SUBJECTS[subject].templates[slot][templateIndex];
+  for (let i = 0; i < 6000; i += 1) {
     try { return { topic: make.topic, items: [make(rng(seed * 7919 + slot * 104729 + i * 1299709))].flat() }; } catch (e) { if (!(e instanceof Retry)) throw e; }
   }
-  throw new Error(`qolip ishlamadi: ${slot}/${templateIndex}`);
+  throw new Error(`qolip ishlamadi: ${subject} ${slot}/${templateIndex}`);
 }
 export function verify(item) {
-  const bad = item.chk.filter(([a, b]) => !(Math.abs(a - b) <= 1e-3 * Math.max(1, Math.abs(b)) * (Number.isInteger(a) && Number.isInteger(b) ? 0 : 1e-1) + 1e-9));
-  return bad;
+  return item.chk.filter(([a, b]) => !(Math.abs(a - b) <= 1e-3 * Math.max(1, Math.abs(b)) * (Number.isInteger(a) && Number.isInteger(b) ? 0 : 1e-1) + 1e-9));
 }
+// Bir xil savolni aniqlash kaliti: matn, rasm va bandlar; matni umumiy savollarda («to'g'ri yozilgan qatorni toping») to'g'ri javob ham.
+const generic = (item) => !/\d|«/.test(item.text) || item.text.includes('toq funksiya');
+export const questionKey = (item) => [item.stem, item.text, item.image, ...(item.parts || []).map((p) => p.text), generic(item) && item.options ? item.options[item.answer] : ''].join('|');
+
+// Javobi son bo'lmagan yozma topshiriq: javob maydonida boshqa ko'rsatma chiqadi.
+const textual = (item) => [item.answer, ...(item.parts || []).map((p) => p.answer)].flat().some((a) => typeof a === 'string' && !/^-?[\d./]+$/.test(a));
+
 // Variantlar ketma-ket quriladi: bir xil savol ikki variantda takrorlanmaydi, har savol tekshiruvdan o'tishi shart.
-export function buildVariants(total) {
+export function buildVariants(subject, total = SUBJECTS[subject].variants) {
+  const { prefix, templates, weights, section } = SUBJECTS[subject];
   const seen = new Set();
   return Array.from({ length: total }, (_, index) => {
     const v = index + 1;
-    const questions = slots.flatMap((slot) => {
+    const questions = slotsOf(subject).flatMap((slot) => {
       for (let attempt = 0; attempt < 200; attempt += 1) {
-        const { topic, items } = build(slot, (v + slot) % templates[slot].length, v + attempt * 101);
-        const key = items.map((x) => [x.stem, x.text, x.image, x.text.includes('toq funksiya') ? x.options[x.answer] : ''].join('|')).join('#');
-        if (seen.has(key)) continue;
-        seen.add(key);
+        const { topic, items } = build(subject, slot, (v + slot + Math.floor(attempt / 40)) % templates[slot].length, v + attempt * 101);
+        const keys = items.map(questionKey);
+        if (keys.some((key) => seen.has(key))) continue;
+        keys.forEach((key) => seen.add(key));
         return items.map((item, k) => {
           if (verify(item).length) throw new Error(`javob tekshiruvdan o'tmadi: ${item.text}`);
-          const n = slot + k; const rest = Object.fromEntries(Object.entries(item).filter(([name, value]) => name !== 'chk' && value !== undefined));
-          return { id: `MS-MATH-${v}-${n}`, number: n, section: SECTIONS[sectionOf(n)], topic, weights: item.type === 'open' ? [1.5, 1.7] : [EASY.has(n) ? 1.3 : 2.2], ...rest };
+          const n = slot + k; const rest = Object.fromEntries(Object.entries(item).filter(([name, value]) => name !== 'chk' && name !== 'points' && value !== undefined));
+          return { id: `MS-${prefix}-${v}-${n}`, number: n, section: section(n), topic, weights: weights(n, item), ...rest, ...(textual(item) ? { hint: 'text' } : {}) };
         });
       }
-      throw new Error(`takrorlanmas savol topilmadi: ${slot}`);
+      throw new Error(`takrorlanmas savol topilmadi: ${subject} ${slot}`);
     });
     return { id: String(v), questions };
   });

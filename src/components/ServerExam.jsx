@@ -40,11 +40,20 @@ function MatchingQuestion({ question, value = [], onChange, detail }) {
 function OpenQuestion({ question, value, onChange, detail }) {
   const parts = question.parts?.length ? question.parts : [{ label: '', text: '' }]
   const values = Array.isArray(value) ? value : [value ?? '']
-  return <div className="mt-3 space-y-2">{parts.map((part, i) => <label key={i} className="block text-sm">
-    {part.label && <b className="mr-2">{part.label})</b>}{part.text && <MathText text={part.text}/>}
-    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder="Masalan: 12, -3 yoki 5/6" maxLength={200}
+  return <div className="mt-3 space-y-2">{question.type === 'written' && <p className="rounded-xl bg-slate-50 px-3 py-2 text-xs leading-5 text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">Yechimni qog‘ozda to‘liq yozing, bu yerga har bandning yakuniy javobini kiriting. Haqiqiy imtihonda yechim yo‘li ham baholanadi: test tugagach namunaviy yechim bilan solishtiring.</p>}{parts.map((part, i) => <label key={i} className="block text-sm">
+    {part.label && <b className="mr-2">{part.label})</b>}{part.text && <MathText text={part.text}/>}{question.type === 'written' && <span className="ml-1 text-xs text-slate-500">({question.weights[i]} ball)</span>}
+    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder={question.hint === 'text' ? 'Javobni yozing' : 'Masalan: 12, -3 yoki 5/6'} maxLength={200}
       className={`mt-1 w-full rounded-xl border px-3 py-2 dark:bg-slate-900 ${detail ? (detail.partsCorrect?.[i] ?? detail.correct ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10' : 'border-red-400 bg-red-50 dark:bg-red-500/10') : 'border-slate-300 dark:border-slate-600'}`}/>
   </label>)}</div>
+}
+
+function EssayQuestion({ value = '', onChange, detail }) {
+  const text = detail ? detail.selected || '' : value
+  const words = text.trim() ? text.trim().split(/\s+/).length : 0
+  return <div className="mt-3">
+    <textarea aria-label="Esse matni" rows={12} maxLength={5000} disabled={Boolean(detail)} value={text} onChange={event => onChange(event.target.value)} placeholder="Esseni shu yerga yozing" className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm leading-6 dark:border-slate-600 dark:bg-slate-900"/>
+    <p className="mt-1 text-xs text-slate-500">{words} so‘z. Esse avtomatik baholanmaydi va umumiy ballga qo‘shilmaydi.</p>
+  </div>
 }
 
 const isAnswered = value => Array.isArray(value) ? value.some(item => item !== null && item !== undefined && String(item).trim() !== '') : value !== undefined && value !== null && String(value).trim() !== ''
@@ -153,13 +162,15 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onRetry, onOp
         const props = { question, value: answers[index], onChange: value => setAnswers(current => ({ ...current, [index]: value })), detail }
         return <article key={index}>
           {question.section && question.section !== questions[index - 1]?.section && <p className="mb-3 text-xs font-bold uppercase tracking-wider text-orange-600">{question.section}</p>}
-          {question.stem && question.stem !== questions[index - 1]?.stem && <div className="mb-4 rounded-xl bg-slate-50 p-4 text-sm leading-6 dark:bg-slate-800/60"><MathText text={question.stem}/>{question.image && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-60 max-w-full rounded-lg"/>}</div>}
-          <p className="font-semibold leading-7">{question.number || index + 1}. <MathText text={question.text}/></p>
+          {question.stem && question.stem !== questions[index - 1]?.stem && <div className="mb-4 whitespace-pre-line rounded-xl bg-slate-50 p-4 text-sm leading-6 dark:bg-slate-800/60"><MathText text={question.stem}/>{question.image && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-60 max-w-full rounded-lg"/>}</div>}
+          <p className="whitespace-pre-line font-semibold leading-7">{question.number || index + 1}. <MathText text={question.text}/></p>
           {question.image && !question.stem && <img src={question.image} alt={question.imageAlt || ''} className="mt-3 max-h-72 max-w-full rounded-xl border border-slate-200 dark:border-slate-700" loading="lazy"/>}
           {question.type === 'single' && <SingleQuestion {...props}/>}
           {question.type === 'matching' && <MatchingQuestion {...props}/>}
-          {question.type === 'open' && <OpenQuestion {...props}/>}
-          {detail && <div className={`mt-3 flex gap-2 rounded-xl px-4 py-3 text-sm leading-6 ${detail.correct ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'bg-red-50 text-red-800 dark:bg-red-500/10 dark:text-red-200'}`}>
+          {(question.type === 'open' || question.type === 'written') && <OpenQuestion {...props}/>}
+          {question.type === 'essay' && <EssayQuestion {...props}/>}
+          {detail?.type === 'essay' && <p className="mt-3 rounded-xl bg-slate-50 px-4 py-3 text-sm leading-6 dark:bg-slate-800/60">{detail.explanation}</p>}
+          {detail && detail.type !== 'essay' && <div className={`mt-3 flex gap-2 rounded-xl px-4 py-3 text-sm leading-6 ${detail.correct ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'bg-red-50 text-red-800 dark:bg-red-500/10 dark:text-red-200'}`}>
             {detail.correct ? <FiCheck className="mt-1 shrink-0"/> : <FiX className="mt-1 shrink-0"/>}
             <span><b>{detail.correct ? 'To‘g‘ri.' : 'Noto‘g‘ri. To‘g‘ri javob: '}</b>{!detail.correct && <MathText text={answerText(detail)}/>}{detail.explanation && <> <b>Nega:</b> <MathText text={detail.explanation}/></>}</span>
           </div>}

@@ -98,10 +98,12 @@ export function publicQuestion(question, index) {
   if (question.number) Object.assign(base, { number: question.number, section: question.section, stem: question.stem || null, weights: question.weights });
   if (type === 'single') return { ...base, options: question.options };
   if (type === 'matching') return { ...base, prompts: question.prompts, options: question.options };
+  if (question.hint) base.hint = question.hint;
   return { ...base, parts: question.parts?.map((part) => ({ label: part.label, text: part.text })) || null };
 }
 
-const normalizeOpen = (value) => String(value ?? '').trim().toLowerCase().replace(/[\s°]+/g, '').replace(/,/g, '.').replace(/[−–]/g, '-');
+// Apostrof turlari (o‘, oʻ, o', o’) bir xil sanaladi; oxiridagi nuqta va qo'shtirnoq e'tiborga olinmaydi.
+const normalizeOpen = (value) => String(value ?? '').trim().toLowerCase().replace(/[‘’ʻʼ`´]/g, "'").replace(/[\s°«»“”"]+/g, '').replace(/[.,;!]+$/, '').replace(/,/g, '.').replace(/[−–]/g, '-');
 function numeric(value) {
   const text = normalizeOpen(value);
   const fraction = text.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);
@@ -117,7 +119,7 @@ export function openMatches(given, accepted) {
   });
 }
 
-// Savolning maksimal balli va olingan ball. single: 1; matching: har to'g'ri juftlik 1; open: har qism 1.
+// Savolning maksimal balli va olingan ball. single: 1; matching: har to'g'ri juftlik 1; open va written: har qism 1; essay: baholanmaydi.
 export function gradeQuestion(question, given) {
   const type = question.type || 'single';
   if (type === 'single') {
@@ -128,6 +130,7 @@ export function gradeQuestion(question, given) {
     const selected = question.answer.map((_, i) => (Array.isArray(given) && Number.isInteger(given[i]) ? given[i] : null));
     return { max: question.answer.length, earned: question.answer.filter((value, i) => selected[i] === value).length, selected };
   }
+  if (type === 'essay') return { max: 0, earned: 0, selected: String(given ?? '').slice(0, 5000) };
   const parts = question.parts?.length ? question.parts : [{ answer: question.answer }];
   const selected = parts.map((_, i) => String((Array.isArray(given) ? given[i] : parts.length === 1 ? given : '') ?? '').slice(0, 200));
   const partsCorrect = parts.map((part, i) => openMatches(selected[i], part.answer));
@@ -145,7 +148,7 @@ function weighted(questions, details) {
     sections.set(q.section, row);
   });
   const round = (n) => Math.round(n * 10) / 10;
-  const rows = [...sections.values()];
+  const rows = [...sections.values()].filter((r) => r.max > 0);
   const points = rows.reduce((a, r) => a + r.earned, 0); const maxPoints = rows.reduce((a, r) => a + r.max, 0);
   return { points: round(points), maxPoints: round(maxPoints), percent: Math.round((points / maxPoints) * 100), sections: rows.map((r) => ({ name: r.name, earned: round(r.earned), max: round(r.max) })) };
 }
@@ -160,7 +163,7 @@ export function gradeSession(questions, answers) {
   });
   const max = details.reduce((sum, item) => sum + item.max, 0);
   const earned = details.reduce((sum, item) => sum + item.earned, 0);
-  return { details, max, earned, correct: details.filter((item) => item.correct).length, total: details.length, percent: max ? Math.round((earned / max) * 100) : 0, ...weighted(questions, details) };
+  return { details, max, earned, correct: details.filter((item) => item.correct && item.max).length, total: details.filter((item) => item.max).length, percent: max ? Math.round((earned / max) * 100) : 0, ...weighted(questions, details) };
 }
 
 function pickQuestions(body) {
@@ -227,7 +230,7 @@ export async function submitSession(sql, user, body) {
     await insertAttempt(sql, user.id, {
       clientId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
       score: graded.earned, total: graded.max, percent: graded.percent, source: 'server', createdAt: null,
-      answersText: JSON.stringify(graded.details.map((d) => ({ index: d.index, selected: d.selected, correct: d.correct }))),
+      answersText: JSON.stringify(graded.details.map((d) => ({ index: d.index, selected: d.type === 'essay' ? null : d.selected, correct: d.correct }))),
       mistakesText: JSON.stringify(graded.details.filter((d) => !d.correct).map((d) => ({ text: d.text, topic: d.topic, options: d.options || null, answer: d.answer, explanation: d.explanation }))),
     });
     let reward = { awarded: 0 };

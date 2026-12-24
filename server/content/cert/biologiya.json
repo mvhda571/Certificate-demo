@@ -1,0 +1,2750 @@
+{
+ "note": "Original savollar; tuzilma va manbalar: docs/milliy-sertifikat-reja.md",
+ "variants": [
+  {
+   "id": "1",
+   "questions": [
+    {
+     "id": "MS-BIO-1-1",
+     "number": 1,
+     "section": "Biologiya fani",
+     "topic": "Hayotning xilma-xilligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) sianobakteriyalar tuban o‘simliklarga kiradi;\n2) zamburug‘larda zaxira modda sifatida kraxmal to‘planadi;\n3) prokariotlarda ribosoma bor, membranali organoidlar yo‘q;\n4) sianobakteriyalar fotosintez qiluvchi prokariotlardir.",
+     "options": [
+      "1, 2",
+      "2, 4",
+      "3, 4",
+      "1, 4"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 3, 4. Xato hukmlar — 1) sianobakteriyalar tuban o‘simliklarga kiradi; 2) zamburug‘larda zaxira modda sifatida kraxmal to‘planadi."
+    },
+    {
+     "id": "MS-BIO-1-2",
+     "number": 2,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Hujayra organoidlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) ribosoma va hujayra markazi membranasiz organoidlardir;\n2) Golji majmuasi ikki membranali organoid;\n3) mitoxondriya va plastidalarning o‘z DNKsi bor;\n4) xloroplast bakteriya hujayrasida ham uchraydi.",
+     "options": [
+      "2, 3",
+      "2, 4",
+      "1, 3",
+      "1, 2"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) Golji majmuasi ikki membranali organoid; 4) xloroplast bakteriya hujayrasida ham uchraydi."
+    },
+    {
+     "id": "MS-BIO-1-3",
+     "number": 3,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Hujayraning kimyoviy tarkibi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) fosfolipidlar suvda to‘liq eriydigan uglevodlardir;\n2) glikogen — hayvonlarda zaxira polisaxarid;\n3) sellyuloza hayvonlarning zaxira moddasi;\n4) 1 g yog‘ to‘liq parchalanganda 1 g uglevodga nisbatan ko‘proq energiya ajraladi.",
+     "options": [
+      "1, 3",
+      "1, 2",
+      "2, 4",
+      "3, 4"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 2, 4. Xato hukmlar — 1) fosfolipidlar suvda to‘liq eriydigan uglevodlardir; 3) sellyuloza hayvonlarning zaxira moddasi."
+    },
+    {
+     "id": "MS-BIO-1-4",
+     "number": 4,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "DNK uzunligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "220 ta aminokislotadan iborat oqsilni kodlaydigan gen (stop-kodon va intronlar hisobga olinmasin) uzunligini (nm) toping. Ikki qo‘shni nukleotid orasi $0{,}34$ nm.",
+     "options": [
+      "$448{,}8$",
+      "$2244$",
+      "$224{,}4$",
+      "$74{,}8$"
+     ],
+     "answer": 2,
+     "explanation": "Bir zanjirda $220\\cdot3=660$ nukleotid, uzunligi $660\\cdot0{,}34=224{,}4$ nm."
+    },
+    {
+     "id": "MS-BIO-1-5",
+     "number": 5,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Energiya almashinuvi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hujayrada 9 mol glukozaning 3 moli faqat glikoliz bosqichigacha, qolgani to‘liq parchalandi. Jami necha mol ATF sintezlangan?",
+     "options": [
+      "$222$",
+      "$234$",
+      "$126$",
+      "$342$"
+     ],
+     "answer": 1,
+     "explanation": "$3\\cdot2+6\\cdot38=234$ mol."
+    },
+    {
+     "id": "MS-BIO-1-6",
+     "number": 6,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Fotosintez bosqichlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Fotosintez haqidagi to‘g‘ri hukmlarni toping.\n1) Kalvin sikli mitoxondriyada kechadi;\n2) glukoza xloroplast stromasida sintezlanadi;\n3) suv fotolizi stromada boradi;\n4) yorug‘lik bosqichida ATF va NADF·H hosil bo‘ladi.",
+     "options": [
+      "1, 4",
+      "3, 4",
+      "2, 4",
+      "1, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 2, 4. Xato hukmlar — 1) Kalvin sikli mitoxondriyada kechadi; 3) suv fotolizi stromada boradi."
+    },
+    {
+     "id": "MS-BIO-1-7",
+     "number": 7,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Oqsil biosintezi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "DNK matritsa zanjirining bo‘lagi: TSS AGS GAT. Shu bo‘lak asosida sintezlangan i-RNK nukleotidlar ketma-ketligini toping.",
+     "options": [
+      "UAG SGA SSU",
+      "AGG USG SUA",
+      "AGG TSG STA",
+      "USS AGS GAU"
+     ],
+     "answer": 1,
+     "explanation": "i-RNK: AGG USG SUA (A–U, T–A, G–S, S–G)."
+    },
+    {
+     "id": "MS-BIO-1-8",
+     "number": 8,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Mitoz va meyoz",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Diploid to‘plami 14 ta xromosoma bo‘lgan organizmda (no‘xat) mitoz metafazasidagi xromatidalar sonini toping.",
+     "options": [
+      "$28$",
+      "$7$",
+      "$56$",
+      "$14$"
+     ],
+     "answer": 0,
+     "explanation": "Bu bosqichda to‘plam 2n4c: 28 ta."
+    },
+    {
+     "id": "MS-BIO-1-9",
+     "number": 9,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Embrional rivojlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Murtak varaqlari va ulardan hosil bo‘ladigan a’zolarni moslashtiring.\n1) entoderma;\n2) mezoderma;\n3) ektoderma.\na) ichak epiteliysi;\nb) teri epidermisi;\nc) yurak.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 2,
+     "explanation": "entoderma — ichak epiteliysi; mezoderma — yurak; ektoderma — teri epidermisi."
+    },
+    {
+     "id": "MS-BIO-1-10",
+     "number": 10,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Qon guruhlari genetikasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ota-onaning qon guruhlari: IV va II (geterozigotali). Farzandlarida qaysi qon guruhlari uchrashi mumkin?",
+     "options": [
+      "II, III",
+      "II, III, IV",
+      "I, II",
+      "I"
+     ],
+     "answer": 1,
+     "explanation": "Gametalarni birlashtirsak, farzandlar guruhlari: II, III, IV."
+    },
+    {
+     "id": "MS-BIO-1-11",
+     "number": 11,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Jinsga birikkan irsiylanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Daltonizm X-xromosomaga birikkan retsessiv belgi. Daltonik ona va sog‘lom ota oilasida o‘g‘illarining necha foizi daltonik bo‘lishi kutiladi?",
+     "options": [
+      "0%",
+      "25%",
+      "75%",
+      "100%"
+     ],
+     "answer": 3,
+     "explanation": "XᵈXᵈ × XᴰY: hamma o‘g‘il onadan Xᵈ oladi. Javob: 100%."
+    },
+    {
+     "id": "MS-BIO-1-12",
+     "number": 12,
+     "section": "Organizmlar sistematikasi",
+     "topic": "Sistematika",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlar sistematikasidagi «turkum» o‘simliklar sistematikasidagi qaysi taksonga teng?",
+     "options": [
+      "tartib",
+      "bo‘lim",
+      "oila",
+      "turkum"
+     ],
+     "answer": 0,
+     "explanation": "Hayvonlarda turkum — oiladan keyingi daraja, o‘simliklarda u tartib (qabila) deyiladi."
+    },
+    {
+     "id": "MS-BIO-1-13",
+     "number": 13,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "O‘simlik to‘qimalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "O‘simlik to‘qimalarini misollari bilan moslashtiring.\n1) hosil qiluvchi;\n2) asosiy;\n3) qoplovchi.\na) bargning ustunsimon to‘qimasi;\nb) epiderma;\nc) kambiy.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 1,
+     "explanation": "hosil qiluvchi — kambiy; asosiy — bargning ustunsimon to‘qimasi; qoplovchi — epiderma."
+    },
+    {
+     "id": "MS-BIO-1-14",
+     "number": 14,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Mevalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Mevalar turini o‘simliklar bilan moslashtiring.\n1) qo‘zoq;\n2) don;\n3) dukkak.\na) no‘xat;\nb) karam;\nc) bug‘doy.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 1,
+     "explanation": "qo‘zoq — karam; don — bug‘doy; dukkak — no‘xat."
+    },
+    {
+     "id": "MS-BIO-1-15",
+     "number": 15,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Gulli o‘simliklar oilalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Quyidagi belgilar qaysi oilaga xos: 6 ta gulqo‘rg‘on barg, 6 ta changchi, piyozboshi bor?",
+     "options": [
+      "loladoshlar",
+      "ituzumdoshlar",
+      "bug‘doydoshlar",
+      "gulxayridoshlar"
+     ],
+     "answer": 0,
+     "explanation": "6 ta gulqo‘rg‘on barg, 6 ta changchi, piyozboshi bor — loladoshlar."
+    },
+    {
+     "id": "MS-BIO-1-16",
+     "number": 16,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Sporali va urug‘li o‘simliklar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) qirqbo‘g‘imlar urug‘ orqali ko‘payadi;\n2) funariyaning haqiqiy ildizi yo‘q, rizoidlari bor;\n3) ochiq urug‘lilarda suvni traxeidlar o‘tkazadi;\n4) qarag‘ayda qo‘sh urug‘lanish sodir bo‘ladi.",
+     "options": [
+      "1, 4",
+      "3, 4",
+      "2, 3",
+      "1, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) qirqbo‘g‘imlar urug‘ orqali ko‘payadi; 4) qarag‘ayda qo‘sh urug‘lanish sodir bo‘ladi."
+    },
+    {
+     "id": "MS-BIO-1-17",
+     "number": 17,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Umurtqasiz hayvonlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlarni tiplari bilan moslashtiring.\n1) chayon;\n2) baqachanoq;\n3) jigar qurti.\na) mollyuskalar;\nb) yassi chuvalchanglar;\nc) bo‘g‘imoyoqlilar.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "chayon — bo‘g‘imoyoqlilar; baqachanoq — mollyuskalar; jigar qurti — yassi chuvalchanglar."
+    },
+    {
+     "id": "MS-BIO-1-18",
+     "number": 18,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Umurtqali hayvonlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) qurbaqa terisi quruq, muguz tangachali;\n2) qurbaqa ham o‘pka, ham teri orqali nafas oladi;\n3) o‘rdakburun tuxum qo‘yadi va bolasini sut bilan boqadi;\n4) sudralib yuruvchilar issiqqonli hayvonlardir.",
+     "options": [
+      "2, 4",
+      "2, 3",
+      "1, 2",
+      "1, 4"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) qurbaqa terisi quruq, muguz tangachali; 4) sudralib yuruvchilar issiqqonli hayvonlardir."
+    },
+    {
+     "id": "MS-BIO-1-19",
+     "number": 19,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Hayvonlar nerv sistemasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Nerv sistemasi tiplarini hayvonlar bilan moslashtiring.\n1) narvonsimon;\n2) naysimon;\n3) zanjirsimon.\na) jigar qurti;\nb) yomg‘ir chuvalchangi;\nc) baqa.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "narvonsimon — jigar qurti; naysimon — baqa; zanjirsimon — yomg‘ir chuvalchangi."
+    },
+    {
+     "id": "MS-BIO-1-20",
+     "number": 20,
+     "section": "Odam va uning salomatligi",
+     "topic": "Gormonal buzilishlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Insulin yetishmasligi natijasida qaysi holat yuzaga keladi?",
+     "options": [
+      "gigantizm",
+      "buqoq",
+      "qandli diabet",
+      "tutqanoq (muskullar tirishishi)"
+     ],
+     "answer": 2,
+     "explanation": "Insulin yetishmasligi — qandli diabet."
+    },
+    {
+     "id": "MS-BIO-1-21",
+     "number": 21,
+     "section": "Odam va uning salomatligi",
+     "topic": "Qon aylanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Katta qon aylanish doirasida qonning harakat yo‘nalishini to‘g‘ri ketma-ketlikda joylashtiring.\n1) tana kapillarlari;\n2) chap qorincha;\n3) o‘ng bo‘lmacha;\n4) aorta.",
+     "options": [
+      "2, 4, 1, 3",
+      "4, 1, 2, 3",
+      "2, 1, 3, 4",
+      "1, 2, 3, 4"
+     ],
+     "answer": 0,
+     "explanation": "Chap qorincha → aorta → tana kapillarlari → kavak venalar → o‘ng bo‘lmacha."
+    },
+    {
+     "id": "MS-BIO-1-22",
+     "number": 22,
+     "section": "Odam va uning salomatligi",
+     "topic": "Hazm sistemasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) pepsin kislotali muhitda oqsilni parchalaydi;\n2) yog‘lar aminokislotalargacha parchalanadi;\n3) pepsin og‘iz bo‘shlig‘ida yog‘ni parchalaydi;\n4) oziq moddalar asosan ingichka ichak vorsinkalarida so‘riladi.",
+     "options": [
+      "1, 2",
+      "2, 3",
+      "1, 4",
+      "1, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 4. Xato hukmlar — 2) yog‘lar aminokislotalargacha parchalanadi; 3) pepsin og‘iz bo‘shlig‘ida yog‘ni parchalaydi."
+    },
+    {
+     "id": "MS-BIO-1-23",
+     "number": 23,
+     "section": "Odam va uning salomatligi",
+     "topic": "Nerv sistemasi va sezgi a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Bosh miya bo‘limlari va vazifalarini moslashtiring.\n1) uzunchoq miya;\n2) o‘rta miya;\n3) katta yarimsharlar po‘stlog‘i.\na) nafas olish va yutish markazlari;\nb) tafakkur, nutq va xotira;\nc) yorug‘lik va tovushga burilish refleksi.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "uzunchoq miya — nafas olish va yutish markazlari; o‘rta miya — yorug‘lik va tovushga burilish refleksi; katta yarimsharlar po‘stlog‘i — tafakkur, nutq va xotira."
+    },
+    {
+     "id": "MS-BIO-1-24",
+     "number": 24,
+     "section": "Populyatsiya va tur",
+     "topic": "Hardi–Vaynberg qonuni",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Populyatsiyada retsessiv belgili (aa) organizmlar 36% ni tashkil etadi. Hardi–Vaynberg qonuniga ko‘ra geterozigotalar ulushini (%) toping.",
+     "options": [
+      "$60$",
+      "$48$",
+      "$16$",
+      "$64$"
+     ],
+     "answer": 1,
+     "explanation": "$q^2=0{,}36$, $q=0{,}6,\\ p=0{,}4$, $2pq=0{,}48$, ya’ni $48\\%$."
+    },
+    {
+     "id": "MS-BIO-1-25",
+     "number": 25,
+     "section": "Populyatsiya va tur",
+     "topic": "Tabiiy tanlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Yangi o‘zlashtirilgan orolda bir necha qush avlodida ayrim genlarning tasodifan ko‘payib ketishi — bu evolutsiyaning qaysi hodisasiga misol?",
+     "options": [
+      "dizruptiv tanlanish",
+      "jinsiy tanlanish",
+      "genlar dreyfi",
+      "harakatlantiruvchi tanlanish"
+     ],
+     "answer": 2,
+     "explanation": "Yangi o‘zlashtirilgan orolda bir necha qush avlodida ayrim genlarning tasodifan ko‘payib ketishi — genlar dreyfi."
+    },
+    {
+     "id": "MS-BIO-1-26",
+     "number": 26,
+     "section": "Populyatsiya va tur",
+     "topic": "Tur mezonlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Tur mezonlarini misollar bilan moslashtiring.\n1) ekologik;\n2) morfologik;\n3) genetik.\na) xromosomalar soni va tuzilishi;\nb) tashqi va ichki tuzilish belgilari;\nc) muayyan muhit sharoitiga moslanganlik.",
+     "options": [
+      "1–c, 2–b, 3–a",
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 0,
+     "explanation": "ekologik — muayyan muhit sharoitiga moslanganlik; morfologik — tashqi va ichki tuzilish belgilari; genetik — xromosomalar soni va tuzilishi."
+    },
+    {
+     "id": "MS-BIO-1-27",
+     "number": 27,
+     "section": "Populyatsiya va tur",
+     "topic": "Evolutsiya dalillari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Analogik a’zolar juftini toping.",
+     "options": [
+      "odam qo‘li va delfin suzgichi",
+      "krot oyog‘i va buzoqbosh oyog‘i",
+      "krot oyog‘i va mushuk oyog‘i",
+      "ot oyog‘i va ko‘rshapalak qanoti"
+     ],
+     "answer": 1,
+     "explanation": "Gomologik a’zolar kelib chiqishi bir xil (odam qo‘li va delfin suzgichi; ot oyog‘i va ko‘rshapalak qanoti; krot oyog‘i va mushuk oyog‘i), analogik a’zolar vazifasi o‘xshash, kelib chiqishi har xil."
+    },
+    {
+     "id": "MS-BIO-1-28",
+     "number": 28,
+     "section": "Populyatsiya va tur",
+     "topic": "Moslanishlar va tur hosil bo‘lishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) moslanishlar har qanday muhitda foydali;\n2) poliploidiya natijasida bir hududda yangi tur paydo bo‘lishi mumkin;\n3) xonqizining yorqin rangi ogohlantiruvchi rangga misol;\n4) simpatrik tur hosil bo‘lishi uchun geografik to‘siq shart.",
+     "options": [
+      "1, 4",
+      "2, 4",
+      "1, 3",
+      "2, 3"
+     ],
+     "answer": 3,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) moslanishlar har qanday muhitda foydali; 4) simpatrik tur hosil bo‘lishi uchun geografik to‘siq shart."
+    },
+    {
+     "id": "MS-BIO-1-29",
+     "number": 29,
+     "section": "Ekosistema va biosfera",
+     "topic": "Ekologik piramida",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "o‘t → chigirtka → baqa → burgut oziq zanjirida burgut og‘irligi 7 kg ga ortdi. Bunga necha kg o‘t sarflangan (10% qoidasi)?",
+     "options": [
+      "$7000$",
+      "$70000$",
+      "$210$",
+      "$700$"
+     ],
+     "answer": 0,
+     "explanation": "Har bir bo‘g‘inga 10% o‘tadi, bo‘g‘inlar orasida 3 ta o‘tish: $7\\cdot10^{3}=7000$ kg."
+    },
+    {
+     "id": "MS-BIO-1-30",
+     "number": 30,
+     "section": "Ekosistema va biosfera",
+     "topic": "Organizmlar munosabati",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Bir maydondagi bug‘doy va begona o‘t orasidagi munosabat turini toping.",
+     "options": [
+      "raqobat",
+      "parazitizm",
+      "kommensalizm",
+      "mutualizm (simbioz)"
+     ],
+     "answer": 0,
+     "explanation": "Bir maydondagi bug‘doy va begona o‘t — raqobat."
+    },
+    {
+     "id": "MS-BIO-1-31",
+     "number": 31,
+     "section": "Ekosistema va biosfera",
+     "topic": "Biosfera",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) ekosistemada modda aylanadi, energiya esa bir tomonga oqadi;\n2) redutsentlar anorganik moddadan organik modda hosil qiladi;\n3) azot aylanishida tugunak bakteriyalar atmosfera azotini o‘zlashtiradi;\n4) ekosistemada energiya ham, modda ham to‘liq aylanib turadi.",
+     "options": [
+      "1, 3",
+      "2, 3",
+      "1, 4",
+      "2, 4"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) redutsentlar anorganik moddadan organik modda hosil qiladi; 4) ekosistemada energiya ham, modda ham to‘liq aylanib turadi."
+    },
+    {
+     "id": "MS-BIO-1-32",
+     "number": 32,
+     "section": "Ekosistema va biosfera",
+     "topic": "Filogenez",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlar yuragining evolutsion murakkablashish tartibini toping.\n1) kaltakesak;\n2) kaptar;\n3) ko‘lbaqa;\n4) zog‘ora baliq.",
+     "options": [
+      "2, 3, 4, 1",
+      "4, 3, 1, 2",
+      "4, 3, 2, 1",
+      "1, 4, 2, 3"
+     ],
+     "answer": 1,
+     "explanation": "2 kamerali (baliq) → 3 kamerali (amfibiya) → chala to‘siqli 3 kamerali (reptiliya) → 4 kamerali (qush)."
+    },
+    {
+     "id": "MS-BIO-1-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Nafas olish a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Hayvonlar (33–35) va ularning nafas olish a’zolari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Zog‘ora baliq nima orqali nafas oladi?",
+     "options": [
+      "o‘pka va teri",
+      "g‘ovak o‘pka va havo xaltalari",
+      "o‘pka va traxeya",
+      "jabra",
+      "traxeya",
+      "butun tana yuzasi"
+     ],
+     "answer": 3,
+     "explanation": "Zog‘ora baliq — jabra."
+    },
+    {
+     "id": "MS-BIO-1-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Nafas olish a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Hayvonlar (33–35) va ularning nafas olish a’zolari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Kaptar nima orqali nafas oladi?",
+     "options": [
+      "o‘pka va teri",
+      "g‘ovak o‘pka va havo xaltalari",
+      "o‘pka va traxeya",
+      "jabra",
+      "traxeya",
+      "butun tana yuzasi"
+     ],
+     "answer": 1,
+     "explanation": "Kaptar — g‘ovak o‘pka va havo xaltalari."
+    },
+    {
+     "id": "MS-BIO-1-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Nafas olish a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Hayvonlar (33–35) va ularning nafas olish a’zolari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "O‘rgimchak nima orqali nafas oladi?",
+     "options": [
+      "o‘pka va teri",
+      "g‘ovak o‘pka va havo xaltalari",
+      "o‘pka va traxeya",
+      "jabra",
+      "traxeya",
+      "butun tana yuzasi"
+     ],
+     "answer": 2,
+     "explanation": "O‘rgimchak — o‘pka va traxeya."
+    },
+    {
+     "id": "MS-BIO-1-36",
+     "number": 36,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Nuklein kislotalar",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "DNK molekulasida 2900 ta nukleotid bor, ularning 20% i guanin. Timin nukleotidlari sonini toping.",
+     "answer": [
+      "870"
+     ],
+     "explanation": "$T=50\\%-20\\%=30\\%$, $2900\\cdot 0{,}3=870$."
+    },
+    {
+     "id": "MS-BIO-1-37",
+     "number": 37,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Energiya almashinuvi",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "1080 g glukoza to‘liq (aerob) parchalanganda ATF tarkibida necha kJ energiya to‘planadi? 1 mol ATFda 40 kJ energiya bor deb oling.",
+     "answer": [
+      "9120"
+     ],
+     "explanation": "6 mol glukozadan $6\\cdot38=228$ mol ATF: $228\\cdot40=9120$ kJ."
+    },
+    {
+     "id": "MS-BIO-1-38",
+     "number": 38,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Genetika: birikkan irsiylanish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "AB va ab genlari birikkan holda irsiylanadi, ular orasidagi masofa 18 morganida. AB//ab genotipli organizm ab//ab bilan chatishtirilib, 1900 ta avlod olindi. Avlodning nechtasi ikkala belgisi bo‘yicha dominant bo‘ladi?",
+     "answer": [
+      "779"
+     ],
+     "explanation": "Nokrossover gametalar 82%, shundan yarmi AB: $1900\\cdot\\dfrac{82}{200}=779$."
+    },
+    {
+     "id": "MS-BIO-1-39",
+     "number": 39,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Uch belgili duragaylash",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "AaBbCc × aabbcc chatishtirishdan olingan avlodda nechta xil genotip uchraydi? (Genlar mustaqil, dominantlik to‘liq.)",
+     "answer": [
+      "8"
+     ],
+     "explanation": "2·2·2 = 8."
+    },
+    {
+     "id": "MS-BIO-1-40",
+     "number": 40,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Ekologiya masalalari",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "Ko‘ldan 180 ta baliq tutilib, tamg‘alab qo‘yib yuborildi. Keyin 22 ta baliq tutilganda ularning 2 tasi tamg‘ali chiqdi. Ko‘ldagi baliqlar sonini toping.",
+     "answer": [
+      "1980"
+     ],
+     "explanation": "$N=\\dfrac{180\\cdot 22}{2}=1980$."
+    },
+    {
+     "id": "MS-BIO-1-41",
+     "number": 41,
+     "section": "Yozma ish",
+     "topic": "Molekular biologiya: yozma ish",
+     "weights": [
+      4,
+      5,
+      5,
+      5,
+      6,
+      5
+     ],
+     "type": "written",
+     "text": "Oqsil molekulasi bitta zanjirdan iborat bo‘lib, 180 ta aminokislotadan tashkil topgan. Uni kodlovchi gen qo‘sh zanjirida adenin nukleotidlari 35% ni tashkil etadi. Stop-kodon va intronlar hisobga olinmasin.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Oqsildagi peptid bog‘lar sonini toping.",
+       "answer": [
+        "179"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Genning ikkala zanjiridagi nukleotidlarning umumiy sonini toping.",
+       "answer": [
+        "1080"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Gendagi adenin nukleotidlari sonini toping.",
+       "answer": [
+        "378"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Gendagi guanin nukleotidlari sonini toping.",
+       "answer": [
+        "162"
+       ]
+      },
+      {
+       "label": "e",
+       "text": "Gendagi vodorod bog‘lar sonini toping.",
+       "answer": [
+        "1242"
+       ]
+      },
+      {
+       "label": "f",
+       "text": "Gen uzunligini (nm) toping (qo‘shni nukleotidlar orasi 0,34 nm).",
+       "answer": [
+        "183.6"
+       ]
+      }
+     ],
+     "explanation": "a) $180-1=179$. b) $180\\cdot3\\cdot2=1080$. c) $1080\\cdot 0{,}35=378$. d) $\\dfrac{1080-2\\cdot 378}2=162$. e) $2\\cdot 378+3\\cdot 162=1242$. f) $540\\cdot0{,}34=183{,}6$ nm."
+    },
+    {
+     "id": "MS-BIO-1-42",
+     "number": 42,
+     "section": "Yozma ish",
+     "topic": "Genetika: yozma ish",
+     "weights": [
+      4,
+      5,
+      6,
+      6,
+      7,
+      7
+     ],
+     "type": "written",
+     "text": "No‘xat o‘simligida sariq rang (A) yashil rang (a) ustidan, silliq shakl (B) burishgan shakl (b) ustidan to‘liq dominantlik qiladi. Genlar turli juft xromosomalarda. AABB va aabb genotipli o‘simliklar chatishtirildi, F₁ o‘zaro chatishtirilib F₂ da 432 ta o‘simlik olindi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "F₁ o‘simliklarining genotipini yozing.",
+       "answer": [
+        "AaBb"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "F₁ o‘simligi necha xil gameta hosil qiladi?",
+       "answer": [
+        "4"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "F₂ da nechta o‘simlik sariq va silliq bo‘ladi?",
+       "answer": [
+        "243"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "F₂ da nechta o‘simlik yashil va burishgan bo‘ladi?",
+       "answer": [
+        "27"
+       ]
+      },
+      {
+       "label": "e",
+       "text": "F₂ da nechta o‘simlik ikkala belgi bo‘yicha geterozigotali (AaBb) bo‘ladi?",
+       "answer": [
+        "108"
+       ]
+      },
+      {
+       "label": "f",
+       "text": "F₁ o‘simligi aabb bilan chatishtirilsa, avlodning necha foizi ikkala belgi bo‘yicha retsessiv bo‘ladi?",
+       "answer": [
+        "25",
+        "25%"
+       ]
+      }
+     ],
+     "explanation": "a) AABB × aabb → AaBb. b) AB, Ab, aB, ab. c) $432\\cdot\\frac9{16}=243$. d) $432\\cdot\\frac1{16}=27$. e) $432\\cdot\\frac4{16}=108$. f) AaBb × aabb → 1 : 1 : 1 : 1, ya’ni 25%.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-BIO-1-43",
+     "number": 43,
+     "section": "Yozma ish",
+     "topic": "Fotosintez va nafas olish: yozma ish",
+     "weights": [
+      3,
+      4,
+      3
+     ],
+     "type": "written",
+     "text": "O‘simlik barglarida yorug‘da 360 g glukoza sintezlandi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Necha mol glukoza hosil bo‘lgan?",
+       "answer": [
+        "2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Fotosintezda ajralgan kislorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "268.8"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Shu glukoza aerob parchalansa, necha mol ATF hosil bo‘ladi?",
+       "answer": [
+        "76"
+       ]
+      }
+     ],
+     "explanation": "a) $360:180=2$ mol. b) $2\\cdot6\\cdot22{,}4=268{,}8$ l. c) $2\\cdot38=76$ mol."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "questions": [
+    {
+     "id": "MS-BIO-2-1",
+     "number": 1,
+     "section": "Biologiya fani",
+     "topic": "Biologiya fanlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ma’lumotlarni to‘g‘ri moslashtiring.\n1) demekologiya;\n2) genetika;\n3) gistologiya.\na) irsiyat va o‘zgaruvchanlikni o‘rganadi;\nb) populyatsiyani o‘rganadi;\nc) to‘qimalarni o‘rganadi.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 1,
+     "explanation": "demekologiya — populyatsiyani o‘rganadi; genetika — irsiyat va o‘zgaruvchanlikni o‘rganadi; gistologiya — to‘qimalarni o‘rganadi."
+    },
+    {
+     "id": "MS-BIO-2-2",
+     "number": 2,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Hujayra organoidlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Organoidlar va ularning vazifalarini to‘g‘ri moslashtiring.\n1) ribosoma;\n2) silliq endoplazmatik to‘r;\n3) lizosoma.\na) yog‘ va uglevodlar sintezi;\nb) oqsil sintezi;\nc) moddalarni parchalash (hazm qilish).",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–b, 2–a, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 1,
+     "explanation": "ribosoma — oqsil sintezi; silliq endoplazmatik to‘r — yog‘ va uglevodlar sintezi; lizosoma — moddalarni parchalash (hazm qilish)."
+    },
+    {
+     "id": "MS-BIO-2-3",
+     "number": 3,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Oqsillar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Oqsil molekulasi 4 ta polipeptid zanjirdan iborat bo‘lib, unda jami 340 ta aminokislota bor. Shu oqsildagi peptid bog‘lar sonini toping.",
+     "options": [
+      "$340$",
+      "$344$",
+      "$336$",
+      "$339$"
+     ],
+     "answer": 2,
+     "explanation": "Har bir zanjirda bog‘lar soni aminokislotalar sonidan bitta kam: $340-4=336$."
+    },
+    {
+     "id": "MS-BIO-2-4",
+     "number": 4,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Nuklein kislotalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "DNK qo‘sh zanjirida 1200 ta nukleotid bo‘lib, ularning 30% i adenin. Shu DNKdagi vodorod bog‘lar sonini toping.",
+     "options": [
+      "$1560$",
+      "$1440$",
+      "$1800$",
+      "$3000$"
+     ],
+     "answer": 1,
+     "explanation": "$A=T=360,\\ G=S=240$. $2\\cdot 360+3\\cdot 240=1440$."
+    },
+    {
+     "id": "MS-BIO-2-5",
+     "number": 5,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Energiya almashinuvi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hujayrada 8 mol glukozaning 2 moli faqat glikoliz bosqichigacha, qolgani to‘liq parchalandi. Jami necha mol ATF sintezlangan?",
+     "options": [
+      "$88$",
+      "$232$",
+      "$304$",
+      "$220$"
+     ],
+     "answer": 1,
+     "explanation": "$2\\cdot2+6\\cdot38=232$ mol."
+    },
+    {
+     "id": "MS-BIO-2-6",
+     "number": 6,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Fotosintez",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Fotosintez jarayonida 360 g glukoza hosil bo‘ldi. Bunda necha gramm karbonat angidrid sarflangan?",
+     "options": [
+      "$384$",
+      "$88$",
+      "$528$",
+      "$64$"
+     ],
+     "answer": 2,
+     "explanation": "$360:180=2$ mol glukoza. $2\\cdot6\\cdot 44=528$ g."
+    },
+    {
+     "id": "MS-BIO-2-7",
+     "number": 7,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Oqsil biosintezi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "DNK matritsa zanjirining bo‘lagi: TTT GTS ATT. Shu bo‘lak asosida sintezlangan oqsil uchun aminokislota tashiydigan t-RNK antikodonlarini toping.",
+     "options": [
+      "UUU GUS AUU",
+      "AAA SAG UAA",
+      "UUA SUG UUU",
+      "AAA SAG TAA"
+     ],
+     "answer": 0,
+     "explanation": "i-RNK: AAA SAG UAA; antikodonlar: UUU GUS AUU (A–U, T–A, G–S, S–G)."
+    },
+    {
+     "id": "MS-BIO-2-8",
+     "number": 8,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Mitoz va meyoz",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Diploid to‘plami 46 ta xromosoma bo‘lgan organizmda (odam) jinsiy hujayrasidagi (gametasidagi) xromosomalar sonini toping.",
+     "options": [
+      "$23$",
+      "$184$",
+      "$92$",
+      "$46$"
+     ],
+     "answer": 0,
+     "explanation": "Bu bosqichda to‘plam 1n1c: 23 ta."
+    },
+    {
+     "id": "MS-BIO-2-9",
+     "number": 9,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Ko‘payish usullari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) endosperm faqat ona gametalaridan hosil bo‘ladi;\n2) asalari erkaklari urug‘lanmagan tuxumdan rivojlanadi;\n3) gulli o‘simliklarda endosperm triploid (3n) bo‘ladi;\n4) yo‘sinlarning hayot siklida sporofit ustun turadi.",
+     "options": [
+      "2, 3",
+      "3, 4",
+      "1, 3",
+      "1, 2"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) endosperm faqat ona gametalaridan hosil bo‘ladi; 4) yo‘sinlarning hayot siklida sporofit ustun turadi."
+    },
+    {
+     "id": "MS-BIO-2-10",
+     "number": 10,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Mendel qonunlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ikkita belgisi bo‘yicha geterozigotali (AaBb) o‘simliklar o‘zaro chatishtirilib, 64 ta avlod olindi. Belgilar mustaqil va to‘liq dominantlik asosida irsiylansa, avlodning nechtasi birinchi belgisi dominant, ikkinchisi retsessiv bo‘ladi?",
+     "options": [
+      "$4$",
+      "$36$",
+      "$12$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explanation": "$9:3:3:1$ nisbat: $64\\cdot\\dfrac{3}{16}=12$."
+    },
+    {
+     "id": "MS-BIO-2-11",
+     "number": 11,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "O‘zgaruvchanlik va biotexnologiya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) restriktaza fermenti DNKni ma’lum joydan kesadi;\n2) krossingover kombinativ o‘zgaruvchanlik manbalaridan biri;\n3) poliploidiya gen mutatsiyasining bir turi;\n4) somatik mutatsiyalar jinsiy yo‘l bilan avlodga o‘tadi.",
+     "options": [
+      "2, 3",
+      "2, 4",
+      "1, 2",
+      "1, 4"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) poliploidiya gen mutatsiyasining bir turi; 4) somatik mutatsiyalar jinsiy yo‘l bilan avlodga o‘tadi."
+    },
+    {
+     "id": "MS-BIO-2-12",
+     "number": 12,
+     "section": "Organizmlar sistematikasi",
+     "topic": "Sistematika",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlar taksonlarini kichigidan kattasiga qarab joylashtiring.\n1) urug‘;\n2) sinf;\n3) oila;\n4) turkum.",
+     "options": [
+      "4, 1, 2, 3",
+      "4, 2, 1, 3",
+      "1, 3, 4, 2",
+      "4, 1, 3, 2"
+     ],
+     "answer": 2,
+     "explanation": "Hayvonlarda: tur → urug‘ → oila → turkum → sinf → tip."
+    },
+    {
+     "id": "MS-BIO-2-13",
+     "number": 13,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "O‘simlik organlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) kartoshka tugunagi — shakli o‘zgargan ildiz;\n2) sabzi ildizmevasi asosiy ildizdan hosil bo‘ladi;\n3) ildiz tukchalari o‘suvchi zonada joylashgan;\n4) piyozbosh — shakli o‘zgargan novda.",
+     "options": [
+      "1, 3",
+      "3, 4",
+      "1, 2",
+      "2, 4"
+     ],
+     "answer": 3,
+     "explanation": "To‘g‘ri hukmlar: 2, 4. Xato hukmlar — 1) kartoshka tugunagi — shakli o‘zgargan ildiz; 3) ildiz tukchalari o‘suvchi zonada joylashgan."
+    },
+    {
+     "id": "MS-BIO-2-14",
+     "number": 14,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Mevalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Mevalar turini o‘simliklar bilan moslashtiring.\n1) danakli meva;\n2) don;\n3) ko‘sak.\na) bug‘doy;\nb) shaftoli;\nc) g‘o‘za.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "danakli meva — shaftoli; don — bug‘doy; ko‘sak — g‘o‘za."
+    },
+    {
+     "id": "MS-BIO-2-15",
+     "number": 15,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Gulli o‘simliklar oilalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Quyidagi belgilar qaysi oilaga xos: 5 ta gultojbarg, changchi iplari qo‘shilgan, mevasi ko‘sak?",
+     "options": [
+      "loladoshlar",
+      "karamdoshlar",
+      "ra’nodoshlar",
+      "gulxayridoshlar"
+     ],
+     "answer": 3,
+     "explanation": "5 ta gultojbarg, changchi iplari qo‘shilgan, mevasi ko‘sak — gulxayridoshlar."
+    },
+    {
+     "id": "MS-BIO-2-16",
+     "number": 16,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Sporali va urug‘li o‘simliklar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) archa va qarag‘ayda gul va meva bo‘lmaydi;\n2) ikki urug‘pallalilarning ildiz tizimi popuk;\n3) yo‘sinlarda o‘tkazuvchi to‘qima yaxshi rivojlangan;\n4) funariyaning haqiqiy ildizi yo‘q, rizoidlari bor.",
+     "options": [
+      "2, 4",
+      "1, 4",
+      "1, 2",
+      "1, 3"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 1, 4. Xato hukmlar — 2) ikki urug‘pallalilarning ildiz tizimi popuk; 3) yo‘sinlarda o‘tkazuvchi to‘qima yaxshi rivojlangan."
+    },
+    {
+     "id": "MS-BIO-2-17",
+     "number": 17,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Hasharotlarning rivojlanishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Faqat chala o‘zgarish bilan rivojlanadigan hasharotlar qatorini toping.",
+     "options": [
+      "qo‘ng‘iz, ninachi, qandala",
+      "kapalak, qandala, suvarak",
+      "qandala, suvarak, chigirtka",
+      "qandala, chigirtka, pashsha"
+     ],
+     "answer": 2,
+     "explanation": "To‘liq o‘zgarishda g‘umbak bosqichi bor: kapalak, qo‘ng‘iz, pashsha, ari, chumoli. Chala o‘zgarishda g‘umbak bo‘lmaydi: chigirtka, suvarak, ninachi, qandala."
+    },
+    {
+     "id": "MS-BIO-2-18",
+     "number": 18,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Umurtqali hayvonlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlarni yuragining tuzilishi bilan moslashtiring.\n1) zog‘ora baliq;\n2) timsoh;\n3) ko‘lbaqa.\na) 2 kamerali yurak;\nb) 3 kamerali yurak, qorinchasida to‘siq yo‘q;\nc) 4 kamerali yurak.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 1,
+     "explanation": "zog‘ora baliq — 2 kamerali yurak; timsoh — 4 kamerali yurak; ko‘lbaqa — 3 kamerali yurak, qorinchasida to‘siq yo‘q."
+    },
+    {
+     "id": "MS-BIO-2-19",
+     "number": 19,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Hayvonlar nerv sistemasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Nerv sistemasi tiplarini hayvonlar bilan moslashtiring.\n1) narvonsimon;\n2) zanjirsimon;\n3) to‘rsimon (diffuz).\na) aktiniya;\nb) oq planariya;\nc) yomg‘ir chuvalchangi.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "narvonsimon — oq planariya; zanjirsimon — yomg‘ir chuvalchangi; to‘rsimon (diffuz) — aktiniya."
+    },
+    {
+     "id": "MS-BIO-2-20",
+     "number": 20,
+     "section": "Odam va uning salomatligi",
+     "topic": "Ichki sekretsiya bezlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Bezlarni gormonlari bilan moslashtiring.\n1) qalqonsimon bez;\n2) qalqonoldi bezlari;\n3) oshqozonosti bezi.\na) tiroksin;\nb) insulin;\nc) paratgormon.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 3,
+     "explanation": "qalqonsimon bez — tiroksin; qalqonoldi bezlari — paratgormon; oshqozonosti bezi — insulin."
+    },
+    {
+     "id": "MS-BIO-2-21",
+     "number": 21,
+     "section": "Odam va uning salomatligi",
+     "topic": "Qon va yurak",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Yurak qorinchasining sistolik hajmi 75 ml, yurak bir daqiqada 85 marta qisqaradi. 2 daqiqada chap qorincha necha litr qon haydaydi?",
+     "options": [
+      "$12{,}75$",
+      "$6{,}375$",
+      "$63{,}75$",
+      "$25{,}5$"
+     ],
+     "answer": 0,
+     "explanation": "$75\\cdot 85\\cdot 2=12750$ ml $=12{,}75$ l."
+    },
+    {
+     "id": "MS-BIO-2-22",
+     "number": 22,
+     "section": "Odam va uning salomatligi",
+     "topic": "Hazm va vitaminlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Vitaminlarni ular yetishmaganda kelib chiqadigan kasalliklar bilan moslashtiring.\n1) B₁ vitamini;\n2) B₁₂ vitamini;\n3) A vitamini.\na) shabko‘rlik;\nb) beri-beri;\nc) kamqonlik.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 3,
+     "explanation": "B₁ vitamini — beri-beri; B₁₂ vitamini — kamqonlik; A vitamini — shabko‘rlik."
+    },
+    {
+     "id": "MS-BIO-2-23",
+     "number": 23,
+     "section": "Odam va uning salomatligi",
+     "topic": "Ko‘rish va ayirish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) ko‘z to‘r pardasidagi kolbachalar rangni ajratadi;\n2) muvozanat a’zosi ichki quloqdagi yarim doira kanallardir;\n3) ikkilamchi siydik sutkasiga 100 litrdan ko‘p hosil bo‘ladi;\n4) birlamchi siydikda oqsil miqdori qon plazmasidagidek.",
+     "options": [
+      "1, 2",
+      "3, 4",
+      "1, 4",
+      "2, 3"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) ikkilamchi siydik sutkasiga 100 litrdan ko‘p hosil bo‘ladi; 4) birlamchi siydikda oqsil miqdori qon plazmasidagidek."
+    },
+    {
+     "id": "MS-BIO-2-24",
+     "number": 24,
+     "section": "Populyatsiya va tur",
+     "topic": "Hardi–Vaynberg qonuni",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Populyatsiyada retsessiv belgili (aa) organizmlar 16% ni tashkil etadi. Hardi–Vaynberg qonuniga ko‘ra geterozigotalar ulushini (%) toping.",
+     "options": [
+      "$48$",
+      "$36$",
+      "$84$",
+      "$40$"
+     ],
+     "answer": 0,
+     "explanation": "$q^2=0{,}16$, $q=0{,}4,\\ p=0{,}6$, $2pq=0{,}48$, ya’ni $48\\%$."
+    },
+    {
+     "id": "MS-BIO-2-25",
+     "number": 25,
+     "section": "Populyatsiya va tur",
+     "topic": "Tabiiy tanlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Shamolli orolda faqat juda uzun qanotli va qanotsiz hasharotlarning saqlanib qolishi — bu evolutsiyaning qaysi hodisasiga misol?",
+     "options": [
+      "genlar dreyfi",
+      "dizruptiv tanlanish",
+      "stabillashtiruvchi tanlanish",
+      "jinsiy tanlanish"
+     ],
+     "answer": 1,
+     "explanation": "Shamolli orolda faqat juda uzun qanotli va qanotsiz hasharotlarning saqlanib qolishi — dizruptiv tanlanish."
+    },
+    {
+     "id": "MS-BIO-2-26",
+     "number": 26,
+     "section": "Populyatsiya va tur",
+     "topic": "Tur mezonlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Tur mezonlarini misollar bilan moslashtiring.\n1) geografik;\n2) fiziologik;\n3) genetik.\na) tarqalish hududi (areal);\nb) hayotiy jarayonlar va ko‘payish muddatlari;\nc) xromosomalar soni va tuzilishi.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 0,
+     "explanation": "geografik — tarqalish hududi (areal); fiziologik — hayotiy jarayonlar va ko‘payish muddatlari; genetik — xromosomalar soni va tuzilishi."
+    },
+    {
+     "id": "MS-BIO-2-27",
+     "number": 27,
+     "section": "Populyatsiya va tur",
+     "topic": "Evolutsiya dalillari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Analogik a’zolar juftini toping.",
+     "options": [
+      "kapalak qanoti va qush qanoti",
+      "odam qo‘li va delfin suzgichi",
+      "krot oyog‘i va mushuk oyog‘i",
+      "ot oyog‘i va ko‘rshapalak qanoti"
+     ],
+     "answer": 0,
+     "explanation": "Gomologik a’zolar kelib chiqishi bir xil (odam qo‘li va delfin suzgichi; ot oyog‘i va ko‘rshapalak qanoti; krot oyog‘i va mushuk oyog‘i), analogik a’zolar vazifasi o‘xshash, kelib chiqishi har xil."
+    },
+    {
+     "id": "MS-BIO-2-28",
+     "number": 28,
+     "section": "Populyatsiya va tur",
+     "topic": "Moslanishlar va tur hosil bo‘lishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) xonqizining yorqin rangi ogohlantiruvchi rangga misol;\n2) moslanishlar nisbiy xususiyatga ega;\n3) divergensiya natijasida analogik a’zolar paydo bo‘ladi;\n4) populyatsiya bir necha tur vakillaridan tashkil topadi.",
+     "options": [
+      "1, 2",
+      "2, 3",
+      "1, 3",
+      "2, 4"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) divergensiya natijasida analogik a’zolar paydo bo‘ladi; 4) populyatsiya bir necha tur vakillaridan tashkil topadi."
+    },
+    {
+     "id": "MS-BIO-2-29",
+     "number": 29,
+     "section": "Ekosistema va biosfera",
+     "topic": "Ekologik piramida",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "o‘t → chigirtka → baqa → burgut oziq zanjirida burgut og‘irligi 8 kg ga ortdi. Bunga necha kg o‘t sarflangan (10% qoidasi)?",
+     "options": [
+      "$240$",
+      "$80000$",
+      "$8000$",
+      "$800$"
+     ],
+     "answer": 2,
+     "explanation": "Har bir bo‘g‘inga 10% o‘tadi, bo‘g‘inlar orasida 3 ta o‘tish: $8\\cdot10^{3}=8000$ kg."
+    },
+    {
+     "id": "MS-BIO-2-30",
+     "number": 30,
+     "section": "Ekosistema va biosfera",
+     "topic": "Ekosistema",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Organizmlarni ekosistemadagi o‘rni bilan moslashtiring.\n1) bug‘doy;\n2) baqa;\n3) mog‘or zamburug‘i.\na) redutsent;\nb) produtsent;\nc) ikkilamchi konsument.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 2,
+     "explanation": "bug‘doy — produtsent; baqa — ikkilamchi konsument; mog‘or zamburug‘i — redutsent."
+    },
+    {
+     "id": "MS-BIO-2-31",
+     "number": 31,
+     "section": "Ekosistema va biosfera",
+     "topic": "Biosfera",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) biosfera haqidagi ta’limotni V. I. Vernadskiy yaratgan;\n2) azot aylanishida tugunak bakteriyalar atmosfera azotini o‘zlashtiradi;\n3) turlar xilma-xilligi kamaygan sari ekosistema barqarorlashadi;\n4) redutsentlar anorganik moddadan organik modda hosil qiladi.",
+     "options": [
+      "3, 4",
+      "1, 4",
+      "1, 2",
+      "2, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) turlar xilma-xilligi kamaygan sari ekosistema barqarorlashadi; 4) redutsentlar anorganik moddadan organik modda hosil qiladi."
+    },
+    {
+     "id": "MS-BIO-2-32",
+     "number": 32,
+     "section": "Ekosistema va biosfera",
+     "topic": "Filogenez",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Nerv sistemasining evolutsion murakkablashish tartibini toping.\n1) naysimon;\n2) zanjirsimon;\n3) narvonsimon;\n4) to‘rsimon.",
+     "options": [
+      "4, 3, 2, 1",
+      "4, 2, 3, 1",
+      "3, 2, 4, 1",
+      "1, 4, 3, 2"
+     ],
+     "answer": 0,
+     "explanation": "Bo‘shliqichlilar → yassi chuvalchanglar → halqali chuvalchang va bo‘g‘imoyoqlilar → xordalilar."
+    },
+    {
+     "id": "MS-BIO-2-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Genlarning o‘zaro ta’siri",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Irsiylanish turlari (33–35) va F₂ dagi fenotip nisbatlari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Polimeriya (belgi bor yoki yo‘qligi bo‘yicha): F₂ dagi fenotip nisbatini toping.",
+     "options": [
+      "13 : 3",
+      "9 : 7",
+      "15 : 1",
+      "3 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 2 : 1"
+     ],
+     "answer": 2,
+     "explanation": "Polimeriya (belgi bor yoki yo‘qligi bo‘yicha) — 15 : 1."
+    },
+    {
+     "id": "MS-BIO-2-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Genlarning o‘zaro ta’siri",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Irsiylanish turlari (33–35) va F₂ dagi fenotip nisbatlari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "To‘liq dominantlik (monoduragay chatishtirish): F₂ dagi fenotip nisbatini toping.",
+     "options": [
+      "13 : 3",
+      "9 : 7",
+      "15 : 1",
+      "3 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 2 : 1"
+     ],
+     "answer": 3,
+     "explanation": "To‘liq dominantlik (monoduragay chatishtirish) — 3 : 1."
+    },
+    {
+     "id": "MS-BIO-2-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Genlarning o‘zaro ta’siri",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Irsiylanish turlari (33–35) va F₂ dagi fenotip nisbatlari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Chala dominantlik (monoduragay chatishtirish): F₂ dagi fenotip nisbatini toping.",
+     "options": [
+      "13 : 3",
+      "9 : 7",
+      "15 : 1",
+      "3 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 2 : 1"
+     ],
+     "answer": 5,
+     "explanation": "Chala dominantlik (monoduragay chatishtirish) — 1 : 2 : 1."
+    },
+    {
+     "id": "MS-BIO-2-36",
+     "number": 36,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Nuklein kislotalar",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "DNK molekulasida 2400 ta nukleotid bor, ularning 35% i guanin. Timin nukleotidlari sonini toping.",
+     "answer": [
+      "360"
+     ],
+     "explanation": "$T=50\\%-35\\%=15\\%$, $2400\\cdot 0{,}15=360$."
+    },
+    {
+     "id": "MS-BIO-2-37",
+     "number": 37,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Energiya almashinuvi",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "360 g glukoza to‘liq (aerob) parchalanganda ATF tarkibida necha kJ energiya to‘planadi? 1 mol ATFda 40 kJ energiya bor deb oling.",
+     "answer": [
+      "3040"
+     ],
+     "explanation": "2 mol glukozadan $2\\cdot38=76$ mol ATF: $76\\cdot40=3040$ kJ."
+    },
+    {
+     "id": "MS-BIO-2-38",
+     "number": 38,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Genetika: birikkan irsiylanish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "AB va ab genlari birikkan holda irsiylanadi, ular orasidagi masofa 4 morganida. AB//ab genotipli organizm ab//ab bilan chatishtirilib, 400 ta avlod olindi. Avlodning nechtasi ikkala belgisi bo‘yicha dominant bo‘ladi?",
+     "answer": [
+      "192"
+     ],
+     "explanation": "Nokrossover gametalar 96%, shundan yarmi AB: $400\\cdot\\dfrac{96}{200}=192$."
+    },
+    {
+     "id": "MS-BIO-2-39",
+     "number": 39,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Uch belgili duragaylash",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "AaBbCc × AaBbCc chatishtirishdan olingan avlodda nechta xil fenotip uchraydi? (Genlar mustaqil, dominantlik to‘liq.)",
+     "answer": [
+      "8"
+     ],
+     "explanation": "2·2·2 = 8."
+    },
+    {
+     "id": "MS-BIO-2-40",
+     "number": 40,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Populyatsiya genetikasi",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "4000 ta organizmdan iborat populyatsiyada a genining uchrash chastotasi 0,2 ga teng. Hardi–Vaynberg qonuniga ko‘ra geterozigotali organizmlar sonini toping.",
+     "answer": [
+      "1280"
+     ],
+     "explanation": "$2pq\\cdot N=2\\cdot 0{,}8\\cdot 0{,}2\\cdot 4000=1280$."
+    },
+    {
+     "id": "MS-BIO-2-41",
+     "number": 41,
+     "section": "Yozma ish",
+     "topic": "Molekular biologiya: yozma ish",
+     "weights": [
+      4,
+      5,
+      5,
+      5,
+      6,
+      5
+     ],
+     "type": "written",
+     "text": "Oqsil molekulasi bitta zanjirdan iborat bo‘lib, 180 ta aminokislotadan tashkil topgan. Uni kodlovchi gen qo‘sh zanjirida adenin nukleotidlari 40% ni tashkil etadi. Stop-kodon va intronlar hisobga olinmasin.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Oqsildagi peptid bog‘lar sonini toping.",
+       "answer": [
+        "179"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Genning ikkala zanjiridagi nukleotidlarning umumiy sonini toping.",
+       "answer": [
+        "1080"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Gendagi adenin nukleotidlari sonini toping.",
+       "answer": [
+        "432"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Gendagi guanin nukleotidlari sonini toping.",
+       "answer": [
+        "108"
+       ]
+      },
+      {
+       "label": "e",
+       "text": "Gendagi vodorod bog‘lar sonini toping.",
+       "answer": [
+        "1188"
+       ]
+      },
+      {
+       "label": "f",
+       "text": "Gen uzunligini (nm) toping (qo‘shni nukleotidlar orasi 0,34 nm).",
+       "answer": [
+        "183.6"
+       ]
+      }
+     ],
+     "explanation": "a) $180-1=179$. b) $180\\cdot3\\cdot2=1080$. c) $1080\\cdot 0{,}4=432$. d) $\\dfrac{1080-2\\cdot 432}2=108$. e) $2\\cdot 432+3\\cdot 108=1188$. f) $540\\cdot0{,}34=183{,}6$ nm."
+    },
+    {
+     "id": "MS-BIO-2-42",
+     "number": 42,
+     "section": "Yozma ish",
+     "topic": "Genetika: yozma ish",
+     "weights": [
+      4,
+      5,
+      6,
+      6,
+      7,
+      7
+     ],
+     "type": "written",
+     "text": "Pomidor o‘simligida qizil rang (A) sariq rang (a) ustidan, yumaloq shakl (B) noksimon shakl (b) ustidan to‘liq dominantlik qiladi. Genlar turli juft xromosomalarda. AABB va aabb genotipli o‘simliklar chatishtirildi, F₁ o‘zaro chatishtirilib F₂ da 224 ta o‘simlik olindi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "F₁ o‘simliklarining genotipini yozing.",
+       "answer": [
+        "AaBb"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "F₁ o‘simligi necha xil gameta hosil qiladi?",
+       "answer": [
+        "4"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "F₂ da nechta o‘simlik qizil va yumaloq bo‘ladi?",
+       "answer": [
+        "126"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "F₂ da nechta o‘simlik sariq va noksimon bo‘ladi?",
+       "answer": [
+        "14"
+       ]
+      },
+      {
+       "label": "e",
+       "text": "F₂ da nechta o‘simlik ikkala belgi bo‘yicha geterozigotali (AaBb) bo‘ladi?",
+       "answer": [
+        "56"
+       ]
+      },
+      {
+       "label": "f",
+       "text": "F₁ o‘simligi aabb bilan chatishtirilsa, avlodning necha foizi ikkala belgi bo‘yicha retsessiv bo‘ladi?",
+       "answer": [
+        "25",
+        "25%"
+       ]
+      }
+     ],
+     "explanation": "a) AABB × aabb → AaBb. b) AB, Ab, aB, ab. c) $224\\cdot\\frac9{16}=126$. d) $224\\cdot\\frac1{16}=14$. e) $224\\cdot\\frac4{16}=56$. f) AaBb × aabb → 1 : 1 : 1 : 1, ya’ni 25%.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-BIO-2-43",
+     "number": 43,
+     "section": "Yozma ish",
+     "topic": "Fotosintez va nafas olish: yozma ish",
+     "weights": [
+      3,
+      4,
+      3
+     ],
+     "type": "written",
+     "text": "O‘simlik barglarida yorug‘da 1080 g glukoza sintezlandi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Necha mol glukoza hosil bo‘lgan?",
+       "answer": [
+        "6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Fotosintezda ajralgan kislorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "806.4"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Shu glukoza aerob parchalansa, necha mol ATF hosil bo‘ladi?",
+       "answer": [
+        "228"
+       ]
+      }
+     ],
+     "explanation": "a) $1080:180=6$ mol. b) $6\\cdot6\\cdot22{,}4=806{,}4$ l. c) $6\\cdot38=228$ mol."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "questions": [
+    {
+     "id": "MS-BIO-3-1",
+     "number": 1,
+     "section": "Biologiya fani",
+     "topic": "Hayotning xilma-xilligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) sianobakteriyalar fotosintez qiluvchi prokariotlardir;\n2) sianobakteriyalar tuban o‘simliklarga kiradi;\n3) zamburug‘larda zaxira modda sifatida kraxmal to‘planadi;\n4) prokariotlarda ribosoma bor, membranali organoidlar yo‘q.",
+     "options": [
+      "1, 2",
+      "1, 4",
+      "3, 4",
+      "2, 4"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 1, 4. Xato hukmlar — 2) sianobakteriyalar tuban o‘simliklarga kiradi; 3) zamburug‘larda zaxira modda sifatida kraxmal to‘planadi."
+    },
+    {
+     "id": "MS-BIO-3-2",
+     "number": 2,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Hujayra organoidlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) mitoxondriya ikki membranali organoid;\n2) mitoxondriya va plastidalarning o‘z DNKsi bor;\n3) ribosoma bir membranali organoid;\n4) xloroplast bakteriya hujayrasida ham uchraydi.",
+     "options": [
+      "1, 2",
+      "1, 4",
+      "2, 4",
+      "1, 3"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) ribosoma bir membranali organoid; 4) xloroplast bakteriya hujayrasida ham uchraydi."
+    },
+    {
+     "id": "MS-BIO-3-3",
+     "number": 3,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Hujayraning kimyoviy tarkibi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) fosfolipidlar suvda to‘liq eriydigan uglevodlardir;\n2) temir gemoglobin tarkibiga kiradi;\n3) magniy xlorofill tarkibiga kiradi;\n4) sellyuloza hayvonlarning zaxira moddasi.",
+     "options": [
+      "3, 4",
+      "2, 4",
+      "2, 3",
+      "1, 4"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) fosfolipidlar suvda to‘liq eriydigan uglevodlardir; 4) sellyuloza hayvonlarning zaxira moddasi."
+    },
+    {
+     "id": "MS-BIO-3-4",
+     "number": 4,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "DNK uzunligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "110 ta aminokislotadan iborat oqsilni kodlaydigan gen (stop-kodon va intronlar hisobga olinmasin) uzunligini (nm) toping. Ikki qo‘shni nukleotid orasi $0{,}34$ nm.",
+     "options": [
+      "$1122$",
+      "$224{,}4$",
+      "$37{,}4$",
+      "$112{,}2$"
+     ],
+     "answer": 3,
+     "explanation": "Bir zanjirda $110\\cdot3=330$ nukleotid, uzunligi $330\\cdot0{,}34=112{,}2$ nm."
+    },
+    {
+     "id": "MS-BIO-3-5",
+     "number": 5,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Energiya almashinuvi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hujayrada 11 mol glukozaning 4 moli faqat glikoliz bosqichigacha, qolgani to‘liq parchalandi. Jami necha mol ATF sintezlangan?",
+     "options": [
+      "$274$",
+      "$260$",
+      "$418$",
+      "$166$"
+     ],
+     "answer": 0,
+     "explanation": "$4\\cdot2+7\\cdot38=274$ mol."
+    },
+    {
+     "id": "MS-BIO-3-6",
+     "number": 6,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Fotosintez bosqichlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Fotosintez haqidagi to‘g‘ri hukmlarni toping.\n1) Kalvin sikli mitoxondriyada kechadi;\n2) glukoza xloroplast stromasida sintezlanadi;\n3) qorong‘ilik bosqichi faqat kechasi boradi;\n4) kislorod suvning fotolizi natijasida ajraladi.",
+     "options": [
+      "1, 4",
+      "3, 4",
+      "2, 4",
+      "1, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 2, 4. Xato hukmlar — 1) Kalvin sikli mitoxondriyada kechadi; 3) qorong‘ilik bosqichi faqat kechasi boradi."
+    },
+    {
+     "id": "MS-BIO-3-7",
+     "number": 7,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Oqsil biosintezi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "DNK matritsa zanjirining bo‘lagi: TAA AGS AAA. Shu bo‘lak asosida sintezlangan i-RNK nukleotidlar ketma-ketligini toping.",
+     "options": [
+      "ATT TSG TTT",
+      "AUU USG UUU",
+      "AAA SGA AAU",
+      "UUU GSU UUA"
+     ],
+     "answer": 1,
+     "explanation": "i-RNK: AUU USG UUU (A–U, T–A, G–S, S–G)."
+    },
+    {
+     "id": "MS-BIO-3-8",
+     "number": 8,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Mitoz va meyoz",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Diploid to‘plami 16 ta xromosoma bo‘lgan organizmda (piyoz) mitoz anafazasidagi (butun hujayradagi) xromosomalar sonini toping.",
+     "options": [
+      "$32$",
+      "$64$",
+      "$8$",
+      "$16$"
+     ],
+     "answer": 0,
+     "explanation": "Bu bosqichda to‘plam 4n4c: 32 ta."
+    },
+    {
+     "id": "MS-BIO-3-9",
+     "number": 9,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Embrional rivojlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Murtak varaqlari va ulardan hosil bo‘ladigan a’zolarni moslashtiring.\n1) mezoderma;\n2) ektoderma;\n3) entoderma.\na) oshqozonosti bezi;\nb) yurak;\nc) nerv sistemasi.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 1,
+     "explanation": "mezoderma — yurak; ektoderma — nerv sistemasi; entoderma — oshqozonosti bezi."
+    },
+    {
+     "id": "MS-BIO-3-10",
+     "number": 10,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Qon guruhlari genetikasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ota-onaning qon guruhlari: I va III (geterozigotali). Farzandlarida qaysi qon guruhlari uchrashi mumkin?",
+     "options": [
+      "II, III",
+      "I",
+      "IV",
+      "I, III"
+     ],
+     "answer": 3,
+     "explanation": "Gametalarni birlashtirsak, farzandlar guruhlari: I, III."
+    },
+    {
+     "id": "MS-BIO-3-11",
+     "number": 11,
+     "section": "Hujayra, genetika, seleksiya va biotexnologiya",
+     "topic": "Jinsga birikkan irsiylanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Daltonizm X-xromosomaga birikkan retsessiv belgi. Sog‘lom, tashuvchi ona va daltonik ota oilasida qizlarining necha foizi daltonik bo‘lishi kutiladi?",
+     "options": [
+      "75%",
+      "25%",
+      "0%",
+      "50%"
+     ],
+     "answer": 3,
+     "explanation": "qizlar otadan Xᵈ, onadan Xᴰ yoki Xᵈ oladi. Javob: 50%."
+    },
+    {
+     "id": "MS-BIO-3-12",
+     "number": 12,
+     "section": "Organizmlar sistematikasi",
+     "topic": "Sistematika",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlar taksonlarini kichigidan kattasiga qarab joylashtiring.\n1) urug‘;\n2) turkum;\n3) sinf;\n4) oila.",
+     "options": [
+      "2, 1, 4, 3",
+      "1, 4, 2, 3",
+      "4, 2, 3, 1",
+      "2, 1, 3, 4"
+     ],
+     "answer": 1,
+     "explanation": "Hayvonlarda: tur → urug‘ → oila → turkum → sinf → tip."
+    },
+    {
+     "id": "MS-BIO-3-13",
+     "number": 13,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "O‘simlik to‘qimalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "O‘simlik to‘qimalarini misollari bilan moslashtiring.\n1) o‘tkazuvchi;\n2) qoplovchi;\n3) asosiy.\na) ksilema;\nb) bargning ustunsimon to‘qimasi;\nc) epiderma.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 0,
+     "explanation": "o‘tkazuvchi — ksilema; qoplovchi — epiderma; asosiy — bargning ustunsimon to‘qimasi."
+    },
+    {
+     "id": "MS-BIO-3-14",
+     "number": 14,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Mevalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Mevalar turini o‘simliklar bilan moslashtiring.\n1) dukkak;\n2) ko‘sak;\n3) qo‘zoq.\na) karam;\nb) g‘o‘za;\nc) no‘xat.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–b, 2–a, 3–c",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "dukkak — no‘xat; ko‘sak — g‘o‘za; qo‘zoq — karam."
+    },
+    {
+     "id": "MS-BIO-3-15",
+     "number": 15,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Gulli o‘simliklar oilalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Quyidagi belgilar qaysi oilaga xos: 5 ta gultojbarg, ko‘p changchi, mevasi olma, danak yoki yong‘oqcha?",
+     "options": [
+      "ituzumdoshlar",
+      "gulxayridoshlar",
+      "karamdoshlar",
+      "ra’nodoshlar"
+     ],
+     "answer": 3,
+     "explanation": "5 ta gultojbarg, ko‘p changchi, mevasi olma, danak yoki yong‘oqcha — ra’nodoshlar."
+    },
+    {
+     "id": "MS-BIO-3-16",
+     "number": 16,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Sporali va urug‘li o‘simliklar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) ikki urug‘pallalilarning ildiz tizimi popuk;\n2) qirqquloqlarda sporalar bargning ostki tomonida yetiladi;\n3) bir urug‘pallalilarda barg tomirlanishi parallel yoki yoysimon;\n4) archa mevasining ichida urug‘i bor.",
+     "options": [
+      "1, 3",
+      "2, 3",
+      "3, 4",
+      "1, 4"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) ikki urug‘pallalilarning ildiz tizimi popuk; 4) archa mevasining ichida urug‘i bor."
+    },
+    {
+     "id": "MS-BIO-3-17",
+     "number": 17,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Umurtqasiz hayvonlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlarni tiplari bilan moslashtiring.\n1) oq planariya;\n2) nereida;\n3) gidra.\na) bo‘shliqichlilar;\nb) yassi chuvalchanglar;\nc) halqali chuvalchanglar.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 0,
+     "explanation": "oq planariya — yassi chuvalchanglar; nereida — halqali chuvalchanglar; gidra — bo‘shliqichlilar."
+    },
+    {
+     "id": "MS-BIO-3-18",
+     "number": 18,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Umurtqali hayvonlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) qushlarda quymich bezi moyi patni suvdan himoya qiladi;\n2) qurbaqa terisi quruq, muguz tangachali;\n3) qurbaqa ham o‘pka, ham teri orqali nafas oladi;\n4) pingvin sutemizuvchilarga kiradi.",
+     "options": [
+      "1, 2",
+      "3, 4",
+      "1, 3",
+      "2, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) qurbaqa terisi quruq, muguz tangachali; 4) pingvin sutemizuvchilarga kiradi."
+    },
+    {
+     "id": "MS-BIO-3-19",
+     "number": 19,
+     "section": "O‘simliklar va hayvonlar",
+     "topic": "Hayvonlar nerv sistemasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Nerv sistemasi tiplarini hayvonlar bilan moslashtiring.\n1) to‘rsimon (diffuz);\n2) zanjirsimon;\n3) narvonsimon.\na) gidra;\nb) oq planariya;\nc) chigirtka.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 3,
+     "explanation": "to‘rsimon (diffuz) — gidra; zanjirsimon — chigirtka; narvonsimon — oq planariya."
+    },
+    {
+     "id": "MS-BIO-3-20",
+     "number": 20,
+     "section": "Odam va uning salomatligi",
+     "topic": "Gormonal buzilishlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ovqat tarkibida yod yetishmasligi natijasida qaysi holat yuzaga keladi?",
+     "options": [
+      "gigantizm",
+      "buqoq",
+      "qandli diabet",
+      "pakanalik"
+     ],
+     "answer": 1,
+     "explanation": "Ovqat tarkibida yod yetishmasligi — buqoq."
+    },
+    {
+     "id": "MS-BIO-3-21",
+     "number": 21,
+     "section": "Odam va uning salomatligi",
+     "topic": "Qon aylanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Kichik qon aylanish doirasida qonning harakat yo‘nalishini to‘g‘ri ketma-ketlikda joylashtiring.\n1) o‘ng qorincha;\n2) o‘pka kapillarlari;\n3) o‘pka arteriyasi;\n4) chap bo‘lmacha.",
+     "options": [
+      "4, 3, 2, 1",
+      "1, 3, 2, 4",
+      "3, 4, 2, 1",
+      "2, 1, 3, 4"
+     ],
+     "answer": 1,
+     "explanation": "O‘ng qorincha → o‘pka arteriyasi → o‘pka kapillarlari → o‘pka venalari → chap bo‘lmacha."
+    },
+    {
+     "id": "MS-BIO-3-22",
+     "number": 22,
+     "section": "Odam va uning salomatligi",
+     "topic": "Hazm sistemasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) yog‘lar aminokislotalargacha parchalanadi;\n2) pepsin kislotali muhitda oqsilni parchalaydi;\n3) pepsin og‘iz bo‘shlig‘ida yog‘ni parchalaydi;\n4) oziq moddalar asosan ingichka ichak vorsinkalarida so‘riladi.",
+     "options": [
+      "2, 4",
+      "1, 2",
+      "1, 4",
+      "1, 3"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 2, 4. Xato hukmlar — 1) yog‘lar aminokislotalargacha parchalanadi; 3) pepsin og‘iz bo‘shlig‘ida yog‘ni parchalaydi."
+    },
+    {
+     "id": "MS-BIO-3-23",
+     "number": 23,
+     "section": "Odam va uning salomatligi",
+     "topic": "Nerv sistemasi va sezgi a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Bosh miya bo‘limlari va vazifalarini moslashtiring.\n1) uzunchoq miya;\n2) o‘rta miya;\n3) miyacha.\na) muvozanat va harakat aniqligi;\nb) yorug‘lik va tovushga burilish refleksi;\nc) nafas olish va yutish markazlari.",
+     "options": [
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 0,
+     "explanation": "uzunchoq miya — nafas olish va yutish markazlari; o‘rta miya — yorug‘lik va tovushga burilish refleksi; miyacha — muvozanat va harakat aniqligi."
+    },
+    {
+     "id": "MS-BIO-3-24",
+     "number": 24,
+     "section": "Populyatsiya va tur",
+     "topic": "Hardi–Vaynberg qonuni",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Populyatsiyada retsessiv belgili (aa) organizmlar 81% ni tashkil etadi. Hardi–Vaynberg qonuniga ko‘ra geterozigotalar ulushini (%) toping.",
+     "options": [
+      "$18$",
+      "$90$",
+      "$19$",
+      "$1$"
+     ],
+     "answer": 0,
+     "explanation": "$q^2=0{,}81$, $q=0{,}9,\\ p=0{,}1$, $2pq=0{,}18$, ya’ni $18\\%$."
+    },
+    {
+     "id": "MS-BIO-3-25",
+     "number": 25,
+     "section": "Populyatsiya va tur",
+     "topic": "Tabiiy tanlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Yangi tug‘ilgan chaqaloqlarda o‘rtacha vazndagilarning ko‘proq yashab qolishi — bu evolutsiyaning qaysi hodisasiga misol?",
+     "options": [
+      "genlar dreyfi",
+      "jinsiy tanlanish",
+      "harakatlantiruvchi tanlanish",
+      "stabillashtiruvchi tanlanish"
+     ],
+     "answer": 3,
+     "explanation": "Yangi tug‘ilgan chaqaloqlarda o‘rtacha vazndagilarning ko‘proq yashab qolishi — stabillashtiruvchi tanlanish."
+    },
+    {
+     "id": "MS-BIO-3-26",
+     "number": 26,
+     "section": "Populyatsiya va tur",
+     "topic": "Tur mezonlari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Tur mezonlarini misollar bilan moslashtiring.\n1) genetik;\n2) geografik;\n3) fiziologik.\na) xromosomalar soni va tuzilishi;\nb) tarqalish hududi (areal);\nc) hayotiy jarayonlar va ko‘payish muddatlari.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–b, 2–a, 3–c",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 0,
+     "explanation": "genetik — xromosomalar soni va tuzilishi; geografik — tarqalish hududi (areal); fiziologik — hayotiy jarayonlar va ko‘payish muddatlari."
+    },
+    {
+     "id": "MS-BIO-3-27",
+     "number": 27,
+     "section": "Populyatsiya va tur",
+     "topic": "Evolutsiya dalillari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Gomologik a’zolar juftini toping.",
+     "options": [
+      "ot oyog‘i va ko‘rshapalak qanoti",
+      "krot oyog‘i va buzoqbosh oyog‘i",
+      "qisqichbaqa jabrasi va baliq jabrasi",
+      "kapalak qanoti va qush qanoti"
+     ],
+     "answer": 0,
+     "explanation": "Gomologik a’zolar kelib chiqishi bir xil (odam qo‘li va delfin suzgichi; ot oyog‘i va ko‘rshapalak qanoti; krot oyog‘i va mushuk oyog‘i), analogik a’zolar vazifasi o‘xshash, kelib chiqishi har xil."
+    },
+    {
+     "id": "MS-BIO-3-28",
+     "number": 28,
+     "section": "Populyatsiya va tur",
+     "topic": "Moslanishlar va tur hosil bo‘lishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) simpatrik tur hosil bo‘lishi uchun geografik to‘siq shart;\n2) chigirtkaning yashil rangi ogohlantiruvchi rangdir;\n3) poliploidiya natijasida bir hududda yangi tur paydo bo‘lishi mumkin;\n4) xonqizining yorqin rangi ogohlantiruvchi rangga misol.",
+     "options": [
+      "1, 3",
+      "3, 4",
+      "1, 4",
+      "2, 3"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 3, 4. Xato hukmlar — 1) simpatrik tur hosil bo‘lishi uchun geografik to‘siq shart; 2) chigirtkaning yashil rangi ogohlantiruvchi rangdir."
+    },
+    {
+     "id": "MS-BIO-3-29",
+     "number": 29,
+     "section": "Ekosistema va biosfera",
+     "topic": "Ekologik piramida",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "o‘t → chigirtka → baqa → burgut oziq zanjirida burgut og‘irligi 4 kg ga ortdi. Bunga necha kg o‘t sarflangan (10% qoidasi)?",
+     "options": [
+      "$4000$",
+      "$120$",
+      "$40000$",
+      "$400$"
+     ],
+     "answer": 0,
+     "explanation": "Har bir bo‘g‘inga 10% o‘tadi, bo‘g‘inlar orasida 3 ta o‘tish: $4\\cdot10^{3}=4000$ kg."
+    },
+    {
+     "id": "MS-BIO-3-30",
+     "number": 30,
+     "section": "Ekosistema va biosfera",
+     "topic": "Organizmlar munosabati",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Askarida va odam orasidagi munosabat turini toping.",
+     "options": [
+      "raqobat",
+      "mutualizm (simbioz)",
+      "yirtqichlik",
+      "parazitizm"
+     ],
+     "answer": 3,
+     "explanation": "Askarida va odam — parazitizm."
+    },
+    {
+     "id": "MS-BIO-3-31",
+     "number": 31,
+     "section": "Ekosistema va biosfera",
+     "topic": "Biosfera",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) azot aylanishida tugunak bakteriyalar atmosfera azotini o‘zlashtiradi;\n2) turlar xilma-xilligi kamaygan sari ekosistema barqarorlashadi;\n3) ko‘mir va neft yoqilishi atmosferada karbonat angidridni ko‘paytiradi;\n4) atmosfera azotini barcha o‘simliklar barg orqali o‘zlashtiradi.",
+     "options": [
+      "3, 4",
+      "1, 2",
+      "2, 3",
+      "1, 3"
+     ],
+     "answer": 3,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) turlar xilma-xilligi kamaygan sari ekosistema barqarorlashadi; 4) atmosfera azotini barcha o‘simliklar barg orqali o‘zlashtiradi."
+    },
+    {
+     "id": "MS-BIO-3-32",
+     "number": 32,
+     "section": "Ekosistema va biosfera",
+     "topic": "Filogenez",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hayvonlar yuragining evolutsion murakkablashish tartibini toping.\n1) kaltakesak;\n2) zog‘ora baliq;\n3) ko‘lbaqa;\n4) kaptar.",
+     "options": [
+      "3, 2, 4, 1",
+      "2, 1, 3, 4",
+      "2, 3, 1, 4",
+      "1, 4, 2, 3"
+     ],
+     "answer": 2,
+     "explanation": "2 kamerali (baliq) → 3 kamerali (amfibiya) → chala to‘siqli 3 kamerali (reptiliya) → 4 kamerali (qush)."
+    },
+    {
+     "id": "MS-BIO-3-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Ayirish a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Hayvonlar (33–35) va ularning ayirish a’zolari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Gidraning ayirish a’zosini toping.",
+     "options": [
+      "maxsus ayirish a’zosi yo‘q",
+      "metanefridiy",
+      "malpigi naychalari",
+      "chanoq buyragi",
+      "protonefridiy",
+      "yashil bezlar"
+     ],
+     "answer": 0,
+     "explanation": "Gidra — maxsus ayirish a’zosi yo‘q."
+    },
+    {
+     "id": "MS-BIO-3-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Ayirish a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Hayvonlar (33–35) va ularning ayirish a’zolari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Quyonning ayirish a’zosini toping.",
+     "options": [
+      "maxsus ayirish a’zosi yo‘q",
+      "metanefridiy",
+      "malpigi naychalari",
+      "chanoq buyragi",
+      "protonefridiy",
+      "yashil bezlar"
+     ],
+     "answer": 3,
+     "explanation": "Quyon — chanoq buyragi."
+    },
+    {
+     "id": "MS-BIO-3-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Ayirish a’zolari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Hayvonlar (33–35) va ularning ayirish a’zolari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Oq planariyaning ayirish a’zosini toping.",
+     "options": [
+      "maxsus ayirish a’zosi yo‘q",
+      "metanefridiy",
+      "malpigi naychalari",
+      "chanoq buyragi",
+      "protonefridiy",
+      "yashil bezlar"
+     ],
+     "answer": 4,
+     "explanation": "Oq planariya — protonefridiy."
+    },
+    {
+     "id": "MS-BIO-3-36",
+     "number": 36,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Nuklein kislotalar",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "DNK molekulasida 1600 ta nukleotid bor, ularning 10% i guanin. Timin nukleotidlari sonini toping.",
+     "answer": [
+      "640"
+     ],
+     "explanation": "$T=50\\%-10\\%=40\\%$, $1600\\cdot 0{,}4=640$."
+    },
+    {
+     "id": "MS-BIO-3-37",
+     "number": 37,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Energiya almashinuvi",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "180 g glukoza to‘liq (aerob) parchalanganda ATF tarkibida necha kJ energiya to‘planadi? 1 mol ATFda 40 kJ energiya bor deb oling.",
+     "answer": [
+      "1520"
+     ],
+     "explanation": "1 mol glukozadan $1\\cdot38=38$ mol ATF: $38\\cdot40=1520$ kJ."
+    },
+    {
+     "id": "MS-BIO-3-38",
+     "number": 38,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Genetika: birikkan irsiylanish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "AB va ab genlari birikkan holda irsiylanadi, ular orasidagi masofa 16 morganida. AB//ab genotipli organizm ab//ab bilan chatishtirilib, 500 ta avlod olindi. Avlodning nechtasi ikkala belgisi bo‘yicha dominant bo‘ladi?",
+     "answer": [
+      "210"
+     ],
+     "explanation": "Nokrossover gametalar 84%, shundan yarmi AB: $500\\cdot\\dfrac{84}{200}=210$."
+    },
+    {
+     "id": "MS-BIO-3-39",
+     "number": 39,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Uch belgili duragaylash",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "AaBBCc × AaBbCc chatishtirishdan olingan avlodda nechta xil genotip uchraydi? (Genlar mustaqil, dominantlik to‘liq.)",
+     "answer": [
+      "18"
+     ],
+     "explanation": "3·2·3 = 18."
+    },
+    {
+     "id": "MS-BIO-3-40",
+     "number": 40,
+     "section": "Qisqa javobli topshiriqlar",
+     "topic": "Ekologiya masalalari",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "Ko‘ldan 200 ta baliq tutilib, tamg‘alab qo‘yib yuborildi. Keyin 77 ta baliq tutilganda ularning 7 tasi tamg‘ali chiqdi. Ko‘ldagi baliqlar sonini toping.",
+     "answer": [
+      "2200"
+     ],
+     "explanation": "$N=\\dfrac{200\\cdot 77}{7}=2200$."
+    },
+    {
+     "id": "MS-BIO-3-41",
+     "number": 41,
+     "section": "Yozma ish",
+     "topic": "Molekular biologiya: yozma ish",
+     "weights": [
+      4,
+      5,
+      5,
+      5,
+      6,
+      5
+     ],
+     "type": "written",
+     "text": "Oqsil molekulasi bitta zanjirdan iborat bo‘lib, 260 ta aminokislotadan tashkil topgan. Uni kodlovchi gen qo‘sh zanjirida adenin nukleotidlari 30% ni tashkil etadi. Stop-kodon va intronlar hisobga olinmasin.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Oqsildagi peptid bog‘lar sonini toping.",
+       "answer": [
+        "259"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Genning ikkala zanjiridagi nukleotidlarning umumiy sonini toping.",
+       "answer": [
+        "1560"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Gendagi adenin nukleotidlari sonini toping.",
+       "answer": [
+        "468"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Gendagi guanin nukleotidlari sonini toping.",
+       "answer": [
+        "312"
+       ]
+      },
+      {
+       "label": "e",
+       "text": "Gendagi vodorod bog‘lar sonini toping.",
+       "answer": [
+        "1872"
+       ]
+      },
+      {
+       "label": "f",
+       "text": "Gen uzunligini (nm) toping (qo‘shni nukleotidlar orasi 0,34 nm).",
+       "answer": [
+        "265.2"
+       ]
+      }
+     ],
+     "explanation": "a) $260-1=259$. b) $260\\cdot3\\cdot2=1560$. c) $1560\\cdot 0{,}3=468$. d) $\\dfrac{1560-2\\cdot 468}2=312$. e) $2\\cdot 468+3\\cdot 312=1872$. f) $780\\cdot0{,}34=265{,}2$ nm."
+    },
+    {
+     "id": "MS-BIO-3-42",
+     "number": 42,
+     "section": "Yozma ish",
+     "topic": "Genetika: yozma ish",
+     "weights": [
+      4,
+      5,
+      6,
+      6,
+      7,
+      7
+     ],
+     "type": "written",
+     "text": "Pomidor o‘simligida qizil rang (A) sariq rang (a) ustidan, yumaloq shakl (B) noksimon shakl (b) ustidan to‘liq dominantlik qiladi. Genlar turli juft xromosomalarda. AABB va aabb genotipli o‘simliklar chatishtirildi, F₁ o‘zaro chatishtirilib F₂ da 368 ta o‘simlik olindi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "F₁ o‘simliklarining genotipini yozing.",
+       "answer": [
+        "AaBb"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "F₁ o‘simligi necha xil gameta hosil qiladi?",
+       "answer": [
+        "4"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "F₂ da nechta o‘simlik qizil va yumaloq bo‘ladi?",
+       "answer": [
+        "207"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "F₂ da nechta o‘simlik sariq va noksimon bo‘ladi?",
+       "answer": [
+        "23"
+       ]
+      },
+      {
+       "label": "e",
+       "text": "F₂ da nechta o‘simlik ikkala belgi bo‘yicha geterozigotali (AaBb) bo‘ladi?",
+       "answer": [
+        "92"
+       ]
+      },
+      {
+       "label": "f",
+       "text": "F₁ o‘simligi aabb bilan chatishtirilsa, avlodning necha foizi ikkala belgi bo‘yicha retsessiv bo‘ladi?",
+       "answer": [
+        "25",
+        "25%"
+       ]
+      }
+     ],
+     "explanation": "a) AABB × aabb → AaBb. b) AB, Ab, aB, ab. c) $368\\cdot\\frac9{16}=207$. d) $368\\cdot\\frac1{16}=23$. e) $368\\cdot\\frac4{16}=92$. f) AaBb × aabb → 1 : 1 : 1 : 1, ya’ni 25%.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-BIO-3-43",
+     "number": 43,
+     "section": "Yozma ish",
+     "topic": "Fotosintez va nafas olish: yozma ish",
+     "weights": [
+      3,
+      4,
+      3
+     ],
+     "type": "written",
+     "text": "O‘simlik barglarida yorug‘da 1980 g glukoza sintezlandi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Necha mol glukoza hosil bo‘lgan?",
+       "answer": [
+        "11"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Fotosintezda ajralgan kislorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "1478.4"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Shu glukoza aerob parchalansa, necha mol ATF hosil bo‘ladi?",
+       "answer": [
+        "418"
+       ]
+      }
+     ],
+     "explanation": "a) $1980:180=11$ mol. b) $11\\cdot6\\cdot22{,}4=1478{,}4$ l. c) $11\\cdot38=418$ mol."
+    }
+   ]
+  }
+ ]
+}

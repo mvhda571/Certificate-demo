@@ -66,3 +66,53 @@ export const poly = (pts, extra = '') => `<polygon points="${pts.map((p) => p.jo
 export const line = (a, b, extra = '') => `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#111" stroke-width="1.8" ${extra}/>`;
 export const label = (x, y, s) => `<text x="${x}" y="${y}" text-anchor="middle">${s}</text>`;
 export { svg };
+
+// ---- Fizika, kimyo, biologiya masalalari uchun ----
+export const dec = (x, k = 2) => Math.abs(x * 10 ** k - Math.round(x * 10 ** k)) < 1e-7;
+export const rnd = (x, k = 4) => Number(x.toFixed(k));
+export const D = (x) => M(String(rnd(x)).replace('.', '{,}').replace('-', '-'));
+export const T = (topic, make) => Object.assign(make, { topic });
+// Sonli yopiq savol: noto'g'ri variantlar musbat va to'g'ri javobdan farqli bo'lishi shart.
+export function nq(r, q, ok, bad, e, chk = [[1, 1]], opts = {}) {
+  need(Number.isFinite(ok) && dec(ok, 3));
+  const list = [...bad, ok * 2, ok / 2, ok * 1.5, ok * 3].filter((x) => Number.isFinite(x) && dec(x, 3) && (opts.neg || x > 0) && Math.abs(x - ok) > 1e-9);
+  return mc(r, q, D(ok), list.map(D), e, chk, { ...opts, f: (x) => x });
+}
+// Matnli yopiq savol
+export const tq = (r, q, ok, bad, e, chk = [[1, 1]], opts = {}) => mc(r, q, ok, r.shuffle(bad), e, chk, { ...opts, f: (x) => x });
+// a/b bandli sonli savol
+export const on = (q, a, b, e, chk, extra) => { need(dec(a[1], 3) && dec(b[1], 3)); return open(q, [a[0], rnd(a[1])], [b[0], rnd(b[1])], e, chk, extra); };
+export const group6 = (r, stem, items, extra, chk, more = {}) => {
+  const good = items.map((x) => x[1]); const pool = [...new Set(extra)].filter((x) => !good.includes(x)); need(new Set(good).size === 3 && pool.length >= 3);
+  const options = r.shuffle([...good, ...r.shuffle(pool).slice(0, 3)]);
+  return items.map(([text, v, e]) => ({ type: 'single', stem: `${stem} 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.`, text, options, answer: options.indexOf(v), explanation: e, chk, ...more }));
+};
+// Yozma ish: har band alohida ball; yakuniy javob avtomatik, yechim usuli namunaviy yechim bilan solishtiriladi.
+export const written = (q, parts, chk, extra = {}) => ({ type: 'written', text: q, parts: parts.map((p, i) => ({ label: 'abcdefg'[i], text: p[0], answer: (Array.isArray(p[1]) ? p[1] : [p[1]]).map((x) => (typeof x === 'number' ? String(rnd(x)) : x)) })), points: parts.map((p) => p[2]), explanation: parts.map((p, i) => `${'abcdefg'[i]}) ${p[3]}`).join(' '), chk, ...extra });
+// Bitta qisqa javobli yozma savol (kimyo, biologiya 36–40)
+export const on1 = (q, v, e, chk, extra = {}) => { if (typeof v === 'number') need(dec(v, 3)); return { type: 'open', text: q, answer: (Array.isArray(v) ? v : [v]).map((x) => (typeof x === 'number' ? String(rnd(x)) : x)), explanation: e, chk, ...extra }; };
+// Kimyoviy formula: H2SO4 → LaTeX. Ion: 'SO4^2-'
+const mol = (s) => `\\mathrm{${s.replace(/\^([0-9]*[+-])/g, '^{$1}').replace(/([A-Za-z)\]])(\d+)/g, '$1_{$2}').replace(/·/g, '\\cdot ')}}`;
+// Har modda alohida guruh: tenglama telefon ekranida «+» va strelkadan keyin yangi qatorga o'tadi.
+export const F = (s) => M(s.split(/( \+ | ?-> ?| ?<=> ?)/).map((x) => ({ '+': ' + ', '->': ' \\rightarrow ', '<=>': ' \\rightleftarrows ' })[x.trim()] || mol(x)).join(''));
+
+// ---- Fakt savollari: hukmlar, moslashtirish, xronologiya ----
+const nums = (l) => l.join(', ');
+// 4–5 ta hukmdan to'g'ri (yoki noto'g'ri) juftini topish
+export function stmt(r, q, yes, no, e, { ask = 'to‘g‘ri' } = {}) {
+  const good = ask === 'to‘g‘ri' ? yes : no; const bad = ask === 'to‘g‘ri' ? no : yes;
+  const items = r.shuffle([...r.shuffle(good).slice(0, 2).map((x) => [x, 1]), ...r.shuffle(bad).slice(0, 2).map((x) => [x, 0])]);
+  const idx = items.flatMap(([, g], i) => (g ? [i + 1] : [])); const all = []; for (let i = 1; i <= 4; i += 1) for (let j = i + 1; j <= 4; j += 1) all.push(nums([i, j]));
+  const fix = items.flatMap(([x, g], i) => ((ask === 'to‘g‘ri' ? !g : g) ? [`${i + 1}) ${x}`] : []));
+  return tq(r, `${q}\n${items.map(([x], i) => `${i + 1}) ${x}`).join(';\n')}.`, nums(idx), all.filter((x) => x !== nums(idx)), `${ask === 'to‘g‘ri' ? 'To‘g‘ri' : 'Noto‘g‘ri'} hukmlar: ${nums(idx)}. ${ask === 'to‘g‘ri' ? `Xato hukmlar — ${fix.join('; ')}.` : ''} ${e || ''}`.trim());
+}
+// Uchta juftlik: 1–a, 2–c, 3–b ko'rinishida
+export function match3(r, q, pairs, e = '') {
+  const p = r.shuffle(pairs).slice(0, 3); need(new Set(p.map((x) => x[1])).size === 3); const right = r.shuffle(p.map((x) => x[1])); const L = 'abc';
+  const code = (perm) => p.map((_, i) => `${i + 1}–${L[perm[i]]}`).join(', '); const ok = p.map((x) => right.indexOf(x[1])); const perms = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]].filter((x) => x.join() !== ok.join());
+  return tq(r, `${q}\n${p.map((x, i) => `${i + 1}) ${x[0]}`).join(';\n')}.\n${right.map((x, i) => `${L[i]}) ${x}`).join(';\n')}.`, code(ok), perms.map(code), `${p.map((x) => `${x[0]} — ${x[1]}`).join('; ')}. ${e}`.trim());
+}
+// Jadvaldan: "X nimaga mos" — bitta to'g'ri, boshqa qatorlardan chalg'ituvchi
+export function pickq(r, make, rows, e = (a) => `${a[0]} — ${a[1]}.`) { const a = r.pick(rows); return tq(r, make(a[0]), a[1], [...new Set(rows.map((x) => x[1]))].filter((x) => x !== a[1]), e(a)); }
+export const g6rows = (r, stem, ask, rows) => { const all = r.shuffle(rows); return group6(r, stem, all.slice(0, 3).map((a) => [ask(a[0]), a[1], a[2] || `${a[0]} — ${a[1]}.`]), all.slice(3).map((x) => x[1]), [[1, 1]]); };
+export const order = (r, q, seq, e) => { const items = r.shuffle(seq.map((x, i) => [x, i])); const ok = seq.map((x) => items.findIndex((y) => y[0] === x) + 1); const bad = []; for (let i = 0; i < 40; i += 1) bad.push(nums(r.shuffle(ok))); return tq(r, `${q}\n${items.map(([x], i) => `${i + 1}) ${x}`).join(';\n')}.`, nums(ok), [...new Set(bad)].filter((x) => x !== nums(ok)), e); };

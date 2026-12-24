@@ -1,0 +1,2999 @@
+{
+ "note": "Original savollar; tuzilma va manbalar: docs/milliy-sertifikat-reja.md",
+ "variants": [
+  {
+   "id": "1",
+   "questions": [
+    {
+     "id": "MS-TAR-1-1",
+     "number": 1,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: Aleksandr Makedonskiyga qarshi kurashga boshchilik qilgan sarkarda?",
+     "options": [
+      "Shiroq",
+      "Doro I",
+      "Spitamen",
+      "Diodot"
+     ],
+     "answer": 2,
+     "explanation": "Aleksandr Makedonskiyga qarshi kurashga boshchilik qilgan sarkarda — Spitamen."
+    },
+    {
+     "id": "MS-TAR-1-2",
+     "number": 2,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Kir II ning forslarni birlashtirishi;\n2) Doro I ning saklarga qarshi yurishi va Shiroq jasorati;\n3) Rimda respublika o‘rnatilishi;\n4) Kir II ning massagetlar bilan jangda halok bo‘lishi.",
+     "options": [
+      "1, 4, 2, 3",
+      "3, 1, 2, 4",
+      "2, 1, 3, 4",
+      "1, 3, 4, 2"
+     ],
+     "answer": 0,
+     "explanation": "Kir II ning forslarni birlashtirishi — mil. avv. 558-yil; Kir II ning massagetlar bilan jangda halok bo‘lishi — mil. avv. 530-yil; Doro I ning saklarga qarshi yurishi va Shiroq jasorati — mil. avv. 519-yil; Rimda respublika o‘rnatilishi — mil. avv. 509-yil."
+    },
+    {
+     "id": "MS-TAR-1-3",
+     "number": 3,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davlatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Marafon jangida forslar g‘alaba qozongan;\n2) Fermopil jangida spartaliklarga podsho Leonid boshchilik qilgan;\n3) Yunon-Baqtriya davlatini yuechji qabilalari bosib olgan;\n4) Rim imperiyasi 476-yilda ikki qismga bo‘lingan.",
+     "options": [
+      "3, 4",
+      "2, 3",
+      "1, 3",
+      "1, 2"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) Marafon jangida forslar g‘alaba qozongan; 4) Rim imperiyasi 476-yilda ikki qismga bo‘lingan."
+    },
+    {
+     "id": "MS-TAR-1-4",
+     "number": 4,
+     "section": "Siyosiy tarix",
+     "topic": "Arab xalifaligi davri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) arablarning Buxoroni egallashi;\n2) Rofe ibn Lays qo‘zg‘oloni;\n3) Talas jangi.\na) 709-yil;\nb) 806-yil;\nc) 751-yil.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 0,
+     "explanation": "arablarning Buxoroni egallashi — 709-yil; Rofe ibn Lays qo‘zg‘oloni — 806-yil; Talas jangi — 751-yil."
+    },
+    {
+     "id": "MS-TAR-1-5",
+     "number": 5,
+     "section": "Siyosiy tarix",
+     "topic": "O‘rta asrlar: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: Movarounnahrni arab xalifaligiga bo‘ysundirgan sarkarda?",
+     "options": [
+      "Mahmud G‘aznaviy",
+      "Ismoil Somoniy",
+      "Takash",
+      "Qutayba ibn Muslim"
+     ],
+     "answer": 3,
+     "explanation": "Movarounnahrni arab xalifaligiga bo‘ysundirgan sarkarda — Qutayba ibn Muslim."
+    },
+    {
+     "id": "MS-TAR-1-6",
+     "number": 6,
+     "section": "Siyosiy tarix",
+     "topic": "O‘rta asrlar O‘zbekiston tarixi: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Tohiriylar hukmronligining boshlanishi;\n2) arablarning Buxoroni egallashi;\n3) Xorazmshoh Takashning saljuqiylarni yengishi;\n4) Talas jangi.",
+     "options": [
+      "3, 1, 4, 2",
+      "2, 4, 1, 3",
+      "3, 4, 1, 2",
+      "3, 2, 1, 4"
+     ],
+     "answer": 1,
+     "explanation": "arablarning Buxoroni egallashi — 709-yil; Talas jangi — 751-yil; Tohiriylar hukmronligining boshlanishi — 821-yil; Xorazmshoh Takashning saljuqiylarni yengishi — 1194-yil."
+    },
+    {
+     "id": "MS-TAR-1-7",
+     "number": 7,
+     "section": "Siyosiy tarix",
+     "topic": "Sulolalar va davlatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Davlatlarni ularga oid ma’lumotlar bilan moslashtiring.\n1) Eftallar davlati;\n2) Somoniylar davlati;\n3) Tohiriylar davlati.\na) 120 yildan ortiq yashagan, 563–567-yillarda barbod bo‘lgan;\nb) poytaxti Buxoro bo‘lgan, 999-yilda barham topgan;\nc) 873-yilda safforiylar tomonidan tugatilgan.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "Eftallar davlati — 120 yildan ortiq yashagan, 563–567-yillarda barbod bo‘lgan; Somoniylar davlati — poytaxti Buxoro bo‘lgan, 999-yilda barham topgan; Tohiriylar davlati — 873-yilda safforiylar tomonidan tugatilgan."
+    },
+    {
+     "id": "MS-TAR-1-8",
+     "number": 8,
+     "section": "Siyosiy tarix",
+     "topic": "Amir Temur va Temuriylar: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Shohruxning Samarqandda hokimiyatni egallashi;\n2) Mirzo Ulug‘bekning qatl etilishi;\n3) Terek jangi;\n4) Mirzo Ulug‘bekning pul islohoti.",
+     "options": [
+      "4, 2, 3, 1",
+      "1, 2, 3, 4",
+      "3, 1, 4, 2",
+      "4, 1, 3, 2"
+     ],
+     "answer": 2,
+     "explanation": "Terek jangi — 1395-yil; Shohruxning Samarqandda hokimiyatni egallashi — 1409-yil; Mirzo Ulug‘bekning pul islohoti — 1428-yil; Mirzo Ulug‘bekning qatl etilishi — 1449-yil."
+    },
+    {
+     "id": "MS-TAR-1-9",
+     "number": 9,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tarixiy shaxslarni voqealar bilan moslashtiring.\n1) Xulagu;\n2) Salohiddin Ayubiy;\n3) Otton I.\na) 1258-yilda Bag‘dodni egallagan;\nb) 1187-yilda Quddusni qaytarib olgan;\nc) Muqaddas Rim imperiyasiga asos solgan.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "Xulagu — 1258-yilda Bag‘dodni egallagan; Salohiddin Ayubiy — 1187-yilda Quddusni qaytarib olgan; Otton I — Muqaddas Rim imperiyasiga asos solgan."
+    },
+    {
+     "id": "MS-TAR-1-10",
+     "number": 10,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Gastings jangi;\n2) Verden shartnomasi;\n3) Puatye jangi;\n4) Buyuk Karlning imperator deb e’lon qilinishi.",
+     "options": [
+      "1, 4, 3, 2",
+      "1, 2, 3, 4",
+      "3, 4, 2, 1",
+      "1, 3, 4, 2"
+     ],
+     "answer": 2,
+     "explanation": "Puatye jangi — 732-yil; Buyuk Karlning imperator deb e’lon qilinishi — 800-yil; Verden shartnomasi — 843-yil; Gastings jangi — 1066-yil."
+    },
+    {
+     "id": "MS-TAR-1-11",
+     "number": 11,
+     "section": "Siyosiy tarix",
+     "topic": "Xonliklar davri: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: 1805-yilda Qo‘qonda o‘zini xon deb e’lon qilgan hukmdor?",
+     "options": [
+      "Ubaydullaxon",
+      "Boqi Muhammad",
+      "Olimxon",
+      "Amir Nasrullo"
+     ],
+     "answer": 2,
+     "explanation": "1805-yilda Qo‘qonda o‘zini xon deb e’lon qilgan hukmdor — Olimxon."
+    },
+    {
+     "id": "MS-TAR-1-12",
+     "number": 12,
+     "section": "Siyosiy tarix",
+     "topic": "Xonliklar davri: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) amir Nasrulloning Qo‘qonni bosib olishi;\n2) Boburning Samarqandni birinchi bor egallashi;\n3) Marv jangida Shayboniyxonning halok bo‘lishi;\n4) Abulxayrxonning «O‘zbek ulusi»ga asos solishi.",
+     "options": [
+      "3, 2, 4, 1",
+      "3, 4, 2, 1",
+      "4, 1, 3, 2",
+      "4, 2, 3, 1"
+     ],
+     "answer": 3,
+     "explanation": "Abulxayrxonning «O‘zbek ulusi»ga asos solishi — 1428-yil; Boburning Samarqandni birinchi bor egallashi — 1497-yil; Marv jangida Shayboniyxonning halok bo‘lishi — 1510-yil; amir Nasrulloning Qo‘qonni bosib olishi — 1842-yil."
+    },
+    {
+     "id": "MS-TAR-1-13",
+     "number": 13,
+     "section": "Siyosiy tarix",
+     "topic": "Buxoro, Xiva va Qo‘qon",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Mang‘itlar sulolasi 1756-yilda hokimiyatga kelgan;\n2) Amir Shohmurod Qo‘qon xonligini tugatgan;\n3) Nodirshoh 1740-yilda Buxorodan yengilib qaytgan;\n4) Shayboniyxon Marv yaqinidagi jangda halok bo‘lgan.",
+     "options": [
+      "1, 4",
+      "1, 3",
+      "1, 2",
+      "3, 4"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 1, 4. Xato hukmlar — 2) Amir Shohmurod Qo‘qon xonligini tugatgan; 3) Nodirshoh 1740-yilda Buxorodan yengilib qaytgan."
+    },
+    {
+     "id": "MS-TAR-1-14",
+     "number": 14,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Angliya burjua inqilobining boshlanishi;\n2) Rossiyaning imperiya deb e’lon qilinishi;\n3) Bastiliyaning olinishi;\n4) Vestfaliya sulhi.",
+     "options": [
+      "2, 4, 1, 3",
+      "4, 2, 3, 1",
+      "2, 4, 3, 1",
+      "1, 4, 2, 3"
+     ],
+     "answer": 3,
+     "explanation": "Angliya burjua inqilobining boshlanishi — 1640-yil; Vestfaliya sulhi — 1648-yil; Rossiyaning imperiya deb e’lon qilinishi — 1721-yil; Bastiliyaning olinishi — 1789-yil."
+    },
+    {
+     "id": "MS-TAR-1-15",
+     "number": 15,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Bastiliya 1799-yilda olingan;\n2) Manjurlar 1644-yilda Pekinni egallagan;\n3) Karl I 1649-yilda qatl etilgan;\n4) Rossiyani 1721-yilda Ivan IV imperiya deb e’lon qilgan.",
+     "options": [
+      "3, 4",
+      "2, 4",
+      "1, 2",
+      "2, 3"
+     ],
+     "answer": 3,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) Bastiliya 1799-yilda olingan; 4) Rossiyani 1721-yilda Ivan IV imperiya deb e’lon qilgan."
+    },
+    {
+     "id": "MS-TAR-1-16",
+     "number": 16,
+     "section": "Siyosiy tarix",
+     "topic": "Rossiya imperiyasi bosqini: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Toshkentdagi «Vabo isyoni»;\n2) Andijonda Dukchi eshon qo‘zg‘oloni;\n3) Erjar jangi;\n4) Andijonda Darvishxon qo‘zg‘oloni.",
+     "options": [
+      "1, 3, 2, 4",
+      "3, 4, 1, 2",
+      "2, 4, 3, 1",
+      "3, 2, 4, 1"
+     ],
+     "answer": 1,
+     "explanation": "Erjar jangi — 1866-yil; Andijonda Darvishxon qo‘zg‘oloni — 1885-yil; Toshkentdagi «Vabo isyoni» — 1892-yil; Andijonda Dukchi eshon qo‘zg‘oloni — 1898-yil."
+    },
+    {
+     "id": "MS-TAR-1-17",
+     "number": 17,
+     "section": "Siyosiy tarix",
+     "topic": "Turkiston Rossiya imperiyasi davrida",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Shaxslarni voqealar bilan moslashtiring.\n1) Po‘latxon (Mulla Is’hoq);\n2) Skobelev;\n3) Alimqul.\na) Toshkent mudofaasida halok bo‘lgan Qo‘qon lashkarboshisi;\nb) 1875-yilda Qo‘qon xonligidagi qo‘zg‘olon rahbari;\nc) Farg‘ona viloyatining birinchi harbiy gubernatori.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–a, 2–b, 3–c",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 0,
+     "explanation": "Po‘latxon (Mulla Is’hoq) — 1875-yilda Qo‘qon xonligidagi qo‘zg‘olon rahbari; Skobelev — Farg‘ona viloyatining birinchi harbiy gubernatori; Alimqul — Toshkent mudofaasida halok bo‘lgan Qo‘qon lashkarboshisi."
+    },
+    {
+     "id": "MS-TAR-1-18",
+     "number": 18,
+     "section": "Siyosiy tarix",
+     "topic": "1917–1924-yillar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Xiva xoni Asfandiyorxon 1920-yilda taxtdan voz kechgan;\n2) Turkiston Muxtoriyati Qo‘qonda e’lon qilingan;\n3) Buxoro amirligi 1920-yil 2-sentabrda ag‘darilgan;\n4) Turkiston ASSR 1924-yilda tashkil topgan.",
+     "options": [
+      "2, 4",
+      "2, 3",
+      "1, 2",
+      "1, 4"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) Xiva xoni Asfandiyorxon 1920-yilda taxtdan voz kechgan; 4) Turkiston ASSR 1924-yilda tashkil topgan."
+    },
+    {
+     "id": "MS-TAR-1-19",
+     "number": 19,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: eng yangi davr xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Germaniya imperiyasining e’lon qilinishi;\n2) Berlin devorining qulashi;\n3) Antantaning uzil-kesil shakllanishi;\n4) Buyuk depressiyaning boshlanishi.",
+     "options": [
+      "1, 4, 3, 2",
+      "2, 3, 1, 4",
+      "1, 3, 4, 2",
+      "1, 2, 4, 3"
+     ],
+     "answer": 2,
+     "explanation": "Germaniya imperiyasining e’lon qilinishi — 1871-yil; Antantaning uzil-kesil shakllanishi — 1907-yil; Buyuk depressiyaning boshlanishi — 1929-yil; Berlin devorining qulashi — 1989-yil."
+    },
+    {
+     "id": "MS-TAR-1-20",
+     "number": 20,
+     "section": "Siyosiy tarix",
+     "topic": "Mustaqil O‘zbekiston sanalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) Mustaqillikning e’lon qilinishi;\n2) ikki palatali parlament bo‘yicha referendum;\n3) Angren–Pop temiryo‘lining ishga tushishi.\na) 2016-yil;\nb) 2002-yil;\nc) 1991-yil.",
+     "options": [
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 0,
+     "explanation": "Mustaqillikning e’lon qilinishi — 1991-yil; ikki palatali parlament bo‘yicha referendum — 2002-yil; Angren–Pop temiryo‘lining ishga tushishi — 2016-yil."
+    },
+    {
+     "id": "MS-TAR-1-21",
+     "number": 21,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Ilk o‘rta asrlar jamiyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Atamalarni izohlari bilan moslashtiring.\n1) kadivar;\n2) dehqon;\n3) kashovarz.\na) oddiy ziroatchi;\nb) ilk o‘rta asrlarda qishloq hokimi, yirik yer egasi;\nc) yer egasiga qaram aholi.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–a, 3–c",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 3,
+     "explanation": "kadivar — yer egasiga qaram aholi; dehqon — ilk o‘rta asrlarda qishloq hokimi, yirik yer egasi; kashovarz — oddiy ziroatchi."
+    },
+    {
+     "id": "MS-TAR-1-22",
+     "number": 22,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Soliq va majburiyatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Soliq va majburiyatlarni izohlari bilan moslashtiring.\n1) jizya;\n2) hashar;\n3) xiroj.\na) ariq qazish va qurilishdagi majburiy mehnat;\nb) g‘ayridinlardan olinadigan jon solig‘i;\nc) yer hosilidan olinadigan soliq.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b"
+     ],
+     "answer": 0,
+     "explanation": "jizya — g‘ayridinlardan olinadigan jon solig‘i; hashar — ariq qazish va qurilishdagi majburiy mehnat; xiroj — yer hosilidan olinadigan soliq."
+    },
+    {
+     "id": "MS-TAR-1-23",
+     "number": 23,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Xonliklar iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) 1708-yilgi pul islohotida bitta eski tangadan to‘rtta yangi tanga zarb qilingan;\n2) Buxorodan Rossiyaga paxta, ipak va qorako‘l teri olib borilgan;\n3) Qo‘qon xonligi XIX asrda ham o‘z tangasini zarb qilmagan;\n4) Begor — savdogarlardan olinadigan boj.",
+     "options": [
+      "1, 3",
+      "2, 3",
+      "2, 4",
+      "1, 2"
+     ],
+     "answer": 3,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) Qo‘qon xonligi XIX asrda ham o‘z tangasini zarb qilmagan; 4) Begor — savdogarlardan olinadigan boj."
+    },
+    {
+     "id": "MS-TAR-1-24",
+     "number": 24,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Turkiston iqtisodiyoti (XIX asr oxiri – XX asr boshi)",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan moslashtiring.\n1) Orenburg–Toshkent temiryo‘lining ishga tushishi;\n2) Samarqandga birinchi poyezd kelishi;\n3) Amerika paxta navining ekila boshlanishi.\na) 1905-yil;\nb) 1888-yil;\nc) 1884-yil.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "Orenburg–Toshkent temiryo‘lining ishga tushishi — 1905-yil; Samarqandga birinchi poyezd kelishi — 1888-yil; Amerika paxta navining ekila boshlanishi — 1884-yil."
+    },
+    {
+     "id": "MS-TAR-1-25",
+     "number": 25,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Sovet davri iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) NEP 1941-yilgacha davom etgan;\n2) Muruntov — neft koni;\n3) Bekobod metallurgiya zavodi Ikkinchi jahon urushi yillarida ishga tushgan;\n4) Gazli gaz koni 1950-yillarda topilgan.",
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "3, 4"
+     ],
+     "answer": 3,
+     "explanation": "To‘g‘ri hukmlar: 3, 4. Xato hukmlar — 1) NEP 1941-yilgacha davom etgan; 2) Muruntov — neft koni."
+    },
+    {
+     "id": "MS-TAR-1-26",
+     "number": 26,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Mustaqillik yillari iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan moslashtiring.\n1) Sho‘rtan gaz-kimyo majmuasining ishga tushishi;\n2) so‘mning milliy valyuta sifatida muomalaga kiritilishi;\n3) Buxoro neftni qayta ishlash zavodining ishga tushishi.\na) 2001-yil;\nb) 1997-yil;\nc) 1994-yil 1-iyul.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–a, 3–c",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "Sho‘rtan gaz-kimyo majmuasining ishga tushishi — 2001-yil; so‘mning milliy valyuta sifatida muomalaga kiritilishi — 1994-yil 1-iyul; Buxoro neftni qayta ishlash zavodining ishga tushishi — 1997-yil."
+    },
+    {
+     "id": "MS-TAR-1-27",
+     "number": 27,
+     "section": "Madaniyat tarixi",
+     "topic": "IX–XII asrlar madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Hibat ul-haqoyiq»;\n2) «Al-jome’ as-sahih»;\n3) «Devonu lug‘otit turk».\na) Mahmud Koshg‘ariy;\nb) Imom al-Buxoriy;\nc) Ahmad Yugnakiy.",
+     "options": [
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 0,
+     "explanation": "«Hibat ul-haqoyiq» — Ahmad Yugnakiy; «Al-jome’ as-sahih» — Imom al-Buxoriy; «Devonu lug‘otit turk» — Mahmud Koshg‘ariy."
+    },
+    {
+     "id": "MS-TAR-1-28",
+     "number": 28,
+     "section": "Madaniyat tarixi",
+     "topic": "IX–XII asrlar ilm-fani",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) «Tib qonunlari» asarini Beruniy yozgan;\n2) «Ma’mun akademiyasi» 1004-yilda Xorazmda tashkil etilgan;\n3) Zamaxshariy «Arab va g‘ayri arablar ustozi» unvonini olgan;\n4) «Bayt ul-hikma» Samarqandda tashkil etilgan.",
+     "options": [
+      "1, 4",
+      "2, 4",
+      "1, 3",
+      "2, 3"
+     ],
+     "answer": 3,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) «Tib qonunlari» asarini Beruniy yozgan; 4) «Bayt ul-hikma» Samarqandda tashkil etilgan."
+    },
+    {
+     "id": "MS-TAR-1-29",
+     "number": 29,
+     "section": "Madaniyat tarixi",
+     "topic": "Temuriylar davri madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ulug‘bek madrasalarini qurilgan yili bilan moslashtiring.\n1) Buxorodagi madrasa;\n2) G‘ijduvondagi madrasa;\n3) Samarqanddagi madrasa.\na) 1420-yil;\nb) 1417-yil;\nc) 1433-yil.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–b, 3–c",
+      "1–c, 2–a, 3–b"
+     ],
+     "answer": 1,
+     "explanation": "Buxorodagi madrasa — 1417-yil; G‘ijduvondagi madrasa — 1433-yil; Samarqanddagi madrasa — 1420-yil."
+    },
+    {
+     "id": "MS-TAR-1-30",
+     "number": 30,
+     "section": "Madaniyat tarixi",
+     "topic": "Xonliklar davri madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Tarixi Rashidiy»;\n2) «Firdavs ul-iqbol»;\n3) «Humoyunnoma».\na) Gulbadanbegim;\nb) Muhammad Haydar;\nc) Shermuhammad Munis.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–c, 2–b, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 1,
+     "explanation": "«Tarixi Rashidiy» — Muhammad Haydar; «Firdavs ul-iqbol» — Shermuhammad Munis; «Humoyunnoma» — Gulbadanbegim."
+    },
+    {
+     "id": "MS-TAR-1-31",
+     "number": 31,
+     "section": "Madaniyat tarixi",
+     "topic": "Jadidchilik",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jadidlarni faoliyati bilan moslashtiring.\n1) Abdulla Avloniy;\n2) Mahmudxo‘ja Behbudiy;\n3) Ismoil G‘aspirali.\na) «Turkiy Guliston yoxud axloq» darsligi;\nb) birinchi yangi usul maktabi (1884, Boqchasaroy);\nc) «Padarkush» dramasi.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "Abdulla Avloniy — «Turkiy Guliston yoxud axloq» darsligi; Mahmudxo‘ja Behbudiy — «Padarkush» dramasi; Ismoil G‘aspirali — birinchi yangi usul maktabi (1884, Boqchasaroy)."
+    },
+    {
+     "id": "MS-TAR-1-32",
+     "number": 32,
+     "section": "Madaniyat tarixi",
+     "topic": "Fan va texnika",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Kashfiyotlarni olimlar bilan moslashtiring.\n1) X-nurlar;\n2) penitsillin;\n3) geliotsentrik tizim.\na) Nikolay Kopernik;\nb) Aleksandr Fleming;\nc) Vilgelm Rentgen.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 2,
+     "explanation": "X-nurlar — Vilgelm Rentgen; penitsillin — Aleksandr Fleming; geliotsentrik tizim — Nikolay Kopernik."
+    },
+    {
+     "id": "MS-TAR-1-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: jang va g‘olib",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Janglar (33–35) va g‘oliblar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Marv jangi (1510) g‘olibini toping.",
+     "options": [
+      "Vilgelm",
+      "Gannibal",
+      "Ssipion",
+      "Amir Temur",
+      "Zahiriddin Muhammad Bobur",
+      "Ismoil Safaviy"
+     ],
+     "answer": 5,
+     "explanation": "Marv jangi (1510) — Ismoil Safaviy."
+    },
+    {
+     "id": "MS-TAR-1-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: jang va g‘olib",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Janglar (33–35) va g‘oliblar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Zama jangi (mil. avv. 202) g‘olibini toping.",
+     "options": [
+      "Vilgelm",
+      "Gannibal",
+      "Ssipion",
+      "Amir Temur",
+      "Zahiriddin Muhammad Bobur",
+      "Ismoil Safaviy"
+     ],
+     "answer": 2,
+     "explanation": "Zama jangi (mil. avv. 202) — Ssipion."
+    },
+    {
+     "id": "MS-TAR-1-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: jang va g‘olib",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Janglar (33–35) va g‘oliblar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Gastings jangi (1066) g‘olibini toping.",
+     "options": [
+      "Vilgelm",
+      "Gannibal",
+      "Ssipion",
+      "Amir Temur",
+      "Zahiriddin Muhammad Bobur",
+      "Ismoil Safaviy"
+     ],
+     "answer": 0,
+     "explanation": "Gastings jangi (1066) — Vilgelm."
+    },
+    {
+     "id": "MS-TAR-1-36",
+     "number": 36,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Mil. avv. 329-yilda Aleksandr Makedonskiy O‘rta Osiyoga bostirib kirdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "O‘sha yili u egallagan Sug‘diyonaning markaziy shahrini yozing.",
+       "answer": [
+        "Maroqanda",
+        "Samarqand"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Unga qarshi kurashga boshchilik qilgan sarkarda ismini yozing.",
+       "answer": [
+        "Spitamen"
+       ]
+      }
+     ],
+     "explanation": "Maroqanda — hozirgi Samarqand; qarshilikka Spitamen boshchilik qilgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-37",
+     "number": 37,
+     "section": "Siyosiy tarix",
+     "topic": "Somoniylar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "IX–X asrlarda Movarounnahrda Somoniylar hukmronlik qildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Davlat poytaxtini yozing.",
+       "answer": [
+        "Buxoro"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "888-yilda Movarounnahrni birlashtirgan hukmdorni yozing.",
+       "answer": [
+        "Ismoil Somoniy",
+        "Ismoil"
+       ]
+      }
+     ],
+     "explanation": "Ismoil Somoniy 888-yilda Movarounnahrni birlashtirgan, poytaxt — Buxoro.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-38",
+     "number": 38,
+     "section": "Siyosiy tarix",
+     "topic": "Xorazmshohlar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1218-yilda O‘trorda Chingizxon yuborgan savdo karvoni qirib tashlandi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Shu paytda Xorazm taxtida o‘tirgan hukmdorni yozing.",
+       "answer": [
+        "Alovuddin Muhammad",
+        "Muhammad Xorazmshoh",
+        "Sulton Muhammad"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Undan keyin Xorazm taxtiga o‘tirgan o‘g‘lini yozing.",
+       "answer": [
+        "Jaloliddin Manguberdi",
+        "Jaloliddin"
+       ]
+      }
+     ],
+     "explanation": "Alovuddin Muhammad (1200–1220) dan keyin taxtga Jaloliddin o‘tirgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-39",
+     "number": 39,
+     "section": "Siyosiy tarix",
+     "topic": "Buxoro xonligi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1533-yilda shayboniylar davlatining poytaxti ko‘chirildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Yangi poytaxtni yozing.",
+       "answer": [
+        "Buxoro"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Poytaxtni ko‘chirgan hukmdorni yozing.",
+       "answer": [
+        "Ubaydullaxon",
+        "Ubaydulla"
+       ]
+      }
+     ],
+     "explanation": "Ubaydullaxon poytaxtni Samarqanddan Buxoroga ko‘chirgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-40",
+     "number": 40,
+     "section": "Siyosiy tarix",
+     "topic": "Bosqin davri",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1876-yil 19-fevralda O‘rta Osiyodagi xonliklardan biri tugatildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Xonlik nomini yozing.",
+       "answer": [
+        "Qo‘qon xonligi",
+        "Qo‘qon"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uning hududida tuzilgan viloyat nomini yozing.",
+       "answer": [
+        "Farg‘ona viloyati",
+        "Farg‘ona"
+       ]
+      }
+     ],
+     "explanation": "Qo‘qon xonligi o‘rnida Farg‘ona viloyati tashkil etilgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-41",
+     "number": 41,
+     "section": "Siyosiy tarix",
+     "topic": "XX asr boshi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1917-yil 27-noyabrda Qo‘qonda o‘lka musulmonlari milliy davlat tuzilganini e’lon qildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Bu davlat nomini yozing.",
+       "answer": [
+        "Turkiston Muxtoriyati",
+        "Turkiston muxtoriyati"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "U nechanchi yilda tugatilgan?",
+       "answer": [
+        "1918"
+       ]
+      }
+     ],
+     "explanation": "Turkiston Muxtoriyati 1918-yil fevralda qurol kuchi bilan tugatilgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-42",
+     "number": 42,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1453-yilda Vizantiya poytaxti bosib olindi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Shaharning shu paytdagi nomini yozing.",
+       "answer": [
+        "Konstantinopol"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uni qaysi davlat qo‘shini egallagan?",
+       "answer": [
+        "Usmonlilar",
+        "Usmonli davlati",
+        "Usmonli turklar",
+        "Usmoniylar",
+        "Usmonli"
+       ]
+      }
+     ],
+     "explanation": "Konstantinopolni usmonli turklar egallab, Istanbul deb atagan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-43",
+     "number": 43,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1799-yil noyabrda Fransiyada davlat to‘ntarishi bo‘ldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "To‘ntarishga boshchilik qilgan generalni yozing.",
+       "answer": [
+        "Napoleon",
+        "Napoleon Bonapart"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shu bilan yakunlangan inqilob nechanchi yilda boshlangan edi?",
+       "answer": [
+        "1789"
+       ]
+      }
+     ],
+     "explanation": "Buyuk fransuz inqilobi 1789–1799-yillarda bo‘lgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-44",
+     "number": 44,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: eng yangi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1882-yilda uch davlat harbiy ittifoq tuzdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Bu ittifoq nomini yozing.",
+       "answer": [
+        "Uchlar ittifoqi"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Unga qarshi Fransiya, Rossiya va Angliya tuzgan blok nomini yozing.",
+       "answer": [
+        "Antanta"
+       ]
+      }
+     ],
+     "explanation": "Uchlar ittifoqi — Germaniya, Avstriya-Vengriya, Italiya; qarshi blok — Antanta (1907).",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-1-45",
+     "number": 45,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Ijtimoiy-iqtisodiy tarix",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "XX asr boshida Turkiston Rossiya markazi bilan bevosita temiryo‘l orqali bog‘landi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Bu temiryo‘l Toshkentni qaysi shahar bilan bog‘lagan?",
+       "answer": [
+        "Orenburg"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Temiryo‘l nechanchi yilda ishga tushgan?",
+       "answer": [
+        "1905"
+       ]
+      }
+     ],
+     "explanation": "Orenburg–Toshkent temiryo‘li — 1905-yil.",
+     "hint": "text"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "questions": [
+    {
+     "id": "MS-TAR-2-1",
+     "number": 1,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: Marg‘iyonada forslarga qarshi qo‘zg‘olon rahbari?",
+     "options": [
+      "Frada",
+      "Shiroq",
+      "Doro I",
+      "To‘maris"
+     ],
+     "answer": 0,
+     "explanation": "Marg‘iyonada forslarga qarshi qo‘zg‘olon rahbari — Frada."
+    },
+    {
+     "id": "MS-TAR-2-2",
+     "number": 2,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Sin Shixuandining Xitoyni birlashtirishi;\n2) Kir II ning forslarni birlashtirishi;\n3) Marafon jangi;\n4) Doro I ning saklarga qarshi yurishi va Shiroq jasorati.",
+     "options": [
+      "4, 1, 2, 3",
+      "1, 3, 4, 2",
+      "3, 4, 1, 2",
+      "2, 4, 3, 1"
+     ],
+     "answer": 3,
+     "explanation": "Kir II ning forslarni birlashtirishi — mil. avv. 558-yil; Doro I ning saklarga qarshi yurishi va Shiroq jasorati — mil. avv. 519-yil; Marafon jangi — mil. avv. 490-yil; Sin Shixuandining Xitoyni birlashtirishi — mil. avv. 221-yil."
+    },
+    {
+     "id": "MS-TAR-2-3",
+     "number": 3,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr sanalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) Kir II ning forslarni birlashtirishi;\n2) Karfagenning vayron qilinishi;\n3) Marafon jangi.\na) mil. avv. 490-yil;\nb) mil. avv. 558-yil;\nc) mil. avv. 146-yil.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–a, 3–c",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 0,
+     "explanation": "Kir II ning forslarni birlashtirishi — mil. avv. 558-yil; Karfagenning vayron qilinishi — mil. avv. 146-yil; Marafon jangi — mil. avv. 490-yil."
+    },
+    {
+     "id": "MS-TAR-2-4",
+     "number": 4,
+     "section": "Siyosiy tarix",
+     "topic": "Ilk o‘rta asrlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Abruy qo‘zg‘oloni Samarqandda bo‘lib o‘tgan;\n2) Eftallar bilan urushda sosoniylar shohi Pero‘z halok bo‘lgan;\n3) Afrig‘iylar 305-yilda poytaxtni Kat shahriga ko‘chirgan;\n4) Turk xoqonligiga 552-yilda Istami asos solgan.",
+     "options": [
+      "1, 2",
+      "2, 4",
+      "2, 3",
+      "1, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 2, 3. Xato hukmlar — 1) Abruy qo‘zg‘oloni Samarqandda bo‘lib o‘tgan; 4) Turk xoqonligiga 552-yilda Istami asos solgan."
+    },
+    {
+     "id": "MS-TAR-2-5",
+     "number": 5,
+     "section": "Siyosiy tarix",
+     "topic": "O‘rta asrlar: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: «Oq kiyimlilar» qo‘zg‘oloniga boshchilik qilgan shaxs?",
+     "options": [
+      "Muqanna",
+      "Qutayba ibn Muslim",
+      "Otsiz",
+      "Ismoil Somoniy"
+     ],
+     "answer": 0,
+     "explanation": "«Oq kiyimlilar» qo‘zg‘oloniga boshchilik qilgan shaxs — Muqanna."
+    },
+    {
+     "id": "MS-TAR-2-6",
+     "number": 6,
+     "section": "Siyosiy tarix",
+     "topic": "O‘rta asrlar O‘zbekiston tarixi: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Rofe ibn Lays qo‘zg‘oloni;\n2) G‘aznaviylar davlatining tugatilishi;\n3) Talas jangi;\n4) O‘tror fojiasi.",
+     "options": [
+      "3, 1, 2, 4",
+      "3, 2, 4, 1",
+      "1, 3, 2, 4",
+      "2, 4, 1, 3"
+     ],
+     "answer": 0,
+     "explanation": "Talas jangi — 751-yil; Rofe ibn Lays qo‘zg‘oloni — 806-yil; G‘aznaviylar davlatining tugatilishi — 1186-yil; O‘tror fojiasi — 1218-yil."
+    },
+    {
+     "id": "MS-TAR-2-7",
+     "number": 7,
+     "section": "Siyosiy tarix",
+     "topic": "Sulolalar va davlatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Davlatlarni ularga oid ma’lumotlar bilan moslashtiring.\n1) Eftallar davlati;\n2) Tohiriylar davlati;\n3) Qoraxoniylar davlati.\na) 873-yilda safforiylar tomonidan tugatilgan;\nb) 120 yildan ortiq yashagan, 563–567-yillarda barbod bo‘lgan;\nc) qarluq, yag‘mo va chigil qabilalari birlashmasidan tuzilgan.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c",
+      "1–c, 2–a, 3–b"
+     ],
+     "answer": 2,
+     "explanation": "Eftallar davlati — 120 yildan ortiq yashagan, 563–567-yillarda barbod bo‘lgan; Tohiriylar davlati — 873-yilda safforiylar tomonidan tugatilgan; Qoraxoniylar davlati — qarluq, yag‘mo va chigil qabilalari birlashmasidan tuzilgan."
+    },
+    {
+     "id": "MS-TAR-2-8",
+     "number": 8,
+     "section": "Siyosiy tarix",
+     "topic": "Amir Temur va Temuriylar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Amir Temur O‘trorda vafot etgan;\n2) Husayn Boyqaro Movarounnahr hukmdori bo‘lgan;\n3) Terek jangida Amir Temur To‘xtamishni yenggan;\n4) Amir Temur Xitoyni bosib olgan.",
+     "options": [
+      "2, 3",
+      "3, 4",
+      "1, 3",
+      "1, 2"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) Husayn Boyqaro Movarounnahr hukmdori bo‘lgan; 4) Amir Temur Xitoyni bosib olgan."
+    },
+    {
+     "id": "MS-TAR-2-9",
+     "number": 9,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tarixiy shaxslarni voqealar bilan moslashtiring.\n1) Knyaz Vladimir;\n2) Xulagu;\n3) Otton I.\na) Muqaddas Rim imperiyasiga asos solgan;\nb) 988-yilda xristianlikni davlat dini qilgan;\nc) 1258-yilda Bag‘dodni egallagan.",
+     "options": [
+      "1–b, 2–c, 3–a",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 0,
+     "explanation": "Knyaz Vladimir — 988-yilda xristianlikni davlat dini qilgan; Xulagu — 1258-yilda Bag‘dodni egallagan; Otton I — Muqaddas Rim imperiyasiga asos solgan."
+    },
+    {
+     "id": "MS-TAR-2-10",
+     "number": 10,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Buyuk Karlning imperator deb e’lon qilinishi;\n2) Verden shartnomasi;\n3) Salohiddin Ayubiyning Quddusni qaytarib olishi;\n4) Xulaguning Bag‘dodni egallashi.",
+     "options": [
+      "3, 2, 1, 4",
+      "1, 2, 3, 4",
+      "4, 3, 1, 2",
+      "2, 4, 1, 3"
+     ],
+     "answer": 1,
+     "explanation": "Buyuk Karlning imperator deb e’lon qilinishi — 800-yil; Verden shartnomasi — 843-yil; Salohiddin Ayubiyning Quddusni qaytarib olishi — 1187-yil; Xulaguning Bag‘dodni egallashi — 1258-yil."
+    },
+    {
+     "id": "MS-TAR-2-11",
+     "number": 11,
+     "section": "Siyosiy tarix",
+     "topic": "Xonliklar davri: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: 1507-yilda Hirotni egallab, temuriylar davlatiga barham bergan hukmdor?",
+     "options": [
+      "Shayboniyxon",
+      "Amir Nasrullo",
+      "Abdullaxon II",
+      "Muhammad Rahimxon I"
+     ],
+     "answer": 0,
+     "explanation": "1507-yilda Hirotni egallab, temuriylar davlatiga barham bergan hukmdor — Shayboniyxon."
+    },
+    {
+     "id": "MS-TAR-2-12",
+     "number": 12,
+     "section": "Siyosiy tarix",
+     "topic": "Xonliklar davri: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) mang‘itlar sulolasining hokimiyatga kelishi;\n2) poytaxtning Samarqanddan Buxoroga ko‘chirilishi;\n3) amir Nasrulloning Qo‘qonni bosib olishi;\n4) Abulxayrxonning «O‘zbek ulusi»ga asos solishi.",
+     "options": [
+      "4, 2, 1, 3",
+      "3, 4, 2, 1",
+      "4, 3, 1, 2",
+      "3, 2, 4, 1"
+     ],
+     "answer": 0,
+     "explanation": "Abulxayrxonning «O‘zbek ulusi»ga asos solishi — 1428-yil; poytaxtning Samarqanddan Buxoroga ko‘chirilishi — 1533-yil; mang‘itlar sulolasining hokimiyatga kelishi — 1756-yil; amir Nasrulloning Qo‘qonni bosib olishi — 1842-yil."
+    },
+    {
+     "id": "MS-TAR-2-13",
+     "number": 13,
+     "section": "Siyosiy tarix",
+     "topic": "Xonliklar davri sanalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) Abdullaxon II ning rasman xon deb e’lon qilinishi;\n2) Abulxayrxonning «O‘zbek ulusi»ga asos solishi;\n3) ashtarxoniylar sulolasining boshlanishi.\na) 1583-yil;\nb) 1601-yil;\nc) 1428-yil.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 2,
+     "explanation": "Abdullaxon II ning rasman xon deb e’lon qilinishi — 1583-yil; Abulxayrxonning «O‘zbek ulusi»ga asos solishi — 1428-yil; ashtarxoniylar sulolasining boshlanishi — 1601-yil."
+    },
+    {
+     "id": "MS-TAR-2-14",
+     "number": 14,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Napoleonning davlat to‘ntarishi;\n2) Rossiyaning imperiya deb e’lon qilinishi;\n3) Lyuterning «95 tezis»i;\n4) Panipat jangi.",
+     "options": [
+      "3, 4, 2, 1",
+      "4, 2, 3, 1",
+      "4, 1, 2, 3",
+      "4, 1, 3, 2"
+     ],
+     "answer": 0,
+     "explanation": "Lyuterning «95 tezis»i — 1517-yil; Panipat jangi — 1526-yil; Rossiyaning imperiya deb e’lon qilinishi — 1721-yil; Napoleonning davlat to‘ntarishi — 1799-yil."
+    },
+    {
+     "id": "MS-TAR-2-15",
+     "number": 15,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr sanalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) Napoleonning davlat to‘ntarishi;\n2) Bastiliyaning olinishi;\n3) AQSh Mustaqillik deklaratsiyasi.\na) 1799-yil;\nb) 1789-yil;\nc) 1776-yil.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "Napoleonning davlat to‘ntarishi — 1799-yil; Bastiliyaning olinishi — 1789-yil; AQSh Mustaqillik deklaratsiyasi — 1776-yil."
+    },
+    {
+     "id": "MS-TAR-2-16",
+     "number": 16,
+     "section": "Siyosiy tarix",
+     "topic": "Rossiya imperiyasi bosqini: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Oqmachitning bosib olinishi;\n2) Toshkentdagi «Vabo isyoni»;\n3) rus qo‘shinlarining Toshkentga birinchi hujumi;\n4) Gandimiyon shartnomasi.",
+     "options": [
+      "1, 3, 4, 2",
+      "2, 4, 3, 1",
+      "3, 2, 4, 1",
+      "2, 4, 1, 3"
+     ],
+     "answer": 0,
+     "explanation": "Oqmachitning bosib olinishi — 1853-yil; rus qo‘shinlarining Toshkentga birinchi hujumi — 1864-yil; Gandimiyon shartnomasi — 1873-yil; Toshkentdagi «Vabo isyoni» — 1892-yil."
+    },
+    {
+     "id": "MS-TAR-2-17",
+     "number": 17,
+     "section": "Siyosiy tarix",
+     "topic": "Shartnomalar va oqibatlari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Toshkent 1865-yil 17-iyunda bosib olingan;\n2) Erjar jangida Buxoro qo‘shini g‘alaba qozongan;\n3) Buxoro amirligi 1876-yilda tugatilib, viloyatga aylantirilgan;\n4) Buxoro amirligi 1868-yilda Rossiya protektoratiga aylangan.",
+     "options": [
+      "2, 4",
+      "1, 2",
+      "1, 4",
+      "3, 4"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 4. Xato hukmlar — 2) Erjar jangida Buxoro qo‘shini g‘alaba qozongan; 3) Buxoro amirligi 1876-yilda tugatilib, viloyatga aylantirilgan."
+    },
+    {
+     "id": "MS-TAR-2-18",
+     "number": 18,
+     "section": "Siyosiy tarix",
+     "topic": "XX asr O‘zbekiston tarixi: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Toshkent zilzilasi;\n2) O‘zbekiston Fanlar akademiyasining tashkil etilishi;\n3) Toshkent metropolitenining ishga tushishi;\n4) Turkiston ASSRning tashkil topishi.",
+     "options": [
+      "1, 2, 4, 3",
+      "4, 1, 3, 2",
+      "4, 2, 1, 3",
+      "1, 3, 4, 2"
+     ],
+     "answer": 2,
+     "explanation": "Turkiston ASSRning tashkil topishi — 1918-yil; O‘zbekiston Fanlar akademiyasining tashkil etilishi — 1943-yil; Toshkent zilzilasi — 1966-yil; Toshkent metropolitenining ishga tushishi — 1977-yil."
+    },
+    {
+     "id": "MS-TAR-2-19",
+     "number": 19,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: eng yangi davr sanalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) Myunxen kelishuvi;\n2) Germaniya imperiyasining e’lon qilinishi;\n3) Gitlerning hokimiyatga kelishi.\na) 1938-yil;\nb) 1933-yil;\nc) 1871-yil.",
+     "options": [
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 1,
+     "explanation": "Myunxen kelishuvi — 1938-yil; Germaniya imperiyasining e’lon qilinishi — 1871-yil; Gitlerning hokimiyatga kelishi — 1933-yil."
+    },
+    {
+     "id": "MS-TAR-2-20",
+     "number": 20,
+     "section": "Siyosiy tarix",
+     "topic": "Mustaqil O‘zbekiston: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) «Navoiy» erkin iqtisodiy zonasining tashkil etilishi;\n2) milliy valyuta — so‘mning muomalaga kiritilishi;\n3) Asakada avtomobil zavodining ishga tushishi;\n4) O‘zbekiston Respublikasi Konstitutsiyasining qabul qilinishi.",
+     "options": [
+      "4, 3, 2, 1",
+      "4, 1, 2, 3",
+      "4, 2, 3, 1",
+      "3, 4, 2, 1"
+     ],
+     "answer": 2,
+     "explanation": "O‘zbekiston Respublikasi Konstitutsiyasining qabul qilinishi — 1992-yil; milliy valyuta — so‘mning muomalaga kiritilishi — 1994-yil; Asakada avtomobil zavodining ishga tushishi — 1996-yil; «Navoiy» erkin iqtisodiy zonasining tashkil etilishi — 2008-yil."
+    },
+    {
+     "id": "MS-TAR-2-21",
+     "number": 21,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Yer egaligi shakllari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Atamalarni izohlari bilan moslashtiring.\n1) tanho;\n2) suyurg‘ol;\n3) vaqf.\na) xizmat evaziga yerning soliq daromadidan ulush;\nb) meros qoladigan in’om yer;\nc) masjid va madrasalarga ajratilgan mulk.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 1,
+     "explanation": "tanho — xizmat evaziga yerning soliq daromadidan ulush; suyurg‘ol — meros qoladigan in’om yer; vaqf — masjid va madrasalarga ajratilgan mulk."
+    },
+    {
+     "id": "MS-TAR-2-22",
+     "number": 22,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Soliq va majburiyatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Soliq va majburiyatlarni izohlari bilan moslashtiring.\n1) zakot;\n2) madadi lashkar;\n3) xiroj.\na) yer hosilidan olinadigan soliq;\nb) mol-mulkdan olinadigan soliq;\nc) harbiy ehtiyojlar uchun soliq.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 3,
+     "explanation": "zakot — mol-mulkdan olinadigan soliq; madadi lashkar — harbiy ehtiyojlar uchun soliq; xiroj — yer hosilidan olinadigan soliq."
+    },
+    {
+     "id": "MS-TAR-2-23",
+     "number": 23,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Mansab va vazifalar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Buxoro amirligidagi mansablarni vazifalari bilan moslashtiring.\n1) qushbegi;\n2) mirshab;\n3) rais.\na) shariat qoidalari va axloqni nazorat qiluvchi;\nb) tungi tartibni saqlovchi (politsiya);\nc) bosh vazir.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–c, 2–b, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "qushbegi — bosh vazir; mirshab — tungi tartibni saqlovchi (politsiya); rais — shariat qoidalari va axloqni nazorat qiluvchi."
+    },
+    {
+     "id": "MS-TAR-2-24",
+     "number": 24,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Turkiston iqtisodiyoti (XIX asr oxiri – XX asr boshi)",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan moslashtiring.\n1) Samarqandga birinchi poyezd kelishi;\n2) Avliyootada birinchi rus manzilgohining paydo bo‘lishi;\n3) Toshkent–Andijon temiryo‘lining qurilishi.\na) 1888-yil;\nb) 1899-yil;\nc) 1875-yil.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–c, 2–a, 3–b"
+     ],
+     "answer": 1,
+     "explanation": "Samarqandga birinchi poyezd kelishi — 1888-yil; Avliyootada birinchi rus manzilgohining paydo bo‘lishi — 1875-yil; Toshkent–Andijon temiryo‘lining qurilishi — 1899-yil."
+    },
+    {
+     "id": "MS-TAR-2-25",
+     "number": 25,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Jahon iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) AQShda 1930-yillarda davlat iqtisodiyotga umuman aralashmagan;\n2) Bismark davrida ijtimoiy sug‘urta qonunlari qabul qilingan;\n3) Gomstid qonuni qullikni kengaytirish uchun qabul qilingan;\n4) Sherman antitrest qonuni AQShda qabul qilingan.",
+     "options": [
+      "2, 4",
+      "1, 2",
+      "2, 3",
+      "3, 4"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 2, 4. Xato hukmlar — 1) AQShda 1930-yillarda davlat iqtisodiyotga umuman aralashmagan; 3) Gomstid qonuni qullikni kengaytirish uchun qabul qilingan."
+    },
+    {
+     "id": "MS-TAR-2-26",
+     "number": 26,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Mustaqillik yillari iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan moslashtiring.\n1) Sho‘rtan gaz-kimyo majmuasining ishga tushishi;\n2) Angren–Pop temiryo‘lining ishga tushishi;\n3) Buxoro neftni qayta ishlash zavodining ishga tushishi.\na) 2001-yil;\nb) 2016-yil;\nc) 1997-yil.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 0,
+     "explanation": "Sho‘rtan gaz-kimyo majmuasining ishga tushishi — 2001-yil; Angren–Pop temiryo‘lining ishga tushishi — 2016-yil; Buxoro neftni qayta ishlash zavodining ishga tushishi — 1997-yil."
+    },
+    {
+     "id": "MS-TAR-2-27",
+     "number": 27,
+     "section": "Madaniyat tarixi",
+     "topic": "IX–XII asrlar madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Al-jome’ as-sahih»;\n2) «Tib qonunlari»;\n3) «Devonu lug‘otit turk».\na) Abu Ali ibn Sino;\nb) Imom al-Buxoriy;\nc) Mahmud Koshg‘ariy.",
+     "options": [
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c",
+      "1–c, 2–a, 3–b"
+     ],
+     "answer": 2,
+     "explanation": "«Al-jome’ as-sahih» — Imom al-Buxoriy; «Tib qonunlari» — Abu Ali ibn Sino; «Devonu lug‘otit turk» — Mahmud Koshg‘ariy."
+    },
+    {
+     "id": "MS-TAR-2-28",
+     "number": 28,
+     "section": "Madaniyat tarixi",
+     "topic": "IX–XII asrlar ilm-fani",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Zamaxshariy «Arab va g‘ayri arablar ustozi» unvonini olgan;\n2) Ismoil Somoniy maqbarasi pishiq g‘ishtdan qurilgan;\n3) Algebra faniga Zamaxshariy asos solgan;\n4) «Qutadg‘u bilig» arab tilida yozilgan.",
+     "options": [
+      "1, 2",
+      "2, 3",
+      "1, 3",
+      "2, 4"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) Algebra faniga Zamaxshariy asos solgan; 4) «Qutadg‘u bilig» arab tilida yozilgan."
+    },
+    {
+     "id": "MS-TAR-2-29",
+     "number": 29,
+     "section": "Madaniyat tarixi",
+     "topic": "Tasavvuf va diniy bilimlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Allomalarni ilm sohasi yoki asari bilan moslashtiring.\n1) Mahmud Koshg‘ariy;\n2) al-Marg‘inoniy;\n3) Imom al-Buxoriy.\na) turkiy tilshunoslik;\nb) hadis ilmi;\nc) islom huquqshunosligi (fiqh).",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "Mahmud Koshg‘ariy — turkiy tilshunoslik; al-Marg‘inoniy — islom huquqshunosligi (fiqh); Imom al-Buxoriy — hadis ilmi."
+    },
+    {
+     "id": "MS-TAR-2-30",
+     "number": 30,
+     "section": "Madaniyat tarixi",
+     "topic": "Xonliklar davri madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Tarixi Rashidiy»;\n2) «Humoyunnoma»;\n3) «Firdavs ul-iqbol».\na) Shermuhammad Munis;\nb) Muhammad Haydar;\nc) Gulbadanbegim.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 2,
+     "explanation": "«Tarixi Rashidiy» — Muhammad Haydar; «Humoyunnoma» — Gulbadanbegim; «Firdavs ul-iqbol» — Shermuhammad Munis."
+    },
+    {
+     "id": "MS-TAR-2-31",
+     "number": 31,
+     "section": "Madaniyat tarixi",
+     "topic": "Sovet davri madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan moslashtiring.\n1) lotin yozuviga o‘tish;\n2) kirill yozuviga o‘tish;\n3) O‘zbekiston Fanlar akademiyasining tashkil etilishi.\na) 1940-yil;\nb) 1943-yil;\nc) 1929-yil.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "lotin yozuviga o‘tish — 1929-yil; kirill yozuviga o‘tish — 1940-yil; O‘zbekiston Fanlar akademiyasining tashkil etilishi — 1943-yil."
+    },
+    {
+     "id": "MS-TAR-2-32",
+     "number": 32,
+     "section": "Madaniyat tarixi",
+     "topic": "Jahon madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Dovud» haykali;\n2) «Ijtimoiy shartnoma»;\n3) «Ilohiy komediya».\na) Dante Aligeri;\nb) Mikelanjelo Buonarroti;\nc) Jan-Jak Russo.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 3,
+     "explanation": "«Dovud» haykali — Mikelanjelo Buonarroti; «Ijtimoiy shartnoma» — Jan-Jak Russo; «Ilohiy komediya» — Dante Aligeri."
+    },
+    {
+     "id": "MS-TAR-2-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: qo‘zg‘olonlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Qo‘zg‘olonlar (33–35) va ularning rahbarlari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Andijondagi 1898-yil qo‘zg‘oloni rahbarini toping.",
+     "options": [
+      "Muqanna",
+      "Oydo‘stbiy",
+      "Yetimxon",
+      "Frada",
+      "Dukchi eshon",
+      "Abruy"
+     ],
+     "answer": 4,
+     "explanation": "Andijondagi 1898-yil qo‘zg‘oloni — Dukchi eshon."
+    },
+    {
+     "id": "MS-TAR-2-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: qo‘zg‘olonlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Qo‘zg‘olonlar (33–35) va ularning rahbarlari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "«Oq kiyimlilar» qo‘zg‘oloni rahbarini toping.",
+     "options": [
+      "Muqanna",
+      "Oydo‘stbiy",
+      "Yetimxon",
+      "Frada",
+      "Dukchi eshon",
+      "Abruy"
+     ],
+     "answer": 0,
+     "explanation": "«Oq kiyimlilar» qo‘zg‘oloni — Muqanna."
+    },
+    {
+     "id": "MS-TAR-2-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: qo‘zg‘olonlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Qo‘zg‘olonlar (33–35) va ularning rahbarlari (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Buxorodagi 585–586-yillar qo‘zg‘oloni rahbarini toping.",
+     "options": [
+      "Muqanna",
+      "Oydo‘stbiy",
+      "Yetimxon",
+      "Frada",
+      "Dukchi eshon",
+      "Abruy"
+     ],
+     "answer": 5,
+     "explanation": "Buxorodagi 585–586-yillar qo‘zg‘oloni — Abruy."
+    },
+    {
+     "id": "MS-TAR-2-36",
+     "number": 36,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi Rim",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Rim va Karfagen o‘rtasida uchta Puni urushi bo‘lib o‘tdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Mil. avv. 216-yilgi Kanna jangida g‘alaba qozongan sarkardani yozing.",
+       "answer": [
+        "Gannibal"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uni mil. avv. 202-yilda Zama yaqinida yenggan sarkardani yozing.",
+       "answer": [
+        "Ssipion",
+        "Stsipion",
+        "Scipion"
+       ]
+      }
+     ],
+     "explanation": "Kanna — Gannibal, Zama — Ssipion g‘alabasi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-37",
+     "number": 37,
+     "section": "Siyosiy tarix",
+     "topic": "Ilk o‘rta asrlar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "552-yilda Oltoyda yangi davlat tashkil topdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Davlat nomini yozing.",
+       "answer": [
+        "Turk xoqonligi",
+        "Turk hoqonligi"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uning asoschisini yozing.",
+       "answer": [
+        "Bumin",
+        "Bumin xoqon"
+       ]
+      }
+     ],
+     "explanation": "552-yilda Bumin xoqon deb e’lon qilingan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-38",
+     "number": 38,
+     "section": "Siyosiy tarix",
+     "topic": "Amir Temur",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1402-yil 20-iyulda Chubuq mavzesida yirik jang bo‘ldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Bu jang tarixda qanday nom bilan ma’lum?",
+       "answer": [
+        "Anqara jangi",
+        "Anqara",
+        "Ankara jangi",
+        "Ankara"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Jangda yengilgan Usmonli sultonni yozing.",
+       "answer": [
+        "Boyazid I",
+        "Boyazid",
+        "Yildirim Boyazid"
+       ]
+      }
+     ],
+     "explanation": "Anqara jangida Amir Temur Boyazid I ni yenggan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-39",
+     "number": 39,
+     "section": "Siyosiy tarix",
+     "topic": "Buxoro amirligi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1756-yilda Buxoroda yangi sulola hokimiyatga keldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Sulola nomini yozing.",
+       "answer": [
+        "mang‘itlar",
+        "mang‘it",
+        "mang‘itlar sulolasi"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Bu sulola hukmdorlari qanday unvon bilan boshqargan?",
+       "answer": [
+        "amir"
+       ]
+      }
+     ],
+     "explanation": "Mang‘itlar Chingiziy bo‘lmagani uchun «amir» unvonini olgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-40",
+     "number": 40,
+     "section": "Siyosiy tarix",
+     "topic": "Bosqin davri",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1873-yil 12-avgustda Rossiya imperiyasi va Xiva xonligi o‘rtasida shartnoma imzolandi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Shartnoma nomini yozing.",
+       "answer": [
+        "Gandimiyon",
+        "Gandimiyon shartnomasi"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shartnomani imzolagan Xiva xonini yozing.",
+       "answer": [
+        "Muhammad Rahimxon II",
+        "Feruz",
+        "Muhammad Rahimxon Feruz",
+        "Muhammad Rahimxon"
+       ]
+      }
+     ],
+     "explanation": "Gandimiyon shartnomasini Muhammad Rahimxon II (Feruz) imzolagan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-41",
+     "number": 41,
+     "section": "Siyosiy tarix",
+     "topic": "XX asr boshi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1920-yil 2-sentabrda Buxoro amirligi ag‘darildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Buxoroning so‘nggi amirini yozing.",
+       "answer": [
+        "Said Olimxon",
+        "Olimxon",
+        "Sayyid Olimxon",
+        "Amir Olimxon"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yangi tuzilgan BXSR hukumati (Xalq Nozirlar Sho‘rosi) raisini yozing.",
+       "answer": [
+        "Fayzulla Xo‘jayev",
+        "Xo‘jayev",
+        "F. Xo‘jayev"
+       ]
+      }
+     ],
+     "explanation": "Amir Olimxon Afg‘onistonga ketgan, BXSR hukumatini Fayzulla Xo‘jayev boshqargan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-42",
+     "number": 42,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1258-yilda Arab xalifaligiga barham berildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Bosib olingan poytaxtni yozing.",
+       "answer": [
+        "Bag‘dod"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shaharni egallagan mo‘g‘ul xonini yozing.",
+       "answer": [
+        "Xulagu",
+        "Xulaguxon",
+        "Hulagu"
+       ]
+      }
+     ],
+     "explanation": "Xulagu 1258-yilda Bag‘dodni egallagan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-43",
+     "number": 43,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1526-yil 21-aprelda Shimoliy Hindistonda hal qiluvchi jang bo‘ldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jang nomini yozing.",
+       "answer": [
+        "Panipat",
+        "Panipat jangi"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Jangda g‘alaba qozonib, yangi imperiyaga asos solgan sarkardani yozing.",
+       "answer": [
+        "Bobur",
+        "Zahiriddin Muhammad Bobur"
+       ]
+      }
+     ],
+     "explanation": "Panipat jangidan keyin Boburiylar imperiyasi tashkil topgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-44",
+     "number": 44,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: eng yangi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1929-yilda jahon iqtisodiy inqirozi boshlandi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Inqiroz tarixda qanday nom olgan?",
+       "answer": [
+        "Buyuk depressiya",
+        "Buyuk depresiya"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "«Yangi kurs» siyosatini olib borgan AQSh prezidentini yozing.",
+       "answer": [
+        "Ruzvelt",
+        "Franklin Ruzvelt",
+        "F. D. Ruzvelt",
+        "Franklin Delano Ruzvelt"
+       ]
+      }
+     ],
+     "explanation": "F. D. Ruzvelt 1933-yildan «Yangi kurs»ni amalga oshirgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-2-45",
+     "number": 45,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Ijtimoiy-iqtisodiy tarix",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Mustaqil O‘zbekiston 1994-yilda o‘z milliy valyutasini muomalaga kiritdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Milliy valyuta nomini yozing.",
+       "answer": [
+        "so‘m"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Undan oldin 1993-yilda vaqtinchalik qanday pul birligi joriy etilgan?",
+       "answer": [
+        "so‘m-kupon",
+        "kupon",
+        "so‘m kupon"
+       ]
+      }
+     ],
+     "explanation": "1993-yil noyabrda so‘m-kupon, 1994-yil 1-iyulda so‘m kiritilgan.",
+     "hint": "text"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "questions": [
+    {
+     "id": "MS-TAR-3-1",
+     "number": 1,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: Doro I qo‘shinini suvsiz cho‘lga boshlab kirgan cho‘pon?",
+     "options": [
+      "Diodot",
+      "Doro I",
+      "Spitamen",
+      "Shiroq"
+     ],
+     "answer": 3,
+     "explanation": "Doro I qo‘shinini suvsiz cho‘lga boshlab kirgan cho‘pon — Shiroq."
+    },
+    {
+     "id": "MS-TAR-3-2",
+     "number": 2,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) G‘arbiy Rim imperiyasining qulashi;\n2) Kir II ning forslarni birlashtirishi;\n3) Marafon jangi;\n4) Kir II ning massagetlar bilan jangda halok bo‘lishi.",
+     "options": [
+      "1, 3, 2, 4",
+      "1, 2, 4, 3",
+      "2, 4, 3, 1",
+      "2, 1, 3, 4"
+     ],
+     "answer": 2,
+     "explanation": "Kir II ning forslarni birlashtirishi — mil. avv. 558-yil; Kir II ning massagetlar bilan jangda halok bo‘lishi — mil. avv. 530-yil; Marafon jangi — mil. avv. 490-yil; G‘arbiy Rim imperiyasining qulashi — 476-yil."
+    },
+    {
+     "id": "MS-TAR-3-3",
+     "number": 3,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davlatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Buyuk Ipak yo‘li mil. avv. II asrda vujudga kelgan;\n2) Marafon jangida forslar g‘alaba qozongan;\n3) Misrda iyerogliflarni birinchi bo‘lib Gerodot o‘qigan;\n4) Zama jangida Ssipion Gannibalni yenggan.",
+     "options": [
+      "2, 4",
+      "1, 4",
+      "1, 2",
+      "2, 3"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 1, 4. Xato hukmlar — 2) Marafon jangida forslar g‘alaba qozongan; 3) Misrda iyerogliflarni birinchi bo‘lib Gerodot o‘qigan."
+    },
+    {
+     "id": "MS-TAR-3-4",
+     "number": 4,
+     "section": "Siyosiy tarix",
+     "topic": "Arab xalifaligi davri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) Rofe ibn Lays qo‘zg‘oloni;\n2) Tohiriylar hukmronligining boshlanishi;\n3) Sug‘dda G‘urak va Divashtich qo‘zg‘oloni.\na) 720-yil;\nb) 821-yil;\nc) 806-yil.",
+     "options": [
+      "1–c, 2–b, 3–a",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 0,
+     "explanation": "Rofe ibn Lays qo‘zg‘oloni — 806-yil; Tohiriylar hukmronligining boshlanishi — 821-yil; Sug‘dda G‘urak va Divashtich qo‘zg‘oloni — 720-yil."
+    },
+    {
+     "id": "MS-TAR-3-5",
+     "number": 5,
+     "section": "Siyosiy tarix",
+     "topic": "O‘rta asrlar: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: 1017-yilda Xorazmni o‘z saltanatiga qo‘shib olgan hukmdor?",
+     "options": [
+      "Otsiz",
+      "Mahmud G‘aznaviy",
+      "Ismoil Somoniy",
+      "Muqanna"
+     ],
+     "answer": 1,
+     "explanation": "1017-yilda Xorazmni o‘z saltanatiga qo‘shib olgan hukmdor — Mahmud G‘aznaviy."
+    },
+    {
+     "id": "MS-TAR-3-6",
+     "number": 6,
+     "section": "Siyosiy tarix",
+     "topic": "O‘rta asrlar O‘zbekiston tarixi: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Xorazmshoh Takashning saljuqiylarni yengishi;\n2) arablarning Samarqandni egallashi;\n3) Sug‘dda G‘urak va Divashtich qo‘zg‘oloni;\n4) G‘aznaviylar davlatining tugatilishi.",
+     "options": [
+      "4, 2, 1, 3",
+      "2, 3, 4, 1",
+      "2, 3, 1, 4",
+      "4, 1, 2, 3"
+     ],
+     "answer": 1,
+     "explanation": "arablarning Samarqandni egallashi — 712-yil; Sug‘dda G‘urak va Divashtich qo‘zg‘oloni — 720-yil; G‘aznaviylar davlatining tugatilishi — 1186-yil; Xorazmshoh Takashning saljuqiylarni yengishi — 1194-yil."
+    },
+    {
+     "id": "MS-TAR-3-7",
+     "number": 7,
+     "section": "Siyosiy tarix",
+     "topic": "Sulolalar va davlatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Davlatlarni ularga oid ma’lumotlar bilan moslashtiring.\n1) Eftallar davlati;\n2) Anushteginiylar davlati;\n3) Qoraxoniylar davlati.\na) 1097–1231-yillarda hukm surgan;\nb) 120 yildan ortiq yashagan, 563–567-yillarda barbod bo‘lgan;\nc) qarluq, yag‘mo va chigil qabilalari birlashmasidan tuzilgan.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "Eftallar davlati — 120 yildan ortiq yashagan, 563–567-yillarda barbod bo‘lgan; Anushteginiylar davlati — 1097–1231-yillarda hukm surgan; Qoraxoniylar davlati — qarluq, yag‘mo va chigil qabilalari birlashmasidan tuzilgan."
+    },
+    {
+     "id": "MS-TAR-3-8",
+     "number": 8,
+     "section": "Siyosiy tarix",
+     "topic": "Amir Temur va Temuriylar: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Shohruxning Samarqandda hokimiyatni egallashi;\n2) Amir Temurning oliy hukmdor deb e’lon qilinishi;\n3) Mirzo Ulug‘bekning qatl etilishi;\n4) Hirotning Amir Temur davlatiga qo‘shilishi.",
+     "options": [
+      "2, 1, 3, 4",
+      "1, 3, 2, 4",
+      "2, 4, 1, 3",
+      "3, 1, 2, 4"
+     ],
+     "answer": 2,
+     "explanation": "Amir Temurning oliy hukmdor deb e’lon qilinishi — 1370-yil; Hirotning Amir Temur davlatiga qo‘shilishi — 1381-yil; Shohruxning Samarqandda hokimiyatni egallashi — 1409-yil; Mirzo Ulug‘bekning qatl etilishi — 1449-yil."
+    },
+    {
+     "id": "MS-TAR-3-9",
+     "number": 9,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tarixiy shaxslarni voqealar bilan moslashtiring.\n1) Janna d’Ark;\n2) Yustinian I;\n3) Knyaz Vladimir.\na) 1431-yilda Ruanda yoqilgan;\nb) 988-yilda xristianlikni davlat dini qilgan;\nc) hukmronligi davrida Vizantiya qudrat cho‘qqisiga chiqqan.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 2,
+     "explanation": "Janna d’Ark — 1431-yilda Ruanda yoqilgan; Yustinian I — hukmronligi davrida Vizantiya qudrat cho‘qqisiga chiqqan; Knyaz Vladimir — 988-yilda xristianlikni davlat dini qilgan."
+    },
+    {
+     "id": "MS-TAR-3-10",
+     "number": 10,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Buyuk Karlning imperator deb e’lon qilinishi;\n2) Kresi jangi;\n3) Muqaddas Rim imperiyasining tashkil topishi;\n4) Fransiyada birinchi General shtatlar chaqirilishi.",
+     "options": [
+      "4, 1, 2, 3",
+      "4, 2, 1, 3",
+      "2, 4, 3, 1",
+      "1, 3, 4, 2"
+     ],
+     "answer": 3,
+     "explanation": "Buyuk Karlning imperator deb e’lon qilinishi — 800-yil; Muqaddas Rim imperiyasining tashkil topishi — 962-yil; Fransiyada birinchi General shtatlar chaqirilishi — 1302-yil; Kresi jangi — 1346-yil."
+    },
+    {
+     "id": "MS-TAR-3-11",
+     "number": 11,
+     "section": "Siyosiy tarix",
+     "topic": "Xonliklar davri: tarixiy shaxslar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Quyidagi ma’lumot qaysi tarixiy shaxsga tegishli: 1533-yilda poytaxtni Buxoroga ko‘chirgan shayboniy hukmdor?",
+     "options": [
+      "Muhammad Rahimxon I",
+      "Ubaydullaxon",
+      "Olimxon",
+      "Amir Shohmurod"
+     ],
+     "answer": 1,
+     "explanation": "1533-yilda poytaxtni Buxoroga ko‘chirgan shayboniy hukmdor — Ubaydullaxon."
+    },
+    {
+     "id": "MS-TAR-3-12",
+     "number": 12,
+     "section": "Siyosiy tarix",
+     "topic": "Xonliklar davri: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Boburning Samarqandni birinchi bor egallashi;\n2) ashtarxoniylar sulolasining boshlanishi;\n3) Marv jangida Shayboniyxonning halok bo‘lishi;\n4) mang‘itlar sulolasining hokimiyatga kelishi.",
+     "options": [
+      "3, 2, 1, 4",
+      "3, 2, 4, 1",
+      "1, 2, 4, 3",
+      "1, 3, 2, 4"
+     ],
+     "answer": 3,
+     "explanation": "Boburning Samarqandni birinchi bor egallashi — 1497-yil; Marv jangida Shayboniyxonning halok bo‘lishi — 1510-yil; ashtarxoniylar sulolasining boshlanishi — 1601-yil; mang‘itlar sulolasining hokimiyatga kelishi — 1756-yil."
+    },
+    {
+     "id": "MS-TAR-3-13",
+     "number": 13,
+     "section": "Siyosiy tarix",
+     "topic": "Buxoro, Xiva va Qo‘qon",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Shayboniyxon Marv yaqinidagi jangda halok bo‘lgan;\n2) Ashtarxoniylar sulolasi 1598-yilda Qo‘qonda hokimiyatga kelgan;\n3) Nodirshoh 1740-yilda Buxorodan yengilib qaytgan;\n4) Bekovich-Cherkasskiy ekspeditsiyasi 1717-yilda Xivada yo‘q qilingan.",
+     "options": [
+      "3, 4",
+      "2, 3",
+      "1, 4",
+      "1, 2"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 4. Xato hukmlar — 2) Ashtarxoniylar sulolasi 1598-yilda Qo‘qonda hokimiyatga kelgan; 3) Nodirshoh 1740-yilda Buxorodan yengilib qaytgan."
+    },
+    {
+     "id": "MS-TAR-3-14",
+     "number": 14,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) AQSh Mustaqillik deklaratsiyasi;\n2) Panipat jangi;\n3) Rossiyaning imperiya deb e’lon qilinishi;\n4) Napoleonning davlat to‘ntarishi.",
+     "options": [
+      "2, 3, 1, 4",
+      "3, 2, 1, 4",
+      "2, 3, 4, 1",
+      "2, 4, 1, 3"
+     ],
+     "answer": 0,
+     "explanation": "Panipat jangi — 1526-yil; Rossiyaning imperiya deb e’lon qilinishi — 1721-yil; AQSh Mustaqillik deklaratsiyasi — 1776-yil; Napoleonning davlat to‘ntarishi — 1799-yil."
+    },
+    {
+     "id": "MS-TAR-3-15",
+     "number": 15,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Karl I 1649-yilda qatl etilgan;\n2) Vasko da Gama Hindistonga dengiz yo‘lini ochgan;\n3) Reformatsiya Fransiyada Kalvinning «95 tezis»i bilan boshlangan;\n4) Kromvel Angliyada monarxiyani tiklagan.",
+     "options": [
+      "3, 4",
+      "1, 2",
+      "1, 3",
+      "2, 4"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 1, 2. Xato hukmlar — 3) Reformatsiya Fransiyada Kalvinning «95 tezis»i bilan boshlangan; 4) Kromvel Angliyada monarxiyani tiklagan."
+    },
+    {
+     "id": "MS-TAR-3-16",
+     "number": 16,
+     "section": "Siyosiy tarix",
+     "topic": "Rossiya imperiyasi bosqini: xronologiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Andijonda Dukchi eshon qo‘zg‘oloni;\n2) Erjar jangi;\n3) Oqmachitning bosib olinishi;\n4) Toshkentdagi «Vabo isyoni».",
+     "options": [
+      "1, 3, 4, 2",
+      "2, 3, 4, 1",
+      "3, 2, 4, 1",
+      "4, 3, 2, 1"
+     ],
+     "answer": 2,
+     "explanation": "Oqmachitning bosib olinishi — 1853-yil; Erjar jangi — 1866-yil; Toshkentdagi «Vabo isyoni» — 1892-yil; Andijonda Dukchi eshon qo‘zg‘oloni — 1898-yil."
+    },
+    {
+     "id": "MS-TAR-3-17",
+     "number": 17,
+     "section": "Siyosiy tarix",
+     "topic": "Turkiston Rossiya imperiyasi davrida",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Shaxslarni voqealar bilan moslashtiring.\n1) Skobelev;\n2) Po‘latxon (Mulla Is’hoq);\n3) Alimqul.\na) Farg‘ona viloyatining birinchi harbiy gubernatori;\nb) Toshkent mudofaasida halok bo‘lgan Qo‘qon lashkarboshisi;\nc) 1875-yilda Qo‘qon xonligidagi qo‘zg‘olon rahbari.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–a, 3–c",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 0,
+     "explanation": "Skobelev — Farg‘ona viloyatining birinchi harbiy gubernatori; Po‘latxon (Mulla Is’hoq) — 1875-yilda Qo‘qon xonligidagi qo‘zg‘olon rahbari; Alimqul — Toshkent mudofaasida halok bo‘lgan Qo‘qon lashkarboshisi."
+    },
+    {
+     "id": "MS-TAR-3-18",
+     "number": 18,
+     "section": "Siyosiy tarix",
+     "topic": "1917–1924-yillar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) «Sho‘roi Islomiya» 1917-yilda Toshkentda tuzilgan;\n2) Xiva xoni Asfandiyorxon 1920-yilda taxtdan voz kechgan;\n3) Turkiston Muxtoriyati Qo‘qonda e’lon qilingan;\n4) Turkiston Muxtoriyati 1924-yilgacha faoliyat yuritgan.",
+     "options": [
+      "1, 2",
+      "3, 4",
+      "1, 3",
+      "2, 3"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) Xiva xoni Asfandiyorxon 1920-yilda taxtdan voz kechgan; 4) Turkiston Muxtoriyati 1924-yilgacha faoliyat yuritgan."
+    },
+    {
+     "id": "MS-TAR-3-19",
+     "number": 19,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: eng yangi davr xronologiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni xronologik ketma-ketlikda joylashtiring.\n1) Buyuk depressiyaning boshlanishi;\n2) Berlin devorining qulashi;\n3) Germaniya imperiyasining e’lon qilinishi;\n4) Versal shartnomasi.",
+     "options": [
+      "2, 4, 1, 3",
+      "2, 3, 1, 4",
+      "4, 2, 1, 3",
+      "3, 4, 1, 2"
+     ],
+     "answer": 3,
+     "explanation": "Germaniya imperiyasining e’lon qilinishi — 1871-yil; Versal shartnomasi — 1919-yil; Buyuk depressiyaning boshlanishi — 1929-yil; Berlin devorining qulashi — 1989-yil."
+    },
+    {
+     "id": "MS-TAR-3-20",
+     "number": 20,
+     "section": "Siyosiy tarix",
+     "topic": "Mustaqil O‘zbekiston sanalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan to‘g‘ri moslashtiring.\n1) Asakada avtomobil zavodining ishga tushishi;\n2) Angren–Pop temiryo‘lining ishga tushishi;\n3) ikki palatali parlament bo‘yicha referendum.\na) 1996-yil;\nb) 2002-yil;\nc) 2016-yil.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–a, 3–c",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "Asakada avtomobil zavodining ishga tushishi — 1996-yil; Angren–Pop temiryo‘lining ishga tushishi — 2016-yil; ikki palatali parlament bo‘yicha referendum — 2002-yil."
+    },
+    {
+     "id": "MS-TAR-3-21",
+     "number": 21,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Ilk o‘rta asrlar jamiyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Atamalarni izohlari bilan moslashtiring.\n1) kashovarz;\n2) chokar;\n3) kadivar.\na) oddiy ziroatchi;\nb) dehqonning qurolli qo‘riqchisi;\nc) yer egasiga qaram aholi.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "kashovarz — oddiy ziroatchi; chokar — dehqonning qurolli qo‘riqchisi; kadivar — yer egasiga qaram aholi."
+    },
+    {
+     "id": "MS-TAR-3-22",
+     "number": 22,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Soliq va majburiyatlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Soliq va majburiyatlarni izohlari bilan moslashtiring.\n1) madadi lashkar;\n2) zakot;\n3) hashar.\na) mol-mulkdan olinadigan soliq;\nb) harbiy ehtiyojlar uchun soliq;\nc) ariq qazish va qurilishdagi majburiy mehnat.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–c, 2–a, 3–b",
+      "1–b, 2–a, 3–c",
+      "1–a, 2–c, 3–b"
+     ],
+     "answer": 2,
+     "explanation": "madadi lashkar — harbiy ehtiyojlar uchun soliq; zakot — mol-mulkdan olinadigan soliq; hashar — ariq qazish va qurilishdagi majburiy mehnat."
+    },
+    {
+     "id": "MS-TAR-3-23",
+     "number": 23,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Xonliklar iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Mang‘itlar davrida tanho in’om etish kuchaygan;\n2) 1708-yilgi pul islohoti natijasida narxlar keskin arzonlashgan;\n3) 1708-yilgi pul islohotida bitta eski tangadan to‘rtta yangi tanga zarb qilingan;\n4) Qo‘qon xonligi XIX asrda ham o‘z tangasini zarb qilmagan.",
+     "options": [
+      "1, 3",
+      "2, 3",
+      "3, 4",
+      "1, 4"
+     ],
+     "answer": 0,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) 1708-yilgi pul islohoti natijasida narxlar keskin arzonlashgan; 4) Qo‘qon xonligi XIX asrda ham o‘z tangasini zarb qilmagan."
+    },
+    {
+     "id": "MS-TAR-3-24",
+     "number": 24,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Turkiston iqtisodiyoti (XIX asr oxiri – XX asr boshi)",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan moslashtiring.\n1) Samarqandga birinchi poyezd kelishi;\n2) Orenburg–Toshkent temiryo‘lining ishga tushishi;\n3) Toshkent–Andijon temiryo‘lining qurilishi.\na) 1905-yil;\nb) 1899-yil;\nc) 1888-yil.",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 1,
+     "explanation": "Samarqandga birinchi poyezd kelishi — 1888-yil; Orenburg–Toshkent temiryo‘lining ishga tushishi — 1905-yil; Toshkent–Andijon temiryo‘lining qurilishi — 1899-yil."
+    },
+    {
+     "id": "MS-TAR-3-25",
+     "number": 25,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Sovet davri iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) Gazli gaz koni 1950-yillarda topilgan;\n2) Chorjo‘y–Qo‘ng‘irot temiryo‘li XIX asrda qurilgan;\n3) «Harbiy kommunizm» davrida oziq-ovqat razvyorstkasi joriy qilingan;\n4) NEP 1941-yilgacha davom etgan.",
+     "options": [
+      "3, 4",
+      "2, 3",
+      "1, 3",
+      "2, 4"
+     ],
+     "answer": 2,
+     "explanation": "To‘g‘ri hukmlar: 1, 3. Xato hukmlar — 2) Chorjo‘y–Qo‘ng‘irot temiryo‘li XIX asrda qurilgan; 4) NEP 1941-yilgacha davom etgan."
+    },
+    {
+     "id": "MS-TAR-3-26",
+     "number": 26,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Mustaqillik yillari iqtisodiyoti",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Voqealarni sanalari bilan moslashtiring.\n1) Sho‘rtan gaz-kimyo majmuasining ishga tushishi;\n2) valyuta bozorining erkinlashtirilishi;\n3) Angren–Pop temiryo‘lining ishga tushishi.\na) 2001-yil;\nb) 2017-yil 5-sentabr;\nc) 2016-yil.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "Sho‘rtan gaz-kimyo majmuasining ishga tushishi — 2001-yil; valyuta bozorining erkinlashtirilishi — 2017-yil 5-sentabr; Angren–Pop temiryo‘lining ishga tushishi — 2016-yil."
+    },
+    {
+     "id": "MS-TAR-3-27",
+     "number": 27,
+     "section": "Madaniyat tarixi",
+     "topic": "IX–XII asrlar madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Hidoya»;\n2) «Siyosatnoma»;\n3) «Devonu lug‘otit turk».\na) Burhoniddin al-Marg‘inoniy;\nb) Nizomulmulk;\nc) Mahmud Koshg‘ariy.",
+     "options": [
+      "1–b, 2–a, 3–c",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–c, 3–b",
+      "1–a, 2–b, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "«Hidoya» — Burhoniddin al-Marg‘inoniy; «Siyosatnoma» — Nizomulmulk; «Devonu lug‘otit turk» — Mahmud Koshg‘ariy."
+    },
+    {
+     "id": "MS-TAR-3-28",
+     "number": 28,
+     "section": "Madaniyat tarixi",
+     "topic": "IX–XII asrlar ilm-fani",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "To‘g‘ri hukmlar berilgan qatorni toping.\n1) «Bayt ul-hikma» Samarqandda tashkil etilgan;\n2) Imom at-Termiziy Imom al-Buxoriyning ustozi bo‘lgan;\n3) «Ma’mun akademiyasi» 1004-yilda Xorazmda tashkil etilgan;\n4) Zamaxshariy «Arab va g‘ayri arablar ustozi» unvonini olgan.",
+     "options": [
+      "1, 3",
+      "3, 4",
+      "1, 4",
+      "2, 3"
+     ],
+     "answer": 1,
+     "explanation": "To‘g‘ri hukmlar: 3, 4. Xato hukmlar — 1) «Bayt ul-hikma» Samarqandda tashkil etilgan; 2) Imom at-Termiziy Imom al-Buxoriyning ustozi bo‘lgan."
+    },
+    {
+     "id": "MS-TAR-3-29",
+     "number": 29,
+     "section": "Madaniyat tarixi",
+     "topic": "Temuriylar davri madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ulug‘bek madrasalarini qurilgan yili bilan moslashtiring.\n1) G‘ijduvondagi madrasa;\n2) Buxorodagi madrasa;\n3) Samarqanddagi madrasa.\na) 1433-yil;\nb) 1420-yil;\nc) 1417-yil.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–a, 2–c, 3–b",
+      "1–c, 2–b, 3–a",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "G‘ijduvondagi madrasa — 1433-yil; Buxorodagi madrasa — 1417-yil; Samarqanddagi madrasa — 1420-yil."
+    },
+    {
+     "id": "MS-TAR-3-30",
+     "number": 30,
+     "section": "Madaniyat tarixi",
+     "topic": "Xonliklar davri madaniyati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Asarlarni mualliflari bilan moslashtiring.\n1) «Husn-u Dil»;\n2) «Shajarayi turk»;\n3) «Tarixi Rashidiy».\na) Abulg‘ozi Bahodirxon;\nb) Muhammadniyoz Nishotiy;\nc) Muhammad Haydar.",
+     "options": [
+      "1–c, 2–a, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–b, 2–c, 3–a",
+      "1–b, 2–a, 3–c"
+     ],
+     "answer": 3,
+     "explanation": "«Husn-u Dil» — Muhammadniyoz Nishotiy; «Shajarayi turk» — Abulg‘ozi Bahodirxon; «Tarixi Rashidiy» — Muhammad Haydar."
+    },
+    {
+     "id": "MS-TAR-3-31",
+     "number": 31,
+     "section": "Madaniyat tarixi",
+     "topic": "Jadidchilik",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jadidlarni faoliyati bilan moslashtiring.\n1) Ismoil G‘aspirali;\n2) Abdulla Avloniy;\n3) Mahmudxo‘ja Behbudiy.\na) «Padarkush» dramasi;\nb) «Turkiy Guliston yoxud axloq» darsligi;\nc) birinchi yangi usul maktabi (1884, Boqchasaroy).",
+     "options": [
+      "1–a, 2–c, 3–b",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–b, 3–c",
+      "1–c, 2–b, 3–a"
+     ],
+     "answer": 3,
+     "explanation": "Ismoil G‘aspirali — birinchi yangi usul maktabi (1884, Boqchasaroy); Abdulla Avloniy — «Turkiy Guliston yoxud axloq» darsligi; Mahmudxo‘ja Behbudiy — «Padarkush» dramasi."
+    },
+    {
+     "id": "MS-TAR-3-32",
+     "number": 32,
+     "section": "Madaniyat tarixi",
+     "topic": "Fan va texnika",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Kashfiyotlarni olimlar bilan moslashtiring.\n1) X-nurlar;\n2) telefon;\n3) geliotsentrik tizim.\na) Aleksandr Bell;\nb) Nikolay Kopernik;\nc) Vilgelm Rentgen.",
+     "options": [
+      "1–a, 2–b, 3–c",
+      "1–c, 2–a, 3–b",
+      "1–a, 2–c, 3–b",
+      "1–b, 2–c, 3–a"
+     ],
+     "answer": 1,
+     "explanation": "X-nurlar — Vilgelm Rentgen; telefon — Aleksandr Bell; geliotsentrik tizim — Nikolay Kopernik."
+    },
+    {
+     "id": "MS-TAR-3-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: hukmdor va sulola",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Hukmdorlar (33–35) va sulolalar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Ubaydullaxon (1533–1540) qaysi sulola vakili?",
+     "options": [
+      "shayboniylar",
+      "ashtarxoniylar",
+      "anushteginiylar",
+      "mang‘itlar",
+      "qo‘ng‘irotlar",
+      "minglar"
+     ],
+     "answer": 0,
+     "explanation": "Ubaydullaxon (1533–1540) — shayboniylar."
+    },
+    {
+     "id": "MS-TAR-3-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: hukmdor va sulola",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Hukmdorlar (33–35) va sulolalar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Takash qaysi sulola vakili?",
+     "options": [
+      "shayboniylar",
+      "ashtarxoniylar",
+      "anushteginiylar",
+      "mang‘itlar",
+      "qo‘ng‘irotlar",
+      "minglar"
+     ],
+     "answer": 2,
+     "explanation": "Takash — anushteginiylar."
+    },
+    {
+     "id": "MS-TAR-3-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Moslashtirish: hukmdor va sulola",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Hukmdorlar (33–35) va sulolalar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Umarxon (1810–1822) qaysi sulola vakili?",
+     "options": [
+      "shayboniylar",
+      "ashtarxoniylar",
+      "anushteginiylar",
+      "mang‘itlar",
+      "qo‘ng‘irotlar",
+      "minglar"
+     ],
+     "answer": 5,
+     "explanation": "Umarxon (1810–1822) — minglar."
+    },
+    {
+     "id": "MS-TAR-3-36",
+     "number": 36,
+     "section": "Siyosiy tarix",
+     "topic": "Qadimgi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Mil. avv. 530-yilda Ahamoniylar hukmdori massagetlarga qarshi yurishda halok bo‘ldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Shu hukmdorning ismini yozing.",
+       "answer": [
+        "Kir II",
+        "Kir 2",
+        "Kir"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Massagetlarga boshchilik qilgan malikaning ismini yozing.",
+       "answer": [
+        "To‘maris"
+       ]
+      }
+     ],
+     "explanation": "Kir II massagetlar malikasi To‘maris bilan jangda halok bo‘lgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-37",
+     "number": 37,
+     "section": "Siyosiy tarix",
+     "topic": "Arab xalifaligi davri",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Movarounnahrda arablarga qarshi «Oq kiyimlilar» qo‘zg‘oloni bo‘lib o‘tdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Qo‘zg‘olon rahbarining laqabini yozing.",
+       "answer": [
+        "Muqanna"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qo‘zg‘olon nechanchi yilda bostirilgan?",
+       "answer": [
+        "783"
+       ]
+      }
+     ],
+     "explanation": "Muqanna qo‘zg‘oloni 769–783-yillarda bo‘lgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-38",
+     "number": 38,
+     "section": "Siyosiy tarix",
+     "topic": "Temuriylar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1409–1449-yillarda Movarounnahrni Temuriy hukmdor va olim boshqardi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Uning ismini yozing.",
+       "answer": [
+        "Mirzo Ulug‘bek",
+        "Ulug‘bek"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "U pul islohotini nechanchi yilda o‘tkazgan?",
+       "answer": [
+        "1428"
+       ]
+      }
+     ],
+     "explanation": "Mirzo Ulug‘bek 1428-yilda fulus islohotini o‘tkazgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-39",
+     "number": 39,
+     "section": "Siyosiy tarix",
+     "topic": "Shayboniylar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1510-yilda Shayboniyxon jangda halok bo‘ldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jang qaysi shahar yaqinida bo‘lgan?",
+       "answer": [
+        "Marv"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Unga qarshi jang qilgan Eron shohini yozing.",
+       "answer": [
+        "Ismoil Safaviy",
+        "Ismoil I",
+        "Shoh Ismoil"
+       ]
+      }
+     ],
+     "explanation": "Marv jangida Shayboniyxon Eron shohi Ismoil Safaviydan yengilgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-40",
+     "number": 40,
+     "section": "Siyosiy tarix",
+     "topic": "Bosqin davri",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1865-yil 17-iyunda Toshkent bosib olindi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Shahar mudofaasida halok bo‘lgan Qo‘qon lashkarboshisini yozing.",
+       "answer": [
+        "Alimqul"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Toshkentga hujumga boshchilik qilgan rus generalini yozing.",
+       "answer": [
+        "Chernyayev",
+        "Chernyaev"
+       ]
+      }
+     ],
+     "explanation": "Alimqul 9-mayda halok bo‘lgan; hujumga Chernyayev boshchilik qilgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-41",
+     "number": 41,
+     "section": "Siyosiy tarix",
+     "topic": "Istiqlolchilik harakati",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1919-yil 12-oktabrda Farg‘ona Muvaqqat hukumati tuzildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hukumat rahbarini yozing.",
+       "answer": [
+        "Madaminbek"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "U nechanchi yilda halok bo‘lgan?",
+       "answer": [
+        "1920"
+       ]
+      }
+     ],
+     "explanation": "Madaminbek 1920-yilda halok bo‘lgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-42",
+     "number": 42,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: o‘rta asrlar",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "843-yilda Franklar imperiyasi bo‘lib olindi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Shartnoma nomini yozing.",
+       "answer": [
+        "Verden",
+        "Verden shartnomasi"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Imperiya nechta qismga bo‘lingan?",
+       "answer": [
+        "3",
+        "uch",
+        "uchta"
+       ]
+      }
+     ],
+     "explanation": "Verden shartnomasi bilan imperiya uch qismga bo‘lingan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-43",
+     "number": 43,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: yangi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1618–1648-yillarda Yevropada yirik urush bo‘ldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Urush nomini yozing.",
+       "answer": [
+        "O‘ttiz yillik urush",
+        "30 yillik urush"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Uni yakunlagan sulh nomini yozing.",
+       "answer": [
+        "Vestfaliya",
+        "Vestfaliya sulhi"
+       ]
+      }
+     ],
+     "explanation": "O‘ttiz yillik urush Vestfaliya sulhi bilan tugagan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-44",
+     "number": 44,
+     "section": "Siyosiy tarix",
+     "topic": "Jahon tarixi: eng yangi davr",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1989-yil 9-noyabrda Yevropaning bo‘linganlik ramzi yo‘q bo‘ldi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Bu ramz nomini yozing.",
+       "answer": [
+        "Berlin devori"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Germaniya rasman nechanchi yilda birlashgan?",
+       "answer": [
+        "1990"
+       ]
+      }
+     ],
+     "explanation": "Berlin devori 1989-yilda qulagan, Germaniya 1990-yil 3-oktabrda birlashgan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-TAR-3-45",
+     "number": 45,
+     "section": "Ijtimoiy-iqtisodiy tarix",
+     "topic": "Ijtimoiy-iqtisodiy tarix",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "XVI–XIX asrlarda O‘zbek xonliklarida masjid va madrasalar foydasiga ajratilgan maxsus mulk bo‘lgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Bu mulk nomini yozing.",
+       "answer": [
+        "vaqf",
+        "vaqf yerlari",
+        "vaqf mulki"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yer hosilidan olinadigan asosiy soliq nomini yozing.",
+       "answer": [
+        "xiroj"
+       ]
+      }
+     ],
+     "explanation": "Vaqf — diniy muassasalar mulki, xiroj — hosildan olinadigan soliq.",
+     "hint": "text"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3579 @@
+{
+ "note": "Original savollar; tuzilma va manbalar: docs/milliy-sertifikat-reja.md",
+ "variants": [
+  {
+   "id": "1",
+   "questions": [
+    {
+     "id": "MS-KIM-1-1",
+     "number": 1,
+     "section": "Umumiy kimyo",
+     "topic": "Modda miqdori",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "196 g $\\mathrm{H_{2}SO_{4}}$ tarkibidagi barcha atomlar sonini ($\\times10^{23}$) toping. $N_A=6{,}02\\cdot10^{23}$",
+     "options": [
+      "$84{,}28$",
+      "$42{,}14$",
+      "$12{,}04$",
+      "$168{,}56$"
+     ],
+     "answer": 0,
+     "explanation": "$M=98$ g/mol, $\\nu=2$ mol. Bitta molekulada 7 ta atom: $2\\cdot 7\\cdot6{,}02=84{,}28$."
+    },
+    {
+     "id": "MS-KIM-1-2",
+     "number": 2,
+     "section": "Umumiy kimyo",
+     "topic": "Moddaning massa ulushi bo‘yicha formulasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ikki valentli metallning 84 g oksidida 24 g kislorod bor. Metallni aniqlang.",
+     "options": [
+      "kalsiy",
+      "temir",
+      "mis",
+      "xrom"
+     ],
+     "answer": 0,
+     "explanation": "Metallning ekvivalent massasi $\\dfrac{60}{24}\\cdot8=20$, atom massasi $20\\cdot 2\\approx 40$: kalsiy, oksidi $\\mathrm{CaO}$."
+    },
+    {
+     "id": "MS-KIM-1-3",
+     "number": 3,
+     "section": "Umumiy kimyo",
+     "topic": "Atom tuzilishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{SO_{4}^{2-}}$ ionidagi elektronlarning umumiy sonini toping.",
+     "options": [
+      "$52$",
+      "$46$",
+      "$48$",
+      "$50$"
+     ],
+     "answer": 3,
+     "explanation": "Protonlar soni 48. Ion zaryadi $-2$, shuning uchun elektronlar $48+2=50$ ta."
+    },
+    {
+     "id": "MS-KIM-1-4",
+     "number": 4,
+     "section": "Umumiy kimyo",
+     "topic": "Atom tarkibi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "3 mol ${}^{39}_{19}\\mathrm{K}$ izotopidagi neytronlar miqdorini (mol) toping.",
+     "options": [
+      "$57$",
+      "$63$",
+      "$117$",
+      "$60$"
+     ],
+     "answer": 3,
+     "explanation": "Bitta atomda $39-19=20$ neytron: $3\\cdot 20=60$ mol."
+    },
+    {
+     "id": "MS-KIM-1-5",
+     "number": 5,
+     "section": "Umumiy kimyo",
+     "topic": "Kimyoviy bog‘lanish: σ va π bog‘lar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{C_{2}H_{4}}$ molekulasidagi $\\sigma$ va $\\pi$ bog‘lar sonini mos ravishda toping.",
+     "options": [
+      "6; 1",
+      "5; 2",
+      "5; 1",
+      "4; 2"
+     ],
+     "answer": 2,
+     "explanation": "Har bir bog‘da bittadan $\\sigma$-bog‘ bor, qo‘shbog‘da yana bitta, uchbog‘da ikkita $\\pi$-bog‘. Jami 5 ta $\\sigma$, 1 ta $\\pi$."
+    },
+    {
+     "id": "MS-KIM-1-6",
+     "number": 6,
+     "section": "Umumiy kimyo",
+     "topic": "Gazlar aralashmasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hajm jihatdan 60% $\\mathrm{CH_{4}}$ va 40% $\\mathrm{CO_{2}}$ dan iborat aralashmaning vodorodga nisbatan zichligini toping.",
+     "options": [
+      "$27{,}2$",
+      "$6{,}8$",
+      "$13{,}6$",
+      "$15$"
+     ],
+     "answer": 2,
+     "explanation": "$\\bar M=0{,}6\\cdot 16+0{,}4\\cdot 44=27{,}2$, $D_{H_2}=\\dfrac{27{,}2}2=13{,}6$."
+    },
+    {
+     "id": "MS-KIM-1-7",
+     "number": 7,
+     "section": "Umumiy kimyo",
+     "topic": "Kimyoviy reaksiya tezligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Reaksiyaning temperatura koeffitsiyenti 3 ga teng. Temperatura 50 °C dan 90 °C ga oshirilganda reaksiya tezligi necha marta ortadi?",
+     "options": [
+      "$27$",
+      "$64$",
+      "$12$",
+      "$81$"
+     ],
+     "answer": 3,
+     "explanation": "Vant-Goff qoidasi: $\\gamma^{\\Delta t/10}=3^{4}=81$."
+    },
+    {
+     "id": "MS-KIM-1-8",
+     "number": 8,
+     "section": "Umumiy kimyo",
+     "topic": "Boshlang‘ich konsentratsiya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{N_{2}} + \\mathrm{3H_{2}} \\rightleftarrows \\mathrm{2NH_{3}}$ reaksiyasida muvozanat holatida $[N_2]=2$, $[H_2]=1$, $[NH_3]=4$ mol/l. Vodorodning boshlang‘ich konsentratsiyasini (mol/l) toping.",
+     "options": [
+      "$7$",
+      "$4$",
+      "$3$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explanation": "4 mol ammiak uchun $4\\cdot\\frac32=6$ mol $\\mathrm{H_{2}}$ sarflangan: $1+6=7$."
+    },
+    {
+     "id": "MS-KIM-1-9",
+     "number": 9,
+     "section": "Umumiy kimyo",
+     "topic": "Le-Shatelye prinsipi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{N_{2}} + \\mathrm{O_{2}} \\rightleftarrows \\mathrm{2NO - Q}$ muvozanatini (barcha uchuvchan moddalar gaz holatda) o‘ngga siljitadigan sharoitni toping.",
+     "options": [
+      "faqat temperaturani oshirish (bosim ta’sir qilmaydi)",
+      "faqat temperaturani pasaytirish (bosim ta’sir qilmaydi)",
+      "bosimni oshirish va temperaturani pasaytirish",
+      "bosimni pasaytirish va temperaturani oshirish"
+     ],
+     "answer": 0,
+     "explanation": "Bosim ortganda muvozanat gaz mollari kam tomonga, temperatura ortganda endotermik (−Q) tomonga siljiydi."
+    },
+    {
+     "id": "MS-KIM-1-10",
+     "number": 10,
+     "section": "Umumiy kimyo",
+     "topic": "Molyar konsentratsiya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{KOH}$ ning 25% li ($\\rho=1{,}4$ g/ml) eritmasining molyar konsentratsiyasini (mol/l) toping.",
+     "options": [
+      "$6{,}25$",
+      "$12{,}5$",
+      "$3{,}125$",
+      "$9{,}375$"
+     ],
+     "answer": 0,
+     "explanation": "$C=\\dfrac{10\\omega\\rho}M=\\dfrac{10\\cdot 25\\cdot 1{,}4}{56}=6{,}25$ mol/l."
+    },
+    {
+     "id": "MS-KIM-1-11",
+     "number": 11,
+     "section": "Umumiy kimyo",
+     "topic": "Vodorod ko‘rsatkich",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$10^{-4}$ mol/l konsentratsiyali $\\mathrm{HNO_{3}}$ eritmasining pH qiymatini toping ($\\alpha=1$).",
+     "options": [
+      "$10$",
+      "$3$",
+      "$4$",
+      "$5$"
+     ],
+     "answer": 2,
+     "explanation": "$[H^+]=10^{-4}$, $pH=4$."
+    },
+    {
+     "id": "MS-KIM-1-12",
+     "number": 12,
+     "section": "Umumiy kimyo",
+     "topic": "Oksidlanish-qaytarilish reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{Zn} + \\mathrm{H_{2}SO_{4}} \\rightarrow \\mathrm{ZnSO_{4}} + \\mathrm{H_{2}S} + \\mathrm{H_{2}O}$ reaksiyasini tenglashtiring va barcha koeffitsiyentlar yig‘indisini toping.",
+     "options": [
+      "$17$",
+      "$19$",
+      "$18$",
+      "$20$"
+     ],
+     "answer": 2,
+     "explanation": "$\\mathrm{4Zn} + \\mathrm{5H_{2}SO_{4}} \\rightarrow \\mathrm{4ZnSO_{4}} + \\mathrm{H_{2}S} + \\mathrm{4H_{2}O}$. Yig‘indi 18."
+    },
+    {
+     "id": "MS-KIM-1-13",
+     "number": 13,
+     "section": "Umumiy kimyo",
+     "topic": "Elektroliz",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{ZnSO_{4}}$ eritmasidan 0,6 F (Faradey) elektr miqdori o‘tkazildi. Katodda ajralgan rux massasini (g) toping (faqat metall qaytariladi).",
+     "options": [
+      "$19{,}5$",
+      "$78$",
+      "$39$",
+      "$9{,}75$"
+     ],
+     "answer": 0,
+     "explanation": "2 F elektr 65 g rux ajratadi: $m=\\dfrac{65\\cdot 0{,}6}{2}=19{,}5$ g."
+    },
+    {
+     "id": "MS-KIM-1-14",
+     "number": 14,
+     "section": "Anorganik kimyo",
+     "topic": "Oksidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Faqat kislotali oksidlar berilgan qatorni toping.",
+     "options": [
+      "$\\mathrm{NO}$, $\\mathrm{N_{2}O}$, $\\mathrm{P_{2}O_{5}}$",
+      "$\\mathrm{P_{2}O_{5}}$, $\\mathrm{SO_{3}}$, $\\mathrm{BaO}$",
+      "$\\mathrm{CO_{2}}$, $\\mathrm{Al_{2}O_{3}}$, $\\mathrm{SO_{3}}$",
+      "$\\mathrm{N_{2}O_{5}}$, $\\mathrm{SiO_{2}}$, $\\mathrm{CO_{2}}$"
+     ],
+     "answer": 3,
+     "explanation": "Amfoter: $\\mathrm{Al_{2}O_{3}}$, $\\mathrm{ZnO}$, $\\mathrm{Cr_{2}O_{3}}$, $\\mathrm{BeO}$; kislotali: $\\mathrm{SO_{3}}$, $\\mathrm{P_{2}O_{5}}$, $\\mathrm{CO_{2}}$, $\\mathrm{N_{2}O_{5}}$, $\\mathrm{SiO_{2}}$, $\\mathrm{Mn_{2}O_{7}}$; asosli: $\\mathrm{Na_{2}O}$, $\\mathrm{CaO}$, $\\mathrm{K_{2}O}$, $\\mathrm{BaO}$, $\\mathrm{MgO}$; befarq: $\\mathrm{CO}$, $\\mathrm{NO}$, $\\mathrm{N_{2}O}$."
+    },
+    {
+     "id": "MS-KIM-1-15",
+     "number": 15,
+     "section": "Anorganik kimyo",
+     "topic": "Metallarning kislotalar bilan reaksiyasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "54 g alyuminiy mo‘l xlorid kislotada eritildi. Ajralgan vodorod hajmini (l, n.sh.) toping.",
+     "options": [
+      "$134{,}4$",
+      "$44{,}8$",
+      "$33{,}6$",
+      "$67{,}2$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu=2$ mol; $\\mathrm{2Al} + \\mathrm{6HCl} \\rightarrow \\mathrm{2AlCl_{3}} + \\mathrm{3H_{2}}$. $V=3\\cdot22{,}4=67{,}2$ l."
+    },
+    {
+     "id": "MS-KIM-1-16",
+     "number": 16,
+     "section": "Anorganik kimyo",
+     "topic": "Aralashmaga oid masalalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alyuminiy va magniydan iborat 15,6 g aralashma mo‘l xlorid kislotada eritilganda 17,92 l (n.sh.) vodorod ajraldi. Aralashmadagi alyuminiy massasini (g) toping.",
+     "options": [
+      "$10{,}8$",
+      "$9{,}6$",
+      "$4{,}8$",
+      "$5{,}4$"
+     ],
+     "answer": 0,
+     "explanation": "$27x+24y=15{,}6$, $1{,}5x+y=0{,}8$. $x=0{,}4$ mol, $m(Al)=10{,}8$ g."
+    },
+    {
+     "id": "MS-KIM-1-17",
+     "number": 17,
+     "section": "Anorganik kimyo",
+     "topic": "Suvning qattiqligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Umumiy qattiqligi 8 mg-ekv/l bo‘lgan 40 l suvni to‘liq yumshatish uchun necha gramm $\\mathrm{Na_{2}CO_{3}}$ kerak?",
+     "options": [
+      "$8{,}48$",
+      "$12{,}8$",
+      "$33{,}92$",
+      "$16{,}96$"
+     ],
+     "answer": 3,
+     "explanation": "$\\mathrm{Na_{2}CO_{3}}$ ning ekvivalent massasi 53 g: $8\\cdot 40\\cdot10^{-3}\\cdot53=16{,}96$ g."
+    },
+    {
+     "id": "MS-KIM-1-18",
+     "number": 18,
+     "section": "Anorganik kimyo",
+     "topic": "Metallmaslar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Palag‘da tuxum hidli, qo‘rg‘oshin(II) nitrat eritmasi bilan qora cho‘kma beradigan gazni toping.",
+     "options": [
+      "$\\mathrm{NH_{3}}$",
+      "$\\mathrm{HCl}$",
+      "$\\mathrm{H_{2}S}$",
+      "$\\mathrm{SO_{2}}$"
+     ],
+     "answer": 2,
+     "explanation": "Qora cho‘kma — PbS."
+    },
+    {
+     "id": "MS-KIM-1-19",
+     "number": 19,
+     "section": "Anorganik kimyo",
+     "topic": "Anorganik moddalarning genetik bog‘lanishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{Al} \\rightarrow \\mathrm{AlCl_{3}} \\rightarrow \\mathrm{Al(OH)_{3}} \\rightarrow \\mathrm{NaAlO_{2}}$ o‘zgarishlarini ketma-ket amalga oshirish uchun zarur reagent va sharoitlarni toping.",
+     "options": [
+      "xlorid kislota → mo‘l natriy gidroksid → ammiakning suvli eritmasi",
+      "ammiakning suvli eritmasi → xlorid kislota → mo‘l natriy gidroksid",
+      "mo‘l natriy gidroksid → ammiakning suvli eritmasi → xlorid kislota",
+      "xlorid kislota → ammiakning suvli eritmasi → mo‘l natriy gidroksid"
+     ],
+     "answer": 3,
+     "explanation": "Al(OH)₃ ammiakda erimaydi, mo‘l ishqorda eriydi."
+    },
+    {
+     "id": "MS-KIM-1-20",
+     "number": 20,
+     "section": "Organik kimyo",
+     "topic": "Izomerlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Propanal moddasining sinflararo (funksional) izomerini toping.",
+     "options": [
+      "fruktoza",
+      "butadiyen-1,3",
+      "metilformiat",
+      "atseton (propanon)"
+     ],
+     "answer": 3,
+     "explanation": "Propanal va atseton (propanon) molekulyar formulasi bir xil, funksional guruhlari har xil."
+    },
+    {
+     "id": "MS-KIM-1-21",
+     "number": 21,
+     "section": "Organik kimyo",
+     "topic": "Organik moddalar nomenklaturasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CH_3-CH(CH_3)-COOH}$ moddasining sistematik nomini toping.",
+     "options": [
+      "2-metilbutan kislota",
+      "butan kislota",
+      "propan kislota",
+      "2-metilpropan kislota"
+     ],
+     "answer": 3,
+     "explanation": "Eng uzun zanjir va funksional guruh o‘rni bo‘yicha: 2-metilpropan kislota."
+    },
+    {
+     "id": "MS-KIM-1-22",
+     "number": 22,
+     "section": "Organik kimyo",
+     "topic": "Alkanlar: formulani topish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alkan to‘liq yondirilganda 52,8 g $\\mathrm{CO_{2}}$ va 28,8 g suv hosil bo‘ldi. Alkan formulasini toping.",
+     "options": [
+      "$\\mathrm{C_{5}H_{12}}$",
+      "$\\mathrm{C_{2}H_{6}}$",
+      "$\\mathrm{C_{3}H_{6}}$",
+      "$\\mathrm{C_{3}H_{8}}$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu(CO_2)=1{,}2$, $\\nu(H_2O)=1{,}6$ mol. Alkanda $\\nu(alkan)=\\nu(H_2O)-\\nu(CO_2)=0{,}4$, $n=3$."
+    },
+    {
+     "id": "MS-KIM-1-23",
+     "number": 23,
+     "section": "Organik kimyo",
+     "topic": "Alkenlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "8,4 g alken 32 g bromni biriktirib oldi. Alkenni toping.",
+     "options": [
+      "eten",
+      "buten",
+      "propen",
+      "penten"
+     ],
+     "answer": 2,
+     "explanation": "$\\nu(Br_2)=0{,}2$ mol, $M=\\dfrac{8{,}4}{0{,}2}=42$, $14n=42$, $n=3$."
+    },
+    {
+     "id": "MS-KIM-1-24",
+     "number": 24,
+     "section": "Organik kimyo",
+     "topic": "Benzolning olinishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "84 l (n.sh.) atsetilenning trimerlanishidan 60% unum bilan necha gramm benzol olinadi?",
+     "options": [
+      "$19{,}5$",
+      "$97{,}5$",
+      "$58{,}5$",
+      "$175{,}5$"
+     ],
+     "answer": 2,
+     "explanation": "$\\mathrm{3C_{2}H_{2}} \\rightarrow \\mathrm{C_{6}H_{6}}$; nazariy $1{,}25\\cdot78=97{,}5$ g, amalda $58{,}5$ g."
+    },
+    {
+     "id": "MS-KIM-1-25",
+     "number": 25,
+     "section": "Organik kimyo",
+     "topic": "Spirtlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "70,4 g to‘yingan bir atomli spirt mo‘l natriy bilan ta’sirlashganda 8,96 l (n.sh.) vodorod ajraldi. Spirtni toping.",
+     "options": [
+      "metanol",
+      "propanol",
+      "butanol",
+      "pentanol"
+     ],
+     "answer": 3,
+     "explanation": "$\\mathrm{2ROH} + \\mathrm{2Na} \\rightarrow \\mathrm{2RONa} + \\mathrm{H_{2}}$: $\\nu(ROH)=2\\cdot 0{,}4=0{,}8$ mol, $M=88$, $14n+18=88$, $n=5$."
+    },
+    {
+     "id": "MS-KIM-1-26",
+     "number": 26,
+     "section": "Organik kimyo",
+     "topic": "Aldegidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "51,6 g to‘yingan bir asosli aldegid kumush oksidining ammiakdagi eritmasi bilan qizdirilganda 129,6 g kumush cho‘kdi. Aldegidni toping.",
+     "options": [
+      "pentanal",
+      "butanal",
+      "geksanal",
+      "etanal"
+     ],
+     "answer": 0,
+     "explanation": "1 mol aldegid 2 mol $\\mathrm{Ag}$ beradi: $\\nu=\\dfrac{129{,}6}{216}=0{,}6$ mol, $M=86$, $n=5$."
+    },
+    {
+     "id": "MS-KIM-1-27",
+     "number": 27,
+     "section": "Organik kimyo",
+     "topic": "Karbon kislotalar va murakkab efirlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "42 g sirka kislota mo‘l etanol bilan eterifikatsiyalandi. Reaksiya unumi 75% bo‘lsa, necha gramm etilasetat hosil bo‘ladi?",
+     "options": [
+      "$92{,}4$",
+      "$61{,}6$",
+      "$31{,}5$",
+      "$46{,}2$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu=0{,}7$ mol, nazariy $61{,}6$ g, amalda $46{,}2$ g."
+    },
+    {
+     "id": "MS-KIM-1-28",
+     "number": 28,
+     "section": "Organik kimyo",
+     "topic": "Kraxmal va sellyuloza",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Nisbiy molekulyar massasi 291600 bo‘lgan sellyuloza makromolekulasida nechta glyukoza qoldig‘i bor?",
+     "options": [
+      "$1620$",
+      "$900$",
+      "$1800$",
+      "$3600$"
+     ],
+     "answer": 2,
+     "explanation": "Bitta zveno $\\mathrm{C_{6}H_{10}O_{5}}$, $M=162$: $291600:162=1800$."
+    },
+    {
+     "id": "MS-KIM-1-29",
+     "number": 29,
+     "section": "Organik kimyo",
+     "topic": "Azotli organik birikmalar va polimerlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Aminokislotalar nima uchun amfoter?",
+     "options": [
+      "tarkibida ham amino-, ham karboksil guruh bor",
+      "peptid bog‘ hosil qiladi",
+      "suvda yaxshi eriydi",
+      "molekulyar massasi katta"
+     ],
+     "answer": 0,
+     "explanation": "NH₂ asosli, COOH kislotali xossa beradi."
+    },
+    {
+     "id": "MS-KIM-1-30",
+     "number": 30,
+     "section": "Kimyoviy tahlil",
+     "topic": "Ionlarga sifat reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Eritmaga $\\mathrm{OH^{-}}$ ioni qo‘shilganda kuzatilgan belgi: yashil, havoda qo‘ng‘irlashadigan cho‘kma. Eritmada qaysi ion bo‘lgan?",
+     "options": [
+      "$\\mathrm{Fe^{3+}}$",
+      "$\\mathrm{Fe^{2+}}$",
+      "$\\mathrm{Cl^{-}}$",
+      "$\\mathrm{Cu^{2+}}$"
+     ],
+     "answer": 1,
+     "explanation": "$\\mathrm{Fe^{2+}}$ ionining sifat reaksiyasi: $\\mathrm{OH^{-}}$ bilan yashil, havoda qo‘ng‘irlashadigan cho‘kma."
+    },
+    {
+     "id": "MS-KIM-1-31",
+     "number": 31,
+     "section": "Kimyoviy tahlil",
+     "topic": "Aralashmalarni ajratish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Suv va benzin aralashmasini qaysi usul bilan ajratish eng qulay?",
+     "options": [
+      "ajratgich voronkasi yordamida",
+      "sublimatsiya (haydash) yo‘li bilan",
+      "fraksiyali haydash (distillash) yo‘li bilan",
+      "magnit yordamida"
+     ],
+     "answer": 0,
+     "explanation": "Sababi: suyuqliklar bir-birida erimaydi, zichligi har xil."
+    },
+    {
+     "id": "MS-KIM-1-32",
+     "number": 32,
+     "section": "Kimyoviy tahlil",
+     "topic": "Berilgan konsentratsiyali eritma tayyorlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "350 g 5% li sulfat kislota eritmasini tayyorlash uchun 50% li eritmadan necha gramm olish kerak?",
+     "options": [
+      "$17{,}5$",
+      "$315$",
+      "$70$",
+      "$35$"
+     ],
+     "answer": 3,
+     "explanation": "Kerakli kislota $350\\cdot 0{,}05=17{,}5$ g; $\\dfrac{17{,}5}{0{,}5}=35$ g. Kislota suvga quyiladi, aksincha emas."
+    },
+    {
+     "id": "MS-KIM-1-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Organik moddalarni aniqlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Moddalar (33–35) va ularni aniqlaydigan reaktivlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Glitserinni aniqlashda qaysi reaktiv ishlatiladi?",
+     "options": [
+      "bromli suv (rangsizlanadi)",
+      "$\\mathrm{Ag_{2}O}$ ning ammiakdagi eritmasi (kumush ko‘zgu)",
+      "$\\mathrm{Na_{2}CO_{3}}$ eritmasi (gaz ajraladi)",
+      "$\\mathrm{FeCl_{3}}$ eritmasi (binafsha rang)",
+      "yodning spirtli eritmasi (ko‘k rang)",
+      "$\\mathrm{Cu(OH)_{2}}$ (to‘q ko‘k eritma, qizdirilmaydi)"
+     ],
+     "answer": 5,
+     "explanation": "Glitserin: $\\mathrm{Cu(OH)_{2}}$ (to‘q ko‘k eritma, qizdirilmaydi)."
+    },
+    {
+     "id": "MS-KIM-1-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Organik moddalarni aniqlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Moddalar (33–35) va ularni aniqlaydigan reaktivlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Sirka kislotani aniqlashda qaysi reaktiv ishlatiladi?",
+     "options": [
+      "bromli suv (rangsizlanadi)",
+      "$\\mathrm{Ag_{2}O}$ ning ammiakdagi eritmasi (kumush ko‘zgu)",
+      "$\\mathrm{Na_{2}CO_{3}}$ eritmasi (gaz ajraladi)",
+      "$\\mathrm{FeCl_{3}}$ eritmasi (binafsha rang)",
+      "yodning spirtli eritmasi (ko‘k rang)",
+      "$\\mathrm{Cu(OH)_{2}}$ (to‘q ko‘k eritma, qizdirilmaydi)"
+     ],
+     "answer": 2,
+     "explanation": "Sirka kislota: $\\mathrm{Na_{2}CO_{3}}$ eritmasi (gaz ajraladi)."
+    },
+    {
+     "id": "MS-KIM-1-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Organik moddalarni aniqlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Moddalar (33–35) va ularni aniqlaydigan reaktivlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Etilenni aniqlashda qaysi reaktiv ishlatiladi?",
+     "options": [
+      "bromli suv (rangsizlanadi)",
+      "$\\mathrm{Ag_{2}O}$ ning ammiakdagi eritmasi (kumush ko‘zgu)",
+      "$\\mathrm{Na_{2}CO_{3}}$ eritmasi (gaz ajraladi)",
+      "$\\mathrm{FeCl_{3}}$ eritmasi (binafsha rang)",
+      "yodning spirtli eritmasi (ko‘k rang)",
+      "$\\mathrm{Cu(OH)_{2}}$ (to‘q ko‘k eritma, qizdirilmaydi)"
+     ],
+     "answer": 0,
+     "explanation": "Etilen: bromli suv (rangsizlanadi)."
+    },
+    {
+     "id": "MS-KIM-1-36",
+     "number": 36,
+     "section": "Umumiy kimyo",
+     "topic": "Termokimyoviy hisoblar",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "1 mol azotdan ammiak hosil bo‘lganda 92 kJ issiqlik ajraladi. 63 g azot sarflanganda necha kJ issiqlik ajraladi?",
+     "answer": [
+      "207"
+     ],
+     "explanation": "$\\nu=2{,}25$ mol, $Q=2{,}25\\cdot 92=207$ kJ."
+    },
+    {
+     "id": "MS-KIM-1-37",
+     "number": 37,
+     "section": "Umumiy kimyo",
+     "topic": "Eritmalarni aralashtirish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "50 g 10% li eritmani 26% li qilish uchun unga necha gramm 30% li eritma qo‘shish kerak?",
+     "answer": [
+      "200"
+     ],
+     "explanation": "$50\\cdot 10+30x=26(50+x)$, $x=200$ g."
+    },
+    {
+     "id": "MS-KIM-1-38",
+     "number": 38,
+     "section": "Anorganik kimyo",
+     "topic": "Metallni siqib chiqarish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "Temir plastinka $\\mathrm{CuSO_{4}}$ eritmasiga botirildi. Biroz vaqtdan so‘ng plastinka massasi 9,6 g ga ortdi. Plastinkaga o‘tirgan mis massasini (g) toping.",
+     "answer": [
+      "76.8"
+     ],
+     "explanation": "1 mol $\\mathrm{Fe}$ (56 g) eriganda 1 mol $\\mathrm{Cu}$ (64 g) ajraladi, farq 8 g. $\\dfrac{9{,}6}8\\cdot64=76{,}8$ g."
+    },
+    {
+     "id": "MS-KIM-1-39",
+     "number": 39,
+     "section": "Organik kimyo",
+     "topic": "Uglevodorod formulasini topish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "28 g uglevodorod to‘liq yondirilganda 88 g $\\mathrm{CO_{2}}$ hosil bo‘ldi. Uning bug‘i vodorodga nisbatan 28 marta og‘ir. Uglevodorod molekulasidagi vodorod atomlari sonini toping.",
+     "answer": [
+      "8"
+     ],
+     "explanation": "$M=56$, $\\nu=0{,}5$ mol, $\\nu(C)=2$, ya’ni $C_{4}$. $56-12\\cdot 4=8$: $\\mathrm{C_{4}H_{8}}$."
+    },
+    {
+     "id": "MS-KIM-1-40",
+     "number": 40,
+     "section": "Organik kimyo",
+     "topic": "Fenol va spirtlar aralashmasi",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "Fenol va etanoldan iborat 51,6 g aralashmaga mo‘l bromli suv qo‘shilganda 165,5 g 2,4,6-tribromfenol ($M=331$) cho‘kdi. Aralashmadagi etanol massasini (g) toping.",
+     "answer": [
+      "4.6"
+     ],
+     "explanation": "Etanol bromli suv bilan reaksiyaga kirishmaydi. $\\nu(fenol)=0{,}5$ mol $=47$ g; etanol $51{,}6-47=4{,}6$ g."
+    },
+    {
+     "id": "MS-KIM-1-41",
+     "number": 41,
+     "section": "Yozma ish",
+     "topic": "Umumiy kimyo: yozma ish",
+     "weights": [
+      7,
+      5,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "32,5 g rux 20% li sulfat kislotaning kerakli (stexiometrik) miqdorida to‘liq eritildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Sarflangan kislota eritmasining massasini (g) toping.",
+       "answer": [
+        "245"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ajralgan gaz hajmini (l, n.sh.) toping.",
+       "answer": [
+        "11.2"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Reaksiyadan keyingi eritma massasini (g) toping.",
+       "answer": [
+        "276.5"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Hosil bo‘lgan eritmadagi tuzning massa ulushini (%) toping. Javobni 0,1 gacha yaxlitlang.",
+       "answer": [
+        "29.1"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{Zn} + \\mathrm{H_{2}SO_{4}} \\rightarrow \\mathrm{ZnSO_{4}} + \\mathrm{H_{2}}$; $\\nu=0{,}5$ mol; $m=\\dfrac{98\\cdot 0{,}5}{0{,}2}=245$ g. b) $V=0{,}5\\cdot22{,}4=11{,}2$ l. c) $32{,}5+245-1=276{,}5$ g (vodorod chiqib ketadi). d) $\\omega=\\dfrac{161\\cdot 0{,}5}{276{,}5}\\cdot100\\%\\approx 29{,}1\\%$."
+    },
+    {
+     "id": "MS-KIM-1-42",
+     "number": 42,
+     "section": "Yozma ish",
+     "topic": "Organik kimyo: yozma ish",
+     "weights": [
+      6,
+      6,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "20,16 l (n.sh.) etilen kislota katalizatori ishtirokida suv bilan ta’sirlashtirildi (gidratlanish). Reaksiyalar to‘liq boradi deb hisoblang.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hosil bo‘lgan organik moddaning nomini yozing.",
+       "answer": [
+        "etanol",
+        "etil spirt",
+        "C2H5OH"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shu moddaning massasini (g) toping.",
+       "answer": [
+        "41.4"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "U mo‘l natriy bilan ta’sirlashganda ajraladigan vodorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "10.08"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Dastlabki alkenni to‘liq yondirish uchun zarur kislorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "60.48"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{C_{2}H_{4}} + \\mathrm{H_{2}O} \\rightarrow \\mathrm{C_{2}H_{5}OH}$. b) $0{,}9\\cdot 46=41{,}4$ g. c) 2 mol spirtdan 1 mol $\\mathrm{H_{2}}$: $0{,}45\\cdot22{,}4=10{,}08$ l. d) 1 mol $\\mathrm{C_{2}H_{4}}$ uchun $3$ mol $\\mathrm{O_{2}}$: $60{,}48$ l.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-KIM-1-43",
+     "number": 43,
+     "section": "Yozma ish",
+     "topic": "Anorganik kimyo: yozma ish",
+     "weights": [
+      8,
+      5,
+      7,
+      5
+     ],
+     "type": "written",
+     "text": "$\\mathrm{Na_{2}CO_{3}}$ va $\\mathrm{NaHCO_{3}}$ dan iborat 44,2 g aralashma doimiy massagacha qizdirilganda massasi 12,4 g ga kamaydi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Aralashmadagi $\\mathrm{NaHCO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "33.6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Aralashmadagi $\\mathrm{Na_{2}CO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "10.6"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Dastlabki aralashma mo‘l xlorid kislotada eritilganda ajraladigan $\\mathrm{CO_{2}}$ hajmini (l, n.sh.) toping.",
+       "answer": [
+        "11.2"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Shunda hosil bo‘lgan natriy xlorid massasini (g) toping.",
+       "answer": [
+        "35.1"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{2NaHCO_{3}} \\rightarrow \\mathrm{Na_{2}CO_{3}} + \\mathrm{CO_{2}} + \\mathrm{H_{2}O}$: 168 g tuzdan 62 g uchadi. $\\dfrac{12{,}4\\cdot168}{62}=33{,}6$ g. b) $44{,}2-33{,}6=10{,}6$ g. c) Har ikkala tuzdan 1 mol dan: $(0{,}1+0{,}4)\\cdot22{,}4=11{,}2$ l. d) $(2\\cdot 0{,}1+0{,}4)\\cdot58{,}5=35{,}1$ g."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "questions": [
+    {
+     "id": "MS-KIM-2-1",
+     "number": 1,
+     "section": "Umumiy kimyo",
+     "topic": "Modda miqdori",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "158 g $\\mathrm{KMnO_{4}}$ tarkibidagi barcha atomlar sonini ($\\times10^{23}$) toping. $N_A=6{,}02\\cdot10^{23}$",
+     "options": [
+      "$36{,}12$",
+      "$18{,}06$",
+      "$6{,}02$",
+      "$72{,}24$"
+     ],
+     "answer": 0,
+     "explanation": "$M=158$ g/mol, $\\nu=1$ mol. Bitta molekulada 6 ta atom: $1\\cdot 6\\cdot6{,}02=36{,}12$."
+    },
+    {
+     "id": "MS-KIM-2-2",
+     "number": 2,
+     "section": "Umumiy kimyo",
+     "topic": "Moddaning massa ulushi bo‘yicha formulasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Uch valentli metallning 85 g oksidida 40 g kislorod bor. Metallni aniqlang.",
+     "options": [
+      "magniy",
+      "xrom",
+      "alyuminiy",
+      "temir"
+     ],
+     "answer": 2,
+     "explanation": "Metallning ekvivalent massasi $\\dfrac{45}{40}\\cdot8=9$, atom massasi $9\\cdot 3\\approx 27$: alyuminiy, oksidi $\\mathrm{Al_{2}O_{3}}$."
+    },
+    {
+     "id": "MS-KIM-2-3",
+     "number": 3,
+     "section": "Umumiy kimyo",
+     "topic": "Atom tuzilishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{H_{3}O^{+}}$ ionidagi elektronlarning umumiy sonini toping.",
+     "options": [
+      "$12$",
+      "$10$",
+      "$11$",
+      "$8$"
+     ],
+     "answer": 1,
+     "explanation": "Protonlar soni 11. Ion zaryadi $+1$, shuning uchun elektronlar $11-1=10$ ta."
+    },
+    {
+     "id": "MS-KIM-2-4",
+     "number": 4,
+     "section": "Umumiy kimyo",
+     "topic": "Elektron konfiguratsiya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Atomining tashqi qavatlari elektron formulasi $\\ldots 3d^{10}4s^24p^5$ bilan tugaydigan elementni toping.",
+     "options": [
+      "brom",
+      "mis",
+      "kalsiy",
+      "xrom"
+     ],
+     "answer": 0,
+     "explanation": "Bu brom: 4-davr, VII guruh."
+    },
+    {
+     "id": "MS-KIM-2-5",
+     "number": 5,
+     "section": "Umumiy kimyo",
+     "topic": "Gibridlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Markaziy atomi (uglerod birikmalarida — uglerod atomi) $\\mathrm{BF_{3}}$ dagi kabi gibridlangan moddani toping.",
+     "options": [
+      "$\\mathrm{C_{2}H_{4}}$",
+      "$\\mathrm{BeCl_{2}}$",
+      "$\\mathrm{CO_{2}}$",
+      "$\\mathrm{CH_{4}}$"
+     ],
+     "answer": 0,
+     "explanation": "$\\mathrm{BF_{3}}$ da $sp^2$-gibridlanish (yassi uchburchak); $\\mathrm{C_{2}H_{4}}$ da ham shunday."
+    },
+    {
+     "id": "MS-KIM-2-6",
+     "number": 6,
+     "section": "Umumiy kimyo",
+     "topic": "Gazlar aralashmasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hajm jihatdan 80% $\\mathrm{CO_{2}}$ va 20% $\\mathrm{SO_{2}}$ dan iborat aralashmaning vodorodga nisbatan zichligini toping.",
+     "options": [
+      "$48$",
+      "$12$",
+      "$24$",
+      "$27$"
+     ],
+     "answer": 2,
+     "explanation": "$\\bar M=0{,}8\\cdot 44+0{,}2\\cdot 64=48$, $D_{H_2}=\\dfrac{48}2=24$."
+    },
+    {
+     "id": "MS-KIM-2-7",
+     "number": 7,
+     "section": "Umumiy kimyo",
+     "topic": "Massalar ta’siri qonuni",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{2SO_{2}} + \\mathrm{O_{2}} \\rightarrow \\mathrm{2SO_{3}}$ gaz fazadagi oddiy reaksiyada sistema bosimi 2 marta oshirilsa, to‘g‘ri reaksiya tezligi necha marta ortadi?",
+     "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explanation": "Har bir modda konsentratsiyasi 2 marta ortadi, konsentratsiyalar darajalari yig‘indisi 3: $2^{3}=8$."
+    },
+    {
+     "id": "MS-KIM-2-8",
+     "number": 8,
+     "section": "Umumiy kimyo",
+     "topic": "Kimyoviy muvozanat",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{H_{2}} + \\mathrm{I_{2}} \\rightleftarrows \\mathrm{2HI}$ sistemasida muvozanat konsentratsiyalari $[H_2]=5$, $[I_2]=2$, $[HI]=6$ mol/l. Muvozanat konstantasini toping.",
+     "options": [
+      "$7{,}2$",
+      "$3{,}6$",
+      "$0{,}6$",
+      "$1{,}8$"
+     ],
+     "answer": 1,
+     "explanation": "$K=\\dfrac{[HI]^2}{[H_2][I_2]}=\\dfrac{36}{10}=3{,}6$."
+    },
+    {
+     "id": "MS-KIM-2-9",
+     "number": 9,
+     "section": "Umumiy kimyo",
+     "topic": "Le-Shatelye prinsipi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CaCO_{3}} \\rightleftarrows \\mathrm{CaO} + \\mathrm{CO_{2} - Q}$ muvozanatini (barcha uchuvchan moddalar gaz holatda) o‘ngga siljitadigan sharoitni toping.",
+     "options": [
+      "bosimni pasaytirish va temperaturani oshirish",
+      "faqat temperaturani pasaytirish (bosim ta’sir qilmaydi)",
+      "bosimni oshirish va temperaturani pasaytirish",
+      "faqat temperaturani oshirish (bosim ta’sir qilmaydi)"
+     ],
+     "answer": 0,
+     "explanation": "Bosim ortganda muvozanat gaz mollari kam tomonga, temperatura ortganda endotermik (−Q) tomonga siljiydi."
+    },
+    {
+     "id": "MS-KIM-2-10",
+     "number": 10,
+     "section": "Umumiy kimyo",
+     "topic": "Eritma konsentratsiyasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "62,5 g $\\mathrm{CuSO_{4}\\cdot 5H_{2}O}$ kristallogidrati 187,5 g suvda eritildi. Hosil bo‘lgan eritmadagi tuzning massa ulushini (%) toping.",
+     "options": [
+      "$16$",
+      "$25$",
+      "$32$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explanation": "Kristallogidratda $0{,}25$ mol, ya’ni $40$ g suvsiz tuz bor. $\\omega=\\dfrac{40}{250}\\cdot100\\%=16\\%$."
+    },
+    {
+     "id": "MS-KIM-2-11",
+     "number": 11,
+     "section": "Umumiy kimyo",
+     "topic": "Elektrolitik dissotsilanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "0,3 mol $\\mathrm{Na_{2}SO_{4}}$ suvda to‘liq dissotsilanganda jami necha mol ion hosil bo‘ladi?",
+     "options": [
+      "$0{,}3$",
+      "$0{,}9$",
+      "$1{,}2$",
+      "$0{,}6$"
+     ],
+     "answer": 1,
+     "explanation": "Bitta formula birligi 3 ta ion beradi: $0{,}3\\cdot 3=0{,}9$ mol."
+    },
+    {
+     "id": "MS-KIM-2-12",
+     "number": 12,
+     "section": "Umumiy kimyo",
+     "topic": "Oksidlanish-qaytarilish reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{K_{2}Cr_{2}O_{7}} + \\mathrm{HCl} \\rightarrow \\mathrm{CrCl_{3}} + \\mathrm{KCl} + \\mathrm{Cl_{2}} + \\mathrm{H_{2}O}$ reaksiyasini tenglashtiring va barcha koeffitsiyentlar yig‘indisini toping.",
+     "options": [
+      "$29$",
+      "$31$",
+      "$30$",
+      "$28$"
+     ],
+     "answer": 0,
+     "explanation": "$\\mathrm{K_{2}Cr_{2}O_{7}} + \\mathrm{14HCl} \\rightarrow \\mathrm{2CrCl_{3}} + \\mathrm{2KCl} + \\mathrm{3Cl_{2}} + \\mathrm{7H_{2}O}$. Yig‘indi 29."
+    },
+    {
+     "id": "MS-KIM-2-13",
+     "number": 13,
+     "section": "Umumiy kimyo",
+     "topic": "Elektroliz",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CuSO_{4}}$ eritmasidan 1,1 F (Faradey) elektr miqdori o‘tkazildi. Katodda ajralgan mis massasini (g) toping (faqat metall qaytariladi).",
+     "options": [
+      "$17{,}6$",
+      "$70{,}4$",
+      "$35{,}2$",
+      "$140{,}8$"
+     ],
+     "answer": 2,
+     "explanation": "2 F elektr 64 g mis ajratadi: $m=\\dfrac{64\\cdot 1{,}1}{2}=35{,}2$ g."
+    },
+    {
+     "id": "MS-KIM-2-14",
+     "number": 14,
+     "section": "Anorganik kimyo",
+     "topic": "Oksidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Faqat amfoter oksidlar berilgan qatorni toping.",
+     "options": [
+      "$\\mathrm{N_{2}O}$, $\\mathrm{CO}$, $\\mathrm{ZnO}$",
+      "$\\mathrm{ZnO}$, $\\mathrm{BeO}$, $\\mathrm{Al_{2}O_{3}}$",
+      "$\\mathrm{BeO}$, $\\mathrm{SO_{3}}$, $\\mathrm{Al_{2}O_{3}}$",
+      "$\\mathrm{ZnO}$, $\\mathrm{K_{2}O}$, $\\mathrm{BeO}$"
+     ],
+     "answer": 1,
+     "explanation": "Amfoter: $\\mathrm{Al_{2}O_{3}}$, $\\mathrm{ZnO}$, $\\mathrm{Cr_{2}O_{3}}$, $\\mathrm{BeO}$; kislotali: $\\mathrm{SO_{3}}$, $\\mathrm{P_{2}O_{5}}$, $\\mathrm{CO_{2}}$, $\\mathrm{N_{2}O_{5}}$, $\\mathrm{SiO_{2}}$, $\\mathrm{Mn_{2}O_{7}}$; asosli: $\\mathrm{Na_{2}O}$, $\\mathrm{CaO}$, $\\mathrm{K_{2}O}$, $\\mathrm{BaO}$, $\\mathrm{MgO}$; befarq: $\\mathrm{CO}$, $\\mathrm{NO}$, $\\mathrm{N_{2}O}$."
+    },
+    {
+     "id": "MS-KIM-2-15",
+     "number": 15,
+     "section": "Anorganik kimyo",
+     "topic": "Metallarning kislotalar bilan reaksiyasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "33,6 g temir mo‘l xlorid kislotada eritildi. Ajralgan vodorod hajmini (l, n.sh.) toping.",
+     "options": [
+      "$13{,}44$",
+      "$20{,}16$",
+      "$26{,}88$",
+      "$6{,}72$"
+     ],
+     "answer": 0,
+     "explanation": "$\\nu=0{,}6$ mol; $\\mathrm{Fe} + \\mathrm{2HCl} \\rightarrow \\mathrm{FeCl_{2}} + \\mathrm{H_{2}}$. $V=0{,}6\\cdot22{,}4=13{,}44$ l."
+    },
+    {
+     "id": "MS-KIM-2-16",
+     "number": 16,
+     "section": "Anorganik kimyo",
+     "topic": "Aralashmaga oid masalalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alyuminiy va magniydan iborat 23,1 g aralashma mo‘l xlorid kislotada eritilganda 25,76 l (n.sh.) vodorod ajraldi. Aralashmadagi alyuminiy massasini (g) toping.",
+     "options": [
+      "$12$",
+      "$9{,}6$",
+      "$10{,}8$",
+      "$13{,}5$"
+     ],
+     "answer": 3,
+     "explanation": "$27x+24y=23{,}1$, $1{,}5x+y=1{,}15$. $x=0{,}5$ mol, $m(Al)=13{,}5$ g."
+    },
+    {
+     "id": "MS-KIM-2-17",
+     "number": 17,
+     "section": "Anorganik kimyo",
+     "topic": "Ishqoriy-yer metallari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Tarkibida 20% begona jinslar bo‘lgan 112,5 g ohaktosh to‘liq parchalandi. Ajralgan $\\mathrm{CO_{2}}$ hajmini (l, n.sh.) toping.",
+     "options": [
+      "$16{,}128$",
+      "$25{,}2$",
+      "$20{,}16$",
+      "$40{,}32$"
+     ],
+     "answer": 2,
+     "explanation": "Sof $\\mathrm{CaCO_{3}}$: $112{,}5\\cdot0{,}8=90$ g $=0{,}9$ mol. $V=0{,}9\\cdot22{,}4=20{,}16$ l."
+    },
+    {
+     "id": "MS-KIM-2-18",
+     "number": 18,
+     "section": "Anorganik kimyo",
+     "topic": "Metallmaslar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Qaysi gaz suvda juda yaxshi eriydi, eritmasi fenolftaleinni pushti rangga kiritadi?",
+     "options": [
+      "$\\mathrm{NH_{3}}$",
+      "$\\mathrm{H_{2}S}$",
+      "$\\mathrm{CO_{2}}$",
+      "$\\mathrm{HCl}$"
+     ],
+     "answer": 0,
+     "explanation": "Ammiak suvda ishqoriy muhit hosil qiladi."
+    },
+    {
+     "id": "MS-KIM-2-19",
+     "number": 19,
+     "section": "Anorganik kimyo",
+     "topic": "Mineral o‘g‘itlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ekin maydoniga 56 kg azot berish kerak. Buning uchun necha kg $\\mathrm{CO(NH_{2})_{2}}$ zarur?",
+     "options": [
+      "$60$",
+      "$120$",
+      "$240$",
+      "$130$"
+     ],
+     "answer": 1,
+     "explanation": "Azotning massa ulushi $\\dfrac{28}{60}$; $m=56:\\dfrac{28}{60}=120$ kg."
+    },
+    {
+     "id": "MS-KIM-2-20",
+     "number": 20,
+     "section": "Organik kimyo",
+     "topic": "Izomeriya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{C_{6}H_{14}}$ tarkibli alkanning nechta tuzilish izomeri bor?",
+     "options": [
+      "$5$",
+      "$4$",
+      "$6$",
+      "$7$"
+     ],
+     "answer": 0,
+     "explanation": "Izomerlari: n-geksan, 2- va 3-metilpentan, 2,2- va 2,3-dimetilbutan."
+    },
+    {
+     "id": "MS-KIM-2-21",
+     "number": 21,
+     "section": "Organik kimyo",
+     "topic": "Organik moddalar nomenklaturasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CH_3-CO-CH_3}$ moddasining sistematik nomini toping.",
+     "options": [
+      "propanon",
+      "propanol-2",
+      "metilasetat",
+      "propanal"
+     ],
+     "answer": 0,
+     "explanation": "Eng uzun zanjir va funksional guruh o‘rni bo‘yicha: propanon."
+    },
+    {
+     "id": "MS-KIM-2-22",
+     "number": 22,
+     "section": "Organik kimyo",
+     "topic": "Alkanlar: formulani topish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alkan to‘liq yondirilganda 140,8 g $\\mathrm{CO_{2}}$ va 64,8 g suv hosil bo‘ldi. Alkan formulasini toping.",
+     "options": [
+      "$\\mathrm{C_{8}H_{16}}$",
+      "$\\mathrm{C_{10}H_{22}}$",
+      "$\\mathrm{C_{7}H_{16}}$",
+      "$\\mathrm{C_{8}H_{18}}$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu(CO_2)=3{,}2$, $\\nu(H_2O)=3{,}6$ mol. Alkanda $\\nu(alkan)=\\nu(H_2O)-\\nu(CO_2)=0{,}4$, $n=8$."
+    },
+    {
+     "id": "MS-KIM-2-23",
+     "number": 23,
+     "section": "Organik kimyo",
+     "topic": "Alkenlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "16,8 g alken 64 g bromni biriktirib oldi. Alkenni toping.",
+     "options": [
+      "eten",
+      "geksen",
+      "propen",
+      "buten"
+     ],
+     "answer": 2,
+     "explanation": "$\\nu(Br_2)=0{,}4$ mol, $M=\\dfrac{16{,}8}{0{,}4}=42$, $14n=42$, $n=3$."
+    },
+    {
+     "id": "MS-KIM-2-24",
+     "number": 24,
+     "section": "Organik kimyo",
+     "topic": "Alkinlar va aromatik uglevodorodlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Tarkibida 100% $\\mathrm{CaC_{2}}$ bo‘lgan 51,2 g texnik kalsiy karbiddan necha litr (n.sh.) atsetilen olinadi?",
+     "options": [
+      "$17{,}92$",
+      "$35{,}84$",
+      "$8{,}96$",
+      "$26{,}88$"
+     ],
+     "answer": 0,
+     "explanation": "$\\mathrm{CaC_{2}} + \\mathrm{2H_{2}O} \\rightarrow \\mathrm{C_{2}H_{2}} + \\mathrm{Ca(OH)_{2}}$; $\\nu=0{,}8$ mol, $V=17{,}92$ l."
+    },
+    {
+     "id": "MS-KIM-2-25",
+     "number": 25,
+     "section": "Organik kimyo",
+     "topic": "Spirtlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "12 g to‘yingan bir atomli spirt mo‘l natriy bilan ta’sirlashganda 2,24 l (n.sh.) vodorod ajraldi. Spirtni toping.",
+     "options": [
+      "butanol",
+      "pentanol",
+      "propanol",
+      "etanol"
+     ],
+     "answer": 2,
+     "explanation": "$\\mathrm{2ROH} + \\mathrm{2Na} \\rightarrow \\mathrm{2RONa} + \\mathrm{H_{2}}$: $\\nu(ROH)=2\\cdot 0{,}1=0{,}2$ mol, $M=60$, $14n+18=60$, $n=3$."
+    },
+    {
+     "id": "MS-KIM-2-26",
+     "number": 26,
+     "section": "Organik kimyo",
+     "topic": "Aldegidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "14,4 g to‘yingan bir asosli aldegid kumush oksidining ammiakdagi eritmasi bilan qizdirilganda 43,2 g kumush cho‘kdi. Aldegidni toping.",
+     "options": [
+      "butanal",
+      "pentanal",
+      "geksanal",
+      "etanal"
+     ],
+     "answer": 0,
+     "explanation": "1 mol aldegid 2 mol $\\mathrm{Ag}$ beradi: $\\nu=\\dfrac{43{,}2}{216}=0{,}2$ mol, $M=72$, $n=4$."
+    },
+    {
+     "id": "MS-KIM-2-27",
+     "number": 27,
+     "section": "Organik kimyo",
+     "topic": "Karbon kislotalar va murakkab efirlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "54 g sirka kislota mo‘l etanol bilan eterifikatsiyalandi. Reaksiya unumi 50% bo‘lsa, necha gramm etilasetat hosil bo‘ladi?",
+     "options": [
+      "$39{,}6$",
+      "$79{,}2$",
+      "$27$",
+      "$19{,}8$"
+     ],
+     "answer": 0,
+     "explanation": "$\\nu=0{,}9$ mol, nazariy $79{,}2$ g, amalda $39{,}6$ g."
+    },
+    {
+     "id": "MS-KIM-2-28",
+     "number": 28,
+     "section": "Organik kimyo",
+     "topic": "Uglevodlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "270 g glyukoza spirtli bijg‘itildi. Unum 80% bo‘lsa, necha gramm etanol olinadi?",
+     "options": [
+      "$139$",
+      "$110{,}4$",
+      "$55{,}2$",
+      "$216$"
+     ],
+     "answer": 1,
+     "explanation": "$\\mathrm{C_{6}H_{12}O_{6}} \\rightarrow \\mathrm{2C_{2}H_{5}OH} + \\mathrm{2CO_{2}}$; $1{,}5\\cdot2\\cdot46\\cdot 0{,}8=110{,}4$ g."
+    },
+    {
+     "id": "MS-KIM-2-29",
+     "number": 29,
+     "section": "Organik kimyo",
+     "topic": "Azotli organik birikmalar va polimerlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Anilin bromli suv bilan nima hosil qiladi?",
+     "options": [
+      "qizil-qo‘ng‘ir gazni",
+      "brombenzolni",
+      "binafsha rangli eritmani",
+      "2,4,6-tribromanilinning oq cho‘kmasini"
+     ],
+     "answer": 3,
+     "explanation": "Aminoguruh benzol halqasining 2, 4, 6-holatlarini faollashtiradi."
+    },
+    {
+     "id": "MS-KIM-2-30",
+     "number": 30,
+     "section": "Kimyoviy tahlil",
+     "topic": "Ionlarga sifat reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Eritmaga $\\mathrm{Ag^{+}}$ ioni qo‘shilganda kuzatilgan belgi: sariq cho‘kma. Eritmada qaysi ion bo‘lgan?",
+     "options": [
+      "$\\mathrm{Cl^{-}}$",
+      "$\\mathrm{Fe^{3+}}$",
+      "$\\mathrm{PO_{4}^{3-}}$",
+      "$\\mathrm{SO_{4}^{2-}}$"
+     ],
+     "answer": 2,
+     "explanation": "$\\mathrm{PO_{4}^{3-}}$ ionining sifat reaksiyasi: $\\mathrm{Ag^{+}}$ bilan sariq cho‘kma."
+    },
+    {
+     "id": "MS-KIM-2-31",
+     "number": 31,
+     "section": "Kimyoviy tahlil",
+     "topic": "Aralashmalarni ajratish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Temir qirindisi va oltingugurt kukunini qaysi usul bilan ajratish eng qulay?",
+     "options": [
+      "ajratgich voronkasi yordamida",
+      "filtrlash yo‘li bilan",
+      "magnit yordamida",
+      "bug‘latish yo‘li bilan"
+     ],
+     "answer": 2,
+     "explanation": "Sababi: temir magnitga tortiladi."
+    },
+    {
+     "id": "MS-KIM-2-32",
+     "number": 32,
+     "section": "Kimyoviy tahlil",
+     "topic": "Berilgan konsentratsiyali eritma tayyorlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "200 g 12% li sulfat kislota eritmasini tayyorlash uchun 40% li eritmadan necha gramm olish kerak?",
+     "options": [
+      "$24$",
+      "$60$",
+      "$140$",
+      "$120$"
+     ],
+     "answer": 1,
+     "explanation": "Kerakli kislota $200\\cdot 0{,}12=24$ g; $\\dfrac{24}{0{,}4}=60$ g. Kislota suvga quyiladi, aksincha emas."
+    },
+    {
+     "id": "MS-KIM-2-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Eritmalar: hisoblash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Tarkibida $49$ g $\\mathrm{H_{2}SO_{4}}$ bo‘lgan 20% li eritma berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eritmaning massasini (g) toping.",
+     "options": [
+      "$58{,}25$",
+      "$71$",
+      "$245$",
+      "$40$",
+      "$49$",
+      "$116{,}5$"
+     ],
+     "answer": 2,
+     "explanation": "$\\dfrac{49\\cdot100}{20}=245$ g."
+    },
+    {
+     "id": "MS-KIM-2-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Eritmalar: hisoblash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Tarkibida $49$ g $\\mathrm{H_{2}SO_{4}}$ bo‘lgan 20% li eritma berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Kislotani to‘liq neytrallash uchun zarur $\\mathrm{NaOH}$ massasini (g) toping.",
+     "options": [
+      "$58{,}25$",
+      "$71$",
+      "$245$",
+      "$40$",
+      "$49$",
+      "$116{,}5$"
+     ],
+     "answer": 3,
+     "explanation": "$2\\cdot 0{,}5\\cdot40=40$ g."
+    },
+    {
+     "id": "MS-KIM-2-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Eritmalar: hisoblash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Tarkibida $49$ g $\\mathrm{H_{2}SO_{4}}$ bo‘lgan 20% li eritma berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eritmaga mo‘l $\\mathrm{BaCl_{2}}$ qo‘shilganda tushadigan cho‘kma massasini (g) toping.",
+     "options": [
+      "$58{,}25$",
+      "$71$",
+      "$245$",
+      "$40$",
+      "$49$",
+      "$116{,}5$"
+     ],
+     "answer": 5,
+     "explanation": "$\\mathrm{BaSO_{4}}$: $0{,}5\\cdot233=116{,}5$ g."
+    },
+    {
+     "id": "MS-KIM-2-36",
+     "number": 36,
+     "section": "Umumiy kimyo",
+     "topic": "Termokimyoviy hisoblar",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "1 mol azotdan ammiak hosil bo‘lganda 92 kJ issiqlik ajraladi. 98 g azot sarflanganda necha kJ issiqlik ajraladi?",
+     "answer": [
+      "322"
+     ],
+     "explanation": "$\\nu=3{,}5$ mol, $Q=3{,}5\\cdot 92=322$ kJ."
+    },
+    {
+     "id": "MS-KIM-2-37",
+     "number": 37,
+     "section": "Umumiy kimyo",
+     "topic": "Eritmalarni aralashtirish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "150 g 5% li eritmani 32% li qilish uchun unga necha gramm 50% li eritma qo‘shish kerak?",
+     "answer": [
+      "225"
+     ],
+     "explanation": "$150\\cdot 5+50x=32(150+x)$, $x=225$ g."
+    },
+    {
+     "id": "MS-KIM-2-38",
+     "number": 38,
+     "section": "Anorganik kimyo",
+     "topic": "Temir birikmalari",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "32 g $\\mathrm{Fe_{2}O_{3}}$ ni to‘liq qaytarish uchun necha litr (n.sh.) $\\mathrm{CO}$ kerak?",
+     "answer": [
+      "13.44"
+     ],
+     "explanation": "$\\mathrm{Fe_{2}O_{3}} + \\mathrm{3CO} \\rightarrow \\mathrm{2Fe} + \\mathrm{3CO_{2}}$; $3\\cdot 0{,}2\\cdot22{,}4=13{,}44$ l."
+    },
+    {
+     "id": "MS-KIM-2-39",
+     "number": 39,
+     "section": "Organik kimyo",
+     "topic": "Uglevodorod formulasini topish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "22 g uglevodorod to‘liq yondirilganda 66 g $\\mathrm{CO_{2}}$ hosil bo‘ldi. Uning bug‘i vodorodga nisbatan 22 marta og‘ir. Uglevodorod molekulasidagi vodorod atomlari sonini toping.",
+     "answer": [
+      "8"
+     ],
+     "explanation": "$M=44$, $\\nu=0{,}5$ mol, $\\nu(C)=1{,}5$, ya’ni $C_{3}$. $44-12\\cdot 3=8$: $\\mathrm{C_{3}H_{8}}$."
+    },
+    {
+     "id": "MS-KIM-2-40",
+     "number": 40,
+     "section": "Organik kimyo",
+     "topic": "Yog‘lar va sovunlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "267 g tristearin ($M=890$ g/mol) ni to‘liq sovunlantirish uchun necha gramm $\\mathrm{NaOH}$ kerak?",
+     "answer": [
+      "36"
+     ],
+     "explanation": "1 mol yog‘ga 3 mol ishqor: $3\\cdot 0{,}3\\cdot40=36$ g."
+    },
+    {
+     "id": "MS-KIM-2-41",
+     "number": 41,
+     "section": "Yozma ish",
+     "topic": "Umumiy kimyo: yozma ish",
+     "weights": [
+      7,
+      5,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "32,5 g rux 25% li sulfat kislotaning kerakli (stexiometrik) miqdorida to‘liq eritildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Sarflangan kislota eritmasining massasini (g) toping.",
+       "answer": [
+        "196"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ajralgan gaz hajmini (l, n.sh.) toping.",
+       "answer": [
+        "11.2"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Reaksiyadan keyingi eritma massasini (g) toping.",
+       "answer": [
+        "227.5"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Hosil bo‘lgan eritmadagi tuzning massa ulushini (%) toping. Javobni 0,1 gacha yaxlitlang.",
+       "answer": [
+        "35.4"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{Zn} + \\mathrm{H_{2}SO_{4}} \\rightarrow \\mathrm{ZnSO_{4}} + \\mathrm{H_{2}}$; $\\nu=0{,}5$ mol; $m=\\dfrac{98\\cdot 0{,}5}{0{,}25}=196$ g. b) $V=0{,}5\\cdot22{,}4=11{,}2$ l. c) $32{,}5+196-1=227{,}5$ g (vodorod chiqib ketadi). d) $\\omega=\\dfrac{161\\cdot 0{,}5}{227{,}5}\\cdot100\\%\\approx 35{,}4\\%$."
+    },
+    {
+     "id": "MS-KIM-2-42",
+     "number": 42,
+     "section": "Yozma ish",
+     "topic": "Organik kimyo: yozma ish",
+     "weights": [
+      6,
+      6,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "11,2 l (n.sh.) propilen kislota katalizatori ishtirokida suv bilan ta’sirlashtirildi (gidratlanish). Reaksiyalar to‘liq boradi deb hisoblang.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hosil bo‘lgan organik moddaning nomini yozing.",
+       "answer": [
+        "propanol-2",
+        "izopropanol",
+        "izopropil spirt",
+        "2-propanol",
+        "propan-2-ol"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shu moddaning massasini (g) toping.",
+       "answer": [
+        "30"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "U mo‘l natriy bilan ta’sirlashganda ajraladigan vodorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "5.6"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Dastlabki alkenni to‘liq yondirish uchun zarur kislorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "50.4"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{C_{3}H_{6}} + \\mathrm{H_{2}O} \\rightarrow \\mathrm{CH_{3}CH(OH)CH_{3}}$ (Markovnikov qoidasi). b) $0{,}5\\cdot 60=30$ g. c) 2 mol spirtdan 1 mol $\\mathrm{H_{2}}$: $0{,}25\\cdot22{,}4=5{,}6$ l. d) 1 mol $\\mathrm{C_{3}H_{6}}$ uchun $4{,}5$ mol $\\mathrm{O_{2}}$: $50{,}4$ l.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-KIM-2-43",
+     "number": 43,
+     "section": "Yozma ish",
+     "topic": "Anorganik kimyo: yozma ish",
+     "weights": [
+      8,
+      5,
+      7,
+      5
+     ],
+     "type": "written",
+     "text": "$\\mathrm{Na_{2}CO_{3}}$ va $\\mathrm{NaHCO_{3}}$ dan iborat 48,6 g aralashma doimiy massagacha qizdirilganda massasi 6,2 g ga kamaydi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Aralashmadagi $\\mathrm{NaHCO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "16.8"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Aralashmadagi $\\mathrm{Na_{2}CO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "31.8"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Dastlabki aralashma mo‘l xlorid kislotada eritilganda ajraladigan $\\mathrm{CO_{2}}$ hajmini (l, n.sh.) toping.",
+       "answer": [
+        "11.2"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Shunda hosil bo‘lgan natriy xlorid massasini (g) toping.",
+       "answer": [
+        "46.8"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{2NaHCO_{3}} \\rightarrow \\mathrm{Na_{2}CO_{3}} + \\mathrm{CO_{2}} + \\mathrm{H_{2}O}$: 168 g tuzdan 62 g uchadi. $\\dfrac{6{,}2\\cdot168}{62}=16{,}8$ g. b) $48{,}6-16{,}8=31{,}8$ g. c) Har ikkala tuzdan 1 mol dan: $(0{,}3+0{,}2)\\cdot22{,}4=11{,}2$ l. d) $(2\\cdot 0{,}3+0{,}2)\\cdot58{,}5=46{,}8$ g."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "questions": [
+    {
+     "id": "MS-KIM-3-1",
+     "number": 1,
+     "section": "Umumiy kimyo",
+     "topic": "Modda miqdori",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "150 g $\\mathrm{CaCO_{3}}$ tarkibidagi barcha atomlar sonini ($\\times10^{23}$) toping. $N_A=6{,}02\\cdot10^{23}$",
+     "options": [
+      "$9{,}03$",
+      "$90{,}3$",
+      "$22{,}575$",
+      "$45{,}15$"
+     ],
+     "answer": 3,
+     "explanation": "$M=100$ g/mol, $\\nu=1{,}5$ mol. Bitta molekulada 5 ta atom: $1{,}5\\cdot 5\\cdot6{,}02=45{,}15$."
+    },
+    {
+     "id": "MS-KIM-3-2",
+     "number": 2,
+     "section": "Umumiy kimyo",
+     "topic": "Moddaning massa ulushi bo‘yicha formulasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ikki valentli metallning 28 g oksidida 8 g kislorod bor. Metallni aniqlang.",
+     "options": [
+      "kalsiy",
+      "rux",
+      "temir",
+      "xrom"
+     ],
+     "answer": 0,
+     "explanation": "Metallning ekvivalent massasi $\\dfrac{20}{8}\\cdot8=20$, atom massasi $20\\cdot 2\\approx 40$: kalsiy, oksidi $\\mathrm{CaO}$."
+    },
+    {
+     "id": "MS-KIM-3-3",
+     "number": 3,
+     "section": "Umumiy kimyo",
+     "topic": "Atom tuzilishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CO_{3}^{2-}}$ ionidagi elektronlarning umumiy sonini toping.",
+     "options": [
+      "$34$",
+      "$30$",
+      "$28$",
+      "$32$"
+     ],
+     "answer": 3,
+     "explanation": "Protonlar soni 30. Ion zaryadi $-2$, shuning uchun elektronlar $30+2=32$ ta."
+    },
+    {
+     "id": "MS-KIM-3-4",
+     "number": 4,
+     "section": "Umumiy kimyo",
+     "topic": "Atom tarkibi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "2 mol ${}^{31}_{15}\\mathrm{P}$ izotopidagi neytronlar miqdorini (mol) toping.",
+     "options": [
+      "$32$",
+      "$30$",
+      "$34$",
+      "$62$"
+     ],
+     "answer": 0,
+     "explanation": "Bitta atomda $31-15=16$ neytron: $2\\cdot 16=32$ mol."
+    },
+    {
+     "id": "MS-KIM-3-5",
+     "number": 5,
+     "section": "Umumiy kimyo",
+     "topic": "Kimyoviy bog‘lanish: σ va π bog‘lar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{C_{2}H_{2}}$ molekulasidagi $\\sigma$ va $\\pi$ bog‘lar sonini mos ravishda toping.",
+     "options": [
+      "5; 2",
+      "3; 2",
+      "4; 2",
+      "2; 3"
+     ],
+     "answer": 1,
+     "explanation": "Har bir bog‘da bittadan $\\sigma$-bog‘ bor, qo‘shbog‘da yana bitta, uchbog‘da ikkita $\\pi$-bog‘. Jami 3 ta $\\sigma$, 2 ta $\\pi$."
+    },
+    {
+     "id": "MS-KIM-3-6",
+     "number": 6,
+     "section": "Umumiy kimyo",
+     "topic": "Gazlar aralashmasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hajm jihatdan 75% $\\mathrm{He}$ va 25% $\\mathrm{O_{2}}$ dan iborat aralashmaning vodorodga nisbatan zichligini toping.",
+     "options": [
+      "$11$",
+      "$9$",
+      "$5{,}5$",
+      "$2{,}75$"
+     ],
+     "answer": 2,
+     "explanation": "$\\bar M=0{,}75\\cdot 4+0{,}25\\cdot 32=11$, $D_{H_2}=\\dfrac{11}2=5{,}5$."
+    },
+    {
+     "id": "MS-KIM-3-7",
+     "number": 7,
+     "section": "Umumiy kimyo",
+     "topic": "Kimyoviy reaksiya tezligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Reaksiyaning temperatura koeffitsiyenti 3 ga teng. Temperatura 10 °C dan 30 °C ga oshirilganda reaksiya tezligi necha marta ortadi?",
+     "options": [
+      "$3$",
+      "$6$",
+      "$8$",
+      "$9$"
+     ],
+     "answer": 3,
+     "explanation": "Vant-Goff qoidasi: $\\gamma^{\\Delta t/10}=3^{2}=9$."
+    },
+    {
+     "id": "MS-KIM-3-8",
+     "number": 8,
+     "section": "Umumiy kimyo",
+     "topic": "Boshlang‘ich konsentratsiya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{N_{2}} + \\mathrm{3H_{2}} \\rightleftarrows \\mathrm{2NH_{3}}$ reaksiyasida muvozanat holatida $[N_2]=2$, $[H_2]=2$, $[NH_3]=4$ mol/l. Vodorodning boshlang‘ich konsentratsiyasini (mol/l) toping.",
+     "options": [
+      "$6$",
+      "$8$",
+      "$4$",
+      "$9$"
+     ],
+     "answer": 1,
+     "explanation": "4 mol ammiak uchun $4\\cdot\\frac32=6$ mol $\\mathrm{H_{2}}$ sarflangan: $2+6=8$."
+    },
+    {
+     "id": "MS-KIM-3-9",
+     "number": 9,
+     "section": "Umumiy kimyo",
+     "topic": "Le-Shatelye prinsipi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{N_{2}} + \\mathrm{3H_{2}} \\rightleftarrows \\mathrm{2NH_{3}} + \\mathrm{Q}$ muvozanatini (barcha uchuvchan moddalar gaz holatda) o‘ngga siljitadigan sharoitni toping.",
+     "options": [
+      "faqat temperaturani oshirish (bosim ta’sir qilmaydi)",
+      "bosimni oshirish va temperaturani pasaytirish",
+      "bosimni pasaytirish va temperaturani oshirish",
+      "bosimni va temperaturani oshirish"
+     ],
+     "answer": 1,
+     "explanation": "Bosim ortganda muvozanat gaz mollari kam tomonga, temperatura ortganda endotermik (−Q) tomonga siljiydi."
+    },
+    {
+     "id": "MS-KIM-3-10",
+     "number": 10,
+     "section": "Umumiy kimyo",
+     "topic": "Molyar konsentratsiya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{NaOH}$ ning 35% li ($\\rho=1{,}4$ g/ml) eritmasining molyar konsentratsiyasini (mol/l) toping.",
+     "options": [
+      "$12{,}25$",
+      "$6{,}125$",
+      "$8{,}75$",
+      "$24{,}5$"
+     ],
+     "answer": 0,
+     "explanation": "$C=\\dfrac{10\\omega\\rho}M=\\dfrac{10\\cdot 35\\cdot 1{,}4}{40}=12{,}25$ mol/l."
+    },
+    {
+     "id": "MS-KIM-3-11",
+     "number": 11,
+     "section": "Umumiy kimyo",
+     "topic": "Vodorod ko‘rsatkich",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$10^{-4}$ mol/l konsentratsiyali $\\mathrm{HCl}$ eritmasining pH qiymatini toping ($\\alpha=1$).",
+     "options": [
+      "$10$",
+      "$5$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 3,
+     "explanation": "$[H^+]=10^{-4}$, $pH=4$."
+    },
+    {
+     "id": "MS-KIM-3-12",
+     "number": 12,
+     "section": "Umumiy kimyo",
+     "topic": "Oksidlanish-qaytarilish reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{Cu} + \\mathrm{HNO_{3}} \\rightarrow \\mathrm{Cu(NO_{3})_{2}} + \\mathrm{NO} + \\mathrm{H_{2}O}$ reaksiyasini tenglashtiring va barcha koeffitsiyentlar yig‘indisini toping.",
+     "options": [
+      "$20$",
+      "$19$",
+      "$22$",
+      "$21$"
+     ],
+     "answer": 0,
+     "explanation": "$\\mathrm{3Cu} + \\mathrm{8HNO_{3}} \\rightarrow \\mathrm{3Cu(NO_{3})_{2}} + \\mathrm{2NO} + \\mathrm{4H_{2}O}$. Yig‘indi 20."
+    },
+    {
+     "id": "MS-KIM-3-13",
+     "number": 13,
+     "section": "Umumiy kimyo",
+     "topic": "Elektroliz",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CuSO_{4}}$ eritmasidan 0,1 F (Faradey) elektr miqdori o‘tkazildi. Katodda ajralgan mis massasini (g) toping (faqat metall qaytariladi).",
+     "options": [
+      "$12{,}8$",
+      "$6{,}4$",
+      "$3{,}2$",
+      "$1{,}6$"
+     ],
+     "answer": 2,
+     "explanation": "2 F elektr 64 g mis ajratadi: $m=\\dfrac{64\\cdot 0{,}1}{2}=3{,}2$ g."
+    },
+    {
+     "id": "MS-KIM-3-14",
+     "number": 14,
+     "section": "Anorganik kimyo",
+     "topic": "Oksidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Faqat kislotali oksidlar berilgan qatorni toping.",
+     "options": [
+      "$\\mathrm{CO}$, $\\mathrm{CO_{2}}$, $\\mathrm{N_{2}O}$",
+      "$\\mathrm{SiO_{2}}$, $\\mathrm{Mn_{2}O_{7}}$, $\\mathrm{CO_{2}}$",
+      "$\\mathrm{N_{2}O_{5}}$, $\\mathrm{BaO}$, $\\mathrm{SiO_{2}}$",
+      "$\\mathrm{CO_{2}}$, $\\mathrm{ZnO}$, $\\mathrm{N_{2}O_{5}}$"
+     ],
+     "answer": 1,
+     "explanation": "Amfoter: $\\mathrm{Al_{2}O_{3}}$, $\\mathrm{ZnO}$, $\\mathrm{Cr_{2}O_{3}}$, $\\mathrm{BeO}$; kislotali: $\\mathrm{SO_{3}}$, $\\mathrm{P_{2}O_{5}}$, $\\mathrm{CO_{2}}$, $\\mathrm{N_{2}O_{5}}$, $\\mathrm{SiO_{2}}$, $\\mathrm{Mn_{2}O_{7}}$; asosli: $\\mathrm{Na_{2}O}$, $\\mathrm{CaO}$, $\\mathrm{K_{2}O}$, $\\mathrm{BaO}$, $\\mathrm{MgO}$; befarq: $\\mathrm{CO}$, $\\mathrm{NO}$, $\\mathrm{N_{2}O}$."
+    },
+    {
+     "id": "MS-KIM-3-15",
+     "number": 15,
+     "section": "Anorganik kimyo",
+     "topic": "Metallarning kislotalar bilan reaksiyasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "22,4 g temir mo‘l xlorid kislotada eritildi. Ajralgan vodorod hajmini (l, n.sh.) toping.",
+     "options": [
+      "$13{,}44$",
+      "$17{,}92$",
+      "$4{,}48$",
+      "$8{,}96$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu=0{,}4$ mol; $\\mathrm{Fe} + \\mathrm{2HCl} \\rightarrow \\mathrm{FeCl_{2}} + \\mathrm{H_{2}}$. $V=0{,}4\\cdot22{,}4=8{,}96$ l."
+    },
+    {
+     "id": "MS-KIM-3-16",
+     "number": 16,
+     "section": "Anorganik kimyo",
+     "topic": "Aralashmaga oid masalalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alyuminiy va magniydan iborat 12,9 g aralashma mo‘l xlorid kislotada eritilganda 14,56 l (n.sh.) vodorod ajraldi. Aralashmadagi alyuminiy massasini (g) toping.",
+     "options": [
+      "$5{,}4$",
+      "$4{,}8$",
+      "$8{,}1$",
+      "$7{,}2$"
+     ],
+     "answer": 2,
+     "explanation": "$27x+24y=12{,}9$, $1{,}5x+y=0{,}65$. $x=0{,}3$ mol, $m(Al)=8{,}1$ g."
+    },
+    {
+     "id": "MS-KIM-3-17",
+     "number": 17,
+     "section": "Anorganik kimyo",
+     "topic": "Suvning qattiqligi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Umumiy qattiqligi 2 mg-ekv/l bo‘lgan 20 l suvni to‘liq yumshatish uchun necha gramm $\\mathrm{Na_{2}CO_{3}}$ kerak?",
+     "options": [
+      "$1{,}06$",
+      "$1{,}6$",
+      "$4{,}24$",
+      "$2{,}12$"
+     ],
+     "answer": 3,
+     "explanation": "$\\mathrm{Na_{2}CO_{3}}$ ning ekvivalent massasi 53 g: $2\\cdot 20\\cdot10^{-3}\\cdot53=2{,}12$ g."
+    },
+    {
+     "id": "MS-KIM-3-18",
+     "number": 18,
+     "section": "Anorganik kimyo",
+     "topic": "Metallmaslar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Kaliy permanganat eritmasini rangsizlantiradigan, o‘tkir hidli kislotali oksidni toping.",
+     "options": [
+      "$\\mathrm{CO_{2}}$",
+      "$\\mathrm{SO_{2}}$",
+      "$\\mathrm{N_{2}}$",
+      "$\\mathrm{HCl}$"
+     ],
+     "answer": 1,
+     "explanation": "SO₂ qaytaruvchi, permanganat bilan oksidlanadi."
+    },
+    {
+     "id": "MS-KIM-3-19",
+     "number": 19,
+     "section": "Anorganik kimyo",
+     "topic": "Anorganik moddalarning genetik bog‘lanishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{Fe} \\rightarrow \\mathrm{FeCl_{3}} \\rightarrow \\mathrm{Fe(OH)_{3}} \\rightarrow \\mathrm{Fe_{2}O_{3}}$ o‘zgarishlarini ketma-ket amalga oshirish uchun zarur reagent va sharoitlarni toping.",
+     "options": [
+      "xlor → natriy gidroksid → qizdirish",
+      "qizdirish → natriy gidroksid → xlor",
+      "natriy gidroksid → qizdirish → xlor",
+      "xlor → qizdirish → natriy gidroksid"
+     ],
+     "answer": 0,
+     "explanation": "Temir xlor bilan FeCl₃, xlorid kislota bilan esa FeCl₂ hosil qiladi."
+    },
+    {
+     "id": "MS-KIM-3-20",
+     "number": 20,
+     "section": "Organik kimyo",
+     "topic": "Izomerlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Sirka kislota moddasining sinflararo (funksional) izomerini toping.",
+     "options": [
+      "atseton (propanon)",
+      "metilformiat",
+      "butadiyen-1,3",
+      "siklobutan"
+     ],
+     "answer": 1,
+     "explanation": "Sirka kislota va metilformiat molekulyar formulasi bir xil, funksional guruhlari har xil."
+    },
+    {
+     "id": "MS-KIM-3-21",
+     "number": 21,
+     "section": "Organik kimyo",
+     "topic": "Organik moddalar nomenklaturasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CH_3-CH(CH_3)-CH_2-CH_3}$ moddasining sistematik nomini toping.",
+     "options": [
+      "3-metilpentan",
+      "2-metilbutan",
+      "2-metilpropan",
+      "n-pentan"
+     ],
+     "answer": 1,
+     "explanation": "Eng uzun zanjir va funksional guruh o‘rni bo‘yicha: 2-metilbutan."
+    },
+    {
+     "id": "MS-KIM-3-22",
+     "number": 22,
+     "section": "Organik kimyo",
+     "topic": "Alkanlar: formulani topish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alkan to‘liq yondirilganda 35,2 g $\\mathrm{CO_{2}}$ va 21,6 g suv hosil bo‘ldi. Alkan formulasini toping.",
+     "options": [
+      "$\\mathrm{C_{2}H_{4}}$",
+      "$\\mathrm{C_{4}H_{10}}$",
+      "$\\mathrm{C_{2}H_{6}}$",
+      "$\\mathrm{C_{3}H_{8}}$"
+     ],
+     "answer": 2,
+     "explanation": "$\\nu(CO_2)=0{,}8$, $\\nu(H_2O)=1{,}2$ mol. Alkanda $\\nu(alkan)=\\nu(H_2O)-\\nu(CO_2)=0{,}4$, $n=2$."
+    },
+    {
+     "id": "MS-KIM-3-23",
+     "number": 23,
+     "section": "Organik kimyo",
+     "topic": "Alkenlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "25,2 g alken 48 g bromni biriktirib oldi. Alkenni toping.",
+     "options": [
+      "propen",
+      "penten",
+      "eten",
+      "geksen"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu(Br_2)=0{,}3$ mol, $M=\\dfrac{25{,}2}{0{,}3}=84$, $14n=84$, $n=6$."
+    },
+    {
+     "id": "MS-KIM-3-24",
+     "number": 24,
+     "section": "Organik kimyo",
+     "topic": "Benzolning olinishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "134,4 l (n.sh.) atsetilenning trimerlanishidan 75% unum bilan necha gramm benzol olinadi?",
+     "options": [
+      "$156$",
+      "$117$",
+      "$39$",
+      "$351$"
+     ],
+     "answer": 1,
+     "explanation": "$\\mathrm{3C_{2}H_{2}} \\rightarrow \\mathrm{C_{6}H_{6}}$; nazariy $2\\cdot78=156$ g, amalda $117$ g."
+    },
+    {
+     "id": "MS-KIM-3-25",
+     "number": 25,
+     "section": "Organik kimyo",
+     "topic": "Spirtlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "36,8 g to‘yingan bir atomli spirt mo‘l natriy bilan ta’sirlashganda 8,96 l (n.sh.) vodorod ajraldi. Spirtni toping.",
+     "options": [
+      "pentanol",
+      "etanol",
+      "butanol",
+      "propanol"
+     ],
+     "answer": 1,
+     "explanation": "$\\mathrm{2ROH} + \\mathrm{2Na} \\rightarrow \\mathrm{2RONa} + \\mathrm{H_{2}}$: $\\nu(ROH)=2\\cdot 0{,}4=0{,}8$ mol, $M=46$, $14n+18=46$, $n=2$."
+    },
+    {
+     "id": "MS-KIM-3-26",
+     "number": 26,
+     "section": "Organik kimyo",
+     "topic": "Aldegidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "30,8 g to‘yingan bir asosli aldegid kumush oksidining ammiakdagi eritmasi bilan qizdirilganda 151,2 g kumush cho‘kdi. Aldegidni toping.",
+     "options": [
+      "pentanal",
+      "etanal",
+      "propanal",
+      "geksanal"
+     ],
+     "answer": 1,
+     "explanation": "1 mol aldegid 2 mol $\\mathrm{Ag}$ beradi: $\\nu=\\dfrac{151{,}2}{216}=0{,}7$ mol, $M=44$, $n=2$."
+    },
+    {
+     "id": "MS-KIM-3-27",
+     "number": 27,
+     "section": "Organik kimyo",
+     "topic": "Karbon kislotalar va murakkab efirlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "12 g sirka kislota mo‘l etanol bilan eterifikatsiyalandi. Reaksiya unumi 60% bo‘lsa, necha gramm etilasetat hosil bo‘ladi?",
+     "options": [
+      "$10{,}56$",
+      "$17{,}6$",
+      "$7{,}2$",
+      "$21{,}12$"
+     ],
+     "answer": 0,
+     "explanation": "$\\nu=0{,}2$ mol, nazariy $17{,}6$ g, amalda $10{,}56$ g."
+    },
+    {
+     "id": "MS-KIM-3-28",
+     "number": 28,
+     "section": "Organik kimyo",
+     "topic": "Kraxmal va sellyuloza",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Nisbiy molekulyar massasi 32400 bo‘lgan sellyuloza makromolekulasida nechta glyukoza qoldig‘i bor?",
+     "options": [
+      "$100$",
+      "$180$",
+      "$400$",
+      "$200$"
+     ],
+     "answer": 3,
+     "explanation": "Bitta zveno $\\mathrm{C_{6}H_{10}O_{5}}$, $M=162$: $32400:162=200$."
+    },
+    {
+     "id": "MS-KIM-3-29",
+     "number": 29,
+     "section": "Organik kimyo",
+     "topic": "Azotli organik birikmalar va polimerlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Biuret reaksiyasi (mis(II) gidroksid bilan binafsha rang) qaysi moddalarga xos?",
+     "options": [
+      "uglevodlarga",
+      "yog‘larga",
+      "to‘yingan spirtlarga",
+      "oqsillarga"
+     ],
+     "answer": 3,
+     "explanation": "Biuret reaksiyasi peptid bog‘larni aniqlaydi."
+    },
+    {
+     "id": "MS-KIM-3-30",
+     "number": 30,
+     "section": "Kimyoviy tahlil",
+     "topic": "Ionlarga sifat reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Eritmaga $\\mathrm{OH^{-}}$ ioni qo‘shilganda kuzatilgan belgi: havorang cho‘kma. Eritmada qaysi ion bo‘lgan?",
+     "options": [
+      "$\\mathrm{NH_{4}^{+}}$",
+      "$\\mathrm{Cu^{2+}}$",
+      "$\\mathrm{SO_{4}^{2-}}$",
+      "$\\mathrm{Cl^{-}}$"
+     ],
+     "answer": 1,
+     "explanation": "$\\mathrm{Cu^{2+}}$ ionining sifat reaksiyasi: $\\mathrm{OH^{-}}$ bilan havorang cho‘kma."
+    },
+    {
+     "id": "MS-KIM-3-31",
+     "number": 31,
+     "section": "Kimyoviy tahlil",
+     "topic": "Aralashmalarni ajratish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Etanol va suv aralashmasini qaysi usul bilan ajratish eng qulay?",
+     "options": [
+      "fraksiyali haydash (distillash) yo‘li bilan",
+      "bug‘latish yo‘li bilan",
+      "magnit yordamida",
+      "filtrlash yo‘li bilan"
+     ],
+     "answer": 0,
+     "explanation": "Sababi: qaynash temperaturalari har xil."
+    },
+    {
+     "id": "MS-KIM-3-32",
+     "number": 32,
+     "section": "Kimyoviy tahlil",
+     "topic": "Berilgan konsentratsiyali eritma tayyorlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "300 g 16% li sulfat kislota eritmasini tayyorlash uchun 50% li eritmadan necha gramm olish kerak?",
+     "options": [
+      "$192$",
+      "$48$",
+      "$96$",
+      "$204$"
+     ],
+     "answer": 2,
+     "explanation": "Kerakli kislota $300\\cdot 0{,}16=48$ g; $\\dfrac{48}{0{,}5}=96$ g. Kislota suvga quyiladi, aksincha emas."
+    },
+    {
+     "id": "MS-KIM-3-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Organik moddalarni aniqlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Moddalar (33–35) va ularni aniqlaydigan reaktivlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Fenolni aniqlashda qaysi reaktiv ishlatiladi?",
+     "options": [
+      "$\\mathrm{FeCl_{3}}$ eritmasi (binafsha rang)",
+      "$\\mathrm{Ag_{2}O}$ ning ammiakdagi eritmasi (kumush ko‘zgu)",
+      "$\\mathrm{Cu(OH)_{2}}$ (to‘q ko‘k eritma, qizdirilmaydi)",
+      "yodning spirtli eritmasi (ko‘k rang)",
+      "bromli suv (rangsizlanadi)",
+      "$\\mathrm{Na_{2}CO_{3}}$ eritmasi (gaz ajraladi)"
+     ],
+     "answer": 0,
+     "explanation": "Fenol: $\\mathrm{FeCl_{3}}$ eritmasi (binafsha rang)."
+    },
+    {
+     "id": "MS-KIM-3-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Organik moddalarni aniqlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Moddalar (33–35) va ularni aniqlaydigan reaktivlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Kraxmalni aniqlashda qaysi reaktiv ishlatiladi?",
+     "options": [
+      "$\\mathrm{FeCl_{3}}$ eritmasi (binafsha rang)",
+      "$\\mathrm{Ag_{2}O}$ ning ammiakdagi eritmasi (kumush ko‘zgu)",
+      "$\\mathrm{Cu(OH)_{2}}$ (to‘q ko‘k eritma, qizdirilmaydi)",
+      "yodning spirtli eritmasi (ko‘k rang)",
+      "bromli suv (rangsizlanadi)",
+      "$\\mathrm{Na_{2}CO_{3}}$ eritmasi (gaz ajraladi)"
+     ],
+     "answer": 3,
+     "explanation": "Kraxmal: yodning spirtli eritmasi (ko‘k rang)."
+    },
+    {
+     "id": "MS-KIM-3-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Organik moddalarni aniqlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Moddalar (33–35) va ularni aniqlaydigan reaktivlar (A–F) berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Formaldegidni aniqlashda qaysi reaktiv ishlatiladi?",
+     "options": [
+      "$\\mathrm{FeCl_{3}}$ eritmasi (binafsha rang)",
+      "$\\mathrm{Ag_{2}O}$ ning ammiakdagi eritmasi (kumush ko‘zgu)",
+      "$\\mathrm{Cu(OH)_{2}}$ (to‘q ko‘k eritma, qizdirilmaydi)",
+      "yodning spirtli eritmasi (ko‘k rang)",
+      "bromli suv (rangsizlanadi)",
+      "$\\mathrm{Na_{2}CO_{3}}$ eritmasi (gaz ajraladi)"
+     ],
+     "answer": 1,
+     "explanation": "Formaldegid: $\\mathrm{Ag_{2}O}$ ning ammiakdagi eritmasi (kumush ko‘zgu)."
+    },
+    {
+     "id": "MS-KIM-3-36",
+     "number": 36,
+     "section": "Umumiy kimyo",
+     "topic": "Termokimyoviy hisoblar",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "1 mol uglerod to‘liq yonganda 394 kJ issiqlik ajraladi. 6 g uglerod sarflanganda necha kJ issiqlik ajraladi?",
+     "answer": [
+      "197"
+     ],
+     "explanation": "$\\nu=0{,}5$ mol, $Q=0{,}5\\cdot 394=197$ kJ."
+    },
+    {
+     "id": "MS-KIM-3-37",
+     "number": 37,
+     "section": "Umumiy kimyo",
+     "topic": "Eritmalarni aralashtirish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "350 g 15% li eritmani 18% li qilish uchun unga necha gramm 60% li eritma qo‘shish kerak?",
+     "answer": [
+      "25"
+     ],
+     "explanation": "$350\\cdot 15+60x=18(350+x)$, $x=25$ g."
+    },
+    {
+     "id": "MS-KIM-3-38",
+     "number": 38,
+     "section": "Anorganik kimyo",
+     "topic": "Metallni siqib chiqarish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "Temir plastinka $\\mathrm{CuSO_{4}}$ eritmasiga botirildi. Biroz vaqtdan so‘ng plastinka massasi 0,8 g ga ortdi. Plastinkaga o‘tirgan mis massasini (g) toping.",
+     "answer": [
+      "6.4"
+     ],
+     "explanation": "1 mol $\\mathrm{Fe}$ (56 g) eriganda 1 mol $\\mathrm{Cu}$ (64 g) ajraladi, farq 8 g. $\\dfrac{0{,}8}8\\cdot64=6{,}4$ g."
+    },
+    {
+     "id": "MS-KIM-3-39",
+     "number": 39,
+     "section": "Organik kimyo",
+     "topic": "Uglevodorod formulasini topish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "88 g uglevodorod to‘liq yondirilganda 264 g $\\mathrm{CO_{2}}$ hosil bo‘ldi. Uning bug‘i vodorodga nisbatan 22 marta og‘ir. Uglevodorod molekulasidagi vodorod atomlari sonini toping.",
+     "answer": [
+      "8"
+     ],
+     "explanation": "$M=44$, $\\nu=2$ mol, $\\nu(C)=6$, ya’ni $C_{3}$. $44-12\\cdot 3=8$: $\\mathrm{C_{3}H_{8}}$."
+    },
+    {
+     "id": "MS-KIM-3-40",
+     "number": 40,
+     "section": "Organik kimyo",
+     "topic": "Fenol va spirtlar aralashmasi",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "Fenol va etanoldan iborat 65,4 g aralashmaga mo‘l bromli suv qo‘shilganda 165,5 g 2,4,6-tribromfenol ($M=331$) cho‘kdi. Aralashmadagi etanol massasini (g) toping.",
+     "answer": [
+      "18.4"
+     ],
+     "explanation": "Etanol bromli suv bilan reaksiyaga kirishmaydi. $\\nu(fenol)=0{,}5$ mol $=47$ g; etanol $65{,}4-47=18{,}4$ g."
+    },
+    {
+     "id": "MS-KIM-3-41",
+     "number": 41,
+     "section": "Yozma ish",
+     "topic": "Umumiy kimyo: yozma ish",
+     "weights": [
+      7,
+      5,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "45,5 g rux 10% li sulfat kislotaning kerakli (stexiometrik) miqdorida to‘liq eritildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Sarflangan kislota eritmasining massasini (g) toping.",
+       "answer": [
+        "686"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ajralgan gaz hajmini (l, n.sh.) toping.",
+       "answer": [
+        "15.68"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Reaksiyadan keyingi eritma massasini (g) toping.",
+       "answer": [
+        "730.1"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Hosil bo‘lgan eritmadagi tuzning massa ulushini (%) toping. Javobni 0,1 gacha yaxlitlang.",
+       "answer": [
+        "15.4"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{Zn} + \\mathrm{H_{2}SO_{4}} \\rightarrow \\mathrm{ZnSO_{4}} + \\mathrm{H_{2}}$; $\\nu=0{,}7$ mol; $m=\\dfrac{98\\cdot 0{,}7}{0{,}1}=686$ g. b) $V=0{,}7\\cdot22{,}4=15{,}68$ l. c) $45{,}5+686-1{,}4=730{,}1$ g (vodorod chiqib ketadi). d) $\\omega=\\dfrac{161\\cdot 0{,}7}{730{,}1}\\cdot100\\%\\approx 15{,}4\\%$."
+    },
+    {
+     "id": "MS-KIM-3-42",
+     "number": 42,
+     "section": "Yozma ish",
+     "topic": "Organik kimyo: yozma ish",
+     "weights": [
+      6,
+      6,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "17,92 l (n.sh.) propilen kislota katalizatori ishtirokida suv bilan ta’sirlashtirildi (gidratlanish). Reaksiyalar to‘liq boradi deb hisoblang.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hosil bo‘lgan organik moddaning nomini yozing.",
+       "answer": [
+        "propanol-2",
+        "izopropanol",
+        "izopropil spirt",
+        "2-propanol",
+        "propan-2-ol"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shu moddaning massasini (g) toping.",
+       "answer": [
+        "48"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "U mo‘l natriy bilan ta’sirlashganda ajraladigan vodorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "8.96"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Dastlabki alkenni to‘liq yondirish uchun zarur kislorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "80.64"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{C_{3}H_{6}} + \\mathrm{H_{2}O} \\rightarrow \\mathrm{CH_{3}CH(OH)CH_{3}}$ (Markovnikov qoidasi). b) $0{,}8\\cdot 60=48$ g. c) 2 mol spirtdan 1 mol $\\mathrm{H_{2}}$: $0{,}4\\cdot22{,}4=8{,}96$ l. d) 1 mol $\\mathrm{C_{3}H_{6}}$ uchun $4{,}5$ mol $\\mathrm{O_{2}}$: $80{,}64$ l.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-KIM-3-43",
+     "number": 43,
+     "section": "Yozma ish",
+     "topic": "Anorganik kimyo: yozma ish",
+     "weights": [
+      8,
+      5,
+      7,
+      5
+     ],
+     "type": "written",
+     "text": "$\\mathrm{Na_{2}CO_{3}}$ va $\\mathrm{NaHCO_{3}}$ dan iborat 54,8 g aralashma doimiy massagacha qizdirilganda massasi 12,4 g ga kamaydi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Aralashmadagi $\\mathrm{NaHCO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "33.6"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Aralashmadagi $\\mathrm{Na_{2}CO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "21.2"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Dastlabki aralashma mo‘l xlorid kislotada eritilganda ajraladigan $\\mathrm{CO_{2}}$ hajmini (l, n.sh.) toping.",
+       "answer": [
+        "13.44"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Shunda hosil bo‘lgan natriy xlorid massasini (g) toping.",
+       "answer": [
+        "46.8"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{2NaHCO_{3}} \\rightarrow \\mathrm{Na_{2}CO_{3}} + \\mathrm{CO_{2}} + \\mathrm{H_{2}O}$: 168 g tuzdan 62 g uchadi. $\\dfrac{12{,}4\\cdot168}{62}=33{,}6$ g. b) $54{,}8-33{,}6=21{,}2$ g. c) Har ikkala tuzdan 1 mol dan: $(0{,}2+0{,}4)\\cdot22{,}4=13{,}44$ l. d) $(2\\cdot 0{,}2+0{,}4)\\cdot58{,}5=46{,}8$ g."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "questions": [
+    {
+     "id": "MS-KIM-4-1",
+     "number": 1,
+     "section": "Umumiy kimyo",
+     "topic": "Modda miqdori",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "102 g $\\mathrm{Al_{2}O_{3}}$ tarkibidagi barcha atomlar sonini ($\\times10^{23}$) toping. $N_A=6{,}02\\cdot10^{23}$",
+     "options": [
+      "$30{,}1$",
+      "$60{,}2$",
+      "$15{,}05$",
+      "$6{,}02$"
+     ],
+     "answer": 0,
+     "explanation": "$M=102$ g/mol, $\\nu=1$ mol. Bitta molekulada 5 ta atom: $1\\cdot 5\\cdot6{,}02=30{,}1$."
+    },
+    {
+     "id": "MS-KIM-4-2",
+     "number": 2,
+     "section": "Umumiy kimyo",
+     "topic": "Moddaning massa ulushi bo‘yicha formulasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Uch valentli metallning 51 g oksidida 24 g kislorod bor. Metallni aniqlang.",
+     "options": [
+      "kalsiy",
+      "alyuminiy",
+      "mis",
+      "temir"
+     ],
+     "answer": 1,
+     "explanation": "Metallning ekvivalent massasi $\\dfrac{27}{24}\\cdot8=9$, atom massasi $9\\cdot 3\\approx 27$: alyuminiy, oksidi $\\mathrm{Al_{2}O_{3}}$."
+    },
+    {
+     "id": "MS-KIM-4-3",
+     "number": 3,
+     "section": "Umumiy kimyo",
+     "topic": "Atom tuzilishi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{NH_{4}^{+}}$ ionidagi elektronlarning umumiy sonini toping.",
+     "options": [
+      "$8$",
+      "$10$",
+      "$11$",
+      "$12$"
+     ],
+     "answer": 1,
+     "explanation": "Protonlar soni 11. Ion zaryadi $+1$, shuning uchun elektronlar $11-1=10$ ta."
+    },
+    {
+     "id": "MS-KIM-4-4",
+     "number": 4,
+     "section": "Umumiy kimyo",
+     "topic": "Elektron konfiguratsiya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Atomining tashqi qavatlari elektron formulasi $\\ldots 3d^{10}4s^1$ bilan tugaydigan elementni toping.",
+     "options": [
+      "oltingugurt",
+      "mis",
+      "kalsiy",
+      "temir"
+     ],
+     "answer": 1,
+     "explanation": "Bu mis: misda 4s-elektron 3d ga o‘tib, uni to‘ldiradi."
+    },
+    {
+     "id": "MS-KIM-4-5",
+     "number": 5,
+     "section": "Umumiy kimyo",
+     "topic": "Gibridlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Markaziy atomi (uglerod birikmalarida — uglerod atomi) $\\mathrm{C_{2}H_{2}}$ dagi kabi gibridlangan moddani toping.",
+     "options": [
+      "$\\mathrm{CH_{4}}$",
+      "$\\mathrm{CO_{2}}$",
+      "$\\mathrm{C_{2}H_{4}}$",
+      "$\\mathrm{BF_{3}}$"
+     ],
+     "answer": 1,
+     "explanation": "$\\mathrm{C_{2}H_{2}}$ da $sp$-gibridlanish (chiziqli); $\\mathrm{CO_{2}}$ da ham shunday."
+    },
+    {
+     "id": "MS-KIM-4-6",
+     "number": 6,
+     "section": "Umumiy kimyo",
+     "topic": "Gazlar aralashmasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Hajm jihatdan 60% $\\mathrm{CH_{4}}$ va 40% $\\mathrm{He}$ dan iborat aralashmaning vodorodga nisbatan zichligini toping.",
+     "options": [
+      "$5{,}6$",
+      "$5$",
+      "$11{,}2$",
+      "$2{,}8$"
+     ],
+     "answer": 0,
+     "explanation": "$\\bar M=0{,}6\\cdot 16+0{,}4\\cdot 4=11{,}2$, $D_{H_2}=\\dfrac{11{,}2}2=5{,}6$."
+    },
+    {
+     "id": "MS-KIM-4-7",
+     "number": 7,
+     "section": "Umumiy kimyo",
+     "topic": "Massalar ta’siri qonuni",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{N_{2}} + \\mathrm{3H_{2}} \\rightarrow \\mathrm{2NH_{3}}$ gaz fazadagi oddiy reaksiyada sistema bosimi 2 marta oshirilsa, to‘g‘ri reaksiya tezligi necha marta ortadi?",
+     "options": [
+      "$32$",
+      "$4$",
+      "$16$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explanation": "Har bir modda konsentratsiyasi 2 marta ortadi, konsentratsiyalar darajalari yig‘indisi 4: $2^{4}=16$."
+    },
+    {
+     "id": "MS-KIM-4-8",
+     "number": 8,
+     "section": "Umumiy kimyo",
+     "topic": "Kimyoviy muvozanat",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{H_{2}} + \\mathrm{I_{2}} \\rightleftarrows \\mathrm{2HI}$ sistemasida muvozanat konsentratsiyalari $[H_2]=1$, $[I_2]=5$, $[HI]=8$ mol/l. Muvozanat konstantasini toping.",
+     "options": [
+      "$1{,}6$",
+      "$6{,}4$",
+      "$12{,}8$",
+      "$25{,}6$"
+     ],
+     "answer": 2,
+     "explanation": "$K=\\dfrac{[HI]^2}{[H_2][I_2]}=\\dfrac{64}{5}=12{,}8$."
+    },
+    {
+     "id": "MS-KIM-4-9",
+     "number": 9,
+     "section": "Umumiy kimyo",
+     "topic": "Le-Shatelye prinsipi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{N_{2}O_{4}} \\rightleftarrows \\mathrm{2NO_{2} - Q}$ muvozanatini (barcha uchuvchan moddalar gaz holatda) o‘ngga siljitadigan sharoitni toping.",
+     "options": [
+      "faqat temperaturani oshirish (bosim ta’sir qilmaydi)",
+      "faqat temperaturani pasaytirish (bosim ta’sir qilmaydi)",
+      "bosimni pasaytirish va temperaturani oshirish",
+      "bosimni va temperaturani oshirish"
+     ],
+     "answer": 2,
+     "explanation": "Bosim ortganda muvozanat gaz mollari kam tomonga, temperatura ortganda endotermik (−Q) tomonga siljiydi."
+    },
+    {
+     "id": "MS-KIM-4-10",
+     "number": 10,
+     "section": "Umumiy kimyo",
+     "topic": "Eritma konsentratsiyasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "143 g $\\mathrm{Na_{2}CO_{3}\\cdot 10H_{2}O}$ kristallogidrati 107 g suvda eritildi. Hosil bo‘lgan eritmadagi tuzning massa ulushini (%) toping.",
+     "options": [
+      "$21{,}2$",
+      "$57{,}2$",
+      "$10{,}6$",
+      "$42{,}4$"
+     ],
+     "answer": 0,
+     "explanation": "Kristallogidratda $0{,}5$ mol, ya’ni $53$ g suvsiz tuz bor. $\\omega=\\dfrac{53}{250}\\cdot100\\%=21{,}2\\%$."
+    },
+    {
+     "id": "MS-KIM-4-11",
+     "number": 11,
+     "section": "Umumiy kimyo",
+     "topic": "Elektrolitik dissotsilanish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "0,2 mol $\\mathrm{NaCl}$ suvda to‘liq dissotsilanganda jami necha mol ion hosil bo‘ladi?",
+     "options": [
+      "$0{,}6$",
+      "$0{,}4$",
+      "$0{,}2$",
+      "$0{,}8$"
+     ],
+     "answer": 1,
+     "explanation": "Bitta formula birligi 2 ta ion beradi: $0{,}2\\cdot 2=0{,}4$ mol."
+    },
+    {
+     "id": "MS-KIM-4-12",
+     "number": 12,
+     "section": "Umumiy kimyo",
+     "topic": "Oksidlanish-qaytarilish reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{KMnO_{4}} + \\mathrm{HCl} \\rightarrow \\mathrm{KCl} + \\mathrm{MnCl_{2}} + \\mathrm{Cl_{2}} + \\mathrm{H_{2}O}$ reaksiyasini tenglashtiring va barcha koeffitsiyentlar yig‘indisini toping.",
+     "options": [
+      "$36$",
+      "$35$",
+      "$37$",
+      "$34$"
+     ],
+     "answer": 1,
+     "explanation": "$\\mathrm{2KMnO_{4}} + \\mathrm{16HCl} \\rightarrow \\mathrm{2KCl} + \\mathrm{2MnCl_{2}} + \\mathrm{5Cl_{2}} + \\mathrm{8H_{2}O}$. Yig‘indi 35."
+    },
+    {
+     "id": "MS-KIM-4-13",
+     "number": 13,
+     "section": "Umumiy kimyo",
+     "topic": "Elektroliz",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{AgNO_{3}}$ eritmasidan 0,7 F (Faradey) elektr miqdori o‘tkazildi. Katodda ajralgan kumush massasini (g) toping (faqat metall qaytariladi).",
+     "options": [
+      "$75{,}6$",
+      "$113{,}4$",
+      "$37{,}8$",
+      "$151{,}2$"
+     ],
+     "answer": 0,
+     "explanation": "1 F elektr 108 g kumush ajratadi: $m=\\dfrac{108\\cdot 0{,}7}{1}=75{,}6$ g."
+    },
+    {
+     "id": "MS-KIM-4-14",
+     "number": 14,
+     "section": "Anorganik kimyo",
+     "topic": "Oksidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Faqat kislotali oksidlar berilgan qatorni toping.",
+     "options": [
+      "$\\mathrm{SO_{3}}$, $\\mathrm{CO_{2}}$, $\\mathrm{BaO}$",
+      "$\\mathrm{SO_{3}}$, $\\mathrm{N_{2}O_{5}}$, $\\mathrm{ZnO}$",
+      "$\\mathrm{N_{2}O_{5}}$, $\\mathrm{SO_{3}}$, $\\mathrm{CO_{2}}$",
+      "$\\mathrm{CO}$, $\\mathrm{CO_{2}}$, $\\mathrm{N_{2}O}$"
+     ],
+     "answer": 2,
+     "explanation": "Amfoter: $\\mathrm{Al_{2}O_{3}}$, $\\mathrm{ZnO}$, $\\mathrm{Cr_{2}O_{3}}$, $\\mathrm{BeO}$; kislotali: $\\mathrm{SO_{3}}$, $\\mathrm{P_{2}O_{5}}$, $\\mathrm{CO_{2}}$, $\\mathrm{N_{2}O_{5}}$, $\\mathrm{SiO_{2}}$, $\\mathrm{Mn_{2}O_{7}}$; asosli: $\\mathrm{Na_{2}O}$, $\\mathrm{CaO}$, $\\mathrm{K_{2}O}$, $\\mathrm{BaO}$, $\\mathrm{MgO}$; befarq: $\\mathrm{CO}$, $\\mathrm{NO}$, $\\mathrm{N_{2}O}$."
+    },
+    {
+     "id": "MS-KIM-4-15",
+     "number": 15,
+     "section": "Anorganik kimyo",
+     "topic": "Metallarning kislotalar bilan reaksiyasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "104 g rux mo‘l xlorid kislotada eritildi. Ajralgan vodorod hajmini (l, n.sh.) toping.",
+     "options": [
+      "$17{,}92$",
+      "$53{,}76$",
+      "$35{,}84$",
+      "$71{,}68$"
+     ],
+     "answer": 2,
+     "explanation": "$\\nu=1{,}6$ mol; $\\mathrm{Zn} + \\mathrm{2HCl} \\rightarrow \\mathrm{ZnCl_{2}} + \\mathrm{H_{2}}$. $V=1{,}6\\cdot22{,}4=35{,}84$ l."
+    },
+    {
+     "id": "MS-KIM-4-16",
+     "number": 16,
+     "section": "Anorganik kimyo",
+     "topic": "Aralashmaga oid masalalar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alyuminiy va magniydan iborat 9,9 g aralashma mo‘l xlorid kislotada eritilganda 10,08 l (n.sh.) vodorod ajraldi. Aralashmadagi alyuminiy massasini (g) toping.",
+     "options": [
+      "$2{,}4$",
+      "$8{,}1$",
+      "$2{,}7$",
+      "$7{,}2$"
+     ],
+     "answer": 2,
+     "explanation": "$27x+24y=9{,}9$, $1{,}5x+y=0{,}45$. $x=0{,}1$ mol, $m(Al)=2{,}7$ g."
+    },
+    {
+     "id": "MS-KIM-4-17",
+     "number": 17,
+     "section": "Anorganik kimyo",
+     "topic": "Ishqoriy-yer metallari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Tarkibida 20% begona jinslar bo‘lgan 125 g ohaktosh to‘liq parchalandi. Ajralgan $\\mathrm{CO_{2}}$ hajmini (l, n.sh.) toping.",
+     "options": [
+      "$44{,}8$",
+      "$28$",
+      "$17{,}92$",
+      "$22{,}4$"
+     ],
+     "answer": 3,
+     "explanation": "Sof $\\mathrm{CaCO_{3}}$: $125\\cdot0{,}8=100$ g $=1$ mol. $V=1\\cdot22{,}4=22{,}4$ l."
+    },
+    {
+     "id": "MS-KIM-4-18",
+     "number": 18,
+     "section": "Anorganik kimyo",
+     "topic": "Metallmaslar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Rangsiz, havoda qo‘ng‘ir tusga kiradigan gazni toping.",
+     "options": [
+      "$\\mathrm{CO}$",
+      "$\\mathrm{N_{2}}$",
+      "$\\mathrm{NO}$",
+      "$\\mathrm{NO_{2}}$"
+     ],
+     "answer": 2,
+     "explanation": "2NO + O₂ → 2NO₂ (qo‘ng‘ir gaz)."
+    },
+    {
+     "id": "MS-KIM-4-19",
+     "number": 19,
+     "section": "Anorganik kimyo",
+     "topic": "Mineral o‘g‘itlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Ekin maydoniga 28 kg azot berish kerak. Buning uchun necha kg $\\mathrm{CO(NH_{2})_{2}}$ zarur?",
+     "options": [
+      "$30$",
+      "$120$",
+      "$60$",
+      "$70$"
+     ],
+     "answer": 2,
+     "explanation": "Azotning massa ulushi $\\dfrac{28}{60}$; $m=28:\\dfrac{28}{60}=60$ kg."
+    },
+    {
+     "id": "MS-KIM-4-20",
+     "number": 20,
+     "section": "Organik kimyo",
+     "topic": "Izomeriya",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{C_{4}H_{10}}$ tarkibli alkanning nechta tuzilish izomeri bor?",
+     "options": [
+      "$4$",
+      "$1$",
+      "$3$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explanation": "Izomerlari: n-butan, izobutan."
+    },
+    {
+     "id": "MS-KIM-4-21",
+     "number": 21,
+     "section": "Organik kimyo",
+     "topic": "Organik moddalar nomenklaturasi",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "$\\mathrm{CH_3-CH(CH_3)-CH(CH_3)-CH_3}$ moddasining sistematik nomini toping.",
+     "options": [
+      "2,3-dimetilpentan",
+      "2,3-dimetilbutan",
+      "2,2-dimetilbutan",
+      "2-metilpentan"
+     ],
+     "answer": 1,
+     "explanation": "Eng uzun zanjir va funksional guruh o‘rni bo‘yicha: 2,3-dimetilbutan."
+    },
+    {
+     "id": "MS-KIM-4-22",
+     "number": 22,
+     "section": "Organik kimyo",
+     "topic": "Alkanlar: formulani topish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Alkan to‘liq yondirilganda 8,8 g $\\mathrm{CO_{2}}$ va 5,4 g suv hosil bo‘ldi. Alkan formulasini toping.",
+     "options": [
+      "$\\mathrm{C_{2}H_{6}}$",
+      "$\\mathrm{C_{2}H_{4}}$",
+      "$\\mathrm{C_{4}H_{10}}$",
+      "$\\mathrm{C_{3}H_{8}}$"
+     ],
+     "answer": 0,
+     "explanation": "$\\nu(CO_2)=0{,}2$, $\\nu(H_2O)=0{,}3$ mol. Alkanda $\\nu(alkan)=\\nu(H_2O)-\\nu(CO_2)=0{,}1$, $n=2$."
+    },
+    {
+     "id": "MS-KIM-4-23",
+     "number": 23,
+     "section": "Organik kimyo",
+     "topic": "Alkenlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "21 g alken 80 g bromni biriktirib oldi. Alkenni toping.",
+     "options": [
+      "geksen",
+      "eten",
+      "propen",
+      "buten"
+     ],
+     "answer": 2,
+     "explanation": "$\\nu(Br_2)=0{,}5$ mol, $M=\\dfrac{21}{0{,}5}=42$, $14n=42$, $n=3$."
+    },
+    {
+     "id": "MS-KIM-4-24",
+     "number": 24,
+     "section": "Organik kimyo",
+     "topic": "Alkinlar va aromatik uglevodorodlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Tarkibida 100% $\\mathrm{CaC_{2}}$ bo‘lgan 12,8 g texnik kalsiy karbiddan necha litr (n.sh.) atsetilen olinadi?",
+     "options": [
+      "$4{,}48$",
+      "$2{,}24$",
+      "$8{,}96$",
+      "$6{,}72$"
+     ],
+     "answer": 0,
+     "explanation": "$\\mathrm{CaC_{2}} + \\mathrm{2H_{2}O} \\rightarrow \\mathrm{C_{2}H_{2}} + \\mathrm{Ca(OH)_{2}}$; $\\nu=0{,}2$ mol, $V=4{,}48$ l."
+    },
+    {
+     "id": "MS-KIM-4-25",
+     "number": 25,
+     "section": "Organik kimyo",
+     "topic": "Spirtlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "72 g to‘yingan bir atomli spirt mo‘l natriy bilan ta’sirlashganda 13,44 l (n.sh.) vodorod ajraldi. Spirtni toping.",
+     "options": [
+      "butanol",
+      "etanol",
+      "pentanol",
+      "propanol"
+     ],
+     "answer": 3,
+     "explanation": "$\\mathrm{2ROH} + \\mathrm{2Na} \\rightarrow \\mathrm{2RONa} + \\mathrm{H_{2}}$: $\\nu(ROH)=2\\cdot 0{,}6=1{,}2$ mol, $M=60$, $14n+18=60$, $n=3$."
+    },
+    {
+     "id": "MS-KIM-4-26",
+     "number": 26,
+     "section": "Organik kimyo",
+     "topic": "Aldegidlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "11,6 g to‘yingan bir asosli aldegid kumush oksidining ammiakdagi eritmasi bilan qizdirilganda 43,2 g kumush cho‘kdi. Aldegidni toping.",
+     "options": [
+      "propanal",
+      "etanal",
+      "pentanal",
+      "butanal"
+     ],
+     "answer": 0,
+     "explanation": "1 mol aldegid 2 mol $\\mathrm{Ag}$ beradi: $\\nu=\\dfrac{43{,}2}{216}=0{,}2$ mol, $M=58$, $n=3$."
+    },
+    {
+     "id": "MS-KIM-4-27",
+     "number": 27,
+     "section": "Organik kimyo",
+     "topic": "Karbon kislotalar va murakkab efirlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "24 g sirka kislota mo‘l etanol bilan eterifikatsiyalandi. Reaksiya unumi 50% bo‘lsa, necha gramm etilasetat hosil bo‘ladi?",
+     "options": [
+      "$8{,}8$",
+      "$12$",
+      "$35{,}2$",
+      "$17{,}6$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu=0{,}4$ mol, nazariy $35{,}2$ g, amalda $17{,}6$ g."
+    },
+    {
+     "id": "MS-KIM-4-28",
+     "number": 28,
+     "section": "Organik kimyo",
+     "topic": "Uglevodlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "630 g glyukoza spirtli bijg‘itildi. Unum 80% bo‘lsa, necha gramm etanol olinadi?",
+     "options": [
+      "$257{,}6$",
+      "$323$",
+      "$128{,}8$",
+      "$504$"
+     ],
+     "answer": 0,
+     "explanation": "$\\mathrm{C_{6}H_{12}O_{6}} \\rightarrow \\mathrm{2C_{2}H_{5}OH} + \\mathrm{2CO_{2}}$; $3{,}5\\cdot2\\cdot46\\cdot 0{,}8=257{,}6$ g."
+    },
+    {
+     "id": "MS-KIM-4-29",
+     "number": 29,
+     "section": "Organik kimyo",
+     "topic": "Azotli organik birikmalar va polimerlar",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Quyidagi moddalardan eng kuchli asosni toping.",
+     "options": [
+      "ammiak",
+      "metilamin",
+      "anilin",
+      "dimetilamin"
+     ],
+     "answer": 3,
+     "explanation": "Alkil guruhlar azotda elektron zichligini oshiradi, benzol halqasi kamaytiradi."
+    },
+    {
+     "id": "MS-KIM-4-30",
+     "number": 30,
+     "section": "Kimyoviy tahlil",
+     "topic": "Ionlarga sifat reaksiyalari",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Eritmaga $\\mathrm{Ag^{+}}$ ioni qo‘shilganda kuzatilgan belgi: oq iviqsimon cho‘kma. Eritmada qaysi ion bo‘lgan?",
+     "options": [
+      "$\\mathrm{PO_{4}^{3-}}$",
+      "$\\mathrm{SO_{4}^{2-}}$",
+      "$\\mathrm{Cl^{-}}$",
+      "$\\mathrm{Fe^{2+}}$"
+     ],
+     "answer": 2,
+     "explanation": "$\\mathrm{Cl^{-}}$ ionining sifat reaksiyasi: $\\mathrm{Ag^{+}}$ bilan oq iviqsimon cho‘kma."
+    },
+    {
+     "id": "MS-KIM-4-31",
+     "number": 31,
+     "section": "Kimyoviy tahlil",
+     "topic": "Aralashmalarni ajratish",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "Osh tuzining suvli eritmasidan tuzni qaysi usul bilan ajratish eng qulay?",
+     "options": [
+      "sublimatsiya (haydash) yo‘li bilan",
+      "bug‘latish yo‘li bilan",
+      "ajratgich voronkasi yordamida",
+      "filtrlash yo‘li bilan"
+     ],
+     "answer": 1,
+     "explanation": "Sababi: tuz uchuvchan emas."
+    },
+    {
+     "id": "MS-KIM-4-32",
+     "number": 32,
+     "section": "Kimyoviy tahlil",
+     "topic": "Berilgan konsentratsiyali eritma tayyorlash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "text": "100 g 20% li sulfat kislota eritmasini tayyorlash uchun 50% li eritmadan necha gramm olish kerak?",
+     "options": [
+      "$80$",
+      "$60$",
+      "$20$",
+      "$40$"
+     ],
+     "answer": 3,
+     "explanation": "Kerakli kislota $100\\cdot 0{,}2=20$ g; $\\dfrac{20}{0{,}5}=40$ g. Kislota suvga quyiladi, aksincha emas."
+    },
+    {
+     "id": "MS-KIM-4-33",
+     "number": 33,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Eritmalar: hisoblash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Tarkibida $49$ g $\\mathrm{H_{2}SO_{4}}$ bo‘lgan 49% li eritma berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eritmaning massasini (g) toping.",
+     "options": [
+      "$40$",
+      "$49$",
+      "$116{,}5$",
+      "$71$",
+      "$100$",
+      "$20$"
+     ],
+     "answer": 4,
+     "explanation": "$\\dfrac{49\\cdot100}{49}=100$ g."
+    },
+    {
+     "id": "MS-KIM-4-34",
+     "number": 34,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Eritmalar: hisoblash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Tarkibida $49$ g $\\mathrm{H_{2}SO_{4}}$ bo‘lgan 49% li eritma berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Kislotani to‘liq neytrallash uchun zarur $\\mathrm{NaOH}$ massasini (g) toping.",
+     "options": [
+      "$40$",
+      "$49$",
+      "$116{,}5$",
+      "$71$",
+      "$100$",
+      "$20$"
+     ],
+     "answer": 0,
+     "explanation": "$2\\cdot 0{,}5\\cdot40=40$ g."
+    },
+    {
+     "id": "MS-KIM-4-35",
+     "number": 35,
+     "section": "Moslashtirish topshiriqlari",
+     "topic": "Eritmalar: hisoblash",
+     "weights": [
+      1.875
+     ],
+     "type": "single",
+     "stem": "Tarkibida $49$ g $\\mathrm{H_{2}SO_{4}}$ bo‘lgan 49% li eritma berilgan. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Eritmaga mo‘l $\\mathrm{BaCl_{2}}$ qo‘shilganda tushadigan cho‘kma massasini (g) toping.",
+     "options": [
+      "$40$",
+      "$49$",
+      "$116{,}5$",
+      "$71$",
+      "$100$",
+      "$20$"
+     ],
+     "answer": 2,
+     "explanation": "$\\mathrm{BaSO_{4}}$: $0{,}5\\cdot233=116{,}5$ g."
+    },
+    {
+     "id": "MS-KIM-4-36",
+     "number": 36,
+     "section": "Umumiy kimyo",
+     "topic": "Termokimyoviy hisoblar",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "1 mol uglerod to‘liq yonganda 394 kJ issiqlik ajraladi. 51 g uglerod sarflanganda necha kJ issiqlik ajraladi?",
+     "answer": [
+      "1674.5"
+     ],
+     "explanation": "$\\nu=4{,}25$ mol, $Q=4{,}25\\cdot 394=1674{,}5$ kJ."
+    },
+    {
+     "id": "MS-KIM-4-37",
+     "number": 37,
+     "section": "Umumiy kimyo",
+     "topic": "Eritmalarni aralashtirish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "250 g 20% li eritmani 35% li qilish uchun unga necha gramm 60% li eritma qo‘shish kerak?",
+     "answer": [
+      "150"
+     ],
+     "explanation": "$250\\cdot 20+60x=35(250+x)$, $x=150$ g."
+    },
+    {
+     "id": "MS-KIM-4-38",
+     "number": 38,
+     "section": "Anorganik kimyo",
+     "topic": "Temir birikmalari",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "160 g $\\mathrm{Fe_{2}O_{3}}$ ni to‘liq qaytarish uchun necha litr (n.sh.) $\\mathrm{CO}$ kerak?",
+     "answer": [
+      "67.2"
+     ],
+     "explanation": "$\\mathrm{Fe_{2}O_{3}} + \\mathrm{3CO} \\rightarrow \\mathrm{2Fe} + \\mathrm{3CO_{2}}$; $3\\cdot 1\\cdot22{,}4=67{,}2$ l."
+    },
+    {
+     "id": "MS-KIM-4-39",
+     "number": 39,
+     "section": "Organik kimyo",
+     "topic": "Uglevodorod formulasini topish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "44 g uglevodorod to‘liq yondirilganda 132 g $\\mathrm{CO_{2}}$ hosil bo‘ldi. Uning bug‘i vodorodga nisbatan 22 marta og‘ir. Uglevodorod molekulasidagi vodorod atomlari sonini toping.",
+     "answer": [
+      "8"
+     ],
+     "explanation": "$M=44$, $\\nu=1$ mol, $\\nu(C)=3$, ya’ni $C_{3}$. $44-12\\cdot 3=8$: $\\mathrm{C_{3}H_{8}}$."
+    },
+    {
+     "id": "MS-KIM-4-40",
+     "number": 40,
+     "section": "Organik kimyo",
+     "topic": "Yog‘lar va sovunlanish",
+     "weights": [
+      1.875
+     ],
+     "type": "open",
+     "text": "801 g tristearin ($M=890$ g/mol) ni to‘liq sovunlantirish uchun necha gramm $\\mathrm{NaOH}$ kerak?",
+     "answer": [
+      "108"
+     ],
+     "explanation": "1 mol yog‘ga 3 mol ishqor: $3\\cdot 0{,}9\\cdot40=108$ g."
+    },
+    {
+     "id": "MS-KIM-4-41",
+     "number": 41,
+     "section": "Yozma ish",
+     "topic": "Umumiy kimyo: yozma ish",
+     "weights": [
+      7,
+      5,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "45,5 g rux 25% li sulfat kislotaning kerakli (stexiometrik) miqdorida to‘liq eritildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Sarflangan kislota eritmasining massasini (g) toping.",
+       "answer": [
+        "274.4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Ajralgan gaz hajmini (l, n.sh.) toping.",
+       "answer": [
+        "15.68"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Reaksiyadan keyingi eritma massasini (g) toping.",
+       "answer": [
+        "318.5"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Hosil bo‘lgan eritmadagi tuzning massa ulushini (%) toping. Javobni 0,1 gacha yaxlitlang.",
+       "answer": [
+        "35.4"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{Zn} + \\mathrm{H_{2}SO_{4}} \\rightarrow \\mathrm{ZnSO_{4}} + \\mathrm{H_{2}}$; $\\nu=0{,}7$ mol; $m=\\dfrac{98\\cdot 0{,}7}{0{,}25}=274{,}4$ g. b) $V=0{,}7\\cdot22{,}4=15{,}68$ l. c) $45{,}5+274{,}4-1{,}4=318{,}5$ g (vodorod chiqib ketadi). d) $\\omega=\\dfrac{161\\cdot 0{,}7}{318{,}5}\\cdot100\\%\\approx 35{,}4\\%$."
+    },
+    {
+     "id": "MS-KIM-4-42",
+     "number": 42,
+     "section": "Yozma ish",
+     "topic": "Organik kimyo: yozma ish",
+     "weights": [
+      6,
+      6,
+      6,
+      7
+     ],
+     "type": "written",
+     "text": "8,96 l (n.sh.) propilen kislota katalizatori ishtirokida suv bilan ta’sirlashtirildi (gidratlanish). Reaksiyalar to‘liq boradi deb hisoblang.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hosil bo‘lgan organik moddaning nomini yozing.",
+       "answer": [
+        "propanol-2",
+        "izopropanol",
+        "izopropil spirt",
+        "2-propanol",
+        "propan-2-ol"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shu moddaning massasini (g) toping.",
+       "answer": [
+        "24"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "U mo‘l natriy bilan ta’sirlashganda ajraladigan vodorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "4.48"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Dastlabki alkenni to‘liq yondirish uchun zarur kislorod hajmini (l, n.sh.) toping.",
+       "answer": [
+        "40.32"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{C_{3}H_{6}} + \\mathrm{H_{2}O} \\rightarrow \\mathrm{CH_{3}CH(OH)CH_{3}}$ (Markovnikov qoidasi). b) $0{,}4\\cdot 60=24$ g. c) 2 mol spirtdan 1 mol $\\mathrm{H_{2}}$: $0{,}2\\cdot22{,}4=4{,}48$ l. d) 1 mol $\\mathrm{C_{3}H_{6}}$ uchun $4{,}5$ mol $\\mathrm{O_{2}}$: $40{,}32$ l.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-KIM-4-43",
+     "number": 43,
+     "section": "Yozma ish",
+     "topic": "Anorganik kimyo: yozma ish",
+     "weights": [
+      8,
+      5,
+      7,
+      5
+     ],
+     "type": "written",
+     "text": "$\\mathrm{Na_{2}CO_{3}}$ va $\\mathrm{NaHCO_{3}}$ dan iborat 40,2 g aralashma doimiy massagacha qizdirilganda massasi 3,1 g ga kamaydi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Aralashmadagi $\\mathrm{NaHCO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "8.4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Aralashmadagi $\\mathrm{Na_{2}CO_{3}}$ massasini (g) toping.",
+       "answer": [
+        "31.8"
+       ]
+      },
+      {
+       "label": "c",
+       "text": "Dastlabki aralashma mo‘l xlorid kislotada eritilganda ajraladigan $\\mathrm{CO_{2}}$ hajmini (l, n.sh.) toping.",
+       "answer": [
+        "8.96"
+       ]
+      },
+      {
+       "label": "d",
+       "text": "Shunda hosil bo‘lgan natriy xlorid massasini (g) toping.",
+       "answer": [
+        "40.95"
+       ]
+      }
+     ],
+     "explanation": "a) $\\mathrm{2NaHCO_{3}} \\rightarrow \\mathrm{Na_{2}CO_{3}} + \\mathrm{CO_{2}} + \\mathrm{H_{2}O}$: 168 g tuzdan 62 g uchadi. $\\dfrac{3{,}1\\cdot168}{62}=8{,}4$ g. b) $40{,}2-8{,}4=31{,}8$ g. c) Har ikkala tuzdan 1 mol dan: $(0{,}3+0{,}1)\\cdot22{,}4=8{,}96$ l. d) $(2\\cdot 0{,}3+0{,}1)\\cdot58{,}5=40{,}95$ g."
+    }
+   ]
+  }
+ ]
+}

@@ -92,7 +92,7 @@ test('test start sends questions without answers or explanations (all sources)',
   const bodies = [
     { source: 'mock', subject: 'matematika', variant: '1' },
     { source: 'mock', subject: 'matematika-dtm', variant },
-    { source: 'mock', subject: 'tarix', variant: 'random' },
+    { source: 'mock', subject: 'tarix', variant: '1' },
     { source: 'exam', subject: 'tarix' },
     { source: 'exam', subject: 'matematika' },
     { source: 'konspekt', key: 'tarix-6', part: 'topic', topicId: 1 },
@@ -112,7 +112,7 @@ test('mock follows the official totals: matematika 45 / 150 min, tarix 45 / 90 m
   const math = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'matematika', variant: '1' }), mockSql(student()))).json();
   assert.equal(math.durationSeconds, 150 * 60);
   assert.equal(math.questions.length, 45);
-  const tarix = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'tarix', variant: 'random' }), mockSql(student()))).json();
+  const tarix = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'tarix', variant: '1' }), mockSql(student()))).json();
   assert.equal(tarix.durationSeconds, 90 * 60);
   assert.equal(tarix.questions.length, 45);
 });

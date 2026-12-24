@@ -1,0 +1,3893 @@
+{
+ "note": "Original savollar; tuzilma va manbalar: docs/milliy-sertifikat-reja.md",
+ "variants": [
+  {
+   "id": "1",
+   "questions": [
+    {
+     "id": "MS-FIZ-1-1",
+     "number": 1,
+     "section": "Mexanika",
+     "topic": "Kinematika: o‘rtacha tezlik",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Avtomobil yo‘lning birinchi yarmini 20 km/soat, ikkinchi yarmini 30 km/soat tezlik bilan o‘tdi. Butun yo‘ldagi o‘rtacha tezlikni (km/soat) toping.",
+     "options": [
+      "$24$",
+      "$29$",
+      "$19$",
+      "$25$"
+     ],
+     "answer": 0,
+     "explanation": "$v=\\dfrac{2v_1v_2}{v_1+v_2}=\\dfrac{2\\cdot 20\\cdot 30}{50}=24$ km/soat. O‘rta arifmetik faqat vaqtlar teng bo‘lganda to‘g‘ri."
+    },
+    {
+     "id": "MS-FIZ-1-2",
+     "number": 2,
+     "section": "Mexanika",
+     "topic": "Erkin tushish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism boshlang‘ich tezliksiz erkin tushib, oxirgi sekundda 65 m yo‘l o‘tdi. U qanday balandlikdan (m) tushgan? ($g=10\\ m/s^2$)",
+     "options": [
+      "$180$",
+      "$245$",
+      "$455$",
+      "$320$"
+     ],
+     "answer": 1,
+     "explanation": "Oxirgi sekunddagi yo‘l $\\frac g2(2t-1)=65$, bundan $t=7$ s. $h=\\frac{gt^2}2=245$ m."
+    },
+    {
+     "id": "MS-FIZ-1-3",
+     "number": 3,
+     "section": "Mexanika",
+     "topic": "Gorizontal otilgan jism",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "5 m balandlikdan 20 m/s tezlik bilan gorizontal otilgan jism otilgan joydan gorizontal yo‘nalishda qancha masofaga (m) borib tushadi? ($g=10\\ m/s^2$)",
+     "options": [
+      "$20$",
+      "$25$",
+      "$5$",
+      "$40$"
+     ],
+     "answer": 0,
+     "explanation": "Tushish vaqti $t=\\sqrt{\\frac{2h}g}=1$ s, $l=vt=20\\cdot 1=20$ m."
+    },
+    {
+     "id": "MS-FIZ-1-4",
+     "number": 4,
+     "section": "Mexanika",
+     "topic": "Aylanma harakat",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Aylana bo‘ylab tekis harakatlanayotgan jismning aylanish radiusi 4 marta orttirilib, aylanish davri 3 marta kamaytirildi. Markazga intilma tezlanish necha marta ortadi?",
+     "options": [
+      "$12$",
+      "$9$",
+      "$48$",
+      "$36$"
+     ],
+     "answer": 3,
+     "explanation": "$a=\\dfrac{4\\pi^2R}{T^2}$: $4\\cdot 3^2=36$ marta ortadi."
+    },
+    {
+     "id": "MS-FIZ-1-5",
+     "number": 5,
+     "section": "Mexanika",
+     "topic": "Nyuton qonunlari: blokdagi yuklar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Vaznsiz va ishqalanishsiz ko‘chmas blok orqali o‘tkazilgan ipning uchlariga 2 kg va 8 kg massali yuklar osilgan. Yuklar harakatlanayotganda ipning taranglik kuchini (N) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$100$",
+      "$32$",
+      "$50$",
+      "$60$"
+     ],
+     "answer": 1,
+     "explanation": "$a=\\dfrac{8-2}{10}g$, $T=\\dfrac{2m_1m_2g}{m_1+m_2}=32$ N."
+    },
+    {
+     "id": "MS-FIZ-1-6",
+     "number": 6,
+     "section": "Mexanika",
+     "topic": "Ishqalanish kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 10 m/s bo‘lgan avtomobil g‘ildiraklari to‘liq to‘xtatilib tormozlandi. Sirpanish ishqalanish koeffitsiyenti $0{,}4$ bo‘lsa, tormozlanish yo‘lini (m) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$6{,}25$",
+      "$25$",
+      "$12{,}5$",
+      "$2{,}5$"
+     ],
+     "answer": 2,
+     "explanation": "$a=\\mu g=4$, $s=\\dfrac{v^2}{2\\mu g}=12{,}5$ m."
+    },
+    {
+     "id": "MS-FIZ-1-7",
+     "number": 7,
+     "section": "Mexanika",
+     "topic": "Butun olam tortishish qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yer sirtida massasi 72 kg bo‘lgan jismga Yer sirtidan 2 Yer radiusiga teng balandlikda qanday og‘irlik kuchi (N) ta’sir qiladi? ($g=10\\ m/s^2$)",
+     "options": [
+      "$240$",
+      "$720$",
+      "$80$",
+      "$180$"
+     ],
+     "answer": 2,
+     "explanation": "Markazgacha masofa $3R$, kuch $9$ marta kamayadi: $\\dfrac{720}{9}=80$ N."
+    },
+    {
+     "id": "MS-FIZ-1-8",
+     "number": 8,
+     "section": "Mexanika",
+     "topic": "Impulsning saqlanish qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 6 m/s, massasi 2 kg bo‘lgan shar tinch turgan 1 kg massali sharga urilib, noelastik (birikib) harakatlandi. To‘qnashuvda ajralgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$12$",
+      "$18$",
+      "$24$",
+      "$36$"
+     ],
+     "answer": 0,
+     "explanation": "Umumiy tezlik $u=\\dfrac{2\\cdot 6}{3}$. $Q=\\dfrac{m_1v^2}2-\\dfrac{(m_1+m_2)u^2}2=12$ J."
+    },
+    {
+     "id": "MS-FIZ-1-9",
+     "number": 9,
+     "section": "Mexanika",
+     "topic": "Quvvat va FIK",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ko‘tarma kran 800 kg yukni 5 s da 10 m balandlikka tekis ko‘taradi. Dvigatel FIK 50% bo‘lsa, u iste’mol qiladigan quvvatni (kW) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$32$",
+      "$8$",
+      "$33$",
+      "$16$"
+     ],
+     "answer": 0,
+     "explanation": "$P=\\dfrac{mgh}{\\eta t}=\\dfrac{800\\cdot10\\cdot 10}{0{,}5\\cdot 5}=32000$ W $=32$ kW."
+    },
+    {
+     "id": "MS-FIZ-1-10",
+     "number": 10,
+     "section": "Mexanika",
+     "topic": "Mexanik tebranishlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jismning tebranish tenglamasi $x=0{,}09\\sin 10t$ (m). Uning eng katta tezligini (m/s) toping.",
+     "options": [
+      "$0{,}9$",
+      "$9$",
+      "$10$",
+      "$0{,}09$"
+     ],
+     "answer": 0,
+     "explanation": "$v_{max}=A\\omega=0{,}09\\cdot 10=0{,}9$ m/s."
+    },
+    {
+     "id": "MS-FIZ-1-11",
+     "number": 11,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Ideal gaz holat tenglamasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "64 g kislorod ($M=32$ g/mol) 200 K temperatura va $1\\cdot10^5$ Pa bosimda qanday hajmni (l) egallaydi? $R=8{,}31\\ J/(mol\\cdot K)$",
+     "options": [
+      "$66{,}48$",
+      "$16{,}62$",
+      "$33{,}24$",
+      "$332{,}4$"
+     ],
+     "answer": 2,
+     "explanation": "$\\nu=\\dfrac{64}{32}=2$ mol. $V=\\dfrac{\\nu RT}p=33{,}24$ l."
+    },
+    {
+     "id": "MS-FIZ-1-12",
+     "number": 12,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Izojarayonlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yopiq idishdagi gazning temperaturasi 150 K ga oshirilganda bosimi 50% ga ortdi. Gazning boshlang‘ich temperaturasini (K) toping.",
+     "options": [
+      "$350$",
+      "$300$",
+      "$227$",
+      "$450$"
+     ],
+     "answer": 1,
+     "explanation": "Izoxorik jarayon: $\\dfrac{\\Delta p}{p}=\\dfrac{\\Delta T}{T}$, $T=\\dfrac{150}{0{,}5}=300$ K."
+    },
+    {
+     "id": "MS-FIZ-1-13",
+     "number": 13,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Termodinamikaning birinchi qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Bir atomli ideal gaz izobarik kengayib, 2400 J ish bajardi. Gazga berilgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$6000$",
+      "$8400$",
+      "$3600$",
+      "$2400$"
+     ],
+     "answer": 0,
+     "explanation": "$\\Delta U=\\frac{3}2\\nu R\\Delta T=\\frac{3}2A$, $Q=A+\\Delta U=\\frac{5}2\\cdot 2400=6000$ J."
+    },
+    {
+     "id": "MS-FIZ-1-14",
+     "number": 14,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik mashinalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ideal issiqlik mashinasi isitkichining temperaturasi 400 K, sovitkichiniki 300 K. Isitkichdan 2 kJ issiqlik olgan mashina qancha (kJ) foydali ish bajaradi?",
+     "options": [
+      "$2$",
+      "$0{,}6$",
+      "$0{,}5$",
+      "$1{,}5$"
+     ],
+     "answer": 2,
+     "explanation": "$\\eta=1-\\dfrac{300}{400}=0{,}25$, $A=\\eta Q=0{,}5$ kJ."
+    },
+    {
+     "id": "MS-FIZ-1-15",
+     "number": 15,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik balansi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "$80^\\circ C$ li 8 kg suvga $0^\\circ C$ li muz solindi va natijada $0^\\circ C$ li suv hosil bo‘ldi. Muzning massasini (kg) toping. $c=4200\\ J/(kg\\cdot K)$, $\\lambda=336\\ kJ/kg$.",
+     "options": [
+      "$4$",
+      "$16$",
+      "$9$",
+      "$8$"
+     ],
+     "answer": 3,
+     "explanation": "$cm t=\\lambda m_m$: $m_m=\\dfrac{4200\\cdot 8\\cdot 80}{336000}=8$ kg."
+    },
+    {
+     "id": "MS-FIZ-1-16",
+     "number": 16,
+     "section": "Elektr va magnetizm",
+     "topic": "Kulon qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlari 3 nC va 12 nC bo‘lgan bir xil metall sharchalar bir-biriga tekkizilib, avvalgi masofaga qaytarildi. Kulon kuchining keyingi qiymati dastlabkisiga nisbatan qanday bo‘ladi ($F_2/F_1$)?",
+     "options": [
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{16}{25}$",
+      "$\\dfrac{9}{16}$",
+      "$\\dfrac{25}{16}$"
+     ],
+     "answer": 3,
+     "explanation": "Tekkandan keyin har birida $q=\\dfrac{3+12}2$ nC. $\\dfrac{F_2}{F_1}=\\dfrac{q^2}{|q_1q_2|}=\\dfrac{25}{16}$."
+    },
+    {
+     "id": "MS-FIZ-1-17",
+     "number": 17,
+     "section": "Elektr va magnetizm",
+     "topic": "Kondensator energiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlangan yassi havo kondensatorining energiyasi 22 mJ. Kondensator manbadan uzilgan holda plastinkalari orasidagi masofa 2 marta oshirildi. Uning energiyasi (mJ) qanday bo‘ladi?",
+     "options": [
+      "$44$",
+      "$88$",
+      "$22$",
+      "$11$"
+     ],
+     "answer": 0,
+     "explanation": "Uzilgan kondensatorda $q$ o‘zgarmaydi: $W=\\dfrac{q^2}{2C}$, $C$ 2 marta kamayadi, energiya 2 marta ortadi: 44 mJ."
+    },
+    {
+     "id": "MS-FIZ-1-18",
+     "number": 18,
+     "section": "Elektr va magnetizm",
+     "topic": "To‘liq zanjir uchun Om qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tok manbaiga 10 Ω qarshilik ulanganda zanjirdagi tok 3 A, 16 Ω ulanganda 2 A bo‘ldi. Manbaning ichki qarshiligini (Ω) toping.",
+     "options": [
+      "$12$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explanation": "$3(10+r)=2(16+r)$, bundan $r=2$ Ω."
+    },
+    {
+     "id": "MS-FIZ-1-19",
+     "number": 19,
+     "section": "Elektr va magnetizm",
+     "topic": "O‘tkazgichlarni ulash",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "5 Ω va 20 Ω li rezistorlar parallel ulanib, ularga ketma-ket 12 Ω li rezistor ulangan. Zanjir uchlariga 32 V kuchlanish berildi. 5 Ω li rezistordan o‘tayotgan tokni (A) toping.",
+     "options": [
+      "$6{,}4$",
+      "$1{,}6$",
+      "$2$",
+      "$0{,}4$"
+     ],
+     "answer": 1,
+     "explanation": "$R=12+\\dfrac{5\\cdot 20}{25}=16$ Ω, $I=2$ A. Parallel qismdagi kuchlanish $8$ V, $I_{5}=1{,}6$ A."
+    },
+    {
+     "id": "MS-FIZ-1-20",
+     "number": 20,
+     "section": "Elektr va magnetizm",
+     "topic": "Tokning ishi va quvvati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektr choynakning birinchi spirali ulanganda suv 12 minutda, ikkinchisi ulanganda 24 minutda qaynaydi. Spirallar parallel ulansa, shuncha suv necha minutda qaynaydi?",
+     "options": [
+      "$12$",
+      "$8$",
+      "$36$",
+      "$18$"
+     ],
+     "answer": 1,
+     "explanation": "$Q=\\dfrac{U^2}Rt$, demak $t\\sim R$. $t=\\dfrac{12\\cdot 24}{12+24}=8$ min."
+    },
+    {
+     "id": "MS-FIZ-1-21",
+     "number": 21,
+     "section": "Elektr va magnetizm",
+     "topic": "Turli muhitlarda tok: elektroliz",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektrolit orqali 30 minut davomida 8 A tok o‘tkazildi. Katodda ajralgan kumush massasini (g) toping. Elektrokimyoviy ekvivalent $1{,}12$ mg/C.",
+     "options": [
+      "$161{,}28$",
+      "$8{,}064$",
+      "$32{,}256$",
+      "$16{,}128$"
+     ],
+     "answer": 3,
+     "explanation": "$m=kIt=1{,}12\\cdot10^{-3}\\cdot 8\\cdot 1800=16{,}128$ g."
+    },
+    {
+     "id": "MS-FIZ-1-22",
+     "number": 22,
+     "section": "Elektr va magnetizm",
+     "topic": "Amper kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Uzunligi 50 cm, massasi 60 g bo‘lgan gorizontal o‘tkazgichdan 12 A tok o‘tmoqda. O‘tkazgich havoda muallaq turishi uchun unga tik gorizontal magnit maydon induksiyasi (T) qancha bo‘lishi kerak? $g=10\\ m/s^2$",
+     "options": [
+      "$0{,}01$",
+      "$0{,}2$",
+      "$1$",
+      "$0{,}1$"
+     ],
+     "answer": 3,
+     "explanation": "$mg=BIl$, bundan $B=\\dfrac{mg}{Il}=0{,}1$ T."
+    },
+    {
+     "id": "MS-FIZ-1-23",
+     "number": 23,
+     "section": "Elektr va magnetizm",
+     "topic": "Elektromagnit induksiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yuzi 90 $cm^2$, o‘ramlari soni 70 ta bo‘lgan g‘altak tekisligiga tik magnit maydon induksiyasi $0{,}2$ s da $0{,}4$ T dan nolgacha tekis kamaydi. Induksiya EYuK ni (V) toping.",
+     "options": [
+      "$0{,}018$",
+      "$1{,}26$",
+      "$12{,}6$",
+      "$2{,}52$"
+     ],
+     "answer": 1,
+     "explanation": "$\\varepsilon=N\\dfrac{\\Delta B\\,S}{\\Delta t}=70\\cdot\\dfrac{0{,}4\\cdot 90\\cdot10^{-4}}{0{,}2}=1{,}26$ V."
+    },
+    {
+     "id": "MS-FIZ-1-24",
+     "number": 24,
+     "section": "Elektr va magnetizm",
+     "topic": "Tebranish konturi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tebranish konturidagi kondensator sig‘imi 16 marta, g‘altak induktivligi 9 marta oshirildi. Erkin elektromagnit tebranishlar davri necha marta ortadi?",
+     "options": [
+      "$25$",
+      "$144$",
+      "$12$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explanation": "Tomson formulasi $T=2\\pi\\sqrt{LC}$: $\\sqrt{144}=12$ marta."
+    },
+    {
+     "id": "MS-FIZ-1-25",
+     "number": 25,
+     "section": "Elektr va magnetizm",
+     "topic": "O‘zgaruvchan tok",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Aktiv qarshiligi 12 Ω, induktiv qarshiligi 21 Ω, sig‘im qarshiligi 5 Ω bo‘lgan ketma-ket zanjirga 60 V o‘zgaruvchan kuchlanish berildi. Zanjirdagi tokni (A) toping.",
+     "options": [
+      "$4$",
+      "$6$",
+      "$2$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explanation": "$Z=\\sqrt{12^2+(21-5)^2}=20$ Ω, $I=\\dfrac{60}{20}=3$ A."
+    },
+    {
+     "id": "MS-FIZ-1-26",
+     "number": 26,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "To‘la ichki qaytish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Muhit–havo chegarasida yorug‘lik uchun to‘la ichki qaytishning chegaraviy burchagi sinusi $0{,}625$ ga teng. Shu muhitda yorug‘lik tezligini ($10^8\\ m/s$) toping. $c=3\\cdot10^8\\ m/s$",
+     "options": [
+      "$2{,}375$",
+      "$1{,}875$",
+      "$4{,}8$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explanation": "$\\sin\\alpha_0=\\dfrac1n$, $v=\\dfrac cn=3\\cdot10^8\\cdot 0{,}625=1{,}875\\cdot10^8$ m/s."
+    },
+    {
+     "id": "MS-FIZ-1-27",
+     "number": 27,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Yupqa linza",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Fokus masofasi 6 cm bo‘lgan yig‘uvchi linza buyumning 4 marta kattalashgan haqiqiy tasvirini hosil qiladi. Buyumdan linzagacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$24$",
+      "$7{,}5$",
+      "$30$",
+      "$4{,}5$"
+     ],
+     "answer": 1,
+     "explanation": "$f=4d$, $\\dfrac1F=\\dfrac1d+\\dfrac1{4d}$, $d=\\dfrac{5}{4}F=7{,}5$ cm."
+    },
+    {
+     "id": "MS-FIZ-1-28",
+     "number": 28,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Difraksion panjara",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "1 mm da 250 ta shtrixi bo‘lgan difraksion panjaraga 600 nm to‘lqin uzunlikli yorug‘lik tik tushmoqda. Kuzatish mumkin bo‘lgan eng katta tartibli maksimum nomerini toping.",
+     "options": [
+      "$13$",
+      "$5$",
+      "$7$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explanation": "$d=\\dfrac{1\\ mm}{250}=4000$ nm, $k\\le\\dfrac d\\lambda=6{,}67$, eng katta butun $k=6$."
+    },
+    {
+     "id": "MS-FIZ-1-29",
+     "number": 29,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Fotoeffekt",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Metalldan elektronning chiqish ishi $3{,}1$ eV. Metallga energiyasi $6{,}1$ eV bo‘lgan fotonlar tushmoqda. Fototokni to‘xtatish uchun zarur bo‘lgan tutuvchi kuchlanishni (V) toping.",
+     "options": [
+      "$3$",
+      "$3{,}1$",
+      "$9{,}2$",
+      "$6{,}1$"
+     ],
+     "answer": 0,
+     "explanation": "Eynshteyn tenglamasi: $eU=h\\nu-A=6{,}1-3{,}1=3$ eV, $U=3$ V."
+    },
+    {
+     "id": "MS-FIZ-1-30",
+     "number": 30,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Radioaktiv yemirilish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "${}^{238}_{92}X$ (uran) yadrosi ketma-ket yemirilishlar natijasida ${}^{214}_{85}Y$ yadrosiga aylandi. Nechta $\\alpha$ va $\\beta^-$ yemirilish yuz bergan?",
+     "options": [
+      "7 ta $\\alpha$ va 5 ta $\\beta^-$",
+      "6 ta $\\alpha$ va 5 ta $\\beta^-$",
+      "6 ta $\\alpha$ va 6 ta $\\beta^-$",
+      "5 ta $\\alpha$ va 7 ta $\\beta^-$"
+     ],
+     "answer": 1,
+     "explanation": "Massa soni 24 ga kamaydi: $24:4=6$ ta $\\alpha$. Zaryad $92-2\\cdot 6+n=85$, $n=5$ ta $\\beta^-$."
+    },
+    {
+     "id": "MS-FIZ-1-31",
+     "number": 31,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Yarim yemirilish davri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Radioaktiv izotopning yarim yemirilish davri 8 soat. 16 soatda yadrolarning necha foizi yemiriladi?",
+     "options": [
+      "$25$",
+      "$50$",
+      "$37{,}5$",
+      "$75$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{16}{8}=2$ ta davr o‘tdi. Qolgani $\\dfrac{100\\%}{2^{2}}=25\\%$, yemirilgani $75\\%$."
+    },
+    {
+     "id": "MS-FIZ-1-32",
+     "number": 32,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Fizika va hayot",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Baland tog‘da suv 100 °C dan past temperaturada qaynaydi. Shu sabab tog‘da ovqat qanday pishadi?",
+     "options": [
+      "Bir xil vaqtda pishadi, chunki suv qaynab turibdi",
+      "Tezroq pishadi, chunki atmosfera bosimi kam",
+      "Tezroq pishadi, chunki suv tezroq qaynaydi",
+      "Sekinroq pishadi, chunki qaynayotgan suv temperaturasi pastroq"
+     ],
+     "answer": 3,
+     "explanation": "Bosim kamaysa qaynash temperaturasi pasayadi, mahsulot pastroq temperaturada pishadi."
+    },
+    {
+     "id": "MS-FIZ-1-33",
+     "number": 33,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Termodinamik sikl",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Rasmda bir atomli ideal gazning $1\\to2\\to3\\to4\\to1$ sikli tasvirlangan ($1\\ kPa\\cdot l=1\\ J$). 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Gazning bir siklda bajargan ishini (J) toping.",
+     "options": [
+      "$300$",
+      "$400$",
+      "$750$",
+      "$500$",
+      "$200$",
+      "$450$"
+     ],
+     "answer": 4,
+     "explanation": "Ish — to‘rtburchak yuzi: $(300-100)(2-1)=200$ J.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20210%22%20width%3D%22300%22%20height%3D%22210%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22210%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22285%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%2245%22%20y2%3D%2215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpolygon%20points%3D%22100%2C60%20230%2C60%20230%2C140%20100%2C140%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%2260%22%20x2%3D%22100%22%20y2%3D%2260%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22230%22%20y1%3D%22140%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%3E300%3C%2Ftext%3E%3Ctext%20x%3D%2225%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3E100%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%3Ep%2C%20kPa%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3EV%2C%20l%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E3%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "p–V koordinatalarda to‘rtburchak sikl"
+    },
+    {
+     "id": "MS-FIZ-1-34",
+     "number": 34,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Termodinamik sikl",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Rasmda bir atomli ideal gazning $1\\to2\\to3\\to4\\to1$ sikli tasvirlangan ($1\\ kPa\\cdot l=1\\ J$). 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$1\\to2$ jarayonda gaz ichki energiyasining o‘zgarishini (J) toping.",
+     "options": [
+      "$300$",
+      "$400$",
+      "$750$",
+      "$500$",
+      "$200$",
+      "$450$"
+     ],
+     "answer": 0,
+     "explanation": "$\\Delta U=\\frac32V\\Delta p=\\frac32\\cdot 1\\cdot 200=300$ J.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20210%22%20width%3D%22300%22%20height%3D%22210%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22210%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22285%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%2245%22%20y2%3D%2215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpolygon%20points%3D%22100%2C60%20230%2C60%20230%2C140%20100%2C140%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%2260%22%20x2%3D%22100%22%20y2%3D%2260%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22230%22%20y1%3D%22140%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%3E300%3C%2Ftext%3E%3Ctext%20x%3D%2225%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3E100%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%3Ep%2C%20kPa%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3EV%2C%20l%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E3%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "p–V koordinatalarda to‘rtburchak sikl"
+    },
+    {
+     "id": "MS-FIZ-1-35",
+     "number": 35,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Termodinamik sikl",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Rasmda bir atomli ideal gazning $1\\to2\\to3\\to4\\to1$ sikli tasvirlangan ($1\\ kPa\\cdot l=1\\ J$). 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$2\\to3$ jarayonda gazga berilgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$300$",
+      "$400$",
+      "$750$",
+      "$500$",
+      "$200$",
+      "$450$"
+     ],
+     "answer": 2,
+     "explanation": "$Q=\\frac52p\\Delta V=\\frac52\\cdot 300\\cdot 1=750$ J.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20210%22%20width%3D%22300%22%20height%3D%22210%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22210%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22285%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%2245%22%20y2%3D%2215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpolygon%20points%3D%22100%2C60%20230%2C60%20230%2C140%20100%2C140%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%2260%22%20x2%3D%22100%22%20y2%3D%2260%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22230%22%20y1%3D%22140%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%3E300%3C%2Ftext%3E%3Ctext%20x%3D%2225%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3E100%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%3Ep%2C%20kPa%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3EV%2C%20l%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E3%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "p–V koordinatalarda to‘rtburchak sikl"
+    },
+    {
+     "id": "MS-FIZ-1-36",
+     "number": 36,
+     "section": "Mexanika",
+     "topic": "Erkin tushish va otilgan jism",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "20 m balandlikdan jism 60 m/s tezlik bilan tik yuqoriga otildi ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jismning yer sirtidan eng katta balandligini (m) toping.",
+       "answer": [
+        "200"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Otilgandan 4 s o‘tgach jismning tezligini (m/s) toping.",
+       "answer": [
+        "20"
+       ]
+      }
+     ],
+     "explanation": "$H=20+\\dfrac{60^2}{20}=200$ m. $v=60-10\\cdot 4=20$ m/s."
+    },
+    {
+     "id": "MS-FIZ-1-37",
+     "number": 37,
+     "section": "Mexanika",
+     "topic": "Qiya tekislik",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "6 kg massali jism qiyalik burchagi sinusi $0{,}6$ (kosinusi $0{,}8$) bo‘lgan qiya tekislikda turibdi. Ishqalanish koeffitsiyenti $0{,}125$ ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jism erkin sirpanib tushayotgandagi tezlanishini ($m/s^2$) toping.",
+       "answer": [
+        "5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Jismni tekislik bo‘ylab yuqoriga tekis tortish uchun zarur kuchni (N) toping.",
+       "answer": [
+        "42"
+       ]
+      }
+     ],
+     "explanation": "$a=g(\\sin\\alpha-\\mu\\cos\\alpha)=5$ $m/s^2$. $F=mg(\\sin\\alpha+\\mu\\cos\\alpha)=42$ N."
+    },
+    {
+     "id": "MS-FIZ-1-38",
+     "number": 38,
+     "section": "Mexanika",
+     "topic": "Prujinali mayatnik energiyasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Bikrligi 1000 N/m bo‘lgan prujinaga mahkamlangan yuk 16 cm amplituda bilan so‘nmas tebranmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tebranishning to‘la mexanik energiyasini (J) toping.",
+       "answer": [
+        "12.8"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yuk muvozanat vaziyatidan 8 cm uzoqda bo‘lgan paytdagi kinetik energiyasini (J) toping.",
+       "answer": [
+        "9.6"
+       ]
+      }
+     ],
+     "explanation": "$E=\\dfrac{kA^2}2=12{,}8$ J. $E_k=\\dfrac{k(A^2-x^2)}2=9{,}6$ J."
+    },
+    {
+     "id": "MS-FIZ-1-39",
+     "number": 39,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Gaz qonunlari",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Hajmi 9 l bo‘lgan silindrda porshen ostida 300 kPa bosimli, 300 K temperaturali ideal gaz bor.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hajm o‘zgarmasdan gaz 360 K gacha qizdirilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "360"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Dastlabki holatdan gaz izotermik ravishda 4.5 l gacha siqilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "600"
+       ]
+      }
+     ],
+     "explanation": "a) $p=300\\cdot\\dfrac{360}{300}=360$ kPa. b) $p=300\\cdot\\dfrac{9}{4{,}5}=600$ kPa."
+    },
+    {
+     "id": "MS-FIZ-1-40",
+     "number": 40,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik miqdori",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Quvvati $2{,}1$ kW bo‘lgan choynakda $20^\\circ C$ li 5 kg suv qaynash temperaturasigacha isitildi. $c=4{,}2\\ kJ/(kg\\cdot K)$, choynak FIK 50%.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Suv olgan issiqlik miqdorini (kJ) toping.",
+       "answer": [
+        "1680"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Suv necha sekundda qaynash temperaturasiga yetadi?",
+       "answer": [
+        "1600"
+       ]
+      }
+     ],
+     "explanation": "$Q=5\\cdot4{,}2\\cdot 80=1680$ kJ. $t=\\dfrac{Q}{\\eta P}=1600$ s."
+    },
+    {
+     "id": "MS-FIZ-1-41",
+     "number": 41,
+     "section": "Elektr va magnetizm",
+     "topic": "Tok manbai",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "EYuK 36 V, ichki qarshiligi 2 Ω bo‘lgan manbaga 10 Ω li rezistor ulangan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Rezistorda ajraladigan quvvatni (W) toping.",
+       "answer": [
+        "90"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qisqa tutashuv tokini (A) toping.",
+       "answer": [
+        "18"
+       ]
+      }
+     ],
+     "explanation": "$I=\\dfrac{36}{10+2}=3$ A, $P=I^2R=90$ W. $I_{qt}=\\dfrac{36}{2}=18$ A."
+    },
+    {
+     "id": "MS-FIZ-1-42",
+     "number": 42,
+     "section": "Elektr va magnetizm",
+     "topic": "Magnit maydondagi o‘tkazgich",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Induksiyasi $0{,}7$ T bo‘lgan bir jinsli magnit maydonda uzunligi 20 cm bo‘lgan to‘g‘ri o‘tkazgich kuch chiziqlariga tik joylashgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "O‘tkazgichdan 15 A tok o‘tganda unga ta’sir etuvchi Amper kuchini (N) toping.",
+       "answer": [
+        "2.1"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "O‘tkazgich o‘ziga va maydonga tik yo‘nalishda 5 m/s tezlik bilan harakatlansa, unda hosil bo‘ladigan induksiya EYuK ni (V) toping.",
+       "answer": [
+        "0.7"
+       ]
+      }
+     ],
+     "explanation": "$F=BIl=2{,}1$ N. $\\varepsilon=Blv=0{,}7$ V."
+    },
+    {
+     "id": "MS-FIZ-1-43",
+     "number": 43,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Linza formulasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Buyum fokus masofasi 20 cm bo‘lgan yig‘uvchi linzadan 25 cm masofada turibdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Linzadan tasvirgacha bo‘lgan masofani (cm) toping.",
+       "answer": [
+        "100"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Linzaning kattalashtirishini toping.",
+       "answer": [
+        "4"
+       ]
+      }
+     ],
+     "explanation": "$\\dfrac1f=\\dfrac1{20}-\\dfrac1{25}$, $f=100$ cm. $\\Gamma=\\dfrac fd=4$."
+    },
+    {
+     "id": "MS-FIZ-1-44",
+     "number": 44,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Interferensiya",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Kogerent manbalardan to‘lqin uzunligi 700 nm bo‘lgan yorug‘lik chiqmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Ekranda 5-tartibli maksimum hosil bo‘lgan nuqta uchun yo‘llar farqini (µm) toping.",
+       "answer": [
+        "3.5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yo‘llar farqi $7{,}35$ µm bo‘lgan nuqtada nechanchi tartibli minimum kuzatiladi ($\\Delta=(2k+1)\\frac\\lambda2$, $k$ ni toping)?",
+       "answer": [
+        "10"
+       ]
+      }
+     ],
+     "explanation": "$\\Delta=k\\lambda=3{,}5$ µm. $2k+1=\\dfrac{2\\Delta}\\lambda=21$, $k=10$."
+    },
+    {
+     "id": "MS-FIZ-1-45",
+     "number": 45,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Vodorod atomi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Faraziy vodorodsimon atomning energetik sathlari $E_n=-\\dfrac{14{,}4}{n^2}$ eV formula bilan ifodalanadi. Atomlar 4-energetik sathga o‘tkazildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Atom 4-sathdan 2-sathga o‘tganda chiqarilgan foton energiyasini (eV) toping.",
+       "answer": [
+        "2.7"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shunday atomlar to‘plami quyi sathlarga o‘tganda ko‘pi bilan nechta xil energiyali foton chiqaradi?",
+       "answer": [
+        "6"
+       ]
+      }
+     ],
+     "explanation": "$E=14{,}4\\left(\\dfrac1{4}-\\dfrac1{16}\\right)=2{,}7$ eV. $N=\\dfrac{n(n-1)}2=6$."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "questions": [
+    {
+     "id": "MS-FIZ-2-1",
+     "number": 1,
+     "section": "Mexanika",
+     "topic": "Kinematika: tekis tezlanuvchan harakat",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism 7 m/s boshlang‘ich tezlik va 6 $m/s^2$ tezlanish bilan to‘g‘ri chiziqli harakatlanmoqda. U 7-sekundning o‘zida necha metr yo‘l bosadi?",
+     "options": [
+      "$196$",
+      "$46$",
+      "$52$",
+      "$49$"
+     ],
+     "answer": 1,
+     "explanation": "$s_n=v_0+a\\left(n-\\frac12\\right)=7+6\\cdot 6{,}5=46$ m."
+    },
+    {
+     "id": "MS-FIZ-2-2",
+     "number": 2,
+     "section": "Mexanika",
+     "topic": "Erkin tushish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism boshlang‘ich tezliksiz erkin tushib, oxirgi sekundda 35 m yo‘l o‘tdi. U qanday balandlikdan (m) tushgan? ($g=10\\ m/s^2$)",
+     "options": [
+      "$80$",
+      "$125$",
+      "$45$",
+      "$140$"
+     ],
+     "answer": 0,
+     "explanation": "Oxirgi sekunddagi yo‘l $\\frac g2(2t-1)=35$, bundan $t=4$ s. $h=\\frac{gt^2}2=80$ m."
+    },
+    {
+     "id": "MS-FIZ-2-3",
+     "number": 3,
+     "section": "Mexanika",
+     "topic": "Burchak ostida otilgan jism",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism gorizontga $30^\\circ$ burchak ostida 70 m/s tezlik bilan otildi. Uning eng katta ko‘tarilish balandligini (m) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$183{,}75$",
+      "$61{,}25$",
+      "$245$",
+      "$122{,}5$"
+     ],
+     "answer": 1,
+     "explanation": "$H=\\dfrac{v^2\\sin^2 30^\\circ}{2g}=\\dfrac{4900\\cdot 0{,}25}{20}=61{,}25$ m."
+    },
+    {
+     "id": "MS-FIZ-2-4",
+     "number": 4,
+     "section": "Mexanika",
+     "topic": "Aylanma harakat",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Aylana bo‘ylab tekis harakatlanayotgan jismning aylanish radiusi 3 marta orttirilib, aylanish davri 4 marta kamaytirildi. Markazga intilma tezlanish necha marta ortadi?",
+     "options": [
+      "$12$",
+      "$48$",
+      "$36$",
+      "$16$"
+     ],
+     "answer": 1,
+     "explanation": "$a=\\dfrac{4\\pi^2R}{T^2}$: $3\\cdot 4^2=48$ marta ortadi."
+    },
+    {
+     "id": "MS-FIZ-2-5",
+     "number": 5,
+     "section": "Mexanika",
+     "topic": "Vazn va o‘ta yuklanish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Massasi 50 kg bo‘lgan odam 3 $m/s^2$ tezlanish bilan pastga tezlanayotgan liftda turibdi. Uning vaznini (N) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$150$",
+      "$500$",
+      "$350$",
+      "$650$"
+     ],
+     "answer": 2,
+     "explanation": "$P=m(g-a)=50\\cdot 7=350$ N."
+    },
+    {
+     "id": "MS-FIZ-2-6",
+     "number": 6,
+     "section": "Mexanika",
+     "topic": "Ishqalanish kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 10 m/s bo‘lgan avtomobil g‘ildiraklari to‘liq to‘xtatilib tormozlandi. Sirpanish ishqalanish koeffitsiyenti $0{,}25$ bo‘lsa, tormozlanish yo‘lini (m) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$40$",
+      "$10$",
+      "$20$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explanation": "$a=\\mu g=2{,}5$, $s=\\dfrac{v^2}{2\\mu g}=20$ m."
+    },
+    {
+     "id": "MS-FIZ-2-7",
+     "number": 7,
+     "section": "Mexanika",
+     "topic": "Birinchi kosmik tezlik",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Sayyoraning massasi Yernikidan 9 marta katta, radiusi Yernikiga teng. Shu sayyora uchun birinchi kosmik tezlik Yernikidan necha marta farq qiladi (nisbatni toping)?",
+     "options": [
+      "$6$",
+      "$3$",
+      "$1{,}5$",
+      "$9$"
+     ],
+     "answer": 1,
+     "explanation": "$v=\\sqrt{\\dfrac{GM}R}$, nisbat $\\sqrt{\\dfrac{9}{1}}=3$."
+    },
+    {
+     "id": "MS-FIZ-2-8",
+     "number": 8,
+     "section": "Mexanika",
+     "topic": "Impulsning saqlanish qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 6 m/s, massasi 5 kg bo‘lgan shar tinch turgan 5 kg massali sharga urilib, noelastik (birikib) harakatlandi. To‘qnashuvda ajralgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$22{,}5$",
+      "$45$",
+      "$90$",
+      "$67{,}5$"
+     ],
+     "answer": 1,
+     "explanation": "Umumiy tezlik $u=\\dfrac{5\\cdot 6}{10}$. $Q=\\dfrac{m_1v^2}2-\\dfrac{(m_1+m_2)u^2}2=45$ J."
+    },
+    {
+     "id": "MS-FIZ-2-9",
+     "number": 9,
+     "section": "Mexanika",
+     "topic": "Quvvat va FIK",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ko‘tarma kran 400 kg yukni 5 s da 12 m balandlikka tekis ko‘taradi. Dvigatel FIK 50% bo‘lsa, u iste’mol qiladigan quvvatni (kW) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$19{,}2$",
+      "$4{,}8$",
+      "$20{,}2$",
+      "$9{,}6$"
+     ],
+     "answer": 0,
+     "explanation": "$P=\\dfrac{mgh}{\\eta t}=\\dfrac{400\\cdot10\\cdot 12}{0{,}5\\cdot 5}=19200$ W $=19{,}2$ kW."
+    },
+    {
+     "id": "MS-FIZ-2-10",
+     "number": 10,
+     "section": "Mexanika",
+     "topic": "Arximed kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zichligi 800 $kg/m^3$ bo‘lgan jism suvda suzmoqda ($\\rho_{suv}=1000\\ kg/m^3$). Jism hajmining necha foizi suv ustida qoladi?",
+     "options": [
+      "$30$",
+      "$80$",
+      "$20$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explanation": "$\\dfrac{V_{botgan}}{V}=\\dfrac{800}{1000}$, suv ustida $100\\%-80\\%=19.999999999999996\\%$."
+    },
+    {
+     "id": "MS-FIZ-2-11",
+     "number": 11,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Ideal gaz holat tenglamasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "176 g karbonat angidrid ($M=44$ g/mol) 250 K temperatura va $1\\cdot10^5$ Pa bosimda qanday hajmni (l) egallaydi? $R=8{,}31\\ J/(mol\\cdot K)$",
+     "options": [
+      "$41{,}55$",
+      "$332{,}4$",
+      "$166{,}2$",
+      "$83{,}1$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu=\\dfrac{176}{44}=4$ mol. $V=\\dfrac{\\nu RT}p=83{,}1$ l."
+    },
+    {
+     "id": "MS-FIZ-2-12",
+     "number": 12,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Izojarayonlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yopiq idishdagi gazning temperaturasi 100 K ga oshirilganda bosimi 40% ga ortdi. Gazning boshlang‘ich temperaturasini (K) toping.",
+     "options": [
+      "$250$",
+      "$350$",
+      "$300$",
+      "$177$"
+     ],
+     "answer": 0,
+     "explanation": "Izoxorik jarayon: $\\dfrac{\\Delta p}{p}=\\dfrac{\\Delta T}{T}$, $T=\\dfrac{100}{0{,}4}=250$ K."
+    },
+    {
+     "id": "MS-FIZ-2-13",
+     "number": 13,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Termodinamikaning birinchi qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ikki atomli ideal gaz izobarik kengayib, 400 J ish bajardi. Gazga berilgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$400$",
+      "$1000$",
+      "$1400$",
+      "$600$"
+     ],
+     "answer": 2,
+     "explanation": "$\\Delta U=\\frac{5}2\\nu R\\Delta T=\\frac{5}2A$, $Q=A+\\Delta U=\\frac{7}2\\cdot 400=1400$ J."
+    },
+    {
+     "id": "MS-FIZ-2-14",
+     "number": 14,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik mashinalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ideal issiqlik mashinasi isitkichining temperaturasi 450 K, sovitkichiniki 360 K. Isitkichdan 5 kJ issiqlik olgan mashina qancha (kJ) foydali ish bajaradi?",
+     "options": [
+      "$4$",
+      "$1$",
+      "$1{,}8$",
+      "$5$"
+     ],
+     "answer": 1,
+     "explanation": "$\\eta=1-\\dfrac{360}{450}=0{,}2$, $A=\\eta Q=1$ kJ."
+    },
+    {
+     "id": "MS-FIZ-2-15",
+     "number": 15,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Havoning namligi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Berilgan temperaturada to‘yingan bug‘ bosimi $2{,}4$ kPa. Havoning nisbiy namligi 40% bo‘lsa, suv bug‘ining parsial bosimini (kPa) toping.",
+     "options": [
+      "$0{,}96$",
+      "$1{,}92$",
+      "$2{,}4$",
+      "$1{,}44$"
+     ],
+     "answer": 0,
+     "explanation": "$p=\\varphi p_0=0{,}4\\cdot 2{,}4=0{,}96$ kPa."
+    },
+    {
+     "id": "MS-FIZ-2-16",
+     "number": 16,
+     "section": "Elektr va magnetizm",
+     "topic": "Kulon qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlari 4 nC va -16 nC bo‘lgan bir xil metall sharchalar bir-biriga tekkizilib, avvalgi masofaga qaytarildi. Kulon kuchining keyingi qiymati dastlabkisiga nisbatan qanday bo‘ladi ($F_2/F_1$)?",
+     "options": [
+      "$\\dfrac{16}{9}$",
+      "$\\dfrac{9}{16}$",
+      "$\\dfrac{9}{4}$",
+      "$\\dfrac{1}{2}$"
+     ],
+     "answer": 1,
+     "explanation": "Tekkandan keyin har birida $q=\\dfrac{4-16}2$ nC. $\\dfrac{F_2}{F_1}=\\dfrac{q^2}{|q_1q_2|}=\\dfrac{9}{16}$."
+    },
+    {
+     "id": "MS-FIZ-2-17",
+     "number": 17,
+     "section": "Elektr va magnetizm",
+     "topic": "Kondensator energiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlangan yassi havo kondensatorining energiyasi 36 mJ. Kondensator manbadan uzilgan holda plastinkalari orasidagi masofa 4 marta oshirildi. Uning energiyasi (mJ) qanday bo‘ladi?",
+     "options": [
+      "$36$",
+      "$9$",
+      "$144$",
+      "$576$"
+     ],
+     "answer": 2,
+     "explanation": "Uzilgan kondensatorda $q$ o‘zgarmaydi: $W=\\dfrac{q^2}{2C}$, $C$ 4 marta kamayadi, energiya 4 marta ortadi: 144 mJ."
+    },
+    {
+     "id": "MS-FIZ-2-18",
+     "number": 18,
+     "section": "Elektr va magnetizm",
+     "topic": "To‘liq zanjir uchun Om qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tok manbaiga 2 Ω qarshilik ulanganda zanjirdagi tok 4 A, 8 Ω ulanganda 2 A bo‘ldi. Manbaning ichki qarshiligini (Ω) toping.",
+     "options": [
+      "$5$",
+      "$8$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explanation": "$4(2+r)=2(8+r)$, bundan $r=4$ Ω."
+    },
+    {
+     "id": "MS-FIZ-2-19",
+     "number": 19,
+     "section": "Elektr va magnetizm",
+     "topic": "O‘tkazgichlarni ulash",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "12 Ω va 24 Ω li rezistorlar parallel ulanib, ularga ketma-ket 4 Ω li rezistor ulangan. Zanjir uchlariga 36 V kuchlanish berildi. 12 Ω li rezistordan o‘tayotgan tokni (A) toping.",
+     "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$1{,}5$"
+     ],
+     "answer": 0,
+     "explanation": "$R=4+\\dfrac{12\\cdot 24}{36}=12$ Ω, $I=3$ A. Parallel qismdagi kuchlanish $24$ V, $I_{12}=2$ A."
+    },
+    {
+     "id": "MS-FIZ-2-20",
+     "number": 20,
+     "section": "Elektr va magnetizm",
+     "topic": "Tokning ishi va quvvati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektr choynakning birinchi spirali ulanganda suv 12 minutda, ikkinchisi ulanganda 24 minutda qaynaydi. Spirallar ketma-ket ulansa, shuncha suv necha minutda qaynaydi?",
+     "options": [
+      "$36$",
+      "$12$",
+      "$8$",
+      "$18$"
+     ],
+     "answer": 0,
+     "explanation": "$Q=\\dfrac{U^2}Rt$, demak $t\\sim R$. $t=12+24=36$ min."
+    },
+    {
+     "id": "MS-FIZ-2-21",
+     "number": 21,
+     "section": "Elektr va magnetizm",
+     "topic": "Turli muhitlarda tok: elektroliz",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektrolit orqali 50 minut davomida 6 A tok o‘tkazildi. Katodda ajralgan mis massasini (g) toping. Elektrokimyoviy ekvivalent $0{,}33$ mg/C.",
+     "options": [
+      "$5{,}94$",
+      "$11{,}88$",
+      "$0{,}099$",
+      "$2{,}97$"
+     ],
+     "answer": 0,
+     "explanation": "$m=kIt=0{,}33\\cdot10^{-3}\\cdot 6\\cdot 3000=5{,}94$ g."
+    },
+    {
+     "id": "MS-FIZ-2-22",
+     "number": 22,
+     "section": "Elektr va magnetizm",
+     "topic": "Lorens kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Proton va $\\alpha$-zarra bir jinsli magnit maydonga bir xil tezlatuvchi kuchlanish bilan (kuch chiziqlariga tik) uchib kirdi. $\\alpha$-zarra trayektoriyasi radiusining proton trayektoriyasi radiusiga nisbatini toping ($m_\\alpha=4m_p,\\ q_\\alpha=2q_p$).",
+     "options": [
+      "$2$",
+      "$1$",
+      "$\\sqrt2$",
+      "$\\dfrac12$"
+     ],
+     "answer": 2,
+     "explanation": "$r=\\dfrac1B\\sqrt{\\dfrac{2mU}{q}}$. $m$ 4 marta, $q$ 2 marta katta, nisbat $\\sqrt2$."
+    },
+    {
+     "id": "MS-FIZ-2-23",
+     "number": 23,
+     "section": "Elektr va magnetizm",
+     "topic": "Elektromagnit induksiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yuzi 60 $cm^2$, o‘ramlari soni 90 ta bo‘lgan g‘altak tekisligiga tik magnit maydon induksiyasi $0{,}05$ s da $0{,}7$ T dan nolgacha tekis kamaydi. Induksiya EYuK ni (V) toping.",
+     "options": [
+      "$0{,}084$",
+      "$15{,}12$",
+      "$75{,}6$",
+      "$7{,}56$"
+     ],
+     "answer": 3,
+     "explanation": "$\\varepsilon=N\\dfrac{\\Delta B\\,S}{\\Delta t}=90\\cdot\\dfrac{0{,}7\\cdot 60\\cdot10^{-4}}{0{,}05}=7{,}56$ V."
+    },
+    {
+     "id": "MS-FIZ-2-24",
+     "number": 24,
+     "section": "Elektr va magnetizm",
+     "topic": "Tebranish konturi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tebranish konturidagi kondensator sig‘imi 9 marta, g‘altak induktivligi 4 marta oshirildi. Erkin elektromagnit tebranishlar davri necha marta ortadi?",
+     "options": [
+      "$6$",
+      "$36$",
+      "$9$",
+      "$13$"
+     ],
+     "answer": 0,
+     "explanation": "Tomson formulasi $T=2\\pi\\sqrt{LC}$: $\\sqrt{36}=6$ marta."
+    },
+    {
+     "id": "MS-FIZ-2-25",
+     "number": 25,
+     "section": "Elektr va magnetizm",
+     "topic": "Transformator",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Transformatorning birlamchi chulg‘amida 800 ta, ikkilamchisida 200 ta o‘ram bor. Birlamchi chulg‘amga 220 V kuchlanish berilsa, salt ishlashda ikkilamchi chulg‘amdagi kuchlanish (V) qancha bo‘ladi?",
+     "options": [
+      "$110$",
+      "$880$",
+      "$220$",
+      "$55$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}=4$, $U_2=55$ V."
+    },
+    {
+     "id": "MS-FIZ-2-26",
+     "number": 26,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Yorug‘likning sinishi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Vakuumdagi to‘lqin uzunligi 400 nm bo‘lgan yorug‘lik sindirish ko‘rsatkichi $2$ bo‘lgan muhitga o‘tdi. Uning muhitdagi to‘lqin uzunligini (nm) toping.",
+     "options": [
+      "$400$",
+      "$300$",
+      "$200$",
+      "$800$"
+     ],
+     "answer": 2,
+     "explanation": "Chastota o‘zgarmaydi, tezlik $2$ marta kamayadi: $\\lambda=\\dfrac{400}{2}=200$ nm."
+    },
+    {
+     "id": "MS-FIZ-2-27",
+     "number": 27,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Yupqa linza",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Fokus masofasi 27 cm bo‘lgan yig‘uvchi linza buyumning 2 marta kattalashgan haqiqiy tasvirini hosil qiladi. Buyumdan linzagacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$40{,}5$",
+      "$81$",
+      "$13{,}5$",
+      "$54$"
+     ],
+     "answer": 0,
+     "explanation": "$f=2d$, $\\dfrac1F=\\dfrac1d+\\dfrac1{2d}$, $d=\\dfrac{3}{2}F=40{,}5$ cm."
+    },
+    {
+     "id": "MS-FIZ-2-28",
+     "number": 28,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Nisbiylik nazariyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Xususiy uzunligi 25 m bo‘lgan raketa kuzatuvchiga nisbatan $0{,}6c$ tezlik bilan uchmoqda. Kuzatuvchi uchun raketaning uzunligi (m) qancha?",
+     "options": [
+      "$25$",
+      "$20$",
+      "$31{,}25$",
+      "$15$"
+     ],
+     "answer": 1,
+     "explanation": "$l=l_0\\sqrt{1-\\dfrac{v^2}{c^2}}=25\\cdot 0{,}8=20$ m."
+    },
+    {
+     "id": "MS-FIZ-2-29",
+     "number": 29,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Fotoeffekt",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Metalldan elektronning chiqish ishi $2{,}7$ eV. Metallga energiyasi $6{,}1$ eV bo‘lgan fotonlar tushmoqda. Fototokni to‘xtatish uchun zarur bo‘lgan tutuvchi kuchlanishni (V) toping.",
+     "options": [
+      "$8{,}8$",
+      "$2{,}7$",
+      "$3{,}4$",
+      "$6{,}1$"
+     ],
+     "answer": 2,
+     "explanation": "Eynshteyn tenglamasi: $eU=h\\nu-A=6{,}1-2{,}7=3{,}4$ eV, $U=3{,}4$ V."
+    },
+    {
+     "id": "MS-FIZ-2-30",
+     "number": 30,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Radioaktiv yemirilish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "${}^{232}_{90}X$ (toriy) yadrosi ketma-ket yemirilishlar natijasida ${}^{208}_{79}Y$ yadrosiga aylandi. Nechta $\\alpha$ va $\\beta^-$ yemirilish yuz bergan?",
+     "options": [
+      "6 ta $\\alpha$ va 2 ta $\\beta^-$",
+      "6 ta $\\alpha$ va 1 ta $\\beta^-$",
+      "1 ta $\\alpha$ va 6 ta $\\beta^-$",
+      "5 ta $\\alpha$ va 3 ta $\\beta^-$"
+     ],
+     "answer": 1,
+     "explanation": "Massa soni 24 ga kamaydi: $24:4=6$ ta $\\alpha$. Zaryad $90-2\\cdot 6+n=79$, $n=1$ ta $\\beta^-$."
+    },
+    {
+     "id": "MS-FIZ-2-31",
+     "number": 31,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Yarim yemirilish davri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Radioaktiv izotopning yarim yemirilish davri 12 soat. 48 soatda yadrolarning necha foizi yemiriladi?",
+     "options": [
+      "$6{,}25$",
+      "$46{,}875$",
+      "$93{,}75$",
+      "$25$"
+     ],
+     "answer": 2,
+     "explanation": "$\\dfrac{48}{12}=4$ ta davr o‘tdi. Qolgani $\\dfrac{100\\%}{2^{4}}=6{,}25\\%$, yemirilgani $93{,}75\\%$."
+    },
+    {
+     "id": "MS-FIZ-2-32",
+     "number": 32,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Fizika va hayot",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Kema suvga cho‘kmaydi, ammo xuddi shunday po‘latdan yasalgan yaxlit bo‘lak cho‘kib ketadi. Nega?",
+     "options": [
+      "Po‘lat kema shaklida zichligini yo‘qotadi",
+      "Kemaning havo bilan birga o‘rtacha zichligi suvnikidan kichik",
+      "Suv kemaga pastga yo‘nalgan kuch bilan ta’sir qiladi",
+      "Kemaning massasi po‘lat bo‘lagidan kichik"
+     ],
+     "answer": 1,
+     "explanation": "Suzish sharti o‘rtacha zichlikka bog‘liq: kema ichidagi havo uni kamaytiradi."
+    },
+    {
+     "id": "MS-FIZ-2-33",
+     "number": 33,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Elektr zanjiri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "$R_1=$4 Ω rezistor o‘zaro parallel ulangan $R_2=$10 Ω va $R_3=$15 Ω rezistorlarga ketma-ket ulangan. Zanjir uchlaridagi kuchlanish 50 V. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Zanjirning umumiy qarshiligini (Ω) toping.",
+     "options": [
+      "$30$",
+      "$14$",
+      "$29$",
+      "$10$",
+      "$100$",
+      "$105$"
+     ],
+     "answer": 3,
+     "explanation": "$4+\\dfrac{10\\cdot 15}{25}=10$ Ω."
+    },
+    {
+     "id": "MS-FIZ-2-34",
+     "number": 34,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Elektr zanjiri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "$R_1=$4 Ω rezistor o‘zaro parallel ulangan $R_2=$10 Ω va $R_3=$15 Ω rezistorlarga ketma-ket ulangan. Zanjir uchlaridagi kuchlanish 50 V. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$R_2$ rezistordagi kuchlanishni (V) toping.",
+     "options": [
+      "$30$",
+      "$14$",
+      "$29$",
+      "$10$",
+      "$100$",
+      "$105$"
+     ],
+     "answer": 0,
+     "explanation": "$I=\\dfrac{50}{10}=5$ A, $U_2=I\\cdot 6=30$ V."
+    },
+    {
+     "id": "MS-FIZ-2-35",
+     "number": 35,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Elektr zanjiri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "$R_1=$4 Ω rezistor o‘zaro parallel ulangan $R_2=$10 Ω va $R_3=$15 Ω rezistorlarga ketma-ket ulangan. Zanjir uchlaridagi kuchlanish 50 V. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$R_1$ rezistorda ajraladigan quvvatni (W) toping.",
+     "options": [
+      "$30$",
+      "$14$",
+      "$29$",
+      "$10$",
+      "$100$",
+      "$105$"
+     ],
+     "answer": 4,
+     "explanation": "$P=I^2R_1=5^2\\cdot 4=100$ W."
+    },
+    {
+     "id": "MS-FIZ-2-36",
+     "number": 36,
+     "section": "Mexanika",
+     "topic": "Erkin tushish va otilgan jism",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "35 m balandlikdan jism 50 m/s tezlik bilan tik yuqoriga otildi ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jismning yer sirtidan eng katta balandligini (m) toping.",
+       "answer": [
+        "160"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Otilgandan 4 s o‘tgach jismning tezligini (m/s) toping.",
+       "answer": [
+        "10"
+       ]
+      }
+     ],
+     "explanation": "$H=35+\\dfrac{50^2}{20}=160$ m. $v=50-10\\cdot 4=10$ m/s."
+    },
+    {
+     "id": "MS-FIZ-2-37",
+     "number": 37,
+     "section": "Mexanika",
+     "topic": "Qiya tekislik",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "2 kg massali jism qiyalik burchagi sinusi $0{,}6$ (kosinusi $0{,}8$) bo‘lgan qiya tekislikda turibdi. Ishqalanish koeffitsiyenti $0{,}125$ ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jism erkin sirpanib tushayotgandagi tezlanishini ($m/s^2$) toping.",
+       "answer": [
+        "5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Jismni tekislik bo‘ylab yuqoriga tekis tortish uchun zarur kuchni (N) toping.",
+       "answer": [
+        "14"
+       ]
+      }
+     ],
+     "explanation": "$a=g(\\sin\\alpha-\\mu\\cos\\alpha)=5$ $m/s^2$. $F=mg(\\sin\\alpha+\\mu\\cos\\alpha)=14$ N."
+    },
+    {
+     "id": "MS-FIZ-2-38",
+     "number": 38,
+     "section": "Mexanika",
+     "topic": "Prujinali mayatnik energiyasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Bikrligi 100 N/m bo‘lgan prujinaga mahkamlangan yuk 2 cm amplituda bilan so‘nmas tebranmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tebranishning to‘la mexanik energiyasini (J) toping.",
+       "answer": [
+        "0.02"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yuk muvozanat vaziyatidan 1 cm uzoqda bo‘lgan paytdagi kinetik energiyasini (J) toping.",
+       "answer": [
+        "0.015"
+       ]
+      }
+     ],
+     "explanation": "$E=\\dfrac{kA^2}2=0{,}02$ J. $E_k=\\dfrac{k(A^2-x^2)}2=0{,}015$ J."
+    },
+    {
+     "id": "MS-FIZ-2-39",
+     "number": 39,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Gaz qonunlari",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Hajmi 6 l bo‘lgan silindrda porshen ostida 100 kPa bosimli, 300 K temperaturali ideal gaz bor.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hajm o‘zgarmasdan gaz 600 K gacha qizdirilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "200"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Dastlabki holatdan gaz izotermik ravishda 1.5 l gacha siqilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "400"
+       ]
+      }
+     ],
+     "explanation": "a) $p=100\\cdot\\dfrac{600}{300}=200$ kPa. b) $p=100\\cdot\\dfrac{6}{1{,}5}=400$ kPa."
+    },
+    {
+     "id": "MS-FIZ-2-40",
+     "number": 40,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik miqdori",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Quvvati $1$ kW bo‘lgan choynakda $40^\\circ C$ li 2 kg suv qaynash temperaturasigacha isitildi. $c=4{,}2\\ kJ/(kg\\cdot K)$, choynak FIK 70%.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Suv olgan issiqlik miqdorini (kJ) toping.",
+       "answer": [
+        "504"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Suv necha sekundda qaynash temperaturasiga yetadi?",
+       "answer": [
+        "720"
+       ]
+      }
+     ],
+     "explanation": "$Q=2\\cdot4{,}2\\cdot 60=504$ kJ. $t=\\dfrac{Q}{\\eta P}=720$ s."
+    },
+    {
+     "id": "MS-FIZ-2-41",
+     "number": 41,
+     "section": "Elektr va magnetizm",
+     "topic": "Tok manbai",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "EYuK 6 V, ichki qarshiligi 2 Ω bo‘lgan manbaga 4 Ω li rezistor ulangan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Rezistorda ajraladigan quvvatni (W) toping.",
+       "answer": [
+        "4"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qisqa tutashuv tokini (A) toping.",
+       "answer": [
+        "3"
+       ]
+      }
+     ],
+     "explanation": "$I=\\dfrac{6}{4+2}=1$ A, $P=I^2R=4$ W. $I_{qt}=\\dfrac{6}{2}=3$ A."
+    },
+    {
+     "id": "MS-FIZ-2-42",
+     "number": 42,
+     "section": "Elektr va magnetizm",
+     "topic": "Magnit maydondagi o‘tkazgich",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Induksiyasi $0{,}3$ T bo‘lgan bir jinsli magnit maydonda uzunligi 70 cm bo‘lgan to‘g‘ri o‘tkazgich kuch chiziqlariga tik joylashgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "O‘tkazgichdan 7 A tok o‘tganda unga ta’sir etuvchi Amper kuchini (N) toping.",
+       "answer": [
+        "1.47"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "O‘tkazgich o‘ziga va maydonga tik yo‘nalishda 10 m/s tezlik bilan harakatlansa, unda hosil bo‘ladigan induksiya EYuK ni (V) toping.",
+       "answer": [
+        "2.1"
+       ]
+      }
+     ],
+     "explanation": "$F=BIl=1{,}47$ N. $\\varepsilon=Blv=2{,}1$ V."
+    },
+    {
+     "id": "MS-FIZ-2-43",
+     "number": 43,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Linza formulasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Buyum fokus masofasi 10 cm bo‘lgan yig‘uvchi linzadan 14 cm masofada turibdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Linzadan tasvirgacha bo‘lgan masofani (cm) toping.",
+       "answer": [
+        "35"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Linzaning kattalashtirishini toping.",
+       "answer": [
+        "2.5"
+       ]
+      }
+     ],
+     "explanation": "$\\dfrac1f=\\dfrac1{10}-\\dfrac1{14}$, $f=35$ cm. $\\Gamma=\\dfrac fd=2{,}5$."
+    },
+    {
+     "id": "MS-FIZ-2-44",
+     "number": 44,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Relyativistik dinamika",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Tinchlikdagi energiyasi 21 J bo‘lgan zarra $0{,}8c$ tezlik bilan harakatlanmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Zarraning to‘la energiyasini (J) toping.",
+       "answer": [
+        "35"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Zarraning kinetik energiyasini (J) toping.",
+       "answer": [
+        "14"
+       ]
+      }
+     ],
+     "explanation": "$E=\\dfrac{E_0}{\\sqrt{1-v^2/c^2}}=\\dfrac{21}{0{,}6}=35$ J. $E_k=E-E_0=14$ J."
+    },
+    {
+     "id": "MS-FIZ-2-45",
+     "number": 45,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Vodorod atomi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Faraziy vodorodsimon atomning energetik sathlari $E_n=-\\dfrac{14{,}4}{n^2}$ eV formula bilan ifodalanadi. Atomlar 6-energetik sathga o‘tkazildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Atom 6-sathdan 1-sathga o‘tganda chiqarilgan foton energiyasini (eV) toping.",
+       "answer": [
+        "14"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shunday atomlar to‘plami quyi sathlarga o‘tganda ko‘pi bilan nechta xil energiyali foton chiqaradi?",
+       "answer": [
+        "15"
+       ]
+      }
+     ],
+     "explanation": "$E=14{,}4\\left(\\dfrac1{1}-\\dfrac1{36}\\right)=14$ eV. $N=\\dfrac{n(n-1)}2=15$."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "questions": [
+    {
+     "id": "MS-FIZ-3-1",
+     "number": 1,
+     "section": "Mexanika",
+     "topic": "Kinematika: o‘rtacha tezlik",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Avtomobil yo‘lning birinchi yarmini 30 km/soat, ikkinchi yarmini 90 km/soat tezlik bilan o‘tdi. Butun yo‘ldagi o‘rtacha tezlikni (km/soat) toping.",
+     "options": [
+      "$40$",
+      "$60$",
+      "$45$",
+      "$50$"
+     ],
+     "answer": 2,
+     "explanation": "$v=\\dfrac{2v_1v_2}{v_1+v_2}=\\dfrac{2\\cdot 30\\cdot 90}{120}=45$ km/soat. O‘rta arifmetik faqat vaqtlar teng bo‘lganda to‘g‘ri."
+    },
+    {
+     "id": "MS-FIZ-3-2",
+     "number": 2,
+     "section": "Mexanika",
+     "topic": "Erkin tushish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism boshlang‘ich tezliksiz erkin tushib, oxirgi sekundda 55 m yo‘l o‘tdi. U qanday balandlikdan (m) tushgan? ($g=10\\ m/s^2$)",
+     "options": [
+      "$125$",
+      "$180$",
+      "$330$",
+      "$245$"
+     ],
+     "answer": 1,
+     "explanation": "Oxirgi sekunddagi yo‘l $\\frac g2(2t-1)=55$, bundan $t=6$ s. $h=\\frac{gt^2}2=180$ m."
+    },
+    {
+     "id": "MS-FIZ-3-3",
+     "number": 3,
+     "section": "Mexanika",
+     "topic": "Gorizontal otilgan jism",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "80 m balandlikdan 10 m/s tezlik bilan gorizontal otilgan jism otilgan joydan gorizontal yo‘nalishda qancha masofaga (m) borib tushadi? ($g=10\\ m/s^2$)",
+     "options": [
+      "$40$",
+      "$80$",
+      "$50$",
+      "$120$"
+     ],
+     "answer": 0,
+     "explanation": "Tushish vaqti $t=\\sqrt{\\frac{2h}g}=4$ s, $l=vt=10\\cdot 4=40$ m."
+    },
+    {
+     "id": "MS-FIZ-3-4",
+     "number": 4,
+     "section": "Mexanika",
+     "topic": "Aylanma harakat",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Aylana bo‘ylab tekis harakatlanayotgan jismning aylanish radiusi 2 marta orttirilib, aylanish davri 3 marta kamaytirildi. Markazga intilma tezlanish necha marta ortadi?",
+     "options": [
+      "$12$",
+      "$6$",
+      "$18$",
+      "$9$"
+     ],
+     "answer": 2,
+     "explanation": "$a=\\dfrac{4\\pi^2R}{T^2}$: $2\\cdot 3^2=18$ marta ortadi."
+    },
+    {
+     "id": "MS-FIZ-3-5",
+     "number": 5,
+     "section": "Mexanika",
+     "topic": "Nyuton qonunlari: blokdagi yuklar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Vaznsiz va ishqalanishsiz ko‘chmas blok orqali o‘tkazilgan ipning uchlariga 2 kg va 3 kg massali yuklar osilgan. Yuklar harakatlanayotganda ipning taranglik kuchini (N) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$50$",
+      "$24$",
+      "$25$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explanation": "$a=\\dfrac{3-2}{5}g$, $T=\\dfrac{2m_1m_2g}{m_1+m_2}=24$ N."
+    },
+    {
+     "id": "MS-FIZ-3-6",
+     "number": 6,
+     "section": "Mexanika",
+     "topic": "Ishqalanish kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 20 m/s bo‘lgan avtomobil g‘ildiraklari to‘liq to‘xtatilib tormozlandi. Sirpanish ishqalanish koeffitsiyenti $0{,}4$ bo‘lsa, tormozlanish yo‘lini (m) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$5$",
+      "$50$",
+      "$100$",
+      "$25$"
+     ],
+     "answer": 1,
+     "explanation": "$a=\\mu g=4$, $s=\\dfrac{v^2}{2\\mu g}=50$ m."
+    },
+    {
+     "id": "MS-FIZ-3-7",
+     "number": 7,
+     "section": "Mexanika",
+     "topic": "Butun olam tortishish qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yer sirtida massasi 27 kg bo‘lgan jismga Yer sirtidan 2 Yer radiusiga teng balandlikda qanday og‘irlik kuchi (N) ta’sir qiladi? ($g=10\\ m/s^2$)",
+     "options": [
+      "$90$",
+      "$270$",
+      "$67{,}5$",
+      "$30$"
+     ],
+     "answer": 3,
+     "explanation": "Markazgacha masofa $3R$, kuch $9$ marta kamayadi: $\\dfrac{270}{9}=30$ N."
+    },
+    {
+     "id": "MS-FIZ-3-8",
+     "number": 8,
+     "section": "Mexanika",
+     "topic": "Impulsning saqlanish qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 6 m/s, massasi 3 kg bo‘lgan shar tinch turgan 2 kg massali sharga urilib, noelastik (birikib) harakatlandi. To‘qnashuvda ajralgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$54$",
+      "$21{,}6$",
+      "$32{,}4$",
+      "$36$"
+     ],
+     "answer": 1,
+     "explanation": "Umumiy tezlik $u=\\dfrac{3\\cdot 6}{5}$. $Q=\\dfrac{m_1v^2}2-\\dfrac{(m_1+m_2)u^2}2=21{,}6$ J."
+    },
+    {
+     "id": "MS-FIZ-3-9",
+     "number": 9,
+     "section": "Mexanika",
+     "topic": "Quvvat va FIK",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ko‘tarma kran 600 kg yukni 20 s da 6 m balandlikka tekis ko‘taradi. Dvigatel FIK 50% bo‘lsa, u iste’mol qiladigan quvvatni (kW) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$4{,}6$",
+      "$0{,}9$",
+      "$3{,}6$",
+      "$1{,}8$"
+     ],
+     "answer": 2,
+     "explanation": "$P=\\dfrac{mgh}{\\eta t}=\\dfrac{600\\cdot10\\cdot 6}{0{,}5\\cdot 20}=3600$ W $=3{,}6$ kW."
+    },
+    {
+     "id": "MS-FIZ-3-10",
+     "number": 10,
+     "section": "Mexanika",
+     "topic": "Mexanik tebranishlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jismning tebranish tenglamasi $x=0{,}02\\sin 20t$ (m). Uning eng katta tezligini (m/s) toping.",
+     "options": [
+      "$0{,}4$",
+      "$20$",
+      "$8$",
+      "$0{,}02$"
+     ],
+     "answer": 0,
+     "explanation": "$v_{max}=A\\omega=0{,}02\\cdot 20=0{,}4$ m/s."
+    },
+    {
+     "id": "MS-FIZ-3-11",
+     "number": 11,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Ideal gaz holat tenglamasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "154 g karbonat angidrid ($M=44$ g/mol) 400 K temperatura va $1\\cdot10^5$ Pa bosimda qanday hajmni (l) egallaydi? $R=8{,}31\\ J/(mol\\cdot K)$",
+     "options": [
+      "$58{,}17$",
+      "$232{,}68$",
+      "$407{,}19$",
+      "$116{,}34$"
+     ],
+     "answer": 3,
+     "explanation": "$\\nu=\\dfrac{154}{44}=3{,}5$ mol. $V=\\dfrac{\\nu RT}p=116{,}34$ l."
+    },
+    {
+     "id": "MS-FIZ-3-12",
+     "number": 12,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Izojarayonlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yopiq idishdagi gazning temperaturasi 48 K ga oshirilganda bosimi 20% ga ortdi. Gazning boshlang‘ich temperaturasini (K) toping.",
+     "options": [
+      "$290$",
+      "$240$",
+      "$167$",
+      "$288$"
+     ],
+     "answer": 1,
+     "explanation": "Izoxorik jarayon: $\\dfrac{\\Delta p}{p}=\\dfrac{\\Delta T}{T}$, $T=\\dfrac{48}{0{,}2}=240$ K."
+    },
+    {
+     "id": "MS-FIZ-3-13",
+     "number": 13,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Termodinamikaning birinchi qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Bir atomli ideal gaz izobarik kengayib, 600 J ish bajardi. Gazga berilgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$2100$",
+      "$900$",
+      "$1500$",
+      "$600$"
+     ],
+     "answer": 2,
+     "explanation": "$\\Delta U=\\frac{3}2\\nu R\\Delta T=\\frac{3}2A$, $Q=A+\\Delta U=\\frac{5}2\\cdot 600=1500$ J."
+    },
+    {
+     "id": "MS-FIZ-3-14",
+     "number": 14,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik mashinalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ideal issiqlik mashinasi isitkichining temperaturasi 400 K, sovitkichiniki 320 K. Isitkichdan 3 kJ issiqlik olgan mashina qancha (kJ) foydali ish bajaradi?",
+     "options": [
+      "$2{,}4$",
+      "$0{,}96$",
+      "$0{,}6$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explanation": "$\\eta=1-\\dfrac{320}{400}=0{,}2$, $A=\\eta Q=0{,}6$ kJ."
+    },
+    {
+     "id": "MS-FIZ-3-15",
+     "number": 15,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik balansi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "$30^\\circ C$ li 4 kg suvga $0^\\circ C$ li muz solindi va natijada $0^\\circ C$ li suv hosil bo‘ldi. Muzning massasini (kg) toping. $c=4200\\ J/(kg\\cdot K)$, $\\lambda=336\\ kJ/kg$.",
+     "options": [
+      "$4$",
+      "$3$",
+      "$0{,}75$",
+      "$1{,}5$"
+     ],
+     "answer": 3,
+     "explanation": "$cm t=\\lambda m_m$: $m_m=\\dfrac{4200\\cdot 4\\cdot 30}{336000}=1{,}5$ kg."
+    },
+    {
+     "id": "MS-FIZ-3-16",
+     "number": 16,
+     "section": "Elektr va magnetizm",
+     "topic": "Kulon qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlari 2 nC va -8 nC bo‘lgan bir xil metall sharchalar bir-biriga tekkizilib, avvalgi masofaga qaytarildi. Kulon kuchining keyingi qiymati dastlabkisiga nisbatan qanday bo‘ladi ($F_2/F_1$)?",
+     "options": [
+      "$\\dfrac{9}{16}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{25}{8}$",
+      "$\\dfrac{16}{9}$"
+     ],
+     "answer": 0,
+     "explanation": "Tekkandan keyin har birida $q=\\dfrac{2-8}2$ nC. $\\dfrac{F_2}{F_1}=\\dfrac{q^2}{|q_1q_2|}=\\dfrac{9}{16}$."
+    },
+    {
+     "id": "MS-FIZ-3-17",
+     "number": 17,
+     "section": "Elektr va magnetizm",
+     "topic": "Kondensator energiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlangan yassi havo kondensatorining energiyasi 12 mJ. Kondensator manbadan uzilgan holda plastinkalari orasidagi masofa 2 marta oshirildi. Uning energiyasi (mJ) qanday bo‘ladi?",
+     "options": [
+      "$48$",
+      "$12$",
+      "$24$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explanation": "Uzilgan kondensatorda $q$ o‘zgarmaydi: $W=\\dfrac{q^2}{2C}$, $C$ 2 marta kamayadi, energiya 2 marta ortadi: 24 mJ."
+    },
+    {
+     "id": "MS-FIZ-3-18",
+     "number": 18,
+     "section": "Elektr va magnetizm",
+     "topic": "To‘liq zanjir uchun Om qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tok manbaiga 1 Ω qarshilik ulanganda zanjirdagi tok 6 A, 3 Ω ulanganda 4 A bo‘ldi. Manbaning ichki qarshiligini (Ω) toping.",
+     "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explanation": "$6(1+r)=4(3+r)$, bundan $r=3$ Ω."
+    },
+    {
+     "id": "MS-FIZ-3-19",
+     "number": 19,
+     "section": "Elektr va magnetizm",
+     "topic": "O‘tkazgichlarni ulash",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "4 Ω va 12 Ω li rezistorlar parallel ulanib, ularga ketma-ket 3 Ω li rezistor ulangan. Zanjir uchlariga 18 V kuchlanish berildi. 4 Ω li rezistordan o‘tayotgan tokni (A) toping.",
+     "options": [
+      "$2{,}25$",
+      "$3$",
+      "$4{,}5$",
+      "$0{,}75$"
+     ],
+     "answer": 0,
+     "explanation": "$R=3+\\dfrac{4\\cdot 12}{16}=6$ Ω, $I=3$ A. Parallel qismdagi kuchlanish $9$ V, $I_{4}=2{,}25$ A."
+    },
+    {
+     "id": "MS-FIZ-3-20",
+     "number": 20,
+     "section": "Elektr va magnetizm",
+     "topic": "Tokning ishi va quvvati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektr choynakning birinchi spirali ulanganda suv 20 minutda, ikkinchisi ulanganda 30 minutda qaynaydi. Spirallar parallel ulansa, shuncha suv necha minutda qaynaydi?",
+     "options": [
+      "$25$",
+      "$12$",
+      "$10$",
+      "$50$"
+     ],
+     "answer": 1,
+     "explanation": "$Q=\\dfrac{U^2}Rt$, demak $t\\sim R$. $t=\\dfrac{20\\cdot 30}{20+30}=12$ min."
+    },
+    {
+     "id": "MS-FIZ-3-21",
+     "number": 21,
+     "section": "Elektr va magnetizm",
+     "topic": "Turli muhitlarda tok: elektroliz",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektrolit orqali 50 minut davomida 1 A tok o‘tkazildi. Katodda ajralgan kumush massasini (g) toping. Elektrokimyoviy ekvivalent $1{,}12$ mg/C.",
+     "options": [
+      "$6{,}72$",
+      "$3{,}36$",
+      "$1{,}68$",
+      "$0{,}056$"
+     ],
+     "answer": 1,
+     "explanation": "$m=kIt=1{,}12\\cdot10^{-3}\\cdot 1\\cdot 3000=3{,}36$ g."
+    },
+    {
+     "id": "MS-FIZ-3-22",
+     "number": 22,
+     "section": "Elektr va magnetizm",
+     "topic": "Amper kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Uzunligi 20 cm, massasi 70 g bo‘lgan gorizontal o‘tkazgichdan 10 A tok o‘tmoqda. O‘tkazgich havoda muallaq turishi uchun unga tik gorizontal magnit maydon induksiyasi (T) qancha bo‘lishi kerak? $g=10\\ m/s^2$",
+     "options": [
+      "$0{,}7$",
+      "$3{,}5$",
+      "$0{,}035$",
+      "$0{,}35$"
+     ],
+     "answer": 3,
+     "explanation": "$mg=BIl$, bundan $B=\\dfrac{mg}{Il}=0{,}35$ T."
+    },
+    {
+     "id": "MS-FIZ-3-23",
+     "number": 23,
+     "section": "Elektr va magnetizm",
+     "topic": "Elektromagnit induksiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yuzi 90 $cm^2$, o‘ramlari soni 70 ta bo‘lgan g‘altak tekisligiga tik magnit maydon induksiyasi $0{,}05$ s da $0{,}3$ T dan nolgacha tekis kamaydi. Induksiya EYuK ni (V) toping.",
+     "options": [
+      "$37{,}8$",
+      "$0{,}054$",
+      "$3{,}78$",
+      "$7{,}56$"
+     ],
+     "answer": 2,
+     "explanation": "$\\varepsilon=N\\dfrac{\\Delta B\\,S}{\\Delta t}=70\\cdot\\dfrac{0{,}3\\cdot 90\\cdot10^{-4}}{0{,}05}=3{,}78$ V."
+    },
+    {
+     "id": "MS-FIZ-3-24",
+     "number": 24,
+     "section": "Elektr va magnetizm",
+     "topic": "Tebranish konturi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tebranish konturidagi kondensator sig‘imi 25 marta, g‘altak induktivligi 4 marta oshirildi. Erkin elektromagnit tebranishlar davri necha marta ortadi?",
+     "options": [
+      "$100$",
+      "$10$",
+      "$29$",
+      "$25$"
+     ],
+     "answer": 1,
+     "explanation": "Tomson formulasi $T=2\\pi\\sqrt{LC}$: $\\sqrt{100}=10$ marta."
+    },
+    {
+     "id": "MS-FIZ-3-25",
+     "number": 25,
+     "section": "Elektr va magnetizm",
+     "topic": "O‘zgaruvchan tok",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Aktiv qarshiligi 9 Ω, induktiv qarshiligi 17 Ω, sig‘im qarshiligi 5 Ω bo‘lgan ketma-ket zanjirga 75 V o‘zgaruvchan kuchlanish berildi. Zanjirdagi tokni (A) toping.",
+     "options": [
+      "$6$",
+      "$10$",
+      "$5$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explanation": "$Z=\\sqrt{9^2+(17-5)^2}=15$ Ω, $I=\\dfrac{75}{15}=5$ A."
+    },
+    {
+     "id": "MS-FIZ-3-26",
+     "number": 26,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "To‘la ichki qaytish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Muhit–havo chegarasida yorug‘lik uchun to‘la ichki qaytishning chegaraviy burchagi sinusi $0{,}5$ ga teng. Shu muhitda yorug‘lik tezligini ($10^8\\ m/s$) toping. $c=3\\cdot10^8\\ m/s$",
+     "options": [
+      "$6$",
+      "$3$",
+      "$1{,}5$",
+      "$2{,}5$"
+     ],
+     "answer": 2,
+     "explanation": "$\\sin\\alpha_0=\\dfrac1n$, $v=\\dfrac cn=3\\cdot10^8\\cdot 0{,}5=1{,}5\\cdot10^8$ m/s."
+    },
+    {
+     "id": "MS-FIZ-3-27",
+     "number": 27,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Yupqa linza",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Fokus masofasi 12 cm bo‘lgan yig‘uvchi linza buyumning 2 marta kattalashgan haqiqiy tasvirini hosil qiladi. Buyumdan linzagacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$36$",
+      "$18$",
+      "$24$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explanation": "$f=2d$, $\\dfrac1F=\\dfrac1d+\\dfrac1{2d}$, $d=\\dfrac{3}{2}F=18$ cm."
+    },
+    {
+     "id": "MS-FIZ-3-28",
+     "number": 28,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Difraksion panjara",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "1 mm da 400 ta shtrixi bo‘lgan difraksion panjaraga 650 nm to‘lqin uzunlikli yorug‘lik tik tushmoqda. Kuzatish mumkin bo‘lgan eng katta tartibli maksimum nomerini toping.",
+     "options": [
+      "$7$",
+      "$2$",
+      "$4$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explanation": "$d=\\dfrac{1\\ mm}{400}=2500$ nm, $k\\le\\dfrac d\\lambda=3{,}85$, eng katta butun $k=3$."
+    },
+    {
+     "id": "MS-FIZ-3-29",
+     "number": 29,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Fotoeffekt",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Metalldan elektronning chiqish ishi $3{,}3$ eV. Metallga energiyasi $5{,}3$ eV bo‘lgan fotonlar tushmoqda. Fototokni to‘xtatish uchun zarur bo‘lgan tutuvchi kuchlanishni (V) toping.",
+     "options": [
+      "$2$",
+      "$8{,}6$",
+      "$3{,}3$",
+      "$5{,}3$"
+     ],
+     "answer": 0,
+     "explanation": "Eynshteyn tenglamasi: $eU=h\\nu-A=5{,}3-3{,}3=2$ eV, $U=2$ V."
+    },
+    {
+     "id": "MS-FIZ-3-30",
+     "number": 30,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Radioaktiv yemirilish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "${}^{232}_{90}X$ (toriy) yadrosi ketma-ket yemirilishlar natijasida ${}^{212}_{83}Y$ yadrosiga aylandi. Nechta $\\alpha$ va $\\beta^-$ yemirilish yuz bergan?",
+     "options": [
+      "6 ta $\\alpha$ va 3 ta $\\beta^-$",
+      "5 ta $\\alpha$ va 3 ta $\\beta^-$",
+      "3 ta $\\alpha$ va 5 ta $\\beta^-$",
+      "5 ta $\\alpha$ va 4 ta $\\beta^-$"
+     ],
+     "answer": 1,
+     "explanation": "Massa soni 20 ga kamaydi: $20:4=5$ ta $\\alpha$. Zaryad $90-2\\cdot 5+n=83$, $n=3$ ta $\\beta^-$."
+    },
+    {
+     "id": "MS-FIZ-3-31",
+     "number": 31,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Yarim yemirilish davri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Radioaktiv izotopning yarim yemirilish davri 3 soat. 9 soatda yadrolarning necha foizi yemiriladi?",
+     "options": [
+      "$12{,}5$",
+      "$50$",
+      "$43{,}75$",
+      "$87{,}5$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{9}{3}=3$ ta davr o‘tdi. Qolgani $\\dfrac{100\\%}{2^{3}}=12{,}5\\%$, yemirilgani $87{,}5\\%$."
+    },
+    {
+     "id": "MS-FIZ-3-32",
+     "number": 32,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Fizika va hayot",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Uy tarmog‘idagi lampalar bir-biriga parallel ulanadi. Shunday ulanishning asosiy afzalligi nimada?",
+     "options": [
+      "Umumiy qarshilik eng katta bo‘ladi",
+      "Bitta lampa kuysa ham qolganlari ishlayveradi va har birida kuchlanish bir xil",
+      "Barcha lampalardan bir xil tok o‘tadi",
+      "Umumiy tok eng kichik bo‘ladi"
+     ],
+     "answer": 1,
+     "explanation": "Parallel ulanishda har bir tarmoq mustaqil, kuchlanish esa bir xil (220 V)."
+    },
+    {
+     "id": "MS-FIZ-3-33",
+     "number": 33,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Termodinamik sikl",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Rasmda bir atomli ideal gazning $1\\to2\\to3\\to4\\to1$ sikli tasvirlangan ($1\\ kPa\\cdot l=1\\ J$). 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Gazning bir siklda bajargan ishini (J) toping.",
+     "options": [
+      "$400$",
+      "$1200$",
+      "$1000$",
+      "$600$",
+      "$2000$",
+      "$800$"
+     ],
+     "answer": 0,
+     "explanation": "Ish — to‘rtburchak yuzi: $(400-200)(4-2)=400$ J.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20210%22%20width%3D%22300%22%20height%3D%22210%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22210%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22285%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%2245%22%20y2%3D%2215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpolygon%20points%3D%22100%2C60%20230%2C60%20230%2C140%20100%2C140%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%2260%22%20x2%3D%22100%22%20y2%3D%2260%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22230%22%20y1%3D%22140%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%3E400%3C%2Ftext%3E%3Ctext%20x%3D%2225%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3E200%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%3Ep%2C%20kPa%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3EV%2C%20l%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E3%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "p–V koordinatalarda to‘rtburchak sikl"
+    },
+    {
+     "id": "MS-FIZ-3-34",
+     "number": 34,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Termodinamik sikl",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Rasmda bir atomli ideal gazning $1\\to2\\to3\\to4\\to1$ sikli tasvirlangan ($1\\ kPa\\cdot l=1\\ J$). 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$1\\to2$ jarayonda gaz ichki energiyasining o‘zgarishini (J) toping.",
+     "options": [
+      "$400$",
+      "$1200$",
+      "$1000$",
+      "$600$",
+      "$2000$",
+      "$800$"
+     ],
+     "answer": 3,
+     "explanation": "$\\Delta U=\\frac32V\\Delta p=\\frac32\\cdot 2\\cdot 200=600$ J.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20210%22%20width%3D%22300%22%20height%3D%22210%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22210%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22285%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%2245%22%20y2%3D%2215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpolygon%20points%3D%22100%2C60%20230%2C60%20230%2C140%20100%2C140%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%2260%22%20x2%3D%22100%22%20y2%3D%2260%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22230%22%20y1%3D%22140%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%3E400%3C%2Ftext%3E%3Ctext%20x%3D%2225%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3E200%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%3Ep%2C%20kPa%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3EV%2C%20l%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E3%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "p–V koordinatalarda to‘rtburchak sikl"
+    },
+    {
+     "id": "MS-FIZ-3-35",
+     "number": 35,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Termodinamik sikl",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "Rasmda bir atomli ideal gazning $1\\to2\\to3\\to4\\to1$ sikli tasvirlangan ($1\\ kPa\\cdot l=1\\ J$). 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$2\\to3$ jarayonda gazga berilgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$400$",
+      "$1200$",
+      "$1000$",
+      "$600$",
+      "$2000$",
+      "$800$"
+     ],
+     "answer": 4,
+     "explanation": "$Q=\\frac52p\\Delta V=\\frac52\\cdot 400\\cdot 2=2000$ J.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20210%22%20width%3D%22300%22%20height%3D%22210%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22300%22%20height%3D%22210%22%20fill%3D%22%23fff%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22285%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%2245%22%20y2%3D%2215%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cpolygon%20points%3D%22100%2C60%20230%2C60%20230%2C140%20100%2C140%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%2260%22%20x2%3D%22100%22%20y2%3D%2260%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22140%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22140%22%20x2%3D%22100%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cline%20x1%3D%22230%22%20y1%3D%22140%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%3E400%3C%2Ftext%3E%3Ctext%20x%3D%2225%22%20y%3D%22145%22%20text-anchor%3D%22middle%22%3E200%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%3Ep%2C%20kPa%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22198%22%20text-anchor%3D%22middle%22%3EV%2C%20l%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E1%3C%2Ftext%3E%3Ctext%20x%3D%2290%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E2%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%3E3%3C%2Ftext%3E%3Ctext%20x%3D%22241%22%20y%3D%22155%22%20text-anchor%3D%22middle%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "p–V koordinatalarda to‘rtburchak sikl"
+    },
+    {
+     "id": "MS-FIZ-3-36",
+     "number": 36,
+     "section": "Mexanika",
+     "topic": "Erkin tushish va otilgan jism",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "5 m balandlikdan jism 40 m/s tezlik bilan tik yuqoriga otildi ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jismning yer sirtidan eng katta balandligini (m) toping.",
+       "answer": [
+        "85"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Otilgandan 3 s o‘tgach jismning tezligini (m/s) toping.",
+       "answer": [
+        "10"
+       ]
+      }
+     ],
+     "explanation": "$H=5+\\dfrac{40^2}{20}=85$ m. $v=40-10\\cdot 3=10$ m/s."
+    },
+    {
+     "id": "MS-FIZ-3-37",
+     "number": 37,
+     "section": "Mexanika",
+     "topic": "Qiya tekislik",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "1 kg massali jism qiyalik burchagi sinusi $0{,}8$ (kosinusi $0{,}6$) bo‘lgan qiya tekislikda turibdi. Ishqalanish koeffitsiyenti $0{,}5$ ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jism erkin sirpanib tushayotgandagi tezlanishini ($m/s^2$) toping.",
+       "answer": [
+        "5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Jismni tekislik bo‘ylab yuqoriga tekis tortish uchun zarur kuchni (N) toping.",
+       "answer": [
+        "11"
+       ]
+      }
+     ],
+     "explanation": "$a=g(\\sin\\alpha-\\mu\\cos\\alpha)=5$ $m/s^2$. $F=mg(\\sin\\alpha+\\mu\\cos\\alpha)=11$ N."
+    },
+    {
+     "id": "MS-FIZ-3-38",
+     "number": 38,
+     "section": "Mexanika",
+     "topic": "Prujinali mayatnik energiyasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Bikrligi 100 N/m bo‘lgan prujinaga mahkamlangan yuk 14 cm amplituda bilan so‘nmas tebranmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tebranishning to‘la mexanik energiyasini (J) toping.",
+       "answer": [
+        "0.98"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yuk muvozanat vaziyatidan 7 cm uzoqda bo‘lgan paytdagi kinetik energiyasini (J) toping.",
+       "answer": [
+        "0.735"
+       ]
+      }
+     ],
+     "explanation": "$E=\\dfrac{kA^2}2=0{,}98$ J. $E_k=\\dfrac{k(A^2-x^2)}2=0{,}735$ J."
+    },
+    {
+     "id": "MS-FIZ-3-39",
+     "number": 39,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Gaz qonunlari",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Hajmi 3 l bo‘lgan silindrda porshen ostida 400 kPa bosimli, 300 K temperaturali ideal gaz bor.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hajm o‘zgarmasdan gaz 600 K gacha qizdirilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "800"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Dastlabki holatdan gaz izotermik ravishda 0.75 l gacha siqilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "1600"
+       ]
+      }
+     ],
+     "explanation": "a) $p=400\\cdot\\dfrac{600}{300}=800$ kPa. b) $p=400\\cdot\\dfrac{3}{0{,}75}=1600$ kPa."
+    },
+    {
+     "id": "MS-FIZ-3-40",
+     "number": 40,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik miqdori",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Quvvati $1$ kW bo‘lgan choynakda $40^\\circ C$ li 3 kg suv qaynash temperaturasigacha isitildi. $c=4{,}2\\ kJ/(kg\\cdot K)$, choynak FIK 80%.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Suv olgan issiqlik miqdorini (kJ) toping.",
+       "answer": [
+        "756"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Suv necha sekundda qaynash temperaturasiga yetadi?",
+       "answer": [
+        "945"
+       ]
+      }
+     ],
+     "explanation": "$Q=3\\cdot4{,}2\\cdot 60=756$ kJ. $t=\\dfrac{Q}{\\eta P}=945$ s."
+    },
+    {
+     "id": "MS-FIZ-3-41",
+     "number": 41,
+     "section": "Elektr va magnetizm",
+     "topic": "Tok manbai",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "EYuK 30 V, ichki qarshiligi 3 Ω bo‘lgan manbaga 12 Ω li rezistor ulangan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Rezistorda ajraladigan quvvatni (W) toping.",
+       "answer": [
+        "48"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qisqa tutashuv tokini (A) toping.",
+       "answer": [
+        "10"
+       ]
+      }
+     ],
+     "explanation": "$I=\\dfrac{30}{12+3}=2$ A, $P=I^2R=48$ W. $I_{qt}=\\dfrac{30}{3}=10$ A."
+    },
+    {
+     "id": "MS-FIZ-3-42",
+     "number": 42,
+     "section": "Elektr va magnetizm",
+     "topic": "Magnit maydondagi o‘tkazgich",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Induksiyasi $0{,}6$ T bo‘lgan bir jinsli magnit maydonda uzunligi 90 cm bo‘lgan to‘g‘ri o‘tkazgich kuch chiziqlariga tik joylashgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "O‘tkazgichdan 20 A tok o‘tganda unga ta’sir etuvchi Amper kuchini (N) toping.",
+       "answer": [
+        "10.8"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "O‘tkazgich o‘ziga va maydonga tik yo‘nalishda 6 m/s tezlik bilan harakatlansa, unda hosil bo‘ladigan induksiya EYuK ni (V) toping.",
+       "answer": [
+        "3.24"
+       ]
+      }
+     ],
+     "explanation": "$F=BIl=10{,}8$ N. $\\varepsilon=Blv=3{,}24$ V."
+    },
+    {
+     "id": "MS-FIZ-3-43",
+     "number": 43,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Linza formulasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Buyum fokus masofasi 12 cm bo‘lgan yig‘uvchi linzadan 13 cm masofada turibdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Linzadan tasvirgacha bo‘lgan masofani (cm) toping.",
+       "answer": [
+        "156"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Linzaning kattalashtirishini toping.",
+       "answer": [
+        "12"
+       ]
+      }
+     ],
+     "explanation": "$\\dfrac1f=\\dfrac1{12}-\\dfrac1{13}$, $f=156$ cm. $\\Gamma=\\dfrac fd=12$."
+    },
+    {
+     "id": "MS-FIZ-3-44",
+     "number": 44,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Interferensiya",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Kogerent manbalardan to‘lqin uzunligi 600 nm bo‘lgan yorug‘lik chiqmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Ekranda 2-tartibli maksimum hosil bo‘lgan nuqta uchun yo‘llar farqini (µm) toping.",
+       "answer": [
+        "1.2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yo‘llar farqi $3{,}3$ µm bo‘lgan nuqtada nechanchi tartibli minimum kuzatiladi ($\\Delta=(2k+1)\\frac\\lambda2$, $k$ ni toping)?",
+       "answer": [
+        "5"
+       ]
+      }
+     ],
+     "explanation": "$\\Delta=k\\lambda=1{,}2$ µm. $2k+1=\\dfrac{2\\Delta}\\lambda=11$, $k=5$."
+    },
+    {
+     "id": "MS-FIZ-3-45",
+     "number": 45,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Vodorod atomi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Faraziy vodorodsimon atomning energetik sathlari $E_n=-\\dfrac{14{,}4}{n^2}$ eV formula bilan ifodalanadi. Atomlar 6-energetik sathga o‘tkazildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Atom 6-sathdan 2-sathga o‘tganda chiqarilgan foton energiyasini (eV) toping.",
+       "answer": [
+        "3.2"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shunday atomlar to‘plami quyi sathlarga o‘tganda ko‘pi bilan nechta xil energiyali foton chiqaradi?",
+       "answer": [
+        "15"
+       ]
+      }
+     ],
+     "explanation": "$E=14{,}4\\left(\\dfrac1{4}-\\dfrac1{36}\\right)=3{,}2$ eV. $N=\\dfrac{n(n-1)}2=15$."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "questions": [
+    {
+     "id": "MS-FIZ-4-1",
+     "number": 1,
+     "section": "Mexanika",
+     "topic": "Kinematika: tekis tezlanuvchan harakat",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism 3 m/s boshlang‘ich tezlik va 6 $m/s^2$ tezlanish bilan to‘g‘ri chiziqli harakatlanmoqda. U 4-sekundning o‘zida necha metr yo‘l bosadi?",
+     "options": [
+      "$27$",
+      "$24$",
+      "$60$",
+      "$30$"
+     ],
+     "answer": 1,
+     "explanation": "$s_n=v_0+a\\left(n-\\frac12\\right)=3+6\\cdot 3{,}5=24$ m."
+    },
+    {
+     "id": "MS-FIZ-4-2",
+     "number": 2,
+     "section": "Mexanika",
+     "topic": "Erkin tushish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism boshlang‘ich tezliksiz erkin tushib, oxirgi sekundda 75 m yo‘l o‘tdi. U qanday balandlikdan (m) tushgan? ($g=10\\ m/s^2$)",
+     "options": [
+      "$405$",
+      "$245$",
+      "$320$",
+      "$600$"
+     ],
+     "answer": 2,
+     "explanation": "Oxirgi sekunddagi yo‘l $\\frac g2(2t-1)=75$, bundan $t=8$ s. $h=\\frac{gt^2}2=320$ m."
+    },
+    {
+     "id": "MS-FIZ-4-3",
+     "number": 3,
+     "section": "Mexanika",
+     "topic": "Burchak ostida otilgan jism",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Jism gorizontga $30^\\circ$ burchak ostida 20 m/s tezlik bilan otildi. Uning eng katta ko‘tarilish balandligini (m) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$10$",
+      "$5$",
+      "$20$",
+      "$15$"
+     ],
+     "answer": 1,
+     "explanation": "$H=\\dfrac{v^2\\sin^2 30^\\circ}{2g}=\\dfrac{400\\cdot 0{,}25}{20}=5$ m."
+    },
+    {
+     "id": "MS-FIZ-4-4",
+     "number": 4,
+     "section": "Mexanika",
+     "topic": "Aylanma harakat",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Aylana bo‘ylab tekis harakatlanayotgan jismning aylanish radiusi 3 marta orttirilib, aylanish davri 2 marta kamaytirildi. Markazga intilma tezlanish necha marta ortadi?",
+     "options": [
+      "$18$",
+      "$12$",
+      "$6$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explanation": "$a=\\dfrac{4\\pi^2R}{T^2}$: $3\\cdot 2^2=12$ marta ortadi."
+    },
+    {
+     "id": "MS-FIZ-4-5",
+     "number": 5,
+     "section": "Mexanika",
+     "topic": "Vazn va o‘ta yuklanish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Massasi 70 kg bo‘lgan odam 3 $m/s^2$ tezlanish bilan pastga tezlanayotgan liftda turibdi. Uning vaznini (N) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$700$",
+      "$910$",
+      "$490$",
+      "$210$"
+     ],
+     "answer": 2,
+     "explanation": "$P=m(g-a)=70\\cdot 7=490$ N."
+    },
+    {
+     "id": "MS-FIZ-4-6",
+     "number": 6,
+     "section": "Mexanika",
+     "topic": "Ishqalanish kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 35 m/s bo‘lgan avtomobil g‘ildiraklari to‘liq to‘xtatilib tormozlandi. Sirpanish ishqalanish koeffitsiyenti $0{,}5$ bo‘lsa, tormozlanish yo‘lini (m) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$245$",
+      "$61{,}25$",
+      "$7$",
+      "$122{,}5$"
+     ],
+     "answer": 3,
+     "explanation": "$a=\\mu g=5$, $s=\\dfrac{v^2}{2\\mu g}=122{,}5$ m."
+    },
+    {
+     "id": "MS-FIZ-4-7",
+     "number": 7,
+     "section": "Mexanika",
+     "topic": "Birinchi kosmik tezlik",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Sayyoraning massasi Yernikidan 9 marta katta, radiusi Yernikidan 4 marta katta. Shu sayyora uchun birinchi kosmik tezlik Yernikidan necha marta farq qiladi (nisbatni toping)?",
+     "options": [
+      "$3$",
+      "$9$",
+      "$1{,}5$",
+      "$2{,}25$"
+     ],
+     "answer": 2,
+     "explanation": "$v=\\sqrt{\\dfrac{GM}R}$, nisbat $\\sqrt{\\dfrac{9}{4}}=\\dfrac{3}{2}$."
+    },
+    {
+     "id": "MS-FIZ-4-8",
+     "number": 8,
+     "section": "Mexanika",
+     "topic": "Impulsning saqlanish qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tezligi 5 m/s, massasi 6 kg bo‘lgan shar tinch turgan 4 kg massali sharga urilib, noelastik (birikib) harakatlandi. To‘qnashuvda ajralgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$75$",
+      "$50$",
+      "$30$",
+      "$45$"
+     ],
+     "answer": 2,
+     "explanation": "Umumiy tezlik $u=\\dfrac{6\\cdot 5}{10}$. $Q=\\dfrac{m_1v^2}2-\\dfrac{(m_1+m_2)u^2}2=30$ J."
+    },
+    {
+     "id": "MS-FIZ-4-9",
+     "number": 9,
+     "section": "Mexanika",
+     "topic": "Quvvat va FIK",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ko‘tarma kran 800 kg yukni 5 s da 9 m balandlikka tekis ko‘taradi. Dvigatel FIK 60% bo‘lsa, u iste’mol qiladigan quvvatni (kW) toping. ($g=10\\ m/s^2$)",
+     "options": [
+      "$14{,}4$",
+      "$8{,}64$",
+      "$25$",
+      "$24$"
+     ],
+     "answer": 3,
+     "explanation": "$P=\\dfrac{mgh}{\\eta t}=\\dfrac{800\\cdot10\\cdot 9}{0{,}6\\cdot 5}=24000$ W $=24$ kW."
+    },
+    {
+     "id": "MS-FIZ-4-10",
+     "number": 10,
+     "section": "Mexanika",
+     "topic": "Arximed kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zichligi 600 $kg/m^3$ bo‘lgan jism suvda suzmoqda ($\\rho_{suv}=1000\\ kg/m^3$). Jism hajmining necha foizi suv ustida qoladi?",
+     "options": [
+      "$40$",
+      "$20$",
+      "$50$",
+      "$60$"
+     ],
+     "answer": 0,
+     "explanation": "$\\dfrac{V_{botgan}}{V}=\\dfrac{600}{1000}$, suv ustida $100\\%-60\\%=40\\%$."
+    },
+    {
+     "id": "MS-FIZ-4-11",
+     "number": 11,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Ideal gaz holat tenglamasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "2 g vodorod ($M=2$ g/mol) 200 K temperatura va $1\\cdot10^5$ Pa bosimda qanday hajmni (l) egallaydi? $R=8{,}31\\ J/(mol\\cdot K)$",
+     "options": [
+      "$16{,}62$",
+      "$33{,}24$",
+      "$8{,}31$",
+      "$166{,}2$"
+     ],
+     "answer": 0,
+     "explanation": "$\\nu=\\dfrac{2}{2}=1$ mol. $V=\\dfrac{\\nu RT}p=16{,}62$ l."
+    },
+    {
+     "id": "MS-FIZ-4-12",
+     "number": 12,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Izojarayonlar",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yopiq idishdagi gazning temperaturasi 50 K ga oshirilganda bosimi 25% ga ortdi. Gazning boshlang‘ich temperaturasini (K) toping.",
+     "options": [
+      "$250$",
+      "$127$",
+      "$200$",
+      "$500$"
+     ],
+     "answer": 2,
+     "explanation": "Izoxorik jarayon: $\\dfrac{\\Delta p}{p}=\\dfrac{\\Delta T}{T}$, $T=\\dfrac{50}{0{,}25}=200$ K."
+    },
+    {
+     "id": "MS-FIZ-4-13",
+     "number": 13,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Termodinamikaning birinchi qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ikki atomli ideal gaz izobarik kengayib, 1200 J ish bajardi. Gazga berilgan issiqlik miqdorini (J) toping.",
+     "options": [
+      "$4200$",
+      "$1200$",
+      "$1800$",
+      "$3000$"
+     ],
+     "answer": 0,
+     "explanation": "$\\Delta U=\\frac{5}2\\nu R\\Delta T=\\frac{5}2A$, $Q=A+\\Delta U=\\frac{7}2\\cdot 1200=4200$ J."
+    },
+    {
+     "id": "MS-FIZ-4-14",
+     "number": 14,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik mashinalari",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Ideal issiqlik mashinasi isitkichining temperaturasi 800 K, sovitkichiniki 320 K. Isitkichdan 8 kJ issiqlik olgan mashina qancha (kJ) foydali ish bajaradi?",
+     "options": [
+      "$2{,}56$",
+      "$8$",
+      "$4{,}8$",
+      "$3{,}2$"
+     ],
+     "answer": 2,
+     "explanation": "$\\eta=1-\\dfrac{320}{800}=0{,}6$, $A=\\eta Q=4{,}8$ kJ."
+    },
+    {
+     "id": "MS-FIZ-4-15",
+     "number": 15,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Havoning namligi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Berilgan temperaturada to‘yingan bug‘ bosimi $1{,}6$ kPa. Havoning nisbiy namligi 60% bo‘lsa, suv bug‘ining parsial bosimini (kPa) toping.",
+     "options": [
+      "$0{,}64$",
+      "$1{,}92$",
+      "$0{,}96$",
+      "$1{,}6$"
+     ],
+     "answer": 2,
+     "explanation": "$p=\\varphi p_0=0{,}6\\cdot 1{,}6=0{,}96$ kPa."
+    },
+    {
+     "id": "MS-FIZ-4-16",
+     "number": 16,
+     "section": "Elektr va magnetizm",
+     "topic": "Kulon qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlari 2 nC va 6 nC bo‘lgan bir xil metall sharchalar bir-biriga tekkizilib, avvalgi masofaga qaytarildi. Kulon kuchining keyingi qiymati dastlabkisiga nisbatan qanday bo‘ladi ($F_2/F_1$)?",
+     "options": [
+      "$\\dfrac{16}{3}$",
+      "$\\dfrac{4}{3}$",
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac{1}{2}$"
+     ],
+     "answer": 1,
+     "explanation": "Tekkandan keyin har birida $q=\\dfrac{2+6}2$ nC. $\\dfrac{F_2}{F_1}=\\dfrac{q^2}{|q_1q_2|}=\\dfrac{4}{3}$."
+    },
+    {
+     "id": "MS-FIZ-4-17",
+     "number": 17,
+     "section": "Elektr va magnetizm",
+     "topic": "Kondensator energiyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Zaryadlangan yassi havo kondensatorining energiyasi 12 mJ. Kondensator manbadan uzilgan holda plastinkalari orasidagi masofa 4 marta oshirildi. Uning energiyasi (mJ) qanday bo‘ladi?",
+     "options": [
+      "$3$",
+      "$192$",
+      "$48$",
+      "$12$"
+     ],
+     "answer": 2,
+     "explanation": "Uzilgan kondensatorda $q$ o‘zgarmaydi: $W=\\dfrac{q^2}{2C}$, $C$ 4 marta kamayadi, energiya 4 marta ortadi: 48 mJ."
+    },
+    {
+     "id": "MS-FIZ-4-18",
+     "number": 18,
+     "section": "Elektr va magnetizm",
+     "topic": "To‘liq zanjir uchun Om qonuni",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tok manbaiga 2 Ω qarshilik ulanganda zanjirdagi tok 8 A, 5 Ω ulanganda 4 A bo‘ldi. Manbaning ichki qarshiligini (Ω) toping.",
+     "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0{,}5$"
+     ],
+     "answer": 2,
+     "explanation": "$8(2+r)=4(5+r)$, bundan $r=1$ Ω."
+    },
+    {
+     "id": "MS-FIZ-4-19",
+     "number": 19,
+     "section": "Elektr va magnetizm",
+     "topic": "O‘tkazgichlarni ulash",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "4 Ω va 12 Ω li rezistorlar parallel ulanib, ularga ketma-ket 10 Ω li rezistor ulangan. Zanjir uchlariga 13 V kuchlanish berildi. 4 Ω li rezistordan o‘tayotgan tokni (A) toping.",
+     "options": [
+      "$1$",
+      "$3{,}25$",
+      "$0{,}25$",
+      "$0{,}75$"
+     ],
+     "answer": 3,
+     "explanation": "$R=10+\\dfrac{4\\cdot 12}{16}=13$ Ω, $I=1$ A. Parallel qismdagi kuchlanish $3$ V, $I_{4}=0{,}75$ A."
+    },
+    {
+     "id": "MS-FIZ-4-20",
+     "number": 20,
+     "section": "Elektr va magnetizm",
+     "topic": "Tokning ishi va quvvati",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektr choynakning birinchi spirali ulanganda suv 30 minutda, ikkinchisi ulanganda 60 minutda qaynaydi. Spirallar parallel ulansa, shuncha suv necha minutda qaynaydi?",
+     "options": [
+      "$20$",
+      "$90$",
+      "$30$",
+      "$45$"
+     ],
+     "answer": 0,
+     "explanation": "$Q=\\dfrac{U^2}Rt$, demak $t\\sim R$. $t=\\dfrac{30\\cdot 60}{30+60}=20$ min."
+    },
+    {
+     "id": "MS-FIZ-4-21",
+     "number": 21,
+     "section": "Elektr va magnetizm",
+     "topic": "Turli muhitlarda tok: elektroliz",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Elektrolit orqali 10 minut davomida 6 A tok o‘tkazildi. Katodda ajralgan mis massasini (g) toping. Elektrokimyoviy ekvivalent $0{,}33$ mg/C.",
+     "options": [
+      "$0{,}594$",
+      "$11{,}88$",
+      "$1{,}188$",
+      "$2{,}376$"
+     ],
+     "answer": 2,
+     "explanation": "$m=kIt=0{,}33\\cdot10^{-3}\\cdot 6\\cdot 600=1{,}188$ g."
+    },
+    {
+     "id": "MS-FIZ-4-22",
+     "number": 22,
+     "section": "Elektr va magnetizm",
+     "topic": "Lorens kuchi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Proton va $\\alpha$-zarra bir jinsli magnit maydonga bir xil tezlik bilan (kuch chiziqlariga tik) uchib kirdi. $\\alpha$-zarra trayektoriyasi radiusining proton trayektoriyasi radiusiga nisbatini toping ($m_\\alpha=4m_p,\\ q_\\alpha=2q_p$).",
+     "options": [
+      "$2$",
+      "$4$",
+      "$\\sqrt2$",
+      "$\\dfrac12$"
+     ],
+     "answer": 0,
+     "explanation": "$r=\\dfrac{mv}{qB}$. $m$ 4 marta, $q$ 2 marta katta, nisbat $2$."
+    },
+    {
+     "id": "MS-FIZ-4-23",
+     "number": 23,
+     "section": "Elektr va magnetizm",
+     "topic": "Elektromagnit induksiya",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Yuzi 50 $cm^2$, o‘ramlari soni 60 ta bo‘lgan g‘altak tekisligiga tik magnit maydon induksiyasi $0{,}1$ s da $0{,}9$ T dan nolgacha tekis kamaydi. Induksiya EYuK ni (V) toping.",
+     "options": [
+      "$5{,}4$",
+      "$2{,}7$",
+      "$0{,}045$",
+      "$27$"
+     ],
+     "answer": 1,
+     "explanation": "$\\varepsilon=N\\dfrac{\\Delta B\\,S}{\\Delta t}=60\\cdot\\dfrac{0{,}9\\cdot 50\\cdot10^{-4}}{0{,}1}=2{,}7$ V."
+    },
+    {
+     "id": "MS-FIZ-4-24",
+     "number": 24,
+     "section": "Elektr va magnetizm",
+     "topic": "Tebranish konturi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Tebranish konturidagi kondensator sig‘imi 25 marta oshirildi. Erkin elektromagnit tebranishlar davri necha marta ortadi?",
+     "options": [
+      "$12{,}5$",
+      "$25$",
+      "$26$",
+      "$5$"
+     ],
+     "answer": 3,
+     "explanation": "Tomson formulasi $T=2\\pi\\sqrt{LC}$: $\\sqrt{25}=5$ marta."
+    },
+    {
+     "id": "MS-FIZ-4-25",
+     "number": 25,
+     "section": "Elektr va magnetizm",
+     "topic": "Transformator",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Transformatorning birlamchi chulg‘amida 3000 ta, ikkilamchisida 600 ta o‘ram bor. Birlamchi chulg‘amga 220 V kuchlanish berilsa, salt ishlashda ikkilamchi chulg‘amdagi kuchlanish (V) qancha bo‘ladi?",
+     "options": [
+      "$1100$",
+      "$88$",
+      "$220$",
+      "$44$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}=5$, $U_2=44$ V."
+    },
+    {
+     "id": "MS-FIZ-4-26",
+     "number": 26,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Yorug‘likning sinishi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Vakuumdagi to‘lqin uzunligi 400 nm bo‘lgan yorug‘lik sindirish ko‘rsatkichi $1{,}6$ bo‘lgan muhitga o‘tdi. Uning muhitdagi to‘lqin uzunligini (nm) toping.",
+     "options": [
+      "$640$",
+      "$250$",
+      "$400$",
+      "$350$"
+     ],
+     "answer": 1,
+     "explanation": "Chastota o‘zgarmaydi, tezlik $1{,}6$ marta kamayadi: $\\lambda=\\dfrac{400}{1{,}6}=250$ nm."
+    },
+    {
+     "id": "MS-FIZ-4-27",
+     "number": 27,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Yupqa linza",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Fokus masofasi 13 cm bo‘lgan yig‘uvchi linza buyumning 2 marta kattalashgan haqiqiy tasvirini hosil qiladi. Buyumdan linzagacha bo‘lgan masofani (cm) toping.",
+     "options": [
+      "$26$",
+      "$6{,}5$",
+      "$39$",
+      "$19{,}5$"
+     ],
+     "answer": 3,
+     "explanation": "$f=2d$, $\\dfrac1F=\\dfrac1d+\\dfrac1{2d}$, $d=\\dfrac{3}{2}F=19{,}5$ cm."
+    },
+    {
+     "id": "MS-FIZ-4-28",
+     "number": 28,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Nisbiylik nazariyasi",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Xususiy uzunligi 10 m bo‘lgan raketa kuzatuvchiga nisbatan $0{,}8c$ tezlik bilan uchmoqda. Kuzatuvchi uchun raketaning uzunligi (m) qancha?",
+     "options": [
+      "$6$",
+      "$3{,}6$",
+      "$8$",
+      "$10$"
+     ],
+     "answer": 0,
+     "explanation": "$l=l_0\\sqrt{1-\\dfrac{v^2}{c^2}}=10\\cdot 0{,}6=6$ m."
+    },
+    {
+     "id": "MS-FIZ-4-29",
+     "number": 29,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Fotoeffekt",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Metalldan elektronning chiqish ishi $3{,}4$ eV. Metallga energiyasi $6{,}1$ eV bo‘lgan fotonlar tushmoqda. Fototokni to‘xtatish uchun zarur bo‘lgan tutuvchi kuchlanishni (V) toping.",
+     "options": [
+      "$3{,}4$",
+      "$9{,}5$",
+      "$2{,}7$",
+      "$6{,}1$"
+     ],
+     "answer": 2,
+     "explanation": "Eynshteyn tenglamasi: $eU=h\\nu-A=6{,}1-3{,}4=2{,}7$ eV, $U=2{,}7$ V."
+    },
+    {
+     "id": "MS-FIZ-4-30",
+     "number": 30,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Radioaktiv yemirilish",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "${}^{235}_{92}X$ (uran) yadrosi ketma-ket yemirilishlar natijasida ${}^{223}_{88}Y$ yadrosiga aylandi. Nechta $\\alpha$ va $\\beta^-$ yemirilish yuz bergan?",
+     "options": [
+      "3 ta $\\alpha$ va 3 ta $\\beta^-$",
+      "2 ta $\\alpha$ va 3 ta $\\beta^-$",
+      "3 ta $\\alpha$ va 2 ta $\\beta^-$",
+      "2 ta $\\alpha$ va 4 ta $\\beta^-$"
+     ],
+     "answer": 2,
+     "explanation": "Massa soni 12 ga kamaydi: $12:4=3$ ta $\\alpha$. Zaryad $92-2\\cdot 3+n=88$, $n=2$ ta $\\beta^-$."
+    },
+    {
+     "id": "MS-FIZ-4-31",
+     "number": 31,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Yarim yemirilish davri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Radioaktiv izotopning yarim yemirilish davri 5 soat. 10 soatda yadrolarning necha foizi yemiriladi?",
+     "options": [
+      "$25$",
+      "$37{,}5$",
+      "$50$",
+      "$75$"
+     ],
+     "answer": 3,
+     "explanation": "$\\dfrac{10}{5}=2$ ta davr o‘tdi. Qolgani $\\dfrac{100\\%}{2^{2}}=25\\%$, yemirilgani $75\\%$."
+    },
+    {
+     "id": "MS-FIZ-4-32",
+     "number": 32,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Fizika va hayot",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "text": "Avtobus keskin tormozlanganda yo‘lovchilar oldinga engashadi. Bu hodisa nima bilan tushuntiriladi?",
+     "options": [
+      "Inersiya: yo‘lovchi tanasi avvalgi tezligini saqlashga intiladi",
+      "Tormozlanishda yo‘lovchining massasi ortadi",
+      "Og‘irlik kuchi yo‘nalishini o‘zgartiradi",
+      "Ishqalanish kuchi yo‘lovchini oldinga itaradi"
+     ],
+     "answer": 0,
+     "explanation": "Nyutonning birinchi qonuni: jism tezligini saqlaydi, avtobus esa sekinlashadi."
+    },
+    {
+     "id": "MS-FIZ-4-33",
+     "number": 33,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Elektr zanjiri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "$R_1=$8 Ω rezistor o‘zaro parallel ulangan $R_2=$10 Ω va $R_3=$15 Ω rezistorlarga ketma-ket ulangan. Zanjir uchlaridagi kuchlanish 56 V. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "Zanjirning umumiy qarshiligini (Ω) toping.",
+     "options": [
+      "$128$",
+      "$18$",
+      "$24$",
+      "$33$",
+      "$56$",
+      "$14$"
+     ],
+     "answer": 5,
+     "explanation": "$8+\\dfrac{10\\cdot 15}{25}=14$ Ω."
+    },
+    {
+     "id": "MS-FIZ-4-34",
+     "number": 34,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Elektr zanjiri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "$R_1=$8 Ω rezistor o‘zaro parallel ulangan $R_2=$10 Ω va $R_3=$15 Ω rezistorlarga ketma-ket ulangan. Zanjir uchlaridagi kuchlanish 56 V. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$R_2$ rezistordagi kuchlanishni (V) toping.",
+     "options": [
+      "$128$",
+      "$18$",
+      "$24$",
+      "$33$",
+      "$56$",
+      "$14$"
+     ],
+     "answer": 2,
+     "explanation": "$I=\\dfrac{56}{14}=4$ A, $U_2=I\\cdot 6=24$ V."
+    },
+    {
+     "id": "MS-FIZ-4-35",
+     "number": 35,
+     "section": "Mantiqiy va moslashtirish topshiriqlari",
+     "topic": "Elektr zanjiri",
+     "weights": [
+      2
+     ],
+     "type": "single",
+     "stem": "$R_1=$8 Ω rezistor o‘zaro parallel ulangan $R_2=$10 Ω va $R_3=$15 Ω rezistorlarga ketma-ket ulangan. Zanjir uchlaridagi kuchlanish 56 V. 33–35-topshiriqlarni A–F javoblar bilan moslashtiring.",
+     "text": "$R_1$ rezistorda ajraladigan quvvatni (W) toping.",
+     "options": [
+      "$128$",
+      "$18$",
+      "$24$",
+      "$33$",
+      "$56$",
+      "$14$"
+     ],
+     "answer": 0,
+     "explanation": "$P=I^2R_1=4^2\\cdot 8=128$ W."
+    },
+    {
+     "id": "MS-FIZ-4-36",
+     "number": 36,
+     "section": "Mexanika",
+     "topic": "Erkin tushish va otilgan jism",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "40 m balandlikdan jism 40 m/s tezlik bilan tik yuqoriga otildi ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jismning yer sirtidan eng katta balandligini (m) toping.",
+       "answer": [
+        "120"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Otilgandan 2 s o‘tgach jismning tezligini (m/s) toping.",
+       "answer": [
+        "20"
+       ]
+      }
+     ],
+     "explanation": "$H=40+\\dfrac{40^2}{20}=120$ m. $v=40-10\\cdot 2=20$ m/s."
+    },
+    {
+     "id": "MS-FIZ-4-37",
+     "number": 37,
+     "section": "Mexanika",
+     "topic": "Qiya tekislik",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "10 kg massali jism qiyalik burchagi sinusi $0{,}8$ (kosinusi $0{,}6$) bo‘lgan qiya tekislikda turibdi. Ishqalanish koeffitsiyenti $0{,}5$ ($g=10\\ m/s^2$).",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Jism erkin sirpanib tushayotgandagi tezlanishini ($m/s^2$) toping.",
+       "answer": [
+        "5"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Jismni tekislik bo‘ylab yuqoriga tekis tortish uchun zarur kuchni (N) toping.",
+       "answer": [
+        "110"
+       ]
+      }
+     ],
+     "explanation": "$a=g(\\sin\\alpha-\\mu\\cos\\alpha)=5$ $m/s^2$. $F=mg(\\sin\\alpha+\\mu\\cos\\alpha)=110$ N."
+    },
+    {
+     "id": "MS-FIZ-4-38",
+     "number": 38,
+     "section": "Mexanika",
+     "topic": "Prujinali mayatnik energiyasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Bikrligi 500 N/m bo‘lgan prujinaga mahkamlangan yuk 6 cm amplituda bilan so‘nmas tebranmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Tebranishning to‘la mexanik energiyasini (J) toping.",
+       "answer": [
+        "0.9"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Yuk muvozanat vaziyatidan 3 cm uzoqda bo‘lgan paytdagi kinetik energiyasini (J) toping.",
+       "answer": [
+        "0.675"
+       ]
+      }
+     ],
+     "explanation": "$E=\\dfrac{kA^2}2=0{,}9$ J. $E_k=\\dfrac{k(A^2-x^2)}2=0{,}675$ J."
+    },
+    {
+     "id": "MS-FIZ-4-39",
+     "number": 39,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Gaz qonunlari",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Hajmi 8 l bo‘lgan silindrda porshen ostida 300 kPa bosimli, 300 K temperaturali ideal gaz bor.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Hajm o‘zgarmasdan gaz 450 K gacha qizdirilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "450"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Dastlabki holatdan gaz izotermik ravishda 2 l gacha siqilsa, bosim (kPa) qancha bo‘ladi?",
+       "answer": [
+        "1200"
+       ]
+      }
+     ],
+     "explanation": "a) $p=300\\cdot\\dfrac{450}{300}=450$ kPa. b) $p=300\\cdot\\dfrac{8}{2}=1200$ kPa."
+    },
+    {
+     "id": "MS-FIZ-4-40",
+     "number": 40,
+     "section": "Molekulyar fizika va termodinamika",
+     "topic": "Issiqlik miqdori",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Quvvati $1{,}5$ kW bo‘lgan choynakda $50^\\circ C$ li 5 kg suv qaynash temperaturasigacha isitildi. $c=4{,}2\\ kJ/(kg\\cdot K)$, choynak FIK 50%.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Suv olgan issiqlik miqdorini (kJ) toping.",
+       "answer": [
+        "1050"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Suv necha sekundda qaynash temperaturasiga yetadi?",
+       "answer": [
+        "1400"
+       ]
+      }
+     ],
+     "explanation": "$Q=5\\cdot4{,}2\\cdot 50=1050$ kJ. $t=\\dfrac{Q}{\\eta P}=1400$ s."
+    },
+    {
+     "id": "MS-FIZ-4-41",
+     "number": 41,
+     "section": "Elektr va magnetizm",
+     "topic": "Tok manbai",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "EYuK 16 V, ichki qarshiligi 4 Ω bo‘lgan manbaga 12 Ω li rezistor ulangan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Rezistorda ajraladigan quvvatni (W) toping.",
+       "answer": [
+        "12"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Qisqa tutashuv tokini (A) toping.",
+       "answer": [
+        "4"
+       ]
+      }
+     ],
+     "explanation": "$I=\\dfrac{16}{12+4}=1$ A, $P=I^2R=12$ W. $I_{qt}=\\dfrac{16}{4}=4$ A."
+    },
+    {
+     "id": "MS-FIZ-4-42",
+     "number": 42,
+     "section": "Elektr va magnetizm",
+     "topic": "Magnit maydondagi o‘tkazgich",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Induksiyasi $0{,}7$ T bo‘lgan bir jinsli magnit maydonda uzunligi 20 cm bo‘lgan to‘g‘ri o‘tkazgich kuch chiziqlariga tik joylashgan.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "O‘tkazgichdan 18 A tok o‘tganda unga ta’sir etuvchi Amper kuchini (N) toping.",
+       "answer": [
+        "2.52"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "O‘tkazgich o‘ziga va maydonga tik yo‘nalishda 8 m/s tezlik bilan harakatlansa, unda hosil bo‘ladigan induksiya EYuK ni (V) toping.",
+       "answer": [
+        "1.12"
+       ]
+      }
+     ],
+     "explanation": "$F=BIl=2{,}52$ N. $\\varepsilon=Blv=1{,}12$ V."
+    },
+    {
+     "id": "MS-FIZ-4-43",
+     "number": 43,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Linza formulasi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Buyum fokus masofasi 20 cm bo‘lgan yig‘uvchi linzadan 45 cm masofada turibdi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Linzadan tasvirgacha bo‘lgan masofani (cm) toping.",
+       "answer": [
+        "36"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Linzaning kattalashtirishini toping.",
+       "answer": [
+        "0.8"
+       ]
+      }
+     ],
+     "explanation": "$\\dfrac1f=\\dfrac1{20}-\\dfrac1{45}$, $f=36$ cm. $\\Gamma=\\dfrac fd=0{,}8$."
+    },
+    {
+     "id": "MS-FIZ-4-44",
+     "number": 44,
+     "section": "Optika va nisbiylik nazariyasi",
+     "topic": "Relyativistik dinamika",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Tinchlikdagi energiyasi 12 J bo‘lgan zarra $0{,}8c$ tezlik bilan harakatlanmoqda.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Zarraning to‘la energiyasini (J) toping.",
+       "answer": [
+        "20"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Zarraning kinetik energiyasini (J) toping.",
+       "answer": [
+        "8"
+       ]
+      }
+     ],
+     "explanation": "$E=\\dfrac{E_0}{\\sqrt{1-v^2/c^2}}=\\dfrac{12}{0{,}6}=20$ J. $E_k=E-E_0=8$ J."
+    },
+    {
+     "id": "MS-FIZ-4-45",
+     "number": 45,
+     "section": "Kvant, atom va yadro fizikasi",
+     "topic": "Vodorod atomi",
+     "weights": [
+      1.5,
+      1.5
+     ],
+     "type": "open",
+     "text": "Faraziy vodorodsimon atomning energetik sathlari $E_n=-\\dfrac{14{,}4}{n^2}$ eV formula bilan ifodalanadi. Atomlar 5-energetik sathga o‘tkazildi.",
+     "parts": [
+      {
+       "label": "a",
+       "text": "Atom 5-sathdan 1-sathga o‘tganda chiqarilgan foton energiyasini (eV) toping.",
+       "answer": [
+        "13.824"
+       ]
+      },
+      {
+       "label": "b",
+       "text": "Shunday atomlar to‘plami quyi sathlarga o‘tganda ko‘pi bilan nechta xil energiyali foton chiqaradi?",
+       "answer": [
+        "10"
+       ]
+      }
+     ],
+     "explanation": "$E=14{,}4\\left(\\dfrac1{1}-\\dfrac1{25}\\right)=13{,}824$ eV. $N=\\dfrac{n(n-1)}2=10$."
+    }
+   ]
+  }
+ ]
+}

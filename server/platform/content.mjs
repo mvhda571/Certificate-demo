@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { hasTranslation, konspektCourses } from '../../src/data/konspekt/index.js';
 import { curricula } from '../content/examGenerator.mjs';
 import { loadCourse } from '../content/lessons.mjs';
-import { listMockVariants, reviewQueue, setAdminDecisions } from '../content/questionBank.mjs';
+import { listMockVariants, mockFormat, reviewQueue, setAdminDecisions } from '../content/questionBank.mjs';
 import { startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { accessState } from './access.mjs';
@@ -83,7 +83,7 @@ const startSchema = z.object({
   subject: z.string().max(40).optional(),
   variant: z.string().max(40).optional(),
 });
-const answerItem = z.union([z.number().int().min(0).max(20), z.string().max(200), z.null()]);
+const answerItem = z.union([z.number().int().min(0).max(20), z.string().max(5000), z.null()]);
 const testSubmitSchema = z.object({
   sessionId: z.string().uuid(),
   answers: z.record(z.string().regex(/^\d{1,3}$/), z.union([answerItem, z.array(answerItem).max(10)])).refine((a) => Object.keys(a).length <= 200),
@@ -137,7 +137,7 @@ async function handle(request, injectedSql) {
     await requireAccess(sql, request);
     await loadDecisions(sql);
     const requested = url.searchParams.get('subject');
-    const subject = ['tarix', 'matematika-dtm'].includes(requested) ? requested : 'matematika';
+    const subject = mockFormat(requested) ? requested : 'matematika';
     return json(200, { subject, variants: listMockVariants(subject) });
   }
   if (path === '/api/tests/start' && method === 'POST') {

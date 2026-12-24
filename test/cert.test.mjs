@@ -1,0 +1,103 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import katex from 'katex';
+import { build, buildVariants, questionKey, slotsOf, SUBJECTS, verify } from '../scripts/cert/blueprint.mjs';
+import { AB, BOOK, EV } from '../scripts/cert/tarix.mjs';
+import { BOOKS, HERO } from '../scripts/cert/ona-tili.mjs';
+import { listMockVariants, mockVariantQuestions, setAdminDecisions } from '../server/content/questionBank.mjs';
+import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
+import { gradeSession, openMatches, publicQuestion } from '../server/platform/testSessions.mjs';
+
+const subjects = Object.keys(SUBJECTS);
+const typesOf = { kimyo: 'science', biologiya: 'science' };
+const partsOf = (q) => q.parts || (q.answer ? [{ label: '', text: '', answer: q.answer }] : []);
+const rightAnswers = (list) => Object.fromEntries(list.map((q, i) => [i, q.type === 'single' ? q.answer : q.type === 'essay' ? 'esse' : q.parts ? q.parts.map((p) => p.answer[0]) : q.answer[0]]));
+
+test('every template answer matches its check, for all subjects (20 seeds each)', () => {
+  for (const subject of subjects) for (const slot of slotsOf(subject)) SUBJECTS[subject].templates[slot].forEach((_, i) => {
+    for (let seed = 1; seed <= 20; seed += 1) for (const item of build(subject, slot, i, seed).items) {
+      assert.ok(item.chk.length, `${subject} ${slot}/${i} tekshiruvsiz`);
+      assert.deepEqual(verify(item), [], `${subject} ${slot}/${i} #${seed}: ${item.text}`);
+      if (item.options) assert.equal(new Set(item.options).size, item.options.length, `${subject} ${slot}/${i}: ${item.text}`);
+    }
+  });
+});
+
+test('variants follow the exam structure and never repeat a question', () => {
+  for (const subject of subjects) {
+    const science = typesOf[subject] === 'science'; const seen = new Set(); const total = MOCK_FORMATS[subject].total;
+    assert.equal(listMockVariants(subject).length, SUBJECTS[subject].variants);
+    for (const { id, count } of listMockVariants(subject)) {
+      const list = mockVariantQuestions(id, subject);
+      assert.equal(count, total, subject);
+      assert.deepEqual(list.map((q) => q.number), Array.from({ length: total }, (_, i) => i + 1), subject);
+      assert.equal(Math.round(list.flatMap((q) => q.weights).reduce((a, b) => a + b, 0) * 10) / 10, science ? 150 : subject === 'ona-tili' ? 97 : 100, subject);
+      for (const q of list) {
+        const n = q.number;
+        if (n <= 35) { assert.equal(q.type, 'single', q.id); assert.equal(q.options.length, n <= 32 ? 4 : 6, q.id); assert.equal(new Set(q.options).size, q.options.length, q.id); assert.ok(q.options[q.answer], q.id); }
+        else if (science) { assert.equal(q.type, n <= 40 ? 'open' : 'written', q.id); assert.equal(q.weights.length, partsOf(q).length, q.id); }
+        else if (subject === 'ona-tili' && n === 45) assert.equal(q.type, 'essay');
+        else assert.deepEqual(q.parts.map((p) => p.label), ['a', 'b'], q.id);
+        if (n >= 33 && n <= 35) assert.equal(q.stem, list[32].stem);
+        assert.ok(partsOf(q).every((p) => p.type === 'single' || q.type === 'single' || (p.answer.length && p.answer.every((a) => openMatches(a, p.answer)))), q.id);
+        assert.ok(q.explanation, q.id);
+        const key = questionKey(q); assert.ok(!seen.has(key), `takror: ${q.id} ${key}`); seen.add(key);
+        for (const text of [q.stem, q.text, q.explanation, ...(q.options || []), ...(q.parts || []).map((p) => p.text)]) {
+          assert.doesNotMatch(String(text ?? ''), /undefined|NaN|\+-|--/, q.id);
+          for (const [, tex] of String(text || '').matchAll(/\$([^$]+)\$/g)) assert.doesNotThrow(() => katex.renderToString(tex, { throwOnError: true, strict: 'ignore' }), `${q.id}: ${tex}`);
+        }
+      }
+    }
+  }
+});
+
+test('the stored files are exactly what the generator builds', () => {
+  for (const subject of subjects) {
+    const stored = JSON.parse(readFileSync(new URL(`../server/content/cert/${subject}.json`, import.meta.url), 'utf8'));
+    assert.deepEqual(stored.variants, JSON.parse(JSON.stringify(buildVariants(subject))), subject);
+  }
+});
+
+test('correct answers give full marks, empty answers give none, and answers never leave the server', () => {
+  for (const subject of subjects) for (const { id } of listMockVariants(subject)) {
+    const list = mockVariantQuestions(id, subject);
+    const full = gradeSession(list, rightAnswers(list));
+    assert.equal(full.percent, 100, `${subject} ${id}`); assert.equal(full.points, full.maxPoints);
+    assert.ok(full.sections.every((s) => s.max > 0));
+    assert.equal(gradeSession(list, {}).points, 0);
+    for (const q of list) { const sent = publicQuestion(q, 0); assert.ok(!('answer' in sent) && !('explanation' in sent)); assert.ok((sent.parts || []).every((p) => !('answer' in p))); }
+  }
+  const math = mockVariantQuestions('1');
+  assert.equal(gradeSession(math, { 35: [math[35].parts[0].answer[0], 'xato'] }).points, 1.5);
+  const kimyo = mockVariantQuestions('1', 'kimyo'); const first = kimyo[40];
+  assert.equal(gradeSession(kimyo, { 40: [first.parts[0].answer[0]] }).points, first.weights[0]);
+});
+
+test('typed answers ignore apostrophe style, case, quotes and a trailing dot', () => {
+  for (const given of ["Mirzo Ulug'bek", 'mirzo ulugʻbek', '«Mirzo Ulug’bek».']) assert.ok(openMatches(given, ['Mirzo Ulug‘bek']), given);
+  assert.ok(openMatches('0,25', ['0.25']) && !openMatches('', ['']) && !openMatches('Ulugbek', ['Ulug‘bek']));
+});
+
+test('history dates and works, and literature pairs, are found in the lessons', () => {
+  const norm = (s) => String(s).toLowerCase().replace(/[‘’ʻʼ`´']/g, '‘');
+  const root = new URL('../src/data/konspekt/', import.meta.url);
+  const read = (re) => readdirSync(root).filter((d) => re.test(d)).flatMap((d) => readdirSync(new URL(`${d}/`, root)).filter((f) => f.endsWith('.md')).map((f) => norm(readFileSync(new URL(`${d}/${f}`, root), 'utf8'))));
+  const lines = read(/^(tarix|ozbekiston|jahon)-/).join('\n').split('\n');
+  // Sana va voqea kaliti konspektning bitta satrida birga uchrashi shart.
+  for (const x of Object.values(EV).flat()) { const year = new RegExp(`(^|\\D)${Math.abs(x.y)}(\\D|$)`); assert.ok(lines.some((l) => year.test(l) && l.includes(norm(x.k))), `${x.y}: ${x.t}`); }
+  const bare = (t) => norm(t).replace(/[«»]| haykali/g, ''); const words = (t) => bare(t).split(' ').filter((w) => w.length > 2);
+  const paired = (texts, [a, b]) => assert.ok(texts.some((t) => t.includes(bare(a)) && words(b).some((w) => t.includes(w))), `${a} — ${b}`);
+  Object.values(BOOK).flat().forEach((row) => paired(lines, row));
+  const literature = read(/^adabiyot-/); [...HERO, ...BOOKS].forEach((row) => paired(literature, row));
+  for (const row of Object.values(AB).flat()) for (const answers of [row[3], row[5]]) assert.ok(answers.some((a) => lines.some((l) => l.includes(norm(a)))), answers[0]);
+});
+
+test('DTM variants are a separate mock; a rejected question disappears', () => {
+  assert.ok(listMockVariants('matematika-dtm').some((v) => v.id === '8001710'));
+  assert.deepEqual(mockVariantQuestions('8001710', 'matematika'), []);
+  assert.deepEqual(mockVariantQuestions('random', 'tarix'), []);
+  assert.ok(mockVariantQuestions('8001710', 'matematika-dtm').length > 30);
+  setAdminDecisions([{ question_id: 'MS-MATH-1-1', status: 'rejected' }]);
+  try { assert.equal(mockVariantQuestions('1').length, 44); } finally { setAdminDecisions([]); }
+});
