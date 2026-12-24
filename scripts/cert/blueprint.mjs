@@ -15,6 +15,7 @@ import { tarix as moreTarix } from './more-tarix.mjs';
 import { onaTili as moreOnaTili } from './more-ona-tili.mjs';
 import * as science from './more-science.mjs';
 import * as late from './late-science.mjs';
+import { onaTili as lateOnaTili } from './late-ona-tili.mjs';
 import { tarix as lateTarix } from './late-tarix.mjs';
 import { paper as tarix1 } from './papers/tarix-1.mjs';
 import { paper as onaTili1 } from './papers/ona-tili-1.mjs';
@@ -56,13 +57,13 @@ export const SUBJECTS = {
   kimyo: { prefix: 'KIM', variants: 24, templates: withMore(templatesOf(kimyo), science.kimyo), weights: scienceWeights, section: ranges([[13, K.gen], [19, K.inorg], [29, K.org], [32, K.an], [35, K.match], [37, K.gen], [38, K.inorg], [40, K.org], [43, 'Yozma ish']]) },
   biologiya: { prefix: 'BIO', variants: 23, templates: withMore(templatesOf(biologiya), science.biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
   tarix: { prefix: 'TAR', variants: 23, templates: withMore(templatesOf(tarix), moreTarix), weights: historyWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
-  'ona-tili': { prefix: 'ONA', variants: 13, templates: withMoreAfter3(templatesOf(onaTili), moreOnaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
+  'ona-tili': { prefix: 'ONA', variants: 23, templates: withMoreAfter3(templatesOf(onaTili), moreOnaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
 };
 // Ikkinchi to'lqin (2026-12-24): shu raqamdan keyingi variantlar. Oldingi variantlar o'zgarmaydi.
 // O'rinda 10 ta va undan ko'p yangi qolip bo'lsa, faqat yangilari; kam bo'lsa, yangilari eskilari bilan aralash; bo'lmasa, eskilari ishlatiladi.
 export const LATE = {
   matematika: { after: 16, more: late.matematika }, fizika: { after: 14, more: late.fizika }, kimyo: { after: 14, more: late.kimyo },
-  biologiya: { after: 13, more: late.biologiya }, tarix: { after: 13, more: lateTarix }, 'ona-tili': { after: 13, more: {} },
+  biologiya: { after: 13, more: late.biologiya }, tarix: { after: 13, more: lateTarix }, 'ona-tili': { after: 13, more: lateOnaTili },
 };
 export const templatesFor = (subject, slot, v) => {
   const base = SUBJECTS[subject].templates[slot]; const { after, more } = LATE[subject]; const extra = more[slot] || [];
