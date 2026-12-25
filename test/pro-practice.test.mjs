@@ -30,16 +30,16 @@ test('mashq API: trial va expired yopiq mavzudan savol ololmaydi', async () => {
   assert.equal((await practice(mockSql(null), 'pro-kimyo-toplam', 1)).status, 401);
 });
 
-test('ruscha mashq: baza tuzilishi o‘zbekchasi bilan bir xil, yopiq mavzu ruscha ham berilmaydi, til almashsa savol o‘sha', async () => {
+test('ruscha va inglizcha mashq: baza tuzilishi o‘zbekchasi bilan bir xil, yopiq mavzu tarjimada ham berilmaydi, til almashsa savol o‘sha', async () => {
   const shape = (bank) => bank.map((topic) => [topic.id, topic.units.map((unit) => [unit.id, unit.calc, unit.items.map((item) => item.w.length)])]);
-  for (const entry of collections) {
-    const bank = loadBank(entry.dir, 'ru');
+  for (const entry of collections) for (const lang of ['ru', 'en']) {
+    const bank = loadBank(entry.dir, lang);
     assert.notEqual(bank, loadBank(entry.dir));
     assert.deepEqual(shape(bank), shape(loadBank(entry.dir)), entry.key);
-    for (const topic of bank) for (const unit of topic.units) for (const { q, a, w } of unit.items) assert.equal(new Set([a, ...w]).size, w.length + 1, `${entry.key}: ${q}`);
-    for (const account of Object.values(limited)) assert.deepEqual(await practice(mockSql(account), entry.key, 2, undefined, 'ru'), { status: 402, body: { error: 'subscription_required' } });
+    for (const topic of bank) for (const unit of topic.units) for (const { q, a, w } of unit.items) assert.equal(new Set([a, ...w]).size, w.length + 1, `${entry.key}/${lang}: ${q}`);
+    for (const account of Object.values(limited)) assert.deepEqual(await practice(mockSql(account), entry.key, 2, undefined, lang), { status: 402, body: { error: 'subscription_required' } });
   }
-  assert.equal(loadBank('pro-kimyo-toplam', 'en'), loadBank('pro-kimyo-toplam')); // inglizcha tarjima hali yo'q
+  assert.equal(loadBank('pro-kimyo-toplam', 'de'), loadBank('pro-kimyo-toplam')); // tarjimasi yo'q til — o'zbekcha
   const states = new Map();
   const [uz, ru] = [await practice(mockSql(trial, states), 'pro-tarix-toplam', 1), await practice(mockSql(trial, states), 'pro-tarix-toplam', 1, undefined, 'ru')].map((reply) => reply.body.question);
   assert.equal(uz.id, ru.id);

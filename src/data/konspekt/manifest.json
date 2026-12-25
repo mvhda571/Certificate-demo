@@ -8532,7 +8532,8 @@
   },
   "pro-kimyo": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -8542,6 +8543,9 @@
      "cards": 8,
      "ru": {
       "title": "Строение атома: квантовые числа и электронная конфигурация"
+     },
+     "en": {
+      "title": "Atomic Structure: Quantum Numbers and Electron Configuration"
      }
     },
     {
@@ -8551,6 +8555,9 @@
      "cards": 8,
      "ru": {
       "title": "Химическая связь: гибридизация, форма молекулы и молекулярные орбитали"
+     },
+     "en": {
+      "title": "The Chemical Bond: Hybridisation, Molecular Shape and Molecular Orbitals"
      }
     },
     {
@@ -8560,6 +8567,9 @@
      "cards": 8,
      "ru": {
       "title": "Термохимия: закон Гесса, энтропия и энергия Гиббса"
+     },
+     "en": {
+      "title": "Thermochemistry: Hess’s Law, Entropy and Gibbs Energy"
      }
     },
     {
@@ -8569,6 +8579,9 @@
      "cards": 8,
      "ru": {
       "title": "Химическая кинетика: закон скорости, порядок и энергия активации"
+     },
+     "en": {
+      "title": "Chemical Kinetics: Rate Law, Order and Activation Energy"
      }
     },
     {
@@ -8578,6 +8591,9 @@
      "cards": 8,
      "ru": {
       "title": "Химическое равновесие: Kc, Kp и расчёты равновесия"
+     },
+     "en": {
+      "title": "Chemical Equilibrium: Kc, Kp and Equilibrium Calculations"
      }
     },
     {
@@ -8587,6 +8603,9 @@
      "cards": 8,
      "ru": {
       "title": "Растворы: pH, буферные растворы, гидролиз и произведение растворимости"
+     },
+     "en": {
+      "title": "Solutions: pH, Buffer Solutions, Hydrolysis and the Solubility Product"
      }
     },
     {
@@ -8596,6 +8615,9 @@
      "cards": 8,
      "ru": {
       "title": "Электрохимия: гальванический элемент, уравнение Нернста и электролиз"
+     },
+     "en": {
+      "title": "Electrochemistry: the Galvanic Cell, the Nernst Equation and Electrolysis"
      }
     },
     {
@@ -8605,6 +8627,9 @@
      "cards": 8,
      "ru": {
       "title": "Комплексные соединения и определение неизвестного вещества"
+     },
+     "en": {
+      "title": "Complex Compounds and Identifying an Unknown Substance"
      }
     },
     {
@@ -8614,6 +8639,9 @@
      "cards": 8,
      "ru": {
       "title": "Органическая химия: механизмы реакций и оптическая изомерия"
+     },
+     "en": {
+      "title": "Organic Chemistry: Reaction Mechanisms and Optical Isomerism"
      }
     },
     {
@@ -8623,6 +8651,9 @@
      "cards": 8,
      "ru": {
       "title": "Периодическая система: строение, изменение свойств и запоминание"
+     },
+     "en": {
+      "title": "The Periodic Table: Structure, Change of Properties and Remembering It"
      }
     },
     {
@@ -8632,6 +8663,9 @@
      "cards": 8,
      "ru": {
       "title": "Газовые законы, эквивалент и вывод формулы вещества"
+     },
+     "en": {
+      "title": "Gas Laws, Equivalents and Finding the Formula of a Substance"
      }
     },
     {
@@ -8641,6 +8675,9 @@
      "cards": 8,
      "ru": {
       "title": "Металлы и неметаллы: основные реакции, баланс ОВР"
+     },
+     "en": {
+      "title": "Metals and Non-Metals: Main Reactions, Balancing Redox Equations"
      }
     },
     {
@@ -8650,13 +8687,17 @@
      "cards": 8,
      "ru": {
       "title": "Кислород- и азотсодержащие органические соединения, полимеры"
+     },
+     "en": {
+      "title": "Organic Compounds with Oxygen and Nitrogen, Polymers"
      }
     }
    ]
   },
   "pro-kimyo-toplam": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -8666,6 +8707,9 @@
      "cards": 10,
      "ru": {
       "title": "Количество вещества и основные законы"
+     },
+     "en": {
+      "title": "Amount of Substance and Basic Laws"
      }
     },
     {
@@ -8675,6 +8719,9 @@
      "cards": 10,
      "ru": {
       "title": "Строение атома"
+     },
+     "en": {
+      "title": "Atomic Structure"
      }
     },
     {
@@ -8684,6 +8731,9 @@
      "cards": 10,
      "ru": {
       "title": "Периодический закон"
+     },
+     "en": {
+      "title": "The Periodic Law"
      }
     },
     {
@@ -8693,6 +8743,9 @@
      "cards": 17,
      "ru": {
       "title": "Химическая связь"
+     },
+     "en": {
+      "title": "Chemical Bonding"
      }
     },
     {
@@ -8702,6 +8755,9 @@
      "cards": 16,
      "ru": {
       "title": "Кристаллические решётки и дисперсные системы"
+     },
+     "en": {
+      "title": "Crystal Lattices and Disperse Systems"
      }
     },
     {
@@ -8711,6 +8767,9 @@
      "cards": 8,
      "ru": {
       "title": "Термохимия"
+     },
+     "en": {
+      "title": "Thermochemistry"
      }
     },
     {
@@ -8720,6 +8779,9 @@
      "cards": 10,
      "ru": {
       "title": "Химическая кинетика"
+     },
+     "en": {
+      "title": "Chemical Kinetics"
      }
     },
     {
@@ -8729,6 +8791,9 @@
      "cards": 9,
      "ru": {
       "title": "Химическое равновесие"
+     },
+     "en": {
+      "title": "Chemical Equilibrium"
      }
     },
     {
@@ -8738,6 +8803,9 @@
      "cards": 10,
      "ru": {
       "title": "Растворы и концентрация"
+     },
+     "en": {
+      "title": "Solutions and Concentration"
      }
     },
     {
@@ -8747,6 +8815,9 @@
      "cards": 11,
      "ru": {
       "title": "Диссоциация, pH и гидролиз"
+     },
+     "en": {
+      "title": "Dissociation, pH and Hydrolysis"
      }
     },
     {
@@ -8756,6 +8827,9 @@
      "cards": 16,
      "ru": {
       "title": "Окисление-восстановление"
+     },
+     "en": {
+      "title": "Oxidation and Reduction"
      }
     },
     {
@@ -8765,6 +8839,9 @@
      "cards": 12,
      "ru": {
       "title": "Электролиз и гальванический элемент"
+     },
+     "en": {
+      "title": "Electrolysis and the Galvanic Cell"
      }
     },
     {
@@ -8774,6 +8851,9 @@
      "cards": 18,
      "ru": {
       "title": "Оксид, основание, кислота, соль"
+     },
+     "en": {
+      "title": "Oxides, Bases, Acids, Salts"
      }
     },
     {
@@ -8783,6 +8863,9 @@
      "cards": 17,
      "ru": {
       "title": "Щелочные и щёлочноземельные металлы"
+     },
+     "en": {
+      "title": "Alkali and Alkaline Earth Metals"
      }
     },
     {
@@ -8791,6 +8874,9 @@
      "section": "Anorganik kimyo",
      "cards": 18,
      "ru": {
+      "title": "Al, Zn, Fe, Cr, Cu"
+     },
+     "en": {
       "title": "Al, Zn, Fe, Cr, Cu"
      }
     },
@@ -8801,6 +8887,9 @@
      "cards": 13,
      "ru": {
       "title": "Галогены, кислород, сера"
+     },
+     "en": {
+      "title": "Halogens, Oxygen, Sulfur"
      }
     },
     {
@@ -8810,6 +8899,9 @@
      "cards": 18,
      "ru": {
       "title": "Азот и фосфор"
+     },
+     "en": {
+      "title": "Nitrogen and Phosphorus"
      }
     },
     {
@@ -8819,6 +8911,9 @@
      "cards": 11,
      "ru": {
       "title": "Углерод и кремний"
+     },
+     "en": {
+      "title": "Carbon and Silicon"
      }
     },
     {
@@ -8828,6 +8923,9 @@
      "cards": 14,
      "ru": {
       "title": "Алканы, алкены, алкины, алкадиены"
+     },
+     "en": {
+      "title": "Alkanes, Alkenes, Alkynes, Alkadienes"
      }
     },
     {
@@ -8837,6 +8935,9 @@
      "cards": 12,
      "ru": {
       "title": "Ароматические углеводороды и топливо"
+     },
+     "en": {
+      "title": "Aromatic Hydrocarbons and Fuels"
      }
     },
     {
@@ -8846,6 +8947,9 @@
      "cards": 15,
      "ru": {
       "title": "Спирты, фенолы, альдегиды, кетоны"
+     },
+     "en": {
+      "title": "Alcohols, Phenol, Aldehydes, Ketones"
      }
     },
     {
@@ -8855,6 +8959,9 @@
      "cards": 13,
      "ru": {
       "title": "Карбоновые кислоты, эфиры, жиры"
+     },
+     "en": {
+      "title": "Carboxylic Acids, Esters, Fats"
      }
     },
     {
@@ -8864,6 +8971,9 @@
      "cards": 16,
      "ru": {
       "title": "Углеводы, амины, аминокислоты, белки"
+     },
+     "en": {
+      "title": "Carbohydrates, Amines, Amino Acids, Proteins"
      }
     },
     {
@@ -8873,6 +8983,9 @@
      "cards": 14,
      "ru": {
       "title": "Полимеры"
+     },
+     "en": {
+      "title": "Polymers"
      }
     },
     {
@@ -8882,6 +8995,9 @@
      "cards": 18,
      "ru": {
       "title": "Качественные реакции и лаборатория"
+     },
+     "en": {
+      "title": "Qualitative Reactions and the Laboratory"
      }
     },
     {
@@ -8891,6 +9007,9 @@
      "cards": 11,
      "ru": {
       "title": "Химическая термодинамика"
+     },
+     "en": {
+      "title": "Chemical Thermodynamics"
      }
     },
     {
@@ -8900,6 +9019,9 @@
      "cards": 10,
      "ru": {
       "title": "Общие свойства растворов"
+     },
+     "en": {
+      "title": "Colligative Properties of Solutions"
      }
     },
     {
@@ -8909,6 +9031,9 @@
      "cards": 13,
      "ru": {
       "title": "Координационные соединения и кристаллическое поле"
+     },
+     "en": {
+      "title": "Coordination Compounds and the Crystal Field"
      }
     },
     {
@@ -8918,6 +9043,9 @@
      "cards": 11,
      "ru": {
       "title": "Современные методы анализа"
+     },
+     "en": {
+      "title": "Modern Methods of Analysis"
      }
     },
     {
@@ -8927,13 +9055,17 @@
      "cards": 12,
      "ru": {
       "title": "Органические механизмы и стереохимия"
+     },
+     "en": {
+      "title": "Organic Mechanisms and Stereochemistry"
      }
     }
    ]
   },
   "pro-matematika": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -8943,6 +9075,9 @@
      "cards": 8,
      "ru": {
       "title": "Теория чисел и комплексные числа"
+     },
+     "en": {
+      "title": "Number Theory and Complex Numbers"
      }
     },
     {
@@ -8952,6 +9087,9 @@
      "cards": 8,
      "ru": {
       "title": "Уравнения и неравенства с параметром и модулем"
+     },
+     "en": {
+      "title": "Equations and Inequalities with Parameters and Moduli"
      }
     },
     {
@@ -8961,6 +9099,9 @@
      "cards": 8,
      "ru": {
       "title": "Тригонометрия: формулы и уравнения"
+     },
+     "en": {
+      "title": "Trigonometry: Formulas and Equations"
      }
     },
     {
@@ -8970,6 +9111,9 @@
      "cards": 8,
      "ru": {
       "title": "Прогрессии, степень и логарифм"
+     },
+     "en": {
+      "title": "Progressions, Powers and Logarithms"
      }
     },
     {
@@ -8979,6 +9123,9 @@
      "cards": 8,
      "ru": {
       "title": "Производная: исследование функции и задачи на экстремум"
+     },
+     "en": {
+      "title": "The Derivative: Investigating a Function and Extremum Problems"
      }
     },
     {
@@ -8988,6 +9135,9 @@
      "cards": 8,
      "ru": {
       "title": "Интеграл и его применение"
+     },
+     "en": {
+      "title": "The Integral and Its Applications"
      }
     },
     {
@@ -8997,6 +9147,9 @@
      "cards": 8,
      "ru": {
       "title": "Комбинаторика, вероятность и статистика"
+     },
+     "en": {
+      "title": "Combinatorics, Probability and Statistics"
      }
     },
     {
@@ -9006,6 +9159,9 @@
      "cards": 8,
      "ru": {
       "title": "Геометрия: треугольник, окружность, тела и векторы"
+     },
+     "en": {
+      "title": "Geometry: Triangle, Circle, Solids and Vectors"
      }
     },
     {
@@ -9015,6 +9171,9 @@
      "cards": 8,
      "ru": {
       "title": "Свойства функций и множества"
+     },
+     "en": {
+      "title": "Properties of Functions and Sets"
      }
     },
     {
@@ -9024,13 +9183,17 @@
      "cards": 8,
      "ru": {
       "title": "Показательные и логарифмические уравнения, текстовые задачи"
+     },
+     "en": {
+      "title": "Exponential and Logarithmic Equations, Word Problems"
      }
     }
    ]
   },
   "pro-matematika-toplam": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -9040,6 +9203,9 @@
      "cards": 8,
      "ru": {
       "title": "Натуральные числа и признаки делимости"
+     },
+     "en": {
+      "title": "Natural Numbers and Divisibility Rules"
      }
     },
     {
@@ -9049,6 +9215,9 @@
      "cards": 8,
      "ru": {
       "title": "НОД, НОК и деление с остатком"
+     },
+     "en": {
+      "title": "HCF, LCM and Division with a Remainder"
      }
     },
     {
@@ -9058,6 +9227,9 @@
      "cards": 8,
      "ru": {
       "title": "Обыкновенные и периодические дроби"
+     },
+     "en": {
+      "title": "Common Fractions and Recurring Decimals"
      }
     },
     {
@@ -9067,6 +9239,9 @@
      "cards": 8,
      "ru": {
       "title": "Целые и иррациональные числа, среднее значение"
+     },
+     "en": {
+      "title": "Integers, Irrational Numbers and the Average"
      }
     },
     {
@@ -9076,6 +9251,9 @@
      "cards": 8,
      "ru": {
       "title": "Комплексные числа"
+     },
+     "en": {
+      "title": "Complex Numbers"
      }
     },
     {
@@ -9085,6 +9263,9 @@
      "cards": 8,
      "ru": {
       "title": "Степени"
+     },
+     "en": {
+      "title": "Powers"
      }
     },
     {
@@ -9094,6 +9275,9 @@
      "cards": 8,
      "ru": {
       "title": "Корни"
+     },
+     "en": {
+      "title": "Roots"
      }
     },
     {
@@ -9103,6 +9287,9 @@
      "cards": 8,
      "ru": {
       "title": "Формулы сокращённого умножения и многочлены"
+     },
+     "en": {
+      "title": "Special Products and Polynomials"
      }
     },
     {
@@ -9112,6 +9299,9 @@
      "cards": 8,
      "ru": {
       "title": "Алгебраические дроби"
+     },
+     "en": {
+      "title": "Algebraic Fractions"
      }
     },
     {
@@ -9121,6 +9311,9 @@
      "cards": 8,
      "ru": {
       "title": "Проценты и пропорции"
+     },
+     "en": {
+      "title": "Percentages and Proportion"
      }
     },
     {
@@ -9130,6 +9323,9 @@
      "cards": 8,
      "ru": {
       "title": "Арифметическая прогрессия"
+     },
+     "en": {
+      "title": "Arithmetic Progression"
      }
     },
     {
@@ -9139,6 +9335,9 @@
      "cards": 8,
      "ru": {
       "title": "Геометрическая прогрессия"
+     },
+     "en": {
+      "title": "Geometric Progression"
      }
     },
     {
@@ -9148,6 +9347,9 @@
      "cards": 8,
      "ru": {
       "title": "Логарифм"
+     },
+     "en": {
+      "title": "Logarithm"
      }
     },
     {
@@ -9157,6 +9359,9 @@
      "cards": 8,
      "ru": {
       "title": "Значения тригонометрических функций и приведение"
+     },
+     "en": {
+      "title": "Trigonometric Values and Reduction"
      }
     },
     {
@@ -9166,6 +9371,9 @@
      "cards": 8,
      "ru": {
       "title": "Тригонометрические тождества"
+     },
+     "en": {
+      "title": "Trigonometric Identities"
      }
     },
     {
@@ -9175,6 +9383,9 @@
      "cards": 8,
      "ru": {
       "title": "Линейные уравнения и системы"
+     },
+     "en": {
+      "title": "Linear Equations and Systems"
      }
     },
     {
@@ -9184,6 +9395,9 @@
      "cards": 8,
      "ru": {
       "title": "Квадратное уравнение и теорема Виета"
+     },
+     "en": {
+      "title": "Quadratic Equations and Vieta’s Theorem"
      }
     },
     {
@@ -9193,6 +9407,9 @@
      "cards": 8,
      "ru": {
       "title": "Рациональные и иррациональные уравнения"
+     },
+     "en": {
+      "title": "Rational and Irrational Equations"
      }
     },
     {
@@ -9202,6 +9419,9 @@
      "cards": 8,
      "ru": {
       "title": "Модуль"
+     },
+     "en": {
+      "title": "Modulus"
      }
     },
     {
@@ -9211,6 +9431,9 @@
      "cards": 8,
      "ru": {
       "title": "Показательные и логарифмические уравнения"
+     },
+     "en": {
+      "title": "Exponential and Logarithmic Equations"
      }
     },
     {
@@ -9220,6 +9443,9 @@
      "cards": 8,
      "ru": {
       "title": "Тригонометрические уравнения"
+     },
+     "en": {
+      "title": "Trigonometric Equations"
      }
     },
     {
@@ -9229,6 +9455,9 @@
      "cards": 8,
      "ru": {
       "title": "Неравенства и метод интервалов"
+     },
+     "en": {
+      "title": "Inequalities and the Method of Intervals"
      }
     },
     {
@@ -9238,6 +9467,9 @@
      "cards": 8,
      "ru": {
       "title": "Показательные, логарифмические и иррациональные неравенства"
+     },
+     "en": {
+      "title": "Exponential, Logarithmic and Irrational Inequalities"
      }
     },
     {
@@ -9247,6 +9479,9 @@
      "cards": 8,
      "ru": {
       "title": "Текстовые задачи"
+     },
+     "en": {
+      "title": "Word Problems"
      }
     },
     {
@@ -9256,6 +9491,9 @@
      "cards": 8,
      "ru": {
       "title": "Функция: область определения и область значений"
+     },
+     "en": {
+      "title": "Functions: Domain and Range"
      }
     },
     {
@@ -9265,6 +9503,9 @@
      "cards": 8,
      "ru": {
       "title": "Квадратичная функция, чётность, период"
+     },
+     "en": {
+      "title": "Quadratic Function, Even and Odd Functions, Period"
      }
     },
     {
@@ -9274,6 +9515,9 @@
      "cards": 8,
      "ru": {
       "title": "Пределы"
+     },
+     "en": {
+      "title": "Limits"
      }
     },
     {
@@ -9283,6 +9527,9 @@
      "cards": 8,
      "ru": {
       "title": "Производная"
+     },
+     "en": {
+      "title": "Derivative"
      }
     },
     {
@@ -9292,6 +9539,9 @@
      "cards": 8,
      "ru": {
       "title": "Применение производной"
+     },
+     "en": {
+      "title": "Applications of the Derivative"
      }
     },
     {
@@ -9301,6 +9551,9 @@
      "cards": 8,
      "ru": {
       "title": "Интеграл"
+     },
+     "en": {
+      "title": "Integral"
      }
     },
     {
@@ -9310,6 +9563,9 @@
      "cards": 8,
      "ru": {
       "title": "Углы и треугольник"
+     },
+     "en": {
+      "title": "Angles and the Triangle"
      }
     },
     {
@@ -9319,6 +9575,9 @@
      "cards": 8,
      "ru": {
       "title": "Прямоугольный треугольник, теоремы синусов и косинусов"
+     },
+     "en": {
+      "title": "The Right-Angled Triangle, the Sine and Cosine Rules"
      }
     },
     {
@@ -9328,6 +9587,9 @@
      "cards": 8,
      "ru": {
       "title": "Четырёхугольники и многоугольники"
+     },
+     "en": {
+      "title": "Quadrilaterals and Polygons"
      }
     },
     {
@@ -9337,6 +9599,9 @@
      "cards": 8,
      "ru": {
       "title": "Окружность и круг"
+     },
+     "en": {
+      "title": "Circle and Disc"
      }
     },
     {
@@ -9346,6 +9611,9 @@
      "cards": 8,
      "ru": {
       "title": "Призма и пирамида"
+     },
+     "en": {
+      "title": "Prism and Pyramid"
      }
     },
     {
@@ -9355,6 +9623,9 @@
      "cards": 8,
      "ru": {
       "title": "Цилиндр, конус, шар"
+     },
+     "en": {
+      "title": "Cylinder, Cone, Sphere"
      }
     },
     {
@@ -9364,6 +9635,9 @@
      "cards": 8,
      "ru": {
       "title": "Координаты и векторы"
+     },
+     "en": {
+      "title": "Coordinates and Vectors"
      }
     },
     {
@@ -9373,6 +9647,9 @@
      "cards": 8,
      "ru": {
       "title": "Множества и логика"
+     },
+     "en": {
+      "title": "Sets and Logic"
      }
     },
     {
@@ -9382,6 +9659,9 @@
      "cards": 8,
      "ru": {
       "title": "Комбинаторика и бином Ньютона"
+     },
+     "en": {
+      "title": "Combinatorics and Newton’s Binomial"
      }
     },
     {
@@ -9391,6 +9671,9 @@
      "cards": 8,
      "ru": {
       "title": "Вероятность и статистика"
+     },
+     "en": {
+      "title": "Probability and Statistics"
      }
     },
     {
@@ -9400,6 +9683,9 @@
      "cards": 8,
      "ru": {
       "title": "Матрица и определитель"
+     },
+     "en": {
+      "title": "Matrix and Determinant"
      }
     },
     {
@@ -9409,6 +9695,9 @@
      "cards": 8,
      "ru": {
       "title": "Углублённые пределы: число e и правило Лопиталя"
+     },
+     "en": {
+      "title": "Advanced Limits: the Number e and L’Hôpital"
      }
     },
     {
@@ -9418,6 +9707,9 @@
      "cards": 8,
      "ru": {
       "title": "Числовые и степенные ряды"
+     },
+     "en": {
+      "title": "Number Series and Power Series"
      }
     },
     {
@@ -9427,6 +9719,9 @@
      "cards": 8,
      "ru": {
       "title": "Функция нескольких переменных"
+     },
+     "en": {
+      "title": "Functions of Several Variables"
      }
     },
     {
@@ -9436,6 +9731,9 @@
      "cards": 8,
      "ru": {
       "title": "Дифференциальные уравнения"
+     },
+     "en": {
+      "title": "Differential Equations"
      }
     },
     {
@@ -9445,6 +9743,9 @@
      "cards": 8,
      "ru": {
       "title": "Методы интегрирования"
+     },
+     "en": {
+      "title": "Methods of Integration"
      }
     },
     {
@@ -9454,6 +9755,9 @@
      "cards": 8,
      "ru": {
       "title": "Аналитическая геометрия: векторное произведение, плоскость, кривые"
+     },
+     "en": {
+      "title": "Analytic Geometry: Vector Product, Plane, Curves"
      }
     },
     {
@@ -9463,6 +9767,9 @@
      "cards": 8,
      "ru": {
       "title": "Муавр, Ферма, случайные величины"
+     },
+     "en": {
+      "title": "De Moivre, Fermat, Random Variables"
      }
     }
    ]

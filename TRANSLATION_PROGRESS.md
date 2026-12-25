@@ -122,3 +122,4 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **pro-tarix, 3-mavzu 10-savol:** «Nasrulloh» — konspektda «Nasrullo».
 - **pro-biologiya, 1-mavzu 3-savol:** variantlarda «bog’» — boshqa joylarda «bog‘» (belgi har xil).
 - **pro-biologiya, 2-mavzu:** «Dissimilatsiya», to‘plamda esa «Dissimilyatsiya» — yozilishi har xil.
+- **pro-kimyo, 2-mavzu (karta “σ va π: uch bog’”):** “bog‘” o‘rniga boshqa apostrof (’) ishlatilgan.
