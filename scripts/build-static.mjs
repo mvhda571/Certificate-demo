@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import katex from 'katex';
-import { LEGAL_UPDATED, REFUND_DAYS, REFUND_REPLY_DAYS, SELLER } from '../src/config/legal.js';
+import { LEGAL_UPDATED, REFUND_HOURS, REFUND_REPLY_DAYS, SELLER } from '../src/config/legal.js';
 import { konspektCourses, isPro } from '../src/data/konspekt/index.js';
 import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
 import { demoQuestions, DEMO_SUBJECTS } from '../server/content/demo.mjs';
@@ -101,12 +101,12 @@ export function legalPages() {
       ['Savoldagi xato', p('Savol yoki izohda xato topsangiz, savol ostidagi tugma orqali xabar bering, tekshirib tuzatamiz. Material sizning huquqingizni buzyapti deb hisoblasangiz, bizga yozing.')],
       ['Aloqa', contact],
     ]),
-    '/oferta': legal('/oferta', 'Ommaviy oferta', `Certificate Academy tariflari, to‘lov tartibi va ${REFUND_DAYS} kunlik pul qaytarish qoidasi.`, [
+    '/oferta': legal('/oferta', 'Ommaviy oferta', `Certificate Academy tariflari, to‘lov tartibi va ${REFUND_HOURS} soatlik pul qaytarish qoidasi.`, [
       ['Nima taklif qilinadi', p('Ushbu oferta Certificate Academy saytidagi pullik obunaga tegishli. To‘lovni yuborgan foydalanuvchi oferta shartlarini qabul qilgan hisoblanadi.')],
       ['Tariflar', ul([`Bepul sinov: ro‘yxatdan o‘tgandan keyin 10 kun, karta kerak emas.`, `Standart: ${som(standard)}, ${premiumDays()} kun.`, `Pro: ${som(pro)}, ${premiumDays()} kun. Standartdagi hamma narsa va Pro darsliklar.`]) + p('Obuna avtomatik uzaymaydi va pul o‘z-o‘zidan yechilmaydi. Narx o‘zgarsa, to‘langan muddatga ta’sir qilmaydi.')],
       ['To‘lov va xizmatning yoqilishi', p('Foydalanuvchi Obuna sahifasida ko‘rsatilgan kartaga pul o‘tkazadi va chekni yuklaydi. Administrator chekni 24 soat ichida tekshiradi, tasdiqlangach obuna yoqiladi. Muddat tasdiqlangan vaqtdan boshlanadi; faol obuna uzaytirilsa, kunlar qo‘shiladi.')],
       ['Pulni qaytarish', ul([
-        `To‘lovdan keyin ${REFUND_DAYS} kun ichida so‘ralsa, pul to‘liq qaytariladi. Sababini tushuntirish shart emas.`,
+        `To‘lovdan keyin ${REFUND_HOURS} soat (${REFUND_HOURS / 24} kun) ichida so‘ralsa, pul to‘liq qaytariladi. Sababini tushuntirish shart emas.`,
         `Chek tasdiqlanmasa, summa xato yoki ikki marta yuborilgan bo‘lsa, ortiqcha pul muddatdan qat’i nazar qaytariladi.`,
         `So‘rovga ${REFUND_REPLY_DAYS} ish kuni ichida javob beramiz va pulni to‘lov qilingan kartaga qaytaramiz. Qaytarilgach obuna yopiladi.`,
       ]) + p(`Qaytarish uchun ${ADMIN} ga ro‘yxatdan o‘tgan emailingiz va chekni yuboring.`)],
