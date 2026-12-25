@@ -5,9 +5,11 @@ import { createPortal } from 'react-dom'
 import { HiArrowRight as FiArrowRight, HiCheck as FiCheck, HiClock as FiClock, HiRefresh as FiRefresh, HiX as FiX } from 'react-icons/hi'
 import { fetchJson } from '../utils/fetchJson'
 import { apiErrorText } from '../utils/apiErrors'
+import { EssayCheck } from './EssayCheck'
 import { MathText } from './MathText'
 import { ReportQuestionButton } from './ReportQuestionButton'
 import { ShareResultButtons } from './ShareResultButtons'
+import { countWords } from '../utils/essay'
 import { clearDraft, readDraft, saveDraft } from '../utils/examDraft'
 import { useUserStore } from '../store/useUserStore'
 import { useTranslation } from 'react-i18next'
@@ -61,10 +63,10 @@ function OpenQuestion({ question, value, onChange, detail }) {
 function EssayQuestion({ value = '', onChange, detail }) {
   const { t } = useTranslation()
   const text = detail ? detail.selected || '' : value
-  const words = text.trim() ? text.trim().split(/\s+/).length : 0
+  const words = countWords(text)
   return <div className="mt-3">
     <textarea aria-label={t('ui.exam.essayLabel')} rows={12} maxLength={5000} disabled={Boolean(detail)} value={text} onChange={event => onChange(event.target.value)} placeholder={t('ui.exam.essayPh')} className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm leading-6 dark:border-slate-600 dark:bg-slate-900"/>
-    <p className="mt-1 text-xs text-slate-500">{t('ui.exam.essayNote', { count: words })}</p>
+    <p className="mt-1 text-xs text-slate-500">{t(detail ? 'essay.words' : 'ui.exam.essayNote', { count: words })}</p>
   </div>
 }
 
@@ -216,6 +218,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
           {(question.type === 'open' || question.type === 'written') && <OpenQuestion {...props}/>}
           {question.type === 'essay' && <EssayQuestion {...props}/>}
           {detail?.type === 'essay' && <p className="mt-3 rounded-xl bg-slate-50 px-4 py-3 text-sm leading-6 dark:bg-slate-800/60">{detail.explanation}</p>}
+          {detail?.type === 'essay' && <EssayCheck sessionId={result.sessionId}/>}
           {detail && detail.type !== 'essay' && <div className={`mt-3 flex gap-2 rounded-xl px-4 py-3 text-sm leading-6 ${detail.correct ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'bg-red-50 text-red-800 dark:bg-red-500/10 dark:text-red-200'}`}>
             {detail.correct ? <FiCheck className="mt-1 shrink-0"/> : <FiX className="mt-1 shrink-0"/>}
             <span><b>{detail.correct ? t('ui.exam.right') : `${t('ui.exam.wrong')} `}</b>{!detail.correct && <MathText text={answerText(detail)}/>}{detail.explanation && <> <b>{t('ui.exam.why')}</b> <MathText text={detail.explanation}/></>}</span>

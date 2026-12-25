@@ -2,6 +2,7 @@ import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { handleTutorRequest } from './server/tutor/handler.mjs'
+import { handleEssayRequest } from './server/tutor/essay.mjs'
 import { handleTranscribeRequest } from './server/tutor/transcribe.mjs'
 import { handleAuthRequest } from './server/platform/auth.mjs'
 import { handleContentRequest } from './server/platform/content.mjs'
@@ -56,6 +57,7 @@ const apiRoutes = {
   '/api/tests/demo': { handle: handleContentRequest, methods: ['GET', 'POST'] },
   '/api/tests/start': { handle: handleContentRequest, methods: ['POST'] },
   '/api/tests/part': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/tests/essay': { handle: handleEssayRequest, methods: ['POST'] },
   '/api/tests/submit': { handle: handleContentRequest, methods: ['POST'] },
   '/api/admin/questions': { handle: handleContentRequest, methods: ['GET', 'PATCH'] },
   '/api/reports': { handle: handleContentRequest, methods: ['POST'] },

@@ -110,6 +110,24 @@ function tokenize(value) {
     .match(/[\p{L}\p{N}']+/gu) || [];
 }
 
+// O'zbekcha konspektlardagi so'zlar soni: AI "imlo xatosi" degan so'z darsliklarda to'g'ri shakl sifatida uchrasa, da'vo rad etiladi.
+let lexiconPromise;
+export function loadLexicon() {
+  lexiconPromise ||= (async () => {
+    knowledgePromise ||= loadKnowledge().catch((error) => { knowledgePromise = null; throw error; });
+    const counts = new Map();
+    const seen = new Set();
+    for (const { file, document } of await knowledgePromise) {
+      if (seen.has(file) || /\/(ru|en)\//.test(file)) continue;
+      seen.add(file);
+      // "❌ noto'g'ri → ✅ to'g'ri" qatorlarida ataylab noto'g'ri shakllar bor.
+      for (const line of document.split('\n')) if (!line.includes('❌')) for (const word of tokenize(line)) counts.set(word, (counts.get(word) || 0) + 1);
+    }
+    return counts;
+  })().catch((error) => { lexiconPromise = null; throw error; });
+  return lexiconPromise;
+}
+
 // Eng mos konspekt fayllarini (takrorlanmasdan) to'liq matni bilan qaytaradi.
 export async function findRelevantNotes(question, limit = 3) {
   // Yuklash yiqilsa, xato keshda qolmasin — keyingi savolda qayta urinadi.

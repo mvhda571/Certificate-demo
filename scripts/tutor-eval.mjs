@@ -1,4 +1,4 @@
-// AI Tutor nazorat to'plami: javobi tekshirilgan 54 ta savol. Prompt yoki model o'zgarganda ishga tushiring.
+// AI Tutor nazorat to'plami: javobi tekshirilgan 58 ta savol. Prompt yoki model o'zgarganda ishga tushiring.
 // Foydalanish: npm run tutor:eval [-- --only=exam|math|other] [--model=<groq model id>] [--delay=8000]
 // .env dagi GROQ_API_KEY kerak. Bepul tarif 8000 token/daqiqa, shuning uchun savollar orasida kutiladi.
 import { readFileSync } from 'node:fs';
@@ -21,6 +21,10 @@ export const CASES = [
   ]),
   ...GRADE_THRESHOLDS.map(([grade, from]) => exam(`Milliy sertifikatda ${grade} daraja olish uchun kamida necha ball kerak?`, [number(from)])),
   exam('Milliy sertifikat bali qaysi model bilan hisoblanadi?', [word('ras(c?h)')]),
+  exam('Ona tili va adabiyot milliy sertifikatida esse nechta mezon bilan va jami necha ball bilan baholanadi?', [number(12), number(24)]),
+  exam('Milliy sertifikat ona tili imtihonida 80 so‘zlik esse yozsam, necha ball olaman?', [number(2), number(100)]),
+  exam('Milliy sertifikat essesida 4 ta imlo xatosi bo‘lsa, imlo mezonidan necha ball beriladi?', [number(1)]),
+  exam('Milliy sertifikat essesiga reja va epigraf yozish kerakmi?', [word('yo[‘\'ʻ’]q|kerak emas|yozilmaydi|shart emas')]),
   exam('Keyingi milliy sertifikat imtihoni aynan qaysi kuni bo‘ladi?', [word('bilmayman|uzbmb')]),
 
   math('x² − 5x + 6 = 0 tenglamani yeching.', [number(2), number(3)]),

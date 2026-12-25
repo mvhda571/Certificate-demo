@@ -43,6 +43,21 @@ createServer(async (request, response) => {
   }
 
   const payload = JSON.parse(raw.toString('utf8'));
+  // Esse tekshiruvi (oqimsiz JSON): 1-so'rov xatolarni topadi, 2-si tasdiqlaydi.
+  if (payload.response_format) {
+    await sleep(Number(process.env.MOCK_DELAY_MS || 600));
+    const text = payload.messages.at(-1).content;
+    const essay = text.match(/<essay>\n([\s\S]*)\n<\/essay>/)?.[1] || '';
+    const word = essay.match(/[\p{L}'‘]+/u)?.[0] || '';
+    const level = (points) => ({ points, comment: 'Mock izoh: ikkala qarash ham yoritilgan.' });
+    const reply = text.includes('CLAIMS:')
+      ? { onTopic: true, verdicts: [{ n: 1, real: true }, { n: 2, real: true }] }
+      : { onTopic: true, levels: { c1: level('2'), c2: level('1.5'), c3: level('1'), c4: level('2'), c11: level('1.5') },
+        errors: [{ kind: 'punctuation', quote: word, fix: `${word},`, why: 'Mock: kirish so‘zdan keyin vergul qo‘yiladi' }, { kind: 'word', quote: essay.split(/\s+/).slice(3, 5).join(' '), fix: 'aniqroq so‘z', why: 'Mock izoh' }, { kind: 'spelling', quote: 'essedayoqso‘z', fix: 'x', why: 'tashlanishi kerak' }],
+        tips: ['Mock: xulosani 2–3 gapga yetkazing.', 'Mock: ikkinchi qarashga hayotiy misol qo‘shing.'] };
+    json(response, 200, { choices: [{ message: { content: JSON.stringify(reply) } }] });
+    return;
+  }
   const usesBrowser = payload.tools?.some((tool) => tool.type === 'browser_search');
   const imageCount = payload.messages
     .flatMap((message) => (Array.isArray(message.content) ? message.content : []))

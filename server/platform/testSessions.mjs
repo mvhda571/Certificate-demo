@@ -45,6 +45,8 @@ function ensureTable(sql) {
     `;
     // Ikki qismli imtihon: 1-qism yakunlangach javoblari shu yerda qulflanadi.
     await sql`ALTER TABLE app_test_sessions ADD COLUMN IF NOT EXISTS part_answers jsonb`;
+    // Essening AI tekshiruvi (server/tutor/essay.mjs): qayta bosilganda AI yana chaqirilmaydi.
+    await sql`ALTER TABLE app_test_sessions ADD COLUMN IF NOT EXISTS essay_check jsonb`;
     await sql`CREATE INDEX IF NOT EXISTS app_test_sessions_user_idx ON app_test_sessions (user_id, started_at DESC)`;
   })().catch((error) => { tableReady = null; throw error; });
   return tableReady;
@@ -221,6 +223,18 @@ export async function startSession(sql, user, body) {
     questions: picked.questions.map(publicQuestion),
   };
 }
+
+// Yakunlangan testdagi esse: vazifa matni, o'quvchi yozgani va oldingi AI tekshiruvi.
+export async function readEssay(sql, userId, sessionId) {
+  await ensureTable(sql);
+  const [session] = await sql`SELECT result, essay_check FROM app_test_sessions WHERE id = ${sessionId} AND user_id = ${userId}`;
+  if (!session) throw new TestError(404, 'not_found');
+  if (!session.result) throw new TestError(409, 'test_not_finished');
+  const detail = session.result.details?.find((item) => item.type === 'essay');
+  if (!detail) throw new TestError(404, 'not_found');
+  return { task: detail.text, essay: String(detail.selected || ''), saved: session.essay_check || null };
+}
+export const saveEssayCheck = (sql, sessionId, check) => sql`UPDATE app_test_sessions SET essay_check = ${JSON.stringify(check)}::jsonb WHERE id = ${sessionId}`;
 
 // Avvalgi eng yaxshi natijadan oshgan to'g'ri javoblar uchungina XP: bir testni qayta-qayta ishlab XP yig'ib bo'lmaydi.
 async function previousBest(sql, userId, testId, kind, topicId, sessionId) {

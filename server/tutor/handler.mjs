@@ -1,6 +1,7 @@
 import { findRelevantNotes } from './knowledge.mjs';
 import { MOCK_FORMATS } from '../content/examFormats.mjs';
 import {
+  ESSAY_FACTS,
   IELTS_SPEAKING_PROMPT,
   INSTRUCTION_HIERARCHY,
   IMAGE_ONLY_QUESTION,
@@ -9,6 +10,7 @@ import {
   WEB_SEARCH_UNAVAILABLE,
   verifiedExamFacts,
   WEB_SEARCH_WITH_IMAGES,
+  isEssayTopic,
 } from './prompt.mjs';
 import { createRateLimiter, groqBaseUrl, isSameOrigin, jsonResponse, retryAfterSeconds } from './http.mjs';
 import { identifyStudent } from './identity.mjs';
@@ -452,8 +454,11 @@ export async function handleTutorRequest(request, internal = {}) {
 
   const speaking = body.mode === 'ielts-speaking';
   const uiLanguage = UI_LANGUAGES[body.language] || UI_LANGUAGES.uz;
+  const subject = normalizeSubject(body.subject);
+  // Esse mavzusida rasmiy mezonlar beriladi; uzun esse matniga tasodifiy konspekt biriktirilmaydi.
+  const essay = !speaking && isEssayTopic(messages.filter((message) => message.role === 'user').map((message) => message.content), subject);
   let notes = { used: [], text: '' };
-  if (!speaking && messages.at(-1).content.trim()) {
+  if (!speaking && !(essay && messages.at(-1).content.length > 500) && messages.at(-1).content.trim()) {
     try {
       notes = buildNotesContext(await findRelevantNotes(messages.at(-1).content));
     } catch (error) {
@@ -462,7 +467,6 @@ export async function handleTutorRequest(request, internal = {}) {
     }
   }
 
-  const subject = normalizeSubject(body.subject);
   const history = messages.slice(0, -1);
   const question = messages.at(-1);
   const questionMessage = (attempt) => (attempt.vision
@@ -480,6 +484,7 @@ export async function handleTutorRequest(request, internal = {}) {
       TUTOR_SYSTEM_PROMPT,
       INSTRUCTION_HIERARCHY,
       verifiedExamFacts(MOCK_FORMATS),
+      ...(essay ? [ESSAY_FACTS] : []),
       `Selected subject: ${subject}.`,
       ...(attempt.search === 'browser' || attempt.search === 'compound' ? [WEB_SEARCH_ON] : []),
       ...(attempt.search === 'unavailable' ? [attempt.vision ? WEB_SEARCH_WITH_IMAGES : WEB_SEARCH_UNAVAILABLE] : []),
@@ -504,7 +509,7 @@ export async function handleTutorRequest(request, internal = {}) {
       messages: buildMessages(attempt),
       stream: true,
       // Konspekt bo'lsa — past temperature: misollar konspektdan aynan ko'chirilsin.
-      temperature: notes.text ? temperatureWithNotes() : temperatureDefault(),
+      temperature: notes.text || essay ? temperatureWithNotes() : temperatureDefault(),
       ...(attempt.search === 'browser' ? { tools: [{ type: 'browser_search' }] } : {}),
       // Qwen fikrlash matnini javobga aralashtirmasin.
       ...(/qwen/i.test(attempt.model) ? { reasoning_format: 'hidden' } : {}),

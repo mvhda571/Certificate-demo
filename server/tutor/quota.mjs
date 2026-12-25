@@ -147,3 +147,19 @@ export async function reserveTranscription(student) {
   if (count === null) return { allowed: false, limit, remaining: 0, resetAt: nextReset(now), release: async () => {} };
   return { allowed: true, limit, remaining: limit - count, release: reservation(student, 'transcribe', day) };
 }
+
+export function essayDailyLimit() {
+  const value = Number.parseInt(process.env.ESSAY_DAILY_LIMIT, 10);
+  return Number.isFinite(value) && value > 0 ? value : 2;
+}
+
+// Esse tekshiruvi ko'p token oladi, shuning uchun AI Tutor savollaridan alohida, kichik limit.
+export async function reserveEssay(student) {
+  const now = Date.now();
+  const limit = essayDailyLimit();
+  if (isUnlimited(student)) return { allowed: true, limit, release: async () => {} };
+  const day = tashkentDay(now);
+  const count = await take(student, 'essay', limit, day);
+  if (count === null) return { allowed: false, limit, release: async () => {} };
+  return { allowed: true, limit, release: reservation(student, 'essay', day) };
+}

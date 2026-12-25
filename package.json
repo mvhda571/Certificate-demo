@@ -14,6 +14,7 @@
     "scrape:math": "node scripts/scrape-test-uz-math.mjs --pages=3",
     "mock:groq": "node scripts/mock-groq.mjs",
     "tutor:ask": "node scripts/tutor-ask.mjs",
+    "essay:eval": "node scripts/essay-eval.mjs",
     "tutor:eval": "node scripts/tutor-eval.mjs",
     "telegram:setup": "node scripts/telegram-setup.mjs",
     "telegram:local": "node scripts/telegram-local.mjs",
