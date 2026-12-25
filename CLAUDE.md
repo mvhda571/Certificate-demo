@@ -1,6 +1,8 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-25)
+## Joriy holat (2026-12-26)
+
+**2026-12-26 (yon menyu va qor; main'da, saytga hali chiqmagan):** qor qatlami (z-15) endi yopishqoq kartalar (z-20) ostida; yon menyuda streak hafta kunlari past ekranda (≤900 px) ham ko'rinadi, faqat ixchamroq; `ProCard` Pro faol o'quvchiga ham chiqadi («Pro · Faol», muddati). Tekshirilgan: Chrome 1536x730. KEYINGI QADAM: egasi qolgan ishlarni 26-dekabrda aytadi, keyin bitta deploy.
 
 **2026-12-25 (SAYTGA CHIQDI, 3-deploy):** `ba2cab9` nashr qilindi (deploy `6b2eb8b39a85fa9a1640e6cd`): Nishon, kuboklar, streak qoidasi, zaif mavzu taklifi, ikki qismli kimyo/biologiya, esse AI tekshiruvi. Quyidagi «saytga hali chiqmagan» yozuvlari eskirgan. Tekshirildi: jonli saytda landing, demo test, `/api/awards` va `/api/tests/essay` javob beradi. SINALMAGAN: jonli saytda akkaunt bilan streak, reyting va essening haqiqiy Groq javobi. Ustoz baholagan esselar hozircha yo'q: tugma «sinov rejimida» qoladi. Auto publishing qulflangan.
 

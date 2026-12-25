@@ -248,8 +248,8 @@ export function startSnow({ zIndex = 60 } = {}) {
     const layer = document.createElement('div')
     layer.setAttribute('aria-hidden', 'true')
     layer.className = 'no-print'
-    // page: pastki menyu (z-30) ostida; fixed: yon menyu va pastki menyuning o'z qori.
-    layer.style.cssText = `position:${kind === 'page' ? 'absolute' : 'fixed'};left:0;top:0;width:0;height:0;pointer-events:none;z-index:${kind === 'page' ? 20 : zIndex - 1}`
+    // page: yopishib turadigan kartalar (z-20) va pastki menyu (z-30) ostida; fixed: yon menyu va pastki menyuning o'z qori.
+    layer.style.cssText = `position:${kind === 'page' ? 'absolute' : 'fixed'};left:0;top:0;width:0;height:0;pointer-events:none;z-index:${kind === 'page' ? 15 : zIndex - 1}`
     layers[kind] = layer
   }
   document.body.appendChild(layers.fixed)
