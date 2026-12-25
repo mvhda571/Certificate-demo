@@ -9243,7 +9243,8 @@
   },
   "pro-ona-tili": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -9253,6 +9254,9 @@
      "cards": 8,
      "ru": {
       "title": "Анализ фонетики, состава слова и частей речи"
+     },
+     "en": {
+      "title": "Analysing Phonetics, Word Structure and Parts of Speech"
      }
     },
     {
@@ -9262,6 +9266,9 @@
      "cards": 8,
      "ru": {
       "title": "Синтаксис: члены предложения, сложное предложение и знаки препинания"
+     },
+     "en": {
+      "title": "Syntax: Parts of the Sentence, Compound Sentences and Punctuation Marks"
      }
     },
     {
@@ -9271,6 +9278,9 @@
      "cards": 8,
      "ru": {
       "title": "Классическая литература: аруз, поэтические приёмы и написание эссе"
+     },
+     "en": {
+      "title": "Classical Literature: Aruz, Poetic Devices and Essay Writing"
      }
     },
     {
@@ -9280,6 +9290,9 @@
      "cards": 8,
      "ru": {
       "title": "Лексикология, фразеология и правила правописания"
+     },
+     "en": {
+      "title": "Lexicology, Phraseology and Spelling Rules"
      }
     },
     {
@@ -9289,13 +9302,17 @@
      "cards": 8,
      "ru": {
       "title": "Литературные роды и жанры, узбекская литература XX века"
+     },
+     "en": {
+      "title": "Literary Kinds and Genres, Twentieth-Century Uzbek Literature"
      }
     }
    ]
   },
   "pro-ona-tili-toplam": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -9305,6 +9322,9 @@
      "cards": 13,
      "ru": {
       "title": "Фонетика"
+     },
+     "en": {
+      "title": "Phonetics"
      }
     },
     {
@@ -9314,6 +9334,9 @@
      "cards": 14,
      "ru": {
       "title": "Правописание"
+     },
+     "en": {
+      "title": "Spelling"
      }
     },
     {
@@ -9323,6 +9346,9 @@
      "cards": 15,
      "ru": {
       "title": "Лексикология"
+     },
+     "en": {
+      "title": "Lexicology"
      }
     },
     {
@@ -9332,6 +9358,9 @@
      "cards": 12,
      "ru": {
       "title": "Фразеология"
+     },
+     "en": {
+      "title": "Phraseology"
      }
     },
     {
@@ -9341,6 +9370,9 @@
      "cards": 13,
      "ru": {
       "title": "Состав слова и словообразование"
+     },
+     "en": {
+      "title": "Word Structure and Word Formation"
      }
     },
     {
@@ -9350,6 +9382,9 @@
      "cards": 17,
      "ru": {
       "title": "Существительное, прилагательное, числительное"
+     },
+     "en": {
+      "title": "Noun, Adjective, Numeral"
      }
     },
     {
@@ -9359,6 +9394,9 @@
      "cards": 14,
      "ru": {
       "title": "Местоимение и наречие"
+     },
+     "en": {
+      "title": "Pronoun and Adverb"
      }
     },
     {
@@ -9368,6 +9406,9 @@
      "cards": 17,
      "ru": {
       "title": "Глагол"
+     },
+     "en": {
+      "title": "Verb"
      }
     },
     {
@@ -9377,6 +9418,9 @@
      "cards": 12,
      "ru": {
       "title": "Служебные и отдельные слова"
+     },
+     "en": {
+      "title": "Auxiliary and Special Words"
      }
     },
     {
@@ -9386,6 +9430,9 @@
      "cards": 14,
      "ru": {
       "title": "Словосочетание и члены предложения"
+     },
+     "en": {
+      "title": "Word Combinations and Parts of the Sentence"
      }
     },
     {
@@ -9395,6 +9442,9 @@
      "cards": 13,
      "ru": {
       "title": "Виды предложений"
+     },
+     "en": {
+      "title": "Types of Sentences"
      }
     },
     {
@@ -9404,6 +9454,9 @@
      "cards": 10,
      "ru": {
       "title": "Знаки препинания"
+     },
+     "en": {
+      "title": "Punctuation Marks"
      }
     },
     {
@@ -9413,6 +9466,9 @@
      "cards": 11,
      "ru": {
       "title": "Стили речи"
+     },
+     "en": {
+      "title": "Speech Styles"
      }
     },
     {
@@ -9422,6 +9478,9 @@
      "cards": 14,
      "ru": {
       "title": "Теория литературы"
+     },
+     "en": {
+      "title": "Theory of Literature"
      }
     },
     {
@@ -9431,6 +9490,9 @@
      "cards": 13,
      "ru": {
       "title": "Поэтические приёмы"
+     },
+     "en": {
+      "title": "Poetic Devices"
      }
     },
     {
@@ -9440,6 +9502,9 @@
      "cards": 17,
      "ru": {
       "title": "Аруз и классические жанры"
+     },
+     "en": {
+      "title": "Aruz and Classical Genres"
      }
     },
     {
@@ -9449,6 +9514,9 @@
      "cards": 19,
      "ru": {
       "title": "Классическая литература"
+     },
+     "en": {
+      "title": "Classical Literature"
      }
     },
     {
@@ -9458,6 +9526,9 @@
      "cards": 15,
      "ru": {
       "title": "Устное народное творчество"
+     },
+     "en": {
+      "title": "Folklore"
      }
     },
     {
@@ -9467,6 +9538,9 @@
      "cards": 18,
      "ru": {
       "title": "XX век и современная литература"
+     },
+     "en": {
+      "title": "Twentieth-Century and Modern Literature"
      }
     },
     {
@@ -9476,6 +9550,9 @@
      "cards": 15,
      "ru": {
       "title": "Основы языкознания"
+     },
+     "en": {
+      "title": "Foundations of Linguistics"
      }
     }
    ]

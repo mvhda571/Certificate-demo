@@ -1,0 +1,62 @@
+{"topics": {
+ "1": [
+  {"q":"In which word is there a loss of a sound?","o":["gullar","o‘rni","kitobi","taragi"],"a":1,"e":"o‘rin + i → o‘rni."},
+  {"q":"Which voice is the verb in the sentence “Xat yozildi” in?","o":["Passive","Active","Reflexive","Causative"],"a":0,"e":"The doer is unknown."},
+  {"q":"Which row contains only auxiliary words?","o":["besh, ham, sari","men, bilan, ammo","uchun, va, faqat","tez, lekin, kabi"],"a":2,"e":"Postposition, conjunction, particle."},
+  {"q":"Which is the word-forming affix in the word “Ishchilarga”?","o":["-lar","-larga","-ga","-chi"],"a":3,"e":"ish → ishchi is a new word."},
+  {"q":"What form is “o‘qish” in the combination “o‘qish foydali”?","o":["Imperative mood","Participle","Adverbial participle","Verbal noun"],"a":3,"e":"It gives the name of an action."},
+  {"q":"Which pair are homonyms?","o":["ot (animal) — ot (name)","ko‘z (person) — ko‘z (ring)","bosh (person) — bosh (street)","til (organ) — til (speech)"],"a":0,"e":"In the others the meanings are connected."},
+  {"q":"How many morphemes (meaningful parts) are there in the word “Qalamdon”?","o":["4","3","2","1"],"a":2,"e":"qalam + -don."},
+  {"q":"What sound change is there in the word “Singlim”?","o":["Sound alternation","Loss of a sound","No change","Addition of a sound"],"a":1,"e":"singil + im → singlim."},
+  {"q":"What is the tense in the sentence “U kitobni o‘qiyotgan edi.”?","o":["Cannot be determined","Present","Future","Past"],"a":3,"e":"“edi” expresses the past tense."},
+  {"q":"Which word is a pronoun?","o":["ko‘p","tez","hamma","besh"],"a":2,"e":"A determinative pronoun."}
+ ],
+ "2": [
+  {"q":"Which combination is linked by government?","o":["mening uyim","kitobni o‘qimoq","juda chiroyli","katta uy"],"a":1,"e":"The verb requires the accusative case."},
+  {"q":"Which sentence is a compound sentence?","o":["Yomg‘ir tindi va quyosh chiqdi.","Bolalar o‘ynadi va kuldi.","Karim, Salim va Nodir keldi.","Biz tog‘ga chiqdik."],"a":0,"e":"Two subjects, two predicates."},
+  {"q":"Why is there a dash in the sentence “Olma, anor, uzum — bari pishdi.”?","o":["The generalising word comes after","There is direct speech","There is a nominal predicate","There is a vocative"],"a":0,"e":"“Bari” is a generalising word."},
+  {"q":"What kind of unit is “do‘stim” in the sentence “Do‘stim, menga yordam ber.”?","o":["Subject","Object","Vocative","Attribute"],"a":2,"e":"It is not a part of the sentence."},
+  {"q":"What type is the subordinate clause in the sentence “Agar vaqtim bo‘lsa, boraman.”?","o":["Time","Condition","Cause","Purpose"],"a":1,"e":"-sa and “agar” express a condition."},
+  {"q":"Which is the predicate in the sentence “Toshkent — O‘zbekiston poytaxti.”?","o":["O‘zbekiston","Toshkent","there is no predicate","poytaxti (nominal predicate)"],"a":3,"e":"It is expressed by a noun, and the copula is omitted."},
+  {"q":"In which sentence is there a vocative?","o":["Bolalar jim o‘tirdi.","Bu — bolalar.","Bolalarni chaqirdim.","Bolalar, jim o‘tiring!"],"a":3,"e":"Someone is being addressed."},
+  {"q":"What kind of unit is “afsuski” in the sentence “Afsuski, u kelmadi.”?","o":["Subject","Parenthetical word","Vocative","Adverbial modifier"],"a":1,"e":"It expresses the speaker’s attitude."},
+  {"q":"Which part of the sentence answers the question “Kim? Nima?”?","o":["Attribute","Adverbial modifier","Subject","Predicate"],"a":2,"e":"In the nominative case."},
+  {"q":"What type of compound sentence is “Kech kirdi, ammo issiq pasaymadi.”?","o":["Coordinate","Complex (subordinate)","Simple sentence","Asyndetic"],"a":0,"e":"“ammo” is an adversative conjunction."}
+ ],
+ "3": [
+  {"q":"Which is one of the dastans of the “Khamsa”?","o":["“Baburnama”","“Lison ut-tayr”","“Mahbub ul-qulub”","“Sab’ai sayyor”"],"a":3,"e":"“Lison ut-tayr” is a separate dastan."},
+  {"q":"Which bahr is based on the foot foilotun?","o":["Mutaqorib","Hazaj","Ramal","Rajaz"],"a":2,"e":"Its pattern: — V — —."},
+  {"q":"What is the main device in the line “Yig‘ladim shodlikda, kuldim qayg‘uda” (“I wept in joy, I laughed in sorrow”)?","o":["Tashbeh","Tazod","Talmeh","Tajnis"],"a":1,"e":"Opposite concepts stand side by side."},
+  {"q":"Which device is bringing a proverb or wise saying into a poem?","o":["Irsoli masal","Istiora","Mubolag‘a","Tanosub"],"a":0,"e":"It means “quoting a proverb”."},
+  {"q":"How many lines does a rubai consist of?","o":["2","5","4","6"],"a":2,"e":"Its rhyme is usually a-a-b-a."},
+  {"q":"What should be avoided in the conclusion of an essay?","o":["Introducing new evidence","Returning to the thesis","Summing up the idea","Writing briefly"],"a":0,"e":"The conclusion rounds off what has been said."},
+  {"q":"Which is a means of comparison in tashbeh?","o":["-mi","-ning","-lar","-dek"],"a":3,"e":"Also -day, kabi, go‘yo."},
+  {"q":"How many lines does each stanza of a muxammas have?","o":["4","5","6","2"],"a":1,"e":"“Khamsa” means five."},
+  {"q":"Which genre is the “Baburnama” close to?","o":["Memoir","Ghazal","Dastan","Tragedy"],"a":0,"e":"The author wrote about his own life."},
+  {"q":"Which work is by Gulkhani?","o":["“Khamsa”","“Qutadg‘u bilig”","“Hibat ul-haqoyiq”","“Zarbulmasal”"],"a":3,"e":"An allegorical work rich in proverbs."}
+ ],
+ "4": [
+  {"q":"Which row contains antonyms?","o":["yod — yot","yoz — yoz","achchiq — shirin","chehra — yuz"],"a":2,"e":"Words with opposite meanings."},
+  {"q":"Which figurative transfer does “Qozon qaynayapti” (“The cauldron is boiling”) illustrate?","o":["Synecdoche","Metonymy","Metaphor","Functional transfer"],"a":1,"e":"It stands for the food in the vessel."},
+  {"q":"Which word is written with a hyphen?","o":["kungaboqar","har kim","baland-past","sotib oldi"],"a":2,"e":"A paired word."},
+  {"q":"Which word is a historical word?","o":["lashkar","yasovul","kompyuter","mirrix"],"a":1,"e":"The post itself has disappeared."},
+  {"q":"What does the idiom “Og‘zi qulog‘ida” mean?","o":["Talks a lot","Hears well","Very sad","Very happy"],"a":3,"e":"The state of smiling broadly."},
+  {"q":"Which pair are paronyms?","o":["adib — adip","katta — ulkan","ot — ot","oq — qora"],"a":0,"e":"They are close in pronunciation."},
+  {"q":"Which spelling is correct?","o":["V-sinf","5 sinf","V sinf","5-chi sinf"],"a":2,"e":"No hyphen is placed after a Roman numeral."},
+  {"q":"In what sense is “oyoq” used in the combination “Stolning oyog‘i” (“the leg of the table”)?","o":["Figurative","Dialectal","Historical","Literal"],"a":0,"e":"Similarity is metaphor."},
+  {"q":"In which word is the apostrophe placed correctly?","o":["s’anat","sana’t","sanat’","san’at"],"a":3,"e":"After a consonant it separates syllables."},
+  {"q":"How does a proverb differ from an idiom?","o":["It occurs only in poetry","It expresses a complete judgement","It is never figurative","It is equal to one word"],"a":1,"e":"A proverb is a complete sentence."}
+ ],
+ "5": [
+  {"q":"Who is the author of “Scorpion from the Altar”?","o":["Cho‘lpon","Abdulla Qodiriy","Abdulla Qahhor","Oybek"],"a":1,"e":"Its main characters are Anvar and Ra’no."},
+  {"q":"Which work belongs to the dramatic kind?","o":["“The Thief”","“Starry Nights”","“The Affairs of the World”","“The Iron Woman”"],"a":3,"e":"A comedy by Sharof Boshbekov."},
+  {"q":"Which plot element triggers the start of events?","o":["Inciting incident","Exposition","Climax","Resolution"],"a":0,"e":"The conflict begins here."},
+  {"q":"Who is the author of the novel “Night and Day”?","o":["Fitrat","G‘afur G‘ulom","Cho‘lpon","Hamza"],"a":2,"e":"Its main character is Zebi."},
+  {"q":"Who is the author of “The Mischievous Boy”?","o":["Oybek","G‘afur G‘ulom","Said Ahmad","Xudoyberdi To‘xtaboyev"],"a":1,"e":"A qissa."},
+  {"q":"What is a feature of the fable genre?","o":["Teaching a lesson through animals","A five-line stanza","Being written for the stage","A tajnis rhyme"],"a":0,"e":"It also occurs in Gulkhani’s “Zarbulmasal”."},
+  {"q":"About which historical figure did Oybek write a novel?","o":["Amir Temur","Babur","Ulugh Beg","Alisher Navoi"],"a":3,"e":"The novel “Navoi”."},
+  {"q":"Who is the author of the novel “Ulugh Beg’s Treasure”?","o":["Muhammad Ali","Oybek","Odil Yoqubov","Pirimqul Qodirov"],"a":2,"e":"A historical novel."},
+  {"q":"Which medium-length epic genre depicts a certain period in the life of one character?","o":["Fable","Short story","Qissa","Novel"],"a":2,"e":"Longer than a short story, shorter than a novel."},
+  {"q":"What is the main problem of the short story “The Sick Woman”?","o":["War","Poverty and ignorance","Travel","Jealousy in love"],"a":1,"e":"Sotiboldi and his ailing wife."}
+ ]
+}}
