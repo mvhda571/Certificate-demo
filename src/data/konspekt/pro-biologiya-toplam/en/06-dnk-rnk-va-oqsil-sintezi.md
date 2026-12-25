@@ -39,8 +39,8 @@ A–T two, G–C three hydrogen bonds.
 1. A DNA fragment has 4000 nucleotides, G = 20%. Number of hydrogen bonds?
 2. A DNA fragment has 1000 nucleotides, G = 15%. Number of A?
 3. A DNA fragment has 2400 nucleotides, G = 10%. Number of hydrogen bonds?
-Length of the gene coding for a protein of 4. 500 amino acids (without introns and a stop codon), nm?
-Length of the gene coding for a protein of 5. 200 amino acids (without introns and a stop codon), nm?
+4. Length of the gene coding for a protein of 500 amino acids (without introns and a stop codon), nm?
+5. Length of the gene coding for a protein of 200 amino acids (without introns and a stop codon), nm?
 6. The gene is 408 nm long (without introns and a stop codon). How many peptide bonds are there in the protein?
 
 ## Answers to the problems for independent work
