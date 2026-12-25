@@ -6,6 +6,7 @@ import { FaFire, FaMedal, FaTrophy } from 'react-icons/fa'
 import { FiCheck, FiEdit2, FiStar, FiX } from 'react-icons/fi'
 import { realtimeClient } from '../realtime/client'
 import { fetchSealedQuery } from '../realtime/sealedQuery'
+import { CupRow } from '../components/nishon/CupRow'
 import { useUserStore } from '../store/useUserStore'
 import { getStreakWeek } from '../utils/streak'
 import { formatNumber } from '../utils/format'
@@ -17,7 +18,7 @@ const podium = {
 }
 
 // Kam o'quvchi bo'lsa ro'yxat «bu yerda hech kim yo'q» degan taassurot beradi: shuncha faol (XP bor) o'quvchi yig'ilguncha yashiriladi.
-const MIN_ACTIVE_STUDENTS = 20
+const MIN_ACTIVE_STUDENTS = 5
 
 const initials = name => name.split(' ').map(part => part[0]).join('').slice(0, 2).toUpperCase()
 
@@ -136,7 +137,7 @@ export function LeaderboardPage() {
   }, [])
 
   return <div className="space-y-6">
-    <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,.16),transparent_35%)]"><div className="flex items-center gap-4"><span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-amber-100 text-amber-500 dark:bg-amber-500/15 sm:h-14 sm:w-14"><FaTrophy className="h-7 w-7"/></span><div><p className="eyebrow text-amber-600">Certificate Academy</p><h1 className="page-title">{t('ui.board.title')}</h1><p className="mt-2 text-sm text-slate-500">{t('ui.board.subtitle')}</p></div></div></section>
+    <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,.16),transparent_35%)]"><div className="flex items-center gap-4"><span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-amber-100 text-amber-500 dark:bg-amber-500/15 sm:h-14 sm:w-14"><FaTrophy className="h-7 w-7"/></span><div><p className="eyebrow text-amber-600">Certificate Academy</p><h1 className="page-title">{t('ui.board.title')}</h1><p className="mt-2 text-sm text-slate-500">{t('ui.board.subtitle')}</p></div></div><CupRow/></section>
     {!realtimeClient
       ? <p role="alert" className="card-panel p-6 text-sm text-amber-700">{t('ui.board.notConfigured')}</p>
       : loadError && !sealedQuery

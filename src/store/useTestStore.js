@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { registerCloudStore } from '../utils/cloudState'
 import { useUserStore } from './useUserStore'
+import { useAwardsStore } from './useAwardsStore'
 import { useMistakesStore, mistakeEntries, answerRows } from './useMistakesStore'
 import { isSkipped } from '../utils/skipped'
 import { mergeById } from '../utils/mergeState'
@@ -35,6 +36,7 @@ export const useTestStore = create(persist((set) => ({
     const xp = server?.xpAwarded || 0
     if (server) {
       useUserStore.getState().applyServerReward(server)
+      void useAwardsStore.getState().load(true)
       notifyTestReward(Math.max(0, Math.min(100, attempt.percent || 0)), xp)
     }
     return { attempts: [{ ...attempt, xpEarned: xp }, ...state.attempts], errorLog: [...(attempt.errors || []).filter(item => !isSkipped(item)), ...state.errorLog].slice(0, 50) }

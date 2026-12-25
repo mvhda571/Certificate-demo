@@ -1,5 +1,7 @@
 import { randomBytes } from 'node:crypto';
 import { InlineKeyboard } from 'grammy';
+import { STREAK_GOAL } from '../../src/utils/streak.js';
+import { recordStudySafely } from '../platform/awards.mjs';
 import { awardXp, DailyXpLimitError, XP_PER_CORRECT } from '../platform/leaderboard.mjs';
 import { tashkentDay } from '../tutor/quota.mjs';
 import { dailyQuestions, drillQuestions, questionById, pickQuestions, SUBJECTS, topicTitle, weakTopics } from './questions.mjs';
@@ -69,18 +71,20 @@ async function finishQuiz(ctx, data) {
       if (question) lines.push(`• ${escapeHtml(short(question.question))}\n  ✅ ${escapeHtml(short(question.options[question.correct], 60))}`);
     }
   }
+  // Botdagi har qanday testning to'g'ri javoblari kunlik streak'ga qo'shiladi.
+  const study = data.mode !== 'sample' && ctx.account ? await recordStudySafely(ctx.sql, ctx.account.id, data.correct) : null;
   if (data.mode === 'daily' && ctx.account) {
     // Kunlik test: har to'g'ri javob XP_PER_CORRECT (saytdagi bilan bir xil), kuniga bir marta (event_id).
     const xp = data.correct * XP_PER_CORRECT;
-    let result = xp > 0
+    const result = xp > 0
       ? await awardXp(ctx.sql, ctx.account.id, {
         eventId: `tg-daily:${tashkentDay()}`, type: 'test', xp, subjectId: 'telegram', lessonTitle: `Telegram kunlik test · ${percent}%`,
       }).catch((error) => { if (error instanceof DailyXpLimitError) return null; throw error; })
       : null;
     if (result?.awarded) lines.push('', ctx.tr('dailyXp', { xp: result.awarded }));
-    if (!result?.awarded) result = await awardXp(ctx.sql, ctx.account.id, { type: 'study', xp: 0 });
-    lines.push('', ctx.tr('dailyDone', { streak: result.streak }));
+    lines.push('', ctx.tr('dailyDone', { streak: study?.streak ?? effectiveStreak(ctx.account) }));
   }
+  if (study && study.todayCorrect < STREAK_GOAL) lines.push(ctx.tr('streakLeft', { left: STREAK_GOAL - study.todayCorrect }));
   if (data.mode === 'sample') {
     return ctx.reply(`${lines.join('\n')}\n\n${ctx.tr('sampleEnd')}`, { parse_mode: 'HTML', reply_markup: siteButton(ctx.lang, 'startOnSite') });
   }

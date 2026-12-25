@@ -12,7 +12,10 @@ export function useResultShare(ref, fileName = 'natija') {
 
   const capture = useCallback(async () => {
     if (!ref.current) return null
-    return toPng(ref.current, { pixelRatio: 2, cacheBust: true })
+    // Animatsiya o'rtasidagi (masalan, hali yiqilib tushmagan) holat rasmga tushmasin.
+    const node = ref.current
+    node.classList.add('ns-still')
+    try { return await toPng(node, { pixelRatio: 2, cacheBust: true }) } finally { node.classList.remove('ns-still') }
   }, [ref])
 
   const download = useCallback(async () => {

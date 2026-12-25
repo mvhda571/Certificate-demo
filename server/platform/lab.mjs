@@ -5,7 +5,8 @@ import { MAX_ACTIONS, replay } from '../../src/lab/engine.js';
 import { isSameOrigin } from '../tutor/http.mjs';
 import { accessState } from './access.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
-import { awardXp, DailyXpLimitError } from './leaderboard.mjs';
+import { recordStudySafely } from './awards.mjs';
+import { awardXp, DailyXpLimitError, XP_PER_CORRECT } from './leaderboard.mjs';
 import { findSessionUser } from './session.mjs';
 
 export const LAB_XP_PER_STAR = 40;
@@ -70,7 +71,7 @@ async function bestStars(sql, userId, experimentId) {
 }
 
 // XP har yulduz darajasi uchun bir marta beriladi (lab:<tajriba>:s1..s3), shuning uchun takror o'ynab XP yig'ib bo'lmaydi.
-export async function saveLabAttempt(sql, userId, parsed, { award = awardXp } = {}) {
+export async function saveLabAttempt(sql, userId, parsed, { award = awardXp, study = recordStudySafely } = {}) {
   await ensureTable(sql);
   const result = replay(catalog, parsed.experiment, parsed.actions);
   const { id: experimentId, title } = parsed.experiment;
@@ -93,6 +94,7 @@ export async function saveLabAttempt(sql, userId, parsed, { award = awardXp } = 
       if (!(error instanceof DailyXpLimitError)) throw error;
     }
   }
+  if (xpAwarded) await study(sql, userId, xpAwarded / XP_PER_CORRECT);
   return { completed: result.completed, stars: result.stars, mistakes: result.mistakes, xpAwarded, bestStars: Math.max(previous, result.stars) };
 }
 

@@ -6,7 +6,8 @@ import { isSameOrigin } from '../tutor/http.mjs';
 import { accessState } from './access.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { ensureTable, LAB_XP_PER_STAR } from './lab.mjs';
-import { awardXp, DailyXpLimitError } from './leaderboard.mjs';
+import { recordStudySafely } from './awards.mjs';
+import { awardXp, DailyXpLimitError, XP_PER_CORRECT } from './leaderboard.mjs';
 import { findSessionUser } from './session.mjs';
 
 export const MAX_ANSWERS = 200;
@@ -68,7 +69,7 @@ async function bestStars(sql, userId, experimentId) {
   return row?.best || 0;
 }
 
-export async function saveBioAttempt(sql, userId, parsed, { award = awardXp } = {}) {
+export async function saveBioAttempt(sql, userId, parsed, { award = awardXp, study = recordStudySafely } = {}) {
   const result = scoreBioAttempt(parsed.topic, parsed.answers);
   if (!result) throw new HttpError(400, 'invalid_attempt');
   await ensureTable(sql);
@@ -92,6 +93,7 @@ export async function saveBioAttempt(sql, userId, parsed, { award = awardXp } = 
       if (!(error instanceof DailyXpLimitError)) throw error;
     }
   }
+  if (xpAwarded) await study(sql, userId, xpAwarded / XP_PER_CORRECT);
   return { completed: result.completed, stars: result.stars, mistakes: result.mistakes, xpAwarded, bestStars: Math.max(previous, result.stars) };
 }
 

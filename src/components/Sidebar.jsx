@@ -1,10 +1,13 @@
 import { NavLink } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
-import { getStreakWeek } from '../utils/streak'
+import { getStreakWeek, STREAK_GOAL } from '../utils/streak'
 import { BrandLogo } from './BrandLogo'
+import { MyNishon } from './nishon/MyNishon'
+import { ProCard } from './nishon/ProCard'
 import { adminNavItems, navItems } from '../data/navItems'
 import { useDueCardCount } from '../hooks/useDueCardCount'
+import { useAwards } from '../store/useAwardsStore'
 import { useUserStore } from '../store/useUserStore'
 
 export function NavItemLink({ item: [label, to, Icon], dueCount = 0, onClick }) {
@@ -29,6 +32,7 @@ export function StreakCard({ className = '', compact = false }) {
   const streakValue = useUserStore(state => state.profile.streak)
   const lastStudyDate = useUserStore(state => state.profile.lastStudyDate)
   const celebration = useUserStore(state => state.streakCelebration)
+  const done = Math.min(STREAK_GOAL, useAwards()?.todayCorrect || 0)
   const week = getStreakWeek(streakValue, lastStudyDate)
   return <motion.div whileHover={{ y: -1 }} className={`shrink-0 rounded-2xl bg-gradient-to-br from-orange-50 to-amber-50 p-4 dark:from-orange-500/10 dark:to-amber-500/5 ${className}`}>
     <div className="flex items-center gap-3">
@@ -43,8 +47,9 @@ export function StreakCard({ className = '', compact = false }) {
         <p className="text-xs font-bold uppercase tracking-wider text-orange-600 dark:text-orange-300">{t('readingStreak')}</p>
         <p className="mt-0.5 text-2xl font-black">{t('days', { count: week.streak })}</p>
       </div>
+      {!compact && !week.studiedToday && <MyNishon mood="dam" className="-my-2 ml-auto mr-3 h-[72px] w-[61px] shrink-0"/>}
     </div>
-    <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{t(week.studiedToday ? 'streakDone' : 'streakPrompt')}</p>
+    <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{week.studiedToday ? t('streakDone') : t('streakPrompt', { goal: STREAK_GOAL, done })}</p>
     <div className={`mt-4 grid grid-cols-7 gap-1.5 ${compact ? '[@media(max-height:900px)]:hidden' : ''}`} aria-label={t('streakWeek')}>
       {week.days.map((day) => {
         const label = weekdayLabel(day.date, i18n.resolvedLanguage)
@@ -68,5 +73,6 @@ export function Sidebar() {
     <div className="flex items-center gap-3"><span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-2xl bg-slate-950 shadow-md"><BrandLogo className="h-10 w-10 drop-shadow-[0_2px_5px_rgba(255,255,255,.2)]"/></span><div><h2 className="font-bold">Certificate</h2><p className="text-xs text-slate-400">Academy</p></div></div>
     <nav className="mb-6 mt-8 flex flex-col gap-1 [@media(max-height:860px)]:mb-3 [@media(max-height:860px)]:mt-4 [@media(max-height:860px)]:gap-0.5">{items.map(item => <NavItemLink key={item[1]} item={item} dueCount={dueCount}/>)}</nav>
     {!isAdmin && <StreakCard compact className="mt-auto"/>}
+    {!isAdmin && <ProCard className="mt-3"/>}
   </aside>
 }

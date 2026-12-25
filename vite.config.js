@@ -9,6 +9,7 @@ import { handlePaymentsRequest } from './server/platform/payments.mjs'
 import { handlePremiumRequest } from './server/platform/premium.mjs'
 import { handleLabRequest } from './server/platform/lab.mjs'
 import { handleBioLabRequest } from './server/platform/biolab.mjs'
+import { handleAwardsRequest } from './server/platform/awards.mjs'
 import { handleFizLabRequest } from './server/platform/fizlab.mjs'
 import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
 import { SAME_AS } from './src/config/social.js'
@@ -39,6 +40,7 @@ const apiRoutes = {
   '/api/auth/progress': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/auth/state': { handle: handleAuthRequest, methods: ['GET', 'PUT'] },
   '/api/auth/attempts': { handle: handleAuthRequest, methods: ['GET', 'POST'] },
+  '/api/awards': { handle: handleAwardsRequest, methods: ['GET', 'POST'] },
   '/api/leaderboard/live': { handle: handleAuthRequest, methods: ['POST'] },
   '/api/feedback': { handle: handleAuthRequest, methods: ['GET', 'POST'] },
   '/api/lab/catalog': { handle: handleLabRequest, methods: ['GET'] },

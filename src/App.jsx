@@ -59,6 +59,8 @@ const ProSubjectPage = lazyPage(() => import('./pages/ProPage'), 'ProSubjectPage
 const ProCoursePage = lazyPage(() => import('./pages/ProPage'), 'ProCoursePage')
 const ProPracticePage = lazyPage(() => import('./pages/ProPracticePage'), 'ProPracticePage')
 
+const AwardCelebration = lazyPage(() => import('./components/nishon/AwardCelebration'), 'AwardCelebration')
+
 const SESSION_HINT = 'ca:had-session'
 
 function PageFallback() {
@@ -222,6 +224,7 @@ function App() {
               </motion.div>
             </AnimatePresence>
             <ProfileRealtimeSync />
+            {userRole !== 'admin' && <Suspense fallback={null}><AwardCelebration /></Suspense>}
             <Suspense fallback={null}><SubjectMilestones /></Suspense>
             <WelcomeTour />
           </main>

@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { FiAlertCircle, FiAward, FiCamera, FiCheck, FiChevronRight, FiCreditCard, FiKey, FiLogOut, FiMail, FiSend, FiTarget, FiTrash2, FiUser, FiZap } from 'react-icons/fi'
+import { ProCard } from '../components/nishon/ProCard'
 import { useUserStore } from '../store/useUserStore'
 import { useMistakesStore } from '../store/useMistakesStore'
 import { AccessStatus } from '../components/ProSubscriptionCard'
@@ -31,6 +32,7 @@ export function ProfilePage() {
 
   return <div className="mx-auto max-w-4xl space-y-5">
     <ProfileHeader profile={profile} points={points} mistakeCount={mistakeCount} isAdmin={isAdmin}/>
+    {!isAdmin && <ProCard className="lg:hidden"/>}
     <nav aria-label={t('ui.profile.nav')} className="flex gap-1 overflow-x-auto rounded-2xl bg-slate-100 p-1 dark:bg-slate-800/80">
       {tabs.map(([id, Icon]) => <button key={id} type="button" onClick={() => setTab(id)} aria-current={tab === id ? 'page' : undefined} className={`flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-bold transition ${tab === id ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'}`}><Icon/> {t(`ui.profile.tabs.${id}`)}</button>)}
     </nav>
@@ -94,9 +96,8 @@ function ProfileHeader({ profile, points, mistakeCount, isAdmin }) {
   ]
 
   return <section className="card-panel overflow-hidden p-0">
-    <div className="h-24 bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-600 sm:h-28"/>
-    <div className="px-5 pb-5 sm:px-6">
-      <div className="-mt-12 flex flex-wrap items-start gap-4">
+    <div className="p-5 sm:p-6">
+      <div className="flex items-center gap-4">
         <div className="relative">
           <span className={`block rounded-full ring-4 ring-white dark:ring-slate-900 ${busy ? 'opacity-60' : ''}`}><Avatar profile={profile}/></span>
           <input ref={fileRef} type="file" accept="image/*" onChange={pick} className="sr-only" tabIndex={-1}/>
@@ -106,7 +107,7 @@ function ProfileHeader({ profile, points, mistakeCount, isAdmin }) {
             <button type="button" onClick={remove} className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-sm text-red-600 hover:bg-red-50 dark:hover:bg-red-500/10"><FiTrash2/> {t('ui.profile.removePhoto')}</button>
           </div>}
         </div>
-        <div className="min-w-0 flex-1 pb-1 sm:pt-14">
+        <div className="min-w-0 flex-1">
           <h1 className="truncate text-2xl font-black">{profile.displayName || profile.name}</h1>
           <p className="flex min-w-0 items-center gap-1.5 truncate text-sm text-slate-500"><FiMail className="shrink-0"/>{profile.email}</p>
           <div className="mt-2 flex flex-wrap gap-1.5 text-[11px] font-bold">

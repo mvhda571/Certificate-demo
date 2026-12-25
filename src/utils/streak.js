@@ -1,4 +1,6 @@
 const TIME_ZONE = 'Asia/Tashkent'
+// Streak kuni shuncha to'g'ri javobdan keyin hisoblanadi (server ham shu qiymatni ishlatadi).
+export const STREAK_GOAL = 10
 
 export function tashkentDateKey(date = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {

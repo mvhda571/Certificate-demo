@@ -1,4 +1,5 @@
 import { ReportQuestionButton } from '../components/ReportQuestionButton'
+import { MyNishon } from '../components/nishon/MyNishon'
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useTranslation } from 'react-i18next'
@@ -15,7 +16,6 @@ import {
   FiEdit3,
   FiGlobe,
   FiLoader,
-  FiMessageCircle,
   FiMic,
   FiRotateCcw,
   FiSend,
@@ -115,9 +115,7 @@ function AssistantMessage({ message, onRetry, onCopy, copied }) {
 
   return (
     <article className="flex min-w-0 gap-3">
-      <span className="mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-emerald-50 text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-300" aria-hidden="true">
-        <FiBookOpen className="h-4 w-4" />
-      </span>
+      <span className="-mt-1 h-10 w-10 shrink-0" aria-hidden="true"><MyNishon face mood={streaming ? 'oyla' : 'salom'} animated={streaming} /></span>
       <div className="min-w-0 flex-1">
         <h3 className="sr-only">{t('tutor.ai')}</h3>
         {searchFailed && (
@@ -586,9 +584,7 @@ export function TutorPage() {
         <div ref={listRef} className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
           {messages.length === 0 ? (
             <div className="mx-auto flex min-h-full max-w-2xl flex-col justify-center px-4 py-8 text-center">
-              <span className="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-emerald-50 text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-300" aria-hidden="true">
-                <FiMessageCircle className="h-6 w-6" />
-              </span>
+              <MyNishon className="mx-auto h-32 w-auto" />
               <h2 className="mt-4 text-xl font-bold text-slate-900 dark:text-white">{t('tutor.examplesTitle')}</h2>
               <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{t('tutor.empty')}</p>
               <div className="mt-6 grid grid-cols-1 gap-2 text-left sm:grid-cols-2">

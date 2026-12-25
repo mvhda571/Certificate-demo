@@ -10,6 +10,7 @@ import { readServerState, saveServerState } from './userState.mjs';
 import { gradeSession, publicQuestion, startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
+import { recordStudySafely } from './awards.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { findSessionUser } from './session.mjs';
 
@@ -125,6 +126,7 @@ async function practice(sql, user, { key, topicId, lang, answer }) {
     state = await readServerState(sql, user.id, stateKey);
     result = null;
   }
+  if (result?.correct) await recordStudySafely(sql, user.id, 1);
   const current = state.cur?.t === topicId ? state : { ...state, cur: null };
   return { result, question: publicPracticeQuestion(current, topic), progress: topicProgress(state, topic) };
 }

@@ -54,7 +54,7 @@ test('test XP is capped per Tashkent day inside the award query', async () => {
   assert.equal(DAILY_TEST_XP_LIMIT, 1000);
 });
 
-test('study rewards do not award XP and update streak using the server calendar', async () => {
+test('study rewards change neither XP nor streak: only correct answers do', async () => {
   const reward = parseXpReward({ type: 'study' });
   assert.deepEqual(reward, { type: 'study', xp: 0 });
   let query = '';
@@ -69,8 +69,7 @@ test('study rewards do not award XP and update streak using the server calendar'
     lastStudyDate: '2026-02-02',
     awarded: 0,
   });
-  assert.match(query, /Asia\/Tashkent/);
-  assert.match(query, /last_study_date/);
+  assert.doesNotMatch(query, /UPDATE/);
 });
 
 test('public leaderboards show a default nickname, never the real name or photo', async () => {

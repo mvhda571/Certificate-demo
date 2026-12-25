@@ -1,3 +1,5 @@
+import { examMood } from './nishon/examMood'
+import { MyNishon } from './nishon/MyNishon'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { HiArrowRight as FiArrowRight, HiCheck as FiCheck, HiClock as FiClock, HiRefresh as FiRefresh, HiX as FiX } from 'react-icons/hi'
@@ -158,15 +160,17 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
       {draft && !result && <p role="status" className="mb-3 rounded-xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200">{t('examUi.resumed')}</p>}
       {!result && <p className="mb-4 text-xs text-slate-500">{t('ui.exam.info', { minutes: Math.round(session.durationSeconds / 60) })}</p>}
       {result && <div className="mb-8 rounded-3xl bg-white p-6 shadow-sm dark:bg-slate-900">
-        <div ref={resultCardRef} className="flex flex-wrap items-center gap-5 bg-white p-1 dark:bg-slate-900">
+        <div ref={resultCardRef} className="flex flex-wrap items-center gap-5 bg-white p-1 dark:bg-slate-900 sm:flex-nowrap">
           <span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-orange-100 text-xl font-black text-orange-600 dark:bg-orange-500/15">{result.maxPoints ? result.points : `${result.earned}/${result.max}`}</span>
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-orange-500">Certificate Academy · {session.title}</p>
+            <p className="mb-1 text-lg font-black text-violet-700 dark:text-violet-300">{t(`nishon.result.${examMood(result.percent)}`)}</p>
             <p className="text-xl font-black">{result.percent}% · {grade ? t('ui.exam.grade', { grade }) : t('ui.exam.noGrade')}</p>
             <p className="mt-1 text-xs text-slate-500">{t('ui.exam.gradeNote')}</p>
             <p className="mt-1 text-sm font-semibold text-emerald-600">{result.xpAwarded > 0 ? t('ui.exam.xpNew', { xp: result.xpAwarded }) : result.dailyLimit ? t('ui.exam.xpLimit') : t('ui.exam.xpNone')}</p>
             {result.timedOut && <p className="mt-1 text-xs font-bold text-red-500">{t('ui.exam.timedOut')}</p>}
           </div>
+          <MyNishon mood={examMood(result.percent)} className="mx-auto h-36 w-auto sm:ml-auto sm:mr-0"/>
         </div>
         {result.sections && <div className="mt-5"><p className="text-sm font-bold">{t('ui.exam.sections', { points: result.points, max: result.maxPoints })}</p><ul className="mt-3 space-y-2">{result.sections.map(row => <li key={row.name} className="text-sm"><div className="flex justify-between gap-3"><span>{row.name}</span><b className="shrink-0">{row.earned} / {row.max}</b></div><div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-orange-500" style={{ width: `${row.earned / row.max * 100}%` }}/></div></li>)}</ul></div>}
         <ShareResultButtons cardRef={resultCardRef} fileName={`natija-${session.title}`} shareText={`Certificate Academy: ${session.title} — ${result.percent}%`} className="mt-5"/>

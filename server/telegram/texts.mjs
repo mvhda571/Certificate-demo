@@ -170,7 +170,8 @@ const uz = {
   reminderOff: 'O‘chirish',
 
   autoReminder: '📚 Bugun hali o‘qimadingiz. 5 daqiqalik kunlik test bilan boshlang!',
-  autoStreakRisk: '🔥 {streak} kunlik streakingiz bugun uzilishi mumkin! Kunlik testni yeching.',
+  autoStreakRisk: '🔥 {streak} kunlik streakingiz bugun uzilishi mumkin! Bugun 10 ta to‘g‘ri javob bering.',
+  streakLeft: '🎯 Streak uchun bugun yana {left} ta to‘g‘ri javob kerak.',
   autoTrial2d: '⏳ Bepul sinov {until} da tugaydi (2 kun qoldi). Darslar to‘xtamasligi uchun obunani faollashtiring.',
   autoTrialEnd: '⏳ Bepul sinov bugun tugaydi. Davom etish uchun obunani faollashtiring.',
   autoSub3d: '💎 Obunangiz {until} da tugaydi (3 kun qoldi). Uzaytirishni unutmang.',
@@ -388,7 +389,8 @@ const ru = {
   reminderOff: 'Выключить',
 
   autoReminder: '📚 Сегодня вы ещё не занимались. Начните с 5-минутного ежедневного теста!',
-  autoStreakRisk: '🔥 Ваша серия {streak} дн. может прерваться сегодня! Решите ежедневный тест.',
+  autoStreakRisk: '🔥 Ваша серия {streak} дн. может прерваться сегодня! Дайте сегодня 10 правильных ответов.',
+  streakLeft: '🎯 До серии сегодня не хватает правильных ответов: {left}.',
   autoTrial2d: '⏳ Пробный период закончится {until} (осталось 2 дня). Оформите подписку, чтобы уроки не остановились.',
   autoTrialEnd: '⏳ Пробный период заканчивается сегодня. Чтобы продолжить, оформите подписку.',
   autoSub3d: '💎 Подписка закончится {until} (осталось 3 дня). Не забудьте продлить.',
@@ -606,7 +608,8 @@ const en = {
   reminderOff: 'Turn off',
 
   autoReminder: '📚 You have not studied today yet. Start with the 5-minute daily test!',
-  autoStreakRisk: '🔥 Your {streak}-day streak may break today! Take the daily test.',
+  autoStreakRisk: '🔥 Your {streak}-day streak may break today! Give 10 correct answers today.',
+  streakLeft: '🎯 Correct answers left today to keep your streak: {left}.',
   autoTrial2d: '⏳ Your free trial ends on {until} (2 days left). Activate a subscription so your lessons do not stop.',
   autoTrialEnd: '⏳ Your free trial ends today. Activate a subscription to continue.',
   autoSub3d: '💎 Your subscription ends on {until} (3 days left). Don’t forget to renew.',

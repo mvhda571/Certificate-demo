@@ -67,20 +67,8 @@ export function parseXpReward(body) {
 
 export async function awardXp(sql, userId, reward) {
   if (reward.type === 'study') {
-    const [user] = await sql`
-      UPDATE app_users
-      SET streak = CASE
-            WHEN last_study_date IS DISTINCT FROM (now() AT TIME ZONE 'Asia/Tashkent')::date
-            THEN CASE
-              WHEN last_study_date = (now() AT TIME ZONE 'Asia/Tashkent')::date - 1 THEN streak + 1
-              ELSE 1
-            END
-            ELSE streak
-          END,
-          last_study_date = (now() AT TIME ZONE 'Asia/Tashkent')::date
-      WHERE id = ${userId} AND status = 'active'
-      RETURNING xp, streak, last_study_date
-    `;
+    // Streak'ni faqat to'g'ri javoblar oshiradi (awards.mjs, recordStudy): bu yerda joriy holat qaytadi.
+    const [user] = await sql`SELECT xp, streak, last_study_date FROM app_users WHERE id = ${userId} AND status = 'active'`;
     return {
       xp: user?.xp || 0,
       streak: user?.streak || 0,
@@ -132,19 +120,6 @@ export async function awardXp(sql, userId, reward) {
           xp_today = CASE
             WHEN users.xp_day = (now() AT TIME ZONE 'Asia/Tashkent')::date THEN users.xp_today + inserted.xp
             ELSE inserted.xp
-          END,
-          streak = CASE
-            WHEN ${reward.type} IN ('lesson', 'test')
-              AND users.last_study_date IS DISTINCT FROM (now() AT TIME ZONE 'Asia/Tashkent')::date
-            THEN CASE
-              WHEN users.last_study_date = (now() AT TIME ZONE 'Asia/Tashkent')::date - 1 THEN users.streak + 1
-              ELSE 1
-            END
-            ELSE users.streak
-          END,
-          last_study_date = CASE
-            WHEN ${reward.type} IN ('lesson', 'test') THEN (now() AT TIME ZONE 'Asia/Tashkent')::date
-            ELSE users.last_study_date
           END
       FROM inserted
       WHERE users.id = inserted.user_id

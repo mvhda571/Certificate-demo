@@ -3,17 +3,17 @@ import { subjects } from '../data/curriculum'
 import { SubjectRequestForm } from './SubjectRequestForm'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-import { FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiInstagram, FiMail, FiMenu, FiMessageCircle, FiMic, FiMoon, FiRadio, FiSend, FiSun, FiTarget, FiUser, FiUserPlus, FiUsers, FiX, FiZap } from 'react-icons/fi'
+import { FiArrowRight, FiAward, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiInstagram, FiMail, FiMenu, FiMic, FiMoon, FiRadio, FiSend, FiSun, FiTarget, FiUser, FiUserPlus, FiUsers, FiX, FiZap } from 'react-icons/fi'
 import { useThemeStore } from '../store/themeStore'
 import { Garland, SnowToggle } from './Snow'
 import { BrandLogo } from './BrandLogo'
+import { Nishon } from './nishon/Nishon'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { LEGAL_LINKS } from '../config/legal'
 import { BOT_URL, SOCIAL_LINKS } from '../config/social'
 
 // Kirishdan oldingi tanishtiruv sahifasi. Tartib: header → hero → qanday ishlaydi → imkoniyatlar (tablar)
 // → raqamlar → kimlar uchun → fanlar → narxlar → FAQ → CTA → footer.
-const TAB_ICONS = [FiTarget, FiMessageCircle, FiBookOpen, FiAward]
 const AUDIENCE_ICONS = [FiUsers, FiAward, FiCheck, FiBriefcase]
 const STEP_ICONS = [FiUserPlus, FiTarget, FiCalendar]
 const STEP_TONES = [
@@ -90,11 +90,13 @@ function TabVisual({ index }) {
   </div>
 }
 
+// Slaydlar: imtihon, AI Tutor, ...
+const SLIDE_MOODS = ['salom', 'oyla', 'topdi', 'imtihon']
+
 function HeroCard({ items, active }) {
   const reduce = useReducedMotion()
   const item = items[active]
   if (!item) return null
-  const Icon = TAB_ICONS[active] || FiCheck
   return <div className="snow-box relative overflow-hidden rounded-[28px] bg-slate-950 p-6 shadow-2xl shadow-violet-900/20 sm:p-8 lg:min-h-[360px]">
     <div aria-hidden="true" className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-violet-500/30 blur-3xl"/>
     <div aria-hidden="true" className="absolute -bottom-24 left-10 h-56 w-56 rounded-full bg-emerald-400/20 blur-3xl"/>
@@ -104,7 +106,7 @@ function HeroCard({ items, active }) {
     </div>
     <motion.div key={active} initial={reduce ? false : { opacity: 0.2, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }} className="relative mt-6 grid gap-6 sm:grid-cols-[1fr_1.1fr] sm:items-center">
         <div>
-          <Icon className="h-8 w-8 text-violet-300"/>
+          <Nishon mood={SLIDE_MOODS[active] || 'salom'} className="h-36 w-auto sm:h-40"/>
           <p className="mt-4 text-2xl font-semibold leading-tight text-white sm:text-3xl">{item.tab}</p>
           <p className="mt-2 text-sm leading-6 text-white/60">{item.title}</p>
         </div>

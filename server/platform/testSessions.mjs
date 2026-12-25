@@ -10,6 +10,7 @@ import { mockVariantQuestions, isVisible, mockFormat } from '../content/question
 import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
 import { ensureTable as ensureAttemptsTable, insertAttempt, isGatedCourse, PASS_PERCENT } from './attempts.mjs';
 import { evalAnswer } from './mathAnswer.mjs';
+import { recordStudySafely } from './awards.mjs';
 import { awardXp, XP_PER_CORRECT } from './leaderboard.mjs';
 
 export { XP_PER_CORRECT };
@@ -235,7 +236,6 @@ export async function submitSession(sql, user, body) {
     });
     let reward = { awarded: 0 };
     try {
-      // 0 XP bo'lsa ham test kunlik streak'ga hisoblanadi.
       reward = newCorrect > 0
         ? await awardXp(sql, user.id, {
           type: 'test', eventId: `session:${session.id}`, xp: newCorrect * XP_PER_CORRECT,
@@ -251,10 +251,12 @@ export async function submitSession(sql, user, body) {
     if (lessonCompleted) {
       await awardXp(sql, user.id, { type: 'lesson', eventId: `lesson:${session.test_id}:${session.topic_id}`, xp: 0, subjectId: session.test_id, lessonId: session.topic_id, lessonTitle: session.title }).catch(() => null);
     }
+    // Streak: bugungi to'g'ri javoblar (takror ishlangan test ham o'qish hisoblanadi).
+    const study = await recordStudySafely(sql, user.id, graded.earned);
     const result = {
       lessonCompleted,
       sessionId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
-      ...graded, timedOut: Boolean(session.expired), xpAwarded: reward.awarded || 0, xp: reward.xp ?? null, streak: reward.streak ?? null, lastStudyDate: reward.lastStudyDate ?? reward.last_study_date ?? null, dailyLimit: Boolean(reward.dailyLimit),
+      ...graded, timedOut: Boolean(session.expired), xpAwarded: reward.awarded || 0, xp: reward.xp ?? null, streak: study?.streak ?? reward.streak ?? null, lastStudyDate: study?.lastStudyDate ?? reward.lastStudyDate ?? null, todayCorrect: study?.todayCorrect ?? null, dailyLimit: Boolean(reward.dailyLimit),
     };
     await sql`UPDATE app_test_sessions SET result = ${JSON.stringify(result)}::jsonb WHERE id = ${session.id}`;
     return result;

@@ -1,4 +1,5 @@
 import { createRealtime, rawSql } from '@neon/realtime/server';
+import { addDaysToDateKey, tashkentDateKey } from '../../src/utils/streak.js';
 import { DEFAULT_NICKNAME_SQL, PUBLIC_NICKNAME_SQL } from './leaderboard.mjs';
 
 let realtime;
@@ -44,14 +45,18 @@ export function sealProfileQuery(userId) {
 }
 
 // customNames = false: nickname ustuni hali yo'q bo'lsa (qo'shib bo'lmasa), reyting standart taxalluslar bilan ishlayveradi.
-export function sealLeaderboardQuery(customNames = true) {
+// Bir haftadan beri dars qilmagan o'quvchi chiqmaydi: chegara sana parametr sifatida beriladi (so'rov ichida now() yo'q).
+export const INACTIVE_DAYS = 7;
+export function sealLeaderboardQuery(customNames = true, today = tashkentDateKey()) {
   const query = rawSql(
     `SELECT id, ${customNames ? PUBLIC_NICKNAME_SQL : DEFAULT_NICKNAME_SQL} AS name, NULL AS "photoURL", xp,
       streak, last_study_date AS "lastStudyDate"
     FROM app_users
     WHERE status = 'active' AND role = 'student'
+      AND GREATEST(last_study_date, CASE WHEN xp > 0 THEN xp_day END) >= $1::date
     ORDER BY xp DESC, created_at ASC, id ASC
     LIMIT 100`,
+    [addDaysToDateKey(today, -INACTIVE_DAYS)],
   );
   return getRealtime().seal({ query });
 }

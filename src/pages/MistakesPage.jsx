@@ -1,8 +1,9 @@
+import { MyNishon } from '../components/nishon/MyNishon'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-import { AlertCircle, ArrowRight, BookOpenCheck, Check, Clock, Trash2 } from '../components/AppIcons'
+import { AlertCircle, ArrowRight, Check, Clock, Trash2 } from '../components/AppIcons'
 import { FiZap as Zap } from 'react-icons/fi'
 import { useMistakesStore } from '../store/useMistakesStore'
 import { formatLocalizedDate } from '../utils/format'
@@ -52,7 +53,7 @@ export function MistakesPage() {
         </motion.article>)}</AnimatePresence>
       </div>
     </> : <motion.section initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="card-panel p-10 text-center sm:p-12">
-      <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-emerald-50 text-emerald-500 dark:bg-emerald-500/10"><BookOpenCheck className="h-8 w-8"/></span>
+      <MyNishon className="mx-auto h-36 w-auto"/>
       <h2 className="mt-5 text-xl font-bold">{t('mistakes.emptyTitle')}</h2>
       <p className="mx-auto mt-2 max-w-sm text-sm leading-6 text-slate-500">{t('mistakes.emptyText')}</p>
       <Link to="/tests" className="btn-primary mt-6">{t('mistakes.startTest')}</Link>
