@@ -32,9 +32,9 @@ Saying that the forces of the third law balance each other: they are applied to 
 If a lift accelerates upwards — it “presses”, if downwards — it “lightens”.
 
 ## Problems for independent work
-A person of 1. 80 kg is in a lift moving with an upward acceleration of 2 m/s² (g = 10). Weight, N?
-A person of 2. 78 kg is in a lift moving with an upward acceleration of 5 m/s² (g = 10). Weight, N?
-A person of 3. 84 kg is in a lift moving with a downward acceleration of 1 m/s² (g = 10). Weight, N?
+1. A person of 80 kg is in a lift moving with an upward acceleration of 2 m/s² (g = 10). Weight, N?
+2. A person of 78 kg is in a lift moving with an upward acceleration of 5 m/s² (g = 10). Weight, N?
+3. A person of 84 kg is in a lift moving with a downward acceleration of 1 m/s² (g = 10). Weight, N?
 4. A force of 32 N acts on a body of 4 kg on a horizontal surface, μ = 0.3 (g = 10). Acceleration, m/s²?
 5. A force of 42 N acts on a body of 7 kg on a horizontal surface, μ = 0.4 (g = 10). Acceleration, m/s²?
 6. A force of 18 N acts on a body of 9 kg on a horizontal surface, μ = 0.1 (g = 10). Acceleration, m/s²?

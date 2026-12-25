@@ -31,9 +31,9 @@ Transferring the resistor rule to capacitors.
 If you move the plates apart, the capacitance decreases.
 
 ## Problems for independent work
-Capacitors of 1. 6 and 12 μF were connected in series. Total capacitance, μF?
-Capacitors of 2. 10 and 15 μF were connected in series. Total capacitance, μF?
-Capacitors of 3. 5 and 20 μF were connected in series. Total capacitance, μF?
+1. Capacitors of 6 and 12 μF were connected in series. Total capacitance, μF?
+2. Capacitors of 10 and 15 μF were connected in series. Total capacitance, μF?
+3. Capacitors of 5 and 20 μF were connected in series. Total capacitance, μF?
 4. C = 5 μF, U = 400 V. Capacitor energy, mJ?
 5. C = 2 μF, U = 300 V. Capacitor energy, mJ?
 6. C = 20 μF, U = 300 V. Capacitor energy, mJ?

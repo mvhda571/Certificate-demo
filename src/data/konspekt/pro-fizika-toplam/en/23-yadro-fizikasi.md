@@ -38,9 +38,9 @@ Saying that the substance is used up in two half-lives: 1/4 of it remains.
 1. T = 3 days, 96 g at the start. How many grams decay in 15 days?
 2. T = 14 days, 160 g at the start. How many grams decay in 28 days?
 3. T = 8 days, 640 g at the start. How many grams remain after 32 days?
-How many α and β decays take place before 4. ²²⁶Ra turns into ²⁰⁶Pb?
-How many α and β decays take place before 5. ²³⁸U turns into ²²⁶Ra?
-How many α and β decays take place before 6. ²³⁷Np turns into ²⁰⁹Bi?
+4. How many α and β decays take place before ²²⁶Ra turns into ²⁰⁶Pb?
+5. How many α and β decays take place before ²³⁸U turns into ²²⁶Ra?
+6. How many α and β decays take place before ²³⁷Np turns into ²⁰⁹Bi?
 
 ## Answers to the problems for independent work
 1. 93

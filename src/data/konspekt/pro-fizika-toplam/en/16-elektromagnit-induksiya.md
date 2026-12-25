@@ -31,9 +31,9 @@ Saying that a large flux means a large EMF: what matters is the rate of change o
 Lenz is a “stubborn child”: if the flux increases, it opposes.
 
 ## Problems for independent work
-In a coil of 1. 200 turns the magnetic flux changed by 0.01 Wb in 0.1 s. EMF, V?
-In a coil of 2. 100 turns the magnetic flux changed by 0.04 Wb in 0.2 s. EMF, V?
-In a coil of 3. 200 turns the magnetic flux changed by 0.01 Wb in 0.2 s. EMF, V?
+1. In a coil of 200 turns the magnetic flux changed by 0.01 Wb in 0.1 s. EMF, V?
+2. In a coil of 100 turns the magnetic flux changed by 0.04 Wb in 0.2 s. EMF, V?
+3. In a coil of 200 turns the magnetic flux changed by 0.01 Wb in 0.2 s. EMF, V?
 4. Transformer: N₁ = 2200, N₂ = 220, U₁ = 110 V. U₂, V (no load)?
 5. Transformer: N₁ = 2200, N₂ = 110, U₁ = 220 V. U₂, V (no load)?
 6. Transformer: N₁ = 2200, N₂ = 220, U₁ = 380 V. U₂, V (no load)?

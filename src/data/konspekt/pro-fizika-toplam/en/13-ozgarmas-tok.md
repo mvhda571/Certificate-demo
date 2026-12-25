@@ -38,9 +38,9 @@ The ammeter stands “on the road”, the voltmeter “beside it”.
 1. E = 30 V, r = 2 Ω, R = 8 Ω. Current, A?
 2. E = 40 V, r = 1 Ω, R = 7 Ω. Current, A?
 3. E = 12 V, r = 2 Ω, R = 2 Ω. Current, A?
-Resistors of 4. 6 and 3 Ω were connected in parallel to 24 V. Total current, A?
-Resistors of 5. 10 and 15 Ω were connected in parallel to 12 V. Total current, A?
-Resistors of 6. 30 and 6 Ω were connected in parallel to 60 V. Total current, A?
+4. Resistors of 6 and 3 Ω were connected in parallel to 24 V. Total current, A?
+5. Resistors of 10 and 15 Ω were connected in parallel to 12 V. Total current, A?
+6. Resistors of 30 and 6 Ω were connected in parallel to 60 V. Total current, A?
 
 ## Answers to the problems for independent work
 1. 3

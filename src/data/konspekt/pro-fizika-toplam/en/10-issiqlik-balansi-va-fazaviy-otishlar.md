@@ -36,9 +36,9 @@ In the mountains the pressure is low — water boils below 100 °C.
 1. 3 kg of water at 100 °C was mixed with 2 kg of water at 20 °C (without losses). Final temperature, °C?
 2. 2 kg of water at 100 °C was mixed with 1 kg of water at 20 °C (without losses). Final temperature, °C?
 3. 2 kg of water at 100 °C was mixed with 4 kg of water at 20 °C (without losses). Final temperature, °C?
-Heat needed to turn 4. 4 kg of ice at 0 °C into water at 10 °C, kJ (λ = 330 kJ/kg, c = 4.2)?
-Heat needed to turn 5. 1 kg of ice at 0 °C into water at 10 °C, kJ (λ = 330 kJ/kg, c = 4.2)?
-Heat needed to turn 6. 3 kg of ice at 0 °C into water at 20 °C, kJ (λ = 330 kJ/kg, c = 4.2)?
+4. Heat needed to turn 4 kg of ice at 0 °C into water at 10 °C, kJ (λ = 330 kJ/kg, c = 4.2)?
+5. Heat needed to turn 1 kg of ice at 0 °C into water at 10 °C, kJ (λ = 330 kJ/kg, c = 4.2)?
+6. Heat needed to turn 3 kg of ice at 0 °C into water at 20 °C, kJ (λ = 330 kJ/kg, c = 4.2)?
 
 ## Answers to the problems for independent work
 1. 68

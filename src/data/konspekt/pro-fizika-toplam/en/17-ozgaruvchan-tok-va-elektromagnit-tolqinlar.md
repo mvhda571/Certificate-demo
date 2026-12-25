@@ -37,7 +37,7 @@ If the frequency rises: a coil “blocks”, a capacitor “lets through”.
 1. R = 40 Ω, XL = 60 Ω, XC = 30 Ω. Impedance, Ω?
 2. R = 20 Ω, XL = 44 Ω, XC = 23 Ω. Impedance, Ω?
 3. R = 6 Ω, XL = 21 Ω, XC = 13 Ω. Impedance, Ω?
-Wavelength of a 4. 80 MHz radio wave, m?
+4. Wavelength of a 80 MHz radio wave, m?
 5. In an LC circuit the capacitance was increased 4 times. By what factor does the period of oscillation increase?
 6. In an LC circuit the capacitance was increased 9 times. By what factor does the period of oscillation increase?
 

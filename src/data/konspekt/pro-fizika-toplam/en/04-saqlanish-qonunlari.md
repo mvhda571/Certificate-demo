@@ -37,9 +37,9 @@ Speed 2 times — energy 4 times, momentum 2 times.
 1. m = 3 kg, v = 3 m/s. Momentum, kg·m/s?
 2. m = 10 kg, v = 2 m/s. Kinetic energy, J?
 3. m = 5 kg, v = 9 m/s. Kinetic energy, J?
-A body of 4. 1 kg moving at 4 m/s stuck to a body of 8 kg at rest. Common speed, m/s?
-A body of 5. 5 kg moving at 5 m/s stuck to a body of 1 kg at rest. Common speed, m/s?
-A body of 6. 3 kg moving at 18 m/s stuck to a body of 5 kg at rest. Common speed, m/s?
+4. A body of 1 kg moving at 4 m/s stuck to a body of 8 kg at rest. Common speed, m/s?
+5. A body of 5 kg moving at 5 m/s stuck to a body of 1 kg at rest. Common speed, m/s?
+6. A body of 3 kg moving at 18 m/s stuck to a body of 5 kg at rest. Common speed, m/s?
 
 ## Answers to the problems for independent work
 1. 9
