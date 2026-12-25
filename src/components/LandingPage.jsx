@@ -5,6 +5,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { FiArrowRight, FiAward, FiBookOpen, FiBriefcase, FiCalendar, FiCheck, FiChevronDown, FiInstagram, FiMail, FiMenu, FiMessageCircle, FiMic, FiMoon, FiRadio, FiSend, FiSun, FiTarget, FiUser, FiUserPlus, FiUsers, FiX, FiZap } from 'react-icons/fi'
 import { useThemeStore } from '../store/themeStore'
+import { Garland, SnowToggle } from './Snow'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { BOT_URL, SOCIAL_LINKS } from '../config/social'
@@ -48,7 +49,7 @@ const SOCIAL_ICONS = { bot: FiSend, channel: FiRadio, instagram: FiInstagram, ad
 const linkProps = url => url.startsWith('mailto:') ? { href: url } : { href: url, target: '_blank', rel: 'noopener noreferrer' }
 const WRAP = 'mx-auto w-full max-w-[1308px] px-5'
 const H2 = 'text-center text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl'
-const CARD = 'rounded-[32px] border border-white/70 bg-white/70 backdrop-blur dark:border-white/10 dark:bg-slate-900/70'
+const CARD = 'snow-box rounded-[32px] border border-white/70 bg-white/70 backdrop-blur dark:border-white/10 dark:bg-slate-900/70'
 const DARK_BTN = 'inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-8 py-4 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200'
 
 function Reveal({ children, delay = 0, className = '' }) {
@@ -93,7 +94,7 @@ function HeroCard({ items, active }) {
   const item = items[active]
   if (!item) return null
   const Icon = TAB_ICONS[active] || FiCheck
-  return <div className="relative overflow-hidden rounded-[28px] bg-slate-950 p-6 shadow-2xl shadow-violet-900/20 sm:p-8 lg:min-h-[360px]">
+  return <div className="snow-box relative overflow-hidden rounded-[28px] bg-slate-950 p-6 shadow-2xl shadow-violet-900/20 sm:p-8 lg:min-h-[360px]">
     <div aria-hidden="true" className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-violet-500/30 blur-3xl"/>
     <div aria-hidden="true" className="absolute -bottom-24 left-10 h-56 w-56 rounded-full bg-emerald-400/20 blur-3xl"/>
     <div className="relative flex items-center gap-3">
@@ -144,7 +145,7 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
 
   const navLinks = className => nav.map(([id, key]) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)} className={className}>{t(`landing.nav.${key}`)}</a>)
 
-  return <div className="fixed inset-0 z-[100] overflow-y-auto overflow-x-hidden scroll-smooth bg-[#f7f7fb] text-slate-950 dark:bg-slate-950 dark:text-white">
+  return <div data-snow-root className="winter-bg fixed inset-0 z-[100] overflow-y-auto overflow-x-hidden scroll-smooth bg-[#f7f7fb] text-slate-950 dark:bg-slate-950 dark:text-white">
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 overflow-hidden">
       <div className="absolute -left-40 top-0 h-[520px] w-[520px] rounded-full bg-violet-300/40 blur-[120px] dark:bg-violet-600/20"/>
       <div className="absolute -right-32 top-40 h-[480px] w-[480px] rounded-full bg-emerald-200/50 blur-[120px] dark:bg-emerald-600/10"/>
@@ -157,6 +158,7 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
         <nav className="hidden items-center gap-8 text-sm text-slate-700 dark:text-slate-300 lg:flex">{navLinks('transition hover:text-violet-600')}</nav>
         <div className="flex items-center gap-2">
           <LanguageSwitcher/>
+          <SnowToggle/>
           <button type="button" onClick={toggleDarkMode} aria-label={darkMode ? t('auth.themeLight') : t('auth.themeDark')} className="grid h-10 w-10 place-items-center rounded-xl bg-white/80 text-slate-600 transition hover:bg-white dark:bg-slate-800 dark:text-slate-200">{darkMode ? <FiSun className="text-amber-400"/> : <FiMoon/>}</button>
           <button type="button" onClick={onLogin} className="hidden rounded-xl bg-slate-950 px-7 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 sm:block">{t('landing.nav.login')}</button>
           <button type="button" onClick={() => setMenuOpen(open => !open)} aria-expanded={menuOpen} aria-label={t('landing.nav.menu')} className="grid h-10 w-10 place-items-center rounded-xl text-xl lg:hidden">{menuOpen ? <FiX/> : <FiMenu/>}</button>
@@ -173,6 +175,7 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
           </div>
         </motion.nav>}
       </AnimatePresence>
+      {!menuOpen && <Garland/>}
     </header>
 
     <main className="relative pt-20">

@@ -13,6 +13,7 @@ import { LanguageSwitcher } from './LanguageSwitcher'
 import { OnboardingSteps } from './OnboardingSteps'
 import { ResetPassword } from './ResetPassword'
 import { VerifyEmail } from './VerifyEmail'
+import { SnowToggle } from './Snow'
 import { LandingPage } from './LandingPage'
 
 // Formulalar kutubxonasi (KaTeX) faqat sinov savollari ochilganda yuklanadi.
@@ -29,6 +30,7 @@ function AuthTopBar() {
     <div className="flex items-center gap-2.5"><span className="grid h-10 w-10 place-items-center overflow-hidden rounded-xl bg-slate-950 shadow"><BrandLogo className="h-9 w-9"/></span><b className="hidden text-slate-900 dark:text-white sm:block">Certificate Academy</b></div>
     <div className="flex items-center gap-2">
       <LanguageSwitcher/>
+      <SnowToggle className="h-9 w-9"/>
       <button type="button" onClick={toggleDarkMode} aria-label={darkMode ? t('auth.themeLight') : t('auth.themeDark')} title={darkMode ? t('auth.themeLight') : t('auth.themeDark')} className="flex items-center gap-2 rounded-xl bg-slate-100 px-3 py-2 text-xs font-bold text-slate-600 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700">
         {darkMode ? <FiSun className="h-4 w-4 text-amber-400"/> : <FiMoon className="h-4 w-4"/>}<span className="hidden sm:inline">{darkMode ? t('auth.themeLight') : t('auth.themeDark')}</span>
       </button>

@@ -86,3 +86,12 @@ select {
    sessiyasi bor foydalanuvchiga React yuklanguncha ko'rsatilmaydi. */
 [data-prerender] [style*="opacity:0"] { opacity: 1 !important; transform: none !important; }
 .has-session [data-prerender] { display: none; }
+
+/* Yangi yil bezagi (Snow.jsx): qishki fon, girlyanda chiroqlari va tugmadagi qor parchasi. */
+html.snow:not(.dark) .winter-bg { background-image: linear-gradient(180deg, #d9e7f7 0, #e8f1fb 45vh, #f3f8fd 100vh); }
+html.snow.dark .winter-bg { background-image: linear-gradient(180deg, #0b1d3a 0, #061226 60vh, #020617 120vh); }
+.snow-spin { animation: snow-spin 9s linear infinite; }
+.garland-bulb { animation: garland 2.75s ease-in-out infinite; }
+@keyframes snow-spin { to { transform: rotate(360deg); } }
+@keyframes garland { 0%, 100% { opacity: 1; filter: drop-shadow(0 0 3px currentColor) brightness(1.15); } 50% { opacity: .5; filter: none; } }
+@media (prefers-reduced-motion: reduce) { .snow-spin, .garland-bulb { animation: none; } }

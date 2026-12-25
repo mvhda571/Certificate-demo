@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import { SnowEffect } from './components/Snow'
 import { Toaster } from 'sonner'
 import { I18nextProvider } from 'react-i18next'
 import i18n from './i18n'
@@ -60,6 +61,7 @@ telegramLogin.finally(() => createRoot(document.getElementById('root'), rootOpti
       {realtimeClient
         ? <RealtimeProvider client={realtimeClient}><App /></RealtimeProvider>
         : <App />}
+      <SnowEffect />
       <Toaster richColors closeButton expand position="top-right" duration={3800} />
     </I18nextProvider>
   </StrictMode>,
