@@ -17,6 +17,7 @@ import { LessonBackButton } from '../components/LessonBackButton'
 import { TranslationBadge } from '../components/TranslationBadge'
 import { ContentStatus } from '../components/ContentStatus'
 import { ProLock } from '../components/ProLock'
+import { WeakTopicPrompt } from '../components/nishon/WeakTopicPrompt'
 import PdfFrame from '../components/PdfFrame'
 
 const EXAM_SIZES = { midterm: 20, final: 30 }
@@ -68,6 +69,8 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
   const completeTest = useTestStore(state => state.completeTest)
   const attempts = useTestStore(state => state.attempts)
   const [activeId, setActiveId] = useState(() => course?.topics.find(topic => !completed[`${subjectKey}:${topic.id}`])?.id || 1)
+  const [weakNext, setWeakNext] = useState(null)
+  const [skippedWeak, setSkippedWeak] = useState([])
   const [viewer, setViewer] = useState(false)
   const [activeTest, setActiveTest] = useState(null)
   const proctor = useExamProctor(() => setActiveTest(null))
@@ -84,7 +87,13 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
   const passed = (id) => bestOf(id) >= PASS_PERCENT || (isDone(id) && bestOf(id) < 0)
   // Mavzular istalgan tartibda ochiladi (tartib faqat tavsiya); mavzu testdan 70% olinganda "yakunlangan" bo'ladi.
   // Pro kurslarda qaysi mavzu ochiqligini obuna bo'yicha server hal qiladi (topic.locked).
-  const openTopic = (id) => { setActiveId(id); setActiveTest(null); lessonView.openLesson() }
+  const showTopic = (id) => { setWeakNext(null); setActiveId(id); setActiveTest(null); lessonView.openLesson() }
+  // Mavzu testi 70% dan past bo'lsa, keyingi mavzuga o'tishdan oldin Nishon bir marta qayta topshirishni taklif qiladi.
+  const openTopic = (id) => {
+    const best = bestOf(activeId)
+    if (id > activeId && best >= 0 && best < PASS_PERCENT && !skippedWeak.includes(activeId)) setWeakNext({ id, percent: best })
+    else showTopic(id)
+  }
   // Oraliq va yakuniy test ham ochiq; Pro kursda barcha mavzulari ochiq bo'lgandagina (obuna).
   const examUnlocked = (exam) => !loading && !course.topics.slice(0, exam.lastTopic).some(topic => topic.locked)
 
@@ -135,6 +144,9 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
       </article>}
     </div>
     <ExamProctorModals proctor={proctor}/>
+    {weakNext && <WeakTopicPrompt percent={weakNext.percent} need={PASS_PERCENT} onClose={() => setWeakNext(null)}
+      onRetry={() => { setWeakNext(null); setActiveTest(null); startTest('topic') }}
+      onContinue={() => { setSkippedWeak(list => [...list, activeId]); showTopic(weakNext.id) }}/>}
     {activeTest && <ServerExam key={activeTest.attempt} start={activeTest.start} subtitle={activeTest.subtitle} topics={course.topics} onFinished={submitTest} onClose={() => setActiveTest(null)} onExit={proctor.confirmExit} onRetry={() => { const kind = activeTest.kind; setActiveTest(null); startTest(kind) }} onOpenTopic={openTopic} actions={testActions}/>}
     {viewer && <div className="fixed inset-0 z-[80] flex flex-col bg-slate-950/90 p-3 sm:p-6"><div className="mx-auto flex w-full max-w-6xl items-center justify-between rounded-t-2xl bg-white px-4 py-3 dark:bg-slate-900"><b>{t('ui.history5.book', { grade })}</b><div className="flex gap-2"><a href={data.pdf} download className="btn-primary"><FiDownload/> {t('ui.download')}</a><button onClick={() => setViewer(false)} className="icon-button"><FiX/></button></div></div><PdfFrame title={t('ui.history5.book', { grade })} src={data.pdf}/></div>}
   </div>
