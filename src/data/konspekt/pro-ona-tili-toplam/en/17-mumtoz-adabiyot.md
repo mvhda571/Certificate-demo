@@ -27,7 +27,7 @@ slug: "17-mumtoz-adabiyot"
 - **“Farhad and Shirin”:** second
 - **“Layli and Majnun”:** third
 - **“Sab’ai sayyor”:** fourth
-- **“Saddi Iskandari”:** beshinchi
+- **“Saddi Iskandari”:** fifth
 - **“Muhokamat ul-lug‘atayn”:** A comparison of the Turkic and Persian languages
 - **“Majolis un-nafois”:** Navoi’s tazkira about poets
 - **“Mezon ul-avzon”:** Navoi’s work on aruz
