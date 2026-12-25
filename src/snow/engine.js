@@ -3,10 +3,22 @@
 // Hech narsa sichqoncha/teginishni to'smaydi. Imtihon va oynalar (z >= 90) qordan yuqorida turadi, laboratoriyada to'xtaydi.
 
 const BOXES = '.card-panel, .hero-panel, .snow-box, header, aside, nav'
-const PAUSE = '.lab-root, .bl'
+const PAUSE = '.lab-root, .bl, [role=timer]' // laboratoriya va ochiq imtihon
 const STEP = 4 // qor sirtidagi nuqtalar orasi, px
 const TOP = 26 // qatlam canvasining karta chegarasidan yuqoridagi joyi
 const MAX_CAPS = 16
+const FILL_MS = 20000 // yangi kartada qor shuncha vaqtda to'planadi
+const SINCE = 'snow-since'
+// Sahifa almashsa ham qor joyida qoladi: har karta qatlami (to'plangani va tozalangan joylari) shu yerda eslab qolinadi.
+const memory = new Map()
+// Qor qachondan beri yog'ayotgani: birinchi marta ochilgan sahifada ham shunga yarasha qor bo'ladi.
+function snowLevel() {
+  try {
+    let since = Number(sessionStorage.getItem(SINCE))
+    if (!since) { since = Date.now(); sessionStorage.setItem(SINCE, since) }
+    return Math.min(1, (Date.now() - since) / FILL_MS)
+  } catch { return 0 }
+}
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
 const smooth = (t) => t * t * (3 - 2 * t)
 const rand = (a, b) => a + Math.random() * (b - a)
@@ -69,7 +81,10 @@ function crystalSprite(dark) {
 }
 
 class Cap {
-  constructor(el, fixed) {
+  constructor(el, fixed, key) {
+    this.key = key
+    this.saved = memory.get(key)
+    this.level = snowLevel()
     this.el = el
     this.fixed = fixed
     this.seed = Math.random() * 1000
@@ -82,13 +97,15 @@ class Cap {
 
   resize(width, radius, dpr) {
     if (Math.abs(width - this.width) < 1 && radius === this.radius && dpr === this.dpr) return
-    const old = this.h
+    const old = this.h || this.saved?.h
+    const oldKeep = this.keep || this.saved?.keep
     this.width = width
     this.radius = radius
     this.dpr = dpr
     const n = Math.ceil(width / STEP) + 1
     this.h = new Float32Array(n)
     this.limit = new Float32Array(n)
+    this.keep = new Float32Array(n).fill(1) // 0 — o'quvchi tozalagan joy, u yerga qor qayta yig'ilmaydi
     this.base = new Float32Array(n)
     this.droop = new Float32Array(n)
     const peak = clamp(width / 42, 7, 14)
@@ -101,7 +118,9 @@ class Cap {
       const shoulder = Math.sqrt(smooth(clamp((edge - from) / (radius * 0.9 + 10), 0, 1)))
       this.limit[i] = peak * shoulder * (0.5 + 0.55 * noise(x / 74, this.seed) + 0.22 * noise(x / 19, this.seed + 7))
       this.droop[i] = 1 + 3.6 * noise(x / 23, this.seed + 31) * noise(x / 61, this.seed + 53)
-      if (old?.length) this.h[i] = Math.min(this.limit[i], old[Math.min(old.length - 1, Math.round((i / n) * old.length))])
+      const at = old ? Math.min(old.length - 1, Math.round((i / n) * old.length)) : 0
+      if (oldKeep) { this.keep[i] = oldKeep[at]; this.limit[i] *= this.keep[i] }
+      this.h[i] = old ? Math.min(this.limit[i], old[at]) : this.limit[i] * this.level
     }
     this.canvas.width = Math.ceil(width * dpr)
     this.canvas.height = Math.ceil((TOP + radius + 10) * dpr)
@@ -117,12 +136,40 @@ class Cap {
     const mid = x / STEP
     const r = spread / STEP
     for (let i = Math.max(0, Math.floor(mid - r * 2)); i <= Math.min(this.h.length - 1, mid + r * 2); i += 1) {
-      this.h[i] = clamp(this.h[i] + amount * Math.exp(-(((i - mid) / r) ** 2)), 0, this.limit[i])
+      const next = clamp(this.h[i] + amount * Math.exp(-(((i - mid) / r) ** 2)), 0, this.limit[i])
+      if (Math.abs(next - this.h[i]) > 0.05) this.dirty = true
+      this.h[i] = next
     }
-    this.dirty = true
   }
 
+  // Barmoq tekkan joy butunlay tozalanadi va tozaligicha qoladi. Qor bo'lgan bo'lsa true.
+  sweep(x, radius) {
+    let touched = false
+    for (let i = 0; i < this.h.length; i += 1) {
+      const d = Math.abs(i * STEP - x)
+      if (d > radius * 1.5) continue
+      const left = smooth(clamp((d - radius) / (radius * 0.5), 0, 1))
+      if (left >= this.keep[i]) continue
+      this.limit[i] *= left / this.keep[i]
+      this.keep[i] = left
+      if (this.h[i] > this.limit[i]) { touched ||= this.h[i] > 1; this.h[i] = this.limit[i] }
+      this.dirty = true
+    }
+    return touched
+  }
+
+  save() { if (this.h) memory.set(this.key, { h: this.h, keep: this.keep }) }
+
   grow(dt) {
+    // To'lib bo'lgan qatlam qayta chizilmaydi: telefon shu yerda qotardi.
+    if (this.full) return
+    this.checkAt = (this.checkAt || 0) + dt
+    if (this.checkAt > 1) {
+      this.checkAt = 0
+      let sum = 0, max = 0
+      for (let i = 0; i < this.h.length; i += 1) { sum += this.h[i]; max += this.limit[i] }
+      if (sum >= max * 0.9) { this.full = true; return }
+    }
     const drops = this.width * dt * 0.05
     for (let n = Math.floor(drops) + (Math.random() < drops % 1 ? 1 : 0); n > 0; n -= 1) this.add(rand(0, this.width), rand(0.25, 0.8), rand(8, 26))
   }
@@ -208,7 +255,9 @@ export function startSnow({ zIndex = 60 } = {}) {
   document.body.appendChild(layers.fixed)
 
   let W = 0, H = 0, dpr = 1, dark = null, soft, bokeh, crystals = []
-  let root = null, raf = 0, last = performance.now(), time = 0, scanAt = 0, stopping = 0, paused = false, slow = 0, density = calm ? 0.35 : 1
+  const phone = window.matchMedia('(pointer: coarse)').matches
+  let half = false, rescan = false
+  let root = null, raf = 0, last = performance.now(), time = 0, scanAt = 0, stopping = 0, paused = false, slow = 0, density = calm ? 0.35 : phone ? 0.7 : 1
   const flakes = []
   const puffs = []
   const caps = new Map()
@@ -217,7 +266,7 @@ export function startSnow({ zIndex = 60 } = {}) {
   const resize = () => {
     W = window.innerWidth
     H = window.innerHeight
-    dpr = Math.min(window.devicePixelRatio || 1, W < 700 ? 1.75 : 1.5)
+    dpr = Math.min(window.devicePixelRatio || 1, phone || W < 700 ? 1.25 : 1.5)
     canvas.width = Math.round(W * dpr)
     canvas.height = Math.round(H * dpr)
   }
@@ -257,23 +306,37 @@ export function startSnow({ zIndex = 60 } = {}) {
     return false
   }
 
+  const drop = (el, cap) => { if (!stopping) cap.save(); cap.canvas.remove(); caps.delete(el) }
+  // Karta sahifa manzili va sarlavhasi bilan taniladi; yon menyu, sarlavha va pastki menyu hamma sahifada bitta.
+  const keyOf = (el, seen) => {
+    const tag = el.tagName.toLowerCase()
+    const shared = ['header', 'aside', 'nav'].includes(tag)
+    const name = shared ? tag : `${location.pathname}|${(el.querySelector('h1,h2,h3,b')?.textContent || '').trim().slice(0, 40)}`
+    const n = seen.get(name) || 0
+    seen.set(name, n + 1)
+    return `${name}|${n}`
+  }
+  // Sahifa almashganda yangi kartalar kutib o'tirmasdan, darhol qor bilan chiqadi.
+  const observer = new MutationObserver(() => { rescan = true })
+  observer.observe(document.getElementById('root') || document.body, { childList: true, subtree: true })
+
   const scan = () => {
     paint()
     paused = Boolean(document.querySelector(PAUSE))
     const nextRoot = document.querySelector('[data-snow-root]')
     if (nextRoot !== root) {
       root = nextRoot
-      for (const cap of caps.values()) cap.canvas.remove()
-      caps.clear()
+      for (const [el, cap] of caps) drop(el, cap)
       layers.page.remove()
       if (root) root.appendChild(layers.page)
     }
-    for (const [el, cap] of caps) if (!el.isConnected) { cap.canvas.remove(); caps.delete(el) }
     if (!root || stopping || paused) return
+    const seen = new Map()
     for (const el of root.querySelectorAll(BOXES)) {
+      const key = keyOf(el, seen)
       if (caps.size >= MAX_CAPS) {
         // Ekrandan uzoqlashgan kartalar qatlamini bo'shatamiz.
-        for (const [old, cap] of caps) if (cap.away) { cap.canvas.remove(); caps.delete(old) }
+        for (const [old, cap] of caps) if (cap.away) drop(old, cap)
         if (caps.size >= MAX_CAPS) break
       }
       if (caps.has(el)) continue
@@ -282,7 +345,7 @@ export function startSnow({ zIndex = 60 } = {}) {
       if (el.checkVisibility && !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue
       const style = getComputedStyle(el)
       if ((style.backgroundColor === 'rgba(0, 0, 0, 0)' && style.backgroundImage === 'none') || clipped(el)) continue
-      const cap = new Cap(el, style.position === 'fixed' || style.position === 'sticky')
+      const cap = new Cap(el, style.position === 'fixed' || style.position === 'sticky', key)
       cap.radiusOf = Math.min(parseFloat(style.borderTopLeftRadius) || 0, 34)
       layers[cap.fixed ? 'fixed' : 'page'].appendChild(cap.canvas)
       caps.set(el, cap)
@@ -291,8 +354,10 @@ export function startSnow({ zIndex = 60 } = {}) {
 
   const place = () => {
     const origin = root?.getBoundingClientRect()
-    for (const cap of caps.values()) {
-      const rect = cap.el.getBoundingClientRect()
+    for (const [el, cap] of caps) {
+      // Eski sahifaning qori havoda osilib qolmasin.
+      if (!el.isConnected) { drop(el, cap); continue }
+      const rect = el.getBoundingClientRect()
       cap.away = !rect.width || rect.bottom < -300 || rect.top > H + 300
       cap.left = rect.left
       cap.top = rect.top
@@ -310,14 +375,15 @@ export function startSnow({ zIndex = 60 } = {}) {
 
   const frame = (now) => {
     raf = requestAnimationFrame(frame)
+    if (now - last < (half ? 30 : 12)) return // 90/120 Hz ekranda ortiqcha kadr chizilmaydi
     const raw = (now - last) / 1000
     last = now
     const dt = Math.min(raw, 0.05)
     time += dt
     // Qurilma ulgurmasa, qor siyraklashadi (qaytib ko'paymaydi).
     if (raw < 0.2) slow = slow * 0.96 + raw * 0.04
-    if (slow > 0.027 && density > 0.35) { density -= 0.12; slow = 0.016 }
-    if (now - scanAt > 450) { scanAt = now; scan() }
+    if (!half && slow > 0.027) { if (density > 0.35) density -= 0.12; else half = true; slow = 0.016 }
+    if (now - scanAt > (rescan ? 60 : 450)) { rescan = false; scanAt = now; scan() }
     ctx.setTransform(1, 0, 0, 1, 0, 0)
     ctx.clearRect(0, 0, canvas.width, canvas.height)
     if (paused) return
@@ -397,23 +463,25 @@ export function startSnow({ zIndex = 60 } = {}) {
     pointer.x = event.clientX
     pointer.y = event.clientY
   }
-  // Karta bosilsa, ustidagi qor silkinib to'kiladi.
-  const onDown = (event) => {
-    onMove(event)
+  // Faqat qorning o'ziga tegilsa (bosib yoki surib) tozalanadi; kartaning boshqa joyini bosish qorga ta'sir qilmaydi.
+  const wipe = (event) => {
+    if (stopping || paused) return
     for (const cap of caps.values()) {
-      if (cap.away || !cap.h || !cap.el.contains(event.target)) continue
+      if (cap.away || !cap.h) continue
       const x = event.clientX - cap.left
-      const y = cap.top + cap.surface(x)
-      if (Math.abs(event.clientY - cap.top) > 260) continue
-      cap.add(x, -6, 46)
-      burst(event.clientX, y, 26)
-      break
+      if (x < -10 || x > cap.width + 10 || event.clientY < cap.top - TOP || event.clientY > cap.top + 12) continue
+      if (cap.sweep(x, phone ? 30 : 24)) burst(event.clientX, cap.top + cap.surface(x), 14)
+      cap.save()
+      return
     }
   }
+  const onDown = (event) => { onMove(event); wipe(event) }
+  const onDrag = (event) => { onMove(event); if (event.buttons) wipe(event) }
   function destroy() {
     cancelAnimationFrame(raf)
+    observer.disconnect()
     window.removeEventListener('resize', resize)
-    window.removeEventListener('pointermove', onMove)
+    window.removeEventListener('pointermove', onDrag)
     window.removeEventListener('pointerdown', onDown)
     canvas.remove()
     layers.page.remove()
@@ -424,12 +492,18 @@ export function startSnow({ zIndex = 60 } = {}) {
   resize()
   paint()
   window.addEventListener('resize', resize)
-  window.addEventListener('pointermove', onMove, { passive: true })
+  window.addEventListener('pointermove', onDrag, { passive: true })
   window.addEventListener('pointerdown', onDown, { passive: true })
   raf = requestAnimationFrame(frame)
   return {
     // Birdan yo'qolmaydi: havodagi qor tushib bo'ladi, kartalardagisi eriydi.
-    stop: () => { if (!stopping) stopping = performance.now() },
+    stop: () => {
+      if (stopping) return
+      stopping = performance.now()
+      // O'zi o'chirsa hammasi eriydi, keyingi safar qor yangidan yig'iladi.
+      memory.clear()
+      try { sessionStorage.removeItem(SINCE) } catch { /* xotira yopiq */ }
+    },
     destroy,
   }
 }
