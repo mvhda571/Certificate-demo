@@ -1,0 +1,102 @@
+{
+ "1": [
+  ["Number of divisors (n = pᵃqᵇ)","(a + 1)(b + 1)"],
+  ["Fermat’s little theorem","aᵖ⁻¹ ≡ 1 (mod p), the number a is not divisible by p"],
+  ["Modulus of a complex number","√(a² + b²)"],
+  ["De Moivre’s formula","zⁿ = rⁿ(cos nφ + i·sin nφ)"],
+  ["HCF and LCM","Their product is equal to a·b"],
+  ["i²⁰²⁶ = ?","−1"],
+  ["|3 − 4i| = ?","5"],
+  ["What is the last digit of 7⁴?","1"]
+ ],
+ "2": [
+  ["x₁² + x₂²","(x₁ + x₂)² − 2x₁x₂"],
+  ["Minimum of |x − a| + |x − b|","|a − b|"],
+  ["Cauchy’s inequality","(a + b)/2 ≥ √(ab), a, b ≥ 0"],
+  ["Condition for two positive roots","D ≥ 0, the sum > 0, the product > 0"],
+  ["√f = g","g ≥ 0 and f = g²"],
+  ["How many integer solutions does |x| < 3 have?","5"],
+  ["What is the sum of the roots of x² − 5x + 1 = 0?","5"],
+  ["Which condition must not be forgotten in √f = g?","g ≥ 0"]
+ ],
+ "3": [
+  ["sin2α","2sinα·cosα"],
+  ["Amplitude of the auxiliary angle","√(a² + b²)"],
+  ["arcsin x + arccos x","π/2"],
+  ["1 + tan²α","1/cos²α"],
+  ["Solution of cosx = a","x = ±arccos a + 2πn"],
+  ["sin(π − α) = ?","sinα"],
+  ["tan45° = ?","1"],
+  ["What is the period of cos2x?","π"]
+ ],
+ "4": [
+  ["Sum of an arithmetic progression","(a₁ + aₙ)n/2"],
+  ["Infinitely decreasing geometric sum","b₁/(1 − q)"],
+  ["Change of base","logₐb = log_c b/log_c a"],
+  ["Compound interest","S₀(1 + r)ⁿ"],
+  ["1² + … + n²","n(n + 1)(2n + 1)/6"],
+  ["log₂32 = ?","5"],
+  ["1 + 1/2 + 1/4 + … = ?","2"],
+  ["3^(log₃7) = ?","7"]
+ ],
+ "5": [
+  ["Equation of a tangent","y = f(x₀) + f′(x₀)(x − x₀)"],
+  ["Derivative of a composite function","f′(g(x))·g′(x)"],
+  ["f″ > 0","The graph is concave up (cup-shaped)"],
+  ["L’Hôpital’s rule","For 0/0 or ∞/∞ lim f/g = lim f′/g′"],
+  ["Derivative of a quotient","(u′v − uv′)/v²"],
+  ["(e²ˣ)′ = ?","2e²ˣ"],
+  ["How does the sign of f′ change at a minimum?","From negative to positive"],
+  ["(x·lnx)′ = ?","lnx + 1"]
+ ],
+ "6": [
+  ["Newton–Leibniz","F(b) − F(a)"],
+  ["Integration by parts","uv − ∫v du"],
+  ["Volume of a solid of revolution","π∫f²(x)dx"],
+  ["Odd function, symmetrical interval","The integral is 0"],
+  ["Average value","∫f dx/(b − a)"],
+  ["∫₀^π sinx dx = ?","2"],
+  ["∫₋₁¹ x³dx = ?","0"],
+  ["∫₁ᵉ dx/x = ?","1"]
+ ],
+ "7": [
+  ["Cₙᵏ","n!/(k!(n − k)!)"],
+  ["“At least one”","1 − P(none)"],
+  ["Bayes’ formula","P(H|A) = P(H)·P(A|H)/P(A)"],
+  ["Bernoulli’s formula","Cₙᵏpᵏ(1 − p)ⁿ⁻ᵏ"],
+  ["Variance","E(X²) − (E(X))²"],
+  ["C₅² = ?","10"],
+  ["What is the probability of a sum of 7 on two dice?","1/6"],
+  ["What is the sum of the coefficients of (a + b)⁴?","16"]
+ ],
+ "8": [
+  ["r in a right-angled triangle","(a + b − c)/2"],
+  ["Tangent and secant","t² = external part · whole secant"],
+  ["Median m_a","½√(2b² + 2c² − a²)"],
+  ["Scalar product 0","The vectors are perpendicular"],
+  ["Volume of similar solids","In the ratio k³"],
+  ["What is r in the triangle 6, 8, 10?","2"],
+  ["What is the inscribed angle that rests on a semicircle?","90°"],
+  ["If the radius of a sphere increases 2 times, what happens to its volume?","8 times"]
+ ],
+ "9": [
+  ["Union of two sets","n(A) + n(B) − n(A∩B)"],
+  ["Graph of an inverse function","Symmetrical about the straight line y = x"],
+  ["Vertex of a parabola","x₀ = −b/(2a)"],
+  ["f(x − a)","The graph shifts to the right by a"],
+  ["Contrapositive","“If not B, then not A”"],
+  ["Is x³ even or odd?","Odd"],
+  ["How many subsets does a set with 4 elements have?","16"],
+  ["What is the period of cos2x?","π"]
+ ],
+ "10": [
+  ["Time of working together","1/t = 1/t₁ + 1/t₂"],
+  ["Mixture equation","m₁c₁ + m₂c₂ = (m₁ + m₂)c"],
+  ["Reducing to a quadratic","t = aˣ, t > 0"],
+  ["Speed of the current","(v_downstream − v_upstream)/2"],
+  ["A rise of 10% and another 10%","1.1² = 1.21, that is, 21%"],
+  ["3ˣ = 81?","4"],
+  ["log₅(x) = 2?","25"],
+  ["By what percentage must a price that has risen by 25% fall to return to its old level?","20%"]
+ ]
+}

@@ -1,0 +1,122 @@
+{"topics": {
+ "1": [
+  {"q":"What is the last digit of 3²⁰²⁶?","o":["1","3","9","7"],"a":2,"e":"2026 = 4·506 + 2, 3² = 9."},
+  {"q":"What is the number of natural divisors of 600?","o":["12","24","20","18"],"a":1,"e":"2³·3·5²: 4·2·3."},
+  {"q":"What is the remainder when 5¹⁰⁰ is divided by 11?","o":["1","5","10","0"],"a":0,"e":"5¹⁰ ≡ 1 (mod 11)."},
+  {"q":"How many zeros does 50! end with?","o":["10","11","13","12"],"a":3,"e":"10 + 2."},
+  {"q":"What is |(1 + 2i)(2 − i)| equal to?","o":["5","25","3","4"],"a":0,"e":"√5·√5 = 5."},
+  {"q":"HCF = 6, LCM = 180, one of the numbers is 36. What is the other?","o":["90","30","18","60"],"a":1,"e":"6·180/36 = 30."},
+  {"q":"What is the last digit of 7²⁰²⁵?","o":["9","1","3","7"],"a":3,"e":"2025 = 4·506 + 1."},
+  {"q":"What is LCM(12, 18, 20)?","o":["90","360","180","60"],"a":2,"e":"2²·3²·5."},
+  {"q":"(2 + 3i)(2 − 3i) = ?","o":["4","13","−5","12"],"a":1,"e":"4 + 9."},
+  {"q":"What is 0.(36) as a common fraction?","o":["4/11","9/25","3/11","36/100"],"a":0,"e":"36/99."}
+ ],
+ "2": [
+  {"q":"What is x₁² + x₂² for x² − 7x + 5 = 0?","o":["44","49","59","39"],"a":3,"e":"49 − 10 = 39."},
+  {"q":"What is the sum of the roots of |2x − 1| = 7?","o":["−3","7","1","4"],"a":2,"e":"4 and −3."},
+  {"q":"What must a be for x² + 6x + a = 0 to have one root?","o":["6","36","−9","9"],"a":3,"e":"36 − 4a = 0."},
+  {"q":"What is the smallest value of |x + 2| + |x − 3|?","o":["6","0","5","1"],"a":2,"e":"|−2 − 3| = 5."},
+  {"q":"What is the root of the equation √(x + 7) = x − 5?","o":["2","9","11","7"],"a":1,"e":"x² − 11x + 18 = 0; from x ≥ 5 it is 9."},
+  {"q":"How many integer solutions does (x − 3)/(x + 2) < 0 have?","o":["4","6","3","5"],"a":0,"e":"−2 < x < 3: −1, 0, 1, 2."},
+  {"q":"In x² − 10x + c = 0, x₁ − x₂ = 4. What is c?","o":["25","21","24","16"],"a":1,"e":"x = 7 and 3."},
+  {"q":"How many integer solutions does |x − 2| ≤ 3 have?","o":["5","3","7","6"],"a":2,"e":"From −1 to 5."},
+  {"q":"Which values can x not take in 2/x + 1/(x + 1)?","o":["0 and −1","0 and 1","only 0","1 and −1"],"a":0,"e":"The denominator must not be zero."},
+  {"q":"If a + b = 10 (a, b > 0), what is the greatest value of ab?","o":["20","24","100","25"],"a":3,"e":"a = b = 5."}
+ ],
+ "3": [
+  {"q":"What is the greatest value of 5sinx − 12cosx?","o":["13","17","7","12"],"a":0,"e":"√(25 + 144) = 13."},
+  {"q":"If sinα − cosα = 0.6, what is sin2α?","o":["0.36","0.8","−0.64","0.64"],"a":3,"e":"1 − sin2α = 0.36."},
+  {"q":"How many roots does the equation sin2x = cosx have in [0; 2π)?","o":["3","1","4","2"],"a":2,"e":"cosx = 0: 2 roots; sinx = 1/2: 2 roots."},
+  {"q":"If cosα = 0.8, what is cos2α?","o":["1.6","0.28","0.36","0.64"],"a":1,"e":"2·0.64 − 1."},
+  {"q":"What is sin75° + sin15° equal to?","o":["$\\frac{\\sqrt6}{2}$","1","$\\frac{\\sqrt2}{2}$","$\\frac{\\sqrt3}{2}$"],"a":0,"e":"2sin45°·cos30° = √6/2."},
+  {"q":"If tanα = 2, what is sin2α?","o":["1","0.8","0.6","0.4"],"a":1,"e":"2·2/(1 + 4) = 0.8."},
+  {"q":"What is sin120° · tan60° equal to?","o":["3","1","1.5","0.5"],"a":2,"e":"√3/2·√3."},
+  {"q":"cosα = −0.6, α is in quadrant II. What is sinα?","o":["0.6","−0.8","0.4","0.8"],"a":3,"e":"√(1 − 0.36)."},
+  {"q":"What is sin²15° + cos²15° + tan45°?","o":["1.5","1","0","2"],"a":3,"e":"1 + 1."},
+  {"q":"How many roots does 2sinx = 1 have in [0; 2π]?","o":["3","1","2","4"],"a":2,"e":"π/6 and 5π/6."}
+ ],
+ "4": [
+  {"q":"a₁ = 5, d = 4. What is S₂₀?","o":["900","860","810","81"],"a":1,"e":"a₂₀ = 81; (5 + 81)·10."},
+  {"q":"b₁ = 3, q = 2. What is the sum of the first 6 terms?","o":["189","96","192","381"],"a":0,"e":"3(64 − 1)."},
+  {"q":"What is the infinite sum 18 + 6 + 2 + …?","o":["26","54","36","27"],"a":3,"e":"18/(1 − 1/3)."},
+  {"q":"What is log₄8 equal to?","o":["1.5","2","0.5","3"],"a":0,"e":"3/2."},
+  {"q":"If lg2 = a, lg5 = ?","o":["a/2","1 − a","5a","1 + a"],"a":1,"e":"lg(10/2) = 1 − lg2."},
+  {"q":"1² + 2² + … + 20² = ?","o":["44 100","2890","2870","2100"],"a":2,"e":"20·21·41/6."},
+  {"q":"What is the 6th term of 2, 6, 18, …?","o":["486","162","324","1458"],"a":0,"e":"2·3⁵."},
+  {"q":"a₅ = 20, a₁₀ = 45. What is d?","o":["9","4","25","5"],"a":3,"e":"25/5."},
+  {"q":"log₂(log₃81) = ?","o":["4","3","2","1"],"a":2,"e":"log₂4."},
+  {"q":"What is the sum of the even numbers from 1 to 100?","o":["5050","2550","2500","2600"],"a":1,"e":"2·(50·51/2)."}
+ ],
+ "5": [
+  {"q":"What is the (local) maximum value of f = x³ − 12x?","o":["16","2","−16","8"],"a":0,"e":"x = −2: −8 + 24 = 16."},
+  {"q":"What is the gradient of the tangent to y = x³ − 2x at x₀ = 2?","o":["8","10","4","12"],"a":1,"e":"3·4 − 2."},
+  {"q":"If f = sin3x, what is f′(0)?","o":["−3","1","3","0"],"a":2,"e":"3cos0 = 3."},
+  {"q":"What is the greatest area of a rectangle with a perimeter of 40?","o":["96","80","400","100"],"a":3,"e":"A 10×10 square."},
+  {"q":"What is lim(x→0) sin5x/(2x) equal to?","o":["5","2.5","1","0.4"],"a":1,"e":"5/2."},
+  {"q":"How many points of inflection does f = x⁴ − 4x³ have?","o":["3","1","2","0"],"a":2,"e":"f″ = 12x(x − 2) changes sign at two points."},
+  {"q":"f = 5x⁴ − 2x, what is f′(1)?","o":["18","5","20","3"],"a":0,"e":"20 − 2."},
+  {"q":"s = t³ − 6t² + 9t. When does the body stop for the first time (s)?","o":["6","2","3","1"],"a":3,"e":"3(t − 1)(t − 3) = 0."},
+  {"q":"On which interval does f = x² − 8x + 3 decrease?","o":["(−∞; 4)","(−∞; 8)","(4; ∞)","(0; 3)"],"a":0,"e":"f′ = 2x − 8 < 0."},
+  {"q":"If f = ln(3x), what is f′(2)?","o":["1/6","0.5","1.5","3"],"a":1,"e":"1/x."}
+ ],
+ "6": [
+  {"q":"What is ∫₀³ x² dx equal to?","o":["3","6","9","27"],"a":2,"e":"27/3."},
+  {"q":"What is the area bounded by y = 4 − x² and Ox (as a fraction in thirds)?","o":["8","64/3","16/3","32/3"],"a":3,"e":"4³/6 = 32/3."},
+  {"q":"∫₀¹ (2x + 1)³ dx = ?","o":["10","80","5","20"],"a":0,"e":"(81 − 1)/8."},
+  {"q":"v = 4t m/s. What is the distance in the first 5 s, m?","o":["100","20","25","50"],"a":3,"e":"2t² = 50."},
+  {"q":"What is the average value of f = x² on [0; 3]?","o":["9","3","4.5","1.5"],"a":1,"e":"9/3 = 3."},
+  {"q":"∫₋₂² (x³ + 3) dx = ?","o":["8","0","12","6"],"a":2,"e":"x³ is odd — 0, 3·4 = 12."},
+  {"q":"∫₁² (3x² + 1)dx = ?","o":["9","8","7","12"],"a":1,"e":"x³ + x: 10 − 2."},
+  {"q":"∫₀^π/2 cosx dx = ?","o":["π","0","2","1"],"a":3,"e":"sin(π/2)."},
+  {"q":"What is the area between y = x³, Ox and x = 2?","o":["4","16","2","8"],"a":0,"e":"16/4."},
+  {"q":"F′ = 2x, F(1) = 5. What is F(3)?","o":["14","11","13","9"],"a":2,"e":"x² + 4."}
+ ],
+ "7": [
+  {"q":"In how many ways can a pair on duty be chosen from 10 people?","o":["45","90","20","100"],"a":0,"e":"C₁₀² = 45."},
+  {"q":"How many 3-digit numbers can be made from the digits 0, 1, 2, 3 (without repetition)?","o":["12","27","18","24"],"a":2,"e":"3·3·2."},
+  {"q":"Two marksmen hit with probabilities 0.8 and 0.7. What is the probability that at least one hits?","o":["0.75","0.94","0.56","1.5"],"a":1,"e":"1 − 0.2·0.3."},
+  {"q":"What is the coefficient of x³ in the expansion of (x + 2)⁵?","o":["10","20","80","40"],"a":3,"e":"C₅²·2² = 40."},
+  {"q":"What is the variance of the numbers 2, 4, 4, 6?","o":["8","4","1","2"],"a":3,"e":"The mean is 4; (4 + 0 + 0 + 4)/4."},
+  {"q":"There are 3 white and 2 black balls in a box. Two were taken one after the other (without replacement). What is the probability that both are white?","o":["0.36","0.3","0.1","0.6"],"a":1,"e":"3/5·2/4."},
+  {"q":"In how many ways can 6 people stand in a row?","o":["720","36","120","6"],"a":0,"e":"6!."},
+  {"q":"12 people shook hands with each other once. How many handshakes were there?","o":["132","144","66","24"],"a":2,"e":"C₁₂²."},
+  {"q":"A die was rolled. What is the probability of getting a prime number?","o":["2/3","1/3","1/2","1/6"],"a":2,"e":"2, 3, 5."},
+  {"q":"What is the median of 3, 5, 7, 9, 11?","o":["35","7","9","5"],"a":1,"e":"The middle number."}
+ ],
+ "8": [
+  {"q":"What is the radius of the circle inscribed in a triangle with sides 5, 12, 13?","o":["2","2.5","3","6.5"],"a":0,"e":"(5 + 12 − 13)/2."},
+  {"q":"If a(2; −1; 3), b(4; k; 1) are perpendicular, what is k?","o":["5","−11","8","11"],"a":3,"e":"8 − k + 3 = 0."},
+  {"q":"The sides are 7 and 8, the angle between them is 60°. What is the square of the third side?","o":["57","113","169","85"],"a":0,"e":"49 + 64 − 56."},
+  {"q":"The external part of a secant is 4, the internal part is 5. What is the length of the tangent?","o":["5","6","4.5","9"],"a":1,"e":"4·9 = 36."},
+  {"q":"What is the volume of a regular quadrilateral pyramid with a base side of 6 and a height of 4?","o":["24","144","48","72"],"a":2,"e":"36·4/3."},
+  {"q":"What is the lateral surface area of the same pyramid (base 6, height 4)?","o":["48","72","96","60"],"a":3,"e":"The slant height is 5: 4·6·5/2."},
+  {"q":"What is the volume of a sphere of radius 3 (in units of π)?","o":["36","12","27","108"],"a":0,"e":"4·27/3."},
+  {"q":"What is the interior angle of a regular hexagon, °?","o":["60","108","120","135"],"a":2,"e":"180·4/6."},
+  {"q":"The sides of a triangle are 3, 4, 6. What kind of triangle is it?","o":["Acute-angled","Right-angled","It does not exist","Obtuse-angled"],"a":3,"e":"9 + 16 < 36."},
+  {"q":"A cylinder R = 2, h = 5. What is its lateral surface area (in units of π)?","o":["10","20","28","40"],"a":1,"e":"2·2·5."}
+ ],
+ "9": [
+  {"q":"If f(x) = 3x − 2, g(x) = x², what is f(g(2))?","o":["4","8","16","10"],"a":3,"e":"g(2) = 4, 3·4 − 2."},
+  {"q":"How many subsets does a set with 5 elements have?","o":["16","10","32","25"],"a":2,"e":"2⁵."},
+  {"q":"What is the smallest value of y = x² − 6x + 11?","o":["2","11","3","−2"],"a":0,"e":"(x − 3)² + 2."},
+  {"q":"Out of 40 people 25 know English, 20 know Russian, 3 know neither. How many know both?","o":["12","8","15","5"],"a":1,"e":"25 + 20 − 37."},
+  {"q":"What is the domain of y = lg(x − 4)?","o":["(−∞; 4)","[4; ∞)","(0; ∞)","(4; ∞)"],"a":3,"e":"x − 4 > 0."},
+  {"q":"Which function is even?","o":["x³","x² + cosx","x + sinx","x² + x"],"a":1,"e":"f(−x) = f(x)."},
+  {"q":"What is the greatest value of y = 5 − 2cosx?","o":["10","3","7","5"],"a":2,"e":"At cosx = −1 it is 5 + 2."},
+  {"q":"What is the value at x = 10 of the inverse of the function f(x) = 2x + 6?","o":["2","5","26","8"],"a":0,"e":"(10 − 6)/2."},
+  {"q":"Which is the negation of “Every pupil came”?","o":["Everyone did not come","No one came","One pupil came","At least one pupil did not come"],"a":3,"e":"A universal statement is refuted by one example."},
+  {"q":"What is the smallest positive period of y = tan4x (in units of π)?","o":["4","1/4","2","1/2"],"a":1,"e":"π/4."}
+ ],
+ "10": [
+  {"q":"What is the root of the equation 2^(x+1) = 32?","o":["5","16","4","3"],"a":2,"e":"x + 1 = 5."},
+  {"q":"What is the sum of the roots of 9ˣ − 10·3ˣ + 9 = 0?","o":["2","10","0","9"],"a":0,"e":"x = 0 and x = 2."},
+  {"q":"What is the root of log₃(2x − 1) = 2?","o":["4","5","9","3.5"],"a":1,"e":"2x − 1 = 9."},
+  {"q":"Two workers do a job in 10 and 15 days. In how many days together?","o":["25","5","12.5","6"],"a":3,"e":"1/10 + 1/15 = 1/6."},
+  {"q":"The price rose by 30%, then fell by 10%. What is the total change, %?","o":["17","20","13","27"],"a":0,"e":"1.3·0.9 = 1.17."},
+  {"q":"100 g of salt water (30%) was added to 400 g of a 5% solution. What is the new percentage?","o":["12","17.5","10","35"],"a":2,"e":"(20 + 30)/500."},
+  {"q":"Two cars 180 km apart set off towards each other at 50 and 70 km/h. After how many hours will they meet?","o":["2","9","1.5","3"],"a":2,"e":"180/120."},
+  {"q":"What is the root of lg x + lg(x + 3) = 1?","o":["−5","7","5","2"],"a":3,"e":"x² + 3x − 10 = 0, x > 0."},
+  {"q":"What is the solution of (1/2)ˣ > 8?","o":["x > −3","x < −3","x < 3","x > 3"],"a":1,"e":"The base is less than 1, the sign changes."},
+  {"q":"Catching up: in how many hours does a car at 60 km/h reach a car at 45 km/h that is 30 km ahead?","o":["2","3","1","0.5"],"a":0,"e":"30/15."}
+ ]
+}}
