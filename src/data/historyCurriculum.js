@@ -5,9 +5,19 @@ const grades = {
   5: { period: 'Tarixdan hikoyalar', count: 52 },
 }
 
-export const historyGrades = Object.fromEntries(Object.entries(grades).map(([grade, data]) => {
-  const lessons = historyPdfNotes[grade].map((item, index) => ({ ...item, id: index + 1, pages: item.pages || index + 1 }))
+const buildGrades = (notes = {}, period) => Object.fromEntries(Object.entries(grades).map(([grade, data]) => {
+  const lessons = historyPdfNotes[grade].map((item, index) => ({ ...item, ...notes[grade]?.[index], id: index + 1, pages: item.pages || index + 1 }))
   return [grade, {
-    ...data, grade: Number(grade), pdf: `/textbooks/tarix-${grade}.pdf`, lessons,
+    ...data, period: period || data.period, grade: Number(grade), pdf: `/textbooks/tarix-${grade}.pdf`, lessons,
   }]
 }))
+
+export const historyGrades = buildGrades()
+
+// Tarjimalar katta bo'lgani uchun faqat kerakli til tanlanganda yuklanadi.
+const translations = {
+  ru: () => import('./historyPdfNotes.ru.json').then(module => buildGrades(module.default, 'Рассказы из истории')),
+  en: () => import('./historyPdfNotes.en.json').then(module => buildGrades(module.default, 'Stories from History')),
+}
+
+export const loadHistoryGrades = async lang => (translations[lang] ? translations[lang]() : historyGrades)

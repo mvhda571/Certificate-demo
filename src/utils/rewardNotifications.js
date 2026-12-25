@@ -1,18 +1,19 @@
+import i18n from 'i18next'
 import { toast } from 'sonner'
 
 const options = { duration: 3800 }
 
 export const notifyStreak = (days) => {
-  toast.success(`Tabriklaymiz! ${days} kunlik Streak berildi! 🔥`, {
+  toast.success(i18n.t('ui.toast.streak', { days }), {
     ...options,
     id: 'daily-streak',
-    description: 'Bugungi o‘quv maqsadingiz bajarildi.',
+    description: i18n.t('ui.toast.streakText'),
   })
 }
 
 export const notifyTestReward = (percent, xp) => {
-  toast.success(`Test natijasi: ${percent}/100! Sizga +${xp} XP taqdim etildi! 🏆`, {
+  toast.success(i18n.t('ui.toast.reward', { percent, xp }), {
     ...options,
-    description: 'Natija va XP balansingiz saqlandi.',
+    description: i18n.t('ui.toast.rewardText'),
   })
 }

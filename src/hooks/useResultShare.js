@@ -1,4 +1,5 @@
 import { useCallback, useState } from 'react'
+import i18n from 'i18next'
 import { toPng } from 'html-to-image'
 
 /**
@@ -35,7 +36,7 @@ export function useResultShare(ref, fileName = 'natija') {
       const blob = await (await fetch(dataUrl)).blob()
       const file = new File([blob], `${fileName}.png`, { type: 'image/png' })
       if (navigator.canShare?.({ files: [file] })) {
-        await navigator.share({ files: [file], title: 'Mening natijam', text })
+        await navigator.share({ files: [file], title: i18n.t('ui.share.title'), text })
         return
       }
       // Ulashish API qo'llamaydigan brauzerlarda rasm yuklab olinadi —

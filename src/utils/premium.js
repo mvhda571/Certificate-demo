@@ -1,30 +1,9 @@
 // Pro obuna (karta orqali to'lov) uchun umumiy yordamchilar: server xato kodlari matni va chek rasmini siqish.
 
-const ERROR_TEXT = {
-  unauthenticated: 'Avval tizimga kiring.',
-  forbidden: 'Bu amal faqat administrator uchun.',
-  origin_not_allowed: 'So‘rov boshqa saytdan yuborilgan.',
-  invalid_card: 'Karta tanlanmagan yoki u endi faol emas.',
-  invalid_receipt: 'Chek rasmi o‘qilmadi. JPG yoki PNG skrinshot yuboring.',
-  invalid_receipt_size: 'Chek rasmi juda kichik yoki juda katta.',
-  request_too_large: 'Rasm juda katta. Boshqa skrinshot yuboring.',
-  request_pending: 'Oldingi so‘rovingiz hali ko‘rib chiqilmoqda.',
-  too_many_requests: 'Bugun juda ko‘p so‘rov yubordingiz. Ertaga qayta urinib ko‘ring.',
-  request_not_pending: 'Bu so‘rov allaqachon ko‘rib chiqilgan.',
-  reject_reason_required: 'Rad etish sababini yozing.',
-  invalid_card_number: 'Karta raqami 16 ta raqamdan iborat bo‘lishi kerak.',
-  invalid_holder_name: 'Karta egasining ismini to‘liq yozing.',
-  invalid_bank: 'Bank nomi juda uzun.',
-  card_not_found: 'Karta topilmadi. Sahifani yangilab, boshqa kartani tanlang.',
-  backend_not_configured: 'Xizmat vaqtincha ishlamayapti. Bir necha daqiqadan keyin qayta urinib ko‘ring.',
-  invalid_avatar: 'Rasm o‘qilmadi. JPG yoki PNG rasm tanlang.',
-  invalid_access_update: 'Kunlar soni noto‘g‘ri.',
-  user_not_found: 'Foydalanuvchi topilmadi. Ro‘yxatni yangilang.',
-  invalid_feedback_update: 'Javob matni juda qisqa yoki juda uzun.',
-}
+import i18n from 'i18next'
 
 export function premiumErrorText(code) {
-  return ERROR_TEXT[code] || 'Amalni bajarib bo‘lmadi. Sahifani yangilab qayta urinib ko‘ring; takrorlansa, “Adminga yozish” orqali xabar bering.'
+  return i18n.t(`errors.premium.${code}`, { defaultValue: i18n.t('errors.premium.default') })
 }
 
 const MAX_SIDE = 1400

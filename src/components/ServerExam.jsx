@@ -23,6 +23,7 @@ export function SingleQuestion({ question, value, onChange, detail }) {
 }
 
 function MatchingQuestion({ question, value = [], onChange, detail }) {
+  const { t } = useTranslation()
   return <div className="mt-3 space-y-3">
     <ol className="grid gap-1 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">{question.options.map((option, i) => <li key={i}><b>{LETTERS[i]}.</b> <MathText text={option}/></li>)}</ol>
     {question.prompts.map((prompt, i) => {
@@ -34,31 +35,33 @@ function MatchingQuestion({ question, value = [], onChange, detail }) {
           <option value="">—</option>
           {question.options.map((_, optionIndex) => <option key={optionIndex} value={optionIndex}>{LETTERS[optionIndex]}</option>)}
         </select>
-        {detail && !ok && <span className="w-full text-xs font-bold text-emerald-700 dark:text-emerald-300">To‘g‘ri: {LETTERS[detail.answer[i]]}</span>}
+        {detail && !ok && <span className="w-full text-xs font-bold text-emerald-700 dark:text-emerald-300">{t('ui.exam.correct')}: {LETTERS[detail.answer[i]]}</span>}
       </label>
     })}
   </div>
 }
 
-const PLACEHOLDERS = { text: 'Javobni yozing', math: 'Masalan: 5/6, 2+3√5 yoki π/3' }
+const PLACEHOLDERS = { text: 'ui.exam.phText', math: 'ui.exam.phMath' }
 
 function OpenQuestion({ question, value, onChange, detail }) {
+  const { t } = useTranslation()
   const parts = question.parts?.length ? question.parts : [{ label: '', text: '' }]
   const values = Array.isArray(value) ? value : [value ?? '']
-  return <div className="mt-3 space-y-2">{question.type === 'written' && <p className="rounded-xl bg-slate-50 px-3 py-2 text-xs leading-5 text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">Yechimni qog‘ozda to‘liq yozing, bu yerga har bandning yakuniy javobini kiriting. Haqiqiy imtihonda yechim yo‘li ham baholanadi: test tugagach namunaviy yechim bilan solishtiring.</p>}{parts.map((part, i) => <label key={i} className="block text-sm">
-    {part.label && <b className="mr-2">{part.label})</b>}{part.text && <MathText text={part.text}/>}{question.type === 'written' && <span className="ml-1 text-xs text-slate-500">({question.weights[i]} ball)</span>}
-    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder={PLACEHOLDERS[question.hint] || 'Masalan: 12, -3 yoki 5/6'} maxLength={200}
+  return <div className="mt-3 space-y-2">{question.type === 'written' && <p className="rounded-xl bg-slate-50 px-3 py-2 text-xs leading-5 text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">{t('ui.exam.writtenHint')}</p>}{parts.map((part, i) => <label key={i} className="block text-sm">
+    {part.label && <b className="mr-2">{part.label})</b>}{part.text && <MathText text={part.text}/>}{question.type === 'written' && <span className="ml-1 text-xs text-slate-500">({t('ui.exam.points', { count: question.weights[i] })})</span>}
+    <input disabled={Boolean(detail)} value={detail ? detail.selected[i] : values[i] ?? ''} onChange={event => { const next = [...values]; next[i] = event.target.value; onChange(parts.length === 1 ? next[0] : next) }} placeholder={t(PLACEHOLDERS[question.hint] || 'ui.exam.phNumber')} maxLength={200}
       className={`mt-1 w-full rounded-xl border px-3 py-2 dark:bg-slate-900 ${detail ? (detail.partsCorrect?.[i] ?? detail.correct ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10' : 'border-red-400 bg-red-50 dark:bg-red-500/10') : 'border-slate-300 dark:border-slate-600'}`}/>
-    {question.hint === 'math' && !detail && <span className="mt-1 flex gap-2">{['√', 'π', '^'].map(sign => <button type="button" key={sign} aria-label={`${sign} belgisini qo‘shish`} onClick={event => { const next = [...values]; next[i] = `${values[i] ?? ''}${sign}`; onChange(parts.length === 1 ? next[0] : next); event.currentTarget.closest('label').querySelector('input').focus() }} className="rounded-lg border border-slate-300 px-3 py-1 font-semibold dark:border-slate-600">{sign}</button>)}</span>}
+    {question.hint === 'math' && !detail && <span className="mt-1 flex gap-2">{['√', 'π', '^'].map(sign => <button type="button" key={sign} aria-label={t('ui.exam.addSign', { sign })} onClick={event => { const next = [...values]; next[i] = `${values[i] ?? ''}${sign}`; onChange(parts.length === 1 ? next[0] : next); event.currentTarget.closest('label').querySelector('input').focus() }} className="rounded-lg border border-slate-300 px-3 py-1 font-semibold dark:border-slate-600">{sign}</button>)}</span>}
   </label>)}</div>
 }
 
 function EssayQuestion({ value = '', onChange, detail }) {
+  const { t } = useTranslation()
   const text = detail ? detail.selected || '' : value
   const words = text.trim() ? text.trim().split(/\s+/).length : 0
   return <div className="mt-3">
-    <textarea aria-label="Esse matni" rows={12} maxLength={5000} disabled={Boolean(detail)} value={text} onChange={event => onChange(event.target.value)} placeholder="Esseni shu yerga yozing" className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm leading-6 dark:border-slate-600 dark:bg-slate-900"/>
-    <p className="mt-1 text-xs text-slate-500">{words} so‘z. Esse avtomatik baholanmaydi va umumiy ballga qo‘shilmaydi.</p>
+    <textarea aria-label={t('ui.exam.essayLabel')} rows={12} maxLength={5000} disabled={Boolean(detail)} value={text} onChange={event => onChange(event.target.value)} placeholder={t('ui.exam.essayPh')} className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm leading-6 dark:border-slate-600 dark:bg-slate-900"/>
+    <p className="mt-1 text-xs text-slate-500">{t('ui.exam.essayNote', { count: words })}</p>
   </div>
 }
 
@@ -126,7 +129,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
 
   const shell = children => <div ref={scrollRef} className="fixed inset-0 z-[90] overflow-y-auto bg-slate-100 dark:bg-slate-950">{children}</div>
   if (!session) return shell(<div className="mx-auto max-w-xl p-8 text-center">
-    {error ? <><p className="font-semibold text-red-600">{apiErrorText(error)}</p><button type="button" onClick={onClose} className="btn-secondary mt-4">Yopish</button></> : <p className="text-slate-500">Savollar yuklanmoqda…</p>}
+    {error ? <><p className="font-semibold text-red-600">{apiErrorText(error)}</p><button type="button" onClick={onClose} className="btn-secondary mt-4">{t('ui.close')}</button></> : <p className="text-slate-500">{t('ui.exam.loading')}</p>}
   </div>)
 
   const { questions } = session
@@ -140,9 +143,9 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
     <div className="sticky top-0 z-10 border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
       <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
         <div className="min-w-0"><p className="truncate text-xs font-bold uppercase tracking-wider text-orange-600">{subtitle}</p><h2 className="truncate text-lg font-black">{session.title}</h2></div>
-        {result ? <button type="button" onClick={onClose} className="icon-button" aria-label="Yopish"><FiX/></button> : <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+        {result ? <button type="button" onClick={onClose} className="icon-button" aria-label={t('ui.close')}><FiX/></button> : <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <span className="text-xs font-semibold text-slate-500 sm:text-sm">{answeredCount}/{questions.length}</span>
-          <span role="timer" aria-label="Qolgan vaqt" className={`flex items-center gap-2 rounded-xl px-3 py-2 font-mono text-lg font-black ${remaining !== null && remaining <= 60 ? 'bg-red-50 text-red-600 dark:bg-red-500/10' : 'bg-slate-100 dark:bg-slate-800'}`}><FiClock className="h-4 w-4"/>{formatTime(remaining ?? session.durationSeconds)}</span>
+          <span role="timer" aria-label={t('ui.exam.timeLeft')} className={`flex items-center gap-2 rounded-xl px-3 py-2 font-mono text-lg font-black ${remaining !== null && remaining <= 60 ? 'bg-red-50 text-red-600 dark:bg-red-500/10' : 'bg-slate-100 dark:bg-slate-800'}`}><FiClock className="h-4 w-4"/>{formatTime(remaining ?? session.durationSeconds)}</span>
           {onExit && <button type="button" onClick={() => setConfirm('exit')} className="icon-button" aria-label={t('examUi.exit')}><FiX/></button>}
         </div>}
       </div>
@@ -151,25 +154,25 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
 
     <div className="mx-auto max-w-3xl px-4 pb-16 pt-6">
       {draft && !result && <p role="status" className="mb-3 rounded-xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200">{t('examUi.resumed')}</p>}
-      {!result && <p className="mb-4 text-xs text-slate-500">Vaqt: {Math.round(session.durationSeconds / 60)} daqiqa. Vaqt tugasa test avtomatik yakunlanadi. To‘g‘ri javob va izohlar test yakunlangach ko‘rsatiladi.</p>}
+      {!result && <p className="mb-4 text-xs text-slate-500">{t('ui.exam.info', { minutes: Math.round(session.durationSeconds / 60) })}</p>}
       {result && <div className="mb-8 rounded-3xl bg-white p-6 shadow-sm dark:bg-slate-900">
         <div ref={resultCardRef} className="flex flex-wrap items-center gap-5 bg-white p-1 dark:bg-slate-900">
           <span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-orange-100 text-xl font-black text-orange-600 dark:bg-orange-500/15">{result.maxPoints ? result.points : `${result.earned}/${result.max}`}</span>
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-orange-500">Certificate Academy · {session.title}</p>
-            <p className="text-xl font-black">{result.percent}% · {grade ? `Taxminiy daraja: ${grade}` : 'Taxminan sertifikat darajasiga yetmadi'}</p>
-            <p className="mt-1 text-xs text-slate-500">Taxminiy: haqiqiy imtihonda ball Rasch modeli bo‘yicha hisoblanadi, shuning uchun daraja farq qilishi mumkin. Rasmiy chegaralar 75 ballik shkalada: A+ uchun 70 ball, ya’ni taxminan 93%.</p>
-            <p className="mt-1 text-sm font-semibold text-emerald-600">{result.xpAwarded > 0 ? `+${result.xpAwarded} XP (yangi to‘g‘ri javoblar uchun)` : result.dailyLimit ? 'Bugungi test XP chegarasiga yetildi' : 'XP faqat avvalgi eng yaxshi natijangizdan oshgan to‘g‘ri javoblar uchun beriladi'}</p>
-            {result.timedOut && <p className="mt-1 text-xs font-bold text-red-500">Vaqt tugadi — kechikib yuborilgan javoblar hisobga olinmadi.</p>}
+            <p className="text-xl font-black">{result.percent}% · {grade ? t('ui.exam.grade', { grade }) : t('ui.exam.noGrade')}</p>
+            <p className="mt-1 text-xs text-slate-500">{t('ui.exam.gradeNote')}</p>
+            <p className="mt-1 text-sm font-semibold text-emerald-600">{result.xpAwarded > 0 ? t('ui.exam.xpNew', { xp: result.xpAwarded }) : result.dailyLimit ? t('ui.exam.xpLimit') : t('ui.exam.xpNone')}</p>
+            {result.timedOut && <p className="mt-1 text-xs font-bold text-red-500">{t('ui.exam.timedOut')}</p>}
           </div>
         </div>
-        {result.sections && <div className="mt-5"><p className="text-sm font-bold">Bo‘limlar bo‘yicha natija ({result.points} / {result.maxPoints} ball)</p><ul className="mt-3 space-y-2">{result.sections.map(row => <li key={row.name} className="text-sm"><div className="flex justify-between gap-3"><span>{row.name}</span><b className="shrink-0">{row.earned} / {row.max}</b></div><div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-orange-500" style={{ width: `${row.earned / row.max * 100}%` }}/></div></li>)}</ul></div>}
+        {result.sections && <div className="mt-5"><p className="text-sm font-bold">{t('ui.exam.sections', { points: result.points, max: result.maxPoints })}</p><ul className="mt-3 space-y-2">{result.sections.map(row => <li key={row.name} className="text-sm"><div className="flex justify-between gap-3"><span>{row.name}</span><b className="shrink-0">{row.earned} / {row.max}</b></div><div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-orange-500" style={{ width: `${row.earned / row.max * 100}%` }}/></div></li>)}</ul></div>}
         <ShareResultButtons cardRef={resultCardRef} fileName={`natija-${session.title}`} shareText={`Certificate Academy: ${session.title} — ${result.percent}%`} className="mt-5"/>
-        {weakTopics.length > 0 && onOpenTopic && <div className="mt-5"><p className="text-sm font-bold">Takrorlash kerak bo‘lgan mavzular</p><div className="mt-3 flex flex-wrap gap-2">{weakTopics.map(topic => <button type="button" key={topic.id} onClick={() => onOpenTopic(topic.id)} className="rounded-xl border border-orange-200 bg-white px-3 py-2 text-left text-xs font-semibold text-orange-700 hover:bg-orange-50 dark:border-orange-500/30 dark:bg-slate-900 dark:text-orange-300">{topic.id}. {topic.title}</button>)}</div></div>}
+        {weakTopics.length > 0 && onOpenTopic && <div className="mt-5"><p className="text-sm font-bold">{t('ui.exam.weak')}</p><div className="mt-3 flex flex-wrap gap-2">{weakTopics.map(topic => <button type="button" key={topic.id} onClick={() => onOpenTopic(topic.id)} className="rounded-xl border border-orange-200 bg-white px-3 py-2 text-left text-xs font-semibold text-orange-700 hover:bg-orange-50 dark:border-orange-500/30 dark:bg-slate-900 dark:text-orange-300">{topic.id}. {topic.title}</button>)}</div></div>}
         <div className="mt-6 flex flex-wrap gap-3">
-          {onRetry && <button type="button" onClick={onRetry} className="btn-secondary"><FiRefresh/> Yangi variant</button>}
+          {onRetry && <button type="button" onClick={onRetry} className="btn-secondary"><FiRefresh/> {t('ui.exam.newVariant')}</button>}
           {extraActions.map(action => <button type="button" key={action.label} onClick={action.onClick} className={action.primary ? 'btn-primary flex-1 bg-orange-500 hover:bg-orange-600' : 'btn-secondary'}>{action.label} {action.primary && <FiArrowRight/>}</button>)}
-          {!extraActions.length && <button type="button" onClick={onClose} className="btn-primary flex-1 bg-orange-500 hover:bg-orange-600">Yopish</button>}
+          {!extraActions.length && <button type="button" onClick={onClose} className="btn-primary flex-1 bg-orange-500 hover:bg-orange-600">{t('ui.close')}</button>}
         </div>
       </div>}
 
@@ -189,12 +192,12 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
           {detail?.type === 'essay' && <p className="mt-3 rounded-xl bg-slate-50 px-4 py-3 text-sm leading-6 dark:bg-slate-800/60">{detail.explanation}</p>}
           {detail && detail.type !== 'essay' && <div className={`mt-3 flex gap-2 rounded-xl px-4 py-3 text-sm leading-6 ${detail.correct ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200' : 'bg-red-50 text-red-800 dark:bg-red-500/10 dark:text-red-200'}`}>
             {detail.correct ? <FiCheck className="mt-1 shrink-0"/> : <FiX className="mt-1 shrink-0"/>}
-            <span><b>{detail.correct ? 'To‘g‘ri.' : 'Noto‘g‘ri. To‘g‘ri javob: '}</b>{!detail.correct && <MathText text={answerText(detail)}/>}{detail.explanation && <> <b>Nega:</b> <MathText text={detail.explanation}/></>}</span>
+            <span><b>{detail.correct ? t('ui.exam.right') : `${t('ui.exam.wrong')} `}</b>{!detail.correct && <MathText text={answerText(detail)}/>}{detail.explanation && <> <b>{t('ui.exam.why')}</b> <MathText text={detail.explanation}/></>}</span>
           </div>}
           {detail?.id && <ReportQuestionButton questionId={detail.id} context={question.text}/>}
         </article>
       })}</div>
-      {!result && <button type="button" disabled={submitting} onClick={() => setConfirm('submit')} className="btn-primary mt-6 w-full bg-orange-500 hover:bg-orange-600 disabled:opacity-50">{submitting ? 'Tekshirilmoqda…' : `Testni yakunlash (${answeredCount}/${questions.length})`}</button>}
+      {!result && <button type="button" disabled={submitting} onClick={() => setConfirm('submit')} className="btn-primary mt-6 w-full bg-orange-500 hover:bg-orange-600 disabled:opacity-50">{submitting ? t('ui.exam.checking') : t('ui.exam.finish', { done: answeredCount, total: questions.length })}</button>}
     </div>
     {confirm && !result && <div className="fixed inset-0 z-[100] grid place-items-center bg-slate-950/75 p-4"><div role="dialog" aria-modal="true" aria-labelledby="exam-confirm" className="w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl dark:bg-slate-900">
       <h2 id="exam-confirm" className="text-xl font-black">{t(confirm === 'exit' ? 'examUi.exitTitle' : 'examUi.submitTitle')}</h2>

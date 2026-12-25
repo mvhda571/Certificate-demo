@@ -1,3 +1,4 @@
+import i18n from 'i18next'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { toast } from 'sonner'
 import { useUserStore } from '../store/useUserStore'
@@ -82,9 +83,9 @@ export function useGoogleAuth({ onSignedIn } = {}) {
         if (!response.ok || !result.user) throw new Error(result.error || 'Google sign-in failed')
         if (onSignedInRef.current) onSignedInRef.current(result.user, credential)
         else setAuthenticatedUser(result.user, credential)
-        toast.success('Google akkauntingiz muvaffaqiyatli ulandi')
+        toast.success(i18n.t('ui.toast.googleOk'))
       } catch {
-        setError('Google orqali kirish amalga oshmadi. Backend sozlamalarini tekshiring va qayta urinib ko‘ring.')
+        setError(i18n.t('ui.toast.googleFail'))
       }
     }
 

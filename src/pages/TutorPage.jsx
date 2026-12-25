@@ -189,8 +189,8 @@ function AssistantMessage({ message, onRetry, onCopy, copied }) {
         )}
         {!streaming && message.content && message.status !== 'error' && (
           <div className="mt-1 text-[11px] text-slate-400">
-            <p>AI xato qilishi mumkin — muhim faktlarni darslikdan tekshiring.</p>
-            <ReportQuestionButton source="tutor" questionId={message.model || 'tutor'} context={message.content} label="Yomon javob deb belgilash"/>
+            <p>{t('ui.report.aiNote')}</p>
+            <ReportQuestionButton source="tutor" questionId={message.model || 'tutor'} context={message.content} label={t('ui.report.badAnswer')}/>
           </div>
         )}
       </div>

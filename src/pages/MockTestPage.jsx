@@ -14,15 +14,13 @@ import { useUserStore } from '../store/useUserStore'
 
 // Milliy sertifikat fanlari (tuzilma: docs/milliy-sertifikat-reja.md).
 // Savollar, vaqt va baholash serverda; brauzerga javoblar faqat test yakunlangach keladi.
-const CLOSED = '1–32: bitta javobli test. 33–35: moslashtirish (A–F).'
-const SCIENCE = '36–40: qisqa yozma javob. 41–43: yozma ish (to‘liq yechim).'
 const MOCK_SUBJECTS = [
-  { id: 'matematika', title: 'Matematika', total: 45, minutes: 150, badge: 'Milliy sertifikat formati', note: `${CLOSED} 36–45: a va b bandli yozma javob. Savollar rasmiy spetsifikatsiya bo‘limlari va ballari bo‘yicha tuzilgan.` },
-  { id: 'fizika', title: 'Fizika', total: 45, minutes: 150, badge: 'Milliy sertifikat formati', note: `${CLOSED} 36–45: a va b bandli yozma javob.` },
-  { id: 'kimyo', title: 'Kimyo', total: 43, minutes: 180, badge: 'Milliy sertifikat formati', note: `${CLOSED} ${SCIENCE}` },
-  { id: 'biologiya', title: 'Biologiya', total: 43, minutes: 180, badge: 'Milliy sertifikat formati', note: `${CLOSED} ${SCIENCE}` },
-  { id: 'tarix', title: 'Tarix', total: 45, minutes: 90, badge: 'Milliy sertifikat formati', note: `${CLOSED} 36–45: a va b bandli yozma javob. O‘zbekiston va jahon tarixi, 6–11-sinf.` },
-  { id: 'ona-tili', title: 'Ona tili va adabiyot', total: 45, minutes: 180, badge: 'Milliy sertifikat formati', note: `${CLOSED} 18–32: matn bilan ishlash. 36–44: a va b bandli yozma javob. 45: esse (avtomatik baholanmaydi).` },
+  { id: 'matematika', total: 45, minutes: 150, notes: ['closed', 'ab', 'matematika'] },
+  { id: 'fizika', total: 45, minutes: 150, notes: ['closed', 'ab'] },
+  { id: 'kimyo', total: 43, minutes: 180, notes: ['closed', 'science'] },
+  { id: 'biologiya', total: 43, minutes: 180, notes: ['closed', 'science'] },
+  { id: 'tarix', total: 45, minutes: 90, notes: ['closed', 'ab', 'tarix'] },
+  { id: 'ona-tili', total: 45, minutes: 180, notes: ['closed', 'onaTili'] },
 ]
 
 export function MockTestPage() {
@@ -71,10 +69,10 @@ export function MockTestPage() {
   return <div className="space-y-6">
     <ExamProctorModals proctor={proctor}/>
     <button onClick={() => setView('subjects')} className="btn-secondary">← {t('mock.backSubjects')}</button>
-    <section className="hero-panel"><p className="eyebrow text-blue-600">{t(`mock.subjects.${subject.id}`)} · {t('mock.size', { count: subject.total, minutes: subject.minutes })}</p><h1 className="page-title">{t('mock.chooseVariant')}</h1><p className="mt-3 text-sm text-slate-500">{subject.note} {t('mock.approx')}</p></section>
+    <section className="hero-panel"><p className="eyebrow text-blue-600">{t(`mock.subjects.${subject.id}`)} · {t('mock.size', { count: subject.total, minutes: subject.minutes })}</p><h1 className="page-title">{t('mock.chooseVariant')}</h1><p className="mt-3 text-sm text-slate-500">{subject.notes.map(note => t(`ui.mockNote.${note}`)).join(' ')} {t('mock.approx')}</p></section>
     {errorBox}
     {!variants?.length ? <div role="status" className="card-panel p-8 text-center"><p className="font-bold">{variants == null ? t('mock.loading') : t('mock.empty')}</p></div>
       : <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{variants.map(variant => <button key={variant.id} onClick={() => startVariant(variant)} className="card-panel p-6 text-left transition hover:-translate-y-1 hover:border-blue-400"><b className="text-lg">{variant.label}</b><p className="mt-2 text-sm text-slate-500">{t('mock.size', { count: variant.count, minutes: subject.minutes })}</p><span className="btn-primary mt-5">{t('mock.start')}</span></button>)}</div>}
-    {exam && <ServerExam key={exam.key} start={exam.start} subtitle={`${subject.title} · ${subject.badge}`} onFinished={finished} onClose={() => setExam(null)} onExit={proctor.confirmExit} onRetry={() => startVariant(exam.variant)}/>}
+    {exam && <ServerExam key={exam.key} start={exam.start} subtitle={`${t(`mock.subjects.${subject.id}`)} · ${t('mock.format')}`} onFinished={finished} onClose={() => setExam(null)} onExit={proctor.confirmExit} onRetry={() => startVariant(exam.variant)}/>}
   </div>
 }

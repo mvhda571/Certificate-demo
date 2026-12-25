@@ -5,7 +5,7 @@ import { toast } from 'sonner'
 import { FiAlertTriangle, FiCheck, FiClock, FiCopy, FiCreditCard, FiGift, FiStar, FiUpload, FiX } from 'react-icons/fi'
 import { useUserStore } from '../store/useUserStore'
 import { compressReceipt, getAccess, premiumErrorText } from '../utils/premium'
-import { formatLongDate, formatNumber } from '../utils/format'
+import { formatLocalizedDate, formatNumber } from '../utils/format'
 
 async function fetchPremiumInfo() {
   const response = await fetch('/api/premium', { credentials: 'same-origin', headers: { Accept: 'application/json' } })
@@ -16,21 +16,21 @@ async function fetchPremiumInfo() {
 
 // Holat qatori: sinov (qolgan kunlar), faol obuna yoki tugagan.
 export function AccessStatus({ access, compact = false }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   if (access.status === 'trial') {
     const total = access.trialDays || 10
     const percent = Math.max(4, Math.min(100, (access.daysLeft / total) * 100))
     return <div className={`rounded-2xl border border-emerald-200 bg-emerald-50 p-4 dark:border-emerald-500/30 dark:bg-emerald-500/10 ${compact ? '' : 'sm:p-5'}`}>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="flex items-center gap-2 font-bold text-emerald-800 dark:text-emerald-200"><FiGift/> {t('sub.trialLeft', { count: access.daysLeft })}</p>
-        <p className="text-xs text-emerald-700 dark:text-emerald-300">{t('sub.until', { date: formatLongDate(access.endsAt) })}</p>
+        <p className="text-xs text-emerald-700 dark:text-emerald-300">{t('sub.until', { date: formatLocalizedDate(access.endsAt, i18n.language) })}</p>
       </div>
       <div className="mt-3 h-2 overflow-hidden rounded-full bg-white dark:bg-slate-800"><span className="block h-full rounded-full bg-emerald-500" style={{ width: `${percent}%` }}/></div>
     </div>
   }
   if (access.status === 'paid') {
     return <div className="rounded-2xl border border-blue-200 bg-blue-50 p-4 dark:border-blue-500/30 dark:bg-blue-500/10">
-      <p className="flex items-center gap-2 font-bold text-blue-800 dark:text-blue-200"><FiCheck/> {t('sub.active', { date: formatLongDate(access.endsAt) })}</p>
+      <p className="flex items-center gap-2 font-bold text-blue-800 dark:text-blue-200"><FiCheck/> {t('sub.active', { date: formatLocalizedDate(access.endsAt, i18n.language) })}</p>
       <p className="mt-1 text-xs text-blue-700 dark:text-blue-300">{t('sub.activeText', { count: access.daysLeft })}</p>
     </div>
   }
@@ -138,6 +138,7 @@ function PlanCard({ icon: Icon, tone, title, price, period, badge, features, foo
 }
 
 function CheckoutDialog({ info, onClose, onSubmitted }) {
+  const { t } = useTranslation()
   const [cardId, setCardId] = useState(info.cards[0]?.id || '')
   const [receipt, setReceipt] = useState('')
   const [preparing, setPreparing] = useState(false)
@@ -153,9 +154,9 @@ function CheckoutDialog({ info, onClose, onSubmitted }) {
   const copy = async (value) => {
     try {
       await navigator.clipboard.writeText(value.replace(/\s/g, ''))
-      toast.success('Karta raqami nusxalandi.')
+      toast.success(t('ui.checkout.copied'))
     } catch {
-      toast.error('Nusxalab bo‘lmadi — raqamni qo‘lda yozing.')
+      toast.error(t('ui.checkout.copyFailed'))
     }
   }
 
@@ -188,7 +189,7 @@ function CheckoutDialog({ info, onClose, onSubmitted }) {
       })
       const data = await response.json().catch(() => ({}))
       if (!response.ok) throw new Error(premiumErrorText(data.error))
-      toast.success('Chek yuborildi! 24 soat ichida tekshiramiz.')
+      toast.success(t('ui.checkout.sent'))
       onSubmitted()
     } catch (err) {
       setError(err.message)
@@ -200,36 +201,36 @@ function CheckoutDialog({ info, onClose, onSubmitted }) {
   return <div className="fixed inset-0 z-[120] grid place-items-center overflow-y-auto bg-slate-950/60 p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
     <form onSubmit={submit} className="w-full max-w-md rounded-3xl bg-white p-5 text-slate-950 shadow-2xl dark:bg-slate-900 dark:text-white sm:p-6">
       <div className="flex items-start justify-between gap-3">
-        <div><h3 id="checkout-title" className="text-lg font-black">Standart obuna — {info.days} kun</h3><p className="text-2xl font-black text-emerald-600">{formatNumber(info.priceSom)} so‘m</p></div>
-        <button type="button" onClick={onClose} aria-label="Yopish" className="icon-button"><FiX/></button>
+        <div><h3 id="checkout-title" className="text-lg font-black">{t('ui.checkout.title', { count: info.days })}</h3><p className="text-2xl font-black text-emerald-600">{t('sub.som', { price: formatNumber(info.priceSom) })}</p></div>
+        <button type="button" onClick={onClose} aria-label={t('ui.close')} className="icon-button"><FiX/></button>
       </div>
 
       <ol className="mt-4 space-y-4 text-sm">
         <li>
-          <p className="font-bold">1. Quyidagi kartaga {formatNumber(info.priceSom)} so‘m o‘tkazing</p>
-          <div role="radiogroup" aria-label="To‘lov kartasi" className="mt-2 space-y-2">
+          <p className="font-bold">{t('ui.checkout.step1', { price: formatNumber(info.priceSom) })}</p>
+          <div role="radiogroup" aria-label={t('ui.checkout.cards')} className="mt-2 space-y-2">
             {info.cards.map(card => <label key={card.id} className={`flex cursor-pointer items-center gap-3 rounded-xl border-2 p-3 transition ${cardId === card.id ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10' : 'border-slate-200 dark:border-slate-700'}`}>
               <input type="radio" name="card" value={card.id} checked={cardId === card.id} onChange={() => setCardId(card.id)} className="sr-only"/>
               <FiCreditCard className="h-5 w-5 shrink-0 text-blue-600"/>
               <span className="min-w-0 flex-1"><span className="block font-mono text-base font-bold">{card.cardNumber}</span><span className="block text-xs text-slate-500">{card.holderName}{card.bank ? ` · ${card.bank}` : ''}</span></span>
-              <button type="button" onClick={(event) => { event.preventDefault(); copy(card.cardNumber) }} aria-label="Karta raqamini nusxalash" title="Nusxalash" className="icon-button"><FiCopy/></button>
+              <button type="button" onClick={(event) => { event.preventDefault(); copy(card.cardNumber) }} aria-label={t('ui.checkout.copyCard')} title={t('ui.copy')} className="icon-button"><FiCopy/></button>
             </label>)}
           </div>
         </li>
         <li>
-          <p className="font-bold">2. To‘lov chekining skrinshotini yuklang</p>
+          <p className="font-bold">{t('ui.checkout.step2')}</p>
           <label className={`mt-2 flex cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed p-4 text-center transition ${receipt ? 'border-emerald-400' : 'border-slate-300 hover:border-emerald-400 dark:border-slate-600'}`}>
             <input type="file" accept="image/*" onChange={pickFile} className="sr-only"/>
             {receipt
-              ? <><img loading="lazy" src={receipt} alt="Tanlangan chek" className="max-h-48 rounded-lg"/><span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Boshqa rasm tanlash</span></>
-              : <><FiUpload className="h-6 w-6 text-slate-400"/><span className="font-semibold">{preparing ? 'Tayyorlanmoqda...' : 'Rasmni tanlang'}</span><span className="text-xs text-slate-500">JPG yoki PNG, telefon skrinshoti</span></>}
+              ? <><img loading="lazy" src={receipt} alt={t('ui.checkout.chosen')} className="max-h-48 rounded-lg"/><span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">{t('ui.checkout.other')}</span></>
+              : <><FiUpload className="h-6 w-6 text-slate-400"/><span className="font-semibold">{preparing ? t('ui.checkout.preparing') : t('ui.checkout.choose')}</span><span className="text-xs text-slate-500">{t('ui.checkout.formats')}</span></>}
           </label>
         </li>
-        <li className="flex items-start gap-2 rounded-xl bg-slate-50 p-3 text-xs leading-5 text-slate-600 dark:bg-slate-800 dark:text-slate-300"><FiClock className="mt-0.5 shrink-0"/>Administrator chekni 24 soat ichida tekshiradi. Tasdiqlangach obuna avtomatik yoqiladi.</li>
+        <li className="flex items-start gap-2 rounded-xl bg-slate-50 p-3 text-xs leading-5 text-slate-600 dark:bg-slate-800 dark:text-slate-300"><FiClock className="mt-0.5 shrink-0"/>{t('ui.checkout.note')}</li>
       </ol>
 
       {error && <p role="alert" className="mt-3 text-sm text-red-600">{error}</p>}
-      <button disabled={!receipt || !cardId || sending || preparing} className="btn-primary mt-4 w-full justify-center disabled:cursor-not-allowed disabled:opacity-50">{sending ? 'Yuborilmoqda...' : <><FiCheck/> Chekni yuborish</>}</button>
+      <button disabled={!receipt || !cardId || sending || preparing} className="btn-primary mt-4 w-full justify-center disabled:cursor-not-allowed disabled:opacity-50">{sending ? t('ui.sending') : <><FiCheck/> {t('ui.checkout.submit')}</>}</button>
     </form>
   </div>
 }

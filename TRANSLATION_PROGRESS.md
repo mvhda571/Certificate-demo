@@ -40,11 +40,11 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | jahon-7 | tayyor | tayyor |
 | jahon-8 | tayyor | tayyor |
 | jahon-9 | tayyor | tayyor |
-| kimyo-10 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-11 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 | 26/26 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-7 | 25/25 mavzu, test 0, karta 0, imtihon 0/0 | 25/25 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-8 | 28/28 mavzu, test 0, karta 0, imtihon 0/0 | 28/28 mavzu, test 0, karta 0, imtihon 0/0 |
-| kimyo-9 | 27/27 mavzu, test 0, karta 0, imtihon 0/0 | 27/27 mavzu, test 0, karta 0, imtihon 0/0 |
+| kimyo-10 | tayyor | tayyor |
+| kimyo-11 | tayyor | tayyor |
+| kimyo-7 | tayyor | tayyor |
+| kimyo-8 | tayyor | tayyor |
+| kimyo-9 | tayyor | tayyor |
 | matematika-6 | tayyor | tayyor |
 | ona-tili-10 | tayyor | tayyor |
 | ona-tili-11 | tayyor | tayyor |
@@ -58,23 +58,27 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | ozbekiston-7 | tayyor | tayyor |
 | ozbekiston-8 | tayyor | tayyor |
 | ozbekiston-9 | tayyor | tayyor |
-| pro-biologiya | tayyor | 0/11 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-biologiya-toplam | tayyor | 0/26 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-fizika | tayyor | 0/10 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-fizika-toplam | tayyor | 0/27 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-kimyo | tayyor | 0/13 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-kimyo-toplam | tayyor | 0/30 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-matematika | tayyor | 0/10 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-matematika-toplam | tayyor | 0/48 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-ona-tili | tayyor | 0/5 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-ona-tili-toplam | tayyor | 0/20 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-tarix | tayyor | 0/8 mavzu, test 0, karta 0, imtihon 0/2 |
-| pro-tarix-toplam | tayyor | 0/23 mavzu, test 0, karta 0, imtihon 0/2 |
+| pro-biologiya | tayyor | tayyor |
+| pro-biologiya-toplam | tayyor | tayyor |
+| pro-fizika | tayyor | tayyor |
+| pro-fizika-toplam | tayyor | tayyor |
+| pro-kimyo | tayyor | tayyor |
+| pro-kimyo-toplam | tayyor | tayyor |
+| pro-matematika | tayyor | tayyor |
+| pro-matematika-toplam | tayyor | tayyor |
+| pro-ona-tili | tayyor | tayyor |
+| pro-ona-tili-toplam | tayyor | tayyor |
+| pro-tarix | tayyor | tayyor |
+| pro-tarix-toplam | tayyor | tayyor |
 | tarix-6 | tayyor | tayyor |
 
 ## Interfeys matnlari
 - `src/locales/ru.json`, `en.json`: yo'q kalit 0. «O'zbekcha qolgan» deb chiqqanlari brend nomlari va ro'yxatlar.
-- JSX ichida i18n'siz qolgan o'zbekcha matnlar: 229 qator, 29 fayl (`npm run i18n:check`) — tarjima qilinmagan.
+- O‘quvchi ko‘radigan sahifa va komponentlar `ui.*` va `errors.*` kalitlariga o‘tkazildi. `npm run i18n:check` ko‘rsatayotgan qolgan qatorlar: admin panellari va menyudan ochilmaydigan eski sahifalar (LessonPage, UzbekGradePage, LiteratureGradePage, eski MathTrack).
+- 5-sinf tarixi (49 mavzu): `src/data/historyPdfNotes.{ru,en}.json` — tayyor.
+
+- Qolgan: fizika va biologiya 3D laboratoriyalari (`src/fizlab`, `src/biolab`) matnlari kod ichida, faqat o‘zbekcha.
+- Qolgan: `server/content/cert/*.json` mock variantlari faqat o‘zbekcha (sahifada shunday deb yozilgan).
 
 ## Asl matnda topilgan xatolar (tuzatilmagan)
 
@@ -123,3 +127,9 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **pro-biologiya, 1-mavzu 3-savol:** variantlarda «bog’» — boshqa joylarda «bog‘» (belgi har xil).
 - **pro-biologiya, 2-mavzu:** «Dissimilatsiya», to‘plamda esa «Dissimilyatsiya» — yozilishi har xil.
 - **pro-kimyo, 2-mavzu (karta “σ va π: uch bog’”):** “bog‘” o‘rniga boshqa apostrof (’) ishlatilgan.
+- **tarix-5, 1-mavzu 3-savol:** «Arxeolog kim bilan…» — «nima bilan» bo‘lishi kerak.
+- **tarix-5, 18-mavzu:** «La'l (lojuvard)» — la'l va lojuvard boshqa-boshqa toshlar (tarjimada: лазурит / lapis lazuli).
+- **tarix-5, 33-mavzu:** «25 yillik oraliqlar» — 1395 va 1402 orasi 7 yil.
+- **tarix-5, 39-mavzu:** «rejadagi 11 ming o'rniga 120 ming+ … (2 barobar kam)» — sonlar bir-biriga zid.
+- **tarix-5, 47-mavzu:** MDH «barcha sobiq sovet respublikalari uchun umumiy» deyilgan, lekin 11 davlat ko‘rsatilgan.
+- **tarix-5, `historyCurriculum.js`:** `count: 52`, aslida 49 ta dars bor.

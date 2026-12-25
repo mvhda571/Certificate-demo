@@ -1,3 +1,5 @@
+import i18n from 'i18next'
+
 const lessonAnswers = lesson => lesson.facts || lesson.formulas || lesson.rules || lesson.points || lesson.topics || [lesson.summary]
 
 const shuffle = values => {
@@ -21,12 +23,12 @@ export function generateMilestoneQuestions(lessons, total) {
     const own = new Set(answers)
     const candidates = shuffle([...new Set(answerPool.filter(answer => !own.has(answer)))])
     const distractors = candidates.length ? Array.from({ length: Math.min(3, candidates.length) }, (_, offset) => candidates[offset % candidates.length]) : []
-    while (distractors.length < 3) distractors.push(`Bu “${lesson.title}” mavzusiga tegishli bo‘lmagan xulosa ${distractors.length + 1}`)
+    while (distractors.length < 3) distractors.push(i18n.t('ui.milestone.filler', { title: lesson.title, number: distractors.length + 1 }))
     const options = shuffle([correct, ...distractors])
     return {
       id: `milestone-${index + 1}`,
       topic: lesson.title,
-      text: `Qaysi ma’lumot «${lesson.title}» mavzusiga tegishli?`,
+      text: i18n.t('ui.milestone.question', { title: lesson.title }),
       options,
       answer: options.indexOf(correct),
       explanation: correct,
