@@ -1,3 +1,27 @@
 {
-
+  "1": [["What does chemistry study?", "The composition, structure, properties and changes of substances"], ["What was the main aim of the alchemists?", "To turn ordinary metal into gold"], ["Which Eastern scholar opposed alchemy?", "Abu Ali ibn Sina"]],
+  "2": [["What is an assumption tested by experiment called?", "A hypothesis"], ["The quantity we change on purpose?", "The independent variable"], ["What is done if the hypothesis is not confirmed?", "A new hypothesis is put forward"]],
+  "3": [["Which piece of apparatus is needed for filtration?", "A funnel (with filter paper)"], ["What is the first thing to do if acid spills on your hand?", "Rinse with plenty of water"], ["How is a mixture of hydrogen and air dangerous?", "It is explosive"]],
+  "4": [["Which state has a definite volume but no shape?", "Liquid"], ["Why is a gas easily compressed?", "Its particles are far apart"], ["Formula for density?", "ρ = m/V"]],
+  "5": [["The direct change of dry ice into a gas?", "Sublimation"], ["How do boiling and evaporation differ?", "Boiling occurs throughout the volume, evaporation at the surface"], ["Is a new substance formed when ice melts?", "No"]],
+  "6": [["What kind of phenomenon is the rusting of iron?", "Chemical"], ["The main sign of a chemical phenomenon?", "The formation of a new substance"], ["Is a nail a body or a substance?", "A body; its substance is iron"]],
+  "7": [["How many elements are known?", "118"], ["The most abundant element in the Earth’s crust?", "Oxygen"], ["Which element is Pb?", "Lead"]],
+  "8": [["How many neutrons are there when Z = 17, A = 35?", "18"], ["Which atom has no neutrons in its nucleus?", "Ordinary hydrogen (protium)"], ["Who proposed the planetary model?", "Ernest Rutherford"]],
+  "9": [["Formula of ozone?", "O₃"], ["Is fool’s gold (pyrite) an element or a compound?", "A compound"], ["How many oxygen atoms are there in 2CO₂?", "4"]],
+  "10": [["The valency of iron in Fe₂O₃?", "III"], ["The formula made from calcium and chlorine?", "CaCl₂"], ["What is the valency of oxygen usually?", "II"]],
+  "11": [["Molar mass of CO₂?", "44 g/mol"], ["Mass of 0.5 mol of NaOH?", "20 g"], ["How many particles are there in 1 mol?", "6.02·10²³"]],
+  "12": [["The equation for CH₄ + O₂?", "CH₄ + 2O₂ → CO₂ + 2H₂O"], ["What does the sign ↓ mean?", "A precipitate"], ["Balance N₂ + H₂ → NH₃", "N₂ + 3H₂ → 2NH₃"]],
+  "13": [["Which non-metal is liquid?", "Bromine"], ["Where is sodium kept?", "Under kerosene"], ["Which elements are the “salt formers”?", "The halogens"]],
+  "14": [["The proportion of nitrogen in air?", "78%"], ["The average molar mass of air?", "29 g/mol"], ["Is methane lighter than air?", "Yes"]],
+  "15": [["How is oxygen detected?", "A glowing splint bursts into flame"], ["What is formed when sulfur burns?", "SO₂"], ["Does oxygen itself burn?", "No, it supports combustion"]],
+  "16": [["What does the ozone layer protect against?", "Ultraviolet rays"], ["Name of CuO?", "Copper(II) oxide"], ["What does SO₃ give with water?", "Sulfuric acid"]],
+  "17": [["What is formed when hydrogen burns?", "Water"], ["Composition of detonating gas?", "2 volumes of H₂ and 1 volume of O₂"], ["Which gas is released from zinc and hydrochloric acid?", "Hydrogen"]],
+  "18": [["Name of H₂SO₄?", "Sulfuric acid"], ["Does copper displace H₂ from hydrochloric acid?", "No"], ["Which gases cause acid rain?", "SO₂ and NO₂"]],
+  "19": [["What kind of medium is pH = 3?", "Acidic"], ["What colour is phenolphthalein in an alkali?", "Pink"], ["What is an alkali?", "A base that is soluble in water"]],
+  "20": [["What is formed from KOH + HNO₃?", "KNO₃ and H₂O"], ["Name of Na₂SO₄?", "Sodium sulfate"], ["The pH of a neutral solution?", "7"]],
+  "21": [["At what temperature is water densest?", "4 °C"], ["Why does ice not sink?", "Its density is lower than that of water"], ["What does CaO + H₂O give?", "Ca(OH)₂, slaked lime"]],
+  "22": [["What kind of mixture is air?", "Homogeneous"], ["What separates oil and water?", "A separating funnel"], ["How are alcohol and water separated?", "By distillation"]],
+  "23": [["What percentage solution is 5 g of sugar + 95 g of water?", "5%"], ["In which water does a gas dissolve well?", "In cold water"], ["A solution in which no more of the substance dissolves?", "Saturated"]],
+  "24": [["Lack of which vitamin causes rickets?", "D"], ["The metal in haemoglobin?", "Iron"], ["The building substance of the body?", "Protein"]],
+  "25": [["The most famous gold deposit in Uzbekistan?", "Muruntau"], ["Which group does limestone belong to?", "Non-metallic minerals"], ["What is mined in Angren?", "Coal (and kaolin too)"]]
 }
