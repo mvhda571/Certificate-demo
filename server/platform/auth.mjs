@@ -688,7 +688,8 @@ async function handle(request, context) {
     requireSameOrigin(request);
     const parsed = parseUserStateBody(await readJson(request, USER_STATE_MAX_CHARS + 1_000));
     if (!parsed) throw new HttpError(400, 'invalid_state');
-    return json(200, await writeUserState(sql, user.id, parsed));
+    const saved = await writeUserState(sql, user.id, parsed);
+    return json(saved.conflict ? 409 : 200, saved);
   }
   if (path === '/api/auth/attempts') {
     const user = await findSessionUser(sql, request);

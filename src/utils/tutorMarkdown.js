@@ -23,8 +23,12 @@ function normalizeCitations(text, webSources) {
     .replace(/【[^】]*$/, '');
 }
 
+// Model ba'zan ichki blok nomini javobga yozib yuboradi ("[Verified Exam Facts]") — o'quvchiga ko'rsatilmaydi (eski suhbatlarda ham).
+const INTERNAL_LABEL = /[ \t]*(?:\*\*|_)?[[(【]\s*(?:\*\*)?(?:VERIFIED EXAM FACTS?|PLATFORM NOTES?(?:\s*\(konspekt\))?|SPELLING \/ MEMORY SECTIONS)(?: block)?(?:\*\*)?\s*[\])】](?:\*\*|_)?/gi
+export const stripInternalLabels = text => String(text || '').replace(INTERNAL_LABEL, '')
+
 export function normalizeTutorMarkdown(text, webSources = []) {
-  const withoutThinking = String(text || '').replace(/<think>[\s\S]*?(?:<\/think>|$)/g, '');
+  const withoutThinking = stripInternalLabels(text).replace(/<think>[\s\S]*?(?:<\/think>|$)/g, '');
   return withoutThinking
     .split(CODE_SEGMENTS)
     .map((part, index) => (index % 2 === 1 ? part : normalizeCitations(normalizeMath(part), webSources)))

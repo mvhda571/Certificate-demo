@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build-konspekt-manifest.mjs && node scripts/build-reward-catalog.mjs && vite build && vite build --ssr src/prerender.jsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "build": "node scripts/build-konspekt-manifest.mjs && node scripts/build-reward-catalog.mjs && vite build && vite build --ssr src/prerender.jsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/build-static.mjs",
     "lint": "eslint .",
     "test": "node --test",
     "db:migrate": "node scripts/db-migrate.mjs",
@@ -14,6 +14,7 @@
     "scrape:math": "node scripts/scrape-test-uz-math.mjs --pages=3",
     "mock:groq": "node scripts/mock-groq.mjs",
     "tutor:ask": "node scripts/tutor-ask.mjs",
+    "tutor:eval": "node scripts/tutor-eval.mjs",
     "telegram:setup": "node scripts/telegram-setup.mjs",
     "telegram:local": "node scripts/telegram-local.mjs",
     "catalog:rewards": "node scripts/build-reward-catalog.mjs",

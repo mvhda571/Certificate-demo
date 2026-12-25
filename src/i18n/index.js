@@ -1,8 +1,6 @@
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 import uzLocale from '../locales/uz.json'
-import ruLocale from '../locales/ru.json'
-import enLocale from '../locales/en.json'
 
 const uz = {
   dashboard:'Bosh sahifa', subjects:'Fanlar', tests:'Sinov testlari', flashcards:'Kartochkalar', tutor:'AI Tutor', results:'Natijalarim', leaderboard:'Reyting', profile:'Profil', applicant:'Abituriyent', roleAdmin:'Administrator', settings:'Sozlamalar', logout:'Akkauntdan chiqish', openMenu:'Menyuni ochish', toggleTheme:'Rang rejimini almashtirish', platform:'Milliy sertifikat platformasi', chooseGrade:'Sinfni tanlang', chooseSubjectGrade:'Fan va sinfni tanlang', selectedProgram:'{{grade}}-sinf dasturi',
@@ -27,5 +25,21 @@ const en = {
 }
 let savedLanguage = 'uz'
 try { savedLanguage = JSON.parse(localStorage.getItem('academy-theme') || '{}')?.state?.language || 'uz' } catch { /* use default */ }
-i18n.use(initReactI18next).init({ resources:{uz:{translation:{...uz,...uzLocale}},ru:{translation:{...ru,...ruLocale}},en:{translation:{...en,...enLocale}}}, lng:savedLanguage, fallbackLng:'uz', supportedLngs:['uz','ru','en'], interpolation:{escapeValue:false} })
+i18n.use(initReactI18next).init({ resources:{uz:{translation:{...uz,...uzLocale}}}, partialBundledLanguages:true, lng:savedLanguage, fallbackLng:'uz', supportedLngs:['uz','ru','en'], interpolation:{escapeValue:false} })
+
+// Rus va ingliz matnlari faqat tanlanganda yuklanadi (asosiy JS fayl yengil bo'lsin).
+const loaders = { ru: () => import('../locales/ru.json').then(module => ({ ...ru, ...module.default })), en: () => import('../locales/en.json').then(module => ({ ...en, ...module.default })) }
+let wanted = i18n.language
+export async function setLanguage(language) {
+  wanted = language
+  if (loaders[language] && !i18n.hasResourceBundle(language, 'translation')) {
+    // Tarmoq xatosida til fayli kelmasa, sayt o'zbekcha ishlayveradi.
+    const texts = await loaders[language]().catch(error => { console.error('[i18n]', error.message); return null })
+    if (!texts) return
+    i18n.addResourceBundle(language, 'translation', texts)
+  }
+  // Yuklanayotganda boshqa til tanlangan bo'lsa, oxirgi tanlov qoladi.
+  if (wanted === language) await i18n.changeLanguage(language)
+}
+export const languageReady = savedLanguage === 'uz' ? Promise.resolve() : setLanguage(savedLanguage)
 export default i18n

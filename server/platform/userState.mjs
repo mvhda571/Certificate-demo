@@ -19,10 +19,14 @@ function ensureTable(sql) {
 
 export async function readUserState(sql, userId) {
   await ensureTable(sql);
-  const rows = await sql`SELECT key, data, updated_at FROM app_user_state WHERE user_id = ${userId}`;
+  const rows = await sql`
+    SELECT key, data, (extract(epoch FROM updated_at) * 1000000)::bigint::text AS version
+    FROM app_user_state WHERE user_id = ${userId}
+  `;
   const state = {};
-  for (const row of rows) if (USER_STATE_KEYS.has(row.key)) state[row.key] = row.data;
-  return { state };
+  const versions = {};
+  for (const row of rows) if (USER_STATE_KEYS.has(row.key)) { state[row.key] = row.data; versions[row.key] = row.version || ''; }
+  return { state, versions };
 }
 
 // null — noto'g'ri so'rov; aks holda saqlangan kalit.
@@ -32,7 +36,9 @@ export function parseUserStateBody(body) {
   if (!data || typeof data !== 'object' || Array.isArray(data)) return null;
   const text = JSON.stringify(data);
   if (text.length > USER_STATE_MAX_CHARS) return null;
-  return { key: body.key, text };
+  // base — brauzer o'zgartirgan nusxaning versiyasi ('' — serverda hali yozuv yo'q edi). Eski klientlar yubormaydi.
+  const base = typeof body.base === 'string' && /^\d{0,20}$/.test(body.base) ? body.base : null;
+  return { key: body.key, text, base };
 }
 
 // Faqat server yozadigan holat (Pro mashq progressi): kalit USER_STATE_KEYS da yo'q, brauzer uni o'qiy ham, yoza ham olmaydi.
@@ -55,12 +61,20 @@ export async function saveServerState(sql, userId, key, previousId, data) {
   return rows.length > 0;
 }
 
-export async function writeUserState(sql, userId, { key, text }) {
+// base berilsa, serverdagi nusxa o'shandan beri o'zgarmagan bo'lsagina yozadi: ikki qurilma bir-birini o'chirib yubormaydi.
+// Aks holda { conflict, data, version } — klient birlashtirib, qayta yozadi.
+export async function writeUserState(sql, userId, { key, text, base = null }) {
   await ensureTable(sql);
-  await sql`
+  const rows = await sql`
     INSERT INTO app_user_state (user_id, key, data, updated_at)
     VALUES (${userId}, ${key}, ${text}::jsonb, now())
     ON CONFLICT (user_id, key) DO UPDATE SET data = EXCLUDED.data, updated_at = now()
+    WHERE ${base}::text IS NULL OR (extract(epoch FROM app_user_state.updated_at) * 1000000)::bigint::text = ${base}::text
+    RETURNING (extract(epoch FROM updated_at) * 1000000)::bigint::text AS version
   `;
-  return { ok: true };
+  if (base !== null && !rows.length) {
+    const { state, versions } = await readUserState(sql, userId);
+    return { conflict: true, data: state[key] || null, version: versions[key] || '' };
+  }
+  return { ok: true, version: rows[0]?.version || '' };
 }

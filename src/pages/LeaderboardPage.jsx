@@ -16,6 +16,9 @@ const podium = {
   3: { icon: 'text-orange-600', row: 'border-orange-300 bg-orange-50/70 dark:border-orange-500/40 dark:bg-orange-500/10' },
 }
 
+// Kam o'quvchi bo'lsa ro'yxat «bu yerda hech kim yo'q» degan taassurot beradi: shuncha faol (XP bor) o'quvchi yig'ilguncha yashiriladi.
+const MIN_ACTIVE_STUDENTS = 20
+
 const initials = name => name.split(' ').map(part => part[0]).join('').slice(0, 2).toUpperCase()
 
 const fetchLeaderboardQuery = () => fetchSealedQuery('/api/leaderboard/live')
@@ -81,6 +84,7 @@ function LiveLeaderboard({ sealedQuery, setLoadError }) {
     .map((student, index) => ({ ...student, rank: index + 1 })), [data, userId])
   const currentUser = ranking.find(student => student.isCurrent)
   const currentUserXp = currentUser?.xp
+  const open = ranking.filter(student => student.xp > 0).length >= MIN_ACTIVE_STUDENTS
 
   useEffect(() => {
     if (status === 'error') setLoadError(error?.message || 'realtime_subscription_failed')
@@ -97,7 +101,8 @@ function LiveLeaderboard({ sealedQuery, setLoadError }) {
   return <>
     {pointsSyncStatus === 'error' && <p role="alert" className="rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t('ui.board.xpError')}</p>}
     {currentUser && <section className="card-panel flex flex-wrap items-center justify-between gap-3 p-4"><p className="min-w-0 text-sm text-slate-500">{t('ui.nick.yours')} <b className="text-slate-950 dark:text-white">{currentUser.name}</b></p><NicknameEditor/></section>}
-    <section className="card-panel overflow-hidden">
+    {!open && <section className="card-panel p-6"><h2 className="text-lg font-bold">{t('ui.board.soonTitle')}</h2><p className="mt-2 text-sm leading-6 text-slate-500">{t('ui.board.soonText')}</p></section>}
+    {open && <section className="card-panel overflow-hidden">
       <div className="hidden grid-cols-[72px_1fr_140px_140px] border-b border-slate-100 px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-400 dark:border-slate-800 md:grid"><span>{t('ui.board.place')}</span><span>{t('ui.board.student')}</span><span>{t('ui.board.points')}</span><span>Streak</span></div>
       {ranking.length
         ? <div className="space-y-2 p-3 sm:p-4">{ranking.map(student => {
@@ -110,9 +115,9 @@ function LiveLeaderboard({ sealedQuery, setLoadError }) {
           </div>
         })}</div>
         : <p className="p-6 text-sm text-slate-500">{t('ui.board.empty')}</p>}
-    </section>
+    </section>}
 
-    {currentUser && <section className="sticky bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-20 flex items-center justify-between gap-4 rounded-3xl border border-emerald-400/30 bg-slate-900/95 p-4 text-white shadow-2xl backdrop-blur-xl dark:bg-emerald-950/95 sm:p-5 lg:bottom-3"><div className="min-w-0"><p className="truncate text-[10px] font-bold uppercase tracking-[.2em] text-emerald-400 sm:text-xs sm:tracking-[.25em]">{t('ui.board.yourResult')}</p><h2 className="mt-1 text-xl font-black sm:mt-2 sm:text-2xl">{t('ui.board.rank', { rank: currentUser.rank })}</h2><p className="mt-1 hidden text-sm text-slate-300 sm:block">{t('ui.board.hint')}</p></div><div className="flex shrink-0 gap-4 text-right sm:gap-6"><div><p className="text-xs text-slate-400">XP</p><b className="text-xl">{formatNumber(currentUser.xp)}</b></div><div><p className="text-xs text-slate-400">Streak</p><b className="text-xl text-orange-400">{t('ui.daysCount', { count: currentUser.streak })}</b></div></div></section>}
+    {currentUser && <section className="sticky bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-20 flex items-center justify-between gap-4 rounded-3xl border border-emerald-400/30 bg-slate-900/95 p-4 text-white shadow-2xl backdrop-blur-xl dark:bg-emerald-950/95 sm:p-5 lg:bottom-3"><div className="min-w-0"><p className="truncate text-[10px] font-bold uppercase tracking-[.2em] text-emerald-400 sm:text-xs sm:tracking-[.25em]">{t('ui.board.yourResult')}</p><h2 className="mt-1 text-xl font-black sm:mt-2 sm:text-2xl">{open ? t('ui.board.rank', { rank: currentUser.rank }) : currentUser.name}</h2><p className="mt-1 hidden text-sm text-slate-300 sm:block">{t('ui.board.hint')}</p></div><div className="flex shrink-0 gap-4 text-right sm:gap-6"><div><p className="text-xs text-slate-400">XP</p><b className="text-xl">{formatNumber(currentUser.xp)}</b></div><div><p className="text-xs text-slate-400">Streak</p><b className="text-xl text-orange-400">{t('ui.daysCount', { count: currentUser.streak })}</b></div></div></section>}
   </>
 }
 

@@ -1,6 +1,11 @@
+import { subjectOf } from './testSubject.js'
+
 export const LETTERS = 'ABCDEFGHIJ'
 
-// Taxminiy daraja: rasmiy chegaralar 75 ballik shkalada (A+ 70, A 65, B+ 60, B 55, C+ 50, C 46), bu yerda ular foizga o'tkazilgan.
+// Rasmiy daraja chegaralari (75 ballik shkala, UZBMB: https://gov.uz/en/uzbmb/news/view/141243). AI Tutor ham shu yerdan oladi.
+export const GRADE_THRESHOLDS = [['A+', 70], ['A', 65], ['B+', 60], ['B', 55], ['C+', 50], ['C', 46]]
+
+// Taxminiy daraja: yuqoridagi chegaralar foizga o'tkazilgan.
 // Haqiqiy imtihonda ball Rasch modeli bilan hisoblanadi, shuning uchun bu taxmin xolos.
 export function estimateGrade(percent) {
   if (percent >= 93) return 'A+'
@@ -10,6 +15,22 @@ export function estimateGrade(percent) {
   if (percent >= 62) return 'C+'
   if (percent >= 55) return 'C'
   return null
+}
+
+// Har fan bo'yicha prognoz: faqat milliy sertifikat formatidagi mock'lar (testId `mock-<fan>-<variant>`), oxirgi 3 tasining o'rtachasi.
+// attempts yangidan eskiga tartiblangan.
+export function forecastBySubject(attempts) {
+  const groups = new Map()
+  for (const attempt of attempts) {
+    if (!String(attempt.testId || '').startsWith('mock-')) continue
+    const subject = subjectOf(attempt.testId)
+    if (!groups.has(subject)) groups.set(subject, [])
+    if (groups.get(subject).length < 3) groups.get(subject).push(attempt.percent || 0)
+  }
+  return [...groups].map(([subject, list]) => {
+    const percent = Math.round(list.reduce((sum, value) => sum + value, 0) / list.length)
+    return { subject, percent, count: list.length, grade: estimateGrade(percent) }
+  })
 }
 
 export function answerText(detail) {
@@ -31,7 +52,7 @@ export function selectedText(detail) {
 export function attemptFromResult(result, extra = {}) {
   const errors = result.details.filter(d => !d.correct).map((d, i) => ({
     id: `${result.sessionId}-${i}`, text: d.text, options: d.options || [], answer: d.answer, selectedOption: typeof d.selected === 'number' ? d.selected : null, selectedText: selectedText(d),
-    explanation: d.explanation, topic: d.topic, topicId: d.topicId, front: d.text, back: answerText(d),
+    skipped: selectedText(d) === null, explanation: d.explanation, topic: d.topic, topicId: d.topicId, front: d.text, back: answerText(d),
   }))
   return {
     id: result.sessionId, testId: result.testId, type: result.kind, topicId: result.topicId ?? undefined, title: result.title,

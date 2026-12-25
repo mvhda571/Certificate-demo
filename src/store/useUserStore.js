@@ -154,7 +154,7 @@ export const useUserStore = create(persist((set, get) => {
     if (Number.isFinite(streak) && streak > (Number(state.profile.streak) || 0)) notifyStreak(streak)
     return {
       points: Number.isFinite(Number(result?.xp)) && result?.xp !== null ? Number(result.xp) : state.points,
-      profile: Number.isFinite(streak) && result?.streak !== null ? { ...state.profile, streak } : state.profile,
+      profile: Number.isFinite(streak) && result?.streak !== null ? { ...state.profile, streak, lastStudyDate: dateKey(result.lastStudyDate) || state.profile.lastStudyDate } : state.profile,
     }
   }),
   addPoints: (points, reward) => {

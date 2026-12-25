@@ -18,5 +18,5 @@ test('user state: yozish va o\'qish', async () => {
     return [];
   };
   await writeUserState(sql, 'u1', parseUserStateBody({ key: 'academy', data: { streak: 3 } }));
-  assert.deepEqual(await readUserState(sql, 'u1'), { state: { academy: { streak: 3 } } });
+  assert.deepEqual(await readUserState(sql, 'u1'), { state: { academy: { streak: 3 } }, versions: { academy: '' } });
 });

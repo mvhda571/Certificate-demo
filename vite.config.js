@@ -183,7 +183,8 @@ export default defineConfig(({ mode }) => {
           globPatterns: ['**/*.{js,css,html,woff,woff2,ttf}'],
           navigateFallback: '/index.html',
           // PDF va boshqa fayllar (nuqtali yo'llar) index.html bilan almashtirilmasin: telefonda PDF ochish/yuklash buzilardi.
-          navigateFallbackDenylist: [/^\/api\//, /\/[^/?]+\.[^/?]+$/],
+          // Huquqiy va namuna savol sahifalari oddiy HTML (scripts/build-static.mjs), ilova ularni almashtirmasin.
+          navigateFallbackDenylist: [/^\/api\//, /^\/(privacy|terms|oferta|savollar)(\/|$)/, /\/[^/?]+\.[^/?]+$/],
           runtimeCaching: [
             {
               // Bir marta ochilgan darslar offline ham ishlaydi; internet bor bo'lsa har doim serverdan (obuna tekshiriladi).
@@ -212,6 +213,20 @@ export default defineConfig(({ mode }) => {
         },
       }),
     ],
+    build: {
+      rolldownOptions: {
+        output: {
+          // Kam o'zgaradigan kutubxonalar alohida faylda: yangi deploy'dan keyin o'quvchi ularni qayta yuklamaydi.
+          codeSplitting: {
+            groups: [
+              { name: 'react', test: /node_modules[\\/](react|react-dom|scheduler|react-router|react-router-dom)[\\/]/, priority: 3 },
+              { name: 'motion', test: /node_modules[\\/](framer-motion|motion-dom|motion-utils)[\\/]/, priority: 2 },
+              { name: 'courses', test: /src[\\/]data[\\/]konspekt[\\/]/, priority: 2 },
+            ],
+          },
+        },
+      },
+    },
     define: {
       'import.meta.env.VITE_NEON_REALTIME_URL': JSON.stringify(env.VITE_NEON_REALTIME_URL || env.NEON_REALTIME_URL || ''),
       // Xato monitoringida qaysi deploy ekanini ko'rish uchun (Netlify build'da COMMIT_REF beriladi).

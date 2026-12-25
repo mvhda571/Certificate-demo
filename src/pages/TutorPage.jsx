@@ -31,7 +31,7 @@ import { useVoiceRecorder } from '../hooks/useVoiceRecorder'
 import { compressImage, ImageCompressError } from '../utils/imageCompress'
 import { stopSpeaking } from '../utils/speech'
 import { subjectEmoji } from '../utils/tutorSubjects'
-import { normalizeTutorMarkdown } from '../utils/tutorMarkdown'
+import { normalizeTutorMarkdown, stripInternalLabels } from '../utils/tutorMarkdown'
 import { useUserStore } from '../store/useUserStore'
 import 'katex/dist/katex.min.css'
 import './TutorPage.css'
@@ -172,7 +172,7 @@ function AssistantMessage({ message, onRetry, onCopy, copied }) {
 
         {!streaming && (
           <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-400">
-            {message.content && <ListenButton id={message.id} content={message.content} />}
+            {message.content && <ListenButton id={message.id} content={stripInternalLabels(message.content)} />}
             {message.content && (
               <button type="button" onClick={() => onCopy(message)} className="inline-flex items-center gap-1 rounded-md py-1 hover:text-slate-700 dark:hover:text-slate-200">
                 {copied ? <FiCheck aria-hidden="true" /> : <FiCopy aria-hidden="true" />}
@@ -184,7 +184,6 @@ function AssistantMessage({ message, onRetry, onCopy, copied }) {
                 <FiRotateCcw aria-hidden="true" />{t('tutor.retry')}
               </button>
             )}
-            {message.model && <span className="ml-auto font-mono" title={t('tutor.model', { model: message.model })}>{message.model}</span>}
           </div>
         )}
         {!streaming && message.content && message.status !== 'error' && (
@@ -504,7 +503,7 @@ export function TutorPage() {
 
   async function copyMessage(message) {
     try {
-      await navigator.clipboard.writeText(message.content)
+      await navigator.clipboard.writeText(stripInternalLabels(message.content))
       setCopiedId(message.id)
       window.setTimeout(() => setCopiedId(''), 1800)
     } catch {

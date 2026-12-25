@@ -3,6 +3,8 @@ import { persist } from 'zustand/middleware'
 import { registerCloudStore } from '../utils/cloudState'
 import { useUserStore } from './useUserStore'
 import { useMistakesStore, mistakeEntries, answerRows } from './useMistakesStore'
+import { isSkipped } from '../utils/skipped'
+import { mergeById } from '../utils/mergeState'
 import { notifyTestReward } from '../utils/rewardNotifications'
 
 // Har urinish serverda alohida qator bo'lib saqlanadi (app_test_attempts) — ustidan yozilmaydi.
@@ -35,7 +37,7 @@ export const useTestStore = create(persist((set) => ({
       useUserStore.getState().applyServerReward(server)
       notifyTestReward(Math.max(0, Math.min(100, attempt.percent || 0)), xp)
     }
-    return { attempts: [{ ...attempt, xpEarned: xp }, ...state.attempts], errorLog: [...(attempt.errors || []), ...state.errorLog].slice(0, 50) }
+    return { attempts: [{ ...attempt, xpEarned: xp }, ...state.attempts], errorLog: [...(attempt.errors || []).filter(item => !isSkipped(item)), ...state.errorLog].slice(0, 50) }
   }),
   clearErrors: () => set({ errorLog: [] }),
 }), { name: 'ncp-tests' }))
@@ -44,6 +46,11 @@ registerCloudStore('tests', useTestStore, {
   pick: ({ savedTests, errorLog, attempts }) => ({ savedTests: savedTests.slice(-100), errorLog: errorLog.slice(0, 50), attempts: attempts.slice(0, 200) }),
   empty: { savedTests: [], errorLog: [], attempts: [] },
   isEmpty: ({ savedTests, errorLog, attempts }) => !savedTests.length && !errorLog.length && !attempts.length,
+  merge: (local, remote) => ({
+    savedTests: mergeById(local.savedTests, remote.savedTests),
+    errorLog: mergeById(local.errorLog, remote.errorLog).slice(0, 50),
+    attempts: mergeById(local.attempts, remote.attempts).sort((a, b) => attemptDate(b) - attemptDate(a)),
+  }),
   // Kirganda: urinishlar bazadan olinadi, faqat shu brauzerda qolgan eski urinishlar bazaga yuklanadi, xatolar daftari qayta tuziladi.
   load: async () => {
     const response = await fetch('/api/auth/attempts', { credentials: 'same-origin', headers: { Accept: 'application/json' }, cache: 'no-store' })
@@ -57,7 +64,10 @@ registerCloudStore('tests', useTestStore, {
       type: item.kind, topicId: item.topicId ?? undefined, score: item.score, total: item.total, percent: item.percent, answers: item.answers, errors: item.mistakes,
     }))
     const attempts = [...fromServer, ...localOnly].sort((a, b) => attemptDate(b) - attemptDate(a))
-    useTestStore.setState({ attempts })
-    useMistakesStore.getState().rebuild(attempts)
+    return () => {
+      // Javobsiz qoldirilgan savollar kartochkalarga tushmasin (eski yozuvlar ham tozalanadi).
+      useTestStore.setState(state => ({ attempts, errorLog: state.errorLog.filter(item => !isSkipped(item)) }))
+      useMistakesStore.getState().rebuild(attempts)
+    }
   },
 })

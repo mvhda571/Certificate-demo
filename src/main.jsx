@@ -5,7 +5,7 @@ import App from './App.jsx'
 import { SnowEffect } from './components/Snow'
 import { Toaster } from 'sonner'
 import { I18nextProvider } from 'react-i18next'
-import i18n from './i18n'
+import i18n, { languageReady } from './i18n'
 import { RealtimeProvider } from '@neon/realtime-react'
 import { realtimeClient } from './realtime/client'
 import { registerSW } from 'virtual:pwa-register'
@@ -55,7 +55,7 @@ const rootOptions = {
   onCaughtError: (error) => { console.error(error); reportError(error, 'react-boundary') },
 }
 
-telegramLogin.finally(() => createRoot(document.getElementById('root'), rootOptions).render(
+Promise.allSettled([telegramLogin, languageReady]).then(() => createRoot(document.getElementById('root'), rootOptions).render(
   <StrictMode>
     <I18nextProvider i18n={i18n}>
       {realtimeClient

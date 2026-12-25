@@ -2,6 +2,8 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { registerCloudStore } from '../utils/cloudState'
 import { subjectOf } from '../utils/testSubject'
+import { isSkipped } from '../utils/skipped'
+import { mergeMistakes } from '../utils/mergeState'
 
 // testId turli joylarda turlicha tuziladi ("ona-tili-6", "tarix-7-...", "math-uzbmb-...") — fan va sinfni shundan ajratamiz.
 const gradeOf = testId => String(testId || '').match(/-(\d{1,2})(?=-|$)/)?.[1] || ''
@@ -32,8 +34,9 @@ function toEntry(item, meta) {
 // Bitta urinishni daftarga qo'llash: xatolar qo'shiladi/yangilanadi, to'g'ri yechilganlari olib tashlanadi.
 function applyTest(byKey, { testId, title, errors = [], solvedTexts = [], date }) {
   const meta = { subject: subjectOf(testId), grade: gradeOf(testId), title, date }
-  const wrong = errors.map(item => toEntry(item, meta)).filter(entry => entry.question)
-  const wrongKeys = new Set(wrong.map(entry => entry.key))
+  // Javobsiz savol daftarga tushmaydi, lekin yechilgan ham sanalmaydi (oldingi xato o'chib ketmaydi).
+  const wrong = errors.filter(item => !isSkipped(item)).map(item => toEntry(item, meta)).filter(entry => entry.question)
+  const wrongKeys = new Set(errors.map(item => keyOf(meta.subject, questionText(item))))
   solvedTexts.map(text => keyOf(meta.subject, text)).forEach(key => { if (!wrongKeys.has(key)) byKey.delete(key) })
   wrong.forEach(entry => {
     const previous = byKey.get(entry.key)
@@ -70,14 +73,17 @@ export const useMistakesStore = create(persist((set) => ({
   rebuild: attempts => set(state => {
     const byKey = new Map()
     const solvedAt = {}
+    const skipped = new Set()
     ;[...attempts].sort((a, b) => (a.date || Number(a.id) || 0) - (b.date || Number(b.id) || 0)).forEach(attempt => {
       const date = attempt.date || Number(attempt.id) || Date.now()
       const solvedTexts = (attempt.answers || []).filter(row => row.isCorrect).map(row => row.question)
       const subject = subjectOf(attempt.testId)
       solvedTexts.forEach(text => { solvedAt[keyOf(subject, text)] = date })
+      ;(attempt.errors || []).filter(isSkipped).forEach(item => skipped.add(keyOf(subject, questionText(item))))
       applyTest(byKey, { testId: attempt.testId, title: attempt.title, errors: attempt.errors || [], solvedTexts, date })
     })
-    state.mistakes.forEach(entry => { if (!byKey.has(entry.key) && !(solvedAt[entry.key] > entry.missedAt)) byKey.set(entry.key, entry) })
+    // Eski versiya javobsiz savollarni ham xato deb yozgan — ular tushirib qoldiriladi.
+    state.mistakes.forEach(entry => { if (!byKey.has(entry.key) && !(skipped.has(entry.key) && entry.selected == null) && !(solvedAt[entry.key] > entry.missedAt)) byKey.set(entry.key, entry) })
     for (const [key, entry] of byKey) if ((state.dismissed[key] || 0) >= entry.missedAt) byKey.delete(key)
     return { mistakes: sorted(byKey) }
   }),
@@ -89,6 +95,7 @@ export const useMistakesStore = create(persist((set) => ({
 export const wrongAnswers = (questions, answers) => questions.flatMap((question, index) => answers[index] === question.answer ? [] : [{ ...question, selectedOption: answers[index] }])
 
 registerCloudStore('mistakes', useMistakesStore, {
+  merge: mergeMistakes,
   pick: ({ mistakes, dismissed }) => ({ mistakes: mistakes.slice(0, 300), dismissed }),
   empty: { mistakes: [], dismissed: {} },
   isEmpty: ({ mistakes }) => !mistakes.length,

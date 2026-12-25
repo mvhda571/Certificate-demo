@@ -1,3 +1,4 @@
+import { stripInternalLabels } from '../../src/utils/tutorMarkdown.js';
 import { accessState } from '../platform/access.mjs';
 import { handleTutorRequest } from '../tutor/handler.mjs';
 import { getQuota } from '../tutor/quota.mjs';
@@ -165,7 +166,7 @@ export async function runTutorJob(sql, { chatId, userId, text, lang, fileId, mim
     await send(t(lang, ERROR_KEYS[result.error] || 'tutorFailed'));
     return;
   }
-  const parts = splitMessage(latexToText(result.answer));
+  const parts = splitMessage(latexToText(stripInternalLabels(result.answer)));
   const footer = remainingText(lang, result.quota);
   if (footer) {
     const last = parts.length - 1;

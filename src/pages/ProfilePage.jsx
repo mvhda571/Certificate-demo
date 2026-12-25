@@ -1,3 +1,4 @@
+import { getStreakWeek } from '../utils/streak'
 import { useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
@@ -87,7 +88,7 @@ function ProfileHeader({ profile, points, mistakeCount, isAdmin }) {
 
   const stats = [
     ['XP', points, FiZap, 'text-amber-500'],
-    ['Streak', t('ui.daysCount', { count: profile.streak || 0 }), FiAward, 'text-orange-500'],
+    ['Streak', t('ui.daysCount', { count: getStreakWeek(profile.streak, profile.lastStudyDate).streak }), FiAward, 'text-orange-500'],
     [t('ui.profile.mistakes'), mistakeCount, FiAlertCircle, 'text-red-500'],
     [t('ui.profile.tabs.goals'), profile.targetGrade || '—', FiTarget, 'text-emerald-500'],
   ]

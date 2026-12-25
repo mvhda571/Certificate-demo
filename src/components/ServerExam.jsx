@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { HiArrowRight as FiArrowRight, HiCheck as FiCheck, HiClock as FiClock, HiRefresh as FiRefresh, HiX as FiX } from 'react-icons/hi'
 import { fetchJson } from '../utils/fetchJson'
 import { apiErrorText } from '../utils/apiErrors'
@@ -127,7 +128,8 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
     return () => window.clearInterval(timer)
   }, [result, session])
 
-  const shell = children => <div ref={scrollRef} className="fixed inset-0 z-[90] overflow-y-auto bg-slate-100 dark:bg-slate-950">{children}</div>
+  // Sahifa ustida, body ichida chiziladi: sayt sarlavhasi (z-999) taymer va chiqish tugmasini yopib qolmasin.
+  const shell = children => createPortal(<div ref={scrollRef} className="fixed inset-0 z-[1100] overflow-y-auto bg-slate-100 text-slate-950 dark:bg-slate-950 dark:text-slate-100">{children}</div>, document.body)
   if (!session) return shell(<div className="mx-auto max-w-xl p-8 text-center">
     {error ? <><p className="font-semibold text-red-600">{apiErrorText(error)}</p><button type="button" onClick={onClose} className="btn-secondary mt-4">{t('ui.close')}</button></> : <p className="text-slate-500">{t('ui.exam.loading')}</p>}
   </div>)

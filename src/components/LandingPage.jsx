@@ -8,6 +8,7 @@ import { useThemeStore } from '../store/themeStore'
 import { Garland, SnowToggle } from './Snow'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
+import { LEGAL_LINKS } from '../config/legal'
 import { BOT_URL, SOCIAL_LINKS } from '../config/social'
 
 // Kirishdan oldingi tanishtiruv sahifasi. Tartib: header → hero → qanday ishlaydi → imkoniyatlar (tablar)
@@ -325,6 +326,7 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
       </div>
       <div className={`${WRAP} mt-10 space-y-2 text-center text-xs text-white/50`}>
         <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2"><span>{t('landing.contact')}:</span>{SOCIAL_LINKS.map(({ id, url, handle }) => { const Icon = SOCIAL_ICONS[id]; return <a key={id} {...linkProps(url)} aria-label={`${t(`landing.social.${id}`)}: ${handle}`} className="inline-flex items-center gap-1.5 text-white/80 hover:underline"><Icon className="shrink-0"/>{t(`landing.social.${id}`)}</a> })}</p>
+        <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">{LEGAL_LINKS.map(([href, key]) => <a key={href} href={href} className="text-white/80 hover:underline">{t(`legal.${key}`)}</a>)}</p>
         <p>Certificate Academy · {t('landing.footer')} · © {YEAR}</p>
       </div>
     </footer>

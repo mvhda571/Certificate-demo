@@ -122,6 +122,7 @@ function AuthForm({ onSignedIn, onForgot, initialMode = 'register' }) {
             </Field>
             {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(`auth.${error}`)}</p>}
             <button disabled={loading} className="btn-primary w-full rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 py-3.5 shadow-lg shadow-emerald-500/25 hover:from-emerald-600 hover:to-teal-600 disabled:cursor-wait disabled:opacity-70">{mode === 'register' ? t('auth.signUpButton') : t('auth.signInButton')} <FiArrowRight/></button>
+            {mode === 'register' && <p className="text-center text-xs leading-5 text-slate-500">{t('legal.consent')} <a href="/terms" target="_blank" rel="noopener" className="underline">{t('legal.terms')}</a> · <a href="/privacy" target="_blank" rel="noopener" className="underline">{t('legal.privacy')}</a>. {t('legal.minor')}</p>}
             {mode === 'login' && <button type="button" onClick={() => onForgot(form.email)} className="block w-full text-center text-sm font-bold text-emerald-600">{t('reset.link')}</button>}
             <p className="pt-1 text-center text-sm text-slate-500">{mode === 'register' ? t('auth.haveAccount') : t('auth.noAccount')} <button type="button" onClick={() => changeMode(mode === 'register' ? 'login' : 'register')} className="font-bold text-emerald-600 hover:underline dark:text-emerald-400">{mode === 'register' ? t('auth.signIn') : t('auth.signUp')}</button></p>
           </form>

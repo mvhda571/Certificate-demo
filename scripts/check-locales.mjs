@@ -13,7 +13,7 @@ const localesDir = fileURLToPath(new URL('../src/locales/', import.meta.url));
 const load = (lang) => JSON.parse(readFileSync(`${localesDir}${lang}.json`, 'utf8'));
 
 // Ataylab bir xil qoldirilgan kalitlar (masalan, IELTS Speaking doim ingliz tilida boshlanadi).
-const SAME_KEYS = new Set(['tutor.speaking.kickoff', 'tutor.model', 'tutor.internetChip']);
+const SAME_KEYS = new Set(['tutor.speaking.kickoff', 'tutor.internetChip']);
 const PLURAL = /_(zero|one|two|few|many|other)$/;
 // Tarjima qilinmasa ham to'g'ri bo'lgan qiymatlar: brend nomlari, qisqartmalar, raqam/belgi.
 const SAME_OK = /^(AI Tutor|Certificate( AI| Academy)?|IELTS.*|SAT|CEFR|DTM|PDF|Google|Telegram|Email|E-mail|OK|A\+?|B\+?|C\+?|B1|B2|C1|UZ|RU|EN|[\d\s.,:/%+–—-]*|\{\{[^}]+\}\}.*)$/i;

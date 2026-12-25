@@ -154,7 +154,7 @@ export async function awardXp(sql, userId, reward) {
     FROM updated
     JOIN inserted ON true
   `;
-  if (result) return result;
+  if (result) return { xp: result.xp, streak: result.streak, lastStudyDate: result.last_study_date || null, awarded: result.awarded };
 
   const [existing] = await sql`
     SELECT xp FROM app_xp_events WHERE user_id = ${userId} AND event_id = ${reward.eventId}

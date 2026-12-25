@@ -4,42 +4,57 @@ import { PremiumCertificateIcon } from '../components/PremiumCertificateIcon'
 import { SubjectProgressCharts } from '../components/SubjectProgressCharts'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { useTestStore } from '../store/useTestStore'
+import { attemptDate, useTestStore } from '../store/useTestStore'
+import { estimateGrade, forecastBySubject } from '../utils/examResult'
+import { isSkipped } from '../utils/skipped'
 import { useUserStore } from '../store/useUserStore'
 import { formatLocalizedDate } from '../utils/format'
 import { useLearningStore } from '../store/useLearningStore'
 import { MathText } from '../components/MathText'
-
-const gradeFor = percent => percent >= 93 ? 'A+' : percent >= 86 ? 'A' : percent >= 78 ? 'B+' : percent >= 70 ? 'B' : percent >= 62 ? 'C+' : percent >= 55 ? 'C' : 'O‘tmadi'
 
 export function ResultsPage() {
   const { t, i18n } = useTranslation()
   const attempts = useTestStore(state => state.attempts)
   const completed = useLearningStore(state => state.completed)
   const { profile, points } = useUserStore()
-  const latestThree = attempts.slice(0, 3)
-  const average = latestThree.length ? Math.round(latestThree.reduce((sum,item)=>sum+item.percent,0)/latestThree.length) : 0
-  const forecast = gradeFor(average)
+  const forecasts = forecastBySubject(attempts)
   const lessonCount = Object.keys(completed).length
   const locale = i18n.language === 'ru' ? 'ru-RU' : i18n.language === 'en' ? 'en-US' : 'uz-UZ'
-  const cards = [[BarChart3,t('resultsPage.averageTest'),`${average}%`],[BookOpenCheck,t('resultsPage.completedLessons'),lessonCount],[PremiumCertificateIcon,t('resultsPage.certificateForecast'),forecast],[Target,t('resultsPage.totalXp'),points]]
+  const cards = [[BarChart3,t('resultsPage.testCount'),attempts.length],[BookOpenCheck,t('resultsPage.completedLessons'),lessonCount],[Target,t('resultsPage.totalXp'),points]]
   return <div className="space-y-6">
-    <section className="hero-panel"><p className="eyebrow">{t('resultsPage.cabinet')}</p><h1 className="page-title">{t('resultsPage.welcome',{name:profile.name.split(' ')[0]})}</h1><p className="mt-2 text-sm text-slate-500 dark:text-slate-300">{t('resultsPage.averageCertificate')}: <b className="text-emerald-600">{average}% · {forecast}</b></p><p className="mt-1 text-xs text-slate-400">{t('resultsPage.lastThreeHint',{count:latestThree.length})}</p></section>
-    <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">{cards.map(([Icon,label,value])=><div key={label} className="card-panel min-w-0 p-4 sm:p-5"><Icon className={label===t('resultsPage.certificateForecast')?'':'h-5 w-5 text-blue-600'}/><p className="mt-3 text-xs leading-5 text-slate-500 dark:text-slate-300 sm:mt-5 sm:text-sm">{label}</p><p className="mt-1 break-words text-2xl font-black sm:text-3xl">{value}</p></div>)}</div>
+    <section className="hero-panel"><p className="eyebrow">{t('resultsPage.cabinet')}</p><h1 className="page-title">{t('resultsPage.welcome',{name:profile.name.split(' ')[0]})}</h1><p className="mt-2 text-sm text-slate-500 dark:text-slate-300">{t('resultsPage.intro')}</p></section>
+    <SubjectForecasts rows={forecasts} t={t}/>
+    <div className="grid grid-cols-3 gap-3 sm:gap-4">{cards.map(([Icon,label,value])=><div key={label} className="card-panel min-w-0 p-4 sm:p-5"><Icon className="h-5 w-5 text-blue-600"/><p className="mt-3 text-xs leading-5 text-slate-500 dark:text-slate-300 sm:mt-5 sm:text-sm">{label}</p><p className="mt-1 break-words text-2xl font-black sm:text-3xl">{value}</p></div>)}</div>
     <SubjectProgressCharts/>
     <section className="card-panel overflow-hidden"><div className="border-b border-slate-100 p-5 dark:border-slate-800 sm:p-6"><h2 className="text-xl font-bold">{t('resultsPage.history')}</h2><p className="mt-1 text-sm text-slate-500">{t('resultsPage.historyHint')}</p></div>{attempts.length?<div className="divide-y divide-slate-100 dark:divide-slate-800">{attempts.map(attempt=><AttemptHistory key={attempt.id} attempt={attempt} locale={locale} t={t}/>)}</div>:<div className="p-8 text-center sm:p-12"><BookOpenCheck className="mx-auto h-10 w-10 text-slate-300"/><h3 className="mt-4 font-bold">{t('resultsPage.empty')}</h3><p className="mt-2 text-sm text-slate-500">{t('resultsPage.emptyHint')}</p><Link to="/tests" className="btn-primary mt-5">{t('resultsPage.startTest')}</Link></div>}</section>
   </div>
 }
 
+// Fanlar aralashtirilmaydi: tarix va matematika mock'lari alohida prognoz beradi.
+function SubjectForecasts({ rows, t }) {
+  return <section className="card-panel p-5 sm:p-6">
+    <div className="flex items-center gap-3"><PremiumCertificateIcon/><h2 className="text-xl font-bold">{t('resultsPage.forecastTitle')}</h2></div>
+    <p className="mt-1 text-sm text-slate-500">{t('resultsPage.forecastHint')}</p>
+    {rows.length
+      ? <ul className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">{rows.map(row => <li key={row.subject} className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60">
+        <p className="text-sm font-semibold">{t(`mock.subjects.${row.subject}`)}</p>
+        <p className="mt-1 text-2xl font-black">{row.percent}% <span className={`text-base ${row.grade ? 'text-emerald-600' : 'text-slate-500'}`}>{row.grade || t('resultsPage.belowC')}</span></p>
+        <p className="mt-1 text-xs text-slate-500">{t('resultsPage.mockBasis', { count: row.count })}</p>
+      </li>)}</ul>
+      : <p className="mt-4 rounded-2xl bg-slate-50 p-4 text-sm text-slate-500 dark:bg-slate-800/60">{t('resultsPage.noMocks')} <Link to="/tests" className="font-bold text-emerald-600 underline">{t('resultsPage.startTest')}</Link></p>}
+  </section>
+}
+
 function AttemptHistory({ attempt, locale, t }) {
   const [open, setOpen] = useState(false)
-  const errors = attempt.errors || []
+  const errors = (attempt.errors || []).filter(item => !isSkipped(item))
+  const skipped = (attempt.errors || []).length - errors.length
   return <article>
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full flex-wrap items-center justify-between gap-4 p-5 text-left transition hover:bg-slate-50 dark:hover:bg-slate-800/50">
-      <div><p className="font-semibold">{attempt.title||attempt.testId}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{formatLocalizedDate(attempt.id, locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}</p></div>
-      <div className="flex items-center gap-3"><div className="text-right"><b className="text-xl">{attempt.percent}%</b><span className="ml-3 pill bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10">{attempt.certificateLevel||gradeFor(attempt.percent)}</span></div><span className={`text-xl transition ${open?'rotate-180':''}`}>⌄</span></div>
+      <div><p className="font-semibold">{attempt.title||attempt.testId}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{formatLocalizedDate(attemptDate(attempt), locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}{skipped > 0 && ` · ${t('resultsPage.skippedCount',{count:skipped})}`}</p></div>
+      <div className="flex items-center gap-3"><div className="text-right"><b className="text-xl">{attempt.percent}%</b><span className="ml-3 pill bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10">{estimateGrade(attempt.percent) || t('resultsPage.belowC')}</span></div><span className={`text-xl transition ${open?'rotate-180':''}`}>⌄</span></div>
     </button>
-    {open && <div className="border-t border-slate-100 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/30">{errors.length?<div className="space-y-3">{errors.map((error,index)=><ErrorAccordion key={error.id||`${attempt.id}-${index}`} error={error} index={index} t={t}/>)}</div>:<div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-center text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10">{t('resultsPage.noMistakes')}</div>}</div>}
+    {open && <div className="border-t border-slate-100 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/30">{errors.length?<div className="space-y-3">{errors.map((error,index)=><ErrorAccordion key={error.id||`${attempt.id}-${index}`} error={error} index={index} t={t}/>)}</div>:<div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-center text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10">{t(skipped ? 'resultsPage.onlySkipped' : 'resultsPage.noMistakes')}</div>}</div>}
   </article>
 }
 

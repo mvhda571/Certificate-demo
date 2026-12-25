@@ -254,7 +254,7 @@ export async function submitSession(sql, user, body) {
     const result = {
       lessonCompleted,
       sessionId: session.id, testId: session.test_id, kind: session.kind, topicId: session.topic_id, title: session.title,
-      ...graded, timedOut: Boolean(session.expired), xpAwarded: reward.awarded || 0, xp: reward.xp ?? null, streak: reward.streak ?? null, dailyLimit: Boolean(reward.dailyLimit),
+      ...graded, timedOut: Boolean(session.expired), xpAwarded: reward.awarded || 0, xp: reward.xp ?? null, streak: reward.streak ?? null, lastStudyDate: reward.lastStudyDate ?? reward.last_study_date ?? null, dailyLimit: Boolean(reward.dailyLimit),
     };
     await sql`UPDATE app_test_sessions SET result = ${JSON.stringify(result)}::jsonb WHERE id = ${session.id}`;
     return result;

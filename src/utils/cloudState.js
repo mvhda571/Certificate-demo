@@ -20,18 +20,41 @@ const setDirty = (key, value) => {
 
 let currentUserId = ''
 
-async function upload(key) {
+// Kalitlar tartibiga bog'liq bo'lmagan matn: Postgres jsonb kalitlarni qayta tartiblaydi, oddiy JSON.stringify esa "o'zgardi" derdi.
+export function canonical(value) {
+  if (Array.isArray(value)) return `[${value.map(item => canonical(item === undefined ? null : item)).join(',')}]`
+  if (value && typeof value === 'object') return `{${Object.keys(value).filter(key => value[key] !== undefined).sort().map(key => `${JSON.stringify(key)}:${canonical(value[key])}`).join(',')}}`
+  return JSON.stringify(value) ?? 'null'
+}
+
+async function upload(key, retry = true) {
   const entry = entries.get(key)
   if (!entry || !currentUserId) return
   const userId = currentUserId
+  const data = entry.pick(entry.store.getState())
+  const text = canonical(data)
+  // Serverdagi nusxa bilan bir xil — so'rov yuborilmaydi.
+  if (text === entry.synced) return setDirty(key, false)
   const response = await fetch('/api/auth/state', {
     method: 'PUT',
     credentials: 'same-origin',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-    body: JSON.stringify({ key, data: entry.pick(entry.store.getState()) }),
+    body: JSON.stringify({ key, data, base: entry.version }),
   })
+  if (response.status === 409 && retry) {
+    // Boshqa qurilma oldinroq yozgan: ikkalasi birlashtiriladi va qayta yuboriladi.
+    const remote = await response.json()
+    if (userId !== currentUserId) return
+    adopt(entry, remote.data, remote.version)
+    applyServer(entry, entry.merge(entry.pick(entry.store.getState()), { ...entry.empty, ...remote.data }))
+    return upload(key, false)
+  }
   if (!response.ok) throw new Error(`state_save_failed_${response.status}`)
-  if (userId === currentUserId && !entry.timer) setDirty(key, false)
+  const saved = await response.json().catch(() => ({}))
+  if (userId !== currentUserId) return
+  entry.version = saved.version || ''
+  entry.synced = text
+  if (!entry.timer) setDirty(key, false)
 }
 
 function scheduleUpload(key) {
@@ -48,6 +71,12 @@ function applyServer(entry, data) {
   try { entry.store.setState(data) } finally { entry.applying = false }
 }
 
+// Serverdagi nusxani "oxirgi ma'lum holat" deb eslab qoladi.
+function adopt(entry, data, version) {
+  entry.version = version || ''
+  entry.synced = data ? canonical(entry.pick({ ...entry.empty, ...data })) : ''
+}
+
 async function syncAll(userId) {
   const meta = readMeta()
   if (meta.ownerId && meta.ownerId !== userId) {
@@ -60,21 +89,33 @@ async function syncAll(userId) {
 
   const response = await fetch('/api/auth/state', { credentials: 'same-origin', headers: { Accept: 'application/json' }, cache: 'no-store' })
   if (!response.ok) throw new Error(`state_load_failed_${response.status}`)
-  const { state = {} } = await response.json()
+  const { state = {}, versions = {} } = await response.json()
   if (userId !== currentUserId) return
   const dirty = readMeta().dirty || {}
   for (const [key, entry] of entries) {
     const local = entry.pick(entry.store.getState())
-    if (dirty[key]) scheduleUpload(key)
+    adopt(entry, state[key], versions[key])
+    if (dirty[key]) {
+      // Yuborilmay qolgan o'zgarish: serverdagi yangiroq nusxa ustidan yozilmaydi, birlashtiriladi.
+      if (state[key]) applyServer(entry, entry.merge(local, { ...entry.empty, ...state[key] }))
+      scheduleUpload(key)
+    }
     else if (state[key]) applyServer(entry, { ...entry.empty, ...state[key] })
     else if (!entry.isEmpty(local)) scheduleUpload(key)
   }
-  for (const entry of entries.values()) entry.load?.().catch(error => console.error('[cloud-state]', error.message))
+  // load bazadagi urinishlarni oladi va ularni qo'llaydigan funksiya qaytaradi. Bu ma'lumot serverdan kelgani uchun
+  // qayta yuklanmaydi (avval har sahifa ochilishida 2 ta ortiqcha saqlash so'rovi ketardi).
+  for (const entry of entries.values()) entry.load?.().then(apply => {
+    if (userId !== currentUserId) return
+    for (const item of entries.values()) item.applying = true
+    try { apply() } finally { for (const item of entries.values()) item.applying = false }
+  }).catch(error => console.error('[cloud-state]', error.message))
 }
 
+// merge(local, remote) — ikki qurilmadagi o'zgarishlarni birlashtirish.
 // pick — serverga yuboriladigan qism; empty — bo'sh holat; isEmpty — yuklashga arziydimi.
-export function registerCloudStore(key, store, { pick, empty, isEmpty, load }) {
-  const entry = { store, pick, empty, isEmpty, load, timer: null, applying: false }
+export function registerCloudStore(key, store, { pick, empty, isEmpty, load, merge = local => local }) {
+  const entry = { store, pick, empty, isEmpty, load, merge, synced: '', version: '', timer: null, applying: false }
   entries.set(key, entry)
   store.subscribe((state, previous) => {
     if (entry.applying || !currentUserId) return
