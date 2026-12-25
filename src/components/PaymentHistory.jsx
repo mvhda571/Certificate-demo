@@ -21,7 +21,7 @@ export function PaymentHistory() {
   const { access, payments } = data
   return <div className="space-y-4">
     <dl className="grid gap-3 sm:grid-cols-2">
-      <div className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60"><dt className="text-xs text-slate-500">{t('ui.payments.plan')}</dt><dd className="font-bold">{t(`ui.payments.plans.${access.status}`)}</dd></div>
+      <div className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60"><dt className="text-xs text-slate-500">{t('ui.payments.plan')}</dt><dd className="font-bold">{t(`ui.payments.plans.${access.status === 'paid' && access.pro ? 'pro' : access.status}`)}</dd></div>
       <div className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60"><dt className="text-xs text-slate-500">{t('ui.payments.until')}</dt><dd className="font-bold">{access.endsAt ? formatDateTime(access.endsAt) : access.status === 'admin' ? t('ui.payments.unlimited') : t('ui.payments.ended')}</dd></div>
     </dl>
     <div>

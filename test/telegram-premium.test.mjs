@@ -25,6 +25,8 @@ function approvalSql(account) {
   let approvals = 0;
   const sql = mockSql([
     ...baseRoutes(account),
+    ['information_schema', () => [{ count: 3 }]],
+    ['CREATE UNIQUE INDEX', () => []],
     ['WITH reviewed AS', () => (approvals++ === 0
       ? [{ id: REQUEST_ID, user_id: 'u1', status: 'approved', amount_som: 30000, premium_until: '2027-01-16T10:00:00Z' }]
       : [])],

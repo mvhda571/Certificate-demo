@@ -16,9 +16,9 @@ const footClass = 'mt-5 flex items-center justify-between border-t border-slate-
 
 function Hero({ eyebrow, title, children }) {
   const { t } = useTranslation()
-  const status = useUserStore(state => getAccess(state.profile).status)
+  const access = getAccess(useUserStore(state => state.profile))
   return <section className="hero-panel"><p className="eyebrow text-orange-600">{eyebrow}</p><h1 className="page-title">{title}</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{children}</p>
-    {['trial', 'expired'].includes(status) && <p className="mt-4 text-sm font-semibold text-orange-700 dark:text-orange-300">{t('pro.freeNote')} <Link to="/subscription" className="underline">{t('pro.subscribe')}</Link></p>}
+    {access.status !== 'unknown' && !access.pro && <p className="mt-4 text-sm font-semibold text-orange-700 dark:text-orange-300">{t('pro.freeNote')} <Link to="/subscription" className="underline">{t('pro.subscribe')}</Link></p>}
   </section>
 }
 

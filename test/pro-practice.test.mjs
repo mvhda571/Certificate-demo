@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { answerQuestion, loadBank, nextQuestion, REVIEW_DAYS, topicProgress } from '../server/content/practice.mjs';
-import { call, courses, DAY, expired, full, get, limited, mockSql, paid, practice, trial } from './pro-helpers.mjs';
+import { call, courses, DAY, expired, full, get, limited, mockSql, pro, practice, trial } from './pro-helpers.mjs';
 
 const collections = courses.filter((entry) => entry.grade === 'toplam');
 
@@ -22,10 +22,10 @@ test('mashq API: trial va expired yopiq mavzudan savol ololmaydi', async () => {
   }
   // Obuna paytida olingan savolga muddat tugagach javob berib ham yechimni olib bo'lmaydi.
   const states = new Map();
-  const { body } = await practice(mockSql(paid, states), 'pro-kimyo-toplam', 2);
+  const { body } = await practice(mockSql(pro, states), 'pro-kimyo-toplam', 2);
   assert.equal((await practice(mockSql(expired, states), 'pro-kimyo-toplam', 2, { id: body.question.id, option: 0 })).status, 402);
   for (const [key, topicId, status] of [['pro-kimyo', 1, 404], ['fizika-7', 1, 404], ['../../.env', 1, 404], ['pro-kimyo-toplam', 99, 404], ['pro-kimyo-toplam', '1', 400]]) {
-    assert.equal((await practice(mockSql(paid), key, topicId)).status, status, key);
+    assert.equal((await practice(mockSql(pro), key, topicId)).status, status, key);
   }
   assert.equal((await practice(mockSql(null), 'pro-kimyo-toplam', 1)).status, 401);
 });

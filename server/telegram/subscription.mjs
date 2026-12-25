@@ -20,7 +20,7 @@ const RECEIPT_ERRORS = {
 
 function statusLine(ctx, access) {
   if (access.status === 'admin') return ctx.tr('premiumAdmin');
-  if (access.status === 'paid') return ctx.tr('premiumPaid', { until: formatDate(access.endsAt) });
+  if (access.status === 'paid') return ctx.tr('premiumPaid', { plan: ctx.tr(access.pro ? 'planPro' : 'planStandard'), until: formatDate(access.endsAt) });
   if (access.status === 'trial') return ctx.tr('premiumTrial', { until: formatDate(access.endsAt), days: access.trialDays });
   return ctx.tr('premiumExpired');
 }
@@ -32,9 +32,11 @@ export async function showPremium(ctx) {
   const lines = [`<b>${ctx.tr('premiumTitle')}</b>`, statusLine(ctx, access)];
   if (access.status === 'admin') return ctx.reply(lines.join('\n'), { parse_mode: 'HTML' });
 
-  lines.push('', ctx.tr('premiumPrice', { price: money(offer.priceSom), days: offer.days }));
+  const [standard, pro] = offer.plans;
+  lines.push('', ctx.tr('premiumPrice', { price: money(standard.priceSom), days: offer.days }));
+  lines.push(ctx.tr('premiumPricePro', { old: pro.oldPriceSom ? `<s>${money(pro.oldPriceSom)}</s> ` : '', price: money(pro.priceSom), days: offer.days }));
   if (offer.request?.status === 'pending') {
-    lines.push('', ctx.tr('receiptPending'));
+    lines.push('', ctx.tr('receiptPending'), '', ctx.tr('payHelp'));
     return ctx.reply(lines.join('\n'), { parse_mode: 'HTML' });
   }
   if (offer.request?.status === 'rejected' && offer.request.adminNote) {
@@ -48,8 +50,11 @@ export async function showPremium(ctx) {
   const keyboard = new InlineKeyboard();
   for (const card of offer.cards) {
     lines.push(`💳 <code>${escapeHtml(card.cardNumber)}</code>\n${escapeHtml(card.holderName)}${card.bank ? ` · ${escapeHtml(card.bank)}` : ''}`);
-    keyboard.text(ctx.tr('sendReceiptFor', { last4: card.cardNumber.slice(-4) }), `pc:${card.id}`).row();
+    const last4 = card.cardNumber.slice(-4);
+    keyboard.text(ctx.tr('sendReceiptFor', { plan: ctx.tr('planStandard'), last4 }), `pc:${card.id}`).row();
+    keyboard.text(ctx.tr('sendReceiptFor', { plan: ctx.tr('planPro'), last4 }), `pp:${card.id}`).row();
   }
+  lines.push('', ctx.tr('payHelp'));
   return ctx.reply(lines.join('\n'), { parse_mode: 'HTML', reply_markup: keyboard });
 }
 
@@ -62,7 +67,7 @@ async function receiveReceipt(ctx, session) {
   try {
     const bytes = await downloadTelegramFile(ctx.api, fileId, RECEIPT_LIMIT_BYTES);
     if (!bytes) throw new HttpError(400, 'invalid_receipt_size');
-    await submitPremiumRequest(ctx.sql, ctx.account, { cardId: session.data.cardId, mime, bytes });
+    await submitPremiumRequest(ctx.sql, ctx.account, { cardId: session.data.cardId, plan: session.data.plan || 'standard', mime, bytes });
   } catch (error) {
     if (error instanceof HttpError && RECEIPT_ERRORS[error.code]) {
       if (error.code !== 'invalid_receipt' && error.code !== 'invalid_receipt_size') await setSession(ctx.sql, ctx.chat.id, 'idle');
@@ -131,10 +136,10 @@ export const premiumMenu = requireAccount(showPremium);
 
 export function registerSubscription(bot, stateHandlers, mediaHandlers) {
   bot.callbackQuery('premium', premiumMenu);
-  bot.callbackQuery(/^pc:([\da-f-]{36})$/i, requireAccount(async (ctx) => {
+  bot.callbackQuery(/^p([cp]):([\da-f-]{36})$/i, requireAccount(async (ctx) => {
     await ctx.answerCallbackQuery();
     if (accessState(ctx.account).status === 'admin') return undefined;
-    await setSession(ctx.sql, ctx.chat.id, 'await_receipt', { cardId: ctx.match[1] });
+    await setSession(ctx.sql, ctx.chat.id, 'await_receipt', { cardId: ctx.match[2], plan: ctx.match[1].toLowerCase() === 'p' ? 'pro' : 'standard' });
     return ctx.reply(ctx.tr('sendReceipt'));
   }));
   bot.callbackQuery(/^rv:a:([\da-f-]{36})$/i, approve);

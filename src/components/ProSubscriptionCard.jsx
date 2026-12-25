@@ -2,10 +2,15 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
-import { FiAlertTriangle, FiCheck, FiClock, FiCopy, FiCreditCard, FiGift, FiStar, FiUpload, FiX } from 'react-icons/fi'
+import { FiAlertTriangle, FiAward, FiCheck, FiClock, FiCopy, FiCreditCard, FiGift, FiMessageSquare, FiSend, FiStar, FiUpload, FiX } from 'react-icons/fi'
+import { SOCIAL_LINKS } from '../config/social'
 import { useUserStore } from '../store/useUserStore'
 import { compressReceipt, getAccess, premiumErrorText } from '../utils/premium'
 import { formatLocalizedDate, formatNumber } from '../utils/format'
+
+// Server javobi kelguncha ko'rsatiladigan narxlar (server: payments.mjs planOffers).
+const ADMIN = SOCIAL_LINKS.find(link => link.id === 'admin')
+const FALLBACK = { standard: { id: 'standard', priceSom: 39000, oldPriceSom: null }, pro: { id: 'pro', priceSom: 99000, oldPriceSom: 120000 } }
 
 async function fetchPremiumInfo() {
   const response = await fetch('/api/premium', { credentials: 'same-origin', headers: { Accept: 'application/json' } })
@@ -30,8 +35,8 @@ export function AccessStatus({ access, compact = false }) {
   }
   if (access.status === 'paid') {
     return <div className="rounded-2xl border border-blue-200 bg-blue-50 p-4 dark:border-blue-500/30 dark:bg-blue-500/10">
-      <p className="flex items-center gap-2 font-bold text-blue-800 dark:text-blue-200"><FiCheck/> {t('sub.active', { date: formatLocalizedDate(access.endsAt, i18n.language) })}</p>
-      <p className="mt-1 text-xs text-blue-700 dark:text-blue-300">{t('sub.activeText', { count: access.daysLeft })}</p>
+      <p className="flex items-center gap-2 font-bold text-blue-800 dark:text-blue-200"><FiCheck/> {t('sub.active', { plan: access.pro ? t('sub.pro') : t('sub.standard'), date: formatLocalizedDate(access.endsAt, i18n.language) })}</p>
+      <p className="mt-1 text-xs text-blue-700 dark:text-blue-300">{t('sub.activeText', { count: access.daysLeft })}{access.pro && access.proUntil !== access.endsAt && ` ${t('sub.proUntil', { date: formatLocalizedDate(access.proUntil, i18n.language) })}`}</p>
     </div>
   }
   if (access.status === 'expired') {
@@ -59,7 +64,7 @@ export function SubscriptionPanel() {
   const refreshUser = useUserStore(state => state.refreshUser)
   const [info, setInfo] = useState(null)
   const [loadError, setLoadError] = useState('')
-  const [open, setOpen] = useState(false)
+  const [openPlan, setOpenPlan] = useState('')
   const [reloadKey, setReloadKey] = useState(0)
 
   useEffect(() => {
@@ -70,7 +75,8 @@ export function SubscriptionPanel() {
         setInfo(data)
         setLoadError('')
         // Admin tasdiqlagan bo'lsa, profil holati ham yangilanadi (sahifani qayta yuklamasdan).
-        if ((data.premiumUntil || '') !== (useUserStore.getState().profile.premiumUntil || '')) refreshUser()
+        const current = useUserStore.getState().profile
+        if ((data.premiumUntil || '') !== (current.premiumUntil || '') || (data.proUntil || '') !== (current.access?.proUntil || '')) refreshUser()
       })
       .catch((error) => { if (!cancelled) setLoadError(error.message) })
     return () => { cancelled = true }
@@ -80,8 +86,18 @@ export function SubscriptionPanel() {
   const request = info?.request
   const pending = request?.status === 'pending'
   const rejected = request?.status === 'rejected' && access.status !== 'paid'
-  const price = info?.priceSom ?? 39000
+  const offer = (id) => info?.plans?.find(plan => plan.id === id) || FALLBACK[id]
+  const standard = offer('standard')
+  const pro = offer('pro')
+  const discount = pro.oldPriceSom ? Math.floor((1 - pro.priceSom / pro.oldPriceSom) * 100) : 0
   const days = info?.days ?? 30
+
+  const footer = (plan, active) => {
+    if (pending) return <p className="text-center text-xs font-semibold text-amber-700 dark:text-amber-300">{t('sub.checking')}</p>
+    if (!info) return null
+    if (!info.cards.length) return <p className="text-center text-xs text-slate-500">{t('sub.noCard')}</p>
+    return <button type="button" onClick={() => setOpenPlan(plan)} className={`btn-primary w-full justify-center ${plan === 'pro' ? 'bg-orange-500 hover:bg-orange-600' : ''}`}>{active ? t('sub.extend') : t(plan === 'pro' ? 'sub.buyPro' : 'sub.buy')}</button>
+  }
 
   return <section className="space-y-4">
     <AccessStatus access={access}/>
@@ -97,14 +113,17 @@ export function SubscriptionPanel() {
         footer={<p className="text-center text-xs text-slate-500">{t('sub.trialFoot')}</p>}
       />
       <PlanCard
-        icon={FiStar} tone="blue" title={t('sub.standard')} price={t('sub.som', { price: formatNumber(price) })} period={t('sub.daysCount', { count: days })}
-        badge={access.status === 'paid' ? t('sub.activeBadge') : t('sub.recommended')} highlighted
+        icon={FiStar} tone="blue" title={t('sub.standard')} price={t('sub.som', { price: formatNumber(standard.priceSom) })} period={t('sub.daysCount', { count: days })}
+        badge={access.status === 'paid' && !access.pro ? t('sub.activeBadge') : access.pro ? '' : t('sub.recommended')} highlighted
         features={t('sub.standardFeatures', { returnObjects: true })}
-        footer={info && !pending
-          ? info.cards.length > 0
-            ? <button type="button" onClick={() => setOpen(true)} className="btn-primary w-full justify-center">{access.status === 'paid' ? t('sub.extend') : t('sub.buy')}</button>
-            : <p className="text-center text-xs text-slate-500">{t('sub.noCard')}</p>
-          : pending ? <p className="text-center text-xs font-semibold text-amber-700 dark:text-amber-300">{t('sub.checking')}</p> : null}
+        footer={footer('standard', access.status === 'paid' && !access.pro)}
+      />
+      <PlanCard
+        icon={FiAward} tone="orange" title={t('sub.pro')} price={t('sub.som', { price: formatNumber(pro.priceSom) })} period={t('sub.daysCount', { count: days })}
+        oldPrice={pro.oldPriceSom ? t('sub.som', { price: formatNumber(pro.oldPriceSom) }) : ''}
+        badge={access.pro && access.status === 'paid' ? t('sub.activeBadge') : discount > 0 ? t('sub.discount', { percent: discount }) : ''}
+        features={t('sub.proFeatures', { returnObjects: true })}
+        footer={footer('pro', access.pro)}
       />
     </div>
 
@@ -114,21 +133,38 @@ export function SubscriptionPanel() {
         {t('sub.steps', { returnObjects: true }).map((text, index) => <li key={text} className="flex gap-3 rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-emerald-500 text-xs font-black text-white">{index + 1}</span><span className="text-slate-600 dark:text-slate-300">{text}</span></li>)}
       </ol>
     </div>
-    {open && info && <CheckoutDialog info={info} onClose={() => setOpen(false)} onSubmitted={() => { setOpen(false); setReloadKey(key => key + 1) }}/>}
+    <PaymentHelp className="card-panel p-5"/>
+    {openPlan && info && <CheckoutDialog info={info} plan={offer(openPlan)} onClose={() => setOpenPlan('')} onSubmitted={() => { setOpenPlan(''); setReloadKey(key => key + 1) }}/>}
   </section>
 }
 
+// To'lov muammosi yoki pulni qaytarish: admin Telegram'i va saytdagi murojaat sahifasi.
+function PaymentHelp({ className }) {
+  const { t } = useTranslation()
+  return <div className={className}>
+    <h3 className="font-bold">{t('sub.help.title')}</h3>
+    <p className="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-300">{t('sub.help.text')}</p>
+    <div className="mt-3 flex flex-wrap gap-2">
+      <a href={ADMIN.url} target="_blank" rel="noreferrer" className="btn-primary"><FiSend/> {t('sub.help.telegram')} · {ADMIN.handle}</a>
+      <Link to="/feedback?category=payment" className="btn-secondary"><FiMessageSquare/> {t('ui.writeAdmin')}</Link>
+    </div>
+  </div>
+}
+
 const TONES = {
+  orange: 'bg-orange-100 text-orange-600 dark:bg-orange-500/15 dark:text-orange-300',
   emerald: 'bg-emerald-100 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-300',
   blue: 'bg-blue-100 text-blue-600 dark:bg-blue-500/15 dark:text-blue-300',
   amber: 'bg-amber-100 text-amber-600 dark:bg-amber-500/15 dark:text-amber-300',
 }
 
-function PlanCard({ icon: Icon, tone, title, price, period, badge, features, footer, highlighted = false, muted = false }) {
-  return <article className={`relative flex flex-col rounded-3xl border-2 bg-white p-5 dark:bg-slate-900 ${highlighted ? 'border-blue-500 shadow-lg shadow-blue-500/10' : 'border-slate-200 dark:border-slate-700'} ${muted ? 'opacity-80' : ''}`}>
-    {badge && <span className={`absolute right-4 top-4 rounded-full px-2.5 py-1 text-[11px] font-black ${highlighted ? 'bg-blue-600 text-white' : muted ? 'bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300' : 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300'}`}>{badge}</span>}
+function PlanCard({ icon: Icon, tone, title, price, oldPrice = '', period, badge, features, footer, highlighted = false, muted = false }) {
+  const { t } = useTranslation()
+  return <article className={`relative flex flex-col rounded-3xl border-2 bg-white p-5 dark:bg-slate-900 ${highlighted ? 'border-blue-500 shadow-lg shadow-blue-500/10' : tone === 'orange' ? 'border-orange-400 dark:border-orange-500/60' : 'border-slate-200 dark:border-slate-700'} ${muted ? 'opacity-80' : ''}`}>
+    {badge && <span className={`absolute right-4 top-4 rounded-full px-2.5 py-1 text-[11px] font-black ${highlighted ? 'bg-blue-600 text-white' : tone === 'orange' ? 'bg-orange-500 text-white' : muted ? 'bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300' : 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300'}`}>{badge}</span>}
     <span className={`grid h-11 w-11 place-items-center rounded-xl ${TONES[tone]}`}><Icon className="h-5 w-5"/></span>
     <h3 className="mt-4 text-lg font-black">{title}</h3>
+    {oldPrice && <p className="mt-1 text-sm text-slate-500"><span className="sr-only">{t('sub.oldPrice')} </span><s>{oldPrice}</s></p>}
     <p className="mt-1"><span className="text-2xl font-black">{price}</span>{period && <span className="text-sm text-slate-500"> / {period}</span>}</p>
     <ul className="mt-4 flex-1 space-y-2 text-sm">
       {features.map(feature => <li key={feature} className="flex items-start gap-2"><FiCheck className="mt-0.5 shrink-0 text-emerald-500"/><span>{feature}</span></li>)}
@@ -137,7 +173,7 @@ function PlanCard({ icon: Icon, tone, title, price, period, badge, features, foo
   </article>
 }
 
-function CheckoutDialog({ info, onClose, onSubmitted }) {
+function CheckoutDialog({ info, plan, onClose, onSubmitted }) {
   const { t } = useTranslation()
   const [cardId, setCardId] = useState(info.cards[0]?.id || '')
   const [receipt, setReceipt] = useState('')
@@ -185,7 +221,7 @@ function CheckoutDialog({ info, onClose, onSubmitted }) {
         method: 'POST',
         credentials: 'same-origin',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ cardId, receipt }),
+        body: JSON.stringify({ cardId, receipt, plan: plan.id }),
       })
       const data = await response.json().catch(() => ({}))
       if (!response.ok) throw new Error(premiumErrorText(data.error))
@@ -201,13 +237,13 @@ function CheckoutDialog({ info, onClose, onSubmitted }) {
   return <div className="fixed inset-0 z-[120] grid place-items-center overflow-y-auto bg-slate-950/60 p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
     <form onSubmit={submit} className="w-full max-w-md rounded-3xl bg-white p-5 text-slate-950 shadow-2xl dark:bg-slate-900 dark:text-white sm:p-6">
       <div className="flex items-start justify-between gap-3">
-        <div><h3 id="checkout-title" className="text-lg font-black">{t('ui.checkout.title', { count: info.days })}</h3><p className="text-2xl font-black text-emerald-600">{t('sub.som', { price: formatNumber(info.priceSom) })}</p></div>
+        <div><h3 id="checkout-title" className="text-lg font-black">{t('ui.checkout.title', { count: info.days, plan: t(`sub.${plan.id}`) })}</h3><p className="text-2xl font-black text-emerald-600">{t('sub.som', { price: formatNumber(plan.priceSom) })}</p></div>
         <button type="button" onClick={onClose} aria-label={t('ui.close')} className="icon-button"><FiX/></button>
       </div>
 
       <ol className="mt-4 space-y-4 text-sm">
         <li>
-          <p className="font-bold">{t('ui.checkout.step1', { price: formatNumber(info.priceSom) })}</p>
+          <p className="font-bold">{t('ui.checkout.step1', { price: formatNumber(plan.priceSom) })}</p>
           <div role="radiogroup" aria-label={t('ui.checkout.cards')} className="mt-2 space-y-2">
             {info.cards.map(card => <label key={card.id} className={`flex cursor-pointer items-center gap-3 rounded-xl border-2 p-3 transition ${cardId === card.id ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10' : 'border-slate-200 dark:border-slate-700'}`}>
               <input type="radio" name="card" value={card.id} checked={cardId === card.id} onChange={() => setCardId(card.id)} className="sr-only"/>
@@ -228,6 +264,7 @@ function CheckoutDialog({ info, onClose, onSubmitted }) {
         </li>
         <li className="flex items-start gap-2 rounded-xl bg-slate-50 p-3 text-xs leading-5 text-slate-600 dark:bg-slate-800 dark:text-slate-300"><FiClock className="mt-0.5 shrink-0"/>{t('ui.checkout.note')}</li>
       </ol>
+      <p className="mt-3 text-xs text-slate-500">{t('sub.help.title')} <a href={ADMIN.url} target="_blank" rel="noreferrer" className="font-semibold text-emerald-700 underline dark:text-emerald-300">{ADMIN.handle}</a></p>
 
       {error && <p role="alert" className="mt-3 text-sm text-red-600">{error}</p>}
       <button disabled={!receipt || !cardId || sending || preparing} className="btn-primary mt-4 w-full justify-center disabled:cursor-not-allowed disabled:opacity-50">{sending ? t('ui.sending') : <><FiCheck/> {t('ui.checkout.submit')}</>}</button>

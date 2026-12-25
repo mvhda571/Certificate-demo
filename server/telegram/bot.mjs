@@ -147,7 +147,7 @@ async function setReminder(ctx) {
 // 🏆 Reyting: saytdagi /leaderboard bilan bir xil tartib (XP, keyin ro'yxatdan o'tgan vaqt).
 async function rating(ctx) {
   const top = await ctx.sql`
-    SELECT id, xp FROM app_users
+    SELECT id, to_jsonb(app_users)->>'nickname' AS nickname, xp FROM app_users
     WHERE status = 'active' AND role = 'student'
     ORDER BY xp DESC, created_at ASC, id ASC LIMIT 10
   `;
@@ -155,7 +155,7 @@ async function rating(ctx) {
   const lines = [`<b>${ctx.tr('ratingTitle')}</b>`, ''];
   if (!top.length) lines.push(ctx.tr('ratingEmpty'));
   top.forEach((row, i) => {
-    const name = escapeHtml(publicNickname(row.id));
+    const name = escapeHtml(row.nickname || publicNickname(row.id));
     const line = `${medals[i] || `${i + 1}.`} ${name} — ${Number(row.xp || 0)} XP`;
     lines.push(row.id === ctx.account.id ? `<b>${line}</b>` : line);
   });

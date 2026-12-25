@@ -25,7 +25,7 @@ async function loadMessages() {
 
 export function FeedbackPage() {
   const { t } = useTranslation()
-  const [category, setCategory] = useState('suggestion')
+  const [category, setCategory] = useState(() => new URLSearchParams(window.location.search).get('category') === 'payment' ? 'other' : 'suggestion')
   const [message, setMessage] = useState('')
   const [status, setStatus] = useState({ type: 'idle', text: '' })
   const [sending, setSending] = useState(false)

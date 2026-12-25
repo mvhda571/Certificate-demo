@@ -7,6 +7,7 @@ import { formatDateTime, formatNumber } from '../utils/format'
 const formatDate = formatDateTime
 const somFormatter = { format: formatNumber }
 
+const PLAN_NAMES = { standard: 'Standart', pro: 'Pro' }
 const STATUS = {
   pending: { label: 'Kutilmoqda', className: 'bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300' },
   approved: { label: 'Tasdiqlangan', className: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300' },
@@ -49,7 +50,7 @@ export function PremiumRequestsPanel() {
     if (action === 'reject') {
       note = window.prompt('Rad etish sababini yozing (o‘quvchi uni ko‘radi):', 'Chek topilmadi yoki summa mos emas.') || ''
       if (!note.trim()) return
-    } else if (!window.confirm(`${item.user.displayName || item.user.email} uchun 30 kunlik obunani tasdiqlaysizmi?`)) {
+    } else if (!window.confirm(`${item.user.displayName || item.user.email} uchun 30 kunlik ${PLAN_NAMES[item.plan] || 'Standart'} obunani tasdiqlaysizmi?`)) {
       return
     }
     setBusyId(item.id)
@@ -77,7 +78,7 @@ export function PremiumRequestsPanel() {
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0">
             <p className="font-bold">{item.user.displayName || 'Nomsiz'} <span className="font-normal text-slate-500">· {item.user.email}</span></p>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{somFormatter.format(item.amountSom)} so‘m · {item.cardSnapshot}</p>
+            <p className="mt-1 text-sm text-slate-600 dark:text-slate-300"><b className={item.plan === 'pro' ? 'text-orange-600' : ''}>{PLAN_NAMES[item.plan] || 'Standart'}</b> · {somFormatter.format(item.amountSom)} so‘m · {item.cardSnapshot}</p>
             <p className="mt-1 text-xs text-slate-400">Yuborildi: {formatDate(item.createdAt)}{item.reviewedAt ? ` · Ko‘rildi: ${formatDate(item.reviewedAt)}` : ''}</p>
             {item.adminNote && <p className="mt-1 text-xs text-slate-500">Izoh: {item.adminNote}</p>}
           </div>
@@ -96,7 +97,7 @@ export function PremiumRequestsPanel() {
     </div>
     {receipt && <div className="fixed inset-0 z-[120] grid place-items-center bg-slate-950/70 p-4" role="dialog" aria-modal="true" aria-label="To‘lov cheki" onClick={() => setReceipt(null)}>
       <div className="max-h-full w-full max-w-lg overflow-auto rounded-3xl bg-white p-4 dark:bg-slate-900" onClick={event => event.stopPropagation()}>
-        <div className="mb-3 flex items-center justify-between gap-3"><p className="text-sm font-bold">{receipt.user.email} · {somFormatter.format(receipt.amountSom)} so‘m</p><button type="button" onClick={() => setReceipt(null)} aria-label="Yopish" className="icon-button"><FiX/></button></div>
+        <div className="mb-3 flex items-center justify-between gap-3"><p className="text-sm font-bold">{receipt.user.email} · {PLAN_NAMES[receipt.plan] || 'Standart'} · {somFormatter.format(receipt.amountSom)} so‘m</p><button type="button" onClick={() => setReceipt(null)} aria-label="Yopish" className="icon-button"><FiX/></button></div>
         <img loading="lazy" src={`/api/admin/premium/receipt?id=${receipt.id}`} alt="O‘quvchi yuborgan to‘lov cheki" className="w-full rounded-xl border border-slate-200 dark:border-slate-700"/>
         {receipt.status === 'pending' && <div className="mt-3 grid grid-cols-2 gap-2">
           <button type="button" disabled={busyId === receipt.id} onClick={() => review(receipt, 'approve')} className="btn-primary justify-center disabled:opacity-60"><FiCheck/> Tasdiqlash</button>

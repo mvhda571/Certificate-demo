@@ -260,7 +260,7 @@ async function handle(request, injectedSql) {
     const payments = await sql`
       SELECT id, amount_som, status, admin_note, created_at, reviewed_at FROM premium_requests WHERE user_id = ${user.id}
       UNION ALL
-      SELECT id, (amount_tiyin / 100)::int, CASE status WHEN 'paid' THEN 'approved' WHEN 'cancelled' THEN 'rejected' ELSE status END, provider, created_at, paid_at FROM payment_transactions WHERE user_id = ${user.id}
+      SELECT id, (amount_tiyin / 100)::int, CASE status WHEN 'paid' THEN 'approved' WHEN 'cancelled' THEN 'rejected' ELSE status END, provider, created_at, paid_at FROM payment_transactions WHERE user_id = ${user.id} AND provider <> 'manual'
       ORDER BY created_at DESC LIMIT 50
     `;
     return json(200, { access: accessState(user), payments });

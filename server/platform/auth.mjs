@@ -4,7 +4,8 @@ import { verifyGoogleIdToken } from '../tutor/identity.mjs';
 import { accessState, needsEmailCode } from './access.mjs';
 import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
-import { awardXp, DailyXpLimitError, parseXpReward } from './leaderboard.mjs';
+import { awardXp, DailyXpLimitError, parseNickname, parseXpReward, publicNickname } from './leaderboard.mjs';
+import { ensureUserColumns } from './userColumns.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { confirmEmailCode, isEmailCodeSkipped, RESEND_SECONDS, sendEmailCode } from './emailVerify.mjs';
 import { emailEnabled } from './mailer.mjs';
@@ -76,6 +77,8 @@ function userView(row) {
     referralSource: row.referral_source || '',
     premiumUntil: row.premium_until ? new Date(row.premium_until).toISOString() : null,
     access: accessState(row),
+    nickname: row.nickname || '',
+    publicName: row.nickname || publicNickname(row.id),
     points: Number(row.xp) || 0,
     streak: Number(row.streak) || 0,
     lastStudyDate,
@@ -166,6 +169,11 @@ export function validateProfileInput(body) {
     if (name.length < 2 || name.length > 100) throw new HttpError(400, 'invalid_name');
     update.displayName = name;
   }
+  if (Object.hasOwn(body, 'nickname')) {
+    const { nickname, error } = parseNickname(body.nickname);
+    if (error) throw new HttpError(400, error);
+    update.nickname = nickname;
+  }
   if (Object.hasOwn(body, 'firstName')) {
     const value = String(body.firstName || '').trim();
     if (!value || value.length > 80) throw new HttpError(400, 'invalid_name');
@@ -251,6 +259,13 @@ async function updateProfile(sql, user, body) {
   }
   const onboardingUpdate = Object.hasOwn(body, 'prepReason') || Object.hasOwn(body, 'targetGrade');
   if (onboardingUpdate && needsEmailCode(user) && !(await isEmailCodeSkipped(sql, user.id))) throw new HttpError(403, 'email_not_verified');
+  if (Object.hasOwn(update, 'nickname') && update.nickname !== (user.nickname || null)) {
+    await ensureUserColumns(sql);
+    // Nik band bo'lsa (katta-kichik harf farqlanmaydi) unique index xatosi keladi.
+    await sql`UPDATE app_users SET nickname = ${update.nickname} WHERE id = ${user.id}`.catch((error) => {
+      throw error?.code === '23505' ? new HttpError(409, 'nickname_taken') : error;
+    });
+  }
   const [row] = await sql`
     UPDATE app_users
     SET display_name = ${update.displayName ?? user.display_name},
@@ -692,7 +707,11 @@ async function handle(request, context) {
   if (path === '/api/leaderboard/live' && method === 'POST') {
     const user = await findSessionUser(sql, request);
     if (!user) return json(401, { error: 'unauthenticated' });
-    const sealedQuery = await sealLeaderboardQuery();
+    const customNames = await ensureUserColumns(sql).then(() => true, (error) => {
+      console.error('[auth] nickname column is not ready:', redactDatabaseUrlFromMessage(error?.message || error));
+      return false;
+    });
+    const sealedQuery = await sealLeaderboardQuery(customNames);
     return json(200, { sealedQuery });
   }
 

@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { toast } from 'sonner'
 import { useLiveQuery } from '@neon/realtime-react'
 import { FaFire, FaMedal, FaTrophy } from 'react-icons/fa'
-import { FiStar } from 'react-icons/fi'
+import { FiCheck, FiEdit2, FiStar, FiX } from 'react-icons/fi'
 import { realtimeClient } from '../realtime/client'
 import { fetchSealedQuery } from '../realtime/sealedQuery'
 import { useUserStore } from '../store/useUserStore'
@@ -23,6 +24,39 @@ function StudentAvatar({ student }) {
   return student.photoURL
     ? <img loading="lazy" src={student.photoURL} alt="" referrerPolicy="no-referrer" className="h-9 w-9 shrink-0 rounded-full object-cover sm:h-11 sm:w-11"/>
     : <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-500 to-emerald-500 text-xs font-black text-white sm:h-11 sm:w-11 sm:text-sm">{initials(student.name)}</span>
+}
+
+// O'z qatoridagi «Nikni o'zgartirish»: saqlangach jonli reyting nikni o'zi yangilaydi.
+function NicknameEditor() {
+  const { t } = useTranslation()
+  const profile = useUserStore(state => state.profile)
+  const updateProfile = useUserStore(state => state.updateProfile)
+  const [value, setValue] = useState(null)
+  const [saving, setSaving] = useState(false)
+  if (value === null) return <button type="button" onClick={() => setValue(profile.nickname)} className="btn-secondary px-3 py-2 text-sm"><FiEdit2/> {t('ui.nick.change')}</button>
+
+  const save = async (event) => {
+    event.preventDefault()
+    setSaving(true)
+    try {
+      await updateProfile({ nickname: value })
+      toast.success(t('ui.nick.saved'))
+      setValue(null)
+    } catch (error) {
+      toast.error(t(`ui.profile.errors.${error.message}`, { defaultValue: t('ui.profile.saveFailed') }))
+    } finally {
+      setSaving(false)
+    }
+  }
+  return <form onSubmit={save} className="w-full space-y-1.5">
+    <label htmlFor="nickname" className="block text-sm font-semibold">{t('ui.nick.label')}</label>
+    <div className="flex gap-2">
+      <input id="nickname" autoFocus maxLength={20} value={value} onChange={event => setValue(event.target.value)} placeholder={profile.publicName} autoComplete="off" className="form-input min-w-0 flex-1"/>
+      <button disabled={saving} aria-label={t('ui.save')} title={t('ui.save')} className="btn-primary shrink-0 px-4 disabled:opacity-60"><FiCheck/></button>
+      <button type="button" onClick={() => setValue(null)} aria-label={t('ui.close')} title={t('ui.close')} className="btn-secondary shrink-0 px-4"><FiX/></button>
+    </div>
+    <p className="text-xs text-slate-500">{t('ui.nick.hint')}</p>
+  </form>
 }
 
 function LiveLeaderboard({ sealedQuery, setLoadError }) {
@@ -62,6 +96,7 @@ function LiveLeaderboard({ sealedQuery, setLoadError }) {
 
   return <>
     {pointsSyncStatus === 'error' && <p role="alert" className="rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t('ui.board.xpError')}</p>}
+    {currentUser && <section className="card-panel flex flex-wrap items-center justify-between gap-3 p-4"><p className="min-w-0 text-sm text-slate-500">{t('ui.nick.yours')} <b className="text-slate-950 dark:text-white">{currentUser.name}</b></p><NicknameEditor/></section>}
     <section className="card-panel overflow-hidden">
       <div className="hidden grid-cols-[72px_1fr_140px_140px] border-b border-slate-100 px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-400 dark:border-slate-800 md:grid"><span>{t('ui.board.place')}</span><span>{t('ui.board.student')}</span><span>{t('ui.board.points')}</span><span>Streak</span></div>
       {ranking.length

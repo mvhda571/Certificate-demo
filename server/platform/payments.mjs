@@ -26,6 +26,19 @@ export function premiumPriceSom() {
   return Number.isFinite(value) && value > 0 ? value : 39000;
 }
 
+// Pro tarif: Standart + Pro darsliklar. Eski (chizilgan) narx joriy narxdan katta bo'lsagina ko'rsatiladi.
+const envSom = (name, fallback) => {
+  const value = Number.parseInt(process.env[name], 10);
+  return Number.isFinite(value) && value > 0 ? value : fallback;
+};
+export const PLANS = ['standard', 'pro'];
+export const planPriceSom = (plan) => (plan === 'pro' ? envSom('PAYMENTS_PRO_PRICE_SOM', 99000) : premiumPriceSom());
+export function planOffers() {
+  const old = envSom('PAYMENTS_PRO_OLD_PRICE_SOM', 120000);
+  const pro = planPriceSom('pro');
+  return [{ id: 'standard', priceSom: planPriceSom('standard'), oldPriceSom: null }, { id: 'pro', priceSom: pro, oldPriceSom: old > pro ? old : null }];
+}
+
 export function premiumDays() {
   const value = Number.parseInt(process.env.PAYMENTS_PREMIUM_DAYS, 10);
   return Number.isFinite(value) && value > 0 ? value : 30;

@@ -1,9 +1,23 @@
 import { createHash } from 'node:crypto';
 import rewardCatalog from './rewardCatalog.json' with { type: 'json' };
 
-// Ochiq reytingda haqiqiy ism va rasm o'rniga standart taxallus. SQL va JS varianti bir xil natija beradi.
-export const PUBLIC_NICKNAME_SQL = `'O‘quvchi-' || upper(substr(md5(id::text), 1, 5))`;
+// Ochiq reytingda haqiqiy ism va rasm ko'rinmaydi: o'quvchi o'zi tanlagan nik, bo'lmasa standart taxallus.
+// SQL va JS varianti bir xil natija beradi.
+export const DEFAULT_NICKNAME_SQL = `'O‘quvchi-' || upper(substr(md5(id::text), 1, 5))`;
+export const PUBLIC_NICKNAME_SQL = `COALESCE(nickname, ${DEFAULT_NICKNAME_SQL})`;
 export const publicNickname = (id) => `O‘quvchi-${createHash('md5').update(String(id)).digest('hex').slice(0, 5).toUpperCase()}`;
+
+// Nik: 3–20 belgi (harf, raqam, bo'shliq, _ - '). Bo'sh qiymat standart taxallusga qaytaradi (null).
+// Saytni bolalar ishlatadi: telefon raqami, havola, rasmiy ko'rinadigan va qo'pol niklar qabul qilinmaydi.
+const NICKNAME_PATTERN = /^[\p{L}\p{N}](?:[\p{L}\p{M}\p{N} _'‘’-]{1,18})[\p{L}\p{N}_‘’']$/u;
+const BLOCKED_NICKNAMES = /admin|moderator|administrator|админ|модератор|certificate|^o[‘’'`ʻ]?quvchi[ _-]|https?|www|t[ _-]?me|fuck|shit|bitch|porn|порно|сука|бляд|хуй|пизд|ебан|jalab|джалаб|qotoq|қўтоқ|sikaman|dalba|долбо/iu;
+export function parseNickname(raw) {
+  const value = String(raw ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim();
+  if (!value) return { nickname: null };
+  if (!NICKNAME_PATTERN.test(value) || value.replace(/\D/g, '').length > 6) return { error: 'invalid_nickname' };
+  if (BLOCKED_NICKNAMES.test(value)) return { error: 'nickname_not_allowed' };
+  return { nickname: value };
+}
 
 const DAILY_XP_LIMIT = 3000;
 // Testlardan bir kunda olinadigan XP chegarasi (Toshkent kuni).

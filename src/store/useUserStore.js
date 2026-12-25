@@ -2,7 +2,9 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { notifyStreak } from '../utils/rewardNotifications'
 
-const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', examDate: '', premiumUntil: '', access: null, firstName: '', lastName: '', prepReason: '', prepReasonNote: '', learnerStage: '', focusSubjects: [], platformGoals: [], referralSource: '', role: 'student' }
+const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', examDate: '', premiumUntil: '', access: null, firstName: '', lastName: '', prepReason: '', prepReasonNote: '', learnerStage: '', focusSubjects: [], platformGoals: [], referralSource: '', role: 'student', nickname: '', publicName: '' }
+
+const LIVE_FIELDS = ['name', 'displayName', 'email', 'photoURL', 'userId', 'authProvider', 'targetGrade', 'telegram', 'firstName', 'lastName', 'role', 'streak', 'lastStudyDate']
 
 function dateKey(value) {
   if (!value) return null
@@ -34,6 +36,8 @@ function profileFromUser(user) {
     platformGoals: Array.isArray(user.platformGoals) ? user.platformGoals : [],
     referralSource: user.referralSource || '',
     role: user.role || 'student',
+    nickname: user.nickname || '',
+    publicName: user.publicName || '',
     streak: Number(user.streak) || 0,
     lastStudyDate: dateKey(user.lastStudyDate),
   }
@@ -69,9 +73,11 @@ export const useUserStore = create(persist((set, get) => {
     points: Number(user.points ?? user.xp) || 0,
     pointsSyncStatus: 'synced',
   }),
-  setProfileFromUser: (user) => set({
-    profile: profileFromUser(user),
-    points: Number(user.points ?? user.xp) || 0,
+  // Realtime qatorida faqat ba'zi maydonlar bor (sealProfileQuery): qolganlari — tarif, imtihon sanasi, nik — saqlanib qoladi.
+  setProfileFromUser: (user) => set((state) => {
+    const next = profileFromUser(user)
+    const live = Object.fromEntries(LIVE_FIELDS.map(key => [key, next[key]]))
+    return { profile: { ...state.profile, ...live }, points: Number(user.points ?? user.xp) || 0 }
   }),
   setPointsFromServer: (points) => set({ points: Number(points) || 0 }),
   realtimeStatus: 'idle',
@@ -89,7 +95,7 @@ export const useUserStore = create(persist((set, get) => {
   }),
   // Faqat berilgan maydonlar yuboriladi (masalan { city } yoki { focusSubjects }).
   updateProfile: async (fields) => {
-    const allowed = ['name', 'telegram', 'targetGrade', 'city', 'examDate', 'learnerStage', 'focusSubjects', 'prepReason', 'prepReasonNote', 'platformGoals', 'referralSource']
+    const allowed = ['name', 'nickname', 'telegram', 'targetGrade', 'city', 'examDate', 'learnerStage', 'focusSubjects', 'prepReason', 'prepReasonNote', 'platformGoals', 'referralSource']
     const payload = Object.fromEntries(allowed.filter(key => fields[key] !== undefined).map(key => [key, fields[key]]))
     const response = await fetch('/api/auth/profile', {
       method: 'PATCH',

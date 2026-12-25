@@ -33,6 +33,7 @@ const migrations = [
   ['020-client-events.sql', new URL('../db/migrations/020-client-events.sql', import.meta.url)],
   ['021-password-resets.sql', new URL('../db/migrations/021-password-resets.sql', import.meta.url)],
   ['022-email-codes.sql', new URL('../db/migrations/022-email-codes.sql', import.meta.url)],
+  ['023-pro-plan-nickname.sql', new URL('../db/migrations/023-pro-plan-nickname.sql', import.meta.url)],
 ];
 
 try {

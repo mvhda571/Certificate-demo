@@ -3,6 +3,7 @@ import { getEventsReport } from './events.mjs';
 import { findSessionUser } from './session.mjs';
 import { getAccountQuotas } from '../tutor/quota.mjs';
 import { accessState, trialDays } from './access.mjs';
+import { ensureUserColumns } from './userColumns.mjs';
 import { notifyAdminsFeedback, notifyFeedbackReply } from '../telegram/notify.mjs';
 
 const FEEDBACK_CATEGORIES = new Set(['technical', 'content', 'suggestion', 'other']);
@@ -261,7 +262,7 @@ async function getUsers(request, sql) {
   const users = await sql`
     SELECT
       u.id, u.email, u.first_name, u.last_name, u.display_name,
-      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at, u.premium_until, u.trial_started_at, u.prep_reason_note, u.platform_goals, u.referral_source, u.photo_url, u.learner_stage, u.focus_subjects,
+      u.role, u.status, u.city, u.target_grade, u.prep_reason, u.created_at, u.last_login_at, u.xp, u.streak, u.email_verified_at, u.premium_until, to_jsonb(u)->>'pro_until' AS pro_until, to_jsonb(u)->>'nickname' AS nickname, u.trial_started_at, u.prep_reason_note, u.platform_goals, u.referral_source, u.photo_url, u.learner_stage, u.focus_subjects,
       (SELECT max(s.last_seen_at)
        FROM app_sessions s
        WHERE s.user_id = u.id) AS last_seen_at,
@@ -389,17 +390,27 @@ async function grantAccess(request, sql) {
   const { body, error } = await readJson(request);
   if (error) return error;
   const userId = String(body.userId || '');
+  // Reytingdagi nojo'ya nikni standart taxallusga qaytarish.
+  if (body.resetNickname === true && /^[\da-f-]{36}$/i.test(userId)) {
+    await ensureUserColumns(sql);
+    const [reset] = await sql`UPDATE app_users SET nickname = NULL WHERE id = ${userId} AND role = 'student' RETURNING id`;
+    return reset ? json(200, { ok: true }) : json(404, { error: 'user_not_found' });
+  }
   const days = Number(body.days);
+  const plan = body.plan === 'pro' ? 'pro' : 'standard';
   if (!/^[\da-f-]{36}$/i.test(userId) || !Number.isInteger(days) || days < -1 || days > 366 || days === 0) {
     return json(400, { error: 'invalid_access_update' });
   }
+  await ensureUserColumns(sql);
   const [user] = days === -1
-    ? await sql`UPDATE app_users SET premium_until = NULL, updated_at = now() WHERE id = ${userId} AND role = 'student' RETURNING id, role, premium_until, trial_started_at, created_at`
+    ? await sql`UPDATE app_users SET premium_until = NULL, pro_until = NULL, updated_at = now() WHERE id = ${userId} AND role = 'student' RETURNING id, role, premium_until, pro_until, trial_started_at, created_at`
     : await sql`
         UPDATE app_users
-        SET premium_until = GREATEST(COALESCE(premium_until, now()), now()) + (${days} * interval '1 day'), updated_at = now()
+        SET premium_until = GREATEST(COALESCE(premium_until, now()), now()) + (${days} * interval '1 day'),
+            pro_until = CASE WHEN ${plan} = 'pro' THEN GREATEST(COALESCE(pro_until, now()), now()) + (${days} * interval '1 day') ELSE pro_until END,
+            updated_at = now()
         WHERE id = ${userId} AND role = 'student'
-        RETURNING id, role, premium_until, trial_started_at, created_at
+        RETURNING id, role, premium_until, pro_until, trial_started_at, created_at
       `;
   if (!user) return json(404, { error: 'user_not_found' });
   return json(200, { user: { id: user.id, premium_until: user.premium_until, access: accessState(user) } });

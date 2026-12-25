@@ -128,6 +128,7 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
   const plans = [
     { key: 'trial', period: t('landing.pricing.days') },
     { key: 'standard', period: t('landing.pricing.perMonth'), badge: t('landing.pricing.popular'), highlighted: true },
+    { key: 'pro', period: t('landing.pricing.perMonth'), badge: t('landing.pricing.discount'), oldPrice: t('landing.pricing.pro.oldPrice') },
   ]
   const nav = [['top', 'home'], ['subjects', 'subjects'], ['features', 'features'], ['pricing', 'pricing'], ['faq', 'faq']]
   const title = t('landing.hero.title')
@@ -265,12 +266,13 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
 
       <section id="pricing" className={`${WRAP} mb-20 scroll-mt-24 sm:mb-32`}>
         <Reveal className="mx-auto max-w-2xl"><h2 className={H2}>{t('landing.pricing.title')}</h2><p className="mt-3 text-center text-slate-500">{t('landing.pricing.subtitle')}</p></Reveal>
-        <div className="mx-auto mt-10 grid max-w-4xl gap-5 sm:mt-14 md:grid-cols-2">
+        <div className="mx-auto mt-10 grid max-w-md gap-7 sm:mt-14 lg:max-w-6xl lg:grid-cols-3 lg:gap-5">
           {plans.map((plan, index) => <Reveal key={plan.key} delay={index * 0.08}>
             <article className={`relative flex h-full flex-col rounded-[32px] p-7 ${plan.highlighted ? 'bg-slate-950 text-white shadow-2xl shadow-violet-900/20 dark:ring-1 dark:ring-white/15' : CARD}`}>
-              {plan.badge && <span className="absolute -top-3 left-7 rounded-full bg-violet-500 px-3 py-1 text-xs font-semibold text-white">{plan.badge}</span>}
+              {plan.badge && <span className={`absolute -top-3 left-7 rounded-full px-3 py-1 text-xs font-semibold text-white ${plan.key === 'pro' ? 'bg-orange-600' : 'bg-violet-500'}`}>{plan.badge}</span>}
               <h3 className="text-lg font-semibold">{t(`landing.pricing.${plan.key}.name`)}</h3>
-              <p className="mt-3"><span className="text-3xl font-semibold">{t(`landing.pricing.${plan.key}.price`)}</span>{plan.period && <span className={plan.highlighted ? 'text-white/60' : 'text-slate-500'}> / {plan.period}</span>}</p>
+              {plan.oldPrice && <p className="mt-3 text-sm text-slate-500"><span className="sr-only">{t('sub.oldPrice')} </span><s>{plan.oldPrice}</s></p>}
+              <p className={plan.oldPrice ? '' : 'mt-3'}><span className="text-3xl font-semibold">{t(`landing.pricing.${plan.key}.price`)}</span>{plan.period && <span className={plan.highlighted ? 'text-white/60' : 'text-slate-500'}> / {plan.period}</span>}</p>
               <ul className="mt-6 flex-1 space-y-3 text-sm">{list(t, `landing.pricing.${plan.key}.features`).map(feature => <li key={feature} className="flex items-start gap-2.5"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-600 dark:bg-emerald-500/15"><FiCheck className="h-3 w-3"/></span>{feature}</li>)}</ul>
               <button type="button" onClick={onStart} className={`mt-7 inline-flex w-full items-center justify-center rounded-xl px-6 py-3.5 text-sm font-semibold transition ${plan.highlighted ? 'bg-white text-slate-950 hover:bg-slate-200' : 'bg-slate-950 text-white hover:bg-slate-800 dark:bg-white dark:text-slate-950'}`}>{t('landing.hero.primary')}</button>
             </article>

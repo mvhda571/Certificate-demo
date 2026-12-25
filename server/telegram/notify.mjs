@@ -90,6 +90,7 @@ export function receiptCaption(lang, request) {
   return t(lang, 'receiptCaption', {
     name: escapeHtml(request.user?.display_name || ''),
     email: escapeHtml(request.user?.email || ''),
+    plan: t(lang, request.plan === 'pro' ? 'planPro' : 'planStandard'),
     amount: Number(request.amount_som).toLocaleString('ru-RU'),
     card: escapeHtml(request.card_snapshot || ''),
   });
@@ -127,7 +128,7 @@ export async function notifyFeedbackReply(sql, feedback) {
 export async function notifyReceiptReviewed(sql, row) {
   return notifyUser(sql, row.user_id, (lang) => ({
     text: row.status === 'approved'
-      ? t(lang, 'receiptApproved', { until: row.premium_until ? new Date(row.premium_until).toLocaleDateString('ru-RU', { timeZone: 'Asia/Tashkent' }) : '' })
+      ? t(lang, 'receiptApproved', { plan: t(lang, row.plan === 'pro' ? 'planPro' : 'planStandard'), until: row.premium_until ? new Date(row.premium_until).toLocaleDateString('ru-RU', { timeZone: 'Asia/Tashkent' }) : '' })
       : t(lang, 'receiptRejected', { reason: escapeHtml(row.admin_note || '') }),
   }));
 }

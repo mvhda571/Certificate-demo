@@ -49,12 +49,13 @@ const DAY_MS = 24 * 60 * 60 * 1000
 // Vaqt o'tishi bilan sinov tugashini ham hisobga oladi (sahifa ochiq turganda ham).
 export function getAccess(profile, now = Date.now()) {
   const access = profile?.access
-  if (profile?.role === 'admin' || access?.status === 'admin') return { status: 'admin', active: true, daysLeft: null, endsAt: null }
+  if (profile?.role === 'admin' || access?.status === 'admin') return { status: 'admin', active: true, pro: true, daysLeft: null, endsAt: null }
   if (!access) return { status: 'unknown', active: true, daysLeft: null, endsAt: null }
   const paidUntil = access.paidUntil ? new Date(access.paidUntil).getTime() : 0
   const trialEnds = access.trialEndsAt ? new Date(access.trialEndsAt).getTime() : 0
   const daysLeft = (end) => Math.max(0, Math.ceil((end - now) / DAY_MS))
-  if (paidUntil > now) return { status: 'paid', active: true, daysLeft: daysLeft(paidUntil), endsAt: access.paidUntil, trialDays: access.trialDays }
+  const pro = Boolean(access.proUntil) && new Date(access.proUntil).getTime() > now
+  if (paidUntil > now) return { status: 'paid', active: true, pro, proUntil: access.proUntil || null, daysLeft: daysLeft(paidUntil), endsAt: access.paidUntil, trialDays: access.trialDays }
   if (trialEnds > now) return { status: 'trial', active: true, daysLeft: daysLeft(trialEnds), endsAt: access.trialEndsAt, trialDays: access.trialDays }
   return { status: 'expired', active: false, daysLeft: 0, endsAt: null, trialDays: access.trialDays }
 }

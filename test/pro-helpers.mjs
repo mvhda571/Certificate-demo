@@ -10,9 +10,11 @@ const user = (overrides = {}) => ({ id: 'u1', role: 'student', status: 'active',
 export const trial = user();
 export const expired = user({ trial_started_at: new Date(Date.now() - 60 * DAY).toISOString() });
 export const paid = user({ trial_started_at: expired.trial_started_at, premium_until: new Date(Date.now() + DAY).toISOString() });
+export const pro = user({ ...paid, pro_until: paid.premium_until });
 const admin = user({ role: 'admin', trial_started_at: expired.trial_started_at });
-export const limited = { trial, expired };
-export const full = { paid, admin };
+// Standart (paid) obunada ham Pro darsliklarning faqat 1-mavzusi ochiq.
+export const limited = { trial, expired, paid };
+export const full = { pro, admin };
 
 export function mockSql(account, states = new Map()) {
   const sql = async (strings, ...values) => {

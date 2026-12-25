@@ -105,7 +105,7 @@ export async function loadAccount(sql, chatId) {
   const [row] = await sql`
     SELECT ta.chat_id, ta.language, ta.reminder_hour, ta.reminder_enabled, ta.blocked,
            u.id, u.email, u.email_verified_at, u.first_name, u.display_name, u.role, u.status,
-           u.premium_until, u.trial_started_at, u.created_at, u.xp, u.streak, u.last_study_date, u.exam_date
+           u.premium_until, to_jsonb(u)->>'pro_until' AS pro_until, u.trial_started_at, u.created_at, u.xp, u.streak, u.last_study_date, u.exam_date
     FROM telegram_accounts ta
     JOIN app_users u ON u.id = ta.user_id
     WHERE ta.chat_id = ${chatId}

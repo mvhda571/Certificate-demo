@@ -3,7 +3,8 @@ import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { redactDatabaseUrlFromMessage } from './auth.mjs';
 import { findSessionUser } from './session.mjs';
 import { isSameOrigin } from '../tutor/http.mjs';
-import { premiumDays, premiumPriceSom } from './payments.mjs';
+import { PLANS, planOffers, planPriceSom, premiumDays, premiumPriceSom } from './payments.mjs';
+import { ensureUserColumns } from './userColumns.mjs';
 import { notifyAdminsNewReceipt, notifyReceiptReviewed } from '../telegram/notify.mjs';
 
 // Pro obuna karta orqali (Click/Payme shartnomasi tuzilguncha): o'quvchi admin ko'rsatgan kartaga pul
@@ -70,6 +71,7 @@ function requestView(row) {
   return {
     id: row.id,
     status: row.status,
+    plan: row.plan || 'standard',
     amountSom: Number(row.amount_som),
     cardSnapshot: row.card_snapshot,
     adminNote: row.admin_note || '',
@@ -86,16 +88,18 @@ export async function getPremiumOffer(sql, user) {
     WHERE is_active ORDER BY created_at
   `;
   const [latest] = await sql`
-    SELECT id, status, amount_som, card_snapshot, admin_note, created_at, reviewed_at
+    SELECT id, status, to_jsonb(premium_requests)->>'plan' AS plan, amount_som, card_snapshot, admin_note, created_at, reviewed_at
     FROM premium_requests WHERE user_id = ${user.id}
     ORDER BY created_at DESC LIMIT 1
   `;
   return {
     priceSom: premiumPriceSom(),
+    plans: planOffers(),
     days: premiumDays(),
     cards: cards.map((card) => cardView(card)),
     request: requestView(latest),
     premiumUntil: user.premium_until ? new Date(user.premium_until).toISOString() : null,
+    proUntil: user.pro_until ? new Date(user.pro_until).toISOString() : null,
   };
 }
 
@@ -125,12 +129,13 @@ async function createRequest(request, sql, user) {
   const body = await readJson(request, BODY_MAX_CHARS);
   if (!isUuid(body.cardId)) throw new HttpError(400, 'invalid_card');
   const receipt = decodeReceipt(body.receipt);
-  const row = await submitPremiumRequest(sql, user, { cardId: body.cardId, ...receipt });
+  const row = await submitPremiumRequest(sql, user, { cardId: body.cardId, plan: body.plan, ...receipt });
   return json(201, { request: requestView(row) });
 }
 
 // Sayt va bot uchun umumiy: bitta kutilayotgan so'rov, kuniga 3 ta, chek hajmi/turi. Adminlarga Telegramda xabar boradi.
-export async function submitPremiumRequest(sql, user, { cardId, mime, bytes }) {
+export async function submitPremiumRequest(sql, user, { cardId, plan = 'standard', mime, bytes }) {
+  if (!PLANS.includes(plan)) throw new HttpError(400, 'invalid_plan');
   if (!isUuid(cardId)) throw new HttpError(400, 'invalid_card');
   const receipt = { ...validateReceipt(mime, bytes), base64: bytes.toString('base64') };
   const [card] = await sql`SELECT id, card_number, holder_name, bank FROM payment_cards WHERE id = ${cardId} AND is_active`;
@@ -142,13 +147,14 @@ export async function submitPremiumRequest(sql, user, { cardId, mime, bytes }) {
   `;
   if (recent.count >= 3) throw new HttpError(429, 'too_many_requests');
 
+  await ensureUserColumns(sql);
   // Bir vaqtda faqat bitta kutilayotgan so'rov: premium_requests_one_pending unique index buni kafolatlaydi.
   const snapshot = [card.bank, card.card_number, card.holder_name].filter(Boolean).join(' · ');
   const [row] = await sql`
-    INSERT INTO premium_requests (id, user_id, card_id, card_snapshot, amount_som, receipt_mime, receipt_base64)
-    VALUES (${randomUUID()}, ${user.id}, ${card.id}, ${snapshot}, ${premiumPriceSom()}, ${receipt.mime}, ${receipt.base64})
+    INSERT INTO premium_requests (id, user_id, card_id, card_snapshot, plan, amount_som, receipt_mime, receipt_base64)
+    VALUES (${randomUUID()}, ${user.id}, ${card.id}, ${snapshot}, ${plan}, ${planPriceSom(plan)}, ${receipt.mime}, ${receipt.base64})
     ON CONFLICT DO NOTHING
-    RETURNING id, status, amount_som, card_snapshot, admin_note, created_at, reviewed_at
+    RETURNING id, status, plan, amount_som, card_snapshot, admin_note, created_at, reviewed_at
   `;
   if (!row) throw new HttpError(409, 'request_pending');
   // Telegram xabari xato bersa ham so'rov saqlangan qoladi.
@@ -161,7 +167,7 @@ async function listRequests(request, sql) {
   const status = new URL(request.url).searchParams.get('status') || 'pending';
   if (!['pending', 'approved', 'rejected', 'all'].includes(status)) throw new HttpError(400, 'invalid_status');
   const rows = await sql`
-    SELECT r.id, r.status, r.amount_som, r.card_snapshot, r.admin_note, r.created_at, r.reviewed_at,
+    SELECT r.id, r.status, to_jsonb(r)->>'plan' AS plan, r.amount_som, r.card_snapshot, r.admin_note, r.created_at, r.reviewed_at,
            u.id AS user_id, u.email, u.display_name, u.premium_until
     FROM premium_requests r
     JOIN app_users u ON u.id = r.user_id
@@ -221,6 +227,7 @@ export async function reviewPremiumRequest(sql, admin, input) {
     return { request: row };
   }
 
+  await ensureUserColumns(sql);
   // Tasdiqlash bitta SQL buyrug'ida: so'rov holati, to'lov yozuvi va premium muddati birga o'zgaradi,
   // ikki marta bosilsa ham premium faqat bir marta uzaytiriladi (status = 'pending' sharti).
   const [row] = await sql`
@@ -228,7 +235,7 @@ export async function reviewPremiumRequest(sql, admin, input) {
       UPDATE premium_requests
       SET status = 'approved', admin_note = ${note}, reviewed_by = ${admin.id}, reviewed_at = now()
       WHERE id = ${id} AND status = 'pending'
-      RETURNING id, user_id, status, amount_som, card_snapshot, admin_note, created_at, reviewed_at
+      RETURNING id, user_id, status, plan, amount_som, card_snapshot, admin_note, created_at, reviewed_at
     ), recorded AS (
       INSERT INTO payment_transactions (id, provider, external_id, user_id, amount_tiyin, status, paid_at)
       SELECT ${randomUUID()}, 'manual', reviewed.id, reviewed.user_id, reviewed.amount_som * 100, 'paid', now()
@@ -236,7 +243,10 @@ export async function reviewPremiumRequest(sql, admin, input) {
       RETURNING id
     ), extended AS (
       UPDATE app_users u
-      SET premium_until = GREATEST(COALESCE(u.premium_until, now()), now()) + (${premiumDays()} * interval '1 day')
+      SET premium_until = GREATEST(COALESCE(u.premium_until, now()), now()) + (${premiumDays()} * interval '1 day'),
+          pro_until = CASE WHEN reviewed.plan = 'pro'
+            THEN GREATEST(COALESCE(u.pro_until, now()), now()) + (${premiumDays()} * interval '1 day')
+            ELSE u.pro_until END
       FROM reviewed
       WHERE u.id = reviewed.user_id
       RETURNING u.premium_until

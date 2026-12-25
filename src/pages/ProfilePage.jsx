@@ -112,7 +112,7 @@ function ProfileHeader({ profile, points, mistakeCount, isAdmin }) {
             <span className="rounded-full bg-slate-100 px-2.5 py-1 text-slate-600 dark:bg-slate-800 dark:text-slate-300">{isAdmin ? t('roleAdmin') : profile.learnerStage ? t(`auth.onboarding.stages.${profile.learnerStage}`) : t('applicant')}</span>
             <span className="rounded-full bg-slate-100 px-2.5 py-1 text-slate-600 dark:bg-slate-800 dark:text-slate-300">{profile.authProvider === 'google' ? t('ui.viaGoogle') : t('ui.viaEmail')}</span>
             {access.status === 'trial' && <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">{t('sub.trialChip', { count: access.daysLeft })}</span>}
-            {access.status === 'paid' && <span className="rounded-full bg-blue-100 px-2.5 py-1 text-blue-700 dark:bg-blue-500/15 dark:text-blue-300">{t('ui.profile.active')}</span>}
+            {access.status === 'paid' && <span className="rounded-full bg-blue-100 px-2.5 py-1 text-blue-700 dark:bg-blue-500/15 dark:text-blue-300">{access.pro ? t('ui.profile.activePro') : t('ui.profile.active')}</span>}
             {access.status === 'expired' && <span className="rounded-full bg-red-100 px-2.5 py-1 text-red-700 dark:bg-red-500/15 dark:text-red-300">{t('sub.needed')}</span>}
           </div>
         </div>
@@ -150,13 +150,14 @@ function Field({ label, hint, children }) {
 
 function PersonalSection({ profile }) {
   const { t } = useTranslation()
-  const [form, setForm] = useState({ name: profile.displayName || profile.name, telegram: profile.telegram, city: profile.city })
+  const [form, setForm] = useState({ name: profile.displayName || profile.name, nickname: profile.nickname, telegram: profile.telegram, city: profile.city })
   const [saving, save] = useSave()
   const set = key => event => setForm(current => ({ ...current, [key]: event.target.value }))
   return <form onSubmit={event => { event.preventDefault(); save(form) }} className="card-panel space-y-4 p-5 sm:p-6">
     <div><h2 className="text-lg font-bold">{t('ui.profile.personalTitle')}</h2><p className="text-sm text-slate-500">{t('ui.profile.personalText')}</p></div>
     <div className="grid gap-4 sm:grid-cols-2">
       <Field label={t('ui.profile.name')}><input required minLength={2} maxLength={100} value={form.name} onChange={set('name')} className="form-input"/></Field>
+      {profile.role !== 'admin' && <Field label={t('ui.nick.label')} hint={t('ui.nick.hint')}><input maxLength={20} value={form.nickname} onChange={set('nickname')} placeholder={profile.publicName} autoComplete="off" className="form-input"/></Field>}
       <Field label="Email" hint={t('ui.profile.emailHint')}><input value={profile.email} disabled className="form-input opacity-70"/></Field>
       <Field label={t('ui.profile.telegram')}><input value={form.telegram} onChange={set('telegram')} placeholder="@username" className="form-input"/></Field>
       <Field label={t('ui.profile.city')}><input maxLength={100} value={form.city} onChange={set('city')} placeholder={t('ui.profile.cityPh')} className="form-input"/></Field>

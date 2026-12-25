@@ -14,22 +14,26 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 // Avvalgi o'quvchilarga ta'sir qilmaydi; Google akkauntlarining emaili tasdiqlangan holda yaratiladi.
 export const needsEmailCode = (row) => emailEnabled() && row?.role !== 'admin' && row?.email_verified_at === null && row?.onboarding_completed === false;
 
+// Ikki tarif: Standart (premium_until) va Pro (pro_until — Pro darsliklar va mashq rejimi). Pro to'lovi ikkalasini ham uzaytiradi.
 // status: 'admin' | 'paid' | 'trial' | 'expired'; endsAt — joriy huquq tugaydigan vaqt (admin uchun null).
 export function accessState(row, now = Date.now()) {
   const startedAt = new Date(row?.trial_started_at || row?.created_at || now).getTime();
   const trialEndsAt = new Date(startedAt + trialDays() * DAY_MS);
-  const paidUntil = row?.premium_until ? new Date(row.premium_until) : null;
-  const base = { trialEndsAt: trialEndsAt.toISOString(), paidUntil: paidUntil ? paidUntil.toISOString() : null, trialDays: trialDays() };
+  const proUntil = row?.pro_until ? new Date(row.pro_until) : null;
+  const standardUntil = row?.premium_until ? new Date(row.premium_until) : null;
+  const paidUntil = proUntil && (!standardUntil || proUntil > standardUntil) ? proUntil : standardUntil;
+  const pro = Boolean(proUntil && proUntil.getTime() > now);
+  const base = { trialEndsAt: trialEndsAt.toISOString(), paidUntil: paidUntil ? paidUntil.toISOString() : null, proUntil: proUntil ? proUntil.toISOString() : null, pro: false, trialDays: trialDays() };
 
-  if (row?.role === 'admin') return { ...base, status: 'admin', active: true, endsAt: null };
+  if (row?.role === 'admin') return { ...base, status: 'admin', pro: true, active: true, endsAt: null };
   if (needsEmailCode(row)) return { ...base, status: 'expired', active: false, endsAt: null };
-  if (paidUntil && paidUntil.getTime() > now) return { ...base, status: 'paid', active: true, endsAt: paidUntil.toISOString() };
+  if (paidUntil && paidUntil.getTime() > now) return { ...base, status: 'paid', pro, active: true, endsAt: paidUntil.toISOString() };
   if (trialEndsAt.getTime() > now) return { ...base, status: 'trial', active: true, endsAt: trialEndsAt.toISOString() };
   return { ...base, status: 'expired', active: false, endsAt: null };
 }
 
-// Pro darsliklar: admin va obunachi hammasini, sinovdagi va muddati tugagan o'quvchi har kursning faqat 1-mavzusini ochadi.
-export const canOpenProTopic = (access, topicId) => access.status === 'admin' || access.status === 'paid' || Number(topicId) === 1;
+// Pro darsliklar: admin va Pro obunachi hammasini, Standart, sinovdagi va muddati tugagan o'quvchi har kursning faqat 1-mavzusini ochadi.
+export const canOpenProTopic = (access, topicId) => access.pro || Number(topicId) === 1;
 
 // Yopiq mavzulardan faqat nomi qoladi: matn, karta va savollar bu yerdan keyin hech qayerga (jumladan test variantlariga) o'tmaydi.
 export function proCourseFor(access, course) {

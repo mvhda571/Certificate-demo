@@ -238,15 +238,29 @@ function UserRow({ user, onChanged }) {
   const [busy, setBusy] = useState(false)
   const [confirming, setConfirming] = useState(false)
   const access = user.access || {}
-  const [label, tone] = ACCESS[access.status] || ACCESS.trial
+  const [baseLabel, tone] = ACCESS[access.status] || ACCESS.trial
+  const label = access.status === 'paid' ? (access.pro ? 'Pro faol' : 'Standart faol') : baseLabel
   const name = user.display_name || `${user.first_name} ${user.last_name}`
-  const grant = async (days) => {
-    const text = days === -1 ? `${name} obunasini bekor qilasizmi?` : `${name} ga ${days} kunlik obuna qo‘shilsinmi?`
+  const grant = async (days, plan = 'standard') => {
+    const text = days === -1 ? `${name} obunasini bekor qilasizmi?` : `${name} ga ${days} kunlik ${plan === 'pro' ? 'Pro' : 'Standart'} obuna qo‘shilsinmi?`
     if (!window.confirm(text)) return
     setBusy(true)
     try {
-      await requestJson('/api/admin/users/access', { method: 'PATCH', body: JSON.stringify({ userId: user.id, days }) })
+      await requestJson('/api/admin/users/access', { method: 'PATCH', body: JSON.stringify({ userId: user.id, days, plan }) })
       toast.success(days === -1 ? 'Obuna bekor qilindi.' : `${days} kun qo‘shildi.`)
+      onChanged()
+    } catch (error) {
+      toast.error(premiumErrorText(error.message))
+    } finally {
+      setBusy(false)
+    }
+  }
+  const resetNickname = async () => {
+    if (!window.confirm(`${name}: «${user.nickname}» niki o‘chirilsinmi?`)) return
+    setBusy(true)
+    try {
+      await requestJson('/api/admin/users/access', { method: 'PATCH', body: JSON.stringify({ userId: user.id, resetNickname: true }) })
+      toast.success('Nik o‘chirildi.')
       onChanged()
     } catch (error) {
       toast.error(premiumErrorText(error.message))
@@ -299,6 +313,7 @@ function UserRow({ user, onChanged }) {
         <p className="sm:col-span-2 lg:col-span-3"><b>Fanlar:</b> {user.focus_subjects?.length ? user.focus_subjects.map(id => subjectLabels[id] || id).join(', ') : '—'}</p>
         <p className="sm:col-span-2"><b>Platformadan kerak:</b> {user.platform_goals?.length ? user.platform_goals.map(id => goalLabels[id] || id).join(', ') : '—'}</p>
         <p><b>Qayerdan bildi:</b> {sourceLabels[user.referral_source] || '—'}</p>
+        {user.nickname && <p><b>Reytingdagi nik:</b> {user.nickname} <button type="button" disabled={busy} onClick={resetNickname} className="text-red-600 underline">o‘chirish</button></p>}
         <p><b>Shahar:</b> {user.city || '—'}</p>
         <p><b>Ro‘yxatdan o‘tgan:</b> {formatDate(user.created_at)}</p>
         <p><b>Sinov tugashi:</b> {formatDate(access.trialEndsAt)}</p>
@@ -310,7 +325,8 @@ function UserRow({ user, onChanged }) {
       </div>
       {user.recent_lessons?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi mavzular</p><ul className="mt-1 space-y-0.5">{user.recent_lessons.map((lesson, index) => <li key={`${lesson.lessonId}-${index}`}>{lesson.title || lesson.lessonId} <span className="text-slate-500">· {formatDate(lesson.completedAt)}</span></li>)}</ul></div>}
       {user.role === 'student' && <div className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-3 dark:border-slate-700">
-        <button type="button" disabled={busy} onClick={() => grant(30)} className="btn-primary px-3 py-2 text-sm disabled:opacity-60">+30 kun obuna</button>
+        <button type="button" disabled={busy} onClick={() => grant(30)} className="btn-primary px-3 py-2 text-sm disabled:opacity-60">+30 kun Standart</button>
+        <button type="button" disabled={busy} onClick={() => grant(30, 'pro')} className="btn-primary bg-orange-500 px-3 py-2 text-sm hover:bg-orange-600 disabled:opacity-60">+30 kun Pro</button>
         <button type="button" disabled={busy} onClick={() => grant(7)} className="btn-secondary px-3 py-2 text-sm disabled:opacity-60">+7 kun</button>
         {access.status === 'paid' && <button type="button" disabled={busy} onClick={() => grant(-1)} className="rounded-xl border border-red-200 px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-60 dark:border-red-500/30">Obunani bekor qilish</button>}
         <button type="button" disabled={busy} onClick={() => setConfirming(true)} className="ml-auto inline-flex items-center gap-2 rounded-xl bg-red-600 px-3 py-2 text-sm font-semibold text-white hover:bg-red-700 disabled:opacity-60"><FiTrash2/> O‘chirish</button>
