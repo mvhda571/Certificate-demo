@@ -120,3 +120,5 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **ona-tili-5, 22-mavzu 20-karta va 24-mavzu 20-karta:** «(ikkinchi harf)» izohi savolga mos emas.
 - **pro-tarix, 1-mavzu 3-savol:** variantda «Qang’» — boshqa joylarda «Qang‘» (belgi har xil).
 - **pro-tarix, 3-mavzu 10-savol:** «Nasrulloh» — konspektda «Nasrullo».
+- **pro-biologiya, 1-mavzu 3-savol:** variantlarda «bog’» — boshqa joylarda «bog‘» (belgi har xil).
+- **pro-biologiya, 2-mavzu:** «Dissimilatsiya», to‘plamda esa «Dissimilyatsiya» — yozilishi har xil.

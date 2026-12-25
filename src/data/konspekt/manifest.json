@@ -7612,7 +7612,8 @@
   },
   "pro-biologiya": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -7622,6 +7623,9 @@
      "cards": 8,
      "ru": {
       "title": "Ферменты: механизм действия, кинетика и регуляция"
+     },
+     "en": {
+      "title": "Enzymes: Mechanism of Action, Kinetics and Regulation"
      }
     },
     {
@@ -7631,6 +7635,9 @@
      "cards": 8,
      "ru": {
       "title": "Клеточное дыхание: от гликолиза до АТФ-синтазы"
+     },
+     "en": {
+      "title": "Cellular Respiration: from Glycolysis to ATP Synthase"
      }
     },
     {
@@ -7640,6 +7647,9 @@
      "cards": 8,
      "ru": {
       "title": "Фотосинтез: световая фаза, цикл Кальвина, C₄- и CAM-растения"
+     },
+     "en": {
+      "title": "Photosynthesis: the Light Stage, the Calvin Cycle, C₄ and CAM Plants"
      }
     },
     {
@@ -7649,6 +7659,9 @@
      "cards": 8,
      "ru": {
       "title": "ДНК, экспрессия генов и CRISPR: с задачами"
+     },
+     "en": {
+      "title": "DNA, Gene Expression and CRISPR: with Problems"
      }
     },
     {
@@ -7658,6 +7671,9 @@
      "cards": 8,
      "ru": {
       "title": "Задачи по генетике: сцепленное наследование, эпистаз и родословная"
+     },
+     "en": {
+      "title": "Genetics Problems: Linked Inheritance, Epistasis and Pedigrees"
      }
     },
     {
@@ -7667,6 +7683,9 @@
      "cards": 8,
      "ru": {
       "title": "Популяционная генетика: закон Харди–Вайнберга и микроэволюция"
+     },
+     "en": {
+      "title": "Population Genetics: the Hardy–Weinberg Law and Microevolution"
      }
     },
     {
@@ -7676,6 +7695,9 @@
      "cards": 8,
      "ru": {
       "title": "Физиология человека: нервный импульс, синапс и иммунитет"
+     },
+     "en": {
+      "title": "Human Physiology: the Nerve Impulse, the Synapse and Immunity"
      }
     },
     {
@@ -7685,6 +7707,9 @@
      "cards": 8,
      "ru": {
       "title": "Расчёты в экологии: поток энергии и рост популяции"
+     },
+     "en": {
+      "title": "Ecological Calculations: Energy Flow and Population Growth"
      }
     },
     {
@@ -7694,6 +7719,9 @@
      "cards": 8,
      "ru": {
       "title": "Вирусы, бактерии, грибы и отделы растений"
+     },
+     "en": {
+      "title": "Viruses, Bacteria, Fungi and Plant Divisions"
      }
     },
     {
@@ -7703,6 +7731,9 @@
      "cards": 8,
      "ru": {
       "title": "Животный мир: сравнительная таблица и направление эволюции"
+     },
+     "en": {
+      "title": "The Animal World: a Comparative Table and the Direction of Evolution"
      }
     },
     {
@@ -7712,6 +7743,9 @@
      "cards": 8,
      "ru": {
       "title": "Деление клетки, гаметогенез и индивидуальное развитие"
+     },
+     "en": {
+      "title": "Cell Division, Gametogenesis and Individual Development"
      }
     }
    ]

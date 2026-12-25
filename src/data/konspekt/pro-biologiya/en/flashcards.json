@@ -1,0 +1,112 @@
+{
+ "1": [
+  ["What does an enzyme lower?","The activation energy"],
+  ["Km","The substrate concentration at which the rate is equal to half of Vmax."],
+  ["Coenzyme","An organic molecule needed for an enzyme to work, for example NAD⁺."],
+  ["Denaturation","The destruction of a protein’s spatial structure."],
+  ["Feedback","The end product slows down the enzyme at the beginning of the pathway."],
+  ["What is [S] equal to at υ = Vmax/2?","Km"],
+  ["Does a competitive inhibitor change Vmax?","No"],
+  ["What is catalytic RNA called?","A ribozyme"]
+ ],
+ "2": [
+  ["The net gain of glycolysis","2 ATP and 2 NADH"],
+  ["Chemiosmosis","ATP synthesis driven by the energy of the H⁺ gradient."],
+  ["The textbook ATP count","2 + 36 = 38"],
+  ["The present scientific estimate","≈ 30–32 ATP from one glucose"],
+  ["The products of alcoholic fermentation","2 ethanol and 2 CO₂"],
+  ["Where does glycolysis take place?","In the cytoplasm"],
+  ["What is the final electron acceptor?","Oxygen"],
+  ["How many FADH₂ come from one glucose in the Krebs cycle?","2"]
+ ],
+ "3": [
+  ["The function of RuBisCO","It joins CO₂ to ribulose bisphosphate."],
+  ["The products of the light stage","ATP, NADPH, O₂"],
+  ["Photorespiration","Occurs when RuBisCO binds O₂, reduces productivity."],
+  ["CAM plants","Collect CO₂ at night: cactus, pineapple."],
+  ["Used for one glucose","18 ATP and 12 NADPH"],
+  ["What is O₂ released from?","From water"],
+  ["Where does the Calvin cycle take place?","In the stroma"],
+  ["Which type does maize belong to?","C₄"]
+ ],
+ "4": [
+  ["Chargaff’s rule","A = T, G = C"],
+  ["Splicing","Cutting out introns and joining exons."],
+  ["Okazaki fragments","The short fragments of the lagging strand."],
+  ["The function of Cas9","It cuts DNA at the place shown by the guide RNA."],
+  ["When does the lac operon work?","When lactose is present and the repressor has detached from the operator."],
+  ["How many stop codons are there?","3"],
+  ["How many hydrogen bonds are there between G–C?","3"],
+  ["What is the direction of DNA polymerase?","5′→3′"]
+ ],
+ "5": [
+  ["Test cross","Crossing with a recessive homozygote."],
+  ["The percentage of crossing over","Recombinants / total · 100%"],
+  ["The ratios of dominant epistasis","12 : 3 : 1 or 13 : 3"],
+  ["Mitochondrial inheritance","Passed on through the mother."],
+  ["Gametes of the cis arrangement AB//ab","Many AB and ab, few Ab and aB (crossover)."],
+  ["How many types of gametes does AaBbCc give?","8"],
+  ["What is 1 centimorgan equal to?","1% crossing over"],
+  ["Which interaction is 9 : 7?","Complementary"]
+ ],
+ "6": [
+  ["The Hardy–Weinberg equation","p² + 2pq + q² = 1"],
+  ["Genetic drift","A random change in allele frequency in a small population."],
+  ["Founder effect","Occurs when a small number of individuals start a new population."],
+  ["Disruptive selection","The two extreme forms of a trait are preserved."],
+  ["The proportion of the dominant phenotype","p² + 2pq = 1 − q²"],
+  ["If aa = 4%, what is q?","0.2"],
+  ["Where is genetic drift strong?","In a small population"],
+  ["What does stabilising selection preserve?","The average trait"]
+ ],
+ "7": [
+  ["The resting potential","About −70 mV"],
+  ["The sodium–potassium pump","3 Na⁺ out, 2 K⁺ in, 1 ATP"],
+  ["Passive immunity","Receiving ready-made antibodies: serum, breast milk."],
+  ["The function of Ca²⁺ in the synapse","It triggers the release of transmitter vesicles."],
+  ["The marker of the helper T cell","CD4⁺"],
+  ["Which ion enters during depolarisation?","Na⁺"],
+  ["Which cells produce antibodies?","Plasma cells formed from B lymphocytes"],
+  ["What kind of immunity does vaccination give?","Artificial active"]
+ ],
+ "8": [
+  ["Lindeman’s rule","On average 10% of the energy passes to the next level."],
+  ["Logistic growth","dN/dt = rN(1 − N/K)"],
+  ["The mark–recapture formula","N = M·C/R"],
+  ["Bioaccumulation","The accumulation of a poison at higher levels."],
+  ["The point of fastest growth","N = K/2"],
+  ["What is net production equal to?","Gross production − respiration"],
+  ["What is K?","The carrying capacity of the environment"],
+  ["What does ozone protect from?","From UV rays"]
+ ],
+ "9": [
+  ["The result of double fertilisation","2n embryo and 3n endosperm"],
+  ["Features of monocotyledons","Fibrous root, parallel venation"],
+  ["Reverse transcriptase","Synthesises DNA on the basis of RNA"],
+  ["Dominant generation in mosses","Gametophyte (n)"],
+  ["Lichen","A symbiosis of a fungus and an alga"],
+  ["What is the chromosome set of the endosperm (angiosperm)?","3n"],
+  ["What is the fungal wall made of?","Of chitin"],
+  ["Does an antibiotic affect a virus?","No"]
+ ],
+ "10": [
+  ["The heart of a fish","2 chambers, venous blood"],
+  ["Amniotes","Reptiles, birds, mammals"],
+  ["Homologous organs","Common origin, the function may differ"],
+  ["Incomplete metamorphosis","No pupal stage: grasshopper, bug"],
+  ["The circulation of annelids","Closed"],
+  ["How many chambers does a frog’s heart have?","3"],
+  ["How many pairs of walking legs does a spider have?","4"],
+  ["How does a butterfly develop?","Complete metamorphosis"]
+ ],
+ "11": [
+  ["The result of meiosis","4 haploid cells"],
+  ["Derivatives of the mesoderm","Muscle, bone, blood, kidney"],
+  ["The number of kinds in independent assortment","2ⁿ"],
+  ["Apoptosis","Programmed cell death"],
+  ["The karyotype of Down syndrome","47 chromosomes, three in pair 21"],
+  ["In which phase does crossing over take place?","Prophase I"],
+  ["How many egg cells come from one oocyte?","1"],
+  ["Which layer does the nervous system come from?","The ectoderm"]
+ ]
+}
