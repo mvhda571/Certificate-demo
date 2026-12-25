@@ -1,0 +1,132 @@
+{
+ "1": [
+  ["Pauli principle","No two electrons in an atom have all four quantum numbers the same."],
+  ["Hund’s rule","Electrons in a subshell first occupy orbitals singly, with parallel spins."],
+  ["Klechkovsky’s rule","The smaller n + l is filled first; if equal, the smaller n first."],
+  ["Configuration of Cr","[Ar]3d⁵4s¹"],
+  ["Configuration of Fe³⁺","[Ar]3d⁵, 5 unpaired electrons."],
+  ["What is the maximum number of electrons in the 4th shell?","32"],
+  ["What is the outer configuration of Cu?","3d¹⁰4s¹"],
+  ["Which subshell is l = 3?","f"]
+ ],
+ "2": [
+  ["Steric number","σ bonds + number of lone pairs."],
+  ["σ and π: triple bond","1σ + 2π"],
+  ["Bond order formula","(bonding − antibonding electrons) / 2"],
+  ["Why is O₂ paramagnetic?","It has 2 unpaired electrons in its molecular orbitals."],
+  ["Why is CO₂ non-polar?","It is linear and symmetrical, the bond dipoles cancel each other."],
+  ["What is the shape of NH₃?","Trigonal pyramid"],
+  ["What is the bond order in N₂?","3"],
+  ["What is the hybridisation in BF₃?","sp²"]
+ ],
+ "3": [
+  ["Hess’s law","The heat of a reaction depends only on the initial and final states."],
+  ["What does ΔG < 0 mean?","At constant T and p the process can proceed spontaneously."],
+  ["Link between Q and ΔH","Q = −ΔH"],
+  ["Order of entropy","solid < liquid < gas"],
+  ["ΔH > 0 and ΔS > 0","The reaction becomes possible at a high temperature."],
+  ["What is the formula for ΔG?","ΔG = ΔH − TΔS"],
+  ["What is the sign of ΔH in an exothermic reaction?","Negative"],
+  ["What is the enthalpy of formation of O₂ gas?","0"]
+ ],
+ "4": [
+  ["Van ’t Hoff’s rule","υ₂ = υ₁·γ^((t₂ − t₁)/10)"],
+  ["Arrhenius equation","k = A·e^(−Ea/RT)"],
+  ["Limiting step","The slowest step of a multi-step reaction."],
+  ["What does a catalyst do?","It lowers Ea, it does not shift the equilibrium."],
+  ["Sign of first order","t½ does not depend on the initial concentration."],
+  ["Does a catalyst change ΔH?","No"],
+  ["What is the formula for t½ in first order?","0.693/k"],
+  ["How is the order of a reaction determined?","By experiment"]
+ ],
+ "5": [
+  ["Expression for Kc","Product of the products / product of the starting substances, the coefficient is the power."],
+  ["Kp and Kc","Kp = Kc·(RT)^Δn"],
+  ["Q < K","The reaction goes to the right."],
+  ["If the pressure rises","It shifts towards the side with fewer moles of gas."],
+  ["Constant of the reverse reaction","1/K"],
+  ["What does K depend on?","Temperature"],
+  ["If Q > K, in which direction is the shift?","To the left"],
+  ["Does a catalyst shift the equilibrium?","No"]
+ ],
+ "6": [
+  ["Ion product of water (25 °C)","10⁻¹⁴"],
+  ["Buffer solution","A weak acid and its salt; if a little acid or alkali is added, the pH changes only slightly."],
+  ["Henderson–Hasselbalch","pH = pKa + lg([A⁻]/[HA])"],
+  ["Condition for a precipitate","Product of the ion concentrations > Ksp"],
+  ["From percentage to molarity","C = 10·ω·ρ/M"],
+  ["What is the pH of 0.001 M HNO₃?","3"],
+  ["What is the medium of a Na₂CO₃ solution?","Alkaline"],
+  ["What is the pH if [A⁻] = [HA]?","Equal to pKa"]
+ ],
+ "7": [
+  ["Faraday’s law","m = M·I·t/(z·F)"],
+  ["EMF","E°(cathode) − E°(anode)"],
+  ["Nernst (25 °C)","E = E° − (0.059/z)·lgQ"],
+  ["Electrolysis of a NaCl solution","H₂, Cl₂ and NaOH"],
+  ["Sacrificial protection","Attaching a more active metal (Zn, Mg) to iron."],
+  ["What process takes place at the cathode?","Reduction"],
+  ["What is released at the anode in the electrolysis of an AgNO₃ solution?","O₂"],
+  ["What is the EMF of the Daniell cell?","1.10 V"]
+ ],
+ "8": [
+  ["Ligand","An ion or molecule joined to the central ion by giving it an electron pair."],
+  ["Qualitative reaction for SO₄²⁻","BaCl₂ — a white precipitate insoluble in acid."],
+  ["Al(OH)₃ and alkali","It dissolves in excess alkali because it is amphoteric."],
+  ["Colour of [Cu(NH₃)₄]²⁺","Deep blue"],
+  ["Difference between AgCl and AgI","AgCl dissolves in NH₃ solution, AgI is practically insoluble."],
+  ["What is the reagent for Fe³⁺?","KSCN, a red colour"],
+  ["What is the oxidation state of Fe in K₃[Fe(CN)₆]?","+3"],
+  ["Does BaSO₄ dissolve in acid?","No"]
+ ],
+ "9": [
+  ["Markovnikov’s rule","The H atom of HX joins the carbon with more hydrogen."],
+  ["Zaitsev’s rule","In elimination a more substituted alkene is formed."],
+  ["Chiral carbon","A carbon atom with four different substituents."],
+  ["Rate of S_N1","υ = k[RX], does not depend on the nucleophile."],
+  ["Ortho/para directors","−OH, −NH₂, −CH₃, halogens"],
+  ["To which position does −NO₂ direct?","Meta"],
+  ["Which carbocation is the most stable?","Tertiary"],
+  ["What happens to the configuration in S_N2?","It is inverted"]
+ ],
+ "10": [
+  ["Period number","The number of electron shells"],
+  ["Group number (main subgroup)","The number of electrons in the outer shell"],
+  ["Lowest state of a non-metal","Group number − 8"],
+  ["Diagonal similarity","Li–Mg, Be–Al, B–Si"],
+  ["Number of neutrons","N = A − Z"],
+  ["How does the radius change down a group?","It increases"],
+  ["What is the most electronegative element?","Fluorine"],
+  ["What is the formula of the highest oxide of group V?","R₂O₅"]
+ ],
+ "11": [
+  ["Mole formulas","n = m/M = V/22.4 = N/N_A"],
+  ["Law of equivalents","m₁/E₁ = m₂/E₂"],
+  ["Relative density (H₂)","D = M/2"],
+  ["Yield","actual mass / theoretical mass · 100%"],
+  ["Limiting reagent","The substance with the smallest value of n/coefficient"],
+  ["How many moles is 11.2 l of gas (STP)?","0.5 mol"],
+  ["What is the equivalent of H₂SO₄?","49"],
+  ["What is the average molar mass of air?","29 g/mol"]
+ ],
+ "12": [
+  ["Fe + HCl","FeCl₂ + H₂"],
+  ["Cu + concentrated HNO₃","Cu(NO₃)₂ + NO₂ + H₂O"],
+  ["Metals that are passivated","Fe, Al, Cr (in cold conc. H₂SO₄, HNO₃)"],
+  ["Haber process","N₂ + 3H₂ ⇄ 2NH₃, Fe catalyst"],
+  ["KMnO₄ in a neutral medium","MnO₂, a brown precipitate"],
+  ["What is the product of Fe + Cl₂?","FeCl₃"],
+  ["What does KMnO₄ turn into in an acidic medium?","Mn²⁺"],
+  ["How is temporary hardness removed?","By boiling"]
+ ],
+ "13": [
+  ["Gives a silver mirror","Aldehydes, glucose, formic acid"],
+  ["Biuret reaction","A peptide bond — a violet colour"],
+  ["Reagent for starch","Iodine, a blue colour"],
+  ["Polycondensation","Takes place with the release of a small molecule (often water)"],
+  ["Esterification","Acid + alcohol ⇄ ester + water"],
+  ["What happens if FeCl₃ is added to phenol?","A violet colour"],
+  ["What is formed if a secondary alcohol is oxidised?","A ketone"],
+  ["What is formed from fat + alkali?","Glycerol and soap"]
+ ]
+}
