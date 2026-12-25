@@ -1,0 +1,102 @@
+{
+ "1": [
+  ["Velocity through the derivative","v = dx/dt"],
+  ["Range","L = v₀²sin2α/g"],
+  ["Normal acceleration","aₙ = v²/R = ω²R"],
+  ["Average speed for two halves of a distance","2v₁v₂/(v₁ + v₂)"],
+  ["Velocity at the highest point","v₀cosα"],
+  ["What is the angle of the greatest range?","45°"],
+  ["What is the area under the v(t) graph?","Displacement"],
+  ["What is the formula for normal acceleration?","v²/R"]
+ ],
+ "2": [
+  ["Moment of inertia: ring","mR²"],
+  ["Moment of inertia: solid sphere","2mR²/5"],
+  ["Angular momentum","L = Jω"],
+  ["Upward acceleration in a lift","P = m(g + a)"],
+  ["Energy of rolling","mv²/2 + Jω²/2"],
+  ["What is the moment of inertia of a solid disc?","mR²/2"],
+  ["What is the basic law of rotational motion?","M = Jε"],
+  ["What is conserved in an inelastic collision?","Momentum"]
+ ],
+ "3": [
+  ["v_max","Aω"],
+  ["Condition for resonance","Driving frequency ≈ natural frequency"],
+  ["Springs in parallel","k = k₁ + k₂"],
+  ["Wave speed","v = λν"],
+  ["Energy of oscillation","E = kA²/2"],
+  ["What is the period of a simple pendulum?","2π√(l/g)"],
+  ["What is the distance between neighbouring nodes?","λ/2"],
+  ["What happens to the frequency if the source moves away?","It decreases"]
+ ],
+ "4": [
+  ["The first law of thermodynamics","Q = ΔU + A"],
+  ["Carnot efficiency","(T₁ − T₂)/T₁, in kelvins"],
+  ["Adiabatic equation","pV^γ = const"],
+  ["U of a monatomic gas","(3/2)νRT"],
+  ["The second law","In an isolated system entropy does not decrease."],
+  ["What happens to the temperature in adiabatic expansion?","It falls"],
+  ["What is ΔU of an ideal gas in an isothermal process?","0"],
+  ["What is Mayer’s relation?","Cp − Cv = R"]
+ ],
+ "5": [
+  ["Energy of a capacitor","CU²/2 = q²/(2C)"],
+  ["Kirchhoff’s 2nd rule","In a closed loop ΣE = ΣIR"],
+  ["Time constant","τ = RC"],
+  ["Capacitors in series","1/C = 1/C₁ + 1/C₂, their charges are equal"],
+  ["Gauss’s theorem","The flux through a closed surface is q/ε₀"],
+  ["What is conserved in a disconnected capacitor?","Charge"],
+  ["Which law is Kirchhoff’s 1st rule based on?","Conservation of charge"],
+  ["What is the condition for the greatest useful power?","R = r"]
+ ],
+ "6": [
+  ["Radius of a particle’s circle","R = mv/(qB)"],
+  ["Lenz’s rule","An induced current opposes the change in the flux."],
+  ["Capacitive reactance","X_C = 1/(ωC)"],
+  ["Effective voltage","U₀/√2"],
+  ["Energy of a coil","LI²/2"],
+  ["What is Thomson’s formula?","T = 2π√(LC)"],
+  ["What is Z equal to at resonance?","R"],
+  ["What is the work done by the Lorentz force?","0"]
+ ],
+ "7": [
+  ["Einstein’s equation","hν = A + mv²/2"],
+  ["Condition for an interference max","Δ = kλ"],
+  ["De Broglie wave","λ = h/(mv)"],
+  ["Energy of hydrogen","Eₙ = −13.6/n² eV"],
+  ["Total internal reflection","sinα₀ = 1/n"],
+  ["What is the energy of a photon?","hν"],
+  ["What is the lens formula?","1/F = 1/d + 1/f"],
+  ["Which level does the Balmer series go to?","n = 2"]
+ ],
+ "8": [
+  ["Law of decay","N = N₀·2^(−t/T)"],
+  ["α decay","A − 4, Z − 2"],
+  ["Lorentz factor","γ = 1/√(1 − v²/c²)"],
+  ["Binding energy","E = Δm·c²"],
+  ["Why is energy released in fusion?","The binding energy per nucleon increases."],
+  ["How does Z change in β⁻?","It increases by 1"],
+  ["How many MeV is 1 u?","≈ 931.5"],
+  ["What is the fraction of the length at v = 0.6c?","0.8"]
+ ],
+ "9": [
+  ["Conditions of equilibrium","ΣF = 0 and ΣM = 0"],
+  ["Bernoulli’s equation","p + ρv²/2 + ρgh = const"],
+  ["Torricelli’s formula","v = √(2gh)"],
+  ["Buoyant force","ρ_liquid·g·V_submerged"],
+  ["Hydraulic press","F₁/S₁ = F₂/S₂"],
+  ["What is the pressure of a 10 m column of water (g = 10)?","100 kPa"],
+  ["What happens to the flow speed in a narrow place?","It increases"],
+  ["What is the unit of the moment of a force?","N·m"]
+ ],
+ "10": [
+  ["Donor impurity","Elements of group V, n-type"],
+  ["Acceptor impurity","Elements of group III, p-type"],
+  ["Diode","Conducts current in one direction"],
+  ["Radar","s = ct/2"],
+  ["Superconductivity","Below the critical temperature R = 0"],
+  ["Which type is obtained if phosphorus is added to silicon?","n-type"],
+  ["What happens to the resistance of a metal when it is heated?","It increases"],
+  ["What is the shortest wave?","Gamma"]
+ ]
+}

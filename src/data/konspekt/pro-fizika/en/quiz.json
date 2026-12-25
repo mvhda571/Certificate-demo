@@ -1,0 +1,122 @@
+{"topics": {
+ "1": [
+  {"q":"x = 2t³ − 3t (m). Velocity at t = 2 s, m/s?","o":["10","21","13","24"],"a":1,"e":"v = 6t² − 3 = 21."},
+  {"q":"v₀ = 40 m/s, α = 45°, g = 10. Range, m?","o":["40","80","160","320"],"a":2,"e":"1600·1/10 = 160."},
+  {"q":"A body fell freely from a height of 45 m (g = 10). Time of fall, s?","o":["3","9","2","4.5"],"a":0,"e":"√(2·45/10) = 3."},
+  {"q":"Half of the distance was covered at 30 km/h and half at 60 km/h. Average speed, km/h?","o":["42","45","50","40"],"a":3,"e":"2·30·60/90 = 40."},
+  {"q":"A car stopped from 20 m/s with a deceleration of 5 m/s². Braking distance, m?","o":["100","20","40","80"],"a":2,"e":"400/10 = 40."},
+  {"q":"At which two angles is the range equal?","o":["20° and 80°","25° and 65°","30° and 45°","45° and 90°"],"a":1,"e":"The sum of the angles is 90°."},
+  {"q":"v = 6t (m/s). Distance in the first 4 s, m?","o":["48","24","96","12"],"a":0,"e":"3t²."},
+  {"q":"A body was thrown vertically upwards at 20 m/s (g = 10). Maximum height, m?","o":["200","40","10","20"],"a":3,"e":"400/20."},
+  {"q":"A wheel has a radius of 0.5 m, 10 rad/s. Speed of a point on the rim, m/s?","o":["20","50","10.5","5"],"a":3,"e":"ωR."},
+  {"q":"A train moves at 72 km/h. How many m/s is this?","o":["20","72","7.2","259"],"a":0,"e":"72/3.6."}
+ ],
+ "2": [
+  {"q":"A person of 50 kg is in a lift going down with an acceleration of 3 m/s² (g = 10). Weight, N?","o":["500","150","350","650"],"a":2,"e":"50·7 = 350."},
+  {"q":"A body with J = 2 kg·m² rotates at 5 rad/s. Kinetic energy, J?","o":["5","25","50","10"],"a":1,"e":"2·25/2 = 25."},
+  {"q":"A skater reduced their moment of inertia 3 times. How does the angular velocity change?","o":["It decreases 3 times","It does not change","It increases 9 times","It increases 3 times"],"a":3,"e":"Jω is conserved."},
+  {"q":"A body of 3 kg moving at 5 m/s stuck to a body of 2 kg at rest. Common speed, m/s?","o":["1.5","3","2.5","5"],"a":1,"e":"15/5 = 3."},
+  {"q":"A horizontal force of 10 N acts on a body with m = 2 kg, μ = 0.2, g = 10. Acceleration, m/s²?","o":["3","1","4","5"],"a":0,"e":"(10 − 4)/2 = 3."},
+  {"q":"A ring, a disc and a sphere (solid) rolled without slipping from the same height. Which comes down first?","o":["The ring","The disc","The sphere","All together"],"a":2,"e":"The ratio J/(mR²) is smallest for the sphere: 2/5."},
+  {"q":"A force of 20 N acts on a 4 kg body. Acceleration, m/s²?","o":["5","24","16","80"],"a":0,"e":"F/m."},
+  {"q":"Momentum of a body with m = 2 kg, v = 6 m/s, kg·m/s?","o":["36","8","3","12"],"a":3,"e":"mv."},
+  {"q":"A spring with k = 500 N/m was stretched by 4 cm. Force, N?","o":["125","20","2","2000"],"a":1,"e":"500·0.04."},
+  {"q":"A force of 100 N at an angle of 60° moved a body 5 m. Work, J?","o":["433","125","250","500"],"a":2,"e":"F·s·cos60°."}
+ ],
+ "3": [
+  {"q":"k = 200 N/m, A = 0.1 m. Total energy, J?","o":["10","20","2","1"],"a":3,"e":"200·0.01/2 = 1."},
+  {"q":"If the mass increases 9 times, by what factor does the period of a spring pendulum increase?","o":["3","81","4.5","9"],"a":0,"e":"√9 = 3."},
+  {"q":"v = 340 m/s, ν = 170 Hz. Wavelength, m?","o":["0.5","2","510","1"],"a":1,"e":"340/170 = 2."},
+  {"q":"Springs with stiffness 300 and 600 N/m were connected in series. Total k, N/m?","o":["900","450","200","300"],"a":2,"e":"300·600/900 = 200."},
+  {"q":"The wave speed in a string 0.5 m long is 200 m/s. Fundamental frequency, Hz?","o":["100","400","50","200"],"a":3,"e":"200/(2·0.5) = 200."},
+  {"q":"An echo was heard after 2 s (v = 340 m/s). Distance to the obstacle, m?","o":["340","1360","170","680"],"a":0,"e":"340·2/2 = 340."},
+  {"q":"T = 0.2 s. Frequency, Hz?","o":["0.2","5","20","2"],"a":1,"e":"1/T."},
+  {"q":"x = 5cos(4πt) cm. Period, s?","o":["4","2","0.5","0.25"],"a":2,"e":"2π/4π."},
+  {"q":"Frequency of a body that oscillated 40 times in 2 s, Hz?","o":["20","80","0.05","42"],"a":0,"e":"40/2."},
+  {"q":"What does the pitch of a sound (high or low) depend on?","o":["On the amplitude","On the mass of the medium","On the frequency","On the speed"],"a":2,"e":"The amplitude, on the other hand, determines loudness."}
+ ],
+ "4": [
+  {"q":"Hot reservoir 127 °C, cold reservoir 27 °C. Carnot efficiency, %?","o":["75","25","79","21"],"a":1,"e":"(400 − 300)/400."},
+  {"q":"A gas was given 800 J and did 300 J of work. ΔU, J?","o":["800","300","1100","500"],"a":3,"e":"800 − 300 = 500."},
+  {"q":"A gas was compressed isothermally 3 times. How does its pressure change?","o":["It increases 9 times","It does not change","It increases 3 times","It decreases 3 times"],"a":2,"e":"pV = const."},
+  {"q":"In isobaric heating of a monatomic gas what percentage of Q goes into internal energy?","o":["60","40","50","100"],"a":0,"e":"1.5/2.5 = 60%."},
+  {"q":"An engine received 1000 J and gave 650 J to the cold reservoir. Efficiency, %?","o":["15","35","65","54"],"a":1,"e":"350/1000."},
+  {"q":"If the temperature rises 4 times (K), by what factor does the root-mean-square speed of the molecules increase?","o":["8","4","16","2"],"a":3,"e":"√4 = 2."},
+  {"q":"3 mol of gas occupies 24.93 l at 300 K. Pressure, kPa (R = 8.31)?","o":["900","30","100","300"],"a":3,"e":"νRT/V."},
+  {"q":"A gas at 27 °C was heated isobarically to 327 °C. By what factor does its volume increase?","o":["12","3","2","1.5"],"a":2,"e":"600/300."},
+  {"q":"Heat needed to warm 2 kg of water by 30 °C, kJ (c = 4.2)?","o":["60","252","8.4","126"],"a":1,"e":"2·4.2·30."},
+  {"q":"Relative humidity 50%, saturated vapour pressure 4 kPa. Vapour pressure, kPa?","o":["2","4","8","0.5"],"a":0,"e":"0.5·4."}
+ ],
+ "5": [
+  {"q":"4 and 12 μF were connected in series. Total capacitance, μF?","o":["48","3","16","8"],"a":1,"e":"4·12/16 = 3."},
+  {"q":"C = 10 μF, U = 200 V. Energy, J?","o":["2","0.001","0.2","0.4"],"a":2,"e":"10⁻⁵·40 000/2 = 0.2."},
+  {"q":"If the distance between charges decreases 3 times, by what factor does the force increase?","o":["27","6","3","9"],"a":3,"e":"3² = 9."},
+  {"q":"If a dielectric with ε = 3 is inserted into a capacitor connected to the source, how does the energy change?","o":["It increases 3 times","It does not change","It increases 9 times","It decreases 3 times"],"a":0,"e":"U = const, C increases 3 times."},
+  {"q":"E = 9 V, r = 0.5 Ω, R = 4 Ω. Current, A?","o":["1.8","2","18","2.25"],"a":1,"e":"9/4.5 = 2."},
+  {"q":"The greatest useful power obtained from a source with E = 10 V, r = 2 Ω, W?","o":["50","25","12.5","20"],"a":2,"e":"E²/(4r) = 100/8."},
+  {"q":"Two 6 Ω resistors in parallel. Total, Ω?","o":["3","36","12","6"],"a":0,"e":"R/2."},
+  {"q":"How much charge does a current of 2 A carry in 5 min, C?","o":["150","60","10","600"],"a":3,"e":"2·300."},
+  {"q":"Current of a 220 V, 1100 W kettle, A?","o":["242","50","0.2","5"],"a":3,"e":"P/U."},
+  {"q":"R = 10 Ω, I = 3 A. Heat in 1 min, J?","o":["5400","90","30","1800"],"a":0,"e":"I²Rt."}
+ ],
+ "6": [
+  {"q":"B = 0.5 T, I = 4 A, l = 0.2 m, at right angles to the field. Ampere force, N?","o":["0.04","4","0.4","1"],"a":2,"e":"0.5·4·0.2."},
+  {"q":"L = 0.2 H, I = 10 A. Field energy, J?","o":["2","10","1","20"],"a":1,"e":"0.2·100/2 = 10."},
+  {"q":"R = 6 Ω, X_L = 12 Ω, X_C = 4 Ω. Z, Ω?","o":["8","10","22","14"],"a":1,"e":"√(36 + 64) = 10."},
+  {"q":"In a transformer N₁ = 1100, N₂ = 60, U₁ = 220 V. U₂, V?","o":["12","24","6","4033"],"a":0,"e":"220·60/1100 = 12."},
+  {"q":"If the speed of a particle increases 2 times, what happens to its period of revolution in a magnetic field?","o":["It increases 2 times","It increases 4 times","It decreases 2 times","It does not change"],"a":3,"e":"T = 2πm/(qB)."},
+  {"q":"Which equality holds at resonance?","o":["X_C = R","X_L = 0","X_L = X_C","X_L = R"],"a":2,"e":"The reactances cancel each other."},
+  {"q":"S = 0.02 m², B = 0.5 T, a frame at right angles to the field. Flux, mWb?","o":["10","1","25","0.01"],"a":0,"e":"BS = 0.01 Wb."},
+  {"q":"In a coil with L = 0.4 H the current changed by 2 A in 0.1 s. EMF, V?","o":["0.08","0.8","8","20"],"a":2,"e":"LΔI/Δt."},
+  {"q":"Period of a current with ν = 50 Hz, s?","o":["50","0.02","0.05","0.2"],"a":1,"e":"1/50."},
+  {"q":"The amplitude of a current is 14.1 A. Approximate effective value, A?","o":["7","14.1","20","10"],"a":3,"e":"14.1/√2 ≈ 10."}
+ ],
+ "7": [
+  {"q":"F = 10 cm, d = 15 cm. Distance to the image, cm?","o":["30","6","25","5"],"a":0,"e":"1/10 − 1/15 = 1/30."},
+  {"q":"Focal length of a lens with D = 4 dioptres, cm?","o":["40","25","250","4"],"a":1,"e":"1/4 m."},
+  {"q":"Photon energy at λ = 310 nm, eV (hc = 1240 eV·nm)?","o":["3.1","0.25","4","2"],"a":2,"e":"1240/310 = 4."},
+  {"q":"Photon energy 6.2 eV, work function 4.2 eV. Maximum kinetic energy of the electron, eV?","o":["1.48","4.2","10.4","2"],"a":3,"e":"6.2 − 4.2."},
+  {"q":"How many eV are needed to ionise a hydrogen atom from the ground state?","o":["3.4","13.6","10.2","1.51"],"a":1,"e":"0 − (−13.6)."},
+  {"q":"The intensity of light was increased 2 times (the same frequency). What increases?","o":["The number of photoelectrons","The red limit","The energy of a photoelectron","The work function"],"a":0,"e":"The number of photons increased."},
+  {"q":"For water n = 4/3. Speed of light in water, ·10⁸ m/s?","o":["3","1.33","4","2.25"],"a":3,"e":"3/(4/3)."},
+  {"q":"Distance between a person standing 2 m from a plane mirror and the image, m?","o":["1","0","4","2"],"a":2,"e":"2 + 2."},
+  {"q":"The path difference is 1.5λ. Result of interference?","o":["A maximum","Nothing","A minimum","The colour changes"],"a":2,"e":"(2k + 1)λ/2."},
+  {"q":"Energy of the n = 2 state of the hydrogen atom, eV?","o":["−6.8","−3.4","−13.6","−1.51"],"a":1,"e":"−13.6/4."}
+ ],
+ "8": [
+  {"q":"T = 5 hours. How many grams of 160 g remain after 20 hours?","o":["40","20","8","10"],"a":3,"e":"160/2⁴ = 10."},
+  {"q":"How many α decays take place from ²³²Th to ²⁰⁸Pb?","o":["6","24","8","4"],"a":0,"e":"(232 − 208)/4 = 6."},
+  {"q":"How many metres long does a 10 m rod appear to an observer at v = 0.6c?","o":["8","12.5","4","6"],"a":0,"e":"10·0.8 = 8."},
+  {"q":"Two rockets move towards each other at 0.5c each. Relative velocity (in units of c)?","o":["1","0.8","0.25","0.5"],"a":1,"e":"(0.5 + 0.5)/(1 + 0.25) = 0.8."},
+  {"q":"Which nucleus is formed in the β⁻ decay of ¹⁴C?","o":["¹³C","¹⁰Be","¹⁴B","¹⁴N"],"a":3,"e":"Z rises from 6 to 7."},
+  {"q":"What is formed together with ¹⁷O when α strikes a ¹⁴N nucleus?","o":["A positron","An electron","A proton","A neutron"],"a":2,"e":"14 + 4 = 17 + 1, 7 + 2 = 8 + 1."},
+  {"q":"How many neutrons are there in a ⁷Li nucleus?","o":["10","4","7","3"],"a":1,"e":"7 − 3."},
+  {"q":"It took 12 days for 75% of the nuclei to decay. T, days?","o":["3","24","12","6"],"a":3,"e":"Two half-lives."},
+  {"q":"What is the mass number of the nucleus formed in the α decay of ²²⁶Ra?","o":["226","230","222","224"],"a":2,"e":"226 − 4."},
+  {"q":"What is the source of the Sun’s energy?","o":["Fusion of hydrogen nuclei","Chemical combustion","Fission of uranium","Gravitational energy"],"a":0,"e":"Helium from four protons."}
+ ],
+ "9": [
+  {"q":"The pistons of a press have areas of 5 and 200 cm². 100 N on the smaller one. On the larger one, N?","o":["2500","4000","2000","40"],"a":1,"e":"100·200/5."},
+  {"q":"Water pressure at a depth of 5 m (without the atmosphere, g = 10), kPa?","o":["50","150","5","500"],"a":0,"e":"1000·10·5."},
+  {"q":"A body with a volume of 0.02 m³ was fully immersed in water (g = 10). Buoyant force, N?","o":["20","100","200","2000"],"a":2,"e":"1000·10·0.02."},
+  {"q":"60% of a piece of wood is submerged in water. Its density, kg/m³?","o":["1000","400","1600","600"],"a":3,"e":"0.6·1000."},
+  {"q":"Speed of outflow from a hole 5 m below the water level (g = 10), m/s?","o":["10","7","50","5"],"a":0,"e":"√(2·10·5)."},
+  {"q":"If the diameter of a pipe decreases 2 times, by what factor does the speed increase?","o":["1.4","4","8","2"],"a":1,"e":"The area decreases 4 times."},
+  {"q":"What moment does a force of 30 N give at an arm of 0.4 m, N·m?","o":["75","30.4","1.2","12"],"a":3,"e":"30·0.4."},
+  {"q":"The arms of a lever are 0.2 and 0.8 m. Gain in force?","o":["1","6","4","0.25"],"a":2,"e":"0.8/0.2."},
+  {"q":"When does a body hang suspended inside a liquid?","o":["When its volume is small","When the body is light","When the pressure is zero","When the densities are equal"],"a":3,"e":"The buoyant force is equal to the weight."},
+  {"q":"According to Bernoulli’s law, what happens to the static pressure where the speed increases?","o":["It does not change","It increases","It decreases","It becomes zero"],"a":2,"e":"Energy is conserved at the same height."}
+ ],
+ "10": [
+  {"q":"Resistance of a wire 100 m long with a cross-section of 1 mm², ρ = 0.017 Ω·mm²/m, Ω?","o":["0.17","1.7","5.9","17"],"a":1,"e":"0.017·100/1."},
+  {"q":"Frequency of light with λ = 600 nm, ·10¹⁴ Hz?","o":["5","2","0.5","18"],"a":0,"e":"3·10⁸/6·10⁻⁷."},
+  {"q":"A wire was stretched to 3 times its length (the same volume). By what factor does the resistance increase?","o":["27","6","9","3"],"a":2,"e":"l increased 3 times, S decreased 3 times."},
+  {"q":"What kind of semiconductor is obtained if boron is added to silicon?","o":["p-type","Intrinsic","Metal","n-type"],"a":0,"e":"Group III — an acceptor."},
+  {"q":"A radar signal returned in 40 μs. Distance, km?","o":["60","6","3","12"],"a":1,"e":"3·10⁸·4·10⁻⁵/2."},
+  {"q":"What carries the current in an electrolyte?","o":["Protons","Only electrons","Holes","Ions"],"a":3,"e":"Positive and negative ions."},
+  {"q":"Which rays have the longest wavelength?","o":["Visible blue","Ultraviolet","X-rays","Infrared"],"a":3,"e":"Close to radio in the spectrum."},
+  {"q":"Wavelength at 50 MHz, m?","o":["60","15","6","0.6"],"a":2,"e":"300/50."},
+  {"q":"Which substance’s resistance decreases when the temperature rises?","o":["Silicon","Copper","Iron","Aluminium"],"a":0,"e":"A semiconductor."},
+  {"q":"What is a diode used for?","o":["To accumulate charge","To rectify alternating current","To measure current","To raise the voltage"],"a":1,"e":"It conducts current in one direction."}
+ ]
+}}

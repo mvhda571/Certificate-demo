@@ -8072,7 +8072,8 @@
   },
   "pro-fizika": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -8082,6 +8083,9 @@
      "cards": 8,
      "ru": {
       "title": "Кинематика: с помощью производной и тело, брошенное под углом к горизонту"
+     },
+     "en": {
+      "title": "Kinematics: Using the Derivative, and a Body Thrown at an Angle to the Horizontal"
      }
     },
     {
@@ -8091,6 +8095,9 @@
      "cards": 8,
      "ru": {
       "title": "Динамика и вращательное движение твёрдого тела"
+     },
+     "en": {
+      "title": "Dynamics and the Rotational Motion of a Rigid Body"
      }
     },
     {
@@ -8100,6 +8107,9 @@
      "cards": 8,
      "ru": {
       "title": "Механические колебания и волны"
+     },
+     "en": {
+      "title": "Mechanical Oscillations and Waves"
      }
     },
     {
@@ -8109,6 +8119,9 @@
      "cards": 8,
      "ru": {
       "title": "Молекулярная физика и термодинамика: процессы, цикл Карно, энтропия"
+     },
+     "en": {
+      "title": "Molecular Physics and Thermodynamics: Processes, the Carnot Cycle, Entropy"
      }
     },
     {
@@ -8118,6 +8131,9 @@
      "cards": 8,
      "ru": {
       "title": "Электричество: конденсаторы и правила Кирхгофа"
+     },
+     "en": {
+      "title": "Electricity: Capacitors and Kirchhoff’s Rules"
      }
     },
     {
@@ -8127,6 +8143,9 @@
      "cards": 8,
      "ru": {
       "title": "Магнитное поле, электромагнитная индукция и переменный ток"
+     },
+     "en": {
+      "title": "Magnetic Field, Electromagnetic Induction and Alternating Current"
      }
     },
     {
@@ -8136,6 +8155,9 @@
      "cards": 8,
      "ru": {
       "title": "Оптика и квантовая физика: линза, интерференция, фотоэффект, модель Бора"
+     },
+     "en": {
+      "title": "Optics and Quantum Physics: Lenses, Interference, the Photoelectric Effect, the Bohr Model"
      }
     },
     {
@@ -8145,6 +8167,9 @@
      "cards": 8,
      "ru": {
       "title": "Теория относительности, ядерная физика и нейтрино"
+     },
+     "en": {
+      "title": "The Theory of Relativity, Nuclear Physics and the Neutrino"
      }
     },
     {
@@ -8154,6 +8179,9 @@
      "cards": 8,
      "ru": {
       "title": "Статика, гидростатика и уравнение Бернулли"
+     },
+     "en": {
+      "title": "Statics, Hydrostatics and Bernoulli’s Equation"
      }
     },
     {
@@ -8163,6 +8191,9 @@
      "cards": 8,
      "ru": {
       "title": "Ток в разных средах, полупроводники и электромагнитные волны"
+     },
+     "en": {
+      "title": "Current in Various Media, Semiconductors and Electromagnetic Waves"
      }
     }
    ]
