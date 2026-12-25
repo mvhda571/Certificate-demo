@@ -16,7 +16,14 @@ const BURNER_HOME = V(-1.9, 0, -0.85)
 const LIFT = 0.66
 const ROOM = 22
 
-const glass = new THREE.MeshPhysicalMaterial({ color: 0xeef7ff, transparent: true, opacity: 0.15, roughness: 0.03, metalness: 0, envMapIntensity: 0.8, clearcoat: 1, clearcoatRoughness: 0.03, side: THREE.DoubleSide, depthWrite: false })
+// Telefon va planshet: shisha arzonroq shader bilan chiziladi (lak qatlami yo'q, ikki tomon bitta o'tishda), aniqlik esa saqlanadi.
+const PHONE = Boolean(globalThis.matchMedia?.('(pointer: coarse)').matches)
+const MAX_RATIO = PHONE ? 1.5 : 2
+const MIN_RATIO = 1.25 // bundan past aniqlikda yozuv va shishalar xira ko'rinadi
+const lighten = (root) => root.traverse((o) => { for (const m of [o.material].flat()) if (m?.transparent && !m.forceSinglePass) { m.forceSinglePass = true; if (m.clearcoat) m.clearcoat = 0; m.needsUpdate = true } })
+const GLASS = { color: 0xeef7ff, transparent: true, opacity: 0.15, roughness: 0.03, metalness: 0, envMapIntensity: 0.8, depthWrite: false }
+// Telefonda oddiy material: lak qatlamisiz, faqat old tomoni (kadr vaqtining uchdan biri shishaga ketardi).
+const glass = PHONE ? new THREE.MeshStandardMaterial({ ...GLASS, opacity: 0.2, envMapIntensity: 1.1 }) : new THREE.MeshPhysicalMaterial({ ...GLASS, clearcoat: 1, clearcoatRoughness: 0.03, side: THREE.DoubleSide })
 const std = (c, o) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.6, ...(o || {}) })
 const liqM = (c, o) => new THREE.MeshStandardMaterial({ color: c, transparent: true, opacity: o, roughness: 0.08, envMapIntensity: 0.55, depthWrite: false, side: THREE.DoubleSide })
 // Tekis tub alohida nuqtalar bilan bo'linadi, aks holda yorug'lik tubida uchburchak dog'lar hosil qiladi.
@@ -83,7 +90,7 @@ export class LabScene {
     this.timeScale = 1; this.shake = 0; this.audio = new LabAudio()
     this.reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true })
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, MAX_RATIO))
     this.scene = new THREE.Scene()
     const pm = new THREE.PMREMGenerator(this.renderer); this.env = pm.fromScene(new RoomEnvironment(), 0.03).texture; this.scene.environment = this.env; this.scene.environmentIntensity = 0.55; pm.dispose()
     this.cam = new THREE.PerspectiveCamera(38, 1, 0.1, 60)
@@ -95,8 +102,11 @@ export class LabScene {
     this.buildRoom()
     this.bindPointer()
     this.resizeObserver = new ResizeObserver(() => this.resize()); this.resizeObserver.observe(stage); this.resize()
+    // Laboratoriya ekrandan chiqib ketsa chizilmaydi: telefon qizimaydi.
+    this.onScreen = true; this.viewObserver = globalThis.IntersectionObserver ? new IntersectionObserver(([e]) => { this.onScreen = e.isIntersecting }) : null; this.viewObserver?.observe(stage)
     const [p, t] = this.viewOf(); this.cam.position.copy(p); this.ctl.target.copy(t)
     // Shader'lar oldindan tayyorlanadi: birinchi portlash yoki ko'pik paytida ekran qotib qolmasin.
+    if (PHONE) { this.thick.lite = true; lighten(this.scene) }
     this.thick.prepare(); try { this.renderer.compileAsync(this.scene, this.cam).catch(() => {}) } catch { /* eski brauzer: birinchi kadrda tayyorlanadi */ }
     this.onLost = (e) => { e.preventDefault(); this.lost = true }; this.onRestored = () => { this.lost = false }
     canvas.addEventListener('webglcontextlost', this.onLost); canvas.addEventListener('webglcontextrestored', this.onRestored)
@@ -183,6 +193,7 @@ export class LabScene {
     let slot = 0
     for (const [id, g] of Object.entries(this.catalog.gases)) { const k = slot++ % 3; this.label(`${g.f} ↑`, () => V(0.42, this.vs.g.position.y + this.vs.label + 0.1 + k * 0.14, 0), () => (this.gasRates?.[id] || 0) > 0.03 && !this.st.broken) }
     this.fly()
+    if (this.thick.lite) lighten(this.scene) // yangi idish va shishalar ham
   }
 
   setReagents(ids) {
@@ -490,20 +501,26 @@ export class LabScene {
 
   // Bir kadr: kimyo, ko'rinish va yorliqlar.
   frame(now) {
+    // 90/120 Hz ekranda ham 60 kadrdan oshmaydi; sekin qurilmada (half) bir tekis 30 kadr. Vaqt hisobi o'zgarmaydi.
+    if (now - this.last < (this.half ? 30 : 12)) { this.raf = requestAnimationFrame(this.frame); return }
     const dt = Math.min(0.05, Math.max(0, (now - this.last) / 1000)); this.last = now
     // Bitta kadrdagi xato butun laboratoriyani to'xtatib qo'ymasin: keyingi kadr har doim rejalashtiriladi.
     this.raf = requestAnimationFrame(this.frame)
     try { this.step(dt) } catch (error) { this.stream.visible = false; if (!this.failed) { this.failed = true; console.error('[lab] kadr xatosi:', error) } }
-    if (!this.lost) this.draw()
+    if (!this.lost && this.onScreen) this.draw()
     this.adapt(dt)
   }
 
-  // Sekin qurilmada tasvir aniqligi bosqichma-bosqich pasayadi, harakat esa ravon qoladi.
+  // Sekin qurilmada avval shisha yengillashadi, keyin aniqlik MIN_RATIO gacha tushadi, oxirida 30 kadrga o'tiladi.
+  // Dastlabki 2 soniya (shader tayyorlanishi) hisobga olinmaydi, aks holda tez telefon ham xira bo'lib qolardi.
   adapt(dt) {
+    if (this.t < 2 || document.hidden || !this.onScreen || this.half) return
     this.slowF = (this.slowF || 0) * 0.95 + dt * 0.05; this.adaptT = (this.adaptT || 0) + 1
-    if (this.adaptT < 70 || this.slowF < 0.034 || document.hidden) return
-    const now = this.renderer.getPixelRatio(); if (now <= 0.6) return
-    this.adaptT = 0; this.renderer.setPixelRatio(Math.max(0.6, now * 0.75)); this.resize(); this.thick.lite = true
+    if (this.adaptT < 70 || this.slowF < 0.034) return
+    this.adaptT = 0; this.slowF = 0
+    if (!this.thick.lite) { this.thick.lite = true; lighten(this.scene); return }
+    const now = this.renderer.getPixelRatio()
+    if (now > MIN_RATIO) { this.renderer.setPixelRatio(Math.max(MIN_RATIO, now * 0.75)); this.resize() } else this.half = true
   }
 
   step(real) {
@@ -756,7 +773,7 @@ export class LabScene {
 
   dispose() {
     cancelAnimationFrame(this.raf)
-    this.resizeObserver.disconnect()
+    this.resizeObserver.disconnect(); this.viewObserver?.disconnect()
     this.stage.removeEventListener('pointerdown', this.onDown, true)
     window.removeEventListener('pointermove', this.onMove)
     window.removeEventListener('pointerup', this.onUp)
