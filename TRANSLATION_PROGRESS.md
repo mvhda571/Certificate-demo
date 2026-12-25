@@ -118,3 +118,5 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **ona-tili-5, 34-mavzu:** «singil» n+g qatorida, «tanga» esa ng qatorida; 43-mavzuda «sing-lim»da ng ajratilmaydi — tekshirish kerak.
 - **ona-tili-5, 42-mavzu:** qoidada «oy-u quyosh», takrorlash savolida «Oy-u kun».
 - **ona-tili-5, 22-mavzu 20-karta va 24-mavzu 20-karta:** «(ikkinchi harf)» izohi savolga mos emas.
+- **pro-tarix, 1-mavzu 3-savol:** variantda «Qang’» — boshqa joylarda «Qang‘» (belgi har xil).
+- **pro-tarix, 3-mavzu 10-savol:** «Nasrulloh» — konspektda «Nasrullo».

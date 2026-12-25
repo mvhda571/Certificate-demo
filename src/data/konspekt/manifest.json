@@ -9559,7 +9559,8 @@
   },
   "pro-tarix": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -9569,6 +9570,9 @@
      "cards": 8,
      "ru": {
       "title": "Государства Средней Азии в древности и раннем средневековье: периоды и признаки"
+     },
+     "en": {
+      "title": "Ancient and Early Medieval States of Central Asia: Periods and Features"
      }
     },
     {
@@ -9578,6 +9582,9 @@
      "cards": 8,
      "ru": {
       "title": "Амир Темур и Темуриды: походы, управление, наука"
+     },
+     "en": {
+      "title": "Amir Temur and the Temurids: Campaigns, Government, Science"
      }
     },
     {
@@ -9587,6 +9594,9 @@
      "cards": 8,
      "ru": {
       "title": "Три ханства: Бухара, Хива, Коканд — сравнительная таблица"
+     },
+     "en": {
+      "title": "The Three Khanates: Bukhara, Khiva, Kokand — a Comparative Table"
      }
     },
     {
@@ -9596,6 +9606,9 @@
      "cards": 8,
      "ru": {
       "title": "Джадидизм, восстание 1916 года и 1917–1925 годы"
+     },
+     "en": {
+      "title": "Jadidism, the Uprising of 1916 and the Years 1917–1925"
      }
     },
     {
@@ -9605,6 +9618,9 @@
      "cards": 8,
      "ru": {
       "title": "Мировые войны и холодная война: причина, перелом, последствия"
+     },
+     "en": {
+      "title": "The World Wars and the Cold War: Cause, Turning Point, Consequence"
      }
     },
     {
@@ -9614,6 +9630,9 @@
      "cards": 8,
      "ru": {
       "title": "Независимый Узбекистан: основные даты и внешняя политика"
+     },
+     "en": {
+      "title": "Independent Uzbekistan: Key Dates and Foreign Policy"
      }
     },
     {
@@ -9623,6 +9642,9 @@
      "cards": 8,
      "ru": {
       "title": "Учёные средневековья: кто, когда, какое произведение"
+     },
+     "en": {
+      "title": "Medieval Scholars: Who, When, Which Work"
      }
     },
     {
@@ -9632,13 +9654,17 @@
      "cards": 8,
      "ru": {
       "title": "Всемирная история: поворотные моменты от средневековья до XIX века"
+     },
+     "en": {
+      "title": "World History: Turning Points from the Middle Ages to the Nineteenth Century"
      }
     }
    ]
   },
   "pro-tarix-toplam": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -9648,6 +9674,9 @@
      "cards": 15,
      "ru": {
       "title": "Памятники первобытной эпохи"
+     },
+     "en": {
+      "title": "Monuments of the Prehistoric Period"
      }
     },
     {
@@ -9657,6 +9686,9 @@
      "cards": 15,
      "ru": {
       "title": "Древние государства"
+     },
+     "en": {
+      "title": "Ancient States"
      }
     },
     {
@@ -9666,6 +9698,9 @@
      "cards": 13,
      "ru": {
       "title": "Раннее средневековье"
+     },
+     "en": {
+      "title": "The Early Middle Ages"
      }
     },
     {
@@ -9675,6 +9710,9 @@
      "cards": 13,
      "ru": {
       "title": "Арабский халифат и Саманиды"
+     },
+     "en": {
+      "title": "The Arab Caliphate and the Samanids"
      }
     },
     {
@@ -9684,6 +9722,9 @@
      "cards": 13,
      "ru": {
       "title": "Караханиды, Газневиды, Хорезмшахи"
+     },
+     "en": {
+      "title": "The Karakhanids, Ghaznavids and Khorezmshahs"
      }
     },
     {
@@ -9693,6 +9734,9 @@
      "cards": 17,
      "ru": {
       "title": "Монгольский период и Амир Темур"
+     },
+     "en": {
+      "title": "The Mongol Period and Amir Temur"
      }
     },
     {
@@ -9702,6 +9746,9 @@
      "cards": 14,
      "ru": {
       "title": "Темуриды"
+     },
+     "en": {
+      "title": "The Temurids"
      }
     },
     {
@@ -9711,6 +9758,9 @@
      "cards": 16,
      "ru": {
       "title": "Учёные средневековья"
+     },
+     "en": {
+      "title": "Medieval Scholars"
      }
     },
     {
@@ -9720,6 +9770,9 @@
      "cards": 13,
      "ru": {
       "title": "Шейбаниды и Аштарханиды"
+     },
+     "en": {
+      "title": "The Shaybanids and Ashtarkhanids"
      }
     },
     {
@@ -9729,6 +9782,9 @@
      "cards": 16,
      "ru": {
       "title": "Три ханства"
+     },
+     "en": {
+      "title": "The Three Khanates"
      }
     },
     {
@@ -9738,6 +9794,9 @@
      "cards": 14,
      "ru": {
       "title": "Российское завоевание и колониальный период"
+     },
+     "en": {
+      "title": "The Russian Conquest and the Colonial Period"
      }
     },
     {
@@ -9747,6 +9806,9 @@
      "cards": 15,
      "ru": {
       "title": "Джадиды и 1917–1925 годы"
+     },
+     "en": {
+      "title": "The Jadids and the Years 1917–1925"
      }
     },
     {
@@ -9756,6 +9818,9 @@
      "cards": 14,
      "ru": {
       "title": "Советский период"
+     },
+     "en": {
+      "title": "The Soviet Period"
      }
     },
     {
@@ -9765,6 +9830,9 @@
      "cards": 14,
      "ru": {
       "title": "Независимый Узбекистан"
+     },
+     "en": {
+      "title": "Independent Uzbekistan"
      }
     },
     {
@@ -9774,6 +9842,9 @@
      "cards": 14,
      "ru": {
       "title": "Древний Восток"
+     },
+     "en": {
+      "title": "The Ancient East"
      }
     },
     {
@@ -9783,6 +9854,9 @@
      "cards": 16,
      "ru": {
       "title": "Греция и Рим"
+     },
+     "en": {
+      "title": "Greece and Rome"
      }
     },
     {
@@ -9792,6 +9866,9 @@
      "cards": 16,
      "ru": {
       "title": "Мир в средние века"
+     },
+     "en": {
+      "title": "The Medieval World"
      }
     },
     {
@@ -9801,6 +9878,9 @@
      "cards": 17,
      "ru": {
       "title": "Возрождение, открытия, Реформация"
+     },
+     "en": {
+      "title": "The Renaissance, Discoveries and the Reformation"
      }
     },
     {
@@ -9810,6 +9890,9 @@
      "cards": 16,
      "ru": {
       "title": "Эпоха революций"
+     },
+     "en": {
+      "title": "The Age of Revolutions"
      }
     },
     {
@@ -9819,6 +9902,9 @@
      "cards": 15,
      "ru": {
       "title": "XIX век – начало XX века"
+     },
+     "en": {
+      "title": "The Nineteenth and Early Twentieth Centuries"
      }
     },
     {
@@ -9828,6 +9914,9 @@
      "cards": 16,
      "ru": {
       "title": "Мировые войны"
+     },
+     "en": {
+      "title": "The World Wars"
      }
     },
     {
@@ -9837,6 +9926,9 @@
      "cards": 18,
      "ru": {
       "title": "Мир после 1945 года"
+     },
+     "en": {
+      "title": "The World after 1945"
      }
     },
     {
@@ -9846,6 +9938,9 @@
      "cards": 14,
      "ru": {
       "title": "Источниковедение и методы истории"
+     },
+     "en": {
+      "title": "Source Studies and Historical Methods"
      }
     }
    ]
