@@ -2,7 +2,7 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 
 ## Joriy holat (2026-12-25)
 
-**2026-12-25 (kredit olindi, production deploy boshlandi):** egasi aytdi; `c506655` dan keyingi hamma o'zgarish bitta push bilan chiqariladi. Oldin tekshirildi: build, lint, 227 test. 018–022 jadvallarini server birinchi so'rovda o'zi yaratadi (`db:migrate` majburiy emas). Netlify'da jonli deploy qulflangan (`locked`) bo'lsa, yangi build tayyor bo'lgach «Publish deploy» bosiladi. Keyingi push'larga yana `[skip netlify]` yozing.
+**2026-12-25 (SAYTGA CHIQDI):** `abe3ceb` nashr qilindi, https://certificate-academy.uz da (deploy `6b2e44884b734547d72b679f`); pastdagi «saytga hali chiqmagan» yozuvlari eskirgan. Tekshirildi: build, lint, 227 test, jonli saytda landing, 6 fan demo testi, API'lar (kirmasdan 401), 5xx yo'q. Sinalmagan: jonli saytda akkaunt bilan kirib test va laboratoriya, haqiqiy telefon. 018–022 jadvallarini server birinchi so'rovda o'zi yaratadi. Auto publishing qulflangan: yangi deploy'dan keyin Netlify'da «Publish deploy» bosiladi. Keyingi push'larga `[skip netlify]` yozing (har build kredit oladi).
 
 **2026-12-25 (matn xatolari, tutor aniqligi, narx; main'da, saytga hali chiqmagan):** (1) `TRANSLATION_PROGRESS.md` dagi manba xatolari uz/ru/en'da tuzatildi; darslikda shunday bo'lganlari ataylab qoldirildi (ro'yxati o'sha faylda). (2) `fix/tutor-accuracy` qo'shildi: konspekt javobi 0.3 haroratda, `server/tutor/mistakeFilter.mjs` konspektda yo'q ✅ shakllarni kesadi. (3) Standart narx 39 000 so'm; serverda `PAYMENTS_PREMIUM_PRICE_SOM` berilgan bo'lsa, o'sha ustun turadi. (4) Konspekt kursi bor sinflarda eski «Bosqich testlari» paneli chiqmaydi. `feat/server-scoring-referrals` eskirgan (main'da o'z tizimi bor), qo'shilmaydi.
 
