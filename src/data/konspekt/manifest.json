@@ -7718,7 +7718,8 @@
   },
   "pro-biologiya-toplam": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -7728,6 +7729,9 @@
      "cards": 15,
      "ru": {
       "title": "Химический состав клетки"
+     },
+     "en": {
+      "title": "Chemical Composition of the Cell"
      }
     },
     {
@@ -7737,6 +7741,9 @@
      "cards": 15,
      "ru": {
       "title": "Органоиды клетки"
+     },
+     "en": {
+      "title": "Cell Organelles"
      }
     },
     {
@@ -7746,6 +7753,9 @@
      "cards": 12,
      "ru": {
       "title": "Ферменты и транспорт веществ"
+     },
+     "en": {
+      "title": "Enzymes and the Transport of Substances"
      }
     },
     {
@@ -7755,6 +7765,9 @@
      "cards": 10,
      "ru": {
       "title": "Энергетический обмен"
+     },
+     "en": {
+      "title": "Energy Metabolism"
      }
     },
     {
@@ -7764,6 +7777,9 @@
      "cards": 11,
      "ru": {
       "title": "Фотосинтез и хемосинтез"
+     },
+     "en": {
+      "title": "Photosynthesis and Chemosynthesis"
      }
     },
     {
@@ -7773,6 +7789,9 @@
      "cards": 14,
      "ru": {
       "title": "ДНК, РНК и синтез белка"
+     },
+     "en": {
+      "title": "DNA, RNA and Protein Synthesis"
      }
     },
     {
@@ -7782,6 +7801,9 @@
      "cards": 11,
      "ru": {
       "title": "Митоз и мейоз"
+     },
+     "en": {
+      "title": "Mitosis and Meiosis"
      }
     },
     {
@@ -7791,6 +7813,9 @@
      "cards": 13,
      "ru": {
       "title": "Законы Менделя"
+     },
+     "en": {
+      "title": "Mendel’s Laws"
      }
     },
     {
@@ -7800,6 +7825,9 @@
      "cards": 12,
      "ru": {
       "title": "Взаимодействие генов и сцепленное наследование"
+     },
+     "en": {
+      "title": "Gene Interaction and Linked Inheritance"
      }
     },
     {
@@ -7809,6 +7837,9 @@
      "cards": 11,
      "ru": {
       "title": "Изменчивость и селекция"
+     },
+     "en": {
+      "title": "Variation and Selective Breeding"
      }
     },
     {
@@ -7818,6 +7849,9 @@
      "cards": 10,
      "ru": {
       "title": "Генетика популяций"
+     },
+     "en": {
+      "title": "Population Genetics"
      }
     },
     {
@@ -7827,6 +7861,9 @@
      "cards": 13,
      "ru": {
       "title": "Эволюция"
+     },
+     "en": {
+      "title": "Evolution"
      }
     },
     {
@@ -7836,6 +7873,9 @@
      "cards": 13,
      "ru": {
       "title": "Экология"
+     },
+     "en": {
+      "title": "Ecology"
      }
     },
     {
@@ -7845,6 +7885,9 @@
      "cards": 14,
      "ru": {
       "title": "Вирусы, бактерии, одноклеточные"
+     },
+     "en": {
+      "title": "Viruses, Bacteria, Unicellular Organisms"
      }
     },
     {
@@ -7854,6 +7897,9 @@
      "cards": 13,
      "ru": {
       "title": "Ткани и органы растений"
+     },
+     "en": {
+      "title": "Plant Tissues and Organs"
      }
     },
     {
@@ -7863,6 +7909,9 @@
      "cards": 20,
      "ru": {
       "title": "Отделы и семейства растений"
+     },
+     "en": {
+      "title": "Plant Divisions and Families"
      }
     },
     {
@@ -7872,6 +7921,9 @@
      "cards": 14,
      "ru": {
       "title": "Беспозвоночные"
+     },
+     "en": {
+      "title": "Invertebrates"
      }
     },
     {
@@ -7881,6 +7933,9 @@
      "cards": 16,
      "ru": {
       "title": "Позвоночные"
+     },
+     "en": {
+      "title": "Vertebrates"
      }
     },
     {
@@ -7890,6 +7945,9 @@
      "cards": 14,
      "ru": {
       "title": "Человек: опора, мышцы, кровь"
+     },
+     "en": {
+      "title": "Humans: Skeleton, Muscles, Blood"
      }
     },
     {
@@ -7899,6 +7957,9 @@
      "cards": 12,
      "ru": {
       "title": "Человек: кровообращение, дыхание, выделение"
+     },
+     "en": {
+      "title": "Humans: Circulation, Respiration, Excretion"
      }
     },
     {
@@ -7908,6 +7969,9 @@
      "cards": 16,
      "ru": {
       "title": "Пищеварение, обмен веществ, витамины"
+     },
+     "en": {
+      "title": "Digestion, Metabolism, Vitamins"
      }
     },
     {
@@ -7917,6 +7981,9 @@
      "cards": 17,
      "ru": {
       "title": "Нервная система, органы чувств, гормоны"
+     },
+     "en": {
+      "title": "The Nervous System, Senses, Hormones"
      }
     },
     {
@@ -7926,6 +7993,9 @@
      "cards": 12,
      "ru": {
       "title": "Иммунитет и болезни"
+     },
+     "en": {
+      "title": "Immunity and Diseases"
      }
     },
     {
@@ -7935,6 +8005,9 @@
      "cards": 12,
      "ru": {
       "title": "Методы молекулярной биологии"
+     },
+     "en": {
+      "title": "Methods of Molecular Biology"
      }
     },
     {
@@ -7944,6 +8017,9 @@
      "cards": 13,
      "ru": {
       "title": "Экспрессия генов и клеточный сигнал"
+     },
+     "en": {
+      "title": "Gene Expression and Cell Signalling"
      }
     },
     {
@@ -7953,6 +8029,9 @@
      "cards": 13,
      "ru": {
       "title": "Биохимия и физиология углублённо"
+     },
+     "en": {
+      "title": "Advanced Biochemistry and Physiology"
      }
     }
    ]
