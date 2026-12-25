@@ -1,0 +1,402 @@
+{"topics": {
+ "1": [
+  {"q":"Why is language considered a social phenomenon?","o":["Because it exists in nature","Because it is a means of communication between people","Because it exists only in writing","Because only scholars created it"],"a":1,"e":"Language is a means of communication."},
+  {"q":"Whose wise saying is “Attention to the language is attention to the nation”?","o":["Babur's","Alisher Navoi's","To‘ra Sulaymon's","Fitrat's"],"a":1,"e":"Navoi's saying."},
+  {"q":"Who creates language?","o":["Poets","The people","Scholars","The state"],"a":1,"e":"The people create and polish the language."}
+ ],
+ "2": [
+  {"q":"When was Uzbek granted the status of the state language?","o":["1 September 1991","21 October 1989","2 September 1993","24 August 1995"],"a":1,"e":"21 October is the Uzbek Language Day."},
+  {"q":"What is Article 15 of the Law “On the State Language” about?","o":["Television and radio broadcasts","The right to write one's name and surname according to national tradition","School education","The alphabet"],"a":1,"e":"Article 6 is about television and radio broadcasts."},
+  {"q":"What does the word «nufuz» mean?","o":["Population","Prestige, influence","Law","Wealth"],"a":1,"e":"Nufus — population (a paronym)."}
+ ],
+ "3": [
+  {"q":"Which questions does the noun answer?","o":["Qanday? qaysi?","Kim? nima? qayer?","Qancha? nechta?","Nima qilmoq?"],"a":1,"e":"A noun is the name of a person, thing or place."},
+  {"q":"Which part of speech is used in place of a noun, adjective or numeral?","o":["Adverb","Pronoun","Verb","Numeral"],"a":1,"e":"A pronoun is a substitute word."},
+  {"q":"Which historian described Jaloliddin Manguberdi as “courageous, just”?","o":["Beruni","Shihab al-Din al-Nasawi","Mahmud al-Kashgari","Rashid al-Din"],"a":1,"e":"Shihab al-Din al-Nasawi."}
+ ],
+ "4": [
+  {"q":"What does an adjective denote?","o":["An action","A feature","A quantity","The name of a thing"],"a":1,"e":"Qanday? qanaqa? qaysi?"},
+  {"q":"Which adjective has a negative meaning?","o":["Kamtar","Kaltafahm","Kitobsevar","Adolatli"],"a":1,"e":"Kaltafahm — narrow-minded."},
+  {"q":"Whose thought is “The most honourable rank of a human being is their mind”?","o":["Farabi's","Fitrat's","Ibn Sina's","Navoi's"],"a":1,"e":"Fitrat's thought."}
+ ],
+ "5": [
+  {"q":"To which numeral can the suffixes -ov, -ovlon be added?","o":["O‘ttiz besh","Uch","Bir yuz olti","Ming"],"a":1,"e":"Only to small numbers: uchov."},
+  {"q":"Which word is a pronoun?","o":["Yetti","O‘sha","Besh","Yuzlab"],"a":1,"e":"O‘sha is a demonstrative pronoun."},
+  {"q":"Which questions does the numeral answer?","o":["Kim? nima?","Qancha? nechta? nechanchi?","Qanday?","Qachon?"],"a":1,"e":"Quantity, count, order."}
+ ],
+ "6": [
+  {"q":"What does a verb denote?","o":["A feature","Action and state","Quantity","Place"],"a":1,"e":"Nima qildi? nima qilyapti?"},
+  {"q":"What is written on the oars in the boatman's story?","o":["“Patience” and “Work”","“Believe” and “Act”","“Knowledge” and “Good manners”","“Homeland” and “Duty”"],"a":1,"e":"Belief and action must go together."},
+  {"q":"To what does Navoi consider work the key?","o":["To wealth","To happiness","To knowledge","To the state"],"a":1,"e":"“Know that work is the key to happiness!”"}
+ ],
+ "7": [
+  {"q":"Which branch studies the rules of correct pronunciation?","o":["Orthography","Orthoepy","Graphics","Punctuation"],"a":1,"e":"Orthography — writing correctly."},
+  {"q":"Which branch studies punctuation marks?","o":["Syntax","Punctuation","Morphology","Phonetics"],"a":1,"e":"It is closely linked with syntax."},
+  {"q":"What does phonetics study?","o":["The system of letters","The sound system of spoken language","The meanings of words","Sentence structure"],"a":1,"e":"Graphics — the system of letters."}
+ ],
+ "8": [
+  {"q":"What is a letter?","o":["A pronounced unit","The conventional sign of a sound in writing","A syllable","A word"],"a":1,"e":"A letter is written and seen."},
+  {"q":"What does the word «ato» mean?","o":["Father","A gift","Grandfather","Younger brother"],"a":1,"e":"Ota — a man with children."},
+  {"q":"How is the word «kitob» pronounced?","o":["Kitob","Kitop","Kitav","Kitab"],"a":1,"e":"A voiced consonant at the end of a word is pronounced voiceless."}
+ ],
+ "9": [
+  {"q":"How many vowels does Uzbek have?","o":["5","6","8","24"],"a":1,"e":"a, o, e, o‘, u, i."},
+  {"q":"How is a vowel sound formed?","o":["If the air meets an obstacle","If the air meets no obstacle","Through the nose","Only with the lips"],"a":1,"e":"A consonant — the air meets an obstacle."},
+  {"q":"What does the word «internet» mean?","o":["“Computer”","“Between networks”","“Message”","“Program”"],"a":1,"e":"An English word."}
+ ],
+ "10": [
+  {"q":"How many consonants does Uzbek have?","o":["6","24","26","30"],"a":1,"e":"6 vowels + 24 consonants."},
+  {"q":"Which letter denotes two different sounds?","o":["Sh","J","Ng","X"],"a":1,"e":"j (jurnal) and dj (jo‘ja)."},
+  {"q":"When were the Tashkent chimes built?","o":["In 1930","In 1947","In 1966","In 1991"],"a":1,"e":"With the participation of Usta Shirin."}
+ ],
+ "11": [
+  {"q":"Which consonants are labial?","o":["q, g‘, x","b, p, m, v, f","t, d, s, z","g, k, ng"],"a":1,"e":"Formed with the lips."},
+  {"q":"Which consonant is glottal?","o":["x","h","q","y"],"a":1,"e":"x — deep back-tongue."},
+  {"q":"How many speech organs are there?","o":["5","9","12","6"],"a":1,"e":"From the lungs to the teeth."}
+ ],
+ "12": [
+  {"q":"What do we follow to write correctly?","o":["Pronunciation","The spelling rules","Dialect","Intonation"],"a":1,"e":"To speak correctly — the norms of orthoepy."},
+  {"q":"How is the word «kasb» pronounced?","o":["Kasb","Kasp","Kazb","Kasf"],"a":1,"e":"But it is written kasb."},
+  {"q":"«Birikkan kuch — kuch, birikmagan kuch — ...»","o":["kam","puch","yo‘q","zaif"],"a":1,"e":"A proverb about unity."}
+ ],
+ "13": [
+  {"q":"What is the main function of speech sounds?","o":["Forming words","Distinguishing the meanings of words","Building sentences","Placing stress"],"a":1,"e":"To‘n — to‘p — to‘y."},
+  {"q":"What does the word «borliq» mean?","o":["Existence","The whole world","Wealth","Life"],"a":1,"e":"Borlik — existence."},
+  {"q":"Who invented the first robot?","o":["Al-Khwarizmi","Al-Jazari","Beruni","Ibn Sina"],"a":1,"e":"A boy robot that pours water and holds a towel."}
+ ],
+ "14": [
+  {"q":"Which sound is added when -ga is added to the word «bu»?","o":["y","n","g","a"],"a":1,"e":"Bunga."},
+  {"q":"Which word is written correctly?","o":["Orzuyim","Orzum","Orzuim","Orzium"],"a":1,"e":"y is added only in pronunciation."},
+  {"q":"Who is a «kardiolog»?","o":["A dentist","A heart doctor","An eye doctor","A children's doctor"],"a":1,"e":"Cardio — heart."}
+ ],
+ "15": [
+  {"q":"How is «singil» + «-im» written?","o":["Singilim","Singlim","Singilm","Siglim"],"a":1,"e":"The vowel of the 2nd syllable is lost."},
+  {"q":"How is «sen» + «-ning» written?","o":["Senning","Sening","Senig","Seninng"],"a":1,"e":"n is lost."},
+  {"q":"Which is Bahauddin Naqshband's motto?","o":["“Either the Homeland or death!”","“Dast ba kor-u dil ba yor”","“Strength is in justice”","“Attention to the language is attention to the nation”"],"a":1,"e":"“Let your hands be at work and your heart with Allah”."}
+ ],
+ "16": [
+  {"q":"How is «tomoq» + «-i» written?","o":["Tomoqi","Tomog‘i","Tomogi","Tomoqqi"],"a":1,"e":"q → g‘."},
+  {"q":"In which word do k/q not alternate when a possessive is added?","o":["Tilak","Huquq","Buloq","Tirgak"],"a":1,"e":"Huquqi, idroki, axloqi."},
+  {"q":"How is the word «shanba» pronounced?","o":["Shanba","Shamba","Shapba","Shaba"],"a":1,"e":"n before b is pronounced like m."}
+ ],
+ "17": [
+  {"q":"What does the number of syllables in a word depend on?","o":["The number of consonants","The number of vowels","The number of letters","Stress"],"a":1,"e":"As many syllables as vowels."},
+  {"q":"What is a syllable ending in a consonant called?","o":["Open","Closed","Stressed","Short"],"a":1,"e":"Ending in a vowel — open."},
+  {"q":"Who removed the stone in the text “Obstacles in our way”?","o":["A merchant","A farmer","The king","A child"],"a":1,"e":"The others only complained."}
+ ],
+ "18": [
+  {"q":"On which syllable does word stress mainly fall in Uzbek?","o":["The first","The last","The middle","The second"],"a":1,"e":"It moves along when a suffix is added."},
+  {"q":"In which word does the stress not fall on the last syllable?","o":["Kitob","Traktor","Maktab","Qalam"],"a":1,"e":"A loanword: tráktor."},
+  {"q":"What does «suzma» mean with the stress at the end?","o":["A verb (suzmoq)","Thick strained yoghurt (noun)","An adjective","An adverb"],"a":1,"e":"Súzma — a verb."}
+ ],
+ "19": [
+  {"q":"What does sentence stress serve for?","o":["Forming words","Drawing logical attention to a word","Dividing into syllables","Spelling"],"a":1,"e":"If the stress changes, the meaning changes."},
+  {"q":"What does the word «g‘urub» mean?","o":["Daybreak","The time of sunset","Midnight","Noon"],"a":1,"e":"Oybek, “Evening at Sea”."},
+  {"q":"What helps to sharpen spoken language?","o":["A spelling dictionary","Tongue twisters","A table","A dictation"],"a":1,"e":"«Qishda kishmish pishmasmish»."}
+ ],
+ "20": [
+  {"q":"Until when was the Arabic-based Uzbek script used?","o":["Until 1940","Until 1929","Until 1993","Until 1900"],"a":1,"e":"From 1930 — the Latin script."},
+  {"q":"From when was the Cyrillic script used?","o":["From 1930","From 1940","From 1929","From 1993"],"a":1,"e":"In 1993 the new Latin alphabet was adopted."},
+  {"q":"In which script were Navoi's works written?","o":["Latin","Arabic","Cyrillic","Sogdian"],"a":1,"e":"So were Babur's works and Temur's “Code”."}
+ ],
+ "21": [
+  {"q":"When was the Law on the Latin alphabet adopted?","o":["21 October 1989","2 September 1993","24 August 1995","31 August 1991"],"a":1,"e":"The spelling rules — 24 August 1995."},
+  {"q":"How many letters are there in the new Uzbek alphabet?","o":["24","26","29","33"],"a":1,"e":"26 letters + 3 combinations + the apostrophe."},
+  {"q":"What does «SMS» mean?","o":["“Social network”","“Short message service”","“Electronic mail”","“Telephone number”"],"a":1,"e":"Short message service."}
+ ],
+ "22": [
+  {"q":"In which word is the sound a pronounced like o but written a?","o":["Tonna","Jahongir","Okean","Direktor"],"a":1,"e":"Zamon, baho, jahongir."},
+  {"q":"How is the last syllable of the word «direktor» written?","o":["With i","With o","With u","With a"],"a":1,"e":"It is pronounced close to i, but o is written."},
+  {"q":"Which is Najmiddin Kubro's motto?","o":["“Strength is in justice”","“Either the Homeland or death!”","“Rights are not given, they are taken”","“Dast ba kor-u dil ba yor”"],"a":1,"e":"He defended Urgench."}
+ ],
+ "23": [
+  {"q":"Which word is written correctly?","o":["Qoviin","Qovun","Qovin","Qovn"],"a":1,"e":"u is pronounced like i but written u."},
+  {"q":"What does the word «e’tiqod» mean?","o":["Doubt","Firm belief, faith","Knowledge","Good manners"],"a":1,"e":"“Love of the Homeland comes from faith”."},
+  {"q":"In which word is i pronounced short?","o":["Ixlos","Bilan","Shoir","Umid"],"a":1,"e":"Bilan, bir, kir, qirg‘oq."}
+ ],
+ "24": [
+  {"q":"How is e pronounced in the word «telefon»?","o":["Fully","Close to i","Like a","It is not pronounced"],"a":1,"e":"But e is written."},
+  {"q":"In which word is the apostrophe dropped in writing?","o":["Ne’mat","Mo‘jiza","Ma’no","E’tiqod"],"a":1,"e":"Mo‘jiza, mo‘tadil, mo‘tabar."},
+  {"q":"Whose words are “Saying whatever comes to one's tongue is the work of a fool”?","o":["Babur's","Navoi's","Ibn Sina's","Aristotle's"],"a":1,"e":"Navoi's saying."}
+ ],
+ "25": [
+  {"q":"How are adjacent vowels shown in writing?","o":["One of them is written","Both are written","y is written between them","An apostrophe is put"],"a":1,"e":"Muallim, soat, oila."},
+  {"q":"How is the word «soat» pronounced in speech?","o":["Sot","Sog‘at (sohat)","Saat","Suat"],"a":1,"e":"A consonant is inserted between them."},
+  {"q":"In what words do adjacent vowels mainly occur?","o":["Purely Uzbek","Borrowed","Dialectal","Ancient Turkic"],"a":1,"e":"In words that came from other languages."}
+ ],
+ "26": [
+  {"q":"How is «tilak» + «-ga» written?","o":["Tilakga","Tilakka","Tilagga","Tilaqqa"],"a":1,"e":"k + -ga → -ka."},
+  {"q":"How is «barg» + «-ga» written?","o":["Barkka","Bargga","Barga","Barkga"],"a":1,"e":"If it ends in g, there is no change."},
+  {"q":"Which voiced consonants have no pair?","o":["b, d, g","y, l, m, n, ng, r","x, h","p, t, k"],"a":1,"e":"x, h — voiceless consonants without a pair."}
+ ],
+ "27": [
+  {"q":"How is «qishloq» + «-i» written?","o":["Qishloqi","Qishlog‘i","Qishlogi","Qishloqqi"],"a":1,"e":"q → g‘."},
+  {"q":"How is «bog‘» + «-ga» written?","o":["Boqqa","Bog‘ga","Bog‘qa","Boga"],"a":1,"e":"The stem and the suffix do not change."},
+  {"q":"What is the idea of the fable “The Miser and His Gold”?","o":["Gold is expensive","Wealth that is not used is the same as no wealth","Miserliness is useful","Gold should be hidden"],"a":1,"e":"A fable by Aesop."}
+ ],
+ "28": [
+  {"q":"Which word is written correctly?","o":["Obot","Obod","Abod","Obodd"],"a":1,"e":"d is pronounced like t but written d."},
+  {"q":"Who is Greta Thunberg?","o":["A Swedish writer","A Swedish girl who fought against global warming","A scientist","An athlete"],"a":1,"e":"In 2019 she gave a speech from the UN rostrum."},
+  {"q":"What is being created on the bed of the Aral?","o":["Cotton fields","Saxaul groves","Orchards","Vineyards"],"a":1,"e":"To reduce the dust."}
+ ],
+ "29": [
+  {"q":"What is the voiceless pair of the sound j in the word «jurnal»?","o":["ch","sh","s","k"],"a":1,"e":"The pair of dj is ch."},
+  {"q":"In which word is there the sound dj?","o":["Jirafa","Jo‘ja","Jurnal","Sajda"],"a":1,"e":"Jo‘ja, jahon, juda."},
+  {"q":"How is j pronounced in the word «bojxona»?","o":["Close to ch","Close to sh","As dj","Like z"],"a":1,"e":"Before a voiceless consonant."}
+ ],
+ "30": [
+  {"q":"How is v read in the word «avtomat»?","o":["v","f","p","b"],"a":1,"e":"But v is written."},
+  {"q":"How is f read in the word «fil»?","o":["v","p","f","b"],"a":1,"e":"But f is written."},
+  {"q":"In how many minutes does reading calm the nerves?","o":["1","6","30","60"],"a":1,"e":"In only 6 minutes."}
+ ],
+ "31": [
+  {"q":"Which letter is written after e in a closed syllable?","o":["x","h","q","k"],"a":1,"e":"Mehmon, mehnat, ehtiyoj."},
+  {"q":"Which letter is written after i in a closed syllable?","o":["h","x","q","g‘"],"a":1,"e":"Ixcham, ixtiro, ixlos."},
+  {"q":"What kind of consonant is X?","o":["Glottal","Deep back-tongue","Labial","Front-tongue"],"a":1,"e":"H is a glottal consonant."}
+ ],
+ "32": [
+  {"q":"Which word is written correctly?","o":["Ischil","Izchil","Isjil","Izjil"],"a":1,"e":"z is pronounced close to s but written z."},
+  {"q":"What is Article 4 of the Constitution about?","o":["The President","The state language is Uzbek","Parliament","The court"],"a":1,"e":"“The state language of the Republic of Uzbekistan is Uzbek”."},
+  {"q":"What does the word «tamaddun» mean?","o":["Scales","Culture","Sorrowful","Statute"],"a":1,"e":"Mezon — scales, tuzuk — statute."}
+ ],
+ "33": [
+  {"q":"When is an apostrophe put between s and h?","o":["Always","When they denote separate sounds","At the end of a word","Never"],"a":1,"e":"Is’hoq, mus’haf."},
+  {"q":"Which word is written correctly?","o":["Chorshamba","Chorshanba","Chorshanbe","Chorchanba"],"a":1,"e":"It is pronounced shamba but written shanba."},
+  {"q":"What was Tashkent called in the past?","o":["Maracanda, Afrasiyab","Shosh, Choch","Gurganj, Jurjaniya","Parkana"],"a":1,"e":"Shosh, Choch."}
+ ],
+ "34": [
+  {"q":"In which word does ng denote one sound?","o":["Menga","Tong","Singan","Kongress"],"a":1,"e":"Within one syllable."},
+  {"q":"What are n and g in the word «menga»?","o":["One sound","Separate sounds","Lost","A double consonant"],"a":1,"e":"Men-ga — in different syllables."},
+  {"q":"What kind of consonant is ng?","o":["Labial","Back-tongue","Glottal","Front-tongue"],"a":1,"e":"g, k, ng are back-tongue."}
+ ],
+ "35": [
+  {"q":"How is «metall» + «-lar» written?","o":["Metalllar","Metallar","Metalar","Metall-lar"],"a":1,"e":"One of the double consonants is not written."},
+  {"q":"What does the word «ushshoq» mean?","o":["Breadcrumb","Lovers","Small","Children"],"a":1,"e":"Ushoq — breadcrumb."},
+  {"q":"Find the word with a double consonant.","o":["Mehr","Chaqqon","Sabr","Do‘st"],"a":1,"e":"Identical consonants: qq."}
+ ],
+ "36": [
+  {"q":"Find the word with a consonant cluster.","o":["Izzat","Farzand","Qassob","Chaqqon"],"a":1,"e":"Different consonants: nd."},
+  {"q":"In what words does a consonant cluster occur at the beginning?","o":["Purely Uzbek","Only borrowed","In dialects","Never"],"a":1,"e":"Stol, transport, bloger."},
+  {"q":"What about the last consonant of the word «go‘sht»?","o":["It is not written","It is written even if not pronounced","It is written with d","It is written double"],"a":1,"e":"So are do‘st, xursand."}
+ ],
+ "37": [
+  {"q":"How is «sayla» + «-v» written?","o":["Saylav","Saylov","Saylaov","Saylvo"],"a":1,"e":"a → o."},
+  {"q":"How is «o‘qi» + «-v» written?","o":["O‘qiv","O‘quv","O‘qov","O‘qiyv"],"a":1,"e":"i → u."},
+  {"q":"How is «chiq» + «-gach» written?","o":["Chiqgach","Chiqqach","Chiqkach","Chiggach"],"a":1,"e":"After q — -qach."}
+ ],
+ "38": [
+  {"q":"How is «obro‘» + «-im» written?","o":["Obro‘im","Obro‘yim","Obroyim","Obro‘m"],"a":1,"e":"y is added and written."},
+  {"q":"Which word is written correctly?","o":["Ketti","Ketdi","Ketd","Kettdi"],"a":1,"e":"-di is written in its original form."},
+  {"q":"How is the suffix -boz written?","o":["-voz","-boz","-poz","-baz"],"a":1,"e":"Kaptarboz, dorboz."}
+ ],
+ "39": [
+  {"q":"Which place name is written separately?","o":["Oqtepa","Markaziy Osiyo","Davlatobod","Uchqo‘rg‘on"],"a":1,"e":"So are Ko‘hna Urganch, G‘arbiy Yevropa."},
+  {"q":"Which word is written as one word?","o":["Har kim","Shifobaxsh","Bu yerda","Hech narsa"],"a":1,"e":"Formed with -baxsh."},
+  {"q":"How are compound words with the suffixes -ar, -mas written?","o":["Separately","As one word","With a hyphen","In quotation marks"],"a":1,"e":"O‘rinbosar, ishyoqmas."}
+ ],
+ "40": [
+  {"q":"Which word is written as one word?","o":["Bir zum","Biroz","Har vaqt","Shu yerda"],"a":1,"e":"Biroz, birpas, birvarakayiga."},
+  {"q":"How is «yildan yilga» written?","o":["As one word","Separately","With a hyphen","In quotation marks"],"a":1,"e":"So is kundan kunga."},
+  {"q":"How is «har kim» written?","o":["Harkim","Har kim","Har-kim","Harr kim"],"a":1,"e":"har, hech, bir, bu, shu — separately."}
+ ],
+ "41": [
+  {"q":"Which word in the name of a holiday is written with a capital letter?","o":["All the words","The first word","The last word","None"],"a":1,"e":"Mustaqillik kuni."},
+  {"q":"How is the name of a newspaper written?","o":["With a small letter","In quotation marks, with a capital letter","In brackets","Only in capital letters"],"a":1,"e":"The newspaper «Tong yulduzi»."},
+  {"q":"Where is the Alley of Writers?","o":["In Samarkand","In the Alisher Navoi National Park","In Bukhara","In Andijan"],"a":1,"e":"In Tashkent."}
+ ],
+ "42": [
+  {"q":"Which particle is written as one word?","o":["-chi","-mi","-ku","-da"],"a":1,"e":"-mi, -oq, -gina, -ki — as one word."},
+  {"q":"Why is «oy-u quyosh» written with a hyphen?","o":["A compound word","A paired word with the conjunction -u","A repeated word","A place name"],"a":1,"e":"The hyphen follows the first word."},
+  {"q":"How is «ro‘baro» written?","o":["Ro‘-baro","Ro‘baro","Ro‘ baro","Ro‘ba-ro"],"a":1,"e":"With a part not used independently — as one word."}
+ ],
+ "43": [
+  {"q":"What is the correct way to divide the word «dengiz»?","o":["Den-giz","De-ngiz","D-engiz","Deng-iz"],"a":1,"e":"ng is not separated."},
+  {"q":"What is the correct way to divide the word «ma’lum»?","o":["Ma-’lum","Ma’-lum","M-a’lum","Ma’l-um"],"a":1,"e":"The apostrophe stays in the first syllable."},
+  {"q":"Which combination is not separated in word division?","o":["Kitob-xona","5-«B» sinf","Mak-tab","Tad-bir"],"a":1,"e":"So are 100 gr, 26-uy, BMT."}
+ ],
+ "44": [
+  {"q":"What does lexicology study?","o":["Sounds","The word and its meanings","The sentence","Punctuation marks"],"a":1,"e":"Lexikos — word, logos — study."},
+  {"q":"In which work is Fitrat's view set out?","o":["“Sayha”","“Rules of Literature”","“Abulfayzkhan”","“Munozara”"],"a":1,"e":"New words enter in 3 ways."},
+  {"q":"In which way did the word «qurultoy» return to the language?","o":["Coining anew","Reviving an old word","Borrowing from a foreign language","Taking from a dialect"],"a":1,"e":"The third way pointed out by Fitrat."}
+ ],
+ "45": [
+  {"q":"What are words with opposite meanings called?","o":["Synonym","Antonym","Homonym","Paronym"],"a":1,"e":"Uzun — qisqa."},
+  {"q":"What kind of words is the pair «top — tob»?","o":["Synonyms","Paronyms","Antonyms","Homonyms"],"a":1,"e":"Similar pronunciation, different meaning."},
+  {"q":"Where does Uzbekistan rank in the world in gold reserves?","o":["1st","4th","10th","2nd"],"a":1,"e":"There are about 2700 deposits."}
+ ],
+ "46": [
+  {"q":"Which is the head word in the series «yuz, bet, chehra, aft»?","o":["Chehra","Yuz","Aft","Bet"],"a":1,"e":"The word that is understood by all, active and literary."},
+  {"q":"Which word expresses a negative attitude?","o":["Jilmaymoq","Tirjaymoq","Kulmoq","Iljaymoq"],"a":1,"e":"Jilmaymoq — positive."},
+  {"q":"What do synonyms remove in speech?","o":["Meaning","Repetition","Stress","Intonation"],"a":1,"e":"They make speech rich and expressive."}
+ ],
+ "47": [
+  {"q":"How does a homonym differ from a polysemous word?","o":["In spelling","In whether the meanings are connected or not","In pronunciation","In stress"],"a":1,"e":"In homonyms there is no connection."},
+  {"q":"What kind of phenomenon is «choynakning burni»?","o":["Homonymy","Polysemy (figurative meaning)","Antonymy","Paronymy"],"a":1,"e":"Its meaning is connected with the part of the face."},
+  {"q":"Which of these is one of the meanings of the word «un»?","o":["Water","Sound","Tree","Wind"],"a":1,"e":"Un — a sound, a product, to grow."}
+ ],
+ "48": [
+  {"q":"What does the combination «yosh-u qari» mean?","o":["Only the young","Everyone","The elderly","Children"],"a":1,"e":"A paired word formed from antonyms."},
+  {"q":"Which is the antonym of the word «ilg‘or»?","o":["Oldingi","Qoloq","Tez","Yangi"],"a":1,"e":"Ilg‘or — qoloq."},
+  {"q":"What kind of words are there in the proverb «Yomon kelsa — buzar, yaxshi kelsa — tuzar»?","o":["Synonyms","Antonyms","Homonyms","Paronyms"],"a":1,"e":"There are many antonyms in proverbs."}
+ ],
+ "49": [
+  {"q":"What does the word «burch» mean?","o":["A sign of the zodiac","Duty","Fortress","Corner"],"a":1,"e":"Burj — a sign of the zodiac."},
+  {"q":"What does the word «xol» mean?","o":["Condition","A mole on the face","Aunt","Empty"],"a":1,"e":"Hol — condition."},
+  {"q":"Which of the 12 signs of the zodiac is the first?","o":["Hut","Hamal","Asad","Mezon"],"a":1,"e":"Hamal ... Hut."}
+ ],
+ "50": [
+  {"q":"From whose name does the word «algoritm» come?","o":["Beruni's","Al-Khwarizmi's","Al-Farghani's","Ibn Sina's"],"a":1,"e":"The founder of algebra."},
+  {"q":"From which language did the word «bahor» come?","o":["Arabic","Persian","Russian","English"],"a":1,"e":"Do‘st is also Persian."},
+  {"q":"Which word belongs to the native layer?","o":["Qalam","Bosh","Telefon","Maktab"],"a":1,"e":"Ish, bosh, biz, ulug‘."}
+ ],
+ "51": [
+  {"q":"What are newly appeared words called in science?","o":["Archaisms","Neologisms","Dialectisms","Phraseologisms"],"a":1,"e":"Neo — new."},
+  {"q":"From which English word does the word «chat» come?","o":["Chair","Chatter («valdiramoq»)","Chart","Cheat"],"a":1,"e":"Communicating in writing on the internet."},
+  {"q":"Who is a «vunderkind»?","o":["An athlete","An exceptionally gifted child","A scholar","A blogger"],"a":1,"e":"A borrowed word."}
+ ],
+ "52": [
+  {"q":"What is «handasa» called today?","o":["Mathematics","Geometry","Physics","Chemistry"],"a":1,"e":"An archaic word."},
+  {"q":"Find the historical word.","o":["Gisu","Hojib","Payg‘om","Riyoziyot"],"a":1,"e":"The concept itself has disappeared."},
+  {"q":"Who is a «valiahd»?","o":["A city governor","The heir to the throne","A soldier","A judge"],"a":1,"e":"Dorug‘a — a city governor."}
+ ],
+ "53": [
+  {"q":"What was Fergana called in ancient times?","o":["Maracanda","Parkana","Gurganj","Shosh"],"a":1,"e":"A place surrounded by mountains."},
+  {"q":"What does the name Khorezm mean?","o":["A green city","A sunny land","A stone city","A rich city"],"a":1,"e":"Shahrisabz — a green city."},
+  {"q":"When was Samarkand added to the UNESCO list?","o":["In 1967","In 2001","In 1991","In 2010"],"a":1,"e":"Khiva — a museum-reserve city in 1967."}
+ ],
+ "54": [
+  {"q":"What is the field that studies personal names called?","o":["Toponymy","Anthroponymy","Lexicography","Orthoepy"],"a":1,"e":"Toponymy — place names."},
+  {"q":"What does the pen name Babur mean?","o":["Morning star","Lion","Melody","Mighty"],"a":1,"e":"Cho‘lpon — the morning star."},
+  {"q":"How is the name of a child over 10 changed?","o":["At the parents' wish","Only with the child's consent","It is not changed","By decision of the school"],"a":1,"e":"Article 70 of the Family Code."}
+ ],
+ "55": [
+  {"q":"What kind of terms are «andoza, qolip, naqsh»?","o":["Scientific","Professional (ornamental painting)","Economic","Internet terms"],"a":1,"e":"They relate to a trade."},
+  {"q":"To which science does «litosfera» belong?","o":["Mother tongue","Geography","Mathematics","History"],"a":1,"e":"A scientific term."},
+  {"q":"«Yuz hunarni chala bilgandan ko‘ra ...»","o":["ikkitasini bil","bir hunarni to‘la bil","hech birini bilma","ustoz top"],"a":1,"e":"A proverb about crafts."}
+ ],
+ "56": [
+  {"q":"What is a price (narx)?","o":["A product being sold","The value of goods expressed in money","Family receipts","A shop"],"a":1,"e":"Goods — a product made for sale."},
+  {"q":"What does handing in waste paper give?","o":["Only income","Income and forest protection","Only points","Nothing"],"a":1,"e":"Both benefit and nature protection."},
+  {"q":"«Tadbir bilan mushkul ...»","o":["qiyin bo‘lar","oson bo‘lar","yo‘q bo‘lar","ko‘p bo‘lar"],"a":1,"e":"A proverb about economic thrift."}
+ ],
+ "57": [
+  {"q":"What is a hashtag?","o":["A user's picture","A label for spreading messages on a topic","An online lesson","A file"],"a":1,"e":"Avatar — a picture, webinar — an online lesson."},
+  {"q":"What is the computer's “brain”?","o":["The monitor","The central processor","The keyboard","The mouse"],"a":1,"e":"The central processor."},
+  {"q":"From which language did most internet terms come?","o":["Russian","English","Arabic","Persian"],"a":1,"e":"Akkaunt, bloger, fayl."}
+ ],
+ "58": [
+  {"q":"How was the term «ildiz» formed?","o":["Taken from a foreign language","The meaning of a common word was specialised","Coined anew","An abbreviation"],"a":1,"e":"So were qo‘shish, ayirish, tekislik."},
+  {"q":"Which term was borrowed from another language?","o":["Qo‘shish","Virus","Ildiz","Tekislik"],"a":1,"e":"Fonetika, biznes, virus."},
+  {"q":"To which science does «tenglama» belong?","o":["Chemistry","Mathematics","Biology","History"],"a":1,"e":"A term of an exact science."}
+ ],
+ "59": [
+  {"q":"Which subject belongs to the social sciences and humanities?","o":["Mathematics","History","Chemistry","Physics"],"a":1,"e":"History, literature, moral education."},
+  {"q":"Of which subject is «sardoba» a term?","o":["Literature","History","Biology","Geometry"],"a":1,"e":"Karvon, rabot, sardoba."},
+  {"q":"Where did Navoi stop on his way to Bukhara?","o":["Shah-i-Zinda","Malik Rabot and Sardoba","Registan","Afrasiyab"],"a":1,"e":"He dreamt of making the deserts flourish."}
+ ],
+ "60": [
+  {"q":"What does the word «shajara» mean in Arabic?","o":["Family","Tree","Generation","Root"],"a":1,"e":"The whole of family ties."},
+  {"q":"What is one's mother's brother called?","o":["Amaki","Tog‘a","Amma","Bobo"],"a":1,"e":"On the mother's side — xola, tog‘a."},
+  {"q":"Whom does the proverb call a “second mother”?","o":["Amma","Xola","Buvi","Opa"],"a":1,"e":"«Xola — ikkinchi ona»."}
+ ],
+ "61": [
+  {"q":"What does the idiom «kapalagi uchmoq» mean?","o":["To be happy","To get frightened","To fly","To hurry"],"a":1,"e":"An idiom has a meaning equal to one word."},
+  {"q":"What does the idiom «misi chiqmoq» mean?","o":["To get rich","To be exposed","To get tired","To fall ill"],"a":1,"e":"The truth came out."},
+  {"q":"Of whom is «qo‘y og‘zidan cho‘p olmagan» said?","o":["A greedy person","A very meek person","A shepherd","A lazy person"],"a":1,"e":"Very meek."}
+ ],
+ "62": [
+  {"q":"What is the one-word equivalent of the idiom «laqqa tushmoq»?","o":["Aldamoq","Aldanmoq","Yiqilmoq","Qo‘rqmoq"],"a":1,"e":"Ko‘zini bo‘yamoq — aldamoq."},
+  {"q":"What does the idiom «yeng uchida ish qilmoq» mean?","o":["To work fast","To work superficially","To work well","To work secretly"],"a":1,"e":"By halves, superficially."},
+  {"q":"What does the idiom «qosh qo‘yaman deb ko‘z chiqarmoq» mean?","o":["To make beautiful","To do harm while meaning to do good","To put on make-up","To look"],"a":1,"e":"An idiom with the word «ko‘z»."}
+ ],
+ "63": [
+  {"q":"Which words are widely used in proverbs?","o":["Synonyms","Antonyms","Terms","Archaisms"],"a":1,"e":"Yaxshi — yomon, buzar — tuzar."},
+  {"q":"What is the idea of the text “The Echo”?","o":["Not to shout in the mountains","Life gives back what you give","Finding friends","Saving one's voice"],"a":1,"e":"Throw a clod at someone and they throw a stone."},
+  {"q":"«Ilmli uy charog‘on, ilmsiz uy ...»","o":["qorong‘i","zimiston","vayron","bo‘sh"],"a":1,"e":"A proverb about knowledge."}
+ ],
+ "64": [
+  {"q":"What kind of farm does Anvar later own?","o":["50 hectares","200 hectares","10 hectares","1000 hectares"],"a":1,"e":"He achieved his dream."},
+  {"q":"Which people's proverb is “Happiness is not looked for, it is found in work”?","o":["French","Udmurt","Portuguese","Uzbek"],"a":1,"e":"An Udmurt proverb."},
+  {"q":"Which people's proverb is “What matters is not running fast but starting earlier”?","o":["Udmurt","French","Portuguese","English"],"a":1,"e":"A French proverb."}
+ ],
+ "65": [
+  {"q":"How does an aphorism differ from a proverb?","o":["In length","Its author is known","It is in verse","In its antiquity"],"a":1,"e":"A proverb belongs to the people."},
+  {"q":"Whose words are “Deep thoughts are like steel nails lodged in the mind”?","o":["Cicero's","Diderot's","Aristotle's","Navoi's"],"a":1,"e":"The French philosopher Diderot."},
+  {"q":"«Osh tuzi bilan sinalar, odam — ...»","o":["ishi bilan","so‘zi bilan","kiyimi bilan","boyligi bilan"],"a":1,"e":"A proverb about the word."}
+ ],
+ "66": [
+  {"q":"Whose saying is “Strength is in justice”?","o":["Babur's","Amir Temur's","Navoi's","Aristotle's"],"a":1,"e":"Amir Temur."},
+  {"q":"According to Aristotle, what should you be if you wish for esteem?","o":["Gentle","Truthful","Chaste","Patient"],"a":1,"e":"Honour — chastity, greatness — gentleness."},
+  {"q":"Whose saying is “Whoever hurries in work often stumbles”?","o":["Ibn Sina's","Babur's","Gandhi's","Plato's"],"a":1,"e":"It warns against haste."}
+ ],
+ "67": [
+  {"q":"What is the branch that studies dictionaries and their types called?","o":["Lexicology","Lexicography","Morphology","Graphics"],"a":1,"e":"Dictionary-making."},
+  {"q":"From which dictionary do we learn the correct spelling of a word?","o":["Explanatory","Spelling","Translation","Encyclopaedic"],"a":1,"e":"The spelling (orthographic) dictionary."},
+  {"q":"According to the explanatory dictionary, a book is no less than how many pages long?","o":["24","48","100","12"],"a":1,"e":"No less than 48 pages."}
+ ],
+ "68": [
+  {"q":"What does the word «hasad» mean?","o":["Interest","Resentment at another's good qualities","Striving","Pleasure"],"a":1,"e":"Havas — a positive striving."},
+  {"q":"What is given about a word in an explanatory dictionary?","o":["Only its spelling","Its origin, meanings, examples","Only its translation","Only its stress"],"a":1,"e":"The meanings are numbered."},
+  {"q":"«Baxilning bog‘i ...»","o":["gullar","ko‘karmas","kengayar","qurir"],"a":1,"e":"A proverb from the topic on the explanatory dictionary."}
+ ],
+ "69": [
+  {"q":"What is Qaqnus?","o":["A flower","A legendary bird that is born and burnt in fire","A river","A star"],"a":1,"e":"From the dictionary of the language of Navoi's works."},
+  {"q":"What is another name for karvonsaroy?","o":["Sardoba","Rabot","Madrasa","Masjid"],"a":1,"e":"A stopping place on trade routes."},
+  {"q":"What does the word «lahza» mean?","o":["One hour","The time it takes to blink","One day","One year"],"a":1,"e":"From the dictionary “I Know a Thousand and One Words”."}
+ ],
+ "70": [
+  {"q":"When was the latest spelling dictionary published?","o":["In 1995","In 2013","In 2020","In 2001"],"a":1,"e":"More than 85 000 words."},
+  {"q":"Which word is written correctly?","o":["Muomila","Muomala","Muamala","Mo‘amala"],"a":1,"e":"From the spelling dictionary."},
+  {"q":"Of what is literacy a sign?","o":["Wealth","Culture","Strength","Youth"],"a":1,"e":"Writing correctly is literacy."}
+ ],
+ "71": [
+  {"q":"What is a pandemic?","o":["The spread of a disease in one city","The mass spread of a disease in several countries or on a continent","A method of treatment","A type of medicine"],"a":1,"e":"An epidemic — within a certain area."},
+  {"q":"With which letter is the word «taxminan» written?","o":["h","x","q","k"],"a":1,"e":"Taxminan."},
+  {"q":"Which word is written correctly?","o":["Tabiyiy","Tabiiy","Tabii","Tabiy"],"a":1,"e":"With two i's."}
+ ],
+ "72": [
+  {"q":"How many punctuation marks does Uzbek have?","o":["6","10","12","8"],"a":1,"e":"From the full stop to quotation marks."},
+  {"q":"What kind of sign is a dash?","o":["A spelling sign","A punctuation mark","A letter","A figure"],"a":1,"e":"The hyphen is a spelling sign."},
+  {"q":"With which branch is punctuation closely linked?","o":["Phonetics","Syntax","Lexicology","Graphics"],"a":1,"e":"With sentence structure."}
+ ],
+ "73": [
+  {"q":"Which mark is put after a vocative?","o":["A full stop","A comma","A dash","A colon"],"a":1,"e":"O‘g‘rigina bolam, ..."},
+  {"q":"What is put after an Arabic figure denoting order?","o":["A comma","A full stop","A dash","Brackets"],"a":1,"e":"1. Vowel sounds."},
+  {"q":"How are parenthetical words set off?","o":["With brackets","With commas","With a dash","They are not set off"],"a":1,"e":"Ha, mayli; ehtimol."}
+ ],
+ "74": [
+  {"q":"With which particle can an interrogative sentence be formed?","o":["-gina","-mi","-oq","-ki"],"a":1,"e":"-mi, -chi, -a, -ya."},
+  {"q":"What is put after question words given inside a sentence?","o":["A comma","A question mark","A full stop","Nothing"],"a":1,"e":"Sifat qanday?, qaysi? so‘roqlariga javob bo‘ladi."},
+  {"q":"Who answers in the text “The Clever Boy's Answer”?","o":["The king","The vizier's son","The vizier","The teacher"],"a":1,"e":"A polite and witty answer."}
+ ],
+ "75": [
+  {"q":"When is the mark «?!» put?","o":["In an ordinary question","In an emotional question that requires no answer","In a declarative sentence","In an imperative sentence"],"a":1,"e":"Nima qildik vatan uchun?!"},
+  {"q":"What is an exclamatory sentence?","o":["A sentence asking a question","A sentence spoken with emotion","A declarative sentence","A naming sentence"],"a":1,"e":"With an exclamation mark at the end."},
+  {"q":"Which word is a synonym of «osmon»?","o":["Shams","Gardun","Xurshid","Oftob"],"a":1,"e":"Shams, xurshid — the sun."}
+ ],
+ "76": [
+  {"q":"In which case are quotation marks put?","o":["With a vocative","In direct speech","With homogeneous parts","With a parenthetical word"],"a":1,"e":"Also with the names of works and organisations, and marks."},
+  {"q":"Whose words are “The eleventh century is the century of Beruni”?","o":["Columbus's","George Sarton's","Diderot's","Cicero's"],"a":1,"e":"A historian of science."},
+  {"q":"Where was Beruni born?","o":["In Bukhara","In the city of Kath in Khorezm","In Samarkand","In Termez"],"a":1,"e":"The author of “India”."}
+ ],
+ "77": [
+  {"q":"What does the word «e’lon» mean in Arabic?","o":["Letter","Notification, notice","Invitation","Congratulation"],"a":1,"e":"A message conveyed to many people."},
+  {"q":"What is not used in business papers?","o":["Literary words","Dialect words, abbreviations","Dates","A signature"],"a":1,"e":"Carefully chosen, literary words are used."},
+  {"q":"How does a letter differ from an announcement?","o":["In length","It is sent to a particular address","In its heading","In its date"],"a":1,"e":"An announcement is for many people."}
+ ],
+ "78": [
+  {"q":"How does a congratulation end?","o":["With a date","With a signature","With a question","With an address"],"a":1,"e":"Address → reason → wish → signature."},
+  {"q":"Which expression is used in a congratulation?","o":["Majbursiz","Muborakbod etaman","Kech qolmang","Shart"],"a":1,"e":"Qutlayman, ezgu tilaklar."},
+  {"q":"When is a congratulation written?","o":["When complaining","On the occasion of a holiday, success or birthday","When starting a job","When borrowing a book"],"a":1,"e":"A congratulatory letter."}
+ ],
+ "79": [
+  {"q":"What must be stated in an invitation?","o":["A present","Date, time, place","Price","A list of names and surnames"],"a":1,"e":"To call someone to an event."},
+  {"q":"Which expression is inappropriate in an invitation?","o":["Taklif etamiz","Kelishga majbursiz","Marhamat qilib","Lutfan"],"a":1,"e":"A polite, respectful tone is needed."},
+  {"q":"What is the difference between a congratulation and an invitation?","o":["There is none","A congratulation congratulates, an invitation calls to an event","An invitation is longer","A congratulation has a date"],"a":1,"e":"In an invitation the date, time and place are required."}
+ ],
+ "80": [
+  {"q":"What does graphics study?","o":["The sound system","The system of letters of written language","Parts of speech","Punctuation marks"],"a":1,"e":"Phonetics — the sound system."},
+  {"q":"What does lexicography study?","o":["The meanings of words","Dictionaries and their types","The sentence","The syllable"],"a":1,"e":"Lexicology — the word and its features."},
+  {"q":"What are words different in form but close in meaning called?","o":["Homonyms","Synonyms","Antonyms","Paronyms"],"a":1,"e":"Words close in meaning."}
+ ]
+}}

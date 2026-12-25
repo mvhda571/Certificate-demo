@@ -48,7 +48,7 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 | matematika-6 | tayyor | tayyor |
 | ona-tili-10 | tayyor | tayyor |
 | ona-tili-11 | tayyor | tayyor |
-| ona-tili-5 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 | 0/80 mavzu, test 0, karta 0, imtihon 0/2 |
+| ona-tili-5 | tayyor | tayyor |
 | ona-tili-6 | tayyor | tayyor |
 | ona-tili-7 | tayyor | tayyor |
 | ona-tili-8 | tayyor | tayyor |
@@ -112,3 +112,9 @@ Davom etish: jadvaldagi birinchi tugallanmagan kursdan. Holatni qayta o'lchash: 
 - **ona-tili-6, 62-mavzu 12-karta:** «Ot ismi» → «Ota ismi» bo‘lishi kerak.
 - **ona-tili-6, 63-mavzu 19-karta:** savol va javob bir xil («Joy nomlari»).
 - **ona-tili-6, 84-mavzu 10-karta:** «qanday harf bilan bog‘lanadi?» — javob «Chiziqcha bilan» (harf emas).
+- **ona-tili-5, 17-mavzu:** «*U-*mar» — kursiv belgisi noto‘g‘ri qo‘yilgan (tarjimada aynan qoldirildi).
+- **ona-tili-5, 22-mavzu:** «so‘zlarida a kabi,;» — ortiqcha tinish belgisi.
+- **ona-tili-5, 25-mavzu:** «muallif» so‘zi ro‘yxatda ikki marta berilgan.
+- **ona-tili-5, 34-mavzu:** «singil» n+g qatorida, «tanga» esa ng qatorida; 43-mavzuda «sing-lim»da ng ajratilmaydi — tekshirish kerak.
+- **ona-tili-5, 42-mavzu:** qoidada «oy-u quyosh», takrorlash savolida «Oy-u kun».
+- **ona-tili-5, 22-mavzu 20-karta va 24-mavzu 20-karta:** «(ikkinchi harf)» izohi savolga mos emas.
