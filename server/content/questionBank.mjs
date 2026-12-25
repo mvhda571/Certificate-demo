@@ -27,10 +27,10 @@ export const isVisible = (id) => questionStatus(id) === 'approved';
 
 export { MOCK_FORMATS };
 
-// Savollar scripts/cert da quriladi; `date` — sanali (o'tgan imtihon) varianti.
+// Savollar scripts/cert da quriladi.
 export function listMockVariants(subject = 'matematika') {
   if (!Object.hasOwn(CERT, subject)) return [];
-  return CERT[subject].variants.map((v) => ({ id: v.id, label: `${v.id}-variant${v.date ? ` · ${v.date}` : ''}`, count: v.questions.filter((q) => isVisible(q.id)).length }));
+  return CERT[subject].variants.map((v) => ({ id: v.id, label: `${v.id}-variant`, count: v.questions.filter((q) => isVisible(q.id)).length }));
 }
 
 export const mockFormat = (subject) => (Object.hasOwn(MOCK_FORMATS, subject) ? MOCK_FORMATS[subject] : null);

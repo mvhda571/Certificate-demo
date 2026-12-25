@@ -97,7 +97,9 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
       if (!alive) return
       // Brauzer soati noto'g'ri bo'lsa ham vaqt server soati bo'yicha hisoblanadi.
       const offset = new Date(data.serverNow).getTime() - Date.now()
-      setSession({ ...data, deadlineMs: new Date(data.deadline).getTime() - offset })
+      const deadlineMs = new Date(data.deadline).getTime() - offset
+      // Ikki qismli imtihon (kimyo, biologiya): avval testlar, keyin yozma ish, har birining o'z vaqti bor.
+      setSession({ ...data, deadlineMs, partDeadlineMs: data.parts ? deadlineMs - data.parts[1].seconds * 1000 : null })
     }, failure => { if (alive) setError(failure.message) })
     return () => { alive = false }
   }, [draft, startKey])
@@ -116,14 +118,26 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
     } catch (failure) { if (failure.message === 'not_found') clearDraft(userId, startKey); setError(failure.message) } finally { setSubmitting(false) }
   }, [answers, onFinished, result, session, startKey, submitting, userId])
 
-  const submitRef = useRef(submit)
-  useEffect(() => { submitRef.current = submit })
+  const nextPart = useCallback(async () => {
+    if (!session?.partDeadlineMs || submitting) return
+    setSubmitting(true)
+    setError('')
+    try {
+      const data = await fetchJson('/api/tests/part', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sessionId: session.sessionId, answers }) })
+      const offset = new Date(data.serverNow).getTime() - Date.now()
+      setSession(current => ({ ...current, partDeadlineMs: null, partDone: true, deadlineMs: new Date(data.deadline).getTime() - offset }))
+      scrollRef.current?.scrollTo({ top: 0 })
+    } catch (failure) { setError(failure.message) } finally { setSubmitting(false) }
+  }, [answers, session, submitting])
+
+  const finishRef = useRef(submit)
+  useEffect(() => { finishRef.current = session?.partDeadlineMs ? nextPart : submit })
   useEffect(() => {
     if (!session || result) return undefined
     const tick = () => {
-      const left = Math.max(0, Math.round((session.deadlineMs - Date.now()) / 1000))
+      const left = Math.max(0, Math.round(((session.partDeadlineMs || session.deadlineMs) - Date.now()) / 1000))
       setRemaining(left)
-      if (left === 0) submitRef.current()
+      if (left === 0) finishRef.current()
     }
     tick()
     const timer = window.setInterval(tick, 1000)
@@ -137,7 +151,12 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
   </div>)
 
   const { questions } = session
-  const answeredCount = questions.filter((_, i) => isAnswered(answers[i])).length
+  const firstPart = Boolean(session.partDeadlineMs)
+  const split = session.parts?.[0].count || 0
+  // Imtihon paytida faqat joriy qism ko'rinadi, natijada hammasi.
+  const shown = index => Boolean(result) || !split || (index < split) === firstPart
+  const visibleCount = questions.filter((_, i) => shown(i)).length
+  const answeredCount = questions.filter((_, i) => shown(i) && isAnswered(answers[i])).length
   const details = result?.details || []
   const grade = result ? estimateGrade(result.percent) : null
   const weakTopics = result ? [...new Set(details.filter(d => !d.correct && d.topicId != null).map(d => d.topicId))].map(id => topics.find(topic => topic.id === id)).filter(Boolean) : []
@@ -148,17 +167,17 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
       <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
         <div className="min-w-0"><p className="truncate text-xs font-bold uppercase tracking-wider text-orange-600">{subtitle}</p><h2 className="truncate text-lg font-black">{session.title}</h2></div>
         {result ? <button type="button" onClick={onClose} className="icon-button" aria-label={t('ui.close')}><FiX/></button> : <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-          <span className="text-xs font-semibold text-slate-500 sm:text-sm">{answeredCount}/{questions.length}</span>
+          <span className="text-xs font-semibold text-slate-500 sm:text-sm">{answeredCount}/{visibleCount}</span>
           <span role="timer" aria-label={t('ui.exam.timeLeft')} className={`flex items-center gap-2 rounded-xl px-3 py-2 font-mono text-lg font-black ${remaining !== null && remaining <= 60 ? 'bg-red-50 text-red-600 dark:bg-red-500/10' : 'bg-slate-100 dark:bg-slate-800'}`}><FiClock className="h-4 w-4"/>{formatTime(remaining ?? session.durationSeconds)}</span>
           {onExit && <button type="button" onClick={() => setConfirm('exit')} className="icon-button" aria-label={t('examUi.exit')}><FiX/></button>}
         </div>}
       </div>
-      {!result && <div className="mx-auto mt-2 h-1.5 max-w-3xl overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-orange-500 transition-all" style={{ width: `${answeredCount / questions.length * 100}%` }}/></div>}
+      {!result && <div className="mx-auto mt-2 h-1.5 max-w-3xl overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-orange-500 transition-all" style={{ width: `${answeredCount / visibleCount * 100}%` }}/></div>}
     </div>
 
     <div className="mx-auto max-w-3xl px-4 pb-16 pt-6">
       {draft && !result && <p role="status" className="mb-3 rounded-xl bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800 dark:bg-emerald-500/10 dark:text-emerald-200">{t('examUi.resumed')}</p>}
-      {!result && <p className="mb-4 text-xs text-slate-500">{t('ui.exam.info', { minutes: Math.round(session.durationSeconds / 60) })}</p>}
+      {!result && <p className="mb-4 text-xs text-slate-500">{split ? t(firstPart ? 'examUi.part1' : 'examUi.part2', { minutes: session.parts[firstPart ? 0 : 1].seconds / 60, next: session.parts[1].seconds / 60 }) : t('ui.exam.info', { minutes: Math.round(session.durationSeconds / 60) })}</p>}
       {result && <div className="mb-8 rounded-3xl bg-white p-6 shadow-sm dark:bg-slate-900">
         <div ref={resultCardRef} className="flex flex-wrap items-center gap-5 bg-white p-1 dark:bg-slate-900 sm:flex-nowrap">
           <span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-orange-100 text-xl font-black text-orange-600 dark:bg-orange-500/15">{result.maxPoints ? result.points : `${result.earned}/${result.max}`}</span>
@@ -184,6 +203,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
 
       {error && <p className="mb-4 rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700 dark:bg-red-500/10 dark:text-red-200">{apiErrorText(error)}</p>}
       <div className="space-y-6 rounded-3xl bg-white p-6 shadow-sm dark:bg-slate-900 sm:p-8">{questions.map((question, index) => {
+        if (!shown(index)) return null
         const detail = details[index]
         const props = { question, value: answers[index], onChange: value => setAnswers(current => ({ ...current, [index]: value })), detail }
         return <article key={index}>
@@ -203,12 +223,12 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
           {detail?.id && <ReportQuestionButton questionId={detail.id} context={question.text}/>}
         </article>
       })}</div>
-      {!result && <button type="button" disabled={submitting} onClick={() => setConfirm('submit')} className="btn-primary mt-6 w-full bg-orange-500 hover:bg-orange-600 disabled:opacity-50">{submitting ? t('ui.exam.checking') : t('ui.exam.finish', { done: answeredCount, total: questions.length })}</button>}
+      {!result && <button type="button" disabled={submitting} onClick={() => setConfirm('submit')} className="btn-primary mt-6 w-full bg-orange-500 hover:bg-orange-600 disabled:opacity-50">{submitting ? t('ui.exam.checking') : t(firstPart ? 'examUi.partFinish' : 'ui.exam.finish', { done: answeredCount, total: visibleCount })}</button>}
     </div>
     {confirm && !result && <div className="fixed inset-0 z-[100] grid place-items-center bg-slate-950/75 p-4"><div role="dialog" aria-modal="true" aria-labelledby="exam-confirm" className="w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl dark:bg-slate-900">
-      <h2 id="exam-confirm" className="text-xl font-black">{t(confirm === 'exit' ? 'examUi.exitTitle' : 'examUi.submitTitle')}</h2>
-      <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{confirm === 'exit' ? t('examUi.exitText') : answeredCount < questions.length ? t('examUi.unanswered', { count: questions.length - answeredCount }) : t('examUi.allAnswered')}</p>
-      <div className="mt-6 flex justify-end gap-3"><button type="button" autoFocus onClick={() => setConfirm('')} className="btn-secondary">{t('examUi.back')}</button><button type="button" onClick={() => { const action = confirm; setConfirm(''); if (action === 'exit') onExit(); else void submit() }} className="btn-primary bg-orange-500 hover:bg-orange-600">{t(confirm === 'exit' ? 'examUi.exit' : 'examUi.submit')}</button></div>
+      <h2 id="exam-confirm" className="text-xl font-black">{t(confirm === 'exit' ? 'examUi.exitTitle' : firstPart ? 'examUi.partTitle' : 'examUi.submitTitle')}</h2>
+      <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{confirm === 'exit' ? t('examUi.exitText') : `${answeredCount < visibleCount ? t('examUi.unanswered', { count: visibleCount - answeredCount }) : t('examUi.allAnswered')}${firstPart ? ` ${t('examUi.partNext', { minutes: session.parts[1].seconds / 60 })}` : ''}`}</p>
+      <div className="mt-6 flex justify-end gap-3"><button type="button" autoFocus onClick={() => setConfirm('')} className="btn-secondary">{t('examUi.back')}</button><button type="button" onClick={() => { const action = confirm; setConfirm(''); if (action === 'exit') onExit(); else void finishRef.current() }} className="btn-primary bg-orange-500 hover:bg-orange-600">{t(confirm === 'exit' ? 'examUi.exit' : firstPart ? 'examUi.partGo' : 'examUi.submit')}</button></div>
     </div></div>}
   </>)
 }

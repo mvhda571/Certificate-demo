@@ -55,6 +55,7 @@ const apiRoutes = {
   '/api/tests/mock': { handle: handleContentRequest, methods: ['GET'] },
   '/api/tests/demo': { handle: handleContentRequest, methods: ['GET', 'POST'] },
   '/api/tests/start': { handle: handleContentRequest, methods: ['POST'] },
+  '/api/tests/part': { handle: handleContentRequest, methods: ['POST'] },
   '/api/tests/submit': { handle: handleContentRequest, methods: ['POST'] },
   '/api/admin/questions': { handle: handleContentRequest, methods: ['GET', 'PATCH'] },
   '/api/reports': { handle: handleContentRequest, methods: ['POST'] },

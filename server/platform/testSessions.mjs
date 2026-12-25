@@ -43,6 +43,8 @@ function ensureTable(sql) {
         result jsonb
       )
     `;
+    // Ikki qismli imtihon: 1-qism yakunlangach javoblari shu yerda qulflanadi.
+    await sql`ALTER TABLE app_test_sessions ADD COLUMN IF NOT EXISTS part_answers jsonb`;
     await sql`CREATE INDEX IF NOT EXISTS app_test_sessions_user_idx ON app_test_sessions (user_id, started_at DESC)`;
   })().catch((error) => { tableReady = null; throw error; });
   return tableReady;
@@ -174,6 +176,34 @@ function pickQuestions(body, access) {
   throw new TestError(400, 'invalid_input');
 }
 
+// Ikki qismli formatda (kimyo, biologiya) 1-qismning chegarasi: nechta savol va har qism necha soniya.
+function timedParts(format, questions) {
+  const parts = mockFormat(format)?.parts;
+  if (!parts) return null;
+  const first = questions.filter((question) => question.number <= parts[0].to).length;
+  return [{ count: first, seconds: parts[0].minutes * 60 }, { count: questions.length - first, seconds: parts[1].minutes * 60 }];
+}
+const formatOf = (testId) => /^mock-(.+)-\d+$/.exec(testId)?.[1] || '';
+
+// 1-qismni yakunlash: javoblar qulflanadi, 2-qism vaqti shu paytdan (kechiksa, 1-qism muddati tugagan paytdan) boshlanadi.
+export async function finishPart(sql, user, body) {
+  await ensureTable(sql);
+  const [session] = await sql`SELECT id, test_id, questions, submitted_at FROM app_test_sessions WHERE id = ${body.sessionId} AND user_id = ${user.id}`;
+  if (!session) throw new TestError(404, 'not_found');
+  const parts = timedParts(formatOf(session.test_id), session.questions);
+  if (!parts || session.submitted_at) throw new TestError(400, 'invalid_input');
+  const answers = Object.fromEntries(Object.entries(body.answers || {}).filter(([index]) => Number(index) < parts[0].count));
+  // Takror so'rov (ikki marta bosish, uzilgan tarmoq) na javobni, na vaqtni o'zgartiradi.
+  await sql`
+    UPDATE app_test_sessions
+    SET part_answers = ${JSON.stringify(answers)}::jsonb,
+        deadline_at = LEAST(now(), started_at + (${parts[0].seconds} * interval '1 second')) + (${parts[1].seconds} * interval '1 second')
+    WHERE id = ${session.id} AND part_answers IS NULL AND submitted_at IS NULL
+  `;
+  const [row] = await sql`SELECT deadline_at, now() AS server_now FROM app_test_sessions WHERE id = ${session.id}`;
+  return { deadline: new Date(row.deadline_at).toISOString(), serverNow: new Date(row.server_now).toISOString() };
+}
+
 export async function startSession(sql, user, body) {
   await ensureTable(sql);
   const picked = pickQuestions(body, accessState(user));
@@ -187,7 +217,7 @@ export async function startSession(sql, user, body) {
   `;
   return {
     sessionId: id, testId: picked.testId, kind: picked.kind, topicId: picked.topicId, title: picked.title, format: picked.format || null,
-    durationSeconds: picked.duration, startedAt: new Date(row.started_at).toISOString(), deadline: new Date(row.deadline_at).toISOString(), serverNow: new Date(row.server_now).toISOString(),
+    durationSeconds: picked.duration, parts: timedParts(picked.format, picked.questions), startedAt: new Date(row.started_at).toISOString(), deadline: new Date(row.deadline_at).toISOString(), serverNow: new Date(row.server_now).toISOString(),
     questions: picked.questions.map(publicQuestion),
   };
 }
@@ -206,7 +236,7 @@ async function previousBest(sql, userId, testId, kind, topicId, sessionId) {
 export async function submitSession(sql, user, body) {
   await ensureTable(sql);
   const [session] = await sql`
-    SELECT id, test_id, kind, topic_id, title, questions, submitted_at, result,
+    SELECT id, test_id, kind, topic_id, title, questions, submitted_at, result, part_answers,
       now() > deadline_at + (${SUBMIT_GRACE_SECONDS} * interval '1 second') AS expired
     FROM app_test_sessions WHERE id = ${body.sessionId} AND user_id = ${user.id}
   `;
@@ -225,7 +255,13 @@ export async function submitSession(sql, user, body) {
   }
   try {
     // Vaqt tugagach (grace'dan keyin) kelgan javoblar hisobga olinmaydi.
-    const graded = gradeSession(session.questions, session.expired ? {} : body.answers);
+    // Ikki qismli imtihonda 1-qism javoblari qulflangan: keyin yuborilgan o'zgarish hisobga olinmaydi, kechiksa ham saqlanadi.
+    let answers = session.expired ? {} : body.answers;
+    if (session.part_answers) {
+      const first = timedParts(formatOf(session.test_id), session.questions)?.[0].count || 0;
+      answers = { ...Object.fromEntries(Object.entries(answers || {}).filter(([index]) => Number(index) >= first)), ...session.part_answers };
+    }
+    const graded = gradeSession(session.questions, answers);
     const best = await previousBest(sql, user.id, session.test_id, session.kind, session.topic_id, session.id);
     const newCorrect = Math.max(0, graded.earned - best);
     await insertAttempt(sql, user.id, {

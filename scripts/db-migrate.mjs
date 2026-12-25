@@ -35,6 +35,7 @@ const migrations = [
   ['022-email-codes.sql', new URL('../db/migrations/022-email-codes.sql', import.meta.url)],
   ['023-pro-plan-nickname.sql', new URL('../db/migrations/023-pro-plan-nickname.sql', import.meta.url)],
   ['024-awards.sql', new URL('../db/migrations/024-awards.sql', import.meta.url)],
+  ['025-test-parts.sql', new URL('../db/migrations/025-test-parts.sql', import.meta.url)],
 ];
 
 try {

@@ -6,11 +6,6 @@ import * as kimyo from './kimyo.mjs';
 import * as biologiya from './biologiya.mjs';
 import * as tarix from './tarix.mjs';
 import * as onaTili from './ona-tili.mjs';
-import { paper as math20250223 } from './papers/math-2025-02-23.mjs';
-import { paper as math20250223v2 } from './papers/math-2025-02-23-2.mjs';
-import { paper as math20250524s1 } from './papers/math-2025-05-24-1.mjs';
-import { paper as math20250524s2 } from './papers/math-2025-05-24-2.mjs';
-import { paper as math20250525s1 } from './papers/math-2025-05-25-1.mjs';
 import { tarix as moreTarix } from './more-tarix.mjs';
 import { onaTili as moreOnaTili } from './more-ona-tili.mjs';
 import * as science from './more-science.mjs';
@@ -22,8 +17,8 @@ import { paper as tarix1 } from './papers/tarix-1.mjs';
 import { paper as onaTili1 } from './papers/ona-tili-1.mjs';
 import { rng, Retry } from './kit.mjs';
 
-// Qo'lda yozilgan variantlar (`date` bo'lsa — sanali): tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
-export const PAPERS = { matematika: [math20250223, math20250223v2, math20250524s1, math20250524s2, math20250525s1], tarix: [tarix1], 'ona-tili': [onaTili1] };
+// Qo'lda yozilgan original variantlar: tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
+export const PAPERS = { tarix: [tarix1], 'ona-tili': [onaTili1] };
 
 // Bo'limlar: [oxirgi topshiriq raqami, nomi] ketma-ketligi.
 const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
@@ -92,10 +87,10 @@ const textual = (item) => [item.answer, ...(item.parts || []).map((p) => p.answe
 const hintOf = (subject, item) => (item.type !== 'open' && item.type !== 'written' ? {} : subject === 'matematika' ? { hint: 'math' } : textual(item) ? { hint: 'text' } : {});
 
 // Variantlar ketma-ket quriladi: bir xil savol ikki variantda takrorlanmaydi, har savol tekshiruvdan o'tishi shart.
-// Sanali variantni saqlanadigan ko'rinishga o'tkazadi.
-const fromPaper = (subject, { idPrefix, date, items }, id) => {
+// Qo'lda yozilgan variantni saqlanadigan ko'rinishga o'tkazadi.
+const fromPaper = (subject, { idPrefix, items }, id) => {
   const { weights, section } = SUBJECTS[subject];
-  return { id, date, questions: items.map(({ chk, src, topic, ...item }, i) => {
+  return { id, questions: items.map(({ chk, src, topic, ...item }, i) => {
     if (!chk.length || verify({ chk }).length) throw new Error(`javob tekshiruvdan o'tmadi: ${idPrefix}-${i + 1}`);
     return { id: `${idPrefix}-${i + 1}`, number: i + 1, section: section(i + 1), topic, weights: weights(i + 1, item), ...item, ...hintOf(subject, item) };
   }) };

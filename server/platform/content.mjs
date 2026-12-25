@@ -7,7 +7,7 @@ import { loadCourse } from '../content/lessons.mjs';
 import { listMockVariants, mockFormat, reviewQueue, setAdminDecisions } from '../content/questionBank.mjs';
 import { answerQuestion, loadBank, nextQuestion, publicPracticeQuestion, topicProgress } from '../content/practice.mjs';
 import { readServerState, saveServerState } from './userState.mjs';
-import { gradeSession, publicQuestion, startSession, submitSession, TestError } from './testSessions.mjs';
+import { gradeSession, publicQuestion, finishPart, startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
 import { recordStudySafely } from './awards.mjs';
@@ -208,6 +208,12 @@ async function handle(request, injectedSql) {
     const body = await readBody(request, testSubmitSchema);
     await rateLimit(sql, `submit:${user.id}`, 60, 60);
     return json(200, await submitSession(sql, user, body));
+  }
+  if (path === '/api/tests/part' && method === 'POST') {
+    const user = await requireUser(sql, request);
+    const body = await readBody(request, testSubmitSchema);
+    await rateLimit(sql, `part:${user.id}`, 60, 60);
+    return json(200, await finishPart(sql, user, body));
   }
   if (path === '/api/pro/practice' && method === 'GET') {
     const user = await requireUser(sql, request);

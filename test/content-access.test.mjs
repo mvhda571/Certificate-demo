@@ -37,6 +37,13 @@ function mockSql(user, { clockOffsetSeconds = 0, failAttemptInserts = 0 } = {}) 
       if (!row || row.user_id !== userId) return [];
       return [{ ...row, expired: Date.now() + clockOffsetSeconds * 1000 > row.deadline + grace * 1000 }];
     }
+    if (query.includes('SET part_answers')) {
+      const [answersText, , seconds, id] = values; const row = sessions.get(id);
+      if (!row.part_answers) { row.part_answers = JSON.parse(answersText); row.deadline = Date.now() + seconds * 1000; }
+      return [];
+    }
+    if (query.includes('SELECT id, test_id, questions, submitted_at FROM')) { const row = sessions.get(values[0]); return row?.user_id === values[1] ? [row] : []; }
+    if (query.includes('SELECT deadline_at, now() AS server_now')) return [{ deadline_at: new Date(sessions.get(values[0]).deadline), server_now: new Date() }];
     if (query.includes('UPDATE app_test_sessions SET submitted_at = NULL')) {
       const row = sessions.get(values[0]);
       if (row && !row.result) row.submitted_at = null;
@@ -203,4 +210,25 @@ test('old answer endpoints are gone; unknown course/subject gets 404', async () 
     assert.equal((await handleContentRequest(get(`/api/content/${path}`), mockSql(student()))).status, 404, path);
   }
   assert.equal((await handleContentRequest(post('/api/tests/start', { source: 'konspekt', key: '../../.env', part: 'topic', topicId: 1 }), mockSql(student()))).status, 404);
+});
+
+test('chemistry mock has two timed parts: the first one is locked once it is finished', async () => {
+  const sql = mockSql(student());
+  const started = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', subject: 'kimyo', variant: '1' }), sql)).json();
+  assert.deepEqual(started.parts, [{ count: 40, seconds: 6000 }, { count: 3, seconds: 4800 }]);
+  assert.equal(started.durationSeconds, 180 * 60);
+  const { questions } = sql.sessions.get(started.sessionId);
+  const first = { 0: questions[0].answer, 1: questions[1].answer };
+  const part = await handleContentRequest(post('/api/tests/part', { sessionId: started.sessionId, answers: { ...first, 41: ['999'] } }), sql);
+  assert.equal(part.status, 200);
+  assert.ok(Math.abs(new Date((await part.json()).deadline) - Date.now() - 4800_000) < 5000);
+  // Takroriy so'rov va 2-qismda yuborilgan 1-qism javoblari hech narsani o'zgartirmaydi.
+  await handleContentRequest(post('/api/tests/part', { sessionId: started.sessionId, answers: {} }), sql);
+  const result = await (await handleContentRequest(post('/api/tests/submit', { sessionId: started.sessionId, answers: { 1: (questions[1].answer + 1) % 4, 2: questions[2].answer, 40: right(questions[40]) } }), sql)).json();
+  assert.deepEqual(result.details.slice(0, 4).map((item) => item.correct), [true, true, false, false]);
+  assert.equal(result.details[40].correct, true);
+  assert.equal((await handleContentRequest(post('/api/tests/part', { sessionId: started.sessionId, answers: {} }), sql)).status, 400);
+  const math = await (await handleContentRequest(post('/api/tests/start', { source: 'mock', variant }), sql)).json();
+  assert.equal(math.parts, null);
+  assert.equal((await handleContentRequest(post('/api/tests/part', { sessionId: math.sessionId, answers: {} }), sql)).status, 400);
 });

@@ -30,7 +30,7 @@ export function mockSql(account, states = new Map()) {
       states.set(key, JSON.parse(data));
       return [{ key }];
     }
-    if (/UPDATE app_sessions|CREATE (TABLE|INDEX)/.test(query)) return [];
+    if (/UPDATE app_sessions|CREATE (TABLE|INDEX)|ALTER TABLE/.test(query)) return [];
     throw new Error(`Unexpected SQL: ${query}`);
   };
   sql.states = states;
