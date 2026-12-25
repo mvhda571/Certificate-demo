@@ -8169,7 +8169,8 @@
   },
   "pro-fizika-toplam": {
    "langs": [
-    "ru"
+    "ru",
+    "en"
    ],
    "topics": [
     {
@@ -8179,6 +8180,9 @@
      "cards": 10,
      "ru": {
       "title": "Кинематика"
+     },
+     "en": {
+      "title": "Kinematics"
      }
     },
     {
@@ -8188,6 +8192,9 @@
      "cards": 8,
      "ru": {
       "title": "Движение по окружности"
+     },
+     "en": {
+      "title": "Circular Motion"
      }
     },
     {
@@ -8197,6 +8204,9 @@
      "cards": 10,
      "ru": {
       "title": "Динамика"
+     },
+     "en": {
+      "title": "Dynamics"
      }
     },
     {
@@ -8206,6 +8216,9 @@
      "cards": 12,
      "ru": {
       "title": "Законы сохранения"
+     },
+     "en": {
+      "title": "Conservation Laws"
      }
     },
     {
@@ -8215,6 +8228,9 @@
      "cards": 10,
      "ru": {
       "title": "Статика и жидкости"
+     },
+     "en": {
+      "title": "Statics and Fluids"
      }
     },
     {
@@ -8224,6 +8240,9 @@
      "cards": 11,
      "ru": {
       "title": "Колебания и волны"
+     },
+     "en": {
+      "title": "Oscillations and Waves"
      }
     },
     {
@@ -8233,6 +8252,9 @@
      "cards": 10,
      "ru": {
       "title": "Молекулярно-кинетическая теория"
+     },
+     "en": {
+      "title": "Molecular Kinetic Theory"
      }
     },
     {
@@ -8242,6 +8264,9 @@
      "cards": 8,
      "ru": {
       "title": "Газовые законы"
+     },
+     "en": {
+      "title": "Gas Laws"
      }
     },
     {
@@ -8251,6 +8276,9 @@
      "cards": 10,
      "ru": {
       "title": "Термодинамика"
+     },
+     "en": {
+      "title": "Thermodynamics"
      }
     },
     {
@@ -8260,6 +8288,9 @@
      "cards": 11,
      "ru": {
       "title": "Тепловой баланс и фазовые переходы"
+     },
+     "en": {
+      "title": "Heat Balance and Phase Transitions"
      }
     },
     {
@@ -8269,6 +8300,9 @@
      "cards": 11,
      "ru": {
       "title": "Электростатика"
+     },
+     "en": {
+      "title": "Electrostatics"
      }
     },
     {
@@ -8278,6 +8312,9 @@
      "cards": 9,
      "ru": {
       "title": "Конденсаторы"
+     },
+     "en": {
+      "title": "Capacitors"
      }
     },
     {
@@ -8287,6 +8324,9 @@
      "cards": 13,
      "ru": {
       "title": "Постоянный ток"
+     },
+     "en": {
+      "title": "Direct Current"
      }
     },
     {
@@ -8296,6 +8336,9 @@
      "cards": 13,
      "ru": {
       "title": "Ток в разных средах"
+     },
+     "en": {
+      "title": "Current in Various Media"
      }
     },
     {
@@ -8305,6 +8348,9 @@
      "cards": 11,
      "ru": {
       "title": "Магнитное поле"
+     },
+     "en": {
+      "title": "Magnetic Field"
      }
     },
     {
@@ -8314,6 +8360,9 @@
      "cards": 9,
      "ru": {
       "title": "Электромагнитная индукция"
+     },
+     "en": {
+      "title": "Electromagnetic Induction"
      }
     },
     {
@@ -8323,6 +8372,9 @@
      "cards": 12,
      "ru": {
       "title": "Переменный ток и электромагнитные волны"
+     },
+     "en": {
+      "title": "Alternating Current and Electromagnetic Waves"
      }
     },
     {
@@ -8332,6 +8384,9 @@
      "cards": 12,
      "ru": {
       "title": "Геометрическая оптика"
+     },
+     "en": {
+      "title": "Geometrical Optics"
      }
     },
     {
@@ -8341,6 +8396,9 @@
      "cards": 11,
      "ru": {
       "title": "Волновая оптика"
+     },
+     "en": {
+      "title": "Wave Optics"
      }
     },
     {
@@ -8350,6 +8408,9 @@
      "cards": 10,
      "ru": {
       "title": "Специальная теория относительности"
+     },
+     "en": {
+      "title": "Special Theory of Relativity"
      }
     },
     {
@@ -8359,6 +8420,9 @@
      "cards": 11,
      "ru": {
       "title": "Квантовая оптика"
+     },
+     "en": {
+      "title": "Quantum Optics"
      }
     },
     {
@@ -8368,6 +8432,9 @@
      "cards": 11,
      "ru": {
       "title": "Атомная физика"
+     },
+     "en": {
+      "title": "Atomic Physics"
      }
     },
     {
@@ -8377,6 +8444,9 @@
      "cards": 13,
      "ru": {
       "title": "Ядерная физика"
+     },
+     "en": {
+      "title": "Nuclear Physics"
      }
     },
     {
@@ -8386,6 +8456,9 @@
      "cards": 12,
      "ru": {
       "title": "Вращение твёрдого тела"
+     },
+     "en": {
+      "title": "Rotation of a Rigid Body"
      }
     },
     {
@@ -8395,6 +8468,9 @@
      "cards": 11,
      "ru": {
       "title": "Энтропия и реальные газы"
+     },
+     "en": {
+      "title": "Entropy and Real Gases"
      }
     },
     {
@@ -8404,6 +8480,9 @@
      "cards": 11,
      "ru": {
       "title": "Уравнения Максвелла"
+     },
+     "en": {
+      "title": "Maxwell’s Equations"
      }
     },
     {
@@ -8413,6 +8492,9 @@
      "cards": 11,
      "ru": {
       "title": "Основы квантовой механики"
+     },
+     "en": {
+      "title": "Foundations of Quantum Mechanics"
      }
     }
    ]
