@@ -26,7 +26,7 @@ Bajaruvchining harakatda **qay darajada ishtirok etishini** bildiruvchi fe’l s
 | **Birgalik** | bajaruvchi birdan ortiq | supurishdi |
 
 ## Eslab qolish hiylasi
-**Supurdi — supurindi? — supurildi — supurtirdi — supurishdi** (5 nisbat).
+**Supurdi — supurindi — supurildi — supurtirdi — supurishdi** (5 nisbat).
 
 ## Takrorlash uchun savollar
 1. Fe’l necha nisbatga ega?

@@ -30,7 +30,7 @@ slug: "14-alisher-navoiy-sher-bilan-durroj"
 
 ## Hikoyat mazmuni
 1. To‘qayda bir yirtqich **sher** bolasini chumolilardan asrash uchun **og‘zida tishlab** yuradi.
-2. **Durroj** (qirg‘ovul, kaptarning bir turi) birdan pirr etib uchsa, sher cho‘chib, bolasini tishi bilan yaralaydi.
+2. **Durroj** (qirg‘ovulga qarindosh qush) birdan pirr etib uchsa, sher cho‘chib, bolasini tishi bilan yaralaydi.
 3. Sher durroj bilan **do‘stlashadi**: «meni cho‘chitma, kuylaring bilan shod qil; senga xavf kelsa, seni qutqaraman».
 4. Durroj sher boshida uchib yuradi, lekin **yolg‘on qichqiradi**; sher: «Yolg‘on gapirma, yomon bo‘ladi» deb ogohlantiradi, durroj quloq solmaydi.
 5. Bir kuni ovchi tuzog‘iga tushgan durroj **«Dod! Meni tutdilar!»** deb chin qichqiradi, lekin sher uni **yana yolg‘on** deb o‘ylab yordamga bormaydi – durroj halok bo‘ladi.

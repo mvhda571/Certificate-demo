@@ -14,7 +14,7 @@ slug: "17-sodda-gap-gap-bolaklari"
 
 ## Qoida
 - **Sodda gap** — bitta **shakllangan kesimga** ega gap.
-- **Gap bo‘laklari:**; **Bosh bo‘laklar:** **kesim** va **ega**; **Ikkinchi darajali bo‘laklar:** **to‘ldiruvchi, aniqlovchi, hol**.
+- **Gap bo‘laklari:** **Bosh bo‘laklar:** **kesim** va **ega**; **Ikkinchi darajali bo‘laklar:** **to‘ldiruvchi, aniqlovchi, hol**.
 - Bog‘lanish: **Ega va hol** — to‘g‘ridan to‘g‘ri **kesimga** bog‘lanadi; **Aniqlovchi** — ot bilan ifodalangan har qanday bo‘lakka; **To‘ldiruvchi** — fe’l bilan ifodalangan bo‘laklarga.
 
 ## Eslab qolish hiylasi

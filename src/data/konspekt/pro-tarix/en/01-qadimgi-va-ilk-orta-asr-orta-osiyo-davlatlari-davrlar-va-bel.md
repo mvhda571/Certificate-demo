@@ -31,7 +31,7 @@ Study the succession of states not as a chain of dates but as “who replaced wh
 ## Advanced
 - **The dates of Kanishka’s reign** are disputed: textbooks give the years 78–123, while many modern researchers date its beginning to the year 127. In a test, choose the date from the textbook.
 - **The Arab period:** the campaigns of Qutayba ibn Muslim 705–715; Bukhara 709, Khorezm and Samarkand 712. The uprising of **Muqanna** was in the 70s–80s of the eighth century.
-- **The ninth to twelfth centuries:** Ismail Samani (892–907) strengthened centralised government, the system of devons. In 999 the Karakhanids took Bukhara. The reign of Mahmud of Ghazni was 998–1030.
+- **The ninth to twelfth centuries:** Ismail Samani (892–907) strengthened centralised government, the system of devons. In 999 the Karakhanids took Bukhara. The reign of Mahmud of Ghazni was 997–1030.
 - **The Khorezmshahs:** Takash (1172–1200), Alauddin Muhammad (1200–1220), Jaloliddin (1220–1231). The Mongol invasion began in 1219.
 
 ## Examples and problems

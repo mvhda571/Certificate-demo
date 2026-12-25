@@ -15,7 +15,7 @@ Ifoda maqsadiga ko‘ra gaplar: **darak** (nuqta), **so‘roq** (so‘roq belgis
 ## Qoida
 | Maqsad | Gap turi | Tinish belgisi | Misol |
 |---|---|---|---|
-| Xabar berish | **darak gap** | nuqta | Kitob — bilim manbai. |
+| Xabar berish | **darak gap** | nuqta | Kitob — bilim manbayi. |
 | So‘rash, aniqlash | **so‘roq gap** | so‘roq belgisi | Kitobni o‘qidingmi? |
 | Buyurish, undash | **buyruq gap** | nuqta yoki undov | Kitobni o‘qi! |
 | Istak, xohish | **istak gap** | nuqta yoki undov | Qani endi, ko‘p kitob o‘qisam! |

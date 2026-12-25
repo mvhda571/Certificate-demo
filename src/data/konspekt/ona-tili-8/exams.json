@@ -49,7 +49,7 @@
     { "t": 35, "q": "«Uylar, daraxtlar, ko‘chalar — hammasi qorong‘ilikka cho‘mdi» da «hammasi» nima?", "o": ["Undalma", "Umumlashtiruvchi so‘z", "Kiritma", "Ajratilgan bo‘lak"], "a": 1, "e": "Uyushiq bo‘laklardan keyin — oldidan tire." },
     { "t": 36, "q": "Ajratilgan bo‘lakning boshqa nomi?", "o": ["Uyushiq bo‘lak", "Izoh bo‘lak", "Kiritma", "Undalma"], "a": 1, "e": "Izohlanmishni izohlaydi." },
     { "t": 37, "q": "«Mening o‘z muhabbatim bor — toza va musaffo!» gapida tire nima uchun?", "o": ["Ega va kesim orasida", "Uyushib gap oxirida kelgan ajratilgan bo‘lak oldidan", "Undalmadan keyin", "Kiritmadan keyin"], "a": 1, "e": "Ajratilgan bo‘laklar tinish belgilari." },
-    { "t": 38, "q": "«Demak» kiritmasi nimani bildiradi?", "o": ["Gumon", "Xulosa", "Fikr manbai", "Tartib"], "a": 1, "e": "Shuningdek, aksincha." },
+    { "t": 38, "q": "«Demak» kiritmasi nimani bildiradi?", "o": ["Gumon", "Xulosa", "Fikr manbayi", "Tartib"], "a": 1, "e": "Shuningdek, aksincha." },
     { "t": 39, "q": "Undalma qaysi kelishikda bo‘ladi?", "o": ["Tushum", "Bosh", "Jo‘nalish", "Qaratqich"], "a": 1, "e": "Gap bo‘lagi hisoblanmaydi." },
     { "t": 40, "q": "Ma’lumotnomada qaysi ibora bo‘ladi?", "o": ["«Sizni taklif qilamiz»", "«... so‘ralgan manzil uchun berildi»", "«Iltimos qilaman»", "«Tushuntirib beraman»"], "a": 1, "e": "Tashkilot beradi, muhr bilan." }
   ]

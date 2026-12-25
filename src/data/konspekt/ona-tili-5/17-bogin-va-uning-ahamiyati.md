@@ -17,7 +17,7 @@ slug: "17-bogin-va-uning-ahamiyati"
 - Bo‘g‘in **unli tovush asosida** hosil bo‘ladi: so‘zda **nechta unli bo‘lsa, shuncha bo‘g‘in** bo‘ladi: mak-tab-ga (3 bo‘g‘in).
 
 ## Bo‘g‘in turlari
-- **Ochiq bo‘g‘in** – unli bilan tugaydi: *U-*mar.
+- **Ochiq bo‘g‘in** – unli bilan tugaydi: *U*-mar.
 - **Yopiq bo‘g‘in** – undosh bilan tugaydi: U-mar.
 - Misol: za-mon-lar-da.
 

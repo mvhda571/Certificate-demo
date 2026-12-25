@@ -19,7 +19,7 @@ slug: 25-yonma-yon-kelgan-unlilar-talaffuzi-va-imlosi
 
 ## Верное написание
 - taassurot, taajjub, taalluqli, muallaq, mudofaa, murojaat, muallif, muovin, muolaja, muattar
-- muallif, ta’mil, geolog, doira, shoira, joiz, maosh, muammo, maorif, tabiiy, manfaat, ziroat, inshoot
+- ta’mil, geolog, doira, shoira, joiz, maosh, muammo, maorif, tabiiy, manfaat, ziroat, inshoot
 
 ## Как запомнить
 **Говорим ma’lim — пишем muallim; говорим sog‘at — пишем soat.**

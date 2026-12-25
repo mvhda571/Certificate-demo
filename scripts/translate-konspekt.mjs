@@ -121,6 +121,8 @@ export function normalizeTranslation(source, translated) {
 
 const sections = (text) => (text.match(/^## .+$/gm) || []).length;
 const formulas = (text) => (text.match(/\$\$[\s\S]+?\$\$|\$[^$\n]+\$/g) || []).sort();
+// Inglizcha minglik vergul ham son ichida: 6,600 = 6600.
+const joinThousands = (text) => text.replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
 const numbers = (text) => (text.match(/\d{2,}/g) || []).sort();
 const sameList = (a, b) => a.length === b.length && a.every((item, index) => item === b[index]);
 
@@ -142,7 +144,7 @@ export function validateTranslation(source, translated) {
     const translatedSections = sections(text);
     if (translatedSections < sourceSections - 1 || translatedSections > sourceSections) warnings.push(`${name}: bo'limlar soni ${sourceSections} → ${translatedSections}`);
     if (!sameList(formulas(original), formulas(text))) warnings.push(`${name}: KaTeX formulalari farq qiladi`);
-    const lost = numbers(original).filter((value) => !text.includes(value));
+    const lost = numbers(original).filter((value) => !text.includes(value) && !joinThousands(text).includes(value));
     if (lost.length) warnings.push(`${name}: tarjimada yo'q raqamlar: ${[...new Set(lost)].slice(0, 6).join(', ')}`);
   }
   const checkQuestions = (label, sourceList = [], translatedList = []) => {

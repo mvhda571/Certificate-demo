@@ -10,11 +10,11 @@ slug: 24-orttirma-nisbat
 # Topic 24. Causative voice
 
 ## Main idea
-**Causative voice** — the action is performed **by another person under the influence** of the doer; suffixes: **-t, -dir (-tir), -giz (-kiz), -qiz (-g‘iz), -gaz, -ir, -ar, -iz**. (Textbook: pp. 47–48)
+**Causative voice** — the action is performed **by another person under the influence** of the doer; suffixes: **-t, -dir (-tir), -giz (-kiz), -qiz (-g‘iz), -gaz, -ir, -ar, -iz, -sat**. (Textbook: pp. 47–48)
 
 ## Rule
 - The verb form denoting an action or state performed **by another person or thing under the influence** of the doer – the **causative voice**.
-- Suffixes: **-t, -dir (-tir), -giz (-kiz), -qiz (-g‘iz), -gaz (-kaz, -qaz), -ir, -ar, -iz**.
+- Suffixes: **-t, -dir (-tir), -giz (-kiz), -qiz (-g‘iz), -gaz (-kaz, -qaz), -ir, -ar, -iz, -sat**.
 
 ## Examples
 - o‘s → o‘stir, yoz → yozdir, ket → ketkiz, qol → qoldir, to‘y → to‘ydir, yot → yotqiz, o‘t → o‘tkaz, ko‘r → ko‘rsat.

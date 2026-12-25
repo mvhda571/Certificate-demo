@@ -18,7 +18,7 @@ Ways of forming derived adverbs:
 1. Adding an affix: do‘stona, yangicha;
 2. Using a stem in a **pair**: erta-indin, kecha-kunduz;
 3. **Repeating** the stem: birma-bir, yonma-yon;
-4. **Joining** two stems: bugun, hozir.
+4. **Joining** two stems: bugun.
 
 By structure: **simple, compound, paired and repeated** adverbs.
 

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { HiX } from 'react-icons/hi'
-import { curriculumInfo } from '../data/konspekt'
+import { courseSubject, curriculumInfo, konspektCourses } from '../data/konspekt'
 import { curriculumUrl, useContent } from '../hooks/useContent'
 import { useHistoryGrades } from '../hooks/useHistoryGrades'
 import { curriculum } from '../data/curriculum'
@@ -19,6 +19,8 @@ function resolveCourse(pathname, loaded, historyGrades) {
   const gradeMatch = gradeOf(pathname)
   if (gradeMatch) {
     const [subject, grade] = gradeMatch
+    // Konspekt kursining o'z oraliq va yakuniy testi bor.
+    if (Object.values(konspektCourses).some(entry => courseSubject(entry) === subject && entry.grade === grade)) return null
     const data = subject === 'tarix' ? historyGrades[grade] : loaded
     return data?.lessons?.length ? { subjectKey: `${subject}-${grade}`, lessons: data.lessons, accent: accents[subject] } : null
   }

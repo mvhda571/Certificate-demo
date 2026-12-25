@@ -14,7 +14,7 @@ slug: "22-ayrim-unlilar-imlosi-a-va-o-unlilarining-talaffuzi-va-imlosi"
 
 ## Qoida
 - **A** tovushi zamon, hamon, baho, jahongir kabi so‘zlarda **o kabi aytiladi**, lekin **a yoziladi**.
-- **O** tovushi: Pomir, okean, konsert so‘zlarida **a** kabi,; tonna, orden so‘zlarida **o‘** kabi aytilsa ham, **o yoziladi**.
+- **O** tovushi: Pomir, okean, konsert so‘zlarida **a** kabi; tonna, orden so‘zlarida **o‘** kabi aytilsa ham, **o yoziladi**.
 - Termos, tormoz, direktor kabi so‘zlarning oxirgi bo‘g‘ini **i ga moyil** aytilsa ham, **o yoziladi**.
 
 ## To‘g‘ri yozilish namunalari

@@ -583,7 +583,7 @@
     ["«Erkin Vohidov» familiyasi qanday yasalgan?", "Vohid + -ov."],
     ["«Zulfiya Isroilova» familiyasi qanday yasalgan?", "Isroil + -ova."],
     ["«Usmon Nosir» da familiya qanday?", "Otasining ismi."],
-    ["-yev qo‘shimchasi qachon qo‘shiladi?", "Ot ismi unli bilan tugasa (masalan, Yahyoyev)."],
+    ["-yev qo‘shimchasi qachon qo‘shiladi?", "Ota ismi unli bilan tugasa (masalan, Yahyoyev)."],
     ["Taxallus atoqli otmi?", "Ha."],
     ["Shaxs nomlari qaysi so‘roqqa javob beradi?", "Kim?"],
     ["Joy nomlari atoqli otmi?", "Ha."],
@@ -612,7 +612,7 @@
     ["Joy nomlari qaysi so‘roqqa javob beradi?", "Qayer?"],
     ["«Volga bo‘yi» deb ajratib yozish to‘g‘rimi?", "Yo‘q, Volgabo‘yi."],
     ["Toponim so‘zi qaysi tildan?", "Yunon tilidan."],
-    ["Joy nomlari atoqli otning qaysi turi?", "Joy nomlari."],
+    ["Joy nomlari atoqli otning qaysi turi?", "Toponimlar."],
     ["«Qo‘shma» so‘zi AQSh nomida qanday yoziladi?", "Bosh harf bilan (Qo‘shma)."]
   ],
   "64": [

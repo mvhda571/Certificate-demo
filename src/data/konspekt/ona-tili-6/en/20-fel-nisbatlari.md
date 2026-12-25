@@ -26,7 +26,7 @@ Verb forms that show **to what degree the doer takes part** in the action are **
 | **Reciprocal** | there is more than one doer | supurishdi |
 
 ## Memory trick
-**Supurdi — supurindi? — supurildi — supurtirdi — supurishdi** (5 voices).
+**Supurdi — supurindi — supurildi — supurtirdi — supurishdi** (5 voices).
 
 ## Review questions
 1. How many voices does the verb have?

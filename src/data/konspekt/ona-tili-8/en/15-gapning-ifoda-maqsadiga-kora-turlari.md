@@ -15,7 +15,7 @@ By purpose of expression sentences are **declarative** (full stop), **interrogat
 ## Rule
 | Purpose | Type of sentence | Punctuation mark | Example |
 |---|---|---|---|
-| To inform | **declarative** | full stop | Kitob — bilim manbai. ("A book is a source of knowledge.") |
+| To inform | **declarative** | full stop | Kitob — bilim manbayi. ("A book is a source of knowledge.") |
 | To ask, to find out | **interrogative** | question mark | Kitobni o‘qidingmi? ("Have you read the book?") |
 | To order, to urge | **imperative** | full stop or exclamation mark | Kitobni o‘qi! ("Read the book!") |
 | To wish | **optative** | full stop or exclamation mark | Qani endi, ko‘p kitob o‘qisam! ("If only I could read many books!") |

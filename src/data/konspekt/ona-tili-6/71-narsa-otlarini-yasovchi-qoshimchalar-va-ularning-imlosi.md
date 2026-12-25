@@ -17,8 +17,8 @@ Narsa otlari **-gich, -gi, -k (-q), -oq, -(i)ndi, -ma, -don** qo‘shimchalari b
 |---|---|
 | -gich (-qich, -kich, -g‘ich) | supurgich, qirg‘ich, kesgich |
 | -gi (-qi, -ki, -g‘i) | supurgi, suzgi, chizg‘i |
-| -k, -q | elak, qo‘shiq, bo‘yoq |
-| -oq | qishloq, o‘ynoq |
+| -k, -q | elak, qo‘shiq, bo‘yoq, qishloq |
+| -oq | o‘roq |
 | -(i)ndi | supurindi, qirindi, chiqindi |
 | -ma | qovurma, suzma, tugma |
 | -don | qalamdon, guldon, choydon |

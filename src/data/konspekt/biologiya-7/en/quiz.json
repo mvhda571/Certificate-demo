@@ -255,7 +255,7 @@
   {"q":"What is respiration without oxygen called?","o":["Photosynthesis","Transpiration","Aerobic","Anaerobic"],"a":3,"e":"Aerobic — with oxygen."},
   {"q":"Which organism respires anaerobically?","o":["Wheat","A parasitic worm","An apple tree","A cat"],"a":1,"e":"Anaerobes: fermenting bacteria, parasitic worms."},
   {"q":"What happens to energy during respiration?","o":["It disappears","It is released","It does not change","It is stored"],"a":1,"e":"In photosynthesis it is stored."},
-  {"q":"Which seed respires most slowly?","o":["A young leaf","A growing root","A germinating seed","A dry seed"],"a":3,"e":"A dry seed respires very slowly."},
+  {"q":"Which of these respires most slowly?","o":["A young leaf","A growing root","A germinating seed","A dry seed"],"a":3,"e":"A dry seed respires very slowly."},
   {"q":"How does a root breathe?","o":["From soil air","Through stomata","From air coming from the leaves","It does not breathe"],"a":0,"e":"The root takes in soil air."},
   {"q":"Why does a farmer loosen the soil?","o":["So that the soil warms up","So that insects multiply","So that air reaches the roots","So that water evaporates"],"a":2,"e":"A root breathes too."},
   {"q":"Why does a candle under a jar with a plant in light not go out?","o":["The candle is strong","There is much air in the jar","The plant gives off oxygen in photosynthesis","The plant gives off CO₂"],"a":2,"e":"Oxygen keeps the flame burning."},

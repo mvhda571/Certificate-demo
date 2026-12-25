@@ -2,6 +2,8 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 
 ## Joriy holat (2026-12-25)
 
+**2026-12-25 (matn xatolari, tutor aniqligi, narx; main'da, saytga hali chiqmagan):** (1) `TRANSLATION_PROGRESS.md` dagi manba xatolari uz/ru/en'da tuzatildi; darslikda shunday bo'lganlari ataylab qoldirildi (ro'yxati o'sha faylda). (2) `fix/tutor-accuracy` qo'shildi: konspekt javobi 0.3 haroratda, `server/tutor/mistakeFilter.mjs` konspektda yo'q ✅ shakllarni kesadi. (3) Standart narx 39 000 so'm; serverda `PAYMENTS_PREMIUM_PRICE_SOM` berilgan bo'lsa, o'sha ustun turadi. (4) Konspekt kursi bor sinflarda eski «Bosqich testlari» paneli chiqmaydi. `feat/server-scoring-referrals` eskirgan (main'da o'z tizimi bor), qo'shilmaydi.
+
 **2026-12-25 (hammasi main'da, saytga hali chiqmagan):** `fix/reklama-oldidan` va `feat/cert-10-variant` main'ga qo'shildi. (1) Fizika va kimyo mock'lari: `scripts/cert/extra-science.mjs` — har o'rinda kamida 2–3 xil savol turi; dastlabki 3 variantda faqat soni bilan farq qiladigan savollar fizikada 61 → 0, kimyoda 47 → 9. Boshqa fanlar o'zgarmagan. (2) Ro'yxatdan o'tmasdan 5 ta savol: landing → `DemoTest.jsx`, `GET/POST /api/tests/demo`, `server/content/demo.mjs` (har fanning oxirgi variantidan doim bir xil 5 ta savol; hech narsa saqlanmaydi). (3) Email kodi (Brevo, bepul 300 xat/kun): `server/platform/mailer.mjs`, `emailVerify.mjs`, `POST /api/auth/verify`, `VerifyEmail.jsx`, jadval `app_email_codes` (migratsiya 022, server o'zi ham yaratadi). `BREVO_API_KEY` va `EMAIL_FROM` env'lari yozilmaguncha O'CHIQ. Yoqilganda faqat yangi, onboarding'dan o'tmagan lokal akkauntdan so'raladi (`needsEmailCode`, `access.mjs`); Google va eski o'quvchilarga ta'sir qilmaydi. Xat ketmasa (limit, sozlama) o'quvchi tasdiqsiz o'tadi. Parolni tiklash kodi ham emailga boradi. Tekshirilgan: 225 test, lint, build, lokal Postgres + Chrome 390 px (Brevo soxta). Sinalmagan: haqiqiy Brevo xati, production, fizika/kimyo o'qituvchisi ko'rigi. KEYINGI QADAM (egasi): Brevo'da akkaunt va domen (DNS), Netlify Functions env, repo'ni private qilish, production'ga `npm run db:migrate` (018–022), bitta deploy.
 
 **2026-12-25 (reklama oldidan tuzatishlar, main'da, saytga hali chiqmagan):** (1) Test qoralamasi: `src/utils/examDraft.js` savol va javoblarni localStorage'da saqlaydi, `ServerExam` shu testni tiklaydi, `/tests` da «Davom ettirish»; vaqt serverda to'xtamaydi. Yakunlash va chiqish tasdiq so'raydi. (2) Mavzular, oraliq va yakuniy testlar ketma-ket qulflanmaydi; 70% faqat mavzuni «yakunlangan» qiladi. (3) Parol kamida 8 belgi (`PASSWORD_MIN_LENGTH`). Parolni tiklash: `POST /api/auth/reset`, `server/platform/passwordReset.mjs`, kod ulangan Telegram'ga boradi (10 daqiqa, 5 urinish), jadval `app_password_resets` (migratsiya 021, server o'zi ham yaratadi). (4) Bosh sahifada shaxsiy reja: `StudyPlanCard`, `src/utils/studyPlan.js`. Onboarding'dan «Ingliz tili» olib tashlandi. (5) Obuna, mock tanlash sahifalari uz/ru/en (`sub`, `mock`, `examUi`, `plan`, `reset` bloklari); Pro darsliklar Standart obunaga kirishi yozildi. (6) Xatolar daftarida o'quvchi javobi sahifa yangilangach ham saqlanadi (`mistakes` da `selectedText`, `back`), to'g'ri yechilgan savol qaytib chiqmaydi. (7) Daraja chegaralari 75 ballik shkalada ekani yozildi, hisob o'zgarmadi. (8) Telefonda o'ng chekka, sarlavha va yurak laboratoriyasi kadri. Tekshirilgan: 219 test, lint, build, lokal Postgres + Chrome 390 px. Sinalmagan: haqiqiy Telegram, haqiqiy telefon, production baza. QOLDI: repo'ni private qilish, production'ga `npm run db:migrate` (018–021), oferta/maxfiylik/qaytarish matni, (qolgani yuqorida).
@@ -105,13 +107,15 @@ Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testla
 
 ## AI Tutor — holat (eski)
 
-**Branch:** `feat/ai-tutor` (`feat/ona-tili-10-11` ustidan ochilgan, GitHub'ga push qilingan).
+**Holat:** AI Tutor `main` ga qo'shilgan (PR #1) va https://certificate-demoo.netlify.app da ishlayapti.
+**Joriy branch:** `fix/tutor-accuracy` (`main` dan) — konspekt misollarining aniqligi.
 **Hosting:** Netlify (asosiy). Vercel fayllari (`api/*.js`, `vercel.json`) ham saqlangan.
-**Oxirgi commit:** `feat(tutor): Netlify functions support` — aniq hash uchun `git log -1 feat/ai-tutor`.
+**Oxirgi commit:** `fix(tutor): copy konspekt examples exactly` — aniq hash uchun `git log -1 fix/tutor-accuracy`.
 
 ### Tayyor
 - `/tutor` sahifasi: Groq (`openai/gpt-oss-120b`), oqimli javob, KaTeX formulalar, javob ostida model nomi.
 - Konspekt RAG: `src/data/konspekt/**/*.md` dan mos faylning to'liq matni (≤6000 belgi); aloqasiz savollarga konspekt berilmaydi.
+- Konspekt aniqligi: konspekt bo'lsa temperature 0.3 (`TUTOR_TEMPERATURE_NOTES`), aks holda 0.5 (`TUTOR_TEMPERATURE`); "Imlo"/"Eslab qolish" bo'limlari alohida beriladi; "Ko'p uchraydigan xato" ❌ → ✅ formatida; server ✅ shakli konspektda aynan bo'lmagan yoki ❌ bilan bir xil qatorlarni o'quvchiga yubormaydi (`server/tutor/mistakeFilter.mjs`, logda `[tutor] konspektga mos kelmagan xato qatorlari olib tashlandi`).
 - Internetdan izlash: gpt-oss `browser_search`; 【N】 belgilari manba havolasiga aylanadi, takrorlanganlari qisqaradi; qidiruv imkonsiz bo'lsa ogohlantirish.
 - Suhbatlar tarixi (localStorage, 30 suhbat × 100 xabar), qidiruv, nomini o'zgartirish, o'chirish; mobil uchun drawer va bottom sheet.
 - Rasmli savol (3 tagacha, brauzerda siqiladi) → `qwen/qwen3.8-27b`; rasmlar localStorage'ga yozilmaydi.
@@ -136,7 +140,11 @@ Kod: `server/telegram/*`, funksiyalar `netlify/functions/telegram-*.mjs`, testla
 - Groq bepul tarifi: 8000 token/daqiqa; internet qidiruvi buni tez tugatadi.
 - Brauzerlarda odatda o'zbekcha ovoz yo'q — o'zbekcha javoblarda "Bu tilda ovoz mavjud emas".
 
+### Hal qilinganlar
+- Upstash read-only token muammosi hal qilindi (endi yozish huquqi bor token ishlatiladi).
+
 ### Mening (egasining) qilishim kerak bo'lgan ishlar
+0. Google OAuth ilovasi hozircha **Testing** holatida — faqat qo'shilgan test foydalanuvchilar kira oladi. Hammaga ochish uchun: Google Cloud Console → Google Auth Platform → **Branding** (app home page, privacy policy havolasi, authorized domain `certificate-demoo.netlify.app` / `netlify.app`) ni to'ldirish → **Audience** → **Publish app**.
 1. Lokal `.env` da: `GROQ_SEARCH_MODEL=openai/gpt-oss-120b` (hozirgi `groq/compound` bu kalitda mavjud emas).
 2. Hosting'da env o'zgaruvchilari (qiymatlarini repoga yozmang):
    - majburiy: `GROQ_API_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `VITE_GOOGLE_CLIENT_ID` (yoki `GOOGLE_CLIENT_ID`);

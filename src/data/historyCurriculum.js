@@ -2,7 +2,7 @@ import historyPdfNotes from './historyPdfNotes.json'
 
 // Darslik PDF'i asosidagi eski tarix darslari (faqat konspekt: avtomatik yasalgan testlar noto'g'ri bo'lgani uchun olib tashlandi). 6–11-sinflar konspekt kurslariga o'tgan (./konspekt), bu yerda faqat 5-sinf qoldi.
 const grades = {
-  5: { period: 'Tarixdan hikoyalar', count: 52 },
+  5: { period: 'Tarixdan hikoyalar', count: 49 },
 }
 
 const buildGrades = (notes = {}, period) => Object.fromEntries(Object.entries(grades).map(([grade, data]) => {

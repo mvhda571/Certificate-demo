@@ -1,7 +1,7 @@
 {
   "midterm": [
     { "t": 1, "q": "Ilmiy adabiyotda olim qanday bo‘lishi shart?", "o": ["Hissiyotli", "Xolis", "Ramziy", "Hajviy"], "a": 1, "e": "Ijodkor esa xolis emas — tuyg‘usini o‘quvchiga «yuqtiradi»." },
-    { "t": 1, "q": "Ilohiy kitoblarga ko‘ra olam qaysi so‘z bilan yaratilgan?", "o": ["«Bo‘l!» («Kun!»)", "«Yur!»", "«Nur!»", "«Ilm!»"], "a": 0, "e": "Darslikda «Yaral!» (arabcha «Kun!») deyiladi." },
+    { "t": 1, "q": "Ilohiy kitoblarga ko‘ra olam qaysi so‘z bilan yaratilgan?", "o": ["«Yaral!» («Kun!»)", "«Yur!»", "«Nur!»", "«Ilm!»"], "a": 0, "e": "Darslikda «Yaral!» (arabcha «Kun!») deyiladi." },
     { "t": 2, "q": "Hamza qaysi harakat yo‘liga kirgan?", "o": ["Tasavvuf", "Jadidchilik", "Xalq og‘zaki ijodi", "Sho‘rochilik"], "a": 1, "e": "1907-yildagi Qashqar safaridan so‘ng." },
     { "t": 2, "q": "«Dardiga darmon istamas»da qaysi illat qoloqlik sababi sifatida ko‘rsatilmagan?", "o": ["Johillik", "Ta’magirlik", "Befarqlik", "Ilmga haddan ziyod berilish"], "a": 3, "e": "Aksincha, ilm-irfonga intilmaslik sabab qilib ko‘rsatiladi." },
     { "t": 3, "q": "Adabiyotning tarbiyaviy vazifalaridan biri qaysi?", "o": ["Sezimlarni noziklashtirish", "Raqamlarni yodlatish", "Qonun chiqarish", "Savdo o‘rgatish"], "a": 0, "e": "Adabiyot so‘zdan ta’sirlanish tuyg‘usini tarbiyalaydi." },

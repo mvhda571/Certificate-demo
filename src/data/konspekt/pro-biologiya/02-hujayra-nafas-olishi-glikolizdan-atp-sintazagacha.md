@@ -31,7 +31,7 @@ Glukoza energiyasi birdaniga emas, bosqichma-bosqich ajraladi. ATP ning katta qi
 
 **2-masala.** 7 mol glukoza parchalandi, 2 moli to‘liq, 5 moli chala (sut kislotagacha). ATP? **Yechim.** 2·38 + 5·2 = **86 mol**.
 
-**3-masala.** Dissimilatsiyada 6 mol sut kislota va 12 mol CO₂ hosil bo‘ldi. Jami glukoza? **Yechim.** Chala: 6/2 = 3 mol. To‘liq: 12/6 = 2 mol. Jami **5 mol**; ATP = 3·2 + 2·38 = 82 mol.
+**3-masala.** Dissimilyatsiyada 6 mol sut kislota va 12 mol CO₂ hosil bo‘ldi. Jami glukoza? **Yechim.** Chala: 6/2 = 3 mol. To‘liq: 12/6 = 2 mol. Jami **5 mol**; ATP = 3·2 + 2·38 = 82 mol.
 
 ## Ko‘p uchraydigan xato
 Kislorodli bosqichni 38 ATP deyish. 36 — mitoxondriyadagi bosqich, 38 — glikoliz bilan birga.

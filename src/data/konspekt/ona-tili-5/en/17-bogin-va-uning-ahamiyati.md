@@ -17,7 +17,7 @@ A **syllable** is the sound(s) pronounced with one push of air; a word has **as 
 - A syllable is formed **around a vowel sound**: a word has **as many syllables as it has vowels**: mak-tab-ga (3 syllables).
 
 ## Types of syllables
-- **Open syllable** – ends in a vowel: *U-*mar.
+- **Open syllable** – ends in a vowel: *U*-mar.
 - **Closed syllable** – ends in a consonant: U-mar.
 - Example: za-mon-lar-da.
 

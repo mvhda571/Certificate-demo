@@ -26,4 +26,4 @@ slug: "42-chiziqcha-bilan-yozish"
 
 ## Takrorlash uchun savollar
 1. Qaysi yuklamalar chiziqcha bilan yoziladi?
-2. “Oy-u kun” nega chiziqcha bilan yoziladi?
+2. “Oy-u quyosh” nega chiziqcha bilan yoziladi?

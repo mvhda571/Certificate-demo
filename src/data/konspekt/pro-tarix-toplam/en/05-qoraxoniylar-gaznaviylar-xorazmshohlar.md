@@ -13,7 +13,7 @@ slug: "05-qoraxoniylar-gaznaviylar-xorazmshohlar"
 
 **What were the years of the reign of …?**
 
-- **Mahmud of Ghazni:** 998–1030
+- **Mahmud of Ghazni:** 997–1030
 - **Takash:** 1172–1200
 - **Alauddin Muhammad:** 1200–1220
 - **Jaloliddin Manguberdi:** 1220–1231

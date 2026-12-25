@@ -14,7 +14,7 @@ The most important source on Jaloliddin is the work of his secretary **Nasavi**.
 
 ## Explanation
 **Sources:**
-- **Shihabiddin Nasavi** — the owner of a fortress in the region of Nisa. **In 1224** he entered Jaloliddin’s service and stayed with him until 1231. **In 1241** he wrote “The Life of Sultan Jaloliddin Manguberdi” — the most reliable source.
+- **Shihabiddin Nasavi** — the owner of a fortress in the region of Nisa. **In 1224** he entered Jaloliddin’s service and stayed with him until 1231. **In 1241** he began to write “The Life of Sultan Jaloliddin Manguberdi” — the most reliable source.
 - **Ibn al-Athir** — the work “Al-Kamil fi’t-tarikh” (events from the spread of Islam to 1231).
 - There are also the works of Juvayni and Rashid ad-Din.
 **In the years of independence:** the **800th anniversary** of Jaloliddin’s birth was widely celebrated **in 1999**. A monument was set up in Urgench, the **order “Jaloliddin Manguberdi”** was established, and films and dastans were created.

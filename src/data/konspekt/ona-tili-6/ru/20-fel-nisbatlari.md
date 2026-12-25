@@ -26,7 +26,7 @@ slug: 20-fel-nisbatlari
 | **Взаимно-совместный** | исполнителей больше одного | supurishdi |
 
 ## Как запомнить
-**Supurdi — supurindi? — supurildi — supurtirdi — supurishdi** (5 залогов).
+**Supurdi — supurindi — supurildi — supurtirdi — supurishdi** (5 залогов).
 
 ## Вопросы для повторения
 1. Сколько залогов у глагола?

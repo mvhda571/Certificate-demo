@@ -15,9 +15,9 @@ slug: 101-ravish-yasovchi-qoshimchalar
 ## Правило
 | Аффикс | Примеры |
 |---|---|
-| -cha | o‘zbekcha, yangicha, bolalarcha |
+| -cha | o‘zbekcha, yangicha |
 | -lab | qishlab, oylab, kunlab |
-| -larcha | mardlarcha, do‘stlarcha |
+| -larcha | mardlarcha, do‘stlarcha, bolalarcha |
 | -ona | do‘stona, qahramonona |
 | -an | tasodifan, majburan |
 | -chasiga | yangichasiga, eskichasiga |

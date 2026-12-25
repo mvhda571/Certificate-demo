@@ -19,7 +19,7 @@ Yonma-yon kelgan unlilar asosan **o‘zlashma** so‘zlarda uchraydi; og‘zaki 
 
 ## To‘g‘ri yozilish
 - taassurot, taajjub, taalluqli, muallaq, mudofaa, murojaat, muallif, muovin, muolaja, muattar
-- muallif, ta’mil, geolog, doira, shoira, joiz, maosh, muammo, maorif, tabiiy, manfaat, ziroat, inshoot
+- ta’mil, geolog, doira, shoira, joiz, maosh, muammo, maorif, tabiiy, manfaat, ziroat, inshoot
 
 ## Eslab qolish hiylasi
 **Ma’lim deymiz — muallim yozamiz; sog‘at deymiz — soat yozamiz.**

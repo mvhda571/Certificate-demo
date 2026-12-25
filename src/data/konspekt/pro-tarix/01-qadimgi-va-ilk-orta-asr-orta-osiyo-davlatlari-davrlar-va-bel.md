@@ -31,7 +31,7 @@ Davlatlar almashinuvini sanalar zanjiri sifatida emas, "kim kimning o‘rniga ke
 ## Chuqurlashtirilgan
 - **Kanishka hukmronligi sanasi** bahsli: darsliklarda 78–123-yillar uchraydi, ko‘p zamonaviy tadqiqotchilar boshlanishini 127-yil deb hisoblaydi. Testda darslikdagi sanani tanlang.
 - **Arablar davri:** Qutayba ibn Muslim yurishlari 705–715; Buxoro 709, Xorazm va Samarqand 712. **Muqanna** qo‘zg‘oloni VIII asrning 70–80-yillarida.
-- **IX–XII asrlar:** Ismoil Somoniy (892–907) markazlashgan boshqaruv — devonlar tizimini mustahkamladi. 999-yilda Qoraxoniylar Buxoroni egalladi. Mahmud G‘aznaviy hukmronligi 998–1030.
+- **IX–XII asrlar:** Ismoil Somoniy (892–907) markazlashgan boshqaruv — devonlar tizimini mustahkamladi. 999-yilda Qoraxoniylar Buxoroni egalladi. Mahmud G‘aznaviy hukmronligi 997–1030.
 - **Xorazmshohlar:** Takash (1172–1200), Alovuddin Muhammad (1200–1220), Jaloliddin (1220–1231). Mo‘g‘ul bosqini 1219-yilda boshlandi.
 
 ## Misollar va masalalar

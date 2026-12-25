@@ -15,7 +15,7 @@
     ["«Uyda» qanday ma’no?", "O‘rin."],
     ["O‘rin-payt kelishigi qanday ma’nolarni bildiradi?", "O‘rin va payt."],
     ["«Darsda» qaysi kelishikda?", "O‘rin-payt kelishigida."],
-    ["-da qo‘shimchasi jarangsiz undoshdan keyin qanday yoziladi?", "-da (asliday)."],
+    ["-da qo‘shimchasi jarangsiz undoshdan keyin qanday yoziladi?", "-da (o‘zgarmaydi)."],
     ["«Kitobda» qanday yoziladi?", "Kitobda."],
     ["«Ertalab maktabda bo‘laman» da o‘rin holi?", "Maktabda."],
     ["«Yozda» qanday bo‘lak?", "Payt holi."],
@@ -129,7 +129,7 @@
     ["«Qoidaga muvofiq» da ko‘makchi qaysi kelishikni talab qiladi?", "Jo‘nalish."],
     ["«Vatan haqida» da ko‘makchi ma’nosi?", "Mavzu."],
     ["«Shamol tufayli» da ko‘makchi ma’nosi?", "Sabab."],
-    ["«Kechgacha qadar» da ko‘makchi ma’nosi?", "Chegara."]
+    ["«Kechga qadar» da ko‘makchi ma’nosi?", "Chegara."]
   ],
   "27": [
     ["Bog‘lovchilar nima?", "Gap bo‘laklari yoki sodda gaplarni bog‘lovchi yordamchi so‘zlar."],

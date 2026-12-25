@@ -32,7 +32,7 @@ slug: "104-asosiy-atamalar-lugati"
 | **Ravishdosh** | fe’lning ravishga xoslangan shakli |
 | **Qo‘shimcha** | so‘zning asos qismisiz qo‘llanmaydigan, faqat asosga qo‘shilib, unga yangi yoki qo‘shimcha ma’no beradigan, shuningdek, so‘zlarni bog‘lash uchun xizmat qiladigan qism |
 | **Shakl yasovchi qo‘shimcha** | asosga qo‘shilib, uning ma’nosiga qo‘shimcha ma’no yuklash yoki o‘zi qo‘shilayotgan so‘zni boshqa so‘zga bog‘lash vazifasini bajaruvchi qo‘shimcha |
-| **To‘plam** | o‘rganish uchun olingan turli narsa, voqeahodisalar yig‘indisi |
+| **To‘plam** | o‘rganish uchun olingan turli narsa, voqea-hodisalar yig‘indisi |
 | **Tasnif** | to‘plamni o‘xshash va farqli belgilari asosida ichki guruhlarga bo‘lish |
 | **So‘z turkumlari** | so‘zlarning so‘rog‘i va qanday umumlashgan ma’no ifodalashiga ko‘ra guruhlarga bo‘linishi |
 | **Harakat fe’llari** | shaxs va narsalarning jismoniy harakati natijasida ro‘y bergan harakatni ifodalovchi fe’llar |
@@ -44,9 +44,9 @@ slug: "104-asosiy-atamalar-lugati"
 | **Atoqli ot** | bir shaxs, narsa yoki joyga atab qo‘yilgan nomlar |
 | **Mavhum ot** | sezgi a’zolarimiz orqali bilishimiz mumkin bo‘lmagan, tafakkur va tasavvur orqali idrok qilinadigan otlar |
 | **Fe’lning munosabat shakllari** | fe’l asoslariga qo‘shilib, gapda kesim vazifasida qo‘llanishiga xoslovchi shakllar |
-| **Zamon shakllari** | fe’l asosidan anglashilgan harakatholatning uch zamondan biriga mansubligini bildiruvchi shakllar |
+| **Zamon shakllari** | fe’l asosidan anglashilgan harakat-holatning uch zamondan biriga mansubligini bildiruvchi shakllar |
 | **Mayl shakllari** | fe’l asosidan anglashilgan harakat-holat haqidagi xabar, buyruq-istak, shart ma’nolarini ifodalovchi fe’l shakllari |
-| **Shaxs-son qo‘shimchalari** | fe’ldan anglashilgan harakatholatning bajaruvchi shaxsini bildirib, fe’lni kesim sifatida shakllantiruvchi va ega bilan bog‘lab keluvchi shakllar |
+| **Shaxs-son qo‘shimchalari** | fe’ldan anglashilgan harakat-holatning bajaruvchi shaxsini bildirib, fe’lni kesim sifatida shakllantiruvchi va ega bilan bog‘lab keluvchi shakllar |
 | **Turdosh ot** | bir turdagi narsalarning umumiy nomini bildiruvchi ot |
 | **Aniq ot** | sezgi a’zolarimiz orqali bilishimiz mumkin bo‘lgan narsa, shaxs, o‘rin-joy nomlarini bildiruvchi ot |
 | **Morfologiya** | so‘zlarning grammatik ma’nolari va grammatik shakllarini o‘rganuvchi tilshunoslik bo‘limi |

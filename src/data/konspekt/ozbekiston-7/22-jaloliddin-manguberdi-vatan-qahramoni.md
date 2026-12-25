@@ -14,7 +14,7 @@ Jaloliddin haqidagi eng muhim manba — uning kotibi **Nasaviy** asari. **1999-y
 
 ## Tushuntirish
 **Manbalar:**
-- **Shihobiddin Nasaviy** — Niso viloyatidagi qal’a sohibi. **1224-yilda** Jaloliddin xizmatiga kirib, 1231-yilgacha u bilan birga bo‘ldi. **1241-yilda** "Sulton Jaloliddin Manguberdi hayoti tavsifi" asarini yozdi — eng ishonchli manba.
+- **Shihobiddin Nasaviy** — Niso viloyatidagi qal’a sohibi. **1224-yilda** Jaloliddin xizmatiga kirib, 1231-yilgacha u bilan birga bo‘ldi. **1241-yilda** "Sulton Jaloliddin Manguberdi hayoti tavsifi" asarini yoza boshladi — eng ishonchli manba.
 - **Ibn al-Asir** — «Al-Komil fit-tarix» asari (Islom tarqalishidan 1231-yilgacha bo‘lgan voqealar).
 - Juvayniy, Rashididdin asarlari ham bor.
 

@@ -45,7 +45,7 @@ slug: "37-asosiy-atamalar-lugati"
 | **so‘roq va taajjub yuklamalari** | gapning mazmuniga so‘roq-taajjub ma’nosini yuklovchi yordamchi so‘zlar |
 | **ayiruv-chegaralov yuklamalari** | o‘zi qo‘shilayotgan so‘zning ma’nosini ayirib-chegaralab keluvchi yuklamalar |
 | **kuchaytiruv-ta’kid yuklamalari** | gapning ma’lum bir bo‘lagi yoki butun gap ma’nosini kuchaytirib, ta’kidlab keluvchi yuklamalar |
-| **o‘xshatish-qiyoslash yuklamalari** | so‘z yoki gapga o‘xshatishqiyoslash ma’nosini yuklovchi yordamchi so‘zlar |
+| **o‘xshatish-qiyoslash yuklamalari** | so‘z yoki gapga o‘xshatish-qiyoslash ma’nosini yuklovchi yordamchi so‘zlar |
 | **undov so‘zlar** | his-hayajon, buyruq-xitobni ifodalovchi so‘zlar |
 | **taqlid so‘zlar** | narsalarning tovushiga va holatiga taqlidni bildirgan so‘zlar |
 | **modal so‘zlar** | bayon qilinayotgan fikrga so‘zlovchining ishonch, gumon, quvonch, afsuslanish kabi munosabatlarini bildirgan so‘zlar |

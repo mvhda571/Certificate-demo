@@ -19,7 +19,7 @@ Adjacent vowels occur mainly in **borrowed** words; in speech they turn into one
 
 ## Correct spelling
 - taassurot, taajjub, taalluqli, muallaq, mudofaa, murojaat, muallif, muovin, muolaja, muattar
-- muallif, ta’mil, geolog, doira, shoira, joiz, maosh, muammo, maorif, tabiiy, manfaat, ziroat, inshoot
+- ta’mil, geolog, doira, shoira, joiz, maosh, muammo, maorif, tabiiy, manfaat, ziroat, inshoot
 
 ## Memory trick
 **We say ma’lim but write muallim; we say sog‘at but write soat.**

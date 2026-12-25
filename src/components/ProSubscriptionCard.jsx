@@ -80,7 +80,7 @@ export function SubscriptionPanel() {
   const request = info?.request
   const pending = request?.status === 'pending'
   const rejected = request?.status === 'rejected' && access.status !== 'paid'
-  const price = info?.priceSom ?? 30000
+  const price = info?.priceSom ?? 39000
   const days = info?.days ?? 30
 
   return <section className="space-y-4">

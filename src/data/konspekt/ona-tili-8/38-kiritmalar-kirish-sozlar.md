@@ -10,7 +10,7 @@ slug: "38-kiritmalar-kirish-sozlar"
 # 38-mavzu. Kiritmalar (kirish so‘zlar)
 
 ## Asosiy g‘oya
-**Kiritma** — gap bo‘laklari bilan aloqaga kirishmaydigan so‘z, birikma yoki gap; so‘zlovchi munosabati, fikr manbai, tartibi, xulosa yoki qo‘shimcha axborotni bildiradi; vergul, tire yoki qavs bilan ajratiladi. (Darslik: 91-dars, 124–128-betlar)
+**Kiritma** — gap bo‘laklari bilan aloqaga kirishmaydigan so‘z, birikma yoki gap; so‘zlovchi munosabati, fikr manbayi, tartibi, xulosa yoki qo‘shimcha axborotni bildiradi; vergul, tire yoki qavs bilan ajratiladi. (Darslik: 91-dars, 124–128-betlar)
 
 ## Qoida
 **Kiritma** — gap mazmuniga daxldor, lekin gapdagi biror bo‘lak bilan **hokim-tobelik aloqasiga kirmaydigan** so‘z, birikma yoki gap. Yozuvda **vergul, tire, ba’zan qavs** bilan, talaffuzda kichik to‘xtamlar bilan ajratiladi.

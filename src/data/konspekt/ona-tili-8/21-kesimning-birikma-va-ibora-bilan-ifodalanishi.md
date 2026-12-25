@@ -16,7 +16,7 @@ slug: "21-kesimning-birikma-va-ibora-bilan-ifodalanishi"
 **Kengaygan birikma** va **ibora** yaxlit holda **bitta gap bo‘lagi** bo‘ladi va ichida boshqa bo‘laklarga ajratilmaydi — shuning uchun ular **murakkab kesim** hisoblanadi:
 - *Dadam **qo‘li ochiq** edilar.* (ibora)
 - *Ular **besh kishidan iborat** edi.* (birikma)
-- *U **og‘zi qulog‘ida** keldi.*
+- *Uning **og‘zi qulog‘ida**.*
 
 ## Eslab qolish hiylasi
 **Dadam qo‘li ochiq edilar** — ibora-kesim.

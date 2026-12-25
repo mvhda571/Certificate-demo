@@ -30,7 +30,7 @@ In the story **“The Lion and the Durroj”** (“Sher bilan durroj”) the dur
 
 ## The content of the story
 1. In a thicket a fierce **lion**, to protect its cub from ants, carries it about **in its jaws**.
-2. When a **durroj** (a pheasant, a kind of pigeon) suddenly flutters up, the lion is startled and wounds the cub with its teeth.
+2. When a **durroj** (a bird related to the pheasant) suddenly flutters up, the lion is startled and wounds the cub with its teeth.
 3. The lion **makes friends** with the durroj: “do not frighten me, gladden me with your songs; if danger threatens you, I will save you”.
 4. The durroj flies about over the lion’s head but **cries false alarms**; the lion warns it, “Do not lie, it will end badly”, but the durroj does not listen.
 5. One day the durroj, caught in a hunter’s snare, cries in truth, **“Dod! Meni tutdilar!”** (“Help! They have caught me!”), but the lion thinks it is **another lie** and does not go to help — the durroj perishes.

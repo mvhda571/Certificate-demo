@@ -26,4 +26,4 @@ slug: 42-chiziqcha-bilan-yozish
 
 ## Review questions
 1. Which particles are written with a hyphen?
-2. Why is “Oy-u kun” written with a hyphen?
+2. Why is “Oy-u quyosh” written with a hyphen?

@@ -18,7 +18,7 @@ Yasama ravishlar hosil bo‘lish yo‘llari:
 1. Qo‘shimcha qo‘shish: do‘stona, yangicha;
 2. Asosni **juft** qo‘llash: erta-indin, kecha-kunduz;
 3. Asosni **takror** qo‘llash: birma-bir, yonma-yon;
-4. Ikki asosni **biriktirish**: bugun, hozir.
+4. Ikki asosni **biriktirish**: bugun.
 
 Tuzilishiga ko‘ra: **sodda, qo‘shma, juft, takroriy** ravishlar.
 

@@ -186,7 +186,7 @@
       { "q": "Uyushiq bo‘laklar qanday ohang bilan aytiladi?", "o": ["Izoh ohangi", "Sanash ohangi", "So‘roq ohangi", "Undov ohangi"], "a": 1, "e": "Ajratilgan bo‘lak — izoh ohangi." }
     ],
     "38": [
-      { "q": "«Birinchidan» kiritmasi nimani bildiradi?", "o": ["Gumon", "Fikr tartibi", "Fikr manbai", "Xulosa"], "a": 1, "e": "Ikkinchidan, avvalo." },
+      { "q": "«Birinchidan» kiritmasi nimani bildiradi?", "o": ["Gumon", "Fikr tartibi", "Fikr manbayi", "Xulosa"], "a": 1, "e": "Ikkinchidan, avvalo." },
       { "q": "Kiritma gap bo‘lagi bo‘ladimi?", "o": ["Ha", "Yo‘q", "Faqat ega", "Faqat hol"], "a": 1, "e": "Gap bo‘laklari bilan aloqaga kirishmaydi." },
       { "q": "Qo‘shimcha axborot beruvchi kiritma ko‘pincha nima bilan ajratiladi?", "o": ["Ikki nuqta", "Qavs", "Nuqta", "So‘roq"], "a": 1, "e": "(Men harbiy kiyimda edim)." }
     ],

@@ -455,7 +455,7 @@
   ["What meaning does «uyda» (\"at home\") have?","Place."],
   ["What meanings does the locative case express?","Place and time."],
   ["In which case is «darsda» (\"in class\")?","Locative."],
-  ["How is the ending -da written after a voiceless consonant?","-da (as in the base form)."],
+  ["How is the ending -da written after a voiceless consonant?","-da (it does not change)."],
   ["How is «kitobda» (\"in the book\") written?","Kitobda."],
   ["The adverbial of place in «Ertalab maktabda bo‘laman» (\"In the morning I will be at school\")?","Maktabda."],
   ["Which part of the sentence is «yozda» (\"in summer\")?","Adverbial of time."],
@@ -569,7 +569,7 @@
   ["Which case does the postposition in «qoidaga muvofiq» (\"according to the rule\") require?","Dative."],
   ["The meaning of the postposition in «Vatan haqida» (\"about the homeland\")?","Topic."],
   ["The meaning of the postposition in «shamol tufayli» (\"because of the wind\")?","Cause."],
-  ["The meaning of the postposition in «kechgacha qadar» (\"until evening\")?","Limit."]
+  ["The meaning of the postposition in «kechga qadar» (\"until evening\")?","Limit."]
  ],
  "27": [
   ["What are conjunctions?","Function words that link parts of a sentence or simple sentences."],
