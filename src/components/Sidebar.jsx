@@ -1,8 +1,12 @@
+import { useCallback, useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { getStreakWeek, STREAK_GOAL } from '../utils/streak'
 import { BrandLogo } from './BrandLogo'
+import { FaSnowflake } from 'react-icons/fa'
+import { FiCalendar } from 'react-icons/fi'
+import { StreakCalendar } from './StreakCalendar'
 import { MyNishon } from './nishon/MyNishon'
 import { ProCard } from './nishon/ProCard'
 import { adminNavItems, navItems } from '../data/navItems'
@@ -32,9 +36,14 @@ export function StreakCard({ className = '', compact = false }) {
   const streakValue = useUserStore(state => state.profile.streak)
   const lastStudyDate = useUserStore(state => state.profile.lastStudyDate)
   const celebration = useUserStore(state => state.streakCelebration)
-  const done = Math.min(STREAK_GOAL, useAwards()?.todayCorrect || 0)
+  const awards = useAwards()
+  const done = Math.min(STREAK_GOAL, awards?.todayCorrect || 0)
+  const [calendar, setCalendar] = useState(false)
+  const closeCalendar = useCallback(() => setCalendar(false), [])
+  const frozen = new Set(awards?.calendar?.frozen)
+  const studied = new Set(awards?.calendar?.done)
   const week = getStreakWeek(streakValue, lastStudyDate)
-  return <motion.div whileHover={{ y: -1 }} className={`shrink-0 rounded-2xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-500/10 dark:to-amber-500/5 ${compact ? 'p-4 [@media(max-height:900px)]:p-3' : 'p-4'} ${className}`}>
+  return <><motion.div whileHover={{ y: -1 }} className={`relative shrink-0 rounded-2xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-500/10 dark:to-amber-500/5 ${compact ? 'p-4 [@media(max-height:900px)]:p-3' : 'p-4'} ${className}`}>
     <div className="flex items-center gap-3">
       <motion.span
         key={celebration}
@@ -47,21 +56,26 @@ export function StreakCard({ className = '', compact = false }) {
         <p className="text-xs font-bold uppercase tracking-wider text-orange-600 dark:text-orange-300">{t('readingStreak')}</p>
         <p className={`mt-0.5 text-2xl font-black ${compact ? '[@media(max-height:900px)]:mt-0 [@media(max-height:900px)]:text-xl' : ''}`}>{t('days', { count: week.streak })}</p>
       </div>
-      {!compact && !week.studiedToday && <MyNishon mood="dam" className="-my-2 ml-auto mr-3 h-[72px] w-[61px] shrink-0"/>}
+      {/* Butun karta bosiladi: kalendar ochiladi */}
+      <button type="button" onClick={() => setCalendar(true)} aria-label={t('streakCal.open')} className="absolute inset-0 rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-orange-500"/>
+      <FiCalendar aria-hidden="true" className={`h-5 w-5 shrink-0 text-orange-600 dark:text-orange-300 ${!compact && !week.studiedToday ? 'order-last' : 'ml-auto'}`}/>
+      {!compact && !week.studiedToday && <MyNishon mood="dam" className="relative -my-2 ml-auto mr-1 h-[72px] w-[61px] shrink-0"/>}
     </div>
     <p className={`mt-1 text-xs text-slate-600 dark:text-slate-300 ${compact && week.studiedToday ? '[@media(max-height:900px)]:hidden' : ''}`}>{week.studiedToday ? t('streakDone') : t('streakPrompt', { goal: STREAK_GOAL, done })}</p>
     <div className={`grid grid-cols-7 gap-1.5 ${compact ? 'mt-4 [@media(max-height:900px)]:mt-2 [@media(max-height:900px)]:gap-1' : 'mt-4'}`} aria-label={t('streakWeek')}>
       {week.days.map((day) => {
+        const cold = frozen.has(day.date)
+        const complete = awards?.calendar ? studied.has(day.date) || (day.today && week.studiedToday) : day.completed
         const label = weekdayLabel(day.date, i18n.resolvedLanguage)
-        return <div key={day.date} title={t(day.completed ? 'streakDayDone' : 'streakDayPending', { day: label })} className="flex flex-col items-center gap-1">
-          <span className={`grid ${compact ? 'h-7 w-7 [@media(max-height:900px)]:h-6 [@media(max-height:900px)]:w-6' : 'h-7 w-7'} place-items-center rounded-full text-xs font-bold ${day.completed ? 'bg-orange-500 text-white shadow-sm shadow-orange-500/30' : day.today ? 'ring-2 ring-orange-400 text-orange-600 dark:text-orange-300' : 'bg-white/70 text-slate-400 dark:bg-slate-800'}`}>
-            {day.completed ? '✓' : ''}
+        return <div key={day.date} title={cold ? `${label}: ${t('streakCal.frozen')}` : t(complete ? 'streakDayDone' : 'streakDayPending', { day: label })} className="flex flex-col items-center gap-1">
+          <span className={`grid ${compact ? 'h-7 w-7 [@media(max-height:900px)]:h-6 [@media(max-height:900px)]:w-6' : 'h-7 w-7'} place-items-center rounded-full text-xs font-bold ${cold ? 'bg-sky-500 text-white' : complete ? 'bg-orange-500 text-white shadow-sm shadow-orange-500/30' : day.today ? 'ring-2 ring-orange-400 text-orange-600 dark:text-orange-300' : 'bg-white/70 text-slate-400 dark:bg-slate-800'}`}>
+            {cold ? <FaSnowflake aria-hidden="true"/> : complete ? '✓' : ''}
           </span>
           <span className="text-[10px] font-medium text-slate-500">{label}</span>
         </div>
       })}
     </div>
-  </motion.div>
+  </motion.div>{calendar && <StreakCalendar onClose={closeCalendar}/>}</>
 }
 
 // Faqat desktop (lg+) uchun; telefonda uning vazifasini BottomNav bajaradi.
