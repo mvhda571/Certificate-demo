@@ -1,15 +1,11 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { notifyStreak } from '../utils/rewardNotifications'
+import { toDateKey as dateKey } from '../utils/streak'
 
 const emptyProfile = { name: '', email: '', displayName: '', photoURL: '', googleId: '', userId: '', authProvider: 'local', grade: '', targetGrade: 'A', telegram: '', city: '', examDate: '', premiumUntil: '', access: null, firstName: '', lastName: '', prepReason: '', prepReasonNote: '', learnerStage: '', focusSubjects: [], platformGoals: [], referralSource: '', role: 'student', nickname: '', publicName: '' }
 
 const LIVE_FIELDS = ['name', 'displayName', 'email', 'photoURL', 'userId', 'authProvider', 'targetGrade', 'telegram', 'firstName', 'lastName', 'role', 'streak', 'lastStudyDate']
-
-function dateKey(value) {
-  if (!value) return null
-  return value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10)
-}
 
 function profileFromUser(user) {
   const displayName = user.displayName || [user.firstName, user.lastName].filter(Boolean).join(' ') || user.email.split('@')[0]

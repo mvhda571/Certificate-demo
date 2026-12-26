@@ -64,7 +64,7 @@
 .bl .acts{display:flex;flex-wrap:wrap;gap:6px}
 .bl .res{text-align:center}
 .bl .res .big{font-size:34px;color:#f59e0b;letter-spacing:4px}
-.bl .lab.fs{position:fixed;inset:0;z-index:50;max-width:none;margin:0;padding:8px;background:var(--bg);height:100dvh}
+.bl .lab.fs{position:fixed;inset:0;z-index:1050;max-width:none;margin:0;padding:8px;background:var(--bg);height:100dvh}
 .bl .lab.fs .lab-body{flex:1;position:relative;display:block}
 .bl .lab.fs .stage{height:100%;min-height:0}
 .bl .lab.fs .panel{position:absolute;right:8px;bottom:8px;width:min(340px,calc(100% - 16px));max-height:46%;z-index:3;filter:drop-shadow(0 10px 25px rgba(0,0,0,.35))}

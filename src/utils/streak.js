@@ -13,6 +13,15 @@ export function tashkentDateKey(date = new Date()) {
   return `${values.year}-${values.month}-${values.day}`
 }
 
+// Sana ustuni realtime yoki API'dan 'YYYY-MM-DD', Date yoki to'liq vaqt ('2026-12-24T19:00:00Z') bo'lib kelishi mumkin.
+// To'liq vaqt Toshkent kuniga o'giriladi, aks holda kun bittaga orqada qolib, streak 0 ko'rinardi.
+export function toDateKey(value) {
+  if (!value) return null
+  if (!(value instanceof Date) && !/T|\d \d/.test(value)) return String(value).slice(0, 10)
+  const date = new Date(value)
+  return Number.isNaN(date.getTime()) ? String(value).slice(0, 10) : tashkentDateKey(date)
+}
+
 export function addDaysToDateKey(value, amount) {
   const [year, month, day] = value.split('-').map(Number)
   const date = new Date(Date.UTC(year, month - 1, day + amount))

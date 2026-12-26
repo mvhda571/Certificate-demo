@@ -1,3 +1,4 @@
+import { tashkentDateKey } from '../../src/utils/streak.js';
 import { createHash, randomUUID } from 'node:crypto';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { verifyGoogleIdToken } from '../tutor/identity.mjs';
@@ -52,7 +53,8 @@ function normalizeEmail(value) {
 
 function dateOnly(value) {
   if (!value) return null;
-  return value instanceof Date ? value.toISOString().slice(0, 10) : String(value).slice(0, 10);
+  // Baza drayveri sanani server vaqt mintaqasidagi yarim tun deb beradi: toISOString kunni bittaga surib yuborishi mumkin.
+  return value instanceof Date ? tashkentDateKey(value) : String(value).slice(0, 10);
 }
 
 function userView(row) {
@@ -356,7 +358,8 @@ export async function upsertGoogleAccount(sql, google) {
     const [row] = await sql`
       UPDATE app_users
       SET email = ${google.email},
-          display_name = ${google.name || existing.display_name},
+          -- Ismni o'quvchi profilda o'zgartirgan bo'lishi mumkin: Google'dagi ism faqat bo'sh bo'lsa yoziladi.
+          display_name = COALESCE(NULLIF(display_name, ''), ${google.name || ''}),
           -- O'quvchi rasmini o'zi yuklagan yoki olib tashlagan (photo_url = '') bo'lsa, Google rasmi qaytarilmaydi.
           photo_url = CASE WHEN avatar_base64 IS NOT NULL OR COALESCE(photo_url, '') = '' THEN COALESCE(photo_url, '') ELSE ${google.picture || existing.photo_url} END,
           last_login_at = now(),
@@ -384,7 +387,7 @@ export async function upsertGoogleAccount(sql, google) {
     ON CONFLICT (email) DO UPDATE SET
       google_subject = EXCLUDED.google_subject,
       password_hash = CASE WHEN app_users.email_verified_at IS NULL THEN NULL ELSE app_users.password_hash END,
-      display_name = EXCLUDED.display_name,
+      display_name = COALESCE(NULLIF(app_users.display_name, ''), EXCLUDED.display_name),
       photo_url = CASE WHEN app_users.avatar_base64 IS NOT NULL THEN app_users.photo_url ELSE EXCLUDED.photo_url END,
       email_verified_at = now(),
       last_login_at = now(),

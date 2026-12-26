@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import './Nishon.css'
 
 // Nishon — Certificate Academy personaji: sertifikat muhri + sakkiz qirrali yulduz.
@@ -7,6 +7,8 @@ import './Nishon.css'
 // back: orqadan ko'rinishi (logotip faqat shu yerda)
 // <NishonFlip /> — bosilganda orqasiga o'giriladi
 // skin: oddiy | kumush | oltin (yutuqlar uchun)
+// pro: qalpog'i tilla rang (Pro obuna)
+// Bosilsa yoki sichqoncha ustiga kelsa harakatlanadi (REACTIONS); sakraganda qiyofasi ham bir zum o'zgaradi
 // face: qo'l va lentasiz, avatar va kichik ikonka uchun
 
 // tilt: gavda burchagi; legs: lenta burchaklari; look: ko'z siljishi; arms: [chap, o'ng] qo'l chizig'i
@@ -30,6 +32,50 @@ const SKINS = {
   oddiy: { body: '#8B5CF6', rim: '#6D3FE0', face: '#fff', top: '#5B25BE', side: '#3C1587', tassel: '#FBBF24', knot: '#B87708' },
   kumush: { body: '#C5CEDB', rim: '#8E9BB0', face: '#1E293B', top: '#5B25BE', side: '#3C1587', tassel: '#FBBF24', knot: '#B87708' },
   oltin: { body: '#FBBF24', rim: '#D99400', face: '#3B1F05', top: '#5B25BE', side: '#3C1587', tassel: '#FFE08A', knot: '#D99400' },
+}
+
+// Pro qalpog'i. Oltin Nishonning tanasi ham sariq, shuning uchun unda qalpoq ochroq va yon tomoni to'qroq.
+const PRO_CAP = {
+  oddiy: { top: '#FBBF24', side: '#B87708', tassel: '#FDE68A', knot: '#92400E' },
+  kumush: { top: '#FBBF24', side: '#B87708', tassel: '#FDE68A', knot: '#92400E' },
+  oltin: { top: '#FDE68A', side: '#A85D06', tassel: '#7C3AED', knot: '#4C1D95' },
+}
+
+// Tegilganda: har bosishda navbatdagisi (transform, oyoq ostidan)
+const REACTIONS = [
+  { ms: 900, frames: [{ transform: 'none' }, { transform: 'scale(1.12, .84)', offset: .15 }, { transform: 'translateY(-46px) scale(.95, 1.07)', offset: .42 }, { transform: 'scale(1.1, .88)', offset: .68 }, { transform: 'translateY(-10px)', offset: .84 }, { transform: 'none' }] },
+  { ms: 800, frames: [{ transform: 'none' }, { transform: 'rotate(-13deg)', offset: .18 }, { transform: 'rotate(12deg)', offset: .38 }, { transform: 'rotate(-8deg)', offset: .58 }, { transform: 'rotate(5deg)', offset: .78 }, { transform: 'none' }] },
+  { ms: 950, frames: [{ transform: 'none' }, { transform: 'translateY(-26px) scaleX(.05)', offset: .25 }, { transform: 'translateY(-34px) scaleX(-1)', offset: .45 }, { transform: 'translateY(-20px) scaleX(.05)', offset: .65 }, { transform: 'scale(1.08, .9)', offset: .85 }, { transform: 'none' }] },
+  { ms: 750, frames: [{ transform: 'none' }, { transform: 'scale(1.2, .72)', offset: .22 }, { transform: 'scale(.86, 1.16)', offset: .48 }, { transform: 'scale(1.07, .94)', offset: .72 }, { transform: 'none' }] },
+]
+const HOVER = { ms: 520, frames: [{ transform: 'none' }, { transform: 'rotate(-6deg)', offset: .3 }, { transform: 'rotate(5deg)', offset: .65 }, { transform: 'none' }] }
+// Bosilganda bir zumga ko'rinadigan qiyofa: xafa va yiqilgan Nishon dadillanadi, qolganlari quvonadi
+const CHEER = { topdi: 'zor', zor: 'zor', xafa: 'norm', yiqildi: 'norm' }
+
+function useReaction() {
+  const group = useRef(null)
+  const count = useRef(0)
+  const timer = useRef(0)
+  const [cheer, setCheer] = useState(false)
+  const [touched, setTouched] = useState(false)
+  useEffect(() => () => clearTimeout(timer.current), [])
+  const play = ({ frames, ms }) => {
+    if (!group.current?.animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    group.current.getAnimations().forEach((item) => item.cancel())
+    group.current.animate(frames, { duration: ms, easing: 'ease-in-out' })
+  }
+  const poke = (event) => {
+    // Karta (havola) ichida turganda ham Nishonga tegish boshqa sahifaga olib ketmaydi
+    event.preventDefault()
+    event.stopPropagation()
+    play(REACTIONS[count.current++ % REACTIONS.length])
+    setTouched(true)
+    setCheer(true)
+    clearTimeout(timer.current)
+    timer.current = setTimeout(() => setCheer(false), 1400)
+  }
+  const hover = (event) => { if (event.pointerType === 'mouse' && !cheer) play(HOVER) }
+  return { group, cheer, touched, poke, hover }
 }
 
 const SPARK = 'M0 -16L4 -4L16 0L4 4L0 16L-4 4L-16 0L-4 -4Z'
@@ -100,12 +146,15 @@ function Orbit({ front = false }) {
   </svg></g>
 }
 
-export function Nishon({ mood = 'salom', skin = 'oddiy', back = false, face = false, animated = true, className = '', title }) {
+export function Nishon({ mood = 'salom', skin = 'oddiy', pro = false, back = false, face = false, animated = true, className = '', title }) {
+  const { group, cheer, touched, poke, hover } = useReaction()
   const colors = SKINS[skin] ?? SKINS.oddiy
-  const key = MOODS[mood] ? mood : 'salom'
+  const cap = pro ? PRO_CAP[skin] ?? PRO_CAP.oddiy : colors
+  const base = MOODS[mood] ? mood : 'salom'
+  const key = cheer ? CHEER[base] ?? 'topdi' : base
   const { tilt, legs, look, arms, drop = 0 } = MOODS[key]
   const arm = (i, color) => <path className={i ? 'ns-arm ns-right' : 'ns-arm ns-left'} d={arms[i]} fill="none" stroke={color} strokeWidth="22" strokeLinecap="round" />
-  return <svg viewBox={face ? '44 -14 312 312' : '26 -24 348 414'} role="img" aria-label={title ?? 'Nishon'} className={`ns-${key} ${animated ? 'ns-live' : ''} ${className}`}>
+  return <svg viewBox={face ? '44 -14 312 312' : '26 -24 348 414'} role="img" aria-label={title ?? 'Nishon'} onClick={poke} onPointerEnter={hover} className={`ns-${key} ns-touch ${animated ? 'ns-live' : ''} ${touched ? 'ns-touched' : ''} ${className}`}><g ref={group} className="ns-react">
     {key === 'yiqildi' && !face && <Orbit />}
     <g transform={back ? 'translate(400 0) scale(-1 1)' : drop ? `translate(-14 ${drop})` : undefined}><g className="ns-body">
       {!face && <>
@@ -119,7 +168,7 @@ export function Nishon({ mood = 'salom', skin = 'oddiy', back = false, face = fa
         {!back && [[80, colors.rim, 12], [74.5, colors.body, 8]].map(([r, color, rx]) => [0, 45].map((a) => <rect key={`${r}-${a}`} x={200 - r} y={162 - r} width={r * 2} height={r * 2} rx={rx} fill={color} transform={`rotate(${a} 200 162)`} />))}
         {back ? <BackLogo /> : <><g transform={`translate(${look[0]} ${look[1]})`}><g className="ns-eyes"><Eyes mood={key} /></g></g>
         <g transform={`translate(${look[0] / 2} 0)`}><Mouth mood={key} /></g></>}
-        <Cap skin={colors} mood={key} />
+        <Cap skin={cap} mood={key} />
       </g>
     </g></g>
     {key === 'zor' && !face && [[62, 74, 1.2], [340, 66, 1.4], [44, 250, .8], [358, 240, .9]].map(([x, y, k]) => <g key={x} transform={`translate(${x} ${y}) scale(${k})`}><path className="ns-spark" style={{ animationDelay: `${(x % 4) * .18}s` }} d={SPARK} fill="#FBBF24" /></g>)}
@@ -128,7 +177,7 @@ export function Nishon({ mood = 'salom', skin = 'oddiy', back = false, face = fa
     {key === 'oyla' && !back && <Question face={face} />}
     {key === 'dam' && !face && !back && <Snore />}
     {skin === 'oltin' && !face && [[52, 112, 1.1], [352, 92, .8], [340, 318, 1]].map(([x, y, k]) => <g key={x} transform={`translate(${x} ${y}) scale(${k})`}><path className="ns-spark" style={{ animationDelay: `${(x % 5) * .3}s` }} d={SPARK} fill="#FBBF24" /></g>)}
-  </svg>
+  </g></svg>
 }
 
 export function NishonFlip({ className = '', ...props }) {

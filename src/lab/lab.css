@@ -25,6 +25,8 @@
 /* Sahna, tugmalar va moddalar paneli bitta blok: to'liq ekranda birga kattalashadi. */
 .lab-root { display: flex; flex-direction: column; gap: 1.25rem; }
 .lab-root.is-full { height: 100vh; height: 100dvh; padding: 12px; gap: 10px; overflow: hidden; background: #f8fafc; }
+/* Fullscreen API yo'q joyda (Telegram, iPhone) sahifa ustida turadi: sayt sarlavhasi z-999 */
+.lab-root.is-fixed { position: fixed; inset: 0; z-index: 1050; }
 .dark .lab-root.is-full { background: #020617; }
 .lab-root.is-full .lab-stage { flex: 1 1 auto; height: auto; min-height: 0; }
 .lab-root.is-full .lab-controls, .lab-root.is-full .lab-drawer { flex: none; }

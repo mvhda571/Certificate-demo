@@ -10,6 +10,10 @@
 .ns-salom .ns-right, .ns-topdi .ns-right, .ns-zor .ns-right, .ns-norm .ns-right, .ns-xato .ns-right, .ns-oyla .ns-right { transform-origin: 0 100%; }
 .ns-topdi .ns-left, .ns-zor .ns-left { transform-origin: 100% 100%; }
 
+/* Tegilganda: butun personaj harakatlanadi (Nishon.jsx, REACTIONS) */
+.ns-touch { cursor: pointer; overflow: visible; -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.ns-react { transform-box: view-box; transform-origin: 50% 88%; }
+
 /* Umumiy: nafas, ko'z qisish, popuk tebranishi */
 .ns-live .ns-body { animation: ns-breathe 3.6s ease-in-out infinite; }
 .ns-live .ns-eyes { animation: ns-blink 4.6s infinite; }
@@ -33,6 +37,10 @@
 }
 @keyframes ns-cap-hello { 0%, 20% { transform: none; } 40% { transform: translateY(-16px) rotate(-5deg); } 58% { transform: translateY(3px); } 74%, 100% { transform: none; } }
 @keyframes ns-wave { 0%, 48%, 100% { transform: rotate(0); } 8%, 24%, 40% { transform: rotate(-20deg); } 16%, 32% { transform: rotate(14deg); } }
+
+/* Tegilgandan keyin kirish sakrashi va yiqilish qaytadan o'ynalmaydi */
+.ns-live.ns-touched.ns-salom .ns-body { animation: ns-breathe 3.6s ease-in-out infinite; }
+.ns-live.ns-touched.ns-salom .ns-cap { animation: none; }
 
 /* 90% dan yuqori: baland sakraydi, qalpog'ini osmonga otadi */
 .ns-live.ns-zor .ns-body { animation: ns-jump 1.25s infinite; }
@@ -109,6 +117,10 @@
 @keyframes ns-cap-fall { 0%, 30% { transform: translateY(-44px) rotate(-16deg); } 58% { transform: translateY(6px) rotate(3deg); } 76% { transform: translateY(-8px); } 100% { transform: none; } }
 @keyframes ns-dizzy { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(3deg); } }
 @keyframes ns-orbit { to { transform: rotate(360deg); } }
+
+/* Tegilgandan keyin tepadan qayta tushmaydi */
+.ns-live.ns-touched.ns-yiqildi .ns-body { animation: ns-dizzy 3s ease-in-out infinite; }
+.ns-live.ns-touched.ns-yiqildi .ns-cap { animation: none; }
 
 /* O'ylash: ko'zi u yoq-bu yoqqa qaraydi, qo'li iyagida, so'roq belgisi suzadi */
 .ns-live.ns-oyla .ns-body { animation: ns-ponder 4.8s ease-in-out infinite; }

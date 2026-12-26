@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { AlertCircle, BarChart3, BookOpenCheck, Clock as Clock3, Target } from '../components/AppIcons'
-import { PremiumCertificateIcon } from '../components/PremiumCertificateIcon'
+import { examMood } from '../components/nishon/examMood'
+import { MyNishon } from '../components/nishon/MyNishon'
 import { SubjectProgressCharts } from '../components/SubjectProgressCharts'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
@@ -32,15 +33,16 @@ export function ResultsPage() {
 
 // Fanlar aralashtirilmaydi: tarix va matematika mock'lari alohida prognoz beradi.
 function SubjectForecasts({ rows, t }) {
+  // Sarlavhadagi Nishon umumiy darajani, har fandagisi o'sha fan prognozini ko'rsatadi.
+  const average = rows.length ? Math.round(rows.reduce((sum, row) => sum + row.percent, 0) / rows.length) : null
   return <section className="card-panel p-5 sm:p-6">
-    <div className="flex items-center gap-3"><PremiumCertificateIcon/><h2 className="text-xl font-bold">{t('resultsPage.forecastTitle')}</h2></div>
-    <p className="mt-1 text-sm text-slate-500">{t('resultsPage.forecastHint')}</p>
+    <div className="flex items-center gap-4"><MyNishon mood={average === null ? 'oyla' : examMood(average)} className="h-24 w-auto shrink-0"/><div className="min-w-0"><h2 className="text-xl font-bold">{t('resultsPage.forecastTitle')}</h2><p className="mt-1 text-sm text-slate-500">{t('resultsPage.forecastHint')}</p></div></div>
     {rows.length
-      ? <ul className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">{rows.map(row => <li key={row.subject} className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60">
+      ? <ul className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">{rows.map(row => <li key={row.subject} className="flex items-center justify-between gap-3 rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60"><div className="min-w-0">
         <p className="text-sm font-semibold">{t(`mock.subjects.${row.subject}`)}</p>
         <p className="mt-1 text-2xl font-black">{row.percent}% <span className={`text-base ${row.grade ? 'text-emerald-600' : 'text-slate-500'}`}>{row.grade || t('resultsPage.belowC')}</span></p>
         <p className="mt-1 text-xs text-slate-500">{t('resultsPage.mockBasis', { count: row.count })}</p>
-      </li>)}</ul>
+      </div><MyNishon mood={examMood(row.percent)} className="h-20 w-auto shrink-0"/></li>)}</ul>
       : <p className="mt-4 rounded-2xl bg-slate-50 p-4 text-sm text-slate-500 dark:bg-slate-800/60">{t('resultsPage.noMocks')} <Link to="/tests" className="font-bold text-emerald-600 underline">{t('resultsPage.startTest')}</Link></p>}
   </section>
 }

@@ -36,6 +36,9 @@ export function MockTestPage() {
   const proctor = useExamProctor(() => setExam(null))
   const completeTest = useTestStore(state => state.completeTest)
 
+  // Fan yoki bo'lim tanlanganda URL o'zgarmaydi: yangi ro'yxat baribir tepadan ochilsin.
+  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [view])
+
   useEffect(() => {
     if (!subject) return undefined
     let alive = true

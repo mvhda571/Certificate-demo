@@ -10,6 +10,7 @@ import { RealtimeProvider } from '@neon/realtime-react'
 import { realtimeClient } from './realtime/client'
 import { registerSW } from 'virtual:pwa-register'
 import { startCloudSync } from './utils/cloudState'
+import { rememberTelegram } from './utils/fullscreen'
 import { reportError, startMonitoring } from './utils/monitoring'
 import './store/useTestStore'
 import './store/useMistakesStore'
@@ -35,6 +36,7 @@ if ('serviceWorker' in navigator) registerSW({
 const referral = new URLSearchParams(window.location.search).get('ref')
 if (/^([\da-f-]{36}|[A-Za-z0-9]{4,12})$/i.test(referral || '')) document.cookie = `cert_ref=${referral}; Max-Age=2592000; Path=/; SameSite=Lax; Secure`
 
+rememberTelegram(window.location.hash)
 const tgWebAppData = new URLSearchParams(window.location.hash.slice(1)).get('tgWebAppData')
 if (tgWebAppData) window.history.replaceState(null, '', window.location.pathname + window.location.search)
 const telegramLogin = tgWebAppData

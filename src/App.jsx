@@ -1,5 +1,5 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
-import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
 import { trackPage } from './utils/monitoring'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './components/Sidebar'
@@ -92,6 +92,14 @@ function PageViews() {
   return null
 }
 
+// Yangi sahifa doim tepadan ochiladi. «Orqaga» bosilganda (POP) brauzer eski joyini o'zi tiklaydi.
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  const navigation = useNavigationType()
+  useLayoutEffect(() => { if (navigation !== 'POP') window.scrollTo({ top: 0, behavior: 'instant' }) }, [pathname, navigation])
+  return null
+}
+
 function App() {
   const { darkMode, language } = useThemeStore()
   const [examFullscreen, setExamFullscreen] = useState(Boolean(document.fullscreenElement))
@@ -152,6 +160,7 @@ function App() {
   return (
     <BrowserRouter>
       <PageViews />
+      <ScrollToTop />
       <div data-snow-root className="winter-bg relative min-h-screen bg-[#F8FAFC] text-slate-950 transition-colors dark:bg-slate-950 dark:text-slate-100">
         <div className={`mx-auto flex min-h-screen max-w-[1600px] ${examFullscreen ? 'p-0' : 'p-3 sm:p-5 lg:gap-6 lg:p-8'}`}>
           {!examFullscreen && <Sidebar />}

@@ -165,7 +165,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
   const extraActions = result && actions ? actions(result) : []
 
   return shell(<>
-    <div className="sticky top-0 z-10 border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
+    <div className="sticky top-0 z-10 border-b border-slate-200 bg-white/95 px-4 pb-3 pt-[calc(.75rem+var(--tg-top,0px))] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
       <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
         <div className="min-w-0"><p className="truncate text-xs font-bold uppercase tracking-wider text-orange-600">{subtitle}</p><h2 className="truncate text-lg font-black">{session.title}</h2></div>
         {result ? <button type="button" onClick={onClose} className="icon-button" aria-label={t('ui.close')}><FiX/></button> : <div className="flex shrink-0 items-center gap-2 sm:gap-3">

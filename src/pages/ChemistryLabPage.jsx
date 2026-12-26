@@ -6,6 +6,7 @@ import { evalCond, mistakeText, replay } from '../lab/engine'
 import { LabScene, MAX_BOTTLES } from '../lab/LabScene'
 import { gradeLabel } from '../lab/grades'
 import { fetchJson } from '../utils/fetchJson'
+import { inTelegram } from '../utils/fullscreen'
 import '../lab/lab.css'
 
 const FREE = 'free'
@@ -74,7 +75,8 @@ function LabView({ expId }) {
   const [combo, setCombo] = useState(null)
   const [slow, setSlow] = useState(false)
   const [muted, setMuted] = useState(() => { try { return localStorage.getItem('chem-lab-muted') === '1' } catch { return false } })
-  const [canFull] = useState(() => typeof document !== 'undefined' && Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled))
+  // Telegram va iPhone'da Fullscreen API yo'q: laboratoriya CSS bilan butun oynani egallaydi (is-fixed).
+  const [nativeFull] = useState(() => !inTelegram() && Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled))
   const rootRef = useRef(null)
   const canvasRef = useRef(null)
   const stageRef = useRef(null)
@@ -256,6 +258,7 @@ function LabView({ expId }) {
   const toggleFull = () => {
     const el = rootRef.current
     if (!el) return
+    if (!nativeFull) { setFull(!full); requestAnimationFrame(() => sceneRef.current?.fly()); return }
     if (fullEl()) (document.exitFullscreen || document.webkitExitFullscreen)?.call(document)
     else (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el)?.catch?.(() => note(t('lab.fullError')))
   }
@@ -284,7 +287,7 @@ function LabView({ expId }) {
 
     {experiment?.predict && <Predict data={experiment.predict} />}
 
-    <div ref={rootRef} className={`lab-root ${full ? 'is-full' : ''}`}>
+    <div ref={rootRef} className={`lab-root ${full ? 'is-full' : ''} ${full && !nativeFull ? 'is-fixed' : ''}`}>
     <section ref={stageRef} className="lab-stage shadow-[0_8px_30px_rgba(15,23,42,.08)]" aria-label={t('lab.stage')}>
       <canvas ref={canvasRef} />
       <div ref={labelsRef} className="lab-labels" />
@@ -335,7 +338,7 @@ function LabView({ expId }) {
       <button type="button" aria-pressed={slow} className={`${slow ? 'btn-primary' : 'btn-secondary'} min-h-11`} onClick={toggleSlow}><HiClock />{t('lab.slow')}</button>
       <button type="button" aria-pressed={!muted} aria-label={muted ? t('lab.soundOn') : t('lab.soundOff')} title={muted ? t('lab.soundOn') : t('lab.soundOff')} className="btn-secondary min-h-11" onClick={toggleMute}>{muted ? <HiVolumeOff /> : <HiVolumeUp />}</button>
       <button type="button" aria-expanded={drawer} aria-controls="lab-drawer" className={`${drawer ? 'btn-primary' : 'btn-secondary'} min-h-11`} onClick={() => setDrawer(true)}><HiCollection />{t('lab.materials')}</button>
-      {canFull && <button type="button" aria-pressed={full} className="btn-secondary min-h-11 sm:ml-auto" onClick={toggleFull}>{full ? <HiX /> : <HiArrowsExpand />}{full ? t('lab.exitFullscreen') : t('lab.fullscreen')}</button>}
+      <button type="button" aria-pressed={full} className="btn-secondary min-h-11 sm:ml-auto" onClick={toggleFull}>{full ? <HiX /> : <HiArrowsExpand />}{full ? t('lab.exitFullscreen') : t('lab.fullscreen')}</button>
     </section>
 
     {catalog && active && drawer && <section id="lab-drawer" className="lab-drawer card-panel p-4 sm:p-5" aria-label={t('lab.materials')}>
