@@ -12,6 +12,7 @@ import { confirmEmailCode, isEmailCodeSkipped, RESEND_SECONDS, sendEmailCode } f
 import { emailEnabled } from './mailer.mjs';
 import { consumeResetCode, sendResetCode } from './passwordReset.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
+import { applyFreezeSafely } from './awards.mjs';
 import { applyReferralCode, applySignupReferral, referrerByCode } from './referral.mjs';
 import { createSession, findSessionUser, hashSessionToken, readSessionToken, recordSessionVisit, revokeSession, sessionCookie } from './session.mjs';
 import { parseUserStateBody, readUserState, USER_STATE_MAX_CHARS, writeUserState } from './userState.mjs';
@@ -642,7 +643,11 @@ async function handle(request, context) {
   if (path === '/api/auth/logout' && method === 'POST') return logout(request, sql);
   if (path === '/api/auth/me' && method === 'GET') {
     const user = await findSessionUser(sql, request);
-    if (user) await recordSessionVisit(sql, request, user.id);
+    if (user) {
+      await recordSessionVisit(sql, request, user.id);
+      const [frozen] = await applyFreezeSafely(sql, user.id);
+      if (frozen) user.last_study_date = frozen.last_study_date;
+    }
     return user ? json(200, { user: userView(user) }) : json(401, { error: 'unauthenticated' });
   }
   if (path === '/api/auth/profile' && method === 'GET') {

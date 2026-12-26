@@ -20,13 +20,15 @@ test('referral cookie is accepted only as a user id; self-referral is ignored', 
   assert.match(sql.queries[0].query, /created_at > now\(\) - interval '10 minutes'/);
 });
 
-test('the inviter gets +7 days only once per invited person', async () => {
+test('the inviter gets 7 days of Pro only once per invited person', async () => {
   let rewarded = false;
   let bonuses = 0;
   const sql = mockSql([
+    ['information_schema.columns', () => [{ count: 3 }]],
+    ['CREATE UNIQUE INDEX', () => []],
     ['SET referred_by = tc.referred_by', () => []],
     ['SET referral_rewarded_at', () => (rewarded ? [] : (rewarded = true, [{ referred_by: REF }]))],
-    ['SET premium_until', (values) => { bonuses += 1; assert.equal(values[0], 7); return [{ id: REF }]; }],
+    ['SET pro_until', (values, query) => { bonuses += 1; assert.equal(values[0], 7); assert.match(query, /premium_until = GREATEST/); return [{ id: REF }]; }],
     ['SELECT chat_id FROM telegram_accounts', () => [{ chat_id: 777 }]],
   ]);
   assert.deepEqual(await rewardReferral(sql, 'u-new', 42), { referrerChatId: 777 });

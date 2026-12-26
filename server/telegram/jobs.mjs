@@ -1,3 +1,4 @@
+import { applyFreezeSafely } from '../platform/awards.mjs';
 import { InlineKeyboard } from 'grammy';
 import { accessState, trialDays } from '../platform/access.mjs';
 import { DatabaseUnavailableError, getDatabase } from '../platform/db.mjs';
@@ -90,6 +91,8 @@ function autoMessage(kind, user) {
 export async function runCron(sql, hour, now = Date.now()) {
   if (!CRON_HOURS.includes(hour)) return { sent: 0 };
   const today = tashkentDay(now);
+  // Kecha o'qimaganlarning streak'i avval muzlatiladi: «streak uzilishi mumkin» xabari ularga ham boradi.
+  await applyFreezeSafely(sql);
   const users = await sql`
     SELECT ta.chat_id, ta.language, ta.reminder_hour, ta.reminder_enabled,
            u.id, u.role, u.premium_until, u.trial_started_at, u.created_at, u.streak, u.last_study_date, u.exam_date

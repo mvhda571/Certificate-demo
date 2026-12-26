@@ -1,8 +1,10 @@
 import { randomInt } from 'node:crypto';
+import { trialDays } from './access.mjs';
+import { ensureUserColumns } from './userColumns.mjs';
 import { botUsername, siteUrl } from '../telegram/util.mjs';
 
 // Do'stlarni taklif qilish. Taklif qilingan YANGI odam ro'yxatdan o'tib Telegramini ulagach, taklif qilgan
-// o'quvchiga +7 kun obuna (bir odam uchun bir marta, o'zini taklif qilib bo'lmaydi, eski akkauntlar hisoblanmaydi).
+// o'quvchiga 7 kun Pro (bir odam uchun bir marta, o'zini taklif qilib bo'lmaydi, eski akkauntlar hisoblanmaydi).
 export const REFERRAL_DAYS = 7;
 const ID_PATTERN = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 
@@ -87,15 +89,20 @@ export async function rewardReferral(sql, userId, chatId) {
 }
 
 async function grantReferralReward(sql, userId) {
+  await ensureUserColumns(sql);
   const [invited] = await sql`
     UPDATE app_users SET referral_rewarded_at = now()
     WHERE id = ${userId} AND referred_by IS NOT NULL AND referred_by <> id AND referral_rewarded_at IS NULL
     RETURNING referred_by
   `;
   if (!invited) return null;
+  // Pro 7 kunga ochiladi (bor bo'lsa uzayadi), umumiy muddatga ham 7 kun qo'shiladi: bepul sinov kunlari yonib ketmaydi.
   const [referrer] = await sql`
     UPDATE app_users
-    SET premium_until = GREATEST(COALESCE(premium_until, now()), now()) + (${REFERRAL_DAYS} * interval '1 day'), updated_at = now()
+    SET pro_until = GREATEST(COALESCE(pro_until, now()), now()) + (${REFERRAL_DAYS} * interval '1 day'),
+        premium_until = GREATEST(COALESCE(premium_until, now()), now(), COALESCE(trial_started_at, created_at) + (${trialDays()} * interval '1 day'))
+          + (${REFERRAL_DAYS} * interval '1 day'),
+        updated_at = now()
     WHERE id = ${invited.referred_by} AND status = 'active' AND role = 'student'
     RETURNING id
   `;

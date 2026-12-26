@@ -94,7 +94,7 @@ export function TelegramLinkCard() {
     {!linked && waiting && <p className="text-sm text-slate-500">{t('ui.telegram.waitA')} <b>Start</b> {t('ui.telegram.waitB')}</p>}
     {status?.referral && <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
       <p className="font-bold">👥 {t('ui.telegram.invite')}</p>
-      <p className="text-slate-500">{t('ui.telegram.refA')} <b>{t('ui.telegram.refDays')}</b> {t('ui.telegram.refB')} <b>{status.referral.invited}</b>, {t('ui.telegram.refC')} <b>{status.referral.rewarded}</b>.</p>
+      <p className="text-slate-500">{t('ui.telegram.refA')} <b>{t('ui.telegram.refDays')}</b>{t('ui.telegram.refB').startsWith('.') ? '' : ' '}{t('ui.telegram.refB')} <b>{status.referral.invited}</b>, {t('ui.telegram.refC')} <b>{status.referral.rewarded}</b>.</p>
       {status.referral.code && <div className="flex items-center gap-2">
         <span className="text-slate-500">{t('ui.telegram.promo')}:</span>
         <b className="rounded-lg bg-white px-3 py-1.5 font-mono text-base tracking-[.2em] text-emerald-700 ring-1 ring-emerald-200 dark:bg-slate-900 dark:text-emerald-300 dark:ring-emerald-500/30">{status.referral.code}</b>

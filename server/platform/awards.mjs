@@ -1,6 +1,6 @@
 // Nishon mukofotlari: streak kuni (kuniga STREAK_GOAL ta to'g'ri javob), haftalik o'rin, 6 kubok va kumush/oltin daraja.
 // Hammasi serverda, server baholagan javoblardan hisoblanadi; olingan mukofot bazada qoladi va yo'qolmaydi.
-import { addDaysToDateKey, STREAK_GOAL } from '../../src/utils/streak.js';
+import { addDaysToDateKey, FREEZE_EVERY_DAYS, STREAK_GOAL, streakDays } from '../../src/utils/streak.js';
 import { isSameOrigin } from '../tutor/http.mjs';
 import { ensureTable as ensureAttemptsTable, isGatedCourse } from './attempts.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
@@ -33,6 +33,7 @@ export function ensureAwardTables(sql) {
         PRIMARY KEY (user_id, day)
       )
     `;
+    await sql`ALTER TABLE app_study_days ADD COLUMN IF NOT EXISTS frozen boolean NOT NULL DEFAULT false`;
     await sql`
       CREATE TABLE IF NOT EXISTS app_week_ranks (
         week date NOT NULL,
@@ -56,9 +57,41 @@ export function ensureAwardTables(sql) {
   return tablesReady;
 }
 
+// Streak muzlatish: faqat kecha o'tkazib yuborilgan bo'lsa, kecha muzlatilgan deb yoziladi va streak saqlanadi.
+// FREEZE_EVERY_DAYS kunda bir marta; ketma-ket ikki kun o'tkazilsa streak uziladi. userId = null — hamma o'quvchi (bot cron'i).
+// last_study_date kechaga suriladi: sayt, bot va reyting streak'ni qo'shimcha shartsiz faol deb biladi.
+export async function applyFreeze(sql, userId = null) {
+  await ensureAwardTables(sql);
+  return sql`
+    WITH today AS (SELECT (now() AT TIME ZONE 'Asia/Tashkent')::date AS day),
+    frozen AS (
+      INSERT INTO app_study_days (user_id, day, correct, frozen)
+      SELECT u.id, today.day - 1, 0, true FROM app_users u, today
+      WHERE (${userId}::text IS NULL OR u.id = ${userId}::text) AND u.status = 'active' AND u.role = 'student'
+        AND u.streak > 0 AND u.last_study_date = today.day - 2
+        AND NOT EXISTS (
+          SELECT 1 FROM app_study_days f
+          WHERE f.user_id = u.id AND f.frozen AND f.day > today.day - 1 - ${FREEZE_EVERY_DAYS}::int
+        )
+      ON CONFLICT (user_id, day) DO UPDATE SET frozen = true
+      RETURNING user_id, day
+    )
+    UPDATE app_users SET last_study_date = frozen.day FROM frozen
+    WHERE app_users.id = frozen.user_id
+    RETURNING app_users.id, app_users.last_study_date::text AS last_study_date
+  `;
+}
+
+// Muzlatish xatosi kirishni yoki testni to'xtatmaydi.
+export const applyFreezeSafely = (sql, userId = null) => applyFreeze(sql, userId).catch((error) => {
+  console.error('[awards] streak freeze failed:', String(error?.message || error).replace(/postgres(?:ql)?:\/\/\S*/gi, '[db]'));
+  return [];
+});
+
 // Bugungi to'g'ri javoblarni qo'shadi; STREAK_GOAL ga yetgan zahoti streak kuni hisoblanadi (kuniga bir marta).
 export async function recordStudy(sql, userId, correct) {
   await ensureAwardTables(sql);
+  await applyFreezeSafely(sql, userId);
   const amount = Math.max(0, Math.round(Number(correct) || 0));
   const [row] = await sql`
     WITH today AS (SELECT (now() AT TIME ZONE 'Asia/Tashkent')::date AS day),
@@ -175,8 +208,17 @@ export function earnedSkins({ streak30, lessons, finals }) {
   ];
 }
 
+// Kalendar uchun: bajarilgan va muzlatilgan kunlar, muzlatish hozir tayyormi yoki qaysi kundan tayyor bo'ladi.
+export function calendarView({ streak, lastStudyDate, saved, today }) {
+  const { done, frozen } = streakDays({ streak, lastStudyDate, saved });
+  const last = frozen.at(-1);
+  const readyOn = last ? addDaysToDateKey(last, FREEZE_EVERY_DAYS) : today;
+  return { done, frozen, freezeReady: readyOn <= today, freezeReadyOn: readyOn };
+}
+
 export async function readAwards(sql, user) {
   await ensureAwardTables(sql);
+  await applyFreezeSafely(sql, user.id);
   await ensureAttemptsTable(sql);
   const [now] = await sql`
     SELECT (now() AT TIME ZONE 'Asia/Tashkent')::date::text AS today,
@@ -188,14 +230,16 @@ export async function readAwards(sql, user) {
   const [saved, weeks, studyDays, place, lessons, finals] = await Promise.all([
     sql`SELECT award, seen_at FROM app_user_awards WHERE user_id = ${user.id}`,
     sql`SELECT week::text AS week, place FROM app_week_ranks WHERE user_id = ${user.id} ORDER BY week`,
-    sql`SELECT day::text AS day, correct FROM app_study_days WHERE user_id = ${user.id}`,
+    sql`SELECT day::text AS day, correct, frozen FROM app_study_days WHERE user_id = ${user.id}`,
     currentPlace(sql, user.id, thisWeek),
     sql`SELECT subject_id, lesson_id FROM app_xp_events WHERE user_id = ${user.id} AND event_type = 'lesson'`,
     sql`SELECT DISTINCT test_id FROM app_test_attempts WHERE user_id = ${user.id} AND kind = 'final' AND source = 'server' AND percent >= ${FINAL_PERCENT}`,
   ]);
   const owned = new Map(saved.map((row) => [row.award, row.seen_at]));
   const todayCorrect = Number(studyDays.find((row) => row.day === today)?.correct) || 0;
-  const days = studyDays.filter((row) => Number(row.correct) >= STREAK_GOAL).map((row) => row.day);
+  const kept = studyDays.filter((row) => row.frozen || Number(row.correct) >= STREAK_GOAL).map((row) => ({ day: row.day, frozen: Boolean(row.frozen) }));
+  // Muzlatilgan kunda streak uzilmaydi, shuning uchun kubok haftasi ham davom etadi.
+  const days = kept.map((row) => row.day);
   const progress = cupProgress({ weeks, days, thisWeek, today, place });
 
   const active = now.last_study_date === today || now.last_study_date === addDaysToDateKey(today, -1);
@@ -219,6 +263,7 @@ export async function readAwards(sql, user) {
     fresh: [...AWARD_IDS].filter((award) => owned.has(award) && !owned.get(award)),
     week: { place, nextCup: next?.id || null, weeksLeft: next?.weeksLeft || 0 },
     todayCorrect,
+    calendar: calendarView({ streak: now.streak, lastStudyDate: now.last_study_date, saved: kept, today }),
   };
 }
 

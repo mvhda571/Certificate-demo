@@ -91,6 +91,8 @@ test('/start with a valid code links the chat and shows the menu', async () => {
     ['INSERT INTO telegram_accounts', () => { linked = true; return []; }],
     ['INSERT INTO auth_rate_limits', () => [{ hit_count: 1 }]],
     ['INSERT INTO telegram_chats', () => []],
+    ['information_schema.columns', () => [{ count: 3 }]],
+    ['CREATE UNIQUE INDEX', () => []],
     ['SET referred_by = tc.referred_by', () => []],
     ['SET referral_rewarded_at', () => []],
     ['FROM telegram_accounts ta', () => (linked ? [account] : [])],

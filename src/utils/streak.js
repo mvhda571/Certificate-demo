@@ -1,6 +1,8 @@
 const TIME_ZONE = 'Asia/Tashkent'
 // Streak kuni shuncha to'g'ri javobdan keyin hisoblanadi (server ham shu qiymatni ishlatadi).
 export const STREAK_GOAL = 10
+// Bitta o'tkazib yuborilgan kun streak'ni uzmaydi: shuncha kunda bir marta o'zi muzlaydi.
+export const FREEZE_EVERY_DAYS = 7
 
 export function tashkentDateKey(date = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -26,6 +28,33 @@ export function addDaysToDateKey(value, amount) {
   const [year, month, day] = value.split('-').map(Number)
   const date = new Date(Date.UTC(year, month - 1, day + amount))
   return `${date.getUTCFullYear()}-${String(date.getUTCMonth() + 1).padStart(2, '0')}-${String(date.getUTCDate()).padStart(2, '0')}`
+}
+
+// Kalendar kunlari: streak son bo'lib saqlanadi, uning kunlari oxirgi kundan orqaga sanab tiklanadi.
+// Muzlatilgan kun streak'ni uzmaydi, lekin unga qo'shilmaydi ham. saved — bazadagi { day, frozen } qatorlari.
+export function streakDays({ streak, lastStudyDate, saved = [] }) {
+  const frozen = new Set(saved.filter((row) => row.frozen).map((row) => row.day))
+  const done = new Set(saved.filter((row) => !row.frozen).map((row) => row.day))
+  let day = lastStudyDate
+  for (let left = Math.min(Number(streak) || 0, 3660); day && left > 0; day = addDaysToDateKey(day, -1)) {
+    if (frozen.has(day)) continue
+    done.add(day)
+    left -= 1
+  }
+  return { done: [...done].sort(), frozen: [...frozen].sort() }
+}
+
+export function longestStreak(done, frozen = []) {
+  const studied = new Set(done)
+  const kept = [...new Set([...done, ...frozen])].sort()
+  let best = 0
+  let run = 0
+  kept.forEach((day, index) => {
+    if (index && addDaysToDateKey(kept[index - 1], 1) !== day) run = 0
+    if (studied.has(day)) run += 1
+    best = Math.max(best, run)
+  })
+  return best
 }
 
 export function getStreakWeek(streakValue, lastStudyDate, today = tashkentDateKey()) {
