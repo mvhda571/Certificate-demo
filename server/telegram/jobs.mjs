@@ -1,3 +1,4 @@
+import { FREEZE_EVERY_DAYS } from '../../src/utils/streak.js';
 import { applyFreezeSafely } from '../platform/awards.mjs';
 import { InlineKeyboard } from 'grammy';
 import { accessState, trialDays } from '../platform/access.mjs';
@@ -39,6 +40,8 @@ export const tashkentHour = (now = new Date()) => (now.getUTCHours() + 5) % 24;
 const dateOnly = (value) => (value ? String(value instanceof Date ? value.toISOString() : value).slice(0, 10) : null);
 const dayDiff = (from, to) => Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / DAY_MS);
 
+const isStreakKind = (kind) => kind.startsWith('streak_');
+
 // Bir o'quvchi uchun shu soatdagi avtomatik xabarlar, muhimlik tartibida: obuna, imtihon, streak, eslatma.
 export function planMessages(user, hour, now = Date.now()) {
   const today = tashkentDay(now);
@@ -62,9 +65,14 @@ export function planMessages(user, hour, now = Date.now()) {
       if ([30, 7, 1].includes(days)) plan.push(`exam_${days}`);
     }
   }
-  if (hour === 21 && Number(user.streak) > 0 && lastStudy === yesterday) plan.push('streak_risk');
+  // Streak ogohlantirishi: kecha muzlagan bo'lsa ertalab; bugun hali yechilmagan bo'lsa 21:00 da —
+  // muzlatish tayyor bo'lsa «muzlaydi», tayyor bo'lmasa «o'chadi».
+  if (Number(user.streak) > 0 && lastStudy === yesterday) {
+    if (hour === 8 && user.frozen_on === yesterday) plan.push('streak_frozen');
+    if (hour === 21) plan.push(user.frozen_on && dayDiff(user.frozen_on, today) < FREEZE_EVERY_DAYS ? 'streak_risk' : 'streak_freeze');
+  }
   // Bugun o'qib bo'lgan o'quvchiga eslatma yuborilmaydi; streak xabari ketgan soatda eslatma takrorlanmaydi.
-  if (user.reminder_enabled && Number(user.reminder_hour) === hour && lastStudy !== today && !plan.includes('streak_risk')) {
+  if (user.reminder_enabled && Number(user.reminder_hour) === hour && lastStudy !== today && !plan.some(isStreakKind)) {
     plan.push('reminder');
   }
   return plan;
@@ -80,6 +88,8 @@ function autoMessage(kind, user) {
     trial_2d: t(lang, 'autoTrial2d', { until }),
     trial_end: t(lang, 'autoTrialEnd'),
     streak_risk: t(lang, 'autoStreakRisk', { streak: user.streak }),
+    streak_freeze: t(lang, 'autoStreakFreeze', { streak: user.streak }),
+    streak_frozen: t(lang, 'autoStreakFrozen', { streak: user.streak }),
     reminder: t(lang, 'autoReminder'),
   }[kind];
   const keyboard = ['sub_3d', 'trial_2d', 'trial_end'].includes(kind)
@@ -100,13 +110,18 @@ export async function runCron(sql, hour, now = Date.now()) {
     JOIN app_users u ON u.id = ta.user_id
     WHERE NOT ta.blocked AND u.status = 'active' AND u.role = 'student'
   `;
+  // Oxirgi muzlatilgan kun. Ustun hali qo'shilmagan bo'lsa ham boshqa xabarlar ketaveradi.
+  const freezes = await sql`SELECT user_id, max(day)::text AS day FROM app_study_days WHERE frozen GROUP BY user_id`.catch(() => []);
+  const frozenOn = new Map(freezes.map((row) => [row.user_id, row.day]));
   const counts = await sql`SELECT user_id, count(*)::int AS sent FROM telegram_notifications WHERE day = ${today} GROUP BY user_id`;
   const sentToday = new Map(counts.map((row) => [row.user_id, row.sent]));
   let sent = 0;
 
   for (const user of users) {
-    const room = MAX_AUTO_PER_DAY - (sentToday.get(user.id) || 0);
-    for (const kind of planMessages(user, hour, now).slice(0, Math.max(0, room))) {
+    const plan = planMessages({ ...user, frozen_on: frozenOn.get(user.id) }, hour, now);
+    // Streak ogohlantirishi muhim: kunlik limit to'lgan bo'lsa ham bitta ortiqcha xabar bo'lib boradi.
+    const room = MAX_AUTO_PER_DAY + (plan.some(isStreakKind) ? 1 : 0) - (sentToday.get(user.id) || 0);
+    for (const kind of plan.sort((a, b) => isStreakKind(b) - isStreakKind(a)).slice(0, Math.max(0, room))) {
       // Avval band qilinadi: cron qayta ishga tushsa ham shu xabar shu kuni ikkinchi marta ketmaydi.
       const [claimed] = await sql`
         INSERT INTO telegram_notifications (user_id, kind, day) VALUES (${user.id}, ${kind}, ${today})

@@ -170,7 +170,9 @@ const uz = {
   reminderOff: 'O‘chirish',
 
   autoReminder: '📚 Bugun hali o‘qimadingiz. 5 daqiqalik kunlik test bilan boshlang!',
-  autoStreakRisk: '🔥 {streak} kunlik streakingiz bugun uzilishi mumkin! Bugun 10 ta to‘g‘ri javob bering.',
+  autoStreakRisk: '🔥 {streak} kunlik streakingiz bugun o‘chib ketadi! Muzlatish ishlatib bo‘lingan. Soat 00:00 gacha 10 ta to‘g‘ri javob bering.',
+  autoStreakFreeze: '🔥 Bugun hali 10 ta to‘g‘ri javob bermadingiz. Yechmasangiz, {streak} kunlik streakingiz muzlaydi ❄️ va ertaga ham yechmasangiz, o‘chib ketadi.',
+  autoStreakFrozen: '❄️ Kecha dars qilmadingiz, {streak} kunlik streakingiz muzlatib saqlandi. Muzlatish faqat 1 kunga: bugun 10 ta to‘g‘ri javob bermasangiz, streak o‘chib ketadi.',
   streakLeft: '🎯 Streak uchun bugun yana {left} ta to‘g‘ri javob kerak.',
   autoTrial2d: '⏳ Bepul sinov {until} da tugaydi (2 kun qoldi). Darslar to‘xtamasligi uchun obunani faollashtiring.',
   autoTrialEnd: '⏳ Bepul sinov bugun tugaydi. Davom etish uchun obunani faollashtiring.',
@@ -389,7 +391,9 @@ const ru = {
   reminderOff: 'Выключить',
 
   autoReminder: '📚 Сегодня вы ещё не занимались. Начните с 5-минутного ежедневного теста!',
-  autoStreakRisk: '🔥 Ваша серия {streak} дн. может прерваться сегодня! Дайте сегодня 10 правильных ответов.',
+  autoStreakRisk: '🔥 Ваша серия {streak} дн. сегодня сгорит! Заморозка уже использована. Дайте 10 правильных ответов до 00:00.',
+  autoStreakFreeze: '🔥 Сегодня у вас ещё нет 10 правильных ответов. Если не решите, серия {streak} дн. заморозится ❄️, а если пропустите и завтра — сгорит.',
+  autoStreakFrozen: '❄️ Вчера вы не занимались, серия {streak} дн. заморожена и сохранена. Заморозка только на 1 день: без 10 правильных ответов сегодня серия сгорит.',
   streakLeft: '🎯 До серии сегодня не хватает правильных ответов: {left}.',
   autoTrial2d: '⏳ Пробный период закончится {until} (осталось 2 дня). Оформите подписку, чтобы уроки не остановились.',
   autoTrialEnd: '⏳ Пробный период заканчивается сегодня. Чтобы продолжить, оформите подписку.',
@@ -608,7 +612,9 @@ const en = {
   reminderOff: 'Turn off',
 
   autoReminder: '📚 You have not studied today yet. Start with the 5-minute daily test!',
-  autoStreakRisk: '🔥 Your {streak}-day streak may break today! Give 10 correct answers today.',
+  autoStreakRisk: '🔥 Your {streak}-day streak ends today! Your freeze is already used. Give 10 correct answers before 00:00.',
+  autoStreakFreeze: '🔥 You do not have 10 correct answers yet today. If you skip, your {streak}-day streak freezes ❄️, and if you skip tomorrow too, it is lost.',
+  autoStreakFrozen: '❄️ You did not study yesterday, so your {streak}-day streak was frozen and kept. A freeze lasts 1 day only: without 10 correct answers today the streak is lost.',
   streakLeft: '🎯 Correct answers left today to keep your streak: {left}.',
   autoTrial2d: '⏳ Your free trial ends on {until} (2 days left). Activate a subscription so your lessons do not stop.',
   autoTrialEnd: '⏳ Your free trial ends today. Activate a subscription to continue.',

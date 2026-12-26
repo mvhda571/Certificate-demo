@@ -33,7 +33,13 @@ test('morning plan orders subscription before exam before reminder', () => {
 test('no reminder for a student who already studied today; streak warning replaces the 21:00 reminder', () => {
   assert.deepEqual(planMessages(user({ last_study_date: '2026-12-17' }), 8, MORNING), []);
   const evening = planMessages(user({ reminder_hour: 21, streak: 5, last_study_date: '2026-12-16' }), 21, EVENING);
-  assert.deepEqual(evening, ['streak_risk']);
+  assert.deepEqual(evening, ['streak_freeze']);
+  const at = (frozen_on, hour, time) => planMessages(user({ reminder_hour: hour, streak: 5, last_study_date: '2026-12-16', frozen_on }), hour, time);
+  // Muzlatish shu hafta ishlatilgan bo'lsa «o'chadi», 7 kun o'tgan bo'lsa yana «muzlaydi».
+  assert.deepEqual(at('2026-12-16', 21, EVENING), ['streak_risk']);
+  assert.deepEqual(at('2026-12-11', 21, EVENING), ['streak_risk']);
+  assert.deepEqual(at('2026-12-10', 21, EVENING), ['streak_freeze']);
+  assert.deepEqual(at('2026-12-16', 8, MORNING), ['streak_frozen']);
   assert.deepEqual(planMessages(user({ reminder_hour: 21, reminder_enabled: false }), 21, EVENING), []);
 });
 
@@ -52,6 +58,19 @@ test('cron sends at most two automatic messages per student per day, most import
   assert.deepEqual(claimed, ['trial_2d', 'exam_7']);
   assert.equal(result.sent, 2);
   assert.match(sent[0].text, /2 kun qoldi/);
+});
+
+test('a streak warning is sent even when the daily limit is used up', async () => {
+  const sent = [];
+  useTelegramApi({ sendMessage: async (chatId, text) => { sent.push(text); } });
+  const sql = mockSql([
+    ['FROM telegram_accounts ta', () => [user({ streak: 5, last_study_date: '2026-12-16' })]],
+    ['FROM app_study_days WHERE frozen', () => [{ user_id: 'u1', day: '2026-12-16' }]],
+    ['FROM telegram_notifications WHERE day', () => [{ user_id: 'u1', sent: 2 }]],
+    ['INSERT INTO telegram_notifications', ([, kind]) => [{ kind }]],
+  ]);
+  assert.equal((await runCron(sql, 8, MORNING)).sent, 1);
+  assert.match(sent[0], /muzlatib saqlandi/);
 });
 
 test('cron skips a student who already got two messages today and a message already claimed', async () => {
