@@ -91,6 +91,7 @@ test('admins get only admin buttons, students get the student menu; admin button
       ['FROM telegram_chats', () => [{ started: 5, spammers: 1, linked: 2 }]],
       ['(SELECT count(*)::int FROM app_users WHERE role', () => [{ students: 1, bot_linked: 2, month_tiyin: 0, today_tiyin: 0 }]],
       ['DELETE FROM telegram_accounts', () => []],
+      ['DELETE FROM telegram_link_codes', () => []],
       ['DELETE FROM telegram_sessions', () => []],
       ...baseRoutes(account, session),
     ]);

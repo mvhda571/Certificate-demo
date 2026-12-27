@@ -4,6 +4,7 @@ import { gsap } from 'gsap'
 import { useTranslation } from 'react-i18next'
 import { HiArrowLeft, HiArrowRight, HiBeaker, HiSparkles } from 'react-icons/hi'
 import { gradeLabel } from '../lab/grades'
+import { LabCardLink, LabQuota } from '../components/LabQuota'
 import { fetchJson } from '../utils/fetchJson'
 
 // 3D sahna (three.js) bu sahifada yuklanmaydi: mavzu tanlangandagina laboratoriya ochiladi.
@@ -22,7 +23,7 @@ export function ChemistryLabListPage() {
 
   useEffect(() => {
     let alive = true
-    fetchJson('/api/lab/catalog', { headers: { Accept: 'application/json' } })
+    fetchJson('/api/lab/list', { headers: { Accept: 'application/json' }, cache: 'no-store' })
       .then((data) => { if (alive) setCatalog(data) })
       .catch((error) => { if (alive) setLoadError(error.message) })
     fetchJson('/api/lab/attempts', { headers: { Accept: 'application/json' }, cache: 'no-store' })
@@ -58,7 +59,7 @@ export function ChemistryLabListPage() {
         {grades.map(([grade, list]) => <section key={grade} aria-labelledby={`lab-grade-${grade}`}>
           <h2 id={`lab-grade-${grade}`} className="text-lg font-bold">{gradeLabel(t, grade)}</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {list.map((e) => <Link data-topic key={e.id} to={`${LAB_PATH}/${e.id}`} className={card}>
+            {list.map((e) => <LabCardLink key={e.id} quota={e.quota} to={`${LAB_PATH}/${e.id}`} className={card}>
               <div className="flex items-start justify-between gap-3">
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10"><HiBeaker className="h-6 w-6" /></span>
                 <Stars n={results[e.id]?.bestStars || 0} />
@@ -66,19 +67,19 @@ export function ChemistryLabListPage() {
               <p className="mt-4 text-xs font-bold uppercase tracking-widest text-emerald-500">{e.topic}</p>
               <h3 className="mt-1 text-xl font-black leading-tight">{e.title}</h3>
               <p className="mt-2 flex-1 text-sm text-slate-500 dark:text-slate-400">{e.eq}</p>
-              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-emerald-600 dark:border-slate-800">{t('lab.startTopic')} <HiArrowRight className="transition group-hover:translate-x-1" /></div>
-            </Link>)}
+              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-emerald-600 dark:border-slate-800">{t('lab.startTopic')} <span className="flex items-center gap-2"><LabQuota quota={e.quota} /><HiArrowRight className="transition group-hover:translate-x-1" /></span></div>
+            </LabCardLink>)}
           </div>
         </section>)}
         <section aria-labelledby="lab-free">
           <h2 id="lab-free" className="text-lg font-bold">{t('lab.freeTitle')}</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            <Link data-topic to={`${LAB_PATH}/erkin`} className={card}>
+            <LabCardLink quota={catalog.free.quota} to={`${LAB_PATH}/erkin`} className={card}>
               <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white"><HiSparkles className="h-6 w-6" /></span>
               <h3 className="mt-4 text-xl font-black leading-tight">{t('lab.freeTitle')}</h3>
-              <p className="mt-2 flex-1 text-sm text-slate-500 dark:text-slate-400">{t('lab.freeShort', { n: Object.keys(catalog.reagents).length })}</p>
-              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-emerald-600 dark:border-slate-800">{t('lab.startTopic')} <HiArrowRight className="transition group-hover:translate-x-1" /></div>
-            </Link>
+              <p className="mt-2 flex-1 text-sm text-slate-500 dark:text-slate-400">{t('lab.freeShort', { n: catalog.free.reagents })}</p>
+              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-emerald-600 dark:border-slate-800">{t('lab.startTopic')} <span className="flex items-center gap-2"><LabQuota quota={catalog.free.quota} /><HiArrowRight className="transition group-hover:translate-x-1" /></span></div>
+            </LabCardLink>
           </div>
         </section>
       </div>}

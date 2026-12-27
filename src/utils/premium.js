@@ -55,7 +55,7 @@ export function getAccess(profile, now = Date.now()) {
   const trialEnds = access.trialEndsAt ? new Date(access.trialEndsAt).getTime() : 0
   const daysLeft = (end) => Math.max(0, Math.ceil((end - now) / DAY_MS))
   const pro = Boolean(access.proUntil) && new Date(access.proUntil).getTime() > now
-  if (paidUntil > now) return { status: 'paid', active: true, pro, proUntil: access.proUntil || null, daysLeft: daysLeft(paidUntil), endsAt: access.paidUntil, trialDays: access.trialDays }
+  if (paidUntil > now) return { status: 'paid', active: true, pro, legacy: Boolean(access.legacy), proUntil: access.proUntil || null, daysLeft: daysLeft(paidUntil), endsAt: access.paidUntil, trialDays: access.trialDays }
   if (trialEnds > now) return { status: 'trial', active: true, daysLeft: daysLeft(trialEnds), endsAt: access.trialEndsAt, trialDays: access.trialDays }
   return { status: 'expired', active: false, daysLeft: 0, endsAt: null, trialDays: access.trialDays }
 }

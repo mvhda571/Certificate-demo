@@ -6,6 +6,7 @@ import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import katex from 'katex';
 import { LEGAL_UPDATED, REFUND_HOURS, REFUND_REPLY_DAYS, SELLER } from '../src/config/legal.js';
+import { PLAN_LIMITS } from '../src/config/planLimits.js';
 import { konspektCourses, isPro } from '../src/data/konspekt/index.js';
 import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
 import { demoQuestions, DEMO_SUBJECTS } from '../server/content/demo.mjs';
@@ -103,7 +104,7 @@ export function legalPages() {
     ]),
     '/oferta': legal('/oferta', 'Ommaviy oferta', `Certificate Academy tariflari, to‘lov tartibi va ${REFUND_HOURS} soatlik pul qaytarish qoidasi.`, [
       ['Nima taklif qilinadi', p('Ushbu oferta Certificate Academy saytidagi pullik obunaga tegishli. To‘lovni yuborgan foydalanuvchi oferta shartlarini qabul qilgan hisoblanadi.')],
-      ['Tariflar', ul([`Bepul sinov: ro‘yxatdan o‘tgandan keyin 10 kun, karta kerak emas.`, `Standart: ${som(standard)}, ${premiumDays()} kun.`, `Pro: ${som(pro)}, ${premiumDays()} kun. Standartdagi hamma narsa va Pro darsliklar.`]) + p('Obuna avtomatik uzaymaydi va pul o‘z-o‘zidan yechilmaydi. Narx o‘zgarsa, to‘langan muddatga ta’sir qilmaydi.')],
+      ['Tariflar', ul([`Bepul sinov: ro‘yxatdan o‘tgandan keyin 10 kun, karta kerak emas.`, `Standart: ${som(standard)}, ${premiumDays()} kun. Har laboratoriyaga ${PLAN_LIMITS.labOpens} marta, erkin laboratoriyaga ${PLAN_LIMITS.freeLabOpens} marta kirish va ${PLAN_LIMITS.openProCourses.length} ta Pro darslik.`, `Pro: ${som(pro)}, ${premiumDays()} kun. Standartdagi hamma narsa, cheklovsiz laboratoriya va barcha Pro darsliklar.`]) + p('Obuna avtomatik uzaymaydi va pul o‘z-o‘zidan yechilmaydi. Narx o‘zgarsa, to‘langan muddatga ta’sir qilmaydi.')],
       ['To‘lov va xizmatning yoqilishi', p('Foydalanuvchi Obuna sahifasida ko‘rsatilgan kartaga pul o‘tkazadi va chekni yuklaydi. Administrator chekni 24 soat ichida tekshiradi, tasdiqlangach obuna yoqiladi. Muddat tasdiqlangan vaqtdan boshlanadi; faol obuna uzaytirilsa, kunlar qo‘shiladi.')],
       ['Pulni qaytarish', ul([
         `To‘lovdan keyin ${REFUND_HOURS} soat (${REFUND_HOURS / 24} kun) ichida so‘ralsa, pul to‘liq qaytariladi. Sababini tushuntirish shart emas.`,

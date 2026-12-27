@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { gsap } from 'gsap'
 import { useTranslation } from 'react-i18next'
 import { HiArrowLeft, HiArrowRight, HiBeaker, HiCog, HiLightningBolt } from 'react-icons/hi'
+import { LabCardLink, LabQuota } from '../components/LabQuota'
 import { fetchJson } from '../utils/fetchJson'
 
 // 3D sahna bu sahifada yuklanmaydi: mavzu tanlangandagina laboratoriya ochiladi.
@@ -28,7 +29,7 @@ export function PhysicsLabListPage() {
 
   useEffect(() => {
     let alive = true
-    fetchJson('/api/fizlab/catalog', { headers: { Accept: 'application/json' } })
+    fetchJson('/api/fizlab/list', { headers: { Accept: 'application/json' }, cache: 'no-store' })
       .then((data) => { if (alive) setCatalog(data) })
       .catch((error) => { if (alive) setLoadError(error.message) })
     fetchJson('/api/fizlab/attempts', { headers: { Accept: 'application/json' }, cache: 'no-store' })
@@ -64,15 +65,15 @@ export function PhysicsLabListPage() {
         {grades.map(([grade, list], index) => <section key={grade} aria-labelledby={`fizlab-grade-${index}`}>
           <h2 id={`fizlab-grade-${index}`} className="text-lg font-bold">{grade} <span className="text-sm font-semibold text-slate-500">· {t('fizlab.count', { count: list.length })}</span></h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {list.map((topic) => <Link data-topic key={topic.id} to={`${FIZLAB_PATH}/${topic.id}`} className={card}>
+            {list.map((topic) => <LabCardLink key={topic.id} quota={topic.quota} to={`${FIZLAB_PATH}/${topic.id}`} className={card}>
               <div className="flex items-start justify-between gap-3">
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-sky-100 text-sky-600 dark:bg-sky-500/10"><TypeIcon type={topic.type} /></span>
                 {!topic.free && <Stars n={results[topic.id]?.bestStars || 0} />}
               </div>
               <h3 className="mt-4 text-xl font-black leading-tight">{topic.title}</h3>
               <p className="mt-2 flex-1 text-sm text-slate-500 dark:text-slate-400">{topic.desc}</p>
-              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-sky-600 dark:border-slate-800">{t('fizlab.startTopic')} <HiArrowRight className="transition group-hover:translate-x-1" /></div>
-            </Link>)}
+              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-sky-600 dark:border-slate-800">{t('fizlab.startTopic')} <span className="flex items-center gap-2"><LabQuota quota={topic.quota} /><HiArrowRight className="transition group-hover:translate-x-1" /></span></div>
+            </LabCardLink>)}
           </div>
         </section>)}
       </div>}

@@ -36,15 +36,20 @@ test('Mini App login opens a session only for a linked chat', async () => {
     ['INSERT INTO app_session_visits', () => []],
   ]);
   const ok = await handleTelegramLogin(new Request('https://example.test/api/auth/telegram', {
-    method: 'POST', body: JSON.stringify({ initData: signInitData(fields) }),
+    method: 'POST', headers: { origin: 'https://example.test' }, body: JSON.stringify({ initData: signInitData(fields) }),
   }), { sql });
   assert.equal(ok.status, 200);
   assert.match(ok.headers.get('set-cookie') || '', /=/);
 
   const bad = await handleTelegramLogin(new Request('https://example.test/api/auth/telegram', {
-    method: 'POST', body: JSON.stringify({ initData: signInitData(fields).replace('ali_student', 'x') }),
+    method: 'POST', headers: { origin: 'https://example.test' }, body: JSON.stringify({ initData: signInitData(fields).replace('ali_student', 'x') }),
   }), { sql });
   assert.equal(bad.status, 401);
+
+  const foreign = await handleTelegramLogin(new Request('https://example.test/api/auth/telegram', {
+    method: 'POST', headers: { origin: 'https://evil.example' }, body: JSON.stringify({ initData: signInitData(fields) }),
+  }), { sql });
+  assert.equal(foreign.status, 403);
 });
 
 test('an unlinked chat only gets the connect instructions, never a username link', async () => {

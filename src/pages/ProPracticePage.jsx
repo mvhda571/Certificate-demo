@@ -64,7 +64,7 @@ function Runner({ entry, topic, lang }) {
     return () => { alive = false }
   }, [entry.key, topicId, lang, attempt])
 
-  if (error === 'subscription_required') return <section className={panelClass}><ProLock title={topic.title}/></section>
+  if (error === 'pro_required' || error === 'subscription_required') return <section className={panelClass}><ProLock title={topic.title}/></section>
   if (!view) return <section className={panelClass}><ContentStatus error={error} retry={() => { setError(''); setAttempt(value => value + 1) }}/></section>
 
   const { question } = view

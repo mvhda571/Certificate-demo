@@ -68,11 +68,10 @@ export function AdminPage() {
   const counts = { payments: overview?.overview?.pending_requests, messages: overview?.overview?.new_feedback }
 
   return <div className="space-y-5">
-    <section className="relative flex flex-wrap items-end justify-between gap-3 overflow-hidden rounded-[28px] bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900 p-6 text-white shadow-xl sm:p-7">
-      <span className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-emerald-400/20 blur-2xl"/>
-      <div className="relative"><p className="text-xs font-bold uppercase tracking-[.25em] text-emerald-300">Administrator</p><h1 className="mt-1 text-2xl font-black sm:text-3xl">Boshqaruv paneli</h1><p className="mt-1 text-sm text-slate-300">To‘lovlar, o‘quvchilar, xabarlar va platforma analitikasi.</p></div>
-      <button type="button" onClick={refreshOverview} className="relative inline-flex items-center gap-2 rounded-xl bg-white/10 px-3 py-2 text-sm font-semibold backdrop-blur transition hover:bg-white/20"><FiRefreshCw/> Yangilash</button>
-    </section>
+    <div className="flex flex-wrap items-center justify-between gap-3">
+      <h1 className="text-2xl font-black">Boshqaruv paneli</h1>
+      <button type="button" onClick={refreshOverview} className="btn-secondary px-3 py-2 text-sm"><FiRefreshCw/> Yangilash</button>
+    </div>
     <nav aria-label="Admin bo‘limlari" className="sticky top-2 z-20 flex gap-1 overflow-x-auto rounded-2xl bg-slate-100/95 p-1 backdrop-blur dark:bg-slate-800/95">
       {TABS.map(([id, label, Icon]) => <button key={id} type="button" onClick={() => openTab(id)} aria-current={tab === id ? 'page' : undefined} className={`flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-bold transition ${tab === id ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'}`}>
         <Icon/> {label}{counts[id] > 0 && <span className="grid min-w-5 place-items-center rounded-full bg-red-500 px-1.5 text-[11px] text-white">{counts[id]}</span>}

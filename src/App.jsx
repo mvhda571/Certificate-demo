@@ -67,9 +67,9 @@ function PageFallback() {
   return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">Yuklanmoqda...</div>
 }
 
-// Bepul sinov tugagan va obuna to'lanmagan o'quvchiga faqat profil, obuna, adminga yozish va Pro darsliklarning 1-mavzulari
-// (qolganini server yopadi) ochiq qoladi.
-const OPEN_WITHOUT_ACCESS = ['/pro', '/profile', '/subscription', '/feedback', '/analytics']
+// Sinov yoki obuna muddati tugagan o'quvchiga faqat profil, natijalar, obuna (to'lov), adminga yozish va Pro darsliklarning
+// 1-mavzulari (qolganini server yopadi) ochiq qoladi; qolgan har qanday bo'limda tariflar va to'lov chiqadi.
+const OPEN_WITHOUT_ACCESS = ['/pro', '/profile', '/results', '/subscription', '/feedback', '/analytics']
 
 function AccessGuard({ children }) {
   const location = useLocation()
@@ -175,8 +175,13 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.25 }}
               >
-                <Suspense fallback={<PageFallback />}><AccessGuard><Routes>
-                  <Route path="/" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <HomePage />} />
+                <Suspense fallback={<PageFallback />}>{userRole === 'admin' ? <Routes>
+                  {/* Admin o'quvchi bo'limlarini ko'rmaydi: qolgan har qanday manzil panelga qaytaradi. */}
+                  <Route path="/admin" element={<AdminPage />} />
+                  <Route path="/profile" element={<ProfilePage />} />
+                  <Route path="*" element={<Navigate to="/admin" replace />} />
+                </Routes> : <AccessGuard><Routes>
+                  <Route path="/" element={<HomePage />} />
                   <Route path="/subjects" element={<SubjectsPage />} />
                   <Route path="/fanlar" element={<SubjectsPage />} />
                   <Route path="/subjects/tarix" element={<HistoryGradesPage />} />
@@ -220,16 +225,16 @@ function App() {
                   <Route path="/tutor" element={<TutorPage />} />
                   <Route path="/profile" element={<ProfilePage />} />
                   <Route path="/feedback" element={<FeedbackPage />} />
-                  <Route path="/subscription" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <SubscriptionPage />} />
-                  <Route path="/admin" element={userRole === 'admin' ? <AdminPage /> : <Navigate to="/" replace />} />
+                  <Route path="/subscription" element={<SubscriptionPage />} />
+                  <Route path="/admin" element={<Navigate to="/" replace />} />
                   <Route path="/results" element={<ResultsPage />} />
-                  <Route path="/mistakes" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <MistakesPage />} />
-                  <Route path="/mistakes/drill" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <WeakTopicsDrillPage />} />
+                  <Route path="/mistakes" element={<MistakesPage />} />
+                  <Route path="/mistakes/drill" element={<WeakTopicsDrillPage />} />
                   <Route path="/leaderboard" element={<LeaderboardPage />} />
                   <Route path="/login" element={<HomePage />} />
                   <Route path="/analytics" element={<ProfilePage />} />
                   <Route path="*" element={<NotFoundPage />} />
-                </Routes></AccessGuard></Suspense>
+                </Routes></AccessGuard>}</Suspense>
               </motion.div>
             </AnimatePresence>
             <ProfileRealtimeSync />

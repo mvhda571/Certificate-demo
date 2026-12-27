@@ -5,6 +5,9 @@ import { HiArrowLeft, HiArrowRight, HiArrowsExpand, HiBeaker, HiCamera, HiClock,
 import { evalCond, mistakeText, replay } from '../lab/engine'
 import { LabScene, MAX_BOTTLES } from '../lab/LabScene'
 import { gradeLabel } from '../lab/grades'
+import { LabQuota } from '../components/LabQuota'
+import { ProOffer } from '../components/ProOffer'
+import { useLabOpen } from '../hooks/useLabOpen'
 import { fetchJson } from '../utils/fetchJson'
 import { inTelegram } from '../utils/fullscreen'
 import '../lab/lab.css'
@@ -54,8 +57,9 @@ function LabView({ expId }) {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const mode = expId === FREE_SLUG ? FREE : expId
-  const [catalog, setCatalog] = useState(null)
-  const [loadError, setLoadError] = useState('')
+  const { data, error: loadError } = useLabOpen('lab', expId)
+  const catalog = data?.catalog || null
+  const close = useCallback(() => navigate(LAB_PATH), [navigate])
   const [webgl] = useState(() => { try { const c = document.createElement('canvas'); return Boolean(c.getContext('webgl2') || c.getContext('webgl')) } catch { return false } })
   const [sceneFailed, setSceneFailed] = useState(false)
   const [guide, setGuide] = useState(true)
@@ -90,14 +94,6 @@ function LabView({ expId }) {
   const experiment = mode && mode !== FREE ? experiments.find((e) => e.id === mode) : null
   const freeExperiment = useMemo(() => catalog && { id: FREE, vessel: freeVessel, reagents: Object.keys(catalog.reagents), mistakes: [] }, [catalog, freeVessel])
   const active = experiment || freeExperiment
-
-  useEffect(() => {
-    let alive = true
-    fetchJson('/api/lab/catalog', { headers: { Accept: 'application/json' } })
-      .then((data) => { if (alive) setCatalog(data) })
-      .catch((error) => { if (alive) setLoadError(error.message) })
-    return () => { alive = false }
-  }, [])
 
   const note = useCallback((text, type = '') => {
     const id = `${Date.now()}-${Math.random()}`
@@ -272,7 +268,8 @@ function LabView({ expId }) {
   const sceneError = !webgl || sceneFailed ? t('lab.error3d') : ''
   const phLabel = ph == null ? t('lab.phEmpty') : `pH ${ph.toFixed(1)} · ${ph > 7.4 ? t('lab.basic') : ph < 6.6 ? t('lab.acidic') : t('lab.neutral')}`
 
-  if (catalog && mode !== FREE && !experiment) return <Navigate to={LAB_PATH} replace />
+  if (loadError === 'lab_limit') return <ProOffer reason="lab" onClose={close}/>
+  if (loadError === 'not_found') return <Navigate to={LAB_PATH} replace />
   if (loadError) {
     return <div className="hero-panel"><h1 className="page-title">{t('lab.title')}</h1><p className="mt-3 text-sm text-rose-600">{loadError === 'subscription_required' ? t('lab.locked') : t('lab.loadError')}</p></div>
   }
@@ -282,6 +279,7 @@ function LabView({ expId }) {
     <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.14),transparent_40%)]">
       <p className="eyebrow">{experiment ? `${gradeLabel(t, experiment.grade)} · ${experiment.topic}` : t('lab.title')}</p>
       <h1 className="page-title">{experiment ? experiment.title : t('lab.freeTitle')}</h1>
+      <LabQuota quota={data?.quota} className="mt-3" />
       <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('lab.subtitle')}</p>
     </section>
 

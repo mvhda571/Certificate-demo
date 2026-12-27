@@ -9,7 +9,8 @@ import { answerQuestion, loadBank, nextQuestion, publicPracticeQuestion, topicPr
 import { readServerState, saveServerState } from './userState.mjs';
 import { gradeSession, publicQuestion, finishPart, startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
-import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
+import { canOpenProTopic } from '../../src/config/planLimits.js';
+import { accessState, lockedCode, proCourseFor } from './access.mjs';
 import { recordStudySafely } from './awards.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { findSessionUser } from './session.mjs';
@@ -114,7 +115,8 @@ function practiceBank(key, lang) {
 async function practice(sql, user, { key, topicId, lang, answer }) {
   const topic = practiceBank(key, lang).find((item) => item.id === topicId);
   if (!topic) throw new HttpError(404, 'not_found');
-  if (!canOpenProTopic(accessState(user), topicId)) throw new HttpError(402, 'subscription_required');
+  const access = accessState(user);
+  if (!canOpenProTopic(access, key, topicId)) throw new HttpError(402, lockedCode(access));
   const stateKey = `practice:${key}`;
   const before = await readServerState(sql, user.id, stateKey) || { n: 0, u: {}, cur: null };
   let state = before;
@@ -221,7 +223,7 @@ async function handle(request, injectedSql) {
     const bank = practiceBank(key);
     const state = await readServerState(sql, user.id, `practice:${key}`) || { u: {} };
     const access = accessState(user);
-    return json(200, { topics: bank.map((topic) => ({ id: topic.id, locked: !canOpenProTopic(access, topic.id), ...topicProgress(state, topic) })) });
+    return json(200, { topics: bank.map((topic) => ({ id: topic.id, locked: !canOpenProTopic(access, key, topic.id), ...topicProgress(state, topic) })) });
   }
   if (path === '/api/pro/practice' && method === 'POST') {
     const user = await requireUser(sql, request);
@@ -239,7 +241,7 @@ async function handle(request, injectedSql) {
       const entry = courseByKey(param('key'));
       if (!entry) throw new HttpError(404, 'not_found');
       const course = loadCourse(entry, hasTranslation(entry, param('lang')) ? param('lang') : 'uz');
-      return json(200, publicCourse(pro ? proCourseFor(access, course) : course));
+      return json(200, publicCourse(pro ? proCourseFor(access, entry.key, course) : course));
     }
     if (path === '/api/content/curriculum') {
       const grades = Object.hasOwn(curricula, param('subject')) ? curricula[param('subject')] : {};

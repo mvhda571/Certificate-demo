@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { gsap } from 'gsap'
 import { useTranslation } from 'react-i18next'
 import { HiArrowLeft, HiArrowRight, HiCube } from 'react-icons/hi'
+import { LabCardLink, LabQuota } from '../components/LabQuota'
 import { fetchJson } from '../utils/fetchJson'
 
 // 3D sahna bu sahifada yuklanmaydi: mavzu tanlangandagina laboratoriya ochiladi.
@@ -21,7 +22,7 @@ export function BiologyLabListPage() {
 
   useEffect(() => {
     let alive = true
-    fetchJson('/api/biolab/catalog', { headers: { Accept: 'application/json' } })
+    fetchJson('/api/biolab/list', { headers: { Accept: 'application/json' }, cache: 'no-store' })
       .then((data) => { if (alive) setCatalog(data) })
       .catch((error) => { if (alive) setLoadError(error.message) })
     fetchJson('/api/biolab/attempts', { headers: { Accept: 'application/json' }, cache: 'no-store' })
@@ -60,15 +61,15 @@ export function BiologyLabListPage() {
         {grades.map((list, index) => <section key={`${list[0].gradeLabel}|${list[0].group}`} aria-labelledby={`biolab-grade-${index}`}>
           <h2 id={`biolab-grade-${index}`} className="text-lg font-bold">{list[0].gradeLabel} <span className="text-sm font-semibold text-slate-500">· {list[0].group}</span></h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {list.map((topic) => <Link data-topic key={topic.id} to={`${BIOLAB_PATH}/${topic.id}`} className={card}>
+            {list.map((topic) => <LabCardLink key={topic.id} quota={topic.quota} to={`${BIOLAB_PATH}/${topic.id}`} className={card}>
               <div className="flex items-start justify-between gap-3">
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10"><HiCube className="h-6 w-6" /></span>
                 <Stars n={results[topic.id]?.bestStars || 0} />
               </div>
               <h3 className="mt-4 text-xl font-black leading-tight">{topic.title}</h3>
               <p className="mt-2 flex-1 text-sm text-slate-500 dark:text-slate-400">{topic.desc}</p>
-              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-emerald-600 dark:border-slate-800">{t('biolab.startTopic')} <HiArrowRight className="transition group-hover:translate-x-1" /></div>
-            </Link>)}
+              <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-bold text-emerald-600 dark:border-slate-800">{t('biolab.startTopic')} <span className="flex items-center gap-2"><LabQuota quota={topic.quota} /><HiArrowRight className="transition group-hover:translate-x-1" /></span></div>
+            </LabCardLink>)}
           </div>
         </section>)}
         <p className="text-xs text-slate-500">{t('biolab.credit')}</p>

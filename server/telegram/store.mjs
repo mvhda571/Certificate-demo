@@ -164,6 +164,8 @@ export async function linkChat(sql, chatId, userId, language) {
 }
 
 export async function unlinkUser(sql, userId) {
+  // Hali ishlatilmagan ulash havolasi ham bekor bo'ladi.
+  await sql`DELETE FROM telegram_link_codes WHERE user_id = ${userId} AND used_at IS NULL`;
   const rows = await sql`DELETE FROM telegram_accounts WHERE user_id = ${userId} RETURNING chat_id`;
   for (const row of rows) await sql`DELETE FROM telegram_sessions WHERE chat_id = ${row.chat_id}`;
   return rows.length > 0;

@@ -1,6 +1,7 @@
 import { loadCourse } from '../server/content/lessons.mjs';
 import { handleContentRequest } from '../server/platform/content.mjs';
 import { sessionCookieName } from '../server/platform/session.mjs';
+import { PLAN_LIMITS } from '../src/config/planLimits.js';
 import { isPro, konspektCourses } from '../src/data/konspekt/index.js';
 
 const ORIGIN = 'http://localhost';
@@ -12,8 +13,10 @@ export const expired = user({ trial_started_at: new Date(Date.now() - 60 * DAY).
 export const paid = user({ trial_started_at: expired.trial_started_at, premium_until: new Date(Date.now() + DAY).toISOString() });
 export const pro = user({ ...paid, pro_until: paid.premium_until });
 const admin = user({ role: 'admin', trial_started_at: expired.trial_started_at });
-// Standart (paid) obunada ham Pro darsliklarning faqat 1-mavzusi ochiq.
-export const limited = { trial, expired, paid };
+// Cheklovlardan oldin to'lagan Standart o'quvchi (migratsiya 028).
+export const legacy = user({ ...paid, legacy_until: paid.premium_until });
+// Standart va sinovda faqat config'dagi 3 ta Pro darslik ochiq.
+export const limited = { trial, paid };
 export const full = { pro, admin };
 
 export function mockSql(account, states = new Map()) {
@@ -42,11 +45,13 @@ export const call = async (request, sql) => { const response = await handleConte
 export const practice = (sql, key, topicId, answer, lang) => call(post('/api/pro/practice', { key, topicId, answer, lang }), sql);
 
 export const courses = Object.values(konspektCourses).filter(isPro);
+export const isOpenCourse = (entry) => PLAN_LIMITS.openProCourses.includes(entry.key);
 
-// Yopiq mavzularda bor, ochiq 1-mavzu va mavzu nomlarida yo'q matnlar.
-export function secretsOf(entry, lang) {
-  const [first, ...closed] = loadCourse(entry, lang).topics;
-  const open = JSON.stringify([first, entry.course.topics]);
+// Yopiq mavzularda bor, ochiq mavzularda (`openTopics` — nechta birinchi mavzu ochiq) va mavzu nomlarida yo'q matnlar.
+export function secretsOf(entry, lang, openTopics = 0) {
+  const { topics } = loadCourse(entry, lang);
+  const closed = topics.slice(openTopics);
+  const open = JSON.stringify([topics.slice(0, openTopics), entry.course.topics]);
   const texts = closed.flatMap((topic) => [
     ...topic.sections.map((section) => section.body), ...topic.flashcards.flatMap((card) => [card.front, card.back]),
     ...topic.quiz.flatMap((question) => [question.text, question.explanation]),

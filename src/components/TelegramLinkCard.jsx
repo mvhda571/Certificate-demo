@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
+import { useUserStore } from '../store/useUserStore'
 import { formatLocalizedDate } from '../utils/format'
 import { FiCheckCircle, FiSend, FiXCircle } from 'react-icons/fi'
 
@@ -19,6 +20,7 @@ async function request(method) {
 
 export function TelegramLinkCard() {
   const { t, i18n } = useTranslation()
+  const isAdmin = useUserStore(state => state.profile.role === 'admin')
   const [status, setStatus] = useState(null)
   const [busy, setBusy] = useState(false)
   const [waiting, setWaiting] = useState(false)
@@ -92,7 +94,7 @@ export function TelegramLinkCard() {
     {linked && status.blocked && <p className="text-sm text-amber-600">{t('ui.telegram.blocked')}</p>}
     {linked && status.linkedAt && <p className="text-sm text-slate-500">{t('ui.telegram.linkedAt', { date: formatLocalizedDate(status.linkedAt, i18n.language) })}</p>}
     {!linked && waiting && <p className="text-sm text-slate-500">{t('ui.telegram.waitA')} <b>Start</b> {t('ui.telegram.waitB')}</p>}
-    {status?.referral && <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
+    {!isAdmin && status?.referral && <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
       <p className="font-bold">👥 {t('ui.telegram.invite')}</p>
       <p className="text-slate-500">{t('ui.telegram.refA')} <b>{t('ui.telegram.refDays')}</b>{t('ui.telegram.refB').startsWith('.') ? '' : ' '}{t('ui.telegram.refB')} <b>{status.referral.invited}</b>, {t('ui.telegram.refC')} <b>{status.referral.rewarded}</b>.</p>
       {status.referral.code && <div className="flex items-center gap-2">

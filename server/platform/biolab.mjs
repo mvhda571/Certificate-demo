@@ -8,12 +8,15 @@ import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { ensureTable, LAB_XP_PER_STAR } from './lab.mjs';
 import { recordStudySafely } from './awards.mjs';
 import { awardXp, DailyXpLimitError, XP_PER_CORRECT } from './leaderboard.mjs';
+import { labQuotas, openLab, wasOpened } from './labUsage.mjs';
 import { findSessionUser } from './session.mjs';
 
 export const MAX_ANSWERS = 200;
 const ID_PATTERN = /^[a-zA-Z0-9._:-]{1,100}$/;
 const ANSWER_PATTERN = /^[a-zA-Z0-9_]{1,40}$/;
 const topics = new Map(catalog.topics.map((t) => [t.id, t]));
+// Ro'yxatda faqat karta ma'lumoti: qismlar, topshiriqlar va izohlar laboratoriya ochilganda keladi.
+const summary = ({ id, title, desc, gradeLabel, group }) => ({ id, title, desc, gradeLabel, group });
 export const bioId = (topicId) => `bio:${topicId}`;
 
 class HttpError extends Error {
@@ -120,24 +123,38 @@ async function readJson(request) {
 async function requireAccess(sql, request) {
   const user = await findSessionUser(sql, request);
   if (!user) throw new HttpError(401, 'unauthenticated');
-  if (!accessState(user).active) throw new HttpError(402, 'subscription_required');
-  return user;
+  const access = accessState(user);
+  if (!access.active) throw new HttpError(402, 'subscription_required');
+  return { user, access };
 }
 
 async function handle(request, injectedSql, deps) {
   const path = new URL(request.url).pathname;
   const method = request.method.toUpperCase();
   const sql = injectedSql || getDatabase();
-  if (path === '/api/biolab/catalog' && method === 'GET') {
-    await requireAccess(sql, request);
-    return json(200, catalog, { 'Cache-Control': 'private, max-age=300' });
+  if (path === '/api/biolab/list' && method === 'GET') {
+    const { user, access } = await requireAccess(sql, request);
+    const quota = await labQuotas(sql, user, access);
+    return json(200, { topics: catalog.topics.map((t) => ({ ...summary(t), quota: quota(bioId(t.id), t.free) })) });
+  }
+  if (path === '/api/biolab/open' && method === 'POST') {
+    const { user, access } = await requireAccess(sql, request);
+    const topic = topics.get((await readJson(request))?.id);
+    if (!topic) throw new HttpError(404, 'not_found');
+    if (!(await openLab(sql, user, access, bioId(topic.id), topic.free))) throw new HttpError(402, 'lab_limit');
+    return json(200, {
+      topic,
+      nextId: catalog.topics[catalog.topics.indexOf(topic) + 1]?.id || null,
+      quota: (await labQuotas(sql, user, access))(bioId(topic.id), topic.free),
+    });
   }
   if (path === '/api/biolab/attempts') {
-    const user = await requireAccess(sql, request);
+    const { user, access } = await requireAccess(sql, request);
     if (method === 'GET') return json(200, await listBioResults(sql, user.id));
     if (method === 'POST') {
       const parsed = parseBioAttempt(await readJson(request));
       if (!parsed) throw new HttpError(400, 'invalid_attempt');
+      if (!(await wasOpened(sql, user, access, bioId(parsed.topic.id)))) throw new HttpError(402, 'lab_limit');
       return json(200, await saveBioAttempt(sql, user.id, parsed, deps));
     }
   }

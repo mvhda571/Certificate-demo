@@ -1,7 +1,8 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { HiArrowLeft, HiArrowRight, HiBookOpen, HiCollection, HiPencilAlt } from 'react-icons/hi'
+import { HiArrowLeft, HiArrowRight, HiBookOpen, HiCollection, HiLockClosed, HiPencilAlt } from 'react-icons/hi'
 import { DavriyJadval } from '../components/DavriyJadval'
+import { canOpenProTopic } from '../config/planLimits'
 import { findKonspektCourse, isPro, konspektCourses } from '../data/konspekt'
 import { useUserStore } from '../store/useUserStore'
 import { getAccess } from '../utils/premium'
@@ -10,6 +11,8 @@ import { HistoryProgram } from './HistoryGradePage'
 const FANS = [...new Set(Object.values(konspektCourses).filter(isPro).map(entry => entry.track))]
 const KINDS = [['kitob', 'book', HiBookOpen], ['toplam', 'collection', HiCollection]]
 const proCourse = (fan, kind) => findKonspektCourse(kind, fan, 'pro')
+// Butun kurs ochiqmi. Qulfli kursga ham kiriladi: 1-mavzusi hammaga ochiq, qolganini server yopadi.
+const isOpen = (access, entry) => access.status === 'unknown' || canOpenProTopic(access, entry.key)
 const cardClass = 'group card-panel p-6 transition hover:-translate-y-1 hover:border-orange-300 hover:shadow-xl'
 const iconClass = 'grid h-12 w-12 place-items-center rounded-2xl bg-orange-100 text-orange-600 dark:bg-orange-500/10'
 const footClass = 'mt-5 flex items-center justify-between border-t border-slate-100 pt-4 text-sm font-bold text-orange-600 dark:border-slate-800'
@@ -24,12 +27,13 @@ function Hero({ eyebrow, title, children }) {
 
 export function ProSubjectsPage() {
   const { t } = useTranslation()
+  const access = getAccess(useUserStore(state => state.profile))
   return <div className="space-y-7">
     <Hero eyebrow="Pro" title={t('pro.title')}>{t('pro.info')}</Hero>
     <section className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{FANS.map(fan => <Link key={fan} to={`/pro/${fan}`} className={cardClass}>
       <span className={iconClass}><HiBookOpen className="h-6 w-6"/></span>
       <h2 className="mt-5 text-2xl font-black">{t(`pro.subjects.${fan}`)}</h2>
-      <p className="mt-2 text-sm text-slate-500">{KINDS.map(([kind, label]) => `${t(`pro.${label}`)}: ${t('pro.topics', { count: proCourse(fan, kind).course.topics.length })}`).join(' · ')}</p>
+      <ul className="mt-2 space-y-1 text-sm text-slate-500">{KINDS.map(([kind, label]) => <li key={kind} className="flex items-center gap-1.5">{t(`pro.${label}`)}: {t('pro.topics', { count: proCourse(fan, kind).course.topics.length })}{!isOpen(access, proCourse(fan, kind)) && <HiLockClosed role="img" aria-label={t('limits.withPro')} className="text-orange-500"/>}</li>)}</ul>
       <div className={footClass}>{t('pro.open')} <HiArrowRight className="transition group-hover:translate-x-1"/></div>
     </Link>)}</section>
   </div>
@@ -38,17 +42,18 @@ export function ProSubjectsPage() {
 export function ProSubjectPage() {
   const { t } = useTranslation()
   const { fan } = useParams()
+  const access = getAccess(useUserStore(state => state.profile))
   if (!FANS.includes(fan)) return <Navigate to="/pro" replace/>
   return <div className="space-y-7">
     <Link to="/pro" className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft/> {t('pro.back')}</Link>
     <Hero eyebrow={t('pro.title')} title={t(`pro.subjects.${fan}`)}/>
-    <section className="grid gap-5 sm:grid-cols-2">{KINDS.map(([kind, label, Icon]) => <Link key={kind} to={`/pro/${fan}/${kind}`} className={cardClass}>
-      <span className={iconClass}><Icon className="h-6 w-6"/></span>
+    <section className="grid gap-5 sm:grid-cols-2">{KINDS.map(([kind, label, Icon]) => { const open = isOpen(access, proCourse(fan, kind)); return <Link key={kind} to={`/pro/${fan}/${kind}`} className={cardClass}>
+      <span className={iconClass}>{open ? <Icon className="h-6 w-6"/> : <HiLockClosed className="h-6 w-6"/>}</span>
       <p className="mt-5 text-xs font-bold uppercase tracking-widest text-orange-500">{t('pro.topics', { count: proCourse(fan, kind).course.topics.length })}</p>
       <h2 className="mt-2 text-2xl font-black">{t(`pro.${label}`)}</h2>
       <p className="mt-2 min-h-10 text-sm text-slate-500">{t(`pro.${label}Text`)}</p>
-      <div className={footClass}>{t('konspekt.openLessons')} <HiArrowRight className="transition group-hover:translate-x-1"/></div>
-    </Link>)}</section>
+      <div className={footClass}>{t(open ? 'konspekt.openLessons' : 'limits.firstTopic')} <HiArrowRight className="transition group-hover:translate-x-1"/></div>
+    </Link> })}</section>
     {fan === 'kimyo' && <section className="card-panel p-5 sm:p-6"><h2 className="mb-4 text-xl font-black">{t('pro.periodicTable')}</h2><DavriyJadval/></section>}
   </div>
 }
