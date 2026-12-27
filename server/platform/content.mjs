@@ -9,7 +9,8 @@ import { answerQuestion, loadBank, nextQuestion, publicPracticeQuestion, topicPr
 import { readServerState, saveServerState } from './userState.mjs';
 import { gradeSession, publicQuestion, finishPart, startSession, submitSession, TestError } from './testSessions.mjs';
 import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
-import { accessState, canOpenProTopic, proCourseFor } from './access.mjs';
+import { canOpenProTopic } from '../../src/config/planLimits.js';
+import { accessState, lockedCode, proCourseFor } from './access.mjs';
 import { recordStudySafely } from './awards.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { findSessionUser } from './session.mjs';
@@ -114,7 +115,8 @@ function practiceBank(key, lang) {
 async function practice(sql, user, { key, topicId, lang, answer }) {
   const topic = practiceBank(key, lang).find((item) => item.id === topicId);
   if (!topic) throw new HttpError(404, 'not_found');
-  if (!canOpenProTopic(accessState(user), topicId)) throw new HttpError(402, 'subscription_required');
+  const access = accessState(user);
+  if (!canOpenProTopic(access, key, topicId)) throw new HttpError(402, lockedCode(access));
   const stateKey = `practice:${key}`;
   const before = await readServerState(sql, user.id, stateKey) || { n: 0, u: {}, cur: null };
   let state = before;
@@ -195,10 +197,8 @@ async function handle(request, injectedSql) {
     return json(200, { subject, variants: listMockVariants(subject) });
   }
   if (path === '/api/tests/start' && method === 'POST') {
-    const user = await requireUser(sql, request);
+    const user = await requireAccess(sql, request);
     const body = await readBody(request, startSchema);
-    // Pro kursning ochiq mavzusini startSession tekshiradi; qolgan hamma testlar faol huquq talab qiladi.
-    if (!(body.source === 'konspekt' && isPro(courseByKey(body.key))) && !accessState(user).active) throw new HttpError(402, 'subscription_required');
     await rateLimit(sql, `start:${user.id}`, 60, 60);
     await loadDecisions(sql);
     return json(200, await startSession(sql, user, body));
@@ -216,30 +216,27 @@ async function handle(request, injectedSql) {
     return json(200, await finishPart(sql, user, body));
   }
   if (path === '/api/pro/practice' && method === 'GET') {
-    const user = await requireUser(sql, request);
+    const user = await requireAccess(sql, request);
     const key = url.searchParams.get('key') || '';
     const bank = practiceBank(key);
     const state = await readServerState(sql, user.id, `practice:${key}`) || { u: {} };
     const access = accessState(user);
-    return json(200, { topics: bank.map((topic) => ({ id: topic.id, locked: !canOpenProTopic(access, topic.id), ...topicProgress(state, topic) })) });
+    return json(200, { topics: bank.map((topic) => ({ id: topic.id, locked: !canOpenProTopic(access, key, topic.id), ...topicProgress(state, topic) })) });
   }
   if (path === '/api/pro/practice' && method === 'POST') {
-    const user = await requireUser(sql, request);
+    const user = await requireAccess(sql, request);
     const body = await readBody(request, practiceSchema);
     await rateLimit(sql, `practice:${user.id}`, 1000, 60);
     return json(200, await practice(sql, user, body));
   }
   if (path.startsWith('/api/content/') && method === 'GET') {
-    const user = await requireUser(sql, request);
-    const access = accessState(user);
+    const user = await requireAccess(sql, request);
     const param = (name) => url.searchParams.get(name) || '';
-    const pro = path === '/api/content/konspekt' && isPro(courseByKey(param('key')));
-    if (!pro && !access.active) throw new HttpError(402, 'subscription_required');
     if (path === '/api/content/konspekt') {
       const entry = courseByKey(param('key'));
       if (!entry) throw new HttpError(404, 'not_found');
       const course = loadCourse(entry, hasTranslation(entry, param('lang')) ? param('lang') : 'uz');
-      return json(200, publicCourse(pro ? proCourseFor(access, course) : course));
+      return json(200, publicCourse(isPro(entry) ? proCourseFor(accessState(user), entry.key, course) : course));
     }
     if (path === '/api/content/curriculum') {
       const grades = Object.hasOwn(curricula, param('subject')) ? curricula[param('subject')] : {};

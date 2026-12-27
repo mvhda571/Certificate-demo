@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { HiLockClosed } from 'react-icons/hi'
 
-// Obunasiz yopiq Pro mavzu: matn serverdan kelmaydi, o'rniga qulf va obuna tugmasi.
+// Yopiq Pro darslik mavzusi: matn serverdan kelmaydi, o'rniga qulf va obuna tugmasi.
 export function ProLock({ title }) {
   const { t } = useTranslation()
   return <div className="py-12 text-center">

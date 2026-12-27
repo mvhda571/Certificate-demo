@@ -38,6 +38,7 @@ const migrations = [
   ['025-test-parts.sql', new URL('../db/migrations/025-test-parts.sql', import.meta.url)],
   ['026-essay-check.sql', new URL('../db/migrations/026-essay-check.sql', import.meta.url)],
   ['027-streak-freeze.sql', new URL('../db/migrations/027-streak-freeze.sql', import.meta.url)],
+  ['028-plan-limits.sql', new URL('../db/migrations/028-plan-limits.sql', import.meta.url)],
 ];
 
 try {

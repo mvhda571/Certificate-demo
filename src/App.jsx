@@ -67,9 +67,9 @@ function PageFallback() {
   return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">Yuklanmoqda...</div>
 }
 
-// Bepul sinov tugagan va obuna to'lanmagan o'quvchiga faqat profil, obuna, adminga yozish va Pro darsliklarning 1-mavzulari
-// (qolganini server yopadi) ochiq qoladi.
-const OPEN_WITHOUT_ACCESS = ['/pro', '/profile', '/subscription', '/feedback', '/analytics']
+// Sinov yoki obuna muddati tugagan o'quvchiga faqat profil, natijalar, obuna (to'lov) va adminga yozish ochiq qoladi;
+// qolgan har qanday bo'limda tariflar va to'lov chiqadi. '/profile' alohida: '/pro' yopiq.
+const OPEN_WITHOUT_ACCESS = ['/profile', '/results', '/subscription', '/feedback', '/analytics']
 
 function AccessGuard({ children }) {
   const location = useLocation()

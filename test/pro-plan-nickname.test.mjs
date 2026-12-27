@@ -1,20 +1,38 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { accessState, canOpenProTopic } from '../server/platform/access.mjs';
+import { accessState } from '../server/platform/access.mjs';
+import { canOpenProTopic, hasUnlimitedLabs, PLAN_LIMITS } from '../src/config/planLimits.js';
+import { konspektCourses } from '../src/data/konspekt/index.js';
 import { parseNickname } from '../server/platform/leaderboard.mjs';
 import { planOffers, planPriceSom } from '../server/platform/payments.mjs';
 
 const day = (n) => new Date(Date.now() + n * 86_400_000).toISOString();
 const base = { role: 'student', trial_started_at: day(-60), created_at: day(-60) };
 
-test('Standart obuna Pro darsliklarni ochmaydi, Pro ochadi, muddati tugagach yana yopiladi', () => {
+const [OPEN] = PLAN_LIMITS.openProCourses;
+const CLOSED = 'pro-fizika-toplam';
+
+test('config: ochiq darsliklar 3 ta va hammasi haqiqiy Pro kurs', () => {
+  assert.equal(new Set(PLAN_LIMITS.openProCourses).size, 3);
+  for (const key of PLAN_LIMITS.openProCourses) assert.ok(key.startsWith('pro-') && Object.values(konspektCourses).some((entry) => entry.key === key), key);
+});
+
+test('oldin to‘lagan o‘quvchi joriy muddati tugaguncha eski imkoniyatlarida qoladi', () => {
+  const legacy = accessState({ ...base, premium_until: day(35), legacy_until: day(5) });
+  assert.deepEqual([legacy.legacy, hasUnlimitedLabs(legacy), canOpenProTopic(legacy, CLOSED, 1), canOpenProTopic(legacy, CLOSED, 2), canOpenProTopic(legacy, CLOSED)], [true, true, true, false, false]);
+  assert.equal(accessState({ ...base, premium_until: day(30), legacy_until: day(-1) }).legacy, false);
+  assert.equal(accessState({ ...base, premium_until: null, legacy_until: day(5) }).legacy, false); // obuna bekor qilingan
+});
+
+test('Standartda faqat 3 ta Pro darslik ochiq, Pro hammasini ochadi, muddati tugagach yana yopiladi', () => {
   const standard = accessState({ ...base, premium_until: day(5) });
-  assert.deepEqual([standard.status, standard.pro, canOpenProTopic(standard, 1), canOpenProTopic(standard, 2)], ['paid', false, true, false]);
+  assert.deepEqual([standard.status, standard.pro, canOpenProTopic(standard, OPEN, 2), canOpenProTopic(standard, CLOSED, 1)], ['paid', false, true, false]);
   const pro = accessState({ ...base, premium_until: day(5), pro_until: day(5) });
-  assert.deepEqual([pro.status, pro.pro, canOpenProTopic(pro, 2)], ['paid', true, true]);
+  assert.deepEqual([pro.status, pro.pro, canOpenProTopic(pro, CLOSED, 2)], ['paid', true, true]);
   const ended = accessState({ ...base, premium_until: day(5), pro_until: day(-1) });
   assert.deepEqual([ended.status, ended.pro], ['paid', false]);
-  assert.equal(accessState({ ...base, premium_until: day(-1), pro_until: day(-1) }).active, false);
+  const over = accessState({ ...base, premium_until: day(-1), pro_until: day(-1) });
+  assert.deepEqual([over.active, canOpenProTopic(over, OPEN, 1)], [false, false]);
   assert.equal(accessState({ ...base, role: 'admin' }).pro, true);
 });
 

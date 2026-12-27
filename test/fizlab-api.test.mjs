@@ -15,6 +15,8 @@ function mockSql(user, store = []) {
     if (query.includes('SELECT u.*')) return user ? [user] : [];
     if (query.includes('UPDATE app_sessions') || query.includes('CREATE ')) return [];
     if (query.includes('AS best FROM')) return [{ best: Math.max(0, ...store.filter((r) => r.experiment === values[1]).map((r) => r.stars)) }];
+    if (query.includes('INSERT INTO app_lab_usage')) return [{ used: 1 }];
+    if (query.includes('FROM app_lab_usage')) return query.includes('SELECT 1') ? [{}] : [];
     if (query.includes('INSERT INTO app_lab_attempts')) { store.push({ clientId: values[1], experiment: values[2], stars: values[3] }); return []; }
     if (query.includes("LIKE 'fiz:%'")) return [{ experiment_id: 'fiz:oddiy', best_stars: 2, attempts: 1, completed: true, last_at: new Date() }];
     throw new Error(`Unexpected SQL in test: ${query}`);
@@ -53,9 +55,9 @@ test('fizika lab: noto\'g\'ri so\'rovlar rad etiladi', () => {
 });
 
 test('fizika lab API: kirish, obuna, XP bir marta', async () => {
-  assert.equal((await handleFizLabRequest(get('/api/fizlab/catalog'), mockSql(null))).status, 401);
-  assert.equal((await handleFizLabRequest(get('/api/fizlab/catalog'), mockSql(expired))).status, 402);
-  assert.equal((await (await handleFizLabRequest(get('/api/fizlab/catalog'), mockSql(student()))).json()).topics.length, catalog.topics.length);
+  assert.equal((await handleFizLabRequest(get('/api/fizlab/list'), mockSql(null))).status, 401);
+  assert.equal((await handleFizLabRequest(get('/api/fizlab/list'), mockSql(expired))).status, 402);
+  assert.equal((await (await handleFizLabRequest(get('/api/fizlab/list'), mockSql(student()))).json()).topics.length, catalog.topics.length);
   assert.deepEqual((await (await handleFizLabRequest(get('/api/fizlab/attempts'), mockSql(student()))).json()).results.map((r) => [r.topicId, r.bestStars]), [['oddiy', 2]]);
   const seen = new Set(), award = async (_s, _u, r) => { if (seen.has(r.eventId)) return { awarded: 0 }; seen.add(r.eventId); return { awarded: r.xp }; }, store = [];
   const send = async (clientId) => (await handleFizLabRequest(post({ clientId, topicId: 'oddiy', answers: oddiy }), mockSql(student(), store), { award })).json();

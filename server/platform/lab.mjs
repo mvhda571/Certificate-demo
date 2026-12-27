@@ -7,10 +7,14 @@ import { accessState } from './access.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
 import { recordStudySafely } from './awards.mjs';
 import { awardXp, DailyXpLimitError, XP_PER_CORRECT } from './leaderboard.mjs';
+import { labQuotas, openLab, wasOpened } from './labUsage.mjs';
 import { findSessionUser } from './session.mjs';
 
 export const LAB_XP_PER_STAR = 40;
 const ID_PATTERN = /^[a-zA-Z0-9._:-]{1,100}$/;
+const FREE_ID = 'erkin';
+// Ro'yxatda faqat karta ma'lumoti: reaktivlar, qadamlar va savollar laboratoriya ochilganda keladi.
+const summary = ({ id, title, topic, grade, eq }) => ({ id, title, topic, grade, eq });
 const experiments = new Map(catalog.experiments.map((e) => [e.id, e]));
 
 class HttpError extends Error {
@@ -121,24 +125,40 @@ async function readJson(request) {
 async function requireAccess(sql, request) {
   const user = await findSessionUser(sql, request);
   if (!user) throw new HttpError(401, 'unauthenticated');
-  if (!accessState(user).active) throw new HttpError(402, 'subscription_required');
-  return user;
+  const access = accessState(user);
+  if (!access.active) throw new HttpError(402, 'subscription_required');
+  return { user, access };
 }
 
 async function handle(request, injectedSql, deps) {
   const path = new URL(request.url).pathname;
   const method = request.method.toUpperCase();
   const sql = injectedSql || getDatabase();
-  if (path === '/api/lab/catalog' && method === 'GET') {
-    await requireAccess(sql, request);
-    return json(200, catalog, { 'Cache-Control': 'private, max-age=300' });
+  if (path === '/api/lab/list' && method === 'GET') {
+    const { user, access } = await requireAccess(sql, request);
+    const quota = await labQuotas(sql, user, access);
+    return json(200, {
+      experiments: catalog.experiments.map((e) => ({ ...summary(e), quota: quota(e.id) })),
+      free: { reagents: Object.keys(catalog.reagents).length, quota: quota(FREE_ID, true) },
+    });
+  }
+  if (path === '/api/lab/open' && method === 'POST') {
+    const { user, access } = await requireAccess(sql, request);
+    const { id } = (await readJson(request)) || {};
+    if (id !== FREE_ID && !experiments.has(id)) throw new HttpError(404, 'not_found');
+    if (!(await openLab(sql, user, access, id, id === FREE_ID))) throw new HttpError(402, 'lab_limit');
+    return json(200, {
+      catalog: { ...catalog, experiments: catalog.experiments.map((e) => (e.id === id ? e : summary(e))) },
+      quota: (await labQuotas(sql, user, access))(id, id === FREE_ID),
+    });
   }
   if (path === '/api/lab/attempts') {
-    const user = await requireAccess(sql, request);
+    const { user, access } = await requireAccess(sql, request);
     if (method === 'GET') return json(200, await listLabResults(sql, user.id));
     if (method === 'POST') {
       const parsed = parseLabAttempt(await readJson(request));
       if (!parsed) throw new HttpError(400, 'invalid_attempt');
+      if (!(await wasOpened(sql, user, access, parsed.experiment.id))) throw new HttpError(402, 'lab_limit');
       return json(200, await saveLabAttempt(sql, user.id, parsed, deps));
     }
   }

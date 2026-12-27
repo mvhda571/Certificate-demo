@@ -1,23 +1,25 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { answerQuestion, loadBank, nextQuestion, REVIEW_DAYS, topicProgress } from '../server/content/practice.mjs';
-import { call, courses, DAY, expired, full, get, limited, mockSql, pro, practice, trial } from './pro-helpers.mjs';
+import { call, courses, DAY, expired, full, get, legacy, limited, mockSql, pro, practice } from './pro-helpers.mjs';
 
 const collections = courses.filter((entry) => entry.grade === 'toplam');
 
-test('mashq API: trial va expired yopiq mavzudan savol ololmaydi', async () => {
+test('mashq API: Standart, sinov va muddati tugagan yopiq to‘plamdan savol ololmaydi', async () => {
   assert.equal(collections.length, 6);
   for (const entry of collections) {
     for (const account of Object.values(limited)) {
       const sql = mockSql(account);
-      assert.deepEqual(await practice(sql, entry.key, 2), { status: 402, body: { error: 'subscription_required' } });
+      for (const topicId of [1, 2]) assert.deepEqual(await practice(sql, entry.key, topicId), { status: 402, body: { error: 'pro_required' } });
       const list = await call(get(`/api/pro/practice?key=${entry.key}`), sql);
-      assert.ok(list.body.topics.length === entry.course.topics.length && list.body.topics.every((topic) => topic.locked === (topic.id !== 1)));
+      assert.ok(list.body.topics.length === entry.course.topics.length && list.body.topics.every((topic) => topic.locked));
       assert.deepEqual(Object.keys(list.body.topics[1]).sort(), ['closed', 'due', 'id', 'locked', 'nextDue', 'total']);
-      const { status, body } = await practice(sql, entry.key, 1);
-      assert.equal(status, 200);
-      assert.deepEqual(Object.keys(body.question).sort(), ['calc', 'id', 'options', 'streak', 'text']); // javob va yechim yo'q
     }
+    assert.equal((await practice(mockSql(expired), entry.key, 1)).body.error, 'subscription_required');
+    assert.equal((await practice(mockSql(legacy), entry.key, 2)).status, 402);
+    const { status, body } = await practice(mockSql(legacy), entry.key, 1);
+    assert.equal(status, 200);
+    assert.deepEqual(Object.keys(body.question).sort(), ['calc', 'id', 'options', 'streak', 'text']); // javob va yechim yo'q
     for (const account of Object.values(full)) assert.equal((await practice(mockSql(account), entry.key, 2)).status, 200);
   }
   // Obuna paytida olingan savolga muddat tugagach javob berib ham yechimni olib bo'lmaydi.
@@ -37,26 +39,26 @@ test('ruscha va inglizcha mashq: baza tuzilishi o‘zbekchasi bilan bir xil, yop
     assert.notEqual(bank, loadBank(entry.dir));
     assert.deepEqual(shape(bank), shape(loadBank(entry.dir)), entry.key);
     for (const topic of bank) for (const unit of topic.units) for (const { q, a, w } of unit.items) assert.equal(new Set([a, ...w]).size, w.length + 1, `${entry.key}/${lang}: ${q}`);
-    for (const account of Object.values(limited)) assert.deepEqual(await practice(mockSql(account), entry.key, 2, undefined, lang), { status: 402, body: { error: 'subscription_required' } });
+    for (const account of Object.values(limited)) assert.deepEqual(await practice(mockSql(account), entry.key, 2, undefined, lang), { status: 402, body: { error: 'pro_required' } });
   }
   assert.equal(loadBank('pro-kimyo-toplam', 'de'), loadBank('pro-kimyo-toplam')); // tarjimasi yo'q til — o'zbekcha
   const states = new Map();
-  const [uz, ru] = [await practice(mockSql(trial, states), 'pro-tarix-toplam', 1), await practice(mockSql(trial, states), 'pro-tarix-toplam', 1, undefined, 'ru')].map((reply) => reply.body.question);
+  const [uz, ru] = [await practice(mockSql(pro, states), 'pro-tarix-toplam', 1), await practice(mockSql(pro, states), 'pro-tarix-toplam', 1, undefined, 'ru')].map((reply) => reply.body.question);
   assert.equal(uz.id, ru.id);
   assert.ok(/[а-я]{3}/i.test(ru.text) && !/[а-я]{3}/i.test(uz.text));
-  assert.equal((await practice(mockSql(trial), 'pro-kimyo-toplam', 1, undefined, '../uz')).status, 400);
+  assert.equal((await practice(mockSql(pro), 'pro-kimyo-toplam', 1, undefined, '../uz')).status, 400);
 });
 
 test('mashq API: bitta javob bir marta sanaladi va progress akkauntda qoladi', async () => {
   const states = new Map();
   const key = 'pro-matematika-toplam';
-  const { question } = (await practice(mockSql(trial, states), key, 1)).body;
-  assert.equal((await practice(mockSql(trial, states), key, 1)).body.question.id, question.id); // sahifa yangilansa ham shu savol
+  const { question } = (await practice(mockSql(pro, states), key, 1)).body;
+  assert.equal((await practice(mockSql(pro, states), key, 1)).body.question.id, question.id); // sahifa yangilansa ham shu savol
   const option = states.get(`practice:${key}`).cur.o.indexOf(0);
-  const replies = await Promise.all([0, 1].map(() => practice(mockSql(trial, states), key, 1, { id: question.id, option })));
+  const replies = await Promise.all([0, 1].map(() => practice(mockSql(pro, states), key, 1, { id: question.id, option })));
   assert.equal(replies.filter((reply) => reply.body.result?.correct).length, 1);
   assert.equal(states.get(`practice:${key}`).n, 1);
-  assert.equal((await practice(mockSql(trial, states), key, 1, { id: question.id, option })).body.result, null);
+  assert.equal((await practice(mockSql(pro, states), key, 1, { id: question.id, option })).body.result, null);
 });
 
 const step = (state, topic, correct, now) => {

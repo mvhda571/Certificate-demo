@@ -17,6 +17,8 @@ function mockSql(user, store = []) {
     if (query.includes('SELECT u.*')) return user ? [user] : [];
     if (query.includes('UPDATE app_sessions') || query.includes('CREATE ')) return [];
     if (query.includes('AS best FROM')) return [{ best: Math.max(0, ...store.filter((r) => r.experiment === values[1]).map((r) => r.stars)) }];
+    if (query.includes('INSERT INTO app_lab_usage')) return [{ used: 1 }];
+    if (query.includes('FROM app_lab_usage')) return query.includes('SELECT 1') ? [{}] : [];
     if (query.includes('INSERT INTO app_lab_attempts')) {
       if (!store.some((r) => r.clientId === values[1])) store.push({ clientId: values[1], experiment: values[2], stars: values[3] });
       return [];
@@ -71,9 +73,9 @@ test('biologiya lab: noto\'g\'ri so\'rovlar rad etiladi', () => {
 });
 
 test('biologiya lab API: kirish va obuna tekshiriladi', async () => {
-  assert.equal((await handleBioLabRequest(get('/api/biolab/catalog'), mockSql(null))).status, 401);
-  assert.equal((await handleBioLabRequest(get('/api/biolab/catalog'), mockSql(expired))).status, 402);
-  const response = await handleBioLabRequest(get('/api/biolab/catalog'), mockSql(student()));
+  assert.equal((await handleBioLabRequest(get('/api/biolab/list'), mockSql(null))).status, 401);
+  assert.equal((await handleBioLabRequest(get('/api/biolab/list'), mockSql(expired))).status, 402);
+  const response = await handleBioLabRequest(get('/api/biolab/list'), mockSql(student()));
   assert.equal(response.status, 200);
   assert.equal((await response.json()).topics.length, 35);
   const results = await (await handleBioLabRequest(get('/api/biolab/attempts'), mockSql(student()))).json();

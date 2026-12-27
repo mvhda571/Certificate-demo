@@ -15,6 +15,8 @@ function mockSql(user, store = []) {
     if (query.includes('SELECT u.*')) return user ? [user] : [];
     if (query.includes('UPDATE app_sessions') || query.includes('CREATE ')) return [];
     if (query.includes('AS best FROM')) return [{ best: Math.max(0, ...store.filter((r) => r.experiment === values[1]).map((r) => r.stars)) }];
+    if (query.includes('INSERT INTO app_lab_usage')) return [{ used: 1 }];
+    if (query.includes('FROM app_lab_usage')) return query.includes('SELECT 1') ? [{}] : [];
     if (query.includes('INSERT INTO app_lab_attempts')) {
       if (!store.some((r) => r.clientId === values[1])) store.push({ clientId: values[1], experiment: values[2], stars: values[3], completed: values[4], mistakes: JSON.parse(values[5]) });
       return [];
@@ -29,11 +31,13 @@ const post = (body) => new Request(`${ORIGIN}/api/lab/attempts`, { method: 'POST
 const pours = (...list) => list.flatMap(([r, n]) => Array.from({ length: n }, () => ({ type: 'pour', r })));
 
 test('kimyo lab API: kirish va obuna tekshiriladi', async () => {
-  assert.equal((await handleLabRequest(get('/api/lab/catalog'), mockSql(null))).status, 401);
-  assert.equal((await handleLabRequest(get('/api/lab/catalog'), mockSql(expired))).status, 402);
-  const response = await handleLabRequest(get('/api/lab/catalog'), mockSql(student()));
+  assert.equal((await handleLabRequest(get('/api/lab/list'), mockSql(null))).status, 401);
+  assert.equal((await handleLabRequest(get('/api/lab/list'), mockSql(expired))).status, 402);
+  const response = await handleLabRequest(get('/api/lab/list'), mockSql(student()));
   assert.equal(response.status, 200);
-  const catalog = await response.json();
+  const text = await response.text();
+  assert.ok(!text.includes('"steps"') && !text.includes('"why"')); // ro'yxatda tajriba mazmuni yo'q
+  const catalog = JSON.parse(text);
   assert.equal(catalog.experiments.length, 37);
 });
 
