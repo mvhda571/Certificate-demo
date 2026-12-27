@@ -1,7 +1,7 @@
 import { InlineKeyboard } from 'grammy';
 import { trialDays } from '../platform/access.mjs';
 import { broadcastRecipients, collectStats, enqueueJob, statsText } from './jobs.mjs';
-import { getSession, setSession } from './store.mjs';
+import { setSession } from './store.mjs';
 import { isAdmin } from './subscription.mjs';
 import { escapeHtml, redact } from './util.mjs';
 
@@ -100,7 +100,7 @@ async function receiveText(ctx, session) {
 
 async function confirm(ctx) {
   await ctx.answerCallbackQuery();
-  const session = await getSession(ctx.sql, ctx.chat.id);
+  const { session } = ctx;
   if (session.state !== 'bc_confirm') return ctx.editMessageReplyMarkup().catch(() => {});
   // Ikki marta bosilsa ikkinchi marta yuborilmasligi uchun holat avval tozalanadi.
   await setSession(ctx.sql, ctx.chat.id, 'idle');

@@ -3,7 +3,8 @@ import test from 'node:test';
 import { baseRoutes, callbackUpdate, fakeApi, mockSql } from './telegram-helpers.mjs';
 
 const { createBot } = await import('../server/telegram/bot.mjs');
-const { BANK, SUBJECTS, dailyQuestions, questionById } = await import('../server/telegram/questions.mjs');
+const { questionBank, SUBJECTS, dailyQuestions, questionById } = await import('../server/telegram/questions.mjs');
+const BANK = questionBank();
 
 const student = (extra = {}) => ({
   id: 'u1', status: 'active', role: 'student', language: 'uz', display_name: 'Ali',

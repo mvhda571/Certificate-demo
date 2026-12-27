@@ -1,6 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import { DatabaseUnavailableError, getDatabase } from './db.mjs';
-import { redactDatabaseUrlFromMessage } from './auth.mjs';
+import { DatabaseUnavailableError, getDatabase, redactDatabaseUrlFromMessage } from './db.mjs';
 import { findSessionUser } from './session.mjs';
 import { isSameOrigin } from '../tutor/http.mjs';
 import { PLANS, planOffers, planPriceSom, premiumDays, premiumPriceSom } from './payments.mjs';
@@ -83,15 +82,17 @@ function requestView(row) {
 /* ------------------------------ O'quvchi ------------------------------ */
 // Narx, faol kartalar va o'quvchining oxirgi so'rovi — sayt (/api/premium) va Telegram bot uchun umumiy.
 export async function getPremiumOffer(sql, user) {
-  const cards = await sql`
-    SELECT id, card_number, holder_name, bank FROM payment_cards
-    WHERE is_active ORDER BY created_at
-  `;
-  const [latest] = await sql`
-    SELECT id, status, to_jsonb(premium_requests)->>'plan' AS plan, amount_som, card_snapshot, admin_note, created_at, reviewed_at
-    FROM premium_requests WHERE user_id = ${user.id}
-    ORDER BY created_at DESC LIMIT 1
-  `;
+  const [cards, [latest]] = await Promise.all([
+    sql`
+      SELECT id, card_number, holder_name, bank FROM payment_cards
+      WHERE is_active ORDER BY created_at
+    `,
+    sql`
+      SELECT id, status, to_jsonb(premium_requests)->>'plan' AS plan, amount_som, card_snapshot, admin_note, created_at, reviewed_at
+      FROM premium_requests WHERE user_id = ${user.id}
+      ORDER BY created_at DESC LIMIT 1
+    `,
+  ]);
   return {
     priceSom: premiumPriceSom(),
     plans: planOffers(),

@@ -1,10 +1,10 @@
 import { Bot, InlineKeyboard } from 'grammy';
 import { botInfo, botToken, escapeHtml, redact, siteUrl } from './util.mjs';
 import { LANGUAGES, menuAction, normalizeLanguage, t } from './texts.mjs';
-import { consumeLinkCode, getChatLanguage, peekLinkCode, recordChat, getSession, hitChatLimit, linkChat, loadAccount, setChatLanguage, setSession, unlinkUser } from './store.mjs';
+import { consumeLinkCode, peekLinkCode, recordChat, hitChatLimit, linkChat, loadAccount, loadChat, setChatLanguage, setSession, unlinkUser } from './store.mjs';
 import { displayName, mainMenu, requireAccount, siteButton } from './ui.mjs';
 import { daysUntil, registerQuiz, statsMenu, testMenu } from './quiz.mjs';
-import { validateProfileInput } from '../platform/auth.mjs';
+import { parseExamDate } from '../platform/examDate.mjs';
 import { referralInfo, rewardReferral, validReferralId } from '../platform/referral.mjs';
 import { publicName } from '../platform/leaderboard.mjs';
 import { premiumMenu, registerSubscription } from './subscription.mjs';
@@ -24,22 +24,47 @@ const languageKeyboard = () => {
   return keyboard;
 };
 
+// Matnli ogohlantirish (show_alert) ishlatadigan admin tugmalari: ularga javobni ishlovchining o'zi beradi.
+const ADMIN_BUTTON = /^(rv|fb|ad|bc):/;
+const acknowledged = new WeakSet();
+
+// Bazani kutmasdan: tugmadagi "soat" darrov o'chadi, xabarga "yozmoqda..." chiqadi. Hech qachon xato bermaydi.
+export async function acknowledge(bot, update) {
+  const query = update.callback_query;
+  try {
+    if (query?.message?.chat?.type === 'private' && !ADMIN_BUTTON.test(query.data || '')) {
+      acknowledged.add(query);
+      await bot.api.answerCallbackQuery(query.id);
+    } else if (update.message?.chat?.type === 'private') {
+      await bot.api.sendChatAction(update.message.chat.id, 'typing');
+    }
+  } catch (error) {
+    console.warn('[telegram] acknowledge failed:', redact(error?.description || error?.message));
+  }
+}
+
 // Har update'da: faqat shaxsiy chat, chat limiti, akkaunt bazadan yangidan o'qiladi (rol va holat ham).
 function contextMiddleware(sql) {
   return async (ctx, next) => {
     if (ctx.chat?.type !== 'private') return;
-    if (await hitChatLimit(sql, ctx.chat.id)) {
-      if (ctx.callbackQuery) await ctx.answerCallbackQuery().catch(() => {});
-      return;
-    }
     ctx.sql = sql;
     // Callback'ga javob kechiksa (sekin cold start, >15 s) Telegram xato beradi — bosilgan tugma amali baribir bajarilsin.
     if (ctx.callbackQuery) {
       const answer = ctx.answerCallbackQuery.bind(ctx);
-      ctx.answerCallbackQuery = (...args) => answer(...args).catch(() => {});
+      // Tugmaga faqat bir marta javob berish mumkin: acknowledge() bergan bo'lsa, matn oddiy xabar bo'lib ketadi.
+      ctx.answerCallbackQuery = async (options) => {
+        if (!acknowledged.has(ctx.callbackQuery)) return answer(options).catch(() => {});
+        return options?.text ? ctx.reply(options.text) : undefined;
+      };
     }
-    ctx.account = await loadAccount(sql, ctx.chat.id);
-    ctx.chatLang = await getChatLanguage(sql, ctx.chat.id);
+    const [limited, account, chat] = await Promise.all([hitChatLimit(sql, ctx.chat.id), loadAccount(sql, ctx.chat.id), loadChat(sql, ctx.chat.id)]);
+    if (limited) {
+      if (ctx.callbackQuery) await ctx.answerCallbackQuery();
+      return;
+    }
+    ctx.account = account;
+    ctx.session = chat.session;
+    ctx.chatLang = chat.language;
     ctx.lang = ctx.account?.language || ctx.chatLang || normalizeLanguage(ctx.from?.language_code);
     ctx.tr = (key, params) => t(ctx.lang, key, params);
     ctx.html = (text, extra = {}) => ctx.reply(text, { parse_mode: 'HTML', ...extra });
@@ -182,12 +207,8 @@ function lessons(ctx) {
 async function saveExamDate(ctx) {
   if (!ctx.account) return setSession(ctx.sql, ctx.chat.id, 'idle');
   const text = ctx.message.text.trim();
-  let examDate;
-  try {
-    examDate = validateProfileInput({ examDate: text === '0' ? '' : text }).examDate;
-  } catch {
-    return ctx.reply(ctx.tr('examInvalid'));
-  }
+  const examDate = parseExamDate(text === '0' ? '' : text);
+  if (examDate === undefined) return ctx.reply(ctx.tr('examInvalid'));
   await ctx.sql`UPDATE app_users SET exam_date = ${examDate}, updated_at = now() WHERE id = ${ctx.account.id}`;
   await setSession(ctx.sql, ctx.chat.id, 'idle');
   if (!examDate) return ctx.reply(ctx.tr('examCleared'), { reply_markup: mainMenu(ctx.lang, ctx.account) });
@@ -236,10 +257,9 @@ async function setLanguage(ctx) {
   ctx.tr = (key, params) => t(lang, key, params);
   await ctx.editMessageReplyMarkup().catch(() => {});
   const note = lang === 'uz' ? '' : `\n${ctx.tr('questionsUzOnly')}`;
-  const session = await getSession(ctx.sql, ctx.chat.id);
-  if (session.state === 'lang') {
+  if (ctx.session.state === 'lang') {
     if (note) await ctx.reply(note.trim());
-    return startWith(ctx, String(session.data.payload || ''));
+    return startWith(ctx, String(ctx.session.data.payload || ''));
   }
   return ctx.reply(`${ctx.tr('languageChanged')}${note}`, ctx.account ? { reply_markup: mainMenu(lang, ctx.account) } : {});
 }
@@ -282,9 +302,8 @@ export function createBot({ sql, configure } = {}) {
       const handler = MENU_HANDLERS[action];
       return handler ? handler(ctx) : ctx.reply(ctx.tr('soon'));
     }
-    const session = await getSession(ctx.sql, ctx.chat.id);
-    const stateHandler = STATE_HANDLERS[session.state];
-    if (stateHandler) return stateHandler(ctx, session);
+    const stateHandler = STATE_HANDLERS[ctx.session.state];
+    if (stateHandler) return stateHandler(ctx, ctx.session);
     return ctx.reply(ctx.tr('unknown'), ctx.account ? { reply_markup: mainMenu(ctx.lang, ctx.account) } : {});
   });
 

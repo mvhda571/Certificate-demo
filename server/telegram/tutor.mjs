@@ -32,17 +32,18 @@ const remainingText = (lang, quota) => (quota?.unlimited || quota?.remaining ===
   : t(lang, 'tutorRemaining', { remaining: quota.remaining, limit: quota.limit }));
 
 async function openTutor(ctx) {
-  let quota = null;
-  try {
-    quota = await getQuota(studentFor(ctx.account));
-  } catch (error) {
-    console.warn('[telegram] quota read failed:', redact(error?.message));
-  }
-  await setSession(ctx.sql, ctx.chat.id, 'tutor');
+  const [quota] = await Promise.all([
+    getQuota(studentFor(ctx.account)).catch((error) => {
+      console.warn('[telegram] quota read failed:', redact(error?.message));
+      return null;
+    }),
+    setSession(ctx.sql, ctx.chat.id, 'tutor'),
+  ]);
   const remaining = remainingText(ctx.lang, quota);
   return ctx.reply(`${ctx.tr('tutorIntro')}${remaining ? `\n${remaining}` : ''}`);
 }
 
+// "yozmoqda..." webhook kelishi bilan chiqadi (bot.mjs → acknowledge), background funksiya uni davom ettiradi.
 async function askTutor(ctx) {
   // Obuna tugagan bo'lsa savol background'ga umuman yuborilmaydi.
   if (!ctx.account || !accessState(ctx.account).active) {
@@ -52,7 +53,6 @@ async function askTutor(ctx) {
   const text = ctx.message.text.trim();
   if (text.length < 2) return ctx.reply(ctx.tr('tutorIntro'));
   if (text.length > MAX_QUESTION) return ctx.reply(ctx.tr('tutorTooLong'));
-  await ctx.replyWithChatAction('typing').catch(() => {});
   try {
     await enqueueJob({ job: 'tutor', chatId: ctx.chat.id, userId: ctx.account.id, text, lang: ctx.lang });
   } catch (error) {
@@ -73,7 +73,6 @@ async function askTutorPhoto(ctx) {
   if (image.tooBig) return ctx.reply(ctx.tr('tutorPhotoSize'));
   const text = String(ctx.message.caption || '').trim();
   if (text.length > MAX_QUESTION) return ctx.reply(ctx.tr('tutorTooLong'));
-  await ctx.replyWithChatAction('typing').catch(() => {});
   try {
     await enqueueJob({ job: 'tutor', chatId: ctx.chat.id, userId: ctx.account.id, text, lang: ctx.lang, fileId: image.fileId, mime: image.mime });
   } catch (error) {
@@ -119,11 +118,13 @@ export async function collectTutorAnswer(response) {
 const ERROR_KEYS = { daily_limit: 'tutorDailyLimit', subscription_required: 'accessExpired', rate_limited: 'tutorBusy', status_429: 'tutorBusy' };
 
 export async function runTutorJob(sql, { chatId, userId, text, lang, fileId, mime }, deps = {}) {
-  const [account] = await sql`
-    SELECT id, email, email_verified_at, role, status, premium_until, trial_started_at, created_at
-    FROM app_users WHERE id = ${userId}
-  `;
-  const [link] = await sql`SELECT chat_id FROM telegram_accounts WHERE chat_id = ${chatId} AND user_id = ${userId}`;
+  const [[account], [link]] = await Promise.all([
+    sql`
+      SELECT id, email, email_verified_at, role, status, premium_until, trial_started_at, created_at
+      FROM app_users WHERE id = ${userId}
+    `,
+    sql`SELECT chat_id FROM telegram_accounts WHERE chat_id = ${chatId} AND user_id = ${userId}`,
+  ]);
   if (!account || !link || account.status !== 'active') return;
   const send = (message) => safeSend(sql, chatId, (api) => api.sendMessage(chatId, message));
   if (!accessState(account).active) {

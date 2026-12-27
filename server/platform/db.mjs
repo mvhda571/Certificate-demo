@@ -2,6 +2,10 @@ import { neon } from '@neondatabase/serverless';
 
 let client;
 
+export function redactDatabaseUrlFromMessage(message) {
+  return String(message).replace(/postgres(?:ql)?:\/\/[^\s"'<>)]*/gi, '[database URL redacted]');
+}
+
 export class DatabaseUnavailableError extends Error {
   constructor() {
     super('DATABASE_URL is not configured');

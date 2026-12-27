@@ -5,7 +5,7 @@ import { InlineKeyboard } from 'grammy';
 import manifest from '../../src/data/konspekt/manifest.json' with { type: 'json' };
 import { notesRoot } from '../tutor/knowledge.mjs';
 import { courseSubject, topicTitle } from './questions.mjs';
-import { advanceSession, getSession, setSession } from './store.mjs';
+import { advanceSession, setSession } from './store.mjs';
 import { requireActive } from './ui.mjs';
 import { escapeHtml } from './util.mjs';
 
@@ -94,8 +94,8 @@ async function finishCards(ctx, data) {
 }
 
 // Tugma joriy kartaga tegishli bo'lsagina sessiya qaytariladi (eski xabardagi tugma ishlamaydi).
-async function currentCard(ctx, nonce, index) {
-  const session = await getSession(ctx.sql, ctx.chat.id);
+function currentCard(ctx, nonce, index) {
+  const { session } = ctx;
   if (session.state !== 'cards' || session.data.nonce !== nonce || session.data.index !== index) return null;
   const card = cardById(session.data.course, session.data.ids[index]);
   return card ? { data: session.data, card } : null;
@@ -103,7 +103,7 @@ async function currentCard(ctx, nonce, index) {
 
 async function flip(ctx) {
   const [, nonce, indexText] = ctx.callbackQuery.data.split(':');
-  const current = await currentCard(ctx, nonce, Number(indexText));
+  const current = currentCard(ctx, nonce, Number(indexText));
   if (!current) return ctx.answerCallbackQuery({ text: ctx.tr('alreadyAnswered') });
   await ctx.answerCallbackQuery();
   const keyboard = new InlineKeyboard()
@@ -115,7 +115,7 @@ async function flip(ctx) {
 async function mark(ctx) {
   const [, nonce, indexText, knownText] = ctx.callbackQuery.data.split(':');
   const index = Number(indexText);
-  const current = await currentCard(ctx, nonce, index);
+  const current = currentCard(ctx, nonce, index);
   if (!current) return ctx.answerCallbackQuery({ text: ctx.tr('alreadyAnswered') });
   const { data, card } = current;
   const known = knownText === '1';
@@ -132,8 +132,8 @@ async function mark(ctx) {
     return ctx.answerCallbackQuery({ text: ctx.tr('alreadyAnswered') });
   }
   await ctx.answerCallbackQuery();
-  await ctx.editMessageReplyMarkup().catch(() => {});
-  return sendCard(ctx, next);
+  const [sent] = await Promise.all([sendCard(ctx, next), ctx.editMessageReplyMarkup().catch(() => {})]);
+  return sent;
 }
 
 export async function openCards(ctx) {

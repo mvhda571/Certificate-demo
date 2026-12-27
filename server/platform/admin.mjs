@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import { getEventsReport } from './events.mjs';
+import { getEventsReport } from './eventsReport.mjs';
 import { findSessionUser } from './session.mjs';
 import { getAccountQuotas } from '../tutor/quota.mjs';
 import { accessState, trialDays } from './access.mjs';

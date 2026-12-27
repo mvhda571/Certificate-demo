@@ -61,9 +61,10 @@ export async function recordChat(sql, chatId, username, referrerId) {
   `;
 }
 
-export async function getSession(sql, chatId) {
-  const [row] = await sql`SELECT state, data FROM telegram_sessions WHERE chat_id = ${chatId}`;
-  return row ? { state: row.state, data: row.data || {} } : { state: 'idle', data: {} };
+// Suhbat holati va chatda tanlangan til (birinchi /start'da so'raladi) bitta so'rovda.
+export async function loadChat(sql, chatId) {
+  const [row] = await sql`SELECT state, data, language FROM telegram_sessions WHERE chat_id = ${chatId}`;
+  return { language: row?.language || null, session: { state: row?.state || 'idle', data: row?.data || {} } };
 }
 
 export async function setSession(sql, chatId, state, data = {}) {
@@ -74,12 +75,7 @@ export async function setSession(sql, chatId, state, data = {}) {
   `;
 }
 
-// Chatda tanlangan til (birinchi /start'da so'raladi); setSession bu ustunga tegmaydi.
-export async function getChatLanguage(sql, chatId) {
-  const [row] = await sql`SELECT language FROM telegram_sessions WHERE chat_id = ${chatId}`;
-  return row?.language || null;
-}
-
+// setSession til ustuniga tegmaydi.
 export async function setChatLanguage(sql, chatId, language) {
   await sql`
     INSERT INTO telegram_sessions (chat_id, language) VALUES (${chatId}, ${language})
