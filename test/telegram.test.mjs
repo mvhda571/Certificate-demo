@@ -171,7 +171,7 @@ test('rating shows the top students and exam date saves to the same column as th
     ['SET referred_by = tc.referred_by', () => []],
     ['SET referral_rewarded_at', () => []],
     ['FROM telegram_accounts ta', () => [account]],
-    ['ORDER BY xp DESC', () => [{ id: 'u2', display_name: '<Vali>', xp: 900 }]],
+    ['ORDER BY xp DESC', () => [{ id: 'u2', display_name: 'Vali & Ali', xp: 900 }, { id: 'u3', display_name: 'Ali 901234567', nickname: 'Burgut', xp: 800 }]],
     ['count(*)::int + 1 AS place', () => [{ place: 7 }]],
     ['UPDATE app_users SET exam_date', (values) => { savedExam = values[0]; return []; }],
     ['INSERT INTO telegram_sessions', (values) => { session = { ...session, state: values[1], data: JSON.parse(values[2]) }; return []; }],
@@ -182,7 +182,7 @@ test('rating shows the top students and exam date saves to the same column as th
 
   await bot.handleUpdate(textUpdate(20, 42, '🏆 Reyting'));
   const text = calls.find(({ method }) => method === 'sendMessage').payload.text;
-  assert.match(text, /🥇 &lt;Vali&gt; — 900 XP/);
+  assert.match(text, /🥇 Vali &amp; Ali — 900 XP\n🥈 Burgut — 800 XP/);
   assert.match(text, /7-o‘rin/);
 
   session = { ...session, state: 'exam' };

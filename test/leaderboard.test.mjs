@@ -88,3 +88,32 @@ test('reytingda ism chiqadi, ism bo‘lmasa nik; email hech qachon chiqmaydi', a
   assert.match(select, /photo_url AS "photoURL"/)
   assert.doesNotMatch(select, /email|telegram|city|first_name|last_name/)
 })
+
+const GOOD_NAMES = ['Ali Valiyev', "O'ktam G'aniyev", 'O‘g‘iloy Jo‘rayeva', 'Oʻgʻiloy Gʻulomova', 'Maʼmura Sanʼatova', 'O`tkir Toʼrayev', 'Ўғилой Қодирова', 'Шаҳзод Ғуломов',
+  // Nik filtridagi qisqa so'zlar ichida uchraydigan haqiqiy ismlar.
+  'Rashitov Rashit', 'Rahmat Mehmonov', 'Hikmat Mengliyev', 'Ahmet Ahmetov', 'Сукачёв Иван', 'Лебанов Олег', 'Далбаев Ерлан',
+  'A. Valiyev', 'Aliyev A.R.', 'Anna-Maria Kim', 'Ali 2010', 'O‘quvchixon Karimova', '김민준', 'Ali ❤️'];
+const BAD_NAMES = ['+998 90 123 45 67', 'Ali 901234567', '９０１２３４５６７', 'ali@mail.uz', '@ali_uz', 'https://x.uz', 'HTTP x', 'www ali', 'www.ali', 't.me/ali', 'T me ali', 'mysite.uz', 'Kanal.COM ali',
+  '<b>x</b>', 'Ali\u202Ebc', 'Admin', 'Bosh Админ', 'Certificate Academy', 'O‘quvchi-45BBE', 'Oʻquvchi 1', 'Fuck you', 'ali jalab', 'Сука', 'СУКА Иван', 'ҚЎТОҚ', 'пиздец'];
+
+test('ism filtri: oddiy ismlar o‘tadi, telefon, havola, email va nojo‘ya so‘z saqlanmaydi', async () => {
+  const { validateProfileInput } = await import('../server/platform/auth.mjs');
+  for (const name of GOOD_NAMES) assert.equal(validateProfileInput({ name }).displayName, name);
+  for (const name of BAD_NAMES) for (const field of ['name', 'displayName', 'firstName', 'lastName']) {
+    assert.throws(() => validateProfileInput({ [field]: name }), { code: 'name_not_allowed' }, `${field}: ${name}`);
+  }
+});
+
+test('bazada qolgan taqiqlangan ism reytingda chiqmaydi: o‘rniga nik yoki taxallus', async () => {
+  const { publicName, publicNameSql, publicNickname } = await import('../server/platform/leaderboard.mjs');
+  const user = { id: '3f2504e0-4f89-11d3-9a0c-0305e82c3301', email: 'a@test.uz' };
+  for (const display_name of GOOD_NAMES) assert.equal(publicName({ ...user, display_name, nickname: 'Burgut' }), display_name);
+  for (const display_name of BAD_NAMES) {
+    assert.equal(publicName({ ...user, display_name, nickname: 'Burgut' }), 'Burgut', display_name);
+    assert.equal(publicName({ ...user, display_name }), publicNickname(user.id), display_name);
+  }
+  // Jonli reyting shu qolipni Postgres'da ishlatadi: u yerda boshqacha tushuniladigan sintaksis bo'lmasin.
+  const pattern = publicNameSql().match(/display_name !~ '((?:[^']|'')*)'/)[1].replaceAll("''", "'");
+  assert.doesNotMatch(pattern, /\\[a-z]|\(\?/i);
+  for (const name of BAD_NAMES) assert.match(name, new RegExp(pattern, 'u'));
+});
