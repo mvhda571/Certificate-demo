@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { toast } from 'sonner'
 import { FiActivity, FiAlertCircle, FiCheckSquare, FiChevronDown, FiCreditCard, FiDollarSign, FiGrid, FiInbox, FiMessageSquare, FiRefreshCw, FiSearch, FiSend, FiTrash2, FiTrendingUp, FiUsers, FiZap } from 'react-icons/fi'
+import { Avatar } from '../components/Avatar'
 import { PaymentCardsPanel, PremiumRequestsPanel } from '../components/PremiumAdminPanels'
 import { QuestionReportsPanel } from '../components/QuestionReportsPanel'
 import { QuestionReviewPanel } from '../components/QuestionReviewPanel'
@@ -295,7 +296,7 @@ function UserRow({ user, onChanged }) {
     </div>}
     <div className="flex items-center">
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex min-w-0 flex-1 items-center gap-3 p-3 text-left sm:p-4">
-      {user.photo_url ? <img loading="lazy" src={user.photo_url} alt="" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-full object-cover"/> : <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 text-sm font-black text-white">{name.slice(0, 2).toUpperCase()}</span>}
+      <Avatar name={name} src={user.photo_url} className="h-10 w-10 text-sm"/>
       <span className="min-w-0 flex-1"><span className="block truncate font-bold">{name}</span><span className="block truncate text-xs text-slate-500">{user.email}</span></span>
       <span className={`hidden rounded-full px-2.5 py-1 text-[11px] font-bold sm:inline ${tone}`}>{label}{access.endsAt ? ` · ${formatDate(access.endsAt).split(',')[0]} gacha` : ''}</span>
       <span className="hidden text-xs font-semibold text-slate-500 md:inline">{user.xp} XP</span>

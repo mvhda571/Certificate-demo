@@ -1,10 +1,17 @@
 import { createHash } from 'node:crypto';
 import rewardCatalog from './rewardCatalog.json' with { type: 'json' };
 
-// Ochiq reytingda haqiqiy ism va rasm ko'rinmaydi: o'quvchi o'zi tanlagan nik, bo'lmasa standart taxallus.
-// SQL va JS varianti bir xil natija beradi.
-export const DEFAULT_NICKNAME_SQL = `'O‘quvchi-' || upper(substr(md5(id::text), 1, 5))`;
-export const PUBLIC_NICKNAME_SQL = `COALESCE(nickname, ${DEFAULT_NICKNAME_SQL})`;
+// Reytingda ism-familiya chiqadi; ism kiritilmagan bo'lsa nik, u ham bo'lmasa standart taxallus.
+// Google ism bermasa display_name'ga email'ning @ gacha qismi yoziladi (upsertGoogleAccount): u ism emas, boshqalarga ko'rsatilmaydi.
+// SQL va JS varianti bir xil natija beradi. customNames = false: nickname ustuni hali yo'q baza uchun.
+export const publicNameSql = (customNames = true) => `COALESCE(
+      CASE WHEN strpos(display_name, '@') = 0 AND display_name <> split_part(email, '@', 1) THEN NULLIF(btrim(display_name), '') END,
+      ${customNames ? 'nickname, ' : ''}'O‘quvchi-' || upper(substr(md5(id::text), 1, 5)))`;
+export function publicName({ id, email, display_name: name, nickname }) {
+  const real = String(name || '');
+  const usable = !real.includes('@') && real !== String(email || '').split('@')[0];
+  return (usable && real.trim()) || nickname || publicNickname(id);
+}
 export const publicNickname = (id) => `O‘quvchi-${createHash('md5').update(String(id)).digest('hex').slice(0, 5).toUpperCase()}`;
 
 // Nik: 3–20 belgi (harf, raqam, bo'shliq, _ - '). Bo'sh qiymat standart taxallusga qaytaradi (null).

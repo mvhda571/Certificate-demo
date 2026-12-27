@@ -6,7 +6,7 @@ import { displayName, mainMenu, requireAccount, siteButton } from './ui.mjs';
 import { daysUntil, registerQuiz, statsMenu, testMenu } from './quiz.mjs';
 import { validateProfileInput } from '../platform/auth.mjs';
 import { referralInfo, rewardReferral, validReferralId } from '../platform/referral.mjs';
-import { publicNickname } from '../platform/leaderboard.mjs';
+import { publicName } from '../platform/leaderboard.mjs';
 import { premiumMenu, registerSubscription } from './subscription.mjs';
 import { ADMIN_MENU_HANDLERS, registerAdmin } from './admin.mjs';
 import { REMINDER_HOURS } from './jobs.mjs';
@@ -147,7 +147,7 @@ async function setReminder(ctx) {
 // 🏆 Reyting: saytdagi /leaderboard bilan bir xil tartib (XP, keyin ro'yxatdan o'tgan vaqt).
 async function rating(ctx) {
   const top = await ctx.sql`
-    SELECT id, to_jsonb(app_users)->>'nickname' AS nickname, xp FROM app_users
+    SELECT id, email, display_name, to_jsonb(app_users)->>'nickname' AS nickname, xp FROM app_users
     WHERE status = 'active' AND role = 'student'
     ORDER BY xp DESC, created_at ASC, id ASC LIMIT 10
   `;
@@ -155,7 +155,7 @@ async function rating(ctx) {
   const lines = [`<b>${ctx.tr('ratingTitle')}</b>`, ''];
   if (!top.length) lines.push(ctx.tr('ratingEmpty'));
   top.forEach((row, i) => {
-    const name = escapeHtml(row.nickname || publicNickname(row.id));
+    const name = escapeHtml(publicName(row));
     const line = `${medals[i] || `${i + 1}.`} ${name} — ${Number(row.xp || 0)} XP`;
     lines.push(row.id === ctx.account.id ? `<b>${line}</b>` : line);
   });

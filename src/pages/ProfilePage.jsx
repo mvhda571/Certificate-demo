@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { FiAlertCircle, FiAward, FiCamera, FiCheck, FiChevronRight, FiCreditCard, FiKey, FiLogOut, FiMail, FiSend, FiTarget, FiTrash2, FiUser, FiZap } from 'react-icons/fi'
+import { Avatar } from '../components/Avatar'
 import { ProCard } from '../components/nishon/ProCard'
 import { useUserStore } from '../store/useUserStore'
 import { useMistakesStore } from '../store/useMistakesStore'
@@ -43,14 +44,6 @@ export function ProfilePage() {
     {tab === 'security' && <SecuritySection profile={profile}/>}
     {!isAdmin && <QuickLinks mistakeCount={mistakeCount}/>}
   </div>
-}
-
-function Avatar({ profile, size = 'h-24 w-24 text-2xl' }) {
-  const { t } = useTranslation()
-  const initials = (profile.name || 'U').split(' ').filter(Boolean).map(part => part[0]).join('').slice(0, 2).toUpperCase()
-  return profile.photoURL
-    ? <img loading="lazy" src={profile.photoURL} alt={t('ui.profile.photo')} referrerPolicy="no-referrer" className={`${size} rounded-full object-cover`}/>
-    : <span className={`${size} grid place-items-center rounded-full bg-gradient-to-br from-blue-600 to-emerald-500 font-black text-white`}>{initials || 'U'}</span>
 }
 
 function ProfileHeader({ profile, points, mistakeCount, isAdmin }) {
@@ -99,7 +92,7 @@ function ProfileHeader({ profile, points, mistakeCount, isAdmin }) {
     <div className="p-5 sm:p-6">
       <div className="flex items-center gap-4">
         <div className="relative">
-          <span className={`block rounded-full ring-4 ring-white dark:ring-slate-900 ${busy ? 'opacity-60' : ''}`}><Avatar profile={profile}/></span>
+          <span className={`block rounded-full ring-4 ring-white dark:ring-slate-900 ${busy ? 'opacity-60' : ''}`}><Avatar name={profile.name} src={profile.photoURL} alt={t('ui.profile.photo')} className="h-24 w-24 text-3xl"/></span>
           <input ref={fileRef} type="file" accept="image/*" onChange={pick} className="sr-only" tabIndex={-1}/>
           <button type="button" disabled={busy} onClick={() => profile.photoURL ? setMenuOpen(value => !value) : fileRef.current?.click()} aria-label={t('ui.profile.changePhotoLabel')} title={t('ui.profile.changePhoto')} className="absolute bottom-0 right-0 grid h-9 w-9 place-items-center rounded-full bg-slate-900 text-white shadow-lg ring-4 ring-white transition hover:bg-emerald-600 dark:ring-slate-900"><FiCamera/></button>
           {menuOpen && <div className="absolute left-0 top-full z-20 mt-2 w-48 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-xl dark:border-slate-700 dark:bg-slate-900">
