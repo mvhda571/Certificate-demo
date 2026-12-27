@@ -1,10 +1,33 @@
 import { createHash } from 'node:crypto';
 import rewardCatalog from './rewardCatalog.json' with { type: 'json' };
 
-// Ochiq reytingda haqiqiy ism va rasm ko'rinmaydi: o'quvchi o'zi tanlagan nik, bo'lmasa standart taxallus.
-// SQL va JS varianti bir xil natija beradi.
-export const DEFAULT_NICKNAME_SQL = `'O‘quvchi-' || upper(substr(md5(id::text), 1, 5))`;
-export const PUBLIC_NICKNAME_SQL = `COALESCE(nickname, ${DEFAULT_NICKNAME_SQL})`;
+// Ism filtri: bitta qolip JS'da ham (saqlash, bot), Postgres'da ham (jonli reyting) ishlaydi, shuning uchun faqat ikkalasida bir xil sintaksis:
+// \d, \b, \p{L} va katta-kichik harf bayrog'i yo'q (Postgres'da ular bazaning tiliga bog'liq), har harf [Aa] ko'rinishiga ochiladi (tayyor [...] guruhlarga tegilmaydi).
+// Nik filtridagi qisqa so'zlar to'liq ismda begunoh ismlarga tushadi (Rashitov, Rahmat Mehmonov, Сукачёв), ular faqat alohida so'z sifatida qidiriladi.
+const anyCase = (words) => words.replace(/\[[^\]]*\]|\p{L}/gu, (c) => (c[0] === '[' ? c : `[${c.toUpperCase()}${c.toLowerCase()}]`));
+const BLOCKED_NAME = [
+  '[@<>/:=\\\\\u0001-\u001f\u007f\u200b\u200e\u200f\u202a-\u202e\u2060-\u2069\uff01-\uff5e]', // email, havola, ko'rinmas va keng belgilar
+  '([0-9][^0-9]*){7}', // telefon raqami: nikdagidek 6 tadan ortiq raqam
+  anyCase("http|www[ .]|[A-Za-z0-9-][A-Za-z0-9-][.](uz|ru|com|net|org|me|io|info|site|online|link|xyz)($|[^A-Za-z])"),
+  anyCase("^ *o[‘’'`ʻʼ]?quvchi[ _-]|moderator|administrator|модератор|certificate"),
+  anyCase('fuck|bitch|порно|бляд|пизд|qotoq|қўтоқ|sikaman|dalbayob|долбоеб|долбоёб|далбаёб'),
+  anyCase("(^|[ .,_'-])(admin|админ|t[ ._-]?me|shit|porn|сука|хуй|ебан[А-Яа-яЁё]*|jalab|джалаб|жалаб)($|[ .,_'-])"),
+].join('|');
+const BLOCKED_NAME_RE = new RegExp(BLOCKED_NAME, 'u');
+export const isBlockedName = (name) => BLOCKED_NAME_RE.test(name);
+
+// Reytingda ism-familiya chiqadi; ism kiritilmagan bo'lsa nik, u ham bo'lmasa standart taxallus.
+// Google ism bermasa display_name'ga email'ning @ gacha qismi yoziladi (upsertGoogleAccount): u ism emas, boshqalarga ko'rsatilmaydi.
+// Filtrdan o'tmaydigan eski ismlar bazada qoladi, lekin ko'rsatilmaydi.
+// SQL va JS varianti bir xil natija beradi. customNames = false: nickname ustuni hali yo'q baza uchun.
+export const publicNameSql = (customNames = true) => `COALESCE(
+      CASE WHEN display_name !~ '${BLOCKED_NAME.replaceAll("'", "''")}' AND display_name <> split_part(email, '@', 1) THEN NULLIF(btrim(display_name), '') END,
+      ${customNames ? 'nickname, ' : ''}'O‘quvchi-' || upper(substr(md5(id::text), 1, 5)))`;
+export function publicName({ id, email, display_name: name, nickname }) {
+  const real = String(name || '');
+  const usable = !isBlockedName(real) && real !== String(email || '').split('@')[0];
+  return (usable && real.trim()) || nickname || publicNickname(id);
+}
 export const publicNickname = (id) => `O‘quvchi-${createHash('md5').update(String(id)).digest('hex').slice(0, 5).toUpperCase()}`;
 
 // Nik: 3–20 belgi (harf, raqam, bo'shliq, _ - '). Bo'sh qiymat standart taxallusga qaytaradi (null).

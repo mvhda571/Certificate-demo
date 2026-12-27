@@ -11,6 +11,7 @@ async function send(path, method, payload) {
 
     const error = result.error
     if (error === 'email_exists') return { error: 'errExists' }
+    if (error === 'name_not_allowed') return { error: 'errName' }
     if (error === 'weak_password') return { error: 'errPassword' }
     if (error === 'invalid_credentials') return { error: 'errWrongPassword' }
     if (error === 'rate_limited') return { error: 'errRateLimited' }

@@ -5,7 +5,7 @@ import { verifyGoogleIdToken } from '../tutor/identity.mjs';
 import { accessState, needsEmailCode } from './access.mjs';
 import { handleAdminRequest } from './admin.mjs';
 import { DatabaseUnavailableError, getDatabase } from './db.mjs';
-import { awardXp, DailyXpLimitError, parseNickname, parseXpReward, publicNickname } from './leaderboard.mjs';
+import { awardXp, DailyXpLimitError, isBlockedName, parseNickname, parseXpReward, publicNickname } from './leaderboard.mjs';
 import { ensureUserColumns } from './userColumns.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { confirmEmailCode, isEmailCodeSkipped, RESEND_SECONDS, sendEmailCode } from './emailVerify.mjs';
@@ -165,11 +165,16 @@ async function revokeAllSessions(sql, userId, reason) {
   }
 }
 
+function requireAllowedName(name) {
+  if (isBlockedName(name)) throw new HttpError(400, 'name_not_allowed');
+}
+
 export function validateProfileInput(body) {
   const update = {};
   if (Object.hasOwn(body, 'name') || Object.hasOwn(body, 'displayName')) {
     const name = String(body.displayName ?? body.name ?? '').trim();
     if (name.length < 2 || name.length > 100) throw new HttpError(400, 'invalid_name');
+    requireAllowedName(name);
     update.displayName = name;
   }
   if (Object.hasOwn(body, 'nickname')) {
@@ -180,11 +185,13 @@ export function validateProfileInput(body) {
   if (Object.hasOwn(body, 'firstName')) {
     const value = String(body.firstName || '').trim();
     if (!value || value.length > 80) throw new HttpError(400, 'invalid_name');
+    requireAllowedName(value);
     update.firstName = value;
   }
   if (Object.hasOwn(body, 'lastName')) {
     const value = String(body.lastName || '').trim();
     if (!value || value.length > 80) throw new HttpError(400, 'invalid_name');
+    requireAllowedName(value);
     update.lastName = value;
   }
   if (Object.hasOwn(body, 'targetGrade')) {
@@ -302,6 +309,7 @@ async function register(request, sql) {
 
   if (!EMAIL_PATTERN.test(email) || email.length > 254) throw new HttpError(400, 'invalid_email');
   if (!firstName || firstName.length > 80 || !lastName || lastName.length > 80) throw new HttpError(400, 'invalid_name');
+  requireAllowedName(`${firstName} ${lastName}`);
   if (!isValidPassword(password)) throw new HttpError(400, 'weak_password');
   await enforceRateLimit(sql, request, 'register', email);
   // Noto'g'ri promokod akkaunt yaratilishidan oldin aytiladi — o'quvchi tuzatib qayta yuboradi.

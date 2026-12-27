@@ -1,6 +1,6 @@
 import { createRealtime, rawSql } from '@neon/realtime/server';
 import { addDaysToDateKey, tashkentDateKey } from '../../src/utils/streak.js';
-import { DEFAULT_NICKNAME_SQL, PUBLIC_NICKNAME_SQL } from './leaderboard.mjs';
+import { publicNameSql } from './leaderboard.mjs';
 
 let realtime;
 
@@ -44,12 +44,13 @@ export function sealProfileQuery(userId) {
   return getRealtime().seal({ query });
 }
 
-// customNames = false: nickname ustuni hali yo'q bo'lsa (qo'shib bo'lmasa), reyting standart taxalluslar bilan ishlayveradi.
+// Natijani tizimga kirgan har bir o'quvchi ko'radi: email, telefon kabi shaxsiy ustunlarni SELECT'ga qo'shmang.
+// customNames = false: nickname ustuni hali yo'q bo'lsa (qo'shib bo'lmasa), reyting niksiz ishlayveradi.
 // Bir haftadan beri dars qilmagan o'quvchi chiqmaydi: chegara sana parametr sifatida beriladi (so'rov ichida now() yo'q).
 export const INACTIVE_DAYS = 7;
 export function sealLeaderboardQuery(customNames = true, today = tashkentDateKey()) {
   const query = rawSql(
-    `SELECT id, ${customNames ? PUBLIC_NICKNAME_SQL : DEFAULT_NICKNAME_SQL} AS name, NULL AS "photoURL", xp,
+    `SELECT id, ${publicNameSql(customNames)} AS name, photo_url AS "photoURL", xp,
       streak, last_study_date AS "lastStudyDate"
     FROM app_users
     WHERE status = 'active' AND role = 'student'

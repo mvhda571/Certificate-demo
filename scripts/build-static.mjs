@@ -86,7 +86,7 @@ export function legalPages() {
         'Groq (AI Tutor savollari, rasmlari va ovozini qayta ishlash);',
         'Google (Google bilan kirish), Telegram (bot ulangan bo‘lsa), email yuborish xizmati (tasdiqlash kodi).',
       ])}${p('AI Tutor’ga shaxsiy ma’lumot (hujjat, telefon raqami, manzil) yozmang.')}`],
-      ['Boshqalar nimani ko‘radi', p('Reytingda faqat nik, XP va streak ko‘rinadi. Ism, email va rasm ko‘rsatilmaydi.')],
+      ['Boshqalar nimani ko‘radi', p('Reytingda tizimga kirgan foydalanuvchilarga ism-familiya (kiritilmagan bo‘lsa nik), profil rasmi, XP va streak ko‘rinadi. Email va telefon ko‘rsatilmaydi.')],
       ['18 yoshga to‘lmaganlar', p('18 yoshga to‘lmagan o‘quvchi ota-onasi yoki qonuniy vakili roziligi bilan ro‘yxatdan o‘tadi. Ota-ona farzandining ma’lumotini ko‘rish, tuzatish yoki o‘chirishni so‘rashi mumkin.')],
       ['Ma’lumotni ko‘rish va o‘chirish', p(`Profil sahifasida ma’lumotlaringizni o‘zgartira olasiz. Akkauntni barcha natijalari bilan o‘chirish uchun ro‘yxatdan o‘tgan emailingizdan ${EMAIL} ga yozing.`)],
       ['Brauzerda saqlanadigan ma’lumot', p('Kirish holatini eslab qolish uchun cookie, tanlangan til, rang rejimi va offline darslar uchun brauzer xotirasi ishlatiladi. Reklama cookie’lari yo‘q.')],

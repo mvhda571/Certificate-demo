@@ -72,20 +72,48 @@ test('study rewards change neither XP nor streak: only correct answers do', asyn
   assert.doesNotMatch(query, /UPDATE/);
 });
 
-test('public leaderboards show a default nickname, never the real name or photo', async () => {
-  const { publicNickname, PUBLIC_NICKNAME_SQL } = await import('../server/platform/leaderboard.mjs')
+test('reytingda ism chiqadi, ism bo‘lmasa nik; email hech qachon chiqmaydi', async () => {
+  const { publicName, publicNickname } = await import('../server/platform/leaderboard.mjs')
   const { readFileSync } = await import('node:fs')
   const id = '3f2504e0-4f89-11d3-9a0c-0305e82c3301'
-  assert.equal(publicNickname(id), publicNickname(id))
-  assert.match(publicNickname(id), /^O‘quvchi-[0-9A-F]{5}$/)
-  // md5('3f25…3301') = 'a7a1…' — Postgres md5() bilan bir xil hex.
-  const { createHash } = await import('node:crypto')
-  assert.equal(publicNickname(id).slice(-5), createHash('md5').update(id).digest('hex').slice(0, 5).toUpperCase())
-  assert.match(PUBLIC_NICKNAME_SQL, /md5\(id::text\)/)
+  const user = { id, email: 'ali.v@test.uz', display_name: 'Ali Valiyev', nickname: 'Burgut' }
+  assert.equal(publicName(user), 'Ali Valiyev')
+  // Bo'sh ism, email'ning o'zi yoki @ gacha qismi — ism emas.
+  for (const display_name of ['', '  ', null, 'ali.v', 'ali.v@test.uz']) {
+    assert.equal(publicName({ ...user, display_name }), 'Burgut')
+    assert.equal(publicName({ ...user, display_name, nickname: null }), publicNickname(id))
+  }
   const live = readFileSync(new URL('../server/platform/realtime.mjs', import.meta.url), 'utf8')
-  const query = live.slice(live.indexOf('export function sealLeaderboardQuery'))
-  assert.doesNotMatch(query, /display_name|photo_url|first_name|email/)
-  const bot = readFileSync(new URL('../server/telegram/bot.mjs', import.meta.url), 'utf8')
-  const rating = bot.slice(bot.indexOf('async function rating'), bot.indexOf('async function rating') + 900)
-  assert.doesNotMatch(rating, /display_name/)
+  const select = live.slice(live.indexOf('export function sealLeaderboardQuery')).split('FROM app_users')[0]
+  assert.match(select, /photo_url AS "photoURL"/)
+  assert.doesNotMatch(select, /email|telegram|city|first_name|last_name/)
 })
+
+const GOOD_NAMES = ['Ali Valiyev', "O'ktam G'aniyev", 'O‘g‘iloy Jo‘rayeva', 'Oʻgʻiloy Gʻulomova', 'Maʼmura Sanʼatova', 'O`tkir Toʼrayev', 'Ўғилой Қодирова', 'Шаҳзод Ғуломов',
+  // Nik filtridagi qisqa so'zlar ichida uchraydigan haqiqiy ismlar.
+  'Rashitov Rashit', 'Rahmat Mehmonov', 'Hikmat Mengliyev', 'Ahmet Ahmetov', 'Сукачёв Иван', 'Лебанов Олег', 'Далбаев Ерлан',
+  'A. Valiyev', 'Aliyev A.R.', 'Anna-Maria Kim', 'Ali 2010', 'O‘quvchixon Karimova', '김민준', 'Ali ❤️'];
+const BAD_NAMES = ['+998 90 123 45 67', 'Ali 901234567', '９０１２３４５６７', 'ali@mail.uz', '@ali_uz', 'https://x.uz', 'HTTP x', 'www ali', 'www.ali', 't.me/ali', 'T me ali', 'mysite.uz', 'Kanal.COM ali',
+  '<b>x</b>', 'Ali\u202Ebc', 'Admin', 'Bosh Админ', 'Certificate Academy', 'O‘quvchi-45BBE', 'Oʻquvchi 1', 'Fuck you', 'ali jalab', 'Сука', 'СУКА Иван', 'ҚЎТОҚ', 'пиздец'];
+
+test('ism filtri: oddiy ismlar o‘tadi, telefon, havola, email va nojo‘ya so‘z saqlanmaydi', async () => {
+  const { validateProfileInput } = await import('../server/platform/auth.mjs');
+  for (const name of GOOD_NAMES) assert.equal(validateProfileInput({ name }).displayName, name);
+  for (const name of BAD_NAMES) for (const field of ['name', 'displayName', 'firstName', 'lastName']) {
+    assert.throws(() => validateProfileInput({ [field]: name }), { code: 'name_not_allowed' }, `${field}: ${name}`);
+  }
+});
+
+test('bazada qolgan taqiqlangan ism reytingda chiqmaydi: o‘rniga nik yoki taxallus', async () => {
+  const { publicName, publicNameSql, publicNickname } = await import('../server/platform/leaderboard.mjs');
+  const user = { id: '3f2504e0-4f89-11d3-9a0c-0305e82c3301', email: 'a@test.uz' };
+  for (const display_name of GOOD_NAMES) assert.equal(publicName({ ...user, display_name, nickname: 'Burgut' }), display_name);
+  for (const display_name of BAD_NAMES) {
+    assert.equal(publicName({ ...user, display_name, nickname: 'Burgut' }), 'Burgut', display_name);
+    assert.equal(publicName({ ...user, display_name }), publicNickname(user.id), display_name);
+  }
+  // Jonli reyting shu qolipni Postgres'da ishlatadi: u yerda boshqacha tushuniladigan sintaksis bo'lmasin.
+  const pattern = publicNameSql().match(/display_name !~ '((?:[^']|'')*)'/)[1].replaceAll("''", "'");
+  assert.doesNotMatch(pattern, /\\[a-z]|\(\?/i);
+  for (const name of BAD_NAMES) assert.match(name, new RegExp(pattern, 'u'));
+});
