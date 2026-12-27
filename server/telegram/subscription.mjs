@@ -1,7 +1,7 @@
 import { InlineKeyboard } from 'grammy';
 import { accessState } from '../platform/access.mjs';
 import { getPremiumOffer, HttpError, RECEIPT_LIMIT_BYTES, reviewPremiumRequest, submitPremiumRequest } from '../platform/premium.mjs';
-import { getSession, setSession } from './store.mjs';
+import { setSession } from './store.mjs';
 import { requireAccount } from './ui.mjs';
 import { downloadTelegramFile, escapeHtml, pickImage, redact } from './util.mjs';
 
@@ -148,9 +148,8 @@ export function registerSubscription(bot, stateHandlers, mediaHandlers) {
   // Rasm yoki fayl: suhbat holatiga qarab (chek, AI Tutor savoli) ishlanadi.
   mediaHandlers.await_receipt = receiveReceipt;
   bot.on(['message:photo', 'message:document'], async (ctx) => {
-    const session = await getSession(ctx.sql, ctx.chat.id);
-    const handler = mediaHandlers[session.state];
-    if (handler && ctx.account) return handler(ctx, session);
+    const handler = mediaHandlers[ctx.session.state];
+    if (handler && ctx.account) return handler(ctx, ctx.session);
     return ctx.reply(ctx.tr('unknown'));
   });
   stateHandlers.await_receipt = (ctx) => ctx.reply(ctx.tr('sendReceipt'));

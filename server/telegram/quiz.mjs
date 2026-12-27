@@ -5,7 +5,7 @@ import { recordStudySafely } from '../platform/awards.mjs';
 import { awardXp, DailyXpLimitError, XP_PER_CORRECT } from '../platform/leaderboard.mjs';
 import { tashkentDay } from '../tutor/quota.mjs';
 import { dailyQuestions, drillQuestions, questionById, pickQuestions, SUBJECTS, topicTitle, weakTopics } from './questions.mjs';
-import { advanceSession, getSession, setSession } from './store.mjs';
+import { advanceSession, setSession } from './store.mjs';
 import { requireAccount, requireActive, siteButton } from './ui.mjs';
 import { escapeHtml, redact, siteUrl } from './util.mjs';
 
@@ -95,9 +95,8 @@ async function answer(ctx) {
   const [, nonce, indexText, choiceText] = ctx.callbackQuery.data.split(':');
   const index = Number(indexText);
   const choice = Number(choiceText);
-  const session = await getSession(ctx.sql, ctx.chat.id);
-  const data = session.data;
-  if (session.state !== 'quiz' || data.nonce !== nonce || data.index !== index) {
+  const { state, data } = ctx.session;
+  if (state !== 'quiz' || data.nonce !== nonce || data.index !== index) {
     return ctx.answerCallbackQuery({ text: ctx.tr('alreadyAnswered') });
   }
   const question = questionById(data.ids[index]);
@@ -116,16 +115,17 @@ async function answer(ctx) {
     return ctx.answerCallbackQuery({ text: ctx.tr('alreadyAnswered') });
   }
   await ctx.answerCallbackQuery();
-  if (ctx.account && data.mode !== 'sample') {
-    await ctx.sql`
-      INSERT INTO telegram_quiz_answers (chat_id, user_id, question_id, subject, mode, is_correct)
-      VALUES (${ctx.chat.id}, ${ctx.account.id}, ${question.id}, ${question.subject}, ${data.mode}, ${correct})
-    `;
-  }
-  await ctx.editMessageReplyMarkup().catch(() => {});
+  const saved = ctx.account && data.mode !== 'sample' ? ctx.sql`
+    INSERT INTO telegram_quiz_answers (chat_id, user_id, question_id, subject, mode, is_correct)
+    VALUES (${ctx.chat.id}, ${ctx.account.id}, ${question.id}, ${question.subject}, ${data.mode}, ${correct})
+  ` : null;
   const verdict = correct ? ctx.tr('answerCorrect') : ctx.tr('answerWrong', { letter: LETTERS[question.correct], option: escapeHtml(question.options[question.correct]) });
   const explanation = question.explanation ? `\n\n💡 ${escapeHtml(question.explanation)}` : '';
-  await ctx.reply(`${ctx.tr('yourAnswer', { letter: LETTERS[choice] })}\n${verdict}${explanation}`, { parse_mode: 'HTML' });
+  await Promise.all([
+    saved,
+    ctx.editMessageReplyMarkup().catch(() => {}),
+    ctx.reply(`${ctx.tr('yourAnswer', { letter: LETTERS[choice] })}\n${verdict}${explanation}`, { parse_mode: 'HTML' }),
+  ]);
   return sendCurrent(ctx, next);
 }
 
@@ -198,15 +198,23 @@ export function daysUntil(date, now = Date.now()) {
 
 export async function showStats(ctx) {
   const account = ctx.account;
-  const [rank] = await ctx.sql`
-    SELECT count(*)::int + 1 AS place FROM app_users
-    WHERE status = 'active' AND role = 'student' AND xp > ${Number(account.xp || 0)}
-  `;
-  const subjects = await ctx.sql`
-    SELECT subject, count(*)::int AS total, (count(*) FILTER (WHERE is_correct))::int AS correct
-    FROM telegram_quiz_answers WHERE user_id = ${account.id}
-    GROUP BY subject
-  `;
+  // Oxirgi testlar (recent): sayt va bot testlari bitta jadvalda (app_xp_events).
+  const [[rank], subjects, recent] = await Promise.all([
+    ctx.sql`
+      SELECT count(*)::int + 1 AS place FROM app_users
+      WHERE status = 'active' AND role = 'student' AND xp > ${Number(account.xp || 0)}
+    `,
+    ctx.sql`
+      SELECT subject, count(*)::int AS total, (count(*) FILTER (WHERE is_correct))::int AS correct
+      FROM telegram_quiz_answers WHERE user_id = ${account.id}
+      GROUP BY subject
+    `,
+    ctx.sql`
+      SELECT lesson_title, xp, created_at FROM app_xp_events
+      WHERE user_id = ${account.id} AND event_type = 'test'
+      ORDER BY created_at DESC LIMIT 5
+    `,
+  ]);
   const lines = [
     `<b>${ctx.tr('statsTitle')}</b>`,
     ctx.tr('statsXp', { xp: Number(account.xp || 0) }),
@@ -215,12 +223,6 @@ export async function showStats(ctx) {
   if (account.role === 'student') lines.push(ctx.tr('statsRank', { place: rank?.place || 1 }));
   const examDays = daysUntil(account.exam_date);
   lines.push(examDays === null ? ctx.tr('statsNoExam') : examDays >= 0 ? ctx.tr('statsExam', { days: examDays }) : ctx.tr('statsExamPassed'));
-  // Oxirgi testlar: sayt va bot testlari bitta jadvalda (app_xp_events).
-  const recent = await ctx.sql`
-    SELECT lesson_title, xp, created_at FROM app_xp_events
-    WHERE user_id = ${account.id} AND event_type = 'test'
-    ORDER BY created_at DESC LIMIT 5
-  `;
   if (recent.length) {
     lines.push('', ctx.tr('statsRecent'));
     for (const row of recent) lines.push(`• ${escapeHtml(row.lesson_title || 'Test')} — +${Number(row.xp)} XP`);

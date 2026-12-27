@@ -4,7 +4,8 @@ import { getClientIp, isSameOrigin } from '../tutor/http.mjs';
 import { verifyGoogleIdToken } from '../tutor/identity.mjs';
 import { accessState, needsEmailCode } from './access.mjs';
 import { handleAdminRequest } from './admin.mjs';
-import { DatabaseUnavailableError, getDatabase } from './db.mjs';
+import { DatabaseUnavailableError, getDatabase, redactDatabaseUrlFromMessage } from './db.mjs';
+import { parseExamDate } from './examDate.mjs';
 import { awardXp, DailyXpLimitError, isBlockedName, parseNickname, parseXpReward, publicNickname } from './leaderboard.mjs';
 import { ensureUserColumns } from './userColumns.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
@@ -245,16 +246,9 @@ export function validateProfileInput(body) {
     update.referralSource = value || null;
   }
   if (Object.hasOwn(body, 'examDate')) {
-    const value = String(body.examDate || '').trim();
-    if (value === '') {
-      update.examDate = null;
-    } else {
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) throw new HttpError(400, 'invalid_exam_date');
-      const parsed = new Date(`${value}T00:00:00Z`);
-      if (Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== value) throw new HttpError(400, 'invalid_exam_date');
-      if (parsed.getUTCFullYear() > new Date().getUTCFullYear() + 5) throw new HttpError(400, 'invalid_exam_date');
-      update.examDate = value;
-    }
+    const examDate = parseExamDate(body.examDate);
+    if (examDate === undefined) throw new HttpError(400, 'invalid_exam_date');
+    update.examDate = examDate;
   }
   return update;
 }
@@ -753,8 +747,4 @@ export async function handleAuthRequest(request, context) {
     console.error('[auth] Request failed:', redactDatabaseUrlFromMessage(error?.message || error));
     return json(500, { error: 'internal_error' });
   }
-}
-
-export function redactDatabaseUrlFromMessage(message) {
-  return String(message).replace(/postgres(?:ql)?:\/\/[^\s"'<>)]*/gi, '[database URL redacted]');
 }

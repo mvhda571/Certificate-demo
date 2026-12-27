@@ -1,10 +1,11 @@
 import { DatabaseUnavailableError, getDatabase } from '../platform/db.mjs';
-import { createBot } from './bot.mjs';
+import { acknowledge, createBot } from './bot.mjs';
 import { markUpdateSeen } from './store.mjs';
 import { redact, secretMatches, webhookSecret } from './util.mjs';
 
 const MAX_BODY_CHARS = 1_000_000;
 let cachedBot;
+let cold = true;
 
 const reply = (status, body = 'ok') => new Response(body, { status, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } });
 
@@ -25,14 +26,27 @@ export async function handleTelegramWebhook(request, deps = {}) {
   }
   if (!Number.isSafeInteger(update?.update_id)) return reply(400, 'invalid_update');
 
+  const started = Date.now();
+  const timing = { kind: update.callback_query ? 'button' : 'message', cold };
+  cold = false;
+  let ack;
   try {
     const sql = deps.sql || getDatabase();
-    if (!(await markUpdateSeen(sql, update.update_id))) return reply(200, 'duplicate');
     const bot = deps.bot || (cachedBot ||= createBot({ sql }));
+    ack = acknowledge(bot, update).then(() => { timing.ackMs = Date.now() - started; });
+    const firstTime = await markUpdateSeen(sql, update.update_id);
+    timing.dbMs = Date.now() - started;
+    if (!firstTime) return reply(200, 'duplicate');
     await bot.handleUpdate(update);
   } catch (error) {
     if (error instanceof DatabaseUnavailableError) return reply(503, 'backend_not_configured');
     console.error('[telegram] update failed:', redact(error?.message || error));
+  } finally {
+    // Funksiya javobdan keyin muzlaydi, shuning uchun boshlangan so'rov kutiladi.
+    await ack;
+    timing.totalMs = Date.now() - started;
+    // Faqat bosqich vaqtlari: chat, matn yoki token yozilmaydi.
+    console.log('[telegram] timing', JSON.stringify(timing));
   }
   return reply(200);
 }

@@ -3,7 +3,8 @@ import test from 'node:test';
 import { baseRoutes, callbackUpdate, fakeApi, mockSql } from './telegram-helpers.mjs';
 
 const { createBot } = await import('../server/telegram/bot.mjs');
-const { BANK, drillQuestions, topicTitle, weakTopics } = await import('../server/telegram/questions.mjs');
+const { questionBank, drillQuestions, topicTitle, weakTopics } = await import('../server/telegram/questions.mjs');
+const BANK = questionBank();
 const { CARD_SUBJECTS, coursesFor, loadDecks } = await import('../server/telegram/cards.mjs');
 const { isSunday, jobQueue, runCron, weeklyText } = await import('../server/telegram/jobs.mjs');
 const { runTutorJob } = await import('../server/telegram/tutor.mjs');

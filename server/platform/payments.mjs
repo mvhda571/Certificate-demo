@@ -1,6 +1,5 @@
 import { createHash, randomUUID, timingSafeEqual } from 'node:crypto';
-import { DatabaseUnavailableError, getDatabase } from './db.mjs';
-import { redactDatabaseUrlFromMessage } from './auth.mjs';
+import { DatabaseUnavailableError, getDatabase, redactDatabaseUrlFromMessage } from './db.mjs';
 
 // Premium obuna: Click va Payme orqali to'lov. Ikkala provayder ham "pay by link" usulida ishlaydi —
 // frontend to'g'ridan-to'g'ri Click/Payme checkout havolasiga yo'naltiradi (src/utils/payments.js),

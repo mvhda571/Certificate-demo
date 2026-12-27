@@ -31,7 +31,7 @@ test('webhook handles a repeated update_id only once', async () => {
     ['INSERT INTO telegram_updates', ([id]) => (seen.has(id) ? [] : (seen.add(id), [{ update_id: id }]))],
   ]);
   let handled = 0;
-  const bot = { handleUpdate: async () => { handled += 1; } };
+  const bot = { api: { sendChatAction: async () => {} }, handleUpdate: async () => { handled += 1; } };
   const update = textUpdate(77, 5, 'salom');
 
   const first = await handleTelegramWebhook(webhookRequest(update), { sql, bot });
@@ -41,6 +41,56 @@ test('webhook handles a repeated update_id only once', async () => {
   assert.equal(second.status, 200);
   assert.equal(await second.text(), 'duplicate');
   assert.equal(handled, 1);
+});
+
+test('a button is answered and "typing" is shown before the database wakes up, and Telegram retries get no second reply', async () => {
+  const seen = new Set();
+  let wake;
+  const sql = mockSql([
+    ['INSERT INTO telegram_updates', async ([id]) => {
+      await new Promise((resolve) => { wake = resolve; });
+      return seen.has(id) ? [] : (seen.add(id), [{ update_id: id }]);
+    }],
+    ...baseRoutes(null, { state: 'idle', data: {}, language: 'uz' }),
+  ]);
+  const bot = createBot({ sql });
+  const calls = fakeApi(bot);
+  const send = async (update) => {
+    const pending = handleTelegramWebhook(webhookRequest(update), { sql, bot });
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    const early = calls.map(({ method }) => method);
+    wake();
+    await pending;
+    return early;
+  };
+
+  assert.deepEqual(await send(callbackUpdate(301, 42, 'cd')), ['answerCallbackQuery']);
+  assert.deepEqual(calls.map(({ method }) => method), ['answerCallbackQuery', 'sendMessage']);
+  await send(callbackUpdate(301, 42, 'cd'));
+  assert.equal(calls.filter(({ method }) => method === 'sendMessage').length, 1);
+
+  calls.length = 0;
+  assert.deepEqual(await send(textUpdate(302, 42, 'Pifagor teoremasi nima?')), ['sendChatAction']);
+
+  // Eski savol tugmasi: "soat" allaqachon o'chirilgan, izoh oddiy xabar bo'lib keladi.
+  calls.length = 0;
+  await send(callbackUpdate(303, 42, 'qa:abcdef12:0:1'));
+  assert.deepEqual(calls.map(({ method }) => method), ['answerCallbackQuery', 'sendMessage']);
+  assert.match(calls[1].payload.text, /javob berilgan/);
+
+  // Admin tugmasidagi ogohlantirish oynasi saqlanadi.
+  calls.length = 0;
+  assert.deepEqual(await send(callbackUpdate(304, 42, 'ad:stats')), []);
+  assert.equal(calls[0].payload.show_alert, true);
+});
+
+test('over the per-minute limit nothing is sent after the instant acknowledgement', async () => {
+  const sql = mockSql([['INSERT INTO auth_rate_limits', () => [{ hit_count: 22 }]], ...baseRoutes()]);
+  const bot = createBot({ sql });
+  const calls = fakeApi(bot);
+  await handleTelegramWebhook(webhookRequest(callbackUpdate(310, 42, 'cd')), { sql, bot });
+  await handleTelegramWebhook(webhookRequest(textUpdate(311, 42, '/help')), { sql, bot });
+  assert.deepEqual(calls.map(({ method }) => method), ['answerCallbackQuery', 'sendChatAction']);
 });
 
 test('link codes: expired and already used codes are refused and never re-marked', async () => {

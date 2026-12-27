@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { handleAuthRequest, redactDatabaseUrlFromMessage } from '../server/platform/auth.mjs';
+import { handleAuthRequest } from '../server/platform/auth.mjs';
+import { redactDatabaseUrlFromMessage } from '../server/platform/db.mjs';
 
 test('database URLs are redacted from server error messages', () => {
   const message = 'Invalid connection string: postgresql://owner:secret@db.example/database?sslmode=require';
