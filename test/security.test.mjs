@@ -139,6 +139,11 @@ test('linking Google to an unverified local account drops its password and ends 
   const revoke = queries.find((query) => /UPDATE app_sessions/.test(query.text));
   assert.ok(revoke, 'old sessions must be revoked');
   assert.deepEqual(revoke.values, ['google_link', 'user-1']);
+  // Telegram ulanishi, ulash havolasi va parol tiklash kodi ham begona odamda qolmaydi — bog'lashdan OLDIN.
+  for (const table of ['telegram_accounts', 'telegram_link_codes', 'app_password_resets']) {
+    const at = queries.findIndex((query) => query.text.includes(`DELETE FROM ${table}`) && query.values[0] === 'user-1');
+    assert.ok(at >= 0 && at < queries.indexOf(upsert), table);
+  }
 });
 
 test('a brand-new Google account does not revoke anything', async () => {
@@ -148,5 +153,5 @@ test('a brand-new Google account does not revoke anything', async () => {
     [/INSERT INTO app_users/, [{ id: 'user-2', status: 'active' }]],
   ]);
   await upsertGoogleAccount(sql, { sub: 'google-2', email: 'new@example.com', name: 'New' });
-  assert.equal(queries.some((query) => /UPDATE app_sessions/.test(query.text)), false);
+  assert.equal(queries.some((query) => /UPDATE app_sessions|DELETE FROM telegram_/.test(query.text)), false);
 });

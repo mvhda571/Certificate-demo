@@ -175,8 +175,13 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.25 }}
               >
-                <Suspense fallback={<PageFallback />}><AccessGuard><Routes>
-                  <Route path="/" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <HomePage />} />
+                <Suspense fallback={<PageFallback />}>{userRole === 'admin' ? <Routes>
+                  {/* Admin o'quvchi bo'limlarini ko'rmaydi: qolgan har qanday manzil panelga qaytaradi. */}
+                  <Route path="/admin" element={<AdminPage />} />
+                  <Route path="/profile" element={<ProfilePage />} />
+                  <Route path="*" element={<Navigate to="/admin" replace />} />
+                </Routes> : <AccessGuard><Routes>
+                  <Route path="/" element={<HomePage />} />
                   <Route path="/subjects" element={<SubjectsPage />} />
                   <Route path="/fanlar" element={<SubjectsPage />} />
                   <Route path="/subjects/tarix" element={<HistoryGradesPage />} />
@@ -220,16 +225,16 @@ function App() {
                   <Route path="/tutor" element={<TutorPage />} />
                   <Route path="/profile" element={<ProfilePage />} />
                   <Route path="/feedback" element={<FeedbackPage />} />
-                  <Route path="/subscription" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <SubscriptionPage />} />
-                  <Route path="/admin" element={userRole === 'admin' ? <AdminPage /> : <Navigate to="/" replace />} />
+                  <Route path="/subscription" element={<SubscriptionPage />} />
+                  <Route path="/admin" element={<Navigate to="/" replace />} />
                   <Route path="/results" element={<ResultsPage />} />
-                  <Route path="/mistakes" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <MistakesPage />} />
-                  <Route path="/mistakes/drill" element={userRole === 'admin' ? <Navigate to="/admin" replace /> : <WeakTopicsDrillPage />} />
+                  <Route path="/mistakes" element={<MistakesPage />} />
+                  <Route path="/mistakes/drill" element={<WeakTopicsDrillPage />} />
                   <Route path="/leaderboard" element={<LeaderboardPage />} />
                   <Route path="/login" element={<HomePage />} />
                   <Route path="/analytics" element={<ProfilePage />} />
                   <Route path="*" element={<NotFoundPage />} />
-                </Routes></AccessGuard></Suspense>
+                </Routes></AccessGuard>}</Suspense>
               </motion.div>
             </AnimatePresence>
             <ProfileRealtimeSync />

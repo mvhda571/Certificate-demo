@@ -69,6 +69,7 @@ const apiRoutes = {
   '/api/admin/reports': { handle: handleContentRequest, methods: ['GET', 'PATCH'] },
   '/api/admin/overview': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/analytics': { handle: handleAuthRequest, methods: ['GET'] },
+  '/api/admin/events': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/users': { handle: handleAuthRequest, methods: ['GET'] },
   '/api/admin/users/access': { handle: handleAuthRequest, methods: ['PATCH'] },
   '/api/admin/users/delete': { handle: handleAuthRequest, methods: ['DELETE'] },

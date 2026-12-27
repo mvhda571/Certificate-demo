@@ -46,6 +46,16 @@ test('admin endpoints reject signed-in users without the database admin role', a
   assert.equal(sql.queries.some(query => query.includes('WITH anchor AS')), false);
 });
 
+test('every admin action is refused on the server for a student, before any data is touched', async () => {
+  const routes = [['GET', 'overview'], ['GET', 'analytics'], ['GET', 'events'], ['GET', 'users'], ['PATCH', 'users/access'], ['DELETE', 'users/delete'], ['GET', 'feedback'], ['PATCH', 'feedback/update']];
+  for (const [method, path] of routes) {
+    const sql = mockSql({ id: 'student-1', role: 'student' });
+    const request = new Request(`http://localhost/api/admin/${path}`, { method, headers: requestWithSession('/').headers });
+    assert.equal((await handleAdminRequest(request, sql)).status, 403, `${method} ${path}`);
+    assert.equal(sql.queries.length, 2, 'only the session lookup');
+  }
+});
+
 test('admin endpoints return dashboard data to a user with the admin role', async () => {
   const overview = {
     total_users: 3,

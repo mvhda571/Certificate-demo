@@ -135,7 +135,7 @@ function AuthForm({ onSignedIn, onForgot, initialMode = 'register' }) {
 function Welcome({ account, returning, onStart }) {
   const { t } = useTranslation()
   // Yangi o'quvchiga onboarding tugashi bilan sinov muddati va obuna shartlari aytiladi.
-  const showPlan = !returning && account.role !== 'admin'
+  const showPlan = !returning
   return <div className="w-full max-w-lg rounded-[32px] border border-slate-200 bg-white p-8 text-center text-slate-950 shadow-2xl dark:border-white/10 dark:bg-slate-900 dark:text-white sm:p-10">
     <motion.div initial={{ scale: 0.4, rotate: -20 }} animate={{ scale: 1, rotate: 0 }} transition={{ type: 'spring', stiffness: 260, damping: 14 }} className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-emerald-100 text-4xl dark:bg-emerald-500/15">🎉</motion.div>
     <h2 className="mt-6 text-3xl font-black">{t('auth.welcomeTitle', { name: account.firstName })}</h2>
@@ -162,11 +162,12 @@ export function AuthGate({ initialAccount = null }) {
   const { t } = useTranslation()
 
   const handleSignedIn = (signedInAccount, googleCredential = '') => {
+    // Admin tabrik oynasisiz to'g'ridan-to'g'ri panelga kiradi.
+    if (signedInAccount.role === 'admin') return setAuthenticatedUser(signedInAccount, googleCredential)
     setAccount(signedInAccount)
     setCredential(googleCredential)
-    const skipOnboarding = signedInAccount.onboarded || signedInAccount.role === 'admin'
     setReturning(signedInAccount.onboarded)
-    setStage(skipOnboarding ? 'welcome' : signedInAccount.emailCodeRequired ? 'verify' : 'onboarding')
+    setStage(signedInAccount.onboarded ? 'welcome' : signedInAccount.emailCodeRequired ? 'verify' : 'onboarding')
   }
 
   const handleOnboarded = async (answers) => {

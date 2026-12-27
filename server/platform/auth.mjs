@@ -10,7 +10,8 @@ import { ensureUserColumns } from './userColumns.mjs';
 import { hashPassword, isValidPassword, verifyPassword } from './password.mjs';
 import { confirmEmailCode, isEmailCodeSkipped, RESEND_SECONDS, sendEmailCode } from './emailVerify.mjs';
 import { emailEnabled } from './mailer.mjs';
-import { consumeResetCode, sendResetCode } from './passwordReset.mjs';
+import { clearResetCode, consumeResetCode, sendResetCode } from './passwordReset.mjs';
+import { unlinkUser } from '../telegram/store.mjs';
 import { RealtimeUnavailableError, sealLeaderboardQuery, sealProfileQuery } from './realtime.mjs';
 import { applyFreezeSafely } from './awards.mjs';
 import { applyReferralCode, applySignupReferral, referrerByCode } from './referral.mjs';
@@ -390,6 +391,11 @@ export async function upsertGoogleAccount(sql, google) {
     WHERE email = ${google.email} AND google_subject IS NULL
     LIMIT 1
   `;
+  // Begona odam ulab qo'ygan Telegram ham kirish yo'li (Mini App va parol tiklash kodi): bog'lashdan oldin uziladi.
+  if (local && !local.email_verified_at) {
+    await unlinkUser(sql, local.id);
+    await clearResetCode(sql, local.id);
+  }
   const [row] = await sql`
     INSERT INTO app_users (id, email, google_subject, first_name, last_name, display_name, photo_url, email_verified_at, last_login_at)
     VALUES (${randomUUID()}, ${google.email}, ${google.sub}, ${firstName}, ${lastName}, ${google.name || firstName}, ${google.picture || ''}, now(), now())

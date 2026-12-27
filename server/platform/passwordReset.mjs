@@ -43,6 +43,11 @@ export async function sendResetCode(sql, email, lang) {
   return results.some(Boolean);
 }
 
+export async function clearResetCode(sql, userId) {
+  await ensureTable(sql);
+  await sql`DELETE FROM app_password_resets WHERE user_id = ${userId}`;
+}
+
 // Kod to'g'ri bo'lsa foydalanuvchi id'si va kod bir martada sarflanadi; aks holda null.
 // Urinish tekshirishdan OLDIN sanaladi: parallel so'rovlar bilan ham 5 tadan ortiq taxmin qilib bo'lmaydi.
 export async function consumeResetCode(sql, email, code) {

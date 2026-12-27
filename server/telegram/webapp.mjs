@@ -1,6 +1,7 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import { DatabaseUnavailableError, getDatabase } from '../platform/db.mjs';
 import { createSession } from '../platform/session.mjs';
+import { isSameOrigin } from '../tutor/http.mjs';
 import { botToken, redact } from './util.mjs';
 
 // Sayt bot ichida (Telegram Mini App) ochilganda parolsiz kirish: Telegram imzolagan initData bot tokeni bilan
@@ -39,6 +40,8 @@ export function verifyInitData(initData, token = botToken(), now = Date.now()) {
 // POST /api/auth/telegram { initData }
 export async function handleTelegramLogin(request, deps = {}) {
   if (request.method !== 'POST') return json(405, { error: 'method_not_allowed' });
+  // Begona sahifa o'quvchini boshqa odamning akkauntiga kiritib qo'ymasin.
+  if (!isSameOrigin(request)) return json(403, { error: 'origin_not_allowed' });
   const text = await request.text();
   if (text.length > MAX_BODY_CHARS) return json(413, { error: 'request_too_large' });
   let body;
