@@ -12,6 +12,9 @@ import { LanguageSwitcher } from './LanguageSwitcher'
 import { LEGAL_LINKS } from '../config/legal'
 import { BOT_URL, SOCIAL_LINKS } from '../config/social'
 
+// Fan rasmlari kod ichiga joylanadi: eski kesh yoki yo'q fayl sabab rasm siniq ko'rinmaydi.
+const SUBJECT_IMAGES = import.meta.glob('../assets/subjects/*.svg', { eager: true, query: '?inline', import: 'default' })
+
 // Kirishdan oldingi tanishtiruv sahifasi. Tartib: header → hero → qanday ishlaydi → imkoniyatlar (tablar)
 // → raqamlar → kimlar uchun → fanlar → narxlar → FAQ → CTA → footer.
 const AUDIENCE_ICONS = [FiUsers, FiAward, FiCheck, FiBriefcase]
@@ -263,7 +266,7 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
         <div className={WRAP}><Reveal><h2 className={H2}>{t('landing.subjects.title')}</h2><p className="mt-3 text-center text-slate-500">{t('landing.subjects.subtitle')}</p></Reveal></div>
         <div className={`${WRAP} mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 sm:mt-14`}>
           {activeSubjects.map(subject => <article key={subject.id} className={`${CARD} w-[78%] shrink-0 snap-start overflow-hidden rounded-[28px] sm:w-[320px]`}>
-            <div className={`grid h-40 place-items-center bg-gradient-to-br ${subject.color} px-4 py-3`}><img src={`/subjects/${subject.id}.svg`} alt={t(`landing.subjects.alt.${subject.id}`, '')} width="320" height="160" loading="lazy" decoding="async" className="subject-float h-full w-full object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,.18)]"/></div>
+            <div className={`grid h-40 place-items-center bg-gradient-to-br ${subject.color} px-4 py-3`}><img src={SUBJECT_IMAGES[`../assets/subjects/${subject.id}.svg`]} alt={t(`landing.subjects.alt.${subject.id}`, '')} width="320" height="160" loading="lazy" decoding="async" className="subject-float h-full w-full object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,.18)]"/></div>
             <div className="p-5"><h3 className="text-lg font-semibold">{t(`auth.onboarding.subjects.${subject.id}`, subject.title)}</h3><p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{t(`landing.subjects.short.${subject.id}`, subject.short)}</p></div>
           </article>)}
         </div>
@@ -273,9 +276,10 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
       <section id="pricing" className={`${WRAP} mb-20 scroll-mt-24 sm:mb-32`}>
         <Reveal className="mx-auto max-w-2xl"><h2 className={H2}>{t('landing.pricing.title')}</h2><p className="mt-3 text-center text-slate-500">{t('landing.pricing.subtitle')}</p></Reveal>
         <div className="mx-auto mt-10 grid max-w-md gap-7 sm:mt-14 lg:max-w-6xl lg:grid-cols-3 lg:gap-5">
-          {plans.map((plan, index) => <Reveal key={plan.key} delay={index * 0.08}>
+          {plans.map((plan, index) => <Reveal key={plan.key} delay={index * 0.08} className="relative">
+            {/* Belgi kartadan tashqarida va qor qatlamidan (z-15) yuqorida: qor yozuvni yopmaydi. */}
+            {plan.badge && <span className={`absolute -top-3 left-7 z-20 rounded-full px-3 py-1 text-xs font-semibold text-white ${plan.key === 'pro' ? 'bg-orange-600' : 'bg-violet-500'}`}>{plan.badge}</span>}
             <article className={`relative flex h-full flex-col rounded-[32px] p-7 ${plan.highlighted ? 'bg-slate-950 text-white shadow-2xl shadow-violet-900/20 dark:ring-1 dark:ring-white/15' : CARD}`}>
-              {plan.badge && <span className={`absolute -top-3 left-7 rounded-full px-3 py-1 text-xs font-semibold text-white ${plan.key === 'pro' ? 'bg-orange-600' : 'bg-violet-500'}`}>{plan.badge}</span>}
               <h3 className="text-lg font-semibold">{t(`landing.pricing.${plan.key}.name`)}</h3>
               {plan.oldPrice && <p className="mt-3 text-sm text-slate-500"><span className="sr-only">{t('sub.oldPrice')} </span><s>{plan.oldPrice}</s></p>}
               <p className={plan.oldPrice ? '' : 'mt-3'}><span className="text-3xl font-semibold">{t(`landing.pricing.${plan.key}.price`)}</span>{plan.period && <span className={plan.highlighted ? 'text-white/60' : 'text-slate-500'}> / {plan.period}</span>}</p>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Kolba, probirka va molekula">
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M124 92h72l18 32a8 8 0 0 1-7 12h-94a8 8 0 0 1-7-12z" fill="#fff" fill-opacity=".32" stroke="none"/>
+<path d="M146 24v42l-40 58a8 8 0 0 0 7 12h94a8 8 0 0 0 7-12l-40-58V24" stroke-width="2.2"/>
+<path d="M140 24h40M125 92c12-6 24 6 35 0s24 6 35 0" stroke-width="2.2"/>
+<g stroke-width="1.6" opacity=".9"><circle cx="146" cy="114" r="6"/><circle cx="168" cy="122" r="4"/><circle cx="176" cy="104" r="5"/><circle cx="160" cy="76" r="3.5"/><circle cx="164" cy="54" r="2.5"/></g>
+<path d="M36 74h24v44a12 12 0 0 1-24 0z" fill="#fff" fill-opacity=".32" stroke="none"/>
+<path d="M36 34v84a12 12 0 0 0 24 0V34M31 34h34M36 74h24" stroke-width="2.2"/>
+<g stroke-width="1.4" opacity=".75"><path d="M36 50h8M36 62h8M36 88h8M36 100h8"/></g>
+<path d="M262 40l26 15v30l-26 15-26-15V55z" stroke-width="2.2" fill="#fff" fill-opacity=".12"/>
+<path d="M262 48l19 11M281 81l-19 11M243 81V59" stroke-width="1.6" opacity=".85"/>
+<path d="M262 100v18" stroke-width="2.2"/>
+<g fill="#fff" stroke="none"><circle cx="262" cy="40" r="4"/><circle cx="288" cy="55" r="4"/><circle cx="288" cy="85" r="4"/><circle cx="262" cy="100" r="4"/><circle cx="236" cy="85" r="4"/><circle cx="236" cy="55" r="4"/><circle cx="262" cy="122" r="6"/></g>
+<text x="78" y="50" fill="#fff" stroke="none" font-family="Georgia,serif" font-size="15" opacity=".9">H₂O</text>
+<text x="280" y="138" fill="#fff" stroke="none" font-family="Georgia,serif" font-size="13" opacity=".75">CO₂</text>
+<g stroke-width="1.6" opacity=".8"><path d="M88 74v8M84 78h8M212 26v8M208 30h8M84 140v6M81 143h6"/></g>
+</g>
+</svg>
