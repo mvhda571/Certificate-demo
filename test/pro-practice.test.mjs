@@ -5,21 +5,19 @@ import { call, courses, DAY, expired, full, get, legacy, limited, mockSql, pro, 
 
 const collections = courses.filter((entry) => entry.grade === 'toplam');
 
-test('mashq API: Standart, sinov va muddati tugagan yopiq to‘plamdan savol ololmaydi', async () => {
+test('mashq API: Standart, sinov va muddati tugagan yopiq to‘plamning faqat 1-mavzusidan savol oladi', async () => {
   assert.equal(collections.length, 6);
   for (const entry of collections) {
-    for (const account of Object.values(limited)) {
+    for (const account of [...Object.values(limited), legacy, expired]) {
       const sql = mockSql(account);
-      for (const topicId of [1, 2]) assert.deepEqual(await practice(sql, entry.key, topicId), { status: 402, body: { error: 'pro_required' } });
+      assert.deepEqual(await practice(sql, entry.key, 2), { status: 402, body: { error: account === expired ? 'subscription_required' : 'pro_required' } });
       const list = await call(get(`/api/pro/practice?key=${entry.key}`), sql);
-      assert.ok(list.body.topics.length === entry.course.topics.length && list.body.topics.every((topic) => topic.locked));
+      assert.ok(list.body.topics.length === entry.course.topics.length && list.body.topics.every((topic) => topic.locked === (topic.id !== 1)));
       assert.deepEqual(Object.keys(list.body.topics[1]).sort(), ['closed', 'due', 'id', 'locked', 'nextDue', 'total']);
+      const { status, body } = await practice(sql, entry.key, 1);
+      assert.equal(status, 200);
+      assert.deepEqual(Object.keys(body.question).sort(), ['calc', 'id', 'options', 'streak', 'text']); // javob va yechim yo'q
     }
-    assert.equal((await practice(mockSql(expired), entry.key, 1)).body.error, 'subscription_required');
-    assert.equal((await practice(mockSql(legacy), entry.key, 2)).status, 402);
-    const { status, body } = await practice(mockSql(legacy), entry.key, 1);
-    assert.equal(status, 200);
-    assert.deepEqual(Object.keys(body.question).sort(), ['calc', 'id', 'options', 'streak', 'text']); // javob va yechim yo'q
     for (const account of Object.values(full)) assert.equal((await practice(mockSql(account), entry.key, 2)).status, 200);
   }
   // Obuna paytida olingan savolga muddat tugagach javob berib ham yechimni olib bo'lmaydi.

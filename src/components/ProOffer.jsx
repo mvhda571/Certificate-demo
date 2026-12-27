@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { HiArrowRight, HiCheck, HiLockClosed, HiX } from 'react-icons/hi'
 
-/** Pro taklifi: `reason` — nega chiqqani ('book' — yopiq darslik, 'lab' — laboratoriya limiti tugagan). */
+/** Pro taklifi: `reason` — nega chiqqani ('lab' — laboratoriya limiti tugagan). */
 export function ProOffer({ reason, onClose }) {
   const { t } = useTranslation()
   const box = useRef(null)

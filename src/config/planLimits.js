@@ -10,6 +10,6 @@ export const PLAN_LIMITS = {
 /** Pro, admin va cheklovlardan oldin to'laganlar (joriy muddati tugaguncha) laboratoriyaga cheklovsiz kiradi. */
 export const hasUnlimitedLabs = access => Boolean(access.pro || access.legacy)
 
-/** Oldin to'laganlarda har kursning 1-mavzusi ham avvalgidek ochiq qoladi. `topicId` berilmasa — butun kurs. */
-export const canOpenProTopic = (access, courseKey, topicId) => Boolean(access.active && (access.pro
-  || PLAN_LIMITS.openProCourses.includes(courseKey) || (access.legacy && Number(topicId) === 1)))
+/** Har Pro kursning 1-mavzusi hammaga (muddati tugaganga ham) ochiq. `topicId` berilmasa — butun kurs. */
+export const canOpenProTopic = (access, courseKey, topicId) => Boolean(access.pro || Number(topicId) === 1
+  || (access.active && PLAN_LIMITS.openProCourses.includes(courseKey)))

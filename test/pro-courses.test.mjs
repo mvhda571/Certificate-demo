@@ -32,18 +32,17 @@ test('12 ta pro kurs: midterm, savollar to‘plami va exams.json siz kurslar', (
   }
 });
 
-test('konspekt API: yopiq darslik matni chiqmaydi, 3 ta ochig‘i Standart va sinovda to‘liq, Pro va admin hammasini oladi', async () => {
+test('konspekt API: yopiq darslik matni chiqmaydi, 3 ta ochig‘i Standart va sinovda to‘liq, Pro va admin hammasini oladi, 1-mavzu hammaga ochiq', async () => {
   for (const [entry, lang] of courses.flatMap((item) => [[item, 'uz'], [item, 'ru']])) {
     const path = `/api/content/konspekt?key=${entry.key}&lang=${lang}`;
-    assert.equal((await call(get(path), mockSql(expired))).status, 402);
     assert.equal((await call(get(path), mockSql(null))).status, 401);
-    for (const [name, account] of Object.entries({ ...limited, legacy })) {
+    for (const [name, account] of Object.entries({ ...limited, legacy, expired })) {
       const { status, body } = await call(get(path), mockSql(account));
       assert.equal(status, 200);
-      const openTopics = isOpenCourse(entry) ? body.topics.length : name === 'legacy' ? 1 : 0;
+      const openTopics = isOpenCourse(entry) && name !== 'expired' ? body.topics.length : 1;
       assert.equal(/[а-я]{4}/i.test(body.topics[0].title), lang === 'ru');
       for (const topic of body.topics.slice(0, openTopics)) assert.ok(topic.sections.length && topic.flashcards.length && topic.quiz.length && !topic.locked);
-      if (isOpenCourse(entry)) continue;
+      if (openTopics > 1) continue;
       const secrets = secretsOf(entry, lang, openTopics);
       assert.ok(secrets.length > 50, entry.key);
       for (const topic of body.topics.slice(openTopics)) assert.deepEqual(topic, { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true, ...(lang === 'ru' && { translated: true }) });

@@ -26,13 +26,13 @@ test('oldin to‘lagan o‘quvchi joriy muddati tugaguncha eski imkoniyatlarida 
 
 test('Standartda faqat 3 ta Pro darslik ochiq, Pro hammasini ochadi, muddati tugagach yana yopiladi', () => {
   const standard = accessState({ ...base, premium_until: day(5) });
-  assert.deepEqual([standard.status, standard.pro, canOpenProTopic(standard, OPEN, 2), canOpenProTopic(standard, CLOSED, 1)], ['paid', false, true, false]);
+  assert.deepEqual([standard.status, standard.pro, canOpenProTopic(standard, OPEN, 2), canOpenProTopic(standard, CLOSED, 1), canOpenProTopic(standard, CLOSED, 2)], ['paid', false, true, true, false]);
   const pro = accessState({ ...base, premium_until: day(5), pro_until: day(5) });
   assert.deepEqual([pro.status, pro.pro, canOpenProTopic(pro, CLOSED, 2)], ['paid', true, true]);
   const ended = accessState({ ...base, premium_until: day(5), pro_until: day(-1) });
   assert.deepEqual([ended.status, ended.pro], ['paid', false]);
   const over = accessState({ ...base, premium_until: day(-1), pro_until: day(-1) });
-  assert.deepEqual([over.active, canOpenProTopic(over, OPEN, 1)], [false, false]);
+  assert.deepEqual([over.active, canOpenProTopic(over, CLOSED, 1), canOpenProTopic(over, OPEN, 2)], [false, true, false]);
   assert.equal(accessState({ ...base, role: 'admin' }).pro, true);
 });
 
