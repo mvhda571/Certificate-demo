@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import { ErrorBoundary } from './components/ErrorBoundary'
 import { SnowEffect } from './components/Snow'
 import { Toaster } from 'sonner'
 import { I18nextProvider } from 'react-i18next'
@@ -60,9 +61,9 @@ const rootOptions = {
 Promise.allSettled([telegramLogin, languageReady]).then(() => createRoot(document.getElementById('root'), rootOptions).render(
   <StrictMode>
     <I18nextProvider i18n={i18n}>
-      {realtimeClient
+      <ErrorBoundary>{realtimeClient
         ? <RealtimeProvider client={realtimeClient}><App /></RealtimeProvider>
-        : <App />}
+        : <App />}</ErrorBoundary>
       <SnowEffect />
       <Toaster richColors closeButton expand position="top-right" duration={3800} />
     </I18nextProvider>

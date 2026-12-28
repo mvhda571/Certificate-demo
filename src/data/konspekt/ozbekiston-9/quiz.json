@@ -106,7 +106,7 @@
       { "q": "1914-yilda qoraqalpoq yerlarida nechta umumta’lim maktabi bo‘lgan?", "o": ["100 ta", "40 ta", "20 ta", "4 ta"], "a": 3, "e": "Ularda 200 o‘quvchi o‘qigan." }
     ],
     "22": [
-      { "q": "Amudaryo bo‘limining markazi qaysi shahar edi?", "o": ["Petroaleksandrovsk (To‘rtko‘l)", "Nukus", "Chimboy", "Xiva"], "a": 0, "e": "«P-T»." },
+      { "q": "Amudaryo bo‘limining markazi qaysi shahar edi?", "o": ["Petroaleksandrovsk (To‘rtko‘l)", "Nukus", "Chimboy", "Xiva"], "a": 0, "e": "1873-yilda Amudaryoning o‘ng qirg‘og‘i Rossiyaga o‘tgach, Amudaryo bo‘limi tuzildi. Uning markazi Petroaleksandrovsk (hozirgi To‘rtko‘l) bo‘lgan; Chimboy esa bo‘limdagi uchastkalardan biri edi." },
       { "q": "Amudaryo bo‘limi qachon tuzilgan?", "o": ["1868-yil", "1873-yil", "1887-yil", "1867-yil"], "a": 1, "e": "Gandimiyon shartnomasi asosida." },
       { "q": "Amudaryo flotiliyasi qachon ta’sis etilgan?", "o": ["1873-yil", "1875-yil", "1887-yil", "1909-yil"], "a": 2, "e": "Rossiyaning harbiy va savdo kemalari." }
     ],

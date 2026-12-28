@@ -12,11 +12,13 @@ import { AuthGate } from './components/AuthGate'
 import { WelcomeTour } from './components/WelcomeTour'
 import { BottomNav } from './components/BottomNav'
 import { ProfileRealtimeSync } from './components/ProfileRealtimeSync'
+import { ErrorBoundary } from './components/ErrorBoundary'
 import { getAccess } from './utils/premium'
+import { loadChunk } from './utils/loadChunk'
 
 // Sahifalar alohida JS bo'laklariga ajratiladi: konspekt va o'quv dasturi ma'lumotlari (bir necha MB) faqat
 // o'sha sahifa ochilganda yuklanadi. Service worker barcha bo'laklarni oldindan keshlagani uchun offline ham ishlaydi.
-const lazyPage = (load, name) => lazy(() => load().then((module) => ({ default: module[name] })))
+const lazyPage = (load, name) => lazy(() => loadChunk(load).then((module) => ({ default: module[name] })))
 const SubjectsPage = lazyPage(() => import('./pages/SubjectsPage'), 'SubjectsPage')
 const FlashcardsPage = lazyPage(() => import('./pages/FlashcardsPage'), 'FlashcardsPage')
 const TestDetailPage = lazyPage(() => import('./pages/TestDetailPage'), 'TestDetailPage')
@@ -65,6 +67,11 @@ const SESSION_HINT = 'ca:had-session'
 
 function PageFallback() {
   return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">Yuklanmoqda...</div>
+}
+
+function PageBoundary({ children }) {
+  const { pathname } = useLocation()
+  return <ErrorBoundary resetKey={pathname}>{children}</ErrorBoundary>
 }
 
 // Sinov yoki obuna muddati tugagan o'quvchiga faqat profil, natijalar, obuna (to'lov), adminga yozish va Pro darsliklarning
@@ -175,7 +182,7 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.25 }}
               >
-                <Suspense fallback={<PageFallback />}>{userRole === 'admin' ? <Routes>
+                <PageBoundary><Suspense fallback={<PageFallback />}>{userRole === 'admin' ? <Routes>
                   {/* Admin o'quvchi bo'limlarini ko'rmaydi: qolgan har qanday manzil panelga qaytaradi. */}
                   <Route path="/admin" element={<AdminPage />} />
                   <Route path="/profile" element={<ProfilePage />} />
@@ -234,12 +241,12 @@ function App() {
                   <Route path="/login" element={<HomePage />} />
                   <Route path="/analytics" element={<ProfilePage />} />
                   <Route path="*" element={<NotFoundPage />} />
-                </Routes></AccessGuard>}</Suspense>
+                </Routes></AccessGuard>}</Suspense></PageBoundary>
               </motion.div>
             </AnimatePresence>
             <ProfileRealtimeSync />
-            {userRole !== 'admin' && <Suspense fallback={null}><AwardCelebration /></Suspense>}
-            <Suspense fallback={null}><SubjectMilestones /></Suspense>
+            {userRole !== 'admin' && <ErrorBoundary fallback={null}><Suspense fallback={null}><AwardCelebration /></Suspense></ErrorBoundary>}
+            <ErrorBoundary fallback={null}><Suspense fallback={null}><SubjectMilestones /></Suspense></ErrorBoundary>
             <WelcomeTour />
           </main>
           {!examFullscreen && <BottomNav />}

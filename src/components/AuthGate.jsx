@@ -7,6 +7,7 @@ import { useUserStore } from '../store/useUserStore'
 import { useThemeStore } from '../store/themeStore'
 import { useGoogleAuth } from '../hooks/useGoogleAuth'
 import { fetchJson } from '../utils/fetchJson'
+import { loadChunk } from '../utils/loadChunk'
 import { registerAccount, saveOnboarding, verifyAccount } from '../utils/localAccounts'
 import { BrandLogo } from './BrandLogo'
 import { LanguageSwitcher } from './LanguageSwitcher'
@@ -17,7 +18,7 @@ import { SnowToggle } from './Snow'
 import { LandingPage } from './LandingPage'
 
 // Formulalar kutubxonasi (KaTeX) faqat sinov savollari ochilganda yuklanadi.
-const DemoTest = lazy(() => import('./DemoTest').then((module) => ({ default: module.DemoTest })))
+const DemoTest = lazy(() => loadChunk(() => import('./DemoTest')).then((module) => ({ default: module.DemoTest })))
 
 const EMPTY_FORM = { firstName: '', lastName: '', email: '', password: '' }
 const fade = { initial: { opacity: 0, y: 12 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: -12 }, transition: { duration: 0.22 } }

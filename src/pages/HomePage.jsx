@@ -5,9 +5,10 @@ import { FiArrowRight, FiBookOpen, FiCalendar, FiCheckCircle, FiClock, FiTarget,
 import { MyNishon } from '../components/nishon/MyNishon'
 import { StreakCard } from '../components/Sidebar'
 import { useUserStore } from '../store/useUserStore'
+import { loadChunk } from '../utils/loadChunk'
 
 // Kurslar ro'yxati (mavzu nomlari) katta: bosh sahifa chizilgandan keyin alohida yuklanadi.
-const StudyPlanCard = lazy(() => import('../components/StudyPlanCard').then(module => ({ default: module.StudyPlanCard })))
+const StudyPlanCard = lazy(() => loadChunk(() => import('../components/StudyPlanCard')).then(module => ({ default: module.StudyPlanCard })))
 
 function daysUntil(examDate) {
   if (!examDate) return null

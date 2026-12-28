@@ -3,7 +3,7 @@
   {"q":"How many years passed from 530 BC to AD 552?","o":["22","1083","1082","1081"],"a":3,"e":"530 + 552 − 1 = 1081."},
   {"q":"When was Samarkand taken in the time of Qutayba ibn Muslim?","o":["676","712","751","709"],"a":1,"e":"Bukhara 709, Samarkand 712."},
   {"q":"Which state was located in the Fergana Valley?","o":["Davan","Kushan","Graeco-Bactria","Kang"],"a":0,"e":"It is mentioned in Chinese sources for its horses."},
-  {"q":"Who was the founder of the Turkic Khaganate?","o":["Diodotus","Kanishka","Bumin","Takash"],"a":2,"e":"In 552."},
+  {"q":"Who was the founder of the Turkic Khaganate?","o":["Diodotus","Kanishka","Bumin","Takash"],"a":2,"e":"The Turkic Khaganate was founded by Bumin in 552. Diodotus ruled Greco-Bactria, Kanishka the Kushan Empire, and Takash was a Khwarazmshah."},
   {"q":"Which pair is correct?","o":["Mahmud of Ghazni — 997–1030","Jaloliddin — 1200–1220","Takash — 892–907","Ismail Samani — 1172–1200"],"a":0,"e":"In the others the dates have been swapped."},
   {"q":"Where was the uprising of Abruy?","o":["In Khorezm","In Fergana","In the Bukhara oasis","In the Choch oasis"],"a":2,"e":"The years 585–586."},
   {"q":"With which state are the “heavenly horses” associated in Chinese sources?","o":["Sogdia","Davan","Bactria","Khorezm"],"a":1,"e":"The Fergana Valley."},
@@ -81,7 +81,7 @@
   {"q":"Which city was the author of “Hidoya” from?","o":["Bukhara","Margilan","Khiva","Termez"],"a":1,"e":"Marghinani — his nisba comes from this."},
   {"q":"Which Sufi died defending Gurganj against the Mongols?","o":["Khoja Ahror","Naqshband","Ahmad Yassaviy","Najmiddin Kubro"],"a":3,"e":"In 1221."},
   {"q":"From the title of which work does the term algebra come?","o":["“Al-Mufassal”","“India”","“The Canon of Medicine”","“Al-jabr wa-l-muqabala”"],"a":3,"e":"A work by al-Khwarizmi."},
-  {"q":"Which scholar lived earliest?","o":["Beruni","Farabi","Al-Khwarizmi","Zamakhshari"],"a":2,"e":"783–850."}
+  {"q":"Which scholar lived earliest?","o":["Beruni","Farabi","Al-Khwarizmi","Zamakhshari"],"a":2,"e":"Al-Khwarizmi lived in 783–850. Al-Farabi lived in the 9th–10th centuries, Beruni in the 10th–11th and Zamakhshari in the 11th–12th."}
  ],
  "8": [
   {"q":"How many years passed from Columbus’s voyage to Luther’s theses?","o":["17","25","15","35"],"a":1,"e":"1517 − 1492."},
@@ -89,7 +89,7 @@
   {"q":"Which event came first?","o":["The Hundred Years’ War","Magna Carta","The Reformation","The capture of Constantinople"],"a":1,"e":"In 1215."},
   {"q":"When was the US Declaration of Independence adopted?","o":["1789","1865","1783","1776"],"a":3,"e":"4 July."},
   {"q":"In which battle was Napoleon finally defeated?","o":["Waterloo","Marengo","Austerlitz","Borodino"],"a":0,"e":"In 1815."},
-  {"q":"With which event does the Islamic calendar begin?","o":["The conquest of Mecca","The founding of the Caliphate","The Hijra","The Battle of Badr"],"a":2,"e":"In 622."},
+  {"q":"With which event does the Islamic calendar begin?","o":["The conquest of Mecca","The founding of the Caliphate","The Hijra","The Battle of Badr"],"a":2,"e":"The Islamic (Hijri) calendar begins in 622 with the Prophet Muhammad’s migration from Mecca to Medina. The Battle of Badr (624) and the conquest of Mecca (630) came later."},
   {"q":"In which country did the Industrial Revolution first begin?","o":["Germany","France","The USA","England"],"a":3,"e":"The second half of the eighteenth century."},
   {"q":"After which war was the German Empire proclaimed?","o":["The Hundred Years’ War","The Franco-Prussian War","The Thirty Years’ War","The Crimean War"],"a":1,"e":"In 1871."},
   {"q":"How many years are there from the fall of Western Rome to the capture of Constantinople?","o":["877","967","977","1077"],"a":2,"e":"1453 − 476."},

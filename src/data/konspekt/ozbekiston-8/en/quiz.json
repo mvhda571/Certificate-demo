@@ -167,7 +167,7 @@
  "34": [
   {"q":"Who acted as commander-in-chief and chief minister in the Kokand Khanate?","o":["The mingboshi","The qushbegi","The dodkhoh","The mehtar"],"a":0,"e":"All executive power was in the hands of the mingboshi."},
   {"q":"What was the official who received petitions called?","o":["Rais","Dodkhoh","Parvonachi","Mirzaboshi"],"a":1,"e":"The dodkhoh received petitions and complaints."},
-  {"q":"Find the answer that gives the chief ministers of the three khanates correctly.","o":["Bukhara — mehtar, Khiva — mingboshi, Kokand — qushbegi","Bukhara — mingboshi, Khiva — qushbegi, Kokand — mehtar","Bukhara — qushbegi, Khiva — mehtar, Kokand — mingboshi","Bukhara — otaliq, Khiva — qushbegi, Kokand — dodkhoh"],"a":2,"e":"\"Q-M-M\"."}
+  {"q":"Find the answer that gives the chief ministers of the three khanates correctly.","o":["Bukhara — mehtar, Khiva — mingboshi, Kokand — qushbegi","Bukhara — mingboshi, Khiva — qushbegi, Kokand — mehtar","Bukhara — qushbegi, Khiva — mehtar, Kokand — mingboshi","Bukhara — otaliq, Khiva — qushbegi, Kokand — dodkhoh"],"a":2,"e":"The chief minister was the qushbegi in Bukhara, the mehtar in Khiva and the mingboshi in Kokand. The mingboshi was also commander-in-chief of the army."}
  ],
  "35": [
   {"q":"Who created the regular army in Kokand?","o":["Umar Khan","Madali Khan","Narbuta Biy","Alim Khan"],"a":3,"e":"A regular army of 10 thousand men was created in 1805."},
@@ -175,7 +175,7 @@
   {"q":"In which khanate was a regular army created first?","o":["In the Emirate of Bukhara","In the Kokand Khanate","In the Khiva Khanate","In all three at the same time"],"a":1,"e":"Kokand (1805) was 32 years ahead of Bukhara (1837)."}
  ],
  "36": [
-  {"q":"Find the answer that gives Tashkent's four dahas correctly.","o":["Chorsu, Eski Shahar, Yunusobod, Chilonzor","Itchan Qala, Dishan Qala, Ark, Rabot","Shaykhantahur, Beshyogoch, Kokcha, Sebzor","Sighnaq, Arquq, Uzgen, Suzaq"],"a":2,"e":"\"Sh-B-K-S\"."},
+  {"q":"Find the answer that gives Tashkent's four dahas correctly.","o":["Chorsu, Eski Shahar, Yunusobod, Chilonzor","Itchan Qala, Dishan Qala, Ark, Rabot","Shaykhantahur, Beshyogoch, Kokcha, Sebzor","Sighnaq, Arquq, Uzgen, Suzaq"],"a":2,"e":"In the second half of the 18th century Tashkent was divided into four hokimliks (dahas): Shaykhantahur, Beshyogoch, Kokcha and Sebzor. In 1784 they were united into a single Tashkent bekship."},
   {"q":"When was the single Tashkent beklik formed?","o":["1723","1758","1810","1784"],"a":3,"e":"Under the leadership of Yunus Khoja."},
   {"q":"Which canal was dug under Umar Khan?","o":["Shahrikhonsoy","Polvon","Shohobod","Yarmish"],"a":0,"e":"Polvon, Shohobod and Yarmish are canals of Khorezm."}
  ],

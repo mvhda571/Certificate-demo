@@ -67,7 +67,7 @@
     ],
     "14": [
       { "q": "AQSh sanoat ishlab chiqarishida qachon birinchi o‘ringa chiqqan?", "o": ["1894-yil", "1865-yil", "1914-yil", "1876-yil"], "a": 0, "e": "XIX asr oxirida." },
-      { "q": "«Standard Oil» kompaniyasi asoschisi kim?", "o": ["Morgan", "Rokfeller", "Karnegi", "Ford"], "a": 1, "e": "«R-M-K-F»." },
+      { "q": "«Standard Oil» kompaniyasi asoschisi kim?", "o": ["Morgan", "Rokfeller", "Karnegi", "Ford"], "a": 1, "e": "«Standard Oil» neft kompaniyasiga Rokfeller asos solgan. Morgan bank va po‘lat, Karnegi po‘lat, Ford esa avtomobil sohasida nom qozongan." },
       { "q": "AQSh imperializmi qanday nom olgan?", "o": ["Mustamlakachi", "Sudxo‘r", "Trestlar imperializmi", "Yunker"], "a": 2, "e": "Yirik trestlar hukmronligi." }
     ],
     "15": [
@@ -166,7 +166,7 @@
       { "q": "Marokash qachon Fransiya protektoratiga aylangan?", "o": ["1881-yil", "1830-yil", "1905-yil", "1912-yil"], "a": 3, "e": "Germaniya bilan ikki inqirozdan so‘ng." }
     ],
     "34": [
-      { "q": "XX asr boshida mustaqil qolgan Afrika davlatlari qaysilar?", "o": ["Efiopiya va Liberiya", "Misr va Sudan", "Jazoir va Tunis", "Kongo va Angola"], "a": 0, "e": "«E-L»." },
+      { "q": "XX asr boshida mustaqil qolgan Afrika davlatlari qaysilar?", "o": ["Efiopiya va Liberiya", "Misr va Sudan", "Jazoir va Tunis", "Kongo va Angola"], "a": 0, "e": "Efiopiya 1896-yilda Adua jangida Italiyani yengib, mustaqilligini saqlab qoldi. Liberiya 1847-yildan mustaqil edi. Qolgan hududlarni Yevropa davlatlari bo‘lib olgan." },
       { "q": "Afrikani bo‘lish qoidalarini belgilagan konferensiya qaysi?", "o": ["Vena kongressi", "Berlin konferensiyasi (1884–1885)", "Parij konferensiyasi", "Versal konferensiyasi"], "a": 1, "e": "14 davlat qatnashgan." },
       { "q": "Adua jangida Italiyani yenggan Efiopiya imperatori kim?", "o": ["Teodros II", "Kassa", "Menelik II", "Xayle Selassie"], "a": 2, "e": "1896-yilda." }
     ],

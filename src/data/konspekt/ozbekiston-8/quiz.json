@@ -168,7 +168,7 @@
     "34": [
       { "q": "Qo‘qon xonligida bosh qo‘mondon va bosh vazir vazifasini kim bajargan?", "o": ["Mingboshi", "Qushbegi", "Dodxoh", "Mehtar"], "a": 0, "e": "Butun ijroiya hokimiyat mingboshi qo‘lida edi." },
       { "q": "Arz-dodlarni qabul qiluvchi amaldor qanday atalgan?", "o": ["Rais", "Dodxoh", "Parvonachi", "Mirzaboshi"], "a": 1, "e": "Dodxoh — arz-dod qabul qiluvchi." },
-      { "q": "Uch xonlikning bosh vazirlari to‘g‘ri berilgan javobni toping.", "o": ["Buxoro — Mehtar, Xiva — Mingboshi, Qo‘qon — Qo‘shbegi", "Buxoro — Mingboshi, Xiva — Qo‘shbegi, Qo‘qon — Mehtar", "Buxoro — Qo‘shbegi, Xiva — Mehtar, Qo‘qon — Mingboshi", "Buxoro — Otaliq, Xiva — Qushbegi, Qo‘qon — Dodxoh"], "a": 2, "e": "«Q-M-M»." }
+      { "q": "Uch xonlikning bosh vazirlari to‘g‘ri berilgan javobni toping.", "o": ["Buxoro — Mehtar, Xiva — Mingboshi, Qo‘qon — Qo‘shbegi", "Buxoro — Mingboshi, Xiva — Qo‘shbegi, Qo‘qon — Mehtar", "Buxoro — Qo‘shbegi, Xiva — Mehtar, Qo‘qon — Mingboshi", "Buxoro — Otaliq, Xiva — Qushbegi, Qo‘qon — Dodxoh"], "a": 2, "e": "Buxoroda bosh vazir — qo‘shbegi, Xivada — mehtar, Qo‘qonda — mingboshi. Mingboshi ayni paytda qo‘shin bosh qo‘mondoni ham bo‘lgan." }
     ],
     "35": [
       { "q": "Qo‘qonda muntazam qo‘shinni kim tuzgan?", "o": ["Umarxon", "Madalixon", "Norbo‘tabiy", "Olimxon"], "a": 3, "e": "1805-yilda 10 ming kishilik muntazam qo‘shin tuzildi." },
@@ -176,7 +176,7 @@
       { "q": "Qaysi xonlikda muntazam qo‘shin birinchi bo‘lib tuzilgan?", "o": ["Buxoro amirligida", "Qo‘qon xonligida", "Xiva xonligida", "Uchalasida bir vaqtda"], "a": 1, "e": "Qo‘qon (1805) Buxorodan (1837) 32 yil oldin." }
     ],
     "36": [
-      { "q": "Toshkentning to‘rt dahasi to‘g‘ri berilgan javobni toping.", "o": ["Chorsu, Eski shahar, Yunusobod, Chilonzor", "Ichan qal’a, Dishan qal’a, Ark, Rabot", "Shayxontohur, Beshyog‘och, Ko‘kcha, Sebzor", "Sig‘noq, Arquq, O‘zgan, Suzoq"], "a": 2, "e": "«Sh-B-K-S»." },
+      { "q": "Toshkentning to‘rt dahasi to‘g‘ri berilgan javobni toping.", "o": ["Chorsu, Eski shahar, Yunusobod, Chilonzor", "Ichan qal’a, Dishan qal’a, Ark, Rabot", "Shayxontohur, Beshyog‘och, Ko‘kcha, Sebzor", "Sig‘noq, Arquq, O‘zgan, Suzoq"], "a": 2, "e": "XVIII asrning ikkinchi yarmida Toshkent to‘rt hokimlikka (dahaga) bo‘lingan edi: Shayxontohur, Beshyog‘och, Ko‘kcha va Sebzor. 1784-yilda ular yagona Toshkent bekligiga birlashdi." },
       { "q": "Yagona Toshkent bekligi qachon tuzildi?", "o": ["1723-yil", "1758-yil", "1810-yil", "1784-yil"], "a": 3, "e": "Yunusxo‘ja boshchiligida." },
       { "q": "Umarxon davrida qazilgan kanal qaysi?", "o": ["Shahrixonsoy", "Polvon", "Shohobod", "Yarmish"], "a": 0, "e": "Polvon, Shohobod, Yarmish — Xorazm kanallari." }
     ],

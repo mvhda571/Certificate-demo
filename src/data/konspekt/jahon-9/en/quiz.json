@@ -66,7 +66,7 @@
  ],
  "14": [
   {"q":"When did the USA become first in industrial output?","o":["1894","1865","1914","1876"],"a":0,"e":"At the end of the 19th century."},
-  {"q":"Who founded the Standard Oil company?","o":["Morgan","Rockefeller","Carnegie","Ford"],"a":1,"e":"\"R-M-C-F\"."},
+  {"q":"Who founded the Standard Oil company?","o":["Morgan","Rockefeller","Carnegie","Ford"],"a":1,"e":"The oil company Standard Oil was founded by Rockefeller. Morgan was known for banking and steel, Carnegie for steel and Ford for cars."},
   {"q":"What was US imperialism called?","o":["Colonial","Usurious","Imperialism of the trusts","Junker"],"a":2,"e":"The rule of the big trusts."}
  ],
  "15": [
@@ -165,7 +165,7 @@
   {"q":"When did Morocco become a French protectorate?","o":["1881","1830","1905","1912"],"a":3,"e":"After two crises with Germany."}
  ],
  "34": [
-  {"q":"Which African states were still independent in the early 20th century?","o":["Ethiopia and Liberia","Egypt and Sudan","Algeria and Tunisia","Congo and Angola"],"a":0,"e":"\"E-L\"."},
+  {"q":"Which African states were still independent in the early 20th century?","o":["Ethiopia and Liberia","Egypt and Sudan","Algeria and Tunisia","Congo and Angola"],"a":0,"e":"Ethiopia kept its independence by defeating Italy at the Battle of Adwa in 1896. Liberia had been independent since 1847. The European powers had divided up the rest."},
   {"q":"Which conference set the rules for dividing Africa?","o":["The Congress of Vienna","The Berlin Conference (1884–1885)","The Paris Conference","The Versailles Conference"],"a":1,"e":"14 states took part."},
   {"q":"Which Ethiopian emperor defeated Italy at Adwa?","o":["Tewodros II","Kassa","Menelik II","Haile Selassie"],"a":2,"e":"In 1896."}
  ],

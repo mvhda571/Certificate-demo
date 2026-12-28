@@ -38,7 +38,7 @@ function checkQuestion({ text, options, answer, explanation }) {
   const why = String(explanation ?? '').trim();
   if (why.length < 3) reasons.push('izoh yo‘q');
   // «Q-M-M» kabi faqat bosh harflardan iborat eslatma "nega"ni tushuntirmaydi.
-  else if (/^[«"“]?[\p{L}\d]{1,3}([-–][\p{L}\d]{1,3})+[»"”]?\.?$/u.test(why)) reasons.push('izoh faqat eslatma (nega tushuntirilmagan)');
+  else if (/^[«"“]?[\p{L}\d]{1,3}[‘’]?([-–][\p{L}\d]{1,3}[‘’]?)+[»"”]?\.?$/u.test(why)) reasons.push('izoh faqat eslatma (nega tushuntirilmagan)');
   return reasons;
 }
 

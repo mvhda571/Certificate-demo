@@ -1,11 +1,9 @@
 {
- "generatedAt": "2026-12-24T13:27:38.288Z",
+ "generatedAt": "2026-12-28T07:19:26.762Z",
  "stats": {
-  "total": 7068,
-  "flagged": 28,
-  "byReason": {
-   "izoh faqat eslatma": 28
-  },
+  "total": 10895,
+  "flagged": 0,
+  "byReason": {},
   "bySource": {
    "tarix-6": {
     "total": 182,
@@ -21,19 +19,19 @@
    },
    "tarix-8": {
     "total": 173,
-    "flagged": 6
+    "flagged": 0
    },
    "tarix-8-jahon": {
     "total": 148,
-    "flagged": 1
+    "flagged": 0
    },
    "tarix-9": {
     "total": 171,
-    "flagged": 5
+    "flagged": 0
    },
    "tarix-9-jahon": {
     "total": 179,
-    "flagged": 5
+    "flagged": 0
    },
    "tarix-10": {
     "total": 134,
@@ -41,15 +39,15 @@
    },
    "tarix-10-jahon": {
     "total": 128,
-    "flagged": 2
+    "flagged": 0
    },
    "tarix-11": {
     "total": 117,
-    "flagged": 1
+    "flagged": 0
    },
    "tarix-11-jahon": {
     "total": 138,
-    "flagged": 8
+    "flagged": 0
    },
    "adabiyot-5": {
     "total": 116,
@@ -198,457 +196,56 @@
    "geometriya-11-konspekt": {
     "total": 130,
     "flagged": 0
+   },
+   "pro-matematika": {
+    "total": 100,
+    "flagged": 0
+   },
+   "pro-matematika-toplam": {
+    "total": 848,
+    "flagged": 0
+   },
+   "pro-kimyo": {
+    "total": 130,
+    "flagged": 0
+   },
+   "pro-kimyo-toplam": {
+    "total": 567,
+    "flagged": 0
+   },
+   "pro-fizika": {
+    "total": 100,
+    "flagged": 0
+   },
+   "pro-fizika-toplam": {
+    "total": 513,
+    "flagged": 0
+   },
+   "pro-biologiya": {
+    "total": 110,
+    "flagged": 0
+   },
+   "pro-biologiya-toplam": {
+    "total": 498,
+    "flagged": 0
+   },
+   "pro-tarix": {
+    "total": 80,
+    "flagged": 0
+   },
+   "pro-tarix-toplam": {
+    "total": 443,
+    "flagged": 0
+   },
+   "pro-ona-tili": {
+    "total": 50,
+    "flagged": 0
+   },
+   "pro-ona-tili-toplam": {
+    "total": 388,
+    "flagged": 0
    }
   }
  },
- "questions": {
-  "tarix-8:q34:2": {
-   "status": "needs_review",
-   "source": "tarix-8",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Uch xonlikning bosh vazirlari to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "Buxoro — Mehtar, Xiva — Mingboshi, Qo‘qon — Qo‘shbegi",
-    "Buxoro — Mingboshi, Xiva — Qo‘shbegi, Qo‘qon — Mehtar",
-    "Buxoro — Qo‘shbegi, Xiva — Mehtar, Qo‘qon — Mingboshi",
-    "Buxoro — Otaliq, Xiva — Qushbegi, Qo‘qon — Dodxoh"
-   ],
-   "answer": 2,
-   "explanation": "«Q-M-M»."
-  },
-  "tarix-8:q36:0": {
-   "status": "needs_review",
-   "source": "tarix-8",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Toshkentning to‘rt dahasi to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "Chorsu, Eski shahar, Yunusobod, Chilonzor",
-    "Ichan qal’a, Dishan qal’a, Ark, Rabot",
-    "Shayxontohur, Beshyog‘och, Ko‘kcha, Sebzor",
-    "Sig‘noq, Arquq, O‘zgan, Suzoq"
-   ],
-   "answer": 2,
-   "explanation": "«Sh-B-K-S»."
-  },
-  "tarix-8:midterm:2": {
-   "status": "needs_review",
-   "source": "tarix-8",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Bobur Samarqandni egallagan yillar to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "1494, 1501, 1504",
-    "1483, 1497, 1512",
-    "1497, 1500, 1511",
-    "1500, 1507, 1510"
-   ],
-   "answer": 2,
-   "explanation": "«97-00-11»."
-  },
-  "tarix-8:midterm:13": {
-   "status": "needs_review",
-   "source": "tarix-8",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Samarqand Registon ansamblining madrasalari to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "Mir Arab, Ko‘kaldosh, Nodir devonbegi",
-    "Ulug‘bek, Sherdor, Tillakori",
-    "Baroqxon, Ko‘kaldosh, Shayboniyxon",
-    "Abdulazizxon, Abdullaxon, Mir Arab"
-   ],
-   "answer": 1,
-   "explanation": "«U-Sh-T»."
-  },
-  "tarix-8:midterm:17": {
-   "status": "needs_review",
-   "source": "tarix-8",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "1837-yilgi harbiy islohot bilan tuzilgan qo‘shin turlari to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "Yangichi, sipohiy, to‘pchi",
-    "Sarboz (piyoda), navkar (otliq), to‘pchi (artilleriya)",
-    "G‘alcha, qora cherik, navkar",
-    "Tug‘chi, g‘ul, borgoh"
-   ],
-   "answer": 1,
-   "explanation": "«S-N-T»."
-  },
-  "tarix-8:final:25": {
-   "status": "needs_review",
-   "source": "tarix-8",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Qo‘qon hukmdorlari to‘g‘ri xronologik tartibda berilgan javobni toping.",
-   "options": [
-    "Olimxon → Norbo‘tabiy → Madalixon → Umarxon",
-    "Umarxon → Olimxon → Norbo‘tabiy → Madalixon",
-    "Madalixon → Umarxon → Olimxon → Norbo‘tabiy",
-    "Norbo‘tabiy → Olimxon → Umarxon → Madalixon"
-   ],
-   "answer": 3,
-   "explanation": "«N-O-U-M»."
-  },
-  "tarix-8-jahon:midterm:17": {
-   "status": "needs_review",
-   "source": "tarix-8-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Boburiylar hukmdorlari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Bobur → Akbar → Humoyun → Avrangzeb",
-    "Humoyun → Bobur → Shoh Jahon → Akbar",
-    "Bobur → Humoyun → Akbar → Shoh Jahon → Avrangzeb",
-    "Akbar → Bobur → Avrangzeb → Shoh Jahon"
-   ],
-   "answer": 2,
-   "explanation": "«B-H-A-J-Sh-A»."
-  },
-  "tarix-9:q22:0": {
-   "status": "needs_review",
-   "source": "tarix-9",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Amudaryo bo‘limining markazi qaysi shahar edi?",
-   "options": [
-    "Petroaleksandrovsk (To‘rtko‘l)",
-    "Nukus",
-    "Chimboy",
-    "Xiva"
-   ],
-   "answer": 0,
-   "explanation": "«P-T»."
-  },
-  "tarix-9:midterm:1": {
-   "status": "needs_review",
-   "source": "tarix-9",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Uch xonlikdagi bosh vazir lavozimlari to‘g‘ri juftlangan javobni toping.",
-   "options": [
-    "Buxoro — Mehtar, Xiva — Mingboshi, Qo‘qon — Qo‘shbegi",
-    "Buxoro — Mingboshi, Xiva — Qo‘shbegi, Qo‘qon — Mehtar",
-    "Buxoro — Qo‘shbegi, Xiva — Mehtar, Qo‘qon — Mingboshi",
-    "Buxoro — Otaliq, Xiva — Inoq, Qo‘qon — Dodxoh"
-   ],
-   "answer": 2,
-   "explanation": "«Q-M-M»."
-  },
-  "tarix-9:final:1": {
-   "status": "needs_review",
-   "source": "tarix-9",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Xonliklarda yer egaligi shakllari to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "Fermer, kolxoz, sovxoz",
-    "Pomeshchik, dehqon, cherkov",
-    "Iqto, suyurg‘ol, timar",
-    "Amlok (davlat), mulk (xususiy), vaqf"
-   ],
-   "answer": 3,
-   "explanation": "«A-M-V»."
-  },
-  "tarix-9:final:16": {
-   "status": "needs_review",
-   "source": "tarix-9",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Qoraqalpoq shoirlari va asarlari to‘g‘ri juftlangan javobni toping.",
-   "options": [
-    "Ajiniyoz — «Shajara», Berdaq — «Bo‘zatov»",
-    "Kunxo‘ja — «Omongeldi», Berdaq — «Qirq qiz»",
-    "Berdaq — «Axmoq podsho», Ajiniyoz — «Qiz Mengesh bilan aytishuv»",
-    "Otash — «Xalq uchun», Ajiniyoz — «Edige»"
-   ],
-   "answer": 2,
-   "explanation": "«B-A-K-O»."
-  },
-  "tarix-9:final:25": {
-   "status": "needs_review",
-   "source": "tarix-9",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Buxoro amirlari to‘g‘ri xronologik tartibda berilgan javobni toping.",
-   "options": [
-    "Olimxon → Abdulahad → Muzaffar",
-    "Abdulahad → Muzaffar → Olimxon",
-    "Muzaffar → Olimxon → Abdulahad",
-    "Muzaffar → Abdulahad → Olimxon"
-   ],
-   "answer": 3,
-   "explanation": "«M-A-O»."
-  },
-  "tarix-9-jahon:q14:1": {
-   "status": "needs_review",
-   "source": "tarix-9-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "«Standard Oil» kompaniyasi asoschisi kim?",
-   "options": [
-    "Morgan",
-    "Rokfeller",
-    "Karnegi",
-    "Ford"
-   ],
-   "answer": 1,
-   "explanation": "«R-M-K-F»."
-  },
-  "tarix-9-jahon:q34:0": {
-   "status": "needs_review",
-   "source": "tarix-9-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "XX asr boshida mustaqil qolgan Afrika davlatlari qaysilar?",
-   "options": [
-    "Efiopiya va Liberiya",
-    "Misr va Sudan",
-    "Jazoir va Tunis",
-    "Kongo va Angola"
-   ],
-   "answer": 0,
-   "explanation": "«E-L»."
-  },
-  "tarix-9-jahon:midterm:0": {
-   "status": "needs_review",
-   "source": "tarix-9-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Monopoliya turlari va ularning mohiyati to‘g‘ri juftlangan javobni toping.",
-   "options": [
-    "Kartel — to‘liq birlashuv, Trest — narx kelishuvi",
-    "Kartel — narx va bozor kelishuvi, Trest — to‘liq birlashuv",
-    "Sindikat — turli tarmoqlar birlashmasi, Konsern — birgalikda sotish",
-    "Konsern — narx kelishuvi, Kartel — birgalikda sotish"
-   ],
-   "answer": 1,
-   "explanation": "«K-S-T-K»."
-  },
-  "tarix-9-jahon:final:8": {
-   "status": "needs_review",
-   "source": "tarix-9-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "AQSh trest «qirollari» va sohalari to‘g‘ri juftlangan javobni toping.",
-   "options": [
-    "Rokfeller — po‘lat, Karnegi — neft",
-    "Ford — bank, Morgan — avtomobil",
-    "Karnegi — avtomobil, Ford — neft",
-    "Rokfeller — neft, Karnegi — po‘lat, Ford — avtomobil"
-   ],
-   "answer": 3,
-   "explanation": "«R-M-K-F»."
-  },
-  "tarix-9-jahon:final:17": {
-   "status": "needs_review",
-   "source": "tarix-9-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Birinchi jahon urushi boshlanishiga oid sanalar to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "Sarayevo — 28-iyun, Serbiyaga urush — 28-iyul, Rossiyaga urush — 1-avgust",
-    "Sarayevo — 28-iyul, Serbiyaga urush — 1-avgust",
-    "Sarayevo — 1-avgust, Rossiyaga urush — 28-iyun",
-    "Sarayevo — 1908, urush — 1912"
-   ],
-   "answer": 0,
-   "explanation": "«28-28-1»."
-  },
-  "tarix-10-jahon:midterm:15": {
-   "status": "needs_review",
-   "source": "tarix-10-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Ittifoqchilar konferensiyalari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Yalta → Tehron → Potsdam",
-    "Tehron (1943) → Yalta (1945-fevral) → Potsdam (1945-yoz)",
-    "Potsdam → Yalta → Tehron",
-    "Tehron → Potsdam → Yalta"
-   ],
-   "answer": 1,
-   "explanation": "«T-Ya-P»."
-  },
-  "tarix-10-jahon:final:2": {
-   "status": "needs_review",
-   "source": "tarix-10-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "SSSR rahbarlari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Xrushchev → Stalin → Brejnev → Gorbachyov",
-    "Lenin → Stalin → Xrushchev → Brejnev → Andropov → Chernenko → Gorbachyov",
-    "Stalin → Brejnev → Xrushchev → Gorbachyov",
-    "Lenin → Xrushchev → Stalin → Gorbachyov"
-   ],
-   "answer": 1,
-   "explanation": "«S-X-B-A-Ch-G»."
-  },
-  "tarix-11:midterm:2": {
-   "status": "needs_review",
-   "source": "tarix-11",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Davlat ramzlari qabul qilingan sanalar to‘g‘ri berilgan javobni toping.",
-   "options": [
-    "Gerb — 1991-yil 18-noyabr, Bayroq — 1992-yil 2-iyul",
-    "Madhiya — 1991-yil, Gerb — 1993-yil",
-    "Bayroq — 1991-yil 18-noyabr, Gerb — 1992-yil 2-iyul, Madhiya — 1992-yil 10-dekabr",
-    "Barchasi 1992-yil 8-dekabrda"
-   ],
-   "answer": 2,
-   "explanation": "«B-G-M»."
-  },
-  "tarix-11-jahon:q15:0": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "BRIKS tarkibiga qaysi davlat kirmaydi?",
-   "options": [
-    "Braziliya",
-    "Hindiston",
-    "Yaponiya",
-    "Janubiy Afrika"
-   ],
-   "answer": 2,
-   "explanation": "B-R-I-K-S."
-  },
-  "tarix-11-jahon:midterm:12": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "AQSh prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Klinton → Bush (ota) → Obama → Bush (o‘g‘il)",
-    "Bush (ota) → Klinton → Bush (o‘g‘il) → Obama → Tramp",
-    "Obama → Klinton → Tramp",
-    "Bush (o‘g‘il) → Klinton → Obama"
-   ],
-   "answer": 1,
-   "explanation": "«B-K-B-O-T»."
-  },
-  "tarix-11-jahon:midterm:14": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Germaniya kanslerlari va ularning siyosati to‘g‘ri juftlangan javobni toping.",
-   "options": [
-    "Kol — Agenda 2010, Shryoder — birlashtirish",
-    "Merkel — birlashtirish kansleri",
-    "Shryoder — atom energetikasidan voz kechish",
-    "Kol — birlashtirish, Shryoder — «Agenda 2010», Merkel — birinchi ayol kansler"
-   ],
-   "answer": 3,
-   "explanation": "«K-Sh-M»."
-  },
-  "tarix-11-jahon:midterm:16": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Fransiya prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Shirak → Mitteran → Makron",
-    "Sarkozi → Shirak → Olland",
-    "Mitteran → Shirak → Sarkozi → Olland → Makron",
-    "Olland → Makron → Sarkozi"
-   ],
-   "answer": 2,
-   "explanation": "«M-Sh-S-O-M»."
-  },
-  "tarix-11-jahon:final:3": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Rossiya prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Putin → Yelsin → Medvedev",
-    "Yelsin → Putin → Medvedev → Putin",
-    "Medvedev → Putin → Yelsin",
-    "Gorbachyov → Medvedev → Putin"
-   ],
-   "answer": 1,
-   "explanation": "«Ye-P-M-P»."
-  },
-  "tarix-11-jahon:final:10": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Britaniya bosh vazirlari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Bler → Meyjor → Kemeron",
-    "Kemeron → Bler → Braun",
-    "Meyjor → Bler → Braun → Kemeron → Mey",
-    "Mey → Kemeron → Bler"
-   ],
-   "answer": 2,
-   "explanation": "«M-B-B-K-M»."
-  },
-  "tarix-11-jahon:final:19": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Eron prezidentlari to‘g‘ri tartibda berilgan javobni toping.",
-   "options": [
-    "Ruhoniy → Xotamiy → Ahmadinajod",
-    "Ahmadinajod → Rafsanjoniy → Ruhoniy",
-    "Xotamiy → Rafsanjoniy → Ruhoniy",
-    "Rafsanjoniy → Xotamiy → Ahmadinajod → Ruhoniy"
-   ],
-   "answer": 3,
-   "explanation": "«R-X-A-R»."
-  },
-  "tarix-11-jahon:final:30": {
-   "status": "needs_review",
-   "source": "tarix-11-jahon",
-   "reasons": [
-    "izoh faqat eslatma (nega tushuntirilmagan)"
-   ],
-   "text": "Boltiqbo‘yi davlatlarining yevroga o‘tish tartibi?",
-   "options": [
-    "Litva → Latviya → Estoniya",
-    "Estoniya (2011) → Latviya (2014) → Litva (2015)",
-    "Latviya → Estoniya → Litva",
-    "Uchalasi 2004-yilda"
-   ],
-   "answer": 1,
-   "explanation": "«E-L-L»."
-  }
- }
+ "questions": {}
 }
