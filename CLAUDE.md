@@ -2,6 +2,8 @@ Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolgan
 
 ## Joriy holat (2026-12-28)
 
+**2026-12-28 (SAYTGA CHIQDI, 5-deploy):** `48e21c0` nashr qilindi (deploy `6b32134b9051c602e6789c52`): savol izohlari, sahifa ochilmay qolishi, landing rasmlari. Quyidagi «saytga hali chiqmagan» yozuvlari eskirgan. Jonli saytda landing va admin panel tekshirildi; haqiqiy telefonda SINALMAGAN. Auto publishing qulflangan.
+
 **2026-12-28 (admin paneldagi xatolar; main'da, saytga hali chiqmagan):** (1) Admin → Savollar → «Audit topgan» 28 ta savol: izohi faqat harflardan iborat edi («Q-M-M»). Hammasiga konspektdan izoh yozildi (uz/ru/en), yana 5 ta shunday savol (tarix-7, tarix-9, pro-tarix) ham; audit endi 0 ta topadi va «O‘-B-S-U» turini ham ushlaydi. Germaniya kanslerlari savolida ikki ma'noli variant almashtirildi. (2) «Failed to fetch dynamically imported module»: deploy'dan keyin eski ochiq oynada chiqardi. `src/utils/loadChunk.js` qayta urinadi, bo'lmasa sahifani bir marta yangilaydi (daqiqada ko'pi bilan bir marta); `ErrorBoundary.jsx` oq ekran o'rniga «Sahifani yangilash» tugmasini chiqaradi. Yangi `lazy()` yozsangiz, `loadChunk` orqali yozing. (3) «Script error.» begona skriptdan (o'z fayllarimiz bir domenda, xatosi to'liq keladi), endi monitoringga yozilmaydi. Tekshirilgan: 269 test, lint, build, Chrome 390 px (API soxta). KEYINGI QADAM: egasi aytganda deploy.
 
 **2026-12-27 (SAYTGA CHIQDI, 4-deploy):** `af10d39` nashr qilindi (deploy `6b3139285824b1646a7e049b`): ism/rasm, tarif cheklovlari, xavfsizlik, bot tezligi; pastdagi «saytga hali chiqmagan» va «push qilinmagan» yozuvlari eskirgan. Migratsiya 021, 022, 027, 028 production'da. Jonli saytda faqat landing va yopiq API'lar (401) tekshirildi; akkaunt bilan va botda SINALMAGAN.
