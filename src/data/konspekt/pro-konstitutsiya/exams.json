@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "Konstitutsiyaning 61-moddasi nima haqida?",
+   "o": [
+    "Inson huquqlari milliy institutlari",
+    "Ehtiyojmandlar va nogironligi borlar himoyasi",
+    "Merosni asrash",
+    "Qulay atrof-muhit va axborot, Orolbo‘yi"
+   ],
+   "a": 2,
+   "e": "61-modda: Merosni asrash.",
+   "t": 11
+  },
+  {
+   "q": "Konstitutsiyaning 68-moddasi nima haqida?",
+   "o": [
+    "Yer va tabiiy boylik — umummilliy boylik",
+    "Zo‘ravon, diniy va milliy belgili partiyalar taqiqlanadi",
+    "Inson huquqlari milliy institutlari",
+    "OAV erkin, ishonchlilik uchun javobgar"
+   ],
+   "a": 0,
+   "e": "68-modda: Yer va tabiiy boylik — umummilliy boylik.",
+   "t": 12
+  },
+  {
+   "q": "Konstitutsiyaning 71-moddasi nima haqida?",
+   "o": [
+    "Vatanni himoya qilish, harbiy yoki muqobil xizmat",
+    "Zo‘ravon, diniy va milliy belgili partiyalar taqiqlanadi",
+    "OAV erkin, ishonchlilik uchun javobgar",
+    "Tabiatni asrash"
+   ],
+   "a": 1,
+   "e": "71-modda: Zo‘ravon, diniy va milliy belgili partiyalar taqiqlanadi.",
+   "t": 13
+  },
+  {
+   "q": "Konstitutsiyaning 50-moddasi nima haqida?",
+   "o": [
+    "Xotin-qizlar va erkaklar teng",
+    "Ta’lim; umumiy o‘rta ta’lim bepul va majburiy",
+    "Uy-joy; sud qarorisiz mahrum etilmaydi",
+    "Oliy ta’lim tanlov asosida davlat hisobidan"
+   ],
+   "a": 1,
+   "e": "50-modda: Ta’lim; umumiy o‘rta ta’lim bepul va majburiy.",
+   "t": 9
+  },
+  {
+   "q": "Konstitutsiyaning 4-moddasi nima haqida?",
+   "o": [
+    "O‘zbekiston — respublika; suveren, demokratik, huquqiy, ijtimoiy, dunyoviy davlat",
+    "Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik",
+    "Inson, hayoti, erkinligi, sha’ni — oliy qadriyat",
+    "Davlat tili — o‘zbek tili, boshqa tillar hurmat qilinadi"
+   ],
+   "a": 3,
+   "e": "4-modda: Davlat tili — o‘zbek tili, boshqa tillar hurmat qilinadi.",
+   "t": 1
+  },
+  {
+   "q": "Konstitutsiyaning 79-moddasi nima haqida?",
+   "o": [
+    "Yer va tabiiy boylik — umummilliy boylik",
+    "Ota-ona bolani voyaga yetguncha boqadi",
+    "Yoshlar huquqlari",
+    "Zo‘ravon, diniy va milliy belgili partiyalar taqiqlanadi"
+   ],
+   "a": 2,
+   "e": "79-modda: Yoshlar huquqlari.",
+   "t": 14
+  },
+  {
+   "q": "Konstitutsiyaning 58-moddasi nima haqida?",
+   "o": [
+    "Fuqarolik jamiyati institutlari",
+    "Sog‘liqni saqlash, tibbiy yordam",
+    "Ehtiyojmandlar va nogironligi borlar himoyasi",
+    "Xotin-qizlar va erkaklar teng"
+   ],
+   "a": 3,
+   "e": "58-modda: Xotin-qizlar va erkaklar teng.",
+   "t": 10
+  },
+  {
+   "q": "Konstitutsiyaning 34-moddasi nima haqida?",
+   "o": [
+    "Huquq faqat qonun bilan va zarur doirada cheklanadi",
+    "Mulkdor bo‘lish, bank siri, meros",
+    "O‘zimga oid hujjatlar bilan tanishish",
+    "Davlat boshqaruvida qatnashish, jamoatchilik nazorati"
+   ],
+   "a": 2,
+   "e": "34-modda: O‘zimga oid hujjatlar bilan tanishish.",
+   "t": 7
+  },
+  {
+   "q": "Konstitutsiyaning 19-moddasi nima haqida?",
+   "o": [
+    "Yashash huquqi; o‘lim jazosi taqiqlanadi",
+    "Huquqlar tug‘ilgandan tegishli, hamma qonun oldida teng",
+    "Yagona fuqarolik",
+    "Davlat maqsadi — inson farovonligi; qonuniylik, adolat, birdamlik"
+   ],
+   "a": 1,
+   "e": "19-modda: Huquqlar tug‘ilgandan tegishli, hamma qonun oldida teng.",
+   "t": 5
+  },
+  {
+   "q": "Konstitutsiyaning 32-moddasi nima haqida?",
+   "o": [
+    "Erkin harakatlanish, chiqish va qaytish",
+    "E’lon qilinmagan qonun bilan jazolab bo‘lmaydi; bir jinoyatga ikki hukm yo‘q",
+    "Sha’n va qadr-qimmat daxlsiz, qiynoq taqiqlanadi",
+    "Ariza, taklif, shikoyat"
+   ],
+   "a": 0,
+   "e": "32-modda: Erkin harakatlanish, chiqish va qaytish.",
+   "t": 7
+  },
+  {
+   "q": "Konstitutsiyaning 66-moddasi nima haqida?",
+   "o": [
+    "Bolalar qonun oldida teng, bolalik himoyada",
+    "Soliq to‘lash",
+    "Tadbirkorlik erkinligi, monopoliya cheklanadi",
+    "Mulkdor egalik qiladi, foydalanadi, tasarruf etadi"
+   ],
+   "a": 3,
+   "e": "66-modda: Mulkdor egalik qiladi, foydalanadi, tasarruf etadi.",
+   "t": 12
+  },
+  {
+   "q": "Konstitutsiyaning 73-moddasi nima haqida?",
+   "o": [
+    "Kasaba uyushmalari, a’zolik ixtiyoriy",
+    "Yoshlar huquqlari",
+    "Qoraqalpog‘iston O‘zbekiston tarkibida, suvereniteti himoyada",
+    "Tabiatni asrash"
+   ],
+   "a": 0,
+   "e": "73-modda: Kasaba uyushmalari, a’zolik ixtiyoriy.",
+   "t": 13
+  },
+  {
+   "q": "Konstitutsiyaning 45-moddasi nima haqida?",
+   "o": [
+    "Dam olish huquqi",
+    "Partiya va birlashmalarga uyushish",
+    "Sud orqali himoya, davlat zararini qoplash, xalqaro organ",
+    "Erkin harakatlanish, chiqish va qaytish"
+   ],
+   "a": 0,
+   "e": "45-modda: Dam olish huquqi.",
+   "t": 9
+  },
+  {
+   "q": "Konstitutsiyaning 39-moddasi nima haqida?",
+   "o": [
+    "Erkin harakatlanish, chiqish va qaytish",
+    "Sog‘liqni saqlash, tibbiy yordam",
+    "Uy-joy; sud qarorisiz mahrum etilmaydi",
+    "Partiya va birlashmalarga uyushish"
+   ],
+   "a": 3,
+   "e": "39-modda: Partiya va birlashmalarga uyushish.",
+   "t": 8
+  },
+  {
+   "q": "Konstitutsiyaning 26-moddasi nima haqida?",
+   "o": [
+    "Sha’n va qadr-qimmat daxlsiz, qiynoq taqiqlanadi",
+    "Inson va davlat o‘zaro bog‘liq; noaniqlik inson foydasiga",
+    "Yashash huquqi; o‘lim jazosi taqiqlanadi",
+    "Miting, yig‘ilish, namoyish"
+   ],
+   "a": 0,
+   "e": "26-modda: Sha’n va qadr-qimmat daxlsiz, qiynoq taqiqlanadi.",
+   "t": 7
+  },
+  {
+   "q": "Konstitutsiyaning 78-moddasi nima haqida?",
+   "o": [
+    "Farzand ota-onaga g‘amxo‘rlik qiladi",
+    "Bolalar qonun oldida teng, bolalik himoyada",
+    "Mulkdor egalik qiladi, foydalanadi, tasarruf etadi",
+    "Yer va tabiiy boylik — umummilliy boylik"
+   ],
+   "a": 1,
+   "e": "78-modda: Bolalar qonun oldida teng, bolalik himoyada.",
+   "t": 14
+  },
+  {
+   "q": "Konstitutsiyaning 57-moddasi nima haqida?",
+   "o": [
+    "Tabiatni asrash",
+    "Ehtiyojmandlar va nogironligi borlar himoyasi",
+    "Ijtimoiy ta’minot: pensiya, nafaqa",
+    "Ta’lim; umumiy o‘rta ta’lim bepul va majburiy"
+   ],
+   "a": 1,
+   "e": "57-modda: Ehtiyojmandlar va nogironligi borlar himoyasi.",
+   "t": 10
+  },
+  {
+   "q": "Konstitutsiyaning 2-moddasi nima haqida?",
+   "o": [
+    "O‘zbekiston — respublika; suveren, demokratik, huquqiy, ijtimoiy, dunyoviy davlat",
+    "Poytaxt — Toshkent",
+    "Hokimiyat uchga bo‘linadi: qonun chiqaruvchi, ijro etuvchi, sud",
+    "Davlat xalqqa xizmat qiladi, organlar xalq oldida mas’ul"
+   ],
+   "a": 3,
+   "e": "2-modda: Davlat xalqqa xizmat qiladi, organlar xalq oldida mas’ul.",
+   "t": 1
+  },
+  {
+   "q": "Konstitutsiyaning 46-moddasi nima haqida?",
+   "o": [
+    "Sud orqali himoya, davlat zararini qoplash, xalqaro organ",
+    "Qulay atrof-muhit va axborot, Orolbo‘yi",
+    "Uy-joy; sud qarorisiz mahrum etilmaydi",
+    "Ijtimoiy ta’minot: pensiya, nafaqa"
+   ],
+   "a": 3,
+   "e": "46-modda: Ijtimoiy ta’minot: pensiya, nafaqa.",
+   "t": 9
+  },
+  {
+   "q": "Konstitutsiyaning 72-moddasi nima haqida?",
+   "o": [
+    "Tabiatni asrash",
+    "NNT ishiga aralashmaslik, teng imkoniyat",
+    "Yer va tabiiy boylik — umummilliy boylik",
+    "Yoshlar huquqlari"
+   ],
+   "a": 1,
+   "e": "72-modda: NNT ishiga aralashmaslik, teng imkoniyat.",
+   "t": 13
+  }
+ ],
+ "final": [
+  {
+   "q": "Konstitutsiyaning 76-moddasi nima haqida?",
+   "o": [
+    "Kasaba uyushmalari, a’zolik ixtiyoriy",
+    "Siyosiy partiyalar, oshkora hisobot",
+    "Oila — jamiyatning asosiy bo‘g‘ini",
+    "Farzand ota-onaga g‘amxo‘rlik qiladi"
+   ],
+   "a": 2,
+   "e": "76-modda: Oila — jamiyatning asosiy bo‘g‘ini.",
+   "t": 14
+  },
+  {
+   "q": "Konstitutsiyaning 51-moddasi nima haqida?",
+   "o": [
+    "Inson huquqlari milliy institutlari",
+    "Ta’lim; umumiy o‘rta ta’lim bepul va majburiy",
+    "Oliy ta’lim tanlov asosida davlat hisobidan",
+    "Qonunga rioya, boshqalarni hurmat"
+   ],
+   "a": 2,
+   "e": "51-modda: Oliy ta’lim tanlov asosida davlat hisobidan.",
+   "t": 9
+  },
+  {
+   "q": "Konstitutsiyaning 54-moddasi nima haqida?",
+   "o": [
+    "Uy-joy; sud qarorisiz mahrum etilmaydi",
+    "Ijod erkinligi, intellektual mulk",
+    "Ta’lim; umumiy o‘rta ta’lim bepul va majburiy",
+    "Huquqlarni ta’minlash — davlatning oliy maqsadi"
+   ],
+   "a": 3,
+   "e": "54-modda: Huquqlarni ta’minlash — davlatning oliy maqsadi.",
+   "t": 10
+  },
+  {
+   "q": "Konstitutsiyaning 9-moddasi nima haqida?",
+   "o": [
+    "Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik",
+    "Davlat tili — o‘zbek tili, boshqa tillar hurmat qilinadi",
+    "Davlat xalqqa xizmat qiladi, organlar xalq oldida mas’ul",
+    "Muhim masalalar referendumga qo‘yiladi"
+   ],
+   "a": 3,
+   "e": "9-modda: Muhim masalalar referendumga qo‘yiladi.",
+   "t": 2
+  },
+  {
+   "q": "Konstitutsiyaning 24-moddasi nima haqida?",
+   "o": [
+    "Hech bir qonun Konstitutsiyaga zid bo‘lmaydi",
+    "Erkinlik; sud qarorisiz 48 soatdan ortiq ushlab bo‘lmaydi",
+    "Chet elliklar va fuqaroligi yo‘qlar huquqi",
+    "Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik"
+   ],
+   "a": 2,
+   "e": "24-modda: Chet elliklar va fuqaroligi yo‘qlar huquqi.",
+   "t": 6
+  },
+  {
+   "q": "Konstitutsiyaning 4-moddasi nima haqida?",
+   "o": [
+    "O‘zbekiston — respublika; suveren, demokratik, huquqiy, ijtimoiy, dunyoviy davlat",
+    "Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik",
+    "Inson, hayoti, erkinligi, sha’ni — oliy qadriyat",
+    "Davlat tili — o‘zbek tili, boshqa tillar hurmat qilinadi"
+   ],
+   "a": 3,
+   "e": "4-modda: Davlat tili — o‘zbek tili, boshqa tillar hurmat qilinadi.",
+   "t": 1
+  },
+  {
+   "q": "Konstitutsiyaning 136-moddasi nima haqida?",
+   "o": [
+    "Markaziy saylov komissiyasi",
+    "Sud hujjati hamma uchun majburiy",
+    "Yagona soliq tizimi, soliqni Oliy Majlis joriy qiladi",
+    "Sudya mustaqil va daxlsiz, partiyada bo‘lmaydi"
+   ],
+   "a": 3,
+   "e": "136-modda: Sudya mustaqil va daxlsiz, partiyada bo‘lmaydi.",
+   "t": 23
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (132-modda): O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini _____ yillik muddatga saylaydi.",
+   "o": [
+    "yigirma",
+    "besh",
+    "sakkiz",
+    "bir"
+   ],
+   "a": 1,
+   "e": "O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini besh yillik muddatga saylaydi.",
+   "t": 23
+  },
+  {
+   "q": "Konstitutsiyaning 107-moddasi nima haqida?",
+   "o": [
+    "Boshqa haqli lavozim, tadbirkorlik mumkin emas; shaxsi daxlsiz",
+    "Prezident — davlat boshlig‘i",
+    "Senat raisi, o‘rinbosarlaridan biri Qoraqalpog‘istondan",
+    "Hukumat qarorlari; Oliy Majlis va Prezident oldida javobgar"
+   ],
+   "a": 0,
+   "e": "107-modda: Boshqa haqli lavozim, tadbirkorlik mumkin emas; shaxsi daxlsiz.",
+   "t": 19
+  },
+  {
+   "q": "Konstitutsiyaning 22-moddasi nima haqida?",
+   "o": [
+    "Hokimiyat uchga bo‘linadi: qonun chiqaruvchi, ijro etuvchi, sud",
+    "E’lon qilinmagan qonun bilan jazolab bo‘lmaydi; bir jinoyatga ikki hukm yo‘q",
+    "Xalq nomidan faqat Oliy Majlis va Prezident gapiradi",
+    "Yagona fuqarolik"
+   ],
+   "a": 3,
+   "e": "22-modda: Yagona fuqarolik.",
+   "t": 6
+  },
+  {
+   "q": "Konstitutsiyaning 144-moddasi nima haqida?",
+   "o": [
+    "Bosh prokuror, 5 yil, 2 muddat",
+    "Qurolli Kuchlar vazifasi",
+    "Xususiy tergov tashkiloti taqiqlanadi",
+    "Yetarli darajadagi Qurolli Kuchlar"
+   ],
+   "a": 0,
+   "e": "144-modda: Bosh prokuror, 5 yil, 2 muddat.",
+   "t": 25
+  },
+  {
+   "q": "Konstitutsiyaning 86-moddasi nima haqida?",
+   "o": [
+    "OAV erkin, ishonchlilik uchun javobgar",
+    "Yoshlar huquqlari",
+    "Qoraqalpog‘istonning o‘z Konstitutsiyasi bor",
+    "Hududi roziligisiz o‘zgarmaydi"
+   ],
+   "a": 2,
+   "e": "86-modda: Qoraqalpog‘istonning o‘z Konstitutsiyasi bor.",
+   "t": 17
+  },
+  {
+   "q": "Konstitutsiyaning 17-moddasi nima haqida?",
+   "o": [
+    "Hech bir qonun Konstitutsiyaga zid bo‘lmaydi",
+    "Muhim masalalar referendumga qo‘yiladi",
+    "Inson, hayoti, erkinligi, sha’ni — oliy qadriyat",
+    "Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik"
+   ],
+   "a": 3,
+   "e": "17-modda: Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik.",
+   "t": 4
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (118-modda): Bosh vazir lavozimiga taqdim etilgan nomzod _____ marta rad etilgan taqdirda, O‘zbekiston Respublikasi Prezidenti Bosh vazirni tayinlaydi va O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasini tarqatib yuborishga haqli.",
+   "o": [
+    "uch",
+    "o‘n",
+    "bir",
+    "ikki"
+   ],
+   "a": 0,
+   "e": "Bosh vazir lavozimiga taqdim etilgan nomzod uch marta rad etilgan taqdirda, O‘zbekiston Respublikasi Prezidenti Bosh vazirni tayinlaydi va O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasini tarqatib yuborishga haqli.",
+   "t": 20
+  },
+  {
+   "q": "Konstitutsiyaning 65-moddasi nima haqida?",
+   "o": [
+    "Mulk shakllari teng, xususiy mulk daxlsiz, erkin iqtisodiyot",
+    "Inson huquqlari milliy institutlari",
+    "Tadbirkorlik erkinligi, monopoliya cheklanadi",
+    "Bolalar qonun oldida teng, bolalik himoyada"
+   ],
+   "a": 0,
+   "e": "65-modda: Mulk shakllari teng, xususiy mulk daxlsiz, erkin iqtisodiyot.",
+   "t": 12
+  },
+  {
+   "q": "Konstitutsiyaning 25-moddasi nima haqida?",
+   "o": [
+    "Miting, yig‘ilish, namoyish",
+    "Yashash huquqi; o‘lim jazosi taqiqlanadi",
+    "Shaxsiy hayot, yozishma va uy daxlsizligi",
+    "Davlat fuqarosini chet elda ham himoya qiladi, uni berib yubormaydi"
+   ],
+   "a": 1,
+   "e": "25-modda: Yashash huquqi; o‘lim jazosi taqiqlanadi.",
+   "t": 7
+  },
+  {
+   "q": "Konstitutsiyaning 81-moddasi nima haqida?",
+   "o": [
+    "Munosabatlar shartnoma bilan, nizolar murosa bilan",
+    "Hududi roziligisiz o‘zgarmaydi",
+    "OAV erkin, ishonchlilik uchun javobgar",
+    "Siyosiy partiyalar, oshkora hisobot"
+   ],
+   "a": 2,
+   "e": "81-modda: OAV erkin, ishonchlilik uchun javobgar.",
+   "t": 15
+  },
+  {
+   "q": "Konstitutsiyaning 33-moddasi nima haqida?",
+   "o": [
+    "Majburiy mehnat va bola mehnatining zararli shakllari taqiqlanadi",
+    "Fikr, so‘z, axborot erkinligi, internet",
+    "Shaxsiy hayot, yozishma va uy daxlsizligi",
+    "Chet elliklar va fuqaroligi yo‘qlar huquqi"
+   ],
+   "a": 1,
+   "e": "33-modda: Fikr, so‘z, axborot erkinligi, internet.",
+   "t": 7
+  },
+  {
+   "q": "Konstitutsiyaning 6-moddasi nima haqida?",
+   "o": [
+    "Poytaxt — Toshkent",
+    "Tinchliksevar siyosat; ittifoq va tashkilotlarga kirish, chiqish mumkin",
+    "Davlat maqsadi — inson farovonligi; qonuniylik, adolat, birdamlik",
+    "Xalq — hokimiyatning birdan-bir manbai"
+   ],
+   "a": 0,
+   "e": "6-modda: Poytaxt — Toshkent.",
+   "t": 1
+  },
+  {
+   "q": "Konstitutsiyaning 154-moddasi nima haqida?",
+   "o": [
+    "Yetarli darajadagi Qurolli Kuchlar",
+    "Advokat ishiga aralashmaslik",
+    "O‘zgartirish: 2/3 ovoz yoki referendum; 1-modda qayta ko‘rilmaydi",
+    "Davlat budjeti 3 qismdan"
+   ],
+   "a": 2,
+   "e": "154-modda: O‘zgartirish: 2/3 ovoz yoki referendum; 1-modda qayta ko‘rilmaydi.",
+   "t": 28
+  },
+  {
+   "q": "Konstitutsiyaning 39-moddasi nima haqida?",
+   "o": [
+    "Erkin harakatlanish, chiqish va qaytish",
+    "Sog‘liqni saqlash, tibbiy yordam",
+    "Uy-joy; sud qarorisiz mahrum etilmaydi",
+    "Partiya va birlashmalarga uyushish"
+   ],
+   "a": 3,
+   "e": "39-modda: Partiya va birlashmalarga uyushish.",
+   "t": 8
+  },
+  {
+   "q": "Konstitutsiyaning 75-moddasi nima haqida?",
+   "o": [
+    "Kasaba uyushmalari, a’zolik ixtiyoriy",
+    "Din davlatdan ajratilgan",
+    "Oila — jamiyatning asosiy bo‘g‘ini",
+    "Vatanni himoya qilish, harbiy yoki muqobil xizmat"
+   ],
+   "a": 1,
+   "e": "75-modda: Din davlatdan ajratilgan.",
+   "t": 13
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (128-modda): O‘zbekiston Respublikasining _____ yoshga to‘lgan fuqarolari saylash huquqiga ega.",
+   "o": [
+    "o‘n sakkiz",
+    "o‘n to‘rt",
+    "yigirma bir",
+    "yigirma besh"
+   ],
+   "a": 0,
+   "e": "O‘zbekiston Respublikasining o‘n sakkiz yoshga to‘lgan fuqarolari saylash huquqiga ega.",
+   "t": 22
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (121-modda): Hokimlarning vakolatlari muddati — _____ yil.",
+   "o": [
+    "olti",
+    "besh",
+    "ikki",
+    "o‘n"
+   ],
+   "a": 1,
+   "e": "Hokimlarning vakolatlari muddati — besh yil.",
+   "t": 21
+  },
+  {
+   "q": "Konstitutsiyaning 40-moddasi nima haqida?",
+   "o": [
+    "Majburiy mehnat va bola mehnatining zararli shakllari taqiqlanadi",
+    "Ariza, taklif, shikoyat",
+    "Davlat boshqaruvida qatnashish, jamoatchilik nazorati",
+    "Erkin harakatlanish, chiqish va qaytish"
+   ],
+   "a": 1,
+   "e": "40-modda: Ariza, taklif, shikoyat.",
+   "t": 8
+  },
+  {
+   "q": "Konstitutsiyaning 120-moddasi nima haqida?",
+   "o": [
+    "Ishonchsizlik votumi: 1/3 taklif, 2/3 qabul",
+    "Prezident vakolatlari",
+    "Sobiq Prezident umrbod senator",
+    "Xalq deputatlari Kengashlari, 5 yil; hokim rais bo‘lolmaydi"
+   ],
+   "a": 3,
+   "e": "120-modda: Xalq deputatlari Kengashlari, 5 yil; hokim rais bo‘lolmaydi.",
+   "t": 21
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (96-modda): O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birinchi majlislari tegishincha Qonunchilik palatasiga saylovdan keyin _____ oydan kechiktirmay va Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi.",
+   "o": [
+    "o‘ttiz",
+    "o‘n besh",
+    "ikki",
+    "yigirma"
+   ],
+   "a": 2,
+   "e": "O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birinchi majlislari tegishincha Qonunchilik palatasiga saylovdan keyin ikki oydan kechiktirmay va Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi.",
+   "t": 18
+  },
+  {
+   "q": "Konstitutsiyaning 61-moddasi nima haqida?",
+   "o": [
+    "Inson huquqlari milliy institutlari",
+    "Ehtiyojmandlar va nogironligi borlar himoyasi",
+    "Merosni asrash",
+    "Qulay atrof-muhit va axborot, Orolbo‘yi"
+   ],
+   "a": 2,
+   "e": "61-modda: Merosni asrash.",
+   "t": 11
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (144-modda): O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, tuman va shahar prokurorlarining vakolat muddati — _____ yil.",
+   "o": [
+    "ikki",
+    "besh",
+    "sakkiz",
+    "olti"
+   ],
+   "a": 1,
+   "e": "O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, tuman va shahar prokurorlarining vakolat muddati — besh yil.",
+   "t": 25
+  },
+  {
+   "q": "Konstitutsiyaning 149-moddasi nima haqida?",
+   "o": [
+    "Yagona soliq tizimi, soliqni Oliy Majlis joriy qiladi",
+    "Sud faqat Davlat budjetidan moliyalanadi",
+    "Sudya mustaqil va daxlsiz, partiyada bo‘lmaydi",
+    "O‘zgartirish: 2/3 ovoz yoki referendum; 1-modda qayta ko‘rilmaydi"
+   ],
+   "a": 0,
+   "e": "149-modda: Yagona soliq tizimi, soliqni Oliy Majlis joriy qiladi.",
+   "t": 26
+  }
+ ]
+}

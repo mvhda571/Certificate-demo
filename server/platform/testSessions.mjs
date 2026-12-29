@@ -66,13 +66,15 @@ function konspektQuestions(body, access) {
   const loaded = loadCourse(entry, lang(body.lang));
   const course = isPro(entry) ? proCourseFor(access, entry.key, loaded) : loaded;
   const visible = (list) => list.filter((question) => isVisible(question.id));
+  // Rasmiy qonun matni har doim o'zbekcha; karta va testlar bir xil moddani so'raydi, shuning uchun javob takrorlanmaydi.
+  const options = { allTopics: course.topics, lang: entry.official ? 'uz' : lang(body.lang), uniqueAnswers: entry.official };
   if (body.part === 'topic') {
     const topic = course.topics.find((item) => String(item.id) === String(body.topicId));
     if (!topic) throw new TestError(404, 'not_found');
     const authored = visible(authoredWithIds(entry, topic.quiz, `q${topic.id}`));
     return {
       testId: entry.key, kind: 'topic', topicId: String(topic.id), title: `${topic.id}. ${topic.title}`, duration: DURATIONS.topic,
-      questions: buildQuestionSet({ topics: [topic], allTopics: course.topics, authored, size: TOPIC_SIZE, lang: lang(body.lang) }),
+      questions: buildQuestionSet({ ...options, topics: [topic], authored, size: TOPIC_SIZE }),
     };
   }
   if (body.part !== 'midterm' && body.part !== 'final') throw new TestError(400, 'invalid_input');
@@ -84,7 +86,7 @@ function konspektQuestions(body, access) {
   ]);
   return {
     testId: `${entry.key}-${body.part}`, kind: body.part, topicId: null, title: exam.title, duration: DURATIONS[body.part],
-    questions: buildQuestionSet({ topics: covered, allTopics: course.topics, authored, size: EXAM_SIZES[body.part], lang: lang(body.lang) }),
+    questions: buildQuestionSet({ ...options, topics: covered, authored, size: EXAM_SIZES[body.part] }),
   };
 }
 

@@ -1,0 +1,770 @@
+{
+ "1": [
+  [
+   "1-modda nima haqida?",
+   "O‘zbekiston — respublika; suveren, demokratik, huquqiy, ijtimoiy, dunyoviy davlat"
+  ],
+  [
+   "2-modda nima haqida?",
+   "Davlat xalqqa xizmat qiladi, organlar xalq oldida mas’ul"
+  ],
+  [
+   "3-modda nima haqida?",
+   "Hudud va chegara daxlsiz, davlat siyosatini o‘zi belgilaydi"
+  ],
+  [
+   "4-modda nima haqida?",
+   "Davlat tili — o‘zbek tili, boshqa tillar hurmat qilinadi"
+  ],
+  [
+   "5-modda nima haqida?",
+   "Davlat ramzlari: bayroq, gerb, madhiya"
+  ],
+  [
+   "6-modda nima haqida?",
+   "Poytaxt — Toshkent"
+  ]
+ ],
+ "2": [
+  [
+   "7-modda nima haqida?",
+   "Xalq — hokimiyatning birdan-bir manbai"
+  ],
+  [
+   "8-modda nima haqida?",
+   "Xalqni millatidan qat’i nazar fuqarolar tashkil etadi"
+  ],
+  [
+   "9-modda nima haqida?",
+   "Muhim masalalar referendumga qo‘yiladi"
+  ],
+  [
+   "10-modda nima haqida?",
+   "Xalq nomidan faqat Oliy Majlis va Prezident gapiradi"
+  ],
+  [
+   "11-modda nima haqida?",
+   "Hokimiyat uchga bo‘linadi: qonun chiqaruvchi, ijro etuvchi, sud"
+  ],
+  [
+   "12-modda nima haqida?",
+   "Mafkuralar xilma-xil, birortasi davlat mafkurasi emas"
+  ],
+  [
+   "13-modda nima haqida?",
+   "Inson, hayoti, erkinligi, sha’ni — oliy qadriyat"
+  ],
+  [
+   "14-modda nima haqida?",
+   "Davlat maqsadi — inson farovonligi; qonuniylik, adolat, birdamlik"
+  ]
+ ],
+ "3": [
+  [
+   "15-modda nima haqida?",
+   "Konstitutsiya oliy yuridik kuchga ega; xalqaro shartnoma qonundan ustun qo‘llanadi"
+  ],
+  [
+   "16-modda nima haqida?",
+   "Hech bir qonun Konstitutsiyaga zid bo‘lmaydi"
+  ]
+ ],
+ "4": [
+  [
+   "17-modda nima haqida?",
+   "Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik"
+  ],
+  [
+   "18-modda nima haqida?",
+   "Tinchliksevar siyosat; ittifoq va tashkilotlarga kirish, chiqish mumkin"
+  ]
+ ],
+ "5": [
+  [
+   "19-modda nima haqida?",
+   "Huquqlar tug‘ilgandan tegishli, hamma qonun oldida teng"
+  ],
+  [
+   "20-modda nima haqida?",
+   "Inson va davlat o‘zaro bog‘liq; noaniqlik inson foydasiga"
+  ],
+  [
+   "21-modda nima haqida?",
+   "Huquq faqat qonun bilan va zarur doirada cheklanadi"
+  ]
+ ],
+ "6": [
+  [
+   "22-modda nima haqida?",
+   "Yagona fuqarolik"
+  ],
+  [
+   "23-modda nima haqida?",
+   "Davlat fuqarosini chet elda ham himoya qiladi, uni berib yubormaydi"
+  ],
+  [
+   "24-modda nima haqida?",
+   "Chet elliklar va fuqaroligi yo‘qlar huquqi"
+  ]
+ ],
+ "7": [
+  [
+   "25-modda nima haqida?",
+   "Yashash huquqi; o‘lim jazosi taqiqlanadi"
+  ],
+  [
+   "26-modda nima haqida?",
+   "Sha’n va qadr-qimmat daxlsiz, qiynoq taqiqlanadi"
+  ],
+  [
+   "27-modda nima haqida?",
+   "Erkinlik; sud qarorisiz 48 soatdan ortiq ushlab bo‘lmaydi"
+  ],
+  [
+   "28-modda nima haqida?",
+   "Aybsizlik prezumpsiyasi, sukut saqlash"
+  ],
+  [
+   "29-modda nima haqida?",
+   "Malakali yuridik yordam, advokat"
+  ],
+  [
+   "30-modda nima haqida?",
+   "E’lon qilinmagan qonun bilan jazolab bo‘lmaydi; bir jinoyatga ikki hukm yo‘q"
+  ],
+  [
+   "31-modda nima haqida?",
+   "Shaxsiy hayot, yozishma va uy daxlsizligi"
+  ],
+  [
+   "32-modda nima haqida?",
+   "Erkin harakatlanish, chiqish va qaytish"
+  ],
+  [
+   "33-modda nima haqida?",
+   "Fikr, so‘z, axborot erkinligi, internet"
+  ],
+  [
+   "34-modda nima haqida?",
+   "O‘zimga oid hujjatlar bilan tanishish"
+  ],
+  [
+   "35-modda nima haqida?",
+   "Vijdon erkinligi, dinga majburlash yo‘q"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (27-modda): Shaxs sudning qarorisiz _____ soatdan ortiq muddat ushlab turilishi mumkin emas.",
+   "qirq sakkiz"
+  ]
+ ],
+ "8": [
+  [
+   "36-modda nima haqida?",
+   "Davlat boshqaruvida qatnashish, jamoatchilik nazorati"
+  ],
+  [
+   "37-modda nima haqida?",
+   "Davlat xizmatiga kirishda tenglik"
+  ],
+  [
+   "38-modda nima haqida?",
+   "Miting, yig‘ilish, namoyish"
+  ],
+  [
+   "39-modda nima haqida?",
+   "Partiya va birlashmalarga uyushish"
+  ],
+  [
+   "40-modda nima haqida?",
+   "Ariza, taklif, shikoyat"
+  ]
+ ],
+ "9": [
+  [
+   "41-modda nima haqida?",
+   "Mulkdor bo‘lish, bank siri, meros"
+  ],
+  [
+   "42-modda nima haqida?",
+   "Munosib mehnat, adolatli haq; homiladorga kafolat"
+  ],
+  [
+   "43-modda nima haqida?",
+   "Bandlik, ishsizlikdan himoya"
+  ],
+  [
+   "44-modda nima haqida?",
+   "Majburiy mehnat va bola mehnatining zararli shakllari taqiqlanadi"
+  ],
+  [
+   "45-modda nima haqida?",
+   "Dam olish huquqi"
+  ],
+  [
+   "46-modda nima haqida?",
+   "Ijtimoiy ta’minot: pensiya, nafaqa"
+  ],
+  [
+   "47-modda nima haqida?",
+   "Uy-joy; sud qarorisiz mahrum etilmaydi"
+  ],
+  [
+   "48-modda nima haqida?",
+   "Sog‘liqni saqlash, tibbiy yordam"
+  ],
+  [
+   "49-modda nima haqida?",
+   "Qulay atrof-muhit va axborot, Orolbo‘yi"
+  ],
+  [
+   "50-modda nima haqida?",
+   "Ta’lim; umumiy o‘rta ta’lim bepul va majburiy"
+  ],
+  [
+   "51-modda nima haqida?",
+   "Oliy ta’lim tanlov asosida davlat hisobidan"
+  ],
+  [
+   "52-modda nima haqida?",
+   "O‘qituvchi mehnati va sha’nini himoya qilish"
+  ],
+  [
+   "53-modda nima haqida?",
+   "Ijod erkinligi, intellektual mulk"
+  ]
+ ],
+ "10": [
+  [
+   "54-modda nima haqida?",
+   "Huquqlarni ta’minlash — davlatning oliy maqsadi"
+  ],
+  [
+   "55-modda nima haqida?",
+   "Sud orqali himoya, davlat zararini qoplash, xalqaro organ"
+  ],
+  [
+   "56-modda nima haqida?",
+   "Inson huquqlari milliy institutlari"
+  ],
+  [
+   "57-modda nima haqida?",
+   "Ehtiyojmandlar va nogironligi borlar himoyasi"
+  ],
+  [
+   "58-modda nima haqida?",
+   "Xotin-qizlar va erkaklar teng"
+  ]
+ ],
+ "11": [
+  [
+   "59-modda nima haqida?",
+   "Fuqarolar burchlarini bajaradi"
+  ],
+  [
+   "60-modda nima haqida?",
+   "Qonunga rioya, boshqalarni hurmat"
+  ],
+  [
+   "61-modda nima haqida?",
+   "Merosni asrash"
+  ],
+  [
+   "62-modda nima haqida?",
+   "Tabiatni asrash"
+  ],
+  [
+   "63-modda nima haqida?",
+   "Soliq to‘lash"
+  ],
+  [
+   "64-modda nima haqida?",
+   "Vatanni himoya qilish, harbiy yoki muqobil xizmat"
+  ]
+ ],
+ "12": [
+  [
+   "65-modda nima haqida?",
+   "Mulk shakllari teng, xususiy mulk daxlsiz, erkin iqtisodiyot"
+  ],
+  [
+   "66-modda nima haqida?",
+   "Mulkdor egalik qiladi, foydalanadi, tasarruf etadi"
+  ],
+  [
+   "67-modda nima haqida?",
+   "Tadbirkorlik erkinligi, monopoliya cheklanadi"
+  ],
+  [
+   "68-modda nima haqida?",
+   "Yer va tabiiy boylik — umummilliy boylik"
+  ]
+ ],
+ "13": [
+  [
+   "69-modda nima haqida?",
+   "Fuqarolik jamiyati institutlari"
+  ],
+  [
+   "70-modda nima haqida?",
+   "Jamoat birlashmasi faqat sud qarori bilan tarqatiladi"
+  ],
+  [
+   "71-modda nima haqida?",
+   "Zo‘ravon, diniy va milliy belgili partiyalar taqiqlanadi"
+  ],
+  [
+   "72-modda nima haqida?",
+   "NNT ishiga aralashmaslik, teng imkoniyat"
+  ],
+  [
+   "73-modda nima haqida?",
+   "Kasaba uyushmalari, a’zolik ixtiyoriy"
+  ],
+  [
+   "74-modda nima haqida?",
+   "Siyosiy partiyalar, oshkora hisobot"
+  ],
+  [
+   "75-modda nima haqida?",
+   "Din davlatdan ajratilgan"
+  ]
+ ],
+ "14": [
+  [
+   "76-modda nima haqida?",
+   "Oila — jamiyatning asosiy bo‘g‘ini"
+  ],
+  [
+   "77-modda nima haqida?",
+   "Ota-ona bolani voyaga yetguncha boqadi"
+  ],
+  [
+   "78-modda nima haqida?",
+   "Bolalar qonun oldida teng, bolalik himoyada"
+  ],
+  [
+   "79-modda nima haqida?",
+   "Yoshlar huquqlari"
+  ],
+  [
+   "80-modda nima haqida?",
+   "Farzand ota-onaga g‘amxo‘rlik qiladi"
+  ]
+ ],
+ "15": [
+  [
+   "81-modda nima haqida?",
+   "OAV erkin, ishonchlilik uchun javobgar"
+  ],
+  [
+   "82-modda nima haqida?",
+   "Senzura yo‘q"
+  ]
+ ],
+ "16": [
+  [
+   "83-modda nima haqida?",
+   "Viloyat, tuman, shahar, shaharcha, qishloq, ovul va Qoraqalpog‘iston"
+  ],
+  [
+   "84-modda nima haqida?",
+   "Chegara va hududni Oliy Majlis roziligi bilan o‘zgartirish"
+  ]
+ ],
+ "17": [
+  [
+   "85-modda nima haqida?",
+   "Qoraqalpog‘iston O‘zbekiston tarkibida, suvereniteti himoyada"
+  ],
+  [
+   "86-modda nima haqida?",
+   "Qoraqalpog‘istonning o‘z Konstitutsiyasi bor"
+  ],
+  [
+   "87-modda nima haqida?",
+   "O‘zbekiston qonunlari u yerda ham majburiy"
+  ],
+  [
+   "88-modda nima haqida?",
+   "Hududi roziligisiz o‘zgarmaydi"
+  ],
+  [
+   "89-modda nima haqida?",
+   "Umumiy referendum asosida ajralib chiqish huquqi"
+  ],
+  [
+   "90-modda nima haqida?",
+   "Munosabatlar shartnoma bilan, nizolar murosa bilan"
+  ]
+ ],
+ "18": [
+  [
+   "91-modda nima haqida?",
+   "Oliy Majlis: 2 palata, 5 yil"
+  ],
+  [
+   "92-modda nima haqida?",
+   "150 deputat; Senatga har hududdan 4 tadan va 9 nafar tayinlangan; 25 yosh, 5 yil yashash"
+  ],
+  [
+   "93-modda nima haqida?",
+   "Ikkala palataning birgalikdagi vakolatlari"
+  ],
+  [
+   "94-modda nima haqida?",
+   "Qonunchilik palatasining mutlaq vakolatlari"
+  ],
+  [
+   "95-modda nima haqida?",
+   "Senatning mutlaq vakolatlari, amnistiya"
+  ],
+  [
+   "96-modda nima haqida?",
+   "Majlislar: sessiya sentabr–iyun, Senat yiliga kamida 3 marta, yarmidan ko‘pi kerak"
+  ],
+  [
+   "97-modda nima haqida?",
+   "Qarorlar ko‘pchilik ovozi bilan"
+  ],
+  [
+   "98-modda nima haqida?",
+   "Qonunchilik tashabbusi; 100 000 fuqaro taklifi"
+  ],
+  [
+   "99-modda nima haqida?",
+   "Qonun yo‘li: palata → Senat → Prezident; 10, 60, 60 kun"
+  ],
+  [
+   "100-modda nima haqida?",
+   "Spiker, surunkasiga ko‘pi bilan 2 muddat"
+  ],
+  [
+   "101-modda nima haqida?",
+   "Senat raisi, o‘rinbosarlaridan biri Qoraqalpog‘istondan"
+  ],
+  [
+   "102-modda nima haqida?",
+   "Qo‘mita va komissiyalar"
+  ],
+  [
+   "103-modda nima haqida?",
+   "Parlament tekshiruvi"
+  ],
+  [
+   "104-modda nima haqida?",
+   "Deputat va senator daxlsizligi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (101-modda): Ayni bir shaxs surunkasiga _____ muddatdan ortiq O‘zbekiston Respublikasi Oliy Majlisi Senatining Raisi bo‘lishi mumkin emas.",
+   "ikki"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (96-modda): O‘zbekiston Respublikasi Oliy Majlisining Senati majlislari zaruratga qarab, lekin yiliga kamida _____ marta o‘tkaziladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (99-modda): Qonun O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan _____ kun ichida ko‘rib chiqiladi va ma’qullangan taqdirda, imzolanishi va e’lon qilinishi uchun O‘zbekiston Respublikasi Prezidentiga o‘n kundan kechiktirmay yuboriladi.",
+   "oltmish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (96-modda): O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birinchi majlislari tegishincha Qonunchilik palatasiga saylovdan keyin _____ oydan kechiktirmay va Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi.",
+   "ikki"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (100-modda): Ayni bir shaxs surunkasiga _____ muddatdan ortiq O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Spikeri bo‘lishi mumkin emas.",
+   "ikki"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (91-modda): O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolat muddati — _____ yil.",
+   "besh"
+  ]
+ ],
+ "19": [
+  [
+   "105-modda nima haqida?",
+   "Prezident — davlat boshlig‘i"
+  ],
+  [
+   "106-modda nima haqida?",
+   "35 yosh, 10 yil yashash, 7 yil muddat, 2 muddat"
+  ],
+  [
+   "107-modda nima haqida?",
+   "Boshqa haqli lavozim, tadbirkorlik mumkin emas; shaxsi daxlsiz"
+  ],
+  [
+   "108-modda nima haqida?",
+   "Prezident qasamyodi"
+  ],
+  [
+   "109-modda nima haqida?",
+   "Prezident vakolatlari"
+  ],
+  [
+   "110-modda nima haqida?",
+   "Farmon, qaror, farmoyish"
+  ],
+  [
+   "111-modda nima haqida?",
+   "Palatalarni tarqatish; yangi saylov 3 oyda; favqulodda holatda mumkin emas"
+  ],
+  [
+   "112-modda nima haqida?",
+   "Vazifasini Senat raisi bajaradi, 3 oyda saylov"
+  ],
+  [
+   "113-modda nima haqida?",
+   "Sobiq Prezident umrbod senator"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (111-modda): O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi, Senati tarqatib yuborilgan taqdirda yangi saylov _____ oy mobaynida o‘tkaziladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (106-modda): O‘zbekiston Respublikasining Prezidenti O‘zbekiston Respublikasining fuqarolari tomonidan umumiy, teng va to‘g‘ridan-to‘g‘ri saylov huquqi asosida yashirin ovoz berish yo‘li bilan _____ yil muddatga saylanadi.",
+   "yetti"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (106-modda): O‘zbekiston Respublikasi Prezidenti lavozimiga _____ yoshdan kichik bo‘lmagan, davlat tilini yaxshi biladigan, bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi saylanishi mumkin.",
+   "o‘ttiz besh"
+  ]
+ ],
+ "20": [
+  [
+   "114-modda nima haqida?",
+   "Vazirlar Mahkamasi — ijro hokimiyati"
+  ],
+  [
+   "115-modda nima haqida?",
+   "Hukumat vakolatlari"
+  ],
+  [
+   "116-modda nima haqida?",
+   "Hukumat qarorlari; Oliy Majlis va Prezident oldida javobgar"
+  ],
+  [
+   "117-modda nima haqida?",
+   "Bosh vazir vazifalari"
+  ],
+  [
+   "118-modda nima haqida?",
+   "Bosh vazir: Prezident taklifi, 10 kun ko‘rish, yarmidan ko‘pi, 3 marta rad"
+  ],
+  [
+   "119-modda nima haqida?",
+   "Ishonchsizlik votumi: 1/3 taklif, 2/3 qabul"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (118-modda): O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi O‘zbekiston Respublikasi Prezidenti tomonidan taqdim etilgan O‘zbekiston Respublikasi Bosh vaziri nomzodini taqdimnoma kiritilgan kundan e’tiboran _____ kun ichida ko‘rib chiqadi.",
+   "o‘n"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (118-modda): Bosh vazir lavozimiga taqdim etilgan nomzod _____ marta rad etilgan taqdirda, O‘zbekiston Respublikasi Prezidenti Bosh vazirni tayinlaydi va O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasini tarqatib yuborishga haqli.",
+   "uch"
+  ]
+ ],
+ "21": [
+  [
+   "120-modda nima haqida?",
+   "Xalq deputatlari Kengashlari, 5 yil; hokim rais bo‘lolmaydi"
+  ],
+  [
+   "121-modda nima haqida?",
+   "Hokim, 5 yil, 2 muddat"
+  ],
+  [
+   "122-modda nima haqida?",
+   "Kengash vakolatlari"
+  ],
+  [
+   "123-modda nima haqida?",
+   "Hokim vakolatlari"
+  ],
+  [
+   "124-modda nima haqida?",
+   "Hokimni kim tayinlaydi: viloyatnikini Prezident, tumannikini viloyat hokimi"
+  ],
+  [
+   "125-modda nima haqida?",
+   "Hokim yakkaboshchilik asosida, shaxsan javobgar"
+  ],
+  [
+   "126-modda nima haqida?",
+   "Kengash va hokim qarorlari hududda majburiy"
+  ],
+  [
+   "127-modda nima haqida?",
+   "Mahalla — o‘zini o‘zi boshqarish organi, davlat organi emas"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (120-modda): Xalq deputatlari Kengashlarining vakolatlari muddati — _____ yil.",
+   "besh"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (121-modda): Hokimlarning vakolatlari muddati — _____ yil.",
+   "besh"
+  ]
+ ],
+ "22": [
+  [
+   "128-modda nima haqida?",
+   "Saylov: 18 yosh, bir kishi bir ovoz, oktabr yakshanbasi"
+  ],
+  [
+   "129-modda nima haqida?",
+   "Markaziy saylov komissiyasi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (128-modda): O‘zbekiston Respublikasining _____ yoshga to‘lgan fuqarolari saylash huquqiga ega.",
+   "o‘n sakkiz"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (129-modda): O‘zbekiston Respublikasi Markaziy saylov komissiyasining raisi O‘zbekiston Respublikasi Prezidentining taqdimiga binoan komissiya a’zolari orasidan _____ yillik muddatga komissiya majlisida saylanadi.",
+   "besh"
+  ]
+ ],
+ "23": [
+  [
+   "130-modda nima haqida?",
+   "Odil sudlov faqat sudda"
+  ],
+  [
+   "131-modda nima haqida?",
+   "Sud tizimi; favqulodda sud taqiqlanadi"
+  ],
+  [
+   "132-modda nima haqida?",
+   "Konstitutsiyaviy sud: sudya 10 yil, qayta saylanmaydi"
+  ],
+  [
+   "133-modda nima haqida?",
+   "Konstitutsiyaviy sud vakolatlari"
+  ],
+  [
+   "134-modda nima haqida?",
+   "Oliy sud: rais 5 yil, 2 muddat"
+  ],
+  [
+   "135-modda nima haqida?",
+   "Sudyalar oliy kengashi"
+  ],
+  [
+   "136-modda nima haqida?",
+   "Sudya mustaqil va daxlsiz, partiyada bo‘lmaydi"
+  ],
+  [
+   "137-modda nima haqida?",
+   "Sud ochiq o‘tadi"
+  ],
+  [
+   "138-modda nima haqida?",
+   "Sud hujjati hamma uchun majburiy"
+  ],
+  [
+   "139-modda nima haqida?",
+   "Sud tili va tarjimon"
+  ],
+  [
+   "140-modda nima haqida?",
+   "Sud faqat Davlat budjetidan moliyalanadi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (134-modda): O‘zbekiston Respublikasi Oliy sudining raisi va uning o‘rinbosarlari O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan _____ yillik muddatga saylanadi.",
+   "besh"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (132-modda): Konstitutsiyaviy sudning sudyalari qayta saylanish huquqisiz _____ yillik muddatga saylanadi.",
+   "o‘n"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (132-modda): O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini _____ yillik muddatga saylaydi.",
+   "besh"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (135-modda): O‘zbekiston Respublikasi Sudyalar oliy kengashi raisi va uning o‘rinbosari O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan _____ yillik muddatga saylanadi.",
+   "besh"
+  ]
+ ],
+ "24": [
+  [
+   "141-modda nima haqida?",
+   "Advokatura"
+  ],
+  [
+   "142-modda nima haqida?",
+   "Advokat ishiga aralashmaslik"
+  ]
+ ],
+ "25": [
+  [
+   "143-modda nima haqida?",
+   "Prokuror qonun ijrosini nazorat qiladi"
+  ],
+  [
+   "144-modda nima haqida?",
+   "Bosh prokuror, 5 yil, 2 muddat"
+  ],
+  [
+   "145-modda nima haqida?",
+   "Prokuror mustaqil, partiyaga a’zoligi to‘xtaydi"
+  ],
+  [
+   "146-modda nima haqida?",
+   "Xususiy tergov tashkiloti taqiqlanadi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (144-modda): O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, tuman va shahar prokurorlarining vakolat muddati — _____ yil.",
+   "besh"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (144-modda): Ayni bir shaxs surunkasiga _____ muddatdan ortiq O‘zbekiston Respublikasining Bosh prokurori lavozimini egallashi mumkin emas.",
+   "ikki"
+  ]
+ ],
+ "26": [
+  [
+   "147-modda nima haqida?",
+   "Yagona moliya, pul va bank tizimi"
+  ],
+  [
+   "148-modda nima haqida?",
+   "Davlat budjeti 3 qismdan"
+  ],
+  [
+   "149-modda nima haqida?",
+   "Yagona soliq tizimi, soliqni Oliy Majlis joriy qiladi"
+  ],
+  [
+   "150-modda nima haqida?",
+   "Pul birligi — so‘m"
+  ],
+  [
+   "151-modda nima haqida?",
+   "Markaziy bank mustaqil"
+  ]
+ ],
+ "27": [
+  [
+   "152-modda nima haqida?",
+   "Qurolli Kuchlar vazifasi"
+  ],
+  [
+   "153-modda nima haqida?",
+   "Yetarli darajadagi Qurolli Kuchlar"
+  ]
+ ],
+ "28": [
+  [
+   "154-modda nima haqida?",
+   "O‘zgartirish: 2/3 ovoz yoki referendum; 1-modda qayta ko‘rilmaydi"
+  ],
+  [
+   "155-modda nima haqida?",
+   "6 oy muhokama, rad etilsa 1 yildan keyin"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (155-modda): O‘zbekiston Respublikasi Oliy Majlisi tegishli taklif kiritilgandan keyin _____ oy mobaynida Konstitutsiyaga o‘zgartirish va qo‘shimchalar kiritish to‘g‘risida keng va har taraflama muhokamani hisobga olgan holda konstitutsiyaviy qonun qabul qilishi mumkin.",
+   "olti"
+  ]
+ ]
+}

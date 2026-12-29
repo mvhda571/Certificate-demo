@@ -175,6 +175,9 @@ export const konspektCourses = {
   'geometriya-11': { key: 'geometriya-11-konspekt', dir: 'geometriya-11', grade: '11', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Fazoda koordinatalar va vektorlar, prizma, silindr, piramida, konus, sfera va shar', midterm: 3,
     ru: { title: 'Геометрия', period: 'Координаты и векторы в пространстве, призма, цилиндр, пирамида, конус, сфера и шар' },
     en: { title: 'Geometry', period: 'Coordinates and vectors in space, prisms, cylinders, pyramids, cones, spheres and balls' } },
+  'huquq-8': { key: 'huquq-8', dir: 'huquq-8', grade: '8', subject: 'huquq', title: 'Huquq', period: 'Shaxs, jamiyat va davlat, huquq asoslari, yuridik javobgarlik, voyaga yetmaganlar huquqlari', midterm: 9,
+    ru: { title: 'Право', period: 'Личность, общество и государство, основы права, юридическая ответственность, права несовершеннолетних' },
+    en: { title: 'Law', period: 'The person, society and the state, basics of law, legal liability, rights of minors' } },
   // Pro darsliklar: `track` — fan, `grade` — 'kitob' | 'toplam'. Obunasiz faqat 1-mavzu ochiq (server/platform/access.mjs).
   'pro-matematika': { key: 'pro-matematika', dir: 'pro-matematika', grade: 'kitob', subject: 'pro', track: 'matematika', title: 'Pro matematika', period: 'Pro matematika: kitob', midterm: 5,
     ru: { title: 'Pro математика', period: 'Pro математика: книга' },
@@ -212,6 +215,10 @@ export const konspektCourses = {
   'pro-ona-tili-toplam': { key: 'pro-ona-tili-toplam', dir: 'pro-ona-tili-toplam', grade: 'toplam', subject: 'pro', track: 'ona-tili', title: 'Pro ona tili to‘plami', period: 'Pro ona tili: to‘plam', midterm: 11,
     ru: { title: 'Pro родной язык: сборник', period: 'Pro родной язык: сборник' },
     en: { title: 'Pro Uzbek language collection', period: 'Pro Uzbek language: collection' } },
+  // Huquq guruhi: har kitob alohida track, to'plami yo'q. `official` — qonun matni tarjima qilinmaydi, ru/en da faqat nomlar tarjima qilingan.
+  'pro-konstitutsiya': { key: 'pro-konstitutsiya', dir: 'pro-konstitutsiya', grade: 'kitob', subject: 'pro', track: 'konstitutsiya', group: 'huquq', official: true, title: 'Konstitutsiya', period: 'O‘zbekiston Respublikasi Konstitutsiyasi', midterm: 14,
+    ru: { title: 'Конституция', period: 'Конституция Республики Узбекистан' },
+    en: { title: 'Constitution', period: 'Constitution of the Republic of Uzbekistan' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

@@ -101,14 +101,15 @@ const factsOf = (topics) => topics.flatMap(topic => topic.flashcards.filter(card
  * @param {Array} params.authored    — qo'lda yozilgan savollar
  * @param {number} params.size       — kerakli savollar soni
  * @param {string} params.lang       — konspekt tili (savol shablonlari uchun)
+ * @param {boolean} params.uniqueAnswers — bir xil javobli ikki savol qo'shilmaydi
  */
-export function buildQuestionSet({ topics, allTopics = topics, authored = [], size, lang = 'uz' }) {
+export function buildQuestionSet({ topics, allTopics = topics, authored = [], size, lang = 'uz', uniqueAnswers = false }) {
   const pool = factsOf(allTopics)
   const result = []
   const seenText = new Set()
   const add = (question) => {
     if (!question || result.length >= size) return
-    const key = normalize(question.text) + '|' + normalize(question.options[question.answer])
+    const key = (uniqueAnswers ? '' : normalize(question.text)) + '|' + normalize(question.options[question.answer])
     if (seenText.has(key)) return
     seenText.add(key)
     result.push(question)

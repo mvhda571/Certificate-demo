@@ -7,11 +7,12 @@ import { findKonspektCourse, localize } from '../data/konspekt'
 import { HistoryProgram } from './HistoryGradePage'
 
 const GRADES = ['6', '7', '8', '9', '10', '11']
-// Bir sinfga bitta konspekt kursi bo'lgan fanlar (fizika, biologiya, kimyo). Tailwind klasslari to'liq yozilgan — purge ularni topishi uchun.
+// Bir sinfga bitta konspekt kursi bo'lgan fanlar (fizika, biologiya, kimyo, huquq). Tailwind klasslari to'liq yozilgan — purge ularni topishi uchun.
 const SUBJECTS = {
   fizika: { path: '/subjects/fizika', i18n: 'physics', count: 'chapters', hero: 'bg-[radial-gradient(circle_at_top_right,rgba(14,165,233,.15),transparent_35%)]', accent: 'text-sky-600', countColor: 'text-sky-500', icon: 'bg-sky-100 text-sky-600 dark:bg-sky-500/10', hover: 'hover:border-sky-300', lab: '/subjects/fizika/laboratoriya', labI18n: 'fizlab', labIcon: 'from-sky-500 to-blue-600' },
   biologiya: { path: '/subjects/biologiya', i18n: 'biology', count: 'topics', hero: 'bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.15),transparent_35%)]', accent: 'text-emerald-600', countColor: 'text-emerald-500', icon: 'bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10', hover: 'hover:border-emerald-300', lab: '/subjects/biologiya/laboratoriya', labI18n: 'biolab', labIcon: 'from-emerald-500 to-teal-600' },
   kimyo: { path: '/subjects/kimyo', i18n: 'chemistry', count: 'topics', hero: 'bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.15),transparent_35%)]', accent: 'text-emerald-600', countColor: 'text-emerald-500', icon: 'bg-emerald-100 text-emerald-600 dark:bg-emerald-500/10', hover: 'hover:border-emerald-300', lab: '/subjects/kimyo/laboratoriya', labI18n: 'lab', labIcon: 'from-emerald-500 to-teal-600' },
+  huquq: { path: '/subjects/huquq', i18n: 'law', count: 'topics', hero: 'bg-[radial-gradient(circle_at_top_right,rgba(217,119,6,.15),transparent_35%)]', accent: 'text-amber-700 dark:text-amber-400', countColor: 'text-amber-600', icon: 'bg-amber-100 text-amber-700 dark:bg-amber-500/10', hover: 'hover:border-amber-300' },
 }
 
 function KonspektGradesPage({ subject }) {
@@ -58,3 +59,5 @@ export const BiologyGradesPage = () => <KonspektGradesPage subject="biologiya"/>
 export const BiologyGradePage = () => <KonspektGradePage subject="biologiya"/>
 export const ChemistryGradesPage = () => <KonspektGradesPage subject="kimyo"/>
 export const ChemistryGradePage = () => <KonspektGradePage subject="kimyo"/>
+export const LawGradesPage = () => <KonspektGradesPage subject="huquq"/>
+export const LawGradePage = () => <KonspektGradePage subject="huquq"/>

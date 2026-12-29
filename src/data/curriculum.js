@@ -7,6 +7,7 @@ export const subjects = [
   { id: 'fizika', title: 'Fizika', short: 'Mexanika, elektr, optika, atom va yadro fizikasi', active: true, color: 'from-sky-500 to-indigo-600', pdfs: [] },
   { id: 'biologiya', title: 'Biologiya', short: 'O‘simliklar, hayvonlar, odam, genetika va ekologiya', active: true, color: 'from-emerald-500 to-lime-600', pdfs: [] },
   { id: 'kimyo', title: 'Kimyo', short: 'Noorganik, organik va umumiy kimyo, 3D laboratoriya', active: true, color: 'from-emerald-500 to-teal-600', pdfs: [], lab: true },
+  { id: 'huquq', title: 'Huquq', short: 'Davlat va huquq asoslari, inson huquqlari, yuridik javobgarlik', active: true, color: 'from-amber-500 to-yellow-700', pdfs: [] },
 ]
 
 const common = {

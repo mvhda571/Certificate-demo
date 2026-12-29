@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Tarozi, qonun kitobi va sud bolg'achasi">
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M160 30v98M134 134h52M144 128h32" stroke-width="2.6"/>
+<circle cx="160" cy="25" r="5" stroke-width="2"/>
+<path d="M112 42c16 0 32-4 48-4s32 4 48 4" stroke-width="2.4"/>
+<path d="M112 42L94 88h36zM208 42l-18 46h36z" stroke-width="1.6"/>
+<path d="M90 88h44c-2 12-11 18-22 18s-20-6-22-18zM186 88h44c-2 12-11 18-22 18s-20-6-22-18z" stroke-width="2.2" fill="#fff" fill-opacity=".18"/>
+<path d="M24 62h42c5 0 8 3 8 8v58c0 5-3 8-8 8H24c-5 0-8-3-8-8V70c0-5 3-8 8-8z" stroke-width="2.2" fill="#fff" fill-opacity=".12"/>
+<path d="M26 62v74" stroke-width="1.6"/>
+<g stroke-width="1.4" opacity=".7"><path d="M38 114h26M38 122h18"/></g>
+<g transform="rotate(45 268 74)"><path d="M254 62h28v24h-28z" stroke-width="2.2" fill="#fff" fill-opacity=".14"/><path d="M249 58v32M287 58v32M268 86v36" stroke-width="3.4"/></g>
+<path d="M252 126h50M258 134h38" stroke-width="2.6"/>
+<g stroke-width="1.6" opacity=".8"><path d="M36 28v8M32 32h8M296 32v8M292 36h8M232 24v6M229 27h6"/></g>
+<text x="46" y="101" fill="#fff" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="26" opacity=".85">§</text>
+</g>
+</svg>

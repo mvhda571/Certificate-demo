@@ -14,7 +14,7 @@ import { PaymentHistory } from '../components/PaymentHistory'
 import { compressAvatar, getAccess, premiumErrorText } from '../utils/premium'
 
 const STAGES = ['grade9', 'grade10', 'grade11', 'graduate', 'student', 'adult']
-const SUBJECTS = ['ona-tili-adabiyot', 'matematika', 'tarix', 'ingliz-tili', 'fizika', 'kimyo', 'biologiya', 'boshqa']
+const SUBJECTS = ['ona-tili-adabiyot', 'matematika', 'tarix', 'ingliz-tili', 'fizika', 'kimyo', 'biologiya', 'huquq', 'boshqa']
 const REASONS = [['university', 'reasonUniversity'], ['bonus', 'reasonBonus'], ['check', 'reasonCheck'], ['career', 'reasonCareer'], ['other', 'reasonOther']]
 // Ikki alohida shkala: Milliy sertifikat fan darajalari va chet tili CEFR darajalari.
 const SUBJECT_GRADES = ['A+', 'A', 'B+', 'B', 'C+', 'C']

@@ -16,6 +16,7 @@ const subjects = [
   { id: 'fizika', color: '#0ea5e9', total: konspektTotal('fizika') },
   { id: 'biologiya', color: '#10b981', total: konspektTotal('biologiya') },
   { id: 'kimyo', color: '#14b8a6', total: konspektTotal('kimyo') },
+  { id: 'huquq', color: '#d97706', total: konspektTotal('huquq') },
 ]
 
 function SubjectPieChart({ title, color, completed, total }) {

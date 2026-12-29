@@ -28,7 +28,8 @@ function merge(base, translated) {
   const byId = new Map(translated.topics.map((topic) => [topic.id, topic]));
   const topics = base.topics.map((topic) => {
     const other = byId.get(topic.id);
-    if (!other?.sections.length) return topic;
+    // Rasmiy qonun matni tarjima qilinmaydi: tarjima faylida faqat mavzu va bo'lim nomi bor.
+    if (!other?.sections.length) return other?.title ? { ...topic, title: other.title, section: other.section || topic.section } : topic;
     return {
       ...topic, translated: true,
       title: other.title || topic.title, section: other.section || topic.section, sections: other.sections,

@@ -2464,6 +2464,128 @@
     }
    ]
   },
+  "huquq-8": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Shaxs",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Jamiyat",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Davlat",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Davlat funksiyasi",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Davlat shakllari",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Axloq va huquq",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Huquq manbalari",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Huquq normasi",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Huquq tarmoqlari (sohalari)",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Huquqiy munosabatlar",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Huquqiy xulq-atvor",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Huquqbuzarlik",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Yuridik javobgarlik",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Yuridik javobgarlikning oqibatlari",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Jinoyat qonunchiligida voyaga yetmaganlar",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Oila qonunchiligida voyaga yetmaganlar",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    }
+   ]
+  },
   "jahon-10": {
    "langs": [
     "ru",
@@ -9058,6 +9180,350 @@
      },
      "en": {
       "title": "Organic Mechanisms and Stereochemistry"
+     }
+    }
+   ]
+  },
+  "pro-konstitutsiya": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Davlat suvereniteti: 1–6-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 6,
+     "ru": {
+      "title": "Государственный суверенитет: статьи 1–6"
+     },
+     "en": {
+      "title": "State sovereignty: Articles 1–6"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Xalq hokimiyatchiligi: 7–14-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 8,
+     "ru": {
+      "title": "Народовластие: статьи 7–14"
+     },
+     "en": {
+      "title": "Power of the people: Articles 7–14"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Konstitutsiya va qonunning ustunligi: 15–16-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 2,
+     "ru": {
+      "title": "Верховенство Конституции и закона: статьи 15–16"
+     },
+     "en": {
+      "title": "Supremacy of the Constitution and the law: Articles 15–16"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Tashqi siyosat: 17–18-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 2,
+     "ru": {
+      "title": "Внешняя политика: статьи 17–18"
+     },
+     "en": {
+      "title": "Foreign policy: Articles 17–18"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Umumiy qoidalar: 19–21-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 19–21"
+     },
+     "en": {
+      "title": "General provisions: Articles 19–21"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Fuqarolik: 22–24-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3,
+     "ru": {
+      "title": "Гражданство: статьи 22–24"
+     },
+     "en": {
+      "title": "Citizenship: Articles 22–24"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Shaxsiy huquq va erkinliklar: 25–35-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 12,
+     "ru": {
+      "title": "Личные права и свободы: статьи 25–35"
+     },
+     "en": {
+      "title": "Personal rights and freedoms: Articles 25–35"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Siyosiy huquqlar: 36–40-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 5,
+     "ru": {
+      "title": "Политические права: статьи 36–40"
+     },
+     "en": {
+      "title": "Political rights: Articles 36–40"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Iqtisodiy, ijtimoiy, madaniy va ekologik huquqlar: 41–53-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 13,
+     "ru": {
+      "title": "Экономические, социальные, культурные и экологические права: статьи 41–53"
+     },
+     "en": {
+      "title": "Economic, social, cultural and environmental rights: Articles 41–53"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Inson hamda fuqaroning huquq va erkinliklari kafolatlari: 54–58-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 5,
+     "ru": {
+      "title": "Гарантии прав и свобод человека и гражданина: статьи 54–58"
+     },
+     "en": {
+      "title": "Guarantees of human and civil rights and freedoms: Articles 54–58"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Fuqarolarning burchlari: 59–64-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 6,
+     "ru": {
+      "title": "Обязанности граждан: статьи 59–64"
+     },
+     "en": {
+      "title": "Duties of citizens: Articles 59–64"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Jamiyatning iqtisodiy negizlari: 65–68-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 4,
+     "ru": {
+      "title": "Экономические основы общества: статьи 65–68"
+     },
+     "en": {
+      "title": "Economic foundations of society: Articles 65–68"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Fuqarolik jamiyati institutlari: 69–75-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 7,
+     "ru": {
+      "title": "Институты гражданского общества: статьи 69–75"
+     },
+     "en": {
+      "title": "Institutions of civil society: Articles 69–75"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Oila, bolalar va yoshlar: 76–80-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 5,
+     "ru": {
+      "title": "Семья, дети и молодёжь: статьи 76–80"
+     },
+     "en": {
+      "title": "Family, children and youth: Articles 76–80"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Ommaviy axborot vositalari: 81–82-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 2,
+     "ru": {
+      "title": "Средства массовой информации: статьи 81–82"
+     },
+     "en": {
+      "title": "Mass media: Articles 81–82"
+     }
+    },
+    {
+     "id": 16,
+     "title": "O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi: 83–84-moddalar",
+     "section": "Ma’muriy-hududiy va davlat tuzilishi",
+     "cards": 2,
+     "ru": {
+      "title": "Административно-территориальное устройство Республики Узбекистан: статьи 83–84"
+     },
+     "en": {
+      "title": "Administrative-territorial structure of the Republic of Uzbekistan: Articles 83–84"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Qoraqalpog‘iston Respublikasi: 85–90-moddalar",
+     "section": "Ma’muriy-hududiy va davlat tuzilishi",
+     "cards": 6,
+     "ru": {
+      "title": "Республика Каракалпакстан: статьи 85–90"
+     },
+     "en": {
+      "title": "The Republic of Karakalpakstan: Articles 85–90"
+     }
+    },
+    {
+     "id": 18,
+     "title": "O‘zbekiston Respublikasi Oliy Majlisi: 91–104-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 20,
+     "ru": {
+      "title": "Олий Мажлис Республики Узбекистан: статьи 91–104"
+     },
+     "en": {
+      "title": "The Oliy Majlis of the Republic of Uzbekistan: Articles 91–104"
+     }
+    },
+    {
+     "id": 19,
+     "title": "O‘zbekiston Respublikasining Prezidenti: 105–113-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 12,
+     "ru": {
+      "title": "Президент Республики Узбекистан: статьи 105–113"
+     },
+     "en": {
+      "title": "The President of the Republic of Uzbekistan: Articles 105–113"
+     }
+    },
+    {
+     "id": 20,
+     "title": "O‘zbekiston Respublikasi Vazirlar Mahkamasi: 114–119-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 8,
+     "ru": {
+      "title": "Кабинет Министров Республики Узбекистан: статьи 114–119"
+     },
+     "en": {
+      "title": "The Cabinet of Ministers of the Republic of Uzbekistan: Articles 114–119"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Mahalliy davlat hokimiyati asoslari. Fuqarolarning o‘zini o‘zi boshqarish organlari: 120–127-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 10,
+     "ru": {
+      "title": "Основы местной государственной власти. Органы самоуправления граждан: статьи 120–127"
+     },
+     "en": {
+      "title": "Foundations of local state authority. Citizens’ self-government bodies: Articles 120–127"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Saylov tizimi: 128–129-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 4,
+     "ru": {
+      "title": "Избирательная система: статьи 128–129"
+     },
+     "en": {
+      "title": "Electoral system: Articles 128–129"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Sud hokimiyati: 130–140-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 15,
+     "ru": {
+      "title": "Судебная власть: статьи 130–140"
+     },
+     "en": {
+      "title": "Judicial power: Articles 130–140"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Advokatura: 141–142-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 2,
+     "ru": {
+      "title": "Адвокатура: статьи 141–142"
+     },
+     "en": {
+      "title": "The Bar: Articles 141–142"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Prokuratura: 143–146-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 6,
+     "ru": {
+      "title": "Прокуратура: статьи 143–146"
+     },
+     "en": {
+      "title": "The Prosecutor’s Office: Articles 143–146"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Moliya, pul va bank tizimi: 147–151-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 5,
+     "ru": {
+      "title": "Финансовая, денежная и банковская система: статьи 147–151"
+     },
+     "en": {
+      "title": "Financial, monetary and banking system: Articles 147–151"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Mudofaa va xavfsizlik: 152–153-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 2,
+     "ru": {
+      "title": "Оборона и безопасность: статьи 152–153"
+     },
+     "en": {
+      "title": "Defence and security: Articles 152–153"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Konstitutsiyani o‘zgartirish tartibi: 154–155-moddalar",
+     "section": "Konstitutsiyani o‘zgartirish tartibi",
+     "cards": 3,
+     "ru": {
+      "title": "Порядок изменения Конституции: статьи 154–155"
+     },
+     "en": {
+      "title": "Procedure for amending the Constitution: Articles 154–155"
      }
     }
    ]

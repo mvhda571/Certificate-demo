@@ -13,12 +13,13 @@ import { call, courses, expired, full, get, isOpenCourse, legacy, limited, mockS
 const MIDTERM = { kimyo: [7, 14], biologiya: [6, 13], fizika: [5, 13], tarix: [4, 12], matematika: [5, 24], 'ona-tili': [3, 11] };
 
 test('12 ta pro kurs: midterm, savollar to‘plami va exams.json siz kurslar', () => {
-  assert.equal(courses.length, 12);
+  const paired = courses.filter((entry) => !entry.group); // Huquq kitoblari alohida: test/huquq-konspekt.test.mjs
+  assert.equal(paired.length, 12);
   for (const [fan, [book, collection]] of Object.entries(MIDTERM)) {
     assert.equal(konspektCourses[`pro-${fan}`].midterm, book);
     assert.equal(konspektCourses[`pro-${fan}-toplam`].midterm, collection);
   }
-  for (const [entry, lang] of courses.flatMap((item) => [[item, 'uz'], [item, 'ru']])) {
+  for (const [entry, lang] of paired.flatMap((item) => [[item, 'uz'], [item, 'ru']])) {
     const course = loadCourse(entry, lang);
     assert.ok(lang === 'uz' || course.topics.every((topic) => topic.translated), entry.key);
     assert.deepEqual(course.topics.map((topic) => topic.id), course.topics.map((_, index) => index + 1), entry.key);
@@ -45,7 +46,7 @@ test('konspekt API: yopiq darslik matni chiqmaydi, 3 ta ochig‘i Standart va si
       if (openTopics > 1) continue;
       const secrets = secretsOf(entry, lang, openTopics);
       assert.ok(secrets.length > 50, entry.key);
-      for (const topic of body.topics.slice(openTopics)) assert.deepEqual(topic, { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true, ...(lang === 'ru' && { translated: true }) });
+      for (const topic of body.topics.slice(openTopics)) assert.deepEqual(topic, { id: topic.id, title: topic.title, section: topic.section, sections: [], flashcards: [], quiz: [], locked: true, ...(lang === 'ru' && !entry.official && { translated: true }) });
       const text = JSON.stringify(body);
       assert.equal(secrets.find((secret) => text.includes(secret)), undefined, `${name} ${entry.key}`);
     }

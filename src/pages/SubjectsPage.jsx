@@ -30,8 +30,8 @@ export function SubjectsPage() {
         <span className={`grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br ${subject.color} text-white`}>
           {subject.id === 'matematika' ? <SiLibreofficemath className="h-6 w-6"/> : subject.lab ? <HiBeaker className="h-6 w-6"/> : <HiBookOpen className="h-6 w-6"/>}
         </span>
-        <h2 className="mt-5 text-xl font-bold">{subject.title}</h2>
-        <p className="mt-2 min-h-10 text-sm leading-5 text-slate-500 dark:text-slate-300">{subject.short}</p>
+        <h2 className="mt-5 text-xl font-bold">{t(`auth.onboarding.subjects.${subject.id}`, subject.title)}</h2>
+        <p className="mt-2 min-h-10 text-sm leading-5 text-slate-500 dark:text-slate-300">{t(`landing.subjects.short.${subject.id}`, subject.short)}</p>
         <div className="mt-6 flex items-center justify-between border-t border-slate-100 pt-4 text-sm font-bold text-emerald-600 dark:border-slate-800">{subject.lab ? t('lab.openSubject') : t('openLessons')} <HiArrowRight/></div>
       </Link>)}
     </section>

@@ -10,7 +10,7 @@ import { formatDateTime, formatNumber } from '../utils/format'
 import { premiumErrorText } from '../utils/premium'
 
 const stageLabels = { grade9: '9-sinf', grade10: '10-sinf', grade11: '11-sinf', graduate: 'Abituriyent', student: 'Talaba', adult: 'Ishlaydi / boshqa' }
-const subjectLabels = { 'ona-tili-adabiyot': 'Ona tili va adabiyot', matematika: 'Matematika', tarix: 'Tarix', 'ingliz-tili': 'Ingliz tili', fizika: 'Fizika', kimyo: 'Kimyo', biologiya: 'Biologiya', boshqa: 'Boshqa' }
+const subjectLabels = { 'ona-tili-adabiyot': 'Ona tili va adabiyot', matematika: 'Matematika', tarix: 'Tarix', 'ingliz-tili': 'Ingliz tili', fizika: 'Fizika', kimyo: 'Kimyo', biologiya: 'Biologiya', huquq: 'Huquq', boshqa: 'Boshqa' }
 const reasonLabels = { university: 'OTMga kirish', bonus: 'Qo‘shimcha ball / imtiyoz', check: 'Bilimini sinash', career: 'Ish / malaka', other: 'Boshqa' }
 const goalLabels = { konspekt: 'Konspekt', tests: 'Testlar', mock: 'Imtihon simulyatsiyasi', tutor: 'AI Tutor', flashcards: 'Flashcardlar', mistakes: 'Xatolar ustida ishlash' }
 const sourceLabels = { telegram: 'Telegram', instagram: 'Instagram', friend: 'Do‘stidan', school: 'Maktab / o‘qituvchi', search: 'Google / qidiruv', other: 'Boshqa' }
