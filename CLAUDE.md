@@ -1,6 +1,8 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-28)
+## Joriy holat (2026-12-29)
+
+**2026-12-29 (telefonda tugma, kimyo laboratoriyasi joylashuvi, qor; main'da, saytga hali chiqmagan):** (1) `AuthGate` dan `min-h-screen` olib tashlandi (telefonda 100vh brauzer panelidan pastga tushib, tugma ko'rinmasdi). Onboarding, `ServerExam` va `DemoTest` dagi asosiy tugma `sticky bottom-0`, doim ekranda. (2) Kimyo laboratoriyasi: katta sarlavha o'rniga ixcham qator; 1200 px dan keng ekranda sahna chapda, taxmin, tugmalar va moddalar o'ngda (`.lab-side`, `lab.css`). Biologiya va fizika sahnasi balandligi `100vh - 250px`. (3) Qor: laboratoriyaga o'tganda eski sahifaning qori matn ustida osilib qolardi va ❄ o'chirilsa ham ketmasdi; endi laboratoriyada qor yog'maydi, kartalardagisi joyida turadi, imtihonda to'liq to'xtaydi (`LAB`, `EXAM`, `snow/engine.js`). Tekshirilgan: 269 test, lint, build, Chrome 1366/1920/1100/390/360 px (API soxta). Sinalmagan: haqiqiy telefon. KEYINGI QADAM: egasi aytganda deploy.
 
 **2026-12-28 (SAYTGA CHIQDI, 5-deploy):** `48e21c0` nashr qilindi (deploy `6b32134b9051c602e6789c52`): savol izohlari, sahifa ochilmay qolishi, landing rasmlari. Quyidagi «saytga hali chiqmagan» yozuvlari eskirgan. Jonli saytda landing va admin panel tekshirildi; haqiqiy telefonda SINALMAGAN. Auto publishing qulflangan.
 

@@ -31,3 +31,23 @@
 .lab-root.is-full .lab-stage { flex: 1 1 auto; height: auto; min-height: 0; }
 .lab-root.is-full .lab-controls, .lab-root.is-full .lab-drawer { flex: none; }
 .lab-root.is-full .lab-drawer { max-height: 38vh; overflow-y: auto; }
+/* Telefonda: taxmin, sahna, tugmalar, moddalar ketma-ket. */
+.lab-side { display: contents; }
+.lab-predict { order: -1; }
+.lab-root.is-full .lab-predict { display: none; }
+/* Kompyuterda: sahna chapda, tugmalar va moddalar o'ngda; hammasi bitta ekranga sig'adi, sahifani pastga surish shart emas. */
+@media (min-width: 1200px) {
+  .lab-root:not(.is-full) { --lab-h: clamp(400px, calc(100vh - 232px), 740px); display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 1rem; }
+  .lab-root:not(.is-full) .lab-stage { height: var(--lab-h); }
+  .lab-root:not(.is-full) .lab-side { display: flex; flex-direction: column; gap: .75rem; height: var(--lab-h); overflow-y: auto; border-radius: 1.5rem; scrollbar-width: thin; }
+  .lab-root:not(.is-full) .lab-side > * { flex: none; box-shadow: none; }
+  .lab-root:not(.is-full) .lab-predict { order: 0; padding: .75rem 1rem; }
+  .lab-root:not(.is-full) .lab-predict > p { font-size: 15px; }
+  .lab-root:not(.is-full) .lab-predict > p.eyebrow { font-size: 11px; }
+  .lab-root:not(.is-full) .lab-predict > p:last-child { margin-top: 8px; font-size: 12px; }
+  .lab-root:not(.is-full) .lab-predict > div { margin-top: 8px; gap: 6px; }
+  .lab-root:not(.is-full) .lab-predict button { min-height: 38px; padding: 6px 12px; }
+  .lab-root:not(.is-full) .lab-controls { gap: 6px; }
+  .lab-root:not(.is-full) .lab-controls button { min-height: 38px; margin: 0; padding: 6px 9px; gap: 5px; font-size: 12.5px; }
+  .lab-root:not(.is-full) .lab-drawer { flex: 1 0 200px; min-height: 0; padding: 1rem; overflow-y: auto; scrollbar-width: thin; }
+}

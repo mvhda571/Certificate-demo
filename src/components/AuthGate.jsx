@@ -194,7 +194,8 @@ export function AuthGate({ initialAccount = null }) {
   if (stage === 'demo') return <Suspense fallback={<p className="grid min-h-screen place-items-center text-sm text-slate-500">{t('demo.loading')}</p>}><DemoTest onStart={() => openAuth('register')} onBack={() => setStage('landing')}/></Suspense>
   if (stage === 'landing') return <LandingPage onDemo={() => setStage('demo')} onStart={() => openAuth('register')} onLogin={() => openAuth('login')}/>
 
-  return <div className="fixed inset-0 z-[100] flex min-h-screen flex-col overflow-y-auto bg-slate-100 transition-colors dark:bg-slate-950">
+  // min-h-screen yozilmaydi: telefonda 100vh brauzer panelidan ham pastga tushadi va oxirgi tugma panel ostida qolib ketadi.
+  return <div className="fixed inset-0 z-[100] flex flex-col overflow-y-auto bg-slate-100 transition-colors dark:bg-slate-950">
     <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,.18),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,.15),transparent_38%)]"/>
     <AuthTopBar/>
     <main className="relative flex flex-1 flex-col items-center gap-3 px-4 pb-4 pt-1">

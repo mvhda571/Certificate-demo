@@ -338,11 +338,12 @@ export function OnboardingSteps({ name, onComplete }) {
     </div>
 
     {step === 2 && noteMissing && <p role="status" className="mt-4 text-sm text-amber-700 dark:text-amber-300">{t('auth.onboarding.otherRequired')}</p>}
-    <div className="mt-8 flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
+    {/* Tugma doim ekranda: savollar uzun bo'lsa ham o'quvchi uni qidirib pastga tushmaydi. */}
+    <div className="sticky bottom-0 z-10 -mx-5 -mb-5 mt-6 flex items-center justify-between gap-3 rounded-b-[32px] border-t border-slate-200 bg-white px-5 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-3 dark:border-slate-700 dark:bg-slate-900 sm:-mx-10 sm:-mb-10 sm:px-10 sm:pb-6 sm:pt-4">
       {step > 0
-        ? <button type="button" onClick={() => goTo(step - 1)} className="flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-slate-600 outline-none transition hover:bg-slate-100 hover:text-slate-900 focus-visible:ring-4 focus-visible:ring-emerald-500/30 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"><FiArrowLeft aria-hidden="true"/> {t('auth.back')}</button>
+        ? <button type="button" onClick={() => goTo(step - 1)} className="flex shrink-0 items-center justify-center gap-2 rounded-xl px-3 py-3 text-sm font-semibold text-slate-600 outline-none transition hover:bg-slate-100 hover:text-slate-900 focus-visible:ring-4 focus-visible:ring-emerald-500/30 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"><FiArrowLeft aria-hidden="true"/> {t('auth.back')}</button>
         : <span className="hidden sm:block"/>}
-      <button type="button" onClick={next} disabled={!canContinue} className="btn-primary w-full justify-center disabled:cursor-not-allowed disabled:bg-slate-300 disabled:shadow-none dark:disabled:bg-slate-700 sm:w-auto sm:min-w-48">
+      <button type="button" onClick={next} disabled={!canContinue} className="btn-primary min-w-0 flex-1 justify-center disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-600 disabled:shadow-none dark:disabled:bg-slate-700 dark:disabled:text-slate-200 sm:flex-none sm:min-w-48">
         {step === TOTAL_STEPS - 1 ? t('auth.finish') : t('auth.onboarding.continue')} {step === TOTAL_STEPS - 1 ? <FiCheck aria-hidden="true"/> : <FiArrowRight aria-hidden="true"/>}
       </button>
     </div>

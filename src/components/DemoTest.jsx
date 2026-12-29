@@ -39,7 +39,7 @@ export function DemoTest({ onStart, onBack }) {
   const note = t('demo.langNote')
 
   return <div ref={scroller} className="fixed inset-0 z-[100] overflow-y-auto bg-slate-100 text-slate-950 dark:bg-slate-950 dark:text-white">
-    <main className="mx-auto max-w-2xl px-4 pb-16 pt-4">
+    <main className={`mx-auto max-w-2xl px-4 pt-4 ${questions && !result ? '' : 'pb-16'}`}>
       <button type="button" onClick={subject ? reset : onBack} className="inline-flex items-center gap-2 rounded-xl py-2 pr-3 text-sm font-semibold text-slate-600 dark:text-slate-300"><FiArrowLeft/> {t(subject ? 'demo.other' : 'landing.back')}</button>
       <h1 className="mt-3 text-3xl font-black tracking-tight">{result ? t('demo.result', { earned: result.earned, max: result.max }) : t('demo.title')}</h1>
       {!result && <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">{t('demo.hint')} {note}</p>}
@@ -62,7 +62,7 @@ export function DemoTest({ onStart, onBack }) {
           {detail && <p className="mt-4 text-sm leading-6 text-slate-600 dark:text-slate-300"><b className={detail.correct ? 'text-emerald-700 dark:text-emerald-400' : 'text-red-600 dark:text-red-400'}>{t(detail.correct ? 'demo.correct' : 'demo.wrong')}.</b> {t('demo.why')}: <MathText text={detail.explanation}/></p>}
         </li>
       })}</ol>}
-      {questions && !result && <div className="mt-6"><p className="text-sm text-slate-500">{t('demo.answered', { done, total: questions.length })}</p><button type="button" onClick={check} disabled={!done || checking} className="btn-primary mt-3 w-full disabled:opacity-50">{t('demo.check')}</button></div>}
+      {questions && !result && <div className="sticky bottom-0 z-10 -mx-4 mt-6 border-t border-slate-200 bg-slate-100/95 px-4 pb-[calc(.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95"><p className="text-sm text-slate-500 dark:text-slate-400">{t('demo.answered', { done, total: questions.length })}</p><button type="button" onClick={check} disabled={!done || checking} className="btn-primary mt-2 w-full disabled:opacity-50">{t('demo.check')}</button></div>}
       {result && <button type="button" onClick={onStart} className="btn-primary mt-6 w-full">{t('demo.cta')} <FiArrowRight/></button>}
     </main>
   </div>

@@ -3,7 +3,8 @@
 // Hech narsa sichqoncha/teginishni to'smaydi. Imtihon va oynalar (z >= 90) qordan yuqorida turadi, laboratoriyada to'xtaydi.
 
 const BOXES = '.card-panel, .hero-panel, .snow-box, header, aside, nav'
-const PAUSE = '.lab-root, .bl, [role=timer]' // laboratoriya va ochiq imtihon
+const LAB = '.lab-root, .bl' // laboratoriyada qor yog'maydi, kartalardagi qor esa joyida turadi
+const EXAM = '[role=timer]' // ochiq imtihon butun sahifani yopadi: qor to'liq to'xtaydi
 const STEP = 4 // qor sirtidagi nuqtalar orasi, px
 const TOP = 26 // qatlam canvasining karta chegarasidan yuqoridagi joyi
 const MAX_CAPS = 16
@@ -256,8 +257,8 @@ export function startSnow({ zIndex = 60 } = {}) {
 
   let W = 0, H = 0, dpr = 1, dark = null, soft, bokeh, crystals = []
   const phone = window.matchMedia('(pointer: coarse)').matches
-  let half = false, rescan = false
-  let root = null, raf = 0, last = performance.now(), time = 0, scanAt = 0, stopping = 0, paused = false, slow = 0, density = calm ? 0.35 : phone ? 0.7 : 1
+  let half = false, rescan = false, exam = false
+  let root = null, raf = 0, settledAt = 0, last = performance.now(), time = 0, scanAt = 0, stopping = 0, paused = false, slow = 0, density = calm ? 0.35 : phone ? 0.7 : 1
   const flakes = []
   const puffs = []
   const caps = new Map()
@@ -322,7 +323,8 @@ export function startSnow({ zIndex = 60 } = {}) {
 
   const scan = () => {
     paint()
-    paused = Boolean(document.querySelector(PAUSE))
+    exam = Boolean(document.querySelector(EXAM))
+    paused = exam || Boolean(document.querySelector(LAB))
     const nextRoot = document.querySelector('[data-snow-root]')
     if (nextRoot !== root) {
       root = nextRoot
@@ -330,7 +332,7 @@ export function startSnow({ zIndex = 60 } = {}) {
       layers.page.remove()
       if (root) root.appendChild(layers.page)
     }
-    if (!root || stopping || paused) return
+    if (!root || stopping || exam) return
     const seen = new Map()
     for (const el of root.querySelectorAll(BOXES)) {
       const key = keyOf(el, seen)
@@ -339,7 +341,7 @@ export function startSnow({ zIndex = 60 } = {}) {
         for (const [old, cap] of caps) if (cap.away) drop(old, cap)
         if (caps.size >= MAX_CAPS) break
       }
-      if (caps.has(el)) continue
+      if (caps.has(el) || el.closest(LAB)) continue
       const rect = el.getBoundingClientRect()
       if (rect.width < 130 || rect.height < 44 || rect.top < 3 || rect.top > H + 60) continue
       if (el.checkVisibility && !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue
@@ -386,7 +388,15 @@ export function startSnow({ zIndex = 60 } = {}) {
     if (now - scanAt > (rescan ? 60 : 450)) { rescan = false; scanAt = now; scan() }
     ctx.setTransform(1, 0, 0, 1, 0, 0)
     ctx.clearRect(0, 0, canvas.width, canvas.height)
-    if (paused) return
+    if (paused && !stopping) {
+      // Eski sahifaning qori osilib qolmasin; 3D sahna sekinlashmasligi uchun sekundiga 4 marta kifoya.
+      if (now - settledAt > 250) {
+        settledAt = now
+        place()
+        if (!exam) for (const cap of caps.values()) if (cap.h && cap.dirty && !cap.away) cap.draw(dark)
+      }
+      return
+    }
     place()
 
     const goal = stopping ? 0 : Math.round(clamp((W * H) / 4300, 80, 300) * density)
@@ -465,12 +475,12 @@ export function startSnow({ zIndex = 60 } = {}) {
   }
   // Faqat qorning o'ziga tegilsa (bosib yoki surib) tozalanadi; kartaning boshqa joyini bosish qorga ta'sir qilmaydi.
   const wipe = (event) => {
-    if (stopping || paused) return
+    if (stopping || exam) return
     for (const cap of caps.values()) {
       if (cap.away || !cap.h) continue
       const x = event.clientX - cap.left
       if (x < -10 || x > cap.width + 10 || event.clientY < cap.top - TOP || event.clientY > cap.top + 12) continue
-      if (cap.sweep(x, phone ? 30 : 24)) burst(event.clientX, cap.top + cap.surface(x), 14)
+      if (cap.sweep(x, phone ? 30 : 24) && !paused) burst(event.clientX, cap.top + cap.surface(x), 14)
       cap.save()
       return
     }

@@ -38,9 +38,9 @@ function ReagentChip({ r, onTable, picked, onPick }) {
 function Predict({ data }) {
   const { t } = useTranslation()
   const [pick, setPick] = useState(null)
-  return <section className="card-panel p-5 sm:p-6">
+  return <section className="lab-predict card-panel p-4 sm:p-5">
     <p className="eyebrow">{t('lab.predictTitle')}</p>
-    <p className="mt-1 text-lg font-bold leading-snug">{data.q}</p>
+    <p className="mt-1 font-bold leading-snug sm:text-lg">{data.q}</p>
     <div className="mt-3 flex flex-wrap gap-2">{data.o.map((o, i) => <button key={o} type="button" disabled={pick != null} onClick={() => setPick(i)}
       className={`min-h-11 rounded-xl border px-4 py-2 text-left text-sm font-bold transition ${pick == null ? 'border-slate-200 hover:border-emerald-400 dark:border-slate-700' : i === data.a ? 'border-emerald-500 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-200' : i === pick ? 'border-rose-400 bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-200' : 'border-slate-200 opacity-60 dark:border-slate-700'}`}>{o}</button>)}</div>
     <p className="mt-3 text-sm text-slate-500 dark:text-slate-400" aria-live="polite">{pick == null ? t('lab.predictHint') : <><b className={pick === data.a ? 'text-emerald-600' : 'text-rose-600'}>{pick === data.a ? t('lab.predictRight') : t('lab.predictWrong')}</b> {data.e}</>}</p>
@@ -274,23 +274,23 @@ function LabView({ expId }) {
     return <div className="hero-panel"><h1 className="page-title">{t('lab.title')}</h1><p className="mt-3 text-sm text-rose-600">{loadError === 'subscription_required' ? t('lab.locked') : t('lab.loadError')}</p></div>
   }
 
-  return <div className="space-y-5 sm:space-y-6">
-    <Link to={LAB_PATH} className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft /> {t('lab.backToTopics')}</Link>
-    <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,.14),transparent_40%)]">
-      <p className="eyebrow">{experiment ? `${gradeLabel(t, experiment.grade)} · ${experiment.topic}` : t('lab.title')}</p>
-      <h1 className="page-title">{experiment ? experiment.title : t('lab.freeTitle')}</h1>
-      <LabQuota quota={data?.quota} className="mt-3" />
-      <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('lab.subtitle')}</p>
-    </section>
-
-    {experiment?.predict && <Predict data={experiment.predict} />}
+  return <div className="space-y-4">
+    {/* Sarlavha ixcham: sahifa ochilganda stol darhol ko'rinadi, uni qidirib pastga tushilmaydi. */}
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+      <Link to={LAB_PATH} aria-label={t('lab.backToTopics')} title={t('lab.backToTopics')} className="icon-button h-11 w-11 shrink-0"><HiArrowLeft /></Link>
+      <div className="min-w-0 flex-1">
+        <h1 className="text-xl font-bold leading-tight tracking-tight text-slate-950 dark:text-white">{experiment ? experiment.title : t('lab.freeTitle')}</h1>
+        <p className="text-sm text-slate-500 dark:text-slate-400">{experiment ? `${gradeLabel(t, experiment.grade)} · ${experiment.topic}` : t('lab.title')}</p>
+      </div>
+      <LabQuota quota={data?.quota} />
+    </div>
 
     <div ref={rootRef} className={`lab-root ${full ? 'is-full' : ''} ${full && !nativeFull ? 'is-fixed' : ''}`}>
     <section ref={stageRef} className="lab-stage shadow-[0_8px_30px_rgba(15,23,42,.08)]" aria-label={t('lab.stage')}>
       <canvas ref={canvasRef} />
       <div ref={labelsRef} className="lab-labels" />
       {(!catalog || sceneError) && <div className="lab-overlay absolute inset-0 grid place-items-center p-6 text-center text-sm font-bold text-slate-500">{sceneError || t('lab.loading')}</div>}
-      {catalog && active && <div className="lab-overlay absolute left-3 right-3 top-3 rounded-2xl sm:right-auto sm:max-w-[19rem] border border-slate-200 bg-white/95 px-4 py-3 shadow-lg dark:border-slate-700 dark:bg-slate-900/95">
+      {catalog && active && <div className="lab-overlay absolute left-3 right-3 top-3 rounded-2xl sm:right-auto sm:max-w-[19rem] min-[1200px]:max-w-[15rem] border border-slate-200 bg-white/95 px-4 py-3 shadow-lg dark:border-slate-700 dark:bg-slate-900/95">
         {broken ? <>
           <p className="text-sm font-black text-rose-600">{t('lab.brokenTitle')}</p>
           <p className="mt-1 text-sm font-semibold leading-snug">{fact?.text}</p>
@@ -322,6 +322,8 @@ function LabView({ expId }) {
       <div role="status" aria-live="polite" className={`lab-overlay lab-toast absolute bottom-3 left-3 right-3 mx-auto max-w-lg rounded-2xl px-4 py-3 text-sm font-bold text-white shadow-lg ${toast ? 'opacity-100' : 'translate-y-2 opacity-0'} ${toast?.type === 'bad' ? 'bg-rose-600' : toast?.type === 'ok' ? 'bg-emerald-600' : 'bg-slate-800'}`}>{toast?.text}</div>
     </section>
 
+    <div className="lab-side">
+    {experiment?.predict && <Predict data={experiment.predict} />}
     <section className="lab-controls card-panel flex flex-wrap gap-2 p-3">
       <button type="button" className="btn-primary lab-hold min-h-11" onPointerDown={() => hold(true)} onPointerUp={() => hold(false)} onPointerLeave={() => hold(false)} onPointerCancel={() => hold(false)}
         onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (!sceneRef.current?.pourOnce()) note(t('lab.pickFirst')) } }} onContextMenu={(e) => e.preventDefault()}>{t('lab.pour')}</button>
@@ -343,7 +345,7 @@ function LabView({ expId }) {
       <div className="flex items-start justify-between gap-3">
         <div>
           <h2 className="text-lg font-bold">{t('lab.materials')}</h2>
-          <p className="text-sm text-slate-500 dark:text-slate-400">{mode === FREE ? t('lab.shelfHint') : t('lab.drawerGuided')}</p>
+          <p className="text-xs sm:text-sm min-[1200px]:text-xs text-slate-500 dark:text-slate-400">{mode === FREE ? t('lab.shelfHint') : t('lab.drawerGuided')}</p>
         </div>
         <button type="button" className="btn-secondary shrink-0 py-2" onClick={() => setDrawer(false)}><HiX />{t('lab.hideMaterials')}</button>
       </div>
@@ -364,11 +366,13 @@ function LabView({ expId }) {
       </>}
     </section>}
     </div>
+    </div>
 
     {catalog && active && <section className="grid gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
       <div className="card-panel p-5 sm:p-6">
         {experiment && <p className="text-xl font-black text-emerald-600 dark:text-emerald-400">{experiment.eq}</p>}
         <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{experiment ? experiment.why : t('lab.freeAbout')}</p>
+        <p className="mt-3 text-sm leading-6 text-slate-500 dark:text-slate-400">{t('lab.subtitle')}</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {tableReagents.map((id) => <span key={id} className="pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">{catalog.reagents[id].f}: {fmt(snap?.st.added[id] || 0)} {t('lab.portions')}</span>)}
           <span className="pill bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-200">{t('lab.volume', { vol: fmt(snap?.st.vol || 0), cap: catalog.vessels[active.vessel].cap })}</span>
