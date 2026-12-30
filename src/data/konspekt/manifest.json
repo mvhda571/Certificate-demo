@@ -2628,6 +2628,158 @@
     }
    ]
   },
+  "huquq-11": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Mehnatga oid huquqiy munosabatlar",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Aholini ishga joylashtirish",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Mehnat shartnomasi",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Ish vaqti va dam olish vaqti",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Ish haqi",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Intizomiy va moddiy javobgarlik",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Ayrim toifadagi xodimlar mehnatini tartibga solish",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Mehnatni muhofaza qilish",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Ma’muriy huquq tushunchasi",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Davlat xizmatlaridan foydalanish",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Ma’muriy-huquqiy nizolar",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Huquqbuzarliklar profilaktikasi",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Jinoyat huquqi",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Jinoiy javobgarlik va jazo tizimi",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Shaxsga qarshi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Zo‘ravonlik va uning oldini olish",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Iqtisodiyot sohasidagi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Jinoyat-protsessual huquq",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "Ekologiya huquqi tushunchasi",
+     "section": "IV bob. Ekologiya huquqi",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "Ekologik-huquqiy javobgarlik",
+     "section": "IV bob. Ekologiya huquqi",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Biologik xilma-xillikni muhofaza qilish",
+     "section": "IV bob. Ekologiya huquqi",
+     "cards": 3
+    }
+   ]
+  },
   "huquq-8": {
    "langs": [
     "ru",

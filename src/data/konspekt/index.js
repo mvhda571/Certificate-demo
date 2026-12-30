@@ -184,6 +184,9 @@ export const konspektCourses = {
   'huquq-10': { key: 'huquq-10', dir: 'huquq-10', grade: '10', subject: 'huquq', title: 'Huquq', period: 'Inson huquqlari, oilaviy va fuqarolik-huquqiy munosabatlar, O‘zbekiston va xalqaro hamjamiyat', midterm: 13,
     ru: { title: 'Право', period: 'Права человека, семейные и гражданские правоотношения, Узбекистан и международное сообщество' },
     en: { title: 'Law', period: 'Human rights, family and civil legal relationships, Uzbekistan and the international community' } },
+  'huquq-11': { key: 'huquq-11', dir: 'huquq-11', grade: '11', subject: 'huquq', title: 'Huquq', period: 'Mehnat, ma’muriy, jinoyat va ekologiya huquqi', midterm: 12,
+    ru: { title: 'Право', period: 'Трудовое, административное, уголовное и экологическое право' },
+    en: { title: 'Law', period: 'Labour, administrative, criminal and environmental law' } },
   // Pro darsliklar: `track` — fan, `grade` — 'kitob' | 'toplam'. Obunasiz faqat 1-mavzu ochiq (server/platform/access.mjs).
   'pro-matematika': { key: 'pro-matematika', dir: 'pro-matematika', grade: 'kitob', subject: 'pro', track: 'matematika', title: 'Pro matematika', period: 'Pro matematika: kitob', midterm: 5,
     ru: { title: 'Pro математика', period: 'Pro математика: книга' },

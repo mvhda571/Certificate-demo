@@ -45,7 +45,7 @@
   {"q":"Which is not a task of a consulate?","o":["Registering citizens","Protecting a detained citizen’s rights","Helping with documents","Deciding on admission to citizenship"],"a":3,"e":"The President decides citizenship matters.","t":11},
   {"q":"Which group does the right to a favourable environment belong to?","o":["Cultural","Economic","Environmental","Political"],"a":2,"e":"The environmental right is Article 49.","t":12},
   {"q":"Which article forbids convicting a person twice for the same crime?","o":["Article 30","Article 29","Article 28","Article 27"],"a":0,"e":"Article 30 forbids a repeated conviction.","t":13},
-  {"q":"Which appeal contains advice on improving the work?","o":["An organization","An initiative group","A proposal","An investigation"],"a":2,"e":"Three appeals: application, proposal, complaint.","t":14},
+  {"q":"Which appeal contains advice on improving the work?","o":["A complaint","A declaration","A proposal","An application"],"a":2,"e":"Three appeals: application, proposal, complaint.","t":14},
   {"q":"What is the order of rights in “41 – 42 – 53”?","o":["Property, work, creative work","Work, property, creative work","Creative work, property, work","Property, creative work, work"],"a":0,"e":"41 — property, 42 — work, 53 — creative work.","t":15},
   {"q":"Which article sets out the right to social security in old age?","o":["Article 49","Article 43","Article 46","Article 44"],"a":2,"e":"Article 46 is social security.","t":16},
   {"q":"How does the state treat harmful forms of child labour?","o":["It allows them with parental consent","It forbids them","It allows them in the holidays","The mahalla decides"],"a":1,"e":"Article 44 forbids harmful forms of child labour.","t":16},

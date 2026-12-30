@@ -45,7 +45,7 @@
   {"q":"Quyidagilardan qaysi biri konsullik vazifasiga kirmaydi?","o":["Fuqarolarni hisobga olish","Ushlangan fuqaro huquqini himoya qilish","Hujjat masalalarida yordam berish","Fuqarolikka qabul qilish haqida qaror chiqarish"],"a":3,"e":"Fuqarolik masalasini Prezident hal qiladi.","t":11},
   {"q":"Qulay atrof-muhit huquqi qaysi guruhga kiradi?","o":["Madaniy","Iqtisodiy","Ekologik","Siyosiy"],"a":2,"e":"Ekologik huquq — 49-modda.","t":12},
   {"q":"Bir jinoyat uchun ikki marta hukm qilinmaslik qaysi moddada?","o":["30-moddada","29-moddada","28-moddada","27-moddada"],"a":0,"e":"30-modda takror hukm qilishni taqiqlaydi.","t":13},
-  {"q":"“A-T-Sh” qisqartmasida T harfi nimani bildiradi?","o":["Tashkilotni","Tashabbus guruhini","Taklifni","Tergovni"],"a":2,"e":"A-T-Sh: ariza, taklif, shikoyat.","t":14},
+  {"q":"Ishni yaxshilash bo‘yicha maslahat qaysi murojaatda bo‘ladi?","o":["Shikoyat","Deklaratsiya","Taklif","Ariza"],"a":2,"e":"Uch xil murojaat: ariza, taklif, shikoyat.","t":14},
   {"q":"“41 – 42 – 53” qatoridagi huquqlar tartibi qaysi?","o":["Mulk, mehnat, ijod","Mehnat, mulk, ijod","Ijod, mulk, mehnat","Mulk, ijod, mehnat"],"a":0,"e":"41 — mulk, 42 — mehnat, 53 — ijod.","t":15},
   {"q":"Qariganda ijtimoiy ta’minot olish huquqi qaysi moddada?","o":["49-moddada","43-moddada","46-moddada","44-moddada"],"a":2,"e":"46-modda — ijtimoiy ta’minot.","t":16},
   {"q":"Davlat bola mehnatining zararli shakllariga qanday munosabatda?","o":["Ota-ona roziligi bilan ruxsat beradi","Ularni taqiqlaydi","Ta’tilda ruxsat beradi","Mahalla hal qiladi"],"a":1,"e":"44-modda bola mehnatining zararli shakllarini taqiqlaydi.","t":16},
