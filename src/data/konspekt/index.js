@@ -231,6 +231,9 @@ export const konspektCourses = {
   'pro-diplomatiya': { key: 'pro-diplomatiya', dir: 'pro-diplomatiya', grade: 'kitob', subject: 'pro', track: 'diplomatiya', group: 'huquq', title: 'Diplomatiya', period: 'Xalqaro munosabatlar, xalqaro huquq va diplomatik xizmat', midterm: 7,
     ru: { title: 'Дипломатия', period: 'Международные отношения, международное право и дипломатическая служба' },
     en: { title: 'Diplomacy', period: 'International relations, international law and the diplomatic service' } },
+  'pro-fuqarolik': { key: 'pro-fuqarolik', dir: 'pro-fuqarolik', grade: 'kitob', subject: 'pro', track: 'fuqarolik', group: 'huquq', official: true, title: 'Fuqarolik kodeksi', period: 'O‘zbekiston Respublikasi Fuqarolik kodeksi, birinchi qism', midterm: 18,
+    ru: { title: 'Гражданский кодекс', period: 'Гражданский кодекс Республики Узбекистан, часть первая' },
+    en: { title: 'Civil Code', period: 'Civil Code of the Republic of Uzbekistan, Part One' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

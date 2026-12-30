@@ -9302,6 +9302,470 @@
     }
    ]
   },
+  "pro-fuqarolik": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Fuqarolik qonunchiligi: 1–7-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 7,
+     "ru": {
+      "title": "Гражданское законодательство: статьи 1–7"
+     },
+     "en": {
+      "title": "Civil legislation: Articles 1–7"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Fuqarolik huquq va burchlarining vujudga kelishi. Fuqarolik huquqlarini amalga oshirish va himoya qilish: 8–15-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 8,
+     "ru": {
+      "title": "Возникновение гражданских прав и обязанностей. Осуществление и защита гражданских прав: статьи 8–15"
+     },
+     "en": {
+      "title": "Emergence of civil rights and obligations. Exercise and protection of civil rights: Articles 8–15"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Fuqarolar (jismoniy shaxslar) (1-qism): 16–26¹-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 15,
+     "ru": {
+      "title": "Граждане (физические лица) (часть 1): статьи 16–26¹"
+     },
+     "en": {
+      "title": "Citizens (natural persons) (Part 1): Articles 16–26¹"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Fuqarolar (jismoniy shaxslar) (2-qism): 27–38-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 18,
+     "ru": {
+      "title": "Граждане (физические лица) (часть 2): статьи 27–38"
+     },
+     "en": {
+      "title": "Citizens (natural persons) (Part 2): Articles 27–38"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Yuridik shaxslar (1-qism): 39–49-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 11,
+     "ru": {
+      "title": "Юридические лица (часть 1): статьи 39–49"
+     },
+     "en": {
+      "title": "Legal entities (Part 1): Articles 39–49"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Yuridik shaxslar (2-qism): 50–61-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 13,
+     "ru": {
+      "title": "Юридические лица (часть 2): статьи 50–61"
+     },
+     "en": {
+      "title": "Legal entities (Part 2): Articles 50–61"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Yuridik shaxslar (3-qism): 62–78-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 13,
+     "ru": {
+      "title": "Юридические лица (часть 3): статьи 62–78"
+     },
+     "en": {
+      "title": "Legal entities (Part 3): Articles 62–78"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Davlat fuqarolik-huquqiy munosabatlar ishtirokchisi sifatida: 79–80-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 2,
+     "ru": {
+      "title": "Государство как участник гражданско-правовых отношений: статьи 79–80"
+     },
+     "en": {
+      "title": "The state as a participant in civil law relations: Articles 79–80"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Umumiy qoidalar: 81–82-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 2,
+     "ru": {
+      "title": "Общие положения: статьи 81–82"
+     },
+     "en": {
+      "title": "General provisions: Articles 81–82"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Moddiy ne’matlar: 83–96-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 14,
+     "ru": {
+      "title": "Материальные блага: статьи 83–96"
+     },
+     "en": {
+      "title": "Tangible assets: Articles 83–96"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Nomoddiy ne’matlar: 97–100-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 4,
+     "ru": {
+      "title": "Нематериальные блага: статьи 97–100"
+     },
+     "en": {
+      "title": "Intangible assets: Articles 97–100"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Bitimlar (1-qism): 101–114-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 14,
+     "ru": {
+      "title": "Сделки (часть 1): статьи 101–114"
+     },
+     "en": {
+      "title": "Transactions (Part 1): Articles 101–114"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Bitimlar (2-qism): 115–128-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 15,
+     "ru": {
+      "title": "Сделки (часть 2): статьи 115–128"
+     },
+     "en": {
+      "title": "Transactions (Part 2): Articles 115–128"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Vakillik va ishonchnoma: 129–144-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 17,
+     "ru": {
+      "title": "Представительство и доверенность: статьи 129–144"
+     },
+     "en": {
+      "title": "Representation and power of attorney: Articles 129–144"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Muddatlarni hisoblash: 145–148-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 6,
+     "ru": {
+      "title": "Исчисление сроков: статьи 145–148"
+     },
+     "en": {
+      "title": "Calculation of time limits: Articles 145–148"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Da’vo muddati: 149–163-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 16,
+     "ru": {
+      "title": "Исковая давность: статьи 149–163"
+     },
+     "en": {
+      "title": "Limitation period: Articles 149–163"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Umumiy qoidalar (1-qism): 164–173-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 10,
+     "ru": {
+      "title": "Общие положения (часть 1): статьи 164–173"
+     },
+     "en": {
+      "title": "General provisions (Part 1): Articles 164–173"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Umumiy qoidalar (2-qism): 173¹–175-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 9,
+     "ru": {
+      "title": "Общие положения (часть 2): статьи 173¹–175"
+     },
+     "en": {
+      "title": "General provisions (Part 2): Articles 173¹–175"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Operativ boshqarish huquqi: 178–181-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 3,
+     "ru": {
+      "title": "Право оперативного управления: статьи 178–181"
+     },
+     "en": {
+      "title": "Right of operational management: Articles 178–181"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Mulk huquqining vujudga kelishi va uning bekor bo‘lishi (1-qism): 182–193-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 13,
+     "ru": {
+      "title": "Возникновение и прекращение права собственности (часть 1): статьи 182–193"
+     },
+     "en": {
+      "title": "Emergence and termination of the right of ownership (Part 1): Articles 182–193"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Mulk huquqining vujudga kelishi va uning bekor bo‘lishi (2-qism): 194–206-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 15,
+     "ru": {
+      "title": "Возникновение и прекращение права собственности (часть 2): статьи 194–206"
+     },
+     "en": {
+      "title": "Emergence and termination of the right of ownership (Part 2): Articles 194–206"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Xususiy mulk: 207–212-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 6,
+     "ru": {
+      "title": "Частная собственность: статьи 207–212"
+     },
+     "en": {
+      "title": "Private property: Articles 207–212"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Ommaviy mulk: 213–215-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 3,
+     "ru": {
+      "title": "Публичная собственность: статьи 213–215"
+     },
+     "en": {
+      "title": "Public property: Articles 213–215"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Umumiy mulk: 216–227-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 13,
+     "ru": {
+      "title": "Общая собственность: статьи 216–227"
+     },
+     "en": {
+      "title": "Common property: Articles 216–227"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Mulk huquqini va boshqa ashyoviy huquqlarni himoya qilish: 228–233-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 6,
+     "ru": {
+      "title": "Защита права собственности и других вещных прав: статьи 228–233"
+     },
+     "en": {
+      "title": "Protection of ownership and other rights in rem: Articles 228–233"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Majburiyat tushunchasi va taraflari: 234–235-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 2,
+     "ru": {
+      "title": "Понятие и стороны обязательства: статьи 234–235"
+     },
+     "en": {
+      "title": "Concept and parties of an obligation: Articles 234–235"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Majburiyatlarni bajarish (1-qism): 236–247-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 13,
+     "ru": {
+      "title": "Исполнение обязательств (часть 1): статьи 236–247"
+     },
+     "en": {
+      "title": "Performance of obligations (Part 1): Articles 236–247"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Majburiyatlarni bajarish (2-qism): 248–258-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 11,
+     "ru": {
+      "title": "Исполнение обязательств (часть 2): статьи 248–258"
+     },
+     "en": {
+      "title": "Performance of obligations (Part 2): Articles 248–258"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (1-qism): 259–271-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 14,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 1): статьи 259–271"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 1): Articles 259–271"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (2-qism): 272–285-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 16,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 2): статьи 272–285"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 2): Articles 272–285"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (3-qism): 286–298-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 14,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 3): статьи 286–298"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 3): Articles 286–298"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (4-qism): 299–312-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 15,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 4): статьи 299–312"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 4): Articles 299–312"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Majburiyatdagi shaxslarning o‘zgarishi: 313–323-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 11,
+     "ru": {
+      "title": "Перемена лиц в обязательстве: статьи 313–323"
+     },
+     "en": {
+      "title": "Change of persons in an obligation: Articles 313–323"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Majburiyatlarni buzganlik uchun javobgarlik: 324–339-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 16,
+     "ru": {
+      "title": "Ответственность за нарушение обязательств: статьи 324–339"
+     },
+     "en": {
+      "title": "Liability for breach of obligations: Articles 324–339"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Majburiyatlarning bekor bo‘lishi: 340–352-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 13,
+     "ru": {
+      "title": "Прекращение обязательств: статьи 340–352"
+     },
+     "en": {
+      "title": "Termination of obligations: Articles 340–352"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Shartnoma tushunchasi va shartlari: 353–363-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 14,
+     "ru": {
+      "title": "Понятие и условия договора: статьи 353–363"
+     },
+     "en": {
+      "title": "Concept and terms of a contract: Articles 353–363"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Shartnoma tuzish: 364–381-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 20,
+     "ru": {
+      "title": "Заключение договора: статьи 364–381"
+     },
+     "en": {
+      "title": "Conclusion of a contract: Articles 364–381"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Shartnomani o‘zgartirish va bekor qilish: 382–385-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 4,
+     "ru": {
+      "title": "Изменение и расторжение договора: статьи 382–385"
+     },
+     "en": {
+      "title": "Amendment and termination of a contract: Articles 382–385"
+     }
+    }
+   ]
+  },
   "pro-kimyo": {
    "langs": [
     "ru",
