@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "What must the content of a note be like?",
+   "o": [
+    "Ironic",
+    "Very long",
+    "Emotional",
+    "Precise and neutral"
+   ],
+   "a": 3,
+   "e": "Correct answer: Precise and neutral.",
+   "t": 2
+  },
+  {
+   "q": "In whose name is a note verbale written?",
+   "o": [
+    "Personally, as “I”",
+    "In the name of the institution",
+    "In the name of a journalist",
+    "In the name of an interpreter"
+   ],
+   "a": 1,
+   "e": "Correct answer: In the name of the institution.",
+   "t": 2
+  },
+  {
+   "q": "What happens as a document becomes more formal?",
+   "o": [
+    "It becomes harder to step back",
+    "The deadline is cancelled",
+    "No translation is needed",
+    "The meaning is lost"
+   ],
+   "a": 0,
+   "e": "Correct answer: It becomes harder to step back.",
+   "t": 1
+  },
+  {
+   "q": "How many options are best in a recommendation?",
+   "o": [
+    "None at all",
+    "At least two",
+    "Thirty",
+    "Only one"
+   ],
+   "a": 1,
+   "e": "Correct answer: At least two.",
+   "t": 3
+  },
+  {
+   "q": "How is a gift chosen?",
+   "o": [
+    "The most expensive one",
+    "Symbolic, not expensive",
+    "Cash",
+    "Without any theme"
+   ],
+   "a": 1,
+   "e": "Correct answer: Symbolic, not expensive.",
+   "t": 4
+  },
+  {
+   "q": "Which visit is of the highest level?",
+   "o": [
+    "A transit visit",
+    "An unofficial visit",
+    "A state visit",
+    "A working visit"
+   ],
+   "a": 2,
+   "e": "Correct answer: A state visit.",
+   "t": 4
+  },
+  {
+   "q": "What does the precedence of ambassadors depend on?",
+   "o": [
+    "The wealth of the state",
+    "The population of the state",
+    "Age",
+    "The date and time of taking up functions"
+   ],
+   "a": 3,
+   "e": "Correct answer: The date and time of taking up functions.",
+   "t": 4
+  },
+  {
+   "q": "What is the diplomatic form of “this is nonsense”?",
+   "o": [
+    "“A funny proposal”",
+    "“You are mistaken”",
+    "“No answer”",
+    "“Is unable to agree with this view”"
+   ],
+   "a": 3,
+   "e": "Correct answer: “Is unable to agree with this view”.",
+   "t": 2
+  },
+  {
+   "q": "Which question does the analysis part answer?",
+   "o": [
+    "How many pages?",
+    "When did it happen?",
+    "Why did it happen?",
+    "Who translated it?"
+   ],
+   "a": 2,
+   "e": "Correct answer: Why did it happen?.",
+   "t": 3
+  },
+  {
+   "q": "Why are a number and a date needed?",
+   "o": [
+    "For tax",
+    "To register the document and find it",
+    "They are not needed",
+    "For decoration"
+   ],
+   "a": 1,
+   "e": "Correct answer: To register the document and find it.",
+   "t": 2
+  },
+  {
+   "q": "Where does the head of a delegation usually sit in negotiations?",
+   "o": [
+    "At the very edge",
+    "In the centre",
+    "By the door",
+    "In a separate room"
+   ],
+   "a": 1,
+   "e": "Correct answer: In the centre.",
+   "t": 4
+  },
+  {
+   "q": "What should a text for a leader be like?",
+   "o": [
+    "Short and with a conclusion",
+    "As long as possible",
+    "Figures only",
+    "Only without tables"
+   ],
+   "a": 0,
+   "e": "Correct answer: Short and with a conclusion.",
+   "t": 3
+  },
+  {
+   "q": "How is a note verbale authenticated?",
+   "o": [
+    "With a fingerprint",
+    "With a seal and initials",
+    "It is not authenticated",
+    "The ambassador's full signature is required"
+   ],
+   "a": 1,
+   "e": "Correct answer: With a seal and initials.",
+   "t": 1
+  },
+  {
+   "q": "What is suitable for testing an idea carefully?",
+   "o": [
+    "A non-paper",
+    "An ultimatum",
+    "A communiqué",
+    "An instrument of ratification"
+   ],
+   "a": 0,
+   "e": "Correct answer: A non-paper.",
+   "t": 1
+  },
+  {
+   "q": "How is an unconfirmed report written?",
+   "o": [
+    "With no source at all",
+    "In capital letters",
+    "As a fact",
+    "Marked “according to the press”"
+   ],
+   "a": 3,
+   "e": "Correct answer: Marked “according to the press”.",
+   "t": 3
+  },
+  {
+   "q": "What is the risk of writing about several matters in one note?",
+   "o": [
+    "The note is acted on faster",
+    "Respect grows",
+    "The reply will be confused",
+    "Nothing"
+   ],
+   "a": 2,
+   "e": "Correct answer: The reply will be confused.",
+   "t": 2
+  },
+  {
+   "q": "What is the right way to learn the host's custom?",
+   "o": [
+    "By asking the protocol department",
+    "By guessing",
+    "From films",
+    "From a joke"
+   ],
+   "a": 0,
+   "e": "Correct answer: By asking the protocol department.",
+   "t": 4
+  },
+  {
+   "q": "Which document has no heading or signature?",
+   "o": [
+    "A non-paper",
+    "A personal note",
+    "A letter of credence",
+    "A treaty"
+   ],
+   "a": 0,
+   "e": "Correct answer: A non-paper.",
+   "t": 1
+  },
+  {
+   "q": "What do fewer warm words in a note of protest mean?",
+   "o": [
+    "A signal: the degree of displeasure",
+    "Haste",
+    "A mistake",
+    "A flaw in the translation"
+   ],
+   "a": 0,
+   "e": "Correct answer: A signal: the degree of displeasure.",
+   "t": 2
+  },
+  {
+   "q": "Where do you learn the dress code?",
+   "o": [
+    "From the invitation",
+    "From the weather",
+    "From a newspaper",
+    "From nowhere"
+   ],
+   "a": 0,
+   "e": "Correct answer: From the invitation.",
+   "t": 4
+  }
+ ],
+ "final": [
+  {
+   "q": "What does “on the record” mean?",
+   "o": [
+    "The words are kept secret",
+    "The words may be quoted by name",
+    "The document will be lost",
+    "Only music is recorded"
+   ],
+   "a": 1,
+   "e": "Correct answer: The words may be quoted by name.",
+   "t": 7
+  },
+  {
+   "q": "How does a delegate speak?",
+   "o": [
+    "As a journalist",
+    "Only as “I”",
+    "In the name of another state",
+    "In the name of “the delegation of Uzbekistan”"
+   ],
+   "a": 3,
+   "e": "Correct answer: In the name of “the delegation of Uzbekistan”.",
+   "t": 6
+  },
+  {
+   "q": "What stands at the end of a note?",
+   "o": [
+    "A picture",
+    "A price",
+    "City, date, seal and initials",
+    "A list of phone numbers"
+   ],
+   "a": 2,
+   "e": "Correct answer: City, date, seal and initials.",
+   "t": 2
+  },
+  {
+   "q": "How many main messages is it advised to prepare before an interview?",
+   "o": [
+    "30",
+    "15",
+    "0",
+    "3"
+   ],
+   "a": 3,
+   "e": "Correct answer: 3.",
+   "t": 7
+  },
+  {
+   "q": "What is the mark of a good delegate?",
+   "o": [
+    "Letting no one speak",
+    "The loudest voice",
+    "Uniting the majority around a draft",
+    "Disrupting the agenda"
+   ],
+   "a": 2,
+   "e": "Correct answer: Uniting the majority around a draft.",
+   "t": 6
+  },
+  {
+   "q": "What do square brackets mean?",
+   "o": [
+    "That it is secret",
+    "That the text is not yet agreed",
+    "The translation",
+    "That the text is approved"
+   ],
+   "a": 1,
+   "e": "Correct answer: That the text is not yet agreed.",
+   "t": 5
+  },
+  {
+   "q": "What is a “letter of credence”?",
+   "o": [
+    "A visa",
+    "A letter of credence",
+    "A letter of recall",
+    "A note verbale"
+   ],
+   "a": 1,
+   "e": "Correct answer: A letter of credence.",
+   "t": 8
+  },
+  {
+   "q": "What does “shall” express in a treaty?",
+   "o": [
+    "A question",
+    "A recommendation",
+    "A doubt",
+    "An obligation"
+   ],
+   "a": 3,
+   "e": "Correct answer: An obligation.",
+   "t": 8
+  },
+  {
+   "q": "To whom is an “exequatur” given?",
+   "o": [
+    "To a journalist",
+    "To a judge",
+    "To an ambassador",
+    "To the head of a consular post"
+   ],
+   "a": 3,
+   "e": "Correct answer: To the head of a consular post.",
+   "t": 8
+  },
+  {
+   "q": "What is the right way to learn the host's custom?",
+   "o": [
+    "By asking the protocol department",
+    "By guessing",
+    "From films",
+    "From a joke"
+   ],
+   "a": 0,
+   "e": "Correct answer: By asking the protocol department.",
+   "t": 4
+  },
+  {
+   "q": "Why is a second independent source needed?",
+   "o": [
+    "To make the text longer",
+    "To confirm the information",
+    "For decoration",
+    "They are not needed"
+   ],
+   "a": 1,
+   "e": "Correct answer: To confirm the information.",
+   "t": 3
+  },
+  {
+   "q": "What does BATNA mean?",
+   "o": [
+    "The cover of a treaty",
+    "The best alternative to an agreement",
+    "The first offer",
+    "An interpreter's mistake"
+   ],
+   "a": 1,
+   "e": "Correct answer: The best alternative to an agreement.",
+   "t": 5
+  },
+  {
+   "q": "What is the diplomatic form of “this is nonsense”?",
+   "o": [
+    "“A funny proposal”",
+    "“You are mistaken”",
+    "“No answer”",
+    "“Is unable to agree with this view”"
+   ],
+   "a": 3,
+   "e": "Correct answer: “Is unable to agree with this view”.",
+   "t": 2
+  },
+  {
+   "q": "What is the text on an official page like?",
+   "o": [
+    "Emotional and hasty",
+    "Ironic",
+    "Without a source",
+    "Short and checked"
+   ],
+   "a": 3,
+   "e": "Correct answer: Short and checked.",
+   "t": 7
+  },
+  {
+   "q": "Which statement is a fact?",
+   "o": [
+    "“The agreement was signed on 5 March”",
+    "“This is a bad decision”",
+    "“They were probably offended”",
+    "“The agreement may be useless”"
+   ],
+   "a": 0,
+   "e": "Correct answer: “The agreement was signed on 5 March”.",
+   "t": 3
+  },
+  {
+   "q": "What is the best answer to a question you do not know?",
+   "o": [
+    "Offering a guess",
+    "Mocking the topic",
+    "“I will check and let you know”",
+    "Blaming the journalist"
+   ],
+   "a": 2,
+   "e": "Correct answer: “I will check and let you know”.",
+   "t": 7
+  },
+  {
+   "q": "Whom is a communiqué meant for?",
+   "o": [
+    "Only customs",
+    "Only the ambassador",
+    "Only a court",
+    "The public"
+   ],
+   "a": 3,
+   "e": "Correct answer: The public.",
+   "t": 1
+  },
+  {
+   "q": "How is a note verbale authenticated?",
+   "o": [
+    "With a fingerprint",
+    "With a seal and initials",
+    "It is not authenticated",
+    "The ambassador's full signature is required"
+   ],
+   "a": 1,
+   "e": "Correct answer: With a seal and initials.",
+   "t": 1
+  },
+  {
+   "q": "What is the job of the closing formula?",
+   "o": [
+    "To express respect once more",
+    "To make a new demand",
+    "To cancel the deadline",
+    "To ask for money"
+   ],
+   "a": 0,
+   "e": "Correct answer: To express respect once more.",
+   "t": 2
+  },
+  {
+   "q": "What is the drawback of the phrase “no comment”?",
+   "o": [
+    "Very long",
+    "It is not translated",
+    "It sounds as if something is being hidden",
+    "It has no drawback"
+   ],
+   "a": 2,
+   "e": "Correct answer: It sounds as if something is being hidden.",
+   "t": 7
+  },
+  {
+   "q": "What is the Russian for “ceasefire”?",
+   "o": [
+    "Прекращение огня",
+    "Посредничество",
+    "Поддержание мира",
+    "Соглашение"
+   ],
+   "a": 0,
+   "e": "Correct answer: Прекращение огня.",
+   "t": 8
+  },
+  {
+   "q": "What is a bridging phrase for?",
+   "o": [
+    "To replace the interpreter",
+    "To return to the main message",
+    "To stop the interview",
+    "To pass the time"
+   ],
+   "a": 1,
+   "e": "Correct answer: To return to the main message.",
+   "t": 7
+  },
+  {
+   "q": "What does the preamble explain?",
+   "o": [
+    "Why the resolution was written",
+    "The budget table",
+    "The number of votes",
+    "The authors' address"
+   ],
+   "a": 0,
+   "e": "Correct answer: Why the resolution was written.",
+   "t": 6
+  },
+  {
+   "q": "How are flags displayed?",
+   "o": [
+    "In any way",
+    "The same size and at the same height",
+    "The rich state's flag is higher",
+    "The host's flag is twice as large"
+   ],
+   "a": 1,
+   "e": "Correct answer: The same size and at the same height.",
+   "t": 4
+  },
+  {
+   "q": "What is the person acting for an absent ambassador called in English?",
+   "o": [
+    "Honorary consul",
+    "Observer",
+    "Rapporteur",
+    "Chargé d’affaires ad interim"
+   ],
+   "a": 3,
+   "e": "Correct answer: Chargé d’affaires ad interim.",
+   "t": 8
+  },
+  {
+   "q": "What is the most important stage of a negotiation?",
+   "o": [
+    "Saying goodbye",
+    "Taking photographs",
+    "Preparation",
+    "The reception"
+   ],
+   "a": 2,
+   "e": "Correct answer: Preparation.",
+   "t": 5
+  },
+  {
+   "q": "When are amendments made?",
+   "o": [
+    "Before the agenda",
+    "After the vote",
+    "When the draft is ready, before the vote",
+    "Never"
+   ],
+   "a": 2,
+   "e": "Correct answer: When the draft is ready, before the vote.",
+   "t": 6
+  },
+  {
+   "q": "Which is an example of an objective criterion?",
+   "o": [
+    "Mood",
+    "Loudness of voice",
+    "A market price",
+    "The size of a delegation"
+   ],
+   "a": 2,
+   "e": "Correct answer: A market price.",
+   "t": 5
+  },
+  {
+   "q": "What does a mediator do?",
+   "o": [
+    "Defends one side",
+    "Makes a binding decision",
+    "Helps to reach agreement",
+    "Punishes"
+   ],
+   "a": 2,
+   "e": "Correct answer: Helps to reach agreement.",
+   "t": 5
+  },
+  {
+   "q": "Who are the authors of “Getting to Yes”?",
+   "o": [
+    "Kissinger and Nixon",
+    "Fisher and Ury",
+    "Morgenthau and Waltz",
+    "Metternich and Talleyrand"
+   ],
+   "a": 1,
+   "e": "Correct answer: Fisher and Ury.",
+   "t": 5
+  }
+ ]
+}

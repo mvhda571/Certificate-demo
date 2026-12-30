@@ -1,0 +1,900 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Konstitutsiyaning 17-moddasida nechta prinsip nomma-nom sanalgan?",
+    "o": [
+     "10",
+     "12",
+     "3",
+     "6"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 6."
+   },
+   {
+    "q": "Ittifoq tuzish va undan chiqish qaysi moddada?",
+    "o": [
+     "18",
+     "55",
+     "109",
+     "15"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 18."
+   },
+   {
+    "q": "Xalqaro shartnomaning qonunga nisbati qaysi moddada?",
+    "o": [
+     "18",
+     "15",
+     "23",
+     "95"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 15."
+   },
+   {
+    "q": "Qaysi prinsip 17-moddada yo‘q?",
+    "o": [
+     "Chegaralar buzilmasligi",
+     "Neytral davlat maqomi",
+     "Suveren tenglik",
+     "Hududiy yaxlitlik"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Neytral davlat maqomi."
+   },
+   {
+    "q": "23-modda kim haqida g‘amxo‘rlikni aytadi?",
+    "o": [
+     "Elchilar farzandlari",
+     "Xorijda yashayotgan vatandoshlar",
+     "Chet el investorlari",
+     "Sayyohlar"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Xorijda yashayotgan vatandoshlar."
+   },
+   {
+    "q": "18-moddaga ko‘ra tashqi siyosat qanday?",
+    "o": [
+     "Tinchliksevar",
+     "Hujumkor",
+     "Betaraf maqomli",
+     "Yakkalangan"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Tinchliksevar."
+   },
+   {
+    "q": "Shartnoma qoidasi qachon qo‘llanadi?",
+    "o": [
+     "Hech qachon",
+     "Faqat sud so‘rasa",
+     "Qonunda boshqacha qoida bo‘lsa",
+     "Faqat urushda"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Qonunda boshqacha qoida bo‘lsa."
+   },
+   {
+    "q": "Ittifoqqa kirishda nima hisobga olinadi?",
+    "o": [
+     "Xalqning manfaati, farovonligi va xavfsizligi",
+     "Faqat hudud kattaligi",
+     "Faqat savdo hajmi",
+     "Faqat til yaqinligi"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Xalqning manfaati, farovonligi va xavfsizligi."
+   },
+   {
+    "q": "Butun hududda oliy yuridik kuch nimaga ega?",
+    "o": [
+     "Konstitutsiyaga",
+     "Elchixona notasiga",
+     "Vazirlik buyrug‘iga",
+     "Hukumat qaroriga"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Konstitutsiyaga."
+   },
+   {
+    "q": "“Nizolarni tinch yo‘l bilan hal etish” qayerda yozilgan?",
+    "o": [
+     "133-moddada",
+     "17-moddada",
+     "1-moddada",
+     "65-moddada"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 17-moddada."
+   }
+  ],
+  "2": [
+   {
+    "q": "O‘zbekiston elchisini Konstitutsiyaga ko‘ra kim tayinlaydi?",
+    "o": [
+     "Tashqi ishlar vaziri",
+     "Senat",
+     "Bosh vazir",
+     "Qonunchilik palatasi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Senat."
+   },
+   {
+    "q": "Elchilikka nomzodni Senatga kim taqdim etadi?",
+    "o": [
+     "Bosh vazir",
+     "Senat raisi",
+     "Bosh prokuror",
+     "Prezident"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Prezident."
+   },
+   {
+    "q": "Xalqaro shartnomani kim ratifikatsiya qiladi?",
+    "o": [
+     "Tashqi ishlar vazirligi",
+     "Oliy sud",
+     "Vazirlar Mahkamasi",
+     "Oliy Majlis palatalari"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Oliy Majlis palatalari."
+   },
+   {
+    "q": "Shartnomaning Konstitutsiyaga mosligini kim aniqlaydi?",
+    "o": [
+     "Adliya vazirligi",
+     "Konstitutsiyaviy sud",
+     "Hisob palatasi",
+     "Oliy sud"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Konstitutsiyaviy sud."
+   },
+   {
+    "q": "Chet el elchisi yorliqni kimga topshiradi?",
+    "o": [
+     "Bosh vazirga",
+     "Senat raisiga",
+     "Prezidentga",
+     "Toshkent hokimiga"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Prezidentga."
+   },
+   {
+    "q": "Senat elchilar bilan yana nima qiladi?",
+    "o": [
+     "Ularga viza beradi",
+     "Ularni sudlaydi",
+     "Ularga ekzekvatura beradi",
+     "Hisobotini eshitadi"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Hisobotini eshitadi."
+   },
+   {
+    "q": "Agreman qaysi bosqichda so‘raladi?",
+    "o": [
+     "Yorliq topshirilgach",
+     "Elchi qaytgach",
+     "Bir yildan keyin",
+     "Elchi yuborilishidan oldin"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Elchi yuborilishidan oldin."
+   },
+   {
+    "q": "Denonsatsiya nima?",
+    "o": [
+     "Shartnomani tarjima qilish",
+     "Elchi tayinlash",
+     "Shartnomadan chiqish",
+     "Viza bekor qilish"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Shartnomadan chiqish."
+   },
+   {
+    "q": "Prezidentning elchilarga oid vakolati qaysi moddada?",
+    "o": [
+     "109",
+     "133",
+     "17",
+     "55"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 109."
+   },
+   {
+    "q": "Tashqi siyosatning asosiy yo‘nalishlarini belgilash qaysi moddada?",
+    "o": [
+     "18",
+     "23",
+     "93",
+     "15"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 93."
+   }
+  ],
+  "3": [
+   {
+    "q": "Konsullik ustavi qaysi qonun bilan tasdiqlangan?",
+    "o": [
+     "O‘RQ-330",
+     "O‘RQ-517",
+     "O‘RQ-683",
+     "O‘RQ-518"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: O‘RQ-517."
+   },
+   {
+    "q": "Xalqaro shartnomalar haqidagi amaldagi qonun yili?",
+    "o": [
+     "2023",
+     "1992",
+     "1995",
+     "2019"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 2019."
+   },
+   {
+    "q": "Konsullik ustavida nechta modda bor?",
+    "o": [
+     "41",
+     "53",
+     "79",
+     "111"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 41."
+   },
+   {
+    "q": "Eng yuqori daraja qaysi?",
+    "o": [
+     "Bosh konsullik",
+     "Konsullik agentligi",
+     "Konsullik",
+     "Vitse-konsullik"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Bosh konsullik."
+   },
+   {
+    "q": "Chet elda pasport yo‘qolsa, konsul nima beradi?",
+    "o": [
+     "Yangi fuqarolik",
+     "Qaytish uchun vaqtinchalik hujjat",
+     "Hech narsa",
+     "Mezbon davlat pasporti"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Qaytish uchun vaqtinchalik hujjat."
+   },
+   {
+    "q": "Odam savdosi qurboniga qaytish hujjati qanday beriladi?",
+    "o": [
+     "Yig‘im olinmasdan",
+     "Berilmaydi",
+     "Ikki baravar yig‘im bilan",
+     "Faqat sud qarori bilan"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Yig‘im olinmasdan."
+   },
+   {
+    "q": "Muassasa boshlig‘i ishlashi uchun mezbon davlatdan nima kerak?",
+    "o": [
+     "Ratifikatsiya",
+     "Agreman notasi",
+     "Fuqarolik",
+     "Ekzekvatura"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Ekzekvatura."
+   },
+   {
+    "q": "Konsullik mansabdori kim bo‘lishi kerak?",
+    "o": [
+     "Istalgan odam",
+     "O‘zbekiston fuqarosi",
+     "Mezbon davlat fuqarosi",
+     "Faqat advokat"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: O‘zbekiston fuqarosi."
+   },
+   {
+    "q": "Faxriy konsul haqida qaysi gap to‘g‘ri?",
+    "o": [
+     "Faqat diplomat bo‘ladi",
+     "Chet el fuqarosi ham bo‘lishi mumkin",
+     "Davlatdan maosh oladi",
+     "Elchini tayinlaydi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Chet el fuqarosi ham bo‘lishi mumkin."
+   },
+   {
+    "q": "Konsul nimani qila olmaydi?",
+    "o": [
+     "Notarial harakatni",
+     "FHDY qaydini",
+     "Mezbon davlat sudi hukmini bekor qilishni",
+     "Hibsdagi fuqaro bilan uchrashishni"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Mezbon davlat sudi hukmini bekor qilishni."
+   }
+  ],
+  "4": [
+   {
+    "q": "Klavixo qaysi davlat elchisi?",
+    "o": [
+     "Venetsiya",
+     "Fransiya",
+     "Kastiliya",
+     "Angliya"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Kastiliya."
+   },
+   {
+    "q": "Abdurazzoq Samarqandiy qayerga elchi bo‘lgan?",
+    "o": [
+     "Xitoyga",
+     "Hindistonga",
+     "Misrga",
+     "Fransiyaga"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Hindistonga."
+   },
+   {
+    "q": "Amir Temur 1402-yilda qaysi qirolga maktub yozgan?",
+    "o": [
+     "Lyudovik XIV",
+     "Filipp II",
+     "Karl VI",
+     "Genrix VIII"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Karl VI."
+   },
+   {
+    "q": "Afrosiyob devoriy rasmi qaysi asrga oid?",
+    "o": [
+     "VII asr",
+     "XV asr",
+     "XIX asr",
+     "XII asr"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: VII asr."
+   },
+   {
+    "q": "G‘iyosiddin Naqqosh qaysi safarni yozib qoldirgan?",
+    "o": [
+     "Xitoyga elchilik safarini",
+     "Makkaga hajni",
+     "Moskvaga safarni",
+     "Hindistonga yurishni"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Xitoyga elchilik safarini."
+   },
+   {
+    "q": "Temurning 1402-yilgi maktubida asosiy taklif?",
+    "o": [
+     "Savdogarlarning erkin qatnovi",
+     "Harbiy ittifoqqa majburlash",
+     "Yagona til",
+     "Hududni bo‘lish"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Savdogarlarning erkin qatnovi."
+   },
+   {
+    "q": "Klavixoni yuborgan qirol?",
+    "o": [
+     "Fernando II",
+     "Karl VI",
+     "Genrix IV",
+     "Enrike III"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Enrike III."
+   },
+   {
+    "q": "Klavixo asari bugun nima uchun muhim?",
+    "o": [
+     "Dengiz xaritasi",
+     "Xitoy qonunlari to‘plami",
+     "Ingliz tili lug‘ati",
+     "Temur davri Samarqandi haqida manba"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Temur davri Samarqandi haqida manba."
+   },
+   {
+    "q": "Xitoyga elchilik qachon bo‘lgan?",
+    "o": [
+     "1526–1530",
+     "1403–1406",
+     "1419–1422",
+     "1442–1445"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 1419–1422."
+   },
+   {
+    "q": "Bu elchilarning umumiy fazilati nima?",
+    "o": [
+     "Hammasi harbiy bo‘lgan",
+     "Hammasi savdogar bo‘lgan",
+     "Hammasi bir yilda borgan",
+     "Yozma hisobot qoldirgan"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Yozma hisobot qoldirgan."
+   }
+  ],
+  "5": [
+   {
+    "q": "O‘zbekiston BMTga qachon a’zo bo‘lgan?",
+    "o": [
+     "1991-yil 1-sentabr",
+     "1992-yil 8-dekabr",
+     "1993-yil 24-oktabr",
+     "1992-yil 2-mart"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 1992-yil 2-mart."
+   },
+   {
+    "q": "Mustaqillikni birinchi bo‘lib kim tan oldi?",
+    "o": [
+     "Xitoy",
+     "Turkiya",
+     "AQSH",
+     "Yaponiya"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Turkiya."
+   },
+   {
+    "q": "SHHTda 2026-yil dekabr holatiga nechta a’zo bor?",
+    "o": [
+     "8",
+     "6",
+     "15",
+     "10"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 10."
+   },
+   {
+    "q": "O‘zbekiston Turkiy kengashga qachon a’zo bo‘ldi?",
+    "o": [
+     "2019",
+     "2001",
+     "1992",
+     "2009"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 2019."
+   },
+   {
+    "q": "Mustaqillik qachon e’lon qilingan?",
+    "o": [
+     "1992-yil 2-mart",
+     "1991-yil 26-dekabr",
+     "1991-yil 31-avgust",
+     "1990-yil 20-iyun"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 1991-yil 31-avgust."
+   },
+   {
+    "q": "SHHTga 2024-yilda qo‘shilgan davlat?",
+    "o": [
+     "Belarus",
+     "Afg‘oniston",
+     "Mo‘g‘uliston",
+     "Turkiya"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Belarus."
+   },
+   {
+    "q": "Mintaqaviy aksilterror tuzilmasi qaysi tashkilotniki?",
+    "o": [
+     "SHHT",
+     "YXHT",
+     "MDH",
+     "EKO"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: SHHT."
+   },
+   {
+    "q": "Qaysi davlat SHHT a’zosi emas?",
+    "o": [
+     "Tojikiston",
+     "Pokiston",
+     "Turkmaniston",
+     "Eron"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Turkmaniston."
+   },
+   {
+    "q": "YXHT qaysi jarayondan o‘sib chiqqan?",
+    "o": [
+     "Bandung konferensiyasidan",
+     "Bretton-Vudsdan",
+     "Vena kongressidan",
+     "Xelsinki jarayonidan"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Xelsinki jarayonidan."
+   },
+   {
+    "q": "O‘zbekiston KXShT a’zoligini qachon to‘xtatgan?",
+    "o": [
+     "2012",
+     "2019",
+     "1992",
+     "2001"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 2012."
+   }
+  ],
+  "6": [
+   {
+    "q": "Maslahat uchrashuvlari qaysi yilda boshlangan?",
+    "o": [
+     "2012",
+     "2021",
+     "2018",
+     "2006"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 2018."
+   },
+   {
+    "q": "2025-yilgi yettinchi uchrashuv qayerda o‘tdi?",
+    "o": [
+     "Ostonada",
+     "Dushanbeda",
+     "Toshkentda",
+     "Avazada"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Toshkentda."
+   },
+   {
+    "q": "Yadrosiz zona shartnomasi qachon kuchga kirgan?",
+    "o": [
+     "2009",
+     "1993",
+     "2006",
+     "2018"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 2009."
+   },
+   {
+    "q": "Uchinchi uchrashuv qayerda bo‘lgan?",
+    "o": [
+     "Cho‘lponotada",
+     "Avazada",
+     "Toshkentda",
+     "Bishkekda"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Avazada."
+   },
+   {
+    "q": "O‘zbekiston Markaziy Osiyoning nechta davlati bilan chegaradosh?",
+    "o": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 4."
+   },
+   {
+    "q": "C5+1 dagi “1” kim?",
+    "o": [
+     "Hindiston",
+     "AQSH",
+     "Xitoy",
+     "Turkiya"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: AQSH."
+   },
+   {
+    "q": "Yadrosiz zona g‘oyasini O‘zbekiston qachon BMTda aytgan?",
+    "o": [
+     "2006",
+     "2001",
+     "1993",
+     "2017"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 1993."
+   },
+   {
+    "q": "2022-yilda Cho‘lponotada nima imzoga taqdim etildi?",
+    "o": [
+     "Orol konvensiyasi",
+     "Yadrosiz zona shartnomasi",
+     "Do‘stlik va hamkorlik shartnomasi",
+     "Umumiy valyuta bitimi"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Do‘stlik va hamkorlik shartnomasi."
+   },
+   {
+    "q": "Uchrashuvlar g‘oyasi qayerda ilgari surilgan?",
+    "o": [
+     "SHHT sammitida",
+     "BMT Bosh Assambleyasida",
+     "Davosda",
+     "Vena kongressida"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: BMT Bosh Assambleyasida."
+   },
+   {
+    "q": "Bu yo‘nalish O‘zbekiston uchun qanday?",
+    "o": [
+     "Ustuvor",
+     "Yopiq",
+     "Ikkilamchi",
+     "Vaqtincha"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Ustuvor."
+   }
+  ],
+  "7": [
+   {
+    "q": "Orolni qutqarish xalqaro jamg‘armasi yili?",
+    "o": [
+     "2018",
+     "1985",
+     "2006",
+     "1993"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 1993."
+   },
+   {
+    "q": "2021-yilgi BMT rezolyutsiyasi nima haqida?",
+    "o": [
+     "Afg‘onistonga sanksiya",
+     "Orolbo‘yini ekologik innovatsiya hududi deb e’lon qilish",
+     "Yadro sinovi",
+     "Yangi a’zo qabul qilish"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Orolbo‘yini ekologik innovatsiya hududi deb e’lon qilish."
+   },
+   {
+    "q": "Qaysi davlatlarga ko‘proq sug‘orish suvi kerak?",
+    "o": [
+     "Hech kimga",
+     "Quyi oqimdagilarga",
+     "Yuqori oqimdagilarga",
+     "Dengiz bo‘yidagilarga"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Quyi oqimdagilarga."
+   },
+   {
+    "q": "Gumanitar yuk markazi qaysi shaharda?",
+    "o": [
+     "Nukusda",
+     "Termizda",
+     "Xivada",
+     "Andijonda"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Termizda."
+   },
+   {
+    "q": "Transafg‘on temir yo‘li qaysi shaharda tugashi rejalangan?",
+    "o": [
+     "Peshovarda",
+     "Bokuda",
+     "Qashqarda",
+     "Tehronda"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Peshovarda."
+   },
+   {
+    "q": "Afg‘oniston bo‘yicha Toshkent konferensiyasi qachon bo‘lgan?",
+    "o": [
+     "2001-yil iyun",
+     "2018-yil mart",
+     "2024-yil avgust",
+     "1992-yil fevral"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 2018-yil mart."
+   },
+   {
+    "q": "Suv resurslari haqidagi besh davlat bitimi qayerda imzolangan?",
+    "o": [
+     "Nukusda",
+     "Olmaotada",
+     "Jenevada",
+     "Moskvada"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Olmaotada."
+   },
+   {
+    "q": "Transchegaraviy daryo nima?",
+    "o": [
+     "Faqat chegarada oqadigan daryo",
+     "Dengizga quyilmaydigan daryo",
+     "Sun’iy kanal",
+     "Bir necha davlat hududidan oqadigan daryo"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Bir necha davlat hududidan oqadigan daryo."
+   },
+   {
+    "q": "Janubiy yo‘lning asosiy foydasi?",
+    "o": [
+     "Kamroq savdo",
+     "Yangi til",
+     "Dengiz portlariga chiqish",
+     "Sovuq iqlim"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Dengiz portlariga chiqish."
+   },
+   {
+    "q": "Suv nizosida diplomat avval nimani izlaydi?",
+    "o": [
+     "Kim balandroq gapirishini",
+     "Jazo chorasini",
+     "Kechikish yo‘lini",
+     "Taraflarning haqiqiy manfaatini"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Taraflarning haqiqiy manfaatini."
+   }
+  ],
+  "8": [
+   {
+    "q": "O‘zbekiston JSTga qachon ariza bergan?",
+    "o": [
+     "1994",
+     "2015",
+     "2023",
+     "2001"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1994."
+   },
+   {
+    "q": "Yevropa Ittifoqi bilan yangi bitim qayerda imzolangan?",
+    "o": [
+     "Bryusselda",
+     "Parijda",
+     "Jenevada",
+     "Toshkentda"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Bryusselda."
+   },
+   {
+    "q": "U qaysi yilgi bitim o‘rniga kelishi kerak?",
+    "o": [
+     "1996",
+     "2012",
+     "1991",
+     "2006"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1996."
+   },
+   {
+    "q": "Milliy rejim nima?",
+    "o": [
+     "Yagona valyuta",
+     "Chet el tovariga mahalliy tovardek munosabat",
+     "Importni to‘xtatish",
+     "Faqat eksportga ruxsat"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Chet el tovariga mahalliy tovardek munosabat."
+   },
+   {
+    "q": "Antidemping boji nimaga qarshi?",
+    "o": [
+     "Juda past narxda sotishga",
+     "Eksportga",
+     "Yuqori sifatga",
+     "Turizmga"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Juda past narxda sotishga."
+   },
+   {
+    "q": "O‘rta yo‘lak qaysi dengiz orqali o‘tadi?",
+    "o": [
+     "Shimoliy",
+     "Qizil",
+     "Kaspiy",
+     "Boltiq"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Kaspiy."
+   },
+   {
+    "q": "“Ikki karra dengizga chiqa olmaydigan” nima degani?",
+    "o": [
+     "Ikkita dengizi bor",
+     "Ikki marta kengroq",
+     "Dengizga chiqish uchun kamida ikki davlatdan o‘tish kerak",
+     "Ikki porti yopiq"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Dengizga chiqish uchun kamida ikki davlatdan o‘tish kerak."
+   },
+   {
+    "q": "JSTning foydasi qaysi?",
+    "o": [
+     "Umumiy fuqarolik",
+     "Savdo nizolarini hal etish mexanizmi",
+     "Harbiy himoya",
+     "Bepul energiya"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Savdo nizolarini hal etish mexanizmi."
+   },
+   {
+    "q": "Iqtisodiy diplomatiyaga nima kirmaydi?",
+    "o": [
+     "Investor topish",
+     "Ko‘rgazma tashkil qilish",
+     "Bozor tahlili",
+     "Jinoyat ishini tergov qilish"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Jinoyat ishini tergov qilish."
+   },
+   {
+    "q": "Bitim to‘liq kuchga kirishi uchun odatda nima kerak?",
+    "o": [
+     "Ratifikatsiya",
+     "Yangi elchi",
+     "Marosim",
+     "Matbuot xabari"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Ratifikatsiya."
+   }
+  ]
+ }
+}

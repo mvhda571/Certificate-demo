@@ -1,0 +1,1124 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Xalqaro huquq manbalari qaysi hujjatda sanalgan?",
+    "o": [
+     "BMT Nizomining 2-moddasida",
+     "Rim Statutida",
+     "Xalqaro sud Statutining 38-moddasida",
+     "Umumjahon deklaratsiyasida"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Xalqaro sud Statutining 38-moddasida."
+   },
+   {
+    "q": "“Opinio juris” nimani bildiradi?",
+    "o": [
+     "Shartnomaga qo‘yilgan imzo",
+     "Davlat rahbarining fikri",
+     "Amaliyot huquqan majburiy degan ishonch",
+     "Sud qarori ustidan shikoyat"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Amaliyot huquqan majburiy degan ishonch."
+   },
+   {
+    "q": "Qaysi biri jus cogens normasiga misol?",
+    "o": [
+     "Viza tartibi",
+     "Bojxona tarifi",
+     "Genotsid taqiqi",
+     "Bayroq o‘lchami"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Genotsid taqiqi."
+   },
+   {
+    "q": "Sud qarorlari 38-moddada qanday o‘rin tutadi?",
+    "o": [
+     "Umuman sanalmagan",
+     "Yagona manba",
+     "Yordamchi vosita",
+     "Eng oliy manba"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Yordamchi vosita."
+   },
+   {
+    "q": "Erga omnes majburiyat kimning oldida?",
+    "o": [
+     "Faqat ikki taraf",
+     "Butun xalqaro hamjamiyat",
+     "Faqat qo‘shni davlat",
+     "Faqat BMT Kotibiyati"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Butun xalqaro hamjamiyat."
+   },
+   {
+    "q": "Yumshoq huquqqa odatda nima kiradi?",
+    "o": [
+     "Xavfsizlik Kengashining majburiy qarori",
+     "Jus cogens normalari",
+     "Deklaratsiya va tavsiyalar",
+     "Ratifikatsiya qilingan shartnoma"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Deklaratsiya va tavsiyalar."
+   },
+   {
+    "q": "Bosh Assambleya rezolyutsiyasi odatda qanday kuchga ega?",
+    "o": [
+     "Sud hukmi",
+     "Tavsiya",
+     "Shartnoma",
+     "Majburiy qaror"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Tavsiya."
+   },
+   {
+    "q": "Umumjahon deklaratsiyasi qabul qilingan yil?",
+    "o": [
+     "1945",
+     "1966",
+     "1948",
+     "1919"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 1948."
+   },
+   {
+    "q": "Odat paydo bo‘lishi uchun amaliyotdan tashqari nima kerak?",
+    "o": [
+     "Uni huquq deb tan olish",
+     "BMT Bosh kotibining roziligi",
+     "Yozma shartnoma",
+     "Referendum"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Uni huquq deb tan olish."
+   },
+   {
+    "q": "Ikki davlat jus cogensga zid shartnoma tuzsa, u qanday bo‘ladi?",
+    "o": [
+     "Bir yildan keyin kuchga kiradi",
+     "To‘liq kuchda",
+     "Faqat tavsiya",
+     "Haqiqiy emas"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Haqiqiy emas."
+   }
+  ],
+  "2": [
+   {
+    "q": "Montevideo konvensiyasi qaysi yilda qabul qilingan?",
+    "o": [
+     "1933",
+     "1919",
+     "1945",
+     "1961"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1933."
+   },
+   {
+    "q": "Qaysi biri Montevideo belgilariga kirmaydi?",
+    "o": [
+     "Hukumat",
+     "Aniq hudud",
+     "Doimiy aholi",
+     "BMTga a’zolik"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: BMTga a’zolik."
+   },
+   {
+    "q": "Konstitutiv nazariyaga ko‘ra davlat qachon subyekt bo‘ladi?",
+    "o": [
+     "Saylov o‘tkazganda",
+     "Bayroq qabul qilganda",
+     "Aholisi bo‘lganda",
+     "Boshqalar tan olganda"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Boshqalar tan olganda."
+   },
+   {
+    "q": "To‘liq va rasmiy tan olish qanday ataladi?",
+    "o": [
+     "Ad referendum",
+     "Ad hok",
+     "De-fakto",
+     "De-yure"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: De-yure."
+   },
+   {
+    "q": "Uti possidetis prinsipi nimaga oid?",
+    "o": [
+     "Dengiz chuqurligiga",
+     "Bojxonaga",
+     "Elchi tayinlashga",
+     "Chegaralarni saqlashga"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Chegaralarni saqlashga."
+   },
+   {
+    "q": "Shveytsariya BMTga qachon qo‘shilgan?",
+    "o": [
+     "1992-yilda",
+     "1945-yilda",
+     "2002-yilda",
+     "1971-yilda"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 2002-yilda."
+   },
+   {
+    "q": "1978-yilgi Vena konvensiyasi nimaga oid?",
+    "o": [
+     "Shartnomalarga nisbatan vorislik",
+     "Ozon qatlami",
+     "Konsullik aloqalari",
+     "Diplomatik aloqalar"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Shartnomalarga nisbatan vorislik."
+   },
+   {
+    "q": "Davlat hududiga nima kirmaydi?",
+    "o": [
+     "Hududiy dengiz",
+     "Ichki suvlar",
+     "Ochiq dengiz",
+     "Yer osti"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Ochiq dengiz."
+   },
+   {
+    "q": "Davlatning tijorat faoliyatida immuniteti qanday?",
+    "o": [
+     "O‘zgarmaydi",
+     "Cheklanadi",
+     "Mutlaq bo‘ladi",
+     "Kuchayadi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Cheklanadi."
+   },
+   {
+    "q": "De-fakto tan olish nimani bildiradi?",
+    "o": [
+     "Tan olishni rad etish",
+     "Vaqtincha va ehtiyotkor tan olish",
+     "Urush e’lon qilish",
+     "Rasmiy va to‘liq tan olish"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Vaqtincha va ehtiyotkor tan olish."
+   }
+  ],
+  "3": [
+   {
+    "q": "Pacta sunt servanda qaysi moddada?",
+    "o": [
+     "26-modda",
+     "51-modda",
+     "2-modda",
+     "100-modda"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 26-modda."
+   },
+   {
+    "q": "27-modda nimani taqiqlaydi?",
+    "o": [
+     "Izoh bildirishni",
+     "Ichki qonunni bahona qilishni",
+     "Ratifikatsiyani",
+     "Muzokarani"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Ichki qonunni bahona qilishni."
+   },
+   {
+    "q": "Shartnomalar huquqi haqidagi Vena konvensiyasi qachon qabul qilingan?",
+    "o": [
+     "1961",
+     "1969",
+     "1963",
+     "1982"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1969."
+   },
+   {
+    "q": "U qachon kuchga kirgan?",
+    "o": [
+     "1945",
+     "1980",
+     "1991",
+     "1969"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1980."
+   },
+   {
+    "q": "Izoh (reservation) nima?",
+    "o": [
+     "Ayrim qoida ta’sirini istisno qilish",
+     "Shartnomani bekor qilish",
+     "Sudga murojaat",
+     "Yangi a’zo qabul qilish"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Ayrim qoida ta’sirini istisno qilish."
+   },
+   {
+    "q": "Qaysi holat shartnomani haqiqiy emas qiladi?",
+    "o": [
+     "Uzoq muzokara",
+     "Vakilni sotib olish",
+     "Imzo marosimi bo‘lmagani",
+     "Tilning ikki xilligi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Vakilni sotib olish."
+   },
+   {
+    "q": "Rebus sic stantibus nimaga oid?",
+    "o": [
+     "Elchining daraja olishiga",
+     "Bayroq ko‘tarishga",
+     "Vaziyatning tubdan o‘zgarishiga",
+     "Urush e’lon qilishga"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Vaziyatning tubdan o‘zgarishiga."
+   },
+   {
+    "q": "Shartnoma qayerda ro‘yxatdan o‘tkaziladi?",
+    "o": [
+     "BMT Kotibiyatida",
+     "Qizil Xochda",
+     "Xalqaro jinoiy sudda",
+     "YUNESKOda"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: BMT Kotibiyatida."
+   },
+   {
+    "q": "Shartnoma qanday sharhlanadi?",
+    "o": [
+     "Faqat kuchli davlat fikriga ko‘ra",
+     "Ovoz berish orqali",
+     "Faqat muqaddimasiga ko‘ra",
+     "Halollik bilan, so‘zlarning odatiy ma’nosiga ko‘ra"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Halollik bilan, so‘zlarning odatiy ma’nosiga ko‘ra."
+   },
+   {
+    "q": "Davlat majburiyatni uzil-kesil olishining odatiy yo‘li?",
+    "o": [
+     "Agreman",
+     "Muzokara",
+     "Matbuot anjumani",
+     "Ratifikatsiya"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Ratifikatsiya."
+   }
+  ],
+  "4": [
+   {
+    "q": "Davlat javobgarligi moddalari qaysi yilda tayyorlangan?",
+    "o": [
+     "1969",
+     "2001",
+     "1945",
+     "1982"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 2001."
+   },
+   {
+    "q": "Ularni kim tayyorlagan?",
+    "o": [
+     "Xalqaro jinoiy sud",
+     "Xavfsizlik Kengashi",
+     "YUNESKO",
+     "BMT Xalqaro huquq komissiyasi"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: BMT Xalqaro huquq komissiyasi."
+   },
+   {
+    "q": "Pul bilan qoplash qanday ataladi?",
+    "o": [
+     "Satisfaksiya",
+     "Kompensatsiya",
+     "Restitutsiya",
+     "Retorsiya"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Kompensatsiya."
+   },
+   {
+    "q": "Uzr so‘rash qaysi shaklga kiradi?",
+    "o": [
+     "Restitutsiya",
+     "Kompensatsiya",
+     "Fors-major",
+     "Satisfaksiya"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Satisfaksiya."
+   },
+   {
+    "q": "Qarshi chora qanday bo‘lishi kerak?",
+    "o": [
+     "Qurolli",
+     "Mutanosib",
+     "Maxfiy",
+     "Cheksiz"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Mutanosib."
+   },
+   {
+    "q": "Elchini maslahat uchun chaqirib olish nimaga misol?",
+    "o": [
+     "Tajovuz",
+     "Retorsiya",
+     "Intervensiya",
+     "Restitutsiya"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Retorsiya."
+   },
+   {
+    "q": "Qaysi holat javobgarlikni istisno qilishi mumkin?",
+    "o": [
+     "Hukumat almashishi",
+     "Fors-major",
+     "Byudjet kamligi",
+     "Saylov yaqinligi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Fors-major."
+   },
+   {
+    "q": "Mansabdor vakolatidan oshsa-yu, rasmiy sifatda harakat qilsa, kim javob beradi?",
+    "o": [
+     "Davlat",
+     "Faqat BMT",
+     "Hech kim",
+     "Qo‘shni davlat"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Davlat."
+   },
+   {
+    "q": "Jus cogens buzilishini zarurat oqlaydimi?",
+    "o": [
+     "Faqat tinchlikda",
+     "Ha, doim",
+     "Yo‘q",
+     "Faqat dengizda"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Yo‘q."
+   },
+   {
+    "q": "Restitutsiya nimani anglatadi?",
+    "o": [
+     "Uzr so‘rashni",
+     "Munosabatni uzishni",
+     "Jarima solishni",
+     "Avvalgi holatni tiklashni"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Avvalgi holatni tiklashni."
+   }
+  ],
+  "5": [
+   {
+    "q": "O‘zini mudofaa qilish huquqi qaysi moddada?",
+    "o": [
+     "51",
+     "39",
+     "2",
+     "108"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 51."
+   },
+   {
+    "q": "Kengash kuch ishlatishga qaysi modda asosida ruxsat beradi?",
+    "o": [
+     "97",
+     "19",
+     "71",
+     "42"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 42."
+   },
+   {
+    "q": "Tajovuzni ta’riflagan rezolyutsiya raqami?",
+    "o": [
+     "1514",
+     "217",
+     "181",
+     "3314"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 3314."
+   },
+   {
+    "q": "Zarurlik va mutanosiblik mezoni qaysi voqea bilan bog‘lanadi?",
+    "o": [
+     "LaGrand",
+     "Lotus",
+     "Karolina",
+     "Korfu"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Karolina."
+   },
+   {
+    "q": "Tinchlikparvarlikning prinsipi qaysi?",
+    "o": [
+     "Hududni egallash",
+     "Bir tarafga yordam",
+     "Rejimni almashtirish",
+     "Taraflar roziligi"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Taraflar roziligi."
+   },
+   {
+    "q": "Himoya qilish mas’uliyati qachon sammitda qabul qilingan?",
+    "o": [
+     "1974",
+     "1945",
+     "2005",
+     "1986"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 2005."
+   },
+   {
+    "q": "O‘zini mudofaa haqida kimga darhol xabar beriladi?",
+    "o": [
+     "Vasiylik Kengashiga",
+     "YUNESKOga",
+     "Xavfsizlik Kengashiga",
+     "Xalqaro jinoiy sudga"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Xavfsizlik Kengashiga."
+   },
+   {
+    "q": "Nikaragua ishi bo‘yicha qaror qachon chiqqan?",
+    "o": [
+     "1927",
+     "1986",
+     "1949",
+     "2001"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1986."
+   },
+   {
+    "q": "Himoya qilish mas’uliyatiga qaysi jinoyat kirmaydi?",
+    "o": [
+     "Etnik tozalash",
+     "Genotsid",
+     "Harbiy jinoyat",
+     "Kontrabanda"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Kontrabanda."
+   },
+   {
+    "q": "Jamoaviy mudofaa uchun nima kerak?",
+    "o": [
+     "Bosh Assambleyaning yakdil ovozi",
+     "Hujumga uchragan davlatning so‘rovi",
+     "Agreman",
+     "Referendum"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Hujumga uchragan davlatning so‘rovi."
+   }
+  ],
+  "6": [
+   {
+    "q": "Eksklyuziv iqtisodiy zona necha milgacha?",
+    "o": [
+     "24",
+     "500",
+     "12",
+     "200"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 200."
+   },
+   {
+    "q": "Tutash zona necha milgacha?",
+    "o": [
+     "12",
+     "350",
+     "24",
+     "200"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 24."
+   },
+   {
+    "q": "UNCLOS qachon kuchga kirgan?",
+    "o": [
+     "1982",
+     "1994",
+     "2002",
+     "1945"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1994."
+   },
+   {
+    "q": "Hududiy dengizda begona kemaning huquqi?",
+    "o": [
+     "Tinch o‘tish",
+     "Baliq ovlash",
+     "Neft qazish",
+     "Harbiy mashq"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Tinch o‘tish."
+   },
+   {
+    "q": "Dengiz huquqi tribunali qayerda?",
+    "o": [
+     "Gamburg",
+     "Jeneva",
+     "Vena",
+     "Nyu-York"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Gamburg."
+   },
+   {
+    "q": "Xalqaro dengiz tubi organi qayerda?",
+    "o": [
+     "Gaaga",
+     "Kingston",
+     "Parij",
+     "Nayrobi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Kingston."
+   },
+   {
+    "q": "Bir dengiz mili taxminan necha metr?",
+    "o": [
+     "1852",
+     "1609",
+     "2000",
+     "1000"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1852."
+   },
+   {
+    "q": "Dengizga chiqa olmaydigan davlat qanday huquqqa ega?",
+    "o": [
+     "200 millik zona",
+     "O‘z shelfiga ega bo‘lish",
+     "Dengizga chiqish va tranzit erkinligi",
+     "Qo‘shni portni egallash"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Dengizga chiqish va tranzit erkinligi."
+   },
+   {
+    "q": "Kontinental shelfda davlat nimaga haqli?",
+    "o": [
+     "Hamma kemalarni to‘xtatishga",
+     "Dengiz tubi boyliklariga",
+     "Fuqarolik berishga",
+     "Havo bo‘shlig‘iga"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Dengiz tubi boyliklariga."
+   },
+   {
+    "q": "Ochiq dengiz kimga tegishli?",
+    "o": [
+     "Eng yaqin orolga",
+     "BMT Kotibiyatiga",
+     "Qirg‘oq davlatiga",
+     "Hech bir davlatga"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Hech bir davlatga."
+   }
+  ],
+  "7": [
+   {
+    "q": "Chikago konvensiyasi yili?",
+    "o": [
+     "1944",
+     "1982",
+     "1929",
+     "1967"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1944."
+   },
+   {
+    "q": "ICAO qarorgohi qayerda?",
+    "o": [
+     "London",
+     "Jeneva",
+     "Rim",
+     "Monreal"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Monreal."
+   },
+   {
+    "q": "Kosmos shartnomasi yili?",
+    "o": [
+     "1944",
+     "1979",
+     "1967",
+     "1991"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 1967."
+   },
+   {
+    "q": "Kosmos shartnomasi orbitaga nimani joylashtirishni taqiqlaydi?",
+    "o": [
+     "Ob-havo stansiyasini",
+     "Teleskopni",
+     "Yadro qurolini",
+     "Aloqa yo‘ldoshini"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Yadro qurolini."
+   },
+   {
+    "q": "Xususiy kosmik kompaniya faoliyati uchun kim javobgar?",
+    "o": [
+     "Hech kim",
+     "ICAO",
+     "Davlat",
+     "Faqat kompaniya"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Davlat."
+   },
+   {
+    "q": "Kosmonavtlar shartnomada kim deb atalgan?",
+    "o": [
+     "Diplomatik agentlar",
+     "Turistlar",
+     "Insoniyat elchilari",
+     "Harbiy xizmatchilar"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Insoniyat elchilari."
+   },
+   {
+    "q": "“Kosmos-954” qaysi davlatga qulagan?",
+    "o": [
+     "Avstraliyaga",
+     "Kanadaga",
+     "Braziliyaga",
+     "Yaponiyaga"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Kanadaga."
+   },
+   {
+    "q": "Davlatning o‘z havo bo‘shlig‘idagi huquqi?",
+    "o": [
+     "Faqat kuzatish",
+     "To‘liq va mutlaq suverenitet",
+     "Hech qanday huquq",
+     "Faqat kechasi nazorat"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: To‘liq va mutlaq suverenitet."
+   },
+   {
+    "q": "Oy bitimi qaysi yilda?",
+    "o": [
+     "1957",
+     "1967",
+     "2015",
+     "1979"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 1979."
+   },
+   {
+    "q": "Karman chizig‘i odatda qancha balandlikda deb olinadi?",
+    "o": [
+     "1000 km",
+     "100 km",
+     "36 000 km",
+     "10 km"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 100 km."
+   }
+  ],
+  "8": [
+   {
+    "q": "Ikki pakt qabul qilingan yil?",
+    "o": [
+     "1948",
+     "1966",
+     "1976",
+     "1989"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1966."
+   },
+   {
+    "q": "Paktlar kuchga kirgan yil?",
+    "o": [
+     "1976",
+     "2006",
+     "1984",
+     "1966"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1976."
+   },
+   {
+    "q": "Qiynoqqa qarshi konvensiya yili?",
+    "o": [
+     "1965",
+     "1979",
+     "1984",
+     "1993"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 1984."
+   },
+   {
+    "q": "Inson huquqlari bo‘yicha kengash qayerda ishlaydi?",
+    "o": [
+     "Strasburg",
+     "Gaaga",
+     "Jeneva",
+     "Nyu-York"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Jeneva."
+   },
+   {
+    "q": "Universal davriy sharh kimni tekshiradi?",
+    "o": [
+     "Faqat Kengash a’zolarini",
+     "Faqat rivojlanayotgan davlatni",
+     "BMTga a’zo barcha davlatni",
+     "Faqat Yevropani"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: BMTga a’zo barcha davlatni."
+   },
+   {
+    "q": "Yevropa inson huquqlari sudi qayerda?",
+    "o": [
+     "Lyuksemburg",
+     "Bryussel",
+     "Strasburg",
+     "Vena"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Strasburg."
+   },
+   {
+    "q": "CEDAW kim uchun?",
+    "o": [
+     "Ayollar huquqi",
+     "Mehnat migrantlari",
+     "Bolalar huquqi",
+     "Qochqinlar"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Ayollar huquqi."
+   },
+   {
+    "q": "Xalqaro organga murojaatdan oldin odatda nima qilinadi?",
+    "o": [
+     "Referendum o‘tkaziladi",
+     "Elchi chaqiriladi",
+     "Matbuotga yoziladi",
+     "Milliy himoya vositalaridan foydalaniladi"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Milliy himoya vositalaridan foydalaniladi."
+   },
+   {
+    "q": "Yevropa inson huquqlari sudi qaysi tashkilotga tegishli?",
+    "o": [
+     "Yevropa Kengashiga",
+     "Yevropa Ittifoqiga",
+     "NATOga",
+     "BMTga"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Yevropa Kengashiga."
+   },
+   {
+    "q": "Inson huquqlari bo‘yicha kengash qachon tuzilgan?",
+    "o": [
+     "1966",
+     "2006",
+     "1945",
+     "1993"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 2006."
+   }
+  ],
+  "9": [
+   {
+    "q": "IV Jeneva konvensiyasi kimni himoya qiladi?",
+    "o": [
+     "Jurnalistlarnigina",
+     "Harbiy asirlarni",
+     "Elchilarni",
+     "Tinch aholini"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Tinch aholini."
+   },
+   {
+    "q": "Jeneva konvensiyalari yili?",
+    "o": [
+     "1945",
+     "1949",
+     "1977",
+     "1907"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1949."
+   },
+   {
+    "q": "Rim Statuti qachon qabul qilingan?",
+    "o": [
+     "1993",
+     "1949",
+     "2002",
+     "1998"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 1998."
+   },
+   {
+    "q": "To‘ldiruvchanlik prinsipi nima?",
+    "o": [
+     "Milliy sud qila olmasa yoki xohlamasa, xalqaro sud ishlaydi",
+     "Ikki sud birga hukm chiqaradi",
+     "Xalqaro sud doim birinchi",
+     "Faqat BMT ruxsati bilan"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Milliy sud qila olmasa yoki xohlamasa, xalqaro sud ishlaydi."
+   },
+   {
+    "q": "Qaysi biri Xalqaro jinoiy sud ko‘radigan to‘rt jinoyatga kirmaydi?",
+    "o": [
+     "Tajovuz jinoyati",
+     "Genotsid",
+     "Kontrabanda",
+     "Harbiy jinoyat"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Kontrabanda."
+   },
+   {
+    "q": "Nyurnberg jarayoni qachon bo‘lgan?",
+    "o": [
+     "1945–1946",
+     "1918–1919",
+     "1993–1994",
+     "1961–1962"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1945–1946."
+   },
+   {
+    "q": "Farqlash prinsipi nimani talab qiladi?",
+    "o": [
+     "Tillarni ajratishni",
+     "Jangchi va tinch aholini ajratishni",
+     "Bayroqlarni ajratishni",
+     "Elchilarni saralashni"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Jangchi va tinch aholini ajratishni."
+   },
+   {
+    "q": "Yugoslaviya tribunali qachon tuzilgan?",
+    "o": [
+     "1977",
+     "1945",
+     "1993",
+     "2002"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: 1993."
+   },
+   {
+    "q": "2005-yilgi protokol qaysi belgini kiritdi?",
+    "o": [
+     "Oq kabutar",
+     "Qizil kristall",
+     "Qizil yarimoy",
+     "Moviy bayroq"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Qizil kristall."
+   },
+   {
+    "q": "Gumanitar huquq kimga tegishli?",
+    "o": [
+     "Mojaroning barcha taraflariga",
+     "Faqat hujum qilganga",
+     "Faqat BMT a’zolariga",
+     "Faqat g‘olibga"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Mojaroning barcha taraflariga."
+   }
+  ],
+  "10": [
+   {
+    "q": "Xalqaro sud sudyalari necha yilga saylanadi?",
+    "o": [
+     "5",
+     "9",
+     "15",
+     "4"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 9."
+   },
+   {
+    "q": "Sudyalarni kim saylaydi?",
+    "o": [
+     "Bosh kotib",
+     "EKOSOS",
+     "Bosh Assambleya va Xavfsizlik Kengashi",
+     "Niderlandiya hukumati"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Bosh Assambleya va Xavfsizlik Kengashi."
+   },
+   {
+    "q": "Korfu bo‘g‘ozi ishi qaysi davlatlar o‘rtasida?",
+    "o": [
+     "Fransiya va Turkiya",
+     "Eron va AQSH",
+     "Britaniya va Albaniya",
+     "Germaniya va AQSH"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Britaniya va Albaniya."
+   },
+   {
+    "q": "Tehron garovdagilari ishi bo‘yicha qaror yili?",
+    "o": [
+     "1980",
+     "1949",
+     "2001",
+     "1969"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: 1980."
+   },
+   {
+    "q": "Lotus ishini qaysi sud ko‘rgan?",
+    "o": [
+     "BMT Xalqaro sudi",
+     "Xalqaro odil sudlov doimiy palatasi",
+     "Xalqaro jinoiy sud",
+     "Yevropa sudi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Xalqaro odil sudlov doimiy palatasi."
+   },
+   {
+    "q": "Maslahat xulosasini kim so‘raydi?",
+    "o": [
+     "Xususiy kompaniya",
+     "Vakolatli BMT organlari",
+     "Istalgan fuqaro",
+     "Elchi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Vakolatli BMT organlari."
+   },
+   {
+    "q": "Doimiy hakamlik sudi qaysi konferensiyada tuzilgan?",
+    "o": [
+     "1919-yilgi Parij",
+     "1899-yilgi Gaaga",
+     "1815-yilgi Vena",
+     "1945-yilgi San-Fransisko"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1899-yilgi Gaaga."
+   },
+   {
+    "q": "LaGrand ishi qaysi konvensiyaga oid?",
+    "o": [
+     "Dengiz huquqi haqidagi 1982-yilgi",
+     "Kosmos haqidagi 1967-yilgi",
+     "Konsullik munosabatlari haqidagi 1963-yilgi",
+     "Havo haqidagi 1944-yilgi"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Konsullik munosabatlari haqidagi 1963-yilgi."
+   },
+   {
+    "q": "Nizo ko‘rilishi uchun nima shart?",
+    "o": [
+     "Bosh kotib imzosi",
+     "Ommaviy so‘rov",
+     "Uch yil kutish",
+     "Davlatlarning roziligi"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Davlatlarning roziligi."
+   },
+   {
+    "q": "Bitta davlatdan ko‘pi bilan nechta sudya bo‘ladi?",
+    "o": [
+     "3",
+     "1",
+     "2",
+     "5"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: 1."
+   }
+  ]
+ }
+}

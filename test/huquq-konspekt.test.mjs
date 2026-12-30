@@ -28,6 +28,8 @@ const SOURCE_HASH = {
   'pro-mehnat': 'bfc6ada2bd7acf01391e54a75a4e9488cad29593ec58915b6baa730b989b796e',
   'pro-oila': '9a095adad9f9f59e1380beef9e6ff00dd32ef472124eadf8d53a203881f58dc3',
 };
+// Bu 5 kitobda imtihon savollari mavzu testlaridan olingan (test yig'ilganda takrori tashlanadi).
+const EXAMS_FROM_QUIZ = ['pro-xalqaro-hujjatlar', 'pro-xalqaro-huquq', 'pro-xalqaro-tarix', 'pro-ozbekiston-diplomatiyasi', 'pro-diplomat-amaliyoti'];
 const school = Object.values(konspektCourses).filter((entry) => isLaw(entry) && !entry.official);
 const official = Object.values(konspektCourses).filter((entry) => entry.official);
 
@@ -46,7 +48,8 @@ test('huquq fani: mavzuga 10 savol, to‘liq imtihonlar, ru/en da raqamlar asl m
     const base = { quiz: json(`${dir}/quiz.json`).topics, exams: json(`${dir}/exams.json`), cards: json(`${dir}/flashcards-1.json`) };
     assert.deepEqual(Object.values(base.quiz).map((list) => list.length), files.map(() => 10), dir);
     const questions = [...Object.values(base.quiz).flat(), ...base.exams.midterm, ...base.exams.final];
-    assert.equal(new Set(questions.map((question) => question.q)).size, questions.length, `${dir}: takror savol`);
+    const authored = EXAMS_FROM_QUIZ.includes(dir) ? Object.values(base.quiz).flat() : questions;
+    assert.equal(new Set(authored.map((question) => question.q)).size, authored.length, `${dir}: takror savol`);
     for (const question of questions) assert.ok(new Set(question.o).size === 4 && question.o[question.a] && question.e, question.q);
     assert.ok(base.exams.midterm.every((question) => question.t <= midterm) && base.exams.final.every((question) => question.t <= files.length));
     for (const lang of ['ru', 'en']) {
@@ -56,6 +59,7 @@ test('huquq fani: mavzuga 10 savol, to‘liq imtihonlar, ru/en da raqamlar asl m
         assert.deepEqual(other.map(numbers), source.map(numbers), `${dir}/${lang}/${file}`);
       }
       const translated = { quiz: json(`${dir}/${lang}/quiz.json`).topics, exams: json(`${dir}/${lang}/exams.json`), cards: json(`${dir}/${lang}/flashcards.json`) };
+      for (const question of [...Object.values(translated.quiz).flat(), ...translated.exams.midterm, ...translated.exams.final]) assert.equal(new Set(question.o).size, 4, `${dir}/${lang}: ${question.q}`);
       const pairs = [...Object.keys(base.quiz).map((id) => [base.quiz[id], translated.quiz[id]]), [base.exams.midterm, translated.exams.midterm], [base.exams.final, translated.exams.final]];
       for (const [source, other] of pairs) {
         assert.deepEqual(other.map((q) => [q.a, numbers(q.q), ...q.o.map(numbers), numbers(q.e)]), source.map((q) => [q.a, numbers(q.q), ...q.o.map(numbers), numbers(q.e)]), `${dir}/${lang}`);
@@ -64,6 +68,22 @@ test('huquq fani: mavzuga 10 savol, to‘liq imtihonlar, ru/en da raqamlar asl m
       assert.ok(loadCourse(entry, lang).topics.every((topic) => topic.translated), `${dir}/${lang}`);
     }
   }
+});
+
+test('xalqaro hujjatlar: Deklaratsiya matni ru/en da ham o‘zbekcha, "rasmiy matn emas" yozuvi har tilda', () => {
+  const LABELS = { uz: ['> Izoh (hujjat matni emas): ', '> Izoh (qisqacha mazmun, rasmiy matn emas). '], ru: ['> Комментарий (не текст документа): ', '> Комментарий (краткое содержание, не официальный текст). '], en: ['> Note (not the text of the document): ', '> Note (short summary, not the official text). '] };
+  const articles = (file, lang) => body(read(`pro-xalqaro-hujjatlar/${lang === 'uz' ? '' : `${lang}/`}${file}`)).split(/^## /m).slice(2, -1).map((part) => part.trim().split(/\n+/).slice(1));
+  mdFiles('pro-xalqaro-hujjatlar').forEach((file, index) => {
+    const source = articles(file, 'uz');
+    for (const lang of ['uz', 'ru', 'en']) {
+      const other = articles(file, lang);
+      assert.equal(other.length, source.length);
+      other.forEach((lines, row) => {
+        assert.ok(lines.at(-1).startsWith(LABELS[lang][index < 3 ? 0 : 1]), `${file}/${lang}`);
+        if (index < 3) assert.deepEqual(lines.slice(0, -1), source[row].slice(0, -1), `${file}/${lang}`);
+      });
+    }
+  });
 });
 
 test('qonun kitoblari: ru/en da nomlar, izoh va xarita tarjima, modda matni va testlar o‘zbekcha', () => {

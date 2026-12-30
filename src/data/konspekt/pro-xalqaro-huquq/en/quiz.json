@@ -1,0 +1,1124 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Which document lists the sources of international law?",
+    "o": [
+     "In Article 2 of the UN Charter",
+     "In the Rome Statute",
+     "In Article 38 of the Statute of the International Court of Justice",
+     "In the Universal Declaration"
+    ],
+    "a": 2,
+    "e": "Correct answer: In Article 38 of the Statute of the International Court of Justice."
+   },
+   {
+    "q": "What does “opinio juris” mean?",
+    "o": [
+     "A signature on a treaty",
+     "The opinion of a head of state",
+     "The belief that a practice is legally binding",
+     "An appeal against a judgment"
+    ],
+    "a": 2,
+    "e": "Correct answer: The belief that a practice is legally binding."
+   },
+   {
+    "q": "Which is an example of a jus cogens norm?",
+    "o": [
+     "Visa rules",
+     "A customs tariff",
+     "The ban on genocide",
+     "The size of a flag"
+    ],
+    "a": 2,
+    "e": "Correct answer: The ban on genocide."
+   },
+   {
+    "q": "What place do court decisions have in Article 38?",
+    "o": [
+     "Not mentioned at all",
+     "The only source",
+     "A subsidiary means",
+     "The highest source"
+    ],
+    "a": 2,
+    "e": "Correct answer: A subsidiary means."
+   },
+   {
+    "q": "To whom is an erga omnes obligation owed?",
+    "o": [
+     "Only the two parties",
+     "The whole international community",
+     "Only a neighbouring state",
+     "Only the UN Secretariat"
+    ],
+    "a": 1,
+    "e": "Correct answer: The whole international community."
+   },
+   {
+    "q": "What usually counts as soft law?",
+    "o": [
+     "A binding Security Council decision",
+     "Jus cogens norms",
+     "Declarations and recommendations",
+     "A ratified treaty"
+    ],
+    "a": 2,
+    "e": "Correct answer: Declarations and recommendations."
+   },
+   {
+    "q": "What force does a General Assembly resolution usually have?",
+    "o": [
+     "A court sentence",
+     "A recommendation",
+     "A treaty",
+     "A binding decision"
+    ],
+    "a": 1,
+    "e": "Correct answer: A recommendation."
+   },
+   {
+    "q": "In which year was the Universal Declaration adopted?",
+    "o": [
+     "1945",
+     "1966",
+     "1948",
+     "1919"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1948."
+   },
+   {
+    "q": "What is needed for a custom to arise besides practice?",
+    "o": [
+     "Accepting it as law",
+     "The consent of the UN Secretary-General",
+     "A written treaty",
+     "A referendum"
+    ],
+    "a": 0,
+    "e": "Correct answer: Accepting it as law."
+   },
+   {
+    "q": "What happens to a treaty of two states that conflicts with jus cogens?",
+    "o": [
+     "It enters into force a year later",
+     "Fully valid",
+     "Only a recommendation",
+     "Invalid"
+    ],
+    "a": 3,
+    "e": "Correct answer: Invalid."
+   }
+  ],
+  "2": [
+   {
+    "q": "In which year was the Montevideo Convention adopted?",
+    "o": [
+     "1933",
+     "1919",
+     "1945",
+     "1961"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1933."
+   },
+   {
+    "q": "Which is not one of the Montevideo criteria?",
+    "o": [
+     "A government",
+     "A defined territory",
+     "A permanent population",
+     "UN membership"
+    ],
+    "a": 3,
+    "e": "Correct answer: UN membership."
+   },
+   {
+    "q": "When does a state become a subject under the constitutive theory?",
+    "o": [
+     "When it holds elections",
+     "When it adopts a flag",
+     "When it has a population",
+     "When others recognise it"
+    ],
+    "a": 3,
+    "e": "Correct answer: When others recognise it."
+   },
+   {
+    "q": "What is full and official recognition called?",
+    "o": [
+     "Ad referendum",
+     "Ad hoc",
+     "De facto",
+     "De jure"
+    ],
+    "a": 3,
+    "e": "Correct answer: De jure."
+   },
+   {
+    "q": "What is the uti possidetis principle about?",
+    "o": [
+     "The depth of the sea",
+     "Customs",
+     "Appointing an ambassador",
+     "Keeping borders"
+    ],
+    "a": 3,
+    "e": "Correct answer: Keeping borders."
+   },
+   {
+    "q": "When did Switzerland join the UN?",
+    "o": [
+     "In 1992",
+     "In 1945",
+     "In 2002",
+     "In 1971"
+    ],
+    "a": 2,
+    "e": "Correct answer: In 2002."
+   },
+   {
+    "q": "What is the 1978 Vienna Convention about?",
+    "o": [
+     "Succession in respect of treaties",
+     "The ozone layer",
+     "Consular relations",
+     "Diplomatic relations"
+    ],
+    "a": 0,
+    "e": "Correct answer: Succession in respect of treaties."
+   },
+   {
+    "q": "What is not part of state territory?",
+    "o": [
+     "The territorial sea",
+     "Internal waters",
+     "The high seas",
+     "The subsoil"
+    ],
+    "a": 2,
+    "e": "Correct answer: The high seas."
+   },
+   {
+    "q": "What is a state's immunity in commercial activity?",
+    "o": [
+     "It does not change",
+     "It is limited",
+     "It is absolute",
+     "It grows stronger"
+    ],
+    "a": 1,
+    "e": "Correct answer: It is limited."
+   },
+   {
+    "q": "What does de facto recognition mean?",
+    "o": [
+     "Refusing recognition",
+     "Temporary and cautious recognition",
+     "Declaring war",
+     "Official and full recognition"
+    ],
+    "a": 1,
+    "e": "Correct answer: Temporary and cautious recognition."
+   }
+  ],
+  "3": [
+   {
+    "q": "Which article contains pacta sunt servanda?",
+    "o": [
+     "Article 26",
+     "Article 51",
+     "Article 2",
+     "Article 100"
+    ],
+    "a": 0,
+    "e": "Correct answer: Article 26."
+   },
+   {
+    "q": "What does Article 27 forbid?",
+    "o": [
+     "Making a reservation",
+     "Using domestic law as an excuse",
+     "Ratification",
+     "Negotiation"
+    ],
+    "a": 1,
+    "e": "Correct answer: Using domestic law as an excuse."
+   },
+   {
+    "q": "When was the Vienna Convention on the Law of Treaties adopted?",
+    "o": [
+     "1961",
+     "1969",
+     "1963",
+     "1982"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1969."
+   },
+   {
+    "q": "When did it enter into force?",
+    "o": [
+     "1945",
+     "1980",
+     "1991",
+     "1969"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1980."
+   },
+   {
+    "q": "What is a reservation?",
+    "o": [
+     "Excluding the effect of a certain rule",
+     "Cancelling a treaty",
+     "Going to court",
+     "Admitting a new member"
+    ],
+    "a": 0,
+    "e": "Correct answer: Excluding the effect of a certain rule."
+   },
+   {
+    "q": "What makes a treaty invalid?",
+    "o": [
+     "Long negotiations",
+     "Corruption of a representative",
+     "No signing ceremony",
+     "Two different languages of the text"
+    ],
+    "a": 1,
+    "e": "Correct answer: Corruption of a representative."
+   },
+   {
+    "q": "What does rebus sic stantibus relate to?",
+    "o": [
+     "An ambassador getting a rank",
+     "Raising a flag",
+     "A fundamental change of circumstances",
+     "Declaring war"
+    ],
+    "a": 2,
+    "e": "Correct answer: A fundamental change of circumstances."
+   },
+   {
+    "q": "Where is a treaty registered?",
+    "o": [
+     "With the UN Secretariat",
+     "With the Red Cross",
+     "With the International Criminal Court",
+     "With UNESCO"
+    ],
+    "a": 0,
+    "e": "Correct answer: With the UN Secretariat."
+   },
+   {
+    "q": "How is a treaty interpreted?",
+    "o": [
+     "Only by the view of the stronger state",
+     "By voting",
+     "Only by its preamble",
+     "In good faith, by the ordinary meaning of the words"
+    ],
+    "a": 3,
+    "e": "Correct answer: In good faith, by the ordinary meaning of the words."
+   },
+   {
+    "q": "What is the usual way for a state finally to accept an obligation?",
+    "o": [
+     "Agrément",
+     "Negotiation",
+     "A press conference",
+     "Ratification"
+    ],
+    "a": 3,
+    "e": "Correct answer: Ratification."
+   }
+  ],
+  "4": [
+   {
+    "q": "In which year were the articles on state responsibility prepared?",
+    "o": [
+     "1969",
+     "2001",
+     "1945",
+     "1982"
+    ],
+    "a": 1,
+    "e": "Correct answer: 2001."
+   },
+   {
+    "q": "Who prepared them?",
+    "o": [
+     "The International Criminal Court",
+     "The Security Council",
+     "UNESCO",
+     "The UN International Law Commission"
+    ],
+    "a": 3,
+    "e": "Correct answer: The UN International Law Commission."
+   },
+   {
+    "q": "What is payment in money called?",
+    "o": [
+     "Satisfaction",
+     "Compensation",
+     "Restitution",
+     "Retorsion"
+    ],
+    "a": 1,
+    "e": "Correct answer: Compensation."
+   },
+   {
+    "q": "Which form does an apology belong to?",
+    "o": [
+     "Restitution",
+     "Compensation",
+     "Force majeure",
+     "Satisfaction"
+    ],
+    "a": 3,
+    "e": "Correct answer: Satisfaction."
+   },
+   {
+    "q": "What must a countermeasure be?",
+    "o": [
+     "Armed",
+     "Proportionate",
+     "Secret",
+     "Unlimited"
+    ],
+    "a": 1,
+    "e": "Correct answer: Proportionate."
+   },
+   {
+    "q": "Recalling an ambassador for consultations is an example of what?",
+    "o": [
+     "Aggression",
+     "Retorsion",
+     "Intervention",
+     "Restitution"
+    ],
+    "a": 1,
+    "e": "Correct answer: Retorsion."
+   },
+   {
+    "q": "Which circumstance may exclude responsibility?",
+    "o": [
+     "A change of government",
+     "Force majeure",
+     "A budget shortage",
+     "Elections being near"
+    ],
+    "a": 1,
+    "e": "Correct answer: Force majeure."
+   },
+   {
+    "q": "Who is responsible if an official exceeds their powers but acts officially?",
+    "o": [
+     "The state",
+     "Only the UN",
+     "No one",
+     "A neighbouring state"
+    ],
+    "a": 0,
+    "e": "Correct answer: The state."
+   },
+   {
+    "q": "Does necessity justify a breach of jus cogens?",
+    "o": [
+     "Only in peacetime",
+     "Yes, always",
+     "No",
+     "Only at sea"
+    ],
+    "a": 2,
+    "e": "Correct answer: No."
+   },
+   {
+    "q": "What does restitution mean?",
+    "o": [
+     "Apologising",
+     "Breaking off relations",
+     "Imposing a fine",
+     "Restoring the earlier situation"
+    ],
+    "a": 3,
+    "e": "Correct answer: Restoring the earlier situation."
+   }
+  ],
+  "5": [
+   {
+    "q": "Which article contains the right of self-defence?",
+    "o": [
+     "51",
+     "39",
+     "2",
+     "108"
+    ],
+    "a": 0,
+    "e": "Correct answer: 51."
+   },
+   {
+    "q": "Under which article does the Council authorise the use of force?",
+    "o": [
+     "97",
+     "19",
+     "71",
+     "42"
+    ],
+    "a": 3,
+    "e": "Correct answer: 42."
+   },
+   {
+    "q": "What is the number of the resolution defining aggression?",
+    "o": [
+     "1514",
+     "217",
+     "181",
+     "3314"
+    ],
+    "a": 3,
+    "e": "Correct answer: 3314."
+   },
+   {
+    "q": "Which event is linked with the test of necessity and proportionality?",
+    "o": [
+     "LaGrand",
+     "Lotus",
+     "Caroline",
+     "Corfu"
+    ],
+    "a": 2,
+    "e": "Correct answer: Caroline."
+   },
+   {
+    "q": "Which is a principle of peacekeeping?",
+    "o": [
+     "Seizing territory",
+     "Helping one side",
+     "Changing a regime",
+     "Consent of the parties"
+    ],
+    "a": 3,
+    "e": "Correct answer: Consent of the parties."
+   },
+   {
+    "q": "When was the responsibility to protect adopted at a summit?",
+    "o": [
+     "1974",
+     "1945",
+     "2005",
+     "1986"
+    ],
+    "a": 2,
+    "e": "Correct answer: 2005."
+   },
+   {
+    "q": "To whom is self-defence reported at once?",
+    "o": [
+     "To the Trusteeship Council",
+     "To UNESCO",
+     "To the Security Council",
+     "To the International Criminal Court"
+    ],
+    "a": 2,
+    "e": "Correct answer: To the Security Council."
+   },
+   {
+    "q": "When was the judgment in the Nicaragua case given?",
+    "o": [
+     "1927",
+     "1986",
+     "1949",
+     "2001"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1986."
+   },
+   {
+    "q": "Which crime is not covered by the responsibility to protect?",
+    "o": [
+     "Ethnic cleansing",
+     "Genocide",
+     "War crime",
+     "Smuggling"
+    ],
+    "a": 3,
+    "e": "Correct answer: Smuggling."
+   },
+   {
+    "q": "What is needed for collective defence?",
+    "o": [
+     "A unanimous General Assembly vote",
+     "A request from the attacked state",
+     "Agrément",
+     "A referendum"
+    ],
+    "a": 1,
+    "e": "Correct answer: A request from the attacked state."
+   }
+  ],
+  "6": [
+   {
+    "q": "How many miles does the exclusive economic zone extend?",
+    "o": [
+     "24",
+     "500",
+     "12",
+     "200"
+    ],
+    "a": 3,
+    "e": "Correct answer: 200."
+   },
+   {
+    "q": "How many miles does the contiguous zone extend?",
+    "o": [
+     "12",
+     "350",
+     "24",
+     "200"
+    ],
+    "a": 2,
+    "e": "Correct answer: 24."
+   },
+   {
+    "q": "When did UNCLOS enter into force?",
+    "o": [
+     "1982",
+     "1994",
+     "2002",
+     "1945"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1994."
+   },
+   {
+    "q": "What right does a foreign ship have in the territorial sea?",
+    "o": [
+     "Innocent passage",
+     "Fishing",
+     "Extracting oil",
+     "Military exercises"
+    ],
+    "a": 0,
+    "e": "Correct answer: Innocent passage."
+   },
+   {
+    "q": "Where is the tribunal for the law of the sea?",
+    "o": [
+     "Hamburg",
+     "Geneva",
+     "Vienna",
+     "New York"
+    ],
+    "a": 0,
+    "e": "Correct answer: Hamburg."
+   },
+   {
+    "q": "Where is the International Seabed Authority?",
+    "o": [
+     "The Hague",
+     "Kingston",
+     "Paris",
+     "Nairobi"
+    ],
+    "a": 1,
+    "e": "Correct answer: Kingston."
+   },
+   {
+    "q": "About how many metres are in a nautical mile?",
+    "o": [
+     "1852",
+     "1609",
+     "2000",
+     "1000"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1852."
+   },
+   {
+    "q": "What right does a landlocked state have?",
+    "o": [
+     "A 200-mile zone",
+     "Having its own shelf",
+     "Access to the sea and freedom of transit",
+     "Seizing a neighbouring port"
+    ],
+    "a": 2,
+    "e": "Correct answer: Access to the sea and freedom of transit."
+   },
+   {
+    "q": "What is a state entitled to on the continental shelf?",
+    "o": [
+     "Stopping all ships",
+     "The riches of the seabed",
+     "Granting nationality",
+     "The airspace"
+    ],
+    "a": 1,
+    "e": "Correct answer: The riches of the seabed."
+   },
+   {
+    "q": "To whom do the high seas belong?",
+    "o": [
+     "To the nearest island",
+     "To the UN Secretariat",
+     "To the coastal state",
+     "To no state"
+    ],
+    "a": 3,
+    "e": "Correct answer: To no state."
+   }
+  ],
+  "7": [
+   {
+    "q": "The year of the Chicago Convention?",
+    "o": [
+     "1944",
+     "1982",
+     "1929",
+     "1967"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1944."
+   },
+   {
+    "q": "Where are the headquarters of ICAO?",
+    "o": [
+     "London",
+     "Geneva",
+     "Rome",
+     "Montreal"
+    ],
+    "a": 3,
+    "e": "Correct answer: Montreal."
+   },
+   {
+    "q": "The year of the Outer Space Treaty?",
+    "o": [
+     "1944",
+     "1979",
+     "1967",
+     "1991"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1967."
+   },
+   {
+    "q": "What does the Outer Space Treaty forbid placing in orbit?",
+    "o": [
+     "A weather station",
+     "A telescope",
+     "Nuclear weapons",
+     "A communications satellite"
+    ],
+    "a": 2,
+    "e": "Correct answer: Nuclear weapons."
+   },
+   {
+    "q": "Who is responsible for the activities of a private space company?",
+    "o": [
+     "No one",
+     "ICAO",
+     "The state",
+     "Only the company"
+    ],
+    "a": 2,
+    "e": "Correct answer: The state."
+   },
+   {
+    "q": "What does the treaty call astronauts?",
+    "o": [
+     "Diplomatic agents",
+     "Tourists",
+     "Envoys of mankind",
+     "Military personnel"
+    ],
+    "a": 2,
+    "e": "Correct answer: Envoys of mankind."
+   },
+   {
+    "q": "In which country did “Kosmos-954” fall?",
+    "o": [
+     "Australia",
+     "Canada",
+     "Brazil",
+     "Japan"
+    ],
+    "a": 1,
+    "e": "Correct answer: Canada."
+   },
+   {
+    "q": "What right does a state have in its own airspace?",
+    "o": [
+     "Observation only",
+     "Complete and exclusive sovereignty",
+     "No right at all",
+     "Control only at night"
+    ],
+    "a": 1,
+    "e": "Correct answer: Complete and exclusive sovereignty."
+   },
+   {
+    "q": "In which year was the Moon Agreement?",
+    "o": [
+     "1957",
+     "1967",
+     "2015",
+     "1979"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1979."
+   },
+   {
+    "q": "At what height is the Karman line usually placed?",
+    "o": [
+     "1000 km",
+     "100 km",
+     "36 000 km",
+     "10 km"
+    ],
+    "a": 1,
+    "e": "Correct answer: 100 km."
+   }
+  ],
+  "8": [
+   {
+    "q": "In which year were the two covenants adopted?",
+    "o": [
+     "1948",
+     "1966",
+     "1976",
+     "1989"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1966."
+   },
+   {
+    "q": "In which year did the covenants enter into force?",
+    "o": [
+     "1976",
+     "2006",
+     "1984",
+     "1966"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1976."
+   },
+   {
+    "q": "The year of the Convention against Torture?",
+    "o": [
+     "1965",
+     "1979",
+     "1984",
+     "1993"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1984."
+   },
+   {
+    "q": "Where does the Human Rights Council work?",
+    "o": [
+     "Strasbourg",
+     "The Hague",
+     "Geneva",
+     "New York"
+    ],
+    "a": 2,
+    "e": "Correct answer: Geneva."
+   },
+   {
+    "q": "Whom does the universal periodic review examine?",
+    "o": [
+     "Only the members of the Council",
+     "Only developing states",
+     "All UN member states",
+     "Only Europe"
+    ],
+    "a": 2,
+    "e": "Correct answer: All UN member states."
+   },
+   {
+    "q": "Where is the European Court of Human Rights?",
+    "o": [
+     "Luxembourg",
+     "Brussels",
+     "Strasbourg",
+     "Vienna"
+    ],
+    "a": 2,
+    "e": "Correct answer: Strasbourg."
+   },
+   {
+    "q": "Whom is CEDAW for?",
+    "o": [
+     "Women's rights",
+     "Migrant workers",
+     "Children's rights",
+     "Refugees"
+    ],
+    "a": 0,
+    "e": "Correct answer: Women's rights."
+   },
+   {
+    "q": "What is usually done before turning to an international body?",
+    "o": [
+     "A referendum is held",
+     "The ambassador is summoned",
+     "The press is contacted",
+     "National remedies are used"
+    ],
+    "a": 3,
+    "e": "Correct answer: National remedies are used."
+   },
+   {
+    "q": "To which organisation does the European Court of Human Rights belong?",
+    "o": [
+     "The Council of Europe",
+     "The European Union",
+     "NATO",
+     "The UN"
+    ],
+    "a": 0,
+    "e": "Correct answer: The Council of Europe."
+   },
+   {
+    "q": "When was the Human Rights Council created?",
+    "o": [
+     "1966",
+     "2006",
+     "1945",
+     "1993"
+    ],
+    "a": 1,
+    "e": "Correct answer: 2006."
+   }
+  ],
+  "9": [
+   {
+    "q": "Whom does Geneva Convention IV protect?",
+    "o": [
+     "Journalists only",
+     "Prisoners of war",
+     "Ambassadors",
+     "Civilians"
+    ],
+    "a": 3,
+    "e": "Correct answer: Civilians."
+   },
+   {
+    "q": "The year of the Geneva Conventions?",
+    "o": [
+     "1945",
+     "1949",
+     "1977",
+     "1907"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1949."
+   },
+   {
+    "q": "When was the Rome Statute adopted?",
+    "o": [
+     "1993",
+     "1949",
+     "2002",
+     "1998"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1998."
+   },
+   {
+    "q": "What is the principle of complementarity?",
+    "o": [
+     "The international court acts if the national court is unable or unwilling",
+     "Two courts pass sentence together",
+     "The international court always comes first",
+     "Only with UN permission"
+    ],
+    "a": 0,
+    "e": "Correct answer: The international court acts if the national court is unable or unwilling."
+   },
+   {
+    "q": "Which is not one of the four crimes the International Criminal Court hears?",
+    "o": [
+     "The crime of aggression",
+     "Genocide",
+     "Smuggling",
+     "War crime"
+    ],
+    "a": 2,
+    "e": "Correct answer: Smuggling."
+   },
+   {
+    "q": "When were the Nuremberg trials?",
+    "o": [
+     "1945–1946",
+     "1918–1919",
+     "1993–1994",
+     "1961–1962"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1945–1946."
+   },
+   {
+    "q": "What does the principle of distinction require?",
+    "o": [
+     "Separating languages",
+     "Telling combatants from civilians",
+     "Telling flags apart",
+     "Sorting ambassadors"
+    ],
+    "a": 1,
+    "e": "Correct answer: Telling combatants from civilians."
+   },
+   {
+    "q": "When was the Yugoslavia tribunal created?",
+    "o": [
+     "1977",
+     "1945",
+     "1993",
+     "2002"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1993."
+   },
+   {
+    "q": "Which emblem did the 2005 protocol introduce?",
+    "o": [
+     "White dove",
+     "Red crystal",
+     "Red crescent",
+     "Blue flag"
+    ],
+    "a": 1,
+    "e": "Correct answer: Red crystal."
+   },
+   {
+    "q": "To whom does humanitarian law apply?",
+    "o": [
+     "To all parties to the conflict",
+     "Only to the attacker",
+     "Only to UN members",
+     "Only to the winner"
+    ],
+    "a": 0,
+    "e": "Correct answer: To all parties to the conflict."
+   }
+  ],
+  "10": [
+   {
+    "q": "For how many years are judges of the International Court of Justice elected?",
+    "o": [
+     "5",
+     "9",
+     "15",
+     "4"
+    ],
+    "a": 1,
+    "e": "Correct answer: 9."
+   },
+   {
+    "q": "Who elects the judges?",
+    "o": [
+     "The Secretary-General",
+     "ECOSOC",
+     "The General Assembly and the Security Council",
+     "The government of the Netherlands"
+    ],
+    "a": 2,
+    "e": "Correct answer: The General Assembly and the Security Council."
+   },
+   {
+    "q": "Between which states was the Corfu Channel case?",
+    "o": [
+     "France and Turkey",
+     "Iran and the USA",
+     "The UK and Albania",
+     "Germany and the USA"
+    ],
+    "a": 2,
+    "e": "Correct answer: The UK and Albania."
+   },
+   {
+    "q": "The year of the judgment in the Tehran hostages case?",
+    "o": [
+     "1980",
+     "1949",
+     "2001",
+     "1969"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1980."
+   },
+   {
+    "q": "Which court heard the Lotus case?",
+    "o": [
+     "The International Court of Justice of the UN",
+     "The Permanent Court of International Justice",
+     "The International Criminal Court",
+     "The European Court"
+    ],
+    "a": 1,
+    "e": "Correct answer: The Permanent Court of International Justice."
+   },
+   {
+    "q": "Who asks for an advisory opinion?",
+    "o": [
+     "A private company",
+     "Authorised UN organs",
+     "Any citizen",
+     "An ambassador"
+    ],
+    "a": 1,
+    "e": "Correct answer: Authorised UN organs."
+   },
+   {
+    "q": "At which conference was the Permanent Court of Arbitration created?",
+    "o": [
+     "Paris, 1919",
+     "The Hague, 1899",
+     "Vienna, 1815",
+     "San Francisco, 1945"
+    ],
+    "a": 1,
+    "e": "Correct answer: The Hague, 1899."
+   },
+   {
+    "q": "Which convention does the LaGrand case concern?",
+    "o": [
+     "The 1982 one on the law of the sea",
+     "The 1967 one on outer space",
+     "The 1963 one on consular relations",
+     "The 1944 one on aviation"
+    ],
+    "a": 2,
+    "e": "Correct answer: The 1963 one on consular relations."
+   },
+   {
+    "q": "What is required for a dispute to be heard?",
+    "o": [
+     "The Secretary-General's signature",
+     "A public survey",
+     "Waiting three years",
+     "The consent of the states"
+    ],
+    "a": 3,
+    "e": "Correct answer: The consent of the states."
+   },
+   {
+    "q": "What is the maximum number of judges from one state?",
+    "o": [
+     "3",
+     "1",
+     "2",
+     "5"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1."
+   }
+  ]
+ }
+}

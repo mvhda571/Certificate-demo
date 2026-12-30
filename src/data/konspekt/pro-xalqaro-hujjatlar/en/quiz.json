@@ -1,0 +1,2468 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "What is Article 6 of the Declaration about?",
+    "o": [
+     "Freedom of expression",
+     "Person before the law",
+     "Asylum",
+     "Thought, conscience, religion"
+    ],
+    "a": 1,
+    "e": "Article 6. Person before the law. Everyone is recognised everywhere as a holder of rights."
+   },
+   {
+    "q": "What is Article 4 of the Declaration about?",
+    "o": [
+     "Presumption of innocence",
+     "Equality before the law",
+     "No arbitrary arrest",
+     "Slavery is banned"
+    ],
+    "a": 3,
+    "e": "Article 4. Slavery is banned. Slavery and the slave trade are banned in all their forms."
+   },
+   {
+    "q": "What is Article 2 of the Declaration about?",
+    "o": [
+     "No arbitrary arrest",
+     "Privacy",
+     "Slavery is banned",
+     "No discrimination"
+    ],
+    "a": 3,
+    "e": "Article 2. No discrimination. These rights belong to everyone, whatever their race, sex, language, religion, property or country."
+   },
+   {
+    "q": "What is Article 5 of the Declaration about?",
+    "o": [
+     "Torture is banned",
+     "Assembly and association",
+     "Presumption of innocence",
+     "Fair and public hearing"
+    ],
+    "a": 0,
+    "e": "Article 5. Torture is banned. Torture and cruel or degrading treatment or punishment are banned."
+   },
+   {
+    "q": "“No one may be detained, arrested or exiled without grounds”. Which article of the Declaration does this describe?",
+    "o": [
+     "Equality before the law",
+     "No arbitrary arrest",
+     "Thought, conscience, religion",
+     "No discrimination"
+    ],
+    "a": 1,
+    "e": "Article 9. No arbitrary arrest. No one may be detained, arrested or exiled without grounds."
+   },
+   {
+    "q": "“Everyone's case is heard publicly by an independent and impartial court”. Which article of the Declaration does this describe?",
+    "o": [
+     "Everyone is born equal",
+     "Equality before the law",
+     "Property",
+     "Fair and public hearing"
+    ],
+    "a": 3,
+    "e": "Article 10. Fair and public hearing. Everyone's case is heard publicly by an independent and impartial court."
+   },
+   {
+    "q": "“Everyone has the right to life, liberty and security of person”. Which article of the Declaration does this describe?",
+    "o": [
+     "Person before the law",
+     "No discrimination",
+     "Life and liberty",
+     "No arbitrary arrest"
+    ],
+    "a": 2,
+    "e": "Article 3. Life and liberty. Everyone has the right to life, liberty and security of person."
+   },
+   {
+    "q": "“People are born free and equal and should treat each other as brothers and sisters”. Which article of the Declaration does this describe?",
+    "o": [
+     "Presumption of innocence",
+     "Torture is banned",
+     "Fair and public hearing",
+     "Everyone is born equal"
+    ],
+    "a": 3,
+    "e": "Article 1. Everyone is born equal. People are born free and equal and should treat each other as brothers and sisters."
+   },
+   {
+    "q": "“All are equal before the law and equally protected from discrimination”. Which article of the Declaration does this describe?",
+    "o": [
+     "Equality before the law",
+     "Marriage and family",
+     "Freedom of movement",
+     "Taking part in government"
+    ],
+    "a": 0,
+    "e": "Article 7. Equality before the law. All are equal before the law and equally protected from discrimination."
+   },
+   {
+    "q": "What is Article 8 of the Declaration about?",
+    "o": [
+     "Everyone is born equal",
+     "Remedy through the courts",
+     "Torture is banned",
+     "Assembly and association"
+    ],
+    "a": 1,
+    "e": "Article 8. Remedy through the courts. A person whose basic rights are violated has them restored by a national court."
+   }
+  ],
+  "2": [
+   {
+    "q": "What is Article 14 of the Declaration about?",
+    "o": [
+     "Asylum",
+     "Slavery is banned",
+     "Adequate standard of living",
+     "Rest"
+    ],
+    "a": 0,
+    "e": "Article 14. Asylum. A person may seek asylum from persecution in another country. An ordinary criminal cannot use this right."
+   },
+   {
+    "q": "What is Article 16 of the Declaration about?",
+    "o": [
+     "Marriage and family",
+     "Rest",
+     "Asylum",
+     "Assembly and association"
+    ],
+    "a": 0,
+    "e": "Article 16. Marriage and family. Adults found a family whatever their race, nationality or religion, only with the consent of both sides."
+   },
+   {
+    "q": "“Everyone has freedom of thought, conscience and religion and may change religion”. Which article of the Declaration does this describe?",
+    "o": [
+     "Remedy through the courts",
+     "Work",
+     "Equality before the law",
+     "Thought, conscience, religion"
+    ],
+    "a": 3,
+    "e": "Article 18. Thought, conscience, religion. Everyone has freedom of thought, conscience and religion and may change religion."
+   },
+   {
+    "q": "“The right to express opinions freely and to seek, receive and share information regardless of borders”. Which article of the Declaration does this describe?",
+    "o": [
+     "Adequate standard of living",
+     "Work",
+     "A just order",
+     "Freedom of expression"
+    ],
+    "a": 3,
+    "e": "Article 19. Freedom of expression. The right to express opinions freely and to seek, receive and share information regardless of borders."
+   },
+   {
+    "q": "“Everyone may own property, and it cannot be taken away arbitrarily”. Which article of the Declaration does this describe?",
+    "o": [
+     "Remedy through the courts",
+     "Property",
+     "Duties and limits",
+     "Asylum"
+    ],
+    "a": 1,
+    "e": "Article 17. Property. Everyone may own property, and it cannot be taken away arbitrarily."
+   },
+   {
+    "q": "What is Article 12 of the Declaration about?",
+    "o": [
+     "Life and liberty",
+     "Property",
+     "No discrimination",
+     "Privacy"
+    ],
+    "a": 3,
+    "e": "Article 12. Privacy. No arbitrary interference with private life, family, home, letters or honour."
+   },
+   {
+    "q": "What is Article 13 of the Declaration about?",
+    "o": [
+     "Freedom of movement",
+     "Freedom of expression",
+     "Social security",
+     "Taking part in government"
+    ],
+    "a": 0,
+    "e": "Article 13. Freedom of movement. The right to move and choose a home within a state, to leave any country and to return to one's own."
+   },
+   {
+    "q": "What is Article 15 of the Declaration about?",
+    "o": [
+     "No discrimination",
+     "Life and liberty",
+     "A just order",
+     "Nationality"
+    ],
+    "a": 3,
+    "e": "Article 15. Nationality. Everyone has the right to a nationality. It cannot be taken away arbitrarily."
+   },
+   {
+    "q": "“Elections and equal access to public service. The basis of power is the will of the people”. Which article of the Declaration does this describe?",
+    "o": [
+     "No abuse of rights",
+     "Thought, conscience, religion",
+     "Taking part in government",
+     "Asylum"
+    ],
+    "a": 2,
+    "e": "Article 21. Taking part in government. Elections and equal access to public service. The basis of power is the will of the people."
+   },
+   {
+    "q": "“Peaceful assembly and association are free. No one is forced to join”. Which article of the Declaration does this describe?",
+    "o": [
+     "Asylum",
+     "Person before the law",
+     "A just order",
+     "Assembly and association"
+    ],
+    "a": 3,
+    "e": "Article 20. Assembly and association. Peaceful assembly and association are free. No one is forced to join."
+   }
+  ],
+  "3": [
+   {
+    "q": "What is Article 22 of the Declaration about?",
+    "o": [
+     "Equality before the law",
+     "Social security",
+     "Assembly and association",
+     "Taking part in government"
+    ],
+    "a": 1,
+    "e": "Article 22. Social security. A member of society has the right to social security, depending on the resources of the state."
+   },
+   {
+    "q": "What is Article 23 of the Declaration about?",
+    "o": [
+     "Adequate standard of living",
+     "No arbitrary arrest",
+     "Work",
+     "Social security"
+    ],
+    "a": 2,
+    "e": "Article 23. Work. Free choice of work, equal pay for equal work, trade unions."
+   },
+   {
+    "q": "“The Declaration cannot be used to destroy the rights it contains”. Which article of the Declaration does this describe?",
+    "o": [
+     "Taking part in government",
+     "Social security",
+     "Culture and authorship",
+     "No abuse of rights"
+    ],
+    "a": 3,
+    "e": "Article 30. No abuse of rights. The Declaration cannot be used to destroy the rights it contains."
+   },
+   {
+    "q": "“Primary education is free and compulsory; higher education is open to all on merit”. Which article of the Declaration does this describe?",
+    "o": [
+     "A just order",
+     "Marriage and family",
+     "Education",
+     "Work"
+    ],
+    "a": 2,
+    "e": "Article 26. Education. Primary education is free and compulsory; higher education is open to all on merit."
+   },
+   {
+    "q": "What is Article 28 of the Declaration about?",
+    "o": [
+     "Duties and limits",
+     "Work",
+     "A just order",
+     "Freedom of movement"
+    ],
+    "a": 2,
+    "e": "Article 28. A just order. Everyone is entitled to a social and international order in which these rights are fully realised."
+   },
+   {
+    "q": "What is Article 24 of the Declaration about?",
+    "o": [
+     "Nationality",
+     "Freedom of expression",
+     "Presumption of innocence",
+     "Rest"
+    ],
+    "a": 3,
+    "e": "Article 24. Rest. Working hours are limited and paid holidays are given."
+   },
+   {
+    "q": "“Taking part in cultural life, benefiting from science, protection of authors' rights”. Which article of the Declaration does this describe?",
+    "o": [
+     "Privacy",
+     "A just order",
+     "Rest",
+     "Culture and authorship"
+    ],
+    "a": 3,
+    "e": "Article 27. Culture and authorship. Taking part in cultural life, benefiting from science, protection of authors' rights."
+   },
+   {
+    "q": "What is Article 29 of the Declaration about?",
+    "o": [
+     "Freedom of expression",
+     "A just order",
+     "No abuse of rights",
+     "Duties and limits"
+    ],
+    "a": 3,
+    "e": "Article 29. Duties and limits. A person has duties to society. Rights are limited only by law, for the rights of others and public order."
+   },
+   {
+    "q": "“A member of society has the right to social security, depending on the resources of the state”. Which article of the Declaration does this describe?",
+    "o": [
+     "Social security",
+     "Assembly and association",
+     "Equality before the law",
+     "Taking part in government"
+    ],
+    "a": 0,
+    "e": "Article 22. Social security. A member of society has the right to social security, depending on the resources of the state."
+   },
+   {
+    "q": "“Food, clothing, housing, medical care and help in hard times. Mother and child have special protection”. Which article of the Declaration does this describe?",
+    "o": [
+     "Adequate standard of living",
+     "No abuse of rights",
+     "Rest",
+     "Social security"
+    ],
+    "a": 0,
+    "e": "Article 25. Adequate standard of living. Food, clothing, housing, medical care and help in hard times. Mother and child have special protection."
+   }
+  ],
+  "4": [
+   {
+    "q": "“The four purposes of the UN: keep peace and security, build friendly relations based on the equality of peoples, solve problems through cooperation, and be a centre for harmonising the actions of states”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Composition of the Assembly",
+     "Original members",
+     "Purposes",
+     "Trusteeship function"
+    ],
+    "a": 2,
+    "e": "Article 1. Purposes. The four purposes of the UN: keep peace and security, build friendly relations based on the equality of peoples, solve problems through cooperation, and be a centre for harmonising the actions of states."
+   },
+   {
+    "q": "What is Article 8 of the UN Charter about?",
+    "o": [
+     "Purposes",
+     "Equality of men and women",
+     "Reports",
+     "Powers of the Assembly"
+    ],
+    "a": 1,
+    "e": "Article 8. Equality of men and women. Men and women take part in the organs in any capacity on equal terms."
+   },
+   {
+    "q": "What is Article 3 of the UN Charter about?",
+    "o": [
+     "Original members",
+     "Principal organs",
+     "Trusteeship function",
+     "Expulsion"
+    ],
+    "a": 0,
+    "e": "Article 3. Original members. States that took part in the San Francisco Conference or signed the 1942 Declaration and ratified the Charter."
+   },
+   {
+    "q": "“States that took part in the San Francisco Conference or signed the 1942 Declaration and ratified the Charter”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Principal organs",
+     "Expulsion",
+     "Trusteeship function",
+     "Original members"
+    ],
+    "a": 3,
+    "e": "Article 3. Original members. States that took part in the San Francisco Conference or signed the 1942 Declaration and ratified the Charter."
+   },
+   {
+    "q": "What is Article 4 of the UN Charter about?",
+    "o": [
+     "A state in arrears",
+     "Composition of the Assembly",
+     "Expulsion",
+     "New members"
+    ],
+    "a": 3,
+    "e": "Article 4. New members. A peace-loving state that accepts the obligations and is able to carry them out may join. The General Assembly decides on the recommendation of the Security Council."
+   },
+   {
+    "q": "What is Article 7 of the UN Charter about?",
+    "o": [
+     "Principal organs",
+     "Purposes",
+     "Trusteeship function",
+     "Studies and international law"
+    ],
+    "a": 0,
+    "e": "Article 7. Principal organs. Six principal organs: the General Assembly, the Security Council, the Economic and Social Council, the Trusteeship Council, the International Court of Justice and the Secretariat."
+   },
+   {
+    "q": "What is Article 6 of the UN Charter about?",
+    "o": [
+     "Suspension of rights",
+     "Questions of peace",
+     "New members",
+     "Expulsion"
+    ],
+    "a": 3,
+    "e": "Article 6. Expulsion. The Assembly may expel a state that persistently violates the principles, on the recommendation of the Council."
+   },
+   {
+    "q": "“Sovereign equality, fulfilling obligations in good faith, peaceful settlement of disputes, no use of force, assistance to the UN, non-interference in internal affairs”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Trusteeship function",
+     "Principles",
+     "New members",
+     "Questions of peace"
+    ],
+    "a": 1,
+    "e": "Article 2. Principles. Sovereign equality, fulfilling obligations in good faith, peaceful settlement of disputes, no use of force, assistance to the UN, non-interference in internal affairs."
+   },
+   {
+    "q": "“A peace-loving state that accepts the obligations and is able to carry them out may join. The General Assembly decides on the recommendation of the Security Council”. Which article of the UN Charter does this describe?",
+    "o": [
+     "New members",
+     "Composition of the Assembly",
+     "A state in arrears",
+     "Expulsion"
+    ],
+    "a": 0,
+    "e": "Article 4. New members. A peace-loving state that accepts the obligations and is able to carry them out may join. The General Assembly decides on the recommendation of the Security Council."
+   },
+   {
+    "q": "“The rights of a member against which the Council has taken enforcement action may be suspended; the Council restores them”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Suspension of rights",
+     "Budget",
+     "Reports",
+     "Sessions"
+    ],
+    "a": 0,
+    "e": "Article 5. Suspension of rights. The rights of a member against which the Council has taken enforcement action may be suspended; the Council restores them."
+   }
+  ],
+  "5": [
+   {
+    "q": "What is Article 21 of the UN Charter about?",
+    "o": [
+     "Reports",
+     "Sessions",
+     "Rules of procedure",
+     "Questions of peace"
+    ],
+    "a": 2,
+    "e": "Article 21. Rules of procedure. The Assembly adopts its own rules of procedure and elects a president for each session."
+   },
+   {
+    "q": "“The General Assembly includes all members, with at most 5 representatives from each state”. Which article of the UN Charter does this describe?",
+    "o": [
+     "New members",
+     "Composition of the Assembly",
+     "Sessions",
+     "Suspension of rights"
+    ],
+    "a": 1,
+    "e": "Article 9. Composition of the Assembly. The General Assembly includes all members, with at most 5 representatives from each state."
+   },
+   {
+    "q": "“The Assembly receives and considers reports from the Council and other organs”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Voting",
+     "Trusteeship function",
+     "Reports",
+     "Questions of peace"
+    ],
+    "a": 2,
+    "e": "Article 15. Reports. The Assembly receives and considers reports from the Council and other organs."
+   },
+   {
+    "q": "“The Assembly recommends measures for the peaceful adjustment of a situation that harms welfare or friendship”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Rules of procedure",
+     "Measures for peaceful adjustment",
+     "Regulation of armaments",
+     "Powers of the Assembly"
+    ],
+    "a": 1,
+    "e": "Article 14. Measures for peaceful adjustment. The Assembly recommends measures for the peaceful adjustment of a situation that harms welfare or friendship."
+   },
+   {
+    "q": "“The Assembly prepares studies and recommendations to develop cooperation and international law”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Powers of the Assembly",
+     "New members",
+     "Suspension of rights",
+     "Studies and international law"
+    ],
+    "a": 3,
+    "e": "Article 13. Studies and international law. The Assembly prepares studies and recommendations to develop cooperation and international law."
+   },
+   {
+    "q": "What is Article 11 of the UN Charter about?",
+    "o": [
+     "Questions of peace",
+     "A state in arrears",
+     "Powers of the Assembly",
+     "Principles"
+    ],
+    "a": 0,
+    "e": "Article 11. Questions of peace. The Assembly considers the principles of peace and disarmament. If action is needed, it refers the matter to the Council."
+   },
+   {
+    "q": "What is Article 18 of the UN Charter about?",
+    "o": [
+     "Measures for peaceful adjustment",
+     "Subsidiary organs of the Council",
+     "Reports",
+     "Voting"
+    ],
+    "a": 3,
+    "e": "Article 18. Voting. Each member has one vote. Important questions need two thirds of those present and voting, the rest a simple majority."
+   },
+   {
+    "q": "What is Article 16 of the UN Charter about?",
+    "o": [
+     "Trusteeship function",
+     "A state in arrears",
+     "Subsidiary organs of the Council",
+     "Measures for peaceful adjustment"
+    ],
+    "a": 0,
+    "e": "Article 16. Trusteeship function. The Assembly carries out functions for trust territories that are not strategic."
+   },
+   {
+    "q": "“While the Council is dealing with a dispute, the Assembly makes no recommendation unless the Council asks”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Suspension of rights",
+     "A case before the Council",
+     "Expulsion",
+     "Regulation of armaments"
+    ],
+    "a": 1,
+    "e": "Article 12. A case before the Council. While the Council is dealing with a dispute, the Assembly makes no recommendation unless the Council asks."
+   },
+   {
+    "q": "What is Article 10 of the UN Charter about?",
+    "o": [
+     "Questions of peace",
+     "Powers of the Assembly",
+     "Voting",
+     "Suspension of rights"
+    ],
+    "a": 1,
+    "e": "Article 10. Powers of the Assembly. It discusses any matter within the scope of the Charter and makes recommendations."
+   }
+  ],
+  "6": [
+   {
+    "q": "What is Article 32 of the UN Charter about?",
+    "o": [
+     "Responsibility of the Council",
+     "Decisions are binding",
+     "A party to the dispute",
+     "Investigation"
+    ],
+    "a": 2,
+    "e": "Article 32. A party to the dispute. A state that is a party to the dispute but not on the Council is also invited to the discussion without a vote."
+   },
+   {
+    "q": "What is Article 28 of the UN Charter about?",
+    "o": [
+     "Sessions",
+     "A state in arrears",
+     "Continuous work",
+     "Voting in the Council"
+    ],
+    "a": 2,
+    "e": "Article 28. Continuous work. The Council works continuously, and a representative of each member stays at UN headquarters."
+   },
+   {
+    "q": "“The Council draws up plans to regulate armaments with the help of the Military Staff Committee”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Regulation of armaments",
+     "Studies and international law",
+     "Budget",
+     "Bringing a dispute"
+    ],
+    "a": 0,
+    "e": "Article 26. Regulation of armaments. The Council draws up plans to regulate armaments with the help of the Military Staff Committee."
+   },
+   {
+    "q": "“The Council sets up subsidiary organs for itself”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Subsidiary organs of the Council",
+     "Measures without force",
+     "Trusteeship function",
+     "An interested member"
+    ],
+    "a": 0,
+    "e": "Article 29. Subsidiary organs of the Council. The Council sets up subsidiary organs for itself."
+   },
+   {
+    "q": "What is Article 23 of the UN Charter about?",
+    "o": [
+     "Composition of the Council",
+     "Continuous work",
+     "Measures for peaceful adjustment",
+     "Rules of procedure"
+    ],
+    "a": 0,
+    "e": "Article 23. Composition of the Council. 15 members: 5 permanent (China, France, Russia, the United Kingdom, the USA) and 10 elected for 2 years. A retiring member is not re-elected immediately. The text still says “USSR” and “Republic of China”."
+   },
+   {
+    "q": "What is Article 30 of the UN Charter about?",
+    "o": [
+     "Measures without force",
+     "Rules of the Council",
+     "Subsidiary organs of the Council",
+     "Investigation"
+    ],
+    "a": 1,
+    "e": "Article 30. Rules of the Council. The Council sets its own rules of procedure and the method of choosing its president."
+   },
+   {
+    "q": "What is Article 24 of the UN Charter about?",
+    "o": [
+     "A case before the Council",
+     "Responsibility of the Council",
+     "Budget",
+     "Trusteeship function"
+    ],
+    "a": 1,
+    "e": "Article 24. Responsibility of the Council. The Council has primary responsibility for peace and security."
+   },
+   {
+    "q": "“A member not on the Council takes part without a vote if its interests are affected”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Subsidiary organs",
+     "Voting in the Council",
+     "An interested member",
+     "A state in arrears"
+    ],
+    "a": 2,
+    "e": "Article 31. An interested member. A member not on the Council takes part without a vote if its interests are affected."
+   },
+   {
+    "q": "“Members accept and carry out the decisions of the Council”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Decisions are binding",
+     "Measures for peaceful adjustment",
+     "Voting",
+     "Voting in the Council"
+    ],
+    "a": 0,
+    "e": "Article 25. Decisions are binding. Members accept and carry out the decisions of the Council."
+   },
+   {
+    "q": "“Procedural matters need 9 votes. Others need 9 votes and the agreement of the permanent members: this is where the veto comes from”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Measures with force",
+     "Settlement procedure",
+     "Subsidiary organs",
+     "Voting in the Council"
+    ],
+    "a": 3,
+    "e": "Article 27. Voting in the Council. Procedural matters need 9 votes. Others need 9 votes and the agreement of the permanent members: this is where the veto comes from."
+   }
+  ],
+  "7": [
+   {
+    "q": "“Any member brings a dispute to the Council or the Assembly. A non-member state may also bring its own dispute if it accepts the obligation to settle it peacefully”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Voting in the Council",
+     "Rules of the Council",
+     "Bringing a dispute",
+     "Rules of procedure"
+    ],
+    "a": 2,
+    "e": "Article 35. Bringing a dispute. Any member brings a dispute to the Council or the Assembly. A non-member state may also bring its own dispute if it accepts the obligation to settle it peacefully."
+   },
+   {
+    "q": "“The Council recommends a suitable procedure. A legal dispute normally goes to the International Court of Justice”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Settlement procedure",
+     "Rules of procedure",
+     "Provisional measures",
+     "Plan for using force"
+    ],
+    "a": 0,
+    "e": "Article 36. Settlement procedure. The Council recommends a suitable procedure. A legal dispute normally goes to the International Court of Justice."
+   },
+   {
+    "q": "What is Article 36 of the UN Charter about?",
+    "o": [
+     "Provisional measures",
+     "Settlement procedure",
+     "Rules of procedure",
+     "Plan for using force"
+    ],
+    "a": 1,
+    "e": "Article 36. Settlement procedure. The Council recommends a suitable procedure. A legal dispute normally goes to the International Court of Justice."
+   },
+   {
+    "q": "What is Article 37 of the UN Charter about?",
+    "o": [
+     "Peaceful means",
+     "Plan for using force",
+     "At the request of the parties",
+     "Unresolved — to the Council"
+    ],
+    "a": 3,
+    "e": "Article 37. Unresolved — to the Council. If the means in Article 33 do not help, the parties refer the dispute to the Council."
+   },
+   {
+    "q": "What is Article 38 of the UN Charter about?",
+    "o": [
+     "Self-defence",
+     "At the request of the parties",
+     "Subsidiary organs of the Council",
+     "Plan for using force"
+    ],
+    "a": 1,
+    "e": "Article 38. At the request of the parties. If all the parties ask, the Council recommends a peaceful settlement."
+   },
+   {
+    "q": "What is Article 34 of the UN Charter about?",
+    "o": [
+     "Mutual assistance",
+     "Carrying out a decision",
+     "Investigation",
+     "Decisions are binding"
+    ],
+    "a": 2,
+    "e": "Article 34. Investigation. The Council checks whether a dispute threatens peace."
+   },
+   {
+    "q": "What is Article 33 of the UN Charter about?",
+    "o": [
+     "Peaceful means",
+     "Continuous work",
+     "Settlement procedure",
+     "Rules of the Council"
+    ],
+    "a": 0,
+    "e": "Article 33. Peaceful means. Negotiation, enquiry, mediation, conciliation, arbitration, court, regional organisations or other peaceful means the parties choose."
+   },
+   {
+    "q": "“Negotiation, enquiry, mediation, conciliation, arbitration, court, regional organisations or other peaceful means the parties choose”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Peaceful means",
+     "Settlement procedure",
+     "Continuous work",
+     "Rules of the Council"
+    ],
+    "a": 0,
+    "e": "Article 33. Peaceful means. Negotiation, enquiry, mediation, conciliation, arbitration, court, regional organisations or other peaceful means the parties choose."
+   },
+   {
+    "q": "“The Council checks whether a dispute threatens peace”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Carrying out a decision",
+     "Decisions are binding",
+     "Investigation",
+     "Mutual assistance"
+    ],
+    "a": 2,
+    "e": "Article 34. Investigation. The Council checks whether a dispute threatens peace."
+   },
+   {
+    "q": "“If the means in Article 33 do not help, the parties refer the dispute to the Council”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Plan for using force",
+     "Peaceful means",
+     "Unresolved — to the Council",
+     "At the request of the parties"
+    ],
+    "a": 2,
+    "e": "Article 37. Unresolved — to the Council. If the means in Article 33 do not help, the parties refer the dispute to the Council."
+   }
+  ],
+  "8": [
+   {
+    "q": "What is Article 52 of the UN Charter about?",
+    "o": [
+     "Keeping the Council informed",
+     "Measures with force",
+     "Regional organisations",
+     "The provider takes part"
+    ],
+    "a": 2,
+    "e": "Article 52. Regional organisations. Regional organisations deal with peace in line with UN purposes and are the first to try to settle a local dispute."
+   },
+   {
+    "q": "“Members keep air forces ready for urgent action”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Military Staff Committee",
+     "Peaceful means",
+     "Keeping the Council informed",
+     "Air forces"
+    ],
+    "a": 3,
+    "e": "Article 45. Air forces. Members keep air forces ready for urgent action."
+   },
+   {
+    "q": "What is Article 39 of the UN Charter about?",
+    "o": [
+     "The provider takes part",
+     "Determining a threat",
+     "Responsibility of the Council",
+     "Carrying out a decision"
+    ],
+    "a": 1,
+    "e": "Article 39. Determining a threat. The Council determines whether there is a threat to peace, a breach of peace or aggression."
+   },
+   {
+    "q": "“Members give the Council forces and assistance under special agreements”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Carrying out a decision",
+     "Regional organisations",
+     "Providing armed forces",
+     "Bringing a dispute"
+    ],
+    "a": 2,
+    "e": "Article 43. Providing armed forces. Members give the Council forces and assistance under special agreements."
+   },
+   {
+    "q": "“If Article 41 is not enough, air, sea and land forces are used”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Measures with force",
+     "Self-defence",
+     "Regional organisations",
+     "Determining a threat"
+    ],
+    "a": 0,
+    "e": "Article 42. Measures with force. If Article 41 is not enough, air, sea and land forces are used."
+   },
+   {
+    "q": "What is Article 54 of the UN Charter about?",
+    "o": [
+     "Who is responsible",
+     "A state that suffers",
+     "Measures with force",
+     "Keeping the Council informed"
+    ],
+    "a": 3,
+    "e": "Article 54. Keeping the Council informed. The Council is kept fully informed of regional action."
+   },
+   {
+    "q": "“Cutting economic relations, transport, communications and diplomatic relations”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Unresolved — to the Council",
+     "Regulation of armaments",
+     "Measures without force",
+     "Economic and social purpose"
+    ],
+    "a": 2,
+    "e": "Article 41. Measures without force. Cutting economic relations, transport, communications and diplomatic relations."
+   },
+   {
+    "q": "“The plan is drawn up with the help of the Military Staff Committee”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Who is responsible",
+     "Investigation",
+     "Plan for using force",
+     "The provider takes part"
+    ],
+    "a": 2,
+    "e": "Article 46. Plan for using force. The plan is drawn up with the help of the Military Staff Committee."
+   },
+   {
+    "q": "What is Article 40 of the UN Charter about?",
+    "o": [
+     "Provisional measures",
+     "Military Staff Committee",
+     "Providing armed forces",
+     "A state that suffers"
+    ],
+    "a": 0,
+    "e": "Article 40. Provisional measures. To keep the situation from getting worse, the Council calls on the parties to comply with provisional measures."
+   },
+   {
+    "q": "What is Article 44 of the UN Charter about?",
+    "o": [
+     "A state that suffers",
+     "A party to the dispute",
+     "The provider takes part",
+     "Bringing a dispute"
+    ],
+    "a": 2,
+    "e": "Article 44. The provider takes part. If forces are requested from a state not on the Council, it is invited to take part in the decision on their use."
+   }
+  ],
+  "9": [
+   {
+    "q": "“Promoting living standards, employment, health, education and human rights”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Military Staff Committee",
+     "Measures with force",
+     "Authorisation of the Council",
+     "Economic and social purpose"
+    ],
+    "a": 3,
+    "e": "Article 55. Economic and social purpose. Promoting living standards, employment, health, education and human rights."
+   },
+   {
+    "q": "“When needed, the UN starts negotiations to create a new agency”. Which article of the UN Charter does this describe?",
+    "o": [
+     "The provider takes part",
+     "Military Staff Committee",
+     "A new agency",
+     "Non-self-governing territories"
+    ],
+    "a": 2,
+    "e": "Article 59. A new agency. When needed, the UN starts negotiations to create a new agency."
+   },
+   {
+    "q": "What is Article 64 of the UN Charter about?",
+    "o": [
+     "Coordination",
+     "Representatives of agencies",
+     "Receiving reports",
+     "Authorisation of the Council"
+    ],
+    "a": 2,
+    "e": "Article 64. Receiving reports. ECOSOC may obtain reports from the agencies and members."
+   },
+   {
+    "q": "“Members act jointly and separately for the purposes of Article 55”. Which article of the UN Charter does this describe?",
+    "o": [
+     "The provider takes part",
+     "Pledge of the members",
+     "Commissions",
+     "Providing armed forces"
+    ],
+    "a": 1,
+    "e": "Article 56. Pledge of the members. Members act jointly and separately for the purposes of Article 55."
+   },
+   {
+    "q": "What is Article 71 of the UN Charter about?",
+    "o": [
+     "Non-self-governing territories",
+     "Receiving reports",
+     "Pledge of the members",
+     "Non-governmental organisations"
+    ],
+    "a": 3,
+    "e": "Article 71. Non-governmental organisations. ECOSOC consults non-governmental organisations."
+   },
+   {
+    "q": "“Agencies created by intergovernmental agreement (such as WHO and UNESCO) are linked with the UN”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Composition of ECOSOC",
+     "Specialised agencies",
+     "Non-governmental organisations",
+     "Representatives of agencies"
+    ],
+    "a": 1,
+    "e": "Article 57. Specialised agencies. Agencies created by intergovernmental agreement (such as WHO and UNESCO) are linked with the UN."
+   },
+   {
+    "q": "What is Article 67 of the UN Charter about?",
+    "o": [
+     "Economic and social purpose",
+     "Non-governmental organisations",
+     "Trusteeship system",
+     "Voting in ECOSOC"
+    ],
+    "a": 3,
+    "e": "Article 67. Voting in ECOSOC. Each member has one vote, and decisions are by simple majority."
+   },
+   {
+    "q": "What is Article 69 of the UN Charter about?",
+    "o": [
+     "Tasks from the Assembly",
+     "Who is responsible",
+     "Representatives of agencies",
+     "An interested state"
+    ],
+    "a": 3,
+    "e": "Article 69. An interested state. ECOSOC invites a member whose interests are affected, without a vote."
+   },
+   {
+    "q": "What is Article 70 of the UN Charter about?",
+    "o": [
+     "Non-self-governing territories",
+     "Non-strategic territory",
+     "Representatives of agencies",
+     "Coordination"
+    ],
+    "a": 2,
+    "e": "Article 70. Representatives of agencies. Representatives of the agencies take part in ECOSOC, and those of ECOSOC in the agencies, without a vote."
+   },
+   {
+    "q": "“The UN makes recommendations to coordinate the work of the agencies”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Coordination",
+     "Carrying out a decision",
+     "Agreements with agencies",
+     "Specialised agencies"
+    ],
+    "a": 0,
+    "e": "Article 58. Coordination. The UN makes recommendations to coordinate the work of the agencies."
+   }
+  ],
+  "10": [
+   {
+    "q": "What is Article 91 of the UN Charter about?",
+    "o": [
+     "Parties to the Statute",
+     "Getting assistance",
+     "Secretariat and Secretary-General",
+     "Not for member states"
+    ],
+    "a": 1,
+    "e": "Article 91. Getting assistance. The Trusteeship Council uses the help of ECOSOC and the agencies when needed."
+   },
+   {
+    "q": "“Trusteeship does not apply to the territory of a state that is a UN member”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Commissions",
+     "Non-governmental organisations",
+     "Not for member states",
+     "Tasks from the Assembly"
+    ],
+    "a": 2,
+    "e": "Article 78. Not for member states. Trusteeship does not apply to the territory of a state that is a UN member."
+   },
+   {
+    "q": "What is Article 73 of the UN Charter about?",
+    "o": [
+     "Receiving reports",
+     "Strategic area",
+     "Non-self-governing territories",
+     "Good neighbourliness"
+    ],
+    "a": 2,
+    "e": "Article 73. Non-self-governing territories. A state administering such a territory puts the interests of its people first and develops self-government."
+   },
+   {
+    "q": "“Former mandates, those detached from enemies in the Second World War and those handed over voluntarily”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Which territories",
+     "Non-self-governing territories",
+     "Contribution to peace",
+     "Agreements with agencies"
+    ],
+    "a": 0,
+    "e": "Article 77. Which territories. Former mandates, those detached from enemies in the Second World War and those handed over voluntarily."
+   },
+   {
+    "q": "“The terms are set by agreement of the states directly concerned”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Questionnaire",
+     "Terms of trusteeship",
+     "Getting assistance",
+     "Non-self-governing territories"
+    ],
+    "a": 1,
+    "e": "Article 79. Terms of trusteeship. The terms are set by agreement of the states directly concerned."
+   },
+   {
+    "q": "“The UN sets up a trusteeship system for territories placed under it by separate agreements”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Rules of ECOSOC",
+     "Voting in ECOSOC",
+     "Administering authority",
+     "Trusteeship system"
+    ],
+    "a": 3,
+    "e": "Article 75. Trusteeship system. The UN sets up a trusteeship system for territories placed under it by separate agreements."
+   },
+   {
+    "q": "What is Article 74 of the UN Charter about?",
+    "o": [
+     "Good neighbourliness",
+     "Representatives of agencies",
+     "Who is responsible",
+     "Questionnaire"
+    ],
+    "a": 0,
+    "e": "Article 74. Good neighbourliness. Policy towards these territories is also based on good neighbourliness."
+   },
+   {
+    "q": "What is Article 87 of the UN Charter about?",
+    "o": [
+     "Powers of the Trusteeship Council",
+     "Complying with a judgment",
+     "Trusteeship system",
+     "Initiative of the Secretary-General"
+    ],
+    "a": 0,
+    "e": "Article 87. Powers of the Trusteeship Council. It considers reports, accepts petitions and visits the territory at agreed times."
+   },
+   {
+    "q": "“Peace, the development of the people and preparation for self-government or independence, human rights”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Commissions",
+     "Questionnaire",
+     "Aims of trusteeship",
+     "Rules of the Trusteeship Council"
+    ],
+    "a": 2,
+    "e": "Article 76. Aims of trusteeship. Peace, the development of the people and preparation for self-government or independence, human rights."
+   },
+   {
+    "q": "What is Article 80 of the UN Charter about?",
+    "o": [
+     "Rights are preserved",
+     "Which territories",
+     "Composition of the Trusteeship Council",
+     "Parties to the Statute"
+    ],
+    "a": 0,
+    "e": "Article 80. Rights are preserved. Until an agreement is made, the existing rights of states and peoples do not change."
+   }
+  ],
+  "11": [
+   {
+    "q": "What is Article 92 of the UN Charter about?",
+    "o": [
+     "Rules of the Trusteeship Council",
+     "Voting in the Trusteeship Council",
+     "Advisory opinion",
+     "International Court of Justice"
+    ],
+    "a": 3,
+    "e": "Article 92. International Court of Justice. The principal judicial organ of the UN. Its Statute is an integral part of the Charter."
+   },
+   {
+    "q": "What is Article 97 of the UN Charter about?",
+    "o": [
+     "Amendments",
+     "Getting assistance",
+     "Secretariat and Secretary-General",
+     "Ratification of the Charter"
+    ],
+    "a": 2,
+    "e": "Article 97. Secretariat and Secretary-General. The Assembly appoints the Secretary-General on the recommendation of the Council. This is the chief administrative officer."
+   },
+   {
+    "q": "“The Secretary-General appoints the staff: the main criteria are competence and integrity, with regard to geographical diversity”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Complying with a judgment",
+     "Staff",
+     "Legal capacity",
+     "Initiative of the Secretary-General"
+    ],
+    "a": 1,
+    "e": "Article 101. Staff. The Secretary-General appoints the staff: the main criteria are competence and integrity, with regard to geographical diversity."
+   },
+   {
+    "q": "“Members may also agree to submit a dispute to another court”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Rules of the Trusteeship Council",
+     "Ratification of the Charter",
+     "Transitional period",
+     "Other courts"
+    ],
+    "a": 3,
+    "e": "Article 95. Other courts. Members may also agree to submit a dispute to another court."
+   },
+   {
+    "q": "What is Article 96 of the UN Charter about?",
+    "o": [
+     "Getting assistance",
+     "Advisory opinion",
+     "Languages of the text",
+     "Registration of treaties"
+    ],
+    "a": 1,
+    "e": "Article 96. Advisory opinion. The Assembly and the Council ask for an opinion on any legal question; other authorised organs, within their own field."
+   },
+   {
+    "q": "What is Article 93 of the UN Charter about?",
+    "o": [
+     "Rules of the Trusteeship Council",
+     "Registration of treaties",
+     "The Charter prevails",
+     "Parties to the Statute"
+    ],
+    "a": 3,
+    "e": "Article 93. Parties to the Statute. All UN members are automatically parties to the Statute."
+   },
+   {
+    "q": "“A member that is a party to the case complies with the decision. If it does not, the other party turns to the Security Council”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Complying with a judgment",
+     "Terms of trusteeship",
+     "Rights are preserved",
+     "Results of the Second World War"
+    ],
+    "a": 0,
+    "e": "Article 94. Complying with a judgment. A member that is a party to the case complies with the decision. If it does not, the other party turns to the Security Council."
+   },
+   {
+    "q": "“Acts in that capacity at meetings of the organs and reports to the Assembly every year”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Independence",
+     "Privileges and immunities",
+     "Duties of the Secretary-General",
+     "Staff"
+    ],
+    "a": 2,
+    "e": "Article 98. Duties of the Secretary-General. Acts in that capacity at meetings of the organs and reports to the Assembly every year."
+   },
+   {
+    "q": "“Brings to the Council's attention, on their own initiative, a matter that threatens peace”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Non-strategic territory",
+     "Rules of the Trusteeship Council",
+     "Initiative of the Secretary-General",
+     "Complying with a judgment"
+    ],
+    "a": 2,
+    "e": "Article 99. Initiative of the Secretary-General. Brings to the Council's attention, on their own initiative, a matter that threatens peace."
+   },
+   {
+    "q": "What is Article 100 of the UN Charter about?",
+    "o": [
+     "Independence",
+     "Secretariat and Secretary-General",
+     "Privileges and immunities",
+     "International Court of Justice"
+    ],
+    "a": 0,
+    "e": "Article 100. Independence. The Secretary-General and staff take no instructions from any government."
+   }
+  ],
+  "12": [
+   {
+    "q": "What is Article 104 of the UN Charter about?",
+    "o": [
+     "Ratification of the Charter",
+     "Legal capacity",
+     "Duties of the Secretary-General",
+     "Secretariat and Secretary-General"
+    ],
+    "a": 1,
+    "e": "Article 104. Legal capacity. In the territory of a member state the UN has the legal capacity needed for its functions."
+   },
+   {
+    "q": "What is Article 107 of the UN Charter about?",
+    "o": [
+     "Results of the Second World War",
+     "Ratification of the Charter",
+     "The Charter prevails",
+     "Initiative of the Secretary-General"
+    ],
+    "a": 0,
+    "e": "Article 107. Results of the Second World War. The Charter does not cancel measures taken as a result of the war against states that were enemies in it."
+   },
+   {
+    "q": "“Needs 2/3 of the votes of the Assembly and ratification by 2/3 of the members, including all permanent ones”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Complying with a judgment",
+     "Parties to the Statute",
+     "Secretariat and Secretary-General",
+     "Amendments"
+    ],
+    "a": 3,
+    "e": "Article 108. Amendments. Needs 2/3 of the votes of the Assembly and ratification by 2/3 of the members, including all permanent ones."
+   },
+   {
+    "q": "What is Article 105 of the UN Charter about?",
+    "o": [
+     "Languages of the text",
+     "Initiative of the Secretary-General",
+     "Rules of the Trusteeship Council",
+     "Privileges and immunities"
+    ],
+    "a": 3,
+    "e": "Article 105. Privileges and immunities. The UN, representatives of members and officials have the immunity needed for their functions."
+   },
+   {
+    "q": "“A treaty made by members is registered with the Secretariat. An unregistered one cannot be relied on before UN organs”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Getting assistance",
+     "Registration of treaties",
+     "The Charter prevails",
+     "Rules of the Trusteeship Council"
+    ],
+    "a": 1,
+    "e": "Article 102. Registration of treaties. A treaty made by members is registered with the Secretariat. An unregistered one cannot be relied on before UN organs."
+   },
+   {
+    "q": "What is Article 110 of the UN Charter about?",
+    "o": [
+     "Ratification of the Charter",
+     "Transitional period",
+     "Registration of treaties",
+     "Other courts"
+    ],
+    "a": 0,
+    "e": "Article 110. Ratification of the Charter. The Charter entered into force after ratification by five states and a majority of the other signatories."
+   },
+   {
+    "q": "“If an obligation under the Charter conflicts with another treaty, the Charter prevails”. Which article of the UN Charter does this describe?",
+    "o": [
+     "The Charter prevails",
+     "Other courts",
+     "Complying with a judgment",
+     "Voting in the Trusteeship Council"
+    ],
+    "a": 0,
+    "e": "Article 103. The Charter prevails. If an obligation under the Charter conflicts with another treaty, the Charter prevails."
+   },
+   {
+    "q": "What is Article 106 of the UN Charter about?",
+    "o": [
+     "Transitional period",
+     "Results of the Second World War",
+     "Getting assistance",
+     "Registration of treaties"
+    ],
+    "a": 0,
+    "e": "Article 106. Transitional period. Until the agreements in Article 43 enter into force, five major states consult for the sake of peace."
+   },
+   {
+    "q": "“A general conference may be called to review the Charter”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Advisory opinion",
+     "Staff",
+     "Review",
+     "Ratification of the Charter"
+    ],
+    "a": 2,
+    "e": "Article 109. Review. A general conference may be called to review the Charter."
+   },
+   {
+    "q": "“The Chinese, French, Russian, English and Spanish texts are equally authentic”. Which article of the UN Charter does this describe?",
+    "o": [
+     "Languages of the text",
+     "Transitional period",
+     "The Charter prevails",
+     "Review"
+    ],
+    "a": 0,
+    "e": "Article 111. Languages of the text. The Chinese, French, Russian, English and Spanish texts are equally authentic."
+   }
+  ],
+  "13": [
+   {
+    "q": "“Represent, protect interests, negotiate, study conditions by lawful means and report on them, develop friendship”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Mutual consent",
+     "Appointing staff",
+     "Persona non grata",
+     "Functions of a mission"
+    ],
+    "a": 3,
+    "e": "Article 3. Functions of a mission. Represent, protect interests, negotiate, study conditions by lawful means and report on them, develop friendship."
+   },
+   {
+    "q": "“Who the head of mission, the diplomatic, administrative and technical, and service staff and the diplomatic agent are, and what the premises of the mission are. A diplomatic agent is the head or a member of the diplomatic staff”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Persona non grata",
+     "Terms",
+     "Mutual consent",
+     "Office in another city"
+    ],
+    "a": 1,
+    "e": "Article 1. Terms. Who the head of mission, the diplomatic, administrative and technical, and service staff and the diplomatic agent are, and what the premises of the mission are. A diplomatic agent is the head or a member of the diplomatic staff."
+   },
+   {
+    "q": "“The sending state appoints staff freely. The name of a military attaché may be asked for in advance”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Appointing staff",
+     "Office in another city",
+     "Help with premises",
+     "Functions of a mission"
+    ],
+    "a": 0,
+    "e": "Article 7. Appointing staff. The sending state appoints staff freely. The name of a military attaché may be asked for in advance."
+   },
+   {
+    "q": "What is Article 9 of the 1961 Vienna Convention about?",
+    "o": [
+     "Persona non grata",
+     "Tax on premises",
+     "Help with premises",
+     "Mutual consent"
+    ],
+    "a": 0,
+    "e": "Article 9. Persona non grata. The receiving state may at any time, without giving reasons, declare a diplomat “persona non grata”. The diplomat is recalled."
+   },
+   {
+    "q": "What is Article 10 of the 1961 Vienna Convention about?",
+    "o": [
+     "One ambassador from several states",
+     "Precedence of heads",
+     "Terms",
+     "Notification"
+    ],
+    "a": 3,
+    "e": "Article 10. Notification. The ministry of foreign affairs is notified of the arrival, departure and appointment of staff."
+   },
+   {
+    "q": "“Diplomatic relations and permanent missions are established by mutual consent”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "One ambassador, several states",
+     "Mutual consent",
+     "Appointing staff",
+     "Functions of a mission"
+    ],
+    "a": 1,
+    "e": "Article 2. Mutual consent. Diplomatic relations and permanent missions are established by mutual consent."
+   },
+   {
+    "q": "What is Article 5 of the 1961 Vienna Convention about?",
+    "o": [
+     "Size of staff",
+     "One ambassador, several states",
+     "Persona non grata",
+     "Chargé d'affaires ad interim"
+    ],
+    "a": 1,
+    "e": "Article 5. One ambassador, several states. If the receiving states do not object, one head is accredited to several states."
+   },
+   {
+    "q": "What is Article 6 of the 1961 Vienna Convention about?",
+    "o": [
+     "Appointing staff",
+     "Office in another city",
+     "One ambassador from several states",
+     "Size of staff"
+    ],
+    "a": 2,
+    "e": "Article 6. One ambassador from several states. Two or more states may send one person as head of mission to another state."
+   },
+   {
+    "q": "What is Article 11 of the 1961 Vienna Convention about?",
+    "o": [
+     "Agrément",
+     "Size of staff",
+     "Classes of heads",
+     "Chargé d'affaires ad interim"
+    ],
+    "a": 1,
+    "e": "Article 11. Size of staff. If there is no agreement, the receiving state requires the number to be kept within reasonable limits."
+   },
+   {
+    "q": "“Before an ambassador is sent, the receiving state's agrément (consent) is obtained. The reason for a refusal need not be given”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Terms",
+     "Agrément",
+     "Nationality of staff",
+     "Functions of a mission"
+    ],
+    "a": 1,
+    "e": "Article 4. Agrément. Before an ambassador is sent, the receiving state's agrément (consent) is obtained. The reason for a refusal need not be given."
+   }
+  ],
+  "14": [
+   {
+    "q": "“Heads of each class are received by a uniform procedure”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Fees are tax-free",
+     "Flag and emblem",
+     "Uniform reception",
+     "Size of staff"
+    ],
+    "a": 2,
+    "e": "Article 18. Uniform reception. Heads of each class are received by a uniform procedure."
+   },
+   {
+    "q": "“The flag and emblem are used on the premises, the head's residence and transport”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Office in another city",
+     "Waiver of immunity",
+     "Flag and emblem",
+     "Providing facilities"
+    ],
+    "a": 2,
+    "e": "Article 20. Flag and emblem. The flag and emblem are used on the premises, the head's residence and transport."
+   },
+   {
+    "q": "“The head notifies the ministry of the order of precedence of the diplomatic staff”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Immunity from jurisdiction",
+     "Providing facilities",
+     "Help with premises",
+     "Precedence of staff"
+    ],
+    "a": 3,
+    "e": "Article 17. Precedence of staff. The head notifies the ministry of the order of precedence of the diplomatic staff."
+   },
+   {
+    "q": "What is Article 28 of the 1961 Vienna Convention about?",
+    "o": [
+     "Help with premises",
+     "Fees are tax-free",
+     "Immunity from jurisdiction",
+     "End of functions"
+    ],
+    "a": 1,
+    "e": "Article 28. Fees are tax-free. Fees the mission collects for official acts are not taxed."
+   },
+   {
+    "q": "What is Article 15 of the 1961 Vienna Convention about?",
+    "o": [
+     "Office in another city",
+     "Notification",
+     "Agreeing on the class",
+     "Classes of heads"
+    ],
+    "a": 2,
+    "e": "Article 15. Agreeing on the class. States agree on the class of the head of mission."
+   },
+   {
+    "q": "“Within a class, precedence depends on the date and time of taking up functions”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "One ambassador from several states",
+     "Precedence of heads",
+     "Immunity from jurisdiction",
+     "Notification"
+    ],
+    "a": 1,
+    "e": "Article 16. Precedence of heads. Within a class, precedence depends on the date and time of taking up functions."
+   },
+   {
+    "q": "What is Article 24 of the 1961 Vienna Convention about?",
+    "o": [
+     "Freedom of communication",
+     "Notification",
+     "Agreeing on the class",
+     "Archives are inviolable"
+    ],
+    "a": 3,
+    "e": "Article 24. Archives are inviolable. Archives and documents are inviolable at any time and in any place."
+   },
+   {
+    "q": "“Three classes: ambassadors and nuncios, envoys (envoy) and internuncios, and chargés d'affaires accredited to ministers for foreign affairs”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Help with premises",
+     "Freedom of movement",
+     "Nationality of staff",
+     "Classes of heads"
+    ],
+    "a": 3,
+    "e": "Article 14. Classes of heads. Three classes: ambassadors and nuncios, envoys (envoy) and internuncios, and chargés d'affaires accredited to ministers for foreign affairs."
+   },
+   {
+    "q": "What is Article 23 of the 1961 Vienna Convention about?",
+    "o": [
+     "Tax exemption",
+     "Tax on premises",
+     "Help with premises",
+     "Immunity from jurisdiction"
+    ],
+    "a": 1,
+    "e": "Article 23. Tax on premises. The premises are exempt from taxes, except charges for specific services."
+   },
+   {
+    "q": "What is Article 19 of the 1961 Vienna Convention about?",
+    "o": [
+     "Immunity from jurisdiction",
+     "The home is inviolable",
+     "The person is inviolable",
+     "Chargé d'affaires ad interim"
+    ],
+    "a": 3,
+    "e": "Article 19. Chargé d'affaires ad interim. If there is no head, a chargé d'affaires ad interim performs the functions."
+   }
+  ],
+  "15": [
+   {
+    "q": "What is Article 39 of the 1961 Vienna Convention about?",
+    "o": [
+     "Beginning and end",
+     "Customs",
+     "Tax exemption",
+     "Respect for the law"
+    ],
+    "a": 0,
+    "e": "Article 39. Beginning and end. Immunity begins on entering the territory and ends after departure. For official acts it continues."
+   },
+   {
+    "q": "“Personal and military obligations are not imposed”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Ratification",
+     "The person is inviolable",
+     "Exemption from obligations",
+     "Freedom of movement"
+    ],
+    "a": 2,
+    "e": "Article 35. Exemption from obligations. Personal and military obligations are not imposed."
+   },
+   {
+    "q": "“Full immunity in criminal cases. It also covers civil and administrative cases, with three exceptions: private immovable property, succession, personal commerce”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Uniform reception",
+     "Social security",
+     "A diplomat who is a local national",
+     "Immunity from jurisdiction"
+    ],
+    "a": 3,
+    "e": "Article 31. Immunity from jurisdiction. Full immunity in criminal cases. It also covers civil and administrative cases, with three exceptions: private immovable property, succession, personal commerce."
+   },
+   {
+    "q": "“Official and personal articles are duty-free. Personal baggage is inspected only on serious grounds, in the presence of the diplomat or a representative”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Exemption from obligations",
+     "End of functions",
+     "Waiver of immunity",
+     "Customs"
+    ],
+    "a": 3,
+    "e": "Article 36. Customs. Official and personal articles are duty-free. Personal baggage is inspected only on serious grounds, in the presence of the diplomat or a representative."
+   },
+   {
+    "q": "What is Article 29 of the 1961 Vienna Convention about?",
+    "o": [
+     "Chargé d'affaires ad interim",
+     "The person is inviolable",
+     "Tax on premises",
+     "Immunity from jurisdiction"
+    ],
+    "a": 1,
+    "e": "Article 29. The person is inviolable. A diplomat may not be arrested or detained and is given respect and protection."
+   },
+   {
+    "q": "“A diplomat is exempt from taxes, with exceptions such as indirect taxes, private immovable property and succession”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Freedom of communication",
+     "Customs",
+     "Tax exemption",
+     "Signature"
+    ],
+    "a": 2,
+    "e": "Article 34. Tax exemption. A diplomat is exempt from taxes, with exceptions such as indirect taxes, private immovable property and succession."
+   },
+   {
+    "q": "“A diplomat is exempt from the social security rules of the receiving state”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Premises are inviolable",
+     "Transit through a third state",
+     "Freedom of communication",
+     "Social security"
+    ],
+    "a": 3,
+    "e": "Article 33. Social security. A diplomat is exempt from the social security rules of the receiving state."
+   },
+   {
+    "q": "What is Article 32 of the 1961 Vienna Convention about?",
+    "o": [
+     "Beginning and end",
+     "Waiver of immunity",
+     "Flag and emblem",
+     "Help with premises"
+    ],
+    "a": 1,
+    "e": "Article 32. Waiver of immunity. It is the sending state, not the diplomat, that waives immunity. The waiver must be express."
+   },
+   {
+    "q": "What is Article 41 of the 1961 Vienna Convention about?",
+    "o": [
+     "Respect for the law",
+     "Accession",
+     "Transit through a third state",
+     "Freedom of communication"
+    ],
+    "a": 0,
+    "e": "Article 41. Respect for the law. A diplomat respects local laws and does not interfere in internal affairs. The premises are not used for other purposes."
+   },
+   {
+    "q": "What is Article 30 of the 1961 Vienna Convention about?",
+    "o": [
+     "The home is inviolable",
+     "Agreeing on the class",
+     "Immunity from jurisdiction",
+     "Flag and emblem"
+    ],
+    "a": 0,
+    "e": "Article 30. The home is inviolable. A diplomat's private residence, papers and property are also protected."
+   }
+  ],
+  "16": [
+   {
+    "q": "What is Article 53 of the 1961 Vienna Convention about?",
+    "o": [
+     "If relations are broken off",
+     "Protecting a third state's interests",
+     "Languages of the text",
+     "A diplomat who is a local national"
+    ],
+    "a": 2,
+    "e": "Article 53. Languages of the text. The English, Spanish, Chinese, Russian and French texts are equally authentic."
+   },
+   {
+    "q": "What is Article 46 of the 1961 Vienna Convention about?",
+    "o": [
+     "Social security",
+     "Signature",
+     "Non-discrimination",
+     "Protecting a third state's interests"
+    ],
+    "a": 3,
+    "e": "Article 46. Protecting a third state's interests. With consent and at that state's request, its interests are protected temporarily."
+   },
+   {
+    "q": "“Who may sign the Convention and until when”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Transit through a third state",
+     "Accession",
+     "If relations are broken off",
+     "Signature"
+    ],
+    "a": 3,
+    "e": "Article 48. Signature. Who may sign the Convention and until when."
+   },
+   {
+    "q": "“The instruments are deposited with the UN Secretary-General”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Non-discrimination",
+     "No commerce",
+     "Ratification",
+     "Accession"
+    ],
+    "a": 2,
+    "e": "Article 49. Ratification. The instruments are deposited with the UN Secretary-General."
+   },
+   {
+    "q": "What is Article 52 of the 1961 Vienna Convention about?",
+    "o": [
+     "Beginning and end",
+     "Languages of the text",
+     "Informing states",
+     "Transit through a third state"
+    ],
+    "a": 2,
+    "e": "Article 52. Informing states. The Secretary-General informs states of signatures, ratifications and accessions."
+   },
+   {
+    "q": "What is Article 50 of the 1961 Vienna Convention about?",
+    "o": [
+     "Accession",
+     "Languages of the text",
+     "Family and other staff",
+     "Respect for the law"
+    ],
+    "a": 0,
+    "e": "Article 50. Accession. A state that has not signed may accede later."
+   },
+   {
+    "q": "“When the sending state gives notice that they have ended, or the receiving state refuses to recognise the diplomat”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Tax exemption",
+     "Informing states",
+     "Beginning and end",
+     "End of functions"
+    ],
+    "a": 3,
+    "e": "Article 43. End of functions. When the sending state gives notice that they have ended, or the receiving state refuses to recognise the diplomat."
+   },
+   {
+    "q": "What is Article 47 of the 1961 Vienna Convention about?",
+    "o": [
+     "Respect for the law",
+     "Non-discrimination",
+     "Signature",
+     "Languages of the text"
+    ],
+    "a": 1,
+    "e": "Article 47. Non-discrimination. There is no discrimination between states. More favourable treatment by reciprocity or agreement is not discrimination."
+   },
+   {
+    "q": "“Even in armed conflict the diplomat and family are enabled to leave as soon as possible”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Help with departure",
+     "Social security",
+     "Family and other staff",
+     "Protecting a third state's interests"
+    ],
+    "a": 0,
+    "e": "Article 44. Help with departure. Even in armed conflict the diplomat and family are enabled to leave as soon as possible."
+   },
+   {
+    "q": "“Even in war the premises, property and archives are protected. They and the protection of interests may be entrusted to a third state”. Which article of the 1961 Vienna Convention does this describe?",
+    "o": [
+     "Non-discrimination",
+     "Protecting a third state's interests",
+     "Tax exemption",
+     "If relations are broken off"
+    ],
+    "a": 3,
+    "e": "Article 45. If relations are broken off. Even in war the premises, property and archives are protected. They and the protection of interests may be entrusted to a third state."
+   }
+  ],
+  "17": [
+   {
+    "q": "What is Article 14 of the 1963 Vienna Convention about?",
+    "o": [
+     "Consular functions",
+     "Notifying the authorities",
+     "Appointing staff",
+     "Consular commission"
+    ],
+    "a": 1,
+    "e": "Article 14. Notifying the authorities. Once the head is admitted, the authorities of the district are informed at once."
+   },
+   {
+    "q": "“Consular functions are performed by consular posts and diplomatic missions”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Who performs them",
+     "Consular commission",
+     "One person, two states",
+     "Appointment and admission"
+    ],
+    "a": 0,
+    "e": "Article 3. Who performs them. Consular functions are performed by consular posts and diplomatic missions."
+   },
+   {
+    "q": "“If the states concerned do not object, the post performs functions in another state too”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Opening a post",
+     "Functions in a third state",
+     "Consular functions",
+     "Terms"
+    ],
+    "a": 1,
+    "e": "Article 7. Functions in a third state. If the states concerned do not object, the post performs functions in another state too."
+   },
+   {
+    "q": "“With the consent of the receiving state; the seat, class and district are agreed”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Opening a post",
+     "Notifying the authorities",
+     "Appointment and admission",
+     "Functions in a third state"
+    ],
+    "a": 0,
+    "e": "Article 4. Opening a post. With the consent of the receiving state; the seat, class and district are agreed."
+   },
+   {
+    "q": "“They are established by mutual consent. Breaking off diplomatic relations does not automatically break off consular ones”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Precedence of heads",
+     "Classes of heads",
+     "Exequatur",
+     "Consular relations"
+    ],
+    "a": 3,
+    "e": "Article 2. Consular relations. They are established by mutual consent. Breaking off diplomatic relations does not automatically break off consular ones."
+   },
+   {
+    "q": "What is Article 1 of the 1963 Vienna Convention about?",
+    "o": [
+     "Terms",
+     "Opening a post",
+     "Consular commission",
+     "Functions in a third state"
+    ],
+    "a": 0,
+    "e": "Article 1. Terms. A consular post is a consulate-general, consulate, vice-consulate or consular agency. There are two kinds of consul: career and honorary."
+   },
+   {
+    "q": "What is Article 8 of the 1963 Vienna Convention about?",
+    "o": [
+     "On behalf of a third state",
+     "Exequatur",
+     "Diplomatic acts by a consul",
+     "Appointing staff"
+    ],
+    "a": 0,
+    "e": "Article 8. On behalf of a third state. If the receiving state does not object, it acts on behalf of a third state."
+   },
+   {
+    "q": "What is Article 6 of the 1963 Vienna Convention about?",
+    "o": [
+     "Outside the district",
+     "Notifying the authorities",
+     "Consular relations",
+     "Terms"
+    ],
+    "a": 0,
+    "e": "Article 6. Outside the district. Works in another area only with the consent of the receiving state."
+   },
+   {
+    "q": "“Four classes: consul-general, consul, vice-consul, consular agent”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Provisional admission",
+     "On behalf of a third state",
+     "Consular relations",
+     "Classes of heads"
+    ],
+    "a": 3,
+    "e": "Article 9. Classes of heads. Four classes: consul-general, consul, vice-consul, consular agent."
+   },
+   {
+    "q": "What is Article 5 of the 1963 Vienna Convention about?",
+    "o": [
+     "Terms",
+     "Exequatur",
+     "Consular functions",
+     "One person, two states"
+    ],
+    "a": 2,
+    "e": "Article 5. Consular functions. Protecting nationals, passports and visas, notarial and civil registry work, help with inheritance, trade and cultural ties."
+   }
+  ],
+  "18": [
+   {
+    "q": "“With consent one person may be the consul of two or more states”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Diplomatic acts by a consul",
+     "One person, two states",
+     "Precedence of heads",
+     "Exequatur"
+    ],
+    "a": 1,
+    "e": "Article 18. One person, two states. With consent one person may be the consul of two or more states."
+   },
+   {
+    "q": "What is Article 25 of the 1963 Vienna Convention about?",
+    "o": [
+     "Departure",
+     "Consular fees",
+     "End of functions",
+     "Nationality"
+    ],
+    "a": 2,
+    "e": "Article 25. End of functions. On notice from the sending state, on withdrawal of the exequatur, or when the person is no longer regarded as staff."
+   },
+   {
+    "q": "“The ministry is notified of the precedence of consular officers”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "End of functions",
+     "Communication and the bag",
+     "Protection of premises",
+     "Precedence of staff"
+    ],
+    "a": 3,
+    "e": "Article 21. Precedence of staff. The ministry is notified of the precedence of consular officers."
+   },
+   {
+    "q": "“If there is no head, an acting head runs the post”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Precedence of heads",
+     "Classes of heads",
+     "On behalf of a third state",
+     "Acting head"
+    ],
+    "a": 3,
+    "e": "Article 15. Acting head. If there is no head, an acting head runs the post."
+   },
+   {
+    "q": "What is Article 19 of the 1963 Vienna Convention about?",
+    "o": [
+     "End of functions",
+     "On behalf of a third state",
+     "Classes of heads",
+     "Appointing staff"
+    ],
+    "a": 3,
+    "e": "Article 19. Appointing staff. The sending state appoints staff freely and gives notice in advance."
+   },
+   {
+    "q": "What is Article 24 of the 1963 Vienna Convention about?",
+    "o": [
+     "Exequatur",
+     "Notification",
+     "Appointing staff",
+     "Notifying the authorities"
+    ],
+    "a": 1,
+    "e": "Article 24. Notification. The ministry of foreign affairs is told of appointments, arrivals and departures."
+   },
+   {
+    "q": "“In each class precedence depends on the date of the exequatur”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Precedence of heads",
+     "Outside the district",
+     "Provisional admission",
+     "Providing facilities"
+    ],
+    "a": 0,
+    "e": "Article 16. Precedence of heads. In each class precedence depends on the date of the exequatur."
+   },
+   {
+    "q": "What is Article 22 of the 1963 Vienna Convention about?",
+    "o": [
+     "Nationality",
+     "Precedence of heads",
+     "Inviolability of premises",
+     "Provisional admission"
+    ],
+    "a": 0,
+    "e": "Article 22. Nationality. An officer is normally a national of the sending state; a local national only with consent."
+   },
+   {
+    "q": "What is Article 17 of the 1963 Vienna Convention about?",
+    "o": [
+     "Classes of heads",
+     "Diplomatic acts by a consul",
+     "Acting head",
+     "Opening a post"
+    ],
+    "a": 1,
+    "e": "Article 17. Diplomatic acts by a consul. If there is no diplomatic mission, a consul does diplomatic work with consent but gets no diplomatic immunity."
+   },
+   {
+    "q": "“If there is no agreement, the number must be kept within reasonable limits”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Precedence of heads",
+     "Size of staff",
+     "Tax on premises",
+     "Providing facilities"
+    ],
+    "a": 1,
+    "e": "Article 20. Size of staff. If there is no agreement, the number must be kept within reasonable limits."
+   }
+  ],
+  "19": [
+   {
+    "q": "“The premises of the post and the residence of a career head are exempt from taxes”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Protection of premises",
+     "Contact with the authorities",
+     "Tax on premises",
+     "Diplomatic acts by a consul"
+    ],
+    "a": 2,
+    "e": "Article 32. Tax on premises. The premises of the post and the residence of a career head are exempt from taxes."
+   },
+   {
+    "q": "What is Article 29 of the 1963 Vienna Convention about?",
+    "o": [
+     "Flag and emblem",
+     "Consular fees",
+     "Nationality",
+     "Acting head"
+    ],
+    "a": 0,
+    "e": "Article 29. Flag and emblem. The flag and emblem are used on the building, the head's residence and official transport."
+   },
+   {
+    "q": "“If a detained foreigner asks, the consulate is informed without delay. The person is told of this right, and the consul visits”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Contact with nationals",
+     "Exemption from work permits",
+     "Freedom of movement",
+     "Personal inviolability"
+    ],
+    "a": 0,
+    "e": "Article 36. Contact with nationals. If a detained foreigner asks, the consulate is informed without delay. The person is told of this right, and the consul visits."
+   },
+   {
+    "q": "“Staff move freely except in closed areas”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Communication and the bag",
+     "Social security",
+     "Providing facilities",
+     "Freedom of movement"
+    ],
+    "a": 3,
+    "e": "Article 34. Freedom of movement. Staff move freely except in closed areas."
+   },
+   {
+    "q": "What is Article 30 of the 1963 Vienna Convention about?",
+    "o": [
+     "Finding premises",
+     "Protection of officers",
+     "Tax on premises",
+     "Acting head"
+    ],
+    "a": 0,
+    "e": "Article 30. Finding premises. Help is given to acquire or find premises."
+   },
+   {
+    "q": "“The consular bag is not detained. On serious grounds it may be asked to be opened before a representative; if refused, it is returned”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Communication and the bag",
+     "Size of staff",
+     "Protection of premises",
+     "Contact with the authorities"
+    ],
+    "a": 0,
+    "e": "Article 35. Communication and the bag. The consular bag is not detained. On serious grounds it may be asked to be opened before a representative; if refused, it is returned."
+   },
+   {
+    "q": "What is Article 33 of the 1963 Vienna Convention about?",
+    "o": [
+     "Flag and emblem",
+     "Death, guardianship, wrecks",
+     "Archives are inviolable",
+     "Nationality"
+    ],
+    "a": 2,
+    "e": "Article 33. Archives are inviolable. Consular archives are inviolable at any time and in any place."
+   },
+   {
+    "q": "“The part used for work is not entered without consent. In an urgent disaster such as a fire consent is presumed”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Consular fees",
+     "Inviolability of premises",
+     "Size of staff",
+     "Precedence of heads"
+    ],
+    "a": 1,
+    "e": "Article 31. Inviolability of premises. The part used for work is not entered without consent. In an urgent disaster such as a fire consent is presumed."
+   },
+   {
+    "q": "What is Article 38 of the 1963 Vienna Convention about?",
+    "o": [
+     "Flag and emblem",
+     "Consular fees",
+     "Customs duty",
+     "Contact with the authorities"
+    ],
+    "a": 3,
+    "e": "Article 38. Contact with the authorities. A consul turns to the authorities of the district and, if allowed, to central bodies."
+   },
+   {
+    "q": "What is Article 28 of the 1963 Vienna Convention about?",
+    "o": [
+     "Inviolability of premises",
+     "Precedence of heads",
+     "Death, guardianship, wrecks",
+     "Providing facilities"
+    ],
+    "a": 3,
+    "e": "Article 28. Providing facilities. The post is given full facilities for its work."
+   }
+  ],
+  "20": [
+   {
+    "q": "What is Article 45 of the 1963 Vienna Convention about?",
+    "o": [
+     "Giving evidence",
+     "Personal inviolability",
+     "Respect for the law",
+     "Waiver"
+    ],
+    "a": 3,
+    "e": "Article 45. Waiver. The sending state waives immunity expressly and in writing."
+   },
+   {
+    "q": "What is Article 51 of the 1963 Vienna Convention about?",
+    "o": [
+     "Inheritance",
+     "Tax",
+     "Notice of arrest",
+     "Protection of an honorary consul"
+    ],
+    "a": 0,
+    "e": "Article 51. Inheritance. The movable property of a deceased member may be exported and is not taxed, on the conditions in the article."
+   },
+   {
+    "q": "What is Article 41 of the 1963 Vienna Convention about?",
+    "o": [
+     "Exemption from registration",
+     "Waiver",
+     "Respect for the law",
+     "Personal inviolability"
+    ],
+    "a": 3,
+    "e": "Article 41. Personal inviolability. Arrest is possible only for a grave crime and by decision of a competent court."
+   },
+   {
+    "q": "“If a member of staff is detained, the head is told at once. If it is the head, the sending state is told”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Tax",
+     "Notice of arrest",
+     "Exemption from obligations",
+     "Death, guardianship, wrecks"
+    ],
+    "a": 1,
+    "e": "Article 42. Notice of arrest. If a member of staff is detained, the head is told at once. If it is the head, the sending state is told."
+   },
+   {
+    "q": "What is Article 55 of the 1963 Vienna Convention about?",
+    "o": [
+     "Respect for the law",
+     "Tax on honorary premises",
+     "Exemption from work permits",
+     "Criminal proceedings"
+    ],
+    "a": 0,
+    "e": "Article 55. Respect for the law. Respect for local laws, no interference in internal affairs."
+   },
+   {
+    "q": "“Staff may be called as witnesses but do not testify on official matters”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Private income",
+     "A third state",
+     "Giving evidence",
+     "Inviolability of premises"
+    ],
+    "a": 2,
+    "e": "Article 44. Giving evidence. Staff may be called as witnesses but do not testify on official matters."
+   },
+   {
+    "q": "“Exempt from alien registration and residence permits”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Protection of honorary premises",
+     "Communication and the bag",
+     "Exemption from registration",
+     "Protection of officers"
+    ],
+    "a": 2,
+    "e": "Article 46. Exemption from registration. Exempt from alien registration and residence permits."
+   },
+   {
+    "q": "What is Article 49 of the 1963 Vienna Convention about?",
+    "o": [
+     "Respect for the law",
+     "Private income",
+     "Tax",
+     "Freedom of movement"
+    ],
+    "a": 2,
+    "e": "Article 49. Tax. An officer and family are exempt from taxes, with a number of exceptions."
+   },
+   {
+    "q": "“Immunity covers only official acts. Exceptions: a personal contract and a claim over a traffic accident”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Communication and the bag",
+     "Providing facilities",
+     "Contact with nationals",
+     "Immunity from jurisdiction"
+    ],
+    "a": 3,
+    "e": "Article 43. Immunity from jurisdiction. Immunity covers only official acts. Exceptions: a personal contract and a claim over a traffic accident."
+   },
+   {
+    "q": "“A consular officer is treated with respect and protected”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Freedom of movement",
+     "Exemption from registration",
+     "Customs duty",
+     "Protection of officers"
+    ],
+    "a": 3,
+    "e": "Article 40. Protection of officers. A consular officer is treated with respect and protected."
+   }
+  ],
+  "21": [
+   {
+    "q": "What is Article 59 of the 1963 Vienna Convention about?",
+    "o": [
+     "Honorary archives",
+     "Waiver",
+     "Protection of honorary premises",
+     "Exemption from registration"
+    ],
+    "a": 2,
+    "e": "Article 59. Protection of honorary premises. The state protects the premises of an honorary post against intrusion and damage."
+   },
+   {
+    "q": "What is Article 63 of the 1963 Vienna Convention about?",
+    "o": [
+     "Criminal proceedings",
+     "A third state",
+     "Exemption from obligations",
+     "Exemption from registration"
+    ],
+    "a": 0,
+    "e": "Article 63. Criminal proceedings. If criminal proceedings are opened, an honorary consul appears before the authorities; the case is conducted with respect and with as little hindrance to consular work as possible."
+   },
+   {
+    "q": "What is Article 62 of the 1963 Vienna Convention about?",
+    "o": [
+     "Duty for honorary posts",
+     "Exemption from obligations",
+     "Consular work in an embassy",
+     "Other agreements"
+    ],
+    "a": 0,
+    "e": "Article 62. Duty for honorary posts. Only the official articles of the post are duty-free."
+   },
+   {
+    "q": "What is Article 58 of the 1963 Vienna Convention about?",
+    "o": [
+     "Local nationals",
+     "Consular work in an embassy",
+     "Rules on honorary posts",
+     "Respect for the law"
+    ],
+    "a": 2,
+    "e": "Article 58. Rules on honorary posts. It says which articles apply to honorary posts. The family of an honorary consul gets no privileges."
+   },
+   {
+    "q": "“The protection needed because of the position is provided”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Vehicle insurance",
+     "Protection of an honorary consul",
+     "Inheritance",
+     "Respect for the law"
+    ],
+    "a": 1,
+    "e": "Article 64. Protection of an honorary consul. The protection needed because of the position is provided."
+   },
+   {
+    "q": "“The archives are inviolable if kept separate from other papers and articles”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Tax on honorary premises",
+     "Respect for the law",
+     "Honorary archives",
+     "Social security"
+    ],
+    "a": 2,
+    "e": "Article 61. Honorary archives. The archives are inviolable if kept separate from other papers and articles."
+   },
+   {
+    "q": "What is Article 68 of the 1963 Vienna Convention about?",
+    "o": [
+     "Entry into force",
+     "Private income",
+     "An optional institution",
+     "Consular work in an embassy"
+    ],
+    "a": 2,
+    "e": "Article 68. An optional institution. Each state decides for itself whether to appoint or receive honorary consuls."
+   },
+   {
+    "q": "“A building owned or leased by the sending state is exempt from taxes”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Customs duty",
+     "Local nationals",
+     "Protection of an honorary consul",
+     "Tax on honorary premises"
+    ],
+    "a": 3,
+    "e": "Article 60. Tax on honorary premises. A building owned or leased by the sending state is exempt from taxes."
+   },
+   {
+    "q": "“Payment from the sending state for consular functions is not taxed”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "A third state",
+     "Tax on an honorary consul",
+     "Protection of honorary premises",
+     "Private income"
+    ],
+    "a": 1,
+    "e": "Article 66. Tax on an honorary consul. Payment from the sending state for consular functions is not taxed."
+   },
+   {
+    "q": "“An honorary consul is exempt from registration and residence permits, but not if working for personal income”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Local nationals",
+     "Rules on honorary posts",
+     "An honorary consul and registration",
+     "Tax on honorary premises"
+    ],
+    "a": 2,
+    "e": "Article 65. An honorary consul and registration. An honorary consul is exempt from registration and residence permits, but not if working for personal income."
+   }
+  ],
+  "22": [
+   {
+    "q": "“It does not affect other agreements in force; states may supplement it with new ones”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Duty for honorary posts",
+     "Informing states",
+     "Languages of the text",
+     "Other agreements"
+    ],
+    "a": 3,
+    "e": "Article 73. Other agreements. It does not affect other agreements in force; states may supplement it with new ones."
+   },
+   {
+    "q": "What is Article 74 of the 1963 Vienna Convention about?",
+    "o": [
+     "Ratification",
+     "Entry into force",
+     "Tax on honorary premises",
+     "Signature"
+    ],
+    "a": 3,
+    "e": "Article 74. Signature. Who may sign the Convention and until when."
+   },
+   {
+    "q": "What is Article 70 of the 1963 Vienna Convention about?",
+    "o": [
+     "Signature",
+     "Consular work in an embassy",
+     "Protection of honorary premises",
+     "Tax on honorary premises"
+    ],
+    "a": 1,
+    "e": "Article 70. Consular work in an embassy. A diplomatic mission also performs consular functions. Its diplomats keep their diplomatic immunity."
+   },
+   {
+    "q": "“The instruments are handed to the UN Secretary-General”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Ratification",
+     "Protection of an honorary consul",
+     "Exemption from registration",
+     "Honorary archives"
+    ],
+    "a": 0,
+    "e": "Article 75. Ratification. The instruments are handed to the UN Secretary-General."
+   },
+   {
+    "q": "“Other states may accede later”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Exemption from obligations",
+     "Consular work in an embassy",
+     "Local nationals",
+     "Accession"
+    ],
+    "a": 3,
+    "e": "Article 76. Accession. Other states may accede later."
+   },
+   {
+    "q": "“There is no discrimination between states; reciprocity is not discrimination”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Non-discrimination",
+     "An optional institution",
+     "Ratification",
+     "Consular agency"
+    ],
+    "a": 0,
+    "e": "Article 72. Non-discrimination. There is no discrimination between states; reciprocity is not discrimination."
+   },
+   {
+    "q": "What is Article 79 of the 1963 Vienna Convention about?",
+    "o": [
+     "Ratification",
+     "Languages of the text",
+     "Consular work in an embassy",
+     "An optional institution"
+    ],
+    "a": 1,
+    "e": "Article 79. Languages of the text. The English, Spanish, Chinese, Russian and French texts are equal."
+   },
+   {
+    "q": "“A state decides for itself whether to open an agency not run by the head of another post”. Which article of the 1963 Vienna Convention does this describe?",
+    "o": [
+     "Other agreements",
+     "Protection of an honorary consul",
+     "Consular agency",
+     "Respect for the law"
+    ],
+    "a": 2,
+    "e": "Article 69. Consular agency. A state decides for itself whether to open an agency not run by the head of another post."
+   },
+   {
+    "q": "What is Article 71 of the 1963 Vienna Convention about?",
+    "o": [
+     "Entry into force",
+     "Consular agency",
+     "Tax on honorary premises",
+     "Local nationals"
+    ],
+    "a": 3,
+    "e": "Article 71. Local nationals. An officer who is a national of the receiving state is protected only for official acts."
+   },
+   {
+    "q": "What is Article 77 of the 1963 Vienna Convention about?",
+    "o": [
+     "Entry into force",
+     "Consular work in an embassy",
+     "Other agreements",
+     "Consular agency"
+    ],
+    "a": 0,
+    "e": "Article 77. Entry into force. It entered into force on day 30 after instrument no. 22."
+   }
+  ]
+ }
+}

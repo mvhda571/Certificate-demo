@@ -10,8 +10,8 @@ const MNEMONIC_SECTIONS = ['Eslab qolish hiylasi', 'Как запомнить', 
 const HIGHLIGHT_SECTIONS = ['Asosiy g‘oya', 'Главная идея', 'Main idea', ...MNEMONIC_SECTIONS]
 const HIGHLIGHT_BOX = 'rounded-2xl border border-orange-200 bg-orange-50/60 p-5 dark:border-orange-500/20 dark:bg-orange-500/5'
 const headingClass = highlight => `mb-3 flex items-center gap-2 text-xs font-black uppercase tracking-[.2em] ${highlight ? 'text-orange-600 dark:text-orange-300' : 'text-slate-400'}`
-// Qonun kitoblarida modda ostidagi izoh: "> Izoh (qonun matni emas): ...".
-const NOTE = /^>\s*(Izoh \([^)]+\)):\s*(.+)$/
+// Modda ostidagi izoh: "> Izoh (qonun matni emas): ...", "> Izoh (qisqacha mazmun, rasmiy matn emas). ...".
+const NOTE = /^>\s*((?:Izoh|Комментарий|Note) \([^)]+\))[:.]\s*(.+)$/
 // Matni o'zbekcha qoladigan rasmiy kitoblarda bizning sarlavhalarimiz interfeys tilida chiqadi.
 const HEADING_KEYS = { 'Asosiy g‘oya': 'main', 'Xotira xaritasi': 'map', 'Izoh (qonun matni emas)': 'note' }
 
@@ -36,7 +36,7 @@ function MarkdownBlock({ body, isMap = false }) {
   const blocks = []
   for (let index = 0; index < lines.length; index += 1) {
     const line = lines[index].trim()
-    if (!line) continue
+    if (!line || line === '>') continue
     if (line.startsWith('|')) {
       const rows = []
       while (index < lines.length && lines[index].trim().startsWith('|')) { rows.push(lines[index].trim()); index += 1 }

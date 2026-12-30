@@ -1,0 +1,2468 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Deklaratsiyaning 6-moddasi nima haqida?",
+    "o": [
+     "So‘z erkinligi",
+     "Huquq subyekti",
+     "Boshpana",
+     "Fikr, vijdon, din"
+    ],
+    "a": 1,
+    "e": "6-modda. Huquq subyekti. Har kim har joyda huquq egasi deb tan olinadi."
+   },
+   {
+    "q": "Deklaratsiyaning 4-moddasi nima haqida?",
+    "o": [
+     "Aybsizlik prezumpsiyasi",
+     "Qonun oldida tenglik",
+     "O‘zboshimcha qamash yo‘q",
+     "Qullik taqiqlanadi"
+    ],
+    "a": 3,
+    "e": "4-modda. Qullik taqiqlanadi. Qullik va qul savdosining barcha turlari taqiqlangan."
+   },
+   {
+    "q": "Deklaratsiyaning 2-moddasi nima haqida?",
+    "o": [
+     "O‘zboshimcha qamash yo‘q",
+     "Shaxsiy hayot siri",
+     "Qullik taqiqlanadi",
+     "Kamsitish yo‘q"
+    ],
+    "a": 3,
+    "e": "2-modda. Kamsitish yo‘q. Bu huquqlar irq, jins, til, din, mulk yoki davlatidan qat’i nazar hammaniki."
+   },
+   {
+    "q": "Deklaratsiyaning 5-moddasi nima haqida?",
+    "o": [
+     "Qiynoq taqiqlanadi",
+     "Yig‘ilish va uyushma",
+     "Aybsizlik prezumpsiyasi",
+     "Xolis va ochiq sud"
+    ],
+    "a": 0,
+    "e": "5-modda. Qiynoq taqiqlanadi. Qiynoq, shafqatsiz yoki qadr-qimmatni kamsitadigan muomala va jazo taqiqlangan."
+   },
+   {
+    "q": "“Asossiz ushlash, qamash va quvg‘in qilish mumkin emas”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Qonun oldida tenglik",
+     "O‘zboshimcha qamash yo‘q",
+     "Fikr, vijdon, din",
+     "Kamsitish yo‘q"
+    ],
+    "a": 1,
+    "e": "9-modda. O‘zboshimcha qamash yo‘q. Asossiz ushlash, qamash va quvg‘in qilish mumkin emas."
+   },
+   {
+    "q": "“Har kimning ishini mustaqil va xolis sud ochiq ko‘radi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Hamma teng tug‘iladi",
+     "Qonun oldida tenglik",
+     "Mulk",
+     "Xolis va ochiq sud"
+    ],
+    "a": 3,
+    "e": "10-modda. Xolis va ochiq sud. Har kimning ishini mustaqil va xolis sud ochiq ko‘radi."
+   },
+   {
+    "q": "“Har kim yashash, erkinlik va shaxsiy daxlsizlik huquqiga ega”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Huquq subyekti",
+     "Kamsitish yo‘q",
+     "Yashash va erkinlik",
+     "O‘zboshimcha qamash yo‘q"
+    ],
+    "a": 2,
+    "e": "3-modda. Yashash va erkinlik. Har kim yashash, erkinlik va shaxsiy daxlsizlik huquqiga ega."
+   },
+   {
+    "q": "“Insonlar erkin va teng tug‘iladi, bir-biriga birodardek munosabatda bo‘lishi kerak”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Aybsizlik prezumpsiyasi",
+     "Qiynoq taqiqlanadi",
+     "Xolis va ochiq sud",
+     "Hamma teng tug‘iladi"
+    ],
+    "a": 3,
+    "e": "1-modda. Hamma teng tug‘iladi. Insonlar erkin va teng tug‘iladi, bir-biriga birodardek munosabatda bo‘lishi kerak."
+   },
+   {
+    "q": "“Hamma qonun oldida teng va kamsitishdan teng himoyalanadi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Qonun oldida tenglik",
+     "Nikoh va oila",
+     "Erkin yurish",
+     "Davlat boshqaruvi"
+    ],
+    "a": 0,
+    "e": "7-modda. Qonun oldida tenglik. Hamma qonun oldida teng va kamsitishdan teng himoyalanadi."
+   },
+   {
+    "q": "Deklaratsiyaning 8-moddasi nima haqida?",
+    "o": [
+     "Hamma teng tug‘iladi",
+     "Sud orqali tiklash",
+     "Qiynoq taqiqlanadi",
+     "Yig‘ilish va uyushma"
+    ],
+    "a": 1,
+    "e": "8-modda. Sud orqali tiklash. Asosiy huquqi buzilgan odam milliy sud orqali uni tiklatadi."
+   }
+  ],
+  "2": [
+   {
+    "q": "Deklaratsiyaning 14-moddasi nima haqida?",
+    "o": [
+     "Boshpana",
+     "Qullik taqiqlanadi",
+     "Munosib turmush",
+     "Dam olish"
+    ],
+    "a": 0,
+    "e": "14-modda. Boshpana. Ta’qibdan boshqa davlatda boshpana izlash mumkin. Oddiy jinoyatchi bundan foydalana olmaydi."
+   },
+   {
+    "q": "Deklaratsiyaning 16-moddasi nima haqida?",
+    "o": [
+     "Nikoh va oila",
+     "Dam olish",
+     "Boshpana",
+     "Yig‘ilish va uyushma"
+    ],
+    "a": 0,
+    "e": "16-modda. Nikoh va oila. Voyaga yetganlar irq, millat, dinidan qat’i nazar oila quradi, faqat ikki tomon roziligi bilan."
+   },
+   {
+    "q": "“Har kim fikr, vijdon va din erkinligiga ega, dinini o‘zgartirishi ham mumkin”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Sud orqali tiklash",
+     "Mehnat",
+     "Qonun oldida tenglik",
+     "Fikr, vijdon, din"
+    ],
+    "a": 3,
+    "e": "18-modda. Fikr, vijdon, din. Har kim fikr, vijdon va din erkinligiga ega, dinini o‘zgartirishi ham mumkin."
+   },
+   {
+    "q": "“Fikrini erkin aytish, axborotni chegaradan qat’i nazar izlash, olish va tarqatish huquqi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Munosib turmush",
+     "Mehnat",
+     "Adolatli tartib",
+     "So‘z erkinligi"
+    ],
+    "a": 3,
+    "e": "19-modda. So‘z erkinligi. Fikrini erkin aytish, axborotni chegaradan qat’i nazar izlash, olish va tarqatish huquqi."
+   },
+   {
+    "q": "“Har kim mulkka ega bo‘lishi mumkin, uni o‘zboshimcha tortib olib bo‘lmaydi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Sud orqali tiklash",
+     "Mulk",
+     "Burch va cheklov",
+     "Boshpana"
+    ],
+    "a": 1,
+    "e": "17-modda. Mulk. Har kim mulkka ega bo‘lishi mumkin, uni o‘zboshimcha tortib olib bo‘lmaydi."
+   },
+   {
+    "q": "Deklaratsiyaning 12-moddasi nima haqida?",
+    "o": [
+     "Yashash va erkinlik",
+     "Mulk",
+     "Kamsitish yo‘q",
+     "Shaxsiy hayot siri"
+    ],
+    "a": 3,
+    "e": "12-modda. Shaxsiy hayot siri. Shaxsiy hayot, oila, uy, xat va sha’nga o‘zboshimcha aralashish mumkin emas."
+   },
+   {
+    "q": "Deklaratsiyaning 13-moddasi nima haqida?",
+    "o": [
+     "Erkin yurish",
+     "So‘z erkinligi",
+     "Ijtimoiy ta’minot",
+     "Davlat boshqaruvi"
+    ],
+    "a": 0,
+    "e": "13-modda. Erkin yurish. Davlat ichida yurish va yashash joyini tanlash, istagan davlatdan chiqish va o‘z yurtiga qaytish huquqi."
+   },
+   {
+    "q": "Deklaratsiyaning 15-moddasi nima haqida?",
+    "o": [
+     "Kamsitish yo‘q",
+     "Yashash va erkinlik",
+     "Adolatli tartib",
+     "Fuqarolik"
+    ],
+    "a": 3,
+    "e": "15-modda. Fuqarolik. Har kim fuqarolikka ega. Undan o‘zboshimchalik bilan mahrum qilib bo‘lmaydi."
+   },
+   {
+    "q": "“Saylash, davlat xizmatiga teng kirish. Hokimiyat asosi — xalq irodasi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Suiiste’mol taqiqi",
+     "Fikr, vijdon, din",
+     "Davlat boshqaruvi",
+     "Boshpana"
+    ],
+    "a": 2,
+    "e": "21-modda. Davlat boshqaruvi. Saylash, davlat xizmatiga teng kirish. Hokimiyat asosi — xalq irodasi."
+   },
+   {
+    "q": "“Tinch yig‘ilish va uyushma erkin. Hech kim majburan a’zo qilinmaydi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boshpana",
+     "Huquq subyekti",
+     "Adolatli tartib",
+     "Yig‘ilish va uyushma"
+    ],
+    "a": 3,
+    "e": "20-modda. Yig‘ilish va uyushma. Tinch yig‘ilish va uyushma erkin. Hech kim majburan a’zo qilinmaydi."
+   }
+  ],
+  "3": [
+   {
+    "q": "Deklaratsiyaning 22-moddasi nima haqida?",
+    "o": [
+     "Qonun oldida tenglik",
+     "Ijtimoiy ta’minot",
+     "Yig‘ilish va uyushma",
+     "Davlat boshqaruvi"
+    ],
+    "a": 1,
+    "e": "22-modda. Ijtimoiy ta’minot. Jamiyat a’zosi ijtimoiy ta’minot huquqiga ega, davlat imkoniyatiga qarab."
+   },
+   {
+    "q": "Deklaratsiyaning 23-moddasi nima haqida?",
+    "o": [
+     "Munosib turmush",
+     "O‘zboshimcha qamash yo‘q",
+     "Mehnat",
+     "Ijtimoiy ta’minot"
+    ],
+    "a": 2,
+    "e": "23-modda. Mehnat. Ishni erkin tanlash, teng ishga teng haq, kasaba uyushmasi."
+   },
+   {
+    "q": "“Deklaratsiyadan undagi huquqlarni yo‘q qilish uchun foydalanib bo‘lmaydi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Davlat boshqaruvi",
+     "Ijtimoiy ta’minot",
+     "Madaniyat va mualliflik",
+     "Suiiste’mol taqiqi"
+    ],
+    "a": 3,
+    "e": "30-modda. Suiiste’mol taqiqi. Deklaratsiyadan undagi huquqlarni yo‘q qilish uchun foydalanib bo‘lmaydi."
+   },
+   {
+    "q": "“Boshlang‘ich ta’lim bepul va majburiy, oliy ta’lim qobiliyatga qarab hammaga ochiq”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Adolatli tartib",
+     "Nikoh va oila",
+     "Ta’lim",
+     "Mehnat"
+    ],
+    "a": 2,
+    "e": "26-modda. Ta’lim. Boshlang‘ich ta’lim bepul va majburiy, oliy ta’lim qobiliyatga qarab hammaga ochiq."
+   },
+   {
+    "q": "Deklaratsiyaning 28-moddasi nima haqida?",
+    "o": [
+     "Burch va cheklov",
+     "Mehnat",
+     "Adolatli tartib",
+     "Erkin yurish"
+    ],
+    "a": 2,
+    "e": "28-modda. Adolatli tartib. Har kim bu huquqlar to‘liq amalga oshadigan ijtimoiy va xalqaro tartibga haqli."
+   },
+   {
+    "q": "Deklaratsiyaning 24-moddasi nima haqida?",
+    "o": [
+     "Fuqarolik",
+     "So‘z erkinligi",
+     "Aybsizlik prezumpsiyasi",
+     "Dam olish"
+    ],
+    "a": 3,
+    "e": "24-modda. Dam olish. Ish vaqti cheklanadi, haq to‘lanadigan ta’til beriladi."
+   },
+   {
+    "q": "“Madaniy hayotda qatnashish, fan yutuqlaridan foydalanish, muallif huquqi himoyasi”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Shaxsiy hayot siri",
+     "Adolatli tartib",
+     "Dam olish",
+     "Madaniyat va mualliflik"
+    ],
+    "a": 3,
+    "e": "27-modda. Madaniyat va mualliflik. Madaniy hayotda qatnashish, fan yutuqlaridan foydalanish, muallif huquqi himoyasi."
+   },
+   {
+    "q": "Deklaratsiyaning 29-moddasi nima haqida?",
+    "o": [
+     "So‘z erkinligi",
+     "Adolatli tartib",
+     "Suiiste’mol taqiqi",
+     "Burch va cheklov"
+    ],
+    "a": 3,
+    "e": "29-modda. Burch va cheklov. Insonning jamiyat oldida burchi bor. Huquq faqat qonun bilan, boshqalar huquqi va tartib uchun cheklanadi."
+   },
+   {
+    "q": "“Jamiyat a’zosi ijtimoiy ta’minot huquqiga ega, davlat imkoniyatiga qarab”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Ijtimoiy ta’minot",
+     "Yig‘ilish va uyushma",
+     "Qonun oldida tenglik",
+     "Davlat boshqaruvi"
+    ],
+    "a": 0,
+    "e": "22-modda. Ijtimoiy ta’minot. Jamiyat a’zosi ijtimoiy ta’minot huquqiga ega, davlat imkoniyatiga qarab."
+   },
+   {
+    "q": "“Ovqat, kiyim, uy, davolanish va qiyin kunda yordam. Ona va bola alohida himoyada”. Bu mazmun Deklaratsiya bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Munosib turmush",
+     "Suiiste’mol taqiqi",
+     "Dam olish",
+     "Ijtimoiy ta’minot"
+    ],
+    "a": 0,
+    "e": "25-modda. Munosib turmush. Ovqat, kiyim, uy, davolanish va qiyin kunda yordam. Ona va bola alohida himoyada."
+   }
+  ],
+  "4": [
+   {
+    "q": "“BMTning to‘rt maqsadi: tinchlik va xavfsizlikni saqlash, xalqlar tengligiga asoslangan do‘stona munosabat, muammolarni hamkorlikda hal qilish, davlatlar harakatini muvofiqlashtiruvchi markaz bo‘lish”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Assambleya tarkibi",
+     "Dastlabki a’zolar",
+     "Maqsadlar",
+     "Vasiylik vazifasi"
+    ],
+    "a": 2,
+    "e": "1-modda. Maqsadlar. BMTning to‘rt maqsadi: tinchlik va xavfsizlikni saqlash, xalqlar tengligiga asoslangan do‘stona munosabat, muammolarni hamkorlikda hal qilish, davlatlar harakatini muvofiqlashtiruvchi markaz bo‘lish."
+   },
+   {
+    "q": "BMT Nizomining 8-moddasi nima haqida?",
+    "o": [
+     "Maqsadlar",
+     "Erkak va ayol tengligi",
+     "Hisobotlar",
+     "Assambleya vakolati"
+    ],
+    "a": 1,
+    "e": "8-modda. Erkak va ayol tengligi. Organlarda har qanday lavozimda erkak va ayol teng shartda qatnashadi."
+   },
+   {
+    "q": "BMT Nizomining 3-moddasi nima haqida?",
+    "o": [
+     "Dastlabki a’zolar",
+     "Bosh organlar",
+     "Vasiylik vazifasi",
+     "A’zolikdan chiqarish"
+    ],
+    "a": 0,
+    "e": "3-modda. Dastlabki a’zolar. San-Fransisko konferensiyasida qatnashgan yoki 1942-yilgi Deklaratsiyani imzolab, Nizomni ratifikatsiya qilgan davlatlar."
+   },
+   {
+    "q": "“San-Fransisko konferensiyasida qatnashgan yoki 1942-yilgi Deklaratsiyani imzolab, Nizomni ratifikatsiya qilgan davlatlar”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Bosh organlar",
+     "A’zolikdan chiqarish",
+     "Vasiylik vazifasi",
+     "Dastlabki a’zolar"
+    ],
+    "a": 3,
+    "e": "3-modda. Dastlabki a’zolar. San-Fransisko konferensiyasida qatnashgan yoki 1942-yilgi Deklaratsiyani imzolab, Nizomni ratifikatsiya qilgan davlatlar."
+   },
+   {
+    "q": "BMT Nizomining 4-moddasi nima haqida?",
+    "o": [
+     "Qarzdor davlat",
+     "Assambleya tarkibi",
+     "A’zolikdan chiqarish",
+     "Yangi a’zolar"
+    ],
+    "a": 3,
+    "e": "4-modda. Yangi a’zolar. Tinchliksevar, majburiyatni oladigan va bajara oladigan davlat a’zo bo‘ladi. Qarorni Xavfsizlik Kengashi tavsiyasi bilan Bosh Assambleya chiqaradi."
+   },
+   {
+    "q": "BMT Nizomining 7-moddasi nima haqida?",
+    "o": [
+     "Bosh organlar",
+     "Maqsadlar",
+     "Vasiylik vazifasi",
+     "Tadqiqot va xalqaro huquq"
+    ],
+    "a": 0,
+    "e": "7-modda. Bosh organlar. Olti bosh organ: Bosh Assambleya, Xavfsizlik Kengashi, Iqtisodiy va Ijtimoiy Kengash, Vasiylik Kengashi, Xalqaro sud, Kotibiyat."
+   },
+   {
+    "q": "BMT Nizomining 6-moddasi nima haqida?",
+    "o": [
+     "Huquqni to‘xtatib turish",
+     "Tinchlik masalalari",
+     "Yangi a’zolar",
+     "A’zolikdan chiqarish"
+    ],
+    "a": 3,
+    "e": "6-modda. A’zolikdan chiqarish. Prinsiplarni muntazam buzgan davlatni Assambleya Kengash tavsiyasi bilan chiqarishi mumkin."
+   },
+   {
+    "q": "“Suveren tenglik, majburiyatni halol bajarish, nizoni tinch hal qilish, kuch ishlatmaslik, BMTga yordam berish, ichki ishlarga aralashmaslik”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Vasiylik vazifasi",
+     "Prinsiplar",
+     "Yangi a’zolar",
+     "Tinchlik masalalari"
+    ],
+    "a": 1,
+    "e": "2-modda. Prinsiplar. Suveren tenglik, majburiyatni halol bajarish, nizoni tinch hal qilish, kuch ishlatmaslik, BMTga yordam berish, ichki ishlarga aralashmaslik."
+   },
+   {
+    "q": "“Tinchliksevar, majburiyatni oladigan va bajara oladigan davlat a’zo bo‘ladi. Qarorni Xavfsizlik Kengashi tavsiyasi bilan Bosh Assambleya chiqaradi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Yangi a’zolar",
+     "Assambleya tarkibi",
+     "Qarzdor davlat",
+     "A’zolikdan chiqarish"
+    ],
+    "a": 0,
+    "e": "4-modda. Yangi a’zolar. Tinchliksevar, majburiyatni oladigan va bajara oladigan davlat a’zo bo‘ladi. Qarorni Xavfsizlik Kengashi tavsiyasi bilan Bosh Assambleya chiqaradi."
+   },
+   {
+    "q": "“Kengash majburlov chorasi qo‘llagan a’zoning huquqlari to‘xtatilishi mumkin, uni Kengash tiklaydi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Huquqni to‘xtatib turish",
+     "Byudjet",
+     "Hisobotlar",
+     "Sessiyalar"
+    ],
+    "a": 0,
+    "e": "5-modda. Huquqni to‘xtatib turish. Kengash majburlov chorasi qo‘llagan a’zoning huquqlari to‘xtatilishi mumkin, uni Kengash tiklaydi."
+   }
+  ],
+  "5": [
+   {
+    "q": "BMT Nizomining 21-moddasi nima haqida?",
+    "o": [
+     "Hisobotlar",
+     "Sessiyalar",
+     "Reglament",
+     "Tinchlik masalalari"
+    ],
+    "a": 2,
+    "e": "21-modda. Reglament. Assambleya o‘z reglamentini qabul qiladi va har sessiyaga rais saylaydi."
+   },
+   {
+    "q": "“Bosh Assambleyada barcha a’zolar bor, har davlatdan ko‘pi bilan 5 vakil”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Yangi a’zolar",
+     "Assambleya tarkibi",
+     "Sessiyalar",
+     "Huquqni to‘xtatib turish"
+    ],
+    "a": 1,
+    "e": "9-modda. Assambleya tarkibi. Bosh Assambleyada barcha a’zolar bor, har davlatdan ko‘pi bilan 5 vakil."
+   },
+   {
+    "q": "“Assambleya Kengash va boshqa organlar hisobotini oladi va ko‘radi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Ovoz berish",
+     "Vasiylik vazifasi",
+     "Hisobotlar",
+     "Tinchlik masalalari"
+    ],
+    "a": 2,
+    "e": "15-modda. Hisobotlar. Assambleya Kengash va boshqa organlar hisobotini oladi va ko‘radi."
+   },
+   {
+    "q": "“Assambleya farovonlik yoki do‘stlikka zarar yetkazadigan vaziyatni tinch hal etish chorasini tavsiya qiladi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Reglament",
+     "Tinch hal qilish choralari",
+     "Qurollanishni tartibga solish",
+     "Assambleya vakolati"
+    ],
+    "a": 1,
+    "e": "14-modda. Tinch hal qilish choralari. Assambleya farovonlik yoki do‘stlikka zarar yetkazadigan vaziyatni tinch hal etish chorasini tavsiya qiladi."
+   },
+   {
+    "q": "“Assambleya hamkorlik va xalqaro huquqni rivojlantirish uchun tadqiqot va tavsiya tayyorlaydi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Assambleya vakolati",
+     "Yangi a’zolar",
+     "Huquqni to‘xtatib turish",
+     "Tadqiqot va xalqaro huquq"
+    ],
+    "a": 3,
+    "e": "13-modda. Tadqiqot va xalqaro huquq. Assambleya hamkorlik va xalqaro huquqni rivojlantirish uchun tadqiqot va tavsiya tayyorlaydi."
+   },
+   {
+    "q": "BMT Nizomining 11-moddasi nima haqida?",
+    "o": [
+     "Tinchlik masalalari",
+     "Qarzdor davlat",
+     "Assambleya vakolati",
+     "Prinsiplar"
+    ],
+    "a": 0,
+    "e": "11-modda. Tinchlik masalalari. Assambleya tinchlik va qurolsizlanish prinsiplarini ko‘radi. Harakat kerak bo‘lsa, masalani Kengashga beradi."
+   },
+   {
+    "q": "BMT Nizomining 18-moddasi nima haqida?",
+    "o": [
+     "Tinch hal qilish choralari",
+     "Kengash yordamchi organlari",
+     "Hisobotlar",
+     "Ovoz berish"
+    ],
+    "a": 3,
+    "e": "18-modda. Ovoz berish. Har a’zoda bitta ovoz. Muhim masala qatnashib ovoz berganlarning uchdan ikkisi, qolgani oddiy ko‘pchilik bilan."
+   },
+   {
+    "q": "BMT Nizomining 16-moddasi nima haqida?",
+    "o": [
+     "Vasiylik vazifasi",
+     "Qarzdor davlat",
+     "Kengash yordamchi organlari",
+     "Tinch hal qilish choralari"
+    ],
+    "a": 0,
+    "e": "16-modda. Vasiylik vazifasi. Assambleya strategik bo‘lmagan vasiylik hududlari bo‘yicha vazifalarni bajaradi."
+   },
+   {
+    "q": "“Kengash nizo bilan shug‘ullanayotganda, u so‘ramasa, Assambleya tavsiya bermaydi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Huquqni to‘xtatib turish",
+     "Kengash ko‘rayotgan ish",
+     "A’zolikdan chiqarish",
+     "Qurollanishni tartibga solish"
+    ],
+    "a": 1,
+    "e": "12-modda. Kengash ko‘rayotgan ish. Kengash nizo bilan shug‘ullanayotganda, u so‘ramasa, Assambleya tavsiya bermaydi."
+   },
+   {
+    "q": "BMT Nizomining 10-moddasi nima haqida?",
+    "o": [
+     "Tinchlik masalalari",
+     "Assambleya vakolati",
+     "Ovoz berish",
+     "Huquqni to‘xtatib turish"
+    ],
+    "a": 1,
+    "e": "10-modda. Assambleya vakolati. Nizom doirasidagi har qanday masalani muhokama qiladi va tavsiya beradi."
+   }
+  ],
+  "6": [
+   {
+    "q": "BMT Nizomining 32-moddasi nima haqida?",
+    "o": [
+     "Kengash mas’uliyati",
+     "Qaror majburiy",
+     "Nizo tarafi",
+     "Tekshirish"
+    ],
+    "a": 2,
+    "e": "32-modda. Nizo tarafi. Nizo tarafi bo‘lgan, Kengash a’zosi bo‘lmagan davlat ham muhokamaga ovozsiz taklif qilinadi."
+   },
+   {
+    "q": "BMT Nizomining 28-moddasi nima haqida?",
+    "o": [
+     "Sessiyalar",
+     "Qarzdor davlat",
+     "Uzluksiz ish",
+     "Kengashda ovoz"
+    ],
+    "a": 2,
+    "e": "28-modda. Uzluksiz ish. Kengash doim ishlaydi, har a’zoning vakili BMT qarorgohida turadi."
+   },
+   {
+    "q": "“Kengash Harbiy shtab qo‘mitasi yordamida qurollanishni tartibga solish rejalarini tuzadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Qurollanishni tartibga solish",
+     "Tadqiqot va xalqaro huquq",
+     "Byudjet",
+     "Murojaat qilish"
+    ],
+    "a": 0,
+    "e": "26-modda. Qurollanishni tartibga solish. Kengash Harbiy shtab qo‘mitasi yordamida qurollanishni tartibga solish rejalarini tuzadi."
+   },
+   {
+    "q": "“Kengash o‘ziga yordamchi organlar tuzadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kengash yordamchi organlari",
+     "Kuchsiz choralar",
+     "Vasiylik vazifasi",
+     "Manfaatdor a’zo"
+    ],
+    "a": 0,
+    "e": "29-modda. Kengash yordamchi organlari. Kengash o‘ziga yordamchi organlar tuzadi."
+   },
+   {
+    "q": "BMT Nizomining 23-moddasi nima haqida?",
+    "o": [
+     "Kengash tarkibi",
+     "Uzluksiz ish",
+     "Tinch hal qilish choralari",
+     "Reglament"
+    ],
+    "a": 0,
+    "e": "23-modda. Kengash tarkibi. 15 a’zo: 5 doimiy (Xitoy, Fransiya, Rossiya, Buyuk Britaniya, AQSH) va 2 yilga saylanadigan 10 ta. Muddati tugagan a’zo darhol qayta saylanmaydi. Matnda hali “SSSR” va “Xitoy Respublikasi” yozilgan."
+   },
+   {
+    "q": "BMT Nizomining 30-moddasi nima haqida?",
+    "o": [
+     "Kuchsiz choralar",
+     "Kengash reglamenti",
+     "Kengash yordamchi organlari",
+     "Tekshirish"
+    ],
+    "a": 1,
+    "e": "30-modda. Kengash reglamenti. Kengash o‘z reglamentini va rais saylash tartibini belgilaydi."
+   },
+   {
+    "q": "BMT Nizomining 24-moddasi nima haqida?",
+    "o": [
+     "Kengash ko‘rayotgan ish",
+     "Kengash mas’uliyati",
+     "Byudjet",
+     "Vasiylik vazifasi"
+    ],
+    "a": 1,
+    "e": "24-modda. Kengash mas’uliyati. Tinchlik va xavfsizlik uchun asosiy javobgarlik Kengashda."
+   },
+   {
+    "q": "“Kengashga kirmaydigan a’zo manfaati tegsa, ovozsiz qatnashadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Yordamchi organlar",
+     "Kengashda ovoz",
+     "Manfaatdor a’zo",
+     "Qarzdor davlat"
+    ],
+    "a": 2,
+    "e": "31-modda. Manfaatdor a’zo. Kengashga kirmaydigan a’zo manfaati tegsa, ovozsiz qatnashadi."
+   },
+   {
+    "q": "“A’zolar Kengash qarorlariga bo‘ysunadi va ularni bajaradi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Qaror majburiy",
+     "Tinch hal qilish choralari",
+     "Ovoz berish",
+     "Kengashda ovoz"
+    ],
+    "a": 0,
+    "e": "25-modda. Qaror majburiy. A’zolar Kengash qarorlariga bo‘ysunadi va ularni bajaradi."
+   },
+   {
+    "q": "“Protsedura masalasi 9 ovoz bilan. Boshqasi 9 ovoz va doimiy a’zolarning kelishuvi bilan: shundan veto kelib chiqadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kuch bilan choralar",
+     "Hal qilish tartibi",
+     "Yordamchi organlar",
+     "Kengashda ovoz"
+    ],
+    "a": 3,
+    "e": "27-modda. Kengashda ovoz. Protsedura masalasi 9 ovoz bilan. Boshqasi 9 ovoz va doimiy a’zolarning kelishuvi bilan: shundan veto kelib chiqadi."
+   }
+  ],
+  "7": [
+   {
+    "q": "“Har qanday a’zo nizoni Kengash yoki Assambleyaga olib chiqadi. A’zo bo‘lmagan davlat ham o‘z nizosini tinch hal qilish majburiyatini olsa, murojaat qiladi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kengashda ovoz",
+     "Kengash reglamenti",
+     "Murojaat qilish",
+     "Reglament"
+    ],
+    "a": 2,
+    "e": "35-modda. Murojaat qilish. Har qanday a’zo nizoni Kengash yoki Assambleyaga olib chiqadi. A’zo bo‘lmagan davlat ham o‘z nizosini tinch hal qilish majburiyatini olsa, murojaat qiladi."
+   },
+   {
+    "q": "“Kengash mos tartibni tavsiya qiladi. Huquqiy nizo odatda Xalqaro sudga beriladi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Hal qilish tartibi",
+     "Reglament",
+     "Vaqtinchalik choralar",
+     "Kuch ishlatish rejasi"
+    ],
+    "a": 0,
+    "e": "36-modda. Hal qilish tartibi. Kengash mos tartibni tavsiya qiladi. Huquqiy nizo odatda Xalqaro sudga beriladi."
+   },
+   {
+    "q": "BMT Nizomining 36-moddasi nima haqida?",
+    "o": [
+     "Vaqtinchalik choralar",
+     "Hal qilish tartibi",
+     "Reglament",
+     "Kuch ishlatish rejasi"
+    ],
+    "a": 1,
+    "e": "36-modda. Hal qilish tartibi. Kengash mos tartibni tavsiya qiladi. Huquqiy nizo odatda Xalqaro sudga beriladi."
+   },
+   {
+    "q": "BMT Nizomining 37-moddasi nima haqida?",
+    "o": [
+     "Tinch vositalar",
+     "Kuch ishlatish rejasi",
+     "Taraflar so‘rovi bilan",
+     "Hal bo‘lmasa Kengashga"
+    ],
+    "a": 3,
+    "e": "37-modda. Hal bo‘lmasa Kengashga. 33-moddadagi vositalar yordam bermasa, taraflar nizoni Kengashga topshiradi."
+   },
+   {
+    "q": "BMT Nizomining 38-moddasi nima haqida?",
+    "o": [
+     "O‘zini mudofaa qilish",
+     "Taraflar so‘rovi bilan",
+     "Kengash yordamchi organlari",
+     "Kuch ishlatish rejasi"
+    ],
+    "a": 1,
+    "e": "38-modda. Taraflar so‘rovi bilan. Barcha taraflar so‘rasa, Kengash tinch hal qilish tavsiyasini beradi."
+   },
+   {
+    "q": "BMT Nizomining 34-moddasi nima haqida?",
+    "o": [
+     "O‘zaro yordam",
+     "Qarorni bajarish",
+     "Tekshirish",
+     "Qaror majburiy"
+    ],
+    "a": 2,
+    "e": "34-modda. Tekshirish. Kengash nizo tinchlikka tahdid soladimi — tekshiradi."
+   },
+   {
+    "q": "BMT Nizomining 33-moddasi nima haqida?",
+    "o": [
+     "Tinch vositalar",
+     "Uzluksiz ish",
+     "Hal qilish tartibi",
+     "Kengash reglamenti"
+    ],
+    "a": 0,
+    "e": "33-modda. Tinch vositalar. Muzokara, tekshiruv, vositachilik, yarashtirish, hakamlik, sud, mintaqaviy tashkilot yoki o‘zi tanlagan boshqa tinch vosita."
+   },
+   {
+    "q": "“Muzokara, tekshiruv, vositachilik, yarashtirish, hakamlik, sud, mintaqaviy tashkilot yoki o‘zi tanlagan boshqa tinch vosita”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Tinch vositalar",
+     "Hal qilish tartibi",
+     "Uzluksiz ish",
+     "Kengash reglamenti"
+    ],
+    "a": 0,
+    "e": "33-modda. Tinch vositalar. Muzokara, tekshiruv, vositachilik, yarashtirish, hakamlik, sud, mintaqaviy tashkilot yoki o‘zi tanlagan boshqa tinch vosita."
+   },
+   {
+    "q": "“Kengash nizo tinchlikka tahdid soladimi — tekshiradi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Qarorni bajarish",
+     "Qaror majburiy",
+     "Tekshirish",
+     "O‘zaro yordam"
+    ],
+    "a": 2,
+    "e": "34-modda. Tekshirish. Kengash nizo tinchlikka tahdid soladimi — tekshiradi."
+   },
+   {
+    "q": "“33-moddadagi vositalar yordam bermasa, taraflar nizoni Kengashga topshiradi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kuch ishlatish rejasi",
+     "Tinch vositalar",
+     "Hal bo‘lmasa Kengashga",
+     "Taraflar so‘rovi bilan"
+    ],
+    "a": 2,
+    "e": "37-modda. Hal bo‘lmasa Kengashga. 33-moddadagi vositalar yordam bermasa, taraflar nizoni Kengashga topshiradi."
+   }
+  ],
+  "8": [
+   {
+    "q": "BMT Nizomining 52-moddasi nima haqida?",
+    "o": [
+     "Kengashni xabardor qilish",
+     "Kuch bilan choralar",
+     "Mintaqaviy tashkilotlar",
+     "Kuch beruvchi qatnashadi"
+    ],
+    "a": 2,
+    "e": "52-modda. Mintaqaviy tashkilotlar. Mintaqaviy tashkilotlar tinchlik ishini BMT maqsadlariga mos yuritadi, mahalliy nizoni avval ular hal qilishga urinadi."
+   },
+   {
+    "q": "“Shoshilinch harakat uchun a’zolar havo kuchlarini tayyor tutadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Harbiy shtab qo‘mitasi",
+     "Tinch vositalar",
+     "Kengashni xabardor qilish",
+     "Havo kuchlari"
+    ],
+    "a": 3,
+    "e": "45-modda. Havo kuchlari. Shoshilinch harakat uchun a’zolar havo kuchlarini tayyor tutadi."
+   },
+   {
+    "q": "BMT Nizomining 39-moddasi nima haqida?",
+    "o": [
+     "Kuch beruvchi qatnashadi",
+     "Tahdidni aniqlash",
+     "Kengash mas’uliyati",
+     "Qarorni bajarish"
+    ],
+    "a": 1,
+    "e": "39-modda. Tahdidni aniqlash. Kengash tinchlikka tahdid, tinchlikni buzish yoki tajovuz borligini aniqlaydi."
+   },
+   {
+    "q": "“A’zolar maxsus bitim asosida Kengashga kuch va yordam beradi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Qarorni bajarish",
+     "Mintaqaviy tashkilotlar",
+     "Qurolli kuch berish",
+     "Murojaat qilish"
+    ],
+    "a": 2,
+    "e": "43-modda. Qurolli kuch berish. A’zolar maxsus bitim asosida Kengashga kuch va yordam beradi."
+   },
+   {
+    "q": "“41-modda yetmasa, havo, dengiz va quruqlik kuchlari ishlatiladi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kuch bilan choralar",
+     "O‘zini mudofaa qilish",
+     "Mintaqaviy tashkilotlar",
+     "Tahdidni aniqlash"
+    ],
+    "a": 0,
+    "e": "42-modda. Kuch bilan choralar. 41-modda yetmasa, havo, dengiz va quruqlik kuchlari ishlatiladi."
+   },
+   {
+    "q": "BMT Nizomining 54-moddasi nima haqida?",
+    "o": [
+     "Kim javobgar",
+     "Zarar ko‘rgan davlat",
+     "Kuch bilan choralar",
+     "Kengashni xabardor qilish"
+    ],
+    "a": 3,
+    "e": "54-modda. Kengashni xabardor qilish. Mintaqaviy harakatlar haqida Kengash to‘liq xabardor qilinadi."
+   },
+   {
+    "q": "“Iqtisodiy aloqa, transport, aloqa vositalari va diplomatik munosabatni uzish”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Hal bo‘lmasa Kengashga",
+     "Qurollanishni tartibga solish",
+     "Kuchsiz choralar",
+     "Iqtisodiy va ijtimoiy maqsad"
+    ],
+    "a": 2,
+    "e": "41-modda. Kuchsiz choralar. Iqtisodiy aloqa, transport, aloqa vositalari va diplomatik munosabatni uzish."
+   },
+   {
+    "q": "“Reja Harbiy shtab qo‘mitasi yordamida tuziladi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kim javobgar",
+     "Tekshirish",
+     "Kuch ishlatish rejasi",
+     "Kuch beruvchi qatnashadi"
+    ],
+    "a": 2,
+    "e": "46-modda. Kuch ishlatish rejasi. Reja Harbiy shtab qo‘mitasi yordamida tuziladi."
+   },
+   {
+    "q": "BMT Nizomining 40-moddasi nima haqida?",
+    "o": [
+     "Vaqtinchalik choralar",
+     "Harbiy shtab qo‘mitasi",
+     "Qurolli kuch berish",
+     "Zarar ko‘rgan davlat"
+    ],
+    "a": 0,
+    "e": "40-modda. Vaqtinchalik choralar. Ahvol yomonlashmasligi uchun Kengash taraflardan vaqtinchalik choralarni bajarishni talab qiladi."
+   },
+   {
+    "q": "BMT Nizomining 44-moddasi nima haqida?",
+    "o": [
+     "Zarar ko‘rgan davlat",
+     "Nizo tarafi",
+     "Kuch beruvchi qatnashadi",
+     "Murojaat qilish"
+    ],
+    "a": 2,
+    "e": "44-modda. Kuch beruvchi qatnashadi. Kengashga kirmaydigan davlatdan kuch so‘ralsa, u kuchini ishlatish qarorida qatnashishga taklif qilinadi."
+   }
+  ],
+  "9": [
+   {
+    "q": "“Turmush darajasi, bandlik, sog‘liqni saqlash, ta’lim va inson huquqlariga yordam”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Harbiy shtab qo‘mitasi",
+     "Kuch bilan choralar",
+     "Kengash ruxsati",
+     "Iqtisodiy va ijtimoiy maqsad"
+    ],
+    "a": 3,
+    "e": "55-modda. Iqtisodiy va ijtimoiy maqsad. Turmush darajasi, bandlik, sog‘liqni saqlash, ta’lim va inson huquqlariga yordam."
+   },
+   {
+    "q": "“Kerak bo‘lsa, BMT yangi muassasa tuzish muzokarasini boshlaydi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kuch beruvchi qatnashadi",
+     "Harbiy shtab qo‘mitasi",
+     "Yangi muassasa",
+     "O‘zini boshqarmaydigan hududlar"
+    ],
+    "a": 2,
+    "e": "59-modda. Yangi muassasa. Kerak bo‘lsa, BMT yangi muassasa tuzish muzokarasini boshlaydi."
+   },
+   {
+    "q": "BMT Nizomining 64-moddasi nima haqida?",
+    "o": [
+     "Muvofiqlashtirish",
+     "Muassasa vakillari",
+     "Hisobot olish",
+     "Kengash ruxsati"
+    ],
+    "a": 2,
+    "e": "64-modda. Hisobot olish. EKOSOS muassasalar va a’zolardan hisobot olishi mumkin."
+   },
+   {
+    "q": "“A’zolar 55-modda maqsadlari uchun birga va alohida harakat qiladi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kuch beruvchi qatnashadi",
+     "A’zolar majburiyati",
+     "Komissiyalar",
+     "Qurolli kuch berish"
+    ],
+    "a": 1,
+    "e": "56-modda. A’zolar majburiyati. A’zolar 55-modda maqsadlari uchun birga va alohida harakat qiladi."
+   },
+   {
+    "q": "BMT Nizomining 71-moddasi nima haqida?",
+    "o": [
+     "O‘zini boshqarmaydigan hududlar",
+     "Hisobot olish",
+     "A’zolar majburiyati",
+     "Nodavlat tashkilotlar"
+    ],
+    "a": 3,
+    "e": "71-modda. Nodavlat tashkilotlar. EKOSOS nodavlat tashkilotlar bilan maslahatlashadi."
+   },
+   {
+    "q": "“Hukumatlararo bitim bilan tuzilgan muassasalar (masalan, JSST, YUNESKO) BMT bilan bog‘lanadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "EKOSOS tarkibi",
+     "Ixtisoslashgan muassasalar",
+     "Nodavlat tashkilotlar",
+     "Muassasa vakillari"
+    ],
+    "a": 1,
+    "e": "57-modda. Ixtisoslashgan muassasalar. Hukumatlararo bitim bilan tuzilgan muassasalar (masalan, JSST, YUNESKO) BMT bilan bog‘lanadi."
+   },
+   {
+    "q": "BMT Nizomining 67-moddasi nima haqida?",
+    "o": [
+     "Iqtisodiy va ijtimoiy maqsad",
+     "Nodavlat tashkilotlar",
+     "Vasiylik tizimi",
+     "EKOSOSda ovoz"
+    ],
+    "a": 3,
+    "e": "67-modda. EKOSOSda ovoz. Har a’zoda bitta ovoz, qaror oddiy ko‘pchilik bilan."
+   },
+   {
+    "q": "BMT Nizomining 69-moddasi nima haqida?",
+    "o": [
+     "Assambleya topshirig‘i",
+     "Kim javobgar",
+     "Muassasa vakillari",
+     "Manfaatdor davlat"
+    ],
+    "a": 3,
+    "e": "69-modda. Manfaatdor davlat. EKOSOS manfaati tegadigan a’zoni ovozsiz taklif qiladi."
+   },
+   {
+    "q": "BMT Nizomining 70-moddasi nima haqida?",
+    "o": [
+     "O‘zini boshqarmaydigan hududlar",
+     "Strategik bo‘lmagan hudud",
+     "Muassasa vakillari",
+     "Muvofiqlashtirish"
+    ],
+    "a": 2,
+    "e": "70-modda. Muassasa vakillari. Muassasa vakillari EKOSOSda, EKOSOS vakillari ularda ovozsiz qatnashadi."
+   },
+   {
+    "q": "“BMT muassasalar ishini muvofiqlashtirish tavsiyasini beradi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Muvofiqlashtirish",
+     "Qarorni bajarish",
+     "Muassasalar bilan bitim",
+     "Ixtisoslashgan muassasalar"
+    ],
+    "a": 0,
+    "e": "58-modda. Muvofiqlashtirish. BMT muassasalar ishini muvofiqlashtirish tavsiyasini beradi."
+   }
+  ],
+  "10": [
+   {
+    "q": "BMT Nizomining 91-moddasi nima haqida?",
+    "o": [
+     "Statut ishtirokchilari",
+     "Yordam olish",
+     "Kotibiyat va Bosh kotib",
+     "A’zo davlatga tegishli emas"
+    ],
+    "a": 1,
+    "e": "91-modda. Yordam olish. Vasiylik Kengashi kerak bo‘lsa EKOSOS va muassasalar yordamidan foydalanadi."
+   },
+   {
+    "q": "“BMT a’zosi bo‘lgan davlat hududiga vasiylik qo‘llanmaydi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Komissiyalar",
+     "Nodavlat tashkilotlar",
+     "A’zo davlatga tegishli emas",
+     "Assambleya topshirig‘i"
+    ],
+    "a": 2,
+    "e": "78-modda. A’zo davlatga tegishli emas. BMT a’zosi bo‘lgan davlat hududiga vasiylik qo‘llanmaydi."
+   },
+   {
+    "q": "BMT Nizomining 73-moddasi nima haqida?",
+    "o": [
+     "Hisobot olish",
+     "Strategik hudud",
+     "O‘zini boshqarmaydigan hududlar",
+     "Yaxshi qo‘shnichilik"
+    ],
+    "a": 2,
+    "e": "73-modda. O‘zini boshqarmaydigan hududlar. Bunday hududni boshqarayotgan davlat aholi manfaatini ustun qo‘yadi va o‘zini boshqarishni rivojlantiradi."
+   },
+   {
+    "q": "“Sobiq mandat hududlari, Ikkinchi jahon urushida dushmandan ajratilganlar va ixtiyoriy topshirilganlar”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Qaysi hududlar",
+     "O‘zini boshqarmaydigan hududlar",
+     "Tinchlikka hissa",
+     "Muassasalar bilan bitim"
+    ],
+    "a": 0,
+    "e": "77-modda. Qaysi hududlar. Sobiq mandat hududlari, Ikkinchi jahon urushida dushmandan ajratilganlar va ixtiyoriy topshirilganlar."
+   },
+   {
+    "q": "“Shartlar bevosita manfaatdor davlatlar kelishuvi bilan belgilanadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "So‘rovnoma",
+     "Vasiylik sharti",
+     "Yordam olish",
+     "O‘zini boshqarmaydigan hududlar"
+    ],
+    "a": 1,
+    "e": "79-modda. Vasiylik sharti. Shartlar bevosita manfaatdor davlatlar kelishuvi bilan belgilanadi."
+   },
+   {
+    "q": "“BMT alohida bitim bilan qo‘yilgan hududlar uchun vasiylik tizimini tuzadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "EKOSOS reglamenti",
+     "EKOSOSda ovoz",
+     "Boshqaruvchi hokimiyat",
+     "Vasiylik tizimi"
+    ],
+    "a": 3,
+    "e": "75-modda. Vasiylik tizimi. BMT alohida bitim bilan qo‘yilgan hududlar uchun vasiylik tizimini tuzadi."
+   },
+   {
+    "q": "BMT Nizomining 74-moddasi nima haqida?",
+    "o": [
+     "Yaxshi qo‘shnichilik",
+     "Muassasa vakillari",
+     "Kim javobgar",
+     "So‘rovnoma"
+    ],
+    "a": 0,
+    "e": "74-modda. Yaxshi qo‘shnichilik. Bu hududlarga oid siyosat ham yaxshi qo‘shnichilikka asoslanadi."
+   },
+   {
+    "q": "BMT Nizomining 87-moddasi nima haqida?",
+    "o": [
+     "Vasiylik Kengashi vakolati",
+     "Sud qarorini bajarish",
+     "Vasiylik tizimi",
+     "Bosh kotib tashabbusi"
+    ],
+    "a": 0,
+    "e": "87-modda. Vasiylik Kengashi vakolati. Hisobot ko‘radi, ariza oladi, hududga kelishilgan vaqtda boradi."
+   },
+   {
+    "q": "“Tinchlik, aholini rivojlantirish va o‘zini boshqarish yoki mustaqillikka tayyorlash, inson huquqi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Komissiyalar",
+     "So‘rovnoma",
+     "Vasiylik maqsadi",
+     "Vasiylik Kengashi reglamenti"
+    ],
+    "a": 2,
+    "e": "76-modda. Vasiylik maqsadi. Tinchlik, aholini rivojlantirish va o‘zini boshqarish yoki mustaqillikka tayyorlash, inson huquqi."
+   },
+   {
+    "q": "BMT Nizomining 80-moddasi nima haqida?",
+    "o": [
+     "Huquqlar saqlanadi",
+     "Qaysi hududlar",
+     "Vasiylik Kengashi tarkibi",
+     "Statut ishtirokchilari"
+    ],
+    "a": 0,
+    "e": "80-modda. Huquqlar saqlanadi. Bitim tuzilguncha davlat va xalqlarning mavjud huquqi o‘zgarmaydi."
+   }
+  ],
+  "11": [
+   {
+    "q": "BMT Nizomining 92-moddasi nima haqida?",
+    "o": [
+     "Vasiylik Kengashi reglamenti",
+     "Vasiylik Kengashida ovoz",
+     "Maslahat xulosasi",
+     "Xalqaro sud"
+    ],
+    "a": 3,
+    "e": "92-modda. Xalqaro sud. BMTning bosh sud organi. Statuti Nizomning ajralmas qismi."
+   },
+   {
+    "q": "BMT Nizomining 97-moddasi nima haqida?",
+    "o": [
+     "O‘zgartirish",
+     "Yordam olish",
+     "Kotibiyat va Bosh kotib",
+     "Ratifikatsiya"
+    ],
+    "a": 2,
+    "e": "97-modda. Kotibiyat va Bosh kotib. Bosh kotibni Kengash tavsiyasi bilan Assambleya tayinlaydi. U — bosh ma’muriy mansabdor."
+   },
+   {
+    "q": "“Xodimlarni Bosh kotib tayinlaydi: asosiy mezon — malaka va halollik, geografik xilma-xillik hisobga olinadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Sud qarorini bajarish",
+     "Xodimlar",
+     "Huquqiy layoqat",
+     "Bosh kotib tashabbusi"
+    ],
+    "a": 1,
+    "e": "101-modda. Xodimlar. Xodimlarni Bosh kotib tayinlaydi: asosiy mezon — malaka va halollik, geografik xilma-xillik hisobga olinadi."
+   },
+   {
+    "q": "“A’zolar kelishib, nizoni boshqa sudga ham topshirishi mumkin”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Vasiylik Kengashi reglamenti",
+     "Ratifikatsiya",
+     "O‘tish davri",
+     "Boshqa sudlar"
+    ],
+    "a": 3,
+    "e": "95-modda. Boshqa sudlar. A’zolar kelishib, nizoni boshqa sudga ham topshirishi mumkin."
+   },
+   {
+    "q": "BMT Nizomining 96-moddasi nima haqida?",
+    "o": [
+     "Yordam olish",
+     "Maslahat xulosasi",
+     "Matn tillari",
+     "Shartnomani ro‘yxatdan o‘tkazish"
+    ],
+    "a": 1,
+    "e": "96-modda. Maslahat xulosasi. Assambleya va Kengash har qanday huquqiy masalada, ruxsat olgan boshqa organlar o‘z sohasida xulosa so‘raydi."
+   },
+   {
+    "q": "BMT Nizomining 93-moddasi nima haqida?",
+    "o": [
+     "Vasiylik Kengashi reglamenti",
+     "Shartnomani ro‘yxatdan o‘tkazish",
+     "Nizom ustun",
+     "Statut ishtirokchilari"
+    ],
+    "a": 3,
+    "e": "93-modda. Statut ishtirokchilari. Barcha BMT a’zolari avtomatik ravishda Statut ishtirokchisi."
+   },
+   {
+    "q": "“Nizo tarafi bo‘lgan a’zo qarorni bajaradi. Bajarmasa, boshqa taraf Xavfsizlik Kengashiga murojaat qiladi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Sud qarorini bajarish",
+     "Vasiylik sharti",
+     "Huquqlar saqlanadi",
+     "Ikkinchi jahon urushi oqibati"
+    ],
+    "a": 0,
+    "e": "94-modda. Sud qarorini bajarish. Nizo tarafi bo‘lgan a’zo qarorni bajaradi. Bajarmasa, boshqa taraf Xavfsizlik Kengashiga murojaat qiladi."
+   },
+   {
+    "q": "“Organlar majlisida Bosh kotib sifatida qatnashadi va Assambleyaga yillik hisobot beradi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Mustaqillik",
+     "Imtiyoz va immunitet",
+     "Bosh kotib vazifasi",
+     "Xodimlar"
+    ],
+    "a": 2,
+    "e": "98-modda. Bosh kotib vazifasi. Organlar majlisida Bosh kotib sifatida qatnashadi va Assambleyaga yillik hisobot beradi."
+   },
+   {
+    "q": "“Tinchlikka tahdid soladigan masalaga Kengash e’tiborini o‘zi qaratadi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Strategik bo‘lmagan hudud",
+     "Vasiylik Kengashi reglamenti",
+     "Bosh kotib tashabbusi",
+     "Sud qarorini bajarish"
+    ],
+    "a": 2,
+    "e": "99-modda. Bosh kotib tashabbusi. Tinchlikka tahdid soladigan masalaga Kengash e’tiborini o‘zi qaratadi."
+   },
+   {
+    "q": "BMT Nizomining 100-moddasi nima haqida?",
+    "o": [
+     "Mustaqillik",
+     "Kotibiyat va Bosh kotib",
+     "Imtiyoz va immunitet",
+     "Xalqaro sud"
+    ],
+    "a": 0,
+    "e": "100-modda. Mustaqillik. Bosh kotib va xodimlar hech bir hukumatdan ko‘rsatma olmaydi."
+   }
+  ],
+  "12": [
+   {
+    "q": "BMT Nizomining 104-moddasi nima haqida?",
+    "o": [
+     "Ratifikatsiya",
+     "Huquqiy layoqat",
+     "Bosh kotib vazifasi",
+     "Kotibiyat va Bosh kotib"
+    ],
+    "a": 1,
+    "e": "104-modda. Huquqiy layoqat. BMT a’zo davlat hududida vazifasi uchun kerakli huquqiy layoqatga ega."
+   },
+   {
+    "q": "BMT Nizomining 107-moddasi nima haqida?",
+    "o": [
+     "Ikkinchi jahon urushi oqibati",
+     "Ratifikatsiya",
+     "Nizom ustun",
+     "Bosh kotib tashabbusi"
+    ],
+    "a": 0,
+    "e": "107-modda. Ikkinchi jahon urushi oqibati. Urushdagi dushman davlatlarga nisbatan urush natijasida ko‘rilgan choralarni Nizom bekor qilmaydi."
+   },
+   {
+    "q": "“Assambleyaning 2/3 ovozi va a’zolarning 2/3 qismi, jumladan barcha doimiy a’zolar ratifikatsiyasi kerak”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Sud qarorini bajarish",
+     "Statut ishtirokchilari",
+     "Kotibiyat va Bosh kotib",
+     "O‘zgartirish"
+    ],
+    "a": 3,
+    "e": "108-modda. O‘zgartirish. Assambleyaning 2/3 ovozi va a’zolarning 2/3 qismi, jumladan barcha doimiy a’zolar ratifikatsiyasi kerak."
+   },
+   {
+    "q": "BMT Nizomining 105-moddasi nima haqida?",
+    "o": [
+     "Matn tillari",
+     "Bosh kotib tashabbusi",
+     "Vasiylik Kengashi reglamenti",
+     "Imtiyoz va immunitet"
+    ],
+    "a": 3,
+    "e": "105-modda. Imtiyoz va immunitet. BMT, a’zolar vakillari va xodimlar vazifasi uchun zarur immunitetga ega."
+   },
+   {
+    "q": "“A’zolar tuzgan shartnoma Kotibiyatda ro‘yxatdan o‘tadi. O‘tmaganiga BMT organlarida tayanib bo‘lmaydi”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Yordam olish",
+     "Shartnomani ro‘yxatdan o‘tkazish",
+     "Nizom ustun",
+     "Vasiylik Kengashi reglamenti"
+    ],
+    "a": 1,
+    "e": "102-modda. Shartnomani ro‘yxatdan o‘tkazish. A’zolar tuzgan shartnoma Kotibiyatda ro‘yxatdan o‘tadi. O‘tmaganiga BMT organlarida tayanib bo‘lmaydi."
+   },
+   {
+    "q": "BMT Nizomining 110-moddasi nima haqida?",
+    "o": [
+     "Ratifikatsiya",
+     "O‘tish davri",
+     "Shartnomani ro‘yxatdan o‘tkazish",
+     "Boshqa sudlar"
+    ],
+    "a": 0,
+    "e": "110-modda. Ratifikatsiya. Nizom besh davlat va qolgan imzolaganlarning ko‘pchiligi ratifikatsiya qilgach kuchga kirgan."
+   },
+   {
+    "q": "“Nizom majburiyati boshqa shartnomaga zid kelsa, Nizom ustun”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Nizom ustun",
+     "Boshqa sudlar",
+     "Sud qarorini bajarish",
+     "Vasiylik Kengashida ovoz"
+    ],
+    "a": 0,
+    "e": "103-modda. Nizom ustun. Nizom majburiyati boshqa shartnomaga zid kelsa, Nizom ustun."
+   },
+   {
+    "q": "BMT Nizomining 106-moddasi nima haqida?",
+    "o": [
+     "O‘tish davri",
+     "Ikkinchi jahon urushi oqibati",
+     "Yordam olish",
+     "Shartnomani ro‘yxatdan o‘tkazish"
+    ],
+    "a": 0,
+    "e": "106-modda. O‘tish davri. 43-moddadagi bitimlar kuchga kirguncha besh yirik davlat tinchlik uchun maslahatlashadi."
+   },
+   {
+    "q": "“Nizomni qayta ko‘rish uchun umumiy konferensiya chaqirilishi mumkin”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Maslahat xulosasi",
+     "Xodimlar",
+     "Qayta ko‘rib chiqish",
+     "Ratifikatsiya"
+    ],
+    "a": 2,
+    "e": "109-modda. Qayta ko‘rib chiqish. Nizomni qayta ko‘rish uchun umumiy konferensiya chaqirilishi mumkin."
+   },
+   {
+    "q": "“Xitoy, fransuz, rus, ingliz va ispan tilidagi matnlar teng kuchga ega”. Bu mazmun BMT Nizomi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Matn tillari",
+     "O‘tish davri",
+     "Nizom ustun",
+     "Qayta ko‘rib chiqish"
+    ],
+    "a": 0,
+    "e": "111-modda. Matn tillari. Xitoy, fransuz, rus, ingliz va ispan tilidagi matnlar teng kuchga ega."
+   }
+  ],
+  "13": [
+   {
+    "q": "“Vakillik qilish, manfaatni himoya qilish, muzokara, qonuniy yo‘l bilan sharoitni o‘rganib xabar berish, do‘stlikni rivojlantirish”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "O‘zaro rozilik",
+     "Xodimlarni tayinlash",
+     "Persona non grata",
+     "Vakolatxona vazifalari"
+    ],
+    "a": 3,
+    "e": "3-modda. Vakolatxona vazifalari. Vakillik qilish, manfaatni himoya qilish, muzokara, qonuniy yo‘l bilan sharoitni o‘rganib xabar berish, do‘stlikni rivojlantirish."
+   },
+   {
+    "q": "“Vakolatxona boshlig‘i, diplomatik, ma’muriy-texnik va xizmat ko‘rsatuvchi xodim, diplomatik agent, vakolatxona binosi nimaligi. Diplomatik agent — boshliq yoki diplomatik xodim”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Persona non grata",
+     "Atamalar",
+     "O‘zaro rozilik",
+     "Boshqa shahardagi idora"
+    ],
+    "a": 1,
+    "e": "1-modda. Atamalar. Vakolatxona boshlig‘i, diplomatik, ma’muriy-texnik va xizmat ko‘rsatuvchi xodim, diplomatik agent, vakolatxona binosi nimaligi. Diplomatik agent — boshliq yoki diplomatik xodim."
+   },
+   {
+    "q": "“Yuboruvchi davlat xodimlarni erkin tayinlaydi. Harbiy attashe nomi oldindan so‘ralishi mumkin”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Xodimlarni tayinlash",
+     "Boshqa shahardagi idora",
+     "Bino topishda yordam",
+     "Vakolatxona vazifalari"
+    ],
+    "a": 0,
+    "e": "7-modda. Xodimlarni tayinlash. Yuboruvchi davlat xodimlarni erkin tayinlaydi. Harbiy attashe nomi oldindan so‘ralishi mumkin."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 9-moddasi nima haqida?",
+    "o": [
+     "Persona non grata",
+     "Bino solig‘i",
+     "Bino topishda yordam",
+     "O‘zaro rozilik"
+    ],
+    "a": 0,
+    "e": "9-modda. Persona non grata. Qabul qiluvchi davlat diplomatni istalgan vaqtda, sababini aytmay “persona non grata” deb e’lon qiladi. Uni chaqirib olishadi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 10-moddasi nima haqida?",
+    "o": [
+     "Bir necha davlatdan bir elchi",
+     "Boshliqlar kattaligi",
+     "Atamalar",
+     "Xabar berish"
+    ],
+    "a": 3,
+    "e": "10-modda. Xabar berish. Xodimlarning kelishi, ketishi va tayinlanishi haqida tashqi ishlar vazirligiga xabar beriladi."
+   },
+   {
+    "q": "“Diplomatik munosabat va doimiy vakolatxona o‘zaro rozilik bilan o‘rnatiladi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Bir elchi, bir necha davlat",
+     "O‘zaro rozilik",
+     "Xodimlarni tayinlash",
+     "Vakolatxona vazifalari"
+    ],
+    "a": 1,
+    "e": "2-modda. O‘zaro rozilik. Diplomatik munosabat va doimiy vakolatxona o‘zaro rozilik bilan o‘rnatiladi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 5-moddasi nima haqida?",
+    "o": [
+     "Xodimlar soni",
+     "Bir elchi, bir necha davlat",
+     "Persona non grata",
+     "Muvaqqat ishlar vakili"
+    ],
+    "a": 1,
+    "e": "5-modda. Bir elchi, bir necha davlat. Qabul qiluvchi davlatlar qarshi bo‘lmasa, bir boshliq bir necha davlatga akkreditatsiya qilinadi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 6-moddasi nima haqida?",
+    "o": [
+     "Xodimlarni tayinlash",
+     "Boshqa shahardagi idora",
+     "Bir necha davlatdan bir elchi",
+     "Xodimlar soni"
+    ],
+    "a": 2,
+    "e": "6-modda. Bir necha davlatdan bir elchi. Ikki yoki undan ortiq davlat bir shaxsni boshqa davlatga boshliq qilib yuborishi mumkin."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 11-moddasi nima haqida?",
+    "o": [
+     "Agreman",
+     "Xodimlar soni",
+     "Boshliqlar sinfi",
+     "Muvaqqat ishlar vakili"
+    ],
+    "a": 1,
+    "e": "11-modda. Xodimlar soni. Kelishuv bo‘lmasa, qabul qiluvchi davlat sonni oqilona doirada ushlashni talab qiladi."
+   },
+   {
+    "q": "“Elchi yuborishdan oldin qabul qiluvchi davlatdan agreman (rozilik) olinadi. Rad sababini aytish shart emas”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Atamalar",
+     "Agreman",
+     "Xodim fuqaroligi",
+     "Vakolatxona vazifalari"
+    ],
+    "a": 1,
+    "e": "4-modda. Agreman. Elchi yuborishdan oldin qabul qiluvchi davlatdan agreman (rozilik) olinadi. Rad sababini aytish shart emas."
+   }
+  ],
+  "14": [
+   {
+    "q": "“Har sinfdagi boshliqlar bir xil tartibda qabul qilinadi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Yig‘imlar soliqsiz",
+     "Bayroq va gerb",
+     "Bir xil qabul",
+     "Xodimlar soni"
+    ],
+    "a": 2,
+    "e": "18-modda. Bir xil qabul. Har sinfdagi boshliqlar bir xil tartibda qabul qilinadi."
+   },
+   {
+    "q": "“Vakolatxona binosi, boshliq uyi va transportida bayroq va gerb ishlatiladi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boshqa shahardagi idora",
+     "Immunitetdan voz kechish",
+     "Bayroq va gerb",
+     "Sharoit yaratish"
+    ],
+    "a": 2,
+    "e": "20-modda. Bayroq va gerb. Vakolatxona binosi, boshliq uyi va transportida bayroq va gerb ishlatiladi."
+   },
+   {
+    "q": "“Diplomatik xodimlar kattaligi tartibini boshliq vazirlikka bildiradi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Yurisdiksiya immuniteti",
+     "Sharoit yaratish",
+     "Bino topishda yordam",
+     "Xodimlar kattaligi"
+    ],
+    "a": 3,
+    "e": "17-modda. Xodimlar kattaligi. Diplomatik xodimlar kattaligi tartibini boshliq vazirlikka bildiradi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 28-moddasi nima haqida?",
+    "o": [
+     "Bino topishda yordam",
+     "Yig‘imlar soliqsiz",
+     "Yurisdiksiya immuniteti",
+     "Vazifa tugashi"
+    ],
+    "a": 1,
+    "e": "28-modda. Yig‘imlar soliqsiz. Vakolatxona rasmiy ish uchun oladigan yig‘im soliqqa tortilmaydi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 15-moddasi nima haqida?",
+    "o": [
+     "Boshqa shahardagi idora",
+     "Xabar berish",
+     "Sinfni kelishish",
+     "Boshliqlar sinfi"
+    ],
+    "a": 2,
+    "e": "15-modda. Sinfni kelishish. Boshliq qaysi sinfda bo‘lishini davlatlar kelishadi."
+   },
+   {
+    "q": "“O‘z sinfida kattalik ishga kirishgan sana va vaqtga qarab belgilanadi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Bir necha davlatdan bir elchi",
+     "Boshliqlar kattaligi",
+     "Yurisdiksiya immuniteti",
+     "Xabar berish"
+    ],
+    "a": 1,
+    "e": "16-modda. Boshliqlar kattaligi. O‘z sinfida kattalik ishga kirishgan sana va vaqtga qarab belgilanadi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 24-moddasi nima haqida?",
+    "o": [
+     "Aloqa erkinligi",
+     "Xabar berish",
+     "Sinfni kelishish",
+     "Arxiv daxlsiz"
+    ],
+    "a": 3,
+    "e": "24-modda. Arxiv daxlsiz. Arxiv va hujjatlar istalgan vaqtda va joyda daxlsiz."
+   },
+   {
+    "q": "“Uch sinf: elchi va nunsiy, vakil (envoy) va internunsiy, tashqi ishlar vaziri huzuriga yuboriladigan ishlar vakili”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Bino topishda yordam",
+     "Harakat erkinligi",
+     "Xodim fuqaroligi",
+     "Boshliqlar sinfi"
+    ],
+    "a": 3,
+    "e": "14-modda. Boshliqlar sinfi. Uch sinf: elchi va nunsiy, vakil (envoy) va internunsiy, tashqi ishlar vaziri huzuriga yuboriladigan ishlar vakili."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 23-moddasi nima haqida?",
+    "o": [
+     "Soliqdan ozodlik",
+     "Bino solig‘i",
+     "Bino topishda yordam",
+     "Yurisdiksiya immuniteti"
+    ],
+    "a": 1,
+    "e": "23-modda. Bino solig‘i. Bino soliqdan ozod, aniq xizmat haqi bundan mustasno."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 19-moddasi nima haqida?",
+    "o": [
+     "Yurisdiksiya immuniteti",
+     "Uyi daxlsiz",
+     "Shaxs daxlsiz",
+     "Muvaqqat ishlar vakili"
+    ],
+    "a": 3,
+    "e": "19-modda. Muvaqqat ishlar vakili. Boshliq bo‘lmasa, vazifasini muvaqqat ishlar vakili bajaradi."
+   }
+  ],
+  "15": [
+   {
+    "q": "1961-yilgi Vena konvensiyasining 39-moddasi nima haqida?",
+    "o": [
+     "Boshlanish va tugash",
+     "Bojxona",
+     "Soliqdan ozodlik",
+     "Qonunni hurmat qilish"
+    ],
+    "a": 0,
+    "e": "39-modda. Boshlanish va tugash. Immunitet hududga kirgandan boshlanadi, ketgach tugaydi. Rasmiy harakatlar uchun saqlanib qoladi."
+   },
+   {
+    "q": "“Shaxsiy va harbiy majburiyatlar yuklanmaydi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Ratifikatsiya",
+     "Shaxs daxlsiz",
+     "Majburiyatlardan ozodlik",
+     "Harakat erkinligi"
+    ],
+    "a": 2,
+    "e": "35-modda. Majburiyatlardan ozodlik. Shaxsiy va harbiy majburiyatlar yuklanmaydi."
+   },
+   {
+    "q": "“Jinoiy ishdan to‘liq immunitet. Fuqaroviy va ma’muriy ishda ham bor, uch istisno: xususiy ko‘chmas mulk, meros, shaxsiy tijorat”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Bir xil qabul",
+     "Ijtimoiy ta’minot",
+     "Mahalliy fuqaro diplomat",
+     "Yurisdiksiya immuniteti"
+    ],
+    "a": 3,
+    "e": "31-modda. Yurisdiksiya immuniteti. Jinoiy ishdan to‘liq immunitet. Fuqaroviy va ma’muriy ishda ham bor, uch istisno: xususiy ko‘chmas mulk, meros, shaxsiy tijorat."
+   },
+   {
+    "q": "“Rasmiy va shaxsiy buyumlar bojsiz. Shaxsiy yuk faqat jiddiy asos bo‘lsa, uning yoki vakilining oldida ko‘riladi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Majburiyatlardan ozodlik",
+     "Vazifa tugashi",
+     "Immunitetdan voz kechish",
+     "Bojxona"
+    ],
+    "a": 3,
+    "e": "36-modda. Bojxona. Rasmiy va shaxsiy buyumlar bojsiz. Shaxsiy yuk faqat jiddiy asos bo‘lsa, uning yoki vakilining oldida ko‘riladi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 29-moddasi nima haqida?",
+    "o": [
+     "Muvaqqat ishlar vakili",
+     "Shaxs daxlsiz",
+     "Bino solig‘i",
+     "Yurisdiksiya immuniteti"
+    ],
+    "a": 1,
+    "e": "29-modda. Shaxs daxlsiz. Diplomatni hibsga olib va ushlab bo‘lmaydi, unga hurmat va himoya ta’minlanadi."
+   },
+   {
+    "q": "“Diplomat soliqdan ozod, bilvosita soliq, xususiy ko‘chmas mulk, meros kabi istisnolar bor”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Aloqa erkinligi",
+     "Bojxona",
+     "Soliqdan ozodlik",
+     "Imzolash"
+    ],
+    "a": 2,
+    "e": "34-modda. Soliqdan ozodlik. Diplomat soliqdan ozod, bilvosita soliq, xususiy ko‘chmas mulk, meros kabi istisnolar bor."
+   },
+   {
+    "q": "“Diplomat qabul qiluvchi davlat ijtimoiy ta’minot qoidalaridan ozod”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Bino daxlsiz",
+     "Uchinchi davlatdan o‘tish",
+     "Aloqa erkinligi",
+     "Ijtimoiy ta’minot"
+    ],
+    "a": 3,
+    "e": "33-modda. Ijtimoiy ta’minot. Diplomat qabul qiluvchi davlat ijtimoiy ta’minot qoidalaridan ozod."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 32-moddasi nima haqida?",
+    "o": [
+     "Boshlanish va tugash",
+     "Immunitetdan voz kechish",
+     "Bayroq va gerb",
+     "Bino topishda yordam"
+    ],
+    "a": 1,
+    "e": "32-modda. Immunitetdan voz kechish. Undan diplomat emas, yuboruvchi davlat voz kechadi. Bu aniq ifodalanadi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 41-moddasi nima haqida?",
+    "o": [
+     "Qonunni hurmat qilish",
+     "Qo‘shilish",
+     "Uchinchi davlatdan o‘tish",
+     "Aloqa erkinligi"
+    ],
+    "a": 0,
+    "e": "41-modda. Qonunni hurmat qilish. Diplomat mahalliy qonunni hurmat qiladi va ichki ishga aralashmaydi. Bino boshqa maqsadda ishlatilmaydi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 30-moddasi nima haqida?",
+    "o": [
+     "Uyi daxlsiz",
+     "Sinfni kelishish",
+     "Yurisdiksiya immuniteti",
+     "Bayroq va gerb"
+    ],
+    "a": 0,
+    "e": "30-modda. Uyi daxlsiz. Diplomatning xususiy uyi, qog‘ozlari va mulki ham himoyada."
+   }
+  ],
+  "16": [
+   {
+    "q": "1961-yilgi Vena konvensiyasining 53-moddasi nima haqida?",
+    "o": [
+     "Munosabat uzilsa",
+     "Uchinchi davlat manfaatini himoya",
+     "Matn tillari",
+     "Mahalliy fuqaro diplomat"
+    ],
+    "a": 2,
+    "e": "53-modda. Matn tillari. Ingliz, ispan, xitoy, rus va fransuz matnlari teng kuchga ega."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 46-moddasi nima haqida?",
+    "o": [
+     "Ijtimoiy ta’minot",
+     "Imzolash",
+     "Kamsitmaslik",
+     "Uchinchi davlat manfaatini himoya"
+    ],
+    "a": 3,
+    "e": "46-modda. Uchinchi davlat manfaatini himoya. Rozilik bilan va o‘sha davlat so‘rovi bo‘yicha uning manfaatlari vaqtincha himoya qilinadi."
+   },
+   {
+    "q": "“Konvensiya imzolash uchun kimlarga va qachongacha ochiqligi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Uchinchi davlatdan o‘tish",
+     "Qo‘shilish",
+     "Munosabat uzilsa",
+     "Imzolash"
+    ],
+    "a": 3,
+    "e": "48-modda. Imzolash. Konvensiya imzolash uchun kimlarga va qachongacha ochiqligi."
+   },
+   {
+    "q": "“Yorliqlar BMT Bosh kotibiga saqlashga beriladi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kamsitmaslik",
+     "Tijorat taqiqi",
+     "Ratifikatsiya",
+     "Qo‘shilish"
+    ],
+    "a": 2,
+    "e": "49-modda. Ratifikatsiya. Yorliqlar BMT Bosh kotibiga saqlashga beriladi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 52-moddasi nima haqida?",
+    "o": [
+     "Boshlanish va tugash",
+     "Matn tillari",
+     "Xabardor qilish",
+     "Uchinchi davlatdan o‘tish"
+    ],
+    "a": 2,
+    "e": "52-modda. Xabardor qilish. Bosh kotib imzo, ratifikatsiya va qo‘shilish haqida davlatlarga xabar beradi."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 50-moddasi nima haqida?",
+    "o": [
+     "Qo‘shilish",
+     "Matn tillari",
+     "Oila va boshqa xodimlar",
+     "Qonunni hurmat qilish"
+    ],
+    "a": 0,
+    "e": "50-modda. Qo‘shilish. Imzolamagan davlat ham keyin qo‘shilishi mumkin."
+   },
+   {
+    "q": "“Yuboruvchi davlat tugaganini bildirsa yoki qabul qiluvchi davlat uni tan olishni rad etsa”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Soliqdan ozodlik",
+     "Xabardor qilish",
+     "Boshlanish va tugash",
+     "Vazifa tugashi"
+    ],
+    "a": 3,
+    "e": "43-modda. Vazifa tugashi. Yuboruvchi davlat tugaganini bildirsa yoki qabul qiluvchi davlat uni tan olishni rad etsa."
+   },
+   {
+    "q": "1961-yilgi Vena konvensiyasining 47-moddasi nima haqida?",
+    "o": [
+     "Qonunni hurmat qilish",
+     "Kamsitmaslik",
+     "Imzolash",
+     "Matn tillari"
+    ],
+    "a": 1,
+    "e": "47-modda. Kamsitmaslik. Davlatlar orasida kamsitish yo‘q. O‘zaro javob yoki kelishuv bilan qulayroq rejim kamsitish emas."
+   },
+   {
+    "q": "“Qurolli mojaroda ham diplomat va oilasiga tezroq ketish imkoni beriladi”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Chiqib ketishga yordam",
+     "Ijtimoiy ta’minot",
+     "Oila va boshqa xodimlar",
+     "Uchinchi davlat manfaatini himoya"
+    ],
+    "a": 0,
+    "e": "44-modda. Chiqib ketishga yordam. Qurolli mojaroda ham diplomat va oilasiga tezroq ketish imkoni beriladi."
+   },
+   {
+    "q": "“Urushda ham bino, mulk va arxiv himoya qilinadi. Ularni va manfaatlarni uchinchi davlatga topshirish mumkin”. Bu mazmun 1961-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kamsitmaslik",
+     "Uchinchi davlat manfaatini himoya",
+     "Soliqdan ozodlik",
+     "Munosabat uzilsa"
+    ],
+    "a": 3,
+    "e": "45-modda. Munosabat uzilsa. Urushda ham bino, mulk va arxiv himoya qilinadi. Ularni va manfaatlarni uchinchi davlatga topshirish mumkin."
+   }
+  ],
+  "17": [
+   {
+    "q": "1963-yilgi Vena konvensiyasining 14-moddasi nima haqida?",
+    "o": [
+     "Konsullik vazifalari",
+     "Hokimiyatni xabardor qilish",
+     "Xodimlarni tayinlash",
+     "Konsullik patenti"
+    ],
+    "a": 1,
+    "e": "14-modda. Hokimiyatni xabardor qilish. Boshliq ishlashga qo‘yilgach, okrug hokimiyati darhol xabardor qilinadi."
+   },
+   {
+    "q": "“Konsullik vazifasini konsullik muassasasi va diplomatik vakolatxona bajaradi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kim bajaradi",
+     "Konsullik patenti",
+     "Bir shaxs, ikki davlat",
+     "Tayinlash va ruxsat"
+    ],
+    "a": 0,
+    "e": "3-modda. Kim bajaradi. Konsullik vazifasini konsullik muassasasi va diplomatik vakolatxona bajaradi."
+   },
+   {
+    "q": "“Tegishli davlatlar qarshi bo‘lmasa, muassasa boshqa davlatda ham vazifa bajaradi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Muassasa ochish",
+     "Uchinchi davlatda vazifa",
+     "Konsullik vazifalari",
+     "Atamalar"
+    ],
+    "a": 1,
+    "e": "7-modda. Uchinchi davlatda vazifa. Tegishli davlatlar qarshi bo‘lmasa, muassasa boshqa davlatda ham vazifa bajaradi."
+   },
+   {
+    "q": "“Qabul qiluvchi davlat roziligi bilan, joyi, sinfi va okrugi kelishiladi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Muassasa ochish",
+     "Hokimiyatni xabardor qilish",
+     "Tayinlash va ruxsat",
+     "Uchinchi davlatda vazifa"
+    ],
+    "a": 0,
+    "e": "4-modda. Muassasa ochish. Qabul qiluvchi davlat roziligi bilan, joyi, sinfi va okrugi kelishiladi."
+   },
+   {
+    "q": "“O‘zaro rozilik bilan o‘rnatiladi. Diplomatik munosabat uzilsa, konsullik o‘z-o‘zidan uzilmaydi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boshliqlar kattaligi",
+     "Boshliqlar sinfi",
+     "Ekzekvatura",
+     "Konsullik munosabati"
+    ],
+    "a": 3,
+    "e": "2-modda. Konsullik munosabati. O‘zaro rozilik bilan o‘rnatiladi. Diplomatik munosabat uzilsa, konsullik o‘z-o‘zidan uzilmaydi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 1-moddasi nima haqida?",
+    "o": [
+     "Atamalar",
+     "Muassasa ochish",
+     "Konsullik patenti",
+     "Uchinchi davlatda vazifa"
+    ],
+    "a": 0,
+    "e": "1-modda. Atamalar. Konsullik muassasasi: bosh konsullik, konsullik, vitse-konsullik, konsullik agentligi. Konsul ikki xil: shtatdagi va faxriy."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 8-moddasi nima haqida?",
+    "o": [
+     "Uchinchi davlat nomidan",
+     "Ekzekvatura",
+     "Konsulning diplomatik ishi",
+     "Xodimlarni tayinlash"
+    ],
+    "a": 0,
+    "e": "8-modda. Uchinchi davlat nomidan. Qabul qiluvchi davlat qarshi bo‘lmasa, uchinchi davlat nomidan ishlaydi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 6-moddasi nima haqida?",
+    "o": [
+     "Okrugdan tashqarida",
+     "Hokimiyatni xabardor qilish",
+     "Konsullik munosabati",
+     "Atamalar"
+    ],
+    "a": 0,
+    "e": "6-modda. Okrugdan tashqarida. Boshqa hududda faqat qabul qiluvchi davlat roziligi bilan ishlaydi."
+   },
+   {
+    "q": "“To‘rt sinf: bosh konsul, konsul, vitse-konsul, konsullik agenti”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Vaqtincha ruxsat",
+     "Uchinchi davlat nomidan",
+     "Konsullik munosabati",
+     "Boshliqlar sinfi"
+    ],
+    "a": 3,
+    "e": "9-modda. Boshliqlar sinfi. To‘rt sinf: bosh konsul, konsul, vitse-konsul, konsullik agenti."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 5-moddasi nima haqida?",
+    "o": [
+     "Atamalar",
+     "Ekzekvatura",
+     "Konsullik vazifalari",
+     "Bir shaxs, ikki davlat"
+    ],
+    "a": 2,
+    "e": "5-modda. Konsullik vazifalari. Fuqarolarni himoya qilish, pasport va viza, notarial va FHDY ishlari, merosda yordam, savdo va madaniy aloqa."
+   }
+  ],
+  "18": [
+   {
+    "q": "“Rozilik bilan bir shaxs ikki yoki undan ortiq davlat konsuli bo‘ladi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Konsulning diplomatik ishi",
+     "Bir shaxs, ikki davlat",
+     "Boshliqlar kattaligi",
+     "Ekzekvatura"
+    ],
+    "a": 1,
+    "e": "18-modda. Bir shaxs, ikki davlat. Rozilik bilan bir shaxs ikki yoki undan ortiq davlat konsuli bo‘ladi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 25-moddasi nima haqida?",
+    "o": [
+     "Chiqib ketish",
+     "Konsullik yig‘imlari",
+     "Vazifa tugashi",
+     "Fuqarolik"
+    ],
+    "a": 2,
+    "e": "25-modda. Vazifa tugashi. Yuboruvchi davlat xabari, ekzekvatura bekor qilinishi yoki xodim deb tan olinmasligi bilan."
+   },
+   {
+    "q": "“Konsullik mansabdorlari kattaligi vazirlikka bildiriladi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Vazifa tugashi",
+     "Aloqa va pochta",
+     "Bino himoyasi",
+     "Xodimlar kattaligi"
+    ],
+    "a": 3,
+    "e": "21-modda. Xodimlar kattaligi. Konsullik mansabdorlari kattaligi vazirlikka bildiriladi."
+   },
+   {
+    "q": "“Boshliq bo‘lmasa, muassasani vaqtincha boshliq boshqaradi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boshliqlar kattaligi",
+     "Boshliqlar sinfi",
+     "Uchinchi davlat nomidan",
+     "Vaqtincha boshliq"
+    ],
+    "a": 3,
+    "e": "15-modda. Vaqtincha boshliq. Boshliq bo‘lmasa, muassasani vaqtincha boshliq boshqaradi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 19-moddasi nima haqida?",
+    "o": [
+     "Vazifa tugashi",
+     "Uchinchi davlat nomidan",
+     "Boshliqlar sinfi",
+     "Xodimlarni tayinlash"
+    ],
+    "a": 3,
+    "e": "19-modda. Xodimlarni tayinlash. Yuboruvchi davlat xodimlarni erkin tayinlaydi va oldindan xabar beradi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 24-moddasi nima haqida?",
+    "o": [
+     "Ekzekvatura",
+     "Xabar berish",
+     "Xodimlarni tayinlash",
+     "Hokimiyatni xabardor qilish"
+    ],
+    "a": 1,
+    "e": "24-modda. Xabar berish. Tayinlash, kelish, ketish haqida tashqi ishlar vazirligiga xabar."
+   },
+   {
+    "q": "“Har sinfda kattalik ekzekvatura berilgan sanaga qarab”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boshliqlar kattaligi",
+     "Okrugdan tashqarida",
+     "Vaqtincha ruxsat",
+     "Sharoit yaratish"
+    ],
+    "a": 0,
+    "e": "16-modda. Boshliqlar kattaligi. Har sinfda kattalik ekzekvatura berilgan sanaga qarab."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 22-moddasi nima haqida?",
+    "o": [
+     "Fuqarolik",
+     "Boshliqlar kattaligi",
+     "Bino daxlsizligi",
+     "Vaqtincha ruxsat"
+    ],
+    "a": 0,
+    "e": "22-modda. Fuqarolik. Mansabdor odatda yuboruvchi davlat fuqarosi, mahalliy fuqaro faqat rozilik bilan."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 17-moddasi nima haqida?",
+    "o": [
+     "Boshliqlar sinfi",
+     "Konsulning diplomatik ishi",
+     "Vaqtincha boshliq",
+     "Muassasa ochish"
+    ],
+    "a": 1,
+    "e": "17-modda. Konsulning diplomatik ishi. Diplomatik vakolatxona yo‘q bo‘lsa, rozilik bilan konsul diplomatik ish qiladi, lekin diplomatik immunitet olmaydi."
+   },
+   {
+    "q": "“Kelishuv bo‘lmasa, son oqilona doirada bo‘lishi talab qilinadi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boshliqlar kattaligi",
+     "Xodimlar soni",
+     "Bino solig‘i",
+     "Sharoit yaratish"
+    ],
+    "a": 1,
+    "e": "20-modda. Xodimlar soni. Kelishuv bo‘lmasa, son oqilona doirada bo‘lishi talab qilinadi."
+   }
+  ],
+  "19": [
+   {
+    "q": "“Muassasa binosi va shtatdagi boshliq uyi soliqdan ozod”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Bino himoyasi",
+     "Hokimiyat bilan aloqa",
+     "Bino solig‘i",
+     "Konsulning diplomatik ishi"
+    ],
+    "a": 2,
+    "e": "32-modda. Bino solig‘i. Muassasa binosi va shtatdagi boshliq uyi soliqdan ozod."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 29-moddasi nima haqida?",
+    "o": [
+     "Bayroq va gerb",
+     "Konsullik yig‘imlari",
+     "Fuqarolik",
+     "Vaqtincha boshliq"
+    ],
+    "a": 0,
+    "e": "29-modda. Bayroq va gerb. Bino, boshliq uyi va xizmat transportida bayroq va gerb ishlatiladi."
+   },
+   {
+    "q": "“Hibsga olingan chet ellik so‘rasa, konsulligiga kechiktirmay xabar beriladi. Unga bu huquqi tushuntiriladi, konsul uni ko‘rishga boradi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Fuqarolar bilan aloqa",
+     "Ish ruxsatidan ozodlik",
+     "Harakat erkinligi",
+     "Shaxsiy daxlsizlik"
+    ],
+    "a": 0,
+    "e": "36-modda. Fuqarolar bilan aloqa. Hibsga olingan chet ellik so‘rasa, konsulligiga kechiktirmay xabar beriladi. Unga bu huquqi tushuntiriladi, konsul uni ko‘rishga boradi."
+   },
+   {
+    "q": "“Yopiq hududlardan tashqari erkin yuriladi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Aloqa va pochta",
+     "Ijtimoiy ta’minot",
+     "Sharoit yaratish",
+     "Harakat erkinligi"
+    ],
+    "a": 3,
+    "e": "34-modda. Harakat erkinligi. Yopiq hududlardan tashqari erkin yuriladi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 30-moddasi nima haqida?",
+    "o": [
+     "Bino topish",
+     "Mansabdorlarni himoya",
+     "Bino solig‘i",
+     "Vaqtincha boshliq"
+    ],
+    "a": 0,
+    "e": "30-modda. Bino topish. Bino olish yoki topishga yordam beriladi."
+   },
+   {
+    "q": "“Konsullik pochtasi ushlanmaydi. Jiddiy asos bo‘lsa, vakil oldida ochish so‘raladi, rad etilsa pochta qaytariladi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Aloqa va pochta",
+     "Xodimlar soni",
+     "Bino himoyasi",
+     "Hokimiyat bilan aloqa"
+    ],
+    "a": 0,
+    "e": "35-modda. Aloqa va pochta. Konsullik pochtasi ushlanmaydi. Jiddiy asos bo‘lsa, vakil oldida ochish so‘raladi, rad etilsa pochta qaytariladi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 33-moddasi nima haqida?",
+    "o": [
+     "Bayroq va gerb",
+     "O‘lim, vasiylik, halokat",
+     "Arxiv daxlsiz",
+     "Fuqarolik"
+    ],
+    "a": 2,
+    "e": "33-modda. Arxiv daxlsiz. Konsullik arxivi istalgan vaqtda va joyda daxlsiz."
+   },
+   {
+    "q": "“Ish uchun ishlatiladigan qismiga roziliksiz kirilmaydi. Yong‘in kabi tezkor ofatda rozilik bor deb hisoblanadi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Konsullik yig‘imlari",
+     "Bino daxlsizligi",
+     "Xodimlar soni",
+     "Boshliqlar kattaligi"
+    ],
+    "a": 1,
+    "e": "31-modda. Bino daxlsizligi. Ish uchun ishlatiladigan qismiga roziliksiz kirilmaydi. Yong‘in kabi tezkor ofatda rozilik bor deb hisoblanadi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 38-moddasi nima haqida?",
+    "o": [
+     "Bayroq va gerb",
+     "Konsullik yig‘imlari",
+     "Boj",
+     "Hokimiyat bilan aloqa"
+    ],
+    "a": 3,
+    "e": "38-modda. Hokimiyat bilan aloqa. Konsul okrug hokimiyatiga, ruxsat bo‘lsa markaziy organlarga murojaat qiladi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 28-moddasi nima haqida?",
+    "o": [
+     "Bino daxlsizligi",
+     "Boshliqlar kattaligi",
+     "O‘lim, vasiylik, halokat",
+     "Sharoit yaratish"
+    ],
+    "a": 3,
+    "e": "28-modda. Sharoit yaratish. Muassasaga ishlash uchun to‘liq imkoniyat beriladi."
+   }
+  ],
+  "20": [
+   {
+    "q": "1963-yilgi Vena konvensiyasining 45-moddasi nima haqida?",
+    "o": [
+     "Guvohlik",
+     "Shaxsiy daxlsizlik",
+     "Qonunni hurmat qilish",
+     "Voz kechish"
+    ],
+    "a": 3,
+    "e": "45-modda. Voz kechish. Immunitetdan yuboruvchi davlat aniq va yozma voz kechadi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 51-moddasi nima haqida?",
+    "o": [
+     "Meros",
+     "Soliq",
+     "Hibs haqida xabar",
+     "Faxriy konsul himoyasi"
+    ],
+    "a": 0,
+    "e": "51-modda. Meros. Vafot etgan xodim ko‘char mulki olib chiqiladi va soliqqa tortilmaydi, moddadagi shartlar bilan."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 41-moddasi nima haqida?",
+    "o": [
+     "Ro‘yxatdan ozodlik",
+     "Voz kechish",
+     "Qonunni hurmat qilish",
+     "Shaxsiy daxlsizlik"
+    ],
+    "a": 3,
+    "e": "41-modda. Shaxsiy daxlsizlik. Faqat og‘ir jinoyatda va vakolatli sud organi qarori bilan hibsga olinadi."
+   },
+   {
+    "q": "“Xodim ushlansa, boshliqqa darhol xabar beriladi. Boshliqning o‘zi bo‘lsa, yuboruvchi davlatga”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Soliq",
+     "Hibs haqida xabar",
+     "Majburiyatlardan ozodlik",
+     "O‘lim, vasiylik, halokat"
+    ],
+    "a": 1,
+    "e": "42-modda. Hibs haqida xabar. Xodim ushlansa, boshliqqa darhol xabar beriladi. Boshliqning o‘zi bo‘lsa, yuboruvchi davlatga."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 55-moddasi nima haqida?",
+    "o": [
+     "Qonunni hurmat qilish",
+     "Faxriy bino solig‘i",
+     "Ish ruxsatidan ozodlik",
+     "Jinoiy ish"
+    ],
+    "a": 0,
+    "e": "55-modda. Qonunni hurmat qilish. Mahalliy qonunga hurmat, ichki ishga aralashmaslik."
+   },
+   {
+    "q": "“Xodim guvohlikka chaqirilishi mumkin, lekin xizmat ishi bo‘yicha ko‘rsatuv bermaydi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Shaxsiy daromad",
+     "Uchinchi davlat",
+     "Guvohlik",
+     "Bino daxlsizligi"
+    ],
+    "a": 2,
+    "e": "44-modda. Guvohlik. Xodim guvohlikka chaqirilishi mumkin, lekin xizmat ishi bo‘yicha ko‘rsatuv bermaydi."
+   },
+   {
+    "q": "“Chet ellik sifatida ro‘yxatdan o‘tish va yashash ruxsatidan ozod”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Faxriy bino himoyasi",
+     "Aloqa va pochta",
+     "Ro‘yxatdan ozodlik",
+     "Mansabdorlarni himoya"
+    ],
+    "a": 2,
+    "e": "46-modda. Ro‘yxatdan ozodlik. Chet ellik sifatida ro‘yxatdan o‘tish va yashash ruxsatidan ozod."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 49-moddasi nima haqida?",
+    "o": [
+     "Qonunni hurmat qilish",
+     "Shaxsiy daromad",
+     "Soliq",
+     "Harakat erkinligi"
+    ],
+    "a": 2,
+    "e": "49-modda. Soliq. Mansabdor va oilasi soliqdan ozod, bir qator istisnolar bilan."
+   },
+   {
+    "q": "“Immunitet faqat xizmat harakatlariga. Istisno: shaxsiy shartnoma va transport hodisasi da’vosi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Aloqa va pochta",
+     "Sharoit yaratish",
+     "Fuqarolar bilan aloqa",
+     "Yurisdiksiya immuniteti"
+    ],
+    "a": 3,
+    "e": "43-modda. Yurisdiksiya immuniteti. Immunitet faqat xizmat harakatlariga. Istisno: shaxsiy shartnoma va transport hodisasi da’vosi."
+   },
+   {
+    "q": "“Konsullik mansabdoriga hurmat ko‘rsatiladi va himoya qilinadi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Harakat erkinligi",
+     "Ro‘yxatdan ozodlik",
+     "Boj",
+     "Mansabdorlarni himoya"
+    ],
+    "a": 3,
+    "e": "40-modda. Mansabdorlarni himoya. Konsullik mansabdoriga hurmat ko‘rsatiladi va himoya qilinadi."
+   }
+  ],
+  "21": [
+   {
+    "q": "1963-yilgi Vena konvensiyasining 59-moddasi nima haqida?",
+    "o": [
+     "Faxriy arxiv",
+     "Voz kechish",
+     "Faxriy bino himoyasi",
+     "Ro‘yxatdan ozodlik"
+    ],
+    "a": 2,
+    "e": "59-modda. Faxriy bino himoyasi. Davlat faxriy konsullik binosini buzib kirish va zarardan himoya qiladi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 63-moddasi nima haqida?",
+    "o": [
+     "Jinoiy ish",
+     "Uchinchi davlat",
+     "Majburiyatlardan ozodlik",
+     "Ro‘yxatdan ozodlik"
+    ],
+    "a": 0,
+    "e": "63-modda. Jinoiy ish. Faxriy konsulga jinoiy ish ochilsa, u organlarga keladi, ish hurmat bilan va konsullik vazifasiga kam xalaqit berib yuritiladi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 62-moddasi nima haqida?",
+    "o": [
+     "Faxriy boj",
+     "Majburiyatlardan ozodlik",
+     "Elchixonadagi konsullik",
+     "Boshqa bitimlar"
+    ],
+    "a": 0,
+    "e": "62-modda. Faxriy boj. Faqat muassasaning rasmiy buyumlari bojsiz."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 58-moddasi nima haqida?",
+    "o": [
+     "Mahalliy fuqarolar",
+     "Elchixonadagi konsullik",
+     "Faxriy konsullik qoidalari",
+     "Qonunni hurmat qilish"
+    ],
+    "a": 2,
+    "e": "58-modda. Faxriy konsullik qoidalari. Faxriy konsullikka qaysi moddalar tegishliligi ko‘rsatiladi. Faxriy konsul oilasiga imtiyoz berilmaydi."
+   },
+   {
+    "q": "“Lavozimi tufayli kerak bo‘ladigan himoya beriladi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Avtosug‘urta",
+     "Faxriy konsul himoyasi",
+     "Meros",
+     "Qonunni hurmat qilish"
+    ],
+    "a": 1,
+    "e": "64-modda. Faxriy konsul himoyasi. Lavozimi tufayli kerak bo‘ladigan himoya beriladi."
+   },
+   {
+    "q": "“Boshqa qog‘oz va buyumlardan alohida saqlansa, arxiv daxlsiz”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Faxriy bino solig‘i",
+     "Qonunni hurmat qilish",
+     "Faxriy arxiv",
+     "Ijtimoiy ta’minot"
+    ],
+    "a": 2,
+    "e": "61-modda. Faxriy arxiv. Boshqa qog‘oz va buyumlardan alohida saqlansa, arxiv daxlsiz."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 68-moddasi nima haqida?",
+    "o": [
+     "Kuchga kirish",
+     "Shaxsiy daromad",
+     "Ixtiyoriy institut",
+     "Elchixonadagi konsullik"
+    ],
+    "a": 2,
+    "e": "68-modda. Ixtiyoriy institut. Har davlat faxriy konsul tayinlash yoki qabul qilishni o‘zi hal qiladi."
+   },
+   {
+    "q": "“Yuboruvchi davlat egasi yoki ijarachisi bo‘lgan bino soliqdan ozod”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boj",
+     "Mahalliy fuqarolar",
+     "Faxriy konsul himoyasi",
+     "Faxriy bino solig‘i"
+    ],
+    "a": 3,
+    "e": "60-modda. Faxriy bino solig‘i. Yuboruvchi davlat egasi yoki ijarachisi bo‘lgan bino soliqdan ozod."
+   },
+   {
+    "q": "“Konsullik vazifasi uchun yuboruvchi davlatdan oladigan haqi soliqsiz”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Uchinchi davlat",
+     "Faxriy konsul solig‘i",
+     "Faxriy bino himoyasi",
+     "Shaxsiy daromad"
+    ],
+    "a": 1,
+    "e": "66-modda. Faxriy konsul solig‘i. Konsullik vazifasi uchun yuboruvchi davlatdan oladigan haqi soliqsiz."
+   },
+   {
+    "q": "“Faxriy konsul ro‘yxat va yashash ruxsatidan ozod, shaxsiy daromad uchun ishlasa — yo‘q”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Mahalliy fuqarolar",
+     "Faxriy konsullik qoidalari",
+     "Ro‘yxatdan ozodlik",
+     "Faxriy bino solig‘i"
+    ],
+    "a": 2,
+    "e": "65-modda. Ro‘yxatdan ozodlik. Faxriy konsul ro‘yxat va yashash ruxsatidan ozod, shaxsiy daromad uchun ishlasa — yo‘q."
+   }
+  ],
+  "22": [
+   {
+    "q": "“Amaldagi boshqa bitimlarga ta’sir qilmaydi, davlatlar yangi bitim tuzib to‘ldirishi mumkin”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Faxriy boj",
+     "Xabardor qilish",
+     "Matn tillari",
+     "Boshqa bitimlar"
+    ],
+    "a": 3,
+    "e": "73-modda. Boshqa bitimlar. Amaldagi boshqa bitimlarga ta’sir qilmaydi, davlatlar yangi bitim tuzib to‘ldirishi mumkin."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 74-moddasi nima haqida?",
+    "o": [
+     "Ratifikatsiya",
+     "Kuchga kirish",
+     "Faxriy bino solig‘i",
+     "Imzolash"
+    ],
+    "a": 3,
+    "e": "74-modda. Imzolash. Konvensiya kimlarga va qachongacha imzolash uchun ochiqligi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 70-moddasi nima haqida?",
+    "o": [
+     "Imzolash",
+     "Elchixonadagi konsullik",
+     "Faxriy bino himoyasi",
+     "Faxriy bino solig‘i"
+    ],
+    "a": 1,
+    "e": "70-modda. Elchixonadagi konsullik. Diplomatik vakolatxona ham konsullik vazifasini bajaradi. Unda diplomatlar diplomatik immunitetini saqlaydi."
+   },
+   {
+    "q": "“Yorliqlar BMT Bosh kotibiga topshiriladi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Ratifikatsiya",
+     "Faxriy konsul himoyasi",
+     "Ro‘yxatdan ozodlik",
+     "Faxriy arxiv"
+    ],
+    "a": 0,
+    "e": "75-modda. Ratifikatsiya. Yorliqlar BMT Bosh kotibiga topshiriladi."
+   },
+   {
+    "q": "“Boshqa davlatlar keyin qo‘shilishi mumkin”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Majburiyatlardan ozodlik",
+     "Elchixonadagi konsullik",
+     "Mahalliy fuqarolar",
+     "Qo‘shilish"
+    ],
+    "a": 3,
+    "e": "76-modda. Qo‘shilish. Boshqa davlatlar keyin qo‘shilishi mumkin."
+   },
+   {
+    "q": "“Davlatlar orasida kamsitish bo‘lmaydi, o‘zaro javob kamsitish emas”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Kamsitmaslik",
+     "Ixtiyoriy institut",
+     "Ratifikatsiya",
+     "Konsullik agentligi"
+    ],
+    "a": 0,
+    "e": "72-modda. Kamsitmaslik. Davlatlar orasida kamsitish bo‘lmaydi, o‘zaro javob kamsitish emas."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 79-moddasi nima haqida?",
+    "o": [
+     "Ratifikatsiya",
+     "Matn tillari",
+     "Elchixonadagi konsullik",
+     "Ixtiyoriy institut"
+    ],
+    "a": 1,
+    "e": "79-modda. Matn tillari. Ingliz, ispan, xitoy, rus va fransuz matnlari teng."
+   },
+   {
+    "q": "“Davlat o‘zi hal qiladi: boshqa muassasa boshlig‘i boshqarmaydigan agentlik ochiladimi”. Bu mazmun 1963-yilgi Vena konvensiyasi bo‘yicha qaysi moddaga tegishli?",
+    "o": [
+     "Boshqa bitimlar",
+     "Faxriy konsul himoyasi",
+     "Konsullik agentligi",
+     "Qonunni hurmat qilish"
+    ],
+    "a": 2,
+    "e": "69-modda. Konsullik agentligi. Davlat o‘zi hal qiladi: boshqa muassasa boshlig‘i boshqarmaydigan agentlik ochiladimi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 71-moddasi nima haqida?",
+    "o": [
+     "Kuchga kirish",
+     "Konsullik agentligi",
+     "Faxriy bino solig‘i",
+     "Mahalliy fuqarolar"
+    ],
+    "a": 3,
+    "e": "71-modda. Mahalliy fuqarolar. Qabul qiluvchi davlat fuqarosi bo‘lgan mansabdor faqat xizmat harakatlarida himoyalanadi."
+   },
+   {
+    "q": "1963-yilgi Vena konvensiyasining 77-moddasi nima haqida?",
+    "o": [
+     "Kuchga kirish",
+     "Elchixonadagi konsullik",
+     "Boshqa bitimlar",
+     "Konsullik agentligi"
+    ],
+    "a": 0,
+    "e": "77-modda. Kuchga kirish. 22-yorliqdan keyin 30-kuni kuchga kirgan."
+   }
+  ]
+ }
+}
