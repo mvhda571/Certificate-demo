@@ -2586,6 +2586,164 @@
     }
    ]
   },
+  "huquq-9": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Konstitutsiya – davlatning asosiy qonuni",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Huquqiy davlatda konstitutsiyaning o‘rni",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "O‘zbekistonda Konstitutsiya va qonunning ustunligi",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "O‘zbekiston Respublikasining tashqi siyosati",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Fuqarolikning umumiy qoidalari",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Fuqarolikni tugatish va tiklash asoslari",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Chet elda yashovchi vatandoshlar bilan munosabatlar",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Asosiy huquq va erkinliklar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Shaxsiy huquq va erkinliklar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Siyosiy huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Iqtisodiy va madaniy huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Ijtimoiy huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Ekologik huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Huquq va erkinliklarning kafolatlanishi",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Fuqarolarning konstitutsiyaviy burchlari",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Jamiyat va shaxs. Fuqarolik jamiyati",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "O‘zbekiston Respublikasi Oliy Majlisi",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "O‘zbekiston Respublikasi Prezidenti",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Mahalliy davlat hokimiyati",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "O‘zbekiston Respublikasining sud hokimiyati",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    }
+   ]
+  },
   "jahon-10": {
    "langs": [
     "ru",

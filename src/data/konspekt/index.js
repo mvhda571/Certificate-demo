@@ -178,6 +178,9 @@ export const konspektCourses = {
   'huquq-8': { key: 'huquq-8', dir: 'huquq-8', grade: '8', subject: 'huquq', title: 'Huquq', period: 'Shaxs, jamiyat va davlat, huquq asoslari, yuridik javobgarlik, voyaga yetmaganlar huquqlari', midterm: 9,
     ru: { title: 'Право', period: 'Личность, общество и государство, основы права, юридическая ответственность, права несовершеннолетних' },
     en: { title: 'Law', period: 'The person, society and the state, basics of law, legal liability, rights of minors' } },
+  'huquq-9': { key: 'huquq-9', dir: 'huquq-9', grade: '9', subject: 'huquq', title: 'Huquq', period: 'Konstitutsiya va huquqiy davlat, fuqarolik, asosiy huquq va burchlar, davlat hokimiyati', midterm: 12,
+    ru: { title: 'Право', period: 'Конституция и правовое государство, гражданство, основные права и обязанности, государственная власть' },
+    en: { title: 'Law', period: 'The Constitution and the rule of law, citizenship, basic rights and duties, state power' } },
   // Pro darsliklar: `track` — fan, `grade` — 'kitob' | 'toplam'. Obunasiz faqat 1-mavzu ochiq (server/platform/access.mjs).
   'pro-matematika': { key: 'pro-matematika', dir: 'pro-matematika', grade: 'kitob', subject: 'pro', track: 'matematika', title: 'Pro matematika', period: 'Pro matematika: kitob', midterm: 5,
     ru: { title: 'Pro математика', period: 'Pro математика: книга' },
