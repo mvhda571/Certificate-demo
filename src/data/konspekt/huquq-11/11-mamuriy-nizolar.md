@@ -16,7 +16,7 @@ slug: "11-mamuriy-nizolar"
 **Himoya bosqichlari:**
 
 1. **Ma’muriy shikoyat** — qaror qabul qilgan yoki yuqori turuvchi organga. Davlat boji olinmaydi.
-2. **Ma’muriy sud** — shikoyat natijasidan norozi bo‘lsa. Umumiy qoidaga ko‘ra **30 kalendar kun** ichida murojaat qilinadi, qonunda boshqa muddat bo‘lishi ham mumkin.
+2. **Ma’muriy sud** — shikoyat natijasidan norozi bo‘lsa. Umumiy qoidaga ko‘ra huquqi buzilganini bilgan paytdan **6 oy** ichida (davlat ijrochisining qarori ustidan **10 kun**) murojaat qilinadi (Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 186-modda).
 
 | Sud | Qanday ishlar |
 | --- | --- |

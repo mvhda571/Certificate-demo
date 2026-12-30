@@ -21,8 +21,9 @@ O‘zbekiston **1991-yil 31-avgustda** mustaqilligini e’lon qildi, 1-sentabr �
 | --- | --- |
 | 1991, 16-dekabr | **Turkiya** mustaqillikni birinchi bo‘lib tan oldi |
 | 1991, dekabr | MDHga qo‘shildi (Olmaota) |
+| 1992, 30-yanvar | YXHTga (o‘sha paytda YXHK) qabul qilindi |
+| 1992, 26-fevral | Xelsinki yakunlovchi aktini imzoladi |
 | **1992, 2-mart** | **BMTga a’zo bo‘ldi** |
-| 1992, fevral | Yevropada xavfsizlik va hamkorlik jarayoniga (hozirgi YXHT) qo‘shildi |
 | 2001, iyun | **SHHT** asoschilaridan biri |
 | 2019 | Turkiy kengashga (hozirgi **Turkiy davlatlar tashkiloti**) a’zo bo‘ldi |
 

@@ -139,8 +139,8 @@ test('law papers: situational 33–35, section shares, and a stored source that 
   for (const [v, { items }] of lawPapers.entries()) {
     const stored = mockVariantQuestions(String(v + 1), 'huquq'); const spread = [0, 0, 0, 0];
     items.forEach((q, i) => {
-      assert.match(stored[i].source, /^(Konstitutsiya, \d+-modda|Huquq, (8|9|10|11)-sinf, \d+-mavzu: .+)$/, stored[i].id);
-      assert.equal(stored[i].source.match(/\d+(?=-m)/)[0], String(q.at[1]), stored[i].id);
+      assert.match(stored[i].source, /^((?:Konstitutsiya|Mehnat kodeksi|Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks), \d+-modda|Huquq, (8|9|10|11)-sinf, \d+-mavzu: .+)$/, stored[i].id);
+      if (/^(Konstitutsiya|Huquq)/.test(stored[i].source)) assert.equal(stored[i].source.match(/\d+(?=-m)/)[0], String(q.at[1]), stored[i].id);
       assert.ok(!('source' in publicQuestion(stored[i], i)), stored[i].id);
       const lines = lawText(q.at).split('\n').map(norm);
       for (const words of q.src) if (!lines.some((l) => words.every((w) => l.includes(norm(w))))) missing.push(`${stored[i].id}: ${words.join(' + ')}`);

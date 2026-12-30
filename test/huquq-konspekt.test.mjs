@@ -17,9 +17,9 @@ const body = (text) => text.replace(/^---[\s\S]*?\n---/, '');
 const SOURCE_HASH = {
   'huquq-8': '377358a1d232e5b686eb7cade4bbe5e974bb048981669e9f0fdd776b4e431e79',
   'pro-konstitutsiya': '3675efaeb85c7204c079b05647b240107a78afec2cb1feeddbdede17d5313781',
-  'huquq-9': '64196f03708f3a347851d6b938b833c6575d319633d28ec1f80fd25c69c8f1d7',
+  'huquq-9': 'd47257cfcddf32dee93c329073e319d563789b7c9c69a8835976830fff990cde',
   'huquq-10': '0bf791df3967f472051421d3305d52256b5d6986b12c3e3f459bc40c1cb742c4',
-  'huquq-11': '386621deacaaa191c9c5efd4c91ad8c97f0a9427609ceabdd7d20f32e644b78d',
+  'huquq-11': 'f6fecccc2049019d808e3c04c1ba8a8bdd36a39b604f9acce4152b24b9be21cf',
   'pro-diplomatiya': 'c314ec29402a5e161711d908ef6b33fb505c4fd06b32fb71d470dcd39a5acae2',
   'pro-fuqarolik': '8db27844ab0f11756ec525b3f315f79c0e59ebf4fd0bb00a2542e9d30dc3a38a',
   'pro-jinoyat': '9675b003003a745f05d0cebef02930892c42a0b3303300b073e4ad48424fa279',

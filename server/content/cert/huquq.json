@@ -57,9 +57,9 @@
      "text": "Huquq normasining qaysi qismi norma amal qiladigan shart-sharoitni ko‘rsatadi?",
      "options": [
       "Gipoteza",
-      "Muqaddima",
+      "Ilova",
       "Sanksiya",
-      "Dispozitsiya"
+      "Preambula"
      ],
      "answer": 0,
      "explanation": "Gipoteza “qachon? kimga?” savollariga javob beradi."
@@ -886,7 +886,7 @@
      ],
      "source": "Huquq, 11-sinf, 20-mavzu: Boshqaruv tartibiga qarshi jinoyatlar",
      "type": "open",
-     "text": "Mansab mavqeidan shaxsiy foyda uchun qonunga zid foydalanish qanday ataladi? Atamani yozing.",
+     "text": "Mansab yoki xizmat mavqeidan shaxsiy manfaat uchun qonunga xilof foydalanish, poraxo‘rlikni ham qamrab oluvchi illat. K harfi bilan boshlanadigan atamani yozing.",
      "answer": [
       "Korrupsiya"
      ],
@@ -2467,7 +2467,7 @@
      ],
      "source": "Huquq, 9-sinf, 8-mavzu: Fuqarolikning umumiy qoidalari",
      "type": "single",
-     "text": "Vaziyat. Chet ellik Alan yashash guvohnomasi bilan 5 yil yashadi, lekin uchinchi yili 200 kunni chet elda o‘tkazdi. Umumiy tartibdagi yashash sharti bajarilganmi?",
+     "text": "Vaziyat. Fuqaroligi bo‘lmagan Alan yashash guvohnomasi bilan 5 yil yashadi, lekin uchinchi yili 200 kunni chet elda o‘tkazdi. Umumiy tartibdagi yashash sharti bajarilganmi?",
      "options": [
       "Yo‘q, umumiy tartibda 7 yil kerak",
       "Ha, jami 5 yil o‘tgani yetarli",
@@ -2475,7 +2475,7 @@
       "Ha, chet elda bo‘lish cheklanmagan"
      ],
      "answer": 2,
-     "explanation": "5 yil uzluksiz sanalishi uchun yiliga chet elda bo‘lish 183 kundan oshmasligi kerak."
+     "explanation": "Alan — fuqaroligi bo‘lmagan shaxs. Uning 5 yili uzluksiz sanalishi uchun yiliga chet elda bo‘lish 183 kundan oshmasligi kerak."
     },
     {
      "id": "MS-HUQ-3-34",
@@ -2929,7 +2929,7 @@
      ],
      "source": "Huquq, 9-sinf, 8-mavzu: Fuqarolikning umumiy qoidalari",
      "type": "single",
-     "text": "Fuqarolik uchun yashash muddati uzluksiz sanalishi uchun yiliga chet elda bo‘lish necha kundan oshmasligi kerak?",
+     "text": "Fuqarolik uchun fuqaroligi bo‘lmagan shaxsning yashash muddati uzluksiz sanalishi uchun yiliga chet elda bo‘lish necha kundan oshmasligi kerak?",
      "options": [
       "120 kundan",
       "240 kundan",
@@ -2937,7 +2937,7 @@
       "90 kundan"
      ],
      "answer": 2,
-     "explanation": "Umumiy tartibda yiliga chet elda bo‘lish 183 kundan oshmasligi kerak."
+     "explanation": "Umumiy tartibda fuqaroligi bo‘lmagan shaxsning yiliga chet elda bo‘lishi 183 kundan oshmasligi kerak."
     },
     {
      "id": "MS-HUQ-4-12",
@@ -3187,9 +3187,9 @@
      "weights": [
       2
      ],
-     "source": "Huquq, 11-sinf, 4-mavzu: Ish vaqti va dam olish vaqti",
+     "source": "Mehnat kodeksi, 479-modda",
      "type": "single",
-     "text": "Ish vaqtidan tashqari ish yiliga ko‘pi bilan necha soat bo‘lishi mumkin?",
+     "text": "Noqulay mehnat sharoitida ishlovchi xodimning ish vaqtidan tashqari ishi yiliga ko‘pi bilan necha soat?",
      "options": [
       "90 soat",
       "120 soat",
@@ -3197,7 +3197,7 @@
       "60 soat"
      ],
      "answer": 1,
-     "explanation": "Ish vaqtidan tashqari ish yiliga 120 soatdan oshmaydi."
+     "explanation": "Noqulay mehnat sharoitidagi ish vaqtidan tashqari ish yiliga 120 soatdan oshmaydi."
     },
     {
      "id": "MS-HUQ-4-25",
@@ -4125,17 +4125,17 @@
      "weights": [
       2
      ],
-     "source": "Huquq, 11-sinf, 11-mavzu: Ma’muriy-huquqiy nizolar",
+     "source": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 186-modda",
      "type": "single",
-     "text": "Umumiy qoidaga ko‘ra ma’muriy sudga necha kalendar kun ichida murojaat qilinadi?",
+     "text": "Umumiy qoidaga ko‘ra ma’muriy organ qarori ustidan sudga qancha muddatda murojaat qilinadi?",
      "options": [
-      "15 kun",
+      "1 oy",
       "10 kun",
-      "30 kun",
-      "60 kun"
+      "6 oy",
+      "3 oy"
      ],
      "answer": 2,
-     "explanation": "Umumiy qoida — 30 kalendar kun, qonunda boshqa muddat bo‘lishi ham mumkin."
+     "explanation": "Huquqi buzilganini bilgan paytdan 6 oy; davlat ijrochisining qarori ustidan 10 kun."
     },
     {
      "id": "MS-HUQ-5-27",

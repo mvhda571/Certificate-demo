@@ -20,7 +20,7 @@ Ish vaqtining me’yori — haftasiga ko‘pi bilan **40 soat** (182-modda). Dam
 | 16 yoshga to‘lmagan | 24 soat |
 | Nogironligi bor va zararli sharoitda ishlovchilar | Qisqartirilgan |
 
-**Ish vaqtidan tashqari ish:** xodim roziligi bilan; ketma-ket ikki kunda 4 soatdan, yiliga **120 soatdan** oshmaydi.
+**Ish vaqtidan tashqari ish:** xodim roziligi bilan; umumiy qoida — ketma-ket ikki kunda **4 soatdan** oshmaydi (190-modda). Noqulay mehnat sharoitida esa yiliga **120 soatdan** ham oshmaydi (479-modda).
 
 **Tungi vaqt:** soat 22:00 dan 6:00 gacha.
 
@@ -36,9 +36,9 @@ Ish vaqtining me’yori — haftasiga ko‘pi bilan **40 soat** (182-modda). Dam
 Kalendar kun va ish kunini aralashtirish. Kalendar kunga dam olish kunlari ham kiradi.
 
 ## Eslab qolish hiylasi
-**40 – 21 – 120**: hafta, ta’til, qo‘shimcha soat.
+**40 – 21 – 4**: hafta, ta’til, ikki kundagi qo‘shimcha soat. Yiliga **120** — faqat noqulay sharoitda.
 
 ## Tez tekshiruv
 1. Haftalik ish vaqti me’yori? — 40 soat.
 2. Eng kam yillik ta’til? — 21 kalendar kun.
-3. Yiliga ko‘pi bilan necha soat ortiqcha ishlash mumkin? — 120 soat.
+3. Noqulay mehnat sharoitida yiliga ko‘pi bilan necha soat ortiqcha ishlash mumkin? — 120 soat.

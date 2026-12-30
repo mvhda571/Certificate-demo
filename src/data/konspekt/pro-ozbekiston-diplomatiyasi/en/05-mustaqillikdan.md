@@ -20,8 +20,9 @@ Uzbekistan declared independence on **31 August 1991**; 1 September is Independe
 | --- | --- |
 | 1991, 16 December | **Turkey** was the first to recognise independence |
 | 1991, December | Joined the CIS (Almaty) |
+| 1992, 30 January | Admitted to the OSCE (then the CSCE) |
+| 1992, 26 February | Signed the Helsinki Final Act |
 | **1992, 2 March** | **Became a member of the UN** |
-| 1992, February | Joined the process of security and cooperation in Europe (now the OSCE) |
 | 2001, June | One of the founders of the **SCO** |
 | 2019 | Became a member of the Turkic Council (now the **Organization of Turkic States**) |
 

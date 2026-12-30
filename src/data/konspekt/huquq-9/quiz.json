@@ -87,7 +87,7 @@
   {"q":"Fuqarolik nima?","o":["Shaxs va davlat o‘rtasidagi doimiy huquqiy aloqa","Mamlakatda vaqtincha yashash ruxsati","Bir millatga mansublik","Saylovda bir marta qatnashish"],"a":0,"e":"Fuqarolik — o‘zaro huquq va majburiyatlarda ko‘rinadigan doimiy huquqiy aloqa."},
   {"q":"Yagona fuqarolik qaysi moddada belgilangan?","o":["8-moddada","17-moddada","24-moddada","22-moddada"],"a":3,"e":"22-modda: O‘zbekistonda yagona fuqarolik."},
   {"q":"Umumiy tartibda fuqarolik olish uchun necha yil uzluksiz yashash kerak?","o":["10 yil","3 yil","5 yil","7 yil"],"a":2,"e":"Yashash guvohnomasi bilan uzluksiz 5 yil yashash talab qilinadi."},
-  {"q":"Uzluksiz yashash uchun yiliga chet elda necha kundan oshmaslik kerak?","o":["90 kundan","183 kundan","365 kundan","30 kundan"],"a":1,"e":"Yiliga chet elda bo‘lish 183 kundan oshmasligi kerak."},
+  {"q":"Fuqaroligi bo‘lmagan shaxsning yashashi uzluksiz sanalishi uchun u yiliga chet elda necha kundan ko‘p bo‘lmasligi kerak?","o":["90 kundan","183 kundan","365 kundan","30 kundan"],"a":1,"e":"19-modda: fuqaroligi bo‘lmagan shaxs yiliga chet elda 183 kundan ko‘p bo‘lmasligi kerak."},
   {"q":"Hech bir davlat fuqarosi bo‘lmagan shaxs qanday ataladi?","o":["Apatrid","Chet el fuqarosi","Konsul","Vatandosh"],"a":0,"e":"Apatrid — fuqaroligi bo‘lmagan shaxs."},
   {"q":"O‘zbekiston fuqaroligiga qabul qilish masalasini kim hal qiladi?","o":["Viloyat hokimi","Senat","Adliya vaziri","Prezident"],"a":3,"e":"Fuqarolik masalasini Prezident hal qiladi."},
   {"q":"Vatandoshlarga fuqarolik qaysi tartibda beriladi?","o":["Umumiy","Alohida","Soddalashtirilgan","Sud tartibida"],"a":2,"e":"Soddalashtirilgan tartib vatandoshlarga va fuqaro qarindoshi borlarga qo‘llanadi."},

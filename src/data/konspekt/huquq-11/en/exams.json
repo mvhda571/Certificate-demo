@@ -7,7 +7,7 @@
   {"q":"What is the longest probation period for managers?","o":["9 months","12 months","6 months","3 months"],"a":2,"e":"For managers and some similar categories it is 6 months.","t":3},
   {"q":"What is the total limit of a fixed-term contract when extended?","o":["10 years","5 years","3 years","7 years"],"a":1,"e":"One term is 3 years; the total is 5 years.","t":3},
   {"q":"Which article covers ending the contract on the employee’s initiative?","o":["Article 160","Article 161","Article 130","Article 118"],"a":0,"e":"160 — the employee’s, 161 — the employer’s initiative.","t":3},
-  {"q":"What is the limit of overtime over two days in a row?","o":["8 hours","4 hours","2 hours","6 hours"],"a":1,"e":"4 hours over two days, 120 hours a year.","t":4},
+  {"q":"What is the general limit of overtime over two days in a row?","o":["8 hours","4 hours","2 hours","6 hours"],"a":1,"e":"Article 190: 4 hours over two days in a row.","t":4},
   {"q":"What was the minimum leave in the old Code?","o":["15 working days","30 working days","10 working days","21 calendar days"],"a":0,"e":"Before: 15 working days; now: 21 calendar days.","t":4},
   {"q":"Who is entitled to reduced working time?","o":["An employee back from leave","Any manager","A new employee","A person working in harmful conditions"],"a":3,"e":"Reduced for persons with disabilities and in harmful conditions.","t":4},
   {"q":"An employee earning 20,000 soums an hour worked 2 hours of overtime. What is the minimum pay?","o":["60,000 soums","50,000 soums","40,000 soums","80,000 soums"],"a":0,"e":"20,000 × 1.5 × 2 = 60,000.","t":5},
