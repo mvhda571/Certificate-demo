@@ -37,6 +37,8 @@ Ushbu moddada nazarda tutilgan qilmishlar jangovar vaziyatda sodir etilgan bo‘
 
 **o‘n besh yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Harbiy boshliqning vakolatini suiiste’mol qilishi, undan chiqishi yoki harakatsizligi, zarar yetkazgan holda. Eslab qolish: 205 + 206 + 208 = 301, faqat harbiyda.
+
 ## 302-modda. Xizmatga sovuqqonlik bilan qarash
 
 Boshliq yoki boshqa mansabdor shaxsning o‘z xizmat vazifalariga nisbatan pala-partish yoki vijdonsizlarcha munosabatda bo‘lishi tufayli bu vazifalarni bajarmaganligi yoki lozim darajada bajarmaganligi ko‘p miqdorda zarar yetkazilishiga yoki boshqa og‘ir oqibatlarga sabab bo‘lsa, —
@@ -47,9 +49,11 @@ O‘sha qilmish jangovar vaziyatda sodir etilgan bo‘lsa, —
 
 **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Harbiy boshliqning o‘z vazifasiga pala-partish munosabati tufayli zarar yetishi. Eslab qolish: 207 — davlat organi, 302 — harbiy.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 301 | Hokimiyatni suiiste’mol qilish, hokimiyat vakolatidan tashqariga chiqish yoki hokimiyat harakatsizligi |
-| 302 | Xizmatga sovuqqonlik bilan qarash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 301 | Hokimiyatni suiiste’mol qilish, hokimiyat vakolatidan tashqariga chiqish yoki hokimiyat harakatsizligi | 205 + 206 + 208 = 301, faqat harbiyda |
+| 302 | Xizmatga sovuqqonlik bilan qarash | 207 — davlat organi, 302 — harbiy |

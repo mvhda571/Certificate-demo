@@ -45,7 +45,7 @@ g) jamoat tartibini saqlash vazifasini bajarib turgan hokimiyat vakili yoki jamo
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Bezorilik. Eslab qolish: 277 — ko‘cha.
+> Izoh (qonun matni emas): Jamiyat qoidalarini qasddan mensimaslik: urish, yengil shikast yetkazish yoki birovning mulkiga ancha zarar yetkazish bilan. Eslab qolish: Mensimaslik + zo‘rlik yoki zarar.
 
 ## 278-modda. Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish hamda o‘tkazish
 
@@ -69,9 +69,11 @@ Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish yoki o‘
 
 bazaviy hisoblash miqdorining **ellik baravaridan yetmish besh baravarigacha** miqdorda jarima yoki **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoxud **uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Qimor yoki tavakkalchilik o‘yinini qonunsiz tashkil etish, bolani unga jalb qilish. Eslab qolish: 278 — qimor, 278¹–278⁹ — kompyuter va kripto.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 277 | Bezorilik | 277 — ko‘cha |
-| 278 | Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish hamda o‘tkazish |  |
+| 277 | Bezorilik | Mensimaslik + zo‘rlik yoki zarar |
+| 278 | Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish hamda o‘tkazish | 278 — qimor, 278¹–278⁹ — kompyuter va kripto |

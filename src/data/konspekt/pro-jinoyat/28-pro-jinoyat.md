@@ -49,7 +49,7 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **o‘n besh yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Bosqinchilik: xavfli zo‘rlik bilan hujum. Eslab qolish: 164 hujum, 165 tahdid, 166 ochiq.
+> Izoh (qonun matni emas): Mulkni egallash uchun hujum qilib, hayot yoki sog‘liqqa xavfli zo‘rlik ishlatish yoki shunday qo‘rqitish. Eslab qolish: 164 — hujum, 166 — ochiq, 169 — yashirin.
 
 ## 165-modda. Tovlamachilik
 
@@ -77,7 +77,7 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Tovlamachilik: tahdid bilan talab. Eslab qolish: 164 hujum, 165 tahdid, 166 ochiq.
+> Izoh (qonun matni emas): “Bermasang, uraman, mulkingni buzaman yoki siringni aytaman” deb mulk talab qilish. Eslab qolish: 165 — hozir emas, tahdid bilan talab.
 
 ## 166-modda. Talonchilik
 
@@ -115,7 +115,7 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Talonchilik: ochiqdan-ochiq. Eslab qolish: 164 hujum, 165 tahdid, 166 ochiq.
+> Izoh (qonun matni emas): Birovning mulkini ochiqdan-ochiq, ko‘z o‘ngida olib qo‘yish. Eslab qolish: 164 — hujum, 166 — ochiq, 169 — yashirin.
 
 ## 167-modda. O‘zlashtirish yoki rastrata yo‘li bilan talon-toroj qilish
 
@@ -149,7 +149,7 @@ bazaviy hisoblash miqdorining **uch yuz baravaridan olti yuz baravarigacha** miq
 
 Yetkazilgan moddiy zararning o‘rni qoplangan taqdirda ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi.
 
-> Izoh (qonun matni emas): O‘zlashtirish, rastrata: ishonib topshirilgan mulk. Eslab qolish: 167 — ishonchni yedi.
+> Izoh (qonun matni emas): O‘ziga ishonib topshirilgan mulkni o‘ziniki qilib olish (o‘zlashtirish) yoki sarflab yuborish (rastrata). Eslab qolish: Ishonib berishgan edi.
 
 ## 168-modda. Firibgarlik
 
@@ -189,7 +189,7 @@ bazaviy hisoblash miqdorining **to‘rt yuz baravaridan olti yuz baravarigacha**
 
 Yetkazilgan moddiy zararning o‘rni qoplangan taqdirda ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi.
 
-> Izoh (qonun matni emas): Firibgarlik: aldash. Eslab qolish: 168 — aldov.
+> Izoh (qonun matni emas): Aldash yoki ishonchni suiiste’mol qilib, mulkni yoki mulkka huquqni qo‘lga kiritish. Jabrlanuvchi ko‘pincha mulkni o‘zi beradi. Eslab qolish: 168 — aldab oldi, 169 — bildirmay oldi.
 
 ## 169-modda. O‘g‘rilik
 
@@ -235,15 +235,15 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **sakkiz yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): O‘g‘rilik: yashirin. Eslab qolish: 169 — yashirin.
+> Izoh (qonun matni emas): Birovning mulkini yashirincha olish. Eslab qolish: 168 — aldab oldi, 169 — bildirmay oldi.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 164 | Bosqinchilik: xavfli zo‘rlik bilan hujum | 164 hujum, 165 tahdid, 166 ochiq |
-| 165 | Tovlamachilik: tahdid bilan talab | 164 hujum, 165 tahdid, 166 ochiq |
-| 166 | Talonchilik: ochiqdan-ochiq | 164 hujum, 165 tahdid, 166 ochiq |
-| 167 | O‘zlashtirish, rastrata: ishonib topshirilgan mulk | 167 — ishonchni yedi |
-| 168 | Firibgarlik: aldash | 168 — aldov |
-| 169 | O‘g‘rilik: yashirin | 169 — yashirin |
+| 164 | Bosqinchilik | 164 — hujum, 166 — ochiq, 169 — yashirin |
+| 165 | Tovlamachilik | 165 — hozir emas, tahdid bilan talab |
+| 166 | Talonchilik | 164 — hujum, 166 — ochiq, 169 — yashirin |
+| 167 | O‘zlashtirish yoki rastrata yo‘li bilan talon-toroj qilish | Ishonib berishgan edi |
+| 168 | Firibgarlik | 168 — aldab oldi, 169 — bildirmay oldi |
+| 169 | O‘g‘rilik | 168 — aldab oldi, 169 — bildirmay oldi |

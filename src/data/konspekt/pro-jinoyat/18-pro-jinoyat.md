@@ -55,7 +55,7 @@ s) o‘ta xavfli retsidivist tomonidan qasddan odam o‘ldirilishi —
 
 **o‘n besh yildan yigirma besh yilgacha** ozodlikdan mahrum qilish yoki umrbod ozodlikdan mahrum qilish jazosi bilan jazolanadi.
 
-> Izoh (qonun matni emas): Qasddan odam o‘ldirish: 10–15 yil; og‘irlashtiruvchi holatda yanada og‘ir. Eslab qolish: 97 — Maxsus qism eshigi.
+> Izoh (qonun matni emas): Odamni qasddan o‘ldirish: 10–15 yil. Og‘irlashtiruvchi holatlarda (ikki kishini, homilador ayolni, o‘ta shafqatsizlik bilan va boshqalar) jazo yanada og‘ir, umrbodgacha. Eslab qolish: 97 — oddiy va og‘irlashgan.
 
 ## 98-modda. Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish
 
@@ -63,7 +63,7 @@ Jabrlanuvchi tomonidan qilingan g‘ayriqonuniy zo‘rlik yoki og‘ir haqorat, 
 
 **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Kuchli hayajonda o‘ldirish. Eslab qolish: 98 — affekt.
+> Izoh (qonun matni emas): Jabrlanuvchining zo‘rligi yoki og‘ir haqorati tufayli to‘satdan kuchli hayajonga tushib o‘ldirish. Jazosi 97-moddadan yengil. Eslab qolish: Hayajon to‘satdan bo‘lishi shart.
 
 ## 99-modda. Onaning o‘z chaqalog‘ini qasddan o‘ldirishi
 
@@ -71,19 +71,23 @@ Onaning o‘z chaqalog‘ini tug‘ish vaqtida yoki tug‘ilishi hamon qasddan o
 
 **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Onaning o‘z chaqalog‘ini tug‘ish vaqtida yoki tug‘ilgan zahoti qasddan o‘ldirishi. Bu alohida modda. Eslab qolish: Faqat ona + tug‘ish payti.
+
 ## 100-modda. Zaruriy mudofaa chegarasidan chetga chiqib, qasddan odam o‘ldirish
 
 Zaruriy mudofaa chegarasidan chetga chiqib, qasddan odam o‘ldirish —
 
 **uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Zaruriy mudofaa chegarasidan chiqib o‘ldirish. Eslab qolish: 37 chegarasidan chiqsa — 100.
+> Izoh (qonun matni emas): O‘zini himoya qildi, lekin himoya hujumga butunlay mos kelmadi va hujum qilgan odam o‘ldi. Eslab qolish: 37 chegarasidan chiqsa — 100.
 
 ## 101-modda. Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, qasddan odam o‘ldirish
 
 Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, qasddan odam o‘ldirish —
 
 **uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Jinoyatchini ushlayotib, zarur choradan oshib, uni qasddan o‘ldirish. Eslab qolish: 39 chegarasidan chiqsa — 101.
 
 ## 102-modda. Ehtiyotsizlik orqasida odam o‘ldirish
 
@@ -95,7 +99,7 @@ Ehtiyotsizlik orqasida ikki va undan ortiq odam o‘ldirish —
 
 **ikki yildan uch yilgacha** axloq tuzatish ishlari yoki **uch yildan besh yilgacha** ozodlikni cheklash yoki **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Ehtiyotsizlikdan o‘ldirish. Eslab qolish: 102 — istamagan edi.
+> Izoh (qonun matni emas): O‘ldirishni istamagan, lekin ehtiyotsizligi sabab odam o‘ldi. Ikki va undan ortiq odam o‘lsa, jazo og‘irroq. Eslab qolish: 97 — istadi, 102 — istamadi.
 
 ## 103-modda. O‘zini o‘zi o‘ldirish darajasiga yetkazish
 
@@ -115,6 +119,8 @@ g) telekommunikatsiya tarmoqlaridan, shuningdek Internet butunjahon axborot tarm
 
 **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Qo‘rqitish, rahmsiz muomala yoki muttasil kamsitish bilan odamni o‘z joniga qasd qilish darajasiga yetkazish. Bosim o‘tkazgan odam jinoiy javob beradi. Eslab qolish: 103 — zulm bilan yetkazdi.
+
 ## 103¹-modda. O‘zini o‘zi o‘ldirishga undash
 
 O‘zini o‘zi o‘ldirishga undash, ya’ni ko‘ndirish, aldash yoki boshqa yo‘l bilan o‘zga shaxsda o‘zini o‘zi o‘ldirish hissini uyg‘otish, agar shaxs o‘zini o‘zi o‘ldirgan yoki o‘zini o‘zi o‘ldirishga suiqasd qilgan bo‘lsa, —
@@ -131,15 +137,17 @@ v) telekommunikatsiya tarmoqlaridan, shuningdek Internet butunjahon axborot tarm
 
 **besh yildan yetti yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Boshqani o‘z joniga qasd qilishga ko‘ndirish yoki aldash. Internet orqali qilinsa, bu og‘irlashtiruvchi holat. Eslab qolish: 103 — zulm, 103¹ — undash.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 97 | Qasddan odam o‘ldirish: 10–15 yil; og‘irlashtiruvchi holatda yanada og‘ir | 97 — Maxsus qism eshigi |
-| 98 | Kuchli hayajonda o‘ldirish | 98 — affekt |
-| 99 | Onaning o‘z chaqalog‘ini qasddan o‘ldirishi |  |
-| 100 | Zaruriy mudofaa chegarasidan chiqib o‘ldirish | 37 chegarasidan chiqsa — 100 |
-| 101 | Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, qasddan odam o‘ldirish |  |
-| 102 | Ehtiyotsizlikdan o‘ldirish | 102 — istamagan edi |
-| 103 | O‘zini o‘zi o‘ldirish darajasiga yetkazish |  |
-| 103¹ | O‘zini o‘zi o‘ldirishga undash |  |
+| 97 | Qasddan odam o‘ldirish | 97 — oddiy va og‘irlashgan |
+| 98 | Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish | Hayajon to‘satdan bo‘lishi shart |
+| 99 | Onaning o‘z chaqalog‘ini qasddan o‘ldirishi | Faqat ona + tug‘ish payti |
+| 100 | Zaruriy mudofaa chegarasidan chetga chiqib, qasddan odam o‘ldirish | 37 chegarasidan chiqsa — 100 |
+| 101 | Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, qasddan odam o‘ldirish | 39 chegarasidan chiqsa — 101 |
+| 102 | Ehtiyotsizlik orqasida odam o‘ldirish | 97 — istadi, 102 — istamadi |
+| 103 | O‘zini o‘zi o‘ldirish darajasiga yetkazish | 103 — zulm bilan yetkazdi |
+| 103¹ | O‘zini o‘zi o‘ldirishga undash | 103 — zulm, 103¹ — undash |

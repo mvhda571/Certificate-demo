@@ -15,7 +15,7 @@ VII bob. Jinoyatda ishtirokchilik. Bu mavzuda 5 ta modda bor: 27–31-moddalar.
 
 Ikki yoki undan ortiq shaxsning qasddan jinoyat sodir etishda birgalashib qatnashishi ishtirokchilik **deb topiladi**.
 
-> Izoh (qonun matni emas): Ishtirokchilik: 2 va undan ortiq shaxs, qasddan. Eslab qolish: 2 kishidan.
+> Izoh (qonun matni emas): Ishtirokchilik uchun ikki shart kerak: kamida 2 kishi va birgalikda qasddan qatnashish. Eslab qolish: 2 kishi + qasd.
 
 ## 28-modda. Jinoyat ishtirokchilarining turlari
 
@@ -29,7 +29,7 @@ Jinoyat sodir etilishiga qiziqtiruvchi shaxs dalolatchi **deb topiladi**.
 
 Jinoyat sodir etilishiga o‘z maslahatlari, ko‘rsatmalari bilan, vositalar berish yoki to‘siqlarni yo‘qotish bilan ko‘maklashgan, shuningdek jinoyatchini, jinoyat sodir etish quroli, izlari va vositalarini yoxud jinoiy yo‘l bilan qo‘lga kiritilgan narsalarni yashirishga, shuningdek bunday narsalarni olish va o‘tkazish to‘g‘risida oldindan va’da bergan shaxs yordamchi **deb topiladi**.
 
-> Izoh (qonun matni emas): Bajaruvchi, tashkilotchi, dalolatchi, yordamchi. Eslab qolish: B-T-D-Yo.
+> Izoh (qonun matni emas): Bajaruvchi — jinoyatni bevosita qilgan. Tashkilotchi — rahbarlik qilgan. Dalolatchi — qiziqtirgan, undagan. Yordamchi — maslahat, vosita bilan ko‘maklashgan. Eslab qolish: B-T-D-Yo: qildi, boshqardi, undadi, yordam berdi.
 
 ## 29-modda. Ishtirokchilikning shakllari
 
@@ -43,7 +43,7 @@ Ikki yoki undan ortiq shaxsning birgalikda jinoiy faoliyat olib borish uchun old
 
 Ikki yoki undan ortiq uyushgan guruhning jinoiy faoliyat bilan shug‘ullanish uchun oldindan birlashishi jinoiy uyushma **deb topiladi**.
 
-> Izoh (qonun matni emas): Oddiy, murakkab, uyushgan guruh, jinoiy uyushma. Eslab qolish: Til biriktirmagan → biriktirgan → guruh → uyushma.
+> Izoh (qonun matni emas): Oddiy — til biriktirmay, murakkab — oldindan til biriktirib, uyushgan guruh — birgalikda jinoiy faoliyat uchun birlashgan, jinoiy uyushma — ikki va undan ortiq uyushgan guruh birlashmasi. Eslab qolish: Zinapoya: til yo‘q → til bor → guruh → guruhlar.
 
 ## 30-modda. Jinoyatda ishtirok etganlik uchun javobgarlik doirasi
 
@@ -57,6 +57,8 @@ Boshqa ishtirokchilarning jinoiy niyati bilan qamrab olinmagan qilmish uchun uni
 
 Tashkilotchi, dalolatchi yoki yordamchi jinoyatdan ixtiyoriy ravishda qaytib, jinoyatning oldini olish uchun o‘ziga bog‘liq bo‘lgan barcha choralarni o‘z vaqtida ko‘rganligi, jinoyatda ishtirokchilik uchun javobgarlikni istisno qiladi.
 
+> Izoh (qonun matni emas): Tashkilotchi, dalolatchi va yordamchi ham bajaruvchi javob beradigan modda bo‘yicha javob beradi. Uyushgan guruh rahbari guruhning barcha jinoyatlari uchun javobgar, agar ular uning jinoiy niyati bilan qamrab olingan bo‘lsa. Eslab qolish: O‘zi qilmasa ham, javob beradi.
+
 ## 31-modda. Jinoyatga daxldorlik
 
 Jinoyatga tayyorgarlik ko‘rilayotganligi, jinoyat sodir etilayotganligi yoki jinoyat sodir etilganligi haqida aniq bila turib, oldindan va’da bermagan holda, hokimiyat organlariga xabar qilmaslik, ushbu Kodeksning 155¹ va 241-moddalarida nazarda tutilgan hollardagina javobgarlikka sabab bo‘ladi.
@@ -65,12 +67,14 @@ Jinoyatchini, jinoyat sodir etish quroli va vositalarini, jinoyat izlarini yoki 
 
 Oldindan va’da bermagan holda jinoyat haqida xabar bermaganlik yoki jinoyatni yashirganlik uchun gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining yaqin qarindoshlari javobgarlikka tortilmaydi.
 
+> Izoh (qonun matni emas): Jinoyatdan xabar berib qo‘ymaslik faqat 155¹ va 241-moddalardagi hollarda, oldindan va’da bermay yashirish esa 241-moddadagi hollarda javobgarlikka olib keladi. Eslab qolish: Daxldor — ishtirokchi emas, keyin aralashgan.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 27 | Ishtirokchilik: 2 va undan ortiq shaxs, qasddan | 2 kishidan |
-| 28 | Bajaruvchi, tashkilotchi, dalolatchi, yordamchi | B-T-D-Yo |
-| 29 | Oddiy, murakkab, uyushgan guruh, jinoiy uyushma | Til biriktirmagan → biriktirgan → guruh → uyushma |
-| 30 | Jinoyatda ishtirok etganlik uchun javobgarlik doirasi |  |
-| 31 | Jinoyatga daxldorlik |  |
+| 27 | Jinoyatda ishtirokchilik tushunchasi | 2 kishi + qasd |
+| 28 | Jinoyat ishtirokchilarining turlari | B-T-D-Yo: qildi, boshqardi, undadi, yordam berdi |
+| 29 | Ishtirokchilikning shakllari | Zinapoya: til yo‘q → til bor → guruh → guruhlar |
+| 30 | Jinoyatda ishtirok etganlik uchun javobgarlik doirasi | O‘zi qilmasa ham, javob beradi |
+| 31 | Jinoyatga daxldorlik | Daxldor — ishtirokchi emas, keyin aralashgan |

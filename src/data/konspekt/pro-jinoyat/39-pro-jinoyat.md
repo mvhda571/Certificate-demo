@@ -17,6 +17,8 @@ O‘qotar qurolni va uning o‘q-dorilarini, shuningdek pnevmatik qurolni, tig�
 
 bazaviy hisoblash miqdorining **bir yuz ellik baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Qurolni noto‘g‘ri saqlab, olib yurib yoki tashib, og‘ir oqibatga olib kelish. Eslab qolish: 248 — ruxsat yo‘q, 249 — ruxsat bor, qoida buzildi.
+
 ## 250-modda. Portlash xavfi bo‘lgan moddalar yoki pirotexnika buyumlaridan foydalanish qoidalarini buzish
 
 Portlovchi, tez alangalanuvchi, o‘yuvchi moddalarni yoxud pirotexnika buyumlarini saqlash, hisobga olish, ulardan foydalanish, ularni tashish, jo‘natish qoidalarini buzish badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa, —
@@ -30,6 +32,8 @@ a) odam o‘lishiga;
 b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Portlovchi, yonuvchi modda yoki pirotexnikani noto‘g‘ri saqlab, ishlatib, odamga shikast yetkazish. Eslab qolish: 250 — qoida buzildi, 250¹ — qonunsiz savdo.
 
 ## 250¹-modda. Pirotexnika buyumlarining qonunga xilof muomalasi
 
@@ -69,6 +73,8 @@ b) boshqacha og‘ir oqibatlarning kelib chiqishiga sabab bo‘lsa, —
 
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Petarda va boshqa pirotexnikani qonunsiz ishlab chiqarish, sotish, olib kirish, ishlatish. Jinoyat bo‘lishining bir yo‘li — ma’muriy jazodan keyin takrorlash. Eslab qolish: 250 — qoida buzildi, 250¹ — qonunsiz savdo.
+
 ## 252-modda. Radioaktiv materiallarni qonunga xilof ravishda egallash
 
 Radioaktiv materiallarni qonunga xilof ravishda egallash, shu jumladan talonchilik, o‘g‘rilik, o‘zlashtirish yoki rastrata qilish yo‘li bilan yoxud aldash yoki ishonchni suiiste’mol qilish yo‘li bilan egallash, xuddi shuningdek radioaktiv materiallarni qonunga xilof ravishda egallash uchun moliyalashtirish, bevosita yoki bilvosita har qanday mablag‘-vositalarni, resurslarni berish yoxud yig‘ish, boshqa xizmatlar ko‘rsatish —
@@ -99,6 +105,8 @@ d) ushbu Kodeksning 155 va 161-moddalarida nazarda tutilgan jinoyatlarni amalga 
 
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Radioaktiv materialni o‘g‘rilik, aldash yoki boshqa yo‘l bilan egallash. Eslab qolish: 252 egalladi, 253 qoidani buzdi, 254 qonunsiz ishlatdi.
+
 ## 253-modda. Radioaktiv materiallardan foydalanish qoidalarini buzish
 
 Radioaktiv materiallarni saqlash, hisobga olish, ulardan foydalanish, ularni tashish, jo‘natish va ular bilan muomalada bo‘lishning boshqa qoidalarini buzish badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa, —
@@ -112,6 +120,8 @@ a) odam o‘lishiga;
 b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 muayyan huquqdan mahrum qilib, **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Radioaktiv materialni saqlash va ishlatish qoidasini buzib, odamga shikast yetkazish. Eslab qolish: 252 egalladi, 253 qoidani buzdi, 254 qonunsiz ishlatdi.
 
 ## 254-modda. Radioaktiv materiallardan qonunga xilof ravishda foydalanish
 
@@ -127,6 +137,8 @@ b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Radioaktiv materialni qonunsiz saqlash, ishlatish, berish yoki sochib yuborish. Eslab qolish: 252 egalladi, 253 qoidani buzdi, 254 qonunsiz ishlatdi.
+
 ## 255-modda. Yadro qurilmalaridan foydalanish qoidalarini buzish
 
 Yadro energiyasi bilan bog‘liq obyektlardan foydalanish qoidalarini buzish badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa, —
@@ -141,6 +153,8 @@ b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 muayyan huquqdan mahrum qilib, **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Yadro energiyasi obyektidan foydalanish qoidasini buzib, odamga shikast yetkazish. Eslab qolish: 255 — yadro stansiyasi.
+
 ## 255¹-modda. Bakteriologik, kimyoviy va boshqa xil yalpi qirg‘in qurollari turlarini ishlab chiqish, ishlab chiqarish, to‘plash, olish, birovga o‘tkazish, saqlash, qonunga xilof ravishda egallash va ular bilan boshqa harakatlarni sodir etish
 
 O‘zbekiston Respublikasining xalqaro shartnomalari bilan **taqiqlangan** bakteriologik (biologik), kimyoviy va boshqa xil yalpi qirg‘in qurollari turlarini ishlab chiqish, ishlab chiqarish, to‘plash, olish, birovga o‘tkazish, saqlash, qonunga xilof ravishda egallash va ular bilan boshqa harakatlarni sodir etish —
@@ -154,6 +168,8 @@ a) odam o‘lishiga;
 b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **sakkiz yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Xalqaro shartnomalar taqiqlagan biologik, kimyoviy va boshqa yalpi qirg‘in qurolini yaratish, saqlash, ishlatish. Eslab qolish: Dunyo taqiqlagan qurol.
 
 ## 255²-modda. Neft quvurlarini, gaz quvurlarini, neft va gaz mahsulotlari quvurlarini yaroqsiz holatga keltirish
 
@@ -191,6 +207,8 @@ b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Neft va gaz quvurini yoki unga bog‘liq uskunani qasddan buzish. Eslab qolish: Quvur magistral bo‘lsa, og‘irroq.
+
 ## 256-modda. Tadqiqot faoliyatini amalga oshirishda xavfsizlik qoidalarini buzish
 
 Ilmiy tadqiqot yoki sinov tajriba faoliyatini amalga oshirish vaqtida xavfsizlik qoidalarini buzish badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa, —
@@ -213,6 +231,8 @@ b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Ilmiy tajriba yoki sinov paytida xavfsizlik qoidasini buzib, odamga shikast yetkazish. Eslab qolish: 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in.
+
 ## 257-modda. Mehnatni muhofaza qilish qoidalarini buzish
 
 Texnika xavfsizligi, sanoat sanitariyasi yoki mehnatni muhofaza qilishning boshqa qoidalarini shu qoidalarga rioya etilishi uchun mas’ul bo‘lgan shaxs tomonidan buzilishi o‘rtacha og‘ir yoki og‘ir tan jarohati yetkazilishiga sabab bo‘lsa, —
@@ -226,6 +246,8 @@ a) odam o‘lishiga;
 b) boshqa og‘ir oqibatlar kelib chiqishiga sabab bo‘lsa, —
 
 muayyan huquqdan mahrum qilib, **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Mehnat xavfsizligi uchun mas’ul shaxs qoidani buzib, xodimga shikast yetishi. Eslab qolish: 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in.
 
 ## 258-modda. Tog‘-kon, qurilish yoki portlatish ishlari xavfsizligi qoidalarini buzish
 
@@ -241,6 +263,8 @@ b) boshqa og‘ir oqibatlar kelib chiqishiga sabab bo‘lsa, —
 
 muayyan huquqdan mahrum qilib, **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Kon, qurilish yoki portlatish ishlarida xavfsizlik qoidasini buzib, shikast yetkazish. Eslab qolish: 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in.
+
 ## 259-modda. Yong‘in xavfsizligi qoidalarini buzish
 
 Yong‘in xavfsizligi qoidalarining shu qoidalar bajarilishi uchun mas’ul bo‘lgan shaxs tomonidan buzilishi badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa, —
@@ -255,27 +279,31 @@ b) boshqa og‘ir oqibatlar kelib chiqishiga sabab bo‘lsa, —
 
 muayyan huquqdan mahrum qilib, **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Yong‘in xavfsizligi uchun mas’ul shaxs qoidani buzib, odamga shikast yetishi. Eslab qolish: 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in.
+
 ## 259¹-modda. O‘ta muhim va toifalangan obyektlarning qo‘riqlanishini ta’minlashga doir majburiyatlarni bajarmaslik
 
 O‘ta muhim va toifalangan obyektlarning qo‘riqlanishini ta’minlashga doir majburiyatlarni korxonalar, muassasalar va tashkilotlarning ularni bajarishga mas’ul bo‘lgan mansabdor shaxslari tomonidan bajarilmasligi, shunday harakat uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** muayyan huquqdan mahrum qilish yoxud **uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): O‘ta muhim obyektni qo‘riqlashni ta’minlashga mas’ul mansabdorning vazifasini bajarmasligi. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 259¹ — muhim obyekt qo‘riqsiz.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 249 | Qurolni va uning o‘q-dorilarini saqlash, olib yurish, tashish qoidalarini buzish |
-| 250 | Portlash xavfi bo‘lgan moddalar yoki pirotexnika buyumlaridan foydalanish qoidalarini buzish |
-| 250¹ | Pirotexnika buyumlarining qonunga xilof muomalasi |
-| 252 | Radioaktiv materiallarni qonunga xilof ravishda egallash |
-| 253 | Radioaktiv materiallardan foydalanish qoidalarini buzish |
-| 254 | Radioaktiv materiallardan qonunga xilof ravishda foydalanish |
-| 255 | Yadro qurilmalaridan foydalanish qoidalarini buzish |
-| 255¹ | Bakteriologik, kimyoviy va boshqa xil yalpi qirg‘in qurollari turlarini ishlab chiqish, ishlab chiqarish, to‘plash, olish, birovga o‘tkazish, saqlash, qonunga xilof ravishda egallash va ular bilan boshqa harakatlarni sodir etish |
-| 255² | Neft quvurlarini, gaz quvurlarini, neft va gaz mahsulotlari quvurlarini yaroqsiz holatga keltirish |
-| 256 | Tadqiqot faoliyatini amalga oshirishda xavfsizlik qoidalarini buzish |
-| 257 | Mehnatni muhofaza qilish qoidalarini buzish |
-| 258 | Tog‘-kon, qurilish yoki portlatish ishlari xavfsizligi qoidalarini buzish |
-| 259 | Yong‘in xavfsizligi qoidalarini buzish |
-| 259¹ | O‘ta muhim va toifalangan obyektlarning qo‘riqlanishini ta’minlashga doir majburiyatlarni bajarmaslik |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 249 | Qurolni va uning o‘q-dorilarini saqlash, olib yurish, tashish qoidalarini buzish | 248 — ruxsat yo‘q, 249 — ruxsat bor, qoida buzildi |
+| 250 | Portlash xavfi bo‘lgan moddalar yoki pirotexnika buyumlaridan foydalanish qoidalarini buzish | 250 — qoida buzildi, 250¹ — qonunsiz savdo |
+| 250¹ | Pirotexnika buyumlarining qonunga xilof muomalasi | 250 — qoida buzildi, 250¹ — qonunsiz savdo |
+| 252 | Radioaktiv materiallarni qonunga xilof ravishda egallash | 252 egalladi, 253 qoidani buzdi, 254 qonunsiz ishlatdi |
+| 253 | Radioaktiv materiallardan foydalanish qoidalarini buzish | 252 egalladi, 253 qoidani buzdi, 254 qonunsiz ishlatdi |
+| 254 | Radioaktiv materiallardan qonunga xilof ravishda foydalanish | 252 egalladi, 253 qoidani buzdi, 254 qonunsiz ishlatdi |
+| 255 | Yadro qurilmalaridan foydalanish qoidalarini buzish | 255 — yadro stansiyasi |
+| 255¹ | Bakteriologik, kimyoviy va boshqa xil yalpi qirg‘in qurollari turlarini ishlab chiqish, ishlab chiqarish, to‘plash, olish, birovga o‘tkazish, saqlash, qonunga xilof ravishda egallash va ular bilan boshqa harakatlarni sodir etish | Dunyo taqiqlagan qurol |
+| 255² | Neft quvurlarini, gaz quvurlarini, neft va gaz mahsulotlari quvurlarini yaroqsiz holatga keltirish | Quvur magistral bo‘lsa, og‘irroq |
+| 256 | Tadqiqot faoliyatini amalga oshirishda xavfsizlik qoidalarini buzish | 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in |
+| 257 | Mehnatni muhofaza qilish qoidalarini buzish | 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in |
+| 258 | Tog‘-kon, qurilish yoki portlatish ishlari xavfsizligi qoidalarini buzish | 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in |
+| 259 | Yong‘in xavfsizligi qoidalarini buzish | 256 laboratoriya, 257 ish joyi, 258 qurilish, 259 yong‘in |
+| 259¹ | O‘ta muhim va toifalangan obyektlarning qo‘riqlanishini ta’minlashga doir majburiyatlarni bajarmaslik | 259¹ — muhim obyekt qo‘riqsiz |

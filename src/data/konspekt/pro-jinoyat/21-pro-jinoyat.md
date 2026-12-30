@@ -51,6 +51,8 @@ e) og‘ir oqibatlarga olib kelgan bo‘lsa, —
 
 **o‘n besh yildan yigirma besh yilgacha** ozodlikdan mahrum qilish yoki umrbod ozodlikdan mahrum qilish jazosi bilan jazolanadi.
 
+> Izoh (qonun matni emas): Zo‘rlik, qo‘rqitish yoki jabrlanuvchining ojizligidan foydalanib jinsiy aloqa qilish. Bolaga nisbatan qilinsa, eng og‘ir jazolar. Eslab qolish: Rozilik yo‘q — jinoyat.
+
 ## 119-modda. Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish
 
 Zo‘rlik ishlatib, qo‘rqitib yoki jabrlanuvchining ojizligidan foydalanib, jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —
@@ -91,11 +93,15 @@ Ushbu moddada nazarda tutilgan harakatlar **o‘n to‘rt yoshga** to‘lmagan s
 
 **o‘n besh yildan yigirma besh yilgacha** ozodlikdan mahrum qilish yoki umrbod ozodlikdan mahrum qilish jazosi bilan jazolanadi.
 
+> Izoh (qonun matni emas): Jinsiy ehtiyojni zo‘rlik, qo‘rqitish yoki ojizlikdan foydalanib g‘ayritabiiy usulda qondirish. Eslab qolish: 118 va 119 — ikkalasida zo‘rlik belgisi bor.
+
 ## 120-modda. Besoqolbozlik
 
 Besoqolbozlik, ya’ni erkakning erkak bilan zo‘rlik ishlatmasdan jinsiy ehtiyojini qondirishi —
 
 **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Erkakning erkak bilan zo‘rlik ishlatmasdan jinsiy ehtiyojini qondirishi. Eslab qolish: 119 — zo‘rlik bilan, 120 — zo‘rliksiz.
 
 ## 121-modda. Shaxsni jinsiy aloqa qilishga majbur etish
 
@@ -123,11 +129,13 @@ g) og‘ir oqibatlarga olib kelsa, —
 
 **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Xizmat yoki moddiy jihatdan o‘ziga qaram odamni jinsiy aloqaga majbur etish. Eslab qolish: Qaramlikdan foydalandi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 118 | Nomusga tegish |
-| 119 | Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish |
-| 120 | Besoqolbozlik |
-| 121 | Shaxsni jinsiy aloqa qilishga majbur etish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 118 | Nomusga tegish | Rozilik yo‘q — jinoyat |
+| 119 | Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish | 118 va 119 — ikkalasida zo‘rlik belgisi bor |
+| 120 | Besoqolbozlik | 119 — zo‘rlik bilan, 120 — zo‘rliksiz |
+| 121 | Shaxsni jinsiy aloqa qilishga majbur etish | Qaramlikdan foydalandi |

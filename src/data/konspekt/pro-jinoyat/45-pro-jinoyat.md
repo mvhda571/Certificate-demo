@@ -29,6 +29,8 @@ O‘sha qilmish jangovar vaziyatda sodir etilgan bo‘lsa, —
 
 **besh yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Harbiyning buyruqni bajarishdan ochiq bosh tortishi yoki qasddan bajarmasligi. Eslab qolish: 279 — ataylab, 280 — ehtiyotsizlikdan.
+
 ## 280-modda. Buyruqni bajarmaslik
 
 Buyruqni ehtiyotsizlik orqasida bajarmaslik ko‘p miqdorda zarar yetkazilishi yoki og‘ir oqibatlarga sabab bo‘lsa, —
@@ -38,6 +40,8 @@ Buyruqni ehtiyotsizlik orqasida bajarmaslik ko‘p miqdorda zarar yetkazilishi y
 O‘sha qilmish jangovar vaziyatda sodir etilgan bo‘lsa, —
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Harbiyning buyruqni ehtiyotsizlikdan bajarmasligi, ko‘p zarar yoki og‘ir oqibat bo‘lsa. Eslab qolish: 279 — ataylab, 280 — ehtiyotsizlikdan.
 
 ## 281-modda. Boshliqqa qarshilik ko‘rsatish yoki uni xizmat vazifalarini buzishga majbur qilish
 
@@ -59,11 +63,15 @@ O‘sha harakatlar jangovar vaziyatda sodir etilgan bo‘lsa, —
 
 **besh yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Boshliqqa yoki xizmatdagi harbiyga qarshilik ko‘rsatish, uni vazifasini buzishga majburlash. Eslab qolish: 281 qarshilik, 282 tahdid, 283 urish, 284 haqorat.
+
 ## 282-modda. Boshliqni qo‘rqitish
 
 Jangovar vaziyatda boshliqni o‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish, bunday harakat amalga oshirilishi uchun yetarli asoslar mavjud bo‘lsa, —
 
 **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Jangovar vaziyatda boshliqni o‘ldirish yoki zo‘rlik bilan qo‘rqitish. Eslab qolish: 281 qarshilik, 282 tahdid, 283 urish, 284 haqorat.
 
 ## 283-modda. Badanga shikast yetkazish
 
@@ -83,11 +91,15 @@ Ushbu moddaning birinchi yoki ikkinchi qismida nazarda tutilgan harakatlar jango
 
 **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Boshliqni xizmati munosabati bilan urish yoki badaniga shikast yetkazish. Eslab qolish: 281 qarshilik, 282 tahdid, 283 urish, 284 haqorat.
+
 ## 284-modda. Bo‘ysunuvchining o‘z boshlig‘ini yoki boshliqning o‘ziga bo‘ysunuvchini haqorat qilishi
 
 Bo‘ysunuvchining o‘z boshlig‘ini, shuningdek, boshliqning o‘ziga bo‘ysunuvchini haqorat qilishi shunday harakatlar uchun intizomiy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
 
 **ikki yilgacha** xizmat bo‘yicha cheklash yoki **bir yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Bo‘ysunuvchining boshliqni yoki boshliqning bo‘ysunuvchini haqorat qilishi, intizomiy jazodan keyin takrorlansa. Eslab qolish: Ikki tomonga ham tegishli.
 
 ## 285-modda. Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish
 
@@ -117,21 +129,25 @@ b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **o‘n besh yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Bir-biriga bo‘ysunmaydigan askarlar orasida xo‘rlash, azob berish, urish. Eslab qolish: 285 — askarlar orasidagi zo‘ravonlik.
+
 ## 286-modda. Marodyorlik
 
 Marodyorlik, ya’ni halok bo‘lganlarning yoki yaradorlarning buyumlarini jangovar vaziyatda egallash —
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Jangda halok bo‘lganlar yoki yaradorlarning buyumini olish. Eslab qolish: Marodyor — o‘lganni talaydi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 279 | Bo‘ysunmaslik |
-| 280 | Buyruqni bajarmaslik |
-| 281 | Boshliqqa qarshilik ko‘rsatish yoki uni xizmat vazifalarini buzishga majbur qilish |
-| 282 | Boshliqni qo‘rqitish |
-| 283 | Badanga shikast yetkazish |
-| 284 | Bo‘ysunuvchining o‘z boshlig‘ini yoki boshliqning o‘ziga bo‘ysunuvchini haqorat qilishi |
-| 285 | Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish |
-| 286 | Marodyorlik |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 279 | Bo‘ysunmaslik | 279 — ataylab, 280 — ehtiyotsizlikdan |
+| 280 | Buyruqni bajarmaslik | 279 — ataylab, 280 — ehtiyotsizlikdan |
+| 281 | Boshliqqa qarshilik ko‘rsatish yoki uni xizmat vazifalarini buzishga majbur qilish | 281 qarshilik, 282 tahdid, 283 urish, 284 haqorat |
+| 282 | Boshliqni qo‘rqitish | 281 qarshilik, 282 tahdid, 283 urish, 284 haqorat |
+| 283 | Badanga shikast yetkazish | 281 qarshilik, 282 tahdid, 283 urish, 284 haqorat |
+| 284 | Bo‘ysunuvchining o‘z boshlig‘ini yoki boshliqning o‘ziga bo‘ysunuvchini haqorat qilishi | Ikki tomonga ham tegishli |
+| 285 | Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish | 285 — askarlar orasidagi zo‘ravonlik |
+| 286 | Marodyorlik | Marodyor — o‘lganni talaydi |

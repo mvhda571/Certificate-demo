@@ -19,6 +19,8 @@ Ijtimoiy xavfi katta bo‘lmagan jinoyatni birinchi marta sodir etgan voyaga yet
 
 Voyaga yetmagan shaxs rivojlanishda o‘z yoshiga nisbatan ancha orqada qolgan bo‘lsa va sodir etgan qilmishining ahamiyatini to‘la ravishda anglab yetmasa, sud jazo o‘rniga majburlov chorasi qo‘llash maqsadga muvofiqligi masalasini ko‘rib chiqishi **shart**.
 
+> Izoh (qonun matni emas): Birinchi marta yengil jinoyat qilgan bolani jazosiz tuzatish mumkin bo‘lsa, ish bolalar masalalari bo‘yicha komissiyaga o‘tkaziladi yoki majburlov chorasi qo‘llanadi. Eslab qolish: Avval tarbiya, keyin jazo.
+
 ## 88-modda. Majburlov choralari
 
 Voyaga yetmagan shaxslarga nisbatan quyidagi majburlov choralari qo‘llaniladi:
@@ -32,6 +34,8 @@ v) voyaga yetmaganni ta’lim tashkilotiga, tarbiya muassasasiga va ijtimoiy xiz
 g) nazorat ostiga berish.
 
 Voyaga yetmagan shaxslarning ta’lim tashkilotida, tarbiya muassasasida va ijtimoiy xizmat ko‘rsatuvchi muassasada nazorat ostida bo‘lish muddati va shartlari O‘zbekiston Respublikasining qonunchiligi bilan belgilanadi.
+
+> Izoh (qonun matni emas): Bolaga jazo o‘rniga choralar: jabrlanuvchidan uzr so‘rash, 16 yoshdan zararni (BHMning 10 baravarigacha) qoplash, maxsus muassasaga joylashtirish, nazorat ostiga berish. Eslab qolish: Uzr – to‘la – tarbiya – nazorat.
 
 ## 89-modda. Jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish
 
@@ -48,6 +52,8 @@ b) og‘ir jinoyat uchun tayinlangan jazo muddatining kamida **uchdan bir qismi*
 v) o‘ta og‘ir jinoyat uchun, shuningdek qasddan sodir etgan jinoyati uchun, agar shaxs ilgari qasddan sodir etilgan jinoyat uchun ozodlikdan mahrum etishga hukm qilingan bo‘lsa, tayinlangan jazo muddatining kamida yarmini haqiqatda o‘tab bo‘lganidan keyin qo‘llaniladi.
 
 Jazodan muddatidan ilgari shartli ravishda ozod qilish qo‘llanilgan shaxs jazoning o‘talmagan qismi mobaynida qasddan yangi jinoyat sodir etsa, sud unga nisbatan ushbu Kodeksning 60 va 86-moddalarida nazarda tutilgan qoidalarga muvofiq jazo tayinlaydi.
+
+> Izoh (qonun matni emas): 18 yoshga to‘lmay jinoyat qilgan mahkum mehnat va o‘qishga halol munosabatda bo‘lsa, muddatidan oldin shartli ozod qilinishi mumkin. Eslab qolish: 73 — kattalar, 89 — bolalar.
 
 ## 90-modda. Jazoni yengilrog‘i bilan almashtirish
 
@@ -69,11 +75,13 @@ Jazo yengilrog‘i bilan almashtirilgan shaxslarga nisbatan yengilroq jazoning t
 
 Jazo yengilrog‘i bilan almashtirilgan shaxs jazoning o‘talmagan qismi mobaynida yangi jinoyat sodir etsa, sud unga nisbatan ushbu Kodeksning 60 va 86-moddalarida nazarda tutilgan qoidalarga muvofiq jazo tayinlaydi.
 
+> Izoh (qonun matni emas): 18 yoshga to‘lmay jinoyat qilgan mahkumning o‘talmagan jazosi yengilrog‘i bilan almashtirilishi mumkin. Eslab qolish: 74 — kattalar, 90 — bolalar.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 87 | Majburlov choralarini qo‘llagan holda javobgarlikdan yoki jazodan ozod qilish |
-| 88 | Majburlov choralari |
-| 89 | Jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish |
-| 90 | Jazoni yengilrog‘i bilan almashtirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 87 | Majburlov choralarini qo‘llagan holda javobgarlikdan yoki jazodan ozod qilish | Avval tarbiya, keyin jazo |
+| 88 | Majburlov choralari | Uzr – to‘la – tarbiya – nazorat |
+| 89 | Jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish | 73 — kattalar, 89 — bolalar |
+| 90 | Jazoni yengilrog‘i bilan almashtirish | 74 — kattalar, 90 — bolalar |

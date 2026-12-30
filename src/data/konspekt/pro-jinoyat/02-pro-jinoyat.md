@@ -31,6 +31,8 @@ Amaldagi qonunlar, xalqaro shartnomalar yoki bitimlarga muvofiq chet el fuqarola
 
 O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan maxsus huquqiy rejim o‘rnatilgan hududda valyuta qimmatliklari, bojxona, soliq, raqobat hamda kripto-aktivlar aylanmasi to‘g‘risidagi qonunchilikni, shuningdek savdo yoki xizmat ko‘rsatish qoidalarini buzish bilan bog‘liq qilmishlar uchun jinoiy javobgarlik o‘rniga O‘zbekiston Respublikasining Konstitutsiyaviy Qonuniga muvofiq boshqa turdagi javobgarlik choralari qo‘llanilishi mumkin.
 
+> Izoh (qonun matni emas): O‘zbekiston hududida qilingan jinoyat shu Kodeks bilan ko‘riladi. Qilmishning bir qismi yoki oqibati shu yerda bo‘lsa ham kiradi. Eslab qolish: 11 — ichkarida, 12 — tashqarida.
+
 ## 12-modda. Kodeksning O‘zbekiston hududidan tashqarida jinoyat sodir etgan shaxslarga nisbatan amal qilishi
 
 O‘zbekiston Respublikasi fuqarolari, shuningdek O‘zbekistonda doimiy yashovchi fuqaroligi bo‘lmagan shaxslar, basharti boshqa davlat hududida sodir etgan jinoyat uchun o‘sha davlat sudining hukmi bilan jazolangan bo‘lmasalar, ushbu Kodeks bo‘yicha javobgarlikka tortiladilar.
@@ -38,6 +40,8 @@ O‘zbekiston Respublikasi fuqarolari, shuningdek O‘zbekistonda doimiy yashovc
 O‘zbekiston fuqarosi chet el davlati hududida sodir etgan jinoyati uchun, agar xalqaro shartnomalar yoki bitimlarda boshqacha hol nazarda tutilmagan bo‘lsa, ushlab berilishi **mumkin emas**.
 
 Chet el fuqarolari, shuningdek O‘zbekiston hududida doimiy yashamaydigan fuqaroligi bo‘lmagan shaxslar O‘zbekiston hududidan tashqarida sodir etgan jinoyatlari uchun faqat xalqaro shartnomalar yoki bitimlarda nazarda tutilgan hollardagina ushbu Kodeks bo‘yicha javobgarlikka tortiladilar.
+
+> Izoh (qonun matni emas): O‘zbekiston fuqarosi chet elda jinoyat qilib, u yerda jazolanmagan bo‘lsa, shu yerda javob beradi. Fuqaro chet davlatga ushlab berilmaydi, xalqaro shartnomada boshqacha belgilangan bo‘lsa, bundan mustasno. Eslab qolish: 11 — ichkarida, 12 — tashqarida.
 
 ## 13-modda. Qonunning vaqt bo‘yicha amal qilishi
 
@@ -47,12 +51,12 @@ Qilmishning jinoiyligini bekor qiladigan, jazoni yengillashtiradigan yoki shaxsn
 
 Qilmishni jinoyat deb hisoblaydigan, jazoni kuchaytiradigan yoki shaxsning holatini boshqacha tarzda yomonlashtiradigan qonun orqaga qaytish kuchiga ega emas.
 
-> Izoh (qonun matni emas): Qilmish sodir etilgan vaqtdagi qonun qo‘llanadi. Eslab qolish: 13 — vaqt moddasi.
+> Izoh (qonun matni emas): Qilmishga u sodir etilgan vaqtda amalda bo‘lgan qonun qo‘llanadi. Eslab qolish: Qaysi kun qilgan bo‘lsa, o‘sha kungi qonun.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 11 | Kodeksning O‘zbekiston hududida jinoyat sodir etgan shaxslarga nisbatan amal qilishi |  |
-| 12 | Kodeksning O‘zbekiston hududidan tashqarida jinoyat sodir etgan shaxslarga nisbatan amal qilishi |  |
-| 13 | Qilmish sodir etilgan vaqtdagi qonun qo‘llanadi | 13 — vaqt moddasi |
+| 11 | Kodeksning O‘zbekiston hududida jinoyat sodir etgan shaxslarga nisbatan amal qilishi | 11 — ichkarida, 12 — tashqarida |
+| 12 | Kodeksning O‘zbekiston hududidan tashqarida jinoyat sodir etgan shaxslarga nisbatan amal qilishi | 11 — ichkarida, 12 — tashqarida |
+| 13 | Qonunning vaqt bo‘yicha amal qilishi | Qaysi kun qilgan bo‘lsa, o‘sha kungi qonun |

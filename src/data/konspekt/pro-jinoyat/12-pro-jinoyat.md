@@ -35,7 +35,7 @@ Ushbu Kodeks Maxsus qismining moddasida umrbod ozodlikdan mahrum qilish jazosini
 
 Ushbu moddada nazarda tutilgan muddatlar ushbu Kodeksning 118-moddasi uchinchi qismi “a” bandida va to‘rtinchi qismida, 119-moddasi uchinchi qismi “a” bandida va to‘rtinchi qismida, 150 — 157-moddalarida, 158-moddasining birinchi qismida, 159-moddasining uchinchi va to‘rtinchi qismlarida, 160, 161 va 244²-moddalarida nazarda tutilgan jinoyatlarni sodir etgan shaxslarga nisbatan qo‘llanilmaydi.
 
-> Izoh (qonun matni emas): Javobgarlik muddati: 2, 4, 8, 14 yil. Eslab qolish: 2 – 4 – 8 – 14: og‘irlashgani sari uzayadi.
+> Izoh (qonun matni emas): Jinoyatdan keyin ma’lum vaqt o‘tsa, odam javobgar bo‘lmaydi: xavfi katta bo‘lmagan — 2, uncha og‘ir bo‘lmagan — 4, og‘ir — 8, o‘ta og‘ir — 14 yil. Yashirinsa, muddat to‘xtaydi. Eslab qolish: 2 – 4 – 8 – 14.
 
 ## 65-modda. Qilmish yoki shaxs ijtimoiy xavfliligini yo‘qotganligi munosabati bilan javobgarlikdan ozod qilish
 
@@ -43,13 +43,15 @@ Ishni tergov qilish yoki sudda ko‘rish vaqtida sharoit o‘zgarganligi tufayli
 
 Ishni tergov qilish yoki sudda ko‘rish vaqtida sharoit o‘zgarganligi tufayli jinoyat sodir etgan shaxs ijtimoiy xavflilik xususiyatini yo‘qotgan deb topilsa, javobgarlikdan ozod qilinishi mumkin.
 
+> Izoh (qonun matni emas): Sharoit o‘zgarib, qilmish yoki shaxs endi xavfli bo‘lmasa, javobgarlikdan ozod qilinishi mumkin. Eslab qolish: Xavf yo‘qoldi — javobgarlik ham yo‘qolishi mumkin.
+
 ## 66-modda. Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan javobgarlikdan ozod qilish
 
 Ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyatni birinchi marta sodir etgan shaxs, agar u aybini bo‘yniga olish to‘g‘risida arz qilgan, chin ko‘ngildan pushaymon bo‘lgan, jinoyatning ochilishiga faol yordam bergan va keltirilgan zararni bartaraf qilgan bo‘lsa, javobgarlikdan ozod qilinishi mumkin.
 
 Ushbu Kodeks Maxsus qismining tegishli moddasida alohida ko‘rsatilgan hollarda, jinoyat sodir etgan shaxs o‘z qilmishiga amalda pushaymon bo‘lgan taqdirda javobgarlikdan ozod qilinishi lozim.
 
-> Izoh (qonun matni emas): Amalda pushaymonlik: birinchi marta, yengil jinoyat. Eslab qolish: 66 — chin pushaymon.
+> Izoh (qonun matni emas): Birinchi marta yengilroq jinoyat qilgan odam aybini bo‘yniga olsa, pushaymon bo‘lsa, ochishga yordam bersa va zararni qoplasa, javobgarlikdan ozod qilinishi mumkin. Eslab qolish: 4 shart: tan oldi, pushaymon, yordam, qopladi.
 
 ## 66¹-modda. Yarashilganligi munosabati bilan jinoiy javobgarlikdan ozod qilish
 
@@ -57,7 +59,7 @@ Ushbu Kodeks 105-moddasining birinchi qismida (qasddan badanga o‘rtacha og‘i
 
 Og‘ir yoki o‘ta og‘ir jinoyatlarni sodir etganlik uchun sudlanganlik holati tugallanmagan yoki sudlanganligi olib tashlanmagan shaxslar yarashilganligi munosabati bilan jinoiy javobgarlikdan ozod qilinmaydi.
 
-> Izoh (qonun matni emas): Yarashganlik sababli ozod qilish. Eslab qolish: 66 pushaymon, 66¹ yarashish.
+> Izoh (qonun matni emas): Moddada sanalgan jinoyatlar bo‘yicha aybdor aybiga iqror bo‘lib, jabrlanuvchi bilan yarashsa va zararni qoplasa, javobgarlikdan ozod qilinishi mumkin. Eslab qolish: Ro‘yxatda bor + yarashdi + qopladi.
 
 ## 67-modda. Kasallik tufayli javobgarlikdan ozod qilish
 
@@ -67,19 +69,21 @@ Bunday shaxsga nisbatan sud tomonidan tibbiy yo‘sindagi majburlov choralari qo
 
 Bunday shaxs ushbu Kodeksning 64-moddasida nazarda tutilgan muddatlar o‘tmasdan tuzalsa, javobgarlikka tortiladi. Bunday holda javobgarlikka tortish muddatlari sud tomonidan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan kundan hisoblanadi.
 
+> Izoh (qonun matni emas): Jinoyatdan keyin, hukmgacha ruhiy holati buzilib, harakatini anglay olmay qolgan odam javobgarlikdan ozod qilinadi. Muddat o‘tmasdan tuzalsa, javob beradi. Eslab qolish: 18 — jinoyat paytida, 67 — jinoyatdan keyin.
+
 ## 68-modda. Amnistiya akti asosida javobgarlikdan ozod qilish
 
 Jinoyat sodir etgan shaxs amnistiya akti asosida javobgarlikdan ozod qilinishi mumkin.
 
-> Izoh (qonun matni emas): Amnistiya bilan ozod qilish. Eslab qolish: 68 — amnistiya.
+> Izoh (qonun matni emas): Amnistiya akti asosida shaxs javobgarlikdan ozod qilinishi mumkin. Eslab qolish: 68 — hukmgacha, 76 — hukmdan keyin.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 64 | Javobgarlik muddati: 2, 4, 8, 14 yil | 2 – 4 – 8 – 14: og‘irlashgani sari uzayadi |
-| 65 | Qilmish yoki shaxs ijtimoiy xavfliligini yo‘qotganligi munosabati bilan javobgarlikdan ozod qilish |  |
-| 66 | Amalda pushaymonlik: birinchi marta, yengil jinoyat | 66 — chin pushaymon |
-| 66¹ | Yarashganlik sababli ozod qilish | 66 pushaymon, 66¹ yarashish |
-| 67 | Kasallik tufayli javobgarlikdan ozod qilish |  |
-| 68 | Amnistiya bilan ozod qilish | 68 — amnistiya |
+| 64 | Javobgarlikka tortish muddatining o‘tib ketganligi munosabati bilan jinoyat uchun javobgarlikdan ozod qilish | 2 – 4 – 8 – 14 |
+| 65 | Qilmish yoki shaxs ijtimoiy xavfliligini yo‘qotganligi munosabati bilan javobgarlikdan ozod qilish | Xavf yo‘qoldi — javobgarlik ham yo‘qolishi mumkin |
+| 66 | Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan javobgarlikdan ozod qilish | 4 shart: tan oldi, pushaymon, yordam, qopladi |
+| 66¹ | Yarashilganligi munosabati bilan jinoiy javobgarlikdan ozod qilish | Ro‘yxatda bor + yarashdi + qopladi |
+| 67 | Kasallik tufayli javobgarlikdan ozod qilish | 18 — jinoyat paytida, 67 — jinoyatdan keyin |
+| 68 | Amnistiya akti asosida javobgarlikdan ozod qilish | 68 — hukmgacha, 76 — hukmdan keyin |

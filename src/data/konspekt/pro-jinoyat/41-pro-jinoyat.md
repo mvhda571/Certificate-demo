@@ -37,6 +37,8 @@ v) katta ekin maydonida sodir etilgan bo‘lsa, —
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Ko‘knori, kannabis kabi taqiqlangan ekinni yetishtirish. Eslab qolish: 270 ekdi, 271 o‘g‘irladi, 273 sotdi, 276 saqladi.
+
 ## 271-modda. Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda egallash
 
 Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda, o‘g‘rilik yoki firibgarlik yo‘li bilan egallash —
@@ -70,6 +72,8 @@ b) uyushgan guruh yoki uning manfaatlarini ko‘zlab;
 v) bosqinchilik yo‘li bilan sodir etilgan bo‘lsa, —
 
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Giyohvandlik vositasini o‘g‘rilik, firibgarlik, talonchilik yo‘li bilan egallash. Eslab qolish: 270 ekdi, 271 o‘g‘irladi, 273 sotdi, 276 saqladi.
 
 ## 273-modda. Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlab qonunga xilof ravishda tayyorlash, qayta ishlash, olish, saqlash va boshqa harakatlar qilish, shuningdek ularni qonunga xilof ravishda o‘tkazish
 
@@ -119,6 +123,8 @@ b) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab ikki yoxud undan 
 
 Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan qilmishlarni sodir etgan shaxs o‘z ixtiyori bilan aybini bo‘yniga olish to‘g‘risida hokimiyat organlariga arz qilsa va giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini topshirsa, jazodan ozod qilinadi.
 
+> Izoh (qonun matni emas): Giyohvandlik vositasini sotish maqsadida tayyorlash, saqlash, tashish yoki sotish. Eslab qolish: 273 — sotish uchun, 276 — sotish maqsadisiz.
+
 ## 274-modda. Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish yoxud bunday vosita yoki moddalarni iste’mol qilishga jalb etish
 
 Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini targ‘ib qiluvchi mahsulotni tarqatish, reklama qilish, namoyish etish maqsadida tayyorlash, xuddi shuningdek ularni tarqatish, reklama qilish, namoyish etish, shu jumladan ommaviy axborot vositalarida, telekommunikatsiya tarmoqlarida yoki Internet jahon axborot tarmog‘ida tarqatish, reklama qilish, namoyish etish, shunday harakatlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -149,11 +155,15 @@ Ushbu moddaning uchinchi qismida nazarda tutilgan harakatlar odam o‘limiga yok
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Giyohvandlikni targ‘ib qiladigan mahsulot tarqatish, odamni iste’molga jalb qilish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 274 — targ‘ib.
+
 ## 275-modda. Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ishlab chiqarish yoxud ulardan foydalanish qoidalarini buzish
 
 Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ishlab chiqarish, saqlash, hisobga olish, berish, tashish yoxud jo‘natishning belgilangan qoidalarini buzish, —
 
 bazaviy hisoblash miqdorining **yigirma besh baravaridan ellik baravarigacha** miqdorda jarima yoki **besh yilgacha** muayyan huquqdan mahrum qilish yoki **uch yilgacha** axloq tuzatish ishlari yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Ruxsati bor joyda giyohvandlik vositasini saqlash, hisobga olish, berish qoidasini buzish. Eslab qolish: 275 — ruxsat bor, qoida buzildi.
 
 ## 276-modda. Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash va boshqa harakatlar
 
@@ -171,7 +181,7 @@ b) takroran, xavfli retsidivist yoki ilgari ushbu Kodeksning 270 — 275, 276¹ 
 
 Ushbu moddaning birinchi qismida nazarda tutilgan qilmishlarni sodir etgan shaxs o‘z ixtiyori bilan aybini bo‘yniga olish to‘g‘risida hokimiyat organlariga arz qilsa va giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini topshirsa, jazodan ozod qilinadi.
 
-> Izoh (qonun matni emas): Giyohvandlik moddasini o‘tkazish maqsadisiz saqlash. Eslab qolish: 273 sotish uchun, 276 o‘zi uchun.
+> Izoh (qonun matni emas): Giyohvandlik vositasini sotish maqsadisiz tayyorlash, saqlash, olish, tashish. Eslab qolish: 273 — sotish uchun, 276 — sotish maqsadisiz.
 
 ## 276¹-modda. G‘ayriqonuniy narkolaboratoriya tashkil etish
 
@@ -197,6 +207,8 @@ b) ikki yoki undan ortiq g‘ayriqonuniy narkolaboratoriyalar tashkil etgan hold
 
 Ushbu moddaning birinchi qismida nazarda tutilgan qilmishlarni sodir etgan shaxs o‘z ixtiyori bilan aybini bo‘yniga olish to‘g‘risida hokimiyat organlariga arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, jazodan ozod qilinadi.
 
+> Izoh (qonun matni emas): Giyohvandlik moddasi tayyorlanadigan yashirin laboratoriya tashkil etish. Eslab qolish: 276¹ — laboratoriya, 276² — bangixona.
+
 ## 276²-modda. Bangixona tashkil qilish yoki saqlash
 
 Giyohvandlik vositalarini, psixotrop moddalarni, ularning analoglarini yoki kuchli ta’sir qiluvchi moddalarni iste’mol qilish yoxud tarqatish uchun bangixona tashkil qilish yoki saqlash, —
@@ -214,6 +226,8 @@ b) takroran, xavfli retsidivist yoki ilgari ushbu Kodeksning 270 — 276¹, 276�
 O‘sha harakatlar uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo‘lsa, —
 
 **sakkiz yildan o‘n ikki yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Giyohvand modda iste’mol qilinadigan joy (bangixona) tashkil etish yoki saqlash. Eslab qolish: 276¹ — laboratoriya, 276² — bangixona.
 
 ## 276³-modda. Giyohvandlik vositalarining, psixotrop moddalarning yoki ularning analoglarining yoxud kuchli ta’sir qiluvchi moddalarning qonunga xilof muomalasiga homiylik qilish
 
@@ -253,6 +267,8 @@ v) ikki yoki undan ortiq g‘ayriqonuniy narkolaboratoriyalar faoliyatini tashki
 
 **o‘n besh yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Mansabdorning vakolatini suiiste’mol qilib, giyohvand modda savdosiga homiylik qilishi. Eslab qolish: 276³ — homiy mansabdor.
+
 ## 276⁴-modda. Kuchli ta’sir qiluvchi yoki zaharli moddalarni qonunga xilof ravishda egallash
 
 Kuchli ta’sir qiluvchi yoki zaharli moddalarni o‘g‘rilik yoki firibgarlik yo‘li bilan qonunga xilof ravishda egallash, —
@@ -283,17 +299,19 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Kuchli ta’sir qiluvchi yoki zaharli moddani o‘g‘rilik, firibgarlik kabi yo‘l bilan egallash. Eslab qolish: 271 — giyohvand modda, 276⁴ — zahar.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 270 | Taqiqlangan ekinlarni yetishtirish |  |
-| 271 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda egallash |  |
-| 273 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlab qonunga xilof ravishda tayyorlash, qayta ishlash, olish, saqlash va boshqa harakatlar qilish, shuningdek ularni qonunga xilof ravishda o‘tkazish |  |
-| 274 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish yoxud bunday vosita yoki moddalarni iste’mol qilishga jalb etish |  |
-| 275 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ishlab chiqarish yoxud ulardan foydalanish qoidalarini buzish |  |
-| 276 | Giyohvandlik moddasini o‘tkazish maqsadisiz saqlash | 273 sotish uchun, 276 o‘zi uchun |
-| 276¹ | G‘ayriqonuniy narkolaboratoriya tashkil etish |  |
-| 276² | Bangixona tashkil qilish yoki saqlash |  |
-| 276³ | Giyohvandlik vositalarining, psixotrop moddalarning yoki ularning analoglarining yoxud kuchli ta’sir qiluvchi moddalarning qonunga xilof muomalasiga homiylik qilish |  |
-| 276⁴ | Kuchli ta’sir qiluvchi yoki zaharli moddalarni qonunga xilof ravishda egallash |  |
+| 270 | Taqiqlangan ekinlarni yetishtirish | 270 ekdi, 271 o‘g‘irladi, 273 sotdi, 276 saqladi |
+| 271 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda egallash | 270 ekdi, 271 o‘g‘irladi, 273 sotdi, 276 saqladi |
+| 273 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlab qonunga xilof ravishda tayyorlash, qayta ishlash, olish, saqlash va boshqa harakatlar qilish, shuningdek ularni qonunga xilof ravishda o‘tkazish | 273 — sotish uchun, 276 — sotish maqsadisiz |
+| 274 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish yoxud bunday vosita yoki moddalarni iste’mol qilishga jalb etish | 274 — targ‘ib |
+| 275 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ishlab chiqarish yoxud ulardan foydalanish qoidalarini buzish | 275 — ruxsat bor, qoida buzildi |
+| 276 | Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash va boshqa harakatlar | 273 — sotish uchun, 276 — sotish maqsadisiz |
+| 276¹ | G‘ayriqonuniy narkolaboratoriya tashkil etish | 276¹ — laboratoriya, 276² — bangixona |
+| 276² | Bangixona tashkil qilish yoki saqlash | 276¹ — laboratoriya, 276² — bangixona |
+| 276³ | Giyohvandlik vositalarining, psixotrop moddalarning yoki ularning analoglarining yoxud kuchli ta’sir qiluvchi moddalarning qonunga xilof muomalasiga homiylik qilish | 276³ — homiy mansabdor |
+| 276⁴ | Kuchli ta’sir qiluvchi yoki zaharli moddalarni qonunga xilof ravishda egallash | 271 — giyohvand modda, 276⁴ — zahar |

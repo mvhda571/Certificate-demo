@@ -17,7 +17,7 @@ Jazo jinoyat sodir etishda aybli deb topilgan shaxsga nisbatan davlat nomidan su
 
 Jazo mahkumni axloqan tuzatish, uning jinoiy faoliyatni davom ettirishiga to‘sqinlik qilish hamda mahkum, shuningdek boshqa shaxslar yangi jinoyat sodir etishining oldini olish maqsadida qo‘llaniladi.
 
-> Izoh (qonun matni emas): Jazo maqsadi: tuzatish, to‘sqinlik, oldini olish. Eslab qolish: T-T-O.
+> Izoh (qonun matni emas): Jazo — sud hukmi bilan davlat nomidan qo‘llanadigan majburlov. Maqsadi: tuzatish, jinoyatni davom ettirishga to‘sqinlik, yangi jinoyatning oldini olish. Eslab qolish: T-T-O: Tuzatish, To‘sish, Oldini olish.
 
 ## 43-modda. Jazo tizimi
 
@@ -47,7 +47,7 @@ Xizmat bo‘yicha cheklash yoki intizomiy qismga jo‘natish tariqasidagi jazola
 
 Muayyan huquqdan mahrum qilish faqat asosiy jazo sifatidagina emas, balki qo‘shimcha jazo tariqasida ham qo‘llanilishi mumkin.
 
-> Izoh (qonun matni emas): Jazolar ro‘yxati: 9 asosiy, 1 qo‘shimcha. Eslab qolish: 43 — jazo menyusi.
+> Izoh (qonun matni emas): 9 ta asosiy jazo bor: jarimadan umrbod ozodlikdan mahrum qilishgacha. Qo‘shimcha jazo — harbiy yoki maxsus unvondan mahrum qilish. Eslab qolish: Yengildan og‘irga: jarima birinchi, umrbod oxirgi.
 
 ## 44-modda. Jarima
 
@@ -57,7 +57,7 @@ Jarima bazaviy hisoblash miqdorining **besh baravaridan olti yuz baravarigacha**
 
 Agar hukm qilingan shaxs jazo tariqasida tayinlangan jarimani majburiy ijro etish uchun belgilangan muddatlarda to‘lashdan bo‘yin tovlasa yoxud qarzdorda undiruv qaratilishi mumkin bo‘lgan mol-mulk mavjud emasligi tufayli majburiy ijro etish uchun belgilangan muddatlar mobaynida jarimani undirishning imkoni bo‘lmasa, xuddi shuningdek kechiktirish muddati tugaganidan keyin jarima to‘lanmagan yoki jarimani bo‘lib-bo‘lib to‘lash shartlari buzilgan taqdirda, sud jarimaning to‘lanmagan miqdorini majburiy jamoat ishlari, axloq tuzatish ishlari, xizmat bo‘yicha cheklash, ozodlikni cheklash yoki ozodlikdan mahrum qilish tariqasidagi jazo bilan almashtiradi. Bunday holda majburiy jamoat ishlarining **ikki yarim soati** bazaviy hisoblash miqdorining **bir baravari** miqdoridagi jarimaga tenglashtirilib, **to‘rt yuz sakson soatdan** ko‘p bo‘lmagan muddatga, axloq tuzatish ishlarining, xizmat bo‘yicha cheklashning, ozodlikni cheklashning yoki ozodlikdan mahrum qilishning har **bir oyi** bazaviy hisoblash miqdorining **o‘n olti baravari** miqdoridagi jarimaga tenglashtirilib, **uch yildan** ko‘p bo‘lmagan muddatga tayinlanadi.
 
-> Izoh (qonun matni emas): Jarima: BHMning 5–600 baravari. Eslab qolish: 5 dan 600 gacha.
+> Izoh (qonun matni emas): Davlat foydasiga pul undirish: BHMning 5 baravaridan 600 baravarigacha. Eslab qolish: 5 dan 600 gacha.
 
 ## 45-modda. Muayyan huquqdan mahrum qilish
 
@@ -71,7 +71,7 @@ Muayyan huquqdan mahrum qilish jazosi ozodlikdan mahrum qilish, intizomiy qismga
 
 Tadbirkorlik faoliyati bilan shug‘ullanayotgan shaxslarga nisbatan tadbirkorlik faoliyati bilan shug‘ullanish huquqidan mahrum qilish tarzidagi jazo tayinlanmaydi, bundan odam o‘lishiga yoki boshqa og‘ir oqibatlarga sabab bo‘lgan hollar mustasno.
 
-> Izoh (qonun matni emas): Muayyan huquqdan mahrum qilish: asosiy 1–5 yil, qo‘shimcha 1–3 yil. Eslab qolish: Asosiy 5, qo‘shimcha 3.
+> Izoh (qonun matni emas): Muayyan lavozimda ishlash yoki faoliyat bilan shug‘ullanishni taqiqlash. Asosiy jazo sifatida 1–5 yil, qo‘shimcha sifatida 1–3 yil. Eslab qolish: Asosiy 5, qo‘shimcha 3.
 
 ## 45¹-modda. Majburiy jamoat ishlari
 
@@ -85,6 +85,8 @@ Majburiy jamoat ishlari pensiya yoshiga yetgan shaxslarga, **o‘n olti yoshga**
 
 Mahkum jazoni o‘tashdan bo‘yin tovlagan taqdirda, sud majburiy jamoat ishlarining o‘talmagan muddatini majburiy jamoat ishlarining **to‘rt soatini** ozodlikni cheklashning yoki ozodlikdan mahrum qilishning **bir kuniga** tenglashtirgan holda hisoblab, ozodlikni cheklash yoki ozodlikdan mahrum qilish tariqasidagi jazo bilan almashtiradi. Jazoni o‘tashdan bo‘yin tovlanilgan vaqt jazoning o‘talgan muddatiga qo‘shib hisoblanmaydi.
 
+> Izoh (qonun matni emas): Haq to‘lanmaydigan foydali ish, ishdan yoki o‘qishdan bo‘sh vaqtda. Muddati 120 soatdan 480 soatgacha. Eslab qolish: 120 × 4 = 480.
+
 ## 46-modda. Axloq tuzatish ishlari
 
 Axloq tuzatish ishlari shaxs ish haqining **o‘n foizidan o‘ttiz foizigacha** miqdorini davlat daromadi hisobiga ushlab qolgan holda uni mehnatga majburan jalb qilishdan iborat bo‘lib, jazo sudning hukmiga muvofiq mahkumning o‘z ish joyi yoki mazkur jazo ijrosini nazorat qiluvchi organlar belgilab beradigan boshqa joylarda o‘taladi.
@@ -95,7 +97,7 @@ Axloq tuzatish ishlari pensiya yoshiga yetganlarga, mehnatga qobiliyatsizlarga, 
 
 Agar shaxs sud tomonidan tayinlangan axloq tuzatish ishlari muddatining jami **o‘ttiz kundan** ko‘prog‘ini o‘tashdan uzrli sabablarsiz bo‘yin tovlasa yoki O‘zbekiston Respublikasidan tashqariga chiqib ketsa, sud axloq tuzatish ishlarining o‘talmagan muddatini xuddi shu muddatga ozodlikni cheklash yoki ozodlikdan mahrum qilish tariqasidagi jazo bilan almashtiradi. Jazoni o‘tashdan bo‘yin tovlangan vaqt jazoning o‘talgan muddatiga qo‘shib hisoblanmaydi.
 
-> Izoh (qonun matni emas): Axloq tuzatish ishlari: ish haqidan 10–30%. Eslab qolish: 10 – 30 foiz.
+> Izoh (qonun matni emas): Mahkum ishlaydi, ish haqining 10–30 foizi davlatga ushlab qolinadi. Muddati 6 oydan 3 yilgacha. Eslab qolish: 10–30 foiz, 6 oy – 3 yil.
 
 ## 47-modda. Xizmat bo‘yicha cheklash
 
@@ -104,6 +106,8 @@ Xizmat bo‘yicha cheklash — harbiy xizmatni kontrakt bo‘yicha o‘tayotgan 
 Xizmat bo‘yicha cheklash jazo chorasi ushbu Kodeks Maxsus qismining moddasida nazarda tutilgan hollarda **ikki oydan uch yilgacha** muddatga qo‘llaniladi. Ijtimoiy xavfi katta bo‘lmagan jinoyat yoki og‘ir oqibatlarni keltirib chiqarmagan ehtiyotsizlik orqasida sodir etilgan jinoyat uchun sud ish holatlari va mahkumning shaxsini hisobga olgan holda **uch yildan** ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish yoki axloq tuzatish ishlari jazosi o‘rniga shu muddatga xizmat bo‘yicha cheklash jazosini qo‘llashi mumkin.
 
 Xizmat bo‘yicha cheklash tariqasidagi jazoni o‘tash muddati davomida mahkumning mansabini, harbiy yoki maxsus unvonini oshirish **mumkin emas**, jazoni o‘tagan vaqt esa, uning ko‘p yil ishlaganlik, navbatdagi harbiy yoki maxsus unvon hamda pensiya olish uchun asos bo‘ladigan xizmat muddatiga qo‘shilmaydi.
+
+> Izoh (qonun matni emas): Faqat kontrakt bo‘yicha xizmatdagi harbiyga: ayrim huquqlari cheklanadi, pul ta’minotining 10–30 foizi ushlanadi, 2 oydan 3 yilgacha. Eslab qolish: 46 — oddiy xodim, 47 — kontraktdagi harbiy.
 
 ## 48¹-modda. Ozodlikni cheklash
 
@@ -139,11 +143,15 @@ Mahkum ozodlikni cheklash tariqasidagi jazoni o‘tashdan qasddan bo‘yin tovla
 
 Ozodlikni cheklash harbiy xizmatchilar, chet el fuqarolari, shuningdek O‘zbekiston Respublikasida doimiy yashash joyiga ega bo‘lmagan shaxslarga nisbatan tayinlanmaydi.
 
+> Izoh (qonun matni emas): Mahkum uyida yashaydi, lekin uydan chiqishi butunlay yoki ma’lum vaqtda taqiqlanadi. Muddati 1 oydan 5 yilgacha. Eslab qolish: Uyda, lekin erkin emas.
+
 ## 49-modda. Intizomiy qismga jo‘natish
 
 Intizomiy qismga jo‘natish — muddatli harbiy xizmat harbiy xizmatchisini sud tomonidan belgilangan muddat mobaynida ichki tartibi ancha qattiq bo‘lgan maxsus harbiy qismga joylashtirish orqali, muayyan huquq va imtiyozlardan mahrum etishdir.
 
 Intizomiy qismga jo‘natish jazosi ushbu Kodeks Maxsus qismining moddasida nazarda tutilgan hollarda **uch oydan bir yilgacha** muddatga qo‘llaniladi. Sud ish holatlari va mahkumning shaxsini hisobga olgan holda **uch yildan** ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi o‘rniga shu muddatga intizomiy qismga jo‘natish jazosini qo‘llashi mumkin.
+
+> Izoh (qonun matni emas): Muddatli xizmatdagi harbiyni tartibi qattiq maxsus harbiy qismga joylashtirish, 3 oydan 1 yilgacha. Eslab qolish: 47 — kontrakt, 49 — muddatli xizmat.
 
 ## 50-modda. Ozodlikdan mahrum qilish
 
@@ -187,7 +195,7 @@ Ijtimoiy xavfi katta bo‘lmagan jinoyat sodir etganlik, ehtiyotsizlik oqibatida
 
 Sud tomonidan jazoni manzil-koloniyada o‘tashi tayinlangan mahkum saqlash rejimini ashaddiy buzuvchi deb topilgan taqdirda, sud uni jazoning o‘talmagan qismi muddatiga umumiy tartibli koloniyaga o‘tkazadi.
 
-> Izoh (qonun matni emas): Ozodlikdan mahrum qilish: 1 oy – 20 yil, uzoq muddatli 25 yilgacha. Eslab qolish: 1 oy – 20 – 25.
+> Izoh (qonun matni emas): Mahkumni jamiyatdan ajratib, koloniya yoki turmaga joylashtirish. Odatda 1 oydan 20 yilgacha, alohida og‘ir jinoyatlarga 25 yilgacha. Eslab qolish: 1 oy – 20 yil – 25 yil.
 
 ## 51-modda. Umrbod ozodlikdan mahrum qilish
 
@@ -197,7 +205,7 @@ Umrbod ozodlikdan mahrum qilish jazosi javobgarlikni og‘irlashtiradigan holatl
 
 Umrbod ozodlikdan mahrum qilish jazosi ayolga, **o‘n sakkiz yoshga** to‘lmasdan jinoyat sodir etgan shaxsga va **oltmish yoshdan** oshgan erkakka nisbatan tayinlanishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Umrbod: ayolga, 18 yoshgacha va 60 yoshdan oshgan erkakka yo‘q. Eslab qolish: Ayol – bola – keksa: uch istisno.
+> Izoh (qonun matni emas): Eng og‘ir, favqulodda jazo: muddatsiz ozodlikdan mahrum qilish. Ayolga, 18 yoshga to‘lmay jinoyat qilganga va 60 yoshdan oshgan erkakka tayinlanmaydi. Eslab qolish: Ayol – bola – keksa: uch istisno.
 
 ## 52-modda. Harbiy yoki maxsus unvondan mahrum qilish
 
@@ -205,19 +213,21 @@ Harbiy yoki maxsus unvonga ega bo‘lgan shaxs og‘ir yoki o‘ta og‘ir jinoy
 
 Oliy harbiy yoki maxsus unvonga yoxud O‘zbekiston Respublikasining davlat mukofotiga ega bo‘lgan shaxs og‘ir yoki o‘ta og‘ir jinoyati uchun hukm qilinganida sudning hukm asosida kiritadigan taqdimnomasiga binoan mazkur unvon yoki mukofotdan mahrum qilinishi mumkin.
 
+> Izoh (qonun matni emas): Og‘ir yoki o‘ta og‘ir jinoyat uchun sud harbiy yoki maxsus unvondan mahrum qilishi mumkin. Oliy unvon va davlat mukofoti bo‘yicha sud taqdimnoma kiritadi. Eslab qolish: Oddiy unvon — sudning o‘zi, oliy unvon — taqdimnoma.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 42 | Jazo maqsadi: tuzatish, to‘sqinlik, oldini olish | T-T-O |
-| 43 | Jazolar ro‘yxati: 9 asosiy, 1 qo‘shimcha | 43 — jazo menyusi |
-| 44 | Jarima: BHMning 5–600 baravari | 5 dan 600 gacha |
-| 45 | Muayyan huquqdan mahrum qilish: asosiy 1–5 yil, qo‘shimcha 1–3 yil | Asosiy 5, qo‘shimcha 3 |
-| 45¹ | Majburiy jamoat ishlari |  |
-| 46 | Axloq tuzatish ishlari: ish haqidan 10–30% | 10 – 30 foiz |
-| 47 | Xizmat bo‘yicha cheklash |  |
-| 48¹ | Ozodlikni cheklash |  |
-| 49 | Intizomiy qismga jo‘natish |  |
-| 50 | Ozodlikdan mahrum qilish: 1 oy – 20 yil, uzoq muddatli 25 yilgacha | 1 oy – 20 – 25 |
-| 51 | Umrbod: ayolga, 18 yoshgacha va 60 yoshdan oshgan erkakka yo‘q | Ayol – bola – keksa: uch istisno |
-| 52 | Harbiy yoki maxsus unvondan mahrum qilish |  |
+| 42 | Jazo tushunchasi va maqsadlari | T-T-O: Tuzatish, To‘sish, Oldini olish |
+| 43 | Jazo tizimi | Yengildan og‘irga: jarima birinchi, umrbod oxirgi |
+| 44 | Jarima | 5 dan 600 gacha |
+| 45 | Muayyan huquqdan mahrum qilish | Asosiy 5, qo‘shimcha 3 |
+| 45¹ | Majburiy jamoat ishlari | 120 × 4 = 480 |
+| 46 | Axloq tuzatish ishlari | 10–30 foiz, 6 oy – 3 yil |
+| 47 | Xizmat bo‘yicha cheklash | 46 — oddiy xodim, 47 — kontraktdagi harbiy |
+| 48¹ | Ozodlikni cheklash | Uyda, lekin erkin emas |
+| 49 | Intizomiy qismga jo‘natish | 47 — kontrakt, 49 — muddatli xizmat |
+| 50 | Ozodlikdan mahrum qilish | 1 oy – 20 yil – 25 yil |
+| 51 | Umrbod ozodlikdan mahrum qilish | Ayol – bola – keksa: uch istisno |
+| 52 | Harbiy yoki maxsus unvondan mahrum qilish | Oddiy unvon — sudning o‘zi, oliy unvon — taqdimnoma |

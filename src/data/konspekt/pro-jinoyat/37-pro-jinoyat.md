@@ -21,6 +21,8 @@ O‘sha harakat og‘ir yoki o‘ta og‘ir ijtimoiy xavfli qilmish sodir etganl
 
 **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Surishtiruvchi, tergovchi yoki prokurorning aybsizligi ayon odamni ayblab javobgarlikka tortishi. Eslab qolish: 230 — tergovchi, 231 — sudya.
+
 ## 230¹-modda. Dalillarni soxtalashtirish (qalbakilashtirish)
 
 Isbotlashni amalga oshirayotgan shaxslar yoki isbotlashda ishtirok etish uchun jalb qilinayotgan shaxslar tomonidan dalillarning tergovga qadar tekshiruv va jinoyat ishlari materiallari bo‘yicha dalillarni to‘plash, tekshirish va baholash chog‘ida g‘arazli yoki boshqa past niyatlarda hujjatlarga yoxud ashyolarga bila turib yolg‘on ma’lumotlarni kiritishda va o‘zga buzib ko‘rsatishlarda namoyon bo‘ladigan soxtalashtirilishi (qalbakilashtirilishi), —
@@ -39,6 +41,8 @@ Og‘ir yoki o‘ta og‘ir jinoyat to‘g‘risidagi jinoyat ishi bo‘yicha da
 
 muayyan huquqdan mahrum etib, **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Dalillarni soxtalashtirish, buzish, o‘zgartirish. Eslab qolish: 230¹ — dalil, 230² — tezkor-qidiruv natijasi.
+
 ## 230²-modda. Tezkor-qidiruv faoliyati natijalarini soxtalashtirish (qalbakilashtirish)
 
 Jinoyatni sodir etishga aloqasi yo‘qligi oldindan ayon bo‘lgan shaxsni jinoiy ta’qib qilish maqsadida yoxud shaxsning sha’ni, qadr-qimmati va ishchanlik obro‘siga zarar yetkazish maqsadida tezkor-qidiruv faoliyati natijalarini tezkor-qidiruv tadbirlarini amalga oshirishga vakolatli shaxslar tomonidan soxtalashtirish (qalbakilashtirish), —
@@ -48,6 +52,8 @@ bazaviy hisoblash miqdorining **bir yuz ellik baravaridan uch yuz baravarigacha*
 O‘sha qilmishlar axborotni nooshkora olish uchun mo‘ljallangan maxsus texnika vositalaridan foydalangan holda sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **uch yuz baravaridan to‘rt yuz baravarigacha** miqdorda jarima yoki muayyan huquqdan mahrum etib, **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Aloqasi yo‘q odamni ayblash uchun tezkor-qidiruv natijasini soxtalashtirish. Eslab qolish: 230¹ — dalil, 230² — tezkor-qidiruv natijasi.
 
 ## 230³-modda. Daxlsizlikka va immunitetga oid kafolatlarni buzish
 
@@ -69,6 +75,8 @@ d) qamoqqa olish yoki jinoiy javobgarlikka tortish orqali sodir etilgan bo‘lsa
 
 muayyan huquqdan mahrum etib, **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Daxlsizligi bor shaxsni bila turib qonunsiz ushlash yoki unga nisbatan tergov harakati o‘tkazish. Eslab qolish: 230³ — daxlsizlik.
+
 ## 231-modda. Adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish
 
 Oldindan bila turib, adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish —
@@ -78,6 +86,8 @@ Oldindan bila turib, adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqaris
 O‘sha harakat odam o‘lishiga yoki boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Sudyaning bila turib adolatsiz hukm yoki qaror chiqarishi. Eslab qolish: 230 — tergovchi, 231 — sudya.
 
 ## 232-modda. Sud hujjatini ijro etmaslik
 
@@ -89,6 +99,8 @@ O‘sha qilmishlar mansabdor shaxs tomonidan sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yuz baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **besh yilgacha** muayyan huquqdan mahrum qilish yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Sud hujjatini ma’muriy jazodan keyin ham bajarmaslik. Eslab qolish: 232 — bajarmadi, 232¹ — xalaqit berdi.
+
 ## 232¹-modda. Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish
 
 Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish, ya’ni ijro hujjatining ijro etilishiga to‘sqinlik qilishni yoki davlat ijrochisiga turli shaklda qonunga xilof ravishda ta’sir o‘tkazishni ma’muriy jazo qo‘llanilganidan keyin davom ettirish, —
@@ -99,6 +111,8 @@ O‘sha qilmishlar mansabdor shaxs tomonidan sodir etilgan bo‘lsa, —
 
 muayyan huquqdan mahrum qilib, bazaviy hisoblash miqdorining **ikki yuz baravaridan uch yuz baravarigacha** miqdorda jarima yoki **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Sud hujjati ijrosiga to‘sqinlik qilish yoki davlat ijrochisiga qonunsiz ta’sir o‘tkazish. Eslab qolish: 232 — bajarmadi, 232¹ — xalaqit berdi.
+
 ## 233-modda. Band solingan mulkni qonunga xilof ravishda tasarruf etish
 
 Band solingan mulkni qonunga xilof ravishda tasarruf etish, ya’ni band solingan yoxud garovga qo‘yilgan mulkni ishonib topshirib qo‘yilgan shaxs tomonidan qonunga xilof ravishda o‘zlashtirish, rastrata qilish, yashirish, nobud qilish yoki unga shikast yetkazish ancha miqdorda zarar yetkazilishiga sabab bo‘lsa, xuddi shuningdek bank yoki boshqa kredit tashkiloti xodimi tomonidan band solingan pul mablag‘lari (omonatlari) bilan bank operatsiyalarini amalga oshirish, —
@@ -106,6 +120,8 @@ Band solingan mulkni qonunga xilof ravishda tasarruf etish, ya’ni band solinga
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari yoxud **ikki yildan besh yilgacha** ozodlikni cheklash yoki **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
 Yetkazilgan moddiy zarar uch karra miqdorida qoplangan taqdirda, ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi.
+
+> Izoh (qonun matni emas): Band solingan yoki garovdagi mulkni saqlashga olgan shaxsning uni sotishi, yashirishi, buzishi. Eslab qolish: Band — tegma.
 
 ## 234-modda. Qonunga xilof ravishda ushlab turish yoki hibsga olish
 
@@ -116,6 +132,8 @@ bazaviy hisoblash miqdorining **ellik baravarigacha** miqdorda jarima yoki **bir
 Bila turib, qonunga xilof ravishda hibsga olish yoki hibsda saqlash —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Mansabdorning bila turib odamni qonunsiz ushlab turishi yoki hibsga olishi. Eslab qolish: 138 — oddiy odam, 234 — mansabdor.
 
 ## 235-modda. Qiynoqqa solish va boshqa shafqatsiz, g‘ayriinsoniy yoki qadr-qimmatni kamsituvchi muomala hamda jazo turlarini qo‘llash
 
@@ -147,6 +165,8 @@ Ushbu moddaning birinchi yoki ikkinchi qismida nazarda tutilgan harakatlar badan
 
 muayyan huquqdan mahrum etib, **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Gumon qilinuvchi, ayblanuvchi, guvoh yoki mahkumni ko‘rsatuv olish yoki jazolash uchun qiynash. Eslab qolish: 110 — oddiy odam, 235 — mansabdor.
+
 ## 236-modda. Tergov qilishga yoki sud ishlarini hal etishga aralashish
 
 Tergov qilishga aralashish, ya’ni muayyan ishning har tomonlama, to‘la va xolisona o‘rganilishiga to‘sqinlik qilish maqsadida surishtiruvchiga, tergovchiga yoki prokurorga turli shaklda qonunga xilof ravishda ta’sir o‘tkazish, —
@@ -160,6 +180,8 @@ Sud ishlarini hal etishga aralashish, ya’ni muayyan ishning har tomonlama, to�
 Ushbu moddaning birinchi yoki ikkinchi qismlarida nazarda tutilgan harakatlar mansabdor shaxs tomonidan sodir etilgan bo‘lsa, —
 
 muayyan huquqdan mahrum etib, **uch yildan besh yilgacha** ozodlikni cheklash yoki **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Tergovchi, prokuror yoki sudga qonunsiz ta’sir o‘tkazib, ishga aralashish. Eslab qolish: Sudga bosim o‘tkazma.
 
 ## 237-modda. Yolg‘on xabar berish
 
@@ -183,7 +205,7 @@ O‘sha harakat og‘ir oqibatlarga sabab bo‘lsa, —
 
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Yolg‘on xabar berish. Eslab qolish: 237 xabar, 238 guvohlik.
+> Izoh (qonun matni emas): Bo‘lmagan jinoyat haqida bila turib yolg‘on xabar berish. Eslab qolish: 237 — yolg‘on ariza, 238 — yolg‘on ko‘rsatuv.
 
 ## 238-modda. Yolg‘on guvohlik berish
 
@@ -203,13 +225,15 @@ b) og‘ir yoki o‘ta og‘ir jinoyat sodir etishda ayblab sodir etilgan bo‘l
 
 **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Yolg‘on guvohlik. Eslab qolish: 237 xabar, 238 guvohlik.
+> Izoh (qonun matni emas): Guvoh yoki jabrlanuvchining yolg‘on ko‘rsatuvi, ekspertning yolg‘on xulosasi, tarjimonning noto‘g‘ri tarjimasi. Eslab qolish: 237 — yolg‘on ariza, 238 — yolg‘on ko‘rsatuv.
 
 ## 239-modda. Surishtiruv, dastlabki tergov yoki yopiq sud majlisi ma’lumotlarini oshkor qilish
 
 Surishtiruv yoki dastlabki tergov ma’lumotlarini surishtiruvchining, tergovchining yoki prokurorning ruxsatisiz, shuningdek yopiq sud majlisi muhokamasi ma’lumotlarini hamda tafsilotlarini sudning ruxsatisiz oshkor qilmaslik majburiyati o‘z zimmasiga yuklatilgan shaxs tomonidan ularni oshkor qilish —
 
 bazaviy hisoblash miqdorining **ellik baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Oshkor qilmaslik haqida ogohlantirilgan shaxsning tergov yoki yopiq sud ma’lumotini ruxsatsiz aytishi. Eslab qolish: Tergov siri.
 
 ## 240-modda. Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi
 
@@ -218,6 +242,8 @@ Tergovga qadar tekshiruv, surishtiruv olib borish, dastlabki tergov vaqtida yoki
 bazaviy hisoblash miqdorining **yigirma besh baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatgacha** majburiy jamoat ishlari bilan jazolanadi.
 
 Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining yaqin qarindoshlari guvohlik ko‘rsatuvi berishni rad etganligi yoki bundan bo‘yin tovlaganligi uchun, shuningdek guvoh o‘ziga qarshi ko‘rsatuv berishni rad etganda javobgarlikka tortilmaydilar.
+
+> Izoh (qonun matni emas): Guvoh, jabrlanuvchi yoki ekspertning ko‘rsatuv yoki xulosa berishdan bosh tortishi. Yaqin qarindoshlar ko‘rsatuv bermasa, javobgar emas. Eslab qolish: 238 — yolg‘on aytdi, 240 — aytmadi.
 
 ## 241-modda. Jinoyat haqida xabar bermaslik yoki uni yashirish
 
@@ -229,7 +255,7 @@ Og‘ir yoki o‘ta og‘ir jinoyatlarni oldindan va’da bermasdan yashirish �
 
 bazaviy hisoblash miqdorining **yetmish besh baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Og‘ir jinoyatni yashirish, xabar bermaslik. Eslab qolish: 241 — bilib jim turdi.
+> Izoh (qonun matni emas): Og‘ir yoki o‘ta og‘ir jinoyatni aniq bilib xabar bermaslik yoki oldindan va’da bermay yashirish. Eslab qolish: Faqat og‘ir va o‘ta og‘ir jinoyat.
 
 ## 241¹-modda. Jinoyatni hisobga olishdan qasddan yashirish
 
@@ -247,24 +273,26 @@ v) og‘ir oqibatlarga sabab bo‘lsa, —
 
 muayyan huquqdan mahrum qilib, **besh yildan yetti yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Jinoyat haqidagi arizani qabul qiladigan mansabdorning jinoyatni hisobga olmay yashirishi. Eslab qolish: 241 — har kim, 241¹ — mansabdor.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 230 | Aybsiz kishini javobgarlikka tortish |  |
-| 230¹ | Dalillarni soxtalashtirish (qalbakilashtirish) |  |
-| 230² | Tezkor-qidiruv faoliyati natijalarini soxtalashtirish (qalbakilashtirish) |  |
-| 230³ | Daxlsizlikka va immunitetga oid kafolatlarni buzish |  |
-| 231 | Adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish |  |
-| 232 | Sud hujjatini ijro etmaslik |  |
-| 232¹ | Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish |  |
-| 233 | Band solingan mulkni qonunga xilof ravishda tasarruf etish |  |
-| 234 | Qonunga xilof ravishda ushlab turish yoki hibsga olish |  |
-| 235 | Qiynoqqa solish va boshqa shafqatsiz, g‘ayriinsoniy yoki qadr-qimmatni kamsituvchi muomala hamda jazo turlarini qo‘llash |  |
-| 236 | Tergov qilishga yoki sud ishlarini hal etishga aralashish |  |
-| 237 | Yolg‘on xabar berish | 237 xabar, 238 guvohlik |
-| 238 | Yolg‘on guvohlik | 237 xabar, 238 guvohlik |
-| 239 | Surishtiruv, dastlabki tergov yoki yopiq sud majlisi ma’lumotlarini oshkor qilish |  |
-| 240 | Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi |  |
-| 241 | Og‘ir jinoyatni yashirish, xabar bermaslik | 241 — bilib jim turdi |
-| 241¹ | Jinoyatni hisobga olishdan qasddan yashirish |  |
+| 230 | Aybsiz kishini javobgarlikka tortish | 230 — tergovchi, 231 — sudya |
+| 230¹ | Dalillarni soxtalashtirish (qalbakilashtirish) | 230¹ — dalil, 230² — tezkor-qidiruv natijasi |
+| 230² | Tezkor-qidiruv faoliyati natijalarini soxtalashtirish (qalbakilashtirish) | 230¹ — dalil, 230² — tezkor-qidiruv natijasi |
+| 230³ | Daxlsizlikka va immunitetga oid kafolatlarni buzish | 230³ — daxlsizlik |
+| 231 | Adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish | 230 — tergovchi, 231 — sudya |
+| 232 | Sud hujjatini ijro etmaslik | 232 — bajarmadi, 232¹ — xalaqit berdi |
+| 232¹ | Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish | 232 — bajarmadi, 232¹ — xalaqit berdi |
+| 233 | Band solingan mulkni qonunga xilof ravishda tasarruf etish | Band — tegma |
+| 234 | Qonunga xilof ravishda ushlab turish yoki hibsga olish | 138 — oddiy odam, 234 — mansabdor |
+| 235 | Qiynoqqa solish va boshqa shafqatsiz, g‘ayriinsoniy yoki qadr-qimmatni kamsituvchi muomala hamda jazo turlarini qo‘llash | 110 — oddiy odam, 235 — mansabdor |
+| 236 | Tergov qilishga yoki sud ishlarini hal etishga aralashish | Sudga bosim o‘tkazma |
+| 237 | Yolg‘on xabar berish | 237 — yolg‘on ariza, 238 — yolg‘on ko‘rsatuv |
+| 238 | Yolg‘on guvohlik berish | 237 — yolg‘on ariza, 238 — yolg‘on ko‘rsatuv |
+| 239 | Surishtiruv, dastlabki tergov yoki yopiq sud majlisi ma’lumotlarini oshkor qilish | Tergov siri |
+| 240 | Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi | 238 — yolg‘on aytdi, 240 — aytmadi |
+| 241 | Jinoyat haqida xabar bermaslik yoki uni yashirish | Faqat og‘ir va o‘ta og‘ir jinoyat |
+| 241¹ | Jinoyatni hisobga olishdan qasddan yashirish | 241 — har kim, 241¹ — mansabdor |

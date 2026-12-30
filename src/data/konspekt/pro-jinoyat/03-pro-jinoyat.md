@@ -17,7 +17,7 @@ Ushbu Kodeks bilan **taqiqlangan**, aybli ijtimoiy xavfli qilmish (harakat yoki 
 
 Ushbu Kodeks bilan qo‘riqlanadigan obyektlarga zarar yetkazadigan yoki shunday zarar yetkazish real xavfini keltirib chiqaradigan qilmish ijtimoiy xavfli qilmish **deb topiladi**.
 
-> Izoh (qonun matni emas): Jinoyat ta’rifi: taqiqlangan, aybli, ijtimoiy xavfli qilmish. Eslab qolish: T-A-X: Taqiqlangan, Aybli, Xavfli.
+> Izoh (qonun matni emas): Jinoyat — Kodeks taqiqlagan, aybli, ijtimoiy xavfli va jazo tahdidi bor qilmish. Harakat ham, harakatsizlik ham bo‘lishi mumkin. Eslab qolish: T-A-X-J: Taqiqlangan, Aybli, Xavfli, Jazosi bor.
 
 ## 15-modda. Jinoyatlarni tasniflash
 
@@ -31,7 +31,7 @@ Og‘ir jinoyatlarga qasddan sodir etilib, qonunda **besh yildan** ortiq, lekin 
 
 O‘ta og‘ir jinoyatlarga qasddan sodir etilib, qonunda **o‘n yildan** ortiq muddatga ozodlikdan mahrum qilish yoxud umrbod ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi.
 
-> Izoh (qonun matni emas): 4 toifa: katta bo‘lmagan (3 yilgacha), uncha og‘ir bo‘lmagan (5 gacha), og‘ir (10 gacha), o‘ta og‘ir (10 dan ortiq). Eslab qolish: 3 – 5 – 10.
+> Izoh (qonun matni emas): Qasddan qilingan jinoyatlar qonundagi eng ko‘p jazoga qarab bo‘linadi: xavfi katta bo‘lmagan (3 yilgacha), uncha og‘ir bo‘lmagan (5 yilgacha), og‘ir (10 yilgacha), o‘ta og‘ir (10 yildan ortiq yoki umrbod). Eslab qolish: 3 – 5 – 10.
 
 ## 16-modda. Jinoyat uchun javobgarlik va uning asoslari
 
@@ -39,10 +39,12 @@ Jinoyat uchun javobgarlik — jinoyat sodir etishda aybdor bo‘lgan shaxsga nis
 
 Ushbu Kodeksda nazarda tutilgan jinoyat tarkibining barcha alomatlari mavjud bo‘lgan qilmishni sodir etish javobgarlikka tortish uchun asos bo‘ladi.
 
+> Izoh (qonun matni emas): Javobgarlik uchun asos — qilmishda jinoyat tarkibining hamma alomatlari borligi. Bittasi yetishmasa ham javobgarlik yo‘q. Eslab qolish: To‘rt oyoqli stol: bitta oyog‘i yo‘q bo‘lsa, yiqiladi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 14 | Jinoyat ta’rifi: taqiqlangan, aybli, ijtimoiy xavfli qilmish | T-A-X: Taqiqlangan, Aybli, Xavfli |
-| 15 | 4 toifa: katta bo‘lmagan (3 yilgacha), uncha og‘ir bo‘lmagan (5 gacha), og‘ir (10 gacha), o‘ta og‘ir (10 dan ortiq) | 3 – 5 – 10 |
-| 16 | Jinoyat uchun javobgarlik va uning asoslari |  |
+| 14 | Jinoyat tushunchasi | T-A-X-J: Taqiqlangan, Aybli, Xavfli, Jazosi bor |
+| 15 | Jinoyatlarni tasniflash | 3 – 5 – 10 |
+| 16 | Jinoyat uchun javobgarlik va uning asoslari | To‘rt oyoqli stol: bitta oyog‘i yo‘q bo‘lsa, yiqiladi |

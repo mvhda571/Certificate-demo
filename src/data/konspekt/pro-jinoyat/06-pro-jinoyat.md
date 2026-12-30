@@ -19,7 +19,7 @@ Qasddan sodir etiladigan jinoyat boshlanib, shaxsga bog‘liq bo‘lmagan holatl
 
 Jinoyatga tayyorgarlik ko‘rganlik va jinoyat sodir etishga suiqasd qilganlik uchun javobgarlik ham ushbu Kodeks Maxsus qismining tamom bo‘lgan jinoyat uchun javobgarlikni belgilovchi moddasiga muvofiq hal qilinadi.
 
-> Izoh (qonun matni emas): Tayyorgarlik va suiqasd. Eslab qolish: 25 — tugamagan ish.
+> Izoh (qonun matni emas): Tayyorgarlik: sharoit yaratdi, hali boshlamadi. Suiqasd: boshladi, lekin o‘ziga bog‘liq bo‘lmagan sabab bilan tugata olmadi. Eslab qolish: Tayyorlandi → boshladi → tugatdi.
 
 ## 26-modda. Jinoyat sodir etishdan ixtiyoriy qaytish
 
@@ -29,11 +29,11 @@ Jinoyat sodir etishdan ixtiyoriy qaytish javobgarlikni istisno qiladi.
 
 Jinoyatni oxiriga yetkazishdan ixtiyoriy qaytgan shaxs, agar amalda sodir etgan qilmishida boshqa jinoyat tarkibining barcha alomatlari bo‘lsa, ushbu Kodeks bo‘yicha javobgarlikka tortiladi.
 
-> Izoh (qonun matni emas): Ixtiyoriy qaytgan shaxs javobgar bo‘lmaydi. Eslab qolish: 26 — orqaga qaytdi.
+> Izoh (qonun matni emas): Jinoyatni tugata olishini bilib turib, o‘z ixtiyori bilan to‘xtagan odam javobgar bo‘lmaydi. Lekin shu paytgacha boshqa jinoyat qilib ulgurgan bo‘lsa, o‘shanga javob beradi. Eslab qolish: O‘zi qaytdi — javob yo‘q, xalaqit berishdi — suiqasd.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 25 | Tayyorgarlik va suiqasd | 25 — tugamagan ish |
-| 26 | Ixtiyoriy qaytgan shaxs javobgar bo‘lmaydi | 26 — orqaga qaytdi |
+| 25 | Jinoyatga tayyorgarlik ko‘rish va jinoyat sodir etishga suiqasd qilish | Tayyorlandi → boshladi → tugatdi |
+| 26 | Jinoyat sodir etishdan ixtiyoriy qaytish | O‘zi qaytdi — javob yo‘q, xalaqit berishdi — suiqasd |

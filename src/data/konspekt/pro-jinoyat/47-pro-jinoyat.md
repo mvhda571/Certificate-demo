@@ -25,6 +25,8 @@ Ushbu moddaning birinchi yoki ikkinchi qismida nazarda tutilgan qilmishlar jango
 
 **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Askarning berilgan anjomni sotishi, berishi yoki qurol va texnikani yo‘qotishi. Eslab qolish: 295 — sotdi yoki yo‘qotdi, 296 — ataylab buzdi.
+
 ## 296-modda. Harbiy mulkni nobud qilish yoki unga shikast yetkazish
 
 Qurol, o‘q-dori, harakat qilish vositalari, harbiy texnika yoki boshqa harbiy mulkni qasddan nobud qilish yoki unga shikast yetkazish —
@@ -38,6 +40,8 @@ O‘sha qilmish og‘ir oqibatlarga sabab bo‘lsa, —
 O‘sha qilmish jangovar vaziyatda sodir etilgan bo‘lsa, —
 
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum etish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Qurol, texnika yoki boshqa harbiy mulkni qasddan nobud qilish yoki buzish. Eslab qolish: 295 — sotdi yoki yo‘qotdi, 296 — ataylab buzdi.
 
 ## 297-modda. Atrofdagilar uchun katta xavf manbai bo‘lgan qurol-yarog‘, shuningdek modda va buyumlar bilan muomalada bo‘lish qoidalarini buzish
 
@@ -63,6 +67,8 @@ b) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Harbiyning qurol, portlovchi yoki radioaktiv modda bilan ishlash qoidasini buzib, shikast yetkazishi. Eslab qolish: 297 — xavfli modda.
+
 ## 298-modda. Mashinalarni boshqarish yoki ulardan foydalanish qoidalarini buzish
 
 Jangovar, maxsus yoki transport mashinalarini boshqarish yoxud ulardan foydalanish qoidalarini buzish badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa, —
@@ -83,11 +89,15 @@ v) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Jangovar yoki transport mashinasini boshqarish qoidasini buzib, shikast yetkazish. Eslab qolish: 298 mashina, 299 samolyot, 300 kema.
+
 ## 299-modda. Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini buzish
 
 Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini, shuningdek, uchish apparatlaridan foydalanish qoidalarini buzish halokat yuz berishiga yoki boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Uchish yoki uchishga tayyorgarlik qoidasini buzib, halokatga sabab bo‘lish. Eslab qolish: 298 mashina, 299 samolyot, 300 kema.
 
 ## 300-modda. Kemani boshqarish qoidalarini buzish
 
@@ -95,13 +105,15 @@ Kemani boshqarish qoidalarini buzish kemaning halokatga uchrashiga yoki unga jid
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Harbiy kemani boshqarish qoidasini buzib, halokat yoki og‘ir oqibatga sabab bo‘lish. Eslab qolish: 298 mashina, 299 samolyot, 300 kema.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 295 | Harbiy mulkni behuda sarflash, yo‘qotish yoki ishdan chiqarish |
-| 296 | Harbiy mulkni nobud qilish yoki unga shikast yetkazish |
-| 297 | Atrofdagilar uchun katta xavf manbai bo‘lgan qurol-yarog‘, shuningdek modda va buyumlar bilan muomalada bo‘lish qoidalarini buzish |
-| 298 | Mashinalarni boshqarish yoki ulardan foydalanish qoidalarini buzish |
-| 299 | Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini buzish |
-| 300 | Kemani boshqarish qoidalarini buzish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 295 | Harbiy mulkni behuda sarflash, yo‘qotish yoki ishdan chiqarish | 295 — sotdi yoki yo‘qotdi, 296 — ataylab buzdi |
+| 296 | Harbiy mulkni nobud qilish yoki unga shikast yetkazish | 295 — sotdi yoki yo‘qotdi, 296 — ataylab buzdi |
+| 297 | Atrofdagilar uchun katta xavf manbai bo‘lgan qurol-yarog‘, shuningdek modda va buyumlar bilan muomalada bo‘lish qoidalarini buzish | 297 — xavfli modda |
+| 298 | Mashinalarni boshqarish yoki ulardan foydalanish qoidalarini buzish | 298 mashina, 299 samolyot, 300 kema |
+| 299 | Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini buzish | 298 mashina, 299 samolyot, 300 kema |
+| 300 | Kemani boshqarish qoidalarini buzish | 298 mashina, 299 samolyot, 300 kema |

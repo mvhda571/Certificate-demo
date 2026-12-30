@@ -21,7 +21,7 @@ Umumiy qasd bilan qamrab olingan va yagona maqsadga yo‘naltirilgan bir jinoyat
 
 Vazifalarini uzoq vaqt mobaynida bajarmaslikdan iborat bo‘lib, bir jinoyatning uzluksiz tarkibini tashkil qilgan (uzoqqa cho‘zilgan) jinoyat takroran sodir etilgan deb topilmaydi.
 
-> Izoh (qonun matni emas): Takroran sodir etish. Eslab qolish: 32 — yana.
+> Izoh (qonun matni emas): Kodeksning bitta moddasidagi jinoyatni har xil vaqtda ikki yoki undan ko‘p marta qilish, hali birortasi uchun sudlanmagan holda. Eslab qolish: Takror = bir xil + sudlanmagan.
 
 ## 33-modda. Jinoyatlar majmui
 
@@ -29,7 +29,7 @@ Ushbu Kodeks Maxsus qismining turli moddalarida yoki bitta moddasining turli qis
 
 Agar shaxs sodir etgan qilmishda ushbu Kodeks Maxsus qismi ayni bir moddasining turli qismlarida nazarda tutilgan jinoyatlarning alomatlari mavjud bo‘lsa, u moddaning og‘irroq jazo belgilangan qismi bo‘yicha javobgarlikka tortiladi.
 
-> Izoh (qonun matni emas): Jinoyatlar majmui: turli moddalar, birortasi uchun sudlanmagan. Eslab qolish: 33 — ikkitasi birdan.
+> Izoh (qonun matni emas): Har xil moddalar (yoki bitta moddaning har xil qismlari) bo‘yicha ikki va undan ortiq jinoyat, hali birortasi uchun sudlanmagan holda. Eslab qolish: Majmui = har xil + sudlanmagan.
 
 ## 34-modda. Retsidiv jinoyat
 
@@ -51,12 +51,12 @@ Shaxsni o‘ta xavfli retsidivist deb topish to‘g‘risidagi masala hal qilina
 
 Ushbu Kodeks Maxsus qismining o‘ta xavfli retsidivist tomonidan sodir etilgan jinoyatlar uchun javobgarlikni belgilovchi moddalari shaxs ushbu jinoyatni sodir etgunga qadar qonunda belgilangan tartibda o‘ta xavfli retsidivist deb topilgan bo‘lsagina qo‘llaniladi.
 
-> Izoh (qonun matni emas): Retsidiv: qasddan jinoyat uchun sudlangach, yana qasddan. Eslab qolish: 34 — sudlangan va yana.
+> Izoh (qonun matni emas): Qasddan jinoyat uchun sudlangandan keyin yana qasddan jinoyat qilish. Turlari: oddiy, xavfli, o‘ta xavfli retsidiv. Eslab qolish: Retsidiv = sudlangan + yana.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 32 | Takroran sodir etish | 32 — yana |
-| 33 | Jinoyatlar majmui: turli moddalar, birortasi uchun sudlanmagan | 33 — ikkitasi birdan |
-| 34 | Retsidiv: qasddan jinoyat uchun sudlangach, yana qasddan | 34 — sudlangan va yana |
+| 32 | Takroran jinoyat sodir etish | Takror = bir xil + sudlanmagan |
+| 33 | Jinoyatlar majmui | Majmui = har xil + sudlanmagan |
+| 34 | Retsidiv jinoyat | Retsidiv = sudlangan + yana |

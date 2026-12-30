@@ -21,11 +21,15 @@ Uyushgan qurolli guruh tuzish, shuningdek unga rahbarlik qilish yoki unda ishtir
 
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Jinoiy uyushma yoki uyushgan qurolli guruh tuzish, unga rahbarlik qilish, unda qatnashish. Eslab qolish: A’zo bo‘lishning o‘zi xavfli.
+
 ## 243-modda. Jinoiy faoliyatdan olingan daromadlarni legallashtirish
 
 Jinoiy faoliyatdan olingan daromadlarni legallashtirish, ya’ni mulk (pul mablag‘lari yoki boshqa mol-mulk) jinoiy faoliyat natijasida topilgan bo‘lsa, uni o‘tkazish, mulkka aylantirish yoxud almashtirish yo‘li bilan uning kelib chiqishiga qonuniy tus berish, xuddi shuningdek bunday pul mablag‘lari yoki boshqa mol-mulkning asl xususiyatini, manbaini, turgan joyini, tasarruf etish, ko‘chirish usulini, pul mablag‘lariga yoki boshqa mol-mulkka bo‘lgan haqiqiy egalik huquqlarini yoki uning kimga qarashliligini yashirish yoxud sir saqlash, —
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Jinoyatdan tushgan pulni “halol” qilib ko‘rsatish, manbasini yashirish. Eslab qolish: 243 — pul yuvish.
 
 ## 244-modda. Ommaviy tartibsizliklar
 
@@ -51,6 +55,8 @@ Qurol yoki qurol sifatida foydalaniladigan boshqa narsalarni ishlatib yoxud ishl
 
 Ushbu moddaning uchinchi qismida nazarda tutilgan jinoyatni sodir etgan shaxs, agar u o‘quvdan o‘tganligi to‘g‘risida hokimiyat organlariga ixtiyoriy ravishda xabar qilsa, sodir etilgan jinoyatni fosh qilishga yoki bunday o‘quvdan o‘tgan, o‘quvni amalga oshirgan, tashkil etgan yoxud moliyalashtirgan boshqa shaxslarni, shuningdek o‘quv o‘tkazilgan joyni aniqlashga faol ko‘maklashsa va agar uning harakatlarida jinoyatning boshqa tarkibi mavjud bo‘lmasa, jinoiy javobgarlikdan ozod qilinadi.
 
+> Izoh (qonun matni emas): Ommaviy tartibsizlikka chaqirish, uni uyushtirish yoki unda zo‘ravonlik bilan qatnashish. Eslab qolish: Chaqirish ham jinoyat.
+
 ## 244¹-modda. Jamoat xavfsizligi va jamoat tartibiga tahdid soladigan materiallarni tayyorlash, saqlash, tarqatish yoki namoyish etish
 
 Ekstremizm, separatizm yoki aqidaparastlik g‘oyalari bilan yo‘g‘rilgan, qirg‘in solishga yoki fuqarolarni zo‘rlik bilan ko‘chirib yuborishga da’vat etadigan yoxud aholi orasida vahima chiqarishga qaratilgan materiallarni tayyorlash yoki ularni tarqatish maqsadida saqlash, shuningdek ekstremistik, terrorchilik tashkilotlarining atributlarini yoki ramziy belgilarini tarqatish yoxud namoyish etish maqsadida tayyorlash, saqlash, shunday qilmishlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa —
@@ -75,6 +81,8 @@ g) ommaviy axborot vositalaridan yoxud telekommunikatsiya tarmoqlaridan, shuning
 
 Jamoat xavfsizligi va jamoat tartibiga tahdid soladigan materiallarni saqlashda, tarqatishda yoki namoyish etishda ishtirok etgan shaxs, agar u hokimiyat organlariga o‘z vaqtida xabar berish yoki boshqa usul bilan og‘ir oqibatlar yuzaga kelishining oldini olishga faol ko‘maklashgan bo‘lsa, basharti bu shaxsning harakatlarida boshqa jinoyatning tarkibi bo‘lmasa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Ekstremizm, separatizm yoki vahima uyg‘otadigan materiallarni tayyorlash, saqlash, tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 244¹ — material, 244² — tashkilot.
+
 ## 244²-modda. Ekstremistik, separatistik, fundamentalistik yoki boshqa taqiqlangan tashkilotlarda ishtirok etish, ularni tuzish, ularga rahbarlik qilish
 
 Ekstremistik, separatistik, fundamentalistik yoki boshqa **taqiqlangan** tashkilotlarda ishtirok etish, —
@@ -95,11 +103,15 @@ b) voyaga yetmagan shaxsni jalb etgan holda sodir etilgan bo‘lsa, —
 
 Basharti shaxs **taqiqlangan** tashkilotlar mavjudligi to‘g‘risida o‘z ixtiyori bilan xabar qilgan va jinoyatni ochishga yordam bergan bo‘lsa, u ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan jinoyatlar uchun javobgarlikdan ozod qilinadi.
 
+> Izoh (qonun matni emas): Ekstremistik yoki boshqa taqiqlangan tashkilot tuzish, unga rahbarlik qilish, unda qatnashish. Moddadagi shartlar bilan o‘zi xabar bergan shaxs ozod qilinishi ko‘zda tutilgan. Eslab qolish: 244¹ — material, 244² — tashkilot.
+
 ## 244³-modda. Diniy mazmundagi materiallarni qonunga xilof ravishda tayyorlash, saqlash, olib kirish yoki tarqatish
 
 Diniy mazmundagi materiallarni tarqatish maqsadida qonunga xilof ravishda tayyorlash, saqlash, O‘zbekiston Respublikasi hududiga olib kirish yoki tarqatish, shunday qilmishlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yuz baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
+
+> Izoh (qonun matni emas): Diniy materialni qonunsiz tayyorlash, olib kirish, tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 244³ — diniy material.
 
 ## 244⁴-modda. Uchuvchisiz uchadigan apparatlarni qonunga xilof ravishda olib kirish, o‘tkazish, olish, saqlash yoki ulardan foydalanish
 
@@ -135,6 +147,8 @@ v) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 Ushbu moddaning birinchi qismida nazarda tutilgan harakatlarni sodir etgan shaxs, agar u uchuvchisiz uchadigan apparatlarni, ularning butlovchi va ehtiyot qismlarini o‘z ixtiyori bilan topshirsa, javobgarlikdan ozod qilinadi.
 
+> Izoh (qonun matni emas): Dron va uning qismlarini qonunsiz olib kirish, sotish, saqlash, ishlatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 244⁴ — ruxsatsiz dron, 248¹ — qoidani buzdi.
+
 ## 244⁵-modda. Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish
 
 Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklarning paydo bo‘lishi hamda tarqalishi sharoitida karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish, —
@@ -144,6 +158,8 @@ bazaviy hisoblash miqdorining **ikki yuz baravarigacha** miqdorda jarima yoki **
 Ushbu moddaning birinchi qismida ko‘rsatilgan ma’lumotlarni nashr qilish yoki boshqacha usulda ko‘paytirilgan matnda yoki ommaviy axborot vositalari, shuningdek Internet butunjahon axborot tarmog‘i orqali tarqatish —
 
 bazaviy hisoblash miqdorining **ikki yuz baravaridan to‘rt yuz baravarigacha** miqdorda jarima yoki **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoxud **ikki yildan uch yilgacha** axloq tuzatish ishlari yoki **uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Karantin paytida xavfli kasallik tarqalishi haqida yolg‘on ma’lumot tarqatish. Eslab qolish: 244⁵ — kasallik haqida yolg‘on, 244⁶ — boshqa yolg‘on.
 
 ## 244⁶-modda. Yolg‘on axborot tarqatish
 
@@ -173,6 +189,8 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 bazaviy hisoblash miqdorining **ikki yuz baravaridan to‘rt yuz baravarigacha** miqdorda jarima yoki **ikki yildan uch yilgacha** ozodlikni cheklash bilan jazolanadi.
 
+> Izoh (qonun matni emas): Odamni kamsitadigan yoki jamoat xavfsizligiga tahdid soladigan yolg‘on axborot tarqatish, internetda ham. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: Ulashishdan oldin tekshir.
+
 ## 245-modda. Shaxsni garov sifatida tutqunlikka olish
 
 Garov sifatida tutqunlikka olingan shaxsni ozod qilish sharti bilan davlat, xalqaro tashkilot, jismoniy yoki yuridik shaxsdan biron-bir harakat sodir etish yoki biron-bir harakat sodir etishdan o‘zini tiyib turishni talab qilish maqsadida shaxsni garov tariqasida tutqunlikka olish yoki tutqunlikda ushlab turish, ushbu Kodeksning 155, 165-moddalarida nazarda tutilgan alomatlar bo‘lmasa, —
@@ -189,6 +207,8 @@ v) og‘ir oqibatlar kelib chiqishiga sabab bo‘lsa, —
 
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Odamni tutqunga olib, uni qo‘yib yuborish uchun biror shart qo‘yish. Eslab qolish: 137 — o‘g‘riladi, 245 — shart qo‘ydi.
+
 ## 246-modda. Kontrabanda
 
 Kontrabanda, ya’ni bojxona nazoratini chetlab yoki bojxona nazoratidan yashirib yoxud bojxona hujjatlari yoki vositalariga o‘xshatib yasalgan hujjatlardan aldash yo‘li bilan foydalanib, deklaratsiyasiz yoki boshqa nomga yozilgan deklaratsiyadan foydalanib, kuchli ta’sir qiluvchi, zaharli, zaharlovchi, portlovchi moddalar, radioaktiv materiallar, portlatish qurilmalari, qurol-yarog‘, o‘qotar qurolni, o‘q-dorilarni yoki o‘qotar qurolning asosiy qismlarini, shuningdek giyohvandlik vositalarini, psixotrop moddalarni yoxud ularning analoglarini yoki ekstremizmni, separatizmni, aqidaparastlikni targ‘ib qiluvchi materiallarni O‘zbekiston Respublikasining bojxona chegarasidan o‘tkazish —
@@ -198,6 +218,8 @@ Kontrabanda, ya’ni bojxona nazoratini chetlab yoki bojxona nazoratidan yashiri
 Yadroviy, kimyoviy, biologik va ommaviy qirg‘in qurolining boshqa turlarini, shunday qurollarni yaratishda foydalanilishi mumkinligi ayon bo‘lgan material va moslamalarni, radioaktiv materiallarni, shuningdek giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ko‘p miqdorda kontrabanda qilish —
 
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Taqiqlangan buyumlarni (kuchli moddalar, qurol, portlovchi va boshqalar) bojxonadan yashirib o‘tkazish. Eslab qolish: 182 — oddiy tovar, 246 — taqiqlangan buyum.
 
 ## 247-modda. O‘qotar qurolni, o‘q-dorilarni, o‘qotar qurolning asosiy qismlarini, portlovchi moddalarni, portlatish vositalarini yoki portlatish qurilmalarini qonunga xilof ravishda egallash
 
@@ -229,6 +251,8 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): O‘qotar qurol, o‘q-dori yoki portlovchi moddani o‘g‘rilik, firibgarlik yoki boshqa yo‘l bilan egallash. Eslab qolish: 247 — egalladi, 248 — ruxsatsiz saqladi.
+
 ## 248-modda. O‘qotar qurolning, o‘q-dorilarning, o‘qotar qurol asosiy qismlarining, portlovchi moddalarning, portlatish vositalarining yoki portlatish qurilmalarining qonunga xilof muomalasi
 
 Tegishli litsenziyalarsiz yoki ruxsatnomalarsiz o‘qotar qurolni, o‘q-dorilarni, o‘qotar qurolning asosiy qismlarini ishlab chiqarish, ta’mirlash, olish, saqlash, olib yurish, tashish, jo‘natish, ulardan foydalanish, shuningdek portlovchi moddalarni, portlatish vositalarini yoki portlatish qurilmalarini ishlab chiqish, ishlab chiqarish, olish, saqlash, tashish, ulardan foydalanish —
@@ -244,6 +268,8 @@ O‘qotar qurolni, o‘q-dorilarni, portlovchi moddalarni yoki portlash qurilmal
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
 Ushbu moddada nazarda tutilgan buyumlarni o‘z ixtiyori bilan topshirgan shaxs javobgarlikdan ozod qilinadi.
+
+> Izoh (qonun matni emas): Qurol va portlovchi moddani ruxsatsiz tayyorlash, olish, saqlash, olib yurish. O‘zi ixtiyoriy topshirgan shaxs ozod qilinadi. Eslab qolish: 247 — egalladi, 248 — ruxsatsiz saqladi.
 
 ## 248¹-modda. Uchuvchisiz uchadigan apparatlarni saqlash va ulardan foydalanish tartibini buzish
 
@@ -277,21 +303,23 @@ v) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Dronni saqlash, ishlatish yoki boshqaga berish tartibini buzish. Eslab qolish: 244⁴ — ruxsatsiz dron, 248¹ — qoidani buzdi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 242 | Jinoiy uyushma tashkil etish |
-| 243 | Jinoiy faoliyatdan olingan daromadlarni legallashtirish |
-| 244 | Ommaviy tartibsizliklar |
-| 244¹ | Jamoat xavfsizligi va jamoat tartibiga tahdid soladigan materiallarni tayyorlash, saqlash, tarqatish yoki namoyish etish |
-| 244² | Ekstremistik, separatistik, fundamentalistik yoki boshqa taqiqlangan tashkilotlarda ishtirok etish, ularni tuzish, ularga rahbarlik qilish |
-| 244³ | Diniy mazmundagi materiallarni qonunga xilof ravishda tayyorlash, saqlash, olib kirish yoki tarqatish |
-| 244⁴ | Uchuvchisiz uchadigan apparatlarni qonunga xilof ravishda olib kirish, o‘tkazish, olish, saqlash yoki ulardan foydalanish |
-| 244⁵ | Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish |
-| 244⁶ | Yolg‘on axborot tarqatish |
-| 245 | Shaxsni garov sifatida tutqunlikka olish |
-| 246 | Kontrabanda |
-| 247 | O‘qotar qurolni, o‘q-dorilarni, o‘qotar qurolning asosiy qismlarini, portlovchi moddalarni, portlatish vositalarini yoki portlatish qurilmalarini qonunga xilof ravishda egallash |
-| 248 | O‘qotar qurolning, o‘q-dorilarning, o‘qotar qurol asosiy qismlarining, portlovchi moddalarning, portlatish vositalarining yoki portlatish qurilmalarining qonunga xilof muomalasi |
-| 248¹ | Uchuvchisiz uchadigan apparatlarni saqlash va ulardan foydalanish tartibini buzish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 242 | Jinoiy uyushma tashkil etish | A’zo bo‘lishning o‘zi xavfli |
+| 243 | Jinoiy faoliyatdan olingan daromadlarni legallashtirish | 243 — pul yuvish |
+| 244 | Ommaviy tartibsizliklar | Chaqirish ham jinoyat |
+| 244¹ | Jamoat xavfsizligi va jamoat tartibiga tahdid soladigan materiallarni tayyorlash, saqlash, tarqatish yoki namoyish etish | 244¹ — material, 244² — tashkilot |
+| 244² | Ekstremistik, separatistik, fundamentalistik yoki boshqa taqiqlangan tashkilotlarda ishtirok etish, ularni tuzish, ularga rahbarlik qilish | 244¹ — material, 244² — tashkilot |
+| 244³ | Diniy mazmundagi materiallarni qonunga xilof ravishda tayyorlash, saqlash, olib kirish yoki tarqatish | 244³ — diniy material |
+| 244⁴ | Uchuvchisiz uchadigan apparatlarni qonunga xilof ravishda olib kirish, o‘tkazish, olish, saqlash yoki ulardan foydalanish | 244⁴ — ruxsatsiz dron, 248¹ — qoidani buzdi |
+| 244⁵ | Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish | 244⁵ — kasallik haqida yolg‘on, 244⁶ — boshqa yolg‘on |
+| 244⁶ | Yolg‘on axborot tarqatish | Ulashishdan oldin tekshir |
+| 245 | Shaxsni garov sifatida tutqunlikka olish | 137 — o‘g‘riladi, 245 — shart qo‘ydi |
+| 246 | Kontrabanda | 182 — oddiy tovar, 246 — taqiqlangan buyum |
+| 247 | O‘qotar qurolni, o‘q-dorilarni, o‘qotar qurolning asosiy qismlarini, portlovchi moddalarni, portlatish vositalarini yoki portlatish qurilmalarini qonunga xilof ravishda egallash | 247 — egalladi, 248 — ruxsatsiz saqladi |
+| 248 | O‘qotar qurolning, o‘q-dorilarning, o‘qotar qurol asosiy qismlarining, portlovchi moddalarning, portlatish vositalarining yoki portlatish qurilmalarining qonunga xilof muomalasi | 247 — egalladi, 248 — ruxsatsiz saqladi |
+| 248¹ | Uchuvchisiz uchadigan apparatlarni saqlash va ulardan foydalanish tartibini buzish | 244⁴ — ruxsatsiz dron, 248¹ — qoidani buzdi |

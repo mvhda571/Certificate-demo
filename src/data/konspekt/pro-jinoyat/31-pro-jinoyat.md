@@ -51,6 +51,8 @@ Ushbu moddaning birinchi, ikkinchi va uchinchi qismlarida nazarda tutilgan harak
 
 Agar ushbu moddaning uchinchi qismida nazarda tutilgan harakatlarni sodir etgan shaxs o‘z ixtiyori bilan aybini bo‘yniga olish to‘g‘risida hokimiyat organlariga arz qilsa va O‘zbekiston Respublikasi hududida muomalasi **taqiqlangan** tamaki mahsulotlarini, nikotin yetkazib berishning elektron tizimlarini, shu jumladan elektron sigaretalarni topshirsa, javobgarlikdan ozod qilinadi.
 
+> Izoh (qonun matni emas): Spirt, alkogol va tamaki mahsulotini qonunsiz muomalaga kiritish. Jinoyat bo‘lishining bir yo‘li — ma’muriy jazodan keyin takrorlash. Eslab qolish: 186¹ — aroq va tamaki, 186² — chigit.
+
 ## 186²-modda. Chigitdan olinadigan mahsulotni qonunga xilof ravishda ishlab chiqarish yoki muomalaga kiritish
 
 Chigitdan olinadigan mahsulotni qonunga xilof ravishda ishlab chiqarish yoki muomalaga kiritish, —
@@ -77,6 +79,8 @@ b) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Paxta chigitidan olinadigan mahsulotni qonunsiz ishlab chiqarish yoki sotish. Eslab qolish: 186¹ — aroq va tamaki, 186² — chigit.
+
 ## 188-modda. Noqonuniy tadbirkorlik faoliyati
 
 Tadbirkorlik faoliyatini davlat ro‘yxatidan o‘tmasdan juda ko‘p miqdordagi nazorat qilinmaydigan daromad olgan holda amalga oshirish,—
@@ -84,6 +88,8 @@ Tadbirkorlik faoliyatini davlat ro‘yxatidan o‘tmasdan juda ko‘p miqdordagi
 **uch yilgacha** muayyan huquqdan mahrum qilib, bazaviy hisoblash miqdorining **uch yuz baravaridan olti yuz baravarigacha** miqdorda jarima yoki **to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
 Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda soliqlar va yig‘imlar tarzida davlatga yetkazilgan zararning o‘rnini ixtiyoriy ravishda qoplagan, tadbirkorlik subyektining ro‘yxatdan o‘tkazilishini ta’minlagan va zarur bo‘lgan ruxsat beruvchi hujjatlarni rasmiylashtirgan bo‘lsa, javobgarlikdan ozod etiladi.
+
+> Izoh (qonun matni emas): Davlat ro‘yxatidan o‘tmay tadbirkorlik qilib, juda ko‘p nazoratsiz daromad olish. Eslab qolish: 188 — ro‘yxatsiz, 190 — litsenziyasiz.
 
 ## 188¹-modda. Pul mablag‘larini va (yoki) boshqa mol-mulkni jalb etishga doir noqonuniy faoliyat
 
@@ -113,6 +119,8 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Foyda va’da qilib odamlardan qonunsiz pul yig‘ish, eski mijozga yangilarning puli bilan to‘lash. Eslab qolish: 188¹ — moliyaviy piramida.
+
 ## 189-modda. Savdo yoki xizmat ko‘rsatish qoidalarini buzish
 
 Tovarlar savdosi yoki xizmat ko‘rsatish qoidalarini juda ko‘p miqdordagi qiymatda buzish —
@@ -120,6 +128,8 @@ Tovarlar savdosi yoki xizmat ko‘rsatish qoidalarini juda ko‘p miqdordagi qiy
 bazaviy hisoblash miqdorining **uch yuz baravaridan olti yuz baravarigacha** miqdorda jarima yoki **ikki yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
 Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda savdo yoki xizmat ko‘rsatish qoidalari buzilishining oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.
+
+> Izoh (qonun matni emas): Savdo yoki xizmat ko‘rsatish qoidalarini juda ko‘p miqdordagi qiymatda buzish. Eslab qolish: Miqdor muhim: juda ko‘p.
 
 ## 190-modda. Faoliyat bilan litsenziyasiz yoki ruxsat etish xususiyatiga ega hujjatsiz yoxud xabarnoma yubormasdan shug‘ullanish
 
@@ -161,6 +171,8 @@ bazaviy hisoblash miqdorining **yuz baravari** miqdorida jarima yoki **uch yuz s
 
 Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda faoliyat bilan litsenziyasiz, shuningdek faoliyat (harakatlar) bilan ruxsat etish xususiyatiga ega hujjatsiz yoki xabarnoma yubormasdan shug‘ullanish oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Litsenziya, ruxsatnoma yoki xabarnoma talab qilinadigan ish bilan ularsiz shug‘ullanish. Eslab qolish: 188 — ro‘yxatsiz, 190 — litsenziyasiz.
+
 ## 191-modda. Qonunga xilof ravishda axborot to‘plash, uni oshkor qilish yoki undan foydalanish
 
 Sir tutiladigan fan-texnika, ishlab chiqarish, iqtisodiyot, savdoga oid yoki boshqa shu kabi axborotni egasining roziligisiz oshkor qilish yoki undan foydalanish maqsadida har qanday usulda to‘plash —
@@ -171,21 +183,25 @@ Sir tutiladigan fan-texnikaga, ishlab chiqarish, iqtisodiyot, savdoga oid va bos
 
 bazaviy hisoblash miqdorining **yuz baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **uch yuz soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoxud **ikki yildan uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Tijorat yoki ishlab chiqarish sirini egasining roziligisiz yig‘ish, oshkor qilish, ishlatish. Eslab qolish: 191 — firma siri.
+
 ## 192-modda. Raqobatchini obro‘sizlantirish
 
 Raqobatchini obro‘sizlantirish, ya’ni bosma yoki boshqacha usulda ko‘paytirilgan matnlarda yoki ommaviy axborot vositalari orqali xo‘jalik yurituvchi subyektning ishbilarmonlik nufuziga putur yetkazish maqsadida bila turib yolg‘on, noaniq yoki buzib ko‘rsatilgan ma’lumotlarni tarqatish —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatgacha** majburiy jamoat ishlari yoxud **uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Raqobatchining obro‘sini tushirish uchun bila turib yolg‘on ma’lumot tarqatish. Eslab qolish: 139 — odamga tuhmat, 192 — firmaga.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 186¹ | Etil spirtini, alkogolli va tamaki mahsulotlarini, shuningdek tamakini hamda nikotinni iste’mol qilish moslamalarini qonunga xilof ravishda muomalaga kiritish yoki ishlab chiqarish |
-| 186² | Chigitdan olinadigan mahsulotni qonunga xilof ravishda ishlab chiqarish yoki muomalaga kiritish |
-| 188 | Noqonuniy tadbirkorlik faoliyati |
-| 188¹ | Pul mablag‘larini va (yoki) boshqa mol-mulkni jalb etishga doir noqonuniy faoliyat |
-| 189 | Savdo yoki xizmat ko‘rsatish qoidalarini buzish |
-| 190 | Faoliyat bilan litsenziyasiz yoki ruxsat etish xususiyatiga ega hujjatsiz yoxud xabarnoma yubormasdan shug‘ullanish |
-| 191 | Qonunga xilof ravishda axborot to‘plash, uni oshkor qilish yoki undan foydalanish |
-| 192 | Raqobatchini obro‘sizlantirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 186¹ | Etil spirtini, alkogolli va tamaki mahsulotlarini, shuningdek tamakini hamda nikotinni iste’mol qilish moslamalarini qonunga xilof ravishda muomalaga kiritish yoki ishlab chiqarish | 186¹ — aroq va tamaki, 186² — chigit |
+| 186² | Chigitdan olinadigan mahsulotni qonunga xilof ravishda ishlab chiqarish yoki muomalaga kiritish | 186¹ — aroq va tamaki, 186² — chigit |
+| 188 | Noqonuniy tadbirkorlik faoliyati | 188 — ro‘yxatsiz, 190 — litsenziyasiz |
+| 188¹ | Pul mablag‘larini va (yoki) boshqa mol-mulkni jalb etishga doir noqonuniy faoliyat | 188¹ — moliyaviy piramida |
+| 189 | Savdo yoki xizmat ko‘rsatish qoidalarini buzish | Miqdor muhim: juda ko‘p |
+| 190 | Faoliyat bilan litsenziyasiz yoki ruxsat etish xususiyatiga ega hujjatsiz yoxud xabarnoma yubormasdan shug‘ullanish | 188 — ro‘yxatsiz, 190 — litsenziyasiz |
+| 191 | Qonunga xilof ravishda axborot to‘plash, uni oshkor qilish yoki undan foydalanish | 191 — firma siri |
+| 192 | Raqobatchini obro‘sizlantirish | 139 — odamga tuhmat, 192 — firmaga |

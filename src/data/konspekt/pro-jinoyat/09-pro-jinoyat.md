@@ -17,11 +17,13 @@ Qilmishda ushbu Kodeksda nazarda tutilgan alomatlar rasmiy jihatdan mavjud bo‘
 
 Quyidagi holatlar, ya’ni kam ahamiyatli qilmishlar; zaruriy mudofaa; oxirgi zarurat; ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash chog‘ida zarar yetkazish; buyruqni yoki boshqacha tarzdagi vazifani bajarish; kasb yoki xo‘jalik faoliyati bilan bog‘liq bo‘lgan asosli tavakkalchilik; jismoniy yoki ruhiy majburlash yoxud qo‘rqitish natijasida qilmish sodir etish jinoyatni istisno qiluvchi holatlar **deb topiladi**.
 
+> Izoh (qonun matni emas): Tashqaridan jinoyatga o‘xshaydi, lekin ijtimoiy xavfli, g‘ayriqonuniy yoki aybli bo‘lmagan qilmish jinoyat emas. Bunday holatlar 36–41¹-moddalarda. Eslab qolish: 35 — eshik, 36–41¹ — xonalar.
+
 ## 36-modda. Kam ahamiyatli qilmishlar
 
 Garchi ushbu Kodeksda jinoyat sifatida nazarda tutilgan qilmishning alomatlari mavjud bo‘lsa-da, o‘zining kam ahamiyatliligi tufayli ijtimoiy xavfli bo‘lmagan harakat yoki harakatsizlik jinoyat deb topilmaydi.
 
-> Izoh (qonun matni emas): Kam ahamiyatli qilmish jinoyat emas. Eslab qolish: 36 — arzimas.
+> Izoh (qonun matni emas): Belgilari jinoyatga o‘xshasa ham, juda arzimas bo‘lib xavf tug‘dirmasa, jinoyat hisoblanmaydi. Eslab qolish: Arzimas — jinoyat emas.
 
 ## 37-modda. Zaruriy mudofaa
 
@@ -33,7 +35,7 @@ Boshqa shaxslarga yoki hokimiyat organlariga yordam so‘rab murojaat qilish yox
 
 Zarar yetkazish maqsadida qasddan hujum qilish istagini qo‘zg‘atish zaruriy mudofaa deb topilmaydi.
 
-> Izoh (qonun matni emas): Zaruriy mudofaa. Eslab qolish: 37 — o‘zimni himoya qildim.
+> Izoh (qonun matni emas): O‘zini, boshqani yoki jamiyatni qonunga xilof tajovuzdan himoya qilib, tajovuzchiga zarar yetkazish jinoyat emas. Himoya tajovuzga butunlay mos kelmasa, chegaradan chiqqan bo‘ladi. Eslab qolish: Zarar — hujum qilganga.
 
 ## 38-modda. Oxirgi zarurat
 
@@ -45,7 +47,7 @@ Agar boshqa vositalar orqali xavfning oldini olish mumkin bo‘lsa yoki keltiril
 
 Oxirgi zarurat holatida sodir etilgan qilmishning qonuniyligini baholashda oldi olinishi lozim bo‘lgan xavfning xususiyati va xavflilik darajasi, shunday xavfning haqiqatan mavjud yoki mavjud emasligi va yuz berish vaqtining yaqinligi, xavfni qaytaruvchi shaxsning mavjud imkoniyatlari, vujudga kelgan vaziyatdagi ruhiy holati va ishning boshqa holatlari hisobga olinadi.
 
-> Izoh (qonun matni emas): Oxirgi zarurat: xavfni qaytarish uchun kichikroq zarar. Eslab qolish: 38 — eshikni buzib, odamni qutqardim.
+> Izoh (qonun matni emas): Xavfni boshqa yo‘l bilan qaytarib bo‘lmasa, kichikroq zarar yetkazib katta zararning oldini olish jinoyat emas. Eslab qolish: Eshikni buzib, odamni qutqardi: kichik zarar < katta zarar.
 
 ## 39-modda. Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash vaqtida zarar yetkazish
 
@@ -57,7 +59,7 @@ Ijtimoiy xavfli qilmishni sodir etgan shaxsni ushlash vaqtida unga yetkazilgan z
 
 Maxsus vakolatli shaxslar bilan bir qatorda jabrlanuvchi va boshqa fuqarolar ham ijtimoiy xavfli qilmishni sodir etgan shaxsni ushlash **huquqiga egadirlar**.
 
-> Izoh (qonun matni emas): Jinoyatchini ushlashda zarar yetkazish. Eslab qolish: 39 — ushlash.
+> Izoh (qonun matni emas): Jinoyatchini hokimiyatga topshirish uchun ushlashda unga zarar yetkazish jinoyat emas, agar zarur choradan oshmasa. Eslab qolish: 37 — himoya, 39 — ushlash.
 
 ## 40-modda. Buyruq yoki boshqa vazifani ijro etish
 
@@ -67,7 +69,7 @@ Jinoiyligi oldindan ayon bo‘lgan buyruq yoki boshqa farmoyishni bajarib, jinoy
 
 G‘ayriqonuniy ravishda berilgan buyruq yoki farmoyishni yoxud mansab vazifasini bajarmagan yoki buzgan shaxs javobgarlikka tortilmaydi. Shaxsning amalda sodir etgan qilmishida boshqa bir jinoyat tarkibining barcha alomatlari mavjud bo‘lsagina, u javobgarlikka tortiladi.
 
-> Izoh (qonun matni emas): Qonuniy buyruqni bajarish. Eslab qolish: 40 — buyruq.
+> Izoh (qonun matni emas): Qonuniy buyruqni bajarib zarar yetkazgan odam javobgar emas. Jinoiyligi oldindan ayon buyruqni bajargan odam esa javob beradi. Eslab qolish: “Buyruq edi” — jinoiyligi ayon bo‘lsa, oqlamaydi.
 
 ## 41-modda. Kasb yoki xo‘jalik faoliyatiga bog‘liq asosli tavakkalchilik
 
@@ -81,7 +83,7 @@ Tavakkalchilik odamlarning halok bo‘lish xavfi, ekologiya halokati yoxud boshq
 
 Tadbirkorlik subyektlarining o‘zlariga ko‘rsatilgan xizmatlar, shu jumladan berilgan kreditlar yuzasidan banklar va boshqa moliya tashkilotlari oldidagi shartnoma majburiyatlarini tadbirkorlik tavakkalchiliklari hamda boshqa tijorat tavakkalchiliklari bilan bog‘liq holda bajarmaganligi banklar va boshqa moliya tashkilotlari xodimlarini jinoiy javobgarlikka tortish uchun asos bo‘lmaydi.
 
-> Izoh (qonun matni emas): Asosli kasbiy tavakkalchilik. Eslab qolish: 41 — tavakkal.
+> Izoh (qonun matni emas): Foydali maqsad uchun kasbiy tavakkal jinoyat emas, agar boshqa yo‘l bo‘lmagan va ehtiyot choralari ko‘rilgan bo‘lsa. Eslab qolish: Tavakkal = foyda + boshqa yo‘l yo‘q + ehtiyot.
 
 ## 41¹-modda. Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish
 
@@ -89,15 +91,17 @@ Jismoniy yoki ruhiy majburlash yoxud shunday majburlashni qo‘llash bilan qo‘
 
 Ushbu Kodeks bilan qo‘riqlanadigan huquq va manfaatlarga jismoniy yoki ruhiy majburlash yoxud shunday majburlashni qo‘llash bilan qo‘rqitish natijasida zarar yetkazganlik uchun jinoiy javobgarlik to‘g‘risidagi masala, agar bunday majburlash yoki qo‘rqitish oqibatida shaxs o‘z harakatlarini (harakatsizligini) boshqarish imkoniyatini saqlab qolgan bo‘lsa, ushbu Kodeks 38-moddasining qoidalari inobatga olingan holda hal etiladi.
 
+> Izoh (qonun matni emas): Majburlash yoki qo‘rqitish tufayli o‘z harakatini boshqara olmagan odamning zarar yetkazishi jinoyat hisoblanmaydi. Eslab qolish: Qo‘li o‘ziniki emas edi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 35 | Qilmishning jinoiyligini istisno qiladigan holatlar tushunchasi |  |
-| 36 | Kam ahamiyatli qilmish jinoyat emas | 36 — arzimas |
-| 37 | Zaruriy mudofaa | 37 — o‘zimni himoya qildim |
-| 38 | Oxirgi zarurat: xavfni qaytarish uchun kichikroq zarar | 38 — eshikni buzib, odamni qutqardim |
-| 39 | Jinoyatchini ushlashda zarar yetkazish | 39 — ushlash |
-| 40 | Qonuniy buyruqni bajarish | 40 — buyruq |
-| 41 | Asosli kasbiy tavakkalchilik | 41 — tavakkal |
-| 41¹ | Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish |  |
+| 35 | Qilmishning jinoiyligini istisno qiladigan holatlar tushunchasi | 35 — eshik, 36–41¹ — xonalar |
+| 36 | Kam ahamiyatli qilmishlar | Arzimas — jinoyat emas |
+| 37 | Zaruriy mudofaa | Zarar — hujum qilganga |
+| 38 | Oxirgi zarurat | Eshikni buzib, odamni qutqardi: kichik zarar < katta zarar |
+| 39 | Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash vaqtida zarar yetkazish | 37 — himoya, 39 — ushlash |
+| 40 | Buyruq yoki boshqa vazifani ijro etish | “Buyruq edi” — jinoiyligi ayon bo‘lsa, oqlamaydi |
+| 41 | Kasb yoki xo‘jalik faoliyatiga bog‘liq asosli tavakkalchilik | Tavakkal = foyda + boshqa yo‘l yo‘q + ehtiyot |
+| 41¹ | Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish | Qo‘li o‘ziniki emas edi |

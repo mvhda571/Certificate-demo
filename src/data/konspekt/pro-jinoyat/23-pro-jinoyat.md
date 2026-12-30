@@ -17,6 +17,8 @@ V bob. Oilaga, yoshlarga va axloqqa qarshi jinoyatlar. Bu mavzuda 11 ta modda bo
 
 **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **ikki yilgacha** axloq tuzatish ishlari yoki **ikki yildan to‘rt yilgacha** ozodlikni cheklash yoxud **ikki yildan to‘rt yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): 16–18 yoshli shaxs bilan pul yoki boshqa manfaat evaziga jinsiy aloqa. Eslab qolish: 128 — 16 gacha, 128¹ — 16–18, pul evaziga.
+
 ## 129-modda. O‘n olti yoshga to‘lmagan shaxsga nisbatan uyatsiz-buzuq harakatlar qilish
 
 **O‘n olti yoshga** to‘lmagan shaxsga nisbatan zo‘rlik ishlatmay uyatsiz-buzuq harakatlar sodir etish, —
@@ -49,6 +51,8 @@ O‘sha harakatlar zo‘rlik ishlatib yoki qo‘rqitib sodir etilgan bo‘lsa, �
 
 **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): 16 yoshga to‘lmagan shaxsga nisbatan zo‘rliksiz uyatsiz-buzuq harakatlar qilish. Eslab qolish: Tegmasa ham jinoyat bo‘lishi mumkin.
+
 ## 129¹-modda. Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni saqlash, tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish
 
 Voyaga yetmagan shaxs tavsiflanganligi yoki tasvirlanganligi aybdorga ayon bo‘lgan pornografik mahsulotni tarqatish maqsadida saqlash, shunday harakatlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -58,6 +62,8 @@ bazaviy hisoblash miqdorining **yuz baravaridan olti yuz baravarigacha** miqdord
 Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni tarqatish, reklama qilish, namoyish etish maqsadida O‘zbekiston Respublikasi hududiga olib kirish, xuddi shuningdek uni tayyorlash, tarqatish, reklama qilish, namoyish etish yoxud voyaga yetmagan shaxsni pornografik xususiyatga ega harakatlarning ijrochisi sifatida jalb etish, —
 
 **besh yildan yetti yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Voyaga yetmagan tasvirlangan pornografik mahsulotni saqlash, tayyorlash yoki tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 130 — umumiy, 129¹ — bola tasvirlangan.
 
 ## 130-modda. Pornografik mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish
 
@@ -73,6 +79,8 @@ b) bir guruh shaxslar tomonidan oldindan til biriktirib sodir etilgan bo‘lsa, 
 
 **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Pornografik mahsulotni tarqatish uchun tayyorlash, olib kirish, tarqatish yoki namoyish etish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 130 — umumiy, 129¹ — bola tasvirlangan.
+
 ## 130¹-modda. Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish
 
 Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tarqatish, reklama qilish, namoyish etish maqsadida tayyorlash yoki O‘zbekiston Respublikasi hududiga olib kirish, xuddi shuningdek uni reklama qilish, namoyish etish, tarqatish, shu jumladan ommaviy axborot vositalarida, telekommunikatsiya tarmoqlarida yoki Internet jahon axborot tarmog‘ida reklama qilish, namoyish etish, tarqatish, shunday harakatlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -86,6 +94,8 @@ a) takroran yoki xavfli retsidivist tomonidan;
 b) bir guruh shaxslar tomonidan oldindan til biriktirib sodir etilgan bo‘lsa, —
 
 **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Tazyiq, zo‘ravonlik yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash va tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 130 — uyatsizlik, 130¹ — shafqatsizlik.
 
 ## 131-modda. Qo‘shmachilik qilish yoki fohishaxona saqlash
 
@@ -111,6 +121,8 @@ v) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): G‘arazli niyatda qo‘shmachilik qilish yoki fohishaxona tashkil etish, saqlash. Eslab qolish: 131 — tashkilotchi javob beradi.
+
 ## 132-modda. Moddiy madaniy meros obyektlarini nobud qilish, buzish yoki ularga shikast yetkazish
 
 Davlat muhofazasiga olingan moddiy madaniy meros obyektlarini nobud qilish, buzish yoki ularga shikast yetkazish ancha miqdorda zarar yetkazilishiga sabab bo‘lsa, —
@@ -133,6 +145,8 @@ O‘sha harakatlar juda ko‘p miqdorda zarar yetkazgan holda sodir etilgan bo�
 
 Yetkazilgan moddiy zarar uch karra miqdorida qoplangan taqdirda, ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Davlat muhofazasidagi tarixiy-madaniy obyektni buzish yoki unga ancha miqdorda zarar yetkazish. Zarar 3 karra qoplansa, ozodlikdan mahrum qilinmaydi. Eslab qolish: Obida: 3 karra to‘la.
+
 ## 133-modda. Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish
 
 Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilishning belgilangan shartlarini va (yoki) tartibini buzish, bundan ushbu Kodeksning 115¹, 133¹, 133²-moddalarida nazarda tutilgan hollar mustasno, xuddi shuningdek vafot etgan odamning a’zolarini yoki to‘qimalarini u tirikligida uning roziligini olmay turib, ilmiy yoki ta’lim maqsadlarida buzilmaydigan holda saqlash (konservatsiya) uchun olish, —
@@ -151,6 +165,8 @@ g) shaxs tomonidan o‘z xizmat mavqeyidan foydalangan holda sodir etilgan bo‘
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoki **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Inson a’zolarini olish va transplantatsiya qilish tartibini buzish. Eslab qolish: 133 — tartib, 133¹ — savdo, 133² — chet elga.
+
 ## 133¹-modda. Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi
 
 Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi, —
@@ -165,11 +181,15 @@ b) bir guruh shaxslar tomonidan oldindan til biriktirib sodir etilgan bo‘lsa, 
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Inson a’zosi yoki to‘qimasini sotish va sotib olish. Eslab qolish: 133 — tartib, 133¹ — savdo, 133² — chet elga.
+
 ## 133²-modda. Insonning transplantatsiya qilinadigan a’zolarini va (yoki) to‘qimalarini O‘zbekiston Respublikasidan tashqariga olib chiqish
 
 Insonning transplantatsiya qilinadigan a’zolarini va (yoki) to‘qimalarini O‘zbekiston Respublikasidan tashqariga olib chiqish, —
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **bir yildan uch yilgacha** muayyan huquqdan mahrum etib, **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Transplantatsiya uchun inson a’zosini O‘zbekistondan olib chiqish. Eslab qolish: 133 — tartib, 133¹ — savdo, 133² — chet elga.
 
 ## 134-modda. Qabrni tahqirlash
 
@@ -177,18 +197,20 @@ Qabrni yoki murdani tahqirlash, shuningdek murdadagi, qabr ustidagi yoki ichidag
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari yoki **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Qabrni yoki murdani tahqirlash, qabrdagi yoki murdadagi narsani olish. Eslab qolish: Marhumning ham hurmati bor.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 128¹ | O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish |
-| 129 | O‘n olti yoshga to‘lmagan shaxsga nisbatan uyatsiz-buzuq harakatlar qilish |
-| 129¹ | Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni saqlash, tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish |
-| 130 | Pornografik mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish |
-| 130¹ | Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish |
-| 131 | Qo‘shmachilik qilish yoki fohishaxona saqlash |
-| 132 | Moddiy madaniy meros obyektlarini nobud qilish, buzish yoki ularga shikast yetkazish |
-| 133 | Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish |
-| 133¹ | Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi |
-| 133² | Insonning transplantatsiya qilinadigan a’zolarini va (yoki) to‘qimalarini O‘zbekiston Respublikasidan tashqariga olib chiqish |
-| 134 | Qabrni tahqirlash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 128¹ | O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish | 128 — 16 gacha, 128¹ — 16–18, pul evaziga |
+| 129 | O‘n olti yoshga to‘lmagan shaxsga nisbatan uyatsiz-buzuq harakatlar qilish | Tegmasa ham jinoyat bo‘lishi mumkin |
+| 129¹ | Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni saqlash, tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish | 130 — umumiy, 129¹ — bola tasvirlangan |
+| 130 | Pornografik mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish | 130 — umumiy, 129¹ — bola tasvirlangan |
+| 130¹ | Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish | 130 — uyatsizlik, 130¹ — shafqatsizlik |
+| 131 | Qo‘shmachilik qilish yoki fohishaxona saqlash | 131 — tashkilotchi javob beradi |
+| 132 | Moddiy madaniy meros obyektlarini nobud qilish, buzish yoki ularga shikast yetkazish | Obida: 3 karra to‘la |
+| 133 | Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish | 133 — tartib, 133¹ — savdo, 133² — chet elga |
+| 133¹ | Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi | 133 — tartib, 133¹ — savdo, 133² — chet elga |
+| 133² | Insonning transplantatsiya qilinadigan a’zolarini va (yoki) to‘qimalarini O‘zbekiston Respublikasidan tashqariga olib chiqish | 133 — tartib, 133¹ — savdo, 133² — chet elga |
+| 134 | Qabrni tahqirlash | Marhumning ham hurmati bor |

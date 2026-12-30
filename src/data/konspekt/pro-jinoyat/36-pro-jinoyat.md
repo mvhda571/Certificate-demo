@@ -25,6 +25,8 @@ b) ma’muriy nazorat ozodlikdan mahrum qilish joylaridan ozod qilish vaqtida sh
 
 **ikki yildan to‘rt yilgacha** ozodlikni cheklash yoxud **ikki yildan to‘rt yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Qamoqdan chiqqan va nazoratga olingan shaxsning nazorat qoidalarini buzishi. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: Nazorat ostida qochma.
+
 ## 227-modda. Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish
 
 Korxonalar, muassasalar, tashkilotlarning qat’iy hisobidagi hujjatlar, shtamplar, muhrlar, blankalarni, shuningdek avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, xuddi shuningdek ularni nobud qilish, ularga shikast yetkazish, ularni yashirish g‘arazgo‘ylik yoki boshqa past niyatlarda sodir etilgan bo‘lsa.
@@ -38,6 +40,8 @@ a) pasport yoki identifikatsiyalovchi ID-karta, harbiy bilet yoki boshqa muhim s
 b) og‘ir oqibatlarga sabab bo‘lsa, —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoxud **ikki yildan uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Muhr, blanka, hujjat yoki avtomobil raqamini egallash, yo‘q qilish, yashirish. Pasportni egallash ham kiradi. Eslab qolish: 227 — oldi, 228 — soxtasini yasadi.
 
 ## 227¹-modda. Avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini yoki identifikatsiya raqamlarini qonunga xilof ravishda tayyorlash, o‘tkazish yoki ulardan foydalanish, shuningdek ularni qalbakilashtirish
 
@@ -57,6 +61,8 @@ b) bir guruh shaxslar tomonidan oldindan til biriktirib sodir etilgan bo‘lsa, 
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoki **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Avtomobil davlat raqami yoki kuzov, dvigatel raqamini qonunsiz tayyorlash va ishlatish. Eslab qolish: 227¹ — mashina raqami.
+
 ## 228-modda. Hujjatlar, shtamplar, muhrlar, blankalar tayyorlash, ularni qalbakilashtirish, sotish yoki ulardan foydalanish
 
 Soxtalashtiruvchining o‘zi yoki boshqa shaxs foydalanishi maqsadida muayyan huquq beradigan yoki muayyan majburiyatdan ozod etadigan rasmiy hujjatlar tayyorlashi yoki rasmiy hujjatlarni qalbakilashtirishi yoxud bunday hujjatlarni sotishi, shunday maqsadlarda korxona, muassasa yoki tashkilotning qalbaki shtamplari, muhrlari, blankalarini tayyorlash yoxud sotish —
@@ -75,7 +81,7 @@ Hujjatning qalbaki ekanligini bila turib, undan foydalanish —
 
 bazaviy hisoblash miqdorining **yigirma besh baravaridan ellik baravarigacha** miqdorda jarima yoki **uch yuz soatgacha** majburiy jamoat ishlari yoki **ikki yilgacha** axloq tuzatish ishlari yoxud **ikki yilgacha** ozodlikni cheklash yoki **ikki yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Hujjat va muhrni qalbakilashtirish. Eslab qolish: 228 — qalbaki.
+> Izoh (qonun matni emas): Rasmiy hujjat, muhr yoki blankani soxtalashtirish, sotish, soxtaligini bila turib foydalanish. Eslab qolish: 227 — oldi, 228 — soxtasini yasadi.
 
 ## 228¹-modda. Davlat proba tamg‘alarini tayyorlash va ulardan foydalanish qoidalarini buzish
 
@@ -90,6 +96,8 @@ a) takroran;
 b) bir guruh shaxslar tomonidan oldindan til biriktirib sodir etilgan bo‘lsa, —
 
 **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **ikki yildan uch yilgacha** axloq tuzatish ishlari yoxud **bir yildan uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Qimmatbaho metalldagi davlat proba tamg‘asini soxtalashtirish yoki qonunsiz ishlatish. Eslab qolish: Oltindagi raqam — proba.
 
 ## 228²-modda. Avtomototransport vositalari, shahar elektr transporti vositalari haydovchilarini va traktorchi-mashinistlarni tayyorlash hamda qayta tayyorlash, shuningdek imtihonlar o‘tkazish va guvohnomalar berish tartibini buzish
 
@@ -111,11 +119,15 @@ v) og‘ir oqibatlar kelib chiqishiga sabab bo‘lsa, —
 
 bazaviy hisoblash miqdorining **uch yuz baravaridan olti yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** muayyan huquqdan mahrum qilib, **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Haydovchi o‘qishni tugatmagan bo‘lsa ham unga guvohnoma yoki haydovchilik huquqini berish. Eslab qolish: O‘qimagan haydovchiga hujjat.
+
 ## 229-modda. O‘zboshimchalik
 
 O‘zboshimchalik, ya’ni haqiqiy yoki faraz qilingan huquqlarni o‘zboshimchalik bilan amalga oshirish fuqarolarning huquqlari yoki qonun bilan qo‘riqlanadigan manfaatlariga yoxud davlat yoki jamoat manfaatlariga ko‘p miqdorda zarar yoki jiddiy ziyon yetkazilishiga sabab bo‘lsa, —
 
 bazaviy hisoblash miqdorining **ellik baravarigacha** miqdorda jarima yoki **uch yuz soatgacha** majburiy jamoat ishlari yoxud **ikki yilgacha** axloq tuzatish ishlari bilan jazolanadi.
+
+> Izoh (qonun matni emas): O‘z huquqini (haqiqiy yoki faraz qilingan) qonuniy yo‘l bilan emas, o‘zboshimcha amalga oshirib, ko‘p zarar yetkazish. Eslab qolish: Sudga bormay, o‘zi “hal qildi”.
 
 ## 229¹-modda. Yer uchastkalarini o‘zboshimchalik bilan egallab olish
 
@@ -129,6 +141,8 @@ bazaviy hisoblash miqdorining **to‘rt yuz baravaridan olti yuz baravarigacha**
 
 Birinchi marta jinoyat sodir etgan shaxsga nisbatan, agar u o‘zboshimchalik bilan egallangan yer uchastkasining qaytarilishini jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda ta’minlasa hamda o‘zboshimchalik bilan egallab olishning oqibatlarini bartaraf etsa, ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Yer uchastkasini o‘zboshimcha egallash. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 229¹ — yer egalladi.
+
 ## 229²-modda. Diniy ta’limotdan saboq berish tartibini buzish
 
 Maxsus diniy ma’lumoti bo‘lmay turib va diniy tashkilot boshqaruvi markaziy organining ruxsatisiz diniy ta’limotdan saboq berish, xuddi shuningdek xususiy tartibda diniy ta’limotdan saboq berish, shunday harakatlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -138,6 +152,8 @@ bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda j
 Maxsus diniy ma’lumoti bo‘lmay turib va diniy tashkilot boshqaruvi markaziy organining ruxsatisiz voyaga yetmagan shaxsga diniy ta’limotdan saboq berish, xuddi shuningdek voyaga yetmagan shaxsga xususiy tartibda diniy ta’limotdan saboq berish, —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **uch yilgacha** axloq tuzatish ishlari yoxud **bir yildan uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Maxsus diniy ma’lumotsiz va ruxsatsiz yoki xususiy tartibda diniy ta’limot o‘rgatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: Ruxsatsiz diniy dars.
 
 ## 229³-modda. Shaharsozlik to‘g‘risidagi qonunchilikni buzish
 
@@ -167,6 +183,8 @@ Ushbu moddaning birinchi — beshinchi qismlarida nazarda tutilgan harakatlar od
 
 Ushbu moddaning uchinchi qismida nazarda tutilgan jinoyatni birinchi marta sodir etgan shaxs, agar u ko‘p kvartirali uylardagi tayanch konstruksiyalarning amalga oshirilgan o‘zgartirilishini yoki ularni rekonstruksiya qilish tufayli yo‘l qo‘yilgan buzilishlarni, shuningdek ularning oqibatlarini ixtiyoriy ravishda bartaraf etsa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Shaharsozlik qoidasini buzish: binoni foydalanishga qabul qilish tartibini buzish, ko‘p qavatli uyning tayanch konstruksiyasini qonunsiz o‘zgartirish va boshqalar. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: Tayanch devorni buzma.
+
 ## 229⁴-modda. Yer berish tartibini buzish
 
 Yer berish tartibini buzish, shunday harakat uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -185,6 +203,8 @@ g) davlat mulki bo‘lgan hamda aholining madaniy-maishiy ehtiyojlarini qondiris
 
 bazaviy hisoblash miqdorining **uch yuz baravaridan olti yuz baravarigacha** miqdorda jarima yoki **ikki yildan uch yilgacha** axloq tuzatish ishlari yoxud muayyan huquqdan mahrum qilib, **besh yildan yetti yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Yer berish tartibini buzish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 229⁴ — noto‘g‘ri berdi, 229⁵ — noqonuniy oldi.
+
 ## 229⁵-modda. Yer uchastkasini noqonuniy olib qo‘yish
 
 Yer uchastkasini noqonuniy olib qo‘yish shunday harakatlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -202,6 +222,8 @@ bazaviy hisoblash miqdorining **uch yuz baravaridan besh yuz baravarigacha** miq
 Xuddi shunday harakatlar ko‘pchilik uchun xavfli bo‘lgan usulda yoki juda ko‘p miqdorda zarar yetkazgan holda sodir etilgan bo‘lsa, —
 
 muayyan huquqdan mahrum etib **besh yildan sakkiz yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Yer uchastkasini egasidan noqonuniy olib qo‘yish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 229⁴ — noto‘g‘ri berdi, 229⁵ — noqonuniy oldi.
 
 ## 229⁶-modda. Sug‘oriladigan yer uchastkasiga yoki uning bir qismiga bo‘lgan huquqni sotish yoxud qonunga xilof ravishda boshqacha tarzda o‘zga shaxsga berish
 
@@ -233,20 +255,22 @@ muayyan huquqdan mahrum qilib, **sakkiz yildan o‘n yilgacha** ozodlikdan mahru
 
 Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan jinoyatni birinchi marta sodir etgan shaxsga nisbatan, agar u yer uchastkasining qaytarilishini hamda yerning qishloq xo‘jaligi oborotiga kiritilishini ta’minlasa, ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Sug‘oriladigan yerga huquqni sotish yoki qonunsiz boshqaga berish. Eslab qolish: 229⁶ — sug‘oriladigan yerni sotdi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 226 | Ma’muriy nazorat qoidalarini buzish |  |
-| 227 | Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish |  |
-| 227¹ | Avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini yoki identifikatsiya raqamlarini qonunga xilof ravishda tayyorlash, o‘tkazish yoki ulardan foydalanish, shuningdek ularni qalbakilashtirish |  |
-| 228 | Hujjat va muhrni qalbakilashtirish | 228 — qalbaki |
-| 228¹ | Davlat proba tamg‘alarini tayyorlash va ulardan foydalanish qoidalarini buzish |  |
-| 228² | Avtomototransport vositalari, shahar elektr transporti vositalari haydovchilarini va traktorchi-mashinistlarni tayyorlash hamda qayta tayyorlash, shuningdek imtihonlar o‘tkazish va guvohnomalar berish tartibini buzish |  |
-| 229 | O‘zboshimchalik |  |
-| 229¹ | Yer uchastkalarini o‘zboshimchalik bilan egallab olish |  |
-| 229² | Diniy ta’limotdan saboq berish tartibini buzish |  |
-| 229³ | Shaharsozlik to‘g‘risidagi qonunchilikni buzish |  |
-| 229⁴ | Yer berish tartibini buzish |  |
-| 229⁵ | Yer uchastkasini noqonuniy olib qo‘yish |  |
-| 229⁶ | Sug‘oriladigan yer uchastkasiga yoki uning bir qismiga bo‘lgan huquqni sotish yoxud qonunga xilof ravishda boshqacha tarzda o‘zga shaxsga berish |  |
+| 226 | Ma’muriy nazorat qoidalarini buzish | Nazorat ostida qochma |
+| 227 | Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish | 227 — oldi, 228 — soxtasini yasadi |
+| 227¹ | Avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini yoki identifikatsiya raqamlarini qonunga xilof ravishda tayyorlash, o‘tkazish yoki ulardan foydalanish, shuningdek ularni qalbakilashtirish | 227¹ — mashina raqami |
+| 228 | Hujjatlar, shtamplar, muhrlar, blankalar tayyorlash, ularni qalbakilashtirish, sotish yoki ulardan foydalanish | 227 — oldi, 228 — soxtasini yasadi |
+| 228¹ | Davlat proba tamg‘alarini tayyorlash va ulardan foydalanish qoidalarini buzish | Oltindagi raqam — proba |
+| 228² | Avtomototransport vositalari, shahar elektr transporti vositalari haydovchilarini va traktorchi-mashinistlarni tayyorlash hamda qayta tayyorlash, shuningdek imtihonlar o‘tkazish va guvohnomalar berish tartibini buzish | O‘qimagan haydovchiga hujjat |
+| 229 | O‘zboshimchalik | Sudga bormay, o‘zi “hal qildi” |
+| 229¹ | Yer uchastkalarini o‘zboshimchalik bilan egallab olish | 229¹ — yer egalladi |
+| 229² | Diniy ta’limotdan saboq berish tartibini buzish | Ruxsatsiz diniy dars |
+| 229³ | Shaharsozlik to‘g‘risidagi qonunchilikni buzish | Tayanch devorni buzma |
+| 229⁴ | Yer berish tartibini buzish | 229⁴ — noto‘g‘ri berdi, 229⁵ — noqonuniy oldi |
+| 229⁵ | Yer uchastkasini noqonuniy olib qo‘yish | 229⁴ — noto‘g‘ri berdi, 229⁵ — noqonuniy oldi |
+| 229⁶ | Sug‘oriladigan yer uchastkasiga yoki uning bir qismiga bo‘lgan huquqni sotish yoxud qonunga xilof ravishda boshqacha tarzda o‘zga shaxsga berish | 229⁶ — sug‘oriladigan yerni sotdi |

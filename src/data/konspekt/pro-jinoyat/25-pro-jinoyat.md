@@ -21,7 +21,7 @@ O‘sha harakatlar zo‘rlik ishlatib sodir etilgan bo‘lsa, —
 
 **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **ikki yildan uch yilgacha** axloq tuzatish ishlari yoxud **bir yildan uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Teng huquqlilikni buzish. Eslab qolish: 141 — kamsitish.
+> Izoh (qonun matni emas): Jinsi, millati, dini va boshqa belgilariga qarab huquqni cheklash yoki afzallik berish. Eslab qolish: Kamsitish ham, afzallik ham.
 
 ## 141¹-modda. Shaxsiy hayot daxlsizligini buzish
 
@@ -39,7 +39,7 @@ v) xavfli retsidivist tomonidan sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yuz baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Shaxsiy hayot sirini tarqatish. Eslab qolish: 141¹ — sirimni aytdi.
+> Izoh (qonun matni emas): Odamning shaxsiy yoki oilaviy sirini roziligisiz yig‘ish yoki tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 141¹ sir, 141² ma’lumot, 141³ yalang‘och tasvir.
 
 ## 141²-modda. Shaxsga doir ma’lumotlar to‘g‘risidagi qonunchilikni buzish
 
@@ -61,6 +61,8 @@ d) og‘ir oqibatlarga sabab bo‘lsa, —
 
 bazaviy hisoblash miqdorining **bir yuz ellik baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **ikki yildan uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Shaxsga doir ma’lumotlarni (ism, manzil, hujjat va boshqalar) qonunsiz yig‘ish, saqlash, tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 141¹ sir, 141² ma’lumot, 141³ yalang‘och tasvir.
+
 ## 141³-modda. Shaxsning sha’nini va qadr-qimmatini kamsituvchi hamda inson hayotining sir tutiladigan tomonlarini aks ettiruvchi ma’lumotlarni oshkor qilish
 
 Shaxs tanasining va (yoki) jinsiy a’zolarining yalang‘och holdagi foto- va (yoki) videotasvirini o‘z ichiga olgan axborotni uning roziligisiz tarqatish, shu jumladan ommaviy axborot vositalarida, telekommunikatsiya tarmoqlarida yoki Internet jahon axborot tarmog‘ida tarqatish yoxud bunday axborotni tarqatish bilan qo‘rqitish, —
@@ -77,17 +79,23 @@ v) **o‘n sakkiz yoshga** to‘lmaganligi aybdorga ayon bo‘lgan shaxsga nisba
 
 **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Odamning yalang‘och foto yoki videosini roziligisiz tarqatish, internetda ham. Eslab qolish: 141¹ sir, 141² ma’lumot, 141³ yalang‘och tasvir.
+
 ## 142-modda. Fuqarolarning turar joyi daxlsizligini buzish
 
 Turar joyga unda yashovchilarning erkiga xilof ravishda zo‘rlik ishlatib g‘ayriqonuniy bostirib kirish —
 
 **uch yilgacha** axloq tuzatish ishlari yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoki **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Birovning uyiga yashovchilar erkiga qarshi zo‘rlik bilan bostirib kirish. Eslab qolish: Uyim — qo‘rg‘onim.
+
 ## 143-modda. Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini buzish
 
 Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini qasddan buzish, shunday harakatlar uchun ma’muriy jazo qo‘llanilgandan keyin sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yigirma besh baravarigacha** miqdorda jarima yoki **uch yilgacha** muayyan huquqdan mahrum qilish yoki **uch yuz oltmish soatgacha** majburiy jamoat ishlari yoxud **uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
+
+> Izoh (qonun matni emas): Xat, telefon suhbati va boshqa xabarlar sirini qasddan buzish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: Birovning telefonini o‘qima.
 
 ## 144-modda. Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risidagi qonunchilikni buzish
 
@@ -98,6 +106,8 @@ bazaviy hisoblash miqdorining **yigirma besh baravarigacha** miqdorda jarima yok
 Jismoniy shaxsni, uning vakilini, ularning oila a’zolarini, yuridik shaxsni, uning vakilini va yuridik shaxs vakilining oila a’zolarini ular davlat organiga, davlat muassasasiga yoki fuqarolarning o‘zini o‘zi boshqarish organlariga murojaat qilganligi munosabati bilan yoxud bildirilgan fikri va murojaatidagi tanqid uchun, xuddi shuningdek boshqacha shaklda tanqid qilganligi uchun mansabdor shaxs tomonidan ta’qib etish, —
 
 bazaviy hisoblash miqdorining **yigirma besh baravaridan ellik baravarigacha** miqdorda jarima yoki **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **ikki yildan uch yilgacha** axloq tuzatish ishlari yoxud **bir yildan uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Fuqarolar murojaatini qonunsiz qabul qilmaslik, javob bermaslik, muddatini buzish. Murojaat qilgani uchun ta’qib qilish og‘irroq. Eslab qolish: Javob bermadi yoki o‘ch oldi.
 
 ## 145-modda. Vijdon erkinligini buzish
 
@@ -113,17 +123,23 @@ Fuqarolarning o‘z fuqarolik huquqlarini amalga oshirishlariga yoki fuqarolik b
 
 bazaviy hisoblash miqdorining **yetmish besh baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Diniy tashkilotning qonuniy faoliyatiga yoki marosimga to‘sqinlik qilish. Voyaga yetmagan bolani diniy tashkilotga jalb etish, uning yoki ota-onasining xohishiga zid dinga o‘qitish ham kiradi. Eslab qolish: Ikki tomonga ham: to‘sma, majburlama.
+
 ## 146-modda. Saylov yoki referendum tashkil qilish, ularni o‘tkazish to‘g‘risidagi qonunchilikni buzish
 
 Saylov yoki referendum tashkil qilish, ularni o‘tkazish vaqtida mansabdor shaxslar, siyosiy partiyalarning yoki fuqarolar o‘zini o‘zi boshqarish organlarining vakillari, tashabbuskor guruhlarning yoki saylov komissiyalarining yoxud referendum o‘tkazuvchi komissiyalarning a’zolari tomonidan ovoz berishning yashirinligini buzish, saylov yoki referendum hujjatlarini qalbakilashtirish, saylov (ovoz berish) byulletenlariga yoki imzo varaqalariga soxta yozuvlar kiritish, berilgan ovozlarni bila turib noto‘g‘ri sanash —
 
 bazaviy hisoblash miqdorining **yigirma besh baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Saylov yoki referendumda mansabdor va komissiya a’zolarining qonunni buzishi. Eslab qolish: 146 — tashkilotchi, 147 — to‘sqinlik qilgan.
+
 ## 147-modda. Saylov huquqining yoki ishonchli vakil vakolatlarining amalga oshirilishiga to‘sqinlik qilish
 
 Fuqarolarning deputat yoki O‘zbekiston Respublikasi Prezidentini saylash yoki saylanish, saylovoldi targ‘iboti olib borish huquqlarini, deputatlikka yoki O‘zbekiston Respublikasi Prezidentligiga nomzod shaxsning ishonchli vakillari o‘z vakolatlarini erkin amalga oshirishlariga, shuningdek fuqarolarning referendumda erkin ishtirok etishlariga zo‘rlik ishlatish, qo‘rqitish, aldash yoki og‘dirib olish yo‘li bilan to‘sqinlik qilish —
 
 **to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **uch yilgacha** axloq tuzatish ishlari yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Fuqaroning saylash, saylanish, targ‘ibot olib borish huquqiga to‘sqinlik qilish. Eslab qolish: 146 — tashkilotchi, 147 — to‘sqinlik qilgan.
 
 ## 148-modda. Mehnat qilish huquqini buzish
 
@@ -135,11 +151,15 @@ Ayolni homiladorligi yoki shaxsni yosh bolani parvarish qilayotganligini bila tu
 
 bazaviy hisoblash miqdorining **yigirma besh baravarigacha** miqdorda jarima yoki **uch yilgacha** muayyan huquqdan mahrum qilish yoxud **uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Bila turib qonunsiz ishdan bo‘shatish. Ayolni homiladorligi yoki bolasi borligi uchun ishga olmaslik yoki bo‘shatish ham kiradi. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 148 — ishdan haydash.
+
 ## 148¹-modda. Voyaga yetmagan shaxslarning mehnatidan foydalanishga yo‘l qo‘yilmasligi to‘g‘risidagi talablarni buzish
 
 Voyaga yetmagan shaxs mehnatidan uning sog‘lig‘iga, xavfsizligiga yoki axloq-odobiga ziyon yetkazishi mumkin bo‘lgan ishlarda foydalanish, xuddi shunday qilmish uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yigirma besh baravarigacha** miqdorda jarima yoki **uch yilgacha** muayyan huquqdan mahrum qilish yoxud **uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
+
+> Izoh (qonun matni emas): Bolani sog‘lig‘i, xavfsizligi yoki axloqiga zarar qiladigan ishda ishlatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 148¹ — bola mehnati.
 
 ## 148²-modda. Mehnatga ma’muriy tarzda majburlash
 
@@ -154,6 +174,8 @@ bazaviy hisoblash miqdorining **bir yuz ellik baravaridan ikki yuz baravarigacha
 Mehnatga biron-bir shaklda ma’muriy tarzda majburlash, bundan qonunda nazarda tutilgan hollar mustasno, ta’lim tashkilotining pedagog xodimiga nisbatan xuddi shunday qilmish uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **bir yuz ellik baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** muayyan huquqdan mahrum qilish yoxud **uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
+
+> Izoh (qonun matni emas): Qonunda ko‘rsatilmagan holda mehnatga ma’muriy tarzda majburlash. Bolani majburlash og‘irroq. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 148² — majburiy mehnat.
 
 ## 149-modda. Muallifning shaxsiy nomulkiy huquqlarini buzish
 
@@ -175,7 +197,7 @@ g) juda ko‘p miqdorda zarar yetkazgan holda sodir etilgan bo‘lsa, —
 
 Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda muallifning shaxsiy nomulkiy huquqlarini buzish oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.
 
-> Izoh (qonun matni emas): Mualliflik huquqini buzish. Eslab qolish: 149 — asarimni o‘ziniki qildi.
+> Izoh (qonun matni emas): Birovning asari yoki ixtirosini o‘ziniki qilib olish, hammualliflikka majburlash. Eslab qolish: 149 — “men yozdim”, 149¹ — ruxsatsiz foydalandi.
 
 ## 149¹-modda. Mualliflik huquqini va turdosh huquqlarni buzish
 
@@ -201,6 +223,8 @@ Yetkazilgan moddiy zararning o‘rni qoplangan taqdirda ozodlikni cheklash yoki 
 
 Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Asardan ruxsatsiz foydalanish, qaroqchi nusxa ko‘paytirish va tarqatish. Eslab qolish: 149 — “men yozdim”, 149¹ — ruxsatsiz foydalandi.
+
 ## 149²-modda. O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish
 
 O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish, shuningdek O‘zbekiston Respublikasida ro‘yxatdan o‘tkazilmagan tovar belgisiga, xizmat ko‘rsatish belgisiga, geografik ko‘rsatkichga va tovar kelib chiqqan joy nomiga nisbatan ogohlantiruvchi tamg‘adan qonunga xilof ravishda foydalanish ko‘p miqdorda zarar yetkazgan holda sodir etilgan bo‘lsa, —
@@ -223,6 +247,8 @@ Yetkazilgan moddiy zararning o‘rni qoplangan taqdirda ozodlikni cheklash yoki 
 
 Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Birovning tovar belgisi yoki unga o‘xshash belgidan qonunsiz foydalanish. Eslab qolish: 149² — soxta brend.
+
 ## 149³-modda. Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish
 
 Tegishli patentlangan ixtironi, foydali modelni, sanoat namunasini o‘z ichiga olgan mahsulotni yoki buyumni ruxsatsiz tayyorlash, qo‘llash, import qilish, sotishga taklif qilish, sotish, fuqarolik muomalasiga boshqa yo‘sinda kiritish yoki shu maqsadda saqlab turish, shuningdek ixtiro patenti bilan muhofaza qilinayotgan usulni qo‘llash yoxud bevosita ixtiro patenti bilan muhofaza qilinayotgan usul bilan tayyorlangan mahsulotni fuqarolik muomalasiga kiritish yoki shu maqsadda saqlab turish, muhofaza qilinadigan integral mikrosxema topologiyasini, shu topologiyali integral mikrosxemani yoki shunday integral mikrosxemani o‘z ichiga olgan buyumni ruxsatsiz qo‘llash, O‘zbekiston Respublikasiga olib kirish, sotuvga qo‘yish, sotish, takrorlash va boshqacha tarzda fuqarolik muomalasiga kiritish, patentlangan seleksiya yutug‘ini ruxsatsiz yetishtirish va takror yetishtirish (ko‘paytirish), nav yoki nasllilik konditsiyalariga yetkazish, seleksiya yutug‘idan ruxsatsiz foydalangan holda yaratilgan mahsulotni sotishga taklif etish, sotish, O‘zbekiston Respublikasiga olib kirish, O‘zbekiston Respublikasidan olib chiqish va boshqacha tarzda fuqarolik muomalasiga kiritish yoki saqlash ko‘p miqdorda zarar yetkazgan holda sodir etilgan bo‘lsa, —
@@ -243,24 +269,26 @@ bazaviy hisoblash miqdorining **yetmish besh baravaridan yuz baravarigacha** miq
 
 Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran **o‘ttiz kunlik** muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Patentlangan ixtiro, model yoki namunani ruxsatsiz tayyorlash va sotish. Eslab qolish: 149³ — patent.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 141 | Teng huquqlilikni buzish | 141 — kamsitish |
-| 141¹ | Shaxsiy hayot sirini tarqatish | 141¹ — sirimni aytdi |
-| 141² | Shaxsga doir ma’lumotlar to‘g‘risidagi qonunchilikni buzish |  |
-| 141³ | Shaxsning sha’nini va qadr-qimmatini kamsituvchi hamda inson hayotining sir tutiladigan tomonlarini aks ettiruvchi ma’lumotlarni oshkor qilish |  |
-| 142 | Fuqarolarning turar joyi daxlsizligini buzish |  |
-| 143 | Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini buzish |  |
-| 144 | Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risidagi qonunchilikni buzish |  |
-| 145 | Vijdon erkinligini buzish |  |
-| 146 | Saylov yoki referendum tashkil qilish, ularni o‘tkazish to‘g‘risidagi qonunchilikni buzish |  |
-| 147 | Saylov huquqining yoki ishonchli vakil vakolatlarining amalga oshirilishiga to‘sqinlik qilish |  |
-| 148 | Mehnat qilish huquqini buzish |  |
-| 148¹ | Voyaga yetmagan shaxslarning mehnatidan foydalanishga yo‘l qo‘yilmasligi to‘g‘risidagi talablarni buzish |  |
-| 148² | Mehnatga ma’muriy tarzda majburlash |  |
-| 149 | Mualliflik huquqini buzish | 149 — asarimni o‘ziniki qildi |
-| 149¹ | Mualliflik huquqini va turdosh huquqlarni buzish |  |
-| 149² | O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish |  |
-| 149³ | Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish |  |
+| 141 | Fuqarolarning teng huquqliligini buzish | Kamsitish ham, afzallik ham |
+| 141¹ | Shaxsiy hayot daxlsizligini buzish | 141¹ sir, 141² ma’lumot, 141³ yalang‘och tasvir |
+| 141² | Shaxsga doir ma’lumotlar to‘g‘risidagi qonunchilikni buzish | 141¹ sir, 141² ma’lumot, 141³ yalang‘och tasvir |
+| 141³ | Shaxsning sha’nini va qadr-qimmatini kamsituvchi hamda inson hayotining sir tutiladigan tomonlarini aks ettiruvchi ma’lumotlarni oshkor qilish | 141¹ sir, 141² ma’lumot, 141³ yalang‘och tasvir |
+| 142 | Fuqarolarning turar joyi daxlsizligini buzish | Uyim — qo‘rg‘onim |
+| 143 | Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini buzish | Birovning telefonini o‘qima |
+| 144 | Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risidagi qonunchilikni buzish | Javob bermadi yoki o‘ch oldi |
+| 145 | Vijdon erkinligini buzish | Ikki tomonga ham: to‘sma, majburlama |
+| 146 | Saylov yoki referendum tashkil qilish, ularni o‘tkazish to‘g‘risidagi qonunchilikni buzish | 146 — tashkilotchi, 147 — to‘sqinlik qilgan |
+| 147 | Saylov huquqining yoki ishonchli vakil vakolatlarining amalga oshirilishiga to‘sqinlik qilish | 146 — tashkilotchi, 147 — to‘sqinlik qilgan |
+| 148 | Mehnat qilish huquqini buzish | 148 — ishdan haydash |
+| 148¹ | Voyaga yetmagan shaxslarning mehnatidan foydalanishga yo‘l qo‘yilmasligi to‘g‘risidagi talablarni buzish | 148¹ — bola mehnati |
+| 148² | Mehnatga ma’muriy tarzda majburlash | 148² — majburiy mehnat |
+| 149 | Muallifning shaxsiy nomulkiy huquqlarini buzish | 149 — “men yozdim”, 149¹ — ruxsatsiz foydalandi |
+| 149¹ | Mualliflik huquqini va turdosh huquqlarni buzish | 149 — “men yozdim”, 149¹ — ruxsatsiz foydalandi |
+| 149² | O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish | 149² — soxta brend |
+| 149³ | Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish | 149³ — patent |

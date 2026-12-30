@@ -17,7 +17,7 @@ Urushni targ‘ib qilish, ya’ni bir mamlakatni ikkinchi mamlakatga nisbatan qo
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Urushni targ‘ib qilish. Eslab qolish: 150 targ‘ib, 151 boshlash.
+> Izoh (qonun matni emas): Bir mamlakatni ikkinchisiga qarshi qo‘zg‘atadigan qarash va chaqiriqlar tarqatish. Eslab qolish: 150 — gapirdi, 151 — boshladi.
 
 ## 151-modda. Agressiya
 
@@ -29,7 +29,7 @@ Bosqinchilik urushini boshlash va uni olib borish —
 
 **o‘n besh yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Agressiya. Eslab qolish: 150 targ‘ib, 151 boshlash.
+> Izoh (qonun matni emas): Bosqinchilik urushini rejalashtirish, tayyorlash yoki olib borish. Eslab qolish: 150 — gapirdi, 151 — boshladi.
 
 ## 152-modda. Urushning qonun va udumlarini buzish
 
@@ -37,13 +37,15 @@ Tinch aholini yoki harbiy asirlarni qiynash, jismonan qirib yuborish, tinch ahol
 
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Urush paytida tinch aholi va asirlarni qiynash, taqiqlangan vositalarni qo‘llash, shaharlarni vayron qilish. Eslab qolish: Urushning ham qoidasi bor.
+
 ## 153-modda. Genotsid
 
 Genotsid, ya’ni milliy, etnik, irqiy yoki diniy mansubligiga qarab, bir guruh shaxsning jismonan to‘la yoki qisman qirilib ketishiga olib keladigan turmush sharoitini qasddan yaratish, bunday shaxslarni jismonan to‘la yoki qisman qirib yuborish, bola tug‘ilishini zo‘rlik bilan kamaytirish yoxud bolalarni ana shu odamlar guruhidan olib, boshqasiga topshirish, shuningdek, bunday harakatlar sodir etish to‘g‘risida buyruq berish —
 
 **o‘n yildan yigirma yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Genotsid. Eslab qolish: 153 — butun guruhni.
+> Izoh (qonun matni emas): Millati, irqi yoki dini uchun bir guruh odamni to‘la yoki qisman yo‘q qilish, shunga olib boradigan sharoit yaratish. Eslab qolish: Guruhga qarshi — genotsid.
 
 ## 154-modda. Yollanish
 
@@ -55,6 +57,8 @@ Yollanma shaxsni yollash, o‘qitish, moliyalashtirish yoki unga boshqa moddiy t
 
 **yetti yildan o‘n ikki yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Boshqa davlatdagi qurolli mojaroda haq evaziga qatnashish. Yollanma askarni yollash va o‘qitish ham kiradi. Eslab qolish: 154 — pul uchun urush, 154¹ — chet el xizmati.
+
 ## 154¹-modda. Chet davlatlarning harbiy xizmatiga, xavfsizlik, politsiya, harbiy adliya organlari yoki shunga o‘xshash boshqa organlariga xizmatga kirish, yollanish
 
 O‘zbekiston Respublikasi fuqarosining chet davlatlarning harbiy xizmatiga, xavfsizlik, politsiya, harbiy adliya organlari yoki shunga o‘xshash boshqa organlariga xizmatga kirishi —
@@ -64,6 +68,8 @@ bazaviy hisoblash miqdorining **uch yuz baravarigacha** miqdorda jarima yoki **u
 O‘zbekiston Respublikasi fuqarosining chet davlatlarning harbiy xizmatiga, xavfsizlik, politsiya, harbiy adliya organlari yoki shunga o‘xshash boshqa organlariga xizmatga yollanishi —
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): O‘zbekiston fuqarosining chet davlat harbiy xizmati, politsiyasi yoki shunga o‘xshash organiga ishga kirishi. Eslab qolish: 154 — pul uchun urush, 154¹ — chet el xizmati.
 
 ## 155-modda. Terrorizm
 
@@ -85,7 +91,7 @@ b) boshqa og‘ir oqibatlarning kelib chiqishiga sabab bo‘lsa, —
 
 Terrorizmni tayyorlashda ishtirok etgan shaxs, agar u hokimiyat organlariga o‘z vaqtida xabar berish yoki boshqa usul bilan og‘ir oqibatlar yuzaga kelishining hamda terrorchilar maqsadlari amalga oshirilishining oldini olishga faol ko‘maklashgan bo‘lsa, basharti bu shaxsning harakatlarida jinoyatning boshqa tarkibi bo‘lmasa, jinoiy javobgarlikdan ozod etiladi.
 
-> Izoh (qonun matni emas): Terrorizm. Eslab qolish: 155 — qo‘rqitish.
+> Izoh (qonun matni emas): Aholini qo‘rqitish, davlatni qaror qilishga majburlash yoki vaziyatni beqarorlashtirish uchun zo‘rlik, tahdid yoki xavfli harakat qilish. Eslab qolish: Qo‘rqitib, majburlash.
 
 ## 155¹-modda. Tayyorlanayotgan yoki sodir etilgan terrorchilik harakatlari to‘g‘risidagi ma’lumotlar va faktlarni xabar qilmaslik
 
@@ -101,6 +107,8 @@ b) boshqa og‘ir oqibatlarning kelib chiqishiga sabab bo‘lsa, —
 
 bazaviy hisoblash miqdorining **uch yuz baravaridan olti yuz baravarigacha** miqdorda jarima yoki **besh yildan yetti yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Tayyorlanayotgan yoki sodir etilgan terrorchilik jinoyatini aniq bilib turib xabar bermaslik. Eslab qolish: Bildi — xabar berishi shart.
+
 ## 155²-modda. Terrorchilik faoliyatini amalga oshirish maqsadida o‘quvdan o‘tish, chiqish yoki harakatlanish
 
 Shaxsning terrorchilik faoliyatini amalga oshirish yoxud ushbu Kodeksning 155, 158, 159, 161, 242, 245, 254, 255¹ va (yoki) 264-moddalarida nazarda tutilgan jinoyatlardan birini sodir etish maqsadida o‘tkazilayotganligi o‘zi uchun ayon bo‘lgan o‘quvdan o‘tishi, shu jumladan mazkur jinoyatlarni sodir etish bilimini, amaliy mahoratini va ko‘nikmalarini egallashi, o‘quv chog‘ida qurol-yarog‘, portlatish qurilmalari, portlovchi, zaharlovchi, atrofdagilar uchun xavf tug‘diradigan boshqa moddalar va buyumlar bilan muomala qilish usullarini o‘rganishi, shuningdek terrorchilik faoliyatida ishtirok etish uchun xorijga chiqib ketishi yoxud O‘zbekiston Respublikasi hududi orqali harakatlanishi, —
@@ -112,6 +120,8 @@ Terrorchilik faoliyatini amalga oshirish uchun o‘quvdan o‘tish yoki terrorch
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
 Ushbu moddada nazarda tutilgan jinoyatni sodir etgan shaxs, agar u terrorchilik faoliyatini amalga oshirish yoxud ushbu Kodeksning 155, 158, 159, 161, 242, 245, 254, 255¹ va (yoki) 264-moddalarida nazarda tutilgan jinoyatlardan birini sodir etish maqsadida o‘tkazilayotganligi o‘zi uchun ayon bo‘lgan o‘quvdan o‘tganligi, chiqib ketishga yoki harakatlanishga uringanligi to‘g‘risida hokimiyat organlariga ixtiyoriy ravishda xabar qilsa, sodir etilgan jinoyatni fosh qilishga yoki bunday o‘quvdan o‘tgan, chiqib ketishni, harakatlanishni yoki o‘quvni amalga oshirgan, tashkil etgan yoxud moliyalashtirgan boshqa shaxslarni, shuningdek o‘quv o‘tkazilgan joyni aniqlashga faol ko‘maklashsa va agar uning harakatlarida jinoyatning boshqa tarkibi mavjud bo‘lmasa, jinoiy javobgarlikdan ozod qilinadi.
+
+> Izoh (qonun matni emas): Terrorchilik maqsadida o‘quvdan o‘tish, chet elga chiqish yoki harakatlanish. Eslab qolish: 155² — o‘quv, 155³ — pul.
 
 ## 155³-modda. Terrorizmni moliyalashtirish
 
@@ -130,6 +140,8 @@ v) uyushgan guruh tomonidan sodir etilgan bo‘lsa, —
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
 Terrorizmni moliyalashtirishda ishtirok etgan shaxs, agar u hokimiyat organlariga o‘z vaqtida xabar berish yoki boshqa usul bilan og‘ir oqibatlar yuzaga kelishining hamda terrorchilar maqsadlari amalga oshirilishining oldini olishga faol ko‘maklashgan bo‘lsa, basharti bu shaxsning harakatlarida jinoyatning boshqa tarkibi bo‘lmasa, jinoiy javobgarlikdan ozod etiladi.
+
+> Izoh (qonun matni emas): Terrorchilik tashkiloti yoki faoliyatiga pul yoki mablag‘ berish, yig‘ish. Eslab qolish: 155² — o‘quv, 155³ — pul.
 
 ## 156-modda. Milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atish
 
@@ -155,18 +167,20 @@ d) bir guruh shaxslar tomonidan oldindan til biriktirib sodir etilgan bo‘lsa, 
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi;
 
+> Izoh (qonun matni emas): Millatlar, irqlar yoki dinlar orasida adovat qo‘zg‘atish, shunday materiallarni tayyorlash va tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: Nafrat tarqatish.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 150 | Urushni targ‘ib qilish | 150 targ‘ib, 151 boshlash |
-| 151 | Agressiya | 150 targ‘ib, 151 boshlash |
-| 152 | Urushning qonun va udumlarini buzish |  |
-| 153 | Genotsid | 153 — butun guruhni |
-| 154 | Yollanish |  |
-| 154¹ | Chet davlatlarning harbiy xizmatiga, xavfsizlik, politsiya, harbiy adliya organlari yoki shunga o‘xshash boshqa organlariga xizmatga kirish, yollanish |  |
-| 155 | Terrorizm | 155 — qo‘rqitish |
-| 155¹ | Tayyorlanayotgan yoki sodir etilgan terrorchilik harakatlari to‘g‘risidagi ma’lumotlar va faktlarni xabar qilmaslik |  |
-| 155² | Terrorchilik faoliyatini amalga oshirish maqsadida o‘quvdan o‘tish, chiqish yoki harakatlanish |  |
-| 155³ | Terrorizmni moliyalashtirish |  |
-| 156 | Milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atish |  |
+| 150 | Urushni targ‘ib qilish | 150 — gapirdi, 151 — boshladi |
+| 151 | Agressiya | 150 — gapirdi, 151 — boshladi |
+| 152 | Urushning qonun va udumlarini buzish | Urushning ham qoidasi bor |
+| 153 | Genotsid | Guruhga qarshi — genotsid |
+| 154 | Yollanish | 154 — pul uchun urush, 154¹ — chet el xizmati |
+| 154¹ | Chet davlatlarning harbiy xizmatiga, xavfsizlik, politsiya, harbiy adliya organlari yoki shunga o‘xshash boshqa organlariga xizmatga kirish, yollanish | 154 — pul uchun urush, 154¹ — chet el xizmati |
+| 155 | Terrorizm | Qo‘rqitib, majburlash |
+| 155¹ | Tayyorlanayotgan yoki sodir etilgan terrorchilik harakatlari to‘g‘risidagi ma’lumotlar va faktlarni xabar qilmaslik | Bildi — xabar berishi shart |
+| 155² | Terrorchilik faoliyatini amalga oshirish maqsadida o‘quvdan o‘tish, chiqish yoki harakatlanish | 155² — o‘quv, 155³ — pul |
+| 155³ | Terrorizmni moliyalashtirish | 155² — o‘quv, 155³ — pul |
+| 156 | Milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atish | Nafrat tarqatish |

@@ -57,7 +57,7 @@ d) jabrlanuvchining o‘lishiga sabab bo‘lsa, —
 
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Og‘ir shikast. Eslab qolish: 104 og‘ir, 105 o‘rtacha, 109 yengil.
+> Izoh (qonun matni emas): Hayotga xavfli shikast yoki ko‘rish, eshitish, so‘zlash qobiliyatini, a’zosini yo‘qotishga olib kelgan qasddan shikast. Eslab qolish: 104 og‘ir, 105 o‘rtacha, 109 yengil.
 
 ## 105-modda. Qasddan badanga o‘rtacha og‘ir shikast yetkazish
 
@@ -93,7 +93,7 @@ m) qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni 
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): O‘rtacha og‘ir shikast: 21 kun – 4 oy. Eslab qolish: 21 kun – 4 oy.
+> Izoh (qonun matni emas): Hayotga xavfli emas, lekin sog‘liq kamida 21 kun, ko‘pi bilan 4 oy yomonlashgan qasddan shikast. Eslab qolish: 21 kun – 4 oy.
 
 ## 106-modda. Kuchli ruhiy hayajonlanish holatida qasddan badanga og‘ir yoki o‘rtacha og‘ir shikast yetkazish
 
@@ -101,17 +101,23 @@ Jabrlanuvchi tomonidan qilingan g‘ayriqonuniy zo‘rlik yoki og‘ir haqorat, 
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **ikki yilgacha** axloq tuzatish ishlari yoxud **bir yildan uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Jabrlanuvchining zo‘rligi yoki og‘ir haqorati tufayli kuchli hayajonda og‘ir yoki o‘rtacha og‘ir shikast yetkazish. Eslab qolish: 98 — o‘ldirdi, 106 — shikast yetkazdi.
+
 ## 107-modda. Zaruriy mudofaa chegarasidan chetga chiqib, qasddan badanga og‘ir shikast yetkazish
 
 Zaruriy mudofaa chegarasidan chetga chiqib, qasddan badanga og‘ir shikast yetkazish —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yuz soatgacha** majburiy jamoat ishlari yoxud **ikki yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Himoya chegarasidan chiqib, qasddan og‘ir shikast yetkazish. Eslab qolish: 100 — o‘ldirdi, 107 — shikast yetkazdi.
+
 ## 108-modda. Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, badanga qasddan og‘ir shikast yetkazish
 
 Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, badanga qasddan og‘ir shikast yetkazish —
 
 bazaviy hisoblash miqdorining **yigirma besh baravaridan ellik baravarigacha** miqdorda jarima yoki **uch yuz soatgacha** majburiy jamoat ishlari yoxud **ikki yilgacha** axloq tuzatish ishlari bilan jazolanadi.
+
+> Izoh (qonun matni emas): Jinoyatchini ushlashda zarur choradan oshib, og‘ir shikast yetkazish. Eslab qolish: 101 — o‘ldirdi, 108 — shikast yetkazdi.
 
 ## 109-modda. Qasddan badanga yengil shikast yetkazish
 
@@ -129,7 +135,7 @@ v) qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni 
 
 **bir yildan ikki yilgacha** ozodlikni cheklash yoki **bir yildan ikki yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Yengil shikast: 6–21 kun. Eslab qolish: 6 – 21 kun.
+> Izoh (qonun matni emas): Sog‘liq 6 kundan ortiq, lekin 21 kundan ko‘p bo‘lmagan muddatga yomonlashgan qasddan shikast. Eslab qolish: 6 – 21 kun.
 
 ## 110-modda. Qiynash
 
@@ -147,6 +153,8 @@ v) ojiz ahvoldaligi aybdorga ayon bo‘lgan shaxsga nisbatan sodir etilgan bo‘
 
 **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **ikki yildan uch yilgacha** axloq tuzatish ishlari yoxud **ikki yildan besh yilgacha** ozodlikni cheklash yoki **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Muttasil do‘pposlash yoki boshqa harakatlar bilan qiynash, agar og‘ir yoki o‘rtacha og‘ir shikast kelib chiqmagan bo‘lsa. Eslab qolish: Bir marta emas, muttasil.
+
 ## 111-modda. Ehtiyotsizlik orqasida badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazish
 
 Ehtiyotsizlik orqasida badanga o‘rtacha og‘ir shikast yetkazish —
@@ -161,15 +169,17 @@ Ehtiyotsizlik orqasida ikki yoki undan ortiq shaxs badaniga o‘rtacha og‘ir y
 
 bazaviy hisoblash miqdorining **ellik baravaridan yetmish besh baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Ehtiyotsizlikdan o‘rtacha og‘ir yoki og‘ir shikast yetkazish. Yengil shikast bu moddaga kirmaydi. Eslab qolish: 104 — ataylab, 111 — bilmasdan.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 104 | Og‘ir shikast | 104 og‘ir, 105 o‘rtacha, 109 yengil |
-| 105 | O‘rtacha og‘ir shikast: 21 kun – 4 oy | 21 kun – 4 oy |
-| 106 | Kuchli ruhiy hayajonlanish holatida qasddan badanga og‘ir yoki o‘rtacha og‘ir shikast yetkazish |  |
-| 107 | Zaruriy mudofaa chegarasidan chetga chiqib, qasddan badanga og‘ir shikast yetkazish |  |
-| 108 | Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, badanga qasddan og‘ir shikast yetkazish |  |
-| 109 | Yengil shikast: 6–21 kun | 6 – 21 kun |
-| 110 | Qiynash |  |
-| 111 | Ehtiyotsizlik orqasida badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazish |  |
+| 104 | Qasddan badanga og‘ir shikast yetkazish | 104 og‘ir, 105 o‘rtacha, 109 yengil |
+| 105 | Qasddan badanga o‘rtacha og‘ir shikast yetkazish | 21 kun – 4 oy |
+| 106 | Kuchli ruhiy hayajonlanish holatida qasddan badanga og‘ir yoki o‘rtacha og‘ir shikast yetkazish | 98 — o‘ldirdi, 106 — shikast yetkazdi |
+| 107 | Zaruriy mudofaa chegarasidan chetga chiqib, qasddan badanga og‘ir shikast yetkazish | 100 — o‘ldirdi, 107 — shikast yetkazdi |
+| 108 | Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, badanga qasddan og‘ir shikast yetkazish | 101 — o‘ldirdi, 108 — shikast yetkazdi |
+| 109 | Qasddan badanga yengil shikast yetkazish | 6 – 21 kun |
+| 110 | Qiynash | Bir marta emas, muttasil |
+| 111 | Ehtiyotsizlik orqasida badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazish | 104 — ataylab, 111 — bilmasdan |

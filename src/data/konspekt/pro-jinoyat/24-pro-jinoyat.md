@@ -57,13 +57,15 @@ e) uyushgan guruh tomonidan yoki uning manfaatlarini ko‘zlab sodir etilgan bo�
 
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Odam savdosi. Eslab qolish: 135 — savdo.
+> Izoh (qonun matni emas): Odamni sotish yoki undan foydalanish maqsadida yollash, tashish, topshirish, yashirish, qabul qilish. Eslab qolish: Sotmasa ham: yollash va tashish ham savdo.
 
 ## 136-modda. Ayolni erga tegishga majbur qilish yoki uning erga tegishiga to‘sqinlik qilish
 
 Ayolni erga tegishga yoki nikohda yashashni davom ettirishga majbur qilish yoxud ayolning erkiga xilof ravishda u bilan nikohda bo‘lish uchun o‘g‘rilash, shuningdek, ayolning erga tegishiga to‘sqinlik qilish —
 
 bazaviy hisoblash miqdorining **yigirma besh baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatgacha** majburiy jamoat ishlari yoki **uch yilgacha** axloq tuzatish ishlari yoxud **bir yildan uch yilgacha** ozodlikni cheklash yoki **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Ayolni turmushga chiqishga majburlash, nikoh uchun o‘g‘irlash yoki turmushga chiqishiga to‘sqinlik qilish. Eslab qolish: Majburlash ham, to‘sish ham.
 
 ## 137-modda. Odam o‘g‘rilash
 
@@ -93,7 +95,7 @@ v) inson a’zolarini va (yoki) to‘qimalarini olish maqsadida sodir etilgan bo
 
 **o‘n yildan o‘n besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Odam o‘g‘rilash. Eslab qolish: 135 sotdi, 137 o‘g‘irladi.
+> Izoh (qonun matni emas): Odamni o‘g‘rilash, agar garovga olish (245-modda) belgilari bo‘lmasa. Eslab qolish: 137 — o‘g‘riladi, 245 — shart qo‘ydi.
 
 ## 138-modda. Zo‘rlik ishlatib g‘ayriqonuniy ravishda ozodlikdan mahrum qilish
 
@@ -108,6 +110,8 @@ a) jismoniy azob berib;
 b) hayot yoki sog‘liq uchun xavfli sharoitda saqlagan holda sodir etilgan bo‘lsa, —
 
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Birovni zo‘rlik bilan qonunsiz qamab qo‘yish yoki ozodligini cheklash. Eslab qolish: 137 — olib ketdi, 138 — qamab qo‘ydi.
 
 ## 139-modda. Tuhmat
 
@@ -131,7 +135,7 @@ g) g‘arazgo‘ylik yoki boshqa past niyatlarda qilinsa, —
 
 bazaviy hisoblash miqdorining **uch yuz baravaridan besh yuz baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatdan to‘rt yuz soatgacha** majburiy jamoat ishlari yoxud **bir yildan uch yilgacha** ozodlikni cheklash bilan jazolanadi.
 
-> Izoh (qonun matni emas): Tuhmat: yolg‘on uydirma (ma’muriy jazodan keyin takrorlansa). Eslab qolish: 139 — yolg‘on.
+> Izoh (qonun matni emas): Boshqani sharmanda qiladigan yolg‘onni bila turib tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 139 — yolg‘on, 140 — qo‘pol.
 
 ## 140-modda. Haqorat qilish
 
@@ -151,15 +155,15 @@ b) xavfli retsidivist tomonidan yoki tuhmat qilganligi uchun ilgari sudlangan sh
 
 bazaviy hisoblash miqdorining **to‘rt yuz baravaridan olti yuz baravarigacha** miqdorda jarima yoki **ikki yildan uch yilgacha** axloq tuzatish ishlari yoxud **bir yilgacha** ozodlikni cheklash bilan jazolanadi.
 
-> Izoh (qonun matni emas): Haqorat (ma’muriy jazodan keyin takrorlansa). Eslab qolish: 139 yolg‘on, 140 qo‘pol.
+> Izoh (qonun matni emas): Sha’n va qadr-qimmatni beodoblik bilan qasddan tahqirlash. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 139 — yolg‘on, 140 — qo‘pol.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 135 | Odam savdosi | 135 — savdo |
-| 136 | Ayolni erga tegishga majbur qilish yoki uning erga tegishiga to‘sqinlik qilish |  |
-| 137 | Odam o‘g‘rilash | 135 sotdi, 137 o‘g‘irladi |
-| 138 | Zo‘rlik ishlatib g‘ayriqonuniy ravishda ozodlikdan mahrum qilish |  |
-| 139 | Tuhmat: yolg‘on uydirma (ma’muriy jazodan keyin takrorlansa) | 139 — yolg‘on |
-| 140 | Haqorat (ma’muriy jazodan keyin takrorlansa) | 139 yolg‘on, 140 qo‘pol |
+| 135 | Odam savdosi | Sotmasa ham: yollash va tashish ham savdo |
+| 136 | Ayolni erga tegishga majbur qilish yoki uning erga tegishiga to‘sqinlik qilish | Majburlash ham, to‘sish ham |
+| 137 | Odam o‘g‘rilash | 137 — o‘g‘riladi, 245 — shart qo‘ydi |
+| 138 | Zo‘rlik ishlatib g‘ayriqonuniy ravishda ozodlikdan mahrum qilish | 137 — olib ketdi, 138 — qamab qo‘ydi |
+| 139 | Tuhmat | 139 — yolg‘on, 140 — qo‘pol |
+| 140 | Haqorat qilish | 139 — yolg‘on, 140 — qo‘pol |

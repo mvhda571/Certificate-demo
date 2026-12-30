@@ -25,7 +25,7 @@ Jazoni o‘tagan, ammo qonunning o‘zgarishi bilan bunday qilmish jinoyat deb h
 
 **O‘n sakkiz yoshga** to‘lguniga qadar sodir etgan jinoyati uchun tayinlangan jazoni o‘tab bo‘lgan shaxs sudlanmagan hisoblanadi, bundan o‘ta og‘ir jinoyatlar yoki sodir etgan jinoyati uchun tayinlangan jazoni o‘tab bo‘lganidan keyin **o‘n sakkiz yoshga** to‘lguniga qadar qasddan yangi jinoyat sodir etish hollari mustasno.
 
-> Izoh (qonun matni emas): Sudlanganlik hukm kuchga kirgandan boshlanadi. Eslab qolish: 77 — boshlanish.
+> Izoh (qonun matni emas): Ayblov hukmi kuchga kirgan kundan shaxs sudlangan hisoblanadi. Sud jazodan ozod qilgan shaxs sudlanmagan hisoblanadi. Eslab qolish: 77 — boshlanadi, 78 — tugaydi, 79 — olinadi.
 
 ## 78-modda. Sudlanganlik holatining tugallanishi
 
@@ -45,7 +45,7 @@ e) **besh yildan** ortiq, lekin **o‘n yildan** ko‘p bo‘lmagan muddatga ozo
 
 j) **o‘n yildan** ortiq, lekin **o‘n besh yildan** ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi o‘talganidan keyin — **o‘n yil** o‘tgach.
 
-> Izoh (qonun matni emas): Sudlanganlikning tugashi. Eslab qolish: 77 boshlanadi, 78 tugaydi.
+> Izoh (qonun matni emas): Sudlanganlik ma’lum muddatdan keyin o‘zi tugaydi. Masalan, shartli hukmda sinov muddati tugagach, jarimada ijro etilgach, ozodlikni cheklashda 2 yildan keyin. Eslab qolish: 77 — boshlanadi, 78 — tugaydi, 79 — olinadi.
 
 ## 79-modda. Sudlanganlikning olib tashlanishi
 
@@ -59,6 +59,8 @@ Ushbu Kodeksning 13-moddasi ikkinchi qismida nazarda tutilgan asoslar mavjud bo�
 
 Sudlanganlik afv etish yoki amnistiya akti asosida ham olib tashlanishi mumkin.
 
+> Izoh (qonun matni emas): Jazoni o‘tab, yaxshi xulqli bo‘lgan odamning sudlanganligini sud muddatning kamida yarmi o‘tgach olib tashlashi mumkin. Eslab qolish: 78 — o‘zi tugaydi, 79 — sud oldinroq olib tashlaydi.
+
 ## 80-modda. Sudlanganlik holatining tugallanish yoki sudlanganlikni olib tashlash muddatlarini hisoblash
 
 Sudlanganlik holatining tugallanish yoki sudlanganlikni olib tashlash muddatlari asosiy va qo‘shimcha jazolar o‘tab bo‘lingan yoki ijro etilgan kundan boshlab hisoblanadi.
@@ -69,11 +71,13 @@ Agar ushbu Kodeksning 44, 46-moddalari asosida hukm bo‘yicha tayinlangan jazon
 
 Agar jazoni o‘tab chiqqan shaxs sudlanganlik holatining muddati tugamay, yana jinoyat sodir etsa, sudlanganlik holatini tugatuvchi muddatning o‘tishi to‘xtatiladi. Ilgari sodir etilgan jinoyat uchun sudlanganlik holatining tugash muddati oxirgi sodir etilgan jinoyat uchun (asosiy va qo‘shimcha) jazoni amalda o‘tab bo‘lganidan boshlab hisoblanadi.
 
+> Izoh (qonun matni emas): Sudlanganlik muddati asosiy va qo‘shimcha jazo o‘tab bo‘lingan kundan boshlab sanaladi. Eslab qolish: Jazo tugadi — sanoq boshlandi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 77 | Sudlanganlik hukm kuchga kirgandan boshlanadi | 77 — boshlanish |
-| 78 | Sudlanganlikning tugashi | 77 boshlanadi, 78 tugaydi |
-| 79 | Sudlanganlikning olib tashlanishi |  |
-| 80 | Sudlanganlik holatining tugallanish yoki sudlanganlikni olib tashlash muddatlarini hisoblash |  |
+| 77 | Sudlanganlikning huquqiy ahamiyati | 77 — boshlanadi, 78 — tugaydi, 79 — olinadi |
+| 78 | Sudlanganlik holatining tugallanishi | 77 — boshlanadi, 78 — tugaydi, 79 — olinadi |
+| 79 | Sudlanganlikning olib tashlanishi | 78 — o‘zi tugaydi, 79 — sud oldinroq olib tashlaydi |
+| 80 | Sudlanganlik holatining tugallanish yoki sudlanganlikni olib tashlash muddatlarini hisoblash | Jazo tugadi — sanoq boshlandi |

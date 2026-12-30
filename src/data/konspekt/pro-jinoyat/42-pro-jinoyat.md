@@ -21,6 +21,8 @@ Ushbu moddaning birinchi qismida nazarda tutilgan harakatlar ta’lim tashkilotl
 
 bazaviy hisoblash miqdorining **uch yuz baravaridan besh yuz baravarigacha** miqdorda jarima yoki **bir yildan ikki yilgacha** axloq tuzatish ishlari yoki **ikki yildan uch yilgacha** ozodlikni cheklash yoxud **ikki yildan uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Kuchli ta’sir qiluvchi moddani targ‘ib qiladigan mahsulot tarqatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 274 — giyohvand modda targ‘iboti, 276⁵ — kuchli modda targ‘iboti.
+
 ## 276⁶-modda. Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni qonunga xilof ravishda muomalaga kiritish
 
 Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni o‘tkazish maqsadida qonunga xilof ravishda tayyorlash, qayta ishlash, olish, saqlash, tashish yoki jo‘natish, xuddi shuningdek ularni qonunga xilof ravishda o‘tkazish yoxud ularni o‘tkazish maqsadida tayyorlash yoxud qayta ishlash uchun asbob-uskunalarni tayyorlash, olish, saqlash, tashish, jo‘natish yoki o‘tkazish, —
@@ -55,11 +57,15 @@ v) ko‘p miqdorda sodir etilgan bo‘lsa, —
 
 Ushbu moddaning birinchi qismida nazarda tutilgan qilmishlarni sodir etgan shaxs o‘z ixtiyori bilan aybini bo‘yniga olish to‘g‘risida hokimiyat organlariga arz qilsa va giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni topshirsa, jazodan ozod qilinadi.
 
+> Izoh (qonun matni emas): Kuchli ta’sir qiluvchi yoki zaharli moddani sotish maqsadida qonunsiz tayyorlash, saqlash, sotish. Eslab qolish: 276⁶ — sotish uchun, 276⁸ — sotish maqsadisiz.
+
 ## 276⁷-modda. Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni ishlab chiqarish yoki ulardan foydalanish qoidalarini buzish
 
 Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni ishlab chiqarish, olish, saqlash, hisobga olish, berish, tashishning yoki jo‘natishning belgilangan qoidalarini buzish, agar bu ehtiyotsizlik orqasida ularning talon-toroj qilinishiga yoxud boshqa tarzda jiddiy ziyon yetkazilishiga olib kelgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari yoki **ikki yildan besh yilgacha** ozodlikni cheklash yoxud **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Kuchli ta’sir qiluvchi yoki zaharli moddalarni saqlash, hisobga olish, berish qoidasini buzish. Eslab qolish: 275 — giyohvand modda qoidasi, 276⁷ — zahar qoidasi.
 
 ## 276⁸-modda. Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish
 
@@ -76,6 +82,8 @@ b) takroran, xavfli retsidivist yoki ilgari ushbu Kodeksning 270 — 276⁷-modd
 **uch yildan besh yilgacha** ozodlikni cheklash yoxud **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
 Agar ushbu moddada nazarda tutilgan harakatlarni sodir etgan shaxs o‘z ixtiyori bilan aybini bo‘yniga olish to‘g‘risida hokimiyat organlariga arz qilsa va giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni topshirsa, jazodan ozod qilinadi.
+
+> Izoh (qonun matni emas): Alohida toifadagi kuchli moddani sotish maqsadisiz qonunsiz saqlash yoki olish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 276⁶ — sotish uchun, 276⁸ — sotish maqsadisiz.
 
 ## 276⁹-modda. Tanosil yoki OIV kasalligini (OITSni) tarqatish
 
@@ -103,6 +111,8 @@ Shaxsning kasb yuzasidan o‘z vazifalarini bajarmaganligi yoki lozim darajada b
 
 bazaviy hisoblash miqdorining **yuz baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoki **ikki yilgacha** axloq tuzatish ishlari yoxud **ikki yildan besh yilgacha** ozodlikni cheklash yoki **besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): O‘zida tanosil kasalligi yoki OIV borligini bila turib, boshqani yuqtirish xavfiga qo‘yish yoki yuqtirish. Eslab qolish: Kalit so‘z — bila turib.
+
 ## 276¹⁰-modda. Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish
 
 Voyaga yetmagan shaxsni spirtli ichimliklar iste’mol qilishga, giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari yoxud alohida toifadagi kuchli ta’sir qiluvchi moddalar hisoblanmagan, lekin kishining aql-idrokiga ta’sir qiladigan vositalar va moddalarni iste’mol etishga jalb qilish, shunday harakatlar uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -124,6 +134,8 @@ v) ta’lim tashkilotlarida, ularning hududida yoki talabalarning (o‘quvchilar
 g) odam o‘limiga yoki boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Bolani ichkilikka, giyohvandlik yoki boshqa zararli moddalarga o‘rgatish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 127 — jinoyatga, 276¹⁰ — yomon odatlarga.
 
 ## 276¹¹-modda. Xavfsizlik talablariga javob bermaydigan tovarlarni o‘tkazish maqsadini ko‘zlab ishlab chiqarish, saqlash, tashish yoxud o‘tkazish, ishlar bajarish yoki xizmatlar ko‘rsatish
 
@@ -154,6 +166,8 @@ a) odamlar o‘limiga;
 b) boshqacha og‘ir oqibatlarning kelib chiqishiga sabab bo‘lsa, —
 
 **yetti yildan o‘n ikki yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Hayot va sog‘liqqa xavfli tovarni sotish uchun ishlab chiqarish yoki sotish. Eslab qolish: 276¹¹ — tovar, 276¹² — dori.
 
 ## 276¹²-modda. Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy jihozlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish
 
@@ -201,6 +215,8 @@ bazaviy hisoblash miqdorining **ikki yuz baravaridan uch yuz baravarigacha** miq
 
 Ushbu moddaning birinchi — to‘rtinchi qismlari tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalari bilan bog‘liq harakatlarni amalga oshirishda qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Sifatsiz yoki soxta dori va tibbiy jihozni ishlab chiqarish, sotish; dorini dorixonadan tashqarida sotish. Jinoyat bo‘lishining bir yo‘li — ma’muriy jazodan keyin takrorlash. Eslab qolish: 276¹¹ — tovar, 276¹² — dori.
+
 ## 276¹³-modda. Sanitariyaga oid qonunchilikni yoki epidemiyaga qarshi kurash qoidalarini buzish
 
 Sanitariyaga oid qonunchilikni yoki epidemiyaga qarshi kurash qoidalarini buzish, shu jumladan karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar paydo bo‘lishi hamda tarqalishi sharoitida davlat sanitariya nazorati organlarining tibbiy tekshiruvdan o‘tish va davolanish, karantinni o‘tash uchun belgilangan joylarga yetib borish va ushbu joylarni belgilangan muddat davomida tark etmaslik, kasallik yuqish xavfi mavjud bo‘lgan davrda muloqotda bo‘lingan shaxslar va borilgan joylar haqidagi ma’lumotlarni oshkor qilish to‘g‘risidagi yoki boshqa qonuniy talablarini uzrli sabablarsiz bajarmaslik odamlarning ommaviy kasallanishi yoki zaharlanishi real xavfini keltirib chiqarsa yoxud odamlarning ommaviy kasallanishiga yoki zaharlanishiga olib kelsa, —
@@ -215,16 +231,18 @@ O‘sha qilmish odamlarning o‘limiga sabab bo‘lsa, —
 
 **yetti yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Sanitariya va epidemiyaga qarshi qoidalarni buzish, karantin talablarini ham. Eslab qolish: 276¹³ — karantin.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 276⁵ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi moddalarni targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish |
-| 276⁶ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni qonunga xilof ravishda muomalaga kiritish |
-| 276⁷ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni ishlab chiqarish yoki ulardan foydalanish qoidalarini buzish |
-| 276⁸ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish |
-| 276⁹ | Tanosil yoki OIV kasalligini (OITSni) tarqatish |
-| 276¹⁰ | Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish |
-| 276¹¹ | Xavfsizlik talablariga javob bermaydigan tovarlarni o‘tkazish maqsadini ko‘zlab ishlab chiqarish, saqlash, tashish yoxud o‘tkazish, ishlar bajarish yoki xizmatlar ko‘rsatish |
-| 276¹² | Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy jihozlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish |
-| 276¹³ | Sanitariyaga oid qonunchilikni yoki epidemiyaga qarshi kurash qoidalarini buzish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 276⁵ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi moddalarni targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish | 274 — giyohvand modda targ‘iboti, 276⁵ — kuchli modda targ‘iboti |
+| 276⁶ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni qonunga xilof ravishda muomalaga kiritish | 276⁶ — sotish uchun, 276⁸ — sotish maqsadisiz |
+| 276⁷ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni ishlab chiqarish yoki ulardan foydalanish qoidalarini buzish | 275 — giyohvand modda qoidasi, 276⁷ — zahar qoidasi |
+| 276⁸ | Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish | 276⁶ — sotish uchun, 276⁸ — sotish maqsadisiz |
+| 276⁹ | Tanosil yoki OIV kasalligini (OITSni) tarqatish | Kalit so‘z — bila turib |
+| 276¹⁰ | Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish | 127 — jinoyatga, 276¹⁰ — yomon odatlarga |
+| 276¹¹ | Xavfsizlik talablariga javob bermaydigan tovarlarni o‘tkazish maqsadini ko‘zlab ishlab chiqarish, saqlash, tashish yoxud o‘tkazish, ishlar bajarish yoki xizmatlar ko‘rsatish | 276¹¹ — tovar, 276¹² — dori |
+| 276¹² | Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy jihozlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish | 276¹¹ — tovar, 276¹² — dori |
+| 276¹³ | Sanitariyaga oid qonunchilikni yoki epidemiyaga qarshi kurash qoidalarini buzish | 276¹³ — karantin |

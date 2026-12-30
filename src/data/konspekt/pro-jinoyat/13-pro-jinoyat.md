@@ -33,11 +33,13 @@ Umrbod ozodlikdan mahrum qilish jazosiga hukm etilgan shaxsga nisbatan muddatlar
 
 Ushbu moddada nazarda tutilgan muddatlar ushbu Kodeksning 118-moddasi uchinchi qismi “a” bandida va to‘rtinchi qismida, 119-moddasi uchinchi qismi “a” bandida va to‘rtinchi qismida, 150 — 157-moddalarida, 158-moddasining birinchi qismida, 159-moddasining uchinchi va to‘rtinchi qismlarida, 160, 161 va 244²-moddalarida nazarda tutilgan jinoyatlar uchun hukm qilingan shaxslarga nisbatan qo‘llanilmaydi.
 
-> Izoh (qonun matni emas): Hukm ijro etilmasa: 3, 5, 10, 15 yil. Eslab qolish: 3 – 5 – 10 – 15.
+> Izoh (qonun matni emas): Hukm ma’lum muddat ichida ijro etilmasa, jazodan ozod qilinadi: 3, 5, 10, 15 yil, jazoning og‘irligiga qarab. Eslab qolish: 64 — javobgarlik muddati, 69 — ijro muddati.
 
 ## 70-modda. Shaxsning ijtimoiy xavflilik xususiyatini yo‘qotishi munosabati bilan uni jazodan ozod qilish
 
 Jinoyat sodir etgan shaxs agar ish sudda ko‘rilayotgan vaqtgacha sharoit o‘zgardi yoki shaxs namunali xulqi, mehnatga yoki o‘qishga halol munosabati bilan o‘zini ko‘rsatib, ijtimoiy xavfliligini yo‘qotdi deb e’tirof etilsa, sud uni jazodan ozod qilishi mumkin.
+
+> Izoh (qonun matni emas): Sudgacha sharoit o‘zgarsa yoki shaxs namunali xulqi bilan xavfliligini yo‘qotsa, sud uni jazodan ozod qilishi mumkin. Eslab qolish: 65 — javobgarlikdan, 70 — jazodan.
 
 ## 71-modda. Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan jazodan ozod qilish
 
@@ -46,6 +48,8 @@ Ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyatni birinc
 Boshqa shaxslar bilan birgalikda jinoyat sodir etishda ishtirok qilgan yoki uyushgan guruh yoxud jinoiy uyushma a’zosi bo‘lgan shaxs, agar u aybini bo‘yniga olish to‘g‘risida arz qilgan, chin ko‘ngildan pushaymon bo‘lgan, jinoyatning oldini olish, jinoyatni ochish yoki uning tashkilotchilarini yoxud boshqa ishtirokchilarini aniqlash va fosh qilishga yordam bergan bo‘lsa, basharti u og‘ir yoki o‘ta og‘ir jinoyat sodir etishda bevosita ishtirok etmagan bo‘lsa, sud tomonidan jazodan ozod qilinishi mumkin.
 
 Ushbu Kodeks Maxsus qismining tegishli moddasida alohida ko‘rsatilgan hollarda, jinoyat sodir etgan shaxs o‘z qilmishiga amalda pushaymon bo‘lgan taqdirda sud tomonidan jazodan ozod qilinishi lozim.
+
+> Izoh (qonun matni emas): Pushaymon bo‘lib, aybini bo‘yniga olgan va zararni qoplagan odamni sud jazodan ozod qilishi mumkin. Guruh a’zosi jinoyatni ochishga yordam bersa, unga ham tegishli. Eslab qolish: 66 — javobgarlikdan, 71 — jazodan.
 
 ## 72-modda. Shartli hukm qilish
 
@@ -65,7 +69,7 @@ Shartli hukm o‘ta og‘ir jinoyati uchun hukm qilinganlarga, shuningdek ilgari
 
 Shartli hukm qilingan shaxs sinov muddati davomida yangi jinoyat sodir etsa, sud unga nisbatan ushbu Kodeksning 60-moddasida nazarda tutilgan qoidalar bo‘yicha jazo tayinlaydi.
 
-> Izoh (qonun matni emas): Shartli hukm, sinov muddati. Eslab qolish: 72 — “shart bilan uyda”.
+> Izoh (qonun matni emas): Sud jazo tayinlaydi, lekin sinov muddatida yangi qoidabuzarlik bo‘lmasa, uni ijro etmaydi. Eslab qolish: Hukm bor, qamoq yo‘q, sinov bor.
 
 ## 73-modda. Jazoni o‘tashdan muddatidan ilgari shartli ozod qilish
 
@@ -117,7 +121,7 @@ Agar jazoni o‘tashdan muddatidan ilgari shartli ozod qilingan shaxs sud tomoni
 
 Jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilinib, jazoning o‘talmagan qismi mobaynida qasddan yangi jinoyat sodir etgan shaxsga nisbatan sud ushbu Kodeksning 60-moddasida nazarda tutilgan qoidalarga muvofiq jazo tayinlaydi.
 
-> Izoh (qonun matni emas): Muddatidan ilgari shartli ozod qilish. Eslab qolish: 72 qamalmaydi, 73 erta chiqadi.
+> Izoh (qonun matni emas): Jazoning ma’lum qismini o‘tagan, tartibga rioya qilgan mahkum muddatidan oldin shartli ozod qilinishi mumkin. Eslab qolish: 72 — o‘tamaydi, 73 — oxirigacha o‘tamaydi.
 
 ## 74-modda. Jazoni yengilrog‘i bilan almashtirish
 
@@ -141,9 +145,13 @@ Jazosi yengilroq jazo bilan almashtirilgan shaxslar yengilroq jazoning tegishli 
 
 Jazosi yengilroq jazo bilan almashtirilgan shaxs jazoning o‘talmagan qismi mobaynida yangi jinoyat sodir etsa, sud unga ushbu Kodeksning 60-moddasida nazarda tutilgan qoidalarga muvofiq jazo tayinlaydi.
 
+> Izoh (qonun matni emas): Tartibga rioya qilgan mahkumning o‘talmagan jazosi yengilrog‘i bilan almashtirilishi mumkin. Eslab qolish: 73 — chiqadi, 74 — yengiliga o‘tadi.
+
 ## 74¹-modda. Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish
 
 Ushbu Kodeks 73-moddasining to‘rtinchi qismida ko‘rsatilgan shaxs (bundan umrbod ozodlikdan mahrum qilishga hukm etilganlar mustasno) ozodlikdan mahrum qilish tarzidagi jazoni o‘tash davrida mahkumlarda to‘g‘ri ma’naviy-axloqiy qadriyatlarni shakllantirishga qaratilgan, belgilangan tartibda tasdiqlangan adabiyotlar ro‘yxatidagi kitoblarni o‘qiganligi fakti tasdiqlangan taqdirda, unga nisbatan tayinlangan jazoni o‘tash muddati qisqartirilishi mumkin. Bunda jazoni o‘tash muddati har bir o‘qilgan kitob uchun **uch kunga**, biroq **bir yilda** ko‘pi bilan **o‘ttiz kungacha** qisqartirilishi mumkin.
+
+> Izoh (qonun matni emas): Mahkum tasdiqlangan ro‘yxatdagi kitobni o‘qigani tasdiqlansa, jazosi har bir kitob uchun 3 kunga, lekin bir yilda ko‘pi bilan 30 kunga qisqartirilishi mumkin. Eslab qolish: Kitob o‘qi — muddat qisqaradi: 1 kitob = 3 kun.
 
 ## 75-modda. Kasallik yoki mehnat qobiliyatini yo‘qotish oqibatida jazodan ozod qilish
 
@@ -157,6 +165,8 @@ Intizomiy qismga jo‘natish yoxud xizmat bo‘yicha cheklash jazosiga hukm qili
 
 Majburiy jamoat ishlariga yoki axloq tuzatish ishlariga hukm qilingan shaxslar jazoni o‘tash vaqtida mehnatga yaroqsiz bo‘lib qolsalar yoxud pensiya yoshiga yetgan bo‘lsalar, shuningdek ayollar bu turdagi jazoni o‘tayotgan vaqtda homiladorlik va tug‘ish ta’tiliga chiqsalar, jazoni o‘tashdan ozod qilinadilar.
 
+> Izoh (qonun matni emas): Hukmdan keyin ruhiy yoki boshqa og‘ir kasallikka chalinib, jazoni o‘tay olmaydigan odam jazodan ozod qilinadi. Eslab qolish: 67 — hukmgacha, 75 — hukmdan keyin.
+
 ## 76-modda. Amnistiya akti yoki afv etish asosida jazodan ozod qilish
 
 Hukm etilgan shaxs amnistiya akti yoki afv etish asosida asosiy va ijro etilmagan qo‘shimcha jazolardan ozod qilinishi yoxud jazodan muddatidan ilgari shartli ravishda ozod qilinishi yoki unga tayinlangan jazoning o‘talmay qolgan qismi yengilroq jazo bilan almashtirilishi mumkin.
@@ -167,16 +177,18 @@ Afv etish to‘g‘risidagi iltimosnoma umrbod ozodlikdan mahrum qilishga hukm e
 
 Afv etish to‘g‘risidagi iltimosnoma uzoq muddatga ozodlikdan mahrum qilishga hukm etilgan shaxs tomonidan u tayinlangan jazo muddatining **yigirma yilini** haqiqatda o‘tab bo‘lganidan keyin, agar jazoni o‘tash davrida mahkum qat’iy tuzalish yo‘liga o‘tgan, belgilangan tartibni buzganlik uchun intizomiy jazo olmagan, mehnat va o‘qishga nisbatan vijdonan munosabatda bo‘layotgan, tarbiyaviy tadbirlar o‘tkazishda faol ishtirok etayotgan taqdirda esa, tayinlangan jazoning **o‘n besh yilini** haqiqatda o‘tab bo‘lganidan keyin berilishi mumkin.
 
+> Izoh (qonun matni emas): Hukm qilingan odam amnistiya yoki afv bilan jazodan ozod qilinishi yoki jazosi yengillashtirilishi mumkin. Eslab qolish: 68 — hukmgacha, 76 — hukmdan keyin.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 69 | Hukm ijro etilmasa: 3, 5, 10, 15 yil | 3 – 5 – 10 – 15 |
-| 70 | Shaxsning ijtimoiy xavflilik xususiyatini yo‘qotishi munosabati bilan uni jazodan ozod qilish |  |
-| 71 | Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan jazodan ozod qilish |  |
-| 72 | Shartli hukm, sinov muddati | 72 — “shart bilan uyda” |
-| 73 | Muddatidan ilgari shartli ozod qilish | 72 qamalmaydi, 73 erta chiqadi |
-| 74 | Jazoni yengilrog‘i bilan almashtirish |  |
-| 74¹ | Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish |  |
-| 75 | Kasallik yoki mehnat qobiliyatini yo‘qotish oqibatida jazodan ozod qilish |  |
-| 76 | Amnistiya akti yoki afv etish asosida jazodan ozod qilish |  |
+| 69 | Jazoni ijro etish muddati o‘tib ketganligi munosabati bilan jazodan ozod qilish | 64 — javobgarlik muddati, 69 — ijro muddati |
+| 70 | Shaxsning ijtimoiy xavflilik xususiyatini yo‘qotishi munosabati bilan uni jazodan ozod qilish | 65 — javobgarlikdan, 70 — jazodan |
+| 71 | Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan jazodan ozod qilish | 66 — javobgarlikdan, 71 — jazodan |
+| 72 | Shartli hukm qilish | Hukm bor, qamoq yo‘q, sinov bor |
+| 73 | Jazoni o‘tashdan muddatidan ilgari shartli ozod qilish | 72 — o‘tamaydi, 73 — oxirigacha o‘tamaydi |
+| 74 | Jazoni yengilrog‘i bilan almashtirish | 73 — chiqadi, 74 — yengiliga o‘tadi |
+| 74¹ | Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish | Kitob o‘qi — muddat qisqaradi: 1 kitob = 3 kun |
+| 75 | Kasallik yoki mehnat qobiliyatini yo‘qotish oqibatida jazodan ozod qilish | 67 — hukmgacha, 75 — hukmdan keyin |
+| 76 | Amnistiya akti yoki afv etish asosida jazodan ozod qilish | 68 — hukmgacha, 76 — hukmdan keyin |

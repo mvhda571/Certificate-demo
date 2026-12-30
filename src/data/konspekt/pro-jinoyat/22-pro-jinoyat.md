@@ -23,7 +23,7 @@ O‘sha qilmish xavfli retsidivist tomonidan sodir etilgan bo‘lsa, —
 
 Agar shaxs aliment majburiyatlari bo‘yicha qarzdorlikni to‘liq to‘lagan bo‘lsa, u javobgarlikdan ozod qilinadi.
 
-> Izoh (qonun matni emas): Bolani ta’minlashdan bo‘yin tovlash. Eslab qolish: 122 bolaga, 123 ota-onaga.
+> Izoh (qonun matni emas): Sud qarori yoki buyrug‘i bilan undiriladigan pulni 2 oydan ortiq to‘lamay, muhtoj bolani yoki mehnatga layoqatsiz shaxsni ta’minlamaslik. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 122 — bolaga, 123 — ota-onaga.
 
 ## 122¹-modda. Bolani chet davlat hududida nazoratsiz qoldirish
 
@@ -51,6 +51,8 @@ v) boshqa og‘ir oqibatlarga sabab bo‘lsa, —
 
 Agar shaxs O‘zbekiston Respublikasi fuqaroligiga ega bo‘lgan bolaning O‘zbekiston Respublikasiga qaytarilishini jinoyat aniqlangan kundan e’tiboran **o‘ttiz kun** ichida ta’minlagan bo‘lsa, javobgarlikdan ozod qilinadi, bundan ushbu moddaning ikkinchi va uchinchi qismlarida nazarda tutilgan hollar, shuningdek ilgari ushbu modda bo‘yicha javobgarlikdan ozod qilingan shaxslar mustasno.
 
+> Izoh (qonun matni emas): Bolani chet davlatda nazoratsiz tashlab ketish. Bu ota-onaga ham, hamrohlik qilgan odamga ham tegishli. Jinoyat bo‘lishining bir yo‘li — ma’muriy jazodan keyin takrorlash. Eslab qolish: Chet elda yolg‘iz bola.
+
 ## 123-modda. Ota-onani moddiy ta’minlashdan bo‘yin tovlash
 
 Voyaga yetgan shaxslarning mehnatga layoqatsiz va moddiy yordamga muhtoj bo‘lgan ota-onani yoki ularning o‘rnini bosuvchi shaxslarni moddiy ta’minlashdan bo‘yin tovlashi, ya’ni ularni moddiy jihatdan ta’minlash uchun sudning hal qiluv qaroriga binoan undirilishi lozim bo‘lgan mablag‘ni jami bo‘lib **ikki oydan** ortiq muddat mobaynida to‘lamasligi, shunday qilmish uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -59,13 +61,15 @@ Voyaga yetgan shaxslarning mehnatga layoqatsiz va moddiy yordamga muhtoj bo‘lg
 
 Agar shaxs aliment majburiyatlari bo‘yicha qarzdorlikni to‘liq to‘lagan bo‘lsa, u javobgarlikdan ozod qilinadi.
 
-> Izoh (qonun matni emas): Ota-onani ta’minlashdan bo‘yin tovlash. Eslab qolish: 122 bolaga, 123 ota-onaga.
+> Izoh (qonun matni emas): Voyaga yetgan farzandning sud belgilagan pulni 2 oydan ortiq to‘lamay, muhtoj ota-onasini ta’minlamasligi. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: 122 — bolaga, 123 — ota-onaga.
 
 ## 124-modda. Bolani almashtirib qo‘yish
 
 Tamagirlik yoki boshqa past niyatlarda qasddan bolani almashtirib qo‘yish —
 
 bazaviy hisoblash miqdorining **yigirma besh baravaridan ellik baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatdan to‘rt yuz sakson soatgacha** majburiy jamoat ishlari yoxud **uch yildan besh yilgacha** ozodlikni cheklash yoki **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
+
+> Izoh (qonun matni emas): Tama yoki boshqa past niyatda bolani boshqa bolaga qasddan almashtirib qo‘yish. Eslab qolish: Tug‘ruqxonada almashtirildi.
 
 ## 125-modda. Farzandlikka olish sirini oshkor qilish
 
@@ -83,6 +87,8 @@ v) og‘ir oqibatlarga sabab bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yuz baravaridan ikki yuz baravarigacha** miqdorda jarima yoki **uch yuz soatdan uch yuz oltmish soatgacha** majburiy jamoat ishlari yoxud **ikki yildan uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Farzandlikka olish sirini oluvchilar yoki vasiylik organi xohishiga qarshi oshkor qilish. Eslab qolish: Bola siri — begona aytmaydi.
+
 ## 125¹-modda. Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish
 
 Nikoh yoshiga yetmagan shaxs bilan haqiqatda nikoh munosabatlariga kirishish, shunday qilmish uchun ma’muriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa, —
@@ -97,13 +103,15 @@ Nikohi qonunda belgilangan tartibda qayd etilmagan shaxslar o‘rtasida, shu jum
 
 bazaviy hisoblash miqdorining **yetmish besh baravaridan bir yuz ellik baravarigacha** miqdorda jarima yoki **uch yuz oltmish soatdan to‘rt yuz soatgacha** majburiy jamoat ishlari yoxud **ikki yildan uch yilgacha** axloq tuzatish ishlari bilan jazolanadi.
 
+> Izoh (qonun matni emas): Nikoh yoshiga yetmagan bilan haqiqatda nikohda yashash, bolani shunday nikohga berish yoki qonuniy qayd etilmagan nikohga diniy marosim o‘tkazish. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: Yosh yetmagan yoki FHDY yo‘q.
+
 ## 126-modda. Ko‘p xotinli bo‘lish
 
 Ko‘p xotinli bo‘lish, ya’ni umumiy ro‘zg‘or asosida ikki yoki undan ortiq xotin bilan er-xotin bo‘lib yashash —
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima yoki **uch yilgacha** axloq tuzatish ishlari yoki **bir yildan uch yilgacha** ozodlikni cheklash yoxud **uch yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Ko‘p xotinlilik. Eslab qolish: 126 — ko‘p xotinlilik.
+> Izoh (qonun matni emas): Umumiy ro‘zg‘or asosida ikki yoki undan ortiq xotin bilan yashash. Eslab qolish: Belgisi — umumiy ro‘zg‘or.
 
 ## 126¹-modda. Oilaviy (maishiy) zo‘ravonlik
 
@@ -179,7 +187,7 @@ g) jabrlanuvchining o‘limiga sabab bo‘lsa, —
 
 **o‘n yildan o‘n ikki yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Oilaviy zo‘ravonlik. Eslab qolish: 126 ning “ukasi” — oilaviy zo‘ravonlik.
+> Izoh (qonun matni emas): Xotini (eri), sobiq eri yoki xotini, birga yashovchi yoki umumiy farzandi bor shaxsga zo‘ravonlik: huquqini cheklash, kamsitish, tan jarohati yetkazish. Jinoyat bo‘lishining bir yo‘li — ma’muriy jazodan keyin takrorlash. Eslab qolish: Sobiq er-xotin ham kiradi.
 
 ## 127-modda. Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish
 
@@ -187,7 +195,7 @@ Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish, —
 
 **besh yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
-> Izoh (qonun matni emas): Voyaga yetmaganni jinoyatga jalb qilish: 5–10 yil. Eslab qolish: 127 — bolani yetaklagan katta.
+> Izoh (qonun matni emas): Bolani jinoyat qilishga jalb etgan odam 5–10 yilga ozodlikdan mahrum qilinadi. Eslab qolish: 127 — jinoyatga, 276¹⁰ — yomon odatlarga.
 
 ## 127¹-modda. Tilanchilik qilish
 
@@ -209,6 +217,8 @@ v) boshqa shaxsni giyohvandlik vositalarini, ularning analoglarini yoki psixotro
 
 **uch yildan besh yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): Jamoat joylarida tilanchilik qilish. Bola, keksa yoki ojiz odamni tilanchilikka jalb qilish esa og‘irroq. Birinchi qismi bo‘yicha jinoyat bo‘lishi uchun avval shu qilmishga ma’muriy jazo qo‘llangan bo‘lishi kerak. Eslab qolish: O‘zi so‘radi — yengil, boshqani so‘ratdi — og‘ir.
+
 ## 128-modda. O‘n olti yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish
 
 **O‘n olti yoshga** to‘lmagan shaxs bilan jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —
@@ -229,18 +239,20 @@ v) jabrlanuvchini tarbiyalash, o‘qitish va (yoki) unga g‘amxo‘rlik qilish 
 
 **sakkiz yildan o‘n yilgacha** ozodlikdan mahrum qilish bilan jazolanadi.
 
+> Izoh (qonun matni emas): 16 yoshga to‘lmagan shaxs bilan jinsiy aloqa. Zo‘rlik bo‘lmasa ham jinoyat. Eslab qolish: 16 yoshgacha — roziligi hisobga olinmaydi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 122 | Bolani ta’minlashdan bo‘yin tovlash | 122 bolaga, 123 ota-onaga |
-| 122¹ | Bolani chet davlat hududida nazoratsiz qoldirish |  |
-| 123 | Ota-onani ta’minlashdan bo‘yin tovlash | 122 bolaga, 123 ota-onaga |
-| 124 | Bolani almashtirib qo‘yish |  |
-| 125 | Farzandlikka olish sirini oshkor qilish |  |
-| 125¹ | Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish |  |
-| 126 | Ko‘p xotinlilik | 126 — ko‘p xotinlilik |
-| 126¹ | Oilaviy zo‘ravonlik | 126 ning “ukasi” — oilaviy zo‘ravonlik |
-| 127 | Voyaga yetmaganni jinoyatga jalb qilish: 5–10 yil | 127 — bolani yetaklagan katta |
-| 127¹ | Tilanchilik qilish |  |
-| 128 | O‘n olti yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish |  |
+| 122 | Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash | 122 — bolaga, 123 — ota-onaga |
+| 122¹ | Bolani chet davlat hududida nazoratsiz qoldirish | Chet elda yolg‘iz bola |
+| 123 | Ota-onani moddiy ta’minlashdan bo‘yin tovlash | 122 — bolaga, 123 — ota-onaga |
+| 124 | Bolani almashtirib qo‘yish | Tug‘ruqxonada almashtirildi |
+| 125 | Farzandlikka olish sirini oshkor qilish | Bola siri — begona aytmaydi |
+| 125¹ | Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish | Yosh yetmagan yoki FHDY yo‘q |
+| 126 | Ko‘p xotinli bo‘lish | Belgisi — umumiy ro‘zg‘or |
+| 126¹ | Oilaviy (maishiy) zo‘ravonlik | Sobiq er-xotin ham kiradi |
+| 127 | Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish | 127 — jinoyatga, 276¹⁰ — yomon odatlarga |
+| 127¹ | Tilanchilik qilish | O‘zi so‘radi — yengil, boshqani so‘ratdi — og‘ir |
+| 128 | O‘n olti yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish | 16 yoshgacha — roziligi hisobga olinmaydi |
