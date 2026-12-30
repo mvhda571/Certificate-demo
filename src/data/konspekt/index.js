@@ -228,6 +228,9 @@ export const konspektCourses = {
   'pro-konstitutsiya': { key: 'pro-konstitutsiya', dir: 'pro-konstitutsiya', grade: 'kitob', subject: 'pro', track: 'konstitutsiya', group: 'huquq', official: true, title: 'Konstitutsiya', period: 'O‘zbekiston Respublikasi Konstitutsiyasi', midterm: 14,
     ru: { title: 'Конституция', period: 'Конституция Республики Узбекистан' },
     en: { title: 'Constitution', period: 'Constitution of the Republic of Uzbekistan' } },
+  'pro-diplomatiya': { key: 'pro-diplomatiya', dir: 'pro-diplomatiya', grade: 'kitob', subject: 'pro', track: 'diplomatiya', group: 'huquq', title: 'Diplomatiya', period: 'Xalqaro munosabatlar, xalqaro huquq va diplomatik xizmat', midterm: 7,
+    ru: { title: 'Дипломатия', period: 'Международные отношения, международное право и дипломатическая служба' },
+    en: { title: 'Diplomacy', period: 'International relations, international law and the diplomatic service' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

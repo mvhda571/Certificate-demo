@@ -8666,6 +8666,182 @@
     }
    ]
   },
+  "pro-diplomatiya": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Diplomat kim va unga nima kerak",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "Кто такой дипломат и что ему нужно"
+     },
+     "en": {
+      "title": "Who a diplomat is and what they need"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Xalqaro munosabatlar nazariyalari",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "Теории международных отношений"
+     },
+     "en": {
+      "title": "Theories of international relations"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Xalqaro munosabatlar tizimlari tarixi",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "История систем международных отношений"
+     },
+     "en": {
+      "title": "History of the systems of international relations"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Milliy manfaat, kuch va geosiyosat",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "Национальный интерес, сила и геополитика"
+     },
+     "en": {
+      "title": "National interest, power and geopolitics"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Xalqaro huquqning asosiy prinsiplari",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Основные принципы международного права"
+     },
+     "en": {
+      "title": "Basic principles of international law"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Xalqaro huquq manbalari va shartnomalar",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Источники международного права и договоры"
+     },
+     "en": {
+      "title": "Sources of international law and treaties"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Nizolarni hal etish va xalqaro sudlar",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Разрешение споров и международные суды"
+     },
+     "en": {
+      "title": "Settling disputes and international courts"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Xalqaro gumanitar huquq va inson huquqlari",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Международное гуманитарное право и права человека"
+     },
+     "en": {
+      "title": "International humanitarian law and human rights"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Diplomatik huquq: 1961-yilgi Vena konvensiyasi",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Дипломатическое право: Венская конвенция 1961 года"
+     },
+     "en": {
+      "title": "Diplomatic law: the 1961 Vienna Convention"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Konsullik huquqi va diplomatik martabalar",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Консульское право и дипломатические ранги"
+     },
+     "en": {
+      "title": "Consular law and diplomatic ranks"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Diplomatik protokol va hujjatlar",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Дипломатический протокол и документы"
+     },
+     "en": {
+      "title": "Diplomatic protocol and documents"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Muzokara olib borish san’ati",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Искусство ведения переговоров"
+     },
+     "en": {
+      "title": "The art of negotiation"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Asosiy xalqaro tashkilotlar",
+     "section": "IV bob. Xalqaro tashkilotlar va O‘zbekiston",
+     "cards": 3,
+     "ru": {
+      "title": "Основные международные организации"
+     },
+     "en": {
+      "title": "Main international organizations"
+     }
+    },
+    {
+     "id": 14,
+     "title": "O‘zbekiston tashqi siyosati va Markaziy Osiyo",
+     "section": "IV bob. Xalqaro tashkilotlar va O‘zbekiston",
+     "cards": 3,
+     "ru": {
+      "title": "Внешняя политика Узбекистана и Центральная Азия"
+     },
+     "en": {
+      "title": "Uzbekistan’s foreign policy and Central Asia"
+     }
+    }
+   ]
+  },
   "pro-fizika": {
    "langs": [
     "ru",

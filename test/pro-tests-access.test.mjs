@@ -17,8 +17,8 @@ test('test API: Standart va sinov faqat ochiq darslik testlarini, 1-mavzu testin
       }
       const open = await start(account, { part: 'topic', topicId: 1 });
       assert.equal(open.status, 200);
-      // Qonun kitobida har modda bir marta so'raladi, shuning uchun 1-mavzu testi qisqaroq bo'lishi mumkin.
-      if (entry.official) assert.ok(open.body.questions.length >= 5, entry.key);
+      // Huquq kurslarida faqat tayyor yozilgan savollar chiqadi, shuning uchun 1-mavzu testi qisqaroq.
+      if (entry.group) assert.ok(open.body.questions.length >= 5, entry.key);
       else assert.equal(open.body.questions.length, 15);
       const text = JSON.stringify(open.body);
       assert.equal(secrets.find((secret) => text.includes(secret)), undefined, entry.key);
