@@ -36,6 +36,13 @@ export function forecastBySubject(attempts) {
 
 // Natijalar tarixi: to'liq mock (testId `mock-…`) va daraja aniqlash testi (testId faqat fan nomi, kind 'mock') bitta bo'limda.
 export const isLevelTest = attempt => !String(attempt.testId || '').startsWith('mock-') && (attempt.type === 'mock' || examSubjects.some(({ id }) => id === attempt.testId))
+// Mock va daraja testining sarlavhasi serverda o'zbekcha saqlanadi, shuning uchun testId bo'yicha interfeys tilida tuziladi.
+export const testTitle = (t, { testId, title, kind, type = kind }) => {
+  const [, subject, variant] = /^mock-(.+)-(\d{1,3})$/.exec(testId) || []
+  if (subject) return `${t(`mock.subjects.${subject}`)} · ${t('mock.format')} · ${variant}`
+  if (isLevelTest({ testId, type })) return t('ui.trial.title', { subject: t(`mistakes.subjects.${subjectOf(testId)}`) })
+  return title || testId
+}
 export const splitAttempts = attempts => {
   const exams = attempts.filter(item => String(item.testId || '').startsWith('mock-') || isLevelTest(item))
   return { topics: attempts.filter(item => !exams.includes(item)), exams }

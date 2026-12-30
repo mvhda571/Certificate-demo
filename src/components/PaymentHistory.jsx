@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { formatDateTime, formatNumber } from '../utils/format'
-import { apiErrorText } from '../utils/apiErrors'
+import { fetchJson } from '../utils/fetchJson'
+import { ContentStatus } from './ContentStatus'
 
 const STATUS_TONE = { approved: 'text-emerald-600', pending: 'text-amber-600', rejected: 'text-red-600' }
 
@@ -10,13 +11,10 @@ export function PaymentHistory() {
   const { t } = useTranslation()
   const [data, setData] = useState(null)
   const [error, setError] = useState('')
-  useEffect(() => {
-    fetch('/api/me/payments', { credentials: 'same-origin' })
-      .then(async response => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'internal_error'); setData(body) })
-      .catch(failure => setError(failure.message))
-  }, [])
+  const load = () => fetchJson('/api/me/payments').then(setData, failure => setError(failure.message))
+  useEffect(() => { void load() }, [])
 
-  if (error) return <p role="alert" className="text-sm text-red-600">{apiErrorText(error)}</p>
+  if (error) return <ContentStatus error={error} retry={() => { setError(''); void load() }} className="py-4"/>
   if (!data) return <p className="text-sm text-slate-500">{t('ui.loading')}</p>
   const { access, payments } = data
   return <div className="space-y-4">

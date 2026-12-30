@@ -1,3 +1,4 @@
+import { create } from 'zustand'
 import { useUserStore } from '../store/useUserStore'
 
 // Brauzerdagi o'quv store'larini akkauntga bog'laydi: kirganda serverdagi nusxa olinadi, o'zgarishlar
@@ -19,6 +20,8 @@ const setDirty = (key, value) => {
 }
 
 let currentUserId = ''
+// failed: natijalar serverdan olinmadi — sahifa «hali test yo'q» deb aldamasin (ResultsPage).
+export const useCloudStatus = create(() => ({ failed: false }))
 
 // Kalitlar tartibiga bog'liq bo'lmagan matn: Postgres jsonb kalitlarni qayta tartiblaydi, oddiy JSON.stringify esa "o'zgardi" derdi.
 export function canonical(value) {
@@ -77,6 +80,17 @@ function adopt(entry, data, version) {
   entry.synced = data ? canonical(entry.pick({ ...entry.empty, ...data })) : ''
 }
 
+// Kirganda va «Qayta urinish» bosilganda.
+export function syncNow() {
+  const userId = currentUserId
+  useCloudStatus.setState({ failed: false })
+  if (!userId) return Promise.resolve()
+  return syncAll(userId).catch(error => {
+    console.error('[cloud-state]', error.message)
+    if (userId === currentUserId) useCloudStatus.setState({ failed: true })
+  })
+}
+
 async function syncAll(userId) {
   const meta = readMeta()
   if (meta.ownerId && meta.ownerId !== userId) {
@@ -105,11 +119,11 @@ async function syncAll(userId) {
   }
   // load bazadagi urinishlarni oladi va ularni qo'llaydigan funksiya qaytaradi. Bu ma'lumot serverdan kelgani uchun
   // qayta yuklanmaydi (avval har sahifa ochilishida 2 ta ortiqcha saqlash so'rovi ketardi).
-  for (const entry of entries.values()) entry.load?.().then(apply => {
+  await Promise.all([...entries.values()].map(entry => entry.load?.().then(apply => {
     if (userId !== currentUserId) return
     for (const item of entries.values()) item.applying = true
     try { apply() } finally { for (const item of entries.values()) item.applying = false }
-  }).catch(error => console.error('[cloud-state]', error.message))
+  })))
 }
 
 // merge(local, remote) — ikki qurilmadagi o'zgarishlarni birlashtirish.
@@ -133,7 +147,7 @@ export function startCloudSync() {
     const userId = isAuthenticated ? profile.userId : ''
     if (userId === currentUserId) return
     currentUserId = userId
-    if (userId) syncAll(userId).catch(error => console.error('[cloud-state]', error.message))
+    void syncNow()
   }
   useUserStore.subscribe(onUser)
   onUser(useUserStore.getState())

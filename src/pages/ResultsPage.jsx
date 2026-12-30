@@ -6,8 +6,10 @@ import { SubjectProgressCharts } from '../components/SubjectProgressCharts'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { attemptDate, useTestStore } from '../store/useTestStore'
-import { estimateGrade, forecastBySubject, isLevelTest, splitAttempts } from '../utils/examResult'
+import { estimateGrade, forecastBySubject, isLevelTest, splitAttempts, testTitle } from '../utils/examResult'
 import { subjectOf } from '../utils/testSubject'
+import { syncNow, useCloudStatus } from '../utils/cloudState'
+import { ContentStatus } from '../components/ContentStatus'
 import { isSkipped } from '../utils/skipped'
 import { useUserStore } from '../store/useUserStore'
 import { formatLocalizedDate } from '../utils/format'
@@ -17,6 +19,7 @@ import { MathText } from '../components/MathText'
 export function ResultsPage() {
   const { t, i18n } = useTranslation()
   const attempts = useTestStore(state => state.attempts)
+  const syncFailed = useCloudStatus(state => state.failed)
   const completed = useLearningStore(state => state.completed)
   const { profile, points } = useUserStore()
   const forecasts = forecastBySubject(attempts)
@@ -26,6 +29,7 @@ export function ResultsPage() {
   const cards = [[BarChart3,t('resultsPage.testCount'),attempts.length],[BookOpenCheck,t('resultsPage.completedLessons'),lessonCount],[Target,t('resultsPage.totalXp'),points]]
   return <div className="space-y-6">
     <section className="hero-panel"><p className="eyebrow">{t('resultsPage.cabinet')}</p><h1 className="page-title">{t('resultsPage.welcome',{name:profile.name.split(' ')[0]})}</h1><p className="mt-2 text-sm text-slate-500 dark:text-slate-300">{t('resultsPage.intro')}</p></section>
+    {syncFailed && <section className="card-panel p-5"><ContentStatus error="sync" text={t('resultsPage.syncError')} retry={syncNow} className=""/></section>}
     <SubjectForecasts rows={forecasts} t={t}/>
     <div className="grid grid-cols-3 gap-3 sm:gap-4">{cards.map(([Icon,label,value])=><div key={label} className="card-panel min-w-0 p-4 sm:p-5"><Icon className="h-5 w-5 text-blue-600"/><p className="mt-3 text-xs leading-5 text-slate-500 dark:text-slate-300 sm:mt-5 sm:text-sm">{label}</p><p className="mt-1 break-words text-2xl font-black sm:text-3xl">{value}</p></div>)}</div>
     <SubjectProgressCharts/>
@@ -73,7 +77,7 @@ function AttemptHistory({ attempt, locale, t }) {
   const level = isLevelTest(attempt)
   return <article>
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full flex-wrap items-center justify-between gap-4 p-5 text-left transition hover:bg-slate-50 dark:hover:bg-slate-800/50">
-      <div><p className="font-semibold">{level ? t('ui.trial.title', { subject: t(`mistakes.subjects.${subjectOf(attempt.testId)}`) }) : attempt.title||attempt.testId}{level && <span className="ml-2 pill inline-block whitespace-nowrap bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300">{t('resultsPage.levelBadge')}</span>}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{formatLocalizedDate(attemptDate(attempt), locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}{skipped > 0 && ` · ${t('resultsPage.skippedCount',{count:skipped})}`}</p></div>
+      <div><p className="font-semibold">{testTitle(t, attempt)}{level && <span className="ml-2 pill inline-block whitespace-nowrap bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300">{t('resultsPage.levelBadge')}</span>}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{formatLocalizedDate(attemptDate(attempt), locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}{skipped > 0 && ` · ${t('resultsPage.skippedCount',{count:skipped})}`}</p></div>
       <div className="flex items-center gap-3"><div className="text-right"><b className="text-xl">{attempt.percent}%</b><span className="ml-3 pill bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10">{estimateGrade(attempt.percent) || t('resultsPage.belowC')}</span></div><span className={`text-xl transition ${open?'rotate-180':''}`}>⌄</span></div>
     </button>
     {open && <div className="border-t border-slate-100 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/30">{errors.length?<div className="space-y-3">{errors.map((error,index)=><ErrorAccordion key={error.id||`${attempt.id}-${index}`} error={error} index={index} t={t}/>)}</div>:<div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-center text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10">{t(skipped ? 'resultsPage.onlySkipped' : 'resultsPage.noMistakes')}</div>}</div>}

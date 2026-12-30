@@ -6,6 +6,8 @@ import { useUserStore } from './useUserStore'
 // ochilganda darhol to'g'ri chiqadi. `ownerId` — kimniki ekani; boshqa akkauntga ko'rsatilmaydi.
 const MIN_INTERVAL = 20_000
 let lastLoad = 0
+// Buzuq javob (yoki brauzerda saqlanib qolgani) reyting sahifasini yiqitmasin.
+const isAwards = value => Array.isArray(value?.cups) && Array.isArray(value.fresh) && Boolean(value.week)
 
 export const useAwardsStore = create(persist((set, get) => ({
   ownerId: '',
@@ -19,6 +21,7 @@ export const useAwardsStore = create(persist((set, get) => ({
       const response = await fetch('/api/awards', { credentials: 'same-origin', headers: { Accept: 'application/json' }, cache: 'no-store' })
       if (!response.ok) return
       const awards = await response.json()
+      if (!isAwards(awards)) return
       if (useUserStore.getState().profile.userId === userId) set({ ownerId: userId, awards })
     } catch { /* internet yo'q: oxirgi holat qoladi */ }
   },
@@ -38,5 +41,5 @@ export const useAwardsStore = create(persist((set, get) => ({
 export function useAwards() {
   const userId = useUserStore(state => state.profile.userId)
   const { ownerId, awards } = useAwardsStore()
-  return userId && ownerId === userId ? awards : null
+  return userId && ownerId === userId && isAwards(awards) ? awards : null
 }

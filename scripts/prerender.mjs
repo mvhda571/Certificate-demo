@@ -1,5 +1,5 @@
 // Landing matnini dist/index.html ichiga yozadi: qidiruv tizimlari va JS yuklanmagan holat uchun matn HTML'da bo'ladi.
-// React (createRoot) yuklangach #root ichini o'zi chizadi. Sessiyasi bor foydalanuvchiga bu HTML ko'rsatilmaydi (theme-init.js).
+// React (createRoot) yuklangach #root ichini o'zi chizadi. Sessiyasi bor foydalanuvchiga landing emas, yuklanish ekrani ko'rinadi (theme-init.js, src/prerender.jsx).
 import { readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { resolve } from 'node:path';
@@ -13,6 +13,6 @@ const indexPath = resolve('dist/index.html');
 const index = readFileSync(indexPath, 'utf8');
 const marker = '<div id="root"></div>';
 if (!index.includes(marker)) throw new Error('prerender: dist/index.html da #root topilmadi');
-writeFileSync(indexPath, index.replace(marker, `<div id="root"><div data-prerender>${html}</div></div>`));
+writeFileSync(indexPath, index.replace(marker, `<div id="root">${html}</div>`));
 rmSync(resolve('dist-ssr'), { recursive: true, force: true });
 console.log(`prerender: ${Math.round(html.length / 1024)} KB landing HTML dist/index.html ga yozildi`);

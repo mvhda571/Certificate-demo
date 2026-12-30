@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
-import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigationType, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { trackPage } from './utils/monitoring'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -13,6 +13,7 @@ import { AuthGate } from './components/AuthGate'
 import { WelcomeTour } from './components/WelcomeTour'
 import { BottomNav } from './components/BottomNav'
 import { ProfileRealtimeSync } from './components/ProfileRealtimeSync'
+import { BootScreen } from './components/BootScreen'
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { getAccess } from './utils/premium'
 import { loadChunk } from './utils/loadChunk'
@@ -40,8 +41,6 @@ const BiologyGradesPage = lazyPage(() => import('./pages/PhysicsPage'), 'Biology
 const BiologyGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'BiologyGradePage')
 const MathGradesPage = lazyPage(() => import('./pages/MathGradesPage'), 'MathGradesPage')
 const MathTrackPage = lazyPage(() => import('./pages/MathGradesPage'), 'MathTrackPage')
-const UzbekGradePage = lazyPage(() => import('./pages/UzbekGradePage'), 'UzbekGradePage')
-const LiteratureGradePage = lazyPage(() => import('./pages/LiteratureGradePage'), 'LiteratureGradePage')
 const LanguageLiteratureGradePage = lazyPage(() => import('./pages/LanguageLiteraturePage'), 'LanguageLiteratureGradePage')
 const LanguageLiteratureGradesPage = lazyPage(() => import('./pages/LanguageLiteraturePage'), 'LanguageLiteratureGradesPage')
 const MilestoneController = lazyPage(() => import('./components/MilestoneController'), 'MilestoneController')
@@ -97,6 +96,13 @@ function SubjectMilestones() {
   return pathname.startsWith('/subjects/') ? <MilestoneController /> : null
 }
 
+// Ona tili va adabiyot avval alohida fan edi: eski havolalar birlashgan bo'limning o'sha sinfiga olib boradi.
+function OldGradeRedirect({ section }) {
+  const { gradeId } = useParams()
+  const { search } = useLocation()
+  return <Navigate to={`/subjects/ona-tili-adabiyot/grade/${gradeId}/${section}${search}`} replace/>
+}
+
 // Har bir sahifa ochilishi analitikaga (yo'l faqat, query/hashsiz).
 function PageViews() {
   const { pathname } = useLocation()
@@ -113,12 +119,12 @@ function ScrollToTop() {
 }
 
 function App() {
-  const { t } = useTranslation()
   const { darkMode, language } = useThemeStore()
   const [examFullscreen, setExamFullscreen] = useState(Boolean(document.fullscreenElement))
   const isAuthenticated = useUserStore((state) => state.isAuthenticated)
   const userRole = useUserStore((state) => state.profile.role)
   const authStatus = useUserStore((state) => state.authStatus)
+  const authError = useUserStore((state) => state.authError)
   const setAuthenticatedUser = useUserStore((state) => state.setAuthenticatedUser)
   const setUnauthenticated = useUserStore((state) => state.setUnauthenticated)
   const [pendingAccount, setPendingAccount] = useState(null)
@@ -133,8 +139,9 @@ function App() {
   useEffect(() => {
     if (authStatus !== 'ready') return
     if (isAuthenticated) localStorage.setItem(SESSION_HINT, '1')
-    else localStorage.removeItem(SESSION_HINT)
-  }, [authStatus, isAuthenticated])
+    // Server vaqtincha javob bermasa, sessiya tugagan hisoblanmaydi.
+    else if (authError !== 'errUnavailable') localStorage.removeItem(SESSION_HINT)
+  }, [authError, authStatus, isAuthenticated])
   useEffect(() => { const syncFullscreen = () => setExamFullscreen(Boolean(document.fullscreenElement)); document.addEventListener('fullscreenchange', syncFullscreen); return () => document.removeEventListener('fullscreenchange', syncFullscreen) }, [])
   useEffect(() => {
     let active = true
@@ -164,9 +171,8 @@ function App() {
 
   if (!isAuthenticated) {
     // Avval kirmagan mehmon landing'ni darhol ko'radi, sessiya fonda tekshiriladi.
-    if (authStatus === 'checking' && localStorage.getItem(SESSION_HINT) === '1') {
-      return <div className="grid min-h-screen place-items-center text-sm font-semibold text-slate-500">{t('ui.loading')}</div>
-    }
+    // has-session belgisini theme-init.js qo'yadi (avval kirgan yoki Telegram ichida ochilgan).
+    if (authStatus === 'checking' && document.documentElement.classList.contains('has-session')) return <BootScreen />
     return <AuthGate key={pendingAccount?.id || 'guest'} initialAccount={pendingAccount} />
   }
 
@@ -212,9 +218,9 @@ function App() {
                   <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId" element={<LanguageLiteratureGradePage />} />
                   <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId/:section" element={<LanguageLiteratureGradePage />} />
                   <Route path="/subjects/ona-tili" element={<Navigate to="/subjects/ona-tili-adabiyot" replace />} />
-                  <Route path="/subjects/ona-tili/grade/:gradeId" element={<UzbekGradePage />} />
+                  <Route path="/subjects/ona-tili/grade/:gradeId" element={<OldGradeRedirect section="ona-tili" />} />
                   <Route path="/subjects/adabiyot" element={<Navigate to="/subjects/ona-tili-adabiyot" replace />} />
-                  <Route path="/subjects/adabiyot/grade/:gradeId" element={<LiteratureGradePage />} />
+                  <Route path="/subjects/adabiyot/grade/:gradeId" element={<OldGradeRedirect section="adabiyot" />} />
                   <Route path="/subjects/matematika/grades" element={<MathGradesPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId" element={<MathTrackPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
