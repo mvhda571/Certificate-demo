@@ -39,9 +39,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (80-modda): Sud ota-onalik huquqidan mahrum qilish haqidagi sudning hal qiluv qarori qonuniy kuchga kirgandan keyin _____ kun ichida ushbu qarorning ko‘chirmasini bolaning tug‘ilganligi davlat tomonidan ro‘yxatga olingan fuqarolik holati dalolatnomalarini qayd etish organiga yuborishi shart.",
    "o": [
-    "o‘n besh",
+    "besh",
     "ikki",
-    "yigirma",
+    "bir",
     "uch"
    ],
    "a": 3,
@@ -52,9 +52,9 @@
    "q": "Bo‘sh joyni to‘ldiring (72-modda): O‘zaro nikohda bo‘lmagan voyaga yetmagan ota-ona ulardan bola tug‘ilganda hamda ularning onaligi va (yoki) otaligi belgilanganda _____ yoshga to‘lishlari bilan ota-onalik huquqlarini mustaqil ravishda amalga oshirishga haqlidirlar.",
    "o": [
     "o‘n olti",
-    "yigirma besh",
+    "o‘n sakkiz",
     "o‘n to‘rt",
-    "o‘ttiz besh"
+    "o‘n ikki"
    ],
    "a": 0,
    "e": "O‘zaro nikohda bo‘lmagan voyaga yetmagan ota-ona ulardan bola tug‘ilganda hamda ularning onaligi va (yoki) otaligi belgilanganda o‘n olti yoshga to‘lishlari bilan ota-onalik huquqlarini mustaqil ravishda amalga oshirishga haqlidirlar.",
@@ -63,10 +63,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (92-modda): Ota-ona va _____ yoshga to‘lgan voyaga yetmagan bolalar o‘rtasida qonunda belgilangan tartibda umumiy mulk huquqi vujudga kelishi mumkin.",
    "o": [
-    "o‘ttiz besh",
+    "o‘n olti",
     "o‘n to‘rt",
-    "yigirma bir",
-    "yigirma besh"
+    "o‘n ikki",
+    "o‘n sakkiz"
    ],
    "a": 1,
    "e": "Ota-ona va o‘n to‘rt yoshga to‘lgan voyaga yetmagan bolalar o‘rtasida qonunda belgilangan tartibda umumiy mulk huquqi vujudga kelishi mumkin.",
@@ -160,9 +160,9 @@
    "q": "Bo‘sh joyni to‘ldiring (56-modda): Nikohning haqiqiy emas deb topilishi shunday nikohdan tug‘ilgan yoki nikoh haqiqiy emas deb topilgan kundan keyin _____ kun ichida tug‘ilgan bolalarning huquqlariga ta’sir etmaydi.",
    "o": [
     "uch yuz",
-    "sakkiz",
-    "yigirma",
-    "besh"
+    "ikki yuz ellik",
+    "ikki yuz yetmish",
+    "uch yuz oltmish"
    ],
    "a": 0,
    "e": "Nikohning haqiqiy emas deb topilishi shunday nikohdan tug‘ilgan yoki nikoh haqiqiy emas deb topilgan kundan keyin uch yuz kun ichida tug‘ilgan bolalarning huquqlariga ta’sir etmaydi.",
@@ -171,10 +171,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (13-modda): Nikoh tuzish nikohlanuvchilarning fuqarolik holati dalolatnomalarini qayd etish organlariga ariza berganlaridan keyin _____ oy o‘tgach, shaxsan ularning ishtirokida amalga oshiriladi.",
    "o": [
-    "o‘ttiz",
+    "ikki",
     "bir",
-    "o‘n",
-    "sakkiz"
+    "uch",
+    "to‘rt"
    ],
    "a": 1,
    "e": "Nikoh tuzish nikohlanuvchilarning fuqarolik holati dalolatnomalarini qayd etish organlariga ariza berganlaridan keyin bir oy o‘tgach, shaxsan ularning ishtirokida amalga oshiriladi.",
@@ -195,9 +195,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (70-modda): _____ yoshga to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi.",
    "o": [
-    "o‘ttiz besh",
+    "o‘n ikki",
     "o‘n",
-    "yigirma bir",
+    "yetti",
     "o‘n to‘rt"
    ],
    "a": 1,
@@ -293,8 +293,8 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (96-modda): Ota-ona va bola alohida-alohida yashagan taqdirda, vasiylik va homiylik organlari, shuningdek _____ yoshga to‘lgan bola bir vaqtning o‘zida ota va onadan voyaga yetmagan bolalarning ta’minoti uchun aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqli.",
    "o": [
-    "o‘ttiz besh",
-    "yigirma bir",
+    "o‘n olti",
+    "o‘n ikki",
     "o‘n sakkiz",
     "o‘n to‘rt"
    ],
@@ -305,10 +305,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (60-modda): Agar nikoh tugaganidan keyin _____ kun ichida bola tug‘ilsa va bu davrda ayol yangi nikohga kirgan bo‘lsa, bola yangi nikohda tug‘ilgan hisoblanadi.",
    "o": [
-    "uch",
-    "yigirma",
+    "ikki yuz ellik",
+    "ikki yuz yetmish",
     "uch yuz",
-    "bir"
+    "uch yuz oltmish"
    ],
    "a": 2,
    "e": "Agar nikoh tugaganidan keyin uch yuz kun ichida bola tug‘ilsa va bu davrda ayol yangi nikohga kirgan bo‘lsa, bola yangi nikohda tug‘ilgan hisoblanadi.",
@@ -341,10 +341,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (171-modda): Farzandlikka olishni bekor qilish to‘g‘risidagi ishlarni hal qilishda _____ yoshga to‘lgan bolaning fikri hisobga olinadi.",
    "o": [
-    "o‘n sakkiz",
-    "o‘n olti",
+    "o‘n ikki",
+    "o‘n to‘rt",
     "o‘n",
-    "yigirma bir"
+    "yetti"
    ],
    "a": 2,
    "e": "Farzandlikka olishni bekor qilish to‘g‘risidagi ishlarni hal qilishda o‘n yoshga to‘lgan bolaning fikri hisobga olinadi.",
@@ -377,8 +377,8 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (4¹-modda): _____ nafar va undan ortiq o‘n sakkiz yoshga to‘lmagan bolasi bo‘lgan oila ko‘p bolali oiladir.",
    "o": [
-    "yetti",
-    "to‘qqiz",
+    "ikki",
+    "besh",
     "uch",
     "to‘rt"
    ],
@@ -402,9 +402,9 @@
    "q": "Bo‘sh joyni to‘ldiring (172-modda): _____ yoshga to‘lgan bolaning familiyasi, ismi va ota ismi faqat uning roziligi bilan o‘zgartirilishi mumkin.",
    "o": [
     "o‘n",
-    "o‘ttiz besh",
-    "o‘n olti",
-    "yigirma bir"
+    "o‘n ikki",
+    "o‘n to‘rt",
+    "yetti"
    ],
    "a": 0,
    "e": "O‘n yoshga to‘lgan bolaning familiyasi, ismi va ota ismi faqat uning roziligi bilan o‘zgartirilishi mumkin.",
@@ -451,8 +451,8 @@
    "o": [
     "o‘n to‘rt",
     "o‘n",
-    "yigirma bir",
-    "yigirma besh"
+    "o‘n ikki",
+    "yetti"
    ],
    "a": 1,
    "e": "O‘n yoshga to‘lgan bolalarni ularning roziligi bilan tutingan (foster) oilaga berish mumkin.",
@@ -473,9 +473,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (223-modda): O‘lim sodir bo‘lganligi haqidagi ariza o‘lim sodir bo‘lgan kuni yoki murda topilgach, _____ kundan kechiktirmay berilishi zarur.",
    "o": [
-    "o‘n",
-    "olti",
-    "o‘n besh",
+    "ikki",
+    "yetti",
+    "bir",
     "uch"
    ],
    "a": 3,

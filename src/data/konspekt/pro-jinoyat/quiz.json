@@ -60,9 +60,9 @@
     "q": "Bo‘sh joyni to‘ldiring (8-modda): Hech kim aynan bitta jinoyat uchun _____ marta javobgarlikka tortilishi mumkin emas.",
     "o": [
      "ikki",
-     "yigirma",
-     "olti",
-     "uch"
+     "biror",
+     "bir",
+     "birinchi"
     ],
     "a": 0,
     "e": "Hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas."
@@ -250,7 +250,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (15-modda): O‘ta og‘ir jinoyatlarga qasddan sodir etilib, qonunda _____ yildan ortiq muddatga ozodlikdan mahrum qilish yoxud umrbod ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi.",
     "o": [
-     "ikki",
+     "yetti",
      "sakkiz",
      "o‘n besh",
      "o‘n"
@@ -261,9 +261,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (15-modda): Og‘ir jinoyatlarga qasddan sodir etilib, qonunda _____ yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi.",
     "o": [
-     "ikki",
+     "uch",
      "sakkiz",
-     "o‘ttiz",
+     "yetti",
      "besh"
     ],
     "a": 3,
@@ -395,10 +395,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (17-modda): Jinoyat sodir etgunga qadar _____ yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar.",
     "o": [
-     "yigirma besh",
+     "o‘n sakkiz",
      "o‘n olti",
-     "o‘ttiz besh",
-     "yigirma bir"
+     "o‘n to‘rt",
+     "o‘n ikki"
     ],
     "a": 1,
     "e": "Jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar."
@@ -441,7 +441,7 @@
     "o": [
      "yigirma besh",
      "yigirma bir",
-     "o‘ttiz besh",
+     "yigirma",
      "o‘n sakkiz"
     ],
     "a": 3,
@@ -1014,8 +1014,8 @@
     "o": [
      "uch",
      "olti",
-     "besh",
-     "o‘ttiz"
+     "ikki",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Intizomiy qismga jo‘natish jazosi ushbu Kodeks Maxsus qismining moddasida nazarda tutilgan hollarda uch oydan bir yilgacha muddatga qo‘llaniladi."
@@ -1023,10 +1023,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (48¹-modda): Ozodlikni cheklash _____ oydan besh yilgacha muddatga tayinlanadi hamda sud tomonidan belgilanadigan organlar nazorati ostida o‘taladi.",
     "o": [
-     "o‘n besh",
-     "o‘n",
+     "ikki",
+     "uch",
      "bir",
-     "besh"
+     "olti"
     ],
     "a": 2,
     "e": "Ozodlikni cheklash bir oydan besh yilgacha muddatga tayinlanadi hamda sud tomonidan belgilanadigan organlar nazorati ostida o‘taladi."
@@ -1034,8 +1034,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (50-modda): Ozodlikdan mahrum qilish _____ oydan yigirma yilgacha muddatga belgilanadi, ushbu moddaning uchinchi qismida nazarda tutilgan hollar bundan mustasno.",
     "o": [
-     "o‘n",
-     "o‘n besh",
+     "ikki",
+     "uch",
      "bir",
      "olti"
     ],
@@ -1048,7 +1048,7 @@
      "yigirma bir",
      "o‘n olti",
      "o‘n sakkiz",
-     "o‘ttiz besh"
+     "yigirma besh"
     ],
     "a": 2,
     "e": "Umrbod ozodlikdan mahrum qilish jazosi ayolga, o‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxsga va oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas."
@@ -1080,7 +1080,7 @@
     "o": [
      "besh",
      "o‘n besh",
-     "o‘ttiz",
+     "sakkiz",
      "ikki"
     ],
     "a": 0,
@@ -1114,7 +1114,7 @@
      "o‘n sakkiz",
      "o‘n olti",
      "yigirma besh",
-     "o‘ttiz besh"
+     "yigirma"
     ],
     "a": 0,
     "e": "Uzoq muddatga ozodlikdan mahrum qilish jazosi ayolga, o‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxsga va oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas."
@@ -1324,10 +1324,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (64-modda): Agar ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyat sodir etilgan kundan boshlab _____ yil, og‘ir yoki o‘ta og‘ir jinoyat sodir etilgan kundan boshlab yigirma besh yil o‘tgan bo‘lsa, shaxs javobgarlikka tortilishi mumkin emas.",
     "o": [
-     "olti",
+     "besh",
      "o‘n",
-     "bir",
-     "uch"
+     "yetti",
+     "o‘n besh"
     ],
     "a": 1,
     "e": "Agar ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyat sodir etilgan kundan boshlab o‘n yil, og‘ir yoki o‘ta og‘ir jinoyat sodir etilgan kundan boshlab yigirma besh yil o‘tgan bo‘lsa, shaxs javobgarlikka tortilishi mumkin emas."
@@ -1381,10 +1381,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (69-modda): Agar mahkum ushbu moddada nazarda tutilgan jazoni o‘tashdan bo‘yin tovlasa, jazoni ijro etish muddati _____ baravar ko‘payadi va jazoni o‘tashdan bo‘yin tovlagan kundan boshlab hisoblanadi, lekin yigirma besh yildan oshmasligi kerak.",
     "o": [
-     "yigirma",
-     "o‘n besh",
+     "bir yarim",
+     "uch",
      "ikki",
-     "o‘ttiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Agar mahkum ushbu moddada nazarda tutilgan jazoni o‘tashdan bo‘yin tovlasa, jazoni ijro etish muddati ikki baravar ko‘payadi va jazoni o‘tashdan bo‘yin tovlagan kundan boshlab hisoblanadi, lekin yigirma besh yildan oshmasligi kerak."
@@ -1405,8 +1405,8 @@
     "o": [
      "uch",
      "besh",
-     "o‘n",
-     "yigirma"
+     "ikki",
+     "yetti"
     ],
     "a": 0,
     "e": "Bunda jazoni o‘tash muddati har bir o‘qilgan kitob uchun uch kunga, biroq bir yilda ko‘pi bilan o‘ttiz kungacha qisqartirilishi mumkin."
@@ -1416,8 +1416,8 @@
     "o": [
      "ikki",
      "bir",
-     "o‘ttiz",
-     "o‘n besh"
+     "yarim",
+     "bir yarim"
     ],
     "a": 1,
     "e": "Sinov muddati bir yildan uch yilgacha belgilanib, hukm chiqarilgan kundan boshlab hisoblanadi."
@@ -1449,7 +1449,7 @@
     "o": [
      "yigirma besh",
      "yigirma",
-     "bir",
+     "o‘n besh",
      "o‘ttiz"
     ],
     "a": 0,
@@ -1573,7 +1573,7 @@
     "q": "Bo‘sh joyni to‘ldiring (84¹-modda): Ozodlikni cheklash voyaga yetmagan mahkumlarga nisbatan asosiy jazo chorasi sifatida _____ oydan ikki yilgacha muddatga tayinlanadi.",
     "o": [
      "olti",
-     "o‘n",
+     "ikki",
      "bir",
      "uch"
     ],
@@ -1584,9 +1584,9 @@
     "q": "Bo‘sh joyni to‘ldiring (82¹-modda): Majburiy jamoat ishlari faqat mehnatga layoqatli voyaga yetmaganlarga nisbatan _____ soatdan ikki yuz qirq soatgacha bo‘lgan muddatga tayinlanadi.",
     "o": [
      "oltmish",
-     "uch",
-     "o‘n besh",
-     "olti"
+     "qirq",
+     "sakson",
+     "bir yuz yigirma"
     ],
     "a": 0,
     "e": "Majburiy jamoat ishlari faqat mehnatga layoqatli voyaga yetmaganlarga nisbatan oltmish soatdan ikki yuz qirq soatgacha bo‘lgan muddatga tayinlanadi."
@@ -1594,9 +1594,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (85-modda): Ozodlikdan mahrum qilish jinoyat sodir etish paytida _____ yoshdan o‘n olti yoshgacha bo‘lgan shaxslarga nisbatan:",
     "o": [
-     "o‘ttiz besh",
-     "yigirma bir",
-     "yigirma besh",
+     "o‘n ikki",
+     "o‘n uch",
+     "o‘n besh",
      "o‘n to‘rt"
     ],
     "a": 3,
@@ -1605,10 +1605,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (86-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida ozodlikdan mahrum qilish jazosi — o‘n ikki yilgacha muddatga, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n besh yilgacha muddatga tayinlanishi mumkin.",
     "o": [
-     "yigirma bir",
+     "o‘n to‘rt",
      "o‘n olti",
-     "yigirma besh",
-     "o‘ttiz besh"
+     "o‘n besh",
+     "o‘n yetti"
     ],
     "a": 1,
     "e": "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida ozodlikdan mahrum qilish jazosi — o‘n ikki yilgacha muddatga, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n besh yilgacha muddatga tayinlanishi mumkin."
@@ -1628,7 +1628,7 @@
     "q": "Bo‘sh joyni to‘ldiring (81-modda): _____ yoshga to‘lmasdan jinoyat sodir etgan shaxslarga quyidagi asosiy jazolar qo‘llanilishi mumkin:",
     "o": [
      "o‘n to‘rt",
-     "o‘ttiz besh",
+     "yigirma",
      "yigirma bir",
      "o‘n sakkiz"
     ],
@@ -1649,10 +1649,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (86-modda): _____ yoshdan o‘n olti yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida jazo tayinlanganda ozodlikdan mahrum qilishning eng ko‘p muddati o‘n yilgacha, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n ikki yilgacha tayinlanadi.",
     "o": [
-     "yigirma bir",
-     "yigirma besh",
+     "o‘n ikki",
+     "o‘n uch",
      "o‘n to‘rt",
-     "o‘ttiz besh"
+     "o‘n besh"
     ],
     "a": 2,
     "e": "O‘n to‘rt yoshdan o‘n olti yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida jazo tayinlanganda ozodlikdan mahrum qilishning eng ko‘p muddati o‘n yilgacha, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n ikki yilgacha tayinlanadi."
@@ -1708,8 +1708,8 @@
     "o": [
      "o‘n",
      "o‘n besh",
-     "olti",
-     "bir"
+     "sakkiz",
+     "yetti"
     ],
     "a": 0,
     "e": "Ushbu chora agar yetkazilgan zarar belgilangan bazaviy hisoblash miqdorining o‘n baravaridan oshib ketmagan bo‘lsa qo‘llaniladi."
@@ -2257,8 +2257,8 @@
     "o": [
      "o‘n to‘rt",
      "o‘n olti",
-     "yigirma bir",
-     "yigirma besh"
+     "o‘n ikki",
+     "o‘n"
     ],
     "a": 0,
     "e": "Ushbu moddada nazarda tutilgan harakatlar o‘n to‘rt yoshga to‘lmagan shaxsga nisbatan sodir etilgan bo‘lsa, —"
@@ -2343,10 +2343,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (118-modda): _____ yoshga to‘lmagan shaxsning nomusiga tegish, —",
     "o": [
-     "yigirma besh",
-     "yigirma bir",
+     "o‘n olti",
+     "o‘n ikki",
      "o‘n to‘rt",
-     "o‘ttiz besh"
+     "o‘n"
     ],
     "a": 2,
     "e": "O‘n to‘rt yoshga to‘lmagan shaxsning nomusiga tegish, —"
@@ -2444,8 +2444,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (128-modda): _____ yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —",
     "o": [
-     "yigirma bir",
-     "o‘ttiz besh",
+     "o‘n to‘rt",
+     "o‘n ikki",
      "o‘n olti",
      "o‘n sakkiz"
     ],
@@ -2546,9 +2546,9 @@
     "q": "Bo‘sh joyni to‘ldiring (129-modda): _____ yoshga to‘lmagan shaxsga nisbatan zo‘rlik ishlatmay uyatsiz-buzuq harakatlar sodir etish, —",
     "o": [
      "o‘n olti",
-     "yigirma bir",
+     "o‘n to‘rt",
      "o‘n sakkiz",
-     "o‘ttiz besh"
+     "o‘n ikki"
     ],
     "a": 0,
     "e": "O‘n olti yoshga to‘lmagan shaxsga nisbatan zo‘rlik ishlatmay uyatsiz-buzuq harakatlar sodir etish, —"
@@ -2568,8 +2568,8 @@
     "q": "Bo‘sh joyni to‘ldiring (128¹-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —",
     "o": [
      "o‘n to‘rt",
-     "o‘ttiz besh",
-     "yigirma besh",
+     "o‘n besh",
+     "o‘n yetti",
      "o‘n olti"
     ],
     "a": 3,
@@ -2715,9 +2715,9 @@
     "q": "Bo‘sh joyni to‘ldiring (149¹-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
      "o‘ttiz",
-     "bir",
-     "sakkiz",
-     "uch"
+     "qirq besh",
+     "yigirma",
+     "oltmish"
     ],
     "a": 0,
     "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
@@ -2748,9 +2748,9 @@
     "q": "Bo‘sh joyni to‘ldiring (149³-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
      "o‘ttiz",
-     "bir",
-     "olti",
-     "sakkiz"
+     "yigirma",
+     "o‘n besh",
+     "oltmish"
     ],
     "a": 0,
     "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
@@ -2758,10 +2758,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (149²-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
-     "sakkiz",
+     "o‘n besh",
      "yigirma",
      "o‘ttiz",
-     "olti"
+     "oltmish"
     ],
     "a": 2,
     "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
@@ -2769,10 +2769,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (149-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda muallifning shaxsiy nomulkiy huquqlarini buzish oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
-     "olti",
+     "yigirma",
      "o‘n besh",
      "o‘ttiz",
-     "sakkiz"
+     "o‘n to‘rt"
     ],
     "a": 2,
     "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda muallifning shaxsiy nomulkiy huquqlarini buzish oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
@@ -3297,7 +3297,7 @@
     "q": "Bo‘sh joyni to‘ldiring (180-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
      "o‘ttiz",
-     "olti",
+     "oltmish",
      "yigirma",
      "o‘n besh"
     ],
@@ -3307,10 +3307,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (181-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
-     "ikki",
+     "qirq besh",
      "o‘ttiz",
      "o‘n",
-     "uch"
+     "o‘n besh"
     ],
     "a": 1,
     "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
@@ -3320,8 +3320,8 @@
     "o": [
      "o‘n besh",
      "o‘ttiz",
-     "sakkiz",
-     "uch"
+     "oltmish",
+     "o‘n to‘rt"
     ],
     "a": 1,
     "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
@@ -3352,9 +3352,9 @@
     "q": "Bo‘sh joyni to‘ldiring (181¹-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
      "o‘ttiz",
-     "olti",
-     "bir",
-     "besh"
+     "yigirma",
+     "o‘n besh",
+     "oltmish"
     ],
     "a": 0,
     "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
@@ -3441,9 +3441,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (189-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda savdo yoki xizmat ko‘rsatish qoidalari buzilishining oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
     "o": [
-     "bir",
-     "olti",
-     "sakkiz",
+     "yigirma",
+     "o‘n besh",
+     "oltmish",
      "o‘ttiz"
     ],
     "a": 3,
@@ -3735,7 +3735,7 @@
     "o": [
      "yigirma",
      "o‘n",
-     "ikki",
+     "oltmish",
      "o‘ttiz"
     ],
     "a": 3,
@@ -3799,10 +3799,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (211-modda): Basharti, shaxsga nisbatan pora so‘rab tovlamachilik qilingan bo‘lsa va ushbu shaxs jinoiy harakatlar sodir etilganidan keyin bu haqda _____ sutka mobaynida o‘z ixtiyori bilan arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, u javobgarlikdan ozod etiladi.",
     "o": [
-     "olti",
+     "qirq besh",
      "o‘n besh",
      "o‘ttiz",
-     "sakkiz"
+     "yigirma"
     ],
     "a": 2,
     "e": "Basharti, shaxsga nisbatan pora so‘rab tovlamachilik qilingan bo‘lsa va ushbu shaxs jinoiy harakatlar sodir etilganidan keyin bu haqda o‘ttiz sutka mobaynida o‘z ixtiyori bilan arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, u javobgarlikdan ozod etiladi."
@@ -5121,10 +5121,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (287-modda): Harbiy qism yoki xizmat joyini o‘zboshimchalik bilan tashlab ketish, shuningdek, xizmatga belgilangan muddatdan uzrli sabablarsiz _____ oydan ortiq vaqt ichida yetib kelmaslik ushbu moddaning ikkinchi qismida ko‘rsatilgan shaxslar tomonidan sodir etilgan bo‘lsa, —",
     "o": [
-     "sakkiz",
+     "ikki",
      "bir",
-     "o‘ttiz",
-     "olti"
+     "uch",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Harbiy qism yoki xizmat joyini o‘zboshimchalik bilan tashlab ketish, shuningdek, xizmatga belgilangan muddatdan uzrli sabablarsiz bir oydan ortiq vaqt ichida yetib kelmaslik ushbu moddaning ikkinchi qismida ko‘rsatilgan shaxslar tomonidan sodir etilgan bo‘lsa, —"

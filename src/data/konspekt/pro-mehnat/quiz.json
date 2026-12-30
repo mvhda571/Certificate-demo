@@ -305,10 +305,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (20-modda): Xodimning mehnatga oid huquq layoqati va muomala layoqati u _____ yoshga to‘lgan paytidan e’tiboran bir vaqtning o‘zida vujudga keladi, bundan ushbu Kodeksda va boshqa qonunlarda nazarda tutilgan hollar mustasno.",
     "o": [
-     "o‘ttiz besh",
+     "o‘n sakkiz",
      "o‘n olti",
      "o‘n to‘rt",
-     "yigirma besh"
+     "o‘n ikki"
     ],
     "a": 1,
     "e": "Xodimning mehnatga oid huquq layoqati va muomala layoqati u o‘n olti yoshga to‘lgan paytidan e’tiboran bir vaqtning o‘zida vujudga keladi, bundan ushbu Kodeksda va boshqa qonunlarda nazarda tutilgan hollar mustasno."
@@ -419,7 +419,7 @@
     "o": [
      "ellik",
      "o‘ttiz",
-     "o‘n",
+     "yetmish",
      "yigirma"
     ],
     "a": 0,
@@ -589,7 +589,7 @@
      "besh",
      "o‘n",
      "yigirma",
-     "bir"
+     "o‘ttiz"
     ],
     "a": 1,
     "e": "Boshlang‘ich darajadagi ijtimoiy-mehnat masalalari bo‘yicha komissiyalarning qarori ushbu qaror manfaatlariga daxldor bo‘lgan xodimlarning e’tiboriga ular qabul qilingan sanadan e’tiboran o‘n kalendar kundan kechiktirmay yetkaziladi."
@@ -632,7 +632,7 @@
     "o": [
      "o‘n besh",
      "besh",
-     "sakkiz",
+     "o‘n to‘rt",
      "o‘n"
     ],
     "a": 3,
@@ -652,9 +652,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (58-modda): Ijtimoiy-mehnat masalalari bo‘yicha komissiyalarning majlislari ish rejasiga muvofiq, biroq kalendar yil davomida kamida _____ marta o‘tkaziladi.",
     "o": [
-     "o‘n besh",
-     "o‘ttiz",
-     "olti",
+     "uch",
+     "bir",
+     "besh",
      "ikki"
     ],
     "a": 3,
@@ -732,9 +732,9 @@
     "q": "Bo‘sh joyni to‘ldiring (60-modda): Ijtimoiy sheriklik taraflari tegishli so‘rov olingan kundan e’tiboran _____ haftadan kechiktirmay jamoaviy muzokaralar olib borish uchun zarur bo‘lgan o‘zidagi mavjud axborotni bir-biriga taqdim etishi kerak.",
     "o": [
      "ikki",
-     "besh",
+     "uch",
      "bir",
-     "olti"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ijtimoiy sheriklik taraflari tegishli so‘rov olingan kundan e’tiboran ikki haftadan kechiktirmay jamoaviy muzokaralar olib borish uchun zarur bo‘lgan o‘zidagi mavjud axborotni bir-biriga taqdim etishi kerak."
@@ -778,7 +778,7 @@
      "yetti",
      "o‘n besh",
      "uch",
-     "sakkiz"
+     "o‘n to‘rt"
     ],
     "a": 0,
     "e": "Jamoaviy muzokaralar boshlanishi to‘g‘risida bildirishnoma olgan ijtimoiy sheriklik tarafi yetti kunlik muddatda tashabbuskorga jamoaviy muzokaralar o‘tkazilishi haqida javob yuborgan holda jamoaviy muzokaralarga kirishishi shart."
@@ -788,7 +788,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (74-modda): Tashkilotning mulkdori o‘zgarganda jamoa shartnomasining amal qilishi _____ oy mobaynida saqlab qolinadi.",
     "o": [
-     "o‘n besh",
+     "o‘n ikki",
      "uch",
      "olti",
      "ikki"
@@ -812,7 +812,7 @@
     "o": [
      "bir",
      "sakkiz",
-     "olti",
+     "yetti",
      "uch"
     ],
     "a": 3,
@@ -822,9 +822,9 @@
     "q": "Bo‘sh joyni to‘ldiring (70-modda): Jamoa shartnomasi mehnat jamoasining umumiy yig‘ilishida (konferensiyasida) ma’qullanganidan keyin taraflarning vakillari _____ kun ichida jamoa shartnomasini imzolaydi.",
     "o": [
      "uch",
-     "o‘n",
-     "sakkiz",
-     "olti"
+     "ikki",
+     "yetti",
+     "bir"
     ],
     "a": 0,
     "e": "Jamoa shartnomasi mehnat jamoasining umumiy yig‘ilishida (konferensiyasida) ma’qullanganidan keyin taraflarning vakillari uch kun ichida jamoa shartnomasini imzolaydi."
@@ -835,7 +835,7 @@
      "ellik",
      "yetmish",
      "yigirma",
-     "o‘n"
+     "o‘ttiz"
     ],
     "a": 0,
     "e": "Jamoa shartnomasi, agar mehnat jamoasining umumiy yig‘ilishida (konferensiyasida) hozir bo‘lganlarning ellik foizidan ko‘prog‘i uni yoqlab ovoz bergan bo‘lsa, ma’qullangan hisoblanadi."
@@ -865,7 +865,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (78-modda): Ish beruvchi jamoa shartnomasi kuchga kirganidan keyin _____ kundan kechiktirmay xodimlarni jamoa shartnomasi bilan imzo qo‘ydirib tanishtirishi shart.",
     "o": [
-     "sakkiz",
+     "yigirma",
      "besh",
      "o‘n",
      "o‘ttiz"
@@ -877,9 +877,9 @@
     "q": "Bo‘sh joyni to‘ldiring (73-modda): Tashkilotni qayta tashkil etish yakunlangan paytdan e’tiboran _____ oy ichida jamoaviy muzokaralarning istalgan tarafi amaldagi jamoa shartnomasini qayta ko‘rib chiqish yoki o‘z kuchida saqlab qolish to‘g‘risida taklif kiritishga haqli.",
     "o": [
      "bir",
-     "o‘n besh",
-     "o‘n",
-     "besh"
+     "ikki",
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Tashkilotni qayta tashkil etish yakunlangan paytdan e’tiboran bir oy ichida jamoaviy muzokaralarning istalgan tarafi amaldagi jamoa shartnomasini qayta ko‘rib chiqish yoki o‘z kuchida saqlab qolish to‘g‘risida taklif kiritishga haqli."
@@ -900,10 +900,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (91-modda): Jamoa kelishuvi u imzolangan kundan e’tiboran yoki jamoa kelishuvida belgilangan kundan e’tiboran kuchga kiradi hamda ushbu kelishuvda nazarda tutilgan muddat ichida, biroq ko‘pi bilan _____ yil amal qiladi.",
     "o": [
-     "olti",
-     "yigirma",
+     "ikki",
+     "besh",
      "uch",
-     "o‘ttiz"
+     "yetti"
     ],
     "a": 2,
     "e": "Jamoa kelishuvi u imzolangan kundan e’tiboran yoki jamoa kelishuvida belgilangan kundan e’tiboran kuchga kiradi hamda ushbu kelishuvda nazarda tutilgan muddat ichida, biroq ko‘pi bilan uch yil amal qiladi."
@@ -956,9 +956,9 @@
     "q": "Bo‘sh joyni to‘ldiring (92-modda): Xabardor qilish tartibida ro‘yxatdan o‘tgan hududiy va tarmoq jamoa kelishuvlari ular ro‘yxatga olingan kundan e’tiboran _____ kundan kechiktirmay O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining rasmiy veb-saytida e’lon qilinadi.",
     "o": [
      "o‘n",
-     "sakkiz",
+     "o‘n to‘rt",
      "o‘ttiz",
-     "bir"
+     "yetti"
     ],
     "a": 0,
     "e": "Xabardor qilish tartibida ro‘yxatdan o‘tgan hududiy va tarmoq jamoa kelishuvlari ular ro‘yxatga olingan kundan e’tiboran o‘n kundan kechiktirmay O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining rasmiy veb-saytida e’lon qilinadi."
@@ -966,10 +966,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (92-modda): Jamoa kelishuvlari imzolangan kundan e’tiboran _____ kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
     "o": [
-     "uch",
+     "o‘n to‘rt",
      "o‘n",
      "yigirma",
-     "olti"
+     "o‘n besh"
     ],
     "a": 1,
     "e": "Jamoa kelishuvlari imzolangan kundan e’tiboran o‘n kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim."
@@ -1160,7 +1160,7 @@
      "uch",
      "bir",
      "ikki",
-     "o‘n"
+     "olti"
     ],
     "a": 0,
     "e": "Harbiy xizmatga chaqirilgan (kirgan), lekin keyinchalik zaxiraga bo‘shatilgan yoki iste’foga chiqarilgan xodim, agar u harbiy xizmatga chaqirilgan (kirgan) kundan e’tiboran ko‘pi bilan uch oy o‘tgan bo‘lsa, avvalgi ish joyiga (lavozimiga) qaytish huquqiga ega."
@@ -1169,8 +1169,8 @@
     "q": "Bo‘sh joyni to‘ldiring (100-modda): Ushbu moddaning birinchi va ikkinchi qismlarida ko‘rsatilgan xodimlarga _____ oylik davr tugagach maqbul keladigan ish topib berilmagan taqdirda, ular ishsiz deb e’tirof etiladi.",
     "o": [
      "bir",
-     "o‘n",
-     "o‘ttiz",
+     "to‘rt",
+     "to‘qqiz",
      "uch"
     ],
     "a": 3,
@@ -1190,10 +1190,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (100-modda): Mehnat shartnomasi quyidagi asoslar bo‘yicha bekor qilingan taqdirda, ish qidirish davrida o‘rtacha oylik ish haqining ishdan bo‘shatish nafaqasi hisobga olingan holda, biroq ko‘pi bilan _____ oyga saqlanib qolishi xodimlar uchun kafolatlanadi:",
     "o": [
-     "sakkiz",
+     "uch",
      "ikki",
-     "besh",
-     "o‘n besh"
+     "bir",
+     "olti"
     ],
     "a": 1,
     "e": "Mehnat shartnomasi quyidagi asoslar bo‘yicha bekor qilingan taqdirda, ish qidirish davrida o‘rtacha oylik ish haqining ishdan bo‘shatish nafaqasi hisobga olingan holda, biroq ko‘pi bilan ikki oyga saqlanib qolishi xodimlar uchun kafolatlanadi:"
@@ -1269,10 +1269,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (111-modda): Bunda muddatli mehnat shartnomasining jami muddati _____ yildan oshmasligi kerak.",
     "o": [
-     "o‘ttiz",
+     "uch",
      "besh",
      "sakkiz",
-     "bir"
+     "o‘n"
     ],
     "a": 1,
     "e": "Bunda muddatli mehnat shartnomasining jami muddati besh yildan oshmasligi kerak."
@@ -1291,9 +1291,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (107-modda): Rekvizitlar o‘zgargan taqdirda, mehnat shartnomasining tarafi ular o‘zgartirilgan paytdan e’tiboran _____ ish kuni ichida bu haqda boshqa tarafga yozma shaklda xabar qilishi kerak.",
     "o": [
-     "o‘n",
+     "besh",
      "uch",
-     "olti",
+     "yetti",
      "ikki"
     ],
     "a": 1,
@@ -1325,7 +1325,7 @@
     "q": "Bo‘sh joyni to‘ldiring (111-modda): Muddatli shartnomani tuzish sabablari bo‘lib xizmat qilgan holatlarga o‘rin qolmagan taqdirda, shuningdek yuz berishi mehnat shartnomasi muddatining tugashi bilan bog‘liq bo‘lgan hodisa sodir bo‘lganiga _____ yildan oshgan bo‘lsa, shartnoma nomuayyan muddatga uzaytirilgan deb hisoblanadi.",
     "o": [
      "bir",
-     "olti",
+     "to‘rt",
      "uch",
      "sakkiz"
     ],
@@ -1350,8 +1350,8 @@
     "o": [
      "o‘n to‘rt",
      "o‘n olti",
-     "o‘ttiz besh",
-     "yigirma bir"
+     "o‘n sakkiz",
+     "o‘n ikki"
     ],
     "a": 1,
     "e": "Ishga qabul qilishga ushbu Kodeksning 20-moddasiga muvofiq shaxslar mehnatga oid huquq layoqatiga va muomala layoqatiga ega bo‘lishi bilan, o‘n olti yoshdan yo‘l qo‘yiladi."
@@ -1384,7 +1384,7 @@
      "bir",
      "besh",
      "uch",
-     "olti"
+     "yetti"
     ],
     "a": 2,
     "e": "Ishga qabul qilish rad etilgan taqdirda, ish beruvchi ishga qabul qilish huquqiga ega bo‘lgan mansabdor shaxs tomonidan imzolangan ishga qabul qilishni rad etish sabablarining yozma asosini ishga qabul qilinishi rad etilgan shaxsning talabiga ko‘ra uch kunlik muddatda taqdim etishi shart."
@@ -1405,7 +1405,7 @@
     "o": [
      "ikki",
      "bir",
-     "olti",
+     "yetti",
      "uch"
     ],
     "a": 3,
@@ -1415,8 +1415,8 @@
     "q": "Bo‘sh joyni to‘ldiring (127-modda): Ish beruvchi ishga qabul qilish to‘g‘risidagi buyruq asosida xodimning mehnat daftarchasiga ishga qabul qilish to‘g‘risidagi yozuvni qayd etadi, xodim ushbu yozuv bilan _____ kun ichida tanishtirilishi kerak.",
     "o": [
      "uch",
-     "o‘n",
-     "yigirma",
+     "ikki",
+     "besh",
      "bir"
     ],
     "a": 0,
@@ -1426,9 +1426,9 @@
     "q": "Bo‘sh joyni to‘ldiring (123-modda): Ish beruvchi tanlov o‘tkaziladigan sana haqida tegishli ishga (lavozimga) kirayotgan shaxsga kamida _____ hafta oldin xabar qiladi.",
     "o": [
      "bir",
-     "o‘n",
+     "uch",
      "ikki",
-     "sakkiz"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ish beruvchi tanlov o‘tkaziladigan sana haqida tegishli ishga (lavozimga) kirayotgan shaxsga kamida bir hafta oldin xabar qiladi."
@@ -1447,8 +1447,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (127-modda): Buyruq xodimga ish haqiqatan boshlangan kundan e’tiboran _____ kunlik muddatda, imzo qo‘ydirib e’lon qilinadi.",
     "o": [
-     "olti",
-     "yigirma",
+     "ikki",
+     "bir",
      "uch",
      "besh"
     ],
@@ -1472,9 +1472,9 @@
     "q": "Bo‘sh joyni to‘ldiring (136-modda): Xodimning mehnat shartlarini o‘zgartirish haqidagi arizasi u berilgan kundan e’tiboran _____ kundan kechiktirmay ish beruvchi tomonidan ko‘rib chiqilishi kerak.",
     "o": [
      "besh",
-     "o‘n",
+     "yetti",
      "uch",
-     "o‘n besh"
+     "bir"
     ],
     "a": 2,
     "e": "Xodimning mehnat shartlarini o‘zgartirish haqidagi arizasi u berilgan kundan e’tiboran uch kundan kechiktirmay ish beruvchi tomonidan ko‘rib chiqilishi kerak."
@@ -1483,9 +1483,9 @@
     "q": "Bo‘sh joyni to‘ldiring (137-modda): Ish beruvchi mehnat shartlarining kelgusidagi o‘zgarishi to‘g‘risida xodimni ogohlantirishning _____ haftadan ortiq bo‘lgan muddatini mutanosib pulli kompensatsiya bilan almashtirishga haqli.",
     "o": [
      "ikki",
-     "yigirma",
-     "besh",
-     "olti"
+     "uch",
+     "bir",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ish beruvchi mehnat shartlarining kelgusidagi o‘zgarishi to‘g‘risida xodimni ogohlantirishning ikki haftadan ortiq bo‘lgan muddatini mutanosib pulli kompensatsiya bilan almashtirishga haqli."
@@ -1504,10 +1504,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (130-modda): Dastlabki sinov muddati _____ oydan, tashkilotlarning rahbarlari va ularning o‘rinbosarlari, bosh buxgalterlar hamda tashkilotlar alohida bo‘linmalarining rahbarlari uchun esa olti oydan oshmasligi kerak.",
     "o": [
-     "o‘n",
+     "to‘rt",
      "uch",
      "ikki",
-     "o‘n besh"
+     "besh"
     ],
     "a": 1,
     "e": "Dastlabki sinov muddati uch oydan, tashkilotlarning rahbarlari va ularning o‘rinbosarlari, bosh buxgalterlar hamda tashkilotlar alohida bo‘linmalarining rahbarlari uchun esa olti oydan oshmasligi kerak."
@@ -1551,7 +1551,7 @@
      "uch",
      "besh",
      "ikki",
-     "o‘n"
+     "yetti"
     ],
     "a": 0,
     "e": "Dastlabki sinov muddati tugaguniga qadar taraflarning har biri ikkinchi tarafni kamida uch kun oldin yozma shaklda ogohlantirgan holda mehnat shartnomasini bekor qilishga haqli."
@@ -1559,10 +1559,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (137-modda): Agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ish beruvchi mehnat shartlarining kelgusidagi o‘zgarishi haqida xodimni kamida _____ oy oldin yozma shaklda, imzo qo‘ydirib ogohlantirishi shart.",
     "o": [
-     "o‘n",
+     "uch",
      "ikki",
-     "o‘n besh",
-     "sakkiz"
+     "bir",
+     "olti"
     ],
     "a": 1,
     "e": "Agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ish beruvchi mehnat shartlarining kelgusidagi o‘zgarishi haqida xodimni kamida ikki oy oldin yozma shaklda, imzo qo‘ydirib ogohlantirishi shart."
@@ -1574,8 +1574,8 @@
     "o": [
      "o‘ttiz",
      "oltmish",
-     "ikki",
-     "olti"
+     "qirq besh",
+     "yigirma"
     ],
     "a": 1,
     "e": "Ishlab chiqarish zaruriyati yoki bekor turib qolish munosabati bilan xodimni boshqa ishga o‘tkazish davrlari bir kalendar yil davomida jami oltmish kalendar kundan oshishi mumkin emas."
@@ -1597,7 +1597,7 @@
      "besh",
      "uch",
      "bir",
-     "yigirma"
+     "ikki"
     ],
     "a": 1,
     "e": "Xodimni ishdan chetlashtirish to‘g‘risidagi buyruq bilan tanishtirish imkoni bo‘lmagan taqdirda, ish beruvchi xodimga tegishli buyruq chiqarilgan kundan e’tiboran uch ish kuni ichida buyruqning ko‘chirma nusxasini bildirish xati bilan yuborishi shart."
@@ -1638,10 +1638,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (153-modda): Ish beruvchi xodimni ishdan chetlashtirish to‘g‘risidagi buyruqning tasdiqlangan ko‘chirma nusxasini unga xodim murojaat qilgan kundan e’tiboran _____ kundan kechiktirmay xodimning talabiga ko‘ra berishi shart.",
     "o": [
-     "o‘n",
+     "ikki",
      "uch",
      "besh",
-     "o‘ttiz"
+     "bir"
     ],
     "a": 1,
     "e": "Ish beruvchi xodimni ishdan chetlashtirish to‘g‘risidagi buyruqning tasdiqlangan ko‘chirma nusxasini unga xodim murojaat qilgan kundan e’tiboran uch kundan kechiktirmay xodimning talabiga ko‘ra berishi shart."
@@ -1649,9 +1649,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (146-modda): Ish beruvchi o‘zining kelgusida boshqa joyga ko‘chishi to‘g‘risida xodimni _____ haftadan oshadigan ogohlantirish muddatini mutanosib pulli kompensatsiya bilan almashtirishga haqli.",
     "o": [
-     "sakkiz",
-     "o‘n besh",
-     "o‘n",
+     "uch",
+     "bir",
+     "to‘rt",
      "ikki"
     ],
     "a": 3,
@@ -1671,10 +1671,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (146-modda): Ish beruvchi xodimni ish beruvchining kelgusida boshqa joyga (xodimning yashash joyidan unga yashash joyiga qaytish imkonini bermaydigan masofada joylashgan hududga) ko‘chishi to‘g‘risida kamida _____ oy oldin yozma shaklda ogohlantirishi shart.",
     "o": [
-     "sakkiz",
+     "to‘rt",
      "ikki",
      "uch",
-     "o‘n"
+     "olti"
     ],
     "a": 1,
     "e": "Ish beruvchi xodimni ish beruvchining kelgusida boshqa joyga (xodimning yashash joyidan unga yashash joyiga qaytish imkonini bermaydigan masofada joylashgan hududga) ko‘chishi to‘g‘risida kamida ikki oy oldin yozma shaklda ogohlantirishi shart."
@@ -1698,7 +1698,7 @@
      "besh",
      "o‘n besh",
      "o‘n to‘rt",
-     "uch"
+     "yetti"
     ],
     "a": 2,
     "e": "Xodim nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugaguniga qadar muddatli mehnat shartnomasini o‘n to‘rt kalendar kun oldin bu haqda ish beruvchini yozma shaklda ogohlantirgan holda bekor qilishga haqli."
@@ -1706,8 +1706,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (166-modda): Ish beruvchi kasaba uyushmasi qo‘mitasiga yoxud kasaba uyushmalari tegishli birlashmasiga xodimlarning ehtimol tutilgan ishdan bo‘shatilishi to‘g‘risidagi axborotni o‘z vaqtida, kamida _____ oy oldin taqdim etadi va ishdan bo‘shatish oqibatlarini yumshatishga qaratilgan maslahatlashuvlar o‘tkazadi.",
     "o": [
-     "besh",
-     "o‘ttiz",
+     "uch",
+     "to‘rt",
      "ikki",
      "bir"
     ],
@@ -1739,10 +1739,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (164-modda): Ish beruvchi kasaba uyushmasi qo‘mitasi tomonidan xodim bilan mehnat shartnomasini bekor qilishga rozilik berish to‘g‘risidagi qarori qabul qilingan kundan e’tiboran _____ oydan kechiktirmay mehnat shartnomasini bekor qilishga haqlidir.",
     "o": [
-     "sakkiz",
-     "o‘n besh",
+     "ikki",
+     "uch",
      "bir",
-     "o‘ttiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Ish beruvchi kasaba uyushmasi qo‘mitasi tomonidan xodim bilan mehnat shartnomasini bekor qilishga rozilik berish to‘g‘risidagi qarori qabul qilingan kundan e’tiboran bir oydan kechiktirmay mehnat shartnomasini bekor qilishga haqlidir."
@@ -1807,10 +1807,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (174-modda): Sud ishga tiklash o‘rniga xodimning iltimosiga ko‘ra uning foydasiga _____ oylik ish haqidan kam bo‘lmagan miqdorda qo‘shimcha tovon (ushbu moddaning to‘rtinchi qismida nazarda tutilganidan tashqari) undirishi mumkin.",
     "o": [
-     "o‘ttiz",
+     "ikki",
      "olti",
      "uch",
-     "yigirma"
+     "to‘qqiz"
     ],
     "a": 2,
     "e": "Sud ishga tiklash o‘rniga xodimning iltimosiga ko‘ra uning foydasiga uch oylik ish haqidan kam bo‘lmagan miqdorda qo‘shimcha tovon (ushbu moddaning to‘rtinchi qismida nazarda tutilganidan tashqari) undirishi mumkin."
@@ -1840,10 +1840,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (169-modda): Bunday holda saylov yoki tanlov bo‘lib o‘tmagan deb topilgan kundan e’tiboran _____ oydan kechiktirmay (agar qonunda boshqacha muddat belgilanmagan bo‘lsa) yangi saylov yoxud tanlov o‘tkazilishi kerak.",
     "o": [
-     "o‘n besh",
+     "ikki",
      "bir",
-     "olti",
-     "o‘n"
+     "uch",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Bunday holda saylov yoki tanlov bo‘lib o‘tmagan deb topilgan kundan e’tiboran bir oydan kechiktirmay (agar qonunda boshqacha muddat belgilanmagan bo‘lsa) yangi saylov yoxud tanlov o‘tkazilishi kerak."
@@ -1864,7 +1864,7 @@
     "o": [
      "uch",
      "ikki",
-     "o‘n besh",
+     "besh",
      "bir"
     ],
     "a": 0,
@@ -1875,7 +1875,7 @@
     "o": [
      "besh",
      "bir",
-     "yigirma",
+     "yetti",
      "uch"
     ],
     "a": 3,
@@ -1908,10 +1908,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (184-modda): Ishi yuqori darajadagi ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq bo‘lgan, ya’ni alohida xususiyatga ega bo‘lgan tibbiyot xodimlari, pedagoglar va boshqa toifadagi xodimlar uchun ish vaqtining davomiyligi haftasiga ko‘pi bilan _____ soat qilib belgilanadi.",
     "o": [
-     "o‘n",
-     "o‘n besh",
+     "yigirma to‘rt",
+     "o‘ttiz",
      "o‘ttiz olti",
-     "besh"
+     "qirq"
     ],
     "a": 2,
     "e": "Ishi yuqori darajadagi ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq bo‘lgan, ya’ni alohida xususiyatga ega bo‘lgan tibbiyot xodimlari, pedagoglar va boshqa toifadagi xodimlar uchun ish vaqtining davomiyligi haftasiga ko‘pi bilan o‘ttiz olti soat qilib belgilanadi."
@@ -1930,8 +1930,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (188-modda): Mehnat sharoitlariga ko‘ra zarur bo‘lgan hollarda, shuningdek _____ kunlik ish haftasidagi smenali ishlarda tungi vaqtdagi ishning davomiyligi kunduzgi vaqtdagi ishning davomiyligi bilan tenglashtiriladi.",
     "o": [
-     "uch",
-     "o‘n besh",
+     "to‘rt",
+     "yetti",
      "olti",
      "besh"
     ],
@@ -1952,10 +1952,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (189-modda): Ish vaqti jamlab hisobga olinganda _____ haftadan oshadigan hisobga olish davri uchun xodimga belgilangan ish vaqtining davomiyligidan tashqari ish ish vaqtidan tashqari ish deb hisoblanadi.",
     "o": [
-     "o‘n besh",
+     "uch",
      "bir",
      "ikki",
-     "yigirma"
+     "to‘rt"
     ],
     "a": 1,
     "e": "Ish vaqti jamlab hisobga olinganda bir haftadan oshadigan hisobga olish davri uchun xodimga belgilangan ish vaqtining davomiyligidan tashqari ish ish vaqtidan tashqari ish deb hisoblanadi."
@@ -1975,9 +1975,9 @@
     "q": "Bo‘sh joyni to‘ldiring (182-modda): Xodim uchun ish vaqtining normal davomiyligi _____ kunlik yoki olti kunlik ish haftasida haftasiga qirq soatdan ortiq bo‘lishi mumkin emas.",
     "o": [
      "besh",
-     "o‘n",
-     "bir",
-     "yigirma"
+     "uch",
+     "to‘rt",
+     "yetti"
     ],
     "a": 0,
     "e": "Xodim uchun ish vaqtining normal davomiyligi besh kunlik yoki olti kunlik ish haftasida haftasiga qirq soatdan ortiq bo‘lishi mumkin emas."
@@ -1985,8 +1985,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (190-modda): Ish vaqtidan tashqari ishning davomiyligi xodim uchun surunkasiga _____ kun davomida to‘rt soatdan (mehnat sharoitlari noqulay bo‘lgan ishlarda — bir kunda ikki soatdan) oshmasligi kerak.",
     "o": [
-     "sakkiz",
-     "o‘n",
+     "uch",
+     "to‘rt",
      "besh",
      "ikki"
     ],
@@ -1997,9 +1997,9 @@
     "q": "Bo‘sh joyni to‘ldiring (189-modda): Ish smenasining davomiyligi _____ soat bo‘lganida, shuningdek mehnat sharoitlari o‘ta zararli va o‘ta xavfli ishlarda ish vaqtidan tashqari ishlarga yo‘l qo‘yilmaydi.",
     "o": [
      "o‘n",
-     "yigirma",
+     "sakkiz",
      "o‘n ikki",
-     "o‘n besh"
+     "yigirma to‘rt"
     ],
     "a": 2,
     "e": "Ish smenasining davomiyligi o‘n ikki soat bo‘lganida, shuningdek mehnat sharoitlari o‘ta zararli va o‘ta xavfli ishlarda ish vaqtidan tashqari ishlarga yo‘l qo‘yilmaydi."
@@ -2021,9 +2021,9 @@
     "q": "Bo‘sh joyni to‘ldiring (198-modda): Kunlik hisobga olishda xodim har _____ ish kuni davomida bir xil miqdordagi ish soatida mehnat qiladi va har kuni ish vaqtining belgilangan normasini bajaradi;",
     "o": [
      "besh",
-     "o‘n besh",
+     "ikki",
      "bir",
-     "o‘ttiz"
+     "uch"
     ],
     "a": 2,
     "e": "Kunlik hisobga olishda xodim har bir ish kuni davomida bir xil miqdordagi ish soatida mehnat qiladi va har kuni ish vaqtining belgilangan normasini bajaradi;"
@@ -2033,8 +2033,8 @@
     "o": [
      "uch",
      "bir",
-     "o‘ttiz",
-     "yigirma"
+     "ikki",
+     "besh"
     ],
     "a": 1,
     "e": "Hisobga olish davrining davomiyligi bir ish kuni bo‘lgan moslashuvchan ish vaqti rejimida ishlash chog‘ida xodim uchun belgilangan ish vaqti normasi har kuni ishlab berilishi kerak."
@@ -2053,8 +2053,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (193-modda): Hisobga olish davrining davomiyligi _____ haftadan oshgan hollarda ushbu Kodeksning 199-moddasiga muvofiq belgilanadigan ish vaqtini jamlab hisobga olish nazarda tutilishi kerak.",
     "o": [
-     "o‘ttiz",
-     "o‘n",
+     "ikki",
+     "to‘rt",
      "bir",
      "uch"
     ],
@@ -2064,9 +2064,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (199-modda): Bunda hisobga olish davri _____ oydan, kunlik ishning (smenaning) davomiyligi esa o‘n ikki soatdan oshmasligi kerak.",
     "o": [
-     "o‘n besh",
-     "sakkiz",
-     "o‘ttiz",
+     "olti",
+     "to‘qqiz",
+     "o‘n sakkiz",
      "o‘n ikki"
     ],
     "a": 3,
@@ -2099,8 +2099,8 @@
     "o": [
      "o‘n ikki",
      "olti",
-     "besh",
-     "uch"
+     "o‘n",
+     "sakkiz"
     ],
     "a": 0,
     "e": "Smenalar orasidagi har kungi dam olishning eng kam davomiyligi (bitta smena oxiridan to keyingi smena boshlanishiga qadar) dam olish va ovqatlanish uchun tanaffus vaqti bilan birga kamida o‘n ikki soatni tashkil etishi kerak."
@@ -2121,7 +2121,7 @@
     "o": [
      "ikki",
      "uch",
-     "o‘n",
+     "to‘rt",
      "bir"
     ],
     "a": 0,
@@ -2176,7 +2176,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (206-modda): Ishning tugashi va uning keyingi kuni (smenada) boshlanishi o‘rtasidagi har kungi (smenalar oralig‘idagi) dam olish davomiyligi, shu jumladan dam olish va ovqatlanish uchun tanaffus _____ soatdan kam bo‘lishi mumkin emas.",
     "o": [
-     "o‘n besh",
+     "o‘n",
      "o‘n ikki",
      "olti",
      "sakkiz"
@@ -2187,9 +2187,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (207-modda): _____ kunlik ish haftasida xodimlarga haftada ikki dam olish kuni, olti kunlik ish haftasida esa bir dam olish kuni beriladi.",
     "o": [
-     "bir",
-     "sakkiz",
-     "o‘ttiz",
+     "uch",
+     "to‘rt",
+     "yetti",
      "besh"
     ],
     "a": 3,
@@ -2199,7 +2199,7 @@
     "q": "Bo‘sh joyni to‘ldiring (204-modda): Ish kuni (smena) davomida xodimga dam olish va ovqatlanish uchun davomiyligi ko‘pi bilan _____ soat va kamida o‘ttiz daqiqa bo‘lgan, ish vaqtiga kiritilmaydigan tanaffus berilishi kerak.",
     "o": [
      "bir",
-     "o‘ttiz",
+     "to‘rt",
      "ikki",
      "uch"
     ],
@@ -2220,10 +2220,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (204-modda): Agar ish kunining (smenaning) davomiyligi _____ soatdan oshgan hollarda xodimlar uchun ish vaqtini jamlab hisobga olish belgilangan bo‘lsa, xodimga dam olish va ovqatlanish uchun ikkita tanaffus berilishi kerak.",
     "o": [
-     "o‘ttiz",
-     "uch",
+     "olti",
+     "o‘n",
      "sakkiz",
-     "bir"
+     "o‘n ikki"
     ],
     "a": 2,
     "e": "Agar ish kunining (smenaning) davomiyligi sakkiz soatdan oshgan hollarda xodimlar uchun ish vaqtini jamlab hisobga olish belgilangan bo‘lsa, xodimga dam olish va ovqatlanish uchun ikkita tanaffus berilishi kerak."
@@ -2232,9 +2232,9 @@
     "q": "Bo‘sh joyni to‘ldiring (207-modda): _____ kunlik va olti kunlik ish haftasida umumiy dam olish kuni yakshanbadir.",
     "o": [
      "besh",
-     "o‘n",
-     "o‘ttiz",
-     "sakkiz"
+     "uch",
+     "to‘rt",
+     "yetti"
     ],
     "a": 0,
     "e": "Besh kunlik va olti kunlik ish haftasida umumiy dam olish kuni yakshanbadir."
@@ -2245,9 +2245,9 @@
     "q": "Bo‘sh joyni to‘ldiring (227-modda): Birinchi bor tashkil etilgan tashkilotlar uchun xodimlarga birinchi ish yili uchun har yilgi mehnat ta’tili birinchi ish yili tugaguniga qadar ushbu ta’tilni berish sharti bilan _____ oy ishlamasidan ilgari yoki undan keyin berilishi mumkin.",
     "o": [
      "olti",
-     "yigirma",
-     "bir",
-     "sakkiz"
+     "uch",
+     "to‘rt",
+     "to‘qqiz"
     ],
     "a": 0,
     "e": "Birinchi bor tashkil etilgan tashkilotlar uchun xodimlarga birinchi ish yili uchun har yilgi mehnat ta’tili birinchi ish yili tugaguniga qadar ushbu ta’tilni berish sharti bilan olti oy ishlamasidan ilgari yoki undan keyin berilishi mumkin."
@@ -2256,9 +2256,9 @@
     "q": "Bo‘sh joyni to‘ldiring (218-modda): I va II guruh nogironligi bo‘lgan xodimlarga — _____ kalendar kun.",
     "o": [
      "o‘ttiz",
-     "besh",
-     "sakkiz",
-     "olti"
+     "yigirma",
+     "o‘n besh",
+     "oltmish"
     ],
     "a": 0,
     "e": "I va II guruh nogironligi bo‘lgan xodimlarga — o‘ttiz kalendar kun."
@@ -2266,9 +2266,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (225-modda): Ish yili deganda xodimning muayyan ish beruvchida _____ oyga teng bo‘lgan va haqiqatda ish boshlangan sanadan e’tiboran hisoblab chiqariladigan ish davri tushuniladi.",
     "o": [
-     "sakkiz",
-     "o‘n besh",
-     "o‘n",
+     "olti",
+     "to‘qqiz",
+     "o‘n sakkiz",
      "o‘n ikki"
     ],
     "a": 3,
@@ -2300,9 +2300,9 @@
     "q": "Bo‘sh joyni to‘ldiring (227-modda): Birinchi ish yili uchun har yilgi mehnat ta’tilidan foydalanish huquqi xodimda u ushbu ish beruvchida uzluksiz ishlagan _____ oy o‘tganidan keyin yuzaga keladi.",
     "o": [
      "olti",
-     "o‘ttiz",
-     "besh",
-     "o‘n besh"
+     "uch",
+     "to‘rt",
+     "to‘qqiz"
     ],
     "a": 0,
     "e": "Birinchi ish yili uchun har yilgi mehnat ta’tilidan foydalanish huquqi xodimda u ushbu ish beruvchida uzluksiz ishlagan olti oy o‘tganidan keyin yuzaga keladi."
@@ -2332,9 +2332,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (222-modda): Barcha hollarda qonunchilik bilan belgilangan ta’tillarni jamlashda ularning davomiyligi bir ish yili uchun _____ kalendar kundan oshib ketishi mumkin emas.",
     "o": [
-     "ikki",
-     "o‘n besh",
-     "o‘n",
+     "qirq besh",
+     "ellik",
+     "oltmish",
      "ellik olti"
     ],
     "a": 3,
@@ -2344,9 +2344,9 @@
     "q": "Bo‘sh joyni to‘ldiring (221-modda): Qonunchilikda nazarda tutilgan hollarda ayrim toifadagi xodimlarga beriladigan har yilgi asosiy va qo‘shimcha mehnat ta’tillarining davomiyligi _____ kunlik ish haftasi hisobidan kalendar bo‘yicha ish kunlarida hisoblab chiqariladi.",
     "o": [
      "olti",
-     "ikki",
-     "bir",
-     "yigirma"
+     "to‘rt",
+     "besh",
+     "yetti"
     ],
     "a": 0,
     "e": "Qonunchilikda nazarda tutilgan hollarda ayrim toifadagi xodimlarga beriladigan har yilgi asosiy va qo‘shimcha mehnat ta’tillarining davomiyligi olti kunlik ish haftasi hisobidan kalendar bo‘yicha ish kunlarida hisoblab chiqariladi."
@@ -2380,7 +2380,7 @@
     "o": [
      "o‘n sakkiz",
      "o‘n to‘rt",
-     "o‘ttiz besh",
+     "yigirma",
      "yigirma besh"
     ],
     "a": 0,
@@ -2401,7 +2401,7 @@
     "q": "Bo‘sh joyni to‘ldiring (231-modda): Bunda ushbu ta’tilning hech bo‘lmaganda bir qismi _____ kalendar kundan kam bo‘lmasligi kerak.",
     "o": [
      "o‘n to‘rt",
-     "olti",
+     "o‘n besh",
      "o‘ttiz",
      "besh"
     ],
@@ -2411,10 +2411,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (242-modda): 1941 — 1945-yillardagi urush qatnashchilariga va imtiyozlari bo‘yicha ularga tenglashtirilgan shaxslarga — har yili _____ kalendar kungacha;",
     "o": [
-     "ikki",
+     "yigirma",
      "o‘n besh",
      "o‘n to‘rt",
-     "uch"
+     "o‘ttiz"
     ],
     "a": 2,
     "e": "1941 — 1945-yillardagi urush qatnashchilariga va imtiyozlari bo‘yicha ularga tenglashtirilgan shaxslarga — har yili o‘n to‘rt kalendar kungacha;"
@@ -2422,9 +2422,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (237-modda): Bola _____ yoshga to‘lguniga qadar uni parvarishlash ta’tilida bo‘lgan davrida bolani haqiqatda parvarishlayotgan bolaning ota-onasidan biriga (vasiysiga), buvisiga, bobosiga yoki boshqa qarindoshiga qonunchilikda belgilangan miqdorda va tartibda bolani parvarishlash nafaqasi to‘lanadi.",
     "o": [
-     "o‘n to‘rt",
-     "o‘ttiz besh",
-     "yigirma besh",
+     "uch",
+     "bir",
+     "besh",
      "ikki"
     ],
     "a": 3,
@@ -2434,7 +2434,7 @@
     "q": "Bo‘sh joyni to‘ldiring (242-modda): I va II guruh nogironligi bo‘lgan shaxslarga — har yili _____ kalendar kungacha;",
     "o": [
      "o‘n",
-     "sakkiz",
+     "yetti",
      "o‘n to‘rt",
      "o‘ttiz"
     ],
@@ -2547,7 +2547,7 @@
     "o": [
      "bir",
      "ikki",
-     "besh",
+     "to‘rt",
      "uch"
     ],
     "a": 1,
@@ -2592,9 +2592,9 @@
     "q": "Bo‘sh joyni to‘ldiring (254-modda): Agar xodim mehnat shartnomasi bekor qilingan kuni ishlamagan bo‘lsa, tegishli summalar ushbu xodim tomonidan hisob-kitob qilish to‘g‘risidagi talab taqdim etilganidan keyin _____ kundan kechiktirmay to‘lanishi kerak.",
     "o": [
      "uch",
-     "olti",
-     "sakkiz",
-     "o‘n"
+     "ikki",
+     "besh",
+     "bir"
     ],
     "a": 0,
     "e": "Agar xodim mehnat shartnomasi bekor qilingan kuni ishlamagan bo‘lsa, tegishli summalar ushbu xodim tomonidan hisob-kitob qilish to‘g‘risidagi talab taqdim etilganidan keyin uch kundan kechiktirmay to‘lanishi kerak."
@@ -2615,7 +2615,7 @@
     "o": [
      "besh",
      "yetti",
-     "o‘ttiz",
+     "o‘n to‘rt",
      "uch"
     ],
     "a": 1,
@@ -2647,9 +2647,9 @@
     "q": "Bo‘sh joyni to‘ldiring (254-modda): Ichki hujjatlarda nazarda tutilgan hollarda xodim, agar u hatto mukofot to‘lanayotgan paytda yakka tartibdagi mehnatga oid munosabatlarda bo‘lmasa ham, _____ yildagi ish yakunlariga ko‘ra mukofot olish huquqiga ega bo‘ladi.",
     "o": [
      "bir",
-     "olti",
+     "ikki",
      "uch",
-     "o‘n besh"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ichki hujjatlarda nazarda tutilgan hollarda xodim, agar u hatto mukofot to‘lanayotgan paytda yakka tartibdagi mehnatga oid munosabatlarda bo‘lmasa ham, bir yildagi ish yakunlariga ko‘ra mukofot olish huquqiga ega bo‘ladi."
@@ -2657,10 +2657,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (253-modda): Xodimlarga ish haqi to‘lash muddatlari jamoa shartnomasida yoki ichki hujjatda, ular mavjud bo‘lmaganda esa mehnat shartnomasida shart qilib ko‘rsatilgan muddatlarda belgilanadi va har _____ oyda bir martadan kam bo‘lishi mumkin emas.",
     "o": [
-     "o‘ttiz",
-     "yigirma",
+     "bir",
+     "bir yarim",
      "yarim",
-     "sakkiz"
+     "ikki"
     ],
     "a": 2,
     "e": "Xodimlarga ish haqi to‘lash muddatlari jamoa shartnomasida yoki ichki hujjatda, ular mavjud bo‘lmaganda esa mehnat shartnomasida shart qilib ko‘rsatilgan muddatlarda belgilanadi va har yarim oyda bir martadan kam bo‘lishi mumkin emas."
@@ -2693,9 +2693,9 @@
     "q": "Bo‘sh joyni to‘ldiring (263-modda): Dam olish kunidagi yoki ishlanmaydigan bayram kunidagi ish boshqa dam olish kunini berish bilan kompensatsiya qilingan taqdirda, bunday ish uchun haq to‘lash kamida _____ hissa miqdorida amalga oshiriladi, dam olish kuni uchun esa haq to‘lanmaydi.",
     "o": [
      "bir",
-     "o‘ttiz",
-     "olti",
-     "yigirma"
+     "bir yarim",
+     "ikki",
+     "uch"
     ],
     "a": 0,
     "e": "Dam olish kunidagi yoki ishlanmaydigan bayram kunidagi ish boshqa dam olish kunini berish bilan kompensatsiya qilingan taqdirda, bunday ish uchun haq to‘lash kamida bir hissa miqdorida amalga oshiriladi, dam olish kuni uchun esa haq to‘lanmaydi."
@@ -2703,9 +2703,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (262-modda): Bunday holda ish vaqtidan tashqari ish uchun _____ hissa miqdorida haq to‘lanadi, dam olish vaqti uchun esa haq to‘lanmaydi.",
     "o": [
-     "o‘n",
-     "yigirma",
-     "o‘ttiz",
+     "bir yarim",
+     "ikki",
+     "uch",
      "bir"
     ],
     "a": 3,
@@ -2714,10 +2714,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (263-modda): Dam olish kunlaridagi yoki ishlanmaydigan bayram kunlaridagi ish uchun quyidagilarga kamida _____ hissa miqdorida haq to‘lanadi:",
     "o": [
-     "besh",
+     "bir",
      "ikki",
-     "sakkiz",
-     "olti"
+     "bir yarim",
+     "uch"
     ],
     "a": 1,
     "e": "Dam olish kunlaridagi yoki ishlanmaydigan bayram kunlaridagi ish uchun quyidagilarga kamida ikki hissa miqdorida haq to‘lanadi:"
@@ -2736,7 +2736,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (270-modda): Har bir to‘lov chog‘ida ish haqidan ushlab qolingan mablag‘larning umumiy summasi xodimga haqiqatda hisoblangan ish haqining _____ foizidan oshishi mumkin emas.",
     "o": [
-     "o‘n",
+     "yigirma besh",
      "ellik",
      "yigirma",
      "o‘ttiz"
@@ -2747,8 +2747,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (264-modda): Quyidagi hollarda tungi vaqtdagi mehnat uchun haq to‘lash kamida _____ baravar miqdorida amalga oshiriladi:",
     "o": [
-     "olti",
-     "o‘n",
+     "ikki",
+     "uch",
      "bir yarim",
      "bir"
     ],
@@ -2758,8 +2758,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (269-modda): Bunday hollarda ish beruvchi bo‘nakni qaytarish, qarzdorlikni to‘lash uchun belgilangan muddat tamom bo‘lgan kundan yoki to‘lov noto‘g‘ri hisoblab chiqarilgan kundan e’tiboran _____ oydan kechiktirmay ushlab qolish haqida buyruq chiqarishga haqli.",
     "o": [
-     "o‘ttiz",
-     "olti",
+     "ikki",
+     "to‘rt",
      "uch",
      "bir"
     ],
@@ -2837,9 +2837,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (274-modda): Mehnat normalarining joriy etilishi, almashtirilishi va qayta ko‘rib chiqilishi to‘g‘risida xodim ular joriy etiladigan, almashtiriladigan, qayta ko‘rib chiqiladigan kundan kamida _____ oy oldin ogohlantirilgan bo‘lishi kerak.",
     "o": [
-     "besh",
-     "o‘ttiz",
-     "o‘n besh",
+     "bir",
+     "to‘rt",
+     "olti",
      "ikki"
     ],
     "a": 3,
@@ -3106,8 +3106,8 @@
     "q": "Bo‘sh joyni to‘ldiring (304-modda): Komissiya kamida _____ nafar a’zodan iborat bo‘lishi kerak, ularning bir nafari komissiyaning raisi bo‘ladi.",
     "o": [
      "yetti",
-     "to‘qqiz",
-     "bir yuz ellik",
+     "ikki",
+     "besh",
      "uch"
     ],
     "a": 3,
@@ -3140,10 +3140,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (313-modda): Ish beruvchining xodimga nisbatan intizomiy jazo chorasini qo‘llash to‘g‘risidagi buyrug‘i qabul qilingan kundan e’tiboran _____ ish kuni ichida, xodim ishda bo‘lmagan vaqt hisobga olinmasdan, unga jazoning sabablari ko‘rsatilgan holda imzo qo‘ydirib e’lon qilinadi.",
     "o": [
-     "o‘n",
-     "sakkiz",
+     "ikki",
+     "yetti",
      "uch",
-     "yigirma"
+     "bir"
     ],
     "a": 2,
     "e": "Ish beruvchining xodimga nisbatan intizomiy jazo chorasini qo‘llash to‘g‘risidagi buyrug‘i qabul qilingan kundan e’tiboran uch ish kuni ichida, xodim ishda bo‘lmagan vaqt hisobga olinmasdan, unga jazoning sabablari ko‘rsatilgan holda imzo qo‘ydirib e’lon qilinadi."
@@ -3152,9 +3152,9 @@
     "q": "Bo‘sh joyni to‘ldiring (308-modda): Xizmat tekshiruvini o‘tkazish muddati _____ ish kunidan oshmasligi kerak.",
     "o": [
      "o‘n besh",
-     "bir",
-     "ikki",
-     "uch"
+     "yigirma",
+     "o‘n",
+     "o‘ttiz"
     ],
     "a": 0,
     "e": "Xizmat tekshiruvini o‘tkazish muddati o‘n besh ish kunidan oshmasligi kerak."
@@ -3163,7 +3163,7 @@
     "q": "Bo‘sh joyni to‘ldiring (306-modda): Xizmat tekshiruvini o‘tkazish to‘g‘risidagi ariza ish beruvchiga yozma shaklda beriladi va u taqdim etilgan kundan e’tiboran _____ kundan kechiktirmay ko‘rib chiqiladi.",
     "o": [
      "besh",
-     "o‘n",
+     "yetti",
      "uch",
      "bir"
     ],
@@ -3174,8 +3174,8 @@
     "q": "Bo‘sh joyni to‘ldiring (314-modda): Intizomiy jazo intizomiy qilmish aniqlanganidan keyin darhol, biroq aniqlangan kundan e’tiboran _____ oydan kechiktirmay qo‘llaniladi, bunda xodim vaqtincha ishga layoqatsiz bo‘lgan yoki ta’tilda bo‘lgan davr hisobga olinmaydi.",
     "o": [
      "bir",
-     "o‘n",
-     "sakkiz",
+     "ikki",
+     "to‘rt",
      "uch"
     ],
     "a": 0,
@@ -3230,8 +3230,8 @@
     "o": [
      "bir",
      "ikki",
-     "o‘n",
-     "besh"
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Intizomiy jazoning amal qilish muddati u qo‘llanilgan kundan e’tiboran bir yildan oshmasligi kerak."
@@ -3241,7 +3241,7 @@
     "o": [
      "ikki",
      "bir",
-     "o‘n besh",
+     "besh",
      "uch"
     ],
     "a": 3,
@@ -3264,7 +3264,7 @@
     "q": "Bo‘sh joyni to‘ldiring (327-modda): _____ yoshga to‘lgan va undan katta o‘quvchilar kunduzgi ta’lim tashkilotlarida o‘qishni tugatguniga, lekin ko‘pi bilan yigirma uch yoshga to‘lguniga qadar ziyonning o‘rni qoplanishiga bo‘lgan huquqqa egadir.",
     "o": [
      "o‘n olti",
-     "o‘ttiz besh",
+     "yigirma",
      "yigirma bir",
      "o‘n sakkiz"
     ],
@@ -3307,7 +3307,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (324-modda): Bunda mehnatda mayib bo‘lgan jabrlanganlarga — nogironligi bo‘lgan shaxslarga yetkazilgan ziyonning o‘rnini qoplash summasi qonunchilikda belgilangan mehnatga haq to‘lash eng kam miqdorining _____ foizidan kam bo‘lmasligi kerak.",
     "o": [
-     "o‘n",
+     "oltmish",
      "ellik",
      "o‘ttiz",
      "yigirma"
@@ -3397,10 +3397,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (336-modda): Ish beruvchi ariza kelib tushgan kundan e’tiboran _____ kun ichida arizani ko‘rib chiqishi va tegishli qaror qabul qilishi shart.",
     "o": [
-     "ikki",
+     "o‘n to‘rt",
      "o‘n",
-     "bir",
-     "olti"
+     "yetti",
+     "besh"
     ],
     "a": 1,
     "e": "Ish beruvchi ariza kelib tushgan kundan e’tiboran o‘n kun ichida arizani ko‘rib chiqishi va tegishli qaror qabul qilishi shart."
@@ -3454,8 +3454,8 @@
     "o": [
      "yigirma",
      "o‘n",
-     "yetmish",
-     "ellik"
+     "o‘n besh",
+     "yigirma besh"
     ],
     "a": 1,
     "e": "Xodimga to‘lanishi lozim bo‘lgan pulli kompensatsiyaning miqdori O‘zbekiston Respublikasi Markaziy banki qayta moliyalash stavkasining o‘n foizi miqdorida belgilanadi."
@@ -3463,10 +3463,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (330-modda): Boquvchi vafot etganligi munosabati bilan bir yo‘la beriladigan nafaqaning miqdori marhumning o‘rtacha yillik ish haqining _____ baravaridan kam bo‘lmasligi kerak.",
     "o": [
-     "ikki",
+     "uch",
      "olti",
-     "sakkiz",
-     "yigirma"
+     "to‘rt",
+     "besh"
     ],
     "a": 1,
     "e": "Boquvchi vafot etganligi munosabati bilan bir yo‘la beriladigan nafaqaning miqdori marhumning o‘rtacha yillik ish haqining olti baravaridan kam bo‘lmasligi kerak."
@@ -3521,9 +3521,9 @@
     "q": "Bo‘sh joyni to‘ldiring (347-modda): Ish beruvchiga o‘rtacha oylik ish haqidan ortiq bo‘lmagan miqdorda yetkazilgan zarar summasini aybdor xodimdan undirish ish beruvchining zarar aniqlangan kundan e’tiboran _____ oydan kechiktirilmay qabul qilingan buyrug‘iga muvofiq amalga oshiriladi.",
     "o": [
      "bir",
-     "yigirma",
-     "sakkiz",
-     "besh"
+     "ikki",
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ish beruvchiga o‘rtacha oylik ish haqidan ortiq bo‘lmagan miqdorda yetkazilgan zarar summasini aybdor xodimdan undirish ish beruvchining zarar aniqlangan kundan e’tiboran bir oydan kechiktirilmay qabul qilingan buyrug‘iga muvofiq amalga oshiriladi."
@@ -3564,10 +3564,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (347-modda): Agar yetkazilgan zararning xodimdan undirilishi lozim bo‘lgan summasi uning o‘rtacha oylik ish haqidan oshib ketsa yoki zarar aniqlangan kundan e’tiboran _____ oylik muddat o‘tgan bo‘lsa, undirish sud tartibida amalga oshiriladi.",
     "o": [
-     "yigirma",
+     "ikki",
      "bir",
-     "o‘ttiz",
-     "o‘n"
+     "uch",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Agar yetkazilgan zararning xodimdan undirilishi lozim bo‘lgan summasi uning o‘rtacha oylik ish haqidan oshib ketsa yoki zarar aniqlangan kundan e’tiboran bir oylik muddat o‘tgan bo‘lsa, undirish sud tartibida amalga oshiriladi."
@@ -3601,8 +3601,8 @@
     "o": [
      "bir",
      "ikki",
-     "besh",
-     "yigirma"
+     "uch",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Xodim sog‘lig‘i holatiga ko‘ra yengilroq yoki noqulay ishlab chiqarish omillarining ta’siridan xoli bo‘lgan, kamroq haq to‘lanadigan ishga o‘tkazilganda shunday ishga o‘tkazilgan kundan e’tiboran ikki hafta mobaynida uning avvalgi o‘rtacha ish haqi saqlanadi."
@@ -4148,10 +4148,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (392-modda): Ish beruvchi ishga qabul qilishni rad etgan taqdirda, rad etish sabablarining ishga qabul qilish huquqiga ega bo‘lgan mansabdor shaxs tomonidan imzolangan yozma asosini homilador ayol yoki farzandlari bor shaxs talabiga ko‘ra _____ kun ichida taqdim etishi shart.",
     "o": [
-     "sakkiz",
+     "ikki",
      "uch",
-     "olti",
-     "o‘n"
+     "besh",
+     "bir"
     ],
     "a": 1,
     "e": "Ish beruvchi ishga qabul qilishni rad etgan taqdirda, rad etish sabablarining ishga qabul qilish huquqiga ega bo‘lgan mansabdor shaxs tomonidan imzolangan yozma asosini homilador ayol yoki farzandlari bor shaxs talabiga ko‘ra uch kun ichida taqdim etishi shart."
@@ -4161,7 +4161,7 @@
     "o": [
      "o‘n sakkiz",
      "o‘n ikki",
-     "o‘ttiz besh",
+     "o‘n olti",
      "o‘n to‘rt"
     ],
     "a": 1,
@@ -4203,10 +4203,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (395-modda): Ish beruvchida boshqa ish mavjud bo‘lmagan taqdirda, _____ yoshga to‘lmagan bola parvarishini amalga oshirayotgan xodimga qonunchilikda belgilangan tartibda bola parvarishi bo‘yicha nafaqa to‘lanadi.",
     "o": [
-     "o‘n to‘rt",
+     "uch",
      "ikki",
-     "yigirma bir",
-     "yigirma besh"
+     "to‘rt",
+     "besh"
     ],
     "a": 1,
     "e": "Ish beruvchida boshqa ish mavjud bo‘lmagan taqdirda, ikki yoshga to‘lmagan bola parvarishini amalga oshirayotgan xodimga qonunchilikda belgilangan tartibda bola parvarishi bo‘yicha nafaqa to‘lanadi."
@@ -4214,10 +4214,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (397-modda): _____ yoshga to‘lmagan bolaning budjetdan moliyalashtiriladigan tashkilotlarda ishlaydigan ota-onasidan biriga (vasiysiga) haftasiga o‘ttiz besh soatdan oshmaydigan ish vaqti davomiyligi belgilanadi.",
     "o": [
-     "o‘n sakkiz",
+     "to‘rt",
      "uch",
-     "o‘ttiz besh",
-     "yigirma bir"
+     "ikki",
+     "besh"
     ],
     "a": 1,
     "e": "Uch yoshga to‘lmagan bolaning budjetdan moliyalashtiriladigan tashkilotlarda ishlaydigan ota-onasidan biriga (vasiysiga) haftasiga o‘ttiz besh soatdan oshmaydigan ish vaqti davomiyligi belgilanadi."
@@ -4226,9 +4226,9 @@
     "q": "Bo‘sh joyni to‘ldiring (395-modda): Yakka tartibdagi mehnatga doir nizo yuzaga kelgan taqdirda, _____ yoshga to‘lmagan bola parvarishini amalga oshirayotgan xodimni boshqa ishga o‘tkazish mumkin emasligini isbotlash vazifasi ish beruvchining zimmasiga yuklatiladi.",
     "o": [
      "ikki",
-     "o‘n to‘rt",
-     "yigirma besh",
-     "o‘ttiz besh"
+     "uch",
+     "bir",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Yakka tartibdagi mehnatga doir nizo yuzaga kelgan taqdirda, ikki yoshga to‘lmagan bola parvarishini amalga oshirayotgan xodimni boshqa ishga o‘tkazish mumkin emasligini isbotlash vazifasi ish beruvchining zimmasiga yuklatiladi."
@@ -4247,10 +4247,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (396-modda): Homilador ayollarni va _____ yoshga to‘lmagan bolasi bor ayollarni tungi ishlarga jalb qilishga bunday ish homilador ayolning hamda bolaning hayotiga va sog‘lig‘iga xavf tug‘dirmasligini tasdiqlovchi tibbiy xulosa mavjud bo‘lgan taqdirdagina yo‘l qo‘yiladi.",
     "o": [
-     "o‘n sakkiz",
-     "o‘ttiz besh",
+     "to‘rt",
+     "ikki",
      "uch",
-     "yigirma besh"
+     "besh"
     ],
     "a": 2,
     "e": "Homilador ayollarni va uch yoshga to‘lmagan bolasi bor ayollarni tungi ishlarga jalb qilishga bunday ish homilador ayolning hamda bolaning hayotiga va sog‘lig‘iga xavf tug‘dirmasligini tasdiqlovchi tibbiy xulosa mavjud bo‘lgan taqdirdagina yo‘l qo‘yiladi."
@@ -4260,10 +4260,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (405-modda): Ayolga uning xohishiga ko‘ra, bolasi _____ yoshga to‘lguniga qadar uni parvarishlash uchun ish haqi saqlanmagan holda qo‘shimcha ta’til ham beriladi.",
     "o": [
-     "o‘n olti",
-     "o‘ttiz besh",
+     "ikki",
+     "besh",
      "uch",
-     "yigirma besh"
+     "bir"
     ],
     "a": 2,
     "e": "Ayolga uning xohishiga ko‘ra, bolasi uch yoshga to‘lguniga qadar uni parvarishlash uchun ish haqi saqlanmagan holda qo‘shimcha ta’til ham beriladi."
@@ -4271,10 +4271,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (405-modda): Homiladorlik va tug‘ish ta’tili tugaganidan keyin, ayolning xohishiga ko‘ra, unga bolasi _____ yoshga to‘lguniga qadar bolani parvarishlash ta’tili berilib, bu davr uchun O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadigan tartibda nafaqa to‘lanadi.",
     "o": [
-     "yigirma besh",
+     "uch",
      "ikki",
-     "yigirma bir",
-     "o‘n to‘rt"
+     "bir",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Homiladorlik va tug‘ish ta’tili tugaganidan keyin, ayolning xohishiga ko‘ra, unga bolasi ikki yoshga to‘lguniga qadar bolani parvarishlash ta’tili berilib, bu davr uchun O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadigan tartibda nafaqa to‘lanadi."
@@ -4294,9 +4294,9 @@
     "q": "Bo‘sh joyni to‘ldiring (407-modda): _____ yoshga to‘lmagan bolaning ota-onasidan biriga (vasiysiga) dam olish va ovqatlanish uchun tanaffusdan tashqari bolani ovqatlantirish uchun qo‘shimcha tanaffuslar beriladi.",
     "o": [
      "ikki",
-     "o‘ttiz besh",
-     "yigirma besh",
-     "o‘n sakkiz"
+     "bir",
+     "to‘rt",
+     "besh"
     ],
     "a": 0,
     "e": "Ikki yoshga to‘lmagan bolaning ota-onasidan biriga (vasiysiga) dam olish va ovqatlanish uchun tanaffusdan tashqari bolani ovqatlantirish uchun qo‘shimcha tanaffuslar beriladi."
@@ -4359,10 +4359,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (415-modda): Ish vaqtining davomiyligi o‘n oltidan _____ yoshgacha bo‘lgan xodimlar uchun haftasiga o‘ttiz olti soatdan oshmaydigan, o‘n beshdan o‘n olti yoshgacha bo‘lgan shaxslar uchun esa haftasiga yigirma to‘rt soatdan oshmaydigan qilib belgilanadi.",
     "o": [
-     "yigirma besh",
-     "o‘ttiz besh",
+     "o‘n yetti",
+     "yigirma",
      "o‘n sakkiz",
-     "o‘n to‘rt"
+     "yigirma bir"
     ],
     "a": 2,
     "e": "Ish vaqtining davomiyligi o‘n oltidan o‘n sakkiz yoshgacha bo‘lgan xodimlar uchun haftasiga o‘ttiz olti soatdan oshmaydigan, o‘n beshdan o‘n olti yoshgacha bo‘lgan shaxslar uchun esa haftasiga yigirma to‘rt soatdan oshmaydigan qilib belgilanadi."
@@ -4383,7 +4383,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (420-modda): _____ yoshgacha bo‘lgan xodimlar mehnatiga vaqtbay haq to‘lashda har kungi ishning to‘liq davomiyligida tegishli toifadagi xodimlarning mehnatiga haq to‘lash darajasiga qadar qo‘shimcha haq to‘lanadi.",
     "o": [
-     "o‘ttiz besh",
+     "o‘n ikki",
      "o‘n to‘rt",
      "yigirma besh",
      "o‘n sakkiz"
@@ -4416,10 +4416,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (427-modda): I va II guruh nogironligi bo‘lgan xodimlar uchun kunlik ishning (smenaning) davomiyligi tibbiy-ijtimoiy ekspert komissiyasining tavsiyalariga muvofiq belgilanadi, lekin _____ kunlik ish haftasida — olti soatdan, besh kunlik ish haftasida — yetti soatu o‘ttiz daqiqadan ortib ketmasligi kerak.",
     "o": [
-     "o‘n besh",
+     "uch",
      "olti",
-     "bir",
-     "yigirma"
+     "to‘rt",
+     "yetti"
     ],
     "a": 1,
     "e": "I va II guruh nogironligi bo‘lgan xodimlar uchun kunlik ishning (smenaning) davomiyligi tibbiy-ijtimoiy ekspert komissiyasining tavsiyalariga muvofiq belgilanadi, lekin olti kunlik ish haftasida — olti soatdan, besh kunlik ish haftasida — yetti soatu o‘ttiz daqiqadan ortib ketmasligi kerak."
@@ -4441,7 +4441,7 @@
      "o‘n to‘rt",
      "yigirma",
      "o‘n",
-     "bir"
+     "besh"
     ],
     "a": 0,
     "e": "Ish beruvchi I va II guruh nogironligi bo‘lgan xodimning xohishiga ko‘ra uning yozma arizasi asosida unga ish haqi saqlanmagan holda har yili davomiyligi o‘n to‘rt kalendar kungacha bo‘lgan ta’til berishi shart."
@@ -4472,8 +4472,8 @@
     "q": "Bo‘sh joyni to‘ldiring (427-modda): I va II guruh nogironligi bo‘lgan xodimlar uchun ish vaqtining davomiyligi haftasiga _____ soatdan oshmaydigan qilib belgilanadi.",
     "o": [
      "o‘ttiz olti",
-     "uch",
-     "sakkiz",
+     "yigirma to‘rt",
+     "qirq",
      "o‘ttiz"
     ],
     "a": 0,
@@ -4496,7 +4496,7 @@
     "q": "Bo‘sh joyni to‘ldiring (444-modda): Agar kasanachilikning xususiyati kasanachi bilan yakka tartibdagi to‘liq moddiy javobgarlik to‘g‘risida shartnoma tuzish zaruratini taqozo etsa, _____ yoshga to‘lgan shaxslarning kasanachilikni amalga oshirishiga yo‘l qo‘yiladi.",
     "o": [
      "yigirma bir",
-     "o‘ttiz besh",
+     "yigirma besh",
      "o‘n sakkiz",
      "o‘n to‘rt"
     ],
@@ -4507,9 +4507,9 @@
     "q": "Bo‘sh joyni to‘ldiring (439-modda): Birinchi ish yilida _____ oy ishlagan o‘rindoshlarning yillik mehnat ta’tiliga, shuningdek ishning keyingi yillari uchun yillik mehnat ta’tiliga o‘rindoshlik asosida ishning o‘rtacha ish haqidan kelib chiqqan holda odatdagi tartibda haq to‘lanadi.",
     "o": [
      "olti",
-     "bir",
+     "to‘qqiz",
      "ikki",
-     "o‘n"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Birinchi ish yilida olti oy ishlagan o‘rindoshlarning yillik mehnat ta’tiliga, shuningdek ishning keyingi yillari uchun yillik mehnat ta’tiliga o‘rindoshlik asosida ishning o‘rtacha ish haqidan kelib chiqqan holda odatdagi tartibda haq to‘lanadi."
@@ -4519,8 +4519,8 @@
     "o": [
      "o‘n olti",
      "o‘n to‘rt",
-     "yigirma bir",
-     "yigirma besh"
+     "o‘n sakkiz",
+     "o‘n ikki"
     ],
     "a": 0,
     "e": "O‘n olti yoshga to‘lgan jismoniy shaxs kasanachi bo‘lishi mumkin."
@@ -4550,7 +4550,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (439-modda): Agar o‘rindoshlik asosida ishning birinchi ish yilida xodim _____ oydan kam ishlagan bo‘lsa, o‘rindoshlik asosida ishda yillik mehnat ta’tili uchun ishlangan vaqtga mutanosib ravishda haq to‘lanadi.",
     "o": [
-     "o‘n",
+     "to‘qqiz",
      "olti",
      "ikki",
      "uch"
@@ -4563,8 +4563,8 @@
     "o": [
      "uch",
      "ikki",
-     "besh",
-     "o‘n"
+     "bir",
+     "to‘rt"
     ],
     "a": 1,
     "e": "O‘rindoshlik (ichki yoki tashqi) asosida ishlash to‘g‘risidagi mehnat shartnomasi ushbu Kodeks 173-moddasining ikkinchi qismida hamda 441-moddasida nazarda tutilgan qo‘shimcha asoslar bo‘yicha bekor qilinganida xodimga ishdan bo‘shatish nafaqasi ikki haftalik o‘rtacha ish haqi miqdorida to‘lanadi."
@@ -4629,9 +4629,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (449-modda): Kasanachining yillik mehnat ta’tili davomiyligi, agar kasanachi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga yoki mehnat shartnomasiga muvofiq davomiyligi ko‘proq bo‘lgan yillik mehnat ta’tiliga chiqish huquqiga ega bo‘lmasa, _____ kalendar kundan kam bo‘lishi mumkin emas.",
     "o": [
-     "o‘n",
+     "yigirma to‘rt",
      "yigirma bir",
-     "yigirma",
+     "o‘ttiz",
      "o‘n besh"
     ],
     "a": 1,
@@ -4641,7 +4641,7 @@
     "q": "Bo‘sh joyni to‘ldiring (456-modda): Agar uning ish vaqtining kamida _____ foizi masofadan turib ishlashga to‘g‘ri kelsa, xodim masofadan turib ishlovchi bo‘lib hisoblanadi.",
     "o": [
      "ellik",
-     "o‘n",
+     "oltmish",
      "yetmish",
      "yigirma"
     ],
@@ -4664,8 +4664,8 @@
     "o": [
      "uch",
      "bir",
-     "sakkiz",
-     "yigirma"
+     "ikki",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Vaqtincha masofadan turib ishlashga o‘tishning eng ko‘p muddati bir yildan oshmasligi kerak."
@@ -4684,10 +4684,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (454-modda): Ushbu moddaning birinchi qismida nazarda tutilgan holatlar mavjud bo‘lganda ish beruvchi kamida _____ hafta oldin yozma ravishda ogohlantirgan holda xodim uchun to‘liqsiz ish vaqtini joriy etishga haqli.",
     "o": [
-     "yigirma",
+     "uch",
      "ikki",
      "bir",
-     "sakkiz"
+     "to‘rt"
     ],
     "a": 1,
     "e": "Ushbu moddaning birinchi qismida nazarda tutilgan holatlar mavjud bo‘lganda ish beruvchi kamida ikki hafta oldin yozma ravishda ogohlantirgan holda xodim uchun to‘liqsiz ish vaqtini joriy etishga haqli."
@@ -4720,9 +4720,9 @@
     "q": "Bo‘sh joyni to‘ldiring (467-modda): Vaxtaning davomiyligi _____ oydan oshmasligi kerak.",
     "o": [
      "bir",
-     "o‘n",
-     "sakkiz",
-     "besh"
+     "ikki",
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Vaxtaning davomiyligi bir oydan oshmasligi kerak."
@@ -4730,9 +4730,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (468-modda): Vaxta usulida ishlash chog‘ida ish vaqtini _____ oy, chorak yoki boshqa uzoqroq muddatli davr uchun, lekin o‘n ikki oydan ko‘p bo‘lmagan davr uchun jamlab hisobga olish belgilanadi.",
     "o": [
-     "olti",
-     "o‘n",
-     "uch",
+     "ikki",
+     "to‘rt",
+     "besh",
      "bir"
     ],
     "a": 3,
@@ -4753,8 +4753,8 @@
     "q": "Bo‘sh joyni to‘ldiring (469-modda): Hisobga olish davri doirasida ish vaqti va dam olish vaqti ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda tasdiqlanadigan va amalga kiritilguniga qadar _____ oydan kechiktirmay xodimlar e’tiboriga yetkaziladigan jadval bilan tartibga solinadi.",
     "o": [
      "ikki",
-     "yigirma",
-     "o‘ttiz",
+     "uch",
+     "to‘rt",
      "bir"
     ],
     "a": 0,
@@ -4774,8 +4774,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (460-modda): Ish beruvchi xodim tomonidan ariza berilgan _____ ish kunidan kechiktirmay hujjatlarning ko‘chirma nusxalarini ma’lum qilinadigan buyurtma xat bilan pochta orqali yoki agar bu arizada ko‘rsatilgan bo‘lsa, elektron hujjat tarzida yuborishi shart.",
     "o": [
-     "o‘n besh",
-     "o‘n",
+     "ikki",
+     "besh",
      "bir",
      "uch"
     ],
@@ -4785,9 +4785,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (469-modda): Bunda shunday ishning cheklangan davomiyligi _____ soatdan oshmasligi kerak;",
     "o": [
-     "besh",
-     "bir",
-     "yigirma",
+     "o‘n",
+     "sakkiz",
+     "yigirma to‘rt",
      "o‘n ikki"
     ],
     "a": 3,
@@ -4809,8 +4809,8 @@
     "o": [
      "uch",
      "olti",
-     "o‘ttiz",
-     "sakkiz"
+     "to‘rt",
+     "bir"
     ],
     "a": 0,
     "e": "Jamoa kelishuvlarida yoki jamoa shartnomasida belgilangan alohida hollarda ayrim obyektlarda vaxtaning davomiyligi uch oyga qadar uzaytirilishi mumkin."
@@ -4831,10 +4831,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (482-modda): Zararli va (yoki) xavfli mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlar mehnatiga to‘lanadigan haqni oshirishning eng kam miqdori normal mehnat sharoitlaridagi har xil turdagi ishlar uchun belgilangan tarif stavkasining (maoshning) _____ foizini tashkil etadi.",
     "o": [
-     "o‘ttiz",
-     "o‘n",
+     "uch",
+     "besh",
      "to‘rt",
-     "yetmish"
+     "olti"
     ],
     "a": 2,
     "e": "Zararli va (yoki) xavfli mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlar mehnatiga to‘lanadigan haqni oshirishning eng kam miqdori normal mehnat sharoitlaridagi har xil turdagi ishlar uchun belgilangan tarif stavkasining (maoshning) to‘rt foizini tashkil etadi."
@@ -4876,8 +4876,8 @@
     "q": "Bo‘sh joyni to‘ldiring (477-modda): Mehnat jarayonida zararli va xavfli ishlab chiqarish omillari ta’siriga duchor bo‘ladigan xodimlarga haftasiga _____ soatdan oshmaydigan ish vaqtining qisqartirilgan davomiyligi belgilanadi.",
     "o": [
      "o‘ttiz olti",
-     "ikki",
-     "uch",
+     "yigirma to‘rt",
+     "qirq",
      "o‘ttiz"
     ],
     "a": 0,
@@ -4898,8 +4898,8 @@
     "q": "Bo‘sh joyni to‘ldiring (478-modda): Noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlarning har kungi ishi (smenasi) davomiyligi _____ kunlik ish haftasida — olti soatdan, besh kunlik ish haftasida esa — yetti soatu o‘ttiz daqiqadan ortiq bo‘lmasligi kerak.",
     "o": [
      "uch",
-     "yigirma",
-     "o‘n",
+     "to‘rt",
+     "yetti",
      "olti"
     ],
     "a": 3,
@@ -4909,9 +4909,9 @@
     "q": "Bo‘sh joyni to‘ldiring (479-modda): Noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlarning ish vaqtidan tashqari ishining davomiyligi kuniga _____ soatdan va yiliga bir yuz yigirma soatdan ortiq bo‘lmasligi kerak.",
     "o": [
      "ikki",
-     "o‘ttiz",
+     "bir",
      "uch",
-     "besh"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlarning ish vaqtidan tashqari ishining davomiyligi kuniga ikki soatdan va yiliga bir yuz yigirma soatdan ortiq bo‘lmasligi kerak."
@@ -4954,10 +4954,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (489-modda): Tashkilot rahbari o‘z tashabbusiga ko‘ra nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugashidan oldin muddatli mehnat shartnomasini bekor qilishga haqli bo‘lib, bu haqda ish beruvchini _____ oy oldin yozma shaklda ogohlantirishi kerak.",
     "o": [
-     "o‘ttiz",
+     "bir",
      "olti",
      "ikki",
-     "sakkiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Tashkilot rahbari o‘z tashabbusiga ko‘ra nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugashidan oldin muddatli mehnat shartnomasini bekor qilishga haqli bo‘lib, bu haqda ish beruvchini ikki oy oldin yozma shaklda ogohlantirishi kerak."
@@ -4979,7 +4979,7 @@
      "ikki",
      "uch",
      "bir",
-     "sakkiz"
+     "besh"
     ],
     "a": 1,
     "e": "Mavsumiy xodim ish beruvchini uch kalendar kun oldin yozma shaklda ogohlantirib, mehnat shartnomasini o‘z tashabbusiga ko‘ra bekor qilishga haqli."
@@ -4999,9 +4999,9 @@
     "q": "Bo‘sh joyni to‘ldiring (486-modda): Tashkilot rahbarini, uning o‘rinbosarlarini, tashkilot bosh buxgalterini va tashkilotning alohida bo‘linmasi rahbarini ishga qabul qilish chog‘ida _____ oygacha muddat bilan dastlabki sinov belgilanishi mumkin.",
     "o": [
      "olti",
-     "bir",
-     "besh",
-     "o‘n"
+     "to‘rt",
+     "uch",
+     "o‘n ikki"
     ],
     "a": 0,
     "e": "Tashkilot rahbarini, uning o‘rinbosarlarini, tashkilot bosh buxgalterini va tashkilotning alohida bo‘linmasi rahbarini ishga qabul qilish chog‘ida olti oygacha muddat bilan dastlabki sinov belgilanishi mumkin."
@@ -5011,7 +5011,7 @@
     "o": [
      "yetmish",
      "ellik",
-     "o‘n",
+     "yigirma besh",
      "yigirma"
     ],
     "a": 1,
@@ -5020,10 +5020,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (493-modda): Mavsumiy xodimlar ishning har _____ oyi uchun kamida ikki kalendar kun hisobidan haq to‘lanadigan mehnat ta’tili olish huquqiga ega.",
     "o": [
-     "sakkiz",
+     "ikki",
      "uch",
      "bir",
-     "o‘n"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Mavsumiy xodimlar ishning har bir oyi uchun kamida ikki kalendar kun hisobidan haq to‘lanadigan mehnat ta’tili olish huquqiga ega."
@@ -5032,9 +5032,9 @@
     "q": "Bo‘sh joyni to‘ldiring (491-modda): Mavsumiy ishlarning davomiyligi, qoida tariqasida, _____ oydan oshmasligi kerak.",
     "o": [
      "olti",
-     "besh",
+     "to‘qqiz",
      "uch",
-     "yigirma"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Mavsumiy ishlarning davomiyligi, qoida tariqasida, olti oydan oshmasligi kerak."
@@ -5047,7 +5047,7 @@
      "bir",
      "ikki",
      "uch",
-     "sakkiz"
+     "olti"
     ],
     "a": 1,
     "e": "Ikki oygacha bo‘lgan muddatga mehnat shartnomasi tuzgan xodimlar ushbu muddat doirasida dam olish kunlarida va ishlanmaydigan bayramlar kunlarida o‘z yozma roziligiga ko‘ra ishga jalb qilinishi mumkin."
@@ -5077,10 +5077,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (499-modda): Vaqtinchalik xodim ish beruvchini _____ kalendar kun oldin yozma shaklda ogohlantirib, mehnat shartnomasini o‘z tashabbusiga ko‘ra bekor qilishga haqli.",
     "o": [
-     "o‘n besh",
-     "o‘n",
+     "besh",
+     "yetti",
      "uch",
-     "o‘ttiz"
+     "bir"
     ],
     "a": 2,
     "e": "Vaqtinchalik xodim ish beruvchini uch kalendar kun oldin yozma shaklda ogohlantirib, mehnat shartnomasini o‘z tashabbusiga ko‘ra bekor qilishga haqli."
@@ -5088,10 +5088,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (498-modda): Vaqtinchalik xodimlarga mehnat ta’tillari beriladi yoki mehnat shartnomasi bekor qilinganda ularning xohishiga ko‘ra ishning har _____ oyi uchun ikki ish kuni hisobidan kompensatsiya to‘lanadi.",
     "o": [
-     "sakkiz",
-     "yigirma",
+     "ikki",
+     "uch",
      "bir",
-     "o‘ttiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Vaqtinchalik xodimlarga mehnat ta’tillari beriladi yoki mehnat shartnomasi bekor qilinganda ularning xohishiga ko‘ra ishning har bir oyi uchun ikki ish kuni hisobidan kompensatsiya to‘lanadi."
@@ -5101,8 +5101,8 @@
     "o": [
      "ikki",
      "bir",
-     "o‘ttiz",
-     "o‘n besh"
+     "bir yarim",
+     "uch"
     ],
     "a": 0,
     "e": "Dam olish kunlaridagi va ishlanmaydigan bayramlar kunlaridagi ish kamida ikki hissa miqdorida pul shaklida kompensatsiya qilinadi."
@@ -5121,10 +5121,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (495-modda): _____ oygacha bo‘lgan muddatga ishga qabul qilingan shaxslar vaqtinchalik ishlarda band bo‘lgan shaxslardir (bundan buyon matnda vaqtinchalik xodimlar deb yuritiladi).",
     "o": [
-     "o‘ttiz",
+     "uch",
      "ikki",
      "bir",
-     "yigirma"
+     "olti"
     ],
     "a": 1,
     "e": "Ikki oygacha bo‘lgan muddatga ishga qabul qilingan shaxslar vaqtinchalik ishlarda band bo‘lgan shaxslardir (bundan buyon matnda vaqtinchalik xodimlar deb yuritiladi)."
@@ -5132,10 +5132,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (502-modda): Tibbiyot xodimlari uchun ish vaqtining haftasiga _____ soatdan ortiq bo‘lmagan qisqartirilgan davomiyligi belgilanadi.",
     "o": [
-     "o‘n besh",
+     "yigirma to‘rt",
      "o‘ttiz olti",
-     "yigirma",
-     "ikki"
+     "o‘ttiz",
+     "qirq"
     ],
     "a": 1,
     "e": "Tibbiyot xodimlari uchun ish vaqtining haftasiga o‘ttiz olti soatdan ortiq bo‘lmagan qisqartirilgan davomiyligi belgilanadi."
@@ -5168,9 +5168,9 @@
     "q": "Bo‘sh joyni to‘ldiring (514-modda): Uy ishchilarini ishga qabul qilishga ular _____ yoshga to‘lganida yo‘l qo‘yiladi.",
     "o": [
      "o‘n olti",
-     "o‘ttiz besh",
+     "o‘n sakkiz",
      "o‘n to‘rt",
-     "yigirma bir"
+     "o‘n ikki"
     ],
     "a": 0,
     "e": "Uy ishchilarini ishga qabul qilishga ular o‘n olti yoshga to‘lganida yo‘l qo‘yiladi."
@@ -5192,7 +5192,7 @@
      "o‘n besh",
      "o‘ttiz",
      "o‘n to‘rt",
-     "bir"
+     "yigirma"
     ],
     "a": 2,
     "e": "Ushbu Kodeks 137-moddasining birinchi qismida nazarda tutilgan hollarda yakka tartibdagi tadbirkor xodimning taraflar tomonidan belgilangan mehnat shartlari o‘zgartirilishi to‘g‘risida xodimni kamida o‘n to‘rt kalendar kun oldin yozma shaklda ogohlantirishi shart."
@@ -5211,8 +5211,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (518-modda): Uy ishchisi mehnat shartnomasini ish beruvchi bo‘lgan jismoniy shaxsni _____ kalendar kun oldin yozma shaklda ogohlantirgan holda, o‘z tashabbusiga ko‘ra bekor qilishga haqlidir.",
     "o": [
-     "bir",
-     "olti",
+     "o‘n to‘rt",
+     "o‘n besh",
      "yetti",
      "o‘n"
     ],
@@ -5224,7 +5224,7 @@
     "o": [
      "o‘n besh",
      "yetti",
-     "olti",
+     "yigirma",
      "uch"
     ],
     "a": 1,
@@ -5234,9 +5234,9 @@
     "q": "Bo‘sh joyni to‘ldiring (517-modda): Ushbu Kodeks 137-moddasining birinchi qismida nazarda tutilgan hollarda ish beruvchi bo‘lgan jismoniy shaxs uy ishchisining taraflar tomonidan mehnat shartnomasida belgilangan mehnat shartlarini o‘zgartirish to‘g‘risida xodimni kamida _____ kalendar kun oldin yozma shaklda ogohlantirishi shart.",
     "o": [
      "o‘n to‘rt",
-     "ikki",
+     "yetti",
      "o‘n besh",
-     "olti"
+     "o‘ttiz"
     ],
     "a": 0,
     "e": "Ushbu Kodeks 137-moddasining birinchi qismida nazarda tutilgan hollarda ish beruvchi bo‘lgan jismoniy shaxs uy ishchisining taraflar tomonidan mehnat shartnomasida belgilangan mehnat shartlarini o‘zgartirish to‘g‘risida xodimni kamida o‘n to‘rt kalendar kun oldin yozma shaklda ogohlantirishi shart."
@@ -5245,9 +5245,9 @@
     "q": "Bo‘sh joyni to‘ldiring (511-modda): Yakka tartibdagi tadbirkorning faoliyati to‘xtatib turilgan hollarda xodimning o‘rtacha ish haqi _____ hafta davomida saqlanib qoladi.",
     "o": [
      "ikki",
-     "o‘n besh",
-     "besh",
-     "yigirma"
+     "uch",
+     "bir",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Yakka tartibdagi tadbirkorning faoliyati to‘xtatib turilgan hollarda xodimning o‘rtacha ish haqi ikki hafta davomida saqlanib qoladi."
@@ -5302,7 +5302,7 @@
     "q": "Bo‘sh joyni to‘ldiring (522-modda): Mehnat faoliyatini amalga oshirish maqsadida O‘zbekiston Respublikasi hududiga qonuniy ravishda kirib kelgan chet el fuqarolari _____ yoshga to‘lganida xodim sifatida yakka tartibdagi mehnat munosabatlariga kirishish huquqiga ega.",
     "o": [
      "o‘n sakkiz",
-     "o‘ttiz besh",
+     "yigirma",
      "yigirma bir",
      "o‘n to‘rt"
     ],
@@ -5727,10 +5727,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (551-modda): Mehnat nizolari bo‘yicha komissiya yakka tartibdagi mehnat nizosini xodim ariza bergan kundan e’tiboran _____ kalendar kun ichida ko‘rib chiqishi shart.",
     "o": [
-     "sakkiz",
+     "o‘n to‘rt",
      "o‘n",
      "besh",
-     "uch"
+     "yigirma"
     ],
     "a": 1,
     "e": "Mehnat nizolari bo‘yicha komissiya yakka tartibdagi mehnat nizosini xodim ariza bergan kundan e’tiboran o‘n kalendar kun ichida ko‘rib chiqishi shart."
@@ -5738,10 +5738,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (551-modda): _____ yoshdan o‘n olti yoshgacha bo‘lgan xodimlarning yakka tartibdagi mehnat nizolari ota-onasidan birining yoki vasiysining ishtirokida mehnat nizolari bo‘yicha komissiyada ko‘rib chiqiladi.",
     "o": [
-     "o‘n sakkiz",
+     "o‘n ikki",
      "o‘n besh",
-     "o‘ttiz besh",
-     "yigirma besh"
+     "o‘n uch",
+     "o‘n to‘rt"
     ],
     "a": 1,
     "e": "O‘n besh yoshdan o‘n olti yoshgacha bo‘lgan xodimlarning yakka tartibdagi mehnat nizolari ota-onasidan birining yoki vasiysining ishtirokida mehnat nizolari bo‘yicha komissiyada ko‘rib chiqiladi."
@@ -5750,8 +5750,8 @@
     "q": "Bo‘sh joyni to‘ldiring (553-modda): Avvalgi majlisda tayinlangan mehnat nizolari bo‘yicha komissiya raisi ariza beruvchiga arizani qabul qilishga doir yozma ravishda asoslantirilgan rad javobini _____ kunlik muddat ichida beradi.",
     "o": [
      "besh",
-     "o‘ttiz",
-     "o‘n",
+     "ikki",
+     "bir",
      "uch"
     ],
     "a": 3,
@@ -5762,7 +5762,7 @@
     "o": [
      "yigirma",
      "o‘n besh",
-     "olti",
+     "o‘n to‘rt",
      "o‘n"
     ],
     "a": 3,
@@ -5829,9 +5829,9 @@
     "q": "Bo‘sh joyni to‘ldiring (566-modda): Mehnat nizolari bo‘yicha komissiyaning qarorini ish beruvchi ushbu qaror ustidan shikoyat qilish uchun nazarda tutilgan _____ kun o‘tganidan keyin uch kunlik muddatda ijro etishi kerak.",
     "o": [
      "o‘n",
-     "bir",
-     "ikki",
-     "sakkiz"
+     "yetti",
+     "o‘n besh",
+     "besh"
     ],
     "a": 0,
     "e": "Mehnat nizolari bo‘yicha komissiyaning qarorini ish beruvchi ushbu qaror ustidan shikoyat qilish uchun nazarda tutilgan o‘n kun o‘tganidan keyin uch kunlik muddatda ijro etishi kerak."
@@ -5861,7 +5861,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (556-modda): Mehnat nizolari bo‘yicha komissiyaning qarori ustidan manfaatdor xodim yoki ish beruvchi komissiya qarorining ko‘chirma nusxasi o‘ziga topshirilgan kundan e’tiboran _____ kunlik muddatda sudga shikoyat qilishi mumkin.",
     "o": [
-     "bir",
+     "o‘n to‘rt",
      "o‘n",
      "o‘n besh",
      "o‘ttiz"
@@ -5874,8 +5874,8 @@
     "o": [
      "olti",
      "ikki",
-     "o‘n",
-     "besh"
+     "to‘qqiz",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Xodim mehnat nizolari bo‘yicha komissiyaga o‘z huquqi buzilganligi to‘g‘risida bilgan yoki bilishi kerak bo‘lgan kundan e’tiboran olti oylik muddat ichida murojaat qilishi mumkin."
@@ -5884,9 +5884,9 @@
     "q": "Bo‘sh joyni to‘ldiring (556-modda): Agar mehnat nizolari bo‘yicha komissiya _____ kunlik muddat ichida yakka tartibdagi mehnat nizosini ko‘rib chiqmasa yoki hal etmasa, manfaatdor xodim yoki uning vakili sudga murojaat qilishga haqli.",
     "o": [
      "o‘n besh",
-     "olti",
+     "yetti",
      "o‘n",
-     "bir"
+     "yigirma"
     ],
     "a": 2,
     "e": "Agar mehnat nizolari bo‘yicha komissiya o‘n kunlik muddat ichida yakka tartibdagi mehnat nizosini ko‘rib chiqmasa yoki hal etmasa, manfaatdor xodim yoki uning vakili sudga murojaat qilishga haqli."
@@ -5906,9 +5906,9 @@
     "q": "Bo‘sh joyni to‘ldiring (555-modda): Mehnat nizosi bo‘yicha komissiya qarorining ko‘chirma nusxasi xodimga, ish beruvchiga va kasaba uyushmasi qo‘mitasiga qaror qabul qilingan kundan e’tiboran _____ kunlik muddat ichida topshiriladi (yuboriladi).",
     "o": [
      "besh",
-     "olti",
+     "ikki",
      "uch",
-     "yigirma"
+     "bir"
     ],
     "a": 2,
     "e": "Mehnat nizosi bo‘yicha komissiya qarorining ko‘chirma nusxasi xodimga, ish beruvchiga va kasaba uyushmasi qo‘mitasiga qaror qabul qilingan kundan e’tiboran uch kunlik muddat ichida topshiriladi (yuboriladi)."
@@ -5927,8 +5927,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (564-modda): Moddiy zararning o‘rnini qoplash miqdori mansabdor shaxsning _____ oylik maoshidan ortiq bo‘lmasligi kerak.",
     "o": [
-     "o‘n besh",
-     "o‘n",
+     "to‘qqiz",
+     "bir",
      "uch",
      "ikki"
     ],
@@ -5973,9 +5973,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (572-modda): Ish beruvchi qabul qilingan qaror to‘g‘risida kasaba uyushmasi qo‘mitasiga xodimlarning talablari olingan kundan e’tiboran _____ ish kuni ichida yozma shaklda xabar beradi.",
     "o": [
-     "olti",
-     "yigirma",
-     "o‘ttiz",
+     "ikki",
+     "yetti",
+     "bir",
      "uch"
     ],
     "a": 3,
@@ -5984,8 +5984,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (569-modda): Mehnat nizolarini ko‘rib chiquvchi organning xodimga ish haqini to‘lash, lekin _____ oydan ko‘p bo‘lmagan muddat uchun to‘lash to‘g‘risidagi qarori ham darhol ijro etilishi lozim.",
     "o": [
-     "besh",
-     "o‘ttiz",
+     "ikki",
+     "to‘qqiz",
      "olti",
      "uch"
     ],
@@ -6018,9 +6018,9 @@
     "q": "Bo‘sh joyni to‘ldiring (574-modda): Agar kelishmovchiliklar bayonnomasi tuzilganidan keyin _____ ish kuni ichida jamoaviy mehnat nizosining taraflari muzokaralarga kirishmasa, jamoaviy nizoni mediator ishtirokida ko‘rib chiqish haqidagi masala taraflar kelishuvga erishmaganligi sababli olib tashlanadi.",
     "o": [
      "uch",
-     "olti",
-     "yigirma",
-     "o‘n besh"
+     "ikki",
+     "besh",
+     "bir"
     ],
     "a": 0,
     "e": "Agar kelishmovchiliklar bayonnomasi tuzilganidan keyin uch ish kuni ichida jamoaviy mehnat nizosining taraflari muzokaralarga kirishmasa, jamoaviy nizoni mediator ishtirokida ko‘rib chiqish haqidagi masala taraflar kelishuvga erishmaganligi sababli olib tashlanadi."
@@ -6052,7 +6052,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (582-modda): Ish tashlashni e’lon qilish to‘g‘risidagi qaror tashkilot (filial, vakolatxona yoki boshqa alohida tarkibiy bo‘linma) xodimlarining umumiy yig‘ilishida (konferensiyasida) qatnashayotgan xodimlarning (delegatlarning) _____ foizidan ko‘prog‘i yoqlab bergan ovozi bilan qabul qilinadi.",
     "o": [
-     "o‘n",
+     "oltmish",
      "ellik",
      "yigirma",
      "o‘ttiz"
@@ -6066,7 +6066,7 @@
      "uch",
      "ikki",
      "bir",
-     "sakkiz"
+     "besh"
     ],
     "a": 2,
     "e": "Ish beruvchi bo‘lajak ish tashlashni e’lon qilish to‘g‘risida yozma xabarnomani olgan paytdan e’tiboran bir ish kunidan kechiktirmay bu haqda jamoaviy mehnat nizolarini tartibga solish bo‘yicha davlat organlarini yozma ravishda ogohlantiradi."
@@ -6085,10 +6085,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (588-modda): Kasaba uyushmasi qo‘mitasi ish beruvchini va jamoaviy mehnat nizolarini tartibga solish bo‘yicha davlat organini ish tashlash qayta tiklanishi to‘g‘risida kamida _____ soat oldin yozma ravishda ogohlantirishi kerak.",
     "o": [
-     "o‘n",
+     "to‘qson olti",
      "yetmish ikki",
-     "uch",
-     "olti"
+     "o‘ttiz olti",
+     "yigirma to‘rt"
     ],
     "a": 1,
     "e": "Kasaba uyushmasi qo‘mitasi ish beruvchini va jamoaviy mehnat nizolarini tartibga solish bo‘yicha davlat organini ish tashlash qayta tiklanishi to‘g‘risida kamida yetmish ikki soat oldin yozma ravishda ogohlantirishi kerak."
@@ -6107,9 +6107,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (583-modda): Kasaba uyushmasi qo‘mitasi ish tashlashni e’lon qilish to‘g‘risidagi qaror haqida ish beruvchini ushbu qaror qabul qilingan paytdan e’tiboran _____ ish kunidan kechiktirmay yozma ravishda xabardor qilishi kerak.",
     "o": [
-     "olti",
-     "yigirma",
-     "sakkiz",
+     "ikki",
+     "uch",
+     "besh",
      "bir"
     ],
     "a": 3,

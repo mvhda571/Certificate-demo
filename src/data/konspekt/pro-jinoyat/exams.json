@@ -64,7 +64,7 @@
    "q": "Bo‘sh joyni to‘ldiring (81-modda): _____ yoshga to‘lmasdan jinoyat sodir etgan shaxslarga quyidagi asosiy jazolar qo‘llanilishi mumkin:",
    "o": [
     "o‘n to‘rt",
-    "o‘ttiz besh",
+    "yigirma",
     "yigirma bir",
     "o‘n sakkiz"
    ],
@@ -101,8 +101,8 @@
    "o": [
     "uch",
     "olti",
-    "besh",
-    "o‘ttiz"
+    "ikki",
+    "to‘rt"
    ],
    "a": 0,
    "e": "Intizomiy qismga jo‘natish jazosi ushbu Kodeks Maxsus qismining moddasida nazarda tutilgan hollarda uch oydan bir yilgacha muddatga qo‘llaniladi.",
@@ -183,7 +183,7 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (15-modda): O‘ta og‘ir jinoyatlarga qasddan sodir etilib, qonunda _____ yildan ortiq muddatga ozodlikdan mahrum qilish yoxud umrbod ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi.",
    "o": [
-    "ikki",
+    "yetti",
     "sakkiz",
     "o‘n besh",
     "o‘n"
@@ -283,8 +283,8 @@
    "o": [
     "uch",
     "besh",
-    "o‘n",
-    "yigirma"
+    "ikki",
+    "yetti"
    ],
    "a": 0,
    "e": "Bunda jazoni o‘tash muddati har bir o‘qilgan kitob uchun uch kunga, biroq bir yilda ko‘pi bilan o‘ttiz kungacha qisqartirilishi mumkin.",
@@ -307,7 +307,7 @@
    "o": [
     "yigirma besh",
     "yigirma bir",
-    "o‘ttiz besh",
+    "yigirma",
     "o‘n sakkiz"
    ],
    "a": 3,
@@ -559,8 +559,8 @@
    "o": [
     "ikki",
     "bir",
-    "o‘ttiz",
-    "o‘n besh"
+    "yarim",
+    "bir yarim"
    ],
    "a": 1,
    "e": "Sinov muddati bir yildan uch yilgacha belgilanib, hukm chiqarilgan kundan boshlab hisoblanadi.",

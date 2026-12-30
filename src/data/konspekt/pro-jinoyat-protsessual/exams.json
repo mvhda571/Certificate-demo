@@ -100,9 +100,9 @@
    "q": "Bo‘sh joyni to‘ldiring (245-modda): Qamoqda saqlab turishning yoki uy qamog‘ining qonun normalarida belgilangan _____ oylik muddatini:",
    "o": [
     "ikki",
-    "yigirma",
+    "olti",
     "uch",
-    "o‘n besh"
+    "bir"
    ],
    "a": 2,
    "e": "Qamoqda saqlab turishning yoki uy qamog‘ining qonun normalarida belgilangan uch oylik muddatini:",
@@ -342,9 +342,9 @@
    "q": "Bo‘sh joyni to‘ldiring (267-modda): Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi iltimosnoma yopiq sud majlisida, materiallar kelib tushgan paytdan e’tiboran _____ soat ichida ko‘rib chiqiladi.",
    "o": [
     "qirq sakkiz",
-    "ikki",
-    "o‘n",
-    "uch"
+    "o‘ttiz olti",
+    "yetmish ikki",
+    "to‘qson olti"
    ],
    "a": 0,
    "e": "Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi iltimosnoma yopiq sud majlisida, materiallar kelib tushgan paytdan e’tiboran qirq sakkiz soat ichida ko‘rib chiqiladi.",
@@ -365,9 +365,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (586³-modda): Surishtiruvchi, tergovchi aybga iqrorlik to‘g‘risida kelishuv tuzish to‘g‘risidagi iltimosnomani olgan paytdan e’tiboran _____ soat ichida jinoyat ishi materiallarini kelishuv tuzish masalasini hal qilish uchun prokurorga yuboradi.",
    "o": [
-    "bir",
+    "o‘ttiz olti",
     "yigirma to‘rt",
-    "olti",
+    "qirq sakkiz",
     "o‘n"
    ],
    "a": 1,
@@ -378,9 +378,9 @@
    "q": "Bo‘sh joyni to‘ldiring (381⁷-modda): Ushbu moddaning birinchi qismida belgilangan surishtiruv muddati prokuror tomonidan _____ kungacha uzaytirilishi mumkin.",
    "o": [
     "yigirma",
-    "uch",
+    "o‘ttiz",
     "o‘n besh",
-    "sakkiz"
+    "o‘n"
    ],
    "a": 0,
    "e": "Ushbu moddaning birinchi qismida belgilangan surishtiruv muddati prokuror tomonidan yigirma kungacha uzaytirilishi mumkin.",
@@ -389,8 +389,8 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (290¹-modda): Mol-mulkni xatlash to‘g‘risidagi iltimosnoma materiallar kelib tushgan paytdan e’tiboran _____ soatdan kechiktirmay yopiq sud majlisida ko‘rib chiqiladi.",
    "o": [
-    "ikki",
-    "yigirma",
+    "olti",
+    "o‘n ikki",
     "sakkiz",
     "o‘n"
    ],
@@ -402,9 +402,9 @@
    "q": "Bo‘sh joyni to‘ldiring (405¹⁰-modda): Jinoyat ishini tugatish to‘g‘risidagi ajrimning ko‘chirma nusxasi ajrim chiqarilgan kundan e’tiboran _____ sutka ichida prokurorga yuboriladi, o‘ziga nisbatan ish tugatilgan shaxsga va jabrlanuvchiga topshiriladi.",
    "o": [
     "besh",
-    "sakkiz",
-    "bir",
-    "yigirma"
+    "uch",
+    "o‘n",
+    "ikki"
    ],
    "a": 0,
    "e": "Jinoyat ishini tugatish to‘g‘risidagi ajrimning ko‘chirma nusxasi ajrim chiqarilgan kundan e’tiboran besh sutka ichida prokurorga yuboriladi, o‘ziga nisbatan ish tugatilgan shaxsga va jabrlanuvchiga topshiriladi.",
@@ -413,9 +413,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (158³-modda): Apellyatsiya shikoyati (protesti) ajrimni chiqargan sud orqali beriladi, mazkur sud _____ soat ichida ularni materiallar bilan birga apellyatsiya instansiyasi sudiga yuborishi shart.",
    "o": [
-    "olti",
+    "o‘ttiz olti",
     "o‘n",
-    "bir",
+    "o‘n ikki",
     "yigirma to‘rt"
    ],
    "a": 3,
@@ -509,9 +509,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (381¹¹-modda): Harbiy xizmatga chaqiriluvchi shaxsga nisbatan ish tugatilganda surishtiruvchi bu haqda _____ kunlik muddat ichida yozma tarzda tuman (shahar) mudofaa ishlari bo‘limiga xabar qiladi.",
    "o": [
-    "bir",
+    "o‘n",
     "yetti",
-    "o‘ttiz",
+    "o‘n to‘rt",
     "yigirma"
    ],
    "a": 1,
@@ -522,9 +522,9 @@
    "q": "Bo‘sh joyni to‘ldiring (533-modda): Hukmning jarima solish, fuqaroviy da’voni qanoatlantirish yoki keltirilgan ziyonni qoplash qismining ijro etilishini _____ oygacha kechiktirish yoki to‘lovlarni bo‘lib-bo‘lib to‘lash masalasini sudya ishning muayyan holatlarini va mahkumning moddiy ahvolini e’tiborga olib hal qiladi.",
    "o": [
     "ikki",
-    "yigirma",
+    "to‘qqiz",
     "olti",
-    "o‘ttiz"
+    "o‘n ikki"
    ],
    "a": 2,
    "e": "Hukmning jarima solish, fuqaroviy da’voni qanoatlantirish yoki keltirilgan ziyonni qoplash qismining ijro etilishini olti oygacha kechiktirish yoki to‘lovlarni bo‘lib-bo‘lib to‘lash masalasini sudya ishning muayyan holatlarini va mahkumning moddiy ahvolini e’tiborga olib hal qiladi.",

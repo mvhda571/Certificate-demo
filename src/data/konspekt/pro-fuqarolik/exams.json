@@ -87,10 +87,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (29-modda): _____ yoshga to‘lmagan voyaga yetmaganlar (kichik yoshdagi bolalar) uchun bitimlarni, ushbu moddaning ikkinchi qismida ko‘rsatilganlardan tashqari, ularning nomidan faqat ota-onasi, farzandlikka oluvchilari yoki vasiylari tuzishi mumkin.",
    "o": [
-    "yigirma bir",
+    "o‘n sakkiz",
     "o‘n olti",
     "o‘n to‘rt",
-    "yigirma besh"
+    "o‘n"
    ],
    "a": 2,
    "e": "O‘n to‘rt yoshga to‘lmagan voyaga yetmaganlar (kichik yoshdagi bolalar) uchun bitimlarni, ushbu moddaning ikkinchi qismida ko‘rsatilganlardan tashqari, ularning nomidan faqat ota-onasi, farzandlikka oluvchilari yoki vasiylari tuzishi mumkin.",
@@ -126,7 +126,7 @@
     "o‘n",
     "ellik",
     "yigirma",
-    "yetmish"
+    "qirq"
    ],
    "a": 2,
    "e": "Xo‘jalik jamiyatida ishtirok etuvchi boshqa jamiyat xo‘jalik jamiyatiga qarashli ovoz beradigan aksiyalarning (ulushning) yigirma foizidan ko‘prog‘iga ega bo‘lsa, bunday xo‘jalik jamiyati qaram jamiyat deb hisoblanadi.",
@@ -207,9 +207,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (163-modda): Da’vo muddati o‘tganidan keyin qo‘zg‘atilgan talablar da’vo qo‘zg‘atilishidan oldingi ko‘pi bilan _____ yil bo‘yicha qondiriladi;",
    "o": [
-    "olti",
-    "o‘n besh",
-    "yigirma",
+    "to‘rt",
+    "ikki",
+    "besh",
     "uch"
    ],
    "a": 3,
@@ -341,9 +341,9 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (312-modda): Agar shartnomaning bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, qonunchilikda boshqacha qoida belgilangan bo‘lmasa, u ikkinchi tarafga zakalatni _____ baravar qilib qaytarishi shart.",
    "o": [
-    "sakkiz",
-    "bir",
-    "besh",
+    "bir yarim",
+    "uch",
+    "to‘rt",
     "ikki"
    ],
    "a": 3,
@@ -437,10 +437,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (380-modda): Bayonnomani imzolashdan bosh tortgan kimoshdi savdosining tashkilotchisi zakalatni _____ hissa qilib qaytarishi, shuningdek kimoshdi savdosida g‘olib chiqqan shaxsga kimoshdi savdosida qatnashish tufayli o‘ziga yetkazilgan zararning zakalat pulidan ortiq bo‘lgan qismini to‘lashi shart.",
    "o": [
-    "besh",
-    "o‘ttiz",
+    "bir yarim",
+    "uch",
     "ikki",
-    "bir"
+    "to‘rt"
    ],
    "a": 2,
    "e": "Bayonnomani imzolashdan bosh tortgan kimoshdi savdosining tashkilotchisi zakalatni ikki hissa qilib qaytarishi, shuningdek kimoshdi savdosida g‘olib chiqqan shaxsga kimoshdi savdosida qatnashish tufayli o‘ziga yetkazilgan zararning zakalat pulidan ortiq bo‘lgan qismini to‘lashi shart.",

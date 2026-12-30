@@ -193,9 +193,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (13-modda): Ma’muriy huquqbuzarlik sodir etgan paytda _____ yoshga to‘lgan shaxslar, agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy javobgarlikka tortiladi.",
     "o": [
-     "yigirma besh",
+     "o‘n sakkiz",
      "o‘n to‘rt",
-     "o‘ttiz besh",
+     "o‘n ikki",
      "o‘n olti"
     ],
     "a": 3,
@@ -205,9 +205,9 @@
     "q": "Bo‘sh joyni to‘ldiring (14-modda): Ma’muriy huquqbuzarlik sodir etgan _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga nisbatan Bolalar masalalari bo‘yicha komissiyalar to‘g‘risidagi nizomda nazarda tutilgan choralar qo‘llaniladi.",
     "o": [
      "o‘n olti",
-     "yigirma besh",
+     "o‘n besh",
      "o‘n to‘rt",
-     "yigirma bir"
+     "o‘n yetti"
     ],
     "a": 0,
     "e": "Ma’muriy huquqbuzarlik sodir etgan o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga nisbatan Bolalar masalalari bo‘yicha komissiyalar to‘g‘risidagi nizomda nazarda tutilgan choralar qo‘llaniladi."
@@ -296,8 +296,8 @@
     "o": [
      "uch",
      "bir",
-     "yigirma",
-     "olti"
+     "ikki",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarlikni bir yil ichida takroran sodir etgan shaxs tomonlarning yarashuvi munosabati bilan ma’muriy javobgarlikdan ozod qilinmaydi."
@@ -340,8 +340,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (29-modda): Ma’muriy qamoqqa olish _____ sutkadan o‘n besh sutkagacha muddatga, favqulodda holat tartibi sharoitida esa, jamoat tartibiga tajovuz qilganligi uchun — o‘ttiz sutkagacha muddatga qo‘llaniladi.",
     "o": [
-     "yigirma",
-     "bir",
+     "besh",
+     "yetti",
      "ikki",
      "uch"
     ],
@@ -351,9 +351,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (24¹-modda): Ma’muriy ogohlantirish jazo chorasi ayni bir shaxsga nisbatan _____ yil davomida bir martadan ortiq qo‘llanilishi mumkin emas.",
     "o": [
-     "o‘n besh",
+     "ikki",
      "bir",
-     "o‘ttiz",
+     "to‘rt",
      "uch"
     ],
     "a": 1,
@@ -384,9 +384,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (28-modda): Muayyan shaxsni unga berilgan maxsus huquqdan (transport vositalarini boshqarish huquqidan, ov qilish huquqidan) mahrum qilish chorasi jinoyat ishlari bo‘yicha tuman (shahar) sudi tomonidan _____ yilgacha muddatga qo‘llaniladi.",
     "o": [
-     "o‘ttiz",
+     "to‘rt",
      "bir",
-     "o‘n besh",
+     "ikki",
      "uch"
     ],
     "a": 3,
@@ -395,8 +395,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (29²-modda): Tibbiy yo‘sindagi majburlov chorasi _____ sutkagacha bo‘lgan muddatda ma’muriy jazo tayinlash bilan birga qo‘llaniladi hamda davlat sanitariya nazorati organlari tomonidan belgilangan joylarda ijro etiladi.",
     "o": [
-     "ikki",
-     "uch",
+     "oltmish",
+     "o‘n to‘rt",
      "yigirma",
      "o‘ttiz"
     ],
@@ -428,9 +428,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (25-modda): Fuqaro va xizmatchilarga solinadigan jarimaning eng ko‘p miqdori bazaviy hisoblash miqdorining _____ baravaridan, mansabdor shaxslarga esa — o‘n baravaridan oshmasligi kerak.",
     "o": [
-     "olti",
-     "sakkiz",
-     "o‘ttiz",
+     "uch",
+     "to‘rt",
+     "yetti",
      "besh"
     ],
     "a": 3,
@@ -440,7 +440,7 @@
     "q": "Bo‘sh joyni to‘ldiring (28¹-modda): Haq to‘lanadigan jamoat ishlariga jalb etiladigan shaxslar ish haqining _____ foizi aliment majburiyatlari bo‘yicha qarzni to‘lashga yo‘naltiriladi.",
     "o": [
      "ellik",
-     "o‘n",
+     "qirq",
      "yigirma",
      "o‘ttiz"
     ],
@@ -474,10 +474,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (37-modda): Basharti ma’muriy jazoga tortilgan shaxs shu jazoni o‘tash muddati tugagan kundan boshlab _____ yil mobaynida yangi ma’muriy huquqbuzarlik sodir etmagan bo‘lsa, mazkur shaxs ma’muriy jazoga tortilmagan deb hisoblanadi.",
     "o": [
-     "o‘ttiz",
-     "o‘n besh",
+     "ikki",
+     "uch",
      "bir",
-     "sakkiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Basharti ma’muriy jazoga tortilgan shaxs shu jazoni o‘tash muddati tugagan kundan boshlab bir yil mobaynida yangi ma’muriy huquqbuzarlik sodir etmagan bo‘lsa, mazkur shaxs ma’muriy jazoga tortilmagan deb hisoblanadi."
@@ -507,10 +507,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (36-modda): Ma’muriy jazo huquqbuzarlik sodir etilgan kundan boshlab, davom etayotgan huquqbuzarliklar uchun esa, huquqbuzarlik aniqlangan kundan boshlab _____ yildan kechiktirmay qo‘llanilishi mumkin.",
     "o": [
-     "yigirma",
-     "o‘n besh",
+     "ikki",
+     "uch",
      "bir",
-     "olti"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Ma’muriy jazo huquqbuzarlik sodir etilgan kundan boshlab, davom etayotgan huquqbuzarliklar uchun esa, huquqbuzarlik aniqlangan kundan boshlab bir yildan kechiktirmay qo‘llanilishi mumkin."
@@ -518,10 +518,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (34¹-modda): Hisoblangan jarima ballari _____ yil davomida o‘n ikki balldan oshgan hollarda, oxirgi sodir etilgan huquqbuzarlik uchun ushbu Kodeksning 24 va 28-moddalariga muvofiq qo‘shimcha jazo tariqasida haydovchi transport vositalarini boshqarish huquqidan mahrum qilinadi.",
     "o": [
-     "olti",
+     "ikki",
      "bir",
-     "besh",
-     "o‘ttiz"
+     "uch",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Hisoblangan jarima ballari bir yil davomida o‘n ikki balldan oshgan hollarda, oxirgi sodir etilgan huquqbuzarlik uchun ushbu Kodeksning 24 va 28-moddalariga muvofiq qo‘shimcha jazo tariqasida haydovchi transport vositalarini boshqarish huquqidan mahrum qilinadi."
@@ -552,9 +552,9 @@
     "q": "Bo‘sh joyni to‘ldiring (34¹-modda): Jarima ballari ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarliklardan biri birinchi marta sodir etilgan kundan e’tiboran _____ yil davomida hisoblab boriladi.",
     "o": [
      "ikki",
-     "o‘n",
+     "uch",
      "bir",
-     "o‘ttiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Jarima ballari ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarliklardan biri birinchi marta sodir etilgan kundan e’tiboran bir yil davomida hisoblab boriladi."
@@ -766,8 +766,8 @@
     "o": [
      "yigirma",
      "o‘ttiz",
-     "sakkiz",
-     "uch"
+     "qirq besh",
+     "o‘n besh"
     ],
     "a": 1,
     "e": "Otaning, onaning yoki ular o‘rnini bosuvchi shaxsning yoxud hamrohlik qiluvchi shaxsning iltimosnomasiga ko‘ra mazkur muddat yana o‘ttiz kunga uzaytirilishi mumkin."
@@ -789,7 +789,7 @@
     "q": "Bo‘sh joyni to‘ldiring (50¹-modda): Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan huquqbuzarliklar ma’muriy jazo qo‘llanilganidan keyin _____ yil davomida takror sodir etilgan bo‘lsa, —",
     "o": [
      "uch",
-     "o‘n",
+     "to‘rt",
      "bir",
      "ikki"
     ],
@@ -1191,8 +1191,8 @@
     "q": "Bo‘sh joyni to‘ldiring (61-modda): Basharti talon-toroj qilingan mulkning qiymati bazaviy hisoblash miqdorining _____ baravaridan oshmasa, bunday talon-toroj oz miqdordagi talon-toroj qilish deb hisoblanadi.",
     "o": [
      "yigirma",
-     "uch",
-     "ikki",
+     "qirq",
+     "ellik",
      "o‘ttiz"
     ],
     "a": 3,
@@ -1223,8 +1223,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (62-modda): Topib olingan yoki tasodifan qo‘liga tushib qolgan qiymati bazaviy hisoblash miqdorining _____ baravaridan ortiq bo‘lgan o‘zganing mol-mulkini yashirish —",
     "o": [
-     "o‘ttiz",
-     "bir",
+     "besh",
+     "yetti",
      "ikki",
      "uch"
     ],
@@ -1504,10 +1504,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (90-modda): Ushbu moddaning birinchi qismida nazarda tutilgan xuddi shunday huquqbuzarlikni ma’muriy jazo chorasi _____ marta qo‘llanilganidan keyin bir yil davomida takror sodir etish, –",
     "o": [
-     "o‘n",
+     "bir",
      "ikki",
-     "o‘n besh",
-     "olti"
+     "to‘rt",
+     "besh"
     ],
     "a": 1,
     "e": "Ushbu moddaning birinchi qismida nazarda tutilgan xuddi shunday huquqbuzarlikni ma’muriy jazo chorasi ikki marta qo‘llanilganidan keyin bir yil davomida takror sodir etish, –"
@@ -2065,9 +2065,9 @@
     "q": "Bo‘sh joyni to‘ldiring (125¹-modda): Yuk bilan yoki yuksiz holdagi gabarit o‘lchamlari, shuningdek umumiy haqiqiy vazni, o‘qqa tushuvchi og‘irligi belgilangan normadan _____ foizdan yigirma foizgacha ortiq bo‘lgan transport vositalarida yo‘lga chiqish, —",
     "o": [
      "o‘n",
-     "ellik",
-     "o‘ttiz",
-     "yetmish"
+     "besh",
+     "o‘n ikki",
+     "o‘n besh"
     ],
     "a": 0,
     "e": "Yuk bilan yoki yuksiz holdagi gabarit o‘lchamlari, shuningdek umumiy haqiqiy vazni, o‘qqa tushuvchi og‘irligi belgilangan normadan o‘n foizdan yigirma foizgacha ortiq bo‘lgan transport vositalarida yo‘lga chiqish, —"
@@ -2108,8 +2108,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (125¹-modda): Yuk bilan yoki yuksiz holdagi gabarit o‘lchamlari, shuningdek umumiy haqiqiy vazni, o‘qqa tushuvchi og‘irligi belgilangan normadan _____ foizgacha ortiq bo‘lgan transport vositalarida yo‘lga chiqish, —",
     "o": [
-     "yetmish",
-     "ellik",
+     "yigirma",
+     "yigirma besh",
      "o‘ttiz",
      "o‘n"
     ],
@@ -2155,9 +2155,9 @@
     "q": "Bo‘sh joyni to‘ldiring (128⁷-modda): Ushbu moddaning birinchi qismida nazarda tutilgan xuddi shunday huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin _____ yil davomida takror sodir etish, —",
     "o": [
      "bir",
-     "yigirma",
-     "olti",
-     "sakkiz"
+     "ikki",
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ushbu moddaning birinchi qismida nazarda tutilgan xuddi shunday huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin bir yil davomida takror sodir etish, —"
@@ -2232,7 +2232,7 @@
     "q": "Bo‘sh joyni to‘ldiring (133-modda): Ancha miqdordagi moddiy zarar deganda, bazaviy hisoblash miqdorining _____ baravari miqdoridan oshib ketgan zarar tushuniladi.",
     "o": [
      "o‘n besh",
-     "bir",
+     "uch",
      "besh",
      "o‘n"
     ],
@@ -2299,9 +2299,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (144-modda): Yo‘lovchining transportda chiptasiz yurishi, _____ yoshdan o‘n olti yoshgacha bo‘lgan bolalarni chiptasiz olib yurish:",
     "o": [
-     "yigirma besh",
+     "yetti",
      "o‘n to‘rt",
-     "o‘n sakkiz",
+     "o‘n ikki",
      "o‘n"
     ],
     "a": 3,
@@ -2311,9 +2311,9 @@
     "q": "Bo‘sh joyni to‘ldiring (144-modda): Shahar atrofiga qatnaydigan poyezdlarda, mahalliy va uzoq masofaga qatnaydigan poyezdlarda _____ yoshdan o‘n yoshgacha bo‘lgan bolalarni chiptasiz olib yurish —",
     "o": [
      "besh",
-     "yigirma bir",
-     "yigirma besh",
-     "o‘n to‘rt"
+     "uch",
+     "olti",
+     "yetti"
     ],
     "a": 0,
     "e": "Shahar atrofiga qatnaydigan poyezdlarda, mahalliy va uzoq masofaga qatnaydigan poyezdlarda besh yoshdan o‘n yoshgacha bo‘lgan bolalarni chiptasiz olib yurish —"
@@ -2770,7 +2770,7 @@
     "q": "Bo‘sh joyni to‘ldiring (176²-modda): Xo‘jalik yurituvchi subyekt tomonidan pochta manzili (joylashgan yeri), bank rekvizitlari o‘zgarganligi to‘g‘risidagi yoki o‘zi qayta ro‘yxatdan o‘tganligi to‘g‘risidagi ma’lumotlarni _____ kunlik muddat ichida vakolatli davlat organlariga taqdim etmaslik yoxud yolg‘on ma’lumotlarni taqdim etish—",
     "o": [
      "besh",
-     "bir",
+     "o‘ttiz",
      "o‘n",
      "o‘n besh"
     ],
@@ -2792,7 +2792,7 @@
     "q": "Bo‘sh joyni to‘ldiring (175²-modda): Uncha ko‘p bo‘lmagan miqdor deganda bazaviy hisoblash miqdorining _____ baravaridan yuz baravarigacha bo‘lgan miqdor tushuniladi.",
     "o": [
      "o‘ttiz",
-     "ikki",
+     "qirq",
      "o‘n besh",
      "yigirma"
     ],
@@ -2848,9 +2848,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (178-modda): Ushbu moddaning birinchi — yettinchi qismlarida nazarda tutilgan huquqbuzarliklarni ma’muriy jazo qo‘llanilganidan keyin _____ yil ichida takroran sodir etish, —",
     "o": [
-     "o‘ttiz",
-     "yigirma",
-     "sakkiz",
+     "ikki",
+     "uch",
+     "to‘rt",
      "bir"
     ],
     "a": 3,
@@ -2903,10 +2903,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (178-modda): Ushbu moddaning sakkizinchi qismida nazarda tutilgan huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin _____ yil ichida takroran sodir etish, —",
     "o": [
-     "o‘n",
-     "o‘n besh",
+     "ikki",
+     "uch",
      "bir",
-     "sakkiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Ushbu moddaning sakkizinchi qismida nazarda tutilgan huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin bir yil ichida takroran sodir etish, —"
@@ -3061,9 +3061,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (186¹-modda): Ushbu moddaning uchinchi qismida nazarda tutilgan huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin _____ yil ichida takroran sodir etish, —",
     "o": [
-     "olti",
+     "ikki",
      "bir",
-     "sakkiz",
+     "to‘rt",
      "uch"
     ],
     "a": 1,
@@ -3129,8 +3129,8 @@
     "o": [
      "bir",
      "uch",
-     "yigirma",
-     "sakkiz"
+     "ikki",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Qiymati bazaviy hisoblash miqdorining bir baravaridan ortiq bo‘lmagan O‘zbekiston Respublikasi hududida muomalasi taqiqlangan tamaki mahsulotlarini, nikotin yetkazib berishning elektron tizimlarini, shu jumladan elektron sigaretalarni olish yoki saqlash, —"
@@ -3455,7 +3455,7 @@
      "o‘ttiz",
      "yigirma",
      "o‘n",
-     "olti"
+     "o‘n besh"
     ],
     "a": 2,
     "e": "Bazaviy hisoblash miqdorining o‘n baravariga teng yoki undan oshmaydigan miqdordagi summani undirish to‘g‘risidagi ijro hujjatining mazkur hujjatni ixtiyoriy ravishda ijro etish uchun davlat ijrochisi belgilagan muddatda qarzdor tomonidan uzrsiz sabablarga ko‘ra ijro etilmasligi —"
@@ -3542,10 +3542,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (200²-modda): Ko‘p bo‘lmagan miqdor deganda bazaviy hisoblash miqdorining _____ baravaridan yuz baravarigacha bo‘lgan doiradagi miqdor tushuniladi.",
     "o": [
-     "olti",
-     "sakkiz",
+     "qirq",
+     "yigirma",
      "o‘ttiz",
-     "besh"
+     "ellik"
     ],
     "a": 2,
     "e": "Ko‘p bo‘lmagan miqdor deganda bazaviy hisoblash miqdorining o‘ttiz baravaridan yuz baravarigacha bo‘lgan doiradagi miqdor tushuniladi."
@@ -3655,9 +3655,9 @@
     "q": "Bo‘sh joyni to‘ldiring (203-modda): Qizil Xoch va Qizil _____ Oy emblemalari va farqlovchi belgilaridan qonunga xilof ravishda foydalanish —",
     "o": [
      "yarim",
-     "sakkiz",
-     "bir",
-     "olti"
+     "to‘lin",
+     "yangi",
+     "chorak"
     ],
     "a": 0,
     "e": "Qizil Xoch va Qizil Yarim Oy emblemalari va farqlovchi belgilaridan qonunga xilof ravishda foydalanish —"
@@ -3969,8 +3969,8 @@
     "q": "Bo‘sh joyni to‘ldiring (225-modda): Chet el fuqarosining yoki fuqaroligi bo‘lmagan shaxsning O‘zbekiston Respublikasida bo‘lish qoidalarini _____ sutkadan ortiq muddatga buzishi, —",
     "o": [
      "o‘ttiz",
-     "ikki",
-     "besh",
+     "yigirma",
+     "oltmish",
      "o‘n besh"
     ],
     "a": 0,
@@ -3982,7 +3982,7 @@
      "o‘n",
      "o‘n besh",
      "besh",
-     "olti"
+     "yigirma"
     ],
     "a": 0,
     "e": "Chet el fuqarosining yoki fuqaroligi bo‘lmagan shaxsning O‘zbekiston Respublikasida bo‘lish qoidalarini o‘n sutkadan ortiq, ammo o‘ttiz sutkadan ko‘p bo‘lmagan muddatga buzishi, —"
@@ -4763,10 +4763,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (249-modda): O‘zbekiston Respublikasi yong‘in nazorati bo‘yicha bosh davlat inspektori va uning o‘rinbosarlari — fuqarolarga bazaviy hisoblash miqdorining _____ baravarigacha, mansabdor shaxslarga esa — yigirma besh baravarigacha miqdorda jarima solishga;",
     "o": [
-     "sakkiz",
+     "besh",
      "yetti",
-     "o‘ttiz",
-     "olti"
+     "o‘n",
+     "o‘n besh"
     ],
     "a": 1,
     "e": "O‘zbekiston Respublikasi yong‘in nazorati bo‘yicha bosh davlat inspektori va uning o‘rinbosarlari — fuqarolarga bazaviy hisoblash miqdorining yetti baravarigacha, mansabdor shaxslarga esa — yigirma besh baravarigacha miqdorda jarima solishga;"
@@ -4845,7 +4845,7 @@
      "o‘ttiz",
      "o‘n besh",
      "sakkiz",
-     "bir"
+     "qirq"
     ],
     "a": 1,
     "e": "Davlat qo‘mitasi raisi va uning o‘rinbosarlari — bazaviy hisoblash miqdorining o‘n besh baravarigacha miqdorda;"
@@ -4946,7 +4946,7 @@
      "sakkiz",
      "yigirma",
      "yetti",
-     "o‘ttiz"
+     "to‘rt"
     ],
     "a": 2,
     "e": "O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi hududiy boshqarmalari rahbarlari hamda ularning o‘rinbosarlari — bazaviy hisoblash miqdorining yetti baravarigacha miqdorda jarima solishga."
@@ -5257,8 +5257,8 @@
     "o": [
      "besh",
      "uch",
-     "olti",
-     "sakkiz"
+     "ikki",
+     "bir"
     ],
     "a": 1,
     "e": "Bayonnoma boshqa hujjatlar va ish bo‘yicha dalillar bilan birga huquqbuzarlik sodir etilgan yoki aniqlangan paytdan boshlab uch sutkadan kechiktirmay ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqish vakolatiga ega bo‘lgan organ (mansabdor shaxs)ga yuboriladi."
@@ -5346,9 +5346,9 @@
     "q": "Bo‘sh joyni to‘ldiring (288-modda): Ma’muriy yo‘l bilan ushlab turish _____ soatdan ortiq davom etishi mumkin emas.",
     "o": [
      "olti",
-     "o‘n",
+     "ikki",
      "uch",
-     "o‘ttiz"
+     "bir"
     ],
     "a": 2,
     "e": "Ma’muriy yo‘l bilan ushlab turish uch soatdan ortiq davom etishi mumkin emas."
@@ -5447,8 +5447,8 @@
     "q": "Bo‘sh joyni to‘ldiring (297-modda): Davlat hisobidan yuridik yordam ko‘rsatadigan advokatni jalb qilishda advokatning ishda ishtirok etishi tasdiqlangan paytdan e’tiboran unga ishga kirishish uchun kamida _____ soat vaqt berilishi kerak.",
     "o": [
      "to‘rt",
-     "bir",
-     "besh",
+     "olti",
+     "sakkiz",
      "ikki"
     ],
     "a": 0,
@@ -5503,9 +5503,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (313-modda): Rahbar taqdim kelib tushgan kundan boshlab _____ oy ichida uni kiritgan organga (mansabdor shaxsga) ko‘rilgan choralar haqida ma’lum qilishi shart.",
     "o": [
-     "sakkiz",
-     "o‘n",
-     "o‘ttiz",
+     "ikki",
+     "uch",
+     "to‘rt",
      "bir"
     ],
     "a": 3,
@@ -5516,7 +5516,7 @@
     "o": [
      "uch",
      "ikki",
-     "olti",
+     "yetti",
      "besh"
     ],
     "a": 0,
@@ -5525,10 +5525,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (309²-modda): Jarima solish to‘g‘risidagi qaror chiqarilgan kundan e’tiboran _____ kun ichida huquqbuzarga elektron shaklda yuboriladi yoki qog‘oz shaklida topshiriladi yoxud pochta orqali topshirilganligi ma’lum qilinadigan buyurtma xat bilan yuboriladi.",
     "o": [
-     "sakkiz",
-     "olti",
+     "ikki",
+     "besh",
      "uch",
-     "yigirma"
+     "bir"
     ],
     "a": 2,
     "e": "Jarima solish to‘g‘risidagi qaror chiqarilgan kundan e’tiboran uch kun ichida huquqbuzarga elektron shaklda yuboriladi yoki qog‘oz shaklida topshiriladi yoxud pochta orqali topshirilganligi ma’lum qilinadigan buyurtma xat bilan yuboriladi."
@@ -5569,9 +5569,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (305-modda): Ma’muriy huquqbuzarliklar to‘g‘risidagi ish mazkur ishni ko‘rib chiqishga vakolatli organ (mansabdor shaxs) tomonidan ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma va ishga oid boshqa materiallar olingan kundan boshlab _____ kunlik muddat ichida ko‘rib chiqiladi.",
     "o": [
-     "bir",
+     "o‘ttiz",
      "o‘n besh",
-     "uch",
+     "yetti",
      "o‘n"
     ],
     "a": 1,
@@ -5581,9 +5581,9 @@
     "q": "Bo‘sh joyni to‘ldiring (309³-modda): Jarima solish to‘g‘risidagi qaror soliq organlarining Yagona avtomatlashtirilgan axborot tizimini qo‘llash orqali olingan materiallar ilova qilingan holda mazkur qaror chiqarilgan kundan e’tiboran _____ kun ichida soliq to‘lovchining (huquqbuzarning) shaxsiy kabinetiga yuboriladi.",
     "o": [
      "uch",
-     "olti",
+     "besh",
      "ikki",
-     "yigirma"
+     "yetti"
     ],
     "a": 0,
     "e": "Jarima solish to‘g‘risidagi qaror soliq organlarining Yagona avtomatlashtirilgan axborot tizimini qo‘llash orqali olingan materiallar ilova qilingan holda mazkur qaror chiqarilgan kundan e’tiboran uch kun ichida soliq to‘lovchining (huquqbuzarning) shaxsiy kabinetiga yuboriladi."
@@ -5703,10 +5703,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (313⁴-modda): Yarashuv to‘g‘risidagi ishlar bo‘yicha sud muhokamasi ish sudga kelgan paytdan e’tiboran _____ kundan kechiktirmay o‘tkazilishi kerak.",
     "o": [
-     "sakkiz",
+     "besh",
      "ikki",
      "uch",
-     "olti"
+     "bir"
     ],
     "a": 2,
     "e": "Yarashuv to‘g‘risidagi ishlar bo‘yicha sud muhokamasi ish sudga kelgan paytdan e’tiboran uch kundan kechiktirmay o‘tkazilishi kerak."
@@ -5729,8 +5729,8 @@
     "o": [
      "uch",
      "besh",
-     "o‘ttiz",
-     "olti"
+     "yetti",
+     "bir"
     ],
     "a": 0,
     "e": "Apellyatsiya instansiyasi sudining sudyasi qaror ustidan berilgan shikoyatni (protestni) u kelib tushgan kundan e’tiboran uch kun ichida yakka tartibda ko‘rib chiqib, uning natijalari bo‘yicha quyidagi qarorlardan birini chiqaradi:"
@@ -5862,8 +5862,8 @@
     "q": "Bo‘sh joyni to‘ldiring (313¹²-modda): O‘zbekiston Respublikasi Prezidenti Administratsiyasining boshqaruv xodimining immuniteti u O‘zbekiston Respublikasi Prezidenti Administratsiyasidan ishdan bo‘shatilganidan keyin _____ yil davomida saqlanib qoladi.",
     "o": [
      "besh",
-     "o‘ttiz",
-     "yigirma",
+     "to‘rt",
+     "o‘n",
      "uch"
     ],
     "a": 0,
@@ -5940,7 +5940,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (319-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususidagi berilgan shikoyat yoki bildirilgan protestni vakolatli organlar (mansabdor shaxslar), shikoyat va protest tushgan kundan boshlab _____ kun muddat ichida ko‘rib chiqadilar.",
     "o": [
-     "ikki",
+     "besh",
      "yigirma",
      "o‘n",
      "o‘ttiz"
@@ -5952,7 +5952,7 @@
     "q": "Bo‘sh joyni to‘ldiring (316-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shu qarorning nusxasi olingan kundan e’tiboran _____ kun ichida shikoyat berilishi mumkin, bundan sud qarori mustasno.",
     "o": [
      "o‘n",
-     "sakkiz",
+     "o‘n besh",
      "yigirma",
      "o‘ttiz"
     ],
@@ -5995,10 +5995,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (321-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestga doir qarorning nusxasi o‘zi haqida ana shu qaror chiqarilgan shaxsga _____ kun muddat ichida yuboriladi, jabrlanuvchiga esa — uning iltimosiga binoan yuboriladi.",
     "o": [
-     "o‘n",
+     "ikki",
      "uch",
-     "yigirma",
-     "sakkiz"
+     "yetti",
+     "bir"
     ],
     "a": 1,
     "e": "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestga doir qarorning nusxasi o‘zi haqida ana shu qaror chiqarilgan shaxsga uch kun muddat ichida yuboriladi, jabrlanuvchiga esa — uning iltimosiga binoan yuboriladi."
@@ -6006,9 +6006,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (315-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qaror chiqargan organ (mansabdor shaxs) shikoyatni olgach, uni _____ sutka ichida ish bilan birga ushbu moddaga muvofiq shikoyatni ko‘rib chiqish huquqiga ega bo‘lgan organga (mansabdor shaxsga) yuboradi.",
     "o": [
-     "yigirma",
+     "ikki",
      "uch",
-     "o‘n",
+     "bir",
      "besh"
     ],
     "a": 1,
@@ -6054,7 +6054,7 @@
     "o": [
      "o‘ttiz",
      "yigirma",
-     "sakkiz",
+     "o‘n to‘rt",
      "o‘n besh"
     ],
     "a": 3,
@@ -6074,9 +6074,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (324¹-modda): Sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qarori ustidan shikoyat (protest) ish bilan birga _____ sutka ichida apellyatsiya instansiyasi sudiga yuborilishi lozim.",
     "o": [
-     "o‘n",
-     "olti",
-     "o‘n besh",
+     "ikki",
+     "besh",
+     "yetti",
      "uch"
     ],
     "a": 3,
@@ -6108,9 +6108,9 @@
     "q": "Bo‘sh joyni to‘ldiring (324⁶-modda): Birinchi instansiya sudining ma’muriy qamoqqa olish yoki ma’muriy tartibda chiqarib yuborish to‘g‘risidagi qarori ustidan berilgan apellyatsiya shikoyati (protesti) shikoyat (protest) berilgan paytdan e’tiboran _____ sutka ichida apellyatsiya instansiyasi sudi tomonidan ko‘rilishi lozim.",
     "o": [
      "bir",
-     "o‘n",
+     "ikki",
      "uch",
-     "olti"
+     "besh"
     ],
     "a": 0,
     "e": "Birinchi instansiya sudining ma’muriy qamoqqa olish yoki ma’muriy tartibda chiqarib yuborish to‘g‘risidagi qarori ustidan berilgan apellyatsiya shikoyati (protesti) shikoyat (protest) berilgan paytdan e’tiboran bir sutka ichida apellyatsiya instansiyasi sudi tomonidan ko‘rilishi lozim."
@@ -6152,9 +6152,9 @@
     "q": "Bo‘sh joyni to‘ldiring (324¹⁰-modda): Apellyatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran _____ sutkadan kechiktirmay ish bilan birga ijro etish uchun yuboriladi.",
     "o": [
      "uch",
-     "o‘n",
-     "yigirma",
-     "o‘ttiz"
+     "ikki",
+     "besh",
+     "bir"
     ],
     "a": 0,
     "e": "Apellyatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran uch sutkadan kechiktirmay ish bilan birga ijro etish uchun yuboriladi."
@@ -6198,8 +6198,8 @@
     "q": "Bo‘sh joyni to‘ldiring (324¹⁷-modda): Ishni birinchi instansiyada ko‘rib chiqqan sud tomonidan kassatsiya shikoyati (protesti) kelib tushganligi to‘g‘risida ishda ishtirok etuvchi shaxslar, agar shikoyat (protest) ularning manfaatlariga daxldor bo‘lsa, _____ kunlik muddatda xabardor qilinadi.",
     "o": [
      "bir",
-     "o‘ttiz",
-     "o‘n besh",
+     "ikki",
+     "yetti",
      "uch"
     ],
     "a": 3,
@@ -6209,8 +6209,8 @@
     "q": "Bo‘sh joyni to‘ldiring (324¹⁴-modda): Kassatsiya shikoyati (protesti) birinchi instansiya sudining qarori chiqarilgan kundan e’tiboran _____ oy ichida berilishi mumkin.",
     "o": [
      "uch",
-     "o‘ttiz",
-     "yigirma",
+     "o‘n ikki",
+     "o‘n sakkiz",
      "olti"
     ],
     "a": 3,
@@ -6219,10 +6219,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (324²²-modda): Kassatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran _____ sutkadan kechiktirmay ish bilan birga ijro etish uchun yuboriladi.",
     "o": [
-     "o‘ttiz",
+     "ikki",
      "bir",
      "uch",
-     "olti"
+     "besh"
     ],
     "a": 2,
     "e": "Kassatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran uch sutkadan kechiktirmay ish bilan birga ijro etish uchun yuboriladi."
@@ -6323,7 +6323,7 @@
      "besh",
      "ikki",
      "uch",
-     "sakkiz"
+     "bir"
     ],
     "a": 2,
     "e": "Taftish tartibida shikoyat bergan shaxsga qabul qilingan qaror to‘g‘risida uch sutka ichida xabar qilinadi."
@@ -6343,9 +6343,9 @@
     "q": "Bo‘sh joyni to‘ldiring (324²⁶-modda): Shikoyat (protest) apellyatsiya yoki kassatsiya instansiyasi sudining qarori chiqarilgan kundan e’tiboran _____ oy ichida berilishi mumkin.",
     "o": [
      "ikki",
-     "yigirma",
+     "to‘qqiz",
      "olti",
-     "o‘n"
+     "uch"
     ],
     "a": 2,
     "e": "Shikoyat (protest) apellyatsiya yoki kassatsiya instansiyasi sudining qarori chiqarilgan kundan e’tiboran olti oy ichida berilishi mumkin."
@@ -6364,10 +6364,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (324²⁸-modda): Taftish tartibida berilgan shikoyat (protest) _____ oygacha bo‘lgan muddatda, ma’muriy huquqbuzarlik to‘g‘risidagi ish talab qilib olingan taqdirda esa ikki oygacha bo‘lgan muddatda ko‘rib chiqilishi lozim.",
     "o": [
-     "o‘n besh",
+     "yarim",
      "bir",
-     "uch",
-     "sakkiz"
+     "bir yarim",
+     "ikki"
     ],
     "a": 1,
     "e": "Taftish tartibida berilgan shikoyat (protest) bir oygacha bo‘lgan muddatda, ma’muriy huquqbuzarlik to‘g‘risidagi ish talab qilib olingan taqdirda esa ikki oygacha bo‘lgan muddatda ko‘rib chiqilishi lozim."
@@ -6423,8 +6423,8 @@
     "o": [
      "o‘ttiz",
      "o‘n besh",
-     "ikki",
-     "bir"
+     "o‘n to‘rt",
+     "yigirma"
     ],
     "a": 1,
     "e": "Qonuniy kuchga kirgan sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi ariza u sudga kelib tushgan kundan e’tiboran o‘n besh kundan oshmagan muddatda, ishda ishtirok etuvchi shaxslar xabardor qilingan holda ko‘rib chiqiladi."
@@ -6433,9 +6433,9 @@
     "q": "Bo‘sh joyni to‘ldiring (324⁴³-modda): Sud hujjati chiqarilgan paytdan e’tiboran _____ yil o‘tgach berilgan arizalar ko‘rib chiqilmaydi.",
     "o": [
      "bir",
-     "besh",
-     "yigirma",
-     "o‘ttiz"
+     "ikki",
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Sud hujjati chiqarilgan paytdan e’tiboran bir yil o‘tgach berilgan arizalar ko‘rib chiqilmaydi."
@@ -6444,7 +6444,7 @@
     "q": "Bo‘sh joyni to‘ldiring (324⁴⁵-modda): Arizani sudning ish yurituviga qabul qilish to‘g‘risidagi masala u sudga kelib tushgan kundan e’tiboran _____ kundan kechiktirmay sudya tomonidan yakka tartibda hal qilinadi.",
     "o": [
      "o‘n besh",
-     "bir",
+     "o‘n to‘rt",
      "ikki",
      "besh"
     ],
@@ -6489,7 +6489,7 @@
     "o": [
      "besh",
      "bir",
-     "o‘n besh",
+     "yetti",
      "uch"
     ],
     "a": 3,
@@ -6534,8 +6534,8 @@
     "q": "Bo‘sh joyni to‘ldiring (330-modda): Basharti ma’muriy jazo qo‘llanish to‘g‘risidagi qaror chiqarilgan kundan boshlab _____ oy davomida ijro etishga qaratilmagan bo‘lsa, u holda bunday qaror ijro etilmaydi.",
     "o": [
      "ikki",
-     "o‘n",
-     "sakkiz",
+     "to‘qqiz",
+     "bir",
      "uch"
     ],
     "a": 3,
@@ -6711,10 +6711,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (332-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarning mustaqil ish haqi bo‘lmagan taqdirda, jarima ularning ota-onalari yoki ular o‘rnini bosuvchi shaxslardan undirib olinadi.",
     "o": [
-     "yigirma besh",
+     "o‘n besh",
      "o‘n to‘rt",
      "o‘n olti",
-     "yigirma bir"
+     "o‘n yetti"
     ],
     "a": 2,
     "e": "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarning mustaqil ish haqi bo‘lmagan taqdirda, jarima ularning ota-onalari yoki ular o‘rnini bosuvchi shaxslardan undirib olinadi."

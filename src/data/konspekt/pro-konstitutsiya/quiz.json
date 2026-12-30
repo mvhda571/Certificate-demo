@@ -776,9 +776,9 @@
     "q": "Bo‘sh joyni to‘ldiring (27-modda): Shaxs sudning qarorisiz _____ soatdan ortiq muddat ushlab turilishi mumkin emas.",
     "o": [
      "qirq sakkiz",
-     "olti",
-     "ikki",
-     "o‘n"
+     "o‘ttiz olti",
+     "yigirma to‘rt",
+     "to‘qson olti"
     ],
     "a": 0,
     "e": "Shaxs sudning qarorisiz qirq sakkiz soatdan ortiq muddat ushlab turilishi mumkin emas."
@@ -1911,7 +1911,7 @@
      "uch",
      "bir",
      "ikki",
-     "yigirma"
+     "to‘rt"
     ],
     "a": 0,
     "e": "O‘zbekiston Respublikasi Oliy Majlisining Senati majlislari zaruratga qarab, lekin yiliga kamida uch marta o‘tkaziladi."
@@ -1930,9 +1930,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (100-modda): Ayni bir shaxs surunkasiga _____ muddatdan ortiq O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Spikeri bo‘lishi mumkin emas.",
     "o": [
-     "olti",
-     "o‘n besh",
-     "yigirma",
+     "uch",
+     "bir",
+     "to‘rt",
      "ikki"
     ],
     "a": 3,
@@ -1963,10 +1963,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (96-modda): O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birinchi majlislari tegishincha Qonunchilik palatasiga saylovdan keyin _____ oydan kechiktirmay va Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi.",
     "o": [
-     "o‘ttiz",
-     "o‘n besh",
+     "uch",
+     "bir",
      "ikki",
-     "yigirma"
+     "olti"
     ],
     "a": 2,
     "e": "O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birinchi majlislari tegishincha Qonunchilik palatasiga saylovdan keyin ikki oydan kechiktirmay va Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi."
@@ -1986,9 +1986,9 @@
     "q": "Bo‘sh joyni to‘ldiring (101-modda): Ayni bir shaxs surunkasiga _____ muddatdan ortiq O‘zbekiston Respublikasi Oliy Majlisi Senatining Raisi bo‘lishi mumkin emas.",
     "o": [
      "ikki",
-     "sakkiz",
-     "besh",
-     "olti"
+     "uch",
+     "bir",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ayni bir shaxs surunkasiga ikki muddatdan ortiq O‘zbekiston Respublikasi Oliy Majlisi Senatining Raisi bo‘lishi mumkin emas."
@@ -2009,7 +2009,7 @@
     "o": [
      "yigirma",
      "oltmish",
-     "besh",
+     "qirq besh",
      "o‘ttiz"
     ],
     "a": 1,
@@ -2055,8 +2055,8 @@
     "o": [
      "yigirma besh",
      "o‘ttiz besh",
-     "o‘n to‘rt",
-     "o‘n sakkiz"
+     "o‘ttiz",
+     "qirq besh"
     ],
     "a": 1,
     "e": "O‘zbekiston Respublikasi Prezidenti lavozimiga o‘ttiz besh yoshdan kichik bo‘lmagan, davlat tilini yaxshi biladigan, bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi saylanishi mumkin."
@@ -2097,7 +2097,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (111-modda): O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi, Senati tarqatib yuborilgan taqdirda yangi saylov _____ oy mobaynida o‘tkaziladi.",
     "o": [
-     "yigirma",
+     "to‘rt",
      "uch",
      "olti",
      "ikki"
@@ -2110,7 +2110,7 @@
     "o": [
      "yetti",
      "o‘n besh",
-     "bir",
+     "uch",
      "o‘n"
     ],
     "a": 0,
@@ -2133,7 +2133,7 @@
     "q": "Bo‘sh joyni to‘ldiring (118-modda): Bosh vazir lavozimiga taqdim etilgan nomzod _____ marta rad etilgan taqdirda, O‘zbekiston Respublikasi Prezidenti Bosh vazirni tayinlaydi va O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasini tarqatib yuborishga haqli.",
     "o": [
      "uch",
-     "o‘n",
+     "to‘rt",
      "bir",
      "ikki"
     ],
@@ -2155,8 +2155,8 @@
     "q": "Bo‘sh joyni to‘ldiring (118-modda): O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi O‘zbekiston Respublikasi Prezidenti tomonidan taqdim etilgan O‘zbekiston Respublikasi Bosh vaziri nomzodini taqdimnoma kiritilgan kundan e’tiboran _____ kun ichida ko‘rib chiqadi.",
     "o": [
      "o‘n",
-     "bir",
-     "sakkiz",
+     "o‘n to‘rt",
+     "yigirma",
      "o‘n besh"
     ],
     "a": 0,
@@ -2245,7 +2245,7 @@
     "q": "Bo‘sh joyni to‘ldiring (120-modda): Xalq deputatlari Kengashlarining vakolatlari muddati — _____ yil.",
     "o": [
      "sakkiz",
-     "olti",
+     "uch",
      "ikki",
      "besh"
     ],
@@ -2343,7 +2343,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (121-modda): Hokimlarning vakolatlari muddati — _____ yil.",
     "o": [
-     "olti",
+     "to‘rt",
      "besh",
      "ikki",
      "o‘n"
@@ -2359,7 +2359,7 @@
      "besh",
      "ikki",
      "o‘n",
-     "olti"
+     "uch"
     ],
     "a": 0,
     "e": "O‘zbekiston Respublikasi Markaziy saylov komissiyasining raisi O‘zbekiston Respublikasi Prezidentining taqdimiga binoan komissiya a’zolari orasidan besh yillik muddatga komissiya majlisida saylanadi."
@@ -2512,10 +2512,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (135-modda): O‘zbekiston Respublikasi Sudyalar oliy kengashi raisi va uning o‘rinbosari O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan _____ yillik muddatga saylanadi.",
     "o": [
-     "o‘ttiz",
+     "to‘rt",
      "besh",
-     "bir",
-     "yigirma"
+     "yetti",
+     "sakkiz"
     ],
     "a": 1,
     "e": "O‘zbekiston Respublikasi Sudyalar oliy kengashi raisi va uning o‘rinbosari O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan besh yillik muddatga saylanadi."
@@ -2537,7 +2537,7 @@
      "sakkiz",
      "o‘n",
      "yigirma",
-     "olti"
+     "yetti"
     ],
     "a": 1,
     "e": "Konstitutsiyaviy sudning sudyalari qayta saylanish huquqisiz o‘n yillik muddatga saylanadi."
@@ -2546,9 +2546,9 @@
     "q": "Bo‘sh joyni to‘ldiring (134-modda): O‘zbekiston Respublikasi Oliy sudining raisi va uning o‘rinbosarlari O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan _____ yillik muddatga saylanadi.",
     "o": [
      "besh",
-     "o‘ttiz",
+     "yetti",
      "sakkiz",
-     "bir"
+     "uch"
     ],
     "a": 0,
     "e": "O‘zbekiston Respublikasi Oliy sudining raisi va uning o‘rinbosarlari O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan besh yillik muddatga saylanadi."
@@ -2556,10 +2556,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (132-modda): O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini _____ yillik muddatga saylaydi.",
     "o": [
-     "yigirma",
+     "to‘rt",
      "besh",
      "sakkiz",
-     "bir"
+     "uch"
     ],
     "a": 1,
     "e": "O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini besh yillik muddatga saylaydi."
@@ -2704,9 +2704,9 @@
     "q": "Bo‘sh joyni to‘ldiring (144-modda): Ayni bir shaxs surunkasiga _____ muddatdan ortiq O‘zbekiston Respublikasining Bosh prokurori lavozimini egallashi mumkin emas.",
     "o": [
      "ikki",
-     "yigirma",
-     "o‘n besh",
-     "o‘n"
+     "uch",
+     "bir",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Ayni bir shaxs surunkasiga ikki muddatdan ortiq O‘zbekiston Respublikasining Bosh prokurori lavozimini egallashi mumkin emas."
@@ -2728,7 +2728,7 @@
      "ikki",
      "besh",
      "sakkiz",
-     "olti"
+     "yetti"
     ],
     "a": 1,
     "e": "O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, tuman va shahar prokurorlarining vakolat muddati — besh yil."
@@ -3040,9 +3040,9 @@
     "q": "Bo‘sh joyni to‘ldiring (155-modda): O‘zbekiston Respublikasi Oliy Majlisi tegishli taklif kiritilgandan keyin _____ oy mobaynida Konstitutsiyaga o‘zgartirish va qo‘shimchalar kiritish to‘g‘risida keng va har taraflama muhokamani hisobga olgan holda konstitutsiyaviy qonun qabul qilishi mumkin.",
     "o": [
      "olti",
-     "bir",
+     "to‘qqiz",
      "uch",
-     "besh"
+     "o‘n sakkiz"
     ],
     "a": 0,
     "e": "O‘zbekiston Respublikasi Oliy Majlisi tegishli taklif kiritilgandan keyin olti oy mobaynida Konstitutsiyaga o‘zgartirish va qo‘shimchalar kiritish to‘g‘risida keng va har taraflama muhokamani hisobga olgan holda konstitutsiyaviy qonun qabul qilishi mumkin."

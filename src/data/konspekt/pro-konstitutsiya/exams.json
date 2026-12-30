@@ -329,10 +329,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (132-modda): O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini _____ yillik muddatga saylaydi.",
    "o": [
-    "yigirma",
+    "to‘rt",
     "besh",
     "sakkiz",
-    "bir"
+    "uch"
    ],
    "a": 1,
    "e": "O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini besh yillik muddatga saylaydi.",
@@ -402,7 +402,7 @@
    "q": "Bo‘sh joyni to‘ldiring (118-modda): Bosh vazir lavozimiga taqdim etilgan nomzod _____ marta rad etilgan taqdirda, O‘zbekiston Respublikasi Prezidenti Bosh vazirni tayinlaydi va O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasini tarqatib yuborishga haqli.",
    "o": [
     "uch",
-    "o‘n",
+    "to‘rt",
     "bir",
     "ikki"
    ],
@@ -521,7 +521,7 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (121-modda): Hokimlarning vakolatlari muddati — _____ yil.",
    "o": [
-    "olti",
+    "to‘rt",
     "besh",
     "ikki",
     "o‘n"
@@ -557,10 +557,10 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (96-modda): O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birinchi majlislari tegishincha Qonunchilik palatasiga saylovdan keyin _____ oydan kechiktirmay va Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi.",
    "o": [
-    "o‘ttiz",
-    "o‘n besh",
+    "uch",
+    "bir",
     "ikki",
-    "yigirma"
+    "olti"
    ],
    "a": 2,
    "e": "O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birinchi majlislari tegishincha Qonunchilik palatasiga saylovdan keyin ikki oydan kechiktirmay va Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi.",
@@ -584,7 +584,7 @@
     "ikki",
     "besh",
     "sakkiz",
-    "olti"
+    "yetti"
    ],
    "a": 1,
    "e": "O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, tuman va shahar prokurorlarining vakolat muddati — besh yil.",

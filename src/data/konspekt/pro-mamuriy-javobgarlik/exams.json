@@ -63,8 +63,8 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (29-modda): Ma’muriy qamoqqa olish _____ sutkadan o‘n besh sutkagacha muddatga, favqulodda holat tartibi sharoitida esa, jamoat tartibiga tajovuz qilganligi uchun — o‘ttiz sutkagacha muddatga qo‘llaniladi.",
    "o": [
-    "yigirma",
-    "bir",
+    "besh",
+    "yetti",
     "ikki",
     "uch"
    ],
@@ -401,8 +401,8 @@
   {
    "q": "Bo‘sh joyni to‘ldiring (29²-modda): Tibbiy yo‘sindagi majburlov chorasi _____ sutkagacha bo‘lgan muddatda ma’muriy jazo tayinlash bilan birga qo‘llaniladi hamda davlat sanitariya nazorati organlari tomonidan belgilangan joylarda ijro etiladi.",
    "o": [
-    "ikki",
-    "uch",
+    "oltmish",
+    "o‘n to‘rt",
     "yigirma",
     "o‘ttiz"
    ],
@@ -428,7 +428,7 @@
     "besh",
     "ikki",
     "uch",
-    "sakkiz"
+    "bir"
    ],
    "a": 2,
    "e": "Taftish tartibida shikoyat bergan shaxsga qabul qilingan qaror to‘g‘risida uch sutka ichida xabar qilinadi.",
@@ -534,7 +534,7 @@
    "q": "Bo‘sh joyni to‘ldiring (50¹-modda): Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan huquqbuzarliklar ma’muriy jazo qo‘llanilganidan keyin _____ yil davomida takror sodir etilgan bo‘lsa, —",
    "o": [
     "uch",
-    "o‘n",
+    "to‘rt",
     "bir",
     "ikki"
    ],

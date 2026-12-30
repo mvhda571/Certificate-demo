@@ -316,7 +316,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (21-modda): _____ yoshga to‘lmagan voyaga yetmaganlarning (kichik yoshdagi bolalarning) yoki vasiylikda bo‘lgan fuqarolarning qonuniy vakillari — ota-onalari, farzandlikka oluvchilari yoki vasiylari yashaydigan joy voyaga yetmaganlar yoki vasiylikda bo‘lgan fuqarolarning yashash joyi hisoblanadi.",
     "o": [
-     "yigirma besh",
+     "o‘n ikki",
      "o‘n to‘rt",
      "o‘n olti",
      "o‘n sakkiz"
@@ -362,8 +362,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (27-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmaganlar, ushbu moddaning ikkinchi qismida sanab o‘tilganlardan tashqari, bitimlarni o‘z ota-onalari, farzandlikka oluvchilari yoki homiylarining yozma roziligi bilan tuzadilar.",
     "o": [
-     "yigirma besh",
-     "o‘ttiz besh",
+     "o‘n ikki",
+     "o‘n besh",
      "o‘n olti",
      "o‘n to‘rt"
     ],
@@ -373,9 +373,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (34-modda): Vasiylik va homiylik organi yo‘qolgan fuqaroning qayerdaligi to‘g‘risida ma’lumot olingan kundan boshlab _____ yil o‘tganga qadar ham uning mol-mulkini muhofaza qiluvchi shaxsni belgilashi mumkin.",
     "o": [
-     "yigirma",
-     "o‘ttiz",
-     "o‘n besh",
+     "ikki",
+     "uch",
+     "to‘rt",
      "bir"
     ],
     "a": 3,
@@ -407,9 +407,9 @@
     "q": "Bo‘sh joyni to‘ldiring (33-modda): Agar fuqaroning qayerdaligi haqida uning yashash joyida _____ yil davomida ma’lumotlar bo‘lmasa, manfaatdor shaxslarning arizasiga muvofiq sud bu fuqaroni bedarak yo‘qolgan deb topishi mumkin.",
     "o": [
      "bir",
-     "yigirma",
-     "olti",
-     "o‘n besh"
+     "ikki",
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Agar fuqaroning qayerdaligi haqida uning yashash joyida bir yil davomida ma’lumotlar bo‘lmasa, manfaatdor shaxslarning arizasiga muvofiq sud bu fuqaroni bedarak yo‘qolgan deb topishi mumkin."
@@ -419,8 +419,8 @@
     "o": [
      "o‘n olti",
      "o‘n sakkiz",
-     "o‘ttiz besh",
-     "yigirma bir"
+     "o‘n to‘rt",
+     "o‘n ikki"
     ],
     "a": 0,
     "e": "O‘n olti yoshga to‘lgan voyaga yetmagan shaxs mehnat shartnomasi bo‘yicha ishlayotgan bo‘lsa yoki ota-onasi, farzandlikka oluvchilari yoxud homiysining roziligiga binoan tadbirkorlik faoliyati bilan shug‘ullanayotgan bo‘lsa, u to‘la muomalaga layoqatli deb e’lon qilinishi mumkin."
@@ -428,10 +428,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (36-modda): Harbiy harakatlar munosabati bilan bedarak yo‘qolgan harbiy xizmatchi yoki boshqa fuqaro harbiy harakatlar tamom bo‘lgan kundan e’tiboran kamida _____ yil o‘tgandan keyin sud tomonidan vafot etgan deb e’lon qilinishi mumkin.",
     "o": [
-     "o‘ttiz",
+     "uch",
      "ikki",
-     "olti",
-     "o‘n"
+     "bir",
+     "to‘rt"
     ],
     "a": 1,
     "e": "Harbiy harakatlar munosabati bilan bedarak yo‘qolgan harbiy xizmatchi yoki boshqa fuqaro harbiy harakatlar tamom bo‘lgan kundan e’tiboran kamida ikki yil o‘tgandan keyin sud tomonidan vafot etgan deb e’lon qilinishi mumkin."
@@ -439,10 +439,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (29-modda): _____ yoshga to‘lmagan voyaga yetmaganlar (kichik yoshdagi bolalar) uchun bitimlarni, ushbu moddaning ikkinchi qismida ko‘rsatilganlardan tashqari, ularning nomidan faqat ota-onasi, farzandlikka oluvchilari yoki vasiylari tuzishi mumkin.",
     "o": [
-     "yigirma bir",
+     "o‘n sakkiz",
      "o‘n olti",
      "o‘n to‘rt",
-     "yigirma besh"
+     "o‘n"
     ],
     "a": 2,
     "e": "O‘n to‘rt yoshga to‘lmagan voyaga yetmaganlar (kichik yoshdagi bolalar) uchun bitimlarni, ushbu moddaning ikkinchi qismida ko‘rsatilganlardan tashqari, ularning nomidan faqat ota-onasi, farzandlikka oluvchilari yoki vasiylari tuzishi mumkin."
@@ -620,9 +620,9 @@
     "q": "Bo‘sh joyni to‘ldiring (55-modda): Bu muddat tugatish to‘g‘risidagi e’lon chiqqan paytdan e’tiboran _____ oydan kam bo‘lmasligi kerak.",
     "o": [
      "ikki",
-     "o‘n besh",
-     "o‘ttiz",
-     "o‘n"
+     "bir",
+     "to‘rt",
+     "olti"
     ],
     "a": 0,
     "e": "Bu muddat tugatish to‘g‘risidagi e’lon chiqqan paytdan e’tiboran ikki oydan kam bo‘lmasligi kerak."
@@ -734,7 +734,7 @@
      "o‘n",
      "ellik",
      "yigirma",
-     "yetmish"
+     "qirq"
     ],
     "a": 2,
     "e": "Xo‘jalik jamiyatida ishtirok etuvchi boshqa jamiyat xo‘jalik jamiyatiga qarashli ovoz beradigan aksiyalarning (ulushning) yigirma foizidan ko‘prog‘iga ega bo‘lsa, bunday xo‘jalik jamiyati qaram jamiyat deb hisoblanadi."
@@ -765,7 +765,7 @@
     "q": "Bo‘sh joyni to‘ldiring (73-modda): Matlubot kooperativining a’zolari ko‘rilgan zararni yillik balans tasdiqlanganidan keyin _____ oy mobaynida qo‘shimcha badallar to‘lash yo‘li bilan qoplashlari shart.",
     "o": [
      "uch",
-     "besh",
+     "to‘qqiz",
      "olti",
      "bir"
     ],
@@ -1417,7 +1417,7 @@
      "o‘n olti",
      "o‘n sakkiz",
      "o‘n to‘rt",
-     "yigirma besh"
+     "o‘n ikki"
     ],
     "a": 2,
     "e": "O‘n to‘rt yoshga to‘lmagan shaxs tomonidan tuzilgan bitim o‘z-o‘zidan haqiqiy emas, ushbu Kodeks 29-moddasining ikkinchi qismida nazarda tutilgan bitimlar bundan mustasno."
@@ -1559,10 +1559,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (139-modda): Ishonchnoma ko‘pi bilan _____ yil muddatga berilishi mumkin.",
     "o": [
-     "olti",
+     "to‘rt",
      "uch",
-     "o‘n",
-     "yigirma"
+     "ikki",
+     "yetti"
     ],
     "a": 1,
     "e": "Ishonchnoma ko‘pi bilan uch yil muddatga berilishi mumkin."
@@ -1584,9 +1584,9 @@
     "q": "Bo‘sh joyni to‘ldiring (147-modda): Bunda yil choragi _____ oyga teng deb hisoblanadi, yil choraklarining hisobi esa — yil boshidan yuritiladi.",
     "o": [
      "uch",
-     "o‘n",
+     "ikki",
      "olti",
-     "o‘n besh"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Bunda yil choragi uch oyga teng deb hisoblanadi, yil choraklarining hisobi esa — yil boshidan yuritiladi."
@@ -1628,9 +1628,9 @@
     "q": "Bo‘sh joyni to‘ldiring (147-modda): _____ yil deb belgilangan muddatga nisbatan oylar bilan hisoblanadigan muddatlar uchun belgilangan qoidalar qo‘llaniladi.",
     "o": [
      "yarim",
-     "o‘n",
-     "sakkiz",
-     "besh"
+     "bir",
+     "ikki",
+     "uch"
     ],
     "a": 0,
     "e": "Yarim yil deb belgilangan muddatga nisbatan oylar bilan hisoblanadigan muddatlar uchun belgilangan qoidalar qo‘llaniladi."
@@ -1695,9 +1695,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (163-modda): Da’vo muddati o‘tganidan keyin qo‘zg‘atilgan talablar da’vo qo‘zg‘atilishidan oldingi ko‘pi bilan _____ yil bo‘yicha qondiriladi;",
     "o": [
-     "olti",
-     "o‘n besh",
-     "yigirma",
+     "to‘rt",
+     "ikki",
+     "besh",
      "uch"
     ],
     "a": 3,
@@ -2220,8 +2220,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (187-modda): Mulkdor bo‘lmagan, lekin ko‘chmas mol-mulkka _____ yil davomida yoki boshqa mol-mulkka besh yil davomida o‘ziniki kabi halol, oshkora va uzluksiz egalik qilgan shaxs bu mol-mulkka mulk huquqini oladi (egalik qilish huquqini vujudga keltiruvchi muddat).",
     "o": [
-     "ikki",
-     "sakkiz",
+     "yetti",
+     "yigirma",
      "o‘n besh",
      "o‘n"
     ],
@@ -2245,7 +2245,7 @@
     "q": "Bo‘sh joyni to‘ldiring (196-modda): Bunda xazina yashirib qo‘yilgan yer uchastkasi yoki boshqa mol-mulkning egasi va xazinani topgan shaxs birgalikda xazina qiymatining _____ foizi miqdorida mukofot olish huquqiga egadirlar.",
     "o": [
      "yigirma",
-     "o‘n",
+     "yigirma besh",
      "yetmish",
      "ellik"
     ],
@@ -2335,7 +2335,7 @@
      "yigirma",
      "ellik",
      "o‘n",
-     "yetmish"
+     "o‘ttiz"
     ],
     "a": 0,
     "e": "Ashyoni topib olgan shaxs uni olishga haqli bo‘lgan shaxsdan topilma uchun ashyo qiymatining yigirma foiziga qadar miqdorida mukofot talab qilishga haqlidir."
@@ -2582,8 +2582,8 @@
     "o": [
      "ikki",
      "uch",
-     "yigirma",
-     "o‘ttiz"
+     "olti",
+     "to‘qqiz"
     ],
     "a": 1,
     "e": "Ulush imtiyozli sotib olish huquqini buzgan holda sotilgan taqdirda, boshqa mulkdorlar uch oy mobaynida sotib oluvchining huquq va majburiyatlarini o‘zlariga o‘tkazishni sud tartibida talab qilishga haqlidirlar."
@@ -3005,9 +3005,9 @@
     "q": "Bo‘sh joyni to‘ldiring (242-modda): Majburiyatni darhol bajarish vazifasi qonun, shartnoma yoki majburiyatning mohiyatidan anglashilmasa, qarzdor bunday majburiyatni kreditor talab qilgan kundan boshlab _____ kunlik muddat ichida bajarishi shart.",
     "o": [
      "uch",
-     "sakkiz",
+     "o‘n",
      "yetti",
-     "ikki"
+     "o‘n to‘rt"
     ],
     "a": 2,
     "e": "Majburiyatni darhol bajarish vazifasi qonun, shartnoma yoki majburiyatning mohiyatidan anglashilmasa, qarzdor bunday majburiyatni kreditor talab qilgan kundan boshlab yetti kunlik muddat ichida bajarishi shart."
@@ -3351,9 +3351,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (281-modda): Agar garovga oluvchi garov narsasini o‘zida olib qolish huquqidan takroriy kimoshdi savdosi amalga oshmagan deb e’lon qilingan kundan e’tiboran _____ oy ichida foydalanmasa, garov to‘g‘risidagi shartnoma bekor qilinadi.",
     "o": [
-     "o‘n besh",
+     "ikki",
      "bir",
-     "sakkiz",
+     "to‘rt",
      "uch"
     ],
     "a": 1,
@@ -3409,9 +3409,9 @@
     "q": "Bo‘sh joyni to‘ldiring (298-modda): Agar bunday muddat belgilangan bo‘lmasa, kreditor kafillik bilan ta’minlangan majburiyatni bajarish muddati kelgan kundan boshlab _____ yil davomida kafilga da’vo qo‘zg‘atmagan taqdirda kafillik bekor bo‘ladi.",
     "o": [
      "bir",
-     "sakkiz",
-     "o‘n besh",
-     "o‘ttiz"
+     "ikki",
+     "uch",
+     "to‘rt"
     ],
     "a": 0,
     "e": "Agar bunday muddat belgilangan bo‘lmasa, kreditor kafillik bilan ta’minlangan majburiyatni bajarish muddati kelgan kundan boshlab bir yil davomida kafilga da’vo qo‘zg‘atmagan taqdirda kafillik bekor bo‘ladi."
@@ -3531,9 +3531,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (312-modda): Agar shartnomaning bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, qonunchilikda boshqacha qoida belgilangan bo‘lmasa, u ikkinchi tarafga zakalatni _____ baravar qilib qaytarishi shart.",
     "o": [
-     "sakkiz",
-     "bir",
-     "besh",
+     "bir yarim",
+     "uch",
+     "to‘rt",
      "ikki"
     ],
     "a": 3,
@@ -3935,10 +3935,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (361-modda): Agar dastlabki shartnomada bunday muddat belgilab qo‘yilgan bo‘lmasa, asosiy shartnoma dastlabki shartnoma tuzilgan paytdan boshlab _____ yil ichida tuzilishi shart.",
     "o": [
-     "sakkiz",
+     "uch",
      "ikki",
      "bir",
-     "olti"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Agar dastlabki shartnomada bunday muddat belgilab qo‘yilgan bo‘lmasa, asosiy shartnoma dastlabki shartnoma tuzilgan paytdan boshlab bir yil ichida tuzilishi shart."
@@ -3969,7 +3969,7 @@
     "q": "Bo‘sh joyni to‘ldiring (358¹-modda): Korporativ shartnoma taraflari xo‘jalik jamiyatini korporativ shartnoma tuzilganligi to‘g‘risida shartnoma tuzilgan kundan e’tiboran _____ kundan kechiktirmay yozma shaklda xabardor qilishi shart, bunda uning mazmunini oshkor etish talab qilinmaydi.",
     "o": [
      "o‘n",
-     "olti",
+     "yetti",
      "o‘ttiz",
      "o‘n besh"
     ],
@@ -4069,10 +4069,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (380-modda): Bayonnomani imzolashdan bosh tortgan kimoshdi savdosining tashkilotchisi zakalatni _____ hissa qilib qaytarishi, shuningdek kimoshdi savdosida g‘olib chiqqan shaxsga kimoshdi savdosida qatnashish tufayli o‘ziga yetkazilgan zararning zakalat pulidan ortiq bo‘lgan qismini to‘lashi shart.",
     "o": [
-     "besh",
-     "o‘ttiz",
+     "bir yarim",
+     "uch",
      "ikki",
-     "bir"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Bayonnomani imzolashdan bosh tortgan kimoshdi savdosining tashkilotchisi zakalatni ikki hissa qilib qaytarishi, shuningdek kimoshdi savdosida g‘olib chiqqan shaxsga kimoshdi savdosida qatnashish tufayli o‘ziga yetkazilgan zararning zakalat pulidan ortiq bo‘lgan qismini to‘lashi shart."
@@ -4083,7 +4083,7 @@
      "o‘n besh",
      "o‘n",
      "o‘ttiz",
-     "besh"
+     "oltmish"
     ],
     "a": 2,
     "e": "Agar qonunda boshqacha tartib nazarda tutilgan bo‘lmasa, tashkilotchi kimoshdi savdosi o‘tkazilishi to‘g‘risida kamida o‘ttiz kun oldin xabar qilishi kerak."
