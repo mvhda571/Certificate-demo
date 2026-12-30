@@ -19,7 +19,7 @@ Bola o‘z ota-onasi tomonidan tarbiyalanishi, o‘z manfaatlari ta’minlanishi
 
 Bolaning ota-onasi bo‘lmaganda yoki ular ota-onalik huquqidan mahrum qilinganda va bola ota-ona qaramog‘idan mahrum bo‘lgan boshqa hollarda uning oilada tarbiyalanish huquqi vasiylik va homiylik organi tomonidan ta’minlanadi.
 
-> Izoh (qonun matni emas): Bola oilada yashash huquqiga ega. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
+> Izoh (qonun matni emas): Bola oilada yashash, ota-onasini bilish, ular bilan yashash va g‘amxo‘rligidan foydalanish huquqiga ega. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
 
 ## 66-modda. Bolaning ota-onasi va boshqa qarindoshlari bilan ko‘rishish huquqi
 
@@ -29,7 +29,7 @@ Ota va ona alohida yashagan holda bola ularning har biri bilan ko‘rishish **hu
 
 Favqulodda vaziyatlarga tushib qolgan bola (ushlab turish, qamoqqa olish, hibsga olish, davolash muassasasida bo‘lish va boshqa hollarda) o‘z ota-onasi va boshqa qarindoshlari bilan qonunda belgilangan tartibda ko‘rishish **huquqiga ega**.
 
-> Izoh (qonun matni emas): Qarindoshlari bilan ko‘rishish. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
+> Izoh (qonun matni emas): Bola ota-onasi, bobo-buvisi, aka-ukasi va boshqa qarindoshlari bilan ko‘rishadi. Ota-onaning ajralishi bu huquqni yo‘qotmaydi. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
 
 ## 67-modda. Bolaning himoyaga bo‘lgan huquqi
 
@@ -45,13 +45,13 @@ Bolaning huquq va qonuniy manfaatlari buzilganda, shu jumladan, ota-ona (ulardan
 
 Bolaning hayoti yoki sog‘lig‘iga xavf tug‘ilganligidan, uning huquq va qonuniy manfaatlari buzilganligidan xabardor bo‘lgan shaxslar bu haqda bola ayni paytda yashab turgan joydagi vasiylik va homiylik organiga ma’lum qilishi **shart**. Shunday ma’lumotlarni olgach, vasiylik va homiylik organi bolaning huquq va qonuniy manfaatlarini himoya qilish yuzasidan zarur choralar ko‘rishi **shart**.
 
-> Izoh (qonun matni emas): Himoyalanish. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
+> Izoh (qonun matni emas): Bola huquqini ota-onasi, vasiylik organi, prokuror va sud himoya qiladi. Huquqi buzilsa, bola o‘zi ham murojaat qilishi mumkin. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
 
 ## 68-modda. Bolaning o‘z fikrini ifoda etish huquqi
 
 Oilada bolaning manfaatlariga taalluqli har qanday masala hal qilinayotganda bola o‘z fikrini erkin ifoda qilishga, shuningdek har qanday sud muhokamasi yoki ma’muriy muhokama jarayonida so‘zlashga **haqlidir**. Bunda qaror qabul qilishga vakolatli bo‘lgan organlar va mansabdor shaxslar bolaning manfaatlariga taalluqli masalalarni hal qilishda bolaning fikrini, uning yoshidan qat’i nazar, ko‘rib chiqishi hamda bolaning eng ustun manfaatlaridan kelib chiqqan holda qarorlar qabul qilishi kerak.
 
-> Izoh (qonun matni emas): Fikrini bildirish. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
+> Izoh (qonun matni emas): O‘ziga oid masala hal qilinayotganda bola fikrini aytishga, sudda gapirishga haqli. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
 
 ## 69-modda. Bolaning ism, ota ismi va familiya olish huquqi
 
@@ -61,7 +61,7 @@ Bolaga ism ota-onaning kelishuviga binoan, ota ismi — otasining ismiga ko‘ra
 
 Bolaning familiyasi ota-onaning familiyasiga qarab belgilanadi. Ota-ona turli familiyalarda bo‘lganda ota-onaning kelishuviga binoan bolaga otasining yoki onasining familiyasi beriladi. Ota-onaning xohishiga ko‘ra, bolaga otaning ismi, ota yoki ona tomonidan milliy an’analarga ko‘ra boboning ismi bo‘yicha familiya berilishi mumkin. Ota-ona o‘rtasida bolaning ismi va (yoki) familiyasi bo‘yicha kelishuv bo‘lmaganda, kelib chiqqan nizo vasiylik va homiylik organi tomonidan hal etiladi.
 
-> Izoh (qonun matni emas): Ism, ota ismi, familiya. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
+> Izoh (qonun matni emas): Ismni ota-ona kelishib qo‘yadi, ota ismi otasidan, familiya ota-onaning familiyasidan olinadi. Eslab qolish: 65-69: oila, ko‘rishish, himoya, fikr, ism.
 
 ## 70-modda. Bolaning ismi va familiyasini o‘zgartirish
 
@@ -73,13 +73,15 @@ Agar bola o‘zaro nikohda bo‘lmagan shaxslardan tug‘ilgan va otalik qonuniy
 
 **O‘n yoshga** to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Bola 16 yoshga to‘lguncha ota-onaning birgalikdagi arizasi bilan ism-familiyasi o‘zgartirilishi mumkin. Eslab qolish: 16 yoshgacha — ota-ona, 226 — o‘zi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 65 | Bola oilada yashash huquqiga ega | 65-69: oila, ko‘rishish, himoya, fikr, ism |
-| 66 | Qarindoshlari bilan ko‘rishish | 65-69: oila, ko‘rishish, himoya, fikr, ism |
-| 67 | Himoyalanish | 65-69: oila, ko‘rishish, himoya, fikr, ism |
-| 68 | Fikrini bildirish | 65-69: oila, ko‘rishish, himoya, fikr, ism |
-| 69 | Ism, ota ismi, familiya | 65-69: oila, ko‘rishish, himoya, fikr, ism |
-| 70 | Bolaning ismi va familiyasini o‘zgartirish |  |
+| 65 | Bolaning oilada yashash va tarbiyalanish huquqi | 65-69: oila, ko‘rishish, himoya, fikr, ism |
+| 66 | Bolaning ota-onasi va boshqa qarindoshlari bilan ko‘rishish huquqi | 65-69: oila, ko‘rishish, himoya, fikr, ism |
+| 67 | Bolaning himoyaga bo‘lgan huquqi | 65-69: oila, ko‘rishish, himoya, fikr, ism |
+| 68 | Bolaning o‘z fikrini ifoda etish huquqi | 65-69: oila, ko‘rishish, himoya, fikr, ism |
+| 69 | Bolaning ism, ota ismi va familiya olish huquqi | 65-69: oila, ko‘rishish, himoya, fikr, ism |
+| 70 | Bolaning ismi va familiyasini o‘zgartirish | 16 yoshgacha — ota-ona, 226 — o‘zi |

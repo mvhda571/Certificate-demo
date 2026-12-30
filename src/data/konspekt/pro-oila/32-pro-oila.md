@@ -23,13 +23,17 @@ O‘zbekiston Respublikasi hududidan tashqarida tuzilgan fuqarolik holati dalola
 
 Fuqarolik holati dalolatnomalarini yozish organining dalolatnoma yozuvlariga o‘zgartish, tuzatish va qo‘shimchalar kiritishni rad etish to‘g‘risidagi xulosasi ustidan sudga shikoyat qilinishi mumkin.
 
+> Izoh (qonun matni emas): Nizo bo‘lmasa, yozuvni u saqlanayotgan FHDY tuzatadi. Eslab qolish: Nizo bo‘lsa — sud.
+
 ## 229-modda. Jins o‘zgarganda dalolatnoma yozuviga tuzatishlar kiritish
 
 Jins o‘zgarganda dalolatnoma yozuviga tuzatish kiritish faqat sog‘liqni saqlash organlari xulosasiga asosan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Jins o‘zgarganda yozuv faqat sog‘liqni saqlash organi xulosasi bilan tuzatiladi. Eslab qolish: 229 — shifokor xulosasi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 228 | Dalolatnoma yozuvlariga o‘zgartirish kiritish haqidagi arizalarni ko‘rib chiqish joyi |
-| 229 | Jins o‘zgarganda dalolatnoma yozuviga tuzatishlar kiritish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 228 | Dalolatnoma yozuvlariga o‘zgartirish kiritish haqidagi arizalarni ko‘rib chiqish joyi | Nizo bo‘lsa — sud |
+| 229 | Jins o‘zgarganda dalolatnoma yozuviga tuzatishlar kiritish | 229 — shifokor xulosasi |

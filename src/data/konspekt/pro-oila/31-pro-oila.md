@@ -19,6 +19,8 @@ Familiya, ism va ota ismini o‘zgartirish to‘g‘risidagi xulosa ichki ishlar
 
 Fuqarolik holati dalolatnomalarini yozish organining familiya, ism va ota ismini o‘zgartirishni rad etganligi ustidan sud tartibida shikoyat qilinishi mumkin.
 
+> Izoh (qonun matni emas): 16 yoshdan odam familiya, ism va ota ismini o‘zgartirishga o‘zi ariza beradi. Eslab qolish: 226 — 16 yosh.
+
 ## 227-modda. Familiya, ism va ota ismini o‘zgartirish oqibatlari
 
 Familiya, ism va ota ismi o‘zgartirilganda fuqarolik holati dalolatnomalarini yozish organi fuqarolik holati dalolatnomalarini qayd etish daftarlari yozuvlariga tegishli o‘zgartishlar kiritadi.
@@ -31,9 +33,11 @@ Agar ota-onadan biri o‘z familiyasini o‘zgartirsa, ularning **o‘n olti yos
 
 Ota ismining o‘zgartirilishi uning **o‘n olti yoshga** to‘lmagan bolalarining ota ismi albatta o‘zgartirilishiga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Familiya o‘zgarsa, juftining familiyasi o‘z-o‘zidan o‘zgarmaydi. Ota va onaning ikkalasi o‘zgartirsa, 16 yoshgacha bolasiniki ham o‘zgaradi. Eslab qolish: Ikkovi o‘zgartirsa — bola ham.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 226 | Familiya, ism va ota ismini o‘zgartirish haqidagi arizalarni ko‘rib chiqish tartibi |
-| 227 | Familiya, ism va ota ismini o‘zgartirish oqibatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 226 | Familiya, ism va ota ismini o‘zgartirish haqidagi arizalarni ko‘rib chiqish tartibi | 226 — 16 yosh |
+| 227 | Familiya, ism va ota ismini o‘zgartirish oqibatlari | Ikkovi o‘zgartirsa — bola ham |

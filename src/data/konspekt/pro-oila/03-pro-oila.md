@@ -27,7 +27,7 @@ Nikoh tuzish fuqarolik holati dalolatnomalarini davlat ro‘yxatidan o‘tkazish
 
 Fuqarolik holati dalolatnomalarini qayd etish organi nikohni ro‘yxatga olishni rad etganda, shikoyat bilan bevosita sudga yoki bo‘ysunishiga ko‘ra yuqori turuvchi organga murojaat qilinishi mumkin.
 
-> Izoh (qonun matni emas): Nikoh FHDYda, arizadan 1 oy keyin; diniy nikoh kuchga ega emas. Eslab qolish: 13 — bir oy kut.
+> Izoh (qonun matni emas): Nikoh FHDYda, ariza berilgandan bir oy keyin, ikkalasining ishtirokida tuziladi. Diniy nikohning o‘zi huquqiy kuchga ega emas. Eslab qolish: 13 — bir oy kut.
 
 ## 14-modda. Nikoh tuzishning ixtiyoriyligi
 
@@ -35,7 +35,7 @@ Nikoh tuzish ixtiyoriydir.
 
 Nikoh tuzish uchun bo‘lajak er-xotin o‘z roziligini erkin ifoda etish qobiliyatiga ega bo‘lishi kerak. Nikoh tuzishga majbur qilish **taqiqlanadi**.
 
-> Izoh (qonun matni emas): Nikoh ixtiyoriy, majburlash taqiqlanadi. Eslab qolish: 14 — “roziman”.
+> Izoh (qonun matni emas): Nikoh faqat ixtiyoriy. Majburlash taqiqlanadi. Eslab qolish: 14 — “roziman”.
 
 ## 15-modda. Nikoh yoshi
 
@@ -43,7 +43,7 @@ Nikoh yoshi erkaklar va ayollar uchun **o‘n sakkiz yosh** etib belgilanadi.
 
 Uzrli sabablar bo‘lganida, alohida hollarda (homiladorlik, bola tug‘ilishi, voyaga yetmagan shaxsning to‘la muomalaga layoqatli deb e’lon qilinishi (emansipatsiya), nikohga kirishni xohlovchilarning iltimosiga ko‘ra nikoh davlat ro‘yxatidan o‘tkaziladigan joydagi tuman, shahar hokimi nikoh yoshini ko‘pi bilan **bir yilga** kamaytirishi mumkin.
 
-> Izoh (qonun matni emas): Nikoh yoshi 18, ko‘pi bilan 1 yilga kamaytiriladi. Eslab qolish: 18 – 1.
+> Izoh (qonun matni emas): Nikoh yoshi ikkalasi uchun ham 18. Uzrli sabab bilan hokim uni ko‘pi bilan 1 yilga kamaytirishi mumkin. Eslab qolish: 18 – 1 = 17.
 
 ## 16-modda. Nikoh tuzishga monelik qiladigan holatlar
 
@@ -55,7 +55,7 @@ nasl-nasab shajarasi bo‘yicha to‘g‘ri tutashgan qarindoshlar o‘rtasida, 
 
 loaqal bittasi ruhiyat buzilishi (ruhiy kasalligi yoki aqli zaifligi) sababli sud tomonidan muomalaga layoqatsiz deb topilgan shaxslar o‘rtasida **yo‘l qo‘yilmaydi**.
 
-> Izoh (qonun matni emas): Nikohga to‘siqlar. Eslab qolish: 15 yosh, 16 to‘siq.
+> Izoh (qonun matni emas): Nikoh mumkin emas: biri boshqa nikohda bo‘lsa, yaqin qarindosh bo‘lsa, farzandlikka oluvchi va olingan bo‘lsa, biri ruhiy kasalligi tufayli layoqatsiz bo‘lsa. Eslab qolish: 15 yosh, 16 to‘siq.
 
 ## 17-modda. Nikohlanuvchi shaxslarni tibbiy ko‘rikdan o‘tkazish
 
@@ -63,14 +63,14 @@ Nikohlanuvchi shaxslar davlat sog‘liqni saqlash tizimi muassasalarida bepul as
 
 Nikohlanuvchi shaxslar **ellik yoshdan** oshgan bo‘lsa, shuningdek ushbu Kodeks 13-moddasining beshinchi qismida ko‘rsatilgan alohida hollar mavjud bo‘lganda tibbiy ko‘rikdan o‘z roziligi bilan o‘tkaziladi.
 
-> Izoh (qonun matni emas): Bepul tibbiy ko‘rik. Eslab qolish: 17 — shifokor.
+> Izoh (qonun matni emas): Nikohlanuvchilar davlat muassasasida bepul tibbiy ko‘rikdan o‘tadi. 50 yoshdan oshganlar uchun ko‘rik ularning roziligi bilan o‘tkaziladi. Eslab qolish: 17 — shifokor.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 13 | Nikoh FHDYda, arizadan 1 oy keyin; diniy nikoh kuchga ega emas | 13 — bir oy kut |
-| 14 | Nikoh ixtiyoriy, majburlash taqiqlanadi | 14 — “roziman” |
-| 15 | Nikoh yoshi 18, ko‘pi bilan 1 yilga kamaytiriladi | 18 – 1 |
-| 16 | Nikohga to‘siqlar | 15 yosh, 16 to‘siq |
-| 17 | Bepul tibbiy ko‘rik | 17 — shifokor |
+| 13 | Nikoh tuzish tartibi | 13 — bir oy kut |
+| 14 | Nikoh tuzishning ixtiyoriyligi | 14 — “roziman” |
+| 15 | Nikoh yoshi | 18 – 1 = 17 |
+| 16 | Nikoh tuzishga monelik qiladigan holatlar | 15 yosh, 16 to‘siq |
+| 17 | Nikohlanuvchi shaxslarni tibbiy ko‘rikdan o‘tkazish | 17 — shifokor |

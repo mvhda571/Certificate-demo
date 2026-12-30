@@ -21,7 +21,7 @@ Er va xotindan biri uy-ro‘zg‘or ishlarini yuritish, bolalarni parvarish qili
 
 Fermer xo‘jaligi va dehqon xo‘jaligi a’zolarining birgalikdagi mulki bo‘lgan mol-mulkka nisbatan er va xotinning egalik qilish, foydalanish va tasarruf etish huquqlari fermer xo‘jaligi va dehqon xo‘jaligi to‘g‘risidagi qonunlarda belgilanadi. Fermer xo‘jaligi va dehqon xo‘jaligining mol-mulkini bo‘lish O‘zbekiston Respublikasi Fuqarolik kodeksining 223 va 225-moddalarida nazarda tutilgan qoidalar asosida amalga oshiriladi.
 
-> Izoh (qonun matni emas): Umumiy mulk: nikohda orttirilgan. Eslab qolish: 23 bizniki, 25 meniki.
+> Izoh (qonun matni emas): Nikoh davomida orttirilgan mulk ikkalasiniki, garchi biri uy ishlari bilan shug‘ullangan bo‘lsa ham. Eslab qolish: 23 bizniki, 25 meniki.
 
 ## 24-modda. Er va xotinning umumiy mol-mulkka egalik qilishi, undan foydalanishi va uni tasarruf etishi
 
@@ -33,17 +33,21 @@ Er-xotindan birining umumiy mol-mulkni tasarruf etish yuzasidan amalga oshirgan 
 
 Er (xotin) o‘zining nomiga rasmiylashtirgan umumiy ko‘chmas mol-mulkni tasarruf etish bo‘yicha bitim tuzishi uchun xotin (er)ning notarial tartibda tasdiqlangan roziligini olishi lozim. Ko‘rsatilgan bitimni tuzishga notarial tartibda tasdiqlangan roziligi olinmagan er yoki xotin mazkur bitim amalga oshirilganligini bilgan yoki bilishi lozim bo‘lgan kundan boshlab **bir yil** davomida bu bitimni sud tartibida **haqiqiy emas** deb topishni talab qilishga **haqlidir**.
 
+> Izoh (qonun matni emas): Umumiy mulkka ikkalasi teng egalik qiladi. Biri bitim tuzsa, ikkinchisi rozi deb hisoblanadi. Eslab qolish: 24 — birga boshqaramiz.
+
 ## 25-modda. Er va xotinning har birining mulki
 
 Er va xotinning nikohga qadar o‘ziga tegishli bo‘lgan mol-mulki, shuningdek ulardan har birining nikoh davomida hadya, meros tariqasida yoki boshqa bepul bitimlar asosida olgan mol-mulki ulardan har birining o‘z mulki hisoblanadi.
 
 Nikoh davomida er-xotinning umumiy mulki yoki ulardan har birining mol-mulki yoxud er va xotindan birining mehnati hisobiga mol-mulkning qiymati ancha oshishiga olib kelgan mablag‘lar (kapital ta’mirlash, qayta qurish, qayta jihozlash va boshqalar) qo‘shilgani aniqlansa, er yoki xotindan har birining mol-mulki ularning birgalikdagi mulki deb topilishi mumkin.
 
-> Izoh (qonun matni emas): Shaxsiy mulk: nikohgacha, hadya, meros. Eslab qolish: 23 bizniki, 25 meniki.
+> Izoh (qonun matni emas): Nikohgacha bo‘lgan mulk va nikoh davrida hadya yoki meros qilib olingan mulk har kimning o‘ziniki. Eslab qolish: 23 bizniki, 25 meniki.
 
 ## 26-modda. Er va xotinning shaxsiy foydalanishidagi buyumlar
 
 Qimmatbaho buyumlar va zebu-ziynatlardan boshqa shaxsiy foydalanishdagi buyumlar (kiyim-bosh, poyabzal va boshqa shu kabilar), garchi nikoh davomida er va xotinning umumiy mablag‘i hisobiga olingan bo‘lsa ham, ulardan foydalanib kelgan er va xotinning xususiy mulki hisoblanadi.
+
+> Izoh (qonun matni emas): Kiyim va poyabzal kabi shaxsiy buyumlar kim foydalansa, o‘shaniki. Zeb-ziynat va qimmatbaho buyumlar bundan mustasno. Eslab qolish: Ko‘ylak meniki, tilla uzuk umumiy.
 
 ## 27-modda. Er va xotinning umumiy mol-mulkini bo‘lish
 
@@ -65,6 +69,8 @@ Er va xotinning umumiy mol-mulki ular nikohda turgan davrda bo‘lingan taqdirda
 
 Nikohdan ajralgan er va xotinning umumiy mol-mulkni bo‘lish to‘g‘risidagi talablariga nisbatan **uch yillik** da’vo muddati qo‘llaniladi.
 
+> Izoh (qonun matni emas): Umumiy mulk nikoh davrida ham, ajralgandan keyin ham bo‘linishi mumkin. Ajralganlar uchun da’vo muddati 3 yil. Eslab qolish: 27 — bo‘lish, 3 yil.
+
 ## 28-modda. Er va xotinning umumiy mol-mulkini bo‘lishda ulushlarni aniqlash
 
 Er va xotinning umumiy mol-mulkini bo‘lishda hamda ularning shu mol-mulkdagi ulushlarini aniqlashda, agar er va xotin o‘rtasidagi nikoh shartnomasida boshqacha hol nazarda tutilmagan bo‘lsa, er va xotinning ulushlari teng **deb hisoblanadi**.
@@ -75,13 +81,15 @@ Er va xotinning umumiy mol-mulkini bo‘lishda er va xotinning umumiy qarzlari u
 
 Agar er va xotindan biri umumiy mol-mulkni er yoki xotinning erkiga zid ravishda va oila manfaatiga mos bo‘lmagan holda o‘z xohishiga ko‘ra sarflagan yoki boshqa shaxsga o‘tkazgan bo‘lsa, uni bo‘lishda bu mol-mulk yoki uning qiymati hisobga olinadi.
 
+> Izoh (qonun matni emas): Mulk bo‘linganda ulushlar teng. Sud bola manfaati yoki boshqa muhim sabab bilan tenglikdan chekinishi mumkin. Eslab qolish: Yarmi-yarmi, lekin bola uchun boshqacha.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 23 | Umumiy mulk: nikohda orttirilgan | 23 bizniki, 25 meniki |
-| 24 | Er va xotinning umumiy mol-mulkka egalik qilishi, undan foydalanishi va uni tasarruf etishi |  |
-| 25 | Shaxsiy mulk: nikohgacha, hadya, meros | 23 bizniki, 25 meniki |
-| 26 | Er va xotinning shaxsiy foydalanishidagi buyumlar |  |
-| 27 | Er va xotinning umumiy mol-mulkini bo‘lish |  |
-| 28 | Er va xotinning umumiy mol-mulkini bo‘lishda ulushlarni aniqlash |  |
+| 23 | Er va xotinning umumiy mulki | 23 bizniki, 25 meniki |
+| 24 | Er va xotinning umumiy mol-mulkka egalik qilishi, undan foydalanishi va uni tasarruf etishi | 24 — birga boshqaramiz |
+| 25 | Er va xotinning har birining mulki | 23 bizniki, 25 meniki |
+| 26 | Er va xotinning shaxsiy foydalanishidagi buyumlar | Ko‘ylak meniki, tilla uzuk umumiy |
+| 27 | Er va xotinning umumiy mol-mulkini bo‘lish | 27 — bo‘lish, 3 yil |
+| 28 | Er va xotinning umumiy mol-mulkini bo‘lishda ulushlarni aniqlash | Yarmi-yarmi, lekin bola uchun boshqacha |

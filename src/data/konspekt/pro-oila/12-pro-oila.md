@@ -15,7 +15,7 @@ slug: "pro-oila-12"
 
 Ota-ona o‘z bolalariga nisbatan teng huquq va majburiyatlarga egadirlar (ota-onalik huquqlari). Ushbu bobda nazarda tutilgan ota-onalik huquqlari bolalar **o‘n sakkiz yoshga** to‘lganlarida (voyaga yetganda), shuningdek voyaga yetmagan bolalar nikohga kirganlarida hamda qonun bilan belgilangan boshqa hollarda bolalar voyaga yetmasdan to‘la muomala layoqatiga ega bo‘lganlarida tugaydi.
 
-> Izoh (qonun matni emas): Ota va ona teng huquqli. Eslab qolish: 71 — teng ota-ona.
+> Izoh (qonun matni emas): Ota va ona bolaga nisbatan teng huquq va majburiyatga ega. Bu huquqlar bola 18 yoshga to‘lganda tugaydi. Eslab qolish: 71 — teng ota-ona.
 
 ## 72-modda. Voyaga yetmagan ota-onaning huquqlari
 
@@ -24,6 +24,8 @@ Voyaga yetmagan ota-ona o‘z bolasi bilan birga yashash va uning tarbiyasida is
 O‘zaro nikohda bo‘lmagan voyaga yetmagan ota-ona ulardan bola tug‘ilganda hamda ularning onaligi va (yoki) otaligi belgilanganda **o‘n olti yoshga** to‘lishlari bilan ota-onalik huquqlarini mustaqil ravishda amalga oshirishga **haqlidirlar**. Voyaga yetmagan ota-ona **o‘n olti yoshga** yetgunga qadar, bolani voyaga yetmagan ota-ona bilan birgalikda tarbiyalash uchun bolaga vasiy tayinlanishi mumkin. Bolaning vasiysi bilan voyaga yetmagan ota-ona o‘rtasida kelib chiqadigan kelishmovchiliklar vasiylik va homiylik organi tomonidan hal etiladi.
 
 Voyaga yetmagan ota-ona o‘z otaligi va onaligini umumiy asoslarda e’tirof etish yoki bunga e’tiroz bildirish **huquqiga egadir**.
+
+> Izoh (qonun matni emas): Yosh ota-ona ham bolasi bilan yashaydi. Nikohda bo‘lmasa, 16 yoshdan ota-onalik huquqini mustaqil amalga oshiradi, ungacha bolaga vasiy tayinlanishi mumkin. Eslab qolish: 72 — yosh ota-ona, 16 yosh.
 
 ## 73-modda. Ota-onaning bolalarga ta’lim-tarbiya berishga oid huquq va majburiyatlari
 
@@ -35,7 +37,7 @@ Ota-ona o‘z bolalarini tarbiyalashda boshqa barcha shaxslarga nisbatan ustun h
 
 Ota-ona bolalarining qonunchilikda belgilangan zarur darajada ta’lim olishini ta’minlashi **shart**.
 
-> Izoh (qonun matni emas): Tarbiyalash — huquq va burch. Eslab qolish: 73 — tarbiya.
+> Izoh (qonun matni emas): Ota-ona bolasini tarbiyalashga haqli va majbur. Bu ishda boshqalardan ustun turadi. Eslab qolish: 73 — tarbiya.
 
 ## 74-modda. Bolalarning huquq va manfaatlarini himoya qilish bo‘yicha ota-onaning huquq va majburiyatlari
 
@@ -44,6 +46,8 @@ Bolalarning huquq va manfaatlarini himoya qilish ularning ota-onasi zimmasiga yu
 Ota-ona o‘z bolalarining qonuniy vakillari hisoblanadilar hamda har qanday jismoniy va yuridik shaxslar bilan bo‘lgan munosabatlarda, shu jumladan sudda alohida vakolatsiz ularning huquq va manfaatlarini himoya qiladilar.
 
 Vasiylik va homiylik organi tomonidan ota-ona va bolalar manfaatlari o‘rtasida qarama-qarshilik borligi aniqlanganda, ota-ona o‘z bolalarining manfaatlarini himoya qilishga **haqli emas**. Ota-ona va bolalar o‘rtasida kelishmovchiliklar mavjud bo‘lganda vasiylik va homiylik organi bolalarning huquq va manfaatlarini himoya qilish uchun vakil tayinlashi **shart**.
+
+> Izoh (qonun matni emas): Ota-ona bolaning qonuniy vakili, sudda ham alohida vakolatsiz himoya qiladi. Eslab qolish: 73 — tarbiya, 74 — himoya.
 
 ## 75-modda. Ota-onalik huquqini amalga oshirish
 
@@ -57,6 +61,8 @@ Bolalarning ta’lim-tarbiyasiga taalluqli barcha masalalar bolalarning eng ustu
 
 Ota-ona alohida yashaganda bolalarning qayerda yashashi ota-onaning kelishuviga binoan belgilanadi. Ota-ona o‘rtasida kelishuv bo‘lmasa, nizo sud tomonidan bolalarning eng ustun manfaatlaridan kelib chiqqan, ularning fikrini hisobga olgan holda hal etiladi. Bunda sud, bolaning ota-onadan, aka-uka, opa-singillaridan qaysi biriga bog‘lanib qolganligini, bolaning yoshini, ota-onasining axloqiy va boshqa shaxsiy fazilatlarini, ota-onaning har biri bilan bola o‘rtasidagi munosabatlarni, bolani tarbiyalash va uning kamoloti uchun shart-sharoitlar (ota-onasining mashg‘ulot turi, ish tartibi, moddiy hamda oilaviy ahvoli va boshqalar) yaratish imkoniyatini hisobga oladi.
 
+> Izoh (qonun matni emas): Ota-onalik huquqi bola manfaatiga zid ishlatilmaydi. Bolaga jismoniy yoki ruhiy zarar yetkazish mumkin emas. Eslab qolish: Avval bola manfaati.
+
 ## 76-modda. Boladan alohida yashayotgan ota(ona)ning ota-onalik huquqini amalga oshirishi
 
 Boladan alohida yashayotgan ota (ona) bola bilan ko‘rishish, uning tarbiyasida ishtirok etish va ta’lim olishi masalasini hal etishda qatnashish **huquqiga ega**.
@@ -69,6 +75,8 @@ Agar ota-ona kelisha olmasa, nizo ota-onaning (yoki ulardan birining) talabiga b
 
 Boladan alohida yashayotgan ota (ona) tarbiya, davolash, aholini ijtimoiy himoyalash muassasalari va boshqa shunga o‘xshash muassasalardan o‘z bolasi to‘g‘risida axborot olish **huquqiga ega**. Ota (ona) tomonidan bolaning hayoti va sog‘lig‘i uchun xavf-xatar bo‘lgandagina, ularga axborot berish rad etilishi mumkin. Axborot berishning rad etilishi ustidan sud tartibida shikoyat qilinishi mumkin.
 
+> Izoh (qonun matni emas): Alohida yashayotgan ota yoki ona bola bilan ko‘rishish, tarbiyasi va ta’limida qatnashishga haqli. Eslab qolish: 76 — ajrashgan ota ham ota.
+
 ## 77-modda. Bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlarning bola bilan ko‘rishib turish huquqi
 
 Bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlar bola bilan ko‘rishib turish **huquqiga ega**.
@@ -79,11 +87,15 @@ Agar ota-ona (ulardan biri) vasiylik va homiylik organining qarorini bajarmasa, 
 
 Sudning hal qiluv qarori bajarilmagan taqdirda aybdor ota (ona)ga nisbatan qonunchilikda nazarda tutilgan choralar qo‘llaniladi.
 
+> Izoh (qonun matni emas): Bobo-buvi, aka-uka va boshqa yaqin qarindoshlar bola bilan ko‘rishishga haqli. Ota-ona to‘sqinlik qilsa, vasiylik organi yoki sud hal qiladi. Eslab qolish: 76 — ota-ona, 77 — bobo-buvi.
+
 ## 78-modda. Ota-onalik huquqini himoya qilish
 
 Ota-ona bolani qonunga asoslanmasdan ushlab turgan har qanday shaxsdan uning qaytarilishini talab qilishga **haqli**. Nizo chiqqan taqdirda, ota-ona o‘z huquqlarini himoya qilish uchun sudga murojaat qilishga **haqli**. Bu talablarni ko‘rishda sud bolani ota-onasiga qaytarish uning eng ustun manfaatlariga zid degan xulosaga kelsa, bolaning fikrini hisobga olgan holda ota-onaning da’vosini rad qilishga **haqli**.
 
 Agar sud ota-ona ham, bolani o‘z qaramog‘iga olgan shaxs ham bolaga lozim darajada tarbiya berishni hamda uni kamolotga yetkazishni ta’minlay olmaydilar, deb topsa, bolani vasiylik va homiylik organi qaramog‘iga olib beradi.
+
+> Izoh (qonun matni emas): Bolani qonunsiz ushlab turgan odamdan ota-ona uni qaytarishni talab qiladi. Nizoni sud bola manfaatiga qarab hal qiladi. Eslab qolish: 78 — bolamni qaytar.
 
 ## 79-modda. Ota-onalik huquqidan mahrum qilish
 
@@ -99,7 +111,7 @@ muttasil ichkilikbozlik yoki giyohvandlikka mubtalo bo‘lgan bo‘lsa;
 
 o‘z bolalarining hayoti yoki sog‘lig‘iga yoxud eri (xotini)ning hayoti yoki sog‘lig‘iga qarshi qasddan jinoyat sodir qilgan bo‘lsa, ota-onalik huquqidan mahrum qilinishi mumkin.
 
-> Izoh (qonun matni emas): Ota-onalik huquqidan mahrum qilish. Eslab qolish: 79 — eng og‘ir chora.
+> Izoh (qonun matni emas): Ota-onalik huquqidan mahrum qilish sabablari: majburiyatini bajarmaslik, aliment to‘lamaslik, bolani tashlab ketish, shafqatsizlik va boshqalar. Eslab qolish: 79 sabab, 80 tartib, 81 oqibat, 82 tiklash.
 
 ## 80-modda. Ota-onalik huquqidan mahrum qilish tartibi
 
@@ -115,17 +127,19 @@ Agar sud ota-onalik huquqidan mahrum qilish haqidagi ishlarni ko‘rishda ota-on
 
 Sud ota-onalik huquqidan mahrum qilish haqidagi sudning hal qiluv qarori qonuniy kuchga kirgandan keyin **uch kun** ichida ushbu qarorning ko‘chirmasini bolaning tug‘ilganligi davlat tomonidan ro‘yxatga olingan fuqarolik holati dalolatnomalarini qayd etish organiga yuborishi **shart**.
 
+> Izoh (qonun matni emas): Mahrum qilish faqat sudda. Ishda prokuror va vasiylik organi qatnashadi. Eslab qolish: 79 sabab, 80 tartib, 81 oqibat, 82 tiklash.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 71 | Ota va ona teng huquqli | 71 — teng ota-ona |
-| 72 | Voyaga yetmagan ota-onaning huquqlari |  |
-| 73 | Tarbiyalash — huquq va burch | 73 — tarbiya |
-| 74 | Bolalarning huquq va manfaatlarini himoya qilish bo‘yicha ota-onaning huquq va majburiyatlari |  |
-| 75 | Ota-onalik huquqini amalga oshirish |  |
-| 76 | Boladan alohida yashayotgan ota(ona)ning ota-onalik huquqini amalga oshirishi |  |
-| 77 | Bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlarning bola bilan ko‘rishib turish huquqi |  |
-| 78 | Ota-onalik huquqini himoya qilish |  |
-| 79 | Ota-onalik huquqidan mahrum qilish | 79 — eng og‘ir chora |
-| 80 | Ota-onalik huquqidan mahrum qilish tartibi |  |
+| 71 | Ota-ona huquq va majburiyatlarining tengligi | 71 — teng ota-ona |
+| 72 | Voyaga yetmagan ota-onaning huquqlari | 72 — yosh ota-ona, 16 yosh |
+| 73 | Ota-onaning bolalarga ta’lim-tarbiya berishga oid huquq va majburiyatlari | 73 — tarbiya |
+| 74 | Bolalarning huquq va manfaatlarini himoya qilish bo‘yicha ota-onaning huquq va majburiyatlari | 73 — tarbiya, 74 — himoya |
+| 75 | Ota-onalik huquqini amalga oshirish | Avval bola manfaati |
+| 76 | Boladan alohida yashayotgan ota(ona)ning ota-onalik huquqini amalga oshirishi | 76 — ajrashgan ota ham ota |
+| 77 | Bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlarning bola bilan ko‘rishib turish huquqi | 76 — ota-ona, 77 — bobo-buvi |
+| 78 | Ota-onalik huquqini himoya qilish | 78 — bolamni qaytar |
+| 79 | Ota-onalik huquqidan mahrum qilish | 79 sabab, 80 tartib, 81 oqibat, 82 tiklash |
+| 80 | Ota-onalik huquqidan mahrum qilish tartibi | 79 sabab, 80 tartib, 81 oqibat, 82 tiklash |

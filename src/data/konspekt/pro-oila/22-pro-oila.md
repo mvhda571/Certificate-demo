@@ -21,7 +21,7 @@ Farzandlikka olish to‘g‘risidagi ishlar O‘zbekiston Respublikasi Fuqarolik
 
 Aka-ukalar va opa-singillarni turli shaxslar tomonidan farzandlikka olishga **yo‘l qo‘yilmaydi**, farzandlikka olish bolalarning eng ustun manfaatlariga muvofiq kelgan hollar bundan mustasno.
 
-> Izoh (qonun matni emas): Farzandlikka olish: faqat voyaga yetmaganlar. Eslab qolish: 151 — yangi oila.
+> Izoh (qonun matni emas): Farzandlikka faqat voyaga yetmaganlar va faqat ularning manfaati uchun olinadi. Qarorni sud chiqaradi. Eslab qolish: 151 — yangi oila.
 
 ## 152-modda. Farzandlikka olishi mumkin bo‘lgan shaxslar
 
@@ -49,6 +49,8 @@ Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni farzandlikk
 
 Farzandlikka oluvchilar va farzandlikka olinuvchilar yoshidagi farq **o‘n besh yoshdan** kam bo‘lmasligi **shart**, bundan o‘gay ota va o‘gay ona yoxud farzandlikka olinuvchining yaqin qarindoshlari tomonidan farzandlikka olish hollari mustasno.
 
+> Izoh (qonun matni emas): Voyaga yetgan fuqaro farzandlikka oladi. Ota-onalik huquqidan mahrum bo‘lganlar, layoqatsizlar va boshqa sanalganlar ololmaydi. Eslab qolish: 152 — kim oladi.
+
 ## 153-modda. Farzandlikka olishni sir saqlash
 
 Farzandlikka olishni sir saqlash qonun bilan himoya qilinadi.
@@ -56,6 +58,8 @@ Farzandlikka olishni sir saqlash qonun bilan himoya qilinadi.
 Fuqarolik holati dalolatnomalarini qayd etish daftaridagi va boshqa hujjatlardagi farzandlikka oluvchilar farzandlikka olinganlarning ota-onasi emasligini bildiradigan mazmundagi yozuvlar bilan tanishtirish, bu yozuvlardan ko‘chirmalar va boshqa ma’lumotlarni farzandlikka oluvchilarning roziligisiz, agar ular vafot etgan bo‘lsa, vasiylik va homiylik organining roziligisiz berish **taqiqlanadi**.
 
 Farzandlikka oluvchining yoki vasiylik va homiylik organining erkiga hilof ravishda farzandlikka olish sirini oshkor qilgan shaxslar qonun bilan belgilangan javobgarlikka tortiladilar.
+
+> Izoh (qonun matni emas): Farzandlikka olish siri qonun bilan himoyalanadi. Eslab qolish: 153 — sir.
 
 ## 154-modda. Farzandlikka olishda ustunlik huquqiga ega bo‘lgan shaxslar
 
@@ -73,15 +77,21 @@ O‘zbekiston Respublikasi fuqarolari;
 
 kasallik, baxtsiz hodisa oqibatida farzandlaridan ajralgan shaxslar.
 
+> Izoh (qonun matni emas): Ustunlik: qarindoshlar, bola oilasida yashayotganlar, aka-ukani ajratmay oladiganlar, o‘gay ota-ona. Eslab qolish: Avval o‘ziniki.
+
 ## 155-modda. Farzandlikka olinayotgan bolaning farzandlikka olinishiga roziligi
 
 **O‘n yoshga** to‘lgan bolani farzandlikka olish uchun uning roziligi talab qilinadi.
 
 Farzandlikka olishda bolaning roziligi vasiylik va homiylik organlari yoki sud tomonidan farzandlikka olish to‘g‘risidagi ish ko‘rib chiqilayotganda aniqlanadi.
 
+> Izoh (qonun matni emas): 10 yoshga to‘lgan bolani farzandlikka olish uchun uning roziligi kerak. Eslab qolish: 155 — 10 yosh.
+
 ## 156-modda. Bolaning roziligisiz farzandlikka olish
 
 Agar bola farzandlikka oluvchilarning oilasida tarbiyalanayotgan bo‘lsa va ularni o‘z ota-onasi deb e’tirof etsa, farzandlikka olish farzandlikka olinayotgan bolaning roziligisiz amalga oshirilishi mumkin.
+
+> Izoh (qonun matni emas): Bola shu oilada yashab, ularni ota-onam deb bilsa, roziligisiz ham olinadi. Eslab qolish: Siri ochilmasin deb.
 
 ## 157-modda. Farzandlikka oluvchining eri (xotini)ning bolani farzandlikka olishga roziligi
 
@@ -89,9 +99,13 @@ Agar bola er-xotinning har ikkalasi tomonidan farzandlikka olinmayotgan bo‘lsa
 
 Agar er-xotin oilaviy munosabatlarni tugatgan, **bir yildan** ortiq birga yashamayotgan bo‘lsalar va er (xotin)ning turar joyi noma’lum bo‘lsa, farzandlikka olishda uning roziligi talab qilinmaydi.
 
+> Izoh (qonun matni emas): Faqat er yoki xotin olayotgan bo‘lsa, ikkinchisining roziligi kerak. Bir yildan ortiq birga yashamagan va qayerdaligi noma’lum bo‘lsa, kerak emas. Eslab qolish: 157 — juftining roziligi.
+
 ## 158-modda. Vasiylik yoki homiylikdagi bolani farzandlikka olish
 
 Vasiylik yoki homiylikdagi bolani farzandlikka olish, agar uning ota-onasidan rozilik talab qilinmaydigan bo‘lsa, vasiy yoki homiyning roziligi bilan amalga oshiriladi.
+
+> Izoh (qonun matni emas): Vasiylikdagi bolani olish uchun vasiy yoki homiyning roziligi kerak, agar ota-ona roziligi talab qilinmasa. Eslab qolish: 158 — vasiy rozi.
 
 ## 159-modda. Ota-onaning bolaning farzandlikka olinishiga roziligi
 
@@ -102,6 +116,8 @@ Ota-ona bolaning muayyan bir shaxs (shaxslar) tomonidan farzandlikka olinishiga 
 Ota-onaning bolaning farzandlikka olinishiga roziligi notarial tasdiqlangan yoki ota-ona qaramog‘idan mahrum bo‘lgan bola joylashgan muassasa rahbari tomonidan yoki farzandlikka olish amalga oshirilayotgan joydagi yoxud ota-ona doimiy yashash yoki vaqtincha turgan joyi bo‘yicha ro‘yxatdan o‘tgan joydagi vasiylik va homiylik organi tomonidan tasdiqlangan arizada bayon etilgan bo‘lishi kerak, shuningdek farzandlikka olish to‘g‘risida ish yuritilayotganda bevosita sudda bayon etilishi mumkin.
 
 Sud tomonidan farzandlikka olish to‘g‘risidagi hal qiluv qarori chiqarilguniga qadar ota-ona bolaning farzandlikka olinishiga bergan roziligini qaytarib olishga **haqli**.
+
+> Izoh (qonun matni emas): Farzandlikka olish uchun bolaning ota-onasi rozi bo‘lishi kerak. Eslab qolish: 159 — rozilik bor, 160 — roziliksiz.
 
 ## 160-modda. Ota-onaning roziligisiz farzandlikka olish
 
@@ -115,17 +131,19 @@ ota-ona muomalaga layoqatsiz, bedarak yo‘qolgan deb topilgan yoki vafot etgan 
 
 ota-ona **bir yildan** ortiq muddat davomida bolalar yoki davolash muassasalaridagi bolasidan uzrli sabablarsiz xabar olmagan bo‘lsa, ota-onaning roziligisiz amalga oshiriladi.
 
+> Izoh (qonun matni emas): Ota-ona noma’lum, huquqidan mahrum, layoqatsiz, bedarak yoki 1 yildan ortiq bolasiga uzrsiz qaramagan bo‘lsa, roziligi kerak emas. Eslab qolish: 159 — rozilik bor, 160 — roziliksiz.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 151 | Farzandlikka olish: faqat voyaga yetmaganlar | 151 — yangi oila |
-| 152 | Farzandlikka olishi mumkin bo‘lgan shaxslar |  |
-| 153 | Farzandlikka olishni sir saqlash |  |
-| 154 | Farzandlikka olishda ustunlik huquqiga ega bo‘lgan shaxslar |  |
-| 155 | Farzandlikka olinayotgan bolaning farzandlikka olinishiga roziligi |  |
-| 156 | Bolaning roziligisiz farzandlikka olish |  |
-| 157 | Farzandlikka oluvchining eri (xotini)ning bolani farzandlikka olishga roziligi |  |
-| 158 | Vasiylik yoki homiylikdagi bolani farzandlikka olish |  |
-| 159 | Ota-onaning bolaning farzandlikka olinishiga roziligi |  |
-| 160 | Ota-onaning roziligisiz farzandlikka olish |  |
+| 151 | Farzandlikka olish | 151 — yangi oila |
+| 152 | Farzandlikka olishi mumkin bo‘lgan shaxslar | 152 — kim oladi |
+| 153 | Farzandlikka olishni sir saqlash | 153 — sir |
+| 154 | Farzandlikka olishda ustunlik huquqiga ega bo‘lgan shaxslar | Avval o‘ziniki |
+| 155 | Farzandlikka olinayotgan bolaning farzandlikka olinishiga roziligi | 155 — 10 yosh |
+| 156 | Bolaning roziligisiz farzandlikka olish | Siri ochilmasin deb |
+| 157 | Farzandlikka oluvchining eri (xotini)ning bolani farzandlikka olishga roziligi | 157 — juftining roziligi |
+| 158 | Vasiylik yoki homiylikdagi bolani farzandlikka olish | 158 — vasiy rozi |
+| 159 | Ota-onaning bolaning farzandlikka olinishiga roziligi | 159 — rozilik bor, 160 — roziliksiz |
+| 160 | Ota-onaning roziligisiz farzandlikka olish | 159 — rozilik bor, 160 — roziliksiz |

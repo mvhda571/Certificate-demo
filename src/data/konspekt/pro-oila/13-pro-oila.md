@@ -25,6 +25,8 @@ Bolani ota yoki onasiga berishning imkoniyati bo‘lmagan yoki ota-onaning har i
 
 Ota-ona (ulardan biri) ota-onalik huquqidan mahrum qilinganda bolani farzandlikka olishga ota-ona (ulardan biri) ota-onalik huquqidan mahrum qilinganligi to‘g‘risidagi sudning hal qiluv qarori chiqarilgan kundan keyin kamida **olti oy** o‘tgach yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Mahrum bo‘lgan ota-ona bolaga oid huquqlari va nafaqalarini yo‘qotadi, lekin bolani ta’minlash majburiyati qoladi. Eslab qolish: Huquq ketadi, aliment qoladi.
+
 ## 82-modda. Ota-onalik huquqini tiklash
 
 Ota-ona (ulardan biri) o‘z xulq-atvorini, turmush tarzini va (yoki) bola tarbiyasiga bo‘lgan munosabatini o‘zgartirgan hollarda ota-onalik huquqi tiklanishi mumkin.
@@ -38,6 +40,8 @@ Agar ota-onalik huquqining tiklanishi bolaning eng ustun manfaatlariga zid bo‘
 **O‘n yoshga** to‘lgan bolaga nisbatan ota-onalik huquqining tiklanishiga faqat uning roziligi bilan yo‘l qo‘yiladi.
 
 Bola farzandlikka olingan va farzandlikka olish bekor qilinmagan bo‘lsa, ota-onalik huquqini tiklashga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Ota-ona o‘zgarsa, sud huquqini tiklashi mumkin. 10 yoshga to‘lgan bolaning roziligi kerak. Eslab qolish: 79 sabab, 80 tartib, 81 oqibat, 82 tiklash.
 
 ## 83-modda. Ota-onalik huquqining cheklanishi
 
@@ -53,6 +57,8 @@ Ota-onalik huquqini cheklash to‘g‘risidagi ishlar prokuror hamda vasiylik va
 
 Ota-onalik huquqini cheklash to‘g‘risidagi ishlarni ko‘rishda sud ota-onadan (ularning biridan) bolaning ta’minoti uchun aliment undirish masalasini hal qiladi.
 
+> Izoh (qonun matni emas): Sud bola uchun xavf bo‘lsa, ota-onani mahrum qilmay turib, bolani undan olishi (huquqini cheklashi) mumkin. Eslab qolish: 79 — mahrum, 83 — cheklov.
+
 ## 84-modda. Ota-onalik huquqini cheklash oqibatlari
 
 Ota-onalik huquqi cheklangan ota-ona bolani shaxsan tarbiyalash huquqidan, shuningdek bolali fuqarolar uchun qonunchilikda belgilangan imtiyozlar va nafaqalar olish huquqidan mahrum bo‘ladi.
@@ -63,9 +69,13 @@ Ota-onasi (ulardan biri)ning o‘ziga nisbatan ota-onalik huquqi cheklangan bola
 
 Ota-ona ikkalasining ota-onalik huquqi cheklangan taqdirda bola vasiylik va homiylik organi qaramog‘iga olib beriladi.
 
+> Izoh (qonun matni emas): Huquqi cheklangan ota-ona bolani shaxsan tarbiyalamaydi, nafaqa olmaydi, lekin aliment to‘laydi. Eslab qolish: Cheklov ham alimentdan qutqarmaydi.
+
 ## 85-modda. Bolaning sud tomonidan ota-onalik huquqi cheklangan ota-ona bilan ko‘rishishi
 
 Sud tomonidan ota-onalik huquqi cheklangan ota-onaning bolasi bilan ko‘rishishi unga salbiy ta’sir ko‘rsatmasa, bola bilan ko‘rishishga ruxsat berilishi mumkin. Ota-onaning bola bilan ko‘rishishiga vasiylik va homiylik organining roziligi bilan yoxud vasiy (homiy)ning, bolaning tutingan ota-onasi yoki bola turgan muassasa ma’muriyatining roziligi bilan yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Bolaga yomon ta’sir qilmasa, huquqi cheklangan ota-onaga bola bilan ko‘rishishga ruxsat beriladi. Eslab qolish: 85 — ko‘rishish mumkin.
 
 ## 86-modda. Ota-onalik huquqi cheklanishini bekor qilish
 
@@ -73,17 +83,23 @@ Agar ota-ona (ulardan biri)ning ota-onalik huquqlari cheklanishiga asos bo‘lga
 
 Agar bolani ota-onasiga (ularning biriga) qaytarish uning eng ustun manfaatlariga zid bo‘lsa, sud bolaning fikrini hisobga olib, da’voni qanoatlantirishni rad qilishga **haqlidir**.
 
+> Izoh (qonun matni emas): Cheklovga sabab bo‘lgan holat tugasa, sud bolani ota-onaga qaytarishi mumkin. Eslab qolish: 83 oldi, 86 qaytardi.
+
 ## 87-modda. Bolaning hayoti yoki sog‘lig‘i bevosita xavf ostida qolganda bolani olish
 
 Bolaning hayoti va sog‘lig‘i bevosita xavf ostida qolganda vasiylik va homiylik organi bolani ota-onadan (ularning biridan) yoki bolani o‘z qaramog‘iga olgan boshqa shaxslardan zudlik bilan olishga **haqlidir**. Bolani zudlik bilan olish fuqarolar o‘zini o‘zi boshqarish organining tegishli hujjatiga asosan amalga oshiriladi.
 
 Bola olinganda vasiylik va homiylik organi tezda prokurorga xabar berishi, bolani vaqtincha muayyan yerga joylashtirishi va fuqarolar o‘zini o‘zi boshqarish organi bolani olish to‘g‘risida hujjat qabul qilganidan keyin **yetti kun** ichida ota-onani ota-onalik huquqidan mahrum qilish yoki ularning ota-onalik huquqini cheklash to‘g‘risida sudga da’vo bilan murojaat etishi **shart**.
 
+> Izoh (qonun matni emas): Bolaning hayoti yoki sog‘lig‘i bevosita xavfda bo‘lsa, vasiylik organi uni zudlik bilan oladi. Eslab qolish: 87 — shoshilinch.
+
 ## 88-modda. Sudda bolalar tarbiyasi bilan bog‘liq nizolarni ko‘rishda vasiylik va homiylik organining ishtiroki
 
 Sud tomonidan bolalar tarbiyasi bilan bog‘liq nizolar ko‘rilayotganda, bolaning himoyasi uchun kim da’vo taqdim qilganligidan qat’i nazar, ishda ishtirok etish uchun vasiylik va homiylik organi jalb qilinishi kerak.
 
 Vasiylik va homiylik organi bolaning hamda uni o‘z tarbiyasiga berishni talab qilayotgan shaxs (shaxslar)ning turmush sharoitlarini tekshirishi va tekshirish natijalarini hamda unga asoslangan nizo mohiyatiga oid xulosasini sudga taqdim qilishi **shart**.
+
+> Izoh (qonun matni emas): Bola tarbiyasi haqidagi sud ishida vasiylik organi albatta qatnashadi. Eslab qolish: Bola ishi — vasiylik organi bor.
 
 ## 89-modda. Bolalarni tarbiyalash bilan bog‘liq ishlar bo‘yicha sudning hal qiluv qarorlarini ijro etish
 
@@ -95,16 +111,18 @@ Bolani olish va uni boshqa shaxs (shaxslar)ga berish bilan bog‘liq sudning hal
 
 Sudning bolani olish to‘g‘risidagi hal qiluv qarorini bolaning eng ustun manfaatlariga zarar yetkazilmagan tarzda ijro etishning imkoni bo‘lmaganda, bola sudning ajrimiga ko‘ra tarbiyalash muassasasiga, davolash muassasasiga, aholini ijtimoiy himoyalash muassasasiga yoki shunga o‘xshash boshqa muassasaga vaqtincha joylashtirilishi mumkin.
 
+> Izoh (qonun matni emas): Bola haqidagi sud qarorini davlat ijrochisi bajaradi. Xalaqit bergan ota-onaga chora ko‘riladi. Eslab qolish: 89 — ijrochi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 81 | Ota-onalik huquqidan mahrum qilish oqibatlari |
-| 82 | Ota-onalik huquqini tiklash |
-| 83 | Ota-onalik huquqining cheklanishi |
-| 84 | Ota-onalik huquqini cheklash oqibatlari |
-| 85 | Bolaning sud tomonidan ota-onalik huquqi cheklangan ota-ona bilan ko‘rishishi |
-| 86 | Ota-onalik huquqi cheklanishini bekor qilish |
-| 87 | Bolaning hayoti yoki sog‘lig‘i bevosita xavf ostida qolganda bolani olish |
-| 88 | Sudda bolalar tarbiyasi bilan bog‘liq nizolarni ko‘rishda vasiylik va homiylik organining ishtiroki |
-| 89 | Bolalarni tarbiyalash bilan bog‘liq ishlar bo‘yicha sudning hal qiluv qarorlarini ijro etish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 81 | Ota-onalik huquqidan mahrum qilish oqibatlari | Huquq ketadi, aliment qoladi |
+| 82 | Ota-onalik huquqini tiklash | 79 sabab, 80 tartib, 81 oqibat, 82 tiklash |
+| 83 | Ota-onalik huquqining cheklanishi | 79 — mahrum, 83 — cheklov |
+| 84 | Ota-onalik huquqini cheklash oqibatlari | Cheklov ham alimentdan qutqarmaydi |
+| 85 | Bolaning sud tomonidan ota-onalik huquqi cheklangan ota-ona bilan ko‘rishishi | 85 — ko‘rishish mumkin |
+| 86 | Ota-onalik huquqi cheklanishini bekor qilish | 83 oldi, 86 qaytardi |
+| 87 | Bolaning hayoti yoki sog‘lig‘i bevosita xavf ostida qolganda bolani olish | 87 — shoshilinch |
+| 88 | Sudda bolalar tarbiyasi bilan bog‘liq nizolarni ko‘rishda vasiylik va homiylik organining ishtiroki | Bola ishi — vasiylik organi bor |
+| 89 | Bolalarni tarbiyalash bilan bog‘liq ishlar bo‘yicha sudning hal qiluv qarorlarini ijro etish | 89 — ijrochi |

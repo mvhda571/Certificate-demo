@@ -21,6 +21,8 @@ soxta nikoh tuzilganda, ya’ni er-xotin yoki ulardan biri oila qurish maqsadini
 
 nikohlanuvchi shaxslardan biri tanosil kasalligi yoki odamning immunitet tanqisligi virusi (OIV kasalligi) borligini ikkinchisidan yashirganda, agar ikkinchisi sudga shunday talab bilan murojaat etsa.
 
+> Izoh (qonun matni emas): Nikoh haqiqiy emas: rozilik, yosh yoki to‘siq qoidalari buzilsa, soxta tuzilsa, tanosil kasalligi yoki OIV yashirilsa. Eslab qolish: Buzilgan – soxta – yashirilgan.
+
 ## 50-modda. Nikohni haqiqiy emas deb topish tartibi
 
 Nikohni **haqiqiy emas** deb topish faqat sud tartibida amalga oshiriladi.
@@ -29,7 +31,7 @@ Nikohni **haqiqiy emas** deb topish haqida sudning qonuniy kuchga kirgan hal qil
 
 Nikohni **haqiqiy emas** deb topish haqida sud chiqargan hal qiluv qarori qonuniy kuchga kirgach, **o‘n kun** ichida undan ko‘chirma nikoh tuzilganligi ro‘yxatga olingan joydagi fuqarolik holati dalolatnomalarini qayd etish organiga yuboriladi.
 
-> Izoh (qonun matni emas): Nikohni haqiqiy emas deb faqat sud topadi. Eslab qolish: 50 — sud.
+> Izoh (qonun matni emas): Nikohni haqiqiy emas deb faqat sud topadi. Sud 10 kun ichida FHDYga ko‘chirma yuboradi. Eslab qolish: 50 — sud.
 
 ## 51-modda. Nikoh yoshiga yetmagan shaxs bilan tuzilgan nikohni haqiqiy emas deb topish
 
@@ -38,6 +40,8 @@ Nikoh yoshiga yetmagan shaxs bilan tuzilgan nikoh hali nikoh yoshiga yetmay niko
 Ish sudda hal qilinish paytigacha er yoki xotin nikoh yoshiga yetgan bo‘lsa, nikoh faqat uning talabi bilan **haqiqiy emas** deb topilishi mumkin.
 
 Er-xotindan biri nikoh yoshiga yetmaganligi tufayli nikohni **haqiqiy emas** deb topish to‘g‘risidagi ish, agar er-xotin (ulardan biri) ish sudda ko‘rilayotgan paytda nikoh yoshiga yetmagan bo‘lsa, vasiylik va homiylik organining ishtirokida ko‘rib chiqiladi.
+
+> Izoh (qonun matni emas): Yoshi yetmagan bilan tuzilgan nikoh uning manfaati talab qilsa, haqiqiy emas deb topilishi mumkin. Eslab qolish: 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta.
 
 ## 52-modda. Nikoh tuzishga monelik qiladigan holatlar mavjud bo‘lganda tuzilgan nikohni haqiqiy emas deb topish
 
@@ -49,9 +53,13 @@ Ushbu Kodeksning 16-moddasida ko‘rsatilgan asoslar bo‘yicha nikohni **haqiqi
 
 Muomalaga layoqatsiz deb topilgan shaxs bilan tuzilgan nikohni **haqiqiy emas** deb topish to‘g‘risidagi ishni sud vasiylik va homiylik organining ishtirokida ko‘rib chiqadi.
 
+> Izoh (qonun matni emas): 16-moddadagi to‘siq bo‘lsa, nikoh haqiqiy emas. To‘siq tugagan bo‘lsa, sud nikohni shu paytdan haqiqiy deb topishi mumkin. Eslab qolish: 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta.
+
 ## 53-modda. Majburlab tuzilgan nikohni haqiqiy emas deb topish
 
 Majburlab tuzilgan nikoh jabrlanuvchi (uning qonuniy vakillari) yoki prokurorning arizasi bo‘yicha **haqiqiy emas** deb topilishi mumkin.
+
+> Izoh (qonun matni emas): Majburlab tuzilgan nikoh jabrlanuvchi yoki prokuror arizasi bilan haqiqiy emas deb topilishi mumkin. Eslab qolish: 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta.
 
 ## 54-modda. Soxta nikohni haqiqiy emas deb topish
 
@@ -59,9 +67,13 @@ Er-xotin soxta nikoh qayd qildirgan va oila qurmagan bo‘lsalar, nikoh **haqiqi
 
 Soxta nikohni **haqiqiy emas** deb topishni prokuror talab qilishga **haqli**, er (xotin) oila qurish maqsadisiz nikohga kirgan hollarda esa, bunday talab xotin (er) tomonidan ham qo‘yilishi mumkin.
 
+> Izoh (qonun matni emas): Oila qurish niyatisiz tuzilgan soxta nikoh haqiqiy emas deb topilishi mumkin. Buni prokuror yoki aldangan tomon talab qiladi. Eslab qolish: 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta.
+
 ## 55-modda. Nikohni haqiqiy emas deb hisoblash vaqti
 
 Sud tomonidan **haqiqiy emas** deb topilgan nikoh tuzilgan vaqtidan boshlab **haqiqiy emas** **deb hisoblanadi**.
+
+> Izoh (qonun matni emas): Haqiqiy emas deb topilgan nikoh tuzilgan kunidan boshlab yo‘q hisoblanadi. Eslab qolish: Boshidan bo‘lmagandek.
 
 ## 56-modda. Nikohni haqiqiy emas deb topish oqibatlari
 
@@ -77,15 +89,17 @@ Insofli er (xotin) o‘ziga yetkazilgan moddiy va ma’naviy zararni qoplashni f
 
 Insofli er (xotin) nikoh **haqiqiy emas** deb topilganda, nikoh tuzish davlat ro‘yxatiga olingan vaqtda tanlagan familiyasini saqlab qolishga **haqlidir**.
 
+> Izoh (qonun matni emas): Bunday nikoh er-xotinlik huquqlarini bermaydi, lekin undan tug‘ilgan bolalarning huquqiga ta’sir qilmaydi. Eslab qolish: Nikoh yo‘q, bola huquqi bor.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 49 | Nikohni haqiqiy emas deb topish asoslari |  |
-| 50 | Nikohni haqiqiy emas deb faqat sud topadi | 50 — sud |
-| 51 | Nikoh yoshiga yetmagan shaxs bilan tuzilgan nikohni haqiqiy emas deb topish |  |
-| 52 | Nikoh tuzishga monelik qiladigan holatlar mavjud bo‘lganda tuzilgan nikohni haqiqiy emas deb topish |  |
-| 53 | Majburlab tuzilgan nikohni haqiqiy emas deb topish |  |
-| 54 | Soxta nikohni haqiqiy emas deb topish |  |
-| 55 | Nikohni haqiqiy emas deb hisoblash vaqti |  |
-| 56 | Nikohni haqiqiy emas deb topish oqibatlari |  |
+| 49 | Nikohni haqiqiy emas deb topish asoslari | Buzilgan – soxta – yashirilgan |
+| 50 | Nikohni haqiqiy emas deb topish tartibi | 50 — sud |
+| 51 | Nikoh yoshiga yetmagan shaxs bilan tuzilgan nikohni haqiqiy emas deb topish | 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta |
+| 52 | Nikoh tuzishga monelik qiladigan holatlar mavjud bo‘lganda tuzilgan nikohni haqiqiy emas deb topish | 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta |
+| 53 | Majburlab tuzilgan nikohni haqiqiy emas deb topish | 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta |
+| 54 | Soxta nikohni haqiqiy emas deb topish | 51 — yosh, 52 — to‘siq, 53 — majburlash, 54 — soxta |
+| 55 | Nikohni haqiqiy emas deb hisoblash vaqti | Boshidan bo‘lmagandek |
+| 56 | Nikohni haqiqiy emas deb topish oqibatlari | Nikoh yo‘q, bola huquqi bor |

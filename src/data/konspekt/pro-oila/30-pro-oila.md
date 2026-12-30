@@ -23,18 +23,24 @@ O‘lim sodir bo‘lganligi haqidagi ariza o‘lim sodir bo‘lgan kuni yoki mur
 
 O‘limni fuqarolik holati dalolatnomalarini yozish organlarida qayd etmasdan marhumni dafn qilish **taqiqlanadi**.
 
+> Izoh (qonun matni emas): O‘limni istalgan FHDY qayd etadi. Ariza o‘sha kuni yoki 3 kundan kechiktirmay beriladi. Eslab qolish: 223 — 3 kun.
+
 ## 224-modda. O‘limni qayd etishning alohida hollari
 
 Shaxsi aniqlanmaganlarning o‘limini qayd etish davlat sog‘liqni saqlash tizimi tibbiy muassasasining xabariga asosan shu muassasa joylashgan yerdagi fuqarolik holati dalolatnomalarini yozish organi tomonidan amalga oshiriladi. Bu hollarda o‘lim haqidagi guvohnoma marhumning shaxsi aniqlangandan keyingina beriladi.
+
+> Izoh (qonun matni emas): Shaxsi noma’lum marhumni shifoxona xabari bilan qayd etiladi, guvohnoma shaxsi aniqlangach beriladi. Eslab qolish: 224 — noma’lum shaxs.
 
 ## 225-modda. O‘limni qayd etishda taqdim etiladigan hujjatlar
 
 O‘limni qayd etish uchun fuqarolik holati dalolatnomalarini yozish organiga o‘lim haqidagi tibbiy ma’lumotnoma yoki fuqaroni vafot etgan deb e’lon qilish haqidagi sudning hal qiluv qarori taqdim etilishi zarur.
 
+> Izoh (qonun matni emas): O‘limni qayd etish uchun tibbiy ma’lumotnoma yoki sud qarori kerak. Eslab qolish: 225 — hujjat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 223 | O‘limni qayd etish tartibi |
-| 224 | O‘limni qayd etishning alohida hollari |
-| 225 | O‘limni qayd etishda taqdim etiladigan hujjatlar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 223 | O‘limni qayd etish tartibi | 223 — 3 kun |
+| 224 | O‘limni qayd etishning alohida hollari | 224 — noma’lum shaxs |
+| 225 | O‘limni qayd etishda taqdim etiladigan hujjatlar | 225 — hujjat |

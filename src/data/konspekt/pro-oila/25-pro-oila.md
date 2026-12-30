@@ -25,6 +25,8 @@ Bolalarni tutingan (foster) oilaga berish ularning xohishini hisobga olgan holda
 
 Bolalarni tutingan (foster) oilaga berish tartibi va shartlari qonunchilik bilan belgilanadi.
 
+> Izoh (qonun matni emas): Yetim va qarovsiz bolalar tutingan (foster) oilaga berilishi mumkin. Eslab qolish: 194 — foster oila.
+
 ## 195-modda. Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnoma
 
 Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnoma vasiylik va homiylik organlari bilan tutingan ota-ona o‘rtasida tuziladi.
@@ -37,11 +39,15 @@ Bolalarni oilaga tarbiyaga (patronat) olgan shaxslarga oilaga tarbiyaga olingan 
 
 Bolalarga oilaga yaqin muhitda g‘amxo‘rlik ko‘rsatishning boshqa shaklida har bir tarbiyalanuvchining yashash xarajatlari hamda parvarish qilinishi uchun tutingan ota-onaga to‘lanadigan mablag‘lar qonunchilik hujjatlariga muvofiq to‘lanadi.
 
+> Izoh (qonun matni emas): Tutingan oila bilan vasiylik organi shartnoma tuzadi: ta’minot, tarbiya, huquq va majburiyatlar. Eslab qolish: 195 tuzildi, 196 bekor bo‘ldi.
+
 ## 196-modda. Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnomani bekor qilish
 
 Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnoma uzrli sabablar (kasalligi, oilaviy yoki mulkiy mavqeyining o‘zgarishi, tarbiyasidagi bolalar bilan o‘zaro bir-birini tushunmaslik va boshqa sabablar) mavjud bo‘lsa, bolalarning tutingan ota-onasi tashabbusi bilan, shuningdek vasiylik va homiylik organlarining tashabbusi bilan yoki bola ota-onasiga qaytarilgan yoxud bola farzandlikka olingan taqdirda muddatidan ilgari bekor qilinishi mumkin.
 
 Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnomani bekor qilishga oid nizolar sud tartibida hal qilinadi.
+
+> Izoh (qonun matni emas): Shartnoma uzrli sabab bilan tutingan ota-ona yoki vasiylik organi tashabbusi bilan bekor qilinadi. Eslab qolish: 195 tuzildi, 196 bekor bo‘ldi.
 
 ## 197-modda. Tutingan (foster) oilaga olingan bolalarning huquqlari
 
@@ -57,6 +63,8 @@ Tutingan (foster) oilaga berilgan bolalar o‘z huquq va manfaatlarini himoya qi
 
 Bolaning manfaatlariga taalluqli har qanday masala hal qilinayotganda bola o‘z fikrini erkin ifoda etishga **haqli**.
 
+> Izoh (qonun matni emas): Tutingan oiladagi bola aliment, pensiya, nafaqa va uy-joy huquqini saqlab qoladi. Eslab qolish: Bolaning haqi o‘zida.
+
 ## 198-modda. Tutingan ota-ona
 
 Voyaga yetgan har ikki jinsdagi shaxslar tutingan ota-ona bo‘lishi mumkin, bundan ushbu Kodeks 152-moddasi birinchi qismining ikkinchi — o‘ninchi xatboshilarida nazarda tutilgan shaxslar mustasno.
@@ -67,22 +75,28 @@ Tutingan ota-onalarni tanlash vasiylik va homiylik organlari tomonidan amalga os
 
 Tutingan ota-ona tarbiyaga olingan bolaga nisbatan qonunchilik hujjatlariga muvofiq huquq va majburiyatlarga ega bo‘ladi.
 
+> Izoh (qonun matni emas): Voyaga yetgan erkak va ayol tutingan ota-ona bo‘la oladi, 152-moddadagi istisnolardan tashqari. Eslab qolish: 198 — kim bo‘ladi.
+
 ## 199-modda. Bolalarni tutingan (foster) oilaga olgan shaxslarning javobgarligi
 
 Bolalarni tutingan (foster) oilaga olgan shaxslar o‘z huquqlaridan g‘arazgo‘ylik yoki boshqa past niyatlarda, tarbiyasidagi bolalarga zarar keltirgan holda foydalansalar, shuningdek ularni nazoratsiz hamda zarur moddiy yordamsiz qoldirsalar, vasiylik va homiylik organi bolalarni tutingan (foster) oilaga olgan shaxslarni qonunda belgilangan tartibda javobgarlikka tortish masalasini qo‘zg‘atishga **haqli**.
+
+> Izoh (qonun matni emas): Tutingan ota-ona huquqidan g‘araz bilan foydalansa yoki bolani qarovsiz qoldirsa, chetlatiladi va javob beradi. Eslab qolish: 199 — javobgarlik.
 
 ## 200-modda. Tutingan (foster) oilaga berilgan bolalarning turmush sharoitlarini va ularning tarbiyalanishini kuzatib borish hamda monitoring qilish
 
 Vasiylik va homiylik organlari tutingan (foster) oilaga berilgan bolalarning turmush sharoitlarini va ularning tarbiyalanishini kuzatib boradi hamda monitoring qiladi.
 
+> Izoh (qonun matni emas): Vasiylik organi tutingan oiladagi bola sharoitini doim kuzatadi. Eslab qolish: 200 — nazorat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 194 | Tutingan (foster) oilaga beriladigan bolalar |
-| 195 | Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnoma |
-| 196 | Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnomani bekor qilish |
-| 197 | Tutingan (foster) oilaga olingan bolalarning huquqlari |
-| 198 | Tutingan ota-ona |
-| 199 | Bolalarni tutingan (foster) oilaga olgan shaxslarning javobgarligi |
-| 200 | Tutingan (foster) oilaga berilgan bolalarning turmush sharoitlarini va ularning tarbiyalanishini kuzatib borish hamda monitoring qilish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 194 | Tutingan (foster) oilaga beriladigan bolalar | 194 — foster oila |
+| 195 | Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnoma | 195 tuzildi, 196 bekor bo‘ldi |
+| 196 | Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnomani bekor qilish | 195 tuzildi, 196 bekor bo‘ldi |
+| 197 | Tutingan (foster) oilaga olingan bolalarning huquqlari | Bolaning haqi o‘zida |
+| 198 | Tutingan ota-ona | 198 — kim bo‘ladi |
+| 199 | Bolalarni tutingan (foster) oilaga olgan shaxslarning javobgarligi | 199 — javobgarlik |
+| 200 | Tutingan (foster) oilaga berilgan bolalarning turmush sharoitlarini va ularning tarbiyalanishini kuzatib borish hamda monitoring qilish | 200 — nazorat |
