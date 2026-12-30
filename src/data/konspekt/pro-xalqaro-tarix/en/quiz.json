@@ -1,0 +1,1124 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "What are the Amarna letters?",
+    "o": [
+     "A Chinese chronicle",
+     "Venetian reports",
+     "Diplomatic letters of the rulers of Egypt and the East",
+     "A collection of Roman laws"
+    ],
+    "a": 2,
+    "e": "Correct answer: Diplomatic letters of the rulers of Egypt and the East."
+   },
+   {
+    "q": "To which century does the Egyptian–Hittite treaty belong?",
+    "o": [
+     "XIII century BC",
+     "XV century",
+     "V century AD",
+     "I century BC"
+    ],
+    "a": 0,
+    "e": "Correct answer: XIII century BC."
+   },
+   {
+    "q": "Where did jus gentium take shape?",
+    "o": [
+     "In Egypt",
+     "In Venice",
+     "In China",
+     "In Rome"
+    ],
+    "a": 3,
+    "e": "Correct answer: In Rome."
+   },
+   {
+    "q": "Where did permanent ambassadors first appear?",
+    "o": [
+     "In Russia",
+     "In the Ottoman state",
+     "In England",
+     "In the Italian city-states"
+    ],
+    "a": 3,
+    "e": "Correct answer: In the Italian city-states."
+   },
+   {
+    "q": "Who was a proxenos?",
+    "o": [
+     "A citizen who acted as patron of foreigners",
+     "A priest",
+     "An army commander",
+     "A lawmaker"
+    ],
+    "a": 0,
+    "e": "Correct answer: A citizen who acted as patron of foreigners."
+   },
+   {
+    "q": "Which people were famous as trade intermediaries on the Silk Road?",
+    "o": [
+     "Sogdians",
+     "Etruscans",
+     "Normans",
+     "Phoenicians"
+    ],
+    "a": 0,
+    "e": "Correct answer: Sogdians."
+   },
+   {
+    "q": "Who was the ruler on the Egyptian side of the Egyptian–Hittite treaty?",
+    "o": [
+     "Khufu",
+     "Cleopatra",
+     "Tutankhamun",
+     "Ramesses II"
+    ],
+    "a": 3,
+    "e": "Correct answer: Ramesses II."
+   },
+   {
+    "q": "What kind of rule is the inviolability of an envoy?",
+    "o": [
+     "A very old custom",
+     "A novelty of the XX century",
+     "Only a European rule",
+     "Only a UN rule"
+    ],
+    "a": 0,
+    "e": "Correct answer: A very old custom."
+   },
+   {
+    "q": "How did an envoy work before permanent embassies?",
+    "o": [
+     "Traded",
+     "Went on one errand and came back",
+     "Lived there for life",
+     "Only wrote letters"
+    ],
+    "a": 1,
+    "e": "Correct answer: Went on one errand and came back."
+   },
+   {
+    "q": "What made Byzantine diplomacy distinctive?",
+    "o": [
+     "War alone",
+     "Trained envoys and splendid reception ceremonies",
+     "Sending no envoys at all",
+     "Piracy"
+    ],
+    "a": 1,
+    "e": "Correct answer: Trained envoys and splendid reception ceremonies."
+   }
+  ],
+  "2": [
+   {
+    "q": "What were the years of the Thirty Years' War?",
+    "o": [
+     "1789–1815",
+     "1700–1721",
+     "1618–1648",
+     "1756–1763"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1618–1648."
+   },
+   {
+    "q": "When was the Peace of Westphalia made?",
+    "o": [
+     "1648",
+     "1713",
+     "1815",
+     "1555"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1648."
+   },
+   {
+    "q": "Which state's independence was recognised in 1648?",
+    "o": [
+     "Poland",
+     "Holland",
+     "Greece",
+     "Belgium"
+    ],
+    "a": 1,
+    "e": "Correct answer: Holland."
+   },
+   {
+    "q": "What is the main idea of the Westphalian system?",
+    "o": [
+     "Unipolarity",
+     "A ban on colonialism",
+     "State sovereignty",
+     "World government"
+    ],
+    "a": 2,
+    "e": "Correct answer: State sovereignty."
+   },
+   {
+    "q": "In which year did Grotius's main work appear?",
+    "o": [
+     "1748",
+     "1513",
+     "1625",
+     "1648"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1625."
+   },
+   {
+    "q": "The year of the Peace of Utrecht?",
+    "o": [
+     "1815",
+     "1648",
+     "1763",
+     "1713"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1713."
+   },
+   {
+    "q": "Which religious movement was also recognised after Westphalia?",
+    "o": [
+     "Islam",
+     "Calvinism",
+     "Judaism",
+     "Buddhism"
+    ],
+    "a": 1,
+    "e": "Correct answer: Calvinism."
+   },
+   {
+    "q": "In which city was the peace signed?",
+    "o": [
+     "Locarno",
+     "Vienna",
+     "Versailles",
+     "Münster"
+    ],
+    "a": 3,
+    "e": "Correct answer: Münster."
+   },
+   {
+    "q": "What was new about the Congress of Westphalia?",
+    "o": [
+     "The method of multilateral negotiation",
+     "Nuclear control",
+     "Using the internet",
+     "A UN chairmanship"
+    ],
+    "a": 0,
+    "e": "Correct answer: The method of multilateral negotiation."
+   },
+   {
+    "q": "What do historians say about the idea of sovereignty?",
+    "o": [
+     "It arose only in the XX century",
+     "It never existed",
+     "It took shape gradually",
+     "It appeared in one day in 1648"
+    ],
+    "a": 2,
+    "e": "Correct answer: It took shape gradually."
+   }
+  ],
+  "3": [
+   {
+    "q": "What were the years of the Congress of Vienna?",
+    "o": [
+     "1878–1880",
+     "1848–1849",
+     "1789–1799",
+     "1814–1815"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1814–1815."
+   },
+   {
+    "q": "Which state did Metternich represent?",
+    "o": [
+     "Russia",
+     "France",
+     "Austria",
+     "Prussia"
+    ],
+    "a": 2,
+    "e": "Correct answer: Austria."
+   },
+   {
+    "q": "What does legitimism mean?",
+    "o": [
+     "Setting up a republic",
+     "Free trade",
+     "Restoring the lawful dynasty",
+     "Freeing colonies"
+    ],
+    "a": 2,
+    "e": "Correct answer: Restoring the lawful dynasty."
+   },
+   {
+    "q": "What did the 1815 regulations set?",
+    "o": [
+     "The ranks of ambassadors",
+     "A maritime border",
+     "A single currency",
+     "The form of a passport"
+    ],
+    "a": 0,
+    "e": "Correct answer: The ranks of ambassadors."
+   },
+   {
+    "q": "Which state did Castlereagh represent?",
+    "o": [
+     "Austria",
+     "Russia",
+     "Spain",
+     "Great Britain"
+    ],
+    "a": 3,
+    "e": "Correct answer: Great Britain."
+   },
+   {
+    "q": "After which wars was the Congress of Vienna held?",
+    "o": [
+     "The Napoleonic Wars",
+     "The First World War",
+     "The Crimean War",
+     "The Thirty Years' War"
+    ],
+    "a": 0,
+    "e": "Correct answer: The Napoleonic Wars."
+   },
+   {
+    "q": "What was Talleyrand's achievement?",
+    "o": [
+     "He introduced a new religion",
+     "He made defeated France an equal negotiator",
+     "He drew Russia into a war",
+     "He closed the congress"
+    ],
+    "a": 1,
+    "e": "Correct answer: He made defeated France an equal negotiator."
+   },
+   {
+    "q": "Where was the 1818 congress that supplemented the regulations held?",
+    "o": [
+     "In Aachen",
+     "In Paris",
+     "In Berlin",
+     "In London"
+    ],
+    "a": 0,
+    "e": "Correct answer: In Aachen."
+   },
+   {
+    "q": "Who represented Prussia at the congress?",
+    "o": [
+     "Talleyrand",
+     "Hardenberg",
+     "Metternich",
+     "Castlereagh"
+    ],
+    "a": 1,
+    "e": "Correct answer: Hardenberg."
+   },
+   {
+    "q": "What was the aim of the Concert of Europe?",
+    "o": [
+     "Reforming the church",
+     "Creating a single state",
+     "Keeping balance and agreement",
+     "Seizing America"
+    ],
+    "a": 2,
+    "e": "Correct answer: Keeping balance and agreement."
+   }
+  ],
+  "4": [
+   {
+    "q": "Which peace ended the Crimean War?",
+    "o": [
+     "Berlin, 1878",
+     "Paris, 1856",
+     "Versailles, 1919",
+     "Vienna, 1815"
+    ],
+    "a": 1,
+    "e": "Correct answer: Paris, 1856."
+   },
+   {
+    "q": "When was the Triple Alliance formed?",
+    "o": [
+     "1882",
+     "1914",
+     "1907",
+     "1871"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1882."
+   },
+   {
+    "q": "What was the 1878 Congress of Berlin about?",
+    "o": [
+     "America",
+     "The Balkans",
+     "Africa",
+     "Outer space"
+    ],
+    "a": 1,
+    "e": "Correct answer: The Balkans."
+   },
+   {
+    "q": "The year of the first Hague peace conference?",
+    "o": [
+     "1899",
+     "1919",
+     "1864",
+     "1907"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1899."
+   },
+   {
+    "q": "Who was not in the Triple Entente?",
+    "o": [
+     "Britain",
+     "Russia",
+     "Italy",
+     "France"
+    ],
+    "a": 2,
+    "e": "Correct answer: Italy."
+   },
+   {
+    "q": "Who was the first chancellor of united Germany?",
+    "o": [
+     "Bismarck",
+     "Wilson",
+     "Stresemann",
+     "Metternich"
+    ],
+    "a": 0,
+    "e": "Correct answer: Bismarck."
+   },
+   {
+    "q": "What did the 1907 agreement between Britain and Russia concern?",
+    "o": [
+     "The Panama Canal",
+     "Alaska",
+     "Iran, Afghanistan and Tibet",
+     "Iceland"
+    ],
+    "a": 2,
+    "e": "Correct answer: Iran, Afghanistan and Tibet."
+   },
+   {
+    "q": "The year of the first Geneva Convention?",
+    "o": [
+     "1815",
+     "1949",
+     "1864",
+     "1899"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1864."
+   },
+   {
+    "q": "Who took part in the “Great Game”?",
+    "o": [
+     "Britain and Russia",
+     "The USA and Japan",
+     "Germany and Italy",
+     "France and Spain"
+    ],
+    "a": 0,
+    "e": "Correct answer: Britain and Russia."
+   },
+   {
+    "q": "What did the Berlin Conference (1884–1885) settle?",
+    "o": [
+     "The League of Nations",
+     "The rules for dividing Africa",
+     "The opening of Japan",
+     "The restoration of Poland"
+    ],
+    "a": 1,
+    "e": "Correct answer: The rules for dividing Africa."
+   }
+  ],
+  "5": [
+   {
+    "q": "With whom was the Treaty of Versailles made?",
+    "o": [
+     "Bulgaria",
+     "Hungary",
+     "Austria",
+     "Germany"
+    ],
+    "a": 3,
+    "e": "Correct answer: Germany."
+   },
+   {
+    "q": "With whom was the Treaty of Trianon made?",
+    "o": [
+     "Turkey",
+     "Hungary",
+     "Germany",
+     "Italy"
+    ],
+    "a": 1,
+    "e": "Correct answer: Hungary."
+   },
+   {
+    "q": "The year of the Treaty of Lausanne?",
+    "o": [
+     "1923",
+     "1945",
+     "1919",
+     "1920"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1923."
+   },
+   {
+    "q": "Which state did Clemenceau represent?",
+    "o": [
+     "Italy",
+     "France",
+     "The USA",
+     "Britain"
+    ],
+    "a": 1,
+    "e": "Correct answer: France."
+   },
+   {
+    "q": "What is Article 231 of the Treaty of Versailles about?",
+    "o": [
+     "The Olympics",
+     "Responsibility for the war",
+     "A maritime border",
+     "The ranks of ambassadors"
+    ],
+    "a": 1,
+    "e": "Correct answer: Responsibility for the war."
+   },
+   {
+    "q": "What was the limit of the German army under Versailles?",
+    "o": [
+     "100 thousand",
+     "1 million",
+     "500 thousand",
+     "10 thousand"
+    ],
+    "a": 0,
+    "e": "Correct answer: 100 thousand."
+   },
+   {
+    "q": "What did the Washington Conference regulate?",
+    "o": [
+     "The ratio of naval forces",
+     "Outer space activities",
+     "Nuclear weapons",
+     "A European currency"
+    ],
+    "a": 0,
+    "e": "Correct answer: The ratio of naval forces."
+   },
+   {
+    "q": "When did Wilson announce the 14 points?",
+    "o": [
+     "June 1919",
+     "January 1920",
+     "January 1918",
+     "July 1914"
+    ],
+    "a": 2,
+    "e": "Correct answer: January 1918."
+   },
+   {
+    "q": "Did the USA join the League of Nations?",
+    "o": [
+     "Yes, in 1919",
+     "Yes, as a founder",
+     "No",
+     "Yes, in 1939"
+    ],
+    "a": 2,
+    "e": "Correct answer: No."
+   },
+   {
+    "q": "Who was not one of the “Big Four”?",
+    "o": [
+     "Lloyd George",
+     "Wilson",
+     "Lenin",
+     "Orlando"
+    ],
+    "a": 2,
+    "e": "Correct answer: Lenin."
+   }
+  ],
+  "6": [
+   {
+    "q": "When did the League of Nations begin work?",
+    "o": [
+     "1914",
+     "1920",
+     "1945",
+     "1933"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1920."
+   },
+   {
+    "q": "The year of the Locarno agreements?",
+    "o": [
+     "1928",
+     "1938",
+     "1925",
+     "1919"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1925."
+   },
+   {
+    "q": "What does the Briand–Kellogg Pact give up?",
+    "o": [
+     "Embassies",
+     "War as an instrument of policy",
+     "Colonies",
+     "Trade"
+    ],
+    "a": 1,
+    "e": "Correct answer: War as an instrument of policy."
+   },
+   {
+    "q": "Which territory was given to Germany in 1938?",
+    "o": [
+     "Alsace",
+     "Savoy",
+     "Southern Silesia",
+     "The Sudetenland"
+    ],
+    "a": 3,
+    "e": "Correct answer: The Sudetenland."
+   },
+   {
+    "q": "What is the date of the Molotov–Ribbentrop Pact?",
+    "o": [
+     "22 June 1941",
+     "16 April 1922",
+     "30 September 1938",
+     "23 August 1939"
+    ],
+    "a": 3,
+    "e": "Correct answer: 23 August 1939."
+   },
+   {
+    "q": "Which country did Italy attack in 1935?",
+    "o": [
+     "Finland",
+     "Ethiopia",
+     "Egypt",
+     "Poland"
+    ],
+    "a": 1,
+    "e": "Correct answer: Ethiopia."
+   },
+   {
+    "q": "Why was the USSR expelled from the League?",
+    "o": [
+     "Over Manchuria",
+     "For not paying its dues",
+     "For attacking Finland",
+     "Over Locarno"
+    ],
+    "a": 2,
+    "e": "Correct answer: For attacking Finland."
+   },
+   {
+    "q": "Who were the parties to the Treaty of Rapallo?",
+    "o": [
+     "The USA and Japan",
+     "France and Italy",
+     "Britain and Turkey",
+     "Germany and Soviet Russia"
+    ],
+    "a": 3,
+    "e": "Correct answer: Germany and Soviet Russia."
+   },
+   {
+    "q": "Who was not allowed to take part in the Munich Agreement?",
+    "o": [
+     "Germany",
+     "Britain",
+     "Italy",
+     "Czechoslovakia"
+    ],
+    "a": 3,
+    "e": "Correct answer: Czechoslovakia."
+   },
+   {
+    "q": "What did Japan seize in 1931?",
+    "o": [
+     "Vietnam",
+     "The Philippines",
+     "Korea",
+     "Manchuria"
+    ],
+    "a": 3,
+    "e": "Correct answer: Manchuria."
+   }
+  ],
+  "7": [
+   {
+    "q": "The year of the Tehran Conference?",
+    "o": [
+     "1943",
+     "1944",
+     "1941",
+     "1945"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1943."
+   },
+   {
+    "q": "Where was the question of the second front agreed?",
+    "o": [
+     "At Bretton Woods",
+     "In Potsdam",
+     "In Tehran",
+     "In San Francisco"
+    ],
+    "a": 2,
+    "e": "Correct answer: In Tehran."
+   },
+   {
+    "q": "When was the Yalta Conference held?",
+    "o": [
+     "July 1944",
+     "July 1945",
+     "February 1945",
+     "November 1943"
+    ],
+    "a": 2,
+    "e": "Correct answer: February 1945."
+   },
+   {
+    "q": "Where was the draft of the UN worked out?",
+    "o": [
+     "In Locarno",
+     "In Munich",
+     "In Rapallo",
+     "At Dumbarton Oaks"
+    ],
+    "a": 3,
+    "e": "Correct answer: At Dumbarton Oaks."
+   },
+   {
+    "q": "Who proclaimed the Atlantic Charter?",
+    "o": [
+     "Wilson and Clemenceau",
+     "Stalin and Truman",
+     "De Gaulle and Attlee",
+     "Roosevelt and Churchill"
+    ],
+    "a": 3,
+    "e": "Correct answer: Roosevelt and Churchill."
+   },
+   {
+    "q": "When did the UN Charter enter into force?",
+    "o": [
+     "1 January 1942",
+     "26 June 1945",
+     "10 December 1948",
+     "24 October 1945"
+    ],
+    "a": 3,
+    "e": "Correct answer: 24 October 1945."
+   },
+   {
+    "q": "How many states originally signed the 1942 declaration?",
+    "o": [
+     "193",
+     "26",
+     "51",
+     "5"
+    ],
+    "a": 1,
+    "e": "Correct answer: 26."
+   },
+   {
+    "q": "Who replaced Churchill in Potsdam?",
+    "o": [
+     "Attlee",
+     "Chamberlain",
+     "Eden",
+     "Macmillan"
+    ],
+    "a": 0,
+    "e": "Correct answer: Attlee."
+   },
+   {
+    "q": "What was it agreed to create at Bretton Woods?",
+    "o": [
+     "The European Union",
+     "NATO",
+     "The IMF and the World Bank",
+     "OPEC"
+    ],
+    "a": 2,
+    "e": "Correct answer: The IMF and the World Bank."
+   },
+   {
+    "q": "Where was the voting procedure in the Security Council agreed?",
+    "o": [
+     "In Paris",
+     "In Yalta",
+     "In Tehran",
+     "In Locarno"
+    ],
+    "a": 1,
+    "e": "Correct answer: In Yalta."
+   }
+  ],
+  "8": [
+   {
+    "q": "When was NATO created?",
+    "o": [
+     "1945",
+     "1949",
+     "1955",
+     "1961"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1949."
+   },
+   {
+    "q": "The year of the Warsaw Treaty Organisation?",
+    "o": [
+     "1991",
+     "1949",
+     "1968",
+     "1955"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1955."
+   },
+   {
+    "q": "What was the aim of the Marshall Plan?",
+    "o": [
+     "Seizing Cuba",
+     "Spreading nuclear weapons",
+     "Rebuilding the economy of Europe",
+     "Blockading Berlin"
+    ],
+    "a": 2,
+    "e": "Correct answer: Rebuilding the economy of Europe."
+   },
+   {
+    "q": "What were the years of the Korean War?",
+    "o": [
+     "1945–1948",
+     "1950–1953",
+     "1965–1973",
+     "1961–1963"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1950–1953."
+   },
+   {
+    "q": "When did the building of the Berlin Wall begin?",
+    "o": [
+     "1955",
+     "1961",
+     "1949",
+     "1989"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1961."
+   },
+   {
+    "q": "Which states did the Truman Doctrine help first?",
+    "o": [
+     "Cuba and Mexico",
+     "Korea and Vietnam",
+     "India and Iran",
+     "Greece and Turkey"
+    ],
+    "a": 3,
+    "e": "Correct answer: Greece and Turkey."
+   },
+   {
+    "q": "What was set up after the Cuban missile crisis?",
+    "o": [
+     "A direct Washington–Moscow line",
+     "A common currency",
+     "A new wall",
+     "A joint army"
+    ],
+    "a": 0,
+    "e": "Correct answer: A direct Washington–Moscow line."
+   },
+   {
+    "q": "How did the West supply the city during the Berlin blockade?",
+    "o": [
+     "By sea",
+     "By an underground route",
+     "It did not supply it",
+     "By an airlift"
+    ],
+    "a": 3,
+    "e": "Correct answer: By an airlift."
+   },
+   {
+    "q": "Who gave the Fulton speech?",
+    "o": [
+     "Truman",
+     "Marshall",
+     "Churchill",
+     "Kennan"
+    ],
+    "a": 2,
+    "e": "Correct answer: Churchill."
+   },
+   {
+    "q": "The year of the Suez crisis?",
+    "o": [
+     "1973",
+     "1956",
+     "1967",
+     "1948"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1956."
+   }
+  ],
+  "9": [
+   {
+    "q": "The year of the Bandung Conference?",
+    "o": [
+     "1945",
+     "1975",
+     "1961",
+     "1955"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1955."
+   },
+   {
+    "q": "Which year was the “Year of Africa”?",
+    "o": [
+     "1960",
+     "1968",
+     "1989",
+     "1955"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1960."
+   },
+   {
+    "q": "What is resolution 1514 about?",
+    "o": [
+     "The definition of aggression",
+     "Granting independence to colonial countries",
+     "The law of the sea",
+     "Outer space"
+    ],
+    "a": 1,
+    "e": "Correct answer: Granting independence to colonial countries."
+   },
+   {
+    "q": "When was the Treaty on the Non-Proliferation of Nuclear Weapons opened for signature?",
+    "o": [
+     "1987",
+     "1968",
+     "1996",
+     "1945"
+    ],
+    "a": 1,
+    "e": "Correct answer: 1968."
+   },
+   {
+    "q": "When did the Berlin Wall fall?",
+    "o": [
+     "9 November 1989",
+     "March 1985",
+     "26 December 1991",
+     "3 October 1990"
+    ],
+    "a": 0,
+    "e": "Correct answer: 9 November 1989."
+   },
+   {
+    "q": "Who was not a founder of the Non-Aligned Movement?",
+    "o": [
+     "Kissinger",
+     "Nehru",
+     "Tito",
+     "Nasser"
+    ],
+    "a": 0,
+    "e": "Correct answer: Kissinger."
+   },
+   {
+    "q": "Which missiles does the 1987 treaty concern?",
+    "o": [
+     "Only space missiles",
+     "Anti-aircraft missiles",
+     "Only naval missiles",
+     "Intermediate- and shorter-range"
+    ],
+    "a": 3,
+    "e": "Correct answer: Intermediate- and shorter-range."
+   },
+   {
+    "q": "Which organisation did the Helsinki Act lead to?",
+    "o": [
+     "OPEC",
+     "The European Union",
+     "The OSCE",
+     "NATO"
+    ],
+    "a": 2,
+    "e": "Correct answer: The OSCE."
+   },
+   {
+    "q": "When did Soviet troops enter Afghanistan?",
+    "o": [
+     "1991",
+     "1985",
+     "1979",
+     "1968"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1979."
+   },
+   {
+    "q": "When did the USSR break up?",
+    "o": [
+     "October 1990",
+     "November 1989",
+     "October 1993",
+     "December 1991"
+    ],
+    "a": 3,
+    "e": "Correct answer: December 1991."
+   }
+  ],
+  "10": [
+   {
+    "q": "When was the SCO created?",
+    "o": [
+     "1991",
+     "1995",
+     "2009",
+     "2001"
+    ],
+    "a": 3,
+    "e": "Correct answer: 2001."
+   },
+   {
+    "q": "The year of the Paris climate agreement?",
+    "o": [
+     "2015",
+     "2020",
+     "2005",
+     "1997"
+    ],
+    "a": 0,
+    "e": "Correct answer: 2015."
+   },
+   {
+    "q": "The year of the Treaties of Rome?",
+    "o": [
+     "1957",
+     "2009",
+     "1992",
+     "1951"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1957."
+   },
+   {
+    "q": "When did the United Kingdom leave the European Union?",
+    "o": [
+     "2016",
+     "2020",
+     "2022",
+     "2009"
+    ],
+    "a": 1,
+    "e": "Correct answer: 2020."
+   },
+   {
+    "q": "What is the number of the Sustainable Development Goals?",
+    "o": [
+     "8",
+     "17",
+     "30",
+     "10"
+    ],
+    "a": 1,
+    "e": "Correct answer: 17."
+   },
+   {
+    "q": "Which limit does the Paris Agreement aim to keep the temperature rise close to?",
+    "o": [
+     "5 °C",
+     "0 °C",
+     "10 °C",
+     "1.5 °C"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1.5 °C."
+   },
+   {
+    "q": "When did the euro appear as cash?",
+    "o": [
+     "1999",
+     "2010",
+     "2002",
+     "1993"
+    ],
+    "a": 2,
+    "e": "Correct answer: 2002."
+   },
+   {
+    "q": "In which field was the European community of 1951?",
+    "o": [
+     "Coal and steel",
+     "Education",
+     "Space",
+     "Sport"
+    ],
+    "a": 0,
+    "e": "Correct answer: Coal and steel."
+   },
+   {
+    "q": "Since when has the G20 met at leaders' level?",
+    "o": [
+     "2008",
+     "2001",
+     "1995",
+     "2015"
+    ],
+    "a": 0,
+    "e": "Correct answer: 2008."
+   },
+   {
+    "q": "What does multipolarity mean?",
+    "o": [
+     "That there are no states",
+     "Only two blocs",
+     "A single dominant state",
+     "That there are several centres of power"
+    ],
+    "a": 3,
+    "e": "Correct answer: That there are several centres of power."
+   }
+  ]
+ }
+}

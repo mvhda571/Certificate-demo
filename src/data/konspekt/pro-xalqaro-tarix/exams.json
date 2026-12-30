@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "Vestfaliyadan keyin qaysi diniy yo‘nalish ham tan olindi?",
+   "o": [
+    "Islom",
+    "Kalvinizm",
+    "Yahudiylik",
+    "Buddaviylik"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Kalvinizm.",
+   "t": 2
+  },
+  {
+   "q": "AQSH Millatlar Ligasiga kirganmi?",
+   "o": [
+    "Ha, 1919-yilda",
+    "Ha, asoschi sifatida",
+    "Yo‘q",
+    "Ha, 1939-yilda"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: Yo‘q.",
+   "t": 5
+  },
+  {
+   "q": "Birinchi Gaaga tinchlik konferensiyasi yili?",
+   "o": [
+    "1899",
+    "1919",
+    "1864",
+    "1907"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: 1899.",
+   "t": 4
+  },
+  {
+   "q": "Vena kongressi yillari?",
+   "o": [
+    "1878–1880",
+    "1848–1849",
+    "1789–1799",
+    "1814–1815"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: 1814–1815.",
+   "t": 3
+  },
+  {
+   "q": "Klemanso qaysi davlat vakili?",
+   "o": [
+    "Italiya",
+    "Fransiya",
+    "AQSH",
+    "Britaniya"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Fransiya.",
+   "t": 5
+  },
+  {
+   "q": "Versal shartnomasining 231-moddasi nimaga oid?",
+   "o": [
+    "Olimpiadaga",
+    "Urush uchun javobgarlikka",
+    "Dengiz chegarasiga",
+    "Elchilar darajasiga"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Urush uchun javobgarlikka.",
+   "t": 5
+  },
+  {
+   "q": "Uchlar Antantasiga kim kirmaydi?",
+   "o": [
+    "Britaniya",
+    "Rossiya",
+    "Italiya",
+    "Fransiya"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: Italiya.",
+   "t": 4
+  },
+  {
+   "q": "Birinchi Jeneva konvensiyasi yili?",
+   "o": [
+    "1815",
+    "1949",
+    "1864",
+    "1899"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: 1864.",
+   "t": 4
+  },
+  {
+   "q": "1878-yilgi Berlin kongressi nimaga bag‘ishlangan?",
+   "o": [
+    "Amerikaga",
+    "Bolqonga",
+    "Afrikaga",
+    "Kosmosga"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Bolqonga.",
+   "t": 4
+  },
+  {
+   "q": "Vashington konferensiyasi nimani tartibga soldi?",
+   "o": [
+    "Dengiz kuchlari nisbatini",
+    "Kosmosni",
+    "Yadro qurolini",
+    "Yevropa valyutasini"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Dengiz kuchlari nisbatini.",
+   "t": 5
+  },
+  {
+   "q": "Vizantiya diplomatiyasi nimasi bilan ajralib turgan?",
+   "o": [
+    "Faqat urush",
+    "Tayyorlangan elchilar va dabdabali qabul marosimi",
+    "Umuman elchi yubormaslik",
+    "Dengiz qaroqchiligi"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Tayyorlangan elchilar va dabdabali qabul marosimi.",
+   "t": 1
+  },
+  {
+   "q": "Vestfaliya kongressi nimasi bilan yangi edi?",
+   "o": [
+    "Ko‘p tomonlama muzokara usuli",
+    "Yadro nazorati",
+    "Internetdan foydalanish",
+    "BMT raisligi"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Ko‘p tomonlama muzokara usuli.",
+   "t": 2
+  },
+  {
+   "q": "Kaslri qaysi davlat vakili?",
+   "o": [
+    "Avstriya",
+    "Rossiya",
+    "Ispaniya",
+    "Buyuk Britaniya"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: Buyuk Britaniya.",
+   "t": 3
+  },
+  {
+   "q": "Sulh imzolangan shahar qaysi?",
+   "o": [
+    "Lokarno",
+    "Vena",
+    "Versal",
+    "Myunster"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: Myunster.",
+   "t": 2
+  },
+  {
+   "q": "Proksen kim edi?",
+   "o": [
+    "Chet elliklarga homiylik qilgan fuqaro",
+    "Kohin",
+    "Qo‘shin boshlig‘i",
+    "Qonun yozuvchi"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Chet elliklarga homiylik qilgan fuqaro.",
+   "t": 1
+  },
+  {
+   "q": "Misr–Xett shartnomasi qaysi asrga oid?",
+   "o": [
+    "Mil. avv. XIII asr",
+    "XV asr",
+    "Milodiy V asr",
+    "Mil. avv. I asr"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Mil. avv. XIII asr.",
+   "t": 1
+  },
+  {
+   "q": "Grotsiyning asosiy asari qaysi yilda chiqqan?",
+   "o": [
+    "1748",
+    "1513",
+    "1625",
+    "1648"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: 1625.",
+   "t": 2
+  },
+  {
+   "q": "Reglamentni to‘ldirgan 1818-yilgi kongress qayerda bo‘lgan?",
+   "o": [
+    "Axenda",
+    "Parijda",
+    "Berlinda",
+    "Londonda"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Axenda.",
+   "t": 3
+  },
+  {
+   "q": "Amarna yozishmalari nima?",
+   "o": [
+    "Xitoy solnomasi",
+    "Venetsiya hisobotlari",
+    "Misr va Sharq hukmdorlarining diplomatik xatlari",
+    "Rim qonunlari to‘plami"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: Misr va Sharq hukmdorlarining diplomatik xatlari.",
+   "t": 1
+  },
+  {
+   "q": "Versal shartnomasi kim bilan tuzilgan?",
+   "o": [
+    "Bolgariya",
+    "Vengriya",
+    "Avstriya",
+    "Germaniya"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: Germaniya.",
+   "t": 5
+  }
+ ],
+ "final": [
+  {
+   "q": "Yevropa konsertining maqsadi?",
+   "o": [
+    "Cherkovni isloh qilish",
+    "Yagona davlat tuzish",
+    "Muvozanat va kelishuvni saqlash",
+    "Amerikani egallash"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: Muvozanat va kelishuvni saqlash.",
+   "t": 3
+  },
+  {
+   "q": "Suverenitet g‘oyasi haqida tarixchilar nima deydi?",
+   "o": [
+    "Faqat XX asrda chiqqan",
+    "Hech qachon bo‘lmagan",
+    "U asta-sekin shakllangan",
+    "1648-yil bir kunda paydo bo‘lgan"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: U asta-sekin shakllangan.",
+   "t": 2
+  },
+  {
+   "q": "1878-yilgi Berlin kongressi nimaga bag‘ishlangan?",
+   "o": [
+    "Amerikaga",
+    "Bolqonga",
+    "Afrikaga",
+    "Kosmosga"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Bolqonga.",
+   "t": 4
+  },
+  {
+   "q": "Rim shartnomalari yili?",
+   "o": [
+    "1957",
+    "2009",
+    "1992",
+    "1951"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: 1957.",
+   "t": 10
+  },
+  {
+   "q": "Amarna yozishmalari nima?",
+   "o": [
+    "Xitoy solnomasi",
+    "Venetsiya hisobotlari",
+    "Misr va Sharq hukmdorlarining diplomatik xatlari",
+    "Rim qonunlari to‘plami"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: Misr va Sharq hukmdorlarining diplomatik xatlari.",
+   "t": 1
+  },
+  {
+   "q": "Jus gentium qayerda shakllangan?",
+   "o": [
+    "Misrda",
+    "Venetsiyada",
+    "Xitoyda",
+    "Rimda"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: Rimda.",
+   "t": 1
+  },
+  {
+   "q": "1942-yilgi deklaratsiyani dastlab nechta davlat imzolagan?",
+   "o": [
+    "193",
+    "26",
+    "51",
+    "5"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: 26.",
+   "t": 7
+  },
+  {
+   "q": "Koreya urushi yillari?",
+   "o": [
+    "1945–1948",
+    "1950–1953",
+    "1965–1973",
+    "1961–1963"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: 1950–1953.",
+   "t": 8
+  },
+  {
+   "q": "AQSH Millatlar Ligasiga kirganmi?",
+   "o": [
+    "Ha, 1919-yilda",
+    "Ha, asoschi sifatida",
+    "Yo‘q",
+    "Ha, 1939-yilda"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: Yo‘q.",
+   "t": 5
+  },
+  {
+   "q": "G20 qachondan rahbarlar darajasida yig‘ila boshladi?",
+   "o": [
+    "2008",
+    "2001",
+    "1995",
+    "2015"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: 2008.",
+   "t": 10
+  },
+  {
+   "q": "1931-yilda Yaponiya qayerni egalladi?",
+   "o": [
+    "Vyetnamni",
+    "Filippinni",
+    "Koreyani",
+    "Manchjuriyani"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: Manchjuriyani.",
+   "t": 6
+  },
+  {
+   "q": "Birinchi Jeneva konvensiyasi yili?",
+   "o": [
+    "1815",
+    "1949",
+    "1864",
+    "1899"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: 1864.",
+   "t": 4
+  },
+  {
+   "q": "Vashington konferensiyasi nimani tartibga soldi?",
+   "o": [
+    "Dengiz kuchlari nisbatini",
+    "Kosmosni",
+    "Yadro qurolini",
+    "Yevropa valyutasini"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Dengiz kuchlari nisbatini.",
+   "t": 5
+  },
+  {
+   "q": "Lozanna shartnomasi yili?",
+   "o": [
+    "1923",
+    "1945",
+    "1919",
+    "1920"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: 1923.",
+   "t": 5
+  },
+  {
+   "q": "1815-yilgi reglament nimani belgiladi?",
+   "o": [
+    "Elchilar darajalarini",
+    "Dengiz chegarasini",
+    "Yagona valyutani",
+    "Pasport shaklini"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Elchilar darajalarini.",
+   "t": 3
+  },
+  {
+   "q": "Yalta konferensiyasi qachon bo‘lgan?",
+   "o": [
+    "1944-yil iyul",
+    "1945-yil iyul",
+    "1945-yil fevral",
+    "1943-yil noyabr"
+   ],
+   "a": 2,
+   "e": "To‘g‘ri javob: 1945-yil fevral.",
+   "t": 7
+  },
+  {
+   "q": "Ipak yo‘lida savdo vositachisi sifatida mashhur bo‘lgan xalq?",
+   "o": [
+    "Sug‘dlar",
+    "Etrusklar",
+    "Normannlar",
+    "Finikiyaliklar"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Sug‘dlar.",
+   "t": 1
+  },
+  {
+   "q": "Trumen doktrinasi avval qaysi davlatlarga yordam berdi?",
+   "o": [
+    "Kuba va Meksika",
+    "Koreya va Vyetnam",
+    "Hindiston va Eron",
+    "Gretsiya va Turkiya"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: Gretsiya va Turkiya.",
+   "t": 8
+  },
+  {
+   "q": "Uchlar ittifoqi qachon tuzildi?",
+   "o": [
+    "1882",
+    "1914",
+    "1907",
+    "1871"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: 1882.",
+   "t": 4
+  },
+  {
+   "q": "Qo‘shilmaslik harakati asoschisi emas?",
+   "o": [
+    "Kissinjer",
+    "Neru",
+    "Tito",
+    "Nosir"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Kissinjer.",
+   "t": 9
+  },
+  {
+   "q": "Millatlar Ligasi qachon ish boshladi?",
+   "o": [
+    "1914",
+    "1920",
+    "1945",
+    "1933"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: 1920.",
+   "t": 6
+  },
+  {
+   "q": "Bandung konferensiyasi yili?",
+   "o": [
+    "1945",
+    "1975",
+    "1961",
+    "1955"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: 1955.",
+   "t": 9
+  },
+  {
+   "q": "Versal shartnomasining 231-moddasi nimaga oid?",
+   "o": [
+    "Olimpiadaga",
+    "Urush uchun javobgarlikka",
+    "Dengiz chegarasiga",
+    "Elchilar darajasiga"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Urush uchun javobgarlikka.",
+   "t": 5
+  },
+  {
+   "q": "Vestfaliyadan keyin qaysi diniy yo‘nalish ham tan olindi?",
+   "o": [
+    "Islom",
+    "Kalvinizm",
+    "Yahudiylik",
+    "Buddaviylik"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Kalvinizm.",
+   "t": 2
+  },
+  {
+   "q": "Elchi daxlsizligi qanday qoida?",
+   "o": [
+    "Juda qadimgi odat",
+    "XX asr yangiligi",
+    "Faqat Yevropa qoidasi",
+    "Faqat BMT qoidasi"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Juda qadimgi odat.",
+   "t": 1
+  },
+  {
+   "q": "1951-yilgi Yevropa birlashmasi qaysi sohada edi?",
+   "o": [
+    "Ko‘mir va po‘lat",
+    "Ta’lim",
+    "Kosmos",
+    "Sport"
+   ],
+   "a": 0,
+   "e": "To‘g‘ri javob: Ko‘mir va po‘lat.",
+   "t": 10
+  },
+  {
+   "q": "Rapallo shartnomasi taraflari?",
+   "o": [
+    "AQSH va Yaponiya",
+    "Fransiya va Italiya",
+    "Britaniya va Turkiya",
+    "Germaniya va Sovet Rossiyasi"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: Germaniya va Sovet Rossiyasi.",
+   "t": 6
+  },
+  {
+   "q": "Vizantiya diplomatiyasi nimasi bilan ajralib turgan?",
+   "o": [
+    "Faqat urush",
+    "Tayyorlangan elchilar va dabdabali qabul marosimi",
+    "Umuman elchi yubormaslik",
+    "Dengiz qaroqchiligi"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Tayyorlangan elchilar va dabdabali qabul marosimi.",
+   "t": 1
+  },
+  {
+   "q": "BMT Nizomi qachon kuchga kirgan?",
+   "o": [
+    "1942-yil 1-yanvar",
+    "1945-yil 26-iyun",
+    "1948-yil 10-dekabr",
+    "1945-yil 24-oktabr"
+   ],
+   "a": 3,
+   "e": "To‘g‘ri javob: 1945-yil 24-oktabr.",
+   "t": 7
+  },
+  {
+   "q": "Xavfsizlik Kengashida ovoz berish tartibi qayerda kelishilgan?",
+   "o": [
+    "Parijda",
+    "Yaltada",
+    "Tehronda",
+    "Lokarnoda"
+   ],
+   "a": 1,
+   "e": "To‘g‘ri javob: Yaltada.",
+   "t": 7
+  }
+ ]
+}

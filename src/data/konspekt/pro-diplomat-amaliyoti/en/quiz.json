@@ -1,0 +1,900 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "What is used most in everyday official correspondence?",
+    "o": [
+     "A personal note",
+     "An ultimatum",
+     "An open letter",
+     "A note verbale"
+    ],
+    "a": 3,
+    "e": "Correct answer: A note verbale."
+   },
+   {
+    "q": "How is a personal note written?",
+    "o": [
+     "Only in figures",
+     "In the form of a poem",
+     "In the first person, signed",
+     "In the third person, unsigned"
+    ],
+    "a": 2,
+    "e": "Correct answer: In the first person, signed."
+   },
+   {
+    "q": "What is an aide-mémoire given for?",
+    "o": [
+     "To leave a point from a conversation in writing",
+     "To declare war",
+     "To appoint an ambassador",
+     "To issue a visa"
+    ],
+    "a": 0,
+    "e": "Correct answer: To leave a point from a conversation in writing."
+   },
+   {
+    "q": "Which document has no heading or signature?",
+    "o": [
+     "A non-paper",
+     "A personal note",
+     "A letter of credence",
+     "A treaty"
+    ],
+    "a": 0,
+    "e": "Correct answer: A non-paper."
+   },
+   {
+    "q": "Whom is a communiqué meant for?",
+    "o": [
+     "Only customs",
+     "Only the ambassador",
+     "Only a court",
+     "The public"
+    ],
+    "a": 3,
+    "e": "Correct answer: The public."
+   },
+   {
+    "q": "What is a démarche?",
+    "o": [
+     "A holiday reception",
+     "A kind of translation",
+     "A formal approach or protest",
+     "A nautical term"
+    ],
+    "a": 2,
+    "e": "Correct answer: A formal approach or protest."
+   },
+   {
+    "q": "How is a note verbale authenticated?",
+    "o": [
+     "With a fingerprint",
+     "With a seal and initials",
+     "It is not authenticated",
+     "The ambassador's full signature is required"
+    ],
+    "a": 1,
+    "e": "Correct answer: With a seal and initials."
+   },
+   {
+    "q": "Which document sets out the history of a matter and arguments in detail?",
+    "o": [
+     "A memorandum",
+     "A business card",
+     "Initials",
+     "An invitation"
+    ],
+    "a": 0,
+    "e": "Correct answer: A memorandum."
+   },
+   {
+    "q": "What is suitable for testing an idea carefully?",
+    "o": [
+     "A non-paper",
+     "An ultimatum",
+     "A communiqué",
+     "An instrument of ratification"
+    ],
+    "a": 0,
+    "e": "Correct answer: A non-paper."
+   },
+   {
+    "q": "What happens as a document becomes more formal?",
+    "o": [
+     "It becomes harder to step back",
+     "The deadline is cancelled",
+     "No translation is needed",
+     "The meaning is lost"
+    ],
+    "a": 0,
+    "e": "Correct answer: It becomes harder to step back."
+   }
+  ],
+  "2": [
+   {
+    "q": "How does a note verbale begin?",
+    "o": [
+     "With a joke",
+     "With a question",
+     "With a formula of respect",
+     "With a demand"
+    ],
+    "a": 2,
+    "e": "Correct answer: With a formula of respect."
+   },
+   {
+    "q": "What is written instead of “we demand”?",
+    "o": [
+     "“You are obliged”",
+     "“We order”",
+     "“We will not wait”",
+     "“Requests” or “expresses the hope”"
+    ],
+    "a": 3,
+    "e": "Correct answer: “Requests” or “expresses the hope”."
+   },
+   {
+    "q": "What stands at the end of a note?",
+    "o": [
+     "A picture",
+     "A price",
+     "City, date, seal and initials",
+     "A list of phone numbers"
+    ],
+    "a": 2,
+    "e": "Correct answer: City, date, seal and initials."
+   },
+   {
+    "q": "What must the content of a note be like?",
+    "o": [
+     "Ironic",
+     "Very long",
+     "Emotional",
+     "Precise and neutral"
+    ],
+    "a": 3,
+    "e": "Correct answer: Precise and neutral."
+   },
+   {
+    "q": "What do fewer warm words in a note of protest mean?",
+    "o": [
+     "A signal: the degree of displeasure",
+     "Haste",
+     "A mistake",
+     "A flaw in the translation"
+    ],
+    "a": 0,
+    "e": "Correct answer: A signal: the degree of displeasure."
+   },
+   {
+    "q": "In whose name is a note verbale written?",
+    "o": [
+     "Personally, as “I”",
+     "In the name of the institution",
+     "In the name of a journalist",
+     "In the name of an interpreter"
+    ],
+    "a": 1,
+    "e": "Correct answer: In the name of the institution."
+   },
+   {
+    "q": "Why are a number and a date needed?",
+    "o": [
+     "For tax",
+     "To register the document and find it",
+     "They are not needed",
+     "For decoration"
+    ],
+    "a": 1,
+    "e": "Correct answer: To register the document and find it."
+   },
+   {
+    "q": "What is the diplomatic form of “this is nonsense”?",
+    "o": [
+     "“A funny proposal”",
+     "“You are mistaken”",
+     "“No answer”",
+     "“Is unable to agree with this view”"
+    ],
+    "a": 3,
+    "e": "Correct answer: “Is unable to agree with this view”."
+   },
+   {
+    "q": "What is the risk of writing about several matters in one note?",
+    "o": [
+     "The note is acted on faster",
+     "Respect grows",
+     "The reply will be confused",
+     "Nothing"
+    ],
+    "a": 2,
+    "e": "Correct answer: The reply will be confused."
+   },
+   {
+    "q": "What is the job of the closing formula?",
+    "o": [
+     "To express respect once more",
+     "To make a new demand",
+     "To cancel the deadline",
+     "To ask for money"
+    ],
+    "a": 0,
+    "e": "Correct answer: To express respect once more."
+   }
+  ],
+  "3": [
+   {
+    "q": "What is the first part of a brief?",
+    "o": [
+     "The annex",
+     "The bibliography",
+     "The conclusion",
+     "The recommendation"
+    ],
+    "a": 2,
+    "e": "Correct answer: The conclusion."
+   },
+   {
+    "q": "Which statement is a fact?",
+    "o": [
+     "“The agreement was signed on 5 March”",
+     "“This is a bad decision”",
+     "“They were probably offended”",
+     "“The agreement may be useless”"
+    ],
+    "a": 0,
+    "e": "Correct answer: “The agreement was signed on 5 March”."
+   },
+   {
+    "q": "How many options are best in a recommendation?",
+    "o": [
+     "None at all",
+     "At least two",
+     "Thirty",
+     "Only one"
+    ],
+    "a": 1,
+    "e": "Correct answer: At least two."
+   },
+   {
+    "q": "What is the first question when judging a source?",
+    "o": [
+     "In which font?",
+     "How many pages is the text?",
+     "Who said it and what is their interest?",
+     "Is there a picture?"
+    ],
+    "a": 2,
+    "e": "Correct answer: Who said it and what is their interest?."
+   },
+   {
+    "q": "Why is a second independent source needed?",
+    "o": [
+     "To make the text longer",
+     "To confirm the information",
+     "For decoration",
+     "They are not needed"
+    ],
+    "a": 1,
+    "e": "Correct answer: To confirm the information."
+   },
+   {
+    "q": "How is a personal conclusion given in a record of conversation?",
+    "o": [
+     "It is not given",
+     "As the words of the other person",
+     "Separately",
+     "By hiding it"
+    ],
+    "a": 2,
+    "e": "Correct answer: Separately."
+   },
+   {
+    "q": "What does the “meaning for us” part show?",
+    "o": [
+     "The weather",
+     "The translation",
+     "The author's biography",
+     "The effect of the event on our state"
+    ],
+    "a": 3,
+    "e": "Correct answer: The effect of the event on our state."
+   },
+   {
+    "q": "How is an unconfirmed report written?",
+    "o": [
+     "With no source at all",
+     "In capital letters",
+     "As a fact",
+     "Marked “according to the press”"
+    ],
+    "a": 3,
+    "e": "Correct answer: Marked “according to the press”."
+   },
+   {
+    "q": "What should a text for a leader be like?",
+    "o": [
+     "Short and with a conclusion",
+     "As long as possible",
+     "Figures only",
+     "Only without tables"
+    ],
+    "a": 0,
+    "e": "Correct answer: Short and with a conclusion."
+   },
+   {
+    "q": "Which question does the analysis part answer?",
+    "o": [
+     "How many pages?",
+     "When did it happen?",
+     "Why did it happen?",
+     "Who translated it?"
+    ],
+    "a": 2,
+    "e": "Correct answer: Why did it happen?."
+   }
+  ],
+  "4": [
+   {
+    "q": "What does the precedence of ambassadors depend on?",
+    "o": [
+     "The wealth of the state",
+     "The population of the state",
+     "Age",
+     "The date and time of taking up functions"
+    ],
+    "a": 3,
+    "e": "Correct answer: The date and time of taking up functions."
+   },
+   {
+    "q": "How are flags displayed?",
+    "o": [
+     "In any way",
+     "The same size and at the same height",
+     "The rich state's flag is higher",
+     "The host's flag is twice as large"
+    ],
+    "a": 1,
+    "e": "Correct answer: The same size and at the same height."
+   },
+   {
+    "q": "Which visit is of the highest level?",
+    "o": [
+     "A transit visit",
+     "An unofficial visit",
+     "A state visit",
+     "A working visit"
+    ],
+    "a": 2,
+    "e": "Correct answer: A state visit."
+   },
+   {
+    "q": "What makes someone the doyen?",
+    "o": [
+     "Knowing languages",
+     "Having served the longest",
+     "Being the youngest",
+     "An election"
+    ],
+    "a": 1,
+    "e": "Correct answer: Having served the longest."
+   },
+   {
+    "q": "What is asked in advance about a guest's food?",
+    "o": [
+     "Political views",
+     "Passport number",
+     "Religious and medical restrictions",
+     "Monthly salary"
+    ],
+    "a": 2,
+    "e": "Correct answer: Religious and medical restrictions."
+   },
+   {
+    "q": "Where do you learn the dress code?",
+    "o": [
+     "From the invitation",
+     "From the weather",
+     "From a newspaper",
+     "From nowhere"
+    ],
+    "a": 0,
+    "e": "Correct answer: From the invitation."
+   },
+   {
+    "q": "What is the danger of a protocol mistake?",
+    "o": [
+     "Tax will rise",
+     "It may be read as a political signal",
+     "There is no danger",
+     "The visa will be cancelled"
+    ],
+    "a": 1,
+    "e": "Correct answer: It may be read as a political signal."
+   },
+   {
+    "q": "How is a gift chosen?",
+    "o": [
+     "The most expensive one",
+     "Symbolic, not expensive",
+     "Cash",
+     "Without any theme"
+    ],
+    "a": 1,
+    "e": "Correct answer: Symbolic, not expensive."
+   },
+   {
+    "q": "What is the right way to learn the host's custom?",
+    "o": [
+     "By asking the protocol department",
+     "By guessing",
+     "From films",
+     "From a joke"
+    ],
+    "a": 0,
+    "e": "Correct answer: By asking the protocol department."
+   },
+   {
+    "q": "Where does the head of a delegation usually sit in negotiations?",
+    "o": [
+     "At the very edge",
+     "In the centre",
+     "By the door",
+     "In a separate room"
+    ],
+    "a": 1,
+    "e": "Correct answer: In the centre."
+   }
+  ],
+  "5": [
+   {
+    "q": "What does BATNA mean?",
+    "o": [
+     "The cover of a treaty",
+     "The best alternative to an agreement",
+     "The first offer",
+     "An interpreter's mistake"
+    ],
+    "a": 1,
+    "e": "Correct answer: The best alternative to an agreement."
+   },
+   {
+    "q": "“The road fee must be 30 per cent” — what is this?",
+    "o": [
+     "An interest",
+     "A position",
+     "A criterion",
+     "A BATNA"
+    ],
+    "a": 1,
+    "e": "Correct answer: A position."
+   },
+   {
+    "q": "Who are the authors of “Getting to Yes”?",
+    "o": [
+     "Kissinger and Nixon",
+     "Fisher and Ury",
+     "Morgenthau and Waltz",
+     "Metternich and Talleyrand"
+    ],
+    "a": 1,
+    "e": "Correct answer: Fisher and Ury."
+   },
+   {
+    "q": "Which is an example of an objective criterion?",
+    "o": [
+     "Mood",
+     "Loudness of voice",
+     "A market price",
+     "The size of a delegation"
+    ],
+    "a": 2,
+    "e": "Correct answer: A market price."
+   },
+   {
+    "q": "What does a mediator do?",
+    "o": [
+     "Defends one side",
+     "Makes a binding decision",
+     "Helps to reach agreement",
+     "Punishes"
+    ],
+    "a": 2,
+    "e": "Correct answer: Helps to reach agreement."
+   },
+   {
+    "q": "What should you do when you concede?",
+    "o": [
+     "Ask for something in return",
+     "Keep it secret",
+     "Apologise",
+     "Concede again at once"
+    ],
+    "a": 0,
+    "e": "Correct answer: Ask for something in return."
+   },
+   {
+    "q": "What do square brackets mean?",
+    "o": [
+     "That it is secret",
+     "That the text is not yet agreed",
+     "The translation",
+     "That the text is approved"
+    ],
+    "a": 1,
+    "e": "Correct answer: That the text is not yet agreed."
+   },
+   {
+    "q": "What is the most important stage of a negotiation?",
+    "o": [
+     "Saying goodbye",
+     "Taking photographs",
+     "Preparation",
+     "The reception"
+    ],
+    "a": 2,
+    "e": "Correct answer: Preparation."
+   },
+   {
+    "q": "Why repeat what you have heard?",
+    "o": [
+     "To check that you understood correctly",
+     "To mock",
+     "To close the topic",
+     "To play for time"
+    ],
+    "a": 0,
+    "e": "Correct answer: To check that you understood correctly."
+   },
+   {
+    "q": "How does an arbitrator differ from a mediator?",
+    "o": [
+     "The arbitrator translates",
+     "The arbitrator makes a decision",
+     "The arbitrator sits in silence",
+     "The arbitrator makes no proposals"
+    ],
+    "a": 1,
+    "e": "Correct answer: The arbitrator makes a decision."
+   }
+  ],
+  "6": [
+   {
+    "q": "What is MUN?",
+    "o": [
+     "A sports competition",
+     "A real organisation",
+     "A training model of a UN meeting",
+     "A type of visa"
+    ],
+    "a": 2,
+    "e": "Correct answer: A training model of a UN meeting."
+   },
+   {
+    "q": "What does the preamble explain?",
+    "o": [
+     "Why the resolution was written",
+     "The budget table",
+     "The number of votes",
+     "The authors' address"
+    ],
+    "a": 0,
+    "e": "Correct answer: Why the resolution was written."
+   },
+   {
+    "q": "Which word opens an operative clause?",
+    "o": [
+     "Recalling",
+     "Calls upon",
+     "Expressing concern",
+     "Emphasising"
+    ],
+    "a": 1,
+    "e": "Correct answer: Calls upon."
+   },
+   {
+    "q": "How does a delegate speak?",
+    "o": [
+     "As a journalist",
+     "Only as “I”",
+     "In the name of another state",
+     "In the name of “the delegation of Uzbekistan”"
+    ],
+    "a": 3,
+    "e": "Correct answer: In the name of “the delegation of Uzbekistan”."
+   },
+   {
+    "q": "What is the mark of a good delegate?",
+    "o": [
+     "Letting no one speak",
+     "The loudest voice",
+     "Uniting the majority around a draft",
+     "Disrupting the agenda"
+    ],
+    "a": 2,
+    "e": "Correct answer: Uniting the majority around a draft."
+   },
+   {
+    "q": "What comes first in the speech pattern?",
+    "o": [
+     "The problem",
+     "The appeal",
+     "Saying goodbye",
+     "A biography"
+    ],
+    "a": 0,
+    "e": "Correct answer: The problem."
+   },
+   {
+    "q": "When are amendments made?",
+    "o": [
+     "Before the agenda",
+     "After the vote",
+     "When the draft is ready, before the vote",
+     "Never"
+    ],
+    "a": 2,
+    "e": "Correct answer: When the draft is ready, before the vote."
+   },
+   {
+    "q": "What is studied first in preparation?",
+    "o": [
+     "The price of a flag",
+     "The position of the given state",
+     "The names of the other delegates",
+     "The hotel menu"
+    ],
+    "a": 1,
+    "e": "Correct answer: The position of the given state."
+   },
+   {
+    "q": "What should the proposal in a speech be like?",
+    "o": [
+     "Funny",
+     "Hidden",
+     "Concrete",
+     "Too general"
+    ],
+    "a": 2,
+    "e": "Correct answer: Concrete."
+   },
+   {
+    "q": "In which part is the word “recommends” used?",
+    "o": [
+     "In the operative part",
+     "In the preamble",
+     "In the signature",
+     "In the heading"
+    ],
+    "a": 0,
+    "e": "Correct answer: In the operative part."
+   }
+  ],
+  "7": [
+   {
+    "q": "How many main messages is it advised to prepare before an interview?",
+    "o": [
+     "30",
+     "15",
+     "0",
+     "3"
+    ],
+    "a": 3,
+    "e": "Correct answer: 3."
+   },
+   {
+    "q": "What does “off the record” mean?",
+    "o": [
+     "It is not published",
+     "It is published with a name",
+     "A live broadcast",
+     "A written report"
+    ],
+    "a": 0,
+    "e": "Correct answer: It is not published."
+   },
+   {
+    "q": "When are the terms agreed?",
+    "o": [
+     "Never",
+     "A month later",
+     "Before speaking",
+     "After the article appears"
+    ],
+    "a": 2,
+    "e": "Correct answer: Before speaking."
+   },
+   {
+    "q": "Who is told before the press in a crisis?",
+    "o": [
+     "An advertising agency",
+     "No one",
+     "The families of the victims",
+     "The rival team"
+    ],
+    "a": 2,
+    "e": "Correct answer: The families of the victims."
+   },
+   {
+    "q": "What is the drawback of the phrase “no comment”?",
+    "o": [
+     "Very long",
+     "It is not translated",
+     "It sounds as if something is being hidden",
+     "It has no drawback"
+    ],
+    "a": 2,
+    "e": "Correct answer: It sounds as if something is being hidden."
+   },
+   {
+    "q": "What is the best answer to a question you do not know?",
+    "o": [
+     "Offering a guess",
+     "Mocking the topic",
+     "“I will check and let you know”",
+     "Blaming the journalist"
+    ],
+    "a": 2,
+    "e": "Correct answer: “I will check and let you know”."
+   },
+   {
+    "q": "What is a bridging phrase for?",
+    "o": [
+     "To replace the interpreter",
+     "To return to the main message",
+     "To stop the interview",
+     "To pass the time"
+    ],
+    "a": 1,
+    "e": "Correct answer: To return to the main message."
+   },
+   {
+    "q": "What is the first step in a crisis?",
+    "o": [
+     "Waiting",
+     "Writing a post",
+     "Checking the facts",
+     "Announcing an accusation"
+    ],
+    "a": 2,
+    "e": "Correct answer: Checking the facts."
+   },
+   {
+    "q": "What is the text on an official page like?",
+    "o": [
+     "Emotional and hasty",
+     "Ironic",
+     "Without a source",
+     "Short and checked"
+    ],
+    "a": 3,
+    "e": "Correct answer: Short and checked."
+   },
+   {
+    "q": "What does “on the record” mean?",
+    "o": [
+     "The words are kept secret",
+     "The words may be quoted by name",
+     "The document will be lost",
+     "Only music is recorded"
+    ],
+    "a": 1,
+    "e": "Correct answer: The words may be quoted by name."
+   }
+  ],
+  "8": [
+   {
+    "q": "What is a “letter of credence”?",
+    "o": [
+     "A visa",
+     "A letter of credence",
+     "A letter of recall",
+     "A note verbale"
+    ],
+    "a": 1,
+    "e": "Correct answer: A letter of credence."
+   },
+   {
+    "q": "What does the word “treaty” mean?",
+    "o": [
+     "An ambassador",
+     "A mediator",
+     "Agenda",
+     "A treaty"
+    ],
+    "a": 3,
+    "e": "Correct answer: A treaty."
+   },
+   {
+    "q": "What does “shall” express in a treaty?",
+    "o": [
+     "A question",
+     "A recommendation",
+     "A doubt",
+     "An obligation"
+    ],
+    "a": 3,
+    "e": "Correct answer: An obligation."
+   },
+   {
+    "q": "What is the English for «оговорка»?",
+    "o": [
+     "Agenda",
+     "Recall",
+     "Reservation",
+     "Ratification"
+    ],
+    "a": 2,
+    "e": "Correct answer: Reservation."
+   },
+   {
+    "q": "What is the English for «повестка дня»?",
+    "o": [
+     "Agenda",
+     "A letter of recall",
+     "Settlement",
+     "Statement"
+    ],
+    "a": 0,
+    "e": "Correct answer: Agenda."
+   },
+   {
+    "q": "What is “mediation”?",
+    "o": [
+     "An average",
+     "Helping the parties to agree",
+     "Deep thought",
+     "Medicine"
+    ],
+    "a": 1,
+    "e": "Correct answer: Helping the parties to agree."
+   },
+   {
+    "q": "To whom is an “exequatur” given?",
+    "o": [
+     "To a journalist",
+     "To a judge",
+     "To an ambassador",
+     "To the head of a consular post"
+    ],
+    "a": 3,
+    "e": "Correct answer: To the head of a consular post."
+   },
+   {
+    "q": "What does “take note of” mean?",
+    "o": [
+     "Signing",
+     "Noting something",
+     "Full approval",
+     "Refusal"
+    ],
+    "a": 1,
+    "e": "Correct answer: Noting something."
+   },
+   {
+    "q": "What is the person acting for an absent ambassador called in English?",
+    "o": [
+     "Honorary consul",
+     "Observer",
+     "Rapporteur",
+     "Chargé d’affaires ad interim"
+    ],
+    "a": 3,
+    "e": "Correct answer: Chargé d’affaires ad interim."
+   },
+   {
+    "q": "What is the Russian for “ceasefire”?",
+    "o": [
+     "Прекращение огня",
+     "Посредничество",
+     "Поддержание мира",
+     "Соглашение"
+    ],
+    "a": 0,
+    "e": "Correct answer: Прекращение огня."
+   }
+  ]
+ }
+}

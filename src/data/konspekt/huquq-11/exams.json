@@ -7,7 +7,7 @@
   {"q":"Rahbarlar uchun sinov muddati ko‘pi bilan qancha?","o":["9 oy","12 oy","6 oy","3 oy"],"a":2,"e":"Rahbarlar va shunga o‘xshash ayrim toifalar uchun 6 oy.","t":3},
   {"q":"Muddatli shartnoma uzaytirilganda jami necha yildan oshmasligi kerak?","o":["10 yildan","5 yildan","3 yildan","7 yildan"],"a":1,"e":"Bir muddat 3 yil, jami 5 yil.","t":3},
   {"q":"Shartnomani xodim tashabbusi bilan bekor qilish qaysi moddada?","o":["160-moddada","161-moddada","130-moddada","118-moddada"],"a":0,"e":"160 — xodim, 161 — ish beruvchi tashabbusi.","t":3},
-  {"q":"Ketma-ket ikki kunda ortiqcha ish necha soatdan oshmasligi kerak?","o":["8 soatdan","4 soatdan","2 soatdan","6 soatdan"],"a":1,"e":"Ikki kunda 4 soat, yiliga 120 soat.","t":4},
+  {"q":"Umumiy qoidaga ko‘ra, ketma-ket ikki kunda ortiqcha ish necha soatdan oshmasligi kerak?","o":["8 soatdan","4 soatdan","2 soatdan","6 soatdan"],"a":1,"e":"190-modda: ketma-ket ikki kunda 4 soat.","t":4},
   {"q":"Eski kodeksda eng kam ta’til qancha edi?","o":["15 ish kuni","30 ish kuni","10 ish kuni","21 kalendar kun"],"a":0,"e":"Eski: 15 ish kuni, hozir: 21 kalendar kun.","t":4},
   {"q":"Kim qisqartirilgan ish vaqtiga haqli?","o":["Ta’tildan qaytgan xodim","Har qanday rahbar","Yangi kelgan xodim","Zararli sharoitda ishlovchi"],"a":3,"e":"Nogironligi bor va zararli sharoitdagilar uchun qisqartirilgan.","t":4},
   {"q":"Soatiga 20 000 so‘m oluvchi xodim 2 soat ortiqcha ishladi. Kamida qancha to‘lanadi?","o":["60 000 so‘m","50 000 so‘m","40 000 so‘m","80 000 so‘m"],"a":0,"e":"20 000 × 1,5 × 2 = 60 000.","t":5},

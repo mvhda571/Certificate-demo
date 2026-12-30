@@ -40,7 +40,7 @@
   {"q":"What is the minimum annual basic leave?","o":["15 calendar days","30 calendar days","21 calendar days","10 calendar days"],"a":2,"e":"Article 217: at least 21 calendar days."},
   {"q":"How many hours a week at most does an employee aged 17 work?","o":["24 hours","36 hours","30 hours","40 hours"],"a":1,"e":"Ages 16–18 — 36 hours."},
   {"q":"What is the weekly norm for an employee aged 15?","o":["24 hours","12 hours","36 hours","40 hours"],"a":0,"e":"Under 16 — 24 hours."},
-  {"q":"How many hours of overtime a year are allowed at most?","o":["40 hours","200 hours","60 hours","120 hours"],"a":3,"e":"40 – 21 – 120: week, leave, overtime."},
+  {"q":"How many hours of overtime a year are allowed at most in unfavourable working conditions?","o":["40 hours","200 hours","60 hours","120 hours"],"a":3,"e":"Article 479: in unfavourable working conditions, no more than 120 hours a year."},
   {"q":"Which hours are night time?","o":["23:00 to 7:00","00:00 to 5:00","22:00 to 6:00","20:00 to 8:00"],"a":2,"e":"Night time is from 22:00 to 6:00."},
   {"q":"What is the minimum leave of an employee who is a minor?","o":["40 calendar days","30 calendar days","21 calendar days","15 calendar days"],"a":1,"e":"Minors get at least 30 calendar days."},
   {"q":"What do calendar days include?","o":["Days off as well","Only working days","Only holidays","Only Fridays"],"a":0,"e":"Unlike working days, calendar days include days off."},
@@ -122,7 +122,7 @@
  "11": [
   {"q":"Which court hears a complaint against a state body’s decision?","o":["The civil court","The criminal court","The economic court","The administrative court"],"a":3,"e":"The administrative court hears complaints against state bodies."},
   {"q":"What is the state fee for an administrative complaint?","o":["The hokim sets it","1 base calculation amount","None is charged","5 base calculation amounts"],"a":2,"e":"There is no fee for an administrative complaint."},
-  {"q":"Within what time does one apply to the administrative court as a general rule?","o":["Within 10 calendar days","Within 30 calendar days","Within 1 year","Within 3 days"],"a":1,"e":"The general rule is 30 calendar days."},
+  {"q":"Within what time does one apply to the administrative court as a general rule?","o":["Within 10 days","Within 6 months","Within 1 year","Within 3 days"],"a":1,"e":"Article 186: the general rule is 6 months; 10 days for a decision of a state enforcement officer."},
   {"q":"In whose favour is an unclear point in the law interpreted?","o":["The interested person’s","No one’s","The judge’s","The state body’s"],"a":0,"e":"A point that cannot be cleared up favours the citizen."},
   {"q":"Which court hears an inheritance dispute?","o":["The criminal court","The administrative court","The economic court","The civil court"],"a":3,"e":"Civil court: family, inheritance and housing disputes."},
   {"q":"Which court hears a dispute between two entrepreneurs?","o":["The administrative court","The civil court","The economic court","The Constitutional Court"],"a":2,"e":"The economic court hears disputes between entrepreneurs."},

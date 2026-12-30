@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "Which religious movement was also recognised after Westphalia?",
+   "o": [
+    "Islam",
+    "Calvinism",
+    "Judaism",
+    "Buddhism"
+   ],
+   "a": 1,
+   "e": "Correct answer: Calvinism.",
+   "t": 2
+  },
+  {
+   "q": "Did the USA join the League of Nations?",
+   "o": [
+    "Yes, in 1919",
+    "Yes, as a founder",
+    "No",
+    "Yes, in 1939"
+   ],
+   "a": 2,
+   "e": "Correct answer: No.",
+   "t": 5
+  },
+  {
+   "q": "The year of the first Hague peace conference?",
+   "o": [
+    "1899",
+    "1919",
+    "1864",
+    "1907"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1899.",
+   "t": 4
+  },
+  {
+   "q": "What were the years of the Congress of Vienna?",
+   "o": [
+    "1878–1880",
+    "1848–1849",
+    "1789–1799",
+    "1814–1815"
+   ],
+   "a": 3,
+   "e": "Correct answer: 1814–1815.",
+   "t": 3
+  },
+  {
+   "q": "Which state did Clemenceau represent?",
+   "o": [
+    "Italy",
+    "France",
+    "The USA",
+    "Britain"
+   ],
+   "a": 1,
+   "e": "Correct answer: France.",
+   "t": 5
+  },
+  {
+   "q": "What is Article 231 of the Treaty of Versailles about?",
+   "o": [
+    "The Olympics",
+    "Responsibility for the war",
+    "A maritime border",
+    "The ranks of ambassadors"
+   ],
+   "a": 1,
+   "e": "Correct answer: Responsibility for the war.",
+   "t": 5
+  },
+  {
+   "q": "Who was not in the Triple Entente?",
+   "o": [
+    "Britain",
+    "Russia",
+    "Italy",
+    "France"
+   ],
+   "a": 2,
+   "e": "Correct answer: Italy.",
+   "t": 4
+  },
+  {
+   "q": "The year of the first Geneva Convention?",
+   "o": [
+    "1815",
+    "1949",
+    "1864",
+    "1899"
+   ],
+   "a": 2,
+   "e": "Correct answer: 1864.",
+   "t": 4
+  },
+  {
+   "q": "What was the 1878 Congress of Berlin about?",
+   "o": [
+    "America",
+    "The Balkans",
+    "Africa",
+    "Outer space"
+   ],
+   "a": 1,
+   "e": "Correct answer: The Balkans.",
+   "t": 4
+  },
+  {
+   "q": "What did the Washington Conference regulate?",
+   "o": [
+    "The ratio of naval forces",
+    "Outer space activities",
+    "Nuclear weapons",
+    "A European currency"
+   ],
+   "a": 0,
+   "e": "Correct answer: The ratio of naval forces.",
+   "t": 5
+  },
+  {
+   "q": "What made Byzantine diplomacy distinctive?",
+   "o": [
+    "War alone",
+    "Trained envoys and splendid reception ceremonies",
+    "Sending no envoys at all",
+    "Piracy"
+   ],
+   "a": 1,
+   "e": "Correct answer: Trained envoys and splendid reception ceremonies.",
+   "t": 1
+  },
+  {
+   "q": "What was new about the Congress of Westphalia?",
+   "o": [
+    "The method of multilateral negotiation",
+    "Nuclear control",
+    "Using the internet",
+    "A UN chairmanship"
+   ],
+   "a": 0,
+   "e": "Correct answer: The method of multilateral negotiation.",
+   "t": 2
+  },
+  {
+   "q": "Which state did Castlereagh represent?",
+   "o": [
+    "Austria",
+    "Russia",
+    "Spain",
+    "Great Britain"
+   ],
+   "a": 3,
+   "e": "Correct answer: Great Britain.",
+   "t": 3
+  },
+  {
+   "q": "In which city was the peace signed?",
+   "o": [
+    "Locarno",
+    "Vienna",
+    "Versailles",
+    "Münster"
+   ],
+   "a": 3,
+   "e": "Correct answer: Münster.",
+   "t": 2
+  },
+  {
+   "q": "Who was a proxenos?",
+   "o": [
+    "A citizen who acted as patron of foreigners",
+    "A priest",
+    "An army commander",
+    "A lawmaker"
+   ],
+   "a": 0,
+   "e": "Correct answer: A citizen who acted as patron of foreigners.",
+   "t": 1
+  },
+  {
+   "q": "To which century does the Egyptian–Hittite treaty belong?",
+   "o": [
+    "XIII century BC",
+    "XV century",
+    "V century AD",
+    "I century BC"
+   ],
+   "a": 0,
+   "e": "Correct answer: XIII century BC.",
+   "t": 1
+  },
+  {
+   "q": "In which year did Grotius's main work appear?",
+   "o": [
+    "1748",
+    "1513",
+    "1625",
+    "1648"
+   ],
+   "a": 2,
+   "e": "Correct answer: 1625.",
+   "t": 2
+  },
+  {
+   "q": "Where was the 1818 congress that supplemented the regulations held?",
+   "o": [
+    "In Aachen",
+    "In Paris",
+    "In Berlin",
+    "In London"
+   ],
+   "a": 0,
+   "e": "Correct answer: In Aachen.",
+   "t": 3
+  },
+  {
+   "q": "What are the Amarna letters?",
+   "o": [
+    "A Chinese chronicle",
+    "Venetian reports",
+    "Diplomatic letters of the rulers of Egypt and the East",
+    "A collection of Roman laws"
+   ],
+   "a": 2,
+   "e": "Correct answer: Diplomatic letters of the rulers of Egypt and the East.",
+   "t": 1
+  },
+  {
+   "q": "With whom was the Treaty of Versailles made?",
+   "o": [
+    "Bulgaria",
+    "Hungary",
+    "Austria",
+    "Germany"
+   ],
+   "a": 3,
+   "e": "Correct answer: Germany.",
+   "t": 5
+  }
+ ],
+ "final": [
+  {
+   "q": "What was the aim of the Concert of Europe?",
+   "o": [
+    "Reforming the church",
+    "Creating a single state",
+    "Keeping balance and agreement",
+    "Seizing America"
+   ],
+   "a": 2,
+   "e": "Correct answer: Keeping balance and agreement.",
+   "t": 3
+  },
+  {
+   "q": "What do historians say about the idea of sovereignty?",
+   "o": [
+    "It arose only in the XX century",
+    "It never existed",
+    "It took shape gradually",
+    "It appeared in one day in 1648"
+   ],
+   "a": 2,
+   "e": "Correct answer: It took shape gradually.",
+   "t": 2
+  },
+  {
+   "q": "What was the 1878 Congress of Berlin about?",
+   "o": [
+    "America",
+    "The Balkans",
+    "Africa",
+    "Outer space"
+   ],
+   "a": 1,
+   "e": "Correct answer: The Balkans.",
+   "t": 4
+  },
+  {
+   "q": "The year of the Treaties of Rome?",
+   "o": [
+    "1957",
+    "2009",
+    "1992",
+    "1951"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1957.",
+   "t": 10
+  },
+  {
+   "q": "What are the Amarna letters?",
+   "o": [
+    "A Chinese chronicle",
+    "Venetian reports",
+    "Diplomatic letters of the rulers of Egypt and the East",
+    "A collection of Roman laws"
+   ],
+   "a": 2,
+   "e": "Correct answer: Diplomatic letters of the rulers of Egypt and the East.",
+   "t": 1
+  },
+  {
+   "q": "Where did jus gentium take shape?",
+   "o": [
+    "In Egypt",
+    "In Venice",
+    "In China",
+    "In Rome"
+   ],
+   "a": 3,
+   "e": "Correct answer: In Rome.",
+   "t": 1
+  },
+  {
+   "q": "How many states originally signed the 1942 declaration?",
+   "o": [
+    "193",
+    "26",
+    "51",
+    "5"
+   ],
+   "a": 1,
+   "e": "Correct answer: 26.",
+   "t": 7
+  },
+  {
+   "q": "What were the years of the Korean War?",
+   "o": [
+    "1945–1948",
+    "1950–1953",
+    "1965–1973",
+    "1961–1963"
+   ],
+   "a": 1,
+   "e": "Correct answer: 1950–1953.",
+   "t": 8
+  },
+  {
+   "q": "Did the USA join the League of Nations?",
+   "o": [
+    "Yes, in 1919",
+    "Yes, as a founder",
+    "No",
+    "Yes, in 1939"
+   ],
+   "a": 2,
+   "e": "Correct answer: No.",
+   "t": 5
+  },
+  {
+   "q": "Since when has the G20 met at leaders' level?",
+   "o": [
+    "2008",
+    "2001",
+    "1995",
+    "2015"
+   ],
+   "a": 0,
+   "e": "Correct answer: 2008.",
+   "t": 10
+  },
+  {
+   "q": "What did Japan seize in 1931?",
+   "o": [
+    "Vietnam",
+    "The Philippines",
+    "Korea",
+    "Manchuria"
+   ],
+   "a": 3,
+   "e": "Correct answer: Manchuria.",
+   "t": 6
+  },
+  {
+   "q": "The year of the first Geneva Convention?",
+   "o": [
+    "1815",
+    "1949",
+    "1864",
+    "1899"
+   ],
+   "a": 2,
+   "e": "Correct answer: 1864.",
+   "t": 4
+  },
+  {
+   "q": "What did the Washington Conference regulate?",
+   "o": [
+    "The ratio of naval forces",
+    "Outer space activities",
+    "Nuclear weapons",
+    "A European currency"
+   ],
+   "a": 0,
+   "e": "Correct answer: The ratio of naval forces.",
+   "t": 5
+  },
+  {
+   "q": "The year of the Treaty of Lausanne?",
+   "o": [
+    "1923",
+    "1945",
+    "1919",
+    "1920"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1923.",
+   "t": 5
+  },
+  {
+   "q": "What did the 1815 regulations set?",
+   "o": [
+    "The ranks of ambassadors",
+    "A maritime border",
+    "A single currency",
+    "The form of a passport"
+   ],
+   "a": 0,
+   "e": "Correct answer: The ranks of ambassadors.",
+   "t": 3
+  },
+  {
+   "q": "When was the Yalta Conference held?",
+   "o": [
+    "July 1944",
+    "July 1945",
+    "February 1945",
+    "November 1943"
+   ],
+   "a": 2,
+   "e": "Correct answer: February 1945.",
+   "t": 7
+  },
+  {
+   "q": "Which people were famous as trade intermediaries on the Silk Road?",
+   "o": [
+    "Sogdians",
+    "Etruscans",
+    "Normans",
+    "Phoenicians"
+   ],
+   "a": 0,
+   "e": "Correct answer: Sogdians.",
+   "t": 1
+  },
+  {
+   "q": "Which states did the Truman Doctrine help first?",
+   "o": [
+    "Cuba and Mexico",
+    "Korea and Vietnam",
+    "India and Iran",
+    "Greece and Turkey"
+   ],
+   "a": 3,
+   "e": "Correct answer: Greece and Turkey.",
+   "t": 8
+  },
+  {
+   "q": "When was the Triple Alliance formed?",
+   "o": [
+    "1882",
+    "1914",
+    "1907",
+    "1871"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1882.",
+   "t": 4
+  },
+  {
+   "q": "Who was not a founder of the Non-Aligned Movement?",
+   "o": [
+    "Kissinger",
+    "Nehru",
+    "Tito",
+    "Nasser"
+   ],
+   "a": 0,
+   "e": "Correct answer: Kissinger.",
+   "t": 9
+  },
+  {
+   "q": "When did the League of Nations begin work?",
+   "o": [
+    "1914",
+    "1920",
+    "1945",
+    "1933"
+   ],
+   "a": 1,
+   "e": "Correct answer: 1920.",
+   "t": 6
+  },
+  {
+   "q": "The year of the Bandung Conference?",
+   "o": [
+    "1945",
+    "1975",
+    "1961",
+    "1955"
+   ],
+   "a": 3,
+   "e": "Correct answer: 1955.",
+   "t": 9
+  },
+  {
+   "q": "What is Article 231 of the Treaty of Versailles about?",
+   "o": [
+    "The Olympics",
+    "Responsibility for the war",
+    "A maritime border",
+    "The ranks of ambassadors"
+   ],
+   "a": 1,
+   "e": "Correct answer: Responsibility for the war.",
+   "t": 5
+  },
+  {
+   "q": "Which religious movement was also recognised after Westphalia?",
+   "o": [
+    "Islam",
+    "Calvinism",
+    "Judaism",
+    "Buddhism"
+   ],
+   "a": 1,
+   "e": "Correct answer: Calvinism.",
+   "t": 2
+  },
+  {
+   "q": "What kind of rule is the inviolability of an envoy?",
+   "o": [
+    "A very old custom",
+    "A novelty of the XX century",
+    "Only a European rule",
+    "Only a UN rule"
+   ],
+   "a": 0,
+   "e": "Correct answer: A very old custom.",
+   "t": 1
+  },
+  {
+   "q": "In which field was the European community of 1951?",
+   "o": [
+    "Coal and steel",
+    "Education",
+    "Space",
+    "Sport"
+   ],
+   "a": 0,
+   "e": "Correct answer: Coal and steel.",
+   "t": 10
+  },
+  {
+   "q": "Who were the parties to the Treaty of Rapallo?",
+   "o": [
+    "The USA and Japan",
+    "France and Italy",
+    "Britain and Turkey",
+    "Germany and Soviet Russia"
+   ],
+   "a": 3,
+   "e": "Correct answer: Germany and Soviet Russia.",
+   "t": 6
+  },
+  {
+   "q": "What made Byzantine diplomacy distinctive?",
+   "o": [
+    "War alone",
+    "Trained envoys and splendid reception ceremonies",
+    "Sending no envoys at all",
+    "Piracy"
+   ],
+   "a": 1,
+   "e": "Correct answer: Trained envoys and splendid reception ceremonies.",
+   "t": 1
+  },
+  {
+   "q": "When did the UN Charter enter into force?",
+   "o": [
+    "1 January 1942",
+    "26 June 1945",
+    "10 December 1948",
+    "24 October 1945"
+   ],
+   "a": 3,
+   "e": "Correct answer: 24 October 1945.",
+   "t": 7
+  },
+  {
+   "q": "Where was the voting procedure in the Security Council agreed?",
+   "o": [
+    "In Paris",
+    "In Yalta",
+    "In Tehran",
+    "In Locarno"
+   ],
+   "a": 1,
+   "e": "Correct answer: In Yalta.",
+   "t": 7
+  }
+ ]
+}

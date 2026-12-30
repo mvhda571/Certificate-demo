@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { useUserStore } from '../store/useUserStore'
 import { formatLocalizedDate } from '../utils/format'
+import { ContentStatus } from './ContentStatus'
 import { FiCheckCircle, FiSend, FiXCircle } from 'react-icons/fi'
 
 // Profil → "Telegram botni ulash": server 10 daqiqalik bir martalik havola beradi, bot uni tekshirib ulaydi.
@@ -29,7 +30,7 @@ export function TelegramLinkCard() {
     setStatus(data)
     if (data.linked) setWaiting(false)
   }, () => {
-    setStatus(current => current || { linked: false, unavailable: true })
+    setStatus(current => current && !current.unavailable ? current : { linked: false, unavailable: true })
   }), [])
 
   useEffect(() => {
@@ -87,7 +88,7 @@ export function TelegramLinkCard() {
         <h2 className="text-lg font-bold">Telegram bot</h2>
         <p className="text-sm text-slate-500">{t('ui.telegram.text')}</p>
       </div>
-      {status && <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold ${linked ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'}`}>
+      {status && !status.unavailable && <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold ${linked ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'}`}>
         {linked ? <><FiCheckCircle/> {t('ui.telegram.linked')}</> : <><FiXCircle/> {t('ui.telegram.notLinked')}</>}
       </span>}
     </div>
@@ -108,11 +109,11 @@ export function TelegramLinkCard() {
       </div>
     </div>}
     {status?.botUsername === null && <p className="text-sm text-slate-500">{t('ui.telegram.botMissing')}</p>}
-    <div className="flex flex-wrap gap-2">
+    {status?.unavailable ? <ContentStatus error="telegram" text={t('ui.telegram.statusError')} retry={() => { setStatus(null); void refresh() }} className="py-2"/> : <div className="flex flex-wrap gap-2">
       {linked
         ? <button type="button" disabled={busy} onClick={disconnect} className="btn-secondary disabled:opacity-60">{t('ui.telegram.unlink')}</button>
         : <button type="button" disabled={busy || !status || status.botUsername === null} onClick={connect} className="btn-primary disabled:opacity-60"><FiSend/> {t('ui.telegram.link')}</button>}
       {linked && status.botUsername && <a href={`https://t.me/${status.botUsername}`} target="_blank" rel="noreferrer" className="btn-secondary"><FiSend/> {t('ui.telegram.openBot')}</a>}
-    </div>
+    </div>}
   </section>
 }

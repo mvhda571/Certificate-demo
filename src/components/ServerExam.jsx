@@ -5,6 +5,7 @@ import { createPortal } from 'react-dom'
 import { HiArrowRight as FiArrowRight, HiCheck as FiCheck, HiClock as FiClock, HiRefresh as FiRefresh, HiX as FiX } from 'react-icons/hi'
 import { fetchJson } from '../utils/fetchJson'
 import { apiErrorText } from '../utils/apiErrors'
+import { testTitle } from '../utils/examResult'
 import { EssayCheck } from './EssayCheck'
 import { MathText } from './MathText'
 import { ReportQuestionButton } from './ReportQuestionButton'
@@ -85,6 +86,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
   const [session, setSession] = useState(draft?.session || null)
   const [confirm, setConfirm] = useState('')
   const [error, setError] = useState('')
+  const [attempt, setAttempt] = useState(0)
   const [answers, setAnswers] = useState(draft?.answers || {})
   const [result, setResult] = useState(null)
   const [submitting, setSubmitting] = useState(false)
@@ -104,7 +106,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
       setSession({ ...data, deadlineMs, partDeadlineMs: data.parts ? deadlineMs - data.parts[1].seconds * 1000 : null })
     }, failure => { if (alive) setError(failure.message) })
     return () => { alive = false }
-  }, [draft, startKey])
+  }, [draft, startKey, attempt])
 
   useEffect(() => { if (session && !result) saveDraft(userId, startKey, session, answers) }, [answers, result, session, startKey, userId])
 
@@ -149,10 +151,11 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
   // Sahifa ustida, body ichida chiziladi: sayt sarlavhasi (z-999) taymer va chiqish tugmasini yopib qolmasin.
   const shell = children => createPortal(<div ref={scrollRef} className="fixed inset-0 z-[1100] overflow-y-auto bg-slate-100 text-slate-950 dark:bg-slate-950 dark:text-slate-100">{children}</div>, document.body)
   if (!session) return shell(<div className="mx-auto max-w-xl p-8 text-center">
-    {error ? <><p className="font-semibold text-red-600">{apiErrorText(error)}</p><button type="button" onClick={onClose} className="btn-secondary mt-4">{t('ui.close')}</button></> : <p className="text-slate-500">{t('ui.exam.loading')}</p>}
+    {error ? <><p className="font-semibold text-red-600">{apiErrorText(error)}</p><div className="mt-4 flex justify-center gap-3"><button type="button" onClick={() => { setError(''); setAttempt(value => value + 1) }} className="btn-primary">{t('konspekt.retry')}</button><button type="button" onClick={onClose} className="btn-secondary">{t('ui.close')}</button></div></> : <p className="text-slate-500">{t('ui.exam.loading')}</p>}
   </div>)
 
   const { questions } = session
+  const title = testTitle(t, session)
   const firstPart = Boolean(session.partDeadlineMs)
   const split = session.parts?.[0].count || 0
   // Imtihon paytida faqat joriy qism ko'rinadi, natijada hammasi.
@@ -167,7 +170,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
   return shell(<>
     <div className="sticky top-0 z-10 border-b border-slate-200 bg-white/95 px-4 pb-3 pt-[calc(.75rem+var(--tg-top,0px))] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
       <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
-        <div className="min-w-0"><p className="truncate text-xs font-bold uppercase tracking-wider text-orange-600">{subtitle}</p><h2 className="truncate text-lg font-black">{session.title}</h2></div>
+        <div className="min-w-0"><p className="truncate text-xs font-bold uppercase tracking-wider text-orange-600">{subtitle}</p><h2 className="truncate text-lg font-black">{title}</h2></div>
         {result ? <button type="button" onClick={onClose} className="icon-button" aria-label={t('ui.close')}><FiX/></button> : <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <span className="text-xs font-semibold text-slate-500 sm:text-sm">{answeredCount}/{visibleCount}</span>
           <span role="timer" aria-label={t('ui.exam.timeLeft')} className={`flex items-center gap-2 rounded-xl px-3 py-2 font-mono text-lg font-black ${remaining !== null && remaining <= 60 ? 'bg-red-50 text-red-600 dark:bg-red-500/10' : 'bg-slate-100 dark:bg-slate-800'}`}><FiClock className="h-4 w-4"/>{formatTime(remaining ?? session.durationSeconds)}</span>
@@ -184,7 +187,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
         <div ref={resultCardRef} className="flex flex-wrap items-center gap-5 bg-white p-1 dark:bg-slate-900 sm:flex-nowrap">
           <span className="grid h-20 w-20 shrink-0 place-items-center rounded-full bg-orange-100 text-xl font-black text-orange-600 dark:bg-orange-500/15">{result.maxPoints ? result.points : `${result.earned}/${result.max}`}</span>
           <div>
-            <p className="text-xs font-bold uppercase tracking-wider text-orange-500">Certificate Academy · {session.title}</p>
+            <p className="text-xs font-bold uppercase tracking-wider text-orange-500">Certificate Academy · {title}</p>
             <p className="mb-1 text-lg font-black text-violet-700 dark:text-violet-300">{t(`nishon.result.${examMood(result.percent)}`)}</p>
             <p className="text-xl font-black">{result.percent}% · {grade ? t('ui.exam.grade', { grade }) : t('ui.exam.noGrade')}</p>
             <p className="mt-1 text-xs text-slate-500">{t('ui.exam.gradeNote')}</p>
@@ -194,7 +197,7 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
           <MyNishon mood={examMood(result.percent)} className="mx-auto h-36 w-auto sm:ml-auto sm:mr-0"/>
         </div>
         {result.sections && <div className="mt-5"><p className="text-sm font-bold">{t('ui.exam.sections', { points: result.points, max: result.maxPoints })}</p><ul className="mt-3 space-y-2">{result.sections.map(row => <li key={row.name} className="text-sm"><div className="flex justify-between gap-3"><span>{row.name}</span><b className="shrink-0">{row.earned} / {row.max}</b></div><div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-orange-500" style={{ width: `${row.earned / row.max * 100}%` }}/></div></li>)}</ul></div>}
-        <ShareResultButtons cardRef={resultCardRef} fileName={`natija-${session.title}`} shareText={`Certificate Academy: ${session.title} — ${result.percent}%`} className="mt-5"/>
+        <ShareResultButtons cardRef={resultCardRef} fileName={`natija-${title}`} shareText={`Certificate Academy: ${title} — ${result.percent}%`} className="mt-5"/>
         {weakTopics.length > 0 && onOpenTopic && <div className="mt-5"><p className="text-sm font-bold">{t('ui.exam.weak')}</p><div className="mt-3 flex flex-wrap gap-2">{weakTopics.map(topic => <button type="button" key={topic.id} onClick={() => onOpenTopic(topic.id)} className="rounded-xl border border-orange-200 bg-white px-3 py-2 text-left text-xs font-semibold text-orange-700 hover:bg-orange-50 dark:border-orange-500/30 dark:bg-slate-900 dark:text-orange-300">{topic.id}. {topic.title}</button>)}</div></div>}
         <div className="mt-6 flex flex-wrap gap-3">
           {onRetry && <button type="button" onClick={onRetry} className="btn-secondary"><FiRefresh/> {t('ui.exam.newVariant')}</button>}

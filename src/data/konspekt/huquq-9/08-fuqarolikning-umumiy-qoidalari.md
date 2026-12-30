@@ -27,7 +27,7 @@ slug: "08-fuqarolikning-umumiy-qoidalari"
 | **Soddalashtirilgan** | Vatandoshlarga; O‘zbekistonda yashovchi fuqaro qarindoshi bo‘lsa |
 | **Alohida** | Olim, sportchi, yozuvchi va boshqalarga, milliy manfaatdan kelib chiqib |
 
-Umumiy tartibda 5 yil uzluksiz sanalishi uchun yiliga chet elda bo‘lish **183 kundan** oshmasligi kerak. Fuqarolik masalasini **Prezident** hal qiladi.
+Umumiy tartibda fuqaroligi bo‘lmagan shaxsning 5 yili uzluksiz sanalishi uchun u yiliga chet elda **183 kundan** ko‘p bo‘lmasligi kerak (Fuqarolik to‘g‘risidagi qonun, 19-modda). Fuqarolik masalasini **Prezident** hal qiladi.
 
 **Boshqa shaxslar (24-modda):** chet el fuqarosi — boshqa davlat fuqaroligiga mansub; fuqaroligi bo‘lmagan shaxs (apatrid) — hech bir davlat fuqarosi emas. Ular saylovda qatnashmaydi va harbiy xizmatni o‘tash majburiyati yo‘q.
 
@@ -35,7 +35,7 @@ Umumiy tartibda 5 yil uzluksiz sanalishi uchun yiliga chet elda bo‘lish **183 
 Bola faqat O‘zbekistonda tug‘ilgani uchun fuqaro bo‘ladi deb o‘ylash. Asosiysi — **ota-onaning fuqaroligi**.
 
 ## Eslab qolish hiylasi
-**5 yil yashadi, 183 kundan oshmadi.**
+**Umumiy tartib — 5 yil. Fuqaroligi bo‘lmagan shaxs chet elda 183 kundan oshmaydi.**
 
 ## Tez tekshiruv
 1. Umumiy tartibda necha yil yashash kerak? — Uzluksiz 5 yil.

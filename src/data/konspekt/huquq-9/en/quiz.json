@@ -87,7 +87,7 @@
   {"q":"What is citizenship?","o":["A lasting legal bond between a person and the state","Permission to live in the country temporarily","Belonging to one ethnic group","Taking part in an election once"],"a":0,"e":"Citizenship is a lasting legal bond shown in mutual rights and duties."},
   {"q":"Which article sets out single citizenship?","o":["Article 8","Article 17","Article 24","Article 22"],"a":3,"e":"Article 22: Uzbekistan has single citizenship."},
   {"q":"How many years of uninterrupted residence does the general procedure require?","o":["10 years","3 years","5 years","7 years"],"a":2,"e":"It requires 5 years of uninterrupted residence on a residence permit."},
-  {"q":"How many days a year abroad must not be exceeded for residence to be uninterrupted?","o":["90 days","183 days","365 days","30 days"],"a":1,"e":"Time abroad must not exceed 183 days a year."},
+  {"q":"How many days a year at most may a stateless person be abroad for their residence to count as uninterrupted?","o":["90 days","183 days","365 days","30 days"],"a":1,"e":"Article 19: a stateless person’s time abroad must not exceed 183 days a year."},
   {"q":"What is a person who is not a citizen of any state called?","o":["An apatride","A foreign citizen","A consul","A compatriot"],"a":0,"e":"An apatride is a stateless person."},
   {"q":"Who decides on admission to the citizenship of Uzbekistan?","o":["The hokim of the region","The Senate","The Minister of Justice","The President"],"a":3,"e":"The President decides citizenship matters."},
   {"q":"Under which procedure do compatriots receive citizenship?","o":["General","Special","Simplified","Judicial"],"a":2,"e":"The simplified procedure is for compatriots and those with a citizen relative."},

@@ -1,0 +1,900 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "How many principles are listed by name in Article 17 of the Constitution?",
+    "o": [
+     "10",
+     "12",
+     "3",
+     "6"
+    ],
+    "a": 3,
+    "e": "Correct answer: 6."
+   },
+   {
+    "q": "Which article covers forming alliances and leaving them?",
+    "o": [
+     "18",
+     "55",
+     "109",
+     "15"
+    ],
+    "a": 0,
+    "e": "Correct answer: 18."
+   },
+   {
+    "q": "Which article defines the relation of an international treaty to a law?",
+    "o": [
+     "18",
+     "15",
+     "23",
+     "95"
+    ],
+    "a": 1,
+    "e": "Correct answer: 15."
+   },
+   {
+    "q": "Which principle is not in Article 17?",
+    "o": [
+     "Inviolability of borders",
+     "The status of a neutral state",
+     "Sovereign equality",
+     "Territorial integrity"
+    ],
+    "a": 1,
+    "e": "Correct answer: The status of a neutral state."
+   },
+   {
+    "q": "Whom does the state's care in Article 23 concern?",
+    "o": [
+     "Ambassadors' children",
+     "Compatriots living abroad",
+     "Foreign investors",
+     "Tourists"
+    ],
+    "a": 1,
+    "e": "Correct answer: Compatriots living abroad."
+   },
+   {
+    "q": "What kind of foreign policy does Article 18 describe?",
+    "o": [
+     "Peace-loving",
+     "Aggressive",
+     "With neutral status",
+     "Isolated"
+    ],
+    "a": 0,
+    "e": "Correct answer: Peace-loving."
+   },
+   {
+    "q": "When is the rule of a treaty applied?",
+    "o": [
+     "Never",
+     "Only if a court asks",
+     "If a law contains a different rule",
+     "Only in war"
+    ],
+    "a": 2,
+    "e": "Correct answer: If a law contains a different rule."
+   },
+   {
+    "q": "What is taken into account when joining an alliance?",
+    "o": [
+     "The interests, well-being and security of the people",
+     "Only the size of the territory",
+     "Only the volume of trade",
+     "Only the closeness of languages"
+    ],
+    "a": 0,
+    "e": "Correct answer: The interests, well-being and security of the people."
+   },
+   {
+    "q": "What has supreme legal force throughout the territory?",
+    "o": [
+     "The Constitution",
+     "An embassy note",
+     "A ministry order",
+     "A government decision"
+    ],
+    "a": 0,
+    "e": "Correct answer: The Constitution."
+   },
+   {
+    "q": "Where is “peaceful settlement of disputes” written?",
+    "o": [
+     "In Article 133",
+     "In Article 17",
+     "In Article 1",
+     "In Article 65"
+    ],
+    "a": 1,
+    "e": "Correct answer: In Article 17."
+   }
+  ],
+  "2": [
+   {
+    "q": "Who appoints Uzbekistan's ambassador under the Constitution?",
+    "o": [
+     "The minister of foreign affairs",
+     "The Senate",
+     "The Prime Minister",
+     "The Legislative Chamber"
+    ],
+    "a": 1,
+    "e": "Correct answer: The Senate."
+   },
+   {
+    "q": "Who presents a candidate for ambassador to the Senate?",
+    "o": [
+     "The Prime Minister",
+     "The chairperson of the Senate",
+     "The Prosecutor General",
+     "The President"
+    ],
+    "a": 3,
+    "e": "Correct answer: The President."
+   },
+   {
+    "q": "Who ratifies an international treaty?",
+    "o": [
+     "The Ministry of Foreign Affairs",
+     "The Supreme Court",
+     "The Cabinet of Ministers",
+     "The chambers of the Oliy Majlis"
+    ],
+    "a": 3,
+    "e": "Correct answer: The chambers of the Oliy Majlis."
+   },
+   {
+    "q": "Who decides whether a treaty agrees with the Constitution?",
+    "o": [
+     "The Ministry of Justice",
+     "The Constitutional Court",
+     "The Accounts Chamber",
+     "The Supreme Court"
+    ],
+    "a": 1,
+    "e": "Correct answer: The Constitutional Court."
+   },
+   {
+    "q": "To whom does a foreign ambassador present the letter?",
+    "o": [
+     "To the Prime Minister",
+     "To the chairperson of the Senate",
+     "To the President",
+     "To the mayor of Tashkent"
+    ],
+    "a": 2,
+    "e": "Correct answer: To the President."
+   },
+   {
+    "q": "What else does the Senate do with ambassadors?",
+    "o": [
+     "It issues visas to them",
+     "It tries them",
+     "It gives them an exequatur",
+     "It hears their reports"
+    ],
+    "a": 3,
+    "e": "Correct answer: It hears their reports."
+   },
+   {
+    "q": "At which stage is agrément requested?",
+    "o": [
+     "After the letter is presented",
+     "After the ambassador returns",
+     "A year later",
+     "Before the ambassador is sent"
+    ],
+    "a": 3,
+    "e": "Correct answer: Before the ambassador is sent."
+   },
+   {
+    "q": "What is denunciation?",
+    "o": [
+     "Translating a treaty",
+     "Appointing an ambassador",
+     "Leaving a treaty",
+     "Cancelling a visa"
+    ],
+    "a": 2,
+    "e": "Correct answer: Leaving a treaty."
+   },
+   {
+    "q": "Which article contains the President's power concerning ambassadors?",
+    "o": [
+     "109",
+     "133",
+     "17",
+     "55"
+    ],
+    "a": 0,
+    "e": "Correct answer: 109."
+   },
+   {
+    "q": "Which article covers setting the main directions of foreign policy?",
+    "o": [
+     "18",
+     "23",
+     "93",
+     "15"
+    ],
+    "a": 2,
+    "e": "Correct answer: 93."
+   }
+  ],
+  "3": [
+   {
+    "q": "Which law approved the Consular Statute?",
+    "o": [
+     "ZRU-330",
+     "ZRU-517",
+     "ZRU-683",
+     "ZRU-518"
+    ],
+    "a": 1,
+    "e": "Correct answer: ZRU-517."
+   },
+   {
+    "q": "The year of the current law on international treaties?",
+    "o": [
+     "2023",
+     "1992",
+     "1995",
+     "2019"
+    ],
+    "a": 3,
+    "e": "Correct answer: 2019."
+   },
+   {
+    "q": "How many articles are in the Consular Statute?",
+    "o": [
+     "41",
+     "53",
+     "79",
+     "111"
+    ],
+    "a": 0,
+    "e": "Correct answer: 41."
+   },
+   {
+    "q": "Which level is the highest?",
+    "o": [
+     "Consulate-general",
+     "Consular agency",
+     "Consulate",
+     "Vice-consulate"
+    ],
+    "a": 0,
+    "e": "Correct answer: Consulate-general."
+   },
+   {
+    "q": "What does a consul give if a passport is lost abroad?",
+    "o": [
+     "A new nationality",
+     "A temporary document for return",
+     "Nothing",
+     "A passport of the host state"
+    ],
+    "a": 1,
+    "e": "Correct answer: A temporary document for return."
+   },
+   {
+    "q": "How is a return document given to a victim of human trafficking?",
+    "o": [
+     "Without charging a fee",
+     "It is not given",
+     "With a double fee",
+     "Only by a court decision"
+    ],
+    "a": 0,
+    "e": "Correct answer: Without charging a fee."
+   },
+   {
+    "q": "What does the head of a post need from the host state in order to work?",
+    "o": [
+     "Ratification",
+     "A note of agrément",
+     "Nationality",
+     "An exequatur"
+    ],
+    "a": 3,
+    "e": "Correct answer: An exequatur."
+   },
+   {
+    "q": "Who must a consular officer be?",
+    "o": [
+     "Anyone",
+     "A citizen of Uzbekistan",
+     "A citizen of the host state",
+     "Only a lawyer"
+    ],
+    "a": 1,
+    "e": "Correct answer: A citizen of Uzbekistan."
+   },
+   {
+    "q": "Which statement about an honorary consul is true?",
+    "o": [
+     "It is always a diplomat",
+     "May be a foreign citizen",
+     "Receives a salary from the state",
+     "Appoints the ambassador"
+    ],
+    "a": 1,
+    "e": "Correct answer: May be a foreign citizen."
+   },
+   {
+    "q": "What can a consul not do?",
+    "o": [
+     "A notarial act",
+     "A civil registry entry",
+     "Overturn a judgment of a host state court",
+     "Visit a detained citizen"
+    ],
+    "a": 2,
+    "e": "Correct answer: Overturn a judgment of a host state court."
+   }
+  ],
+  "4": [
+   {
+    "q": "Which state's ambassador was Clavijo?",
+    "o": [
+     "Venice",
+     "France",
+     "Castile",
+     "England"
+    ],
+    "a": 2,
+    "e": "Correct answer: Castile."
+   },
+   {
+    "q": "Where was Abd al-Razzaq Samarqandi sent as an envoy?",
+    "o": [
+     "To China",
+     "To India",
+     "To Egypt",
+     "To France"
+    ],
+    "a": 1,
+    "e": "Correct answer: To India."
+   },
+   {
+    "q": "To which king did Amir Temur write a letter in 1402?",
+    "o": [
+     "Louis XIV",
+     "Philip II",
+     "Charles VI",
+     "Henry VIII"
+    ],
+    "a": 2,
+    "e": "Correct answer: Charles VI."
+   },
+   {
+    "q": "To which century does the Afrasiab wall painting belong?",
+    "o": [
+     "VII century",
+     "XV century",
+     "XIX century",
+     "XII century"
+    ],
+    "a": 0,
+    "e": "Correct answer: VII century."
+   },
+   {
+    "q": "Which journey did Ghiyath al-Din Naqqash record?",
+    "o": [
+     "The embassy to China",
+     "A pilgrimage to Mecca",
+     "A journey to Moscow",
+     "A campaign in India"
+    ],
+    "a": 0,
+    "e": "Correct answer: The embassy to China."
+   },
+   {
+    "q": "What was the main proposal in Temur's letter of 1402?",
+    "o": [
+     "Free movement of merchants",
+     "Forcing a military alliance",
+     "A single language",
+     "Dividing territory"
+    ],
+    "a": 0,
+    "e": "Correct answer: Free movement of merchants."
+   },
+   {
+    "q": "Which king sent Clavijo?",
+    "o": [
+     "Ferdinand II",
+     "Charles VI",
+     "Henry IV",
+     "Enrique III"
+    ],
+    "a": 3,
+    "e": "Correct answer: Enrique III."
+   },
+   {
+    "q": "Why is Clavijo's work important today?",
+    "o": [
+     "A sea chart",
+     "A collection of Chinese laws",
+     "A dictionary of English",
+     "A source on Samarkand in Temur's time"
+    ],
+    "a": 3,
+    "e": "Correct answer: A source on Samarkand in Temur's time."
+   },
+   {
+    "q": "When was the embassy to China?",
+    "o": [
+     "1526–1530",
+     "1403–1406",
+     "1419–1422",
+     "1442–1445"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1419–1422."
+   },
+   {
+    "q": "What merit did these envoys share?",
+    "o": [
+     "All were military men",
+     "All were merchants",
+     "All travelled in the same year",
+     "They left a written report"
+    ],
+    "a": 3,
+    "e": "Correct answer: They left a written report."
+   }
+  ],
+  "5": [
+   {
+    "q": "When did Uzbekistan join the UN?",
+    "o": [
+     "1 September 1991",
+     "8 December 1992",
+     "24 October 1993",
+     "2 March 1992"
+    ],
+    "a": 3,
+    "e": "Correct answer: 2 March 1992."
+   },
+   {
+    "q": "Who was the first to recognise independence?",
+    "o": [
+     "China",
+     "Turkey",
+     "The USA",
+     "Japan"
+    ],
+    "a": 1,
+    "e": "Correct answer: Turkey."
+   },
+   {
+    "q": "How many members does the SCO have as of December 2026?",
+    "o": [
+     "8",
+     "6",
+     "15",
+     "10"
+    ],
+    "a": 3,
+    "e": "Correct answer: 10."
+   },
+   {
+    "q": "When did Uzbekistan become a member of the Turkic Council?",
+    "o": [
+     "2019",
+     "2001",
+     "1992",
+     "2009"
+    ],
+    "a": 0,
+    "e": "Correct answer: 2019."
+   },
+   {
+    "q": "When was independence declared?",
+    "o": [
+     "2 March 1992",
+     "26 December 1991",
+     "31 August 1991",
+     "20 June 1990"
+    ],
+    "a": 2,
+    "e": "Correct answer: 31 August 1991."
+   },
+   {
+    "q": "Which state joined the SCO in 2024?",
+    "o": [
+     "Belarus",
+     "Afghanistan",
+     "Mongolia",
+     "Turkey"
+    ],
+    "a": 0,
+    "e": "Correct answer: Belarus."
+   },
+   {
+    "q": "To which organisation does the Regional Anti-Terrorist Structure belong?",
+    "o": [
+     "The SCO",
+     "The OSCE",
+     "The CIS",
+     "The ECO"
+    ],
+    "a": 0,
+    "e": "Correct answer: The SCO."
+   },
+   {
+    "q": "Which state is not a member of the SCO?",
+    "o": [
+     "Tajikistan",
+     "Pakistan",
+     "Turkmenistan",
+     "Iran"
+    ],
+    "a": 2,
+    "e": "Correct answer: Turkmenistan."
+   },
+   {
+    "q": "From which process did the OSCE grow?",
+    "o": [
+     "From the Bandung Conference",
+     "From Bretton Woods",
+     "From the Congress of Vienna",
+     "From the Helsinki process"
+    ],
+    "a": 3,
+    "e": "Correct answer: From the Helsinki process."
+   },
+   {
+    "q": "When did Uzbekistan suspend its membership of the CSTO?",
+    "o": [
+     "2012",
+     "2019",
+     "1992",
+     "2001"
+    ],
+    "a": 0,
+    "e": "Correct answer: 2012."
+   }
+  ],
+  "6": [
+   {
+    "q": "In which year did the Consultative Meetings begin?",
+    "o": [
+     "2012",
+     "2021",
+     "2018",
+     "2006"
+    ],
+    "a": 2,
+    "e": "Correct answer: 2018."
+   },
+   {
+    "q": "Where was the seventh meeting of 2025 held?",
+    "o": [
+     "In Astana",
+     "In Dushanbe",
+     "In Tashkent",
+     "In Awaza"
+    ],
+    "a": 2,
+    "e": "Correct answer: In Tashkent."
+   },
+   {
+    "q": "When did the nuclear-free zone treaty enter into force?",
+    "o": [
+     "2009",
+     "1993",
+     "2006",
+     "2018"
+    ],
+    "a": 0,
+    "e": "Correct answer: 2009."
+   },
+   {
+    "q": "Where was the third meeting held?",
+    "o": [
+     "In Cholpon-Ata",
+     "In Awaza",
+     "In Tashkent",
+     "In Bishkek"
+    ],
+    "a": 1,
+    "e": "Correct answer: In Awaza."
+   },
+   {
+    "q": "How many Central Asian states does Uzbekistan border?",
+    "o": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "a": 0,
+    "e": "Correct answer: 4."
+   },
+   {
+    "q": "Who is the “1” in C5+1?",
+    "o": [
+     "India",
+     "The USA",
+     "China",
+     "Turkey"
+    ],
+    "a": 1,
+    "e": "Correct answer: The USA."
+   },
+   {
+    "q": "When did Uzbekistan voice the idea of a nuclear-free zone at the UN?",
+    "o": [
+     "2006",
+     "2001",
+     "1993",
+     "2017"
+    ],
+    "a": 2,
+    "e": "Correct answer: 1993."
+   },
+   {
+    "q": "What was presented for signature in Cholpon-Ata in 2022?",
+    "o": [
+     "An Aral Sea convention",
+     "A nuclear-free zone treaty",
+     "A treaty on friendship and cooperation",
+     "A common currency agreement"
+    ],
+    "a": 2,
+    "e": "Correct answer: A treaty on friendship and cooperation."
+   },
+   {
+    "q": "Where was the idea of the meetings put forward?",
+    "o": [
+     "At an SCO summit",
+     "At the UN General Assembly",
+     "In Davos",
+     "At the Congress of Vienna"
+    ],
+    "a": 1,
+    "e": "Correct answer: At the UN General Assembly."
+   },
+   {
+    "q": "What is this direction for Uzbekistan?",
+    "o": [
+     "A priority",
+     "Closed",
+     "Secondary",
+     "Temporary"
+    ],
+    "a": 0,
+    "e": "Correct answer: A priority."
+   }
+  ],
+  "7": [
+   {
+    "q": "The year of the International Fund for Saving the Aral Sea?",
+    "o": [
+     "2018",
+     "1985",
+     "2006",
+     "1993"
+    ],
+    "a": 3,
+    "e": "Correct answer: 1993."
+   },
+   {
+    "q": "What is the UN resolution of 2021 about?",
+    "o": [
+     "Sanctions on Afghanistan",
+     "Declaring the Aral Sea region a zone of ecological innovation",
+     "A nuclear test",
+     "Admitting a new member"
+    ],
+    "a": 1,
+    "e": "Correct answer: Declaring the Aral Sea region a zone of ecological innovation."
+   },
+   {
+    "q": "Which states need irrigation water more?",
+    "o": [
+     "To no one",
+     "Downstream states",
+     "Upstream states",
+     "Coastal states"
+    ],
+    "a": 1,
+    "e": "Correct answer: Downstream states."
+   },
+   {
+    "q": "In which city is the humanitarian cargo centre?",
+    "o": [
+     "In Nukus",
+     "In Termez",
+     "In Khiva",
+     "In Andijan"
+    ],
+    "a": 1,
+    "e": "Correct answer: In Termez."
+   },
+   {
+    "q": "In which city is the Trans-Afghan railway planned to end?",
+    "o": [
+     "In Peshawar",
+     "In Baku",
+     "In Kashgar",
+     "In Tehran"
+    ],
+    "a": 0,
+    "e": "Correct answer: In Peshawar."
+   },
+   {
+    "q": "When was the Tashkent conference on Afghanistan held?",
+    "o": [
+     "June 2001",
+     "March 2018",
+     "August 2024",
+     "February 1992"
+    ],
+    "a": 1,
+    "e": "Correct answer: March 2018."
+   },
+   {
+    "q": "Where was the agreement of five states on water resources signed?",
+    "o": [
+     "In Nukus",
+     "In Almaty",
+     "In Geneva",
+     "In Moscow"
+    ],
+    "a": 1,
+    "e": "Correct answer: In Almaty."
+   },
+   {
+    "q": "What is a transboundary river?",
+    "o": [
+     "A river that flows only along a border",
+     "A river that does not reach the sea",
+     "An artificial canal",
+     "A river that flows through several states"
+    ],
+    "a": 3,
+    "e": "Correct answer: A river that flows through several states."
+   },
+   {
+    "q": "What is the main benefit of the southern route?",
+    "o": [
+     "Less trade",
+     "A new language",
+     "Access to sea ports",
+     "A cold climate"
+    ],
+    "a": 2,
+    "e": "Correct answer: Access to sea ports."
+   },
+   {
+    "q": "What does a diplomat look for first in a water dispute?",
+    "o": [
+     "Who speaks louder",
+     "A measure of punishment",
+     "A way to delay",
+     "The real interests of the parties"
+    ],
+    "a": 3,
+    "e": "Correct answer: The real interests of the parties."
+   }
+  ],
+  "8": [
+   {
+    "q": "When did Uzbekistan apply to the WTO?",
+    "o": [
+     "1994",
+     "2015",
+     "2023",
+     "2001"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1994."
+   },
+   {
+    "q": "Where was the new agreement with the European Union signed?",
+    "o": [
+     "In Brussels",
+     "In Paris",
+     "In Geneva",
+     "In Tashkent"
+    ],
+    "a": 0,
+    "e": "Correct answer: In Brussels."
+   },
+   {
+    "q": "The agreement of which year is it to replace?",
+    "o": [
+     "1996",
+     "2012",
+     "1991",
+     "2006"
+    ],
+    "a": 0,
+    "e": "Correct answer: 1996."
+   },
+   {
+    "q": "What is national treatment?",
+    "o": [
+     "A single currency",
+     "Treating foreign goods like local goods",
+     "Stopping imports",
+     "Allowing exports only"
+    ],
+    "a": 1,
+    "e": "Correct answer: Treating foreign goods like local goods."
+   },
+   {
+    "q": "What is an anti-dumping duty against?",
+    "o": [
+     "Selling at a very low price",
+     "Exports",
+     "High quality",
+     "Tourism"
+    ],
+    "a": 0,
+    "e": "Correct answer: Selling at a very low price."
+   },
+   {
+    "q": "Which sea does the Middle Corridor cross?",
+    "o": [
+     "The North Sea",
+     "The Red Sea",
+     "The Caspian Sea",
+     "The Baltic Sea"
+    ],
+    "a": 2,
+    "e": "Correct answer: The Caspian Sea."
+   },
+   {
+    "q": "What does “doubly landlocked” mean?",
+    "o": [
+     "It has two seas",
+     "It is twice as wide",
+     "At least two states must be crossed to reach the sea",
+     "Two of its ports are closed"
+    ],
+    "a": 2,
+    "e": "Correct answer: At least two states must be crossed to reach the sea."
+   },
+   {
+    "q": "What is a benefit of the WTO?",
+    "o": [
+     "Common citizenship",
+     "A mechanism for settling trade disputes",
+     "Military protection",
+     "Free energy"
+    ],
+    "a": 1,
+    "e": "Correct answer: A mechanism for settling trade disputes."
+   },
+   {
+    "q": "What is not part of economic diplomacy?",
+    "o": [
+     "Finding an investor",
+     "Organising an exhibition",
+     "Market analysis",
+     "Investigating a crime"
+    ],
+    "a": 3,
+    "e": "Correct answer: Investigating a crime."
+   },
+   {
+    "q": "What is usually needed for an agreement to enter fully into force?",
+    "o": [
+     "Ratification",
+     "A new ambassador",
+     "A ceremony",
+     "A press statement"
+    ],
+    "a": 0,
+    "e": "Correct answer: Ratification."
+   }
+  ]
+ }
+}

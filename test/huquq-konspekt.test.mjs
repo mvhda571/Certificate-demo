@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { loadCourse } from '../server/content/lessons.mjs';
-import { isLaw, konspektCourses } from '../src/data/konspekt/index.js';
+import { isLaw, konspektCourses, LAW_DIRECTIONS } from '../src/data/konspekt/index.js';
 import { buildQuestionSet } from '../src/utils/quizGenerator.js';
 
 const ROOT = new URL('../src/data/konspekt/', import.meta.url);
@@ -17,9 +17,9 @@ const body = (text) => text.replace(/^---[\s\S]*?\n---/, '');
 const SOURCE_HASH = {
   'huquq-8': '377358a1d232e5b686eb7cade4bbe5e974bb048981669e9f0fdd776b4e431e79',
   'pro-konstitutsiya': '3675efaeb85c7204c079b05647b240107a78afec2cb1feeddbdede17d5313781',
-  'huquq-9': '64196f03708f3a347851d6b938b833c6575d319633d28ec1f80fd25c69c8f1d7',
+  'huquq-9': 'd47257cfcddf32dee93c329073e319d563789b7c9c69a8835976830fff990cde',
   'huquq-10': '0bf791df3967f472051421d3305d52256b5d6986b12c3e3f459bc40c1cb742c4',
-  'huquq-11': '386621deacaaa191c9c5efd4c91ad8c97f0a9427609ceabdd7d20f32e644b78d',
+  'huquq-11': 'f6fecccc2049019d808e3c04c1ba8a8bdd36a39b604f9acce4152b24b9be21cf',
   'pro-diplomatiya': 'c314ec29402a5e161711d908ef6b33fb505c4fd06b32fb71d470dcd39a5acae2',
   'pro-fuqarolik': '8db27844ab0f11756ec525b3f315f79c0e59ebf4fd0bb00a2542e9d30dc3a38a',
   'pro-jinoyat': '9675b003003a745f05d0cebef02930892c42a0b3303300b073e4ad48424fa279',
@@ -28,6 +28,8 @@ const SOURCE_HASH = {
   'pro-mehnat': 'bfc6ada2bd7acf01391e54a75a4e9488cad29593ec58915b6baa730b989b796e',
   'pro-oila': '9a095adad9f9f59e1380beef9e6ff00dd32ef472124eadf8d53a203881f58dc3',
 };
+// Bu 5 kitobda imtihon savollari mavzu testlaridan olingan (test yig'ilganda takrori tashlanadi).
+const EXAMS_FROM_QUIZ = ['pro-xalqaro-hujjatlar', 'pro-xalqaro-huquq', 'pro-xalqaro-tarix', 'pro-ozbekiston-diplomatiyasi', 'pro-diplomat-amaliyoti'];
 const school = Object.values(konspektCourses).filter((entry) => isLaw(entry) && !entry.official);
 const official = Object.values(konspektCourses).filter((entry) => entry.official);
 
@@ -46,7 +48,8 @@ test('huquq fani: mavzuga 10 savol, to‘liq imtihonlar, ru/en da raqamlar asl m
     const base = { quiz: json(`${dir}/quiz.json`).topics, exams: json(`${dir}/exams.json`), cards: json(`${dir}/flashcards-1.json`) };
     assert.deepEqual(Object.values(base.quiz).map((list) => list.length), files.map(() => 10), dir);
     const questions = [...Object.values(base.quiz).flat(), ...base.exams.midterm, ...base.exams.final];
-    assert.equal(new Set(questions.map((question) => question.q)).size, questions.length, `${dir}: takror savol`);
+    const authored = EXAMS_FROM_QUIZ.includes(dir) ? Object.values(base.quiz).flat() : questions;
+    assert.equal(new Set(authored.map((question) => question.q)).size, authored.length, `${dir}: takror savol`);
     for (const question of questions) assert.ok(new Set(question.o).size === 4 && question.o[question.a] && question.e, question.q);
     assert.ok(base.exams.midterm.every((question) => question.t <= midterm) && base.exams.final.every((question) => question.t <= files.length));
     for (const lang of ['ru', 'en']) {
@@ -56,6 +59,7 @@ test('huquq fani: mavzuga 10 savol, to‘liq imtihonlar, ru/en da raqamlar asl m
         assert.deepEqual(other.map(numbers), source.map(numbers), `${dir}/${lang}/${file}`);
       }
       const translated = { quiz: json(`${dir}/${lang}/quiz.json`).topics, exams: json(`${dir}/${lang}/exams.json`), cards: json(`${dir}/${lang}/flashcards.json`) };
+      for (const question of [...Object.values(translated.quiz).flat(), ...translated.exams.midterm, ...translated.exams.final]) assert.equal(new Set(question.o).size, 4, `${dir}/${lang}: ${question.q}`);
       const pairs = [...Object.keys(base.quiz).map((id) => [base.quiz[id], translated.quiz[id]]), [base.exams.midterm, translated.exams.midterm], [base.exams.final, translated.exams.final]];
       for (const [source, other] of pairs) {
         assert.deepEqual(other.map((q) => [q.a, numbers(q.q), ...q.o.map(numbers), numbers(q.e)]), source.map((q) => [q.a, numbers(q.q), ...q.o.map(numbers), numbers(q.e)]), `${dir}/${lang}`);
@@ -64,6 +68,22 @@ test('huquq fani: mavzuga 10 savol, to‘liq imtihonlar, ru/en da raqamlar asl m
       assert.ok(loadCourse(entry, lang).topics.every((topic) => topic.translated), `${dir}/${lang}`);
     }
   }
+});
+
+test('xalqaro hujjatlar: Deklaratsiya matni ru/en da ham o‘zbekcha, "rasmiy matn emas" yozuvi har tilda', () => {
+  const LABELS = { uz: ['> Izoh (hujjat matni emas): ', '> Izoh (qisqacha mazmun, rasmiy matn emas). '], ru: ['> Комментарий (не текст документа): ', '> Комментарий (краткое содержание, не официальный текст). '], en: ['> Note (not the text of the document): ', '> Note (short summary, not the official text). '] };
+  const articles = (file, lang) => body(read(`pro-xalqaro-hujjatlar/${lang === 'uz' ? '' : `${lang}/`}${file}`)).split(/^## /m).slice(2, -1).map((part) => part.trim().split(/\n+/).slice(1));
+  mdFiles('pro-xalqaro-hujjatlar').forEach((file, index) => {
+    const source = articles(file, 'uz');
+    for (const lang of ['uz', 'ru', 'en']) {
+      const other = articles(file, lang);
+      assert.equal(other.length, source.length);
+      other.forEach((lines, row) => {
+        assert.ok(lines.at(-1).startsWith(LABELS[lang][index < 3 ? 0 : 1]), `${file}/${lang}`);
+        if (index < 3) assert.deepEqual(lines.slice(0, -1), source[row].slice(0, -1), `${file}/${lang}`);
+      });
+    }
+  });
 });
 
 test('qonun kitoblari: ru/en da nomlar, izoh va xarita tarjima, modda matni va testlar o‘zbekcha', () => {
@@ -112,6 +132,11 @@ test('huquq kurslari: har mavzuda kamida 10 ta takrorlanmagan savol', () => {
       for (const question of list) assert.ok(new Set(question.o).size === 4 && question.o[question.a] && question.e, question.q);
     }
   }
+});
+
+test('huquq yo‘nalishlari: har Pro kitob aynan bitta yo‘nalishda', () => {
+  const tracks = Object.values(konspektCourses).filter((entry) => entry.group === 'huquq').map((entry) => entry.track).sort();
+  assert.deepEqual(Object.values(LAW_DIRECTIONS).flat().sort(), tracks);
 });
 
 test('huquq testlari: faqat yozma savollar, kartadan savol tuzilmaydi', () => {

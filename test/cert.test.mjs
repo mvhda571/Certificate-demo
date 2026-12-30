@@ -13,6 +13,7 @@ import { LATE_AB2, LATE_VERSE41 } from '../scripts/cert/late-ona-tili.mjs';
 import { LATE_VERSES } from '../scripts/cert/late-ona-tili-matn.mjs';
 import { items as tarix1 } from '../scripts/cert/papers/tarix-1.mjs';
 import { items as onaTili1 } from '../scripts/cert/papers/ona-tili-1.mjs';
+import { papers as lawPapers } from '../scripts/cert/papers/huquq.mjs';
 import { listMockVariants, mockVariantQuestions, setAdminDecisions } from '../server/content/questionBank.mjs';
 import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
 import { gradeSession, openMatches, publicQuestion } from '../server/platform/testSessions.mjs';
@@ -44,13 +45,13 @@ test('variants follow the exam structure and never repeat a question', () => {
       assert.equal(Math.round(list.flatMap((q) => q.weights).reduce((a, b) => a + b, 0) * 10) / 10, science ? 150 : subject === 'ona-tili' ? (id === '1' ? 93 : 97) : 100, `${subject} ${id}`);
       for (const q of list) {
         const n = q.number;
-        if (n <= 35) { assert.equal(q.type, 'single', q.id); assert.equal(q.options.length, n <= 32 ? 4 : 6, q.id); assert.equal(new Set(q.options).size, q.options.length, q.id); assert.ok(q.options[q.answer], q.id); }
+        if (n <= 35) { assert.equal(q.type, 'single', q.id); assert.equal(q.options.length, n <= 32 || subject === 'huquq' ? 4 : 6, q.id); assert.equal(new Set(q.options).size, q.options.length, q.id); assert.ok(q.options[q.answer], q.id); }
         else if (science) { assert.equal(q.type, n <= 40 ? 'open' : 'written', q.id); assert.equal(q.weights.length, partsOf(q).length, q.id); }
         else if (subject === 'ona-tili' && n === 45) assert.equal(q.type, 'essay');
         // Rasmiy ona tili namunasida 36–39 bitta javobli, 40–44 a/b bandli.
-        else if (subject === 'ona-tili' && id === '1' && n <= 39) assert.ok(!q.parts && q.answer.length && q.weights.length === 1, q.id);
+        else if (subject === 'huquq' || (subject === 'ona-tili' && id === '1' && n <= 39)) assert.ok(!q.parts && q.answer.length && q.weights.length === 1, q.id);
         else assert.deepEqual(q.parts.map((p) => p.label), ['a', 'b'], q.id);
-        if (n >= 33 && n <= 35) assert.equal(q.stem, list[32].stem);
+        if (n >= 33 && n <= 35 && subject !== 'huquq') assert.equal(q.stem, list[32].stem);
         assert.ok(partsOf(q).every((p) => p.type === 'single' || q.type === 'single' || (p.answer.length && p.answer.every((a) => openMatches(a, p.answer)))), q.id);
         assert.ok(q.explanation, q.id);
         const key = questionKey(q); assert.ok(!seen.has(key), `takror: ${q.id} ${key}`); seen.add(key);
@@ -125,6 +126,35 @@ test('hand-written history and literature papers: every fact is found on one lin
   for (const [items, text] of [[tarix1, lines(/^(tarix|ozbekiston|jahon)-/)], [onaTili1, lines(/^adabiyot-/)]]) for (const [i, q] of items.entries()) for (const words of q.src) if (!text.some((l) => words.every((w) => l.includes(norm(w))))) missing.push(`${i + 1}: ${words.join(' + ')}`);
   assert.deepEqual(missing, []);
   assert.ok(tarix1.every((q) => q.src.length), 'tarix: manbasiz savol');
+});
+
+test('law papers: situational 33–35, section shares, and a stored source that really holds every answer', () => {
+  const norm = (s) => String(s).toLowerCase().replace(/[‘’ʻʼ`´']/g, '‘').replace(/[*«»"“”]/g, '').replace(/\s*\|\s*/g, ' ').replace(/ +/g, ' ');
+  const root = new URL('../src/data/konspekt/', import.meta.url);
+  const files = (dir) => readdirSync(new URL(`${dir}/`, root)).filter((f) => f.endsWith('.md')).map((f) => [f, readFileSync(new URL(`${dir}/${f}`, root), 'utf8')]);
+  const articles = files('pro-konstitutsiya').map(([, text]) => text).join('\n').split(/^## /m);
+  const lawText = ([where, n]) => (where === 'K' ? articles.find((x) => x.startsWith(`${n}-modda`)) : files(`huquq-${where}`).find(([f]) => f.startsWith(`${String(n).padStart(2, '0')}-`))[1]);
+  const missing = []; const variants = listMockVariants('huquq');
+  assert.equal(variants.length, 5);
+  for (const [v, { items }] of lawPapers.entries()) {
+    const stored = mockVariantQuestions(String(v + 1), 'huquq'); const spread = [0, 0, 0, 0];
+    items.forEach((q, i) => {
+      assert.match(stored[i].source, /^((?:Konstitutsiya|Mehnat kodeksi|Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks), \d+-modda|Huquq, (8|9|10|11)-sinf, \d+-mavzu: .+)$/, stored[i].id);
+      if (/^(Konstitutsiya|Huquq)/.test(stored[i].source)) assert.equal(stored[i].source.match(/\d+(?=-m)/)[0], String(q.at[1]), stored[i].id);
+      assert.ok(!('source' in publicQuestion(stored[i], i)), stored[i].id);
+      const lines = lawText(q.at).split('\n').map(norm);
+      for (const words of q.src) if (!lines.some((l) => words.every((w) => l.includes(norm(w))))) missing.push(`${stored[i].id}: ${words.join(' + ')}`);
+      if (i < 32) spread[q.answer] += 1;
+    });
+    assert.deepEqual(spread, [8, 8, 8, 8]);
+    assert.ok(stored.slice(32, 35).every((q) => q.text.startsWith('Vaziyat.') && !q.stem));
+    const count = (name) => stored.filter((q) => q.section.startsWith(name)).length;
+    assert.deepEqual(['Davlat va huquq', 'Konstitutsiyaviy', 'Huquq sohalari', 'Jazo'].map(count), [11, 14, 17, 3]);
+  }
+  assert.deepEqual(missing, []);
+  const by = (id) => lawPapers.flatMap((p) => p.items).find((q) => q.answer[0] === id).answer;
+  for (const given of ["o'g'rilik", 'O‘g‘rilik.']) assert.ok(openMatches(given, by('O‘g‘rilik')), given);
+  for (const given of ['18', '18 yosh', '18 yoshdan', "o'n sakkiz"]) assert.ok(openMatches(given, by('18')), given);
 });
 
 test('history points follow the official table and answers are spread evenly', () => {

@@ -27,7 +27,7 @@ slug: 08-fuqarolikning-umumiy-qoidalari
 | **Simplified** | For compatriots; for those who have a relative who is a citizen living in Uzbekistan |
 | **Special** | For scholars, athletes, writers and others, based on the national interest |
 
-For the 5 years of the general procedure to count as uninterrupted, time abroad must not exceed **183 days** a year. The **President** decides citizenship matters.
+For a stateless person’s 5 years under the general procedure to count as uninterrupted, their time abroad must not exceed **183 days** a year (Law on Citizenship, Article 19). The **President** decides citizenship matters.
 
 **Other persons (Article 24):** a foreign citizen belongs to another state; a stateless person (apatride) is not a citizen of any state. They do not take part in elections and have no duty to do military service.
 
@@ -35,7 +35,7 @@ For the 5 years of the general procedure to count as uninterrupted, time abroad 
 Thinking that a child becomes a citizen just by being born in Uzbekistan. What matters is the **parents’ citizenship**.
 
 ## Memory trick
-**5 years in, never more than 183 days out.**
+**General procedure: 5 years. A stateless person: no more than 183 days abroad.**
 
 ## Quick check
 1. How many years must a person live here under the general procedure? — 5 years without interruption.

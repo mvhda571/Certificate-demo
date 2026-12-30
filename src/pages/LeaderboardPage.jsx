@@ -6,6 +6,7 @@ import { FiStar } from 'react-icons/fi'
 import { realtimeClient } from '../realtime/client'
 import { fetchSealedQuery } from '../realtime/sealedQuery'
 import { Avatar } from '../components/Avatar'
+import { ContentStatus } from '../components/ContentStatus'
 import { CupRow } from '../components/nishon/CupRow'
 import { useUserStore } from '../store/useUserStore'
 import { getStreakWeek } from '../utils/streak'
@@ -22,12 +23,12 @@ const MIN_ACTIVE_STUDENTS = 5
 
 const fetchLeaderboardQuery = () => fetchSealedQuery('/api/leaderboard/live')
 
-function LiveLeaderboard({ sealedQuery, setLoadError }) {
+function LiveLeaderboard({ sealedQuery, retry }) {
   const { t } = useTranslation()
   const userId = useUserStore(state => state.profile.userId)
   const setPointsFromServer = useUserStore(state => state.setPointsFromServer)
   const pointsSyncStatus = useUserStore(state => state.pointsSyncStatus)
-  const { data, status, error } = useLiveQuery(sealedQuery, { refreshQuery: fetchLeaderboardQuery })
+  const { data, status } = useLiveQuery(sealedQuery, { refreshQuery: fetchLeaderboardQuery })
   const ranking = useMemo(() => (data || [])
     .map(student => {
       const lastStudyDate = student.lastStudyDate
@@ -47,15 +48,10 @@ function LiveLeaderboard({ sealedQuery, setLoadError }) {
   const open = ranking.filter(student => student.xp > 0).length >= MIN_ACTIVE_STUDENTS
 
   useEffect(() => {
-    if (status === 'error') setLoadError(error?.message || 'realtime_subscription_failed')
-    else setLoadError('')
-  }, [error, setLoadError, status])
-
-  useEffect(() => {
     if (currentUserXp !== undefined) setPointsFromServer(currentUserXp)
   }, [currentUserXp, setPointsFromServer])
 
-  if (status === 'error') return <p role="alert" className="card-panel p-6 text-sm text-red-600">{t('ui.board.liveError')}</p>
+  if (status === 'error') return <section className="card-panel p-6"><ContentStatus error="live" text={t('ui.board.liveError')} retry={retry}/></section>
   if (!data) return <p role="status" className="card-panel p-6 text-sm text-slate-500">{t('ui.board.connecting')}</p>
 
   return <>
@@ -84,6 +80,7 @@ export function LeaderboardPage() {
   const { t } = useTranslation()
   const [sealedQuery, setSealedQuery] = useState(null)
   const [loadError, setLoadError] = useState('')
+  const [attempt, setAttempt] = useState(0)
 
   useEffect(() => {
     let active = true
@@ -92,14 +89,16 @@ export function LeaderboardPage() {
       error => { if (active) setLoadError(error.message || 'leaderboard_unavailable') },
     )
     return () => { active = false }
-  }, [])
+  }, [attempt])
+
+  const retry = () => { setSealedQuery(null); setLoadError(''); setAttempt(value => value + 1) }
 
   return <div className="space-y-6">
     <section className="hero-panel overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,.16),transparent_35%)]"><div className="flex items-center gap-4"><span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-amber-100 text-amber-500 dark:bg-amber-500/15 sm:h-14 sm:w-14"><FaTrophy className="h-7 w-7"/></span><div><p className="eyebrow text-amber-600">Certificate Academy</p><h1 className="page-title">{t('ui.board.title')}</h1><p className="mt-2 text-sm text-slate-500">{t('ui.board.subtitle')}</p></div></div><CupRow/></section>
     {!realtimeClient
       ? <p role="alert" className="card-panel p-6 text-sm text-amber-700">{t('ui.board.notConfigured')}</p>
-      : loadError && !sealedQuery
-        ? <p role="alert" className="card-panel p-6 text-sm text-red-600">{t('ui.board.loadError')}</p>
-        : sealedQuery && <LiveLeaderboard sealedQuery={sealedQuery} setLoadError={setLoadError}/>}
+      : sealedQuery
+        ? <LiveLeaderboard key={attempt} sealedQuery={sealedQuery} retry={retry}/>
+        : <section className="card-panel p-6"><ContentStatus error={loadError} text={t(loadError ? 'ui.board.loadError' : 'ui.board.connecting')} retry={retry}/></section>}
   </div>
 }

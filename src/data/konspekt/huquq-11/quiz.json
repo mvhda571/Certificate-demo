@@ -40,7 +40,7 @@
   {"q":"Eng kam yillik asosiy ta’til qancha?","o":["15 kalendar kun","30 kalendar kun","21 kalendar kun","10 kalendar kun"],"a":2,"e":"217-modda: kamida 21 kalendar kun."},
   {"q":"17 yoshli xodim haftasiga ko‘pi bilan necha soat ishlaydi?","o":["24 soat","36 soat","30 soat","40 soat"],"a":1,"e":"16–18 yosh — 36 soat."},
   {"q":"15 yoshli xodim uchun haftalik me’yor qancha?","o":["24 soat","12 soat","36 soat","40 soat"],"a":0,"e":"16 yoshga to‘lmaganlar — 24 soat."},
-  {"q":"Yiliga ish vaqtidan tashqari ko‘pi bilan necha soat ishlash mumkin?","o":["40 soat","200 soat","60 soat","120 soat"],"a":3,"e":"40 – 21 – 120: hafta, ta’til, qo‘shimcha soat."},
+  {"q":"Noqulay mehnat sharoitida yiliga ish vaqtidan tashqari ko‘pi bilan necha soat ishlash mumkin?","o":["40 soat","200 soat","60 soat","120 soat"],"a":3,"e":"479-modda: noqulay mehnat sharoitida yiliga 120 soatdan oshmaydi."},
   {"q":"Tungi vaqt qaysi soatlar?","o":["23:00 dan 7:00 gacha","00:00 dan 5:00 gacha","22:00 dan 6:00 gacha","20:00 dan 8:00 gacha"],"a":2,"e":"Tungi vaqt: soat 22:00 dan 6:00 gacha."},
   {"q":"Voyaga yetmagan xodimning ta’tili kamida qancha?","o":["40 kalendar kun","30 kalendar kun","21 kalendar kun","15 kalendar kun"],"a":1,"e":"Voyaga yetmaganlarga kamida 30 kalendar kun."},
   {"q":"Kalendar kunga nimalar kiradi?","o":["Dam olish kunlari ham","Faqat ish kunlari","Faqat bayramlar","Faqat juma kunlari"],"a":0,"e":"Kalendar kun ish kunidan farqli, dam olish kunini ham o‘z ichiga oladi."},
@@ -122,7 +122,7 @@
  "11": [
   {"q":"Davlat organi qarori ustidan qaysi sudga boriladi?","o":["Fuqarolik sudiga","Jinoyat ishlari sudiga","Iqtisodiy sudga","Ma’muriy sudga"],"a":3,"e":"Ma’muriy sud davlat organi qarorlari ustidan shikoyatni ko‘radi."},
   {"q":"Ma’muriy shikoyat uchun davlat boji qancha?","o":["Hokim belgilaydi","BHMning 1 baravari","Olinmaydi","BHMning 5 baravari"],"a":2,"e":"Ma’muriy shikoyat uchun boj olinmaydi."},
-  {"q":"Ma’muriy sudga umumiy qoidaga ko‘ra qancha muddatda murojaat qilinadi?","o":["10 kalendar kun ichida","30 kalendar kun ichida","1 yil ichida","3 kun ichida"],"a":1,"e":"Umumiy qoida — 30 kalendar kun."},
+  {"q":"Ma’muriy sudga umumiy qoidaga ko‘ra qancha muddatda murojaat qilinadi?","o":["10 kun ichida","6 oy ichida","1 yil ichida","3 kun ichida"],"a":1,"e":"186-modda: umumiy qoida — 6 oy, davlat ijrochisining qarori ustidan 10 kun."},
   {"q":"Qonundagi noaniqlik kimning foydasiga talqin qilinadi?","o":["Manfaatdor shaxs foydasiga","Hech kimning","Sudya foydasiga","Davlat organi foydasiga"],"a":0,"e":"Bartaraf etib bo‘lmaydigan noaniqlik fuqaro foydasiga."},
   {"q":"Meros bo‘yicha nizoni qaysi sud ko‘radi?","o":["Jinoyat ishlari sudi","Ma’muriy sud","Iqtisodiy sud","Fuqarolik sudi"],"a":3,"e":"Fuqarolik sudi: oila, meros, uy-joy nizolari."},
   {"q":"Ikki tadbirkor nizosini qaysi sud ko‘radi?","o":["Ma’muriy sud","Fuqarolik sudi","Iqtisodiy sud","Konstitutsiyaviy sud"],"a":2,"e":"Iqtisodiy sud — tadbirkorlar o‘rtasidagi nizolar."},

@@ -8666,6 +8666,110 @@
     }
    ]
   },
+  "pro-diplomat-amaliyoti": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Diplomatik hujjat turlari",
+     "section": "I bob. Yozma diplomatiya",
+     "cards": 13,
+     "ru": {
+      "title": "Виды дипломатических документов"
+     },
+     "en": {
+      "title": "Types of diplomatic documents"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Verbal nota yozish",
+     "section": "I bob. Yozma diplomatiya",
+     "cards": 13,
+     "ru": {
+      "title": "Как писать вербальную ноту"
+     },
+     "en": {
+      "title": "Writing a note verbale"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Tahliliy ma’lumotnoma va hisobot",
+     "section": "I bob. Yozma diplomatiya",
+     "cards": 12,
+     "ru": {
+      "title": "Аналитическая справка и отчёт"
+     },
+     "en": {
+      "title": "The analytical brief and the report"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Protokol va etiket",
+     "section": "II bob. Og‘zaki diplomatiya",
+     "cards": 13,
+     "ru": {
+      "title": "Протокол и этикет"
+     },
+     "en": {
+      "title": "Protocol and etiquette"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Muzokara: tayyorgarlikdan kelishuvgacha",
+     "section": "II bob. Og‘zaki diplomatiya",
+     "cards": 13,
+     "ru": {
+      "title": "Переговоры: от подготовки до соглашения"
+     },
+     "en": {
+      "title": "Negotiation: from preparation to agreement"
+     }
+    },
+    {
+     "id": 6,
+     "title": "BMT modeli (MUN) va rezolyutsiya yozish",
+     "section": "II bob. Og‘zaki diplomatiya",
+     "cards": 12,
+     "ru": {
+      "title": "Модель ООН (MUN) и как писать резолюцию"
+     },
+     "en": {
+      "title": "Model UN (MUN) and writing a resolution"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Matbuot bilan ishlash va inqiroz",
+     "section": "II bob. Og‘zaki diplomatiya",
+     "cards": 13,
+     "ru": {
+      "title": "Работа с прессой и кризис"
+     },
+     "en": {
+      "title": "Working with the press and crises"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Uch tilli diplomatik lug‘at",
+     "section": "III bob. Til",
+     "cards": 13,
+     "ru": {
+      "title": "Трёхъязычный дипломатический словарь"
+     },
+     "en": {
+      "title": "A diplomatic glossary in three languages"
+     }
+    }
+   ]
+  },
   "pro-diplomatiya": {
    "langs": [
     "ru",
@@ -15178,6 +15282,110 @@
     }
    ]
   },
+  "pro-ozbekiston-diplomatiyasi": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Tashqi siyosatning konstitutsiyaviy asosi",
+     "section": "I bob. Huquqiy asos",
+     "cards": 12,
+     "ru": {
+      "title": "Конституционная основа внешней политики"
+     },
+     "en": {
+      "title": "The constitutional basis of foreign policy"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Tashqi siyosatda kim nima qiladi",
+     "section": "I bob. Huquqiy asos",
+     "cards": 13,
+     "ru": {
+      "title": "Кто что делает во внешней политике"
+     },
+     "en": {
+      "title": "Who does what in foreign policy"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Xalqaro shartnomalar qonuni va Konsullik ustavi",
+     "section": "I bob. Huquqiy asos",
+     "cards": 12,
+     "ru": {
+      "title": "Закон о международных договорах и Консульский устав"
+     },
+     "en": {
+      "title": "The law on international treaties and the Consular Statute"
+     }
+    },
+    {
+     "id": 4,
+     "title": "O‘zbek diplomatiyasining tarixiy ildizlari",
+     "section": "II bob. Tarix va yo‘nalishlar",
+     "cards": 12,
+     "ru": {
+      "title": "Исторические корни узбекской дипломатии"
+     },
+     "en": {
+      "title": "The historical roots of Uzbek diplomacy"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Mustaqillik: tan olinish va xalqaro tashkilotlar",
+     "section": "II bob. Tarix va yo‘nalishlar",
+     "cards": 12,
+     "ru": {
+      "title": "Независимость: признание и международные организации"
+     },
+     "en": {
+      "title": "Independence: recognition and international organisations"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Markaziy Osiyo: ustuvor yo‘nalish",
+     "section": "II bob. Tarix va yo‘nalishlar",
+     "cards": 13,
+     "ru": {
+      "title": "Центральная Азия: приоритетное направление"
+     },
+     "en": {
+      "title": "Central Asia: the priority direction"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Suv, Orol va Afg‘oniston diplomatiyasi",
+     "section": "II bob. Tarix va yo‘nalishlar",
+     "cards": 12,
+     "ru": {
+      "title": "Дипломатия воды, Арала и Афганистана"
+     },
+     "en": {
+      "title": "Water, the Aral Sea and Afghanistan in diplomacy"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Iqtisodiy diplomatiya",
+     "section": "II bob. Tarix va yo‘nalishlar",
+     "cards": 12,
+     "ru": {
+      "title": "Экономическая дипломатия"
+     },
+     "en": {
+      "title": "Economic diplomacy"
+     }
+    }
+   ]
+  },
   "pro-tarix": {
    "langs": [
     "ru",
@@ -15562,6 +15770,534 @@
      },
      "en": {
       "title": "Source Studies and Historical Methods"
+     }
+    }
+   ]
+  },
+  "pro-xalqaro-hujjatlar": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Deklaratsiya: Shaxs va sud (1–11-moddalar)",
+     "section": "Inson huquqlari umumjahon deklaratsiyasi",
+     "cards": 11,
+     "ru": {
+      "title": "Декларация: Личность и суд (статьи 1–11)"
+     },
+     "en": {
+      "title": "Declaration: The person and the court (Articles 1–11)"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Deklaratsiya: Erkinliklar (12–21-moddalar)",
+     "section": "Inson huquqlari umumjahon deklaratsiyasi",
+     "cards": 10,
+     "ru": {
+      "title": "Декларация: Свободы (статьи 12–21)"
+     },
+     "en": {
+      "title": "Declaration: Freedoms (Articles 12–21)"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Deklaratsiya: Ijtimoiy huquqlar va burch (22–30-moddalar)",
+     "section": "Inson huquqlari umumjahon deklaratsiyasi",
+     "cards": 9,
+     "ru": {
+      "title": "Декларация: Социальные права и обязанности (статьи 22–30)"
+     },
+     "en": {
+      "title": "Declaration: Social rights and duties (Articles 22–30)"
+     }
+    },
+    {
+     "id": 4,
+     "title": "BMT Nizomi: Maqsad, a’zolik, organlar (1–8-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 8,
+     "ru": {
+      "title": "Устав ООН: Цели, членство, органы (статьи 1–8)"
+     },
+     "en": {
+      "title": "UN Charter: Purposes, membership, organs (Articles 1–8)"
+     }
+    },
+    {
+     "id": 5,
+     "title": "BMT Nizomi: Bosh Assambleya (9–22-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 14,
+     "ru": {
+      "title": "Устав ООН: Генеральная Ассамблея (статьи 9–22)"
+     },
+     "en": {
+      "title": "UN Charter: The General Assembly (Articles 9–22)"
+     }
+    },
+    {
+     "id": 6,
+     "title": "BMT Nizomi: Xavfsizlik Kengashi (23–32-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 10,
+     "ru": {
+      "title": "Устав ООН: Совет Безопасности (статьи 23–32)"
+     },
+     "en": {
+      "title": "UN Charter: The Security Council (Articles 23–32)"
+     }
+    },
+    {
+     "id": 7,
+     "title": "BMT Nizomi: Nizolarni tinch hal qilish (33–38-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 6,
+     "ru": {
+      "title": "Устав ООН: Мирное разрешение споров (статьи 33–38)"
+     },
+     "en": {
+      "title": "UN Charter: Peaceful settlement of disputes (Articles 33–38)"
+     }
+    },
+    {
+     "id": 8,
+     "title": "BMT Nizomi: Tinchlikka tahdid va mintaqaviy bitimlar (39–54-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 16,
+     "ru": {
+      "title": "Устав ООН: Угроза миру и региональные соглашения (статьи 39–54)"
+     },
+     "en": {
+      "title": "UN Charter: Threats to peace and regional arrangements (Articles 39–54)"
+     }
+    },
+    {
+     "id": 9,
+     "title": "BMT Nizomi: Iqtisodiy va ijtimoiy hamkorlik (55–72-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 18,
+     "ru": {
+      "title": "Устав ООН: Экономическое и социальное сотрудничество (статьи 55–72)"
+     },
+     "en": {
+      "title": "UN Charter: Economic and social cooperation (Articles 55–72)"
+     }
+    },
+    {
+     "id": 10,
+     "title": "BMT Nizomi: Vasiylik (73–91-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 19,
+     "ru": {
+      "title": "Устав ООН: Опека (статьи 73–91)"
+     },
+     "en": {
+      "title": "UN Charter: Trusteeship (Articles 73–91)"
+     }
+    },
+    {
+     "id": 11,
+     "title": "BMT Nizomi: Xalqaro sud va Kotibiyat (92–101-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 10,
+     "ru": {
+      "title": "Устав ООН: Международный Суд и Секретариат (статьи 92–101)"
+     },
+     "en": {
+      "title": "UN Charter: The International Court of Justice and the Secretariat (Articles 92–101)"
+     }
+    },
+    {
+     "id": 12,
+     "title": "BMT Nizomi: Umumiy va yakuniy qoidalar (102–111-moddalar)",
+     "section": "BMT Nizomi",
+     "cards": 10,
+     "ru": {
+      "title": "Устав ООН: Общие и заключительные положения (статьи 102–111)"
+     },
+     "en": {
+      "title": "UN Charter: General and final provisions (Articles 102–111)"
+     }
+    },
+    {
+     "id": 13,
+     "title": "1961-yilgi Vena konvensiyasi: Vakolatxona ochish va elchi (1–13-moddalar)",
+     "section": "Diplomatik aloqalar to‘g‘risidagi Vena konvensiyasi",
+     "cards": 13,
+     "ru": {
+      "title": "Венская конвенция 1961 года: Открытие представительства и посол (статьи 1–13)"
+     },
+     "en": {
+      "title": "1961 Vienna Convention: Opening a mission and the ambassador (Articles 1–13)"
+     }
+    },
+    {
+     "id": 14,
+     "title": "1961-yilgi Vena konvensiyasi: Vakolatxona va bino (14–28-moddalar)",
+     "section": "Diplomatik aloqalar to‘g‘risidagi Vena konvensiyasi",
+     "cards": 15,
+     "ru": {
+      "title": "Венская конвенция 1961 года: Представительство и помещения (статьи 14–28)"
+     },
+     "en": {
+      "title": "1961 Vienna Convention: The mission and its premises (Articles 14–28)"
+     }
+    },
+    {
+     "id": 15,
+     "title": "1961-yilgi Vena konvensiyasi: Diplomatning immuniteti (29–42-moddalar)",
+     "section": "Diplomatik aloqalar to‘g‘risidagi Vena konvensiyasi",
+     "cards": 14,
+     "ru": {
+      "title": "Венская конвенция 1961 года: Иммунитет дипломата (статьи 29–42)"
+     },
+     "en": {
+      "title": "1961 Vienna Convention: A diplomat's immunity (Articles 29–42)"
+     }
+    },
+    {
+     "id": 16,
+     "title": "1961-yilgi Vena konvensiyasi: Vazifa tugashi va yakuniy qoidalar (43–53-moddalar)",
+     "section": "Diplomatik aloqalar to‘g‘risidagi Vena konvensiyasi",
+     "cards": 11,
+     "ru": {
+      "title": "Венская конвенция 1961 года: Прекращение функций и заключительные положения (статьи 43–53)"
+     },
+     "en": {
+      "title": "1961 Vienna Convention: End of functions and final provisions (Articles 43–53)"
+     }
+    },
+    {
+     "id": 17,
+     "title": "1963-yilgi Vena konvensiyasi: Konsullik ochish va vazifalari (1–14-moddalar)",
+     "section": "Konsullik aloqalari to‘g‘risidagi Vena konvensiyasi",
+     "cards": 14,
+     "ru": {
+      "title": "Венская конвенция 1963 года: Открытие консульства и его функции (статьи 1–14)"
+     },
+     "en": {
+      "title": "1963 Vienna Convention: Opening a consular post and its functions (Articles 1–14)"
+     }
+    },
+    {
+     "id": 18,
+     "title": "1963-yilgi Vena konvensiyasi: Boshliq, xodimlar, tugatish (15–27-moddalar)",
+     "section": "Konsullik aloqalari to‘g‘risidagi Vena konvensiyasi",
+     "cards": 13,
+     "ru": {
+      "title": "Венская конвенция 1963 года: Глава, персонал, прекращение (статьи 15–27)"
+     },
+     "en": {
+      "title": "1963 Vienna Convention: Head, staff, closure (Articles 15–27)"
+     }
+    },
+    {
+     "id": 19,
+     "title": "1963-yilgi Vena konvensiyasi: Muassasa imtiyozlari (28–39-moddalar)",
+     "section": "Konsullik aloqalari to‘g‘risidagi Vena konvensiyasi",
+     "cards": 12,
+     "ru": {
+      "title": "Венская конвенция 1963 года: Привилегии учреждения (статьи 28–39)"
+     },
+     "en": {
+      "title": "1963 Vienna Convention: Privileges of the post (Articles 28–39)"
+     }
+    },
+    {
+     "id": 20,
+     "title": "1963-yilgi Vena konvensiyasi: Mansabdorlar immuniteti (40–57-moddalar)",
+     "section": "Konsullik aloqalari to‘g‘risidagi Vena konvensiyasi",
+     "cards": 18,
+     "ru": {
+      "title": "Венская конвенция 1963 года: Иммунитет должностных лиц (статьи 40–57)"
+     },
+     "en": {
+      "title": "1963 Vienna Convention: Immunity of officers (Articles 40–57)"
+     }
+    },
+    {
+     "id": 21,
+     "title": "1963-yilgi Vena konvensiyasi: Faxriy konsul (58–68-moddalar)",
+     "section": "Konsullik aloqalari to‘g‘risidagi Vena konvensiyasi",
+     "cards": 11,
+     "ru": {
+      "title": "Венская конвенция 1963 года: Почётный консул (статьи 58–68)"
+     },
+     "en": {
+      "title": "1963 Vienna Convention: The honorary consul (Articles 58–68)"
+     }
+    },
+    {
+     "id": 22,
+     "title": "1963-yilgi Vena konvensiyasi: Umumiy va yakuniy qoidalar (69–79-moddalar)",
+     "section": "Konsullik aloqalari to‘g‘risidagi Vena konvensiyasi",
+     "cards": 11,
+     "ru": {
+      "title": "Венская конвенция 1963 года: Общие и заключительные положения (статьи 69–79)"
+     },
+     "en": {
+      "title": "1963 Vienna Convention: General and final provisions (Articles 69–79)"
+     }
+    }
+   ]
+  },
+  "pro-xalqaro-huquq": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Xalqaro huquq manbalari va kuchi",
+     "section": "I bob. Asoslar",
+     "cards": 12,
+     "ru": {
+      "title": "Источники международного права и их сила"
+     },
+     "en": {
+      "title": "Sources of international law and their force"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Davlat, tan olish va vorislik",
+     "section": "I bob. Asoslar",
+     "cards": 11,
+     "ru": {
+      "title": "Государство, признание и правопреемство"
+     },
+     "en": {
+      "title": "The state, recognition and succession"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Xalqaro shartnomalar huquqi",
+     "section": "I bob. Asoslar",
+     "cards": 13,
+     "ru": {
+      "title": "Право международных договоров"
+     },
+     "en": {
+      "title": "The law of treaties"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Davlatning xalqaro javobgarligi",
+     "section": "I bob. Asoslar",
+     "cards": 13,
+     "ru": {
+      "title": "Международная ответственность государства"
+     },
+     "en": {
+      "title": "International responsibility of states"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Kuch ishlatish va o‘zini mudofaa qilish",
+     "section": "II bob. Tinchlik va makon",
+     "cards": 12,
+     "ru": {
+      "title": "Применение силы и самооборона"
+     },
+     "en": {
+      "title": "Use of force and self-defence"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Dengiz huquqi",
+     "section": "II bob. Tinchlik va makon",
+     "cards": 13,
+     "ru": {
+      "title": "Морское право"
+     },
+     "en": {
+      "title": "Law of the sea"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Havo va kosmos huquqi",
+     "section": "II bob. Tinchlik va makon",
+     "cards": 12,
+     "ru": {
+      "title": "Воздушное и космическое право"
+     },
+     "en": {
+      "title": "Air and space law"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Inson huquqlarining xalqaro himoyasi",
+     "section": "III bob. Inson va adliya",
+     "cards": 13,
+     "ru": {
+      "title": "Международная защита прав человека"
+     },
+     "en": {
+      "title": "International protection of human rights"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Gumanitar huquq va xalqaro jinoiy adliya",
+     "section": "III bob. Inson va adliya",
+     "cards": 12,
+     "ru": {
+      "title": "Гуманитарное право и международное уголовное правосудие"
+     },
+     "en": {
+      "title": "Humanitarian law and international criminal justice"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Xalqaro sud va mashhur ishlar",
+     "section": "III bob. Inson va adliya",
+     "cards": 12,
+     "ru": {
+      "title": "Международный Суд и известные дела"
+     },
+     "en": {
+      "title": "The International Court of Justice and famous cases"
+     }
+    }
+   ]
+  },
+  "pro-xalqaro-tarix": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Qadimgi va o‘rta asr diplomatiyasi",
+     "section": "I bob. Eski diplomatiya",
+     "cards": 13,
+     "ru": {
+      "title": "Дипломатия древности и Средневековья"
+     },
+     "en": {
+      "title": "Diplomacy in antiquity and the Middle Ages"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Vestfaliya sulhi (1648)",
+     "section": "I bob. Eski diplomatiya",
+     "cards": 12,
+     "ru": {
+      "title": "Вестфальский мир (1648)"
+     },
+     "en": {
+      "title": "The Peace of Westphalia (1648)"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Vena kongressi va Yevropa konserti",
+     "section": "I bob. Eski diplomatiya",
+     "cards": 11,
+     "ru": {
+      "title": "Венский конгресс и Европейский концерт"
+     },
+     "en": {
+      "title": "The Congress of Vienna and the Concert of Europe"
+     }
+    },
+    {
+     "id": 4,
+     "title": "XIX asr: ittifoqlar va konferensiyalar",
+     "section": "I bob. Eski diplomatiya",
+     "cards": 12,
+     "ru": {
+      "title": "XIX век: союзы и конференции"
+     },
+     "en": {
+      "title": "The XIX century: alliances and conferences"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Birinchi jahon urushi va Versal tizimi",
+     "section": "II bob. Jahon urushlari davri",
+     "cards": 11,
+     "ru": {
+      "title": "Первая мировая война и Версальская система"
+     },
+     "en": {
+      "title": "The First World War and the Versailles system"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Millatlar Ligasi va urushlararo davr",
+     "section": "II bob. Jahon urushlari davri",
+     "cards": 13,
+     "ru": {
+      "title": "Лига Наций и период между войнами"
+     },
+     "en": {
+      "title": "The League of Nations and the interwar period"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Ikkinchi jahon urushi diplomatiyasi",
+     "section": "II bob. Jahon urushlari davri",
+     "cards": 13,
+     "ru": {
+      "title": "Дипломатия Второй мировой войны"
+     },
+     "en": {
+      "title": "Diplomacy of the Second World War"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Sovuq urush: bloklar va inqirozlar (1946–1963)",
+     "section": "III bob. Sovuq urush va bugun",
+     "cards": 12,
+     "ru": {
+      "title": "Холодная война: блоки и кризисы (1946–1963)"
+     },
+     "en": {
+      "title": "The Cold War: blocs and crises (1946–1963)"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Yumshash, mustamlakachilik tugashi va blok oxiri",
+     "section": "III bob. Sovuq urush va bugun",
+     "cards": 12,
+     "ru": {
+      "title": "Разрядка, конец колониализма и конец блока"
+     },
+     "en": {
+      "title": "Détente, the end of colonialism and the end of the bloc"
+     }
+    },
+    {
+     "id": 10,
+     "title": "1991-yildan keyingi dunyo",
+     "section": "III bob. Sovuq urush va bugun",
+     "cards": 13,
+     "ru": {
+      "title": "Мир после 1991 года"
+     },
+     "en": {
+      "title": "The world after 1991"
      }
     }
    ]

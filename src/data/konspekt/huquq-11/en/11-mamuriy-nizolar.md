@@ -16,7 +16,7 @@ slug: 11-mamuriy-nizolar
 **Stages of protection:**
 
 1. **An administrative complaint** — to the body that made the decision or to a higher one. No state fee is charged.
-2. **The administrative court** — if you are not satisfied with the result. As a general rule you apply within **30 calendar days**; the law may also set another period.
+2. **The administrative court** — if you are not satisfied with the result. As a general rule you apply within **6 months** of learning that your right was violated (**10 days** for a decision of a state enforcement officer) (Code of Administrative Court Procedure, Article 186).
 
 | Court | What cases |
 | --- | --- |

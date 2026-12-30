@@ -1,0 +1,4533 @@
+{
+ "note": "Original savollar; tuzilma va manbalar: docs/milliy-sertifikat-reja.md",
+ "variants": [
+  {
+   "id": "1",
+   "questions": [
+    {
+     "id": "MS-HUQ-1-1",
+     "number": 1,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Shaxs",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 1-mavzu: Shaxs",
+     "type": "single",
+     "text": "Umumta’lim maktabi huquqiy maqomiga ko‘ra qanday shaxs hisoblanadi?",
+     "options": [
+      "Notijorat yuridik shaxs",
+      "Tijorat yuridik shaxs",
+      "Jismoniy shaxs",
+      "Yakka tartibdagi tadbirkor"
+     ],
+     "answer": 0,
+     "explanation": "Maktab foyda olishni asosiy maqsad qilmaydi, shuning uchun u notijorat yuridik shaxs."
+    },
+    {
+     "id": "MS-HUQ-1-2",
+     "number": 2,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 3-mavzu: Davlat",
+     "type": "single",
+     "text": "Jamiyat va davlatning paydo bo‘lishi haqidagi qaysi fikr to‘g‘ri?",
+     "options": [
+      "Jamiyat davlat qarori bilan tashkil etilgan",
+      "Davlat va jamiyat bir tushunchaning ikki nomi",
+      "Avval davlat, keyin jamiyat paydo bo‘lgan",
+      "Avval jamiyat, keyin davlat paydo bo‘lgan"
+     ],
+     "answer": 3,
+     "explanation": "Davlat jamiyat rivojlanishining natijasi: avval jamiyat, keyin davlat paydo bo‘lgan."
+    },
+    {
+     "id": "MS-HUQ-1-3",
+     "number": 3,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq normasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 8-mavzu: Huquq normasi",
+     "type": "single",
+     "text": "Huquq normasining qaysi qismi norma amal qiladigan shart-sharoitni ko‘rsatadi?",
+     "options": [
+      "Gipoteza",
+      "Ilova",
+      "Sanksiya",
+      "Preambula"
+     ],
+     "answer": 0,
+     "explanation": "Gipoteza “qachon? kimga?” savollariga javob beradi."
+    },
+    {
+     "id": "MS-HUQ-1-4",
+     "number": 4,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq manbalari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 7-mavzu: Huquq manbalari",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri O‘zbekistonda huquq manbasi hisoblanmaydi?",
+     "options": [
+      "Prezident farmoni",
+      "Qonun",
+      "Yuridik pretsedent",
+      "Xalqaro shartnoma"
+     ],
+     "answer": 2,
+     "explanation": "Sud pretsedenti Buyuk Britaniya va AQSH kabi davlatlarda manba, O‘zbekistonda esa manba emas."
+    },
+    {
+     "id": "MS-HUQ-1-5",
+     "number": 5,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqbuzarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 12-mavzu: Huquqbuzarlik",
+     "type": "single",
+     "text": "Qarzni o‘z vaqtida qaytarmaslik huquqbuzarlikning qaysi turiga misol bo‘ladi?",
+     "options": [
+      "Ma’muriy",
+      "Jinoiy",
+      "Fuqaroviy",
+      "Intizomiy"
+     ],
+     "answer": 2,
+     "explanation": "Bunda boshqa shaxsning mulkiy huquqi buziladi — bu fuqaroviy huquqbuzarlik."
+    },
+    {
+     "id": "MS-HUQ-1-6",
+     "number": 6,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Yuridik javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 13-mavzu: Yuridik javobgarlik",
+     "type": "single",
+     "text": "O‘zbekistonda o‘lim jazosi qachondan bekor qilingan?",
+     "options": [
+      "2008-yil 1-yanvardan",
+      "2023-yil 1-maydan",
+      "1992-yil 8-dekabrdan",
+      "2005-yil 1-avgustdan"
+     ],
+     "answer": 0,
+     "explanation": "Farmon 2005-yil 1-avgustda chiqqan, o‘lim jazosi esa 2008-yil 1-yanvardan bekor qilingan."
+    },
+    {
+     "id": "MS-HUQ-1-7",
+     "number": 7,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 15-mavzu: Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "single",
+     "text": "15 yoshli o‘quvchi o‘z stipendiyasini qanday tartibda sarflay oladi?",
+     "options": [
+      "Faqat sud qarori bilan",
+      "Faqat ota-onasining yozma roziligi bilan",
+      "Faqat vasiylik organi ruxsati bilan",
+      "Mustaqil, hech kimning roziligisiz"
+     ],
+     "answer": 3,
+     "explanation": "Fuqarolik kodeksining 27-moddasiga ko‘ra 14–18 yoshli shaxs o‘z daromadini roziliksiz tasarruf etadi."
+    },
+    {
+     "id": "MS-HUQ-1-8",
+     "number": 8,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 17-mavzu: O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "type": "single",
+     "text": "Voyaga yetmaganni so‘roq qilish bir kunda ko‘pi bilan necha soat davom etishi mumkin?",
+     "options": [
+      "6 soat",
+      "8 soat",
+      "4 soat",
+      "12 soat"
+     ],
+     "answer": 0,
+     "explanation": "So‘roq bir kunda 6 soatdan oshmaydi; dam olish va ovqatlanish tanaffusi hisobga kirmaydi."
+    },
+    {
+     "id": "MS-HUQ-1-9",
+     "number": 9,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya – davlatning asosiy qonuni",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 1-mavzu: Konstitutsiya – davlatning asosiy qonuni",
+     "type": "single",
+     "text": "Amaldagi Konstitutsiya muqaddimadan tashqari qanday tuzilgan?",
+     "options": [
+      "5 bo‘lim, 27 bob, 128 modda",
+      "6 bo‘lim, 27 bob, 155 modda",
+      "6 bo‘lim, 26 bob, 128 modda",
+      "7 bo‘lim, 26 bob, 155 modda"
+     ],
+     "answer": 1,
+     "explanation": "26 bob va 128 modda — 1992-yilgi tahrir; amaldagisida 27 bob va 155 modda bor."
+    },
+    {
+     "id": "MS-HUQ-1-10",
+     "number": 10,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 2-mavzu: O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "type": "single",
+     "text": "Konstitutsiyaning yangi tahriri 2023-yilda qanday yo‘l bilan qabul qilingan?",
+     "options": [
+      "Oliy Kengash sessiyasida",
+      "Referendum orqali",
+      "Senat qarori bilan",
+      "Prezident farmoni bilan"
+     ],
+     "answer": 1,
+     "explanation": "Yangi tahrir 2023-yil 30-aprelda referendumda qabul qilingan."
+    },
+    {
+     "id": "MS-HUQ-1-11",
+     "number": 11,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolikning umumiy qoidalari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 8-mavzu: Fuqarolikning umumiy qoidalari",
+     "type": "single",
+     "text": "Umumiy tartibda fuqarolikka qabul qilinish uchun O‘zbekistonda uzluksiz necha yil yashash kerak?",
+     "options": [
+      "5 yil",
+      "7 yil",
+      "10 yil",
+      "3 yil"
+     ],
+     "answer": 0,
+     "explanation": "Umumiy tartibda yashash guvohnomasi bilan uzluksiz 5 yil yashash talab qilinadi."
+    },
+    {
+     "id": "MS-HUQ-1-12",
+     "number": 12,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolikning umumiy qoidalari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 8-mavzu: Fuqarolikning umumiy qoidalari",
+     "type": "single",
+     "text": "Hech bir davlatning fuqarosi bo‘lmagan shaxs qanday ataladi?",
+     "options": [
+      "Vatandosh",
+      "Apatrid",
+      "Diplomatik vakil",
+      "Chet el fuqarosi"
+     ],
+     "answer": 1,
+     "explanation": "Fuqaroligi bo‘lmagan shaxs — apatrid."
+    },
+    {
+     "id": "MS-HUQ-1-13",
+     "number": 13,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Shaxsiy huquq va erkinliklar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 13-mavzu: Shaxsiy huquq va erkinliklar",
+     "type": "single",
+     "text": "Aybsizlik prezumpsiyasi Konstitutsiyaning qaysi moddasida mustahkamlangan?",
+     "options": [
+      "41-modda",
+      "25-modda",
+      "35-modda",
+      "28-modda"
+     ],
+     "answer": 3,
+     "explanation": "28-modda: aybi sud hukmi bilan aniqlanmaguncha shaxs aybsiz hisoblanadi."
+    },
+    {
+     "id": "MS-HUQ-1-14",
+     "number": 14,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Asosiy huquq va erkinliklar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 12-mavzu: Asosiy huquq va erkinliklar",
+     "type": "single",
+     "text": "Saylash huquqi asosiy huquqlarning qaysi guruhiga kiradi?",
+     "options": [
+      "Siyosiy",
+      "Ijtimoiy",
+      "Shaxsiy",
+      "Madaniy"
+     ],
+     "answer": 0,
+     "explanation": "Saylash va birlashish — siyosiy huquqlar."
+    },
+    {
+     "id": "MS-HUQ-1-15",
+     "number": 15,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Oliy Majlisi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 21-mavzu: O‘zbekiston Respublikasi Oliy Majlisi",
+     "type": "single",
+     "text": "Oliy Majlis Senati nechta senatordan iborat?",
+     "options": [
+      "56 ta",
+      "65 ta",
+      "100 ta",
+      "150 ta"
+     ],
+     "answer": 1,
+     "explanation": "14 hududdan 4 tadan (56) va Prezident tayinlaydigan 9 ta — jami 65."
+    },
+    {
+     "id": "MS-HUQ-1-16",
+     "number": 16,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Prezidenti",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 22-mavzu: O‘zbekiston Respublikasi Prezidenti",
+     "type": "single",
+     "text": "O‘zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+     "options": [
+      "10 yil",
+      "4 yil",
+      "7 yil",
+      "5 yil"
+     ],
+     "answer": 2,
+     "explanation": "Prezident 7 yilga, Oliy Majlis esa 5 yilga saylanadi."
+    },
+    {
+     "id": "MS-HUQ-1-17",
+     "number": 17,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasining tashqi siyosati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 7-mavzu: O‘zbekiston Respublikasining tashqi siyosati",
+     "type": "single",
+     "text": "O‘zbekiston Birlashgan Millatlar Tashkilotiga qachon a’zo bo‘lgan?",
+     "options": [
+      "1992-yil 2-martda",
+      "1992-yil 30-yanvarda",
+      "1991-yil 21-dekabrda",
+      "1993-yil 26-oktabrda"
+     ],
+     "answer": 0,
+     "explanation": "1991-yil 21-dekabr — MDH, 1992-yil 30-yanvar — YXHT, 1993-yil 26-oktabr — YUNESKO."
+    },
+    {
+     "id": "MS-HUQ-1-18",
+     "number": 18,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "BMT organlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 23-mavzu: BMT organlari",
+     "type": "single",
+     "text": "BMT Xavfsizlik Kengashida veto huquqi kimlarga berilgan?",
+     "options": [
+      "O‘nta nodoimiy a’zoga",
+      "BMT Bosh kotibiga",
+      "Beshta doimiy a’zoga",
+      "Barcha o‘n besh a’zoga"
+     ],
+     "answer": 2,
+     "explanation": "Veto huquqi AQSH, Rossiya, Xitoy, Buyuk Britaniya va Fransiyada bor."
+    },
+    {
+     "id": "MS-HUQ-1-19",
+     "number": 19,
+     "section": "Huquq sohalari",
+     "topic": "Ota-ona va bolalarning aliment majburiyatlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 11-mavzu: Ota-ona va bolalarning aliment majburiyatlari",
+     "type": "single",
+     "text": "Voyaga yetmagan ikki bola uchun aliment ota-ona daromadining qancha qismini tashkil etadi?",
+     "options": [
+      "1/4 qismini",
+      "1/3 qismini",
+      "2/3 qismini",
+      "1/2 qismini"
+     ],
+     "answer": 1,
+     "explanation": "Bir bola uchun 1/4, ikki bola uchun birgalikda 1/3, uch va undan ortiq bola uchun 1/2."
+    },
+    {
+     "id": "MS-HUQ-1-20",
+     "number": 20,
+     "section": "Huquq sohalari",
+     "topic": "Er-xotin va ota-onaning huquqiy maqomi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 9-mavzu: Er-xotin va ota-onaning huquqiy maqomi",
+     "type": "single",
+     "text": "Er nikoh davrida otasidan uy meros oldi. Bu uy kimning mulki?",
+     "options": [
+      "Farzandlarning umumiy mulki",
+      "Er-xotinning umumiy mulki",
+      "Erning shaxsiy mulki",
+      "Xotinning shaxsiy mulki"
+     ],
+     "answer": 2,
+     "explanation": "Hadya yoki meros olingan mulk nikoh davrida olingan bo‘lsa ham shaxsiy mulkdir."
+    },
+    {
+     "id": "MS-HUQ-1-21",
+     "number": 21,
+     "section": "Huquq sohalari",
+     "topic": "Mulkiy va nomulkiy munosabatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 14-mavzu: Mulkiy va nomulkiy munosabatlar",
+     "type": "single",
+     "text": "Mulkdor velosipedini sotdi. U mulk huquqining qaysi vakolatidan foydalandi?",
+     "options": [
+      "Ushlab qolish",
+      "Tasarruf etish",
+      "Foydalanish",
+      "Egalik qilish"
+     ],
+     "answer": 1,
+     "explanation": "Mulkning taqdirini hal qilish (sotish, sovg‘a qilish) — tasarruf etish."
+    },
+    {
+     "id": "MS-HUQ-1-22",
+     "number": 22,
+     "section": "Huquq sohalari",
+     "topic": "Vorislik huquqi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 19-mavzu: Vorislik huquqi",
+     "type": "single",
+     "text": "Qonun bo‘yicha birinchi navbatdagi merosxo‘rlar qaysi qatorda berilgan?",
+     "options": [
+      "Bolalar, er yoki xotin, ota-ona",
+      "Jiyanlar va boshqa qarindoshlar",
+      "Amaki, tog‘a, amma, xola",
+      "Aka-uka, opa-singil, bobo va buvi"
+     ],
+     "answer": 0,
+     "explanation": "Birinchi navbat — bolalar, er yoki xotin va ota-ona; ikkinchi navbat — aka-uka, opa-singil, bobo va buvi."
+    },
+    {
+     "id": "MS-HUQ-1-23",
+     "number": 23,
+     "section": "Huquq sohalari",
+     "topic": "Ish vaqti va dam olish vaqti",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 4-mavzu: Ish vaqti va dam olish vaqti",
+     "type": "single",
+     "text": "Ish vaqtining umumiy me’yori haftasiga ko‘pi bilan necha soat?",
+     "options": [
+      "36 soat",
+      "40 soat",
+      "48 soat",
+      "42 soat"
+     ],
+     "answer": 1,
+     "explanation": "Mehnat kodeksining 182-moddasiga ko‘ra me’yor — haftasiga 40 soat."
+    },
+    {
+     "id": "MS-HUQ-1-24",
+     "number": 24,
+     "section": "Huquq sohalari",
+     "topic": "Mehnat shartnomasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 3-mavzu: Mehnat shartnomasi",
+     "type": "single",
+     "text": "Xodim o‘z tashabbusi bilan ishdan ketmoqchi. U ish beruvchini necha kalendar kun oldin yozma ogohlantiradi?",
+     "options": [
+      "30 kun",
+      "7 kun",
+      "14 kun",
+      "3 kun"
+     ],
+     "answer": 2,
+     "explanation": "Xodim ish beruvchini 14 kalendar kun oldin yozma ogohlantiradi."
+    },
+    {
+     "id": "MS-HUQ-1-25",
+     "number": 25,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 12-mavzu: Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "type": "single",
+     "text": "Ma’muriy javobgarlik necha yoshdan boshlanadi?",
+     "options": [
+      "13 yoshdan",
+      "14 yoshdan",
+      "18 yoshdan",
+      "16 yoshdan"
+     ],
+     "answer": 3,
+     "explanation": "Ma’muriy javobgarlik 16 yoshdan; 14 yosh faqat ayrim jinoyatlar uchun."
+    },
+    {
+     "id": "MS-HUQ-1-26",
+     "number": 26,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy-huquqiy nizolar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 11-mavzu: Ma’muriy-huquqiy nizolar",
+     "type": "single",
+     "text": "Davlat organining qarori ustidan shikoyatni qaysi sud ko‘radi?",
+     "options": [
+      "Harbiy sud",
+      "Iqtisodiy sud",
+      "Fuqarolik sudi",
+      "Ma’muriy sud"
+     ],
+     "answer": 3,
+     "explanation": "Davlat organi qarori ustidan shikoyat ma’muriy sudda ko‘riladi."
+    },
+    {
+     "id": "MS-HUQ-1-27",
+     "number": 27,
+     "section": "Huquq sohalari",
+     "topic": "Iqtisodiyot sohasidagi jinoyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 19-mavzu: Iqtisodiyot sohasidagi jinoyatlar",
+     "type": "single",
+     "text": "Notanish kishi “bank xodimiman” deb SMS-kodni so‘rab oldi va kartadagi pulni yechdi. Bu qaysi jinoyat?",
+     "options": [
+      "Talonchilik",
+      "Bosqinchilik",
+      "Tovlamachilik",
+      "Firibgarlik"
+     ],
+     "answer": 3,
+     "explanation": "Mulk aldash yo‘li bilan olingan — bu firibgarlik (168-modda)."
+    },
+    {
+     "id": "MS-HUQ-1-28",
+     "number": 28,
+     "section": "Huquq sohalari",
+     "topic": "Jinoyat huquqi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 14-mavzu: Jinoyat huquqi",
+     "type": "single",
+     "text": "Boshqa shaxsni jinoyat sodir etishga og‘dirgan ishtirokchi qanday ataladi?",
+     "options": [
+      "Bajaruvchi",
+      "Yordamchi",
+      "Tashkilotchi",
+      "Dalolatchi"
+     ],
+     "answer": 3,
+     "explanation": "Dalolatchi jinoyatga og‘diradi, tashkilotchi tayyorlaydi va boshqaradi."
+    },
+    {
+     "id": "MS-HUQ-1-29",
+     "number": 29,
+     "section": "Huquq sohalari",
+     "topic": "Ekologiya huquqi tushunchasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 22-mavzu: Ekologiya huquqi tushunchasi",
+     "type": "single",
+     "text": "Loyihaning tabiatga ta’sirini oldindan nima baholaydi?",
+     "options": [
+      "Moliyaviy sanksiya",
+      "Ekologik nazorat",
+      "Monitoring",
+      "Ekologik ekspertiza"
+     ],
+     "answer": 3,
+     "explanation": "Ekspertiza — loyihadan oldin, nazorat — davomida, monitoring — doimo."
+    },
+    {
+     "id": "MS-HUQ-1-30",
+     "number": 30,
+     "section": "Huquq sohalari",
+     "topic": "Biologik xilma-xillikni muhofaza qilish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 24-mavzu: Biologik xilma-xillikni muhofaza qilish",
+     "type": "single",
+     "text": "Xo‘jalik faoliyati taqiqlangan, rejimi eng qat’iy bo‘lgan muhofaza etiladigan hudud qaysi?",
+     "options": [
+      "Tabiat bog‘i",
+      "Davlat tabiat yodgorligi",
+      "Davlat qo‘riqxonasi",
+      "Buyurtma qo‘riqxona"
+     ],
+     "answer": 2,
+     "explanation": "Davlat qo‘riqxonasida rejim eng qat’iy, tabiat bog‘ida esa tartibli dam olish mumkin."
+    },
+    {
+     "id": "MS-HUQ-1-31",
+     "number": 31,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 9-mavzu: Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "type": "single",
+     "text": "Jadvalda ID-kartaning amal qilish muddati berilgan. X o‘rniga nima yoziladi?",
+     "options": [
+      "15 yil",
+      "7 yil",
+      "5 yil",
+      "3 yil"
+     ],
+     "answer": 2,
+     "explanation": "1 yoshdan 16 yoshgacha ID-karta 5 yilga beriladi.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20196%20126%22%20width%3D%22196%22%20height%3D%22126%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22196%22%20height%3D%22126%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22187.39999999999998%22%20height%3D%2230%22%20fill%3D%22%23e8f3ee%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22187.39999999999998%22%20height%3D%22116%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2234%22%20x2%3D%22191.39999999999998%22%20y2%3D%2234%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22118.19999999999999%22%20y1%3D%224%22%20x2%3D%22118.19999999999999%22%20y2%3D%22120%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2263%22%20x2%3D%22191.39999999999998%22%20y2%3D%2263%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2289%22%20x2%3D%22191.39999999999998%22%20y2%3D%2289%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3EYosh%3C%2Ftext%3E%3Ctext%20x%3D%22128.2%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3EMuddat%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2255%22%20%3E1%20yoshgacha%3C%2Ftext%3E%3Ctext%20x%3D%22128.2%22%20y%3D%2255%22%20%3E2%20yil%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2281%22%20%3E1%E2%80%9316%20yosh%3C%2Ftext%3E%3Ctext%20x%3D%22128.2%22%20y%3D%2281%22%20%3EX%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%22107%22%20%3E16%20yoshdan%3C%2Ftext%3E%3Ctext%20x%3D%22128.2%22%20y%3D%22107%22%20%3E10%20yil%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Jadval: 1 yoshgacha — 2 yil, 1–16 yosh — X, 16 yoshdan — 10 yil"
+    },
+    {
+     "id": "MS-HUQ-1-32",
+     "number": 32,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Jinoiy javobgarlik va jazo tizimi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 15-mavzu: Jinoiy javobgarlik va jazo tizimi",
+     "type": "single",
+     "text": "Umrbod ozodlikdan mahrum qilish jazosi kimlarga tayinlanmaydi?",
+     "options": [
+      "Chet el fuqarolariga",
+      "Ayollarga",
+      "30 yoshdan oshgan erkaklarga",
+      "Ilgari sudlanganlarga"
+     ],
+     "answer": 1,
+     "explanation": "Bu jazo ayollarga, 18 yoshga to‘lmay jinoyat qilganlarga va 60 yoshdan oshgan erkaklarga tayinlanmaydi."
+    },
+    {
+     "id": "MS-HUQ-1-33",
+     "number": 33,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 27-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 27-modda",
+     "type": "single",
+     "text": "Vaziyat. Gumon qilinuvchi juma kuni soat 10:00 da ushlandi. Uni ushlab turish haqida sud qarori chiqmadi. U eng kechi qachon qo‘yib yuborilishi shart?",
+     "options": [
+      "Shanba kuni soat 10:00 da",
+      "Yakshanba kuni soat 10:00 da",
+      "Juma kuni soat 22:00 da",
+      "Dushanba kuni soat 10:00 da"
+     ],
+     "answer": 1,
+     "explanation": "27-modda: sud qarorisiz 48 soatdan ortiq ushlab turish mumkin emas. Juma 10:00 + 48 soat = yakshanba 10:00."
+    },
+    {
+     "id": "MS-HUQ-1-34",
+     "number": 34,
+     "section": "Huquq sohalari",
+     "topic": "Ish haqi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 5-mavzu: Ish haqi",
+     "type": "single",
+     "text": "Vaziyat. Xodim soatiga 20 000 so‘m oladi. U ish vaqtidan tashqari 3 soat ishladi. Unga shu soatlar uchun kamida qancha to‘lanadi?",
+     "options": [
+      "100 000 so‘m",
+      "90 000 so‘m",
+      "120 000 so‘m",
+      "60 000 so‘m"
+     ],
+     "answer": 0,
+     "explanation": "Birinchi 2 soat: 20 000 × 1,5 × 2 = 60 000; uchinchi soat: 20 000 × 2 = 40 000. Jami 100 000 so‘m."
+    },
+    {
+     "id": "MS-HUQ-1-35",
+     "number": 35,
+     "section": "Huquq sohalari",
+     "topic": "Er-xotin va ota-onaning huquqiy maqomi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 9-mavzu: Er-xotin va ota-onaning huquqiy maqomi",
+     "type": "single",
+     "text": "Vaziyat. Er nikoh davrida maoshiga mashina oldi va uni o‘z nomiga rasmiylashtirdi. Xotini uy ishlari bilan band edi, nikoh shartnomasi yo‘q. Mashina kimning mulki?",
+     "options": [
+      "Er ota-onasining mulki",
+      "Erning shaxsiy mulki",
+      "Er-xotinning umumiy mulki",
+      "Xotinning shaxsiy mulki"
+     ],
+     "answer": 2,
+     "explanation": "Nikoh davrida orttirilgan mulk kimning nomiga yozilganidan qat’i nazar umumiy mulkdir."
+    },
+    {
+     "id": "MS-HUQ-1-36",
+     "number": 36,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq normasi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 8-mavzu: Huquq normasi",
+     "type": "open",
+     "text": "Huquq normasining huquq va majburiyatni, ya’ni xulq qoidasini belgilaydigan qismini yozing.",
+     "answer": [
+      "Dispozitsiya"
+     ],
+     "explanation": "Dispozitsiya “nima qilish kerak?” savoliga javob beradi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-37",
+     "number": 37,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqbuzarlik",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 12-mavzu: Huquqbuzarlik",
+     "type": "open",
+     "text": "Aybning ikki shakli bor: biri — qasd. Ikkinchisini yozing.",
+     "answer": [
+      "Ehtiyotsizlik"
+     ],
+     "explanation": "Ayb shakllari: qasd va ehtiyotsizlik.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-38",
+     "number": 38,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 15-mavzu: Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "open",
+     "text": "16 yoshga to‘lib, mehnat shartnomasi bo‘yicha ishlayotgan shaxsni to‘la muomalaga layoqatli deb e’lon qilish qanday ataladi?",
+     "answer": [
+      "Emansipatsiya",
+      "Emansipatsiya qilish"
+     ],
+     "explanation": "Bu — emansipatsiya (Fuqarolik kodeksi, 28-modda).",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-39",
+     "number": 39,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 2-mavzu: O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "type": "open",
+     "text": "Mustaqil O‘zbekistonning Konstitutsiyasi birinchi marta qaysi yilda qabul qilingan?",
+     "answer": [
+      "1992",
+      "1992-yil",
+      "1992 yil",
+      "1992-yilda"
+     ],
+     "explanation": "Konstitutsiya 1992-yil 8-dekabrda qabul qilingan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-40",
+     "number": 40,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Prezidenti",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 22-mavzu: O‘zbekiston Respublikasi Prezidenti",
+     "type": "open",
+     "text": "Prezidentlikka nomzod kamida necha yoshda bo‘lishi kerak?",
+     "answer": [
+      "35",
+      "35 yosh",
+      "35-yosh",
+      "o‘ttiz besh",
+      "o‘ttiz besh yosh",
+      "35 yoshda"
+     ],
+     "explanation": "Nomzod kamida 35 yoshda bo‘lishi kerak.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-41",
+     "number": 41,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasining sud hokimiyati",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 25-mavzu: O‘zbekiston Respublikasining sud hokimiyati",
+     "type": "open",
+     "text": "O‘zbekistonda odil sudlovni faqat qaysi organ amalga oshiradi?",
+     "answer": [
+      "Sud",
+      "Sudlar",
+      "Sud organi",
+      "Sud hokimiyati"
+     ],
+     "explanation": "Odil sudlovni faqat sud amalga oshiradi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-42",
+     "number": 42,
+     "section": "Huquq sohalari",
+     "topic": "Majburiyat turlari. Shartnomalar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 16-mavzu: Majburiyat turlari. Shartnomalar",
+     "type": "open",
+     "text": "Shartnoma tuzish haqidagi taklif qanday ataladi?",
+     "answer": [
+      "Oferta"
+     ],
+     "explanation": "Taklif — oferta, rozilik — aksept.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-43",
+     "number": 43,
+     "section": "Huquq sohalari",
+     "topic": "Ekologiya huquqi tushunchasi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 22-mavzu: Ekologiya huquqi tushunchasi",
+     "type": "open",
+     "text": "Qulay atrof-muhitga ega bo‘lish huquqi Konstitutsiyaning qaysi moddasida mustahkamlangan? Raqamini yozing.",
+     "answer": [
+      "49",
+      "49 modda",
+      "49-modda",
+      "qirq to‘qqiz",
+      "qirq to‘qqiz modda"
+     ],
+     "explanation": "Bu huquq 49-moddada mustahkamlangan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-44",
+     "number": 44,
+     "section": "Huquq sohalari",
+     "topic": "Iqtisodiyot sohasidagi jinoyatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 19-mavzu: Iqtisodiyot sohasidagi jinoyatlar",
+     "type": "open",
+     "text": "O‘zganing mulkini yashirin talon-toroj qilish qanday ataladi?",
+     "answer": [
+      "O‘g‘rilik",
+      "O‘g‘irlik"
+     ],
+     "explanation": "Yashirin — o‘g‘rilik, ochiqdan-ochiq — talonchilik.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-1-45",
+     "number": 45,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Boshqaruv tartibiga qarshi jinoyatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 20-mavzu: Boshqaruv tartibiga qarshi jinoyatlar",
+     "type": "open",
+     "text": "Mansab yoki xizmat mavqeidan shaxsiy manfaat uchun qonunga xilof foydalanish, poraxo‘rlikni ham qamrab oluvchi illat. K harfi bilan boshlanadigan atamani yozing.",
+     "answer": [
+      "Korrupsiya"
+     ],
+     "explanation": "Bu — korrupsiya; pora olish uning eng ko‘p uchraydigan ko‘rinishlaridan.",
+     "hint": "text"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "questions": [
+    {
+     "id": "MS-HUQ-2-1",
+     "number": 1,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat shakllari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 5-mavzu: Davlat shakllari",
+     "type": "single",
+     "text": "Diniy va davlat hokimiyati bir qo‘lda birlashgan monarxiyaga qaysi davlat misol bo‘ladi?",
+     "options": [
+      "Malayziya",
+      "Norvegiya",
+      "Vatikan",
+      "Daniya"
+     ],
+     "answer": 2,
+     "explanation": "Vatikan — teokratik monarxiya. Daniya va Norvegiya — cheklangan, Malayziya — noan’anaviy monarxiya."
+    },
+    {
+     "id": "MS-HUQ-2-2",
+     "number": 2,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat shakllari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 5-mavzu: Davlat shakllari",
+     "type": "single",
+     "text": "A’zolari to‘liq mustaqilligini saqlagan, yagona hudud va fuqaroligi bo‘lmagan davlatlar ittifoqi qanday ataladi?",
+     "options": [
+      "Konfederatsiya",
+      "Monarxiya",
+      "Unitar davlat",
+      "Federatsiya"
+     ],
+     "answer": 0,
+     "explanation": "Konfederatsiyada davlatlar mustaqilligini saqlaydi. Federatsiya esa bitta ittifoq davlat."
+    },
+    {
+     "id": "MS-HUQ-2-3",
+     "number": 3,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Axloq va huquq",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 6-mavzu: Axloq va huquq",
+     "type": "single",
+     "text": "Faqat axloq normasini buzgan kishiga nisbatan qanday ta’sir yuzaga keladi?",
+     "options": [
+      "Hayfsan va ishdan bo‘shatish",
+      "Zararni sud orqali undirish",
+      "Ma’muriy jarima va qamoq",
+      "Jamoatchilik tanbehi va vijdon azobi"
+     ],
+     "answer": 3,
+     "explanation": "Axloq jamoatchilik fikriga tayanadi, davlat majburlov choralari esa huquq buzilganda qo‘llanadi."
+    },
+    {
+     "id": "MS-HUQ-2-4",
+     "number": 4,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq tarmoqlari (sohalari)",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 9-mavzu: Huquq tarmoqlari (sohalari)",
+     "type": "single",
+     "text": "Huquq tuzilishining kichikdan kattaga to‘g‘ri ketma-ketligini toping.",
+     "options": [
+      "Norma → institut → soha → tizim",
+      "Soha → norma → institut → tizim",
+      "Institut → norma → tizim → soha",
+      "Norma → soha → institut → tizim"
+     ],
+     "answer": 0,
+     "explanation": "Eng kichik bo‘lak — huquq normasi, eng kattasi — huquq tizimi."
+    },
+    {
+     "id": "MS-HUQ-2-5",
+     "number": 5,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqbuzarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 12-mavzu: Huquqbuzarlik",
+     "type": "single",
+     "text": "Shaxs qilmishining oqibatini umuman o‘ylab ko‘rmagan. Bu ayb qanday ataladi?",
+     "options": [
+      "Egri qasd",
+      "Beparvolik",
+      "O‘z-o‘ziga ishonish",
+      "To‘g‘ri qasd"
+     ],
+     "answer": 1,
+     "explanation": "Beparvolik — ehtiyotsizlikning turi: shaxs oqibatni o‘ylab ko‘rmaydi."
+    },
+    {
+     "id": "MS-HUQ-2-6",
+     "number": 6,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Yuridik javobgarlikning oqibatlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 14-mavzu: Yuridik javobgarlikning oqibatlari",
+     "type": "single",
+     "text": "Xodimga intizomiy jazoni kim qo‘llaydi?",
+     "options": [
+      "Ichki ishlar organi",
+      "Sud",
+      "Prokuror",
+      "Ish beruvchi"
+     ],
+     "answer": 3,
+     "explanation": "Intizomiy jazoni ish beruvchi, jinoiy jazoni esa faqat sud tayinlaydi."
+    },
+    {
+     "id": "MS-HUQ-2-7",
+     "number": 7,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Oila qonunchiligida voyaga yetmaganlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 18-mavzu: Oila qonunchiligida voyaga yetmaganlar",
+     "type": "single",
+     "text": "Ota-onasiz qolgan 12 yoshli bolaga qanday himoya shakli belgilanadi?",
+     "options": [
+      "Emansipatsiya",
+      "Vasiylik",
+      "Homiylik",
+      "Kafillik"
+     ],
+     "answer": 1,
+     "explanation": "Vasiylik 14 yoshga to‘lmagan bolaga, homiylik 14–18 yoshlilarga belgilanadi."
+    },
+    {
+     "id": "MS-HUQ-2-8",
+     "number": 8,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 19-mavzu: Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "single",
+     "text": "O‘quvchi ota-onasidan birining yozma roziligi bilan yengil ishga necha yoshdan olinishi mumkin?",
+     "options": [
+      "15 yoshdan",
+      "13 yoshdan",
+      "12 yoshdan",
+      "14 yoshdan"
+     ],
+     "answer": 0,
+     "explanation": "Umumiy qoida — 16 yosh, o‘quvchi esa yengil ishga 15 yoshdan olinadi."
+    },
+    {
+     "id": "MS-HUQ-2-9",
+     "number": 9,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 4-mavzu: Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "type": "single",
+     "text": "“Suverenitet” tushunchasini fanga qaysi mutafakkir kiritgan?",
+     "options": [
+      "Hugo Grotsiy",
+      "Sharl Lui de Monteskyo",
+      "Jon Lokk",
+      "Jan Boden"
+     ],
+     "answer": 3,
+     "explanation": "“Suverenitet” tushunchasini fransuz mutafakkiri Jan Boden kiritgan."
+    },
+    {
+     "id": "MS-HUQ-2-10",
+     "number": 10,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 5-mavzu: Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri xalq hokimiyatchiligining bevosita shakli?",
+     "options": [
+      "Deputatlarning qonun qabul qilishi",
+      "Hukumatning qaror chiqarishi",
+      "Senatorlarning ovoz berishi",
+      "Referendum o‘tkazish"
+     ],
+     "answer": 3,
+     "explanation": "Saylov, referendum va murojaat — bevosita shakl; vakillar orqali qaror qabul qilish — bilvosita shakl."
+    },
+    {
+     "id": "MS-HUQ-2-11",
+     "number": 11,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 9-mavzu: Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "type": "single",
+     "text": "17 yoshli yigitga ID-karta necha yil muddatga beriladi?",
+     "options": [
+      "5 yilga",
+      "2 yilga",
+      "15 yilga",
+      "10 yilga"
+     ],
+     "answer": 3,
+     "explanation": "16 yoshdan boshlab ID-karta 10 yilga beriladi."
+    },
+    {
+     "id": "MS-HUQ-2-12",
+     "number": 12,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolikni tugatish va tiklash asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 10-mavzu: Fuqarolikni tugatish va tiklash asoslari",
+     "type": "single",
+     "text": "Sobiq fuqaro fuqarolikni tiklash haqidagi iltimosnomani kimning nomiga yozadi?",
+     "options": [
+      "Bosh vazir nomiga",
+      "Senat Raisi nomiga",
+      "Prezident nomiga",
+      "Oliy sud raisi nomiga"
+     ],
+     "answer": 2,
+     "explanation": "Iltimosnoma Prezident nomiga yoziladi, ichki ishlar organi yoki konsullik orqali topshiriladi."
+    },
+    {
+     "id": "MS-HUQ-2-13",
+     "number": 13,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 44-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 44-modda",
+     "type": "single",
+     "text": "Majburiy mehnat taqiqlangan. Konstitutsiyada qaysi holat istisno sifatida ko‘rsatilgan?",
+     "options": [
+      "Hokimning topshirig‘i",
+      "Mahalla yig‘inining qarori",
+      "Sud tayinlagan jazoni ijro etish",
+      "Ish beruvchining buyrug‘i"
+     ],
+     "answer": 2,
+     "explanation": "44-modda sud qarori bilan tayinlangan jazoni ijro etishni va qonundagi boshqa hollarni istisno qiladi."
+    },
+    {
+     "id": "MS-HUQ-2-14",
+     "number": 14,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Huquq va erkinliklarning kafolatlanishi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 18-mavzu: Huquq va erkinliklarning kafolatlanishi",
+     "type": "single",
+     "text": "Ombudsmanga murojaat qilganda davlat boji haqidagi qaysi fikr to‘g‘ri?",
+     "options": [
+      "Boj faqat chet elliklardan olinadi",
+      "Boj murojaat qanoatlantirilsa olinadi",
+      "Boj sudga murojaatdagidek olinadi",
+      "Boj olinmaydi"
+     ],
+     "answer": 3,
+     "explanation": "Ombudsmanga murojaat bepul, davlat boji olinmaydi."
+    },
+    {
+     "id": "MS-HUQ-2-15",
+     "number": 15,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 23-mavzu: O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "type": "single",
+     "text": "Bosh vazirga ishonchsizlik votumi qabul qilinishi uchun deputatlarning kamida qancha qismi yoqlab ovoz berishi kerak?",
+     "options": [
+      "Uchdan ikki qismi",
+      "Beshdan to‘rt qismi",
+      "Yarmi",
+      "Uchdan bir qismi"
+     ],
+     "answer": 0,
+     "explanation": "Votumni kamida uchdan bir deputat taklif qiladi, kamida uchdan ikki qismi ovozi bilan qabul qilinadi."
+    },
+    {
+     "id": "MS-HUQ-2-16",
+     "number": 16,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Mahalliy davlat hokimiyati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 24-mavzu: Mahalliy davlat hokimiyati",
+     "type": "single",
+     "text": "Viloyat hokimini kim tayinlaydi?",
+     "options": [
+      "Oliy sud raisi",
+      "Prezident",
+      "Bosh vazir",
+      "Senat Raisi"
+     ],
+     "answer": 1,
+     "explanation": "Viloyat va Toshkent shahar hokimini qonunga muvofiq Prezident tayinlaydi."
+    },
+    {
+     "id": "MS-HUQ-2-17",
+     "number": 17,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Xalqaro hamjamiyatning vujudga kelishi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 20-mavzu: Xalqaro hamjamiyatning vujudga kelishi",
+     "type": "single",
+     "text": "Davlatlarning suveren tengligi g‘oyasi qaysi sulh bilan bog‘lanadi?",
+     "options": [
+      "1555-yilgi Augsburg sulhi",
+      "1648-yilgi Vestfaliya sulhi",
+      "1919-yilgi Versal sulhi",
+      "1814-yilgi Parij sulhi"
+     ],
+     "answer": 1,
+     "explanation": "Vestfaliya sulhi (1648) O‘ttiz yillik urushni tugatgan."
+    },
+    {
+     "id": "MS-HUQ-2-18",
+     "number": 18,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Xalqaro huquq",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 21-mavzu: Xalqaro huquq",
+     "type": "single",
+     "text": "“Urush va tinchlik huquqi” asari bilan xalqaro huquq rivojiga hissa qo‘shgan olim kim?",
+     "options": [
+      "Hugo Grotsiy",
+      "Sharl Lui de Monteskyo",
+      "Jon Lokk",
+      "Jan Boden"
+     ],
+     "answer": 0,
+     "explanation": "Asar muallifi — Hugo Grotsiy (1583–1645)."
+    },
+    {
+     "id": "MS-HUQ-2-19",
+     "number": 19,
+     "section": "Huquq sohalari",
+     "topic": "Nikoh: tuzish va tugatish asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 8-mavzu: Nikoh: tuzish va tugatish asoslari",
+     "type": "single",
+     "text": "Ajralish ishida sud er-xotinga yarashish uchun qancha muhlat berishi mumkin?",
+     "options": [
+      "1 oygacha",
+      "6 oygacha",
+      "3 oygacha",
+      "1 yilgacha"
+     ],
+     "answer": 1,
+     "explanation": "Sud yarashish uchun 6 oygacha muhlat berishi mumkin."
+    },
+    {
+     "id": "MS-HUQ-2-20",
+     "number": 20,
+     "section": "Huquq sohalari",
+     "topic": "Er-xotin va ota-onaning huquqiy maqomi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 9-mavzu: Er-xotin va ota-onaning huquqiy maqomi",
+     "type": "single",
+     "text": "Nikoh shartnomasi qanday shaklda tuziladi?",
+     "options": [
+      "Og‘zaki, ikki guvoh oldida",
+      "Oddiy yozma, tasdiqlanmagan",
+      "Yozma, notarial tasdiqlangan",
+      "Mahalla yig‘ini bayonnomasida"
+     ],
+     "answer": 2,
+     "explanation": "Nikoh shartnomasi yozma tuziladi va notarial tasdiqlanadi."
+    },
+    {
+     "id": "MS-HUQ-2-21",
+     "number": 21,
+     "section": "Huquq sohalari",
+     "topic": "Majburiyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 15-mavzu: Majburiyatlar",
+     "type": "single",
+     "text": "Ko‘chmas mulk garovi qanday ataladi?",
+     "options": [
+      "Kafolat",
+      "Neustoyka",
+      "Ipoteka",
+      "Zakalat"
+     ],
+     "answer": 2,
+     "explanation": "Ko‘chmas mulkni garovga qo‘yish — ipoteka."
+    },
+    {
+     "id": "MS-HUQ-2-22",
+     "number": 22,
+     "section": "Huquq sohalari",
+     "topic": "Majburiyat turlari. Shartnomalar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 16-mavzu: Majburiyat turlari. Shartnomalar",
+     "type": "single",
+     "text": "Shartnoma tuzish taklifini qabul qilish (rozilik bildirish) qanday ataladi?",
+     "options": [
+      "Zakalat",
+      "Aksept",
+      "Oferta",
+      "Pudrat"
+     ],
+     "answer": 1,
+     "explanation": "Oferta — taklif, aksept — rozilik."
+    },
+    {
+     "id": "MS-HUQ-2-23",
+     "number": 23,
+     "section": "Huquq sohalari",
+     "topic": "Ish vaqti va dam olish vaqti",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 4-mavzu: Ish vaqti va dam olish vaqti",
+     "type": "single",
+     "text": "Yillik asosiy ta’til kamida necha kalendar kun bo‘ladi?",
+     "options": [
+      "21 kun",
+      "14 kun",
+      "15 kun",
+      "28 kun"
+     ],
+     "answer": 0,
+     "explanation": "Amaldagi kodeksda kamida 21 kalendar kun; eski kodeksdagi 15 kun endi qo‘llanmaydi."
+    },
+    {
+     "id": "MS-HUQ-2-24",
+     "number": 24,
+     "section": "Huquq sohalari",
+     "topic": "Ish haqi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 5-mavzu: Ish haqi",
+     "type": "single",
+     "text": "Tikuvchiga tikkan ko‘ylaklari soniga qarab haq to‘lanadi. Bu ish haqining qaysi shakli?",
+     "options": [
+      "Ustama",
+      "Kompensatsiya",
+      "Ishbay",
+      "Vaqtbay"
+     ],
+     "answer": 2,
+     "explanation": "Bajarilgan ish hajmiga qarab to‘lanadigan haq — ishbay."
+    },
+    {
+     "id": "MS-HUQ-2-25",
+     "number": 25,
+     "section": "Huquq sohalari",
+     "topic": "Huquqbuzarliklar profilaktikasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 13-mavzu: Huquqbuzarliklar profilaktikasi",
+     "type": "single",
+     "text": "Jabrlanuvchi bo‘lib qolish xavfi borlarga qaratilgan profilaktika turi qaysi?",
+     "options": [
+      "Maxsus",
+      "Yakka tartibdagi",
+      "Umumiy",
+      "Viktimologik"
+     ],
+     "answer": 3,
+     "explanation": "Viktimologik profilaktika ehtimoliy jabrlanuvchini himoya qiladi (lotincha victima — qurbon)."
+    },
+    {
+     "id": "MS-HUQ-2-26",
+     "number": 26,
+     "section": "Huquq sohalari",
+     "topic": "Davlat xizmatlaridan foydalanish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 10-mavzu: Davlat xizmatlaridan foydalanish",
+     "type": "single",
+     "text": "Davlat xizmati so‘ragan fuqarodan boshqa davlat organida bor ma’lumotnoma talab qilindi. Qonuniy tartib qanday?",
+     "options": [
+      "Fuqaro uni notariusda tasdiqlaydi",
+      "Ariza ko‘rilmay qaytariladi",
+      "Fuqaro uni sud orqali oladi",
+      "Organ ma’lumotni o‘zi oladi"
+     ],
+     "answer": 3,
+     "explanation": "Boshqa davlat organida bor ma’lumotni fuqarodan talab qilish mumkin emas, organ uni o‘zi oladi."
+    },
+    {
+     "id": "MS-HUQ-2-27",
+     "number": 27,
+     "section": "Huquq sohalari",
+     "topic": "Jinoiy javobgarlik va jazo tizimi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 15-mavzu: Jinoiy javobgarlik va jazo tizimi",
+     "type": "single",
+     "text": "Prezident aniq bir mahkumni jazodan ozod qildi. Bu nima?",
+     "options": [
+      "Afv",
+      "Amnistiya",
+      "Reabilitatsiya",
+      "Emansipatsiya"
+     ],
+     "answer": 0,
+     "explanation": "Afv — Prezident tomonidan aniq shaxsga; amnistiya — Senat qarori bilan ko‘pchilikka."
+    },
+    {
+     "id": "MS-HUQ-2-28",
+     "number": 28,
+     "section": "Huquq sohalari",
+     "topic": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 18-mavzu: Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "type": "single",
+     "text": "Qaysi jinoyatning subyekti chet el fuqarosi yoki fuqaroligi bo‘lmagan shaxs bo‘ladi?",
+     "options": [
+      "Davlatga xoinlik qilish",
+      "Josuslik",
+      "Mansabga sovuqqonlik bilan qarash",
+      "Mansab soxtakorligi"
+     ],
+     "answer": 1,
+     "explanation": "Davlatga xoinlikni faqat O‘zbekiston fuqarosi, josuslikni chet ellik yoki fuqaroligi bo‘lmagan shaxs sodir etadi."
+    },
+    {
+     "id": "MS-HUQ-2-29",
+     "number": 29,
+     "section": "Huquq sohalari",
+     "topic": "Ekologiya huquqi tushunchasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 22-mavzu: Ekologiya huquqi tushunchasi",
+     "type": "single",
+     "text": "“Tabiatni muhofaza qilish to‘g‘risida”gi Qonun qachon qabul qilingan?",
+     "options": [
+      "1998-yil 30-aprelda",
+      "1992-yil 8-dekabrda",
+      "1992-yil 9-dekabrda",
+      "2004-yil 3-dekabrda"
+     ],
+     "answer": 2,
+     "explanation": "Qonun 1992-yil 9-dekabrda, Konstitutsiya qabul qilinganidan bir kun keyin qabul qilingan."
+    },
+    {
+     "id": "MS-HUQ-2-30",
+     "number": 30,
+     "section": "Huquq sohalari",
+     "topic": "Ekologik-huquqiy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 23-mavzu: Ekologik-huquqiy javobgarlik",
+     "type": "single",
+     "text": "Korxona daryoni ifloslantirgani uchun jarimani to‘ladi. Yetkazilgan zarar bilan nima bo‘ladi?",
+     "options": [
+      "Uni davlat budjeti qoplaydi",
+      "Uni aholi hasharda bartaraf etadi",
+      "Uni ham korxona qoplaydi",
+      "Jarima bilan qoplangan hisoblanadi"
+     ],
+     "answer": 2,
+     "explanation": "Jazo aybdorni zararni qoplashdan ozod qilmaydi."
+    },
+    {
+     "id": "MS-HUQ-2-31",
+     "number": 31,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Huquq normasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 8-mavzu: Huquq normasi",
+     "type": "single",
+     "text": "Jadvalda huquq normasi qismlari va ular javob beradigan savollar berilgan. X — qaysi qism?",
+     "options": [
+      "Sanksiya",
+      "Institut",
+      "Obyekt",
+      "Muqaddima"
+     ],
+     "answer": 0,
+     "explanation": "Norma buzilsa nima bo‘lishini sanksiya ko‘rsatadi.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20327%20126%22%20width%3D%22327%22%20height%3D%22126%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22327%22%20height%3D%22126%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22318.59999999999997%22%20height%3D%2230%22%20fill%3D%22%23e8f3ee%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22318.59999999999997%22%20height%3D%22116%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2234%22%20x2%3D%22322.59999999999997%22%20y2%3D%2234%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22126.39999999999999%22%20y1%3D%224%22%20x2%3D%22126.39999999999999%22%20y2%3D%22120%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2263%22%20x2%3D%22322.59999999999997%22%20y2%3D%2263%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2289%22%20x2%3D%22322.59999999999997%22%20y2%3D%2289%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3ENorma%20qismi%3C%2Ftext%3E%3Ctext%20x%3D%22136.39999999999998%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3ESavoli%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2255%22%20%3EGipoteza%3C%2Ftext%3E%3Ctext%20x%3D%22136.39999999999998%22%20y%3D%2255%22%20%3EQachon%3F%20Kimga%3F%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2281%22%20%3EDispozitsiya%3C%2Ftext%3E%3Ctext%20x%3D%22136.39999999999998%22%20y%3D%2281%22%20%3ENima%20qilish%20kerak%3F%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%22107%22%20%3EX%3C%2Ftext%3E%3Ctext%20x%3D%22136.39999999999998%22%20y%3D%22107%22%20%3EBuzilsa%20nima%20bo%E2%80%98ladi%3F%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Jadval: gipoteza — qachon, kimga; dispozitsiya — nima qilish kerak; X — buzilsa nima bo‘ladi"
+    },
+    {
+     "id": "MS-HUQ-2-32",
+     "number": 32,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 12-mavzu: Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "type": "single",
+     "text": "Ma’muriy qamoq kimga nisbatan qo‘llanmaydi?",
+     "options": [
+      "20 yoshli talabaga",
+      "Homilador ayolga",
+      "Yakka tartibdagi tadbirkorga",
+      "Ishsiz erkakka"
+     ],
+     "answer": 1,
+     "explanation": "Ma’muriy qamoq homilador ayolga, 18 yoshga to‘lmaganga va qonunda sanalgan boshqa shaxslarga qo‘llanmaydi."
+    },
+    {
+     "id": "MS-HUQ-2-33",
+     "number": 33,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 92-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 92-modda",
+     "type": "single",
+     "text": "Vaziyat. To‘rt kishi Qonunchilik palatasi deputatligiga nomzod bo‘lmoqchi. Yosh, yashash muddati va fuqarolik talablariga kim javob beradi?",
+     "options": [
+      "Sardor: 26 yosh, fuqaro, 6 yildan beri shu yerda yashaydi",
+      "Anvar: 35 yosh, fuqaro, 3 yildan beri shu yerda yashaydi",
+      "Jon: 40 yosh, chet el fuqarosi, 15 yildan beri shu yerda yashaydi",
+      "Dilnoza: 24 yosh, fuqaro, tug‘ilgandan beri shu yerda yashaydi"
+     ],
+     "answer": 0,
+     "explanation": "92-modda: deputat 25 yoshga to‘lgan, kamida 5 yil muqim yashayotgan O‘zbekiston fuqarosi bo‘lishi kerak."
+    },
+    {
+     "id": "MS-HUQ-2-34",
+     "number": 34,
+     "section": "Huquq sohalari",
+     "topic": "Vorislik huquqi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 19-mavzu: Vorislik huquqi",
+     "type": "single",
+     "text": "Vaziyat. Marhumdan 900 mln so‘mlik meros qoldi, vasiyatnoma yo‘q. Merosni xotini, ikki farzandi va akasi da’vo qilmoqda. Xotiniga qancha tegadi?",
+     "options": [
+      "900 mln so‘m",
+      "300 mln so‘m",
+      "225 mln so‘m",
+      "450 mln so‘m"
+     ],
+     "answer": 1,
+     "explanation": "Birinchi navbatda 3 kishi: xotin va 2 farzand. 900 : 3 = 300 mln so‘m; aka ikkinchi navbatda, unga ulush tegmaydi."
+    },
+    {
+     "id": "MS-HUQ-2-35",
+     "number": 35,
+     "section": "Huquq sohalari",
+     "topic": "Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 15-mavzu: Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "single",
+     "text": "Vaziyat. 10 yoshli Aziza bir kunda bir nechta bitim tuzmoqchi. Qaysi birini u mustaqil tuza oladi?",
+     "options": [
+      "Bankdan kredit olish",
+      "Noutbukni muddatli to‘lovga olish",
+      "Do‘kondan daftar sotib olish",
+      "Kvartirani ijaraga berish"
+     ],
+     "answer": 2,
+     "explanation": "6–14 yoshli bola mayda maishiy bitimlarni mustaqil tuzadi, qolganlarini ota-onasi yoki vasiysi tuzadi."
+    },
+    {
+     "id": "MS-HUQ-2-36",
+     "number": 36,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat shakllari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 5-mavzu: Davlat shakllari",
+     "type": "open",
+     "text": "Bitta konstitutsiya, bitta fuqarolik va yagona huquq tizimiga ega davlat tuzilish shaklini yozing.",
+     "answer": [
+      "Unitar",
+      "Unitar davlat",
+      "Unitar shakl"
+     ],
+     "explanation": "Unitar davlatda konstitutsiya, fuqarolik va huquq tizimi yagona.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-37",
+     "number": 37,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Yuridik javobgarlikning oqibatlari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 14-mavzu: Yuridik javobgarlikning oqibatlari",
+     "type": "open",
+     "text": "Intizomiy jazo ko‘pi bilan necha yil amal qiladi?",
+     "answer": [
+      "1",
+      "1 yil",
+      "1-yil",
+      "bir",
+      "bir yil"
+     ],
+     "explanation": "Intizomiy jazo bir yil amal qiladi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-38",
+     "number": 38,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 15-mavzu: Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "open",
+     "text": "O‘smir necha yoshdan o‘z ish haqini ota-onasining roziligisiz tasarruf eta oladi?",
+     "answer": [
+      "14",
+      "14 yosh",
+      "14-yosh",
+      "o‘n to‘rt",
+      "o‘n to‘rt yosh",
+      "14 yoshdan",
+      "14-yoshdan",
+      "o‘n to‘rt yoshdan"
+     ],
+     "explanation": "14–18 yoshli shaxs o‘z daromadini mustaqil tasarruf etadi (Fuqarolik kodeksi, 27-modda).",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-39",
+     "number": 39,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Oliy Majlisi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 21-mavzu: O‘zbekiston Respublikasi Oliy Majlisi",
+     "type": "open",
+     "text": "Senat a’zolaridan nechtasini Prezident tayinlaydi? Sonini yozing.",
+     "answer": [
+      "9",
+      "9 ta",
+      "9-ta",
+      "to‘qqiz",
+      "to‘qqiz ta",
+      "to‘qqizta",
+      "9 nafar",
+      "9 kishi"
+     ],
+     "explanation": "Prezident 9 senatorni tayinlaydi, 56 tasi hududlardan saylanadi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-40",
+     "number": 40,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Inson huquqlari bo‘yicha milliy qonunchilik",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 5-mavzu: Inson huquqlari bo‘yicha milliy qonunchilik",
+     "type": "open",
+     "text": "Xalqaro norma talabini milliy qonunchilikka kiritish qanday ataladi?",
+     "answer": [
+      "Implementatsiya",
+      "Implementatsiya qilish"
+     ],
+     "explanation": "Implementatsiya — normani ichki qonunchilikka kiritish, ratifikatsiya — tasdiqlash.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-41",
+     "number": 41,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Shaxsiy huquq va erkinliklar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 13-mavzu: Shaxsiy huquq va erkinliklar",
+     "type": "open",
+     "text": "Yashash huquqini mustahkamlab, o‘lim jazosini taqiqlagan Konstitutsiya moddasining raqamini yozing.",
+     "answer": [
+      "25",
+      "25 modda",
+      "25-modda",
+      "yigirma besh",
+      "yigirma besh modda"
+     ],
+     "explanation": "25-modda: yashash huquqi; o‘lim jazosi taqiqlanadi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-42",
+     "number": 42,
+     "section": "Huquq sohalari",
+     "topic": "Mehnatga oid huquqiy munosabatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 1-mavzu: Mehnatga oid huquqiy munosabatlar",
+     "type": "open",
+     "text": "Amaldagi Mehnat kodeksi qaysi yildan kuchga kirgan?",
+     "answer": [
+      "2023",
+      "2023-yil",
+      "2023 yil",
+      "2023-yilda",
+      "2023-yildan",
+      "2023 yildan"
+     ],
+     "explanation": "Kodeks 2022-yil 28-oktabrda tasdiqlangan, 2023-yil 30-apreldan amalda.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-43",
+     "number": 43,
+     "section": "Huquq sohalari",
+     "topic": "Nikoh: tuzish va tugatish asoslari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 8-mavzu: Nikoh: tuzish va tugatish asoslari",
+     "type": "open",
+     "text": "Oila kodeksida erkak va ayol uchun nikoh yoshi necha yosh etib belgilangan?",
+     "answer": [
+      "18",
+      "18 yosh",
+      "18-yosh",
+      "o‘n sakkiz",
+      "o‘n sakkiz yosh",
+      "18 yoshdan"
+     ],
+     "explanation": "Nikoh yoshi ikkalasi uchun ham 18.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-44",
+     "number": 44,
+     "section": "Huquq sohalari",
+     "topic": "Biologik xilma-xillikni muhofaza qilish",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 24-mavzu: Biologik xilma-xillikni muhofaza qilish",
+     "type": "open",
+     "text": "Noyob va yo‘qolib ketish xavfi ostidagi hayvon va o‘simliklar ro‘yxati qaysi kitobda yuritiladi?",
+     "answer": [
+      "Qizil kitob",
+      "Qizil kitobda",
+      "Qizil",
+      "O‘zbekiston Qizil kitobi"
+     ],
+     "explanation": "Noyob turlar Qizil kitobga kiritiladi, ularni ruxsatsiz ovlash yoki terish taqiqlanadi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-2-45",
+     "number": 45,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Huquqbuzarliklar profilaktikasi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 13-mavzu: Huquqbuzarliklar profilaktikasi",
+     "type": "open",
+     "text": "Huquqbuzarlik sabab va sharoitlarini aniqlab, oldindan bartaraf etish qanday ataladi? Atamani yozing.",
+     "answer": [
+      "Profilaktika",
+      "Huquqbuzarlik profilaktikasi",
+      "Huquqbuzarliklar profilaktikasi"
+     ],
+     "explanation": "Bu — huquqbuzarliklar profilaktikasi.",
+     "hint": "text"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "questions": [
+    {
+     "id": "MS-HUQ-3-1",
+     "number": 1,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat funksiyasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 4-mavzu: Davlat funksiyasi",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri davlatning tashqi funksiyasiga kiradi?",
+     "options": [
+      "Ko‘chada jamoat tartibini saqlash",
+      "Mamlakat mudofaasi",
+      "Sog‘liqni saqlash",
+      "Sifatli ta’lim berish"
+     ],
+     "answer": 1,
+     "explanation": "Mudofaa mamlakatni tashqi xavfdan himoya qiladi, shuning uchun u tashqi funksiya."
+    },
+    {
+     "id": "MS-HUQ-3-2",
+     "number": 2,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 3-mavzu: Davlat",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri davlatning belgisi EMAS?",
+     "options": [
+      "Soliq tizimi",
+      "Yagona siyosiy partiya",
+      "Maxsus boshqaruv apparati",
+      "Suverenitet"
+     ],
+     "answer": 1,
+     "explanation": "Davlat belgilari: hudud va aholi, boshqaruv apparati, huquq tizimi, soliq tizimi, suverenitet."
+    },
+    {
+     "id": "MS-HUQ-3-3",
+     "number": 3,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqiy munosabatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 10-mavzu: Huquqiy munosabatlar",
+     "type": "single",
+     "text": "Fuqarolarning huquq layoqati qachon vujudga keladi?",
+     "options": [
+      "Tug‘ilgan paytdan",
+      "16 yoshga to‘lganda",
+      "18 yoshga to‘lganda",
+      "6 yoshga to‘lganda"
+     ],
+     "answer": 0,
+     "explanation": "Huquq layoqati tug‘ilgandan vafotgacha bor; to‘liq muomala layoqati esa 18 yoshdan."
+    },
+    {
+     "id": "MS-HUQ-3-4",
+     "number": 4,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq tarmoqlari (sohalari)",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 9-mavzu: Huquq tarmoqlari (sohalari)",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri protsessual huquqqa kiradi?",
+     "options": [
+      "Mehnat huquqi",
+      "Jinoyat-protsessual huquq",
+      "Oila huquqi",
+      "Jinoyat huquqi"
+     ],
+     "answer": 1,
+     "explanation": "Protsessual huquq ishni ko‘rib chiqish tartibini belgilaydi, qolganlari moddiy huquq."
+    },
+    {
+     "id": "MS-HUQ-3-5",
+     "number": 5,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqiy xulq-atvor",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 11-mavzu: Huquqiy xulq-atvor",
+     "type": "single",
+     "text": "Fuqaro qonunni buzmaydi, lekin saylovda qatnashmaydi. Bu qanday xulq-atvor?",
+     "options": [
+      "Huquqqa zid",
+      "Faol",
+      "G‘ayriijtimoiy",
+      "Betaraf"
+     ],
+     "answer": 3,
+     "explanation": "Qonunni buzmaydigan, lekin faollik ko‘rsatmaydigan xulq — betaraf xulq."
+    },
+    {
+     "id": "MS-HUQ-3-6",
+     "number": 6,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Yuridik javobgarlikning oqibatlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 14-mavzu: Yuridik javobgarlikning oqibatlari",
+     "type": "single",
+     "text": "Ma’muriy qamoq odatdagi sharoitda qancha muddatga qo‘llanadi?",
+     "options": [
+      "15 sutkadan 45 sutkagacha",
+      "3 sutkadan 15 sutkagacha",
+      "1 sutkadan 10 sutkagacha",
+      "5 sutkadan 20 sutkagacha"
+     ],
+     "answer": 1,
+     "explanation": "Ma’muriy qamoq — 3–15 sutka; faqat favqulodda holat tartibi sharoitida 30 sutkagacha."
+    },
+    {
+     "id": "MS-HUQ-3-7",
+     "number": 7,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Jinoyat qonunchiligida voyaga yetmaganlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 16-mavzu: Jinoyat qonunchiligida voyaga yetmaganlar",
+     "type": "single",
+     "text": "O‘g‘rilik uchun jinoiy javobgarlik necha yoshdan boshlanadi?",
+     "options": [
+      "14 yoshdan",
+      "16 yoshdan",
+      "18 yoshdan",
+      "12 yoshdan"
+     ],
+     "answer": 0,
+     "explanation": "Umumiy yosh — 16, lekin o‘g‘rilik kabi ayrim jinoyatlar uchun javobgarlik 14 yoshdan."
+    },
+    {
+     "id": "MS-HUQ-3-8",
+     "number": 8,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 17-mavzu: O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "type": "single",
+     "text": "Voyaga yetmaganga qaysi jazo tayinlanishi mumkin emas?",
+     "options": [
+      "Umrbod ozodlikdan mahrum qilish",
+      "Ozodlikni cheklash",
+      "Jarima",
+      "Majburiy jamoat ishlari"
+     ],
+     "answer": 0,
+     "explanation": "Voyaga yetmaganlarga 5 ta asosiy jazo qo‘llanadi, umrbod ozodlikdan mahrum qilish ular orasida yo‘q."
+    },
+    {
+     "id": "MS-HUQ-3-9",
+     "number": 9,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 5-mavzu: Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "type": "single",
+     "text": "Sud hokimiyatini alohida tarmoq sifatida ajratgan nazariyachi kim?",
+     "options": [
+      "Jan Boden",
+      "Sharl Lui de Monteskyo",
+      "Hugo Grotsiy",
+      "Jon Lokk"
+     ],
+     "answer": 1,
+     "explanation": "Lokk hokimiyatni bo‘lish g‘oyasini rivojlantirgan, Monteskyo sud hokimiyatini alohida ajratgan."
+    },
+    {
+     "id": "MS-HUQ-3-10",
+     "number": 10,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Huquqiy davlatda konstitutsiyaning o‘rni",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 3-mavzu: Huquqiy davlatda konstitutsiyaning o‘rni",
+     "type": "single",
+     "text": "Huquqni inkor etish va mensimaslik qanday ataladi?",
+     "options": [
+      "Huquqiy ong",
+      "Huquqiy madaniyat",
+      "Huquqiy maqom",
+      "Huquqiy nigilizm"
+     ],
+     "answer": 3,
+     "explanation": "Nigilist qonunni bilishi mumkin, lekin uni mensimaydi."
+    },
+    {
+     "id": "MS-HUQ-3-11",
+     "number": 11,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi fuqaroligi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 25-mavzu: O‘zbekiston Respublikasi fuqaroligi",
+     "type": "single",
+     "text": "Bola ota-onasining fuqaroligini oladigan xalqaro tamoyil qanday ataladi?",
+     "options": [
+      "Vorislik huquqi",
+      "Qon huquqi",
+      "Boshpana huquqi",
+      "Tuproq huquqi"
+     ],
+     "answer": 1,
+     "explanation": "Qon huquqi — ota-ona fuqaroligi bo‘yicha, tuproq huquqi — tug‘ilgan joy bo‘yicha."
+    },
+    {
+     "id": "MS-HUQ-3-12",
+     "number": 12,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 23-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 23-modda",
+     "type": "single",
+     "text": "O‘zbekiston fuqarosini boshqa davlatga berib yuborish haqida Konstitutsiyada nima deyilgan?",
+     "options": [
+      "O‘sha davlat so‘rasa mumkin",
+      "Bunga yo‘l qo‘yilmaydi",
+      "Prezident roziligi bilan mumkin",
+      "Sud qarori bilan mumkin"
+     ],
+     "answer": 1,
+     "explanation": "23-modda: fuqaro majburiy chiqarib yuborilishi yoki boshqa davlatga berib yuborilishi mumkin emas."
+    },
+    {
+     "id": "MS-HUQ-3-13",
+     "number": 13,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Iqtisodiy va madaniy huquqlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 15-mavzu: Iqtisodiy va madaniy huquqlar",
+     "type": "single",
+     "text": "Meros huquqi Konstitutsiyaning qaysi moddasida kafolatlangan?",
+     "options": [
+      "53-modda",
+      "29-modda",
+      "41-modda",
+      "47-modda"
+     ],
+     "answer": 2,
+     "explanation": "41-modda mulkdor bo‘lish va meros huquqini kafolatlaydi."
+    },
+    {
+     "id": "MS-HUQ-3-14",
+     "number": 14,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 31-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 31-modda",
+     "type": "single",
+     "text": "Konstitutsiyaga ko‘ra uy-joyda tintuv o‘tkazishga qaysi asosda yo‘l qo‘yiladi?",
+     "options": [
+      "Prokurorning og‘zaki topshirig‘i bilan",
+      "Qo‘shnilarning iltimosi bilan",
+      "Mahalla raisining yozma ruxsati bilan",
+      "Qonunga muvofiq va sud qaroriga asosan"
+     ],
+     "answer": 3,
+     "explanation": "31-modda: uy-joyda tintuvga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi."
+    },
+    {
+     "id": "MS-HUQ-3-15",
+     "number": 15,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasining sud hokimiyati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 25-mavzu: O‘zbekiston Respublikasining sud hokimiyati",
+     "type": "single",
+     "text": "Qonunning Konstitutsiyaga mosligini qaysi sud tekshiradi?",
+     "options": [
+      "Harbiy sud",
+      "Oliy sud",
+      "Konstitutsiyaviy sud",
+      "Viloyat ma’muriy sudi"
+     ],
+     "answer": 2,
+     "explanation": "Konstitutsiyaviy sud hujjatni, boshqa sudlar esa aniq ishni ko‘radi."
+    },
+    {
+     "id": "MS-HUQ-3-16",
+     "number": 16,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Jamiyat va shaxs. Fuqarolik jamiyati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 20-mavzu: Jamiyat va shaxs. Fuqarolik jamiyati",
+     "type": "single",
+     "text": "Siyosiy partiya tuzish uchun kamida nechta fuqaroning imzosi kerak?",
+     "options": [
+      "20 000 ta",
+      "5 000 ta",
+      "50 000 ta",
+      "10 000 ta"
+     ],
+     "answer": 0,
+     "explanation": "Talab: 50 kishilik tashabbus guruhi, kamida 8 hududiy birlikda 20 000 imzo."
+    },
+    {
+     "id": "MS-HUQ-3-17",
+     "number": 17,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "BMT bilan hamkorlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 22-mavzu: BMT bilan hamkorlik",
+     "type": "single",
+     "text": "BMT kuni qaysi sanada nishonlanadi?",
+     "options": [
+      "15-mayda",
+      "26-iyunda",
+      "10-dekabrda",
+      "24-oktabrda"
+     ],
+     "answer": 3,
+     "explanation": "BMT Ustavi 26-iyunda imzolangan, 24-oktabrda kuchga kirgan. 24-oktabr — BMT kuni."
+    },
+    {
+     "id": "MS-HUQ-3-18",
+     "number": 18,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "BMT organlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 23-mavzu: BMT organlari",
+     "type": "single",
+     "text": "BMT Xalqaro Sudi qaysi shaharda joylashgan?",
+     "options": [
+      "Nyu-Yorkda",
+      "Jenevada",
+      "Gaagada",
+      "Venada"
+     ],
+     "answer": 2,
+     "explanation": "Davlatlar o‘rtasidagi nizolarni ko‘radigan Xalqaro Sud Gaagada joylashgan."
+    },
+    {
+     "id": "MS-HUQ-3-19",
+     "number": 19,
+     "section": "Huquq sohalari",
+     "topic": "Oilaning jamiyatdagi o‘rni",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 7-mavzu: Oilaning jamiyatdagi o‘rni",
+     "type": "single",
+     "text": "O‘zbekiston Respublikasining Oila kodeksi qachon qabul qilingan?",
+     "options": [
+      "1995-yil 21-dekabrda",
+      "2022-yil 28-oktabrda",
+      "1994-yil 22-sentabrda",
+      "1998-yil 30-aprelda"
+     ],
+     "answer": 3,
+     "explanation": "Oila kodeksi 1998-yil 30-aprelda qabul qilingan, 1-sentabrdan kuchga kirgan."
+    },
+    {
+     "id": "MS-HUQ-3-20",
+     "number": 20,
+     "section": "Huquq sohalari",
+     "topic": "Oila qonunchiligida voyaga yetmaganlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 18-mavzu: Oila qonunchiligida voyaga yetmaganlar",
+     "type": "single",
+     "text": "Uzrli sabab bo‘lganda nikoh yoshini ko‘pi bilan bir yilga kim kamaytirishi mumkin?",
+     "options": [
+      "Mahalla raisi",
+      "Vasiylik va homiylik organi",
+      "FHDY organi mudiri",
+      "Tuman yoki shahar hokimi"
+     ],
+     "answer": 3,
+     "explanation": "Nikoh yoshi — 18; alohida hollarda tuman yoki shahar hokimi uni ko‘pi bilan bir yilga kamaytiradi."
+    },
+    {
+     "id": "MS-HUQ-3-21",
+     "number": 21,
+     "section": "Huquq sohalari",
+     "topic": "Majburiyat turlari. Shartnomalar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 16-mavzu: Majburiyat turlari. Shartnomalar",
+     "type": "single",
+     "text": "Ustaga uy qurib berish buyurtma qilindi. Bu qaysi shartnoma?",
+     "options": [
+      "Hadya",
+      "Ijara",
+      "Pudrat",
+      "Ayirboshlash"
+     ],
+     "answer": 2,
+     "explanation": "Pudratda ish bajarilib, moddiy natija topshiriladi."
+    },
+    {
+     "id": "MS-HUQ-3-22",
+     "number": 22,
+     "section": "Huquq sohalari",
+     "topic": "Intellektual mulk",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 18-mavzu: Intellektual mulk",
+     "type": "single",
+     "text": "Quyidagilardan qaysi birini himoya qilish uchun patent kerak?",
+     "options": [
+      "Rasm",
+      "She’r",
+      "Musiqa asari",
+      "Ixtiro"
+     ],
+     "answer": 3,
+     "explanation": "Asar yaratilgan paytdan himoyalanadi, ixtiro esa patent bilan."
+    },
+    {
+     "id": "MS-HUQ-3-23",
+     "number": 23,
+     "section": "Huquq sohalari",
+     "topic": "Mehnat shartnomasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 3-mavzu: Mehnat shartnomasi",
+     "type": "single",
+     "text": "Oddiy xodim uchun dastlabki sinov muddati ko‘pi bilan qancha?",
+     "options": [
+      "1 oy",
+      "1 yil",
+      "3 oy",
+      "6 oy"
+     ],
+     "answer": 2,
+     "explanation": "Umumiy sinov — ko‘pi bilan 3 oy; rahbarlar kabi ayrim toifalar uchun 6 oy."
+    },
+    {
+     "id": "MS-HUQ-3-24",
+     "number": 24,
+     "section": "Huquq sohalari",
+     "topic": "Intizomiy va moddiy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 6-mavzu: Intizomiy va moddiy javobgarlik",
+     "type": "single",
+     "text": "Cheklangan moddiy javobgarlikda xodimdan ko‘pi bilan qancha zarar undiriladi?",
+     "options": [
+      "O‘rtacha yillik ish haqi doirasida",
+      "Zararning to‘liq miqdorida",
+      "O‘rtacha oylik ish haqi doirasida",
+      "Zararning yarmi miqdorida"
+     ],
+     "answer": 2,
+     "explanation": "Cheklangan javobgarlik o‘rtacha oylik ish haqi bilan chegaralanadi."
+    },
+    {
+     "id": "MS-HUQ-3-25",
+     "number": 25,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy huquq tushunchasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 9-mavzu: Ma’muriy huquq tushunchasi",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri ma’muriy-huquqiy munosabatga misol bo‘ladi?",
+     "options": [
+      "Merosni qabul qilish",
+      "Qarz shartnomasi",
+      "Litsenziya berish",
+      "Uy ijarasi"
+     ],
+     "answer": 2,
+     "explanation": "Litsenziya berishda bir tomon hokimiyat vakolatiga ega. Qolganlari — fuqarolik munosabatlari."
+    },
+    {
+     "id": "MS-HUQ-3-26",
+     "number": 26,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 12-mavzu: Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "type": "single",
+     "text": "Ma’muriy jazo olgan shaxsda sudlanganlik yuzaga keladimi?",
+     "options": [
+      "Yo‘q, sudlanganlikni keltirib chiqarmaydi",
+      "Ha, faqat jarima solinganda",
+      "Ha, bir yil muddatga",
+      "Ha, faqat qamoq qo‘llanganda"
+     ],
+     "answer": 0,
+     "explanation": "Ma’muriy jazo sudlanganlikni keltirib chiqarmaydi."
+    },
+    {
+     "id": "MS-HUQ-3-27",
+     "number": 27,
+     "section": "Huquq sohalari",
+     "topic": "Boshqaruv tartibiga qarshi jinoyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 20-mavzu: Boshqaruv tartibiga qarshi jinoyatlar",
+     "type": "single",
+     "text": "Jinoyat kodeksining 212-moddasida qaysi jinoyat belgilangan?",
+     "options": [
+      "Pora olish-berishda vositachilik",
+      "Mansab soxtakorligi",
+      "Pora olish",
+      "Pora berish"
+     ],
+     "answer": 0,
+     "explanation": "210 — pora olish, 211 — pora berish, 212 — vositachilik."
+    },
+    {
+     "id": "MS-HUQ-3-28",
+     "number": 28,
+     "section": "Huquq sohalari",
+     "topic": "Jinoyat-protsessual huquq",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 21-mavzu: Jinoyat-protsessual huquq",
+     "type": "single",
+     "text": "Jinoyat ishi sudda ko‘rilayotgan shaxs qanday ataladi?",
+     "options": [
+      "Ayblanuvchi",
+      "Gumon qilinuvchi",
+      "Mahkum",
+      "Sudlanuvchi"
+     ],
+     "answer": 3,
+     "explanation": "Ketma-ketlik: gumon qilinuvchi → ayblanuvchi → sudlanuvchi → mahkum."
+    },
+    {
+     "id": "MS-HUQ-3-29",
+     "number": 29,
+     "section": "Huquq sohalari",
+     "topic": "Biologik xilma-xillikni muhofaza qilish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 24-mavzu: Biologik xilma-xillikni muhofaza qilish",
+     "type": "single",
+     "text": "Noyob turlar savdosini cheklovchi xalqaro hujjat qaysi?",
+     "options": [
+      "SITES konvensiyasi",
+      "XMTning 138-konvensiyasi",
+      "Vena konvensiyasi",
+      "Bola huquqlari konvensiyasi"
+     ],
+     "answer": 0,
+     "explanation": "Noyob turlar savdosini SITES konvensiyasi (1973) cheklaydi."
+    },
+    {
+     "id": "MS-HUQ-3-30",
+     "number": 30,
+     "section": "Huquq sohalari",
+     "topic": "Ekologik huquqlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 17-mavzu: Ekologik huquqlar",
+     "type": "single",
+     "text": "Konstitutsiyada ekologik tizimini muhofaza qilish va tiklash alohida tilga olingan mintaqa qaysi?",
+     "options": [
+      "Farg‘ona vodiysi",
+      "Zarafshon vodiysi",
+      "Orolbo‘yi",
+      "Mirzacho‘l"
+     ],
+     "answer": 2,
+     "explanation": "49-moddada Orolbo‘yi mintaqasi alohida ko‘rsatilgan."
+    },
+    {
+     "id": "MS-HUQ-3-31",
+     "number": 31,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Ota-ona va bolalarning aliment majburiyatlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 11-mavzu: Ota-ona va bolalarning aliment majburiyatlari",
+     "type": "single",
+     "text": "Jadvalda voyaga yetmagan bolalar uchun aliment ulushi berilgan. X o‘rniga nima yoziladi?",
+     "options": [
+      "1/2",
+      "2/3",
+      "1/5",
+      "3/4"
+     ],
+     "answer": 0,
+     "explanation": "Uch va undan ortiq bola uchun ulush — 1/2.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20229%20126%22%20width%3D%22229%22%20height%3D%22126%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22229%22%20height%3D%22126%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22220.2%22%20height%3D%2230%22%20fill%3D%22%23e8f3ee%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22220.2%22%20height%3D%22116%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2234%22%20x2%3D%22224.2%22%20y2%3D%2234%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22159.2%22%20y1%3D%224%22%20x2%3D%22159.2%22%20y2%3D%22120%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2263%22%20x2%3D%22224.2%22%20y2%3D%2263%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2289%22%20x2%3D%22224.2%22%20y2%3D%2289%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3EBolalar%20soni%3C%2Ftext%3E%3Ctext%20x%3D%22169.2%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3EUlush%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2255%22%20%3E1%20ta%3C%2Ftext%3E%3Ctext%20x%3D%22169.2%22%20y%3D%2255%22%20%3E1%2F4%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2281%22%20%3E2%20ta%3C%2Ftext%3E%3Ctext%20x%3D%22169.2%22%20y%3D%2281%22%20%3E1%2F3%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%22107%22%20%3E3%20va%20undan%20ortiq%3C%2Ftext%3E%3Ctext%20x%3D%22169.2%22%20y%3D%22107%22%20%3EX%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Jadval: 1 ta bola — 1/4, 2 ta — 1/3, 3 va undan ortiq — X"
+    },
+    {
+     "id": "MS-HUQ-3-32",
+     "number": 32,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Jinoiy javobgarlik va jazo tizimi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 15-mavzu: Jinoiy javobgarlik va jazo tizimi",
+     "type": "single",
+     "text": "Jinoiy jazo sifatidagi jarimaning umumiy yuqori chegarasi BHMning necha baravari?",
+     "options": [
+      "300 baravari",
+      "600 baravari",
+      "450 baravari",
+      "100 baravari"
+     ],
+     "answer": 1,
+     "explanation": "Jinoiy jarima BHMning 5 baravaridan 600 baravarigacha."
+    },
+    {
+     "id": "MS-HUQ-3-33",
+     "number": 33,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolikning umumiy qoidalari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 8-mavzu: Fuqarolikning umumiy qoidalari",
+     "type": "single",
+     "text": "Vaziyat. Fuqaroligi bo‘lmagan Alan yashash guvohnomasi bilan 5 yil yashadi, lekin uchinchi yili 200 kunni chet elda o‘tkazdi. Umumiy tartibdagi yashash sharti bajarilganmi?",
+     "options": [
+      "Yo‘q, umumiy tartibda 7 yil kerak",
+      "Ha, jami 5 yil o‘tgani yetarli",
+      "Yo‘q, chet elda bo‘lish 183 kundan oshgan",
+      "Ha, chet elda bo‘lish cheklanmagan"
+     ],
+     "answer": 2,
+     "explanation": "Alan — fuqaroligi bo‘lmagan shaxs. Uning 5 yili uzluksiz sanalishi uchun yiliga chet elda bo‘lish 183 kundan oshmasligi kerak."
+    },
+    {
+     "id": "MS-HUQ-3-34",
+     "number": 34,
+     "section": "Huquq sohalari",
+     "topic": "Iqtisodiyot sohasidagi jinoyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 19-mavzu: Iqtisodiyot sohasidagi jinoyatlar",
+     "type": "single",
+     "text": "Vaziyat. Bekatda bir kishi yo‘lovchining qo‘lidagi telefonni hammaning ko‘z oldida, zo‘rlik va tahdid ishlatmay olib qochdi. Bu qaysi jinoyat?",
+     "options": [
+      "Talonchilik",
+      "O‘g‘rilik",
+      "Bosqinchilik",
+      "Tovlamachilik"
+     ],
+     "answer": 0,
+     "explanation": "Mulk ochiqdan-ochiq olindi — talonchilik. O‘g‘rilik yashirin, bosqinchilik xavfli zo‘rlik bilan sodir etiladi."
+    },
+    {
+     "id": "MS-HUQ-3-35",
+     "number": 35,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy-huquqiy nizolar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 11-mavzu: Ma’muriy-huquqiy nizolar",
+     "type": "single",
+     "text": "Vaziyat. Hokimlik fuqaroning yer haqidagi arizasini sababsiz rad etdi. Fuqaro qanday yo‘l tutishi to‘g‘ri?",
+     "options": [
+      "Darhol iqtisodiy sudga da’vo berishi",
+      "Yuqori organga, so‘ng ma’muriy sudga shikoyat qilishi",
+      "Konstitutsiyaviy sudga shikoyat qilishi",
+      "BMT Xalqaro Sudiga murojaat qilishi"
+     ],
+     "answer": 1,
+     "explanation": "Avval yuqori turuvchi organga, natijadan norozi bo‘lsa, ma’muriy sudga shikoyat qilinadi."
+    },
+    {
+     "id": "MS-HUQ-3-36",
+     "number": 36,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq tarmoqlari (sohalari)",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 9-mavzu: Huquq tarmoqlari (sohalari)",
+     "type": "open",
+     "text": "Huquq tizimining eng kichik elementi nima?",
+     "answer": [
+      "Huquq normasi",
+      "Norma",
+      "Huquqiy norma"
+     ],
+     "explanation": "Huquq normasi — huquq tizimining eng kichik bo‘lagi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-37",
+     "number": 37,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqbuzarlik",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 12-mavzu: Huquqbuzarlik",
+     "type": "open",
+     "text": "Huquqbuzarlik tarkibi nechta elementdan iborat? Sonini yozing.",
+     "answer": [
+      "4",
+      "4 ta",
+      "4-ta",
+      "to‘rt",
+      "to‘rt ta",
+      "to‘rtta",
+      "4 ta element"
+     ],
+     "explanation": "To‘rt element: subyekt, obyekt, subyektiv tomon, obyektiv tomon.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-38",
+     "number": 38,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Oila qonunchiligida voyaga yetmaganlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 18-mavzu: Oila qonunchiligida voyaga yetmaganlar",
+     "type": "open",
+     "text": "Ota-onasiz qolgan 15 yoshli o‘smirga belgilanadigan himoya shaklini yozing.",
+     "answer": [
+      "Homiylik"
+     ],
+     "explanation": "Homiylik 14 yoshdan 18 yoshgacha, vasiylik 14 yoshga to‘lmaganlarga belgilanadi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-39",
+     "number": 39,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "BMT organlari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 23-mavzu: BMT organlari",
+     "type": "open",
+     "text": "BMTning nechta bosh organi bor? Sonini yozing.",
+     "answer": [
+      "6",
+      "6 ta",
+      "6-ta",
+      "olti",
+      "olti ta",
+      "oltita"
+     ],
+     "explanation": "Oltita: Bosh Assambleya, Xavfsizlik Kengashi, Iqtisodiy va Ijtimoiy Kengash, Vasiylik Kengashi, Xalqaro Sud, Kotibiyat.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-40",
+     "number": 40,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Chet elda yashovchi vatandoshlar bilan munosabatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 11-mavzu: Chet elda yashovchi vatandoshlar bilan munosabatlar",
+     "type": "open",
+     "text": "Chet eldagi fuqarolarni hisobga oladigan va hujjat masalalarida ularga yordam beradigan muassasani yozing.",
+     "answer": [
+      "Konsullik",
+      "Konsulxona",
+      "Konsullik muassasasi",
+      "O‘zbekiston konsulligi"
+     ],
+     "explanation": "Bu vazifani konsullik bajaradi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-41",
+     "number": 41,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 5-mavzu: Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "type": "open",
+     "text": "Davlat hokimiyatining uch tarmoqqa bo‘linishi Konstitutsiyaning qaysi moddasida belgilangan? Raqamini yozing.",
+     "answer": [
+      "11",
+      "11 modda",
+      "11-modda",
+      "o‘n bir",
+      "o‘n bir modda"
+     ],
+     "explanation": "Hokimiyatlar bo‘linishi — 11-moddada.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-42",
+     "number": 42,
+     "section": "Huquq sohalari",
+     "topic": "Vorislik huquqi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 19-mavzu: Vorislik huquqi",
+     "type": "open",
+     "text": "Shaxs vafotidan keyin mulki kimga o‘tishini belgilab, shaxsan tuzadigan hujjat qanday ataladi?",
+     "answer": [
+      "Vasiyatnoma",
+      "Vasiyat"
+     ],
+     "explanation": "Vasiyatnoma shaxsan tuziladi, vakil orqali tuzib bo‘lmaydi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-43",
+     "number": 43,
+     "section": "Huquq sohalari",
+     "topic": "Jinoyat huquqi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 14-mavzu: Jinoyat huquqi",
+     "type": "open",
+     "text": "Jinoyatchilik, uning sabablari va oldini olishni o‘rganuvchi fan qanday ataladi?",
+     "answer": [
+      "Kriminologiya",
+      "Kriminologiya fani"
+     ],
+     "explanation": "Bu fan — kriminologiya.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-44",
+     "number": 44,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy huquq tushunchasi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 9-mavzu: Ma’muriy huquq tushunchasi",
+     "type": "open",
+     "text": "“Ma’muriy tartib-taomillar to‘g‘risida”gi Qonun qaysi yilda qabul qilingan?",
+     "answer": [
+      "2018",
+      "2018-yil",
+      "2018 yil",
+      "2018-yilda"
+     ],
+     "explanation": "Qonun 2018-yil 8-yanvarda qabul qilingan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-3-45",
+     "number": 45,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Shaxsning huquqiy maqomi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 2-mavzu: Shaxsning huquqiy maqomi",
+     "type": "open",
+     "text": "Shaxsning huquqini jinsi, irqi, millati yoki dini sababli asossiz cheklash qanday ataladi? Atamani yozing.",
+     "answer": [
+      "Kamsitish",
+      "Diskriminatsiya",
+      "Kamsitish (diskriminatsiya)"
+     ],
+     "explanation": "Asossiz farqlash — kamsitish, ya’ni diskriminatsiya.",
+     "hint": "text"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "questions": [
+    {
+     "id": "MS-HUQ-4-1",
+     "number": 1,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat shakllari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 5-mavzu: Davlat shakllari",
+     "type": "single",
+     "text": "Qaysi qatorda faqat parlamentar respublikalar berilgan?",
+     "options": [
+      "Qatar, Ummon",
+      "Fransiya, Janubiy Koreya",
+      "AQSH, Rossiya",
+      "Germaniya, Italiya"
+     ],
+     "answer": 3,
+     "explanation": "Germaniya va Italiya — parlamentar; AQSH va Rossiya — prezidentlik; Fransiya va Janubiy Koreya — aralash respublika; Qatar va Ummon — mutlaq monarxiya."
+    },
+    {
+     "id": "MS-HUQ-4-2",
+     "number": 2,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Jamiyat",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 2-mavzu: Jamiyat",
+     "type": "single",
+     "text": "“Birlashgan”, “to‘plangan” ma’nosini bildiruvchi “jamiyat” so‘zi qaysi tildan olingan?",
+     "options": [
+      "Yunon tilidan",
+      "Arab tilidan",
+      "Fransuz tilidan",
+      "Lotin tilidan"
+     ],
+     "answer": 1,
+     "explanation": "“Jamiyat” — arabcha so‘z."
+    },
+    {
+     "id": "MS-HUQ-4-3",
+     "number": 3,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq normasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 8-mavzu: Huquq normasi",
+     "type": "single",
+     "text": "O‘g‘rilikni taqiqlovchi norma huquq normalarining qaysi guruhiga kiradi?",
+     "options": [
+      "Huquq beruvchi",
+      "Man qiluvchi",
+      "Majburiyat yuklovchi",
+      "Kelishuvga asoslangan"
+     ],
+     "answer": 1,
+     "explanation": "Taqiq o‘rnatuvchi norma — man qiluvchi norma."
+    },
+    {
+     "id": "MS-HUQ-4-4",
+     "number": 4,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "O‘zbekistonda Konstitutsiya va qonunning ustunligi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 6-mavzu: O‘zbekistonda Konstitutsiya va qonunning ustunligi",
+     "type": "single",
+     "text": "Vazirlik buyrug‘i undan oldin qabul qilingan qonunga zid chiqdi. Qaysi hujjat qo‘llanadi?",
+     "options": [
+      "Buyruq, chunki u aniqroq yozilgan",
+      "Hech biri, ikkalasi ham bekor bo‘ladi",
+      "Qonun, chunki uning yuridik kuchi yuqori",
+      "Buyruq, chunki u keyin qabul qilingan"
+     ],
+     "answer": 2,
+     "explanation": "Ziddiyatda yuridik kuchi yuqori hujjat, ya’ni qonun qo‘llanadi."
+    },
+    {
+     "id": "MS-HUQ-4-5",
+     "number": 5,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "O‘zbekiston Respublikasining sud hokimiyati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 25-mavzu: O‘zbekiston Respublikasining sud hokimiyati",
+     "type": "single",
+     "text": "Qonunlarning aniq va bir xil bajarilishini qaysi organ nazorat qiladi?",
+     "options": [
+      "Prokuratura",
+      "Konstitutsiyaviy sud",
+      "Advokatura",
+      "Notariat"
+     ],
+     "answer": 0,
+     "explanation": "Bu — prokuraturaning vazifasi. Konstitutsiyaviy sud hujjatlarning Konstitutsiyaga mosligini tekshiradi."
+    },
+    {
+     "id": "MS-HUQ-4-6",
+     "number": 6,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqbuzarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 12-mavzu: Huquqbuzarlik",
+     "type": "single",
+     "text": "Huquqbuzarlik tarkibida ayb qaysi elementga kiradi?",
+     "options": [
+      "Subyekt",
+      "Subyektiv tomon",
+      "Obyekt",
+      "Obyektiv tomon"
+     ],
+     "answer": 1,
+     "explanation": "Subyektiv tomon — ichki tomon, ya’ni ayb; obyektiv tomon — qilmishning o‘zi."
+    },
+    {
+     "id": "MS-HUQ-4-7",
+     "number": 7,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 19-mavzu: Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "single",
+     "text": "15 yoshli o‘quvchi o‘quv yilida, darsdan bo‘sh vaqtida haftasiga ko‘pi bilan necha soat ishlashi mumkin?",
+     "options": [
+      "18 soat",
+      "24 soat",
+      "12 soat",
+      "36 soat"
+     ],
+     "answer": 2,
+     "explanation": "15–16 yoshda me’yor 24 soat, o‘quv yilida esa uning yarmi — 12 soat."
+    },
+    {
+     "id": "MS-HUQ-4-8",
+     "number": 8,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 15-mavzu: Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "single",
+     "text": "Ota-ona rozi bo‘lmasa, 16 yoshli shaxsni emansipatsiya qilish masalasini kim hal qiladi?",
+     "options": [
+      "Tuman hokimi",
+      "Notarius",
+      "Vasiylik va homiylik organi",
+      "Sud"
+     ],
+     "answer": 3,
+     "explanation": "Ota-ona rozi bo‘lsa — vasiylik va homiylik organi, rozi bo‘lmasa — sud."
+    },
+    {
+     "id": "MS-HUQ-4-9",
+     "number": 9,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 15-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 15-modda",
+     "type": "single",
+     "text": "O‘zbekistonning xalqaro shartnomasida qonundagidan boshqacha qoida belgilangan bo‘lsa, qaysi qoida qo‘llanadi?",
+     "options": [
+      "Xalqaro shartnoma qoidasi",
+      "Qonun qoidasi",
+      "Keyinroq qabul qilingan qoida",
+      "Hukumat tanlagan qoida"
+     ],
+     "answer": 0,
+     "explanation": "Konstitutsiyaning 15-moddasiga ko‘ra bunday holda xalqaro shartnoma qoidalari qo‘llaniladi."
+    },
+    {
+     "id": "MS-HUQ-4-10",
+     "number": 10,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 2-mavzu: O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "type": "single",
+     "text": "Parlament Konstitutsiyaga o‘zgartirish kiritishi uchun deputat va senatorlarning kamida qancha qismi ovoz berishi kerak?",
+     "options": [
+      "Uchdan bir qismi",
+      "Yarmi",
+      "Uchdan ikki qismi",
+      "To‘rtdan uch qismi"
+     ],
+     "answer": 2,
+     "explanation": "Konstitutsiyaviy qonun deputatlar va senatorlarning kamida uchdan ikki qismi ovozi bilan qabul qilinadi."
+    },
+    {
+     "id": "MS-HUQ-4-11",
+     "number": 11,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolikning umumiy qoidalari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 8-mavzu: Fuqarolikning umumiy qoidalari",
+     "type": "single",
+     "text": "Fuqarolik uchun fuqaroligi bo‘lmagan shaxsning yashash muddati uzluksiz sanalishi uchun yiliga chet elda bo‘lish necha kundan oshmasligi kerak?",
+     "options": [
+      "120 kundan",
+      "240 kundan",
+      "183 kundan",
+      "90 kundan"
+     ],
+     "answer": 2,
+     "explanation": "Umumiy tartibda fuqaroligi bo‘lmagan shaxsning yiliga chet elda bo‘lishi 183 kundan oshmasligi kerak."
+    },
+    {
+     "id": "MS-HUQ-4-12",
+     "number": 12,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi fuqaroligi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 25-mavzu: O‘zbekiston Respublikasi fuqaroligi",
+     "type": "single",
+     "text": "Fuqarolikdan chiqish fuqarolikni yo‘qotishdan nimasi bilan farq qiladi?",
+     "options": [
+      "Fuqarolikni qayta tiklashni taqiqlaydi",
+      "Shaxsning o‘z xohishi bilan bo‘ladi",
+      "Faqat voyaga yetmaganlarga tegishli",
+      "Faqat sud hukmi bilan bo‘ladi"
+     ],
+     "answer": 1,
+     "explanation": "Chiqish — ixtiyoriy, yo‘qotish — qonundagi asos bo‘yicha."
+    },
+    {
+     "id": "MS-HUQ-4-13",
+     "number": 13,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolarning konstitutsiyaviy burchlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 19-mavzu: Fuqarolarning konstitutsiyaviy burchlari",
+     "type": "single",
+     "text": "Oliy ma’lumoti bo‘lmagan fuqaro muqobil xizmatni necha oy o‘taydi?",
+     "options": [
+      "18 oy",
+      "36 oy",
+      "12 oy",
+      "24 oy"
+     ],
+     "answer": 3,
+     "explanation": "Muqobil xizmat — 24 oy, oliy ma’lumotlilar uchun 18 oy; muddatli harbiy xizmat — 12 oy."
+    },
+    {
+     "id": "MS-HUQ-4-14",
+     "number": 14,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Siyosiy huquqlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 14-mavzu: Siyosiy huquqlar",
+     "type": "single",
+     "text": "Buzilgan huquqni tiklashni talab qilish uchun qaysi murojaat turi beriladi?",
+     "options": [
+      "Taklif",
+      "Shikoyat",
+      "Tavsiya",
+      "Ariza"
+     ],
+     "answer": 1,
+     "explanation": "Ariza — yordam so‘rash, taklif — tavsiya, shikoyat — buzilgan huquqni tiklash talabi."
+    },
+    {
+     "id": "MS-HUQ-4-15",
+     "number": 15,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Prezidenti",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 22-mavzu: O‘zbekiston Respublikasi Prezidenti",
+     "type": "single",
+     "text": "Prezident vazifasini bajara olmaydigan bo‘lsa, uning vazifasi vaqtincha kimga o‘tadi?",
+     "options": [
+      "Konstitutsiyaviy sud raisiga",
+      "Bosh vazirga",
+      "Senat Raisiga",
+      "Qonunchilik palatasi Spikeriga"
+     ],
+     "answer": 2,
+     "explanation": "Vazifa vaqtincha Senat Raisi zimmasiga o‘tadi, uch oy ichida saylov o‘tkaziladi."
+    },
+    {
+     "id": "MS-HUQ-4-16",
+     "number": 16,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 98-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 98-modda",
+     "type": "single",
+     "text": "Qonunchilik taklifini kiritish uchun saylov huquqiga ega kamida nechta fuqaro birlashishi kerak?",
+     "options": [
+      "10 000 nafar",
+      "20 000 nafar",
+      "50 000 nafar",
+      "100 000 nafar"
+     ],
+     "answer": 3,
+     "explanation": "98-modda: saylov huquqiga ega yuz ming nafardan kam bo‘lmagan fuqaro qonunchilik taklifini kiritishi mumkin."
+    },
+    {
+     "id": "MS-HUQ-4-17",
+     "number": 17,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekistonning xalqaro hamjamiyatdagi o‘rni",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 24-mavzu: O‘zbekistonning xalqaro hamjamiyatdagi o‘rni",
+     "type": "single",
+     "text": "O‘zbekiston 2001-yilda qaysi tashkilotga a’zo bo‘lgan?",
+     "options": [
+      "Shanxay hamkorlik tashkilotiga",
+      "Mustaqil Davlatlar Hamdo‘stligiga",
+      "Birlashgan Millatlar Tashkilotiga",
+      "Yevropada xavfsizlik va hamkorlik tashkilotiga"
+     ],
+     "answer": 0,
+     "explanation": "SHHTga a’zolik — 2001-yil. MDHga 1991-yilda, BMT va YXHTga 1992-yilda a’zo bo‘lingan."
+    },
+    {
+     "id": "MS-HUQ-4-18",
+     "number": 18,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Inson huquqlari bo‘yicha milliy qonunchilik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 5-mavzu: Inson huquqlari bo‘yicha milliy qonunchilik",
+     "type": "single",
+     "text": "Xalqaro shartnomani vakolatli organ tomonidan tasdiqlash qanday ataladi?",
+     "options": [
+      "Implementatsiya",
+      "Deklaratsiya",
+      "Ratifikatsiya",
+      "Emansipatsiya"
+     ],
+     "answer": 2,
+     "explanation": "Ratifikatsiya — tasdiqlash, implementatsiya — normani ichki qonunchilikka kiritish."
+    },
+    {
+     "id": "MS-HUQ-4-19",
+     "number": 19,
+     "section": "Huquq sohalari",
+     "topic": "Nikoh: tuzish va tugatish asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 8-mavzu: Nikoh: tuzish va tugatish asoslari",
+     "type": "single",
+     "text": "Xotini homilador bo‘lgan er ajralish da’vosini qo‘zg‘ata oladimi?",
+     "options": [
+      "Ha, hech qanday shartsiz",
+      "Faqat xotinining roziligi bilan",
+      "Faqat ota-onasining roziligi bilan",
+      "Faqat hokimning ruxsati bilan"
+     ],
+     "answer": 1,
+     "explanation": "Xotin homilador bo‘lsa va bola tug‘ilgandan keyin bir yil ichida er xotinining roziligisiz da’vo qo‘zg‘ata olmaydi."
+    },
+    {
+     "id": "MS-HUQ-4-20",
+     "number": 20,
+     "section": "Huquq sohalari",
+     "topic": "Ota-ona va bolalarning aliment majburiyatlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 11-mavzu: Ota-ona va bolalarning aliment majburiyatlari",
+     "type": "single",
+     "text": "Aliment to‘lash haqidagi kelishuv qanday rasmiylashtiriladi?",
+     "options": [
+      "Yozma tuziladi, ish beruvchi tasdiqlaydi",
+      "Yozma tuziladi, prokuror tasdiqlaydi",
+      "Og‘zaki tuziladi, guvohlar tasdiqlaydi",
+      "Yozma tuziladi, notarius tasdiqlaydi"
+     ],
+     "answer": 3,
+     "explanation": "Aliment kelishuvi yozma tuziladi va uni notarius tasdiqlaydi."
+    },
+    {
+     "id": "MS-HUQ-4-21",
+     "number": 21,
+     "section": "Huquq sohalari",
+     "topic": "Fuqarolik huquqi asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 12-mavzu: Fuqarolik huquqi asoslari",
+     "type": "single",
+     "text": "Vasiyatnoma bitimlarning qaysi turiga kiradi?",
+     "options": [
+      "Bir tomonlama",
+      "Qalbaki",
+      "Ko‘p tomonlama",
+      "Ikki tomonlama"
+     ],
+     "answer": 0,
+     "explanation": "Vasiyatnoma uchun bir kishining irodasi yetarli: u bitim, lekin shartnoma emas."
+    },
+    {
+     "id": "MS-HUQ-4-22",
+     "number": 22,
+     "section": "Huquq sohalari",
+     "topic": "Iste’molchilarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 17-mavzu: Iste’molchilarning huquqlari",
+     "type": "single",
+     "text": "Quyidagilardan kim iste’molchi hisoblanadi?",
+     "options": [
+      "O‘zi uchun telefon olgan fuqaro",
+      "Ofisi uchun telefon olgan korxona",
+      "Sotish uchun telefon olgan tadbirkor",
+      "Telefon sotayotgan do‘kon egasi"
+     ],
+     "answer": 0,
+     "explanation": "Iste’molchi tovarni foyda olish uchun emas, shaxsiy ehtiyoji uchun oladi."
+    },
+    {
+     "id": "MS-HUQ-4-23",
+     "number": 23,
+     "section": "Huquq sohalari",
+     "topic": "Ayrim toifadagi xodimlar mehnatini tartibga solish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 7-mavzu: Ayrim toifadagi xodimlar mehnatini tartibga solish",
+     "type": "single",
+     "text": "Asosiy ishdan bo‘sh vaqtda boshqa mehnat shartnomasi bo‘yicha ishlash qanday ataladi?",
+     "options": [
+      "O‘rindoshlik",
+      "Masofaviy ish",
+      "Tungi ish",
+      "Ishbay ish"
+     ],
+     "answer": 0,
+     "explanation": "Asosiy ishdan bo‘sh vaqtda boshqa shartnoma bo‘yicha ishlash — o‘rindoshlik."
+    },
+    {
+     "id": "MS-HUQ-4-24",
+     "number": 24,
+     "section": "Huquq sohalari",
+     "topic": "Ish vaqti va dam olish vaqti",
+     "weights": [
+      2
+     ],
+     "source": "Mehnat kodeksi, 479-modda",
+     "type": "single",
+     "text": "Noqulay mehnat sharoitida ishlovchi xodimning ish vaqtidan tashqari ishi yiliga ko‘pi bilan necha soat?",
+     "options": [
+      "90 soat",
+      "120 soat",
+      "240 soat",
+      "60 soat"
+     ],
+     "answer": 1,
+     "explanation": "Noqulay mehnat sharoitidagi ish vaqtidan tashqari ish yiliga 120 soatdan oshmaydi."
+    },
+    {
+     "id": "MS-HUQ-4-25",
+     "number": 25,
+     "section": "Huquq sohalari",
+     "topic": "Huquqbuzarliklar profilaktikasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 13-mavzu: Huquqbuzarliklar profilaktikasi",
+     "type": "single",
+     "text": "Profilaktika inspektori aniq bir shaxs bilan profilaktik suhbat o‘tkazdi. Bu profilaktikaning qaysi turi?",
+     "options": [
+      "Umumiy",
+      "Viktimologik",
+      "Maxsus",
+      "Yakka tartibdagi"
+     ],
+     "answer": 3,
+     "explanation": "Aniq shaxsga qaratilgan profilaktika — yakka tartibdagi."
+    },
+    {
+     "id": "MS-HUQ-4-26",
+     "number": 26,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy huquq tushunchasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 9-mavzu: Ma’muriy huquq tushunchasi",
+     "type": "single",
+     "text": "Ma’muriy chora maqsadga mos va haddan oshmasligi kerak. Bu qaysi tamoyil?",
+     "options": [
+      "Mutanosiblik",
+      "Ochiqlik",
+      "Tenglik",
+      "Insonparvarlik"
+     ],
+     "answer": 0,
+     "explanation": "Mutanosiblik tamoyili choraning maqsadga mos bo‘lishini talab qiladi."
+    },
+    {
+     "id": "MS-HUQ-4-27",
+     "number": 27,
+     "section": "Huquq sohalari",
+     "topic": "Shaxsga qarshi jinoyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 16-mavzu: Shaxsga qarshi jinoyatlar",
+     "type": "single",
+     "text": "Bila turib boshqa shaxs haqida yolg‘on uydirma tarqatish qanday ataladi?",
+     "options": [
+      "Tovlamachilik",
+      "Tuhmat",
+      "Firibgarlik",
+      "Haqorat"
+     ],
+     "answer": 1,
+     "explanation": "Tuhmat — yolg‘on uydirma tarqatish, haqorat — sha’nni beodoblik bilan tahqirlash."
+    },
+    {
+     "id": "MS-HUQ-4-28",
+     "number": 28,
+     "section": "Huquq sohalari",
+     "topic": "Zo‘ravonlik va uning oldini olish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 17-mavzu: Zo‘ravonlik va uning oldini olish",
+     "type": "single",
+     "text": "Ichki ishlar organi jabrlanuvchiga himoya orderini dastlab qancha muddatgacha beradi?",
+     "options": [
+      "15 kungacha",
+      "90 kungacha",
+      "30 kungacha",
+      "10 kungacha"
+     ],
+     "answer": 2,
+     "explanation": "Himoya orderi 30 kungacha beriladi, xavf qolsa, sud uni bir yilgacha uzaytiradi."
+    },
+    {
+     "id": "MS-HUQ-4-29",
+     "number": 29,
+     "section": "Huquq sohalari",
+     "topic": "Biologik xilma-xillikni muhofaza qilish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 24-mavzu: Biologik xilma-xillikni muhofaza qilish",
+     "type": "single",
+     "text": "Noqonuniy ov va baliq ovlash qanday ataladi?",
+     "options": [
+      "Ekspluatatsiya",
+      "Monitoring",
+      "Brakonyerlik",
+      "Kontrabanda"
+     ],
+     "answer": 2,
+     "explanation": "Noqonuniy ov va baliq ovlash — brakonyerlik."
+    },
+    {
+     "id": "MS-HUQ-4-30",
+     "number": 30,
+     "section": "Huquq sohalari",
+     "topic": "Ekologiya huquqi tushunchasi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 22-mavzu: Ekologiya huquqi tushunchasi",
+     "type": "single",
+     "text": "Atrof-muhit holatini doimiy kuzatib borish qanday ataladi?",
+     "options": [
+      "Ekologik audit",
+      "Ekologik ekspertiza",
+      "Litsenziyalash",
+      "Monitoring"
+     ],
+     "answer": 3,
+     "explanation": "Monitoring atrof-muhit holatini kuzatadi, ekspertiza loyihani oldindan baholaydi."
+    },
+    {
+     "id": "MS-HUQ-4-31",
+     "number": 31,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "O‘zbekiston Respublikasining sud hokimiyati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 25-mavzu: O‘zbekiston Respublikasining sud hokimiyati",
+     "type": "single",
+     "text": "Jadvalda vakolat muddatlari berilgan. X o‘rniga nima yoziladi?",
+     "options": [
+      "10 yil",
+      "3 yil",
+      "5 yil",
+      "15 yil"
+     ],
+     "answer": 0,
+     "explanation": "Konstitutsiyaviy sud sudyalari 10 yilga, qayta saylanmasdan saylanadi.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20335%20126%22%20width%3D%22335%22%20height%3D%22126%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22335%22%20height%3D%22126%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22326.79999999999995%22%20height%3D%2230%22%20fill%3D%22%23e8f3ee%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22326.79999999999995%22%20height%3D%22116%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2234%22%20x2%3D%22330.79999999999995%22%20y2%3D%2234%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%22257.59999999999997%22%20y1%3D%224%22%20x2%3D%22257.59999999999997%22%20y2%3D%22120%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2263%22%20x2%3D%22330.79999999999995%22%20y2%3D%2263%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Cline%20x1%3D%224%22%20y1%3D%2289%22%20x2%3D%22330.79999999999995%22%20y2%3D%2289%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3ELavozim%20yoki%20organ%3C%2Ftext%3E%3Ctext%20x%3D%22267.59999999999997%22%20y%3D%2225%22%20font-weight%3D%22bold%22%3EMuddat%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2255%22%20%3EPrezident%3C%2Ftext%3E%3Ctext%20x%3D%22267.59999999999997%22%20y%3D%2255%22%20%3E7%20yil%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%2281%22%20%3EQonunchilik%20palatasi%3C%2Ftext%3E%3Ctext%20x%3D%22267.59999999999997%22%20y%3D%2281%22%20%3E5%20yil%3C%2Ftext%3E%3Ctext%20x%3D%2214%22%20y%3D%22107%22%20%3EKonstitutsiyaviy%20sud%20sudyasi%3C%2Ftext%3E%3Ctext%20x%3D%22267.59999999999997%22%20y%3D%22107%22%20%3EX%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Jadval: Prezident — 7 yil, Qonunchilik palatasi — 5 yil, Konstitutsiyaviy sud sudyasi — X"
+    },
+    {
+     "id": "MS-HUQ-4-32",
+     "number": 32,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Yuridik javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 13-mavzu: Yuridik javobgarlik",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri jinoyat qonunchiligida qo‘shimcha jazo hisoblanadi?",
+     "options": [
+      "Majburiy jamoat ishlari",
+      "Axloq tuzatish ishlari",
+      "Ozodlikdan mahrum qilish",
+      "Harbiy yoki maxsus unvondan mahrum qilish"
+     ],
+     "answer": 3,
+     "explanation": "Harbiy yoki maxsus unvondan mahrum qilish — qo‘shimcha jazo, qolganlari asosiy jazolar."
+    },
+    {
+     "id": "MS-HUQ-4-33",
+     "number": 33,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 30-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 30-modda",
+     "type": "single",
+     "text": "Vaziyat. Shaxs jinoyati uchun hukm qilinib, jazosini o‘tab chiqdi. Keyin aynan shu jinoyat uchun uni yana hukm qilmoqchi bo‘lishdi. Qaysi konstitutsiyaviy qoida buziladi?",
+     "options": [
+      "Erkin harakatlanish huquqi",
+      "Bir jinoyat uchun takroran hukm qilmaslik",
+      "Vijdon erkinligi",
+      "Yozishmalar sir saqlanishi"
+     ],
+     "answer": 1,
+     "explanation": "30-modda: hech kim ayni bir jinoyat uchun takroran hukm qilinishi mumkin emas."
+    },
+    {
+     "id": "MS-HUQ-4-34",
+     "number": 34,
+     "section": "Huquq sohalari",
+     "topic": "Ota-ona va bolalarning aliment majburiyatlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 11-mavzu: Ota-ona va bolalarning aliment majburiyatlari",
+     "type": "single",
+     "text": "Vaziyat. Otaning oylik daromadi 8 000 000 so‘m, voyaga yetmagan bitta farzandi bor. Umumiy qoidaga ko‘ra aliment qancha bo‘ladi?",
+     "options": [
+      "2 000 000 so‘m",
+      "4 000 000 so‘m",
+      "2 700 000 so‘m",
+      "1 600 000 so‘m"
+     ],
+     "answer": 0,
+     "explanation": "Bir bola uchun ulush — 1/4: 8 000 000 × 1/4 = 2 000 000 so‘m."
+    },
+    {
+     "id": "MS-HUQ-4-35",
+     "number": 35,
+     "section": "Huquq sohalari",
+     "topic": "Boshqaruv tartibiga qarshi jinoyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 20-mavzu: Boshqaruv tartibiga qarshi jinoyatlar",
+     "type": "single",
+     "text": "Vaziyat. Tadbirkor ruxsatnoma olish uchun mansabdorga tanishi orqali pora berdi. Kimlar jinoiy javobgar bo‘ladi?",
+     "options": [
+      "Faqat porani olgan mansabdor",
+      "Faqat olgan va bergan shaxs",
+      "Bergan, olgan va vositachi bo‘lgan shaxs",
+      "Faqat pora bergan tadbirkor"
+     ],
+     "answer": 2,
+     "explanation": "Pora olish — 210, pora berish — 211, vositachilik — 212-modda: uchalasi ham javobgar."
+    },
+    {
+     "id": "MS-HUQ-4-36",
+     "number": 36,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 3-mavzu: Davlat",
+     "type": "open",
+     "text": "Konstitutsiyaga ko‘ra davlat hokimiyatining yagona manbai kim?",
+     "answer": [
+      "Xalq",
+      "O‘zbekiston xalqi"
+     ],
+     "explanation": "7-modda: xalq — davlat hokimiyatining yagona manbai.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-37",
+     "number": 37,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquq manbalari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 7-mavzu: Huquq manbalari",
+     "type": "open",
+     "text": "Huquqiy hujjatlar qonunlar va ... hujjatlarga bo‘linadi. Prezident farmoni kiradigan guruh nomini yozing.",
+     "answer": [
+      "Qonunosti",
+      "Qonunosti hujjat",
+      "Qonunosti hujjati",
+      "Qonunosti hujjatlari",
+      "Qonunosti hujjatlar"
+     ],
+     "explanation": "Farmon — qonunosti hujjat, u qonunga zid bo‘lishi mumkin emas.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-38",
+     "number": 38,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Yuridik javobgarlik",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 13-mavzu: Yuridik javobgarlik",
+     "type": "open",
+     "text": "Uch xil intizomiy jazo bor: jarima, mehnat shartnomasini bekor qilish va yana biri. Uni yozing.",
+     "answer": [
+      "Hayfsan",
+      "Hayfsan berish",
+      "Hayfsan e’lon qilish"
+     ],
+     "explanation": "Intizomiy jazolar: hayfsan, jarima, mehnat shartnomasini bekor qilish.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-39",
+     "number": 39,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Jamiyatda inson huquqlarining o‘rni",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 1-mavzu: Jamiyatda inson huquqlarining o‘rni",
+     "type": "open",
+     "text": "Inson huquqlari umumjahon deklaratsiyasi qaysi yilda qabul qilingan?",
+     "answer": [
+      "1948",
+      "1948-yil",
+      "1948 yil",
+      "1948-yilda"
+     ],
+     "explanation": "Deklaratsiya 1948-yil 10-dekabrda qabul qilingan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-40",
+     "number": 40,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 23-mavzu: O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "type": "open",
+     "text": "Bosh vazir nomzodini Qonunchilik palatasiga kim taklif qiladi?",
+     "answer": [
+      "Prezident",
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Prezidenti"
+     ],
+     "explanation": "Nomzodni Prezident taklif qiladi, Qonunchilik palatasi ma’qullaydi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-41",
+     "number": 41,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Ijtimoiy huquqlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 16-mavzu: Ijtimoiy huquqlar",
+     "type": "open",
+     "text": "Ta’lim olish huquqi Konstitutsiyaning qaysi moddasida mustahkamlangan? Raqamini yozing.",
+     "answer": [
+      "50",
+      "50 modda",
+      "50-modda",
+      "ellik",
+      "ellik modda"
+     ],
+     "explanation": "Ta’lim olish huquqi — 50-moddada.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-42",
+     "number": 42,
+     "section": "Huquq sohalari",
+     "topic": "Majburiyatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 15-mavzu: Majburiyatlar",
+     "type": "open",
+     "text": "Majburiyat bajarilishini ta’minlash uchun mol-mulk ta’minot qilib qo‘yiladigan usul qanday ataladi?",
+     "answer": [
+      "Garov",
+      "Garovga qo‘yish"
+     ],
+     "explanation": "Bu usul — garov; ko‘chmas mulk garovi ipoteka deyiladi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-43",
+     "number": 43,
+     "section": "Huquq sohalari",
+     "topic": "Jinoiy javobgarlik va jazo tizimi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 15-mavzu: Jinoiy javobgarlik va jazo tizimi",
+     "type": "open",
+     "text": "Senat qarori bilan ko‘pchilikka nisbatan qo‘llanadigan jazodan ozod qilish qanday ataladi?",
+     "answer": [
+      "Amnistiya"
+     ],
+     "explanation": "Amnistiya — Senat qarori bilan ko‘pchilikka, afv — Prezident tomonidan aniq shaxsga.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-44",
+     "number": 44,
+     "section": "Huquq sohalari",
+     "topic": "Ish vaqti va dam olish vaqti",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 4-mavzu: Ish vaqti va dam olish vaqti",
+     "type": "open",
+     "text": "17 yoshli xodimning haftalik ish vaqti ko‘pi bilan necha soat?",
+     "answer": [
+      "36",
+      "36 soat",
+      "36-soat",
+      "o‘ttiz olti",
+      "o‘ttiz olti soat"
+     ],
+     "explanation": "16–18 yoshlilar uchun haftasiga 36 soat.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-4-45",
+     "number": 45,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 18-mavzu: Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "type": "open",
+     "text": "Milliy, etnik, irqiy yoki diniy guruhni to‘liq yoki qisman yo‘q qilish maqsadidagi jinoyat qanday ataladi?",
+     "answer": [
+      "Genotsid"
+     ],
+     "explanation": "Genotsid — Jinoyat kodeksining 153-moddasi.",
+     "hint": "text"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "questions": [
+    {
+     "id": "MS-HUQ-5-1",
+     "number": 1,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Jamiyatda inson huquqlarining o‘rni",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 1-mavzu: Jamiyatda inson huquqlarining o‘rni",
+     "type": "single",
+     "text": "Inson huquqlarining “tug‘ma” ekani nimani anglatadi?",
+     "options": [
+      "Davlat ularni bermaydi, balki tan oladi",
+      "Ulardan istalgan vaqtda voz kechish mumkin",
+      "Ular faqat fuqarolarga tegishli bo‘ladi",
+      "Ular voyaga yetgandan keyin paydo bo‘ladi"
+     ],
+     "answer": 0,
+     "explanation": "Inson huquqlari tug‘ilgandan tegishli: davlat ularni bermaydi, tan oladi va kafolatlaydi."
+    },
+    {
+     "id": "MS-HUQ-5-2",
+     "number": 2,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Shaxsning huquqiy maqomi",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 2-mavzu: Shaxsning huquqiy maqomi",
+     "type": "single",
+     "text": "Shaxsning huquqlari, erkinliklari va burchlari yig‘indisi qanday ataladi?",
+     "options": [
+      "Huquqiy munosabat",
+      "Huquqiy maqom",
+      "Huquqiy madaniyat",
+      "Huquqiy ong"
+     ],
+     "answer": 1,
+     "explanation": "Huquqiy maqom = huquq + erkinlik + burch."
+    },
+    {
+     "id": "MS-HUQ-5-3",
+     "number": 3,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqiy munosabatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 10-mavzu: Huquqiy munosabatlar",
+     "type": "single",
+     "text": "O‘quvchi do‘kondan daftar sotib oldi. Shu huquqiy munosabatda daftar nima hisoblanadi?",
+     "options": [
+      "Obyekt",
+      "Yuridik majburiyat",
+      "Subyektiv huquq",
+      "Subyekt"
+     ],
+     "answer": 0,
+     "explanation": "Subyektlar — o‘quvchi va do‘kon, obyekt — munosabat nima uchun yuzaga kelgani, ya’ni daftar."
+    },
+    {
+     "id": "MS-HUQ-5-4",
+     "number": 4,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Axloq va huquq",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 6-mavzu: Axloq va huquq",
+     "type": "single",
+     "text": "Huquqning huquqlarni buzilishdan himoya qiladigan vazifasi qanday ataladi?",
+     "options": [
+      "Tashkil etish",
+      "Qo‘riqlash",
+      "Tarbiyalash",
+      "Tartibga solish"
+     ],
+     "answer": 1,
+     "explanation": "Huquqning uch vazifasi: tartibga solish, qo‘riqlash, tarbiyalash."
+    },
+    {
+     "id": "MS-HUQ-5-5",
+     "number": 5,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "O‘zbekiston Respublikasining sud hokimiyati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 25-mavzu: O‘zbekiston Respublikasining sud hokimiyati",
+     "type": "single",
+     "text": "Malakali yuridik yordam ko‘rsatish qaysi institutning vazifasi?",
+     "options": [
+      "Sud",
+      "Advokatura",
+      "Prokuratura",
+      "Oliy Majlis"
+     ],
+     "answer": 1,
+     "explanation": "Advokatura malakali yuridik yordam ko‘rsatadi, prokuratura esa nazorat qiladi."
+    },
+    {
+     "id": "MS-HUQ-5-6",
+     "number": 6,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Yuridik javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 13-mavzu: Yuridik javobgarlik",
+     "type": "single",
+     "text": "Hayfsan yuridik javobgarlikning qaysi turiga kiradi?",
+     "options": [
+      "Intizomiy",
+      "Fuqaroviy",
+      "Ma’muriy",
+      "Jinoiy"
+     ],
+     "answer": 0,
+     "explanation": "Hayfsan — intizomiy jazo, uni ish beruvchi beradi."
+    },
+    {
+     "id": "MS-HUQ-5-7",
+     "number": 7,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Oila qonunchiligida voyaga yetmaganlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 18-mavzu: Oila qonunchiligida voyaga yetmaganlar",
+     "type": "single",
+     "text": "Buvisi 10 yoshli nabirasiga velosiped sovg‘a qildi. Velosiped kimning mulki?",
+     "options": [
+      "Ota-onaning umumiy mulki",
+      "Otaning shaxsiy mulki",
+      "Bolaning shaxsiy mulki",
+      "Buvisining mulki bo‘lib qoladi"
+     ],
+     "answer": 2,
+     "explanation": "Sovg‘a, meros va o‘zi topgan daromad — bolaning shaxsiy mulki."
+    },
+    {
+     "id": "MS-HUQ-5-8",
+     "number": 8,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 19-mavzu: Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "type": "single",
+     "text": "Voyaga yetmagan xodimga yiliga kamida necha kalendar kun ta’til beriladi?",
+     "options": [
+      "24 kun",
+      "30 kun",
+      "15 kun",
+      "21 kun"
+     ],
+     "answer": 1,
+     "explanation": "Voyaga yetmaganlarga kamida 30 kalendar kun; umumiy eng kam ta’til — 21 kalendar kun."
+    },
+    {
+     "id": "MS-HUQ-5-9",
+     "number": 9,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 86-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 86-modda",
+     "type": "single",
+     "text": "Qoraqalpog‘iston Respublikasi haqidagi qaysi fikr to‘g‘ri?",
+     "options": [
+      "Uning chegarasi roziligisiz o‘zgartiriladi",
+      "Unda O‘zbekiston qonunlari amal qilmaydi",
+      "U o‘z Konstitutsiyasiga ega",
+      "U federatsiya subyekti hisoblanadi"
+     ],
+     "answer": 2,
+     "explanation": "86-modda: Qoraqalpog‘iston o‘z Konstitutsiyasiga ega, u O‘zbekiston Konstitutsiyasiga zid bo‘lishi mumkin emas."
+    },
+    {
+     "id": "MS-HUQ-5-10",
+     "number": 10,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 4-mavzu: Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "type": "single",
+     "text": "Davlat ramzlari to‘g‘risidagi qonunlardan qaysi biri birinchi qabul qilingan?",
+     "options": [
+      "Davlat gerbi to‘g‘risidagi",
+      "Uchalasi bir kunda qabul qilingan",
+      "Davlat bayrog‘i to‘g‘risidagi",
+      "Davlat madhiyasi to‘g‘risidagi"
+     ],
+     "answer": 2,
+     "explanation": "Bayroq — 1991-yil 18-noyabr, gerb — 1992-yil 2-iyul, madhiya — 1992-yil 10-dekabr."
+    },
+    {
+     "id": "MS-HUQ-5-11",
+     "number": 11,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekistonda chet elliklar va xorijdagi fuqarolar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 26-mavzu: O‘zbekistonda chet elliklar va xorijdagi fuqarolar",
+     "type": "single",
+     "text": "Chet davlatga kirish yoki uning hududidan o‘tish uchun beriladigan ruxsat qanday ataladi?",
+     "options": [
+      "Fuqarolik guvohnomasi",
+      "Yashash guvohnomasi",
+      "ID-karta",
+      "Viza"
+     ],
+     "answer": 3,
+     "explanation": "Viza — kirish yoki o‘tish uchun ruxsat; yashash guvohnomasi esa doimiy yashash uchun beriladi."
+    },
+    {
+     "id": "MS-HUQ-5-12",
+     "number": 12,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolikni tugatish va tiklash asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 10-mavzu: Fuqarolikni tugatish va tiklash asoslari",
+     "type": "single",
+     "text": "Qaysi holat O‘zbekiston fuqaroligini yo‘qotishga asos bo‘ladi?",
+     "options": [
+      "Chet elda uy sotib olish",
+      "Chet el fuqarosi bilan nikoh qurish",
+      "Chet el fuqaroligini ixtiyoriy olish",
+      "Chet el universitetida o‘qish"
+     ],
+     "answer": 2,
+     "explanation": "Chet el fuqaroligini ixtiyoriy olish — qonundagi asoslardan biri. O‘qish, nikoh yoki mulk fuqarolikni tugatmaydi."
+    },
+    {
+     "id": "MS-HUQ-5-13",
+     "number": 13,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 63-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 63-modda",
+     "type": "single",
+     "text": "Quyidagilardan qaysi biri fuqaroning konstitutsiyaviy burchi?",
+     "options": [
+      "Belgilangan soliq va yig‘imlarni to‘lash",
+      "Kasaba uyushmasiga a’zo bo‘lish",
+      "Mitinglarda qatnashish",
+      "Siyosiy partiyaga a’zo bo‘lish"
+     ],
+     "answer": 0,
+     "explanation": "63-modda soliq to‘lashni burch deb belgilaydi. Qolganlari ixtiyoriy huquqlardir."
+    },
+    {
+     "id": "MS-HUQ-5-14",
+     "number": 14,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Inson huquqlarini himoya qiluvchi organlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 6-mavzu: Inson huquqlarini himoya qiluvchi organlar",
+     "type": "single",
+     "text": "Tadbirkorning faoliyatiga asossiz to‘sqinlik qilinmoqda. U qaysi milliy institutga murojaat qilishi maqsadga muvofiq?",
+     "options": [
+      "Biznes-ombudsmanga",
+      "Hisob palatasiga",
+      "Bolalar ombudsmaniga",
+      "Markaziy saylov komissiyasiga"
+     ],
+     "answer": 0,
+     "explanation": "Tadbirkorlar huquqini Biznes-ombudsman himoya qiladi."
+    },
+    {
+     "id": "MS-HUQ-5-15",
+     "number": 15,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Jamiyat va shaxs. Fuqarolik jamiyati",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 9-sinf, 20-mavzu: Jamiyat va shaxs. Fuqarolik jamiyati",
+     "type": "single",
+     "text": "Jamoat birlashmasini tarqatib yuborish qaysi asosda amalga oshiriladi?",
+     "options": [
+      "Vazirlik buyrug‘i asosida",
+      "Hokim qarori asosida",
+      "Prokuror taqdimnomasi asosida",
+      "Faqat sud qarori asosida"
+     ],
+     "answer": 3,
+     "explanation": "Jamoat birlashmasi faqat sud qarori bilan tarqatiladi, taqiqlanadi yoki cheklanadi."
+    },
+    {
+     "id": "MS-HUQ-5-16",
+     "number": 16,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 99-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 99-modda",
+     "type": "single",
+     "text": "Prezident Senat ma’qullagan qonunni necha kun ichida imzolaydi va e’lon qiladi?",
+     "options": [
+      "60 kun",
+      "10 kun",
+      "30 kun",
+      "14 kun"
+     ],
+     "answer": 0,
+     "explanation": "99-modda: Prezident qonunni oltmish kun ichida imzolaydi va e’lon qiladi."
+    },
+    {
+     "id": "MS-HUQ-5-17",
+     "number": 17,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "BMT bilan hamkorlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 22-mavzu: BMT bilan hamkorlik",
+     "type": "single",
+     "text": "BMTning 2030-yilgacha mo‘ljallangan Barqaror rivojlanish maqsadlari nechta?",
+     "options": [
+      "8 ta",
+      "12 ta",
+      "30 ta",
+      "17 ta"
+     ],
+     "answer": 3,
+     "explanation": "Barqaror rivojlanish maqsadlari 17 ta."
+    },
+    {
+     "id": "MS-HUQ-5-18",
+     "number": 18,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "BMT organlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 23-mavzu: BMT organlari",
+     "type": "single",
+     "text": "BMTning Bolalar jamg‘armasi qanday ataladi?",
+     "options": [
+      "JSST",
+      "XMT",
+      "YUNESKO",
+      "YUNISEF"
+     ],
+     "answer": 3,
+     "explanation": "YUNISEF — Bolalar jamg‘armasi; YUNESKO — ta’lim, fan, madaniyat; JSST — sog‘liq; XMT — mehnat."
+    },
+    {
+     "id": "MS-HUQ-5-19",
+     "number": 19,
+     "section": "Huquq sohalari",
+     "topic": "Nikoh: tuzish va tugatish asoslari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 8-mavzu: Nikoh: tuzish va tugatish asoslari",
+     "type": "single",
+     "text": "Faqat diniy marosim bilan o‘qilgan nikohning huquqiy ahamiyati qanday?",
+     "options": [
+      "Huquqiy ahamiyatga ega emas",
+      "Faqat mulk huquqini vujudga keltiradi",
+      "FHDYdagi nikohga tenglashtiriladi",
+      "Bir oydan keyin kuchga kiradi"
+     ],
+     "answer": 0,
+     "explanation": "Er-xotin huquqlari nikoh FHDY organida ro‘yxatdan o‘tgandan boshlanadi."
+    },
+    {
+     "id": "MS-HUQ-5-20",
+     "number": 20,
+     "section": "Huquq sohalari",
+     "topic": "Bolalarning oiladagi huquq va majburiyatlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 10-mavzu: Bolalarning oiladagi huquq va majburiyatlari",
+     "type": "single",
+     "text": "Bola huquqlari to‘g‘risidagi konvensiya BMT tomonidan qachon qabul qilingan?",
+     "options": [
+      "1948-yil 10-dekabrda",
+      "1989-yil 20-noyabrda",
+      "1992-yil 9-dekabrda",
+      "1945-yil 26-iyunda"
+     ],
+     "answer": 1,
+     "explanation": "Konvensiya 1989-yil 20-noyabrda qabul qilingan, O‘zbekiston unga 1992-yilda qo‘shilgan."
+    },
+    {
+     "id": "MS-HUQ-5-21",
+     "number": 21,
+     "section": "Huquq sohalari",
+     "topic": "Majburiyatlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 15-mavzu: Majburiyatlar",
+     "type": "single",
+     "text": "Majburiyat kechiktirilgan har bir kun uchun to‘lanadigan neustoyka turi qanday ataladi?",
+     "options": [
+      "Zakalat",
+      "Penya",
+      "Kafillik",
+      "Jarima"
+     ],
+     "answer": 1,
+     "explanation": "Jarima bir marta, penya esa kechikkan har bir kun uchun to‘lanadi."
+    },
+    {
+     "id": "MS-HUQ-5-22",
+     "number": 22,
+     "section": "Huquq sohalari",
+     "topic": "Majburiyat turlari. Shartnomalar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 16-mavzu: Majburiyat turlari. Shartnomalar",
+     "type": "single",
+     "text": "Fuqarolar o‘rtasidagi qarz shartnomasi summa BHMning necha baravaridan oshganda yozma tuziladi?",
+     "options": [
+      "5 baravaridan",
+      "2 baravaridan",
+      "10 baravaridan",
+      "50 baravaridan"
+     ],
+     "answer": 2,
+     "explanation": "Fuqarolar o‘rtasida summa BHMning 10 baravaridan oshsa, qarz shartnomasi yozma tuziladi."
+    },
+    {
+     "id": "MS-HUQ-5-23",
+     "number": 23,
+     "section": "Huquq sohalari",
+     "topic": "Mehnatni muhofaza qilish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 8-mavzu: Mehnatni muhofaza qilish",
+     "type": "single",
+     "text": "Xodimning shaxsiy himoya vositalari kimning hisobidan beriladi?",
+     "options": [
+      "Ish beruvchining",
+      "Mahallaning",
+      "Xodimning",
+      "Kasaba uyushmasining"
+     ],
+     "answer": 0,
+     "explanation": "Himoya vositalarini ish beruvchi bepul beradi."
+    },
+    {
+     "id": "MS-HUQ-5-24",
+     "number": 24,
+     "section": "Huquq sohalari",
+     "topic": "Aholini ishga joylashtirish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 2-mavzu: Aholini ishga joylashtirish",
+     "type": "single",
+     "text": "Kim huquqiy ma’noda ishsiz hisoblanadi?",
+     "options": [
+      "Ish qidirmayotgan, daromadi yo‘q har qanday shaxs",
+      "Kunduzgi ta’limda o‘qiyotgan maktab o‘quvchisi",
+      "O‘zini o‘zi band qilgan hunarmand",
+      "Ish qidirayotgan, bandlik organida ro‘yxatdan o‘tgan shaxs"
+     ],
+     "answer": 3,
+     "explanation": "Ishsiz — ishi yo‘q, qidirayotgan, ishlashga tayyor va bandlik organida ro‘yxatdan o‘tgan shaxs."
+    },
+    {
+     "id": "MS-HUQ-5-25",
+     "number": 25,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 12-mavzu: Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "type": "single",
+     "text": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning 23-moddasida nechta jazo chorasi sanalgan?",
+     "options": [
+      "6 ta",
+      "8 ta",
+      "10 ta",
+      "5 ta"
+     ],
+     "answer": 1,
+     "explanation": "Kodeksda 8 ta chora bor: ogohlantirishdan chet ellikni chiqarib yuborishgacha."
+    },
+    {
+     "id": "MS-HUQ-5-26",
+     "number": 26,
+     "section": "Huquq sohalari",
+     "topic": "Ma’muriy-huquqiy nizolar",
+     "weights": [
+      2
+     ],
+     "source": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 186-modda",
+     "type": "single",
+     "text": "Umumiy qoidaga ko‘ra ma’muriy organ qarori ustidan sudga qancha muddatda murojaat qilinadi?",
+     "options": [
+      "1 oy",
+      "10 kun",
+      "6 oy",
+      "3 oy"
+     ],
+     "answer": 2,
+     "explanation": "Huquqi buzilganini bilgan paytdan 6 oy; davlat ijrochisining qarori ustidan 10 kun."
+    },
+    {
+     "id": "MS-HUQ-5-27",
+     "number": 27,
+     "section": "Huquq sohalari",
+     "topic": "Jinoyat-protsessual huquq",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 21-mavzu: Jinoyat-protsessual huquq",
+     "type": "single",
+     "text": "Dastlabki tergovning umumiy muddati qancha?",
+     "options": [
+      "2 oygacha",
+      "3 oygacha",
+      "6 oygacha",
+      "1 oygacha"
+     ],
+     "answer": 1,
+     "explanation": "Surishtiruv — 1 oygacha, dastlabki tergov — 3 oygacha."
+    },
+    {
+     "id": "MS-HUQ-5-28",
+     "number": 28,
+     "section": "Huquq sohalari",
+     "topic": "Zo‘ravonlik va uning oldini olish",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 17-mavzu: Zo‘ravonlik va uning oldini olish",
+     "type": "single",
+     "text": "Oila a’zosini puldan, oziq-ovqatdan yoki o‘qishdan mahrum qilish zo‘ravonlikning qaysi shakli?",
+     "options": [
+      "Ruhiy",
+      "Jinsiy",
+      "Iqtisodiy",
+      "Jismoniy"
+     ],
+     "answer": 2,
+     "explanation": "Pul, oziq-ovqat, o‘qish yoki ishdan mahrum qilish — iqtisodiy zo‘ravonlik."
+    },
+    {
+     "id": "MS-HUQ-5-29",
+     "number": 29,
+     "section": "Huquq sohalari",
+     "topic": "Ekologik-huquqiy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 23-mavzu: Ekologik-huquqiy javobgarlik",
+     "type": "single",
+     "text": "Ekologiya sohasida 2026-yilda joriy qilingan moliyaviy sanksiyalar kimlarga qo‘llanadi?",
+     "options": [
+      "Faqat chet el fuqarolariga",
+      "Voyaga yetmaganlarga",
+      "Faqat mansabdor shaxslarga",
+      "Yuridik shaxslarga"
+     ],
+     "answer": 3,
+     "explanation": "Moliyaviy sanksiya yuridik shaxslarga nisbatan qo‘llanadi."
+    },
+    {
+     "id": "MS-HUQ-5-30",
+     "number": 30,
+     "section": "Huquq sohalari",
+     "topic": "Konstitutsiya, 68-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 68-modda",
+     "type": "single",
+     "text": "Konstitutsiyada yer, suv, o‘simlik va hayvonot dunyosi qanday e’tirof etilgan?",
+     "options": [
+      "Tadbirkorlar mulki",
+      "Xalqaro hamjamiyat mulki",
+      "Mahalliy hokimiyat mulki",
+      "Umummilliy boylik"
+     ],
+     "answer": 3,
+     "explanation": "68-modda: tabiiy resurslar umummilliy boylikdir, ulardan oqilona foydalanish zarur."
+    },
+    {
+     "id": "MS-HUQ-5-31",
+     "number": 31,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Ish vaqti va dam olish vaqti",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 4-mavzu: Ish vaqti va dam olish vaqti",
+     "type": "single",
+     "text": "Diagrammada haftalik ish vaqti me’yori (soat) berilgan. 16 yoshga to‘lmagan xodimning me’yori umumiy me’yordan necha soat kam?",
+     "options": [
+      "12 soat",
+      "4 soat",
+      "24 soat",
+      "16 soat"
+     ],
+     "answer": 3,
+     "explanation": "40 − 24 = 16 soat.",
+     "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20340%20250%22%20width%3D%22340%22%20height%3D%22250%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%3E%3Crect%20width%3D%22340%22%20height%3D%22250%22%20fill%3D%22%23fff%22%2F%3E%3Cg%20font-size%3D%2215%22%3E%3Ctext%20x%3D%22170%22%20y%3D%2224%22%20text-anchor%3D%22middle%22%3EHaftalik%20ish%20vaqti%2C%20soat%3C%2Ftext%3E%3C%2Fg%3E%3Cline%20x1%3D%2250%22%20y1%3D%22210%22%20x2%3D%22310%22%20y2%3D%22210%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.8%22%20%2F%3E%3Crect%20x%3D%2280%22%20y%3D%2260%22%20width%3D%2270%22%20height%3D%22150%22%20fill%3D%22%230f766e%22%2F%3E%3Ctext%20x%3D%22115%22%20y%3D%2252%22%20text-anchor%3D%22middle%22%3E40%3C%2Ftext%3E%3Ctext%20x%3D%22115%22%20y%3D%22232%22%20text-anchor%3D%22middle%22%3EUmumiy%3C%2Ftext%3E%3Crect%20x%3D%22210%22%20y%3D%22120%22%20width%3D%2270%22%20height%3D%2290%22%20fill%3D%22%230f766e%22%2F%3E%3Ctext%20x%3D%22245%22%20y%3D%22112%22%20text-anchor%3D%22middle%22%3E24%3C%2Ftext%3E%3Ctext%20x%3D%22245%22%20y%3D%22232%22%20text-anchor%3D%22middle%22%3E16%20yoshgacha%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "imageAlt": "Diagramma: umumiy me’yor — 40 soat, 16 yoshga to‘lmaganlar — 24 soat"
+    },
+    {
+     "id": "MS-HUQ-5-32",
+     "number": 32,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Jinoyat qonunchiligida voyaga yetmaganlar",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 8-sinf, 16-mavzu: Jinoyat qonunchiligida voyaga yetmaganlar",
+     "type": "single",
+     "text": "Qasddan qilingan jinoyat uchun qonunda 10 yildan ortiq ozodlikdan mahrum qilish belgilangan. Bu jinoyat qaysi toifaga kiradi?",
+     "options": [
+      "Uncha og‘ir bo‘lmagan",
+      "Ijtimoiy xavfi katta bo‘lmagan",
+      "O‘ta og‘ir",
+      "Og‘ir"
+     ],
+     "answer": 2,
+     "explanation": "3 yilgacha — katta bo‘lmagan, 5 yilgacha — uncha og‘ir bo‘lmagan, 10 yilgacha — og‘ir, undan ortiq — o‘ta og‘ir."
+    },
+    {
+     "id": "MS-HUQ-5-33",
+     "number": 33,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Konstitutsiya, 38-modda",
+     "weights": [
+      2
+     ],
+     "source": "Konstitutsiya, 38-modda",
+     "type": "single",
+     "text": "Vaziyat. Hokimlik qonunga muvofiq uyushtirilgan namoyishni “mavzusi yoqmadi” degan sabab bilan taqiqladi. Bu qaror qanday baholanadi?",
+     "options": [
+      "Noto‘g‘ri: faqat xavfsizlik nuqtai nazaridan taqiqlash mumkin",
+      "To‘g‘ri: hokimlik istalgan sabab bilan taqiqlay oladi",
+      "To‘g‘ri: namoyish faqat hokimlik tashabbusi bilan o‘tadi",
+      "Noto‘g‘ri: namoyishni hech qachon taqiqlab bo‘lmaydi"
+     ],
+     "answer": 0,
+     "explanation": "38-modda: hokimiyat organlari bunday tadbirni faqat xavfsizlik nuqtai nazaridan to‘xtatishi yoki taqiqlashi mumkin."
+    },
+    {
+     "id": "MS-HUQ-5-34",
+     "number": 34,
+     "section": "Huquq sohalari",
+     "topic": "Intizomiy va moddiy javobgarlik",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 11-sinf, 6-mavzu: Intizomiy va moddiy javobgarlik",
+     "type": "single",
+     "text": "Vaziyat. O‘rtacha oylik ish haqi 6 mln so‘m bo‘lgan xodim ehtiyotsizlikdan 10 mln so‘mlik uskunani buzdi. To‘liq moddiy javobgarlik asosi yo‘q. Undan ko‘pi bilan qancha undiriladi?",
+     "options": [
+      "10 mln so‘m",
+      "6 mln so‘m",
+      "3 mln so‘m",
+      "5 mln so‘m"
+     ],
+     "answer": 1,
+     "explanation": "Cheklangan moddiy javobgarlik o‘rtacha oylik ish haqidan, ya’ni 6 mln so‘mdan oshmaydi."
+    },
+    {
+     "id": "MS-HUQ-5-35",
+     "number": 35,
+     "section": "Huquq sohalari",
+     "topic": "Iste’molchilarning huquqlari",
+     "weights": [
+      2
+     ],
+     "source": "Huquq, 10-sinf, 17-mavzu: Iste’molchilarning huquqlari",
+     "type": "single",
+     "text": "Vaziyat. Olingan choynak nuqsonli chiqdi, chek bor. Sotuvchi: “Pul qaytarilmaydi, faqat tuzatib beramiz”, dedi. Iste’molchi nimaga haqli?",
+     "options": [
+      "Faqat sotuvchi taklif qilgan tuzatishga",
+      "Faqat boshqa turdagi tovarga almashtirishga",
+      "Almashtirish, tuzatish yoki pulni qaytarishni talab qilishga",
+      "Chek bo‘lsa ham hech narsa talab qila olmaydi"
+     ],
+     "answer": 2,
+     "explanation": "Iste’molchi almashtirish, bepul tuzatish, narxni kamaytirish yoki pulini qaytarishni talab qilishga haqli."
+    },
+    {
+     "id": "MS-HUQ-5-36",
+     "number": 36,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Davlat shakllari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 5-mavzu: Davlat shakllari",
+     "type": "open",
+     "text": "Oliy hokimiyat bir shaxs qo‘lida bo‘lib, odatda meros bo‘lib o‘tadigan boshqaruv shaklini yozing.",
+     "answer": [
+      "Monarxiya"
+     ],
+     "explanation": "Bu — monarxiya; respublikada oliy organlar muddatga saylanadi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-37",
+     "number": 37,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "Huquqiy munosabatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 10-mavzu: Huquqiy munosabatlar",
+     "type": "open",
+     "text": "Umumiy qoidaga ko‘ra to‘liq muomala layoqati necha yoshdan vujudga keladi?",
+     "answer": [
+      "18",
+      "18 yosh",
+      "18-yosh",
+      "o‘n sakkiz",
+      "o‘n sakkiz yosh",
+      "18 yoshdan",
+      "o‘n sakkiz yoshdan"
+     ],
+     "explanation": "To‘liq muomala layoqati 18 yoshdan.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-38",
+     "number": 38,
+     "section": "Davlat va huquq nazariyasi (asoslari)",
+     "topic": "O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 8-sinf, 17-mavzu: O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "type": "open",
+     "text": "Voyaga yetmaganlarga Jinoyat kodeksi bo‘yicha nechta asosiy jazo turi qo‘llanadi? Sonini yozing.",
+     "answer": [
+      "5",
+      "5 ta",
+      "5-ta",
+      "besh",
+      "besh ta",
+      "beshta",
+      "5 xil"
+     ],
+     "explanation": "Jarima, majburiy jamoat ishlari, axloq tuzatish ishlari, ozodlikni cheklash, ozodlikdan mahrum qilish.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-39",
+     "number": 39,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "O‘zbekiston Respublikasi Oliy Majlisi",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 21-mavzu: O‘zbekiston Respublikasi Oliy Majlisi",
+     "type": "open",
+     "text": "Parlament palatasi muddatidan oldin tarqatilsa, yangi saylov necha oy ichida o‘tkaziladi?",
+     "answer": [
+      "3",
+      "3 oy",
+      "3-oy",
+      "uch",
+      "uch oy",
+      "3 oy ichida",
+      "uch oy ichida"
+     ],
+     "explanation": "Yangi saylov 3 oy ichida o‘tkaziladi.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-40",
+     "number": 40,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 9-mavzu: Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "type": "open",
+     "text": "Mamlakat ichida fuqaroning shaxsini tasdiqlovchi asosiy hujjatni yozing.",
+     "answer": [
+      "ID-karta",
+      "ID karta",
+      "ID",
+      "Identifikatsiya ID-kartasi",
+      "Identifikatsiya kartasi"
+     ],
+     "explanation": "Mamlakat ichida — ID-karta, chet elga chiqishda — biometrik pasport.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-41",
+     "number": 41,
+     "section": "Konstitutsiyaviy huquq asoslari",
+     "topic": "BMT organlari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 23-mavzu: BMT organlari",
+     "type": "open",
+     "text": "BMT Xavfsizlik Kengashida nechta a’zo davlat bor? Sonini yozing.",
+     "answer": [
+      "15",
+      "15 ta",
+      "15-ta",
+      "o‘n besh",
+      "o‘n besh ta",
+      "o‘n beshta"
+     ],
+     "explanation": "15 a’zo: 5 doimiy va 10 nodoimiy.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-42",
+     "number": 42,
+     "section": "Huquq sohalari",
+     "topic": "Fuqarolik huquqi asoslari",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 10-sinf, 12-mavzu: Fuqarolik huquqi asoslari",
+     "type": "open",
+     "text": "O‘zbekiston Respublikasining Fuqarolik kodeksi qaysi yildan amal qiladi?",
+     "answer": [
+      "1997",
+      "1997-yil",
+      "1997 yil",
+      "1997-yilda",
+      "1997-yildan",
+      "1997 yildan"
+     ],
+     "explanation": "Fuqarolik kodeksi 1997-yil 1-martdan amalda.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-43",
+     "number": 43,
+     "section": "Huquq sohalari",
+     "topic": "Jinoyat-protsessual huquq",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 21-mavzu: Jinoyat-protsessual huquq",
+     "type": "open",
+     "text": "Ustidan ayblov hukmi chiqarilgan shaxs qanday ataladi?",
+     "answer": [
+      "Mahkum"
+     ],
+     "explanation": "Gumon qilinuvchi → ayblanuvchi → sudlanuvchi → mahkum.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-44",
+     "number": 44,
+     "section": "Huquq sohalari",
+     "topic": "Aholini ishga joylashtirish",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 11-sinf, 2-mavzu: Aholini ishga joylashtirish",
+     "type": "open",
+     "text": "Mehnat kodeksida ishga qabul qilishning umumiy yoshi necha yosh?",
+     "answer": [
+      "16",
+      "16 yosh",
+      "16-yosh",
+      "o‘n olti",
+      "o‘n olti yosh",
+      "16 yoshdan"
+     ],
+     "explanation": "Umumiy qoida — 16 yosh; o‘quvchi yengil ishga 15 yoshdan olinishi mumkin.",
+     "hint": "text"
+    },
+    {
+     "id": "MS-HUQ-5-45",
+     "number": 45,
+     "section": "Jazo turlari, atamalar va jadval",
+     "topic": "Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "weights": [
+      3
+     ],
+     "source": "Huquq, 9-sinf, 4-mavzu: Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "type": "open",
+     "text": "Davlatning ichki va tashqi ishlarda mustaqil va oliy hokimiyati qanday ataladi? Atamani yozing.",
+     "answer": [
+      "Suverenitet",
+      "Davlat suvereniteti"
+     ],
+     "explanation": "Bu — suverenitet.",
+     "hint": "text"
+    }
+   ]
+  }
+ ]
+}

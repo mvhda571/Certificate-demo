@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "What is payment in money called?",
+   "o": [
+    "Satisfaction",
+    "Compensation",
+    "Restitution",
+    "Retorsion"
+   ],
+   "a": 1,
+   "e": "Correct answer: Compensation.",
+   "t": 4
+  },
+  {
+   "q": "Which is a principle of peacekeeping?",
+   "o": [
+    "Seizing territory",
+    "Helping one side",
+    "Changing a regime",
+    "Consent of the parties"
+   ],
+   "a": 3,
+   "e": "Correct answer: Consent of the parties.",
+   "t": 5
+  },
+  {
+   "q": "What is the 1978 Vienna Convention about?",
+   "o": [
+    "Succession in respect of treaties",
+    "The ozone layer",
+    "Consular relations",
+    "Diplomatic relations"
+   ],
+   "a": 0,
+   "e": "Correct answer: Succession in respect of treaties.",
+   "t": 2
+  },
+  {
+   "q": "What is a reservation?",
+   "o": [
+    "Excluding the effect of a certain rule",
+    "Cancelling a treaty",
+    "Going to court",
+    "Admitting a new member"
+   ],
+   "a": 0,
+   "e": "Correct answer: Excluding the effect of a certain rule.",
+   "t": 3
+  },
+  {
+   "q": "Which article contains pacta sunt servanda?",
+   "o": [
+    "Article 26",
+    "Article 51",
+    "Article 2",
+    "Article 100"
+   ],
+   "a": 0,
+   "e": "Correct answer: Article 26.",
+   "t": 3
+  },
+  {
+   "q": "Recalling an ambassador for consultations is an example of what?",
+   "o": [
+    "Aggression",
+    "Retorsion",
+    "Intervention",
+    "Restitution"
+   ],
+   "a": 1,
+   "e": "Correct answer: Retorsion.",
+   "t": 4
+  },
+  {
+   "q": "What does “opinio juris” mean?",
+   "o": [
+    "A signature on a treaty",
+    "The opinion of a head of state",
+    "The belief that a practice is legally binding",
+    "An appeal against a judgment"
+   ],
+   "a": 2,
+   "e": "Correct answer: The belief that a practice is legally binding.",
+   "t": 1
+  },
+  {
+   "q": "What makes a treaty invalid?",
+   "o": [
+    "Long negotiations",
+    "Corruption of a representative",
+    "No signing ceremony",
+    "Two different languages of the text"
+   ],
+   "a": 1,
+   "e": "Correct answer: Corruption of a representative.",
+   "t": 3
+  },
+  {
+   "q": "What is the usual way for a state finally to accept an obligation?",
+   "o": [
+    "Agrément",
+    "Negotiation",
+    "A press conference",
+    "Ratification"
+   ],
+   "a": 3,
+   "e": "Correct answer: Ratification.",
+   "t": 3
+  },
+  {
+   "q": "What is needed for collective defence?",
+   "o": [
+    "A unanimous General Assembly vote",
+    "A request from the attacked state",
+    "Agrément",
+    "A referendum"
+   ],
+   "a": 1,
+   "e": "Correct answer: A request from the attacked state.",
+   "t": 5
+  },
+  {
+   "q": "In which year were the articles on state responsibility prepared?",
+   "o": [
+    "1969",
+    "2001",
+    "1945",
+    "1982"
+   ],
+   "a": 1,
+   "e": "Correct answer: 2001.",
+   "t": 4
+  },
+  {
+   "q": "When was the responsibility to protect adopted at a summit?",
+   "o": [
+    "1974",
+    "1945",
+    "2005",
+    "1986"
+   ],
+   "a": 2,
+   "e": "Correct answer: 2005.",
+   "t": 5
+  },
+  {
+   "q": "What place do court decisions have in Article 38?",
+   "o": [
+    "Not mentioned at all",
+    "The only source",
+    "A subsidiary means",
+    "The highest source"
+   ],
+   "a": 2,
+   "e": "Correct answer: A subsidiary means.",
+   "t": 1
+  },
+  {
+   "q": "When was the Vienna Convention on the Law of Treaties adopted?",
+   "o": [
+    "1961",
+    "1969",
+    "1963",
+    "1982"
+   ],
+   "a": 1,
+   "e": "Correct answer: 1969.",
+   "t": 3
+  },
+  {
+   "q": "Where is a treaty registered?",
+   "o": [
+    "With the UN Secretariat",
+    "With the Red Cross",
+    "With the International Criminal Court",
+    "With UNESCO"
+   ],
+   "a": 0,
+   "e": "Correct answer: With the UN Secretariat.",
+   "t": 3
+  },
+  {
+   "q": "Which crime is not covered by the responsibility to protect?",
+   "o": [
+    "Ethnic cleansing",
+    "Genocide",
+    "War crime",
+    "Smuggling"
+   ],
+   "a": 3,
+   "e": "Correct answer: Smuggling.",
+   "t": 5
+  },
+  {
+   "q": "In which year was the Montevideo Convention adopted?",
+   "o": [
+    "1933",
+    "1919",
+    "1945",
+    "1961"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1933.",
+   "t": 2
+  },
+  {
+   "q": "To whom is an erga omnes obligation owed?",
+   "o": [
+    "Only the two parties",
+    "The whole international community",
+    "Only a neighbouring state",
+    "Only the UN Secretariat"
+   ],
+   "a": 1,
+   "e": "Correct answer: The whole international community.",
+   "t": 1
+  },
+  {
+   "q": "What must a countermeasure be?",
+   "o": [
+    "Armed",
+    "Proportionate",
+    "Secret",
+    "Unlimited"
+   ],
+   "a": 1,
+   "e": "Correct answer: Proportionate.",
+   "t": 4
+  },
+  {
+   "q": "In which year was the Universal Declaration adopted?",
+   "o": [
+    "1945",
+    "1966",
+    "1948",
+    "1919"
+   ],
+   "a": 2,
+   "e": "Correct answer: 1948.",
+   "t": 1
+  }
+ ],
+ "final": [
+  {
+   "q": "The year of the judgment in the Tehran hostages case?",
+   "o": [
+    "1980",
+    "1949",
+    "2001",
+    "1969"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1980.",
+   "t": 10
+  },
+  {
+   "q": "Does necessity justify a breach of jus cogens?",
+   "o": [
+    "Only in peacetime",
+    "Yes, always",
+    "No",
+    "Only at sea"
+   ],
+   "a": 2,
+   "e": "Correct answer: No.",
+   "t": 4
+  },
+  {
+   "q": "How many miles does the exclusive economic zone extend?",
+   "o": [
+    "24",
+    "500",
+    "12",
+    "200"
+   ],
+   "a": 3,
+   "e": "Correct answer: 200.",
+   "t": 6
+  },
+  {
+   "q": "To whom do the high seas belong?",
+   "o": [
+    "To the nearest island",
+    "To the UN Secretariat",
+    "To the coastal state",
+    "To no state"
+   ],
+   "a": 3,
+   "e": "Correct answer: To no state.",
+   "t": 6
+  },
+  {
+   "q": "The year of the Outer Space Treaty?",
+   "o": [
+    "1944",
+    "1979",
+    "1967",
+    "1991"
+   ],
+   "a": 2,
+   "e": "Correct answer: 1967.",
+   "t": 7
+  },
+  {
+   "q": "Between which states was the Corfu Channel case?",
+   "o": [
+    "France and Turkey",
+    "Iran and the USA",
+    "The UK and Albania",
+    "Germany and the USA"
+   ],
+   "a": 2,
+   "e": "Correct answer: The UK and Albania.",
+   "t": 10
+  },
+  {
+   "q": "Whom does Geneva Convention IV protect?",
+   "o": [
+    "Journalists only",
+    "Prisoners of war",
+    "Ambassadors",
+    "Civilians"
+   ],
+   "a": 3,
+   "e": "Correct answer: Civilians.",
+   "t": 9
+  },
+  {
+   "q": "What is needed for a custom to arise besides practice?",
+   "o": [
+    "Accepting it as law",
+    "The consent of the UN Secretary-General",
+    "A written treaty",
+    "A referendum"
+   ],
+   "a": 0,
+   "e": "Correct answer: Accepting it as law.",
+   "t": 1
+  },
+  {
+   "q": "What usually counts as soft law?",
+   "o": [
+    "A binding Security Council decision",
+    "Jus cogens norms",
+    "Declarations and recommendations",
+    "A ratified treaty"
+   ],
+   "a": 2,
+   "e": "Correct answer: Declarations and recommendations.",
+   "t": 1
+  },
+  {
+   "q": "What right does a landlocked state have?",
+   "o": [
+    "A 200-mile zone",
+    "Having its own shelf",
+    "Access to the sea and freedom of transit",
+    "Seizing a neighbouring port"
+   ],
+   "a": 2,
+   "e": "Correct answer: Access to the sea and freedom of transit.",
+   "t": 6
+  },
+  {
+   "q": "To whom does humanitarian law apply?",
+   "o": [
+    "To all parties to the conflict",
+    "Only to the attacker",
+    "Only to UN members",
+    "Only to the winner"
+   ],
+   "a": 0,
+   "e": "Correct answer: To all parties to the conflict.",
+   "t": 9
+  },
+  {
+   "q": "In which year was the Montevideo Convention adopted?",
+   "o": [
+    "1933",
+    "1919",
+    "1945",
+    "1961"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1933.",
+   "t": 2
+  },
+  {
+   "q": "What does Article 27 forbid?",
+   "o": [
+    "Making a reservation",
+    "Using domestic law as an excuse",
+    "Ratification",
+    "Negotiation"
+   ],
+   "a": 1,
+   "e": "Correct answer: Using domestic law as an excuse.",
+   "t": 3
+  },
+  {
+   "q": "When was the Vienna Convention on the Law of Treaties adopted?",
+   "o": [
+    "1961",
+    "1969",
+    "1963",
+    "1982"
+   ],
+   "a": 1,
+   "e": "Correct answer: 1969.",
+   "t": 3
+  },
+  {
+   "q": "Where is the European Court of Human Rights?",
+   "o": [
+    "Luxembourg",
+    "Brussels",
+    "Strasbourg",
+    "Vienna"
+   ],
+   "a": 2,
+   "e": "Correct answer: Strasbourg.",
+   "t": 8
+  },
+  {
+   "q": "What is a state's immunity in commercial activity?",
+   "o": [
+    "It does not change",
+    "It is limited",
+    "It is absolute",
+    "It grows stronger"
+   ],
+   "a": 1,
+   "e": "Correct answer: It is limited.",
+   "t": 2
+  },
+  {
+   "q": "To whom is self-defence reported at once?",
+   "o": [
+    "To the Trusteeship Council",
+    "To UNESCO",
+    "To the Security Council",
+    "To the International Criminal Court"
+   ],
+   "a": 2,
+   "e": "Correct answer: To the Security Council.",
+   "t": 5
+  },
+  {
+   "q": "Whom is CEDAW for?",
+   "o": [
+    "Women's rights",
+    "Migrant workers",
+    "Children's rights",
+    "Refugees"
+   ],
+   "a": 0,
+   "e": "Correct answer: Women's rights.",
+   "t": 8
+  },
+  {
+   "q": "Which article contains the right of self-defence?",
+   "o": [
+    "51",
+    "39",
+    "2",
+    "108"
+   ],
+   "a": 0,
+   "e": "Correct answer: 51.",
+   "t": 5
+  },
+  {
+   "q": "Who elects the judges?",
+   "o": [
+    "The Secretary-General",
+    "ECOSOC",
+    "The General Assembly and the Security Council",
+    "The government of the Netherlands"
+   ],
+   "a": 2,
+   "e": "Correct answer: The General Assembly and the Security Council.",
+   "t": 10
+  },
+  {
+   "q": "When does a state become a subject under the constitutive theory?",
+   "o": [
+    "When it holds elections",
+    "When it adopts a flag",
+    "When it has a population",
+    "When others recognise it"
+   ],
+   "a": 3,
+   "e": "Correct answer: When others recognise it.",
+   "t": 2
+  },
+  {
+   "q": "To whom is an erga omnes obligation owed?",
+   "o": [
+    "Only the two parties",
+    "The whole international community",
+    "Only a neighbouring state",
+    "Only the UN Secretariat"
+   ],
+   "a": 1,
+   "e": "Correct answer: The whole international community.",
+   "t": 1
+  },
+  {
+   "q": "When was the Rome Statute adopted?",
+   "o": [
+    "1993",
+    "1949",
+    "2002",
+    "1998"
+   ],
+   "a": 3,
+   "e": "Correct answer: 1998.",
+   "t": 9
+  },
+  {
+   "q": "When were the Nuremberg trials?",
+   "o": [
+    "1945–1946",
+    "1918–1919",
+    "1993–1994",
+    "1961–1962"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1945–1946.",
+   "t": 9
+  },
+  {
+   "q": "What is a state entitled to on the continental shelf?",
+   "o": [
+    "Stopping all ships",
+    "The riches of the seabed",
+    "Granting nationality",
+    "The airspace"
+   ],
+   "a": 1,
+   "e": "Correct answer: The riches of the seabed.",
+   "t": 6
+  },
+  {
+   "q": "What is required for a dispute to be heard?",
+   "o": [
+    "The Secretary-General's signature",
+    "A public survey",
+    "Waiting three years",
+    "The consent of the states"
+   ],
+   "a": 3,
+   "e": "Correct answer: The consent of the states.",
+   "t": 10
+  },
+  {
+   "q": "What is the 1978 Vienna Convention about?",
+   "o": [
+    "Succession in respect of treaties",
+    "The ozone layer",
+    "Consular relations",
+    "Diplomatic relations"
+   ],
+   "a": 0,
+   "e": "Correct answer: Succession in respect of treaties.",
+   "t": 2
+  },
+  {
+   "q": "When was the Human Rights Council created?",
+   "o": [
+    "1966",
+    "2006",
+    "1945",
+    "1993"
+   ],
+   "a": 1,
+   "e": "Correct answer: 2006.",
+   "t": 8
+  },
+  {
+   "q": "Which is not one of the Montevideo criteria?",
+   "o": [
+    "A government",
+    "A defined territory",
+    "A permanent population",
+    "UN membership"
+   ],
+   "a": 3,
+   "e": "Correct answer: UN membership.",
+   "t": 2
+  },
+  {
+   "q": "What does de facto recognition mean?",
+   "o": [
+    "Refusing recognition",
+    "Temporary and cautious recognition",
+    "Declaring war",
+    "Official and full recognition"
+   ],
+   "a": 1,
+   "e": "Correct answer: Temporary and cautious recognition.",
+   "t": 2
+  }
+ ]
+}

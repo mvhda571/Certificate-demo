@@ -1,0 +1,900 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Kundalik rasmiy yozishmada eng ko‘p nima ishlatiladi?",
+    "o": [
+     "Shaxsiy nota",
+     "Ultimatum",
+     "Ochiq xat",
+     "Verbal nota"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Verbal nota."
+   },
+   {
+    "q": "Shaxsiy nota qanday yoziladi?",
+    "o": [
+     "Faqat raqamlar bilan",
+     "She’r shaklida",
+     "Birinchi shaxsda, imzo bilan",
+     "Uchinchi shaxsda, imzosiz"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Birinchi shaxsda, imzo bilan."
+   },
+   {
+    "q": "Aide-mémoire nima uchun beriladi?",
+    "o": [
+     "Suhbatdagi fikrni yozma qoldirish uchun",
+     "Urush e’lon qilish uchun",
+     "Elchini tayinlash uchun",
+     "Viza berish uchun"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Suhbatdagi fikrni yozma qoldirish uchun."
+   },
+   {
+    "q": "Qaysi hujjat sarlavhasiz va imzosiz bo‘ladi?",
+    "o": [
+     "Non-paper",
+     "Shaxsiy nota",
+     "Ishonch yorlig‘i",
+     "Shartnoma"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Non-paper."
+   },
+   {
+    "q": "Kommyunike kimga mo‘ljallangan?",
+    "o": [
+     "Faqat bojxonaga",
+     "Faqat elchiga",
+     "Faqat sudga",
+     "Ommaga"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Ommaga."
+   },
+   {
+    "q": "Demarsh nima?",
+    "o": [
+     "Bayram ziyofati",
+     "Tarjima turi",
+     "Rasmiy murojaat yoki norozilik harakati",
+     "Dengiz atamasi"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Rasmiy murojaat yoki norozilik harakati."
+   },
+   {
+    "q": "Verbal nota qanday tasdiqlanadi?",
+    "o": [
+     "Barmoq izi bilan",
+     "Muhr va paraf bilan",
+     "Tasdiqlanmaydi",
+     "Elchining to‘liq imzosi shart"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Muhr va paraf bilan."
+   },
+   {
+    "q": "Masala tarixi va dalillar batafsil yoziladigan hujjat?",
+    "o": [
+     "Memorandum",
+     "Tashrif qog‘ozi",
+     "Paraf",
+     "Taklifnoma"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Memorandum."
+   },
+   {
+    "q": "G‘oyani ehtiyotkor sinash uchun nima mos?",
+    "o": [
+     "Non-paper",
+     "Ultimatum",
+     "Kommyunike",
+     "Ratifikatsiya yorlig‘i"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Non-paper."
+   },
+   {
+    "q": "Hujjat rasmiyligi oshsa, nima bo‘ladi?",
+    "o": [
+     "Ortga qaytish qiyinlashadi",
+     "Muddat bekor bo‘ladi",
+     "Tarjima kerak bo‘lmaydi",
+     "Ma’nosi yo‘qoladi"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Ortga qaytish qiyinlashadi."
+   }
+  ],
+  "2": [
+   {
+    "q": "Verbal nota qanday boshlanadi?",
+    "o": [
+     "Hazil bilan",
+     "Savol bilan",
+     "Hurmat bildirish formulasi bilan",
+     "Talab bilan"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Hurmat bildirish formulasi bilan."
+   },
+   {
+    "q": "“Talab qilamiz” o‘rniga nima yoziladi?",
+    "o": [
+     "“Majbursiz”",
+     "“Buyuramiz”",
+     "“Kutmaymiz”",
+     "“So‘raydi” yoki “umid bildiradi”"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: “So‘raydi” yoki “umid bildiradi”."
+   },
+   {
+    "q": "Notaning oxirida nima turadi?",
+    "o": [
+     "Rasm",
+     "Narx",
+     "Shahar, sana, muhr va paraf",
+     "Telefon raqamlari ro‘yxati"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Shahar, sana, muhr va paraf."
+   },
+   {
+    "q": "Nota mazmuni qanday bo‘lishi kerak?",
+    "o": [
+     "Kinoyali",
+     "Juda uzun",
+     "Hissiy",
+     "Aniq va xolis"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Aniq va xolis."
+   },
+   {
+    "q": "Norozilik notasida iliq so‘zlar kamayishi nimani bildiradi?",
+    "o": [
+     "Signal: norozilik darajasini",
+     "Shoshilishni",
+     "Xatoni",
+     "Tarjima kamchiligini"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Signal: norozilik darajasini."
+   },
+   {
+    "q": "Verbal nota kim nomidan yoziladi?",
+    "o": [
+     "Shaxsan “men” deb",
+     "Muassasa nomidan",
+     "Jurnalist nomidan",
+     "Tarjimon nomidan"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Muassasa nomidan."
+   },
+   {
+    "q": "Raqam va sana nega kerak?",
+    "o": [
+     "Soliq uchun",
+     "Hujjatni qayd qilish va topish uchun",
+     "Kerak emas",
+     "Bezak uchun"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Hujjatni qayd qilish va topish uchun."
+   },
+   {
+    "q": "“Bu bema’ni” iborasining diplomatik shakli?",
+    "o": [
+     "“Kulgili taklif”",
+     "“Siz adashdingiz”",
+     "“Javob yo‘q”",
+     "“Bu fikrga qo‘shila olmaydi”"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: “Bu fikrga qo‘shila olmaydi”."
+   },
+   {
+    "q": "Bir notada bir nechta masala yozilsa, nima xavf bor?",
+    "o": [
+     "Nota tez bajariladi",
+     "Hurmat oshadi",
+     "Javob chalkash bo‘ladi",
+     "Hech narsa"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Javob chalkash bo‘ladi."
+   },
+   {
+    "q": "Yakuniy formulaning vazifasi?",
+    "o": [
+     "Hurmatni takror izhor etish",
+     "Yangi talab qo‘yish",
+     "Muddatni bekor qilish",
+     "Pul so‘rash"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Hurmatni takror izhor etish."
+   }
+  ],
+  "3": [
+   {
+    "q": "Ma’lumotnomaning birinchi qismi?",
+    "o": [
+     "Ilova",
+     "Adabiyotlar ro‘yxati",
+     "Xulosa",
+     "Tavsiya"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Xulosa."
+   },
+   {
+    "q": "Qaysi gap fakt?",
+    "o": [
+     "“Bitim 5-martda imzolandi”",
+     "“Bu yomon qaror”",
+     "“U xafa bo‘lgandir”",
+     "“Bitim, balki, foydasizdir”"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: “Bitim 5-martda imzolandi”."
+   },
+   {
+    "q": "Tavsiyada nechta variant bo‘lgani yaxshi?",
+    "o": [
+     "Umuman bo‘lmasin",
+     "Kamida ikkita",
+     "O‘ttizta",
+     "Faqat bitta"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Kamida ikkita."
+   },
+   {
+    "q": "Manbani baholashda birinchi savol?",
+    "o": [
+     "Qaysi shriftda?",
+     "Matn necha bet?",
+     "Kim aytdi va nimadan manfaatdor?",
+     "Rasm bormi?"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Kim aytdi va nimadan manfaatdor?."
+   },
+   {
+    "q": "Mustaqil ikkinchi manba nima uchun kerak?",
+    "o": [
+     "Matnni uzaytirish uchun",
+     "Ma’lumotni tasdiqlash uchun",
+     "Bezak uchun",
+     "Kerak emas"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Ma’lumotni tasdiqlash uchun."
+   },
+   {
+    "q": "Suhbat yozuvida shaxsiy xulosa qanday beriladi?",
+    "o": [
+     "Berilmaydi",
+     "Suhbatdosh gapi sifatida",
+     "Alohida ajratib",
+     "Yashirib"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Alohida ajratib."
+   },
+   {
+    "q": "“Biz uchun ma’nosi” qismi nimani ko‘rsatadi?",
+    "o": [
+     "Ob-havoni",
+     "Tarjimani",
+     "Muallif tarjimayi holini",
+     "Voqeaning davlatimizga ta’sirini"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Voqeaning davlatimizga ta’sirini."
+   },
+   {
+    "q": "Tasdiqlanmagan xabar qanday yoziladi?",
+    "o": [
+     "Umuman manbasiz",
+     "Katta harflarda",
+     "Fakt sifatida",
+     "“Matbuot yozishicha” deb belgilanadi"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: “Matbuot yozishicha” deb belgilanadi."
+   },
+   {
+    "q": "Rahbar uchun matn qanday bo‘lishi kerak?",
+    "o": [
+     "Qisqa va xulosali",
+     "Imkon qadar uzun",
+     "Faqat raqamlardan iborat",
+     "Faqat jadvalsiz"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Qisqa va xulosali."
+   },
+   {
+    "q": "Tahlil qismi qaysi savolga javob beradi?",
+    "o": [
+     "Necha bet?",
+     "Qachon bo‘ldi?",
+     "Nega bo‘ldi?",
+     "Kim tarjima qildi?"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Nega bo‘ldi?."
+   }
+  ],
+  "4": [
+   {
+    "q": "Elchilar kattaligi nimaga bog‘liq?",
+    "o": [
+     "Davlat boyligiga",
+     "Davlat aholisiga",
+     "Yoshiga",
+     "Ishga kirishgan sana va vaqtga"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Ishga kirishgan sana va vaqtga."
+   },
+   {
+    "q": "Bayroqlar qanday osiladi?",
+    "o": [
+     "Istalgancha",
+     "Bir xil o‘lchamda va balandlikda",
+     "Boy davlatniki balandroq",
+     "Mezbonniki ikki baravar katta"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Bir xil o‘lchamda va balandlikda."
+   },
+   {
+    "q": "Eng yuqori darajadagi tashrif?",
+    "o": [
+     "Tranzit",
+     "Norasmiy",
+     "Davlat tashrifi",
+     "Ishchi tashrif"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Davlat tashrifi."
+   },
+   {
+    "q": "Duayen bo‘lish nima bilan bog‘liq?",
+    "o": [
+     "Til bilishi bilan",
+     "Eng uzoq ishlab kelishi bilan",
+     "Eng yosh bo‘lishi bilan",
+     "Saylov bilan"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Eng uzoq ishlab kelishi bilan."
+   },
+   {
+    "q": "Mehmon ovqati bo‘yicha oldindan nima so‘raladi?",
+    "o": [
+     "Siyosiy qarashi",
+     "Pasport raqami",
+     "Diniy va tibbiy cheklovlar",
+     "Oylik maoshi"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Diniy va tibbiy cheklovlar."
+   },
+   {
+    "q": "Dress code qayerdan bilinadi?",
+    "o": [
+     "Taklifnomadan",
+     "Ob-havodan",
+     "Gazetadan",
+     "Hech qayerdan"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Taklifnomadan."
+   },
+   {
+    "q": "Protokol xatosining xavfi?",
+    "o": [
+     "Soliq oshadi",
+     "Siyosiy signal deb tushunilishi mumkin",
+     "Xavfi yo‘q",
+     "Viza bekor bo‘ladi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Siyosiy signal deb tushunilishi mumkin."
+   },
+   {
+    "q": "Sovg‘a qanday tanlanadi?",
+    "o": [
+     "Eng qimmati",
+     "Ramzli, qimmat bo‘lmagan",
+     "Naqd pul",
+     "Mavzusiz"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Ramzli, qimmat bo‘lmagan."
+   },
+   {
+    "q": "Mezbon odatini qayerdan aniqlash to‘g‘ri?",
+    "o": [
+     "Protokol bo‘limidan so‘rab",
+     "Taxmin qilib",
+     "Kinodan",
+     "Hazildan"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Protokol bo‘limidan so‘rab."
+   },
+   {
+    "q": "Muzokarada delegatsiya rahbari odatda qayerda?",
+    "o": [
+     "Eng chetda",
+     "Markazda",
+     "Eshik yonida",
+     "Alohida xonada"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Markazda."
+   }
+  ],
+  "5": [
+   {
+    "q": "BATNA nimani bildiradi?",
+    "o": [
+     "Shartnoma muqovasini",
+     "Kelishuvsiz eng yaxshi muqobilni",
+     "Birinchi taklifni",
+     "Tarjimon xatosini"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Kelishuvsiz eng yaxshi muqobilni."
+   },
+   {
+    "q": "“Yo‘l haqi 30 foiz bo‘lsin” — bu nima?",
+    "o": [
+     "Manfaat",
+     "Pozitsiya",
+     "Mezon",
+     "BATNA"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Pozitsiya."
+   },
+   {
+    "q": "“Getting to Yes” mualliflari?",
+    "o": [
+     "Kissinjer va Nikson",
+     "Fisher va Yuri",
+     "Morgentau va Uolts",
+     "Metternix va Talleyran"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Fisher va Yuri."
+   },
+   {
+    "q": "Xolis mezonga misol?",
+    "o": [
+     "Kayfiyat",
+     "Ovoz balandligi",
+     "Bozor narxi",
+     "Delegatsiya soni"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Bozor narxi."
+   },
+   {
+    "q": "Vositachi nima qiladi?",
+    "o": [
+     "Bir tarafni himoya qiladi",
+     "Majburiy qaror chiqaradi",
+     "Kelishishga yordam beradi",
+     "Jazo beradi"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Kelishishga yordam beradi."
+   },
+   {
+    "q": "Yon berganda nima qilish kerak?",
+    "o": [
+     "Evaziga nimadir so‘rash",
+     "Sir tutish",
+     "Uzr so‘rash",
+     "Darhol yana yon berish"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Evaziga nimadir so‘rash."
+   },
+   {
+    "q": "Kvadrat qavs nimani bildiradi?",
+    "o": [
+     "Sir ekanini",
+     "Matn hali kelishilmaganini",
+     "Tarjimani",
+     "Matn tasdiqlanganini"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Matn hali kelishilmaganini."
+   },
+   {
+    "q": "Muzokaraning eng muhim bosqichi?",
+    "o": [
+     "Xayrlashish",
+     "Suratga tushish",
+     "Tayyorgarlik",
+     "Ziyofat"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Tayyorgarlik."
+   },
+   {
+    "q": "Eshitganini takrorlab aniqlash nima uchun?",
+    "o": [
+     "To‘g‘ri tushunganini tekshirish uchun",
+     "Masxara qilish uchun",
+     "Mavzuni yopish uchun",
+     "Vaqt cho‘zish uchun"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: To‘g‘ri tushunganini tekshirish uchun."
+   },
+   {
+    "q": "Hakam vositachidan nimasi bilan farq qiladi?",
+    "o": [
+     "Tarjima qiladi",
+     "Qaror chiqaradi",
+     "Jim o‘tiradi",
+     "Taklif bermaydi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Qaror chiqaradi."
+   }
+  ],
+  "6": [
+   {
+    "q": "MUN nima?",
+    "o": [
+     "Sport musobaqasi",
+     "Haqiqiy tashkilot",
+     "BMT majlisining o‘quv modeli",
+     "Viza turi"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: BMT majlisining o‘quv modeli."
+   },
+   {
+    "q": "Muqaddima nimani tushuntiradi?",
+    "o": [
+     "Rezolyutsiya nega yozilganini",
+     "Byudjet jadvalini",
+     "Ovozlar sonini",
+     "Mualliflar manzilini"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Rezolyutsiya nega yozilganini."
+   },
+   {
+    "q": "Qaysi so‘z amaliy bandni boshlaydi?",
+    "o": [
+     "Eslab",
+     "Chaqiradi",
+     "Tashvish bildirib",
+     "Ta’kidlab"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Chaqiradi."
+   },
+   {
+    "q": "Delegat qanday gapiradi?",
+    "o": [
+     "Jurnalist sifatida",
+     "Faqat “men” deb",
+     "Boshqa davlat nomidan",
+     "“O‘zbekiston delegatsiyasi” nomidan"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: “O‘zbekiston delegatsiyasi” nomidan."
+   },
+   {
+    "q": "Yaxshi delegat belgisi?",
+    "o": [
+     "Hammani gapirtirmaslik",
+     "Eng baland ovoz",
+     "Ko‘pchilikni loyiha atrofida birlashtirish",
+     "Kun tartibini buzish"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Ko‘pchilikni loyiha atrofida birlashtirish."
+   },
+   {
+    "q": "Nutq qolipida birinchi nima keladi?",
+    "o": [
+     "Muammo",
+     "Chaqiriq",
+     "Xayrlashish",
+     "Tarjimayi hol"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Muammo."
+   },
+   {
+    "q": "Tuzatishlar qachon kiritiladi?",
+    "o": [
+     "Kun tartibidan oldin",
+     "Ovozdan keyin",
+     "Loyiha tayyor bo‘lgach, ovozdan oldin",
+     "Hech qachon"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Loyiha tayyor bo‘lgach, ovozdan oldin."
+   },
+   {
+    "q": "Tayyorgarlikda birinchi nima o‘rganiladi?",
+    "o": [
+     "Bayroq narxi",
+     "Berilgan davlatning pozitsiyasi",
+     "Boshqa delegatlarning ismi",
+     "Mehmonxona menyusi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Berilgan davlatning pozitsiyasi."
+   },
+   {
+    "q": "Nutqda taklif qanday bo‘lishi kerak?",
+    "o": [
+     "Kulgili",
+     "Yashirin",
+     "Aniq",
+     "Juda umumiy"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Aniq."
+   },
+   {
+    "q": "“Tavsiya qiladi” so‘zi qaysi qismda ishlatiladi?",
+    "o": [
+     "Amaliy qismda",
+     "Muqaddimada",
+     "Imzoda",
+     "Sarlavhada"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Amaliy qismda."
+   }
+  ],
+  "7": [
+   {
+    "q": "Suhbatdan oldin nechta asosiy xabar tayyorlash tavsiya qilinadi?",
+    "o": [
+     "30",
+     "15",
+     "0",
+     "3"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: 3."
+   },
+   {
+    "q": "“Off the record” nimani bildiradi?",
+    "o": [
+     "E’lon qilinmaydi",
+     "Ism bilan e’lon qilinadi",
+     "Jonli efir",
+     "Yozma hisobot"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: E’lon qilinmaydi."
+   },
+   {
+    "q": "Shartlar qachon kelishiladi?",
+    "o": [
+     "Hech qachon",
+     "Bir oydan keyin",
+     "Gapirishdan oldin",
+     "Maqola chiqqach"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Gapirishdan oldin."
+   },
+   {
+    "q": "Inqirozda matbuotdan oldin kimga xabar beriladi?",
+    "o": [
+     "Reklama agentligiga",
+     "Hech kimga",
+     "Jabrlanganlar oilasiga",
+     "Raqib jamoaga"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Jabrlanganlar oilasiga."
+   },
+   {
+    "q": "“Izoh yo‘q” iborasining kamchiligi?",
+    "o": [
+     "Juda uzun",
+     "Tarjima qilinmaydi",
+     "Nimadir yashirilgandek eshitiladi",
+     "Kamchiligi yo‘q"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Nimadir yashirilgandek eshitiladi."
+   },
+   {
+    "q": "Bilmagan savolga eng to‘g‘ri javob?",
+    "o": [
+     "Taxmin aytish",
+     "Mavzuni kulgiga olish",
+     "“Aniqlab, xabar beraman”",
+     "Jurnalistni ayblash"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: “Aniqlab, xabar beraman”."
+   },
+   {
+    "q": "Ko‘prik iborasi nimaga kerak?",
+    "o": [
+     "Tarjimonni almashtirishga",
+     "Asosiy xabarga qaytishga",
+     "Suhbatni to‘xtatishga",
+     "Vaqtni o‘tkazishga"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Asosiy xabarga qaytishga."
+   },
+   {
+    "q": "Inqirozda birinchi qadam?",
+    "o": [
+     "Kutish",
+     "Post yozish",
+     "Faktni tekshirish",
+     "Ayblov e’lon qilish"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Faktni tekshirish."
+   },
+   {
+    "q": "Rasmiy sahifadagi matn qanday bo‘ladi?",
+    "o": [
+     "Hissiy va shoshilinch",
+     "Kinoyali",
+     "Manbasiz",
+     "Qisqa va tekshirilgan"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Qisqa va tekshirilgan."
+   },
+   {
+    "q": "“On the record” nimani bildiradi?",
+    "o": [
+     "So‘z sir tutiladi",
+     "So‘zni ism bilan keltirish mumkin",
+     "Hujjat yo‘qoladi",
+     "Faqat musiqa yoziladi"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: So‘zni ism bilan keltirish mumkin."
+   }
+  ],
+  "8": [
+   {
+    "q": "“Letter of credence” nima?",
+    "o": [
+     "Viza",
+     "Ishonch yorlig‘i",
+     "Chaqiruv yorlig‘i",
+     "Verbal nota"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Ishonch yorlig‘i."
+   },
+   {
+    "q": "“Treaty” so‘zining tarjimasi?",
+    "o": [
+     "Elchi",
+     "Vositachi",
+     "Kun tartibi",
+     "Shartnoma"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Shartnoma."
+   },
+   {
+    "q": "“Shall” shartnomada nimani bildiradi?",
+    "o": [
+     "Savolni",
+     "Tavsiyani",
+     "Shubhani",
+     "Majburiyatni"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Majburiyatni."
+   },
+   {
+    "q": "“Оговорка” ingliz tilida qanday?",
+    "o": [
+     "Agenda",
+     "Recall",
+     "Reservation",
+     "Ratification"
+    ],
+    "a": 2,
+    "e": "To‘g‘ri javob: Reservation."
+   },
+   {
+    "q": "“Повестка дня” o‘zbekcha nima?",
+    "o": [
+     "Kun tartibi",
+     "Chaqiruv yorlig‘i",
+     "Kelishuv",
+     "Bayonot"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Kun tartibi."
+   },
+   {
+    "q": "“Mediation” nima?",
+    "o": [
+     "O‘rtacha son",
+     "Vositachilik",
+     "Tafakkur",
+     "Tibbiyot"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: Vositachilik."
+   },
+   {
+    "q": "“Exequatur” kimga beriladi?",
+    "o": [
+     "Jurnalistga",
+     "Sudyaga",
+     "Elchiga",
+     "Konsullik muassasasi boshlig‘iga"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Konsullik muassasasi boshlig‘iga."
+   },
+   {
+    "q": "“Take note of” nimani bildiradi?",
+    "o": [
+     "Imzolashni",
+     "E’tiborga olishni",
+     "To‘liq ma’qullashni",
+     "Rad etishni"
+    ],
+    "a": 1,
+    "e": "To‘g‘ri javob: E’tiborga olishni."
+   },
+   {
+    "q": "Elchi yo‘qligida uning o‘rnida ishlovchi shaxs inglizcha qanday ataladi?",
+    "o": [
+     "Honorary consul",
+     "Observer",
+     "Rapporteur",
+     "Chargé d’affaires ad interim"
+    ],
+    "a": 3,
+    "e": "To‘g‘ri javob: Chargé d’affaires ad interim."
+   },
+   {
+    "q": "“Ceasefire” ruscha qanday?",
+    "o": [
+     "Прекращение огня",
+     "Посредничество",
+     "Поддержание мира",
+     "Соглашение"
+    ],
+    "a": 0,
+    "e": "To‘g‘ri javob: Прекращение огня."
+   }
+  ]
+ }
+}

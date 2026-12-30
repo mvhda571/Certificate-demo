@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "The year of the current law on international treaties?",
+   "o": [
+    "2023",
+    "1992",
+    "1995",
+    "2019"
+   ],
+   "a": 3,
+   "e": "Correct answer: 2019.",
+   "t": 3
+  },
+  {
+   "q": "What has supreme legal force throughout the territory?",
+   "o": [
+    "The Constitution",
+    "An embassy note",
+    "A ministry order",
+    "A government decision"
+   ],
+   "a": 0,
+   "e": "Correct answer: The Constitution.",
+   "t": 1
+  },
+  {
+   "q": "Which article covers forming alliances and leaving them?",
+   "o": [
+    "18",
+    "55",
+    "109",
+    "15"
+   ],
+   "a": 0,
+   "e": "Correct answer: 18.",
+   "t": 1
+  },
+  {
+   "q": "What does a consul give if a passport is lost abroad?",
+   "o": [
+    "A new nationality",
+    "A temporary document for return",
+    "Nothing",
+    "A passport of the host state"
+   ],
+   "a": 1,
+   "e": "Correct answer: A temporary document for return.",
+   "t": 3
+  },
+  {
+   "q": "What kind of foreign policy does Article 18 describe?",
+   "o": [
+    "Peace-loving",
+    "Aggressive",
+    "With neutral status",
+    "Isolated"
+   ],
+   "a": 0,
+   "e": "Correct answer: Peace-loving.",
+   "t": 1
+  },
+  {
+   "q": "What can a consul not do?",
+   "o": [
+    "A notarial act",
+    "A civil registry entry",
+    "Overturn a judgment of a host state court",
+    "Visit a detained citizen"
+   ],
+   "a": 2,
+   "e": "Correct answer: Overturn a judgment of a host state court.",
+   "t": 3
+  },
+  {
+   "q": "Which law approved the Consular Statute?",
+   "o": [
+    "ZRU-330",
+    "ZRU-517",
+    "ZRU-683",
+    "ZRU-518"
+   ],
+   "a": 1,
+   "e": "Correct answer: ZRU-517.",
+   "t": 3
+  },
+  {
+   "q": "Whom does the state's care in Article 23 concern?",
+   "o": [
+    "Ambassadors' children",
+    "Compatriots living abroad",
+    "Foreign investors",
+    "Tourists"
+   ],
+   "a": 1,
+   "e": "Correct answer: Compatriots living abroad.",
+   "t": 1
+  },
+  {
+   "q": "Who decides whether a treaty agrees with the Constitution?",
+   "o": [
+    "The Ministry of Justice",
+    "The Constitutional Court",
+    "The Accounts Chamber",
+    "The Supreme Court"
+   ],
+   "a": 1,
+   "e": "Correct answer: The Constitutional Court.",
+   "t": 2
+  },
+  {
+   "q": "What is denunciation?",
+   "o": [
+    "Translating a treaty",
+    "Appointing an ambassador",
+    "Leaving a treaty",
+    "Cancelling a visa"
+   ],
+   "a": 2,
+   "e": "Correct answer: Leaving a treaty.",
+   "t": 2
+  },
+  {
+   "q": "When was the embassy to China?",
+   "o": [
+    "1526–1530",
+    "1403–1406",
+    "1419–1422",
+    "1442–1445"
+   ],
+   "a": 2,
+   "e": "Correct answer: 1419–1422.",
+   "t": 4
+  },
+  {
+   "q": "To whom does a foreign ambassador present the letter?",
+   "o": [
+    "To the Prime Minister",
+    "To the chairperson of the Senate",
+    "To the President",
+    "To the mayor of Tashkent"
+   ],
+   "a": 2,
+   "e": "Correct answer: To the President.",
+   "t": 2
+  },
+  {
+   "q": "Who ratifies an international treaty?",
+   "o": [
+    "The Ministry of Foreign Affairs",
+    "The Supreme Court",
+    "The Cabinet of Ministers",
+    "The chambers of the Oliy Majlis"
+   ],
+   "a": 3,
+   "e": "Correct answer: The chambers of the Oliy Majlis.",
+   "t": 2
+  },
+  {
+   "q": "How is a return document given to a victim of human trafficking?",
+   "o": [
+    "Without charging a fee",
+    "It is not given",
+    "With a double fee",
+    "Only by a court decision"
+   ],
+   "a": 0,
+   "e": "Correct answer: Without charging a fee.",
+   "t": 3
+  },
+  {
+   "q": "Which journey did Ghiyath al-Din Naqqash record?",
+   "o": [
+    "The embassy to China",
+    "A pilgrimage to Mecca",
+    "A journey to Moscow",
+    "A campaign in India"
+   ],
+   "a": 0,
+   "e": "Correct answer: The embassy to China.",
+   "t": 4
+  },
+  {
+   "q": "How many articles are in the Consular Statute?",
+   "o": [
+    "41",
+    "53",
+    "79",
+    "111"
+   ],
+   "a": 0,
+   "e": "Correct answer: 41.",
+   "t": 3
+  },
+  {
+   "q": "At which stage is agrément requested?",
+   "o": [
+    "After the letter is presented",
+    "After the ambassador returns",
+    "A year later",
+    "Before the ambassador is sent"
+   ],
+   "a": 3,
+   "e": "Correct answer: Before the ambassador is sent.",
+   "t": 2
+  },
+  {
+   "q": "What merit did these envoys share?",
+   "o": [
+    "All were military men",
+    "All were merchants",
+    "All travelled in the same year",
+    "They left a written report"
+   ],
+   "a": 3,
+   "e": "Correct answer: They left a written report.",
+   "t": 4
+  },
+  {
+   "q": "Which king sent Clavijo?",
+   "o": [
+    "Ferdinand II",
+    "Charles VI",
+    "Henry IV",
+    "Enrique III"
+   ],
+   "a": 3,
+   "e": "Correct answer: Enrique III.",
+   "t": 4
+  },
+  {
+   "q": "Who appoints Uzbekistan's ambassador under the Constitution?",
+   "o": [
+    "The minister of foreign affairs",
+    "The Senate",
+    "The Prime Minister",
+    "The Legislative Chamber"
+   ],
+   "a": 1,
+   "e": "Correct answer: The Senate.",
+   "t": 2
+  }
+ ],
+ "final": [
+  {
+   "q": "Which state joined the SCO in 2024?",
+   "o": [
+    "Belarus",
+    "Afghanistan",
+    "Mongolia",
+    "Turkey"
+   ],
+   "a": 0,
+   "e": "Correct answer: Belarus.",
+   "t": 5
+  },
+  {
+   "q": "Which article defines the relation of an international treaty to a law?",
+   "o": [
+    "18",
+    "15",
+    "23",
+    "95"
+   ],
+   "a": 1,
+   "e": "Correct answer: 15.",
+   "t": 1
+  },
+  {
+   "q": "In which city is the Trans-Afghan railway planned to end?",
+   "o": [
+    "In Peshawar",
+    "In Baku",
+    "In Kashgar",
+    "In Tehran"
+   ],
+   "a": 0,
+   "e": "Correct answer: In Peshawar.",
+   "t": 7
+  },
+  {
+   "q": "Which article covers forming alliances and leaving them?",
+   "o": [
+    "18",
+    "55",
+    "109",
+    "15"
+   ],
+   "a": 0,
+   "e": "Correct answer: 18.",
+   "t": 1
+  },
+  {
+   "q": "Who is the “1” in C5+1?",
+   "o": [
+    "India",
+    "The USA",
+    "China",
+    "Turkey"
+   ],
+   "a": 1,
+   "e": "Correct answer: The USA.",
+   "t": 6
+  },
+  {
+   "q": "Where was Abd al-Razzaq Samarqandi sent as an envoy?",
+   "o": [
+    "To China",
+    "To India",
+    "To Egypt",
+    "To France"
+   ],
+   "a": 1,
+   "e": "Correct answer: To India.",
+   "t": 4
+  },
+  {
+   "q": "In which year did the Consultative Meetings begin?",
+   "o": [
+    "2012",
+    "2021",
+    "2018",
+    "2006"
+   ],
+   "a": 2,
+   "e": "Correct answer: 2018.",
+   "t": 6
+  },
+  {
+   "q": "When was the embassy to China?",
+   "o": [
+    "1526–1530",
+    "1403–1406",
+    "1419–1422",
+    "1442–1445"
+   ],
+   "a": 2,
+   "e": "Correct answer: 1419–1422.",
+   "t": 4
+  },
+  {
+   "q": "Who appoints Uzbekistan's ambassador under the Constitution?",
+   "o": [
+    "The minister of foreign affairs",
+    "The Senate",
+    "The Prime Minister",
+    "The Legislative Chamber"
+   ],
+   "a": 1,
+   "e": "Correct answer: The Senate.",
+   "t": 2
+  },
+  {
+   "q": "What is taken into account when joining an alliance?",
+   "o": [
+    "The interests, well-being and security of the people",
+    "Only the size of the territory",
+    "Only the volume of trade",
+    "Only the closeness of languages"
+   ],
+   "a": 0,
+   "e": "Correct answer: The interests, well-being and security of the people.",
+   "t": 1
+  },
+  {
+   "q": "What else does the Senate do with ambassadors?",
+   "o": [
+    "It issues visas to them",
+    "It tries them",
+    "It gives them an exequatur",
+    "It hears their reports"
+   ],
+   "a": 3,
+   "e": "Correct answer: It hears their reports.",
+   "t": 2
+  },
+  {
+   "q": "Where was the new agreement with the European Union signed?",
+   "o": [
+    "In Brussels",
+    "In Paris",
+    "In Geneva",
+    "In Tashkent"
+   ],
+   "a": 0,
+   "e": "Correct answer: In Brussels.",
+   "t": 8
+  },
+  {
+   "q": "What is a transboundary river?",
+   "o": [
+    "A river that flows only along a border",
+    "A river that does not reach the sea",
+    "An artificial canal",
+    "A river that flows through several states"
+   ],
+   "a": 3,
+   "e": "Correct answer: A river that flows through several states.",
+   "t": 7
+  },
+  {
+   "q": "Which journey did Ghiyath al-Din Naqqash record?",
+   "o": [
+    "The embassy to China",
+    "A pilgrimage to Mecca",
+    "A journey to Moscow",
+    "A campaign in India"
+   ],
+   "a": 0,
+   "e": "Correct answer: The embassy to China.",
+   "t": 4
+  },
+  {
+   "q": "What was the main proposal in Temur's letter of 1402?",
+   "o": [
+    "Free movement of merchants",
+    "Forcing a military alliance",
+    "A single language",
+    "Dividing territory"
+   ],
+   "a": 0,
+   "e": "Correct answer: Free movement of merchants.",
+   "t": 4
+  },
+  {
+   "q": "When did Uzbekistan join the UN?",
+   "o": [
+    "1 September 1991",
+    "8 December 1992",
+    "24 October 1993",
+    "2 March 1992"
+   ],
+   "a": 3,
+   "e": "Correct answer: 2 March 1992.",
+   "t": 5
+  },
+  {
+   "q": "What does the head of a post need from the host state in order to work?",
+   "o": [
+    "Ratification",
+    "A note of agrément",
+    "Nationality",
+    "An exequatur"
+   ],
+   "a": 3,
+   "e": "Correct answer: An exequatur.",
+   "t": 3
+  },
+  {
+   "q": "To whom does a foreign ambassador present the letter?",
+   "o": [
+    "To the Prime Minister",
+    "To the chairperson of the Senate",
+    "To the President",
+    "To the mayor of Tashkent"
+   ],
+   "a": 2,
+   "e": "Correct answer: To the President.",
+   "t": 2
+  },
+  {
+   "q": "Where was the third meeting held?",
+   "o": [
+    "In Cholpon-Ata",
+    "In Awaza",
+    "In Tashkent",
+    "In Bishkek"
+   ],
+   "a": 1,
+   "e": "Correct answer: In Awaza.",
+   "t": 6
+  },
+  {
+   "q": "When did Uzbekistan apply to the WTO?",
+   "o": [
+    "1994",
+    "2015",
+    "2023",
+    "2001"
+   ],
+   "a": 0,
+   "e": "Correct answer: 1994.",
+   "t": 8
+  },
+  {
+   "q": "When was independence declared?",
+   "o": [
+    "2 March 1992",
+    "26 December 1991",
+    "31 August 1991",
+    "20 June 1990"
+   ],
+   "a": 2,
+   "e": "Correct answer: 31 August 1991.",
+   "t": 5
+  },
+  {
+   "q": "In which city is the humanitarian cargo centre?",
+   "o": [
+    "In Nukus",
+    "In Termez",
+    "In Khiva",
+    "In Andijan"
+   ],
+   "a": 1,
+   "e": "Correct answer: In Termez.",
+   "t": 7
+  },
+  {
+   "q": "Where was the agreement of five states on water resources signed?",
+   "o": [
+    "In Nukus",
+    "In Almaty",
+    "In Geneva",
+    "In Moscow"
+   ],
+   "a": 1,
+   "e": "Correct answer: In Almaty.",
+   "t": 7
+  },
+  {
+   "q": "Which law approved the Consular Statute?",
+   "o": [
+    "ZRU-330",
+    "ZRU-517",
+    "ZRU-683",
+    "ZRU-518"
+   ],
+   "a": 1,
+   "e": "Correct answer: ZRU-517.",
+   "t": 3
+  },
+  {
+   "q": "The year of the current law on international treaties?",
+   "o": [
+    "2023",
+    "1992",
+    "1995",
+    "2019"
+   ],
+   "a": 3,
+   "e": "Correct answer: 2019.",
+   "t": 3
+  },
+  {
+   "q": "What is this direction for Uzbekistan?",
+   "o": [
+    "A priority",
+    "Closed",
+    "Secondary",
+    "Temporary"
+   ],
+   "a": 0,
+   "e": "Correct answer: A priority.",
+   "t": 6
+  },
+  {
+   "q": "Why is Clavijo's work important today?",
+   "o": [
+    "A sea chart",
+    "A collection of Chinese laws",
+    "A dictionary of English",
+    "A source on Samarkand in Temur's time"
+   ],
+   "a": 3,
+   "e": "Correct answer: A source on Samarkand in Temur's time.",
+   "t": 4
+  },
+  {
+   "q": "Where was the seventh meeting of 2025 held?",
+   "o": [
+    "In Astana",
+    "In Dushanbe",
+    "In Tashkent",
+    "In Awaza"
+   ],
+   "a": 2,
+   "e": "Correct answer: In Tashkent.",
+   "t": 6
+  },
+  {
+   "q": "From which process did the OSCE grow?",
+   "o": [
+    "From the Bandung Conference",
+    "From Bretton Woods",
+    "From the Congress of Vienna",
+    "From the Helsinki process"
+   ],
+   "a": 3,
+   "e": "Correct answer: From the Helsinki process.",
+   "t": 5
+  },
+  {
+   "q": "What is denunciation?",
+   "o": [
+    "Translating a treaty",
+    "Appointing an ambassador",
+    "Leaving a treaty",
+    "Cancelling a visa"
+   ],
+   "a": 2,
+   "e": "Correct answer: Leaving a treaty.",
+   "t": 2
+  }
+ ]
+}

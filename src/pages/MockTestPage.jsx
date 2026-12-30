@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { HiArrowRight } from 'react-icons/hi'
 import { useTestStore } from '../store/useTestStore'
-import { apiErrorText } from '../utils/apiErrors'
+import { ContentStatus } from '../components/ContentStatus'
 import { examSubjects } from '../data/examSubjects'
 import { fetchJson } from '../utils/fetchJson'
 import { ExamProctorModals, useExamProctor } from '../hooks/useExamProctor'
@@ -21,6 +21,7 @@ const MOCK_SUBJECTS = [
   { id: 'biologiya', total: 43, minutes: 180, notes: ['closed', 'science'] },
   { id: 'tarix', total: 45, minutes: 90, notes: ['closed', 'ab', 'tarix'] },
   { id: 'ona-tili', total: 45, minutes: 180, notes: ['closed', 'onaTili'] },
+  { id: 'huquq', total: 45, minutes: 90, notes: ['huquq'] },
 ]
 
 export function MockTestPage() {
@@ -32,6 +33,7 @@ export function MockTestPage() {
   const [subject, setSubject] = useState(null)
   const [variants, setVariants] = useState(null)
   const [error, setError] = useState('')
+  const [attempt, setAttempt] = useState(0)
   const [exam, setExam] = useState(null)
   const proctor = useExamProctor(() => setExam(null))
   const completeTest = useTestStore(state => state.completeTest)
@@ -42,9 +44,9 @@ export function MockTestPage() {
   useEffect(() => {
     if (!subject) return undefined
     let alive = true
-    fetchJson(`/api/tests/mock?subject=${subject.id}`).then(data => { if (alive) setVariants(data.variants) }, failure => { if (alive) { setVariants([]); setError(failure.message) } })
+    fetchJson(`/api/tests/mock?subject=${subject.id}`).then(data => { if (alive) setVariants(data.variants) }, failure => { if (alive) { setError(failure.message) } })
     return () => { alive = false }
-  }, [subject])
+  }, [subject, attempt])
 
   const startVariant = variant => proctor.askStart(() => setExam({ key: Date.now(), variant, start: { source: 'mock', subject: subject.id, variant: variant.id } }))
   const finished = result => { void proctor.finishExam(); completeTest(attemptFromResult(result, { variantId: exam.variant.id })) }
@@ -52,7 +54,6 @@ export function MockTestPage() {
     setVariants(null); setError(''); setSubject(MOCK_SUBJECTS.find(item => item.id === draft.start.subject)); setView('variants')
     proctor.askStart(() => setExam({ key: Date.now(), variant: { id: draft.start.variant }, start: draft.start }))
   }
-  const errorBox = error && <p role="alert" className="rounded-2xl border border-red-200 bg-red-50 p-4 text-sm font-semibold text-red-700 dark:bg-red-500/10 dark:text-red-200">{apiErrorText(error)}</p>
 
   const drafts = exam ? [] : listDrafts(userId).filter(draft => draft.start.source === 'mock' && MOCK_SUBJECTS.some(item => item.id === draft.start.subject))
 
@@ -73,9 +74,9 @@ export function MockTestPage() {
     <ExamProctorModals proctor={proctor}/>
     <button onClick={() => setView('subjects')} className="btn-secondary">← {t('mock.backSubjects')}</button>
     <section className="hero-panel"><p className="eyebrow text-blue-600">{t(`mock.subjects.${subject.id}`)} · {t('mock.size', { count: subject.total, minutes: subject.minutes })}</p><h1 className="page-title">{t('mock.chooseVariant')}</h1><p className="mt-3 text-sm text-slate-500">{subject.notes.map(note => t(`ui.mockNote.${note}`)).join(' ')} {t('mock.approx')}</p></section>
-    {errorBox}
-    {!variants?.length ? <div role="status" className="card-panel p-8 text-center"><p className="font-bold">{variants == null ? t('mock.loading') : t('mock.empty')}</p></div>
-      : <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{variants.map(variant => <button key={variant.id} onClick={() => startVariant(variant)} className="card-panel p-6 text-left transition hover:-translate-y-1 hover:border-blue-400"><b className="text-lg">{variant.label}</b><p className="mt-2 text-sm text-slate-500">{t('mock.size', { count: variant.count, minutes: subject.minutes })}</p><span className="btn-primary mt-5">{t('mock.start')}</span></button>)}</div>}
+    {error ? <section className="card-panel p-6"><ContentStatus error={error} retry={() => { setError(''); setVariants(null); setAttempt(value => value + 1) }}/></section>
+      : !variants?.length ? <div role="status" className="card-panel p-8 text-center"><p className="font-bold">{variants == null ? t('mock.loading') : t('mock.empty')}</p></div>
+      : <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{variants.map(variant => <button key={variant.id} onClick={() => startVariant(variant)} className="card-panel p-6 text-left transition hover:-translate-y-1 hover:border-blue-400"><b className="text-lg">{t('mock.variant', { id: variant.id })}</b><p className="mt-2 text-sm text-slate-500">{t('mock.size', { count: variant.count, minutes: subject.minutes })}</p><span className="btn-primary mt-5">{t('mock.start')}</span></button>)}</div>}
     {exam && <ServerExam key={exam.key} start={exam.start} subtitle={`${t(`mock.subjects.${subject.id}`)} · ${t('mock.format')}`} onFinished={finished} onClose={() => setExam(null)} onExit={proctor.confirmExit} onRetry={() => startVariant(exam.variant)}/>}
   </div>
 }
