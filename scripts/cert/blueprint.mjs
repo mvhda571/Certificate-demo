@@ -15,10 +15,11 @@ import { onaTili as lateOnaTili } from './late-ona-tili.mjs';
 import { tarix as lateTarix } from './late-tarix.mjs';
 import { paper as tarix1 } from './papers/tarix-1.mjs';
 import { paper as onaTili1 } from './papers/ona-tili-1.mjs';
+import { papers as huquq } from './papers/huquq.mjs';
 import { rng, Retry } from './kit.mjs';
 
 // Qo'lda yozilgan original variantlar: tartib raqami bo'yicha generator variantining o'rnini egallaydi (1-variant → birinchisi).
-export const PAPERS = { tarix: [tarix1], 'ona-tili': [onaTili1] };
+export const PAPERS = { tarix: [tarix1], 'ona-tili': [onaTili1], huquq };
 
 // Bo'limlar: [oxirgi topshiriq raqami, nomi] ketma-ketligi.
 const ranges = (list) => (n) => list.find(([last]) => n <= last)[1];
@@ -39,6 +40,8 @@ const evenWeights = (n, item) => (item.type === 'essay' ? [] : item.type === 'op
 // Tarix ballari rasmiy spetsifikatsiyadan: siyosiy 70,2; ijtimoiy-iqtisodiy 12,7; moslashtirish 6,6; madaniyat 10,5 — jami 100.
 const T13 = new Set([1, 3, 12, 14, 21, 24, 25, 28, 29, 32]); const T32 = new Set([5, 6, 11, 13, 16, 19, 20, 37, 38, 39]);
 const historyWeights = (n) => (n >= 36 ? (T32.has(n) ? [1.5, 1.7] : [1.1, 1.1]) : [T13.has(n) ? 1.3 : T32.has(n) ? 3.2 : 2.2]);
+// Huquq ballari e'lon qilinmagan (faqat Rasch modeli aytilgan): yopiq 35 × 2 + ochiq 10 × 3 = 100.
+const lawWeights = (n) => [n >= 36 ? 3 : 2];
 // Kimyo va biologiya: 40 ta test 75 ball, uchta yozma ish 75 ball.
 const scienceWeights = (n, item) => (item.type === 'written' ? item.points : [1.875]);
 
@@ -46,6 +49,7 @@ const M = { num: 'Sonlar va amallar', alg: 'Algebraik shakl almashtirishlar', eq
 const P = { mech: 'Mexanika', mol: 'Molekulyar fizika va termodinamika', el: 'Elektr va magnetizm', opt: 'Optika va nisbiylik nazariyasi', q: 'Kvant, atom va yadro fizikasi', logic: 'Mantiqiy va moslashtirish topshiriqlari' };
 const K = { gen: 'Umumiy kimyo', inorg: 'Anorganik kimyo', org: 'Organik kimyo', an: 'Kimyoviy tahlil', match: 'Moslashtirish topshiriqlari' };
 const H = { pol: 'Siyosiy tarix', eco: 'Ijtimoiy-iqtisodiy tarix', cult: 'Madaniy tarix', match: 'Moslashtirish topshiriqlari' };
+const L = { theory: 'Davlat va huquq nazariyasi (asoslari)', con: 'Konstitutsiyaviy huquq asoslari', law: 'Huquq sohalari', term: 'Jazo turlari, atamalar va jadval' };
 
 export const SUBJECTS = {
   matematika: { prefix: 'MATH', variants: 26, templates: templatesOf(algebra, geometry), weights: mathWeights, section: ranges([[2, M.num], [13, M.alg], [19, M.eq], [21, M.fn], [23, M.an], [30, M.geo], [32, M.data], [35, M.geo], [37, M.eq], [38, M.fn], [40, M.an], [44, M.geo], [45, M.data]]) },
@@ -54,12 +58,14 @@ export const SUBJECTS = {
   biologiya: { prefix: 'BIO', variants: 23, templates: withMore(templatesOf(biologiya), science.biologiya), weights: scienceWeights, section: ranges([[1, 'Biologiya fani'], [11, 'Hujayra, genetika, seleksiya va biotexnologiya'], [12, 'Organizmlar sistematikasi'], [19, 'O‘simliklar va hayvonlar'], [23, 'Odam va uning salomatligi'], [28, 'Populyatsiya va tur'], [32, 'Ekosistema va biosfera'], [35, 'Moslashtirish topshiriqlari'], [40, 'Qisqa javobli topshiriqlar'], [43, 'Yozma ish']]) },
   tarix: { prefix: 'TAR', variants: 23, templates: withMore(templatesOf(tarix), moreTarix), weights: historyWeights, section: ranges([[20, H.pol], [26, H.eco], [32, H.cult], [35, H.match], [44, H.pol], [45, H.eco]]) },
   'ona-tili': { prefix: 'ONA', variants: 23, templates: withMoreAfter3(templatesOf(onaTili), moreOnaTili), weights: evenWeights, section: ranges([[12, 'Ona tili'], [17, 'Adabiyot'], [32, 'O‘qish savodxonligi'], [35, 'Moslashtirish topshiriqlari'], [44, 'Lingvistik va badiiy tahlil'], [45, 'Esse']]) },
+  // Hamma varianti qo'lda yozilgan, qolip yo'q. Ulush spetsifikatsiyadagi 16 mazmun kodi bo'yicha: 11 + 14 + 17 + 3.
+  huquq: { prefix: 'HUQ', variants: huquq.length, templates: {}, weights: lawWeights, section: ranges([[8, L.theory], [18, L.con], [30, L.law], [32, L.term], [33, L.con], [35, L.law], [38, L.theory], [41, L.con], [44, L.law], [45, L.term]]) },
 };
 // Ikkinchi to'lqin (2026-12-24): shu raqamdan keyingi variantlar. Oldingi variantlar o'zgarmaydi.
 // O'rinda 10 ta va undan ko'p yangi qolip bo'lsa, faqat yangilari; kam bo'lsa, yangilari eskilari bilan aralash; bo'lmasa, eskilari ishlatiladi.
 export const LATE = {
   matematika: { after: 16, more: late.matematika }, fizika: { after: 14, more: late.fizika }, kimyo: { after: 14, more: late.kimyo },
-  biologiya: { after: 13, more: late.biologiya }, tarix: { after: 13, more: lateTarix }, 'ona-tili': { after: 13, more: lateOnaTili },
+  biologiya: { after: 13, more: late.biologiya }, tarix: { after: 13, more: lateTarix }, 'ona-tili': { after: 13, more: lateOnaTili }, huquq: { after: 0, more: {} },
 };
 export const templatesFor = (subject, slot, v) => {
   const base = SUBJECTS[subject].templates[slot]; const { after, more } = LATE[subject]; const extra = more[slot] || [];
@@ -90,7 +96,7 @@ const hintOf = (subject, item) => (item.type !== 'open' && item.type !== 'writte
 // Qo'lda yozilgan variantni saqlanadigan ko'rinishga o'tkazadi.
 const fromPaper = (subject, { idPrefix, items }, id) => {
   const { weights, section } = SUBJECTS[subject];
-  return { id, questions: items.map(({ chk, src, topic, ...item }, i) => {
+  return { id, questions: items.map(({ chk, src, at, topic, ...item }, i) => {
     if (!chk.length || verify({ chk }).length) throw new Error(`javob tekshiruvdan o'tmadi: ${idPrefix}-${i + 1}`);
     return { id: `${idPrefix}-${i + 1}`, number: i + 1, section: section(i + 1), topic, weights: weights(i + 1, item), ...item, ...hintOf(subject, item) };
   }) };

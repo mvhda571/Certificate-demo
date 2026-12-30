@@ -18,7 +18,7 @@ const SITE = 'https://certificate-academy.uz';
 const PER_TOPIC = 5;
 const MIN_PER_TOPIC = 3;
 const LETTERS = 'ABCDEF';
-const NAMES = { matematika: 'Matematika', 'ona-tili': 'Ona tili va adabiyot', tarix: 'Tarix', fizika: 'Fizika', kimyo: 'Kimyo', biologiya: 'Biologiya' };
+const NAMES = { matematika: 'Matematika', 'ona-tili': 'Ona tili va adabiyot', tarix: 'Tarix', fizika: 'Fizika', kimyo: 'Kimyo', biologiya: 'Biologiya', huquq: 'Huquq' };
 const ADMIN = '<a href="https://t.me/Certificate_academy_admin">@Certificate_academy_admin</a>';
 const EMAIL = '<a href="mailto:certificate.academy.uz@gmail.com">certificate.academy.uz@gmail.com</a>';
 
@@ -150,7 +150,7 @@ export function questionPages() {
     });
   }
   pages['/savollar'] = page({
-    path: '/savollar', title: 'Milliy sertifikat namuna savollari: 6 fan, javoblari bilan', description: 'Matematika, ona tili va adabiyot, tarix, fizika, kimyo va biologiyadan milliy sertifikat formatidagi bepul namuna savollar.',
+    path: '/savollar', title: 'Milliy sertifikat namuna savollari: 7 fan, javoblari bilan', description: 'Matematika, ona tili va adabiyot, tarix, fizika, kimyo, biologiya va huquqdan milliy sertifikat formatidagi bepul namuna savollar.',
     body: `<h1>Milliy sertifikat namuna savollari</h1><p>Fanni tanlang. Savollar bepul, har birining javobi va izohi bor.</p><ul class="links">${DEMO_SUBJECTS.map((id) => `<li><a href="/savollar/${id}"><b>${NAMES[id]}</b></a></li>`).join('')}</ul>${CTA}`,
   });
   return pages;

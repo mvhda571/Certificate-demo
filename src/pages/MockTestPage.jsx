@@ -21,6 +21,7 @@ const MOCK_SUBJECTS = [
   { id: 'biologiya', total: 43, minutes: 180, notes: ['closed', 'science'] },
   { id: 'tarix', total: 45, minutes: 90, notes: ['closed', 'ab', 'tarix'] },
   { id: 'ona-tili', total: 45, minutes: 180, notes: ['closed', 'onaTili'] },
+  { id: 'huquq', total: 45, minutes: 90, notes: ['huquq'] },
 ]
 
 export function MockTestPage() {

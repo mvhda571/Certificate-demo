@@ -1,6 +1,6 @@
 # Milliy sertifikat: test tuzilmasi va mavzular
 
-Variantlar soni (2026-12-25): matematika 26, fizika 24, kimyo 24, biologiya 23, tarix 23, ona tili 23. Oxirgi 10 tasi `late-*.mjs` qoliplaridan (`blueprint.mjs` `LATE`). Quyidagi jadvallarda qo‘shimcha qoliplar (`more-science.mjs`, `more-tarix.mjs`, `more-ona-tili.mjs`, `more-ona-tili-matn.mjs`) mavzulari to‘liq ko‘rsatilmagan.
+Variantlar soni (2026-12-30): matematika 26, fizika 24, kimyo 24, biologiya 23, tarix 23, ona tili 23, huquq 5. Oxirgi 10 tasi `late-*.mjs` qoliplaridan (`blueprint.mjs` `LATE`). Quyidagi jadvallarda qo‘shimcha qoliplar (`more-science.mjs`, `more-tarix.mjs`, `more-ona-tili.mjs`, `more-ona-tili-matn.mjs`) mavzulari to‘liq ko‘rsatilmagan.
 
 ## Matematika (tayyor)
 
@@ -315,3 +315,25 @@ Hamma variant original savollardan. O'tgan imtihonlarning sanali 5 ta varianti 2
 | 43 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Qofiya va radif; Badiiy san’atlar |
 | 44 | Lingvistik va badiiy tahlil | Yozma (a, b) | 1.5 + 1.5 | Mumtoz she’r janrlari; Jahon adabiyoti |
 | 45 | Esse | Esse | — | Esse |
+
+## Huquq (tayyor)
+
+Manba: rasmiy «Huquqshunoslik fanidan milliy test tizimi uchun test varianti tafsiloti» (PDF): https://api-portal.gov.uz/uploads/165/2026/11/17/3b10f62b-456a-3cd1-17c6-1b535340a062_media_.pdf (2026-12-30 da ko‘rilgan). 45 topshiriq, 90 daqiqa, esse yo‘q, natija Rasch modeli bilan hisoblanadi.
+
+PDF nimani aytadi: 1–32 yopiq (Y-1), 33–35 vaziyatli yopiq (Y-2, moslashtirish emas), 36–45 qisqa javobli ochiq (O); uch bo‘lim va 16 mazmun kodi (1.1–1.4, 2.1–2.5, 3.1–3.6, 4.1).
+PDF nimani aytmaydi: har bo‘limga nechta topshiriq tushishi va topshiriq ballari. Shuning uchun ulush mazmun kodlari soniga proporsional olindi (45 × 4/16, 5/16, 6/16, 1/16 → 11, 14, 17, 3), ballar taxminiy: yopiq 2, ochiq 3, jami 100.
+
+| № | Bo‘lim | Tur | Ball | Mazmun kodlari |
+|---|---|---|---|---|
+| 1–8 | Davlat va huquq nazariyasi (asoslari) | Yopiq (A–D) | 2 | 1.1–1.4, har biridan 2 ta |
+| 9–18 | Konstitutsiyaviy huquq asoslari | Yopiq (A–D) | 2 | 2.1–2.5, har biridan 2 ta |
+| 19–30 | Huquq sohalari | Yopiq (A–D) | 2 | 3.1–3.6, har biridan 2 ta |
+| 31–32 | Jazo turlari, atamalar va jadval | Yopiq (A–D) | 2 | 4.1; 31 — jadval yoki diagramma |
+| 33 | Konstitutsiyaviy huquq asoslari | Vaziyatli (A–D) | 2 | 2.1–2.5 |
+| 34–35 | Huquq sohalari | Vaziyatli (A–D) | 2 | 3.1–3.6 |
+| 36–38 | Davlat va huquq nazariyasi (asoslari) | Qisqa javob | 3 | 1.1–1.4 |
+| 39–41 | Konstitutsiyaviy huquq asoslari | Qisqa javob | 3 | 2.1–2.5 |
+| 42–44 | Huquq sohalari | Qisqa javob | 3 | 3.1–3.6 |
+| 45 | Jazo turlari, atamalar va jadval | Qisqa javob | 3 | 4.1 |
+
+5 variantning hammasi qo‘lda yozilgan: `scripts/cert/papers/huquq.mjs`. Har savolda `source` (mavzu yoki modda) saqlanadi; `test/cert.test.mjs` savolning kalit so‘zlari shu mavzuning bitta satrida borligini tekshiradi. Manba faqat 8–11-sinf huquq konspekti va Konstitutsiya: PDF ro‘yxatidagi boshqa qonunlar (notariat, DXX, Adliya vazirligi va hokazo) konspektda yo‘qligi uchun savollarga kirmagan.

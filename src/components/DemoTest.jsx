@@ -6,7 +6,7 @@ import { fetchJson } from '../utils/fetchJson'
 import { MathText } from './MathText'
 import { SingleQuestion } from './ServerExam'
 
-const SUBJECTS = [['matematika', 'matematika'], ['ona-tili', 'ona-tili-adabiyot'], ['tarix', 'tarix'], ['fizika', 'fizika'], ['kimyo', 'kimyo'], ['biologiya', 'biologiya']]
+const SUBJECTS = [['matematika', 'matematika'], ['ona-tili', 'ona-tili-adabiyot'], ['tarix', 'tarix'], ['fizika', 'fizika'], ['kimyo', 'kimyo'], ['biologiya', 'biologiya'], ['huquq', 'huquq']]
 
 // Landing'dan: ro'yxatdan o'tmasdan 5 ta savol. Javoblarni server tekshiradi, natija saqlanmaydi.
 export function DemoTest({ onStart, onBack }) {

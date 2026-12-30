@@ -7,6 +7,7 @@ import kimyo from './cert/kimyo.json' with { type: 'json' };
 import biologiya from './cert/biologiya.json' with { type: 'json' };
 import tarix from './cert/tarix.json' with { type: 'json' };
 import onaTili from './cert/ona-tili.json' with { type: 'json' };
+import huquq from './cert/huquq.json' with { type: 'json' };
 import { MOCK_FORMATS } from './examFormats.mjs';
 
 // Admin qarorlari bazadan yuklanadi va audit holatidan ustun turadi (approved / needs_review / rejected).
@@ -17,7 +18,7 @@ export function setAdminDecisions(rows) {
 }
 
 // Milliy sertifikat variantlari (scripts/build-cert.mjs quradi).
-const CERT = { matematika, fizika, kimyo, biologiya, tarix, 'ona-tili': onaTili };
+const CERT = { matematika, fizika, kimyo, biologiya, tarix, 'ona-tili': onaTili, huquq };
 
 export function questionStatus(id) {
   return adminDecisions.get(id) || review.questions[id]?.status || 'approved';

@@ -2,7 +2,7 @@
 // Har doim shu 5 ta savol chiqadi, shuning uchun qolgan pullik savollar ochilib qolmaydi.
 import { listMockVariants, mockVariantQuestions } from './questionBank.mjs';
 
-export const DEMO_SUBJECTS = ['matematika', 'ona-tili', 'tarix', 'fizika', 'kimyo', 'biologiya'];
+export const DEMO_SUBJECTS = ['matematika', 'ona-tili', 'tarix', 'fizika', 'kimyo', 'biologiya', 'huquq'];
 export const DEMO_COUNT = 5;
 
 export function demoQuestions(subject) {

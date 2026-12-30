@@ -7,7 +7,7 @@ import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
 import { GRADE_THRESHOLDS } from '../src/utils/examResult.js';
 import { handleTutorRequest } from '../server/tutor/handler.mjs';
 
-const NAMES = { matematika: 'matematika', fizika: 'fizika', kimyo: 'kimyo', biologiya: 'biologiya', tarix: 'tarix', 'ona-tili': 'ona tili va adabiyot' };
+const NAMES = { matematika: 'matematika', fizika: 'fizika', kimyo: 'kimyo', biologiya: 'biologiya', tarix: 'tarix', 'ona-tili': 'ona tili va adabiyot', huquq: 'huquq' };
 const number = (n) => new RegExp(`(^|[^\\d.,])${n}(?![\\d]|[.,]\\d)`);
 const word = (pattern) => new RegExp(pattern, 'iu');
 const exam = (q, all, none = []) => ({ group: 'exam', q, all, none });
