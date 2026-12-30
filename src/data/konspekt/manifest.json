@@ -9766,6 +9766,602 @@
     }
    ]
   },
+  "pro-jinoyat": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Jinoyat kodeksining vazifalari va prinsiplari: 1–10-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 11,
+     "ru": {
+      "title": "Задачи и принципы Уголовного кодекса: статьи 1–10"
+     },
+     "en": {
+      "title": "Objectives and principles of the Criminal Code: Articles 1–10"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Kodeksning amal qilish doirasi: 11–13-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 3,
+     "ru": {
+      "title": "Пределы действия Кодекса: статьи 11–13"
+     },
+     "en": {
+      "title": "Scope of application of the Code: Articles 11–13"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Jinoyat: 14–16-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 5,
+     "ru": {
+      "title": "Преступление: статьи 14–16"
+     },
+     "en": {
+      "title": "Crime: Articles 14–16"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Javobgarlikka tortilishi lozim bo‘lgan shaxslar: 17–19-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 6,
+     "ru": {
+      "title": "Лица, подлежащие ответственности: статьи 17–19"
+     },
+     "en": {
+      "title": "Persons subject to liability: Articles 17–19"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Ayb: 20–24-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 5,
+     "ru": {
+      "title": "Вина: статьи 20–24"
+     },
+     "en": {
+      "title": "Guilt: Articles 20–24"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Tamom bo‘lmagan jinoyat: 25–26-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 2,
+     "ru": {
+      "title": "Неоконченное преступление: статьи 25–26"
+     },
+     "en": {
+      "title": "Incomplete crime: Articles 25–26"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Jinoyatda ishtirokchilik: 27–31-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 5,
+     "ru": {
+      "title": "Соучастие в преступлении: статьи 27–31"
+     },
+     "en": {
+      "title": "Complicity in a crime: Articles 27–31"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Bir qancha jinoyat sodir etish: 32–34-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 4,
+     "ru": {
+      "title": "Совершение нескольких преступлений: статьи 32–34"
+     },
+     "en": {
+      "title": "Commission of several crimes: Articles 32–34"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Qilmishning jinoiyligini istisno qiladigan holatlar tushunchasi va turlari: 35–41¹-moddalar",
+     "section": "Qilmishning jinoiyligini istisno qiladigan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Понятие и виды обстоятельств, исключающих преступность деяния: статьи 35–41¹"
+     },
+     "en": {
+      "title": "Concept and types of circumstances excluding the criminality of an act: Articles 35–41¹"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Jazo tushunchasi, maqsadlari va turlari: 42–52-moddalar",
+     "section": "Jazo va uni tayinlash",
+     "cards": 18,
+     "ru": {
+      "title": "Понятие, цели и виды наказания: статьи 42–52"
+     },
+     "en": {
+      "title": "Concept, purposes and types of punishment: Articles 42–52"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Jazo tayinlash: 54–63-moddalar",
+     "section": "Jazo va uni tayinlash",
+     "cards": 12,
+     "ru": {
+      "title": "Назначение наказания: статьи 54–63"
+     },
+     "en": {
+      "title": "Imposition of punishment: Articles 54–63"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Javobgarlikdan ozod qilishning turlari: 64–68-moddalar",
+     "section": "Javobgarlikdan va jazodan ozod qilish",
+     "cards": 7,
+     "ru": {
+      "title": "Виды освобождения от ответственности: статьи 64–68"
+     },
+     "en": {
+      "title": "Types of release from liability: Articles 64–68"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Jazodan ozod qilishning turlari: 69–76-moddalar",
+     "section": "Javobgarlikdan va jazodan ozod qilish",
+     "cards": 13,
+     "ru": {
+      "title": "Виды освобождения от наказания: статьи 69–76"
+     },
+     "en": {
+      "title": "Types of release from punishment: Articles 69–76"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Sudlanganlik: 77–80-moddalar",
+     "section": "Javobgarlikdan va jazodan ozod qilish",
+     "cards": 4,
+     "ru": {
+      "title": "Судимость: статьи 77–80"
+     },
+     "en": {
+      "title": "Criminal record: Articles 77–80"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Jazo va uni tayinlash: 81–86-moddalar",
+     "section": "Voyaga yetmaganlar javobgarligining xususiyatlari",
+     "cards": 13,
+     "ru": {
+      "title": "Наказание и его назначение: статьи 81–86"
+     },
+     "en": {
+      "title": "Punishment and its imposition: Articles 81–86"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Javobgarlikdan yoki jazodan ozod qilish: 87–90-moddalar",
+     "section": "Voyaga yetmaganlar javobgarligining xususiyatlari",
+     "cards": 7,
+     "ru": {
+      "title": "Освобождение от ответственности или наказания: статьи 87–90"
+     },
+     "en": {
+      "title": "Release from liability or punishment: Articles 87–90"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Tibbiy yo‘sindagi majburlov choralarining asoslari va ularni tayinlash: 91–96-moddalar",
+     "section": "Tibbiy yo‘sindagi majburlov choralari",
+     "cards": 6,
+     "ru": {
+      "title": "Основания и назначение принудительных мер медицинского характера: статьи 91–96"
+     },
+     "en": {
+      "title": "Grounds and imposition of compulsory medical measures: Articles 91–96"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Hayotga qarshi jinoyatlar: 97–103¹-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Преступления против жизни: статьи 97–103¹"
+     },
+     "en": {
+      "title": "Crimes against life: Articles 97–103¹"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Sog‘liqqa qarshi jinoyatlar: 104–111-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Преступления против здоровья: статьи 104–111"
+     },
+     "en": {
+      "title": "Crimes against health: Articles 104–111"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Hayot yoki sog‘liq uchun xavfli jinoyatlar: 112–117-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления, опасные для жизни или здоровья: статьи 112–117"
+     },
+     "en": {
+      "title": "Crimes endangering life or health: Articles 112–117"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Jinsiy erkinlikka qarshi jinoyatlar: 118–121-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления против половой свободы: статьи 118–121"
+     },
+     "en": {
+      "title": "Crimes against sexual freedom: Articles 118–121"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Oilaga, yoshlarga va axloqqa qarshi jinoyatlar (1-qism): 122–128-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 12,
+     "ru": {
+      "title": "Преступления против семьи, молодёжи и нравственности (часть 1): статьи 122–128"
+     },
+     "en": {
+      "title": "Crimes against family, youth and morality (Part 1): Articles 122–128"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Oilaga, yoshlarga va axloqqa qarshi jinoyatlar (2-qism): 128¹–134-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Преступления против семьи, молодёжи и нравственности (часть 2): статьи 128¹–134"
+     },
+     "en": {
+      "title": "Crimes against family, youth and morality (Part 2): Articles 128¹–134"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Shaxsning ozodligi, sha’ni va qadr-qimmatiga qarshi jinoyatlar: 135–140-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления против свободы, чести и достоинства личности: статьи 135–140"
+     },
+     "en": {
+      "title": "Crimes against personal liberty, honour and dignity: Articles 135–140"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Fuqarolarning konstitutsiyaviy huquq va erkinliklariga qarshi jinoyatlar: 141–149³-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 21,
+     "ru": {
+      "title": "Преступления против конституционных прав и свобод граждан: статьи 141–149³"
+     },
+     "en": {
+      "title": "Crimes against the constitutional rights and freedoms of citizens: Articles 141–149³"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Tinchlik va insoniyatning xavfsizligiga qarshi jinoyatlar: 150–156-moddalar",
+     "section": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "cards": 11,
+     "ru": {
+      "title": "Преступления против мира и безопасности человечества: статьи 150–156"
+     },
+     "en": {
+      "title": "Crimes against peace and the security of humanity: Articles 150–156"
+     }
+    },
+    {
+     "id": 27,
+     "title": "O‘zbekiston Respublikasiga qarshi jinoyatlar: 157–163-moddalar",
+     "section": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "cards": 7,
+     "ru": {
+      "title": "Преступления против Республики Узбекистан: статьи 157–163"
+     },
+     "en": {
+      "title": "Crimes against the Republic of Uzbekistan: Articles 157–163"
+     }
+    },
+    {
+     "id": 28,
+     "title": "O‘zgalar mulkini talon-toroj qilish: 164–169-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Хищение чужого имущества: статьи 164–169"
+     },
+     "en": {
+      "title": "Taking the property of others: Articles 164–169"
+     }
+    },
+    {
+     "id": 29,
+     "title": "O‘zgalar mulkini talon-toroj qilish bilan bog‘liq bo‘lmagan jinoyatlar: 170–173-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 4,
+     "ru": {
+      "title": "Преступления против чужого имущества, не связанные с хищением: статьи 170–173"
+     },
+     "en": {
+      "title": "Crimes against the property of others not involving its taking: Articles 170–173"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Iqtisodiyot asoslariga qarshi jinoyatlar: 175–185²-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 19,
+     "ru": {
+      "title": "Преступления против основ экономики: статьи 175–185²"
+     },
+     "en": {
+      "title": "Crimes against the foundations of the economy: Articles 175–185²"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Xo‘jalik faoliyati sohasidagi jinoyatlar: 186¹–192-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления в сфере хозяйственной деятельности: статьи 186¹–192"
+     },
+     "en": {
+      "title": "Crimes in the sphere of business activity: Articles 186¹–192"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Tadbirkorlik faoliyatiga to‘sqinlik qilish, qonunga xilof ravishda aralashish bilan bog‘liq jinoyatlar hamda xo‘jalik yurituvchi subyektlarning huquqlari va qonuniy manfaatlariga tajovuz qiladigan boshqa jinoyatlar: 192¹–192¹²-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 12,
+     "ru": {
+      "title": "Преступления, связанные с воспрепятствованием предпринимательской деятельности и незаконным вмешательством в неё, а также другие посягательства на права и законные интересы хозяйствующих субъектов: статьи 192¹–192¹²"
+     },
+     "en": {
+      "title": "Crimes involving obstruction of and unlawful interference in entrepreneurial activity, and other infringements of the rights and lawful interests of business entities: Articles 192¹–192¹²"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi jinoyatlar: 193–204-moddalar",
+     "section": "Ekologiya sohasidagi jinoyatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Преступления в сфере охраны окружающей среды и природопользования: статьи 193–204"
+     },
+     "en": {
+      "title": "Crimes in the sphere of environmental protection and nature management: Articles 193–204"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar (1-qism): 205–215-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Преступления против порядка управления (часть 1): статьи 205–215"
+     },
+     "en": {
+      "title": "Crimes against the order of administration (Part 1): Articles 205–215"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar (2-qism): 216–225-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 12,
+     "ru": {
+      "title": "Преступления против порядка управления (часть 2): статьи 216–225"
+     },
+     "en": {
+      "title": "Crimes against the order of administration (Part 2): Articles 216–225"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar (3-qism): 226–229⁶-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Преступления против порядка управления (часть 3): статьи 226–229⁶"
+     },
+     "en": {
+      "title": "Crimes against the order of administration (Part 3): Articles 226–229⁶"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Odil sudlovni amalga oshirishga va huquqni muhofaza qilishning qonuniy tartibiga qarshi jinoyatlar: 230–241¹-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Преступления против осуществления правосудия и законного порядка правоохранительной деятельности: статьи 230–241¹"
+     },
+     "en": {
+      "title": "Crimes against the administration of justice and the lawful order of law enforcement: Articles 230–241¹"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Jamoat xavfsizligiga qarshi jinoyatlar (1-qism): 242–248¹-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Преступления против общественной безопасности (часть 1): статьи 242–248¹"
+     },
+     "en": {
+      "title": "Crimes against public safety (Part 1): Articles 242–248¹"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Jamoat xavfsizligiga qarshi jinoyatlar (2-qism): 249–259¹-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Преступления против общественной безопасности (часть 2): статьи 249–259¹"
+     },
+     "en": {
+      "title": "Crimes against public safety (Part 2): Articles 249–259¹"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Transport harakati va undan foydalanish xavfsizligiga qarshi jinoyatlar: 260–269-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Преступления против безопасности движения и эксплуатации транспорта: статьи 260–269"
+     },
+     "en": {
+      "title": "Crimes against the safety of traffic and transport operation: Articles 260–269"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Aholi salomatligi va genofondiga qarshi jinoyatlar (1-qism): 270–276⁴-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 10,
+     "ru": {
+      "title": "Преступления против здоровья населения и генофонда (часть 1): статьи 270–276⁴"
+     },
+     "en": {
+      "title": "Crimes against public health and the gene pool (Part 1): Articles 270–276⁴"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Aholi salomatligi va genofondiga qarshi jinoyatlar (2-qism): 276⁵–276¹³-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления против здоровья населения и генофонда (часть 2): статьи 276⁵–276¹³"
+     },
+     "en": {
+      "title": "Crimes against public health and the gene pool (Part 2): Articles 276⁵–276¹³"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Jamoat tartibiga qarshi jinoyatlar: 277–278-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 2,
+     "ru": {
+      "title": "Преступления против общественного порядка: статьи 277–278"
+     },
+     "en": {
+      "title": "Crimes against public order: Articles 277–278"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Axborot texnologiyalari sohasidagi jinoyatlar: 278¹–278⁹-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления в сфере информационных технологий: статьи 278¹–278⁹"
+     },
+     "en": {
+      "title": "Crimes in the sphere of information technology: Articles 278¹–278⁹"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Bo‘ysunish va harbiy sha’nga rioya etish tartibiga qarshi jinoyatlar: 279–286-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Преступления против порядка подчинённости и соблюдения воинской чести: статьи 279–286"
+     },
+     "en": {
+      "title": "Crimes against subordination and military honour: Articles 279–286"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar: 287–294-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления против порядка несения военной службы: статьи 287–294"
+     },
+     "en": {
+      "title": "Crimes against the order of military service: Articles 287–294"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Harbiy mulkni saqlash yoki undan foydalanish tartibiga qarshi jinoyatlar: 295–300-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления против порядка сбережения или использования военного имущества: статьи 295–300"
+     },
+     "en": {
+      "title": "Crimes against the order of preserving or using military property: Articles 295–300"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Harbiy mansabdorlik jinoyatlari: 301–302-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 2,
+     "ru": {
+      "title": "Воинские должностные преступления: статьи 301–302"
+     },
+     "en": {
+      "title": "Military crimes of office: Articles 301–302"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Atamalarning huquqiy ma’nosi",
+     "section": "Atamalar",
+     "cards": 53,
+     "ru": {
+      "title": "Правовое значение терминов"
+     },
+     "en": {
+      "title": "Legal meaning of terms"
+     }
+    }
+   ]
+  },
   "pro-kimyo": {
    "langs": [
     "ru",

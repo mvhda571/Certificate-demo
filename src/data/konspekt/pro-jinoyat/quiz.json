@@ -1,0 +1,5492 @@
+{
+ "topics": {
+  "1": [
+   {
+    "q": "Jinoyat kodeksining 4-moddasi nima haqida?",
+    "o": [
+     "Ayb uchun javobgarlik prinsipi",
+     "Qonunning vaqt bo‘yicha amal qilishi",
+     "Qonuniylik prinsipi",
+     "Kodeksning prinsiplari"
+    ],
+    "a": 2,
+    "e": "4-modda: Qonuniylik prinsipi."
+   },
+   {
+    "q": "Jinoyat kodeksining 2-moddasi nima haqida?",
+    "o": [
+     "Fuqarolarning qonun oldida tengligi prinsipi",
+     "Ayb uchun javobgarlik prinsipi",
+     "Kodeksning vazifalari",
+     "Odillik prinsipi"
+    ],
+    "a": 2,
+    "e": "2-modda: Kodeksning vazifalari."
+   },
+   {
+    "q": "Jinoyat kodeksining 8-moddasi nima haqida?",
+    "o": [
+     "Odillik prinsipi",
+     "O‘zbekiston Respublikasining jinoyat to‘g‘risidagi qonunchiligi",
+     "Jismoniy shaxslarning javobgarligi",
+     "Mastlik holatida sodir etilgan jinoyat uchun javobgarlik"
+    ],
+    "a": 0,
+    "e": "8-modda: Odillik prinsipi."
+   },
+   {
+    "q": "Jinoyat kodeksining 3-moddasi nima haqida?",
+    "o": [
+     "Jinoyat uchun javobgarlik va uning asoslari",
+     "Jinoyat tushunchasi",
+     "Kodeksning prinsiplari",
+     "Jinoyatlarni tasniflash"
+    ],
+    "a": 2,
+    "e": "3-modda: Kodeksning prinsiplari."
+   },
+   {
+    "q": "Jinoyat kodeksining 5-moddasi nima haqida?",
+    "o": [
+     "Qonunning vaqt bo‘yicha amal qilishi",
+     "Fuqarolarning qonun oldida tengligi prinsipi",
+     "Kodeksning vazifalari",
+     "Aqli rasolik"
+    ],
+    "a": 1,
+    "e": "5-modda: Fuqarolarning qonun oldida tengligi prinsipi."
+   },
+   {
+    "q": "Jinoyat kodeksining 10-moddasi nima haqida?",
+    "o": [
+     "Aybning shakllari",
+     "Demokratizm prinsipi",
+     "Javobgarlikning muqarrarligi prinsipi",
+     "Insonparvarlik prinsipi"
+    ],
+    "a": 2,
+    "e": "10-modda: Javobgarlikning muqarrarligi prinsipi."
+   },
+   {
+    "q": "“O‘zbekiston Respublikasining jinoyat to‘g‘risidagi qonunchiligi” qaysi moddada belgilangan?",
+    "o": [
+     "1-modda",
+     "5-modda",
+     "8-modda",
+     "3-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 1-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (8-modda): Hech kim aynan bitta jinoyat uchun _____ marta javobgarlikka tortilishi mumkin emas.",
+    "o": [
+     "ikki",
+     "o‘n besh",
+     "o‘ttiz",
+     "o‘n"
+    ],
+    "a": 0,
+    "e": "Hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas."
+   },
+   {
+    "q": "Jinoyat kodeksining 6-moddasi nima haqida?",
+    "o": [
+     "Jinoyat tushunchasi",
+     "Kodeksning vazifalari",
+     "Jinoyatlarni tasniflash",
+     "Demokratizm prinsipi"
+    ],
+    "a": 3,
+    "e": "6-modda: Demokratizm prinsipi."
+   },
+   {
+    "q": "Jinoyat kodeksining 7-moddasi nima haqida?",
+    "o": [
+     "Jinoyat tushunchasi",
+     "Kodeksning vazifalari",
+     "O‘zbekiston Respublikasining jinoyat to‘g‘risidagi qonunchiligi",
+     "Insonparvarlik prinsipi"
+    ],
+    "a": 3,
+    "e": "7-modda: Insonparvarlik prinsipi."
+   }
+  ],
+  "2": [
+   {
+    "q": "“Qonunning vaqt bo‘yicha amal qilishi” qaysi moddada belgilangan?",
+    "o": [
+     "14-modda",
+     "1-modda",
+     "16-modda",
+     "13-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 13-modda."
+   },
+   {
+    "q": "“Kodeksning O‘zbekiston hududidan tashqarida jinoyat sodir etgan shaxslarga nisbatan amal qilishi” qaysi moddada belgilangan?",
+    "o": [
+     "18-modda",
+     "12-modda",
+     "1-modda",
+     "23-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 12-modda."
+   },
+   {
+    "q": "“Kodeksning O‘zbekiston hududida jinoyat sodir etgan shaxslarga nisbatan amal qilishi” qaysi moddada belgilangan?",
+    "o": [
+     "17-modda",
+     "11-modda",
+     "15-modda",
+     "20-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 11-modda."
+   },
+   {
+    "q": "O‘zbekistonda boshlangan, lekin boshqa davlatda tamomlangan jinoyat uchun qaysi qoida qo‘llanadi?",
+    "o": [
+     "Shaxs O‘zbekiston Jinoyat kodeksi bo‘yicha javobgarlikka tortiladi",
+     "Shaxs hech qaysi davlatda javobgar bo‘lmaydi",
+     "Faqat jinoyat tamomlangan davlat qonuni qo‘llanadi",
+     "Shaxs faqat ma’muriy javobgarlikka tortiladi"
+    ],
+    "a": 0,
+    "e": "11-modda: O‘zbekiston hududida boshlangan, tamomlangan yoki to‘xtatilgan qilmish uchun shaxs ushbu Kodeks bo‘yicha javobgarlikka tortiladi."
+   },
+   {
+    "q": "Qilmish chet elda sodir etilib, jinoiy oqibati O‘zbekistonda yuz bersa, u qayerda sodir etilgan hisoblanadi?",
+    "o": [
+     "O‘zbekiston hududida",
+     "Faqat chet elda",
+     "Hech qayerda",
+     "Shaxs yashaydigan davlatda"
+    ],
+    "a": 0,
+    "e": "11-modda: O‘zbekiston hududida."
+   },
+   {
+    "q": "O‘zbekiston fuqarosi chet elda jinoyat qilsa, u o‘sha davlatga ushlab beriladimi?",
+    "o": [
+     "Ha, har doim darhol ushlab beriladi",
+     "Ha, agar jinoyat og‘ir bo‘lsa",
+     "Ha, agar u chet elda yashasa",
+     "Yo‘q, xalqaro shartnomada boshqacha hol nazarda tutilmagan bo‘lsa"
+    ],
+    "a": 3,
+    "e": "12-modda: Yo‘q, xalqaro shartnomada boshqacha hol nazarda tutilmagan bo‘lsa."
+   },
+   {
+    "q": "Chet elda o‘sha davlat sudi hukmi bilan jazolangan fuqaro O‘zbekistonda yana javobgar bo‘ladimi?",
+    "o": [
+     "Ha, har qanday holatda qayta jazolanadi",
+     "Ha, jazoning yarmi miqdorida",
+     "Yo‘q, boshqa davlat sudi hukmi bilan jazolanmagan bo‘lsagina javobgar bo‘ladi",
+     "Ha, faqat qo‘shimcha jazoga"
+    ],
+    "a": 2,
+    "e": "12-modda: Yo‘q, boshqa davlat sudi hukmi bilan jazolanmagan bo‘lsagina javobgar bo‘ladi."
+   },
+   {
+    "q": "Qilmishning jinoiyligi qaysi vaqtdagi qonun bilan belgilanadi?",
+    "o": [
+     "Hukm chiqarilgan vaqtda amalda bo‘lgan",
+     "Qilmish sodir etilgan vaqtda amalda bo‘lgan",
+     "Tergov boshlangan vaqtda amalda bo‘lgan",
+     "Jazo ijro etilgan vaqtda amalda bo‘lgan"
+    ],
+    "a": 1,
+    "e": "13-modda: Qilmish sodir etilgan vaqtda amalda bo‘lgan."
+   },
+   {
+    "q": "Jinoyat oqibat yuz berishi bilan tamom bo‘lgan hisoblansa, qaysi payt jinoyat vaqti deb topiladi?",
+    "o": [
+     "Jinoiy oqibat yuz bergan payt",
+     "Jinoyat rejalashtirilgan payt",
+     "Jinoyat haqida ariza berilgan payt",
+     "Shaxs ushlangan payt"
+    ],
+    "a": 0,
+    "e": "13-modda: Jinoiy oqibat yuz bergan payt."
+   },
+   {
+    "q": "Chet elda jinoyat qilgan qaysi shaxslar O‘zbekiston fuqarolari bilan bir qatorda javobgarlikka tortiladi?",
+    "o": [
+     "O‘zbekistonga sayohatga kelgan har qanday chet ellik",
+     "Chet elda yashovchi har qanday chet ellik",
+     "Xalqaro tashkilotlar xodimlari",
+     "O‘zbekistonda doimiy yashovchi fuqaroligi bo‘lmagan shaxslar"
+    ],
+    "a": 3,
+    "e": "12-modda: O‘zbekistonda doimiy yashovchi fuqaroligi bo‘lmagan shaxslar."
+   }
+  ],
+  "3": [
+   {
+    "q": "“Jinoyat uchun javobgarlik va uning asoslari” qaysi moddada belgilangan?",
+    "o": [
+     "15-modda",
+     "16-modda",
+     "11-modda",
+     "18-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 16-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 14-moddasi nima haqida?",
+    "o": [
+     "Jinoyatga tayyorgarlik ko‘rish va jinoyat sodir etishga suiqasd qilish",
+     "Jinoyat tushunchasi",
+     "Jinoyat uchun javobgarlik va uning asoslari",
+     "Aybning shakllari"
+    ],
+    "a": 1,
+    "e": "14-modda: Jinoyat tushunchasi."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (15-modda): Og‘ir jinoyatlarga qasddan sodir etilib, qonunda _____ yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi.",
+    "o": [
+     "olti",
+     "sakkiz",
+     "ikki",
+     "besh"
+    ],
+    "a": 3,
+    "e": "Og‘ir jinoyatlarga qasddan sodir etilib, qonunda besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi."
+   },
+   {
+    "q": "Jinoyat kodeksining 15-moddasi nima haqida?",
+    "o": [
+     "Fuqarolarning qonun oldida tengligi prinsipi",
+     "Kodeksning O‘zbekiston hududidan tashqarida jinoyat sodir etgan shaxslarga nisbatan amal qilishi",
+     "Kodeksning O‘zbekiston hududida jinoyat sodir etgan shaxslarga nisbatan amal qilishi",
+     "Jinoyatlarni tasniflash"
+    ],
+    "a": 3,
+    "e": "15-modda: Jinoyatlarni tasniflash."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (15-modda): O‘ta og‘ir jinoyatlarga qasddan sodir etilib, qonunda _____ yildan ortiq muddatga ozodlikdan mahrum qilish yoxud umrbod ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi.",
+    "o": [
+     "ikki",
+     "olti",
+     "o‘n",
+     "o‘ttiz"
+    ],
+    "a": 2,
+    "e": "O‘ta og‘ir jinoyatlarga qasddan sodir etilib, qonunda o‘n yildan ortiq muddatga ozodlikdan mahrum qilish yoxud umrbod ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi."
+   },
+   {
+    "q": "Qaysi belgi jinoyat ta’rifiga kiradi?",
+    "o": [
+     "Qilmishning ommaviy axborot vositalarida yoritilganligi",
+     "Qilmishdan foyda olinganligi",
+     "Qilmishning ijtimoiy xavfliligi",
+     "Qilmishning kunduzi sodir etilganligi"
+    ],
+    "a": 2,
+    "e": "14-modda: Qilmishning ijtimoiy xavfliligi."
+   },
+   {
+    "q": "Jinoyat faqat harakat bilan sodir etiladimi?",
+    "o": [
+     "Ha, faqat faol harakat bilan",
+     "Yo‘q, harakatsizlik bilan ham sodir etilishi mumkin",
+     "Ha, faqat jismoniy harakat bilan",
+     "Yo‘q, faqat harakatsizlik bilan"
+    ],
+    "a": 1,
+    "e": "14-modda: Yo‘q, harakatsizlik bilan ham sodir etilishi mumkin."
+   },
+   {
+    "q": "Qanday qilmish ijtimoiy xavfli deb topiladi?",
+    "o": [
+     "Qo‘riqlanadigan obyektlarga zarar yetkazadigan yoki shunday real xavf tug‘diradigan",
+     "Jamiyatda noodatiy ko‘rinadigan",
+     "Faqat davlat mulkiga taalluqli bo‘lgan",
+     "Faqat ommaviy joyda sodir etilgan"
+    ],
+    "a": 0,
+    "e": "14-modda: Qo‘riqlanadigan obyektlarga zarar yetkazadigan yoki shunday real xavf tug‘diradigan."
+   },
+   {
+    "q": "Jinoyatlar og‘irligiga ko‘ra necha toifaga bo‘linadi?",
+    "o": [
+     "Ikki toifaga",
+     "Uch toifaga",
+     "Olti toifaga",
+     "To‘rt toifaga"
+    ],
+    "a": 3,
+    "e": "15-modda: Ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir bo‘lmagan, og‘ir va o‘ta og‘ir jinoyatlarga bo‘linadi."
+   },
+   {
+    "q": "Jinoyat uchun javobgarlikka tortishga nima asos bo‘ladi?",
+    "o": [
+     "Jabrlanuvchining taxmini",
+     "Shaxsning avval sudlanganligi",
+     "Jinoyat tarkibining barcha alomatlari mavjud qilmishni sodir etish",
+     "Shaxsning jinoyat qilish niyati haqidagi mish-mish"
+    ],
+    "a": 2,
+    "e": "16-modda: Jinoyat tarkibining barcha alomatlari mavjud qilmishni sodir etish."
+   }
+  ],
+  "4": [
+   {
+    "q": "“Mastlik holatida sodir etilgan jinoyat uchun javobgarlik” qaysi moddada belgilangan?",
+    "o": [
+     "18¹-modda",
+     "22-modda",
+     "19-modda",
+     "8-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 19-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (17-modda): _____ yoshga to‘lgunga qadar jinoyat sodir etgan shaxslar umumiy qoidalarga muvofiq va ushbu Kodeksning Umumiy qismi oltinchi bo‘limida nazarda tutilgan xususiyatlar hisobga olingan holda javobgarlikka tortiladilar.",
+    "o": [
+     "yigirma bir",
+     "yigirma besh",
+     "o‘n sakkiz",
+     "o‘ttiz besh"
+    ],
+    "a": 2,
+    "e": "O‘n sakkiz yoshga to‘lgunga qadar jinoyat sodir etgan shaxslar umumiy qoidalarga muvofiq va ushbu Kodeksning Umumiy qismi oltinchi bo‘limida nazarda tutilgan xususiyatlar hisobga olingan holda javobgarlikka tortiladilar."
+   },
+   {
+    "q": "Jinoyat kodeksining 18¹-moddasi nima haqida?",
+    "o": [
+     "Jinoyat tushunchasi",
+     "Aqli rasolikni istisno etmaydigan tarzda ruhiy holati buzilgan shaxsning javobgarligi",
+     "Javobgarlikning muqarrarligi prinsipi",
+     "Qasddan sodir etilgan jinoyat"
+    ],
+    "a": 1,
+    "e": "18¹-modda: Aqli rasolikni istisno etmaydigan tarzda ruhiy holati buzilgan shaxsning javobgarligi."
+   },
+   {
+    "q": "“Aqli rasolik” qaysi moddada belgilangan?",
+    "o": [
+     "25-modda",
+     "20-modda",
+     "15-modda",
+     "18-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 18-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (17-modda): Jinoyat sodir etgunga qadar _____ yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar.",
+    "o": [
+     "o‘n olti",
+     "yigirma besh",
+     "yigirma bir",
+     "o‘ttiz besh"
+    ],
+    "a": 0,
+    "e": "Jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar."
+   },
+   {
+    "q": "Jinoyat kodeksining 17-moddasi nima haqida?",
+    "o": [
+     "Jismoniy shaxslarning javobgarligi",
+     "Murakkab aybli jinoyat",
+     "Qonunning vaqt bo‘yicha amal qilishi",
+     "Aybning shakllari"
+    ],
+    "a": 0,
+    "e": "17-modda: Jismoniy shaxslarning javobgarligi."
+   },
+   {
+    "q": "Qanday shaxs aqli raso deb topiladi?",
+    "o": [
+     "Oliy ma’lumotli va ishlaydigan shaxs",
+     "Harakatining ijtimoiy xavfliligini anglagan va uni boshqara olgan shaxs",
+     "Ilgari sudlanmagan shaxs",
+     "O‘n sakkiz yoshga to‘lgan har qanday shaxs"
+    ],
+    "a": 1,
+    "e": "18-modda: Harakatining ijtimoiy xavfliligini anglagan va uni boshqara olgan shaxs."
+   },
+   {
+    "q": "Mastlik holatida jinoyat qilgan shaxs javobgarlikdan ozod qilinadimi?",
+    "o": [
+     "Yo‘q, ozod qilinmaydi",
+     "Ha, agar u hech narsani eslay olmasa",
+     "Ha, agar birinchi marta ichgan bo‘lsa",
+     "Ha, agar uzr so‘rasa"
+    ],
+    "a": 0,
+    "e": "19-modda: Mastlik holatida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi."
+   },
+   {
+    "q": "Ruhiy holati buzilgan, lekin aqli raso shaxsga jazo bilan birga nima tayinlanishi mumkin?",
+    "o": [
+     "Mulkini musodara qilish",
+     "Fuqarolikdan mahrum qilish",
+     "Mamlakatdan chiqarib yuborish",
+     "Tibbiy yo‘sindagi majburlov choralari"
+    ],
+    "a": 3,
+    "e": "18¹-modda: Tibbiy yo‘sindagi majburlov choralari."
+   },
+   {
+    "q": "14 yoshga to‘lgan shaxs qaysi jinoyatlar uchun javobgarlikka tortiladi?",
+    "o": [
+     "Barcha jinoyatlar uchun",
+     "Hech qaysi jinoyat uchun",
+     "Kodeksda ro‘yxati alohida berilgan jinoyatlar uchun",
+     "Faqat mansabdorlik jinoyatlari uchun"
+    ],
+    "a": 2,
+    "e": "17-modda: O‘n to‘rt yoshga to‘lgan shaxslar moddada ko‘rsatilgan jinoyatlar uchun javobgarlikka tortiladi."
+   }
+  ],
+  "5": [
+   {
+    "q": "Jinoyat kodeksining 20-moddasi nima haqida?",
+    "o": [
+     "Takroran jinoyat sodir etish",
+     "Qonunning vaqt bo‘yicha amal qilishi",
+     "Odillik prinsipi",
+     "Aybning shakllari"
+    ],
+    "a": 3,
+    "e": "20-modda: Aybning shakllari."
+   },
+   {
+    "q": "“Aybsiz holda zarar yetkazish” qaysi moddada belgilangan?",
+    "o": [
+     "28-modda",
+     "35-modda",
+     "15-modda",
+     "24-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 24-modda."
+   },
+   {
+    "q": "“Qasddan sodir etilgan jinoyat” qaysi moddada belgilangan?",
+    "o": [
+     "21-modda",
+     "9-modda",
+     "29-modda",
+     "27-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 21-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 22-moddasi nima haqida?",
+    "o": [
+     "Murakkab aybli jinoyat",
+     "Ehtiyotsizlik orqasida sodir etilgan jinoyat",
+     "Jinoyat sodir etishdan ixtiyoriy qaytish",
+     "Kodeksning O‘zbekiston hududidan tashqarida jinoyat sodir etgan shaxslarga nisbatan amal qilishi"
+    ],
+    "a": 1,
+    "e": "22-modda: Ehtiyotsizlik orqasida sodir etilgan jinoyat."
+   },
+   {
+    "q": "Jinoyat kodeksining 23-moddasi nima haqida?",
+    "o": [
+     "Kodeksning O‘zbekiston hududida jinoyat sodir etgan shaxslarga nisbatan amal qilishi",
+     "Retsidiv jinoyat",
+     "Murakkab aybli jinoyat",
+     "Aqli rasolik"
+    ],
+    "a": 2,
+    "e": "23-modda: Murakkab aybli jinoyat."
+   },
+   {
+    "q": "Aybning qanday shakllari bor?",
+    "o": [
+     "Harakat va harakatsizlik",
+     "Qasd va ehtiyotsizlik",
+     "Tayyorgarlik va suiqasd",
+     "Mastlik va hayajonlanish"
+    ],
+    "a": 1,
+    "e": "20-modda: Shaxs qilmishni qasddan yoki ehtiyotsizlik orqasida sodir etgan bo‘lishi mumkin."
+   },
+   {
+    "q": "Ehtiyotsizlikning turlari qaysilar?",
+    "o": [
+     "O‘z-o‘ziga ishonish va beparvolik",
+     "To‘g‘ri va egri qasd",
+     "Oddiy va murakkab ishtirokchilik",
+     "Tayyorgarlik va suiqasd"
+    ],
+    "a": 0,
+    "e": "22-modda: O‘z-o‘ziga ishonish va beparvolik."
+   },
+   {
+    "q": "Shaxs oqibatga ko‘zi yeta turib, asossiz ravishda “hech narsa bo‘lmaydi” deb umid qilsa, bu nima?",
+    "o": [
+     "Beparvolik",
+     "To‘g‘ri qasd",
+     "Aybsiz zarar yetkazish",
+     "O‘z-o‘ziga ishonish"
+    ],
+    "a": 3,
+    "e": "22-modda: O‘z-o‘ziga ishonish."
+   },
+   {
+    "q": "Qasddan qilingan jinoyat natijasida ehtiyotsizlik orqasida boshqa og‘ir oqibat yuz bersa, jinoyat qanday topiladi?",
+    "o": [
+     "Ehtiyotsizlik orqasida sodir etilgan deb",
+     "Aybsiz sodir etilgan deb",
+     "Qasddan sodir etilgan deb",
+     "Tamom bo‘lmagan deb"
+    ],
+    "a": 2,
+    "e": "23-modda: Qasddan sodir etilgan deb."
+   },
+   {
+    "q": "Shaxs xavfli oqibatni anglamagan va anglashi mumkin ham, lozim ham bo‘lmasa, qilmish qanday hisoblanadi?",
+    "o": [
+     "Beparvolik orqasida sodir etilgan",
+     "Aybsiz holda sodir etilgan",
+     "Egri qasd bilan sodir etilgan",
+     "Takroran sodir etilgan"
+    ],
+    "a": 1,
+    "e": "24-modda: Aybsiz holda sodir etilgan."
+   }
+  ],
+  "6": [
+   {
+    "q": "“Jinoyatga tayyorgarlik ko‘rish va jinoyat sodir etishga suiqasd qilish” qaysi moddada belgilangan?",
+    "o": [
+     "30-modda",
+     "24-modda",
+     "25-modda",
+     "18¹-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 25-modda."
+   },
+   {
+    "q": "“Jinoyat sodir etishdan ixtiyoriy qaytish” qaysi moddada belgilangan?",
+    "o": [
+     "24-modda",
+     "18-modda",
+     "19-modda",
+     "26-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 26-modda."
+   },
+   {
+    "q": "Jinoyat uchun shart-sharoit yaratgan, lekin uni boshlashga ulgurmay to‘xtatilgan shaxsning qilmishi nima deyiladi?",
+    "o": [
+     "Jinoyatga tayyorgarlik ko‘rish",
+     "Jinoyat sodir etishga suiqasd",
+     "Ixtiyoriy qaytish",
+     "Tamom bo‘lgan jinoyat"
+    ],
+    "a": 0,
+    "e": "25-modda: Jinoyatga tayyorgarlik ko‘rish."
+   },
+   {
+    "q": "Qasddan jinoyat boshlanib, shaxsga bog‘liq bo‘lmagan sababga ko‘ra oxiriga yetmasa, bu nima?",
+    "o": [
+     "Tayyorgarlik ko‘rish",
+     "Ixtiyoriy qaytish",
+     "Kam ahamiyatli qilmish",
+     "Suiqasd"
+    ],
+    "a": 3,
+    "e": "25-modda: Suiqasd."
+   },
+   {
+    "q": "Jinoyat sodir etishdan ixtiyoriy qaytishning oqibati nima?",
+    "o": [
+     "Jazoni ikki barobar kamaytiradi",
+     "Jazoni og‘irlashtiradi",
+     "Javobgarlikni istisno qiladi",
+     "Hech qanday ahamiyatga ega emas"
+    ],
+    "a": 2,
+    "e": "26-modda: Javobgarlikni istisno qiladi."
+   },
+   {
+    "q": "Ixtiyoriy qaytishda shaxs nimani anglagan bo‘lishi kerak?",
+    "o": [
+     "Politsiya yaqinlashayotganini",
+     "Jinoyatni oxiriga yetkazish mumkinligini",
+     "Guvohlar borligini",
+     "Jinoyatni davom ettirib bo‘lmasligini"
+    ],
+    "a": 1,
+    "e": "26-modda: Jinoyatni oxiriga yetkazish mumkinligini."
+   },
+   {
+    "q": "Suiqasd va tayyorgarlikni nima farqlaydi?",
+    "o": [
+     "Suiqasdda jinoyatni sodir etish boshlangan bo‘ladi",
+     "Suiqasdda zarar albatta undirilgan bo‘ladi",
+     "Tayyorgarlikda jinoyat oxiriga yetkazilgan bo‘ladi",
+     "Tayyorgarlik faqat ehtiyotsizlik bilan bo‘ladi"
+    ],
+    "a": 0,
+    "e": "25-modda: Tayyorgarlik jinoyat boshlangunga qadar to‘xtatiladi, suiqasdda esa jinoyat boshlangan bo‘ladi."
+   },
+   {
+    "q": "Ixtiyoriy qaytgan shaxsning amaldagi qilmishida boshqa jinoyat alomatlari bo‘lsa, nima bo‘ladi?",
+    "o": [
+     "U baribir hech narsa uchun javob bermaydi",
+     "U faqat ogohlantirish oladi",
+     "Ish yarashuvga yuboriladi",
+     "U o‘sha boshqa jinoyat uchun javobgar bo‘ladi"
+    ],
+    "a": 3,
+    "e": "26-modda: Agar amalda sodir etgan qilmishida boshqa jinoyat tarkibining barcha alomatlari bo‘lsa, shaxs javobgar bo‘ladi."
+   },
+   {
+    "q": "Jinoiy oqibat kelib chiqishini anglab, uning oldini olgan shaxsning harakati nima deb topiladi?",
+    "o": [
+     "Jinoyatga suiqasd",
+     "Jinoyatga daxldorlik",
+     "Jinoyatdan ixtiyoriy qaytish",
+     "Oxirgi zarurat"
+    ],
+    "a": 2,
+    "e": "26-modda: Jinoyatdan ixtiyoriy qaytish."
+   },
+   {
+    "q": "Jinoyatga tayyorgarlik qaysi jinoyatlarga nisbatan bo‘ladi?",
+    "o": [
+     "Ehtiyotsizlik oqibatidagi jinoyatlarga",
+     "Qasddan qilinadigan jinoyatlarga",
+     "Aybsiz holda yetkazilgan zararga",
+     "Faqat kam ahamiyatli qilmishlarga"
+    ],
+    "a": 1,
+    "e": "25-modda: Qasddan qilinadigan jinoyatlarga."
+   }
+  ],
+  "7": [
+   {
+    "q": "Jinoyat kodeksining 27-moddasi nima haqida?",
+    "o": [
+     "Aqli rasolik",
+     "Jinoyat uchun javobgarlik va uning asoslari",
+     "Jinoyatda ishtirok etganlik uchun javobgarlik doirasi",
+     "Jinoyatda ishtirokchilik tushunchasi"
+    ],
+    "a": 3,
+    "e": "27-modda: Jinoyatda ishtirokchilik tushunchasi."
+   },
+   {
+    "q": "“Jinoyat ishtirokchilarining turlari” qaysi moddada belgilangan?",
+    "o": [
+     "18-modda",
+     "23-modda",
+     "21-modda",
+     "28-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 28-modda."
+   },
+   {
+    "q": "“Jinoyatga daxldorlik” qaysi moddada belgilangan?",
+    "o": [
+     "18¹-modda",
+     "31-modda",
+     "39-modda",
+     "28-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 31-modda."
+   },
+   {
+    "q": "“Ishtirokchilikning shakllari” qaysi moddada belgilangan?",
+    "o": [
+     "30-modda",
+     "21-modda",
+     "29-modda",
+     "32-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 29-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 30-moddasi nima haqida?",
+    "o": [
+     "Ishtirokchilikning shakllari",
+     "Jinoyatda ishtirok etganlik uchun javobgarlik doirasi",
+     "Jazo tushunchasi va maqsadlari",
+     "Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish"
+    ],
+    "a": 1,
+    "e": "30-modda: Jinoyatda ishtirok etganlik uchun javobgarlik doirasi."
+   },
+   {
+    "q": "Ishtirokchilik uchun kamida necha shaxs kerak?",
+    "o": [
+     "Ikki",
+     "Uch",
+     "To‘rt",
+     "Besh"
+    ],
+    "a": 0,
+    "e": "27-modda: Ikki yoki undan ortiq shaxsning qasddan jinoyat sodir etishda birgalashib qatnashishi."
+   },
+   {
+    "q": "Jinoyatga tayyorgarlik yoki uning sodir etilishiga rahbarlik qilgan shaxs kim?",
+    "o": [
+     "Dalolatchi",
+     "Yordamchi",
+     "Bajaruvchi",
+     "Tashkilotchi"
+    ],
+    "a": 3,
+    "e": "28-modda: Tashkilotchi."
+   },
+   {
+    "q": "Boshqa shaxsni jinoyat sodir etishga qiziqtirgan shaxs kim deb topiladi?",
+    "o": [
+     "Tashkilotchi",
+     "Bajaruvchi",
+     "Dalolatchi",
+     "Guvoh"
+    ],
+    "a": 2,
+    "e": "28-modda: Dalolatchi."
+   },
+   {
+    "q": "Oldindan til biriktirmay ikki shaxsning jinoyatda qatnashishi qaysi shakl?",
+    "o": [
+     "Murakkab ishtirokchilik",
+     "Oddiy ishtirokchilik",
+     "Uyushgan guruh",
+     "Jinoiy uyushma"
+    ],
+    "a": 1,
+    "e": "29-modda: Oddiy ishtirokchilik."
+   },
+   {
+    "q": "Tashkilotchi va yordamchi qaysi modda bo‘yicha javobgar bo‘ladi?",
+    "o": [
+     "Bajaruvchini javobgarlikka tortish belgilangan modda bo‘yicha",
+     "Faqat ma’muriy kodeks moddasi bo‘yicha",
+     "Istalgan yengilroq modda bo‘yicha",
+     "Ular jinoiy javobgarlikka tortilmaydi"
+    ],
+    "a": 0,
+    "e": "30-modda: Bajaruvchini javobgarlikka tortish belgilangan modda bo‘yicha."
+   }
+  ],
+  "8": [
+   {
+    "q": "Bo‘sh joyni to‘ldiring (34-modda): _____ yildan kam bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi tayinlanishi mumkin bo‘lgan qasddan yangi jinoyat sodir etish, ya’ni:",
+    "o": [
+     "uch",
+     "besh",
+     "sakkiz",
+     "olti"
+    ],
+    "a": 1,
+    "e": "Besh yildan kam bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi tayinlanishi mumkin bo‘lgan qasddan yangi jinoyat sodir etish, ya’ni:"
+   },
+   {
+    "q": "Jinoyat kodeksining 33-moddasi nima haqida?",
+    "o": [
+     "Jinoyatga tayyorgarlik ko‘rish va jinoyat sodir etishga suiqasd qilish",
+     "Jinoyatlar majmui",
+     "Kam ahamiyatli qilmishlar",
+     "Jinoyat ishtirokchilarining turlari"
+    ],
+    "a": 1,
+    "e": "33-modda: Jinoyatlar majmui."
+   },
+   {
+    "q": "“Retsidiv jinoyat” qaysi moddada belgilangan?",
+    "o": [
+     "45-modda",
+     "41-modda",
+     "33-modda",
+     "34-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 34-modda."
+   },
+   {
+    "q": "“Takroran jinoyat sodir etish” qaysi moddada belgilangan?",
+    "o": [
+     "32-modda",
+     "27-modda",
+     "39-modda",
+     "21-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 32-modda."
+   },
+   {
+    "q": "Takroran jinoyat sodir etishning muhim belgisi nima?",
+    "o": [
+     "Jinoyatlar bir kunda sodir etilgan bo‘ladi",
+     "Jinoyatlar har xil shaharda sodir etilgan bo‘ladi",
+     "Shaxs voyaga yetmagan bo‘ladi",
+     "Shaxs jinoyatlarning birortasi uchun ham sudlanmagan bo‘ladi"
+    ],
+    "a": 3,
+    "e": "32-modda: Shaxs jinoyatlarning birortasi uchun ham sudlanmagan bo‘ladi."
+   },
+   {
+    "q": "Turli moddalardagi ikki jinoyatni sodir etgan, birortasi uchun ham sudlanmagan shaxsda nima bor?",
+    "o": [
+     "Retsidiv jinoyat",
+     "Ishtirokchilik",
+     "Jinoyatlar majmui",
+     "Ixtiyoriy qaytish"
+    ],
+    "a": 2,
+    "e": "33-modda: Jinoyatlar majmui."
+   },
+   {
+    "q": "Retsidiv bo‘lishi uchun shaxs yangi jinoyatni qachon sodir etgan bo‘lishi kerak?",
+    "o": [
+     "Birinchi jinoyatidan oldin",
+     "Ilgari qasddan qilgan jinoyati uchun sudlanganidan keyin",
+     "Ehtiyotsizlik uchun jarima to‘laganidan keyin",
+     "Istalgan vaqtda, sudlanganligi ahamiyatsiz"
+    ],
+    "a": 1,
+    "e": "34-modda: Ilgari qasddan qilgan jinoyati uchun sudlanganidan keyin."
+   },
+   {
+    "q": "Retsidivda yangi jinoyat qanday sodir etilgan bo‘ladi?",
+    "o": [
+     "Qasddan",
+     "Ehtiyotsizlik orqasida",
+     "Aybsiz holda",
+     "Oxirgi zarurat holatida"
+    ],
+    "a": 0,
+    "e": "34-modda: Qasddan."
+   },
+   {
+    "q": "Bitta moddaning turli qismlaridagi alomatlar bo‘lsa, qaysi qism qo‘llanadi?",
+    "o": [
+     "Yengilroq jazo belgilangan qismi",
+     "Moddaning faqat birinchi qismi",
+     "Jabrlanuvchi tanlagan qismi",
+     "Og‘irroq jazo belgilangan qismi"
+    ],
+    "a": 3,
+    "e": "33-modda: Og‘irroq jazo belgilangan qismi."
+   },
+   {
+    "q": "Ilgari hukm qilingan jinoyatiga o‘xshash yangi qasddan jinoyat sodir etish nima deb topiladi?",
+    "o": [
+     "Oddiy ishtirokchilik",
+     "Kam ahamiyatli qilmish",
+     "Xavfli retsidiv",
+     "Jinoyatga daxldorlik"
+    ],
+    "a": 2,
+    "e": "34-modda: Xavfli retsidiv."
+   }
+  ],
+  "9": [
+   {
+    "q": "Jinoyat kodeksining 35-moddasi nima haqida?",
+    "o": [
+     "Murakkab aybli jinoyat",
+     "Jinoyat sodir etishdan ixtiyoriy qaytish",
+     "Qilmishning jinoiyligini istisno qiladigan holatlar tushunchasi",
+     "Jarima"
+    ],
+    "a": 2,
+    "e": "35-modda: Qilmishning jinoiyligini istisno qiladigan holatlar tushunchasi."
+   },
+   {
+    "q": "“Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash vaqtida zarar yetkazish” qaysi moddada belgilangan?",
+    "o": [
+     "31-modda",
+     "37-modda",
+     "39-modda",
+     "35-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 39-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 40-moddasi nima haqida?",
+    "o": [
+     "Jazo tushunchasi va maqsadlari",
+     "Buyruq yoki boshqa vazifani ijro etish",
+     "Ozodlikni cheklash",
+     "Takroran jinoyat sodir etish"
+    ],
+    "a": 1,
+    "e": "40-modda: Buyruq yoki boshqa vazifani ijro etish."
+   },
+   {
+    "q": "Jinoyat kodeksining 36-moddasi nima haqida?",
+    "o": [
+     "Takroran jinoyat sodir etish",
+     "Jinoyatga tayyorgarlik ko‘rish va jinoyat sodir etishga suiqasd qilish",
+     "Kam ahamiyatli qilmishlar",
+     "Jarima"
+    ],
+    "a": 2,
+    "e": "36-modda: Kam ahamiyatli qilmishlar."
+   },
+   {
+    "q": "Jinoyat kodeksining 41¹-moddasi nima haqida?",
+    "o": [
+     "Retsidiv jinoyat",
+     "Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish",
+     "Takroran jinoyat sodir etish",
+     "Ozodlikdan mahrum qilish"
+    ],
+    "a": 1,
+    "e": "41¹-modda: Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish."
+   },
+   {
+    "q": "Jinoyat kodeksining 37-moddasi nima haqida?",
+    "o": [
+     "Jinoyat sodir etishdan ixtiyoriy qaytish",
+     "Zaruriy mudofaa",
+     "Ishtirokchilikning shakllari",
+     "Takroran jinoyat sodir etish"
+    ],
+    "a": 1,
+    "e": "37-modda: Zaruriy mudofaa."
+   },
+   {
+    "q": "“Oxirgi zarurat” qaysi moddada belgilangan?",
+    "o": [
+     "35-modda",
+     "25-modda",
+     "38-modda",
+     "43-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 38-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 41-moddasi nima haqida?",
+    "o": [
+     "Jarima",
+     "Kam ahamiyatli qilmishlar",
+     "Kasb yoki xo‘jalik faoliyatiga bog‘liq asosli tavakkalchilik",
+     "Oxirgi zarurat"
+    ],
+    "a": 2,
+    "e": "41-modda: Kasb yoki xo‘jalik faoliyatiga bog‘liq asosli tavakkalchilik."
+   },
+   {
+    "q": "Jinoiyligi oldindan ayon bo‘lgan buyruqni bajarib jinoyat qilgan shaxs bilan nima bo‘ladi?",
+    "o": [
+     "Javobgarlikdan to‘liq ozod bo‘ladi",
+     "Umumiy asoslarda javobgarlikka tortiladi",
+     "Faqat buyruq bergan shaxs javob beradi",
+     "Faqat intizomiy jazo oladi"
+    ],
+    "a": 1,
+    "e": "40-modda: Umumiy asoslarda javobgarlikka tortiladi."
+   },
+   {
+    "q": "Oxirgi zaruratda keltirilgan zarar qanday bo‘lishi kerak?",
+    "o": [
+     "Oldi olingan zarardan kamroq",
+     "Oldi olingan zarardan ko‘proq",
+     "Oldi olingan zararga har doim teng",
+     "Zarar miqdori ahamiyatga ega emas"
+    ],
+    "a": 0,
+    "e": "38-modda: Oldi olingan zarardan kamroq."
+   }
+  ],
+  "10": [
+   {
+    "q": "“Xizmat bo‘yicha cheklash” qaysi moddada belgilangan?",
+    "o": [
+     "57¹-modda",
+     "47-modda",
+     "52-modda",
+     "37-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 47-modda."
+   },
+   {
+    "q": "“Umrbod ozodlikdan mahrum qilish” qaysi moddada belgilangan?",
+    "o": [
+     "40-modda",
+     "45-modda",
+     "51-modda",
+     "58-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 51-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (51-modda): Umrbod ozodlikdan mahrum qilish jazosi ayolga, _____ yoshga to‘lmasdan jinoyat sodir etgan shaxsga va oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas.",
+    "o": [
+     "yigirma besh",
+     "o‘n olti",
+     "o‘n sakkiz",
+     "yigirma bir"
+    ],
+    "a": 2,
+    "e": "Umrbod ozodlikdan mahrum qilish jazosi ayolga, o‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxsga va oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (46-modda): Axloq tuzatish ishlari _____ oydan uch yilgacha muddatga tayinlanadi.",
+    "o": [
+     "yigirma",
+     "olti",
+     "o‘n",
+     "bir"
+    ],
+    "a": 1,
+    "e": "Axloq tuzatish ishlari olti oydan uch yilgacha muddatga tayinlanadi."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (48¹-modda): Ozodlikni cheklash _____ oydan besh yilgacha muddatga tayinlanadi hamda sud tomonidan belgilanadigan organlar nazorati ostida o‘taladi.",
+    "o": [
+     "o‘n",
+     "uch",
+     "besh",
+     "bir"
+    ],
+    "a": 3,
+    "e": "Ozodlikni cheklash bir oydan besh yilgacha muddatga tayinlanadi hamda sud tomonidan belgilanadigan organlar nazorati ostida o‘taladi."
+   },
+   {
+    "q": "Jinoyat kodeksining 45-moddasi nima haqida?",
+    "o": [
+     "Jazo tayinlashning umumiy asoslari",
+     "Jinoyatlar majmui",
+     "Muayyan huquqdan mahrum qilish",
+     "Umrbod ozodlikdan mahrum qilish"
+    ],
+    "a": 2,
+    "e": "45-modda: Muayyan huquqdan mahrum qilish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (47-modda): Xizmat bo‘yicha cheklash — harbiy xizmatni kontrakt bo‘yicha o‘tayotgan harbiy xizmatchini sud hukmida ko‘rsatilgan muddat davomida muayyan huquq va imtiyozlardan mahrum qilib, pul ta’minotining _____ foizidan o‘ttiz foizigacha bo‘lgan miqdorini davlat daromadi hisobiga ushlab qolishdan iboratdir.",
+    "o": [
+     "yigirma",
+     "o‘n",
+     "yetmish",
+     "ellik"
+    ],
+    "a": 1,
+    "e": "Xizmat bo‘yicha cheklash — harbiy xizmatni kontrakt bo‘yicha o‘tayotgan harbiy xizmatchini sud hukmida ko‘rsatilgan muddat davomida muayyan huquq va imtiyozlardan mahrum qilib, pul ta’minotining o‘n foizidan o‘ttiz foizigacha bo‘lgan miqdorini davlat daromadi hisobiga ushlab qolishdan iboratdir."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (46-modda): Axloq tuzatish ishlari pensiya yoshiga yetganlarga, mehnatga qobiliyatsizlarga, homilador ayollarga, _____ yoshga to‘lmagan bolalari bor ayollarga va harbiy xizmatchilarga nisbatan qo‘llanilmaydi.",
+    "o": [
+     "o‘n sakkiz",
+     "o‘n olti",
+     "uch",
+     "o‘ttiz besh"
+    ],
+    "a": 2,
+    "e": "Axloq tuzatish ishlari pensiya yoshiga yetganlarga, mehnatga qobiliyatsizlarga, homilador ayollarga, uch yoshga to‘lmagan bolalari bor ayollarga va harbiy xizmatchilarga nisbatan qo‘llanilmaydi."
+   },
+   {
+    "q": "Jinoyat kodeksining 42-moddasi nima haqida?",
+    "o": [
+     "Jazo tushunchasi va maqsadlari",
+     "Ozodlikdan mahrum qilish",
+     "Jinoyatlar majmui",
+     "Kasb yoki xo‘jalik faoliyatiga bog‘liq asosli tavakkalchilik"
+    ],
+    "a": 0,
+    "e": "42-modda: Jazo tushunchasi va maqsadlari."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (47-modda): Xizmat bo‘yicha cheklash jazo chorasi ushbu Kodeks Maxsus qismining moddasida nazarda tutilgan hollarda _____ oydan uch yilgacha muddatga qo‘llaniladi.",
+    "o": [
+     "olti",
+     "o‘n",
+     "o‘ttiz",
+     "ikki"
+    ],
+    "a": 3,
+    "e": "Xizmat bo‘yicha cheklash jazo chorasi ushbu Kodeks Maxsus qismining moddasida nazarda tutilgan hollarda ikki oydan uch yilgacha muddatga qo‘llaniladi."
+   }
+  ],
+  "11": [
+   {
+    "q": "Jinoyat kodeksining 57¹-moddasi nima haqida?",
+    "o": [
+     "Amnistiya akti asosida javobgarlikdan ozod qilish",
+     "Aybdor o‘z qilmishiga amalda pushaymon bo‘lganida jazo tayinlash",
+     "Axloq tuzatish ishlari",
+     "Muayyan huquqdan mahrum qilish"
+    ],
+    "a": 1,
+    "e": "57¹-modda: Aybdor o‘z qilmishiga amalda pushaymon bo‘lganida jazo tayinlash."
+   },
+   {
+    "q": "“Jazolarni qo‘shishning hisoblash qoidalari” qaysi moddada belgilangan?",
+    "o": [
+     "66¹-modda",
+     "61-modda",
+     "63-modda",
+     "59-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 61-modda."
+   },
+   {
+    "q": "“Jazoni og‘irlashtiruvchi holatlar” qaysi moddada belgilangan?",
+    "o": [
+     "54-modda",
+     "56-modda",
+     "44-modda",
+     "48¹-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 56-modda."
+   },
+   {
+    "q": "“Tamom bo‘lmagan va ishtirokchilikda sodir etilgan jinoyatlar uchun jazo tayinlash” qaysi moddada belgilangan?",
+    "o": [
+     "64-modda",
+     "58-modda",
+     "54-modda",
+     "49-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 58-modda."
+   },
+   {
+    "q": "“Ushlab turish, qamoqqa olish yoki uy qamog‘i vaqtini hisobga olish qoidalari” qaysi moddada belgilangan?",
+    "o": [
+     "56-modda",
+     "59-modda",
+     "61-modda",
+     "62-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 62-modda."
+   },
+   {
+    "q": "“Jazo tayinlashning umumiy asoslari” qaysi moddada belgilangan?",
+    "o": [
+     "60-modda",
+     "48¹-modda",
+     "45¹-modda",
+     "54-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 54-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 63-moddasi nima haqida?",
+    "o": [
+     "Umrbod ozodlikdan mahrum qilish",
+     "Bir necha hukm yuzasidan jazo tayinlash",
+     "Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan jazodan ozod qilish",
+     "Jazo muddatlarini hisoblash"
+    ],
+    "a": 3,
+    "e": "63-modda: Jazo muddatlarini hisoblash."
+   },
+   {
+    "q": "“Bir necha hukm yuzasidan jazo tayinlash” qaysi moddada belgilangan?",
+    "o": [
+     "60-modda",
+     "61-modda",
+     "57¹-modda",
+     "56-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 60-modda."
+   },
+   {
+    "q": "“Aybga iqrorlik to‘g‘risida kelishuv tuzilgan jinoyatlar bo‘yicha jazo tayinlash” qaysi moddada belgilangan?",
+    "o": [
+     "61-modda",
+     "57²-modda",
+     "69-modda",
+     "58-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 57²-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 57-moddasi nima haqida?",
+    "o": [
+     "Ozodlikdan mahrum qilish",
+     "Muayyan huquqdan mahrum qilish",
+     "Yengilroq jazo tayinlash",
+     "Aybdor o‘z qilmishiga amalda pushaymon bo‘lganida jazo tayinlash"
+    ],
+    "a": 2,
+    "e": "57-modda: Yengilroq jazo tayinlash."
+   }
+  ],
+  "12": [
+   {
+    "q": "“Yarashilganligi munosabati bilan jinoiy javobgarlikdan ozod qilish” qaysi moddada belgilangan?",
+    "o": [
+     "65-modda",
+     "61-modda",
+     "75-modda",
+     "66¹-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 66¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 64-moddasi nima haqida?",
+    "o": [
+     "Bir necha jinoyat sodir etganlik uchun jazo tayinlash",
+     "Jazolarni qo‘shishning hisoblash qoidalari",
+     "Javobgarlikka tortish muddatining o‘tib ketganligi munosabati bilan jinoyat uchun javobgarlikdan ozod qilish",
+     "Shartli hukm qilish"
+    ],
+    "a": 2,
+    "e": "64-modda: Javobgarlikka tortish muddatining o‘tib ketganligi munosabati bilan jinoyat uchun javobgarlikdan ozod qilish."
+   },
+   {
+    "q": "“Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan javobgarlikdan ozod qilish” qaysi moddada belgilangan?",
+    "o": [
+     "66-modda",
+     "77-modda",
+     "62-modda",
+     "57-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 66-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (64-modda): Agar ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyat sodir etilgan kundan boshlab _____ yil, og‘ir yoki o‘ta og‘ir jinoyat sodir etilgan kundan boshlab yigirma besh yil o‘tgan bo‘lsa, shaxs javobgarlikka tortilishi mumkin emas.",
+    "o": [
+     "yigirma",
+     "o‘n",
+     "olti",
+     "bir"
+    ],
+    "a": 1,
+    "e": "Agar ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyat sodir etilgan kundan boshlab o‘n yil, og‘ir yoki o‘ta og‘ir jinoyat sodir etilgan kundan boshlab yigirma besh yil o‘tgan bo‘lsa, shaxs javobgarlikka tortilishi mumkin emas."
+   },
+   {
+    "q": "Jinoyat kodeksining 67-moddasi nima haqida?",
+    "o": [
+     "Kasallik yoki mehnat qobiliyatini yo‘qotish oqibatida jazodan ozod qilish",
+     "Sudlanganlikning olib tashlanishi",
+     "Jazolarni qo‘shishning hisoblash qoidalari",
+     "Kasallik tufayli javobgarlikdan ozod qilish"
+    ],
+    "a": 3,
+    "e": "67-modda: Kasallik tufayli javobgarlikdan ozod qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 65-moddasi nima haqida?",
+    "o": [
+     "Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan javobgarlikdan ozod qilish",
+     "Yengilroq jazo tayinlash",
+     "Qilmish yoki shaxs ijtimoiy xavfliligini yo‘qotganligi munosabati bilan javobgarlikdan ozod qilish",
+     "Jazoni yengillashtiruvchi holatlar"
+    ],
+    "a": 2,
+    "e": "65-modda: Qilmish yoki shaxs ijtimoiy xavfliligini yo‘qotganligi munosabati bilan javobgarlikdan ozod qilish."
+   },
+   {
+    "q": "“Amnistiya akti asosida javobgarlikdan ozod qilish” qaysi moddada belgilangan?",
+    "o": [
+     "75-modda",
+     "68-modda",
+     "65-modda",
+     "74-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 68-modda."
+   },
+   {
+    "q": "Uncha og‘ir bo‘lmagan jinoyat uchun javobgarlikka tortish muddati qancha?",
+    "o": [
+     "Ikki yil",
+     "Sakkiz yil",
+     "O‘n to‘rt yil",
+     "To‘rt yil"
+    ],
+    "a": 3,
+    "e": "64-modda: To‘rt yil."
+   },
+   {
+    "q": "Amalda pushaymonlik uchun nimalar talab qilinadi?",
+    "o": [
+     "Faqat jabrlanuvchidan og‘zaki uzr so‘rash",
+     "Davlat budjetiga jarima to‘lash",
+     "Aybini bo‘yniga olish, jinoyatni ochishga yordam va zararni bartaraf qilish",
+     "Yashash joyini o‘zgartirish"
+    ],
+    "a": 2,
+    "e": "66-modda: Aybini bo‘yniga olish, jinoyatni ochishga yordam va zararni bartaraf qilish."
+   },
+   {
+    "q": "Hukmdan oldin ruhiy kasal bo‘lib qolgan shaxs muddat o‘tmasdan tuzalsa, nima bo‘ladi?",
+    "o": [
+     "Butunlay ozod qilinadi",
+     "Javobgarlikka tortiladi",
+     "Faqat jarima to‘laydi",
+     "Ishi arxivga topshiriladi"
+    ],
+    "a": 1,
+    "e": "67-modda: Javobgarlikka tortiladi."
+   }
+  ],
+  "13": [
+   {
+    "q": "Bo‘sh joyni to‘ldiring (72-modda): Sinov muddati _____ yildan uch yilgacha belgilanib, hukm chiqarilgan kundan boshlab hisoblanadi.",
+    "o": [
+     "bir",
+     "sakkiz",
+     "o‘n",
+     "yigirma"
+    ],
+    "a": 0,
+    "e": "Sinov muddati bir yildan uch yilgacha belgilanib, hukm chiqarilgan kundan boshlab hisoblanadi."
+   },
+   {
+    "q": "Jinoyat kodeksining 76-moddasi nima haqida?",
+    "o": [
+     "Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan jazodan ozod qilish",
+     "Ozodlikdan mahrum qilish",
+     "Amnistiya akti yoki afv etish asosida jazodan ozod qilish",
+     "Axloq tuzatish ishlari"
+    ],
+    "a": 2,
+    "e": "76-modda: Amnistiya akti yoki afv etish asosida jazodan ozod qilish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (69-modda): Agar mahkum ushbu moddada nazarda tutilgan jazoni o‘tashdan bo‘yin tovlasa, jazoni ijro etish muddati _____ baravar ko‘payadi va jazoni o‘tashdan bo‘yin tovlagan kundan boshlab hisoblanadi, lekin yigirma besh yildan oshmasligi kerak.",
+    "o": [
+     "ikki",
+     "sakkiz",
+     "yigirma",
+     "o‘ttiz"
+    ],
+    "a": 0,
+    "e": "Agar mahkum ushbu moddada nazarda tutilgan jazoni o‘tashdan bo‘yin tovlasa, jazoni ijro etish muddati ikki baravar ko‘payadi va jazoni o‘tashdan bo‘yin tovlagan kundan boshlab hisoblanadi, lekin yigirma besh yildan oshmasligi kerak."
+   },
+   {
+    "q": "“Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish” qaysi moddada belgilangan?",
+    "o": [
+     "74-modda",
+     "66-modda",
+     "75-modda",
+     "74¹-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 74¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 70-moddasi nima haqida?",
+    "o": [
+     "Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish",
+     "Qilmish yoki shaxs ijtimoiy xavfliligini yo‘qotganligi munosabati bilan javobgarlikdan ozod qilish",
+     "Shaxsning ijtimoiy xavflilik xususiyatini yo‘qotishi munosabati bilan uni jazodan ozod qilish",
+     "Jazo tizimi"
+    ],
+    "a": 2,
+    "e": "70-modda: Shaxsning ijtimoiy xavflilik xususiyatini yo‘qotishi munosabati bilan uni jazodan ozod qilish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (74¹-modda): Bunda jazoni o‘tash muddati har bir o‘qilgan kitob uchun _____ kunga, biroq bir yilda ko‘pi bilan o‘ttiz kungacha qisqartirilishi mumkin.",
+    "o": [
+     "uch",
+     "besh",
+     "bir",
+     "o‘n besh"
+    ],
+    "a": 0,
+    "e": "Bunda jazoni o‘tash muddati har bir o‘qilgan kitob uchun uch kunga, biroq bir yilda ko‘pi bilan o‘ttiz kungacha qisqartirilishi mumkin."
+   },
+   {
+    "q": "Jinoyat kodeksining 73-moddasi nima haqida?",
+    "o": [
+     "Kasallik yoki mehnat qobiliyatini yo‘qotish oqibatida jazodan ozod qilish",
+     "Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan jazodan ozod qilish",
+     "Amnistiya akti yoki afv etish asosida jazodan ozod qilish",
+     "Jazoni o‘tashdan muddatidan ilgari shartli ozod qilish"
+    ],
+    "a": 3,
+    "e": "73-modda: Jazoni o‘tashdan muddatidan ilgari shartli ozod qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 69-moddasi nima haqida?",
+    "o": [
+     "Aybdor o‘z qilmishiga amalda pushaymon bo‘lganligi munosabati bilan javobgarlikdan ozod qilish",
+     "Jazoni ijro etish muddati o‘tib ketganligi munosabati bilan jazodan ozod qilish",
+     "Amnistiya akti asosida javobgarlikdan ozod qilish",
+     "Yarashilganligi munosabati bilan jinoiy javobgarlikdan ozod qilish"
+    ],
+    "a": 1,
+    "e": "69-modda: Jazoni ijro etish muddati o‘tib ketganligi munosabati bilan jazodan ozod qilish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (69-modda): Agar jazo tayinlangan kundan boshlab _____ yil o‘tgan bo‘lsa, jazoni ijro etish mumkin emas.",
+    "o": [
+     "olti",
+     "yigirma",
+     "yigirma besh",
+     "o‘ttiz"
+    ],
+    "a": 2,
+    "e": "Agar jazo tayinlangan kundan boshlab yigirma besh yil o‘tgan bo‘lsa, jazoni ijro etish mumkin emas."
+   },
+   {
+    "q": "Jinoyat kodeksining 72-moddasi nima haqida?",
+    "o": [
+     "Amnistiya akti yoki afv etish asosida jazodan ozod qilish",
+     "Axloq tuzatish ishlari",
+     "Jazoni yengilrog‘i bilan almashtirish",
+     "Shartli hukm qilish"
+    ],
+    "a": 3,
+    "e": "72-modda: Shartli hukm qilish."
+   }
+  ],
+  "14": [
+   {
+    "q": "“Sudlanganlikning olib tashlanishi” qaysi moddada belgilangan?",
+    "o": [
+     "79-modda",
+     "69-modda",
+     "91-modda",
+     "68-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 79-modda."
+   },
+   {
+    "q": "“Sudlanganlikning huquqiy ahamiyati” qaysi moddada belgilangan?",
+    "o": [
+     "73-modda",
+     "77-modda",
+     "68-modda",
+     "82-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 77-modda."
+   },
+   {
+    "q": "“Sudlanganlik holatining tugallanish yoki sudlanganlikni olib tashlash muddatlarini hisoblash” qaysi moddada belgilangan?",
+    "o": [
+     "80-modda",
+     "71-modda",
+     "82¹-modda",
+     "74-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 80-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 78-moddasi nima haqida?",
+    "o": [
+     "Majburlov choralarini qo‘llagan holda javobgarlikdan yoki jazodan ozod qilish",
+     "Jazoni yengilrog‘i bilan almashtirish",
+     "Sudlanganlik holatining tugallanishi",
+     "Jazoni o‘tashdan muddatidan ilgari shartli ozod qilish"
+    ],
+    "a": 2,
+    "e": "78-modda: Sudlanganlik holatining tugallanishi."
+   },
+   {
+    "q": "Shaxs qachondan boshlab sudlangan hisoblanadi?",
+    "o": [
+     "Ayblov hukmi qonuniy kuchga kirgan kundan",
+     "Jinoyat sodir etilgan kundan",
+     "Shaxs ushlangan kundan",
+     "Ish sudga yuborilgan kundan"
+    ],
+    "a": 0,
+    "e": "77-modda: Ayblov hukmi qonuniy kuchga kirgan kundan."
+   },
+   {
+    "q": "Sud jazodan ozod qilgan shaxs sudlangan hisoblanadimi?",
+    "o": [
+     "Ha, umrbod sudlangan hisoblanadi",
+     "Ha, bir yil davomida",
+     "Ha, besh yil davomida",
+     "Yo‘q, sudlanmagan hisoblanadi"
+    ],
+    "a": 3,
+    "e": "77-modda: Yo‘q, sudlanmagan hisoblanadi."
+   },
+   {
+    "q": "Shartli hukm qilingan shaxsning sudlanganligi qachon tugaydi?",
+    "o": [
+     "Hukm o‘qilgan kundan",
+     "Sinov muddatidan ikki yil o‘tgach",
+     "Sinov muddati tugagan kundan",
+     "Jazoning yarmi o‘tgach"
+    ],
+    "a": 2,
+    "e": "78-modda: Sinov muddati tugagan kundan."
+   },
+   {
+    "q": "Ozodlikni cheklash jazosi o‘talganidan keyin sudlanganlik qancha vaqtdan so‘ng tugaydi?",
+    "o": [
+     "Bir yildan so‘ng",
+     "Ikki yildan so‘ng",
+     "To‘rt yildan so‘ng",
+     "Yetti yildan so‘ng"
+    ],
+    "a": 1,
+    "e": "78-modda: Ikki yildan so‘ng."
+   },
+   {
+    "q": "Sudlanganlikni muddatidan oldin kim olib tashlaydi?",
+    "o": [
+     "Sud",
+     "Prokuror",
+     "Hokim",
+     "Tergovchi"
+    ],
+    "a": 0,
+    "e": "79-modda: Sud iltimosnomaga ko‘ra shaxsning sudlanganligini olib tashlashi mumkin."
+   },
+   {
+    "q": "Sudlanganlik tugallanishi muddatlari qachondan hisoblanadi?",
+    "o": [
+     "Hukm chiqarilgan kundan",
+     "Jinoyat sodir etilgan kundan",
+     "Shaxs ishga joylashgan kundan",
+     "Asosiy va qo‘shimcha jazolar o‘tab bo‘lingan kundan"
+    ],
+    "a": 3,
+    "e": "80-modda: Asosiy va qo‘shimcha jazolar o‘tab bo‘lingan kundan."
+   }
+  ],
+  "15": [
+   {
+    "q": "Bo‘sh joyni to‘ldiring (84¹-modda): Ozodlikni cheklash voyaga yetmagan mahkumlarga nisbatan asosiy jazo chorasi sifatida _____ oydan ikki yilgacha muddatga tayinlanadi.",
+    "o": [
+     "o‘n besh",
+     "ikki",
+     "bir",
+     "sakkiz"
+    ],
+    "a": 2,
+    "e": "Ozodlikni cheklash voyaga yetmagan mahkumlarga nisbatan asosiy jazo chorasi sifatida bir oydan ikki yilgacha muddatga tayinlanadi."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (86-modda): _____ yoshdan o‘n olti yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida jazo tayinlanganda ozodlikdan mahrum qilishning eng ko‘p muddati o‘n yilgacha, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n ikki yilgacha tayinlanadi.",
+    "o": [
+     "o‘ttiz besh",
+     "o‘n to‘rt",
+     "yigirma besh",
+     "yigirma bir"
+    ],
+    "a": 1,
+    "e": "O‘n to‘rt yoshdan o‘n olti yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida jazo tayinlanganda ozodlikdan mahrum qilishning eng ko‘p muddati o‘n yilgacha, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n ikki yilgacha tayinlanadi."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (81-modda): _____ yoshga to‘lmasdan jinoyat sodir etgan shaxslarga quyidagi asosiy jazolar qo‘llanilishi mumkin:",
+    "o": [
+     "o‘ttiz besh",
+     "o‘n to‘rt",
+     "yigirma besh",
+     "o‘n sakkiz"
+    ],
+    "a": 3,
+    "e": "O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga quyidagi asosiy jazolar qo‘llanilishi mumkin:"
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (86-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida ozodlikdan mahrum qilish jazosi — o‘n ikki yilgacha muddatga, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n besh yilgacha muddatga tayinlanishi mumkin.",
+    "o": [
+     "o‘n olti",
+     "o‘ttiz besh",
+     "yigirma bir",
+     "yigirma besh"
+    ],
+    "a": 0,
+    "e": "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida ozodlikdan mahrum qilish jazosi — o‘n ikki yilgacha muddatga, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n besh yilgacha muddatga tayinlanishi mumkin."
+   },
+   {
+    "q": "Jinoyat kodeksining 86-moddasi nima haqida?",
+    "o": [
+     "Tibbiy yo‘sindagi majburlov choralarini tayinlash",
+     "Onaning o‘z chaqalog‘ini qasddan o‘ldirishi",
+     "Sudlanganlikning olib tashlanishi",
+     "Jazo tayinlash"
+    ],
+    "a": 3,
+    "e": "86-modda: Jazo tayinlash."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (85-modda): Voyaga yetmaganlarga nisbatan ozodlikdan mahrum qilish jazosi _____ oydan o‘n yilgacha muddatga tayinlanadi, ushbu Kodeks 86-moddasining ikkinchi, uchinchi va to‘rtinchi qismlarida nazarda tutilgan hollar bundan mustasno.",
+    "o": [
+     "besh",
+     "o‘n besh",
+     "bir",
+     "yigirma"
+    ],
+    "a": 2,
+    "e": "Voyaga yetmaganlarga nisbatan ozodlikdan mahrum qilish jazosi bir oydan o‘n yilgacha muddatga tayinlanadi, ushbu Kodeks 86-moddasining ikkinchi, uchinchi va to‘rtinchi qismlarida nazarda tutilgan hollar bundan mustasno."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (82-modda): Jarima bazaviy hisoblash miqdorining _____ baravaridan yigirma baravarigacha miqdorda tayinlanadi.",
+    "o": [
+     "o‘ttiz",
+     "o‘n besh",
+     "olti",
+     "ikki"
+    ],
+    "a": 3,
+    "e": "Jarima bazaviy hisoblash miqdorining ikki baravaridan yigirma baravarigacha miqdorda tayinlanadi."
+   },
+   {
+    "q": "Voyaga yetmaganga qo‘shimcha jazo tayinlash mumkinmi?",
+    "o": [
+     "Ha, sud xohlasa",
+     "Ha, og‘ir jinoyatda",
+     "Yo‘q, mumkin emas",
+     "Ha, ota-onasi rozi bo‘lsa"
+    ],
+    "a": 2,
+    "e": "81-modda: O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etganlarga qo‘shimcha jazolar tayinlanishi mumkin emas."
+   },
+   {
+    "q": "Axloq tuzatish ishlari voyaga yetmaganga qancha muddatga tayinlanadi?",
+    "o": [
+     "Olti oydan uch yilgacha",
+     "Bir oydan bir yilgacha",
+     "Bir yildan besh yilgacha",
+     "Bir haftadan bir oygacha"
+    ],
+    "a": 1,
+    "e": "83-modda: Bir oydan bir yilgacha."
+   },
+   {
+    "q": "Majburiy jamoat ishlari qanday voyaga yetmaganlarga tayinlanadi?",
+    "o": [
+     "Faqat mehnatga layoqatli bo‘lganlariga",
+     "Istisnosiz barchasiga",
+     "Faqat maktabni bitirganlariga",
+     "Faqat ilgari sudlanganlariga"
+    ],
+    "a": 0,
+    "e": "82¹-modda: Faqat mehnatga layoqatli bo‘lganlariga."
+   }
+  ],
+  "16": [
+   {
+    "q": "Jinoyat kodeksining 88-moddasi nima haqida?",
+    "o": [
+     "Tibbiy yo‘sindagi majburlov choralarini qo‘llashni uzaytirish, o‘zgartirish va tugatish",
+     "Tibbiy yo‘sindagi majburlov choralarining turlari",
+     "Jazo bilan birga tayinlanadigan tibbiy yo‘sindagi majburlov choralarini qo‘llash",
+     "Majburlov choralari"
+    ],
+    "a": 3,
+    "e": "88-modda: Majburlov choralari."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (88-modda): Ushbu chora agar yetkazilgan zarar belgilangan bazaviy hisoblash miqdorining _____ baravaridan oshib ketmagan bo‘lsa qo‘llaniladi.",
+    "o": [
+     "besh",
+     "o‘n",
+     "uch",
+     "bir"
+    ],
+    "a": 1,
+    "e": "Ushbu chora agar yetkazilgan zarar belgilangan bazaviy hisoblash miqdorining o‘n baravaridan oshib ketmagan bo‘lsa qo‘llaniladi."
+   },
+   {
+    "q": "Jinoyat kodeksining 87-moddasi nima haqida?",
+    "o": [
+     "Qasddan odam o‘ldirish",
+     "Ozodlikni cheklash",
+     "Tibbiy yo‘sindagi majburlov choralari qo‘llashning umumiy asoslari",
+     "Majburlov choralarini qo‘llagan holda javobgarlikdan yoki jazodan ozod qilish"
+    ],
+    "a": 3,
+    "e": "87-modda: Majburlov choralarini qo‘llagan holda javobgarlikdan yoki jazodan ozod qilish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (90-modda): _____ yoshga to‘lguncha sodir etgan jinoyati uchun ozodlikdan mahrum qilish, ozodlikni cheklash yoki axloq tuzatish ishiga hukm qilingan shaxsga nisbatan jazoning o‘talmagan qismi yengilroq jazo bilan almashtirilishi mumkin.",
+    "o": [
+     "o‘n to‘rt",
+     "o‘n olti",
+     "yigirma besh",
+     "o‘n sakkiz"
+    ],
+    "a": 3,
+    "e": "O‘n sakkiz yoshga to‘lguncha sodir etgan jinoyati uchun ozodlikdan mahrum qilish, ozodlikni cheklash yoki axloq tuzatish ishiga hukm qilingan shaxsga nisbatan jazoning o‘talmagan qismi yengilroq jazo bilan almashtirilishi mumkin."
+   },
+   {
+    "q": "Jinoyat kodeksining 89-moddasi nima haqida?",
+    "o": [
+     "Majburlov choralarini qo‘llagan holda javobgarlikdan yoki jazodan ozod qilish",
+     "Sudlanganlik holatining tugallanishi",
+     "Jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish",
+     "Majburiy jamoat ishlari"
+    ],
+    "a": 2,
+    "e": "89-modda: Jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (89-modda): _____ yoshga to‘lmasdan sodir etgan jinoyati uchun ozodlikdan mahrum qilishga, ozodlikni cheklashga yoki axloq tuzatish ishlariga hukm qilingan shaxsga nisbatan jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish tartibi qo‘llanilishi mumkin.",
+    "o": [
+     "o‘n to‘rt",
+     "o‘ttiz besh",
+     "yigirma bir",
+     "o‘n sakkiz"
+    ],
+    "a": 3,
+    "e": "O‘n sakkiz yoshga to‘lmasdan sodir etgan jinoyati uchun ozodlikdan mahrum qilishga, ozodlikni cheklashga yoki axloq tuzatish ishlariga hukm qilingan shaxsga nisbatan jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish tartibi qo‘llanilishi mumkin."
+   },
+   {
+    "q": "Voyaga yetmaganga qo‘llanadigan majburlov chorasi qaysi?",
+    "o": [
+     "Umrbod ozodlikdan mahrum qilish",
+     "Mulkni musodara qilish",
+     "Harbiy qismga yuborish",
+     "Jabrlanuvchidan uzr so‘rash majburiyatini yuklash"
+    ],
+    "a": 3,
+    "e": "88-modda: Jabrlanuvchidan uzr so‘rash majburiyatini yuklash."
+   },
+   {
+    "q": "Zararni o‘z mehnati bilan to‘lash majburiyati necha yoshga to‘lgan shaxsga yuklanadi?",
+    "o": [
+     "O‘n ikki",
+     "O‘n to‘rt",
+     "O‘n olti",
+     "O‘n uch"
+    ],
+    "a": 2,
+    "e": "88-modda: O‘n olti."
+   },
+   {
+    "q": "Birinchi marta ijtimoiy xavfi katta bo‘lmagan jinoyat qilgan voyaga yetmaganning ishi qayerga topshirilishi mumkin?",
+    "o": [
+     "Iqtisodiy sudga",
+     "Bolalar masalalari bo‘yicha komissiyaga",
+     "Harbiy prokuraturaga",
+     "Mehnat inspeksiyasiga"
+    ],
+    "a": 1,
+    "e": "87-modda: Bolalar masalalari bo‘yicha komissiyaga."
+   },
+   {
+    "q": "Muddatidan ilgari shartli ozod qilish qanday mahkumga qo‘llanilishi mumkin?",
+    "o": [
+     "Mehnat va o‘qishga halol munosabatda bo‘lgan",
+     "Jarimani oldindan to‘lab qo‘ygan",
+     "Jazoning birinchi kunini o‘tagan",
+     "Faqat ota-onasi so‘ragan"
+    ],
+    "a": 0,
+    "e": "89-modda: Mehnat va o‘qishga halol munosabatda bo‘lgan."
+   }
+  ],
+  "17": [
+   {
+    "q": "Jinoyat kodeksining 93-moddasi nima haqida?",
+    "o": [
+     "Jazo bilan birga tayinlanadigan tibbiy yo‘sindagi majburlov choralarini qo‘llash",
+     "Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish",
+     "Majburlov choralarining maqsadlari",
+     "Tibbiy yo‘sindagi majburlov choralarining turlari"
+    ],
+    "a": 3,
+    "e": "93-modda: Tibbiy yo‘sindagi majburlov choralarining turlari."
+   },
+   {
+    "q": "“Tibbiy yo‘sindagi majburlov choralarini tayinlash” qaysi moddada belgilangan?",
+    "o": [
+     "82¹-modda",
+     "96-modda",
+     "94-modda",
+     "102-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 94-modda."
+   },
+   {
+    "q": "“Tibbiy yo‘sindagi majburlov choralarini qo‘llashni uzaytirish, o‘zgartirish va tugatish” qaysi moddada belgilangan?",
+    "o": [
+     "83-modda",
+     "107-modda",
+     "103¹-modda",
+     "95-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 95-modda."
+   },
+   {
+    "q": "“Majburlov choralarining maqsadlari” qaysi moddada belgilangan?",
+    "o": [
+     "97-modda",
+     "91-modda",
+     "90-modda",
+     "79-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 91-modda."
+   },
+   {
+    "q": "“Jazo bilan birga tayinlanadigan tibbiy yo‘sindagi majburlov choralarini qo‘llash” qaysi moddada belgilangan?",
+    "o": [
+     "101-modda",
+     "96-modda",
+     "102-modda",
+     "83-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 96-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 92-moddasi nima haqida?",
+    "o": [
+     "Tibbiy yo‘sindagi majburlov choralari qo‘llashning umumiy asoslari",
+     "Tibbiy yo‘sindagi majburlov choralarining turlari",
+     "O‘zini o‘zi o‘ldirishga undash",
+     "Sudlanganlik holatining tugallanish yoki sudlanganlikni olib tashlash muddatlarini hisoblash"
+    ],
+    "a": 0,
+    "e": "92-modda: Tibbiy yo‘sindagi majburlov choralari qo‘llashning umumiy asoslari."
+   },
+   {
+    "q": "Tibbiy yo‘sindagi majburlov choralarining maqsadi nima?",
+    "o": [
+     "Shaxsni jazolash va jamiyatdan ajratish",
+     "Zararni pul bilan undirish",
+     "Shaxsni mehnatga majburlash",
+     "Davolash va yangi xavfli qilmishlarning oldini olish"
+    ],
+    "a": 3,
+    "e": "91-modda: Davolash va yangi xavfli qilmishlarning oldini olish."
+   },
+   {
+    "q": "Tibbiy yo‘sindagi majburlov chorasini kim tayinlaydi?",
+    "o": [
+     "Shifokor",
+     "Tergovchi",
+     "Sud",
+     "Hokim"
+    ],
+    "a": 2,
+    "e": "92-modda: Sud tomonidan tibbiy yo‘sindagi majburlov choralari tayinlanishi mumkin."
+   },
+   {
+    "q": "Chorani uzaytirish yoki tugatish uchun sud nimaga asoslanadi?",
+    "o": [
+     "Qarindoshlarning og‘zaki iltimosiga",
+     "Shifokor psixiatrlar komissiyasining xulosasiga",
+     "Qo‘shnilarning arizasiga",
+     "Prokurorning buyrug‘iga"
+    ],
+    "a": 1,
+    "e": "95-modda: Shifokor psixiatrlar komissiyasining xulosasiga."
+   },
+   {
+    "q": "Qaysi biri tibbiy yo‘sindagi majburlov chorasi hisoblanadi?",
+    "o": [
+     "Majburiy ambulatoriya kuzatuvi va davolanish",
+     "Axloq tuzatish ishlari",
+     "Xizmat bo‘yicha cheklash",
+     "Intizomiy qismga yuborish"
+    ],
+    "a": 0,
+    "e": "93-modda: Majburiy ambulatoriya kuzatuvi va davolanish."
+   }
+  ],
+  "18": [
+   {
+    "q": "“Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish” qaysi moddada belgilangan?",
+    "o": [
+     "98-modda",
+     "89-modda",
+     "85-modda",
+     "96-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 98-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 101-moddasi nima haqida?",
+    "o": [
+     "Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, qasddan odam o‘ldirish",
+     "Onaning o‘z chaqalog‘ini qasddan o‘ldirishi",
+     "Majburlov choralari",
+     "Qiynash"
+    ],
+    "a": 0,
+    "e": "101-modda: Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, qasddan odam o‘ldirish."
+   },
+   {
+    "q": "Jinoyat kodeksining 100-moddasi nima haqida?",
+    "o": [
+     "Jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish",
+     "Zaruriy mudofaa chegarasidan chetga chiqib, qasddan odam o‘ldirish",
+     "Jazoni yengilrog‘i bilan almashtirish",
+     "Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, badanga qasddan og‘ir shikast yetkazish"
+    ],
+    "a": 1,
+    "e": "100-modda: Zaruriy mudofaa chegarasidan chetga chiqib, qasddan odam o‘ldirish."
+   },
+   {
+    "q": "Jinoyat kodeksining 99-moddasi nima haqida?",
+    "o": [
+     "Qiynash",
+     "Onaning o‘z chaqalog‘ini qasddan o‘ldirishi",
+     "Tibbiy yo‘sindagi majburlov choralarini tayinlash",
+     "O‘zini o‘zi o‘ldirish darajasiga yetkazish"
+    ],
+    "a": 1,
+    "e": "99-modda: Onaning o‘z chaqalog‘ini qasddan o‘ldirishi."
+   },
+   {
+    "q": "“Qasddan odam o‘ldirish” qaysi moddada belgilangan?",
+    "o": [
+     "97-modda",
+     "95-modda",
+     "99-modda",
+     "94-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 97-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 103-moddasi nima haqida?",
+    "o": [
+     "Ayolni o‘z homilasini sun’iy ravishda tushirishga majburlash",
+     "Jinoiy ravishda homila tushirish (abort)",
+     "Qasddan badanga yengil shikast yetkazish",
+     "O‘zini o‘zi o‘ldirish darajasiga yetkazish"
+    ],
+    "a": 3,
+    "e": "103-modda: O‘zini o‘zi o‘ldirish darajasiga yetkazish."
+   },
+   {
+    "q": "Jinoyat kodeksining 103¹-moddasi nima haqida?",
+    "o": [
+     "Qiynash",
+     "Qasddan badanga yengil shikast yetkazish",
+     "O‘zini o‘zi o‘ldirishga undash",
+     "Tibbiy yo‘sindagi majburlov choralari qo‘llashning umumiy asoslari"
+    ],
+    "a": 2,
+    "e": "103¹-modda: O‘zini o‘zi o‘ldirishga undash."
+   },
+   {
+    "q": "“Ehtiyotsizlik orqasida odam o‘ldirish” qaysi moddada belgilangan?",
+    "o": [
+     "104-modda",
+     "102-modda",
+     "114-modda",
+     "89-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 102-modda."
+   },
+   {
+    "q": "Qasddan odam o‘ldirish uchun (og‘irlashtiruvchi holatlarsiz) qanday jazo belgilangan?",
+    "o": [
+     "Uch yilgacha axloq tuzatish ishlari",
+     "Besh yilgacha ozodlikni cheklash",
+     "Bir yilgacha ozodlikdan mahrum qilish",
+     "O‘n yildan o‘n besh yilgacha ozodlikdan mahrum qilish"
+    ],
+    "a": 3,
+    "e": "97-modda: O‘n yildan o‘n besh yilgacha ozodlikdan mahrum qilish."
+   },
+   {
+    "q": "98-moddadagi kuchli hayajonlanishga nima sabab bo‘ladi?",
+    "o": [
+     "Aybdorning mastligi",
+     "Aybdorning moddiy qiyinchiligi",
+     "Jabrlanuvchining g‘ayriqonuniy zo‘rligi yoki og‘ir haqorati",
+     "Uchinchi shaxsning maslahati"
+    ],
+    "a": 2,
+    "e": "98-modda: Jabrlanuvchining g‘ayriqonuniy zo‘rligi yoki og‘ir haqorati."
+   }
+  ],
+  "19": [
+   {
+    "q": "Jinoyat kodeksining 107-moddasi nima haqida?",
+    "o": [
+     "Jinoiy ravishda homila tushirish (abort)",
+     "Zaruriy mudofaa chegarasidan chetga chiqib, qasddan badanga og‘ir shikast yetkazish",
+     "Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish",
+     "Qasddan badanga o‘rtacha og‘ir shikast yetkazish"
+    ],
+    "a": 1,
+    "e": "107-modda: Zaruriy mudofaa chegarasidan chetga chiqib, qasddan badanga og‘ir shikast yetkazish."
+   },
+   {
+    "q": "Jinoyat kodeksining 105-moddasi nima haqida?",
+    "o": [
+     "Ehtiyotsizlik orqasida odam o‘ldirish",
+     "Qasddan badanga yengil shikast yetkazish",
+     "Qasddan odam o‘ldirish",
+     "Qasddan badanga o‘rtacha og‘ir shikast yetkazish"
+    ],
+    "a": 3,
+    "e": "105-modda: Qasddan badanga o‘rtacha og‘ir shikast yetkazish."
+   },
+   {
+    "q": "“Qasddan badanga og‘ir shikast yetkazish” qaysi moddada belgilangan?",
+    "o": [
+     "108-modda",
+     "104-modda",
+     "102-modda",
+     "106-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 104-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 109-moddasi nima haqida?",
+    "o": [
+     "Onaning o‘z chaqalog‘ini qasddan o‘ldirishi",
+     "O‘zini o‘zi o‘ldirish darajasiga yetkazish",
+     "Qasddan badanga yengil shikast yetkazish",
+     "Qasddan badanga og‘ir shikast yetkazish"
+    ],
+    "a": 2,
+    "e": "109-modda: Qasddan badanga yengil shikast yetkazish."
+   },
+   {
+    "q": "“Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlashning zarur choralari chegarasidan chetga chiqib, badanga qasddan og‘ir shikast yetkazish” qaysi moddada belgilangan?",
+    "o": [
+     "98-modda",
+     "108-modda",
+     "96-modda",
+     "107-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 108-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 111-moddasi nima haqida?",
+    "o": [
+     "Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish",
+     "Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash",
+     "Ehtiyotsizlik orqasida badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazish",
+     "O‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish"
+    ],
+    "a": 2,
+    "e": "111-modda: Ehtiyotsizlik orqasida badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazish."
+   },
+   {
+    "q": "“Qiynash” qaysi moddada belgilangan?",
+    "o": [
+     "115¹-modda",
+     "110-modda",
+     "121-modda",
+     "102-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 110-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 106-moddasi nima haqida?",
+    "o": [
+     "Ehtiyotsizlik orqasida odam o‘ldirish",
+     "Insonni undan a’zolarini va (yoki) to‘qimalarini transplantatsiya uchun olishga rozilik berishga majburlash",
+     "Zaruriy mudofaa chegarasidan chetga chiqib, qasddan badanga og‘ir shikast yetkazish",
+     "Kuchli ruhiy hayajonlanish holatida qasddan badanga og‘ir yoki o‘rtacha og‘ir shikast yetkazish"
+    ],
+    "a": 3,
+    "e": "106-modda: Kuchli ruhiy hayajonlanish holatida qasddan badanga og‘ir yoki o‘rtacha og‘ir shikast yetkazish."
+   },
+   {
+    "q": "Yengil tan jarohatida sog‘liq qancha muddatga yomonlashadi?",
+    "o": [
+     "Bir kundan uch kungacha",
+     "Olti kundan ortiq, yigirma bir kundan ko‘p bo‘lmagan",
+     "Yigirma bir kundan to‘rt oygacha",
+     "To‘rt oydan ortiq"
+    ],
+    "a": 1,
+    "e": "109-modda: Olti kundan ortiq, yigirma bir kundan ko‘p bo‘lmagan."
+   },
+   {
+    "q": "“Qiynash” deganda nima tushuniladi?",
+    "o": [
+     "Muttasil do‘pposlash yoki boshqacha azob beruvchi harakatlar",
+     "Bir martalik og‘zaki haqorat",
+     "Ehtiyotsizlik bilan yetkazilgan jarohat",
+     "Mulkka shikast yetkazish"
+    ],
+    "a": 0,
+    "e": "110-modda: Muttasil ravishda do‘pposlash yoki boshqacha harakatlar bilan qiynash."
+   }
+  ],
+  "20": [
+   {
+    "q": "Jinoyat kodeksining 114-moddasi nima haqida?",
+    "o": [
+     "Bolani chet davlat hududida nazoratsiz qoldirish",
+     "Jinoiy ravishda homila tushirish (abort)",
+     "Ayolni o‘z homilasini sun’iy ravishda tushirishga majburlash",
+     "Ota-onani moddiy ta’minlashdan bo‘yin tovlash"
+    ],
+    "a": 1,
+    "e": "114-modda: Jinoiy ravishda homila tushirish (abort)."
+   },
+   {
+    "q": "Jinoyat kodeksining 112-moddasi nima haqida?",
+    "o": [
+     "Xavf ostida qoldirish",
+     "Nomusga tegish",
+     "O‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish",
+     "Qiynash"
+    ],
+    "a": 2,
+    "e": "112-modda: O‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish."
+   },
+   {
+    "q": "“Kasb yuzasidan o‘z vazifalarini lozim darajada bajarmaslik” qaysi moddada belgilangan?",
+    "o": [
+     "116-modda",
+     "117-modda",
+     "115¹-modda",
+     "121-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 116-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 117-moddasi nima haqida?",
+    "o": [
+     "Xavf ostida qoldirish",
+     "Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish",
+     "Oilaviy (maishiy) zo‘ravonlik",
+     "Bolani almashtirib qo‘yish"
+    ],
+    "a": 0,
+    "e": "117-modda: Xavf ostida qoldirish."
+   },
+   {
+    "q": "“Ayolni o‘z homilasini sun’iy ravishda tushirishga majburlash” qaysi moddada belgilangan?",
+    "o": [
+     "109-modda",
+     "106-modda",
+     "119-modda",
+     "115-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 115-modda."
+   },
+   {
+    "q": "“Insonni undan a’zolarini va (yoki) to‘qimalarini transplantatsiya uchun olishga rozilik berishga majburlash” qaysi moddada belgilangan?",
+    "o": [
+     "109-modda",
+     "105-modda",
+     "115¹-modda",
+     "108-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 115¹-modda."
+   },
+   {
+    "q": "O‘ldirish bilan qo‘rqitish qachon jinoyat hisoblanadi?",
+    "o": [
+     "Faqat yozma shaklda aytilsa",
+     "Faqat guvohlar oldida aytilsa",
+     "Faqat qurol topilsa",
+     "Amalga oshirilishidan xavfsirashga yetarli asos bo‘lsa"
+    ],
+    "a": 3,
+    "e": "112-modda: Amalga oshirilishidan xavfsirashga yetarli asos bo‘lsa."
+   },
+   {
+    "q": "Xavf ostida qoldirish uchun kim javobgar bo‘ladi?",
+    "o": [
+     "Voqeadan keyinroq xabar topgan har kim",
+     "Faqat shifokorlar",
+     "Yordam berishi shart va bunga imkoni bo‘lgan shaxs",
+     "Faqat jabrlanuvchining qarindoshlari"
+    ],
+    "a": 2,
+    "e": "117-modda: Yordam berishi shart va bunga imkoni bo‘lgan shaxs."
+   },
+   {
+    "q": "115¹-modda nimaga majburlashni taqiqlaydi?",
+    "o": [
+     "Qon tahlilini topshirishga",
+     "A’zolarini transplantatsiya uchun olishga rozilik berishga",
+     "Kasalxonaga yotishga",
+     "Dori vositasini sotib olishga"
+    ],
+    "a": 1,
+    "e": "115¹-modda: A’zolarini transplantatsiya uchun olishga rozilik berishga."
+   },
+   {
+    "q": "Kasbiy vazifani lozim darajada bajarmaslik qachon jinoyat bo‘ladi?",
+    "o": [
+     "Badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa",
+     "Bemor xizmatdan norozi bo‘lsa",
+     "Ishga kechikilsa",
+     "Hujjat kech topshirilsa"
+    ],
+    "a": 0,
+    "e": "116-modda: Badanga o‘rtacha og‘ir yoki og‘ir shikast yetkazilishiga sabab bo‘lsa."
+   }
+  ],
+  "21": [
+   {
+    "q": "Jinoyat kodeksining 120-moddasi nima haqida?",
+    "o": [
+     "Besoqolbozlik",
+     "Ota-onani moddiy ta’minlashdan bo‘yin tovlash",
+     "Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish",
+     "Nomusga tegish"
+    ],
+    "a": 0,
+    "e": "120-modda: Besoqolbozlik."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (119-modda): Ushbu moddada nazarda tutilgan harakatlar _____ yoshga to‘lmagan shaxsga nisbatan sodir etilgan bo‘lsa, —",
+    "o": [
+     "yigirma besh",
+     "yigirma bir",
+     "o‘n olti",
+     "o‘n to‘rt"
+    ],
+    "a": 3,
+    "e": "Ushbu moddada nazarda tutilgan harakatlar o‘n to‘rt yoshga to‘lmagan shaxsga nisbatan sodir etilgan bo‘lsa, —"
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (118-modda): _____ yoshga to‘lmagan shaxsning nomusiga tegish, —",
+    "o": [
+     "yigirma bir",
+     "o‘ttiz besh",
+     "o‘n to‘rt",
+     "yigirma besh"
+    ],
+    "a": 2,
+    "e": "O‘n to‘rt yoshga to‘lmagan shaxsning nomusiga tegish, —"
+   },
+   {
+    "q": "Jinoyat kodeksining 121-moddasi nima haqida?",
+    "o": [
+     "Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish",
+     "Shaxsni jinsiy aloqa qilishga majbur etish",
+     "Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish",
+     "Ota-onani moddiy ta’minlashdan bo‘yin tovlash"
+    ],
+    "a": 1,
+    "e": "121-modda: Shaxsni jinsiy aloqa qilishga majbur etish."
+   },
+   {
+    "q": "Jinoyat kodeksining 119-moddasi nima haqida?",
+    "o": [
+     "Shaxsni jinsiy aloqa qilishga majbur etish",
+     "Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish",
+     "Insonni undan a’zolarini va (yoki) to‘qimalarini transplantatsiya uchun olishga rozilik berishga majburlash",
+     "Bolani almashtirib qo‘yish"
+    ],
+    "a": 1,
+    "e": "119-modda: Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish."
+   },
+   {
+    "q": "“Nomusga tegish” qaysi moddada belgilangan?",
+    "o": [
+     "123-modda",
+     "122¹-modda",
+     "105-modda",
+     "118-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 118-modda."
+   },
+   {
+    "q": "121-moddada jabrlanuvchi aybdorga nisbatan qanday holatda bo‘ladi?",
+    "o": [
+     "Undan yoshi katta",
+     "U bilan qarindosh",
+     "Unga notanish",
+     "Xizmat, moddiy yoki boshqa jihatdan qaram"
+    ],
+    "a": 3,
+    "e": "121-modda: Xizmat, moddiy yoki boshqa jihatdan qaram."
+   },
+   {
+    "q": "118-moddadagi jinoyatning belgisi qaysi?",
+    "o": [
+     "Moddiy manfaat evaziga kelishish",
+     "Ehtiyotsizlik oqibatida shikast yetkazish",
+     "Zo‘rlik, qo‘rqitish yoki jabrlanuvchining ojizligidan foydalanish",
+     "Ishonchni suiiste’mol qilib mulk olish"
+    ],
+    "a": 2,
+    "e": "118-modda: Zo‘rlik, qo‘rqitish yoki jabrlanuvchining ojizligidan foydalanish."
+   },
+   {
+    "q": "118-moddaning birinchi qismi bo‘yicha qanday jazo belgilangan?",
+    "o": [
+     "Bazaviy hisoblash miqdorining ellik baravari jarima",
+     "Besh yildan sakkiz yilgacha ozodlikdan mahrum qilish",
+     "Bir yilgacha axloq tuzatish ishlari",
+     "Uch yuz soatgacha majburiy jamoat ishlari"
+    ],
+    "a": 1,
+    "e": "118-modda: Besh yildan sakkiz yilgacha ozodlikdan mahrum qilish."
+   },
+   {
+    "q": "Qaysi holat 118-moddada og‘irroq javobgarlikka sabab bo‘ladi?",
+    "o": [
+     "Bir guruh shaxslar tomonidan sodir etilishi",
+     "Kunduzgi vaqtda sodir etilishi",
+     "Aybdorning ishsizligi",
+     "Birinchi marta sodir etilishi"
+    ],
+    "a": 0,
+    "e": "118-modda: Bir guruh shaxslar tomonidan sodir etilishi."
+   }
+  ],
+  "22": [
+   {
+    "q": "Bo‘sh joyni to‘ldiring (128-modda): _____ yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —",
+    "o": [
+     "o‘n to‘rt",
+     "o‘n olti",
+     "o‘ttiz besh",
+     "yigirma bir"
+    ],
+    "a": 1,
+    "e": "O‘n olti yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —"
+   },
+   {
+    "q": "Jinoyat kodeksining 125¹-moddasi nima haqida?",
+    "o": [
+     "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish",
+     "Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish",
+     "Nomusga tegish",
+     "Jinsiy ehtiyojni zo‘rlik ishlatib g‘ayritabiiy usulda qondirish"
+    ],
+    "a": 1,
+    "e": "125¹-modda: Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish."
+   },
+   {
+    "q": "“O‘n olti yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish” qaysi moddada belgilangan?",
+    "o": [
+     "119-modda",
+     "128-modda",
+     "132-modda",
+     "120-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 128-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 127-moddasi nima haqida?",
+    "o": [
+     "Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash",
+     "Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish",
+     "Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni saqlash, tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish",
+     "Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish"
+    ],
+    "a": 3,
+    "e": "127-modda: Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 125-moddasi nima haqida?",
+    "o": [
+     "Jinoiy ravishda homila tushirish (abort)",
+     "Farzandlikka olish sirini oshkor qilish",
+     "Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni saqlash, tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish",
+     "O‘n olti yoshga to‘lmagan shaxsga nisbatan uyatsiz-buzuq harakatlar qilish"
+    ],
+    "a": 1,
+    "e": "125-modda: Farzandlikka olish sirini oshkor qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 126-moddasi nima haqida?",
+    "o": [
+     "Moddiy madaniy meros obyektlarini nobud qilish, buzish yoki ularga shikast yetkazish",
+     "Ko‘p xotinli bo‘lish",
+     "O‘n olti yoshga to‘lmagan shaxsga nisbatan uyatsiz-buzuq harakatlar qilish",
+     "Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish"
+    ],
+    "a": 1,
+    "e": "126-modda: Ko‘p xotinli bo‘lish."
+   },
+   {
+    "q": "Jinoyat kodeksining 126¹-moddasi nima haqida?",
+    "o": [
+     "Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi",
+     "Oilaviy (maishiy) zo‘ravonlik",
+     "Qo‘shmachilik qilish yoki fohishaxona saqlash",
+     "Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish"
+    ],
+    "a": 1,
+    "e": "126¹-modda: Oilaviy (maishiy) zo‘ravonlik."
+   },
+   {
+    "q": "Jinoyat kodeksining 122¹-moddasi nima haqida?",
+    "o": [
+     "Insonni undan a’zolarini va (yoki) to‘qimalarini transplantatsiya uchun olishga rozilik berishga majburlash",
+     "Ayolni o‘z homilasini sun’iy ravishda tushirishga majburlash",
+     "Bolani chet davlat hududida nazoratsiz qoldirish",
+     "Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish"
+    ],
+    "a": 2,
+    "e": "122¹-modda: Bolani chet davlat hududida nazoratsiz qoldirish."
+   },
+   {
+    "q": "“Tilanchilik qilish” qaysi moddada belgilangan?",
+    "o": [
+     "130¹-modda",
+     "127¹-modda",
+     "129¹-modda",
+     "123-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 127¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 124-moddasi nima haqida?",
+    "o": [
+     "Bolani almashtirib qo‘yish",
+     "Insonni undan a’zolarini va (yoki) to‘qimalarini transplantatsiya uchun olishga rozilik berishga majburlash",
+     "Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish",
+     "Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni saqlash, tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish"
+    ],
+    "a": 0,
+    "e": "124-modda: Bolani almashtirib qo‘yish."
+   }
+  ],
+  "23": [
+   {
+    "q": "Bo‘sh joyni to‘ldiring (128¹-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —",
+    "o": [
+     "yigirma besh",
+     "o‘n olti",
+     "yigirma bir",
+     "o‘ttiz besh"
+    ],
+    "a": 1,
+    "e": "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy usulda qondirish, —"
+   },
+   {
+    "q": "Jinoyat kodeksining 134-moddasi nima haqida?",
+    "o": [
+     "Qabrni tahqirlash",
+     "Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi",
+     "Insonning transplantatsiya qilinadigan a’zolarini va (yoki) to‘qimalarini O‘zbekiston Respublikasidan tashqariga olib chiqish",
+     "Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish"
+    ],
+    "a": 0,
+    "e": "134-modda: Qabrni tahqirlash."
+   },
+   {
+    "q": "“O‘n olti yoshga to‘lmagan shaxsga nisbatan uyatsiz-buzuq harakatlar qilish” qaysi moddada belgilangan?",
+    "o": [
+     "126-modda",
+     "129-modda",
+     "127¹-modda",
+     "124-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 129-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 133-moddasi nima haqida?",
+    "o": [
+     "Fuqarolarning teng huquqliligini buzish",
+     "Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish",
+     "Oilaviy (maishiy) zo‘ravonlik",
+     "Zo‘rlik ishlatib g‘ayriqonuniy ravishda ozodlikdan mahrum qilish"
+    ],
+    "a": 1,
+    "e": "133-modda: Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish."
+   },
+   {
+    "q": "“Moddiy madaniy meros obyektlarini nobud qilish, buzish yoki ularga shikast yetkazish” qaysi moddada belgilangan?",
+    "o": [
+     "127-modda",
+     "138-modda",
+     "126-modda",
+     "132-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 132-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 133¹-moddasi nima haqida?",
+    "o": [
+     "Haqorat qilish",
+     "Tilanchilik qilish",
+     "Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi",
+     "Fuqarolarning teng huquqliligini buzish"
+    ],
+    "a": 2,
+    "e": "133¹-modda: Inson a’zolarining va (yoki) to‘qimalarining oldi-sotdisi."
+   },
+   {
+    "q": "“Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni saqlash, tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish” qaysi moddada belgilangan?",
+    "o": [
+     "130-modda",
+     "129¹-modda",
+     "122¹-modda",
+     "125-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 129¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 130¹-moddasi nima haqida?",
+    "o": [
+     "Qo‘shmachilik qilish yoki fohishaxona saqlash",
+     "Tuhmat",
+     "Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish",
+     "Haqorat qilish"
+    ],
+    "a": 2,
+    "e": "130¹-modda: Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish."
+   },
+   {
+    "q": "Jinoyat kodeksining 128¹-moddasi nima haqida?",
+    "o": [
+     "Odam o‘g‘rilash",
+     "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish",
+     "Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash",
+     "Tilanchilik qilish"
+    ],
+    "a": 1,
+    "e": "128¹-modda: O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (129-modda): _____ yoshga to‘lmagan shaxsga nisbatan zo‘rlik ishlatmay uyatsiz-buzuq harakatlar sodir etish, —",
+    "o": [
+     "o‘n sakkiz",
+     "o‘n olti",
+     "o‘ttiz besh",
+     "yigirma besh"
+    ],
+    "a": 1,
+    "e": "O‘n olti yoshga to‘lmagan shaxsga nisbatan zo‘rlik ishlatmay uyatsiz-buzuq harakatlar sodir etish, —"
+   }
+  ],
+  "24": [
+   {
+    "q": "“Odam o‘g‘rilash” qaysi moddada belgilangan?",
+    "o": [
+     "137-modda",
+     "135-modda",
+     "132-modda",
+     "133-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 137-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 138-moddasi nima haqida?",
+    "o": [
+     "Zo‘rlik ishlatib g‘ayriqonuniy ravishda ozodlikdan mahrum qilish",
+     "Mehnat qilish huquqini buzish",
+     "Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini buzish",
+     "Qabrni tahqirlash"
+    ],
+    "a": 0,
+    "e": "138-modda: Zo‘rlik ishlatib g‘ayriqonuniy ravishda ozodlikdan mahrum qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 135-moddasi nima haqida?",
+    "o": [
+     "O‘n olti yoshga to‘lmagan shaxsga nisbatan uyatsiz-buzuq harakatlar qilish",
+     "Odam savdosi",
+     "Odam o‘g‘rilash",
+     "Zo‘rlik ishlatib g‘ayriqonuniy ravishda ozodlikdan mahrum qilish"
+    ],
+    "a": 1,
+    "e": "135-modda: Odam savdosi."
+   },
+   {
+    "q": "Jinoyat kodeksining 140-moddasi nima haqida?",
+    "o": [
+     "Moddiy madaniy meros obyektlarini nobud qilish, buzish yoki ularga shikast yetkazish",
+     "Saylov huquqining yoki ishonchli vakil vakolatlarining amalga oshirilishiga to‘sqinlik qilish",
+     "Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish",
+     "Haqorat qilish"
+    ],
+    "a": 3,
+    "e": "140-modda: Haqorat qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 136-moddasi nima haqida?",
+    "o": [
+     "Shaxsiy hayot daxlsizligini buzish",
+     "Ayolni erga tegishga majbur qilish yoki uning erga tegishiga to‘sqinlik qilish",
+     "Inson a’zolarini va (yoki) to‘qimalarini olish hamda transplantatsiya qilish shartlarini va (yoki) tartibini buzish",
+     "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxs bilan moddiy qimmatliklar berish yoki mulkiy yoxud boshqacha tarzda manfaatdor etish orqali jinsiy aloqa qilish"
+    ],
+    "a": 1,
+    "e": "136-modda: Ayolni erga tegishga majbur qilish yoki uning erga tegishiga to‘sqinlik qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 139-moddasi nima haqida?",
+    "o": [
+     "Shaxsning sha’nini va qadr-qimmatini kamsituvchi hamda inson hayotining sir tutiladigan tomonlarini aks ettiruvchi ma’lumotlarni oshkor qilish",
+     "Tuhmat",
+     "Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risidagi qonunchilikni buzish",
+     "Qabrni tahqirlash"
+    ],
+    "a": 1,
+    "e": "139-modda: Tuhmat."
+   },
+   {
+    "q": "Odam savdosining maqsadi nima bo‘lishi mumkin?",
+    "o": [
+     "Odamga ta’lim berish",
+     "Odamni davolash",
+     "Odamga uy-joy berish",
+     "Odamdan foydalanish"
+    ],
+    "a": 3,
+    "e": "135-modda: Odamdan foydalanish."
+   },
+   {
+    "q": "Qaysi holat odam o‘g‘rilashda javobgarlikni og‘irlashtiradi?",
+    "o": [
+     "Tunda sodir etilishi",
+     "Boshqa shaharda sodir etilishi",
+     "Voyaga yetmagan shaxsga nisbatan sodir etilishi",
+     "Birinchi marta sodir etilishi"
+    ],
+    "a": 2,
+    "e": "137-modda: Voyaga yetmagan shaxsga nisbatan sodir etilishi."
+   },
+   {
+    "q": "Tuhmat haqoratdan nimasi bilan farq qiladi?",
+    "o": [
+     "Tuhmat faqat yozma bo‘ladi",
+     "Tuhmatda bila turib uydirma tarqatiladi",
+     "Tuhmat faqat mansabdor shaxsga qaratiladi",
+     "Tuhmat jazoga sabab bo‘lmaydi"
+    ],
+    "a": 1,
+    "e": "139-modda: Tuhmatda bila turib uydirma tarqatiladi."
+   },
+   {
+    "q": "Haqorat qilish deganda nima tushuniladi?",
+    "o": [
+     "Shaxsning sha’ni va qadr-qimmatini beodoblik bilan qasddan tahqirlash",
+     "Shaxs haqida yolg‘on uydirma tarqatish",
+     "Shaxsni qo‘rqitib mulkini olish",
+     "Shaxsning xatlarini ochib o‘qish"
+    ],
+    "a": 0,
+    "e": "140-modda: Shaxsning sha’ni va qadr-qimmatini beodoblik bilan qasddan tahqirlash."
+   }
+  ],
+  "25": [
+   {
+    "q": "Jinoyat kodeksining 149²-moddasi nima haqida?",
+    "o": [
+     "Shaxsning sha’nini va qadr-qimmatini kamsituvchi hamda inson hayotining sir tutiladigan tomonlarini aks ettiruvchi ma’lumotlarni oshkor qilish",
+     "Yollanish",
+     "Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini buzish",
+     "O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish"
+    ],
+    "a": 3,
+    "e": "149²-modda: O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (149¹-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "sakkiz",
+     "o‘ttiz",
+     "olti",
+     "besh"
+    ],
+    "a": 1,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "“Mehnat qilish huquqini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "148-modda",
+     "143-modda",
+     "149-modda",
+     "153-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 148-modda."
+   },
+   {
+    "q": "“Fuqarolarning turar joyi daxlsizligini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "142-modda",
+     "148¹-modda",
+     "141¹-modda",
+     "141²-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 142-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (149-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda muallifning shaxsiy nomulkiy huquqlarini buzish oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "besh",
+     "o‘ttiz",
+     "olti",
+     "o‘n besh"
+    ],
+    "a": 1,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda muallifning shaxsiy nomulkiy huquqlarini buzish oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (149³-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "o‘ttiz",
+     "sakkiz",
+     "yigirma",
+     "ikki"
+    ],
+    "a": 0,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "Jinoyat kodeksining 143-moddasi nima haqida?",
+    "o": [
+     "Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risidagi qonunchilikni buzish",
+     "Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini buzish",
+     "Mehnat qilish huquqini buzish",
+     "Mehnatga ma’muriy tarzda majburlash"
+    ],
+    "a": 1,
+    "e": "143-modda: Xat-yozishmalar, telefonda so‘zlashuv, telegraf xabarlari yoki boshqa xabarlarning sir saqlanishi tartibini buzish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (149²-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "uch",
+     "sakkiz",
+     "olti",
+     "o‘ttiz"
+    ],
+    "a": 3,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u yetkazilgan moddiy zararning o‘rnini jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "Jinoyat kodeksining 145-moddasi nima haqida?",
+    "o": [
+     "Vijdon erkinligini buzish",
+     "Shaxsiy hayot daxlsizligini buzish",
+     "Mehnatga ma’muriy tarzda majburlash",
+     "Odam savdosi"
+    ],
+    "a": 0,
+    "e": "145-modda: Vijdon erkinligini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 141³-moddasi nima haqida?",
+    "o": [
+     "Fuqarolarning turar joyi daxlsizligini buzish",
+     "Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish",
+     "Shaxsning sha’nini va qadr-qimmatini kamsituvchi hamda inson hayotining sir tutiladigan tomonlarini aks ettiruvchi ma’lumotlarni oshkor qilish",
+     "Muallifning shaxsiy nomulkiy huquqlarini buzish"
+    ],
+    "a": 2,
+    "e": "141³-modda: Shaxsning sha’nini va qadr-qimmatini kamsituvchi hamda inson hayotining sir tutiladigan tomonlarini aks ettiruvchi ma’lumotlarni oshkor qilish."
+   }
+  ],
+  "26": [
+   {
+    "q": "Jinoyat kodeksining 150-moddasi nima haqida?",
+    "o": [
+     "Urushni targ‘ib qilish",
+     "Saylov huquqining yoki ishonchli vakil vakolatlarining amalga oshirilishiga to‘sqinlik qilish",
+     "O‘zbekiston Respublikasi Prezidentiga tajovuz qilish",
+     "Urushning qonun va udumlarini buzish"
+    ],
+    "a": 0,
+    "e": "150-modda: Urushni targ‘ib qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 155²-moddasi nima haqida?",
+    "o": [
+     "Agressiya",
+     "Urushning qonun va udumlarini buzish",
+     "Terrorchilik faoliyatini amalga oshirish maqsadida o‘quvdan o‘tish, chiqish yoki harakatlanish",
+     "Genotsid"
+    ],
+    "a": 2,
+    "e": "155²-modda: Terrorchilik faoliyatini amalga oshirish maqsadida o‘quvdan o‘tish, chiqish yoki harakatlanish."
+   },
+   {
+    "q": "Jinoyat kodeksining 154¹-moddasi nima haqida?",
+    "o": [
+     "Chet davlatlarning harbiy xizmatiga, xavfsizlik, politsiya, harbiy adliya organlari yoki shunga o‘xshash boshqa organlariga xizmatga kirish, yollanish",
+     "Davlat sirlarini oshkor qilish",
+     "Agressiya",
+     "Saylov huquqining yoki ishonchli vakil vakolatlarining amalga oshirilishiga to‘sqinlik qilish"
+    ],
+    "a": 0,
+    "e": "154¹-modda: Chet davlatlarning harbiy xizmatiga, xavfsizlik, politsiya, harbiy adliya organlari yoki shunga o‘xshash boshqa organlariga xizmatga kirish, yollanish."
+   },
+   {
+    "q": "“Terrorizmni moliyalashtirish” qaysi moddada belgilangan?",
+    "o": [
+     "155¹-modda",
+     "155³-modda",
+     "154-modda",
+     "153-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 155³-modda."
+   },
+   {
+    "q": "“Genotsid” qaysi moddada belgilangan?",
+    "o": [
+     "147-modda",
+     "153-modda",
+     "155-modda",
+     "160-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 153-modda."
+   },
+   {
+    "q": "“Milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atish” qaysi moddada belgilangan?",
+    "o": [
+     "160-modda",
+     "149¹-modda",
+     "156-modda",
+     "166-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 156-modda."
+   },
+   {
+    "q": "“Agressiya” qaysi moddada belgilangan?",
+    "o": [
+     "156-modda",
+     "147-modda",
+     "151-modda",
+     "149³-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 151-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 154-moddasi nima haqida?",
+    "o": [
+     "Yollanish",
+     "O‘zbekiston Respublikasining konstitutsiyaviy tuzumiga tajovuz qilish",
+     "Davlat siri yoki harbiy sir hisoblangan hujjatlarni yo‘qotish",
+     "Urushni targ‘ib qilish"
+    ],
+    "a": 0,
+    "e": "154-modda: Yollanish."
+   },
+   {
+    "q": "“Urushning qonun va udumlarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "148²-modda",
+     "152-modda",
+     "155³-modda",
+     "158-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 152-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 155-moddasi nima haqida?",
+    "o": [
+     "O‘zbekiston Respublikasi Prezidentiga tajovuz qilish",
+     "Terrorizm",
+     "Urushni targ‘ib qilish",
+     "Mehnat qilish huquqini buzish"
+    ],
+    "a": 1,
+    "e": "155-modda: Terrorizm."
+   }
+  ],
+  "27": [
+   {
+    "q": "Jinoyat kodeksining 159-moddasi nima haqida?",
+    "o": [
+     "Davlat sirlarini oshkor qilish",
+     "O‘zbekiston Respublikasining konstitutsiyaviy tuzumiga tajovuz qilish",
+     "O‘g‘rilik",
+     "O‘zbekiston Respublikasi Prezidentiga tajovuz qilish"
+    ],
+    "a": 1,
+    "e": "159-modda: O‘zbekiston Respublikasining konstitutsiyaviy tuzumiga tajovuz qilish."
+   },
+   {
+    "q": "“Qo‘poruvchilik” qaysi moddada belgilangan?",
+    "o": [
+     "170-modda",
+     "161-modda",
+     "166-modda",
+     "155²-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 161-modda."
+   },
+   {
+    "q": "“Josuslik” qaysi moddada belgilangan?",
+    "o": [
+     "155²-modda",
+     "155³-modda",
+     "160-modda",
+     "162-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 160-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 157-moddasi nima haqida?",
+    "o": [
+     "Terrorizmni moliyalashtirish",
+     "Davlat sirlarini oshkor qilish",
+     "Davlatga xoinlik qilish",
+     "Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish"
+    ],
+    "a": 2,
+    "e": "157-modda: Davlatga xoinlik qilish."
+   },
+   {
+    "q": "“Davlat siri yoki harbiy sir hisoblangan hujjatlarni yo‘qotish” qaysi moddada belgilangan?",
+    "o": [
+     "165-modda",
+     "163-modda",
+     "159-modda",
+     "158-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 163-modda."
+   },
+   {
+    "q": "“Davlat sirlarini oshkor qilish” qaysi moddada belgilangan?",
+    "o": [
+     "167-modda",
+     "165-modda",
+     "156-modda",
+     "162-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 162-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 158-moddasi nima haqida?",
+    "o": [
+     "Urushning qonun va udumlarini buzish",
+     "Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish",
+     "Agressiya",
+     "O‘zbekiston Respublikasi Prezidentiga tajovuz qilish"
+    ],
+    "a": 3,
+    "e": "158-modda: O‘zbekiston Respublikasi Prezidentiga tajovuz qilish."
+   },
+   {
+    "q": "Davlatga xoinlik jinoyatining subyekti kim?",
+    "o": [
+     "Faqat chet el fuqarosi",
+     "Faqat fuqaroligi bo‘lmagan shaxs",
+     "Faqat harbiy xizmatchi",
+     "O‘zbekiston Respublikasining fuqarosi"
+    ],
+    "a": 3,
+    "e": "157-modda: O‘zbekiston Respublikasining fuqarosi."
+   },
+   {
+    "q": "Qo‘poruvchilik uchun qanday jazo belgilangan?",
+    "o": [
+     "Uch yildan besh yilgacha ozodlikni cheklash",
+     "Uch yilgacha ozodlikdan mahrum qilish",
+     "O‘n yildan yigirma yilgacha ozodlikdan mahrum qilish",
+     "Bazaviy hisoblash miqdorida jarima"
+    ],
+    "a": 2,
+    "e": "161-modda: O‘n yildan yigirma yilgacha ozodlikdan mahrum qilish."
+   },
+   {
+    "q": "Davlat sirini oshkor qilish uchun kim javobgar?",
+    "o": [
+     "Sirni tasodifan eshitib qolgan har kim",
+     "Ma’lumot ishonib topshirilgan yoki xizmati yuzasidan undan xabardor shaxs",
+     "Faqat chet ellik jurnalist",
+     "Faqat hujjatni yozgan idora"
+    ],
+    "a": 1,
+    "e": "162-modda: Ma’lumot ishonib topshirilgan yoki xizmati yuzasidan undan xabardor shaxs."
+   }
+  ],
+  "28": [
+   {
+    "q": "“Talonchilik” qaysi moddada belgilangan?",
+    "o": [
+     "166-modda",
+     "160-modda",
+     "169-modda",
+     "170-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 166-modda."
+   },
+   {
+    "q": "“O‘g‘rilik” qaysi moddada belgilangan?",
+    "o": [
+     "166-modda",
+     "161-modda",
+     "167-modda",
+     "169-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 169-modda."
+   },
+   {
+    "q": "“Bosqinchilik” qaysi moddada belgilangan?",
+    "o": [
+     "154¹-modda",
+     "164-modda",
+     "173-modda",
+     "168-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 164-modda."
+   },
+   {
+    "q": "“Tovlamachilik” qaysi moddada belgilangan?",
+    "o": [
+     "155³-modda",
+     "157-modda",
+     "172-modda",
+     "165-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 165-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 168-moddasi nima haqida?",
+    "o": [
+     "Davlat siri yoki harbiy sir hisoblangan hujjatlarni yo‘qotish",
+     "Bosqinchilik",
+     "Firibgarlik",
+     "Soxta to‘lovga qobiliyatsizlik"
+    ],
+    "a": 2,
+    "e": "168-modda: Firibgarlik."
+   },
+   {
+    "q": "Jinoyat kodeksining 167-moddasi nima haqida?",
+    "o": [
+     "Milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atish",
+     "Mulkni qo‘riqlashga vijdonsiz munosabatda bo‘lish",
+     "O‘zlashtirish yoki rastrata yo‘li bilan talon-toroj qilish",
+     "Firibgarlik"
+    ],
+    "a": 2,
+    "e": "167-modda: O‘zlashtirish yoki rastrata yo‘li bilan talon-toroj qilish."
+   },
+   {
+    "q": "Firibgarlikda mulk qanday yo‘l bilan qo‘lga kiritiladi?",
+    "o": [
+     "Aldash yoki ishonchni suiiste’mol qilish",
+     "Ochiqdan-ochiq tortib olish",
+     "Yashirincha olib ketish",
+     "Hujum qilish"
+    ],
+    "a": 0,
+    "e": "168-modda: Aldash yoki ishonchni suiiste’mol qilish."
+   },
+   {
+    "q": "“Kissavurlik” qaysi jinoyatning turi?",
+    "o": [
+     "Talonchilik",
+     "Bosqinchilik",
+     "Firibgarlik",
+     "O‘g‘rilik"
+    ],
+    "a": 3,
+    "e": "169-modda: O‘g‘rilikning jabrlanuvchi kiyimi, sumkasi yoki qo‘l yukidagi ashyoga nisbatan turi (kissavurlik)."
+   },
+   {
+    "q": "Bosqinchilikni talonchilikdan nima ajratadi?",
+    "o": [
+     "Mulkning yashirin olinishi",
+     "Mulkning aldab olinishi",
+     "Hayot yoki sog‘liq uchun xavfli zo‘rlik bilan hujum",
+     "Mulkning qaytarib berilishi"
+    ],
+    "a": 2,
+    "e": "164-modda: Hayot yoki sog‘liq uchun xavfli zo‘rlik bilan hujum."
+   },
+   {
+    "q": "O‘zlashtirish yoki rastratada qanday mulk talon-toroj qilinadi?",
+    "o": [
+     "Ko‘chadan topib olingan",
+     "Aybdorga ishonib topshirilgan yoki uning ixtiyoridagi",
+     "Qo‘rqitib talab qilingan",
+     "Hujum qilib tortib olingan"
+    ],
+    "a": 1,
+    "e": "167-modda: Aybdorga ishonib topshirilgan yoki uning ixtiyoridagi."
+   }
+  ],
+  "29": [
+   {
+    "q": "Jinoyat kodeksining 171-moddasi nima haqida?",
+    "o": [
+     "Tovlamachilik",
+     "Jinoiy yo‘l bilan topilgan mulkni olish yoki o‘tkazish",
+     "Aldash yoki ishonchni suiiste’mol qilish yo‘li bilan mulkiy zarar yetkazish",
+     "Soxta tadbirkorlik"
+    ],
+    "a": 1,
+    "e": "171-modda: Jinoiy yo‘l bilan topilgan mulkni olish yoki o‘tkazish."
+   },
+   {
+    "q": "Jinoyat kodeksining 170-moddasi nima haqida?",
+    "o": [
+     "Davlat sirlarini oshkor qilish",
+     "Tovlamachilik",
+     "Aldash yoki ishonchni suiiste’mol qilish yo‘li bilan mulkiy zarar yetkazish",
+     "Bosqinchilik"
+    ],
+    "a": 2,
+    "e": "170-modda: Aldash yoki ishonchni suiiste’mol qilish yo‘li bilan mulkiy zarar yetkazish."
+   },
+   {
+    "q": "“Mulkni qo‘riqlashga vijdonsiz munosabatda bo‘lish” qaysi moddada belgilangan?",
+    "o": [
+     "177-modda",
+     "172-modda",
+     "173-modda",
+     "184-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 172-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 173-moddasi nima haqida?",
+    "o": [
+     "Mulkni qasddan nobud qilish yoki unga zarar yetkazish",
+     "Tovlamachilik",
+     "Davlat sirlarini oshkor qilish",
+     "Qimmatbaho metallar yoki toshlarni topshirish qoidalarini buzish"
+    ],
+    "a": 0,
+    "e": "173-modda: Mulkni qasddan nobud qilish yoki unga zarar yetkazish."
+   },
+   {
+    "q": "170-moddadagi jinoyatda nima bo‘lmasligi kerak?",
+    "o": [
+     "Talon-toroj qilish alomatlari",
+     "Aldash",
+     "Mulkiy zarar",
+     "Ishonchni suiiste’mol qilish"
+    ],
+    "a": 0,
+    "e": "170-modda: Talon-toroj qilish alomatlari."
+   },
+   {
+    "q": "Jinoiy yo‘l bilan topilgan mulkni olish uchun shaxs qachon javobgar?",
+    "o": [
+     "Mulkni bozordan bilmasdan sotib olsa",
+     "Mulk sovg‘a qilingan bo‘lsa",
+     "Mulkning narxini bilmasa",
+     "Mulk jinoiy yo‘l bilan topilganini bila turib olsa"
+    ],
+    "a": 3,
+    "e": "171-modda: Mulk jinoiy yo‘l bilan topilganini bila turib olsa."
+   },
+   {
+    "q": "Qo‘riqchining vijdonsizligi qachon jinoyat bo‘ladi?",
+    "o": [
+     "Navbatchilikka bir marta kechiksa",
+     "Mulk egasi norozi bo‘lsa",
+     "Ko‘p miqdorda zarar yetkazilishiga sabab bo‘lsa",
+     "Hisobot topshirmasa"
+    ],
+    "a": 2,
+    "e": "172-modda: Ko‘p miqdorda zarar yetkazilishiga sabab bo‘lsa."
+   },
+   {
+    "q": "O‘zganing mulkini qasddan nobud qilish qancha zarar yetkazilsa jinoyat hisoblanadi?",
+    "o": [
+     "Har qanday miqdorda",
+     "Ancha miqdorda",
+     "Faqat juda ko‘p miqdorda",
+     "Zarar yetkazilmasa ham"
+    ],
+    "a": 1,
+    "e": "173-modda: Ancha miqdorda."
+   },
+   {
+    "q": "Mulkni nobud qilishda qaysi usul javobgarlikni og‘irlashtiradi?",
+    "o": [
+     "Atrofdagilar uchun xavfli usul",
+     "Yashirin usul",
+     "Tez bajariladigan usul",
+     "Arzon vositalar bilan qilinadigan usul"
+    ],
+    "a": 0,
+    "e": "173-modda: Atrofdagilar uchun xavfli usul."
+   },
+   {
+    "q": "Qaysi sabab mulkni nobud qilish uchun jazoni og‘irlashtiradi?",
+    "o": [
+     "Ehtiyotsizlik",
+     "Shaxsiy beparvolik",
+     "Bilimsizlik",
+     "Millatlararo yoki irqiy adovat"
+    ],
+    "a": 3,
+    "e": "173-modda: Millatlararo yoki irqiy adovat."
+   }
+  ],
+  "30": [
+   {
+    "q": "Bo‘sh joyni to‘ldiring (185²-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "o‘ttiz",
+     "o‘n",
+     "o‘n besh",
+     "olti"
+    ],
+    "a": 0,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (181-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "o‘n besh",
+     "besh",
+     "o‘ttiz",
+     "ikki"
+    ],
+    "a": 2,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "“Valyuta qimmatliklarini, qimmatbaho metallar va (yoki) qimmatbaho toshlarni qonunga xilof ravishda olish yoki o‘tkazish” qaysi moddada belgilangan?",
+    "o": [
+     "186¹-modda",
+     "185¹-modda",
+     "177-modda",
+     "167-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 177-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (180-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "uch",
+     "o‘ttiz",
+     "o‘n besh",
+     "yigirma"
+    ],
+    "a": 1,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "Jinoyat kodeksining 181-moddasi nima haqida?",
+    "o": [
+     "To‘lovga qobiliyatsizlikni yashirish",
+     "Soliqlarni yoki yig‘imlarni to‘lashdan bo‘yin tovlash",
+     "O‘zbekiston Respublikasining manfaatlariga xilof ravishda bitimlar tuzish",
+     "Budjet va smeta-shtat intizomini buzish"
+    ],
+    "a": 0,
+    "e": "181-modda: To‘lovga qobiliyatsizlikni yashirish."
+   },
+   {
+    "q": "“Qalbaki pul, aksiz markasi yoki qimmatli qog‘ozlar yasash, ularni o‘tkazish” qaysi moddada belgilangan?",
+    "o": [
+     "167-modda",
+     "166-modda",
+     "163-modda",
+     "176-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 176-modda."
+   },
+   {
+    "q": "“Qasddan to‘lovga qobiliyatsizlikka olib kelish” qaysi moddada belgilangan?",
+    "o": [
+     "179-modda",
+     "181¹-modda",
+     "186¹-modda",
+     "184-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 181¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 185-moddasi nima haqida?",
+    "o": [
+     "Qasddan to‘lovga qobiliyatsizlikka olib kelish",
+     "Valyuta qimmatliklarini, qimmatbaho metallar va (yoki) qimmatbaho toshlarni qonunga xilof ravishda olish yoki o‘tkazish",
+     "Qimmatbaho metallar yoki toshlarni topshirish qoidalarini buzish",
+     "Qonunga xilof ravishda axborot to‘plash, uni oshkor qilish yoki undan foydalanish"
+    ],
+    "a": 2,
+    "e": "185-modda: Qimmatbaho metallar yoki toshlarni topshirish qoidalarini buzish."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (181¹-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "o‘ttiz",
+     "bir",
+     "yigirma",
+     "ikki"
+    ],
+    "a": 0,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "“Rangli metallar, ularning parcha va rezgi chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni o‘tkazish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "185¹-modda",
+     "186¹-modda",
+     "182-modda",
+     "178-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 185¹-modda."
+   }
+  ],
+  "31": [
+   {
+    "q": "Jinoyat kodeksining 189-moddasi nima haqida?",
+    "o": [
+     "Bojxona to‘g‘risidagi qonunchilikni buzish",
+     "Savdo yoki xizmat ko‘rsatish qoidalarini buzish",
+     "Pul mablag‘larini va (yoki) boshqa mol-mulkni jalb etishga doir noqonuniy faoliyat",
+     "Budjet va smeta-shtat intizomini buzish"
+    ],
+    "a": 1,
+    "e": "189-modda: Savdo yoki xizmat ko‘rsatish qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 188¹-moddasi nima haqida?",
+    "o": [
+     "Xususiy mulk huquqini buzish",
+     "Rangli metallar, ularning parcha va rezgi chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni o‘tkazish qoidalarini buzish",
+     "Pul mablag‘larini va (yoki) boshqa mol-mulkni jalb etishga doir noqonuniy faoliyat",
+     "Qonunga xilof ravishda axborot to‘plash, uni oshkor qilish yoki undan foydalanish"
+    ],
+    "a": 2,
+    "e": "188¹-modda: Pul mablag‘larini va (yoki) boshqa mol-mulkni jalb etishga doir noqonuniy faoliyat."
+   },
+   {
+    "q": "Jinoyat kodeksining 192-moddasi nima haqida?",
+    "o": [
+     "Raqobatchini obro‘sizlantirish",
+     "Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish",
+     "Ekologiya xavfsizligiga oid normalar va talablarni buzish",
+     "Faoliyat bilan litsenziyasiz yoki ruxsat etish xususiyatiga ega hujjatsiz yoxud xabarnoma yubormasdan shug‘ullanish"
+    ],
+    "a": 0,
+    "e": "192-modda: Raqobatchini obro‘sizlantirish."
+   },
+   {
+    "q": "“Noqonuniy tadbirkorlik faoliyati” qaysi moddada belgilangan?",
+    "o": [
+     "192¹-modda",
+     "186¹-modda",
+     "180-modda",
+     "188-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 188-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (189-modda): Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran _____ kunlik muddatda savdo yoki xizmat ko‘rsatish qoidalari buzilishining oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi.",
+    "o": [
+     "bir",
+     "o‘ttiz",
+     "besh",
+     "uch"
+    ],
+    "a": 1,
+    "e": "Birinchi marta jinoyat sodir etgan shaxs, agar u jinoyat aniqlangan kundan e’tiboran o‘ttiz kunlik muddatda savdo yoki xizmat ko‘rsatish qoidalari buzilishining oqibatlarini bartaraf etgan va yetkazilgan moddiy zararning o‘rnini qoplagan bo‘lsa, javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "“Qonunga xilof ravishda axborot to‘plash, uni oshkor qilish yoki undan foydalanish” qaysi moddada belgilangan?",
+    "o": [
+     "191-modda",
+     "184¹-modda",
+     "190-modda",
+     "192⁶-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 191-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 186²-moddasi nima haqida?",
+    "o": [
+     "Raqobatchini obro‘sizlantirish",
+     "Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish",
+     "Chigitdan olinadigan mahsulotni qonunga xilof ravishda ishlab chiqarish yoki muomalaga kiritish",
+     "Noqonuniy tadbirkorlik faoliyati"
+    ],
+    "a": 2,
+    "e": "186²-modda: Chigitdan olinadigan mahsulotni qonunga xilof ravishda ishlab chiqarish yoki muomalaga kiritish."
+   },
+   {
+    "q": "Jinoyat kodeksining 190-moddasi nima haqida?",
+    "o": [
+     "Faoliyat bilan litsenziyasiz yoki ruxsat etish xususiyatiga ega hujjatsiz yoxud xabarnoma yubormasdan shug‘ullanish",
+     "Xususiy mulk huquqini buzish",
+     "Qimmatbaho metallar yoki toshlarni topshirish qoidalarini buzish",
+     "Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish"
+    ],
+    "a": 0,
+    "e": "190-modda: Faoliyat bilan litsenziyasiz yoki ruxsat etish xususiyatiga ega hujjatsiz yoxud xabarnoma yubormasdan shug‘ullanish."
+   },
+   {
+    "q": "“Etil spirtini, alkogolli va tamaki mahsulotlarini, shuningdek tamakini hamda nikotinni iste’mol qilish moslamalarini qonunga xilof ravishda muomalaga kiritish yoki ishlab chiqarish” qaysi moddada belgilangan?",
+    "o": [
+     "186¹-modda",
+     "181¹-modda",
+     "188-modda",
+     "184-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 186¹-modda."
+   },
+   {
+    "q": "“Raqobatchini obro‘sizlantirish” deganda nima tushuniladi?",
+    "o": [
+     "Raqobatchidan arzonroq narx qo‘yish",
+     "Raqobatchi mahsulotini sotib olish",
+     "Ishbilarmonlik nufuziga putur yetkazish uchun bila turib yolg‘on ma’lumot tarqatish",
+     "O‘z mahsulotini halol reklama qilish"
+    ],
+    "a": 2,
+    "e": "192-modda: Ishbilarmonlik nufuziga putur yetkazish uchun bila turib yolg‘on ma’lumot tarqatish."
+   }
+  ],
+  "32": [
+   {
+    "q": "“Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish” qaysi moddada belgilangan?",
+    "o": [
+     "194-modda",
+     "186²-modda",
+     "192³-modda",
+     "185²-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 192³-modda."
+   },
+   {
+    "q": "“Tadbirkorlik subyektlarining faoliyatini tekshirish va moliya-xo‘jalik faoliyatini taftish qilish tartibini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "192²-modda",
+     "192³-modda",
+     "185¹-modda",
+     "190-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 192²-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 192⁷-moddasi nima haqida?",
+    "o": [
+     "Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish",
+     "Nodavlat tijorat tashkilotining yoki boshqa nodavlat tashkilotining xizmatchisini pora evaziga og‘dirib olish",
+     "Litsenziyalash to‘g‘risidagi qonunchilikni va ruxsat berish tartib-taomillari to‘g‘risidagi qonunchilikni buzish",
+     "Tijoratda pora evaziga og‘dirib olish"
+    ],
+    "a": 0,
+    "e": "192⁷-modda: Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish."
+   },
+   {
+    "q": "Jinoyat kodeksining 192¹¹-moddasi nima haqida?",
+    "o": [
+     "Ekinzorlarni, o‘rmonlarni, daraxtlarni yoki boshqa o‘simliklarni shikastlantirish yoxud nobud qilish",
+     "Nodavlat tijorat tashkilotida yoki boshqa nodavlat tashkilotida mansabdor shaxslar tomonidan o‘z vakolatlarini suiiste’mol qilish",
+     "Faoliyat bilan litsenziyasiz yoki ruxsat etish xususiyatiga ega hujjatsiz yoxud xabarnoma yubormasdan shug‘ullanish",
+     "Litsenziyalash to‘g‘risidagi qonunchilikni va ruxsat berish tartib-taomillari to‘g‘risidagi qonunchilikni buzish"
+    ],
+    "a": 1,
+    "e": "192¹¹-modda: Nodavlat tijorat tashkilotida yoki boshqa nodavlat tashkilotida mansabdor shaxslar tomonidan o‘z vakolatlarini suiiste’mol qilish."
+   },
+   {
+    "q": "“Tadbirkorlik subyektlarining hisobvaraqlarida pul mablag‘lari mavjudligi to‘g‘risidagi axborotni qonunga xilof ravishda talab qilib olish” qaysi moddada belgilangan?",
+    "o": [
+     "198-modda",
+     "192⁸-modda",
+     "192-modda",
+     "197¹-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 192⁸-modda."
+   },
+   {
+    "q": "“Imtiyozlar va preferensiyalarni qo‘llashni g‘ayriqonuniy ravishda rad etish, qo‘llamaslik yoki qo‘llashga to‘sqinlik qilish” qaysi moddada belgilangan?",
+    "o": [
+     "195-modda",
+     "188-modda",
+     "192⁶-modda",
+     "192⁹-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 192⁶-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 192¹²-moddasi nima haqida?",
+    "o": [
+     "Pul mablag‘larini qonunga xilof ravishda o‘tkazish yoki olib qo‘yish yoxud ularni o‘z vaqtida qaytarmaslik",
+     "Foydali qazilmalarni ruxsatnomasiz qazib olish",
+     "Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish",
+     "Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish"
+    ],
+    "a": 0,
+    "e": "192¹²-modda: Pul mablag‘larini qonunga xilof ravishda o‘tkazish yoki olib qo‘yish yoxud ularni o‘z vaqtida qaytarmaslik."
+   },
+   {
+    "q": "Jinoyat kodeksining 192⁴-moddasi nima haqida?",
+    "o": [
+     "Tadbirkorlik subyektlarini homiylikka va boshqa tadbirlarga majburiy jalb etish",
+     "Savdo yoki xizmat ko‘rsatish qoidalarini buzish",
+     "Tadbirkorlik subyektlarining faoliyatini tekshirish va moliya-xo‘jalik faoliyatini taftish qilish tartibini buzish",
+     "Raqobatchini obro‘sizlantirish"
+    ],
+    "a": 0,
+    "e": "192⁴-modda: Tadbirkorlik subyektlarini homiylikka va boshqa tadbirlarga majburiy jalb etish."
+   },
+   {
+    "q": "Jinoyat kodeksining 192¹-moddasi nima haqida?",
+    "o": [
+     "Xususiy mulk huquqini buzish",
+     "Soliqlarni yoki yig‘imlarni to‘lashdan bo‘yin tovlash",
+     "Atrof tabiiy muhitning ifloslanganligi to‘g‘risidagi ma’lumotlarni qasddan yashirish yoki buzib ko‘rsatish",
+     "Rangli metallar, ularning parcha va rezgi chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni o‘tkazish qoidalarini buzish"
+    ],
+    "a": 0,
+    "e": "192¹-modda: Xususiy mulk huquqini buzish."
+   },
+   {
+    "q": "“Litsenziyalash to‘g‘risidagi qonunchilikni va ruxsat berish tartib-taomillari to‘g‘risidagi qonunchilikni buzish” qaysi moddada belgilangan?",
+    "o": [
+     "196¹-modda",
+     "188¹-modda",
+     "192⁵-modda",
+     "192¹-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 192⁵-modda."
+   }
+  ],
+  "33": [
+   {
+    "q": "“Hayvonot yoki o‘simlik dunyosidan foydalanish tartibini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "210-modda",
+     "202-modda",
+     "211-modda",
+     "196¹-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 202-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 203-moddasi nima haqida?",
+    "o": [
+     "Atrof tabiiy muhitni ifloslantirish",
+     "Suv yoki suv havzalaridan foydalanish shartlarini buzish",
+     "Hayvonlarga nisbatan shafqatsiz munosabatda bo‘lish",
+     "Sport musobaqalari ishtirokchilari va tashkilotchilarining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi"
+    ],
+    "a": 1,
+    "e": "203-modda: Suv yoki suv havzalaridan foydalanish shartlarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 196¹-moddasi nima haqida?",
+    "o": [
+     "Hokimiyat yoki mansab vakolatini suiiste’mol qilish",
+     "Foydali qazilmalarni ruxsatnomasiz qazib olish",
+     "Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish",
+     "Yer, yer osti boyliklaridan foydalanish shartlarini yoki ularni muhofaza qilish talablarini buzish"
+    ],
+    "a": 1,
+    "e": "196¹-modda: Foydali qazilmalarni ruxsatnomasiz qazib olish."
+   },
+   {
+    "q": "“Ekinzorlarni, o‘rmonlarni, daraxtlarni yoki boshqa o‘simliklarni shikastlantirish yoxud nobud qilish” qaysi moddada belgilangan?",
+    "o": [
+     "198¹-modda",
+     "198-modda",
+     "192¹⁰-modda",
+     "192¹¹-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 198-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 196²-moddasi nima haqida?",
+    "o": [
+     "Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish",
+     "Foydali qazilmalarni oltin izlovchilar usulida ruxsatnomasiz qazib olish",
+     "Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha choralar ko‘rmaslik",
+     "Muhofaza etiladigan tabiiy hududlarning rejimini buzish"
+    ],
+    "a": 1,
+    "e": "196²-modda: Foydali qazilmalarni oltin izlovchilar usulida ruxsatnomasiz qazib olish."
+   },
+   {
+    "q": "Jinoyat kodeksining 199-moddasi nima haqida?",
+    "o": [
+     "Qonunga xilof ravishda o‘rmon fondi yerlarini berish, ulardan foydalanish, ularda bino-inshootlar qurish",
+     "O‘simliklar kasalliklari yoki zararkunandalari bilan kurash talablarini buzish",
+     "Pora berish",
+     "Foydali qazilmalarni oltin izlovchilar usulida ruxsatnomasiz qazib olish"
+    ],
+    "a": 1,
+    "e": "199-modda: O‘simliklar kasalliklari yoki zararkunandalari bilan kurash talablarini buzish."
+   },
+   {
+    "q": "“Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha choralar ko‘rmaslik” qaysi moddada belgilangan?",
+    "o": [
+     "197¹-modda",
+     "197-modda",
+     "201-modda",
+     "198-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 197¹-modda."
+   },
+   {
+    "q": "“Qonunga xilof ravishda o‘rmon fondi yerlarini berish, ulardan foydalanish, ularda bino-inshootlar qurish” qaysi moddada belgilangan?",
+    "o": [
+     "208-modda",
+     "205-modda",
+     "192⁹-modda",
+     "198¹-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 198¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 204-moddasi nima haqida?",
+    "o": [
+     "Muhofaza etiladigan tabiiy hududlarning rejimini buzish",
+     "Suv yoki suv havzalaridan foydalanish shartlarini buzish",
+     "Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha choralar ko‘rmaslik",
+     "Yer, yer osti boyliklaridan foydalanish shartlarini yoki ularni muhofaza qilish talablarini buzish"
+    ],
+    "a": 0,
+    "e": "204-modda: Muhofaza etiladigan tabiiy hududlarning rejimini buzish."
+   },
+   {
+    "q": "“Ekologiya xavfsizligiga oid normalar va talablarni buzish” qaysi moddada belgilangan?",
+    "o": [
+     "193-modda",
+     "199-modda",
+     "192⁸-modda",
+     "192⁹-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 193-modda."
+   }
+  ],
+  "34": [
+   {
+    "q": "Jinoyat kodeksining 214-moddasi nima haqida?",
+    "o": [
+     "Mansabga sovuqqonlik bilan qarash",
+     "Sport musobaqalari ishtirokchilari va tashkilotchilarini pora evaziga og‘dirib olish",
+     "Jamoat birlashmalari yoki diniy tashkilotlarni qonunga xilof ravishda tuzish",
+     "Davlat organi, davlat ishtirokidagi tashkilot yoki fuqarolarning o‘zini o‘zi boshqarish organi xizmatchisining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi"
+    ],
+    "a": 3,
+    "e": "214-modda: Davlat organi, davlat ishtirokidagi tashkilot yoki fuqarolarning o‘zini o‘zi boshqarish organi xizmatchisining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (211-modda): Basharti, shaxsga nisbatan pora so‘rab tovlamachilik qilingan bo‘lsa va ushbu shaxs jinoiy harakatlar sodir etilganidan keyin bu haqda _____ sutka mobaynida o‘z ixtiyori bilan arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, u javobgarlikdan ozod etiladi.",
+    "o": [
+     "o‘n besh",
+     "o‘ttiz",
+     "uch",
+     "sakkiz"
+    ],
+    "a": 1,
+    "e": "Basharti, shaxsga nisbatan pora so‘rab tovlamachilik qilingan bo‘lsa va ushbu shaxs jinoiy harakatlar sodir etilganidan keyin bu haqda o‘ttiz sutka mobaynida o‘z ixtiyori bilan arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, u javobgarlikdan ozod etiladi."
+   },
+   {
+    "q": "“Pora berish” qaysi moddada belgilangan?",
+    "o": [
+     "213-modda",
+     "199-modda",
+     "204-modda",
+     "211-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 211-modda."
+   },
+   {
+    "q": "Bo‘sh joyni to‘ldiring (212-modda): Basharti, pora olish-berishda vositachilik qilgan shaxs jinoiy harakatlarni sodir etganidan keyin bu haqda _____ sutka mobaynida o‘z ixtiyori bilan arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, javobgarlikdan ozod qilinadi.",
+    "o": [
+     "o‘ttiz",
+     "o‘n besh",
+     "yigirma",
+     "o‘n"
+    ],
+    "a": 0,
+    "e": "Basharti, pora olish-berishda vositachilik qilgan shaxs jinoiy harakatlarni sodir etganidan keyin bu haqda o‘ttiz sutka mobaynida o‘z ixtiyori bilan arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, javobgarlikdan ozod qilinadi."
+   },
+   {
+    "q": "Jinoyat kodeksining 214¹-moddasi nima haqida?",
+    "o": [
+     "Hayvonlarga nisbatan shafqatsiz munosabatda bo‘lish",
+     "Davlat organining, davlat ishtirokidagi tashkilotning yoki fuqarolar o‘zini o‘zi boshqarish organining xizmatchisini pora evaziga og‘dirib olish",
+     "Sport musobaqalari ishtirokchilari va tashkilotchilarining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi",
+     "Pora olish"
+    ],
+    "a": 2,
+    "e": "214¹-modda: Sport musobaqalari ishtirokchilari va tashkilotchilarining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi."
+   },
+   {
+    "q": "“Mansab soxtakorligi” qaysi moddada belgilangan?",
+    "o": [
+     "209-modda",
+     "202¹-modda",
+     "204-modda",
+     "213-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 209-modda."
+   },
+   {
+    "q": "“Davlat ramzlariga hurmatsizlik qilish” qaysi moddada belgilangan?",
+    "o": [
+     "225-modda",
+     "209-modda",
+     "215-modda",
+     "220-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 215-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 208-moddasi nima haqida?",
+    "o": [
+     "Hokimiyat harakatsizligi",
+     "Sport musobaqalari ishtirokchilari va tashkilotchilarining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi",
+     "G‘ayriqonuniy jamoat birlashmalari va diniy tashkilotlar faoliyatida qatnashishga undash",
+     "Davlat organi, davlat ishtirokidagi tashkilot yoki fuqarolarning o‘zini o‘zi boshqarish organi xizmatchisining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi"
+    ],
+    "a": 0,
+    "e": "208-modda: Hokimiyat harakatsizligi."
+   },
+   {
+    "q": "Jinoyat kodeksining 213-moddasi nima haqida?",
+    "o": [
+     "Mansabga sovuqqonlik bilan qarash",
+     "Hokimiyat yoki mansab vakolatini suiiste’mol qilish",
+     "Hokimiyat yoki mansab vakolati doirasidan chetga chiqish",
+     "Davlat organining, davlat ishtirokidagi tashkilotning yoki fuqarolar o‘zini o‘zi boshqarish organining xizmatchisini pora evaziga og‘dirib olish"
+    ],
+    "a": 3,
+    "e": "213-modda: Davlat organining, davlat ishtirokidagi tashkilotning yoki fuqarolar o‘zini o‘zi boshqarish organining xizmatchisini pora evaziga og‘dirib olish."
+   },
+   {
+    "q": "Jinoyat kodeksining 212-moddasi nima haqida?",
+    "o": [
+     "Hokimiyat vakiliga yoki fuqaroviy burchini bajarayotgan shaxsga qarshilik ko‘rsatish",
+     "Favqulodda holat sharoitida korxona, muassasa yoxud tashkilotlar ishiga to‘sqinlik qilish",
+     "Pora olish-berishda vositachilik qilish",
+     "Sport musobaqalari ishtirokchilari va tashkilotchilarining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi"
+    ],
+    "a": 2,
+    "e": "212-modda: Pora olish-berishda vositachilik qilish."
+   }
+  ],
+  "35": [
+   {
+    "q": "Jinoyat kodeksining 219-moddasi nima haqida?",
+    "o": [
+     "Hokimiyat vakiliga yoki fuqaroviy burchini bajarayotgan shaxsga qarshilik ko‘rsatish",
+     "O‘zboshimchalik",
+     "Sport musobaqalari ishtirokchilari va tashkilotchilarini pora evaziga og‘dirib olish",
+     "Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish"
+    ],
+    "a": 0,
+    "e": "219-modda: Hokimiyat vakiliga yoki fuqaroviy burchini bajarayotgan shaxsga qarshilik ko‘rsatish."
+   },
+   {
+    "q": "“Jamoat birlashmalari yoki diniy tashkilotlarni qonunga xilof ravishda tuzish” qaysi moddada belgilangan?",
+    "o": [
+     "214¹-modda",
+     "222-modda",
+     "225-modda",
+     "216-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 216-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 216²-moddasi nima haqida?",
+    "o": [
+     "Favqulodda holat sharoitida korxona, muassasa yoxud tashkilotlar ishiga to‘sqinlik qilish",
+     "Jamoat birlashmalari yoki diniy tashkilotlarni qonunga xilof ravishda tuzish",
+     "Hujjatlar, shtamplar, muhrlar, blankalar tayyorlash, ularni qalbakilashtirish, sotish yoki ulardan foydalanish",
+     "Diniy tashkilotlar to‘g‘risidagi qonunchilikni buzish"
+    ],
+    "a": 3,
+    "e": "216²-modda: Diniy tashkilotlar to‘g‘risidagi qonunchilikni buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 216¹-moddasi nima haqida?",
+    "o": [
+     "Ish tashlash to‘g‘risidagi qonunchilikni buzish",
+     "Ma’muriy nazorat qoidalarini buzish",
+     "Avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini yoki identifikatsiya raqamlarini qonunga xilof ravishda tayyorlash, o‘tkazish yoki ulardan foydalanish, shuningdek ularni qalbakilashtirish",
+     "G‘ayriqonuniy jamoat birlashmalari va diniy tashkilotlar faoliyatida qatnashishga undash"
+    ],
+    "a": 3,
+    "e": "216¹-modda: G‘ayriqonuniy jamoat birlashmalari va diniy tashkilotlar faoliyatida qatnashishga undash."
+   },
+   {
+    "q": "Jinoyat kodeksining 217-moddasi nima haqida?",
+    "o": [
+     "G‘ayriqonuniy jamoat birlashmalari va diniy tashkilotlar faoliyatida qatnashishga undash",
+     "Qamoqdan yoki qo‘riqlov ostidagi saqlash joyidan qochish",
+     "Yig‘ilishlar, mitinglar, ko‘cha yurishlari yoki namoyishlar uyushtirish, o‘tkazish tartibini buzish",
+     "Davlat ramzlariga hurmatsizlik qilish"
+    ],
+    "a": 2,
+    "e": "217-modda: Yig‘ilishlar, mitinglar, ko‘cha yurishlari yoki namoyishlar uyushtirish, o‘tkazish tartibini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 218-moddasi nima haqida?",
+    "o": [
+     "Favqulodda holat sharoitida korxona, muassasa yoxud tashkilotlar ishiga to‘sqinlik qilish",
+     "Davlat organining, davlat ishtirokidagi tashkilotning yoki fuqarolar o‘zini o‘zi boshqarish organining xizmatchisini pora evaziga og‘dirib olish",
+     "Harbiy yoki muqobil xizmatdan bo‘yin tovlash",
+     "Qamoqdan yoki qo‘riqlov ostidagi saqlash joyidan qochish"
+    ],
+    "a": 0,
+    "e": "218-modda: Favqulodda holat sharoitida korxona, muassasa yoxud tashkilotlar ishiga to‘sqinlik qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 223-moddasi nima haqida?",
+    "o": [
+     "Jazoni ijro etish muassasasi ma’muriyatining qonuniy talablariga bo‘ysunmaslik",
+     "Qonunga xilof ravishda chet elga chiqish yoki O‘zbekiston Respublikasiga kirish",
+     "Yig‘ilishlar, mitinglar, ko‘cha yurishlari yoki namoyishlar uyushtirish, o‘tkazish tartibini buzish",
+     "Hokimiyat vakiliga yoki fuqaroviy burchini bajarayotgan shaxsga qarshilik ko‘rsatish"
+    ],
+    "a": 1,
+    "e": "223-modda: Qonunga xilof ravishda chet elga chiqish yoki O‘zbekiston Respublikasiga kirish."
+   },
+   {
+    "q": "“Harbiy yoki muqobil xizmatdan bo‘yin tovlash” qaysi moddada belgilangan?",
+    "o": [
+     "225-modda",
+     "229⁵-modda",
+     "229³-modda",
+     "228²-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 225-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 222-moddasi nima haqida?",
+    "o": [
+     "Diniy ta’limotdan saboq berish tartibini buzish",
+     "Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish",
+     "Qamoqdan yoki qo‘riqlov ostidagi saqlash joyidan qochish",
+     "Jazoni ijro etish muassasasi ma’muriyatining qonuniy talablariga bo‘ysunmaslik"
+    ],
+    "a": 2,
+    "e": "222-modda: Qamoqdan yoki qo‘riqlov ostidagi saqlash joyidan qochish."
+   },
+   {
+    "q": "Jinoyat kodeksining 220-moddasi nima haqida?",
+    "o": [
+     "Ozodlikdan mahrum qilish jazosini ijro etish muassasalarining ishini izdan chiqaruvchi harakatlar",
+     "Qamoqdan yoki qo‘riqlov ostidagi saqlash joyidan qochish",
+     "Jamoat birlashmalari yoki diniy tashkilotlarni qonunga xilof ravishda tuzish",
+     "Davlat proba tamg‘alarini tayyorlash va ulardan foydalanish qoidalarini buzish"
+    ],
+    "a": 0,
+    "e": "220-modda: Ozodlikdan mahrum qilish jazosini ijro etish muassasalarining ishini izdan chiqaruvchi harakatlar."
+   }
+  ],
+  "36": [
+   {
+    "q": "Jinoyat kodeksining 226-moddasi nima haqida?",
+    "o": [
+     "Ish tashlash to‘g‘risidagi qonunchilikni buzish",
+     "Davlat proba tamg‘alarini tayyorlash va ulardan foydalanish qoidalarini buzish",
+     "Ma’muriy nazorat qoidalarini buzish",
+     "G‘ayriqonuniy jamoat birlashmalari va diniy tashkilotlar faoliyatida qatnashishga undash"
+    ],
+    "a": 2,
+    "e": "226-modda: Ma’muriy nazorat qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 229¹-moddasi nima haqida?",
+    "o": [
+     "Yer uchastkalarini o‘zboshimchalik bilan egallab olish",
+     "Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish",
+     "Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish",
+     "Qamoqdan yoki qo‘riqlov ostidagi saqlash joyidan qochish"
+    ],
+    "a": 0,
+    "e": "229¹-modda: Yer uchastkalarini o‘zboshimchalik bilan egallab olish."
+   },
+   {
+    "q": "Jinoyat kodeksining 229⁶-moddasi nima haqida?",
+    "o": [
+     "Sug‘oriladigan yer uchastkasiga yoki uning bir qismiga bo‘lgan huquqni sotish yoxud qonunga xilof ravishda boshqacha tarzda o‘zga shaxsga berish",
+     "Qonunga xilof ravishda ushlab turish yoki hibsga olish",
+     "Yolg‘on guvohlik berish",
+     "Yolg‘on xabar berish"
+    ],
+    "a": 0,
+    "e": "229⁶-modda: Sug‘oriladigan yer uchastkasiga yoki uning bir qismiga bo‘lgan huquqni sotish yoxud qonunga xilof ravishda boshqacha tarzda o‘zga shaxsga berish."
+   },
+   {
+    "q": "Jinoyat kodeksining 228¹-moddasi nima haqida?",
+    "o": [
+     "Avtomototransport vositalari, shahar elektr transporti vositalari haydovchilarini va traktorchi-mashinistlarni tayyorlash hamda qayta tayyorlash, shuningdek imtihonlar o‘tkazish va guvohnomalar berish tartibini buzish",
+     "Daxlsizlikka va immunitetga oid kafolatlarni buzish",
+     "Davlat proba tamg‘alarini tayyorlash va ulardan foydalanish qoidalarini buzish",
+     "Adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish"
+    ],
+    "a": 2,
+    "e": "228¹-modda: Davlat proba tamg‘alarini tayyorlash va ulardan foydalanish qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 229²-moddasi nima haqida?",
+    "o": [
+     "Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish",
+     "Yer uchastkasini noqonuniy olib qo‘yish",
+     "Sud hujjatini ijro etmaslik",
+     "Diniy ta’limotdan saboq berish tartibini buzish"
+    ],
+    "a": 3,
+    "e": "229²-modda: Diniy ta’limotdan saboq berish tartibini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 229-moddasi nima haqida?",
+    "o": [
+     "Hokimiyat vakiliga yoki fuqaroviy burchini bajarayotgan shaxsga qarshilik ko‘rsatish",
+     "Tezkor-qidiruv faoliyati natijalarini soxtalashtirish (qalbakilashtirish)",
+     "Harbiy yoki muqobil xizmatdan bo‘yin tovlash",
+     "O‘zboshimchalik"
+    ],
+    "a": 3,
+    "e": "229-modda: O‘zboshimchalik."
+   },
+   {
+    "q": "Jinoyat kodeksining 229⁴-moddasi nima haqida?",
+    "o": [
+     "Avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini yoki identifikatsiya raqamlarini qonunga xilof ravishda tayyorlash, o‘tkazish yoki ulardan foydalanish, shuningdek ularni qalbakilashtirish",
+     "Yer uchastkasini noqonuniy olib qo‘yish",
+     "Sug‘oriladigan yer uchastkasiga yoki uning bir qismiga bo‘lgan huquqni sotish yoxud qonunga xilof ravishda boshqacha tarzda o‘zga shaxsga berish",
+     "Yer berish tartibini buzish"
+    ],
+    "a": 3,
+    "e": "229⁴-modda: Yer berish tartibini buzish."
+   },
+   {
+    "q": "“Avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini yoki identifikatsiya raqamlarini qonunga xilof ravishda tayyorlash, o‘tkazish yoki ulardan foydalanish, shuningdek ularni qalbakilashtirish” qaysi moddada belgilangan?",
+    "o": [
+     "218-modda",
+     "226-modda",
+     "228¹-modda",
+     "227¹-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 227¹-modda."
+   },
+   {
+    "q": "“Yer uchastkasini noqonuniy olib qo‘yish” qaysi moddada belgilangan?",
+    "o": [
+     "229⁵-modda",
+     "235-modda",
+     "229-modda",
+     "229²-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 229⁵-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 228-moddasi nima haqida?",
+    "o": [
+     "Hujjatlar, shtamplar, muhrlar, blankalar tayyorlash, ularni qalbakilashtirish, sotish yoki ulardan foydalanish",
+     "Daxlsizlikka va immunitetga oid kafolatlarni buzish",
+     "Hokimiyat vakiliga yoki fuqaroviy burchini bajarayotgan shaxsga qarshilik ko‘rsatish",
+     "Ish tashlash to‘g‘risidagi qonunchilikni buzish"
+    ],
+    "a": 0,
+    "e": "228-modda: Hujjatlar, shtamplar, muhrlar, blankalar tayyorlash, ularni qalbakilashtirish, sotish yoki ulardan foydalanish."
+   }
+  ],
+  "37": [
+   {
+    "q": "“Jinoyatni hisobga olishdan qasddan yashirish” qaysi moddada belgilangan?",
+    "o": [
+     "246-modda",
+     "239-modda",
+     "241¹-modda",
+     "244⁵-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 241¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 230¹-moddasi nima haqida?",
+    "o": [
+     "Hujjatlar, shtamplar, muhrlar, blankalarni, avtomototransport vositalarining va ular tirkamalarining (yarim tirkamalarining) davlat raqam belgilarini egallash, nobud qilish, ularga shikast yetkazish yoki ularni yashirish",
+     "Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish",
+     "Hujjatlar, shtamplar, muhrlar, blankalar tayyorlash, ularni qalbakilashtirish, sotish yoki ulardan foydalanish",
+     "Dalillarni soxtalashtirish (qalbakilashtirish)"
+    ],
+    "a": 3,
+    "e": "230¹-modda: Dalillarni soxtalashtirish (qalbakilashtirish)."
+   },
+   {
+    "q": "“Qiynoqqa solish va boshqa shafqatsiz, g‘ayriinsoniy yoki qadr-qimmatni kamsituvchi muomala hamda jazo turlarini qo‘llash” qaysi moddada belgilangan?",
+    "o": [
+     "242-modda",
+     "235-modda",
+     "229⁶-modda",
+     "230¹-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 235-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 232-moddasi nima haqida?",
+    "o": [
+     "Jinoyat haqida xabar bermaslik yoki uni yashirish",
+     "Sud hujjatini ijro etmaslik",
+     "Tezkor-qidiruv faoliyati natijalarini soxtalashtirish (qalbakilashtirish)",
+     "Jinoiy faoliyatdan olingan daromadlarni legallashtirish"
+    ],
+    "a": 1,
+    "e": "232-modda: Sud hujjatini ijro etmaslik."
+   },
+   {
+    "q": "Jinoyat kodeksining 237-moddasi nima haqida?",
+    "o": [
+     "Adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish",
+     "Yolg‘on xabar berish",
+     "Diniy mazmundagi materiallarni qonunga xilof ravishda tayyorlash, saqlash, olib kirish yoki tarqatish",
+     "Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish"
+    ],
+    "a": 1,
+    "e": "237-modda: Yolg‘on xabar berish."
+   },
+   {
+    "q": "Jinoyat kodeksining 231-moddasi nima haqida?",
+    "o": [
+     "Diniy ta’limotdan saboq berish tartibini buzish",
+     "Adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish",
+     "Sug‘oriladigan yer uchastkasiga yoki uning bir qismiga bo‘lgan huquqni sotish yoxud qonunga xilof ravishda boshqacha tarzda o‘zga shaxsga berish",
+     "Shaharsozlik to‘g‘risidagi qonunchilikni buzish"
+    ],
+    "a": 1,
+    "e": "231-modda: Adolatsiz hukm, hal qiluv qarori, ajrim yoki qaror chiqarish."
+   },
+   {
+    "q": "Jinoyat kodeksining 233-moddasi nima haqida?",
+    "o": [
+     "Daxlsizlikka va immunitetga oid kafolatlarni buzish",
+     "Shaharsozlik to‘g‘risidagi qonunchilikni buzish",
+     "Band solingan mulkni qonunga xilof ravishda tasarruf etish",
+     "Yer berish tartibini buzish"
+    ],
+    "a": 2,
+    "e": "233-modda: Band solingan mulkni qonunga xilof ravishda tasarruf etish."
+   },
+   {
+    "q": "Jinoyat kodeksining 232¹-moddasi nima haqida?",
+    "o": [
+     "Band solingan mulkni qonunga xilof ravishda tasarruf etish",
+     "Sud hujjatini ijro etmaslik",
+     "Qonunga xilof ravishda ushlab turish yoki hibsga olish",
+     "Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish"
+    ],
+    "a": 3,
+    "e": "232¹-modda: Sud hujjatlarini va boshqa organlar hujjatlarini majburiy ijro etish jarayoniga aralashish."
+   },
+   {
+    "q": "“Tezkor-qidiruv faoliyati natijalarini soxtalashtirish (qalbakilashtirish)” qaysi moddada belgilangan?",
+    "o": [
+     "228-modda",
+     "227¹-modda",
+     "236-modda",
+     "230²-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 230²-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 240-moddasi nima haqida?",
+    "o": [
+     "Uchuvchisiz uchadigan apparatlarni qonunga xilof ravishda olib kirish, o‘tkazish, olish, saqlash yoki ulardan foydalanish",
+     "Tergov qilishga yoki sud ishlarini hal etishga aralashish",
+     "Diniy mazmundagi materiallarni qonunga xilof ravishda tayyorlash, saqlash, olib kirish yoki tarqatish",
+     "Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi"
+    ],
+    "a": 3,
+    "e": "240-modda: Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi."
+   }
+  ],
+  "38": [
+   {
+    "q": "“Ekstremistik, separatistik, fundamentalistik yoki boshqa taqiqlangan tashkilotlarda ishtirok etish, ularni tuzish, ularga rahbarlik qilish” qaysi moddada belgilangan?",
+    "o": [
+     "244²-modda",
+     "247-modda",
+     "244³-modda",
+     "237-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 244²-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 247-moddasi nima haqida?",
+    "o": [
+     "O‘qotar qurolni, o‘q-dorilarni, o‘qotar qurolning asosiy qismlarini, portlovchi moddalarni, portlatish vositalarini yoki portlatish qurilmalarini qonunga xilof ravishda egallash",
+     "Radioaktiv materiallardan foydalanish qoidalarini buzish",
+     "Bakteriologik, kimyoviy va boshqa xil yalpi qirg‘in qurollari turlarini ishlab chiqish, ishlab chiqarish, to‘plash, olish, birovga o‘tkazish, saqlash, qonunga xilof ravishda egallash va ular bilan boshqa harakatlarni sodir etish",
+     "Radioaktiv materiallarni qonunga xilof ravishda egallash"
+    ],
+    "a": 0,
+    "e": "247-modda: O‘qotar qurolni, o‘q-dorilarni, o‘qotar qurolning asosiy qismlarini, portlovchi moddalarni, portlatish vositalarini yoki portlatish qurilmalarini qonunga xilof ravishda egallash."
+   },
+   {
+    "q": "Jinoyat kodeksining 244⁴-moddasi nima haqida?",
+    "o": [
+     "Uchuvchisiz uchadigan apparatlarni qonunga xilof ravishda olib kirish, o‘tkazish, olish, saqlash yoki ulardan foydalanish",
+     "Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi",
+     "Yolg‘on xabar berish",
+     "Ommaviy tartibsizliklar"
+    ],
+    "a": 0,
+    "e": "244⁴-modda: Uchuvchisiz uchadigan apparatlarni qonunga xilof ravishda olib kirish, o‘tkazish, olish, saqlash yoki ulardan foydalanish."
+   },
+   {
+    "q": "Jinoyat kodeksining 248-moddasi nima haqida?",
+    "o": [
+     "O‘qotar qurolning, o‘q-dorilarning, o‘qotar qurol asosiy qismlarining, portlovchi moddalarning, portlatish vositalarining yoki portlatish qurilmalarining qonunga xilof muomalasi",
+     "Jinoiy uyushma tashkil etish",
+     "Radioaktiv materiallardan foydalanish qoidalarini buzish",
+     "Kontrabanda"
+    ],
+    "a": 0,
+    "e": "248-modda: O‘qotar qurolning, o‘q-dorilarning, o‘qotar qurol asosiy qismlarining, portlovchi moddalarning, portlatish vositalarining yoki portlatish qurilmalarining qonunga xilof muomalasi."
+   },
+   {
+    "q": "Jinoyat kodeksining 244⁵-moddasi nima haqida?",
+    "o": [
+     "Jinoiy faoliyatdan olingan daromadlarni legallashtirish",
+     "Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish",
+     "Radioaktiv materiallardan foydalanish qoidalarini buzish",
+     "Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi"
+    ],
+    "a": 1,
+    "e": "244⁵-modda: Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish."
+   },
+   {
+    "q": "“Jamoat xavfsizligi va jamoat tartibiga tahdid soladigan materiallarni tayyorlash, saqlash, tarqatish yoki namoyish etish” qaysi moddada belgilangan?",
+    "o": [
+     "237-modda",
+     "244¹-modda",
+     "240-modda",
+     "244²-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 244¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 246-moddasi nima haqida?",
+    "o": [
+     "Jinoyat protsessini yuritish qatnashchilarining o‘z zimmasidagi vazifani bajarishdan bo‘yin tovlashi",
+     "Kontrabanda",
+     "Neft quvurlarini, gaz quvurlarini, neft va gaz mahsulotlari quvurlarini yaroqsiz holatga keltirish",
+     "Pirotexnika buyumlarining qonunga xilof muomalasi"
+    ],
+    "a": 1,
+    "e": "246-modda: Kontrabanda."
+   },
+   {
+    "q": "Jinoyat kodeksining 248¹-moddasi nima haqida?",
+    "o": [
+     "Uchuvchisiz uchadigan apparatlarni saqlash va ulardan foydalanish tartibini buzish",
+     "Jinoiy faoliyatdan olingan daromadlarni legallashtirish",
+     "Ommaviy tartibsizliklar",
+     "O‘qotar qurolni, o‘q-dorilarni, o‘qotar qurolning asosiy qismlarini, portlovchi moddalarni, portlatish vositalarini yoki portlatish qurilmalarini qonunga xilof ravishda egallash"
+    ],
+    "a": 0,
+    "e": "248¹-modda: Uchuvchisiz uchadigan apparatlarni saqlash va ulardan foydalanish tartibini buzish."
+   },
+   {
+    "q": "“Diniy mazmundagi materiallarni qonunga xilof ravishda tayyorlash, saqlash, olib kirish yoki tarqatish” qaysi moddada belgilangan?",
+    "o": [
+     "242-modda",
+     "244³-modda",
+     "246-modda",
+     "244⁵-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 244³-modda."
+   },
+   {
+    "q": "“Ommaviy tartibsizliklar” qaysi moddada belgilangan?",
+    "o": [
+     "244⁶-modda",
+     "244¹-modda",
+     "244-modda",
+     "236-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 244-modda."
+   }
+  ],
+  "39": [
+   {
+    "q": "“O‘ta muhim va toifalangan obyektlarning qo‘riqlanishini ta’minlashga doir majburiyatlarni bajarmaslik” qaysi moddada belgilangan?",
+    "o": [
+     "256-modda",
+     "259¹-modda",
+     "260-modda",
+     "267-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 259¹-modda."
+   },
+   {
+    "q": "“Radioaktiv materiallardan qonunga xilof ravishda foydalanish” qaysi moddada belgilangan?",
+    "o": [
+     "250¹-modda",
+     "253-modda",
+     "260¹-modda",
+     "254-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 254-modda."
+   },
+   {
+    "q": "“Radioaktiv materiallarni qonunga xilof ravishda egallash” qaysi moddada belgilangan?",
+    "o": [
+     "255²-modda",
+     "249-modda",
+     "250¹-modda",
+     "252-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 252-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 253-moddasi nima haqida?",
+    "o": [
+     "Radioaktiv materiallarni qonunga xilof ravishda egallash",
+     "Pirotexnika buyumlarining qonunga xilof muomalasi",
+     "Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar tarqalishi haqida haqiqatga to‘g‘ri kelmaydigan ma’lumotlarni tarqatish",
+     "Radioaktiv materiallardan foydalanish qoidalarini buzish"
+    ],
+    "a": 3,
+    "e": "253-modda: Radioaktiv materiallardan foydalanish qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 249-moddasi nima haqida?",
+    "o": [
+     "Qurolni va uning o‘q-dorilarini saqlash, olib yurish, tashish qoidalarini buzish",
+     "Jinoiy faoliyatdan olingan daromadlarni legallashtirish",
+     "Tadqiqot faoliyatini amalga oshirishda xavfsizlik qoidalarini buzish",
+     "Mehnatni muhofaza qilish qoidalarini buzish"
+    ],
+    "a": 0,
+    "e": "249-modda: Qurolni va uning o‘q-dorilarini saqlash, olib yurish, tashish qoidalarini buzish."
+   },
+   {
+    "q": "“Pirotexnika buyumlarining qonunga xilof muomalasi” qaysi moddada belgilangan?",
+    "o": [
+     "250¹-modda",
+     "246-modda",
+     "245-modda",
+     "255²-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 250¹-modda."
+   },
+   {
+    "q": "“Portlash xavfi bo‘lgan moddalar yoki pirotexnika buyumlaridan foydalanish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "253-modda",
+     "250-modda",
+     "257-modda",
+     "245-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 250-modda."
+   },
+   {
+    "q": "“Neft quvurlarini, gaz quvurlarini, neft va gaz mahsulotlari quvurlarini yaroqsiz holatga keltirish” qaysi moddada belgilangan?",
+    "o": [
+     "255²-modda",
+     "255¹-modda",
+     "261-modda",
+     "262-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 255²-modda."
+   },
+   {
+    "q": "“Bakteriologik, kimyoviy va boshqa xil yalpi qirg‘in qurollari turlarini ishlab chiqish, ishlab chiqarish, to‘plash, olish, birovga o‘tkazish, saqlash, qonunga xilof ravishda egallash va ular bilan boshqa harakatlarni sodir etish” qaysi moddada belgilangan?",
+    "o": [
+     "253-modda",
+     "250¹-modda",
+     "255¹-modda",
+     "262¹-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 255¹-modda."
+   },
+   {
+    "q": "“Yadro qurilmalaridan foydalanish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "254-modda",
+     "260¹-modda",
+     "244⁶-modda",
+     "255-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 255-modda."
+   }
+  ],
+  "40": [
+   {
+    "q": "“Siqilgan tabiiy gazda, suyultirilgan neft gazida yoki dizel va gazsimon yoqilg‘i aralashmasida ishlaydigan transport vositalaridan foydalanishda xavfsizlik qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "262¹-modda",
+     "255²-modda",
+     "260¹-modda",
+     "264-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 262¹-modda."
+   },
+   {
+    "q": "“Avtomobil yo‘llaridan va ko‘chalardan foydalanish, ularni ta’mirlash ishlarini tashkil etish va saqlash qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "269-modda",
+     "276⁴-modda",
+     "265-modda",
+     "274-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 269-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 262-moddasi nima haqida?",
+    "o": [
+     "Tog‘-kon, qurilish yoki portlatish ishlari xavfsizligi qoidalarini buzish",
+     "Temir yo‘l, dengiz, daryo, havo transporti vositasi yoki aloqa yo‘llarini yaroqsiz holatga keltirish",
+     "Transportni ta’mirlash yoki uni foydalanishga chiqarish qoidalarini buzish",
+     "Transport vositalari harakati yoki ulardan foydalanish xavfsizligi qoidalarini buzish"
+    ],
+    "a": 2,
+    "e": "262-modda: Transportni ta’mirlash yoki uni foydalanishga chiqarish qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 260¹-moddasi nima haqida?",
+    "o": [
+     "Radioaktiv materiallardan qonunga xilof ravishda foydalanish",
+     "O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsatsiz) foydalanish",
+     "Transportning xavfsiz ishlashini ta’minlashga doir qoidalarni buzish",
+     "Transportni ta’mirlash yoki uni foydalanishga chiqarish qoidalarini buzish"
+    ],
+    "a": 1,
+    "e": "260¹-modda: O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsatsiz) foydalanish."
+   },
+   {
+    "q": "“Xalqaro uchish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "276¹-modda",
+     "259¹-modda",
+     "261¹-modda",
+     "265-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 265-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 261¹-moddasi nima haqida?",
+    "o": [
+     "Transport vositasini mastlik holatida boshqarish yoki tekshiruvdan o‘tishdan bo‘yin tovlash",
+     "Siqilgan tabiiy gazda, suyultirilgan neft gazida yoki dizel va gazsimon yoqilg‘i aralashmasida ishlaydigan transport vositalaridan foydalanishda xavfsizlik qoidalarini buzish",
+     "Radioaktiv materiallardan qonunga xilof ravishda foydalanish",
+     "Neft quvurlarini, gaz quvurlarini, neft va gaz mahsulotlari quvurlarini yaroqsiz holatga keltirish"
+    ],
+    "a": 0,
+    "e": "261¹-modda: Transport vositasini mastlik holatida boshqarish yoki tekshiruvdan o‘tishdan bo‘yin tovlash."
+   },
+   {
+    "q": "Jinoyat kodeksining 268-moddasi nima haqida?",
+    "o": [
+     "Transportni ta’mirlash yoki uni foydalanishga chiqarish qoidalarini buzish",
+     "Temir yo‘l, dengiz, daryo, havo transporti vositasi yoki aloqa yo‘llarini yaroqsiz holatga keltirish",
+     "Transportning xavfsiz ishlashini ta’minlashga doir qoidalarni buzish",
+     "G‘ayriqonuniy narkolaboratoriya tashkil etish"
+    ],
+    "a": 2,
+    "e": "268-modda: Transportning xavfsiz ishlashini ta’minlashga doir qoidalarni buzish."
+   },
+   {
+    "q": "“Temir yo‘lning harakatlanadigan tarkibini, havo, dengiz yoki daryo kemasini olib qochish yoki egallab olish” qaysi moddada belgilangan?",
+    "o": [
+     "264-modda",
+     "260¹-modda",
+     "257-modda",
+     "261-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 264-modda."
+   },
+   {
+    "q": "“Havo kemasidan foydalanish vaqtida lazer nurini yo‘naltirish orqali xalaqit berish” qaysi moddada belgilangan?",
+    "o": [
+     "271-modda",
+     "261²-modda",
+     "263¹-modda",
+     "256-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 263¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 261²-moddasi nima haqida?",
+    "o": [
+     "Transport vositalarini boshqarish huquqidan mahrum etilgan shaxsning transport vositasini boshqarishi",
+     "Transportni ta’mirlash yoki uni foydalanishga chiqarish qoidalarini buzish",
+     "Radioaktiv materiallardan qonunga xilof ravishda foydalanish",
+     "O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsatsiz) foydalanish"
+    ],
+    "a": 0,
+    "e": "261²-modda: Transport vositalarini boshqarish huquqidan mahrum etilgan shaxsning transport vositasini boshqarishi."
+   }
+  ],
+  "41": [
+   {
+    "q": "Jinoyat kodeksining 273-moddasi nima haqida?",
+    "o": [
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlab qonunga xilof ravishda tayyorlash, qayta ishlash, olish, saqlash va boshqa harakatlar qilish, shuningdek ularni qonunga xilof ravishda o‘tkazish",
+     "Xalqaro uchish qoidalarini buzish",
+     "Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish",
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda egallash"
+    ],
+    "a": 0,
+    "e": "273-modda: Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlab qonunga xilof ravishda tayyorlash, qayta ishlash, olish, saqlash va boshqa harakatlar qilish, shuningdek ularni qonunga xilof ravishda o‘tkazish."
+   },
+   {
+    "q": "“G‘ayriqonuniy narkolaboratoriya tashkil etish” qaysi moddada belgilangan?",
+    "o": [
+     "276³-modda",
+     "274-modda",
+     "276⁵-modda",
+     "276¹-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 276¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 276-moddasi nima haqida?",
+    "o": [
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash va boshqa harakatlar",
+     "Havo kemasidan foydalanish vaqtida lazer nurini yo‘naltirish orqali xalaqit berish",
+     "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi moddalarni targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish",
+     "Sanitariyaga oid qonunchilikni yoki epidemiyaga qarshi kurash qoidalarini buzish"
+    ],
+    "a": 0,
+    "e": "276-modda: Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash va boshqa harakatlar."
+   },
+   {
+    "q": "Jinoyat kodeksining 271-moddasi nima haqida?",
+    "o": [
+     "Avtomobil yo‘llaridan va ko‘chalardan foydalanish, ularni ta’mirlash ishlarini tashkil etish va saqlash qoidalarini buzish",
+     "Tanosil yoki OIV kasalligini (OITSni) tarqatish",
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda egallash",
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash va boshqa harakatlar"
+    ],
+    "a": 2,
+    "e": "271-modda: Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda egallash."
+   },
+   {
+    "q": "“Bangixona tashkil qilish yoki saqlash” qaysi moddada belgilangan?",
+    "o": [
+     "273-modda",
+     "275-modda",
+     "276²-modda",
+     "269-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 276²-modda."
+   },
+   {
+    "q": "“Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ishlab chiqarish yoxud ulardan foydalanish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "275-modda",
+     "268-modda",
+     "276¹²-modda",
+     "263-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 275-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 274-moddasi nima haqida?",
+    "o": [
+     "Temir yo‘lning harakatlanadigan tarkibini, havo, dengiz yoki daryo kemasini olib qochish yoki egallab olish",
+     "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish",
+     "Temir yo‘l, dengiz, daryo, havo transporti vositasi yoki aloqa yo‘llarini yaroqsiz holatga keltirish",
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish yoxud bunday vosita yoki moddalarni iste’mol qilishga jalb etish"
+    ],
+    "a": 3,
+    "e": "274-modda: Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish yoxud bunday vosita yoki moddalarni iste’mol qilishga jalb etish."
+   },
+   {
+    "q": "“Giyohvandlik vositalarining, psixotrop moddalarning yoki ularning analoglarining yoxud kuchli ta’sir qiluvchi moddalarning qonunga xilof muomalasiga homiylik qilish” qaysi moddada belgilangan?",
+    "o": [
+     "276⁴-modda",
+     "276⁹-modda",
+     "277-modda",
+     "276³-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 276³-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 270-moddasi nima haqida?",
+    "o": [
+     "Temir yo‘l, dengiz, daryo, havo transporti vositasi yoki aloqa yo‘llarini yaroqsiz holatga keltirish",
+     "Transportni ta’mirlash yoki uni foydalanishga chiqarish qoidalarini buzish",
+     "Taqiqlangan ekinlarni yetishtirish",
+     "Transport vositalarini boshqarish huquqidan mahrum etilgan shaxsning transport vositasini boshqarishi"
+    ],
+    "a": 2,
+    "e": "270-modda: Taqiqlangan ekinlarni yetishtirish."
+   },
+   {
+    "q": "“Kuchli ta’sir qiluvchi yoki zaharli moddalarni qonunga xilof ravishda egallash” qaysi moddada belgilangan?",
+    "o": [
+     "276⁶-modda",
+     "276⁴-modda",
+     "276⁸-modda",
+     "266-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 276⁴-modda."
+   }
+  ],
+  "42": [
+   {
+    "q": "“Xavfsizlik talablariga javob bermaydigan tovarlarni o‘tkazish maqsadini ko‘zlab ishlab chiqarish, saqlash, tashish yoxud o‘tkazish, ishlar bajarish yoki xizmatlar ko‘rsatish” qaysi moddada belgilangan?",
+    "o": [
+     "276⁷-modda",
+     "276³-modda",
+     "278-modda",
+     "276¹¹-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 276¹¹-modda."
+   },
+   {
+    "q": "“Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish” qaysi moddada belgilangan?",
+    "o": [
+     "277-modda",
+     "278⁴-modda",
+     "276⁴-modda",
+     "276⁸-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 276⁸-modda."
+   },
+   {
+    "q": "“Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni ishlab chiqarish yoki ulardan foydalanish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "273-modda",
+     "277-modda",
+     "270-modda",
+     "276⁷-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 276⁷-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 276¹³-moddasi nima haqida?",
+    "o": [
+     "Sanitariyaga oid qonunchilikni yoki epidemiyaga qarshi kurash qoidalarini buzish",
+     "G‘ayriqonuniy narkolaboratoriya tashkil etish",
+     "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish",
+     "Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy jihozlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish"
+    ],
+    "a": 0,
+    "e": "276¹³-modda: Sanitariyaga oid qonunchilikni yoki epidemiyaga qarshi kurash qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 276⁵-moddasi nima haqida?",
+    "o": [
+     "Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish",
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini qonunga xilof ravishda egallash",
+     "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi moddalarni targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish",
+     "Transportning xavfsiz ishlashini ta’minlashga doir qoidalarni buzish"
+    ],
+    "a": 2,
+    "e": "276⁵-modda: Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi moddalarni targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish."
+   },
+   {
+    "q": "“Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish” qaysi moddada belgilangan?",
+    "o": [
+     "276¹⁰-modda",
+     "278⁷-modda",
+     "276¹²-modda",
+     "276¹-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 276¹⁰-modda."
+   },
+   {
+    "q": "“Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi yoxud zaharli moddalarni qonunga xilof ravishda muomalaga kiritish” qaysi moddada belgilangan?",
+    "o": [
+     "276¹³-modda",
+     "276-modda",
+     "276¹⁰-modda",
+     "276⁶-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 276⁶-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 276⁹-moddasi nima haqida?",
+    "o": [
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini o‘tkazish maqsadini ko‘zlab qonunga xilof ravishda tayyorlash, qayta ishlash, olish, saqlash va boshqa harakatlar qilish, shuningdek ularni qonunga xilof ravishda o‘tkazish",
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ishlab chiqarish yoxud ulardan foydalanish qoidalarini buzish",
+     "Tanosil yoki OIV kasalligini (OITSni) tarqatish",
+     "Giyohvandlik vositalarining, psixotrop moddalarning yoki ularning analoglarining yoxud kuchli ta’sir qiluvchi moddalarning qonunga xilof muomalasiga homiylik qilish"
+    ],
+    "a": 2,
+    "e": "276⁹-modda: Tanosil yoki OIV kasalligini (OITSni) tarqatish."
+   },
+   {
+    "q": "Jinoyat kodeksining 276¹²-moddasi nima haqida?",
+    "o": [
+     "Mayning faoliyatini qonunga xilof ravishda amalga oshirish",
+     "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini ishlab chiqarish yoxud ulardan foydalanish qoidalarini buzish",
+     "Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy jihozlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish",
+     "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi moddalarni targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish"
+    ],
+    "a": 2,
+    "e": "276¹²-modda: Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy jihozlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish."
+   },
+   {
+    "q": "O‘zida tanosil kasalligi borligini bila turib, uni boshqaga yuqtirish qanday baholanadi?",
+    "o": [
+     "Faqat axloqiy qoralashga sabab bo‘ladi",
+     "Jinoyat hisoblanadi va jazolanadi",
+     "Shifokorning xatosi hisoblanadi",
+     "Hech qanday javobgarlik keltirmaydi"
+    ],
+    "a": 1,
+    "e": "276⁹-modda: Kasallikni bila turib boshqa shaxsga yuqtirish jarima, majburiy jamoat ishlari yoki axloq tuzatish ishlari bilan jazolanadi."
+   }
+  ],
+  "43": [
+   {
+    "q": "Jinoyat kodeksining 278-moddasi nima haqida?",
+    "o": [
+     "Xavfsizlik talablariga javob bermaydigan tovarlarni o‘tkazish maqsadini ko‘zlab ishlab chiqarish, saqlash, tashish yoxud o‘tkazish, ishlar bajarish yoki xizmatlar ko‘rsatish",
+     "Axborotlashtirish qoidalarini buzish",
+     "Zarar keltiruvchi dasturlarni yaratish, ishlatish yoki tarqatish",
+     "Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish hamda o‘tkazish"
+    ],
+    "a": 3,
+    "e": "278-modda: Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish hamda o‘tkazish."
+   },
+   {
+    "q": "“Bezorilik” qaysi moddada belgilangan?",
+    "o": [
+     "278⁸-modda",
+     "277-modda",
+     "278³-modda",
+     "276⁴-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 277-modda."
+   },
+   {
+    "q": "Bezorilikning asosiy belgisi nima?",
+    "o": [
+     "Jamiyatda yurish-turish qoidalarini qasddan mensimaslik",
+     "O‘zganing mulkini yashirin olish",
+     "Soliq to‘lashdan bo‘yin tovlash",
+     "Davlat sirini oshkor qilish"
+    ],
+    "a": 0,
+    "e": "277-modda: Jamiyatda yurish-turish qoidalarini qasddan mensimaslik."
+   },
+   {
+    "q": "Bezorilik jinoyati nima bilan bog‘liq holda sodir etiladi?",
+    "o": [
+     "Mulkni aldab qo‘lga kiritish bilan",
+     "Hujjatni qalbakilashtirish bilan",
+     "Bank hisobini yashirish bilan",
+     "Do‘pposlash, yengil shikast yoki mulkka ancha zarar yetkazish bilan"
+    ],
+    "a": 3,
+    "e": "277-modda: Do‘pposlash, yengil shikast yoki mulkka ancha zarar yetkazish bilan."
+   },
+   {
+    "q": "Qaysi holat bezorilik uchun javobgarlikni og‘irlashtiradi?",
+    "o": [
+     "Birinchi marta sodir etilishi",
+     "Aybdorning uzr so‘rashi",
+     "Bir guruh shaxslar tomonidan sodir etilishi",
+     "Zararning qoplanishi"
+    ],
+    "a": 2,
+    "e": "277-modda: Bir guruh shaxslar tomonidan sodir etilishi."
+   },
+   {
+    "q": "Qimorxona tashkil etish qanday jazolanadi?",
+    "o": [
+     "Faqat ogohlantirish bilan",
+     "Yetti yilgacha ozodlikdan mahrum qilish bilan",
+     "Bir yilgacha axloq tuzatish ishlari bilan",
+     "Uch yuz soat majburiy jamoat ishlari bilan"
+    ],
+    "a": 1,
+    "e": "278-modda: Yetti yilgacha ozodlikdan mahrum qilish bilan."
+   },
+   {
+    "q": "278-modda qanday o‘yinlarni qonunga xilof ravishda tashkil etishga tegishli?",
+    "o": [
+     "Qimor va tavakkalchilikka asoslangan",
+     "Sport va jismoniy tarbiyaga oid",
+     "Aqliy va shaxmat turidagi",
+     "Bolalar uchun mo‘ljallangan"
+    ],
+    "a": 0,
+    "e": "278-modda: Qimor va tavakkalchilikka asoslangan."
+   },
+   {
+    "q": "Qimor o‘yinlarini uyushgan guruh tashkil etsa, qanday jazo beriladi?",
+    "o": [
+     "Uch yilgacha ozodlikni cheklash",
+     "Besh yilgacha axloq tuzatish ishlari",
+     "O‘n besh sutka qamoq",
+     "Yetti yildan o‘n yilgacha ozodlikdan mahrum qilish"
+    ],
+    "a": 3,
+    "e": "278-modda: Yetti yildan o‘n yilgacha ozodlikdan mahrum qilish."
+   },
+   {
+    "q": "Bezorilikda qanday qurol ishlatish og‘irlashtiruvchi holat sifatida ko‘rsatilgan?",
+    "o": [
+     "O‘yinchoq qurol",
+     "Qurolning maketi",
+     "Sovuq qurol",
+     "Faqat harbiy texnika"
+    ],
+    "a": 2,
+    "e": "277-modda: Sovuq qurol."
+   },
+   {
+    "q": "Bezorilikning birinchi qismi bo‘yicha qaysi jazo ko‘zda tutilgan?",
+    "o": [
+     "Umrbod ozodlikdan mahrum qilish",
+     "Jarima, majburiy jamoat ishlari yoki axloq tuzatish ishlari",
+     "Faqat mulkni musodara qilish",
+     "Fuqarolikdan mahrum qilish"
+    ],
+    "a": 1,
+    "e": "277-modda: Jarima, majburiy jamoat ishlari yoki axloq tuzatish ishlari."
+   }
+  ],
+  "44": [
+   {
+    "q": "Jinoyat kodeksining 278⁸-moddasi nima haqida?",
+    "o": [
+     "Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish",
+     "Dezertirlik",
+     "Zarar keltiruvchi dasturlarni yaratish, ishlatish yoki tarqatish",
+     "Kripto-aktivlar aylanmasi sohasidagi qonunchilikni buzish"
+    ],
+    "a": 3,
+    "e": "278⁸-modda: Kripto-aktivlar aylanmasi sohasidagi qonunchilikni buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 278²-moddasi nima haqida?",
+    "o": [
+     "Bezorilik",
+     "Zarar keltiruvchi dasturlarni yaratish, ishlatish yoki tarqatish",
+     "Kompyuter axborotidan qonunga xilof ravishda (ruxsatsiz) foydalanish",
+     "Kompyuter axborotini modifikatsiyalashtirish"
+    ],
+    "a": 2,
+    "e": "278²-modda: Kompyuter axborotidan qonunga xilof ravishda (ruxsatsiz) foydalanish."
+   },
+   {
+    "q": "“Axborotlashtirish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "277-modda",
+     "278⁹-modda",
+     "278⁸-modda",
+     "278¹-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 278¹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 278⁴-moddasi nima haqida?",
+    "o": [
+     "Bo‘ysunmaslik",
+     "Kompyuter axborotini modifikatsiyalashtirish",
+     "Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish",
+     "Tanosil yoki OIV kasalligini (OITSni) tarqatish"
+    ],
+    "a": 1,
+    "e": "278⁴-modda: Kompyuter axborotini modifikatsiyalashtirish."
+   },
+   {
+    "q": "Jinoyat kodeksining 278⁵-moddasi nima haqida?",
+    "o": [
+     "Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish hamda o‘tkazish",
+     "Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish",
+     "Kompyuter sabotaji",
+     "Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy jihozlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek tarkibida kuchli ta’sir qiluvchi moddalar mavjud bo‘lgan dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish"
+    ],
+    "a": 2,
+    "e": "278⁵-modda: Kompyuter sabotaji."
+   },
+   {
+    "q": "“Kompyuter tizimidan, shuningdek telekommunikatsiya tarmoqlaridan qonunga xilof ravishda (ruxsatsiz) foydalanish uchun maxsus vositalarni o‘tkazish maqsadini ko‘zlab tayyorlash yoxud o‘tkazish va tarqatish” qaysi moddada belgilangan?",
+    "o": [
+     "278⁴-modda",
+     "276¹³-modda",
+     "278⁷-modda",
+     "278³-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 278³-modda."
+   },
+   {
+    "q": "“Mayning faoliyatini qonunga xilof ravishda amalga oshirish” qaysi moddada belgilangan?",
+    "o": [
+     "276¹³-modda",
+     "278⁵-modda",
+     "278⁹-modda",
+     "281-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 278⁹-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 278⁷-moddasi nima haqida?",
+    "o": [
+     "Telekommunikatsiya tarmog‘idan qonunga xilof ravishda (ruxsatsiz) foydalanish",
+     "Marodyorlik",
+     "Halok bo‘layotgan harbiy kemani tashlab ketish",
+     "Kompyuter axborotini modifikatsiyalashtirish"
+    ],
+    "a": 0,
+    "e": "278⁷-modda: Telekommunikatsiya tarmog‘idan qonunga xilof ravishda (ruxsatsiz) foydalanish."
+   },
+   {
+    "q": "“Zarar keltiruvchi dasturlarni yaratish, ishlatish yoki tarqatish” qaysi moddada belgilangan?",
+    "o": [
+     "278-modda",
+     "278⁶-modda",
+     "285-modda",
+     "277-modda"
+    ],
+    "a": 1,
+    "e": "Jinoyat kodeksi, 278⁶-modda."
+   },
+   {
+    "q": "“Kompyuter sabotaji” nima?",
+    "o": [
+     "Kompyuter uskunasini qasddan ishdan chiqarish yoki tizimni buzish",
+     "Kompyuterni eskirgani uchun almashtirish",
+     "Dasturni litsenziya bilan yangilash",
+     "Parolni unutib qo‘yish"
+    ],
+    "a": 0,
+    "e": "278⁵-modda: Kompyuter uskunasini qasddan ishdan chiqarish yoki tizimni buzish."
+   }
+  ],
+  "45": [
+   {
+    "q": "Jinoyat kodeksining 285-moddasi nima haqida?",
+    "o": [
+     "Marodyorlik",
+     "Bo‘ysunmaslik",
+     "Badanga shikast yetkazish",
+     "Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish"
+    ],
+    "a": 3,
+    "e": "285-modda: Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish."
+   },
+   {
+    "q": "“Marodyorlik” qaysi moddada belgilangan?",
+    "o": [
+     "293-modda",
+     "295-modda",
+     "286-modda",
+     "278⁴-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 286-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 280-moddasi nima haqida?",
+    "o": [
+     "Badanga shikast yetkazish",
+     "Buyruqni bajarmaslik",
+     "Bir-biriga tobe bo‘lmagan harbiy xizmatchilar o‘rtasidagi o‘zaro munosabatlarga oid ustav qoidalarini buzish",
+     "Marodyorlik"
+    ],
+    "a": 1,
+    "e": "280-modda: Buyruqni bajarmaslik."
+   },
+   {
+    "q": "“Boshliqni qo‘rqitish” qaysi moddada belgilangan?",
+    "o": [
+     "282-modda",
+     "278⁹-modda",
+     "278⁴-modda",
+     "278²-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 282-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 279-moddasi nima haqida?",
+    "o": [
+     "Bo‘ysunuvchining o‘z boshlig‘ini yoki boshliqning o‘ziga bo‘ysunuvchini haqorat qilishi",
+     "Kompyuter tizimidan, shuningdek telekommunikatsiya tarmoqlaridan qonunga xilof ravishda (ruxsatsiz) foydalanish uchun maxsus vositalarni o‘tkazish maqsadini ko‘zlab tayyorlash yoxud o‘tkazish va tarqatish",
+     "Telekommunikatsiya tarmog‘idan qonunga xilof ravishda (ruxsatsiz) foydalanish",
+     "Bo‘ysunmaslik"
+    ],
+    "a": 3,
+    "e": "279-modda: Bo‘ysunmaslik."
+   },
+   {
+    "q": "Jinoyat kodeksining 281-moddasi nima haqida?",
+    "o": [
+     "Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarni tashkil etish hamda o‘tkazish",
+     "Boshliqqa qarshilik ko‘rsatish yoki uni xizmat vazifalarini buzishga majbur qilish",
+     "Axborotlashtirish qoidalarini buzish",
+     "Kompyuter sabotaji"
+    ],
+    "a": 1,
+    "e": "281-modda: Boshliqqa qarshilik ko‘rsatish yoki uni xizmat vazifalarini buzishga majbur qilish."
+   },
+   {
+    "q": "Jinoyat kodeksining 283-moddasi nima haqida?",
+    "o": [
+     "O‘zining biron a’zosini mayib qilish yo‘li bilan yoki boshqa usulda harbiy xizmatdan bo‘yin tovlash",
+     "Badanga shikast yetkazish",
+     "Marodyorlik",
+     "Ichki xizmatni o‘tash yoki garnizonda patrullik qilish qoidalarini buzish"
+    ],
+    "a": 1,
+    "e": "283-modda: Badanga shikast yetkazish."
+   },
+   {
+    "q": "“Bo‘ysunuvchining o‘z boshlig‘ini yoki boshliqning o‘ziga bo‘ysunuvchini haqorat qilishi” qaysi moddada belgilangan?",
+    "o": [
+     "284-modda",
+     "287-modda",
+     "285-modda",
+     "296-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 284-modda."
+   },
+   {
+    "q": "Bo‘ysunmaslik buyruqni bajarmaslikdan (280-modda) nimasi bilan farq qiladi?",
+    "o": [
+     "Bo‘ysunmaslik faqat ehtiyotsizlik bilan bo‘ladi",
+     "Bo‘ysunmaslik jazoga sabab bo‘lmaydi",
+     "Bo‘ysunmaslik faqat tinch vaqtda bo‘ladi",
+     "Bo‘ysunmaslikda buyruq qasddan bajarilmaydi"
+    ],
+    "a": 3,
+    "e": "279-modda: Bo‘ysunmaslik — buyruqni bajarishdan ochiqdan-ochiq bosh tortish, buyruqni qasddan bajarmaslik."
+   },
+   {
+    "q": "Marodyorlik nima?",
+    "o": [
+     "Harbiy qismni o‘zboshimchalik bilan tashlab ketish",
+     "Boshliqni haqorat qilish",
+     "Halok bo‘lganlar yoki yaradorlarning buyumlarini jangovar vaziyatda egallash",
+     "Harbiy mulkni ehtiyotsizlikdan yo‘qotish"
+    ],
+    "a": 2,
+    "e": "286-modda: Halok bo‘lganlar yoki yaradorlarning buyumlarini jangovar vaziyatda egallash."
+   }
+  ],
+  "46": [
+   {
+    "q": "Bo‘sh joyni to‘ldiring (287-modda): Harbiy qism yoki xizmat joyini o‘zboshimchalik bilan tashlab ketish, shuningdek, xizmatga belgilangan muddatdan uzrli sabablarsiz _____ oydan ortiq vaqt ichida yetib kelmaslik ushbu moddaning ikkinchi qismida ko‘rsatilgan shaxslar tomonidan sodir etilgan bo‘lsa, —",
+    "o": [
+     "bir",
+     "yigirma",
+     "o‘n",
+     "sakkiz"
+    ],
+    "a": 0,
+    "e": "Harbiy qism yoki xizmat joyini o‘zboshimchalik bilan tashlab ketish, shuningdek, xizmatga belgilangan muddatdan uzrli sabablarsiz bir oydan ortiq vaqt ichida yetib kelmaslik ushbu moddaning ikkinchi qismida ko‘rsatilgan shaxslar tomonidan sodir etilgan bo‘lsa, —"
+   },
+   {
+    "q": "Jinoyat kodeksining 294-moddasi nima haqida?",
+    "o": [
+     "Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini buzish",
+     "Harbiy mulkni nobud qilish yoki unga shikast yetkazish",
+     "Chegara xizmatini o‘tash qoidalarini buzish",
+     "Bo‘ysunuvchining o‘z boshlig‘ini yoki boshliqning o‘ziga bo‘ysunuvchini haqorat qilishi"
+    ],
+    "a": 2,
+    "e": "294-modda: Chegara xizmatini o‘tash qoidalarini buzish."
+   },
+   {
+    "q": "“Harbiy qism yoki xizmat joyini o‘zboshimchalik bilan tashlab ketish” qaysi moddada belgilangan?",
+    "o": [
+     "287-modda",
+     "278⁸-modda",
+     "296-modda",
+     "300-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 287-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 291-moddasi nima haqida?",
+    "o": [
+     "Badanga shikast yetkazish",
+     "Dezertirlik",
+     "Qorovul xizmatini o‘tash qoidalarini buzish",
+     "Boshliqqa qarshilik ko‘rsatish yoki uni xizmat vazifalarini buzishga majbur qilish"
+    ],
+    "a": 2,
+    "e": "291-modda: Qorovul xizmatini o‘tash qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 293-moddasi nima haqida?",
+    "o": [
+     "Jangovar navbatchilikni o‘tash qoidalarini buzish",
+     "O‘zining biron a’zosini mayib qilish yo‘li bilan yoki boshqa usulda harbiy xizmatdan bo‘yin tovlash",
+     "Dezertirlik",
+     "Harbiy qism yoki xizmat joyini o‘zboshimchalik bilan tashlab ketish"
+    ],
+    "a": 0,
+    "e": "293-modda: Jangovar navbatchilikni o‘tash qoidalarini buzish."
+   },
+   {
+    "q": "“Halok bo‘layotgan harbiy kemani tashlab ketish” qaysi moddada belgilangan?",
+    "o": [
+     "300-modda",
+     "285-modda",
+     "280-modda",
+     "289-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 289-modda."
+   },
+   {
+    "q": "“Dezertirlik” qaysi moddada belgilangan?",
+    "o": [
+     "278⁶-modda",
+     "282-modda",
+     "288-modda",
+     "295-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 288-modda."
+   },
+   {
+    "q": "“O‘zining biron a’zosini mayib qilish yo‘li bilan yoki boshqa usulda harbiy xizmatdan bo‘yin tovlash” qaysi moddada belgilangan?",
+    "o": [
+     "290-modda",
+     "279-modda",
+     "280-modda",
+     "291-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 290-modda."
+   },
+   {
+    "q": "“Ichki xizmatni o‘tash yoki garnizonda patrullik qilish qoidalarini buzish” qaysi moddada belgilangan?",
+    "o": [
+     "281-modda",
+     "296-modda",
+     "302-modda",
+     "292-modda"
+    ],
+    "a": 3,
+    "e": "Jinoyat kodeksi, 292-modda."
+   },
+   {
+    "q": "Dezertirlikning maqsadi nima?",
+    "o": [
+     "Qisqa muddat dam olish",
+     "Harbiy xizmatdan butunlay bo‘yin tovlash",
+     "Boshqa qismga ko‘chish",
+     "Yaqinlarini ko‘rib kelish"
+    ],
+    "a": 1,
+    "e": "288-modda: Harbiy xizmatdan butunlay bo‘yin tovlash."
+   }
+  ],
+  "47": [
+   {
+    "q": "Jinoyat kodeksining 298-moddasi nima haqida?",
+    "o": [
+     "Atrofdagilar uchun katta xavf manbai bo‘lgan qurol-yarog‘, shuningdek modda va buyumlar bilan muomalada bo‘lish qoidalarini buzish",
+     "Kemani boshqarish qoidalarini buzish",
+     "Chegara xizmatini o‘tash qoidalarini buzish",
+     "Mashinalarni boshqarish yoki ulardan foydalanish qoidalarini buzish"
+    ],
+    "a": 3,
+    "e": "298-modda: Mashinalarni boshqarish yoki ulardan foydalanish qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 300-moddasi nima haqida?",
+    "o": [
+     "Dezertirlik",
+     "Qorovul xizmatini o‘tash qoidalarini buzish",
+     "Harbiy qism yoki xizmat joyini o‘zboshimchalik bilan tashlab ketish",
+     "Kemani boshqarish qoidalarini buzish"
+    ],
+    "a": 3,
+    "e": "300-modda: Kemani boshqarish qoidalarini buzish."
+   },
+   {
+    "q": "“Harbiy mulkni behuda sarflash, yo‘qotish yoki ishdan chiqarish” qaysi moddada belgilangan?",
+    "o": [
+     "295-modda",
+     "297-modda",
+     "286-modda",
+     "302-modda"
+    ],
+    "a": 0,
+    "e": "Jinoyat kodeksi, 295-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 299-moddasi nima haqida?",
+    "o": [
+     "O‘zining biron a’zosini mayib qilish yo‘li bilan yoki boshqa usulda harbiy xizmatdan bo‘yin tovlash",
+     "Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini buzish",
+     "Chegara xizmatini o‘tash qoidalarini buzish",
+     "Atrofdagilar uchun katta xavf manbai bo‘lgan qurol-yarog‘, shuningdek modda va buyumlar bilan muomalada bo‘lish qoidalarini buzish"
+    ],
+    "a": 1,
+    "e": "299-modda: Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini buzish."
+   },
+   {
+    "q": "Jinoyat kodeksining 297-moddasi nima haqida?",
+    "o": [
+     "Dezertirlik",
+     "O‘zining biron a’zosini mayib qilish yo‘li bilan yoki boshqa usulda harbiy xizmatdan bo‘yin tovlash",
+     "Atrofdagilar uchun katta xavf manbai bo‘lgan qurol-yarog‘, shuningdek modda va buyumlar bilan muomalada bo‘lish qoidalarini buzish",
+     "Hokimiyatni suiiste’mol qilish, hokimiyat vakolatidan tashqariga chiqish yoki hokimiyat harakatsizligi"
+    ],
+    "a": 2,
+    "e": "297-modda: Atrofdagilar uchun katta xavf manbai bo‘lgan qurol-yarog‘, shuningdek modda va buyumlar bilan muomalada bo‘lish qoidalarini buzish."
+   },
+   {
+    "q": "“Harbiy mulkni nobud qilish yoki unga shikast yetkazish” qaysi moddada belgilangan?",
+    "o": [
+     "284-modda",
+     "289-modda",
+     "296-modda",
+     "297-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 296-modda."
+   },
+   {
+    "q": "298-modda qanday mashinalarga tegishli?",
+    "o": [
+     "Jangovar, maxsus yoki transport mashinalariga",
+     "Faqat fuqarolarning shaxsiy avtomobillariga",
+     "Faqat qishloq xo‘jaligi texnikasiga",
+     "Faqat temir yo‘l lokomotivlariga"
+    ],
+    "a": 0,
+    "e": "298-modda: Jangovar, maxsus yoki transport mashinalariga."
+   },
+   {
+    "q": "“Harbiy mulkni behuda sarflash”ga misol qaysi?",
+    "o": [
+     "Quroldan mashg‘ulotda foydalanish",
+     "Eskirgan kiyimni omborga topshirish",
+     "Texnikani ta’mirga topshirish",
+     "Shaxsan foydalanishga berilgan aslaha-anjomni sotish"
+    ],
+    "a": 3,
+    "e": "295-modda: Shaxsan foydalanishga berilgan aslaha-anjomni sotish."
+   },
+   {
+    "q": "Uchish qoidalarini buzish qachon jinoyat hisoblanadi?",
+    "o": [
+     "Parvoz bir necha daqiqa kechiksa",
+     "Yo‘lovchi shikoyat qilsa",
+     "Halokat yuz berishiga yoki boshqa og‘ir oqibatga sabab bo‘lsa",
+     "Ob-havo o‘zgarsa"
+    ],
+    "a": 2,
+    "e": "299-modda: Halokat yuz berishiga yoki boshqa og‘ir oqibatga sabab bo‘lsa."
+   },
+   {
+    "q": "Harbiy mulkni qasddan nobud qilish jangovar vaziyatda qanday jazolanadi?",
+    "o": [
+     "Bir yilgacha intizomiy qismga yuborish bilan",
+     "O‘n yildan o‘n besh yilgacha ozodlikdan mahrum etish bilan",
+     "Ikki yilgacha xizmat bo‘yicha cheklash bilan",
+     "Faqat hayfsan bilan"
+    ],
+    "a": 1,
+    "e": "296-modda: O‘n yildan o‘n besh yilgacha ozodlikdan mahrum etish bilan."
+   }
+  ],
+  "48": [
+   {
+    "q": "“Hokimiyatni suiiste’mol qilish, hokimiyat vakolatidan tashqariga chiqish yoki hokimiyat harakatsizligi” qaysi moddada belgilangan?",
+    "o": [
+     "290-modda",
+     "300-modda",
+     "301-modda",
+     "294-modda"
+    ],
+    "a": 2,
+    "e": "Jinoyat kodeksi, 301-modda."
+   },
+   {
+    "q": "Jinoyat kodeksining 302-moddasi nima haqida?",
+    "o": [
+     "Chegara xizmatini o‘tash qoidalarini buzish",
+     "O‘zining biron a’zosini mayib qilish yo‘li bilan yoki boshqa usulda harbiy xizmatdan bo‘yin tovlash",
+     "Xizmatga sovuqqonlik bilan qarash",
+     "Uchish yoki uchishga tayyorgarlik ko‘rish qoidalarini buzish"
+    ],
+    "a": 2,
+    "e": "302-modda: Xizmatga sovuqqonlik bilan qarash."
+   },
+   {
+    "q": "Xizmatga sovuqqonlik bilan qarash nima?",
+    "o": [
+     "Vazifaga pala-partish yoki vijdonsizlarcha munosabatda bo‘lish",
+     "Vakolat doirasidan qasddan chetga chiqish",
+     "Harbiy sirni sotish",
+     "Buyruqni ochiq rad etish"
+    ],
+    "a": 0,
+    "e": "302-modda: Vazifaga pala-partish yoki vijdonsizlarcha munosabatda bo‘lish."
+   },
+   {
+    "q": "301-modda bo‘yicha kim javobgar bo‘ladi?",
+    "o": [
+     "Istalgan oddiy fuqaro",
+     "Faqat muddatli xizmatdagi askar",
+     "Faqat chet ellik harbiy",
+     "Boshliq yoki boshqa mansabdor shaxs"
+    ],
+    "a": 3,
+    "e": "301-modda: Boshliq yoki boshqa mansabdor shaxs."
+   },
+   {
+    "q": "Hokimiyatni suiiste’mol qilish qachon jinoyat bo‘ladi?",
+    "o": [
+     "Qo‘l ostidagilar norozi bo‘lsa",
+     "Buyruq og‘zaki berilsa",
+     "Ko‘p miqdorda zarar yoki jiddiy ziyon yetkazilishiga sabab bo‘lsa",
+     "Xizmat vaqti tugasa"
+    ],
+    "a": 2,
+    "e": "301-modda: Ko‘p miqdorda zarar yoki jiddiy ziyon yetkazilishiga sabab bo‘lsa."
+   },
+   {
+    "q": "301-moddada “hokimiyat harakatsizligi” bilan bir qatorda nima sanalgan?",
+    "o": [
+     "Harbiy kemani tashlab ketish",
+     "Hokimiyat vakolati doirasidan chetga chiqish",
+     "Marodyorlik",
+     "Dezertirlik"
+    ],
+    "a": 1,
+    "e": "301-modda: Hokimiyat vakolati doirasidan chetga chiqish."
+   },
+   {
+    "q": "Xizmatga sovuqqonlik uchun tinch vaziyatda qanday jazo nazarda tutilgan?",
+    "o": [
+     "Uch yilgacha xizmat bo‘yicha cheklash yoki uch yilgacha ozodlikdan mahrum qilish",
+     "O‘n yildan yigirma yilgacha ozodlikdan mahrum qilish",
+     "Faqat og‘zaki ogohlantirish",
+     "Umrbod ozodlikdan mahrum qilish"
+    ],
+    "a": 0,
+    "e": "302-modda: Uch yilgacha xizmat bo‘yicha cheklash yoki uch yilgacha ozodlikdan mahrum qilish."
+   },
+   {
+    "q": "Xizmatga sovuqqonlik jangovar vaziyatda sodir etilsa, jazo qanday bo‘ladi?",
+    "o": [
+     "Ikki yilgacha xizmat bo‘yicha cheklash",
+     "Bir yilgacha intizomiy qismga yuborish",
+     "O‘n besh yildan yigirma yilgacha ozodlikdan mahrum qilish",
+     "Uch yildan besh yilgacha ozodlikdan mahrum qilish"
+    ],
+    "a": 3,
+    "e": "302-modda: Uch yildan besh yilgacha ozodlikdan mahrum qilish."
+   },
+   {
+    "q": "301-modda kimlarning huquq va manfaatlarini himoya qiladi?",
+    "o": [
+     "Faqat boshliqlarning",
+     "Faqat chet davlat harbiylarining",
+     "Qurolli Kuchlar, harbiy xizmatchilar va boshqa fuqarolarning",
+     "Faqat harbiy korxonalarning"
+    ],
+    "a": 2,
+    "e": "301-modda: Qurolli Kuchlar, harbiy xizmatchilar va boshqa fuqarolarning."
+   },
+   {
+    "q": "302-modda bo‘yicha javobgarlik uchun qanday oqibat kerak?",
+    "o": [
+     "Har qanday kichik kamchilik",
+     "Ko‘p miqdorda zarar yoki boshqa og‘ir oqibatlar",
+     "Boshliqning noroziligi",
+     "Oqibat umuman talab qilinmaydi"
+    ],
+    "a": 1,
+    "e": "302-modda: Ko‘p miqdorda zarar yoki boshqa og‘ir oqibatlar."
+   }
+  ],
+  "49": [
+   {
+    "q": "Bu qaysi atama: “pora olish, pora berish yoki bu jinoyatlarda vositachilik qilish.”",
+    "o": [
+     "Mayning",
+     "Harakat",
+     "Ancha miqdordagi zarar",
+     "Poraxo‘rlik"
+    ],
+    "a": 3,
+    "e": "Poraxo‘rlik — pora olish, pora berish yoki bu jinoyatlarda vositachilik qilish."
+   },
+   {
+    "q": "Bu qaysi atama: “boshqa shaxslarning fohishaligidan foydalanish yoki ulardan shahvoniy foydalanishning boshqa shakllari, majburiy mehnat yoki xizmatlar, qullik yoki qullikka o‘xshash odatlar, erksiz holat yoxud inson a’zolari yoki to‘qimalarini ajratib olish.”",
+    "o": [
+     "Ancha miqdordagi zarar",
+     "Harbiy jinoyatlar",
+     "Juda ko‘p miqdor",
+     "Odamlardan foydalanish"
+    ],
+    "a": 3,
+    "e": "Odamlardan foydalanish — boshqa shaxslarning fohishaligidan foydalanish yoki ulardan shahvoniy foydalanishning boshqa shakllari, majburiy mehnat yoki xizmatlar, qullik yoki qullikka o‘xshash odatlar, erksiz holat yoxud inson a’zolari yoki to‘qimalarini ajratib olish."
+   },
+   {
+    "q": "Bu qaysi atama: “mulk shaklidan qat’i nazar, korxonalar va tadbirkorlik faoliyati bilan shug‘ullanuvchi fuqarolar.”",
+    "o": [
+     "Ancha miqdor",
+     "Chet el fuqarosi",
+     "Xo‘jalik yurituvchi subyekt",
+     "Tijorat maqsadi"
+    ],
+    "a": 2,
+    "e": "Xo‘jalik yurituvchi subyekt — mulk shaklidan qat’i nazar, korxonalar va tadbirkorlik faoliyati bilan shug‘ullanuvchi fuqarolar."
+   },
+   {
+    "q": "Bu qaysi atama: “oshkor qilinishi O‘zbekiston Respublikasi mudofaa qobiliyati, davlat xavfsizligi va Qurolli Kuchlari uchun og‘ir oqibatlar keltirib chiqarishi mumkin bo‘lgan harbiy yo‘sindagi ma’lumotlar.”",
+    "o": [
+     "Juda ko‘p zarar",
+     "Mayning",
+     "Valyuta qimmatliklari",
+     "Harbiy sir"
+    ],
+    "a": 3,
+    "e": "Harbiy sir — oshkor qilinishi O‘zbekiston Respublikasi mudofaa qobiliyati, davlat xavfsizligi va Qurolli Kuchlari uchun og‘ir oqibatlar keltirib chiqarishi mumkin bo‘lgan harbiy yo‘sindagi ma’lumotlar."
+   },
+   {
+    "q": "Bu qaysi atama: “qonunga muvofiq O‘zbekiston Respublikasi fuqarosi yuridik maqomiga ega bo‘lgan shaxs.”",
+    "o": [
+     "O‘zbekiston Respublikasi fuqarosi",
+     "Harbiy sir",
+     "Mayning",
+     "Giyovandlik vositalari"
+    ],
+    "a": 0,
+    "e": "O‘zbekiston Respublikasi fuqarosi — qonunga muvofiq O‘zbekiston Respublikasi fuqarosi yuridik maqomiga ega bo‘lgan shaxs."
+   },
+   {
+    "q": "Bu qaysi atama: “kimyoviy tuzilishi va xossalariga ko‘ra giyohvandlik vositalariga va psixotrop moddalarga o‘xshash bo‘lgan, ular singari ruhiyatga faol ta’sir etadigan, kelib chiqishi sintetik yoki tabiiy moddalar”",
+    "o": [
+     "Giyovandlik vositalari",
+     "Boshqa huquqiy ta’sir chorasi",
+     "Giyohvandlik vositalarining va psixotrop moddalarning analoglari",
+     "Odamlardan foydalanish"
+    ],
+    "a": 2,
+    "e": "Giyohvandlik vositalarining va psixotrop moddalarning analoglari — kimyoviy tuzilishi va xossalariga ko‘ra giyohvandlik vositalariga va psixotrop moddalarga o‘xshash bo‘lgan, ular singari ruhiyatga faol ta’sir etadigan, kelib chiqishi sintetik yoki tabiiy moddalar"
+   },
+   {
+    "q": "Bu qaysi atama: “shaxsning normativ hujjatlarda bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va sust xulq-atvori.”",
+    "o": [
+     "Hujjat",
+     "Valyuta qimmatliklari",
+     "Tamom bo‘lgan jinoyat",
+     "Harakatsizlik"
+    ],
+    "a": 3,
+    "e": "Harakatsizlik — shaxsning normativ hujjatlarda bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va sust xulq-atvori."
+   },
+   {
+    "q": "Bu qaysi atama: “giyovandlik vositalari ro‘yxatlariga kiritilgan va O‘zbekiston Respublikasida nazoratga olinadigan, kelib chiqishi sintetik yoki tabiiy moddalar, tarkibida giyohvandlik moddasi mavjud bo‘lgan preparatlar va o‘simliklar”",
+    "o": [
+     "Tamom bo‘lmagan jinoyat",
+     "Giyovandlik vositalari",
+     "Oldindan til biriktirish",
+     "Odamlardan foydalanish"
+    ],
+    "a": 1,
+    "e": "Giyovandlik vositalari — giyovandlik vositalari ro‘yxatlariga kiritilgan va O‘zbekiston Respublikasida nazoratga olinadigan, kelib chiqishi sintetik yoki tabiiy moddalar, tarkibida giyohvandlik moddasi mavjud bo‘lgan preparatlar va o‘simliklar"
+   },
+   {
+    "q": "Bu qaysi atama: “jazo hisoblanmaydigan, lekin ushbu Kodeksda nazarda tutilgan chora (voyaga yetmagan shaxslarga nisbatan qo‘llaniladigan majburlov choralari, tibbiy yo‘sindagi majburlov choralari).”",
+    "o": [
+     "Tamom bo‘lgan jinoyat",
+     "Boshqa huquqiy ta’sir chorasi",
+     "Harakat",
+     "Ancha miqdor"
+    ],
+    "a": 1,
+    "e": "Boshqa huquqiy ta’sir chorasi — jazo hisoblanmaydigan, lekin ushbu Kodeksda nazarda tutilgan chora (voyaga yetmagan shaxslarga nisbatan qo‘llaniladigan majburlov choralari, tibbiy yo‘sindagi majburlov choralari)."
+   },
+   {
+    "q": "Bu qaysi atama: “jinoyat ishtirokchilari o‘rtasida jinoyat sodir etish yoki jinoiy faoliyat bilan shug‘ullanish to‘g‘risida bunday harakatlarni amalga oshirishdan avval kelishib olish.”",
+    "o": [
+     "O‘zbekiston Respublikasi fuqarosi",
+     "Oldindan til biriktirish",
+     "O‘rtacha kattalikdagi ekin maydoni",
+     "Harakatsizlik"
+    ],
+    "a": 1,
+    "e": "Oldindan til biriktirish — jinoyat ishtirokchilari o‘rtasida jinoyat sodir etish yoki jinoiy faoliyat bilan shug‘ullanish to‘g‘risida bunday harakatlarni amalga oshirishdan avval kelishib olish."
+   }
+  ]
+ }
+}

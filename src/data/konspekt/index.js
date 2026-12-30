@@ -234,6 +234,9 @@ export const konspektCourses = {
   'pro-fuqarolik': { key: 'pro-fuqarolik', dir: 'pro-fuqarolik', grade: 'kitob', subject: 'pro', track: 'fuqarolik', group: 'huquq', official: true, title: 'Fuqarolik kodeksi', period: 'O‘zbekiston Respublikasi Fuqarolik kodeksi, birinchi qism', midterm: 18,
     ru: { title: 'Гражданский кодекс', period: 'Гражданский кодекс Республики Узбекистан, часть первая' },
     en: { title: 'Civil Code', period: 'Civil Code of the Republic of Uzbekistan, Part One' } },
+  'pro-jinoyat': { key: 'pro-jinoyat', dir: 'pro-jinoyat', grade: 'kitob', subject: 'pro', track: 'jinoyat', group: 'huquq', official: true, title: 'Jinoyat kodeksi', period: 'O‘zbekiston Respublikasi Jinoyat kodeksi', midterm: 23,
+    ru: { title: 'Уголовный кодекс', period: 'Уголовный кодекс Республики Узбекистан' },
+    en: { title: 'Criminal Code', period: 'Criminal Code of the Republic of Uzbekistan' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
