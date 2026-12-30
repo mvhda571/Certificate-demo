@@ -1,3 +1,4 @@
+import { examSubjects } from '../data/examSubjects.js'
 import { subjectOf } from './testSubject.js'
 
 export const LETTERS = 'ABCDEFGHIJ'
@@ -31,6 +32,13 @@ export function forecastBySubject(attempts) {
     const percent = Math.round(list.reduce((sum, value) => sum + value, 0) / list.length)
     return { subject, percent, count: list.length, grade: estimateGrade(percent) }
   })
+}
+
+// Natijalar tarixi: to'liq mock (testId `mock-…`) va daraja aniqlash testi (testId faqat fan nomi, kind 'mock') bitta bo'limda.
+export const isLevelTest = attempt => !String(attempt.testId || '').startsWith('mock-') && (attempt.type === 'mock' || examSubjects.some(({ id }) => id === attempt.testId))
+export const splitAttempts = attempts => {
+  const exams = attempts.filter(item => String(item.testId || '').startsWith('mock-') || isLevelTest(item))
+  return { topics: attempts.filter(item => !exams.includes(item)), exams }
 }
 
 export function answerText(detail) {

@@ -6,7 +6,8 @@ import { SubjectProgressCharts } from '../components/SubjectProgressCharts'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { attemptDate, useTestStore } from '../store/useTestStore'
-import { estimateGrade, forecastBySubject } from '../utils/examResult'
+import { estimateGrade, forecastBySubject, isLevelTest, splitAttempts } from '../utils/examResult'
+import { subjectOf } from '../utils/testSubject'
 import { isSkipped } from '../utils/skipped'
 import { useUserStore } from '../store/useUserStore'
 import { formatLocalizedDate } from '../utils/format'
@@ -19,6 +20,7 @@ export function ResultsPage() {
   const completed = useLearningStore(state => state.completed)
   const { profile, points } = useUserStore()
   const forecasts = forecastBySubject(attempts)
+  const { topics, exams } = splitAttempts(attempts)
   const lessonCount = Object.keys(completed).length
   const locale = i18n.language === 'ru' ? 'ru-RU' : i18n.language === 'en' ? 'en-US' : 'uz-UZ'
   const cards = [[BarChart3,t('resultsPage.testCount'),attempts.length],[BookOpenCheck,t('resultsPage.completedLessons'),lessonCount],[Target,t('resultsPage.totalXp'),points]]
@@ -27,7 +29,8 @@ export function ResultsPage() {
     <SubjectForecasts rows={forecasts} t={t}/>
     <div className="grid grid-cols-3 gap-3 sm:gap-4">{cards.map(([Icon,label,value])=><div key={label} className="card-panel min-w-0 p-4 sm:p-5"><Icon className="h-5 w-5 text-blue-600"/><p className="mt-3 text-xs leading-5 text-slate-500 dark:text-slate-300 sm:mt-5 sm:text-sm">{label}</p><p className="mt-1 break-words text-2xl font-black sm:text-3xl">{value}</p></div>)}</div>
     <SubjectProgressCharts/>
-    <section className="card-panel overflow-hidden"><div className="border-b border-slate-100 p-5 dark:border-slate-800 sm:p-6"><h2 className="text-xl font-bold">{t('resultsPage.history')}</h2><p className="mt-1 text-sm text-slate-500">{t('resultsPage.historyHint')}</p></div>{attempts.length?<div className="divide-y divide-slate-100 dark:divide-slate-800">{attempts.map(attempt=><AttemptHistory key={attempt.id} attempt={attempt} locale={locale} t={t}/>)}</div>:<div className="p-8 text-center sm:p-12"><BookOpenCheck className="mx-auto h-10 w-10 text-slate-300"/><h3 className="mt-4 font-bold">{t('resultsPage.empty')}</h3><p className="mt-2 text-sm text-slate-500">{t('resultsPage.emptyHint')}</p><Link to="/tests" className="btn-primary mt-5">{t('resultsPage.startTest')}</Link></div>}</section>
+    <AttemptSection kind="topics" attempts={topics} locale={locale} t={t}/>
+    <AttemptSection kind="exams" attempts={exams} locale={locale} t={t}/>
   </div>
 }
 
@@ -47,13 +50,30 @@ function SubjectForecasts({ rows, t }) {
   </section>
 }
 
+function AttemptSection({ kind, attempts, locale, t }) {
+  const [subject, setSubject] = useState('all')
+  const counts = attempts.reduce((map, item) => ({ ...map, [subjectOf(item.testId)]: (map[subjectOf(item.testId)] || 0) + 1 }), {})
+  const active = counts[subject] ? subject : 'all'
+  const visible = active === 'all' ? attempts : attempts.filter(item => subjectOf(item.testId) === active)
+  return <section className="card-panel overflow-hidden">
+    <div className="border-b border-slate-100 p-5 dark:border-slate-800 sm:p-6">
+      <h2 className="text-xl font-bold">{t(`resultsPage.${kind}.title`)} <span className="text-slate-400">· {attempts.length}</span></h2><p className="mt-1 text-sm text-slate-500">{t('resultsPage.historyHint')}</p>
+      {attempts.length > 0 && <div className="-mx-1 mt-4 flex gap-2 overflow-x-auto px-1 pb-1">{['all', ...Object.keys(counts)].map(key => <button key={key} type="button" aria-pressed={active === key} onClick={() => setSubject(key)} className={`pill shrink-0 whitespace-nowrap border transition ${active === key ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-emerald-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>{key === 'all' ? t('mistakes.all') : t(`mistakes.subjects.${key}`)} · {key === 'all' ? attempts.length : counts[key]}</button>)}</div>}
+    </div>
+    {attempts.length
+      ? <div className="divide-y divide-slate-100 dark:divide-slate-800">{visible.map(attempt => <AttemptHistory key={attempt.id} attempt={attempt} locale={locale} t={t}/>)}</div>
+      : <div className="p-8 text-center sm:p-12"><BookOpenCheck className="mx-auto h-10 w-10 text-slate-300"/><h3 className="mt-4 font-bold">{t(`resultsPage.${kind}.empty`)}</h3><p className="mt-2 text-sm text-slate-500">{t(`resultsPage.${kind}.emptyHint`)}</p><Link to={kind === 'exams' ? '/tests' : '/subjects'} className="btn-primary mt-5">{t(`resultsPage.${kind}.action`)}</Link></div>}
+  </section>
+}
+
 function AttemptHistory({ attempt, locale, t }) {
   const [open, setOpen] = useState(false)
   const errors = (attempt.errors || []).filter(item => !isSkipped(item))
   const skipped = (attempt.errors || []).length - errors.length
+  const level = isLevelTest(attempt)
   return <article>
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex w-full flex-wrap items-center justify-between gap-4 p-5 text-left transition hover:bg-slate-50 dark:hover:bg-slate-800/50">
-      <div><p className="font-semibold">{attempt.title||attempt.testId}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{formatLocalizedDate(attemptDate(attempt), locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}{skipped > 0 && ` · ${t('resultsPage.skippedCount',{count:skipped})}`}</p></div>
+      <div><p className="font-semibold">{level ? t('ui.trial.title', { subject: t(`mistakes.subjects.${subjectOf(attempt.testId)}`) }) : attempt.title||attempt.testId}{level && <span className="ml-2 pill inline-block whitespace-nowrap bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300">{t('resultsPage.levelBadge')}</span>}</p><p className="mt-1 flex items-center gap-1 text-xs text-slate-400"><Clock3 className="h-3 w-3"/>{formatLocalizedDate(attemptDate(attempt), locale)} · {t('resultsPage.mistakeCount',{count:errors.length})}{skipped > 0 && ` · ${t('resultsPage.skippedCount',{count:skipped})}`}</p></div>
       <div className="flex items-center gap-3"><div className="text-right"><b className="text-xl">{attempt.percent}%</b><span className="ml-3 pill bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10">{estimateGrade(attempt.percent) || t('resultsPage.belowC')}</span></div><span className={`text-xl transition ${open?'rotate-180':''}`}>⌄</span></div>
     </button>
     {open && <div className="border-t border-slate-100 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/30">{errors.length?<div className="space-y-3">{errors.map((error,index)=><ErrorAccordion key={error.id||`${attempt.id}-${index}`} error={error} index={index} t={t}/>)}</div>:<div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-center text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10">{t(skipped ? 'resultsPage.onlySkipped' : 'resultsPage.noMistakes')}</div>}</div>}

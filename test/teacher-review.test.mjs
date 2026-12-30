@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { isSkipped } from '../src/utils/skipped.js';
-import { attemptFromResult, forecastBySubject } from '../src/utils/examResult.js';
+import { attemptFromResult, forecastBySubject, isLevelTest, splitAttempts } from '../src/utils/examResult.js';
 import { mergeById, mergeCards, mergeMistakes } from '../src/utils/mergeState.js';
 import { stripInternalLabels } from '../src/utils/tutorMarkdown.js';
 import { parseUserStateBody, writeUserState } from '../server/platform/userState.mjs';
@@ -17,6 +17,17 @@ test('prognoz fanlarni aralashtirmaydi va faqat mock imtihonlardan hisoblanadi',
     { testId: 'mock-matematika-2', percent: 40 }, { testId: 'mock-ona-tili-1', percent: 70 },
   ]);
   assert.deepEqual(rows.map(({ subject, percent, count, grade }) => [subject, percent, count, grade]), [['matematika', 30, 2, null], ['tarix', 90, 1, 'A'], ['ona-tili', 70, 1, 'B']]);
+});
+
+test('natijalar tarixi: mavzu testlari va mock imtihonlar ajraladi, hech bir urinish yo‘qolmaydi', () => {
+  const attempts = [
+    { testId: 'mock-huquq-1', type: 'mock' }, { testId: 'huquq', type: 'mock' }, { testId: 'tarix', type: 'test' }, { testId: 'huquq-8', type: 'topic' },
+    { testId: 'algebra-7-final', type: 'final' }, { testId: 'pro-oila', type: 'topic' }, { testId: 'mock-tarix-random' }, { testId: 'unknown' }, {},
+  ];
+  const { topics, exams } = splitAttempts(attempts);
+  assert.deepEqual(exams.map((item) => item.testId), ['mock-huquq-1', 'huquq', 'tarix', 'mock-tarix-random']);
+  assert.deepEqual(exams.filter(isLevelTest).map((item) => item.testId), ['huquq', 'tarix']);
+  assert.equal(topics.length + exams.length, attempts.length);
 });
 
 test('javobsiz savol xato sanalmaydi', () => {
