@@ -8,7 +8,7 @@ import { TeacherAdvice } from '../components/TeacherAdvice'
 import { KonspektLesson } from '../components/KonspektCourse'
 import { ServerExam } from '../components/ServerExam'
 import { attemptFromResult } from '../utils/examResult'
-import { findKonspektCourse, historyTracks, isPro, localize, TEST_DURATION_SECONDS, TOPIC_TEST_SIZE } from '../data/konspekt'
+import { findKonspektCourse, historyTracks, isLaw, isPro, localize, TEST_DURATION_SECONDS, TOPIC_TEST_SIZE } from '../data/konspekt'
 import { useKonspektCourse } from '../hooks/useKonspektCourse'
 import { useTranslation } from 'react-i18next'
 import { ExamProctorModals, useExamProctor } from '../hooks/useExamProctor'
@@ -79,7 +79,7 @@ export function HistoryProgram({ grade, track, entry: entryOverride, backTo: bac
   const activeTopic = course?.topics.find(topic => topic.id === activeId)
   // Birinchi mavzularda karta kam bo'lsa (kimyo: mavzuga 3 ta), test ham qisqaroq — sahifada haqiqiy son ko'rsatiladi.
   const testableTopics = (course?.topics || []).filter(topic => topic.id <= activeId)
-  const topicTestSize = entry?.official ? Math.min(TOPIC_TEST_SIZE, new Set(testableTopics.flatMap(topic => (topic.flashcards || []).map(card => card.back))).size) : Math.min(TOPIC_TEST_SIZE, (activeTopic?.quiz?.length || 0) + testableTopics.reduce((sum, topic) => sum + (topic.flashcards?.length || 0), 0))
+  const topicTestSize = isLaw(entry) ? activeTopic?.quiz?.length || 0 : Math.min(TOPIC_TEST_SIZE, (activeTopic?.quiz?.length || 0) + testableTopics.reduce((sum, topic) => sum + (topic.flashcards?.length || 0), 0))
   const completeCount = data?.lessons.filter(item => completed[`${subjectKey}:${item.id}`]).length || 0
   if (!data) return <Navigate to="/subjects/tarix" replace />
 

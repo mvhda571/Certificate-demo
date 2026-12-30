@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { loadCourse } from '../server/content/lessons.mjs';
-import { konspektCourses } from '../src/data/konspekt/index.js';
+import { isLaw, konspektCourses } from '../src/data/konspekt/index.js';
 import { buildQuestionSet } from '../src/utils/quizGenerator.js';
 
 const ROOT = new URL('../src/data/konspekt/', import.meta.url);
@@ -70,10 +70,19 @@ test('qonun kitoblari: ru/en da nomlar tarjima, matn va testlar o‘zbekcha, mod
       });
       assert.deepEqual(readdirSync(new URL(`${entry.dir}/${lang}/`, ROOT)).filter((name) => !name.endsWith('.md')), []);
     }
-    for (const topic of uz.topics) {
-      const set = buildQuestionSet({ topics: [topic], allTopics: uz.topics, authored: topic.quiz, size: 15, uniqueAnswers: true });
-      assert.ok(set.length >= 5, `${entry.key} ${topic.id}`);
-      assert.equal(new Set(set.map((question) => question.options[question.answer])).size, set.length);
+  }
+});
+
+test('huquq testlari: faqat yozma savollar, kartadan savol tuzilmaydi', () => {
+  for (const entry of Object.values(konspektCourses).filter(isLaw)) {
+    const { topics, midterm, final } = loadCourse(entry);
+    for (const topic of topics) {
+      const set = buildQuestionSet({ topics: [topic], allTopics: topics, authored: topic.quiz, size: 15, authoredOnly: true });
+      assert.deepEqual(set.map((question) => question.text).sort(), topic.quiz.map((question) => question.text).sort(), `${entry.key} ${topic.id}`);
+    }
+    for (const [exam, size] of [[midterm, 20], [final, 30]]) {
+      const covered = topics.slice(0, exam.lastTopic);
+      assert.equal(buildQuestionSet({ topics: covered, authored: [...exam.questions, ...covered.flatMap((topic) => topic.quiz)], size, authoredOnly: true }).length, size, entry.key);
     }
   }
 });

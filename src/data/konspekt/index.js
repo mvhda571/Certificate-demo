@@ -233,6 +233,9 @@ export const hasTranslation = (entry, lang) => Boolean(entry && manifest.courses
 
 export const isPro = entry => entry?.subject === 'pro'
 
+// Huquq kurslari: testda faqat qo'lda yozilgan savollar chiqadi, kartadan savol tuzilmaydi.
+export const isLaw = entry => entry?.subject === 'huquq' || entry?.group === 'huquq'
+
 export const courseSubject = entry => entry.subject || 'tarix'
 
 // Bir nechta yo'nalishga ega sinflar: sinf bosilganda avval yo'nalish tanlanadi.

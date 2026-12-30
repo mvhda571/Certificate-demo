@@ -1,7 +1,7 @@
 // Server test sessiyasi: savollar serverda tanlanadi va saqlanadi, brauzerga javob/izohsiz yuboriladi.
 // Baholash, ball, XP va vaqt (deadline) faqat serverda; izoh va to'g'ri javob test yakunlangach qaytadi.
 import { randomUUID } from 'node:crypto';
-import { isPro, konspektCourses } from '../../src/data/konspekt/index.js';
+import { isLaw, isPro, konspektCourses } from '../../src/data/konspekt/index.js';
 import { answerText, selectedText } from '../../src/utils/examResult.js';
 import { buildQuestionSet } from '../../src/utils/quizGenerator.js';
 import { generateExam } from '../content/examGenerator.mjs';
@@ -66,8 +66,7 @@ function konspektQuestions(body, access) {
   const loaded = loadCourse(entry, lang(body.lang));
   const course = isPro(entry) ? proCourseFor(access, entry.key, loaded) : loaded;
   const visible = (list) => list.filter((question) => isVisible(question.id));
-  // Rasmiy qonun matni har doim o'zbekcha; karta va testlar bir xil moddani so'raydi, shuning uchun javob takrorlanmaydi.
-  const options = { allTopics: course.topics, lang: entry.official ? 'uz' : lang(body.lang), uniqueAnswers: entry.official };
+  const options = { allTopics: course.topics, lang: lang(body.lang), authoredOnly: isLaw(entry) };
   if (body.part === 'topic') {
     const topic = course.topics.find((item) => String(item.id) === String(body.topicId));
     if (!topic) throw new TestError(404, 'not_found');
