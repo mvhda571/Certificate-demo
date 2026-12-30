@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { loadCourse } from '../server/content/lessons.mjs';
-import { isLaw, konspektCourses } from '../src/data/konspekt/index.js';
+import { isLaw, konspektCourses, LAW_DIRECTIONS } from '../src/data/konspekt/index.js';
 import { buildQuestionSet } from '../src/utils/quizGenerator.js';
 
 const ROOT = new URL('../src/data/konspekt/', import.meta.url);
@@ -132,6 +132,11 @@ test('huquq kurslari: har mavzuda kamida 10 ta takrorlanmagan savol', () => {
       for (const question of list) assert.ok(new Set(question.o).size === 4 && question.o[question.a] && question.e, question.q);
     }
   }
+});
+
+test('huquq yo‘nalishlari: har Pro kitob aynan bitta yo‘nalishda', () => {
+  const tracks = Object.values(konspektCourses).filter((entry) => entry.group === 'huquq').map((entry) => entry.track).sort();
+  assert.deepEqual(Object.values(LAW_DIRECTIONS).flat().sort(), tracks);
 });
 
 test('huquq testlari: faqat yozma savollar, kartadan savol tuzilmaydi', () => {

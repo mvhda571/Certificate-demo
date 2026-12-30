@@ -279,6 +279,12 @@ export const hasTranslation = (entry, lang) => Boolean(entry && manifest.courses
 export const isPro = entry => entry?.subject === 'pro'
 
 // Huquq kurslari: testda faqat qo'lda yozilgan savollar chiqadi, kartadan savol tuzilmaydi.
+// /pro/huquq yo'nalishlari va ichidagi kitoblar (track nomi) tartibi.
+export const LAW_DIRECTIONS = {
+  konstitutsiya: ['konstitutsiya'],
+  yurist: ['jinoyat', 'jinoyat-protsessual', 'mamuriy-javobgarlik', 'fuqarolik', 'mehnat', 'oila'],
+  diplomatiya: ['diplomatiya', 'xalqaro-hujjatlar', 'xalqaro-huquq', 'xalqaro-tarix', 'ozbekiston-diplomatiyasi', 'diplomat-amaliyoti'],
+}
 export const isLaw = entry => entry?.subject === 'huquq' || entry?.group === 'huquq'
 
 export const courseSubject = entry => entry.subject || 'tarix'

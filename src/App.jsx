@@ -59,6 +59,7 @@ const BiologyLabListPage = lazyPage(() => import('./pages/BiologyLabListPage'), 
 const BiologyLabPage = lazyPage(() => import('./pages/BiologyLabPage'), 'BiologyLabPage')
 
 const ProSubjectsPage = lazyPage(() => import('./pages/ProPage'), 'ProSubjectsPage')
+const ProLawPage = lazyPage(() => import('./pages/ProPage'), 'ProLawPage')
 const ProSubjectPage = lazyPage(() => import('./pages/ProPage'), 'ProSubjectPage')
 const ProCoursePage = lazyPage(() => import('./pages/ProPage'), 'ProCoursePage')
 const ProPracticePage = lazyPage(() => import('./pages/ProPracticePage'), 'ProPracticePage')
@@ -224,6 +225,8 @@ function App() {
                   <Route path="/subjects/:subjectId" element={<LessonPage />} />
                   <Route path="/subjects/:subjectId/mock" element={<MockTestPage />} />
                   <Route path="/pro" element={<ProSubjectsPage />} />
+                  <Route path="/pro/huquq" element={<ProLawPage />} />
+                  <Route path="/pro/huquq/:direction" element={<ProLawPage />} />
                   <Route path="/pro/:fan" element={<ProSubjectPage />} />
                   <Route path="/pro/:fan/mashq" element={<ProPracticePage />} />
                   <Route path="/pro/:fan/mashq/:topicId" element={<ProPracticePage />} />
