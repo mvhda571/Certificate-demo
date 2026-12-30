@@ -246,6 +246,9 @@ export const konspektCourses = {
   'pro-mehnat': { key: 'pro-mehnat', dir: 'pro-mehnat', grade: 'kitob', subject: 'pro', track: 'mehnat', group: 'huquq', official: true, title: 'Mehnat kodeksi', period: 'O‘zbekiston Respublikasi Mehnat kodeksi', midterm: 23,
     ru: { title: 'Трудовой кодекс', period: 'Трудовой кодекс Республики Узбекистан' },
     en: { title: 'Labour Code', period: 'Labour Code of the Republic of Uzbekistan' } },
+  'pro-oila': { key: 'pro-oila', dir: 'pro-oila', grade: 'kitob', subject: 'pro', track: 'oila', group: 'huquq', official: true, title: 'Oila kodeksi', period: 'O‘zbekiston Respublikasi Oila kodeksi', midterm: 17,
+    ru: { title: 'Семейный кодекс', period: 'Семейный кодекс Республики Узбекистан' },
+    en: { title: 'Family Code', period: 'Family Code of the Republic of Uzbekistan' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
