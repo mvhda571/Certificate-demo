@@ -23,6 +23,7 @@ const SOURCE_HASH = {
   'pro-diplomatiya': 'c314ec29402a5e161711d908ef6b33fb505c4fd06b32fb71d470dcd39a5acae2',
   'pro-fuqarolik': '158b2ee9d624f8f564809e4d33afb362f6f638a791a122caae2eafaad6d4c017',
   'pro-jinoyat': 'adcdb7c6bbed0c45b4c33381eb9621acbe6f73e01bd84be93ae0e6daf5f6fcfc',
+  'pro-jinoyat-protsessual': '4f58d36219f64ba3fea21f6255407fee7b8f9a0779efe1c5bd0e81ed9e0b35bf',
 };
 const school = Object.values(konspektCourses).filter((entry) => isLaw(entry) && !entry.official);
 const official = Object.values(konspektCourses).filter((entry) => entry.official);

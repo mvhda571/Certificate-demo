@@ -237,6 +237,9 @@ export const konspektCourses = {
   'pro-jinoyat': { key: 'pro-jinoyat', dir: 'pro-jinoyat', grade: 'kitob', subject: 'pro', track: 'jinoyat', group: 'huquq', official: true, title: 'Jinoyat kodeksi', period: 'O‘zbekiston Respublikasi Jinoyat kodeksi', midterm: 23,
     ru: { title: 'Уголовный кодекс', period: 'Уголовный кодекс Республики Узбекистан' },
     en: { title: 'Criminal Code', period: 'Criminal Code of the Republic of Uzbekistan' } },
+  'pro-jinoyat-protsessual': { key: 'pro-jinoyat-protsessual', dir: 'pro-jinoyat-protsessual', grade: 'kitob', subject: 'pro', track: 'jinoyat-protsessual', group: 'huquq', official: true, title: 'Jinoyat-protsessual kodeksi', period: 'O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi', midterm: 39,
+    ru: { title: 'Уголовно-процессуальный кодекс', period: 'Уголовно-процессуальный кодекс Республики Узбекистан' },
+    en: { title: 'Criminal Procedure Code', period: 'Criminal Procedure Code of the Republic of Uzbekistan' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {

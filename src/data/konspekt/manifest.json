@@ -10362,6 +10362,1034 @@
     }
    ]
   },
+  "pro-jinoyat-protsessual": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Jinoyat-protsessual qonunchiligi: 1–4-moddalar",
+     "section": "Asosiy qoidalar",
+     "cards": 4,
+     "ru": {
+      "title": "Уголовно-процессуальное законодательство: статьи 1–4"
+     },
+     "en": {
+      "title": "Criminal procedure legislation: Articles 1–4"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Jinoyat protsessi prinsiplari: 11–27-moddalar",
+     "section": "Asosiy qoidalar",
+     "cards": 19,
+     "ru": {
+      "title": "Принципы уголовного процесса: статьи 11–27"
+     },
+     "en": {
+      "title": "Principles of criminal proceedings: Articles 11–27"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Jinoyat ishini yuritishga mas’ul bo‘lgan davlat organlari va mansabdor shaxslar: 28–39²-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 16,
+     "ru": {
+      "title": "Государственные органы и должностные лица, ответственные за ведение уголовного дела: статьи 28–39²"
+     },
+     "en": {
+      "title": "State bodies and officials responsible for conducting a criminal case: Articles 28–39²"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Jinoyat ishini yuritishda ishtirok etuvchi jamoat birlashmalari, jamoalar va ularning vakillari: 40–44¹-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 6,
+     "ru": {
+      "title": "Общественные объединения, коллективы и их представители, участвующие в производстве по уголовному делу: статьи 40–44¹"
+     },
+     "en": {
+      "title": "Public associations, collectives and their representatives taking part in a criminal case: Articles 40–44¹"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Jinoyat protsessida o‘z manfaatlarini himoya qiladigan shaxslar. Himoyachilar va vakillar (1-qism): 45–54-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 11,
+     "ru": {
+      "title": "Лица, защищающие свои интересы в уголовном процессе. Защитники и представители (часть 1): статьи 45–54"
+     },
+     "en": {
+      "title": "Persons protecting their own interests in criminal proceedings. Defence counsel and representatives (Part 1): Articles 45–54"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Jinoyat protsessida o‘z manfaatlarini himoya qiladigan shaxslar. Himoyachilar va vakillar (2-qism): 55–64-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 10,
+     "ru": {
+      "title": "Лица, защищающие свои интересы в уголовном процессе. Защитники и представители (часть 2): статьи 55–64"
+     },
+     "en": {
+      "title": "Persons protecting their own interests in criminal proceedings. Defence counsel and representatives (Part 2): Articles 55–64"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Jinoyat protsessida ishtirok etuvchi boshqa shaxslar: 65–75-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 14,
+     "ru": {
+      "title": "Другие лица, участвующие в уголовном процессе: статьи 65–75"
+     },
+     "en": {
+      "title": "Other persons taking part in criminal proceedings: Articles 65–75"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Jinoyat protsessida ishtirok etishga monelik qiladigan holatlar. Rad qilishlar: 76–80-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 6,
+     "ru": {
+      "title": "Обстоятельства, препятствующие участию в уголовном процессе. Отводы: статьи 76–80"
+     },
+     "en": {
+      "title": "Circumstances precluding participation in criminal proceedings. Challenges: Articles 76–80"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Dalillar: 81–84-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 4,
+     "ru": {
+      "title": "Доказательства: статьи 81–84"
+     },
+     "en": {
+      "title": "Evidence: Articles 81–84"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Isbot qilishning umumiy shartlari: 85–95¹-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Общие условия доказывания: статьи 85–95¹"
+     },
+     "en": {
+      "title": "General conditions of proof: Articles 85–95¹"
+     }
+    },
+    {
+     "id": 11,
+     "title": "So‘roq qilishning umumiy qoidalari: 96–108-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Общие правила допроса: статьи 96–108"
+     },
+     "en": {
+      "title": "General rules of questioning: Articles 96–108"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Gumon qilinuvchini va ayblanuvchini so‘roq qilish: 109–113-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Допрос подозреваемого и обвиняемого: статьи 109–113"
+     },
+     "en": {
+      "title": "Questioning of the suspect and the accused: Articles 109–113"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Guvoh va jabrlanuvchini so‘roq qilish: 114–121-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Допрос свидетеля и потерпевшего: статьи 114–121"
+     },
+     "en": {
+      "title": "Questioning of the witness and the victim: Articles 114–121"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish: 121¹–121⁵-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 7,
+     "ru": {
+      "title": "Предварительное закрепление показаний: статьи 121¹–121⁵"
+     },
+     "en": {
+      "title": "Advance recording of testimony: Articles 121¹–121⁵"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Yuzlashtirish: 122–124-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 3,
+     "ru": {
+      "title": "Очная ставка: статьи 122–124"
+     },
+     "en": {
+      "title": "Confrontation: Articles 122–124"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Tanib olish uchun ko‘rsatish: 125–131-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Предъявление для опознания: статьи 125–131"
+     },
+     "en": {
+      "title": "Presentation for identification: Articles 125–131"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish: 132–134-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 4,
+     "ru": {
+      "title": "Проверка показаний на месте события: статьи 132–134"
+     },
+     "en": {
+      "title": "Verification of testimony at the scene: Articles 132–134"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Ko‘zdan kechirish: 135–141-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Осмотр: статьи 135–141"
+     },
+     "en": {
+      "title": "Inspection: Articles 135–141"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Guvohlantirish: 142–147-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Освидетельствование: статьи 142–147"
+     },
+     "en": {
+      "title": "Physical examination of a person: Articles 142–147"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Murdani eksgumatsiya qilish: 148–152-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Эксгумация трупа: статьи 148–152"
+     },
+     "en": {
+      "title": "Exhumation of a body: Articles 148–152"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Eksperiment: 153–156-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 5,
+     "ru": {
+      "title": "Эксперимент: статьи 153–156"
+     },
+     "en": {
+      "title": "Experiment: Articles 153–156"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Olib qo‘yish va tintuv: 157–168-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 22,
+     "ru": {
+      "title": "Выемка и обыск: статьи 157–168"
+     },
+     "en": {
+      "title": "Seizure and search: Articles 157–168"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish: 169–171-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Прослушивание переговоров, ведущихся по телефонам и другим телекоммуникационным устройствам, и снятие передаваемой по ним информации: статьи 169–171"
+     },
+     "en": {
+      "title": "Interception of conversations over telephones and other telecommunication devices and capture of information transmitted through them: Articles 169–171"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Ekspertiza: 172–187-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Экспертиза: статьи 172–187"
+     },
+     "en": {
+      "title": "Expert examination: Articles 172–187"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Taftish: 187¹–187¹¹-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Ревизия: статьи 187¹–187¹¹"
+     },
+     "en": {
+      "title": "Audit: Articles 187¹–187¹¹"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Ekspertiza tekshiruvi uchun namunalar olish: 188–197-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 10,
+     "ru": {
+      "title": "Получение образцов для экспертного исследования: статьи 188–197"
+     },
+     "en": {
+      "title": "Obtaining samples for expert examination: Articles 188–197"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Narsalarni, hujjatlarni va elektron ma’lumotlarni taqdim qilish: 198–202-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Представление предметов, документов и электронных данных: статьи 198–202"
+     },
+     "en": {
+      "title": "Submission of objects, documents and electronic data: Articles 198–202"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Narsalarni, hujjatlarni va elektron ma’lumotlarni ashyoviy, yozma va raqamli dalil sifatida ishga qo‘shib qo‘yish: 203–212-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Приобщение к делу предметов, документов и электронных данных в качестве вещественных, письменных и цифровых доказательств: статьи 203–212"
+     },
+     "en": {
+      "title": "Adding objects, documents and electronic data to the case as physical, written and digital evidence: Articles 203–212"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Jinoyat protsessida shaxs huquqlarini cheklash asoslari va chegaralari: 213–219-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 6,
+     "ru": {
+      "title": "Основания и пределы ограничения прав личности в уголовном процессе: статьи 213–219"
+     },
+     "en": {
+      "title": "Grounds and limits for restricting personal rights in criminal proceedings: Articles 213–219"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Ushlab turish: 220–235-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 15,
+     "ru": {
+      "title": "Задержание: статьи 220–235"
+     },
+     "en": {
+      "title": "Detention: Articles 220–235"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Ehtiyot choralari (1-qism): 236–243¹-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 14,
+     "ru": {
+      "title": "Меры пресечения (часть 1): статьи 236–243¹"
+     },
+     "en": {
+      "title": "Preventive measures (Part 1): Articles 236–243¹"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Ehtiyot choralari (2-qism): 244–254-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 16,
+     "ru": {
+      "title": "Меры пресечения (часть 2): статьи 244–254"
+     },
+     "en": {
+      "title": "Preventive measures (Part 2): Articles 244–254"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Pasportning (harakatlanish hujjatining) amal qilishini to‘xtatib turish: 254¹–254⁶-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 9,
+     "ru": {
+      "title": "Приостановление действия паспорта (проездного документа): статьи 254¹–254⁶"
+     },
+     "en": {
+      "title": "Suspension of a passport (travel document): Articles 254¹–254⁶"
+     }
+    },
+    {
+     "id": 34,
+     "title": "O‘zbekiston Respublikasidan chiqish huquqini vaqtincha cheklash: 254⁷–254¹¹-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 8,
+     "ru": {
+      "title": "Временное ограничение права выезда из Республики Узбекистан: статьи 254⁷–254¹¹"
+     },
+     "en": {
+      "title": "Temporary restriction of the right to leave the Republic of Uzbekistan: Articles 254⁷–254¹¹"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Lavozimdan chetlashtirish: 255–260-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 8,
+     "ru": {
+      "title": "Отстранение от должности: статьи 255–260"
+     },
+     "en": {
+      "title": "Removal from office: Articles 255–260"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Majburiy keltirish: 261–264-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 4,
+     "ru": {
+      "title": "Привод: статьи 261–264"
+     },
+     "en": {
+      "title": "Compelled appearance: Articles 261–264"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Shaxsni tibbiy muassasaga joylashtirish: 265–269-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 9,
+     "ru": {
+      "title": "Помещение лица в медицинское учреждение: статьи 265–269"
+     },
+     "en": {
+      "title": "Placement of a person in a medical institution: Articles 265–269"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Protsess ishtirokchilarining xavfsizligini ta’minlash. Surishtiruv, dastlabki tergov va sudda protsessual majburiyatlar hamda tartibni buzganlik uchun javobgarlik: 270–274-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 6,
+     "ru": {
+      "title": "Обеспечение безопасности участников процесса. Ответственность за нарушение процессуальных обязанностей и порядка при дознании, предварительном следствии и в суде: статьи 270–274"
+     },
+     "en": {
+      "title": "Protecting participants in the proceedings. Liability for breaching procedural duties and order during inquiry, preliminary investigation and in court: Articles 270–274"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Jinoyat protsessida fuqaroviy da’vo. Boshqa mulkiy undirishlar: 275–286-moddalar",
+     "section": "Jinoyat natijasida yetkazilgan mulkiy ziyonni qoplash",
+     "cards": 12,
+     "ru": {
+      "title": "Гражданский иск в уголовном процессе. Другие имущественные взыскания: статьи 275–286"
+     },
+     "en": {
+      "title": "Civil claim in criminal proceedings. Other property recoveries: Articles 275–286"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Mol-mulkni jabrlanuvchi yoki fuqaroviy da’vogarga qaytarish: 287–289-moddalar",
+     "section": "Jinoyat natijasida yetkazilgan mulkiy ziyonni qoplash",
+     "cards": 3,
+     "ru": {
+      "title": "Возвращение имущества потерпевшему или гражданскому истцу: статьи 287–289"
+     },
+     "en": {
+      "title": "Return of property to the victim or the civil claimant: Articles 287–289"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Hukmning mulkiy undirishlar to‘g‘risidagi qismi ijrosini ta’minlash: 290–295-moddalar",
+     "section": "Jinoyat natijasida yetkazilgan mulkiy ziyonni qoplash",
+     "cards": 12,
+     "ru": {
+      "title": "Обеспечение исполнения приговора в части имущественных взысканий: статьи 290–295"
+     },
+     "en": {
+      "title": "Securing execution of the property recovery part of a judgment: Articles 290–295"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Jinoyatlarning oldini olish choralari: 296–300-moddalar",
+     "section": "Jinoyatlarning oldini olish choralari",
+     "cards": 5,
+     "ru": {
+      "title": "Меры по предупреждению преступлений: статьи 296–300"
+     },
+     "en": {
+      "title": "Crime prevention measures: Articles 296–300"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Reabilitatsiya asoslari va oqibatlari: 301–303-moddalar",
+     "section": "Reabilitatsiya",
+     "cards": 3,
+     "ru": {
+      "title": "Основания и последствия реабилитации: статьи 301–303"
+     },
+     "en": {
+      "title": "Grounds and consequences of rehabilitation: Articles 301–303"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Reabilitatsiya etilgan shaxsga yetkazilgan ziyonni qoplash va uning boshqa huquqlarini tiklash tartibi: 304–313-moddalar",
+     "section": "Reabilitatsiya",
+     "cards": 12,
+     "ru": {
+      "title": "Порядок возмещения вреда реабилитированному лицу и восстановления других его прав: статьи 304–313"
+     },
+     "en": {
+      "title": "Procedure for compensating a rehabilitated person and restoring that person's other rights: Articles 304–313"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Protsessual muddatlar: 314–317-moddalar",
+     "section": "Protsessual muddatlar va chiqimlar",
+     "cards": 4,
+     "ru": {
+      "title": "Процессуальные сроки: статьи 314–317"
+     },
+     "en": {
+      "title": "Procedural time limits: Articles 314–317"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Protsessual chiqimlar va ularni qoplash: 318–320-moddalar",
+     "section": "Protsessual muddatlar va chiqimlar",
+     "cards": 3,
+     "ru": {
+      "title": "Процессуальные издержки и их возмещение: статьи 318–320"
+     },
+     "en": {
+      "title": "Procedural costs and their recovery: Articles 318–320"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Ishni sudga qadar yuritishning umumiy shartlari: 320¹–320³-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 3,
+     "ru": {
+      "title": "Общие условия досудебного производства: статьи 320¹–320³"
+     },
+     "en": {
+      "title": "General conditions of pre-trial proceedings: Articles 320¹–320³"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Jinoyat ishini qo‘zg‘atish: 321–338-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 20,
+     "ru": {
+      "title": "Возбуждение уголовного дела: статьи 321–338"
+     },
+     "en": {
+      "title": "Initiation of a criminal case: Articles 321–338"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Dastlabki tergovning umumiy shartlari: 344–358-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 18,
+     "ru": {
+      "title": "Общие условия предварительного следствия: статьи 344–358"
+     },
+     "en": {
+      "title": "General conditions of preliminary investigation: Articles 344–358"
+     }
+    },
+    {
+     "id": 50,
+     "title": "Jinoyat ishida gumon qilinuvchi tariqasida va ayblanuvchi tariqasida ishtirok etishga jalb qilish: 359–363-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 5,
+     "ru": {
+      "title": "Привлечение к участию в уголовном деле в качестве подозреваемого и в качестве обвиняемого: статьи 359–363"
+     },
+     "en": {
+      "title": "Bringing a person into a criminal case as a suspect and as an accused: Articles 359–363"
+     }
+    },
+    {
+     "id": 51,
+     "title": "Dastlabki tergovni to‘xtatish va qayta tiklash: 364–371-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 8,
+     "ru": {
+      "title": "Приостановление и возобновление предварительного следствия: статьи 364–371"
+     },
+     "en": {
+      "title": "Suspension and resumption of preliminary investigation: Articles 364–371"
+     }
+    },
+    {
+     "id": 52,
+     "title": "Dastlabki tergovni tamomlash: 372–381-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 14,
+     "ru": {
+      "title": "Окончание предварительного следствия: статьи 372–381"
+     },
+     "en": {
+      "title": "Completion of preliminary investigation: Articles 372–381"
+     }
+    },
+    {
+     "id": 53,
+     "title": "Surishtiruvning umumiy shartlari: 381¹–381¹⁷-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 23,
+     "ru": {
+      "title": "Общие условия дознания: статьи 381¹–381¹⁷"
+     },
+     "en": {
+      "title": "General conditions of inquiry: Articles 381¹–381¹⁷"
+     }
+    },
+    {
+     "id": 54,
+     "title": "Surishtiruv va dastlabki tergov organlari shuningdek tergovga qadar tekshiruvni amalga oshiruvchi organlarning qonunlarning ijro etishi ustidan nazorat: 382–388-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 8,
+     "ru": {
+      "title": "Надзор за исполнением законов органами дознания и предварительного следствия, а также органами, осуществляющими доследственную проверку: статьи 382–388"
+     },
+     "en": {
+      "title": "Supervision over the execution of laws by bodies of inquiry and preliminary investigation and by bodies conducting pre-investigation checks: Articles 382–388"
+     }
+    },
+    {
+     "id": 55,
+     "title": "Sudlovga tegishlilik: 389–394-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 6,
+     "ru": {
+      "title": "Подсудность: статьи 389–394"
+     },
+     "en": {
+      "title": "Jurisdiction of courts: Articles 389–394"
+     }
+    },
+    {
+     "id": 56,
+     "title": "Jinoyat ishini sudda ko‘rish uchun tayyorlash: 395–405¹-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 16,
+     "ru": {
+      "title": "Подготовка уголовного дела к рассмотрению в суде: статьи 395–405¹"
+     },
+     "en": {
+      "title": "Preparing a criminal case for trial: Articles 395–405¹"
+     }
+    },
+    {
+     "id": 57,
+     "title": "Jinoyat ishi bo‘yicha dastlabki eshituv: 405²–405¹⁵-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 20,
+     "ru": {
+      "title": "Предварительное слушание по уголовному делу: статьи 405²–405¹⁵"
+     },
+     "en": {
+      "title": "Preliminary hearing in a criminal case: Articles 405²–405¹⁵"
+     }
+    },
+    {
+     "id": 58,
+     "title": "Sud muhokamasining umumiy shartlari (1-qism): 406–416-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Общие условия судебного разбирательства (часть 1): статьи 406–416"
+     },
+     "en": {
+      "title": "General conditions of the trial (Part 1): Articles 406–416"
+     }
+    },
+    {
+     "id": 59,
+     "title": "Sud muhokamasining umumiy shartlari (2-qism): 417–427-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 15,
+     "ru": {
+      "title": "Общие условия судебного разбирательства (часть 2): статьи 417–427"
+     },
+     "en": {
+      "title": "General conditions of the trial (Part 2): Articles 417–427"
+     }
+    },
+    {
+     "id": 60,
+     "title": "Sud majlisining tayyorlov qismi: 428–438-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 12,
+     "ru": {
+      "title": "Подготовительная часть судебного заседания: статьи 428–438"
+     },
+     "en": {
+      "title": "Preparatory part of the court session: Articles 428–438"
+     }
+    },
+    {
+     "id": 61,
+     "title": "Sud tergovi: 439–448-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 11,
+     "ru": {
+      "title": "Судебное следствие: статьи 439–448"
+     },
+     "en": {
+      "title": "Examination of evidence in court: Articles 439–448"
+     }
+    },
+    {
+     "id": 62,
+     "title": "Taraflarning muzokarasi va sudlanuvchining oxirgi so‘zi: 449–453-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 5,
+     "ru": {
+      "title": "Прения сторон и последнее слово подсудимого: статьи 449–453"
+     },
+     "en": {
+      "title": "Closing arguments of the parties and the defendant's last word: Articles 449–453"
+     }
+    },
+    {
+     "id": 63,
+     "title": "Hukm (1-qism): 454–465-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 12,
+     "ru": {
+      "title": "Приговор (часть 1): статьи 454–465"
+     },
+     "en": {
+      "title": "Judgment (Part 1): Articles 454–465"
+     }
+    },
+    {
+     "id": 64,
+     "title": "Hukm (2-qism): 466–477-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Приговор (часть 2): статьи 466–477"
+     },
+     "en": {
+      "title": "Judgment (Part 2): Articles 466–477"
+     }
+    },
+    {
+     "id": 65,
+     "title": "Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirishning umumiy shartlari (1-qism): 478–487-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Общие условия проверки законности, обоснованности и справедливости приговоров, определений, постановлений (часть 1): статьи 478–487"
+     },
+     "en": {
+      "title": "General conditions for reviewing the legality, validity and fairness of judgments, rulings and decisions (Part 1): Articles 478–487"
+     }
+    },
+    {
+     "id": 66,
+     "title": "Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirishning umumiy shartlari (2-qism): 488–497-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 11,
+     "ru": {
+      "title": "Общие условия проверки законности, обоснованности и справедливости приговоров, определений, постановлений (часть 2): статьи 488–497"
+     },
+     "en": {
+      "title": "General conditions for reviewing the legality, validity and fairness of judgments, rulings and decisions (Part 2): Articles 488–497"
+     }
+    },
+    {
+     "id": 67,
+     "title": "Birinchi instansiya sudining hukmi, ajrimi ustidan apellyatsiya tartibida shikoyat berish (protest bildirish): 497¹–497¹²-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 14,
+     "ru": {
+      "title": "Апелляционное обжалование (опротестование) приговора, определения суда первой инстанции: статьи 497¹–497¹²"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling of the court of first instance: Articles 497¹–497¹²"
+     }
+    },
+    {
+     "id": 68,
+     "title": "Apellyatsiya instansiyasi sudida ish yuritish: 497¹⁵–497³⁶-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 14,
+     "ru": {
+      "title": "Производство в суде апелляционной инстанции: статьи 497¹⁵–497³⁶"
+     },
+     "en": {
+      "title": "Proceedings in the appellate court: Articles 497¹⁵–497³⁶"
+     }
+    },
+    {
+     "id": 69,
+     "title": "Sudning hukmi va ajrimi ustidan kassatsiya tartibida shikoyat berish (protest bildirish): 498–504³-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Кассационное обжалование (опротестование) приговора и определения суда: статьи 498–504³"
+     },
+     "en": {
+      "title": "Cassation appeal (protest) against a judgment or ruling of the court: Articles 498–504³"
+     }
+    },
+    {
+     "id": 70,
+     "title": "Kassatsiya instansiyasi sudida ish yuritish: 509⁵–509¹⁴-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Производство в суде кассационной инстанции: статьи 509⁵–509¹⁴"
+     },
+     "en": {
+      "title": "Proceedings in the cassation court: Articles 509⁵–509¹⁴"
+     }
+    },
+    {
+     "id": 71,
+     "title": "Sudning hukmi, ajrimi ustidan taftish tartibida shikoyat (protest) berish (1-qism): 510–520-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Обжалование (опротестование) приговора, определения суда в ревизионном порядке (часть 1): статьи 510–520"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling by way of audit review (Part 1): Articles 510–520"
+     }
+    },
+    {
+     "id": 72,
+     "title": "Sudning hukmi, ajrimi ustidan taftish tartibida shikoyat (protest) berish (2-qism): 521–521¹⁰-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 16,
+     "ru": {
+      "title": "Обжалование (опротестование) приговора, определения суда в ревизионном порядке (часть 2): статьи 521–521¹⁰"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling by way of audit review (Part 2): Articles 521–521¹⁰"
+     }
+    },
+    {
+     "id": 73,
+     "title": "Sudning hukmi, ajrimi ustidan taftish tartibida shikoyat (protest) berish (3-qism): 521¹¹–521²¹-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 11,
+     "ru": {
+      "title": "Обжалование (опротестование) приговора, определения суда в ревизионном порядке (часть 3): статьи 521¹¹–521²¹"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling by way of audit review (Part 3): Articles 521¹¹–521²¹"
+     }
+    },
+    {
+     "id": 74,
+     "title": "Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash: 522–527¹-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 9,
+     "ru": {
+      "title": "Возобновление производства ввиду вновь открывшихся обстоятельств: статьи 522–527¹"
+     },
+     "en": {
+      "title": "Reopening of proceedings due to newly discovered circumstances: Articles 522–527¹"
+     }
+    },
+    {
+     "id": 75,
+     "title": "Hukmlarni va ajrimlarni ijro ettirish: 528–532-moddalar",
+     "section": "O‘n ikkinchi bo‘lim hukm, ajrim, qarorlarni ijro etish",
+     "cards": 6,
+     "ru": {
+      "title": "Исполнение приговоров и определений: статьи 528–532"
+     },
+     "en": {
+      "title": "Execution of judgments and rulings: Articles 528–532"
+     }
+    },
+    {
+     "id": 76,
+     "title": "Hukm, ajrim va qarorlarni ijro etishda yuzaga kelgan masalalarni hal qilish: 533–546¹-moddalar",
+     "section": "O‘n ikkinchi bo‘lim hukm, ajrim, qarorlarni ijro etish",
+     "cards": 22,
+     "ru": {
+      "title": "Разрешение вопросов, возникающих при исполнении приговора, определения и постановления: статьи 533–546¹"
+     },
+     "en": {
+      "title": "Resolving issues arising in the execution of judgments, rulings and decisions: Articles 533–546¹"
+     }
+    },
+    {
+     "id": 77,
+     "title": "Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish: 546²–546¹²-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Производство в отношении лиц, обладающих неприкосновенностью, иммунитетом: статьи 546²–546¹²"
+     },
+     "en": {
+      "title": "Proceedings against persons enjoying inviolability or immunity: Articles 546²–546¹²"
+     }
+    },
+    {
+     "id": 78,
+     "title": "Voyaga yetmaganlarning jinoyatlari haqidagi ishlarni yuritish: 547–564-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 19,
+     "ru": {
+      "title": "Производство по делам о преступлениях несовершеннолетних: статьи 547–564"
+     },
+     "en": {
+      "title": "Proceedings in cases of crimes by minors: Articles 547–564"
+     }
+    },
+    {
+     "id": 79,
+     "title": "Tibbiy yo‘sindagi majburlov choralarini qo‘llash to‘g‘risidagi ishlarni yuritish: 565–581-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 18,
+     "ru": {
+      "title": "Производство по делам о применении принудительных мер медицинского характера: статьи 565–581"
+     },
+     "en": {
+      "title": "Proceedings on the application of compulsory medical measures: Articles 565–581"
+     }
+    },
+    {
+     "id": 80,
+     "title": "Yarashuv to‘g‘risidagi ishlar bo‘yicha ish yuritish: 582–586-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 8,
+     "ru": {
+      "title": "Производство по делам о примирении: статьи 582–586"
+     },
+     "en": {
+      "title": "Proceedings in reconciliation cases: Articles 582–586"
+     }
+    },
+    {
+     "id": 81,
+     "title": "Aybga iqrorlik to‘g‘risidagi kelishuv: 586¹–586¹⁰-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Соглашение о признании вины: статьи 586¹–586¹⁰"
+     },
+     "en": {
+      "title": "Plea agreement: Articles 586¹–586¹⁰"
+     }
+    },
+    {
+     "id": 82,
+     "title": "Ishni sudga qadar yuritish bosqichida amnistiya aktini qo‘llash: 587–591-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 7,
+     "ru": {
+      "title": "Применение акта амнистии на стадии досудебного производства: статьи 587–591"
+     },
+     "en": {
+      "title": "Applying an amnesty act at the pre-trial stage: Articles 587–591"
+     }
+    },
+    {
+     "id": 83,
+     "title": "Sudlar, prokurorlar, tergovchilar va surishtiruv organlarining xorijiy davlatlar vakolatli organlari bilan o‘zaro hamkorligining tartibi to‘g‘risidagi asosiy qoidalar: 592–598-moddalar",
+     "section": "O‘n to‘rtinchi bo‘lim jinoiy sud ishlarini yuritish sohasidagi xalqaro hamkorlik",
+     "cards": 7,
+     "ru": {
+      "title": "Основные положения о порядке взаимодействия судов, прокуроров, следователей и органов дознания с компетентными органами иностранных государств: статьи 592–598"
+     },
+     "en": {
+      "title": "Basic provisions on cooperation of courts, prosecutors, investigators and bodies of inquiry with competent authorities of foreign states: Articles 592–598"
+     }
+    },
+    {
+     "id": 84,
+     "title": "Shaxsni jinoiy javobgarlikka tortish yoki hukmni ijro etish uchun ushlab berish: 599–609-moddalar",
+     "section": "O‘n to‘rtinchi bo‘lim jinoiy sud ishlarini yuritish sohasidagi xalqaro hamkorlik",
+     "cards": 17,
+     "ru": {
+      "title": "Выдача лица для привлечения к уголовной ответственности или исполнения приговора: статьи 599–609"
+     },
+     "en": {
+      "title": "Extradition of a person for prosecution or execution of a judgment: Articles 599–609"
+     }
+    },
+    {
+     "id": 85,
+     "title": "Xorijiy davlat sudining qarorini tan olish va ijroga qaratish. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish va xorijiy davlatga berish: 610–623-moddalar",
+     "section": "O‘n to‘rtinchi bo‘lim jinoiy sud ishlarini yuritish sohasidagi xalqaro hamkorlik",
+     "cards": 14,
+     "ru": {
+      "title": "Признание и исполнение решения суда иностранного государства. Приём и передача иностранному государству лица, лишённого свободы, для дальнейшего отбывания наказания, а также лица, к которому применена принудительная мера медицинского характера, для продолжения принудительного лечения: статьи 610–623"
+     },
+     "en": {
+      "title": "Recognition and enforcement of a foreign court decision. Receiving from and transferring to a foreign state a person deprived of liberty to continue serving a sentence, and a person subject to a compulsory medical measure to continue compulsory treatment: Articles 610–623"
+     }
+    }
+   ]
+  },
   "pro-kimyo": {
    "langs": [
     "ru",
