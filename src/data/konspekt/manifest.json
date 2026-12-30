@@ -2464,6 +2464,602 @@
     }
    ]
   },
+  "huquq-10": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Jamiyatda inson huquqlarining o‘rni",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Shaxsning huquqiy maqomi",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Inson huquqlari va huquq ustuvorligi",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Inson huquqlari va ijtimoiy himoya",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Inson huquqlari bo‘yicha milliy qonunchilik",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Inson huquqlarini himoya qiluvchi organlar",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Oilaning jamiyatdagi o‘rni",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Nikoh: tuzish va tugatish asoslari",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Er-xotin va ota-onaning huquqiy maqomi",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Bolalarning oiladagi huquq va majburiyatlari",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Ota-ona va bolalarning aliment majburiyatlari",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Fuqarolik huquqi asoslari",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Fuqarolik-huquqiy munosabatlar subyektlari va obyektlari",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Mulkiy va nomulkiy munosabatlar",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Majburiyatlar",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Majburiyat turlari. Shartnomalar",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Iste’molchilarning huquqlari",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Intellektual mulk",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Vorislik huquqi",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Xalqaro hamjamiyatning vujudga kelishi",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Xalqaro huquq",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "BMT bilan hamkorlik",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "BMT organlari",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "O‘zbekistonning xalqaro hamjamiyatdagi o‘rni",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "O‘zbekiston Respublikasi fuqaroligi",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 26,
+     "title": "O‘zbekistonda chet elliklar va xorijdagi fuqarolar",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    }
+   ]
+  },
+  "huquq-11": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Mehnatga oid huquqiy munosabatlar",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Aholini ishga joylashtirish",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Mehnat shartnomasi",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Ish vaqti va dam olish vaqti",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Ish haqi",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Intizomiy va moddiy javobgarlik",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Ayrim toifadagi xodimlar mehnatini tartibga solish",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Mehnatni muhofaza qilish",
+     "section": "I bob. Mehnat huquqi",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Ma’muriy huquq tushunchasi",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Davlat xizmatlaridan foydalanish",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Ma’muriy-huquqiy nizolar",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Huquqbuzarliklar profilaktikasi",
+     "section": "II bob. Ma’muriy huquq",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Jinoyat huquqi",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Jinoiy javobgarlik va jazo tizimi",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Shaxsga qarshi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Zo‘ravonlik va uning oldini olish",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Iqtisodiyot sohasidagi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Jinoyat-protsessual huquq",
+     "section": "III bob. Jinoyat huquqi va kriminologiya",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "Ekologiya huquqi tushunchasi",
+     "section": "IV bob. Ekologiya huquqi",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "Ekologik-huquqiy javobgarlik",
+     "section": "IV bob. Ekologiya huquqi",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Biologik xilma-xillikni muhofaza qilish",
+     "section": "IV bob. Ekologiya huquqi",
+     "cards": 3
+    }
+   ]
+  },
+  "huquq-8": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Shaxs",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Jamiyat",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Davlat",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Davlat funksiyasi",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Davlat shakllari",
+     "section": "I bob. Shaxs, jamiyat va davlat",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Axloq va huquq",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Huquq manbalari",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Huquq normasi",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Huquq tarmoqlari (sohalari)",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Huquqiy munosabatlar",
+     "section": "II bob. Huquq",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Huquqiy xulq-atvor",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Huquqbuzarlik",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Yuridik javobgarlik",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Yuridik javobgarlikning oqibatlari",
+     "section": "III bob. Huquqbuzarlik va yuridik javobgarlik",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Fuqarolik qonunchiligida voyaga yetmaganlarning huquqlari",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Jinoyat qonunchiligida voyaga yetmaganlar",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "O‘zbekistonda voyaga yetmaganlarning javobgarligi",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Oila qonunchiligida voyaga yetmaganlar",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Mehnat qonunchiligida voyaga yetmaganlarning huquqlari",
+     "section": "IV bob. Voyaga yetmaganlarning huquq va burchlari",
+     "cards": 3
+    }
+   ]
+  },
+  "huquq-9": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Konstitutsiya – davlatning asosiy qonuni",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "O‘zbekiston Konstitutsiyasining qabul qilinishi",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Huquqiy davlatda konstitutsiyaning o‘rni",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Konstitutsiyaning asosiy prinsiplari. Davlat suvereniteti",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "O‘zbekistonda Konstitutsiya va qonunning ustunligi",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "O‘zbekiston Respublikasining tashqi siyosati",
+     "section": "I bob. Konstitutsiya va huquqiy davlat",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Fuqarolikning umumiy qoidalari",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Fuqarolarning shaxsini tasdiqlovchi hujjatlar",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Fuqarolikni tugatish va tiklash asoslari",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Chet elda yashovchi vatandoshlar bilan munosabatlar",
+     "section": "II bob. O‘zbekiston Respublikasi fuqaroligi",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Asosiy huquq va erkinliklar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Shaxsiy huquq va erkinliklar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Siyosiy huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Iqtisodiy va madaniy huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Ijtimoiy huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Ekologik huquqlar",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Huquq va erkinliklarning kafolatlanishi",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Fuqarolarning konstitutsiyaviy burchlari",
+     "section": "III bob. Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Jamiyat va shaxs. Fuqarolik jamiyati",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "O‘zbekiston Respublikasi Oliy Majlisi",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "O‘zbekiston Respublikasi Prezidenti",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "Mahalliy davlat hokimiyati",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "O‘zbekiston Respublikasining sud hokimiyati",
+     "section": "IV bob. Fuqarolik jamiyati va davlat hokimiyati",
+     "cards": 3
+    }
+   ]
+  },
   "jahon-10": {
    "langs": [
     "ru",
@@ -8070,6 +8666,182 @@
     }
    ]
   },
+  "pro-diplomatiya": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Diplomat kim va unga nima kerak",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "Кто такой дипломат и что ему нужно"
+     },
+     "en": {
+      "title": "Who a diplomat is and what they need"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Xalqaro munosabatlar nazariyalari",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "Теории международных отношений"
+     },
+     "en": {
+      "title": "Theories of international relations"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Xalqaro munosabatlar tizimlari tarixi",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "История систем международных отношений"
+     },
+     "en": {
+      "title": "History of the systems of international relations"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Milliy manfaat, kuch va geosiyosat",
+     "section": "I bob. Xalqaro munosabatlar asoslari",
+     "cards": 3,
+     "ru": {
+      "title": "Национальный интерес, сила и геополитика"
+     },
+     "en": {
+      "title": "National interest, power and geopolitics"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Xalqaro huquqning asosiy prinsiplari",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Основные принципы международного права"
+     },
+     "en": {
+      "title": "Basic principles of international law"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Xalqaro huquq manbalari va shartnomalar",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Источники международного права и договоры"
+     },
+     "en": {
+      "title": "Sources of international law and treaties"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Nizolarni hal etish va xalqaro sudlar",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Разрешение споров и международные суды"
+     },
+     "en": {
+      "title": "Settling disputes and international courts"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Xalqaro gumanitar huquq va inson huquqlari",
+     "section": "II bob. Xalqaro huquq",
+     "cards": 3,
+     "ru": {
+      "title": "Международное гуманитарное право и права человека"
+     },
+     "en": {
+      "title": "International humanitarian law and human rights"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Diplomatik huquq: 1961-yilgi Vena konvensiyasi",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Дипломатическое право: Венская конвенция 1961 года"
+     },
+     "en": {
+      "title": "Diplomatic law: the 1961 Vienna Convention"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Konsullik huquqi va diplomatik martabalar",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Консульское право и дипломатические ранги"
+     },
+     "en": {
+      "title": "Consular law and diplomatic ranks"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Diplomatik protokol va hujjatlar",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Дипломатический протокол и документы"
+     },
+     "en": {
+      "title": "Diplomatic protocol and documents"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Muzokara olib borish san’ati",
+     "section": "III bob. Diplomatik va konsullik xizmati",
+     "cards": 3,
+     "ru": {
+      "title": "Искусство ведения переговоров"
+     },
+     "en": {
+      "title": "The art of negotiation"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Asosiy xalqaro tashkilotlar",
+     "section": "IV bob. Xalqaro tashkilotlar va O‘zbekiston",
+     "cards": 3,
+     "ru": {
+      "title": "Основные международные организации"
+     },
+     "en": {
+      "title": "Main international organizations"
+     }
+    },
+    {
+     "id": 14,
+     "title": "O‘zbekiston tashqi siyosati va Markaziy Osiyo",
+     "section": "IV bob. Xalqaro tashkilotlar va O‘zbekiston",
+     "cards": 3,
+     "ru": {
+      "title": "Внешняя политика Узбекистана и Центральная Азия"
+     },
+     "en": {
+      "title": "Uzbekistan’s foreign policy and Central Asia"
+     }
+    }
+   ]
+  },
   "pro-fizika": {
    "langs": [
     "ru",
@@ -8526,6 +9298,2094 @@
      },
      "en": {
       "title": "Foundations of Quantum Mechanics"
+     }
+    }
+   ]
+  },
+  "pro-fuqarolik": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Fuqarolik qonunchiligi: 1–7-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 7,
+     "ru": {
+      "title": "Гражданское законодательство: статьи 1–7"
+     },
+     "en": {
+      "title": "Civil legislation: Articles 1–7"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Fuqarolik huquq va burchlarining vujudga kelishi. Fuqarolik huquqlarini amalga oshirish va himoya qilish: 8–15-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 8,
+     "ru": {
+      "title": "Возникновение гражданских прав и обязанностей. Осуществление и защита гражданских прав: статьи 8–15"
+     },
+     "en": {
+      "title": "Emergence of civil rights and obligations. Exercise and protection of civil rights: Articles 8–15"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Fuqarolar (jismoniy shaxslar) (1-qism): 16–26¹-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 15,
+     "ru": {
+      "title": "Граждане (физические лица) (часть 1): статьи 16–26¹"
+     },
+     "en": {
+      "title": "Citizens (natural persons) (Part 1): Articles 16–26¹"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Fuqarolar (jismoniy shaxslar) (2-qism): 27–38-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 18,
+     "ru": {
+      "title": "Граждане (физические лица) (часть 2): статьи 27–38"
+     },
+     "en": {
+      "title": "Citizens (natural persons) (Part 2): Articles 27–38"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Yuridik shaxslar (1-qism): 39–49-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 11,
+     "ru": {
+      "title": "Юридические лица (часть 1): статьи 39–49"
+     },
+     "en": {
+      "title": "Legal entities (Part 1): Articles 39–49"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Yuridik shaxslar (2-qism): 50–61-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 13,
+     "ru": {
+      "title": "Юридические лица (часть 2): статьи 50–61"
+     },
+     "en": {
+      "title": "Legal entities (Part 2): Articles 50–61"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Yuridik shaxslar (3-qism): 62–78-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 13,
+     "ru": {
+      "title": "Юридические лица (часть 3): статьи 62–78"
+     },
+     "en": {
+      "title": "Legal entities (Part 3): Articles 62–78"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Davlat fuqarolik-huquqiy munosabatlar ishtirokchisi sifatida: 79–80-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 2,
+     "ru": {
+      "title": "Государство как участник гражданско-правовых отношений: статьи 79–80"
+     },
+     "en": {
+      "title": "The state as a participant in civil law relations: Articles 79–80"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Umumiy qoidalar: 81–82-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 2,
+     "ru": {
+      "title": "Общие положения: статьи 81–82"
+     },
+     "en": {
+      "title": "General provisions: Articles 81–82"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Moddiy ne’matlar: 83–96-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 14,
+     "ru": {
+      "title": "Материальные блага: статьи 83–96"
+     },
+     "en": {
+      "title": "Tangible assets: Articles 83–96"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Nomoddiy ne’matlar: 97–100-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 4,
+     "ru": {
+      "title": "Нематериальные блага: статьи 97–100"
+     },
+     "en": {
+      "title": "Intangible assets: Articles 97–100"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Bitimlar (1-qism): 101–114-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 14,
+     "ru": {
+      "title": "Сделки (часть 1): статьи 101–114"
+     },
+     "en": {
+      "title": "Transactions (Part 1): Articles 101–114"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Bitimlar (2-qism): 115–128-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 15,
+     "ru": {
+      "title": "Сделки (часть 2): статьи 115–128"
+     },
+     "en": {
+      "title": "Transactions (Part 2): Articles 115–128"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Vakillik va ishonchnoma: 129–144-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 17,
+     "ru": {
+      "title": "Представительство и доверенность: статьи 129–144"
+     },
+     "en": {
+      "title": "Representation and power of attorney: Articles 129–144"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Muddatlarni hisoblash: 145–148-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 6,
+     "ru": {
+      "title": "Исчисление сроков: статьи 145–148"
+     },
+     "en": {
+      "title": "Calculation of time limits: Articles 145–148"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Da’vo muddati: 149–163-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 16,
+     "ru": {
+      "title": "Исковая давность: статьи 149–163"
+     },
+     "en": {
+      "title": "Limitation period: Articles 149–163"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Umumiy qoidalar (1-qism): 164–173-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 10,
+     "ru": {
+      "title": "Общие положения (часть 1): статьи 164–173"
+     },
+     "en": {
+      "title": "General provisions (Part 1): Articles 164–173"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Umumiy qoidalar (2-qism): 173¹–175-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 9,
+     "ru": {
+      "title": "Общие положения (часть 2): статьи 173¹–175"
+     },
+     "en": {
+      "title": "General provisions (Part 2): Articles 173¹–175"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Operativ boshqarish huquqi: 178–181-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 3,
+     "ru": {
+      "title": "Право оперативного управления: статьи 178–181"
+     },
+     "en": {
+      "title": "Right of operational management: Articles 178–181"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Mulk huquqining vujudga kelishi va uning bekor bo‘lishi (1-qism): 182–193-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 13,
+     "ru": {
+      "title": "Возникновение и прекращение права собственности (часть 1): статьи 182–193"
+     },
+     "en": {
+      "title": "Emergence and termination of the right of ownership (Part 1): Articles 182–193"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Mulk huquqining vujudga kelishi va uning bekor bo‘lishi (2-qism): 194–206-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 15,
+     "ru": {
+      "title": "Возникновение и прекращение права собственности (часть 2): статьи 194–206"
+     },
+     "en": {
+      "title": "Emergence and termination of the right of ownership (Part 2): Articles 194–206"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Xususiy mulk: 207–212-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 6,
+     "ru": {
+      "title": "Частная собственность: статьи 207–212"
+     },
+     "en": {
+      "title": "Private property: Articles 207–212"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Ommaviy mulk: 213–215-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 3,
+     "ru": {
+      "title": "Публичная собственность: статьи 213–215"
+     },
+     "en": {
+      "title": "Public property: Articles 213–215"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Umumiy mulk: 216–227-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 13,
+     "ru": {
+      "title": "Общая собственность: статьи 216–227"
+     },
+     "en": {
+      "title": "Common property: Articles 216–227"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Mulk huquqini va boshqa ashyoviy huquqlarni himoya qilish: 228–233-moddalar",
+     "section": "Mulk huquqi va boshqa ashyoviy huquqlar",
+     "cards": 6,
+     "ru": {
+      "title": "Защита права собственности и других вещных прав: статьи 228–233"
+     },
+     "en": {
+      "title": "Protection of ownership and other rights in rem: Articles 228–233"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Majburiyat tushunchasi va taraflari: 234–235-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 2,
+     "ru": {
+      "title": "Понятие и стороны обязательства: статьи 234–235"
+     },
+     "en": {
+      "title": "Concept and parties of an obligation: Articles 234–235"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Majburiyatlarni bajarish (1-qism): 236–247-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 13,
+     "ru": {
+      "title": "Исполнение обязательств (часть 1): статьи 236–247"
+     },
+     "en": {
+      "title": "Performance of obligations (Part 1): Articles 236–247"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Majburiyatlarni bajarish (2-qism): 248–258-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 11,
+     "ru": {
+      "title": "Исполнение обязательств (часть 2): статьи 248–258"
+     },
+     "en": {
+      "title": "Performance of obligations (Part 2): Articles 248–258"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (1-qism): 259–271-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 14,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 1): статьи 259–271"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 1): Articles 259–271"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (2-qism): 272–285-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 16,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 2): статьи 272–285"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 2): Articles 272–285"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (3-qism): 286–298-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 14,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 3): статьи 286–298"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 3): Articles 286–298"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Majburiyatlarning bajarilishini ta’minlash (4-qism): 299–312-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 15,
+     "ru": {
+      "title": "Обеспечение исполнения обязательств (часть 4): статьи 299–312"
+     },
+     "en": {
+      "title": "Securing the performance of obligations (Part 4): Articles 299–312"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Majburiyatdagi shaxslarning o‘zgarishi: 313–323-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 11,
+     "ru": {
+      "title": "Перемена лиц в обязательстве: статьи 313–323"
+     },
+     "en": {
+      "title": "Change of persons in an obligation: Articles 313–323"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Majburiyatlarni buzganlik uchun javobgarlik: 324–339-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 16,
+     "ru": {
+      "title": "Ответственность за нарушение обязательств: статьи 324–339"
+     },
+     "en": {
+      "title": "Liability for breach of obligations: Articles 324–339"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Majburiyatlarning bekor bo‘lishi: 340–352-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 13,
+     "ru": {
+      "title": "Прекращение обязательств: статьи 340–352"
+     },
+     "en": {
+      "title": "Termination of obligations: Articles 340–352"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Shartnoma tushunchasi va shartlari: 353–363-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 14,
+     "ru": {
+      "title": "Понятие и условия договора: статьи 353–363"
+     },
+     "en": {
+      "title": "Concept and terms of a contract: Articles 353–363"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Shartnoma tuzish: 364–381-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 20,
+     "ru": {
+      "title": "Заключение договора: статьи 364–381"
+     },
+     "en": {
+      "title": "Conclusion of a contract: Articles 364–381"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Shartnomani o‘zgartirish va bekor qilish: 382–385-moddalar",
+     "section": "Majburiyat huquqi",
+     "cards": 4,
+     "ru": {
+      "title": "Изменение и расторжение договора: статьи 382–385"
+     },
+     "en": {
+      "title": "Amendment and termination of a contract: Articles 382–385"
+     }
+    }
+   ]
+  },
+  "pro-jinoyat": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Jinoyat kodeksining vazifalari va prinsiplari: 1–10-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 11,
+     "ru": {
+      "title": "Задачи и принципы Уголовного кодекса: статьи 1–10"
+     },
+     "en": {
+      "title": "Objectives and principles of the Criminal Code: Articles 1–10"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Kodeksning amal qilish doirasi: 11–13-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 3,
+     "ru": {
+      "title": "Пределы действия Кодекса: статьи 11–13"
+     },
+     "en": {
+      "title": "Scope of application of the Code: Articles 11–13"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Jinoyat: 14–16-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 5,
+     "ru": {
+      "title": "Преступление: статьи 14–16"
+     },
+     "en": {
+      "title": "Crime: Articles 14–16"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Javobgarlikka tortilishi lozim bo‘lgan shaxslar: 17–19-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 6,
+     "ru": {
+      "title": "Лица, подлежащие ответственности: статьи 17–19"
+     },
+     "en": {
+      "title": "Persons subject to liability: Articles 17–19"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Ayb: 20–24-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 5,
+     "ru": {
+      "title": "Вина: статьи 20–24"
+     },
+     "en": {
+      "title": "Guilt: Articles 20–24"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Tamom bo‘lmagan jinoyat: 25–26-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 2,
+     "ru": {
+      "title": "Неоконченное преступление: статьи 25–26"
+     },
+     "en": {
+      "title": "Incomplete crime: Articles 25–26"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Jinoyatda ishtirokchilik: 27–31-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 5,
+     "ru": {
+      "title": "Соучастие в преступлении: статьи 27–31"
+     },
+     "en": {
+      "title": "Complicity in a crime: Articles 27–31"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Bir qancha jinoyat sodir etish: 32–34-moddalar",
+     "section": "Javobgarlik asoslari",
+     "cards": 4,
+     "ru": {
+      "title": "Совершение нескольких преступлений: статьи 32–34"
+     },
+     "en": {
+      "title": "Commission of several crimes: Articles 32–34"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Qilmishning jinoiyligini istisno qiladigan holatlar tushunchasi va turlari: 35–41¹-moddalar",
+     "section": "Qilmishning jinoiyligini istisno qiladigan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Понятие и виды обстоятельств, исключающих преступность деяния: статьи 35–41¹"
+     },
+     "en": {
+      "title": "Concept and types of circumstances excluding the criminality of an act: Articles 35–41¹"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Jazo tushunchasi, maqsadlari va turlari: 42–52-moddalar",
+     "section": "Jazo va uni tayinlash",
+     "cards": 18,
+     "ru": {
+      "title": "Понятие, цели и виды наказания: статьи 42–52"
+     },
+     "en": {
+      "title": "Concept, purposes and types of punishment: Articles 42–52"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Jazo tayinlash: 54–63-moddalar",
+     "section": "Jazo va uni tayinlash",
+     "cards": 12,
+     "ru": {
+      "title": "Назначение наказания: статьи 54–63"
+     },
+     "en": {
+      "title": "Imposition of punishment: Articles 54–63"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Javobgarlikdan ozod qilishning turlari: 64–68-moddalar",
+     "section": "Javobgarlikdan va jazodan ozod qilish",
+     "cards": 7,
+     "ru": {
+      "title": "Виды освобождения от ответственности: статьи 64–68"
+     },
+     "en": {
+      "title": "Types of release from liability: Articles 64–68"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Jazodan ozod qilishning turlari: 69–76-moddalar",
+     "section": "Javobgarlikdan va jazodan ozod qilish",
+     "cards": 13,
+     "ru": {
+      "title": "Виды освобождения от наказания: статьи 69–76"
+     },
+     "en": {
+      "title": "Types of release from punishment: Articles 69–76"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Sudlanganlik: 77–80-moddalar",
+     "section": "Javobgarlikdan va jazodan ozod qilish",
+     "cards": 4,
+     "ru": {
+      "title": "Судимость: статьи 77–80"
+     },
+     "en": {
+      "title": "Criminal record: Articles 77–80"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Jazo va uni tayinlash: 81–86-moddalar",
+     "section": "Voyaga yetmaganlar javobgarligining xususiyatlari",
+     "cards": 13,
+     "ru": {
+      "title": "Наказание и его назначение: статьи 81–86"
+     },
+     "en": {
+      "title": "Punishment and its imposition: Articles 81–86"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Javobgarlikdan yoki jazodan ozod qilish: 87–90-moddalar",
+     "section": "Voyaga yetmaganlar javobgarligining xususiyatlari",
+     "cards": 7,
+     "ru": {
+      "title": "Освобождение от ответственности или наказания: статьи 87–90"
+     },
+     "en": {
+      "title": "Release from liability or punishment: Articles 87–90"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Tibbiy yo‘sindagi majburlov choralarining asoslari va ularni tayinlash: 91–96-moddalar",
+     "section": "Tibbiy yo‘sindagi majburlov choralari",
+     "cards": 6,
+     "ru": {
+      "title": "Основания и назначение принудительных мер медицинского характера: статьи 91–96"
+     },
+     "en": {
+      "title": "Grounds and imposition of compulsory medical measures: Articles 91–96"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Hayotga qarshi jinoyatlar: 97–103¹-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Преступления против жизни: статьи 97–103¹"
+     },
+     "en": {
+      "title": "Crimes against life: Articles 97–103¹"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Sog‘liqqa qarshi jinoyatlar: 104–111-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Преступления против здоровья: статьи 104–111"
+     },
+     "en": {
+      "title": "Crimes against health: Articles 104–111"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Hayot yoki sog‘liq uchun xavfli jinoyatlar: 112–117-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления, опасные для жизни или здоровья: статьи 112–117"
+     },
+     "en": {
+      "title": "Crimes endangering life or health: Articles 112–117"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Jinsiy erkinlikka qarshi jinoyatlar: 118–121-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления против половой свободы: статьи 118–121"
+     },
+     "en": {
+      "title": "Crimes against sexual freedom: Articles 118–121"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Oilaga, yoshlarga va axloqqa qarshi jinoyatlar (1-qism): 122–128-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 12,
+     "ru": {
+      "title": "Преступления против семьи, молодёжи и нравственности (часть 1): статьи 122–128"
+     },
+     "en": {
+      "title": "Crimes against family, youth and morality (Part 1): Articles 122–128"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Oilaga, yoshlarga va axloqqa qarshi jinoyatlar (2-qism): 128¹–134-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Преступления против семьи, молодёжи и нравственности (часть 2): статьи 128¹–134"
+     },
+     "en": {
+      "title": "Crimes against family, youth and morality (Part 2): Articles 128¹–134"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Shaxsning ozodligi, sha’ni va qadr-qimmatiga qarshi jinoyatlar: 135–140-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления против свободы, чести и достоинства личности: статьи 135–140"
+     },
+     "en": {
+      "title": "Crimes against personal liberty, honour and dignity: Articles 135–140"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Fuqarolarning konstitutsiyaviy huquq va erkinliklariga qarshi jinoyatlar: 141–149³-moddalar",
+     "section": "Shaxsga qarshi jinoyatlar",
+     "cards": 21,
+     "ru": {
+      "title": "Преступления против конституционных прав и свобод граждан: статьи 141–149³"
+     },
+     "en": {
+      "title": "Crimes against the constitutional rights and freedoms of citizens: Articles 141–149³"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Tinchlik va insoniyatning xavfsizligiga qarshi jinoyatlar: 150–156-moddalar",
+     "section": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "cards": 11,
+     "ru": {
+      "title": "Преступления против мира и безопасности человечества: статьи 150–156"
+     },
+     "en": {
+      "title": "Crimes against peace and the security of humanity: Articles 150–156"
+     }
+    },
+    {
+     "id": 27,
+     "title": "O‘zbekiston Respublikasiga qarshi jinoyatlar: 157–163-moddalar",
+     "section": "Tinchlik va xavfsizlikka qarshi jinoyatlar",
+     "cards": 7,
+     "ru": {
+      "title": "Преступления против Республики Узбекистан: статьи 157–163"
+     },
+     "en": {
+      "title": "Crimes against the Republic of Uzbekistan: Articles 157–163"
+     }
+    },
+    {
+     "id": 28,
+     "title": "O‘zgalar mulkini talon-toroj qilish: 164–169-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Хищение чужого имущества: статьи 164–169"
+     },
+     "en": {
+      "title": "Taking the property of others: Articles 164–169"
+     }
+    },
+    {
+     "id": 29,
+     "title": "O‘zgalar mulkini talon-toroj qilish bilan bog‘liq bo‘lmagan jinoyatlar: 170–173-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 4,
+     "ru": {
+      "title": "Преступления против чужого имущества, не связанные с хищением: статьи 170–173"
+     },
+     "en": {
+      "title": "Crimes against the property of others not involving its taking: Articles 170–173"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Iqtisodiyot asoslariga qarshi jinoyatlar: 175–185²-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 19,
+     "ru": {
+      "title": "Преступления против основ экономики: статьи 175–185²"
+     },
+     "en": {
+      "title": "Crimes against the foundations of the economy: Articles 175–185²"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Xo‘jalik faoliyati sohasidagi jinoyatlar: 186¹–192-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления в сфере хозяйственной деятельности: статьи 186¹–192"
+     },
+     "en": {
+      "title": "Crimes in the sphere of business activity: Articles 186¹–192"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Tadbirkorlik faoliyatiga to‘sqinlik qilish, qonunga xilof ravishda aralashish bilan bog‘liq jinoyatlar hamda xo‘jalik yurituvchi subyektlarning huquqlari va qonuniy manfaatlariga tajovuz qiladigan boshqa jinoyatlar: 192¹–192¹²-moddalar",
+     "section": "Iqtisodiyot sohasidagi jinoyatlar",
+     "cards": 12,
+     "ru": {
+      "title": "Преступления, связанные с воспрепятствованием предпринимательской деятельности и незаконным вмешательством в неё, а также другие посягательства на права и законные интересы хозяйствующих субъектов: статьи 192¹–192¹²"
+     },
+     "en": {
+      "title": "Crimes involving obstruction of and unlawful interference in entrepreneurial activity, and other infringements of the rights and lawful interests of business entities: Articles 192¹–192¹²"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi jinoyatlar: 193–204-moddalar",
+     "section": "Ekologiya sohasidagi jinoyatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Преступления в сфере охраны окружающей среды и природопользования: статьи 193–204"
+     },
+     "en": {
+      "title": "Crimes in the sphere of environmental protection and nature management: Articles 193–204"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar (1-qism): 205–215-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Преступления против порядка управления (часть 1): статьи 205–215"
+     },
+     "en": {
+      "title": "Crimes against the order of administration (Part 1): Articles 205–215"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar (2-qism): 216–225-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 12,
+     "ru": {
+      "title": "Преступления против порядка управления (часть 2): статьи 216–225"
+     },
+     "en": {
+      "title": "Crimes against the order of administration (Part 2): Articles 216–225"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Boshqaruv tartibiga qarshi jinoyatlar (3-qism): 226–229⁶-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Преступления против порядка управления (часть 3): статьи 226–229⁶"
+     },
+     "en": {
+      "title": "Crimes against the order of administration (Part 3): Articles 226–229⁶"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Odil sudlovni amalga oshirishga va huquqni muhofaza qilishning qonuniy tartibiga qarshi jinoyatlar: 230–241¹-moddalar",
+     "section": "Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Преступления против осуществления правосудия и законного порядка правоохранительной деятельности: статьи 230–241¹"
+     },
+     "en": {
+      "title": "Crimes against the administration of justice and the lawful order of law enforcement: Articles 230–241¹"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Jamoat xavfsizligiga qarshi jinoyatlar (1-qism): 242–248¹-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Преступления против общественной безопасности (часть 1): статьи 242–248¹"
+     },
+     "en": {
+      "title": "Crimes against public safety (Part 1): Articles 242–248¹"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Jamoat xavfsizligiga qarshi jinoyatlar (2-qism): 249–259¹-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Преступления против общественной безопасности (часть 2): статьи 249–259¹"
+     },
+     "en": {
+      "title": "Crimes against public safety (Part 2): Articles 249–259¹"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Transport harakati va undan foydalanish xavfsizligiga qarshi jinoyatlar: 260–269-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Преступления против безопасности движения и эксплуатации транспорта: статьи 260–269"
+     },
+     "en": {
+      "title": "Crimes against the safety of traffic and transport operation: Articles 260–269"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Aholi salomatligi va genofondiga qarshi jinoyatlar (1-qism): 270–276⁴-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 10,
+     "ru": {
+      "title": "Преступления против здоровья населения и генофонда (часть 1): статьи 270–276⁴"
+     },
+     "en": {
+      "title": "Crimes against public health and the gene pool (Part 1): Articles 270–276⁴"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Aholi salomatligi va genofondiga qarshi jinoyatlar (2-qism): 276⁵–276¹³-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления против здоровья населения и генофонда (часть 2): статьи 276⁵–276¹³"
+     },
+     "en": {
+      "title": "Crimes against public health and the gene pool (Part 2): Articles 276⁵–276¹³"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Jamoat tartibiga qarshi jinoyatlar: 277–278-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 2,
+     "ru": {
+      "title": "Преступления против общественного порядка: статьи 277–278"
+     },
+     "en": {
+      "title": "Crimes against public order: Articles 277–278"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Axborot texnologiyalari sohasidagi jinoyatlar: 278¹–278⁹-moddalar",
+     "section": "Jamoat xavfsizligiga, aholi salomatligi va genofondiga, jamoat tartibiga qarshi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления в сфере информационных технологий: статьи 278¹–278⁹"
+     },
+     "en": {
+      "title": "Crimes in the sphere of information technology: Articles 278¹–278⁹"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Bo‘ysunish va harbiy sha’nga rioya etish tartibiga qarshi jinoyatlar: 279–286-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Преступления против порядка подчинённости и соблюдения воинской чести: статьи 279–286"
+     },
+     "en": {
+      "title": "Crimes against subordination and military honour: Articles 279–286"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar: 287–294-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Преступления против порядка несения военной службы: статьи 287–294"
+     },
+     "en": {
+      "title": "Crimes against the order of military service: Articles 287–294"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Harbiy mulkni saqlash yoki undan foydalanish tartibiga qarshi jinoyatlar: 295–300-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Преступления против порядка сбережения или использования военного имущества: статьи 295–300"
+     },
+     "en": {
+      "title": "Crimes against the order of preserving or using military property: Articles 295–300"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Harbiy mansabdorlik jinoyatlari: 301–302-moddalar",
+     "section": "Harbiy xizmatni o‘tash tartibiga qarshi jinoyatlar",
+     "cards": 2,
+     "ru": {
+      "title": "Воинские должностные преступления: статьи 301–302"
+     },
+     "en": {
+      "title": "Military crimes of office: Articles 301–302"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Atamalarning huquqiy ma’nosi",
+     "section": "Atamalar",
+     "cards": 53,
+     "ru": {
+      "title": "Правовое значение терминов"
+     },
+     "en": {
+      "title": "Legal meaning of terms"
+     }
+    }
+   ]
+  },
+  "pro-jinoyat-protsessual": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Jinoyat-protsessual qonunchiligi: 1–4-moddalar",
+     "section": "Asosiy qoidalar",
+     "cards": 4,
+     "ru": {
+      "title": "Уголовно-процессуальное законодательство: статьи 1–4"
+     },
+     "en": {
+      "title": "Criminal procedure legislation: Articles 1–4"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Jinoyat protsessi prinsiplari: 11–27-moddalar",
+     "section": "Asosiy qoidalar",
+     "cards": 19,
+     "ru": {
+      "title": "Принципы уголовного процесса: статьи 11–27"
+     },
+     "en": {
+      "title": "Principles of criminal proceedings: Articles 11–27"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Jinoyat ishini yuritishga mas’ul bo‘lgan davlat organlari va mansabdor shaxslar: 28–39²-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 16,
+     "ru": {
+      "title": "Государственные органы и должностные лица, ответственные за ведение уголовного дела: статьи 28–39²"
+     },
+     "en": {
+      "title": "State bodies and officials responsible for conducting a criminal case: Articles 28–39²"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Jinoyat ishini yuritishda ishtirok etuvchi jamoat birlashmalari, jamoalar va ularning vakillari: 40–44¹-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 6,
+     "ru": {
+      "title": "Общественные объединения, коллективы и их представители, участвующие в производстве по уголовному делу: статьи 40–44¹"
+     },
+     "en": {
+      "title": "Public associations, collectives and their representatives taking part in a criminal case: Articles 40–44¹"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Jinoyat protsessida o‘z manfaatlarini himoya qiladigan shaxslar. Himoyachilar va vakillar (1-qism): 45–54-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 11,
+     "ru": {
+      "title": "Лица, защищающие свои интересы в уголовном процессе. Защитники и представители (часть 1): статьи 45–54"
+     },
+     "en": {
+      "title": "Persons protecting their own interests in criminal proceedings. Defence counsel and representatives (Part 1): Articles 45–54"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Jinoyat protsessida o‘z manfaatlarini himoya qiladigan shaxslar. Himoyachilar va vakillar (2-qism): 55–64-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 10,
+     "ru": {
+      "title": "Лица, защищающие свои интересы в уголовном процессе. Защитники и представители (часть 2): статьи 55–64"
+     },
+     "en": {
+      "title": "Persons protecting their own interests in criminal proceedings. Defence counsel and representatives (Part 2): Articles 55–64"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Jinoyat protsessida ishtirok etuvchi boshqa shaxslar: 65–75-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 14,
+     "ru": {
+      "title": "Другие лица, участвующие в уголовном процессе: статьи 65–75"
+     },
+     "en": {
+      "title": "Other persons taking part in criminal proceedings: Articles 65–75"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Jinoyat protsessida ishtirok etishga monelik qiladigan holatlar. Rad qilishlar: 76–80-moddalar",
+     "section": "Jinoyat protsessi ishtirokchilari",
+     "cards": 6,
+     "ru": {
+      "title": "Обстоятельства, препятствующие участию в уголовном процессе. Отводы: статьи 76–80"
+     },
+     "en": {
+      "title": "Circumstances precluding participation in criminal proceedings. Challenges: Articles 76–80"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Dalillar: 81–84-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 4,
+     "ru": {
+      "title": "Доказательства: статьи 81–84"
+     },
+     "en": {
+      "title": "Evidence: Articles 81–84"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Isbot qilishning umumiy shartlari: 85–95¹-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Общие условия доказывания: статьи 85–95¹"
+     },
+     "en": {
+      "title": "General conditions of proof: Articles 85–95¹"
+     }
+    },
+    {
+     "id": 11,
+     "title": "So‘roq qilishning umumiy qoidalari: 96–108-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Общие правила допроса: статьи 96–108"
+     },
+     "en": {
+      "title": "General rules of questioning: Articles 96–108"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Gumon qilinuvchini va ayblanuvchini so‘roq qilish: 109–113-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Допрос подозреваемого и обвиняемого: статьи 109–113"
+     },
+     "en": {
+      "title": "Questioning of the suspect and the accused: Articles 109–113"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Guvoh va jabrlanuvchini so‘roq qilish: 114–121-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Допрос свидетеля и потерпевшего: статьи 114–121"
+     },
+     "en": {
+      "title": "Questioning of the witness and the victim: Articles 114–121"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish: 121¹–121⁵-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 7,
+     "ru": {
+      "title": "Предварительное закрепление показаний: статьи 121¹–121⁵"
+     },
+     "en": {
+      "title": "Advance recording of testimony: Articles 121¹–121⁵"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Yuzlashtirish: 122–124-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 3,
+     "ru": {
+      "title": "Очная ставка: статьи 122–124"
+     },
+     "en": {
+      "title": "Confrontation: Articles 122–124"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Tanib olish uchun ko‘rsatish: 125–131-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Предъявление для опознания: статьи 125–131"
+     },
+     "en": {
+      "title": "Presentation for identification: Articles 125–131"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish: 132–134-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 4,
+     "ru": {
+      "title": "Проверка показаний на месте события: статьи 132–134"
+     },
+     "en": {
+      "title": "Verification of testimony at the scene: Articles 132–134"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Ko‘zdan kechirish: 135–141-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Осмотр: статьи 135–141"
+     },
+     "en": {
+      "title": "Inspection: Articles 135–141"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Guvohlantirish: 142–147-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Освидетельствование: статьи 142–147"
+     },
+     "en": {
+      "title": "Physical examination of a person: Articles 142–147"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Murdani eksgumatsiya qilish: 148–152-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 9,
+     "ru": {
+      "title": "Эксгумация трупа: статьи 148–152"
+     },
+     "en": {
+      "title": "Exhumation of a body: Articles 148–152"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Eksperiment: 153–156-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 5,
+     "ru": {
+      "title": "Эксперимент: статьи 153–156"
+     },
+     "en": {
+      "title": "Experiment: Articles 153–156"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Olib qo‘yish va tintuv: 157–168-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 22,
+     "ru": {
+      "title": "Выемка и обыск: статьи 157–168"
+     },
+     "en": {
+      "title": "Seizure and search: Articles 157–168"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish: 169–171-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Прослушивание переговоров, ведущихся по телефонам и другим телекоммуникационным устройствам, и снятие передаваемой по ним информации: статьи 169–171"
+     },
+     "en": {
+      "title": "Interception of conversations over telephones and other telecommunication devices and capture of information transmitted through them: Articles 169–171"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Ekspertiza: 172–187-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Экспертиза: статьи 172–187"
+     },
+     "en": {
+      "title": "Expert examination: Articles 172–187"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Taftish: 187¹–187¹¹-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Ревизия: статьи 187¹–187¹¹"
+     },
+     "en": {
+      "title": "Audit: Articles 187¹–187¹¹"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Ekspertiza tekshiruvi uchun namunalar olish: 188–197-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 10,
+     "ru": {
+      "title": "Получение образцов для экспертного исследования: статьи 188–197"
+     },
+     "en": {
+      "title": "Obtaining samples for expert examination: Articles 188–197"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Narsalarni, hujjatlarni va elektron ma’lumotlarni taqdim qilish: 198–202-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 6,
+     "ru": {
+      "title": "Представление предметов, документов и электронных данных: статьи 198–202"
+     },
+     "en": {
+      "title": "Submission of objects, documents and electronic data: Articles 198–202"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Narsalarni, hujjatlarni va elektron ma’lumotlarni ashyoviy, yozma va raqamli dalil sifatida ishga qo‘shib qo‘yish: 203–212-moddalar",
+     "section": "Dalillar va isbot qilinishi lozim bo‘lgan holatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Приобщение к делу предметов, документов и электронных данных в качестве вещественных, письменных и цифровых доказательств: статьи 203–212"
+     },
+     "en": {
+      "title": "Adding objects, documents and electronic data to the case as physical, written and digital evidence: Articles 203–212"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Jinoyat protsessida shaxs huquqlarini cheklash asoslari va chegaralari: 213–219-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 6,
+     "ru": {
+      "title": "Основания и пределы ограничения прав личности в уголовном процессе: статьи 213–219"
+     },
+     "en": {
+      "title": "Grounds and limits for restricting personal rights in criminal proceedings: Articles 213–219"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Ushlab turish: 220–235-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 15,
+     "ru": {
+      "title": "Задержание: статьи 220–235"
+     },
+     "en": {
+      "title": "Detention: Articles 220–235"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Ehtiyot choralari (1-qism): 236–243¹-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 14,
+     "ru": {
+      "title": "Меры пресечения (часть 1): статьи 236–243¹"
+     },
+     "en": {
+      "title": "Preventive measures (Part 1): Articles 236–243¹"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Ehtiyot choralari (2-qism): 244–254-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 16,
+     "ru": {
+      "title": "Меры пресечения (часть 2): статьи 244–254"
+     },
+     "en": {
+      "title": "Preventive measures (Part 2): Articles 244–254"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Pasportning (harakatlanish hujjatining) amal qilishini to‘xtatib turish: 254¹–254⁶-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 9,
+     "ru": {
+      "title": "Приостановление действия паспорта (проездного документа): статьи 254¹–254⁶"
+     },
+     "en": {
+      "title": "Suspension of a passport (travel document): Articles 254¹–254⁶"
+     }
+    },
+    {
+     "id": 34,
+     "title": "O‘zbekiston Respublikasidan chiqish huquqini vaqtincha cheklash: 254⁷–254¹¹-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 8,
+     "ru": {
+      "title": "Временное ограничение права выезда из Республики Узбекистан: статьи 254⁷–254¹¹"
+     },
+     "en": {
+      "title": "Temporary restriction of the right to leave the Republic of Uzbekistan: Articles 254⁷–254¹¹"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Lavozimdan chetlashtirish: 255–260-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 8,
+     "ru": {
+      "title": "Отстранение от должности: статьи 255–260"
+     },
+     "en": {
+      "title": "Removal from office: Articles 255–260"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Majburiy keltirish: 261–264-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 4,
+     "ru": {
+      "title": "Привод: статьи 261–264"
+     },
+     "en": {
+      "title": "Compelled appearance: Articles 261–264"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Shaxsni tibbiy muassasaga joylashtirish: 265–269-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 9,
+     "ru": {
+      "title": "Помещение лица в медицинское учреждение: статьи 265–269"
+     },
+     "en": {
+      "title": "Placement of a person in a medical institution: Articles 265–269"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Protsess ishtirokchilarining xavfsizligini ta’minlash. Surishtiruv, dastlabki tergov va sudda protsessual majburiyatlar hamda tartibni buzganlik uchun javobgarlik: 270–274-moddalar",
+     "section": "Protsessual majburlov",
+     "cards": 6,
+     "ru": {
+      "title": "Обеспечение безопасности участников процесса. Ответственность за нарушение процессуальных обязанностей и порядка при дознании, предварительном следствии и в суде: статьи 270–274"
+     },
+     "en": {
+      "title": "Protecting participants in the proceedings. Liability for breaching procedural duties and order during inquiry, preliminary investigation and in court: Articles 270–274"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Jinoyat protsessida fuqaroviy da’vo. Boshqa mulkiy undirishlar: 275–286-moddalar",
+     "section": "Jinoyat natijasida yetkazilgan mulkiy ziyonni qoplash",
+     "cards": 12,
+     "ru": {
+      "title": "Гражданский иск в уголовном процессе. Другие имущественные взыскания: статьи 275–286"
+     },
+     "en": {
+      "title": "Civil claim in criminal proceedings. Other property recoveries: Articles 275–286"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Mol-mulkni jabrlanuvchi yoki fuqaroviy da’vogarga qaytarish: 287–289-moddalar",
+     "section": "Jinoyat natijasida yetkazilgan mulkiy ziyonni qoplash",
+     "cards": 3,
+     "ru": {
+      "title": "Возвращение имущества потерпевшему или гражданскому истцу: статьи 287–289"
+     },
+     "en": {
+      "title": "Return of property to the victim or the civil claimant: Articles 287–289"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Hukmning mulkiy undirishlar to‘g‘risidagi qismi ijrosini ta’minlash: 290–295-moddalar",
+     "section": "Jinoyat natijasida yetkazilgan mulkiy ziyonni qoplash",
+     "cards": 12,
+     "ru": {
+      "title": "Обеспечение исполнения приговора в части имущественных взысканий: статьи 290–295"
+     },
+     "en": {
+      "title": "Securing execution of the property recovery part of a judgment: Articles 290–295"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Jinoyatlarning oldini olish choralari: 296–300-moddalar",
+     "section": "Jinoyatlarning oldini olish choralari",
+     "cards": 5,
+     "ru": {
+      "title": "Меры по предупреждению преступлений: статьи 296–300"
+     },
+     "en": {
+      "title": "Crime prevention measures: Articles 296–300"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Reabilitatsiya asoslari va oqibatlari: 301–303-moddalar",
+     "section": "Reabilitatsiya",
+     "cards": 3,
+     "ru": {
+      "title": "Основания и последствия реабилитации: статьи 301–303"
+     },
+     "en": {
+      "title": "Grounds and consequences of rehabilitation: Articles 301–303"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Reabilitatsiya etilgan shaxsga yetkazilgan ziyonni qoplash va uning boshqa huquqlarini tiklash tartibi: 304–313-moddalar",
+     "section": "Reabilitatsiya",
+     "cards": 12,
+     "ru": {
+      "title": "Порядок возмещения вреда реабилитированному лицу и восстановления других его прав: статьи 304–313"
+     },
+     "en": {
+      "title": "Procedure for compensating a rehabilitated person and restoring that person's other rights: Articles 304–313"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Protsessual muddatlar: 314–317-moddalar",
+     "section": "Protsessual muddatlar va chiqimlar",
+     "cards": 4,
+     "ru": {
+      "title": "Процессуальные сроки: статьи 314–317"
+     },
+     "en": {
+      "title": "Procedural time limits: Articles 314–317"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Protsessual chiqimlar va ularni qoplash: 318–320-moddalar",
+     "section": "Protsessual muddatlar va chiqimlar",
+     "cards": 3,
+     "ru": {
+      "title": "Процессуальные издержки и их возмещение: статьи 318–320"
+     },
+     "en": {
+      "title": "Procedural costs and their recovery: Articles 318–320"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Ishni sudga qadar yuritishning umumiy shartlari: 320¹–320³-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 3,
+     "ru": {
+      "title": "Общие условия досудебного производства: статьи 320¹–320³"
+     },
+     "en": {
+      "title": "General conditions of pre-trial proceedings: Articles 320¹–320³"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Jinoyat ishini qo‘zg‘atish: 321–338-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 20,
+     "ru": {
+      "title": "Возбуждение уголовного дела: статьи 321–338"
+     },
+     "en": {
+      "title": "Initiation of a criminal case: Articles 321–338"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Dastlabki tergovning umumiy shartlari: 344–358-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 18,
+     "ru": {
+      "title": "Общие условия предварительного следствия: статьи 344–358"
+     },
+     "en": {
+      "title": "General conditions of preliminary investigation: Articles 344–358"
+     }
+    },
+    {
+     "id": 50,
+     "title": "Jinoyat ishida gumon qilinuvchi tariqasida va ayblanuvchi tariqasida ishtirok etishga jalb qilish: 359–363-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 5,
+     "ru": {
+      "title": "Привлечение к участию в уголовном деле в качестве подозреваемого и в качестве обвиняемого: статьи 359–363"
+     },
+     "en": {
+      "title": "Bringing a person into a criminal case as a suspect and as an accused: Articles 359–363"
+     }
+    },
+    {
+     "id": 51,
+     "title": "Dastlabki tergovni to‘xtatish va qayta tiklash: 364–371-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 8,
+     "ru": {
+      "title": "Приостановление и возобновление предварительного следствия: статьи 364–371"
+     },
+     "en": {
+      "title": "Suspension and resumption of preliminary investigation: Articles 364–371"
+     }
+    },
+    {
+     "id": 52,
+     "title": "Dastlabki tergovni tamomlash: 372–381-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 14,
+     "ru": {
+      "title": "Окончание предварительного следствия: статьи 372–381"
+     },
+     "en": {
+      "title": "Completion of preliminary investigation: Articles 372–381"
+     }
+    },
+    {
+     "id": 53,
+     "title": "Surishtiruvning umumiy shartlari: 381¹–381¹⁷-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 23,
+     "ru": {
+      "title": "Общие условия дознания: статьи 381¹–381¹⁷"
+     },
+     "en": {
+      "title": "General conditions of inquiry: Articles 381¹–381¹⁷"
+     }
+    },
+    {
+     "id": 54,
+     "title": "Surishtiruv va dastlabki tergov organlari shuningdek tergovga qadar tekshiruvni amalga oshiruvchi organlarning qonunlarning ijro etishi ustidan nazorat: 382–388-moddalar",
+     "section": "Ishni sudga qadar yuritish",
+     "cards": 8,
+     "ru": {
+      "title": "Надзор за исполнением законов органами дознания и предварительного следствия, а также органами, осуществляющими доследственную проверку: статьи 382–388"
+     },
+     "en": {
+      "title": "Supervision over the execution of laws by bodies of inquiry and preliminary investigation and by bodies conducting pre-investigation checks: Articles 382–388"
+     }
+    },
+    {
+     "id": 55,
+     "title": "Sudlovga tegishlilik: 389–394-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 6,
+     "ru": {
+      "title": "Подсудность: статьи 389–394"
+     },
+     "en": {
+      "title": "Jurisdiction of courts: Articles 389–394"
+     }
+    },
+    {
+     "id": 56,
+     "title": "Jinoyat ishini sudda ko‘rish uchun tayyorlash: 395–405¹-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 16,
+     "ru": {
+      "title": "Подготовка уголовного дела к рассмотрению в суде: статьи 395–405¹"
+     },
+     "en": {
+      "title": "Preparing a criminal case for trial: Articles 395–405¹"
+     }
+    },
+    {
+     "id": 57,
+     "title": "Jinoyat ishi bo‘yicha dastlabki eshituv: 405²–405¹⁵-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 20,
+     "ru": {
+      "title": "Предварительное слушание по уголовному делу: статьи 405²–405¹⁵"
+     },
+     "en": {
+      "title": "Preliminary hearing in a criminal case: Articles 405²–405¹⁵"
+     }
+    },
+    {
+     "id": 58,
+     "title": "Sud muhokamasining umumiy shartlari (1-qism): 406–416-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Общие условия судебного разбирательства (часть 1): статьи 406–416"
+     },
+     "en": {
+      "title": "General conditions of the trial (Part 1): Articles 406–416"
+     }
+    },
+    {
+     "id": 59,
+     "title": "Sud muhokamasining umumiy shartlari (2-qism): 417–427-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 15,
+     "ru": {
+      "title": "Общие условия судебного разбирательства (часть 2): статьи 417–427"
+     },
+     "en": {
+      "title": "General conditions of the trial (Part 2): Articles 417–427"
+     }
+    },
+    {
+     "id": 60,
+     "title": "Sud majlisining tayyorlov qismi: 428–438-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 12,
+     "ru": {
+      "title": "Подготовительная часть судебного заседания: статьи 428–438"
+     },
+     "en": {
+      "title": "Preparatory part of the court session: Articles 428–438"
+     }
+    },
+    {
+     "id": 61,
+     "title": "Sud tergovi: 439–448-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 11,
+     "ru": {
+      "title": "Судебное следствие: статьи 439–448"
+     },
+     "en": {
+      "title": "Examination of evidence in court: Articles 439–448"
+     }
+    },
+    {
+     "id": 62,
+     "title": "Taraflarning muzokarasi va sudlanuvchining oxirgi so‘zi: 449–453-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 5,
+     "ru": {
+      "title": "Прения сторон и последнее слово подсудимого: статьи 449–453"
+     },
+     "en": {
+      "title": "Closing arguments of the parties and the defendant's last word: Articles 449–453"
+     }
+    },
+    {
+     "id": 63,
+     "title": "Hukm (1-qism): 454–465-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 12,
+     "ru": {
+      "title": "Приговор (часть 1): статьи 454–465"
+     },
+     "en": {
+      "title": "Judgment (Part 1): Articles 454–465"
+     }
+    },
+    {
+     "id": 64,
+     "title": "Hukm (2-qism): 466–477-moddalar",
+     "section": "Birinchi instansiya sudida ish yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Приговор (часть 2): статьи 466–477"
+     },
+     "en": {
+      "title": "Judgment (Part 2): Articles 466–477"
+     }
+    },
+    {
+     "id": 65,
+     "title": "Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirishning umumiy shartlari (1-qism): 478–487-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Общие условия проверки законности, обоснованности и справедливости приговоров, определений, постановлений (часть 1): статьи 478–487"
+     },
+     "en": {
+      "title": "General conditions for reviewing the legality, validity and fairness of judgments, rulings and decisions (Part 1): Articles 478–487"
+     }
+    },
+    {
+     "id": 66,
+     "title": "Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirishning umumiy shartlari (2-qism): 488–497-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 11,
+     "ru": {
+      "title": "Общие условия проверки законности, обоснованности и справедливости приговоров, определений, постановлений (часть 2): статьи 488–497"
+     },
+     "en": {
+      "title": "General conditions for reviewing the legality, validity and fairness of judgments, rulings and decisions (Part 2): Articles 488–497"
+     }
+    },
+    {
+     "id": 67,
+     "title": "Birinchi instansiya sudining hukmi, ajrimi ustidan apellyatsiya tartibida shikoyat berish (protest bildirish): 497¹–497¹²-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 14,
+     "ru": {
+      "title": "Апелляционное обжалование (опротестование) приговора, определения суда первой инстанции: статьи 497¹–497¹²"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling of the court of first instance: Articles 497¹–497¹²"
+     }
+    },
+    {
+     "id": 68,
+     "title": "Apellyatsiya instansiyasi sudida ish yuritish: 497¹⁵–497³⁶-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 14,
+     "ru": {
+      "title": "Производство в суде апелляционной инстанции: статьи 497¹⁵–497³⁶"
+     },
+     "en": {
+      "title": "Proceedings in the appellate court: Articles 497¹⁵–497³⁶"
+     }
+    },
+    {
+     "id": 69,
+     "title": "Sudning hukmi va ajrimi ustidan kassatsiya tartibida shikoyat berish (protest bildirish): 498–504³-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Кассационное обжалование (опротестование) приговора и определения суда: статьи 498–504³"
+     },
+     "en": {
+      "title": "Cassation appeal (protest) against a judgment or ruling of the court: Articles 498–504³"
+     }
+    },
+    {
+     "id": 70,
+     "title": "Kassatsiya instansiyasi sudida ish yuritish: 509⁵–509¹⁴-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Производство в суде кассационной инстанции: статьи 509⁵–509¹⁴"
+     },
+     "en": {
+      "title": "Proceedings in the cassation court: Articles 509⁵–509¹⁴"
+     }
+    },
+    {
+     "id": 71,
+     "title": "Sudning hukmi, ajrimi ustidan taftish tartibida shikoyat (protest) berish (1-qism): 510–520-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 12,
+     "ru": {
+      "title": "Обжалование (опротестование) приговора, определения суда в ревизионном порядке (часть 1): статьи 510–520"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling by way of audit review (Part 1): Articles 510–520"
+     }
+    },
+    {
+     "id": 72,
+     "title": "Sudning hukmi, ajrimi ustidan taftish tartibida shikoyat (protest) berish (2-qism): 521–521¹⁰-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 16,
+     "ru": {
+      "title": "Обжалование (опротестование) приговора, определения суда в ревизионном порядке (часть 2): статьи 521–521¹⁰"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling by way of audit review (Part 2): Articles 521–521¹⁰"
+     }
+    },
+    {
+     "id": 73,
+     "title": "Sudning hukmi, ajrimi ustidan taftish tartibida shikoyat (protest) berish (3-qism): 521¹¹–521²¹-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 11,
+     "ru": {
+      "title": "Обжалование (опротестование) приговора, определения суда в ревизионном порядке (часть 3): статьи 521¹¹–521²¹"
+     },
+     "en": {
+      "title": "Appeal (protest) against a judgment or ruling by way of audit review (Part 3): Articles 521¹¹–521²¹"
+     }
+    },
+    {
+     "id": 74,
+     "title": "Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash: 522–527¹-moddalar",
+     "section": "O‘n birinchi bo‘lim. Hukmlarning, ajrimlarning, qarorlarning qonuniyligi, asosliligi va adolatliligini tekshirish",
+     "cards": 9,
+     "ru": {
+      "title": "Возобновление производства ввиду вновь открывшихся обстоятельств: статьи 522–527¹"
+     },
+     "en": {
+      "title": "Reopening of proceedings due to newly discovered circumstances: Articles 522–527¹"
+     }
+    },
+    {
+     "id": 75,
+     "title": "Hukmlarni va ajrimlarni ijro ettirish: 528–532-moddalar",
+     "section": "O‘n ikkinchi bo‘lim hukm, ajrim, qarorlarni ijro etish",
+     "cards": 6,
+     "ru": {
+      "title": "Исполнение приговоров и определений: статьи 528–532"
+     },
+     "en": {
+      "title": "Execution of judgments and rulings: Articles 528–532"
+     }
+    },
+    {
+     "id": 76,
+     "title": "Hukm, ajrim va qarorlarni ijro etishda yuzaga kelgan masalalarni hal qilish: 533–546¹-moddalar",
+     "section": "O‘n ikkinchi bo‘lim hukm, ajrim, qarorlarni ijro etish",
+     "cards": 22,
+     "ru": {
+      "title": "Разрешение вопросов, возникающих при исполнении приговора, определения и постановления: статьи 533–546¹"
+     },
+     "en": {
+      "title": "Resolving issues arising in the execution of judgments, rulings and decisions: Articles 533–546¹"
+     }
+    },
+    {
+     "id": 77,
+     "title": "Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish: 546²–546¹²-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Производство в отношении лиц, обладающих неприкосновенностью, иммунитетом: статьи 546²–546¹²"
+     },
+     "en": {
+      "title": "Proceedings against persons enjoying inviolability or immunity: Articles 546²–546¹²"
+     }
+    },
+    {
+     "id": 78,
+     "title": "Voyaga yetmaganlarning jinoyatlari haqidagi ishlarni yuritish: 547–564-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 19,
+     "ru": {
+      "title": "Производство по делам о преступлениях несовершеннолетних: статьи 547–564"
+     },
+     "en": {
+      "title": "Proceedings in cases of crimes by minors: Articles 547–564"
+     }
+    },
+    {
+     "id": 79,
+     "title": "Tibbiy yo‘sindagi majburlov choralarini qo‘llash to‘g‘risidagi ishlarni yuritish: 565–581-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 18,
+     "ru": {
+      "title": "Производство по делам о применении принудительных мер медицинского характера: статьи 565–581"
+     },
+     "en": {
+      "title": "Proceedings on the application of compulsory medical measures: Articles 565–581"
+     }
+    },
+    {
+     "id": 80,
+     "title": "Yarashuv to‘g‘risidagi ishlar bo‘yicha ish yuritish: 582–586-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 8,
+     "ru": {
+      "title": "Производство по делам о примирении: статьи 582–586"
+     },
+     "en": {
+      "title": "Proceedings in reconciliation cases: Articles 582–586"
+     }
+    },
+    {
+     "id": 81,
+     "title": "Aybga iqrorlik to‘g‘risidagi kelishuv: 586¹–586¹⁰-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Соглашение о признании вины: статьи 586¹–586¹⁰"
+     },
+     "en": {
+      "title": "Plea agreement: Articles 586¹–586¹⁰"
+     }
+    },
+    {
+     "id": 82,
+     "title": "Ishni sudga qadar yuritish bosqichida amnistiya aktini qo‘llash: 587–591-moddalar",
+     "section": "O‘n uchinchi bo‘lim alohida toifadagi jinoyat ishlarini yuritish",
+     "cards": 7,
+     "ru": {
+      "title": "Применение акта амнистии на стадии досудебного производства: статьи 587–591"
+     },
+     "en": {
+      "title": "Applying an amnesty act at the pre-trial stage: Articles 587–591"
+     }
+    },
+    {
+     "id": 83,
+     "title": "Sudlar, prokurorlar, tergovchilar va surishtiruv organlarining xorijiy davlatlar vakolatli organlari bilan o‘zaro hamkorligining tartibi to‘g‘risidagi asosiy qoidalar: 592–598-moddalar",
+     "section": "O‘n to‘rtinchi bo‘lim jinoiy sud ishlarini yuritish sohasidagi xalqaro hamkorlik",
+     "cards": 7,
+     "ru": {
+      "title": "Основные положения о порядке взаимодействия судов, прокуроров, следователей и органов дознания с компетентными органами иностранных государств: статьи 592–598"
+     },
+     "en": {
+      "title": "Basic provisions on cooperation of courts, prosecutors, investigators and bodies of inquiry with competent authorities of foreign states: Articles 592–598"
+     }
+    },
+    {
+     "id": 84,
+     "title": "Shaxsni jinoiy javobgarlikka tortish yoki hukmni ijro etish uchun ushlab berish: 599–609-moddalar",
+     "section": "O‘n to‘rtinchi bo‘lim jinoiy sud ishlarini yuritish sohasidagi xalqaro hamkorlik",
+     "cards": 17,
+     "ru": {
+      "title": "Выдача лица для привлечения к уголовной ответственности или исполнения приговора: статьи 599–609"
+     },
+     "en": {
+      "title": "Extradition of a person for prosecution or execution of a judgment: Articles 599–609"
+     }
+    },
+    {
+     "id": 85,
+     "title": "Xorijiy davlat sudining qarorini tan olish va ijroga qaratish. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish va xorijiy davlatga berish: 610–623-moddalar",
+     "section": "O‘n to‘rtinchi bo‘lim jinoiy sud ishlarini yuritish sohasidagi xalqaro hamkorlik",
+     "cards": 14,
+     "ru": {
+      "title": "Признание и исполнение решения суда иностранного государства. Приём и передача иностранному государству лица, лишённого свободы, для дальнейшего отбывания наказания, а также лица, к которому применена принудительная мера медицинского характера, для продолжения принудительного лечения: статьи 610–623"
+     },
+     "en": {
+      "title": "Recognition and enforcement of a foreign court decision. Receiving from and transferring to a foreign state a person deprived of liberty to continue serving a sentence, and a person subject to a compulsory medical measure to continue compulsory treatment: Articles 610–623"
      }
     }
    ]
@@ -9058,6 +11918,1150 @@
      },
      "en": {
       "title": "Organic Mechanisms and Stereochemistry"
+     }
+    }
+   ]
+  },
+  "pro-konstitutsiya": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Davlat suvereniteti: 1–6-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 6,
+     "ru": {
+      "title": "Государственный суверенитет: статьи 1–6"
+     },
+     "en": {
+      "title": "State sovereignty: Articles 1–6"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Xalq hokimiyatchiligi: 7–14-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 8,
+     "ru": {
+      "title": "Народовластие: статьи 7–14"
+     },
+     "en": {
+      "title": "Power of the people: Articles 7–14"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Konstitutsiya va qonunning ustunligi: 15–16-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 2,
+     "ru": {
+      "title": "Верховенство Конституции и закона: статьи 15–16"
+     },
+     "en": {
+      "title": "Supremacy of the Constitution and the law: Articles 15–16"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Tashqi siyosat: 17–18-moddalar",
+     "section": "Asosiy prinsiplar",
+     "cards": 2,
+     "ru": {
+      "title": "Внешняя политика: статьи 17–18"
+     },
+     "en": {
+      "title": "Foreign policy: Articles 17–18"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Umumiy qoidalar: 19–21-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 19–21"
+     },
+     "en": {
+      "title": "General provisions: Articles 19–21"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Fuqarolik: 22–24-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 3,
+     "ru": {
+      "title": "Гражданство: статьи 22–24"
+     },
+     "en": {
+      "title": "Citizenship: Articles 22–24"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Shaxsiy huquq va erkinliklar: 25–35-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 12,
+     "ru": {
+      "title": "Личные права и свободы: статьи 25–35"
+     },
+     "en": {
+      "title": "Personal rights and freedoms: Articles 25–35"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Siyosiy huquqlar: 36–40-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 5,
+     "ru": {
+      "title": "Политические права: статьи 36–40"
+     },
+     "en": {
+      "title": "Political rights: Articles 36–40"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Iqtisodiy, ijtimoiy, madaniy va ekologik huquqlar: 41–53-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 13,
+     "ru": {
+      "title": "Экономические, социальные, культурные и экологические права: статьи 41–53"
+     },
+     "en": {
+      "title": "Economic, social, cultural and environmental rights: Articles 41–53"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Inson hamda fuqaroning huquq va erkinliklari kafolatlari: 54–58-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 5,
+     "ru": {
+      "title": "Гарантии прав и свобод человека и гражданина: статьи 54–58"
+     },
+     "en": {
+      "title": "Guarantees of human and civil rights and freedoms: Articles 54–58"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Fuqarolarning burchlari: 59–64-moddalar",
+     "section": "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+     "cards": 6,
+     "ru": {
+      "title": "Обязанности граждан: статьи 59–64"
+     },
+     "en": {
+      "title": "Duties of citizens: Articles 59–64"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Jamiyatning iqtisodiy negizlari: 65–68-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 4,
+     "ru": {
+      "title": "Экономические основы общества: статьи 65–68"
+     },
+     "en": {
+      "title": "Economic foundations of society: Articles 65–68"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Fuqarolik jamiyati institutlari: 69–75-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 7,
+     "ru": {
+      "title": "Институты гражданского общества: статьи 69–75"
+     },
+     "en": {
+      "title": "Institutions of civil society: Articles 69–75"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Oila, bolalar va yoshlar: 76–80-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 5,
+     "ru": {
+      "title": "Семья, дети и молодёжь: статьи 76–80"
+     },
+     "en": {
+      "title": "Family, children and youth: Articles 76–80"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Ommaviy axborot vositalari: 81–82-moddalar",
+     "section": "Jamiyat va shaxs",
+     "cards": 2,
+     "ru": {
+      "title": "Средства массовой информации: статьи 81–82"
+     },
+     "en": {
+      "title": "Mass media: Articles 81–82"
+     }
+    },
+    {
+     "id": 16,
+     "title": "O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi: 83–84-moddalar",
+     "section": "Ma’muriy-hududiy va davlat tuzilishi",
+     "cards": 2,
+     "ru": {
+      "title": "Административно-территориальное устройство Республики Узбекистан: статьи 83–84"
+     },
+     "en": {
+      "title": "Administrative-territorial structure of the Republic of Uzbekistan: Articles 83–84"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Qoraqalpog‘iston Respublikasi: 85–90-moddalar",
+     "section": "Ma’muriy-hududiy va davlat tuzilishi",
+     "cards": 6,
+     "ru": {
+      "title": "Республика Каракалпакстан: статьи 85–90"
+     },
+     "en": {
+      "title": "The Republic of Karakalpakstan: Articles 85–90"
+     }
+    },
+    {
+     "id": 18,
+     "title": "O‘zbekiston Respublikasi Oliy Majlisi: 91–104-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 20,
+     "ru": {
+      "title": "Олий Мажлис Республики Узбекистан: статьи 91–104"
+     },
+     "en": {
+      "title": "The Oliy Majlis of the Republic of Uzbekistan: Articles 91–104"
+     }
+    },
+    {
+     "id": 19,
+     "title": "O‘zbekiston Respublikasining Prezidenti: 105–113-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 12,
+     "ru": {
+      "title": "Президент Республики Узбекистан: статьи 105–113"
+     },
+     "en": {
+      "title": "The President of the Republic of Uzbekistan: Articles 105–113"
+     }
+    },
+    {
+     "id": 20,
+     "title": "O‘zbekiston Respublikasi Vazirlar Mahkamasi: 114–119-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 8,
+     "ru": {
+      "title": "Кабинет Министров Республики Узбекистан: статьи 114–119"
+     },
+     "en": {
+      "title": "The Cabinet of Ministers of the Republic of Uzbekistan: Articles 114–119"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Mahalliy davlat hokimiyati asoslari. Fuqarolarning o‘zini o‘zi boshqarish organlari: 120–127-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 10,
+     "ru": {
+      "title": "Основы местной государственной власти. Органы самоуправления граждан: статьи 120–127"
+     },
+     "en": {
+      "title": "Foundations of local state authority. Citizens’ self-government bodies: Articles 120–127"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Saylov tizimi: 128–129-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 4,
+     "ru": {
+      "title": "Избирательная система: статьи 128–129"
+     },
+     "en": {
+      "title": "Electoral system: Articles 128–129"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Sud hokimiyati: 130–140-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 15,
+     "ru": {
+      "title": "Судебная власть: статьи 130–140"
+     },
+     "en": {
+      "title": "Judicial power: Articles 130–140"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Advokatura: 141–142-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 2,
+     "ru": {
+      "title": "Адвокатура: статьи 141–142"
+     },
+     "en": {
+      "title": "The Bar: Articles 141–142"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Prokuratura: 143–146-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 6,
+     "ru": {
+      "title": "Прокуратура: статьи 143–146"
+     },
+     "en": {
+      "title": "The Prosecutor’s Office: Articles 143–146"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Moliya, pul va bank tizimi: 147–151-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 5,
+     "ru": {
+      "title": "Финансовая, денежная и банковская система: статьи 147–151"
+     },
+     "en": {
+      "title": "Financial, monetary and banking system: Articles 147–151"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Mudofaa va xavfsizlik: 152–153-moddalar",
+     "section": "Davlat hokimiyatining tashkil etilishi",
+     "cards": 2,
+     "ru": {
+      "title": "Оборона и безопасность: статьи 152–153"
+     },
+     "en": {
+      "title": "Defence and security: Articles 152–153"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Konstitutsiyani o‘zgartirish tartibi: 154–155-moddalar",
+     "section": "Konstitutsiyani o‘zgartirish tartibi",
+     "cards": 3,
+     "ru": {
+      "title": "Порядок изменения Конституции: статьи 154–155"
+     },
+     "en": {
+      "title": "Procedure for amending the Constitution: Articles 154–155"
+     }
+    }
+   ]
+  },
+  "pro-mamuriy-javobgarlik": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Asosiy qoidalar: 1–9-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 8,
+     "ru": {
+      "title": "Основные положения: статьи 1–9"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 1–9"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Ma’muriy huquqbuzarlik (1-qism): 10–17¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административное правонарушение (часть 1): статьи 10–17¹"
+     },
+     "en": {
+      "title": "Administrative offence (Part 1): Articles 10–17¹"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Ma’muriy huquqbuzarlik (2-qism): 17²–21²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административное правонарушение (часть 2): статьи 17²–21²"
+     },
+     "en": {
+      "title": "Administrative offence (Part 2): Articles 17²–21²"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Ma’muriy jazo va majburlov chorasi: 22–29²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 18,
+     "ru": {
+      "title": "Административное взыскание и мера принуждения: статьи 22–29²"
+     },
+     "en": {
+      "title": "Administrative penalties and coercive measures: Articles 22–29²"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Ma’muriy jazoning qo‘llanilishi: 30–39-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Применение административного взыскания: статьи 30–39"
+     },
+     "en": {
+      "title": "Application of administrative penalties: Articles 30–39"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Fuqarolarning huquq va erkinliklariga tajovuz qiladigan huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 40–46²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на права и свободы граждан (часть 1): статьи 40–46²"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the rights and freedoms of citizens (Part 1): Articles 40–46²"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Fuqarolarning huquq va erkinliklariga tajovuz qiladigan huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 47–47⁸-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на права и свободы граждан (часть 2): статьи 47–47⁸"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the rights and freedoms of citizens (Part 2): Articles 47–47⁸"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Fuqarolarning huquq va erkinliklariga tajovuz qiladigan huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 48–51¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 11,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на права и свободы граждан (часть 3): статьи 48–51¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the rights and freedoms of citizens (Part 3): Articles 48–51¹"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Saylov va referendumni tashkil etish hamda o‘tkazish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 51²–51¹¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере организации и проведения выборов и референдума: статьи 51²–51¹¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences in organising and holding elections and referendums: Articles 51²–51¹¹"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Aholi sog‘lig‘ini saqlash sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 52–59⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 17,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере охраны здоровья населения: статьи 52–59⁵"
+     },
+     "en": {
+      "title": "Administrative liability for offences in public health protection: Articles 52–59⁵"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Mulkka tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik: 60–64¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 11,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на собственность: статьи 60–64¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against property: Articles 60–64¹"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 65–72-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 1): статьи 65–72"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 1): Articles 65–72"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 74–83-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 2): статьи 74–83"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 2): Articles 74–83"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 84–90-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 3): статьи 84–90"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 3): Articles 84–90"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (4-qism): 90¹–96-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 4): статьи 90¹–96"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 4): Articles 90¹–96"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Sanoatdagi, qurilishdagi va issiqlik hamda elektr energiyasidan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 97–103-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 8,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в промышленности, строительстве и в сфере использования тепловой и электрической энергии: статьи 97–103"
+     },
+     "en": {
+      "title": "Administrative liability for offences in industry, construction and the use of heat and electricity: Articles 97–103"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Qishloq xo‘jaligidagi huquqbuzarlik, veterinariya, veterinariya-sanitariya qoidalari va normalarini buzganlik uchun ma’muriy javobgarlik: 104–112-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 11,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сельском хозяйстве, нарушение ветеринарных, ветеринарно-санитарных правил и норм: статьи 104–112"
+     },
+     "en": {
+      "title": "Administrative liability for offences in agriculture and breaches of veterinary and veterinary-sanitary rules and standards: Articles 104–112"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 113–121-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 1): статьи 113–121"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 1): Articles 113–121"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 123–128⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 16,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 2): статьи 123–128⁴"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 2): Articles 123–128⁴"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 128⁵–134-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 3): статьи 128⁵–134"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 3): Articles 128⁵–134"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (4-qism): 135–147-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 16,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 4): статьи 135–147"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 4): Articles 135–147"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (5-qism): 148–155⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 5): статьи 148–155⁵"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 5): Articles 148–155⁵"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Fuqarolarning turar joy huquqlariga taalluqli, kommunal xizmat va obodonlashtirish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 157–163²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, касающиеся жилищных прав граждан, в сфере коммунального обслуживания и благоустройства: статьи 157–163²"
+     },
+     "en": {
+      "title": "Administrative liability for offences concerning citizens' housing rights, public utilities and improvement of territories: Articles 157–163²"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Savdo, tadbirkorlik va moliya sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 164–174-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сферах торговли, предпринимательства и финансов (часть 1): статьи 164–174"
+     },
+     "en": {
+      "title": "Administrative liability for offences in trade, entrepreneurship and finance (Part 1): Articles 164–174"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Savdo, tadbirkorlik va moliya sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 174¹–176²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сферах торговли, предпринимательства и финансов (часть 2): статьи 174¹–176²"
+     },
+     "en": {
+      "title": "Administrative liability for offences in trade, entrepreneurship and finance (Part 2): Articles 174¹–176²"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Savdo, tadbirkorlik va moliya sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 176³–179⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сферах торговли, предпринимательства и финансов (часть 3): статьи 176³–179⁵"
+     },
+     "en": {
+      "title": "Administrative liability for offences in trade, entrepreneurship and finance (Part 3): Articles 176³–179⁵"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Odil sudlovga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik: 180–182-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 3,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на правосудие: статьи 180–182"
+     },
+     "en": {
+      "title": "Administrative liability for offences against justice: Articles 180–182"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Jamoat tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 183–187-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 16,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на общественный порядок (часть 1): статьи 183–187"
+     },
+     "en": {
+      "title": "Administrative liability for offences against public order (Part 1): Articles 183–187"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Jamoat tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 187¹–192¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на общественный порядок (часть 2): статьи 187¹–192¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against public order (Part 2): Articles 187¹–192¹"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 193–196²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 1): статьи 193–196²"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 1): Articles 193–196²"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 197–198³-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 2): статьи 197–198³"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 2): Articles 197–198³"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 198⁴–201¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 3): статьи 198⁴–201¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 3): Articles 198⁴–201¹"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (4-qism): 201²–208-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 4): статьи 201²–208"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 4): Articles 201²–208"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (5-qism): 209–215⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 5): статьи 209–215⁴"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 5): Articles 209–215⁴"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (6-qism): 215⁵–221-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 6): статьи 215⁵–221"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 6): Articles 215⁵–221"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (7-qism): 223–227⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 7): статьи 223–227⁴"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 7): Articles 223–227⁴"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (8-qism): 227⁵–227¹⁷-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 8): статьи 227⁵–227¹⁷"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 8): Articles 227⁵–227¹⁷"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (9-qism): 227¹⁸–230-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 9): статьи 227¹⁸–230"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 9): Articles 227¹⁸–230"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (10-qism): 231–241-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 10): статьи 231–241"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 10): Articles 231–241"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Tadbirkorlik faoliyatiga to‘sqinlik qilganlik, qonunga xilof ravishda aralashganlik hamda xo‘jalik yurituvchi subyektlarning huquqlari va qonuniy manfaatlariga tajovuz qiladigan boshqa huquqbuzarliklar uchun ma’muriy javobgarlik: 241¹–241¹⁰-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за воспрепятствование предпринимательской деятельности, незаконное вмешательство в неё и другие правонарушения, посягающие на права и законные интересы хозяйствующих субъектов: статьи 241¹–241¹⁰"
+     },
+     "en": {
+      "title": "Administrative liability for obstructing entrepreneurial activity, unlawful interference in it and other offences against the rights and lawful interests of business entities: Articles 241¹–241¹⁰"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Umumiy qoidalar: 242–244-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 242–244"
+     },
+     "en": {
+      "title": "General provisions: Articles 242–244"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (1-qism): 245–245¹²-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 12,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 1): статьи 245–245¹²"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 1): Articles 245–245¹²"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (2-qism): 245¹³–254¹-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 13,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 2): статьи 245¹³–254¹"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 2): Articles 245¹³–254¹"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (3-qism): 255–264-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 14,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 3): статьи 255–264"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 3): Articles 255–264"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (4-qism): 264¹–268⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 14,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 4): статьи 264¹–268⁵"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 4): Articles 264¹–268⁵"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Umumiy qoidalar: 269–278-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Основные положения: статьи 269–278"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 269–278"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma: 279–284-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 7,
+     "ru": {
+      "title": "Протокол об административном правонарушении: статьи 279–284"
+     },
+     "en": {
+      "title": "Record of an administrative offence: Articles 279–284"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Ma’muriy yo‘l bilan ushlab turish, ashyolar va transport vositalarini ko‘zdan kechirish, ashyolar va hujjatlarni olib qo‘yish: 285–293-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 10,
+     "ru": {
+      "title": "Административное задержание, досмотр вещей и транспортных средств, изъятие вещей и документов: статьи 285–293"
+     },
+     "en": {
+      "title": "Administrative detention, inspection of belongings and vehicles, seizure of items and documents: Articles 285–293"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda qatnashuvchi shaxslar: 294–302-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 12,
+     "ru": {
+      "title": "Лица, участвующие в производстве по делу об административном правонарушении: статьи 294–302"
+     },
+     "en": {
+      "title": "Persons taking part in administrative offence proceedings: Articles 294–302"
+     }
+    },
+    {
+     "id": 50,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqish: 303–313-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 21,
+     "ru": {
+      "title": "Рассмотрение дел об административных правонарушениях: статьи 303–313"
+     },
+     "en": {
+      "title": "Consideration of administrative offence cases: Articles 303–313"
+     }
+    },
+    {
+     "id": 51,
+     "title": "Yarashuv to‘g‘risidagi ishlar bo‘yicha ish yuritish: 313¹–313⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 6,
+     "ru": {
+      "title": "Производство по делам о примирении: статьи 313¹–313⁵"
+     },
+     "en": {
+      "title": "Proceedings in reconciliation cases: Articles 313¹–313⁵"
+     }
+    },
+    {
+     "id": 52,
+     "title": "Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risida ish yuritish: 313⁶–313⁹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 5,
+     "ru": {
+      "title": "Производство о помещении лица без определённого места жительства в реабилитационный центр: статьи 313⁶–313⁹"
+     },
+     "en": {
+      "title": "Proceedings on placing a person without a fixed residence in a rehabilitation centre: Articles 313⁶–313⁹"
+     }
+    },
+    {
+     "id": 53,
+     "title": "Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish: 313¹⁰–313¹⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 6,
+     "ru": {
+      "title": "Производство в отношении лиц, обладающих неприкосновенностью, иммунитетом: статьи 313¹⁰–313¹⁴"
+     },
+     "en": {
+      "title": "Proceedings against persons enjoying inviolability or immunity: Articles 313¹⁰–313¹⁴"
+     }
+    },
+    {
+     "id": 54,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qaror (ajrim) ustidan shikoyat berish va protest bildirish: 314–324-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 14,
+     "ru": {
+      "title": "Обжалование и опротестование постановления (определения) по делу об административном правонарушении: статьи 314–324"
+     },
+     "en": {
+      "title": "Appealing and protesting a decision (ruling) in an administrative offence case: Articles 314–324"
+     }
+    },
+    {
+     "id": 55,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (1-qism): 324¹–324¹²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 16,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 1): статьи 324¹–324¹²"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 1): Articles 324¹–324¹²"
+     }
+    },
+    {
+     "id": 56,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (2-qism): 324¹³–324²⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 15,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 2): статьи 324¹³–324²⁴"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 2): Articles 324¹³–324²⁴"
+     }
+    },
+    {
+     "id": 57,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (3-qism): 324²⁵–324³⁶-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 15,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 3): статьи 324²⁵–324³⁶"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 3): Articles 324²⁵–324³⁶"
+     }
+    },
+    {
+     "id": 58,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (4-qism): 324³⁷–324⁴⁸-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 16,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 4): статьи 324³⁷–324⁴⁸"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 4): Articles 324³⁷–324⁴⁸"
+     }
+    },
+    {
+     "id": 59,
+     "title": "Asosiy qoidalar: 325–331-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 8,
+     "ru": {
+      "title": "Основные положения: статьи 325–331"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 325–331"
+     }
+    },
+    {
+     "id": 60,
+     "title": "Jarima solish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 332–335-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 6,
+     "ru": {
+      "title": "Производство по исполнению постановления о наложении штрафа: статьи 332–335"
+     },
+     "en": {
+      "title": "Execution of a decision imposing a fine: Articles 332–335"
+     }
+    },
+    {
+     "id": 61,
+     "title": "Narsani haqini to‘lash sharti bilan olib qo‘yish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 336-modda",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 1,
+     "ru": {
+      "title": "Производство по исполнению постановления о возмездном изъятии вещи: статья 336"
+     },
+     "en": {
+      "title": "Execution of a decision on seizure of an item with compensation: Article 336"
+     }
+    },
+    {
+     "id": 62,
+     "title": "Narsani musodara qilish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 337–339-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 3,
+     "ru": {
+      "title": "Производство по исполнению постановления о конфискации вещи: статьи 337–339"
+     },
+     "en": {
+      "title": "Execution of a decision on confiscation of an item: Articles 337–339"
+     }
+    },
+    {
+     "id": 63,
+     "title": "Maxsus huquqdan mahrum etish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 340–344-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 5,
+     "ru": {
+      "title": "Производство по исполнению постановления о лишении специального права: статьи 340–344"
+     },
+     "en": {
+      "title": "Execution of a decision on deprivation of a special right: Articles 340–344"
+     }
+    },
+    {
+     "id": 64,
+     "title": "Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 345–346-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 2,
+     "ru": {
+      "title": "Производство по исполнению постановления об административном аресте: статьи 345–346"
+     },
+     "en": {
+      "title": "Execution of a decision on administrative arrest: Articles 345–346"
+     }
+    },
+    {
+     "id": 65,
+     "title": "Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 346¹–346²-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 2,
+     "ru": {
+      "title": "Производство по исполнению постановления об административном выдворении иностранных граждан и лиц без гражданства с территории Республики Узбекистан: статьи 346¹–346²"
+     },
+     "en": {
+      "title": "Execution of a decision on administrative expulsion of foreign citizens and stateless persons from the territory of the Republic of Uzbekistan: Articles 346¹–346²"
+     }
+    },
+    {
+     "id": 66,
+     "title": "Qarorning mulkiy zararni undirib olish xususidagi qismini ijro etish bo‘yicha ish yuritish: 347–348-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 2,
+     "ru": {
+      "title": "Производство по исполнению постановления в части взыскания имущественного ущерба: статьи 347–348"
+     },
+     "en": {
+      "title": "Execution of the part of a decision on recovery of property damage: Articles 347–348"
      }
     }
    ]
@@ -9770,6 +13774,1090 @@
      },
      "en": {
       "title": "De Moivre, Fermat, Random Variables"
+     }
+    }
+   ]
+  },
+  "pro-mehnat": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Asosiy qoidalar: 1–9-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 10,
+     "ru": {
+      "title": "Основные положения: статьи 1–9"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 1–9"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Mehnat to‘g‘risidagi qonunchilik va mehnat haqidagi boshqa huquqiy hujjatlar: 10–18-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 9,
+     "ru": {
+      "title": "Законодательство о труде и иные правовые акты о труде: статьи 10–18"
+     },
+     "en": {
+      "title": "Labour legislation and other legal acts on labour: Articles 10–18"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Yakka tartibdagi mehnatga oid munosabatlarning subyektlari va yuzaga kelish asoslari: 19–33-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 16,
+     "ru": {
+      "title": "Субъекты индивидуальных трудовых отношений и основания их возникновения: статьи 19–33"
+     },
+     "en": {
+      "title": "Subjects of individual employment relations and grounds for their emergence: Articles 19–33"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Umumiy qoidalar: 34–41-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 9,
+     "ru": {
+      "title": "Общие положения: статьи 34–41"
+     },
+     "en": {
+      "title": "General provisions: Articles 34–41"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Xodimlarning va ish beruvchilarning ijtimoiy sheriklikdagi vakilligi: 42–47-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 7,
+     "ru": {
+      "title": "Представительство работников и работодателей в социальном партнёрстве: статьи 42–47"
+     },
+     "en": {
+      "title": "Representation of employees and employers in social partnership: Articles 42–47"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Mehnat sohasidagi ijtimoiy sheriklik organlari: 48–59-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 16,
+     "ru": {
+      "title": "Органы социального партнёрства в сфере труда: статьи 48–59"
+     },
+     "en": {
+      "title": "Social partnership bodies in the sphere of labour: Articles 48–59"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Jamoaviy muzokaralar: 60–64-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 7,
+     "ru": {
+      "title": "Коллективные переговоры: статьи 60–64"
+     },
+     "en": {
+      "title": "Collective bargaining: Articles 60–64"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Jamoa shartnomasi: 65–79-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 21,
+     "ru": {
+      "title": "Коллективный договор: статьи 65–79"
+     },
+     "en": {
+      "title": "Collective contract: Articles 65–79"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Jamoa kelishuvlari: 80–93-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 17,
+     "ru": {
+      "title": "Коллективные соглашения: статьи 80–93"
+     },
+     "en": {
+      "title": "Collective agreements: Articles 80–93"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Umumiy qoidalar: 94–96-moddalar",
+     "section": "Ishga joylashtirish",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 94–96"
+     },
+     "en": {
+      "title": "General provisions: Articles 94–96"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Ish beruvchi tomonidan bandlik va ishga joylashtirish sohasida taqdim etiladigan kafolatlar: 97–102-moddalar",
+     "section": "Ishga joylashtirish",
+     "cards": 9,
+     "ru": {
+      "title": "Гарантии, предоставляемые работодателем в сфере занятости и трудоустройства: статьи 97–102"
+     },
+     "en": {
+      "title": "Guarantees provided by the employer in employment and job placement: Articles 97–102"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Mehnat shartnomasi (1-qism): 103–115-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Трудовой договор (часть 1): статьи 103–115"
+     },
+     "en": {
+      "title": "Employment contract (Part 1): Articles 103–115"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Mehnat shartnomasi (2-qism): 116–128-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 19,
+     "ru": {
+      "title": "Трудовой договор (часть 2): статьи 116–128"
+     },
+     "en": {
+      "title": "Employment contract (Part 2): Articles 116–128"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Mehnat shartnomasi (3-qism): 129–141-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 18,
+     "ru": {
+      "title": "Трудовой договор (часть 3): статьи 129–141"
+     },
+     "en": {
+      "title": "Employment contract (Part 3): Articles 129–141"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Mehnat shartnomasi (4-qism): 142–154-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 18,
+     "ru": {
+      "title": "Трудовой договор (часть 4): статьи 142–154"
+     },
+     "en": {
+      "title": "Employment contract (Part 4): Articles 142–154"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Mehnat shartnomasi (5-qism): 155–167-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Трудовой договор (часть 5): статьи 155–167"
+     },
+     "en": {
+      "title": "Employment contract (Part 5): Articles 155–167"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Mehnat shartnomasi (6-qism): 168–180-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Трудовой договор (часть 6): статьи 168–180"
+     },
+     "en": {
+      "title": "Employment contract (Part 6): Articles 168–180"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Ish vaqti (1-qism): 181–190-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Рабочее время (часть 1): статьи 181–190"
+     },
+     "en": {
+      "title": "Working time (Part 1): Articles 181–190"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Ish vaqti (2-qism): 191–200-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Рабочее время (часть 2): статьи 191–200"
+     },
+     "en": {
+      "title": "Working time (Part 2): Articles 191–200"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Dam olish vaqti (1-qism): 201–214-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 19,
+     "ru": {
+      "title": "Время отдыха (часть 1): статьи 201–214"
+     },
+     "en": {
+      "title": "Rest time (Part 1): Articles 201–214"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Dam olish vaqti (2-qism): 215–228-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 20,
+     "ru": {
+      "title": "Время отдыха (часть 2): статьи 215–228"
+     },
+     "en": {
+      "title": "Rest time (Part 2): Articles 215–228"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Dam olish vaqti (3-qism): 229–242-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 20,
+     "ru": {
+      "title": "Время отдыха (часть 3): статьи 229–242"
+     },
+     "en": {
+      "title": "Rest time (Part 3): Articles 229–242"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Mehnatga haq to‘lash (1-qism): 243–252-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 11,
+     "ru": {
+      "title": "Оплата труда (часть 1): статьи 243–252"
+     },
+     "en": {
+      "title": "Remuneration of labour (Part 1): Articles 243–252"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Mehnatga haq to‘lash (2-qism): 253–261-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Оплата труда (часть 2): статьи 253–261"
+     },
+     "en": {
+      "title": "Remuneration of labour (Part 2): Articles 253–261"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Mehnatga haq to‘lash (3-qism): 262–271-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Оплата труда (часть 3): статьи 262–271"
+     },
+     "en": {
+      "title": "Remuneration of labour (Part 3): Articles 262–271"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Mehnatni normalashtirish: 272–278-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Нормирование труда: статьи 272–278"
+     },
+     "en": {
+      "title": "Labour rate setting: Articles 272–278"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Kafolatli to‘lovlar va kompensatsiya to‘lovlari: 279–294-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Гарантийные и компенсационные выплаты: статьи 279–294"
+     },
+     "en": {
+      "title": "Guarantee and compensation payments: Articles 279–294"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Mehnat intizomi (1-qism): 295–304-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 11,
+     "ru": {
+      "title": "Трудовая дисциплина (часть 1): статьи 295–304"
+     },
+     "en": {
+      "title": "Labour discipline (Part 1): Articles 295–304"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Mehnat intizomi (2-qism): 305–315-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Трудовая дисциплина (часть 2): статьи 305–315"
+     },
+     "en": {
+      "title": "Labour discipline (Part 2): Articles 305–315"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Mehnat shartnomasi taraflarining moddiy javobgarligi (1-qism): 316–327-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Материальная ответственность сторон трудового договора (часть 1): статьи 316–327"
+     },
+     "en": {
+      "title": "Financial liability of the parties to an employment contract (Part 1): Articles 316–327"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Mehnat shartnomasi taraflarining moddiy javobgarligi (2-qism): 328–338-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Материальная ответственность сторон трудового договора (часть 2): статьи 328–338"
+     },
+     "en": {
+      "title": "Financial liability of the parties to an employment contract (Part 2): Articles 328–338"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Mehnat shartnomasi taraflarining moddiy javobgarligi (3-qism): 339–350-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Материальная ответственность сторон трудового договора (часть 3): статьи 339–350"
+     },
+     "en": {
+      "title": "Financial liability of the parties to an employment contract (Part 3): Articles 339–350"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Mehnatni muhofaza qilish: 351–366-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 18,
+     "ru": {
+      "title": "Охрана труда: статьи 351–366"
+     },
+     "en": {
+      "title": "Occupational safety and health: Articles 351–366"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Umumiy qoidalar: 367–372-moddalar",
+     "section": "Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish",
+     "cards": 6,
+     "ru": {
+      "title": "Общие положения: статьи 367–372"
+     },
+     "en": {
+      "title": "General provisions: Articles 367–372"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Ishlab chiqarish ta’limi shartnomasi: 373–382-moddalar",
+     "section": "Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish",
+     "cards": 10,
+     "ru": {
+      "title": "Договор производственного обучения: статьи 373–382"
+     },
+     "en": {
+      "title": "On-the-job training contract: Articles 373–382"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Ishni ta’lim bilan birga olib boruvchi xodimlar uchun kafolatlar va kompensatsiyalar: 383–387-moddalar",
+     "section": "Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish",
+     "cards": 5,
+     "ru": {
+      "title": "Гарантии и компенсации работникам, совмещающим работу с обучением: статьи 383–387"
+     },
+     "en": {
+      "title": "Guarantees and compensation for employees combining work with study: Articles 383–387"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Umumiy qoidalar: 388–391-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 4,
+     "ru": {
+      "title": "Общие положения: статьи 388–391"
+     },
+     "en": {
+      "title": "General provisions: Articles 388–391"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Ijtimoiy va huquqiy jihatdan kuchli himoya qilinishga muhtoj shaxslarning mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (1-qism): 392–404-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 19,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, нуждающихся в усиленной социальной и правовой защите (часть 1): статьи 392–404"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons needing enhanced social and legal protection (Part 1): Articles 392–404"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Ijtimoiy va huquqiy jihatdan kuchli himoya qilinishga muhtoj shaxslarning mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (2-qism): 405–418-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 20,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, нуждающихся в усиленной социальной и правовой защите (часть 2): статьи 405–418"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons needing enhanced social and legal protection (Part 2): Articles 405–418"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Ijtimoiy va huquqiy jihatdan kuchli himoya qilinishga muhtoj shaxslarning mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (3-qism): 419–431-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 19,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, нуждающихся в усиленной социальной и правовой защите (часть 3): статьи 419–431"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons needing enhanced social and legal protection (Part 3): Articles 419–431"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Xodimning ish beruvchi bilan mehnatga oid aloqasi xususiyatiga va o‘z mehnat faoliyatini amalga oshirish joyiga bog‘liq holda mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (1-qism): 432–445-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 19,
+     "ru": {
+      "title": "Особенности правового регулирования труда в зависимости от характера трудовой связи работника с работодателем и места осуществления трудовой деятельности (часть 1): статьи 432–445"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour depending on the nature of the employee's relationship with the employer and the place of work (Part 1): Articles 432–445"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Xodimning ish beruvchi bilan mehnatga oid aloqasi xususiyatiga va o‘z mehnat faoliyatini amalga oshirish joyiga bog‘liq holda mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (2-qism): 446–458-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 17,
+     "ru": {
+      "title": "Особенности правового регулирования труда в зависимости от характера трудовой связи работника с работодателем и места осуществления трудовой деятельности (часть 2): статьи 446–458"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour depending on the nature of the employee's relationship with the employer and the place of work (Part 2): Articles 446–458"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Xodimning ish beruvchi bilan mehnatga oid aloqasi xususiyatiga va o‘z mehnat faoliyatini amalga oshirish joyiga bog‘liq holda mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (3-qism): 459–472-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 20,
+     "ru": {
+      "title": "Особенности правового регулирования труда в зависимости от характера трудовой связи работника с работодателем и места осуществления трудовой деятельности (часть 3): статьи 459–472"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour depending on the nature of the employee's relationship with the employer and the place of work (Part 3): Articles 459–472"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Xodimning mehnat sharoitlari bilan bog‘liq bo‘lgan mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari: 473–484-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 16,
+     "ru": {
+      "title": "Особенности правового регулирования труда, связанные с условиями труда работника: статьи 473–484"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour related to the employee's working conditions: Articles 473–484"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Xodim mehnatining xususiyati bilan bog‘liq bo‘lgan mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (1-qism): 485–494-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 16,
+     "ru": {
+      "title": "Особенности правового регулирования труда, связанные с характером труда работника (часть 1): статьи 485–494"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour related to the nature of the employee's work (Part 1): Articles 485–494"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Xodim mehnatining xususiyati bilan bog‘liq bo‘lgan mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (2-qism): 495–503-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 15,
+     "ru": {
+      "title": "Особенности правового регулирования труда, связанные с характером труда работника (часть 2): статьи 495–503"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour related to the nature of the employee's work (Part 2): Articles 495–503"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Mikrofirmalarda va ish beruvchi bo‘lgan jismoniy shaxslarda ishlovchi shaxslar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari: 504–520-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 23,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, работающих на микрофирмах и у работодателей — физических лиц: статьи 504–520"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons working in micro-firms and for employers who are natural persons: Articles 504–520"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari: 521–526-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 7,
+     "ru": {
+      "title": "Особенности правового регулирования труда иностранных граждан и лиц без гражданства: статьи 521–526"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of foreign citizens and stateless persons: Articles 521–526"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Umumiy qoidalar: 527–529-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 527–529"
+     },
+     "en": {
+      "title": "General provisions: Articles 527–529"
+     }
+    },
+    {
+     "id": 50,
+     "title": "Xodim tomonidan mehnat huquqlarini o‘zi himoya qilishi: 530–533-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 4,
+     "ru": {
+      "title": "Самозащита работником трудовых прав: статьи 530–533"
+     },
+     "en": {
+      "title": "Self-protection of labour rights by the employee: Articles 530–533"
+     }
+    },
+    {
+     "id": 51,
+     "title": "Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga hamda mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan nazorat va tekshiruv: 534–540-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 7,
+     "ru": {
+      "title": "Надзор и контроль за соблюдением законодательства о труде, иных правовых актов о труде и правил охраны труда: статьи 534–540"
+     },
+     "en": {
+      "title": "Supervision and control over compliance with labour legislation, other legal acts on labour and occupational safety rules: Articles 534–540"
+     }
+    },
+    {
+     "id": 52,
+     "title": "Mehnat nizolarini ko‘rib chiqish (1-qism): 541–553-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 17,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 1): статьи 541–553"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 1): Articles 541–553"
+     }
+    },
+    {
+     "id": 53,
+     "title": "Mehnat nizolarini ko‘rib chiqish (2-qism): 554–566-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 19,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 2): статьи 554–566"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 2): Articles 554–566"
+     }
+    },
+    {
+     "id": 54,
+     "title": "Mehnat nizolarini ko‘rib chiqish (3-qism): 567–580-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 17,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 3): статьи 567–580"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 3): Articles 567–580"
+     }
+    },
+    {
+     "id": 55,
+     "title": "Mehnat nizolarini ko‘rib chiqish (4-qism): 581–593-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 17,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 4): статьи 581–593"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 4): Articles 581–593"
+     }
+    }
+   ]
+  },
+  "pro-oila": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Asosiy qoidalar: 1–9-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 11,
+     "ru": {
+      "title": "Основные положения: статьи 1–9"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 1–9"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Oilaviy huquqlarni amalga oshirish va himoya qilish: 10–12-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 3,
+     "ru": {
+      "title": "Осуществление и защита семейных прав: статьи 10–12"
+     },
+     "en": {
+      "title": "Exercise and protection of family rights: Articles 10–12"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Nikoh tuzish tartibi va shartlari: 13–17-moddalar",
+     "section": "Nikoh",
+     "cards": 9,
+     "ru": {
+      "title": "Порядок и условия заключения брака: статьи 13–17"
+     },
+     "en": {
+      "title": "Procedure and conditions for entering into marriage: Articles 13–17"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Er-xotinning shaxsiy huquq va majburiyatlari: 18–22-moddalar",
+     "section": "Nikoh",
+     "cards": 5,
+     "ru": {
+      "title": "Личные права и обязанности супругов: статьи 18–22"
+     },
+     "en": {
+      "title": "Personal rights and duties of spouses: Articles 18–22"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Er va xotinning mulkiy huquq va majburiyatlari: 23–28-moddalar",
+     "section": "Nikoh",
+     "cards": 8,
+     "ru": {
+      "title": "Имущественные права и обязанности супругов: статьи 23–28"
+     },
+     "en": {
+      "title": "Property rights and duties of spouses: Articles 23–28"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Er va xotin mol-mulkining shartnomaviy tartibi: 29–36-moddalar",
+     "section": "Nikoh",
+     "cards": 8,
+     "ru": {
+      "title": "Договорный режим имущества супругов: статьи 29–36"
+     },
+     "en": {
+      "title": "Contractual regime of spouses' property: Articles 29–36"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Nikohning tugatilishi: 37–48-moddalar",
+     "section": "Nikoh",
+     "cards": 14,
+     "ru": {
+      "title": "Прекращение брака: статьи 37–48"
+     },
+     "en": {
+      "title": "Termination of marriage: Articles 37–48"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Nikohning haqiqiy emasligi: 49–56-moddalar",
+     "section": "Nikoh",
+     "cards": 10,
+     "ru": {
+      "title": "Недействительность брака: статьи 49–56"
+     },
+     "en": {
+      "title": "Invalidity of marriage: Articles 49–56"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Qarindoshlik, qayin-bo‘yinchilik va quda-andachilik: 57–59-moddalar",
+     "section": "Qon-qarindoshlik va bolalarning nasl-nasabini belgilash",
+     "cards": 3,
+     "ru": {
+      "title": "Родство, отношения с роднёй супруга и сватовство: статьи 57–59"
+     },
+     "en": {
+      "title": "Kinship, relations with a spouse's relatives and in-laws: Articles 57–59"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Bolalarning nasl-nasabini belgilash: 60–64-moddalar",
+     "section": "Qon-qarindoshlik va bolalarning nasl-nasabini belgilash",
+     "cards": 8,
+     "ru": {
+      "title": "Установление происхождения детей: статьи 60–64"
+     },
+     "en": {
+      "title": "Establishing the parentage of children: Articles 60–64"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Voyaga yetmagan bolalarning shaxsiy nomulkiy huquqlari: 65–70-moddalar",
+     "section": "Ota-ona hamda voyaga yetmagan bolalarning huquq va majburiyatlari",
+     "cards": 8,
+     "ru": {
+      "title": "Личные неимущественные права несовершеннолетних детей: статьи 65–70"
+     },
+     "en": {
+      "title": "Personal non-property rights of minor children: Articles 65–70"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Ota-onaning shaxsiy nomulkiy huquq va majburiyatlari (1-qism): 71–80-moddalar",
+     "section": "Ota-ona hamda voyaga yetmagan bolalarning huquq va majburiyatlari",
+     "cards": 13,
+     "ru": {
+      "title": "Личные неимущественные права и обязанности родителей (часть 1): статьи 71–80"
+     },
+     "en": {
+      "title": "Personal non-property rights and duties of parents (Part 1): Articles 71–80"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Ota-onaning shaxsiy nomulkiy huquq va majburiyatlari (2-qism): 81–89-moddalar",
+     "section": "Ota-ona hamda voyaga yetmagan bolalarning huquq va majburiyatlari",
+     "cards": 12,
+     "ru": {
+      "title": "Личные неимущественные права и обязанности родителей (часть 2): статьи 81–89"
+     },
+     "en": {
+      "title": "Personal non-property rights and duties of parents (Part 2): Articles 81–89"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Ota-ona hamda bolalarning mulkiy huquq va majburiyatlari: 90–95-moddalar",
+     "section": "Ota-ona hamda voyaga yetmagan bolalarning huquq va majburiyatlari",
+     "cards": 7,
+     "ru": {
+      "title": "Имущественные права и обязанности родителей и детей: статьи 90–95"
+     },
+     "en": {
+      "title": "Property rights and duties of parents and children: Articles 90–95"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Ota-ona hamda bolalarning aliment huquqi va majburiyatlari (1-qism): 96–105-moddalar",
+     "section": "Oila a’zolarining va boshqa shaxslarning aliment majburiyatlari",
+     "cards": 11,
+     "ru": {
+      "title": "Алиментные права и обязанности родителей и детей (часть 1): статьи 96–105"
+     },
+     "en": {
+      "title": "Maintenance rights and duties of parents and children (Part 1): Articles 96–105"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Ota-ona hamda bolalarning aliment huquqi va majburiyatlari (2-qism): 106–116-moddalar",
+     "section": "Oila a’zolarining va boshqa shaxslarning aliment majburiyatlari",
+     "cards": 11,
+     "ru": {
+      "title": "Алиментные права и обязанности родителей и детей (часть 2): статьи 106–116"
+     },
+     "en": {
+      "title": "Maintenance rights and duties of parents and children (Part 2): Articles 106–116"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Er-xotinlar va sobiq er-xotinlarning aliment majburiyatlari: 117–121-moddalar",
+     "section": "Oila a’zolarining va boshqa shaxslarning aliment majburiyatlari",
+     "cards": 5,
+     "ru": {
+      "title": "Алиментные обязательства супругов и бывших супругов: статьи 117–121"
+     },
+     "en": {
+      "title": "Maintenance obligations of spouses and former spouses: Articles 117–121"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Qarindoshlar va boshqa shaxslarning aliment majburiyatlari: 122–129-moddalar",
+     "section": "Oila a’zolarining va boshqa shaxslarning aliment majburiyatlari",
+     "cards": 9,
+     "ru": {
+      "title": "Алиментные обязательства родственников и других лиц: статьи 122–129"
+     },
+     "en": {
+      "title": "Maintenance obligations of relatives and other persons: Articles 122–129"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Aliment to‘lash to‘g‘risidagi kelishuv: 130–134-moddalar",
+     "section": "Oila a’zolarining va boshqa shaxslarning aliment majburiyatlari",
+     "cards": 5,
+     "ru": {
+      "title": "Соглашение об уплате алиментов: статьи 130–134"
+     },
+     "en": {
+      "title": "Agreement on the payment of maintenance: Articles 130–134"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Alimentlarni to‘lash va undirish tartibi: 135–147-moddalar",
+     "section": "Oila a’zolarining va boshqa shaxslarning aliment majburiyatlari",
+     "cards": 15,
+     "ru": {
+      "title": "Порядок уплаты и взыскания алиментов: статьи 135–147"
+     },
+     "en": {
+      "title": "Procedure for paying and recovering maintenance: Articles 135–147"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni aniqlash va muqobil joylashtirish: 148–150-moddalar",
+     "section": "Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirish shakllari",
+     "cards": 3,
+     "ru": {
+      "title": "Выявление и альтернативное устройство детей-сирот и детей, оставшихся без попечения родителей: статьи 148–150"
+     },
+     "en": {
+      "title": "Identification and alternative placement of orphans and children left without parental care: Articles 148–150"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Farzandlikka olish (1-qism): 151–160-moddalar",
+     "section": "Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirish shakllari",
+     "cards": 13,
+     "ru": {
+      "title": "Усыновление (удочерение) (часть 1): статьи 151–160"
+     },
+     "en": {
+      "title": "Adoption (Part 1): Articles 151–160"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Farzandlikka olish (2-qism): 161–172-moddalar",
+     "section": "Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirish shakllari",
+     "cards": 16,
+     "ru": {
+      "title": "Усыновление (удочерение) (часть 2): статьи 161–172"
+     },
+     "en": {
+      "title": "Adoption (Part 2): Articles 161–172"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Vasiylik va homiylik: 173–175-moddalar",
+     "section": "Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirish shakllari",
+     "cards": 3,
+     "ru": {
+      "title": "Опека и попечительство: статьи 173–175"
+     },
+     "en": {
+      "title": "Guardianship and trusteeship: Articles 173–175"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Bolalarni tutingan (foster) oilaga olish: 194–200-moddalar",
+     "section": "Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirish shakllari",
+     "cards": 8,
+     "ru": {
+      "title": "Приём детей в приёмную (фостерную) семью: статьи 194–200"
+     },
+     "en": {
+      "title": "Taking children into a foster family: Articles 194–200"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Umumiy qoidalar: 201–204-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 5,
+     "ru": {
+      "title": "Общие положения: статьи 201–204"
+     },
+     "en": {
+      "title": "General provisions: Articles 201–204"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Tug‘ilishni qayd etish: 205–211-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 8,
+     "ru": {
+      "title": "Регистрация рождения: статьи 205–211"
+     },
+     "en": {
+      "title": "Registration of birth: Articles 205–211"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Nikoh tuzilganligini qayd etish: 212–217-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 7,
+     "ru": {
+      "title": "Регистрация заключения брака: статьи 212–217"
+     },
+     "en": {
+      "title": "Registration of marriage: Articles 212–217"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Nikohdan ajralishni qayd etish: 218–222-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 6,
+     "ru": {
+      "title": "Регистрация расторжения брака: статьи 218–222"
+     },
+     "en": {
+      "title": "Registration of divorce: Articles 218–222"
+     }
+    },
+    {
+     "id": 30,
+     "title": "O‘limni qayd etish: 223–225-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 4,
+     "ru": {
+      "title": "Регистрация смерти: статьи 223–225"
+     },
+     "en": {
+      "title": "Registration of death: Articles 223–225"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Familiya, ism va ota ismini o‘zgartirish: 226–227-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 5,
+     "ru": {
+      "title": "Перемена фамилии, имени и отчества: статьи 226–227"
+     },
+     "en": {
+      "title": "Change of surname, first name and patronymic: Articles 226–227"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Dalolatnoma yozuvlariga o‘zgartirish, tuzatish va qo‘shimchalar kiritish: 228–229-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 4,
+     "ru": {
+      "title": "Внесение изменений, исправлений и дополнений в актовые записи: статьи 228–229"
+     },
+     "en": {
+      "title": "Changes, corrections and additions to civil status records: Articles 228–229"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Fuqarolik holati dalolatnomalari yozuvlarini tiklash va bekor qilish: 230–233-moddalar",
+     "section": "Fuqarolik holati dalolatnomalarini qayd etish",
+     "cards": 5,
+     "ru": {
+      "title": "Восстановление и аннулирование записей актов гражданского состояния: статьи 230–233"
+     },
+     "en": {
+      "title": "Restoration and annulment of civil status records: Articles 230–233"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar ishtirokidagi oilaviy munosabatlarni tartibga solish: 234–238-moddalar",
+     "section": "Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar ishtirokidagi oilaviy munosabatlarni tartibga solish",
+     "cards": 5,
+     "ru": {
+      "title": "Регулирование семейных отношений с участием иностранных граждан и лиц без гражданства: статьи 234–238"
+     },
+     "en": {
+      "title": "Regulation of family relations involving foreign citizens and stateless persons: Articles 234–238"
      }
     }
    ]

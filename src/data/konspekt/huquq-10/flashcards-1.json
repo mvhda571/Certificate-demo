@@ -1,0 +1,366 @@
+{
+ "1": [
+  [
+   "Umumjahon deklaratsiyasi qachon qabul qilingan?",
+   "1948-yil 10-dekabrda."
+  ],
+  [
+   "Deklaratsiyada nechta modda bor?",
+   "30 ta."
+  ],
+  [
+   "Inson huquqlari kimga tegishli?",
+   "Barcha insonlarga."
+  ]
+ ],
+ "2": [
+  [
+   "Huquqiy maqom nimalardan iborat?",
+   "Huquq, erkinlik va burchlardan."
+  ],
+  [
+   "Chet ellik saylovda ovoz bera oladimi?",
+   "Yo‘q."
+  ],
+  [
+   "Gender tenglik qaysi moddada?",
+   "58-moddada."
+  ]
+ ],
+ "3": [
+  [
+   "Mansabdor shaxs qonundan ustun bo‘la oladimi?",
+   "Yo‘q."
+  ],
+  [
+   "Jazoni og‘irlashtiruvchi qonun oldingi qilmishga qo‘llanadimi?",
+   "Yo‘q."
+  ],
+  [
+   "Sudning asosiy talabi?",
+   "Mustaqil va xolis bo‘lish."
+  ]
+ ],
+ "4": [
+  [
+   "Ijtimoiy ta’minot qaysi moddada?",
+   "46-moddada."
+  ],
+  [
+   "Manzilli yordam nima?",
+   "Aynan muhtoj shaxsga beriladigan yordam."
+  ],
+  [
+   "Ijtimoiy sug‘urta nima hisobidan shakllanadi?",
+   "Badallar hisobidan."
+  ]
+ ],
+ "5": [
+  [
+   "Milliy tizimning asosi nima?",
+   "Konstitutsiya."
+  ],
+  [
+   "Xalqaro normani ichki qonunga kiritish nima deyiladi?",
+   "Implementatsiya."
+  ],
+  [
+   "138-konvensiya nima haqida?",
+   "Ishga qabul qilishning eng kichik yoshi haqida."
+  ]
+ ],
+ "6": [
+  [
+   "Himoyaning eng muhim mexanizmi?",
+   "Sud."
+  ],
+  [
+   "Tadbirkorlar huquqini qaysi ombudsman himoya qiladi?",
+   "Biznes-ombudsman."
+  ],
+  [
+   "Ombudsman sud qarorini bekor qila oladimi?",
+   "Yo‘q."
+  ]
+ ],
+ "7": [
+  [
+   "Oila kodeksi qachon qabul qilingan?",
+   "1998-yil 30-aprelda."
+  ],
+  [
+   "Xalqaro oila kuni?",
+   "15-may."
+  ],
+  [
+   "Qaysi tushuncha kengroq: nikoh yoki oila?",
+   "Oila."
+  ]
+ ],
+ "8": [
+  [
+   "Nikoh qayerda ro‘yxatdan o‘tadi?",
+   "FHDY organida."
+  ],
+  [
+   "Sud yarashish uchun qancha muhlat berishi mumkin?",
+   "6 oygacha."
+  ],
+  [
+   "Diniy nikohning huquqiy kuchi bormi?",
+   "Yo‘q."
+  ]
+ ],
+ "9": [
+  [
+   "Meros olingan uy umumiy mulkmi?",
+   "Yo‘q, shaxsiy mulk."
+  ],
+  [
+   "Nikoh shartnomasi qanday tasdiqlanadi?",
+   "Notarial."
+  ],
+  [
+   "Er-xotin huquqlari qachondan boshlanadi?",
+   "Nikoh ro‘yxatdan o‘tgandan."
+  ]
+ ],
+ "10": [
+  [
+   "Bola necha yoshgacha?",
+   "18 yoshgacha."
+  ],
+  [
+   "Bola huquqlari konvensiyasi qachon qabul qilingan?",
+   "1989-yil 20-noyabrda."
+  ],
+  [
+   "Farzand muhtoj ota-onasini ta’minlashga majburmi?",
+   "Ha, voyaga yetgan va mehnatga layoqatli bo‘lsa."
+  ]
+ ],
+ "11": [
+  [
+   "Bir bola uchun qancha ulush?",
+   "1/4."
+  ],
+  [
+   "To‘rtta bola uchun-chi?",
+   "1/2."
+  ],
+  [
+   "Aliment kelishuvini kim tasdiqlaydi?",
+   "Notarius."
+  ]
+ ],
+ "12": [
+  [
+   "Fuqarolik kodeksi qachondan amalda?",
+   "1997-yil 1-martdan."
+  ],
+  [
+   "Vasiyatnoma qanday bitim?",
+   "Bir tomonlama."
+  ],
+  [
+   "Qo‘rqitib tuzilgan bitim haqiqiymi?",
+   "Uni sud haqiqiy emas deb topishi mumkin."
+  ]
+ ],
+ "13": [
+  [
+   "Fuqarolik huquqi subyektlari?",
+   "Jismoniy shaxs, yuridik shaxs, davlat."
+  ],
+  [
+   "5 yoshli bola bitim tuza oladimi?",
+   "Yo‘q."
+  ],
+  [
+   "Uy qanday mulk?",
+   "Ko‘chmas."
+  ]
+ ],
+ "14": [
+  [
+   "Mulkni sotish qaysi vakolat?",
+   "Tasarruf etish."
+  ],
+  [
+   "Ijarachi uyni sota oladimi?",
+   "Yo‘q."
+  ],
+  [
+   "Mualliflik qanday munosabat?",
+   "Shaxsiy nomulkiy."
+  ]
+ ],
+ "15": [
+  [
+   "Ko‘chmas mulk garovi nima deyiladi?",
+   "Ipoteka."
+  ],
+  [
+   "Kechikkan har kun uchun to‘lov?",
+   "Penya."
+  ],
+  [
+   "Oyna sindirildi. Majburiyat nimadan vujudga keldi?",
+   "Zarar yetkazishdan."
+  ]
+ ],
+ "16": [
+  [
+   "Taklifni qabul qilish nima deyiladi?",
+   "Aksept."
+  ],
+  [
+   "Uy qurib berish qaysi shartnoma?",
+   "Pudrat."
+  ],
+  [
+   "Mulkni tekinga berish shartnomasi?",
+   "Hadya."
+  ]
+ ],
+ "17": [
+  [
+   "Iste’molchi kim?",
+   "Shaxsiy ehtiyoji uchun xarid qiluvchi fuqaro."
+  ],
+  [
+   "Ma’naviy zarar miqdorini kim belgilaydi?",
+   "Sud."
+  ],
+  [
+   "Yaroqlilik muddati ko‘rsatilmagan oziq-ovqatni sotish mumkinmi?",
+   "Yo‘q."
+  ]
+ ],
+ "18": [
+  [
+   "Ixtiro nima bilan himoyalanadi?",
+   "Patent bilan."
+  ],
+  [
+   "Mualliflik nomini boshqaga sotish mumkinmi?",
+   "Yo‘q, shaxsiy huquq o‘tmaydi."
+  ],
+  [
+   "Obyektlar ro‘yxati qaysi moddada?",
+   "Fuqarolik kodeksi, 1031-modda."
+  ]
+ ],
+ "19": [
+  [
+   "Er yoki xotin nechanchi navbatda?",
+   "Birinchi."
+  ],
+  [
+   "Vasiyatnomani vakil tuzishi mumkinmi?",
+   "Yo‘q."
+  ],
+  [
+   "Bobo va buvi qaysi navbatda?",
+   "Ikkinchi."
+  ]
+ ],
+ "20": [
+  [
+   "Vestfaliya sulhi qaysi yilda?",
+   "1648-yilda."
+  ],
+  [
+   "Xalqaro hamjamiyat tashkilotmi?",
+   "Yo‘q."
+  ],
+  [
+   "Davlatning nechta belgisi sanaladi?",
+   "4 ta."
+  ]
+ ],
+ "21": [
+  [
+   "Xalqaro huquq rivojiga hissa qo‘shgan gollandiyalik olim?",
+   "Hugo Grotsiy."
+  ],
+  [
+   "Xalqaro shartnomalar huquqi haqidagi Vena konvensiyasi yili?",
+   "1969."
+  ],
+  [
+   "Diplomatlar daxlsizligi dastlab qaysi manbadan?",
+   "Xalqaro odatdan."
+  ]
+ ],
+ "22": [
+  [
+   "BMT kuni qachon?",
+   "24-oktabr."
+  ],
+  [
+   "BMTda nechta a’zo davlat bor?",
+   "193 ta."
+  ],
+  [
+   "Davlat qachon qonuniy kuch ishlata oladi?",
+   "O‘zini himoya qilganda yoki Xavfsizlik Kengashi qarori bilan."
+  ]
+ ],
+ "23": [
+  [
+   "Xavfsizlik Kengashida nechta a’zo bor?",
+   "15 ta."
+  ],
+  [
+   "Veto huquqi kimda?",
+   "Beshta doimiy a’zoda."
+  ],
+  [
+   "Xalqaro Sud qaysi shaharda?",
+   "Gaagada."
+  ]
+ ],
+ "24": [
+  [
+   "O‘zbekiston SHHTga qaysi yilda a’zo bo‘lgan?",
+   "2001-yilda."
+  ],
+  [
+   "Afg‘oniston bo‘yicha Toshkent konferensiyasi yili?",
+   "2018."
+  ],
+  [
+   "Tashqi siyosat Konstitutsiyaning qaysi moddalarida?",
+   "17 va 18-moddalarda."
+  ]
+ ],
+ "25": [
+  [
+   "O‘zbekistonda ikki fuqarolik tan olinadimi?",
+   "Yo‘q."
+  ],
+  [
+   "Fuqarolik huquqi umumjahon deklaratsiyasining qaysi moddasida?",
+   "15-moddasida."
+  ],
+  [
+   "Ota-ona fuqaroligiga qarab beriladigan tamoyil?",
+   "Qon huquqi."
+  ]
+ ],
+ "26": [
+  [
+   "Chet elliklar huquqi qaysi moddada?",
+   "24-moddada."
+  ],
+  [
+   "Chet elda ushlangan fuqaroga kim yordam beradi?",
+   "Konsullik."
+  ],
+  [
+   "Fuqaroni boshqa davlatga topshirish mumkinmi?",
+   "Yo‘q (23-modda)."
+  ]
+ ]
+}

@@ -3,12 +3,15 @@ import { useTranslation } from 'react-i18next'
 import { HiArrowLeft, HiArrowRight, HiBookOpen, HiCollection, HiLockClosed, HiPencilAlt } from 'react-icons/hi'
 import { DavriyJadval } from '../components/DavriyJadval'
 import { canOpenProTopic } from '../config/planLimits'
-import { findKonspektCourse, isPro, konspektCourses } from '../data/konspekt'
+import { findKonspektCourse, isPro, konspektCourses, localize } from '../data/konspekt'
 import { useUserStore } from '../store/useUserStore'
 import { getAccess } from '../utils/premium'
 import { HistoryProgram } from './HistoryGradePage'
 
-const FANS = [...new Set(Object.values(konspektCourses).filter(isPro).map(entry => entry.track))]
+const PRO = Object.values(konspektCourses).filter(isPro)
+const FANS = [...new Set(PRO.filter(entry => !entry.group).map(entry => entry.track))]
+// Huquq guruhi: har kitob alohida, to'plami yo'q — kartadan to'g'ridan-to'g'ri kitob ochiladi.
+const LAW = PRO.filter(entry => entry.group === 'huquq')
 const KINDS = [['kitob', 'book', HiBookOpen], ['toplam', 'collection', HiCollection]]
 const proCourse = (fan, kind) => findKonspektCourse(kind, fan, 'pro')
 // Butun kurs ochiqmi. Qulfli kursga ham kiriladi: 1-mavzusi hammaga ochiq, qolganini server yopadi.
@@ -26,7 +29,7 @@ function Hero({ eyebrow, title, children }) {
 }
 
 export function ProSubjectsPage() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const access = getAccess(useUserStore(state => state.profile))
   return <div className="space-y-7">
     <Hero eyebrow="Pro" title={t('pro.title')}>{t('pro.info')}</Hero>
@@ -36,6 +39,15 @@ export function ProSubjectsPage() {
       <ul className="mt-2 space-y-1 text-sm text-slate-500">{KINDS.map(([kind, label]) => <li key={kind} className="flex items-center gap-1.5">{t(`pro.${label}`)}: {t('pro.topics', { count: proCourse(fan, kind).course.topics.length })}{!isOpen(access, proCourse(fan, kind)) && <HiLockClosed role="img" aria-label={t('limits.withPro')} className="text-orange-500"/>}</li>)}</ul>
       <div className={footClass}>{t('pro.open')} <HiArrowRight className="transition group-hover:translate-x-1"/></div>
     </Link>)}</section>
+    <section><h2 className="text-2xl font-black">{t('pro.law')}</h2><p className="mt-2 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('pro.lawInfo')}</p>
+      <div className="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{LAW.map(course => { const entry = localize(course, i18n.language); const open = isOpen(access, entry); return <Link key={entry.key} to={`/pro/${entry.track}/${entry.grade}`} className={cardClass}>
+        <span className={iconClass}>{open ? <HiBookOpen className="h-6 w-6"/> : <HiLockClosed role="img" aria-label={t('limits.withPro')} className="h-6 w-6"/>}</span>
+        <p className="mt-5 text-xs font-bold uppercase tracking-widest text-orange-500">{t('pro.topics', { count: entry.course.topics.length })}</p>
+        <h3 className="mt-2 text-2xl font-black">{entry.title}</h3>
+        <p className="mt-2 min-h-10 text-sm text-slate-500">{entry.period}</p>
+        <div className={footClass}>{t(open ? 'konspekt.openLessons' : 'limits.firstTopic')} <HiArrowRight className="transition group-hover:translate-x-1"/></div>
+      </Link> })}</div>
+    </section>
   </div>
 }
 
@@ -68,6 +80,6 @@ export function ProCoursePage() {
       <div className="max-w-2xl"><h2 className="text-xl font-black">{t('pro.practice.title')}</h2><p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-300">{t('pro.practice.info')}</p></div>
       <Link to={`/pro/${fan}/mashq`} className="btn-primary bg-orange-500 hover:bg-orange-600"><HiPencilAlt/> {t('pro.practice.start')}</Link>
     </section>}
-    <HistoryProgram key={entry.key} grade={kind} entry={entry} backTo={`/pro/${fan}`} backLabel={t('pro.backToSubject')} eyebrow={`${t('pro.title')} · ${t(`pro.subjects.${fan}`)}`}/>
+    <HistoryProgram key={entry.key} grade={kind} entry={entry} backTo={entry.group ? '/pro' : `/pro/${fan}`} backLabel={t(entry.group ? 'pro.back' : 'pro.backToSubject')} eyebrow={`${t('pro.title')} · ${t(entry.group ? 'pro.law' : `pro.subjects.${fan}`)}`}/>
   </div>
 }

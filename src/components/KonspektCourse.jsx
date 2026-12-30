@@ -5,8 +5,15 @@ import { MathText } from './MathText'
 
 const STEPS = [['read', 'konspekt.stepRead', FiBookOpen], ['cards', 'konspekt.stepCards', FiLayers], ['quiz', 'konspekt.stepQuiz', FiEdit]]
 // Rangli blokda ko'rsatiladigan bo'limlar (o'zbekcha, ruscha va inglizcha konspektlar).
-const HIGHLIGHT_SECTIONS = ['Asosiy g‘oya', 'Eslab qolish hiylasi', 'Главная идея', 'Как запомнить', 'Main idea', 'Memory trick']
-const MNEMONIC_SECTIONS = ['Eslab qolish hiylasi', 'Как запомнить', 'Memory trick']
+const MAP_SECTIONS = ['Xotira xaritasi', 'Карта памяти', 'Memory map']
+const MNEMONIC_SECTIONS = ['Eslab qolish hiylasi', 'Как запомнить', 'Memory trick', ...MAP_SECTIONS]
+const HIGHLIGHT_SECTIONS = ['Asosiy g‘oya', 'Главная идея', 'Main idea', ...MNEMONIC_SECTIONS]
+const HIGHLIGHT_BOX = 'rounded-2xl border border-orange-200 bg-orange-50/60 p-5 dark:border-orange-500/20 dark:bg-orange-500/5'
+const headingClass = highlight => `mb-3 flex items-center gap-2 text-xs font-black uppercase tracking-[.2em] ${highlight ? 'text-orange-600 dark:text-orange-300' : 'text-slate-400'}`
+// Qonun kitoblarida modda ostidagi izoh: "> Izoh (qonun matni emas): ...".
+const NOTE = /^>\s*(Izoh \([^)]+\)):\s*(.+)$/
+// Matni o'zbekcha qoladigan rasmiy kitoblarda bizning sarlavhalarimiz interfeys tilida chiqadi.
+const HEADING_KEYS = { 'Asosiy g‘oya': 'main', 'Xotira xaritasi': 'map', 'Izoh (qonun matni emas)': 'note' }
 
 function Inline({ text }) {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) => part.startsWith('**') && part.endsWith('**')
@@ -14,7 +21,17 @@ function Inline({ text }) {
     : <Fragment key={index}><MathText text={part}/></Fragment>)
 }
 
-function MarkdownBlock({ body }) {
+function Heading({ text }) {
+  const { t } = useTranslation()
+  return HEADING_KEYS[text] ? t(`konspekt.headings.${HEADING_KEYS[text]}`) : text
+}
+
+// Xotira xaritasi telefonda: har qator alohida kartochka (sarlavha katak ustida), yonga surish kerak emas.
+function MapCards({ head, rows }) {
+  return <ul className="space-y-2.5 sm:hidden">{rows.map((row, rowIndex) => <li key={rowIndex} className="rounded-xl border border-orange-200 bg-white p-4 dark:border-orange-500/20 dark:bg-slate-900"><dl className="space-y-2">{row.map((cell, cellIndex) => <div key={cellIndex}><dt className="text-xs font-bold text-orange-800 dark:text-orange-200">{head[cellIndex]}</dt><dd className={`break-words leading-6 ${cellIndex === 0 ? 'text-lg font-extrabold text-slate-950 dark:text-white' : ''}`}><Inline text={cell}/></dd></div>)}</dl></li>)}</ul>
+}
+
+function MarkdownBlock({ body, isMap = false }) {
   const lines = body.split('\n')
   const blocks = []
   for (let index = 0; index < lines.length; index += 1) {
@@ -26,7 +43,8 @@ function MarkdownBlock({ body }) {
       index -= 1
       const cells = rows.filter(row => !/^\|\s*-/.test(row)).map(row => row.slice(1, -1).split('|').map(cell => cell.trim()))
       const [head, ...rest] = cells
-      blocks.push(<div key={index} className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700"><table className="w-full text-left text-sm"><thead className="bg-orange-50 text-orange-800 dark:bg-orange-500/10 dark:text-orange-200"><tr>{head.map((cell, cellIndex) => <th key={cellIndex} className="px-4 py-2.5 font-bold">{cell}</th>)}</tr></thead><tbody>{rest.map((row, rowIndex) => <tr key={rowIndex} className="border-t border-slate-100 dark:border-slate-800">{row.map((cell, cellIndex) => <td key={cellIndex} className="px-4 py-2.5 align-top"><Inline text={cell}/></td>)}</tr>)}</tbody></table></div>)
+      if (isMap) blocks.push(<MapCards key={`cards-${index}`} head={head} rows={rest}/>)
+      blocks.push(<div key={index} className={`overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700 ${isMap ? 'hidden sm:block' : ''}`}><table className="w-full text-left text-sm"><thead className="bg-orange-50 text-orange-800 dark:bg-orange-500/10 dark:text-orange-200"><tr>{head.map((cell, cellIndex) => <th key={cellIndex} className="px-4 py-2.5 font-bold">{cell}</th>)}</tr></thead><tbody>{rest.map((row, rowIndex) => <tr key={rowIndex} className="border-t border-slate-100 dark:border-slate-800">{row.map((cell, cellIndex) => <td key={cellIndex} className="px-4 py-2.5 align-top"><Inline text={cell}/></td>)}</tr>)}</tbody></table></div>)
     } else if (/^(-|\d+\.)\s/.test(line)) {
       const items = []
       const ordered = /^\d+\./.test(line)
@@ -34,6 +52,9 @@ function MarkdownBlock({ body }) {
       index -= 1
       const List = ordered ? 'ol' : 'ul'
       blocks.push(<List key={index} className={`space-y-2 pl-5 ${ordered ? 'list-decimal' : 'list-disc'} marker:text-orange-500`}>{items.map((item, itemIndex) => <li key={itemIndex}><Inline text={item}/></li>)}</List>)
+    } else if (NOTE.test(line)) {
+      const [, title, text] = line.match(NOTE)
+      blocks.push(<aside key={index} className={HIGHLIGHT_BOX}><p className={headingClass(true)}><FiBulb className="h-4 w-4"/><Heading text={title}/></p><p><Inline text={text}/></p></aside>)
     } else if (line.startsWith('>')) {
       blocks.push(<blockquote key={index} className="rounded-r-xl border-l-4 border-orange-400 bg-orange-50/60 px-4 py-2.5 italic text-slate-700 dark:bg-orange-500/10 dark:text-slate-200"><Inline text={line.replace(/^>\s*/, '')}/></blockquote>)
     } else {
@@ -46,9 +67,9 @@ function MarkdownBlock({ body }) {
 function TopicText({ topic }) {
   return <div className="space-y-7">{topic.sections.map(section => {
     const highlight = HIGHLIGHT_SECTIONS.includes(section.heading)
-    return <section key={section.heading} className={highlight ? 'rounded-2xl border border-orange-200 bg-orange-50/60 p-5 dark:border-orange-500/20 dark:bg-orange-500/5' : ''}>
-      <h3 className={`mb-3 flex items-center gap-2 text-xs font-black uppercase tracking-[.2em] ${highlight ? 'text-orange-600 dark:text-orange-300' : 'text-slate-400'}`}>{MNEMONIC_SECTIONS.includes(section.heading) && <FiBulb className="h-4 w-4"/>}{section.heading}</h3>
-      <MarkdownBlock body={section.body}/>
+    return <section key={section.heading} className={highlight ? HIGHLIGHT_BOX : ''}>
+      <h3 className={headingClass(highlight)}>{MNEMONIC_SECTIONS.includes(section.heading) && <FiBulb className="h-4 w-4"/>}<Heading text={section.heading}/></h3>
+      <MarkdownBlock body={section.body} isMap={MAP_SECTIONS.includes(section.heading)}/>
     </section>
   })}</div>
 }

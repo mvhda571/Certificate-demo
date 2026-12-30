@@ -53,6 +53,8 @@ const PhysicsLabListPage = lazyPage(() => import('./pages/PhysicsLabListPage'), 
 const PhysicsLabPage = lazyPage(() => import('./pages/PhysicsLabPage'), 'PhysicsLabPage')
 const ChemistryGradesPage = lazyPage(() => import('./pages/PhysicsPage'), 'ChemistryGradesPage')
 const ChemistryGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'ChemistryGradePage')
+const LawGradesPage = lazyPage(() => import('./pages/PhysicsPage'), 'LawGradesPage')
+const LawGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'LawGradePage')
 const BiologyLabListPage = lazyPage(() => import('./pages/BiologyLabListPage'), 'BiologyLabListPage')
 const BiologyLabPage = lazyPage(() => import('./pages/BiologyLabPage'), 'BiologyLabPage')
 
@@ -212,6 +214,8 @@ function App() {
                   <Route path="/subjects/matematika/grades" element={<MathGradesPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId" element={<MathTrackPage />} />
                   <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
+                  <Route path="/subjects/huquq" element={<LawGradesPage />} />
+                  <Route path="/subjects/huquq/grade/:gradeId" element={<LawGradePage />} />
                   <Route path="/subjects/kimyo" element={<ChemistryGradesPage />} />
                   <Route path="/subjects/kimyo/grade/:gradeId" element={<ChemistryGradePage />} />
                   <Route path="/subjects/kimyo/laboratoriya" element={<ChemistryLabListPage />} />

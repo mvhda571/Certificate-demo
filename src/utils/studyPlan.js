@@ -9,7 +9,7 @@ function coursesOf(subject, grade, lang) {
   if (subject === 'matematika') return MATH.map(([track, ...names]) => ({ entry: findKonspektCourse(grade, track, subject), track: names[Math.max(0, LANGUAGE.indexOf(lang))], to: `/subjects/matematika/grade/${grade}/${track}` }))
   if (subject === 'tarix') return (historyTracks[grade] || []).map(item => ({ entry: findKonspektCourse(grade, item.id), track: localize(item, lang).title, to: `/subjects/tarix/grade/${grade}/${item.id}` }))
   if (subject === 'ona-tili-adabiyot') return ['ona-tili', 'adabiyot'].map(section => { const entry = findKonspektCourse(grade, null, section); return { entry, track: localize(entry, lang)?.title, to: `/subjects/ona-tili-adabiyot/grade/${grade}/${section}` } })
-  if (['fizika', 'biologiya', 'kimyo'].includes(subject)) return [{ entry: findKonspektCourse(grade, null, subject), to: `/subjects/${subject}/grade/${grade}` }]
+  if (['fizika', 'biologiya', 'kimyo', 'huquq'].includes(subject)) return [{ entry: findKonspektCourse(grade, null, subject), to: `/subjects/${subject}/grade/${grade}` }]
   return []
 }
 

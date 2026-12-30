@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "Jinoyat-protsessual kodeksining 192-moddasi nima haqida?",
+   "o": [
+    "Taftish natijalari to‘g‘risidagi dalolatnoma",
+    "Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish",
+    "Namuna olish to‘g‘risidagi qaror yoki ajrim",
+    "Namuna olishda majburlov chegarasi"
+   ],
+   "a": 3,
+   "e": "192-modda: Namuna olishda majburlov chegarasi.",
+   "t": 26
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Xatlash iltimosnomasini tergov sudyasi 48 soatda ko‘radi”?",
+   "o": [
+    "Pochta-telegraf jo‘natmalarini xatlab qo‘yish",
+    "Ekspertiza tayinlash va o‘tkazishning shartligi",
+    "Pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish",
+    "Sud ajrimi"
+   ],
+   "a": 2,
+   "e": "Jinoyat-protsessual kodeksi, 166¹-modda. Pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish.",
+   "t": 22
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Himoyachi yoki vakil shu ishda ilgari sudya, tergovchi, guvoh kabi qatnashgan yoki qarama-qarshi manfaatni himoya qilgan bo‘lsa, qatnashmaydi”?",
+   "o": [
+    "Mutaxassis",
+    "Isbot qilish jarayonida fuqarolar, korxonalar, muassasalar va tashkilotlarning huquq va qonuniy manfaatlarini qo‘riqlash",
+    "Dalillarning turlari",
+    "Himoyachining, jabrlanuvchi, fuqaroviy da’vogar yoki fuqaroviy javobgar vakilining ishda ishtirok etishiga monelik qiladigan holatlar"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 79-modda. Himoyachining, jabrlanuvchi, fuqaroviy da’vogar yoki fuqaroviy javobgar vakilining ishda ishtirok etishiga monelik qiladigan holatlar.",
+   "t": 8
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 201¹-moddasi nima haqida?",
+   "o": [
+    "Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish",
+    "Namuna olinishi mumkin bo‘lgan shaxslar",
+    "Elektron ma’lumotlar",
+    "Tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsiga, surishtiruvchiga, tergovchiga, prokurorga yoki sudga elektron ma’lumotlarni o‘z tashabbusi bilan taqdim etish"
+   ],
+   "a": 3,
+   "e": "201¹-modda: Tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsiga, surishtiruvchiga, tergovchiga, prokurorga yoki sudga elektron ma’lumotlarni o‘z tashabbusi bilan taqdim etish.",
+   "t": 27
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Aybi qonuniy tartibda isbotlanib, sud hukmi kuchga kirmaguncha odam aybsiz. Shubha uning foydasiga”?",
+   "o": [
+    "Aybsizlik prezumpsiyasi",
+    "Sudyalar va xalq maslahatchilari",
+    "Gumon qilinuvchi, ayblanuvchi va sudlanuvchini himoyalanish huquqi bilan ta’minlash",
+    "Jinoyat ishlarini yuritishda jamoatchilikning ishtiroki"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 23-modda. Aybsizlik prezumpsiyasi.",
+   "t": 2
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Namuna — odam, narsa yoki moddaning xususiyatini ko‘rsatadigan qism: qon, barmoq izi, yozuv”?",
+   "o": [
+    "Namuna olishda majburlov chegarasi",
+    "Namunalar olishda shaxs huquqlarining himoya qilinishi",
+    "Tadbirkorlik subyektlarini taftishdan o‘tkazish shartlari",
+    "Namunalarning turlari va ularni olish usullari"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 188-modda. Namunalarning turlari va ularni olish usullari.",
+   "t": 26
+  },
+  {
+   "q": "“Hodisa sodir bo‘lgan joyni ko‘zdan kechirish” qaysi moddada belgilangan?",
+   "o": [
+    "148-modda",
+    "143-modda",
+    "137-modda",
+    "129-modda"
+   ],
+   "a": 2,
+   "e": "Jinoyat-protsessual kodeksi, 137-modda.",
+   "t": 18
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 53-moddasi nima haqida?",
+   "o": [
+    "Jamoat ayblovchisining huquq va majburiyatlari",
+    "Himoyachining huquq va majburiyatlari",
+    "Gumon qilinuvchining huquq va majburiyatlari",
+    "Qonuniy vakilning huquq va majburiyatlari"
+   ],
+   "a": 1,
+   "e": "53-modda: Himoyachining huquq va majburiyatlari.",
+   "t": 5
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (245-modda): Qamoqda saqlab turishning yoki uy qamog‘ining qonun normalarida belgilangan _____ oylik muddatini:",
+   "o": [
+    "ikki",
+    "olti",
+    "uch",
+    "to‘rt"
+   ],
+   "a": 2,
+   "e": "Qamoqda saqlab turishning yoki uy qamog‘ining qonun normalarida belgilangan uch oylik muddatini:",
+   "t": 32
+  },
+  {
+   "q": "“Ehtiyot chorasini tanlashda e’tiborga olinadigan holatlar” qaysi moddada belgilangan?",
+   "o": [
+    "248-modda",
+    "238-modda",
+    "224-modda",
+    "247-modda"
+   ],
+   "a": 1,
+   "e": "Jinoyat-protsessual kodeksi, 238-modda.",
+   "t": 31
+  },
+  {
+   "q": "“Ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish to‘g‘risidagi ajrimni ijro etish” qaysi moddada belgilangan?",
+   "o": [
+    "259-modda",
+    "272-modda",
+    "271-modda",
+    "257-modda"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 259-modda.",
+   "t": 35
+  },
+  {
+   "q": "“Jinoyat ishini qo‘zg‘atishning muqarrarligi” qaysi moddada belgilangan?",
+   "o": [
+    "16-modda",
+    "13-modda",
+    "17-modda",
+    "15-modda"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 15-modda.",
+   "t": 2
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 179-moddasi nima haqida?",
+   "o": [
+    "Ekspertiza tayinlash va o‘tkazishning shartligi",
+    "Gumon qilinuvchi, ayblanuvchi, sudlanuvchining ekspertiza tayinlash va o‘tkazishdagi huquqlari",
+    "Taftish o‘tkazish tartibi",
+    "Ekspert xulosasini baholash"
+   ],
+   "a": 1,
+   "e": "179-modda: Gumon qilinuvchi, ayblanuvchi, sudlanuvchining ekspertiza tayinlash va o‘tkazishdagi huquqlari.",
+   "t": 24
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 131-moddasi nima haqida?",
+   "o": [
+    "Narsalarni, hujjatlarni va elektron ma’lumotlarni ko‘zdan kechirish",
+    "Tanib olish uchun ko‘rsatish holatini mustahkamlash",
+    "Tanib olish uchun ko‘rsatish asoslari",
+    "Ko‘zdan kechirish uchun asoslar"
+   ],
+   "a": 1,
+   "e": "131-modda: Tanib olish uchun ko‘rsatish holatini mustahkamlash.",
+   "t": 16
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Topshirilgan narsa va hujjat haqida bayonnoma tuziladi”?",
+   "o": [
+    "Hujjatlarni ularning egasi bo‘lmish shaxslar tashabbusi bilan surishtiruvchi, tergovchi yoki sudga taqdim qilish",
+    "Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish",
+    "Narsalarni, hujjatlarni va elektron ma’lumotlarni taqdim etish bayonnomasi",
+    "Ashyoviy, yozma va raqamli dalillarni olish usullari"
+   ],
+   "a": 2,
+   "e": "Jinoyat-protsessual kodeksi, 202-modda. Narsalarni, hujjatlarni va elektron ma’lumotlarni taqdim etish bayonnomasi.",
+   "t": 27
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 190-moddasi nima haqida?",
+   "o": [
+    "Qo‘shimcha yoki qayta taftish",
+    "Namuna olinishi mumkin bo‘lgan shaxslar",
+    "Shifokor yoki boshqa mutaxassis tomonidan namunalar olish tartibi",
+    "Hujjatlarni ularning egasi bo‘lmish shaxslar tashabbusi bilan surishtiruvchi, tergovchi yoki sudga taqdim qilish"
+   ],
+   "a": 1,
+   "e": "190-modda: Namuna olinishi mumkin bo‘lgan shaxslar.",
+   "t": 26
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Tergov sudyasi tergov paytida qamoq, tintuv, telefonni eshitish kabi masalalarni hal qiladi va huquqlarga rioyani nazorat qiladi”?",
+   "o": [
+    "Tergov sudyasining vakolatlari",
+    "Tergovchi",
+    "Dalillarni bevosita va og‘zaki usulda tekshirish",
+    "Tergovga qadar tekshiruvni amalga oshiruvchi organ boshlig‘ining va uning mansabdor shaxsining vakolatlari"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 31¹-modda. Tergov sudyasining vakolatlari.",
+   "t": 3
+  },
+  {
+   "q": "“Surishtiruvchi, tergovchi yoki sud tomonidan namunalar olish tartibi” qaysi moddada belgilangan?",
+   "o": [
+    "193-modda",
+    "187⁹-modda",
+    "203¹-modda",
+    "204-modda"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 193-modda.",
+   "t": 26
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Bayonnomada topilgan narsaning joyi, soni, belgisi yoziladi”?",
+   "o": [
+    "Olib qo‘yish yoki tintuv bayonnomasi",
+    "Eksperiment bayonnomasi",
+    "Olib qo‘yish uchun asoslar",
+    "Tintuv o‘tkazish uchun asoslar"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 163-modda. Olib qo‘yish yoki tintuv bayonnomasi.",
+   "t": 22
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 130-moddasi nima haqida?",
+   "o": [
+    "Tanib olish uchun ko‘rsatish chog‘ida tanib oluvchining ko‘rsatuvi",
+    "Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish tartibi",
+    "Yuzlashtirish chog‘ida ilgarigi ko‘rsatuvlarni o‘qib eshittirish",
+    "Tanib olish uchun ko‘rsatish holatini mustahkamlash"
+   ],
+   "a": 0,
+   "e": "130-modda: Tanib olish uchun ko‘rsatish chog‘ida tanib oluvchining ko‘rsatuvi.",
+   "t": 16
+  }
+ ],
+ "final": [
+  {
+   "q": "Jinoyat-protsessual kodeksining 121⁵-moddasi nima haqida?",
+   "o": [
+    "Guvoh yoki jabrlanuvchi tariqasida faqat o‘z roziligi bilan so‘roq qilinishi mumkin bo‘lgan shaxslar",
+    "Guvoh va jabrlanuvchini protsessual majburiyatlarni buzganlik uchun javobgarlik to‘g‘risida ogohlantirish",
+    "Ko‘rsatuvlari oldindan mustahkamlab qo‘yilgan shaxsni qayta so‘roq qilish uchun asoslar",
+    "Tanib olish uchun ko‘rsatish holatini mustahkamlash"
+   ],
+   "a": 2,
+   "e": "121⁵-modda: Ko‘rsatuvlari oldindan mustahkamlab qo‘yilgan shaxsni qayta so‘roq qilish uchun asoslar.",
+   "t": 14
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Sud ajrimida amnistiyani qo‘llash yoki rad etish yoziladi”?",
+   "o": [
+    "Protsessual harakatlarni bajarish to‘g‘risidagi so‘rovni O‘zbekiston Respublikasi hududida ijro etish",
+    "Aybga iqrorlik to‘g‘risidagi kelishuvning mazmuni",
+    "Sudning ajrimi",
+    "Aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha sud hukmini chiqarish"
+   ],
+   "a": 2,
+   "e": "Jinoyat-protsessual kodeksi, 591-modda. Sudning ajrimi.",
+   "t": 82
+  },
+  {
+   "q": "“Tanib olish uchun ko‘rsatish asoslari” qaysi moddada belgilangan?",
+   "o": [
+    "124-modda",
+    "128-modda",
+    "125-modda",
+    "127-modda"
+   ],
+   "a": 2,
+   "e": "Jinoyat-protsessual kodeksi, 125-modda.",
+   "t": 16
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Ishni sudya va xalq maslahatchilari ko‘radi”?",
+   "o": [
+    "Sudda ishlarni yuritishda tortishuv",
+    "Prokurorning vakolatlari",
+    "Tergov sudyasining vakolatlari",
+    "Sudyalar va xalq maslahatchilari"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 30-modda. Sudyalar va xalq maslahatchilari.",
+   "t": 3
+  },
+  {
+   "q": "“Davlat sirlarini qo‘riqlash” qaysi moddada belgilangan?",
+   "o": [
+    "89-modda",
+    "94-modda",
+    "96-modda",
+    "87-modda"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 89-modda.",
+   "t": 10
+  },
+  {
+   "q": "“Sud majlisiga chaqirish” qaysi moddada belgilangan?",
+   "o": [
+    "405⁶-modda",
+    "403-modda",
+    "402¹-modda",
+    "396-modda"
+   ],
+   "a": 1,
+   "e": "Jinoyat-protsessual kodeksi, 403-modda.",
+   "t": 56
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Sudya, prokuror, tergovchi jabrlanuvchi, guvoh, qarindosh yoki manfaatdor bo‘lsa, ishda qatnasholmaydi”?",
+   "o": [
+    "Ekspertning huquq va majburiyatlari",
+    "Sudyaning, prokurorning, tergovchining, surishtiruvchining, tergovga qadar tekshiruvni amalga oshiruvchi organ mansabdor shaxsining va sud majlisi kotibining ishda ishtirok etishiga monelik qiladigan holatlar",
+    "Jabrlanuvchilarga va ularning vakillariga, guvohlarga, ekspertlarga, mutaxassislarga, tarjimonlarga va xolislarga ularning sarf-xarajatlarini to‘lash",
+    "Isbot qilish"
+   ],
+   "a": 1,
+   "e": "Jinoyat-protsessual kodeksi, 76-modda. Sudyaning, prokurorning, tergovchining, surishtiruvchining, tergovga qadar tekshiruvni amalga oshiruvchi organ mansabdor shaxsining va sud majlisi kotibining ishda ishtirok etishiga monelik qiladigan holatlar.",
+   "t": 8
+  },
+  {
+   "q": "“Jamoat himoyachisining huquq va majburiyatlari” qaysi moddada belgilangan?",
+   "o": [
+    "43-modda",
+    "44-modda",
+    "56-modda",
+    "47-modda"
+   ],
+   "a": 1,
+   "e": "Jinoyat-protsessual kodeksi, 44-modda.",
+   "t": 4
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (267-modda): Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi iltimosnoma yopiq sud majlisida, materiallar kelib tushgan paytdan e’tiboran _____ soat ichida ko‘rib chiqiladi.",
+   "o": [
+    "qirq sakkiz",
+    "o‘ttiz olti",
+    "yetmish ikki",
+    "to‘qson olti"
+   ],
+   "a": 0,
+   "e": "Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi iltimosnoma yopiq sud majlisida, materiallar kelib tushgan paytdan e’tiboran qirq sakkiz soat ichida ko‘rib chiqiladi.",
+   "t": 37
+  },
+  {
+   "q": "“Hukm chiqarish bilan bir vaqtda sud tomonidan hal qilinadigan boshqa masalalar” qaysi moddada belgilangan?",
+   "o": [
+    "468-modda",
+    "486-modda",
+    "474-modda",
+    "476-modda"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 476-modda.",
+   "t": 64
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (586³-modda): Surishtiruvchi, tergovchi aybga iqrorlik to‘g‘risida kelishuv tuzish to‘g‘risidagi iltimosnomani olgan paytdan e’tiboran _____ soat ichida jinoyat ishi materiallarini kelishuv tuzish masalasini hal qilish uchun prokurorga yuboradi.",
+   "o": [
+    "o‘ttiz olti",
+    "yigirma to‘rt",
+    "qirq sakkiz",
+    "o‘n"
+   ],
+   "a": 1,
+   "e": "Surishtiruvchi, tergovchi aybga iqrorlik to‘g‘risida kelishuv tuzish to‘g‘risidagi iltimosnomani olgan paytdan e’tiboran yigirma to‘rt soat ichida jinoyat ishi materiallarini kelishuv tuzish masalasini hal qilish uchun prokurorga yuboradi.",
+   "t": 81
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (381⁷-modda): Ushbu moddaning birinchi qismida belgilangan surishtiruv muddati prokuror tomonidan _____ kungacha uzaytirilishi mumkin.",
+   "o": [
+    "yigirma",
+    "o‘ttiz",
+    "o‘n besh",
+    "yigirma besh"
+   ],
+   "a": 0,
+   "e": "Ushbu moddaning birinchi qismida belgilangan surishtiruv muddati prokuror tomonidan yigirma kungacha uzaytirilishi mumkin.",
+   "t": 53
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (290¹-modda): Mol-mulkni xatlash to‘g‘risidagi iltimosnoma materiallar kelib tushgan paytdan e’tiboran _____ soatdan kechiktirmay yopiq sud majlisida ko‘rib chiqiladi.",
+   "o": [
+    "olti",
+    "o‘n ikki",
+    "sakkiz",
+    "o‘n"
+   ],
+   "a": 2,
+   "e": "Mol-mulkni xatlash to‘g‘risidagi iltimosnoma materiallar kelib tushgan paytdan e’tiboran sakkiz soatdan kechiktirmay yopiq sud majlisida ko‘rib chiqiladi.",
+   "t": 41
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (405¹⁰-modda): Jinoyat ishini tugatish to‘g‘risidagi ajrimning ko‘chirma nusxasi ajrim chiqarilgan kundan e’tiboran _____ sutka ichida prokurorga yuboriladi, o‘ziga nisbatan ish tugatilgan shaxsga va jabrlanuvchiga topshiriladi.",
+   "o": [
+    "besh",
+    "uch",
+    "o‘n",
+    "ikki"
+   ],
+   "a": 0,
+   "e": "Jinoyat ishini tugatish to‘g‘risidagi ajrimning ko‘chirma nusxasi ajrim chiqarilgan kundan e’tiboran besh sutka ichida prokurorga yuboriladi, o‘ziga nisbatan ish tugatilgan shaxsga va jabrlanuvchiga topshiriladi.",
+   "t": 57
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (158³-modda): Apellyatsiya shikoyati (protesti) ajrimni chiqargan sud orqali beriladi, mazkur sud _____ soat ichida ularni materiallar bilan birga apellyatsiya instansiyasi sudiga yuborishi shart.",
+   "o": [
+    "o‘ttiz olti",
+    "o‘n",
+    "o‘n ikki",
+    "yigirma to‘rt"
+   ],
+   "a": 3,
+   "e": "Apellyatsiya shikoyati (protesti) ajrimni chiqargan sud orqali beriladi, mazkur sud yigirma to‘rt soat ichida ularni materiallar bilan birga apellyatsiya instansiyasi sudiga yuborishi shart.",
+   "t": 22
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (605-modda): O‘ziga nisbatan ushlab berish to‘g‘risidagi masala ko‘rilayotgan shaxsni qamoqda saqlab turish muddati ko‘pi bilan _____ oyni tashkil etadi.",
+   "o": [
+    "olti",
+    "uch",
+    "bir",
+    "ikki"
+   ],
+   "a": 1,
+   "e": "O‘ziga nisbatan ushlab berish to‘g‘risidagi masala ko‘rilayotgan shaxsni qamoqda saqlab turish muddati ko‘pi bilan uch oyni tashkil etadi.",
+   "t": 84
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Prokuror jinoyat bo‘lganmi, dalil yetarlimi, modda to‘g‘rimi, huquqlar ta’minlanganmi — shuni tekshiradi”?",
+   "o": [
+    "Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokuror hal etishi lozim bo‘lgan masalalar",
+    "Jinoyat ishining prokurorga yuborilishi",
+    "Surishtiruvni to‘xtatish",
+    "Jinoyat ishining sudlovga tegishliligiga ko‘ra o‘tkazilishi"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 384-modda. Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokuror hal etishi lozim bo‘lgan masalalar.",
+   "t": 54
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Yuqori sud holatlar to‘liq aniqlanganmi va qonun to‘g‘ri qo‘llanganmi — tekshiradi”?",
+   "o": [
+    "Hukm chiqarish bilan bir vaqtda sud tomonidan hal qilinadigan boshqa masalalar",
+    "Sudlanuvchini qamoqdan yoki uy qamog‘idan ozod qilish",
+    "Jinoyat ishini apellyatsiya, kassatsiya, taftish tartibida ko‘rish doirasi",
+    "Yuqori instansiya sudi muhokamasining predmeti"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 482-modda. Yuqori instansiya sudi muhokamasining predmeti.",
+   "t": 65
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Oliy sud Rayosati ishni Oliy sud raisi yoki Bosh prokuror protesti bilan takroran ko‘radi”?",
+   "o": [
+    "Jinoyat ishini taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining hukmi, ajrimi",
+    "Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish to‘g‘risidagi arizalarni, xabarlarni prokuror tomonidan ko‘rib chiqish",
+    "Yangi ochilgan holatlar tufayli qayta boshlangan jinoyat ishi bo‘yicha ish yuritish",
+    "Ishni O‘zbekiston Respublikasi Oliy sudining Rayosatida taftish tartibida takroran ko‘rish"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 521²¹-modda. Ishni O‘zbekiston Respublikasi Oliy sudining Rayosatida taftish tartibida takroran ko‘rish.",
+   "t": 73
+  },
+  {
+   "q": "“Jinoyat ishi bo‘yicha dastlabki eshituvni o‘tkazish muddatlari” qaysi moddada belgilangan?",
+   "o": [
+    "406-modda",
+    "405⁵-modda",
+    "402-modda",
+    "405¹⁵-modda"
+   ],
+   "a": 1,
+   "e": "Jinoyat-protsessual kodeksi, 405⁵-modda.",
+   "t": 57
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Ijrodagi pul undirish masalalari fuqarolik protsessual va ijro qonunlari bilan hal qilinadi”?",
+   "o": [
+    "Mahkumni tergov hibsxonasida saqlab turish",
+    "Immunitetga ega bo‘lgan shaxslar",
+    "Xizmat bo‘yicha cheklash, intizomiy qismda saqlash vaqtini hisobga kiritish to‘g‘risidagi iltimosnomalarni ko‘rib chiqish",
+    "Hukmlar, ajrimlar va qarorlarni ijro etishda fuqaroviy da’vo hamda boshqa mulkiy undiruvlarga oid qismi bo‘yicha yuzaga keladigan masalalarni hal etish"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 539¹-modda. Hukmlar, ajrimlar va qarorlarni ijro etishda fuqaroviy da’vo hamda boshqa mulkiy undiruvlarga oid qismi bo‘yicha yuzaga keladigan masalalarni hal etish.",
+   "t": 76
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 254⁶-moddasi nima haqida?",
+   "o": [
+    "O‘zbekiston Respublikasidan chiqish huquqini vaqtincha cheklashning maqsadi va asoslari",
+    "Amal qilishi to‘xtatib turilgan pasport (harakatlanish hujjati) o‘rniga yangi pasport(harakatlanish hujjati) berish",
+    "Qonunga xilof ravishda qamoqda saqlab turish yoki uy qamog‘iga joylashtirish tufayli yetkazilgan zararni qoplash",
+    "Majburiy keltirish lozim bo‘lgan shaxslar"
+   ],
+   "a": 1,
+   "e": "254⁶-modda: Amal qilishi to‘xtatib turilgan pasport (harakatlanish hujjati) o‘rniga yangi pasport(harakatlanish hujjati) berish.",
+   "t": 33
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (381¹¹-modda): Harbiy xizmatga chaqiriluvchi shaxsga nisbatan ish tugatilganda surishtiruvchi bu haqda _____ kunlik muddat ichida yozma tarzda tuman (shahar) mudofaa ishlari bo‘limiga xabar qiladi.",
+   "o": [
+    "o‘n",
+    "yetti",
+    "o‘n to‘rt",
+    "yigirma"
+   ],
+   "a": 1,
+   "e": "Harbiy xizmatga chaqiriluvchi shaxsga nisbatan ish tugatilganda surishtiruvchi bu haqda yetti kunlik muddat ichida yozma tarzda tuman (shahar) mudofaa ishlari bo‘limiga xabar qiladi.",
+   "t": 53
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (533-modda): Hukmning jarima solish, fuqaroviy da’voni qanoatlantirish yoki keltirilgan ziyonni qoplash qismining ijro etilishini _____ oygacha kechiktirish yoki to‘lovlarni bo‘lib-bo‘lib to‘lash masalasini sudya ishning muayyan holatlarini va mahkumning moddiy ahvolini e’tiborga olib hal qiladi.",
+   "o": [
+    "ikki",
+    "to‘qqiz",
+    "olti",
+    "o‘n ikki"
+   ],
+   "a": 2,
+   "e": "Hukmning jarima solish, fuqaroviy da’voni qanoatlantirish yoki keltirilgan ziyonni qoplash qismining ijro etilishini olti oygacha kechiktirish yoki to‘lovlarni bo‘lib-bo‘lib to‘lash masalasini sudya ishning muayyan holatlarini va mahkumning moddiy ahvolini e’tiborga olib hal qiladi.",
+   "t": 76
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 260-moddasi nima haqida?",
+   "o": [
+    "Shaxsni lavozimidan qonunga xilof ravishda chetlashtirish oqibatida yetkazilgan ziyonni qoplash",
+    "Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi yoki ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirish haqidagi iltimosnomani ko‘rib chiqish",
+    "Sud ekspertizasini o‘tkazish uchun shaxsni tibbiy muassasaga joylashtirish asoslari va muddatlari",
+    "Pasportning (harakatlanish hujjatining) amal qilishini to‘xtatib turish to‘g‘risidagi sud ajrimi ustidan shikoyat berish"
+   ],
+   "a": 0,
+   "e": "260-modda: Shaxsni lavozimidan qonunga xilof ravishda chetlashtirish oqibatida yetkazilgan ziyonni qoplash.",
+   "t": 35
+  },
+  {
+   "q": "“Taftish tartibida berilgan shikoyatni (xususiy shikoyatni) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga ko‘rib chiqish uchun o‘tkazish to‘g‘risidagi ajrim” qaysi moddada belgilangan?",
+   "o": [
+    "520-modda",
+    "521⁵-modda",
+    "523-modda",
+    "521¹²-modda"
+   ],
+   "a": 3,
+   "e": "Jinoyat-protsessual kodeksi, 521¹²-modda.",
+   "t": 73
+  },
+  {
+   "q": "“Hukmni mahkumning, oqlangan shaxsning ahvolini og‘irlashtirish tomonga bekor qilish” qaysi moddada belgilangan?",
+   "o": [
+    "482-modda",
+    "494-modda",
+    "481-modda",
+    "497⁵-modda"
+   ],
+   "a": 1,
+   "e": "Jinoyat-protsessual kodeksi, 494-modda.",
+   "t": 66
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 199-moddasi nima haqida?",
+   "o": [
+    "Tekshirilayotgan subyekt mansabdor shaxslarining yoki vakillarining huquqlari va majburiyatlari",
+    "Narsani ashyoviy dalil deb e’tirof etish va uni jinoyat ishiga qo‘shib qo‘yish",
+    "Elektron ma’lumotlar",
+    "Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish"
+   ],
+   "a": 3,
+   "e": "199-modda: Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish.",
+   "t": 27
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Guvohlantirish — tandagi iz, jarohat, belgini tekshirish, ekspertiza kerak bo‘lmaganda”?",
+   "o": [
+    "Guvohlantirish uchun asoslar",
+    "Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish tartibi",
+    "Murdani eksgumatsiya qilish bilan bog‘liq protsessual harakatlar",
+    "Murdani eksgumatsiya qilish tartibi"
+   ],
+   "a": 0,
+   "e": "Jinoyat-protsessual kodeksi, 142-modda. Guvohlantirish uchun asoslar.",
+   "t": 19
+  },
+  {
+   "q": "Jinoyat-protsessual kodeksining 530-moddasi nima haqida?",
+   "o": [
+    "Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish",
+    "Sud ajrimining qonuniy kuchga kirishi va uni ijro etish",
+    "Sud ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish",
+    "Sud majlisi zalida qamoqdan yoki uy qamog‘idan ozod etish"
+   ],
+   "a": 1,
+   "e": "530-modda: Sud ajrimining qonuniy kuchga kirishi va uni ijro etish.",
+   "t": 75
+  }
+ ]
+}

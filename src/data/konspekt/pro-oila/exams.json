@@ -1,0 +1,606 @@
+{
+ "midterm": [
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Bola huquqini ota-onasi, vasiylik organi, prokuror va sud himoya qiladi. Huquqi buzilsa, bola o‘zi ham murojaat qilishi mumkin”?",
+   "o": [
+    "Bolaning nasl-nasabini belgilash asoslari",
+    "Boladan alohida yashayotgan ota(ona)ning ota-onalik huquqini amalga oshirishi",
+    "Ota-onalik huquqini himoya qilish",
+    "Bolaning himoyaga bo‘lgan huquqi"
+   ],
+   "a": 3,
+   "e": "Oila kodeksi, 67-modda. Bolaning himoyaga bo‘lgan huquqi.",
+   "t": 11
+  },
+  {
+   "q": "Oila kodeksining 34-moddasi nima haqida?",
+   "o": [
+    "Haq undirishni er-xotinning mol-mulkiga qaratish",
+    "Nikohning tugatilish asoslari",
+    "Er-xotinning bolalar tarbiyasi va oila turmushi masalalarini hal qilishi",
+    "Nikohdan ajratish tartibi"
+   ],
+   "a": 0,
+   "e": "34-modda: Haq undirishni er-xotinning mol-mulkiga qaratish.",
+   "t": 6
+  },
+  {
+   "q": "“Ota-onalik huquqini himoya qilish” qaysi moddada belgilangan?",
+   "o": [
+    "82-modda",
+    "78-modda",
+    "66-modda",
+    "73-modda"
+   ],
+   "a": 1,
+   "e": "Oila kodeksi, 78-modda.",
+   "t": 12
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (80-modda): Sud ota-onalik huquqidan mahrum qilish haqidagi sudning hal qiluv qarori qonuniy kuchga kirgandan keyin _____ kun ichida ushbu qarorning ko‘chirmasini bolaning tug‘ilganligi davlat tomonidan ro‘yxatga olingan fuqarolik holati dalolatnomalarini qayd etish organiga yuborishi shart.",
+   "o": [
+    "besh",
+    "ikki",
+    "bir",
+    "uch"
+   ],
+   "a": 3,
+   "e": "Sud ota-onalik huquqidan mahrum qilish haqidagi sudning hal qiluv qarori qonuniy kuchga kirgandan keyin uch kun ichida ushbu qarorning ko‘chirmasini bolaning tug‘ilganligi davlat tomonidan ro‘yxatga olingan fuqarolik holati dalolatnomalarini qayd etish organiga yuborishi shart.",
+   "t": 12
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (72-modda): O‘zaro nikohda bo‘lmagan voyaga yetmagan ota-ona ulardan bola tug‘ilganda hamda ularning onaligi va (yoki) otaligi belgilanganda _____ yoshga to‘lishlari bilan ota-onalik huquqlarini mustaqil ravishda amalga oshirishga haqlidirlar.",
+   "o": [
+    "o‘n olti",
+    "o‘n sakkiz",
+    "o‘n to‘rt",
+    "o‘n ikki"
+   ],
+   "a": 0,
+   "e": "O‘zaro nikohda bo‘lmagan voyaga yetmagan ota-ona ulardan bola tug‘ilganda hamda ularning onaligi va (yoki) otaligi belgilanganda o‘n olti yoshga to‘lishlari bilan ota-onalik huquqlarini mustaqil ravishda amalga oshirishga haqlidirlar.",
+   "t": 12
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (92-modda): Ota-ona va _____ yoshga to‘lgan voyaga yetmagan bolalar o‘rtasida qonunda belgilangan tartibda umumiy mulk huquqi vujudga kelishi mumkin.",
+   "o": [
+    "o‘n olti",
+    "o‘n to‘rt",
+    "o‘n ikki",
+    "o‘n sakkiz"
+   ],
+   "a": 1,
+   "e": "Ota-ona va o‘n to‘rt yoshga to‘lgan voyaga yetmagan bolalar o‘rtasida qonunda belgilangan tartibda umumiy mulk huquqi vujudga kelishi mumkin.",
+   "t": 14
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Nikoh shartnomasi nikohgacha ham, nikoh davrida ham tuziladi. Yozma bo‘lib, notarial tasdiqlanadi”?",
+   "o": [
+    "Nikohdan ajratish tartibi",
+    "Er va xotinning umumiy mulki",
+    "Nikoh shartnomasi tuzish",
+    "Er va xotinning umumiy mol-mulkka egalik qilishi, undan foydalanishi va uni tasarruf etishi"
+   ],
+   "a": 2,
+   "e": "Oila kodeksi, 30-modda. Nikoh shartnomasi tuzish.",
+   "t": 6
+  },
+  {
+   "q": "Oila kodeksining 91-moddasi nima haqida?",
+   "o": [
+    "Ota-onalik huquqidan mahrum qilish oqibatlari",
+    "Ota-onaning voyaga yetmagan bolalariga aliment to‘lash tartibi",
+    "Bolalarning ta’minoti uchun qilinadigan qo‘shimcha xarajatlar",
+    "Ota-ona va bolalarning alohida-alohida mulki"
+   ],
+   "a": 3,
+   "e": "91-modda: Ota-ona va bolalarning alohida-alohida mulki.",
+   "t": 14
+  },
+  {
+   "q": "“Oilaviy huquqlarni himoya qilish” qaysi moddada belgilangan?",
+   "o": [
+    "6-modda",
+    "17-modda",
+    "4-modda",
+    "11-modda"
+   ],
+   "a": 3,
+   "e": "Oila kodeksi, 11-modda.",
+   "t": 2
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Yoshi yetmagan bilan tuzilgan nikoh uning manfaati talab qilsa, haqiqiy emas deb topilishi mumkin”?",
+   "o": [
+    "Sud tomonidan vafot etgan deb e’lon qilingan yoki bedarak yo‘qolgan deb topilgan er (xotin) qaytib kelgan hollarda nikohning tiklanishi",
+    "Nikohdan ajratish to‘g‘risida hal qiluv qarori chiqarish vaqtida sud tomonidan hal etiladigan masalalar",
+    "Nikoh yoshiga yetmagan shaxs bilan tuzilgan nikohni haqiqiy emas deb topish",
+    "Otalikning sud tartibida belgilanishi"
+   ],
+   "a": 2,
+   "e": "Oila kodeksi, 51-modda. Nikoh yoshiga yetmagan shaxs bilan tuzilgan nikohni haqiqiy emas deb topish.",
+   "t": 8
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Sud ajralish uchun davlat bojini kim va qancha to‘lashini belgilaydi”?",
+   "o": [
+    "Sudning nikohdan ajratish haqida hal qiluv qarorini chiqarishida davlat boji miqdorini belgilash",
+    "Nikohni haqiqiy emas deb topish oqibatlari",
+    "Nikohdan ajratish tartibi",
+    "Soxta nikohni haqiqiy emas deb topish"
+   ],
+   "a": 0,
+   "e": "Oila kodeksi, 45-modda. Sudning nikohdan ajratish haqida hal qiluv qarorini chiqarishida davlat boji miqdorini belgilash.",
+   "t": 7
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Haqiqiy emas deb topilgan nikoh tuzilgan kunidan boshlab yo‘q hisoblanadi”?",
+   "o": [
+    "Nikohni haqiqiy emas deb hisoblash vaqti",
+    "Bolaning nasl-nasabini belgilash asoslari",
+    "Soxta nikohni haqiqiy emas deb topish",
+    "Otalik (onalik) to‘g‘risida e’tiroz bildirish"
+   ],
+   "a": 0,
+   "e": "Oila kodeksi, 55-modda. Nikohni haqiqiy emas deb hisoblash vaqti.",
+   "t": 8
+  },
+  {
+   "q": "Oila kodeksining 80-moddasi nima haqida?",
+   "o": [
+    "Bolaning ismi va familiyasini o‘zgartirish",
+    "Bolalarning huquq va manfaatlarini himoya qilish bo‘yicha ota-onaning huquq va majburiyatlari",
+    "Bolaning o‘z fikrini ifoda etish huquqi",
+    "Ota-onalik huquqidan mahrum qilish tartibi"
+   ],
+   "a": 3,
+   "e": "80-modda: Ota-onalik huquqidan mahrum qilish tartibi.",
+   "t": 12
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (56-modda): Nikohning haqiqiy emas deb topilishi shunday nikohdan tug‘ilgan yoki nikoh haqiqiy emas deb topilgan kundan keyin _____ kun ichida tug‘ilgan bolalarning huquqlariga ta’sir etmaydi.",
+   "o": [
+    "uch yuz",
+    "ikki yuz ellik",
+    "ikki yuz yetmish",
+    "uch yuz oltmish"
+   ],
+   "a": 0,
+   "e": "Nikohning haqiqiy emas deb topilishi shunday nikohdan tug‘ilgan yoki nikoh haqiqiy emas deb topilgan kundan keyin uch yuz kun ichida tug‘ilgan bolalarning huquqlariga ta’sir etmaydi.",
+   "t": 8
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (13-modda): Nikoh tuzish nikohlanuvchilarning fuqarolik holati dalolatnomalarini qayd etish organlariga ariza berganlaridan keyin _____ oy o‘tgach, shaxsan ularning ishtirokida amalga oshiriladi.",
+   "o": [
+    "ikki",
+    "bir",
+    "uch",
+    "to‘rt"
+   ],
+   "a": 1,
+   "e": "Nikoh tuzish nikohlanuvchilarning fuqarolik holati dalolatnomalarini qayd etish organlariga ariza berganlaridan keyin bir oy o‘tgach, shaxsan ularning ishtirokida amalga oshiriladi.",
+   "t": 3
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Nikoh davomida orttirilgan mulk ikkalasiniki, garchi biri uy ishlari bilan shug‘ullangan bo‘lsa ham”?",
+   "o": [
+    "Er va xotinning umumiy mulki",
+    "Er-xotin huquq va majburiyatlarining vujudga kelishi",
+    "Nikoh yoshi",
+    "Er va xotinning shaxsiy foydalanishidagi buyumlar"
+   ],
+   "a": 0,
+   "e": "Oila kodeksi, 23-modda. Er va xotinning umumiy mulki.",
+   "t": 5
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (70-modda): _____ yoshga to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi.",
+   "o": [
+    "o‘n ikki",
+    "o‘n",
+    "yetti",
+    "o‘n to‘rt"
+   ],
+   "a": 1,
+   "e": "O‘n yoshga to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi.",
+   "t": 11
+  },
+  {
+   "q": "“Nikoh tuzish tartibi” qaysi moddada belgilangan?",
+   "o": [
+    "25-modda",
+    "7-modda",
+    "13-modda",
+    "4¹-modda"
+   ],
+   "a": 2,
+   "e": "Oila kodeksi, 13-modda.",
+   "t": 3
+  },
+  {
+   "q": "“Ota-onaning ta’minoti uchun qilinadigan qo‘shimcha xarajatlar” qaysi moddada belgilangan?",
+   "o": [
+    "113-modda",
+    "111-modda",
+    "124-modda",
+    "103-modda"
+   ],
+   "a": 1,
+   "e": "Oila kodeksi, 111-modda.",
+   "t": 16
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Sud ajratayotganda bolalar kim bilan yashashi, aliment va mulk bo‘linishi haqidagi kelishuvni ko‘radi, kelishuv bo‘lmasa o‘zi hal qiladi”?",
+   "o": [
+    "Nikohdan ajratilganda nikohning tugatilish vaqti",
+    "Nikohdan ajratish to‘g‘risida hal qiluv qarori chiqarish vaqtida sud tomonidan hal etiladigan masalalar",
+    "Majburlab tuzilgan nikohni haqiqiy emas deb topish",
+    "Nikoh shartnomasi tuzish, uni o‘zgartirish va bekor qilishda kreditorlar huquqlarining kafolatlari"
+   ],
+   "a": 1,
+   "e": "Oila kodeksi, 44-modda. Nikohdan ajratish to‘g‘risida hal qiluv qarori chiqarish vaqtida sud tomonidan hal etiladigan masalalar.",
+   "t": 7
+  }
+ ],
+ "final": [
+  {
+   "q": "“Ota-onaning voyaga yetgan bolalariga aliment to‘lashi” qaysi moddada belgilangan?",
+   "o": [
+    "103-modda",
+    "113-modda",
+    "100-modda",
+    "92-modda"
+   ],
+   "a": 2,
+   "e": "Oila kodeksi, 100-modda.",
+   "t": 15
+  },
+  {
+   "q": "Oila kodeksining 96-moddasi nima haqida?",
+   "o": [
+    "Ota-onaning voyaga yetmagan bolalariga ta’minot berish majburiyati",
+    "Voyaga yetgan mehnatga layoqatsiz bolalarning ta’minot talab qilish huquqi",
+    "Ota-onaning voyaga yetgan bolalariga aliment to‘lashi",
+    "Ota-onalik huquqini cheklash oqibatlari"
+   ],
+   "a": 0,
+   "e": "96-modda: Ota-onaning voyaga yetmagan bolalariga ta’minot berish majburiyati.",
+   "t": 15
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Birgalikda ariza bo‘lmasa, otalikni sud belgilaydi”?",
+   "o": [
+    "Ota-onaning bolalarga ta’lim-tarbiya berishga oid huquq va majburiyatlari",
+    "Nikoh tuzishga monelik qiladigan holatlar mavjud bo‘lganda tuzilgan nikohni haqiqiy emas deb topish",
+    "Qarindoshlik",
+    "Otalikning sud tartibida belgilanishi"
+   ],
+   "a": 3,
+   "e": "Oila kodeksi, 62-modda. Otalikning sud tartibida belgilanishi.",
+   "t": 10
+  },
+  {
+   "q": "Oila kodeksining 234-moddasi nima haqida?",
+   "o": [
+    "Chet el fuqarolari hamda fuqaroligi bo‘lmagan shaxslarning oilaviy munosabatlardagi huquq va majburiyatlari",
+    "O‘zbekiston Respublikasida o‘zaro nikoh tuzgan chet el fuqarolarining nikohdan ajralishini qayd etish",
+    "Nikohdan ajratish",
+    "O‘limni qayd etishda taqdim etiladigan hujjatlar"
+   ],
+   "a": 0,
+   "e": "234-modda: Chet el fuqarolari hamda fuqaroligi bo‘lmagan shaxslarning oilaviy munosabatlardagi huquq va majburiyatlari.",
+   "t": 34
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (96-modda): Ota-ona va bola alohida-alohida yashagan taqdirda, vasiylik va homiylik organlari, shuningdek _____ yoshga to‘lgan bola bir vaqtning o‘zida ota va onadan voyaga yetmagan bolalarning ta’minoti uchun aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqli.",
+   "o": [
+    "o‘n olti",
+    "o‘n ikki",
+    "o‘n sakkiz",
+    "o‘n to‘rt"
+   ],
+   "a": 3,
+   "e": "Ota-ona va bola alohida-alohida yashagan taqdirda, vasiylik va homiylik organlari, shuningdek o‘n to‘rt yoshga to‘lgan bola bir vaqtning o‘zida ota va onadan voyaga yetmagan bolalarning ta’minoti uchun aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqli.",
+   "t": 15
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (60-modda): Agar nikoh tugaganidan keyin _____ kun ichida bola tug‘ilsa va bu davrda ayol yangi nikohga kirgan bo‘lsa, bola yangi nikohda tug‘ilgan hisoblanadi.",
+   "o": [
+    "ikki yuz ellik",
+    "ikki yuz yetmish",
+    "uch yuz",
+    "uch yuz oltmish"
+   ],
+   "a": 2,
+   "e": "Agar nikoh tugaganidan keyin uch yuz kun ichida bola tug‘ilsa va bu davrda ayol yangi nikohga kirgan bo‘lsa, bola yangi nikohda tug‘ilgan hisoblanadi.",
+   "t": 10
+  },
+  {
+   "q": "“Sud tomonidan vafot etgan deb e’lon qilingan yoki bedarak yo‘qolgan deb topilgan er (xotin) qaytib kelgan hollarda nikohning tiklanishi” qaysi moddada belgilangan?",
+   "o": [
+    "46-modda",
+    "48-modda",
+    "40-modda",
+    "45-modda"
+   ],
+   "a": 1,
+   "e": "Oila kodeksi, 48-modda.",
+   "t": 7
+  },
+  {
+   "q": "Oila kodeksining 65-moddasi nima haqida?",
+   "o": [
+    "Bolaning ism, ota ismi va familiya olish huquqi",
+    "Bolaning ota-onasi va boshqa qarindoshlari bilan ko‘rishish huquqi",
+    "Bolaning oilada yashash va tarbiyalanish huquqi",
+    "Ota-onaning arizasi bo‘yicha bolaning nasl-nasabini belgilash"
+   ],
+   "a": 2,
+   "e": "65-modda: Bolaning oilada yashash va tarbiyalanish huquqi.",
+   "t": 11
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (171-modda): Farzandlikka olishni bekor qilish to‘g‘risidagi ishlarni hal qilishda _____ yoshga to‘lgan bolaning fikri hisobga olinadi.",
+   "o": [
+    "o‘n ikki",
+    "o‘n to‘rt",
+    "o‘n",
+    "yetti"
+   ],
+   "a": 2,
+   "e": "Farzandlikka olishni bekor qilish to‘g‘risidagi ishlarni hal qilishda o‘n yoshga to‘lgan bolaning fikri hisobga olinadi.",
+   "t": 23
+  },
+  {
+   "q": "“O‘zbekiston Respublikasi hududidan tashqarida tuzilgan nikohlarni e’tirof etish” qaysi moddada belgilangan?",
+   "o": [
+    "227-modda",
+    "237-modda",
+    "235-modda",
+    "234-modda"
+   ],
+   "a": 2,
+   "e": "Oila kodeksi, 235-modda.",
+   "t": 34
+  },
+  {
+   "q": "Oila kodeksining 126-moddasi nima haqida?",
+   "o": [
+    "Aliment to‘lash to‘g‘risidagi kelishuvga binoan aliment to‘lash usullari va tartibi",
+    "Er-xotin (sobiq er-xotin)dan sud tartibida undiriladigan aliment miqdori",
+    "Doimiy tarbiyada bo‘lganlarning o‘z tarbiyachilariga ta’minot berish majburiyati",
+    "Aliment undirish to‘g‘risidagi sud qarorini ijro etish"
+   ],
+   "a": 2,
+   "e": "126-modda: Doimiy tarbiyada bo‘lganlarning o‘z tarbiyachilariga ta’minot berish majburiyati.",
+   "t": 18
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (4¹-modda): _____ nafar va undan ortiq o‘n sakkiz yoshga to‘lmagan bolasi bo‘lgan oila ko‘p bolali oiladir.",
+   "o": [
+    "ikki",
+    "besh",
+    "uch",
+    "to‘rt"
+   ],
+   "a": 3,
+   "e": "To‘rt nafar va undan ortiq o‘n sakkiz yoshga to‘lmagan bolasi bo‘lgan oila ko‘p bolali oiladir.",
+   "t": 1
+  },
+  {
+   "q": "Oila kodeksining 201-moddasi nima haqida?",
+   "o": [
+    "Vasiylik va homiylikni belgilash",
+    "Farzandlikka olish bekor qilinganida sudning hal qiluv qarorlarini ijro etish",
+    "Fuqarolik holati dalolatnomalari",
+    "Farzandlikka olishni bekor qilishni talab etish huquqiga ega bo‘lgan shaxslar"
+   ],
+   "a": 2,
+   "e": "201-modda: Fuqarolik holati dalolatnomalari.",
+   "t": 26
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (172-modda): _____ yoshga to‘lgan bolaning familiyasi, ismi va ota ismi faqat uning roziligi bilan o‘zgartirilishi mumkin.",
+   "o": [
+    "o‘n",
+    "o‘n ikki",
+    "o‘n to‘rt",
+    "yetti"
+   ],
+   "a": 0,
+   "e": "O‘n yoshga to‘lgan bolaning familiyasi, ismi va ota ismi faqat uning roziligi bilan o‘zgartirilishi mumkin.",
+   "t": 23
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Nikoh shartnomasini tuzgan yoki o‘zgartirgan qarzdor bu haqda kreditorini xabardor qilishi shart”?",
+   "o": [
+    "Sudning nikohdan ajratish asoslari",
+    "Nikoh shartnomasi tuzish, uni o‘zgartirish va bekor qilishda kreditorlar huquqlarining kafolatlari",
+    "Nikohdan ajratilganda er (xotin)ning o‘z familiyasini o‘zgartirishi",
+    "Nikohdan ajratish tartibi"
+   ],
+   "a": 1,
+   "e": "Oila kodeksi, 35-modda. Nikoh shartnomasi tuzish, uni o‘zgartirish va bekor qilishda kreditorlar huquqlarining kafolatlari.",
+   "t": 6
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Vasiylik organi yetim va qarovsiz bolalarni aniqlaydi, hisobga oladi va joylashtirish shaklini tanlaydi”?",
+   "o": [
+    "Bolaning roziligisiz farzandlikka olish",
+    "Farzandlikka olishi mumkin bo‘lgan shaxslar",
+    "Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni aniqlash va hisobga olish",
+    "Aliment majburiyatlarining tugatilishi"
+   ],
+   "a": 2,
+   "e": "Oila kodeksi, 149-modda. Yetim bolalarni va ota-ona qaramog‘idan mahrum bo‘lgan bolalarni aniqlash va hisobga olish.",
+   "t": 21
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Ota-onasi ta’minlay olmagan nevarani mablag‘i yetarli bobo-buvi ta’minlashi mumkin”?",
+   "o": [
+    "Aliment to‘lash to‘g‘risida kelishuv tuzish",
+    "Bobo va buvining o‘z nevaralariga ta’minot berish majburiyati",
+    "Er-xotinning bir-biriga ta’minot berish majburiyatlari",
+    "Er va xotinni bir-birlariga ta’minot berish majburiyatidan ozod qilish yoki bu majburiyatni muayyan muddat bilan cheklash"
+   ],
+   "a": 1,
+   "e": "Oila kodeksi, 123-modda. Bobo va buvining o‘z nevaralariga ta’minot berish majburiyati.",
+   "t": 18
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (194-modda): _____ yoshga to‘lgan bolalarni ularning roziligi bilan tutingan (foster) oilaga berish mumkin.",
+   "o": [
+    "o‘n to‘rt",
+    "o‘n",
+    "o‘n ikki",
+    "yetti"
+   ],
+   "a": 1,
+   "e": "O‘n yoshga to‘lgan bolalarni ularning roziligi bilan tutingan (foster) oilaga berish mumkin.",
+   "t": 25
+  },
+  {
+   "q": "Oila kodeksining 222-moddasi nima haqida?",
+   "o": [
+    "O‘limni qayd etish tartibi",
+    "Nikoh tuzilganligi to‘g‘risida guvohnoma",
+    "O‘zbekiston Respublikasida o‘zaro nikoh tuzgan chet el fuqarolarining nikohdan ajralishini qayd etish",
+    "Nikohdan ajralgandan keyin er-xotinning familiyasi"
+   ],
+   "a": 2,
+   "e": "222-modda: O‘zbekiston Respublikasida o‘zaro nikoh tuzgan chet el fuqarolarining nikohdan ajralishini qayd etish.",
+   "t": 29
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (223-modda): O‘lim sodir bo‘lganligi haqidagi ariza o‘lim sodir bo‘lgan kuni yoki murda topilgach, _____ kundan kechiktirmay berilishi zarur.",
+   "o": [
+    "ikki",
+    "yetti",
+    "bir",
+    "uch"
+   ],
+   "a": 3,
+   "e": "O‘lim sodir bo‘lganligi haqidagi ariza o‘lim sodir bo‘lgan kuni yoki murda topilgach, uch kundan kechiktirmay berilishi zarur.",
+   "t": 30
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Yozuvni istalgan joydagi FHDY tiklaydi”?",
+   "o": [
+    "O‘limni qayd etish tartibi",
+    "Fuqarolik holati dalolatnomalari yozuvlarini tiklash joyi",
+    "O‘limni qayd etishning alohida hollari",
+    "Familiya, ism va ota ismini o‘zgartirish oqibatlari"
+   ],
+   "a": 1,
+   "e": "Oila kodeksi, 232-modda. Fuqarolik holati dalolatnomalari yozuvlarini tiklash joyi.",
+   "t": 33
+  },
+  {
+   "q": "Oila kodeksining 59-moddasi nima haqida?",
+   "o": [
+    "Sud tomonidan vafot etgan deb e’lon qilingan yoki bedarak yo‘qolgan deb topilgan er (xotin) qaytib kelgan hollarda nikohning tiklanishi",
+    "O‘zaro nikohda bo‘lmagan shaxslardan tug‘ilgan bolalarning huquq va majburiyatlari",
+    "Bolaning ota-onasi va boshqa qarindoshlari bilan ko‘rishish huquqi",
+    "Qayin-bo‘yinchilik va quda-andachilik"
+   ],
+   "a": 3,
+   "e": "59-modda: Qayin-bo‘yinchilik va quda-andachilik.",
+   "t": 9
+  },
+  {
+   "q": "Oila kodeksining 92-moddasi nima haqida?",
+   "o": [
+    "Ota-ona va bolalarning umumiy mulki",
+    "Ota-onalik huquqini cheklash oqibatlari",
+    "Sudda bolalar tarbiyasi bilan bog‘liq nizolarni ko‘rishda vasiylik va homiylik organining ishtiroki",
+    "Oilada ota-ona hamda bolalarning mulkiy huquqiy munosabatlari"
+   ],
+   "a": 0,
+   "e": "92-modda: Ota-ona va bolalarning umumiy mulki.",
+   "t": 14
+  },
+  {
+   "q": "“Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnoma” qaysi moddada belgilangan?",
+   "o": [
+    "167-modda",
+    "164-modda",
+    "195-modda",
+    "165-modda"
+   ],
+   "a": 2,
+   "e": "Oila kodeksi, 195-modda.",
+   "t": 25
+  },
+  {
+   "q": "Oila kodeksining 131-moddasi nima haqida?",
+   "o": [
+    "Qarindoshlar va boshqa shaxslardan undiriladigan alimentning miqdori",
+    "Aliment to‘lash to‘g‘risidagi kelishuvning shakli",
+    "Aliment to‘lash to‘g‘risida kelishuv tuzish",
+    "Alimentni o‘z vaqtida to‘lamaganlik uchun javobgarlik"
+   ],
+   "a": 1,
+   "e": "131-modda: Aliment to‘lash to‘g‘risidagi kelishuvning shakli.",
+   "t": 19
+  },
+  {
+   "q": "Oila kodeksining 33-moddasi nima haqida?",
+   "o": [
+    "Nikohning tugatilish asoslari",
+    "Er va xotinning umumiy mol-mulkini bo‘lish",
+    "Nikoh shartnomasini haqiqiy emas deb topish",
+    "Nikoh shartnomasining mazmuni"
+   ],
+   "a": 2,
+   "e": "33-modda: Nikoh shartnomasini haqiqiy emas deb topish.",
+   "t": 6
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Umumiy mulkka ikkalasi teng egalik qiladi. Biri bitim tuzsa, ikkinchisi rozi deb hisoblanadi”?",
+   "o": [
+    "Er va xotinning umumiy mol-mulkini bo‘lishda ulushlarni aniqlash",
+    "Nikoh tuzish tartibi",
+    "Nikoh shartnomasi tuzish, uni o‘zgartirish va bekor qilishda kreditorlar huquqlarining kafolatlari",
+    "Er va xotinning umumiy mol-mulkka egalik qilishi, undan foydalanishi va uni tasarruf etishi"
+   ],
+   "a": 3,
+   "e": "Oila kodeksi, 24-modda. Er va xotinning umumiy mol-mulkka egalik qilishi, undan foydalanishi va uni tasarruf etishi.",
+   "t": 5
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Vasiylik organi tutingan oiladagi bola sharoitini doim kuzatadi”?",
+   "o": [
+    "Tutingan (foster) oilaga berilgan bolalarning turmush sharoitlarini va ularning tarbiyalanishini kuzatib borish hamda monitoring qilish",
+    "Fuqarolik holati dalolatnomalari",
+    "Farzandlikka olishni bekor qilish tartibi",
+    "Bolalarni tutingan (foster) oilaga olish to‘g‘risidagi shartnomani bekor qilish"
+   ],
+   "a": 0,
+   "e": "Oila kodeksi, 200-modda. Tutingan (foster) oilaga berilgan bolalarning turmush sharoitlarini va ularning tarbiyalanishini kuzatib borish hamda monitoring qilish.",
+   "t": 25
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Nikoh qayd etilgach guvohnoma beriladi”?",
+   "o": [
+    "Fuqarolik holati dalolatnomalarini qayd etish daftarlarini saqlash",
+    "Nikohdan ajralganlik to‘g‘risida guvohnoma. Hujjatlarga qo‘yiladigan belgilar",
+    "Fuqaroligi bo‘lmagan shaxslar bilan nikoh tuzilganligini qayd etish",
+    "Nikoh tuzilganligi to‘g‘risida guvohnoma"
+   ],
+   "a": 3,
+   "e": "Oila kodeksi, 215-modda. Nikoh tuzilganligi to‘g‘risida guvohnoma.",
+   "t": 28
+  },
+  {
+   "q": "Oila kodeksining 80-moddasi nima haqida?",
+   "o": [
+    "Bolaning ismi va familiyasini o‘zgartirish",
+    "Bolalarning huquq va manfaatlarini himoya qilish bo‘yicha ota-onaning huquq va majburiyatlari",
+    "Bolaning o‘z fikrini ifoda etish huquqi",
+    "Ota-onalik huquqidan mahrum qilish tartibi"
+   ],
+   "a": 3,
+   "e": "80-modda: Ota-onalik huquqidan mahrum qilish tartibi.",
+   "t": 12
+  }
+ ]
+}

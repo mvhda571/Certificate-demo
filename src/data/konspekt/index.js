@@ -175,6 +175,18 @@ export const konspektCourses = {
   'geometriya-11': { key: 'geometriya-11-konspekt', dir: 'geometriya-11', grade: '11', subject: 'matematika', track: 'geometriya', title: 'Geometriya', period: 'Fazoda koordinatalar va vektorlar, prizma, silindr, piramida, konus, sfera va shar', midterm: 3,
     ru: { title: 'Геометрия', period: 'Координаты и векторы в пространстве, призма, цилиндр, пирамида, конус, сфера и шар' },
     en: { title: 'Geometry', period: 'Coordinates and vectors in space, prisms, cylinders, pyramids, cones, spheres and balls' } },
+  'huquq-8': { key: 'huquq-8', dir: 'huquq-8', grade: '8', subject: 'huquq', title: 'Huquq', period: 'Shaxs, jamiyat va davlat, huquq asoslari, yuridik javobgarlik, voyaga yetmaganlar huquqlari', midterm: 9,
+    ru: { title: 'Право', period: 'Личность, общество и государство, основы права, юридическая ответственность, права несовершеннолетних' },
+    en: { title: 'Law', period: 'The person, society and the state, basics of law, legal liability, rights of minors' } },
+  'huquq-9': { key: 'huquq-9', dir: 'huquq-9', grade: '9', subject: 'huquq', title: 'Huquq', period: 'Konstitutsiya va huquqiy davlat, fuqarolik, asosiy huquq va burchlar, davlat hokimiyati', midterm: 12,
+    ru: { title: 'Право', period: 'Конституция и правовое государство, гражданство, основные права и обязанности, государственная власть' },
+    en: { title: 'Law', period: 'The Constitution and the rule of law, citizenship, basic rights and duties, state power' } },
+  'huquq-10': { key: 'huquq-10', dir: 'huquq-10', grade: '10', subject: 'huquq', title: 'Huquq', period: 'Inson huquqlari, oilaviy va fuqarolik-huquqiy munosabatlar, O‘zbekiston va xalqaro hamjamiyat', midterm: 13,
+    ru: { title: 'Право', period: 'Права человека, семейные и гражданские правоотношения, Узбекистан и международное сообщество' },
+    en: { title: 'Law', period: 'Human rights, family and civil legal relationships, Uzbekistan and the international community' } },
+  'huquq-11': { key: 'huquq-11', dir: 'huquq-11', grade: '11', subject: 'huquq', title: 'Huquq', period: 'Mehnat, ma’muriy, jinoyat va ekologiya huquqi', midterm: 12,
+    ru: { title: 'Право', period: 'Трудовое, административное, уголовное и экологическое право' },
+    en: { title: 'Law', period: 'Labour, administrative, criminal and environmental law' } },
   // Pro darsliklar: `track` — fan, `grade` — 'kitob' | 'toplam'. Obunasiz faqat 1-mavzu ochiq (server/platform/access.mjs).
   'pro-matematika': { key: 'pro-matematika', dir: 'pro-matematika', grade: 'kitob', subject: 'pro', track: 'matematika', title: 'Pro matematika', period: 'Pro matematika: kitob', midterm: 5,
     ru: { title: 'Pro математика', period: 'Pro математика: книга' },
@@ -212,6 +224,31 @@ export const konspektCourses = {
   'pro-ona-tili-toplam': { key: 'pro-ona-tili-toplam', dir: 'pro-ona-tili-toplam', grade: 'toplam', subject: 'pro', track: 'ona-tili', title: 'Pro ona tili to‘plami', period: 'Pro ona tili: to‘plam', midterm: 11,
     ru: { title: 'Pro родной язык: сборник', period: 'Pro родной язык: сборник' },
     en: { title: 'Pro Uzbek language collection', period: 'Pro Uzbek language: collection' } },
+  // Huquq guruhi: har kitob alohida track, to'plami yo'q. `official` — qonun matni tarjima qilinmaydi, ru/en da faqat nomlar tarjima qilingan.
+  'pro-konstitutsiya': { key: 'pro-konstitutsiya', dir: 'pro-konstitutsiya', grade: 'kitob', subject: 'pro', track: 'konstitutsiya', group: 'huquq', official: true, title: 'Konstitutsiya', period: 'O‘zbekiston Respublikasi Konstitutsiyasi', midterm: 14,
+    ru: { title: 'Конституция', period: 'Конституция Республики Узбекистан' },
+    en: { title: 'Constitution', period: 'Constitution of the Republic of Uzbekistan' } },
+  'pro-diplomatiya': { key: 'pro-diplomatiya', dir: 'pro-diplomatiya', grade: 'kitob', subject: 'pro', track: 'diplomatiya', group: 'huquq', title: 'Diplomatiya', period: 'Xalqaro munosabatlar, xalqaro huquq va diplomatik xizmat', midterm: 7,
+    ru: { title: 'Дипломатия', period: 'Международные отношения, международное право и дипломатическая служба' },
+    en: { title: 'Diplomacy', period: 'International relations, international law and the diplomatic service' } },
+  'pro-fuqarolik': { key: 'pro-fuqarolik', dir: 'pro-fuqarolik', grade: 'kitob', subject: 'pro', track: 'fuqarolik', group: 'huquq', official: true, title: 'Fuqarolik kodeksi', period: 'O‘zbekiston Respublikasi Fuqarolik kodeksi, birinchi qism', midterm: 18,
+    ru: { title: 'Гражданский кодекс', period: 'Гражданский кодекс Республики Узбекистан, часть первая' },
+    en: { title: 'Civil Code', period: 'Civil Code of the Republic of Uzbekistan, Part One' } },
+  'pro-jinoyat': { key: 'pro-jinoyat', dir: 'pro-jinoyat', grade: 'kitob', subject: 'pro', track: 'jinoyat', group: 'huquq', official: true, title: 'Jinoyat kodeksi', period: 'O‘zbekiston Respublikasi Jinoyat kodeksi', midterm: 23,
+    ru: { title: 'Уголовный кодекс', period: 'Уголовный кодекс Республики Узбекистан' },
+    en: { title: 'Criminal Code', period: 'Criminal Code of the Republic of Uzbekistan' } },
+  'pro-jinoyat-protsessual': { key: 'pro-jinoyat-protsessual', dir: 'pro-jinoyat-protsessual', grade: 'kitob', subject: 'pro', track: 'jinoyat-protsessual', group: 'huquq', official: true, title: 'Jinoyat-protsessual kodeksi', period: 'O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi', midterm: 39,
+    ru: { title: 'Уголовно-процессуальный кодекс', period: 'Уголовно-процессуальный кодекс Республики Узбекистан' },
+    en: { title: 'Criminal Procedure Code', period: 'Criminal Procedure Code of the Republic of Uzbekistan' } },
+  'pro-mamuriy-javobgarlik': { key: 'pro-mamuriy-javobgarlik', dir: 'pro-mamuriy-javobgarlik', grade: 'kitob', subject: 'pro', track: 'mamuriy-javobgarlik', group: 'huquq', official: true, title: 'Ma’muriy javobgarlik to‘g‘risidagi kodeks', period: 'O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi', midterm: 33,
+    ru: { title: 'Кодекс об административной ответственности', period: 'Кодекс Республики Узбекистан об административной ответственности' },
+    en: { title: 'Code of Administrative Liability', period: 'Code of the Republic of Uzbekistan on Administrative Liability' } },
+  'pro-mehnat': { key: 'pro-mehnat', dir: 'pro-mehnat', grade: 'kitob', subject: 'pro', track: 'mehnat', group: 'huquq', official: true, title: 'Mehnat kodeksi', period: 'O‘zbekiston Respublikasi Mehnat kodeksi', midterm: 23,
+    ru: { title: 'Трудовой кодекс', period: 'Трудовой кодекс Республики Узбекистан' },
+    en: { title: 'Labour Code', period: 'Labour Code of the Republic of Uzbekistan' } },
+  'pro-oila': { key: 'pro-oila', dir: 'pro-oila', grade: 'kitob', subject: 'pro', track: 'oila', group: 'huquq', official: true, title: 'Oila kodeksi', period: 'O‘zbekiston Respublikasi Oila kodeksi', midterm: 17,
+    ru: { title: 'Семейный кодекс', period: 'Семейный кодекс Республики Узбекистан' },
+    en: { title: 'Family Code', period: 'Family Code of the Republic of Uzbekistan' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
@@ -225,6 +262,9 @@ export const curriculumInfo = manifest.curriculum
 export const hasTranslation = (entry, lang) => Boolean(entry && manifest.courses[entry.dir].langs.includes(lang))
 
 export const isPro = entry => entry?.subject === 'pro'
+
+// Huquq kurslari: testda faqat qo'lda yozilgan savollar chiqadi, kartadan savol tuzilmaydi.
+export const isLaw = entry => entry?.subject === 'huquq' || entry?.group === 'huquq'
 
 export const courseSubject = entry => entry.subject || 'tarix'
 
