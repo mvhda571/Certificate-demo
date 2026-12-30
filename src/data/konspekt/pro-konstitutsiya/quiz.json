@@ -66,6 +66,50 @@
     ],
     "a": 3,
     "e": "5-modda: Davlat ramzlari: bayroq, gerb, madhiya."
+   },
+   {
+    "q": "Davlatning “O‘zbekiston Respublikasi” va “O‘zbekiston” degan nomlari haqida nima deyilgan?",
+    "o": [
+     "Ular bir ma’noni anglatadi",
+     "Faqat birinchisi rasmiy hisoblanadi",
+     "Ikkinchisi faqat xalqaro shartnomalarda ishlatiladi",
+     "Ular turli hududlarni bildiradi"
+    ],
+    "a": 0,
+    "e": "1-modda: Ular bir ma’noni anglatadi."
+   },
+   {
+    "q": "Davlat organlari va mansabdor shaxslar kimning oldida mas’ul?",
+    "o": [
+     "Jamiyat va fuqarolar oldida",
+     "Faqat Vazirlar Mahkamasi oldida",
+     "Faqat siyosiy partiyalar oldida",
+     "Xalqaro tashkilotlar oldida"
+    ],
+    "a": 0,
+    "e": "2-modda: Jamiyat va fuqarolar oldida."
+   },
+   {
+    "q": "O‘zbekiston hududida yashovchi millat va elatlarning tillariga davlat qanday munosabatda bo‘ladi?",
+    "o": [
+     "Ularning barchasini davlat tili deb e’lon qiladi",
+     "Faqat oilada ishlatilishiga ruxsat beradi",
+     "Ularning rivojlanishini mahalliy hokimliklarga topshiradi",
+     "Hurmat qilinishini ta’minlaydi va rivojlanishi uchun sharoit yaratadi"
+    ],
+    "a": 3,
+    "e": "4-modda: Hurmat qilinishini ta’minlaydi va rivojlanishi uchun sharoit yaratadi."
+   },
+   {
+    "q": "Davlat ramzlari qanday tasdiqlanadi va kimning himoyasida bo‘ladi?",
+    "o": [
+     "Referendum bilan tasdiqlanadi, mahalla himoyasida bo‘ladi",
+     "Hukumat qarori bilan tasdiqlanadi, sud himoyasida bo‘ladi",
+     "Qonun bilan tasdiqlanadi, davlat himoyasida bo‘ladi",
+     "Prezident farmoni bilan tasdiqlanadi, partiyalar himoyasida bo‘ladi"
+    ],
+    "a": 2,
+    "e": "5-modda: Davlat ramzlari qonun bilan tasdiqlanadi va davlat himoyasidadir."
    }
   ],
   "2": [
@@ -156,6 +200,28 @@
     ],
     "a": 0,
     "e": "11-modda: Hokimiyat uchga bo‘linadi: qonun chiqaruvchi, ijro etuvchi, sud."
+   },
+   {
+    "q": "Konstitutsiyada nazarda tutilmagan tartibda davlat hokimiyati vakolatlarini o‘zlashtirish qanday baholanadi?",
+    "o": [
+     "Favqulodda holatda qonuniy hisoblanadi",
+     "Konstitutsiyaga xilof hisoblanadi va javobgarlikka tortishga asos bo‘ladi",
+     "Faqat ogohlantirish berishga asos bo‘ladi",
+     "Referendumdan keyin o‘z-o‘zidan qonuniylashadi"
+    ],
+    "a": 1,
+    "e": "7-modda: Konstitutsiyaga xilof hisoblanadi va javobgarlikka tortishga asos bo‘ladi."
+   },
+   {
+    "q": "Quyidagilardan qaysi biri O‘zbekiston xalqi nomidan ish olib borishga haqli emas?",
+    "o": [
+     "Siyosiy partiya",
+     "Xalq saylagan Oliy Majlis",
+     "Xalq saylagan Prezident",
+     "Oliy Majlis va Prezidentning ikkalasi"
+    ],
+    "a": 0,
+    "e": "10-modda: Siyosiy partiya, jamoat birlashmasi yoki alohida shaxs xalq nomidan ish olib borishga haqli emas."
    }
   ],
   "3": [
@@ -180,6 +246,94 @@
     ],
     "a": 2,
     "e": "16-modda: Hech bir qonun Konstitutsiyaga zid bo‘lmaydi."
+   },
+   {
+    "q": "Konstitutsiya mamlakat hududida qanday amal qiladi?",
+    "o": [
+     "Faqat tegishli qonun qabul qilingandan keyin",
+     "Faqat Toshkent shahri va viloyat markazlarida",
+     "Faqat sudlar uchun tavsiya sifatida",
+     "To‘g‘ridan-to‘g‘ri, butun hududda"
+    ],
+    "a": 3,
+    "e": "15-modda: Mamlakatning butun hududida to‘g‘ridan-to‘g‘ri amal qiladi."
+   },
+   {
+    "q": "Alohida hududlarda maxsus huquqiy rejim nima bilan o‘rnatilishi mumkin?",
+    "o": [
+     "Hokimning qarori bilan",
+     "Vazirlar Mahkamasining farmoyishi bilan",
+     "Konstitutsiyaviy Qonun bilan",
+     "Oliy sud plenumining qarori bilan"
+    ],
+    "a": 2,
+    "e": "15-modda: Konstitutsiyaviy Qonun bilan."
+   },
+   {
+    "q": "Xalqaro shartnomada qonundagidan boshqacha qoida belgilangan bo‘lsa, nima qo‘llaniladi?",
+    "o": [
+     "O‘zbekiston qonunining qoidalari",
+     "Xalqaro shartnoma qoidalari",
+     "Keyinroq qabul qilingan hujjat qoidalari",
+     "Sud o‘zi tanlagan qoida"
+    ],
+    "a": 1,
+    "e": "15-modda: Xalqaro shartnoma qoidalari."
+   },
+   {
+    "q": "O‘zbekistonning xalqaro shartnomalari qanday o‘rin tutadi?",
+    "o": [
+     "O‘zbekiston huquqiy tizimining tarkibiy qismidir",
+     "Huquqiy tizimga kirmaydigan siyosiy hujjatdir",
+     "Faqat Tashqi ishlar vazirligi uchun majburiydir",
+     "Konstitutsiyadan ustun turuvchi hujjatdir"
+    ],
+    "a": 0,
+    "e": "15-modda: O‘zbekiston huquqiy tizimining tarkibiy qismidir."
+   },
+   {
+    "q": "Davlat organlari, mansabdor shaxslar va fuqarolar nimaga muvofiq ish yuritadilar?",
+    "o": [
+     "Faqat yuqori organ buyruqlariga",
+     "Siyosiy partiyalar dasturlariga",
+     "Jamoat birlashmalari nizomlariga",
+     "Konstitutsiya va qonunlarga"
+    ],
+    "a": 3,
+    "e": "15-modda: Konstitutsiya va qonunlarga."
+   },
+   {
+    "q": "O‘zbekiston qonunlari nimaning asosida va nimani ijro etish yuzasidan qabul qilinadi?",
+    "o": [
+     "Vazirlar Mahkamasi qarorlarining",
+     "Xorijiy davlatlar qonunlarining",
+     "O‘zbekiston Respublikasi Konstitutsiyasining",
+     "Siyosiy partiyalar kelishuvining"
+    ],
+    "a": 2,
+    "e": "16-modda: Qonunlar Konstitutsiya asosida va uni ijro etish yuzasidan qabul qilinadi."
+   },
+   {
+    "q": "Normativ-huquqiy hujjat Konstitutsiya normalariga zid bo‘lishi mumkinmi?",
+    "o": [
+     "Ha, agar uni Prezident imzolagan bo‘lsa",
+     "Yo‘q, birorta hujjat zid bo‘lishi mumkin emas",
+     "Ha, agar u vaqtincha amal qilsa",
+     "Ha, agar u mahalliy ahamiyatga ega bo‘lsa"
+    ],
+    "a": 1,
+    "e": "16-modda: Yo‘q, birorta hujjat zid bo‘lishi mumkin emas."
+   },
+   {
+    "q": "Konstitutsiya qoidalarini qanday talqin etish mumkin emas?",
+    "o": [
+     "O‘zbekistonning huquq va manfaatlariga zarar yetkazadigan tarzda",
+     "Xalqaro huquq normalariga tayangan holda",
+     "Birinchi bo‘limdagi asosiy prinsiplarga mos holda",
+     "Fuqarolarning huquqlarini hisobga olgan holda"
+    ],
+    "a": 0,
+    "e": "16-modda: O‘zbekistonning huquq va manfaatlariga zarar yetkazadigan tarzda."
    }
   ],
   "4": [
@@ -204,6 +358,94 @@
     ],
     "a": 3,
     "e": "17-modda: Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik."
+   },
+   {
+    "q": "O‘zbekiston xalqaro munosabatlarda qanday maqomga ega?",
+    "o": [
+     "Kuzatuvchi davlat",
+     "Cheklangan huquqli ishtirokchi",
+     "Boshqa davlat homiyligidagi hudud",
+     "To‘la huquqli subyekt"
+    ],
+    "a": 3,
+    "e": "17-modda: To‘la huquqli subyekt."
+   },
+   {
+    "q": "Boshqa davlatlarning ichki ishlariga nisbatan tashqi siyosatda qaysi prinsip belgilangan?",
+    "o": [
+     "Nazorat qilish",
+     "Vositachilikni majburlash",
+     "Aralashmaslik",
+     "Ustunlikka erishish"
+    ],
+    "a": 2,
+    "e": "17-modda: Aralashmaslik."
+   },
+   {
+    "q": "Davlatlar o‘rtasidagi nizolar qanday hal etilishi kerak?",
+    "o": [
+     "Kuch bilan tahdid qilib",
+     "Tinch yo‘l bilan",
+     "Iqtisodiy qamal orqali",
+     "Kuchliroq davlat qarori bilan"
+    ],
+    "a": 1,
+    "e": "17-modda: Tinch yo‘l bilan."
+   },
+   {
+    "q": "Tashqi siyosat davlatlarning qanday tengligiga asoslanadi?",
+    "o": [
+     "Suveren tengligiga",
+     "Iqtisodiy tengligiga",
+     "Harbiy tengligiga",
+     "Hududiy tengligiga"
+    ],
+    "a": 0,
+    "e": "17-modda: Suveren tengligiga."
+   },
+   {
+    "q": "Qaysi biri O‘zbekiston tashqi siyosatining prinsiplari qatorida sanalgan?",
+    "o": [
+     "Chegaralarni bir tomonlama o‘zgartirish",
+     "Harbiy ustunlikni saqlash",
+     "Yopiq iqtisodiyotni yuritish",
+     "Chegaralarning buzilmasligi"
+    ],
+    "a": 3,
+    "e": "17-modda: Chegaralarning buzilmasligi."
+   },
+   {
+    "q": "O‘zbekiston qanday tashqi siyosatni amalga oshiradi?",
+    "o": [
+     "Yakkalanish",
+     "Harbiy kengayish",
+     "Tinchliksevar",
+     "To‘liq betaraflik"
+    ],
+    "a": 2,
+    "e": "18-modda: Tinchliksevar tashqi siyosatni amalga oshiradi."
+   },
+   {
+    "q": "O‘zbekiston hamdo‘stlik va davlatlararo tuzilmalarga nisbatan nima qila oladi?",
+    "o": [
+     "Kirishi mumkin, lekin chiqishi mumkin emas",
+     "Kirishi ham, ulardan chiqishi ham mumkin",
+     "Faqat kuzatuvchi bo‘lib qatnashishi mumkin",
+     "Ularga umuman kira olmaydi"
+    ],
+    "a": 1,
+    "e": "18-modda: Kirishi ham, ulardan chiqishi ham mumkin."
+   },
+   {
+    "q": "Ittifoqlar tuzishda davlat nimadan kelib chiqadi?",
+    "o": [
+     "Xalqning oliy manfaatlari, farovonligi va xavfsizligidan",
+     "Qo‘shni davlatlarning talablaridan",
+     "Xalqaro tashkilotlarning ko‘rsatmalaridan",
+     "Siyosiy partiyalarning kelishuvidan"
+    ],
+    "a": 0,
+    "e": "18-modda: Xalqning oliy manfaatlari, farovonligi va xavfsizligidan."
    }
   ],
   "5": [
@@ -239,6 +481,83 @@
     ],
     "a": 1,
     "e": "19-modda: Huquqlar tug‘ilgandan tegishli, hamma qonun oldida teng."
+   },
+   {
+    "q": "Inson huquq va erkinliklari unga qachondan boshlab tegishli?",
+    "o": [
+     "Pasport olganidan boshlab",
+     "16 yoshga to‘lganidan boshlab",
+     "18 yoshga to‘lganidan boshlab",
+     "Tug‘ilganidan boshlab"
+    ],
+    "a": 3,
+    "e": "19-modda: Tug‘ilganidan boshlab."
+   },
+   {
+    "q": "Imtiyozlar qanday belgilanadi?",
+    "o": [
+     "Har bir idora rahbarining xohishiga ko‘ra",
+     "Faqat davlat xizmatchilari uchun",
+     "Faqat qonunga muvofiq, ijtimoiy adolat prinsiplariga mos holda",
+     "Sud hukmi asosida alohida shaxslar uchun"
+    ],
+    "a": 2,
+    "e": "19-modda: Faqat qonunga muvofiq, ijtimoiy adolat prinsiplariga mos holda."
+   },
+   {
+    "q": "Insonni konstitutsiyaviy huquqlaridan nimasiz mahrum etib bo‘lmaydi?",
+    "o": [
+     "Hokim ruxsatisiz",
+     "Sud qarorisiz",
+     "Prokuror talabisiz",
+     "Mahalla xulosasisiz"
+    ],
+    "a": 1,
+    "e": "20-modda: Huquq va erkinliklardan sud qarorisiz mahrum etishga hech kim haqli emas."
+   },
+   {
+    "q": "Davlat organlari insonga nisbatan qo‘llaydigan huquqiy ta’sir choralari qaysi prinsipga asoslanishi kerak?",
+    "o": [
+     "Mutanosiblik",
+     "Kollegiallik",
+     "Yakkaboshchilik",
+     "Qat’iylik"
+    ],
+    "a": 0,
+    "e": "20-modda: Mutanosiblik."
+   },
+   {
+    "q": "Inson va davlat organlari munosabatlarida qonunchilikdagi ziddiyat va noaniqliklar qanday talqin etiladi?",
+    "o": [
+     "Davlat organi foydasiga",
+     "Yuqori turuvchi organ foydasiga",
+     "Oldin murojaat qilgan tomon foydasiga",
+     "Inson foydasiga"
+    ],
+    "a": 3,
+    "e": "20-modda: Inson foydasiga."
+   },
+   {
+    "q": "Insonga qonunchilikda belgilanmagan majburiyatni yuklash mumkinmi?",
+    "o": [
+     "Ha, ish beruvchi talab qilsa",
+     "Ha, mahalla qaror qilsa",
+     "Uning roziligisiz mumkin emas",
+     "Ha, davlat organi buyursa"
+    ],
+    "a": 2,
+    "e": "21-modda: Uning roziligisiz mumkin emas."
+   },
+   {
+    "q": "Inson o‘z huquqlarini amalga oshirishda nimaga putur yetkazmasligi shart?",
+    "o": [
+     "Faqat o‘z oilasining mulkiy manfaatlariga",
+     "Boshqalar, jamiyat va davlatning huquq va manfaatlariga",
+     "Faqat davlat organlarining obro‘siga",
+     "Faqat ish beruvchining manfaatlariga"
+    ],
+    "a": 1,
+    "e": "21-modda: Boshqalar, jamiyat va davlatning huquq va manfaatlariga."
    }
   ],
   "6": [
@@ -274,6 +593,83 @@
     ],
     "a": 2,
     "e": "24-modda: Chet elliklar va fuqaroligi yo‘qlar huquqi."
+   },
+   {
+    "q": "Qoraqalpog‘iston Respublikasi fuqarosi ayni vaqtda qaysi davlat fuqarosi hisoblanadi?",
+    "o": [
+     "O‘zbekiston Respublikasining",
+     "Hech qaysi boshqa davlatning",
+     "Qo‘shni davlatlardan birining",
+     "MDH davlatlarining barchasining"
+    ],
+    "a": 0,
+    "e": "22-modda: O‘zbekiston Respublikasining."
+   },
+   {
+    "q": "O‘zbekiston fuqaroligi unga ega bo‘lish asosiga qarab farq qiladimi?",
+    "o": [
+     "Ha, tug‘ma fuqaroning huquqi ko‘proq",
+     "Ha, 10 yildan keyin tenglashadi",
+     "Ha, chet elda tug‘ilganlar uchun cheklangan",
+     "Yo‘q, u hamma uchun teng"
+    ],
+    "a": 3,
+    "e": "22-modda: Yo‘q, u hamma uchun teng."
+   },
+   {
+    "q": "Fuqarolikni yo‘qotish asoslari va tartibi nima bilan belgilanadi?",
+    "o": [
+     "Hokim qarori bilan",
+     "Konsullik buyrug‘i bilan",
+     "Qonun bilan",
+     "Mahalla yig‘ini qarori bilan"
+    ],
+    "a": 2,
+    "e": "22-modda: Qonun bilan."
+   },
+   {
+    "q": "O‘zbekiston o‘z fuqarolarini qayerda himoya qiladi?",
+    "o": [
+     "Faqat O‘zbekiston hududida",
+     "O‘z hududida ham, uning tashqarisida ham",
+     "Faqat elchixona binosi ichida",
+     "Faqat shartnoma tuzilgan davlatlarda"
+    ],
+    "a": 1,
+    "e": "23-modda: O‘z hududida ham, uning tashqarisida ham."
+   },
+   {
+    "q": "O‘zbekiston fuqarosini boshqa davlatga berib yuborish mumkinmi?",
+    "o": [
+     "Yo‘q, mumkin emas",
+     "Ha, sud qarori bo‘lsa",
+     "Ha, u jinoyat qilgan bo‘lsa",
+     "Ha, Prezident rozi bo‘lsa"
+    ],
+    "a": 0,
+    "e": "23-modda: Yo‘q, mumkin emas."
+   },
+   {
+    "q": "Davlat xorijda yashayotgan vatandoshlar bilan nima qiladi?",
+    "o": [
+     "Ularga avtomatik ravishda fuqarolik beradi",
+     "Ularni O‘zbekistonga majburiy qaytaradi",
+     "Ular bilan aloqani faqat xususiy tashkilotlarga topshiradi",
+     "Aloqalarni saqlash va rivojlantirish haqida g‘amxo‘rlik qiladi"
+    ],
+    "a": 3,
+    "e": "23-modda: Aloqalarni saqlash va rivojlantirish haqida g‘amxo‘rlik qiladi."
+   },
+   {
+    "q": "O‘zbekiston hududidagi chet el fuqarolari qanday burchlarni ado etadilar?",
+    "o": [
+     "Faqat o‘z davlati qonunlarida belgilangan",
+     "Hech qanday burchni ado etmaydilar",
+     "Konstitutsiya, qonunlar va xalqaro shartnomalarda belgilangan",
+     "Faqat ish beruvchi belgilagan"
+    ],
+    "a": 2,
+    "e": "24-modda: Konstitutsiya, qonunlar va xalqaro shartnomalarda belgilangan."
    }
   ],
   "7": [
@@ -443,6 +839,61 @@
     ],
     "a": 3,
     "e": "39-modda: Partiya va birlashmalarga uyushish."
+   },
+   {
+    "q": "Fuqarolar davlat ishlarini boshqarishda qanday ishtirok etadilar?",
+    "o": [
+     "Faqat o‘z vakillari orqali",
+     "Bevosita hamda o‘z vakillari orqali",
+     "Faqat referendum kunida",
+     "Faqat davlat xizmatiga kirgandan keyin"
+    ],
+    "a": 1,
+    "e": "36-modda: Bevosita hamda o‘z vakillari orqali."
+   },
+   {
+    "q": "Davlat xizmatini o‘tash bilan bog‘liq cheklovlar nima bilan belgilanadi?",
+    "o": [
+     "Qonun bilan",
+     "Idora rahbari buyrug‘i bilan",
+     "Kasaba uyushmasi qarori bilan",
+     "Mehnat jamoasi yig‘ilishi bilan"
+    ],
+    "a": 0,
+    "e": "37-modda: Qonun bilan."
+   },
+   {
+    "q": "Hokimiyat organlari miting yoki namoyishni qaysi asosda taqiqlashi mumkin?",
+    "o": [
+     "Mavzusi yoqmagani uchun",
+     "Ishtirokchilari kam bo‘lgani uchun",
+     "Ish kuniga to‘g‘ri kelgani uchun",
+     "Faqat xavfsizlik nuqtai nazaridan"
+    ],
+    "a": 3,
+    "e": "38-modda: Faqat xavfsizlik nuqtai nazaridan."
+   },
+   {
+    "q": "Vakillik organlarida ozchilikni tashkil etuvchi muxolifatchilar haqida nima deyilgan?",
+    "o": [
+     "Ular ovoz berishda qatnasha olmaydi",
+     "Ular ko‘pchilik fikriga qo‘shilishga majbur",
+     "Ularning huquq va qadr-qimmatini hech kim kamsitishi mumkin emas",
+     "Ular alohida ruxsat bilan so‘zga chiqadi"
+    ],
+    "a": 2,
+    "e": "39-modda: Ularning huquq va qadr-qimmatini hech kim kamsitishi mumkin emas."
+   },
+   {
+    "q": "Ariza, taklif va shikoyatlar qanday ko‘rib chiqilishi shart?",
+    "o": [
+     "Mansabdor shaxs bo‘sh vaqtida",
+     "Qonunda belgilangan tartibda va muddatlarda",
+     "Faqat jamoaviy murojaat bo‘lsa",
+     "Faqat sud topshirig‘i bilan"
+    ],
+    "a": 1,
+    "e": "40-modda: Qonunda belgilangan tartibda va muddatlarda."
    }
   ],
   "9": [
@@ -612,6 +1063,61 @@
     ],
     "a": 3,
     "e": "58-modda: Xotin-qizlar va erkaklar teng."
+   },
+   {
+    "q": "Davlat organining qonunga xilof qarori tufayli yetkazilgan zararni kim qoplaydi?",
+    "o": [
+     "Davlat",
+     "Mahalla",
+     "Jabrlanuvchining o‘zi",
+     "Sug‘urta kompaniyasi"
+    ],
+    "a": 0,
+    "e": "55-modda: Zararning o‘rni davlat tomonidan qoplanishi huquqi bor."
+   },
+   {
+    "q": "Inson huquqlarini himoya qiluvchi xalqaro organlarga qachon murojaat qilish mumkin?",
+    "o": [
+     "Sudga murojaat qilishdan oldin",
+     "Faqat Oliy Majlis ruxsat bergandan keyin",
+     "Faqat chet elda yashaganda",
+     "Davlatning barcha ichki huquqiy himoya vositalaridan foydalanib bo‘lingandan keyin"
+    ],
+    "a": 3,
+    "e": "55-modda: Davlatning barcha ichki huquqiy himoya vositalaridan foydalanib bo‘lingandan keyin."
+   },
+   {
+    "q": "Buzilgan huquqni tiklash uchun ish qanday sudda ko‘rilishi kafolatlanadi?",
+    "o": [
+     "Tezkor, yopiq va harbiy",
+     "Faqat yuqori turuvchi",
+     "Vakolatli, mustaqil va xolis",
+     "Tomonlar pul to‘lagan xususiy"
+    ],
+    "a": 2,
+    "e": "55-modda: Vakolatli, mustaqil va xolis."
+   },
+   {
+    "q": "Inson huquqlari bo‘yicha milliy institutlar nima qiladi?",
+    "o": [
+     "Sudlarning o‘rnini bosadi va hukm chiqaradi",
+     "Inson huquqlarini himoya qilishning mavjud shakl va vositalarini to‘ldiradi",
+     "Qonunlarni qabul qiladi va imzolaydi",
+     "Prokuratura organlariga rahbarlik qiladi"
+    ],
+    "a": 1,
+    "e": "56-modda: Inson huquqlarini himoya qilishning mavjud shakl va vositalarini to‘ldiradi."
+   },
+   {
+    "q": "Davlat nogironligi bo‘lgan shaxslarga axborot olishda nimani ta’minlaydi?",
+    "o": [
+     "Zarur axborotni to‘sqinliksiz olish imkoniyatini",
+     "Axborotni faqat pullik olish imkoniyatini",
+     "Axborotni faqat vasiysi orqali olish imkoniyatini",
+     "Axborotni yilda bir marta olish imkoniyatini"
+    ],
+    "a": 0,
+    "e": "57-modda: Zarur axborotni to‘sqinliksiz olish imkoniyatini."
    }
   ],
   "11": [
@@ -680,6 +1186,50 @@
     ],
     "a": 2,
     "e": "61-modda: Merosni asrash."
+   },
+   {
+    "q": "Fuqarolar xalqning qanday merosini asrab-avaylashi shart?",
+    "o": [
+     "Faqat tarixiy va me’moriy",
+     "Faqat davlat ro‘yxatidagi moddiy",
+     "Faqat o‘z oilasiga tegishli",
+     "Tarixiy, ma’naviy, madaniy, ilmiy va tabiiy"
+    ],
+    "a": 3,
+    "e": "61-modda: Tarixiy, ma’naviy, madaniy, ilmiy va tabiiy."
+   },
+   {
+    "q": "Soliq va yig‘imlar qanday bo‘lishi kerak?",
+    "o": [
+     "Hamma uchun bir xil summada belgilangan",
+     "Har oyda yangidan belgilanadigan",
+     "Adolatli va konstitutsiyaviy huquqlarga to‘sqinlik qilmaydigan",
+     "Faqat tadbirkorlardan undiriladigan"
+    ],
+    "a": 2,
+    "e": "63-modda: Adolatli va konstitutsiyaviy huquqlarga to‘sqinlik qilmaydigan."
+   },
+   {
+    "q": "Harbiy xizmat o‘rniga qonunda qanday xizmat nazarda tutilgan?",
+    "o": [
+     "Diplomatik xizmat",
+     "Muqobil xizmat",
+     "Xususiy qo‘riqlash xizmati",
+     "Volontyorlik xizmati"
+    ],
+    "a": 1,
+    "e": "64-modda: Muqobil xizmat."
+   },
+   {
+    "q": "Fuqarolar boshqa insonlarning nimalarini hurmat qilishga majbur?",
+    "o": [
+     "Huquqlari, erkinliklari, sha’ni va qadr-qimmatini",
+     "Faqat mulkini va daromadini",
+     "Faqat siyosiy qarashlarini",
+     "Faqat lavozimi va unvonini"
+    ],
+    "a": 0,
+    "e": "60-modda: Huquqlari, erkinliklari, sha’ni va qadr-qimmatini."
    }
   ],
   "12": [
@@ -726,6 +1276,72 @@
     ],
     "a": 3,
     "e": "66-modda: Mulkdor egalik qiladi, foydalanadi, tasarruf etadi."
+   },
+   {
+    "q": "O‘zbekiston iqtisodiyotining negizini nima tashkil etadi?",
+    "o": [
+     "Faqat davlat mulki",
+     "Faqat xususiy mulk",
+     "Faqat chet el sarmoyasi",
+     "Xilma-xil shakllardagi mulk"
+    ],
+    "a": 3,
+    "e": "65-modda: Xilma-xil shakllardagi mulk."
+   },
+   {
+    "q": "Mulkdorni mol-mulkidan qachon mahrum etish mumkin?",
+    "o": [
+     "Hokim qarori chiqqan har qanday holda",
+     "Mulkdor chet elga chiqib ketganda",
+     "Qonunda nazarda tutilgan hol va tartibda, sud qaroriga asosan",
+     "Qo‘shnilar shikoyat qilganda"
+    ],
+    "a": 2,
+    "e": "65-modda: Qonunda nazarda tutilgan hol va tartibda, sud qaroriga asosan."
+   },
+   {
+    "q": "Davlat iqtisodiy faoliyat erkinligini kafolatlashda kimlarning huquqlari ustuvorligini hisobga oladi?",
+    "o": [
+     "Monopoliyalarning",
+     "Iste’molchilarning",
+     "Chet ellik ishlab chiqaruvchilarning",
+     "Banklarning"
+    ],
+    "a": 1,
+    "e": "65-modda: Iste’molchilarning."
+   },
+   {
+    "q": "Mol-mulkdan foydalanish nimaga zarar yetkazmasligi kerak?",
+    "o": [
+     "Atrof-muhitga",
+     "Raqobatchilar foydasiga",
+     "Bozor narxiga",
+     "Mulkdorning obro‘siga"
+    ],
+    "a": 0,
+    "e": "66-modda: Atrof-muhitga."
+   },
+   {
+    "q": "Tadbirkorlar faoliyat yo‘nalishlarini qanday tanlaydi?",
+    "o": [
+     "Hokimlik bergan ro‘yxat bo‘yicha",
+     "Faqat vazirlik topshirig‘i bilan",
+     "Faqat bitta sohada umrbod",
+     "Qonunchilikka muvofiq, mustaqil ravishda"
+    ],
+    "a": 3,
+    "e": "67-modda: Qonunchilikka muvofiq, mustaqil ravishda."
+   },
+   {
+    "q": "Yer xususiy mulk bo‘lishi mumkinmi?",
+    "o": [
+     "Yo‘q, hech qanday holda",
+     "Ha, hech qanday shartsiz",
+     "Ha, qonunda nazarda tutilgan shartlar asosida va tartibda",
+     "Ha, faqat chet el fuqarolari uchun"
+    ],
+    "a": 2,
+    "e": "68-modda: Ha, qonunda nazarda tutilgan shartlar asosida va tartibda."
    }
   ],
   "13": [
@@ -805,6 +1421,39 @@
     ],
     "a": 2,
     "e": "74-modda: Siyosiy partiyalar, oshkora hisobot."
+   },
+   {
+    "q": "Maxfiy jamiyatlar va birlashmalar haqida nima deyilgan?",
+    "o": [
+     "Ular ro‘yxatdan o‘tsa faoliyat yuritadi",
+     "Ularni tashkil etish taqiqlanadi",
+     "Ular faqat ilmiy maqsadda tuziladi",
+     "Ular Prezident ruxsati bilan tuziladi"
+    ],
+    "a": 1,
+    "e": "71-modda: Ularni tashkil etish taqiqlanadi."
+   },
+   {
+    "q": "Siyosiy partiyalar moliyalashtirish manbalari haqida kimga oshkora hisobot beradi?",
+    "o": [
+     "Qonunchilik palatasiga yoki u vakolat bergan organga",
+     "Oliy sudga yoki prokuraturaga",
+     "Markaziy bankka yoki soliq organiga",
+     "Mahalla faollariga yoki hokimga"
+    ],
+    "a": 0,
+    "e": "74-modda: Qonunchilik palatasiga yoki u vakolat bergan organga."
+   },
+   {
+    "q": "Davlat diniy tashkilotlarga qanday munosabatda bo‘ladi?",
+    "o": [
+     "Ularning rahbarlarini tayinlaydi",
+     "Ulardan birini davlat dini tashkiloti deb e’lon qiladi",
+     "Ularning barcha faoliyatini moliyalashtiradi",
+     "Ularning faoliyatiga aralashmaydi"
+    ],
+    "a": 3,
+    "e": "75-modda: Ularning faoliyatiga aralashmaydi."
    }
   ],
   "14": [
@@ -862,6 +1511,61 @@
     ],
     "a": 3,
     "e": "80-modda: Farzand ota-onaga g‘amxo‘rlik qiladi."
+   },
+   {
+    "q": "Nikoh nimaga asoslanadi?",
+    "o": [
+     "Ota-onalarning o‘zaro kelishuviga",
+     "Tomonlarning mulkiy ahvoliga",
+     "Nikohlanuvchilarning ixtiyoriy roziligi va teng huquqliligiga",
+     "Mahalla raisining tavsiyasiga"
+    ],
+    "a": 2,
+    "e": "76-modda: Nikohlanuvchilarning ixtiyoriy roziligi va teng huquqliligiga."
+   },
+   {
+    "q": "Farzandlarning qonun oldidagi tengligi ota-onasining fuqarolik holatiga bog‘liqmi?",
+    "o": [
+     "Ha, faqat qonuniy nikohda tug‘ilganlar teng",
+     "Yo‘q, nasl-nasabi va fuqarolik holatidan qat’i nazar tengdirlar",
+     "Ha, ikkala ota-ona fuqaro bo‘lsagina teng",
+     "Ha, ota-ona ajrashmagan bo‘lsagina teng"
+    ],
+    "a": 1,
+    "e": "78-modda: Yo‘q, nasl-nasabi va fuqarolik holatidan qat’i nazar tengdirlar."
+   },
+   {
+    "q": "Yetim bolalarni boqish va tarbiyalashni kim ta’minlaydi?",
+    "o": [
+     "Davlat va jamiyat",
+     "Faqat yaqin qarindoshlari",
+     "Faqat xayriya tashkilotlari",
+     "Faqat maktab ma’muriyati"
+    ],
+    "a": 0,
+    "e": "77-modda: Davlat va jamiyat."
+   },
+   {
+    "q": "Qanday farzandlar ota-onasi haqida g‘amxo‘rlik qilishga majbur?",
+    "o": [
+     "Barcha farzandlar, yoshidan qat’i nazar",
+     "Faqat to‘ng‘ich farzand",
+     "Faqat ota-onasi bilan birga yashaydigan farzand",
+     "Voyaga yetgan, mehnatga layoqatli farzandlar"
+    ],
+    "a": 3,
+    "e": "80-modda: Voyaga yetgan, mehnatga layoqatli farzandlar."
+   },
+   {
+    "q": "Davlat yoshlarning jamiyat va davlat hayotidagi ishtirokiga nisbatan nima qiladi?",
+    "o": [
+     "Ishtirokini 25 yoshgacha cheklaydi",
+     "Faqat o‘qishni tugatganlarga ruxsat beradi",
+     "Faol ishtirok etishini rag‘batlantiradi",
+     "Ota-onasining roziligiga bog‘liq qiladi"
+    ],
+    "a": 2,
+    "e": "79-modda: Faol ishtirok etishini rag‘batlantiradi."
    }
   ],
   "15": [
@@ -886,6 +1590,94 @@
     ],
     "a": 2,
     "e": "81-modda: OAV erkin, ishonchlilik uchun javobgar."
+   },
+   {
+    "q": "Ommaviy axborot vositalari nima uchun javobgar?",
+    "o": [
+     "Har bir o‘quvchining fikri uchun",
+     "O‘zi taqdim etadigan axborotning ishonchliligi uchun",
+     "Davlat organlari qarorlari uchun",
+     "Boshqa nashrlarning xatolari uchun"
+    ],
+    "a": 1,
+    "e": "81-modda: O‘zi taqdim etadigan axborotning ishonchliligi uchun."
+   },
+   {
+    "q": "Davlat ommaviy axborot vositalarining qaysi huquqlari amalga oshirilishini kafolatlaydi?",
+    "o": [
+     "Axborotni izlash, olish, undan foydalanish va tarqatish",
+     "Davlat sirlarini erkin e’lon qilish",
+     "Sud hukmlarini bekor qilish va o‘zgartirish",
+     "Davlat organlariga ko‘rsatma berish"
+    ],
+    "a": 0,
+    "e": "81-modda: Axborotni izlash, olish, undan foydalanish va tarqatish."
+   },
+   {
+    "q": "Ommaviy axborot vositalari nimaga muvofiq ish olib boradi?",
+    "o": [
+     "Hokimlik topshirig‘iga",
+     "Reklama beruvchi talabiga",
+     "Siyosiy partiya dasturiga",
+     "Qonunga"
+    ],
+    "a": 3,
+    "e": "81-modda: Qonunga."
+   },
+   {
+    "q": "Konstitutsiyada senzura haqida nima deyilgan?",
+    "o": [
+     "Senzura faqat televideniyeda qo‘llanadi",
+     "Senzura saylov davrida qo‘llanadi",
+     "Senzuraga yo‘l qo‘yilmaydi",
+     "Senzura sud ruxsati bilan qo‘llanadi"
+    ],
+    "a": 2,
+    "e": "82-modda: Senzuraga yo‘l qo‘yilmaydi."
+   },
+   {
+    "q": "Ommaviy axborot vositalari faoliyatiga to‘sqinlik qilish nimaga sabab bo‘ladi?",
+    "o": [
+     "Nashrning yopilishiga",
+     "Qonunga muvofiq javobgarlikka",
+     "Faqat og‘zaki tanbehga",
+     "Hech qanday oqibatga olib kelmaydi"
+    ],
+    "a": 1,
+    "e": "82-modda: Qonunga muvofiq javobgarlikka."
+   },
+   {
+    "q": "Konstitutsiya ommaviy axborot vositalarini qanday ta’riflaydi?",
+    "o": [
+     "Erkin",
+     "Davlatga qarashli",
+     "Hukumatga bo‘ysunuvchi",
+     "Faqat xususiy"
+    ],
+    "a": 0,
+    "e": "81-modda: Ommaviy axborot vositalari erkindir."
+   },
+   {
+    "q": "Qaysi harakat Konstitutsiyaga ko‘ra javobgarlikka sabab bo‘ladi?",
+    "o": [
+     "Ommaviy axborot vositasidan axborot olish",
+     "Gazetaga maqola yozish",
+     "Jurnalist savoliga javob bermaslik",
+     "Ommaviy axborot vositasi ishiga aralashish"
+    ],
+    "a": 3,
+    "e": "82-modda: Ommaviy axborot vositalari faoliyatiga aralashish qonunga muvofiq javobgarlikka sabab bo‘ladi."
+   },
+   {
+    "q": "Ommaviy axborot vositalari faoliyatining erkinligini kim kafolatlaydi?",
+    "o": [
+     "Jurnalistlar uyushmasi",
+     "Xalqaro tashkilotlar",
+     "Davlat",
+     "Nashr egasi"
+    ],
+    "a": 2,
+    "e": "81-modda: Davlat ommaviy axborot vositalari faoliyatining erkinligini kafolatlaydi."
    }
   ],
   "16": [
@@ -910,6 +1702,94 @@
     ],
     "a": 2,
     "e": "83-modda: Viloyat, tuman, shahar, shaharcha, qishloq, ovul va Qoraqalpog‘iston."
+   },
+   {
+    "q": "Qaysi biri O‘zbekistonning ma’muriy-hududiy tuzilishida sanalgan?",
+    "o": [
+     "Okrug",
+     "Ovul",
+     "Kanton",
+     "Shtat"
+    ],
+    "a": 1,
+    "e": "83-modda: O‘zbekiston viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar va Qoraqalpog‘istondan iborat."
+   },
+   {
+    "q": "Qaysi biri O‘zbekiston tarkibiga kiruvchi respublika hisoblanadi?",
+    "o": [
+     "Qoraqalpog‘iston Respublikasi",
+     "Farg‘ona Respublikasi",
+     "Buxoro Respublikasi",
+     "Xorazm Respublikasi"
+    ],
+    "a": 0,
+    "e": "83-modda: O‘zbekiston, shuningdek, Qoraqalpog‘iston Respublikasidan iborat."
+   },
+   {
+    "q": "Qaysi biri O‘zbekiston ma’muriy-hududiy birliklari qatorida sanalmagan?",
+    "o": [
+     "Shaharcha",
+     "Qishloq",
+     "Tuman",
+     "Provinsiya"
+    ],
+    "a": 3,
+    "e": "83-modda: Ro‘yxatda viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar va ovullar bor."
+   },
+   {
+    "q": "Toshkent shahrining chegarasi kimning roziligi bilan o‘zgartiriladi?",
+    "o": [
+     "Toshkent shahar hokimining",
+     "Oliy sudning",
+     "Oliy Majlisning",
+     "Bosh prokurorning"
+    ],
+    "a": 2,
+    "e": "84-modda: Oliy Majlisning."
+   },
+   {
+    "q": "Yangi tuman tashkil qilish uchun nima kerak?",
+    "o": [
+     "Tuman aholisining imzolari",
+     "Oliy Majlisning roziligi",
+     "Vazirlikning buyrug‘i",
+     "Viloyat sudining qarori"
+    ],
+    "a": 1,
+    "e": "84-modda: Tumanlar tashkil qilish Oliy Majlisning roziligi bilan amalga oshiriladi."
+   },
+   {
+    "q": "Oliy Majlis roziligi bilan nima amalga oshiriladi?",
+    "o": [
+     "Viloyat, shahar va tumanlarni tashkil qilish hamda tugatish",
+     "Mahalla raisini saylash va lavozimidan ozod etish",
+     "Ko‘cha nomlarini berish va o‘zgartirish",
+     "Uy-joylarni ro‘yxatdan o‘tkazish"
+    ],
+    "a": 0,
+    "e": "84-modda: Viloyat, shahar va tumanlarni tashkil qilish hamda tugatish."
+   },
+   {
+    "q": "Viloyatlar chegarasini hokimlar o‘zaro kelishib o‘zgartira oladimi?",
+    "o": [
+     "Ha, ikkala hokim rozi bo‘lsa",
+     "Ha, aholi yig‘ini rozi bo‘lsa",
+     "Ha, Bosh vazir ruxsat bersa",
+     "Yo‘q, Oliy Majlis roziligi kerak"
+    ],
+    "a": 3,
+    "e": "84-modda: Viloyatlar chegaralarini o‘zgartirish Oliy Majlis roziligi bilan amalga oshiriladi."
+   },
+   {
+    "q": "Ma’muriy-hududiy birliklar qaysi qatorda to‘g‘ri sanalgan?",
+    "o": [
+     "Viloyat, okrug, shtat, qishloq, ovul",
+     "Respublika, kanton, tuman, shaharcha",
+     "Viloyat, tuman, shahar, shaharcha, qishloq, ovul",
+     "O‘lka, tuman, shahar, posyolka, xutor"
+    ],
+    "a": 2,
+    "e": "83-modda: Viloyat, tuman, shahar, shaharcha, qishloq, ovul."
    }
   ],
   "17": [
@@ -978,6 +1858,50 @@
     ],
     "a": 2,
     "e": "88-modda: Hududi roziligisiz o‘zgarmaydi."
+   },
+   {
+    "q": "Qoraqalpog‘iston Konstitutsiyasi haqida qaysi fikr to‘g‘ri?",
+    "o": [
+     "O‘zbekiston Konstitutsiyasidan ustun turadi",
+     "O‘zbekiston Konstitutsiyasiga zid bo‘lishi mumkin emas",
+     "Har yili qayta tasdiqlanishi shart",
+     "Faqat Nukus shahrida amal qiladi"
+    ],
+    "a": 1,
+    "e": "86-modda: O‘zbekiston Konstitutsiyasiga zid bo‘lishi mumkin emas."
+   },
+   {
+    "q": "Qoraqalpog‘iston o‘z ma’muriy-hududiy tuzilishi masalalarini qanday hal qiladi?",
+    "o": [
+     "Mustaqil",
+     "Vazirlar Mahkamasi ruxsati bilan",
+     "Qo‘shni viloyatlar bilan birga",
+     "Xalqaro tashkilot nazoratida"
+    ],
+    "a": 0,
+    "e": "88-modda: Ma’muriy-hududiy tuzilishi masalalarini mustaqil hal qiladi."
+   },
+   {
+    "q": "O‘zbekiston va Qoraqalpog‘iston o‘rtasidagi nizolar qanday hal etiladi?",
+    "o": [
+     "Faqat xalqaro sud orqali",
+     "Harbiy kuch yordamida",
+     "Prokuror qarori bilan",
+     "Murosaga keltiruvchi vositalar yordamida"
+    ],
+    "a": 3,
+    "e": "90-modda: Murosaga keltiruvchi vositalar yordamida."
+   },
+   {
+    "q": "Qoraqalpog‘iston Respublikasining suverenitetini kim muhofaza etadi?",
+    "o": [
+     "Birlashgan Millatlar Tashkiloti",
+     "Qo‘shni davlatlar",
+     "O‘zbekiston Respublikasi",
+     "Hech kim"
+    ],
+    "a": 2,
+    "e": "85-modda: O‘zbekiston Respublikasi."
    }
   ],
   "18": [
@@ -1292,6 +2216,28 @@
     ],
     "a": 0,
     "e": "114-modda: Vazirlar Mahkamasi — ijro hokimiyati."
+   },
+   {
+    "q": "Vazirlar Mahkamasi tarkibiga lavozimi bo‘yicha kim kiradi?",
+    "o": [
+     "Oliy sud raisi",
+     "Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i",
+     "Toshkent shahar prokurori",
+     "Senat raisi"
+    ],
+    "a": 1,
+    "e": "114-modda: Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i."
+   },
+   {
+    "q": "Bosh vazirga ishonchsizlik votumi qabul qilinsa, Vazirlar Mahkamasi bilan nima bo‘ladi?",
+    "o": [
+     "Butun tarkibi Bosh vazir bilan birga iste’foga chiqadi",
+     "Faqat Bosh vazir almashadi, qolganlar qoladi",
+     "Yarmi iste’foga chiqadi",
+     "Tarkib keyingi saylovgacha o‘zgarmaydi"
+    ],
+    "a": 0,
+    "e": "119-modda: Butun tarkibi Bosh vazir bilan birga iste’foga chiqadi."
    }
   ],
   "21": [
@@ -1450,6 +2396,72 @@
     ],
     "a": 0,
     "e": "128-modda: Saylov: 18 yosh, bir kishi bir ovoz, oktabr yakshanbasi."
+   },
+   {
+    "q": "Saylovlar qanday ovoz berish yo‘li bilan o‘tkaziladi?",
+    "o": [
+     "Ochiq",
+     "Qo‘l ko‘tarish",
+     "Og‘zaki",
+     "Yashirin"
+    ],
+    "a": 3,
+    "e": "128-modda: Saylovlar yashirin ovoz berish yo‘li bilan o‘tkaziladi."
+   },
+   {
+    "q": "Fuqaro bir vaqtning o‘zida ko‘pi bilan nechta vakillik organining deputati bo‘lishi mumkin?",
+    "o": [
+     "Bitta",
+     "Uchta",
+     "Ikkita",
+     "Cheklanmagan"
+    ],
+    "a": 2,
+    "e": "128-modda: Bir vaqtning o‘zida ikkidan ortiq vakillik organining deputati bo‘lishi mumkin emas."
+   },
+   {
+    "q": "Navbatdagi saylovlar qaysi oyda o‘tkaziladi?",
+    "o": [
+     "Dekabrda",
+     "Oktabrda",
+     "Mayda",
+     "Sentabrda"
+    ],
+    "a": 1,
+    "e": "128-modda: Oktabr oyi uchinchi o‘n kunligining birinchi yakshanbasida."
+   },
+   {
+    "q": "Qaysi shaxslar saylanishi mumkin emas?",
+    "o": [
+     "Sud muomalaga layoqatsiz deb topgan fuqarolar",
+     "Nafaqaga chiqqan fuqarolar",
+     "Partiyaga a’zo bo‘lmagan fuqarolar",
+     "Chet tilini bilmaydigan fuqarolar"
+    ],
+    "a": 0,
+    "e": "128-modda: Sud muomalaga layoqatsiz deb topgan fuqarolar."
+   },
+   {
+    "q": "Ayni bir shaxs Markaziy saylov komissiyasi raisi etib surunkasiga necha muddat saylanishi mumkin?",
+    "o": [
+     "Faqat bir muddat",
+     "Ko‘pi bilan uch muddat",
+     "Cheklanmagan muddat",
+     "Ko‘pi bilan ikki muddat"
+    ],
+    "a": 3,
+    "e": "129-modda: Surunkasiga ikki muddatdan ortiq saylanishi mumkin emas."
+   },
+   {
+    "q": "Markaziy saylov komissiyasining prinsiplari qaysi qatorda berilgan?",
+    "o": [
+     "Yakkaboshchilik, maxfiylik, tezkorlik, tejamkorlik",
+     "Partiyaviylik, bo‘ysunuvchanlik, qonuniylik",
+     "Mustaqillik, qonuniylik, kollegiallik, oshkoralik, adolatlilik",
+     "Betaraflik, pullilik, navbatma-navbatlik"
+    ],
+    "a": 2,
+    "e": "129-modda: Mustaqillik, qonuniylik, kollegiallik, oshkoralik, adolatlilik."
    }
   ],
   "23": [
@@ -1586,6 +2598,94 @@
     ],
     "a": 2,
     "e": "141-modda: Advokatura."
+   },
+   {
+    "q": "Advokatura nima uchun faoliyat ko‘rsatadi?",
+    "o": [
+     "Jinoyat ishlari bo‘yicha hukm chiqarish uchun",
+     "Jismoniy va yuridik shaxslarga malakali yuridik yordam ko‘rsatish uchun",
+     "Qonunlar ijrosini nazorat qilish uchun",
+     "Davlat organlariga soliq yig‘ib berish uchun"
+    ],
+    "a": 1,
+    "e": "141-modda: Jismoniy va yuridik shaxslarga malakali yuridik yordam ko‘rsatish uchun."
+   },
+   {
+    "q": "Advokatura faoliyati qaysi prinsiplarga asoslanadi?",
+    "o": [
+     "Qonuniylik, mustaqillik, o‘zini o‘zi boshqarish",
+     "Maxfiylik, bo‘ysunuvchanlik, yakkaboshchilik",
+     "Kollegiallik, partiyaviylik, tezkorlik",
+     "Markazlashuv, hisobdorlik, pullilik"
+    ],
+    "a": 0,
+    "e": "141-modda: Qonuniylik, mustaqillik, o‘zini o‘zi boshqarish."
+   },
+   {
+    "q": "Advokaturani tashkil etish tartibi nima bilan belgilanadi?",
+    "o": [
+     "Adliya vaziri buyrug‘i bilan",
+     "Oliy sud qarori bilan",
+     "Hokim farmoyishi bilan",
+     "Qonun bilan"
+    ],
+    "a": 3,
+    "e": "141-modda: Qonun bilan."
+   },
+   {
+    "q": "Advokatga o‘z himoyasidagi shaxs bilan qanday uchrashish ta’minlanadi?",
+    "o": [
+     "Faqat tergovchi ishtirokida",
+     "Haftada bir marta",
+     "Moneliksiz va xoli",
+     "Faqat sud binosida"
+    ],
+    "a": 2,
+    "e": "142-modda: Moneliksiz va xoli."
+   },
+   {
+    "q": "Advokat kasbiy vazifasini bajarayotganda uning faoliyatiga aralashish mumkinmi?",
+    "o": [
+     "Ha, tergovchi talab qilsa",
+     "Yo‘q, yo‘l qo‘yilmaydi",
+     "Ha, prokuror ruxsat bersa",
+     "Ha, sud majlisi davomida"
+    ],
+    "a": 1,
+    "e": "142-modda: Yo‘q, yo‘l qo‘yilmaydi."
+   },
+   {
+    "q": "Advokatning sha’ni va qadr-qimmati kimning himoyasida bo‘ladi?",
+    "o": [
+     "Davlat himoyasida",
+     "Mijozining himoyasida",
+     "Xususiy qo‘riqlash himoyasida",
+     "Hech kimning himoyasida emas"
+    ],
+    "a": 0,
+    "e": "142-modda: Davlat himoyasida."
+   },
+   {
+    "q": "Advokatura kimlarga yordam ko‘rsatadi?",
+    "o": [
+     "Faqat fuqarolarga",
+     "Faqat davlat organlariga",
+     "Faqat ayblanuvchilarga",
+     "Jismoniy va yuridik shaxslarga"
+    ],
+    "a": 3,
+    "e": "141-modda: Jismoniy va yuridik shaxslarga."
+   },
+   {
+    "q": "Advokatga himoyasidagi shaxs bilan uchrashishdan tashqari nima uchun sharoit ta’minlanadi?",
+    "o": [
+     "Hukmni o‘zgartirish uchun",
+     "Guvohlarni jazolash uchun",
+     "Maslahatlar berish uchun",
+     "Tergovni to‘xtatish uchun"
+    ],
+    "a": 2,
+    "e": "142-modda: Maslahatlar berish uchun."
    }
   ],
   "25": [
@@ -1654,6 +2754,50 @@
     ],
     "a": 3,
     "e": "145-modda: Prokuror mustaqil, partiyaga a’zoligi to‘xtaydi."
+   },
+   {
+    "q": "Viloyat, tuman va shahar prokurorlarini kim tayinlaydi?",
+    "o": [
+     "Viloyat hokimi",
+     "Bosh prokuror",
+     "Bosh vazir",
+     "Oliy sud raisi"
+    ],
+    "a": 1,
+    "e": "144-modda: Bosh prokuror."
+   },
+   {
+    "q": "Qoraqalpog‘iston prokurori kim bilan kelishilgan holda tayinlanadi?",
+    "o": [
+     "O‘zbekiston Bosh prokurori bilan",
+     "O‘zbekiston Bosh vaziri bilan",
+     "Oliy sud raisi bilan",
+     "Senat raisi bilan"
+    ],
+    "a": 0,
+    "e": "144-modda: O‘zbekiston Bosh prokurori bilan."
+   },
+   {
+    "q": "Prokuror vakolati davrida siyosiy partiyaga a’zoligi bilan nima qiladi?",
+    "o": [
+     "A’zolikni saqlab qoladi",
+     "Partiyaga rahbarlik qiladi",
+     "Boshqa partiyaga o‘tadi",
+     "A’zolikni to‘xtatib turadi"
+    ],
+    "a": 3,
+    "e": "145-modda: A’zolikni to‘xtatib turadi."
+   },
+   {
+    "q": "Huquqni muhofaza qiluvchi organlarga kimlar yordam ko‘rsatishi mumkin?",
+    "o": [
+     "Faqat xorijiy mutaxassislar",
+     "Faqat xususiy tergov idoralari",
+     "Jamoat tashkilotlari va fuqarolar",
+     "Faqat harbiylar"
+    ],
+    "a": 2,
+    "e": "146-modda: Jamoat tashkilotlari va fuqarolar."
    }
   ],
   "26": [
@@ -1711,6 +2855,61 @@
     ],
     "a": 0,
     "e": "149-modda: Yagona soliq tizimi, soliqni Oliy Majlis joriy qiladi."
+   },
+   {
+    "q": "O‘zbekiston Davlat budjeti nimalardan iborat?",
+    "o": [
+     "Respublika budjeti va xususiy jamg‘armalardan",
+     "Respublika, Qoraqalpog‘iston va mahalliy budjetlardan",
+     "Vazirliklar va banklar budjetlaridan",
+     "Faqat viloyatlar budjetlaridan"
+    ],
+    "a": 1,
+    "e": "148-modda: Respublika, Qoraqalpog‘iston va mahalliy budjetlardan."
+   },
+   {
+    "q": "Davlat budjeti ijrosi ustidan jamoatchilik nazoratini kim amalga oshiradi?",
+    "o": [
+     "Fuqarolar va fuqarolik jamiyati institutlari",
+     "Faqat Markaziy bank",
+     "Faqat Oliy sud",
+     "Tijorat banklari va korxonalar"
+    ],
+    "a": 0,
+    "e": "148-modda: Fuqarolar va fuqarolik jamiyati institutlari."
+   },
+   {
+    "q": "Soliqlarni joriy qilish huquqi kimga tegishli?",
+    "o": [
+     "Markaziy bankka",
+     "Vazirlar Mahkamasiga",
+     "Mahalliy hokimliklarga",
+     "Oliy Majlisga"
+    ],
+    "a": 3,
+    "e": "149-modda: Oliy Majlisga."
+   },
+   {
+    "q": "Pul belgilarini muomalaga kiritishda kim mutlaq huquqqa ega?",
+    "o": [
+     "Moliya vazirligi",
+     "Qonunchilik palatasi",
+     "Markaziy bank",
+     "Tijorat banklari"
+    ],
+    "a": 2,
+    "e": "150-modda: Markaziy bank."
+   },
+   {
+    "q": "Markaziy bank qaysi siyosatni ishlab chiqadi va amalga oshiradi?",
+    "o": [
+     "Soliq va bojxona siyosatini",
+     "Pul-kredit va valyuta siyosatini",
+     "Tashqi va mudofaa siyosatini",
+     "Bandlik va mehnat siyosatini"
+    ],
+    "a": 1,
+    "e": "151-modda: Pul-kredit va valyuta siyosatini."
    }
   ],
   "27": [
@@ -1735,6 +2934,94 @@
     ],
     "a": 1,
     "e": "153-modda: Yetarli darajadagi Qurolli Kuchlar."
+   },
+   {
+    "q": "Qurolli Kuchlar nimani himoya qilish uchun tuziladi?",
+    "o": [
+     "Davlat suvereniteti, hududiy yaxlitligi, aholi tinchligi va xavfsizligini",
+     "Faqat davlat organlari binolarini",
+     "Faqat yirik korxonalar mulkini",
+     "Siyosiy partiyalar manfaatlarini"
+    ],
+    "a": 0,
+    "e": "152-modda: Davlat suverenitetini va hududiy yaxlitligini, aholining tinch hayoti va xavfsizligini himoya qilish uchun."
+   },
+   {
+    "q": "Qurolli Kuchlarning tuzilishi nima bilan belgilanadi?",
+    "o": [
+     "Qo‘mondon buyrug‘i bilan",
+     "Xalqaro shartnoma bilan",
+     "Hokim qarori bilan",
+     "Qonun bilan"
+    ],
+    "a": 3,
+    "e": "152-modda: Qonun bilan."
+   },
+   {
+    "q": "O‘zbekiston Qurolli Kuchlarga qanday darajada ega?",
+    "o": [
+     "Qo‘shni davlatlarnikidan ikki barobar ko‘p darajada",
+     "Faqat ramziy, tantanali darajada",
+     "Xavfsizligini ta’minlash uchun yetarli darajada",
+     "Boshqa davlatlarga hujum qilish darajasida"
+    ],
+    "a": 2,
+    "e": "153-modda: Xavfsizligini ta’minlash uchun yetarli darajada."
+   },
+   {
+    "q": "Qurolli Kuchlar kimning tinch hayotini himoya qiladi?",
+    "o": [
+     "Faqat harbiylarning",
+     "Aholining",
+     "Faqat chet elliklarning",
+     "Faqat mansabdor shaxslarning"
+    ],
+    "a": 1,
+    "e": "152-modda: Aholining."
+   },
+   {
+    "q": "Qaysi biri Qurolli Kuchlar vazifasiga kiradi?",
+    "o": [
+     "Hududiy yaxlitlikni himoya qilish",
+     "Soliqlarni undirish",
+     "Qonunlarni qabul qilish",
+     "Saylovlarni o‘tkazish"
+    ],
+    "a": 0,
+    "e": "152-modda: Hududiy yaxlitlikni himoya qilish."
+   },
+   {
+    "q": "O‘zbekiston Qurolli Kuchlarga nima maqsadda ega?",
+    "o": [
+     "Boshqa davlat hududini egallash",
+     "Ichki savdoni tartibga solish",
+     "Xalqaro sudlarni qo‘riqlash",
+     "O‘z xavfsizligini ta’minlash"
+    ],
+    "a": 3,
+    "e": "153-modda: O‘z xavfsizligini ta’minlash."
+   },
+   {
+    "q": "Konstitutsiyaga ko‘ra, Qurolli Kuchlar davlatning qaysi belgisini himoya qiladi?",
+    "o": [
+     "Pul birligini",
+     "Soliq tizimini",
+     "Suverenitetini",
+     "Partiyaviy tizimini"
+    ],
+    "a": 2,
+    "e": "152-modda: Suverenitetini."
+   },
+   {
+    "q": "Qurolli Kuchlarni tashkil etish qaysi hujjat bilan belgilanadi?",
+    "o": [
+     "Harbiy nizom",
+     "Qonun",
+     "Idoraviy yo‘riqnoma",
+     "Jamoat shartnomasi"
+    ],
+    "a": 1,
+    "e": "152-modda: Qurolli Kuchlarning tuzilishi va ularni tashkil etish qonun bilan belgilanadi."
    }
   ],
   "28": [
@@ -1770,6 +3057,83 @@
     ],
     "a": 2,
     "e": "154-modda: O‘zgartirish: 2/3 ovoz yoki referendum; 1-modda qayta ko‘rilmaydi."
+   },
+   {
+    "q": "Konstitutsiyaga o‘zgartirish uchun palatalar umumiy sonining kamida qancha qismi ovoz berishi kerak?",
+    "o": [
+     "Uchdan ikki qismi",
+     "Yarmi",
+     "Uchdan bir qismi",
+     "To‘rtdan uch qismi"
+    ],
+    "a": 0,
+    "e": "154-modda: Uchdan ikki qismi."
+   },
+   {
+    "q": "Konstitutsiyaga konstitutsiyaviy qonundan tashqari nima bilan o‘zgartirish kiritiladi?",
+    "o": [
+     "Prezident farmoni bilan",
+     "Oliy sud qarori bilan",
+     "Hukumat qarori bilan",
+     "Referendum bilan"
+    ],
+    "a": 3,
+    "e": "154-modda: Referendum bilan."
+   },
+   {
+    "q": "Konstitutsiyaning qaysi moddasi qoidalari qayta ko‘rib chiqilishi mumkin emas?",
+    "o": [
+     "15-modda",
+     "100-modda",
+     "1-modda",
+     "128-modda"
+    ],
+    "a": 2,
+    "e": "154-modda: Konstitutsiya 1-moddasining qoidalari qayta ko‘rib chiqilishi mumkin emas."
+   },
+   {
+    "q": "Konstitutsiyani o‘zgartirish taklifi rad etilsa, uni qachon qayta kiritish mumkin?",
+    "o": [
+     "Bir oy o‘tgandan keyin",
+     "Bir yil o‘tgandan keyin",
+     "Olti oy o‘tgandan keyin",
+     "Besh yil o‘tgandan keyin"
+    ],
+    "a": 1,
+    "e": "155-modda: Bir yil o‘tgandan keyin."
+   },
+   {
+    "q": "Konstitutsiyani o‘zgartirish to‘g‘risidagi qonun nimani hisobga olib qabul qilinadi?",
+    "o": [
+     "Keng va har taraflama muhokamani",
+     "Faqat hukumat xulosasini",
+     "Faqat xorijiy tajribani",
+     "Faqat sudyalar fikrini"
+    ],
+    "a": 0,
+    "e": "155-modda: Keng va har taraflama muhokamani."
+   },
+   {
+    "q": "Konstitutsiyaga o‘zgartirish kiritishda kimlar ovoz beradi?",
+    "o": [
+     "Vazirlar va hokimlar",
+     "Oliy sud va Konstitutsiyaviy sud sudyalari",
+     "Bosh prokuror va uning o‘rinbosarlari",
+     "Qonunchilik palatasi deputatlari va Senat a’zolari"
+    ],
+    "a": 3,
+    "e": "154-modda: Qonunchilik palatasi deputatlari va Senat a’zolari."
+   },
+   {
+    "q": "Konstitutsiyaga o‘zgartirish kiritish to‘g‘risida konstitutsiyaviy qonunni kim qabul qiladi?",
+    "o": [
+     "Vazirlar Mahkamasi",
+     "Konstitutsiyaviy sud",
+     "Oliy Majlis",
+     "Markaziy saylov komissiyasi"
+    ],
+    "a": 2,
+    "e": "155-modda: Oliy Majlis."
    }
   ]
  }

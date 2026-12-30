@@ -23,13 +23,33 @@ export function readCourse(dir, midtermLastTopic, lang = 'uz') {
   });
 }
 
+const NOTE_LABEL = '> Izoh (qonun matni emas): ';
+
+// Qonun kitoblarida modda matni o'zbekcha qoladi, faqat o'zimizning izoh va xotira xaritamiz tarjima qilinadi.
+// notes.json: { hook, head: [3 ustun], articles: { modda: [izoh, eslab qolish] } }.
+export function translateNotes(sections, { hook, head, articles }) {
+  const row = (cells) => `| ${cells.join(' | ')} |`;
+  return sections.map((section) => {
+    const note = articles[section.heading.match(/^(\S+?)-modda/)?.[1]];
+    const isMap = section.heading === 'Xotira xaritasi';
+    if (!note && !isMap) return section;
+    const body = section.body.split(/\r?\n/).map((line, index) => {
+      if (!isMap) return line.startsWith(NOTE_LABEL) ? `${NOTE_LABEL}${note[0]}. ${hook} ${note[1]}.` : line;
+      const cells = line.slice(1, -1).split('|').map((cell) => cell.trim());
+      if (index === 0) return row(head.slice(0, cells.length));
+      return articles[cells[0]] ? row([cells[0], ...articles[cells[0]]]) : line;
+    }).join('\n');
+    return { ...section, body };
+  });
+}
+
 // Tarjimasi hali yo'q mavzu, karta yoki test o'zbekcha qoladi — kurs tuzilishi va progress kalitlari o'zgarmaydi.
-function merge(base, translated) {
+function merge(base, translated, notes) {
   const byId = new Map(translated.topics.map((topic) => [topic.id, topic]));
   const topics = base.topics.map((topic) => {
     const other = byId.get(topic.id);
     // Rasmiy qonun matni tarjima qilinmaydi: tarjima faylida faqat mavzu va bo'lim nomi bor.
-    if (!other?.sections.length) return other?.title ? { ...topic, title: other.title, section: other.section || topic.section } : topic;
+    if (!other?.sections.length) return other?.title ? { ...topic, title: other.title, section: other.section || topic.section, sections: notes ? translateNotes(topic.sections, notes) : topic.sections } : topic;
     return {
       ...topic, translated: true,
       title: other.title || topic.title, section: other.section || topic.section, sections: other.sections,
@@ -47,7 +67,7 @@ export function loadCourse(entry, lang = 'uz') {
   const key = `${entry.key}:${lang}`;
   if (!cache.has(key)) {
     const last = entry.course.midterm.lastTopic;
-    cache.set(key, lang === 'uz' ? readCourse(entry.dir, last) : merge(loadCourse(entry), readCourse(entry.dir, last, lang)));
+    cache.set(key, lang === 'uz' ? readCourse(entry.dir, last) : merge(loadCourse(entry), readCourse(entry.dir, last, lang), entry.official && JSON.parse(readFileSync(path.join(notesRoot, entry.dir, lang, 'notes.json'), 'utf8'))));
   }
   return cache.get(key);
 }

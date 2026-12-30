@@ -60,19 +60,49 @@ test('huquq fani: mavzuga 10 savol, to‘liq imtihonlar, ru/en da raqamlar asl m
   }
 });
 
-test('qonun kitoblari: ru/en da nomlar tarjima, matn va testlar o‘zbekcha, modda takrorlanmaydi', () => {
+test('qonun kitoblari: ru/en da nomlar, izoh va xarita tarjima, modda matni va testlar o‘zbekcha', () => {
+  const NOTE = '> Izoh (qonun matni emas): ';
+  const isMap = (section) => section.heading === 'Xotira xaritasi';
   assert.ok(official.length > 0);
   for (const entry of official) {
     const uz = loadCourse(entry, 'uz');
     for (const lang of ['ru', 'en']) {
       const other = loadCourse(entry, lang);
+      const { articles, hook } = json(`${entry.dir}/${lang}/notes.json`);
+      const used = new Set();
       uz.topics.forEach((topic, index) => {
         const copy = other.topics[index];
-        assert.ok(copy.title !== topic.title && copy.section !== topic.section && !copy.translated, `${entry.key}/${lang}: ${topic.title}`);
+        const where = `${entry.key}/${lang} ${topic.id}`;
+        assert.ok(copy.title !== topic.title && copy.section !== topic.section && !copy.translated, where);
         assert.equal(numbers(copy.title), numbers(topic.title));
-        assert.deepEqual([copy.sections, copy.flashcards, copy.quiz], [topic.sections, topic.flashcards, topic.quiz]);
+        assert.deepEqual([copy.flashcards, copy.quiz], [topic.flashcards, topic.quiz]);
+        assert.deepEqual(copy.sections.map((section) => section.heading), topic.sections.map((section) => section.heading));
+        topic.sections.forEach((section, order) => {
+          const source = section.body.split(/\r?\n/);
+          const lines = copy.sections[order].body.split('\n');
+          assert.deepEqual(lines.map(numbers), source.map(numbers), where);
+          lines.forEach((line, row) => {
+            const article = isMap(section) ? line.split('|')[1]?.trim() : section.heading.match(/^(\S+?)-modda/)?.[1];
+            const ours = isMap(section) ? row === 0 || article in articles : source[row].startsWith(NOTE);
+            if (!ours) return assert.equal(line, source[row], where);
+            assert.notEqual(line, source[row], where);
+            if (!isMap(section)) { assert.ok(line.startsWith(NOTE) && line.includes(hook), where); used.add(article); }
+          });
+        });
       });
-      assert.deepEqual(readdirSync(new URL(`${entry.dir}/${lang}/`, ROOT)).filter((name) => !name.endsWith('.md')), []);
+      assert.deepEqual([...used].sort(), Object.keys(articles).sort(), `${entry.key}/${lang}`);
+    }
+  }
+});
+
+test('huquq kurslari: har mavzuda kamida 10 ta takrorlanmagan savol', () => {
+  for (const entry of Object.values(konspektCourses).filter(isLaw)) {
+    const quiz = json(`${entry.dir}/quiz.json`).topics;
+    for (const file of mdFiles(entry.dir)) {
+      const id = Number(file.slice(0, 2));
+      const list = quiz[id] || [];
+      assert.ok(list.length >= 10 && new Set(list.map((question) => question.q)).size === list.length, `${entry.key} ${id}: ${list.length}`);
+      for (const question of list) assert.ok(new Set(question.o).size === 4 && question.o[question.a] && question.e, question.q);
     }
   }
 });
