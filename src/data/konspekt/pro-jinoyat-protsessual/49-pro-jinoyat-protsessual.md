@@ -17,6 +17,8 @@ Dastlabki tergovni prokuratura, O‘zbekiston Respublikasi Bosh prokuraturasi hu
 
 Dastlabki tergovni prokurorlar ham olib borishlari mumkin.
 
+> Izoh (qonun matni emas): Dastlabki tergovni moddada sanalgan organ tergovchilari olib boradi. Eslab qolish: 344 — kim.
+
 ## 345-modda. Jinoyat ishining tergovga tegishliligi
 
 Ushbu moddaning ikkinchi — sakkizinchi qismlarida nazarda tutilgan jinoyat ishlari bo‘yicha dastlabki tergov o‘tkazilishi **shart**.
@@ -53,6 +55,8 @@ O‘zbekiston Respublikasi Bosh prokurori, uning o‘rinbosarlari yoki Qoraqalpo
 
 5) tergovning natijalariga va ish bo‘yicha qonuniy qaror qabul qilinishiga salbiy ta’sir ko‘rsatishi mumkin bo‘lgan tarzda ushbu Kodeks talablari buzilganda.
 
+> Izoh (qonun matni emas): Qaysi jinoyatni qaysi organ tergov qilishi ro‘yxat bilan belgilangan. Eslab qolish: 345 — qaysi organ, 346 — qaysi hudud.
+
 ## 346-modda. Hududiy jihatdan tergovga tegishlilik
 
 Jinoyat qayerda sodir etilgan bo‘lsa, jinoyat ishi o‘sha tuman (shahar) tergovchisining tergoviga tegishli bo‘ladi.
@@ -61,11 +65,15 @@ Dastlabki tergov, basharti ish holatlarini ancha tez, puxta, to‘la, xolisona, 
 
 Yuqori turuvchi prokuror yoki yuqori tergov bo‘linmasi boshlig‘ining farmoyishiga asosan dastlabki tergov hududiy jihatdan tergovga tegishlilik qoidalariga rioya qilinmagan holda olib borilishi ham mumkin.
 
+> Izoh (qonun matni emas): Tergov odatda jinoyat sodir etilgan joyda o‘tkaziladi. Eslab qolish: 345 — qaysi organ, 346 — qaysi hudud.
+
 ## 347-modda. Tergovchining topshiriqlarini bajarish
 
 Har bir tergovchi o‘z yurituvida bo‘lgan jinoyat ishi bo‘yicha O‘zbekiston Respublikasining hududida istalgan joyda biror tergov harakatini shaxsan o‘zi bajarishga yoxud uni o‘tkazishni boshqa tergovchiga yoki surishtiruvchiga topshirishga **haqlidir**.
 
 Tergovchining topshirig‘ida ijro etuvchi uchun majburiy bo‘lgan ijro muddati ko‘rsatiladi. Tergovchining topshirig‘ini bu muddat ichida ijro etishning iloji bo‘lmasa, topshiriq olgan shaxs topshiriq bergan tergovchiga topshiriq qachon bajarilishi mumkinligi to‘g‘risida yozma ravishda, telegramma yoki telefonogramma orqali xabar qiladi va uning ko‘rsatmalariga binoan topshiriqni bajarishni davom ettiradi.
+
+> Izoh (qonun matni emas): Tergovchi boshqa hududdagi tergovchiga topshiriq beradi, u belgilangan muddatda bajarishi shart. Eslab qolish: 347 — topshiriq.
 
 ## 348-modda. Jinoyat ishini boshqalarga o‘tkazish
 
@@ -74,6 +82,8 @@ Jinoyat ishini bir tergov bo‘linmasi doirasida bir tergovchidan boshqa tergovc
 Ishni bir tergov bo‘linmasidan boshqasiga o‘tkazish yuqori tergov bo‘linmasining boshlig‘i tomonidan prokuror roziligi bilan amalga oshiriladi.
 
 Ishni bir dastlabki tergov organidan boshqasiga o‘tkazishga prokurorning qaroriga binoan yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Ishni bir tergovchidan boshqasiga tergov rahbari yoki prokuror o‘tkazadi. Eslab qolish: 348 — o‘tkazish.
 
 ## 348¹-modda. Yo‘qolgan jinoyat ishini yoki uning materiallarini tiklash
 
@@ -85,15 +95,21 @@ Jinoyat ishi tiklanayotganda surishtiruv, dastlabki tergov ishlarini yuritish, q
 
 Agar yo‘qolgan jinoyat ishi bo‘yicha qamoqda saqlashning yoki uy qamog‘ining oxirgi muddati tugagan bo‘lsa, ayblanuvchi darhol ozod qilinishi kerak.
 
+> Izoh (qonun matni emas): Yo‘qolgan jinoyat ishi prokuror qarori yoki sud ajrimi bilan tiklanadi. Eslab qolish: 348¹ — ish papkasi yo‘qoldi.
+
 ## 349-modda. Dastlabki tergovda jamoatchilikning ishtiroki
 
 Tergovchi jinoyatlarning oldini olish va ularni fosh etish uchun jamoatchilikni jalb qilishga **haqlidir**. Shu maqsadda u jamoat birlashmalariga, jamoalarga, aholiga jinoyat ishi uchun ahamiyatga molik ma’lumotlar haqida xabar qilishni, qidirilayotgan shaxslar yoki narsalar turgan joyni ko‘rsatishni so‘rab murojaat qiladi.
 
 Jamoat birlashmalari va jamoalar tergovchining iltimosiga ko‘ra, ayrim tergov harakatlarida ishtirok etish uchun o‘z oralaridan xolislar, tarjimonlar, mutaxassislarni tavsiya qilishlari mumkin. Jamoatchilik vakillari bo‘lmish xolislarga, tarjimonlarga, mutaxassislarga nisbatan ushbu Kodeksning tegishli protsess ishtirokchilarining huquqlari va burchlari to‘g‘risidagi qoidalari to‘liq tatbiq etiladi.
 
+> Izoh (qonun matni emas): Tergovchi jamoatchilik yordamini so‘rashi mumkin. Eslab qolish: 349 — jamoatchilik.
+
 ## 350-modda. Dastlabki tergovning boshlanishi
 
 Tergovchi jinoyat ishini qo‘zg‘atib, uni o‘z ish yurituviga oladi va bu haqda ish qo‘zg‘atilganligi to‘g‘risidagi qarorga yozib qo‘yadi. Basharti tergovchiga oldin qo‘zg‘atilgan ish berilgan bo‘lsa, u ishni o‘z yurituviga olganligi to‘g‘risida qaror chiqaradi, shundan so‘ng dastlabki tergovni boshlaydi.
+
+> Izoh (qonun matni emas): Tergov tergovchi ishni o‘z yurituviga olishi bilan boshlanadi. Eslab qolish: 350 — boshlandi.
 
 ## 351-modda. Dastlabki tergov muddatlari
 
@@ -121,7 +137,7 @@ Ish qo‘shimcha tergov o‘tkazish uchun qaytarib yuborilganda, shuningdek to�
 
 Tergov muddatini uzaytirish haqidagi iltimosnomani tergovchi tergov muddati tugashidan kamida **o‘n sutka** ilgari prokurorga topshiradi. Prokuror o‘z ustxati bilan iltimosnomani qanoatlantiradi yoki dastlabki tergovni tamomlab, ishni sudga yuborish to‘g‘risida ko‘rsatma beradi yoxud jinoyat ishini tugatish to‘g‘risida qaror chiqaradi.
 
-> Izoh (qonun matni emas): Dastlabki tergov 3 oy. Eslab qolish: 351 — 3 oy.
+> Izoh (qonun matni emas): Dastlabki tergov 3 oy. Uzaytirish prokurorlar tomonidan, chegarasi Kodeksda. Eslab qolish: 351 — 3 oy, 381⁷ — 1 oy.
 
 ## 352-modda. Tergov harakatlarini o‘tkazishda xolislarning ishtiroki
 
@@ -131,6 +147,8 @@ Basharti bir tergov harakatini bir necha tergovchi yoki tergovchi va u rahbarlik
 
 Fuqaro tergovchining qonuniy talablarini va takliflarini bajarishdan bosh tortayotganligini yoki tergovchiga qarshilik ko‘rsatayotganligini yoxud dastlabki tergov yuritish tartibiga to‘g‘ri kelmaydigan boshqa huquqqa zid xatti-harakatlar qilayotganini tasdiqlash uchun ham xolislar taklif qilinadilar. Ushbu Kodeksning 93-moddasida nazarda tutilgan hollar bundan mustasno.
 
+> Izoh (qonun matni emas): Tintuv, ko‘zdan kechirish, tanib olish kabi harakatlarda xolis qatnashadi. Eslab qolish: 352 — xolisli harakatlar.
+
 ## 353-modda. Jinoyat ishidagi ma’lumotlarni oshkor qilmaslik majburiyati
 
 Tergovchi jinoyat ishidagi barcha ma’lumotlarni yoki uning muayyan qismidagi ma’lumotlarni oshkor qilinmaydigan deb e’tirof etishga **haqli**. Ana shu asosda u tergov harakatlarida ishtirok etayotgan yoki tergov harakatlarini bajarishda hozir bo‘lgan yoxud tergov materiallari bilan tanishayotgan shaxslardan ularning zimmasiga ishda mavjud bo‘lgan ma’lumotlarni uning ruxsatisiz oshkor qilmaslik to‘g‘risida majburiyat yuklatilgani haqida tilxat olishi mumkin. Tilxatda, shuningdek mazkur majburiyatni buzganlik uchun Jinoyat kodeksining 239-moddasiga binoan javobgarlik haqidagi ogohlantirish ham aks ettiriladi.
@@ -139,9 +157,13 @@ Ishdagi ma’lumotlarni oshkor qilmaslik majburiyati gumon qilinuvchi va ayblanu
 
 Himoyachining ishdagi ma’lumotlarni oshkor qilmaslik majburiyati uning gumon qilinuvchi yoki ayblanuvchi bilan bo‘ladigan suhbatiga taalluqli emas.
 
+> Izoh (qonun matni emas): Tergov ma’lumotini ruxsatsiz oshkor qilib bo‘lmaydi, ishtirokchi ogohlantiriladi. Eslab qolish: 353 — sir.
+
 ## 354-modda. Dastlabki tergovni tergovchilar guruhiga topshirish
 
 Jinoyat ishi ko‘p mehnat talab etsa, juda murakkab yoki o‘ta dolzarb bo‘lsa, prokuror yoki tergov bo‘linmasining boshlig‘i shu ish bo‘yicha dastlabki tergov yuritishni doimiy yoki maxsus tuzilgan tergov guruhiga topshirishi mumkin. Bunday topshiriq haqida qaror chiqarilishi lozim bo‘lib, unda tergov guruhining rahbari va a’zolari ko‘rsatiladi. Basharti dastlabki tergovni tergovchilar guruhiga topshirish to‘g‘risidagi qaror jinoyat ishini qo‘zg‘atish to‘g‘risidagi qaror bilan ayni bir vaqtda qabul qilingan bo‘lsa, ikkala masala bir qarorning o‘zida bayon etiladi. Guruh tarkibida o‘zgarishlar bo‘lganda va guruh rahbari o‘zgartirilganda ham qaror chiqariladi.
+
+> Izoh (qonun matni emas): Murakkab ish tergovchilar guruhiga topshiriladi. Eslab qolish: 354 guruh, 355 rahbar, 356 a’zo.
 
 ## 355-modda. Tergovchilar guruhi rahbarining vakolatlari
 
@@ -163,6 +185,8 @@ Guruh rahbari bo‘lgan tergovchi:
 
 7) ayblov xulosasini tuzadi yoki tibbiy yo‘sindagi majburlov choralarini qo‘llash uchun ishni sudga yuborish to‘g‘risida qaror chiqaradi va tasdiqlash uchun ularni ish bilan birga prokurorga yuboradi yoxud amnistiya aktiga asosan jinoyat ishini tugatish to‘g‘risida sudga iltimosnoma kiritish haqida prokurorga taqdimnoma kiritadi.
 
+> Izoh (qonun matni emas): Guruh rahbari ishni boshqaradi, asosiy qarorlarni qabul qiladi va javob beradi. Eslab qolish: 354 guruh, 355 rahbar, 356 a’zo.
+
 ## 356-modda. Guruh a’zolari bo‘lgan tergovchilar
 
 Guruh a’zolari bo‘lgan tergovchilar guruh rahbari bo‘lgan tergovchi topshiriqlarini, ko‘rsatmalarini bajaradilar va bu to‘g‘rida uni xabardor qiladilar.
@@ -171,9 +195,13 @@ Guruh a’zolari bo‘lgan tergovchilar tomonidan bajarilgan tergov harakatlarin
 
 Guruh a’zosi bo‘lgan tergovchi guruh rahbari bo‘lgan tergovchining topshirig‘ini, ko‘rsatmasini qonunga xilof yoki asossiz deb hisoblasa, bu haqda u guruh rahbariga o‘z e’tirozlarini bildiradi. Guruh rahbari bo‘lgan tergovchi bu e’tirozlarni ko‘rib chiqib, topshiriqni yoki ko‘rsatmani bekor qiladi yoki uni ijro etish uchun boshqa tergovchiga beradi yoxud o‘zi tegishli tergov harakatini bajaradi. Guruh a’zosi bo‘lgan tergovchi o‘z e’tirozlari bo‘yicha tergovchilar guruhining rahbari qabul qilgan qarorga rozi bo‘lmasa, nazorat olib boruvchi prokurorga o‘z e’tirozlarini yetkazadi, prokuror uzil-kesil qaror qabul qiladi.
 
+> Izoh (qonun matni emas): A’zolar rahbar topshirig‘ini bajaradi. Eslab qolish: 354 guruh, 355 rahbar, 356 a’zo.
+
 ## 357-modda. Tergov harakatining bir necha tergovchi tomonidan bajarilishi
 
 Muayyan sharoitlarda va maqsadlarda ko‘zdan kechirish, tintuv, eksperiment yoki boshqa tergov harakatlarini o‘tkazishda uning ishtirokchilari ayni bir vaqtda turli binolarda bo‘lishlari yoki bir-birlaridan ancha masofaga uzoqlashishlari, shuningdek, basharti tergov harakatlarini yuritishda bir qancha ishtirokchilarni yoki hozir bo‘lgan shaxslarni kuzatish ta’minlanishi lozim bo‘lib qolsa, tergov harakatlarini bir necha tergovchi yoki tergovchining o‘zi unga yordam berayotgan surishtiruvchilar bilan amalga oshirishi mumkin. Bunda tergovchilardan biri qolgan tergovchilar, surishtiruvchilar va boshqa tergov harakati ishtirokchilari faoliyati ustidan rahbarlik qiladi.
+
+> Izoh (qonun matni emas): Bir vaqtda bir necha joyda bo‘ladigan harakatni bir necha tergovchi bajaradi. Eslab qolish: 357 — bir vaqtda.
 
 ## 358-modda. Tergovchining va prokurorning harakatlari hamda qarorlari ustidan shikoyat berish
 
@@ -181,23 +209,25 @@ Tergovchining harakatlari va qarorlari ustidan shikoyat tergov bo‘linmasi bosh
 
 Prokurorning harakatlari va qarorlari ustidan shikoyat yuqori turuvchi prokurorga beriladi.
 
+> Izoh (qonun matni emas): Tergovchi ustidan boshlig‘i va prokurorga, prokuror ustidan yuqori prokurorga shikoyat. Eslab qolish: 358 — kimga shikoyat.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 344 | Dastlabki tergovni olib borishga vakolatli mansabdor shaxslar |  |
-| 345 | Jinoyat ishining tergovga tegishliligi |  |
-| 346 | Hududiy jihatdan tergovga tegishlilik |  |
-| 347 | Tergovchining topshiriqlarini bajarish |  |
-| 348 | Jinoyat ishini boshqalarga o‘tkazish |  |
-| 348¹ | Yo‘qolgan jinoyat ishini yoki uning materiallarini tiklash |  |
-| 349 | Dastlabki tergovda jamoatchilikning ishtiroki |  |
-| 350 | Dastlabki tergovning boshlanishi |  |
-| 351 | Dastlabki tergov 3 oy | 351 — 3 oy |
-| 352 | Tergov harakatlarini o‘tkazishda xolislarning ishtiroki |  |
-| 353 | Jinoyat ishidagi ma’lumotlarni oshkor qilmaslik majburiyati |  |
-| 354 | Dastlabki tergovni tergovchilar guruhiga topshirish |  |
-| 355 | Tergovchilar guruhi rahbarining vakolatlari |  |
-| 356 | Guruh a’zolari bo‘lgan tergovchilar |  |
-| 357 | Tergov harakatining bir necha tergovchi tomonidan bajarilishi |  |
-| 358 | Tergovchining va prokurorning harakatlari hamda qarorlari ustidan shikoyat berish |  |
+| 344 | Dastlabki tergovni olib borishga vakolatli mansabdor shaxslar | 344 — kim |
+| 345 | Jinoyat ishining tergovga tegishliligi | 345 — qaysi organ, 346 — qaysi hudud |
+| 346 | Hududiy jihatdan tergovga tegishlilik | 345 — qaysi organ, 346 — qaysi hudud |
+| 347 | Tergovchining topshiriqlarini bajarish | 347 — topshiriq |
+| 348 | Jinoyat ishini boshqalarga o‘tkazish | 348 — o‘tkazish |
+| 348¹ | Yo‘qolgan jinoyat ishini yoki uning materiallarini tiklash | 348¹ — ish papkasi yo‘qoldi |
+| 349 | Dastlabki tergovda jamoatchilikning ishtiroki | 349 — jamoatchilik |
+| 350 | Dastlabki tergovning boshlanishi | 350 — boshlandi |
+| 351 | Dastlabki tergov muddatlari | 351 — 3 oy, 381⁷ — 1 oy |
+| 352 | Tergov harakatlarini o‘tkazishda xolislarning ishtiroki | 352 — xolisli harakatlar |
+| 353 | Jinoyat ishidagi ma’lumotlarni oshkor qilmaslik majburiyati | 353 — sir |
+| 354 | Dastlabki tergovni tergovchilar guruhiga topshirish | 354 guruh, 355 rahbar, 356 a’zo |
+| 355 | Tergovchilar guruhi rahbarining vakolatlari | 354 guruh, 355 rahbar, 356 a’zo |
+| 356 | Guruh a’zolari bo‘lgan tergovchilar | 354 guruh, 355 rahbar, 356 a’zo |
+| 357 | Tergov harakatining bir necha tergovchi tomonidan bajarilishi | 357 — bir vaqtda |
+| 358 | Tergovchining va prokurorning harakatlari hamda qarorlari ustidan shikoyat berish | 358 — kimga shikoyat |

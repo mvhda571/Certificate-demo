@@ -19,9 +19,13 @@ Tanib olish uchun ko‘rsatish guvoh, jabrlanuvchi, gumon qilinuvchi, ayblanuvch
 
 2) surishtiruvchi, tergovchi yoki sudga ma’lum bo‘lgan ko‘plab shaxs yoki narsalar orasidan ko‘rsatuvda tasvirlab berilgan shaxs yoki narsani topish zarur bo‘lganda.
 
+> Izoh (qonun matni emas): Tanib olish — guvoh aytgan shaxs yoki narsani tekshirish uchun ko‘rsatish. Eslab qolish: 125 — shu odammi?.
+
 ## 126-modda. Tanib olish uchun ko‘rsatishdan oldin so‘roq qilish
 
 Tanib oluvchi tanib olish lozim bo‘lgan shaxs yoki narsaning belgilari, alomatlari, xususiyatlari to‘g‘risida oldindan so‘roq qilinishi lozim.
+
+> Izoh (qonun matni emas): Avval belgilarini so‘raydi, keyin ko‘rsatadi. Eslab qolish: 126 — avval tasvirla.
 
 ## 127-modda. Shaxsni tanib olish uchun ko‘rsatish tartibi
 
@@ -37,6 +41,8 @@ Tanib olish uchun jadval qog‘ozga yaxshilab yopishtirilib, muhrlangan va raqam
 
 Tanib oluvchining xavfsizligini ta’minlash maqsadida shaxsni tanib olish uchun ko‘rsatish surishtiruvchi, tergovchi, prokuror yoki sudning qaroriga ko‘ra tanib olinuvchining tanib oluvchini ko‘rib turishi istisno etiladigan sharoitlarda o‘tkazilishi mumkin. Bu holda xolislar tanib oluvchi turgan joyda bo‘ladi.
 
+> Izoh (qonun matni emas): Shaxs o‘ziga o‘xshash odamlar orasida, xolislar oldida ko‘rsatiladi. Eslab qolish: 127 — o‘xshashlar orasida.
+
 ## 128-modda. Ko‘char narsalarni tanib olish uchun ko‘rsatish tartibi
 
 Tergov olib borilayotgan joyga, sudga yoki boshqa joyga olib borilishi mumkin bo‘lgan narsalar, narsalarning bo‘lagi va hayvonlar ushbu ishga aloqasi bo‘lmagan boshqa turdosh narsalar orasida tanib olish uchun ko‘rsatiladi.
@@ -45,11 +51,15 @@ Tanib oluvchi so‘roq qilinganda tasvirlaganidan tashqi belgilari, alomatlari, 
 
 Turdosh obyektlar orasidan tanib olish to‘g‘risidagi qoida murdani tanib olishda qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Ko‘char narsa bir turdagi narsalar orasida ko‘rsatiladi. Eslab qolish: 127 odam, 128 narsa, 129 joy.
+
 ## 129-modda. Ko‘chmas obyektni tanib olish uchun ko‘rsatish tartibi
 
 Jabrlanuvchi, guvoh, gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi joy, bino, binodagi alohida xona yoki boshqa ko‘chmas obyekt nomini aytib va tasvirlab bersa-da, biroq uning joylashgan o‘rnini aniq aytib bera olmasa, biror aniq joydan obyektga borish yo‘lini ko‘rsatishga istak bildirsa, unga shu obyektni ko‘rsatishiga imkon beriladi.
 
 Surishtiruvchi yoki tergovchi va xolislar yoxud sud tarkibi va taraflar tanib oluvchi bilan birgalikda u aytgan joyga keladilar. Tanib olish uchun ko‘rsatish ishtirokchilari shu joydan boshlab tanib oluvchining ko‘rsatuvi bo‘yicha yura boshlaydilar. Bunda tanib oluvchiga tanib olish uchun ko‘rsatishning boshqa ishtirokchilari yoki yot shaxslar tarafidan yo‘nalish aytib qo‘yilishining oldini olish choralari ko‘rilishi lozim.
+
+> Izoh (qonun matni emas): Ko‘chmas joyni guvoh turgan yeriga borib ko‘rsatadi. Eslab qolish: 127 odam, 128 narsa, 129 joy.
 
 ## 130-modda. Tanib olish uchun ko‘rsatish chog‘ida tanib oluvchining ko‘rsatuvi
 
@@ -58,6 +68,8 @@ Tanib olish uchun bir guruh shaxslar yoki bir nechta narsani ko‘rsatilganidan 
 Tanib oluvchi ko‘rsatilgan shaxslardan yoki narsalardan birini ko‘rsatsa, unga ko‘rsatilgan boshqa shaxslar yoki narsalar orasidan bu shaxsni yoki narsani qaysi belgilari yoki xususiyatlariga ko‘ra taniganligini tushuntirib berish taklif qilinadi.
 
 Tanib oluvchi tanib olish uchun unga ko‘rsatilgan shaxslar yoki narsalarni ilgari ko‘rmaganligini aytsa, unga qidirilayotgan shaxs yoki qidirilayotgan narsa ulardan nimasi bilan farq qilishini tushuntirib berish taklif qilinadi.
+
+> Izoh (qonun matni emas): Tanib oluvchi kimni va qaysi belgisidan taniganini aytadi. Eslab qolish: 130 — nimasidan tanidingiz.
 
 ## 131-modda. Tanib olish uchun ko‘rsatish holatini mustahkamlash
 
@@ -71,14 +83,16 @@ Tanib olish uchun fotosuratlar ko‘rsatilgan bo‘lsa, bayonnomaga fotojadval i
 
 Tanib oluvchining ko‘rsatuvlari, shuningdek unga surishtiruvchi, tergovchi, sud, taraflar yoki boshqa shaxslar tomonidan berilgan savollar va qaytarilgan javoblar ushbu Kodeksning 106-moddasida nazarda tutilgan qoidalarga rioya qilingan holda bayonnomaga yozib boriladi.
 
+> Izoh (qonun matni emas): Tanib olish haqida bayonnoma tuziladi, foto ilova qilinadi. Eslab qolish: 131 — bayonnoma.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 125 | Tanib olish uchun ko‘rsatish asoslari |
-| 126 | Tanib olish uchun ko‘rsatishdan oldin so‘roq qilish |
-| 127 | Shaxsni tanib olish uchun ko‘rsatish tartibi |
-| 128 | Ko‘char narsalarni tanib olish uchun ko‘rsatish tartibi |
-| 129 | Ko‘chmas obyektni tanib olish uchun ko‘rsatish tartibi |
-| 130 | Tanib olish uchun ko‘rsatish chog‘ida tanib oluvchining ko‘rsatuvi |
-| 131 | Tanib olish uchun ko‘rsatish holatini mustahkamlash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 125 | Tanib olish uchun ko‘rsatish asoslari | 125 — shu odammi? |
+| 126 | Tanib olish uchun ko‘rsatishdan oldin so‘roq qilish | 126 — avval tasvirla |
+| 127 | Shaxsni tanib olish uchun ko‘rsatish tartibi | 127 — o‘xshashlar orasida |
+| 128 | Ko‘char narsalarni tanib olish uchun ko‘rsatish tartibi | 127 odam, 128 narsa, 129 joy |
+| 129 | Ko‘chmas obyektni tanib olish uchun ko‘rsatish tartibi | 127 odam, 128 narsa, 129 joy |
+| 130 | Tanib olish uchun ko‘rsatish chog‘ida tanib oluvchining ko‘rsatuvi | 130 — nimasidan tanidingiz |
+| 131 | Tanib olish uchun ko‘rsatish holatini mustahkamlash | 131 — bayonnoma |

@@ -35,9 +35,13 @@ Protsessual chiqimlar:
 
 Ushbu moddaning 1, 2, 3, 4 va 7¹-bandlarida ko‘rsatilgan summalar surishtiruvchining, tergovchining, prokurorning qarori yoki sudning ajrimiga muvofiq budjet mablag‘lari hisobidan to‘lanadi.
 
+> Izoh (qonun matni emas): Protsessual chiqim: guvoh va ekspert xarajati, dalil saqlash, qidiruv va boshqalar. Eslab qolish: 318 — xarajat ro‘yxati.
+
 ## 319-modda. O‘rtacha ish haqining saqlanishi
 
 Guvoh tariqasida, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari, ekspert, mutaxassis, tarjimon, xolis, jamoat ayblovchisi va jamoat himoyachisi tariqasida chaqiriladigan shaxsning surishtiruvchiga, tergovchiga, prokurorga yoki sudga chaqirilganligi bilan bog‘liq butkul vaqt uchun ularning ish joyida o‘rtacha ish haqi saqlab qolinadi.
+
+> Izoh (qonun matni emas): Chaqirilgan shaxsning o‘rtacha ish haqi ish joyida saqlanadi. Eslab qolish: 319 — oylik saqlanadi.
 
 ## 320-modda. Protsessual chiqimlarni undirish
 
@@ -59,10 +63,12 @@ Sud voyaga yetmaganlarning jinoyatlari haqidagi ishlar yuzasidan protsessual chi
 
 Jabrlanuvchining shikoyati bo‘yicha qo‘zg‘atilgan ish yuzasidan sudlanuvchi oqlangan taqdirda sud protsessual chiqimlarni ish yuritilishiga sabab bo‘lgan shikoyatni bergan shaxsdan to‘liq yoki qisman undirishga **haqlidir**.
 
+> Izoh (qonun matni emas): Chiqimlar mahkumdan yoki davlat hisobidan qoplanadi. Eslab qolish: 320 — kim to‘laydi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 318 | Protsessual chiqimlar |
-| 319 | O‘rtacha ish haqining saqlanishi |
-| 320 | Protsessual chiqimlarni undirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 318 | Protsessual chiqimlar | 318 — xarajat ro‘yxati |
+| 319 | O‘rtacha ish haqining saqlanishi | 319 — oylik saqlanadi |
+| 320 | Protsessual chiqimlarni undirish | 320 — kim to‘laydi |

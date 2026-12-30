@@ -15,6 +15,8 @@ slug: "pro-jinoyat-protsessual-79"
 
 Tibbiy yo‘sindagi majburlov choralarini qo‘llash to‘g‘risidagi masalalarni ko‘rish tartibi ushbu Kodeksning umumiy qoidalari, shuningdek 566 — 581-moddalari asosida belgilanadi.
 
+> Izoh (qonun matni emas): Tibbiy majburlov masalasi umumiy va 566–581-moddalar bilan ko‘riladi. Eslab qolish: 565–581 — tibbiy majburlov.
+
 ## 566-modda. Isbotlanishi lozim bo‘lgan holatlar
 
 Jinoyat sodir etganidan keyin ruhiy holatining buzilishi yuzaga kelgan shaxsning jinoyati to‘g‘risidagi ish bo‘yicha shaxsda ruhiy holatining jinoyat sodir etganidan keyin yuzaga kelgan va jazoning qo‘llanilishini istisno etadigan tarzda buzilganligi isbotlanishi lozim.
@@ -29,9 +31,13 @@ Aqli norasolik holatida ijtimoiy xavfli qilmish sodir etganlik to‘g‘risidagi
 
 Jinoyat sodir etganidan so‘ng ruhiy holati buzilgan shaxsning ishi bo‘yicha, xuddi shuningdek ijtimoiy xavfli qilmishni aqli norasolik holatida sodir etgan shaxsning ishi bo‘yicha shaxsning bundan buyongi xulq-atvori uning o‘zi va atrofdagilar uchun xavf tug‘dirishi mumkinligi yoki **mumkin emasligi**, uning davolanishga muhtojligi yoki muhtoj emasligi, unga nisbatan tibbiy yo‘sindagi majburlov choralari qo‘llanilishiga zarurat borligini yoki yo‘qligini va aynan qanday choralar qo‘llash lozimligini hal qilish uchun asos bo‘ladigan holatlar isbotlanishi lozim.
 
+> Izoh (qonun matni emas): Aniqlanadi: qilmish, uni shu shaxs qilgani, o‘sha paytdagi va hozirgi ruhiy holati. Eslab qolish: 566 — nima isbotlanadi.
+
 ## 567-modda. Sud-psixiatriya ekspertizasi
 
 Surishtiruvchi, tergovchi yoki sud ayblanuvchining, sudlanuvchining yoxud ishga ayblanuvchi, sudlanuvchi tariqasida jalb qilinmagan shaxsning ruhiy holatining buzilganligi masalalari yuzasidan uning jinoyat sodir etganligi yoki Jinoyat kodeksida nazarda tutilgan ijtimoiy xavfli qilmish sodir etganligi haqida ishonarli dalillar mavjud bo‘lgan taqdirda, surishtiruvni, dastlabki tergovni yuritish va sud muhokamasi vaqtida mazkur shaxsning aqli norasoligi yoki ruhiy holatining buzilganligi to‘g‘risida asosli shubha tug‘ilgan bo‘lsa, sud-psixiatriya ekspertizasi tayinlaydi.
+
+> Izoh (qonun matni emas): Ruhiy holat shubhali bo‘lsa, sud-psixiatriya ekspertizasi tayinlanadi. Eslab qolish: 567 — tayinlash, 568 — savollar.
 
 ## 568-modda. Sud-psixiatriya ekspertizasi aniqlaydigan masalalar
 
@@ -51,11 +57,15 @@ Sud-psixiatriya ekspertizasi o‘tkazishda quyidagi masalalar aniqlanishi lozim:
 
 Shaxsni ekspert tadqiqoti o‘tkazish uchun tibbiy muassasaga joylashtirish ushbu Kodeksning 265 — 269-moddalarida nazarda tutilgan qoidalarga rioya qilib amalga oshiriladi.
 
+> Izoh (qonun matni emas): Ekspertiza aniqlaydi: harakatini tushunganmi, kasalligi bormi, davolash kerakmi. Eslab qolish: 567 — tayinlash, 568 — savollar.
+
 ## 569-modda. Shaxs tibbiy muassasaga joylashtirilganda jinoyat ishini yuritishning to‘xtatib turilishi
 
 Basharti gumon qilinuvchining, ayblanuvchining, sudlanuvchining ruhiy holati buzilganligi yoki boshqa og‘ir kasalligi ambulatoriya ekspertizasi xulosasi yoki boshqa tibbiy hujjatlar bilan tasdiqlangan bo‘lsa va qanday kasallikka duchor bo‘lganligini aniqlash, aqli rasoligi, muomalaga layoqatliligi masalasini hal etish, shuningdek tibbiy yo‘sindagi majburlov chorasini tanlash uchun statsionar ekspertiza o‘tkazilayotgan bo‘lsa, shaxs tibbiy muassasaga joylashtirilgan davrda, basharti boshqa protsessual harakatlarni o‘tkazishga hojat bo‘lmasa, ishni yuritish to‘xtatib turilishi mumkin.
 
 Ishni yuritishning to‘xtatib turilishi ayblanuvchini qamoqda saqlash va shaxsning tibbiy muassasada bo‘lishiga oid qonunda belgilangan muddatlar o‘tishini to‘xtatmaydi.
+
+> Izoh (qonun matni emas): Kasalligi tasdiqlangan shaxs shifoxonaga joylashtirilsa, ish to‘xtatib turiladi. Eslab qolish: 569 — ish pauza.
 
 ## 570-modda. Shaxsning tergov va sud harakatlarini yuritishdagi ishtiroki
 
@@ -66,6 +76,8 @@ O‘ziga nisbatan tibbiy yo‘sindagi majburlov choralari qo‘llash to‘g‘ri
 Surishtiruvchi, tergovchi tibbiy yo‘sindagi majburlov choralarini qo‘llash ishini yuritishni boshlash va sud-psixiatriya ekspertizasi tayinlash to‘g‘risidagi qarorni e’lon qilganda mazkur shaxsga ushbu moddaning ikkinchi qismida nazarda tutilgan huquqlarini tushuntirib beradi. Huquqlar tushuntirilganligi to‘g‘risida bayonnoma tuziladi.
 
 Mazkur shaxs alohida tergov va sud harakatlarini yuritish vaqtida ushbu Kodeksdagi ayblanuvchi va sudlanuvchilar uchun belgilangan huquqlarga ham ega.
+
+> Izoh (qonun matni emas): Sog‘aysa va to‘g‘ri ko‘rsatuv bera olsa, tergov harakatlarida qatnashadi. Eslab qolish: 570 — tuzalsa qatnashadi.
 
 ## 571-modda. Himoyachining ishtiroki
 
@@ -79,6 +91,8 @@ Agar sud-psixiatriya ekspertizasining xulosasiga ko‘ra, himoya ostidagi shaxs 
 
 Keyinchalik sud-psixiatriya ekspertizasining xulosasi asosida shaxs aqli raso va ruhiy sog‘lom deb topilsa, ishda himoyachining ishtiroki masalasi umumiy tartibda hal qilinadi.
 
+> Izoh (qonun matni emas): Himoyachi ekspertiza tayinlangandan boshlab majburiy. Eslab qolish: 571 — advokat shart.
+
 ## 572-modda. Ishni sudga yuborish to‘g‘risidagi qaror
 
 Surishtiruvchi, tergovchi protsess ishtirokchilarini ish materiallari bilan tanishtirgach va iltimosnomalarni hal qilgach, ishni sudga yuborish to‘g‘risida qaror tuzadi.
@@ -86,6 +100,8 @@ Surishtiruvchi, tergovchi protsess ishtirokchilarini ish materiallari bilan tani
 Surishtiruvchi, tergovchi qarorning tavsif-asoslash qismida ushbu Kodeksning 566-moddasida nazarda tutilgan holatlarni, shuningdek ishni sudga yuborish asoslariga norozi bo‘lgan himoyachining va boshqa shaxslarning vajlarini, agar shunday vajlar bildirilgan bo‘lsa, bayon qiladi va ish sahifalariga havola qilib, uning fikricha, ishni sudga yuborish uchun asoslar borligini tasdiqlovchi dalillar keltiradi.
 
 Ishni sudga yuborish to‘g‘risidagi qarorga sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning ro‘yxati, shuningdek surishtiruv yoki dastlabki tergov yuritilgan muddat, ustidan tergov o‘tkazilgan shaxsning qamoqda, uy qamog‘ida va tibbiy muassasada bo‘lgan muddati, ashyoviy, yozma va raqamli dalillar, fuqaroviy da’vo va uni ta’minlash choralari, protsessual chiqimlar to‘g‘risidagi ma’lumotnomalar ilova qilinadi.
+
+> Izoh (qonun matni emas): Tergovchi ishni sudga yuborish haqida qaror tuzadi. Eslab qolish: 572 — qaror.
 
 ## 573-modda. Ishni prokurorga o‘tkazish va sudga oshirish
 
@@ -99,9 +115,13 @@ Prokuror ish bilan tanishib chiqib, quyidagi qarorlardan birini qabul qiladi:
 
 3) qarorni tasdiqlab ishni sudga oshirish yoxud amnistiya aktiga asosan jinoyat ishini tugatish to‘g‘risida sudga iltimosnoma kiritish.
 
+> Izoh (qonun matni emas): Ish prokurorga beriladi, u rozi bo‘lsa sudga yuboradi. Eslab qolish: 573 — prokuror.
+
 ## 574-modda. Ishni sud muhokamasiga tayyorlash
 
 Sudya tibbiy yo‘sindagi majburlov choralarini qo‘llash to‘g‘risidagi ishni prokurordan olgach, uni ushbu Kodeksning 395 — 405-moddalarida nazarda tutilgan qoidalarga binoan o‘tkaziladigan sud muhokamasiga tayinlaydi.
+
+> Izoh (qonun matni emas): Sudya ishni umumiy qoida bilan muhokamaga tayyorlaydi. Eslab qolish: 574 — tayyorgarlik.
 
 ## 575-modda. Sud muhokamasi
 
@@ -114,6 +134,8 @@ Sud tergovi prokurorning ishni sudga oshirish to‘g‘risidagi qarorni o‘qib 
 Sud tergovi tamomlanganidan so‘ng sud taraflarning muzokarasiga o‘tadi. Muzokarada prokuror, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari ishtirok etadilar. Muzokaraning oxirida himoyachi so‘zga chiqadi. Oxirgi e’tiroz bildirish huquqi ham unga beriladi.
 
 Taraflarning nutqlarini eshitib bo‘lgach, sudya ajrim chiqarish uchun alohida xonaga kiradi.
+
+> Izoh (qonun matni emas): Sudda prokuror va himoyachi qatnashishi shart. Eslab qolish: 575 — ikkisi shart.
 
 ## 576-modda. Alohida xonada sud hal qiladigan masalalar
 
@@ -130,6 +152,8 @@ Alohida xonada sud quyidagi masalalarni hal qiladi:
 5) mazkur shaxs ruhiy kasallikdan umumiy asoslarda davolanishga muhtojmi.
 
 Sud, shuningdek ushbu Kodeks 457-moddasi birinchi qismining 10 — 14-bandlarida nazarda tutilgan masalalarni ham hal qiladi.
+
+> Izoh (qonun matni emas): Sud hal qiladi: qilmish bo‘lganmi, u qilganmi, norasomi, qanday tibbiy chora kerak. Eslab qolish: 576 — savollar.
 
 ## 577-modda. Sud ajrimi
 
@@ -153,13 +177,19 @@ Keyinchalik ruhiy holatining buzilishi yuzaga kelgan shaxs sodir etgan jinoyat y
 
 Ruhiy holati buzilgan va umumiy asosda davolanishga muhtoj bo‘lgan shaxsga nisbatan tibbiy yo‘sindagi majburlov choralarini qo‘llash to‘g‘risidagi ishni yuritish tugatilgan taqdirda, sud bu haqda shaxsning turar joyidagi sog‘liqni saqlash organiga darhol xabar qiladi.
 
+> Izoh (qonun matni emas): Sud ajrim chiqaradi: tibbiy chora qo‘llash, ishni tugatish yoki umumiy tartibga qaytarish. Eslab qolish: 577 — ajrim.
+
 ## 578-modda. Tibbiy yo‘sindagi majburlov chorasini tugatish yoki o‘zgartirish
 
 O‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxs sog‘aygan taqdirda yoxud ruhiy holati buzilgan shaxs sog‘lig‘ining holati u sud tomonidan dastlab belgilangan tibbiy yo‘sindagi majburlov choralaridan boshqa xildagi tibbiy choraga muhtoj bo‘ladigan yoxud bunday xildagi choralarga muhtoj bo‘lmaydigan tarzda o‘zgargan taqdirda, sud tibbiy yo‘sindagi majburlov chorasini tugatadi yoki o‘zgartiradi.
 
+> Izoh (qonun matni emas): Sog‘aysa yoki holati o‘zgarsa, sud chorani tugatadi yoki o‘zgartiradi. Eslab qolish: 578 — chora o‘zgaradi.
+
 ## 579-modda. Tibbiy yo‘sindagi majburlov chorasini qo‘llash to‘g‘risidagi ishni yuritishni tiklash
 
 Jinoyat sodir etganligi va buning oqibatida ruhiy holatining buzilishi yuzaga kelganligi tufayli o‘ziga nisbatan tibbiy yo‘sindagi majburlov choralari qo‘llanilgan shaxs sog‘aygan taqdirda, sud ish yuritishni shaxsning ruhiy holati buzilgan bosqichdan boshlab umumiy tartibda tiklash to‘g‘risidagi masalani hal qilishi kerak.
+
+> Izoh (qonun matni emas): Jinoyatdan keyin kasal bo‘lib, sog‘aygan shaxsning ishi tiklanadi. Eslab qolish: 579 — ish tiklanadi.
 
 ## 580-modda. Tibbiy yo‘sindagi majburlov chorasini uzaytirish, o‘zgartirish yoki tugatish va ish yuritishni umumiy tartibda tiklash
 
@@ -189,6 +219,8 @@ Dalillarni tekshirish nihoyasiga yetgach, sud tomonlarning muzokarasini eshitadi
 
 Tibbiy yo‘sindagi majburlov chorasini uzaytirish, o‘zgartirish yoki tugatish haqida, shuningdek uni uzaytirishni, o‘zgartirishni yoki tugatishni rad etish to‘g‘risida sud ajrim chiqaradi, bu ajrim sud majlisida o‘qib eshittiriladi.
 
+> Izoh (qonun matni emas): Chora shifokorlar xulosasi va iltimos asosida uzaytiriladi, shaxs vaqti-vaqti bilan ko‘rikdan o‘tadi. Eslab qolish: 580 — davriy ko‘rik.
+
 ## 581-modda. Sudning ajrimi ustidan shikoyat berish yoki protest bildirish
 
 Tibbiy yo‘sindagi majburlov choralarini qo‘llash haqidagi ishni yuritishni to‘xtatish va tugatish, ushbu choralarni qo‘llash, ularni bekor qilish yoki o‘zgartirish, ishni yuritishni umumiy tartibda tiklash, shuningdek tibbiy yo‘sindagi majburlov choralarini bekor qilish yoki o‘zgartirishni rad etish to‘g‘risidagi hamda ish yuritishni umumiy tartibda tiklashni rad etish to‘g‘risidagi sud ajrimi ustidan o‘ziga nisbatan sud ajrimi chiqarilgan shaxs, uning himoyachisi, jabrlanuvchi va uning vakili xususiy shikoyat berish, prokuror esa xususiy protest bildirish **huquqiga ega**.
@@ -197,24 +229,26 @@ Fuqaroviy da’vogar, fuqaroviy javobgar tibbiy yo‘sindagi majburlov choralari
 
 Ushbu moddada nazarda tutilgan ajrimlar ustidan berilgan xususiy shikoyatni, protestni apellyatsiya instansiya sudi ushbu Kodeksning 55²-bobida belgilangan qoidalarga rioya etgan holda ko‘rib chiqadi.
 
+> Izoh (qonun matni emas): Bu ajrimlar ustidan xususiy shikoyat va protest beriladi. Eslab qolish: 581 — shikoyat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 565 | Tibbiy yo‘sindagi majburlov choralarini qo‘llash to‘g‘risidagi masalalarni ko‘rish tartibi |
-| 566 | Isbotlanishi lozim bo‘lgan holatlar |
-| 567 | Sud-psixiatriya ekspertizasi |
-| 568 | Sud-psixiatriya ekspertizasi aniqlaydigan masalalar |
-| 569 | Shaxs tibbiy muassasaga joylashtirilganda jinoyat ishini yuritishning to‘xtatib turilishi |
-| 570 | Shaxsning tergov va sud harakatlarini yuritishdagi ishtiroki |
-| 571 | Himoyachining ishtiroki |
-| 572 | Ishni sudga yuborish to‘g‘risidagi qaror |
-| 573 | Ishni prokurorga o‘tkazish va sudga oshirish |
-| 574 | Ishni sud muhokamasiga tayyorlash |
-| 575 | Sud muhokamasi |
-| 576 | Alohida xonada sud hal qiladigan masalalar |
-| 577 | Sud ajrimi |
-| 578 | Tibbiy yo‘sindagi majburlov chorasini tugatish yoki o‘zgartirish |
-| 579 | Tibbiy yo‘sindagi majburlov chorasini qo‘llash to‘g‘risidagi ishni yuritishni tiklash |
-| 580 | Tibbiy yo‘sindagi majburlov chorasini uzaytirish, o‘zgartirish yoki tugatish va ish yuritishni umumiy tartibda tiklash |
-| 581 | Sudning ajrimi ustidan shikoyat berish yoki protest bildirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 565 | Tibbiy yo‘sindagi majburlov choralarini qo‘llash to‘g‘risidagi masalalarni ko‘rish tartibi | 565–581 — tibbiy majburlov |
+| 566 | Isbotlanishi lozim bo‘lgan holatlar | 566 — nima isbotlanadi |
+| 567 | Sud-psixiatriya ekspertizasi | 567 — tayinlash, 568 — savollar |
+| 568 | Sud-psixiatriya ekspertizasi aniqlaydigan masalalar | 567 — tayinlash, 568 — savollar |
+| 569 | Shaxs tibbiy muassasaga joylashtirilganda jinoyat ishini yuritishning to‘xtatib turilishi | 569 — ish pauza |
+| 570 | Shaxsning tergov va sud harakatlarini yuritishdagi ishtiroki | 570 — tuzalsa qatnashadi |
+| 571 | Himoyachining ishtiroki | 571 — advokat shart |
+| 572 | Ishni sudga yuborish to‘g‘risidagi qaror | 572 — qaror |
+| 573 | Ishni prokurorga o‘tkazish va sudga oshirish | 573 — prokuror |
+| 574 | Ishni sud muhokamasiga tayyorlash | 574 — tayyorgarlik |
+| 575 | Sud muhokamasi | 575 — ikkisi shart |
+| 576 | Alohida xonada sud hal qiladigan masalalar | 576 — savollar |
+| 577 | Sud ajrimi | 577 — ajrim |
+| 578 | Tibbiy yo‘sindagi majburlov chorasini tugatish yoki o‘zgartirish | 578 — chora o‘zgaradi |
+| 579 | Tibbiy yo‘sindagi majburlov chorasini qo‘llash to‘g‘risidagi ishni yuritishni tiklash | 579 — ish tiklanadi |
+| 580 | Tibbiy yo‘sindagi majburlov chorasini uzaytirish, o‘zgartirish yoki tugatish va ish yuritishni umumiy tartibda tiklash | 580 — davriy ko‘rik |
+| 581 | Sudning ajrimi ustidan shikoyat berish yoki protest bildirish | 581 — shikoyat |

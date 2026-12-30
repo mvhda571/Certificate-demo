@@ -17,6 +17,8 @@ Surishtiruvchi, tergovchi va sud guvohlar, jabrlanuvchilar, gumon qilinuvchilar,
 
 Eksperiment biror hodisani idrok qilish, muayyan harakatlarni bajarish, biror hodisaning sodir bo‘lish imkoniyatini tekshirish, shuningdek hodisaning yuz berish va izlarning qolish yo‘sinlarini aniqlash uchun o‘tkaziladi.
 
+> Izoh (qonun matni emas): Eksperiment — ko‘rsatuv yoki taxminni tajriba bilan tekshirish. Eslab qolish: 153 — bunday bo‘lishi mumkinmi.
+
 ## 154-modda. Eksperiment o‘tkazish to‘g‘risidagi qaror yoki ajrim
 
 Eksperiment o‘tkazish to‘g‘risida surishtiruvchi, tergovchi qaror, sud esa ajrim chiqaradi. Eksperiment natijasida fuqarolar, korxonalar, muassasalar va tashkilotlarga mulkiy zarar yetkazilishi, ishlab chiqarish tartibotining, transport vositalari harakati jadvalining buzilishi va boshqa noxush oqibatlarning kelib chiqishi ehtimol bo‘lsa, surishtiruvchining, tergovchining bunday eksperiment o‘tkazish to‘g‘risidagi qaroriga prokuror sanksiya berishi lozim.
@@ -24,6 +26,8 @@ Eksperiment o‘tkazish to‘g‘risida surishtiruvchi, tergovchi qaror, sud esa
 Eksperiment jamoat tartibi yoki axloq normalarining buzilishiga olib keladigan bo‘lsa, uni o‘tkazishga **yo‘l qo‘yilmaydi**.
 
 Ekspert tomonidan o‘tkaziladigan eksperiment sud ekspertizasining tarkibiy qismi hisoblanadi.
+
+> Izoh (qonun matni emas): Eksperiment qaror yoki ajrim bilan. Jamoat tartibi yoki axloqni buzadigan eksperiment mumkin emas. Eslab qolish: 154 — axloqqa zid tajriba yo‘q.
 
 ## 155-modda. Eksperimentni o‘tkazish tartibi
 
@@ -37,15 +41,19 @@ Eksperiment o‘tkazish sharoiti tiklanayotgan harakat yoki hodisalar yuz bergan
 
 Gumon qilinuvchi, ayblanuvchi, sudlanuvchi, jabrlanuvchi, guvoh, mutaxassis va ekspertga eksperiment yuzasidan savol berilishi mumkin. Sudning ijozati bilan eksperimentda ishtirok etayotgan shaxslarga taraflar ham savol berishi mumkin. Taraflar va eksperimentda ishtirok etayotgan boshqa shaxslar surishtiruvchining, tergovchining va sudning e’tiborini, ularning fikricha ish holatini aniqlashga yordam berishi mumkin bo‘lgan barcha holatlarga qaratishga, eksperiment sharoitiga aniqlik kiritishni va tajriba harakatlarini takrorlashni talab qilishga **haqlidir**. Ko‘rsatuvi tekshirilayotgan shaxs eksperiment munosabati bilan o‘zining qo‘shimcha so‘roq qilinishini talab qilishi mumkin.
 
+> Izoh (qonun matni emas): Eksperiment xolislar bilan, holatga imkon qadar yaqin sharoitda o‘tkaziladi. Eslab qolish: 155 — o‘sha sharoit.
+
 ## 156-modda. Eksperiment bayonnomasi
 
 Eksperiment o‘tkazilganligi haqida ushbu Kodeksning 90 — 92-moddalarida nazarda tutilgan qoidalarga muvofiq surishtiruvchi, tergovchi bayonnoma tuzadi, sud esa eksperimentning borishi va natijalarini sud majlisi bayonnomasida aks ettiradi. Bundan tashqari, bayonnomada: eksperiment qanday maqsadda, qachon, qayerda va qanday sharoitda o‘tkazilganligi; hodisaning sharoitini va holatini tiklash aynan nimalarda o‘z aksini topganligi; qanday tajriba harakatlari qay tartibda, kim tomonidan va necha marta o‘tkazilganligi; qanday natijalar olinganligi ko‘rsatilgan bo‘lishi lozim.
 
+> Izoh (qonun matni emas): Eksperiment sharti va natijasi bayonnomada. Eslab qolish: 156 — bayonnoma.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 153 | Eksperiment o‘tkazish uchun asoslar |
-| 154 | Eksperiment o‘tkazish to‘g‘risidagi qaror yoki ajrim |
-| 155 | Eksperimentni o‘tkazish tartibi |
-| 156 | Eksperiment bayonnomasi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 153 | Eksperiment o‘tkazish uchun asoslar | 153 — bunday bo‘lishi mumkinmi |
+| 154 | Eksperiment o‘tkazish to‘g‘risidagi qaror yoki ajrim | 154 — axloqqa zid tajriba yo‘q |
+| 155 | Eksperimentni o‘tkazish tartibi | 155 — o‘sha sharoit |
+| 156 | Eksperiment bayonnomasi | 156 — bayonnoma |

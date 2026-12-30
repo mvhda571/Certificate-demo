@@ -19,21 +19,27 @@ Ayblanuvchi, sudlanuvchi sodir etgan, Jinoyat kodeksi 15-moddasining to‘rtinch
 
 Ekspertiza o‘tkazish uchun tibbiy muassasaga joylashtirilishini kutayotgan shaxslarga, shuningdek aqli norasolik holatida ijtimoiy xavfli qilmish sodir etgan yoki jinoyat sodir etganidan keyin ruhiy holatining buzilishi yuzaga kelgan shaxslarga nisbatan ehtiyot choralari ularning qochib ketishining va boshqa ijtimoiy xavfli qilmishlar sodir etishining oldini olish, shuningdek tibbiy yo‘sindagi majburlov choralarini qo‘llash haqidagi sud ajrimining ijrosini ta’minlash maqsadida qo‘llanilishi mumkin.
 
+> Izoh (qonun matni emas): Ehtiyot chorasi qochish, jinoyatni davom ettirish va haqiqatga to‘sqinlikning oldini oladi. Eslab qolish: 236 — maqsad.
+
 ## 237-modda. Ehtiyot choralarining turlari
 
 Ehtiyot choralariga quyidagilar kiradi: munosib xulq-atvorda bo‘lish to‘g‘risida tilxat; shaxsiy kafillik, jamoat birlashmasi yoki jamoaning kafilligi; garov; uy qamog‘i; qamoqqa olish; voyaga yetmaganlarni kuzatuv ostiga olish uchun topshirish; harbiy xizmatchining xulq-atvori ustidan qo‘mondonlik kuzatuvi. Bir shaxsga nisbatan bir vaqtning o‘zida ana shu choralardan faqat bittasi qo‘llanilishiga yo‘l qo‘yiladi.
 
-> Izoh (qonun matni emas): Ehtiyot choralari turlari. Eslab qolish: 237 — ro‘yxat.
+> Izoh (qonun matni emas): Turlari: tilxat, shaxsiy kafillik, jamoat kafilligi, garov, uy qamog‘i, qamoq, voyaga yetmaganni kuzatuvga berish, qo‘mondon kuzatuvi. Eslab qolish: Tilxatdan qamoqqacha.
 
 ## 238-modda. Ehtiyot chorasini tanlashda e’tiborga olinadigan holatlar
 
 Ehtiyot choralaridan qaysi birini qo‘llash to‘g‘risidagi masalani hal qilishda surishtiruvchi, tergovchi, prokuror, sud ushbu Kodeksning 236-moddasida nazarda tutilgan asoslardan tashqari qo‘yilgan aybning og‘irligini, ayblanuvchining shaxsini, mashg‘ulot turini, yoshi, sog‘lig‘i, oilaviy ahvoli va boshqa holatlarni ham hisobga oladi.
+
+> Izoh (qonun matni emas): Tanlashda ayblov og‘irligi, shaxsi, yoshi, sog‘lig‘i, oilasi hisobga olinadi. Eslab qolish: 238 — nimaga qaraladi.
 
 ## 239-modda. Ehtiyot chorasi qo‘llanilishi mumkin bo‘lgan shaxslar
 
 Ehtiyot chorasi faqat ayblanuvchilarga, sudlanuvchilarga, mahkumlarga va aqli norasolik holatida ijtimoiy xavfli qilmishlar sodir etgan yoki jinoyat sodir etganidan keyin ruhiy holatining buzilishi yuzaga kelgan shaxslarga nisbatan qo‘llanilishi mumkin.
 
 Alohida hollarda, ishni sudga qadar yuritish bosqichida ushlab turilgan gumon qilinuvchiga nisbatan sud tomonidan qamoqqa olish, uy qamog‘i yoki garov tarzidagi ehtiyot choralari qo‘llanilishi mumkin.
+
+> Izoh (qonun matni emas): Ehtiyot chorasi odatda ayblanuvchi, sudlanuvchi, mahkumga, istisnoda gumon qilinuvchiga qo‘llanadi. Eslab qolish: 239 — kimga.
 
 ## 240-modda. Ehtiyot chorasini qo‘llash, bekor qilish, o‘zgartirish to‘g‘risidagi qaror yoki ajrim
 
@@ -47,6 +53,8 @@ Ehtiyot chorasini qo‘llash, bekor qilish, o‘zgartirish to‘g‘risidagi qar
 
 Qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasi bekor qilingan yoxud o‘zgartirilgan taqdirda, qamoqda yoki uy qamog‘ida bo‘lgan shaxs darhol ozod qilinishi kerak.
 
+> Izoh (qonun matni emas): Chora qaror yoki ajrim bilan qo‘llanadi, zarurat tugasa bekor qilinadi. Qamoqni sud hal qiladi. Eslab qolish: 240 — qaror.
+
 ## 241-modda. Ehtiyot chorasini qo‘llash to‘g‘risidagi qaror ustidan shikoyat berish va protest bildirish
 
 Ehtiyot chorasini qo‘llash to‘g‘risidagi qaror ustidan tergovni nazorat qilayotgan, uni bekor qilishga yoki o‘zgartirishga **haqli** bo‘lgan prokurorga shikoyat berilishi mumkin. Prokuror shikoyatni olgan paytdan e’tiboran **uch sutka** ichida uni ko‘rib chiqishi hamda shikoyat bergan shaxsni o‘z qaroridan xabardor etishi **shart**.
@@ -56,6 +64,8 @@ Surishtiruv yoki dastlabki tergov bosqichida qamoqqa olish, uy qamog‘i, garov 
 Shikoyat yoki protest berilishi ehtiyot chorasini qo‘llash to‘g‘risidagi masala bo‘yicha qaror ijrosini to‘xtatib qo‘ymaydi.
 
 Sirtdan qamoqqa olish tarzidagi ehtiyot chorasi qo‘llanilgan shaxs mazkur ehtiyot chorasini qo‘llash to‘g‘risidagi ajrim ustidan u tegishli vakolatli organga keltirilgan paytdan e’tiboran **yetmish ikki soat** ichida sud tartibida shikoyat qilishga **haqli**.
+
+> Izoh (qonun matni emas): Chora ustidan prokurorga shikoyat qilinadi, u 3 sutkada ko‘radi. Eslab qolish: 241 — 3 sutka.
 
 ## 242-modda. Qamoqqa olish
 
@@ -73,7 +83,7 @@ ushlab turilgan gumon qilinuvchi yoki ayblanuvchi, sudlanuvchi O‘zbekiston Res
 
 jinoyat ozodlikdan mahrum qilish tariqasidagi jazoni o‘tash davrida sodir etilganida, qo‘llanilishi mumkin.
 
-> Izoh (qonun matni emas): Qamoqqa olish shartlari. Eslab qolish: 237 ro‘yxat, 242 eng og‘iri.
+> Izoh (qonun matni emas): Qamoq: jazosi 3 yildan ortiq qasddan va 5 yildan ortiq ehtiyotsiz jinoyatlarda. Boshqalarda faqat moddadagi alohida hollarda. Eslab qolish: Qasd >3, ehtiyotsizlik >5.
 
 ## 242¹-modda. Uy qamog‘i
 
@@ -119,6 +129,8 @@ Uy qamog‘ining muddati, uni uzaytirish va uning ustidan shikoyat qilish tartib
 
 O‘rnatilgan taqiqlar (cheklovlar) uy qamog‘ida bo‘lgan gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi tomonidan buzilgan taqdirda unga nisbatan qamoqqa olish tarzidagi ehtiyot chorasi qo‘llanilishi mumkin.
 
+> Izoh (qonun matni emas): Uy qamog‘i qamoqqa asos bor, lekin yosh, sog‘liq, oila sababli u maqsadga nomuvofiq bo‘lsa qo‘llanadi. Eslab qolish: 242¹ — uyda qamoq.
+
 ## 243-modda. Qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash tartibi
 
 Qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasi faqat ushlab turilgan gumon qilinuvchiga yoki ayblanuvchi tariqasida ishda ishtirok etishga jalb qilingan shaxsga nisbatan qo‘llanilishi mumkin.
@@ -163,6 +175,8 @@ Apellyatsiya instansiyasi sudi apellyatsiya shikoyatini, protestini ko‘rib chi
 
 Qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash rad qilingan taqdirda, aynan o‘sha gumon qilinuvchiga, ayblanuvchiga nisbatan mazkur masala bo‘yicha takroran sudga murojaat qilishga qamoqqa olishni yoki uy qamog‘ini qo‘llashni taqozo etadigan yangi holatlar yuzaga kelganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Qamoq yoki uy qamog‘ini prokuror (yoki uning roziligi bilan tergovchi) so‘raydi, sud hal qiladi. Eslab qolish: Prokuror so‘raydi, sud qamaydi.
+
 ## 243¹-modda. Uy qamog‘i bo‘yicha belgilangan taqiqlarni (cheklovlarni) bekor qilish yoki o‘zgartirish yoxud qo‘shimcha taqiqlar (cheklovlar) belgilash tartibi
 
 Uy qamog‘i bo‘yicha taqiqlar (cheklovlar) asoslar mavjud bo‘lganda prokuror tomonidan, shuningdek prokurorning roziligi bilan surishtiruvchi yoki tergovchi tomonidan qisman bekor qilinishi yoki o‘zgartirilishi mumkin.
@@ -189,17 +203,19 @@ Apellyatsiya instansiyasi sudi apellyatsiya shikoyatini, protestni ko‘rib chiq
 
 3) sudyaning gumon qilinuvchiga yoki ayblanuvchiga nisbatan uy qamog‘i bo‘yicha qo‘shimcha taqiq (cheklov) belgilash to‘g‘risidagi ajrimini bekor qilishga **haqli**.
 
+> Izoh (qonun matni emas): Uy qamog‘idagi taqiqlar bekor qilinishi, o‘zgartirilishi yoki qo‘shilishi mumkin. Eslab qolish: 243¹ — taqiqlarni o‘zgartirish.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 236 | Ehtiyot choralari qo‘llanilishining maqsad va asoslari |  |
-| 237 | Ehtiyot choralari turlari | 237 — ro‘yxat |
-| 238 | Ehtiyot chorasini tanlashda e’tiborga olinadigan holatlar |  |
-| 239 | Ehtiyot chorasi qo‘llanilishi mumkin bo‘lgan shaxslar |  |
-| 240 | Ehtiyot chorasini qo‘llash, bekor qilish, o‘zgartirish to‘g‘risidagi qaror yoki ajrim |  |
-| 241 | Ehtiyot chorasini qo‘llash to‘g‘risidagi qaror ustidan shikoyat berish va protest bildirish |  |
-| 242 | Qamoqqa olish shartlari | 237 ro‘yxat, 242 eng og‘iri |
-| 242¹ | Uy qamog‘i |  |
-| 243 | Qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash tartibi |  |
-| 243¹ | Uy qamog‘i bo‘yicha belgilangan taqiqlarni (cheklovlarni) bekor qilish yoki o‘zgartirish yoxud qo‘shimcha taqiqlar (cheklovlar) belgilash tartibi |  |
+| 236 | Ehtiyot choralari qo‘llanilishining maqsad va asoslari | 236 — maqsad |
+| 237 | Ehtiyot choralarining turlari | Tilxatdan qamoqqacha |
+| 238 | Ehtiyot chorasini tanlashda e’tiborga olinadigan holatlar | 238 — nimaga qaraladi |
+| 239 | Ehtiyot chorasi qo‘llanilishi mumkin bo‘lgan shaxslar | 239 — kimga |
+| 240 | Ehtiyot chorasini qo‘llash, bekor qilish, o‘zgartirish to‘g‘risidagi qaror yoki ajrim | 240 — qaror |
+| 241 | Ehtiyot chorasini qo‘llash to‘g‘risidagi qaror ustidan shikoyat berish va protest bildirish | 241 — 3 sutka |
+| 242 | Qamoqqa olish | Qasd >3, ehtiyotsizlik >5 |
+| 242¹ | Uy qamog‘i | 242¹ — uyda qamoq |
+| 243 | Qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash tartibi | Prokuror so‘raydi, sud qamaydi |
+| 243¹ | Uy qamog‘i bo‘yicha belgilangan taqiqlarni (cheklovlarni) bekor qilish yoki o‘zgartirish yoxud qo‘shimcha taqiqlar (cheklovlar) belgilash tartibi | 243¹ — taqiqlarni o‘zgartirish |

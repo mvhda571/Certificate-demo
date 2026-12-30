@@ -33,9 +33,13 @@ O‘zbekiston Respublikasi Oliy sudining raisi jinoyat ishini, agar u mazmunan o
 
 Qoraqalpog‘iston Respublikasi sudining raisi, viloyat, Toshkent shahar sudining raislari, O‘zbekiston Respublikasi Harbiy sudining raisi jinoyat ishini, agar u mazmunan o‘ta murakkab bo‘lmasa, jinoyat ishlari bo‘yicha tegishli tuman (shahar) sudiga, shuningdek hududiy harbiy sudga ko‘rish uchun topshirishga **haqli**.
 
+> Izoh (qonun matni emas): Birinchi bo‘lib ishlarni odatda tuman (shahar) sudi ko‘radi, harbiy sudlarga tegishlisidan tashqari. Eslab qolish: 389 — tuman sudi.
+
 ## 390-modda. Yuqori sudning o‘zi ko‘rishi uchun quyi sud sudloviga tegishli jinoyat ishini olish huquqi
 
 Yuqori sud quyi sud sudloviga tegishli har qanday jinoyat ishini birinchi instansiya sudi tariqasida o‘zi ko‘rish uchun olishga **haqlidir**.
+
+> Izoh (qonun matni emas): Yuqori sud quyi sud ishini o‘zi ko‘rish uchun olishi mumkin. Eslab qolish: 390 — men ko‘raman.
 
 ## 391-modda. Jinoyat ishining hududiy jihatdan sudlovga tegishliligi
 
@@ -45,6 +49,8 @@ Jinoyat sodir etilgan joyni aniqlash imkoniyati bo‘lmasa, ish dastlabki tergov
 
 Uzoqqa cho‘zilgan yoki davomli jinoyatlarga doir ishlar jinoyat qaysi hududda tamomlangan yoki to‘xtatilgan bo‘lsa, shu hududdagi sudning sudloviga tegishli bo‘ladi.
 
+> Izoh (qonun matni emas): Ish jinoyat sodir etilgan joy sudida ko‘riladi. Eslab qolish: 391 — hudud.
+
 ## 392-modda. Jinoyat ishlari birlashtirilganda ularning sudlovga tegishliligi
 
 Bir necha shaxsni turli hududlarda sodir etgan jinoyatlari uchun ayblash to‘g‘risidagi jinoyat ishlari, shuningdek bir shaxsni bir necha jinoyatni sodir etishda ayblash to‘g‘risidagi jinoyat ishlari birlashtirilganda, agar bu ishlar bir xil darajadagi ikki yoki bir necha sudning sudloviga tegishli bo‘lsa, ish dastlabki tergov yoki surishtiruv qaysi hududda tamomlangan bo‘lsa, shu hududdagi sud tomonidan ko‘riladi.
@@ -52,6 +58,8 @@ Bir necha shaxsni turli hududlarda sodir etgan jinoyatlari uchun ayblash to‘g�
 Bir shaxs yoki bir guruh shaxslar turli darajadagi sudlarning sudloviga tegishli bir necha jinoyatni sodir etishda ayblangan bo‘lsa, bunday ishlar yuqori sud tomonidan ko‘riladi.
 
 Basharti ish bo‘yicha bir shaxs yoki bir guruh shaxslar bir necha jinoyatni sodir etishda ayblansalar va bu shaxslardan loaqal biri yoki jinoyatlardan biri haqidagi ish harbiy sudning sudloviga tegishli bo‘lsa, barcha jinoyatlar va barcha shaxslarga doir ish harbiy sud tomonidan ko‘riladi.
+
+> Izoh (qonun matni emas): Birlashtirilgan ishlarni qaysi sud ko‘rishi qoida bilan belgilanadi. Eslab qolish: 392 — birlashgan ish.
 
 ## 393-modda. Jinoyat ishining sudlovga tegishliligiga ko‘ra o‘tkazilishi
 
@@ -69,17 +77,21 @@ Sud o‘z majlisida ishning yuqori sud yoki harbiy sud sudloviga tegishliligini 
 
 Yuqori sudning sud majlisida ko‘rila boshlangan ishni quyi sudga yuborishga **yo‘l qo‘yilmaydi**.
 
+> Izoh (qonun matni emas): Xolis ko‘rish uchun ishni boshqa sudga yuqori sud raisi o‘tkazadi. Eslab qolish: 393 — sudni almashtirish.
+
 ## 394-modda. Sudlovga tegishlilik xususida tortishuvga yo‘l qo‘yilmasligi
 
 Sudlovga tegishlilik xususida sudlar o‘rtasida bahs bo‘lishiga **yo‘l qo‘yilmaydi**. Ushbu Kodeksda nazarda tutilgan tartibda bir suddan boshqa sudga yuborilgan jinoyat ishi albatta ko‘rib chiqish uchun qabul qilinishi lozim.
 
+> Izoh (qonun matni emas): Sudlar “bu mening ishim emas” deb bahslashmaydi. Eslab qolish: 394 — bahs yo‘q.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 389 | Jinoyat ishlarining sudlovga tegishliligi |
-| 390 | Yuqori sudning o‘zi ko‘rishi uchun quyi sud sudloviga tegishli jinoyat ishini olish huquqi |
-| 391 | Jinoyat ishining hududiy jihatdan sudlovga tegishliligi |
-| 392 | Jinoyat ishlari birlashtirilganda ularning sudlovga tegishliligi |
-| 393 | Jinoyat ishining sudlovga tegishliligiga ko‘ra o‘tkazilishi |
-| 394 | Sudlovga tegishlilik xususida tortishuvga yo‘l qo‘yilmasligi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 389 | Jinoyat ishlarining sudlovga tegishliligi | 389 — tuman sudi |
+| 390 | Yuqori sudning o‘zi ko‘rishi uchun quyi sud sudloviga tegishli jinoyat ishini olish huquqi | 390 — men ko‘raman |
+| 391 | Jinoyat ishining hududiy jihatdan sudlovga tegishliligi | 391 — hudud |
+| 392 | Jinoyat ishlari birlashtirilganda ularning sudlovga tegishliligi | 392 — birlashgan ish |
+| 393 | Jinoyat ishining sudlovga tegishliligiga ko‘ra o‘tkazilishi | 393 — sudni almashtirish |
+| 394 | Sudlovga tegishlilik xususida tortishuvga yo‘l qo‘yilmasligi | 394 — bahs yo‘q |

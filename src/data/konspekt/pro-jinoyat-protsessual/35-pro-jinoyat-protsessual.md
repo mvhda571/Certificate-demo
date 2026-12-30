@@ -23,6 +23,8 @@ Ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish tarzidagi protsessual ma
 
 Ayblanuvchini lavozimidan chetlashtirish tarzidagi protsessual majburlov chorasini qo‘llash rad qilingan yoki u bekor qilingan taqdirda, aynan o‘sha ayblanuvchiga nisbatan mazkur masala bo‘yicha takroran sudga murojaat qilishga lavozimdan chetlashtirish uchun asos bo‘ladigan yangi holatlar yuzaga kelganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Ayblanuvchi ishida qolsa tergovga xalaqit beradigan bo‘lsa, lavozimidan chetlashtiriladi. Eslab qolish: 255–260 — ishdan chetlatish.
+
 ## 256-modda. Ishni sudga qadar yuritish bosqichida ayblanuvchini lavozimidan chetlashtirish to‘g‘risida iltimosnoma qo‘zg‘atish
 
 Ayblanuvchini lavozimidan chetlashtirish uchun asoslar mavjud bo‘lganda prokuror, tergovchi va surishtiruvchi ayblanuvchini lavozimidan chetlashtirish to‘g‘risida iltimosnoma qo‘zg‘atish haqida mazkur protsessual majburlov chorasini qo‘llash asoslarini bayon etgan holda qaror chiqaradi.
@@ -32,6 +34,8 @@ Ayblanuvchini lavozimidan chetlashtirish to‘g‘risida iltimosnoma qo‘zg‘a
 Surishtiruvchining, tergovchining ayblanuvchini lavozimidan chetlashtirish to‘g‘risida iltimosnoma qo‘zg‘atish haqidagi qarori va zarur materiallar prokurorga yuboriladi.
 
 Prokuror ayblanuvchini lavozimidan chetlashtirish to‘g‘risidagi iltimosnomaning asosliligini tekshirib, unga rozi bo‘lgan taqdirda, ayblanuvchini lavozimidan chetlashtirish to‘g‘risida iltimosnoma qo‘zg‘atish haqidagi qarorni va zarur materiallarni sudga yuboradi.
+
+> Izoh (qonun matni emas): Chetlashtirishni prokuror yoki uning roziligi bilan tergovchi sudga so‘raydi. Eslab qolish: 256 — so‘rash.
 
 ## 257-modda. Ayblanuvchini lavozimidan chetlashtirish to‘g‘risidagi iltimosnomani ko‘rib chiqish
 
@@ -44,6 +48,8 @@ Sud majlisida prokuror, ayblanuvchi, shuningdek, agar ishda qatnashayotgan bo‘
 Sud majlisining joyi, sanasi va vaqti haqida lozim darajada xabardor qilingan shaxslarning kelmaganligi ayblanuvchini lavozimidan chetlashtirish to‘g‘risidagi iltimosnomani ko‘rib chiqish uchun monelik qilmaydi.
 
 Ayblanuvchini lavozimidan chetlashtirish to‘g‘risidagi iltimosnomani ko‘rib chiqish prokurorning ma’ruzasi bilan boshlanadi, u mazkur protsessual majburlov chorasini qo‘llash zaruratini asoslab beradi. So‘ngra ayblanuvchi, himoyachi, sudda hozir bo‘lgan boshqa shaxslar eshitiladi, taqdim qilingan materiallar tekshiriladi. Shundan keyin sudya ajrim chiqarish uchun alohida xonaga kiradi.
+
+> Izoh (qonun matni emas): Tergov sudyasi 48 soatda, yopiq majlisda ko‘radi. Eslab qolish: 257 — 48 soat.
 
 ## 258-modda. Sud ajrimi
 
@@ -63,21 +69,27 @@ sudyaning ajrimini o‘zgarishsiz, shikoyatni yoki protestni esa qanoatlantirish
 
 sudyaning ajrimini bekor qilish va ayblanuvchiga nisbatan lavozimidan chetlashtirish tarzidagi protsessual majburlov chorasini qo‘llashga yoki mazkur protsessual majburlov chorasini bekor qilishga **haqli**.
 
+> Izoh (qonun matni emas): Sudya chetlashtiradi yoki rad etadi. Eslab qolish: 258 — ajrim.
+
 ## 259-modda. Ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish to‘g‘risidagi ajrimni ijro etish
 
 Sudning ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish to‘g‘risidagi ajrimi korxona, muassasa, tashkilot rahbari uchun majburiy bo‘lib, rahbar ajrimni olishi bilan darhol uni ijro etishi hamda bu haqda surishtiruvchini, tergovchini, prokurorni va sudni xabardor qilishi **shart**.
+
+> Izoh (qonun matni emas): Tashkilot rahbari ajrimni darhol bajaradi. Eslab qolish: 259 — rahbar bajaradi.
 
 ## 260-modda. Shaxsni lavozimidan qonunga xilof ravishda chetlashtirish oqibatida yetkazilgan ziyonni qoplash
 
 Shaxsning lavozimidan qonunga xilof ravishda chetlashtirilgani oqibatida yetkazilgan ziyon, basharti keyinchalik unga nisbatan oqlov hukmi chiqarilgan yoki jinoyat ishi ushbu Kodeksning 83-moddasida nazarda tutilgan asoslarga ko‘ra tugatilgan bo‘lsa, to‘la hajmda qoplanadi.
 
+> Izoh (qonun matni emas): Keyinchalik oqlangan shaxsga noqonuniy chetlashtirish zarari qoplanadi. Eslab qolish: 260 — tovon.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 255 | Ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish asoslari va muddatlari |
-| 256 | Ishni sudga qadar yuritish bosqichida ayblanuvchini lavozimidan chetlashtirish to‘g‘risida iltimosnoma qo‘zg‘atish |
-| 257 | Ayblanuvchini lavozimidan chetlashtirish to‘g‘risidagi iltimosnomani ko‘rib chiqish |
-| 258 | Sud ajrimi |
-| 259 | Ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish to‘g‘risidagi ajrimni ijro etish |
-| 260 | Shaxsni lavozimidan qonunga xilof ravishda chetlashtirish oqibatida yetkazilgan ziyonni qoplash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 255 | Ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish asoslari va muddatlari | 255–260 — ishdan chetlatish |
+| 256 | Ishni sudga qadar yuritish bosqichida ayblanuvchini lavozimidan chetlashtirish to‘g‘risida iltimosnoma qo‘zg‘atish | 256 — so‘rash |
+| 257 | Ayblanuvchini lavozimidan chetlashtirish to‘g‘risidagi iltimosnomani ko‘rib chiqish | 257 — 48 soat |
+| 258 | Sud ajrimi | 258 — ajrim |
+| 259 | Ayblanuvchini, sudlanuvchini lavozimidan chetlashtirish to‘g‘risidagi ajrimni ijro etish | 259 — rahbar bajaradi |
+| 260 | Shaxsni lavozimidan qonunga xilof ravishda chetlashtirish oqibatida yetkazilgan ziyonni qoplash | 260 — tovon |

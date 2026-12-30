@@ -15,11 +15,15 @@ slug: "pro-jinoyat-protsessual-52"
 
 Dastlabki tergov jinoyat ishini tugatish to‘g‘risida qaror chiqarish, ayblov xulosasi tuzish, ishni tibbiy yo‘sindagi majburlov choralarini qo‘llash yoki taraflarning yarashuvi uchun sudga yuborish to‘g‘risida qaror chiqarish yoxud amnistiya aktiga asosan jinoyat ishini tugatish haqida sudga iltimosnoma kiritish to‘g‘risida taqdimnoma tayyorlash bilan tamomlanadi.
 
+> Izoh (qonun matni emas): Tergov tugaydi: ishni tugatish, ayblov xulosasi, tibbiy majburlov yoki yarashuv uchun sudga yuborish. Eslab qolish: Tugat – aybla – davola – yarashtir.
+
 ## 373-modda. Jinoyat ishini tugatish
 
 Jinoyat ishi ushbu Kodeksning 83 va 84-moddalarida nazarda tutilgan asoslar mavjud bo‘lganda tugatiladi.
 
 Ushbu Kodeks 84-moddasi birinchi qismining 2-bandida nazarda tutilgan asos mavjud bo‘lganda, jinoyat ishini tugatish ushbu Kodeksning 63-bobida nazarda tutilgan qoidalarga binoan sud tomonidan amalga oshiriladi.
+
+> Izoh (qonun matni emas): Ish 83 va 84-modda asoslari bilan tugatiladi, ayrim hollarda sud orqali. Eslab qolish: 373 — tugatish.
 
 ## 374-modda. Jinoyat ishini tugatish to‘g‘risidagi qaror
 
@@ -53,6 +57,8 @@ Tergovchi ishni tugatish to‘g‘risida qaror chiqargach, bu haqda gumon qilinu
 
 Harbiy xizmatga chaqiriluvchi shaxsga nisbatan ish tugatilganda tergovchi bu haqda **yetti kunlik** muddat ichida yozma tarzda tuman (shahar) mudofaa ishlari bo‘limiga xabar qiladi.
 
+> Izoh (qonun matni emas): Tugatish qarorida tergov asosi, aniqlangan holat va tugatish sababi yoziladi. Eslab qolish: 374 — qaror.
+
 ## 375-modda. Jinoyat ishi tamomlangandan keyin undagi materiallar bilan tanishib chiqish huquqini ta’minlash
 
 Tergovchi to‘plangan dalillarni ayblov xulosasini tuzish uchun yetarli deb topganidan keyin ayblanuvchi va himoyachiga dastlabki tergov tamomlanganligini e’lon qiladi, ularga ishdagi barcha materiallar bilan tanishib chiqishga doir huquqlarini tushuntiradi va tanishib chiqish uchun ishni taqdim etadi.
@@ -64,6 +70,8 @@ Tergovchi dastlabki tergov tamomlanganligi va ish ayblov xulosasi bilan sudga yu
 Jabrlanuvchilar, guvohlar, xolislar va protsessning boshqa ishtirokchilari xavfsizligini ta’minlash maqsadida tergov harakatlari bayonnomasining kirish qismlari tanishib chiqish uchun taqdim qilinmasligi mumkin. Bunday hollarda bayonnomalarning ko‘rsatib o‘tilgan protsess ishtirokchilari to‘g‘risidagi ma’lumotlarni o‘z ichiga olgan kirish qismlari muhrlangan holda saqlanadi.
 
 Basharti ayblanuvchining himoyachisi yoki jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgarning vakili uzrli sabablarga binoan belgilangan vaqtda ish materiallari bilan tanishib chiqish uchun kela olmasa, tergovchi tanishib chiqish muddatini ko‘pi bilan **besh sutkaga** kechiktirishi mumkin. Himoyachi yoki vakil bu muddat ichida kelmagan taqdirda ayblanuvchiga boshqa himoyachini taklif qilish, jabrlanuvchi, fuqaroviy da’vogar yoki fuqaroviy javobgarga boshqa vakil chaqirish uchun imkoniyat yaratiladi.
+
+> Izoh (qonun matni emas): Tergov tugagach, ayblanuvchi va himoyachi, so‘rasa jabrlanuvchi ham materiallar bilan tanishadi. Eslab qolish: 375 — ishni o‘qi.
 
 ## 376-modda. Jinoyat ishidagi materiallar bilan tanishib chiqish tartibi
 
@@ -77,6 +85,8 @@ Tergovchi ishdagi materiallar bilan tanishib chiqqanlik to‘g‘risida bayonnom
 
 Ish bilan tanishib chiqqandan keyingi og‘zaki iltimoslarni tergovchi bayonnomaga kiritadi. Protsess ishtirokchisi yozma tarzda alohida iltimosnoma berishi mumkin, bu haqda bayonnomada yozib qo‘yiladi.
 
+> Izoh (qonun matni emas): Ish tikilgan va raqamlangan holda beriladi, o‘qishga yetarli vaqt ajratiladi. Eslab qolish: 376 — yetarli vaqt.
+
 ## 377-modda. Iltimoslar qilish va ularni ko‘rib chiqish tartibi
 
 Ayblanuvchi, himoyachi, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari ish bilan tanishib chiqishgach yoki biror sababga ko‘ra tanishib chiqishdan bosh tortganlaridan keyin tergovchi ulardan qo‘shimcha tergov harakatlarini o‘tkazish yoki yangi qarorlar qabul qilish xususida iltimoslari bor yoki yo‘qligini aniqlaydi.
@@ -85,9 +95,13 @@ Taraflarning arizasiga binoan iltimosnomalar tayyorlash va taqdim qilish uchun *
 
 Arizachi iltimosni qondirish rad qilinganligi to‘g‘risidagi qaror bilan tanishib chiqqanidan keyin **ikki sutka** ichida prokurorga rad etilganlik ustidan shikoyat qilishi mumkin.
 
+> Izoh (qonun matni emas): Tanishgach iltimos qilinadi. Tayyorlash uchun 3 sutkagacha vaqt beriladi. Eslab qolish: 377 — 3 sutka.
+
 ## 378-modda. Iltimos qondirilgandan keyin jinoyat ishi bilan qayta tanishtirish
 
 Tergovchi iltimos qondirilgandan keyin, u kim tomonidan va kimlarning manfaatlari yo‘lida bildirilgan bo‘lishidan qat’i nazar, ayblanuvchi, himoyachiga, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillariga ishdagi barcha materiallar bilan yana tanishib chiqish imkoniyatini beradi.
+
+> Izoh (qonun matni emas): Iltimos qondirilib, yangi material qo‘shilsa, qayta tanishtiriladi. Eslab qolish: 378 — qayta o‘qi.
 
 ## 379-modda. Ayblov xulosasi
 
@@ -99,6 +113,8 @@ Xulosa qismida ayblanuvchining shaxsi to‘g‘risidagi ma’lumotlar keltirilad
 
 Ayblov xulosasida bayon qilingan holatlarni tasdiqlovchi ish sahifalari ko‘rsatilishi kerak. Ayblov xulosasi qayerda va qachon tuzilganligi ko‘rsatilib, tergovchi tomonidan imzolanadi.
 
+> Izoh (qonun matni emas): Tergovchi ayblov xulosasi tuzadi: holat, dalillar, ayb va modda. Eslab qolish: 379 — tergovda xulosa, 381¹² — surishtiruvda dalolatnoma.
+
 ## 380-modda. Ayblov xulosasiga ilovalar
 
 Ayblov xulosasiga tergovchining fikricha sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning ro‘yxati, shuningdek qo‘llanilgan ehtiyot choralari, gumon qilinuvchi va ayblanuvchi qancha vaqt qamoqda saqlanganligi yoki u uy qamog‘ida bo‘lganligi to‘g‘risidagi, ashyoviy, yozma va raqamli dalillar, fuqaroviy da’voni ta’minlash choralari, sud chiqimlari to‘g‘risidagi ma’lumotlar ilova qilinadi.
@@ -107,21 +123,25 @@ Sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning ro‘yxatida tergovchi u
 
 Jabrlanuvchilar, guvohlar, xolislar va protsessning boshqa ishtirokchilari xavfsizligini ta’minlash maqsadida, sud majlisiga chaqirilishi lozim bo‘lgan shaxslar ro‘yxatida ularning taxalluslari ko‘rsatilishi mumkin. Xavfsizligi ta’minlanishiga muhtoj bo‘lgan shaxslar haqidagi ma’lumotlar ular ishtirokida o‘tkazilgan tergov harakatlari bayonnomalarining kirish qismlari bilan birga muhrlangan holda sudga taqdim etiladi. Ular bilan faqat ayblov xulosasini tasdiqlovchi prokuror va ishni ko‘rib chiquvchi sudya tanishishlari mumkin.
 
+> Izoh (qonun matni emas): Xulosaga sudga chaqiriladiganlar ro‘yxati va ish bo‘yicha ma’lumotnoma ilova qilinadi. Eslab qolish: 380 — ilova.
+
 ## 381-modda. Jinoyat ishining prokurorga yuborilishi
 
 Tergovchi ayblov xulosasini imzolaganidan keyin jinoyat ishini darhol prokurorga yuboradi.
 
+> Izoh (qonun matni emas): Imzolangan ayblov xulosasi bilan ish darhol prokurorga yuboriladi. Eslab qolish: 381 — prokurorga.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 372 | Dastlabki tergovni tamomlash turlari |
-| 373 | Jinoyat ishini tugatish |
-| 374 | Jinoyat ishini tugatish to‘g‘risidagi qaror |
-| 375 | Jinoyat ishi tamomlangandan keyin undagi materiallar bilan tanishib chiqish huquqini ta’minlash |
-| 376 | Jinoyat ishidagi materiallar bilan tanishib chiqish tartibi |
-| 377 | Iltimoslar qilish va ularni ko‘rib chiqish tartibi |
-| 378 | Iltimos qondirilgandan keyin jinoyat ishi bilan qayta tanishtirish |
-| 379 | Ayblov xulosasi |
-| 380 | Ayblov xulosasiga ilovalar |
-| 381 | Jinoyat ishining prokurorga yuborilishi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 372 | Dastlabki tergovni tamomlash turlari | Tugat – aybla – davola – yarashtir |
+| 373 | Jinoyat ishini tugatish | 373 — tugatish |
+| 374 | Jinoyat ishini tugatish to‘g‘risidagi qaror | 374 — qaror |
+| 375 | Jinoyat ishi tamomlangandan keyin undagi materiallar bilan tanishib chiqish huquqini ta’minlash | 375 — ishni o‘qi |
+| 376 | Jinoyat ishidagi materiallar bilan tanishib chiqish tartibi | 376 — yetarli vaqt |
+| 377 | Iltimoslar qilish va ularni ko‘rib chiqish tartibi | 377 — 3 sutka |
+| 378 | Iltimos qondirilgandan keyin jinoyat ishi bilan qayta tanishtirish | 378 — qayta o‘qi |
+| 379 | Ayblov xulosasi | 379 — tergovda xulosa, 381¹² — surishtiruvda dalolatnoma |
+| 380 | Ayblov xulosasiga ilovalar | 380 — ilova |
+| 381 | Jinoyat ishining prokurorga yuborilishi | 381 — prokurorga |

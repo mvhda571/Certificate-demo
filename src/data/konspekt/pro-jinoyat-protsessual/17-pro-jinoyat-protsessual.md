@@ -23,6 +23,8 @@ Raqamli dalillar bilan bog‘liq ko‘rsatuvlarni hodisa sodir bo‘lgan joyda t
 
 Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining ko‘rsatuvlarini hodisa sodir bo‘lgan joyda tekshirish natijalari, bu shaxslarning muayyan hodisalar haqida bilganlari faqat ularning jinoyat sodir etishga daxldorligidan darak bersagina, dalil kuchiga ega bo‘ladi.
 
+> Izoh (qonun matni emas): Ko‘rsatuv hodisa joyida tekshiriladi, holat qayta tiklanadi. Eslab qolish: 132 — joyida ko‘rsat.
+
 ## 133-modda. Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish tartibi
 
 Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirishni surishtiruvchi yoki tergovchi xolislar ishtirokida, sud esa taraflar ishtirokida o‘tkazadi. Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirishga mutaxassislar va ekspertlar jalb qilinishi mumkin.
@@ -35,16 +37,20 @@ Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish quyidagilardan iborat b
 
 Ko‘rsatuvi tekshirilayotgan shaxs erkin so‘zlab bergach va harakatlarni erkin namoyish qilib bo‘lgach, unga savollar berilishi mumkin. Ko‘rsatuvni hodisa sodir bo‘lgan joyda tekshirishda qatnashayotgan shaxslar surishtiruvchi, tergovchi va sudning e’tiborini, ularning fikricha ish holatlarini aniqlashtirishga yordam beradigan barcha narsalarga qaratishga, ba’zi harakatlarning takrorlanishini talab qilishga **haqlidir**. Ko‘rsatuvlari hodisa sodir bo‘lgan joyda tekshirilayotgan shaxs va tergov harakatining boshqa ishtirokchilari o‘tkazilayotgan tergov harakati yuzasidan ularni qo‘shimcha ravishda so‘roq qilishni talab etishga **haqlidir**.
 
+> Izoh (qonun matni emas): U xolislar bilan o‘tadi. Avval shaxs o‘zi gapirib, joyni ko‘rsatadi, yo‘naltirish mumkin emas. Eslab qolish: 133 — o‘zi ko‘rsatsin.
+
 ## 134-modda. Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish bayonnomasi
 
 Ko‘rsatuvlar hodisa sodir bo‘lgan joyda tekshirilgani haqida ushbu Kodeksning 90 — 92-moddalarida nazarda tutilgan qoidalarga muvofiq surishtiruvchi yoki tergovchi bayonnoma tuzadi, sud esa tekshiruvning borishi va natijalarini sud majlisi bayonnomasiga kiritadi.
 
 Bundan tashqari bayonnomada: ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish qayerda, qachon, qanday sharoitda o‘tkazilganligi; qanday joylar va narsalar ko‘zdan kechirilganligi; hodisa sodir bo‘lgan joyda berilgan ko‘rsatuvlarning mazmuni qandayligi; hodisaning sharoiti va holatlarini tiklash nimada o‘z aksini topganligi; shaxs o‘zining avvalgi ko‘rsatuvlariga qanday aniqliklar kiritganligi ko‘rsatilishi lozim.
 
+> Izoh (qonun matni emas): Natija bayonnomada, sxema va foto bilan qayd etiladi. Eslab qolish: 134 — bayonnoma.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 132 | Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish uchun asoslar |
-| 133 | Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish tartibi |
-| 134 | Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish bayonnomasi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 132 | Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish uchun asoslar | 132 — joyida ko‘rsat |
+| 133 | Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish tartibi | 133 — o‘zi ko‘rsatsin |
+| 134 | Ko‘rsatuvlarni hodisa sodir bo‘lgan joyda tekshirish bayonnomasi | 134 — bayonnoma |

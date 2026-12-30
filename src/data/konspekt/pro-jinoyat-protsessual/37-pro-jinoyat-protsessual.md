@@ -31,6 +31,8 @@ Ayblanuvchi, sudlanuvchi yoki o‘ziga nisbatan tibbiy yo‘sindagi majburlov ch
 
 Gumon qilinuvchining, ayblanuvchining, sudlanuvchining tibbiy muassasada bo‘lgan vaqti qamoqda yoki uy qamog‘ida saqlash muddatiga qo‘shib hisoblanadi.
 
+> Izoh (qonun matni emas): Ekspertiza uchun shaxs shifoxonaga ko‘pi bilan 1 oyga joylashtiriladi, alohida hollarda uzaytiriladi. Eslab qolish: 265 — 1 oy.
+
 ## 266-modda. Ishni sudga qadar yuritish bosqichida shaxsni tibbiy muassasaga joylashtirish to‘g‘risida iltimosnoma qo‘zg‘atish
 
 Shaxsni tibbiy muassasaga joylashtirish uchun asoslar mavjud bo‘lganda prokuror, tergovchi va surishtiruvchi shaxsni tibbiy muassasaga joylashtirish to‘g‘risida iltimosnoma qo‘zg‘atish haqida mazkur protsessual majburlov chorasini qo‘llash asoslarini bayon etgan holda qaror chiqaradi.
@@ -40,6 +42,8 @@ Shaxsni tibbiy muassasaga joylashtirish to‘g‘risida iltimosnoma qo‘zg‘at
 Surishtiruvchining yoki tergovchining shaxsni tibbiy muassasaga joylashtirish to‘g‘risida iltimosnoma qo‘zg‘atish haqidagi qarori va zarur materiallar prokurorga yuboriladi.
 
 Prokuror shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi iltimosnomaning asosliligini tekshirib, unga rozi bo‘lgan taqdirda, shaxsni tibbiy muassasaga joylashtirish to‘g‘risida iltimosnoma qo‘zg‘atish haqidagi qarorni va zarur materiallarni sudga yuboradi.
+
+> Izoh (qonun matni emas): Joylashtirishni prokuror yoki uning roziligi bilan tergovchi sudga so‘raydi. Eslab qolish: 266 — so‘rash.
 
 ## 267-modda. Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi yoki ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirish haqidagi iltimosnomani ko‘rib chiqish
 
@@ -56,6 +60,8 @@ Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi iltimosnomani ko‘rib
 Ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirish to‘g‘risidagi iltimosnoma surishtiruv yoki dastlabki tergov yuritilayotgan joyda yoki tibbiy muassasa joylashgan yerda, ushbu moddada nazarda tutilgan tartibda ko‘rib chiqiladi.
 
 Ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirish to‘g‘risidagi iltimosnomani ko‘rib chiqishda sud taqdim etilgan materiallarning asosliligini, shuningdek protsessual normalarga va talablarga rioya etilganligini hisobga oladi.
+
+> Izoh (qonun matni emas): Sudya iltimosnomani 48 soatda, prokuror va himoyachi ishtirokida ko‘radi. Eslab qolish: 267 — 48 soat.
 
 ## 268-modda. Sud ajrimi
 
@@ -75,18 +81,22 @@ sudyaning ajrimini o‘zgarishsiz, shikoyatni yoki protestni esa qanoatlantirish
 
 sudyaning ajrimini bekor qilish va shaxsni tibbiy muassasaga joylashtirish tarzidagi protsessual majburlov chorasini qo‘llashga yoki ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirishga yoxud mazkur protsessual majburlov chorasini bekor qilishga **haqli**.
 
+> Izoh (qonun matni emas): Sudya joylashtiradi yoki rad etadi. Eslab qolish: 268 — ajrim.
+
 ## 269-modda. Shaxsni tibbiy muassasaga joylashtirish tarzidagi protsessual majburlov chorasini bekor qilish
 
 Statsionar sud-tibbiy yoki sud-psixiatriya ekspertizasi xulosasini olganidan so‘ng prokuror, tergovchi va surishtiruvchi qaror chiqargan sudni albatta xabardor qilgan holda shaxsni tibbiy muassasaga joylashtirish tarzidagi protsessual majburlov chorasini bekor qilish haqida qaror chiqaradi.
 
 Sud ekspertizasi natijalariga ko‘ra shaxs aqli noraso deb e’tirof etilganda uning tibbiy muassasada bundan buyon bo‘lishi to‘g‘risidagi masala ushbu Kodeksning 61-bobi normalariga muvofiq hal etiladi, jabrlanuvchi, guvoh aqli noraso deb e’tirof etilgan yoki shaxsning psixiatriya yordami ko‘rsatish talab etiladigan boshqa turdagi ruhiy kasalligi aniqlangan hollarda esa, qonunchilikka muvofiq umumiy asoslarda hal etiladi.
 
+> Izoh (qonun matni emas): Xulosa olingach yoki zarurat qolmagach, chora bekor qilinadi. Eslab qolish: 269 — bekor.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 265 | Sud ekspertizasini o‘tkazish uchun shaxsni tibbiy muassasaga joylashtirish asoslari va muddatlari |
-| 266 | Ishni sudga qadar yuritish bosqichida shaxsni tibbiy muassasaga joylashtirish to‘g‘risida iltimosnoma qo‘zg‘atish |
-| 267 | Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi yoki ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirish haqidagi iltimosnomani ko‘rib chiqish |
-| 268 | Sud ajrimi |
-| 269 | Shaxsni tibbiy muassasaga joylashtirish tarzidagi protsessual majburlov chorasini bekor qilish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 265 | Sud ekspertizasini o‘tkazish uchun shaxsni tibbiy muassasaga joylashtirish asoslari va muddatlari | 265 — 1 oy |
+| 266 | Ishni sudga qadar yuritish bosqichida shaxsni tibbiy muassasaga joylashtirish to‘g‘risida iltimosnoma qo‘zg‘atish | 266 — so‘rash |
+| 267 | Shaxsni tibbiy muassasaga joylashtirish to‘g‘risidagi yoki ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirish haqidagi iltimosnomani ko‘rib chiqish | 267 — 48 soat |
+| 268 | Sud ajrimi | 268 — ajrim |
+| 269 | Shaxsni tibbiy muassasaga joylashtirish tarzidagi protsessual majburlov chorasini bekor qilish | 269 — bekor |

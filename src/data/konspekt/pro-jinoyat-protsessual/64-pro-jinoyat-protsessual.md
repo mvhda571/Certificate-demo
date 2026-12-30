@@ -23,6 +23,8 @@ Hukmning kirish qismida:
 
 4) sudlanuvchiga qo‘yilgan ayblov Jinoyat kodeksining qaysi moddasida nazarda tutilganligi ko‘rsatiladi.
 
+> Izoh (qonun matni emas): Kirish qismi: ish raqami, vaqt, joy, sud, taraflar, sudlanuvchi, modda. Eslab qolish: 466 kirish → tavsif → qaror.
+
 ## 467-modda. Ayblov hukmining tavsif qismi
 
 Ayblov hukmining tavsif qismida sud isbot etilgan deb e’tirof etgan jinoiy qilmishning tavsifi, sodir etilgan joyi, vaqti, usuli, aybning shakli, jinoyatning sabablari, maqsadlari va oqibatlari ko‘rsatilishi lozim. Hukmda sudning har bir sudlanuvchiga nisbatan xulosalariga asos bo‘lgan dalillar va sudning boshqa dalillarni rad etish sabablari yoziladi. Javobgarlikni yengillashtiruvchi yoki og‘irlashtiruvchi holatlar, aybning bir qismi asossiz deb topilgan taqdirda yoki jinoyatning tavsifi noto‘g‘riligi aniqlanganda esa ayblovni o‘zgartirish asoslari va sabablari ko‘rsatiladi.
@@ -34,6 +36,8 @@ Sud qonunchilikka muvofiq sudlanuvchiga nisbatan tibbiy yo‘sindagi majburlov c
 Jamoat birlashmasining yoki jamoaning sudlanuvchini shartli hukm qilib, u bilan tarbiyaviy ish olib borish uchun o‘zlariga berishni so‘ragan iltimosnomalari bo‘lsa, sud bu iltimosnomalarni qanoatlantirish yoki rad etish sabablarini hukmda ko‘rsatadi.
 
 Sud, shuningdek qo‘zg‘atilgan fuqaroviy da’vo to‘g‘risida yoki jinoyat oqibatida keltirilgan mulkiy zararni undirish to‘g‘risida o‘z tashabbusi bilan chiqargan qarorning asoslarini ham ko‘rsatishi lozim.
+
+> Izoh (qonun matni emas): Ayblov tavsifi: isbotlangan jinoyat, joyi, vaqti, usuli, sababi, dalillar. Eslab qolish: 467 — ayblov tavsifi, 468 — qarori.
 
 ## 468-modda. Ayblov hukmining qaror qismi
 
@@ -65,9 +69,13 @@ Sudlanuvchi jazoni o‘tashdan ozod qilingan bo‘lsa, bu haqda hukmning qaror q
 
 Barcha hollarda tayinlangan jazo shunday ifodalanishi lozimki, toki hukmni ijro etishda sud tayinlagan jazo turi va me’yori xususida hech qanday shubha tug‘ilmasin.
 
+> Izoh (qonun matni emas): Ayblov qarori: aybli deb topish, modda, jazo, qamoq hisobi va boshqalar. Eslab qolish: 467 — ayblov tavsifi, 468 — qarori.
+
 ## 469-modda. Oqlov hukmining tavsif qismi
 
 Oqlov hukmining tavsif qismida quyidagilar ko‘rsatiladi: sudlanuvchiga qo‘yilgan ayblovning mohiyati; sud aniqlagan ish holatlari; sudlanuvchining aybsizligi to‘g‘risidagi sud xulosasini tasdiqlovchi dalillar; sudlanuvchining jinoyat sodir etishda aybi bor deb da’vo qilishga asos bo‘lgan dalillarni sud nima uchun ishonarli emas yoki yetarli emas deb hisoblashi yoki nima uchun sud jinoiy hodisaning o‘zi yuz bermagan yoxud sudlanuvchi sodir etgan qilmishni jinoyat emas deb hisoblashi; fuqaroviy da’voga oid qarorning asoslari.
+
+> Izoh (qonun matni emas): Oqlov tavsifi: ayblov mohiyati, aniqlangan holat va aybsizlik dalillari. Eslab qolish: 469 — oqlov tavsifi, 470 — qarori.
 
 ## 470-modda. Oqlov hukmining qaror qismi
 
@@ -85,6 +93,8 @@ Oqlov hukmining qaror qismida:
 
 Sudlanuvchi sodir etilgan jinoyatga daxldor emasligi sababli oqlangan taqdirda, oqlov hukmining qaror qismida jinoyat sodir etgan shaxslarni aniqlash va ularni jinoiy javobgarlikka tortish uchun ish prokurorga yuborilishi ko‘rsatiladi.
 
+> Izoh (qonun matni emas): Oqlov qarori: aybsiz deb topish, oqlash, choralarni bekor qilish. Eslab qolish: 469 — oqlov tavsifi, 470 — qarori.
+
 ## 471-modda. Hukmning qaror qismida hal qilinishi lozim bo‘lgan boshqa masalalar
 
 Ayblov hukmining ham, oqlov hukmining ham qaror qismi, ushbu Kodeksning 468 va 470-moddalarida ko‘rsatilgan masalalardan tashqari, quyidagilarni o‘z ichiga olishi lozim:
@@ -97,11 +107,15 @@ Ayblov hukmining ham, oqlov hukmining ham qaror qismi, ushbu Kodeksning 468 va 4
 
 4) hukm ustidan apellyatsiya, kassatsiya shikoyati berish, protest bildirishning ushbu Kodeksning tegishincha 497³, 497⁴, 500 va 501-moddalarida nazarda tutilgan tartibi, muddatlari.
 
+> Izoh (qonun matni emas): Hukmda da’vo, ashyoviy dalil, chiqim va shikoyat tartibi ham hal qilinadi. Eslab qolish: 471 — qolgan masalalar.
+
 ## 472-modda. Hukmning imzolanishi va sudyaning alohida fikri
 
 Hukm sudya tomonidan chiqarilgan bo‘lsa, uni sudyaning yakka o‘zi, sud tarkibi tomonidan chiqarilgan bo‘lsa, sudyalarning hammasi imzolaydi. Ovoz berish vaqtida ozchilikni tashkil qilgan sudya hukmga imzo qo‘yib, o‘zining alohida fikrini yozma ravishda bayon qilishga **haqlidir**. Bu fikrni u bevosita maslahatxonada yozishi lozim. Alohida fikr ishga ilova qilinadi, lekin sud majlisining zalida e’lon qilinishi **mumkin emas**.
 
 Agar alohida fikr mavjud bo‘lgan ish apellyatsiya tartibida ko‘rilmagan bo‘lsa, hukm qonuniy kuchga kirgandan keyin ish uni belgilangan tartibda ko‘rib chiqish masalasini hal etish uchun O‘zbekiston Respublikasi Oliy sudiga yuborilishi lozim.
+
+> Izoh (qonun matni emas): Hukmni sudyalarning hammasi imzolaydi. Ozchilikdagi sudya alohida fikrini yozadi, u zalda o‘qilmaydi. Eslab qolish: 472 — alohida fikr.
 
 ## 473-modda. Hukmni e’lon qilish
 
@@ -113,15 +127,21 @@ Agar hukm sudlanuvchi bilmaydigan yoki yetarlicha bilmaydigan tilda bayon qiling
 
 Raislik qiluvchi sudlanuvchiga va boshqa taraflarga hukmning mazmunini, hukm ustidan apellyatsiya yoki kassatsiya tartibida shikoyat berish muddati va tartibini tushuntiradi. Basharti sudlanuvchi favqulodda jazo chorasi — umrbod ozodlikdan mahrum qilishga hukm qilingan bo‘lsa, unga afv etishni so‘rab iltimos qilish huquqi ham tushuntiriladi.
 
+> Izoh (qonun matni emas): Hukmning qaror qismi zalda e’lon qilinadi, hamma tik turadi. Shikoyat tartibi tushuntiriladi. Eslab qolish: 473 — hukm, turinglar.
+
 ## 474-modda. Sudlanuvchini qamoqdan yoki uy qamog‘idan ozod qilish
 
 Sudlanuvchi oqlanganda, shuningdek jazo tayinlanmasdan yoki jazodan ozod qilib yoxud shartli ravishda ozodlikdan mahrum etib yoki ozodlikdan mahrum etish bilan bog‘liq bo‘lmagan jazo tayinlab ayblov hukmi chiqarilganda, xuddi shuningdek sudlanuvchi dastlabki qamoqda yoxud uy qamog‘ida bo‘lgan vaqtdan ortiq bo‘lmagan muddatga ozodlikdan mahrum qilish yoki ozodlikni cheklash jazosi tayinlanganda, qamoqda yoxud uy qamog‘ida saqlanayotgan sudlanuvchi bevosita sud majlisi zalining o‘zida darhol ozod qilinishi lozim.
+
+> Izoh (qonun matni emas): Oqlangan yoki ozodlikdan mahrum etilmagan shaxs zalning o‘zida ozod qilinadi. Eslab qolish: 474 — zaldan uyga.
 
 ## 475-modda. Hukmning nusxasini mahkumga va oqlangan shaxsga berish
 
 Hukm e’lon qilinganidan keyin **uch sutkadan** kechiktirilmay, hajmi katta bo‘lgan taqdirda esa, **o‘n sutkadan** kechiktirilmay, uning nusxasi mahkumga va oqlangan shaxsga berilishi lozim. Boshqa taraflarga hukm nusxasi yoki uning ko‘chirmasi shu muddatda, ularning iltimoslariga asosan beriladi.
 
 Agar mahkum qamoqda saqlanayotgan bo‘lsa, hukmning ko‘chirma nusxasi unga qamoqda saqlash joyining ma’muriyati tomonidan hukm kelib tushgan kuni tilxat olib topshiriladi, tilxat ko‘chirma nusxa topshirilgan sana va vaqt ko‘rsatilgan holda sudga taqdim etiladi.
+
+> Izoh (qonun matni emas): Hukm nusxasi 3 sutkada, katta bo‘lsa 10 sutkada beriladi. Eslab qolish: 3 yoki 10 sutka.
 
 ## 476-modda. Hukm chiqarish bilan bir vaqtda sud tomonidan hal qilinadigan boshqa masalalar
 
@@ -131,23 +151,27 @@ Ushbu Kodeksning 298 va 300-moddalarida nazarda tutilgan asoslar mavjud bo‘lga
 
 Ushbu moddada ko‘rsatilgan barcha protsessual qarorlar sud majlisining zalida hukm e’lon qilinganidan keyin o‘qib eshittirilishi lozim.
 
+> Izoh (qonun matni emas): Qamalgan shaxsning qarovsiz bola va keksa ota-onasi haqida sud g‘amxo‘rlik masalasini hal qiladi. Eslab qolish: 476 — bolalarga kim qaraydi.
+
 ## 477-modda. Mahkum bilan uchrashishga ijozat berish
 
 Hukm e’lon qilinganidan keyin raislik qiluvchi yoki sud raisi qamoqda saqlanayotgan mahkumning yaqin qarindoshlari yoki uning himoyachisi iltimosiga ko‘ra u bilan uchrashish imkoniyatini berishi **shart**.
 
+> Izoh (qonun matni emas): Hukmdan keyin mahkumga yaqinlari va himoyachisi bilan uchrashuv beriladi. Eslab qolish: 477 — uchrashuv.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 466 | Hukmning kirish qismi |
-| 467 | Ayblov hukmining tavsif qismi |
-| 468 | Ayblov hukmining qaror qismi |
-| 469 | Oqlov hukmining tavsif qismi |
-| 470 | Oqlov hukmining qaror qismi |
-| 471 | Hukmning qaror qismida hal qilinishi lozim bo‘lgan boshqa masalalar |
-| 472 | Hukmning imzolanishi va sudyaning alohida fikri |
-| 473 | Hukmni e’lon qilish |
-| 474 | Sudlanuvchini qamoqdan yoki uy qamog‘idan ozod qilish |
-| 475 | Hukmning nusxasini mahkumga va oqlangan shaxsga berish |
-| 476 | Hukm chiqarish bilan bir vaqtda sud tomonidan hal qilinadigan boshqa masalalar |
-| 477 | Mahkum bilan uchrashishga ijozat berish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 466 | Hukmning kirish qismi | 466 kirish → tavsif → qaror |
+| 467 | Ayblov hukmining tavsif qismi | 467 — ayblov tavsifi, 468 — qarori |
+| 468 | Ayblov hukmining qaror qismi | 467 — ayblov tavsifi, 468 — qarori |
+| 469 | Oqlov hukmining tavsif qismi | 469 — oqlov tavsifi, 470 — qarori |
+| 470 | Oqlov hukmining qaror qismi | 469 — oqlov tavsifi, 470 — qarori |
+| 471 | Hukmning qaror qismida hal qilinishi lozim bo‘lgan boshqa masalalar | 471 — qolgan masalalar |
+| 472 | Hukmning imzolanishi va sudyaning alohida fikri | 472 — alohida fikr |
+| 473 | Hukmni e’lon qilish | 473 — hukm, turinglar |
+| 474 | Sudlanuvchini qamoqdan yoki uy qamog‘idan ozod qilish | 474 — zaldan uyga |
+| 475 | Hukmning nusxasini mahkumga va oqlangan shaxsga berish | 3 yoki 10 sutka |
+| 476 | Hukm chiqarish bilan bir vaqtda sud tomonidan hal qilinadigan boshqa masalalar | 476 — bolalarga kim qaraydi |
+| 477 | Mahkum bilan uchrashishga ijozat berish | 477 — uchrashuv |

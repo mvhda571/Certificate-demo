@@ -27,6 +27,8 @@ Ajrim chiqarilgan kundan e’tiboran **uch sutka** ichida jinoyat protsessi isht
 
 Agar jinoyat ishini o‘rganish chog‘ida birinchi instansiya sudi tomonidan ushbu Kodeks 503-moddasi ikkinchi qismining talabi bajarilmaganligi aniqlansa, sudya ishni kassatsiya tartibida ko‘rib chiqishga monelik qiluvchi holatlarni bartaraf etish uchun ishni shu sudga qaytaradi.
 
+> Izoh (qonun matni emas): Kassatsiya majlisi 7 sutkada tayinlanadi, 3 sutkada xabar beriladi. Eslab qolish: 7 + 3.
+
 ## 509⁶-modda. Ishni kassatsiya tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi
 
 Jinoyat ishini kassatsiya tartibida sud majlisida ko‘rishda quyidagilar ishtirok etishi shart:
@@ -38,6 +40,8 @@ Jinoyat ishini kassatsiya tartibida sud majlisida ko‘rishda quyidagilar ishtir
 Mahkum, oqlangan shaxs, ularning himoyachilari va qonuniy vakillari, jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari kassatsiya instansiyasi sudida ishni ko‘rishda ishtirok etishga **haqli**. Jazoni ijro etish muassasasida bo‘lgan yoki ozodlikni cheklash tariqasidagi jazoni o‘tayotgan mahkumning ishtirok etishi zarurligi to‘g‘risidagi masala sud tomonidan hal etiladi. Mazkur shaxslar sud majlisida bevosita yoxud videokonferensaloqa tizimidan foydalanish orqali ishtirok etishi mumkin.
 
 Kassatsiya tartibida ko‘rilayotgan ish bo‘yicha sud majlisining joyi, sanasi va vaqti to‘g‘risida o‘z vaqtida xabardor qilingan shaxslarning kelmaganligi ishni ko‘rishga monelik qilmaydi, bundan sud majlisida ishtirok etishi shart bo‘lgan shaxslar mustasno.
+
+> Izoh (qonun matni emas): Kassatsiyada prokuror qatnashishi shart, mahkum va himoyachi moddadagi hollarda. Eslab qolish: 509⁶ — kim qatnashadi.
 
 ## 509⁷-modda. Jinoyat ishini kassatsiya instansiyasi sudida ko‘rish tartibi
 
@@ -75,6 +79,8 @@ Kassatsiya instansiyasi sudining qarorini e’lon qilish ushbu Kodeksning 473, 4
 
 Kassatsiya instansiyasi sudida sud majlisining bayonnomasi yuritiladi. Sud majlisining bayonnomasi ushbu Kodeksning 426-moddasida ko‘rsatilgan muddatlarda tayyorlanishi kerak. U bilan sud majlisining barcha ishtirokchilari tanishishga **haqli**. Sud majlisining bayonnomasi yuzasidan ushbu Kodeksning427-moddasida nazarda tutilgan tartibda mulohazalar bildirilishi mumkin.
 
+> Izoh (qonun matni emas): Kassatsiya majlisi ish va shikoyat e’loni, ma’ruza va taraflar so‘zi bilan o‘tadi. Eslab qolish: 509⁷ — tartib.
+
 ## 509⁹-modda. Kassatsiya instansiyasi sudining vakolatlari
 
 Kassatsiya instansiyasi sudi jinoyat ishini ko‘rish natijalariga ko‘ra quyidagi qarorlardan birini qabul qiladi:
@@ -98,6 +104,8 @@ Kassatsiya instansiyasi sudi jinoyat ishini ko‘rish natijalariga ko‘ra quyid
 Ushbu modda birinchi qismining 1-bandida, 5 — 8-bandlarida nazarda tutilgan hollarda kassatsiya instansiyasi sudi ajrim chiqaradi.
 
 Ushbu modda birinchi qismining 2 — 4-bandlarida nazarda tutilgan hollarda kassatsiya instansiyasi sudi kassatsiya hukmini chiqaradi.
+
+> Izoh (qonun matni emas): Kassatsiya sudi hukmni qoldiradi, bekor qiladi, o‘zgartiradi yoki ishni tugatadi. Eslab qolish: 509⁹ — vakolat.
 
 ## 509¹⁰-modda. Kassatsiya instansiyasi sudining hukmi, ajrimi
 
@@ -127,9 +135,13 @@ Kassatsiya instansiyasi sudining hukmi, ajrimi uni chiqargan sudga yoki boshqa s
 
 Mahkumni darhol qamoqdan yoki ozodlikdan cheklash tariqasidagi jazodan ozod etish uchun asos bo‘ladigan hukm, ajrim, agar mahkum sud majlisida ishtirok etayotgan bo‘lsa, sud zalida ijro etiladi. Boshqa hollarda hukmning, ajrimning ko‘chirma nusxasi hukm, ajrim chiqarilganidan keyin kassatsiya instansiyasi tomonidan jazoni ijro etish muassasasining ma’muriyatiga yoki mahkumning yashash joyidagi ozodlikdan cheklash tariqasidagi jazoni ijro etish o‘z zimmasiga yuklatilgan ichki ishlar organiga **yigirma to‘rt soatdan** kechiktirmay yuboriladi.
 
+> Izoh (qonun matni emas): Kassatsiya hukmi yoki ajrimida sud, shikoyat mohiyati, asos va qaror yoziladi. Eslab qolish: 509¹⁰ — mazmun.
+
 ## 509¹¹-modda. Kassatsiya instansiyasi sudining xususiy ajrimi
 
 Kassatsiya instansiyasi sudi ushbu Kodeksning 298 va 300-moddalarida nazarda tutilgan asoslar mavjud bo‘lganda, shuningdek tegishli mansabdor shaxslarning e’tiborini surishtiruv, dastlabki tergov va sud muhokamasi davomida yo‘l qo‘yilgan kamchiliklarga qaratish zarur bo‘lgan taqdirda, xususiy ajrim chiqaradi.
+
+> Izoh (qonun matni emas): Kassatsiya sudi kamchiliklar uchun xususiy ajrim chiqaradi. Eslab qolish: 509¹¹ — xususiy ajrim.
 
 ## 509¹²-modda. Sud ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish
 
@@ -153,6 +165,8 @@ Kassatsiya instansiyasi sudi ishni birinchi instansiya sudining ajrimi ustidan b
 
 Kassatsiya instansiyasi sudining birinchi instansiya sudining ajrimi ustidan berilgan xususiy shikoyat (xususiy protest) bo‘yicha chiqarilgan ajrimi uzil-kesildir, bundan ushbu Kodeksning 308, 317-moddalarida va 59-bobida nazarda tutilgan hollar mustasno.
 
+> Izoh (qonun matni emas): Xususiy shikoyat kassatsiyaning umumiy qoidalari bilan ko‘riladi. Eslab qolish: 509¹² — xususiy shikoyat.
+
 ## 509¹³-modda. Ishni kassatsiya instansiyasi sudida qo‘shimcha tarzda ko‘rish
 
 Agar ayrim mahkumlarga taalluqli kassatsiya shikoyati yoki protesti kassatsiya instansiyasi sudiga biror-bir sababga ko‘ra boshqa mahkumlarga taalluqli jinoyat ishi ko‘rib bo‘linganidan keyin kelib tushsa, shuningdek, agar mahkumning, uning himoyachisining yoki qonuniy vakilining kassatsiya shikoyati, ushbu mahkumga taalluqli ish protsessning boshqa ishtirokchisining kassatsiya shikoyati yoki protesti bo‘yicha ko‘rib chiqilganidan so‘ng kelib tushgan bo‘lsa, kassatsiya instansiyasi sudi bunday shikoyatni yoki protestni ko‘rib chiqishi va u bo‘yicha ajrim chiqarishi **shart**.
@@ -161,20 +175,24 @@ Agar ishni qo‘shimcha tarzda ko‘rish chog‘ida kassatsiya instansiyasi sudi
 
 Jinoyat ishini qo‘shimcha tarzda ko‘rish tartibi kechikib kelgan xususiy shikoyatlarga va xususiy protestlarga nisbatan ham taalluqlidir.
 
+> Izoh (qonun matni emas): Kech kelgan boshqa mahkum shikoyati qo‘shimcha ko‘riladi. Eslab qolish: 509¹³ — qo‘shimcha ko‘rish.
+
 ## 509¹⁴-modda. Kassatsiya instansiyasi sudining hukmi, ajrimi ustidan shikoyat (protest) berish
 
 Kassatsiya instansiyasi sudining hukmi, ajrimi ustidan taftish tartibida shikoyat (protest) berilishi mumkin.
 
+> Izoh (qonun matni emas): Kassatsiya hukmi ustidan taftish shikoyati beriladi. Eslab qolish: Kassatsiyadan keyin ham — taftish.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 509⁵ | Kassatsiya instansiyasi sudining majlisini tayinlash va tayyorlash |
-| 509⁶ | Ishni kassatsiya tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi |
-| 509⁷ | Jinoyat ishini kassatsiya instansiyasi sudida ko‘rish tartibi |
-| 509⁹ | Kassatsiya instansiyasi sudining vakolatlari |
-| 509¹⁰ | Kassatsiya instansiyasi sudining hukmi, ajrimi |
-| 509¹¹ | Kassatsiya instansiyasi sudining xususiy ajrimi |
-| 509¹² | Sud ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish |
-| 509¹³ | Ishni kassatsiya instansiyasi sudida qo‘shimcha tarzda ko‘rish |
-| 509¹⁴ | Kassatsiya instansiyasi sudining hukmi, ajrimi ustidan shikoyat (protest) berish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 509⁵ | Kassatsiya instansiyasi sudining majlisini tayinlash va tayyorlash | 7 + 3 |
+| 509⁶ | Ishni kassatsiya tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi | 509⁶ — kim qatnashadi |
+| 509⁷ | Jinoyat ishini kassatsiya instansiyasi sudida ko‘rish tartibi | 509⁷ — tartib |
+| 509⁹ | Kassatsiya instansiyasi sudining vakolatlari | 509⁹ — vakolat |
+| 509¹⁰ | Kassatsiya instansiyasi sudining hukmi, ajrimi | 509¹⁰ — mazmun |
+| 509¹¹ | Kassatsiya instansiyasi sudining xususiy ajrimi | 509¹¹ — xususiy ajrim |
+| 509¹² | Sud ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish | 509¹² — xususiy shikoyat |
+| 509¹³ | Ishni kassatsiya instansiyasi sudida qo‘shimcha tarzda ko‘rish | 509¹³ — qo‘shimcha ko‘rish |
+| 509¹⁴ | Kassatsiya instansiyasi sudining hukmi, ajrimi ustidan shikoyat (protest) berish | Kassatsiyadan keyin ham — taftish |

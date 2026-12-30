@@ -59,9 +59,13 @@ jinoyat ishlari qo‘zg‘atadi yoki ularni qo‘zg‘atishni rad etadi, ishlarn
 
 Prokurorning ushbu Kodeksda nazarda tutilgan tartibga muvofiq surishtiruv va dastlabki tergov organlariga hamda tergovga qadar tekshiruvni yoki tezkor-qidiruv faoliyatini amalga oshiruvchi organlarga tergovga qadar tekshirish o‘tkazish, ishlarni qo‘zg‘atish va tergov qilish bilan bog‘liq bo‘lgan ko‘rsatmalari ana shu organlar uchun **majburiydir**.
 
+> Izoh (qonun matni emas): Prokuror tergovni nazorat qiladi: ariza ro‘yxatini tekshiradi, ko‘rsatma beradi, noqonuniy qarorni bekor qiladi. Eslab qolish: 382 — nazorat.
+
 ## 383-modda. Ko‘p voqeali jinoyat ishlari bo‘yicha prokurorning vakolatlari
 
 Prokuror yoki uning o‘rinbosari ko‘p voqeali jinoyat ishlari bo‘yicha ayblovning ayrim voqealari yuzasidan muayyan shaxsga nisbatan to‘plangan dalillarni ayblov xulosasi yoki ayblov dalolatnomasini tuzish uchun yetarli deb e’tirof etsa, shu voqealar bo‘yicha tergovni tamomlash va ishni sudga yuborish haqida yozma ko‘rsatma berishga **haqli**.
+
+> Izoh (qonun matni emas): Ko‘p voqeali ishda ayrim qismni ajratib yakunlashga prokuror ruxsat beradi. Eslab qolish: 383 — qism-qism.
 
 ## 384-modda. Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokuror hal etishi lozim bo‘lgan masalalar
 
@@ -95,6 +99,8 @@ Prokuror yoki uning o‘rinbosari tergovchidan ayblov xulosasi yoki surishtiruvc
 
 14) surishtiruvchi va tergovchi ushbu Kodeksning boshqa talablariga rioya qilgan-qilmaganligini tekshirishi **shart**.
 
+> Izoh (qonun matni emas): Prokuror jinoyat bo‘lganmi, dalil yetarlimi, modda to‘g‘rimi, huquqlar ta’minlanganmi — shuni tekshiradi. Eslab qolish: 384 — tekshirish ro‘yxati.
+
 ## 385-modda. Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokurorning qarori
 
 Prokuror yoki uning o‘rinbosari ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishini ko‘pi bilan **besh sutkada** ko‘rib chiqishi va quyidagi qarorlardan birini qabul qilishi shart:
@@ -115,13 +121,19 @@ Prokuror yoki uning o‘rinbosari ayblov xulosasi yoki ayblov dalolatnomasi bila
 
 Basharti ayblovni to‘ldirish yoki uni og‘irlashtirish tomoniga yoxud haqiqiy holatlarga ko‘ra avvalgi ayblovdan jiddiy farq qiladigan tomonga o‘zgartirish talab qilinsa, prokuror yoki uning o‘rinbosari qo‘shimcha yoki o‘zgartirilgan ayb e’lon qilish uchun ishni qo‘shimcha tergovga qaytaradi.
 
+> Izoh (qonun matni emas): Prokuror ishni 5 sutkada ko‘radi: tasdiqlaydi, qaytaradi yoki tugatadi. Eslab qolish: 385 — 5 sutka.
+
 ## 386-modda. Ehtiyot chorasi to‘g‘risida qaror
 
 Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi bo‘yicha prokuror yoki uning o‘rinbosari ehtiyot chorasini o‘z qarori bilan bekor qilishga, o‘zgartirishga yoki ilgari ehtiyot chorasi tanlanmagan bo‘lsa, shunday chorani tatbiq etishga **haqlidir**. Bunda ushbu Kodeksning 28-bobidagi qoidalar qo‘llaniladi.
 
+> Izoh (qonun matni emas): Prokuror ehtiyot chorasini o‘zgartiradi yoki bekor qiladi. Qamoq masalasi sudda. Eslab qolish: 386 — ehtiyot chorasi.
+
 ## 387-modda. Sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning ro‘yxatini o‘zgartirish
 
 Jinoyat ishi sudga yuborilgunga qadar prokuror yoki uning o‘rinbosari sud majlisiga chaqiriladigan shaxslarning ro‘yxatini o‘z qarori bilan qisqartirish yoki to‘ldirishga **haqlidir**. Bunda ayblanuvchilar, muomala layoqatiga ega bo‘lgan jabrlanuvchilar, voyaga yetmagan ayblanuvchilarning qonuniy vakillari, shuningdek fuqaroviy da’vogar deb e’tirof etilgan shaxslar yoki fuqaroviy javobgar tariqasida ishda ishtirok etishga jalb qilinganlar va ularning vakillari ro‘yxatdan tushirib qoldirilishi **mumkin emas**. Dastlabki tergovda yoki surishtiruvda guvoh sifatida so‘roq qilinmagan va ekspert sifatida xulosa bermagan shaxslar ro‘yxatga qo‘shimcha qilib kiritilishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Sudga chaqiriladiganlar ro‘yxatini prokuror o‘zgartiradi. Eslab qolish: 387 — ro‘yxat.
 
 ## 388-modda. Jinoyat ishini sudga yuborish
 
@@ -131,14 +143,16 @@ Prokuror yoki uning o‘rinbosari ishning sudga yuborilganligi haqida ayblanuvch
 
 Agar ayblanuvchi qamoqda saqlanayotgan bo‘lsa, ushbu moddaning ikkinchi qismida ko‘rsatilgan hujjatlar prokurorning topshirig‘iga ko‘ra unga qamoqda saqlash joyining ma’muriyati tomonidan ular kelib tushgan kuni tilxat olib topshiriladi, tilxat hujjatlar topshirilgan sana va vaqt ko‘rsatilgan holda sudga taqdim etiladi.
 
+> Izoh (qonun matni emas): Ayblov hujjatini tasdiqlab, prokuror ishni sudga yuboradi. Eslab qolish: 388 — sudga.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 382 | Prokurorning vakolatlari |
-| 383 | Ko‘p voqeali jinoyat ishlari bo‘yicha prokurorning vakolatlari |
-| 384 | Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokuror hal etishi lozim bo‘lgan masalalar |
-| 385 | Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokurorning qarori |
-| 386 | Ehtiyot chorasi to‘g‘risida qaror |
-| 387 | Sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning ro‘yxatini o‘zgartirish |
-| 388 | Jinoyat ishini sudga yuborish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 382 | Prokurorning vakolatlari | 382 — nazorat |
+| 383 | Ko‘p voqeali jinoyat ishlari bo‘yicha prokurorning vakolatlari | 383 — qism-qism |
+| 384 | Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokuror hal etishi lozim bo‘lgan masalalar | 384 — tekshirish ro‘yxati |
+| 385 | Ayblov xulosasi yoki ayblov dalolatnomasi bilan kelgan jinoyat ishi yuzasidan prokurorning qarori | 385 — 5 sutka |
+| 386 | Ehtiyot chorasi to‘g‘risida qaror | 386 — ehtiyot chorasi |
+| 387 | Sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning ro‘yxatini o‘zgartirish | 387 — ro‘yxat |
+| 388 | Jinoyat ishini sudga yuborish | 388 — sudga |

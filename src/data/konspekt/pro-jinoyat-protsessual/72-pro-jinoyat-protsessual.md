@@ -15,6 +15,8 @@ slug: "pro-jinoyat-protsessual-72"
 
 Hukm chiqargan sud jinoyat ishi taftish instansiyasi sudiga yuborilganligi to‘g‘risida ushbu Kodeksning 511-moddasida ko‘rsatilgan shaxslarni **uch sutka** ichida xabardor qiladi.
 
+> Izoh (qonun matni emas): Ish yuborilgani haqida 3 sutkada xabar beriladi. Eslab qolish: 521 — 3 sutka.
+
 ## 521¹-modda. Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida jinoyat ishini ko‘rib chiqish uchun sud majlisini tayinlash va tayyorlash
 
 Sudya taftish tartibidagi shikoyat, protest (xususiy shikoyat, xususiy protest) bilan kelib tushgan jinoyat ishini o‘rganib, sud majlisini tayinlash to‘g‘risida **yetti sutkadan** kechiktirmay ajrim chiqarib, unda quyidagi masalalarni hal etadi:
@@ -31,6 +33,8 @@ Ajrim chiqarilgan kundan e’tiboran **uch sutka** ichida jinoyat protsessi isht
 
 Agar jinoyat ishini o‘rganish chog‘ida birinchi instansiya sudi tomonidan ushbu Kodeks 503-moddasi ikkinchi qismining talablari bajarilmaganligi aniqlansa, sudya ishni taftish tartibida ko‘rib chiqishga monelik qiluvchi holatlarni bartaraf etish uchun ishni shu sudga qaytaradi.
 
+> Izoh (qonun matni emas): Viloyat sudi taftish majlisini 7 sutkada tayinlaydi, 3 sutkada xabar beradi. Eslab qolish: 521¹ — 7 + 3.
+
 ## 521²-modda. Ishni Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi
 
 Jinoyat ishini taftish tartibida sud majlisida ko‘rishda quyidagilar ishtirok etishi shart:
@@ -42,6 +46,8 @@ Jinoyat ishini taftish tartibida sud majlisida ko‘rishda quyidagilar ishtirok 
 Mahkum, oqlangan shaxs, ularning himoyachilari va qonuniy vakillari, jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari ishni taftish tartibida ko‘rishda ishtirok etishga **haqli**. Jazoni ijro etish muassasasida bo‘lgan yoki ozodlikni cheklash tariqasidagi jazoni o‘tayotgan mahkumning ishtirok etishi zarurligi to‘g‘risidagi masala sud tomonidan hal etiladi. Mazkur shaxslar sud majlisida bevosita yoxud videokonferensaloqa tizimidan foydalanish orqali ishtirok etishi mumkin.
 
 Taftish tartibida ko‘rilayotgan ish bo‘yicha sud majlisining joyi, sanasi va vaqti to‘g‘risida o‘z vaqtida xabardor qilingan shaxslarning kelmaganligi ishni ko‘rishga monelik qilmaydi, bundan sud majlisida ishtirok etishi shart bo‘lgan shaxslar mustasno.
+
+> Izoh (qonun matni emas): Viloyat taftishida prokuror qatnashishi shart, boshqalar moddadagi hollarda. Eslab qolish: 521² — kim qatnashadi.
 
 ## 521³-modda. Jinoyat ishini Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida ko‘rish tartibi
 
@@ -79,6 +85,8 @@ Taftish instansiyasi sudining qarorini e’lon qilish ushbu Kodeksning 473, 497�
 
 Taftish instansiyasi sudida sud majlisining bayonnomasi yuritiladi. Sud majlisining bayonnomasi ushbu Kodeksning 426-moddasida ko‘rsatilgan muddatlarda tayyorlanishi kerak. U bilan sud majlisining barcha ishtirokchilari tanishishga **haqli**. Sud majlisining bayonnomasi yuzasidan ushbu Kodeksning 427-moddasida nazarda tutilgan tartibda mulohazalar bildirilishi mumkin.
 
+> Izoh (qonun matni emas): Majlis e’lon, ma’ruza va taraflar so‘zi bilan o‘tadi. Eslab qolish: 521³ — tartib.
+
 ## 521⁴-modda. Jinoyat ishini taftish tartibida ko‘rib chiquvchi Qoraqalpog‘iston Respublikasi sudining, viloyatlar, Toshkent shahar sudlarining, O‘zbekiston Respublikasi Harbiy sudining vakolatlari
 
 Qoraqalpog‘iston Respublikasi sudi, viloyatlar, Toshkent shahar sudlari, O‘zbekiston Respublikasi Harbiy sudi jinoyat ishini taftish tartibida ko‘rib chiqib, uning natijalariga ko‘ra quyidagi qarorlardan birini qabul qiladi:
@@ -103,6 +111,8 @@ Ushbu modda birinchi qismining 3-bandida nazarda tutilgan hollarda, ishni taftis
 
 Jinoyat ishini taftish tartibida ko‘ruvchi Qoraqalpog‘iston Respublikasi sudi, viloyat, Toshkent shahar sudi, O‘zbekiston Respublikasi Harbiy sudi ushbu Kodeksning 298 va 300-moddalarida nazarda tutilgan asoslar mavjud bo‘lgan taqdirda, shuningdek tegishli mansabdor shaxslarning e’tiborini surishtiruv, dastlabki tergov va sud muhokamasi jarayonida yo‘l qo‘yilgan kamchiliklarga qaratish zarur bo‘lgan taqdirda xususiy ajrim chiqaradi.
 
+> Izoh (qonun matni emas): Viloyat taftish sudi hukmni qoldiradi, bekor qiladi, o‘zgartiradi yoki tugatadi. Eslab qolish: 521⁴ — vakolat.
+
 ## 521⁵-modda. Sudning ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish
 
 Sudning ajrimi ustidan berilgan xususiy shikoyat, xususiy protest ushbu Kodeksning 521³-moddasida belgilangan qoidalar bo‘yicha ko‘rib chiqiladi.
@@ -122,6 +132,8 @@ Taftish instansiyasining sudi ishni birinchi instansiya, apellyatsiya yoki kassa
 6) birinchi instansiya, apellyatsiya yoki kassatsiya instansiya sudining xususiy ajrimini bekor qilishga;
 
 7) birinchi instansiya, apellyatsiya yoki kassatsiya instansiyasi sudlarining ajrimlarini o‘zgartirishga.
+
+> Izoh (qonun matni emas): Ajrim ustidan xususiy shikoyat ham shu tartibda ko‘riladi. Eslab qolish: 521⁵ — xususiy shikoyat.
 
 ## 521⁶-modda. Ishni taftish tartibida ko‘ruvchi Qoraqalpog‘iston Respublikasi sudining, viloyatlar, Toshkent shahar sudlarining, O‘zbekiston Respublikasi Harbiy sudining hukmi, ajrimi
 
@@ -151,6 +163,8 @@ Ishni taftish tartibida ko‘ruvchi sudning hukmi, ajrimi uni chiqargan sudga yo
 
 Mahkumni darhol qamoqdan yoki ozodlikni cheklash tariqasidagi jazodan ozod etish uchun asos bo‘ladigan hukm, ajrim, agar mahkum sud majlisida ishtirok etayotgan bo‘lsa, sud zalida ijro etiladi. Boshqa hollarda, hukmning, ajrimning ko‘chirma nusxasi hukm, ajrim chiqarilganidan keyin taftish instansiyasi sudi tomonidan jazoni ijro etish muassasasining ma’muriyatiga yoki mahkumning yashash joyidagi ozodlikni cheklash tariqasidagi jazoni ijro etish o‘z zimmasiga yuklatilgan ichki ishlar organiga **yigirma to‘rt soatdan** kechiktirmay yuboriladi.
 
+> Izoh (qonun matni emas): Taftish hukmi va ajrimida asos va xulosa yoziladi. Eslab qolish: 521⁶ — mazmun.
+
 ## 521⁷-modda. Ishni taftish instansiyasi sudida qo‘shimcha tarzda ko‘rish
 
 Agar ayrim mahkumlarga taalluqli taftish tartibida berilgan shikoyat yoki protest biror-bir sabablarga ko‘ra ishni taftish tartibida ko‘ruvchi sudga boshqa mahkumlarga taalluqli jinoyat ishi ko‘rib bo‘linganidan keyin kelib tushsa, shuningdek agar mahkumning, uning himoyachisining yoki qonuniy vakilining taftish tartibida berilgan shikoyati, ushbu mahkumga taalluqli ish protsessning boshqa ishtirokchisining taftish tartibida berilgan shikoyati yoki protesti bo‘yicha ko‘rib chiqilganidan so‘ng kelib tushgan bo‘lsa, ishni taftish tartibida ko‘ruvchi sud bunday shikoyatni yoki protestni ko‘rib chiqishi va u bo‘yicha tegishli qaror chiqarishi **shart**.
@@ -159,11 +173,15 @@ Agar ishni qo‘shimcha tarzda ko‘rish chog‘ida ishni taftish tartibida ko�
 
 Jinoyat ishini qo‘shimcha tarzda ko‘rish tartibi kechikib kelgan xususiy shikoyatlarga va xususiy protestlarga nisbatan ham taalluqlidir.
 
+> Izoh (qonun matni emas): Boshqa mahkumning kech kelgan shikoyati qo‘shimcha ko‘riladi. Eslab qolish: 521⁷ — qo‘shimcha.
+
 ## 521⁸-modda. Jinoyat ishini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida tekshirish uchun talab qilib olish
 
 O‘zbekiston Respublikasi Oliy sudining sudyasi taftish tartibida berilgan shikoyat, protest (xususiy shikoyat, xususiy protest) bo‘yicha jinoyat ishini suddan talab qilib olishga **haqli**.
 
 O‘zbekiston Respublikasi Oliy sudi raisi, Bosh prokurori va ularning o‘rinbosarlari, Qoraqalpog‘iston Respublikasi prokurori, viloyatlar, Toshkent shahar prokurorlari hamda ularga tenglashtirilgan prokurorlar taftish tartibida protest (xususiy protest) kiritish to‘g‘risidagi masalani hal etish uchun ishni suddan o‘z vakolatlari doirasida talab qilib olishga **haqli**. Ishlarni talab qilib olishga ushbu Kodeksning 511-moddasida ko‘rsatilgan shaxslarning shikoyatlari, shuningdek sudyaning taqdimnomasi, ommaviy axborot vositalarining xabarlari sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Oliy sud sudyasi shikoyat bo‘yicha ishni talab qilib oladi. Eslab qolish: 521⁸–521²⁰ — Oliy sud.
 
 ## 521⁹-modda. Taftish tartibida berilgan shikoyatni, protestni (xususiy shikoyatni, xususiy protestni) ko‘rib chiqmasdan qaytarish
 
@@ -181,6 +199,8 @@ Taftish tartibida berilgan shikoyat, protest (xususiy shikoyat, xususiy protest)
 
 Ushbu moddaning birinchi qismida ko‘rsatilgan holatlar bartaraf etilganidan keyin shikoyat, protest (xususiy shikoyat, xususiy protest) bergan shaxs takroran umumiy asoslarda murojaat qilishga **haqlidir**.
 
+> Izoh (qonun matni emas): Talabga mos bo‘lmagan yoki huquqi yo‘q shaxs bergan shikoyat ko‘rilmay qaytariladi. Eslab qolish: 521⁹ — qaytarildi.
+
 ## 521¹⁰-modda. O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga kelib tushgan taftish tartibida berilgan shikoyatlar (xususiy shikoyatlar) bo‘yicha qabul qilinadigan qarorlar
 
 Taftish tartibida berilgan shikoyat (xususiy shikoyat) unga ilova qilingan materiallar bilan birga, zarur bo‘lgan hollarda esa jinoyat ishi talab qilib olingan holda O‘zbekiston Respublikasi Oliy sudining sudyasi tomonidan o‘rganib chiqiladi.
@@ -193,18 +213,20 @@ Shikoyatni (xususiy shikoyatni) o‘rganib chiqish natijalari bo‘yicha O‘zbe
 
 Taftish tartibida shikoyat (xususiy shikoyat) bergan shaxsga qabul qilingan qaror haqida **uch sutka** ichida xabar qilinadi.
 
+> Izoh (qonun matni emas): Oliy sud sudyasi shikoyatni o‘rganib, hay’atga berish yoki rad etishni hal qiladi. Eslab qolish: 521¹⁰ — avval bitta sudya.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 521 | Ish taftish instansiyasi sudiga yuborilganligi to‘g‘risida xabardor qilish |
-| 521¹ | Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida jinoyat ishini ko‘rib chiqish uchun sud majlisini tayinlash va tayyorlash |
-| 521² | Ishni Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi |
-| 521³ | Jinoyat ishini Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida ko‘rish tartibi |
-| 521⁴ | Jinoyat ishini taftish tartibida ko‘rib chiquvchi Qoraqalpog‘iston Respublikasi sudining, viloyatlar, Toshkent shahar sudlarining, O‘zbekiston Respublikasi Harbiy sudining vakolatlari |
-| 521⁵ | Sudning ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish |
-| 521⁶ | Ishni taftish tartibida ko‘ruvchi Qoraqalpog‘iston Respublikasi sudining, viloyatlar, Toshkent shahar sudlarining, O‘zbekiston Respublikasi Harbiy sudining hukmi, ajrimi |
-| 521⁷ | Ishni taftish instansiyasi sudida qo‘shimcha tarzda ko‘rish |
-| 521⁸ | Jinoyat ishini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida tekshirish uchun talab qilib olish |
-| 521⁹ | Taftish tartibida berilgan shikoyatni, protestni (xususiy shikoyatni, xususiy protestni) ko‘rib chiqmasdan qaytarish |
-| 521¹⁰ | O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga kelib tushgan taftish tartibida berilgan shikoyatlar (xususiy shikoyatlar) bo‘yicha qabul qilinadigan qarorlar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 521 | Ish taftish instansiyasi sudiga yuborilganligi to‘g‘risida xabardor qilish | 521 — 3 sutka |
+| 521¹ | Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida jinoyat ishini ko‘rib chiqish uchun sud majlisini tayinlash va tayyorlash | 521¹ — 7 + 3 |
+| 521² | Ishni Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi | 521² — kim qatnashadi |
+| 521³ | Jinoyat ishini Qoraqalpog‘iston Respublikasi sudida, viloyatlar, Toshkent shahar sudlarida, O‘zbekiston Respublikasi Harbiy sudida taftish tartibida ko‘rish tartibi | 521³ — tartib |
+| 521⁴ | Jinoyat ishini taftish tartibida ko‘rib chiquvchi Qoraqalpog‘iston Respublikasi sudining, viloyatlar, Toshkent shahar sudlarining, O‘zbekiston Respublikasi Harbiy sudining vakolatlari | 521⁴ — vakolat |
+| 521⁵ | Sudning ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish | 521⁵ — xususiy shikoyat |
+| 521⁶ | Ishni taftish tartibida ko‘ruvchi Qoraqalpog‘iston Respublikasi sudining, viloyatlar, Toshkent shahar sudlarining, O‘zbekiston Respublikasi Harbiy sudining hukmi, ajrimi | 521⁶ — mazmun |
+| 521⁷ | Ishni taftish instansiyasi sudida qo‘shimcha tarzda ko‘rish | 521⁷ — qo‘shimcha |
+| 521⁸ | Jinoyat ishini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida tekshirish uchun talab qilib olish | 521⁸–521²⁰ — Oliy sud |
+| 521⁹ | Taftish tartibida berilgan shikoyatni, protestni (xususiy shikoyatni, xususiy protestni) ko‘rib chiqmasdan qaytarish | 521⁹ — qaytarildi |
+| 521¹⁰ | O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga kelib tushgan taftish tartibida berilgan shikoyatlar (xususiy shikoyatlar) bo‘yicha qabul qilinadigan qarorlar | 521¹⁰ — avval bitta sudya |

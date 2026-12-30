@@ -15,11 +15,15 @@ slug: "pro-jinoyat-protsessual-58"
 
 Har bir jinoyat ishi bir tarkibdagi sud yoki bir sudya tomonidan ko‘rib chiqilishi lozim.
 
+> Izoh (qonun matni emas): Ishni boshidan oxirigacha bitta sud tarkibi ko‘radi. Eslab qolish: 406 — sudya almashmaydi.
+
 ## 407-modda. Zaxiradagi xalq maslahatchisi
 
 Basharti ishni muhokama qilish uzoq vaqt talab qiladigan bo‘lsa, ishda zaxiradagi xalq maslahatchisi qatnashishi mumkin bo‘lib, u ishni muhokama qilish boshlangan paytdan e’tiboran sud majlisi zalida hozir bo‘ladi va sudyaning huquqlaridan foydalanadi, sud maslahatlashuvlarida va ish bo‘yicha qaror chiqarish vaqtida qatnashish huquqi bundan mustasno.
 
 Xalq maslahatchisi sud tarkibidan chiqib ketgan taqdirda zaxiradagi xalq maslahatchisi uning o‘rnini egallaydi va ishni muhokama qilish davom etadi.
+
+> Izoh (qonun matni emas): Uzoq ishda zaxira xalq maslahatchisi qatnashadi. Eslab qolish: 407 — zaxira.
 
 ## 408-modda. Sud majlisida raislik qiluvchi
 
@@ -30,6 +34,8 @@ Raislik qiluvchi sud majlisiga rahbarlik qiladi, ishning barcha holatlarini sinc
 Raislik qiluvchi sud majlisi zalida tartibga rioya qilinishini ta’minlaydi. Uning farmoyishlari taraflar va barcha hozir bo‘lganlar uchun **majburiydir**.
 
 Taraflardan yoki boshqa shaxslardan birortasi raislik qiluvchining harakatlariga e’tiroz bildirgan taqdirda bu e’tirozlar sud majlisining bayonnomasiga yozib qo‘yiladi.
+
+> Izoh (qonun matni emas): Raislik qiluvchi majlisni boshqaradi, holatni to‘liq va xolis tekshiradi. Eslab qolish: 408 — rais.
 
 ## 409-modda. Sud muhokamasida prokurorning ishtiroki
 
@@ -47,6 +53,8 @@ Prokuror, basharti fuqarolarning huquqlarini va jamiyat manfaatlarini muhofaza e
 
 Prokuror jinoyat ishlarini ko‘rishda yoki hukmni ijro etish bilan bog‘liq masalalarni yoxud ushbu Kodeksda nazarda tutilgan hollarda boshqa masalalarni hal etishda apellyatsiya, kassatsiya va taftish instansiyasi sudida ishtirok etadi.
 
+> Izoh (qonun matni emas): Prokuror sudda davlat ayblovini quvvatlaydi. Sudlanuvchi aybsizligiga ishonsa, ayblovdan voz kechishi shart. Eslab qolish: 409 — prokuror.
+
 ## 410-modda. Sud muhokamasida sudlanuvchining ishtiroki
 
 Birinchi instansiya sudining majlisida jinoyat ishi sudlanuvchining ishtirokida muhokama qilinadi, sudlanuvchining sudga kelishi **shart**.
@@ -55,11 +63,15 @@ Sudlanuvchi sud majlisiga kelmasa, ishni muhokama qilish keyinga qoldirilishi lo
 
 Ishning sudlanuvchi ishtirokisiz muhokama qilinishiga sudlanuvchi O‘zbekiston Respublikasi hududidan tashqarida bo‘lgan va sudga kelishdan bo‘yin tovlagan, uning yo‘qligi ish bo‘yicha haqiqatni aniqlashga monelik qilmagan taqdirdagina yoxud u ushbu Kodeks 272-moddasida nazarda tutilgan tartibda sud majlisi zalidan chiqarib yuborilgan bo‘lsa, yo‘l qo‘yilishi mumkin.
 
+> Izoh (qonun matni emas): Sudlanuvchi sudga kelishi shart. Kelmasa, ish qoldiriladi. Istisno: u chet elda bo‘lib, sudga kelishdan bo‘yin tovlasa yoki zaldan chiqarilgan bo‘lsa. Eslab qolish: 410 — sudlanuvchi kelsin.
+
 ## 411-modda. Jabrlanuvchining sud majlisiga kelmasligi oqibatlari
 
 Jabrlanuvchi sud majlisiga kelmasa, sud jabrlanuvchining ishtirokisiz ishdagi barcha holatlarni to‘la aniqlash hamda uning huquqlari va qonuniy manfaatlarini himoya qilish mumkin yoki **mumkin emasligiga** qarab, jinoyat ishini muhokama qilish yoki keyinga qoldirish masalasini hal etadi.
 
 Jabrlanuvchi sud majlisiga uzrsiz sabablarga ko‘ra kelmagan taqdirda sud uni majburiy keltirish haqida ajrim chiqaradi.
+
+> Izoh (qonun matni emas): Jabrlanuvchi kelmasa, usiz ko‘rish mumkinligini sud hal qiladi. Eslab qolish: 411 — jabrlanuvchisiz bo‘ladimi.
 
 ## 412-modda. Prokurorning, himoyachining, jamoat ayblovchisining, jamoat himoyachisining sud majlisiga kelmasligi oqibatlari
 
@@ -73,6 +85,8 @@ Ishga yangi kirishgan prokurorga yoki himoyachiga sud muhokamasida ishtirok etis
 
 Prokuror yoki himoyachining uzrsiz sabablarga ko‘ra sudga kelmaganligi to‘g‘risida sud tegishlicha yuqori turuvchi prokurorga yoki O‘zbekiston Respublikasi Advokatlar palatasining hududiy boshqarmasi huzuridagi malaka komissiyasiga xabar qiladi. Jamoat ayblovchisi yoki jamoat himoyachisi uzrsiz sabablarga ko‘ra kelmagan taqdirda sud bu haqda tegishli jamoat birlashmasiga yoki jamoaga xabar qiladi.
 
+> Izoh (qonun matni emas): Prokuror kelmasa, ish qoldiriladi. Himoyachi faqat sudlanuvchi roziligi bilan almashtiriladi. Eslab qolish: 412 — prokurorsiz bo‘lmaydi.
+
 ## 413-modda. Fuqaroviy da’vogar yoki fuqaroviy javobgarning sud majlisiga kelmasligi oqibatlari
 
 Fuqaroviy da’vogar yoki uning vakili sud majlisiga kelmagan taqdirda, sud fuqaroviy da’voni ko‘rmaydi; bu holda mulkiy zarar ko‘rgan shaxsning fuqaroviy sud ishlarini yuritish tartibida da’vo qilish huquqi saqlanadi.
@@ -83,9 +97,13 @@ Basharti fuqaroviy da’voni prokuror quvvatlasa yoki sud uni ko‘rish zarur de
 
 Fuqaroviy javobgar yoki uning vakilining sud majlisiga kelmasligi fuqaroviy da’voni ko‘rishni to‘xtatmaydi.
 
+> Izoh (qonun matni emas): Fuqaroviy da’vogar kelmasa, da’vo ko‘rilmaydi, lekin u fuqarolik sudiga bora oladi. Eslab qolish: 413 — da’vogar kelmadi.
+
 ## 414-modda. Sud muhokamasining doirasi
 
 Sudda jinoyat ishini muhokama qilish faqat ayblanuvchilarga nisbatan va e’lon qilingan ayblov bo‘yicha olib boriladi.
+
+> Izoh (qonun matni emas): Sud faqat shu ayblanuvchi va e’lon qilingan ayblov doirasida ko‘radi. Eslab qolish: 414 — chegaradan chiqma.
 
 ## 415-modda. Ayblovning sud tomonidan o‘zgartirilishi
 
@@ -93,11 +111,15 @@ Sud ayblovni o‘zgartirishga **haqli**. Bunda ayblovning bir qismi yoki jinoyat
 
 Sud surishtiruvda, dastlabki tergovda e’lon qilingan ayblovni ushbu Kodeksning 416 va 417-moddalarida nazarda tutilgan tartibda o‘zgartirishga yoki to‘ldirishga **haqli**.
 
+> Izoh (qonun matni emas): Sud ayblovning bir qismini chiqarib tashlashi mumkin. To‘ldirish faqat 416 va 417-moddalar tartibida. Eslab qolish: 415 — ayblovni o‘zgartirish.
+
 ## 415¹-modda. Surishtiruvning, dastlabki tergovning to‘liq emasligini yoki jinoyat-protsessual qonuni normalarining jiddiy buzilishlarini bartaraf etish
 
 Surishtiruv, dastlabki tergovning to‘liq emasligi yoki jinoyat-protsessual qonuni normalarining jiddiy buzilishlari jinoyat ishini ko‘rib chiqish chog‘ida sud tomonidan bartaraf etiladi.
 
 Sudlanuvchiga nisbatan ayblovni og‘irrog‘i bilan yoki haqiqiy ahvolga ko‘ra dastlabki ayblovdan jiddiy farq qiladigan ayblov bilan almashtirish uchun yoki boshqa shaxsni ishda ayblanuvchi tariqasida ishtirok etishga jalb qilish uchun asoslar aniqlangan taqdirda, sud surishtiruv, dastlabki tergovning to‘liq emasligini yoki jinoyat-protsessual qonuni normalarining jiddiy buzilishlarini ushbu Kodeksning 416 va 417-moddalariga muvofiq bartaraf etadi.
+
+> Izoh (qonun matni emas): Tergovdagi kamchilikni sud o‘zi ish ko‘rish jarayonida bartaraf etadi. Eslab qolish: 415¹ — sud o‘zi to‘ldiradi.
 
 ## 416-modda. Sudlanuvchini yangi ayblov bo‘yicha jinoiy javobgarlikka tortish uchun asoslar aniqlanganda sudning harakatlari
 
@@ -125,19 +147,21 @@ Sudning ajrimini ijro etish natijalari bo‘yicha yoki sud muhokamasi jarayonida
 
 To‘plangan qo‘shimcha dalillar va aniqlangan holatlar asosida prokuror og‘irroq ayblovga o‘zgartirilgan yoki to‘ldirilgan ayblov asosida yoxud haqiqiy ahvolga ko‘ra dastlabki ayblovdan jiddiy farq qiladigan ayblov asosida qarorning ta’rifini taraflar muzokaralarida sudga taqdim etadi.
 
+> Izoh (qonun matni emas): Sudlanuvchining yangi jinoyati aniqlansa, sud yangi ayblov masalasini prokuror orqali hal qiladi. Eslab qolish: 416 — o‘zining yangi jinoyati, 417 — boshqa odam.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 406 | Jinoyat ishini muhokama qilish chog‘ida sud tarkibining o‘zgarmasligi |
-| 407 | Zaxiradagi xalq maslahatchisi |
-| 408 | Sud majlisida raislik qiluvchi |
-| 409 | Sud muhokamasida prokurorning ishtiroki |
-| 410 | Sud muhokamasida sudlanuvchining ishtiroki |
-| 411 | Jabrlanuvchining sud majlisiga kelmasligi oqibatlari |
-| 412 | Prokurorning, himoyachining, jamoat ayblovchisining, jamoat himoyachisining sud majlisiga kelmasligi oqibatlari |
-| 413 | Fuqaroviy da’vogar yoki fuqaroviy javobgarning sud majlisiga kelmasligi oqibatlari |
-| 414 | Sud muhokamasining doirasi |
-| 415 | Ayblovning sud tomonidan o‘zgartirilishi |
-| 415¹ | Surishtiruvning, dastlabki tergovning to‘liq emasligini yoki jinoyat-protsessual qonuni normalarining jiddiy buzilishlarini bartaraf etish |
-| 416 | Sudlanuvchini yangi ayblov bo‘yicha jinoiy javobgarlikka tortish uchun asoslar aniqlanganda sudning harakatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 406 | Jinoyat ishini muhokama qilish chog‘ida sud tarkibining o‘zgarmasligi | 406 — sudya almashmaydi |
+| 407 | Zaxiradagi xalq maslahatchisi | 407 — zaxira |
+| 408 | Sud majlisida raislik qiluvchi | 408 — rais |
+| 409 | Sud muhokamasida prokurorning ishtiroki | 409 — prokuror |
+| 410 | Sud muhokamasida sudlanuvchining ishtiroki | 410 — sudlanuvchi kelsin |
+| 411 | Jabrlanuvchining sud majlisiga kelmasligi oqibatlari | 411 — jabrlanuvchisiz bo‘ladimi |
+| 412 | Prokurorning, himoyachining, jamoat ayblovchisining, jamoat himoyachisining sud majlisiga kelmasligi oqibatlari | 412 — prokurorsiz bo‘lmaydi |
+| 413 | Fuqaroviy da’vogar yoki fuqaroviy javobgarning sud majlisiga kelmasligi oqibatlari | 413 — da’vogar kelmadi |
+| 414 | Sud muhokamasining doirasi | 414 — chegaradan chiqma |
+| 415 | Ayblovning sud tomonidan o‘zgartirilishi | 415 — ayblovni o‘zgartirish |
+| 415¹ | Surishtiruvning, dastlabki tergovning to‘liq emasligini yoki jinoyat-protsessual qonuni normalarining jiddiy buzilishlarini bartaraf etish | 415¹ — sud o‘zi to‘ldiradi |
+| 416 | Sudlanuvchini yangi ayblov bo‘yicha jinoiy javobgarlikka tortish uchun asoslar aniqlanganda sudning harakatlari | 416 — o‘zining yangi jinoyati, 417 — boshqa odam |

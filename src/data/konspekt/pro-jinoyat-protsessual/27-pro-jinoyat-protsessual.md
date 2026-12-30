@@ -19,6 +19,8 @@ Surishtiruvchi, tergovchi yoki sud taqdim qilingan narsani ushbu Kodeksning 136,
 
 Ish uchun ahamiyatli bo‘lmagan va muomaladan chiqarilmagan narsalar taqdim qilingan hollarda, surishtiruvchi, tergovchi yoki sud ularni ko‘zdan kechirib bo‘lganidan keyin egalariga darhol qaytarib beradi.
 
+> Izoh (qonun matni emas): Fuqaro va tashkilot muhim narsani o‘zi olib kelib berishi mumkin. Eslab qolish: 198 — o‘zi berdi, 199 — so‘raldi.
+
 ## 199-modda. Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish
 
 Surishtiruvchi, tergovchi yoki sud tintuv yoki olib qo‘yish o‘tkazmasdan turib, korxona, muassasa, tashkilot rahbaridan, shuningdek fuqarodan tergov va sud harakatlarini yuritish chog‘ida vaqtincha foydalanish uchun zarur bo‘lgan narsalarni taqdim etishlarini talab qilishga **haqlidir**. Bunday narsalar jumlasiga quyidagilar kiradi:
@@ -29,9 +31,13 @@ Surishtiruvchi, tergovchi yoki sud tintuv yoki olib qo‘yish o‘tkazmasdan tur
 
 3) tergov yoki sud harakatlarini yuritish yoxud ekspert tekshiruvini o‘tkazish uchun zarur bo‘lgan moslamalar, asbob-uskunalar, anjomlar, materiallar, agar bunday narsalar surishtiruvchi, tergovchi yoki sudda yoxud ularning topshirig‘i bo‘yicha harakat qilayotgan mutaxassis, ekspert yoki ekspertiza muassasasida bo‘lmasa. Zarurat qolmagach, bu narsalar egasiga qaytarilishi lozim.
 
+> Izoh (qonun matni emas): Organ tintuvsiz ham kerakli narsani so‘rab oladi. Eslab qolish: 198 — o‘zi berdi, 199 — so‘raldi.
+
 ## 200-modda. Hujjatlarni ularning egasi bo‘lmish shaxslar tashabbusi bilan surishtiruvchi, tergovchi yoki sudga taqdim qilish
 
 Fuqarolar, shuningdek korxonalar, muassasalar, tashkilotlarning rahbarlari va boshqa mansabdor shaxslari o‘z ixtiyorlaridagi hujjatlarni yoki o‘zlaridagi mavjud ma’lumotlar asosida maxsus tuzilgan hujjatlarni surishtiruvchi, tergovchi yoki sudga taqdim qilishga **haqlidirlar**.
+
+> Izoh (qonun matni emas): Fuqaro va tashkilot hujjatni o‘z tashabbusi bilan beradi. Eslab qolish: 200 — o‘zi berdi, 201 — so‘raldi.
 
 ## 201-modda. Surishtiruvchi, tergovchi, prokuror yoki sudning talabiga ko‘ra hujjatlarni taqdim qilish
 
@@ -41,9 +47,13 @@ Korxonalar, muassasalar, tashkilotlarning rahbarlari va boshqa mansabdor shaxsla
 
 Surishtiruvchi, tergovchi, prokuror yoki sud taftish yoki tekshiruv natijalari to‘g‘risidagi dalolatnomada yoxud boshqa hujjatda belgilangan qoidalardan chekinishlar, nuqsonlar, ziddiyatlar va boshqa kamchiliklarni aniqlagan taqdirda, hujjatdagi qayd etilgan xatolar bartaraf etilishini talab qilishga **haqli**.
 
+> Izoh (qonun matni emas): Tashkilotlar organ talabiga ko‘ra hujjat berishi shart. Eslab qolish: 200 — o‘zi berdi, 201 — so‘raldi.
+
 ## 201¹-modda. Tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsiga, surishtiruvchiga, tergovchiga, prokurorga yoki sudga elektron ma’lumotlarni o‘z tashabbusi bilan taqdim etish
 
 Fuqarolar, shuningdek korxonalar, muassasalar, tashkilotlarning rahbarlari va boshqa mansabdor shaxslari o‘z tasarrufida bo‘lgan elektron ma’lumotlarni tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsiga, surishtiruvchiga, tergovchiga, prokurorga yoki sudga o‘z tashabbusi bilan taqdim etishga **haqli**.
+
+> Izoh (qonun matni emas): Elektron ma’lumot ham taqdim etiladi. Eslab qolish: 201¹ — fayl.
 
 ## 202-modda. Narsalarni, hujjatlarni va elektron ma’lumotlarni taqdim etish bayonnomasi
 
@@ -67,13 +77,15 @@ Taqdim etilgan narsa yoki hujjatni ashyoviy dalil sifatida ishga qo‘shib qo‘
 
 Tergov yoki sud harakatlarini yuritishda vaqtincha foydalanish uchun so‘ralgan narsalarning qabul qilingani va qaytarib berilgani surishtiruvchi, tergovchi, sud majlisida raislik qiluvchi yoki sud majlisining kotibi, shuningdek narsalarning egasi tomonidan beriladigan tilxatlar bilan rasmiylashtiriladi. Taqdim qilingan narsalar ish uchun ahamiyatga ega bo‘lishi mumkin bo‘lsa, ularning belgilari, xossalari, texnikaviy tavsifi, basharti ular yuritilayotgan tergov davomida ishlatilgan bo‘lsa, shu tergov harakati bayonnomasida yoki sud majlisi bayonnomasida aks ettiriladi.
 
+> Izoh (qonun matni emas): Topshirilgan narsa va hujjat haqida bayonnoma tuziladi. Eslab qolish: 202 — bayonnoma.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 198 | Narsalarni ularning egasi bo‘lmish shaxslar tashabbusi bilan surishtiruvchi, tergovchi yoki sudga taqdim qilish |
-| 199 | Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish |
-| 200 | Hujjatlarni ularning egasi bo‘lmish shaxslar tashabbusi bilan surishtiruvchi, tergovchi yoki sudga taqdim qilish |
-| 201 | Surishtiruvchi, tergovchi, prokuror yoki sudning talabiga ko‘ra hujjatlarni taqdim qilish |
-| 201¹ | Tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsiga, surishtiruvchiga, tergovchiga, prokurorga yoki sudga elektron ma’lumotlarni o‘z tashabbusi bilan taqdim etish |
-| 202 | Narsalarni, hujjatlarni va elektron ma’lumotlarni taqdim etish bayonnomasi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 198 | Narsalarni ularning egasi bo‘lmish shaxslar tashabbusi bilan surishtiruvchi, tergovchi yoki sudga taqdim qilish | 198 — o‘zi berdi, 199 — so‘raldi |
+| 199 | Surishtiruvchi, tergovchi yoki sudning talabiga ko‘ra narsalarni taqdim qilish | 198 — o‘zi berdi, 199 — so‘raldi |
+| 200 | Hujjatlarni ularning egasi bo‘lmish shaxslar tashabbusi bilan surishtiruvchi, tergovchi yoki sudga taqdim qilish | 200 — o‘zi berdi, 201 — so‘raldi |
+| 201 | Surishtiruvchi, tergovchi, prokuror yoki sudning talabiga ko‘ra hujjatlarni taqdim qilish | 200 — o‘zi berdi, 201 — so‘raldi |
+| 201¹ | Tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsiga, surishtiruvchiga, tergovchiga, prokurorga yoki sudga elektron ma’lumotlarni o‘z tashabbusi bilan taqdim etish | 201¹ — fayl |
+| 202 | Narsalarni, hujjatlarni va elektron ma’lumotlarni taqdim etish bayonnomasi | 202 — bayonnoma |

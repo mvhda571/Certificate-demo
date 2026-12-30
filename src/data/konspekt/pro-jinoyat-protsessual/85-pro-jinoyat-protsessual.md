@@ -25,6 +25,8 @@ Xorijiy davlat sudining qarori ushbu Kodeksda belgilangan tartibda va O‘zbekis
 
 5) O‘zbekiston Respublikasining xalqaro shartnomalarida nazarda tutilgan boshqa hollarda.
 
+> Izoh (qonun matni emas): Chet el sudi qarori fuqaromiz jazosini shu yerda davom ettirishi kabi hollarda tan olinadi. Eslab qolish: 610 — chet el hukmi.
+
 ## 611-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish va qabul qilib olish asoslari
 
 Ushbu Kodeksda belgilangan tartibda va O‘zbekiston Respublikasining xalqaro shartnomalariga asosan:
@@ -33,9 +35,13 @@ Ushbu Kodeksda belgilangan tartibda va O‘zbekiston Respublikasining xalqaro sh
 
 2) majburiy davolashni davom ettirish uchun — O‘zbekiston Respublikasi hududida aqli norasolik holatida ijtimoiy xavfli qilmishni sodir etgan yoki ushbu qilmishni sodir etganidan keyin ruhiy holati buzilishi yuzaga kelgan va o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasini qo‘llash to‘g‘risida O‘zbekiston Respublikasi sudining qarori mavjud bo‘lgan chet el fuqarosi o‘zi fuqaroligiga mansub bo‘lgan davlatga berilishi yoki xorijiy davlat sudi tomonidan o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasini qo‘llash to‘g‘risida qaror qabul qilingan O‘zbekiston Respublikasi fuqarosi xorijiy davlatdan qabul qilib olinishi mumkin.
 
+> Izoh (qonun matni emas): Mahkum yoki majburiy davolanayotgan shaxs o‘z davlatiga berilishi yoki qabul qilinishi mumkin. Eslab qolish: 611 — o‘z yurtida o‘tash.
+
 ## 612-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish shartlari
 
 Ushbu Kodeksning 611-moddasida ko‘rsatilgan shaxslarni O‘zbekiston Respublikasi tomonidan qabul qilib olishga ozodlikdan mahrum qilish tarzidagi jazoni o‘tayotgan yoki majburiy davolanishda bo‘lgan shaxsning yoxud uning qonuniy vakilining yoki yaqin qarindoshining arizasiga, shuningdek qabul qilinayotgan shaxsning yoki uning qonuniy vakilining roziligi bilan O‘zbekiston Respublikasi Bosh prokuraturasining yoki xorijiy davlat vakolatli organining so‘roviga ko‘ra yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Qabul qilish shaxs yoki yaqini arizasi va roziligi bilan. Eslab qolish: 612 — rozilik.
 
 ## 613-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish to‘g‘risidagi masalani ko‘rib chiqish
 
@@ -48,6 +54,8 @@ So‘rov qanoatlantirilgan taqdirda, O‘zbekiston Respublikasi Bosh prokurori y
 Iltimosnoma ushbu Kodeksning 611-moddasida ko‘rsatilgan shaxslarning doimiy yashash joyi bo‘yicha, ularning doimiy yashash joyi mavjud bo‘lmagan taqdirda O‘zbekiston Respublikasi hududida oxirgi ro‘yxatga olingan joyi bo‘yicha, ushbu Kodeksning 542-moddasida nazarda tutilgan tartibda jinoyat ishlari bo‘yicha tuman (shahar) sudining sudyasi tomonidan ko‘rib chiqiladi.
 
 Mahkumning yoki o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsning yo‘qligi xorijiy davlat sudining qarorini tan olish va ijroga qaratish to‘g‘risidagi iltimosnomaning sud tomonidan ko‘rib chiqilishiga to‘sqinlik qilmaydi.
+
+> Izoh (qonun matni emas): Arizani Bosh prokuratura ko‘rib, sudga taqdimnoma kiritadi. Eslab qolish: 613 — qanday ko‘riladi.
 
 ## 614-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olishda jazoni belgilash tartibi
 
@@ -64,6 +72,8 @@ Agar xorijiy davlat sudining hukmi bilan shaxsga bir necha qilmish uchun jazo ta
 Xorijiy davlat sudining qarori bilan tayinlangan qo‘shimcha jazoni tan olish va ijroga qaratish sud tomonidan ushbu jinoyatning xususiyatidan kelib chiqqan holda, O‘zbekiston Respublikasining Jinoyat kodeksiga va ushbu Kodeksga muvofiq hal qilinadi.
 
 Xorijiy davlat sudining qarori bilan tayinlangan jazoning mahkum tomonidan o‘talgan qismi sud tomonidan ajrim chiqarishda jazo muddatiga qo‘shib hisoblanadi.
+
+> Izoh (qonun matni emas): Jazo muddati chet el hukmiga mutanosib belgilanadi, lekin bizning JKdagi eng ko‘p muddatdan oshmaydi. Eslab qolish: 614 — bizdagi chegaradan oshmaydi.
 
 ## 615-modda. Sud ajrimi
 
@@ -91,6 +101,8 @@ O‘zbekiston Respublikasi Bosh prokurori yoki uning o‘rinbosari tomonidan xor
 
 Sudning ajrimi o‘qib eshittirilgan kundan e’tiboran kuchga kiradi hamda O‘zbekiston Respublikasi Bosh prokuraturasiga uning ijrosini ta’minlash choralarini ko‘rish uchun, himoyachiga va boshqa manfaatdor shaxslarga esa ma’lumot uchun yuboriladi.
 
+> Izoh (qonun matni emas): Sud ajrimida chet el sudi, hukmi, shaxs va bizda qo‘llanadigan modda va muddat yoziladi. Eslab qolish: 615 — ajrim.
+
 ## 616-modda. Qabul qilib olingan shaxsga nisbatan ozodlikdan mahrum qilish tarzidagi jazoni ijro etishni yoki tibbiy yo‘sindagi majburlov chorasini qo‘llashni tashkil etish
 
 Xorijiy davlat sudining qarorini tan olish va ijroga qaratish to‘g‘risidagi sud ajrimi chiqarilganidan keyin O‘zbekiston Respublikasi Bosh prokuraturasi O‘zbekiston Respublikasi Ichki ishlar vazirligiga, zarur bo‘lgan taqdirda esa O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligiga shaxsni xorijiy davlat hududida jazoni ijro etish muassasasidan yoki psixiatriya muassasasidan berish va qabul qilib olish joyini, vaqtini, tartibini va tashkil etilishini kelishish to‘g‘risida topshiriq beradi.
@@ -105,6 +117,8 @@ O‘zbekiston Respublikasi Bosh prokuraturasi xorijiy davlatning vakolatli organ
 
 2) ushbu Kodeksning 611-moddasida ko‘rsatilgan shaxslar vafot etganida yoki qochib ketganida.
 
+> Izoh (qonun matni emas): Ajrimdan keyin shaxsni qabul qilish va jazoni ijro etish tashkil qilinadi. Eslab qolish: 616 — ijro.
+
 ## 617-modda. Xorijiy davlat sudining qarorini o‘zgartirish yoki bekor qilish
 
 Xorijiy davlat sudining qarorini qayta ko‘rib chiqish bilan bog‘liq har qanday masalalar mazkur davlatning sudi tomonidan hal qilinadi.
@@ -113,11 +127,15 @@ O‘zbekiston Respublikasida jazo o‘tayotgan yoki majburiy davolanayotgan shax
 
 Agar xorijiy davlat sudining qarori bekor qilingan va ish sud muhokamasida yangitdan ko‘rish uchun tayinlangan bo‘lsa, kelgusida jazoni o‘tash to‘g‘risidagi masala O‘zbekiston Respublikasi Bosh prokuraturasi tomonidan ushbu Kodeksga muvofiq hal qilinadi.
 
+> Izoh (qonun matni emas): Chet el hukmini faqat o‘sha davlat sudi qayta ko‘radi. Eslab qolish: 617 — ularning hukmi — ularniki.
+
 ## 618-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish shartlari
 
 Ushbu Kodeksning 611-moddasida ko‘rsatilgan shaxslarni O‘zbekiston Respublikasi tomonidan berish ozodlikdan mahrum qilish tarzidagi jazoni o‘tayotgan yoki majburiy davolanishda bo‘lgan shaxsning yoxud uning qonuniy vakilining yoki yaqin qarindoshining arizasiga ko‘ra, shuningdek berilayotgan shaxsning yoki uning qonuniy vakilining roziligi bilan O‘zbekiston Respublikasi Bosh prokuraturasining yoki xorijiy davlat vakolatli organining so‘roviga ko‘ra yo‘l qo‘yiladi.
 
 Ushbu Kodeksning 611-moddasida ko‘rsatilgan shaxslarni O‘zbekiston Respublikasi tomonidan berish O‘zbekiston Respublikasi Bosh prokurorining yoki uning o‘rinbosarining qaroriga ko‘ra amalga oshiriladi.
+
+> Izoh (qonun matni emas): Bizdan boshqa davlatga berish ham shaxs yoki yaqini arizasi va roziligi bilan. Eslab qolish: 612 — olish, 618 — berish.
 
 ## 619-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish to‘g‘risidagi masalani hal qilish tartibi
 
@@ -129,9 +147,13 @@ O‘zbekiston Respublikasi Bosh prokuraturasi ushbu Kodeksning 611-moddasida ko�
 
 O‘zbekiston Respublikasida amnistiya akti e’lon qilingan taqdirda, prokurorning iltimosnomasiga binoan sud berilgan shaxsga nisbatan amnistiya aktini qo‘llash to‘g‘risidagi masalani ko‘rib chiqadi.
 
+> Izoh (qonun matni emas): Berishni Bosh prokuror yoki uning o‘rinbosari hal qiladi. Eslab qolish: 619 — kim hal qiladi.
+
 ## 620-modda. Berilgan shaxsga nisbatan sud hukmini bekor qilish yoki o‘zgartirish, shuningdek tibbiy yo‘sindagi majburlov chorasini qo‘llashni tugatish yoki o‘zgartirish to‘g‘risidagi xabarnoma
 
 Xorijiy davlatga jazoni o‘tashni davom ettirish uchun berilgan shaxsga nisbatan O‘zbekiston Respublikasi sudining hukmini yoki majburiy davolashni davom ettirish uchun berilgan shaxsga nisbatan tibbiy yo‘sindagi majburlov chorasini qo‘llash to‘g‘risidagi sud ajrimi bekor qilingan yoki o‘zgartirilgan taqdirda, shuningdek ularga nisbatan O‘zbekiston Respublikasida amnistiya akti yoxud afv etish qo‘llanilgan taqdirda, O‘zbekiston Respublikasi Bosh prokuraturasi xorijiy davlatning vakolatli organiga tegishli qarorning ko‘chirma nusxasini yuboradi.
+
+> Izoh (qonun matni emas): Berilgan shaxsning hukmi bizda o‘zgarsa, u davlatga xabar qilinadi. Eslab qolish: 620 — xabar ber.
 
 ## 621-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun xorijiy davlatga berishni rad etish
 
@@ -155,31 +177,37 @@ Ushbu Kodeksning 611-moddasida ko‘rsatilgan shaxslarni berish quyidagi hollard
 
 9) O‘zbekiston Respublikasining tegishli xalqaro shartnomalarida nazarda tutilgan boshqa hollarda.
 
+> Izoh (qonun matni emas): Berish rad etiladi: qilmish u yerda jinoyat emas, kelishuv yo‘q, manfaatga zarar va boshqalar. Eslab qolish: 621 — rad.
+
 ## 622-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tash uchun berishning huquqiy oqibatlari
 
 Hukmni ijro etuvchi davlatga jazoni o‘tash uchun berilgan ozodlikdan mahrum etilgan shaxsga nisbatan ushbu davlat hududida xuddi shu kabi jinoyat uchun hukm qilingan shaxslarga nisbatan ayni shunday huquqiy oqibatlar kelib chiqadi.
 
 Boshqa davlat sudi tomonidan hukm qilingan va jazoni ijro etish uchun berilgan shaxs hukmni ijro etuvchi davlat hududida aynan shu qilmishi uchun takroran jinoiy javobgarlikka tortilishi **mumkin emas**.
 
+> Izoh (qonun matni emas): Berilgan shaxsga u yerda shunday mahkumlarga oid oqibatlar qo‘llanadi. Eslab qolish: 622 — oqibat.
+
 ## 623-modda. Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish va qabul qilib olish bilan bog‘liq xarajatlar
 
 Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish va qabul qilib olish bilan bog‘liq xarajatlar O‘zbekiston Respublikasining xalqaro shartnomalarida belgilangan tartibda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Berish va olish xarajatlari xalqaro shartnoma bo‘yicha qoplanadi. Eslab qolish: 623 — xarajat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 610 | O‘zbekiston Respublikasi tomonidan xorijiy davlat sudining qarorini tan olish va ijroga qaratish |
-| 611 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish va qabul qilib olish asoslari |
-| 612 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish shartlari |
-| 613 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish to‘g‘risidagi masalani ko‘rib chiqish |
-| 614 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olishda jazoni belgilash tartibi |
-| 615 | Sud ajrimi |
-| 616 | Qabul qilib olingan shaxsga nisbatan ozodlikdan mahrum qilish tarzidagi jazoni ijro etishni yoki tibbiy yo‘sindagi majburlov chorasini qo‘llashni tashkil etish |
-| 617 | Xorijiy davlat sudining qarorini o‘zgartirish yoki bekor qilish |
-| 618 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish shartlari |
-| 619 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish to‘g‘risidagi masalani hal qilish tartibi |
-| 620 | Berilgan shaxsga nisbatan sud hukmini bekor qilish yoki o‘zgartirish, shuningdek tibbiy yo‘sindagi majburlov chorasini qo‘llashni tugatish yoki o‘zgartirish to‘g‘risidagi xabarnoma |
-| 621 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun xorijiy davlatga berishni rad etish |
-| 622 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tash uchun berishning huquqiy oqibatlari |
-| 623 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish va qabul qilib olish bilan bog‘liq xarajatlar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 610 | O‘zbekiston Respublikasi tomonidan xorijiy davlat sudining qarorini tan olish va ijroga qaratish | 610 — chet el hukmi |
+| 611 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish va qabul qilib olish asoslari | 611 — o‘z yurtida o‘tash |
+| 612 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish shartlari | 612 — rozilik |
+| 613 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olish to‘g‘risidagi masalani ko‘rib chiqish | 613 — qanday ko‘riladi |
+| 614 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun qabul qilib olishda jazoni belgilash tartibi | 614 — bizdagi chegaradan oshmaydi |
+| 615 | Sud ajrimi | 615 — ajrim |
+| 616 | Qabul qilib olingan shaxsga nisbatan ozodlikdan mahrum qilish tarzidagi jazoni ijro etishni yoki tibbiy yo‘sindagi majburlov chorasini qo‘llashni tashkil etish | 616 — ijro |
+| 617 | Xorijiy davlat sudining qarorini o‘zgartirish yoki bekor qilish | 617 — ularning hukmi — ularniki |
+| 618 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish shartlari | 612 — olish, 618 — berish |
+| 619 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish to‘g‘risidagi masalani hal qilish tartibi | 619 — kim hal qiladi |
+| 620 | Berilgan shaxsga nisbatan sud hukmini bekor qilish yoki o‘zgartirish, shuningdek tibbiy yo‘sindagi majburlov chorasini qo‘llashni tugatish yoki o‘zgartirish to‘g‘risidagi xabarnoma | 620 — xabar ber |
+| 621 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun xorijiy davlatga berishni rad etish | 621 — rad |
+| 622 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tash uchun berishning huquqiy oqibatlari | 622 — oqibat |
+| 623 | Ozodlikdan mahrum etilgan shaxsni jazoni o‘tashni davom ettirish uchun, shuningdek o‘ziga nisbatan tibbiy yo‘sindagi majburlov chorasi qo‘llanilgan shaxsni majburiy davolashni davom ettirish uchun berish va qabul qilib olish bilan bog‘liq xarajatlar | 623 — xarajat |

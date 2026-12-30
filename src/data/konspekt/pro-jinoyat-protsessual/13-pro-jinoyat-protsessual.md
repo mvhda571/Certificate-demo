@@ -19,6 +19,8 @@ So‘roqqa o‘z advokati bilan hozir bo‘lgan guvohni yoki jabrlanuvchini so�
 
 Ushbu moddaning birinchi qismida ko‘rsatilgan shaxslar uzrli sabablarga ko‘ra sudga kelmagan taqdirda, sudning tashabbusi bilan yoki jinoyat protsessi ishtirokchilarining iltimosnomasiga ko‘ra videokonferensaloqa vositasida so‘roq qilinishi mumkin.
 
+> Izoh (qonun matni emas): Guvoh va jabrlanuvchi umumiy qoidalar bo‘yicha, boshqalardan alohida so‘roq qilinadi. Eslab qolish: 114 — alohida.
+
 ## 115-modda. Guvoh va jabrlanuvchi tariqasida so‘roq qilinishi mumkin bo‘lmagan shaxslar
 
 Guvoh va jabrlanuvchi tariqasida:
@@ -29,9 +31,13 @@ Guvoh va jabrlanuvchi tariqasida:
 
 3) ruhiy holati buzilganligi yoki jismoniy nuqsoni sababli ish uchun ahamiyatli bo‘lgan holatni to‘g‘ri idrok etish va bu haqda ko‘rsatuv bera olish layoqatiga ega bo‘lmagan shaxsni so‘roq qilish **mumkin emas**.
 
+> Izoh (qonun matni emas): Guvoh qilib bo‘lmaydi: sudya maslahatxona siri bo‘yicha, himoyachi ishi bo‘yicha va moddadagi boshqalar. Eslab qolish: 115 — so‘rash mumkin emas.
+
 ## 116-modda. Guvoh yoki jabrlanuvchi tariqasida faqat o‘z roziligi bilan so‘roq qilinishi mumkin bo‘lgan shaxslar
 
 Gumon qilinuvchining, ayblanuvchining, sudlanuvchining yaqin qarindoshlari gumon qilinuvchiga, ayblanuvchiga taalluqli holatlar haqida guvoh yoki jabrlanuvchi tariqasida faqat o‘zlarining roziliklari bilan so‘roq qilinishlari mumkin.
+
+> Izoh (qonun matni emas): Yaqin qarindoshlar faqat o‘z roziligi bilan so‘roq qilinadi. Eslab qolish: 116 — qarindosh — rozilik.
 
 ## 117-modda. Guvoh va jabrlanuvchini protsessual majburiyatlarni buzganlik uchun javobgarlik to‘g‘risida ogohlantirish
 
@@ -39,21 +45,29 @@ Guvoh yoki jabrlanuvchining shaxsi aniqlangandan va unga protsessual huquq hamda
 
 Gumon qilinuvchining, ayblanuvchining, sudlanuvchining yaqin qarindoshlari ko‘rsatuv berishdan bosh tortganlik uchun javobgarlik to‘g‘risida ogohlantirilmaydilar.
 
+> Izoh (qonun matni emas): Guvoh ko‘rsatuvdan bosh tortish va yolg‘on ko‘rsatuv uchun javobgarlik haqida ogohlantiriladi. Eslab qolish: 117 — ogohlantirish.
+
 ## 118-modda. Alohida holatlarni bahona qilib ko‘rsatuv berishdan bosh tortishga yo‘l qo‘yilmasligi
 
 Surishtiruvchi, tergovchi yoki sud tomonidan aniqlanayotgan holatlar o‘zida davlat sirlarini yoki kasb sirini yoxud gumon qilinuvchi, ayblanuvchi, sudlanuvchi yoxud boshqa shaxslar hayotining sir tutiladigan tomonlarini aks ettirganligini bahona qilib, guvoh va jabrlanuvchi ko‘rsatuv berishdan bosh tortishga **haqli emas**.
 
 Aniqlanishi lozim bo‘lgan holatlar o‘zida davlat sirini yoki kasb sirini aks ettiradi yoxud shaxslar hayotining sir tutiladigan tomonlariga tegishli deb hisoblash uchun asos bo‘lganda, surishtiruvchi, tergovchi va sud guvoh yoki jabrlanuvchini so‘roq qilish chog‘ida bu holatlarning oshkor etilishiga yo‘l qo‘ymaslik chora-tadbirlarini ko‘rishi **shart**.
 
+> Izoh (qonun matni emas): Sirni bahona qilib ko‘rsatuvdan bosh tortib bo‘lmaydi. Sir esa himoya qilinadi. Eslab qolish: 118 — “sir” bahona emas.
+
 ## 119-modda. Guvoh va jabrlanuvchining ko‘rsatuvlari
 
 Guvoh yoki jabrlanuvchi protsessual majburiyatlarni buzganlik uchun javobgarlik to‘g‘risida ogohlantirilganidan keyin jabrlanuvchi gumon qilinuvchi, ayblanuvchi, sudlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar bilan o‘zaro munosabatlari, guvoh esa, shuningdek jabrlanuvchi bilan o‘zaro munosabatlari to‘g‘risidagi savollarga javob beradi. Shundan so‘ng so‘roq qiluvchining taklifiga ko‘ra guvoh yoki jabrlanuvchi ish bo‘yicha o‘zlari bilgan barcha ma’lumotlarni aytib beradilar. Ular ish uchun ahamiyatli bo‘lgan yoki ahamiyatli bo‘lishi mumkin bo‘lgan har qanday holat to‘g‘risida, shu jumladan gumon qilinuvchining, ayblanuvchining, sudlanuvchining va protsess boshqa ishtirokchilarining shaxsi haqida ham ko‘rsatuvlar berishlari mumkin.
+
+> Izoh (qonun matni emas): Guvoh va jabrlanuvchi ishga oid holatlar va bilgan manbasi haqida gapiradi. Eslab qolish: 119 — qayerdan bilasiz.
 
 ## 120-modda. Guvohni va jabrlanuvchini ularning iltimosiga ko‘ra so‘roq qilish
 
 Tergov olib borilayotgan joyda yoki sudda bo‘lgan guvoh yoki jabrlanuvchi ko‘rsatuv berishga xohish bildirsa, ular qoida tariqasida o‘sha kunning o‘zida yoki keyingi kundan kechiktirmay so‘roq qilinishi kerak.
 
 Guvoh yoki jabrlanuvchining ko‘rsatuv berishga xohishi to‘g‘risidagi xabar tergovchi yoki sudga pochta orqali kelsa, unga so‘roq o‘tkaziladigan joy va vaqt darhol xabar qilinadi va u kelishi bilanoq so‘roq o‘tkaziladi.
+
+> Izoh (qonun matni emas): Guvoh o‘zi xohlasa, shu yoki keyingi kuni so‘roq qilinadi. Eslab qolish: 120 — men aytaman.
 
 ## 121-modda. Voyaga yetmagan guvoh yoki jabrlanuvchini so‘roq qilishning o‘ziga xos jihatlari
 
@@ -85,15 +99,17 @@ Zarur bo‘lgan hollarda, himoyachi, voyaga yetmagan shaxsning qonuniy vakili, v
 
 Voyaga yetmagan guvohni yoki jabrlanuvchini so‘roq qilish stenografiyasi, ular ko‘rsatuvlarining audio- va videoyozuvlari ushbu moddaga muvofiq bayonnomaga ilova qilinadi.
 
+> Izoh (qonun matni emas): Voyaga yetmagan guvoh qonuniy vakil, pedagog yoki psixolog ishtirokida, cheklangan vaqtda so‘roq qilinadi. Eslab qolish: 121 — bola bilan psixolog.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 114 | Guvoh va jabrlanuvchini so‘roq qilish tartibi |
-| 115 | Guvoh va jabrlanuvchi tariqasida so‘roq qilinishi mumkin bo‘lmagan shaxslar |
-| 116 | Guvoh yoki jabrlanuvchi tariqasida faqat o‘z roziligi bilan so‘roq qilinishi mumkin bo‘lgan shaxslar |
-| 117 | Guvoh va jabrlanuvchini protsessual majburiyatlarni buzganlik uchun javobgarlik to‘g‘risida ogohlantirish |
-| 118 | Alohida holatlarni bahona qilib ko‘rsatuv berishdan bosh tortishga yo‘l qo‘yilmasligi |
-| 119 | Guvoh va jabrlanuvchining ko‘rsatuvlari |
-| 120 | Guvohni va jabrlanuvchini ularning iltimosiga ko‘ra so‘roq qilish |
-| 121 | Voyaga yetmagan guvoh yoki jabrlanuvchini so‘roq qilishning o‘ziga xos jihatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 114 | Guvoh va jabrlanuvchini so‘roq qilish tartibi | 114 — alohida |
+| 115 | Guvoh va jabrlanuvchi tariqasida so‘roq qilinishi mumkin bo‘lmagan shaxslar | 115 — so‘rash mumkin emas |
+| 116 | Guvoh yoki jabrlanuvchi tariqasida faqat o‘z roziligi bilan so‘roq qilinishi mumkin bo‘lgan shaxslar | 116 — qarindosh — rozilik |
+| 117 | Guvoh va jabrlanuvchini protsessual majburiyatlarni buzganlik uchun javobgarlik to‘g‘risida ogohlantirish | 117 — ogohlantirish |
+| 118 | Alohida holatlarni bahona qilib ko‘rsatuv berishdan bosh tortishga yo‘l qo‘yilmasligi | 118 — “sir” bahona emas |
+| 119 | Guvoh va jabrlanuvchining ko‘rsatuvlari | 119 — qayerdan bilasiz |
+| 120 | Guvohni va jabrlanuvchini ularning iltimosiga ko‘ra so‘roq qilish | 120 — men aytaman |
+| 121 | Voyaga yetmagan guvoh yoki jabrlanuvchini so‘roq qilishning o‘ziga xos jihatlari | 121 — bola bilan psixolog |

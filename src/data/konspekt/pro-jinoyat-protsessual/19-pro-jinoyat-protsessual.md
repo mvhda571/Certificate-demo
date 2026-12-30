@@ -19,9 +19,13 @@ Guvohlantirish:
 
 2) ekspertiza o‘tkazishni talab qilmaydigan usullarni qo‘llash yo‘li bilan shaxsning mastlik va boshqa fiziologik holatini aniqlash zarurati tug‘ilgan hollarda o‘tkaziladi.
 
+> Izoh (qonun matni emas): Guvohlantirish — tandagi iz, jarohat, belgini tekshirish, ekspertiza kerak bo‘lmaganda. Eslab qolish: 142 — tandagi iz.
+
 ## 143-modda. Guvohlantiriladigan shaxslar
 
 Gumon qilinuvchi, ayblanuvchi, sudlanuvchi va jabrlanuvchi guvohlantirilishlari mumkin. Guvoh uning ko‘rsatuvlari to‘g‘riligini tekshirish uchungina guvohlantirilishi mumkin.
+
+> Izoh (qonun matni emas): Gumon qilinuvchi, ayblanuvchi, sudlanuvchi, jabrlanuvchi, ko‘rsatuvini tekshirish uchun guvoh ham guvohlantiriladi. Eslab qolish: 143 — kimlar.
 
 ## 144-modda. Guvohlantirishni o‘tkazish to‘g‘risidagi qaror yoki ajrim
 
@@ -29,11 +33,15 @@ Gumon qilinuvchi, ayblanuvchi, sudlanuvchi yoki jabrlanuvchining badanida jinoya
 
 Qarorda yoki ajrimda: guvohlantirishni kim va qanday maqsadda o‘tkazishi; kimni guvohlantirish kerakligi; guvohlantirilishi uchun shaxs kimning huzuriga va qachon yetib kelishi ko‘rsatilgan bo‘lishi lozim.
 
+> Izoh (qonun matni emas): Guvohlantirish qaror yoki sud ajrimi bilan o‘tkaziladi. Eslab qolish: 144 — qaror.
+
 ## 145-modda. Guvohlantirish haqidagi qarorning yoki ajrimning majburiyligi
 
 Surishtiruvchining, tergovchining guvohlantirish o‘tkazish to‘g‘risidagi qarori yoki sudning shu to‘g‘ridagi ajrimi qaysi shaxs xususida chiqarilgan bo‘lsa, o‘sha shaxsga nisbatan **majburiydir**.
 
 Guvohlantirishdan bosh tortayotgan shaxslar majburiy keltirilishi va guvohlantirilishi mumkin.
+
+> Izoh (qonun matni emas): Qaror shaxs uchun majburiy, bajarmasa majburiy keltiriladi. Eslab qolish: 145 — majburiy.
 
 ## 146-modda. Guvohlantirishni o‘tkazish tartibi
 
@@ -43,19 +51,23 @@ Shaxsni yechintirib yalang‘ochlash, shuningdek uning badanidagi tirnalgan, shi
 
 Shaxsni yechintirib yalang‘ochlash yoki uning badanidagi tirnalgan, shilingan, qontalash joylarni aniqlash bilan bog‘liq bo‘lgan, shuningdek ushbu Kodeks 142-moddasining ikkinchi bandida nazarda tutilgan guvohlantirish surishtiruvchi, tergovchi yoki sudning topshirig‘iga binoan shifokor yoxud boshqa mutaxassis tibbiy xodim tomonidan o‘tkaziladi.
 
+> Izoh (qonun matni emas): Yalang‘ochlash kerak bo‘lsa, shu jinsdagi shaxslar yoki shifokor bajaradi, sha’n kamsitilmaydi. Eslab qolish: 146 — o‘z jinsi.
+
 ## 147-modda. Guvohlantirish bayonnomasi
 
 Guvohlantirish o‘tkazilganligi haqida ushbu Kodeksning 90 — 92-moddalarida nazarda tutilgan qoidalarga muvofiq surishtiruvchi yoki tergovchi bayonnoma tuzadi, sud esa guvohlantirish jarayoni va natijalarini sud majlisi bayonnomasida qayd etadi. Bayonnomada guvohlantirish o‘tkazgan shaxsning hamma harakatlari va guvohlantirish davomida aniqlangan barcha izlar, xususiyatlar va belgilar qayd etilgan bo‘lishi lozim.
 
 Guvohlantirish shifokor yoki boshqa mutaxassis tomonidan o‘tkazilgan bo‘lsa, u bayonnoma tuzadi va imzolaydi, guvohlantirilgan shaxs va xolislar ham imzolaganidan so‘ng bayonnomani tegishincha surishtiruvchi, tergovchi yoki sudga taqdim etadi.
 
+> Izoh (qonun matni emas): Guvohlantirish haqida bayonnoma tuziladi. Eslab qolish: 147 — bayonnoma.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 142 | Guvohlantirish uchun asoslar |
-| 143 | Guvohlantiriladigan shaxslar |
-| 144 | Guvohlantirishni o‘tkazish to‘g‘risidagi qaror yoki ajrim |
-| 145 | Guvohlantirish haqidagi qarorning yoki ajrimning majburiyligi |
-| 146 | Guvohlantirishni o‘tkazish tartibi |
-| 147 | Guvohlantirish bayonnomasi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 142 | Guvohlantirish uchun asoslar | 142 — tandagi iz |
+| 143 | Guvohlantiriladigan shaxslar | 143 — kimlar |
+| 144 | Guvohlantirishni o‘tkazish to‘g‘risidagi qaror yoki ajrim | 144 — qaror |
+| 145 | Guvohlantirish haqidagi qarorning yoki ajrimning majburiyligi | 145 — majburiy |
+| 146 | Guvohlantirishni o‘tkazish tartibi | 146 — o‘z jinsi |
+| 147 | Guvohlantirish bayonnomasi | 147 — bayonnoma |

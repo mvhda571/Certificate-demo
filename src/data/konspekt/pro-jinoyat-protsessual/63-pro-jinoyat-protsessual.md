@@ -15,6 +15,8 @@ slug: "pro-jinoyat-protsessual-63"
 
 Sud hukmni O‘zbekiston Respublikasi nomidan chiqaradi.
 
+> Izoh (qonun matni emas): Hukm O‘zbekiston Respublikasi nomidan chiqariladi. Eslab qolish: 454 — davlat nomidan.
+
 ## 455-modda. Hukmning qonuniy, asosli va adolatli bo‘lishi
 
 Hukm qonuniy, asosli va adolatli bo‘lishi **shart**.
@@ -29,13 +31,15 @@ Sud hukmni faqat sud muhokamasida tekshirilgan dalillar bilan asoslaydi.
 
 Sudning hukmda ifodalangan barcha xulosalari asoslantirilgan bo‘lishi lozim.
 
-> Izoh (qonun matni emas): Hukm qonuniy, asosli, adolatli. Eslab qolish: Q-A-A.
+> Izoh (qonun matni emas): Hukm qonuniy, asosli va adolatli bo‘lishi shart. Eslab qolish: Qonuniy – asosli – adolatli.
 
 ## 456-modda. Sudyalar maslahatlashuvining sir tutilishi
 
 Sudya hukmni alohida xonada, sud esa maslahatxonada chiqaradi. Bunday paytda mazkur xonada faqat sudyaning o‘zi yoki ushbu ish bo‘yicha sud tarkibiga kirgan sudyalar hozir bo‘lishlari mumkin. Boshqa shaxslarning hozir bo‘lishlariga **yo‘l qo‘yilmaydi**.
 
 Kech kirishi bilan, zarurat bo‘lgan taqdirda esa, kun davomida ham sud maslahatni to‘xtatishga **haqlidir**. Maslahatlashuv dam olish kuni va bayram kunida ham to‘xtatiladi. Sudyalar maslahatlashuv vaqtida aytilgan mulohazalarni oshkor qilishga **haqli emas**.
+
+> Izoh (qonun matni emas): Maslahatxonada faqat sudya yoki sud tarkibi bo‘ladi, fikrlar sir tutiladi. Eslab qolish: 456 — maslahat siri.
 
 ## 457-modda. Hukm chiqarish vaqtida sud hal qiladigan masalalar
 
@@ -83,15 +87,21 @@ Ushbu moddaning 15-bandida nazarda tutilgan tibbiy yo‘sindagi majburlov choral
 
 Sud muhokamasi jarayonida ushbu Kodeks 533-moddasining birinchi qismi 1 — 4-bandlarida nazarda tutilgan holatlardan birortasi aniqlanib qolsa, sud hukmning ijrosini qonunda belgilangan tartibda kechiktirish masalasini muhokama qilishi **shart**.
 
+> Izoh (qonun matni emas): Sud ketma-ket hal qiladi: qilmish bo‘lganmi, jinoyatmi, kim qilgan, aybi, holatlar, jazo, da’vo va boshqalar. Eslab qolish: Bo‘lganmi → jinoyatmi → u qilganmi → jazo.
+
 ## 458-modda. Sudlanuvchining ruhiy holati buzilganligi va aqli norasoligi masalasini muhokama qilish
 
 Surishtiruv, dastlabki tergov yoki sud muhokamasi vaqtida sudlanuvchining ruhiy holati buzilganligi va aqli norasoligi haqidagi masala yuzaga kelgan hollarda sud hukm chiqarish chog‘ida bu masalani yana bir bor muhokama qilishi **shart**. Sud sudlanuvchi ijtimoiy xavfli qilmishni sodir etish vaqtida aqli norasolik holatda bo‘lgan yoki uni sodir etganidan keyin o‘z harakatlarining ahamiyatini anglay olmaydigan yoki ularni boshqara olmaydigan darajada ruhiy holatining buzilishi yuzaga kelgan deb topgan taqdirda, ushbu Kodeksning 577-moddasida nazarda tutilgan ajrimni chiqaradi.
+
+> Izoh (qonun matni emas): Aqli norasolik savoli chiqqan bo‘lsa, sud uni hukm oldidan yana ko‘radi. Eslab qolish: 458 — aqli rasomi.
 
 ## 459-modda. Shartli hukm qilingan shaxs ustidan kuzatuv olib borish masalasini muhokama qilish
 
 Shartli hukm qo‘llanilganda sud shartli hukm qilingan shaxs ustidan kuzatuv olib borishni kimga yuklatish lozimligini hal qiladi.
 
 Shartli hukm qilish to‘g‘risida jamoat birlashmasi yoki jamoaning iltimosnomasi bo‘lsa, sud shartli hukm qilingan shaxsning xulq-atvorini kuzatish uchun uni shu birlashma yoki jamoaga topshirishi mumkin.
+
+> Izoh (qonun matni emas): Shartli hukmda sud kuzatuvni kimga topshirishni hal qiladi. Eslab qolish: 459 — kim kuzatadi.
 
 ## 460-modda. Sudyalarning maslahatlashuv tartibi
 
@@ -103,13 +113,19 @@ Birinchi navbatda sudlanuvchining manfaatiga to‘laroq mos keladigan fikr ovozg
 
 Ishni sudya ko‘rayotgan bo‘lsa, ushbu Kodeksning 457 — 459-moddalarida ko‘rsatilgan masalalarni yakka o‘zi hal qiladi.
 
+> Izoh (qonun matni emas): Sudyalar har savolda ovoz beradi, betaraf qolib bo‘lmaydi. Ko‘pchilik hal qiladi, raislik qiluvchi oxirida ovoz beradi. Eslab qolish: 460 — rais oxirida.
+
 ## 461-modda. Sud tergovini yana davom ettirish
 
 Ushbu Kodeksning 457 — 459-moddalarida ko‘rsatilgan masalalarni alohida xonada (maslahatxonada) muhokama qilish vaqtida sud ish uchun ahamiyati bo‘lgan biror holat qo‘shimcha ravishda aniqlanishi kerak deb topsa, hukm chiqarmay, sud tergovini yana davom ettirish to‘g‘risida ajrim chiqaradi. Sud tergovi tamom bo‘lganidan keyin sud yana taraflarning muzokarasini boshlaydi va sudlanuvchining oxirgi so‘zini eshitadi.
 
+> Izoh (qonun matni emas): Maslahatda qo‘shimcha holat kerak bo‘lsa, sud tergovi davom ettiriladi. Eslab qolish: 461 — zalga qaytamiz.
+
 ## 462-modda. Hukm turlari
 
 Sud ayblov yoki oqlov hukmi chiqarishi mumkin. Sudlanuvchiga nisbatan qanday turda hukm chiqarish masalasini hal qilish vaqtida sud ushbu Kodeksning 23-moddasida nazarda tutilgan aybsizlik prezumpsiyasi prinsipi talablariga amal qilishi **shart**.
+
+> Izoh (qonun matni emas): Hukm ikki xil: ayblov yoki oqlov. Eslab qolish: 462 — ayblov yoki oqlov.
 
 ## 463-modda. Ayblov hukmi chiqarish asoslari
 
@@ -135,7 +151,7 @@ Sud quyidagi hollarda jazo tayinlamasdan ayblov hukmini chiqaradi, basharti:
 
 6) O‘zbekiston Respublikasi Jinoyat kodeksining 71-moddasiga muvofiq shaxsni o‘z qilmishiga amalda pushaymon bo‘lganligi tufayli jazodan ozod qilish uchun asoslar mavjud bo‘lsa.
 
-> Izoh (qonun matni emas): Ayblov hukmi taxminga asoslanmaydi. Eslab qolish: 463 ayblov, 464 oqlov.
+> Izoh (qonun matni emas): Ayblov hukmi taxminga emas, sudda isbotlangan aybga asoslanadi. Eslab qolish: 463 — taxmin yetmaydi.
 
 ## 464-modda. Oqlov hukmini chiqarish asoslari
 
@@ -149,7 +165,7 @@ Oqlov hukmi quyidagi hollarda chiqariladi, basharti:
 
 Jinoyat boshqa shaxs tomonidan sodir etilganligi aniqlansa, shuningdek sudlanuvchiga qo‘yilgan ayblov ish holatlari batafsil tekshirilgandan keyin ishonarli tarzda o‘z tasdig‘ini topmasa, sud ushbu modda birinchi qismining 3-bandida nazarda tutilgan asosga ko‘ra sudlanuvchini oqlaydi.
 
-> Izoh (qonun matni emas): Oqlov hukmi asoslari. Eslab qolish: 463 ayblov, 464 oqlov.
+> Izoh (qonun matni emas): Oqlov hukmi: jinoyat hodisasi yo‘q, tarkibi yo‘q yoki shaxs aloqador emas. Eslab qolish: 464 = 83.
 
 ## 465-modda. Hukmni tuzish
 
@@ -157,19 +173,21 @@ Ushbu Kodeksning 457 — 459-moddalarida nazarda tutilgan masalalar hal etilgani
 
 Hukm uni chiqarishda qatnashgan sudyalardan biri yoki hukmni yakka o‘zi chiqargan sudya tomonidan qo‘lda yoki texnik vositalardan foydalangan holda yozilishi lozim. Hukmga kiritilgan tuzatishlar hukm e’lon qilinishidan oldin izohlanishi va sudyaning (sudyalarning) imzosi bilan tasdiqlanishi lozim.
 
+> Izoh (qonun matni emas): Hukm ish ko‘rilgan tilda, aniq yoziladi: kirish, tavsif va qaror qismlari. Eslab qolish: 465 — uch qism.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 454 | Hukm chiqarish |  |
-| 455 | Hukm qonuniy, asosli, adolatli | Q-A-A |
-| 456 | Sudyalar maslahatlashuvining sir tutilishi |  |
-| 457 | Hukm chiqarish vaqtida sud hal qiladigan masalalar |  |
-| 458 | Sudlanuvchining ruhiy holati buzilganligi va aqli norasoligi masalasini muhokama qilish |  |
-| 459 | Shartli hukm qilingan shaxs ustidan kuzatuv olib borish masalasini muhokama qilish |  |
-| 460 | Sudyalarning maslahatlashuv tartibi |  |
-| 461 | Sud tergovini yana davom ettirish |  |
-| 462 | Hukm turlari |  |
-| 463 | Ayblov hukmi taxminga asoslanmaydi | 463 ayblov, 464 oqlov |
-| 464 | Oqlov hukmi asoslari | 463 ayblov, 464 oqlov |
-| 465 | Hukmni tuzish |  |
+| 454 | Hukm chiqarish | 454 — davlat nomidan |
+| 455 | Hukmning qonuniy, asosli va adolatli bo‘lishi | Qonuniy – asosli – adolatli |
+| 456 | Sudyalar maslahatlashuvining sir tutilishi | 456 — maslahat siri |
+| 457 | Hukm chiqarish vaqtida sud hal qiladigan masalalar | Bo‘lganmi → jinoyatmi → u qilganmi → jazo |
+| 458 | Sudlanuvchining ruhiy holati buzilganligi va aqli norasoligi masalasini muhokama qilish | 458 — aqli rasomi |
+| 459 | Shartli hukm qilingan shaxs ustidan kuzatuv olib borish masalasini muhokama qilish | 459 — kim kuzatadi |
+| 460 | Sudyalarning maslahatlashuv tartibi | 460 — rais oxirida |
+| 461 | Sud tergovini yana davom ettirish | 461 — zalga qaytamiz |
+| 462 | Hukm turlari | 462 — ayblov yoki oqlov |
+| 463 | Ayblov hukmi chiqarish asoslari | 463 — taxmin yetmaydi |
+| 464 | Oqlov hukmini chiqarish asoslari | 464 = 83 |
+| 465 | Hukmni tuzish | 465 — uch qism |

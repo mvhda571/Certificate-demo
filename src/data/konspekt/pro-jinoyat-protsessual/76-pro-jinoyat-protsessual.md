@@ -27,6 +27,8 @@ Hukmning jarima solish, fuqaroviy da’voni qanoatlantirish yoki keltirilgan ziy
 
 O‘ta xavfli retsidivistlarga va o‘ta og‘ir jinoyat sodir etgan shaxslarga nisbatan hukmning ijrosini kechiktirish **mumkin emas**.
 
+> Izoh (qonun matni emas): Ijro kechiktiriladi: og‘ir kasallik — tuzalguncha, homiladorlik — 1 yilgacha, bolasi 3 yoshgacha, ofat — 3 oygacha. Eslab qolish: Tuzalguncha – 1 yil – 3 yosh – 3 oy.
+
 ## 534-modda. Kasalligi tufayli jazoni o‘tashdan ozod qilish tartibi
 
 Mahkum jazoni o‘tayotgan vaqtida jazoni o‘tashga monelik qiladigan ruhiy holatining surunkali buzilishi yuzaga kelgan yoki boshqa og‘ir kasallikka duchor bo‘lgan taqdirda sudya jazoning ijro qilinishiga mutasaddi organning taqdimnomasiga binoan, maxsus tibbiy komissiyaning xulosasiga asosan mahkumni o‘talmay qolgan jazoni o‘tashdan ozod qilish to‘g‘risida ajrim chiqarishga **haqlidir**.
@@ -39,9 +41,13 @@ Ruhiy holatining buzilishi yuzaga kelgan shaxslardan tashqari, og‘ir kasallikk
 
 Mahkumni o‘talmay qolgan jazodan kasalligi tufayli ozod qilganda sudya uni faqat asosiy jazodan emas, balki qo‘shimcha jazo chorasidan ham ozod qilishga **haqli**, bu ajrimda ko‘rsatilishi lozim.
 
+> Izoh (qonun matni emas): Jazo o‘tayotib og‘ir kasal bo‘lgan mahkumni sud tibbiy xulosa bilan ozod qilishi mumkin. Eslab qolish: 534 — kasallik uchun.
+
 ## 535-modda. Jazoning shartliligini bekor qilish tartibi
 
 Agar shartli hukm qilingan shaxs sinov muddati davomida sud unga yuklagan majburiyatlarni bajarmasa yoxud jamoat tartibi yoki mehnat intizomini buzganligi uchun unga ma’muriy yoki intizomiy ta’sir chorasi qo‘llanilgan bo‘lsa sud uning xulqi ustidan nazorat olib boruvchi organ taqdimnomasiga binoan Jinoyat kodeksi 72-moddasining oltinchi qismiga muvofiq, jazoning shartliligini bekor qilib, hukmda tayinlangan jazoni ijro etish to‘g‘risida ajrim chiqarishi mumkin.
+
+> Izoh (qonun matni emas): Shartli hukm qilingan majburiyatini bajarmasa, sud shartlilikni bekor qiladi. Eslab qolish: 535 — shart buzildi.
 
 ## 536-modda. Jazodan muddatidan ilgari shartli ozod qilish va jazoni yengilrog‘i bilan almashtirish tartibi
 
@@ -55,13 +61,19 @@ Muayyan huquqdan mahrum etish tarzidagi jazodan ozod qilish jamoat birlashmasi, 
 
 Ushbu masalalar to‘g‘risidagi taqdimnomalar yoki iltimosnomalar ularni rad etish to‘g‘risida qaror chiqqan kundan boshlab kamida **olti oy** o‘tgach, qayta ko‘rib chiqilishi mumkin.
 
+> Izoh (qonun matni emas): Muddatidan ilgari shartli ozod qilish va jazoni yengillatishni sudya taqdimnoma yoki iltimosnoma bilan hal qiladi. Eslab qolish: 536 — erta ozod.
+
 ## 536¹-modda. Mahkumni amnistiya aktiga asosan jazodan ozod qilish tartibi
 
 Mahkumni amnistiya aktiga asosan asosiy va ijro etilmagan qo‘shimcha jazodan to‘liq yoki qisman ozod qilish yoxud jazodan muddatidan ilgari shartli ravishda ozod qilish yoki unga tayinlangan jazoning o‘talmay qolgan qismini yengilroq jazo bilan almashtirish prokurorning iltimosnomasiga binoan mahkumning jazoni o‘tash joyidagi jinoyat ishlari bo‘yicha tuman (shahar) sudining, hududiy harbiy sudning sudyasi tomonidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Mahkum amnistiya bo‘yicha sud orqali ozod qilinadi. Eslab qolish: 536¹ — amnistiya.
+
 ## 536²-modda. Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish tartibi
 
 Jinoyat kodeksining 74¹-moddasida nazarda tutilgan hollarda mahkumga nisbatan ozodlikdan mahrum qilish tarzidagi jazoni o‘tash muddatini qisqartirish jazoni ijro etish muassasasi ma’muriyatining taqdimnomasiga yoxud qonunda belgilangan tartibda mahkumning yoki uning himoyachisining iltimosnomasiga ko‘ra sudya tomonidan amalga oshiriladi.
+
+> Izoh (qonun matni emas): Tuzalish yo‘liga o‘tgan mahkumning jazo muddati qisqartiriladi. Eslab qolish: 536² — qisqartirish.
 
 ## 537-modda. Ozodlikdan mahrum etish jazosiga hukm qilingan shaxslarni saqlash sharoitini jazoni o‘tash vaqtida o‘zgartirish
 
@@ -73,21 +85,31 @@ Qonunchilikda nazarda tutilgan asoslarga muvofiq mahkumni tarbiya koloniyasidan 
 
 **O‘n sakkiz yoshga** to‘lgan mahkumni tarbiya koloniyasidan jazoni ijro etish koloniyasiga o‘tkazish masalasini hal etishda sudya uning tuzalish darajasini hisobga olishi lozim. Mahkum tarbiya koloniyasida jazoni o‘tash muddatini davom ettirish uchun uzog‘i bilan **yigirma bir yoshga** to‘lgunga qadar qoldirilishi mumkin.
 
+> Izoh (qonun matni emas): Mahkumni koloniyaning boshqa turiga yoki turmaga o‘tkazishni sud hal qiladi. Eslab qolish: 537 — koloniya almashdi.
+
 ## 538-modda. Mahkumni tergov hibsxonasida saqlab turish
 
 Boshqa shaxs sodir etgan jinoyat haqidagi ish yuzasidan tergov harakatlari olib borish zarur bo‘lganda jazoni ijro etish muassasasida jazoni o‘tash sharti bilan ozodlikdan mahrum qilishga hukm qilingan mahkum tergov hibsxonasiga Qoraqalpog‘iston Respublikasi prokurorining, viloyatlar va Toshkent shahar prokurorlarining hamda ularga tenglashtirilgan prokurorlarning roziligi bilan — **uch oygacha** muddatga, O‘zbekiston Respublikasi Bosh prokurori yoki uning o‘rinbosarlarining roziligi bilan esa **olti oygacha** muddatga yoki ish sudda ko‘rilishi munosabati bilan — sud ajrimiga ko‘ra ish sudda ko‘rib chiqiladigan vaqtga qadar ushlab turilishi mumkin.
+
+> Izoh (qonun matni emas): Boshqa ish bo‘yicha kerak bo‘lsa, mahkum tergov hibsxonasida vaqtincha qoldiriladi. Eslab qolish: 538 — hibsxonada qoldirish.
 
 ## 539-modda. Jarima solishni, majburiy jamoat ishlarini, axloq tuzatish ishlarini va ozodlikni cheklashni jazoning boshqa turi bilan almashtirish tartibi
 
 Jarima solishni, majburiy jamoat ishlarini, axloq tuzatish ishlarini va ozodlikni cheklashni jazoning boshqa turi bilan almashtirish Jinoyat kodeksining 44, 45¹, 46, 48¹, 82, 82¹, 83 va 84¹-moddalariga muvofiq sudya tomonidan jazoni ijro etuvchi organlarning taqdimnomasiga ko‘ra yoki jamoat birlashmasining yoxud mehnat jamoasining iltimosnomasi bo‘yicha amalga oshiriladi.
 
+> Izoh (qonun matni emas): Jarima, jamoat ishi, axloq tuzatish va ozodlikni cheklash bajarilmasa, boshqa jazoga almashtiriladi. Eslab qolish: 539 — bajarmasa almashadi.
+
 ## 539¹-modda. Hukmlar, ajrimlar va qarorlarni ijro etishda fuqaroviy da’vo hamda boshqa mulkiy undiruvlarga oid qismi bo‘yicha yuzaga keladigan masalalarni hal etish
 
 Hukmlar, ajrimlar va qarorlarni ijro etishda fuqaroviy da’vo hamda boshqa mulkiy undiruvlarga oid qismi bo‘yicha yuzaga keladigan masalalar fuqarolik protsessual qonunchiligida hamda sud hujjatlari va boshqa organlar hujjatlarini ijro etish to‘g‘risidagi qonunchilikda belgilangan tartibda hal etiladi.
 
+> Izoh (qonun matni emas): Ijrodagi pul undirish masalalari fuqarolik protsessual va ijro qonunlari bilan hal qilinadi. Eslab qolish: 539¹ — pul masalasi.
+
 ## 540-modda. Ijro qilinmagan boshqa hukmlar mavjud bo‘lgan taqdirda hukmni ijro etish tartibi
 
 Mahkumga nisbatan ijro etilmagan bir necha hukm mavjud bo‘lib, keyingi hukmni chiqargan sud bundan bexabar bo‘lsa, hukm ijro etilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudi hukm qilingan shaxsga Jinoyat kodeksining 60-moddasiga amal qilib, mazkur hukmlarning hammasida belgilangan jazolarni qo‘llash to‘g‘risida ajrim chiqaradi.
+
+> Izoh (qonun matni emas): Bir necha hukm ijro etilmagan bo‘lsa, sud ularni birlashtirib, yakuniy jazo belgilaydi. Eslab qolish: 540 — hukmlarni qo‘sh.
 
 ## 541-modda. Hukm, ajrim va qarorning ijrosiga taalluqli masalalarni hal qiluvchi sudlar
 
@@ -96,6 +118,8 @@ Birinchi va ikkinchi guruh nogironi bo‘lib qolgan shaxslarni ozodlikdan mahrum
 Mahkumni kasalligi yoki nogironligi sababli jazoni o‘tashdan ozod qilish to‘g‘risidagi, jazoni o‘tashdan muddatidan ilgari shartli ozod qilish to‘g‘risidagi, jazoning o‘talmagan qismini yengilroq jazo bilan almashtirish to‘g‘risidagi, jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish to‘g‘risidagi, jazoning shartliligini bekor qilish to‘g‘risidagi, bir jazoni ijro etish koloniyasidan yoki tarbiya koloniyasidan boshqa turdagi koloniyaga, jazoni ijro etish koloniyasidan turmaga va turmadan jazoni ijro etish koloniyasiga o‘tkazish haqidagi masalalarni mahkum jazoni o‘tab turgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudining sudyasi hal qiladi.
 
 Ozodlikdan mahrum etishga shartli ravishda hukm qilinganda sinov muddatini qisqartirish yoki shartli hukmni bekor qilib, mahkumni hukmda belgilangan jazoni o‘tash uchun jo‘natish haqidagi, hukmning ijro etilishi kechiktirilgan mahkumni jazodan ozod etish, shuningdek hukmning ijrosini kechiktirishni bekor qilish va mahkumni ozodlikdan mahrum etishni o‘tash uchun yuborish to‘g‘risidagi, sudlanganlikni olib tashlash haqidagi masalalar shu mahkumning istiqomat joyidagi jinoyat ishlari bo‘yicha tuman (shahar) sudi sudyasi tomonidan hal qilinadi.
+
+> Izoh (qonun matni emas): Ijro masalalarini qaysi sud hal qilishi ro‘yxatda. Eslab qolish: 541 — qaysi sud, 542 — qanday.
 
 ## 542-modda. Hukmni, ajrimni va qarorni ijro etish bilan bog‘liq masalalarni hal qilish tartibi
 
@@ -115,9 +139,13 @@ Boshqa mahkumlarga tarbiyaviy ta’sir ko‘rsatish maqsadida muddatidan ilgari 
 
 Ishni ko‘rish taqdimnoma yoki iltimosnomani o‘qib eshittirishdan boshlanadi, keyin sudya taqdim etilgan materiallarni tekshiradi va sud majlisida hozir bo‘lgan shaxslarning fikrlarini eshitadi. Oxirida mahkum yoki uning himoyachisiga so‘z beriladi. So‘ngra sudya ajrim chiqarish uchun alohida xonaga kiradi.
 
+> Izoh (qonun matni emas): Ijro masalasini sudya prokuror va mahkum ishtirokida ko‘radi. Eslab qolish: 541 — qaysi sud, 542 — qanday.
+
 ## 543-modda. Sinov muddati to‘g‘risidagi masalani ko‘rib chiqish
 
 Sudya shartli hukm qilingan shaxsning sinov muddatini qisqartirish bilan bog‘liq bo‘lgan masalalarni ko‘rib chiqayotganida sud majlisiga ana shu shaxslarning xulq-atvori ustidan nazorat olib boruvchi organlarning, shuningdek mahkumni kuzatib turuvchi va u bilan tarbiyaviy ish olib boruvchi jamoat birlashmasi yoki jamoaning vakillari taklif etiladi.
+
+> Izoh (qonun matni emas): Shartli hukmdagi sinov muddatini qisqartirish nazorat organi vakili bilan ko‘riladi. Eslab qolish: 543 — sinov muddati.
 
 ## 544-modda. Sudlanganlikni olib tashlash to‘g‘risidagi masalani ko‘rib chiqish
 
@@ -129,6 +157,8 @@ Sudlanganlikni olib tashlash to‘g‘risidagi masalani ko‘rib chiqish taqdim 
 
 Sudlanganlikni olib tashlash rad etilsa, sudyaga bu masalaga doir qayta iltimosnoma ajrim chiqqan kundan boshlab kamida **bir yil** o‘tganidan keyin kiritilishi mumkin.
 
+> Izoh (qonun matni emas): Sudlanganlikni olib tashlashni sudya shaxsning ishtirokida ko‘radi. Eslab qolish: 544 — sudlanganlik o‘chadi.
+
 ## 545-modda. Axloq tuzatish ishlari o‘talgan vaqtni mahkumning umumiy mehnat stajiga qo‘shish to‘g‘risidagi iltimosnomalarni ko‘rib chiqish
 
 Axloq tuzatish ishlari o‘talgan vaqtni mahkumning umumiy mehnat stajiga qo‘shish to‘g‘risidagi masala jamoat birlashmasi yoki jamoa iltimosnomasi bo‘yicha, jazoni o‘tab chiqqan shaxs mehnatga qobiliyatsiz bo‘lgan taqdirda esa, uning iltimosnomasi bo‘yicha ham mazkur shaxs turgan joydagi tuman (shahar) sudining sudyasi tomonidan ko‘rib chiqiladi.
@@ -138,6 +168,8 @@ Axloq tuzatish ishlari o‘talgan vaqtni mahkumning umumiy mehnat stajiga qo‘s
 Axloq tuzatish ishlari o‘talgan vaqtni mahkumning umumiy mehnat stajiga qo‘shish to‘g‘risidagi masalani ko‘rib chiqish mavjud materiallarni o‘qib eshittirish bilan boshlanadi, so‘ng sudya chaqirilgan shaxslarni tinglaydi, mahkumning axloq tuzatish ishlarini o‘tash vaqtida halol mehnat qilganligi va namunali xulqidan dalolat beruvchi ma’lumotlarni aniqlab oladi.
 
 Axloq tuzatish ishlari o‘talgan vaqtni mahkumning umumiy mehnat stajiga qo‘shish to‘g‘risidagi iltimosnoma yuzasidan sudya chiqargan ajrim ustidan yuqori sudga shikoyat berish va protest bildirish mumkin.
+
+> Izoh (qonun matni emas): Axloq tuzatish ishlari vaqtini mehnat stajiga qo‘shishni tuman sudi hal qiladi. Eslab qolish: 545 — staj.
 
 ## 546-modda. Xizmat bo‘yicha cheklash, intizomiy qismda saqlash vaqtini hisobga kiritish to‘g‘risidagi iltimosnomalarni ko‘rib chiqish
 
@@ -149,6 +181,8 @@ Xizmat bo‘yicha cheklash yoki intizomiy qismda saqlash vaqtini harbiy xizmat m
 
 Xizmat bo‘yicha cheklash yoki intizomiy qismda saqlash vaqtini harbiy xizmat muddati hisobiga kiritish to‘g‘risidagi iltimosnoma yuzasidan hududiy harbiy sudning sudyasi chiqargan ajrim ustidan umumiy tartibda shikoyat berilishi va protest bildirilishi mumkin.
 
+> Izoh (qonun matni emas): Harbiyning cheklov yoki intizomiy qism vaqtini xizmatga qo‘shishni harbiy sud hal qiladi. Eslab qolish: 546 — harbiy staj.
+
 ## 546¹-modda. Sudning hukmini, ajrimini va qarorini ijro etish chog‘ida yuzaga kelgan masalalarni hal qilish to‘g‘risidagi ajrim ustidan xususiy shikoyat berish va xususiy protest bildirish
 
 Sudning hukmini, ajrimini va qarorlarini ijro etish chog‘ida yuzaga kelgan masalalarni hal qilish to‘g‘risidagi ajrim sud tomonidan o‘qib eshittirilgan paytdan e’tiboran qonuniy kuchga kiradi.
@@ -157,25 +191,27 @@ Sudning ajrimi ustidan ushbu Kodeksning 499-moddasida ko‘rsatilgan shaxslar to
 
 Kassatsiya instansiyasining sud hukmini, ajrimini va qarorini ijro etish chog‘ida yuzaga kelgan masalalarni hal qilish to‘g‘risidagi ajrimi ustidan ushbu Kodeksning 511 va 512-moddalarida ko‘rsatilgan shaxslar tomonidan taftish tartibida xususiy shikoyat berilishi yoki xususiy protest bildirilishi mumkin.
 
+> Izoh (qonun matni emas): Ijro ajrimi o‘qilganda kuchga kiradi, ustidan xususiy shikoyat beriladi. Eslab qolish: 546¹ — shikoyat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 533 | Hukmning ijrosini kechiktirish |
-| 534 | Kasalligi tufayli jazoni o‘tashdan ozod qilish tartibi |
-| 535 | Jazoning shartliligini bekor qilish tartibi |
-| 536 | Jazodan muddatidan ilgari shartli ozod qilish va jazoni yengilrog‘i bilan almashtirish tartibi |
-| 536¹ | Mahkumni amnistiya aktiga asosan jazodan ozod qilish tartibi |
-| 536² | Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish tartibi |
-| 537 | Ozodlikdan mahrum etish jazosiga hukm qilingan shaxslarni saqlash sharoitini jazoni o‘tash vaqtida o‘zgartirish |
-| 538 | Mahkumni tergov hibsxonasida saqlab turish |
-| 539 | Jarima solishni, majburiy jamoat ishlarini, axloq tuzatish ishlarini va ozodlikni cheklashni jazoning boshqa turi bilan almashtirish tartibi |
-| 539¹ | Hukmlar, ajrimlar va qarorlarni ijro etishda fuqaroviy da’vo hamda boshqa mulkiy undiruvlarga oid qismi bo‘yicha yuzaga keladigan masalalarni hal etish |
-| 540 | Ijro qilinmagan boshqa hukmlar mavjud bo‘lgan taqdirda hukmni ijro etish tartibi |
-| 541 | Hukm, ajrim va qarorning ijrosiga taalluqli masalalarni hal qiluvchi sudlar |
-| 542 | Hukmni, ajrimni va qarorni ijro etish bilan bog‘liq masalalarni hal qilish tartibi |
-| 543 | Sinov muddati to‘g‘risidagi masalani ko‘rib chiqish |
-| 544 | Sudlanganlikni olib tashlash to‘g‘risidagi masalani ko‘rib chiqish |
-| 545 | Axloq tuzatish ishlari o‘talgan vaqtni mahkumning umumiy mehnat stajiga qo‘shish to‘g‘risidagi iltimosnomalarni ko‘rib chiqish |
-| 546 | Xizmat bo‘yicha cheklash, intizomiy qismda saqlash vaqtini hisobga kiritish to‘g‘risidagi iltimosnomalarni ko‘rib chiqish |
-| 546¹ | Sudning hukmini, ajrimini va qarorini ijro etish chog‘ida yuzaga kelgan masalalarni hal qilish to‘g‘risidagi ajrim ustidan xususiy shikoyat berish va xususiy protest bildirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 533 | Hukmning ijrosini kechiktirish | Tuzalguncha – 1 yil – 3 yosh – 3 oy |
+| 534 | Kasalligi tufayli jazoni o‘tashdan ozod qilish tartibi | 534 — kasallik uchun |
+| 535 | Jazoning shartliligini bekor qilish tartibi | 535 — shart buzildi |
+| 536 | Jazodan muddatidan ilgari shartli ozod qilish va jazoni yengilrog‘i bilan almashtirish tartibi | 536 — erta ozod |
+| 536¹ | Mahkumni amnistiya aktiga asosan jazodan ozod qilish tartibi | 536¹ — amnistiya |
+| 536² | Jazoni o‘tash muddatini shaxs tuzalish yo‘liga o‘tganligi munosabati bilan qisqartirish tartibi | 536² — qisqartirish |
+| 537 | Ozodlikdan mahrum etish jazosiga hukm qilingan shaxslarni saqlash sharoitini jazoni o‘tash vaqtida o‘zgartirish | 537 — koloniya almashdi |
+| 538 | Mahkumni tergov hibsxonasida saqlab turish | 538 — hibsxonada qoldirish |
+| 539 | Jarima solishni, majburiy jamoat ishlarini, axloq tuzatish ishlarini va ozodlikni cheklashni jazoning boshqa turi bilan almashtirish tartibi | 539 — bajarmasa almashadi |
+| 539¹ | Hukmlar, ajrimlar va qarorlarni ijro etishda fuqaroviy da’vo hamda boshqa mulkiy undiruvlarga oid qismi bo‘yicha yuzaga keladigan masalalarni hal etish | 539¹ — pul masalasi |
+| 540 | Ijro qilinmagan boshqa hukmlar mavjud bo‘lgan taqdirda hukmni ijro etish tartibi | 540 — hukmlarni qo‘sh |
+| 541 | Hukm, ajrim va qarorning ijrosiga taalluqli masalalarni hal qiluvchi sudlar | 541 — qaysi sud, 542 — qanday |
+| 542 | Hukmni, ajrimni va qarorni ijro etish bilan bog‘liq masalalarni hal qilish tartibi | 541 — qaysi sud, 542 — qanday |
+| 543 | Sinov muddati to‘g‘risidagi masalani ko‘rib chiqish | 543 — sinov muddati |
+| 544 | Sudlanganlikni olib tashlash to‘g‘risidagi masalani ko‘rib chiqish | 544 — sudlanganlik o‘chadi |
+| 545 | Axloq tuzatish ishlari o‘talgan vaqtni mahkumning umumiy mehnat stajiga qo‘shish to‘g‘risidagi iltimosnomalarni ko‘rib chiqish | 545 — staj |
+| 546 | Xizmat bo‘yicha cheklash, intizomiy qismda saqlash vaqtini hisobga kiritish to‘g‘risidagi iltimosnomalarni ko‘rib chiqish | 546 — harbiy staj |
+| 546¹ | Sudning hukmini, ajrimini va qarorini ijro etish chog‘ida yuzaga kelgan masalalarni hal qilish to‘g‘risidagi ajrim ustidan xususiy shikoyat berish va xususiy protest bildirish | 546¹ — shikoyat |

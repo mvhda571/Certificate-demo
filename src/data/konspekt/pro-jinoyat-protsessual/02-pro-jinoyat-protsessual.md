@@ -17,13 +17,13 @@ Sudya, prokuror, tergovchi, surishtiruvchi, himoyachi, shuningdek jinoyat ishini
 
 Qonunlarni aniq bajarishdan va ularga rioya qilishdan har qanday chekinish, qanday sabablarga ko‘ra yuz berganidan qat’i nazar, jinoyat protsessida qonuniylikni buzish hisoblanadi va belgilangan javobgarlikka sabab bo‘ladi.
 
-> Izoh (qonun matni emas): Qonuniylik. Eslab qolish: 11 dan prinsiplar boshlanadi.
+> Izoh (qonun matni emas): Hamma ishtirokchi Konstitutsiya va qonunga aniq rioya qiladi. Eslab qolish: 11 — qonuniylik.
 
 ## 12-modda. Odil sudlovning faqat sud tomonidan amalga oshirilishi
 
 O‘zbekiston Respublikasining Konstitutsiyasiga muvofiq jinoyat ishlari bo‘yicha odil sudlovni faqat sud amalga oshiradi.
 
-> Izoh (qonun matni emas): Odil sudlov faqat sudda. Eslab qolish: 12 — faqat sud.
+> Izoh (qonun matni emas): Jinoyat ishlari bo‘yicha odil sudlovni faqat sud amalga oshiradi. Eslab qolish: Hukmni faqat sud chiqaradi.
 
 ## 13-modda. Jinoyat ishlarini hay’atda va yakka tartibda ko‘rib chiqish
 
@@ -37,7 +37,7 @@ Odil sudlovni amalga oshirishda xalq maslahatchilari sudyaning barcha huquqlarid
 
 Tegishli sud hay’atlarida apellyatsiya, kassatsiya va taftish tartibida ishlarni ko‘rish **uch nafar** sudyadan iborat tarkibda amalga oshiriladi. O‘zbekiston Respublikasi Oliy sudining hukmlari ustidan apellyatsiya, kassatsiya yoki taftish tartibida berilgan shikoyatlar (protestlar) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida **besh nafar** sudyadan iborat tarkibda ko‘rib chiqiladi. O‘zbekiston Respublikasi Oliy sudining Rayosatida — Rayosat a’zolarining ko‘pchiligi hozir bo‘lgan taqdirda ko‘riladi.
 
-> Izoh (qonun matni emas): Hay’at: 1 sudya va 2 xalq maslahatchisi; Oliy sudda 3 sudya. Eslab qolish: 1 + 2, Oliy sudda 3.
+> Izoh (qonun matni emas): Ish hay’atda, ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir bo‘lmagan va og‘ir jinoyatlar ishi yakka sudyada ko‘riladi. Eslab qolish: O‘ta og‘ir — hay’at.
 
 ## 14-modda. Sudyalarning mustaqilligi va ularning faqat qonunga bo‘ysunishi
 
@@ -45,7 +45,7 @@ Odil sudlovni amalga oshirishda sudyalar va xalq maslahatchilari mustaqildirlar 
 
 Sudyalar va xalq maslahatchilarining odil sudlovni amalga oshirish borasidagi faoliyatiga biron-bir tarzda aralashishga **yo‘l qo‘yilmaydi** va bunday aralashuv qonunga muvofiq javobgarlikka sabab bo‘ladi.
 
-> Izoh (qonun matni emas): Sudya mustaqil. Eslab qolish: 14 — mustaqil.
+> Izoh (qonun matni emas): Sudya mustaqil, faqat qonunga bo‘ysunadi. Eslab qolish: 14 — mustaqil sudya.
 
 ## 15-modda. Jinoyat ishini qo‘zg‘atishning muqarrarligi
 
@@ -53,13 +53,15 @@ Prokuror, tergovchi va surishtiruvchi jinoyat alomatlari topilgan har bir holda,
 
 Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan jinoyat ishlarini yuritishning o‘ziga xos xususiyatlari ushbu Kodeks bilan belgilanadi.
 
+> Izoh (qonun matni emas): Jinoyat alomati topilsa, ish qo‘zg‘atilishi va aybdor aniqlanishi shart. Eslab qolish: 15 — muqarrar.
+
 ## 16-modda. Odil sudlovni fuqarolarning qonun va sud oldida tengligi asosida amalga oshirish
 
 Jinoyat ishlari bo‘yicha odil sudlov fuqarolarning, jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeyidan qat’i nazar, qonun va sud oldida tengligi asosida amalga oshiriladi.
 
 Hech kimga qonunda nazarda tutilgan hollardan tashqari imtiyoz berilishiga **yo‘l qo‘yilmaydi**.
 
-> Izoh (qonun matni emas): Qonun va sud oldida tenglik. Eslab qolish: 16 — teng.
+> Izoh (qonun matni emas): Qonun va sud oldida hamma teng. Eslab qolish: 16 — teng.
 
 ## 17-modda. Shaxsning sha’ni va qadr-qimmatini hurmat qilish
 
@@ -69,7 +71,7 @@ Sudya, prokuror, tergovchi va surishtiruvchi ishda qatnashayotgan shaxslarning s
 
 Inson sha’ni va qadr-qimmatini kamsitadigan, uning shaxsiy hayotiga taalluqli ma’lumotlar tarqalib ketishiga olib keladigan, sog‘lig‘ini xavf ostiga qo‘yadigan, asossiz ravishda unga jismoniy va ma’naviy azob-uqubat yetkazadigan harakatlar qilish yoki qarorlar chiqarish **taqiqlanadi**.
 
-> Izoh (qonun matni emas): Sha’n va qadr, qiynoq taqiqi. Eslab qolish: 17 — qadr.
+> Izoh (qonun matni emas): Ishtirokchining sha’ni hurmat qilinadi, qiynoq va shafqatsizlik taqiqlanadi. Eslab qolish: 17 — qiynoq yo‘q.
 
 ## 18-modda. Fuqarolarning huquq va erkinliklarini muhofaza qilish
 
@@ -84,6 +86,8 @@ Fuqarolarning shaxsiy hayoti, ularning turar joylari daxlsizligi, o‘zaro yozis
 Shaxs egallab turgan turar joy yoki boshqa bino va hududda tintuv o‘tkazish, olib qo‘yish, ko‘zdan kechirish, aloqa muassasalarida pochta-telegraf jo‘natmalarini xatlab qo‘yish va ularni olib qo‘yish, telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish faqat ushbu Kodeksda belgilangan hollarda va tartibda amalga oshirilishi mumkin.
 
 Ishni yuritish jarayonida shaxsning huquq va erkinliklarini buzish oqibatida unga yetkazilgan zarar ushbu Kodeksda belgilangan asoslar va tartibda undirilishi lozim.
+
+> Izoh (qonun matni emas): Fuqaro huquq va erkinliklari himoya qilinadi, qonunsiz ushlash va qamash mumkin emas. Eslab qolish: 18 — erkinlik himoyasi.
 
 ## 19-modda. Sudda jinoyat ishlarining oshkora ko‘rilishi
 
@@ -113,7 +117,7 @@ Sudlov faoliyatida oshkoralikni kengaytirish uchun sudlar zarur hollarda ommaviy
 
 Sudlarda jinoyat ishlarining oshkora ko‘rilishi prinsipini cheklaydigan qo‘shimcha talablarni joriy etish **taqiqlanadi**, bundan ushbu Kodeksda to‘g‘ridan-to‘g‘ri nazarda tutilgan hollar mustasno.
 
-> Izoh (qonun matni emas): Oshkora sud. Eslab qolish: 19 — ochiq.
+> Izoh (qonun matni emas): Sud ochiq. Davlat siri, jinsiy jinoyat va moddada sanalgan hollarda yopiq. Eslab qolish: 19 — ochiq sud.
 
 ## 20-modda. Jinoyat ishlari yuritiladigan til
 
@@ -123,13 +127,15 @@ Ish yuritilayotgan tilni bilmaydigan yoki yetarli darajada tushunmaydigan protse
 
 Ayblanuvchiga, sudlanuvchiga yoki protsessda ishtirok etuvchi boshqa shaxslarga taqdim etilishi lozim bo‘lgan tergov va sud hujjatlari ularning ona tiliga yoki ular biladigan boshqa tilga tarjima qilib berilishi lozim.
 
-> Izoh (qonun matni emas): Til va tarjimon. Eslab qolish: 20 — til.
+> Izoh (qonun matni emas): Ish davlat tili, qoraqalpoq yoki joydagi ko‘pchilik tilida. Tilni bilmaganga tarjimon. Eslab qolish: 20 — til, 71 — tarjimon.
 
 ## 21-modda. Jinoyat ishlarini yuritishda jamoatchilikning ishtiroki
 
 Jinoyat ishi bo‘yicha tergov olib borish va ishni sudda ko‘rish chog‘ida surishtiruvchi, tergovchi, prokuror va sud jinoyat sodir etilgan holatlarni aniqlab olish, aybdorlarni qidirish va fosh etish, adolatli hukm chiqarish, shuningdek jinoyatning sodir etilish sabablari va unga imkon bergan sharoitlarni aniqlash uchun o‘z vakolatlari doirasida jamoatchilik yordamidan foydalanishga **haqlidir**.
 
 Jamoat birlashmalari va jamoalarning vakillari jinoyat ishini yuritishda jamoat ayblovchilari hamda jamoat himoyachilari tariqasida qatnashishga **haqlidir**.
+
+> Izoh (qonun matni emas): Jamoatchilik jinoyatni aniqlash va oldini olishda yordam beradi. Eslab qolish: 21 — jamoatchilik.
 
 ## 22-modda. Haqiqatni aniqlash
 
@@ -141,7 +147,7 @@ Ish bo‘yicha isbotlanishi lozim bo‘lgan barcha holatlar sinchkovlik bilan, h
 
 Dalillarni to‘plash va mustahkamlashda ruxsat berilmagan usullar qo‘llanilganligi to‘g‘risidagi murojaatlar qonunchilikda belgilangan tartibda sud-tibbiy ekspertizasi yoki boshqa ekspertiza o‘tkazilgan holda majburiy tekshirilishi lozim.
 
-> Izoh (qonun matni emas): Haqiqatni aniqlash. Eslab qolish: 22 — haqiqat.
+> Izoh (qonun matni emas): Organlar jinoyat bo‘lganmi, kim aybdor va barcha holatni aniqlashi shart. Eslab qolish: 22 — haqiqat.
 
 ## 23-modda. Aybsizlik prezumpsiyasi
 
@@ -153,7 +159,7 @@ Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlash
 
 Agar shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Aybsizlik prezumpsiyasi. Eslab qolish: 23 — aybsiz.
+> Izoh (qonun matni emas): Aybi qonuniy tartibda isbotlanib, sud hukmi kuchga kirmaguncha odam aybsiz. Shubha uning foydasiga. Eslab qolish: 23 — hukmgacha aybsiz.
 
 ## 24-modda. Gumon qilinuvchi, ayblanuvchi va sudlanuvchini himoyalanish huquqi bilan ta’minlash
 
@@ -161,7 +167,7 @@ Gumon qilinuvchi, ayblanuvchi va sudlanuvchi himoyalanish **huquqiga ega** bo‘
 
 Himoyalanish huquqi surishtiruvchi, tergovchi, prokuror, sud zimmasidagi gumon qilinuvchiga, ayblanuvchiga va sudlanuvchiga unga berilgan huquqlarni tushuntirib berish hamda u o‘ziga qo‘yilgan ayblovdan himoyalanish uchun qonunda nazarda tutilgan barcha vosita va usullardan foydalanishda haqiqiy imkoniyatga ega bo‘lishiga qaratilgan chora-tadbirlar ko‘rish majburiyati bilan ta’minlanadi.
 
-> Izoh (qonun matni emas): Himoyalanish huquqi. Eslab qolish: 23 aybsiz, 24 himoya.
+> Izoh (qonun matni emas): Gumon qilinuvchi, ayblanuvchi va sudlanuvchining himoyalanish huquqi bor. Eslab qolish: 24 — himoya huquqi.
 
 ## 25-modda. Sudda ishlarni yuritishda tortishuv
 
@@ -177,13 +183,15 @@ Sud ayblov yoki himoya tarafida turmaydi hamda ularning biron-bir manfaatlarini 
 
 Sud xolislik va beg‘arazlikni saqlagan holda taraflar protsessual majburiyatlarini bajarishlari va berilgan huquqlarini amalga oshirishlari uchun zarur sharoitlar yaratib beradi.
 
-> Izoh (qonun matni emas): Tortishuv: ayblov va himoya teng. Eslab qolish: 25 — bahs.
+> Izoh (qonun matni emas): Sudda ayblov va himoya teng huquqli bo‘lib tortishadi. Eslab qolish: 25 — ikki taraf teng.
 
 ## 26-modda. Dalillarni bevosita va og‘zaki usulda tekshirish
 
 Jinoyat ishini yuritishni amalga oshirishda surishtiruvchi, tergovchi, prokuror va sud dalillarni bevosita tekshirishlari: gumon qilinuvchi, ayblanuvchi, sudlanuvchi, jabrlanuvchi va guvohlarni so‘roq qilishlari, ekspert xulosalarini eshitishlari, dalillarni ko‘zdan kechirishlari, bayonnoma va boshqa hujjatlarni o‘qib eshittirishlari **shart**. Ushbu Kodeksda nazarda tutilgan alohida hollardagina bu qoidalardan chetga chiqishga yo‘l qo‘yilishi mumkin.
 
 Sud faqat sud majlisida tekshirilgan dalillarga asoslanib hukm chiqaradi.
+
+> Izoh (qonun matni emas): Sud dalilni o‘zi bevosita tekshiradi, odamlarni og‘zaki tinglaydi. Eslab qolish: 26 — o‘z ko‘zi va qulog‘i bilan.
 
 ## 27-modda. Protsessual harakatlar va qarorlar ustidan shikoyat qilish huquqi
 
@@ -197,26 +205,26 @@ Murojaat va unga ilova qilinadigan hujjatlar sudga elektron hujjat tarzida yubor
 
 Ish holatlari hujjatlarning faqat asl nusxalari bilan tasdiqlanishi lozim bo‘lganda, shuningdek boshqa zarur hollarda sudning talabi bilan hujjatlarning asl nusxalari taqdim etiladi.
 
-> Izoh (qonun matni emas): Shikoyat qilish huquqi. Eslab qolish: 27 — shikoyat.
+> Izoh (qonun matni emas): Organ harakati va qarori ustidan shikoyat berish mumkin. Eslab qolish: 27 — shikoyat huquqi.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 11 | Qonuniylik | 11 dan prinsiplar boshlanadi |
-| 12 | Odil sudlov faqat sudda | 12 — faqat sud |
-| 13 | Hay’at: 1 sudya va 2 xalq maslahatchisi; Oliy sudda 3 sudya | 1 + 2, Oliy sudda 3 |
-| 14 | Sudya mustaqil | 14 — mustaqil |
-| 15 | Jinoyat ishini qo‘zg‘atishning muqarrarligi |  |
-| 16 | Qonun va sud oldida tenglik | 16 — teng |
-| 17 | Sha’n va qadr, qiynoq taqiqi | 17 — qadr |
-| 18 | Fuqarolarning huquq va erkinliklarini muhofaza qilish |  |
-| 19 | Oshkora sud | 19 — ochiq |
-| 20 | Til va tarjimon | 20 — til |
-| 21 | Jinoyat ishlarini yuritishda jamoatchilikning ishtiroki |  |
+| 11 | Qonuniylik | 11 — qonuniylik |
+| 12 | Odil sudlovning faqat sud tomonidan amalga oshirilishi | Hukmni faqat sud chiqaradi |
+| 13 | Jinoyat ishlarini hay’atda va yakka tartibda ko‘rib chiqish | O‘ta og‘ir — hay’at |
+| 14 | Sudyalarning mustaqilligi va ularning faqat qonunga bo‘ysunishi | 14 — mustaqil sudya |
+| 15 | Jinoyat ishini qo‘zg‘atishning muqarrarligi | 15 — muqarrar |
+| 16 | Odil sudlovni fuqarolarning qonun va sud oldida tengligi asosida amalga oshirish | 16 — teng |
+| 17 | Shaxsning sha’ni va qadr-qimmatini hurmat qilish | 17 — qiynoq yo‘q |
+| 18 | Fuqarolarning huquq va erkinliklarini muhofaza qilish | 18 — erkinlik himoyasi |
+| 19 | Sudda jinoyat ishlarining oshkora ko‘rilishi | 19 — ochiq sud |
+| 20 | Jinoyat ishlari yuritiladigan til | 20 — til, 71 — tarjimon |
+| 21 | Jinoyat ishlarini yuritishda jamoatchilikning ishtiroki | 21 — jamoatchilik |
 | 22 | Haqiqatni aniqlash | 22 — haqiqat |
-| 23 | Aybsizlik prezumpsiyasi | 23 — aybsiz |
-| 24 | Himoyalanish huquqi | 23 aybsiz, 24 himoya |
-| 25 | Tortishuv: ayblov va himoya teng | 25 — bahs |
-| 26 | Dalillarni bevosita va og‘zaki usulda tekshirish |  |
-| 27 | Shikoyat qilish huquqi | 27 — shikoyat |
+| 23 | Aybsizlik prezumpsiyasi | 23 — hukmgacha aybsiz |
+| 24 | Gumon qilinuvchi, ayblanuvchi va sudlanuvchini himoyalanish huquqi bilan ta’minlash | 24 — himoya huquqi |
+| 25 | Sudda ishlarni yuritishda tortishuv | 25 — ikki taraf teng |
+| 26 | Dalillarni bevosita va og‘zaki usulda tekshirish | 26 — o‘z ko‘zi va qulog‘i bilan |
+| 27 | Protsessual harakatlar va qarorlar ustidan shikoyat qilish huquqi | 27 — shikoyat huquqi |

@@ -17,15 +17,21 @@ Amnistiya aktini qo‘llash uchun asoslar mavjud bo‘lgan taqdirda, surishtiruv
 
 Agar bir nechta shaxsga nisbatan jinoyat ishi bo‘yicha ulardan loaqal bittasi amnistiya aktining ta’sir doirasiga tushsa, unga nisbatan jinoyat ishining qismi amnistiya aktini qo‘llash to‘g‘risida sudga iltimosnoma kiritish uchun ushbu Kodeksning 332-moddasida nazarda tutilgan qoidalarga binoan alohida ish yuritishga ajratilishi mumkin.
 
+> Izoh (qonun matni emas): Amnistiya asosi bo‘lsa, tergovchi material yoki ishni prokurorga taqdimnoma bilan yuboradi. Eslab qolish: 587–591 — amnistiya.
+
 ## 588-modda. Amnistiya aktini qo‘llash to‘g‘risidagi ariza
 
 Amnistiya aktini qo‘llash to‘g‘risidagi ariza tergovga qadar tekshiruv qaysi shaxsga nisbatan o‘tkazilayotgan bo‘lsa, o‘sha shaxs, gumon qilinuvchi yoki ayblanuvchi tomonidan, tegishincha tergovga qadar o‘tkazilgan tekshiruvning, surishtiruvning va dastlabki tergovning istalgan bosqichida berilishi mumkin.
+
+> Izoh (qonun matni emas): Amnistiyani qo‘llashni shaxsning o‘zi ariza bilan so‘raydi. Eslab qolish: 588 — ariza.
 
 ## 589-modda. Jinoyat ishini qo‘zg‘atishni rad qilish to‘g‘risidagi yoki jinoyat ishini tugatish haqidagi iltimosnomani sudga kiritish to‘g‘risidagi masalaning prokuror tomonidan ko‘rib chiqish tartibi
 
 Prokuror surishtiruvchining, tergovchining taqdimnomasi asosliligini tekshirib unga rozi bo‘lgan taqdirda, amnistiya aktiga asosan jinoyat ishini qo‘zg‘atishni rad qilish to‘g‘risidagi yoki jinoyat ishini tugatish haqidagi iltimosnomani tergovga qadar o‘tkazilgan tekshiruv materiallari yoxud jinoyat ishi bilan birga sudga yuboradi. Prokuror iltimosnomani tergovga qadar o‘tkazilgan tekshiruv materiallari yoki jinoyat ishi unga kelib tushgan kundan e’tiboran **besh sutkadan** kechiktirmay sudga yuborishi lozim.
 
 Jinoyat ishini qo‘zg‘atishni rad qilish to‘g‘risidagi yoki jinoyat ishini tugatish to‘g‘risidagi iltimosnomani sudga yuborish uchun asoslar bo‘lmagan taqdirda, prokuror tergovga qadar o‘tkazilgan tekshiruv materiallarini yoki jinoyat ishini surishtiruvchiga yoxud tergovchiga qaytarish haqida asoslantirilgan qaror chiqaradi. Prokurorning qarori ustidan yuqori turuvchi prokurorga shikoyat berilishi mumkin.
+
+> Izoh (qonun matni emas): Prokuror rozi bo‘lsa, 5 sutkada sudga iltimosnoma yuboradi. Eslab qolish: 589 — 5 sutka.
 
 ## 590-modda. Sud majlisi
 
@@ -50,6 +56,8 @@ Sud muhokamasi natijalari bo‘yicha sudya qonunda belgilangan tartibda ajrim ch
 Sudning ajrimi ijro etish uchun prokurorga, ma’lumot uchun esa amnistiya aktini qo‘llash haqidagi masala qaysi shaxsga nisbatan qo‘yilgan bo‘lsa, o‘sha shaxsga, gumon qilinuvchiga, ayblanuvchiga, jabrlanuvchiga (fuqaroviy da’vogarga), himoyachiga va qonuniy vakilga yuboriladi.
 
 Agar sud majlisi davomida amnistiya aktini qo‘llash uchun asoslar mavjud emasligi aniqlansa, sud tergovga qadar o‘tkazilgan tekshiruv materiallarini yoki jinoyat ishini umumiy qoidalar bo‘yicha tegishincha tergovga qadar tekshiruv o‘tkazish yoki surishtiruv yoxud dastlabki tergov ishini yuritish uchun prokurorga yuborish to‘g‘risida ajrim chiqaradi.
+
+> Izoh (qonun matni emas): Sud amnistiya iltimosnomasini majlisda ko‘radi. Eslab qolish: 590 — sud ko‘radi.
 
 ## 591-modda. Sudning ajrimi
 
@@ -79,12 +87,14 @@ fuqaroviy da’voni ta’minlash choralari to‘g‘risidagi.
 
 Sudning ajrimiga amnistiya aktini qo‘llash haqidagi masala qaysi shaxsga nisbatan qo‘yilgan bo‘lsa, o‘sha shaxs tomonidan gumon qilinuvchi, ayblanuvchi, jabrlanuvchi (fuqaroviy da’vogar), ularning himoyachilari, qonuniy vakillari tomonidan xususiy shikoyat berilishi va prokuror tomonidan xususiy protest keltirilishi mumkin, bunday shikoyat va protestlar tegishincha apellyatsiya tartibida ko‘rib chiqilishi lozim.
 
+> Izoh (qonun matni emas): Sud ajrimida amnistiyani qo‘llash yoki rad etish yoziladi. Eslab qolish: 591 — ajrim.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 587 | Tergovga qadar o‘tkazilgan tekshiruv materiallarini yoki jinoyat ishini surishtiruvchi, tergovchi tomonidan prokurorga yuborish tartibi |
-| 588 | Amnistiya aktini qo‘llash to‘g‘risidagi ariza |
-| 589 | Jinoyat ishini qo‘zg‘atishni rad qilish to‘g‘risidagi yoki jinoyat ishini tugatish haqidagi iltimosnomani sudga kiritish to‘g‘risidagi masalaning prokuror tomonidan ko‘rib chiqish tartibi |
-| 590 | Sud majlisi |
-| 591 | Sudning ajrimi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 587 | Tergovga qadar o‘tkazilgan tekshiruv materiallarini yoki jinoyat ishini surishtiruvchi, tergovchi tomonidan prokurorga yuborish tartibi | 587–591 — amnistiya |
+| 588 | Amnistiya aktini qo‘llash to‘g‘risidagi ariza | 588 — ariza |
+| 589 | Jinoyat ishini qo‘zg‘atishni rad qilish to‘g‘risidagi yoki jinoyat ishini tugatish haqidagi iltimosnomani sudga kiritish to‘g‘risidagi masalaning prokuror tomonidan ko‘rib chiqish tartibi | 589 — 5 sutka |
+| 590 | Sud majlisi | 590 — sud ko‘radi |
+| 591 | Sudning ajrimi | 591 — ajrim |

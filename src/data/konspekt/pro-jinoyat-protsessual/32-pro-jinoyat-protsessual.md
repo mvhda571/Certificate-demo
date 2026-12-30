@@ -29,6 +29,8 @@ Boshqa tumanda (shaharda) turgan mahkum boshqa yerga ko‘chirish to‘g‘risid
 
 Qamoqqa olinganlarni qamoqda saqlash joylarida saqlash tartibi va shart-sharoitlari qonunda belgilanadi.
 
+> Izoh (qonun matni emas): Qamoqdagilar tergov hibsxonasida, vaqtincha hibsxonada 10 sutkagacha saqlanadi. Eslab qolish: 244 — hibsxona.
+
 ## 245-modda. Qamoqda va uy qamog‘ida saqlab turish muddati
 
 Jinoyatlar tergov qilinayotganda qamoqda saqlab turish yoki uy qamog‘i muddati ko‘pi bilan **uch oyni** tashkil etadi.
@@ -49,7 +51,7 @@ Tergovi tamomlangan jinoyat ishining materiallari ayblanuvchiga va uning himoyac
 
 Ayblanuvchi va uning himoyachisi ishning materiallari bilan tanishib chiqishi uchun ketgan vaqt ehtiyot chorasi tariqasida qamoqda saqlab turish yoki uy qamog‘i muddatini hisoblab chiqishda inobatga olinmaydi.
 
-> Izoh (qonun matni emas): Qamoqda saqlash muddati 3 oygacha. Eslab qolish: 245 — 3 oy.
+> Izoh (qonun matni emas): Tergovda qamoq va uy qamog‘i 3 oygacha. Sud 5, keyin 7 oygacha uzaytirishi mumkin, undan ortiq yo‘q. Eslab qolish: 3 → 5 → 7.
 
 ## 247-modda. Qamoqda saqlab turish yoki uy qamog‘i muddatini uzaytirish tartibi
 
@@ -79,9 +81,13 @@ Apellyatsiya instansiyasi sudi apellyatsiya shikoyatini, protestini ko‘rib chi
 
 2) sudyaning ajrimini bekor qilish va qamoqda saqlab turish yoki uy qamog‘i muddatini uzaytirishni rad etishga yoxud qamoqda saqlab turish yoki uy qamog‘i muddatini uzaytirishga **haqli**. Qamoqda saqlab turish yoki uy qamog‘i muddati tugab, ozod etilgan ayblanuvchiga nisbatan qamoqda saqlab turish yoki uy qamog‘i muddati uzaytirilgan taqdirda, sud unga nisbatan qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llashi kerak.
 
+> Izoh (qonun matni emas): Uzaytirish haqida prokuror muddat tugashidan kamida 6 sutka oldin sudga murojaat qiladi. Eslab qolish: 247 — 6 sutka oldin.
+
 ## 248-modda. Qonunga xilof ravishda qamoqda saqlab turish yoki uy qamog‘iga joylashtirish tufayli yetkazilgan zararni qoplash
 
 Ehtiyot chorasi tariqasida qonunga xilof ravishda qamoqda saqlab turish yoki uy qamog‘iga joylashtirish tufayli shaxsga yetkazilgan ziyon, basharti keyinchalik unga nisbatan oqlov hukmi chiqarilgan bo‘lsa yoki jinoyat ishi ushbu Kodeksning 83-moddasida nazarda tutilgan asoslarga ko‘ra tugatilgan bo‘lsa, to‘liq hajmda qoplanadi. Bunda ushbu Kodeksning yettinchi bo‘limi qoidalari qo‘llaniladi.
+
+> Izoh (qonun matni emas): Keyinchalik oqlangan shaxsga noqonuniy qamoq zarari qoplanadi. Eslab qolish: 248 — qamoq uchun tovon.
 
 ## 249-modda. Garov
 
@@ -101,11 +107,15 @@ Agar ehtiyot chorasini o‘zgartirish uni tanlash shart-sharoitlari buzilganligi
 
 Gumon qilinuvchi, ayblanuvchi, sudlanuvchi o‘z zimmasiga olgan majburiyatlarini buzgan taqdirda garov sud ajrimi bilan davlat mulkiga o‘tkaziladi va gumon qilinuvchiga, ayblanuvchiga, sudlanuvchiga nisbatan jiddiyroq ehtiyot chorasi qo‘llaniladi.
 
+> Izoh (qonun matni emas): Garov — depozitga pul, qimmatbaho buyum yoki ko‘chmas mulk. Majburiyat buzilsa, garov davlatga o‘tadi. Eslab qolish: 249 — pul garovi.
+
 ## 250-modda. Munosib xulq-atvorda bo‘lish haqidagi tilxat
 
 Munosib xulq-atvorda bo‘lish haqidagi tilxat ayblanuvchining yoki sudlanuvchining surishtiruvchiga, tergovchiga, prokurorga yoki sudga tergov va suddan yashirinmaslik, jinoyat ishi bo‘yicha haqiqatni aniqlashga to‘sqinlik qilmaslik, jinoiy faoliyat bilan shug‘ullanmaslik, surishtiruvchi, tergovchi, prokuror va sudning chaqiruvi bilan yetib kelish haqida bergan yozma majburiyatidan iboratdir. Tilxat beruvchi shaxs bundan tashqari o‘z zimmasiga surishtiruvchining, tergovchining, prokurorning yoki sudning ijozatisiz ushbu aholi punktidan chiqib ketmaslik va shu aholi punkti doirasida istiqomat joyini o‘zgartirsa, bu haqda ularni xabardor qilish majburiyatini oladi.
 
 Ayblanuvchi yoki sudlanuvchi o‘z zimmasiga olgan majburiyatlarini buzgan taqdirda unga nisbatan jiddiyroq ehtiyot chorasi qo‘llanilishi mumkin, bu haqda u tilxat olish chog‘ida ogohlantiriladi.
+
+> Izoh (qonun matni emas): Tilxat — qochmaslik, xalaqit bermaslik va chaqiruvga kelish haqida yozma va’da. Eslab qolish: 250 — va’da qog‘ozi.
 
 ## 251-modda. Shaxsiy kafillik
 
@@ -121,6 +131,8 @@ Kafillar ayblanuvchining, sudlanuvchining xulq-atvorini kuzatishga imkoni bo‘l
 
 Ayblanuvchi, sudlanuvchi oldi olinishi uchun shaxsiy kafillik qo‘llanilgan harakatlarni sodir etgan taqdirda, kafil qonunda belgilangan javobgarlikka tortilishi mumkin.
 
+> Izoh (qonun matni emas): Shaxsiy kafillik — ishonchli odamlar ayblanuvchi uchun yozma kafil bo‘ladi. Eslab qolish: 251 — odam kafil, 252 — jamoa kafil.
+
 ## 252-modda. Jamoat birlashmasi yoki jamoaning kafilligi
 
 Jamoat birlashmasi yoki jamoa ishda ayblanuvchi, sudlanuvchi tariqasida ishtirok etishga jalb qilingan shaxsni kafillikka olish to‘g‘risida qaror qabul qilishga **haqlidir**.
@@ -131,9 +143,13 @@ Ayblanuvchi, sudlanuvchi boshqa ishga o‘tgan yoxud istiqomat joyini o‘zgarti
 
 Ayblanuvchining, sudlanuvchining xulq-atvori nomunosib bo‘lgan taqdirda jamoat birlashmasi yoki jamoa kafillikdan voz kechishga **haqlidir**.
 
+> Izoh (qonun matni emas): Jamoat birlashmasi yoki jamoa ham kafil bo‘lishi mumkin. Eslab qolish: 251 — odam kafil, 252 — jamoa kafil.
+
 ## 253-modda. Voyaga yetmaganlarni kuzatuv ostiga olish uchun topshirish
 
 Voyaga yetmaganlarni ota-onalari, vasiylari, homiylari, bolalar muassasasining ma’muriyati kuzatuv ostiga olishi uchun topshirish ushbu Kodeksning 556-moddasida ko‘rsatilgan tartibda amalga oshiriladi.
+
+> Izoh (qonun matni emas): Voyaga yetmagan ota-ona, vasiy yoki muassasa kuzatuviga beriladi. Eslab qolish: 253 — ota-onaga topshirish.
 
 ## 254-modda. Harbiy xizmatchining xulq-atvori ustidan qo‘mondonlik kuzatuvi
 
@@ -143,17 +159,19 @@ Qo‘mondonlik kuzatuvi qonunchilikda nazarda tutilgan va ayblanuvchining munosi
 
 Ushbu ehtiyot chorasini qo‘llash, bekor qilish yoki o‘zgartirish to‘g‘risidagi surishtiruvchi, tergovchi, prokurorning qarori va sudning ajrimi qo‘mondonlik uchun **majburiydir**, unga harbiy xizmatchi ustidan kuzatuv o‘rnatish zaruratini keltirib chiqargan ayblovning mohiyati tushuntirilishi lozim. Oldini olish maqsadida mazkur ehtiyot chorasi qo‘llanilgan harakatlar ayblanuvchi tomonidan sodir etilgan taqdirda, qo‘mondonlik surishtiruvchini, tergovchini, prokurorni yoki sudni bu haqda darhol xabardor qilishi **shart**.
 
+> Izoh (qonun matni emas): Ayblanayotgan harbiyni qo‘mondon kuzatadi. Eslab qolish: 254 — qo‘mondon kuzatadi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 244 | Qamoqda saqlash joylari |  |
-| 245 | Qamoqda saqlash muddati 3 oygacha | 245 — 3 oy |
-| 247 | Qamoqda saqlab turish yoki uy qamog‘i muddatini uzaytirish tartibi |  |
-| 248 | Qonunga xilof ravishda qamoqda saqlab turish yoki uy qamog‘iga joylashtirish tufayli yetkazilgan zararni qoplash |  |
-| 249 | Garov |  |
-| 250 | Munosib xulq-atvorda bo‘lish haqidagi tilxat |  |
-| 251 | Shaxsiy kafillik |  |
-| 252 | Jamoat birlashmasi yoki jamoaning kafilligi |  |
-| 253 | Voyaga yetmaganlarni kuzatuv ostiga olish uchun topshirish |  |
-| 254 | Harbiy xizmatchining xulq-atvori ustidan qo‘mondonlik kuzatuvi |  |
+| 244 | Qamoqda saqlash joylari | 244 — hibsxona |
+| 245 | Qamoqda va uy qamog‘ida saqlab turish muddati | 3 → 5 → 7 |
+| 247 | Qamoqda saqlab turish yoki uy qamog‘i muddatini uzaytirish tartibi | 247 — 6 sutka oldin |
+| 248 | Qonunga xilof ravishda qamoqda saqlab turish yoki uy qamog‘iga joylashtirish tufayli yetkazilgan zararni qoplash | 248 — qamoq uchun tovon |
+| 249 | Garov | 249 — pul garovi |
+| 250 | Munosib xulq-atvorda bo‘lish haqidagi tilxat | 250 — va’da qog‘ozi |
+| 251 | Shaxsiy kafillik | 251 — odam kafil, 252 — jamoa kafil |
+| 252 | Jamoat birlashmasi yoki jamoaning kafilligi | 251 — odam kafil, 252 — jamoa kafil |
+| 253 | Voyaga yetmaganlarni kuzatuv ostiga olish uchun topshirish | 253 — ota-onaga topshirish |
+| 254 | Harbiy xizmatchining xulq-atvori ustidan qo‘mondonlik kuzatuvi | 254 — qo‘mondon kuzatadi |

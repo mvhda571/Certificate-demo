@@ -15,6 +15,8 @@ slug: "pro-jinoyat-protsessual-14"
 
 Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish guvoh va jabrlanuvchini (fuqaroviy da’vogarni) ishni sudga qadar yuritish bosqichida prokurorning iltimosiga binoan so‘roq qilishdan iborat bo‘lib, u ushbu Kodeksda nazarda tutilgan sud muhokamasi qoidalariga ko‘ra sud tomonidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Ko‘rsatuvni oldindan mustahkamlash — guvoh yoki jabrlanuvchini sudgacha tergov sudyasi oldida so‘roq qilish. Eslab qolish: 121¹–121⁵ — oldindan so‘roq.
+
 ## 121²-modda. Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish uchun asoslar
 
 Guvohni, jabrlanuvchini (fuqaroviy da’vogarni) obyektiv sabablarga ko‘ra (O‘zbekiston Respublikasidan tashqariga chiqib ketishi, ularda jinoyat ishini yuritishda ishtirok etishni istisno qiladigan og‘ir va davomli kasallik mavjudligi) ishni sudga qadar yuritish yoki sud muhokamasi chog‘ida keyinchalik so‘roq qilish mumkin bo‘lmay qoladi deb taxmin qilish uchun asoslar mavjud bo‘lgan hollarda, ularning ko‘rsatuvlari oldindan mustahkamlab qo‘yilishi mumkin.
@@ -26,6 +28,8 @@ Gumon qilinuvchi, ayblanuvchi, jabrlanuvchi (fuqaroviy da’vogar), guvoh va him
 Prokuror ko‘rsatuvlarni oldindan mustahkamlab qo‘yish to‘g‘risida iltimosnoma qo‘zg‘atish haqidagi qarorning yoxud murojaatning asosliligini tekshirib, unga rozi bo‘lgan taqdirda, ko‘rsatuvlarni oldindan mustahkamlab qo‘yish to‘g‘risida iltimosnoma qo‘zg‘atish haqidagi qarorni yoki murojaatni surishtiruv, dastlabki tergov yuritilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudiga yuboradi.
 
 Iltimosnomaga ko‘rsatuvlarni oldindan mustahkamlab qo‘yish zarurligini tasdiqlovchi jinoyat ishi materiallarining ko‘chirma nusxalari ilova qilinadi.
+
+> Izoh (qonun matni emas): Asos: guvoh chet elga ketishi, og‘ir kasalligi va boshqa sababdan sudga kela olmasligi. Eslab qolish: 121² — ketib qoladi.
 
 ## 121³-modda. Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish to‘g‘risidagi iltimosnomani ko‘rib chiqish shartlari
 
@@ -48,6 +52,8 @@ sudyaning ajrimini bekor qilishga va ko‘rsatuvlarni oldindan mustahkamlab qo�
 Apellyatsiya instansiyasi sudining ajrimi ustidan shikoyat, protest berilishi **mumkin emas**.
 
 Iltimosnomani qanoatlantirish rad etilganidan keyin sudga takroran murojaat qilishga faqat ko‘rsatuvlarni mustahkamlash to‘g‘risida iltimosnoma berish uchun yangi asoslar mavjud bo‘lgan taqdirdagina yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Iltimosnomani tergov sudyasi 24 soatda ko‘radi, rozi bo‘lsa, so‘roq majlisini 3 sutkada o‘tkazadi. Eslab qolish: 121³ — 24 soat + 3 sutka.
 
 ## 121⁴-modda. Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish tartibi
 
@@ -73,16 +79,20 @@ Sud majlisining bayonnomasi, audio- va videoyozuvlar, bayonnoma yuzasidan berilg
 
 Bayonnomaning va unga ilova qilingan materiallarning ko‘chirma nusxalari sudda saqlanadi.
 
+> Izoh (qonun matni emas): So‘roq sud tartibida, prokuror, gumon qilinuvchi va himoyachi ishtirokida o‘tadi. Eslab qolish: 121⁴ — sud kabi.
+
 ## 121⁵-modda. Ko‘rsatuvlari oldindan mustahkamlab qo‘yilgan shaxsni qayta so‘roq qilish uchun asoslar
 
 Ko‘rsatuvlari oldindan mustahkamlab qo‘yilgan guvohlarni, jabrlanuvchilarni (fuqaroviy da’vogarlarni) qayta so‘roq qilishga keyinchalik sudga qadar ish yuritish bosqichida yoki sud muhokamasi davomida ko‘rsatuvlari oldindan mustahkamlab qo‘yilgan shaxsga berilishi kerak bo‘lgan ish uchun muhim ahamiyatga molik yangi savollar tug‘ilganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Keyinchalik u kela olsa yoki zarurat chiqsa, qayta so‘roq qilinishi mumkin. Eslab qolish: 121⁵ — qayta so‘roq.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 121¹ | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish |
-| 121² | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish uchun asoslar |
-| 121³ | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish to‘g‘risidagi iltimosnomani ko‘rib chiqish shartlari |
-| 121⁴ | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish tartibi |
-| 121⁵ | Ko‘rsatuvlari oldindan mustahkamlab qo‘yilgan shaxsni qayta so‘roq qilish uchun asoslar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 121¹ | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish | 121¹–121⁵ — oldindan so‘roq |
+| 121² | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish uchun asoslar | 121² — ketib qoladi |
+| 121³ | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish to‘g‘risidagi iltimosnomani ko‘rib chiqish shartlari | 121³ — 24 soat + 3 sutka |
+| 121⁴ | Ko‘rsatuvlarni oldindan mustahkamlab qo‘yish tartibi | 121⁴ — sud kabi |
+| 121⁵ | Ko‘rsatuvlari oldindan mustahkamlab qo‘yilgan shaxsni qayta so‘roq qilish uchun asoslar | 121⁵ — qayta so‘roq |

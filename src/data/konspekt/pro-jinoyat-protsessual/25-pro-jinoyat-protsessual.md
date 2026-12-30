@@ -19,6 +19,8 @@ Tadbirkorlik subyektini taftish qilish faqat uning qonunchilikni buzganligi fakt
 
 Jinoyat ishi qo‘zg‘atilguniga qadar taftishni tayinlashga faqat qonunchilikda belgilangan hollarda va tartibda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Taftish — moliya-xo‘jalik faoliyatini hujjatlar bo‘yicha tekshirish. Eslab qolish: 187¹–187¹¹ — taftish.
+
 ## 187²-modda. Taftishni tayinlash
 
 Taftish tergovga qadar tekshiruvni amalga oshiruvchi organ mansabdor shaxsining, surishtiruvchining, tergovchining, prokurorning qarori yoki sudning ajrimi bilan tayinlanadi.
@@ -39,11 +41,15 @@ Taftish o‘tkazish chog‘ida taftishni tayinlash to‘g‘risidagi qarorda yok
 
 Ushbu Kodeksning 187³-moddasida ko‘rsatilgan organlar va tashkilotlar taftishni tayinlash to‘g‘risidagi qaror yoki ajrim olingan paytdan e’tiboran **ikki ish kunidan** kechiktirmay taftish o‘tkazish haqida taftishni o‘tkazish uchun tayinlangan shaxslarni albatta ko‘rsatgan holda buyruq chiqaradi.
 
+> Izoh (qonun matni emas): Taftish surishtiruvchi, tergovchi, prokuror qarori yoki sud ajrimi bilan tayinlanadi. Eslab qolish: 187² — kim tayinlaydi.
+
 ## 187³-modda. Taftish o‘tkazish uchun tayinlanadigan shaxslar
 
 Taftish o‘tkazish uchun tayinlanadigan shaxslar sifatida O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamentining, davlat soliq xizmatining, O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligining mutaxassislari ishtirok etishi mumkin.
 
 Zarur bo‘lgan hollarda, surishtiruvchining, tergovchining, prokurorning qaroriga yoxud sudning ajrimiga ko‘ra boshqa davlat organlari va tashkilotlarning xodimlari ham taftish o‘tkazish uchun jalb etilishi mumkin.
+
+> Izoh (qonun matni emas): Taftishni vakolatli davlat organlari mutaxassislari o‘tkazadi. Eslab qolish: 187³ — kim o‘tkazadi.
 
 ## 187⁴-modda. Tadbirkorlik subyektlarini taftishdan o‘tkazish shartlari
 
@@ -66,6 +72,8 @@ vakolatli organning taftish o‘tkazish to‘g‘risidagi buyrug‘i;
 taftish o‘tkazuvchi shaxsning xizmat guvohnomasi;
 
 taftishga ruxsat berish to‘g‘risidagi maxsus guvohnoma.
+
+> Izoh (qonun matni emas): Tadbirkor taftishida yurist yoki advokat qatnashadi, u voz kechmagan bo‘lsa. Eslab qolish: 187⁴ — advokat bilan.
 
 ## 187⁵-modda. Taftish o‘tkazish tartibi
 
@@ -97,6 +105,8 @@ Tekshirilayotgan subyektning mansabdor shaxsiga yoki vakiliga taftish natijalari
 
 Tekshirilayotgan subyektning mansabdor shaxsi yoki vakili taftish natijalari to‘g‘risidagi dalolatnomani olishdan bo‘yin tovlagan taqdirda, taftish o‘tkazuvchi shaxs taftish natijalari to‘g‘risidagi dalolatnomaga bu haqda tegishli yozuv kiritadi va shu paytdan e’tiboran taftish tugallangan **deb hisoblanadi**. Mazkur holda taftish natijalari to‘g‘risidagi dalolatnomaning bir nusxasi tekshirilayotgan subyektga pochta orqali buyurtma xat bilan yuboriladi.
 
+> Izoh (qonun matni emas): Boshlashdan oldin asos hujjatlar ko‘rsatiladi. Eslab qolish: 187⁵ — avval hujjatni ko‘rsat.
+
 ## 187⁶-modda. Ayrim hollarda taftish o‘tkazish tartibi
 
 Tekshirilayotgan subyektning mansabdor shaxsi yoki vakili turgan joy noma’lum bo‘lgan taqdirda, taftish o‘tkazuvchi shaxs taftishni tayinlash to‘g‘risidagi qarorning yoki ajrimning va vakolatli organning taftish o‘tkazish haqidagi buyrug‘ining ko‘chirma nusxalarini tekshirilayotgan subyektning yuridik manziliga va uning mansabdor shaxsining yashash joyi manziliga **uch ish kuni** ichida buyurtma xat bilan yuboradi. Bunday holda buyurtma xat yuborilgan sana taftish o‘tkazish boshlangan sana **deb hisoblanadi**.
@@ -107,6 +117,8 @@ Tekshirilayotgan subyektning hujjatlari, axboroti va materiallari yo‘qotilgan,
 
 Taftish natijalari to‘g‘risidagi dalolatnoma tekshirilayotgan subyektning yuridik manziliga va dalolatnomaning ko‘chirma nusxasi tekshirilayotgan subyekt mansabdor shaxsining yashash joyiga buyurtma xatlar bilan yuborilgan kun taftish o‘tkazish tugallangan kun **deb hisoblanadi**.
 
+> Izoh (qonun matni emas): Rahbar topilmasa, hujjat nusxasi yuboriladi va alohida tartibda o‘tkaziladi. Eslab qolish: 187⁶ — rahbar yo‘q.
+
 ## 187⁷-modda. Taftish o‘tkazish muddatlari
 
 Taftish o‘tkazish muddati **o‘ttiz kalendar kundan** iboratdir.
@@ -116,6 +128,8 @@ Zarur bo‘lgan taqdirda, tekshirilayotgan subyektning hujjatlari hajmi, faoliya
 tadbirkorlik subyektlariga nisbatan **o‘ttiz kalendar kunga**;
 
 davlat organlari va tashkilotlariga, shuningdek ustav fondidagi (ustav kapitalidagi) davlat ulushi **50 foiz** va undan ortiq miqdorda bo‘lgan xo‘jalik yurituvchi subyektlarga nisbatan surishtiruvning, dastlabki tergovning va sud majlisida jinoyat ishini muhokama qilishning ushbu Kodeksda belgilangan muddatlaridan oshmaydigan muddatga uzaytirilishi mumkin.
+
+> Izoh (qonun matni emas): Taftish 30 kalendar kun. Tadbirkorga yana 30 kunga uzaytirilishi mumkin. Eslab qolish: 30 + 30.
 
 ## 187⁸-modda. Taftish natijalari to‘g‘risidagi dalolatnoma
 
@@ -155,6 +169,8 @@ Taftish tugallangan kundan e’tiboran keyingi ish kunidan kechiktirmay taftish 
 
 Taftish o‘tkazgan organ taftish natijalari to‘g‘risidagi dalolatnomaning tasdiqlangan ko‘chirma nusxasini qonuniy choralar ko‘rilishi uchun tegishli vakolatli organga ham yuboradi.
 
+> Izoh (qonun matni emas): Natija dalolatnoma bilan rasmiylashtiriladi. Eslab qolish: 187⁸ — dalolatnoma.
+
 ## 187⁹-modda. Qo‘shimcha yoki qayta taftish
 
 Qo‘shimcha taftish taftish natijalari to‘g‘risidagi dalolatnomada mavjud bo‘lgan kamchiliklarni to‘ldirish va ish bo‘yicha yangidan aniqlangan holatlarni aniqlashtirish uchun tayinlanadi.
@@ -170,6 +186,8 @@ taftish natijalari to‘g‘risidagi dalolatnomada ko‘rsatilgan xulosalar asos
 Dastlabki taftishni o‘tkazgan shaxslar qayta taftish o‘tkazish uchun tayinlanishi **mumkin emas**.
 
 Qo‘shimcha taftish yoki qayta taftish ushbu bobda belgilangan tartibda va muddatlarda o‘tkaziladi.
+
+> Izoh (qonun matni emas): Qo‘shimcha taftish kamchilikni to‘ldiradi, qayta taftish shubhali natijani tekshiradi. Eslab qolish: 176 va 187⁹ — qo‘shimcha va qayta.
 
 ## 187¹⁰-modda. Tekshirilayotgan subyekt mansabdor shaxslarining yoki vakillarining huquqlari va majburiyatlari
 
@@ -194,6 +212,8 @@ taftish o‘tkazuvchi shaxslarni taftish o‘tkazish uchun hududga va binolarga 
 taftish o‘tkazish uchun zarur bo‘lgan hujjatlarni, axborotni va materiallarni taftish o‘tkazuvchi shaxslarning qonuniy talabiga ko‘ra taqdim etishi;
 
 taftish o‘tkazuvchi shaxslarning o‘z majburiyatlarini bajarishida ularga ko‘maklashishi **shart**.
+
+> Izoh (qonun matni emas): Tekshirilayotganlar asos hujjatni talab qiladi, dalolatnoma nusxasini oladi, e’tiroz bildiradi. Hujjatlarni berishi shart. Eslab qolish: 187¹⁰ — tekshiriluvchi, 187¹¹ — tekshiruvchi.
 
 ## 187¹¹-modda. Taftish o‘tkazuvchi shaxslarning huquqlari va majburiyatlari
 
@@ -231,18 +251,20 @@ taftish natijalari to‘g‘risidagi dalolatnomani rasmiylashtirishi, uning bir 
 
 huquqbuzarlik faktlari aniqlangan taqdirda, qonunchilikda nazarda tutilgan ta’sir choralarini ko‘rishi **shart**.
 
+> Izoh (qonun matni emas): Taftishchi bino va hujjatlarni ko‘radi, inventarizatsiya qiladi, natijani xolis yozadi. Eslab qolish: 187¹⁰ — tekshiriluvchi, 187¹¹ — tekshiruvchi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 187¹ | Taftish tayinlash uchun asoslar |
-| 187² | Taftishni tayinlash |
-| 187³ | Taftish o‘tkazish uchun tayinlanadigan shaxslar |
-| 187⁴ | Tadbirkorlik subyektlarini taftishdan o‘tkazish shartlari |
-| 187⁵ | Taftish o‘tkazish tartibi |
-| 187⁶ | Ayrim hollarda taftish o‘tkazish tartibi |
-| 187⁷ | Taftish o‘tkazish muddatlari |
-| 187⁸ | Taftish natijalari to‘g‘risidagi dalolatnoma |
-| 187⁹ | Qo‘shimcha yoki qayta taftish |
-| 187¹⁰ | Tekshirilayotgan subyekt mansabdor shaxslarining yoki vakillarining huquqlari va majburiyatlari |
-| 187¹¹ | Taftish o‘tkazuvchi shaxslarning huquqlari va majburiyatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 187¹ | Taftish tayinlash uchun asoslar | 187¹–187¹¹ — taftish |
+| 187² | Taftishni tayinlash | 187² — kim tayinlaydi |
+| 187³ | Taftish o‘tkazish uchun tayinlanadigan shaxslar | 187³ — kim o‘tkazadi |
+| 187⁴ | Tadbirkorlik subyektlarini taftishdan o‘tkazish shartlari | 187⁴ — advokat bilan |
+| 187⁵ | Taftish o‘tkazish tartibi | 187⁵ — avval hujjatni ko‘rsat |
+| 187⁶ | Ayrim hollarda taftish o‘tkazish tartibi | 187⁶ — rahbar yo‘q |
+| 187⁷ | Taftish o‘tkazish muddatlari | 30 + 30 |
+| 187⁸ | Taftish natijalari to‘g‘risidagi dalolatnoma | 187⁸ — dalolatnoma |
+| 187⁹ | Qo‘shimcha yoki qayta taftish | 176 va 187⁹ — qo‘shimcha va qayta |
+| 187¹⁰ | Tekshirilayotgan subyekt mansabdor shaxslarining yoki vakillarining huquqlari va majburiyatlari | 187¹⁰ — tekshiriluvchi, 187¹¹ — tekshiruvchi |
+| 187¹¹ | Taftish o‘tkazuvchi shaxslarning huquqlari va majburiyatlari | 187¹⁰ — tekshiriluvchi, 187¹¹ — tekshiruvchi |

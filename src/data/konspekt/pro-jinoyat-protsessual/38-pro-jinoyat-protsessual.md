@@ -21,6 +21,8 @@ Ichki ishlar organi xavf tahdid solayotgan shaxslarga doir jinoyat ishidagi mavj
 
 Ushbu moddaning birinchi qismida ko‘rsatib o‘tilgan shaxslarni himoya qilish uchun xavfsizlik choralarini qo‘llash asoslari va tartibi qonun bilan belgilanadi.
 
+> Izoh (qonun matni emas): Guvoh, jabrlanuvchi va yaqinlariga tahdid bo‘lsa, xavfsizligi ta’minlanadi. Eslab qolish: 270 — guvohni himoya qil.
+
 ## 271-modda. Protsessual majburiyatlarni buzganlik uchun javobgarlik
 
 Jinoyat ishini yuritish chog‘ida Jinoyat kodeksining 230 — 241-moddalarida nazarda tutilgan, odil sudlovga qarshi qaratilgan jinoyatni sodir etgan protsess ishtirokchilari ushbu Kodeksning umumiy qoidalariga binoan javobgarlikka tortiladilar.
@@ -39,6 +41,8 @@ protsess ishtirokchilari — surishtiruv, dastlabki tergov ma’lumotlarini yoki
 
 korxonalar, muassasalar, tashkilotlarning rahbarlari — surishtiruvchi, tergovchi, prokuror va sudning chaqiruviga binoan gumon qilinuvchi, ayblanuvchi, sudlanuvchi, guvoh, mutaxassis, ekspert, tarjimon, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar, ularning vakillari, jamoat ayblovchisi, jamoat himoyachisi, xalq maslahatchilarining kelishiga to‘sqinlik qilganlik, jinoyatning sabablariga va uning sodir etilishiga imkon bergan shart-sharoitlarga barham berish to‘g‘risidagi surishtiruvchining, tergovchining, prokurorning taqdimnomasini yoki sudning xususiy ajrimini bajarmaganlik yoxud talab darajasida bajarmaganlik uchun qonunda nazarda tutilgan javobgarlikka tortilishlari mumkin.
 
+> Izoh (qonun matni emas): Odil sudlovga qarshi jinoyat qilgan ishtirokchi javobgar bo‘ladi, boshqa buzishlarga pul undirish va jarima bor. Eslab qolish: 271 — vazifasini buzdi.
+
 ## 272-modda. Sud majlisida tartibni buzganlik uchun javobgarlik
 
 Sud majlisida tartibni buzgan, raislik qiluvchining farmoyishlariga bo‘ysunmagan yoki sudni behurmat qilgan taqdirda tartibbuzar bunday harakatlarning takrorlanishi uni sud majlisi zalidan chiqarib yuborishga sabab bo‘lajagi haqida, ushbu moddaning to‘rtinchi qismida nazarda tutilgan tartibbuzar esa, bundan tashqari, ma’muriy javobgarlikka tortilishi ham mumkinligi xususida ogohlantiriladi. Bu ogohlantirish ta’sir qilmasa, protsess ishtirokchisi sudning ajrimiga, boshqa shaxslar esa, raislik qiluvchining farmoyishiga muvofiq sud majlisi zalidan chiqarib yuboriladi. Ishni ko‘rish chiqarib yuborilgan shaxslarsiz davom ettiriladi.
@@ -49,9 +53,13 @@ Sud zalidan sudlanuvchi chiqarib yuborilgan bo‘lsa, hukm uning ishtirokida e�
 
 Sud majlisi zalidan chiqarib yuborilgan shaxs (sudlanuvchi, ayblovchi va himoyachi bundan mustasno) raislik qiluvchi tomonidan uning joyning o‘zida chiqargan ajrimiga asosan ma’muriy javobgarlikka tortilishi mumkin. Ajrim sud majlisining bayonnomasida qayd etiladi.
 
+> Izoh (qonun matni emas): Majlis tartibini buzgan ogohlantiriladi, chiqariladi yoki jarimaga tortiladi. Eslab qolish: 272 — zalda jim.
+
 ## 273-modda. Sud majlisida protsessual majburiyatlarni buzganlik uchun javobgarlikni yuklashga qaratilgan sud harakatlari
 
 Agar protsess ishtirokchisining odil sudlovga qarshi jinoyat sodir etganlik uchun jinoiy javobgarlikka tortilishiga asoslar sud muhokamasida yoki ish apellyatsiya, kassatsiya yoxud taftish tartibida ko‘rib chiqilayotganda aniqlangan bo‘lsa, unda sud jinoyat ishini qo‘zg‘atish to‘g‘risidagi masalani hal qilish uchun tegishli materiallarni ilova qilgan holda bu haqda prokurorga xabar qiladi.
+
+> Izoh (qonun matni emas): Ishtirokchi odil sudlovga qarshi jinoyat qilgan bo‘lsa, sud ishni tekshirish uchun yuboradi. Eslab qolish: 273 — yolg‘on guvohga.
 
 ## 274-modda. Pul undirish va jarima solish to‘g‘risidagi masalani sud tomonidan hal qilish tartibi
 
@@ -63,12 +71,14 @@ Sud majlisida surishtiruvchi, tergovchi yoki prokuror tomonidan tartibbuzarlik t
 
 Tarjimonga, mutaxassisga, kafilga pul undirish yoxud sud majlisi zalida tartibni buzgan shaxsga jarima solish to‘g‘risidagi ajrimni chiqargan sud bu ajrimning ijrosini **uch oygacha** muddatga kechiktirishga yoki ijroning bo‘lib-bo‘lib bajarilishiga ruxsat berishga **haqlidir**.
 
+> Izoh (qonun matni emas): Pul undirish va jarimani ishni ko‘radigan sud hal qiladi. Eslab qolish: 274 — jarimani sud soladi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 270 | Jinoyat protsessi ishtirokchilarining xavfsizligini ta’minlash |
-| 271 | Protsessual majburiyatlarni buzganlik uchun javobgarlik |
-| 272 | Sud majlisida tartibni buzganlik uchun javobgarlik |
-| 273 | Sud majlisida protsessual majburiyatlarni buzganlik uchun javobgarlikni yuklashga qaratilgan sud harakatlari |
-| 274 | Pul undirish va jarima solish to‘g‘risidagi masalani sud tomonidan hal qilish tartibi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 270 | Jinoyat protsessi ishtirokchilarining xavfsizligini ta’minlash | 270 — guvohni himoya qil |
+| 271 | Protsessual majburiyatlarni buzganlik uchun javobgarlik | 271 — vazifasini buzdi |
+| 272 | Sud majlisida tartibni buzganlik uchun javobgarlik | 272 — zalda jim |
+| 273 | Sud majlisida protsessual majburiyatlarni buzganlik uchun javobgarlikni yuklashga qaratilgan sud harakatlari | 273 — yolg‘on guvohga |
+| 274 | Pul undirish va jarima solish to‘g‘risidagi masalani sud tomonidan hal qilish tartibi | 274 — jarimani sud soladi |

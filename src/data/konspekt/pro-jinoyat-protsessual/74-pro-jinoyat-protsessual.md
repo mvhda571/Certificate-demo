@@ -27,6 +27,8 @@ Yangi ochilgan holatlar quyidagilardan iborat:
 
 4) o‘z holicha yoki ilgari aniqlangan holatlar bilan birgalikda mahkumning aybsizligidan yoxud u hukm etilganiga nisbatan og‘irligi darajasi bo‘yicha boshqa jinoyat sodir etganligidan yoxud oqlangan shaxsning yoki o‘ziga nisbatan ish tugatilgan shaxsning aybdorligidan dalolat beradigan boshqa holatlar.
 
+> Izoh (qonun matni emas): Kuchga kirgan hukm yangi ochilgan holat uchun qayta ko‘riladi: yolg‘on guvohlik, soxta dalil, tergovchi yoki sudya jinoyati va boshqalar. Eslab qolish: 522 — sudga noma’lum edi.
+
 ## 523-modda. Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash muddatlari
 
 Mahkumning foydasini ko‘zlab, ayblov hukmini yangi ochilgan holatlar tufayli qayta ko‘rib chiqish hech qanday muddatlar bilan chegaralanmaydi.
@@ -40,6 +42,8 @@ Yangi ochilgan holatlar ochilgan kun quyidagicha hisoblanadi:
 1) ushbu Kodeks 522-moddasi uchinchi qismining 1 — 3-bandlarida nazarda tutilgan hollarda — soxta dalillar taqdim etganlikda, bila turib noto‘g‘ri tarjima qilganlikda yoki ish bo‘yicha tergov yuritishda yoxud ishni sudda ko‘rishda jinoiy suiiste’mol sodir etganlikda aybli shaxslarga nisbatan chiqarilgan hukm qonuniy kuchga kirgan kun;
 
 2) ushbu Kodeks 522-moddasi uchinchi qismining 4-bandida nazarda tutilgan hollarda — yangi ochilgan holatlar munosabati bilan ish yuritishni qaytadan boshlash to‘g‘risida sudga prokuror tomonidan protest yoki ushbu Kodeks 524-moddasining birinchi qismida nazarda tutilgan shaxslar tomonidan iltimosnoma kiritilgan kun.
+
+> Izoh (qonun matni emas): Mahkum foydasiga muddat yo‘q. Ahvolni og‘irlashtirish uchun holat ochilgandan 1 yil va javobgarlik muddati ichida. Eslab qolish: Foydasiga — muddatsiz, zarariga — 1 yil.
 
 ## 524-modda. Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish
 
@@ -63,6 +67,8 @@ Prokurorning xulosasini ko‘rib chiqish natijalari bo‘yicha sudya o‘z ajrim
 
 Sudyaning yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash uchun asoslar mavjud emasligi to‘g‘risidagi ajrimi manfaatdor shaxslarning shikoyatiga ko‘ra yoki O‘zbekiston Respublikasi Bosh prokurorining yoki uning o‘rinbosarlarining protestiga ko‘ra, materiallarni taftish instansiyasi sudiga ko‘rib chiqish uchun o‘tkazgan holda O‘zbekiston Respublikasi Oliy sudi raisi yoki uning o‘rinbosarlari tomonidan bekor qilinishi mumkin.
 
+> Izoh (qonun matni emas): Mahkum, oqlangan, himoyachi, jabrlanuvchi taftish sudiga ariza beradi, organlar prokurorga xabar beradi. Eslab qolish: 524 — ariza.
+
 ## 525-modda. Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish to‘g‘risidagi arizalarni, xabarlarni prokuror tomonidan ko‘rib chiqish
 
 Agar prokurorga kelib tushgan arizada yoki xabarda ushbu Kodeks 522-moddasi uchinchi qismining 1 — 4-bandlarida nazarda tutilgan holatlar mavjudligi ko‘rsatilgan bo‘lsa, ularni tekshirish yoki tergov qilish natijalari bo‘yicha ish yuritishni yangi ochilgan holatlar tufayli qaytadan boshlash uchun asoslar aniqlanganda prokuror taftish instansiyasi sudiga tegishli protest kiritadi.
@@ -73,6 +79,8 @@ Prokuror yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish to‘g�
 
 Prokuror qarorining ko‘chirma nusxasi **uch sutka** ichida arizachiga yuborilib, unga qaror ustidan yuqori turuvchi prokurorga shikoyat qilish yoki yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish to‘g‘risida iltimosnoma bilan sudga mustaqil ravishda murojaat qilish huquqi tushuntiriladi.
 
+> Izoh (qonun matni emas): Prokuror xabarni tekshiradi va xulosa bilan sudga yuboradi yoki rad etadi. Eslab qolish: 525 — prokuror tekshiradi.
+
 ## 526-modda. Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masalani sud tomonidan ko‘rib chiqish
 
 Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masala O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’ati tomonidan ko‘rib chiqiladi.
@@ -80,6 +88,8 @@ Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risida
 Sud majlisida prokuror, iltimosnoma bergan shaxs, uning vakili, himoyachisi, sud majlisiga chaqirilgan boshqa shaxslar ishtirok etadi. Sud muhokamasining vaqti va joyi to‘g‘risida tegishli tarzda xabardor qilingan shaxslarning kelmaganligi iltimosnomani ko‘rib chiqishga monelik qilmaydi. Zarur bo‘lganda sud ularning zimmasiga sud majlisiga kelish majburiyatini yuklatishga **haqli**. Qamoqda saqlanayotgan mahkumning sud majlisida ishtirok etishi videokonferensaloqa tizimlaridan foydalangan holda ta’minlanishi mumkin.
 
 Sud muhokamasi tugagach, ajrim chiqariladi.
+
+> Izoh (qonun matni emas): Masalani Oliy sudning Jinoyat ishlari bo‘yicha hay’ati ko‘radi. Eslab qolish: 526 — Oliy sud.
 
 ## 527-modda. Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masala bo‘yicha sud ajrimi
 
@@ -95,18 +105,22 @@ Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risida
 
 Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masala bo‘yicha taftish instansiyasi sudi ajrimining ko‘chirma nusxasi prokurorga va arizachiga yuboriladi. Ajrimning ko‘chirma nusxasi boshqa manfaatdor shaxslarga ularning iltimosiga ko‘ra yuboriladi.
 
+> Izoh (qonun matni emas): Sud hukmni bekor qilib, ishni qayta boshlaydi, tugatadi yoki rad etadi. Eslab qolish: 527 — natija.
+
 ## 527¹-modda. Yangi ochilgan holatlar tufayli qayta boshlangan jinoyat ishi bo‘yicha ish yuritish
 
 Yangi ochilgan holatlar tufayli ish yuritish qaytadan boshlanganligi munosabati bilan sud qarorlari bekor qilinganidan keyin jinoyat ishi bo‘yicha dastlabki tergov va sud muhokamasi umumiy tartibda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Qayta boshlangan ish umumiy tartibda tergov qilinadi va ko‘riladi. Eslab qolish: 527¹ — umumiy tartib.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 522 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash uchun asoslar |
-| 523 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash muddatlari |
-| 524 | Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish |
-| 525 | Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish to‘g‘risidagi arizalarni, xabarlarni prokuror tomonidan ko‘rib chiqish |
-| 526 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masalani sud tomonidan ko‘rib chiqish |
-| 527 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masala bo‘yicha sud ajrimi |
-| 527¹ | Yangi ochilgan holatlar tufayli qayta boshlangan jinoyat ishi bo‘yicha ish yuritish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 522 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash uchun asoslar | 522 — sudga noma’lum edi |
+| 523 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash muddatlari | Foydasiga — muddatsiz, zarariga — 1 yil |
+| 524 | Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish | 524 — ariza |
+| 525 | Yangi ochilgan holatlar tufayli ish yuritishni qo‘zg‘atish to‘g‘risidagi arizalarni, xabarlarni prokuror tomonidan ko‘rib chiqish | 525 — prokuror tekshiradi |
+| 526 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masalani sud tomonidan ko‘rib chiqish | 526 — Oliy sud |
+| 527 | Yangi ochilgan holatlar tufayli ish yuritishni qaytadan boshlash to‘g‘risidagi masala bo‘yicha sud ajrimi | 527 — natija |
+| 527¹ | Yangi ochilgan holatlar tufayli qayta boshlangan jinoyat ishi bo‘yicha ish yuritish | 527¹ — umumiy tartib |

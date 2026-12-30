@@ -33,6 +33,8 @@ O‘zbekiston Respublikasi Oliy sudining, Qoraqalpog‘iston Respublikasi sudini
 
 O‘zbekiston Respublikasi Oliy sudi Rayosatida — O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining taftish tartibida chiqarilgan qarorlari ustidan ushbu Kodeksning 511-moddasida ko‘rsatilgan shaxslarning arizasiga (iltimosnomasiga), sudyaning taqdimnomasiga, ommaviy axborot vositalarining xabarlariga ko‘ra kiritilgan O‘zbekiston Respublikasi Oliy sudi raisining protestiga, shuningdek O‘zbekiston Respublikasi Bosh prokurorining protestiga binoan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Hukm uch yo‘l bilan tekshiriladi: apellyatsiya, kassatsiya, taftish. Eslab qolish: A – K – T.
+
 ## 479-modda. Sud qarorlari ustidan shikoyat berish va protest bildirish huquqi hamda uning ta’minlanishi
 
 Ushbu Kodeksning 497², 499 va 511-moddalarida nazarda tutilgan protsess ishtirokchilari birinchi instansiya sudining hukmi va ajrimi ustidan belgilangan tartibda apellyatsiya yoki kassatsiya tartibida shikoyat berishga yoki protest bildirishga, shuningdek taftish tartibida shikoyat (iltimosnoma) berishga yoxud protest bildirishga **haqlidir**. Bunda ular o‘z vajlarini tasdiqlash uchun qo‘shimcha materiallarni taqdim etishi mumkin.
@@ -44,6 +46,8 @@ Apellyatsiya, kassatsiya yoki taftish tartibida shikoyat yoki protest bergan sha
 Mahkum, oqlangan shaxs, jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari ishni apellyatsiya instansiyasida ko‘rish chog‘ida ishtirok etishga **haqlidir**. Mazkur shaxslar ishni kassatsiya yoki taftish tartibida ko‘rish chog‘ida ham ishtirok etishga **haqli**, bundan jazoni ijro etish muassasasida bo‘lgan yoki ozodlikni cheklash tariqasidagi jazoni o‘tayotgan mahkum mustasno. Jazoni ijro etish muassasasida bo‘lgan yoki ozodlikni cheklash tariqasidagi jazoni o‘tayotgan mahkumning kassatsiya yoki taftish instansiyasi sudining majlisida ishtirok etishi, shuningdek mahkumni sud majlisiga olib kelish zarurligi to‘g‘risidagi masala sud tomonidan hal qilinadi. Ish ko‘riladigan vaqt va joy haqida o‘z vaqtida xabardor qilingan mazkur shaxslarning uzrsiz sabablarga ko‘ra kelmaganligi ishni ko‘rishga monelik qilmaydi. Biroq sud mahkumni, oqlangan shaxsni, shuningdek jabrlanuvchini, fuqaroviy da’vogarni, fuqaroviy javobgarni va ularning vakillarini tushuntirishlar berish uchun chaqirishi mumkin.
 
 Mahkumning yoki oqlangan shaxsning himoyachilari va qonuniy vakillari ishni taftish tartibida ko‘rish chog‘ida ishtirok etishi **shart**.
+
+> Izoh (qonun matni emas): Ishtirokchi shikoyat, prokuror protest beradi. Sud bunga xalaqit bermasligi kerak. Eslab qolish: Shikoyat — odam, protest — prokuror.
 
 ## 480-modda. Apellyatsiya, kassatsiya shikoyati va protestining mazmuniga qo‘yiladigan talablar
 
@@ -69,6 +73,8 @@ Agar apellyatsiya, kassatsiya shikoyatining (protestining) mazmuni ushbu moddani
 
 Sudyaning apellyatsiya, kassatsiya shikoyatini, protestini qaytarish to‘g‘risidagi ajrimining talablari bajarilmagan va apellyatsiya, kassatsiya shikoyati (protesti) belgilangan vaqtda kelib tushmagan hollarda, u berilmagan **deb hisoblanadi**.
 
+> Izoh (qonun matni emas): Shikoyatda sud nomi, shikoyatchi, hukm, uning xatosi va talab yoziladi. Eslab qolish: 480 — nima yoziladi.
+
 ## 481-modda. Jinoyat ishini yuqori sud tomonidan ko‘rishda prokurorning ishtirok etishi
 
 Jinoyat ishini apellyatsiya, kassatsiya, taftish tartibida ko‘rishda prokuror ishtirok etadi.
@@ -81,6 +87,8 @@ Jinoyat ishining ko‘rilishida:
 
 3) O‘zbekiston Respublikasi Oliy sudining Rayosatida — O‘zbekiston Respublikasi Bosh prokurori yoki uning o‘rinbosarlari ishtirok etadi.
 
+> Izoh (qonun matni emas): Yuqori sudda ish prokuror ishtirokida ko‘riladi. Eslab qolish: 481 — prokuror bor.
+
 ## 482-modda. Yuqori instansiya sudi muhokamasining predmeti
 
 Apellyatsiya, kassatsiya instansiyasi sudi apellyatsiya, kassatsiya shikoyati (protesti) bo‘yicha ishning haqiqiy holatlari to‘liq aniqlanganligini va Jinoyat kodeksining normalari to‘g‘ri qo‘llanilganligini, ish yuritishni amalga oshirish chog‘ida ushbu Kodeks normalariga rioya etilgan-etilmaganligini, birinchi instansiya sudi hukmining, ajrimining qonuniyligi, asosliligi va adolatliligini ishda mavjud bo‘lgan hamda apellyatsiya, kassatsiya instansiyasi sudi tomonidan qo‘shimcha ravishda tekshirilgan dalillar bo‘yicha tekshiradi.
@@ -92,6 +100,8 @@ O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay�
 O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida O‘zbekiston Respublikasi Oliy sudining, Qoraqalpog‘iston Respublikasi sudining, viloyatlar, Toshkent shahar sudlarining, O‘zbekiston Respublikasi Harbiy sudining apellyatsiya yoki kassatsiya tartibida ko‘rib chiqilgan hukmlarini, ajrimlarini taftish tartibida ko‘rishda taftish tartibidagi shikoyat (protest) bo‘yicha ishning haqiqiy holatlari to‘liq aniqlanganligi va Jinoyat kodeksining normalari to‘g‘ri qo‘llanilganligi, ish yuritishni amalga oshirish chog‘ida ushbu Kodeks normalariga rioya etilgan-etilmaganligi, birinchi instansiya, apellyatsiya, kassatsiya instansiyasi sudi hukmining, ajrimining qonuniyligi, asosliligi va adolatliligi ishda mavjud bo‘lgan hamda taftish instansiyasi sudi tomonidan qo‘shimcha ravishda tekshirilgan dalillar bo‘yicha tekshiriladi.
 
 O‘zbekiston Respublikasi Oliy sudining Rayosati ishni taftish tartibida ko‘rishda protest bo‘yicha ishning haqiqiy holatlari to‘liq aniqlanganligini va Jinoyat kodeksining normalari to‘g‘ri qo‘llanilganligini, ish yuritishni amalga oshirish chog‘ida ushbu Kodeks normalariga rioya etilgan-etilmaganligini, birinchi instansiya, apellyatsiya, kassatsiya va taftish instansiyasi sudi hukmining, ajrimining qonuniyligi, asosliligi va adolatliligini ishda mavjud bo‘lgan hamda taftish instansiyasi sudi tomonidan qo‘shimcha ravishda tekshirilgan dalillar bo‘yicha tekshiradi.
+
+> Izoh (qonun matni emas): Yuqori sud holatlar to‘liq aniqlanganmi va qonun to‘g‘ri qo‘llanganmi — tekshiradi. Eslab qolish: 482 — nimani tekshiradi.
 
 ## 483-modda. Jinoyat ishini apellyatsiya, kassatsiya, taftish tartibida ko‘rish doirasi
 
@@ -117,6 +127,8 @@ Agar quyi instansiya sudi tomonidan sud tergovining to‘liq emasligiga yoki bir
 
 Jinoyat ishi bo‘yicha bir necha shaxs hukm qilingan yoki oqlangan taqdirda, apellyatsiya, kassatsiya yoki taftish instansiyasi sudi o‘ziga nisbatan shikoyat (protest) berilmagan mahkumlarga yoki oqlangan shaxslarga taalluqli hukmni, ajrimni bekor qilishga, agar hukmning, ajrimning bekor qilinishi ularning ahvolini og‘irlashtirsa, **haqli emas**.
 
+> Izoh (qonun matni emas): Sud faqat shikoyat bilan cheklanmaydi, ishni barcha mahkumlarga nisbatan to‘liq ko‘radi. Eslab qolish: 483 — hammasini ko‘radi.
+
 ## 484-modda. Jinoyat ishini yuqori sud tomonidan ko‘rish muddatlari
 
 Apellyatsiya, kassatsiya instansiyasi va jinoyat ishini taftish tartibida ko‘rib chiqayotgan sud ish shikoyat yoki protest bilan kelib tushgan kundan e’tiboran **o‘n besh sutkadan** kechiktirmay ishni ko‘rib chiqishga kirishishi kerak. Ish o‘ta murakkab bo‘lgan taqdirda va boshqa alohida hollarda tegishli sud raisi bu muddatni ko‘pi bilan **bir oyga** uzaytirishi mumkin, bundan ushbu moddaning ikkinchi qismida nazarda tutilgan holatlar mustasno.
@@ -130,6 +142,8 @@ Jinoyat ishini ko‘rish muddati uzaytirilganligi to‘g‘risida protsessning m
 Apellyatsiya, kassatsiya instansiyasi va ishni taftish tartibida ko‘rib chiqayotgan sud tomonidan jinoyat ishini ko‘rib chiqish davomiyligi uni ko‘rib chiqish boshlangan kundan e’tiboran **uch oydan** oshmasligi kerak. Mazkur muddat ish murakkab bo‘lgan yoki uning hajmi katta bo‘lgan, shuningdek boshqa uzrli sabablar mavjud bo‘lgan taqdirda, apellyatsiya, kassatsiya instansiyasi sudining va ishni taftish tartibida ko‘rib chiqayotgan sudning ajrimiga ko‘ra ko‘pi bilan **bir oyga** uzaytirilishi mumkin, bundan ushbu moddaning beshinchi qismida nazarda tutilgan hollar mustasno.
 
 O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’ati va Rayosati tomonidan taftish tartibida ko‘rilishi lozim bo‘lgan jinoyat ishi oqilona muddatlarda, biroq uni ko‘rib chiqish boshlangan kundan e’tiboran ko‘pi bilan **uch oyda** ko‘rib chiqilishi kerak. Ushbu muddat ishning murakkabligi yoki hajmi kattaligi tufayli, shuningdek boshqa uzrli sabablar mavjud bo‘lgan taqdirda, tegishincha O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’ati va Rayosatining ajrimi (qarori) bilan uzaytirilishi mumkin. Bunda jinoyat ishini ko‘rib chiqish davomiyligi uni ko‘rib chiqish boshlangan kundan e’tiboran **bir yildan** oshmasligi kerak.
+
+> Izoh (qonun matni emas): Yuqori sud ishni 15 sutkada, Oliy sud hay’ati va Rayosati 1 oyda ko‘rishga kirishadi. Eslab qolish: 15 sutka, Oliy sud — 1 oy.
 
 ## 485-modda. Hukmni, ajrimni bekor qilish yoki o‘zgartirish asoslari
 
@@ -151,6 +165,8 @@ Apellyatsiya, kassatsiya va taftish tartibida hukmni, ajrimni bekor qilish yoki 
 
 8) sudlanuvchiga nisbatan ayblovning og‘irrog‘i bilan yoki haqiqiy holatlarga ko‘ra dastlabki ayblovdan jiddiy farq qiladigan ayblov bilan almashtirilganligi yoki sudlanuvchining yangi ayblov bo‘yicha jinoiy javobgarlikka tortilganligi yoxud boshqa shaxsning ishda ayblanuvchi sifatida ishtirok etishga jalb qilinganligi.
 
+> Izoh (qonun matni emas): Bekor qilish asoslari: to‘liq bo‘lmagan tergov, xato xulosa, JPK buzilishi, JK xatosi, adolatsiz jazo va boshqalar. Eslab qolish: 486–490 shuni ochadi.
+
 ## 486-modda. Sud tergovining to‘liq emasligi va bir yoqlamaligi
 
 Sud tergovi quyidagi hollarda to‘liq emas va bir yoqlama deb e’tirof etiladi, agar ish bo‘yicha:
@@ -165,6 +181,8 @@ Sud tergovi quyidagi hollarda to‘liq emas va bir yoqlama deb e’tirof etiladi
 
 5) natijalari ish uchun ahamiyatga ega bo‘lishi mumkin bo‘lgan boshqa tergov harakatlari o‘tkazilmagan bo‘lsa.
 
+> Izoh (qonun matni emas): Sud tergovi to‘liq emas: muhim holat aniqlanmagan yoki kerakli dalil tekshirilmagan. Eslab qolish: 486 — chala tekshirilgan.
+
 ## 487-modda. Hukmda, ajrimda bayon etilgan sud xulosalarining ishning haqiqiy holatlariga muvofiq emasligi
 
 Sud hukmi, ajrimi quyidagi hollarda jinoyat ishining haqiqiy holatlariga muvofiq emas deb e’tirof etiladi, agar:
@@ -177,17 +195,19 @@ Sud hukmi, ajrimi quyidagi hollarda jinoyat ishining haqiqiy holatlariga muvofiq
 
 4) hukmda, ajrimda bayon etilgan xulosalarda jiddiy ziddiyatlar mavjud bo‘lib, ular sudlanuvchining aybliligi to‘g‘risidagi masalani hal qilishga, Jinoyat kodeksi normalarining to‘g‘ri qo‘llanilishiga yoki jazo chorasini belgilashga ta’sir ko‘rsatgan bo‘lsa yoki ta’sir ko‘rsatishi mumkin bo‘lsa.
 
+> Izoh (qonun matni emas): Hukm xulosasi sudda ko‘rilgan dalillarga mos kelmaydi. Eslab qolish: 487 — xulosa dalilga zid.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 478 | Sud qarorlarining qonuniyligi, asosliligi va adolatliligini tekshirish turlari |
-| 479 | Sud qarorlari ustidan shikoyat berish va protest bildirish huquqi hamda uning ta’minlanishi |
-| 480 | Apellyatsiya, kassatsiya shikoyati va protestining mazmuniga qo‘yiladigan talablar |
-| 481 | Jinoyat ishini yuqori sud tomonidan ko‘rishda prokurorning ishtirok etishi |
-| 482 | Yuqori instansiya sudi muhokamasining predmeti |
-| 483 | Jinoyat ishini apellyatsiya, kassatsiya, taftish tartibida ko‘rish doirasi |
-| 484 | Jinoyat ishini yuqori sud tomonidan ko‘rish muddatlari |
-| 485 | Hukmni, ajrimni bekor qilish yoki o‘zgartirish asoslari |
-| 486 | Sud tergovining to‘liq emasligi va bir yoqlamaligi |
-| 487 | Hukmda, ajrimda bayon etilgan sud xulosalarining ishning haqiqiy holatlariga muvofiq emasligi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 478 | Sud qarorlarining qonuniyligi, asosliligi va adolatliligini tekshirish turlari | A – K – T |
+| 479 | Sud qarorlari ustidan shikoyat berish va protest bildirish huquqi hamda uning ta’minlanishi | Shikoyat — odam, protest — prokuror |
+| 480 | Apellyatsiya, kassatsiya shikoyati va protestining mazmuniga qo‘yiladigan talablar | 480 — nima yoziladi |
+| 481 | Jinoyat ishini yuqori sud tomonidan ko‘rishda prokurorning ishtirok etishi | 481 — prokuror bor |
+| 482 | Yuqori instansiya sudi muhokamasining predmeti | 482 — nimani tekshiradi |
+| 483 | Jinoyat ishini apellyatsiya, kassatsiya, taftish tartibida ko‘rish doirasi | 483 — hammasini ko‘radi |
+| 484 | Jinoyat ishini yuqori sud tomonidan ko‘rish muddatlari | 15 sutka, Oliy sud — 1 oy |
+| 485 | Hukmni, ajrimni bekor qilish yoki o‘zgartirish asoslari | 486–490 shuni ochadi |
+| 486 | Sud tergovining to‘liq emasligi va bir yoqlamaligi | 486 — chala tekshirilgan |
+| 487 | Hukmda, ajrimda bayon etilgan sud xulosalarining ishning haqiqiy holatlariga muvofiq emasligi | 487 — xulosa dalilga zid |

@@ -31,6 +31,8 @@ Sud qarorlarini taftish tartibida qayta ko‘rib chiqish uchun asoslar mavjud em
 
 O‘zbekiston Respublikasi Oliy sudi raisi, uning o‘rinbosari taftish tartibida shikoyat (xususiy shikoyat) bergan shaxsning shikoyatiga ko‘ra O‘zbekiston Respublikasi Oliy sudi sudyasining sud qarorlarini taftish tartibida qayta ko‘rib chiqish uchun asoslar mavjud emasligi to‘g‘risidagi ajrimini bekor qilish haqida ajrim chiqarishga va shikoyatni (xususiy shikoyatni) jinoyat ishi bilan birga taftish tartibida ko‘rib chiqish uchun O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga o‘tkazishga **haqlidir**.
 
+> Izoh (qonun matni emas): Asos bo‘lmasa, rad ajrimi chiqariladi, sababi yoziladi. Eslab qolish: 521¹¹ — rad, 521¹² — o‘tkazish.
+
 ## 521¹²-modda. Taftish tartibida berilgan shikoyatni (xususiy shikoyatni) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga ko‘rib chiqish uchun o‘tkazish to‘g‘risidagi ajrim
 
 O‘zbekiston Respublikasi Oliy sudi sudyasining taftish tartibida berilgan shikoyatni (xususiy shikoyatni) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga ko‘rib chiqish uchun o‘tkazish to‘g‘risidagi ajrimida quyidagilar ko‘rsatilgan bo‘lishi kerak:
@@ -51,6 +53,8 @@ O‘zbekiston Respublikasi Oliy sudi sudyasining taftish tartibida berilgan shik
 
 O‘zbekiston Respublikasi Oliy sudining sudyasi taftish tartibida berilgan shikoyatni (xususiy shikoyatni) o‘zi chiqargan ajrim bilan birga O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga jinoyat ishi bilan birga o‘tkazadi.
 
+> Izoh (qonun matni emas): Asos bo‘lsa, ishni hay’atga o‘tkazish ajrimi chiqariladi. Eslab qolish: 521¹¹ — rad, 521¹² — o‘tkazish.
+
 ## 521¹³-modda. Shikoyat, protest (xususiy shikoyat, xususiy protest) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga taftish tartibida ko‘rib chiqish uchun kiritilganligi to‘g‘risida xabardor qilish
 
 Mahkum, oqlangan shaxs, ularning himoyachilari, qonuniy vakillari, prokuror, jabrlanuvchi yoki uning vakili, shuningdek fuqaroviy da’vogar, fuqaroviy javobgar yoki ularning vakillari ish taftish tartibida ko‘rib chiqish uchun yuborilganligi to‘g‘risida, agar shikoyat, protest (xususiy shikoyat, xususiy protest) ularning manfaatlariga daxldor bo‘lsa, **uch sutka** ichida xabardor qilinadi.
@@ -59,6 +63,8 @@ Ushbu moddaning birinchi qismida ko‘rsatilgan shaxslarga shikoyatning, protest
 
 Taraflar taftish tartibida berilgan shikoyatga, protestga (xususiy shikoyatga, xususiy protestga) doir e’tiroz bilan birga yangi materiallarni alohida taqdim etishga yoxud ularni talab qilib olish va tekshirish to‘g‘risida, shuningdek o‘zlari ko‘rsatgan jabrlanuvchilarni, guvohlarni, ekspertlarni, mutaxassislarni sudga chaqirish va so‘roq qilish haqida iltimosnoma berishga **haqli**.
 
+> Izoh (qonun matni emas): Ish hay’atga o‘tgani haqida taraflar xabardor qilinadi. Eslab qolish: 521¹³ — xabar.
+
 ## 521¹⁴-modda. Jinoyat ishini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rib chiqish uchun tayyorlash
 
 Jinoyat ishi O‘zbekiston Respublikasi Oliy sudi sudyasining ajrimi shikoyat, protest (xususiy shikoyat, xususiy protest) bilan birga kelib tushganidan keyin O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’ati taftish tartibida shikoyat, protest (xususiy shikoyat, xususiy protest) berilganligi to‘g‘risida mahkumni, oqlangan shaxsni, uning himoyachisini, qonuniy vakilini, prokurorni, jabrlanuvchini, uning vakilini, shuningdek fuqaroviy da’vogarni, fuqaroviy javobgarni, ularning vakillarini, agar shikoyat, protest (xususiy shikoyat, xususiy protest) ularning manfaatlariga daxldor bo‘lsa, ishni ko‘rib chiqish boshlanishidan kamida **uch sutka** oldin xabardor qiladi.
@@ -66,6 +72,8 @@ Jinoyat ishi O‘zbekiston Respublikasi Oliy sudi sudyasining ajrimi shikoyat, p
 Ushbu moddaning birinchi qismida ko‘rsatilgan shaxslarga shikoyatning, protestning (xususiy shikoyatning, xususiy protestning) ko‘chirma nusxasi yuboriladi yoxud taftish instansiyasi sudining internet-resursi orqali ularning elektron nusxalari bilan tanishish mumkinligi to‘g‘risida xabar qilinadi. Bunda taraflarga ularning shikoyatga, protestga (xususiy shikoyatga, xususiy protestga) doir o‘z e’tirozlarini yozma shaklda yoxud elektron hujjat tarzida taqdim etish huquqi, e’tirozlarni taqdim etish muddati ko‘rsatilgan holda, tushuntiriladi. Shikoyat, protest (xususiy shikoyat, xususiy protest) yuzasidan kelib tushgan e’tirozlar jinoyat ishi materiallariga qo‘shib qo‘yiladi.
 
 Ushbu moddaning birinchi qismida nazarda tutilgan talablar bajarilganidan keyin mahkum, oqlangan shaxs, uning himoyachisi, qonuniy vakili, prokuror, jabrlanuvchi, uning vakili, shuningdek fuqaroviy da’vogar, fuqaroviy javobgar, ularning vakillari, agar shikoyat, protest (xususiy shikoyat, xususiy protest) ularning manfaatlariga daxldor bo‘lsa, ish taftish tartibida ko‘riladigan vaqt haqida ishni ko‘rib chiqish boshlanishidan kamida **uch sutka** oldin xabardor qilinadi.
+
+> Izoh (qonun matni emas): Hay’at majlisi tayinlanadi va tayyorlanadi. Eslab qolish: 521¹⁴ — tayyorgarlik.
 
 ## 521¹⁵-modda. Ishni O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi
 
@@ -78,6 +86,8 @@ himoyachi — ushbu Kodeksning 51 va 52-moddalarida ko‘rsatilgan hollarda.
 Mahkum, oqlangan shaxs, ularning himoyachilari va qonuniy vakillari, jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari ishni taftish tartibida ko‘rishda ishtirok etishga **haqli**. Jazoni ijro etish muassasasida bo‘lgan yoki ozodlikni cheklash tariqasidagi jazoni o‘tayotgan mahkumning ishni ko‘rishda ishtirok etishi zarurligi to‘g‘risidagi masala sud tomonidan hal etiladi. Mazkur shaxslar sud majlisida bevosita yoxud videokonferensaloqa tizimidan foydalanish orqali ishtirok etishi mumkin.
 
 Taftish tartibida ko‘rilayotgan ish bo‘yicha sud majlisining joyi, sanasi va vaqti to‘g‘risida o‘z vaqtida xabardor qilingan shaxslarning kelmaganligi ishni ko‘rishga monelik qilmaydi, bundan ushbu moddaning birinchi qismida nazarda tutilgan shaxslar mustasno.
+
+> Izoh (qonun matni emas): Oliy sudda Bosh prokuror vakolat bergan prokuror va moddadagi boshqalar qatnashadi. Eslab qolish: 521¹⁵ — kim qatnashadi.
 
 ## 521¹⁶-modda. Jinoyat ishini taftish tartibida O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida ko‘rish tartibi
 
@@ -109,6 +119,8 @@ Taftish instansiyasi sudining qarorini e’lon qilish ushbu Kodeksning 473, 497�
 
 Taftish instansiyasi sudida sud majlisining bayonnomasi yuritiladi. Sud majlisining bayonnomasi ushbu Kodeksning 426-moddasida ko‘rsatilgan muddatlarda tayyorlanishi kerak. U bilan sud majlisining barcha ishtirokchilari tanishishga **haqli**. Sud majlisining bayonnomasi yuzasidan ushbu Kodeksning 427-moddasida nazarda tutilgan tartibda mulohazalar bildirilishi mumkin.
 
+> Izoh (qonun matni emas): Hay’at ishni ma’ruza va taraflar so‘zi bilan ko‘radi. Eslab qolish: 521¹⁶ — tartib.
+
 ## 521¹⁷-modda. Ishni taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining vakolatlari
 
 O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’ati jinoyat ishini taftish tartibida ko‘rib chiqish natijalari bo‘yicha quyidagi qarorlardan birini qabul qiladi:
@@ -133,6 +145,8 @@ Ushbu modda birinchi qismining 3-bandida nazarda tutilgan hollarda ishni taftish
 
 Jinoyat ishini taftish tartibida ko‘ruvchi O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’ati ushbu Kodeksning 298 va 300-moddalarida nazarda tutilgan asoslar mavjud bo‘lgan taqdirda, shuningdek tegishli mansabdor shaxslarning e’tiborini surishtiruv, dastlabki tergov va sud muhokamasi jarayonida yo‘l qo‘yilgan kamchiliklarga qaratish zarur bo‘lgan taqdirda xususiy ajrim chiqaradi.
 
+> Izoh (qonun matni emas): Oliy sud hay’ati qarorlarni qoldiradi, bekor qiladi, o‘zgartiradi yoki tugatadi. Eslab qolish: 521¹⁷ — vakolat.
+
 ## 521¹⁸-modda. Sud ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish
 
 Sudning ajrimi ustidan berilgan xususiy shikoyat (xususiy protest) ushbu Kodeksning 521¹⁶-moddasida belgilangan qoidalar bo‘yicha ko‘rib chiqiladi.
@@ -153,6 +167,8 @@ Taftish instansiyasi sudi ishni birinchi instansiya, apellyatsiya, kassatsiya yo
 
 7) birinchi instansiya, apellyatsiya, kassatsiya yoki tegishli taftish instansiyasi sudlarining ajrimlarini o‘zgartirishga.
 
+> Izoh (qonun matni emas): Ajrim ustidan xususiy shikoyat ham shu tartibda ko‘riladi. Eslab qolish: 521¹⁸ — xususiy shikoyat.
+
 ## 521¹⁹-modda. Jinoyat ishini taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining hukmi, ajrimi
 
 Jinoyat ishini taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining hukmi, ajrimi ushbu Kodeksning 521⁶-moddasida belgilangan talablarga muvofiq chiqariladi va sudning to‘liq tarkibi tomonidan imzolanadi. Ovoz berishda ozchilik tomonda qolgan sudya hukmga, ajrimga imzo qo‘yib, o‘zining alohida fikrini ushbu Kodeks 472-moddasining talablariga rioya etgan holda yozma shaklda qoldirishga **haqli**.
@@ -160,6 +176,8 @@ Jinoyat ishini taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi O
 Jinoyat ishini taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining hukmi, ajrimi sud majlisi zalida o‘qib eshittiriladi va darhol qonuniy kuchga kiradi.
 
 Ishni taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining hukmi, ajrimi ushbu Kodeks 521⁶-moddasining oltinchi va yettinchi qismlarida belgilangan tartibda ijro etiladi.
+
+> Izoh (qonun matni emas): Hay’at hukmi va ajrimi 521⁶-modda talablariga mos yoziladi. Eslab qolish: 521¹⁹ → 521⁶.
 
 ## 521²⁰-modda. O‘zbekiston Respublikasi Oliy sudining Rayosatiga taftish tartibida protest (xususiy protest) bildirish to‘g‘risidagi iltimosnomaga qo‘yiladigan talablar
 
@@ -179,6 +197,8 @@ O‘zbekiston Respublikasi Oliy sudining Rayosatiga taftish tartibida protest (x
 
 7) iltimosnoma berilgan sana, uni bergan shaxsning imzosi.
 
+> Izoh (qonun matni emas): Rayosatga protest bildirishni so‘rab iltimosnoma beriladi, unda asos ko‘rsatiladi. Eslab qolish: 521²⁰ — protest so‘rash.
+
 ## 521²¹-modda. Ishni O‘zbekiston Respublikasi Oliy sudining Rayosatida taftish tartibida takroran ko‘rish
 
 Taftish instansiyasi sudi jinoyat ishini O‘zbekiston Respublikasi Oliy sudi raisining, Bosh prokurorining ushbu Kodeksning 485-moddasida nazarda tutilgan asoslarga ko‘ra bildirilgan protesti (xususiy protesti) bo‘yicha taftish tartibida takroran ko‘rib chiqadi.
@@ -189,18 +209,20 @@ Ishni taftish tartibida takroran ko‘rib chiqishda O‘zbekiston Respublikasi O
 
 Ishni taftish tartibida takroran ko‘rib chiqish natijalariga ko‘ra O‘zbekiston Respublikasi Oliy sudining Rayosati tomonidan chiqarilgan hukm, qaror uzil-kesildir, bundan ushbu Kodeks 485-moddasining 6 va 7-bandlarida hamda 521⁷-moddasida nazarda tutilgan hollar mustasno.
 
+> Izoh (qonun matni emas): Oliy sud Rayosati ishni Oliy sud raisi yoki Bosh prokuror protesti bilan takroran ko‘radi. Eslab qolish: 521²¹ — eng yuqori pog‘ona.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 521¹¹ | Sud qarorlarini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida qayta ko‘rib chiqish uchun asoslar mavjud emasligi to‘g‘risidagi ajrim |
-| 521¹² | Taftish tartibida berilgan shikoyatni (xususiy shikoyatni) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga ko‘rib chiqish uchun o‘tkazish to‘g‘risidagi ajrim |
-| 521¹³ | Shikoyat, protest (xususiy shikoyat, xususiy protest) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga taftish tartibida ko‘rib chiqish uchun kiritilganligi to‘g‘risida xabardor qilish |
-| 521¹⁴ | Jinoyat ishini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rib chiqish uchun tayyorlash |
-| 521¹⁵ | Ishni O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi |
-| 521¹⁶ | Jinoyat ishini taftish tartibida O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida ko‘rish tartibi |
-| 521¹⁷ | Ishni taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining vakolatlari |
-| 521¹⁸ | Sud ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish |
-| 521¹⁹ | Jinoyat ishini taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining hukmi, ajrimi |
-| 521²⁰ | O‘zbekiston Respublikasi Oliy sudining Rayosatiga taftish tartibida protest (xususiy protest) bildirish to‘g‘risidagi iltimosnomaga qo‘yiladigan talablar |
-| 521²¹ | Ishni O‘zbekiston Respublikasi Oliy sudining Rayosatida taftish tartibida takroran ko‘rish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 521¹¹ | Sud qarorlarini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida qayta ko‘rib chiqish uchun asoslar mavjud emasligi to‘g‘risidagi ajrim | 521¹¹ — rad, 521¹² — o‘tkazish |
+| 521¹² | Taftish tartibida berilgan shikoyatni (xususiy shikoyatni) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga ko‘rib chiqish uchun o‘tkazish to‘g‘risidagi ajrim | 521¹¹ — rad, 521¹² — o‘tkazish |
+| 521¹³ | Shikoyat, protest (xususiy shikoyat, xususiy protest) O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga taftish tartibida ko‘rib chiqish uchun kiritilganligi to‘g‘risida xabardor qilish | 521¹³ — xabar |
+| 521¹⁴ | Jinoyat ishini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rib chiqish uchun tayyorlash | 521¹⁴ — tayyorgarlik |
+| 521¹⁵ | Ishni O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rishda taraflarning sud majlisida ishtirok etishi | 521¹⁵ — kim qatnashadi |
+| 521¹⁶ | Jinoyat ishini taftish tartibida O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida ko‘rish tartibi | 521¹⁶ — tartib |
+| 521¹⁷ | Ishni taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining vakolatlari | 521¹⁷ — vakolat |
+| 521¹⁸ | Sud ajrimi ustidan berilgan xususiy shikoyatni (xususiy protestni) ko‘rib chiqish | 521¹⁸ — xususiy shikoyat |
+| 521¹⁹ | Jinoyat ishini taftish tartibida ko‘rib chiquvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining hukmi, ajrimi | 521¹⁹ → 521⁶ |
+| 521²⁰ | O‘zbekiston Respublikasi Oliy sudining Rayosatiga taftish tartibida protest (xususiy protest) bildirish to‘g‘risidagi iltimosnomaga qo‘yiladigan talablar | 521²⁰ — protest so‘rash |
+| 521²¹ | Ishni O‘zbekiston Respublikasi Oliy sudining Rayosatida taftish tartibida takroran ko‘rish | 521²¹ — eng yuqori pog‘ona |

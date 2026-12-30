@@ -37,6 +37,8 @@ Fuqaroviy da’voni qanoatlantirganda yoki boshqa mulkiy undirishlarni qo‘llay
 
 Diplomatik vakolatxonalarning binolaridagi va diplomatik vakillarga qarashli mol-mulkni xatlashda ushbu Kodeksning 165-moddasida nazarda tutilgan qoidalarga rioya qilinishi kerak.
 
+> Izoh (qonun matni emas): Da’voni ta’minlash uchun ayblanuvchi yoki javobgar mulki xatlanadi, zaruriy buyumlar bundan mustasno. Eslab qolish: 290 — mulkni muzlatish.
+
 ## 290¹-modda. Mol-mulkni xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish
 
 Mol-mulkni xatlash to‘g‘risidagi iltimosnoma surishtiruv yoki dastlabki tergov yuritilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan, mazkur sudning sudyasi bo‘lmagan yoxud mol-mulkni xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqishda uning ishtirokini istisno etuvchi holatlar mavjud bo‘lgan taqdirda esa Qoraqalpog‘iston Respublikasi sudi, viloyat, Toshkent shahar sudi raisining ko‘rsatmasiga binoan boshqa tegishli sudning tergov sudyasi tomonidan yakka tartibda ko‘rib chiqiladi.
@@ -48,6 +50,8 @@ Sud majlisida prokuror, zarur hollarda tergovchi, surishtiruvchi, gumon qilinuvc
 Sud majlisining o‘tkazilish joyi, sanasi va vaqti haqida lozim darajada xabardor qilingan shaxslarning sud majlisiga kelmaganligi mol-mulkni xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish uchun monelik qilmaydi.
 
 Mol-mulkni xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish prokurorning ma’ruzasi bilan boshlanadi, u mazkur protsessual harakatni o‘tkazish zaruratini asoslab beradi, keyin taqdim etilgan materiallar tekshiriladi. Shundan keyin sudya ajrim chiqarish uchun alohida xonaga kiradi.
+
+> Izoh (qonun matni emas): Mulkni xatlash iltimosnomasini tergov sudyasi 8 soatda ko‘radi. Eslab qolish: 290¹ — 8 soat.
 
 ## 290²-modda. Sud ajrimi
 
@@ -73,17 +77,23 @@ sudyaning ajrimini bekor qilishga va mol-mulkni xatlashga rozilik berishga yoki 
 
 Mol-mulkni xatlash rad etilgan taqdirda, mazkur masala bo‘yicha takroran sudga murojaat qilishga mol-mulkni xatlashni taqozo etadigan yangi holatlar yuzaga kelganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Sudya xatlashga ruxsat beradi yoki rad etadi. Eslab qolish: 290² — ajrim.
+
 ## 291-modda. Mol-mulkni xatlash bayonnomasi
 
 Surishtiruvchi yoki tergovchi mol-mulkni xatlash to‘g‘risida ushbu Kodeksning 90 — 92-moddalari talablariga rioya qilgan holda **ikki nafardan** kam bo‘lmagan xolislar ishtirokida bayonnoma tuzadi. Bayonnomada xatlangan barcha mol-mulkning nomi, o‘lchovi, og‘irligi, eskirish darajasi va boshqa o‘ziga xos belgilari sanab o‘tilib, mol-mulkni xatlayotgan shaxsning harakatlari to‘g‘risidagi va bayonnomaga kiritilgan mol-mulkning uchinchi shaxslarga tegishliligi haqidagi arzlar bayon etiladi. Mol-mulk olib qo‘yilgan taqdirda aynan nimaning olinganligi va qayerga yoki kimga saqlash uchun topshirilganligi bayonnomada ko‘rsatiladi.
 
 Mol-mulkni xatlash chog‘ida uni yashirish, yo‘q qilib yuborish yoki shikastlashga urinishlar qilingan bo‘lsa, surishtiruvchi yoki tergovchi tomonidan qo‘llangan choralar ko‘rsatilib, bayonnomada aks ettirilishi lozim.
 
+> Izoh (qonun matni emas): Xatlash bayonnomasi kamida 2 xolis bilan tuziladi, buyumlar ro‘yxatlanadi. Eslab qolish: 291 — 2 xolis.
+
 ## 292-modda. Mol-mulk xatlanganligi to‘g‘risidagi bayonnomaning nusxasini taqdim qilish majburiyligi
 
 Mol-mulk xatlanganligi to‘g‘risidagi bayonnomaning nusxasi mol-mulki ro‘yxatga olingan shaxsga yoki uning voyaga yetgan oila a’zolaridan biriga, ular bo‘lmagan taqdirda, mol-mulk ro‘yxatga olingan hududdagi fuqarolarning o‘zini o‘zi boshqarish organi vakiliga topshirilib tilxat olinadi.
 
 Korxona, muassasa, tashkilot yoki diplomatiya vakolatxonasi hududidagi mol-mulkni ro‘yxatga olish o‘tkazilgan bo‘lsa, mol-mulk xatlanganligi to‘g‘risidagi bayonnomaning nusxasi tegishli ma’muriyat yoki diplomatiya vakolatxonasi vakiliga topshirilib, qo‘l qo‘ydirib olinadi.
+
+> Izoh (qonun matni emas): Bayonnoma nusxasi mulk egasi yoki oila a’zosiga beriladi. Eslab qolish: 292 — nusxa.
 
 ## 293-modda. Xatlash chog‘ida mol-mulkni baholash
 
@@ -92,6 +102,8 @@ Xatlanayotgan mol-mulk surishtiruvchi yoki tergovchi tomonidan uning eskirish da
 Pullar, obligatsiyalar, cheklar, aksiyalar va boshqa qimmatli qog‘ozlar o‘z qiymati bo‘yicha hisobga olinadi.
 
 Hukmning fuqaroviy da’vo qismi ijrosini ta’minlash uchun mol-mulkni xatlashda bayonnomaga qiymati ziyonni qoplash uchun yetarli mol-mulk kiritiladi. Bunda mulkdor yoki mol-mulk egasi, o‘zining fikricha, qaysi mol-mulkni bayonnomaga kiritish zarur deb hisoblasa, shu mol-mulkni ko‘rsatishga **haqlidir**.
+
+> Izoh (qonun matni emas): Mulk eskirishini hisobga olib, bozor narxida baholanadi. Eslab qolish: 293 — bozor narxi.
 
 ## 294-modda. Xatlangan mol-mulkni olib qo‘yish va saqlash
 
@@ -103,19 +115,23 @@ Muomalada bo‘lishi man qilingan ashyolar har qanday hollarda ham olib qo‘yil
 
 Bank muassasalarida saqlanayotgan pullar, shuningdek davlat zayomi obligatsiyalari, aksiyalar va boshqa qimmatli qog‘ozlar olib qo‘yilmaydi, lekin mol-mulk xatlangani to‘g‘risidagi qarorni yoki ajrimni olish bilanoq, ularni xarjlash operatsiyalari to‘xtatib qo‘yiladi.
 
+> Izoh (qonun matni emas): Xatlangan mulk olib qo‘yilib yoki egasida, asrash tilxati bilan saqlanadi. Eslab qolish: 294 — asra.
+
 ## 295-modda. Mol-mulk xatlanganligini bekor qilish
 
 Oqlov hukmi qonuniy kuchga kirganda, jinoyat ishi tugatilganda, shuningdek fuqaroviy da’vogar o‘z da’vosidan voz kechganda hamda fuqaroviy da’voni qanoatlantirish yuzasidan ko‘rilgan choralarga sabab bo‘lgan asoslar bartaraf etilgan boshqa hollarda mol-mulkning xatlanganligi bekor qilinadi. Bunda garov reyestridan mol-mulkni xatlash to‘g‘risidagi yozuv chiqarib tashlanadi.
 
+> Izoh (qonun matni emas): Oqlansa, ish tugatilsa, da’vodan voz kechilsa, xatlash bekor qilinadi. Eslab qolish: 295 — bekor.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 290 | Mol-mulkni xatlash asoslari va tartibi |
-| 290¹ | Mol-mulkni xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish |
-| 290² | Sud ajrimi |
-| 291 | Mol-mulkni xatlash bayonnomasi |
-| 292 | Mol-mulk xatlanganligi to‘g‘risidagi bayonnomaning nusxasini taqdim qilish majburiyligi |
-| 293 | Xatlash chog‘ida mol-mulkni baholash |
-| 294 | Xatlangan mol-mulkni olib qo‘yish va saqlash |
-| 295 | Mol-mulk xatlanganligini bekor qilish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 290 | Mol-mulkni xatlash asoslari va tartibi | 290 — mulkni muzlatish |
+| 290¹ | Mol-mulkni xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish | 290¹ — 8 soat |
+| 290² | Sud ajrimi | 290² — ajrim |
+| 291 | Mol-mulkni xatlash bayonnomasi | 291 — 2 xolis |
+| 292 | Mol-mulk xatlanganligi to‘g‘risidagi bayonnomaning nusxasini taqdim qilish majburiyligi | 292 — nusxa |
+| 293 | Xatlash chog‘ida mol-mulkni baholash | 293 — bozor narxi |
+| 294 | Xatlangan mol-mulkni olib qo‘yish va saqlash | 294 — asra |
+| 295 | Mol-mulk xatlanganligini bekor qilish | 295 — bekor |

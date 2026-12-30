@@ -17,6 +17,8 @@ Ushlab turish jinoyatni sodir etishda gumon qilinayotgan shaxsni uning jinoiy fa
 
 Ushlab turish jinoyat ishi qo‘zg‘atilgunga qadar ham, ish qo‘zg‘atilganidan keyin ham amalga oshirilishi mumkin. Keyingi holatda ushlab turishga faqat surishtiruvchining, tergovchining yoki prokurorning qaroriga binoan yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Ushlash maqsadi: jinoyatni to‘xtatish, qochish va dalil yo‘q qilishning oldini olish. Eslab qolish: 220 — nega, 221 — qachon.
+
 ## 221-modda. Ushlab turish asoslari
 
 Jinoyatni sodir etishda gumon qilingan shaxs quyidagi asoslar mavjud bo‘lganda ushlab turilishi mumkin:
@@ -29,11 +31,13 @@ Jinoyatni sodir etishda gumon qilingan shaxs quyidagi asoslar mavjud bo‘lganda
 
 4) shaxsni jinoyat sodir etishda gumon qilish uchun asos bo‘ladigan ma’lumotlar mavjud bo‘lib, u qochmoqchi bo‘lsa yoki doimiy yashaydigan joyi yo‘q yoxud shaxsi aniqlanmagan bo‘lsa.
 
-> Izoh (qonun matni emas): Ushlab turish asoslari. Eslab qolish: 221 nega, 226 qancha.
+> Izoh (qonun matni emas): Asoslar: jinoyat ustida qo‘lga tushsa, guvoh ko‘rsatsa, izi topilsa, qochmoqchi, manzili yo‘q yoki shaxsi noma’lum bo‘lsa. Eslab qolish: Ustida – guvoh – iz – qochish.
 
 ## 222-modda. Jinoyat ishi qo‘zg‘atilgunga qadar gumon qilinuvchini ushlab turish huquqiga ega bo‘lgan shaxslar
 
 Ichki ishlar organining, tergovga qadar tekshiruvni, surishtiruvni yoki dastlabki tergovni amalga oshiruvchi boshqa organning xodimi, shuningdek muomalaga layoqatli har qanday shaxs ushbu Kodeksning 221-moddasida ko‘rsatilgan asoslar mavjud bo‘lgan taqdirda, jinoyat sodir etishda gumon qilingan shaxsni ushlash va yaqin oradagi ichki ishlar organiga yoki huquqni muhofaza qiluvchi boshqa organga olib kelishga **haqlidir**.
+
+> Izoh (qonun matni emas): Asos bo‘lsa, faqat xodim emas, har qanday layoqatli odam ushlab, organga olib boradi. Eslab qolish: 222 — oddiy odam ham ushlaydi.
 
 ## 224-modda. Jinoyat ishi qo‘zg‘atilgunga qadar ushlab turish tartibi
 
@@ -65,6 +69,8 @@ Agar ushlangan shaxs ish yuritilayotgan tilni bilmasa yoki yetarlicha bilmasa, g
 
 Vakolatli shaxslar va fuqarolar qonunga xilof yoki asossiz ushlab turganlik yoxud ushlash vaqtida vakolatlari doirasidan chetga chiqqanlik uchun qonunda belgilangan javobgarlikka tortiladi.
 
+> Izoh (qonun matni emas): Ushlagan xodim o‘zini tanishtiradi, huquqini tushuntiradi va organga keltiradi. Eslab qolish: 224 — “sizning huquqingiz...”.
+
 ## 225-modda. Ushlab turish bayonnomasini tuzish va ushlab turishning asosliligini tekshirish
 
 Ushlab turilgan shaxs ichki ishlar organiga yoki huquqni muhofaza qiluvchi boshqa organga keltirilganidan so‘ng huquqni muhofaza qiluvchi organning navbatchisi yoki boshqa xodimi ushlab turish bayonnomasini boshliqning ko‘rsatmasiga binoan darhol tuzishi, unda quyidagilarni ko‘rsatishi kerak:
@@ -91,6 +97,8 @@ Shaxs amalda ushlangan yoki uni jinoyat joyida ushlash bilan bog‘liq tezkor-qi
 
 Ushlab turish, jinoyat ishi qo‘zg‘atish, ishda gumon qilinuvchi tariqasida ishtirok etishga jalb qilish to‘g‘risidagi qarorlar darhol gumon qilinuvchiga e’lon qilinadi, ayni vaqtda unga ushbu Kodeksning 48-moddasida nazarda tutilgan huquqlari tushuntiriladi va tanlangan yoki tayinlangan himoyachiga tanishib chiqish uchun taqdim etiladi. Qaror bilan tanishtirilgani va huquqlari tushuntirilgani qarorda qayd etilib, vakolatli shaxs va ushlangan shaxs tomonidan imzolanib, tasdiqlanadi. Bunda ushlangan shaxs ushlab keltirilgan paytdan boshlab **yigirma to‘rt soatdan** kechiktirilmay so‘roq qilinishi lozim.
 
+> Izoh (qonun matni emas): Keltirilgach bayonnoma tuziladi, asos tekshiriladi, 24 soatda so‘roq qilinadi. Eslab qolish: 225 — 24 soat.
+
 ## 226-modda. Ushlab turish muddati
 
 Ushlab turish muddati shaxs amalda ushlangan paytdan (erkin harakatlanishga bo‘lgan huquqlarning haqiqiy cheklangan payti) e’tiboran ko‘pi bilan **qirq sakkiz soatni** tashkil etadi. Surishtiruvchi, tergovchi yoki prokuror tomonidan zarur va yetarli asoslar taqdim etilganda ushlab turish sudning qarori bilan qo‘shimcha ravishda **qirq sakkiz soatga** uzaytirilishi mumkin.
@@ -99,13 +107,15 @@ Ushlab turish muddati tugagunga qadar va asoslar mavjud bo‘lganda shaxs ayblan
 
 Alohida hollarda, ushlab turilgan gumon qilinuvchiga nisbatan sud tomonidan qamoqqa olish, uy qamog‘i yoki garov tarzidagi ehtiyot choralari qo‘llanilishi mumkin. Bunda gumon qilinuvchiga u ushlangan kundan e’tiboran **o‘n kun** ichida ayblov e’lon qilinishi kerak. Aks holda ehtiyot chorasi bekor qilinadi va shaxs qamoqdan yoki uy qamog‘idan ozod etiladi, garov esa garovga qo‘yuvchiga qaytariladi. Jinoyat ishi qo‘zg‘atilganidan keyin va ushlab turishning butun muddati mobaynida ishni yuritish o‘ziga taalluqli bo‘lgan surishtiruvchi va tergovchi jinoyatni sodir etish holatlarini aniqlash, ushlab turishning asosli ekanligini tekshirish uchun o‘z vakolatlari doirasida tergov harakatlari o‘tkazishi mumkin.
 
-> Izoh (qonun matni emas): 48 soat, sud yana 48 soatga uzaytirishi mumkin. Eslab qolish: 48 + 48.
+> Izoh (qonun matni emas): Ushlab turish 48 soatdan oshmaydi. Sud yana 48 soatga uzaytirishi mumkin. Eslab qolish: 48 + 48.
 
 ## 227-modda. Surishtiruvchining, tergovchining yoki prokurorning qaroriga binoan ushlab turish
 
 Surishtiruvchining, tergovchining yoki prokurorning ushlab turish, gumon qilinuvchi tariqasida ishda ishtirok etishga jalb qilish haqidagi qarori asosida ichki ishlar organi yoki huquqni muhofaza qiluvchi boshqa organ xodimi ushlangan shaxsni ushbu Kodeksning 224-moddasi qoidalariga rioya etgan holda eng yaqin ichki ishlar organiga yoki huquqni muhofaza qiluvchi boshqa organga darhol olib borishi **shart**. Amalga oshirilgan ushlab turish to‘g‘risida ushlab turish haqida qaror chiqargan vakolatli shaxs darhol xabardor qilinishi lozim.
 
 Gumon qilinuvchi haqiqiy ushlangan paytdan boshlab o‘tgan vaqt ayblanuvchini qamoqda saqlash yoki uning uy qamog‘ida bo‘lishi hamda Jinoyat kodeksining 62-moddasida belgilanganiga mutanosib ravishda sud tomonidan tayinlangan jazo muddatiga kiritiladi.
+
+> Izoh (qonun matni emas): Ish qo‘zg‘atilgandan keyin ushlash tergovchi, surishtiruvchi yoki prokuror qarori bilan. Eslab qolish: 227 — qaror bilan.
 
 ## 228-modda. Ushlab turilganlarni saqlash joylari
 
@@ -117,6 +127,8 @@ Jazoni ijro etish muassasalarida ushlab turilganlarni saqlash uchun maxsus kamer
 
 Ushlab turilganlarni qamoqda saqlash joylarida saqlash tartibi va shart-sharoitlari qonunda belgilanadi.
 
+> Izoh (qonun matni emas): Ushlanganlar vaqtincha saqlash hibsxonasi yoki xizmat binosida saqlanadi. Eslab qolish: 228 — qayerda.
+
 ## 230-modda. Ushlab turilganlarga uchrashish uchun ruxsat berish
 
 Ushlab turilgan shaxsga himoyachi bilan uchrashuvga ushbu Kodeks 46-moddasining birinchi qismida va 48-moddasining birinchi qismida nazarda tutilgan qoidalarga ko‘ra ruxsat beriladi.
@@ -124,6 +136,8 @@ Ushlab turilgan shaxsga himoyachi bilan uchrashuvga ushbu Kodeks 46-moddasining 
 Ushlab turilgan shaxsga himoyachi bilan birinchi xoli uchrashuvga birinchi so‘roqqacha ruxsat beriladi. Qamoqqa olish tarzidagi ehtiyot chorasi tanlanayotgan ushlab turilgan shaxsning himoyachi bilan uchrashuviga ushbu Kodeks 226-moddasining birinchi va ikkinchi qismlarida nazarda tutilgan ehtiyot chorasi qo‘llanilishi lozim bo‘lgan, muddatlar inobatga olingan holda ruxsat beriladi hamda uchrashuv surishtiruvchi, tergovchi va prokuror tomonidan **ikki soatga** qadar cheklanishi mumkin.
 
 Ushlab turilgan shaxsga qarindoshlari va boshqa shaxslar bilan uchrashuvga ushlab turilgan shaxslar saqlanadigan joyning ma’muriyati ushlab turish to‘g‘risidagi materiallar qaysi tergovchi yoki surishtiruvchining ish yurituvida bo‘lsa, faqat o‘sha tergovchi yoki surishtiruvchining yozma ruxsati asosida ijozat beradi, himoyachi bilan uchrashuv bundan mustasno.
+
+> Izoh (qonun matni emas): Ushlangan himoyachi bilan xoli uchrashadi, yaqinlari bilan ruxsat asosida. Eslab qolish: 230 — uchrashuv.
 
 ## 234-modda. Ushlab turilganni ozod qilish asoslari va tartibi
 
@@ -143,22 +157,26 @@ Prokurorning, tergovchining yoki surishtiruvchining ushlab turilgan shaxsni ozod
 
 Zarur hollarda ushlab turilganlar saqlanadigan joyning ma’muriyati ozod qilingan shaxslarning yashash joyiga tekin jo‘nab ketishini ta’minlaydi; ularning iltimosiga ko‘ra, ushlab turilganlar saqlanadigan joyda bo‘lgan vaqti haqida ma’lumotnoma beradi.
 
+> Izoh (qonun matni emas): Ozod qilinadi: gumon tasdiqlanmasa, qamoq kerak bo‘lmasa, muddat tugasa, tartib buzilgan bo‘lsa. Eslab qolish: 234 — ozod.
+
 ## 235-modda. Ushlab turish tufayli yetkazilgan ziyonni undirish
 
 Shaxsga qonunsiz ushlab turish tufayli yetkazilgan ziyon, basharti keyinchalik unga nisbatan oqlov hukmi chiqarilgan bo‘lsa yoki ushbu Kodeksning 83-moddasida nazarda tutilgan asoslarga ko‘ra ish tugatilgan bo‘lsa, to‘liq hajmda qoplanadi.
+
+> Izoh (qonun matni emas): Keyinchalik oqlangan shaxsning noqonuniy ushlashdan ko‘rgan zarari qoplanadi. Eslab qolish: 235 — ushlash uchun tovon.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 220 | Ushlab turish maqsadi |  |
-| 221 | Ushlab turish asoslari | 221 nega, 226 qancha |
-| 222 | Jinoyat ishi qo‘zg‘atilgunga qadar gumon qilinuvchini ushlab turish huquqiga ega bo‘lgan shaxslar |  |
-| 224 | Jinoyat ishi qo‘zg‘atilgunga qadar ushlab turish tartibi |  |
-| 225 | Ushlab turish bayonnomasini tuzish va ushlab turishning asosliligini tekshirish |  |
-| 226 | 48 soat, sud yana 48 soatga uzaytirishi mumkin | 48 + 48 |
-| 227 | Surishtiruvchining, tergovchining yoki prokurorning qaroriga binoan ushlab turish |  |
-| 228 | Ushlab turilganlarni saqlash joylari |  |
-| 230 | Ushlab turilganlarga uchrashish uchun ruxsat berish |  |
-| 234 | Ushlab turilganni ozod qilish asoslari va tartibi |  |
-| 235 | Ushlab turish tufayli yetkazilgan ziyonni undirish |  |
+| 220 | Ushlab turish maqsadi | 220 — nega, 221 — qachon |
+| 221 | Ushlab turish asoslari | Ustida – guvoh – iz – qochish |
+| 222 | Jinoyat ishi qo‘zg‘atilgunga qadar gumon qilinuvchini ushlab turish huquqiga ega bo‘lgan shaxslar | 222 — oddiy odam ham ushlaydi |
+| 224 | Jinoyat ishi qo‘zg‘atilgunga qadar ushlab turish tartibi | 224 — “sizning huquqingiz...” |
+| 225 | Ushlab turish bayonnomasini tuzish va ushlab turishning asosliligini tekshirish | 225 — 24 soat |
+| 226 | Ushlab turish muddati | 48 + 48 |
+| 227 | Surishtiruvchining, tergovchining yoki prokurorning qaroriga binoan ushlab turish | 227 — qaror bilan |
+| 228 | Ushlab turilganlarni saqlash joylari | 228 — qayerda |
+| 230 | Ushlab turilganlarga uchrashish uchun ruxsat berish | 230 — uchrashuv |
+| 234 | Ushlab turilganni ozod qilish asoslari va tartibi | 234 — ozod |
+| 235 | Ushlab turish tufayli yetkazilgan ziyonni undirish | 235 — ushlash uchun tovon |

@@ -19,19 +19,27 @@ Birinchi instansiya sudi jinoyat ishi bo‘yicha hukm yoki ajrim chiqarish **huq
 
 Taftish instansiyasi sudi birinchi instansiya sudining apellyatsiya yoki kassatsiya, tegishli taftish instansiyasi sudida ko‘rib chiqilgan hukmlari va ajrimlari ustidan, shuningdek apellyatsiya yoki kassatsiya, tegishli taftish instansiyasi sudining hukmlari yoxud ajrimlari ustidan berilgan shikoyatlar (protestlar) bo‘yicha ishlarni ko‘rib, hukm, ajrim yoxud qaror chiqaradi.
 
+> Izoh (qonun matni emas): Jinoyat ishlarini Oliy sud, viloyat va unga teng sudlar, tuman (shahar) sudlari va harbiy sudlar ko‘radi. Eslab qolish: 28 — sudlar.
+
 ## 29-modda. Sudning vakolatlari
 
 Sudning vakolatlariga: qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash yoxud qamoqda saqlash yoki uy qamog‘i muddatini uzaytirish masalalari bilan bog‘liq iltimosnoma, shikoyat va protestni ehtiyot chorasini qo‘llash to‘g‘risida ajrim chiqargan sudni albatta xabardor qilgan holda ko‘rib chiqish; pasportning (harakatlanish hujjatining) amal qilishini to‘xtatib turish to‘g‘risidagi iltimosnomani ko‘rib chiqish; O‘zbekiston Respublikasidan chiqish huquqini vaqtincha cheklash haqidagi iltimosnomani ko‘rib chiqish; ayblanuvchini lavozimidan chetlashtirish to‘g‘risidagi, shaxsni tibbiy muassasaga joylashtirish haqidagi yoki ayblanuvchining tibbiy muassasada bo‘lishi muddatini uzaytirish to‘g‘risidagi, murdani eksgumatsiya qilish haqidagi, pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi, tintuv o‘tkazish haqidagi, telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish to‘g‘risidagi, mol-mulkni xatlash haqidagi iltimosnomalarni ko‘rib chiqish; prokurorning amnistiya aktiga asosan jinoyat ishini qo‘zg‘atishni rad qilish to‘g‘risidagi yoki jinoyat ishini tugatish haqidagi yoxud mahkumni jazodan ozod qilish to‘g‘risidagi iltimosnomasini ko‘rib chiqish; prokurorning guvoh va jabrlanuvchining (fuqaroviy da’vogarning) ko‘rsatuvlarini oldindan mustahkamlash to‘g‘risidagi iltimosnomasini ko‘rib chiqish; prokurorning xorijiy davlat sudining qarorini tan olish va ijroga qaratish to‘g‘risidagi iltimosnomasini ko‘rib chiqish; jinoyat ishini sud muhokamasiga tayyorlash; dastlabki eshituv o‘tkazish; ishni muhokama qilish va hukm chiqarish yoki boshqa qaror qabul qilish; ishni apellyatsiya, kassatsiya va taftish tartibida ko‘rib chiqish; hukmni ijro ettirish kiradi.
 
 Yuqori sudlar, bundan tashqari, o‘z vakolatlari doirasida quyi sudlarning sudlov faoliyati ustidan nazoratni amalga oshiradilar.
 
+> Izoh (qonun matni emas): Sud vakolati: qamoq masalasi, ishni ko‘rish, hukm chiqarish va boshqalar. Eslab qolish: 29 — sud, 31¹ — tergov sudyasi.
+
 ## 30-modda. Sudyalar va xalq maslahatchilari
 
 Jinoyat ishini ko‘rishda ushbu sud tarkibiga tayinlangan yoki saylangan sudyalar va xalq maslahatchilari qatnashadilar.
 
+> Izoh (qonun matni emas): Ishni sudya va xalq maslahatchilari ko‘radi. Eslab qolish: 30 — kim ko‘radi.
+
 ## 31-modda. Sudyaning vakolatlari
 
 Sudya yakka o‘zi yoki sud tarkibida ish tutib, ushbu Kodeksning 29-moddasida nazarda tutilgan vakolatlarni amalga oshiradi. Bundan tashqari, sudya ishni sud muhokamasiga tayyorlash bilan bog‘liq harakatlarni bajaradi, sud majlisida raislik qiladi va ushbu Kodeksda nazarda tutilgan boshqa huquq va majburiyatlarni amalga oshiradi.
+
+> Izoh (qonun matni emas): Sudya yakka yoki tarkibda ishni sudga tayyorlaydi, majlisni boshqaradi. Eslab qolish: 31 — sudya.
 
 ## 31¹-modda. Tergov sudyasining vakolatlari
 
@@ -41,6 +49,8 @@ Tergov sudyasining vakolatlari jumlasiga: qamoqqa olish yoki uy qamog‘i tarzid
 
 Ushbu moddaning ikkinchi qismida nazarda tutilgan vakolatlar tergov sudyasi tomonidan ushbu Kodeksning 416 va 417-moddalari tartibida qo‘shimcha protsessual harakatlarni bajarish chog‘ida ham amalga oshiriladi.
 
+> Izoh (qonun matni emas): Tergov sudyasi tergov paytida qamoq, tintuv, telefonni eshitish kabi masalalarni hal qiladi va huquqlarga rioyani nazorat qiladi. Eslab qolish: 29 — sud, 31¹ — tergov sudyasi.
+
 ## 32-modda. Sud majlisi kotibi
 
 Sud majlisida sud majlisi kotibi vazifalarini sudyaning yordamchisi (katta yordamchisi) bajaradi.
@@ -48,6 +58,8 @@ Sud majlisida sud majlisi kotibi vazifalarini sudyaning yordamchisi (katta yorda
 Sud majlisi kotibi jinoyat ishini sud majlisida ko‘rish uchun tayyorlaydi; sud muhokamasining vaqti va joyi to‘g‘risida protsess ishtirokchilarini xabardor qiladi; sudga chaqirilgan protsess ishtirokchilarining kelgan-kelmaganligini tekshiradi, hozir bo‘lmagan shaxslarning kelmaganligi sababini aniqlab, bu haqda sudga ma’lum qiladi; sud majlislari bayonnomasini yuritadi; raislik qiluvchining sud muhokamasini tayyorlash va o‘tkazish bilan bog‘liq boshqa topshiriqlarini bajaradi.
 
 Sud majlisi kotibi bayonnomada sudning harakatlari va qarorlarini, shuningdek sud majlisi barcha ishtirokchilarining harakatlari, arizalari, iltimosnomalari, ko‘rsatuvlarini to‘liq va to‘g‘ri bayon qilib borishi **shart**.
+
+> Izoh (qonun matni emas): Kotib ishni majlisga tayyorlaydi va bayonnoma yuritadi. Eslab qolish: 32 — kotib.
 
 ## 33-modda. Prokuror
 
@@ -57,7 +69,7 @@ Prokuror surishtiruv va dastlabki tergov bosqichlarida qonunning buzilishini, ki
 
 Prokuror o‘z vakolatlarini har qanday organ va mansabdor shaxsdan mustaqil ravishda, faqat qonunga bo‘ysunib va O‘zbekiston Respublikasining Bosh prokurori ko‘rsatmalariga tayangan holda amalga oshiradi.
 
-> Izoh (qonun matni emas): Prokuror. Eslab qolish: 33 prokuror, 38 surishtiruv.
+> Izoh (qonun matni emas): Prokuror surishtiruv va tergovda qonunlar ijrosini nazorat qiladi. Eslab qolish: 33 kim, 34 vakolat.
 
 ## 34-modda. Prokurorning vakolatlari
 
@@ -65,9 +77,13 @@ Prokuror surishtiruv va dastlabki tergov bosqichlarida ushbu Kodeksning 243, 382
 
 Prokuror sud muhokamasida qatnashib, ushbu Kodeksning 409-moddasida nazarda tutilgan vakolatlarni amalga oshiradi.
 
+> Izoh (qonun matni emas): Prokuror tergovni nazorat qiladi, sudda davlat ayblovini quvvatlaydi. Eslab qolish: 33 kim, 34 vakolat.
+
 ## 35-modda. Tergovchi
 
 Jinoyat ishi bo‘yicha dastlabki tergovni prokuratura, O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamenti, ichki ishlar organlarining va davlat xavfsizlik xizmatining tergovchilari olib boradilar.
+
+> Izoh (qonun matni emas): Dastlabki tergovni prokuratura, ichki ishlar, davlat xavfsizlik xizmati va moddada sanalgan organ tergovchilari olib boradi. Eslab qolish: 35 kim, 36 vakolat.
 
 ## 36-modda. Tergovchining vakolatlari
 
@@ -79,6 +95,8 @@ Tergovchi prokurorning shaxsni ishda ayblanuvchi tariqasida ishtirok etishga jal
 
 Tergovchining o‘z yuritishidagi ish yuzasidan qonunga muvofiq bergan yozma topshiriqlari va chiqargan qarorlari barcha korxonalar, muassasalar, tashkilotlar, mansabdor shaxslar va fuqarolar tomonidan ijro etilishi **majburiydir**.
 
+> Izoh (qonun matni emas): Tergovchi ish qo‘zg‘atadi, tugatadi, ushlaydi, so‘roq qiladi, dalil to‘playdi. Eslab qolish: 35 kim, 36 vakolat.
+
 ## 37-modda. Tergov boshqarmasi, bo‘limi, bo‘linmasi, guruhi boshlig‘ining va uning o‘rinbosarining vakolatlari
 
 Tergov boshqarmasi, bo‘limi, bo‘linmasi, guruhining boshlig‘i va uning o‘rinbosari o‘z vakolatlari doirasida jinoyatlarni ochish va ularning oldini olish yuzasidan tergovchilarning o‘z vaqtida harakat qilishini nazorat etadilar, jinoyat ishlari bo‘yicha dastlabki tergovni to‘la, har tomonlama va xolisona olib borish choralarini ko‘radilar.
@@ -88,6 +106,8 @@ Tergov boshqarmasi, bo‘limi, bo‘linmasi, guruhining boshlig‘i va uning o�
 Tergov boshqarmasi, bo‘limi, bo‘linmasi, guruhi boshlig‘ining va uning o‘rinbosarining ish yuzasidan ko‘rsatmalari tergovchiga yozma tarzda beriladi va ularning ijro etilishi **majburiydir**.
 
 Olingan ko‘rsatmalar ustidan prokurorga shikoyat qilinishi, ushbu Kodeks 36-moddasining uchinchi qismida nazarda tutilgan hollarni istisno etganda, ularning ijro etilishini to‘xtatib qo‘ymaydi.
+
+> Izoh (qonun matni emas): Tergov bo‘limi boshlig‘i tergovchilar ishini nazorat qiladi va ko‘rsatma beradi. Eslab qolish: 37 — boshliq.
 
 ## 38-modda. Surishtiruv
 
@@ -103,7 +123,7 @@ Jinoyat ishlari bo‘yicha surishtiruv:
 
 5) O‘zbekiston Respublikasi Milliy gvardiyasining va uning joylardagi bo‘linmalarining surishtiruvchilari tomonidan amalga oshiriladi.
 
-> Izoh (qonun matni emas): Surishtiruv organlari. Eslab qolish: 33 prokuror, 38 surishtiruv.
+> Izoh (qonun matni emas): Surishtiruvni moddada sanalgan organlar surishtiruvchilari olib boradi. Eslab qolish: 38 organ, 38¹ vakolat, 39 boshliq.
 
 ## 38¹-modda. Surishtiruvchining vakolatlari
 
@@ -115,6 +135,8 @@ Surishtiruvchi prokurorning shaxsni ishda ayblanuvchi tariqasida ishtirok etishg
 
 Surishtiruvchining o‘z yuritishidagi ish yuzasidan qonunga muvofiq bergan yozma topshiriqlari va chiqargan qarorlari barcha korxonalar, muassasalar, tashkilotlar, mansabdor shaxslar va fuqarolar tomonidan ijro etilishi **majburiydir**.
 
+> Izoh (qonun matni emas): Surishtiruvchi ish qo‘zg‘atadi, so‘roq qiladi, dalil to‘playdi va surishtiruvni yakunlaydi. Eslab qolish: 38 organ, 38¹ vakolat, 39 boshliq.
+
 ## 39-modda. Surishtiruv bo‘linmasi boshlig‘ining va uning o‘rinbosarining vakolatlari
 
 Surishtiruv bo‘linmasining boshlig‘i va uning o‘rinbosari o‘z vakolatlari doirasida jinoyatlarni ochish va ularning oldini olish yuzasidan surishtiruvchilarning o‘z vaqtida harakat qilishini nazorat etadilar, jinoyat ishlari bo‘yicha surishtiruvni to‘la, har tomonlama va xolisona olib borish choralarini ko‘radilar.
@@ -124,6 +146,8 @@ Surishtiruv bo‘linmasi boshlig‘i va uning o‘rinbosari ishlarni tekshirib k
 Surishtiruv bo‘linmasi boshlig‘ining va uning o‘rinbosarining ish yuzasidan ko‘rsatmalari surishtiruvchiga yozma tarzda beriladi va ularning ijro etilishi **majburiydir**.
 
 Olingan ko‘rsatmalar ustidan prokurorga shikoyat qilinishi, ushbu Kodeks 38¹-moddasining uchinchi qismida nazarda tutilgan hollarni istisno etganda, ularning ijro etilishini to‘xtatib qo‘ymaydi.
+
+> Izoh (qonun matni emas): Surishtiruv boshlig‘i surishtiruvchilarni nazorat qiladi. Eslab qolish: 38 organ, 38¹ vakolat, 39 boshliq.
 
 ## 39¹-modda. Tergovga qadar tekshiruvni amalga oshiruvchi organlar
 
@@ -159,6 +183,8 @@ Tergovga qadar tekshiruvni amalga oshiruvchi organlar zimmasiga zarur choralar k
 
 Tezkor-qidiruv faoliyatini o‘tkazish tartibi qonun bilan belgilanadi.
 
+> Izoh (qonun matni emas): Tergovgacha tekshiruvni ichki ishlar, harbiy qism komandirlari va moddada sanalgan boshqa organlar qiladi. Eslab qolish: Tekshiruv → surishtiruv yoki tergov → sud.
+
 ## 39²-modda. Tergovga qadar tekshiruvni amalga oshiruvchi organ boshlig‘ining va uning mansabdor shaxsining vakolatlari
 
 Ushbu Kodeksning 39¹-moddasida sanab o‘tilgan har bir organning rahbarlari tergovga qadar tekshiruvni amalga oshiruvchi organning boshlig‘i sifatida harakat qila turib, tergovga qadar tekshiruvni boshlashga yoki o‘ziga bo‘ysunuvchi boshqa mansabdor shaxsga uni yuritishni topshirishga, jinoyat ishini qo‘zg‘atishga yoki ish qo‘zg‘atishni rad etishga yoxud arizani, xabarni tergovga tegishliligiga ko‘ra o‘tkazishga **haqlidir**.
@@ -177,23 +203,25 @@ Tergovga qadar tekshiruvni amalga oshiruvchi organ mansabdor shaxsining qarorlar
 
 Prokurorning yozma ko‘rsatmalari tergovga qadar tekshiruvni amalga oshiruvchi organ boshlig‘i va uning mansabdor shaxsi uchun **majburiydir**. Ular prokurorning ko‘rsatmalaridan norozi bo‘lgan taqdirda, ko‘rsatmalarni bajarishni to‘xtatmay turib, yuqori turuvchi prokurorga ularning ustidan shikoyat qilishga **haqlidir**.
 
+> Izoh (qonun matni emas): Tergovgacha tekshiruv xodimi arizani tekshiradi, izlarni saqlaydi, tushuntirish oladi. Eslab qolish: 39² — birinchi borgan.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 28 | Sud |  |
-| 29 | Sudning vakolatlari |  |
-| 30 | Sudyalar va xalq maslahatchilari |  |
-| 31 | Sudyaning vakolatlari |  |
-| 31¹ | Tergov sudyasining vakolatlari |  |
-| 32 | Sud majlisi kotibi |  |
-| 33 | Prokuror | 33 prokuror, 38 surishtiruv |
-| 34 | Prokurorning vakolatlari |  |
-| 35 | Tergovchi |  |
-| 36 | Tergovchining vakolatlari |  |
-| 37 | Tergov boshqarmasi, bo‘limi, bo‘linmasi, guruhi boshlig‘ining va uning o‘rinbosarining vakolatlari |  |
-| 38 | Surishtiruv organlari | 33 prokuror, 38 surishtiruv |
-| 38¹ | Surishtiruvchining vakolatlari |  |
-| 39 | Surishtiruv bo‘linmasi boshlig‘ining va uning o‘rinbosarining vakolatlari |  |
-| 39¹ | Tergovga qadar tekshiruvni amalga oshiruvchi organlar |  |
-| 39² | Tergovga qadar tekshiruvni amalga oshiruvchi organ boshlig‘ining va uning mansabdor shaxsining vakolatlari |  |
+| 28 | Sud | 28 — sudlar |
+| 29 | Sudning vakolatlari | 29 — sud, 31¹ — tergov sudyasi |
+| 30 | Sudyalar va xalq maslahatchilari | 30 — kim ko‘radi |
+| 31 | Sudyaning vakolatlari | 31 — sudya |
+| 31¹ | Tergov sudyasining vakolatlari | 29 — sud, 31¹ — tergov sudyasi |
+| 32 | Sud majlisi kotibi | 32 — kotib |
+| 33 | Prokuror | 33 kim, 34 vakolat |
+| 34 | Prokurorning vakolatlari | 33 kim, 34 vakolat |
+| 35 | Tergovchi | 35 kim, 36 vakolat |
+| 36 | Tergovchining vakolatlari | 35 kim, 36 vakolat |
+| 37 | Tergov boshqarmasi, bo‘limi, bo‘linmasi, guruhi boshlig‘ining va uning o‘rinbosarining vakolatlari | 37 — boshliq |
+| 38 | Surishtiruv | 38 organ, 38¹ vakolat, 39 boshliq |
+| 38¹ | Surishtiruvchining vakolatlari | 38 organ, 38¹ vakolat, 39 boshliq |
+| 39 | Surishtiruv bo‘linmasi boshlig‘ining va uning o‘rinbosarining vakolatlari | 38 organ, 38¹ vakolat, 39 boshliq |
+| 39¹ | Tergovga qadar tekshiruvni amalga oshiruvchi organlar | Tekshiruv → surishtiruv yoki tergov → sud |
+| 39² | Tergovga qadar tekshiruvni amalga oshiruvchi organ boshlig‘ining va uning mansabdor shaxsining vakolatlari | 39² — birinchi borgan |

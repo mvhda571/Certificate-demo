@@ -25,6 +25,8 @@ Kechiktirib bo‘lmaydigan hollarda, telefonlar va boshqa telekommunikatsiya qur
 
 Mazkur xabarnomani va unga ilova qilingan materiallarni olgach, sudya amalga oshirilgan telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishning, ular orqali uzatiladigan axborotni olishning qonuniyligini ushbu Kodeksning 169¹ va 169²-moddalari tartibida **qirq sakkiz soat** ichida tekshiradi hamda uning qonuniyligi yoki qonunga xilofligi to‘g‘risida ajrim chiqaradi. Agar sudya telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni qonunga xilof ravishda amalga oshirilgan deb topsa, ularni amalga oshirish davomida olingan barcha dalillar ushbu Kodeksning 95¹-moddasiga muvofiq nomaqbul **deb topiladi**.
 
+> Izoh (qonun matni emas): Telefon so‘zlashuvini eshitishga dalillar yetarli asos bersa, sud ruxsati bilan yo‘l qo‘yiladi. Eslab qolish: 169–171 — telefon.
+
 ## 169¹-modda. Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish to‘g‘risidagi iltimosnomani ko‘rib chiqish
 
 Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish to‘g‘risidagi iltimosnoma surishtiruv yoki dastlabki tergov yuritilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan, mazkur sudning sudyasi bo‘lmagan yoxud telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish to‘g‘risidagi iltimosnomani ko‘rib chiqishda uning ishtirokini istisno etuvchi holatlar mavjud bo‘lgan taqdirda esa Qoraqalpog‘iston Respublikasi sudi, viloyat, Toshkent shahar sudi raisining ko‘rsatmasiga binoan boshqa tegishli sudning tergov sudyasi tomonidan yakka tartibda ko‘rib chiqiladi.
@@ -34,6 +36,8 @@ Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so�
 Sud majlisida prokuror, tergovchi, surishtiruvchi ishtirok etadi.
 
 Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish to‘g‘risidagi iltimosnomani ko‘rib chiqish prokurorning ma’ruzasi bilan boshlanadi, u mazkur tergov harakatini o‘tkazish zaruratini asoslab beradi, keyin taqdim etilgan materiallar tekshiriladi. Shundan keyin sudya ajrim chiqarish uchun alohida xonaga kiradi.
+
+> Izoh (qonun matni emas): Eshitish iltimosnomasini tergov sudyasi 8 soatda ko‘radi. Eslab qolish: Tintuv va telefon — 8 soat, pochta va qabr — 48.
 
 ## 169²-modda. Sud ajrimi
 
@@ -55,6 +59,8 @@ sudyaning ajrimini bekor qilishga hamda telefonlar va boshqa telekommunikatsiya 
 
 Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish rad etilgan taqdirda, mazkur masala bo‘yicha takroran sudga murojaat qilishga telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish taqozo etadigan yangi holatlar yuzaga kelganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Sudya eshitishga ruxsat beradi yoki rad etadi. Eslab qolish: 169² — ajrim.
+
 ## 170-modda. Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish tartibi
 
 Gumon qilinuvchi, ayblanuvchi, sudlanuvchining telefonlari va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarini eshitib turish, ular orqali uzatiladigan axborotni olish sudning ajrimiga binoan amalga oshiriladi.
@@ -67,18 +73,22 @@ Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so�
 
 Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish chog‘ida olingan axborot qayd etilishi (yozilishi) kerak. Qayd etilgan axborot (yoki yozuv) tergov harakati bayonnomasiga qo‘shib qo‘yilishi lozim.
 
+> Izoh (qonun matni emas): Eshitishni vakolatli organ bajaradi, muddati cheklangan, asos tugasa to‘xtatiladi. Eslab qolish: 170 — kim eshitadi.
+
 ## 171-modda. Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish bayonnomasi
 
 Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olishni hamda qayd qilishni amalga oshirgan shaxs ishga aloqador axborotning mazmunini bayon etgan holda bayonnoma tuzadi. So‘zlashuvlar, xabarlar va ma’lumotlar yozuvi muhrlanadi hamda bayonnomaga qo‘shib qo‘yiladi.
 
 Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish bayonnomasida abonentning raqami, eshitib turish va qayd qilish vaqti hamda joyi, foydalanilgan texnik vositalarning turi va modeli, bu ishlarni amalga oshirgan shaxslar to‘g‘risidagi ma’lumotlar, shuningdek ish uchun ahamiyatga ega bo‘lishi mumkin bo‘lgan boshqa ma’lumotlar ham aks ettiriladi.
 
+> Izoh (qonun matni emas): Eshitgan shaxs bayonnoma tuzadi, faqat ishga aloqadori yoziladi. Eslab qolish: 171 — keraklisi yoziladi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 169 | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish to‘g‘risidagi iltimosnomani qo‘zg‘atish |
-| 169¹ | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish to‘g‘risidagi iltimosnomani ko‘rib chiqish |
-| 169² | Sud ajrimi |
-| 170 | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish tartibi |
-| 171 | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish bayonnomasi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 169 | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish to‘g‘risidagi iltimosnomani qo‘zg‘atish | 169–171 — telefon |
+| 169¹ | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turishni, ular orqali uzatiladigan axborotni olishni amalga oshirish to‘g‘risidagi iltimosnomani ko‘rib chiqish | Tintuv va telefon — 8 soat, pochta va qabr — 48 |
+| 169² | Sud ajrimi | 169² — ajrim |
+| 170 | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish tartibi | 170 — kim eshitadi |
+| 171 | Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish bayonnomasi | 171 — keraklisi yoziladi |

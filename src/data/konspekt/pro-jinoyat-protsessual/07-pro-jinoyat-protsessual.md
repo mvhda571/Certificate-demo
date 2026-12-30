@@ -15,7 +15,7 @@ slug: "pro-jinoyat-protsessual-07"
 
 Jinoyat ishi bo‘yicha aniqlanishi lozim bo‘lgan biror holatni bilishi mumkin bo‘lgan har qanday shaxs guvoh sifatida ko‘rsatuv berish uchun chaqirilishi mumkin.
 
-> Izoh (qonun matni emas): Guvoh. Eslab qolish: 65 — ko‘rgan.
+> Izoh (qonun matni emas): Guvoh — ishga oid holatni bilishi mumkin bo‘lgan har qanday shaxs. Eslab qolish: 65 kim, 66 huquqi.
 
 ## 66-modda. Guvohning huquq va majburiyatlari
 
@@ -29,6 +29,8 @@ Guvoh ko‘rsatuv berishdan bosh tortganlik, shuningdek bila turib yolg‘on ko�
 
 Jinsiy zo‘ravonlikka oid jinoyat ishlari bo‘yicha voyaga yetmagan guvohga ushbu Kodeksning 50-moddasida belgilangan tartibda davlat hisobidan yuridik yordam ko‘rsatadigan advokatning ishtirok etishini ta’minlash choralari ko‘riladi.
 
+> Izoh (qonun matni emas): Guvoh advokat oladi, ona tilida gapiradi, o‘ziga va yaqinlariga qarshi ko‘rsatuv bermasligi mumkin. Chaqirilsa keladi, rost gapiradi. Eslab qolish: 65 kim, 66 huquqi.
+
 ## 66¹-modda. Guvohning advokati
 
 Guvohning advokati belgilangan tartibda guvohning huquqlari va qonuniy manfaatlarini himoya qilish hamda unga zarur yuridik yordam ko‘rsatish vakolatiga ega bo‘lgan shaxsdir.
@@ -41,6 +43,8 @@ Guvohning advokati: huquqlari va qonuniy manfaatlarini himoya qilayotgan shaxsni
 
 Guvohning advokati: guvohga zarur yuridik yordam ko‘rsatishi; dalillarni yo‘q qilish, soxtalashtirish, guvohlarni ko‘ndirishga urinish va boshqa qonunga xilof harakatlar orqali haqiqatni aniqlashga to‘sqinlik qilmasligi; ishni tergov qilishda va sud majlisi vaqtida tartibga rioya qilishi **shart**.
 
+> Izoh (qonun matni emas): Guvohning advokati guvohni himoya qiladi va so‘roqda qatnashadi. Eslab qolish: 66¹ — guvohga ham advokat.
+
 ## 66²-modda. Voyaga yetmagan guvohning qonuniy vakili
 
 Guvoh voyaga yetmagan shaxs bo‘lgan hollarda, uning huquqlari va manfaatlarini himoya qilish uchun guvohning qonuniy vakili ishda ishtirok etishga jalb qilinadi.
@@ -51,11 +55,15 @@ Qonuniy vakilning ishda ishtirok etishiga yo‘l qo‘yilganligi haqida surishti
 
 Voyaga yetmagan guvohning qonuniy vakili ushbu Kodeksda qonuniy vakil uchun nazarda tutilgan huquq va majburiyatlarga ega bo‘ladi.
 
+> Izoh (qonun matni emas): Voyaga yetmagan guvoh uchun qonuniy vakil jalb qilinadi. Eslab qolish: 66² — bola guvoh.
+
 ## 67-modda. Ekspert
 
 Xulosa berish uchun zarur fan, texnika, san’at yoki hunar sohasida maxsus bilimlarga ega bo‘lgan har qanday jismoniy shaxs ekspert sifatida chaqirilishi mumkin.
 
 Ekspert chaqirish, ekspertiza tayinlash va o‘tkazish ushbu Kodeksning 172 — 187-moddalarida nazarda tutilgan tartibda amalga oshiriladi.
+
+> Izoh (qonun matni emas): Ekspert — maxsus bilim bilan xulosa beruvchi shaxs. Eslab qolish: Ekspert — xulosa, mutaxassis — yordam.
 
 ## 68-modda. Ekspertning huquq va majburiyatlari
 
@@ -67,6 +75,8 @@ Ekspert uzrsiz sabablarga ko‘ra kelmagan taqdirda qonunda nazarda tutilgan jav
 
 Ekspert bila turib noto‘g‘ri xulosa berganligi, surishtiruv yoki dastlabki tergov ma’lumotlarini surishtiruvchining, tergovchining yoxud prokurorning ruxsatisiz, yopiq sud majlisi muhokamasi ma’lumotlarini hamda tafsilotlarini esa sudning ruxsatisiz oshkor qilganligi, shuningdek uzrsiz sabablarga ko‘ra xulosa berishni rad etganligi yoki bu ishdan bo‘yin tovlaganligi uchun jinoiy javobgar bo‘ladi.
 
+> Izoh (qonun matni emas): Ekspert material bilan tanishadi, qo‘shimcha material so‘raydi, asosli va xolis xulosa beradi. Eslab qolish: 68 — ekspert huquqi.
+
 ## 69-modda. Mutaxassis
 
 Tergov va sud muhokamasini o‘tkazishda dalillarni topish va mustahkamlashda surishtiruvchiga, tergovchiga, prokurorga va sudga yordam berish uchun mutaxassis chaqiriladi. Mutaxassis sifatida shifokor, pedagog hamda zarur bilim va malakaga ega bo‘lgan boshqa shaxslar chaqirilishi mumkin.
@@ -77,11 +87,15 @@ Tergov va sud muhokamasini o‘tkazishda ilmiy-texnika vositalarini (magnitofon,
 
 Tergov va sud muhokamasiga mutaxassis chaqirish hamda uning ishtirok etishi tartibi ushbu Kodeksning 91, 92, 136 — 138, 146, 147, 149, 151, 156-moddalarida, 22¹-bobida va 193-moddasida nazarda tutilgan tartibda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Mutaxassis dalil topish va qayd etishda texnik yordam beradi (shifokor, pedagog va boshqalar). Eslab qolish: Ekspert — xulosa, mutaxassis — yordam.
+
 ## 70-modda. Mutaxassisning huquq va majburiyatlari
 
 Mutaxassis: o‘zining qanday maqsadda chaqirilganligini bilish; basharti tegishli bilimlarga ega bo‘lmasa, ish yuritishda ishtirok etishdan bosh tortish; o‘zi ishtirok etayotgan protsessual harakatlarga oid ish materiallari bilan tanishish; o‘zi ishtirok etayotgan protsessual harakatlarga aloqador arz va mulohazalar bildirish; tergov harakatlari va sud muhokamasida ishtirok etayotgan shaxslarga surishtiruvchining, tergovchining, prokuror va sudning ruxsati bilan savollar berish; surishtiruvchi, tergovchi, prokuror va sudning harakatlari ustidan shikoyatlar keltirish **huquqiga egadir**.
 
 Mutaxassis: surishtiruvchi, tergovchi, prokuror, sudning chaqiruviga binoan hozir bo‘lishi; tergov harakatlari va sud muhokamasini yuritishda dalillarni topish va mustahkamlash uchun ilmiy-texnika vositalari, maxsus bilim va malakasidan foydalangan holda ishtirok etishi; ish bo‘yicha haqiqatni aniqlash uchun ahamiyatli bo‘lgan holatlarga surishtiruvchi, tergovchi, prokuror va sudning e’tiborini qaratishi; o‘zi bajarayotgan harakatlar bo‘yicha tushuntirishlar berishi; jinoyatning kelib chiqish sabablarini, sodir qilinishiga imkon bergan sharoitlarni aniqlash va ularni bartaraf etish choralarini ishlab chiqishda surishtiruvchiga, tergovchiga, prokurorga va sudga yordam berishi; surishtiruvchining, tergovchining, prokurorning ruxsatisiz surishtiruv va dastlabki tergov materiallarini, shuningdek yopiq sud majlisi muhokamasi ma’lumotlarini hamda tafsilotlarini sudning ruxsatisiz oshkor etmasligi; ishning tergovi va sud majlisi vaqtida tartibga rioya etishi **shart**.
+
+> Izoh (qonun matni emas): Mutaxassis nega chaqirilganini biladi, bilimi yetmasa bosh tortadi, izoh beradi. Eslab qolish: 70 — mutaxassis huquqi.
 
 ## 71-modda. Tarjimon
 
@@ -93,6 +107,8 @@ Tarjimon quyidagi hollarda chaqiriladi:
 
 Tarjimonga tegishli qoidalar ish yuritishda ishtirok etish uchun taklif qilingan, kar yoki soqovning imo-ishoralarini tushunadigan shaxsga nisbatan ham qo‘llaniladi.
 
+> Izoh (qonun matni emas): Ishtirokchi tilni bilmasa yoki matnni tarjima qilish kerak bo‘lsa, tarjimon chaqiriladi. Eslab qolish: 20 — til, 71 — tarjimon.
+
 ## 72-modda. Tarjimonning huquq va majburiyatlari
 
 Tarjimon: tarjimani aniqlashtirish maqsadida protsess ishtirokchilariga savollar berish; o‘zi qatnashgan tergov harakatlari bayonnomasi, shuningdek sud majlisi bayonnomasi bilan tanishish hamda bayonnomaga kiritilishi lozim bo‘lgan mulohazalar bildirish; basharti tarjima qilish uchun zarur bilim va malakaga ega bo‘lmasa, ish yuritishda ishtirok etishdan voz kechish; surishtiruvchi, tergovchi, prokuror va sudning harakatlari va qarorlari ustidan shikoyat keltirish **huquqiga egadir**.
@@ -101,11 +117,15 @@ Tarjimon: surishtiruvchining, tergovchining, prokurorning, sudning chaqiruviga b
 
 Tarjimon bila turib noto‘g‘ri tarjima qilgan taqdirda qonunda belgilangan javobgarlikka tortiladi.
 
+> Izoh (qonun matni emas): Tarjimon savol beradi, bayonnomani ko‘radi, to‘g‘ri tarjima qilishi shart. Eslab qolish: 72 — to‘g‘ri tarjima.
+
 ## 73-modda. Xolislar
 
 Xolislar surishtiruvchi, tergovchi, prokuror tomonidan tergov yoki boshqa harakatlar o‘tkazilganini, uni o‘tkazish jarayoni va natijalarini tasdiqlash uchun ushbu Kodeksda nazarda tutilgan hollarda chaqiriladi.
 
 Tergov harakatlarini yuritishda ishtirok etish uchun ishning oqibatidan manfaatdor bo‘lmagan, kamida **ikki nafar** voyaga yetgan fuqaro chaqirilishi lozim. Tergov harakatini boshlashdan oldin surishtiruvchi, tergovchi yoki prokuror xolislarga ularning huquq va majburiyatlarini tushuntiradi.
+
+> Izoh (qonun matni emas): Xolislar — tergov harakatini va natijasini tasdiqlaydigan, ishga manfaati yo‘q kamida 2 fuqaro. Eslab qolish: 73 — 2 xolis.
 
 ## 74-modda. Xolislarning huquq va majburiyatlari
 
@@ -117,6 +137,8 @@ Xolis uzrsiz sababga ko‘ra o‘z vazifasini bajarishdan bosh tortganlik uchun 
 
 Xolis o‘zi ishtirok etgan tergov harakatini yuritish bilan bog‘liq holatlar bo‘yicha guvoh tariqasida so‘roq qilinishi mumkin. U bunday hollarda ushbu Kodeksning 66-moddasida nazarda tutilgan huquqlardan foydalanadi va majburiyatlarni bajaradi.
 
+> Izoh (qonun matni emas): Xolis harakatda qatnashadi, bayonnomaga mulohaza yozadi, sirni saqlaydi. Eslab qolish: 74 — xolis huquqi.
+
 ## 75-modda. Jabrlanuvchilarga va ularning vakillariga, guvohlarga, ekspertlarga, mutaxassislarga, tarjimonlarga va xolislarga ularning sarf-xarajatlarini to‘lash
 
 Jabrlanuvchi yoki uning vakili, guvoh, ekspert, mutaxassis, tarjimon yoki xolis sifatida chaqirilgan shaxsning ish joyidagi o‘rtacha oylik maoshi uning surishtiruvchi, tergovchi, prokuror va sud huzuriga chaqirilishi munosabati bilan ketgan hamma vaqt uchun saqlanadi. Ishlamaydigan shaxslarga ular kundalik mashg‘ulotlari bilan shug‘ullana olmaganliklari uchun haq to‘lanadi. Bundan tashqari ko‘rsatilgan hamma shaxslar chaqirilish munosabati bilan qilgan sarf-xarajatlarini undirish **huquqiga egadirlar**.
@@ -125,20 +147,22 @@ Ekspert, mutaxassis va tarjimon o‘z majburiyatlarini bajarganliklari uchun haq
 
 Sarf-xarajatlar qonunda belgilangan tartibda va miqdorda to‘lanadi.
 
+> Izoh (qonun matni emas): Guvoh, jabrlanuvchi, ekspert, xolis kabilarning xarajati va o‘rtacha oyligi qoplanadi. Eslab qolish: 75 — xarajat qoplanadi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 65 | Guvoh | 65 — ko‘rgan |
-| 66 | Guvohning huquq va majburiyatlari |  |
-| 66¹ | Guvohning advokati |  |
-| 66² | Voyaga yetmagan guvohning qonuniy vakili |  |
-| 67 | Ekspert |  |
-| 68 | Ekspertning huquq va majburiyatlari |  |
-| 69 | Mutaxassis |  |
-| 70 | Mutaxassisning huquq va majburiyatlari |  |
-| 71 | Tarjimon |  |
-| 72 | Tarjimonning huquq va majburiyatlari |  |
-| 73 | Xolislar |  |
-| 74 | Xolislarning huquq va majburiyatlari |  |
-| 75 | Jabrlanuvchilarga va ularning vakillariga, guvohlarga, ekspertlarga, mutaxassislarga, tarjimonlarga va xolislarga ularning sarf-xarajatlarini to‘lash |  |
+| 65 | Guvoh | 65 kim, 66 huquqi |
+| 66 | Guvohning huquq va majburiyatlari | 65 kim, 66 huquqi |
+| 66¹ | Guvohning advokati | 66¹ — guvohga ham advokat |
+| 66² | Voyaga yetmagan guvohning qonuniy vakili | 66² — bola guvoh |
+| 67 | Ekspert | Ekspert — xulosa, mutaxassis — yordam |
+| 68 | Ekspertning huquq va majburiyatlari | 68 — ekspert huquqi |
+| 69 | Mutaxassis | Ekspert — xulosa, mutaxassis — yordam |
+| 70 | Mutaxassisning huquq va majburiyatlari | 70 — mutaxassis huquqi |
+| 71 | Tarjimon | 20 — til, 71 — tarjimon |
+| 72 | Tarjimonning huquq va majburiyatlari | 72 — to‘g‘ri tarjima |
+| 73 | Xolislar | 73 — 2 xolis |
+| 74 | Xolislarning huquq va majburiyatlari | 74 — xolis huquqi |
+| 75 | Jabrlanuvchilarga va ularning vakillariga, guvohlarga, ekspertlarga, mutaxassislarga, tarjimonlarga va xolislarga ularning sarf-xarajatlarini to‘lash | 75 — xarajat qoplanadi |

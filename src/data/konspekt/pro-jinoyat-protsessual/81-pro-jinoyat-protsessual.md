@@ -29,6 +29,8 @@ Aybiga iqrorlik to‘g‘risidagi kelishuv quyidagi hollarda tuzilishi **mumkin 
 
 2) shaxs tomonidan bir nechta jinoyat sodir etilgan bo‘lib, ulardan loaqal bittasi ushbu moddada belgilangan talablarga to‘g‘ri kelmasa.
 
+> Izoh (qonun matni emas): Aybga iqrorlik kelishuvi: aybini tan olgan, ochishga yordam bergan va zararni qoplagan shaxs prokuror bilan tuzadi. O‘ta og‘ir jinoyatda bo‘lmaydi. Eslab qolish: 586¹ — tan ol, yordam ber, to‘la.
+
 ## 586²-modda. Aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnoma va uni berish tartibi
 
 Gumon qilinuvchi, ayblanuvchi aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomani surishtiruvning va dastlabki tergovning istalgan bosqichida berishi mumkin.
@@ -38,6 +40,8 @@ Kelishuv tuzish haqidagi iltimosnoma gumon qilinuvchi, ayblanuvchi, uning himoya
 Iltimosnomada gumon qilinuvchi, ayblanuvchi surishtiruv va dastlabki tergovda qo‘yilgan gumonni yoki ayblovni tan olishi, dalillarni inkor qilmasligi, jinoyatni tergov qilishga ko‘maklashishi, jinoyat natijasida olingan mol-mulkning topilishi uchun qaysi harakatlarni amalga oshirish shartligini, jinoyatga aloqador boshqa axborotni taqdim etishga doir majburiyatlarini hamda jinoyat oqibatida yetkazilgan zarar bartaraf etilganligini ko‘rsatadi.
 
 Kelishuv tuzish haqidagi iltimosnomada gumon qilinuvchi, ayblanuvchi tomonidan bajariladigan va jinoyatni fosh etish uchun ko‘maklashadigan muayyan harakatlar ham ko‘rsatilishi mumkin.
+
+> Izoh (qonun matni emas): Iltimosnomani tergovning istalgan bosqichida shaxs beradi, himoyachi ham imzolaydi. Eslab qolish: 586² — advokat bilan.
 
 ## 586³-modda. Aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomaning prokuror tomonidan ko‘rib chiqilishi
 
@@ -55,6 +59,8 @@ Prokuror kelishuv tuzish haqidagi iltimosnomani ko‘rib chiqayotganda:
 
 Shundan keyin prokuror, agar kelishuvga asosan hukm chiqarilib, jazo tayinlanganidan keyin gumon qilinuvchining, ayblanuvchining bila turib yolg‘on ko‘rsatuvlar berganligi yoki tergovdan biron-bir muhim va ish uchun ahamiyatli bo‘lgan ma’lumotlarni qasddan yashirganligi, kelishuvda nazarda tutilgan shartlar va majburiyatlarni bajarmaganligi aniqlansa, hukm qayta ko‘rib chiqilishi mumkinligini aybga iqrorlik to‘g‘risida kelishuv tuzish haqida iltimosnoma bergan gumon qilinuvchiga, ayblanuvchiga tushuntiradi.
 
+> Izoh (qonun matni emas): Tergovchi iltimosnomani 24 soatda prokurorga yuboradi. Eslab qolish: 586³ — 24 soat.
+
 ## 586⁴-modda. Prokurorning aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi qarori
 
 Prokuror aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomani ko‘rib chiqib, quyidagi qarorlardan birini qabul qiladi:
@@ -64,6 +70,8 @@ Prokuror aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomani k
 2) aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomani rad qilish to‘g‘risida.
 
 Prokuror tomonidan aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomaning rad qilinishi gumon qilinuvchi, ayblanuvchi va uning himoyachisini ushbu masala yuzasidan takroran iltimosnoma berish huquqidan mahrum etmaydi.
+
+> Izoh (qonun matni emas): Prokuror rozi bo‘ladi yoki asoslab rad etadi. Eslab qolish: 586⁴ — ha yoki yo‘q.
 
 ## 586⁵-modda. Aybga iqrorlik to‘g‘risidagi kelishuvning mazmuni
 
@@ -91,6 +99,8 @@ Agar ish bo‘yicha gumon qilinuvchi, ayblanuvchi sifatida bir necha shaxs jalb 
 
 Kelishuv prokuror, gumon qilinuvchi, ayblanuvchi, uning himoyachisi tomonidan imzolanadi. Kelishuv imzolanguniga qadar gumon qilinuvchi, ayblanuvchi kelishuv tuzish masalasini va uning oqibatlarini himoyachi bilan xoli qolib va maxfiy holda muhokama qilish **huquqiga ega**.
 
+> Izoh (qonun matni emas): Kelishuvda sana, taraflar, jinoyat, majburiyatlar va oqibatlar yoziladi. Eslab qolish: 586⁵ — mazmun.
+
 ## 586⁶-modda. Surishtiruvchining, tergovchining, prokurorning aybga iqrorlik to‘g‘risida kelishuv tuzilganidan keyingi harakatlari
 
 Aybga iqrorlik to‘g‘risida kelishuv imzolanganidan keyin ish bo‘yicha tergov va boshqa protsessual harakatlar o‘tkazish zarurati mavjud bo‘lmagan taqdirda prokuror ayblov xulosasini yoki ayblov dalolatnomasini tasdiqlab, ishni zudlik bilan sudga yuboradi.
@@ -108,6 +118,8 @@ Agar aniqlangan holatlar aybga iqrorlik to‘g‘risida kelishuv tuzishni istisn
 Gumon qilinuvchining yoki ayblanuvchining aybini tasdiqlash uchun dalillar to‘planganidan keyin surishtiruvchi, tergovchi ishni prokurorga taqdim etadi. Prokuror jinoyat ishi materiallarini **besh sutka** ichida ko‘rib chiqib, ayblov xulosasini yoki ayblov dalolatnomasini tasdiqlab, ishni aybga iqrorlik to‘g‘risidagi kelishuv bilan birga sudga yuboradi.
 
 Agar ish bo‘yicha gumon qilinuvchi, ayblanuvchi sifatida ishtirok etish uchun bir necha shaxs jalb qilingan bo‘lsa va ularning barchasi bilan ham aybga iqrorlik to‘g‘risida kelishuv tuzilmagan bo‘lsa, o‘zi bilan kelishuv tuzilmagan gumon qilinuvchilarga, ayblanuvchilarga taalluqli materiallar ajratiladi va ular bo‘yicha ish yuritish umumiy qoidalarga rioya etgan holda amalga oshiriladi, bu haqda kelishuvda ko‘rsatiladi.
+
+> Izoh (qonun matni emas): Keyin prokuror ayblov hujjatini tasdiqlab, ishni sudga yuboradi. Yangi holat chiqsa, kelishuv kuchini yo‘qotadi. Eslab qolish: 586⁶ — sudga.
 
 ## 586⁷-modda. Aybga iqrorlik to‘g‘risidagi kelishuvni sud tomonidan ko‘rib chiqish tartibi
 
@@ -135,6 +147,8 @@ Sud sudlanuvchi va uning himoyachisining, prokurorning, shuningdek zarur hollard
 
 Sud majlisi vaqtida ushbu Kodeksning 90 — 92-moddalarida nazarda tutilgan qoidalarga ko‘ra bayonnoma yuritiladi.
 
+> Izoh (qonun matni emas): Sud kelishuvni 1 oyda ko‘radi, ixtiyoriy va tushunib tuzilganini tekshiradi. Eslab qolish: 586⁷ — 1 oy.
+
 ## 586⁸-modda. Sudning aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha qarori
 
 Sud aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi qarorni ko‘rib chiqib, quyidagi qarorlardan birini chiqaradi:
@@ -144,6 +158,8 @@ Sud aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi qarorni ko‘rib chi
 2) kelishuvni tasdiqlashni rad etish va ishni prokurorga yuborish haqida.
 
 Kelishuv tasdiqlangan hollarda, sud ayblov hukmi chiqaradi.
+
+> Izoh (qonun matni emas): Sud kelishuvni tasdiqlab ayblov hukmi chiqaradi yoki rad etib, prokurorga yuboradi. Eslab qolish: 586⁸ — tasdiq yoki rad.
 
 ## 586⁹-modda. Sudning aybga iqrorlik to‘g‘risidagi kelishuvni tasdiqlashni rad etishi va jinoyat ishini prokurorga yuborishi
 
@@ -159,6 +175,8 @@ Sud aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi qarorni ko‘rib chi
 
 Sudning ajrimiga sudlanuvchi, jabrlanuvchi (fuqaroviy da’vogar), ularning qonuniy vakillari, himoyachi tomonidan xususiy shikoyat berilishi hamda prokuror tomonidan xususiy protest keltirilishi mumkin.
 
+> Izoh (qonun matni emas): Rad etiladi: asos yo‘q, modda xato, aybiga shubha bor yoki taraflar voz kechgan. Eslab qolish: 586⁹ — nega rad.
+
 ## 586¹⁰-modda. Aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha sud hukmini chiqarish
 
 Aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha ayblov hukmi ushbu Kodeksning 54-bobi talablariga muvofiq chiqariladi.
@@ -167,17 +185,19 @@ Ayblov hukmining tavsif qismida kelishuv tuzish uchun asos bo‘lib xizmat qilga
 
 Ayblov hukmining qaror qismida kelishuvni tasdiqlash haqidagi qaror va sudlanuvchiga ushbu hukm yuzasidan shikoyat qilish huquqi tushuntirilganligi ham bayon etiladi.
 
+> Izoh (qonun matni emas): Tasdiqlansa, ayblov hukmi umumiy talablar bilan yoziladi, shikoyat huquqi tushuntiriladi. Eslab qolish: 586¹⁰ — hukm.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 586¹ | Aybga iqrorlik to‘g‘risidagi kelishuv va uni tuzish shartlari |
-| 586² | Aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnoma va uni berish tartibi |
-| 586³ | Aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomaning prokuror tomonidan ko‘rib chiqilishi |
-| 586⁴ | Prokurorning aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi qarori |
-| 586⁵ | Aybga iqrorlik to‘g‘risidagi kelishuvning mazmuni |
-| 586⁶ | Surishtiruvchining, tergovchining, prokurorning aybga iqrorlik to‘g‘risida kelishuv tuzilganidan keyingi harakatlari |
-| 586⁷ | Aybga iqrorlik to‘g‘risidagi kelishuvni sud tomonidan ko‘rib chiqish tartibi |
-| 586⁸ | Sudning aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha qarori |
-| 586⁹ | Sudning aybga iqrorlik to‘g‘risidagi kelishuvni tasdiqlashni rad etishi va jinoyat ishini prokurorga yuborishi |
-| 586¹⁰ | Aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha sud hukmini chiqarish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 586¹ | Aybga iqrorlik to‘g‘risidagi kelishuv va uni tuzish shartlari | 586¹ — tan ol, yordam ber, to‘la |
+| 586² | Aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnoma va uni berish tartibi | 586² — advokat bilan |
+| 586³ | Aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi iltimosnomaning prokuror tomonidan ko‘rib chiqilishi | 586³ — 24 soat |
+| 586⁴ | Prokurorning aybga iqrorlik to‘g‘risida kelishuv tuzish haqidagi qarori | 586⁴ — ha yoki yo‘q |
+| 586⁵ | Aybga iqrorlik to‘g‘risidagi kelishuvning mazmuni | 586⁵ — mazmun |
+| 586⁶ | Surishtiruvchining, tergovchining, prokurorning aybga iqrorlik to‘g‘risida kelishuv tuzilganidan keyingi harakatlari | 586⁶ — sudga |
+| 586⁷ | Aybga iqrorlik to‘g‘risidagi kelishuvni sud tomonidan ko‘rib chiqish tartibi | 586⁷ — 1 oy |
+| 586⁸ | Sudning aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha qarori | 586⁸ — tasdiq yoki rad |
+| 586⁹ | Sudning aybga iqrorlik to‘g‘risidagi kelishuvni tasdiqlashni rad etishi va jinoyat ishini prokurorga yuborishi | 586⁹ — nega rad |
+| 586¹⁰ | Aybga iqrorlik to‘g‘risidagi kelishuv bo‘yicha sud hukmini chiqarish | 586¹⁰ — hukm |

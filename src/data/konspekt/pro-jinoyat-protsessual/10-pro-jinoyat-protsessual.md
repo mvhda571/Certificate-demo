@@ -15,6 +15,8 @@ slug: "pro-jinoyat-protsessual-10"
 
 Isbot qilish ishni qonuniy, asoslangan va adolatli hal qilish uchun ahamiyatga ega bo‘lgan holatlar to‘g‘risidagi haqiqatni aniqlash maqsadida dalillarni to‘plash, tekshirish va baholashdan iboratdir.
 
+> Izoh (qonun matni emas): Isbot qilish — dalillarni to‘plash, tekshirish va baholash. Eslab qolish: To‘pla – tekshir – bahola.
+
 ## 86-modda. Isbot qilish ishtirokchilari
 
 Isbot qilishni surishtiruvchi, tergovchi, prokuror, sud amalga oshiradi.
@@ -23,11 +25,15 @@ Isbot qilishda gumon qilinuvchi, ayblanuvchi, sudlanuvchi, himoyachi, jamoat ayb
 
 Isbot qilishda ishtirok etishga guvohlar, ekspertlar, mutaxassislar, tarjimonlar, xolislar, shuningdek boshqa fuqarolar va mansabdor shaxslar jalb etiladi. Ular ushbu Kodeksda belgilangan tartibda dalillarni to‘plash, tekshirish va baholash bilan bog‘liq huquqlarni amalga oshiradilar hamda majburiyatlarni bajaradilar.
 
+> Izoh (qonun matni emas): Isbotlash vazifasi surishtiruvchi, tergovchi, prokuror va sudda. Boshqalar qatnashishga haqli. Eslab qolish: 86 — vazifa organda.
+
 ## 87-modda. Dalillar to‘plash
 
 Dalillar tergov va sud harakatlarini yuritish: gumon qilinuvchini, ayblanuvchini, sudlanuvchini, guvohni, jabrlanuvchini, ekspertni so‘roq qilish; yuzlashtirish; tanib olish uchun ko‘rsatish; ko‘rsatuvni hodisa ro‘y bergan joyda tekshirish; olib qo‘yish; tintuv; ko‘zdan kechirish; guvohlantirish; murdani eksgumatsiya qilish; eksperiment o‘tkazish; ekspertiza tadqiqotlarini o‘tkazish uchun namunalar olish; ekspertiza va taftish tayinlash; taqdim etilgan ashyolarni, hujjatlarni va elektron ma’lumotlarni qabul qilish; telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarni eshitib turish, ular orqali uzatiladigan axborotni olish, shuningdek tezkor-qidiruv tadbirlarini o‘tkazish yo‘li bilan to‘planadi.
 
 Himoyachi jinoyat ishi bo‘yicha dalillarni to‘plash va taqdim etishga **haqli** bo‘lib, ular jinoyat ishi materiallariga qo‘shib qo‘yilishi, shuningdek tergovga qadar tekshiruv, surishtiruv, dastlabki tergov o‘tkazish va jinoyat ishini sudda ko‘rish jarayonida majburiy baholanishi lozim. Ushbu dalillar: ishga taalluqli axborotga ega bo‘lgan shaxslarni so‘rovdan o‘tkazish hamda ularning roziligi bilan yozma tushuntirishlar olish; davlat organlariga va boshqa organlarga, shuningdek korxonalar, muassasalar va tashkilotlarga so‘rov yuborish hamda ulardan ma’lumotnomalar, tavsifnomalar, tushuntirishlar va boshqa hujjatlarni olish orqali to‘planishi mumkin.
+
+> Izoh (qonun matni emas): Dalillar so‘roq, yuzlashtirish, tintuv, ekspertiza kabi harakatlar bilan to‘planadi. Himoyachi ham ma’lumot to‘playdi. Eslab qolish: 87 — to‘plash.
 
 ## 88-modda. Isbot qilish jarayonida fuqarolar, korxonalar, muassasalar va tashkilotlarning huquq va qonuniy manfaatlarini qo‘riqlash
 
@@ -57,6 +63,8 @@ Surishtiruvchi, tergovchi, prokuror, sudya tergov va sud muhokamasi jarayonida g
 
 Tergov yoki sud harakatlari jarayonida olib qo‘yiladigan narsalar, hujjatlar va elektron ma’lumotlar tegishli bayonnomalarda aniq ko‘rsatilishi kerak, bunda narsaning yoki hujjatning yoxud elektron ma’lumotlarning egasiga bayonnoma nusxasi yoki uning ko‘chirmasi topshirilib, tilxat olinadi. Ishga aloqasi bo‘lmagan narsalar, hujjatlar va elektron ma’lumotlar qonuniy egasiga darhol qaytarilishi kerak. Bunda, agar ishga taalluqli bo‘lmagan dalillar tergov organining va (yoki) sudning tasarrufida qolgan bo‘lsa, ular qayta tiklanmaydigan tarzda yo‘q qilinishi lozim. Fuqarolar saqlashi **taqiqlangan** narsalar, hujjatlar va elektron ma’lumotlar yo‘q qilinishi yoxud ularni saqlashga xamda tasarruf etishga vakolatli bo‘lgan muassasalarga yoki tashkilotlarga berilishi lozim.
 
+> Izoh (qonun matni emas): Sha’nni kamsitish, hayot va sog‘liqqa xavf solish, zo‘rlik, aldash mumkin emas. Kechasi 22:00–6:00 tergov harakati taqiqlanadi, moddadagi istisnolardan tashqari. Eslab qolish: 22 dan 6 gacha yo‘q.
+
 ## 89-modda. Davlat sirlarini qo‘riqlash
 
 Davlat sirlari bo‘lgan narsalarni yoki hujjatlarni yoxud elektron ma’lumotlarni ko‘zdan kechirish, olib qo‘yish va unga doir boshqa harakatlar faqat surishtiruvchi yoki tergovchining prokuror sanksiya bergan qaroriga binoan yoxud sud ajrimiga ko‘ra amalga oshirilishi mumkin.
@@ -65,6 +73,8 @@ Prokuror yoki sud majlisida raislik qiluvchi bunday harakatlarni o‘tkazish vaq
 
 Bunday harakatlarni yuritishda ekspert, mutaxassis, xolis sifatida faqat davlat sirlari bo‘lgan narsalar, hujjatlar va elektron ma’lumotlar bilan tanishishga ruxsat berilgan shaxslar ishtirok etadilar.
 
+> Izoh (qonun matni emas): Davlat siri bor hujjat bilan harakat maxsus tartibda, sir oshkor bo‘lmasligi ta’minlanadi. Eslab qolish: 89 — davlat siri.
+
 ## 90-modda. Dalillarni bayonnomada qayd etish
 
 Ma’lumotlar va narsalardan, ular tergov harakati bayonnomasi yoki sud majlisi bayonnomasida qayd etilganidan keyingina dalil sifatida foydalanish mumkin.
@@ -72,6 +82,8 @@ Ma’lumotlar va narsalardan, ular tergov harakati bayonnomasi yoki sud majlisi 
 Bayonnomalar yuritish uchun mas’uliyat surishtiruv va dastlabki tergov bosqichida surishtiruvchi va tergovchi, sudda esa, raislik qiluvchi va sud majlisi kotibi zimmasiga yuklatiladi.
 
 Bayonnomalarga: tergov yoki sud harakatining ishtirokchilari to‘g‘risidagi ma’lumotlar, bu shaxslarga ularning huquq va majburiyatlari tushuntirilgani; tergov yoki sud harakatining o‘tkazilish joyi va vaqti, shart-sharoitlari, jarayoni va natijalari, bunda topilgan moddiy obyektlar tavsifi va ularning ish uchun ahamiyatli bo‘lgan belgilari; tergov harakatlari yoki sud muhokamasi ishtirokchilari tasdiqlashni so‘ragan faktlar; ularning yuz berayotgan hodisa sabablari xususidagi ko‘rsatuvlari, tushuntirishlari, mulohazalari; ular tomonidan berilgan iltimosnomalar, shikoyatlar, rad etishlar; tergov harakatini olib borish yoki sud muhokamasi jarayonidagi tartibbuzarlik hollari, shuningdek bu tartibbuzarliklarni bartaraf etish va oldini olish uchun ko‘rilgan chora-tadbirlar kiritiladi.
+
+> Izoh (qonun matni emas): Ma’lumot bayonnomada qayd etilgandagina dalil bo‘ladi. Eslab qolish: Bayonnomada yo‘q — dalil yo‘q.
 
 ## 91-modda. Dalillarni qayd etishda yordamchi usullar. Bayonnomaga ilovalar
 
@@ -101,6 +113,8 @@ Quyidagi protsessual harakatlar videoyozuv orqali qayd etilishi shart:
 
 Ushbu modda to‘rtinchi qismining 5, 6 va 7-bandlarida nazarda tutilgan protsessual harakatlarni videoyozuv orqali qayd etish ushbu Kodeksda belgilangan xususiyatlar inobatga olingan holda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Bayonnomaga qo‘shimcha ovoz, video, foto, sxema qilinadi. Ayrim harakatlarda video majburiy. Eslab qolish: 91 — video va foto.
+
 ## 91¹-modda. Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish
 
 Guvohlar, jabrlanuvchilar, gumon qilinuvchilar va ayblanuvchilar ishtirokidagi tergov harakatlari (so‘roq, shaxslarni va narsalarni tanib olish, yuzlashtirish) mazkur shaxslarni ular turgan joydagi yoki yashash joyidagi viloyatning yoki tumanning yoxud shaharning huquqni muhofaza qiluvchi organiga yoki sudiga chaqirgan, texnik vositalardan foydalangan holda videokonferensaloqa rejimida o‘tkazilishi mumkin. Videokonferensaloqa jarayonida tergov harakati ishtirokchilari tergov harakati jarayoni va natijalarini to‘g‘ridan-to‘g‘ri translyatsiya orqali bevosita kuzatib boradi.
@@ -114,6 +128,8 @@ tasvir sifati bo‘yicha — o‘lchami 1920×1080, sekundiga 50 ta kadr;
 ovoz sifati bo‘yicha — chastota diapazoni 100-12 000 Gs;
 
 axborot xavfsizligini ta’minlash bo‘yicha — VPN himoyalangan aloqa kanalidan foydalangan holda.
+
+> Izoh (qonun matni emas): Tergov harakati videoaloqa orqali ham o‘tkazilishi mumkin. Eslab qolish: 91¹–91⁴ — video orqali.
 
 ## 91²-modda. Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish asoslari
 
@@ -129,6 +145,8 @@ Tergov harakatlari quyidagi hollarda videokonferensaloqa rejimida o‘tkaziladi:
 
 Ushbu moddaning birinchi qismida ko‘rsatilgan asoslar mavjud bo‘lganda surishtiruvchi, tergovchi, prokuror yoki sud tegishli qaror chiqaradi.
 
+> Izoh (qonun matni emas): Asoslar: sog‘liq, uzoqlik, xavfsizlik va moddadagi boshqa sabablar. Eslab qolish: 91² — nega.
+
 ## 91³-modda. Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish shartlari va tartibi
 
 Muayyan tergov harakatini videokonferensaloqa rejimida o‘tkazish haqida qaror qabul qilingan taqdirda surishtiruvchi, tergovchi, prokuror yoki sud jinoyat protsessining muayyan ishtirokchisini chaqirtirishni va tergov harakatini videokonferensaloqa rejimida o‘tkazishni tashkil etishni so‘rab tegishli organga ushbu Kodeks talablariga muvofiq topshiriq yuboradi.
@@ -138,6 +156,8 @@ Surishtiruvchining, tergovchining, prokurorning yoki sudning topshirig‘ini baj
 Tergov harakatini videokonferensaloqa rejimida o‘tkazish uchun mutaxassislar jalb qilinishi mumkin.
 
 Videokonferensaloqa rejimida so‘roq, shaxslarni yoki narsalarni tanib olish yoxud yuzlashtirish ushbu Kodeksning 96 — 108, 112 — 131-moddalari talablariga rioya etgan holda amalga oshiriladi. Tergov harakati ishtirokchilariga videokonferensaloqada ishtirok etayotgan shaxslarga savollar berish va ulardan javoblar olish, ushbu Kodeksda nazarda tutilgan protsessual huquqlar va majburiyatlarni amalga oshirish imkoniyati ta’minlanishi kerak.
+
+> Izoh (qonun matni emas): Shaxs turgan joydagi organga chaqiriladi, huquqlari tushuntiriladi, aloqa sifati ta’minlanadi. Eslab qolish: 91³ — qanday.
 
 ## 91⁴-modda. Videokonferensaloqa rejimida o‘tkazilgan tergov harakati jarayoni va natijalarini qayd qilish
 
@@ -151,6 +171,8 @@ Videokonferensaloqa yozuvining vaqti o‘tkazilgan tergov harakatining aniq vaqt
 
 Videokonferensaloqa rejimida o‘tkazilgan tergov harakati bayonnomasi surishtiruvchi, tergovchi, prokuror yoki sud, topshiriqni bajarayotgan mansabdor shaxs hamda tergov harakatining boshqa ishtirokchilari tomonidan imzolanadi. Topshiriqni bajarayotgan mansabdor shaxs tomonidan tuzilgan bayonnoma surishtiruvchiga, tergovchiga, prokurorga yoki sudga yuboriladi.
 
+> Izoh (qonun matni emas): Jarayon yozib olinadi va bayonnoma tuziladi. Eslab qolish: 91⁴ — yozuv.
+
 ## 92-modda. Dalillarni qayd etishning to‘g‘riligini tasdiqlash
 
 Tergov harakatlari ishtirokchilarining, shuningdek sud muhokamasidagi taraflarning bu harakatlar jarayoni va natijalari aks ettirilgan bayonnoma bilan tanishish, xuddi shuningdek bayonnomaga qo‘shimcha va tuzatishlar kiritish huquqlari ta’minlanishi kerak.
@@ -160,6 +182,8 @@ Surishtiruvchi yoki tergovchi tergov harakatlari tamom bo‘lishi bilanoq bu har
 Og‘zaki bildirilgan qo‘shimchalar, tuzatishlar, fikr-mulohazalar, e’tirozlar, iltimoslar va shikoyatlar bayonnomaga kiritiladi, yozma ravishda ifoda etilganlari esa bayonnomaga ilova qilinadi. O‘chirishlar yoki kiritilgan qo‘shimcha so‘zlar yoxud boshqa tuzatishlar xususida bayonnoma oxiridagi imzolar oldidan izohot beriladi.
 
 Tergov harakati bayonnomasi bilan tanishtirilgan shaxslar bayonnomaning har bir sahifasi ostiga va uning oxiriga imzo chekadilar.
+
+> Izoh (qonun matni emas): Ishtirokchi bayonnoma bilan tanishadi, qo‘shimcha kiritadi va imzo qo‘yadi. Eslab qolish: 92 — o‘qi va imzola.
 
 ## 93-modda. Bayonnomaga imzo chekishdan bosh tortish yoki imzo cheka olmaslik hollarini tasdiqlash
 
@@ -171,9 +195,13 @@ Bayonnomaga imzo chekishdan bosh tortgan shaxs bosh tortish sababini tushuntiris
 
 Tergov yoki sud harakati ishtirokchisi o‘zining jismoniy nuqsoni tufayli bayonnomani o‘qib, imzolay olmasa, bayonnomani uning roziligi bilan himoyachi, vakil yoki mazkur shaxs ishonadigan boshqa fuqaro o‘qib beradi va imzo chekadi. Bu haqda bayonnomaga yozib qo‘yiladi.
 
+> Izoh (qonun matni emas): Imzo qo‘yishdan bosh tortsa yoki qo‘ya olmasa, bu bayonnomada tasdiqlanadi. Eslab qolish: 93 — imzolamadi.
+
 ## 94-modda. Dalillarni tekshirish
 
 Ish bo‘yicha qabul qilinadigan qaror sinchkovlik bilan, to‘la, har tomonlama va xolisona tekshirilgan dalillargagina asoslangan bo‘lishi lozim. Tekshiruv qo‘shimcha dalillarni to‘plashdan iborat bo‘lib, ular tekshirilayotgan dalillarni tasdiqlashi yoki rad etishi mumkin.
+
+> Izoh (qonun matni emas): Qaror faqat to‘liq va xolis tekshirilgan dalilga asoslanadi. Eslab qolish: 94 — tekshir, 95 — bahola.
 
 ## 95-modda. Dalillarga baho berish
 
@@ -186,6 +214,8 @@ Dalillar belgilangan tartibda to‘plangan va ushbu Kodeksning 88, 90, 92 — 94
 Tekshiruv natijasida haqiqatga muvofiq ekanligi aniqlangan dalillar ishonchli **deb hisoblanadi**.
 
 Isbotlanishi kerak bo‘lgan barcha va har bir holatning haqiqiyligini so‘zsiz tasdiqlovchi ishga oid barcha ishonchli dalillar to‘plangan bo‘lsa, ularning jami ishni hal qilish uchun yetarli **deb hisoblanadi**.
+
+> Izoh (qonun matni emas): Dalil tegishli, maqbul, ishonchli va yetarli bo‘lishiga qarab baholanadi. Hech bir dalil oldindan ustun emas. Eslab qolish: Tegishli – maqbul – ishonchli – yetarli.
 
 ## 95¹-modda. Dalillarning maqbul emasligi
 
@@ -209,25 +239,25 @@ Guvoh, jabrlanuvchi, gumon qilinuvchi, ayblanuvchi, sudlanuvchidan ushbu Kodeks 
 
 Olib qo‘yish yoki ko‘zdan kechirish bo‘yicha tergov harakatlari olib borilayotganda mutaxassis ishtirokisiz olingan elektron ma’lumotlar nomaqbul dalillar **deb topiladi**.
 
-> Izoh (qonun matni emas): Noqonuniy olingan dalil yaroqsiz. Eslab qolish: 95¹ — yaroqsiz.
+> Izoh (qonun matni emas): Qonunga xilof (qiynoq, tahdid, aldash va boshqalar) olingan dalil maqbul emas. Eslab qolish: 95¹ — iflos yo‘l bilan olingani o‘tmaydi.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 85 | Isbot qilish |  |
-| 86 | Isbot qilish ishtirokchilari |  |
-| 87 | Dalillar to‘plash |  |
-| 88 | Isbot qilish jarayonida fuqarolar, korxonalar, muassasalar va tashkilotlarning huquq va qonuniy manfaatlarini qo‘riqlash |  |
-| 89 | Davlat sirlarini qo‘riqlash |  |
-| 90 | Dalillarni bayonnomada qayd etish |  |
-| 91 | Dalillarni qayd etishda yordamchi usullar. Bayonnomaga ilovalar |  |
-| 91¹ | Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish |  |
-| 91² | Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish asoslari |  |
-| 91³ | Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish shartlari va tartibi |  |
-| 91⁴ | Videokonferensaloqa rejimida o‘tkazilgan tergov harakati jarayoni va natijalarini qayd qilish |  |
-| 92 | Dalillarni qayd etishning to‘g‘riligini tasdiqlash |  |
-| 93 | Bayonnomaga imzo chekishdan bosh tortish yoki imzo cheka olmaslik hollarini tasdiqlash |  |
-| 94 | Dalillarni tekshirish |  |
-| 95 | Dalillarga baho berish |  |
-| 95¹ | Noqonuniy olingan dalil yaroqsiz | 95¹ — yaroqsiz |
+| 85 | Isbot qilish | To‘pla – tekshir – bahola |
+| 86 | Isbot qilish ishtirokchilari | 86 — vazifa organda |
+| 87 | Dalillar to‘plash | 87 — to‘plash |
+| 88 | Isbot qilish jarayonida fuqarolar, korxonalar, muassasalar va tashkilotlarning huquq va qonuniy manfaatlarini qo‘riqlash | 22 dan 6 gacha yo‘q |
+| 89 | Davlat sirlarini qo‘riqlash | 89 — davlat siri |
+| 90 | Dalillarni bayonnomada qayd etish | Bayonnomada yo‘q — dalil yo‘q |
+| 91 | Dalillarni qayd etishda yordamchi usullar. Bayonnomaga ilovalar | 91 — video va foto |
+| 91¹ | Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish | 91¹–91⁴ — video orqali |
+| 91² | Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish asoslari | 91² — nega |
+| 91³ | Tergov harakatlarini videokonferensaloqa rejimida o‘tkazish shartlari va tartibi | 91³ — qanday |
+| 91⁴ | Videokonferensaloqa rejimida o‘tkazilgan tergov harakati jarayoni va natijalarini qayd qilish | 91⁴ — yozuv |
+| 92 | Dalillarni qayd etishning to‘g‘riligini tasdiqlash | 92 — o‘qi va imzola |
+| 93 | Bayonnomaga imzo chekishdan bosh tortish yoki imzo cheka olmaslik hollarini tasdiqlash | 93 — imzolamadi |
+| 94 | Dalillarni tekshirish | 94 — tekshir, 95 — bahola |
+| 95 | Dalillarga baho berish | Tegishli – maqbul – ishonchli – yetarli |
+| 95¹ | Dalillarning maqbul emasligi | 95¹ — iflos yo‘l bilan olingani o‘tmaydi |

@@ -17,6 +17,8 @@ Surishtiruvchi, tergovchi, prokuror va tergovga qadar tekshiruvni amalga oshiruv
 
 Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan jinoyat ishini qo‘zg‘atish uchun sabab va yetarli asoslar mavjud bo‘lganda, hujjatlar tegishliligiga ko‘ra O‘zbekiston Respublikasi Bosh prokuroriga yoki Qoraqalpog‘iston Respublikasi prokuroriga, viloyat, Toshkent shahar prokuroriga, O‘zbekiston Respublikasi Harbiy prokuroriga va ularga tenglashtirilgan prokurorga yuboriladi.
 
+> Izoh (qonun matni emas): Sabab va yetarli asos bo‘lsa, ish qo‘zg‘atilishi shart. Eslab qolish: 321 — majbur.
+
 ## 322-modda. Jinoyat ishini qo‘zg‘atish sabablari va asoslari
 
 Jinoyat ishini qo‘zg‘atish uchun:
@@ -33,11 +35,13 @@ Jinoyat ishini qo‘zg‘atish uchun:
 
 Jinoyat belgilari mavjudligini ko‘rsatuvchi ma’lumotlar jinoyat ishini qo‘zg‘atish uchun asos bo‘ladi.
 
-> Izoh (qonun matni emas): Ish qo‘zg‘atish sabablari. Eslab qolish: 322 — nega boshlandi.
+> Izoh (qonun matni emas): Sabablar: shaxs arizasi, tashkilot xabari, matbuot, organ o‘zi aniqlashi, aybini bo‘yniga olish. Eslab qolish: 322 — 5 sabab.
 
 ## 323-modda. Jinoyat ishini anonim xabarlarga asosan qo‘zg‘atishga yo‘l qo‘yilmasligi
 
 Jinoyat haqidagi imzosiz, qalbaki imzoli yoki uydirma shaxs nomidan yozilgan xat, ariza yoki boshqa anonim xabarlar jinoyat ishini qo‘zg‘atish uchun sabab bo‘la olmaydi.
+
+> Izoh (qonun matni emas): Imzosiz (anonim) xabar ish qo‘zg‘atishga sabab bo‘lmaydi. Eslab qolish: 323 — anonim.
 
 ## 324-modda. Shaxslarning arizalari
 
@@ -49,21 +53,29 @@ Arz qiluvchi jinoyat to‘g‘risida bila turib yolg‘on xabar berganlik uchun 
 
 Jinoyat ishini qo‘zg‘atishga ushbu Kodeksning 113-moddasida nazarda tutilgan aybini bo‘yniga olish to‘g‘risidagi arz sabab bo‘lsa, bila turib yolg‘on xabar berganlik uchun jinoiy javobgarlikka tortilishi to‘g‘risida ogohlantirilmasligini mustasno etganda, unga shaxslarning arizalarini qabul qilish va rasmiylashtirish to‘g‘risidagi ushbu moddada nazarda tutilgan barcha qoidalar taalluqlidir.
 
+> Izoh (qonun matni emas): Ariza yozma yoki og‘zaki. Yolg‘on xabar uchun javobgarlik tushuntiriladi. Eslab qolish: 324 — og‘zaki ham bo‘ladi.
+
 ## 325-modda. Jabrlanuvchining shikoyatiga asosan jinoyat ishi qo‘zg‘atish
 
 Jinoyat kodeksi 105-moddasining birinchi qismida, 109-moddasida, 110-moddasining birinchi qismida, 111-moddasida, 118-moddasining birinchi qismida, 119-moddasining birinchi qismida, 121-moddasining birinchi qismida, 136-moddasida, 139-moddasining birinchi va ikkinchi qismlarida, 140-moddasining birinchi va ikkinchi qismlarida, 141¹-moddasining birinchi qismida, 141³-moddasida, 149, 149¹-moddalarida nazarda tutilgan jinoyatlar to‘g‘risidagi jinoyat ishlari aybdorni javobgarlikka tortishni so‘rab jabrlanuvchi bergan shikoyat arizasi asosidagina qo‘zg‘atiladi. Jabrlanuvchi nochor ahvolda bo‘lganligi, ayblanuvchiga qaram bo‘lganligi tufayli yoki boshqa sabablarga ko‘ra o‘z huquqini va qonuniy manfaatlarini o‘zi himoya qila olmaydigan alohida hollarda prokuror jabrlanuvchining shikoyatisiz ham jinoyat ishini qo‘zg‘atishi **shart**.
 
 Jinoyat kodeksining 167, 170, 172, 173-moddalarida nazarda tutilgan va ustav fondida davlat ulushi bo‘lmagan yuridik shaxsga nisbatan uning xodimi tomonidan sodir etilgan jinoyatlar to‘g‘risidagi jinoyat ishlari faqat mazkur yuridik shaxs rahbarining, mulkdorining yoki vakolatli boshqaruv organining arizasiga ko‘ra qo‘zg‘atiladi.
 
+> Izoh (qonun matni emas): Moddada sanalgan ayrim jinoyatlar ishi faqat jabrlanuvchi shikoyati bilan qo‘zg‘atiladi. Ojiz jabrlanuvchi uchun prokuror ham. Eslab qolish: 325 — shikoyatsiz ish yo‘q.
+
 ## 326-modda. Korxonalar, muassasalar, tashkilotlar, jamoat birlashmalari va mansabdor shaxslar bergan xabarlar
 
 Korxonalar, muassasalar, tashkilotlar, jamoat birlashmalari va mansabdor shaxslar jinoyat to‘g‘risida bergan xabarlar xizmat xati yoki tasdiqlangan telefonogramma, telegramma yoxud radiogramma shaklida bo‘lishi lozim. Xabar yuboruvchi sodir etilgan jinoyatga oid holatlarni tasdiqlovchi o‘z ixtiyoridagi hujjatlarni xabarga ilova qilib yuborishi mumkin.
+
+> Izoh (qonun matni emas): Tashkilot xabari yozma shaklda, hujjatlari bilan beriladi. Eslab qolish: 326 — tashkilot.
 
 ## 327-modda. Ommaviy axborot vositalari bergan xabarlar
 
 Muayyan jinoyat to‘g‘risida matbuot, radio va televideniye, hujjatli kinofilmlardagi, shuningdek ommaviy axborot vositalariga yo‘llangan, lekin e’lon qilinmagan xatlardagi xabarlar jinoyat ishini qo‘zg‘atishga sabab bo‘ladi.
 
 Jinoyat to‘g‘risidagi xabarni e’lon qilgan yoki tegishli joylarga yuborgan ommaviy axborot vositalari, shuningdek bu xabar mualliflari surishtiruvchi, tergovchi, prokuror yoki sudning talabiga asosan o‘z ixtiyorlarida bo‘lgan hujjatlarni va xabarni tasdiqlovchi boshqa materiallarni taqdim qilishlari **shart**.
+
+> Izoh (qonun matni emas): Matbuotdagi jinoyat haqidagi xabar ham sabab bo‘ladi. Eslab qolish: 327 — gazeta.
 
 ## 328-modda. Jinoyat ishini qo‘zg‘atish vakolatiga ega bo‘lgan organlar yoki mansabdor shaxs tomonidan jinoyatga oid ma’lumotlarning bevosita aniqlanishi
 
@@ -74,6 +86,8 @@ Jinoyat sodir etilganligini ko‘rsatuvchi ma’lumotlarning bevosita aniqlanish
 2) surishtiruvchi, tergovchi boshqa jinoyatga doir ish bo‘yicha dastlabki tergov yuritish chog‘ida jinoyatga oid ma’lumotlarni aniqlaganida;
 
 3) prokuror qonunlarning bajarilishi ustidan nazorat qilish paytida yoki boshqa jinoyatga doir ish bo‘yicha dastlabki tergov olib borish chog‘ida jinoyatga oid ma’lumotlarni aniqlaganida;
+
+> Izoh (qonun matni emas): Organ jinoyat alomatini o‘zi aniqlasa ham ish qo‘zg‘atadi. Eslab qolish: 328 — o‘zi ko‘rdi.
 
 ## 329-modda. Jinoyatga oid arizalar, xabarlar va boshqa ma’lumotlarni ko‘rib chiqish tartibi
 
@@ -91,7 +105,7 @@ Alohida hollarda, tergovga qadar tekshiruv muddati quyidagi holatlardan biri mav
 
 4) yetkazilgan moddiy zararning o‘rnini ixtiyoriy ravishda qoplash va (yoki) jinoyat oqibatlarini bartaraf etish uchun O‘zbekiston Respublikasi Jinoyat kodeksi Maxsus qismining tegishli moddasida belgilangan muddat o‘tmagan bo‘lsa.
 
-> Izoh (qonun matni emas): Arizani ko‘rish: 10 sutkagacha. Eslab qolish: 329 — 10 sutka.
+> Izoh (qonun matni emas): Ariza ro‘yxatga olinadi va darhol, tekshirish kerak bo‘lsa 10 sutkada hal qilinadi. Uzaytirish qonunda belgilangan. Eslab qolish: 329 — 10 sutka.
 
 ## 330-modda. Jinoyatga oid ma’lumotlarni ko‘rib chiqish natijasida qabul qilinadigan qarorlar
 
@@ -102,6 +116,8 @@ Jinoyatga oid ma’lumotlar olingan yoki bunday ma’lumotlar bevosita aniqlanga
 2) ishni qo‘zg‘atishni rad qilish haqida;
 
 3) ariza yoki xabarni tergovga tegishliligiga qarab yuborish haqida.
+
+> Izoh (qonun matni emas): Natija: ish qo‘zg‘atish, rad etish yoki tegishli joyga yuborish. Eslab qolish: Qo‘zg‘at – rad et – yubor.
 
 ## 331-modda. Jinoyat ishini qo‘zg‘atish tartibi
 
@@ -115,6 +131,8 @@ Ish qo‘zg‘atilgandan keyin uzoqqa cho‘zilgan jinoyatlarning oldini olish v
 
 Tadbirkorlik faoliyati bilan bog‘liq bo‘lgan faktlar bo‘yicha tadbirkorlik subyektiga nisbatan jinoyat ishini qo‘zg‘atishga faqat Qoraqalpog‘iston Respublikasi prokurorining, viloyatlar va Toshkent shahar prokurorlarining roziligi bilan yoxud O‘zbekiston Respublikasi Bosh prokurori yoki uning o‘rinbosarining roziligi bilan yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Ish asoslantirilgan qaror bilan qo‘zg‘atiladi. Eslab qolish: 331 — qaror.
+
 ## 332-modda. Jinoyat ishlarini birlashtirish va ajratish
 
 Bitta tergov yoki sud ish yurituviga faqat bir necha shaxsning bir yoki bir necha jinoyatni birgalashib sodir etganlikda ayblanishiga doir ishlar yoxud bir shaxsning bir necha jinoyatni sodir etganlikda ayblanishiga doir ishlar birlashtirilishi mumkin.
@@ -124,6 +142,8 @@ Bir yoki bir necha jinoyatni birgalashib sodir etishda ayblanayotgan shaxslarga 
 Tergov qilinayotgan jinoyat ishi bilan bog‘liq bo‘lmagan yangi jinoyat aniqlangan taqdirda, jinoyat ishining mazkur holatga doir qismi jinoyat ishi qo‘zg‘atilgan holda alohida ish yurituvga ajratiladi.
 
 Ishlarni birlashtirish va ajratish surishtiruvchining, tergovchining, prokurorning qarori yoki sudning ajrimi bilan amalga oshiriladi.
+
+> Izoh (qonun matni emas): Birga sodir etilgan yoki bir shaxs qilgan jinoyatlar birlashtiriladi, zarur bo‘lsa ajratiladi. Eslab qolish: 332 — qo‘sh yoki ajrat.
 
 ## 333-modda. Jinoyat ishini qo‘zg‘atishni rad qilish
 
@@ -135,7 +155,7 @@ Ushbu Kodeks 84-moddasi birinchi qismining 1, 2, 3-bandlarida nazarda tutilgan a
 
 Tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi tomonidan ushbu Kodeks 84-moddasi birinchi qismining 2-bandida nazarda tutilgan holat aniqlangan taqdirda, jinoyatga oid ariza, xabar va boshqa ma’lumotlar darhol prokurorga yuboriladi.
 
-> Izoh (qonun matni emas): Ish qo‘zg‘atishni rad qilish. Eslab qolish: 322 boshlandi, 333 rad.
+> Izoh (qonun matni emas): Jinoyat hodisasi yoki tarkibi yo‘q bo‘lsa va qonundagi boshqa hollarda ish qo‘zg‘atish rad etiladi. Arizachi xabardor qilinadi. Eslab qolish: 333 — rad.
 
 ## 334-modda. Ma’muriy, intizomiy va boshqa huquqbuzarliklar to‘g‘risidagi xabarlar bo‘yicha ko‘riladigan choralar
 
@@ -143,9 +163,13 @@ Kelib tushgan xabarda jinoyat haqida emas, balki ma’muriy, intizomiy yoki bosh
 
 Kelib tushgan xabarda fuqarolarning siyosiy, mehnat, uy-joy, oilaviy yoki boshqa huquqlari buzilganligi, shuningdek korxonalar, muassasalar, tashkilotlar va jamoat birlashmalarining fuqaroviy sud ishlarini yuritish tartibida qo‘riqlanadigan qonuniy manfaatlari buzilganligi ko‘zga tashlansa, unda ishni qo‘zg‘atishni rad qilish bilan bir vaqtda manfaatdor shaxslarga sudga murojaat qilish huquqlari va tartibi tushuntirilishi lozim. Basharti ular ma’lum sabablarga ko‘ra, sud orqali o‘zlarini himoya qilishni so‘rash imkoniyatiga ega bo‘lmasalar, prokuror bunday shaxslarni himoya qilib, sudga ariza bilan murojaat etishga **haqlidir**.
 
+> Izoh (qonun matni emas): Xabar ma’muriy yoki intizomiy huquqbuzarlik haqida bo‘lsa, tegishli organga yuboriladi. Eslab qolish: 334 — bu jinoyat emas.
+
 ## 335-modda. Jinoyat to‘g‘risidagi arizani (xabarni) tergovga tegishliligiga qarab yuborish
 
 Arizani (xabarni) tergovga tegishliligiga qarab yuborishga ushbu tuman (shahar) hududidan tashqarida sodir etilgan jinoyat haqida xabar berilgan va jinoyat ishini qo‘zg‘atish masalasini hal qilish uchun tekshirish harakatlarini jinoyat sodir etilgan tumanda (shaharda) o‘tkazish zarur bo‘lgan hollardagina yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Boshqa hududda sodir etilgan jinoyat arizasi tegishli joyga yuboriladi. Eslab qolish: 335 — arizani yubor, 336 — ishni yubor.
 
 ## 336-modda. Jinoyat ishini ish qo‘zg‘atilganidan keyin yuborish
 
@@ -159,6 +183,8 @@ Jinoyat ishini qo‘zg‘atish to‘g‘risida qaror chiqarilganidan keyin:
 
 4) tergovga qadar tekshiruvni amalga oshiruvchi organ boshlig‘i jinoyat ishini ushbu Kodeksning 345 va 381²-moddalarida belgilangan tergovning tegishliligiga ko‘ra dastlabki tergov yoki surishtiruv organiga o‘tkazish uchun darhol prokurorga yuboradi. Jinoyat ishining tergovi tergovga qadar tekshiruvni amalga oshirgan organning surishtiruviga yoki dastlabki tergoviga tegishli bo‘lgan taqdirda, jinoyat ishi prokurorni darhol xabardor qilgan holda surishtiruvni yoki dastlabki tergovni amalga oshirish uchun qabul qilinishi mumkin.
 
+> Izoh (qonun matni emas): Qo‘zg‘atilgan ish tegishli tergov organiga yuboriladi. Eslab qolish: 335 — arizani yubor, 336 — ishni yubor.
+
 ## 337-modda. Jinoyat ishini qo‘zg‘atishning qonuniyligi ustidan prokuror nazorati
 
 Jinoyat ishini qo‘zg‘atishning qonuniyligi ustidan nazorat olib borayotgan prokuror:
@@ -167,31 +193,35 @@ Jinoyat ishini qo‘zg‘atishning qonuniyligi ustidan nazorat olib borayotgan p
 
 2) jinoyat ishini qo‘zg‘atishni rad qilish to‘g‘risidagi qarorni bekor qilishga va ayni vaqtda ish qo‘zg‘atishga **haqlidir**.
 
+> Izoh (qonun matni emas): Prokuror ish qo‘zg‘atish qonuniyligini nazorat qiladi, qarorni bekor qila oladi. Eslab qolish: 337 — prokuror tekshiradi.
+
 ## 338-modda. Jinoyat ishi qo‘zg‘atish to‘g‘risidagi qaror ustidan shikoyat qilish
 
 Prokurorning jinoyat ishi qo‘zg‘atish to‘g‘risidagi qarori ustidan yuqori turuvchi prokurorga shikoyat qilinishi mumkin. Ish qo‘zg‘atish to‘g‘risidagi qarorining prokuror tomonidan bekor qilinishi ustidan ham xuddi shunday tartibda shikoyat qilinishi mumkin.
 
 Tergovga qadar tekshiruvni amalga oshiruvchi organ mansabdor shaxsining, surishtiruvchining, tergovchining ish qo‘zg‘atishni rad qilish to‘g‘risidagi qarori ustidan prokurorga, prokurorning ish qo‘zg‘atishni rad qilish to‘g‘risidagi qarori ustidan yuqori turuvchi prokurorga, sudning ajrimi ustidan esa yuqori sudga shikoyat qilinishi mumkin.
 
+> Izoh (qonun matni emas): Ish qo‘zg‘atish qarori ustidan yuqori prokurorga shikoyat qilinadi. Eslab qolish: 338 — shikoyat.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 321 | Jinoyat ishini qo‘zg‘atish majburiyati |  |
-| 322 | Ish qo‘zg‘atish sabablari | 322 — nega boshlandi |
-| 323 | Jinoyat ishini anonim xabarlarga asosan qo‘zg‘atishga yo‘l qo‘yilmasligi |  |
-| 324 | Shaxslarning arizalari |  |
-| 325 | Jabrlanuvchining shikoyatiga asosan jinoyat ishi qo‘zg‘atish |  |
-| 326 | Korxonalar, muassasalar, tashkilotlar, jamoat birlashmalari va mansabdor shaxslar bergan xabarlar |  |
-| 327 | Ommaviy axborot vositalari bergan xabarlar |  |
-| 328 | Jinoyat ishini qo‘zg‘atish vakolatiga ega bo‘lgan organlar yoki mansabdor shaxs tomonidan jinoyatga oid ma’lumotlarning bevosita aniqlanishi |  |
-| 329 | Arizani ko‘rish: 10 sutkagacha | 329 — 10 sutka |
-| 330 | Jinoyatga oid ma’lumotlarni ko‘rib chiqish natijasida qabul qilinadigan qarorlar |  |
-| 331 | Jinoyat ishini qo‘zg‘atish tartibi |  |
-| 332 | Jinoyat ishlarini birlashtirish va ajratish |  |
-| 333 | Ish qo‘zg‘atishni rad qilish | 322 boshlandi, 333 rad |
-| 334 | Ma’muriy, intizomiy va boshqa huquqbuzarliklar to‘g‘risidagi xabarlar bo‘yicha ko‘riladigan choralar |  |
-| 335 | Jinoyat to‘g‘risidagi arizani (xabarni) tergovga tegishliligiga qarab yuborish |  |
-| 336 | Jinoyat ishini ish qo‘zg‘atilganidan keyin yuborish |  |
-| 337 | Jinoyat ishini qo‘zg‘atishning qonuniyligi ustidan prokuror nazorati |  |
-| 338 | Jinoyat ishi qo‘zg‘atish to‘g‘risidagi qaror ustidan shikoyat qilish |  |
+| 321 | Jinoyat ishini qo‘zg‘atish majburiyati | 321 — majbur |
+| 322 | Jinoyat ishini qo‘zg‘atish sabablari va asoslari | 322 — 5 sabab |
+| 323 | Jinoyat ishini anonim xabarlarga asosan qo‘zg‘atishga yo‘l qo‘yilmasligi | 323 — anonim |
+| 324 | Shaxslarning arizalari | 324 — og‘zaki ham bo‘ladi |
+| 325 | Jabrlanuvchining shikoyatiga asosan jinoyat ishi qo‘zg‘atish | 325 — shikoyatsiz ish yo‘q |
+| 326 | Korxonalar, muassasalar, tashkilotlar, jamoat birlashmalari va mansabdor shaxslar bergan xabarlar | 326 — tashkilot |
+| 327 | Ommaviy axborot vositalari bergan xabarlar | 327 — gazeta |
+| 328 | Jinoyat ishini qo‘zg‘atish vakolatiga ega bo‘lgan organlar yoki mansabdor shaxs tomonidan jinoyatga oid ma’lumotlarning bevosita aniqlanishi | 328 — o‘zi ko‘rdi |
+| 329 | Jinoyatga oid arizalar, xabarlar va boshqa ma’lumotlarni ko‘rib chiqish tartibi | 329 — 10 sutka |
+| 330 | Jinoyatga oid ma’lumotlarni ko‘rib chiqish natijasida qabul qilinadigan qarorlar | Qo‘zg‘at – rad et – yubor |
+| 331 | Jinoyat ishini qo‘zg‘atish tartibi | 331 — qaror |
+| 332 | Jinoyat ishlarini birlashtirish va ajratish | 332 — qo‘sh yoki ajrat |
+| 333 | Jinoyat ishini qo‘zg‘atishni rad qilish | 333 — rad |
+| 334 | Ma’muriy, intizomiy va boshqa huquqbuzarliklar to‘g‘risidagi xabarlar bo‘yicha ko‘riladigan choralar | 334 — bu jinoyat emas |
+| 335 | Jinoyat to‘g‘risidagi arizani (xabarni) tergovga tegishliligiga qarab yuborish | 335 — arizani yubor, 336 — ishni yubor |
+| 336 | Jinoyat ishini ish qo‘zg‘atilganidan keyin yuborish | 335 — arizani yubor, 336 — ishni yubor |
+| 337 | Jinoyat ishini qo‘zg‘atishning qonuniyligi ustidan prokuror nazorati | 337 — prokuror tekshiradi |
+| 338 | Jinoyat ishi qo‘zg‘atish to‘g‘risidagi qaror ustidan shikoyat qilish | 338 — shikoyat |

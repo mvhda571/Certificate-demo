@@ -21,6 +21,8 @@ Prokuror murdani eksgumatsiya qilish to‘g‘risidagi iltimosnomaning asoslilig
 
 Sud murdani eksgumatsiya qilishni surishtiruv organlariga yoki tergovchiga topshiradi, bu haqda ajrim chiqaradi.
 
+> Izoh (qonun matni emas): Eksgumatsiya — murdani qabrdan chiqarish, tekshirish yoki ekspertiza uchun. Eslab qolish: 148 — qabrni ochish.
+
 ## 148¹-modda. Murdani eksgumatsiya qilish to‘g‘risidagi iltimosnomani ko‘rib chiqish
 
 Murdani eksgumatsiya qilish to‘g‘risidagi iltimosnoma surishtiruv yoki dastlabki tergov yuritilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan, mazkur sudning sudyasi bo‘lmagan yoxud murdani eksgumatsiya qilish to‘g‘risidagi iltimosnomani ko‘rib chiqishda uning ishtirokini istisno etuvchi holatlar mavjud bo‘lgan taqdirda esa Qoraqalpog‘iston Respublikasi sudi, viloyat, Toshkent shahar sudi raisining ko‘rsatmasiga binoan boshqa tegishli sudning tergov sudyasi tomonidan yakka tartibda ko‘rib chiqiladi.
@@ -32,6 +34,8 @@ Sud majlisida prokuror, tergovchi, surishtiruvchi, qonuniy vakil yoki murdasi ek
 Sud majlisining o‘tkazilish joyi, sanasi va vaqti haqida lozim darajada xabardor qilingan shaxslarning sud majlisiga kelmaganligi murdani eksgumatsiya qilish to‘g‘risidagi iltimosnomani ko‘rib chiqish uchun monelik qilmaydi.
 
 Murdani eksgumatsiya qilish to‘g‘risidagi iltimosnomani ko‘rib chiqish prokurorning ma’ruzasi bilan boshlanadi, u mazkur tergov harakatini o‘tkazish zaruratini asoslab beradi, so‘ngra taqdim qilingan materiallar tekshiriladi. Shundan keyin sudya ajrim chiqarish uchun alohida xonaga kiradi.
+
+> Izoh (qonun matni emas): Eksgumatsiya iltimosnomasini tergov sudyasi 48 soatda, yopiq majlisda ko‘radi. Eslab qolish: 148¹ — 48 soat.
 
 ## 148²-modda. Sud ajrimi
 
@@ -53,6 +57,8 @@ sudyaning ajrimini bekor qilishga va murdani eksgumatsiya qilishga ruxsat berish
 
 Murdani eksgumatsiya qilish rad etilgan taqdirda, aynan o‘sha murdaga nisbatan mazkur masala bo‘yicha takroran sudga murojaat qilishga murdani eksgumatsiya qilishni taqozo etadigan yangi holatlar yuzaga kelganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Sudya ruxsat berish yoki rad etish ajrimini chiqaradi, ustidan shikoyat beriladi. Eslab qolish: 148² — ajrim.
+
 ## 149-modda. Murdani eksgumatsiya qilish tartibi
 
 Surishtiruvchi, tergovchi yoki sud murdani eksgumatsiya qilishni sog‘liqni saqlash organlari bilan kelishgan holda va murda ko‘milgan joy vakilining ishtirokida amalga oshiradi. Eksgumatsiya surishtiruv yoki dastlabki tergov vaqtida amalga oshirilayotgan bo‘lsa, xolislarning ishtirok etishi **shart**. Sud eksgumatsiyani taraflar ishtirokida amalga oshiradi.
@@ -61,11 +67,15 @@ Murdani eksgumatsiya qilishda sud tibbiyoti sohasidagi mutaxassis shifokor, zaru
 
 Zarur hollarda, eksgumatsiyani o‘tkazishga gumon qilinuvchi, ayblanuvchi, sudlanuvchi, shuningdek murdani tanib olishi mumkin bo‘lgan shaxslar jalb qilinishi mumkin.
 
+> Izoh (qonun matni emas): Eksgumatsiya sog‘liqni saqlash organi bilan kelishilib, qabriston vakili ishtirokida o‘tadi. Eslab qolish: 149 — kim bilan.
+
 ## 150-modda. Murdani eksgumatsiya qilish bilan bog‘liq protsessual harakatlar
 
 Eksgumatsiya ekspertiza qilish maqsadida o‘tkazilayotgan bo‘lsa, ekspertiza o‘tkazish haqida qaror yoki ajrim chiqarilishi lozim. Bunda murda ekspertiza muassasasiga jo‘natiladi yoki ekspertiza murda ko‘milgan joyning o‘zida o‘tkaziladi.
 
 Murdani ko‘zdan kechirish, tanib olish va ekspert tekshiruvi uchun namunalar olish ushbu Kodeksning 125, 126, 131, 138, 188 — 191, 193 va 197-moddalarida nazarda tutilgan qoidalar asosida amalga oshiriladi.
+
+> Izoh (qonun matni emas): Undan keyin ekspertiza, tanib olish yoki namuna olish mumkin. Eslab qolish: 150 — keyin nima.
 
 ## 151-modda. Murdani eksgumatsiya qilish bayonnomasi
 
@@ -73,18 +83,22 @@ Murdani eksgumatsiya qilish to‘g‘risida ushbu Kodeksning 90 — 92-moddalari
 
 Murda eksgumatsiya qilinganidan so‘ng ko‘zdan kechirish, tanib olish yoki ekspert tekshiruvi uchun namunalar olish amalga oshirilgan bo‘lsa, mazkur tergov harakatlari to‘g‘risida bayonnoma tuziladi.
 
+> Izoh (qonun matni emas): Eksgumatsiya haqida bayonnoma tuziladi. Eslab qolish: 151 — bayonnoma.
+
 ## 152-modda. Murdani eksgumatsiyadan so‘ng ko‘mish
 
 Eksgumatsiyadan va boshqa protsessual harakatlardan so‘ng murdani ko‘mish murdani eksgumatsiya qilish to‘g‘risida qaror yoki ajrim chiqargan shaxsning ishtirokida amalga oshiriladi. Murda ko‘milganligi to‘g‘risida bayonnoma tuziladi.
 
+> Izoh (qonun matni emas): Murda qaytadan ko‘miladi, buni qaror chiqargan shaxs kuzatadi. Eslab qolish: 152 — qayta ko‘mish.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 148 | Murdani eksgumatsiya qilish asoslari va tartibi |
-| 148¹ | Murdani eksgumatsiya qilish to‘g‘risidagi iltimosnomani ko‘rib chiqish |
-| 148² | Sud ajrimi |
-| 149 | Murdani eksgumatsiya qilish tartibi |
-| 150 | Murdani eksgumatsiya qilish bilan bog‘liq protsessual harakatlar |
-| 151 | Murdani eksgumatsiya qilish bayonnomasi |
-| 152 | Murdani eksgumatsiyadan so‘ng ko‘mish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 148 | Murdani eksgumatsiya qilish asoslari va tartibi | 148 — qabrni ochish |
+| 148¹ | Murdani eksgumatsiya qilish to‘g‘risidagi iltimosnomani ko‘rib chiqish | 148¹ — 48 soat |
+| 148² | Sud ajrimi | 148² — ajrim |
+| 149 | Murdani eksgumatsiya qilish tartibi | 149 — kim bilan |
+| 150 | Murdani eksgumatsiya qilish bilan bog‘liq protsessual harakatlar | 150 — keyin nima |
+| 151 | Murdani eksgumatsiya qilish bayonnomasi | 151 — bayonnoma |
+| 152 | Murdani eksgumatsiyadan so‘ng ko‘mish | 152 — qayta ko‘mish |

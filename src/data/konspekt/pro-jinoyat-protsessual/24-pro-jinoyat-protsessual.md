@@ -19,6 +19,8 @@ Ekspert oldiga qo‘yilgan savollar va uning bergan xulosasi ekspertning maxsus 
 
 Ekspertizani ushbu Kodeksda belgilangan tartibga xilof ravishda o‘tkaziladigan tekshiruv bilan almashtirishga **yo‘l qo‘yilmaydi**. Idoraviy tekshiruv xulosasi, taftish hujjatlari, mutaxassislar maslahati ekspertiza o‘tkazish zaruratini istisno etmaydi.
 
+> Izoh (qonun matni emas): Ekspertiza maxsus bilim (fan, texnika, kasb) kerak bo‘lganda tayinlanadi. Eslab qolish: 172 — maxsus bilim kerak.
+
 ## 173-modda. Ekspertiza tayinlash va o‘tkazishning shartligi
 
 Basharti, ish bo‘yicha:
@@ -43,6 +45,8 @@ Basharti, ish bo‘yicha:
 
 Ish uchun ahamiyatga molik boshqa holatlarni aniqlashda ham, agar buning uchun maxsus bilimlarni qo‘llash zarur bo‘lsa va bu holatlar isbotlashning boshqa vositalari bilan puxta aniqlanmagan bo‘lsa, ekspertiza o‘tkazish **shart**.
 
+> Izoh (qonun matni emas): Ekspertiza shart: o‘lim sababi, jarohat og‘irligi, yosh, ruhiy holat, modda turi va moddadagi boshqa hollar. Eslab qolish: 173 — ekspertizasiz bo‘lmaydi.
+
 ## 174-modda. Ekspert etib tayinlanadigan shaxslar
 
 Ekspert sifatida davlat sud-ekspertiza muassasasi eksperti, boshqa korxona, muassasa, tashkilot xodimi yoki boshqa jismoniy shaxs ishtirok etishi mumkin.
@@ -52,6 +56,8 @@ Belgilangan tartibda muomalaga layoqatsiz yoki muomala layoqati cheklangan deb t
 Sud-tibbiyot, sud-psixiatriya, sud-psixologiya, sud-avtotexnika, sud-iqtisodiy, kriminalistika ekspertizalarini faqat davlat sud-ekspertiza muassasalarining mutaxassislari, alohida hollarda esa, boshqa korxona, muassasa, tashkilotlarning mutaxassislari o‘tkazadi. Alohida hol ekspertiza tayinlash to‘g‘risidagi qarorda yoki ajrimda asoslantirilishi lozim.
 
 Tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi, sudning ekspert etib tayinlangan shaxsni chaqirish va uning ekspertiza o‘tkazishi to‘g‘risidagi talabi ushbu shaxs ishlayotgan korxona, muassasa yoki tashkilot rahbari uchun **majburiydir**.
+
+> Izoh (qonun matni emas): Ekspert — davlat ekspertiza muassasasi xodimi yoki boshqa mutaxassis. Layoqatsiz shaxs bo‘lolmaydi. Eslab qolish: 174 — kim ekspert.
 
 ## 175-modda. Tekshirish obyektlari
 
@@ -69,6 +75,8 @@ Tekshirish obyektlari davlat sud-ekspertiza muassasalarida, surishtiruv, dastlab
 
 Ekspertiza tugallanganidan keyin tekshirish obyektlari, agar ular to‘la ishlatilgan bo‘lmasa, ekspertizani tayinlagan organga (shaxsga) qaytariladi.
 
+> Izoh (qonun matni emas): Tekshirish obyekti: dalil, namuna, murda, hujjat, elektron ma’lumot va boshqalar. Eslab qolish: 175 — nimani tekshiradi.
+
 ## 176-modda. Qo‘shimcha va qayta ekspertizalar
 
 Qo‘shimcha ekspertiza ekspert (ekspertlar komissiyasi) xulosasidagi bo‘shliqlarning o‘rnini to‘ldirish uchun tayinlanadi va shu yoki boshqa ekspert (ekspertlar komissiyasi) tomonidan o‘tkaziladi.
@@ -80,6 +88,8 @@ Qayta ekspertiza tayinlanganda ekspert (ekspertlar komissiyasi) oldiga ilgari qo
 Qayta ekspertizani tayinlash to‘g‘risidagi qarorda yoki ajrimda qayta ekspertizani tayinlagan organning (shaxsning) birinchi (oldingi) ekspertiza xulosasiga qo‘shilmaganligi sabablari ko‘rsatilishi lozim.
 
 Qayta ekspertizani o‘tkazish boshqa ekspertga (ekspertlar komissiyasiga) topshiriladi. Birinchi (oldingi) ekspertizani o‘tkazgan ekspert (ekspertlar komissiyasi) qayta ekspertizani o‘tkazishda hozir bo‘lishi va tushuntirishlar berishi mumkin, lekin u ekspert tekshiruvini o‘tkazish va xulosa tuzishda ishtirok etmaydi.
+
+> Izoh (qonun matni emas): Qo‘shimcha ekspertiza bo‘shliqni to‘ldiradi, qayta ekspertiza xulosaga shubha bo‘lsa boshqa ekspertga beriladi. Eslab qolish: Qo‘shimcha — to‘ldirish, qayta — shubha.
 
 ## 176¹-modda. Ekspertizaning ekspertlar komissiyasi tomonidan o‘tkazilishi
 
@@ -93,6 +103,8 @@ Ekspertizani o‘tkazish topshirilgan ekspertlar komissiyasi tarkibidagi har bir
 
 Ekspert tekshiruvlarining ekspertlar komissiyasi tarkibiga kiritilmagan shaxslar tomonidan to‘liq yoki qisman o‘tkazilishiga **yo‘l qo‘yilmaydi**
 
+> Izoh (qonun matni emas): Ekspertizani bir necha ekspert ham o‘tkazadi: komissiyaviy yoki kompleks. Eslab qolish: 176¹ = 177 + 178.
+
 ## 177-modda. Komissiyaviy ekspertiza
 
 Komissiyaviy ekspertiza o‘tkazilayotganda ekspertlarning har biri ekspert tekshiruvlarini to‘liq hajmda o‘tkazadi va ular olingan natijalarni birgalikda tahlil qiladi.
@@ -100,6 +112,8 @@ Komissiyaviy ekspertiza o‘tkazilayotganda ekspertlarning har biri ekspert teks
 Ekspertlar umumiy fikrga kelganidan so‘ng birgalikdagi xulosani yoki xulosa berishning iloji yo‘qligi to‘g‘risidagi hujjatni tuzadi va imzolaydi.
 
 Ekspertlar o‘rtasida kelishmovchiliklar kelib chiqqan taqdirda, ularning har biri kelishmovchiliklar kelib chiqqan barcha yoki ayrim masalalar bo‘yicha alohida xulosa beradi.
+
+> Izoh (qonun matni emas): Komissiyaviy — bir xil ixtisosdagi bir necha ekspert. Eslab qolish: Bir soha — komissiya, turli soha — kompleks.
 
 ## 178-modda. Kompleks ekspertiza
 
@@ -112,6 +126,8 @@ Umumiy fikrni (fikrlarni), olingan natijalarni baholashga va ushbu fikrni (fikrl
 Ekspertlar o‘rtasida kelishmovchiliklar kelib chiqqan taqdirda, ularning har biri kelishmovchiliklar kelib chiqqan barcha yoki ayrim masalalar bo‘yicha alohida xulosa beradi.
 
 Agar kompleks ekspertizani o‘tkazish davlat sud-ekspertiza muassasasiga topshirilgan bo‘lsa, unda ushbu ekspertizani tashkil qilish uning rahbari zimmasiga yuklatiladi.
+
+> Izoh (qonun matni emas): Kompleks — turli ixtisosdagi ekspertlar birga. Eslab qolish: Bir soha — komissiya, turli soha — kompleks.
 
 ## 179-modda. Gumon qilinuvchi, ayblanuvchi, sudlanuvchining ekspertiza tayinlash va o‘tkazishdagi huquqlari
 
@@ -131,6 +147,8 @@ Gumon qilinuvchi, ayblanuvchi, sudlanuvchi ekspertiza tayinlash va o‘tkazishda
 
 Sanab o‘tilgan huquqlardan tibbiy yo‘sindagi majburlov choralari qo‘llanayotgan shaxs ham, agar bunga uning ruhiy holati imkon bersa, foydalanadi.
 
+> Izoh (qonun matni emas): Ayblanuvchi ekspertiza qarori bilan tanishadi, ekspertni rad etadi, savol qo‘shadi, xulosani ko‘radi. Eslab qolish: 179 — ayblanuvchi huquqi.
+
 ## 180-modda. Ekspertiza tayinlash to‘g‘risidagi qaror yoki ajrim
 
 Ekspertiza tayinlash to‘g‘risida tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi qaror, sud esa ajrim chiqaradi. Unda: ekspertiza tayinlash uchun asos bo‘lgan sabablar; ekspertizaga yuborilayotgan ashyoviy, yozma va raqamli dalillar yoki boshqa obyektlar, ularning qachon, qayerda va qaysi holatda topilganligi va olinganligi; ish materiallari bo‘yicha ekspertiza o‘tkazishda esa ekspert xulosasi asoslanishi lozim bo‘lgan ma’lumotlar; ekspert oldiga qo‘yilgan savollar; ekspertiza muassasasining nomi yoki ekspertiza o‘tkazish topshirilgan shaxsning familiyasi ko‘rsatilishi lozim.
@@ -139,9 +157,13 @@ Zarur hollarda ekspertiza jinoyat ishi qo‘zg‘atilishidan oldin ham tayinlani
 
 Ekspertiza o‘tkazish to‘g‘risidagi qaror yoki ajrim unga taalluqli shaxslar uchun **majburiydir**.
 
+> Izoh (qonun matni emas): Ekspertiza qarorida asos, ekspert, savollar va materiallar yoziladi. Eslab qolish: 180 — qarorda nima.
+
 ## 181-modda. Ekspertiza o‘tkazishda majburlov chegarasi
 
 Murakkab tibbiy tekshiruv usullaridan, shuningdek kuchli og‘riq berish bilan bog‘liq usullardan majburiy foydalanishga faqat ekspertiza o‘tkazilayotgan shaxsning roziligi bilan, agar ushbu shaxs voyaga yetmagan yoki uning ruhiy holati buzilgan bo‘lsa, uning qonuniy vakilining, vasiysining yoki homiysining roziligi bilan yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Og‘riqli va murakkab tibbiy usul faqat shaxs yoki qonuniy vakili roziligi bilan. Eslab qolish: 181 — og‘ritma.
 
 ## 182-modda. Davlat sud-ekspertiza muassasasida yoki boshqa korxona, muassasa, tashkilotda ekspertiza o‘tkazish
 
@@ -153,6 +175,8 @@ Davlat sud-ekspertiza muassasasining yoki boshqa korxona, muassasa, tashkilotnin
 
 Davlat sud-ekspertiza muassasasining yoki boshqa korxona, muassasa, tashkilotning rahbari ekspertizani tayinlagan organning (shaxsning) roziligisiz ekspertizani o‘tkazish uchun ushbu tashkilotda ishlamaydigan mutaxassislarni jalb etishga; ekspertizani o‘tkazish uchun zarur bo‘lgan qo‘shimcha tekshirish obyektlarini ekspertizani tayinlagan organning (shaxsning) qarori yoki ajrimisiz talab qilib olishga **haqli emas**.
 
+> Izoh (qonun matni emas): Muassasada ekspertizani uning rahbari ekspertga topshiradi. Eslab qolish: 182 — muassasada, 183 — tashqarida.
+
 ## 183-modda. Ekspertiza muassasasidan tashqarida ekspertiza o‘tkazish
 
 Ekspertiza ekspertiza muassasasidan tashqarida o‘tkaziladigan bo‘lsa, tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi yoki sud ekspertiza o‘tkazish to‘g‘risida qaror yoki ajrim chiqargandan keyin ekspertiza o‘tkazish topshirilayotgan shaxsni chaqirtiradi, uning shaxsi va malakasini, gumon qilinuvchiga, ayblanuvchiga, sudlanuvchiga, jabrlanuvchiga bo‘lgan munosabatini va uni rad etishga asoslar bor-yo‘qligini aniqlaydi.
@@ -160,6 +184,8 @@ Ekspertiza ekspertiza muassasasidan tashqarida o‘tkaziladigan bo‘lsa, tergov
 Ekspertizani tayinlagan tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi yoki sud ekspertga ekspertiza tayinlanganligi to‘g‘risidagi qarorni yoki ajrimni taqdim etadi, uni ushbu Kodeksning 68-moddasida ko‘rsatilgan huquq va majburiyatlari bilan tanishtiradi va bila turib noto‘g‘ri xulosa berganligi, surishtiruv yoki dastlabki tergov ma’lumotlarini surishtiruvchining, tergovchining yoxud prokurorning ruxsatisiz ish yopiq sud majlisida ko‘rilganda esa yopiq sud majlisi muhokamasi ma’lumotlarini hamda tafsilotlarini sudning ruxsatisiz oshkor qilganligi, shuningdek xulosa berishni rad etganligi yoki bundan bo‘yin tovlaganligi uchun jinoiy javobgarlik to‘g‘risida ogohlantiradi. Ekspert bergan ariza va iltimosnomalar ham shu zaylda qayd etiladi. Ekspertning iltimosi rad etilgan taqdirda, ekspertiza tayinlagan tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi yoki sud bu haqda qaror yoki ajrim chiqaradi.
 
 Agar gumon qilinuvchi, ayblanuvchi, sudlanuvchi, jabrlanuvchi yoki guvohning badanini yoxud ruhiy holatini tekshirish zarurati paydo bo‘lsa, ekspertiza tayinlagan tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi yoki sud ularning ekspertga olib kelinishini ta’minlashi **shart**.
+
+> Izoh (qonun matni emas): Muassasadan tashqarida bo‘lsa, organ ekspertni o‘zi chaqirib, huquq va javobgarligini tushuntiradi. Eslab qolish: 182 — muassasada, 183 — tashqarida.
 
 ## 184-modda. Ekspertning yoki ekspertlar komissiyasining xulosasi
 
@@ -175,9 +201,13 @@ Agar taqdim etilgan tekshirish obyektlarining, materiallarning yoki ekspertning 
 
 Ekspert tekshiruvi tugaganidan so‘ng xulosa, tekshirish obyektlari va ish materiallari ekspertizani tayinlagan organga (shaxsga) yuboriladi.
 
+> Izoh (qonun matni emas): Ekspert xulosasi yozma: tekshiruv, natija, asos va savolga javoblar. Eslab qolish: 184 — xulosa, 185 — iloji yo‘q.
+
 ## 185-modda. Xulosa berishning iloji yo‘qligi to‘g‘risidagi hujjat
 
 Agar ekspert qo‘yilgan savollarni uning maxsus bilimlari asosida hal qilish mumkin bo‘lmasligiga yoki unga taqdim etilgan tekshirish obyektlarining yoxud materiallarning yaroqsizligiga yoki xulosa berish uchun yetarli emasligiga va ularni to‘ldirib bo‘lmasligiga yoxud fan va sud-ekspertlik amaliyotining holati qo‘yilgan savollarga javob topish imkoniyatini bermasligiga ishonch hosil qilsa, u xulosa berishning iloji yo‘qligi to‘g‘risida asoslantirilgan hujjat tuzadi hamda uni ekspertizani tayinlagan organga (shaxsga) yuboradi.
+
+> Izoh (qonun matni emas): Javob berish mumkin bo‘lmasa, ekspert sababini yozib hujjat beradi. Eslab qolish: 184 — xulosa, 185 — iloji yo‘q.
 
 ## 186-modda. Ekspertni so‘roq qilish
 
@@ -187,6 +217,8 @@ Ekspert faqat o‘zi tomonidan berilgan xulosa va shaxsan o‘tkazgan ekspert te
 
 Ekspertni u xulosa berguniga qadar so‘roq qilish **taqiqlanadi**.
 
+> Izoh (qonun matni emas): Xulosa aniq bo‘lmasa, ekspert so‘roq qilinadi. Eslab qolish: 186 — tushuntirib bering.
+
 ## 187-modda. Ekspert xulosasini baholash
 
 Ekspert xulosasi tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi yoki sud tomonidan jinoyat ishi yoki tergovga qadar tekshiruv materiallari bo‘yicha to‘plangan boshqa dalillar bilan birgalikda uning ilmiy asoslanganligi va ekspertiza o‘tkazish uchun belgilangan barcha protsessual qoidalarga rioya etilganligi nuqtai nazaridan baholanadi.
@@ -195,24 +227,26 @@ Ekspertning xulosasi surishtiruvchi, tergovchi yoki sud uchun muqarrar daliliy k
 
 Agar jinoyat ishi yoki tergovga qadar tekshiruv materiallari bo‘yicha bir necha ekspertiza o‘tkazilgan va ekspertlar bir xil fikrga kelmagan bo‘lsa, tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi, surishtiruvchi, tergovchi yoki sud ba’zi ekspertlarning xulosalariga qo‘shilish va boshqa ekspertlarning xulosalariga qo‘shilmaslik to‘g‘risidagi o‘z fikrini asoslab berishi lozim.
 
+> Izoh (qonun matni emas): Ekspert xulosasi majburiy emas, boshqa dalillar qatori baholanadi. Rozi bo‘lmaslik asoslantiriladi. Eslab qolish: 187 — xulosa ham shunchaki dalil.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 172 | Ekspertiza tayinlash uchun asoslar |
-| 173 | Ekspertiza tayinlash va o‘tkazishning shartligi |
-| 174 | Ekspert etib tayinlanadigan shaxslar |
-| 175 | Tekshirish obyektlari |
-| 176 | Qo‘shimcha va qayta ekspertizalar |
-| 176¹ | Ekspertizaning ekspertlar komissiyasi tomonidan o‘tkazilishi |
-| 177 | Komissiyaviy ekspertiza |
-| 178 | Kompleks ekspertiza |
-| 179 | Gumon qilinuvchi, ayblanuvchi, sudlanuvchining ekspertiza tayinlash va o‘tkazishdagi huquqlari |
-| 180 | Ekspertiza tayinlash to‘g‘risidagi qaror yoki ajrim |
-| 181 | Ekspertiza o‘tkazishda majburlov chegarasi |
-| 182 | Davlat sud-ekspertiza muassasasida yoki boshqa korxona, muassasa, tashkilotda ekspertiza o‘tkazish |
-| 183 | Ekspertiza muassasasidan tashqarida ekspertiza o‘tkazish |
-| 184 | Ekspertning yoki ekspertlar komissiyasining xulosasi |
-| 185 | Xulosa berishning iloji yo‘qligi to‘g‘risidagi hujjat |
-| 186 | Ekspertni so‘roq qilish |
-| 187 | Ekspert xulosasini baholash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 172 | Ekspertiza tayinlash uchun asoslar | 172 — maxsus bilim kerak |
+| 173 | Ekspertiza tayinlash va o‘tkazishning shartligi | 173 — ekspertizasiz bo‘lmaydi |
+| 174 | Ekspert etib tayinlanadigan shaxslar | 174 — kim ekspert |
+| 175 | Tekshirish obyektlari | 175 — nimani tekshiradi |
+| 176 | Qo‘shimcha va qayta ekspertizalar | Qo‘shimcha — to‘ldirish, qayta — shubha |
+| 176¹ | Ekspertizaning ekspertlar komissiyasi tomonidan o‘tkazilishi | 176¹ = 177 + 178 |
+| 177 | Komissiyaviy ekspertiza | Bir soha — komissiya, turli soha — kompleks |
+| 178 | Kompleks ekspertiza | Bir soha — komissiya, turli soha — kompleks |
+| 179 | Gumon qilinuvchi, ayblanuvchi, sudlanuvchining ekspertiza tayinlash va o‘tkazishdagi huquqlari | 179 — ayblanuvchi huquqi |
+| 180 | Ekspertiza tayinlash to‘g‘risidagi qaror yoki ajrim | 180 — qarorda nima |
+| 181 | Ekspertiza o‘tkazishda majburlov chegarasi | 181 — og‘ritma |
+| 182 | Davlat sud-ekspertiza muassasasida yoki boshqa korxona, muassasa, tashkilotda ekspertiza o‘tkazish | 182 — muassasada, 183 — tashqarida |
+| 183 | Ekspertiza muassasasidan tashqarida ekspertiza o‘tkazish | 182 — muassasada, 183 — tashqarida |
+| 184 | Ekspertning yoki ekspertlar komissiyasining xulosasi | 184 — xulosa, 185 — iloji yo‘q |
+| 185 | Xulosa berishning iloji yo‘qligi to‘g‘risidagi hujjat | 184 — xulosa, 185 — iloji yo‘q |
+| 186 | Ekspertni so‘roq qilish | 186 — tushuntirib bering |
+| 187 | Ekspert xulosasini baholash | 187 — xulosa ham shunchaki dalil |

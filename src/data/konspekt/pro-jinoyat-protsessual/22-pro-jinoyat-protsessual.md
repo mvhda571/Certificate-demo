@@ -15,11 +15,15 @@ slug: "pro-jinoyat-protsessual-22"
 
 Jinoyat ishi uchun ahamiyatga molik narsalarning, hujjatlarning va elektron ma’lumotlarning aynan kimda va qayerda ekanligi ma’lum bo‘lib, ularni qidirishning hojati bo‘lmasa, surishtiruvchi, tergovchi va sud ularni olib qo‘yishga **haqlidir**.
 
+> Izoh (qonun matni emas): Olib qo‘yish — kerakli narsa kimda va qayerdaligi aniq bo‘lsa. Eslab qolish: 157 — joyi aniq, 158 — qidirish kerak.
+
 ## 158-modda. Tintuv o‘tkazish uchun asoslar
 
 Surishtiruvchi va tergovchi biror turar joy, xizmat, ishlab chiqarish binosida yoki o‘zga joyda yoxud biror shaxsda ish uchun ahamiyatli bo‘lgan narsalar yoki hujjatlar yoxud elektron ma’lumotlar bor deb o‘ylash uchun yetarli ma’lumotga ega bo‘lgan taqdirda tintuv o‘tkazishga **haqlidir**.
 
 Tintuv qidirilayotgan shaxsni, shuningdek murdani topish uchun ham o‘tkazilishi mumkin.
+
+> Izoh (qonun matni emas): Tintuv — kerakli narsa biror joy yoki shaxsda deb hisoblashga asos bo‘lib, uni qidirish kerak bo‘lsa. Eslab qolish: 157 — joyi aniq, 158 — qidirish kerak.
 
 ## 158¹-modda. Tintuv o‘tkazish to‘g‘risida iltimosnoma qo‘zg‘atish
 
@@ -33,6 +37,8 @@ Prokuror tintuv o‘tkazish to‘g‘risidagi iltimosnomaning asosliligini teksh
 
 Kechiktirib bo‘lmaydigan hollarda tintuv tergovchining yoki surishtiruvchining qaroriga asosan sudning roziligisiz o‘tkazilishi mumkin, biroq keyinchalik sud va prokuror o‘tkazilgan tintuv haqida **yigirma to‘rt soat** ichida xabardor qilinadi. Xabarnomada kechiktirib bo‘lmaydigan holatlar aniq ko‘rsatilishi kerak. Tintuv o‘tkazish haqidagi qarorning qonuniyligini tekshirish uchun mazkur xabarnomaga tergovchining yoki surishtiruvchining tintuv o‘tkazish haqidagi qarorining, tintuv bayonnomasining va zarur materiallarning ko‘chirma nusxalari ilova qilinadi. Mazkur xabarnomani va unga ilova qilingan materiallarni olgach, sudya o‘tkazilgan tintuvning qonuniyligini **qirq sakkiz soat** ichida ushbu Kodeksning 158² va 158³-moddalari tartibida tekshiradi hamda uning qonuniyligi yoki qonunga xilofligi to‘g‘risida ajrim chiqaradi. Agar sudya o‘tkazilgan tintuvni qonunga xilof deb topsa, tintuv o‘tkazish chog‘ida olingan barcha dalillar ushbu Kodeksning 95¹-moddasiga muvofiq nomaqbul **deb topiladi**.
 
+> Izoh (qonun matni emas): Tintuvga ruxsatni prokuror, tergovchi yoki surishtiruvchi sudga iltimosnoma bilan so‘raydi. Eslab qolish: 158¹ so‘rash, 158² ko‘rish, 158³ ajrim.
+
 ## 158²-modda. Tintuv o‘tkazish to‘g‘risidagi iltimosnomani ko‘rib chiqish
 
 Tintuv o‘tkazish to‘g‘risidagi iltimosnoma surishtiruv yoki dastlabki tergov yuritilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan, mazkur sudning sudyasi bo‘lmagan yoxud tintuv o‘tkazish to‘g‘risidagi iltimosnomani ko‘rib chiqishda uning ishtirokini istisno etuvchi holatlar mavjud bo‘lgan taqdirda esa Qoraqalpog‘iston Respublikasi sudi, viloyat, Toshkent shahar sudi raisining ko‘rsatmasiga binoan boshqa tegishli sudning tergov sudyasi tomonidan yakka tartibda ko‘rib chiqiladi.
@@ -42,6 +48,8 @@ Tintuv o‘tkazish to‘g‘risidagi iltimosnoma materiallar kelib tushgan paytd
 Sud majlisida prokuror, zarur bo‘lgan taqdirda tergovchi, surishtiruvchi ishtirok etadi.
 
 Tintuv o‘tkazish to‘g‘risidagi iltimosnomani ko‘rib chiqish prokurorning ma’ruzasi bilan boshlanadi, u mazkur tergov harakatini o‘tkazish zaruratini asoslab beradi, keyin taqdim etilgan materiallar tekshiriladi. Shundan keyin sudya ajrim chiqarish uchun alohida xonaga kiradi.
+
+> Izoh (qonun matni emas): Tergov sudyasi tintuv iltimosnomasini 8 soatda ko‘radi. Eslab qolish: 158² — 8 soat.
 
 ## 158³-modda. Sud ajrimi
 
@@ -61,11 +69,15 @@ sudyaning ajrimini bekor qilishga va tintuv o‘tkazishga rozilik berishga yoki 
 
 Tintuv o‘tkazish rad etilgan taqdirda, mazkur masala bo‘yicha takroran sudga murojaat qilishga tintuv o‘tkazishni taqozo etadigan yangi holatlar yuzaga kelganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Sudya tintuvga ruxsat beradi yoki rad etadi, ajrim ustidan shikoyat beriladi. Eslab qolish: 158¹ so‘rash, 158² ko‘rish, 158³ ajrim.
+
 ## 159-modda. Olib qo‘yishni o‘tkazish to‘g‘risidagi qaror yoki ajrim
 
 Olib qo‘yish surishtiruvchining yoki tergovchining qarori yoxud sudning ajrimiga ko‘ra o‘tkaziladi, bunda ular olib qo‘yishni o‘tkazishni surishtiruv organiga yoki tergovchiga topshirishga **haqli**.
 
 Olib qo‘yishni o‘tkazish to‘g‘risidagi qarorda yoki ajrimda bu harakat qayerda va kimnikida bajarilishi zarurligi, qaysi narsalar yoki hujjatlar yoxud elektron ma’lumotlar olib qo‘yilishi lozimligi ko‘rsatilgan bo‘lishi kerak.
+
+> Izoh (qonun matni emas): Olib qo‘yish tergovchi yoki surishtiruvchi qarori yoki sud ajrimi bilan. Eslab qolish: 159 — olib qo‘yish qarori.
 
 ## 160-modda. Olib qo‘yish yoki tintuv o‘tkazish vaqtida hozir bo‘ladigan shaxslar
 
@@ -76,6 +88,8 @@ Olib qo‘yish yoki tintuv o‘tkazish jarayonida bu harakatlar uyida o‘tkazil
 Korxonalar, muassasalar, tashkilotlar, harbiy qismlar joylashgan binolarda olib qo‘yish yoki tintuv ularning vakillari ishtirokida o‘tkaziladi.
 
 Tintuv qilinayotganlarga, xolislarga, mutaxassislarga, korxonalar, muassasalar, tashkilotlar, harbiy qismlarning vakillariga tintuv yoki olib qo‘yish o‘tkazilishidan avval ularning surishtiruvchi yoki tergovchining barcha harakatlari chog‘ida hozir bo‘lish hamda ana shu harakatlar xususida arz qilish huquqlari tushuntirilishi kerak. Bunday arz bayonnomaga kiritilishi **shart**.
+
+> Izoh (qonun matni emas): Xolislar va uy egasi yoki oila a’zosi, tashkilotda vakil hozir bo‘ladi. Eslab qolish: 160 — kim turadi.
 
 ## 161-modda. Olib qo‘yish va tintuv o‘tkazish tartibi
 
@@ -95,6 +109,8 @@ Olib qo‘yish yoki tintuv o‘tkazish vaqtida yopiq binolarni yoki buyumlar saq
 
 Shaxsiy elektron ma’lumotlarni olib qo‘yish va tintuv qilish qonunga hamda sudning qaroriga asosan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Avval qaror ko‘rsatiladi, ixtiyoriy berish so‘raladi, bermasa qidiriladi. Shaxsiy hayot siri saqlanadi. Eslab qolish: Ko‘rsat → so‘ra → qidir.
+
 ## 162-modda. Shaxsiy tintuv va olib qo‘yish
 
 Ushbu Kodeksning 157 va 158-moddalarida nazarda tutilgan asoslar mavjud bo‘lgan taqdirda surishtiruvchi yoki tergovchi shaxsning kiyimlari, uning yonidagi buyumlari ichidan yoki badanidan topilgan, ish uchun ahamiyatga molik narsalarni, hujjatlarni hamda elektron ma’lumotlar mavjud bo‘lgan elektron jismlarni olib qo‘yishi mumkin.
@@ -113,6 +129,8 @@ Shaxsiy tintuv va olib qo‘yish ushbu Kodeksning 157, 158, 159, 160 va 161-modd
 
 Shaxsiy tintuv hamda narsa va hujjatlarni olib qo‘yish tintilayotgan shaxs bilan bir jinsdagi mutaxassis hamda xolislar ishtirokida o‘tkazilishi mumkin.
 
+> Izoh (qonun matni emas): Shaxsiy tintuv — kiyim, buyum va tanani tekshirish. Shu jinsdagi shaxs va xolislar bilan. Eslab qolish: 162 — odamning o‘zi.
+
 ## 163-modda. Olib qo‘yish yoki tintuv bayonnomasi
 
 Surishtiruvchi, tergovchi olib qo‘yish yoki tintuv o‘tkazilgani to‘g‘risida ushbu Kodeksning 90 — 92-moddalarida nazarda tutilgan talablarga rioya qilgan holda bayonnoma tuzadi. Sud tomonidan o‘tkazilgan narsalarni, hujjatlarni va elektron ma’lumotlarni olib qo‘yish natijalari sud majlisi bayonnomasida aks ettiriladi.
@@ -121,9 +139,13 @@ Bayonnomada narsalarning, hujjatlarning va elektron ma’lumotlar mavjud bo‘lg
 
 Olib qo‘yish yoki tintuv vaqtida izlanayotgan narsalarni yoki hujjatlarni yoxud elektron ma’lumotlarni yo‘q qilishga yoki yashirishga urinish hollari sodir bo‘lgan taqdirda, bu hol surishtiruvchi yoki tergovchi tomonidan ko‘rilgan choralar ham ko‘rsatilib bayonnomada aks ettirilishi lozim.
 
+> Izoh (qonun matni emas): Bayonnomada topilgan narsaning joyi, soni, belgisi yoziladi. Eslab qolish: 163 — ro‘yxat.
+
 ## 164-modda. Olib qo‘yish yoki tintuv to‘g‘risidagi qaror va bayonnomaning nusxasini topshirish shartligi
 
 Olib qo‘yish yoki tintuv to‘g‘risidagi qaror va bayonnomaning nusxasi yo sud majlisining olib qo‘yishni o‘tkazish to‘g‘risidagi bayonnomasidan ko‘chirma tintilgan shaxsga yoki uning voyaga yetgan oila a’zolariga, ular bo‘lmagan taqdirda esa, tegishli hokimlik yoxud fuqarolarning o‘zini o‘zi boshqarish organi vakiliga topshirilib, tilxat olinadi. Zarur hollarda mazkur shaxslarga olib qo‘yilayotgan hujjatlarning nusxalari beriladi.
+
+> Izoh (qonun matni emas): Qaror va bayonnoma nusxasi shaxsga yoki oila a’zosiga beriladi. Eslab qolish: 164 — nusxa ber.
 
 ## 165-modda. Diplomatiya vakolatxonalarining binolaridan va diplomatiya vakillaridan olib qo‘yish yoki ularda tintuv o‘tkazish
 
@@ -134,6 +156,8 @@ Diplomatiya daxlsizligiga ega bo‘lgan shaxsga va uning oila a’zolariga nisba
 Diplomatiya vakili yoki uning oila a’zolarining olib qo‘yishga yoki tintuv o‘tkazishga roziligi O‘zbekiston Respublikasi Tashqi ishlar vazirligi orqali so‘raladi.
 
 Diplomatiya vakolatxonalari va diplomatiya daxlsizligidan foydalanadigan vakillar, shuningdek ularning oila a’zolari joylashgan binolarda tintuv yoki olib qo‘yish o‘tkazish chog‘ida prokuror va O‘zbekiston Respublikasi Tashqi ishlar vazirligining vakili hozir bo‘lishi **shart**.
+
+> Izoh (qonun matni emas): Diplomatik vakolatxonada tintuv faqat uning roziligi bilan, prokuror va Tashqi ishlar vazirligi vakili ishtirokida. Eslab qolish: 165 — elchixona.
 
 ## 166-modda. Pochta-telegraf jo‘natmalarini xatlab qo‘yish
 
@@ -149,6 +173,8 @@ Prokuror pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnoman
 
 Gumon qilinuvchining, ayblanuvchining boshqa shaxslarga yoki boshqa shaxslarning gumon qilinuvchiga, ayblanuvchiga yuborgan pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi masala ushbu bobda belgilangan tartibda, sudlanuvchining boshqa shaxslarga yoki boshqa shaxslarning sudlanuvchiga yuborgan pochta-telegraf jo‘natmalarini xatlash esa ushbu Kodeksning 423, 438-moddalarida nazarda tutilgan tartibda sud tomonidan hal etiladi.
 
+> Izoh (qonun matni emas): Pochta-telegraf jo‘natmasini xatlash ish uchun muhim ma’lumot bor deb hisoblansa, sud ruxsati bilan. Eslab qolish: 166–168 — xatlar.
+
 ## 166¹-modda. Pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish
 
 Pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnoma surishtiruv yoki dastlabki tergov yuritilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan, mazkur sudning sudyasi bo‘lmagan yoxud pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqishda uning ishtirokini istisno etuvchi holatlar mavjud bo‘lgan taqdirda esa Qoraqalpog‘iston Respublikasi sudi, viloyat, Toshkent shahar sudi raisining ko‘rsatmasiga binoan boshqa tegishli sudning tergov sudyasi tomonidan yakka tartibda ko‘rib chiqiladi.
@@ -160,6 +186,8 @@ Sud majlisida prokuror, zarurat bo‘lgan hollarda tergovchi, surishtiruvchi, gu
 Sud majlisining o‘tkazilish joyi, sanasi va vaqti haqida lozim darajada xabardor qilingan shaxslarning sud majlisiga kelmaganligi pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish uchun monelik qilmaydi.
 
 Pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish prokurorning ma’ruzasi bilan boshlanadi, u mazkur tergov harakatini o‘tkazish zaruratini asoslab beradi, so‘ngra taqdim qilingan materiallar tekshiriladi. Shundan keyin sudya ajrim chiqarish uchun alohida xonaga kiradi.
+
+> Izoh (qonun matni emas): Xatlash iltimosnomasini tergov sudyasi 48 soatda ko‘radi. Eslab qolish: 166¹ — 48 soat.
 
 ## 166²-modda. Sud ajrimi
 
@@ -181,11 +209,15 @@ sudyaning ajrimini bekor qilishga va pochta-telegraf jo‘natmalarini xatlab qo�
 
 Pochta-telegraf jo‘natmalarini xatlash rad etilgan taqdirda, aynan o‘sha gumon qilinuvchiga, ayblanuvchiga nisbatan mazkur masala bo‘yicha takroran sudga murojaat qilishga pochta-telegraf jo‘natmalarini xatlashni taqozo etadigan yangi holatlar yuzaga kelganda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Sudya xatlashga ruxsat beradi yoki rad etadi. Eslab qolish: 166² — ajrim.
+
 ## 167-modda. Pochta-telegraf jo‘natmalarini ko‘zdan kechirish va olib qo‘yish
 
 Surishtiruvchi yoki tergovchi aloqa muassasasiga borib, ushlab turilgan pochta-telegraf jo‘natmalarini xolislar ishtirokida, zarurat bo‘lganda esa tegishli mutaxassis ishtirokida ochadi va ko‘zdan kechiradi. Ish uchun ahamiyatga ega bo‘lgan ma’lumotlar, narsalar, hujjatlar, elektron ma’lumotlar topilgan taqdirda, surishtiruvchi, tergovchi tegishli pochta-telegraf jo‘natmalarini olib qo‘yadi yoxud ulardan nusxa ko‘chirish bilan chegaralanadi. Ko‘zdan kechirilgan jo‘natmalarda ish uchun ahamiyatga ega bo‘lgan ma’lumotlar, narsalar, hujjatlar, elektron ma’lumotlar mavjud bo‘lmagan taqdirda, surishtiruvchi, tergovchi ko‘zdan kechirilgan xat-xabarni egasiga yetkazish to‘g‘risida yoki uni o‘zi belgilagan muddatgacha ushlab turish haqida ko‘rsatma beradi.
 
 Ushlangan jo‘natmalar ko‘zdan kechirilgan har bir holda bayonnoma tuzilib, unda qaysi pochta-telegraf jo‘natmalari ko‘zdan kechirilganligi, nimalar olinganligi va nimalar egalariga yuborilishi, nimalar esa vaqtincha ushlab qolinishi kerakligi, qaysi jo‘natmalardan nusxalar olinganligi ko‘rsatilishi lozim. Bayonnoma ushbu Kodeksning 90 — 92-moddalarida nazarda tutilgan talablarga rioya etilgan holda tuziladi.
+
+> Izoh (qonun matni emas): Jo‘natma aloqa muassasasida xolislar oldida ochiladi va ko‘riladi. Eslab qolish: 167 — pochtada ochiladi.
 
 ## 168-modda. Pochta-telegraf jo‘natmalarini xatlab qo‘yishni bekor qilish
 
@@ -193,24 +225,26 @@ Pochta-telegraf jo‘natmalarini xatlash qaror chiqargan sudni albatta xabardor 
 
 Pochta-telegraf jo‘natmalarini xatlash chorasining bekor qilinganligi aynan bir shaxsga nisbatan pochta-telegraf jo‘natmalarini xatlab qo‘yish to‘g‘risidagi iltimosnoma bilan sudga takroran murojaat etishga monelik qilmaydi.
 
+> Izoh (qonun matni emas): Zarurat qolmasa, xatlash bekor qilinadi, sud xabardor qilinadi. Eslab qolish: 168 — bekor qilish.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 157 | Olib qo‘yish uchun asoslar |
-| 158 | Tintuv o‘tkazish uchun asoslar |
-| 158¹ | Tintuv o‘tkazish to‘g‘risida iltimosnoma qo‘zg‘atish |
-| 158² | Tintuv o‘tkazish to‘g‘risidagi iltimosnomani ko‘rib chiqish |
-| 158³ | Sud ajrimi |
-| 159 | Olib qo‘yishni o‘tkazish to‘g‘risidagi qaror yoki ajrim |
-| 160 | Olib qo‘yish yoki tintuv o‘tkazish vaqtida hozir bo‘ladigan shaxslar |
-| 161 | Olib qo‘yish va tintuv o‘tkazish tartibi |
-| 162 | Shaxsiy tintuv va olib qo‘yish |
-| 163 | Olib qo‘yish yoki tintuv bayonnomasi |
-| 164 | Olib qo‘yish yoki tintuv to‘g‘risidagi qaror va bayonnomaning nusxasini topshirish shartligi |
-| 165 | Diplomatiya vakolatxonalarining binolaridan va diplomatiya vakillaridan olib qo‘yish yoki ularda tintuv o‘tkazish |
-| 166 | Pochta-telegraf jo‘natmalarini xatlab qo‘yish |
-| 166¹ | Pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish |
-| 166² | Sud ajrimi |
-| 167 | Pochta-telegraf jo‘natmalarini ko‘zdan kechirish va olib qo‘yish |
-| 168 | Pochta-telegraf jo‘natmalarini xatlab qo‘yishni bekor qilish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 157 | Olib qo‘yish uchun asoslar | 157 — joyi aniq, 158 — qidirish kerak |
+| 158 | Tintuv o‘tkazish uchun asoslar | 157 — joyi aniq, 158 — qidirish kerak |
+| 158¹ | Tintuv o‘tkazish to‘g‘risida iltimosnoma qo‘zg‘atish | 158¹ so‘rash, 158² ko‘rish, 158³ ajrim |
+| 158² | Tintuv o‘tkazish to‘g‘risidagi iltimosnomani ko‘rib chiqish | 158² — 8 soat |
+| 158³ | Sud ajrimi | 158¹ so‘rash, 158² ko‘rish, 158³ ajrim |
+| 159 | Olib qo‘yishni o‘tkazish to‘g‘risidagi qaror yoki ajrim | 159 — olib qo‘yish qarori |
+| 160 | Olib qo‘yish yoki tintuv o‘tkazish vaqtida hozir bo‘ladigan shaxslar | 160 — kim turadi |
+| 161 | Olib qo‘yish va tintuv o‘tkazish tartibi | Ko‘rsat → so‘ra → qidir |
+| 162 | Shaxsiy tintuv va olib qo‘yish | 162 — odamning o‘zi |
+| 163 | Olib qo‘yish yoki tintuv bayonnomasi | 163 — ro‘yxat |
+| 164 | Olib qo‘yish yoki tintuv to‘g‘risidagi qaror va bayonnomaning nusxasini topshirish shartligi | 164 — nusxa ber |
+| 165 | Diplomatiya vakolatxonalarining binolaridan va diplomatiya vakillaridan olib qo‘yish yoki ularda tintuv o‘tkazish | 165 — elchixona |
+| 166 | Pochta-telegraf jo‘natmalarini xatlab qo‘yish | 166–168 — xatlar |
+| 166¹ | Pochta-telegraf jo‘natmalarini xatlash to‘g‘risidagi iltimosnomani ko‘rib chiqish | 166¹ — 48 soat |
+| 166² | Sud ajrimi | 166² — ajrim |
+| 167 | Pochta-telegraf jo‘natmalarini ko‘zdan kechirish va olib qo‘yish | 167 — pochtada ochiladi |
+| 168 | Pochta-telegraf jo‘natmalarini xatlab qo‘yishni bekor qilish | 168 — bekor qilish |

@@ -17,6 +17,8 @@ Yuzlashtirish ilgari so‘roq qilingan ikki shaxs ko‘rsatuvlari o‘rtasida ji
 
 Yuzlashtirishda gumon qilinuvchi, ayblanuvchi, sudlanuvchi, jabrlanuvchi va guvoh so‘roq qilinishi mumkin.
 
+> Izoh (qonun matni emas): Yuzlashtirish — ko‘rsatuvlarida jiddiy qarama-qarshilik bor ikki shaxsni birga so‘roq qilish. Eslab qolish: 122 — ikkisi yuzma-yuz.
+
 ## 123-modda. Yuzlashtirish o‘tkazishning tartibi
 
 Yuzlashtirish o‘tkazish chog‘ida ushbu Kodeksning 96 — 108-moddalarida nazarda tutilgan so‘roq qilishning umumiy qoidalariga, shuningdek ushbu bobning quyidagi qoidalariga rioya qilinadi.
@@ -27,14 +29,18 @@ Yuzlashtirib so‘roq qilish oldidan surishtiruvchi, tergovchi yoki sud majlisid
 
 Yuzlashtirish chog‘ida so‘roq qilinayotgan shaxs surishtiruvchi, tergovchi yoki sud majlisida raislik qiluvchining ruxsati bilan boshqa so‘roq qilinuvchiga savol berishi mumkin. Sud majlisida so‘roq qilinuvchilarning har ikkalasiga xalq maslahatchilari, shuningdek taraflar savol berishlari mumkin. Surishtiruvchi, tergovchi va sud majlisida raislik qiluvchi ish uchun jiddiy ahamiyatga ega bo‘lmagan yoki yuzlashtirishda aniqlashtirilayotgan qarama-qarshilikka taalluqli bo‘lmagan savollarni chetlatishga **haqlidir**.
 
+> Izoh (qonun matni emas): Yuzlashtirishda navbat bilan so‘raladi, ular bir-biriga savol beradi. Jinsiy zo‘ravonlik jabrlanuvchisiga maxsus qoida. Eslab qolish: 123 — navbat bilan.
+
 ## 124-modda. Yuzlashtirish chog‘ida ilgarigi ko‘rsatuvlarni o‘qib eshittirish
 
 Yuzlashtirish chog‘ida so‘roq bayonnomasi yoki so‘roq qilinayotgan shaxslar avvalgi so‘roqlarda bergan ko‘rsatuvlarning fonogrammalari shu shaxslar yuzlashtirilib, ularning ko‘rsatuvlari bayonnomaga kiritilganidan keyingina o‘qib berilishi yoki eshittirilishiga yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Oldingi ko‘rsatuv faqat yuzlashtirishdagi ko‘rsatuv yozilgandan keyin o‘qiladi. Eslab qolish: 104 va 124 — avval hozirgisi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 122 | Yuzlashtirish uchun asoslar |
-| 123 | Yuzlashtirish o‘tkazishning tartibi |
-| 124 | Yuzlashtirish chog‘ida ilgarigi ko‘rsatuvlarni o‘qib eshittirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 122 | Yuzlashtirish uchun asoslar | 122 — ikkisi yuzma-yuz |
+| 123 | Yuzlashtirish o‘tkazishning tartibi | 123 — navbat bilan |
+| 124 | Yuzlashtirish chog‘ida ilgarigi ko‘rsatuvlarni o‘qib eshittirish | 104 va 124 — avval hozirgisi |

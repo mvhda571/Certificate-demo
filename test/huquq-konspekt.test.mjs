@@ -23,7 +23,7 @@ const SOURCE_HASH = {
   'pro-diplomatiya': 'c314ec29402a5e161711d908ef6b33fb505c4fd06b32fb71d470dcd39a5acae2',
   'pro-fuqarolik': '8db27844ab0f11756ec525b3f315f79c0e59ebf4fd0bb00a2542e9d30dc3a38a',
   'pro-jinoyat': '9675b003003a745f05d0cebef02930892c42a0b3303300b073e4ad48424fa279',
-  'pro-jinoyat-protsessual': '4f58d36219f64ba3fea21f6255407fee7b8f9a0779efe1c5bd0e81ed9e0b35bf',
+  'pro-jinoyat-protsessual': 'f3c130b59c66dc50e145dc2aa32bdae874b373b7ad2419e644a538eabf793898',
   'pro-mamuriy-javobgarlik': '736fcb54d8a0a3229e8ed80642cf8d8d6bc3ecf6123d369af1e511ac96fd07ff',
   'pro-mehnat': '678e5c04359203dac465709cb4377a5aa542a6a80148b706f897f2fa7d382cd9',
   'pro-oila': '9a095adad9f9f59e1380beef9e6ff00dd32ef472124eadf8d53a203881f58dc3',

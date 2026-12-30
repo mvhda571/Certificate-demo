@@ -15,6 +15,8 @@ slug: "pro-jinoyat-protsessual-80"
 
 Yarashilganligi munosabati bilan Jinoyat kodeksining 66¹-moddasida nazarda tutilgan jinoyatlar to‘g‘risidagi ishlar ko‘rib chiqilishi mumkin.
 
+> Izoh (qonun matni emas): Yarashuv JKning 66¹-moddasidagi jinoyatlar bo‘yicha mumkin. Eslab qolish: 582–586 — yarashuv.
+
 ## 583-modda. Yarashuv to‘g‘risidagi ariza
 
 Yarashuv to‘g‘risidagi ariza jabrlanuvchi (fuqaroviy da’vogar) yoxud uning qonuniy vakili tomonidan surishtiruv va dastlabki tergovning, shuningdek sud muhokamasining istalgan bosqichida, ammo sud alohida xonaga (maslahatxonaga) kirishidan oldin berilishi mumkin, bundan ushbu moddaning ikkinchi qismida nazarda tutilgan hollar mustasno.
@@ -28,6 +30,8 @@ Agar yarashuv to‘g‘risidagi ariza ish birinchi instansiya sudida sud muhokam
 Agar ish bo‘yicha bir necha jabrlanuvchi bo‘lsa, faqat barcha jabrlanuvchilar bilan yarashuvga erishilgan taqdirda, yarashuv to‘g‘risidagi ishni yuritish mumkin.
 
 Arizani qabul qilish paytida surishtiruvchi, tergovchi, prokuror va sud jabrlanuvchiga yoki uning qonuniy vakiliga sud yarashuvni tasdiqlasa, u mazkur ish bo‘yicha ish yuritishni qayta tiklash to‘g‘risida iltimosnoma berish huquqini yo‘qotishini tushuntirishi **shart**.
+
+> Izoh (qonun matni emas): Yarashuv arizasini jabrlanuvchi beradi, sud alohida xonaga kirguncha. Zarar qoplangani yoziladi. Eslab qolish: 583 — jabrlanuvchi arizasi.
 
 ## 584-modda. Jinoyat ishini sudga yuborish tartibi
 
@@ -46,6 +50,8 @@ Qarorning qaror qismida:
 Agar ish bo‘yicha gumon qilinuvchi, ayblanuvchi sifatida ishtirok etish uchun bir necha shaxs jalb qilingan bo‘lib, barchasi bilan ham yarashuvga erishilgan bo‘lmasa, yarashuvga erishilmagan gumon qilinuvchilarga, ayblanuvchilarga taalluqli materiallar ajratiladi va ular bo‘yicha ish yuritish umumiy qoidalarga rioya etilgan holda amalga oshiriladi, bu haqda qarorda ko‘rsatiladi.
 
 Ish qaror chiqarilganidan keyin **uch sutka** ichida prokurorning roziligi bilan sudga yuboriladi.
+
+> Izoh (qonun matni emas): Tergovchi 7 sutkada qaror qiladi, 3 sutkada prokuror roziligi bilan sudga yuboradi. Eslab qolish: 7 + 3.
 
 ## 585-modda. Sud muhokamasi
 
@@ -79,6 +85,8 @@ Sud muhokamasining natijalari bo‘yicha sud qonunda belgilangan tartibda ajrim 
 
 Sud majlisi vaqtida ushbu Kodeksning 90 — 92-moddalarida nazarda tutilgan qoidalarga binoan bayonnoma yuritiladi.
 
+> Izoh (qonun matni emas): Sud yarashuvni 10 sutkada ko‘radi, ixtiyoriyligini tekshiradi. Eslab qolish: 585 — 10 sutka.
+
 ## 586-modda. Sud ajrimi
 
 Sudning ajrimi quyidagi qoidalar bo‘yicha tuziladi.
@@ -105,12 +113,14 @@ Ajrimning qaror qismida sud quyidagi masalalarni hal etadi:
 
 Sudning ajrimiga gumon qilinuvchi, ayblanuvchi, sudlanuvchi, jabrlanuvchi (fuqaroviy da’vogar), ularning qonuniy vakillari, himoyachi tomonidan xususiy shikoyat berilishi hamda prokuror tomonidan xususiy protest keltirilishi mumkin.
 
+> Izoh (qonun matni emas): Sud ajrimida yarashuv tasdiqlanib, ish tugatiladi yoki rad etiladi. Eslab qolish: 586 — ajrim.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 582 | Yarashilganligi munosabati bilan ko‘rib chiqiladigan jinoyat ishlari |
-| 583 | Yarashuv to‘g‘risidagi ariza |
-| 584 | Jinoyat ishini sudga yuborish tartibi |
-| 585 | Sud muhokamasi |
-| 586 | Sud ajrimi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 582 | Yarashilganligi munosabati bilan ko‘rib chiqiladigan jinoyat ishlari | 582–586 — yarashuv |
+| 583 | Yarashuv to‘g‘risidagi ariza | 583 — jabrlanuvchi arizasi |
+| 584 | Jinoyat ishini sudga yuborish tartibi | 7 + 3 |
+| 585 | Sud muhokamasi | 585 — 10 sutka |
+| 586 | Sud ajrimi | 586 — ajrim |

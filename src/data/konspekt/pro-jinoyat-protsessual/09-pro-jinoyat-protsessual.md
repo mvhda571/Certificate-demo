@@ -19,7 +19,7 @@ Bu ma’lumotlar guvohning, jabrlanuvchining, gumon qilinuvchining, ayblanuvchin
 
 Agar tezkor-qidiruv tadbirlarining natijalari faqat qonun talablariga muvofiq olingan bo‘lsa, ushbu Kodeks normalariga muvofiq tekshirilgan va baholanganidan keyin hamda huquqni muhofaza qiluvchi organlar xodimlarining yoki tezkor-qidiruv tadbirida ishtirok etgan boshqa shaxslarning harakatlariga bog‘liq bo‘lmagan holda shaxsda jinoyat sodir etish uchun shakllangan qasd mavjud bo‘lganligidan dalolat bersa, ushbu natijalar dalil sifatida tan olinishi mumkin.
 
-> Izoh (qonun matni emas): Dalil turlari. Eslab qolish: 81 — dalil.
+> Izoh (qonun matni emas): Dalillar: ko‘rsatuv, ekspert xulosasi, ashyoviy, yozma va raqamli dalillar, tovush-video yozuv, bayonnomalar va boshqalar. Eslab qolish: 81 — ro‘yxat.
 
 ## 82-modda. Ayblash va hukm qilish uchun asoslar
 
@@ -35,7 +35,7 @@ Ishni ayblov xulosasi yoki ayblov dalolatnomasi bilan sudga yuborish va ayblov h
 
 5) ayblanuvchining, sudlanuvchining shaxsini tavsiflovchi holatlar.
 
-> Izoh (qonun matni emas): Hukm uchun nimalar isbotlanadi. Eslab qolish: 81 dalil, 82 nima isbotlanadi.
+> Izoh (qonun matni emas): Ayblash uchun isbotlanadi: jinoyat obyekti, zarar, vaqt, joy, usul, shaxs, aybi, sababi va bog‘liqligi. Eslab qolish: Kim – nima – qachon – qayerda – qanday – nega.
 
 ## 83-modda. Reabilitatsiya uchun asoslar
 
@@ -46,6 +46,8 @@ Gumon qilinuvchi, ayblanuvchi, sudlanuvchi quyidagi hollarda aybsiz **deb topila
 2) uning qilmishida jinoyat tarkibi bo‘lmasa;
 
 3) uning sodir etilgan jinoyatga daxli bo‘lmasa.
+
+> Izoh (qonun matni emas): Reabilitatsiya asosi: jinoyat hodisasi yo‘q, jinoyat tarkibi yo‘q yoki shaxs aloqador emas. Eslab qolish: Hodisa yo‘q – tarkib yo‘q – aloqasi yo‘q.
 
 ## 84-modda. Ayblilik to‘g‘risidagi masalani hal qilmay turib jinoyat ishini tugatish uchun asoslar
 
@@ -83,11 +85,13 @@ Jinoyat ishi quyidagi hollarda shaxsning roziligi bilan uning aybliligi haqidagi
 
 3) sodir etilgan qilmishning xususiyatini, birinchi marta ijtimoiy xavfi katta bo‘lmagan jinoyat sodir etganning shaxsini hisobga olib, materiallarni bolalar masalalari bo‘yicha komissiyaga qarab chiqish uchun berish maqsadga muvofiq bo‘lsa.
 
+> Izoh (qonun matni emas): Ayb masalasisiz tugatish: muddat o‘tgan, amnistiya, vafot, shu ish bo‘yicha hukm bor, shikoyat yo‘q, yosh yetmagan va boshqalar. Eslab qolish: 83 — aybsiz, 84 — ayb hal qilinmaydi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 81 | Dalil turlari | 81 — dalil |
-| 82 | Hukm uchun nimalar isbotlanadi | 81 dalil, 82 nima isbotlanadi |
-| 83 | Reabilitatsiya uchun asoslar |  |
-| 84 | Ayblilik to‘g‘risidagi masalani hal qilmay turib jinoyat ishini tugatish uchun asoslar |  |
+| 81 | Dalillarning turlari | 81 — ro‘yxat |
+| 82 | Ayblash va hukm qilish uchun asoslar | Kim – nima – qachon – qayerda – qanday – nega |
+| 83 | Reabilitatsiya uchun asoslar | Hodisa yo‘q – tarkib yo‘q – aloqasi yo‘q |
+| 84 | Ayblilik to‘g‘risidagi masalani hal qilmay turib jinoyat ishini tugatish uchun asoslar | 83 — aybsiz, 84 — ayb hal qilinmaydi |

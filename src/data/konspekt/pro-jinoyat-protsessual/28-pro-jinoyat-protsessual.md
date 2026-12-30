@@ -15,9 +15,13 @@ slug: "pro-jinoyat-protsessual-28"
 
 Kelib chiqishini, kimga tegishliligini, ma’lum maqsadlarda foydalanilganligini yoki foydalanishga yaroqliligini, qo‘ldan-qo‘lga o‘tganligi yoki turgan joyi o‘zgarganligini, u yoki bu moddalar, narsa, jarayon va hodisalar ta’sir etganligini aniqlash mumkin bo‘lgan fizikaviy alomatlar yoki belgilarga, shuningdek ish holatlarini aniqlashga xizmat qiladigan har qanday boshqa alomatlar va belgilarga ega bo‘lgan narsa ashyoviy dalil hisoblanadi.
 
+> Izoh (qonun matni emas): Ashyoviy dalil — izi, xususiyati yoki joyi bilan ish holatini aniqlashga yordam beradigan narsa. Eslab qolish: 203 ashyo, 204 yozma, 204² raqamli.
+
 ## 203¹-modda. Jinoyat quroli
 
 Dalil deb e’tirof etilgan, jinoyatga tayyorgarlik ko‘rish yoki sodir etish uchun maxsus mo‘ljallangan, tayyorlangan yoki moslashtirilgan narsalar, elektron ma’lumotlar, shuningdek jinoiy maqsadlarga erishish uchun jinoyat sodir etish jarayonida bevosita foydalanilgan mol-mulk jinoyat qurolidir.
+
+> Izoh (qonun matni emas): Jinoyat quroli — jinoyat uchun tayyorlangan yoki ishlatilgan narsa va elektron ma’lumot. Eslab qolish: 203¹ — qurol.
 
 ## 204-modda. Yozma dalillar
 
@@ -26,6 +30,8 @@ Mansabdor shaxs yoki fuqaro tomonidan so‘z, raqam, chizma yoki boshqa shaklda 
 Tergov harakatining bayonnomasi, sud majlisining bayonnomasi va ularning ilovalari ham yozma dalil hisoblanadi.
 
 Ushbu Kodeksning 203-moddasida ko‘rsatilgan alomatlari, belgilari, izlari bo‘lgan hujjatlar va boshqa xatlar ham ashyoviy dalil bo‘lib xizmat qilishi mumkin.
+
+> Izoh (qonun matni emas): Yozma dalil — ish uchun muhim ma’lumot yozilgan hujjat va yozuv. Eslab qolish: 203 ashyo, 204 yozma, 204² raqamli.
 
 ## 204¹-modda. Elektron ma’lumotlar
 
@@ -36,6 +42,8 @@ Guvoh, jabrlanuvchi, gumon qilinuvchi, ayblanuvchi, sudlanuvchi va boshqa shaxsl
 Tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsi, surishtiruvchi, tergovchi, prokuror yoki sud taqdim etilgan elektron ma’lumotlarni mutaxassis ishtirokida qabul qilib oladi hamda elektron ma’lumotlar mavjud bo‘lgan birlamchi elektron jismlarni ko‘zdan kechiradi.
 
 Ish uchun ahamiyatga ega bo‘lmagan elektron ma’lumotlar mavjud bo‘lgan elektron jismlar egalariga darhol qaytarib beriladi.
+
+> Izoh (qonun matni emas): Elektron ma’lumot — qurilma va axborot tizimida yaratilgan, saqlangan ma’lumot. Eslab qolish: 204¹ — ma’lumot, 204² — dalil.
 
 ## 204²-modda. Raqamli dalillar
 
@@ -51,9 +59,13 @@ Tergovga qadar tekshiruv, surishtiruv, tergov va sud jarayonida tuzilgan protses
 
 Raqamli dalilning ko‘chirma nusxasi ish materiallari bilan birga saqlanadi.
 
+> Izoh (qonun matni emas): Raqamli dalil — ish uchun muhim elektron fayl, audio, video, internet ma’lumoti. Eslab qolish: 204¹ — ma’lumot, 204² — dalil.
+
 ## 205-modda. Ashyoviy, yozma va raqamli dalillarni olish usullari
 
 Ashyoviy, yozma va raqamli dalillar sifatida foydalaniladigan narsalar, hujjatlar, elektron ma’lumotlar va boshqa yozuvlar hodisa sodir bo‘lgan joyni yoki boshqa joylarni, binolarni, shuningdek texnika vositalarini, telekommunikatsiya tarmoqlarini yoki Internet jahon axborot tarmog‘ini ko‘zdan kechirish chog‘ida, tanib olish uchun ko‘rsatish, guvohlantirish, murdani eksgumatsiya qilish, ekspert tekshiruvi uchun namunalar olish, ko‘rsatuvni hodisa yuz bergan joyda tekshirish chog‘ida, olib qo‘yish, tintuv yoki eksperiment o‘tkazish chog‘ida olinishi mumkin yoxud ular ushbu Kodeksning 198 — 202-moddalarida nazarda tutilgan tartibda tergovga qadar tekshiruvni amalga oshirayotgan organning mansabdor shaxsiga, surishtiruvchiga, tergovchiga, prokurorga yoki sudga taqdim etilishi mumkin.
+
+> Izoh (qonun matni emas): Dalil ko‘zdan kechirish, tintuv, olib qo‘yish, taqdim etish va boshqa qonuniy yo‘l bilan olinadi. Eslab qolish: 205 — qanday olinadi.
 
 ## 206-modda. Ashyoviy dalillarni ko‘zdan kechirish
 
@@ -63,9 +75,13 @@ Ko‘zdan kechirishda narsaning ishga taalluqliligi haqida xulosa chiqarishga as
 
 Ko‘zdan kechirish jarayoni va uning natijalari narsa olingan paytda o‘tkazilayotgan tergov harakati bayonnomasida yoki sud majlisi bayonnomasida qayd etiladi.
 
+> Izoh (qonun matni emas): Olingan narsa darhol ko‘zdan kechirilib, bayonnomada tasvirlanadi. Eslab qolish: 206 — darhol ko‘r.
+
 ## 207-modda. Narsani ashyoviy dalil deb e’tirof etish va uni jinoyat ishiga qo‘shib qo‘yish
 
 Narsani ashyoviy dalil deb e’tirof etish va uni jinoyat ishiga qo‘shib qo‘yish to‘g‘risida surishtiruvchi, tergovchi qaror, sud esa ajrim chiqaradi. Ushbu qaror yoki ajrimda ashyoviy dalilni ishda qoldirish yoki uni saqlash uchun topshirish masalasi ham hal qilinishi lozim.
+
+> Izoh (qonun matni emas): Narsa qaror yoki ajrim bilan ashyoviy dalil deb tan olinib, ishga qo‘shiladi. Eslab qolish: 207 — ishga qo‘sh.
 
 ## 208-modda. Ashyoviy, yozma va raqamli dalillarni saqlash hamda boshqa joyga yuborish
 
@@ -79,17 +95,23 @@ Ashyoviy, yozma va raqamli dalillar ular haqidagi masala sudning qonuniy kuchga 
 
 Ashyoviy, yozma va raqamli dalil sifatida ishga qo‘shib qo‘yilgan narsaga, hujjatga va (yoki) elektron ma’lumotlarga egalik qilish huquqi to‘g‘risidagi nizo fuqaroviy sud ishlarini yuritish tartibida hal qilinishi lozim bo‘lganda ushbu narsa, hujjat va (yoki) elektron ma’lumotlar fuqaroviy ish bo‘yicha sud chiqargan hal qiluv qarori qonuniy kuchga kirguniga qadar saqlanishi kerak.
 
+> Izoh (qonun matni emas): Dalil buzilmaydigan qilib, belgilangan tartibda saqlanadi va yuboriladi. Eslab qolish: 208 — saqlash.
+
 ## 209-modda. Pul, qimmatli qog‘ozlar, valyuta boyliklari va zargarlik buyumlarini saqlash uchun topshirish
 
 Ishga ashyoviy dalil sifatida qo‘shib qo‘yilgan pul, qimmatli qog‘ozlar, valyuta boyliklari, zargarlik buyumlari va qimmatbaho metallardan, qimmatbaho toshlardan yasalgan boshqa buyumlar, shuningdek bunday buyumlarning rezgilari topilganda mutaxassis ishtirokida ko‘zdan kechirilishi va belgilangan tartibda saqlash uchun topshirilishi lozim.
 
 Fuqaroviy da’voni ta’minlash maqsadida yoxud garov tariqasida olib qo‘yilgan yoki qabul qilingan pullar **uch sutkadan** kechiktirmay surishtiruv, dastlabki tergov organi yoki sudning depozit hisobiga topshirilishi **shart**.
 
+> Izoh (qonun matni emas): Pul, valyuta, zargarlik buyumi belgilangan joyga saqlashga topshiriladi. Eslab qolish: 209 — oltin va pul.
+
 ## 210-modda. Jinoyat ishini yuritish tamom bo‘lgunga qadar ashyoviy dalillar to‘g‘risida qabul qilinadigan qarorlar
 
 Ashyoviy dalillardan: tez buziladigan narsalar, kundalik ro‘zg‘orda zarur bo‘ladigan narsalar; uy hayvonlari, parrandalar va boqish lozim bo‘lgan boshqa hayvonlar zarur tergov harakatlari o‘tkazilgach, kechiktirmay egalariga qaytarib berilishi lozim.
 
 Tez buziladigan narsalar yoki uy hayvonlari, parrandalar va boshqa hayvonlarning qonuniy egasi yoxud mulkdori noma’lum bo‘lgan yoki boshqa sabablarga ko‘ra ularni qaytarib berish mumkin bo‘lmagan hollarda ular qarab turish yoki belgilangan maqsadga muvofiq foydalanish uchun tegishli korxona, muassasa, tashkilotga topshirilishi lozim.
+
+> Izoh (qonun matni emas): Tez buziladigan narsa, hayvon va kundalik buyum ish tugaguncha ham egasiga qaytarilishi yoki sotilishi mumkin. Eslab qolish: 210 — go‘sht kutmaydi.
 
 ## 211-modda. Jinoyat ishini yuritish tamom bo‘lganligi munosabati bilan ashyoviy dalillar to‘g‘risida qabul qilinadigan qarorlar
 
@@ -107,6 +129,8 @@ Hukmda, shuningdek jinoyat ishini tugatish to‘g‘risidagi ajrimda yoki qarord
 
 6) ashyoviy dalil hisoblanuvchi hujjatlar ularni saqlash zarurati tugagunga qadar ishda asrab turiladi yoki manfaatdor shaxslarga yoxud muassasalarga beriladi.
 
+> Izoh (qonun matni emas): Ish tugagach: jinoyat quroli musodara, egasining mulki qaytariladi, taqiqlangani tegishli organga. Eslab qolish: 211 — yakuniy taqdir.
+
 ## 212-modda. Ashyoviy dalillarni shikastlaganlik yoki yo‘qotganlik uchun javobgarlik
 
 Ekspertiza o‘tkazish yoki boshqa qonuniy harakatlar natijasida shikastlangan yoki yo‘qolgan ashyoning qiymati sud chiqimlariga qo‘shiladi.
@@ -117,20 +141,22 @@ Oqlov hukmi chiqarilganda hamda ish tugatilgan hollarda ekspertiza o‘tkazish y
 
 Ashyoviy dalillar shikastlangan yoki yo‘qolgan boshqa barcha hollarda ularning qiymati zarar keltirish natijasida kelib chiqadigan majburiyatlarga doir fuqaroviy qonunchilik qoidalariga muvofiq to‘lattirilishi lozim.
 
+> Izoh (qonun matni emas): Dalil buzilsa yoki yo‘qolsa, qiymati qoplanadi. Eslab qolish: 212 — yo‘qotding, to‘la.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 203 | Ashyoviy dalillar |
-| 203¹ | Jinoyat quroli |
-| 204 | Yozma dalillar |
-| 204¹ | Elektron ma’lumotlar |
-| 204² | Raqamli dalillar |
-| 205 | Ashyoviy, yozma va raqamli dalillarni olish usullari |
-| 206 | Ashyoviy dalillarni ko‘zdan kechirish |
-| 207 | Narsani ashyoviy dalil deb e’tirof etish va uni jinoyat ishiga qo‘shib qo‘yish |
-| 208 | Ashyoviy, yozma va raqamli dalillarni saqlash hamda boshqa joyga yuborish |
-| 209 | Pul, qimmatli qog‘ozlar, valyuta boyliklari va zargarlik buyumlarini saqlash uchun topshirish |
-| 210 | Jinoyat ishini yuritish tamom bo‘lgunga qadar ashyoviy dalillar to‘g‘risida qabul qilinadigan qarorlar |
-| 211 | Jinoyat ishini yuritish tamom bo‘lganligi munosabati bilan ashyoviy dalillar to‘g‘risida qabul qilinadigan qarorlar |
-| 212 | Ashyoviy dalillarni shikastlaganlik yoki yo‘qotganlik uchun javobgarlik |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 203 | Ashyoviy dalillar | 203 ashyo, 204 yozma, 204² raqamli |
+| 203¹ | Jinoyat quroli | 203¹ — qurol |
+| 204 | Yozma dalillar | 203 ashyo, 204 yozma, 204² raqamli |
+| 204¹ | Elektron ma’lumotlar | 204¹ — ma’lumot, 204² — dalil |
+| 204² | Raqamli dalillar | 204¹ — ma’lumot, 204² — dalil |
+| 205 | Ashyoviy, yozma va raqamli dalillarni olish usullari | 205 — qanday olinadi |
+| 206 | Ashyoviy dalillarni ko‘zdan kechirish | 206 — darhol ko‘r |
+| 207 | Narsani ashyoviy dalil deb e’tirof etish va uni jinoyat ishiga qo‘shib qo‘yish | 207 — ishga qo‘sh |
+| 208 | Ashyoviy, yozma va raqamli dalillarni saqlash hamda boshqa joyga yuborish | 208 — saqlash |
+| 209 | Pul, qimmatli qog‘ozlar, valyuta boyliklari va zargarlik buyumlarini saqlash uchun topshirish | 209 — oltin va pul |
+| 210 | Jinoyat ishini yuritish tamom bo‘lgunga qadar ashyoviy dalillar to‘g‘risida qabul qilinadigan qarorlar | 210 — go‘sht kutmaydi |
+| 211 | Jinoyat ishini yuritish tamom bo‘lganligi munosabati bilan ashyoviy dalillar to‘g‘risida qabul qilinadigan qarorlar | 211 — yakuniy taqdir |
+| 212 | Ashyoviy dalillarni shikastlaganlik yoki yo‘qotganlik uchun javobgarlik | 212 — yo‘qotding, to‘la |

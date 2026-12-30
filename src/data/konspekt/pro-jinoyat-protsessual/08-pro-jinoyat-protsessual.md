@@ -35,9 +35,13 @@ Jinoyat ishini taftish instansiyasi sudida ko‘rishda ishtirok etgan sudya ushb
 
 Surishtiruvchining, tergovchining, shuningdek sud majlisi kotibining o‘z protsessual majburiyatlarini bajarishi ularning shu ish bo‘yicha tegishincha surishtiruvni, dastlabki tergovni yuritishda takroran ishtirok etishi, shuningdek sud majlisi bayonnomasini yuritishi uchun monelik qilmaydi.
 
+> Izoh (qonun matni emas): Sudya, prokuror, tergovchi jabrlanuvchi, guvoh, qarindosh yoki manfaatdor bo‘lsa, ishda qatnasholmaydi. Eslab qolish: 76 — manfaati bor chetga.
+
 ## 77-modda. Jamoat birlashmasi yoki jamoa vakilining ishda ishtirok etishiga monelik qiladigan holatlar
 
 Jamoat ayblovchisi, jamoat himoyachisi va jamoat birlashmasi yoki jamoaning boshqa vakillari ushbu Kodeksning 76-moddasida nazarda tutilgan holatlar mavjud bo‘lgan taqdirda ishda ishtirok etishga **haqli emaslar** va rad qilinishlari lozim.
+
+> Izoh (qonun matni emas): Jamoat vakili ham shunday holatda qatnasholmaydi. Eslab qolish: 77 — jamoat vakili ham.
 
 ## 78-modda. Ekspertning, mutaxassisning, tarjimonning, xolisning ishda ishtirok etishiga monelik qiladigan holatlar
 
@@ -48,6 +52,8 @@ Bundan tashqari, basharti ekspert, mutaxassis, tarjimonning o‘z kasbiga noloyi
 Materiallari ishning qo‘zg‘atilishiga asos bo‘lgan taftish yoki o‘zga idoraviy tekshiruv o‘tkazgan shaxs ushbu ishda ekspert yoki mutaxassis sifatida ishtirok etishga **haqli emas**.
 
 Ishda mutaxassis sifatida ishtirok etgan shaxs kelgusida ushbu ish bo‘yicha ekspert qilib tayinlanishi mumkin.
+
+> Izoh (qonun matni emas): Ekspert, mutaxassis, tarjimon, xolis qaram, manfaatdor yoki layoqatsiz bo‘lsa qatnashmaydi. Eslab qolish: 78 — ekspert ham.
 
 ## 79-modda. Himoyachining, jabrlanuvchi, fuqaroviy da’vogar yoki fuqaroviy javobgar vakilining ishda ishtirok etishiga monelik qiladigan holatlar
 
@@ -60,6 +66,8 @@ Himoyachi, shuningdek jabrlanuvchining, fuqaroviy da’vogarning yoki fuqaroviy 
 3) sudya, prokuror, tergovchi, surishtiruvchi lavozimida bo‘lsa, quyidagi hollar bundan mustasno: basharti u muomalaga layoqatsiz shaxslarning vakili bo‘lsa yoki o‘zi ishlaydigan va fuqaroviy da’vogar deb e’tirof etilgan yoki fuqaroviy javobgar tariqasida ishga jalb qilingan muassasaning vakili sifatida qatnashsa;
 
 4) o‘z himoyasidagi gumon qilinuvchining, ayblanuvchining, sudlanuvchining yoki o‘zi vakillik qilayotgan jabrlanuvchining, fuqaroviy da’vogarning, fuqaroviy javobgarning manfaatlariga manfaati qarama-qarshi bo‘lgan shaxsga yuridik yordam ko‘rsatayotgan yoki muqaddam shunday yordam ko‘rsatgan bo‘lsa.
+
+> Izoh (qonun matni emas): Himoyachi yoki vakil shu ishda ilgari sudya, tergovchi, guvoh kabi qatnashgan yoki qarama-qarshi manfaatni himoya qilgan bo‘lsa, qatnashmaydi. Eslab qolish: 79 — ikki tomonga xizmat yo‘q.
 
 ## 80-modda. Rad qilish va o‘zini o‘zi rad etish hamda ularni hal qilish tartibi
 
@@ -89,12 +97,14 @@ Rad qilishni qanoatlantirish yoki qanoatlantirmaslik haqida surishtiruvchi, terg
 
 Agar tergovga qadar tekshiruvni amalga oshiruvchi organning mansabdor shaxsi ushbu Kodeksning 76, 79-moddalarida ko‘rsatilgan holatlar mavjudligi sababli o‘zini o‘zi rad etmasa, uni rad qilish masalasi manfaatdor shaxslarning arizalariga ko‘ra tergovga qadar tekshiruvni amalga oshiruvchi organ boshlig‘i yoki prokuror tomonidan hal qilinadi. Rad qilishni qanoatlantirish yoki qanoatlantirmaslik haqida qaror chiqariladi.
 
+> Izoh (qonun matni emas): Bunday shaxs o‘zini o‘zi rad etadi yoki uni ishtirokchi rad etadi, masalani vakolatli shaxs hal qiladi. Eslab qolish: 80 — rad etish.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 76 | Sudyaning, prokurorning, tergovchining, surishtiruvchining, tergovga qadar tekshiruvni amalga oshiruvchi organ mansabdor shaxsining va sud majlisi kotibining ishda ishtirok etishiga monelik qiladigan holatlar |
-| 77 | Jamoat birlashmasi yoki jamoa vakilining ishda ishtirok etishiga monelik qiladigan holatlar |
-| 78 | Ekspertning, mutaxassisning, tarjimonning, xolisning ishda ishtirok etishiga monelik qiladigan holatlar |
-| 79 | Himoyachining, jabrlanuvchi, fuqaroviy da’vogar yoki fuqaroviy javobgar vakilining ishda ishtirok etishiga monelik qiladigan holatlar |
-| 80 | Rad qilish va o‘zini o‘zi rad etish hamda ularni hal qilish tartibi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 76 | Sudyaning, prokurorning, tergovchining, surishtiruvchining, tergovga qadar tekshiruvni amalga oshiruvchi organ mansabdor shaxsining va sud majlisi kotibining ishda ishtirok etishiga monelik qiladigan holatlar | 76 — manfaati bor chetga |
+| 77 | Jamoat birlashmasi yoki jamoa vakilining ishda ishtirok etishiga monelik qiladigan holatlar | 77 — jamoat vakili ham |
+| 78 | Ekspertning, mutaxassisning, tarjimonning, xolisning ishda ishtirok etishiga monelik qiladigan holatlar | 78 — ekspert ham |
+| 79 | Himoyachining, jabrlanuvchi, fuqaroviy da’vogar yoki fuqaroviy javobgar vakilining ishda ishtirok etishiga monelik qiladigan holatlar | 79 — ikki tomonga xizmat yo‘q |
+| 80 | Rad qilish va o‘zini o‘zi rad etish hamda ularni hal qilish tartibi | 80 — rad etish |

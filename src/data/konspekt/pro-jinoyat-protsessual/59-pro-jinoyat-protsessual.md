@@ -37,9 +37,13 @@ To‘plangan va qo‘shimcha taqdim etilgan dalillar asosida prokuror taraflar m
 
 Agar sud tergovi vaqtida bila turib yolg‘on ko‘rsatuv bergan guvoh, jabrlanuvchi yoki bila turib noto‘g‘ri xulosa bergan ekspert yoxud bila turib noto‘g‘ri tarjima qilgan tarjimon tomonidan jinoyat sodir etilganligini ko‘rsatuvchi holatlar aniqlansa, sud hukm chiqarganidan so‘ng jinoyat ishini qo‘zg‘atish to‘g‘risidagi masalani hal qilish uchun tegishli materiallarni ilova qilgan holda bu haqda prokurorga xabar qiladi.
 
+> Izoh (qonun matni emas): Boshqa shaxs jinoyati aniqlansa, sud material prokurorga yuborilishini hal qiladi. Eslab qolish: 416 — o‘zining yangi jinoyati, 417 — boshqa odam.
+
 ## 418-modda. Jinoyat ishining muhokamasini keyinga qoldirish
 
 Sud majlisiga chaqirilgan shaxslardan birortasining kelmay qolganligi oqibatida yoki yangi dalillar talab qilib olish zarur bo‘lganligi munosabati bilan yoxud sud majlisini olib borishning texnik vositalaridan, shu jumladan videokonferensaloqa tizimlaridan foydalanishda texnik nosozliklar yuzaga kelganligi tufayli jinoyat ishini muhokama qilish mumkin bo‘lmasa, sud ishni muhokama qilishni keyinga qoldiradi va sud majlisiga kelmagan shaxslarni chaqirish yoki yangi dalillarni talab qilib olish yoxud texnik nosozliklarni bartaraf etish choralarini ko‘radi.
+
+> Izoh (qonun matni emas): Kimdir kelmasa yoki yangi dalil kerak bo‘lsa, muhokama keyinga qoldiriladi. Eslab qolish: 418 — keyinga, 420 — to‘xtatish.
 
 ## 420-modda. Jinoyat ishini ko‘rishni to‘xtatish
 
@@ -49,6 +53,8 @@ Sudlanuvchining og‘ir kasal bo‘lganligi tufayli ishni ko‘rish to‘xtatilg
 
 Sud jinoyat ishini ko‘rishni to‘xtatish to‘g‘risida ajrim chiqaradi.
 
+> Izoh (qonun matni emas): Sudlanuvchi qochsa yoki og‘ir kasal bo‘lsa, ish to‘xtatiladi. Eslab qolish: 418 — keyinga, 420 — to‘xtatish.
+
 ## 420¹-modda. Jinoyat ishini ko‘rishni qaytadan boshlash
 
 Jinoyat ishini ko‘rishni to‘xtatishning asosi sifatidagi, ushbu Kodeksning 420-moddasida nazarda tutilgan holatlar bartaraf etilgach, to‘xtatilgan jinoyat ishini ko‘rish qaytadan boshlanadi.
@@ -57,13 +63,19 @@ Sud jinoyat ishini ko‘rishni qaytadan boshlash to‘g‘risida ajrim chiqaradi
 
 Jinoyat ishini ko‘rish qaytadan boshlanganda jinoyat ishini muhokama qilish muddatining o‘tishi ham bir vaqtning o‘zida qaytadan boshlanadi. Mazkur muddatni yana uzaytirish ushbu Kodeksning 405 va 405¹-moddalari asosida, jinoyat ishini muhokama qilishning jinoyat ishini ko‘rish to‘xtatilishidan oldingi muddatini inobatga olgan holda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Sabab yo‘qolsa, ish qaytadan boshlanadi. Eslab qolish: 420¹ — davom.
+
 ## 421-modda. Sud majlisida jinoyat ishining tugatilishi
 
 Agar sud majlisida ushbu Kodeksning 83-moddasida va 84-moddasi birinchi qismining 1, 2, 3 va 8-bandlarida nazarda tutilgan asoslar aniqlansa, sud ishni ko‘rishni davom ettiradi hamda 83-moddada nazarda tutilgan asoslar bo‘yicha oqlov hukmi, 84-modda birinchi qismining 1, 2, 3 va 8-bandlarida nazarda tutilgan asoslar bo‘yicha esa aybdor shaxsga jazo tayinlamay, ayblov hukmi chiqaradi.
 
+> Izoh (qonun matni emas): Reabilitatsiya asosi chiqsa, sud ishni oxirigacha ko‘rib, oqlov hukmi chiqaradi. Muddat o‘tgan, amnistiya, vafot kabi asoslarda jazo tayinlamay ayblov hukmi. Eslab qolish: 83 — oqlov, 84 — jazosiz ayblov.
+
 ## 422-modda. Ehtiyot chorasi masalasini hal etish
 
 Sud muhokamasi vaqtida sud sudlanuvchiga nisbatan ehtiyot chorasini qo‘llashga, o‘zgartirishga yoki bekor qilishga **haqlidir**.
+
+> Izoh (qonun matni emas): Sud ehtiyot chorasini qo‘llaydi, o‘zgartiradi, bekor qiladi. Eslab qolish: 422 — ehtiyot chorasi.
 
 ## 423-modda. Sud majlisida ajrim chiqarish tartibi
 
@@ -79,6 +91,8 @@ Boshqa barcha ajrimlar sudning xohishi bilan yo yuqorida ko‘rsatilgan tartibda
 
 Sud muhokamasi vaqtida sudning chiqargan har bir ajrimi darhol e’lon qilinishi lozim.
 
+> Izoh (qonun matni emas): Muhokamadagi masalalar bo‘yicha sud ajrim chiqaradi, muhimlari alohida xonada. Eslab qolish: 423 — ajrim.
+
 ## 424-modda. Sud majlisining tartibi
 
 Sudyalar kirib kelayotganda sud majlisi zalida hozir bo‘lganlarning hammasi o‘rinlaridan turadilar.
@@ -89,9 +103,13 @@ Sud protsessining barcha ishtirokchilari, shuningdek sud zalida hozir bo‘lgan 
 
 **O‘n olti yoshga** to‘lmagan shaxslar, basharti ular sudlanuvchi, jabrlanuvchi, guvoh bo‘lmasalar, sud majlisi zaliga kiritilmaydilar.
 
+> Izoh (qonun matni emas): Sudya kirganda hamma turadi, tik turib gapiradi. 16 yoshga to‘lmaganlar zalga kiritilmaydi, ishtirokchi bo‘lmasa. Eslab qolish: 424 — turinglar, sud.
+
 ## 425-modda. Sud majlisida tartibni buzuvchilarga nisbatan qo‘llaniladigan choralar
 
 Tartibbuzar sud majlisida tartibni buzganida, raislik qiluvchining farmoyishiga bo‘ysunmaganida yoki sudga hurmatsizlik qilganida unga nisbatan ushbu Kodeksning 272-moddasida nazarda tutilgan choralar qo‘llaniladi.
+
+> Izoh (qonun matni emas): Tartibni buzganga 272-moddadagi choralar. Eslab qolish: 425 → 272.
 
 ## 426-modda. Sud majlisining bayonnomasi
 
@@ -123,24 +141,28 @@ Sud majlisining bayonnomasi hukm chiqarilgan kunning ertasidan, murakkab ishlar 
 
 Taraflar bayonnomaning va sud majlisi audioyozuvining ko‘chirma nusxalarini o‘z hisobidan olishga **haqli**.
 
+> Izoh (qonun matni emas): Kotib bayonnoma yuritadi. U hukmning ertasiga, murakkab ishda 3 sutkada tayyor bo‘ladi. Eslab qolish: 426 — bayonnoma.
+
 ## 427-modda. Sud majlisining bayonnomasi yuzasidan mulohazalar berish va ularni ko‘rib chiqish tartibi
 
 Sud majlisi bayonnomasi imzolanganidan keyin **besh sutka** ichida taraflar shu bayonnoma va sud majlisining audioyozuvi yuzasidan o‘z mulohazalarini berishga **haqlidirlar**. Mulohazalarni raislik qiluvchi ko‘rib chiqib, ularga qo‘shilgan taqdirda ularning to‘g‘riligini tasdiqlaydi va sud majlisi bayonnomasiga qo‘shib qo‘yadi.
 
 Raislik qiluvchi sud majlisining bayonnomasi yoki audioyozuvi yuzasidan berilgan mulohazalarga qo‘shilmagan taqdirda, bu mulohazalar ushbu ishni ko‘rgan sud tarkibi hal etishi uchun kiritiladi. Basharti ishni sudyaning yakka o‘zi ko‘rib chiqqan bo‘lsa, raislik qiluvchining qarori uzil-kesil hisoblanadi, lekin manfaatdor taraflar bu qaror ustidan ushbu Kodeksda nazarda tutilgan tartibda shikoyat berishi yoki protest bildirishi mumkin.
 
+> Izoh (qonun matni emas): Taraflar bayonnomaga 5 sutka ichida mulohaza beradi. Eslab qolish: 427 — 5 sutka.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 417 | Jinoiy javobgarlikka tortilmagan shaxs tomonidan jinoyat sodir etilganligini ko‘rsatuvchi holatlar aniqlanganda sudning harakatlari |
-| 418 | Jinoyat ishining muhokamasini keyinga qoldirish |
-| 420 | Jinoyat ishini ko‘rishni to‘xtatish |
-| 420¹ | Jinoyat ishini ko‘rishni qaytadan boshlash |
-| 421 | Sud majlisida jinoyat ishining tugatilishi |
-| 422 | Ehtiyot chorasi masalasini hal etish |
-| 423 | Sud majlisida ajrim chiqarish tartibi |
-| 424 | Sud majlisining tartibi |
-| 425 | Sud majlisida tartibni buzuvchilarga nisbatan qo‘llaniladigan choralar |
-| 426 | Sud majlisining bayonnomasi |
-| 427 | Sud majlisining bayonnomasi yuzasidan mulohazalar berish va ularni ko‘rib chiqish tartibi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 417 | Jinoiy javobgarlikka tortilmagan shaxs tomonidan jinoyat sodir etilganligini ko‘rsatuvchi holatlar aniqlanganda sudning harakatlari | 416 — o‘zining yangi jinoyati, 417 — boshqa odam |
+| 418 | Jinoyat ishining muhokamasini keyinga qoldirish | 418 — keyinga, 420 — to‘xtatish |
+| 420 | Jinoyat ishini ko‘rishni to‘xtatish | 418 — keyinga, 420 — to‘xtatish |
+| 420¹ | Jinoyat ishini ko‘rishni qaytadan boshlash | 420¹ — davom |
+| 421 | Sud majlisida jinoyat ishining tugatilishi | 83 — oqlov, 84 — jazosiz ayblov |
+| 422 | Ehtiyot chorasi masalasini hal etish | 422 — ehtiyot chorasi |
+| 423 | Sud majlisida ajrim chiqarish tartibi | 423 — ajrim |
+| 424 | Sud majlisining tartibi | 424 — turinglar, sud |
+| 425 | Sud majlisida tartibni buzuvchilarga nisbatan qo‘llaniladigan choralar | 425 → 272 |
+| 426 | Sud majlisining bayonnomasi | 426 — bayonnoma |
+| 427 | Sud majlisining bayonnomasi yuzasidan mulohazalar berish va ularni ko‘rib chiqish tartibi | 427 — 5 sutka |

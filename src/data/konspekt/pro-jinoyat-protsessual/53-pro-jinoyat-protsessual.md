@@ -17,6 +17,8 @@ Surishtiruvni ushbu Kodeksning 38-moddasida belgilangan organlarning surishtiruv
 
 Surishtiruvni ushbu Kodeksda belgilangan hollarda prokurorlar va tergovchilar ham amalga oshirishi mumkin.
 
+> Izoh (qonun matni emas): Surishtiruvni surishtiruvchilar, ayrim hollarda prokuror va tergovchi olib boradi. Eslab qolish: 381¹–381¹⁷ — surishtiruv.
+
 ## 381²-modda. Jinoyat ishining tergovga tegishliligi
 
 Surishtiruv quyidagilarning surishtiruvchilari tomonidan olib boriladi:
@@ -53,15 +55,21 @@ Yuqori turuvchi prokuror yoki yuqori turuvchi surishtiruv bo‘linmasi boshlig�
 
 O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamentining tergovchilari ushbu modda birinchi qismining 3-bandida nazarda tutilgan jinoyat ishlari bo‘yicha tergovni surishtiruv shaklida amalga oshirishi mumkin.
 
+> Izoh (qonun matni emas): Qaysi jinoyatni qaysi organ surishtirishi ro‘yxatda. Eslab qolish: 381² — qaysi organ.
+
 ## 381³-modda. Surishtiruvni amalga oshirishda jinoyat-protsessual qonunchilik normalarining qo‘llanilishi
 
 Surishtiruv mazkur bobda belgilangan xususiyatlarni inobatga olgan holda ushbu Kodeks bilan belgilangan umumiy qoidalarga muvofiq amalga oshiriladi.
+
+> Izoh (qonun matni emas): Surishtiruvga umumiy qoidalar shu bobdagi farqlar bilan qo‘llanadi. Eslab qolish: 381³ — umumiy qoida.
 
 ## 381⁴-modda. Surishtiruvchining topshiriqlarini bajarish
 
 Har bir surishtiruvchi o‘z yurituvida bo‘lgan jinoyat ishi bo‘yicha O‘zbekiston Respublikasining hududida istalgan joyda biror tergov harakatini shaxsan o‘zi bajarishga yoxud uni o‘tkazishni boshqa surishtiruvchiga topshirishga **haqlidir**.
 
 Surishtiruvchining topshirig‘ida ijro etuvchi uchun majburiy bo‘lgan ijro muddati ko‘rsatiladi. Topshiriqni bu muddat ichida ijro etishning iloji bo‘lmasa, topshiriq olgan shaxs topshiriq bergan surishtiruvchiga topshiriq qachon bajarilishi mumkinligi to‘g‘risida yozma ravishda, telegramma yoki telefonogramma orqali xabar qiladi va uning ko‘rsatmalariga binoan topshiriqni bajarishni davom ettiradi.
+
+> Izoh (qonun matni emas): Surishtiruvchi boshqa hududdagi surishtiruvchiga topshiriq beradi. Eslab qolish: 381⁴ — topshiriq.
 
 ## 381⁵-modda. Jinoyat ishini o‘tkazish
 
@@ -79,9 +87,13 @@ Tergovning har tomonlama, to‘la va xolisona olib borilishini ta’minlash maqs
 
 Ushbu moddaning to‘rtinchi qismida nazarda tutilgan asoslar bo‘yicha jinoyat ishini o‘tkazish haqida prokuror asoslantirilgan qaror chiqaradi.
 
+> Izoh (qonun matni emas): Ishni boshqa surishtiruvchiga organ yoki bo‘linma rahbari o‘tkazadi. Eslab qolish: 381⁵ — o‘tkazish.
+
 ## 381⁶-modda. Surishtiruvning boshlanishi
 
 Surishtiruvchi jinoyat ishini qo‘zg‘atib, uni o‘z ish yurituviga oladi va bu haqda ish qo‘zg‘atish to‘g‘risidagi qarorga yozib qo‘yadi. Basharti surishtiruvchiga oldin qo‘zg‘atilgan ish berilgan bo‘lsa, u ishni o‘z yurituviga olganligi to‘g‘risida qaror chiqaradi, shundan so‘ng surishtiruvni boshlaydi.
+
+> Izoh (qonun matni emas): Surishtiruvchi ishni o‘z yurituviga olishi bilan surishtiruv boshlanadi. Eslab qolish: 381⁶ — boshlandi.
 
 ## 381⁷-modda. Surishtiruv yuritish muddati
 
@@ -107,11 +119,15 @@ Ushbu moddaning birinchi qismida belgilangan surishtiruv muddati prokuror tomoni
 
 Ish qo‘shimcha surishtiruv o‘tkazish uchun qaytarib yuborilganda, shuningdek to‘xtatilgan yoki tugatilgan ish qayta tiklanganda qo‘shimcha surishtiruv muddati mazkur ishni surishtiruvchi qabul qilgan paytdan e’tiboran **o‘n kun** doirasida belgilanadi.
 
+> Izoh (qonun matni emas): Surishtiruv 1 oy, prokuror 20 kungacha uzaytiradi. Eslab qolish: 1 oy + 20 kun.
+
 ## 381⁸-modda. Surishtiruvning surishtiruvchilar guruhi tomonidan amalga oshirilishi hamda tergov harakatlarining bir necha surishtiruvchilar tomonidan bajarilishi
 
 Jinoyat ishi ko‘p mehnat talab etsa, juda murakkab yoki o‘ta dolzarb bo‘lsa, prokuror yoki surishtiruv bo‘linmasining boshlig‘i shu ish bo‘yicha surishtiruv ishlarini yuritishni doimiy yoki maxsus tuzilgan surishtiruvchilar guruhiga topshirishi mumkin.
 
 Surishtiruvchilar guruhini tuzish tartibi, guruh rahbari va a’zolarining vakolatlari, shuningdek tergov harakatlarining bir necha surishtiruvchilar tomonidan bajarilishi tartibi ushbu Kodeksning 354 — 357-moddalarida belgilangan tergovchilar guruhini tuzish, guruh rahbarining va guruh a’zolari bo‘lgan tergovchilarning vakolatlari, shuningdek tergov harakatlarini bir necha tergovchilar tomonidan bajarish tartibi bilan bir xil belgilanadi.
+
+> Izoh (qonun matni emas): Murakkab ishni surishtiruvchilar guruhi olib boradi. Eslab qolish: 381⁸ — guruh.
 
 ## 381⁹-modda. Surishtiruvni to‘xtatish
 
@@ -121,9 +137,13 @@ Shu bilan birga surishtiruvchi tomonidan faqat ayblanuvchi tariqasida ishda isht
 
 Agar surishtiruv ushbu Kodeksning 364-moddasi 1-bandida belgilangan asoslarga ko‘ra to‘xtatilgan bo‘lsa, surishtiruvchi tezkor-qidiruv faoliyatini amalga oshiruvchi organlar orqali ishda ayblanuvchi tariqasida ishtirok etishga jalb qilinishi lozim bo‘lgan shaxsni aniqlash va uni javobgarlikka tortish choralarini ko‘rishi **shart**.
 
+> Izoh (qonun matni emas): Surishtiruv 364–371-moddalar tartibida to‘xtatiladi. Eslab qolish: 381⁹ — to‘xtatish.
+
 ## 381¹⁰-modda. Surishtiruvni tamomlash turlari
 
 Surishtiruv jinoyat ishini tugatish to‘g‘risida qaror chiqarish, ayblov dalolatnomasi, ishni tibbiy yo‘sindagi majburlov choralarini qo‘llash yoki taraflarning yarashuvi uchun sudga yuborish to‘g‘risida qaror chiqarish yoxud amnistiya aktiga asosan jinoyat ishini tugatish haqida sudga iltimosnoma kiritish to‘g‘risida taqdimnoma tayyorlash bilan tamomlanadi.
+
+> Izoh (qonun matni emas): Surishtiruv tugatish, ayblov dalolatnomasi, tibbiy majburlov yoki yarashuv bilan tamomlanadi. Eslab qolish: 381¹⁰ — 4 yo‘l.
 
 ## 381¹¹-modda. Jinoyat ishini tugatish
 
@@ -137,6 +157,8 @@ Surishtiruvchi ishni tugatish to‘g‘risida qaror chiqargach, bu haqda gumon q
 
 Harbiy xizmatga chaqiriluvchi shaxsga nisbatan ish tugatilganda surishtiruvchi bu haqda **yetti kunlik** muddat ichida yozma tarzda tuman (shahar) mudofaa ishlari bo‘limiga xabar qiladi.
 
+> Izoh (qonun matni emas): Ish 83 va 84-modda asoslari bilan tugatiladi. Eslab qolish: 381¹¹ — tugatish.
+
 ## 381¹²-modda. Ayblov dalolatnomasi
 
 Surishtiruvchi to‘plangan dalillarni ishni sudga o‘tkazish uchun yetarli deb topsa, ayblov dalolatnomasi tuzadi.
@@ -146,6 +168,8 @@ Ayblov dalolatnomasi soddalashtirilgan shaklda tuziladi va surishtiruvda aniqlan
 Ayblov dalolatnomasiga sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning yashash joyi ko‘rsatilgan ro‘yxati, shuningdek gumon qilinuvchi va ayblanuvchiga nisbatan qancha vaqt qamoqqa olish yoki uy qamog‘i tariqasidagi ehtiyot chorasi qo‘llanilganligi, ashyoviy, yozma va raqamli dalillar, hukmning fuqaroviy da’vo va boshqa mulkiy undirishlar bo‘yicha qismi ijrosini ta’minlash choralari, sud chiqimlari to‘g‘risidagi ma’lumotlar ilova qilinadi.
 
 Sud majlisiga chaqirilishi lozim bo‘lgan shaxslarning xavfsizligini ta’minlash zarur bo‘lgan hollarda, ushbu Kodeksning 380-moddasi uchinchi qismiga muvofiq mazkur shaxslarning tegishli ro‘yxati tuziladi va sudga taqdim etiladi.
+
+> Izoh (qonun matni emas): Dalil yetarli bo‘lsa, surishtiruvchi soddaroq ayblov dalolatnomasi tuzadi. Eslab qolish: 379 — tergovda xulosa, 381¹² — surishtiruvda dalolatnoma.
 
 ## 381¹³-modda. Jinoyat ishi tamomlanganidan keyin undagi materiallar bilan tanishib chiqish huquqini ta’minlash
 
@@ -163,6 +187,8 @@ Ish bilan tanishib chiqayotgan shaxs ishdagi hujjatlardan ko‘chirmalar yozib o
 
 Ish bilan tanishib chiqqanidan keyingi og‘zaki iltimoslarni surishtiruvchi bayonnomaga kiritadi. Protsess ishtirokchisi yozma tarzda alohida iltimosnoma berishi mumkin, bu haqda bayonnomada yozib qo‘yiladi.
 
+> Izoh (qonun matni emas): Ayblanuvchi va himoyachi ish materiallari bilan tanishtiriladi. Eslab qolish: 381¹³ — o‘qi.
+
 ## 381¹⁴-modda. Iltimoslar qilish va ularni ko‘rib chiqish tartibi
 
 Ayblanuvchi, himoyachi, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari ish bilan tanishib chiqishgach yoki biror sababga ko‘ra tanishib chiqishdan bosh tortganlaridan keyin surishtiruvchi ulardan qo‘shimcha surishtiruv harakatlarini o‘tkazish yoki yangi qarorlar qabul qilish xususida iltimoslari bor yoki yo‘qligini aniqlaydi.
@@ -171,36 +197,44 @@ Taraflarning arizasiga binoan ularga iltimosnomalar tayyorlash va taqdim qilish 
 
 Arizachi iltimosni qondirish rad qilinganligi to‘g‘risidagi qaror bilan tanishib chiqqanidan keyin **ikki sutka** ichida prokurorga rad etilganlik ustidan shikoyat qilishi mumkin.
 
+> Izoh (qonun matni emas): Iltimos tayyorlash uchun 2 sutkagacha vaqt beriladi. Eslab qolish: Tergovda 3, surishtiruvda 2.
+
 ## 381¹⁵-modda. Jinoyat ishi bilan qayta tanishtirish
 
 Surishtiruvchi iltimos qondirilganidan keyin, u kim tomonidan va kimlarning manfaatlari yo‘lida bildirilgan bo‘lishidan qat’i nazar, zarur hollarda bayon qilingan tergov va boshqa protsessual harakatlarni o‘tkazgandan hamda ayblov dalolatnomasini qayta tuzgandan so‘ng, ayblanuvchi, himoyachiga, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillariga ayblov dalolatnomasi va jinoyat ishining boshqa materiallari bilan yana tanishib chiqish imkoniyatini beradi.
+
+> Izoh (qonun matni emas): Iltimos qondirilib, yangi harakat qilinsa, ish bilan qayta tanishtiriladi. Eslab qolish: 381¹⁵ — qayta o‘qi.
 
 ## 381¹⁶-modda. Jinoyat ishining prokurorga yuborilishi
 
 Ayblov dalolatnomasi surishtiruvchi tomonidan imzolanadi va surishtiruv bo‘linmasi boshlig‘i bilan kelishilganidan so‘ng, jinoyat ishi darhol prokurorga yuboriladi.
 
+> Izoh (qonun matni emas): Dalolatnoma imzolanib, boshliq bilan kelishilgach, ish darhol prokurorga. Eslab qolish: 381¹⁶ — prokurorga.
+
 ## 381¹⁷-modda. Surishtiruvchining harakatlari hamda qarorlari ustidan shikoyat berish
 
 Surishtiruvchining harakatlari va qarorlari ustidan shikoyatlar surishtiruv bo‘linmasi boshlig‘iga yoki ishni tergov qilishda qonunlarga rioya etilishi ustidan nazorat olib borayotgan prokurorga beriladi.
 
+> Izoh (qonun matni emas): Surishtiruvchi ustidan boshlig‘i yoki prokurorga shikoyat qilinadi. Eslab qolish: 381¹⁷ — shikoyat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 381¹ | Surishtiruvni amalga oshirishga vakolatli bo‘lgan mansabdor shaxslar |
-| 381² | Jinoyat ishining tergovga tegishliligi |
-| 381³ | Surishtiruvni amalga oshirishda jinoyat-protsessual qonunchilik normalarining qo‘llanilishi |
-| 381⁴ | Surishtiruvchining topshiriqlarini bajarish |
-| 381⁵ | Jinoyat ishini o‘tkazish |
-| 381⁶ | Surishtiruvning boshlanishi |
-| 381⁷ | Surishtiruv yuritish muddati |
-| 381⁸ | Surishtiruvning surishtiruvchilar guruhi tomonidan amalga oshirilishi hamda tergov harakatlarining bir necha surishtiruvchilar tomonidan bajarilishi |
-| 381⁹ | Surishtiruvni to‘xtatish |
-| 381¹⁰ | Surishtiruvni tamomlash turlari |
-| 381¹¹ | Jinoyat ishini tugatish |
-| 381¹² | Ayblov dalolatnomasi |
-| 381¹³ | Jinoyat ishi tamomlanganidan keyin undagi materiallar bilan tanishib chiqish huquqini ta’minlash |
-| 381¹⁴ | Iltimoslar qilish va ularni ko‘rib chiqish tartibi |
-| 381¹⁵ | Jinoyat ishi bilan qayta tanishtirish |
-| 381¹⁶ | Jinoyat ishining prokurorga yuborilishi |
-| 381¹⁷ | Surishtiruvchining harakatlari hamda qarorlari ustidan shikoyat berish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 381¹ | Surishtiruvni amalga oshirishga vakolatli bo‘lgan mansabdor shaxslar | 381¹–381¹⁷ — surishtiruv |
+| 381² | Jinoyat ishining tergovga tegishliligi | 381² — qaysi organ |
+| 381³ | Surishtiruvni amalga oshirishda jinoyat-protsessual qonunchilik normalarining qo‘llanilishi | 381³ — umumiy qoida |
+| 381⁴ | Surishtiruvchining topshiriqlarini bajarish | 381⁴ — topshiriq |
+| 381⁵ | Jinoyat ishini o‘tkazish | 381⁵ — o‘tkazish |
+| 381⁶ | Surishtiruvning boshlanishi | 381⁶ — boshlandi |
+| 381⁷ | Surishtiruv yuritish muddati | 1 oy + 20 kun |
+| 381⁸ | Surishtiruvning surishtiruvchilar guruhi tomonidan amalga oshirilishi hamda tergov harakatlarining bir necha surishtiruvchilar tomonidan bajarilishi | 381⁸ — guruh |
+| 381⁹ | Surishtiruvni to‘xtatish | 381⁹ — to‘xtatish |
+| 381¹⁰ | Surishtiruvni tamomlash turlari | 381¹⁰ — 4 yo‘l |
+| 381¹¹ | Jinoyat ishini tugatish | 381¹¹ — tugatish |
+| 381¹² | Ayblov dalolatnomasi | 379 — tergovda xulosa, 381¹² — surishtiruvda dalolatnoma |
+| 381¹³ | Jinoyat ishi tamomlanganidan keyin undagi materiallar bilan tanishib chiqish huquqini ta’minlash | 381¹³ — o‘qi |
+| 381¹⁴ | Iltimoslar qilish va ularni ko‘rib chiqish tartibi | Tergovda 3, surishtiruvda 2 |
+| 381¹⁵ | Jinoyat ishi bilan qayta tanishtirish | 381¹⁵ — qayta o‘qi |
+| 381¹⁶ | Jinoyat ishining prokurorga yuborilishi | 381¹⁶ — prokurorga |
+| 381¹⁷ | Surishtiruvchining harakatlari hamda qarorlari ustidan shikoyat berish | 381¹⁷ — shikoyat |

@@ -17,6 +17,8 @@ Ushbu bob qoidalari O‘zbekiston Respublikasining qonunlariga muvofiq daxlsizli
 
 Daxlsizlikka, immunitetga ega bo‘lgan shaxslar bir necha asoslarga ko‘ra daxlsizlik, immunitet **huquqiga ega** bo‘lgan taqdirda, ularning manfaatini ko‘proq himoya qiladigan asos qo‘llaniladi.
 
+> Izoh (qonun matni emas): Daxlsiz va immunitetli shaxslarga shu bobdagi maxsus tartib qo‘llanadi. Eslab qolish: 546²–546¹² — daxlsizlik.
+
 ## 546³-modda. Daxlsizlikka ega bo‘lgan shaxslar
 
 Quyidagilar daxlsizlikka ega bo‘lgan shaxslar **deb hisoblanadi**:
@@ -49,6 +51,8 @@ Quyidagilar daxlsizlikka ega bo‘lgan shaxslar **deb hisoblanadi**:
 
 Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi deputatining, xalq deputatlari viloyat, Toshkent shahar, tuman (shahar) Kengashi deputatining daxlsizlik huquqi u qaysi viloyat, tuman yoki shahar deputati bo‘lsa, o‘sha viloyat, tuman yoki shahar hududida amal qiladi.
 
+> Izoh (qonun matni emas): Daxlsizlar: deputat va senatorlar, ombudsmanlar, sudyalar, prokurorlar va moddada sanalgan boshqalar. Eslab qolish: 546³ — rozilik kerak.
+
 ## 546⁴-modda. Immunitetga ega bo‘lgan shaxslar
 
 Quyidagilar immunitetga ega bo‘lgan shaxslar **deb hisoblanadi**:
@@ -78,6 +82,8 @@ Ushbu modda birinchi qismining 1, 2 va 3-bandlarida ko‘rsatilgan shaxslarga ni
 Immunitet O‘zbekiston Respublikasi Prezidenti Administratsiyasining mansabdor shaxslariga va ularning oila a’zolariga (turmush o‘rtog‘iga, shu jumladan sobiq turmush o‘rtog‘iga, farzandlariga va ota-onasiga) nisbatan ular mazkur lavozimdan yoki O‘zbekiston Respublikasi Prezidenti Administratsiyasidan ishdan bo‘shatilganidan keyin ham umrbod amal qiladi.
 
 O‘zbekiston Respublikasi Prezidenti Administratsiyasi boshqaruv xodimining immuniteti u O‘zbekiston Respublikasi Prezidenti Administratsiyasidan ishdan bo‘shatilganidan keyin **besh yil** davomida saqlanib qoladi.
+
+> Izoh (qonun matni emas): Immunitetlilar: Prezident va moddada sanalgan shaxslar. Eslab qolish: 546⁴ — immunitet.
 
 ## 546⁵-modda. Daxlsizlikka ega bo‘lgan shaxslarga nisbatan jinoyat ishini qo‘zg‘atish va ularni jinoiy javobgarlikka tortish tartibi
 
@@ -117,11 +123,15 @@ Daxlsizlikka ega bo‘lgan shaxslarni jinoiy javobgarlikka tortishga:
 
 12) O‘zbekiston Respublikasi Davlat xavfsizlik xizmatining, O‘zbekiston Respublikasi Milliy gvardiyasining harbiy xizmatchilarini (xodimlarini) — tegishincha O‘zbekiston Respublikasi Bosh prokurorining va uning o‘rinbosarlarining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, Toshkent shahar prokurorining, O‘zbekiston Respublikasi Harbiy prokurorining va ularga tenglashtirilgan prokurorning roziligi bilan yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Daxlsiz shaxsga ish faqat vakolatli prokuror tomonidan, tegishli organ roziligi bilan qo‘zg‘atiladi. Eslab qolish: 546⁵ — rozilik + yuqori prokuror.
+
 ## 546⁶-modda. Daxlsizlikka ega bo‘lgan shaxslarni majburiy keltirish tartibi
 
 Ushbu Kodeks 546³-moddasi birinchi qismining 1 — 5, 7, 8, 9 va 12-bandlarida ko‘rsatilgan daxlsizlikka ega bo‘lgan shaxslarni majburiy keltirishga faqat ularga nisbatan belgilangan tartibda jinoyat ishi qo‘zg‘atilganidan va ularni jinoiy javobgarlikka tortishga rozilik berilganidan keyin yo‘l qo‘yiladi.
 
 Advokatni majburiy keltirish O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, Toshkent shahar prokurorining va ularga tenglashtirilgan prokurorlarning sanksiyasi bilan amalga oshirilishi mumkin.
+
+> Izoh (qonun matni emas): Daxlsiz shaxsni majburiy keltirish faqat unga ish belgilangan tartibda qo‘zg‘atilgandan keyin. Eslab qolish: 546⁶ — keltirish.
 
 ## 546⁷-modda. Daxlsizlikka ega bo‘lgan shaxslarni ushlab turish
 
@@ -144,6 +154,8 @@ Daxlsizlikka ega bo‘lgan quyidagi shaxslarni ushlab turish:
 7) O‘zbekiston Respublikasi Prezidenti davlat xavfsizlik xizmatining, O‘zbekiston Respublikasi Davlat xavfsizlik xizmatining hamda O‘zbekiston Respublikasi Milliy gvardiyasining harbiy xizmatchilariga (xodimlariga), advokatlarga nisbatan — tegishincha O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyatlar, Toshkent shahar prokurorlarining, O‘zbekiston Respublikasi Harbiy prokurorining va ularga tenglashtirilgan prokurorlarning roziligi bilan qo‘llaniladi.
 
 Davlat organlari va tashkilotlari komplayens va korrupsiyaga qarshi ichki nazorat tuzilmalarining xodimini, shu jumladan u bilan mehnat shartnomasi tugatilganidan yoki xizmatdan bo‘shatilganidan keyin **ikki yil** ichida sobiq xodimini ushlab turishga O‘zbekiston Respublikasi Bosh prokurori xabardor etilgan holda, belgilangan tartibda yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Daxlsizni ushlab bo‘lmaydi. Jinoyat ustida qo‘lga tushsa, 3 soatgacha, qolgani rozilik bilan. Eslab qolish: 546⁷ — 3 soat.
 
 ## 546⁸-modda. Daxlsizlikka ega bo‘lgan shaxslarga nisbatan qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash tartibi
 
@@ -179,6 +191,8 @@ Qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasi:
 
 Davlat organlari va tashkilotlari komplayens va korrupsiyaga qarshi ichki nazorat tuzilmalarining xodimiga, shu jumladan u bilan mehnat shartnomasi tugatilganidan yoki xizmatdan bo‘shatilganidan keyin **ikki yil** ichida sobiq xodimiga nisbatan qamoqqa olish tarzidagi ehtiyot chorasini qo‘llashga O‘zbekiston Respublikasi Bosh prokurori xabardor etilgan holda, belgilangan tartibda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Uni qamash yoki uy qamog‘i uchun ham tegishli organ roziligi va sud kerak. Eslab qolish: 546⁸ — qamoq.
+
 ## 546⁹-modda. Rozilik olish tartibi
 
 Daxlsizlikka ega bo‘lgan shaxslarga nisbatan jinoyat ishini qo‘zg‘atishga, ularni jinoiy javobgarlikka tortishga yoki ularga nisbatan protsessual majburlov choralarini qo‘llashga va ushbu Kodeksning 546¹⁰-moddasida nazarda tutilgan tergov harakatlarini o‘tkazishga rozilik olish to‘g‘risidagi taqdimnoma daxlsizlikka ega bo‘lgan shaxslarga nisbatan jinoyat ishini qo‘zg‘atishga vakolatli prokuror tomonidan kiritiladi.
@@ -199,6 +213,8 @@ Rozilikda jinoyat ishini qo‘zg‘atish va javobgarlikka tortish uchun asoslar,
 
 Ishni sudga qadar yuritish bosqichida shaxsning xatti-harakatlarini rozilikda nazarda tutilmagan og‘irroq jazo belgilangan modda yoxud qo‘shimcha modda bilan malakalash uchun alohida rozilik olinishi **shart**.
 
+> Izoh (qonun matni emas): Rozilik uchun vakolatli prokuror asoslangan taqdimnoma kiritadi. Eslab qolish: 546⁹ — taqdimnoma.
+
 ## 546¹⁰-modda. Daxlsizlikka ega bo‘lgan shaxslarga nisbatan tergov harakatlarini o‘tkazishning o‘ziga xos xususiyatlari
 
 Ushbu Kodeks 546³-moddasi birinchi qismining 1 — 5, 7, 8, 9 va 12-bandlarida ko‘rsatilgan daxlsizlikka ega bo‘lgan shaxslarning turar joyiga yoki xizmat xonasiga, foydalanadigan transportiga kirishga, ularni ko‘zdan kechirishga, ularda tintuv o‘tkazishga yoki ulardan ashyoni olishga, telefondagi so‘zlashuvlarini eshitishga, mazkur shaxslarni shaxsan ko‘zdan kechirishga va shaxsiy tintuv qilishga, shuningdek ularning xat-xabarlarini, ularga tegishli ashyolar va hujjatlarni ko‘zdan kechirishga, olib qo‘yishga yoxud olishga faqat mazkur shaxslarga nisbatan belgilangan tartibda jinoyat ishi qo‘zg‘atilganidan va ularni jinoiy javobgarlikka tortishga rozilik berilganidan keyin hamda tegishincha O‘zbekiston Respublikasi Bosh prokurorining va uning o‘rinbosarlarining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, Toshkent shahar prokurorining va ularga tenglashtirilgan prokurorlarning ruxsati yoki sudning qarori bilan yo‘l qo‘yiladi.
@@ -210,6 +226,8 @@ Davlat organlarining va tashkilotlarining komplayens va korrupsiyaga qarshi ichk
 Advokatning turar joyiga yoki xizmat xonasiga, shaxsiy yoki foydalanishidagi transportiga kirish, ularni ko‘zdan kechirish, ularda tintuv o‘tkazish yoki ularni olib qo‘yish, uning telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so‘zlashuvlarini eshitish, ular orqali uzatiladigan axborotni olish, advokatni ko‘zdan kechirish va shaxsiy tintuvdan o‘tkazish, xuddi shuningdek uning pochta-telegraf jo‘natmalarini, unga tegishli ashyolar va hujjatlarni ko‘zdan kechirish yoki olib qo‘yish, advokatni majburiy keltirish, ushlab turish tegishincha O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, viloyat, Toshkent shahar prokurorining va ularga tenglashtirilgan prokurorlarning sanksiyasi yoki sudning qarori bilan amalga oshirilishi mumkin.
 
 Mazkur moddaning qoidalari ushbu Kodeks 221-moddasining 1-bandida nazarda tutilgan hollarga nisbatan tatbiq etilmaydi.
+
+> Izoh (qonun matni emas): Uyi, xonasi, transportiga kirish va tintuv alohida tartibda. Eslab qolish: 546¹⁰ — tergov harakatlari.
 
 ## 546¹¹-modda. Daxlsizlikni va immunitetni buzishning protsessual oqibatlari
 
@@ -229,22 +247,26 @@ Daxlsizlik va immunitet talablari buzilganligi aniqlangan taqdirda jinoyat ishin
 
 4) qonun buzilishiga yo‘l qo‘ygan mansabdor shaxsning javobgarligi masalasini hal qilish uchun taqdimnoma yoki xususiy ajrim chiqaradi.
 
+> Izoh (qonun matni emas): Shu tartib buzilsa, qaror bekor, dalil nomaqbul bo‘ladi. Eslab qolish: 546¹¹ — buzilsa, bekor.
+
 ## 546¹²-modda. Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning oila a’zolariga nisbatan daxlsizlik huquqining tatbiq etilishi
 
 Ushbu bobda nazarda tutilgan daxlsizlik kafolatlari O‘zbekiston Respublikasi Prezidenti Administratsiyasi boshqaruv xodimlarining oila a’zolariga (turmush o‘rtog‘iga, shu jumladan sobiq turmush o‘rtog‘iga, farzandlariga va ota-onasiga) nisbatan ham tatbiq etiladi. Bunda ularga nisbatan jinoyat ishini qo‘zg‘atish, tezkor-qidiruv faoliyatini, tergovga qadar tekshiruv, surishtiruv va tergov harakatlarini amalga oshirish hamda protsessual majburlov choralarini qo‘llash O‘zbekiston Respublikasi Prezidenti Administratsiyasining yozma roziligi bilan amalga oshirilishi mumkin.
 
+> Izoh (qonun matni emas): Kafolat Prezident Administratsiyasi boshqaruv xodimlarining oila a’zolariga ham tegishli. Eslab qolish: 546¹² — oila.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 546² | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish qoidalarining qo‘llanilish doirasi |
-| 546³ | Daxlsizlikka ega bo‘lgan shaxslar |
-| 546⁴ | Immunitetga ega bo‘lgan shaxslar |
-| 546⁵ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan jinoyat ishini qo‘zg‘atish va ularni jinoiy javobgarlikka tortish tartibi |
-| 546⁶ | Daxlsizlikka ega bo‘lgan shaxslarni majburiy keltirish tartibi |
-| 546⁷ | Daxlsizlikka ega bo‘lgan shaxslarni ushlab turish |
-| 546⁸ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash tartibi |
-| 546⁹ | Rozilik olish tartibi |
-| 546¹⁰ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan tergov harakatlarini o‘tkazishning o‘ziga xos xususiyatlari |
-| 546¹¹ | Daxlsizlikni va immunitetni buzishning protsessual oqibatlari |
-| 546¹² | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning oila a’zolariga nisbatan daxlsizlik huquqining tatbiq etilishi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 546² | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish qoidalarining qo‘llanilish doirasi | 546²–546¹² — daxlsizlik |
+| 546³ | Daxlsizlikka ega bo‘lgan shaxslar | 546³ — rozilik kerak |
+| 546⁴ | Immunitetga ega bo‘lgan shaxslar | 546⁴ — immunitet |
+| 546⁵ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan jinoyat ishini qo‘zg‘atish va ularni jinoiy javobgarlikka tortish tartibi | 546⁵ — rozilik + yuqori prokuror |
+| 546⁶ | Daxlsizlikka ega bo‘lgan shaxslarni majburiy keltirish tartibi | 546⁶ — keltirish |
+| 546⁷ | Daxlsizlikka ega bo‘lgan shaxslarni ushlab turish | 546⁷ — 3 soat |
+| 546⁸ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasini qo‘llash tartibi | 546⁸ — qamoq |
+| 546⁹ | Rozilik olish tartibi | 546⁹ — taqdimnoma |
+| 546¹⁰ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan tergov harakatlarini o‘tkazishning o‘ziga xos xususiyatlari | 546¹⁰ — tergov harakatlari |
+| 546¹¹ | Daxlsizlikni va immunitetni buzishning protsessual oqibatlari | 546¹¹ — buzilsa, bekor |
+| 546¹² | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning oila a’zolariga nisbatan daxlsizlik huquqining tatbiq etilishi | 546¹² — oila |
