@@ -2464,6 +2464,170 @@
     }
    ]
   },
+  "huquq-10": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Jamiyatda inson huquqlarining o‘rni",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 2,
+     "title": "Shaxsning huquqiy maqomi",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 3,
+     "title": "Inson huquqlari va huquq ustuvorligi",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 4,
+     "title": "Inson huquqlari va ijtimoiy himoya",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 5,
+     "title": "Inson huquqlari bo‘yicha milliy qonunchilik",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 6,
+     "title": "Inson huquqlarini himoya qiluvchi organlar",
+     "section": "I bob. Jamiyat va inson huquqlari",
+     "cards": 3
+    },
+    {
+     "id": 7,
+     "title": "Oilaning jamiyatdagi o‘rni",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 8,
+     "title": "Nikoh: tuzish va tugatish asoslari",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 9,
+     "title": "Er-xotin va ota-onaning huquqiy maqomi",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 10,
+     "title": "Bolalarning oiladagi huquq va majburiyatlari",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 11,
+     "title": "Ota-ona va bolalarning aliment majburiyatlari",
+     "section": "II bob. Oilaviy-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 12,
+     "title": "Fuqarolik huquqi asoslari",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 13,
+     "title": "Fuqarolik-huquqiy munosabatlar subyektlari va obyektlari",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 14,
+     "title": "Mulkiy va nomulkiy munosabatlar",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 15,
+     "title": "Majburiyatlar",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 16,
+     "title": "Majburiyat turlari. Shartnomalar",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 17,
+     "title": "Iste’molchilarning huquqlari",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 18,
+     "title": "Intellektual mulk",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 19,
+     "title": "Vorislik huquqi",
+     "section": "III bob. Fuqarolik-huquqiy munosabatlar",
+     "cards": 3
+    },
+    {
+     "id": 20,
+     "title": "Xalqaro hamjamiyatning vujudga kelishi",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 21,
+     "title": "Xalqaro huquq",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 22,
+     "title": "BMT bilan hamkorlik",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 23,
+     "title": "BMT organlari",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 24,
+     "title": "O‘zbekistonning xalqaro hamjamiyatdagi o‘rni",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 25,
+     "title": "O‘zbekiston Respublikasi fuqaroligi",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    },
+    {
+     "id": 26,
+     "title": "O‘zbekistonda chet elliklar va xorijdagi fuqarolar",
+     "section": "IV bob. O‘zbekiston va xalqaro hamjamiyat",
+     "cards": 3
+    }
+   ]
+  },
   "huquq-8": {
    "langs": [
     "ru",

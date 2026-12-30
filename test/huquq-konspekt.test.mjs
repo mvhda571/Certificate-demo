@@ -18,6 +18,7 @@ const SOURCE_HASH = {
   'huquq-8': '377358a1d232e5b686eb7cade4bbe5e974bb048981669e9f0fdd776b4e431e79',
   'pro-konstitutsiya': '577e93c0f041725c0ad7301bb2995463b1c571a063f274048a14eefe1004aaaf',
   'huquq-9': '64196f03708f3a347851d6b938b833c6575d319633d28ec1f80fd25c69c8f1d7',
+  'huquq-10': '0bf791df3967f472051421d3305d52256b5d6986b12c3e3f459bc40c1cb742c4',
 };
 const school = Object.values(konspektCourses).filter((entry) => entry.subject === 'huquq');
 const official = Object.values(konspektCourses).filter((entry) => entry.official);
