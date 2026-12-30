@@ -17,11 +17,15 @@ Davlat muassasasi o‘ziga biriktirib qo‘yilgan mol-mulkka nisbatan qonunda be
 
 Davlat muassasasiga biriktirib qo‘yilgan mol-mulkning egasi ortiqcha, foydalanilmayotgan yoki noo‘rin foydalanilayotgan mol-mulkni olib qo‘yish hamda uni o‘zi xohlagan tarzda tasarruf etishga **haqli**.
 
+> Izoh (qonun matni emas): Davlat muassasasi biriktirilgan mulkni maqsad, topshiriq va vazifa doirasida ishlatadi (operativ boshqaruv). Eslab qolish: 178 — ishlatadi, egasi emas.
+
 ## 180-modda. Muassasa mol-mulkini tasarruf etish
 
 Muassasa o‘ziga biriktirib qo‘yilgan mol-mulkni va smeta bo‘yicha unga ajratilgan mablag‘larga sotib olingan mol-mulkni boshqa shaxsga berishga yoki o‘zgacha usul bilan tasarruf etishga **haqli emas**.
 
 Agar ta’sis hujjatlariga muvofiq muassasaga daromad keltiradigan faoliyat bilan shug‘ullanish huquqi berilgan bo‘lsa, bunday faoliyatdan olingan daromad va bu daromad hisobidan sotib olingan mol-mulk muassasaning mustaqil tasarrufiga o‘tadi va alohida balansda hisobga olinadi.
+
+> Izoh (qonun matni emas): Muassasa biriktirilgan mulkni sotolmaydi. Eslab qolish: 180 — sotma.
 
 ## 181-modda. Operativ boshqarish huquqining vujudga kelishi va bekor bo‘lishi
 
@@ -31,10 +35,12 @@ Operativ boshqarishda bo‘lgan mol-mulkdan foydalanishdan olingan hosil, mahsul
 
 Mol-mulkni operativ boshqarish huquqi mulkdorning qaroriga va qonunchilikda nazarda tutilgan boshqa asoslarga ko‘ra bekor qilinadi.
 
+> Izoh (qonun matni emas): Operativ boshqaruv mulk topshirilganda boshlanadi. Eslab qolish: 181 — boshlanishi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 178 | Operativ boshqarish huquqi |
-| 180 | Muassasa mol-mulkini tasarruf etish |
-| 181 | Operativ boshqarish huquqining vujudga kelishi va bekor bo‘lishi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 178 | Operativ boshqarish huquqi | 178 — ishlatadi, egasi emas |
+| 180 | Muassasa mol-mulkini tasarruf etish | 180 — sotma |
+| 181 | Operativ boshqarish huquqining vujudga kelishi va bekor bo‘lishi | 181 — boshlanishi |

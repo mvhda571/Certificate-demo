@@ -21,7 +21,7 @@ Tovarlar, xizmatlar va moliyaviy mablag‘lar O‘zbekiston Respublikasining but
 
 Xavfsizlikni ta’minlash, insonlarning hayoti va sog‘lig‘ini himoya qilish, tabiatni va madaniy meros obyektlarini muhofaza qilish uchun zarur bo‘lsa, tovarlar va xizmatlar harakatda bo‘lishini cheklash qonunchilikka muvofiq joriy etilishi mumkin.
 
-> Izoh (qonun matni emas): Asoslar: tenglik, mulk daxlsizligi, shartnoma erkinligi. Eslab qolish: T-M-SH.
+> Izoh (qonun matni emas): Fuqarolik huquqining asosi: hamma teng, mulk daxlsiz, shartnoma erkin, xususiy ishga aralashilmaydi, buzilgan huquq tiklanadi. Eslab qolish: Teng – daxlsiz – erkin.
 
 ## 2-modda. Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar
 
@@ -37,6 +37,8 @@ Ushbu moddaning birinchi qismida ko‘rsatilgan belgilarga javob beradigan oilav
 
 Bir tarafning ikkinchi tarafga ma’muriy bo‘ysunishiga asoslangan mulkiy munosabatlarga, shu jumladan soliq, moliyaviy va boshqa ma’muriy munosabatlarga nisbatan fuqarolik qonunchiligi qo‘llanilmaydi, bundan qonunchilikda nazarda tutilgan hollar mustasno.
 
+> Izoh (qonun matni emas): Kodeks mulk, shartnoma, shaxsiy nomulkiy huquqlar kabi teng tomonlar munosabatini tartibga soladi. Soliq kabi hokimiyatga bo‘ysunish munosabatlariga odatda qo‘llanmaydi. Eslab qolish: Teng tomonlar — fuqarolik huquqi.
+
 ## 3-modda. Fuqarolik qonunchiligi hujjatlari
 
 Fuqarolik qonunchiligi ushbu Kodeksdan, ushbu Kodeks 2-moddasining birinchi, to‘rtinchi va beshinchi qismlarida ko‘rsatilgan munosabatlarni tartibga soluvchi boshqa qonunlar hamda qonunchilik hujjatlaridan iborat.
@@ -46,6 +48,8 @@ O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan maxsus huquqiy reji
 Boshqa qonunlar va qonunchilik hujjatlaridagi fuqarolik qonunchiligi normalari ushbu Kodeksga mos bo‘lishi **shart**, bundan maxsus huquqiy rejim o‘rnatadigan O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan belgilangan hollar mustasno.
 
 Vazirliklar, idoralar va boshqa davlat organlari ushbu Kodeksda, boshqa qonunlar hamda qonunchilik hujjatlarida nazarda tutilgan hollarda va doirada fuqarolik munosabatlarini tartibga soluvchi hujjatlar chiqarishi mumkin.
+
+> Izoh (qonun matni emas): Fuqarolik qonunchiligi: shu Kodeks, boshqa qonunlar va qonunchilik hujjatlari. Eslab qolish: 3 — qaysi hujjatlar.
 
 ## 4-modda. Fuqarolik qonunchiligining vaqt bo‘yicha amal qilishi
 
@@ -57,6 +61,8 @@ Fuqarolik qonunchiligi hujjati amalga kiritilgunga qadar vujudga kelgan munosaba
 
 Agar shartnoma tuzilganidan keyin taraflar uchun majburiy bo‘lgan, shartnoma tuzilayotgan paytdagidan boshqacha qoidalarni belgilaydigan qonun qabul qilingan bo‘lsa, tuzilgan shartnomaning shartlari o‘z kuchini saqlab qoladi, bundan qonunning avval tuzilgan shartnomalardan kelib chiquvchi munosabatlarga tatbiq etilishi ko‘rsatilgan hollar mustasno.
 
+> Izoh (qonun matni emas): Qonun orqaga qaytmaydi: kuchga kirgandan keyingi munosabatlarga qo‘llanadi, qonunning o‘zi boshqacha desa — istisno. Eslab qolish: Qonun oldinga yuradi.
+
 ## 5-modda. Fuqarolik qonunchiligini o‘xshashlik bo‘yicha qo‘llash
 
 Ushbu Kodeks 2-moddasining birinchi, to‘rtinchi va beshinchi qismlarida nazarda tutilgan munosabatlar qonunchilik yoki taraflarning kelishuvi bilan to‘g‘ridan-to‘g‘ri tartibga solinmagan hollarda fuqarolik qonunchiligining o‘xshash munosabatlarni tartibga soluvchi normasi qo‘llaniladi (qonun o‘xshashligi).
@@ -64,6 +70,8 @@ Ushbu Kodeks 2-moddasining birinchi, to‘rtinchi va beshinchi qismlarida nazard
 Ko‘rsatib o‘tilgan hollarda qonun o‘xshashligidan foydalanish mumkin bo‘lmasa, taraflarning huquq va burchlari fuqarolik qonunchiligining umumiy negizlari va mazmuniga (huquq o‘xshashligiga) hamda halollik, oqillik va adolat talablariga amal qilgan holda belgilanadi.
 
 Fuqarolik huquqlarini cheklaydigan va javobgarlik belgilaydigan normalarning o‘xshashlik bo‘yicha qo‘llanilishiga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Aniq qoida bo‘lmasa, o‘xshash munosabatga oid qoida, u ham bo‘lmasa, qonunning umumiy ma’nosi qo‘llanadi. Eslab qolish: 5 — o‘xshashini top.
 
 ## 6-modda. Ish muomalasi odatlari. Mahalliy odat va an’analar
 
@@ -73,18 +81,22 @@ Fuqarolik qonunchiligida tegishli normalar bo‘lmagan taqdirda, bu munosabatlar
 
 Tegishli munosabat ishtirokchilari uchun majburiy bo‘lgan qonunchilik normalariga yoki shartnomaga zid bo‘lgan ish muomalasi odatlari, mahalliy odat va an’analar qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Qonunda yo‘q, lekin tadbirkorlikda keng qo‘llanadigan odat ham qoida hisoblanadi. Eslab qolish: 6 — biznes odati.
+
 ## 7-modda. Fuqarolik qonunchiligi va xalqaro shartnomalar hamda bitimlar
 
 Agar xalqaro shartnomada yoki bitimda fuqarolik qonunchiligidagiga qaraganda boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma yoki bitim qoidalari qo‘llaniladi.
+
+> Izoh (qonun matni emas): Xalqaro shartnoma boshqacha qoida belgilasa, xalqaro shartnoma qo‘llanadi. Eslab qolish: 7 — xalqaro ustun.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 1 | Asoslar: tenglik, mulk daxlsizligi, shartnoma erkinligi | T-M-SH |
-| 2 | Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar |  |
-| 3 | Fuqarolik qonunchiligi hujjatlari |  |
-| 4 | Fuqarolik qonunchiligining vaqt bo‘yicha amal qilishi |  |
-| 5 | Fuqarolik qonunchiligini o‘xshashlik bo‘yicha qo‘llash |  |
-| 6 | Ish muomalasi odatlari. Mahalliy odat va an’analar |  |
-| 7 | Fuqarolik qonunchiligi va xalqaro shartnomalar hamda bitimlar |  |
+| 1 | Fuqarolik qonunchiligining asosiy negizlari | Teng – daxlsiz – erkin |
+| 2 | Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar | Teng tomonlar — fuqarolik huquqi |
+| 3 | Fuqarolik qonunchiligi hujjatlari | 3 — qaysi hujjatlar |
+| 4 | Fuqarolik qonunchiligining vaqt bo‘yicha amal qilishi | Qonun oldinga yuradi |
+| 5 | Fuqarolik qonunchiligini o‘xshashlik bo‘yicha qo‘llash | 5 — o‘xshashini top |
+| 6 | Ish muomalasi odatlari. Mahalliy odat va an’analar | 6 — biznes odati |
+| 7 | Fuqarolik qonunchiligi va xalqaro shartnomalar hamda bitimlar | 7 — xalqaro ustun |

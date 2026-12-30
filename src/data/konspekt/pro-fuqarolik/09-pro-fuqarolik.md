@@ -15,7 +15,7 @@ slug: "pro-fuqarolik-09"
 
 Fuqarolik huquqlarining obyektlariga ashyolar, shu jumladan pul va qimmatli qog‘ozlar, boshqa buyumlar, mol-mulk, shu jumladan mulkiy huquqlar, ishlar va xizmatlar, ixtirolar, sanoat namunalari, fan, adabiyot, san’at asarlari va intellektual faoliyatning boshqa natijalari, shuningdek shaxsiy nomulkiy huquqlar va boshqa moddiy hamda nomoddiy boyliklar kiradi.
 
-> Izoh (qonun matni emas): Obyektlar: ashyo, pul, ish, xizmat, ijod. Eslab qolish: 81 — nima haqida.
+> Izoh (qonun matni emas): Huquq obyektlari: ashyolar, pul, qimmatli qog‘ozlar, ish va xizmat, ixtiro, asar, axborot, nomoddiy ne’matlar. Eslab qolish: 81 — nima ustida huquq.
 
 ## 82-modda. Fuqarolik huquqlari obyektlarining muomalada bo‘lishi
 
@@ -25,9 +25,11 @@ Muomalada bo‘lishiga yo‘l qo‘yilmaydigan fuqarolik huquqlari obyektlarinin
 
 Muayyan muomala ishtirokchilarigagina qarashli bo‘la oladigan yoki muomalada bo‘lishiga maxsus ruxsatnoma bilan yo‘l qo‘yiladigan fuqarolik huquqlari obyektlarining (muomalada bo‘lishi cheklangan obyektlarning) turlari qonunda ko‘rsatilgan tartibda belgilanadi.
 
+> Izoh (qonun matni emas): Obyektlar erkin beriladi, muomaladan chiqarilgani yoki cheklangani bundan mustasno. Eslab qolish: 82 — nima sotiladi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 81 | Obyektlar: ashyo, pul, ish, xizmat, ijod | 81 — nima haqida |
-| 82 | Fuqarolik huquqlari obyektlarining muomalada bo‘lishi |  |
+| 81 | Fuqarolik huquqlari obyektlarining turlari | 81 — nima ustida huquq |
+| 82 | Fuqarolik huquqlari obyektlarining muomalada bo‘lishi | 82 — nima sotiladi |

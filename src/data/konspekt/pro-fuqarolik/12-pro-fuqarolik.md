@@ -15,7 +15,7 @@ slug: "pro-fuqarolik-12"
 
 Bitimlar deb fuqarolar va yuridik shaxslarning fuqarolik huquq va burchlarini belgilash, o‘zgartirish yoki bekor qilishga qaratilgan harakatlariga aytiladi.
 
-> Izoh (qonun matni emas): Bitim ta’rifi. Eslab qolish: 101 — bitim boshlandi.
+> Izoh (qonun matni emas): Bitim — huquq va burchni belgilash, o‘zgartirish yoki tugatishga qaratilgan harakat. Eslab qolish: 101 — bitim, 353 — shartnoma.
 
 ## 102-modda. Bitim turlari
 
@@ -25,13 +25,15 @@ Bitim tuzish uchun qonunchilikka yoki taraflarning kelishuviga muvofiq bir taraf
 
 Shartnoma tuzish uchun ikki taraf (ikki taraflama bitim) yoki uch yoxud undan ko‘p taraf (ko‘p taraflama bitim) kelishib xohish bildirgan bo‘lishi kerak.
 
-> Izoh (qonun matni emas): Bir, ikki, ko‘p taraflama bitim. Eslab qolish: 102 — necha kishi.
+> Izoh (qonun matni emas): Bir taraflama bitimda bir tomon xohishi yetadi (vasiyatnoma), ikki va ko‘p taraflama — shartnoma. Eslab qolish: Vasiyat — bir taraf.
 
 ## 103-modda. Bir taraflama bitimlarni huquqiy tartibga solish
 
 Bir taraflama bitim uni tuzgan shaxs uchun burchlar keltirib chiqaradi. U boshqa shaxslar uchun qonun hujjatlarida yoki bu shaxslar bilan kelishuvda belgilangan hollardagina burchlar keltirib chiqarishi mumkin.
 
 Bir taraflama bitimlarga nisbatan, basharti qonunchilikka, bitimning tabiati va mohiyatiga zid bo‘lmasa, majburiyatlar va shartnomalar to‘g‘risidagi umumiy qoidalar (ushbu Kodeksning III bo‘limi) tegishincha qo‘llaniladi.
+
+> Izoh (qonun matni emas): Bir taraflama bitim odatda faqat uni tuzgan odamga burch yuklaydi. Eslab qolish: 103 — o‘zingga majburiyat.
 
 ## 104-modda. Shartli bitimlar
 
@@ -43,13 +45,15 @@ Agar shartning yuz berishiga uning yuz berishidan manfaatdor bo‘lmagan taraf i
 
 Agar shartning yuz berishiga ushbu shartning yuz berishidan manfaatdor bo‘lgan taraf insofsizlik bilan yordamlashgan bo‘lsa, bu shart sodir bo‘lmagan hisoblanadi.
 
+> Izoh (qonun matni emas): Shartli bitimda huquq va burch bo‘lishi noma’lum hodisaga bog‘lanadi. Eslab qolish: 104 — “agar...”.
+
 ## 105-modda. Bitimlarning shakli
 
 Bitimlar og‘zaki yoki yozma (oddiy yoki notarial tasdiqlangan) shaklda tuziladi.
 
 Sukut saqlash qonunchilikda yoki taraflarning kelishuvida nazarda tutilgan hollarda bitim tuzishga bo‘lgan xohish-irodaning ifodasi hisoblanadi.
 
-> Izoh (qonun matni emas): Shakli: og‘zaki, oddiy yozma, notarial. Eslab qolish: O-Y-N.
+> Izoh (qonun matni emas): Bitim og‘zaki yoki yozma (oddiy, notarial) bo‘ladi. Jim turish faqat qonun yoki kelishuvda aytilgan holda rozilik. Eslab qolish: Jimlik — har doim ham rozilik emas.
 
 ## 106-modda. Bitimning og‘zaki shakli
 
@@ -58,6 +62,8 @@ Qonunchilikda yoki taraflarning kelishuvida yozma shakl belgilab qo‘yilmagan, 
 Jeton, patta yoki odatda qabul qilingan boshqa belgi berish yo‘li bilan tasdiqlangan bitim, agar qonunchilikda boshqacha tartib belgilangan bo‘lmasa, og‘zaki shaklda tuzilgan bitim hisoblanadi.
 
 Yozma shaklda tuzilgan shartnomani bajarishga qaratilgan bitimlar, agar qonunchilik va shartnomaga zid bo‘lmasa, taraflarning kelishuviga muvofiq og‘zaki tuzilishi mumkin.
+
+> Izoh (qonun matni emas): Yozma shakl talab qilinmasa yoki bitim shu zahoti bajarilsa, og‘zaki tuzish mumkin. Eslab qolish: Do‘konda olish — og‘zaki.
 
 ## 107-modda. Bitimning yozma shakli
 
@@ -75,6 +81,8 @@ Agar fuqaro jismoniy kamchiligi, kasalligi yoki savodsizligi tufayli bitimni sha
 
 Yozma shaklda tuzilgan bitimni bajargan taraf ikkinchi tarafdan ijroni tasdiqlovchi hujjat talab qilishga **haqli**. Og‘zaki tadbirkorlik bitimini bajargan taraf ham ana shunday huquqqa ega, tuzilgan vaqtning o‘zidayoq bajariladigan bitimlar bundan mustasno.
 
+> Izoh (qonun matni emas): Yozma bitimni taraflar yoki vakillari imzolaydi. Eslab qolish: 107 — imzo.
+
 ## 108-modda. Bitimning oddiy yozma shakli
 
 Notarial tasdiqlanishi talab etiladigan bitimlardan tashqari, quyidagi bitimlar oddiy yozma shaklda tuziladi:
@@ -85,7 +93,7 @@ Notarial tasdiqlanishi talab etiladigan bitimlardan tashqari, quyidagi bitimlar 
 
 Ushbu Kodeksning 106-moddasiga muvofiq og‘zaki tuzilishi mumkin bo‘lgan bitimlar uchun oddiy yozma shaklga rioya etish talab qilinmaydi.
 
-> Izoh (qonun matni emas): Yozma: tashkilotlar va BHMning 10 baravaridan ortiq bitim. Eslab qolish: 10 baravar.
+> Izoh (qonun matni emas): Oddiy yozma shakl: yuridik shaxslar bitimi, fuqarolar o‘rtasida BHMning 10 baravaridan ortiq summadagi bitim va qonundagi boshqa hollar. Eslab qolish: 108 — 10 BHM.
 
 ## 109-modda. Bitimning oddiy yozma shakliga rioya qilmaslik oqibatlari
 
@@ -94,6 +102,8 @@ Bitimning oddiy yozma shakliga rioya qilmaslik uning **haqiqiy emasligiga** olib
 Taraflar bitimning tuzilganligini, mazmuni yoki bajarilganligini yozma yoki boshqa dalillar bilan tasdiqlashga **haqlidirlar**.
 
 Qonunda yoki taraflarning kelishuvida to‘g‘ridan-to‘g‘ri ko‘rsatilgan hollarda bitimning oddiy yozma shakliga rioya qilmaslik uning **haqiqiy emasligiga** olib keladi.
+
+> Izoh (qonun matni emas): Oddiy yozma shakl buzilsa, bitim kuchda qoladi, lekin nizoda guvohga tayanib bo‘lmaydi. Qonunda ko‘rsatilgan hollarda haqiqiy bo‘lmaydi. Eslab qolish: Yozmading — guvohing yordam bermaydi.
 
 ## 110-modda. Bitimlarni notarial tasdiqlash
 
@@ -105,6 +115,8 @@ Quyidagi hollarda bitimlarni notarial tasdiqlash shart:
 
 2) taraflardan birining talabi bo‘yicha.
 
+> Izoh (qonun matni emas): Notarial bitimni notarius tasdiqlaydi. Qonunda yoki taraflar kelishuvida ko‘rsatilgan holda majburiy. Eslab qolish: 110 — notarius.
+
 ## 111-modda. Bitimlarni davlat ro‘yxatidan o‘tkazish
 
 Yer uchastkalari va boshqa ko‘chmas mol-mulk bilan bog‘liq bitimlar (boshqa shaxsga berish, ipoteka, uzoq muddatli ijara, merosni qabul qilib olish va boshqalar) davlat ro‘yxatidan o‘tkazilishi kerak.
@@ -112,6 +124,8 @@ Yer uchastkalari va boshqa ko‘chmas mol-mulk bilan bog‘liq bitimlar (boshqa 
 Ko‘chmas mol-mulk xususida tuzilgan bitimlarni ro‘yxatdan o‘tkazish va tegishli reyestrlarni yuritish tartibi qonunchilik bilan belgilanadi.
 
 Qonunchilikda muayyan turdagi ko‘char mol-mulk xususida tuziladigan bitimlarni davlat ro‘yxatidan o‘tkazish belgilab qo‘yilishi mumkin.
+
+> Izoh (qonun matni emas): Yer va boshqa ko‘chmas mulk bitimlari davlat ro‘yxatidan o‘tkaziladi. Eslab qolish: 111 — ro‘yxat.
 
 ## 112-modda. Bitimning notarial shakliga va uni ro‘yxatdan o‘tkazish talabiga rioya qilmaslikning oqibatlari
 
@@ -123,6 +137,8 @@ Agar davlat ro‘yxatidan o‘tkazish talab qilinadigan bitim kerakli shaklda tu
 
 Ushbu moddaning ikkinchi va uchinchi qismlarida nazarda tutilgan hollarda bitimni notarial tasdiqlash yoki davlat ro‘yxatidan o‘tkazishdan asossiz bosh tortayotgan taraf bitimni tuzish kechiktirilganligi tufayli yetkazilgan zararni ikkinchi tarafga to‘lashi lozim.
 
+> Izoh (qonun matni emas): Notarial shakl yoki ro‘yxatdan o‘tkazish talabi buzilsa, bitim o‘z-o‘zidan haqiqiy emas. Eslab qolish: 109 — kuchda qoladi, 112 — kuchsiz.
+
 ## 113-modda. Nizoli va o‘z-o‘zidan haqiqiy bo‘lmagan bitimlar
 
 Bitim ushbu Kodeksda va boshqa qonunlarda belgilab qo‘yilgan asoslarga ko‘ra, sud **haqiqiy emas** deb topganligi sababli (nizoli bitim) yoki bunday deb topilishidan qat’i nazar, **haqiqiy emas** **deb hisoblanadi** (o‘z-o‘zidan haqiqiy bo‘lmagan bitim).
@@ -130,6 +146,8 @@ Bitim ushbu Kodeksda va boshqa qonunlarda belgilab qo‘yilgan asoslarga ko‘ra
 Nizoli bitimni **haqiqiy emas** deb topish to‘g‘risidagi talabni ushbu Kodeksda ko‘rsatilgan shaxslar qo‘yishlari mumkin.
 
 O‘z-o‘zidan haqiqiy bo‘lmagan bitim **haqiqiy emasligining** oqibatlarini qo‘llanish to‘g‘risidagi talabni har qanday manfaatdor shaxs qo‘yishi mumkin. Sud bunday oqibatlarni o‘z tashabbusi bilan qo‘llashga **haqli**.
+
+> Izoh (qonun matni emas): Nizoli bitimni sud haqiqiy emas deb topadi, o‘z-o‘zidan haqiqiy bo‘lmagani esa sudsiz ham kuchsiz. Eslab qolish: Nizoli — sud kerak.
 
 ## 114-modda. Bitimlar haqiqiy emasligining oqibatlari to‘g‘risidagi umumiy qoidalar
 
@@ -141,21 +159,23 @@ Manfaatlar to‘qnashuviga yo‘l qo‘yilgan holda tuzilgan bitim **haqiqiy ema
 
 Korrupsiyaga yo‘l qo‘yilgan holda tuzilgan bitim **haqiqiy emas** deb topilgan taqdirda, bunday bitimni tuzish natijasida jismoniy va yuridik shaxslarga yetkazilgan zararning o‘rni aybdor shaxslar tomonidan sud tartibida qoplanadi.
 
+> Izoh (qonun matni emas): Haqiqiy bo‘lmagan bitimda taraflar olganini bir-biriga qaytaradi. Eslab qolish: 114 — olganingni qaytar.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 101 | Bitim ta’rifi | 101 — bitim boshlandi |
-| 102 | Bir, ikki, ko‘p taraflama bitim | 102 — necha kishi |
-| 103 | Bir taraflama bitimlarni huquqiy tartibga solish |  |
-| 104 | Shartli bitimlar |  |
-| 105 | Shakli: og‘zaki, oddiy yozma, notarial | O-Y-N |
-| 106 | Bitimning og‘zaki shakli |  |
-| 107 | Bitimning yozma shakli |  |
-| 108 | Yozma: tashkilotlar va BHMning 10 baravaridan ortiq bitim | 10 baravar |
-| 109 | Bitimning oddiy yozma shakliga rioya qilmaslik oqibatlari |  |
-| 110 | Bitimlarni notarial tasdiqlash |  |
-| 111 | Bitimlarni davlat ro‘yxatidan o‘tkazish |  |
-| 112 | Bitimning notarial shakliga va uni ro‘yxatdan o‘tkazish talabiga rioya qilmaslikning oqibatlari |  |
-| 113 | Nizoli va o‘z-o‘zidan haqiqiy bo‘lmagan bitimlar |  |
-| 114 | Bitimlar haqiqiy emasligining oqibatlari to‘g‘risidagi umumiy qoidalar |  |
+| 101 | Bitimlar tushunchasi | 101 — bitim, 353 — shartnoma |
+| 102 | Bitim turlari | Vasiyat — bir taraf |
+| 103 | Bir taraflama bitimlarni huquqiy tartibga solish | 103 — o‘zingga majburiyat |
+| 104 | Shartli bitimlar | 104 — “agar...” |
+| 105 | Bitimlarning shakli | Jimlik — har doim ham rozilik emas |
+| 106 | Bitimning og‘zaki shakli | Do‘konda olish — og‘zaki |
+| 107 | Bitimning yozma shakli | 107 — imzo |
+| 108 | Bitimning oddiy yozma shakli | 108 — 10 BHM |
+| 109 | Bitimning oddiy yozma shakliga rioya qilmaslik oqibatlari | Yozmading — guvohing yordam bermaydi |
+| 110 | Bitimlarni notarial tasdiqlash | 110 — notarius |
+| 111 | Bitimlarni davlat ro‘yxatidan o‘tkazish | 111 — ro‘yxat |
+| 112 | Bitimning notarial shakliga va uni ro‘yxatdan o‘tkazish talabiga rioya qilmaslikning oqibatlari | 109 — kuchda qoladi, 112 — kuchsiz |
+| 113 | Nizoli va o‘z-o‘zidan haqiqiy bo‘lmagan bitimlar | Nizoli — sud kerak |
+| 114 | Bitimlar haqiqiy emasligining oqibatlari to‘g‘risidagi umumiy qoidalar | 114 — olganingni qaytar |

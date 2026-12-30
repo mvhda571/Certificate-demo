@@ -19,7 +19,7 @@ Majburiyatning bajarilishini ta’minlash to‘g‘risidagi kelishuvning **haqiq
 
 Asosiy majburiyatning **haqiqiy emasligi** uning bajarilishini ta’minlaydigan majburiyatning **haqiqiy emasligiga** olib keladi.
 
-> Izoh (qonun matni emas): Ta’minlash usullari: neustoyka, garov, ushlab qolish, kafillik, kafolat, zakalat. Eslab qolish: N-G-U-K-K-Z.
+> Izoh (qonun matni emas): Majburiyatni ta’minlash: neustoyka, garov, ushlab qolish, kafillik, kafolat, zakalat. Eslab qolish: N-G-U-K-K-Z.
 
 ## 259¹-modda. Kreditorlarning talablarini qarzdorning majburiyatlar bajarilishining ta’minoti sifatida berilgan mol-mulki yoki yer uchastkasini ijaraga olish huquqi hisobidan qanoatlantirish
 
@@ -43,6 +43,8 @@ Mol-mulkka bo‘lgan o‘z huquqlari yoki yer uchastkasini ijaraga olish huquqi 
 
 Kreditor o‘z talabini qanoatlantirish navbatidan o‘zganing foydasiga voz kechishga, agar bu voz kechish boshqa kreditorlarning huquqlarini cheklab qo‘ymasa, **haqli**.
 
+> Izoh (qonun matni emas): Majburiyat bajarilmasa, kreditor talabini ta’minot sifatida berilgan mulk yoki yer ijarasi huquqi qiymatidan undiradi. Eslab qolish: 259¹ — ta’minotdan undirish.
+
 ## 260-modda. Neustoyka tushunchasi
 
 Qonunchilik yoki shartnoma bilan belgilangan, qarzdor majburiyatni bajarmagan yoki lozim darajada bajarmagan taqdirda kreditorga to‘lashi shart bo‘lgan pul summasi neustoyka hisoblanadi.
@@ -53,7 +55,7 @@ Neustoyka bilan faqat haqiqiy talab ta’minlanadi.
 
 Agar qarzdor majburiyat bajarilmaganligi yoki lozim darajada bajarilmaganligi uchun javobgar bo‘lmasa, kreditor neustoyka to‘lashni talab qilishga **haqli emas**.
 
-> Izoh (qonun matni emas): Neustoyka. Eslab qolish: 260 — jarima va penya.
+> Izoh (qonun matni emas): Neustoyka — majburiyat bajarilmasa to‘lanadigan pul. Kreditor zararini isbotlashi shart emas. Eslab qolish: 260 — zararsiz ham to‘la.
 
 ## 261-modda. Neustoyka shakllari
 
@@ -63,15 +65,21 @@ Qarzdor majburiyatlarni bajarmagan yoki lozim darajada bajarmagan hollarda to‘
 
 Qarzdor majburiyatlarning bajarilishini kechiktirib yuborganida to‘laydigan va o‘tkazib yuborilgan muddatning har **bir kuni** uchun majburiyatning bajarilmagan qismiga nisbatan foiz bilan hisoblanadigan neustoyka penya hisoblanadi.
 
+> Izoh (qonun matni emas): Neustoyka ikki xil: jarima (qat’iy summa) va penya (har kun uchun foiz). Eslab qolish: Jarima — bir marta, penya — har kun.
+
 ## 262-modda. Neustoyka to‘g‘risidagi kelishuvning shakli
 
 Neustoyka to‘g‘risidagi kelishuv yozma shaklda tuzilishi kerak.
+
+> Izoh (qonun matni emas): Neustoyka haqidagi kelishuv yozma bo‘lishi kerak. Eslab qolish: 262 — yozma.
 
 ## 263-modda. Qonuniy neustoyka
 
 Neustoyka to‘lash taraflarning kelishuvida nazarda tutilgan yoki tutilmaganligidan qat’i nazar, kreditor qonunda belgilangan neustoyka (qonuniy neustoyka)ni to‘lashni talab qilishga **haqli**.
 
 Qonuniy neustoykaning miqdori, agar qonun taqiqlamasa, taraflarning kelishuvi bilan ko‘paytirilishi mumkin.
+
+> Izoh (qonun matni emas): Qonuniy neustoyka shartnomada yozilmagan bo‘lsa ham undiriladi. Eslab qolish: 263 — qonunda bor.
 
 ## 264-modda. Garov tushunchasi va uning vujudga kelish asoslari
 
@@ -83,7 +91,7 @@ Garovga oluvchi garovga qo‘yilgan mol-mulkni yo‘qotganlik yoki unga ziyon ye
 
 Garov shartnoma yoki qonun asosida amalda yuzaga keladi.
 
-> Izoh (qonun matni emas): Garov. Eslab qolish: 264 — garov.
+> Izoh (qonun matni emas): Garov — qarz to‘lanmasa, kreditor garov narsasi qiymatidan birinchi navbatda oladi. Eslab qolish: 264 — garov.
 
 ## 265-modda. Garov turlari
 
@@ -92,6 +100,8 @@ Garov zakalat, ipoteka, shuningdek huquqlar garovi tarzida amal qilishi mumkin.
 Garovga qo‘yiladigan mulk garovga qo‘yuvchi tomonidan garovga oluvchiga o‘tkazilganda garov zakalat **deb hisoblanadi**.
 
 Ko‘chmas mulkni garovga qo‘yish ipoteka hisoblanadi.
+
+> Izoh (qonun matni emas): Garov turlari: zakalat (mulk garovga oluvchida), ipoteka (ko‘chmas mulk) va huquqlar garovi. Eslab qolish: Zakalat – ipoteka – huquq.
 
 ## 266-modda. Garovga qo‘yuvchi
 
@@ -103,15 +113,21 @@ Garovga qo‘yiladigan huquqning egasi bo‘lgan shaxs huquqni garovga qo‘yuvc
 
 Basharti, qonunda yoki shartnomada boshqacha tartib nazarda tutilgan bo‘lmasa, mulkdorning roziligisiz ashyoviy huquqni garovga qo‘yishga **yo‘l qo‘yilmaydi**.
 
+> Izoh (qonun matni emas): Garovga qarzdorning o‘zi ham, uchinchi shaxs ham qo‘yishi mumkin. Eslab qolish: 266 — kim qo‘yadi, 267 — nimani.
+
 ## 267-modda. Garov narsasi
 
 Har qanday mol-mulk, shu jumladan ashyolar va mulkiy huquqlar (talablar) garov narsasi bo‘lishi mumkin, muomaladan chiqarilgan mol-mulk, kreditorning shaxsi bilan uzviy bog‘liq bo‘lgan talabnomalar, xususan hayoti va sog‘lig‘iga yetkazilgan zararni qoplash to‘g‘risidagi talablar, alimentlar to‘g‘risidagi talablar hamda boshqa shaxsga berilishi qonun bilan man etilgan boshqa talablar bundan mustasno.
 
 Fuqarolarning undiruv qaratilishi mumkin bo‘lmagan ayrim turdagi mol-mulkini garovga qo‘yish qonunchilik bilan man etilishi yoki cheklanishi mumkin.
 
+> Izoh (qonun matni emas): Garovga muomaladan chiqarilmagan har qanday mulk va huquq qo‘yiladi, shaxsiy talablar (sog‘liq zarari kabi) mumkin emas. Eslab qolish: 266 — kim qo‘yadi, 267 — nimani.
+
 ## 268-modda. Garov bilan ta’minlanadigan talab
 
 Agar shartnomada boshqacha tartib nazarda tutilgan bo‘lmasa, garov talabning uni qondirish paytidagi hajmini ta’minlaydi, xususan foizlar, neustoyka, ijroni kechiktirib yuborish natijasida yetkazilgan zarar to‘lanishini, shuningdek garovga oluvchining garovga qo‘yilgan ashyoni saqlashga qilgan zarur xarajatlari va undiruv xarajatlari to‘lanishini ta’minlaydi.
+
+> Izoh (qonun matni emas): Garov qarz, foiz, neustoyka, zarar va undirish xarajatini ta’minlaydi. Eslab qolish: 268 — hammasini qoplaydi.
 
 ## 269-modda. Garovga qo‘yilgan mol-mulkning garovga oluvchiga berilishi va berilmasligi
 
@@ -127,11 +143,15 @@ Garovga qo‘yuvchi tomonidan egalik qilish yoki foydalanish uchun vaqtincha uch
 
 Qimmatli qog‘oz bilan tasdiqlangan mulkiy huquq garovga qo‘yilganida, agar shartnomada boshqacha tartib nazarda tutilgan bo‘lmasa, garovga oluvchiga yoki notarius depozitiga topshiriladi.
 
+> Izoh (qonun matni emas): Garov narsasi odatda garovga qo‘yuvchida qoladi, boshqacha kelishilmagan bo‘lsa. Eslab qolish: 269 — kimda turadi.
+
 ## 270-modda. Garov huquqining vujudga kelishi
 
 Garov huquqi garov to‘g‘risida shartnoma tuzilgan paytdan yoxud, basharti shartnoma notarial tasdiqlanishi shart bo‘lsa — notarial tasdiqlangan paytdan, shartnoma ro‘yxatdan o‘tkazilishi shart bo‘lganida esa — u ro‘yxatdan o‘tkazilgan paytdan boshlab vujudga keladi.
 
 Basharti, garov narsasi qonunga yoki shartnomaga asosan garovga qo‘yuvchida bo‘lishi lozim bo‘lsa, garov huquqi unga garov narsasi berilgan paytdan, basharti bunday topshirish shartnoma tuzilishidan avval amalga oshgan bo‘lsa — shartnoma tuzilgan paytdan boshlab vujudga keladi.
+
+> Izoh (qonun matni emas): Garov huquqi shartnoma tuzilganda, notarial yoki ro‘yxat talab qilinsa, shundan keyin boshlanadi. Eslab qolish: 270 — qachondan.
 
 ## 271-modda. Garov to‘g‘risidagi shartnoma, uning shakli va shartnomani ro‘yxatdan o‘tkazish
 
@@ -149,21 +169,23 @@ Ipoteka to‘g‘risidagi shartnoma tegishli mol-mulkka doir bitimlarni ro‘yxa
 
 Ushbu moddaning to‘rtinchi, beshinchi va oltinchi qismlaridagi qoidalarga rioya qilmaslik garov to‘g‘risidagi shartnomaning **haqiqiy emasligini** keltirib chiqaradi.
 
+> Izoh (qonun matni emas): Garov shartnomasida narsa, bahosi, majburiyat va muddat yoziladi. Shartnoma yozma bo‘ladi. Eslab qolish: 271 — nima yoziladi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 259 | Ta’minlash usullari: neustoyka, garov, ushlab qolish, kafillik, kafolat, zakalat | N-G-U-K-K-Z |
-| 259¹ | Kreditorlarning talablarini qarzdorning majburiyatlar bajarilishining ta’minoti sifatida berilgan mol-mulki yoki yer uchastkasini ijaraga olish huquqi hisobidan qanoatlantirish |  |
-| 260 | Neustoyka | 260 — jarima va penya |
-| 261 | Neustoyka shakllari |  |
-| 262 | Neustoyka to‘g‘risidagi kelishuvning shakli |  |
-| 263 | Qonuniy neustoyka |  |
-| 264 | Garov | 264 — garov |
-| 265 | Garov turlari |  |
-| 266 | Garovga qo‘yuvchi |  |
-| 267 | Garov narsasi |  |
-| 268 | Garov bilan ta’minlanadigan talab |  |
-| 269 | Garovga qo‘yilgan mol-mulkning garovga oluvchiga berilishi va berilmasligi |  |
-| 270 | Garov huquqining vujudga kelishi |  |
-| 271 | Garov to‘g‘risidagi shartnoma, uning shakli va shartnomani ro‘yxatdan o‘tkazish |  |
+| 259 | Umumiy qoidalar | N-G-U-K-K-Z |
+| 259¹ | Kreditorlarning talablarini qarzdorning majburiyatlar bajarilishining ta’minoti sifatida berilgan mol-mulki yoki yer uchastkasini ijaraga olish huquqi hisobidan qanoatlantirish | 259¹ — ta’minotdan undirish |
+| 260 | Neustoyka tushunchasi | 260 — zararsiz ham to‘la |
+| 261 | Neustoyka shakllari | Jarima — bir marta, penya — har kun |
+| 262 | Neustoyka to‘g‘risidagi kelishuvning shakli | 262 — yozma |
+| 263 | Qonuniy neustoyka | 263 — qonunda bor |
+| 264 | Garov tushunchasi va uning vujudga kelish asoslari | 264 — garov |
+| 265 | Garov turlari | Zakalat – ipoteka – huquq |
+| 266 | Garovga qo‘yuvchi | 266 — kim qo‘yadi, 267 — nimani |
+| 267 | Garov narsasi | 266 — kim qo‘yadi, 267 — nimani |
+| 268 | Garov bilan ta’minlanadigan talab | 268 — hammasini qoplaydi |
+| 269 | Garovga qo‘yilgan mol-mulkning garovga oluvchiga berilishi va berilmasligi | 269 — kimda turadi |
+| 270 | Garov huquqining vujudga kelishi | 270 — qachondan |
+| 271 | Garov to‘g‘risidagi shartnoma, uning shakli va shartnomani ro‘yxatdan o‘tkazish | 271 — nima yoziladi |

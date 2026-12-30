@@ -29,7 +29,7 @@ slug: "pro-fuqarolik-04"
 
 Yetarli asoslar mavjud bo‘lganida sud ota-onalar, farzandlikka oluvchilar yoki homiyning yoxud vasiylik va homiylik organining iltimosnomasiga muvofiq **o‘n to‘rt yoshdan o‘n sakkiz yoshgacha** bo‘lgan voyaga yetmaganning o‘z ish haqi, stipendiyasi yoki boshqa daromadlarini mustaqil tasarruf etish huquqini cheklab qo‘yishi yoki bu huquqdan mahrum qilishi mumkin, bunday voyaga yetmagan shaxs ushbu Kodeks 22-moddasining ikkinchi qismiga yoki 28-moddasiga muvofiq to‘la hajmda muomala layoqatiga ega bo‘lgan hollar bundan mustasno.
 
-> Izoh (qonun matni emas): 14–18 yosh: yozma rozilik, daromadini o‘zi sarflaydi. Eslab qolish: 27 — o‘smir.
+> Izoh (qonun matni emas): 14–18 yosh: bitimlarni ota-ona yozma roziligi bilan tuzadi. O‘zi mustaqil: ish haqi va stipendiyasini sarflash, omonat qo‘yish, mayda maishiy bitim va boshqalar. Eslab qolish: 14–18: rozilik bilan.
 
 ## 28-modda. Emansipatsiya
 
@@ -39,7 +39,7 @@ Voyaga yetmagan shaxsni to‘la muomalaga layoqatli deb e’lon qilish (emansipa
 
 Ota-ona, farzandlikka oluvchilar va homiy emansipatsiya qilingan voyaga yetmaganning majburiyatlari bo‘yicha, xususan, u yetkazgan zarar oqibatida kelib chiqqan majburiyatlar bo‘yicha javobgar bo‘lmaydilar.
 
-> Izoh (qonun matni emas): Emansipatsiya: 16 yosh. Eslab qolish: 28 — erta katta.
+> Izoh (qonun matni emas): 16 yoshga to‘lgan o‘smir ishlasa yoki tadbirkor bo‘lsa, muddatidan oldin to‘la layoqatli deb e’lon qilinadi. Eslab qolish: 28 — emansipatsiya, 16.
 
 ## 29-modda. O‘n to‘rt yoshga to‘lmagan voyaga yetmaganlarning muomala layoqati
 
@@ -55,7 +55,7 @@ Ota-ona, farzandlikka oluvchilar va homiy emansipatsiya qilingan voyaga yetmagan
 
 Kichik yoshdagi bolaning bitimlari bo‘yicha, shu jumladan o‘zi mustaqil tuzgan bitimlar bo‘yicha uning ota-onasi, farzandlikka oluvchilari yoki vasiyi, agar ular majburiyatning buzilishida o‘zlarining ayblari yo‘qligini isbotlay olmasalar, mulkiy javobgar bo‘ladilar. Ushbu shaxslar qonunga muvofiq kichik yoshdagi bolalar yetkazgan zarar uchun ham javobgar bo‘ladilar.
 
-> Izoh (qonun matni emas): 6–14 yosh: mayda maishiy bitimlar. Eslab qolish: 29 — bola: non va daftar.
+> Izoh (qonun matni emas): 14 yoshgacha bola uchun bitimni ota-onasi tuzadi. 6–14 yosh o‘zi mayda maishiy xarid qiladi va tekin foyda oladigan bitim tuzadi. Eslab qolish: 29 — 6–14: muzqaymoq.
 
 ## 30-modda. Fuqaroni muomalaga layoqatsiz deb topish
 
@@ -65,7 +65,7 @@ Muomalaga layoqatsiz deb topilgan fuqaro nomidan bitimlarni uni vasiyi amalga os
 
 Fuqaroning muomalaga layoqatsiz deb topilishiga sabab bo‘lgan asoslar bekor bo‘lsa, sud uni muomalaga layoqatli deb topadi va unga belgilangan vasiylikni bekor qiladi.
 
-> Izoh (qonun matni emas): Muomalaga layoqatsiz deb topish — sud, ruhiy kasallik. Eslab qolish: 30 to‘liq, 31 qisman.
+> Izoh (qonun matni emas): Ruhiy kasalligi yoki aqli zaifligi sababli harakatini tushunmaydigan odamni sud layoqatsiz deb topadi, unga vasiy qo‘yiladi. Eslab qolish: 30 — vasiy, 31 — homiy.
 
 ## 31-modda. Fuqaroning muomala layoqatini cheklash
 
@@ -73,7 +73,7 @@ Spirtli ichimliklarni yoki giyohvandlik vositalarini suiiste’mol qilish natija
 
 Fuqaroning muomala layoqati cheklanishiga sabab bo‘lgan asoslar bekor bo‘lsa, sud uning muomala layoqatini cheklashni bekor qiladi. Fuqaroga belgilangan homiylik sud qarori asosida bekor qilinadi.
 
-> Izoh (qonun matni emas): Muomala layoqatini cheklash — ichkilik, giyohvandlik. Eslab qolish: 30 to‘liq, 31 qisman.
+> Izoh (qonun matni emas): Ichkilik yoki giyohvandlik bilan oilasini og‘ir ahvolga solgan odamning layoqatini sud cheklaydi, homiy tayinlanadi. Eslab qolish: 30 — vasiy, 31 — homiy.
 
 ## 32-modda. Vasiylik va homiylik
 
@@ -83,13 +83,15 @@ Vasiylar va homiylar o‘z himoyalaridagi shaxslarning huquq va manfaatlarini ha
 
 Voyaga yetmaganlarga vasiylik va homiylik ularning ota-onasi, farzandlikka oluvchilari bo‘lmagan, ota-onasi sud tomonidan ota-onalik huquqlaridan mahrum qilingan taqdirda, shuningdek bunday fuqarolar boshqa sabablarga ko‘ra ota-ona himoyasidan mahrum bo‘lib qolgan, xususan, ota-ona ularni tarbiyalashdan yoxud ularning huquq va manfaatlarini himoya qilishdan bo‘yin tovlagan hollarda belgilanadi.
 
+> Izoh (qonun matni emas): Vasiylik (kichik bola, layoqatsiz) va homiylik (14–18, cheklangan) shaxs huquqini himoya qiladi. Eslab qolish: Vasiy — kichikka, homiy — kattaroqqa.
+
 ## 33-modda. Fuqaroni bedarak yo‘qolgan deb topish
 
 Agar fuqaroning qayerdaligi haqida uning yashash joyida **bir yil** davomida ma’lumotlar bo‘lmasa, manfaatdor shaxslarning arizasiga muvofiq sud bu fuqaroni bedarak yo‘qolgan deb topishi mumkin.
 
 Yo‘qolgan shaxs to‘g‘risida oxirgi ma’lumotlar olingan kunni aniqlash mumkin bo‘lmasa, bedarak yo‘qolgan deb hisoblash muddati yo‘qolgan shaxs to‘g‘risida oxirgi ma’lumotlar olingan oydan keyingi oyning birinchi kunidan, bu oyni belgilash mumkin bo‘lmagan taqdirda esa —keyingi yilning birinchi yanvaridan boshlanadi.
 
-> Izoh (qonun matni emas): Bedarak yo‘qolgan — 1 yil. Eslab qolish: 33 → 1 yil, 36 → 3 yil.
+> Izoh (qonun matni emas): 1 yil davomida xabari bo‘lmagan odamni sud bedarak yo‘qolgan deb topadi. Eslab qolish: 33 — 1 yil, 36 — 3 yil.
 
 ## 34-modda. Fuqaroni bedarak yo‘qolgan deb topish oqibatlari
 
@@ -101,9 +103,13 @@ Vasiylik va homiylik organi yo‘qolgan fuqaroning qayerdaligi to‘g‘risida m
 
 Shaxsni bedarak yo‘qolgan deb topishning ushbu moddada nazarda tutilmagan oqibatlari qonun bilan belgilanadi.
 
+> Izoh (qonun matni emas): Bedarak yo‘qolganning mulkini boshqaruvchi boshqaradi, undan qaramog‘idagilarga ta’minot beriladi. Eslab qolish: 34 — mulkni kim qaraydi.
+
 ## 35-modda. Fuqaroni bedarak yo‘qolgan deb topish haqidagi qarorning bekor qilinishi
 
 Bedarak yo‘qolgan deb topilgan fuqaro qaytib kelgan yoki uning turar joyi aniqlangan taqdirda, sud uni bedarak yo‘qolgan deb topish haqidagi qarorni bekor qiladi. Sudning qarori asosida fuqaroning mol-mulkini boshqarish bekor qilinadi.
+
+> Izoh (qonun matni emas): Qaytib kelsa, sud qarorni bekor qiladi. Eslab qolish: 35 — qaytdi.
 
 ## 36-modda. Fuqaroni vafot etgan deb e’lon qilish
 
@@ -115,7 +121,7 @@ Sudning fuqaroni vafot etgan deb e’lon qilish haqidagi qarori qonuniy kuchga k
 
 Fuqaroni vafot etgan deb e’lon qilish bunday fuqaroning huquq va burchlari borasida uning o‘limi olib kelishi mumkin bo‘lgan oqibatlarni vujudga keltiradi.
 
-> Izoh (qonun matni emas): Vafot etgan deb e’lon qilish — 3 yil, xavfli holatda 6 oy. Eslab qolish: 33 → 1 yil, 36 → 3 yil.
+> Izoh (qonun matni emas): 3 yil xabar bo‘lmasa, o‘lim xavfi bo‘lgan holatda 6 oy bo‘lsa, sud vafot etgan deb e’lon qiladi. Eslab qolish: 36 — 3 yil yoki 6 oy.
 
 ## 37-modda. Vafot etgan deb e’lon qilingan fuqaro qaytib kelishining oqibatlari
 
@@ -128,6 +134,8 @@ Agar vafot etgan deb e’lon qilingan fuqaroning mol-mulki uning vorislari tomon
 Vafot etgan deb e’lon qilingan fuqaroning mol-mulkini haq to‘lashni nazarda tutadigan bitimlar asosida olgan shaxslar mol-mulkni vafot etgan deb e’lon qilingan fuqaroning tirikligini bila turib sotib olganliklari isbotlansa, ular fuqaroga bu mol-mulkni qaytarib berishlari **shart**. Bunday mol-mulkni asli holida qaytarib berishning imkoni bo‘lmasa, uning qiymati to‘lanadi.
 
 Agar vafot etgan deb e’lon qilingan shaxsning mol-mulki meros huquqi bo‘yicha davlatga o‘tgan va sotib yuborilgan bo‘lsa, fuqaroni vafot etgan deb e’lon qilish haqidagi qaror bekor qilinganidan keyin unga mol-mulkni sotishdan tushgan pul qaytarib beriladi.
+
+> Izoh (qonun matni emas): “Vafot etgan” deb e’lon qilingan odam qaytsa, qaror bekor bo‘ladi. Bepul o‘tgan va saqlanib qolgan mulkini 3 yil ichida sud orqali qaytarib oladi. Sotib olgandan esa u tirikligini bilib olgan bo‘lsa qaytaradi. Eslab qolish: 37 — tirik ekan.
 
 ## 38-modda. Fuqarolik holati hujjatlarini qayd etish
 
@@ -153,19 +161,21 @@ Fuqarolik holati hujjatlari yozuvlarini bekor qilish va tiklash fuqarolik holati
 
 Fuqarolik holati hujjatlarini qayd etuvchi organlar, bu hujjatlarni qayd etish tartibi, fuqarolik holati hujjatlari yozuvlarini o‘zgartirish, tiklash va bekor qilish tartibi, hujjat daftarlari va guvohnomalarning shakllari, shuningdek hujjatlar daftarlarini saqlash tartibi va muddatlarini belgilovchi organlar qonunchilik bilan belgilanadi.
 
+> Izoh (qonun matni emas): Davlat 4 holatni qayd etadi: tug‘ilish, o‘lim, nikoh, ajralish. Eslab qolish: T – O‘ – N – A.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 27 | 14–18 yosh: yozma rozilik, daromadini o‘zi sarflaydi | 27 — o‘smir |
-| 28 | Emansipatsiya: 16 yosh | 28 — erta katta |
-| 29 | 6–14 yosh: mayda maishiy bitimlar | 29 — bola: non va daftar |
-| 30 | Muomalaga layoqatsiz deb topish — sud, ruhiy kasallik | 30 to‘liq, 31 qisman |
-| 31 | Muomala layoqatini cheklash — ichkilik, giyohvandlik | 30 to‘liq, 31 qisman |
-| 32 | Vasiylik va homiylik |  |
-| 33 | Bedarak yo‘qolgan — 1 yil | 33 → 1 yil, 36 → 3 yil |
-| 34 | Fuqaroni bedarak yo‘qolgan deb topish oqibatlari |  |
-| 35 | Fuqaroni bedarak yo‘qolgan deb topish haqidagi qarorning bekor qilinishi |  |
-| 36 | Vafot etgan deb e’lon qilish — 3 yil, xavfli holatda 6 oy | 33 → 1 yil, 36 → 3 yil |
-| 37 | Vafot etgan deb e’lon qilingan fuqaro qaytib kelishining oqibatlari |  |
-| 38 | Fuqarolik holati hujjatlarini qayd etish |  |
+| 27 | O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmaganlarning muomala layoqati | 14–18: rozilik bilan |
+| 28 | Emansipatsiya | 28 — emansipatsiya, 16 |
+| 29 | O‘n to‘rt yoshga to‘lmagan voyaga yetmaganlarning muomala layoqati | 29 — 6–14: muzqaymoq |
+| 30 | Fuqaroni muomalaga layoqatsiz deb topish | 30 — vasiy, 31 — homiy |
+| 31 | Fuqaroning muomala layoqatini cheklash | 30 — vasiy, 31 — homiy |
+| 32 | Vasiylik va homiylik | Vasiy — kichikka, homiy — kattaroqqa |
+| 33 | Fuqaroni bedarak yo‘qolgan deb topish | 33 — 1 yil, 36 — 3 yil |
+| 34 | Fuqaroni bedarak yo‘qolgan deb topish oqibatlari | 34 — mulkni kim qaraydi |
+| 35 | Fuqaroni bedarak yo‘qolgan deb topish haqidagi qarorning bekor qilinishi | 35 — qaytdi |
+| 36 | Fuqaroni vafot etgan deb e’lon qilish | 36 — 3 yil yoki 6 oy |
+| 37 | Vafot etgan deb e’lon qilingan fuqaro qaytib kelishining oqibatlari | 37 — tirik ekan |
+| 38 | Fuqarolik holati hujjatlarini qayd etish | T – O‘ – N – A |

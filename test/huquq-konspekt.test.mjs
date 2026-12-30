@@ -21,7 +21,7 @@ const SOURCE_HASH = {
   'huquq-10': '0bf791df3967f472051421d3305d52256b5d6986b12c3e3f459bc40c1cb742c4',
   'huquq-11': '386621deacaaa191c9c5efd4c91ad8c97f0a9427609ceabdd7d20f32e644b78d',
   'pro-diplomatiya': 'c314ec29402a5e161711d908ef6b33fb505c4fd06b32fb71d470dcd39a5acae2',
-  'pro-fuqarolik': '158b2ee9d624f8f564809e4d33afb362f6f638a791a122caae2eafaad6d4c017',
+  'pro-fuqarolik': '8db27844ab0f11756ec525b3f315f79c0e59ebf4fd0bb00a2542e9d30dc3a38a',
   'pro-jinoyat': 'adcdb7c6bbed0c45b4c33381eb9621acbe6f73e01bd84be93ae0e6daf5f6fcfc',
   'pro-jinoyat-protsessual': '4f58d36219f64ba3fea21f6255407fee7b8f9a0779efe1c5bd0e81ed9e0b35bf',
   'pro-mamuriy-javobgarlik': '736fcb54d8a0a3229e8ed80642cf8d8d6bc3ecf6123d369af1e511ac96fd07ff',

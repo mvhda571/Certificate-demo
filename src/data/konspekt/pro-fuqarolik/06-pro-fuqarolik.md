@@ -23,6 +23,8 @@ Yuridik shaxs tarkibidan bir yoki bir necha yuridik shaxs ajralib chiqqanida qay
 
 Bir turdagi yuridik shaxs boshqa turdagi yuridik shaxsga aylantirilganida (tashkiliy-huquqiy shakli o‘zgartirilganida), qayta tashkil etilgan yuridik shaxsning huquq va burchlari topshirish hujjatida ko‘rsatilganligidan yoki ko‘rsatilmaganligidan qat’i nazar yangidan vujudga kelgan yuridik shaxsga o‘tadi.
 
+> Izoh (qonun matni emas): Qayta tashkil etilganda huquq va burch yangi tashkilotga o‘tadi. Eslab qolish: 50 — voris.
+
 ## 51-modda. Topshirish hujjati va taqsimlash balansi
 
 Topshirish hujjati va taqsimlash balansi qayta tashkil etilgan yuridik shaxsning barcha kreditorlari va qarzdorlariga nisbatan barcha majburiyatlari bo‘yicha, shu jumladan taraflar bahslashayotgan majburiyatlar bo‘yicha ham, huquqiy vorislik to‘g‘risidagi qoidalarni o‘z ichiga olgan bo‘lishi kerak.
@@ -31,6 +33,8 @@ Topshirish hujjati va taqsimlash balansi yuridik shaxs muassislari (ishtirokchil
 
 Ta’sis hujjatlari bilan birga tegishincha topshirish hujjatini yoki taqsimlash balansini taqdim etmaslik, shuningdek ularda qayta tashkil etilgan yuridik shaxsning majburiyatlari bo‘yicha huquqiy vorislik to‘g‘risidagi qoidalarning yo‘qligi yangidan vujudga kelgan yuridik shaxslarni davlat ro‘yxatidan o‘tkazishning rad etilishiga olib keladi.
 
+> Izoh (qonun matni emas): Topshirish hujjati va taqsimlash balansida barcha qarz va majburiyat kimga o‘tishi yoziladi. Eslab qolish: 51 — qarz kimga o‘tdi.
+
 ## 52-modda. Yuridik shaxs qayta tashkil etilganida kreditorlar huquqlarining kafolatlari
 
 Yuridik shaxsni qayta tashkil etish to‘g‘risida qaror qabul qilgan yuridik shaxs muassislari (ishtirokchilari) yoki organ qayta tashkil etilayotgan yuridik shaxsning kreditorlarini bu haqda yozma ravishda xabardor qilishlari **shart**.
@@ -38,6 +42,8 @@ Yuridik shaxsni qayta tashkil etish to‘g‘risida qaror qabul qilgan yuridik s
 Qayta tashkil etilayotgan yuridik shaxsning kreditori shu yuridik shaxsning qarzdor bo‘lishiga olib kelgan majburiyatlarni bekor qilishni yoki muddatidan oldin bajarishni hamda zararni to‘lashni talab qilishga **haqli**.
 
 Agar taqsimlash balansi qayta tashkil etilgan yuridik shaxsning huquqiy vorisini aniqlash imkonini bermasa, yangidan vujudga kelgan yuridik shaxslar qayta tashkil etilgan yuridik shaxsning o‘z kreditorlari oldidagi majburiyatlari bo‘yicha solidar javobgar bo‘ladilar.
+
+> Izoh (qonun matni emas): Kreditorlar qayta tashkil etish haqida yozma xabardor qilinadi va majburiyatni oldin bajarishni talab qila oladi. Eslab qolish: 52 — kreditor kafolati.
 
 ## 53-modda. Yuridik shaxsni tugatish
 
@@ -53,7 +59,7 @@ moliya-xo‘jalik faoliyatini amalga oshirmaganligi sababli belgilangan tartibda
 
 Sudning yuridik shaxsni tugatish to‘g‘risidagi qarorida uning muassislari (ishtirokchilari) yoxud yuridik shaxsning ta’sis hujjatlari bilan uni tugatishga vakil qilingan organ zimmasiga yuridik shaxsni tugatishni amalga oshirish vazifasi yuklatilishi mumkin.
 
-> Izoh (qonun matni emas): Yuridik shaxsni tugatish. Eslab qolish: 39 tug‘iladi, 53 tugaydi.
+> Izoh (qonun matni emas): Tugatishda huquq va burch hech kimga o‘tmaydi. Asoslari: muassis qarori, sud qarori va boshqalar. Eslab qolish: 49 — o‘tadi, 53 — o‘tmaydi.
 
 ## 54-modda. Yuridik shaxsni tugatish to‘g‘risida qaror qabul qilgan shaxsning burchlari
 
@@ -62,6 +68,8 @@ Yuridik shaxsni tugatish to‘g‘risida qaror qabul qilgan yuridik shaxs muassi
 Yuridik shaxsni tugatish to‘g‘risida qaror qabul qilgan yuridik shaxs muassislari (ishtirokchilari) yoki organ tugatuvchini — tugatish komissiyasini yoki jismoniy shaxsni tayinlaydilar hamda ushbu Kodeksga muvofiq tugatish tartibi va muddatini belgilaydilar. Yuridik shaxsni tugatish to‘g‘risidagi qaror sud tomonidan qabul qilingan taqdirda, tugatuvchi yuridik shaxslarni davlat ro‘yxatidan o‘tkazuvchi organ bilan kelishilgan holda tayinlanadi.
 
 Tugatuvchi tayinlangan paytdan boshlab yuridik shaxsning ishlarini boshqarish bo‘yicha vakolatlar tugatuvchiga o‘tadi. Tugatuvchi tugatilayotgan yuridik shaxs nomidan sudda ishtirok etadi.
+
+> Izoh (qonun matni emas): Tugatish qarorini qabul qilganlar ro‘yxatdan o‘tkazuvchi organga darhol xabar beradi va tugatuvchi tayinlaydi. Eslab qolish: 54 — darhol xabar.
 
 ## 55-modda. Yuridik shaxsni tugatish tartibi
 
@@ -89,17 +97,23 @@ Moliya-xo‘jalik faoliyatini amalga oshirmayotgan korxonalarni tugatish, shunin
 
 Yuridik shaxsning tugatilishi haqidagi yozuv yuridik shaxslarning yagona davlat reyestriga kiritib qo‘yilganidan so‘ng yuridik shaxsni tugatish tamomlangan, yuridik shaxsning faoliyati esa tugagan hisoblanadi.
 
+> Izoh (qonun matni emas): Tugatish e’lon qilinadi. Kreditorlar talabi uchun muddat kamida 2 oy. Eslab qolish: 55 — 2 oy.
+
 ## 56-modda. Kreditorlarning talablarini qanoatlantirish
 
 Yuridik shaxs tugatilayotganida birinchi navbatda fuqarolarning mehnatga oid huquqiy munosabatlaridan kelib chiqadigan, alimentlarni undirishdan va mualliflik shartnomalari bo‘yicha mukofot to‘lash haqidagi talablari, shuningdek hayotiga yoki sog‘lig‘iga zarar yetkazganligi uchun tugatilayotgan yuridik shaxs javobgar bo‘lgan fuqarolarning talablari ham tegishli vaqtbay to‘lovlarni kapitallashtirish yo‘li bilan qanoatlantiriladi.
 
 Boshqa kreditorlarning talablari qonunchilikda nazarda tutilgan tartibda va shartlarda qanoatlantiriladi.
 
+> Izoh (qonun matni emas): Kreditorlar navbat bilan qondiriladi. Birinchi: ish haqi, aliment, mualliflik haqi va sog‘liqqa yetkazilgan zarar. Eslab qolish: Birinchi — ish haqi va aliment.
+
 ## 57-modda. Yuridik shaxsning to‘lovga qobiliyatsizligi
 
 Tijoratchi tashkilot bo‘lgan yuridik shaxs, shuningdek matlubot kooperativi yoki ijtimoiy fond shaklida ish olib borayotgan yuridik shaxs pul majburiyatlari bo‘yicha kreditorlarning talablarini to‘la hajmida qanoatlantirishga va (yoki) soliqlar hamda yig‘imlar bo‘yicha o‘z majburiyatlarini bajarishga qodir bo‘lmasa, sud tomonidan to‘lovga qobiliyatsiz deb topilishi mumkin.
 
 Yuridik shaxsni to‘lovga qobiliyatsiz deb topishning asoslari, tartibi va oqibatlari qonunda belgilanadi.
+
+> Izoh (qonun matni emas): Kreditorlar talabini to‘lay olmagan yuridik shaxsni sud to‘lovga qobiliyatsiz deb topadi. Eslab qolish: 57 — bankrotlik.
 
 ## 58-modda. Xo‘jalik shirkatlari va jamiyatlari to‘g‘risidagi asosiy qoidalar
 
@@ -125,6 +139,8 @@ Xo‘jalik jamiyati ishtirokchisining qo‘shgan hissasini pul bilan baholash ja
 
 Xo‘jalik shirkatlari va jamiyatlari (aksiyadorlik jamiyatidan tashqari) aksiyalar chiqarishga **haqli emas**.
 
+> Izoh (qonun matni emas): Xo‘jalik shirkati va jamiyati — ustav fondi ulush yoki aksiyalarga bo‘lingan tijorat tashkiloti. Eslab qolish: 58 — umumiy qoida.
+
 ## 59-modda. Xo‘jalik shirkati yoki jamiyati ishtirokchilarining huquq va burchlari
 
 Xo‘jalik shirkati yoki jamiyatining ishtirokchilari quyidagilarga **haqlidirlar**:
@@ -147,6 +163,8 @@ shirkat yoki jamiyatning faoliyati to‘g‘risidagi maxfiy axborotni oshkor qil
 
 Xo‘jalik shirkati yoki jamiyati ishtirokchilarining shirkat yoki jamiyat ta’sis hujjatlarida nazarda tutilgan boshqa burchlari ham bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Ishtirokchi boshqaruvda qatnashadi, foydadan ulush va axborot oladi, hissa qo‘shadi va sirni saqlaydi. Eslab qolish: Foyda ol, hissa qo‘sh, sir saqla.
+
 ## 60-modda. To‘liq shirkat
 
 Ishtirokchilari o‘z o‘rtalarida tuzilgan shartnomaga muvofiq shirkat nomidan tadbirkorlik faoliyati bilan shug‘ullanadigan hamda uning majburiyatlari bo‘yicha o‘zlariga qarashli butun mol-mulk bilan javob beradigan shirkat to‘liq shirkat hisoblanadi.
@@ -154,6 +172,8 @@ Ishtirokchilari o‘z o‘rtalarida tuzilgan shartnomaga muvofiq shirkat nomidan
 Shaxs faqat bitta to‘liq shirkatning ishtirokchisi bo‘lishi mumkin.
 
 To‘liq shirkatning firma nomi uning barcha ishtirokchilarining nomlari (nomlanishi)ni, shuningdek “to‘liq shirkat” degan so‘zlarni, yoxud bir yoki bir necha ishtirokchining “va kompaniya” degan so‘zlar qo‘shilgan nomi (nomlanishi)ni, shuningdek “to‘liq shirkat” degan so‘zlarni o‘z ichiga olishi kerak.
+
+> Izoh (qonun matni emas): To‘liq shirkat ishtirokchilari shirkat qarziga butun mulki bilan javob beradi. Eslab qolish: 60 — hammasi butun mulki bilan.
 
 ## 61-modda. Kommandit shirkat
 
@@ -173,19 +193,21 @@ Agar kommandit shirkatning firma nomiga hissa qo‘shuvchining nomi kiritilgan b
 
 Kommandit shirkatga to‘liq shirkat haqidagi qoidalar qo‘llaniladi, agar bu hol ushbu Kodeksning qoidalariga zid bo‘lmasa.
 
+> Izoh (qonun matni emas): Kommandit shirkatda to‘liq sheriklar butun mulki bilan, hissa qo‘shuvchilar esa faqat hissasi doirasida javob beradi. Eslab qolish: 61 — aralash.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 50 | Yuridik shaxslarni qayta tashkil etishda huquqiy vorislik |  |
-| 51 | Topshirish hujjati va taqsimlash balansi |  |
-| 52 | Yuridik shaxs qayta tashkil etilganida kreditorlar huquqlarining kafolatlari |  |
-| 53 | Yuridik shaxsni tugatish | 39 tug‘iladi, 53 tugaydi |
-| 54 | Yuridik shaxsni tugatish to‘g‘risida qaror qabul qilgan shaxsning burchlari |  |
-| 55 | Yuridik shaxsni tugatish tartibi |  |
-| 56 | Kreditorlarning talablarini qanoatlantirish |  |
-| 57 | Yuridik shaxsning to‘lovga qobiliyatsizligi |  |
-| 58 | Xo‘jalik shirkatlari va jamiyatlari to‘g‘risidagi asosiy qoidalar |  |
-| 59 | Xo‘jalik shirkati yoki jamiyati ishtirokchilarining huquq va burchlari |  |
-| 60 | To‘liq shirkat |  |
-| 61 | Kommandit shirkat |  |
+| 50 | Yuridik shaxslarni qayta tashkil etishda huquqiy vorislik | 50 — voris |
+| 51 | Topshirish hujjati va taqsimlash balansi | 51 — qarz kimga o‘tdi |
+| 52 | Yuridik shaxs qayta tashkil etilganida kreditorlar huquqlarining kafolatlari | 52 — kreditor kafolati |
+| 53 | Yuridik shaxsni tugatish | 49 — o‘tadi, 53 — o‘tmaydi |
+| 54 | Yuridik shaxsni tugatish to‘g‘risida qaror qabul qilgan shaxsning burchlari | 54 — darhol xabar |
+| 55 | Yuridik shaxsni tugatish tartibi | 55 — 2 oy |
+| 56 | Kreditorlarning talablarini qanoatlantirish | Birinchi — ish haqi va aliment |
+| 57 | Yuridik shaxsning to‘lovga qobiliyatsizligi | 57 — bankrotlik |
+| 58 | Xo‘jalik shirkatlari va jamiyatlari to‘g‘risidagi asosiy qoidalar | 58 — umumiy qoida |
+| 59 | Xo‘jalik shirkati yoki jamiyati ishtirokchilarining huquq va burchlari | Foyda ol, hissa qo‘sh, sir saqla |
+| 60 | To‘liq shirkat | 60 — hammasi butun mulki bilan |
+| 61 | Kommandit shirkat | 61 — aralash |

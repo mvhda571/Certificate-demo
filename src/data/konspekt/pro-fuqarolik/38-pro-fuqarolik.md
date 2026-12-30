@@ -25,7 +25,7 @@ Taraflardan birining shartnomani buzishi ikkinchi tarafga u shartnoma tuzishda u
 
 Bir taraf shartnomani bajarishdan to‘la yoki qisman bosh tortib, qonun yoxud taraflarning kelishuvida bunga yo‘l qo‘yilsa, shartnoma tegishlicha bekor qilingan yoki o‘zgartirilgan hisoblanadi.
 
-> Izoh (qonun matni emas): Shartnomani o‘zgartirish va bekor qilish. Eslab qolish: 382 — tugatish.
+> Izoh (qonun matni emas): Shartnoma kelishib o‘zgartiriladi yoki bekor qilinadi. Bir tomon talabi bilan esa sud jiddiy buzilish yoki qonundagi boshqa hollarda bekor qiladi. Eslab qolish: 382 — kelishuv yoki sud.
 
 ## 383-modda. Vaziyat jiddiy o‘zgarishi munosabati bilan shartnomani o‘zgartirish va bekor qilish
 
@@ -47,11 +47,15 @@ Vaziyatning jiddiy o‘zgarishi oqibatida shartnoma bekor qilinganida sud har qa
 
 Vaziyatning jiddiy o‘zgarishi munosabati bilan shartnomaning o‘zgartirilishiga shartnomani bekor qilish ijtimoiy manfaatlarga zid bo‘lgan yoki taraflarga shartnomani sud tomonidan o‘zgartirilgan shartlar asosida bajarish uchun talab qilinadigan xarajatlardan ancha ortiq zarar keltiradigan favqulodda hollarda sud qarori bilan yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Vaziyat kutilmaganda jiddiy o‘zgarsa, shartnoma o‘zgartirilishi yoki bekor qilinishi mumkin. Eslab qolish: 383 — sharoit o‘zgardi.
+
 ## 384-modda. Shartnomani o‘zgartirish va bekor qilish tartibi
 
 Shartnoma qanday shaklda tuzilgan bo‘lsa, uni o‘zgartirish yoki bekor qilish to‘g‘risidagi kelishuv ham shunday shaklda tuziladi, basharti qonunchilikdan, shartnoma yoki ish muomalasi odatlaridan boshqacha tartib kelib chiqmasa.
 
 Bir taraf shartnomani o‘zgartirish yoki bekor qilish haqidagi taklifga ikkinchi tarafdan rad javobi olganidan keyingina yoki taklifda ko‘rsatilgan yoxud qonunda yoinki shartnomada belgilangan muddatda, bunday muddat bo‘lmaganida esa — **o‘ttiz kunlik** muddatda javob olmaganidan keyin, shartnomani o‘zgartirish yoki bekor qilish haqidagi talabni sudga taqdim etishi mumkin.
+
+> Izoh (qonun matni emas): O‘zgartirish shartnoma shaklida bo‘ladi. Sudga borishdan oldin ikkinchi tomonga taklif yuboriladi, javob muddati 30 kun. Eslab qolish: 384 — avval taklif, keyin sud.
 
 ## 385-modda. Shartnomani o‘zgartirish va bekor qilishning oqibatlari
 
@@ -65,11 +69,13 @@ Agar qonunda yoki taraflarning kelishuvida boshqacha tartib belgilab qo‘yilgan
 
 Agar shartnomani o‘zgartirish yoki bekor qilishga taraflardan birining shartnomani jiddiy buzishi asos bo‘lgan bo‘lsa, ikkinchi taraf shartnomani o‘zgartirish yoki bekor qilish tufayli yetkazilgan zararni to‘lashni talab qilishga **haqli**.
 
+> Izoh (qonun matni emas): Bekor bo‘lsa, majburiyat tugaydi. Oldin bajarilgani odatda qaytarilmaydi. Eslab qolish: 385 — oqibat.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 382 | Shartnomani o‘zgartirish va bekor qilish | 382 — tugatish |
-| 383 | Vaziyat jiddiy o‘zgarishi munosabati bilan shartnomani o‘zgartirish va bekor qilish |  |
-| 384 | Shartnomani o‘zgartirish va bekor qilish tartibi |  |
-| 385 | Shartnomani o‘zgartirish va bekor qilishning oqibatlari |  |
+| 382 | Shartnomani o‘zgartirish va bekor qilish asoslari | 382 — kelishuv yoki sud |
+| 383 | Vaziyat jiddiy o‘zgarishi munosabati bilan shartnomani o‘zgartirish va bekor qilish | 383 — sharoit o‘zgardi |
+| 384 | Shartnomani o‘zgartirish va bekor qilish tartibi | 384 — avval taklif, keyin sud |
+| 385 | Shartnomani o‘zgartirish va bekor qilishning oqibatlari | 385 — oqibat |

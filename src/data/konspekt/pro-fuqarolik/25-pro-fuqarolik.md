@@ -15,7 +15,7 @@ slug: "pro-fuqarolik-25"
 
 Mulkdor o‘z mol-mulkini boshqa shaxsning qonunsiz egaligidan talab qilib olishga **haqli** (vindikatsiya).
 
-> Izoh (qonun matni emas): Vindikatsiya: mulkni qaytarib olish. Eslab qolish: 228 — “qaytar”.
+> Izoh (qonun matni emas): Vindikatsiya: mulkdor mulkini boshqaning qonunsiz egaligidan qaytarib oladi. Eslab qolish: 228 — qaytar, 231 — xalaqit berma.
 
 ## 229-modda. Mol-mulkni insofli egallovchidan talab qilib olish
 
@@ -26,6 +26,8 @@ Agar mol-mulk sud qarorlarini ijro etish uchun belgilangan tartibda sotilgan bo�
 Agar mol-mulk uni boshqa shaxsga berish **huquqiga ega** bo‘lmagan shaxsdan haq to‘lamasdan olingan bo‘lsa, mulkdor mol-mulkni barcha hollarda ham talab qilib olishga **haqli**.
 
 Pul insofli egallovchidan talab qilib olinishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Haq to‘lab, insofli olgan odamdan mulk faqat yo‘qolgan, o‘g‘irlangan yoki egasining ixtiyorisiz chiqqan bo‘lsa olinadi. Tekin olingan bo‘lsa, har doim. Eslab qolish: O‘g‘irlangan bo‘lsa — qaytadi.
 
 ## 230-modda. Mol-mulk boshqa shaxsning qonunsiz egaligidan talab qilib olinganda daromadlar va xarajatlarni to‘lash
 
@@ -39,25 +41,33 @@ O‘z navbatida insofli egallovchi ham, insofsiz egallovchi ham mol-mulkdan qanc
 
 Basharti, ashyoni yaxshilaydigan narsalarni ashyoga shikast yetkazmasdan ajratib olish mumkin bo‘lsa, insofli egallovchi mazkur narsalarni o‘zida qoldirishga **haqli**. Agar bunday narsalarni ajratib olish mumkin bo‘lmasa, insofli egallovchi ashyoni yaxshilash uchun qilingan xarajatlarni talab qilib olish **huquqiga ega**, lekin bu xarajatlar ashyoga qo‘shilgan qiymatdan ko‘p bo‘lmasligi kerak.
 
+> Izoh (qonun matni emas): Insofsiz egallovchidan daromad ham olinadi. Egallovchi zarur xarajatini qaytarishni so‘raydi. Eslab qolish: 230 — daromad va xarajat.
+
 ## 231-modda. Mulkdorning huquqlarini egalik qilishdan mahrum etish bilan bog‘liq bo‘lmagan huquq- buzarliklardan himoya qilish (negator da’vo)
 
 Mulkdor o‘z huquqlarining har qanday buzilishini, garchi bu buzish egalik qilishdan mahrum etish bilan bog‘liq bo‘lmasa ham, bartaraf etishni talab qilishi mumkin (negator da’vo).
+
+> Izoh (qonun matni emas): Negator da’vo: mulk o‘zida, lekin foydalanishga xalaqit bo‘lsa, uni bartaraf etish talabi. Eslab qolish: 228 — qaytar, 231 — xalaqit berma.
 
 ## 232-modda. Mulkdor bo‘lmagan eganing huquqlarini himoya qilish
 
 Garchi mulkdor bo‘lmasa ham, lekin mol-mulkka meros qilib qoldiriladigan umrbod egalik, operativ boshqarish huquqi asosida yoki qonun yoxud shartnomada nazarda tutilgan boshqa asosga ko‘ra egalik qilayotgan shaxs ham ushbu Kodeksning 228 — 231-moddalarida nazarda tutilgan huquqlarga ega bo‘ladi. Bu shaxs o‘z egaligini mulkdordan ham himoya qilish **huquqiga ega**.
 
+> Izoh (qonun matni emas): Mulkdor bo‘lmagan qonuniy ega ham (masalan, ijarachi) shunday himoyalanadi. Eslab qolish: 232 — ijarachi ham.
+
 ## 233-modda. Mulk huquqining qonunga muvofiq bekor bo‘lish oqibatlari
 
 Mulk huquqini bekor qiladigan qonun qabul qilingan taqdirda, ushbu Qonunni qabul qilish natijasida mulkdorga yetkazilgan zarar, shu jumladan mol-mulkning qiymati davlat tomonidan to‘lanadi. Zararni to‘lash bilan bog‘liq nizolar sud tomonidan hal qilinadi.
+
+> Izoh (qonun matni emas): Qonun mulk huquqini bekor qilsa, davlat zararni to‘laydi. Eslab qolish: 233 — davlat to‘laydi.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 228 | Vindikatsiya: mulkni qaytarib olish | 228 — “qaytar” |
-| 229 | Mol-mulkni insofli egallovchidan talab qilib olish |  |
-| 230 | Mol-mulk boshqa shaxsning qonunsiz egaligidan talab qilib olinganda daromadlar va xarajatlarni to‘lash |  |
-| 231 | Mulkdorning huquqlarini egalik qilishdan mahrum etish bilan bog‘liq bo‘lmagan huquq- buzarliklardan himoya qilish (negator da’vo) |  |
-| 232 | Mulkdor bo‘lmagan eganing huquqlarini himoya qilish |  |
-| 233 | Mulk huquqining qonunga muvofiq bekor bo‘lish oqibatlari |  |
+| 228 | Mol-mulkni boshqa shaxsning qonunsiz egaligidan talab qilib olish (vindikatsiya) | 228 — qaytar, 231 — xalaqit berma |
+| 229 | Mol-mulkni insofli egallovchidan talab qilib olish | O‘g‘irlangan bo‘lsa — qaytadi |
+| 230 | Mol-mulk boshqa shaxsning qonunsiz egaligidan talab qilib olinganda daromadlar va xarajatlarni to‘lash | 230 — daromad va xarajat |
+| 231 | Mulkdorning huquqlarini egalik qilishdan mahrum etish bilan bog‘liq bo‘lmagan huquq- buzarliklardan himoya qilish (negator da’vo) | 228 — qaytar, 231 — xalaqit berma |
+| 232 | Mulkdor bo‘lmagan eganing huquqlarini himoya qilish | 232 — ijarachi ham |
+| 233 | Mulk huquqining qonunga muvofiq bekor bo‘lish oqibatlari | 233 — davlat to‘laydi |

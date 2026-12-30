@@ -37,7 +37,7 @@ Fuqarolik huquq va burchlari quyidagilardan vujudga keladi:
 
 Davlat ro‘yxatidan o‘tkazilishi shart bo‘lgan mol-mulkka bo‘lgan huquqlar, agar qonunda boshqacha tartib nazarda tutilgan bo‘lmasa, unga bo‘lgan tegishli huquqlar ro‘yxatdan o‘tkazilgan paytdan boshlab vujudga keladi.
 
-> Izoh (qonun matni emas): Huquq va burchlarning vujudga kelish asoslari. Eslab qolish: 8 — qayerdan paydo bo‘ladi.
+> Izoh (qonun matni emas): Huquq va burchlar shartnoma, qonun, davlat hujjati, sud qarori, zarar yetkazish va boshqalardan paydo bo‘ladi. Eslab qolish: 8 — qayerdan paydo bo‘ladi.
 
 ## 9-modda. Fuqarolik huquqlarini amalga oshirish
 
@@ -53,11 +53,15 @@ Fuqarolar va yuridik shaxslarning boshqa shaxsga zarar yetkazishga, boshqacha sh
 
 Ushbu moddaning uchinchi, to‘rtinchi va beshinchi qismlarida nazarda tutilgan talablarga rioya qilinmagan taqdirda, sud shaxsga qarashli huquqni himoya qilishni rad etishi mumkin.
 
+> Izoh (qonun matni emas): Har kim huquqidan o‘zi xohlagancha foydalanadi, lekin insofli bo‘lib, boshqaga zarar qilmaydi. Eslab qolish: Huquq — senda, insof — shart.
+
 ## 10-modda. Fuqarolik huquqlarini sud orqali himoya qilish
 
 Fuqarolik huquqlari protsessual qonunchilik yoki shartnomada belgilab qo‘yilganidek, ishlar qaysi sudga taalluqli bo‘lishiga qarab, sud, iqtisodiy sud yoki hakamlik sudi (bundan keyin — sud) tomonidan himoya qilinadi.
 
 Qonunda nazarda tutilgan hollardagina fuqarolik huquqlari ma’muriy tartibda himoya qilinadi. Ma’muriy tartibda qabul qilingan qaror ustidan sudga shikoyat qilish mumkin.
+
+> Izoh (qonun matni emas): Buzilgan huquqni sud himoya qiladi: sud, iqtisodiy sud yoki hakamlik sudi. Eslab qolish: 10 — sud, 13 — o‘zi himoya.
 
 ## 11-modda. Fuqarolik huquqlarini himoya qilish usullari
 
@@ -87,7 +91,7 @@ davlat organining yoki fuqarolarning o‘zini o‘zi boshqarish organining qonun
 
 Fuqarolik huquqlari qonunda nazarda tutilgan boshqacha usullar bilan ham himoya qilinishi mumkin.
 
-> Izoh (qonun matni emas): Himoya usullari. Eslab qolish: 11 — himoya qutisi.
+> Izoh (qonun matni emas): Himoya usullari: huquqni tan olish, avvalgi holatni tiklash, bitimni bekor qilish, zararni undirish va boshqalar. Eslab qolish: 11 — usullar ro‘yxati.
 
 ## 12-modda. Davlat organining yoki fuqarolarning o‘zini o‘zi boshqarish organining hujjatini haqiqiy emas deb topish
 
@@ -95,11 +99,15 @@ Davlat organining yoki fuqarolarning o‘zini o‘zi boshqarish organining qonun
 
 Sud hujjatni **haqiqiy emas** deb topgan taqdirda, buzilgan huquq ushbu Kodeksning 11-moddasida nazarda tutilgan usullarda himoya qilinishi kerak.
 
+> Izoh (qonun matni emas): Qonunga zid va huquqni buzadigan davlat organi hujjatini sud haqiqiy emas deb topadi. Eslab qolish: 12 — noqonuniy qaror kuchsiz.
+
 ## 13-modda. Fuqarolik huquqlarini shaxsning o‘zi himoya qilishi
 
 Fuqarolik huquqlarini shaxsning o‘zi himoya qilishiga yo‘l qo‘yiladi.
 
 Fuqarolik huquqlarini shaxsning o‘zi himoya qilish usullari huquqni buzishga mutanosib bo‘lishi hamda huquq buzilishining oldini olish uchun zarur harakatlar doirasidan chiqib ketmasligi kerak.
+
+> Izoh (qonun matni emas): Shaxs huquqini o‘zi ham himoya qilishi mumkin, lekin chora buzilishga mutanosib bo‘lishi kerak. Eslab qolish: 13 — o‘zi, me’yorida.
 
 ## 14-modda. Zararni qoplash
 
@@ -109,7 +117,7 @@ Zarar deganda, huquqi buzilgan shaxsning buzilgan huquqini tiklash uchun qilgan 
 
 Agar huquqni buzgan shaxs buning natijasida daromad olgan bo‘lsa, huquqi buzilgan shaxs boshqa zarar bilan bir qatorda boy berilgan foyda bunday daromaddan kam bo‘lmagan miqdorda to‘lanishini talab qilishga **haqli**.
 
-> Izoh (qonun matni emas): Zararni to‘la qoplash: haqiqiy zarar va boy berilgan foyda. Eslab qolish: Yo‘qotdim + ololmay qoldim.
+> Izoh (qonun matni emas): Zarar to‘liq qoplanadi: haqiqiy zarar va boy berilgan foyda. Eslab qolish: Yo‘qotgan + ololmagan.
 
 ## 15-modda. Davlat organlari va fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan yetkazilgan zararni to‘lash
 
@@ -119,15 +127,17 @@ Davlat organi yoki fuqarolarning o‘zini o‘zi boshqarish organi bekor qilinga
 
 Zarar qaysi davlat organlari, fuqarolarning o‘zini o‘zi boshqarish organlari mansabdor shaxslarining aybi bilan yetkazilgan bo‘lsa, sudning qarori bilan zararning o‘rnini qoplash ushbu organlar mansabdor shaxslarining zimmasiga yuklatilishi mumkin.
 
+> Izoh (qonun matni emas): Davlat organi yoki mansabdorning noqonuniy ishi yetkazgan zararni davlat yoki shu organ to‘laydi. Eslab qolish: 15 — davlat ham to‘laydi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 8 | Huquq va burchlarning vujudga kelish asoslari | 8 — qayerdan paydo bo‘ladi |
-| 9 | Fuqarolik huquqlarini amalga oshirish |  |
-| 10 | Fuqarolik huquqlarini sud orqali himoya qilish |  |
-| 11 | Himoya usullari | 11 — himoya qutisi |
-| 12 | Davlat organining yoki fuqarolarning o‘zini o‘zi boshqarish organining hujjatini haqiqiy emas deb topish |  |
-| 13 | Fuqarolik huquqlarini shaxsning o‘zi himoya qilishi |  |
-| 14 | Zararni to‘la qoplash: haqiqiy zarar va boy berilgan foyda | Yo‘qotdim + ololmay qoldim |
-| 15 | Davlat organlari va fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan yetkazilgan zararni to‘lash |  |
+| 8 | Fuqarolik huquq va burchlarining vujudga kelish asoslari | 8 — qayerdan paydo bo‘ladi |
+| 9 | Fuqarolik huquqlarini amalga oshirish | Huquq — senda, insof — shart |
+| 10 | Fuqarolik huquqlarini sud orqali himoya qilish | 10 — sud, 13 — o‘zi himoya |
+| 11 | Fuqarolik huquqlarini himoya qilish usullari | 11 — usullar ro‘yxati |
+| 12 | Davlat organining yoki fuqarolarning o‘zini o‘zi boshqarish organining hujjatini haqiqiy emas deb topish | 12 — noqonuniy qaror kuchsiz |
+| 13 | Fuqarolik huquqlarini shaxsning o‘zi himoya qilishi | 13 — o‘zi, me’yorida |
+| 14 | Zararni qoplash | Yo‘qotgan + ololmagan |
+| 15 | Davlat organlari va fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan yetkazilgan zararni to‘lash | 15 — davlat ham to‘laydi |

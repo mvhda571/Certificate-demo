@@ -15,7 +15,7 @@ slug: "pro-fuqarolik-17"
 
 Mulk huquqi shaxsning o‘ziga qarashli mol-mulkka o‘z xohishi bilan va o‘z manfaatlarini ko‘zlab egalik qilish, undan foydalanish va uni tasarruf etish, shuningdek o‘zining mulk huquqini, kim tomonidan bo‘lmasin, har qanday buzishni bartaraf etishni talab qilish huquqidan iboratdir. Mulk huquqi muddatsizdir.
 
-> Izoh (qonun matni emas): Mulk huquqi: egalik, foydalanish, tasarruf. Eslab qolish: E-F-T.
+> Izoh (qonun matni emas): Mulk huquqi — mulkka egalik qilish, foydalanish va tasarruf etish. Eslab qolish: E – F – T.
 
 ## 165-modda. Mulkdor bo‘lmagan shaxslarning ashyoviy huquqlarining mazmuni
 
@@ -33,6 +33,8 @@ Mol-mulkka egalik qilish huquqining boshqa shaxsga o‘tishi, agar qonunchilikda
 
 Mulkdor bo‘lmagan shaxsning ashyoviy huquqlarining buzilishi ushbu Kodeksning 232-moddasida nazarda tutilgan tartibda himoya qilinadi.
 
+> Izoh (qonun matni emas): Mulkdor bo‘lmaganlarda ham ashyoviy huquq bor: operativ boshqaruv, yerga umrbod egalik, servitut va boshqalar. Eslab qolish: 165 — egasi emas, huquqi bor.
+
 ## 166-modda. Mulkning daxlsizligi
 
 Mulk **daxlsizdir** va qonun bilan qo‘riqlanadi.
@@ -41,11 +43,13 @@ Mulkning daxlsizligi mulkdorga qarshi turgan barcha subyektlarning mulk huquqini
 
 Mulkdorning mol-mulkini olib qo‘yishga, shuningdek uning huquqlarini cheklashga faqat qonunda nazarda tutilgan hollardagina yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Mulk daxlsiz. Uni olish yoki cheklash faqat qonundagi hollarda. Eslab qolish: 166 — tegma.
+
 ## 167-modda. Mulk shakllari
 
 O‘zbekiston Respublikasida mulk xususiy mulk va ommaviy mulk shakllarida bo‘ladi.
 
-> Izoh (qonun matni emas): Mulk shakllari: xususiy va ommaviy. Eslab qolish: 2 shakl.
+> Izoh (qonun matni emas): Mulk ikki xil: xususiy va ommaviy. Eslab qolish: Xususiy – ommaviy.
 
 ## 168-modda. Mulk huquqining subyektlari
 
@@ -55,17 +59,25 @@ Mol-mulk mulk huquqi asosida bir shaxsga yoki ikki va undan ortiq shaxslarga qar
 
 Mol-mulk fuqaro, yuridik shaxs yoki davlatning mulki bo‘lishiga qarab mulk huquqini, mol-mulkka egalik qilish, undan foydalanish hamda uni tasarruf etish huquqini vujudga keltirish va bekor qilish xususiyatlari qonunchilik bilan belgilab qo‘yiladi.
 
+> Izoh (qonun matni emas): Mulkdor fuqaro, yuridik shaxs va davlat bo‘ladi. Eslab qolish: 168 — kim, 169 — nima.
+
 ## 169-modda. Mulk huquqining obyektlari
 
 Yer, yer osti boyliklari, suvlar, havo bo‘shlig‘i, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar, korxonalar, ashyolar, shu jumladan binolar, kvartiralar, inshootlar, asbob-uskunalar, xom ashyo va mahsulot, pul, qimmatli qog‘ozlar va boshqa mol-mulk, shuningdek intellektual mulk obyektlari mulk bo‘lishi mumkin.
+
+> Izoh (qonun matni emas): Yer, suv, bino, pul, qimmatli qog‘oz va boshqa mol-mulk mulk obyekti bo‘ladi. Eslab qolish: 168 — kim, 169 — nima.
 
 ## 170-modda. Yerga va boshqa tabiiy resurslarga bo‘lgan mulk huquqi va o‘zga ashyoviy huquqlar
 
 Yerga va boshqa tabiiy resurslarga bo‘lgan mulk huquqi va o‘zga ashyoviy huquqlar ushbu Kodeks hamda boshqa qonunlar bilan tartibga solinadi.
 
+> Izoh (qonun matni emas): Yer va tabiiy resurslarga bo‘lgan huquq Kodeks va boshqa qonunlar bilan tartibga solinadi. Eslab qolish: 170 — yer, 171 — uy.
+
 ## 171-modda. Uy-joyga bo‘lgan mulk huquqi va boshqa ashyoviy huquqlarni amalga oshirish xususiyatlari
 
 Uy-joyga bo‘lgan mulk huquqini amalga oshirish xususiyatlari va boshqa ashyoviy huquqlar qonunchilik bilan tartibga solinadi.
+
+> Izoh (qonun matni emas): Uy-joyga bo‘lgan huquq xususiyatlari uy-joy qonunchiligida. Eslab qolish: 170 — yer, 171 — uy.
 
 ## 172-modda. Mulk huquqini amalga oshirish shartlari
 
@@ -76,6 +88,8 @@ Qonun hujjatlarida nazarda tutilgan hollarda, shartlarda va doirada mulkdor bosh
 Mulkdor o‘zining ustunlik mavqeyini suiiste’mol qilishga, boshqa shaxslarning huquqlarini va qonun bilan qo‘riqlanadigan manfaatlarini kamsitadigan o‘zga harakatlarni qilishga **haqli emas**.
 
 Mulkdor o‘z huquqini amalga oshirganida fuqarolarning sog‘lig‘iga va atrof muhitga zarar yetkazishining oldini olish choralarini ko‘rishga majbur.
+
+> Izoh (qonun matni emas): Mulkdor o‘z huquqidan foydalanib, boshqalar huquqini buzmasligi kerak. Eslab qolish: Meniki, lekin zarar qilmayman.
 
 ## 173-modda. O‘zganing yer uchastkasidan cheklangan tarzda foydalanish (servitut) huquqi
 
@@ -89,17 +103,19 @@ Servitut belgilashni talab qilayotgan shaxs bilan o‘zga yer uchastkasining ega
 
 Uchastka meros qilib qoldiriladigan umrbod egalik qilish huquqi bilan berilgan yoki doimiy egalik qilish va foydalanish huquqi bilan berilgan shaxsning manfaatlari va talabi bo‘yicha ham ushbu moddaning birinchi, ikkinchi, uchinchi va to‘rtinchi qismlarida nazarda tutilgan shartlarda va tartibda servitut belgilanishi mumkin.
 
+> Izoh (qonun matni emas): Servitut — o‘zganing yeridan cheklangan foydalanish: o‘tish, quvur yoki elektr tarmog‘i o‘tkazish. Eslab qolish: 173 — qo‘shni yeridan yo‘l.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 164 | Mulk huquqi: egalik, foydalanish, tasarruf | E-F-T |
-| 165 | Mulkdor bo‘lmagan shaxslarning ashyoviy huquqlarining mazmuni |  |
-| 166 | Mulkning daxlsizligi |  |
-| 167 | Mulk shakllari: xususiy va ommaviy | 2 shakl |
-| 168 | Mulk huquqining subyektlari |  |
-| 169 | Mulk huquqining obyektlari |  |
-| 170 | Yerga va boshqa tabiiy resurslarga bo‘lgan mulk huquqi va o‘zga ashyoviy huquqlar |  |
-| 171 | Uy-joyga bo‘lgan mulk huquqi va boshqa ashyoviy huquqlarni amalga oshirish xususiyatlari |  |
-| 172 | Mulk huquqini amalga oshirish shartlari |  |
-| 173 | O‘zganing yer uchastkasidan cheklangan tarzda foydalanish (servitut) huquqi |  |
+| 164 | Mulk huquqi tushunchasi | E – F – T |
+| 165 | Mulkdor bo‘lmagan shaxslarning ashyoviy huquqlarining mazmuni | 165 — egasi emas, huquqi bor |
+| 166 | Mulkning daxlsizligi | 166 — tegma |
+| 167 | Mulk shakllari | Xususiy – ommaviy |
+| 168 | Mulk huquqining subyektlari | 168 — kim, 169 — nima |
+| 169 | Mulk huquqining obyektlari | 168 — kim, 169 — nima |
+| 170 | Yerga va boshqa tabiiy resurslarga bo‘lgan mulk huquqi va o‘zga ashyoviy huquqlar | 170 — yer, 171 — uy |
+| 171 | Uy-joyga bo‘lgan mulk huquqi va boshqa ashyoviy huquqlarni amalga oshirish xususiyatlari | 170 — yer, 171 — uy |
+| 172 | Mulk huquqini amalga oshirish shartlari | Meniki, lekin zarar qilmayman |
+| 173 | O‘zganing yer uchastkasidan cheklangan tarzda foydalanish (servitut) huquqi | 173 — qo‘shni yeridan yo‘l |

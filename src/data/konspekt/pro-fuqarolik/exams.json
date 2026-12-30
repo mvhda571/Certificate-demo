@@ -1,606 +1,606 @@
 {
  "midterm": [
   {
-   "q": "“Ishlab chiqarish kooperativlari” qaysi moddada belgilangan?",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Mulkni saqlash — egasining vazifasi”?",
    "o": [
-    "59-modda",
-    "69-modda",
-    "84-modda",
-    "57-modda"
+    "Yerga va boshqa tabiiy resurslarga bo‘lgan mulk huquqi va o‘zga ashyoviy huquqlar",
+    "Mol-mulkni saqlash vazifasi",
+    "Binolar, inshootlar va boshqa ko‘chmas mulkka servitut belgilash",
+    "Mulk huquqini amalga oshirish shartlari"
    ],
    "a": 1,
-   "e": "Fuqarolik kodeksi, 69-modda.",
-   "t": 7
+   "e": "Fuqarolik kodeksi, 174-modda. Mol-mulkni saqlash vazifasi.",
+   "t": 18
   },
   {
-   "q": "Fuqarolik kodeksining 81-moddasi nima haqida?",
+   "q": "Fuqarolik kodeksining 136-moddasi nima haqida?",
    "o": [
-    "Fuqarolik huquqlari obyektlarining turlari",
-    "Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi",
-    "Ashyolarning tasnifi",
-    "Pul (valyuta)"
-   ],
-   "a": 0,
-   "e": "81-modda: Fuqarolik huquqlari obyektlarining turlari.",
-   "t": 9
-  },
-  {
-   "q": "Fuqarolik kodeksining 8-moddasi nima haqida?",
-   "o": [
-    "Fuqarolik huquq va burchlarining vujudga kelish asoslari",
-    "Fuqarolik qonunchiligining asosiy negizlari",
-    "Fuqarolik qonunchiligi va xalqaro shartnomalar hamda bitimlar",
-    "Ismni himoya qilish"
-   ],
-   "a": 0,
-   "e": "8-modda: Fuqarolik huquq va burchlarining vujudga kelish asoslari.",
-   "t": 2
-  },
-  {
-   "q": "“Zararni qoplash” qaysi moddada belgilangan?",
-   "o": [
-    "15-modda",
-    "5-modda",
-    "12-modda",
-    "14-modda"
-   ],
-   "a": 3,
-   "e": "Fuqarolik kodeksi, 14-modda.",
-   "t": 2
-  },
-  {
-   "q": "“Fuqaroning yashash joyi” qaysi moddada belgilangan?",
-   "o": [
-    "33-modda",
-    "18-modda",
-    "21-modda",
-    "20-modda"
+    "Ishonchnomaning shakli",
+    "Ishonchnomaning muddati",
+    "Notarial tasdiqlangan ishonchnomalarga tenglashtirilgan ishonchnomalar",
+    "Vakillik"
    ],
    "a": 2,
-   "e": "Fuqarolik kodeksi, 21-modda.",
+   "e": "136-modda: Notarial tasdiqlangan ishonchnomalarga tenglashtirilgan ishonchnomalar.",
+   "t": 14
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “To‘liq muomala layoqati 18 yoshda boshlanadi. Undan oldin qonunan nikohdan o‘tgan bo‘lsa, nikoh vaqtidan”?",
+   "o": [
+    "Yakka tartibdagi tadbirkorning va yakka tartibdagi tadbirkor maqomini yo‘qotgan jismoniy shaxsning to‘lovga qobiliyatsizligi",
+    "Davlat organlari va fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan yetkazilgan zararni to‘lash",
+    "Fuqaroni muomalaga layoqatsiz deb topish",
+    "Fuqaroning muomala layoqati"
+   ],
+   "a": 3,
+   "e": "Fuqarolik kodeksi, 22-modda. Fuqaroning muomala layoqati.",
    "t": 3
   },
   {
-   "q": "“Vafot etgan deb e’lon qilingan fuqaro qaytib kelishining oqibatlari” qaysi moddada belgilangan?",
-   "o": [
-    "37-modda",
-    "33-modda",
-    "31-modda",
-    "41-modda"
-   ],
-   "a": 0,
-   "e": "Fuqarolik kodeksi, 37-modda.",
-   "t": 4
-  },
-  {
-   "q": "Fuqarolik kodeksining 167-moddasi nima haqida?",
-   "o": [
-    "Mulkning daxlsizligi",
-    "Mulk shakllari",
-    "Yer uchastkasiga bo‘lgan huquq boshqa shaxsga o‘tkazilganda servitutning saqlanishi",
-    "Da’vo muddati o‘tganidan keyin majburiyatni bajarish"
-   ],
-   "a": 1,
-   "e": "167-modda: Mulk shakllari.",
-   "t": 17
-  },
-  {
-   "q": "“Mulk huquqini amalga oshirish shartlari” qaysi moddada belgilangan?",
-   "o": [
-    "159-modda",
-    "172-modda",
-    "170-modda",
-    "161-modda"
-   ],
-   "a": 1,
-   "e": "Fuqarolik kodeksi, 172-modda.",
-   "t": 17
-  },
-  {
-   "q": "“Yuridik shaxslarning vujudga kelishi” qaysi moddada belgilangan?",
-   "o": [
-    "42-modda",
-    "34-modda",
-    "54-modda",
-    "45-modda"
-   ],
-   "a": 0,
-   "e": "Fuqarolik kodeksi, 42-modda.",
-   "t": 5
-  },
-  {
-   "q": "“Fuqarolik huquqlarini sud orqali himoya qilish” qaysi moddada belgilangan?",
+   "q": "“Fuqarolik qonunchiligining vaqt bo‘yicha amal qilishi” qaysi moddada belgilangan?",
    "o": [
     "10-modda",
-    "18-modda",
-    "16-modda",
-    "20-modda"
-   ],
-   "a": 0,
-   "e": "Fuqarolik kodeksi, 10-modda.",
-   "t": 2
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (139-modda): Ishonchnoma ko‘pi bilan _____ yil muddatga berilishi mumkin.",
-   "o": [
-    "besh",
-    "yigirma",
-    "uch",
-    "olti"
+    "17-modda",
+    "4-modda",
+    "5-modda"
    ],
    "a": 2,
-   "e": "Ishonchnoma ko‘pi bilan uch yil muddatga berilishi mumkin.",
-   "t": 14
-  },
-  {
-   "q": "“Da’vo muddatini qo‘llash” qaysi moddada belgilangan?",
-   "o": [
-    "153-modda",
-    "162-modda",
-    "161-modda",
-    "146-modda"
-   ],
-   "a": 0,
-   "e": "Fuqarolik kodeksi, 153-modda.",
-   "t": 16
-  },
-  {
-   "q": "“Muomalaga layoqatsiz shaxslar nomidan vakillik qilish” qaysi moddada belgilangan?",
-   "o": [
-    "134-modda",
-    "131-modda",
-    "120-modda",
-    "136-modda"
-   ],
-   "a": 1,
-   "e": "Fuqarolik kodeksi, 131-modda.",
-   "t": 14
-  },
-  {
-   "q": "“Fuqarolik qonunchiligini o‘xshashlik bo‘yicha qo‘llash” qaysi moddada belgilangan?",
-   "o": [
-    "5-modda",
-    "15-modda",
-    "16-modda",
-    "3-modda"
-   ],
-   "a": 0,
-   "e": "Fuqarolik kodeksi, 5-modda.",
+   "e": "Fuqarolik kodeksi, 4-modda.",
    "t": 1
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (29-modda): _____ yoshdan o‘n to‘rt yoshgacha bo‘lgan kichik yoshdagi bolalar quyidagilarni mustaqil ravishda amalga oshirishga haqlidirlar:",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Muassasa — mulkdor tuzib, moliyalashtiradigan notijorat tashkilot. Puli yetmasa, mulkdor javob beradi”?",
    "o": [
-    "yigirma besh",
-    "yigirma bir",
-    "olti",
-    "o‘ttiz besh"
-   ],
-   "a": 2,
-   "e": "Olti yoshdan o‘n to‘rt yoshgacha bo‘lgan kichik yoshdagi bolalar quyidagilarni mustaqil ravishda amalga oshirishga haqlidirlar:",
-   "t": 4
-  },
-  {
-   "q": "Fuqarolik kodeksining 40-moddasi nima haqida?",
-   "o": [
-    "Yuridik shaxs tushunchasi",
-    "Yuridik shaxsni qayta tashkil etish",
-    "Yuridik shaxsni tugatish",
-    "Yuridik shaxslarning turlari"
-   ],
-   "a": 3,
-   "e": "40-modda: Yuridik shaxslarning turlari.",
-   "t": 5
-  },
-  {
-   "q": "Fuqarolik kodeksining 173⁴-moddasi nima haqida?",
-   "o": [
-    "Operativ boshqarish huquqi",
-    "Servitut belgilangan yer uchastkasida muhandislik-kommunikatsiya tarmoqlari obyektlarini saqlash",
-    "Mulk huquqi tushunchasi",
-    "Servitut shartlari"
-   ],
-   "a": 1,
-   "e": "173⁴-modda: Servitut belgilangan yer uchastkasida muhandislik-kommunikatsiya tarmoqlari obyektlarini saqlash.",
-   "t": 18
-  },
-  {
-   "q": "Fuqarolik kodeksining 173-moddasi nima haqida?",
-   "o": [
-    "Binolar, inshootlar va boshqa ko‘chmas mulkka servitut belgilash",
-    "Mulk huquqining obyektlari",
-    "O‘zganing yer uchastkasidan cheklangan tarzda foydalanish (servitut) huquqi",
-    "Yerga va boshqa tabiiy resurslarga bo‘lgan mulk huquqi va o‘zga ashyoviy huquqlar"
-   ],
-   "a": 2,
-   "e": "173-modda: O‘zganing yer uchastkasidan cheklangan tarzda foydalanish (servitut) huquqi.",
-   "t": 17
-  },
-  {
-   "q": "Fuqarolik kodeksining 175-moddasi nima haqida?",
-   "o": [
-    "Hamma yig‘ib olishi mumkin bo‘lgan ashyolarni mulkka aylantirish",
-    "Uy-joyga bo‘lgan mulk huquqi va boshqa ashyoviy huquqlarni amalga oshirish xususiyatlari",
-    "Mol-mulkning tasodifan nobud bo‘lish yoki buzilish xavfi",
-    "Mulk huquqining vujudga kelish asoslari"
-   ],
-   "a": 2,
-   "e": "175-modda: Mol-mulkning tasodifan nobud bo‘lish yoki buzilish xavfi.",
-   "t": 18
-  },
-  {
-   "q": "“Hayvonlar” qaysi moddada belgilangan?",
-   "o": [
-    "88-modda",
-    "93-modda",
-    "87-modda",
-    "84-modda"
-   ],
-   "a": 1,
-   "e": "Fuqarolik kodeksi, 93-modda.",
-   "t": 10
-  }
- ],
- "final": [
-  {
-   "q": "Fuqarolik kodeksining 248-moddasi nima haqida?",
-   "o": [
-    "Majburiyatni bajarishni uchinchi shaxs zimmasiga yuklash",
-    "Pul majburiyatlarining valyutasi",
-    "Majburiyatning kelishilgan va maqbul usulda bajarilishi",
-    "Pul majburiyati bo‘yicha talablarni qondirish navbati"
-   ],
-   "a": 3,
-   "e": "248-modda: Pul majburiyati bo‘yicha talablarni qondirish navbati.",
-   "t": 28
-  },
-  {
-   "q": "“Fuqaroning ta’minoti uchun to‘lanadigan summani ko‘paytirish” qaysi moddada belgilangan?",
-   "o": [
-    "235-modda",
-    "245-modda",
-    "256-modda",
-    "247-modda"
-   ],
-   "a": 3,
-   "e": "Fuqarolik kodeksi, 247-modda.",
-   "t": 27
-  },
-  {
-   "q": "Fuqarolik kodeksining 123-moddasi nima haqida?",
-   "o": [
-    "Tijorat vakilligi",
-    "Aldash, zo‘rlik, qo‘rqitish, bir taraf vakilining ikkinchi taraf bilan yomon niyatda kelishishi yoki og‘ir holatlar yuz berishi ta’sirida tuzilgan bitimning haqiqiy emasligi",
-    "O‘z harakatlarining ahamiyatini tushuna olmaydigan yoki ularni boshqara olmaydigan fuqaro tomonidan tuzilgan bitimning haqiqiy emasligi",
-    "Qalbaki va ko‘zbo‘yamachilik uchun tuzilgan bitimning haqiqiy emasligi"
-   ],
-   "a": 1,
-   "e": "123-modda: Aldash, zo‘rlik, qo‘rqitish, bir taraf vakilining ikkinchi taraf bilan yomon niyatda kelishishi yoki og‘ir holatlar yuz berishi ta’sirida tuzilgan bitimning haqiqiy emasligi.",
-   "t": 13
-  },
-  {
-   "q": "“Majburiyat tushunchasi va uning vujudga kelish asoslari” qaysi moddada belgilangan?",
-   "o": [
-    "226-modda",
-    "239-modda",
-    "234-modda",
-    "245-modda"
-   ],
-   "a": 2,
-   "e": "Fuqarolik kodeksi, 234-modda.",
-   "t": 26
-  },
-  {
-   "q": "Fuqarolik kodeksining 275-moddasi nima haqida?",
-   "o": [
-    "Garovga qo‘yilgan mol-mulk yo‘qolishi yoki shikastlanishining oqibatlari",
-    "Garov bilan ta’minlanadigan talab",
-    "Garovga oluvchining garov narsasiga bo‘lgan o‘z huquqlarini himoya qilishi",
-    "Muomaladagi tovarlar garovi"
-   ],
-   "a": 0,
-   "e": "275-modda: Garovga qo‘yilgan mol-mulk yo‘qolishi yoki shikastlanishining oqibatlari.",
-   "t": 30
-  },
-  {
-   "q": "“Qarzdorning zararni to‘lash majburiyati” qaysi moddada belgilangan?",
-   "o": [
-    "335-modda",
-    "324-modda",
-    "325-modda",
-    "337-modda"
-   ],
-   "a": 1,
-   "e": "Fuqarolik kodeksi, 324-modda.",
-   "t": 34
-  },
-  {
-   "q": "“Undiruvni garovga qo‘yilgan mol-mulkka qaratish tartibi” qaysi moddada belgilangan?",
-   "o": [
-    "287-modda",
-    "284-modda",
-    "281-modda",
-    "280-modda"
-   ],
-   "a": 3,
-   "e": "Fuqarolik kodeksi, 280-modda.",
-   "t": 30
-  },
-  {
-   "q": "Fuqarolik kodeksining 272-moddasi nima haqida?",
-   "o": [
-    "Garovga qo‘yilgan mol-mulkning garovga oluvchiga berilishi va berilmasligi",
-    "Garovga oluvchining huquqlari joriy qilinadigan mol-mulk",
-    "Kreditorlarning talablarini qarzdorning majburiyatlar bajarilishining ta’minoti sifatida berilgan mol-mulki yoki yer uchastkasini ijaraga olish huquqi hisobidan qanoatlantirish",
-    "Garov narsasidan foydalanish va uni tasarruf etish"
-   ],
-   "a": 1,
-   "e": "272-modda: Garovga oluvchining huquqlari joriy qilinadigan mol-mulk.",
-   "t": 30
-  },
-  {
-   "q": "Fuqarolik kodeksining 330-moddasi nima haqida?",
-   "o": [
-    "Voz kechish haqi",
-    "Talabdan boshqa shaxs foydasiga voz kechish shakli",
-    "Javobgarlik va majburiyatni asl holida bajarish",
-    "Ijroning kechiktirib yuborilganligi uchun kreditorni javobgarlikdan ozod qilish"
-   ],
-   "a": 2,
-   "e": "330-modda: Javobgarlik va majburiyatni asl holida bajarish.",
-   "t": 34
-  },
-  {
-   "q": "Fuqarolik kodeksining 241-moddasi nima haqida?",
-   "o": [
-    "Muqobil majburiyatni bajarish",
-    "Majburiyatning kelishilgan va maqbul usulda bajarilishi",
-    "Majburiyatni bajarishni uchinchi shaxs zimmasiga yuklash",
-    "Umumiy qoidalar"
-   ],
-   "a": 2,
-   "e": "241-modda: Majburiyatni bajarishni uchinchi shaxs zimmasiga yuklash.",
-   "t": 27
-  },
-  {
-   "q": "Fuqarolik kodeksining 226-moddasi nima haqida?",
-   "o": [
-    "Ulushli mulkdagi mol-mulkni taqsimlash va undan ulush ajratish",
-    "Undiruvni umumiy mol-mulkdagi ulushga qaratish",
-    "Mulkdorning huquqlarini egalik qilishdan mahrum etish bilan bog‘liq bo‘lmagan huquq- buzarliklardan himoya qilish (negator da’vo)",
-    "Birgalikdagi mulk bo‘lgan mol-mulkni taqsimlash va undan ulush ajratish"
-   ],
-   "a": 3,
-   "e": "226-modda: Birgalikdagi mulk bo‘lgan mol-mulkni taqsimlash va undan ulush ajratish.",
-   "t": 24
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (33-modda): Agar fuqaroning qayerdaligi haqida uning yashash joyida _____ yil davomida ma’lumotlar bo‘lmasa, manfaatdor shaxslarning arizasiga muvofiq sud bu fuqaroni bedarak yo‘qolgan deb topishi mumkin.",
-   "o": [
-    "o‘n besh",
-    "o‘ttiz",
-    "uch",
-    "bir"
-   ],
-   "a": 3,
-   "e": "Agar fuqaroning qayerdaligi haqida uning yashash joyida bir yil davomida ma’lumotlar bo‘lmasa, manfaatdor shaxslarning arizasiga muvofiq sud bu fuqaroni bedarak yo‘qolgan deb topishi mumkin.",
-   "t": 4
-  },
-  {
-   "q": "Fuqarolik kodeksining 338-moddasi nima haqida?",
-   "o": [
-    "Subsidiar javobgarlik",
-    "Majburiyatning davlat organi hujjati asosida bekor bo‘lishi",
-    "Kreditorning ijroni kechiktirib yuborish oqibatlari",
-    "Ijroning qarzdor va kreditor tomonidan kechiktirib yuborilishi"
-   ],
-   "a": 2,
-   "e": "338-modda: Kreditorning ijroni kechiktirib yuborish oqibatlari.",
-   "t": 34
-  },
-  {
-   "q": "Fuqarolik kodeksining 88-moddasi nima haqida?",
-   "o": [
-    "Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi",
-    "Fuqarolik huquqlari obyektlarining muomalada bo‘lishi",
-    "Bo‘linadigan va bo‘linmaydigan ashyolar",
-    "Murakkab ashyolar"
-   ],
-   "a": 2,
-   "e": "88-modda: Bo‘linadigan va bo‘linmaydigan ashyolar.",
-   "t": 10
-  },
-  {
-   "q": "“Mol-mulkni insofli egallovchidan talab qilib olish” qaysi moddada belgilangan?",
-   "o": [
-    "235-modda",
-    "230-modda",
-    "229-modda",
-    "226-modda"
-   ],
-   "a": 2,
-   "e": "Fuqarolik kodeksi, 229-modda.",
-   "t": 25
-  },
-  {
-   "q": "Fuqarolik kodeksining 79-moddasi nima haqida?",
-   "o": [
-    "Fuqarolarning o‘zini o‘zi boshqarish organlari",
-    "Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi",
-    "Yuridik shaxslar birlashmalari",
-    "Davlat va yuridik shaxslar javobgarligining farqlab qo‘yilishi"
-   ],
-   "a": 1,
-   "e": "79-modda: Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi.",
-   "t": 8
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (281-modda): Takroriy kimoshdi savdosi amalga oshmagan deb e’lon qilinganda garovga oluvchi garov narsasini realizatsiya qilinmagan garov narsasini takroriy kimoshdi savdosidagi boshlang‘ich sotish narxidan ko‘pi bilan _____ foiz kamroq summada baholab, o‘zida olib qolishga haqli.",
-   "o": [
-    "o‘n",
-    "yetmish",
-    "yigirma besh",
-    "ellik"
-   ],
-   "a": 2,
-   "e": "Takroriy kimoshdi savdosi amalga oshmagan deb e’lon qilinganda garovga oluvchi garov narsasini realizatsiya qilinmagan garov narsasini takroriy kimoshdi savdosidagi boshlang‘ich sotish narxidan ko‘pi bilan yigirma besh foiz kamroq summada baholab, o‘zida olib qolishga haqli.",
-   "t": 30
-  },
-  {
-   "q": "Fuqarolik kodeksining 89-moddasi nima haqida?",
-   "o": [
+    "Ashyolarning tasnifi",
     "Fuqarolik huquqlari obyektlarining turlari",
-    "Iste’mol qilinadigan va iste’mol qilinmaydigan ashyolar",
-    "Valyuta qimmatliklari",
-    "Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi"
-   ],
-   "a": 1,
-   "e": "89-modda: Iste’mol qilinadigan va iste’mol qilinmaydigan ashyolar.",
-   "t": 10
-  },
-  {
-   "q": "“Mulkdor bo‘lmagan eganing huquqlarini himoya qilish” qaysi moddada belgilangan?",
-   "o": [
-    "242-modda",
-    "243-modda",
-    "232-modda",
-    "241-modda"
+    "Muassasalar",
+    "Shu’ba xo‘jalik jamiyati"
    ],
    "a": 2,
-   "e": "Fuqarolik kodeksi, 232-modda.",
-   "t": 25
+   "e": "Fuqarolik kodeksi, 76-modda. Muassasalar.",
+   "t": 7
   },
   {
-   "q": "Fuqarolik kodeksining 101-moddasi nima haqida?",
+   "q": "Fuqarolik kodeksining 119-moddasi nima haqida?",
    "o": [
-    "Hosil va daromadlarga bo‘lgan huquq",
-    "Asosiy va mansub ashyolar",
-    "Bitimlar tushunchasi",
-    "Shaxsiy nomulkiy huquqlar va boshqa nomoddiy ne’matlar"
+    "Bitimning qonun talab qiladigan shakliga rioya etmaslik",
+    "Bitimning yozma shakli",
+    "Muomalaga layoqatsiz deb topilgan fuqaro tomonidan tuzilgan bitimning haqiqiy emasligi",
+    "Qonunchilikning talablariga muvofiq bo‘lmagan bitimning haqiqiy emasligi"
    ],
    "a": 2,
-   "e": "101-modda: Bitimlar tushunchasi.",
-   "t": 12
-  },
-  {
-   "q": "“Mol-mulkni olib qo‘yish chog‘ida uning qiymatini aniqlash va zararlarni undirib olish huquqi” qaysi moddada belgilangan?",
-   "o": [
-    "216-modda",
-    "196-modda",
-    "210-modda",
-    "205-modda"
-   ],
-   "a": 3,
-   "e": "Fuqarolik kodeksi, 205-modda.",
-   "t": 21
-  },
-  {
-   "q": "“Yuridik shaxsning ta’sis hujjatlari” qaysi moddada belgilangan?",
-   "o": [
-    "56-modda",
-    "31-modda",
-    "43-modda",
-    "44-modda"
-   ],
-   "a": 2,
-   "e": "Fuqarolik kodeksi, 43-modda.",
-   "t": 5
-  },
-  {
-   "q": "Fuqarolik kodeksining 360-moddasi nima haqida?",
-   "o": [
-    "Ofertaning chaqirib olinmasligi",
-    "Dastlabki shartnoma",
-    "Qo‘shilish shartnomasi",
-    "Ofertaga taklif etish. Ommaviy oferta"
-   ],
-   "a": 2,
-   "e": "360-modda: Qo‘shilish shartnomasi.",
-   "t": 36
+   "e": "119-modda: Muomalaga layoqatsiz deb topilgan fuqaro tomonidan tuzilgan bitimning haqiqiy emasligi.",
+   "t": 13
   },
   {
    "q": "Fuqarolik kodeksining 115-moddasi nima haqida?",
    "o": [
-    "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmagan shaxs tomonidan tuzilgan bitimning haqiqiy emasligi",
-    "Muomala layoqati cheklangan fuqaro tomonidan tuzilgan bitimning haqiqiy emasligi",
+    "Bitimlar haqiqiy emasligining oqibatlari to‘g‘risidagi umumiy qoidalar",
+    "Muomalaga layoqatsiz deb topilgan fuqaro tomonidan tuzilgan bitimning haqiqiy emasligi",
     "Bitimning qonun talab qiladigan shakliga rioya etmaslik",
-    "Qonunchilikning talablariga muvofiq bo‘lmagan bitimning haqiqiy emasligi"
+    "Bitimning oddiy yozma shakliga rioya qilmaslik oqibatlari"
    ],
    "a": 2,
    "e": "115-modda: Bitimning qonun talab qiladigan shakliga rioya etmaslik.",
    "t": 13
   },
   {
-   "q": "“Uy-joyga bo‘lgan mulk huquqi va boshqa ashyoviy huquqlarni amalga oshirish xususiyatlari” qaysi moddada belgilangan?",
+   "q": "Bo‘sh joyni to‘ldiring (29-modda): _____ yoshga to‘lmagan voyaga yetmaganlar (kichik yoshdagi bolalar) uchun bitimlarni, ushbu moddaning ikkinchi qismida ko‘rsatilganlardan tashqari, ularning nomidan faqat ota-onasi, farzandlikka oluvchilari yoki vasiylari tuzishi mumkin.",
    "o": [
-    "175-modda",
-    "173⁵-modda",
-    "162-modda",
-    "171-modda"
+    "yigirma bir",
+    "o‘n olti",
+    "o‘n to‘rt",
+    "yigirma besh"
    ],
-   "a": 3,
-   "e": "Fuqarolik kodeksi, 171-modda.",
-   "t": 17
+   "a": 2,
+   "e": "O‘n to‘rt yoshga to‘lmagan voyaga yetmaganlar (kichik yoshdagi bolalar) uchun bitimlarni, ushbu moddaning ikkinchi qismida ko‘rsatilganlardan tashqari, ularning nomidan faqat ota-onasi, farzandlikka oluvchilari yoki vasiylari tuzishi mumkin.",
+   "t": 4
   },
   {
-   "q": "Fuqarolik kodeksining 96-moddasi nima haqida?",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Notarial bitimni notarius tasdiqlaydi. Qonunda yoki taraflar kelishuvida ko‘rsatilgan holda majburiy”?",
    "o": [
-    "Xizmat va tijorat siri",
-    "Qimmatli qog‘ozlar",
-    "Xususiy va turga xos alomatlari bilan belgilanadigan ashyolar",
-    "Ashyolarning tasnifi"
+    "Bitimning oddiy yozma shakliga rioya qilmaslik oqibatlari",
+    "Nizoli va o‘z-o‘zidan haqiqiy bo‘lmagan bitimlar",
+    "Bitimlarni notarial tasdiqlash",
+    "Bitimning yozma shakli"
    ],
-   "a": 1,
-   "e": "96-modda: Qimmatli qog‘ozlar.",
-   "t": 10
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 110-modda. Bitimlarni notarial tasdiqlash.",
+   "t": 12
   },
   {
-   "q": "“Fuqarolik qonunchiligi hujjatlari” qaysi moddada belgilangan?",
+   "q": "Fuqarolik kodeksining 145-moddasi nima haqida?",
    "o": [
-    "8-modda",
-    "14-modda",
-    "1-modda",
-    "3-modda"
+    "Yuridik shaxsning ishonchnomasi",
+    "Vakolatsiz vakillik",
+    "Muddat belgilash",
+    "Ishonchnomani qaytarish majburiyati"
    ],
-   "a": 3,
-   "e": "Fuqarolik kodeksi, 3-modda.",
+   "a": 2,
+   "e": "145-modda: Muddat belgilash.",
+   "t": 15
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (68-modda): Xo‘jalik jamiyatida ishtirok etuvchi boshqa jamiyat xo‘jalik jamiyatiga qarashli ovoz beradigan aksiyalarning (ulushning) _____ foizidan ko‘prog‘iga ega bo‘lsa, bunday xo‘jalik jamiyati qaram jamiyat deb hisoblanadi.",
+   "o": [
+    "o‘n",
+    "ellik",
+    "yigirma",
+    "yetmish"
+   ],
+   "a": 2,
+   "e": "Xo‘jalik jamiyatida ishtirok etuvchi boshqa jamiyat xo‘jalik jamiyatiga qarashli ovoz beradigan aksiyalarning (ulushning) yigirma foizidan ko‘prog‘iga ega bo‘lsa, bunday xo‘jalik jamiyati qaram jamiyat deb hisoblanadi.",
+   "t": 7
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Muddat sana, vaqt davri yoki albatta yuz beradigan voqea bilan belgilanadi”?",
+   "o": [
+    "Maxsus da’vo muddatlari",
+    "Ishonchnomaning bekor bo‘lganligi haqida shaxslarga xabar berish",
+    "Muddat belgilash",
+    "Ishonchnoma"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 145-modda. Muddat belgilash.",
+   "t": 15
+  },
+  {
+   "q": "Fuqarolik kodeksining 24-moddasi nima haqida?",
+   "o": [
+    "Jismoniy shaxsning to‘lovga qobiliyatsizligi",
+    "Fuqaroning muomala layoqatini cheklash",
+    "Fuqaroning tadbirkorlik faoliyati",
+    "Fuqarolar huquq layoqatining mazmuni"
+   ],
+   "a": 2,
+   "e": "24-modda: Fuqaroning tadbirkorlik faoliyati.",
+   "t": 3
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Fuqarolik huquqining asosi: hamma teng, mulk daxlsiz, shartnoma erkin, xususiy ishga aralashilmaydi, buzilgan huquq tiklanadi”?",
+   "o": [
+    "Fuqarolik qonunchiligining vaqt bo‘yicha amal qilishi",
+    "Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar",
+    "Fuqarolik qonunchiligining asosiy negizlari",
+    "Fuqarolik huquqlarini amalga oshirish"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 1-modda. Fuqarolik qonunchiligining asosiy negizlari.",
    "t": 1
   },
   {
-   "q": "“Qarzni depozitga qo‘yish yo‘li bilan majburiyatni bajarish” qaysi moddada belgilangan?",
+   "q": "“Shaxsiy nomulkiy huquqlar va boshqa nomoddiy ne’matlar” qaysi moddada belgilangan?",
    "o": [
-    "249-modda",
-    "248-modda",
-    "239-modda",
-    "253-modda"
+    "92-modda",
+    "107-modda",
+    "89-modda",
+    "99-modda"
    ],
-   "a": 0,
-   "e": "Fuqarolik kodeksi, 249-modda.",
-   "t": 28
+   "a": 3,
+   "e": "Fuqarolik kodeksi, 99-modda.",
+   "t": 11
   },
   {
-   "q": "Fuqarolik kodeksining 180-moddasi nima haqida?",
+   "q": "Fuqarolik kodeksining 45-moddasi nima haqida?",
    "o": [
-    "Yer uchastkasiga bo‘lgan huquq boshqa shaxsga o‘tkazilganda servitutning saqlanishi",
-    "Muassasa mol-mulkini tasarruf etish",
-    "Mol-mulkning tasodifan nobud bo‘lish yoki buzilish xavfi",
-    "Servitut uchun haq to‘lash"
+    "Fuqaroni vafot etgan deb e’lon qilish",
+    "Yuridik shaxsning organlari",
+    "Yuridik shaxsni tugatish tartibi",
+    "Fuqaroni bedarak yo‘qolgan deb topish haqidagi qarorning bekor qilinishi"
    ],
    "a": 1,
-   "e": "180-modda: Muassasa mol-mulkini tasarruf etish.",
+   "e": "45-modda: Yuridik shaxsning organlari.",
+   "t": 5
+  },
+  {
+   "q": "“Fuqaroning huquq layoqati va muomala layoqatini cheklashga yo‘l qo‘yilmasligi” qaysi moddada belgilangan?",
+   "o": [
+    "24-modda",
+    "30-modda",
+    "23-modda",
+    "32-modda"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 23-modda.",
+   "t": 3
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (163-modda): Da’vo muddati o‘tganidan keyin qo‘zg‘atilgan talablar da’vo qo‘zg‘atilishidan oldingi ko‘pi bilan _____ yil bo‘yicha qondiriladi;",
+   "o": [
+    "olti",
+    "o‘n besh",
+    "yigirma",
+    "uch"
+   ],
+   "a": 3,
+   "e": "Da’vo muddati o‘tganidan keyin qo‘zg‘atilgan talablar da’vo qo‘zg‘atilishidan oldingi ko‘pi bilan uch yil bo‘yicha qondiriladi;",
+   "t": 16
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Davlat fuqarolik munosabatlarida boshqalar bilan teng qatnashadi”?",
+   "o": [
+    "Mol-mulkning turlari",
+    "Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi",
+    "Shu’ba xo‘jalik jamiyati",
+    "Davlat va yuridik shaxslar javobgarligining farqlab qo‘yilishi"
+   ],
+   "a": 1,
+   "e": "Fuqarolik kodeksi, 79-modda. Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi.",
+   "t": 8
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Qonunga zid va huquqni buzadigan davlat organi hujjatini sud haqiqiy emas deb topadi”?",
+   "o": [
+    "Fuqarolik huquqlarini himoya qilish usullari",
+    "Fuqarolik qonunchiligini o‘xshashlik bo‘yicha qo‘llash",
+    "Davlat organining yoki fuqarolarning o‘zini o‘zi boshqarish organining hujjatini haqiqiy emas deb topish",
+    "Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 12-modda. Davlat organining yoki fuqarolarning o‘zini o‘zi boshqarish organining hujjatini haqiqiy emas deb topish.",
+   "t": 2
+  }
+ ],
+ "final": [
+  {
+   "q": "Fuqarolik kodeksining 159-moddasi nima haqida?",
+   "o": [
+    "Yerga va boshqa tabiiy resurslarga bo‘lgan mulk huquqi va o‘zga ashyoviy huquqlar",
+    "Mulk huquqini amalga oshirish shartlari",
+    "Da’vo muddatini tiklash",
+    "Da’vo ko‘rilmasdan qoldirilgan taqdirda da’vo muddatining o‘tishi"
+   ],
+   "a": 2,
+   "e": "159-modda: Da’vo muddatini tiklash.",
+   "t": 16
+  },
+  {
+   "q": "“Majburiyatni muddatidan ilgari bajarish” qaysi moddada belgilangan?",
+   "o": [
+    "247-modda",
+    "243-modda",
+    "246-modda",
+    "253-modda"
+   ],
+   "a": 1,
+   "e": "Fuqarolik kodeksi, 243-modda.",
+   "t": 27
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Davlat muassasasi biriktirilgan mulkni maqsad, topshiriq va vazifa doirasida ishlatadi (operativ boshqaruv)”?",
+   "o": [
+    "Mol-mulkni saqlash vazifasi",
+    "Hamma yig‘ib olishi mumkin bo‘lgan ashyolarni mulkka aylantirish",
+    "Moddiy madaniy meros obyektlarini xo‘jasizlarcha saqlash",
+    "Operativ boshqarish huquqi"
+   ],
+   "a": 3,
+   "e": "Fuqarolik kodeksi, 178-modda. Operativ boshqarish huquqi.",
    "t": 19
   },
   {
-   "q": "Fuqarolik kodeksining 299-moddasi nima haqida?",
+   "q": "“Da’vo muddatlarini o‘zgartirish to‘g‘risidagi bitimning haqiqiy sanalmasligi” qaysi moddada belgilangan?",
    "o": [
-    "Majburiyatni bajargan kafilning huquqlari",
-    "Garov to‘g‘risidagi shartnoma bo‘yicha huquqlardan boshqa shaxs foydasiga voz kechish",
-    "Kafilga nisbatan da’vo qo‘zg‘atilgan taqdirda uning huquq va burchlari",
-    "Kafolat tushunchasi"
+    "140-modda",
+    "143-modda",
+    "151-modda",
+    "152-modda"
    ],
    "a": 3,
-   "e": "299-modda: Kafolat tushunchasi.",
+   "e": "Fuqarolik kodeksi, 152-modda.",
+   "t": 16
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Vakolati cheklangan shaxs chegaradan chiqsa, ikkinchi taraf buni bilganida bitim bekor qilinishi mumkin”?",
+   "o": [
+    "Bitim tuzish vakolatlarini cheklash oqibatlari",
+    "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmagan shaxs tomonidan tuzilgan bitimning haqiqiy emasligi",
+    "O‘n to‘rt yoshga to‘lmagan shaxs tomonidan tuzilgan bitimning haqiqiy emasligi",
+    "Yuridik shaxs huquqiy layoqatidan tashqariga chiqadigan bitimning haqiqiy emasligi"
+   ],
+   "a": 0,
+   "e": "Fuqarolik kodeksi, 126-modda. Bitim tuzish vakolatlarini cheklash oqibatlari.",
+   "t": 13
+  },
+  {
+   "q": "“Majburiyat bajarilganligini tasdiqlash haqidagi talabni bajarmaslik oqibatlari” qaysi moddada belgilangan?",
+   "o": [
+    "256-modda",
+    "253-modda",
+    "257-modda",
+    "258-modda"
+   ],
+   "a": 3,
+   "e": "Fuqarolik kodeksi, 258-modda.",
+   "t": 28
+  },
+  {
+   "q": "Fuqarolik kodeksining 188-moddasi nima haqida?",
+   "o": [
+    "Operativ boshqarish huquqi",
+    "Xazina",
+    "Yer uchastkalariga bo‘lgan mulk huquqi",
+    "Qarzni nizosiz tartibda undirib olish"
+   ],
+   "a": 2,
+   "e": "188-modda: Yer uchastkalariga bo‘lgan mulk huquqi.",
+   "t": 20
+  },
+  {
+   "q": "Fuqarolik kodeksining 212-moddasi nima haqida?",
+   "o": [
+    "Ommaviy mulk tushunchasi",
+    "Xususiy mulk huquqining subyektlari",
+    "Musodara",
+    "O‘zboshimchalik bilan imorat qurish va uning oqibatlari"
+   ],
+   "a": 3,
+   "e": "212-modda: O‘zboshimchalik bilan imorat qurish va uning oqibatlari.",
+   "t": 22
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (312-modda): Agar shartnomaning bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, qonunchilikda boshqacha qoida belgilangan bo‘lmasa, u ikkinchi tarafga zakalatni _____ baravar qilib qaytarishi shart.",
+   "o": [
+    "sakkiz",
+    "bir",
+    "besh",
+    "ikki"
+   ],
+   "a": 3,
+   "e": "Agar shartnomaning bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, qonunchilikda boshqacha qoida belgilangan bo‘lmasa, u ikkinchi tarafga zakalatni ikki baravar qilib qaytarishi shart.",
    "t": 32
+  },
+  {
+   "q": "Fuqarolik kodeksining 46-moddasi nima haqida?",
+   "o": [
+    "Fuqarolik holati hujjatlarini qayd etish",
+    "Xo‘jalik shirkatlari va jamiyatlari to‘g‘risidagi asosiy qoidalar",
+    "Yuridik shaxsning nomi va joylashgan yeri",
+    "Vakolatxonalar va filiallar"
+   ],
+   "a": 2,
+   "e": "46-modda: Yuridik shaxsning nomi va joylashgan yeri.",
+   "t": 5
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Sha’niga putur yetkazgan ma’lumotni tarqatuvchi rostligini isbotlamasa, odam raddiya va zararni talab qiladi”?",
+   "o": [
+    "Bitim turlari",
+    "Qimmatli qog‘ozlar",
+    "Sha’n, qadr-qimmat va ishchanlik obro‘sini himoya qilish",
+    "Hayvonlar"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 100-modda. Sha’n, qadr-qimmat va ishchanlik obro‘sini himoya qilish.",
+   "t": 11
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “O‘zgartirish shartnoma shaklida bo‘ladi. Sudga borishdan oldin ikkinchi tomonga taklif yuboriladi, javob muddati 30 kun”?",
+   "o": [
+    "Shartnoma oldidan bo‘ladigan nizolar",
+    "Kimoshdi savdosida shartnoma tuzish",
+    "Aksept muddati ko‘rsatilmagan oferta asosida shartnoma tuzish",
+    "Shartnomani o‘zgartirish va bekor qilish tartibi"
+   ],
+   "a": 3,
+   "e": "Fuqarolik kodeksi, 384-modda. Shartnomani o‘zgartirish va bekor qilish tartibi.",
+   "t": 38
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Respublika mulki: yer osti boyliklari, suv, havo, respublika organlari mulki va boshqalar”?",
+   "o": [
+    "Birgalikdagi mulk bo‘lgan mol-mulkka egalik qilish, undan foydalanish va uni tasarruf etish",
+    "Ko‘p kvartirali uydagi turar joylar va yashash uchun mo‘ljallanmagan joylar mulkdorlarining umumiy mol-mulki",
+    "Respublika mulki",
+    "Xususiy mulk huquqining subyektlari"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 214-modda. Respublika mulki.",
+   "t": 23
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Qarz boshqa odamga o‘tsa, garovga qo‘yuvchi yangi qarzdor uchun rozi bo‘lmasa, garov tugaydi”?",
+   "o": [
+    "Garovga qo‘yilgan mol-mulkni sotish",
+    "Garov narsasini almashtirish va tiklash",
+    "Kafilga nisbatan da’vo qo‘zg‘atilgan taqdirda uning huquq va burchlari",
+    "Garov bilan ta’minlangan majburiyat bo‘yicha qarzni boshqa shaxsga o‘tkazish"
+   ],
+   "a": 3,
+   "e": "Fuqarolik kodeksi, 287-modda. Garov bilan ta’minlangan majburiyat bo‘yicha qarzni boshqa shaxsga o‘tkazish.",
+   "t": 31
+  },
+  {
+   "q": "Fuqarolik kodeksining 265-moddasi nima haqida?",
+   "o": [
+    "Garov narsasi",
+    "Majburiyatning bajarganligini tasdiqlash",
+    "Garov turlari",
+    "Neustoyka tushunchasi"
+   ],
+   "a": 2,
+   "e": "265-modda: Garov turlari.",
+   "t": 29
+  },
+  {
+   "q": "Fuqarolik kodeksining 219-moddasi nima haqida?",
+   "o": [
+    "Xususiy mulk huquqi",
+    "Ulushli mulkdagi mol-mulkni taqsimlash va undan ulush ajratish",
+    "Ulushli mulkdagi ulushlarni aniqlash",
+    "Ulushli mulkdagi umumiy mol-mulkka egalik qilish va undan foydalanish"
+   ],
+   "a": 3,
+   "e": "219-modda: Ulushli mulkdagi umumiy mol-mulkka egalik qilish va undan foydalanish.",
+   "t": 24
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (380-modda): Bayonnomani imzolashdan bosh tortgan kimoshdi savdosining tashkilotchisi zakalatni _____ hissa qilib qaytarishi, shuningdek kimoshdi savdosida g‘olib chiqqan shaxsga kimoshdi savdosida qatnashish tufayli o‘ziga yetkazilgan zararning zakalat pulidan ortiq bo‘lgan qismini to‘lashi shart.",
+   "o": [
+    "besh",
+    "o‘ttiz",
+    "ikki",
+    "bir"
+   ],
+   "a": 2,
+   "e": "Bayonnomani imzolashdan bosh tortgan kimoshdi savdosining tashkilotchisi zakalatni ikki hissa qilib qaytarishi, shuningdek kimoshdi savdosida g‘olib chiqqan shaxsga kimoshdi savdosida qatnashish tufayli o‘ziga yetkazilgan zararning zakalat pulidan ortiq bo‘lgan qismini to‘lashi shart.",
+   "t": 37
+  },
+  {
+   "q": "“Operativ boshqarish huquqi” qaysi moddada belgilangan?",
+   "o": [
+    "173³-modda",
+    "173²-modda",
+    "178-modda",
+    "173⁴-modda"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 178-modda.",
+   "t": 19
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Yuridik shaxs huquqi ustavdagi maqsadga mos bo‘ladi. Ayrim faoliyat uchun litsenziya kerak”?",
+   "o": [
+    "Fuqaroni bedarak yo‘qolgan deb topish haqidagi qarorning bekor qilinishi",
+    "Yuridik shaxsning organlari",
+    "Yuridik shaxslarni qayta tashkil etishda huquqiy vorislik",
+    "Yuridik shaxsning huquq layoqati"
+   ],
+   "a": 3,
+   "e": "Fuqarolik kodeksi, 41-modda. Yuridik shaxsning huquq layoqati.",
+   "t": 5
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Kafolat bo‘yicha talab huquqi boshqaga o‘tmaydi, boshqacha yozilmagan bo‘lsa”?",
+   "o": [
+    "Kafilning xizmatlariga haq to‘lash",
+    "Kafillikning bekor bo‘lishi",
+    "Kafolat bo‘yicha huquqlarning boshqa shaxsga o‘tkazilmasligi",
+    "Prinsipalning majburiyatlarini kafolat bilan ta’minlash"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 303-modda. Kafolat bo‘yicha huquqlarning boshqa shaxsga o‘tkazilmasligi.",
+   "t": 32
+  },
+  {
+   "q": "Fuqarolik kodeksining 79-moddasi nima haqida?",
+   "o": [
+    "Asosiy va mansub ashyolar",
+    "Ashyolarning tasnifi",
+    "Korxona",
+    "Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi"
+   ],
+   "a": 3,
+   "e": "79-modda: Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi.",
+   "t": 8
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Jamoat birlashmasi — manfaati umumiy fuqarolarning ma’naviy, nomoddiy maqsaddagi ixtiyoriy birlashmasi”?",
+   "o": [
+    "Jamoat birlashmalari",
+    "Yuridik shaxsning to‘lovga qobiliyatsizligi",
+    "Ko‘chmas mol-mulkni davlat ro‘yxatidan o‘tkazish",
+    "Ishlab chiqarish kooperativlari"
+   ],
+   "a": 0,
+   "e": "Fuqarolik kodeksi, 74-modda. Jamoat birlashmalari.",
+   "t": 7
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Majburiyatda bir yoki bir necha qarzdor va kreditor bo‘lishi mumkin”?",
+   "o": [
+    "Majburiyatning taraflari",
+    "Majburiyatni bajarish joyi",
+    "Pul majburiyatlarining valyutasi",
+    "Majburiyatni bajarishdan bir tomonlama bosh tortishga yo‘l qo‘yilmasligi"
+   ],
+   "a": 0,
+   "e": "Fuqarolik kodeksi, 235-modda. Majburiyatning taraflari.",
+   "t": 26
+  },
+  {
+   "q": "“Da’vo muddati o‘tganidan keyin majburiyatni bajarish” qaysi moddada belgilangan?",
+   "o": [
+    "161-modda",
+    "168-modda",
+    "165-modda",
+    "172-modda"
+   ],
+   "a": 0,
+   "e": "Fuqarolik kodeksi, 161-modda.",
+   "t": 16
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Huquq obyektlari: ashyolar, pul, qimmatli qog‘ozlar, ish va xizmat, ixtiro, asar, axborot, nomoddiy ne’matlar”?",
+   "o": [
+    "Ashyolarning tasnifi",
+    "Ishlab chiqarish kooperativlari",
+    "Fuqarolik huquqlari obyektlarining turlari",
+    "Mol-mulkning turlari"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 81-modda. Fuqarolik huquqlari obyektlarining turlari.",
+   "t": 9
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Mulk kimda bo‘lsa, u saqlaydi, sug‘urtalaydi va xavf haqida xabar beradi”?",
+   "o": [
+    "Garovga qo‘yilgan mol-mulkni saqlash va asrash",
+    "Garovga qo‘yilgan mol-mulkning garovga oluvchiga berilishi va berilmasligi",
+    "Garovga oluvchining garov narsasiga bo‘lgan o‘z huquqlarini himoya qilishi",
+    "Garovning bekor bo‘lishi"
+   ],
+   "a": 0,
+   "e": "Fuqarolik kodeksi, 274-modda. Garovga qo‘yilgan mol-mulkni saqlash va asrash.",
+   "t": 30
+  },
+  {
+   "q": "Fuqarolik kodeksining 147-moddasi nima haqida?",
+   "o": [
+    "Da’vo muddati o‘tishining to‘xtatilishi",
+    "Vaqt davri bilan belgilangan muddatning tamom bo‘lishi",
+    "Ishonchnomani qaytarish majburiyati",
+    "Da’vo muddatini tiklash"
+   ],
+   "a": 1,
+   "e": "147-modda: Vaqt davri bilan belgilangan muddatning tamom bo‘lishi.",
+   "t": 15
+  },
+  {
+   "q": "“Garovga qo‘yilgan mol-mulkning garovga oluvchiga berilishi va berilmasligi” qaysi moddada belgilangan?",
+   "o": [
+    "282-modda",
+    "274-modda",
+    "269-modda",
+    "271-modda"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 269-modda.",
+   "t": 29
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Notarial shakl yoki ro‘yxatdan o‘tkazish talabi buzilsa, bitim o‘z-o‘zidan haqiqiy emas”?",
+   "o": [
+    "Bitim turlari",
+    "Shartli bitimlar",
+    "Bitimning notarial shakliga va uni ro‘yxatdan o‘tkazish talabiga rioya qilmaslikning oqibatlari",
+    "Aldash, zo‘rlik, qo‘rqitish, bir taraf vakilining ikkinchi taraf bilan yomon niyatda kelishishi yoki og‘ir holatlar yuz berishi ta’sirida tuzilgan bitimning haqiqiy emasligi"
+   ],
+   "a": 2,
+   "e": "Fuqarolik kodeksi, 112-modda. Bitimning notarial shakliga va uni ro‘yxatdan o‘tkazish talabiga rioya qilmaslikning oqibatlari.",
+   "t": 12
+  },
+  {
+   "q": "Fuqarolik kodeksining 185-moddasi nima haqida?",
+   "o": [
+    "Shartnoma asosida mol-mulk oluvchida mulk huquqining vujudga kelish payti",
+    "Bitim bo‘yicha mol-mulkni olish",
+    "Binolar, inshootlar va boshqa ko‘chmas mulkka servitut belgilash",
+    "Servitut belgilangan yer uchastkasini bo‘lish"
+   ],
+   "a": 0,
+   "e": "185-modda: Shartnoma asosida mol-mulk oluvchida mulk huquqining vujudga kelish payti.",
+   "t": 20
   }
  ]
 }

@@ -17,7 +17,7 @@ Majburiyat — fuqarolik huquqiy munosabati bo‘lib, unga asosan bir shaxs (qar
 
 Majburiyatlar shartnomadan, ziyon yetkazish natijasida hamda ushbu Kodeksda ko‘rsatilgan boshqa asoslardan kelib chiqadi.
 
-> Izoh (qonun matni emas): Majburiyat: qarzdor va kreditor. Eslab qolish: 234 — ikki rol.
+> Izoh (qonun matni emas): Majburiyat — qarzdor kreditor foydasiga harakat qiladi yoki undan saqlanadi. Eslab qolish: Qarzdor qiladi, kreditor talab qiladi.
 
 ## 235-modda. Majburiyatning taraflari
 
@@ -31,9 +31,11 @@ Majburiyat unda taraflar sifatida qatnashmagan shaxslar (uchinchi shaxslar) uchu
 
 Qonunchilikda yoki taraflarning kelishuvida nazarda tutilgan hollarda majburiyat uchinchi shaxslar uchun majburiyatning bir tarafi yoki har ikkala tarafiga nisbatan huquq vujudga keltirishi mumkin.
 
+> Izoh (qonun matni emas): Majburiyatda bir yoki bir necha qarzdor va kreditor bo‘lishi mumkin. Eslab qolish: 235 — taraflar.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 234 | Majburiyat: qarzdor va kreditor | 234 — ikki rol |
-| 235 | Majburiyatning taraflari |  |
+| 234 | Majburiyat tushunchasi va uning vujudga kelish asoslari | Qarzdor qiladi, kreditor talab qiladi |
+| 235 | Majburiyatning taraflari | 235 — taraflar |

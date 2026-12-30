@@ -29,6 +29,8 @@ Agar garovga qo‘yuvchiga emas, balki boshqa shaxsga qarashli binolar yoki insh
 
 Garov to‘g‘risidagi shartnomada, qonun asosida paydo bo‘ladigan garovga nisbatan esa — qonunda, garovga qo‘yuvchi kelajakda ega bo‘ladigan ashyolarni va mulkiy huquqlarni garovga qo‘yish nazarda tutilishi mumkin.
 
+> Izoh (qonun matni emas): Asosiy ashyo garovi mansub ashyoga ham tegishli. Hosilga esa faqat shartnomada yozilsa. Eslab qolish: 272 — nimagacha tarqaladi.
+
 ## 273-modda. Navbatdagi garov
 
 Garovda turgan mol-mulk garovga qo‘yuvchi tomonidan boshqa talablarni ta’minlash uchun garovga (navbatdagi garovga) berilishi mumkin.
@@ -40,6 +42,8 @@ Garovga qo‘yuvchi har bir navbatdagi garovga oluvchiga ushbu mol-mulkning mavj
 Agar oldingi garov shartnomasida navbatdagi garov shartnomasini tuzish mumkin bo‘lgan shartlar nazarda tutilgan bo‘lsa, bunday garov shartnomasi oldingi shartnomada ko‘rsatilgan shartlarga amal qilgan holda tuzilishi kerak. Ko‘rsatilgan shartlar buzilgan taqdirda oldingi garovga oluvchi shu tufayli yetkazilgan zararlarning o‘rnini qoplashni garovga qo‘yuvchidan talab qilishga **haqlidir**.
 
 Agar garovga qo‘yilgan mol-mulk boshqa talablarni ta’minlash uchun yana bir garovning (navbatdagi garovning) narsasiga aylansa, navbatdagi garovga oluvchining talablari ushbu Kodeksda belgilangan tartibda mazkur mol-mulkning qiymatidan qanoatlantiriladi.
+
+> Izoh (qonun matni emas): Garovdagi mulk oldingi shartnoma taqiqlamasa, yana garovga qo‘yiladi. Avval oldingi garov qondiriladi. Eslab qolish: Birinchi garov — birinchi navbat.
 
 ## 274-modda. Garovga qo‘yilgan mol-mulkni saqlash va asrash
 
@@ -55,6 +59,8 @@ Garovga oluvchi va garovga qo‘yuvchi ikkinchi tarafdagi garovga qo‘yilgan mo
 
 Garovga oluvchi ushbu moddaning birinchi qismida ko‘rsatilgan burchlarni garovga qo‘yilgan mol-mulkning yo‘qolish yoki shikastlanish xavfini tug‘diradigan darajada qo‘pol suratda buzganida garovga qo‘yuvchi garovni muddatidan oldin bekor qilishni talab qilishga **haqli**.
 
+> Izoh (qonun matni emas): Mulk kimda bo‘lsa, u saqlaydi, sug‘urtalaydi va xavf haqida xabar beradi. Eslab qolish: Kimda — o‘sha asraydi.
+
 ## 275-modda. Garovga qo‘yilgan mol-mulk yo‘qolishi yoki shikastlanishining oqibatlari
 
 Agar garov to‘g‘risidagi shartnomada boshqacha tartib nazarda tutilgan bo‘lmasa, garovga qo‘yuvchi garovga qo‘yilgan mol-mulkning tasodifan nobud bo‘lishi yoki tasodifan shikastlanishi xavfini o‘z zimmasiga oladi.
@@ -69,11 +75,15 @@ Shartnomada garovga oluvchining garov narsasi yo‘qolishi yoki shikastlanishi t
 
 Garov bilan ta’minlangan majburiyat bo‘yicha qarzdor bo‘lgan garovga qo‘yuvchi garov narsasining yo‘qolishi yoki shikastlanishi tufayli yetkazilgan zararni to‘lash to‘g‘risidagi talabni garov bilan ta’minlangan majburiyatlarni qoplash uchun hisobga olishga **haqli**.
 
+> Izoh (qonun matni emas): Tasodifiy yo‘qolish xavfi garovga qo‘yuvchida. Garovga oluvchi aybi bilan yo‘qotsa, javob beradi. Eslab qolish: 275 — yo‘qolsa.
+
 ## 276-modda. Garov narsasini almashtirish va tiklash
 
 Garov narsasini almashtirishga, agar qonunda yoki shartnomada boshqacha tartib nazarda tutilgan bo‘lmasa, garovga oluvchining roziligi bilan yo‘l qo‘yiladi.
 
 Agar garov narsasi nobud bo‘lgan yoki shikastlangan yoxud unga bo‘lgan mulk huquqi qonunda belgilangan asoslarga ko‘ra bekor qilingan bo‘lsa, garovga qo‘yuvchi oqilona muddatda (nizo chiqqan taqdirda esa — sud belgilagan muddatda) garov narsasini tiklashga yoki shartnomada boshqacha tartib belgilangan bo‘lmasa, uni teng qiymatli boshqa mol-mulk bilan almashtirishga **haqli**.
+
+> Izoh (qonun matni emas): Garov narsasi garovga oluvchi roziligi bilan almashtiriladi. Eslab qolish: 276 — almashtirish.
 
 ## 277-modda. Garov narsasidan foydalanish va uni tasarruf etish
 
@@ -85,11 +95,15 @@ Garovga qo‘yuvchining garovga qo‘yilgan mol-mulkni vasiyat qilib qoldirish h
 
 Garovga oluvchi o‘ziga topshirilgan garov narsasidan shartnomada nazarda tutilgan hollardagina foydalanishga **haqli** bo‘lib, garovga qo‘yuvchiga undan foydalanish to‘g‘risida muntazam hisobot bepib turadi. Shartnomaga muvofiq garovga oluvchi zimmasiga asosiy majburiyatni bajarish maqsadida yoki garovga qo‘yuvchining manfaatlarini ko‘zlab, garov narsasidan hosil va daromadlar olish burchi yuklab qo‘yilishi mumkin.
 
+> Izoh (qonun matni emas): Garovga qo‘yuvchi undan foydalanadi, lekin sotish uchun garovga oluvchi roziligi kerak. Eslab qolish: Foydalan, lekin sotma.
+
 ## 278-modda. Garovga oluvchining garov narsasiga bo‘lgan o‘z huquqlarini himoya qilishi
 
 Garovga oluvchi o‘z ixtiyorida bo‘lgan yoki bo‘lishi lozim bo‘lgan garovga qo‘yilgan mol-mulkni boshqa shaxsning qonunsiz egallashidan, shu jumladan garovga qo‘yuvchining egallashidan talab qilib olishga **haqli** (ushbu Kodeksning 228, 229, 230, 232-moddalari).
 
 Shartnoma shartlariga ko‘ra garovga oluvchiga o‘ziga topshirilgan garov narsasidan foydalanish huquqi berilgan hollarda u boshqa shaxslardan, shu jumladan garovga qo‘yuvchidan ham, o‘z huquqining har qanday buzilishini bartaraf etishni, garchi bu buzilishlar egalik qilishdan mahrum etish bilan bog‘liq bo‘lmasa ham (ushbu Kodeksning 231, 232-moddalari), talab qilishi mumkin.
+
+> Izoh (qonun matni emas): Garovga oluvchi mulkni qonunsiz egallaganlardan talab qilib oladi. Eslab qolish: 278 — himoya.
 
 ## 279-modda. Undiruvni garovga qo‘yilgan mol-mulkka qaratish asoslari
 
@@ -102,6 +116,8 @@ Garov bilan ta’minlangan majburiyatning buzilishi quyidagi shartlar bir vaqtni
 1) agar garov bilan ta’minlangan, qarzdor tomonidan qoplanmagan majburiyatning summasi garov qiymatining **o‘n besh foizidan** kamroqni tashkil qilsa;
 
 2) agar garov bilan ta’minlangan majburiyat bajarilishining kechikishi ketma-ket **uch oydan** oshmagan bo‘lsa.
+
+> Izoh (qonun matni emas): Qarz bajarilmasa, undiruv garovga qaratiladi. Buzish arzimas bo‘lsa (qarz garov qiymatining 15 foizidan kam va kechikish 3 oydan oshmagan), rad etilishi mumkin. Eslab qolish: 279 — 15 foiz.
 
 ## 280-modda. Undiruvni garovga qo‘yilgan mol-mulkka qaratish tartibi
 
@@ -118,6 +134,8 @@ Undiruv garov narsasiga quyidagi hollarda faqat sudning qaroriga muvofiq qaratil
 2) garov narsasi tarixiy, ilmiy, badiiy qimmatga yoki o‘zga madaniy qimmatga ega mol-mulk bo‘lsa;
 
 3) garovga qo‘yuvchi yo‘qolgan bo‘lsa va uning turgan joyini aniqlash mumkin bo‘lmasa.
+
+> Izoh (qonun matni emas): Ko‘chmas mulkdan undirish sud qarori bilan, qonundagi kelishuv bo‘lsa sudsiz. Eslab qolish: 280 — sud.
 
 ## 281-modda. Garovga qo‘yilgan mol-mulkni sotish
 
@@ -139,6 +157,8 @@ Agar garovga qo‘yilgan mol-mulkni realizatsiya qilish chog‘ida tushgan summa
 
 Qarzdor yoki uchinchi shaxs bo‘lgan garovga qo‘yuvchi garov narsasi realizatsiya qilinguniga qadar istalgan vaqtda garov bilan ta’minlangan majburiyatni yoki uning muddati o‘tkazib yuborilgan qismini bajarib, undiruvni garov narsasiga qaratishni va uni realizatsiya qilishni tugatishga **haqli**. Bu huquqni cheklaydigan kelishuv o‘z-o‘zidan **haqiqiy emasdir**.
 
+> Izoh (qonun matni emas): Garov mulki elektron onlayn-auksionda sotiladi. Eslab qolish: 281 — auksion.
+
 ## 282-modda. Garov bilan ta’minlangan majburiyatni muddatidan ilgari bajarish va undiruvni garovga qo‘yilgan mol-mulkka qaratish
 
 Garovga oluvchi garov bilan ta’minlangan majburiyatni quyidagi hollarda muddatidan ilgari bajarishni talab qilishga **haqli**:
@@ -159,6 +179,8 @@ Garovga oluvchi quyidagi hollarda garov bilan ta’minlangan majburiyatni muddat
 
 4) boshqa kreditorlar tomonidan undiruv garovga qo‘yilgan mol-mulkka qaratilganda, shu jumladan sud hujjatlari va boshqa organlar hujjatlari majburiy ijro etilganda.
 
+> Izoh (qonun matni emas): Garov shartlari buzilsa, kreditor qarzni muddatidan oldin talab qiladi. Eslab qolish: 282 — muddatidan oldin.
+
 ## 283-modda. Garovning bekor bo‘lishi
 
 Garov quyidagi hollarda bekor bo‘ladi:
@@ -175,6 +197,8 @@ Garov quyidagi hollarda bekor bo‘ladi:
 
 Garov bilan ta’minlangan majburiyat bajarilishi natijasida yoki garovga qo‘yuvchining talabi bilan garov bekor bo‘lganida (ushbu Kodeks 274-moddasining uchinchi qismi) ixtiyorida garovga qo‘yilgan mol-mulk bo‘lgan garovga oluvchi uni darhol garovga qo‘yuvchiga qaytarib berishi **shart**.
 
+> Izoh (qonun matni emas): Garov tugaydi: qarz to‘lansa, mulk yo‘qolsa, sotilsa va boshqalar. Eslab qolish: Qarz tugadi — garov tugadi.
+
 ## 284-modda. Garovga qo‘yilgan mol-mulkka bo‘lgan huquq boshqa shaxsga o‘tganida garovning saqlanishi
 
 Garovga qo‘yilgan mol-mulkka mulk huquqi yoki uni xo‘jalik asosida yuritish huquqi garovga qo‘yuvchidan ushbu mol-mulkni haq olib yoki haq olmasdan boshqa shaxsga berish natijasida yoxud universal huquqiy vorislik tartibida boshqa shaxsga o‘tgan taqdirda garov huquqi o‘z kuchida qoladi, bundan muomaladagi tovarlarning garovi hamda garovga qo‘yilgan mol-mulkka bo‘lgan mulk huquqi yoki xo‘jalik asosida yuritish huquqi garovni saqlamagan holda boshqa shaxsga o‘tishiga garovga oluvchi rozilik bildirgan hollar mustasno.
@@ -182,6 +206,8 @@ Garovga qo‘yilgan mol-mulkka mulk huquqi yoki uni xo‘jalik asosida yuritish 
 Agar garovga oluvchi bilan kelishuvda o‘zgacha tartib belgilangan bo‘lmasa, garovga qo‘yuvchining huquqiy vorisi garovga qo‘yuvchining o‘rniga o‘tadi va uning hamma burchlarini bajaradi.
 
 Agar garovga qo‘yuvchining garov narsasi bo‘lgan mol-mulki huquqiy vorislik tartibida bir necha shaxsga o‘tgan bo‘lsa, huquqiy vorislarning (mol-mulkni oluvchilarning) har biri garov bilan ta’minlangan majburiyatni bajarmaslikning gapovdan kelib chiqadigan oqibatiga mazkur mol-mulkning o‘ziga o‘tgan qismiga mutanosib ravishda javob beradi. Agar garov narsasi bo‘linmasa yoki boshqa asoslarga ko‘ra huquqiy vorislarning umumiy mulki bo‘lib qolsa, ular solidar garovga qo‘yuvchilarga aylanadilar.
+
+> Izoh (qonun matni emas): Garovdagi mulk boshqaga o‘tsa ham, garov saqlanadi. Eslab qolish: Egasi almashdi, garov qoldi.
 
 ## 285-modda. Garovga qo‘yilgan mol-mulkni majburiy ravishda olib qo‘yishning oqibatlari
 
@@ -193,21 +219,23 @@ Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan hollarda garovg
 
 Garov narsasi bo‘lgan mol-mulk garovga qo‘yuvchidan jinoyat yoki boshqa huquqbuzarlik sodir etganlik uchun qonunda belgilangan tartibda olib qo‘yilganda, garovga oluvchida o‘z talablarini ushbu mol-mulk hisobidan ustuvor tarzda qanoatlantirish huquqi saqlab qolinadi.
 
+> Izoh (qonun matni emas): Mulk davlat tomonidan olinsa, garov berilgan boshqa mulk yoki kompensatsiyaga o‘tadi. Eslab qolish: 285 — kompensatsiyaga ko‘chadi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 272 | Garovga oluvchining huquqlari joriy qilinadigan mol-mulk |
-| 273 | Navbatdagi garov |
-| 274 | Garovga qo‘yilgan mol-mulkni saqlash va asrash |
-| 275 | Garovga qo‘yilgan mol-mulk yo‘qolishi yoki shikastlanishining oqibatlari |
-| 276 | Garov narsasini almashtirish va tiklash |
-| 277 | Garov narsasidan foydalanish va uni tasarruf etish |
-| 278 | Garovga oluvchining garov narsasiga bo‘lgan o‘z huquqlarini himoya qilishi |
-| 279 | Undiruvni garovga qo‘yilgan mol-mulkka qaratish asoslari |
-| 280 | Undiruvni garovga qo‘yilgan mol-mulkka qaratish tartibi |
-| 281 | Garovga qo‘yilgan mol-mulkni sotish |
-| 282 | Garov bilan ta’minlangan majburiyatni muddatidan ilgari bajarish va undiruvni garovga qo‘yilgan mol-mulkka qaratish |
-| 283 | Garovning bekor bo‘lishi |
-| 284 | Garovga qo‘yilgan mol-mulkka bo‘lgan huquq boshqa shaxsga o‘tganida garovning saqlanishi |
-| 285 | Garovga qo‘yilgan mol-mulkni majburiy ravishda olib qo‘yishning oqibatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 272 | Garovga oluvchining huquqlari joriy qilinadigan mol-mulk | 272 — nimagacha tarqaladi |
+| 273 | Navbatdagi garov | Birinchi garov — birinchi navbat |
+| 274 | Garovga qo‘yilgan mol-mulkni saqlash va asrash | Kimda — o‘sha asraydi |
+| 275 | Garovga qo‘yilgan mol-mulk yo‘qolishi yoki shikastlanishining oqibatlari | 275 — yo‘qolsa |
+| 276 | Garov narsasini almashtirish va tiklash | 276 — almashtirish |
+| 277 | Garov narsasidan foydalanish va uni tasarruf etish | Foydalan, lekin sotma |
+| 278 | Garovga oluvchining garov narsasiga bo‘lgan o‘z huquqlarini himoya qilishi | 278 — himoya |
+| 279 | Undiruvni garovga qo‘yilgan mol-mulkka qaratish asoslari | 279 — 15 foiz |
+| 280 | Undiruvni garovga qo‘yilgan mol-mulkka qaratish tartibi | 280 — sud |
+| 281 | Garovga qo‘yilgan mol-mulkni sotish | 281 — auksion |
+| 282 | Garov bilan ta’minlangan majburiyatni muddatidan ilgari bajarish va undiruvni garovga qo‘yilgan mol-mulkka qaratish | 282 — muddatidan oldin |
+| 283 | Garovning bekor bo‘lishi | Qarz tugadi — garov tugadi |
+| 284 | Garovga qo‘yilgan mol-mulkka bo‘lgan huquq boshqa shaxsga o‘tganida garovning saqlanishi | Egasi almashdi, garov qoldi |
+| 285 | Garovga qo‘yilgan mol-mulkni majburiy ravishda olib qo‘yishning oqibatlari | 285 — kompensatsiyaga ko‘chadi |

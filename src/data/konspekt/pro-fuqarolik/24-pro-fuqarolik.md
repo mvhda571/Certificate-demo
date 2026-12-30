@@ -25,7 +25,7 @@ Taqsimlanadigan mol-mulkning umumiy birgalikdagi mulkligi qonunchilikda yoki sha
 
 Birgalikdagi mulk ishtirokchilarining kelishuviga muvofiq, kelishuvga erishilmagan taqdirda esa — sudning qaroriga muvofiq umumiy mol-mulk bu shaxslarning ulushli mulki qilib belgilab qo‘yilishi mumkin.
 
-> Izoh (qonun matni emas): Umumiy mulk: ulushli va birgalikdagi. Eslab qolish: 216 — birga.
+> Izoh (qonun matni emas): Umumiy mulk — 2 va undan ko‘p shaxsniki. Ulushli (ulush aniq) yoki birgalikdagi (ulush aniqlanmagan). Eslab qolish: Ulushli — aniq, birgalikdagi — aniqlanmagan.
 
 ## 217-modda. Ulushli mulkdagi ulushlarni aniqlash
 
@@ -37,11 +37,15 @@ Umumiy mol-mulkdan foydalanishning belgilab qo‘yilgan tartibiga amal qilgan ho
 
 Umumiy mol-mulkdagi ajratib olish mumkin bo‘ladigan yaxshilashlar, agar ulushli mulk ishtirokchilarining kelishuvi bilan boshqacha tartib nazarda tutilgan bo‘lmasa, bu yaxshilashlarni amalga oshirgan ishtirokchining mulkiga qo‘shiladi.
 
+> Izoh (qonun matni emas): Ulushlar belgilanmagan bo‘lsa, teng hisoblanadi. Eslab qolish: 217 — teng.
+
 ## 218-modda. Ulushli mulkdagi mol-mulkni tasarruf etish
 
 Ulushli mulkdagi mol-mulk uning barcha ishtirokchilarining kelishuvi bilan tasarruf etiladi.
 
 Ulushli mulk ishtirokchisi o‘z xohishiga qarab o‘z ulushini sotishga, sovg‘a qilishga, vasiyat qilib qoldirishga, garovga berishga yoki boshqacha tarzda tasarruf etishga ulushni haq evaziga boshqa shaxsga berish chog‘ida ushbu Kodeksning 224-moddasida nazarda tutilgan qoidalarga amal qilgan holda **haqli** bo‘ladi.
+
+> Izoh (qonun matni emas): Ulushli mulkni hamma kelishib tasarruf qiladi, o‘z ulushini esa har kim o‘zi. Eslab qolish: Butuni — birga, ulush — o‘zi.
 
 ## 219-modda. Ulushli mulkdagi umumiy mol-mulkka egalik qilish va undan foydalanish
 
@@ -49,9 +53,13 @@ Ulushli mulkdagi umumiy mol-mulkka egalik qilish va undan foydalanish uning barc
 
 Ulushli mulk ishtirokchisi umumiy mol-mulkning ishtirokchi ulushiga teng bo‘lgan qismi o‘zining egaligiga va foydalanishiga berilishiga, buning iloji bo‘lmagan taqdirda esa — o‘z ulushi bo‘lgan mol-mulkka egalik qilayotgan va undan foydalanayotgan boshqa ishtirokchilardan tegishli haq talab qilish **huquqiga ega**.
 
+> Izoh (qonun matni emas): Umumiy mulkka egalik va foydalanish kelishuv bilan, kelishilmasa — sud orqali. Eslab qolish: 219 — kelishuv yoki sud.
+
 ## 220-modda. Ulushli mulkdagi mol-mulkdan foydalanish natijasida keladigan hosil, mahsulot va daromadlar
 
 Ulushli mulkdagi mol-mulkdan foydalanish natijasida keladigan hosil, mahsulot va daromadlar umumiy mol-mulk tarkibiga qo‘shiladi va ulushli mulk ishtirokchilari o‘rtasidagi kelishuvda boshqacha tartib nazarda tutilgan bo‘lmasa, ular o‘rtasida ulushlariga mutanosib ravishda taqsimlanadi.
+
+> Izoh (qonun matni emas): Umumiy mulk daromadi ulushga qarab bo‘linadi. Eslab qolish: 220 — daromad, 221 — xarajat.
 
 ## 221-modda. Umumiy ulushli mulkdagi mol-mulkni saqlash xarajatlarini taqsimlash
 
@@ -59,11 +67,15 @@ Har bir mulkdor umumiy mol-mulk bo‘yicha soliqlar va boshqa majburiy to‘lovl
 
 Zarur bo‘lmagan hamda mulkdorlardan biri tomonidan qolganlarning roziligisiz qilingan xarajatlar uning o‘z zimmasiga tushadi. Bunda kelib chiqadigan nizolar sud tartibida hal qilinishi kerak.
 
+> Izoh (qonun matni emas): Soliq va saqlash xarajati ham ulushga qarab to‘lanadi. Eslab qolish: 220 — daromad, 221 — xarajat.
+
 ## 222-modda. Umumiy mulk huquqidagi ulushning shartnoma bo‘yicha oluvchiga o‘tish payti
 
 Umumiy mulk huquqidagi ulush shartnoma bo‘yicha oluvchiga, agar taraflarning kelishuvi bilan boshqacha tartib nazarda tutilgan bo‘lmasa, shartnoma tuzilgan paytdan boshlab o‘tadi.
 
 Umumiy mulk huquqidagi ulushning davlat ro‘yxatidan o‘tkazilishi kerak bo‘lgan shartnoma bo‘yicha boshqa shaxsga o‘tish payti ushbu Kodeks 185-moddasining ikkinchi qismiga muvofiq belgilanadi.
+
+> Izoh (qonun matni emas): Ulush odatda shartnoma tuzilganda oluvchiga o‘tadi, ro‘yxat talab qilinsa — ro‘yxatdan o‘tganda. Eslab qolish: 222 — o‘tish payti.
 
 ## 223-modda. Ulushli mulkdagi mol-mulkni taqsimlash va undan ulush ajratish
 
@@ -81,6 +93,8 @@ Ulushli mulk ishtirokchisiga uning ulushini asl holida ajratib berish o‘rniga 
 
 Ushbu moddaga muvofiq mulkdor kompensatsiya olganidan keyin umumiy mol-mulkdagi ulushiga bo‘lgan huquqini yo‘qotadi.
 
+> Izoh (qonun matni emas): Ulushli mulk kelishib bo‘linadi. Ishtirokchi ulushini ajratib berishni talab qila oladi, kelishilmasa — sud. Eslab qolish: 223 — bo‘lish.
+
 ## 224-modda. Imtiyozli sotib olish huquqi
 
 Mulkdorlardan biri o‘z ulushini boshqa shaxsga sotgan vaqtida qolgan mulkdorlar sotilayotgan ulushni u sotiladigan narxda va boshqa teng shartlarda imtiyozli sotib olish **huquqiga egadirlar**, kimoshdi savdosi orqali sotish hollari bundan mustasno.
@@ -97,6 +111,8 @@ Davlat organi yoki boshqa yuridik shaxs umumiy mulk bo‘lgan uy-joy (xonadon)da
 
 Ushbu moddaning qoidalari ayirboshlash shartnomasi bo‘yicha ulushni boshqa shaxsga berish chog‘ida ham qo‘llaniladi.
 
+> Izoh (qonun matni emas): Ulush sotilsa, avval boshqa mulkdorlarga shu narxda taklif qilinadi. Buzilsa, 3 oy ichida huquqni o‘ziga o‘tkazishni talab qiladi. Eslab qolish: Avval sherikka taklif qil.
+
 ## 225-modda. Birgalikdagi mulk bo‘lgan mol-mulkka egalik qilish, undan foydalanish va uni tasarruf etish
 
 Agar birgalikdagi mulk ishtirokchilari o‘rtasidagi kelishuv bilan boshqacha tartib nazarda tutilgan bo‘lmasa, ular umumiy mulkka birgalashib egalik qiladilar va undan foydalanadilar.
@@ -107,6 +123,8 @@ Birgalikdagi mulkning har bir ishtirokchisi, agar barcha ishtirokchilarning keli
 
 Birgalikdagi mulkning ayrim turlari uchun ushbu Kodeksda yoki boshqa qonunlarda o‘zgacha tartib belgilab qo‘yilgan bo‘lmasa, ushbu moddaning qoidalari qo‘llaniladi.
 
+> Izoh (qonun matni emas): Birgalikdagi mulkdan birga foydalaniladi va hamma roziligi bilan tasarruf etiladi. Eslab qolish: 225 — birga.
+
 ## 226-modda. Birgalikdagi mulk bo‘lgan mol-mulkni taqsimlash va undan ulush ajratish
 
 Umumiy mol-mulkni birgalikdagi mulk ishtirokchilari o‘rtasida taqsimlash, shuningdek ulardan birining ulushini ajratish dastlab ishtirokchilardan har birining umumiy mulk huquqidagi ulushi aniqlanganidan keyin amalga oshirilishi mumkin.
@@ -114,6 +132,8 @@ Umumiy mol-mulkni birgalikdagi mulk ishtirokchilari o‘rtasida taqsimlash, shun
 Umumiy mulk taqsimlanganida va undan ulush ajratilganida, agar qonunda yoki ishtirokchilarning kelishuvida boshqacha tartib nazarda tutilgan bo‘lmasa, ularning ulushlari teng hisoblanadi.
 
 Umumiy mulkni taqsimlash va undan ulush ajratish asoslari hamda tartibi ushbu Kodeks 223-moddasi bilan, birgalikdagi mulkning ayrim turlari uchun esa — boshqa qonunlar bilan belgilanadi.
+
+> Izoh (qonun matni emas): Birgalikdagi mulkni bo‘lishdan oldin har kimning ulushi aniqlanadi. Eslab qolish: Avval ulush, keyin bo‘lish.
 
 ## 227-modda. Undiruvni umumiy mol-mulkdagi ulushga qaratish
 
@@ -123,19 +143,21 @@ Agar bunday hollarda ulushni asli holida ajratish mumkin bo‘lmasa yoki ulushli
 
 Umumiy mulkning qolgan ishtirokchilari qarzdorning ulushini sotib olishdan voz kechgan taqdirda kreditor undiruvni qarzdorning umumiy mulk huquqidagi ulushiga ushbu ulushni kimoshdi savdosi orqali sotish yo‘li bilan qaratishni sud orqali talab qilishga **haqli**.
 
+> Izoh (qonun matni emas): Qarzdorning boshqa mulki yetmasa, kreditor uning umumiy mulkdagi ulushini undiradi. Eslab qolish: 227 — ulushdan undirish.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 216 | Umumiy mulk: ulushli va birgalikdagi | 216 — birga |
-| 217 | Ulushli mulkdagi ulushlarni aniqlash |  |
-| 218 | Ulushli mulkdagi mol-mulkni tasarruf etish |  |
-| 219 | Ulushli mulkdagi umumiy mol-mulkka egalik qilish va undan foydalanish |  |
-| 220 | Ulushli mulkdagi mol-mulkdan foydalanish natijasida keladigan hosil, mahsulot va daromadlar |  |
-| 221 | Umumiy ulushli mulkdagi mol-mulkni saqlash xarajatlarini taqsimlash |  |
-| 222 | Umumiy mulk huquqidagi ulushning shartnoma bo‘yicha oluvchiga o‘tish payti |  |
-| 223 | Ulushli mulkdagi mol-mulkni taqsimlash va undan ulush ajratish |  |
-| 224 | Imtiyozli sotib olish huquqi |  |
-| 225 | Birgalikdagi mulk bo‘lgan mol-mulkka egalik qilish, undan foydalanish va uni tasarruf etish |  |
-| 226 | Birgalikdagi mulk bo‘lgan mol-mulkni taqsimlash va undan ulush ajratish |  |
-| 227 | Undiruvni umumiy mol-mulkdagi ulushga qaratish |  |
+| 216 | Umumiy mulk tushunchasi va uning vujudga kelish asoslari | Ulushli — aniq, birgalikdagi — aniqlanmagan |
+| 217 | Ulushli mulkdagi ulushlarni aniqlash | 217 — teng |
+| 218 | Ulushli mulkdagi mol-mulkni tasarruf etish | Butuni — birga, ulush — o‘zi |
+| 219 | Ulushli mulkdagi umumiy mol-mulkka egalik qilish va undan foydalanish | 219 — kelishuv yoki sud |
+| 220 | Ulushli mulkdagi mol-mulkdan foydalanish natijasida keladigan hosil, mahsulot va daromadlar | 220 — daromad, 221 — xarajat |
+| 221 | Umumiy ulushli mulkdagi mol-mulkni saqlash xarajatlarini taqsimlash | 220 — daromad, 221 — xarajat |
+| 222 | Umumiy mulk huquqidagi ulushning shartnoma bo‘yicha oluvchiga o‘tish payti | 222 — o‘tish payti |
+| 223 | Ulushli mulkdagi mol-mulkni taqsimlash va undan ulush ajratish | 223 — bo‘lish |
+| 224 | Imtiyozli sotib olish huquqi | Avval sherikka taklif qil |
+| 225 | Birgalikdagi mulk bo‘lgan mol-mulkka egalik qilish, undan foydalanish va uni tasarruf etish | 225 — birga |
+| 226 | Birgalikdagi mulk bo‘lgan mol-mulkni taqsimlash va undan ulush ajratish | Avval ulush, keyin bo‘lish |
+| 227 | Undiruvni umumiy mol-mulkdagi ulushga qaratish | 227 — ulushdan undirish |

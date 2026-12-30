@@ -19,15 +19,19 @@ Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarda davlat nomidan 
 
 Davlat o‘zining fuqarolik-huquqiy majburiyatlari bo‘yicha o‘z mulki bo‘lgan mablag‘lari bilan javob beradi.
 
+> Izoh (qonun matni emas): Davlat fuqarolik munosabatlarida boshqalar bilan teng qatnashadi. Eslab qolish: Davlat ham teng tomon.
+
 ## 80-modda. Davlat va yuridik shaxslar javobgarligining farqlab qo‘yilishi
 
 Davlat tomonidan tuzilgan yuridik shaxs davlatning majburiyatlari bo‘yicha javob bermaydi. Qonunda nazarda tutilgan hollardan tashqari davlat o‘zi tuzgan yuridik shaxsning majburiyatlari bo‘yicha javob bermaydi.
 
 Ushbu moddaning qoidalari davlat tuzgan shartnoma asosida yuridik shaxsning majburiyatlari bo‘yicha o‘z zimmasiga kafillik olgan (kafolat bergan) yoki mazkur yuridik shaxs davlatning majburiyatlari bo‘yicha o‘z zimmasiga kafillik olgan (kafolat bergan) hollarga taalluqli emas.
 
+> Izoh (qonun matni emas): Davlat o‘zi tuzgan yuridik shaxs qarziga, u esa davlat qarziga javob bermaydi, qonundagi hollardan tashqari. Eslab qolish: 80 — har kim o‘ziga.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 79 | Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi |
-| 80 | Davlat va yuridik shaxslar javobgarligining farqlab qo‘yilishi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 79 | Davlatning fuqarolik-huquqiy munosabatlarda ishtirok etishi | Davlat ham teng tomon |
+| 80 | Davlat va yuridik shaxslar javobgarligining farqlab qo‘yilishi | 80 — har kim o‘ziga |

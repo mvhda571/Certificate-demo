@@ -21,6 +21,8 @@ Mas’uliyati cheklangan jamiyatning firma nomi jamiyatning nomini, shuningdek �
 
 Mas’uliyati cheklangan jamiyatning huquqiy mavqeyi, uning ishtirokchilarining huquq va burchlari ushbu Kodeks hamda boshqa qonun hujjatlari bilan belgilanadi.
 
+> Izoh (qonun matni emas): MCHJ: ishtirokchilar jamiyat qarziga javob bermaydi, faqat qo‘shgan hissasi doirasida zarar ko‘radi. Eslab qolish: 62 — faqat hissang.
+
 ## 64-modda. Aksiyadorlik jamiyati
 
 Ustav fondi muayyan aksiyalar soniga bo‘lingan jamiyat aksiyadorlik jamiyati hisoblanadi; aksiyadorlik jamiyatining ishtirokchilari (aksiyadorlar) uning majburiyatlari bo‘yicha javob bermaydilar va jamiyat faoliyati bilan bog‘liq zarar uchun o‘zlariga qarashli aksiyalar qiymati doirasida javobgar bo‘ladilar.
@@ -30,6 +32,8 @@ Aksiyalar haqini batamom to‘lamagan aksiyadorlar aksiyadorlik jamiyatining maj
 Aksiyadorlik jamiyatining firma nomida jamiyatning nomi hamda bu jamiyat aksiyadorlik jamiyati ekanligi o‘z ifodasini topishi kerak.
 
 Aksiyadorlik jamiyatining huquqiy mavqeyi hamda aksiyadorlarning huquq va burchlari ushbu Kodeks va boshqa qonun hujjatlari bilan belgilanadi.
+
+> Izoh (qonun matni emas): Aksiyadorlik jamiyatida ustav fondi aksiyalarga bo‘linadi, aksiyador faqat aksiyasi qiymati doirasida zarar ko‘radi. Eslab qolish: 62 — ulush, 64 — aksiya.
 
 ## 67-modda. Shu’ba xo‘jalik jamiyati
 
@@ -45,6 +49,8 @@ Asosiy jamiyat (shirkat) aybi bilan shu’ba xo‘jalik jamiyati to‘lovga qobi
 
 Shu’ba xo‘jalik jamiyati ishtirokchilari (aksiyadorlari) asosiy jamiyatdan (shirkatdan) uning aybi bilan shu’ba jamiyatga yetkazilgan zararni to‘lashni, agar qonunda boshqacha tartib belgilangan bo‘lmasa, talab qilishga **haqli**.
 
+> Izoh (qonun matni emas): Shu’ba jamiyat — qarorlarini asosiy jamiyat belgilay oladigan jamiyat. Eslab qolish: 67 — qiz firma.
+
 ## 68-modda. Qaram xo‘jalik jamiyati
 
 Xo‘jalik jamiyatida ishtirok etuvchi boshqa jamiyat xo‘jalik jamiyatiga qarashli ovoz beradigan aksiyalarning (ulushning) **yigirma foizidan** ko‘prog‘iga ega bo‘lsa, bunday xo‘jalik jamiyati qaram jamiyat **deb hisoblanadi**.
@@ -57,6 +63,8 @@ Xo‘jalik jamiyatida ishtirok etuvchi boshqa jamiyat qaram jamiyat ustav fondin
 
 Xo‘jalik jamiyatlari bir-birlarining ustav fondlarida o‘zaro qatnashishining chegarasi va bunday jamiyatlardan biri boshqa jamiyat ishtirokchilari yoki aksiyadorlarining umumiy yig‘ilishida foydalanishi mumkin bo‘lgan ovozlar soni qonunda belgilab qo‘yiladi.
 
+> Izoh (qonun matni emas): Boshqa jamiyat ovozli aksiya yoki ulushning 20 foizidan ko‘pini olsa, jamiyat qaram hisoblanadi. Eslab qolish: 68 — 20 foiz.
+
 ## 69-modda. Ishlab chiqarish kooperativlari
 
 Fuqarolarning shaxsiy ishtirok etish hamda a’zolarning (ishtirokchilarning) mulk bilan qo‘shiladigan pay badallarini birlashtirish asosida birgalikda ishlab chiqarish yoki boshqa xo‘jalik faoliyatini olib borish uchun a’zolik negizidagi ixtiyoriy birlashmasi ishlab chiqarish kooperativi hisoblanadi. Qonunda va ishlab chiqarish kooperativining ta’sis hujjatlarida uning faoliyatida a’zolik asosida yuridik shaxslar ham ishtirok etishi nazarda tutilishi mumkin.
@@ -68,6 +76,8 @@ Kooperativning firma nomi kooperativning nomini, shuningdek “ishlab chiqarish 
 Ishlab chiqarish kooperativlarining huquqiy mavqeyi va ular a’zolarining huquq hamda burchlari ushbu Kodeks va boshqa qonun hujjatlari bilan belgilanadi.
 
 Qonunchilik hujjatlarida belgilangan tartibda tashkil etiladigan va ishlab chiqarish kooperativining shakli bo‘lgan qishloq xo‘jaligi kooperativi qo‘shma qishloq xo‘jaligi kooperativi shaklida ham tashkil etilishi mumkin.
+
+> Izoh (qonun matni emas): Ishlab chiqarish kooperativi — a’zolar mehnati va pay badali bilan birga ishlaydigan birlashma. Eslab qolish: 69 — birga ishlaydi, 73 — birga iste’mol qiladi.
 
 ## 73-modda. Matlubot kooperativi
 
@@ -85,6 +95,8 @@ Matlubot kooperativining tijorat faoliyatiga nisbatan ushbu Kodeksning tijoratch
 
 Matlubot kooperativlarining huquqiy mavqeyi, shuningdek ular a’zolarining huquq va burchlari ushbu Kodeksga va boshqa qonun hujjatlariga muvofiq belgilanadi.
 
+> Izoh (qonun matni emas): Matlubot kooperativi — a’zolar ehtiyojini qondirish uchun pay asosidagi birlashma. Zarar bo‘lsa, a’zolar 3 oy ichida qo‘shimcha badal to‘laydi. Eslab qolish: 69 — birga ishlaydi, 73 — birga iste’mol qiladi.
+
 ## 74-modda. Jamoat birlashmalari
 
 Ma’naviy yoki o‘zga nomoddiy ehtiyojlarni qanoatlantirish uchun o‘z manfaatlarining mushtarakligi asosida qonunda belgilangan tartibda birlashgan fuqarolarning ixtiyoriy birlashmalari jamoat birlashmalari hisoblanadi.
@@ -94,6 +106,8 @@ Jamoat birlashmalari o‘z ustavlarida nazarda tutilgan ishlab chiqarish yoki o�
 Jamoat birlashmalarining ishtirokchilari (a’zolari) ushbu birlashmalarga mulk qilib bergan mol-mulklariga, shu jumladan a’zolik badallariga bo‘lgan huquqlarini saqlab qolmaydilar. Ular a’zo sifatida ishtirok etayotgan jamoat birlashmalarining majburiyatlari bo‘yicha javob bermaydilar, mazkur birlashmalar esa — o‘z a’zolarining majburiyatlari bo‘yicha javob bermaydilar.
 
 Jamoat birlashmalari huquqiy mavqeyining xususiyatlari qonunchilik bilan belgilanadi.
+
+> Izoh (qonun matni emas): Jamoat birlashmasi — manfaati umumiy fuqarolarning ma’naviy, nomoddiy maqsaddagi ixtiyoriy birlashmasi. Eslab qolish: 74 — a’zoli, 75 — a’zosiz.
 
 ## 75-modda. Jamoat fondlari
 
@@ -113,6 +127,8 @@ Jamoat fondining ustavida fondning belgilangan tartibda ro‘yxatdan o‘tkazilg
 
 Jamoat fondlari huquqiy holatining xususiyatlari qonunchilik bilan belgilanadi.
 
+> Izoh (qonun matni emas): Jamoat fondi — a’zoligi yo‘q, ixtiyoriy badallar hisobiga xayriya va ijtimoiy maqsadda tuzilgan tashkilot. Eslab qolish: 74 — a’zoli, 75 — a’zosiz.
+
 ## 76-modda. Muassasalar
 
 Boshqaruv, ijtimoiy-madaniy vazifalarni yoki tijoratchilikdan iborat bo‘lmagan boshqa vazifalarni amalga oshirish uchun mulkdor tomonidan tashkil etilgan va to‘la yoki qisman moliyaviy ta’minlab turiladigan tashkilot muassasa hisoblanadi.
@@ -122,6 +138,8 @@ Muassasaning o‘ziga biriktirib qo‘yilgan va o‘zi sotib olgan mol-mulkka bo
 Muassasa o‘z majburiyatlari bo‘yicha ixtiyoridagi pul mablag‘lari bilan javob beradi. Bu mablag‘lar yetarli bo‘lmasa, tegishli mol-mulkning egasi uning majburiyatlari yuzasidan subsidiar javobgar bo‘ladi.
 
 Ayrim turdagi davlat muassasalari va boshqa muassasalar huquqiy mavqeyining xususiyatlari qonunchilik bilan belgilanadi.
+
+> Izoh (qonun matni emas): Muassasa — mulkdor tuzib, moliyalashtiradigan notijorat tashkilot. Puli yetmasa, mulkdor javob beradi. Eslab qolish: 76 — maktab, muzey.
 
 ## 77-modda. Yuridik shaxslar birlashmalari
 
@@ -141,6 +159,8 @@ Uyushma (ittifoq) va o‘zga birlashmalarning nomi ularning asosiy faoliyatini k
 
 Qonunchilikda yuridik shaxslar birlashmalari huquqiy mavqeyining xususiyatlari belgilanishi mumkin.
 
+> Izoh (qonun matni emas): Tijorat tashkilotlari ishini muvofiqlashtirish uchun uyushma tuzadi, u notijorat hisoblanadi. Eslab qolish: 77 — uyushma.
+
 ## 78-modda. Fuqarolarning o‘zini o‘zi boshqarish organlari
 
 Fuqarolarning o‘zini o‘zi boshqarish organlari yuridik shaxs sifatida fuqarolik-huquqiy munosabatlarning qatnashchilaridir.
@@ -149,18 +169,20 @@ Fuqarolarning o‘zini o‘zi boshqarish organlari yaratgan yoki sotib olgan mol
 
 Fuqarolarning o‘zini o‘zi boshqarish organlarining huquqiy mavqeyi qonunchilik bilan belgilanadi.
 
+> Izoh (qonun matni emas): Mahalla kabi o‘zini o‘zi boshqarish organi yuridik shaxs sifatida qatnashadi, mulki bor. Eslab qolish: 78 — mahalla.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 62 | Mas’uliyati cheklangan jamiyat |
-| 64 | Aksiyadorlik jamiyati |
-| 67 | Shu’ba xo‘jalik jamiyati |
-| 68 | Qaram xo‘jalik jamiyati |
-| 69 | Ishlab chiqarish kooperativlari |
-| 73 | Matlubot kooperativi |
-| 74 | Jamoat birlashmalari |
-| 75 | Jamoat fondlari |
-| 76 | Muassasalar |
-| 77 | Yuridik shaxslar birlashmalari |
-| 78 | Fuqarolarning o‘zini o‘zi boshqarish organlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 62 | Mas’uliyati cheklangan jamiyat | 62 — faqat hissang |
+| 64 | Aksiyadorlik jamiyati | 62 — ulush, 64 — aksiya |
+| 67 | Shu’ba xo‘jalik jamiyati | 67 — qiz firma |
+| 68 | Qaram xo‘jalik jamiyati | 68 — 20 foiz |
+| 69 | Ishlab chiqarish kooperativlari | 69 — birga ishlaydi, 73 — birga iste’mol qiladi |
+| 73 | Matlubot kooperativi | 69 — birga ishlaydi, 73 — birga iste’mol qiladi |
+| 74 | Jamoat birlashmalari | 74 — a’zoli, 75 — a’zosiz |
+| 75 | Jamoat fondlari | 74 — a’zoli, 75 — a’zosiz |
+| 76 | Muassasalar | 76 — maktab, muzey |
+| 77 | Yuridik shaxslar birlashmalari | 77 — uyushma |
+| 78 | Fuqarolarning o‘zini o‘zi boshqarish organlari | 78 — mahalla |

@@ -21,7 +21,7 @@ Shartnomadan kelib chiqqan majburiyatlarga, agar ushbu bobning qoidalarida va us
 
 Ikkitadan ortiq taraflar tuzadigan shartnomalarga, bunday shartnomalarning ko‘ptaraflamalik xususiyatiga zid bo‘lmasa, shartnoma to‘g‘risidagi umumiy qoidalar qo‘llaniladi.
 
-> Izoh (qonun matni emas): Shartnoma ta’rifi. Eslab qolish: 353 — kelishuv.
+> Izoh (qonun matni emas): Shartnoma — ikki yoki undan ko‘p shaxsning huquq va burch haqidagi kelishuvi. Eslab qolish: 101 — bitim, 353 — shartnoma.
 
 ## 354-modda. Shartnoma tuzish erkinligi
 
@@ -39,7 +39,7 @@ Shartnomaning sharti taraflar kelishuvida boshqacha tartib belgilab qo‘yilmaga
 
 Agar shartnoma shartlari taraflar yoki dispozitiv norma bilan belgilab qo‘yilgan bo‘lmasa, tegishli shartlar taraflar o‘rtasidagi munosabatlarga nisbatan qo‘llanilishi mumkin bo‘lgan ish muomalasi odatlari bilan belgilanadi.
 
-> Izoh (qonun matni emas): Shartnoma erkinligi. Eslab qolish: 353 kelishuv, 354 erkinlik.
+> Izoh (qonun matni emas): Shartnoma tuzish erkin, majburlab bo‘lmaydi, qonundagi hollardan tashqari. Eslab qolish: 354 — erkin.
 
 ## 355-modda. Haq evaziga va tekinga tuziladigan shartnomalar
 
@@ -48,6 +48,8 @@ Shartnoma bo‘yicha taraf o‘z burchlarini bajarganligi uchun haq olishi yoki 
 Shartnoma bo‘yicha bir taraf ikkinchi tarafga undan haq yoki boshqa muqobil to‘lov olmasdan biron narsani berish majburiyatini olsa, bunday shartnoma tekinga tuzilgan shartnoma hisoblanadi.
 
 Agar qonunchilikdan, shartnomaning mazmuni yoki mohiyatidan boshqacha hol anglashilmasa, shartnoma haq evaziga tuzilgan shartnoma hisoblanadi.
+
+> Izoh (qonun matni emas): Shartnoma haqli yoki tekin bo‘ladi. Shubha bo‘lsa, haqli deb hisoblanadi. Eslab qolish: 355 — haqli yoki tekin.
 
 ## 356-modda. Baho
 
@@ -58,6 +60,8 @@ Qonunda nazarda tutilgan hollarda tegishli vakolatga ega bo‘lgan davlat organl
 Shartnoma tuzilganidan keyin bahoni o‘zgartirishga qonunchilik yoki shartnomada nazarda tutilgan hollarda va shartlarda yo‘l qo‘yiladi.
 
 Haq to‘lashni nazarda tutadigan shartnomada baho nazarda tutilmagan va shartnoma shartlari bo‘yicha belgilanishi mumkin bo‘lmagan hollarda shartnomani bajarganlik uchun o‘xshash vaziyatlarda odatda shunday tovarlar, ishlar yoki xizmatlar uchun olinadigan baho bo‘yicha haq to‘lanishi kerak.
+
+> Izoh (qonun matni emas): Narx kelishiladi. Kelishilmasa, o‘xshash tovar yoki xizmatning odatdagi narxi. Eslab qolish: 356 — narx.
 
 ## 357-modda. Shartnomaning amal qilishi
 
@@ -70,6 +74,8 @@ Qonunda yoki shartnomada shartnomaning amal qilish muddati tugashi taraflarning 
 Bunday shart yozib qo‘yilmagan shartnoma taraflar majburiyatni bajarishining shartnomada belgilab qo‘yilgan oxirgi muddatigacha amal qiladi, **deb hisoblanadi**.
 
 Shartnomaning amal qilish muddati tugashi taraflarni uni buzganlik uchun javobgarlikdan ozod qilmaydi.
+
+> Izoh (qonun matni emas): Shartnoma tuzilganda kuchga kiradi. Davlat budjeti mablag‘i hisobidan ayrim shartnomalarga alohida talab bor. Eslab qolish: 357 — kuchga kirish.
 
 ## 358-modda. Ommaviy shartnoma
 
@@ -85,7 +91,7 @@ Qonunda nazarda tutilgan hollarda O‘zbekiston Respublikasi Hukumati ommaviy sh
 
 Ommaviy shartnomaning ushbu modda ikkinchi va beshinchi qismlari bilan belgilab qo‘yilgan talablarga mos kelmaydigan shartlari **haqiqiy emas**.
 
-> Izoh (qonun matni emas): Ommaviy shartnoma. Eslab qolish: 358 — hammaga bir xil.
+> Izoh (qonun matni emas): Ommaviy shartnoma: do‘kon, transport kabi tashkilot har bir mijozga bir xil shartda xizmat qilishi shart. Eslab qolish: 358 — do‘kon tanlamaydi.
 
 ## 358¹-modda. Korporativ shartnoma
 
@@ -101,6 +107,8 @@ Agar korporativ shartnomada boshqacha tartib belgilangan bo‘lmasa, korporativ 
 
 Korporativ shartnomada shartnomadan kelib chiqadigan majburiyatlarning bajarilishini ta’minlash usullari va bunday majburiyatlarni bajarmaganlik yoki lozim darajada bajarmaganlik uchun javobgarlik nazarda tutilishi mumkin.
 
+> Izoh (qonun matni emas): Korporativ shartnoma — jamiyat ishtirokchilari o‘z a’zolik huquqlarini (masalan, ovoz berish) qanday ishlatishi haqida kelishuvi. Eslab qolish: 358¹ — sheriklar kelishuvi.
+
 ## 359-modda. Shartnomaning namunaviy shartlari
 
 Shartnomada uning ayrim shartlari tegishli turdagi shartnomalar uchun ishlab chiqilgan namunaviy shartlar bilan belgilanishi nazarda tutilishi mumkin.
@@ -109,6 +117,8 @@ Shartnomada namunaviy shartlarga havola qilinmagan hollarda bunday namunaviy sha
 
 Namunaviy shartlar namunaviy shartnoma yoki ushbu shartlarni o‘z ichiga oluvchi boshqa hujjat shaklida ifodalanishi mumkin.
 
+> Izoh (qonun matni emas): Shartnomada tayyor namunaviy shartlarga havola qilinishi mumkin. Eslab qolish: 359 — namuna.
+
 ## 360-modda. Qo‘shilish shartnomasi
 
 Shartlarini taraflardan biri formulyarlar yoki boshqa standart shakllarda ta’riflagan hamda ikkinchi taraf faqat taklif qilingan shartnomaga butunlay qo‘shilish yo‘li bilan qabul qilishi mumkin bo‘lgan shartnoma qo‘shilish shartnomasi deyiladi.
@@ -116,6 +126,8 @@ Shartlarini taraflardan biri formulyarlar yoki boshqa standart shakllarda ta’r
 Agar qo‘shilish shartnomasi garchi qonunchilikka zid bo‘lmasa-da, biroq qo‘shiluvchi tarafni odatda ana shunday turdagi shartnomalar asosida beriladigan huquqlardan mahrum etsa, ikkinchi tarafning majburiyatlarni buzganlik uchun javobgarligini istisno etsa yoki cheklasa yoxud unda qo‘shilgan taraf uchun ochiqdan-ochiq og‘ir bo‘lgan, bu tarafda shartnoma shartlarini belgilashda qatnashish imkoniyati bo‘lganida u o‘zining manfaatlarini ko‘zlab qabul qilmaydigan shartlar yozib qo‘yilgan bo‘lsa, shartnomaga qo‘shilgan taraf shartnomani bekor qilishni yoki o‘zgartirishni talab qilishga **haqli**.
 
 Ushbu moddaning ikkinchi qismida nazarda tutilgan holatlar mavjud bo‘lganida o‘z tadbirkorlik faoliyatini amalga oshirishi munosabati bilan shartnomaga qo‘shilgan taraf qanday shartlar asosida shartnoma tuzayotganligini bilgan yoki bilishi lozim bo‘lgan bo‘lsa, shartnomaga qo‘shilgan tarafning shartnomani bekor qilish yoki o‘zgartirish haqida qo‘ygan talabi qondirilmaydi.
+
+> Izoh (qonun matni emas): Qo‘shilish shartnomasi: bir tomon tayyor blank beradi, ikkinchisi butunlay rozi bo‘ladi. Shart juda noqulay bo‘lsa, bekor qilishni talab qiladi. Eslab qolish: 360 — “roziman” tugmasi.
 
 ## 361-modda. Dastlabki shartnoma
 
@@ -131,6 +143,8 @@ Dastlabki shartnomani tuzgan taraf asosiy shartnomani tuzishdan bosh tortgan taq
 
 Agar taraflar asosiy shartnomani tuzishlari lozim bo‘lgan muddatning oxirigacha u tuzilmasa yoki taraflarning birontasi ham ikkinchi tarafga ana shunday shartnoma tuzish haqida taklif yubormasa, dastlabki shartnomada nazarda tutilgan majburiyatlar bekor bo‘ladi.
 
+> Izoh (qonun matni emas): Dastlabki shartnoma kelgusida asosiy shartnoma tuzishga majbur qiladi. Muddat yo‘q bo‘lsa — 1 yil. Eslab qolish: 361 — 1 yil.
+
 ## 362-modda. Uchinchi shaxs foydasiga tuziladigan shartnoma
 
 Taraflar qarzdor ijroni kreditorga emas, balki shartnomada ko‘rsatilgan yoki ko‘rsatilmagan, qarzdordan majburiyatni o‘z foydasiga bajarishni talab qilish **huquqiga ega** bo‘lgan uchinchi shaxsga bajarishi majbur deb belgilab qo‘ygan shartnoma uchinchi shaxs foydasiga tuzilgan shartnoma deyiladi.
@@ -141,25 +155,29 @@ Qarzdor kreditorga qarshi qo‘yishi mumkin bo‘lgan e’tirozlarini shartnomad
 
 Uchinchi shaxs shartnoma bo‘yicha o‘ziga berilgan huquqdan foydalanishdan voz kechgan taqdirda, basharti qonunchilik va shartnomaga zid bo‘lmasa, kreditor bu huquqdan foydalanishi mumkin.
 
+> Izoh (qonun matni emas): Uchinchi shaxs foydasiga shartnomada bajarishni uchinchi shaxs talab qiladi. Eslab qolish: 362 — boshqa odam uchun.
+
 ## 363-modda. Shartnomani sharhlash
 
 Sud shartnoma shartlarini sharhlashda undagi so‘z va iboralarning asl ma’nosini e’tiborga oladi. Shartnomaning sharti aniq bo‘lmasa, uning asl ma’nosi uni boshqa shartlarga va butun shartnomaning ma’nosiga taqqoslash yo‘li bilan aniqlanadi.
 
 Agar ushbu moddaning birinchi qismida bayon etilgan qoidalar shartnomaning mazmunini aniqlash imkonini bermasa, taraflarning haqiqiy umumiy xohish-irodasi shartnomaning maqsadini hisobga olgan holda aniqlanishi kerak. Bunda barcha tegishli holatlar, shu jumladan shartnoma tuzish oldidan olib borilgan muzokaralar va yozishmalar, taraflarning o‘zaro munosabatlarida qaror topgan amaliyot, ish muomalasi odatlari, taraflarning keyinchalik o‘zlarini qanday tutganligi e’tiborga olinadi.
 
+> Izoh (qonun matni emas): Shart aniq bo‘lmasa, sud so‘zning asl ma’nosi, boshqa shartlar va umumiy niyatga qaraydi. Eslab qolish: 363 — sud sharhlaydi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 353 | Shartnoma ta’rifi | 353 — kelishuv |
-| 354 | Shartnoma erkinligi | 353 kelishuv, 354 erkinlik |
-| 355 | Haq evaziga va tekinga tuziladigan shartnomalar |  |
-| 356 | Baho |  |
-| 357 | Shartnomaning amal qilishi |  |
-| 358 | Ommaviy shartnoma | 358 — hammaga bir xil |
-| 358¹ | Korporativ shartnoma |  |
-| 359 | Shartnomaning namunaviy shartlari |  |
-| 360 | Qo‘shilish shartnomasi |  |
-| 361 | Dastlabki shartnoma |  |
-| 362 | Uchinchi shaxs foydasiga tuziladigan shartnoma |  |
-| 363 | Shartnomani sharhlash |  |
+| 353 | Shartnoma tushunchasi | 101 — bitim, 353 — shartnoma |
+| 354 | Shartnoma tuzish erkinligi | 354 — erkin |
+| 355 | Haq evaziga va tekinga tuziladigan shartnomalar | 355 — haqli yoki tekin |
+| 356 | Baho | 356 — narx |
+| 357 | Shartnomaning amal qilishi | 357 — kuchga kirish |
+| 358 | Ommaviy shartnoma | 358 — do‘kon tanlamaydi |
+| 358¹ | Korporativ shartnoma | 358¹ — sheriklar kelishuvi |
+| 359 | Shartnomaning namunaviy shartlari | 359 — namuna |
+| 360 | Qo‘shilish shartnomasi | 360 — “roziman” tugmasi |
+| 361 | Dastlabki shartnoma | 361 — 1 yil |
+| 362 | Uchinchi shaxs foydasiga tuziladigan shartnoma | 362 — boshqa odam uchun |
+| 363 | Shartnomani sharhlash | 363 — sud sharhlaydi |
