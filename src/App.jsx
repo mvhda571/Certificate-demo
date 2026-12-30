@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import { trackPage } from './utils/monitoring'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './components/Sidebar'
@@ -69,7 +70,8 @@ const AwardCelebration = lazyPage(() => import('./components/nishon/AwardCelebra
 const SESSION_HINT = 'ca:had-session'
 
 function PageFallback() {
-  return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">Yuklanmoqda...</div>
+  const { t } = useTranslation()
+  return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">{t('ui.loading')}</div>
 }
 
 function PageBoundary({ children }) {
@@ -111,6 +113,7 @@ function ScrollToTop() {
 }
 
 function App() {
+  const { t } = useTranslation()
   const { darkMode, language } = useThemeStore()
   const [examFullscreen, setExamFullscreen] = useState(Boolean(document.fullscreenElement))
   const isAuthenticated = useUserStore((state) => state.isAuthenticated)
@@ -162,7 +165,7 @@ function App() {
   if (!isAuthenticated) {
     // Avval kirmagan mehmon landing'ni darhol ko'radi, sessiya fonda tekshiriladi.
     if (authStatus === 'checking' && localStorage.getItem(SESSION_HINT) === '1') {
-      return <div className="grid min-h-screen place-items-center text-sm font-semibold text-slate-500">Hisob tekshirilmoqda...</div>
+      return <div className="grid min-h-screen place-items-center text-sm font-semibold text-slate-500">{t('ui.loading')}</div>
     }
     return <AuthGate key={pendingAccount?.id || 'guest'} initialAccount={pendingAccount} />
   }
