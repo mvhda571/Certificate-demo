@@ -12266,6 +12266,806 @@
     }
    ]
   },
+  "pro-mamuriy-javobgarlik": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Asosiy qoidalar: 1–9-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 8,
+     "ru": {
+      "title": "Основные положения: статьи 1–9"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 1–9"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Ma’muriy huquqbuzarlik (1-qism): 10–17¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административное правонарушение (часть 1): статьи 10–17¹"
+     },
+     "en": {
+      "title": "Administrative offence (Part 1): Articles 10–17¹"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Ma’muriy huquqbuzarlik (2-qism): 17²–21²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административное правонарушение (часть 2): статьи 17²–21²"
+     },
+     "en": {
+      "title": "Administrative offence (Part 2): Articles 17²–21²"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Ma’muriy jazo va majburlov chorasi: 22–29²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 18,
+     "ru": {
+      "title": "Административное взыскание и мера принуждения: статьи 22–29²"
+     },
+     "en": {
+      "title": "Administrative penalties and coercive measures: Articles 22–29²"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Ma’muriy jazoning qo‘llanilishi: 30–39-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Применение административного взыскания: статьи 30–39"
+     },
+     "en": {
+      "title": "Application of administrative penalties: Articles 30–39"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Fuqarolarning huquq va erkinliklariga tajovuz qiladigan huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 40–46²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на права и свободы граждан (часть 1): статьи 40–46²"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the rights and freedoms of citizens (Part 1): Articles 40–46²"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Fuqarolarning huquq va erkinliklariga tajovuz qiladigan huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 47–47⁸-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на права и свободы граждан (часть 2): статьи 47–47⁸"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the rights and freedoms of citizens (Part 2): Articles 47–47⁸"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Fuqarolarning huquq va erkinliklariga tajovuz qiladigan huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 48–51¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 11,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на права и свободы граждан (часть 3): статьи 48–51¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the rights and freedoms of citizens (Part 3): Articles 48–51¹"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Saylov va referendumni tashkil etish hamda o‘tkazish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 51²–51¹¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере организации и проведения выборов и референдума: статьи 51²–51¹¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences in organising and holding elections and referendums: Articles 51²–51¹¹"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Aholi sog‘lig‘ini saqlash sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 52–59⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 17,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере охраны здоровья населения: статьи 52–59⁵"
+     },
+     "en": {
+      "title": "Administrative liability for offences in public health protection: Articles 52–59⁵"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Mulkka tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik: 60–64¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 11,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на собственность: статьи 60–64¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against property: Articles 60–64¹"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 65–72-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 1): статьи 65–72"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 1): Articles 65–72"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 74–83-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 2): статьи 74–83"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 2): Articles 74–83"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 84–90-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 3): статьи 84–90"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 3): Articles 84–90"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik (4-qism): 90¹–96-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 12,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сфере экологии, охраны окружающей среды и природопользования (часть 4): статьи 90¹–96"
+     },
+     "en": {
+      "title": "Administrative liability for offences in ecology, environmental protection and nature management (Part 4): Articles 90¹–96"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Sanoatdagi, qurilishdagi va issiqlik hamda elektr energiyasidan foydalanish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 97–103-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 8,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в промышленности, строительстве и в сфере использования тепловой и электрической энергии: статьи 97–103"
+     },
+     "en": {
+      "title": "Administrative liability for offences in industry, construction and the use of heat and electricity: Articles 97–103"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Qishloq xo‘jaligidagi huquqbuzarlik, veterinariya, veterinariya-sanitariya qoidalari va normalarini buzganlik uchun ma’muriy javobgarlik: 104–112-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 11,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сельском хозяйстве, нарушение ветеринарных, ветеринарно-санитарных правил и норм: статьи 104–112"
+     },
+     "en": {
+      "title": "Administrative liability for offences in agriculture and breaches of veterinary and veterinary-sanitary rules and standards: Articles 104–112"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 113–121-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 1): статьи 113–121"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 1): Articles 113–121"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 123–128⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 16,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 2): статьи 123–128⁴"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 2): Articles 123–128⁴"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 128⁵–134-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 3): статьи 128⁵–134"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 3): Articles 128⁵–134"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (4-qism): 135–147-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 16,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 4): статьи 135–147"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 4): Articles 135–147"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Transportdagi, yo‘l xo‘jaligi va aloqa sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (5-qism): 148–155⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения на транспорте, в сфере дорожного хозяйства и связи (часть 5): статьи 148–155⁵"
+     },
+     "en": {
+      "title": "Administrative liability for offences in transport, road management and communications (Part 5): Articles 148–155⁵"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Fuqarolarning turar joy huquqlariga taalluqli, kommunal xizmat va obodonlashtirish sohasidagi huquqbuzarliklar uchun ma’muriy javobgarlik: 157–163²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, касающиеся жилищных прав граждан, в сфере коммунального обслуживания и благоустройства: статьи 157–163²"
+     },
+     "en": {
+      "title": "Administrative liability for offences concerning citizens' housing rights, public utilities and improvement of territories: Articles 157–163²"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Savdo, tadbirkorlik va moliya sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 164–174-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сферах торговли, предпринимательства и финансов (часть 1): статьи 164–174"
+     },
+     "en": {
+      "title": "Administrative liability for offences in trade, entrepreneurship and finance (Part 1): Articles 164–174"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Savdo, tadbirkorlik va moliya sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 174¹–176²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сферах торговли, предпринимательства и финансов (часть 2): статьи 174¹–176²"
+     },
+     "en": {
+      "title": "Administrative liability for offences in trade, entrepreneurship and finance (Part 2): Articles 174¹–176²"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Savdo, tadbirkorlik va moliya sohalaridagi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 176³–179⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения в сферах торговли, предпринимательства и финансов (часть 3): статьи 176³–179⁵"
+     },
+     "en": {
+      "title": "Administrative liability for offences in trade, entrepreneurship and finance (Part 3): Articles 176³–179⁵"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Odil sudlovga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik: 180–182-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 3,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на правосудие: статьи 180–182"
+     },
+     "en": {
+      "title": "Administrative liability for offences against justice: Articles 180–182"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Jamoat tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 183–187-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 16,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на общественный порядок (часть 1): статьи 183–187"
+     },
+     "en": {
+      "title": "Administrative liability for offences against public order (Part 1): Articles 183–187"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Jamoat tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 187¹–192¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на общественный порядок (часть 2): статьи 187¹–192¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against public order (Part 2): Articles 187¹–192¹"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (1-qism): 193–196²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 1): статьи 193–196²"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 1): Articles 193–196²"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (2-qism): 197–198³-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 2): статьи 197–198³"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 2): Articles 197–198³"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (3-qism): 198⁴–201¹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 3): статьи 198⁴–201¹"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 3): Articles 198⁴–201¹"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (4-qism): 201²–208-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 14,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 4): статьи 201²–208"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 4): Articles 201²–208"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (5-qism): 209–215⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 5): статьи 209–215⁴"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 5): Articles 209–215⁴"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (6-qism): 215⁵–221-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 6): статьи 215⁵–221"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 6): Articles 215⁵–221"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (7-qism): 223–227⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 15,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 7): статьи 223–227⁴"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 7): Articles 223–227⁴"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (8-qism): 227⁵–227¹⁷-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 8): статьи 227⁵–227¹⁷"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 8): Articles 227⁵–227¹⁷"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (9-qism): 227¹⁸–230-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 9): статьи 227¹⁸–230"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 9): Articles 227¹⁸–230"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Boshqaruvning belgilangan tartibiga tajovuz qiluvchi huquqbuzarliklar uchun ma’muriy javobgarlik (10-qism): 231–241-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 13,
+     "ru": {
+      "title": "Административная ответственность за правонарушения, посягающие на установленный порядок управления (часть 10): статьи 231–241"
+     },
+     "en": {
+      "title": "Administrative liability for offences against the established order of administration (Part 10): Articles 231–241"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Tadbirkorlik faoliyatiga to‘sqinlik qilganlik, qonunga xilof ravishda aralashganlik hamda xo‘jalik yurituvchi subyektlarning huquqlari va qonuniy manfaatlariga tajovuz qiladigan boshqa huquqbuzarliklar uchun ma’muriy javobgarlik: 241¹–241¹⁰-moddalar",
+     "section": "Ma’muriy huquqbuzarlik va ma’muriy javobgarlik",
+     "cards": 10,
+     "ru": {
+      "title": "Административная ответственность за воспрепятствование предпринимательской деятельности, незаконное вмешательство в неё и другие правонарушения, посягающие на права и законные интересы хозяйствующих субъектов: статьи 241¹–241¹⁰"
+     },
+     "en": {
+      "title": "Administrative liability for obstructing entrepreneurial activity, unlawful interference in it and other offences against the rights and lawful interests of business entities: Articles 241¹–241¹⁰"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Umumiy qoidalar: 242–244-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 242–244"
+     },
+     "en": {
+      "title": "General provisions: Articles 242–244"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (1-qism): 245–245¹²-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 12,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 1): статьи 245–245¹²"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 1): Articles 245–245¹²"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (2-qism): 245¹³–254¹-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 13,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 2): статьи 245¹³–254¹"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 2): Articles 245¹³–254¹"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (3-qism): 255–264-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 14,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 3): статьи 255–264"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 3): Articles 255–264"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqliligi (4-qism): 264¹–268⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)",
+     "cards": 14,
+     "ru": {
+      "title": "Подведомственность дел об административных правонарушениях (часть 4): статьи 264¹–268⁵"
+     },
+     "en": {
+      "title": "Competence over administrative offence cases (Part 4): Articles 264¹–268⁵"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Umumiy qoidalar: 269–278-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 13,
+     "ru": {
+      "title": "Основные положения: статьи 269–278"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 269–278"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma: 279–284-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 7,
+     "ru": {
+      "title": "Протокол об административном правонарушении: статьи 279–284"
+     },
+     "en": {
+      "title": "Record of an administrative offence: Articles 279–284"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Ma’muriy yo‘l bilan ushlab turish, ashyolar va transport vositalarini ko‘zdan kechirish, ashyolar va hujjatlarni olib qo‘yish: 285–293-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 10,
+     "ru": {
+      "title": "Административное задержание, досмотр вещей и транспортных средств, изъятие вещей и документов: статьи 285–293"
+     },
+     "en": {
+      "title": "Administrative detention, inspection of belongings and vehicles, seizure of items and documents: Articles 285–293"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda qatnashuvchi shaxslar: 294–302-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 12,
+     "ru": {
+      "title": "Лица, участвующие в производстве по делу об административном правонарушении: статьи 294–302"
+     },
+     "en": {
+      "title": "Persons taking part in administrative offence proceedings: Articles 294–302"
+     }
+    },
+    {
+     "id": 50,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqish: 303–313-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 21,
+     "ru": {
+      "title": "Рассмотрение дел об административных правонарушениях: статьи 303–313"
+     },
+     "en": {
+      "title": "Consideration of administrative offence cases: Articles 303–313"
+     }
+    },
+    {
+     "id": 51,
+     "title": "Yarashuv to‘g‘risidagi ishlar bo‘yicha ish yuritish: 313¹–313⁵-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 6,
+     "ru": {
+      "title": "Производство по делам о примирении: статьи 313¹–313⁵"
+     },
+     "en": {
+      "title": "Proceedings in reconciliation cases: Articles 313¹–313⁵"
+     }
+    },
+    {
+     "id": 52,
+     "title": "Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risida ish yuritish: 313⁶–313⁹-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 5,
+     "ru": {
+      "title": "Производство о помещении лица без определённого места жительства в реабилитационный центр: статьи 313⁶–313⁹"
+     },
+     "en": {
+      "title": "Proceedings on placing a person without a fixed residence in a rehabilitation centre: Articles 313⁶–313⁹"
+     }
+    },
+    {
+     "id": 53,
+     "title": "Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish: 313¹⁰–313¹⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 6,
+     "ru": {
+      "title": "Производство в отношении лиц, обладающих неприкосновенностью, иммунитетом: статьи 313¹⁰–313¹⁴"
+     },
+     "en": {
+      "title": "Proceedings against persons enjoying inviolability or immunity: Articles 313¹⁰–313¹⁴"
+     }
+    },
+    {
+     "id": 54,
+     "title": "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qaror (ajrim) ustidan shikoyat berish va protest bildirish: 314–324-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 14,
+     "ru": {
+      "title": "Обжалование и опротестование постановления (определения) по делу об административном правонарушении: статьи 314–324"
+     },
+     "en": {
+      "title": "Appealing and protesting a decision (ruling) in an administrative offence case: Articles 314–324"
+     }
+    },
+    {
+     "id": 55,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (1-qism): 324¹–324¹²-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 16,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 1): статьи 324¹–324¹²"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 1): Articles 324¹–324¹²"
+     }
+    },
+    {
+     "id": 56,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (2-qism): 324¹³–324²⁴-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 15,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 2): статьи 324¹³–324²⁴"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 2): Articles 324¹³–324²⁴"
+     }
+    },
+    {
+     "id": 57,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (3-qism): 324²⁵–324³⁶-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 15,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 3): статьи 324²⁵–324³⁶"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 3): Articles 324²⁵–324³⁶"
+     }
+    },
+    {
+     "id": 58,
+     "title": "Jinoyat ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorining qonuniyligi, asosliligi va adolatliligini tekshirish (4-qism): 324³⁷–324⁴⁸-moddalar",
+     "section": "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish",
+     "cards": 16,
+     "ru": {
+      "title": "Проверка законности, обоснованности и справедливости постановления суда по уголовным делам по делу об административном правонарушении (часть 4): статьи 324³⁷–324⁴⁸"
+     },
+     "en": {
+      "title": "Review of the legality, validity and fairness of a criminal court's decision in an administrative offence case (Part 4): Articles 324³⁷–324⁴⁸"
+     }
+    },
+    {
+     "id": 59,
+     "title": "Asosiy qoidalar: 325–331-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 8,
+     "ru": {
+      "title": "Основные положения: статьи 325–331"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 325–331"
+     }
+    },
+    {
+     "id": 60,
+     "title": "Jarima solish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 332–335-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 6,
+     "ru": {
+      "title": "Производство по исполнению постановления о наложении штрафа: статьи 332–335"
+     },
+     "en": {
+      "title": "Execution of a decision imposing a fine: Articles 332–335"
+     }
+    },
+    {
+     "id": 61,
+     "title": "Narsani haqini to‘lash sharti bilan olib qo‘yish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 336-modda",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 1,
+     "ru": {
+      "title": "Производство по исполнению постановления о возмездном изъятии вещи: статья 336"
+     },
+     "en": {
+      "title": "Execution of a decision on seizure of an item with compensation: Article 336"
+     }
+    },
+    {
+     "id": 62,
+     "title": "Narsani musodara qilish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 337–339-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 3,
+     "ru": {
+      "title": "Производство по исполнению постановления о конфискации вещи: статьи 337–339"
+     },
+     "en": {
+      "title": "Execution of a decision on confiscation of an item: Articles 337–339"
+     }
+    },
+    {
+     "id": 63,
+     "title": "Maxsus huquqdan mahrum etish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 340–344-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 5,
+     "ru": {
+      "title": "Производство по исполнению постановления о лишении специального права: статьи 340–344"
+     },
+     "en": {
+      "title": "Execution of a decision on deprivation of a special right: Articles 340–344"
+     }
+    },
+    {
+     "id": 64,
+     "title": "Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 345–346-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 2,
+     "ru": {
+      "title": "Производство по исполнению постановления об административном аресте: статьи 345–346"
+     },
+     "en": {
+      "title": "Execution of a decision on administrative arrest: Articles 345–346"
+     }
+    },
+    {
+     "id": 65,
+     "title": "Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritish: 346¹–346²-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 2,
+     "ru": {
+      "title": "Производство по исполнению постановления об административном выдворении иностранных граждан и лиц без гражданства с территории Республики Узбекистан: статьи 346¹–346²"
+     },
+     "en": {
+      "title": "Execution of a decision on administrative expulsion of foreign citizens and stateless persons from the territory of the Republic of Uzbekistan: Articles 346¹–346²"
+     }
+    },
+    {
+     "id": 66,
+     "title": "Qarorning mulkiy zararni undirib olish xususidagi qismini ijro etish bo‘yicha ish yuritish: 347–348-moddalar",
+     "section": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorlarni ijro etish",
+     "cards": 2,
+     "ru": {
+      "title": "Производство по исполнению постановления в части взыскания имущественного ущерба: статьи 347–348"
+     },
+     "en": {
+      "title": "Execution of the part of a decision on recovery of property damage: Articles 347–348"
+     }
+    }
+   ]
+  },
   "pro-matematika": {
    "langs": [
     "ru",

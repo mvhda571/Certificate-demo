@@ -1,0 +1,3114 @@
+{
+ "1": [
+  [
+   "1-modda nima haqida?",
+   "Ma’muriy javobgarlik to‘g‘risidagi qonunchilik"
+  ],
+  [
+   "2-modda nima haqida?",
+   "Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning vazifalari"
+  ],
+  [
+   "3-modda nima haqida?",
+   "Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning prinsiplari. Prinsiplar: qonuniylik, tenglik, demokratizm, insonparvarlik, odillik, muqarrarlik"
+  ],
+  [
+   "4-modda nima haqida?",
+   "Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida O‘zbekiston Respublikasining vakolatlari"
+  ],
+  [
+   "5-modda nima haqida?",
+   "Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida Qoraqalpog‘iston Respublikasining vakolatlari"
+  ],
+  [
+   "7-modda nima haqida?",
+   "Ma’muriy huquqbuzarliklarning oldini olish"
+  ],
+  [
+   "8-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik uchun ta’sir ko‘rsatish choralarini qo‘llanish vaqtida qonuniylikni ta’minlash"
+  ],
+  [
+   "9-modda nima haqida?",
+   "Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning amal qilishi"
+  ]
+ ],
+ "2": [
+  [
+   "10-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik tushunchasi. Ma’muriy huquqbuzarlik ta’rifi"
+  ],
+  [
+   "11-modda nima haqida?",
+   "Ma’muriy huquqbuzarlikni qasddan sodir etish. Qasddan sodir etish"
+  ],
+  [
+   "12-modda nima haqida?",
+   "Ma’muriy huquqbuzarlikni ehtiyotsizlik orqasida sodir etish. Ehtiyotsizlikdan sodir etish"
+  ],
+  [
+   "13-modda nima haqida?",
+   "Ma’muriy javobgarlikka tortilish yoshi. Javobgarlik yoshi — 16"
+  ],
+  [
+   "14-modda nima haqida?",
+   "Voyaga yetmaganlarning ma’muriy huquqbuzarlik uchun javobgarligi. 16–18 yosh: umumiy qoida — bolalar komissiyasi, ro‘yxatdagi moddalar bo‘yicha umumiy javobgarlik"
+  ],
+  [
+   "15-modda nima haqida?",
+   "Mansabdor shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "16-modda nima haqida?",
+   "Harbiy xizmatchilar va intizom ustavlari tatbiq etiladigan boshqa shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "16¹-modda nima haqida?",
+   "Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "17-modda nima haqida?",
+   "Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "17¹-modda nima haqida?",
+   "Maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali qayd etilgan yo‘l harakati qoidalarini buzganlik uchun shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (13-modda): Ma’muriy huquqbuzarlik sodir etgan paytda _____ yoshga to‘lgan shaxslar, agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy javobgarlikka tortiladi.",
+   "o‘n olti"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (14-modda): Ma’muriy huquqbuzarlik sodir etgan _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga nisbatan Bolalar masalalari bo‘yicha komissiyalar to‘g‘risidagi nizomda nazarda tutilgan choralar qo‘llaniladi.",
+   "o‘n olti"
+  ]
+ ],
+ "3": [
+  [
+   "17²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Davlat bojxona qo‘mitasining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "17³-modda nima haqida?",
+   "Soliq organlarining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "17⁴-modda nima haqida?",
+   "Maxsus avtomatlashtirilgan foto- va video qayd etish texnika vositalari orqali qayd etilgan ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi"
+  ],
+  [
+   "18-modda nima haqida?",
+   "Zaruriy mudofaa"
+  ],
+  [
+   "19-modda nima haqida?",
+   "Oxirgi zarurat"
+  ],
+  [
+   "20-modda nima haqida?",
+   "Aqli norasolik"
+  ],
+  [
+   "21-modda nima haqida?",
+   "Huquqbuzarlikning kam ahamiyatliligi sababli ma’muriy javobgarlikdan ozod qilish. Kam ahamiyatli bo‘lsa, ogohlantirish bilan kifoyalanish"
+  ],
+  [
+   "21¹-modda nima haqida?",
+   "Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish"
+  ],
+  [
+   "21²-modda nima haqida?",
+   "Yarashilganligi munosabati bilan ma’muriy javobgarlikdan ozod qilish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (21²-modda): Ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarlikni _____ yil ichida takroran sodir etgan shaxs tomonlarning yarashuvi munosabati bilan ma’muriy javobgarlikdan ozod qilinmaydi.",
+   "bir"
+  ]
+ ],
+ "4": [
+  [
+   "22-modda nima haqida?",
+   "Ma’muriy jazoning maqsadi"
+  ],
+  [
+   "23-modda nima haqida?",
+   "Ma’muriy jazoning turlari. 8 ta jazo turi"
+  ],
+  [
+   "24-modda nima haqida?",
+   "Asosiy va qo‘shimcha ma’muriy jazo choralari"
+  ],
+  [
+   "24¹-modda nima haqida?",
+   "Ma’muriy ogohlantirish"
+  ],
+  [
+   "25-modda nima haqida?",
+   "Jarima. Jarima: fuqaroga 5, mansabdorga 10, ayrim hollarda 450 BHMgacha"
+  ],
+  [
+   "26-modda nima haqida?",
+   "Haqini to‘lash sharti bilan olib qo‘yish. Ashyoni haqini to‘lab olib qo‘yish"
+  ],
+  [
+   "27-modda nima haqida?",
+   "Musodara qilish. Musodara: haqi to‘lanmaydi"
+  ],
+  [
+   "28-modda nima haqida?",
+   "Maxsus huquqdan mahrum qilish. Maxsus huquqdan mahrum qilish: 3 yilgacha"
+  ],
+  [
+   "28¹-modda nima haqida?",
+   "Haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish"
+  ],
+  [
+   "29-modda nima haqida?",
+   "Ma’muriy qamoqqa olish. Qamoq: 3–15 sutka, favqulodda holatda 30 gacha; homilador, 3 yoshgacha bolali ayol, 18 yoshgacha, I–II guruhga yo‘q"
+  ],
+  [
+   "29¹-modda nima haqida?",
+   "Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish"
+  ],
+  [
+   "29²-modda nima haqida?",
+   "Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar paydo bo‘lishi hamda tarqalishi sharoitida tibbiy yo‘sindagi majburlov chorasini qo‘llash"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (29-modda): Ma’muriy qamoqqa olish _____ sutkadan o‘n besh sutkagacha muddatga, favqulodda holat tartibi sharoitida esa, jamoat tartibiga tajovuz qilganligi uchun — o‘ttiz sutkagacha muddatga qo‘llaniladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (24¹-modda): Ma’muriy ogohlantirish jazo chorasi ayni bir shaxsga nisbatan _____ yil davomida bir martadan ortiq qo‘llanilishi mumkin emas.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (29²-modda): Tibbiy yo‘sindagi majburlov chorasi _____ sutkagacha bo‘lgan muddatda ma’muriy jazo tayinlash bilan birga qo‘llaniladi hamda davlat sanitariya nazorati organlari tomonidan belgilangan joylarda ijro etiladi.",
+   "o‘ttiz"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (28¹-modda): Haq to‘lanadigan jamoat ishlariga jalb etiladigan shaxslar ish haqining _____ foizi aliment majburiyatlari bo‘yicha qarzni to‘lashga yo‘naltiriladi.",
+   "ellik"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (28¹-modda): Haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish huquqbuzarni ijtimoiy foydali jamoat ishlarini bajarishga majburiy ravishda jalb etishdan iborat bo‘lib, u sudlar tomonidan _____ soatdan ikki yuz qirq soatgacha bo‘lgan muddatga tayinlanadi.",
+   "sakkiz"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (25-modda): Fuqaro va xizmatchilarga solinadigan jarimaning eng ko‘p miqdori bazaviy hisoblash miqdorining _____ baravaridan, mansabdor shaxslarga esa — o‘n baravaridan oshmasligi kerak.",
+   "besh"
+  ]
+ ],
+ "5": [
+  [
+   "30-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanilishining umumiy qoidalari"
+  ],
+  [
+   "31-modda nima haqida?",
+   "Ma’muriy javobgarlikni yengillashtiruvchi holatlar. Yengillashtiruvchi holatlar"
+  ],
+  [
+   "32-modda nima haqida?",
+   "Ma’muriy javobgarlikni og‘irlashtiruvchi holatlar. Og‘irlashtiruvchi holatlar"
+  ],
+  [
+   "33-modda nima haqida?",
+   "Yengilroq ma’muriy jazo chorasining qo‘llanilishi"
+  ],
+  [
+   "34-modda nima haqida?",
+   "Bir necha huquqbuzarlikni sodir etganlik uchun ma’muriy jazo qo‘llanish. Har bir huquqbuzarlikka alohida jazo"
+  ],
+  [
+   "34¹-modda nima haqida?",
+   "Yo‘l harakati qoidabuzarliklari bo‘yicha hisoblanadigan jarima ballari belgilangan miqdordan oshganligi uchun ma’muriy jazo qo‘llanilishi"
+  ],
+  [
+   "35-modda nima haqida?",
+   "Ma’muriy qamoq va maxsus huquqdan mahrum etish muddatlarini hisoblash"
+  ],
+  [
+   "36-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish muddatlari. Jazo 1 yildan kechiktirmay qo‘llanadi"
+  ],
+  [
+   "37-modda nima haqida?",
+   "Tugaganidan so‘ng shaxs ma’muriy jazoga tortilmagan deb hisoblanadigan muddat. 1 yil yangi huquqbuzarlik qilmasa, jazolanmagan hisoblanadi"
+  ],
+  [
+   "38-modda nima haqida?",
+   "Yetkazilgan zararni qoplash majburiyatini yuklash"
+  ],
+  [
+   "39-modda nima haqida?",
+   "Bajarilmaganligi uchun ma’muriy jazo qo‘llanilgan vazifani ijro etish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (34¹-modda): Hisoblangan jarima ballari _____ yil davomida o‘n ikki balldan oshgan hollarda, oxirgi sodir etilgan huquqbuzarlik uchun ushbu Kodeksning 24 va 28-moddalariga muvofiq qo‘shimcha jazo tariqasida haydovchi transport vositalarini boshqarish huquqidan mahrum qilinadi.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (34¹-modda): Jarima ballari ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarliklardan biri birinchi marta sodir etilgan kundan e’tiboran _____ yil davomida hisoblab boriladi.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (37-modda): Basharti ma’muriy jazoga tortilgan shaxs shu jazoni o‘tash muddati tugagan kundan boshlab _____ yil mobaynida yangi ma’muriy huquqbuzarlik sodir etmagan bo‘lsa, mazkur shaxs ma’muriy jazoga tortilmagan deb hisoblanadi.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (36-modda): Ma’muriy jazo huquqbuzarlik sodir etilgan kundan boshlab, davom etayotgan huquqbuzarliklar uchun esa, huquqbuzarlik aniqlangan kundan boshlab _____ yildan kechiktirmay qo‘llanilishi mumkin.",
+   "bir"
+  ]
+ ],
+ "6": [
+  [
+   "40-modda nima haqida?",
+   "Tuhmat"
+  ],
+  [
+   "41-modda nima haqida?",
+   "Haqorat qilish"
+  ],
+  [
+   "41¹-modda nima haqida?",
+   "Shahvoniy shilqimlik qilish"
+  ],
+  [
+   "42-modda nima haqida?",
+   "Davlat tili to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "43-modda nima haqida?",
+   "Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "44-modda nima haqida?",
+   "Hujjatlar bilan tanishib chiqishni asossiz ravishda rad etish"
+  ],
+  [
+   "45-modda nima haqida?",
+   "Fuqarolarning turar joyi daxlsizligini buzish"
+  ],
+  [
+   "46-modda nima haqida?",
+   "Fuqaroga ma’naviy yoki moddiy zarar yetkazishi mumkin bo‘lgan ma’lumotlarni oshkor etish"
+  ],
+  [
+   "46¹-modda nima haqida?",
+   "Shaxsiy hayot daxlsizligini buzish"
+  ],
+  [
+   "46²-modda nima haqida?",
+   "Shaxsga doir ma’lumotlar to‘g‘risidagi qonunchilikni buzish"
+  ]
+ ],
+ "7": [
+  [
+   "47-modda nima haqida?",
+   "Bolalarni tarbiyalash borasidagi majburiyatlarni bajarmaslik, ularga g‘amxo‘rlik ko‘rsatmaslik, tarbiya va ta’lim berish jarayonida ularga nisbatan zo‘ravonlik sodir etish. Bola tarbiyasi majburiyatini bajarmaslik"
+  ],
+  [
+   "47¹-modda nima haqida?",
+   "Yetim bolalar yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalar to‘g‘risidagi ma’lumotlarni vasiylik va homiylik organiga xabar qilmaslik"
+  ],
+  [
+   "47²-modda nima haqida?",
+   "Yetim bolalarni yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirishda qonunchilik talablarini buzish"
+  ],
+  [
+   "47³-modda nima haqida?",
+   "Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish"
+  ],
+  [
+   "47⁴-modda nima haqida?",
+   "Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash"
+  ],
+  [
+   "47⁵-modda nima haqida?",
+   "Ota-onani moddiy ta’minlashdan bo‘yin tovlash"
+  ],
+  [
+   "47⁶-modda nima haqida?",
+   "Bolani chet davlat hududida nazoratsiz qoldirish"
+  ],
+  [
+   "47⁷-modda nima haqida?",
+   "Ota-onaning o‘z voyaga yetmagan bolalariga vasiy yoki homiy tayinlash bo‘yicha majburiyatlarini bajarmasligi"
+  ],
+  [
+   "47⁸-modda nima haqida?",
+   "Ikki yoki undan ortiq xotin bilan er-xotin bo‘lib yashashni targ‘ib qilish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (47⁶-modda): Otaning, onaning yoki ular o‘rnini bosuvchi shaxsning yoxud hamrohlik qiluvchi shaxsning iltimosnomasiga ko‘ra mazkur muddat yana _____ kunga uzaytirilishi mumkin.",
+   "o‘ttiz"
+  ]
+ ],
+ "8": [
+  [
+   "48-modda nima haqida?",
+   "Vasiylik huquqini suiiste’mol qilish"
+  ],
+  [
+   "49-modda nima haqida?",
+   "Mehnat va mehnatni muhofaza qilish to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "49¹-modda nima haqida?",
+   "Voyaga yetmagan shaxslarning mehnatidan foydalanishga yo‘l qo‘yilmasligi to‘g‘risidagi talablarni buzish"
+  ],
+  [
+   "49²-modda nima haqida?",
+   "Ish beruvchining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilik talablarini bajarmaslik"
+  ],
+  [
+   "49³-modda nima haqida?",
+   "Vaqtincha mehnatga qobiliyatsizlik, homiladorlik va tug‘ish nafaqalarini to‘lash bo‘yicha majburiyatdan bo‘yin tovlash"
+  ],
+  [
+   "49⁴-modda nima haqida?",
+   "Xorijiy ishchi kuchini O‘zbekiston Respublikasiga jalb qilish va undan foydalanish tartibini buzish"
+  ],
+  [
+   "50-modda nima haqida?",
+   "Aholini ish bilan ta’minlash to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "50¹-modda nima haqida?",
+   "Xususiy bandlik agentliklari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "51-modda nima haqida?",
+   "Mehnatga ma’muriy tarzda majburlash"
+  ],
+  [
+   "51¹-modda nima haqida?",
+   "Nogironligi bo‘lgan shaxslarning huquqlari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (50¹-modda): Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan huquqbuzarliklar ma’muriy jazo qo‘llanilganidan keyin _____ yil davomida takror sodir etilgan bo‘lsa, —",
+   "bir"
+  ]
+ ],
+ "9": [
+  [
+   "51²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Markaziy saylov komissiyasining, saylov komissiyalarining, referendum o‘tkazuvchi komissiyalarning faoliyatiga aralashish"
+  ],
+  [
+   "51³-modda nima haqida?",
+   "O‘zbekiston Respublikasi Markaziy saylov komissiyasining, saylov komissiyalarining, referendum o‘tkazuvchi komissiyalarning qarorlarini ijro etmaslik"
+  ],
+  [
+   "51⁴-modda nima haqida?",
+   "Nomzodning, ishonchli vakilning, kuzatuvchining yoki siyosiy partiya vakolatli vakilining huquqlarini buzish"
+  ],
+  [
+   "51⁵-modda nima haqida?",
+   "Saylovoldi tashviqotini, referendumga qo‘yilgan masalalar yuzasidan tashviqot olib borish shartlari va tartibini buzish"
+  ],
+  [
+   "51⁶-modda nima haqida?",
+   "Nomzodlar, siyosiy partiyalar to‘g‘risida yolg‘on ma’lumotlarni tarqatish"
+  ],
+  [
+   "51⁷-modda nima haqida?",
+   "Saylovga yoki referendumga tayyorgarlik ko‘rish va saylov yoki referendum o‘tkazish jarayonida axborot hamda tashviqot materiallarini qasddan yo‘q qilib yuborish yoki ularga qasddan shikast yetkazish"
+  ],
+  [
+   "51⁸-modda nima haqida?",
+   "Saylovni yoki referendumni moliyalashtirish tartibini buzish"
+  ],
+  [
+   "51⁹-modda nima haqida?",
+   "Jamoatchilik fikri so‘rovlari natijalarini, saylov yoki referendum natijalari taxminlarini chop etish (e’lon qilish) tartibini buzish"
+  ],
+  [
+   "51¹⁰-modda nima haqida?",
+   "Saylov (ovoz berish) byulletenlarini berish tartibini buzish"
+  ],
+  [
+   "51¹¹-modda nima haqida?",
+   "Saylovda ishtirok etish uchun ajratilgan davlat mablag‘lari to‘g‘risidagi moliyaviy hisobotlarni taqdim etish tartibini buzish"
+  ]
+ ],
+ "10": [
+  [
+   "52-modda nima haqida?",
+   "Yengil tan jarohati yetkazish"
+  ],
+  [
+   "53-modda nima haqida?",
+   "Sanitariya qonunchiligini buzish"
+  ],
+  [
+   "54-modda nima haqida?",
+   "Epidemiyalarga qarshi kurash qoidalarini buzish"
+  ],
+  [
+   "55-modda nima haqida?",
+   "Radiatsion xavfsizlikka doir qoidalar, normalar, yo‘riqnomalar va boshqa talablarni buzish"
+  ],
+  [
+   "56-modda nima haqida?",
+   "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini oz miqdorda g‘ayriqonuniy ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish"
+  ],
+  [
+   "56¹-modda nima haqida?",
+   "Jamoat joylarida tamaki mahsulotini iste’mol qilish"
+  ],
+  [
+   "56²-modda nima haqida?",
+   "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan kuchli ta’sir qiluvchi moddalarni targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish"
+  ],
+  [
+   "56³-modda nima haqida?",
+   "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari hisoblanmaydigan alohida toifadagi kuchli ta’sir qiluvchi moddalarni o‘tkazish maqsadini ko‘zlamay qonunga xilof ravishda tayyorlash, olish, saqlash, tashish yoki jo‘natish"
+  ],
+  [
+   "56⁴-modda nima haqida?",
+   "Giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini targ‘ib qiluvchi mahsulotni tayyorlash, tarqatish, reklama qilish, namoyish etish"
+  ],
+  [
+   "57-modda nima haqida?",
+   "Tanosil kasalligi yoki OIV kasalligi/OITS yuqadigan manbani yashirish"
+  ],
+  [
+   "58-modda nima haqida?",
+   "Tanosil kasalligiga yoki OIV kasalligi/OITSga uchragan shaxslarning tekshirishdan bo‘yin tovlashi"
+  ],
+  [
+   "59-modda nima haqida?",
+   "OIV kasalligi/OITS yuqqan-yuqmaganligini aniqlash uchun tibbiy ko‘rikdan o‘tkazishda, shuningdek tibbiy va kosmetik muolajalarni o‘tkazishda xavfsizlikni yetarli darajada ta’minlamaganlik"
+  ],
+  [
+   "59¹-modda nima haqida?",
+   "Hayoti yoki sog‘lig‘i uchun xavfli holatda bo‘lgan shaxsga shoshilinch va (yoki) kechiktirib bo‘lmaydigan tibbiy yordam ko‘rsatishni asossiz ravishda rad etish"
+  ],
+  [
+   "59²-modda nima haqida?",
+   "Oilaviy (maishiy) zo‘ravonlik"
+  ],
+  [
+   "59³-modda nima haqida?",
+   "Psixologik yordam ko‘rsatish tartibini buzish"
+  ],
+  [
+   "59⁴-modda nima haqida?",
+   "Ma’rifiy faoliyatni amalga oshirish tartibini buzish"
+  ],
+  [
+   "59⁵-modda nima haqida?",
+   "Xalq tabobati to‘g‘risidagi qonunchilikni buzish"
+  ]
+ ],
+ "11": [
+  [
+   "60-modda nima haqida?",
+   "Tabiiy resurslarga egalik huquqini buzish"
+  ],
+  [
+   "60¹-modda nima haqida?",
+   "Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha choralar ko‘rmaslik"
+  ],
+  [
+   "61-modda nima haqida?",
+   "Oz miqdorda talon-toroj qilish. Oz miqdorda talon-toroj"
+  ],
+  [
+   "61¹-modda nima haqida?",
+   "Nodavlat tijorat tashkilotining yoki boshqa nodavlat tashkilotining xizmatchisini pora evaziga og‘dirib olish"
+  ],
+  [
+   "61²-modda nima haqida?",
+   "Mulkni qasddan nobud qilish yoki unga zarar yetkazish"
+  ],
+  [
+   "62-modda nima haqida?",
+   "Topib olingan mol-mulkni yashirish"
+  ],
+  [
+   "63-modda nima haqida?",
+   "G‘ayriqonuniy ov, baliq ovlash mahsulotini, yovvoyi holda o‘suvchi o‘simliklarni yig‘ish va tayyorlash mahsulotini qabul qilib olish"
+  ],
+  [
+   "64-modda nima haqida?",
+   "Moddiy madaniy meros obyektlarini muhofaza qilish va ulardan foydalanish qoidalarini buzish"
+  ],
+  [
+   "64¹-modda nima haqida?",
+   "Moddiy madaniy meros obyektlariga nisbatan hurmatsizlik bilan munosabatda bo‘lish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (61-modda): Basharti talon-toroj qilingan mulkning qiymati bazaviy hisoblash miqdorining _____ baravaridan oshmasa, bunday talon-toroj oz miqdordagi talon-toroj qilish deb hisoblanadi.",
+   "o‘ttiz"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (62-modda): Topib olingan yoki tasodifan qo‘liga tushib qolgan qiymati bazaviy hisoblash miqdorining _____ baravaridan ortiq bo‘lgan o‘zganing mol-mulkini yashirish —",
+   "uch"
+  ]
+ ],
+ "12": [
+  [
+   "65-modda nima haqida?",
+   "Yerlardan xo‘jasizlarcha foydalanish yoki ularni yaroqsiz holga tushirish"
+  ],
+  [
+   "66-modda nima haqida?",
+   "Yer berish tartibini buzish"
+  ],
+  [
+   "67-modda nima haqida?",
+   "Vaqtincha egallab turilgan yer uchastkalarini o‘z vaqtida qaytarib bermaslik yoki ularni ruxsat etilgan foydalanishning asosiy turiga muvofiq foydalanish uchun yaroqli holga keltirmaslik"
+  ],
+  [
+   "68-modda nima haqida?",
+   "Yer tuzish loyihalaridan o‘zboshimchalik bilan chetga chiqish"
+  ],
+  [
+   "68¹-modda nima haqida?",
+   "Ko‘chmas mulkka bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish uchun o‘z vaqtida murojaat etmaslik"
+  ],
+  [
+   "68²-modda nima haqida?",
+   "Davlat kadastrlarini yuritish qoidalarini buzish"
+  ],
+  [
+   "69-modda nima haqida?",
+   "Chegara belgilarini, geodezik punktlarni va cheklov belgilarini yo‘q qilish yoki shikastlantirish"
+  ],
+  [
+   "70-modda nima haqida?",
+   "Yer osti boyliklarini muhofaza qilish va ulardan foydalanish talablarini buzish"
+  ],
+  [
+   "70¹-modda nima haqida?",
+   "Daryolarning o‘zanlarini tozalashga va qirg‘oqlarini mustahkamlashga doir ishlarni amalga oshirish tartibini buzish"
+  ],
+  [
+   "70²-modda nima haqida?",
+   "Foydali qazilmalarni ruxsatnomasiz qazib olish"
+  ],
+  [
+   "71-modda nima haqida?",
+   "Yer osti boyliklarini geologik jihatdan o‘rganish ishlarini olib borish qoidalari va talablarini buzish"
+  ],
+  [
+   "72-modda nima haqida?",
+   "Suv resurslarini muhofaza qilish qoidalarini buzish"
+  ]
+ ],
+ "13": [
+  [
+   "74-modda nima haqida?",
+   "Suvdan foydalanish va suv iste’moli qoidalarini buzish"
+  ],
+  [
+   "75-modda nima haqida?",
+   "Suvlarning davlat hisobini yuritish qoidalarini buzish"
+  ],
+  [
+   "76-modda nima haqida?",
+   "Suv xo‘jaligi obyektlari va qurilmalarini shikastlantirish, ulardan foydalanish qoidalarini buzish, shuningdek gidrotexnika inshootlarining xavfsizligi to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "77-modda nima haqida?",
+   "O‘rmon fondi yerlaridan foydalanish qoidalarini buzish"
+  ],
+  [
+   "77¹-modda nima haqida?",
+   "Qonunga xilof ravishda o‘rmon fondi yerlarini berish va ularda bino-inshootlar qurish"
+  ],
+  [
+   "78-modda nima haqida?",
+   "Kesiladigan o‘rmon fondidan foydalanish tartibini buzish"
+  ],
+  [
+   "79-modda nima haqida?",
+   "Daraxtlarni, butalarni, boshqa o‘simliklarni va nihollarni qonunga xilof ravishda kesish, kundakov qilish, shikastlantirish, yo‘q qilish yoki boshqa joyga ko‘chirib o‘tkazish"
+  ],
+  [
+   "79¹-modda nima haqida?",
+   "O‘simlik dunyosi obyektlarini yig‘ish, tayyorlash va ulardan foydalanish tartibi hamda shartlarini buzish"
+  ],
+  [
+   "80-modda nima haqida?",
+   "O‘rmonlarni tiklash qoidalarini buzish"
+  ],
+  [
+   "81-modda nima haqida?",
+   "Qizil kitobga kiritilgan o‘simliklarni yig‘ish"
+  ],
+  [
+   "82-modda nima haqida?",
+   "Muhofaza etiladigan tabiiy hududlarning rejimini buzish"
+  ],
+  [
+   "83-modda nima haqida?",
+   "O‘rmon uchun foydali faunani yo‘q qilib yuborish"
+  ]
+ ],
+ "14": [
+  [
+   "84-modda nima haqida?",
+   "O‘rmonlarda yong‘in xavfsizligi talablarini buzish"
+  ],
+  [
+   "85-modda nima haqida?",
+   "Ifloslantiruvchi moddalar va biologik organizmlarni atmosfera havosiga chiqarib tashlash, unga zararli fizikaviy ta’sir ko‘rsatish yoki atmosfera havosidan belgilangan talablarni buzgan holda foydalanish"
+  ],
+  [
+   "85¹-modda nima haqida?",
+   "Qurilish maydonlarida atmosfera havosini muhofaza qilish talablariga rioya etmaslik"
+  ],
+  [
+   "86-modda nima haqida?",
+   "Atmosferaga chiqariladigan zararli moddalarni tozalash inshootidan foydalanish qoidalarini buzish, shuningdek undan foydalanmaslik"
+  ],
+  [
+   "86¹-modda nima haqida?",
+   "Ozon qatlamiga zararli ta’sir ko‘rsatishning oldini olishga doir talablarni buzish"
+  ],
+  [
+   "86²-modda nima haqida?",
+   "Atrof-muhit davlat monitoringi tizimining yagona geoaxborot ma’lumotlar bazasidan foydalanish talablarini buzish"
+  ],
+  [
+   "87-modda nima haqida?",
+   "Chiqindilarda ifloslantiruvchi moddalar normativdan ortiq bo‘lgan transport va boshqa harakatlanuvchi vositalar va qurilmalarni tayyorlash hamda foydalanishga chiqarish"
+  ],
+  [
+   "88-modda nima haqida?",
+   "Atmosfera havosini muhofaza qilish talablariga rioya qilmaslik"
+  ],
+  [
+   "89-modda nima haqida?",
+   "O‘simliklarni himoya qilish vositalari va boshqa dorilarni shuningdek kuchli ta’sir etuvchi zaharli moddalarni hamda bug‘lanuvchan birikmalarni tashish, saqlash va qo‘llanish qoidalarini buzish"
+  ],
+  [
+   "89¹-modda nima haqida?",
+   "Ishlatish taqiqlangan va ishga yaroqsiz bo‘lib qolgan kimyoviy moddalarni zararsizlantirish qoidalarini buzish"
+  ],
+  [
+   "90-modda nima haqida?",
+   "Ov qilish va baliq ovlash qoidalarini, shuningdek hayvonot dunyosidan foydalanishning boshqa turlarini amalga oshirish qoidalarini buzish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (90-modda): Ushbu moddaning birinchi qismida nazarda tutilgan xuddi shunday huquqbuzarlikni ma’muriy jazo chorasi _____ marta qo‘llanilganidan keyin bir yil davomida takror sodir etish, –",
+   "ikki"
+  ]
+ ],
+ "15": [
+  [
+   "90¹-modda nima haqida?",
+   "Ov qilish va baliq ovlashning taqiqlangan qurollarini yoki vositalarini tayyorlash, olib kirish, saqlash, tashish yoki yuborish, olish yoxud sotish"
+  ],
+  [
+   "91-modda nima haqida?",
+   "Sanoat chiqindilarini, maishiy chiqindilarni va boshqa chiqindilarni to‘plash, tashish, joylashtirish, zararsizlantirish, saqlash, utilizatsiya qilish, qayta ishlash, realizatsiya qilish chog‘ida tabiatni muhofaza qilish talablarini buzish"
+  ],
+  [
+   "91¹-modda nima haqida?",
+   "Belgilanmagan joylarga qattiq maishiy chiqindilarni va qurilish chiqindilarini tashlash, shuningdek suyuq maishiy chiqindilarni to‘kish"
+  ],
+  [
+   "91²-modda nima haqida?",
+   "Sanitar tozalash infratuzilmasi obyektlarini joylashtirish va ulardan foydalanish bo‘yicha talablarni buzish"
+  ],
+  [
+   "91³-modda nima haqida?",
+   "Chiqindilar bilan bog‘liq ishlarni amalga oshirish sohasida dastlabki hisobga olish va nazorat qilish tartibini buzish"
+  ],
+  [
+   "91⁴-modda nima haqida?",
+   "Chiqindilar to‘plash maydonchalaridan va ularning qo‘riqlanmaydigan (modulli) inshootlaridan qayta ishlanadigan toifaga mansub chiqindilarni qonunga xilof ravishda to‘plash va olib chiqib ketish"
+  ],
+  [
+   "92-modda nima haqida?",
+   "Hayvonlar yashaydigan muhitni muhofaza qilish qoidalarini, zoologik va botanik kolleksiyalarni vujudga keltirish va ular bilan savdo qilish qoidalarini buzish, xuddi shuningdek hayvonlarni o‘zboshimchalik bilan boshqa joyga ko‘chirish, iqlimlashtirish yoki chatishtirish"
+  ],
+  [
+   "92¹-modda nima haqida?",
+   "Saqlanishi taqiqlangan yovvoyi hayvonlarni saqlash"
+  ],
+  [
+   "93-modda nima haqida?",
+   "Qizil kitobga kiritilgan hayvonlar va o‘simliklar turlarini saqlashga zarar keltiradi deb topilgan hayvonlar yoki o‘simliklarni qonunga xilof ravishda olib kelish"
+  ],
+  [
+   "94-modda nima haqida?",
+   "Noyob yoki yo‘q bo‘lib ketish xavfida turgan hayvonlarni yo‘q qilib yuborish, o‘lja qilish yoxud shunday hayvonlarning qirilib ketishiga, sog‘i kamayib ketishiga yoki yashash muhiti buzilishiga sabab bo‘lishi mumkin bo‘lgan boshqa harakatlar sodir etish"
+  ],
+  [
+   "95-modda nima haqida?",
+   "Tabiiy muhitni tiklash, tabiiy zaxiralarni qayta hosil qilish va tabiiy muhitga zararli ta’sir ko‘rsatish oqibatlarini bartaraf etish choralarini ko‘rmaganlik"
+  ],
+  [
+   "96-modda nima haqida?",
+   "Loyihalarni davlat ekologik (sanitariya-ekologik) ekspertizasining ijobiy xulosasisiz ro‘yobga chiqarish"
+  ]
+ ],
+ "16": [
+  [
+   "97-modda nima haqida?",
+   "O‘zbekiston Respublikasi Sanoat xavfsizligi davlat qo‘mitasi organlari nazorati ostidagi obyektlarda sanoat xavfsizligi talablarini buzish"
+  ],
+  [
+   "97¹-modda nima haqida?",
+   "Istirohat bog‘larining attraksionlaridan foydalanishda qonunchilik va texnik jihatdan tartibga solish sohasidagi normativ hujjatlar talablarini buzish"
+  ],
+  [
+   "98-modda nima haqida?",
+   "Portlovchi hamda radioaktiv materiallarni (manbalarni) hisobga olish, saqlash va ulardan foydalanish qoidalarini buzish"
+  ],
+  [
+   "99-modda nima haqida?",
+   "Shaharsozlik to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "100-modda nima haqida?",
+   "Elektr va issiqlik energiyasini behuda sarflash"
+  ],
+  [
+   "101-modda nima haqida?",
+   "Elektr, issiqlik energiyasi, gazdan foydalanish qoidalarini buzish"
+  ],
+  [
+   "102-modda nima haqida?",
+   "Elektr tarmoqlarini muhofaza qilish qoidalarini buzish"
+  ],
+  [
+   "103-modda nima haqida?",
+   "Gazdan yoqilg‘i yoki xom ashyo sifatida foydalanish bilan bog‘liq bo‘lgan huquqbuzarliklar"
+  ]
+ ],
+ "17": [
+  [
+   "104-modda nima haqida?",
+   "Ekinzorlarni payhon qilish, qishloq xo‘jalik ekinlarining dalada to‘plab qo‘yilgan hosiliga zarar yetkazish yoki uni yo‘q qilib yuborish, ko‘chatlarga shikast yetkazish"
+  ],
+  [
+   "104¹-modda nima haqida?",
+   "Qishloq xo‘jalik ekinlarining navini yangilash va nav joylashtirish tartibini buzish"
+  ],
+  [
+   "104²-modda nima haqida?",
+   "Qishloq xo‘jaligi mahsulotini va urug‘liklarni qabul qilish, saqlash, qayta ishlash va ulardan foydalanish tartibini buzish"
+  ],
+  [
+   "105-modda nima haqida?",
+   "Tarkibida giyohvand moddalar bo‘lgan ekinlarni qo‘riqlashni ta’minlash choralarini ko‘rmaganlik"
+  ],
+  [
+   "106-modda nima haqida?",
+   "Yovvoyi nashani yo‘q qilib yuborish choralarini ko‘rmaganlik"
+  ],
+  [
+   "107-modda nima haqida?",
+   "O‘simliklar karantini obyektlariga va boshqa zararli organizmlarga qarshi kurashishga doir fitosanitariya talablarini (choralarini) hamda boshqa qoidalarni buzish"
+  ],
+  [
+   "108-modda nima haqida?",
+   "Karantin ostidagi mahsulotlarni olib kirish va olib chiqish qoidalarini buzish"
+  ],
+  [
+   "109-modda nima haqida?",
+   "Veterinariya, veterinariya-sanitariya qoidalari va normalarini buzish"
+  ],
+  [
+   "110-modda nima haqida?",
+   "Hayvonlarni saqlash qoidalarini buzish"
+  ],
+  [
+   "111-modda nima haqida?",
+   "Hayvonlarga nisbatan shafqatsiz munosabatda bo‘lish"
+  ],
+  [
+   "112-modda nima haqida?",
+   "Traktorchi-mashinistlar tomonidan qishloq xo‘jalik mashinalaridan texnik jihatdan foydalanish va texnika xavfsizligi qoidalarini qo‘pol ravishda buzish"
+  ]
+ ],
+ "18": [
+  [
+   "113-modda nima haqida?",
+   "Temir yo‘l transportida harakat xavfsizligi qoidalarini buzish"
+  ],
+  [
+   "113¹-modda nima haqida?",
+   "Temir yo‘l transportida va metropolitenda harakat va tashish xavfsizligi talablarini hamda yo‘lovchilarni, bagajni va yuk bagajini tashish qoidalarini buzish"
+  ],
+  [
+   "114-modda nima haqida?",
+   "Temir yo‘l transporti vositalaridan foydalanish qoidalarini buzish"
+  ],
+  [
+   "115-modda nima haqida?",
+   "Metropolitendan foydalanish qoidalarini buzish"
+  ],
+  [
+   "116-modda nima haqida?",
+   "Uchish xavfsizligi qoidalarini buzish"
+  ],
+  [
+   "116¹-modda nima haqida?",
+   "Havo kemasidan foydalanish vaqtida lazer nurini yo‘naltirish orqali xalaqit berish"
+  ],
+  [
+   "116²-modda nima haqida?",
+   "O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsatsiz) foydalanish"
+  ],
+  [
+   "116³-modda nima haqida?",
+   "Aviatsiya xavfsizligini ta’minlashga doir talablarni buzish"
+  ],
+  [
+   "117-modda nima haqida?",
+   "Havo kemasida yurish-turish qoidalarini buzish"
+  ],
+  [
+   "118-modda nima haqida?",
+   "Suv transportida harakat xavfsizligi qoidalarini buzish"
+  ],
+  [
+   "119-modda nima haqida?",
+   "Kemalarni yoki kichik hajmli kemalarni ro‘yxatdan o‘tkazish, shuningdek bunday kemalardan va ular turadigan bazalardan (inshootlardan) foydalanish to‘g‘risidagi qonunchilik hujjatlarini buzish"
+  ],
+  [
+   "120-modda nima haqida?",
+   "Portlarda yuklarni ortish, tushirish va taxlash qoidalarini buzish"
+  ],
+  [
+   "121-modda nima haqida?",
+   "Transport vositalarining ichki jihozlariga shikast yetkazish"
+  ]
+ ],
+ "19": [
+  [
+   "123-modda nima haqida?",
+   "Transport vositalaridan axlat yoki boshqa narsalarni tashlab yuborish"
+  ],
+  [
+   "124-modda nima haqida?",
+   "Transportda yong‘in xavfsizligi qoidalarini buzish"
+  ],
+  [
+   "125-modda nima haqida?",
+   "Transport vositalaridan foydalanish qoidalarini buzish"
+  ],
+  [
+   "125¹-modda nima haqida?",
+   "Yuk tashish qoidalarini, shatakka olish qoidalarini buzish"
+  ],
+  [
+   "125²-modda nima haqida?",
+   "Boshqa davlatlarda ro‘yxatdan o‘tkazilgan yuklarni va (yoki) yo‘lovchilarni tashish uchun mo‘ljallangan avtotransport vositalaridan qonunga xilof ravishda foydalanish"
+  ],
+  [
+   "125³-modda nima haqida?",
+   "Siqilgan tabiiy gazda, suyultirilgan neft gazida yoki dizel va gazsimon yoqilg‘i aralashmasida ishlaydigan transport vositalaridan foydalanishda xavfsizlik qoidalarini buzish"
+  ],
+  [
+   "125⁴-modda nima haqida?",
+   "Avtomobil transportida muntazam yo‘nalishlarda yo‘lovchilarni tashish qoidalarini buzish"
+  ],
+  [
+   "126-modda nima haqida?",
+   "Ko‘zgusimon va (yoki) tusi o‘zgartirilgan (qoraytirilgan) oynali, shuningdek tevarak-atrofni ko‘rishni cheklaydigan qoplamali transport vositalaridan foydalanish"
+  ],
+  [
+   "127-modda nima haqida?",
+   "Transport vositalarining tovush chiqaruvchi, yorituvchi va boshqa qurilmalaridan foydalanish, ularni o‘rnatish qoidalarini buzish"
+  ],
+  [
+   "128-modda nima haqida?",
+   "Haydovchilarning transport vositalarini trotuarlardan, piyodalar va velosiped yo‘lkalaridan, yashil maydonlardan yurgizishi, yo‘l belgilari va yo‘l harakatining boshqa qoidalari talablariga rioya etmasligi"
+  ],
+  [
+   "128¹-modda nima haqida?",
+   "Transport vositasini boshqarish vaqtida haydovchilarning telefondan foydalanishi"
+  ],
+  [
+   "128²-modda nima haqida?",
+   "Transport vositasini boshqarish vaqtida tele-, videodasturlarni tomosha qilish maqsadida monitordan (displeydan) foydalanish"
+  ],
+  [
+   "128³-modda nima haqida?",
+   "Transport vositalari haydovchilarining belgilangan harakat tezligini oshirib yuborishi"
+  ],
+  [
+   "128⁴-modda nima haqida?",
+   "Transport vositalari haydovchilarining svetoforning taqiqlovchi signaliga yoki yo‘l harakatini tartibga soluvchining taqiqlovchi ishorasiga bo‘ysunmasdan to‘xtash chizig‘ini bosib kirishi va o‘tishi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (125¹-modda): Yuk bilan yoki yuksiz holdagi gabarit o‘lchamlari, shuningdek umumiy haqiqiy vazni, o‘qqa tushuvchi og‘irligi belgilangan normadan _____ foizdan yigirma foizgacha ortiq bo‘lgan transport vositalarida yo‘lga chiqish, —",
+   "o‘n"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (125¹-modda): Yuk bilan yoki yuksiz holdagi gabarit o‘lchamlari, shuningdek umumiy haqiqiy vazni, o‘qqa tushuvchi og‘irligi belgilangan normadan _____ foizgacha ortiq bo‘lgan transport vositalarida yo‘lga chiqish, —",
+   "o‘n"
+  ]
+ ],
+ "20": [
+  [
+   "128⁵-modda nima haqida?",
+   "Transport vositalari haydovchilarining xalaqit berishi yoki avariya holatini yuzaga keltirishi, yo‘lning qarama-qarshi harakatlanish uchun mo‘ljallangan tomoniga yoki bo‘lagiga chiqishi"
+  ],
+  [
+   "128⁶-modda nima haqida?",
+   "Transport vositalari haydovchilarining to‘xtash yoki to‘xtab turish qoidalarini buzishi"
+  ],
+  [
+   "128⁷-modda nima haqida?",
+   "Yo‘nalishli transport vositalari uchun alohida ajratilgan tasmasi bor yo‘ldan transport vositalarining harakatlanishi"
+  ],
+  [
+   "128⁸-modda nima haqida?",
+   "Transport vositasida odam tashish qoidalarini buzish"
+  ],
+  [
+   "128⁹-modda nima haqida?",
+   "Transport vositalarini quvib o‘tish qoidalarini buzish"
+  ],
+  [
+   "128¹⁰-modda nima haqida?",
+   "Yo‘l bezoriligi"
+  ],
+  [
+   "129-modda nima haqida?",
+   "Transport vositalari haydovchilarining yo‘l harakati xavfsizligiga tahdid soluvchi guruh bo‘lib harakat qilishda qatnashishi"
+  ],
+  [
+   "130-modda nima haqida?",
+   "Transport vositalari haydovchilarining temir yo‘lning o‘tish joylaridan o‘tish qoidalarini buzishi"
+  ],
+  [
+   "131-modda nima haqida?",
+   "Transport vositalarini mastlik holatida boshqarish"
+  ],
+  [
+   "132-modda nima haqida?",
+   "Kema haydovchilarining kemalarni yoki kichik hajmli kemalarni mast holda boshqarishi"
+  ],
+  [
+   "133-modda nima haqida?",
+   "Transport vositalari haydovchilarining yo‘l harakati qoidalarini buzishi jabrlanuvchiga yengil tan jarohati yoki ancha miqdorda moddiy zarar yetkazilishiga olib kelishi"
+  ],
+  [
+   "133¹-modda nima haqida?",
+   "Kemalar, shuningdek kichik hajmli kemalar haydovchilarining kemalar yoki kichik hajmli kemalarning harakat (suzish) xavfsizligi qoidalarini buzishi"
+  ],
+  [
+   "134-modda nima haqida?",
+   "Haydovchilarning yo‘l harakati qoidalarini buzishi transport vositalarining yoki boshqa mol-mulkning shikastlanishiga olib kelishi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (133-modda): Ancha miqdordagi moddiy zarar deganda, bazaviy hisoblash miqdorining _____ baravari miqdoridan oshib ketgan zarar tushuniladi.",
+   "besh"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (128⁷-modda): Ushbu moddaning birinchi qismida nazarda tutilgan xuddi shunday huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin _____ yil davomida takror sodir etish, —",
+   "bir"
+  ]
+ ],
+ "21": [
+  [
+   "135-modda nima haqida?",
+   "Yo‘l harakati qoidalarida nazarda tutilgan hujjatlari bo‘lmagan shaxslarning transport vositalarini boshqarishi"
+  ],
+  [
+   "135¹-modda nima haqida?",
+   "Transport vositalari egalarining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilikning talablarini buzish"
+  ],
+  [
+   "136-modda nima haqida?",
+   "Transport vositalari haydovchilarining va yo‘l harakati boshqa ishtirokchilarining mastligi yoki mast emasligini aniqlash uchun tekshiruvdan o‘tishdan bo‘yin tovlashi"
+  ],
+  [
+   "137-modda nima haqida?",
+   "Yo‘l-transport hodisasi yuz bergan joydan ketib qolish"
+  ],
+  [
+   "138-modda nima haqida?",
+   "Piyodalar va yo‘l harakati boshqa ishtirokchilarining yo‘l harakati qoidalarini buzishi"
+  ],
+  [
+   "139-modda nima haqida?",
+   "Nosoz transport vositalarini yo‘lga chiqarish va transport vositalaridan foydalanish qoidalarini boshqacha tarzda buzish"
+  ],
+  [
+   "140-modda nima haqida?",
+   "Mastlik holatidagi shaxsning transport vositasini boshqarishiga yo‘l qo‘yish yoki boshqarishni unga topshirish"
+  ],
+  [
+   "142-modda nima haqida?",
+   "Xavfli moddalar va ashyolarni transportda tashish qoidalarini buzish"
+  ],
+  [
+   "143-modda nima haqida?",
+   "Kira haqi to‘lamasdan yuk olib yurish"
+  ],
+  [
+   "144-modda nima haqida?",
+   "Transportda chiptasiz yurish"
+  ],
+  [
+   "145-modda nima haqida?",
+   "Yo‘lovchilarni chiptasiz tashish"
+  ],
+  [
+   "146-modda nima haqida?",
+   "Havo, temir yo‘l, suv va avtomobil transportida yuklarning saqlanishini ta’minlash qoidalarini buzish"
+  ],
+  [
+   "146¹-modda nima haqida?",
+   "Tashuvchining o‘z fuqarolik javobgarligini majburiy sug‘urta qilish bo‘yicha majburiyatini bajarmasligi"
+  ],
+  [
+   "147-modda nima haqida?",
+   "Yo‘llarga, yo‘l inshootlariga, yo‘l harakatini tartibga solib turuvchi texnik vositalarga shikast yetkazish, ularni saqlash qoidalarini buzish, yo‘l harakatini tashkil etish talablarini bajarmaslik"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (144-modda): Yo‘lovchining transportda chiptasiz yurishi, _____ yoshdan o‘n olti yoshgacha bo‘lgan bolalarni chiptasiz olib yurish:",
+   "o‘n"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (144-modda): Shahar atrofiga qatnaydigan poyezdlarda, mahalliy va uzoq masofaga qatnaydigan poyezdlarda _____ yoshdan o‘n yoshgacha bo‘lgan bolalarni chiptasiz olib yurish —",
+   "besh"
+  ]
+ ],
+ "22": [
+  [
+   "148-modda nima haqida?",
+   "Temir yo‘llar va avtomobil yo‘llari uchun ajratilgan mintaqalarni muhofaza qilish qoidalarini buzish"
+  ],
+  [
+   "149-modda nima haqida?",
+   "Yer egalari yoki yerdan foydalanuvchilarning avtomobil yo‘llarini va yo‘l inshootlarini muhofaza qilish qoidalarini buzishi"
+  ],
+  [
+   "150-modda nima haqida?",
+   "Magistral quvurlarni muhofaza qilish qoidalarini buzish"
+  ],
+  [
+   "151-modda nima haqida?",
+   "Abonentlik qurilmasini ro‘yxatdan o‘tkazmay yoki ruxsatsiz elektr aloqa tarmoqlariga ulash"
+  ],
+  [
+   "152-modda nima haqida?",
+   "Radioelektron vositalar va yuqori chastotali qurilmalardan foydalanish tartibini buzish"
+  ],
+  [
+   "153-modda nima haqida?",
+   "Aloqa xizmatining sifatiga doir normalar va davlat standartlarini buzish"
+  ],
+  [
+   "154-modda nima haqida?",
+   "Aloqa yo‘llari va inshootlarini muhofaza qilish qoidalarini buzish"
+  ],
+  [
+   "155-modda nima haqida?",
+   "Axborotdan foydalanish qoidalarini buzish"
+  ],
+  [
+   "155¹-modda nima haqida?",
+   "Kompyuter tizimidan foydalanish qoidalarini buzish"
+  ],
+  [
+   "155²-modda nima haqida?",
+   "Telekommunikatsiya tarmog‘idan qonunga xilof ravishda (ruxsatsiz) foydalanish"
+  ],
+  [
+   "155³-modda nima haqida?",
+   "Mobil qurilmaning xalqaro o‘ziga xos identifikatsiya kodini yoki abonent qurilmasining identifikatsiyalash modulini qonunga xilof ravishda o‘zgartirish"
+  ],
+  [
+   "155⁴-modda nima haqida?",
+   "Kripto-aktivlar aylanmasi sohasidagi qonunchilikni buzish"
+  ],
+  [
+   "155⁵-modda nima haqida?",
+   "Mayning faoliyatini qonunga xilof ravishda amalga oshirish"
+  ]
+ ],
+ "23": [
+  [
+   "157-modda nima haqida?",
+   "Hisobga olish tartibini hamda uylarga va turar joy binolariga ko‘chib kirish muddatlarini buzish"
+  ],
+  [
+   "158-modda nima haqida?",
+   "Davlat uy-joy fondini xususiylashtirish qoidalarini buzish"
+  ],
+  [
+   "159-modda nima haqida?",
+   "Turar joylarni saqlash va ulardan foydalanish qoidalarini, uy-joy fondidan texnik foydalanish qoidalari va normalarini, ko‘p kvartirali uylarni boshqarish qoidalarini buzish"
+  ],
+  [
+   "159¹-modda nima haqida?",
+   "Fuqarolar o‘rtasida binoni, inshootni yoki ularning bir qismini, turar joyni ijaraga berish shartnomasining, tekin foydalanishga berish shartnomasining mavjud emasligi yoxud davlat soliq organlarida ijaraga berish shartnomasining majburiy hisobga qo‘yilishiga rioya etmaslik"
+  ],
+  [
+   "160-modda nima haqida?",
+   "Uylarni qurish qoidalarini buzish"
+  ],
+  [
+   "160¹-modda nima haqida?",
+   "Egasiz turar joylarni aniqlash, hisobga olish va davlat mulkiga o‘tkazish tartibini buzish"
+  ],
+  [
+   "161-modda nima haqida?",
+   "Shaharlarni va boshqa aholi punktlarini obodonlashtirish qoidalarini buzish"
+  ],
+  [
+   "163-modda nima haqida?",
+   "Vodoprovoddan foydalanish qoidalarini buzish"
+  ],
+  [
+   "163¹-modda nima haqida?",
+   "Oqova suvlarni chiqarib yuborish tarmoqlaridan foydalanish qoidalarini buzish"
+  ],
+  [
+   "163²-modda nima haqida?",
+   "Suv ta’minoti va oqova suvlarni chiqarib yuborish xizmatlari ko‘rsatish qoidalarini buzish"
+  ]
+ ],
+ "24": [
+  [
+   "164-modda nima haqida?",
+   "Savdo yoki xizmat ko‘rsatish qoidalarini buzish"
+  ],
+  [
+   "165-modda nima haqida?",
+   "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "165¹-modda nima haqida?",
+   "Sifatsiz yoki qalbakilashtirilgan dori vositalarini yoxud tibbiy buyumlarni o‘tkazish maqsadida ishlab chiqarish, tayyorlash, olish, saqlash, tashish yoki o‘tkazish, dori vositalarini yoki tibbiy buyumlarni dorixonalardan va ularning filiallaridan tashqarida realizatsiya qilish, shuningdek dori vositalarini retsept bo‘yicha chakana realizatsiya qilish tartibini buzish"
+  ],
+  [
+   "166-modda nima haqida?",
+   "Tovarlarni (mahsulotlarni) ularning sifatini tasdiqlaydigan hujjatlarsiz sotish yoki majburiy ravishda raqamli markirovkalash qoidalarini buzish"
+  ],
+  [
+   "167-modda nima haqida?",
+   "Videoyozuvli kassetalarni sotish va video muassasalarning ishlash qoidalarini buzish"
+  ],
+  [
+   "168-modda nima haqida?",
+   "Bozorlarda savdo qilish qoidalarini buzish"
+  ],
+  [
+   "169-modda nima haqida?",
+   "Tarkibida kimyoviy moddalarning qoldig‘i yo‘l qo‘yiladigan darajadan ortiq bo‘lgan qishloq xo‘jalik mahsulotlarini sotish"
+  ],
+  [
+   "170-modda nima haqida?",
+   "Valyuta qimmatliklarini, qimmatbaho metallar va (yoki) qimmatbaho toshlarni qonunga xilof ravishda olish yoki o‘tkazish"
+  ],
+  [
+   "171-modda nima haqida?",
+   "Valyuta va eksport-import operatsiyalarini amalga oshirish tartibini buzish"
+  ],
+  [
+   "171¹-modda nima haqida?",
+   "O‘zbekiston Respublikasining manfaatlariga xilof ravishda bitim tuzish"
+  ],
+  [
+   "172-modda nima haqida?",
+   "Yonilg‘i-moylash materiallarini qabul qilish, hisobga olish, saqlash, berish, olish qoidalarini buzish"
+  ],
+  [
+   "173-modda nima haqida?",
+   "Texnik reglamentlarga javob bermaydigan yonilg‘i-moylash materiallarini realizatsiya qilish"
+  ],
+  [
+   "174-modda nima haqida?",
+   "Soliqlarni yoki yig‘imlarni to‘lashdan bo‘yin tovlash"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (164-modda): Energetik ichimliklarni _____ yoshga to‘lmagan shaxslarga realizatsiya qilish, —",
+   "o‘n sakkiz"
+  ]
+ ],
+ "25": [
+  [
+   "174¹-modda nima haqida?",
+   "Qimmatli qog‘ozlar bozori to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "175-modda nima haqida?",
+   "Soliq solish obyektlarining hisobini va hisobotini yuritishning belgilangan tartibini, shuningdek to‘lov intizomini buzish"
+  ],
+  [
+   "175¹-modda nima haqida?",
+   "Buxgalteriya hisobi to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "175²-modda nima haqida?",
+   "Budjet va smeta-shtat intizomini buzish"
+  ],
+  [
+   "175³-modda nima haqida?",
+   "Soliq to‘lovchilarning identifikatsiya raqamlarini qo‘llanish tartibini buzish"
+  ],
+  [
+   "175⁴-modda nima haqida?",
+   "Ish haqini taqiqlangan shakllarda to‘lash"
+  ],
+  [
+   "175⁵-modda nima haqida?",
+   "Xodimlar sonini yashirish"
+  ],
+  [
+   "175⁶-modda nima haqida?",
+   "Budjet so‘rovini, ro‘yxatdan o‘tkazish uchun xarajatlar smetalarini va jamlanma xarajatlar smetalarini, shtat jadvallarini va jamlanma shtat jadvallarini, shuningdek moliyaviy hisobotni va jamlanma moliyaviy hisobotni hamda davlat maqsadli jamg‘armalari budjetlarining ijrosi to‘g‘risidagi hisobotlarni taqdim etish tartibini buzish"
+  ],
+  [
+   "175⁷-modda nima haqida?",
+   "Budjet jarayonining ochiqligini ta’minlash tartibini buzish"
+  ],
+  [
+   "175⁸-modda nima haqida?",
+   "Davlat xaridlari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "175⁹-modda nima haqida?",
+   "Hakamlik sudlari to‘g‘risidagi qonun hujjatlarini buzish"
+  ],
+  [
+   "176-modda nima haqida?",
+   "Noqonuniy tadbirkorlik faoliyati"
+  ],
+  [
+   "176²-modda nima haqida?",
+   "Xo‘jalik yurituvchi subyektning manzili, bank rekvizitlari o‘zgarganligi yoki qayta ro‘yxatdan o‘tganligi to‘g‘risidagi ma’lumotlarni taqdim etmaslik yoki yolg‘on ma’lumotlarni taqdim etish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (175²-modda): Uncha ko‘p bo‘lmagan miqdor deganda bazaviy hisoblash miqdorining _____ baravaridan yuz baravarigacha bo‘lgan miqdor tushuniladi.",
+   "o‘ttiz"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (176²-modda): Xo‘jalik yurituvchi subyekt tomonidan pochta manzili (joylashgan yeri), bank rekvizitlari o‘zgarganligi to‘g‘risidagi yoki o‘zi qayta ro‘yxatdan o‘tganligi to‘g‘risidagi ma’lumotlarni _____ kunlik muddat ichida vakolatli davlat organlariga taqdim etmaslik yoxud yolg‘on ma’lumotlarni taqdim etish—",
+   "o‘n"
+  ]
+ ],
+ "26": [
+  [
+   "176³-modda nima haqida?",
+   "Avtomobil transportida yo‘lovchilar tashish faoliyati bilan litsenziyasiz shug‘ullanish"
+  ],
+  [
+   "176⁴-modda nima haqida?",
+   "Taksilarni yagona tanish belgilari bilan jihozlashga doir talablarni buzish"
+  ],
+  [
+   "177-modda nima haqida?",
+   "O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish"
+  ],
+  [
+   "177¹-modda nima haqida?",
+   "Mualliflik huquqini va turdosh huquqlarni buzish"
+  ],
+  [
+   "177²-modda nima haqida?",
+   "Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish"
+  ],
+  [
+   "178-modda nima haqida?",
+   "Raqobat to‘g‘risidagi qonunchilikni va iste’molchilarning huquqlari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "178¹-modda nima haqida?",
+   "Reklama to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "179-modda nima haqida?",
+   "Auditorning qonunchilik buzilganligi hollarini yashirishi, bila turib soxta auditorlik hisobotini yoki auditorlik xulosasini tuzishi"
+  ],
+  [
+   "179¹-modda nima haqida?",
+   "Majburiy auditorlik tekshiruvini o‘tkazishdan bosh tortish"
+  ],
+  [
+   "179²-modda nima haqida?",
+   "Fuqarolarning jamg‘arib boriladigan pensiya ta’minoti to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "179³-modda nima haqida?",
+   "Jinoiy faoliyatdan olingan daromadlarni legallashtirishga, terrorizmni moliyalashtirishga va ommaviy qirg‘in qurolini tarqatishni moliyalashtirishga qarshi kurashish to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "179⁴-modda nima haqida?",
+   "Birja faoliyati to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "179⁵-modda nima haqida?",
+   "Qasddan to‘lovga qobiliyatsizlikka olib kelish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (178-modda): Ushbu moddaning birinchi — yettinchi qismlarida nazarda tutilgan huquqbuzarliklarni ma’muriy jazo qo‘llanilganidan keyin _____ yil ichida takroran sodir etish, —",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (178-modda): Ushbu moddaning sakkizinchi qismida nazarda tutilgan huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin _____ yil ichida takroran sodir etish, —",
+   "bir"
+  ]
+ ],
+ "27": [
+  [
+   "180-modda nima haqida?",
+   "Sudga hurmatsizlik qilish"
+  ],
+  [
+   "181-modda nima haqida?",
+   "Sudning xususiy ajrimi (qarori) bo‘yicha choralar ko‘rmaslik"
+  ],
+  [
+   "182-modda nima haqida?",
+   "Xalq maslahatchisining sudga borishiga to‘sqinlik qilish"
+  ]
+ ],
+ "28": [
+  [
+   "183-modda nima haqida?",
+   "Mayda bezorilik"
+  ],
+  [
+   "184²-modda nima haqida?",
+   "Diniy mazmundagi materiallarni qonunga xilof ravishda tayyorlash, saqlash, olib kirish yoki tarqatish"
+  ],
+  [
+   "184³-modda nima haqida?",
+   "Milliy, irqiy, etnik yoki diniy adovatni targ‘ib qiluvchi materiallarni tayyorlash, saqlash yoki tarqatish"
+  ],
+  [
+   "184⁴-modda nima haqida?",
+   "Jamoat joylarida shaxsini identifikatsiya qilish imkonini bermaydigan ko‘rinishda bo‘lish"
+  ],
+  [
+   "184⁵-modda nima haqida?",
+   "Jamoat xavfsizligi va jamoat tartibiga tahdid soladigan materiallarni tayyorlash, saqlash"
+  ],
+  [
+   "185-modda nima haqida?",
+   "Quroldan belgilangan tartibni buzgan holda foydalanish"
+  ],
+  [
+   "185¹-modda nima haqida?",
+   "Pirotexnika buyumlarining qonunga xilof muomalasi"
+  ],
+  [
+   "185²-modda nima haqida?",
+   "Sovuq qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni olib yurish"
+  ],
+  [
+   "185³-modda nima haqida?",
+   "O‘zbekiston Respublikasi hududida fuqaroviy va xizmat quroli sifatida muomalada bo‘lishi taqiqlangan ashyolarning qonunga xilof ravishda muomalada bo‘lishi"
+  ],
+  [
+   "185⁴-modda nima haqida?",
+   "Uchuvchisiz uchadigan apparatlarni qonunga xilof ravishda olib kirish, o‘tkazish, olish, saqlash yoki ulardan foydalanish"
+  ],
+  [
+   "185⁵-modda nima haqida?",
+   "Portativ lazerli nur tarqatgichlarning qonunga xilof muomalasi"
+  ],
+  [
+   "186-modda nima haqida?",
+   "Fuqarolarning xonaki usulda hozirlanadigan o‘tkir spirtli ichimliklarni sotish maqsadida tayyorlashi yoki sotishi"
+  ],
+  [
+   "186¹-modda nima haqida?",
+   "Etil spirtini, alkogolli va tamaki mahsulotlarini, shuningdek tamakini hamda nikotinni iste’mol qilish moslamalarini qonunga xilof ravishda muomalaga kiritish"
+  ],
+  [
+   "187-modda nima haqida?",
+   "Jamoat joylarida alkogol mahsulotini iste’mol qilish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (186¹-modda): Qiymati bazaviy hisoblash miqdorining _____ baravaridan ortiq bo‘lmagan O‘zbekiston Respublikasi hududida muomalasi taqiqlangan tamaki mahsulotlarini, nikotin yetkazib berishning elektron tizimlarini, shu jumladan elektron sigaretalarni olish yoki saqlash, —",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (186¹-modda): Ushbu moddaning uchinchi qismida nazarda tutilgan huquqbuzarlikni ma’muriy jazo qo‘llanilganidan keyin _____ yil ichida takroran sodir etish, —",
+   "bir"
+  ]
+ ],
+ "29": [
+  [
+   "187¹-modda nima haqida?",
+   "Jamoat joylarida giyohvandlik vositalarini, psixotrop moddalarni yoki ularning analoglarini yoxud kuchli ta’sir qiluvchi moddalarni iste’mol qilish"
+  ],
+  [
+   "188-modda nima haqida?",
+   "Voyaga yetmagan shaxsni g‘ayriijtimoiy xatti-harakatlarga jalb qilish"
+  ],
+  [
+   "188¹-modda nima haqida?",
+   "Voyaga yetmagan shaxsni ma’muriy huquqbuzarlik sodir etishga jalb qilish"
+  ],
+  [
+   "188²-modda nima haqida?",
+   "Voyaga yetmagan shaxsning ko‘ngil ochish (dam olish) joylarida tungi vaqtda bo‘lishiga yo‘l qo‘yish"
+  ],
+  [
+   "188³-modda nima haqida?",
+   "Tilanchilik qilish"
+  ],
+  [
+   "188⁴-modda nima haqida?",
+   "Voyaga yetmagan shaxs tavsiflangan yoki tasvirlangan pornografik mahsulotni tarqatish maqsadida saqlash"
+  ],
+  [
+   "189-modda nima haqida?",
+   "Pornografik mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish"
+  ],
+  [
+   "189¹-modda nima haqida?",
+   "Tazyiqni, zo‘ravonlikni yoki shafqatsizlikni targ‘ib qiluvchi mahsulotni tayyorlash, olib kirish, tarqatish, reklama qilish, namoyish etish"
+  ],
+  [
+   "189²-modda nima haqida?",
+   "Jins bo‘yicha kamsitishni targ‘ib qilish"
+  ],
+  [
+   "189³-modda nima haqida?",
+   "Bolalar o‘rtasida tarqatilishi taqiqlangan axborotdan ularni himoya qilish to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "190-modda nima haqida?",
+   "Fohishalik bilan shug‘ullanish"
+  ],
+  [
+   "191-modda nima haqida?",
+   "Qimor va tavakkalchilikka asoslangan boshqa o‘yinlar"
+  ],
+  [
+   "192-modda nima haqida?",
+   "Maishiy shovqinga qarshi kurash talablarini buzish"
+  ],
+  [
+   "192¹-modda nima haqida?",
+   "To‘ylar, oilaviy tantanalar, ma’raka va marosimlar o‘tkazish tartibiga doir talablarga rioya etmaslik"
+  ]
+ ],
+ "30": [
+  [
+   "193-modda nima haqida?",
+   "Deputatlik va senatorlik faoliyatining kafolatlarini buzish"
+  ],
+  [
+   "193¹-modda nima haqida?",
+   "Davlat organining, davlat ishtirokidagi tashkilotning yoki fuqarolar o‘zini o‘zi boshqarish organining xizmatchisini pora evaziga og‘dirib olish"
+  ],
+  [
+   "193²-modda nima haqida?",
+   "Davlat organi, davlat ishtirokidagi tashkilot yoki fuqarolarning o‘zini o‘zi boshqarish organi xizmatchisining qonunga xilof ravishda moddiy qimmatliklar olishi yoki mulkiy manfaatdor bo‘lishi"
+  ],
+  [
+   "193³-modda nima haqida?",
+   "Notarial harakatni amalga oshirishni qonunga xilof ravishda rad etish"
+  ],
+  [
+   "193⁴-modda nima haqida?",
+   "Manfaatlar to‘qnashuvi to‘g‘risidagi qonunchilik talablarini bajarmaslik"
+  ],
+  [
+   "194-modda nima haqida?",
+   "Ichki ishlar organlari xodimining qonuniy talablarini bajarmaslik. Ichki ishlar xodimining qonuniy talabini bajarmaslik"
+  ],
+  [
+   "194¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Milliy gvardiyasi harbiy xizmatchisining (xodimining) qonuniy talablarini bajarmaslik"
+  ],
+  [
+   "195-modda nima haqida?",
+   "Ichki ishlar organlari xodimlarining o‘z xizmat burchlarini bajarishlariga qarshilik ko‘rsatish"
+  ],
+  [
+   "195¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Milliy gvardiyasi harbiy xizmatchilarining (xodimlarining) o‘z xizmat burchlarini bajarishlariga qarshilik ko‘rsatish"
+  ],
+  [
+   "195²-modda nima haqida?",
+   "Huquqni muhofaza qiluvchi organlar xodimlarining foto- va (yoki) videotasvirini ularning obro‘sizlantirilishiga olib keladigan tarzda buzib tarqatish"
+  ],
+  [
+   "196-modda nima haqida?",
+   "Huquqbuzarlik sabablari va shart-sharoitlarini bartaraf etish yuzasidan O‘zbekiston Respublikasi Davlat xavfsizlik xizmati, Milliy gvardiyasi va ichki ishlar organlarining yozma taqdimnomalarini bajarish choralarini ko‘rmaslik"
+  ],
+  [
+   "196¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari harbiy xizmatchisining qonuniy talablarini bajarmaslik"
+  ],
+  [
+   "196²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari harbiy xizmatchilarining o‘z xizmat burchini bajarishiga qarshilik ko‘rsatish"
+  ]
+ ],
+ "31": [
+  [
+   "197-modda nima haqida?",
+   "Prokurorning qonuniy faoliyatiga to‘sqinlik qilish va uning talablarini bajarmaslik"
+  ],
+  [
+   "197¹-modda nima haqida?",
+   "Advokatning professional faoliyatiga to‘sqinlik qilish"
+  ],
+  [
+   "197²-modda nima haqida?",
+   "Notariusning kasbiy majburiyatlarini bajarishiga to‘sqinlik qilish"
+  ],
+  [
+   "197³-modda nima haqida?",
+   "O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakilning hamda uning devoni xodimlarining qonuniy faoliyatiga to‘sqinlik qilish"
+  ],
+  [
+   "197⁴-modda nima haqida?",
+   "O‘zbekiston Respublikasi Oliy Majlisi Inson huquqlari bo‘yicha vakilining (ombudsmanning) qonuniy faoliyatiga to‘sqinlik qilish"
+  ],
+  [
+   "197⁵-modda nima haqida?",
+   "Ta’lim tashkiloti pedagog xodimining kasbiy faoliyatiga qonunga xilof ravishda aralashish yoki o‘z xizmat vazifalarini bajarishiga to‘sqinlik qilish"
+  ],
+  [
+   "197⁶-modda nima haqida?",
+   "Ekologiya va atrof-muhitni muhofaza qilish organlari davlat inspektorining qonuniy faoliyatiga to‘sqinlik qilganlik, shuningdek uning ko‘rsatmalarini bajarmaslik"
+  ],
+  [
+   "197⁷-modda nima haqida?",
+   "Tibbiyot xodimining qonuniy tibbiy faoliyatiga to‘sqinlik qilish"
+  ],
+  [
+   "197⁸-modda nima haqida?",
+   "Nodavlat notijorat tashkilotlarining faoliyatiga qonunga xilof ravishda aralashish"
+  ],
+  [
+   "198-modda nima haqida?",
+   "Hokimiyat vakilining qonuniy talablarini bajarmaslik yoki xizmat vazifalarini bajarishiga to‘sqinlik qilish"
+  ],
+  [
+   "198¹-modda nima haqida?",
+   "Qarzdorning ijro hujjatini ijro etmasligi"
+  ],
+  [
+   "198²-modda nima haqida?",
+   "Sud hujjatlari va boshqa organlar hujjatlarini ijro etish to‘g‘risidagi qonunchilikni buzganlik"
+  ],
+  [
+   "198³-modda nima haqida?",
+   "Vazirliklar va idoralarning davlat ro‘yxatidan o‘tkazilmagan normativ-huquqiy hujjatlarini amalga kiritish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (198¹-modda): Bazaviy hisoblash miqdorining _____ baravariga teng yoki undan oshmaydigan miqdordagi summani undirish to‘g‘risidagi ijro hujjatining mazkur hujjatni ixtiyoriy ravishda ijro etish uchun davlat ijrochisi belgilagan muddatda qarzdor tomonidan uzrsiz sabablarga ko‘ra ijro etilmasligi —",
+   "o‘n"
+  ]
+ ],
+ "32": [
+  [
+   "198⁴-modda nima haqida?",
+   "Adliya organlarining bajarilishi majburiy bo‘lgan taqdimnomalarini bajarmaslik"
+  ],
+  [
+   "198⁵-modda nima haqida?",
+   "O‘zbekiston Respublikasi Madaniy meros agentligining va uning hududiy boshqarmalarining ko‘rsatmalarini bajarmaganlik"
+  ],
+  [
+   "198⁶-modda nima haqida?",
+   "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Elektr energiyasi, neft mahsulotlari va gazdan foydalanishni nazorat qilish inspeksiyasi hamda uning hududiy boshqarmalari ko‘rsatmalarini bajarmaganlik"
+  ],
+  [
+   "198⁷-modda nima haqida?",
+   "Jamoatchilik nazoratini amalga oshirish natijalari bo‘yicha tayyorlangan yakuniy hujjatni ko‘rib chiqmaslik"
+  ],
+  [
+   "198⁸-modda nima haqida?",
+   "O‘zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi va uning tizimidagi idoralar xodimlarining qonuniy faoliyatiga to‘sqinlik qilish, shuningdek ularning qonunchilik hujjatlarida belgilangan talablarini bajarmaslik"
+  ],
+  [
+   "198⁹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Transport vazirligi huzuridagi Transport nazorati inspeksiyasining hamda uning hududiy bo‘linmalarining ko‘rsatmalarini bajarmaslik"
+  ],
+  [
+   "198¹⁰-modda nima haqida?",
+   "Bolalar masalalari bo‘yicha komissiyalarning qarorlarini ijro etmaslik yoki ijro etishga to‘sqinlik qilish"
+  ],
+  [
+   "199-modda nima haqida?",
+   "Maxsus xizmatlarni qasddan aldab chaqirganlik"
+  ],
+  [
+   "200-modda nima haqida?",
+   "O‘zboshimchalik"
+  ],
+  [
+   "200¹-modda nima haqida?",
+   "Ommaviy tadbirlar o‘tkazish qoidalarini buzish"
+  ],
+  [
+   "200²-modda nima haqida?",
+   "Yer uchastkasini noqonuniy olib qo‘yish"
+  ],
+  [
+   "201-modda nima haqida?",
+   "Yig‘ilishlar, mitinglar, ko‘cha yurishlari yoki namoyishlar uyushtirish, o‘tkazish tartibini buzish"
+  ],
+  [
+   "201¹-modda nima haqida?",
+   "Qonunchilik hujjatlarini bajarmaslikka yoki buzishga omma oldida da’vat qilish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (200²-modda): Ko‘p bo‘lmagan miqdor deganda bazaviy hisoblash miqdorining _____ baravaridan yuz baravarigacha bo‘lgan doiradagi miqdor tushuniladi.",
+   "o‘ttiz"
+  ]
+ ],
+ "33": [
+  [
+   "201²-modda nima haqida?",
+   "Ish tashlash to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "202-modda nima haqida?",
+   "Ruxsat etilmagan yig‘ilishlar, mitinglar, ko‘cha yurishlari va namoyishlar o‘tkazish uchun sharoitlar yaratish"
+  ],
+  [
+   "202¹-modda nima haqida?",
+   "G‘ayriqonuniy nodavlat notijorat tashkilotlari, oqimlar, sektalarning faoliyatida qatnashishga undash"
+  ],
+  [
+   "202²-modda nima haqida?",
+   "Yolg‘on axborot tarqatish"
+  ],
+  [
+   "203-modda nima haqida?",
+   "Bayroqlar va vimpellardan g‘ayriqonuniy foydalanish, plakatlar, emblemalar va ramzlarni tayyorlash, tarqatish yoki taqib yurish"
+  ],
+  [
+   "203¹-modda nima haqida?",
+   "Davlat ramzlari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "204-modda nima haqida?",
+   "Favqulodda holat tartibining talablarini buzish"
+  ],
+  [
+   "204¹-modda nima haqida?",
+   "Aholini va hududlarni tabiiy hamda texnogen xususiyatli favqulodda vaziyatlardan muhofaza qilish, shuningdek fuqaro muhofazasi to‘g‘risidagi qonunchilik talablarini bajarmaslik"
+  ],
+  [
+   "205-modda nima haqida?",
+   "Favqulodda holat tartibi sharoitida jamoat tartibiga tajovuz qilish"
+  ],
+  [
+   "206-modda nima haqida?",
+   "Ma’muriy nazorat qoidalarini buzish"
+  ],
+  [
+   "206¹-modda nima haqida?",
+   "Tazyiq o‘tkazgan va (yoki) zo‘ravonlik sodir etgan yoxud ularni sodir etishga moyil bo‘lgan shaxs tomonidan himoya orderi talablarini bajarmaslik"
+  ],
+  [
+   "207-modda nima haqida?",
+   "Voyaga yetmaganni qarovga olish to‘g‘risidagi yozma majburiyatni bajarmaslik"
+  ],
+  [
+   "208-modda nima haqida?",
+   "Kafilning yozma majburiyatni bajarmasligi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (203-modda): Qizil Xoch va Qizil _____ Oy emblemalari va farqlovchi belgilaridan qonunga xilof ravishda foydalanish —",
+   "yarim"
+  ]
+ ],
+ "34": [
+  [
+   "209-modda nima haqida?",
+   "Davlat mukofotlariga nisbatan qonunga xilof harakatlar qilish"
+  ],
+  [
+   "209¹-modda nima haqida?",
+   "Vazirliklar, idoralar va tashkilotlar xodimlarining formali kiyim-boshini qonunga xilof ravishda kiyib yurish"
+  ],
+  [
+   "210-modda nima haqida?",
+   "Qamoqda saqlash joylarida, jazoni ijro etish muassasalarida, maxsus davolash-oldini olish yoki maxsus o‘quv-tarbiya muassasalarida saqlanayotgan shaxslarga taqiqlangan narsalarni berish"
+  ],
+  [
+   "210¹-modda nima haqida?",
+   "O‘ta muhim va toifalangan obyektlarga kirish-chiqish rejimini buzish yoki ushbu obyektlarning qo‘riqlanishini ta’minlashga doir majburiyatlarni bajarmaslik"
+  ],
+  [
+   "211-modda nima haqida?",
+   "Yong‘in xavfsizligi qoidalarini buzish"
+  ],
+  [
+   "212-modda nima haqida?",
+   "Texnik reglamentlarga yoki standartlarning majburiy talablariga rioya etmaslik"
+  ],
+  [
+   "213-modda nima haqida?",
+   "Metrologiya qoidalarini buzish"
+  ],
+  [
+   "214-modda nima haqida?",
+   "Sertifikatlashtirish va muvofiqlikni baholash qoidalarini buzish"
+  ],
+  [
+   "215-modda nima haqida?",
+   "Davlat statistik hisobotlarini taqdim etish tartibini buzish"
+  ],
+  [
+   "215¹-modda nima haqida?",
+   "Korxonaning moliya-xo‘jalik faoliyati to‘g‘risidagi materiallarni taqdim etish tartibini buzish"
+  ],
+  [
+   "215²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Hisob palatasining qonuniy faoliyatiga to‘sqinlik qilish"
+  ],
+  [
+   "215³-modda nima haqida?",
+   "Soliq to‘lovchilarning majburiyatlari yuzaga kelganligi to‘g‘risida axborot taqdim etish tartibini buzish"
+  ],
+  [
+   "215⁴-modda nima haqida?",
+   "Arxiv ishi to‘g‘risidagi qonunchilikni buzish"
+  ]
+ ],
+ "35": [
+  [
+   "215⁵-modda nima haqida?",
+   "Davlat xizmatlari ko‘rsatish sohasidagi qonunchilikni buzish"
+  ],
+  [
+   "215⁶-modda nima haqida?",
+   "O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi organlarining davlat mulki obyektlari to‘g‘risidagi ma’lumotlarni kiritish haqidagi taqdimnomalarini bajarmaslik"
+  ],
+  [
+   "215⁷-modda nima haqida?",
+   "Davlat hokimiyati va boshqaruvi organlari faoliyatining ochiqligi to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "215⁸-modda nima haqida?",
+   "Davlat mulkini ijaraga berish sohasidagi qonunchilikni buzish"
+  ],
+  [
+   "215⁹-modda nima haqida?",
+   "Ijtimoiy xizmatlar va yordam ko‘rsatish sohasidagi qonunchilikni buzish hamda qonunchilik hujjatlarida belgilangan imtiyozlarni va ijtimoiy kafolatlarni ta’minlamaslik"
+  ],
+  [
+   "216-modda nima haqida?",
+   "Kimoshdi savdosi yoki tanlovda qatnashish uchun berilgan talabnomalarni yashirish"
+  ],
+  [
+   "217-modda nima haqida?",
+   "Matbaa va shtempel-gravyorlik korxonalarini ochish hamda ularning faoliyat olib borishi qoidalarini buzish"
+  ],
+  [
+   "218-modda nima haqida?",
+   "Ommaviy axborot vositalari mahsulotlarini qonunga xilof ravishda tayyorlash va tarqatish"
+  ],
+  [
+   "219-modda nima haqida?",
+   "Qimmatbaho metallar va qimmatbaho toshlar to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "219¹-modda nima haqida?",
+   "Rangli metallarni, ularning parchalari va rezgi-chiqitlarini, shuningdek qora metall parchalari va rezgi-chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni sotish qoidalarini buzish"
+  ],
+  [
+   "220-modda nima haqida?",
+   "Qurolning va uning o‘q-dorilarining muomalada bo‘lishi qoidalarini buzish"
+  ],
+  [
+   "220¹-modda nima haqida?",
+   "Qurolning qonunga xilof muomalasi"
+  ],
+  [
+   "221-modda nima haqida?",
+   "Qurolni ro‘yxatdan o‘tkazish (qayta ro‘yxatdan o‘tkazish) qoidalarini yoki uning muomalasi sohasidagi ruxsatnomalarning amal qilish muddatini uzaytirish qoidalarini buzish"
+  ]
+ ],
+ "36": [
+  [
+   "223-modda nima haqida?",
+   "Pasport tizimi qoidalarini buzish"
+  ],
+  [
+   "223¹-modda nima haqida?",
+   "Pasportdan yoki identifikatsiyalovchi ID-kartadan g‘ayriqonuniy ravishda foydalanish"
+  ],
+  [
+   "223³-modda nima haqida?",
+   "Pasportni yoki identifikatsiyalovchi ID-kartani garovga olish yoxud pasportni yoki identifikatsiyalovchi ID-kartani qonunga xilof ravishda olib qo‘yish"
+  ],
+  [
+   "224-modda nima haqida?",
+   "Chegara zonasiga, shuningdek fuqarolarning kirishi va bo‘lishiga vaqtincha cheklov belgilangan joylarga kirish hamda ularda yashash qoidalarini buzish"
+  ],
+  [
+   "224¹-modda nima haqida?",
+   "O‘zbekiston Respublikasining Davlat chegarasi orqali o‘tkazish punktlaridagi rejimni buzish"
+  ],
+  [
+   "224²-modda nima haqida?",
+   "O‘zbekiston Respublikasining Davlat chegarasida barpo etilgan muhandislik-texnika inshootlarini va to‘siqlarni, shuningdek qo‘riqlashning texnik vositalarini yo‘q qilish yoki ularga shikast yetkazish"
+  ],
+  [
+   "225-modda nima haqida?",
+   "O‘zbekiston Respublikasida bo‘lish qoidalarini buzish"
+  ],
+  [
+   "225¹-modda nima haqida?",
+   "Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi sud qarorini bajarmaslik"
+  ],
+  [
+   "226-modda nima haqida?",
+   "Chet elga chiqish uchun hujjatlarni rasmiylashtirish tartibini buzish"
+  ],
+  [
+   "227-modda nima haqida?",
+   "Bojxona nazorati zonasi rejimining buzilishi"
+  ],
+  [
+   "227¹-modda nima haqida?",
+   "Bojxona chegarasini kesib o‘tganlik to‘g‘risida yoki tovarlar va transport vositalarini O‘zbekiston Respublikasi bojxona hududidan tashqariga olib chiqish maqsadi to‘g‘risida bojxona organiga xabar berish tartibini buzish"
+  ],
+  [
+   "227²-modda nima haqida?",
+   "Falokat yuz bergan yoki yengib bo‘lmas kuch ta’sir etgan holda chora ko‘rmaslik"
+  ],
+  [
+   "227⁴-modda nima haqida?",
+   "Tovarlar, transport vositalari va ularning hujjatlarini bojxona organining ruxsatisiz berish, ularni yo‘qotish yoki yetkazib bermaslik"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (225-modda): Chet el fuqarosining yoki fuqaroligi bo‘lmagan shaxsning O‘zbekiston Respublikasida bo‘lish qoidalarini _____ sutkadan ortiq, ammo o‘ttiz sutkadan ko‘p bo‘lmagan muddatga buzishi, —",
+   "o‘n"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (225-modda): Chet el fuqarosining yoki fuqaroligi bo‘lmagan shaxsning O‘zbekiston Respublikasida bo‘lish qoidalarini _____ sutkadan ortiq muddatga buzishi, —",
+   "o‘ttiz"
+  ]
+ ],
+ "37": [
+  [
+   "227⁵-modda nima haqida?",
+   "Transport vositasini to‘xtatmaslik yoki bojxona organining ruxsatisiz jo‘natib yuborish"
+  ],
+  [
+   "227⁶-modda nima haqida?",
+   "Bojxona nazorati ostida turgan kema va boshqa suzuvchi vositalar yoniga kelib to‘xtash"
+  ],
+  [
+   "227⁷-modda nima haqida?",
+   "Bojxona rasmiylashtiruvini amalga oshirish tartibini buzish"
+  ],
+  [
+   "227⁸-modda nima haqida?",
+   "Bojxona rasmiylashtiruvi tugallanmagan tovarlar va transport vositalari bilan g‘ayriqonuniy operatsiyalar, shuningdek bojxona organining ruxsatisiz yuk operatsiyalari va boshqa operatsiyalar o‘tkazish"
+  ],
+  [
+   "227⁹-modda nima haqida?",
+   "Bojxona identifikatsiyalash vositalarini o‘zgartirish, yo‘q qilish, shikastlash yoki yo‘qotish"
+  ],
+  [
+   "227¹⁰-modda nima haqida?",
+   "Tovarlar va transport vositalarini deklaratsiyalash tartibini buzish"
+  ],
+  [
+   "227¹¹-modda nima haqida?",
+   "Bojxona organi mansabdor shaxsining bojxona nazoratini o‘tkazish uchun hudud va binoga kirishiga to‘sqinlik qilish"
+  ],
+  [
+   "227¹²-modda nima haqida?",
+   "Bojxona organiga hisobotlarni taqdim etmaslik va hisob-kitob yuritish tartibiga rioya qilmaslik"
+  ],
+  [
+   "227¹³-modda nima haqida?",
+   "Tovarlarni saqlash uchun joylashtirish, ularni saqlash va ular bilan operatsiyalar o‘tkazish tartibini buzish"
+  ],
+  [
+   "227¹⁴-modda nima haqida?",
+   "Tovarlarni qayta ishlash tartibini buzish"
+  ],
+  [
+   "227¹⁵-modda nima haqida?",
+   "Erkin bojxona zonalari va erkin omborlarda ishlab chiqarish, tijorat hamda boshqa faoliyatni amalga oshirish tartibini buzish"
+  ],
+  [
+   "227¹⁶-modda nima haqida?",
+   "Tovarlar va transport vositalarini O‘zbekiston Respublikasining bojxona hududidan tashqariga olib chiqmaslik yoki ularni ushbu hududga qaytarib olib kirmaslik"
+  ],
+  [
+   "227¹⁷-modda nima haqida?",
+   "Tovarlarni yo‘q qilish tartibini buzish"
+  ]
+ ],
+ "38": [
+  [
+   "227¹⁸-modda nima haqida?",
+   "Muayyan bojxona rejimiga joylashtirilgan tovarlar va transport vositalari bilan g‘ayriqonuniy operatsiyalarni amalga oshirganlik"
+  ],
+  [
+   "227¹⁹-modda nima haqida?",
+   "O‘zbekiston Respublikasining bojxona chegarasi orqali tovarlarni olib o‘tishda iqtisodiy siyosat choralari va boshqa cheklovlarni qo‘llanish tartibiga rioya qilmaslik"
+  ],
+  [
+   "227²⁰-modda nima haqida?",
+   "Tijorat maqsadlari uchun mo‘ljallanmagan tovarlar niqobi ostida O‘zbekiston Respublikasining bojxona chegarasi orqali tovarlarni olib o‘tish"
+  ],
+  [
+   "227²¹-modda nima haqida?",
+   "Tovarlar va transport vositalarini belgilangan tartibni buzgan holda O‘zbekiston Respublikasining bojxona chegarasi orqali olib o‘tish"
+  ],
+  [
+   "227²²-modda nima haqida?",
+   "Tovarlarni deklaratsiyalamaslik yoki noto‘g‘ri deklaratsiyalash"
+  ],
+  [
+   "227²³-modda nima haqida?",
+   "O‘zbekiston Respublikasining bojxona hududiga bojxona qoidalarini buzgan holda olib kirilgan tovarlar va transport vositalarini tashish, saqlash, sotib olish, ulardan foydalanish yoki ularni tasarruf etish"
+  ],
+  [
+   "227²⁴-modda nima haqida?",
+   "Bojxona to‘lovlari bo‘yicha imtiyozlar berilgan, shartli ravishda chiqarilgan tovarlar va transport vositalaridan foydalanish hamda ularni tasarruf etish tartibini buzish"
+  ],
+  [
+   "227²⁵-modda nima haqida?",
+   "Bojxona to‘lovlaridan g‘ayriqonuniy ozod qilishga, ularni kamaytirishga, to‘langan bojxona to‘lovlarini qaytarib olish, to‘lovlar va boshqa haqni olishga yoxud yetarli asoslarsiz ularni qaytarmaslikka qaratilgan xatti-harakatlar"
+  ],
+  [
+   "227²⁶-modda nima haqida?",
+   "Bojxona to‘lovlarini to‘lash muddatlarini buzish"
+  ],
+  [
+   "227²⁷-modda nima haqida?",
+   "Bojxona brokeri yoki bojxona tashuvchisi sifatidagi faoliyat shartlarini buzish"
+  ],
+  [
+   "228-modda nima haqida?",
+   "Muhrlar (plombalar)ni qasddan buzish yoki yulib olish"
+  ],
+  [
+   "229-modda nima haqida?",
+   "Bo‘sh ish o‘rinlarini yashirish"
+  ],
+  [
+   "230-modda nima haqida?",
+   "Fuqarolik holati aktlari to‘g‘risidagi qonunchilikni buzish"
+  ]
+ ],
+ "39": [
+  [
+   "231-modda nima haqida?",
+   "Chaqiruv uchastkalarida qayd hisobidan o‘tishi lozim bo‘lgan yoshlarning ro‘yxatlarini mudofaa ishlari organlariga taqdim etmaslik"
+  ],
+  [
+   "232-modda nima haqida?",
+   "Chaqiriluvchilar va harbiy xizmatga majburlarga ular mudofaa ishlari organlariga chaqirilayotganligi to‘g‘risida xabar berishni ta’minlamaganlik"
+  ],
+  [
+   "233-modda nima haqida?",
+   "Chaqiriluvchilar va harbiy xizmatga majburlarning dastlabki hisobini yuritish uchun zarur bo‘lgan hujjatlarni o‘z vaqtida taqdim etmaslik"
+  ],
+  [
+   "234-modda nima haqida?",
+   "Chaqiriluvchilar va harbiy xizmatga majburlar to‘g‘risidagi ma’lumotlarni xabar qilmaganlik"
+  ],
+  [
+   "235-modda nima haqida?",
+   "Harbiy hisobdan o‘tish qoidalarini buzish"
+  ],
+  [
+   "236-modda nima haqida?",
+   "Harbiy hisob hujjatlarini qasddan yaroqsizlantirish yoki ularni beparvolik tufayli yo‘qotish"
+  ],
+  [
+   "237-modda nima haqida?",
+   "Harbiy yoki muqobil xizmatdan bo‘yin tovlash"
+  ],
+  [
+   "238-modda nima haqida?",
+   "Muqobil xizmat xizmatchisining o‘z vazifalarini bajarmasligi"
+  ],
+  [
+   "239-modda nima haqida?",
+   "Nodavlat notijorat tashkilotlarining faoliyatni amalga oshirish tartibini buzishi"
+  ],
+  [
+   "239¹-modda nima haqida?",
+   "Jamoat fondining xarajatlarni belgilangan eng yuqori miqdordan oshirib yuborishi va yillik hisobotni e’lon qilmasligi"
+  ],
+  [
+   "239²-modda nima haqida?",
+   "Homiylik to‘g‘risidagi qonunchilik talablarini buzish"
+  ],
+  [
+   "240-modda nima haqida?",
+   "Diniy tashkilotlar to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "241-modda nima haqida?",
+   "Diniy ta’limotdan saboq berish tartibini buzish"
+  ]
+ ],
+ "40": [
+  [
+   "241¹-modda nima haqida?",
+   "Xususiy mulk huquqini buzish"
+  ],
+  [
+   "241²-modda nima haqida?",
+   "Tadbirkorlik subyektlarining faoliyatini tekshirish va moliya-xo‘jalik faoliyatini taftish qilish tartibini buzish"
+  ],
+  [
+   "241³-modda nima haqida?",
+   "Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish"
+  ],
+  [
+   "241⁴-modda nima haqida?",
+   "Tadbirkorlik subyektlarini homiylikka va boshqa tadbirlarga majburiy jalb etish"
+  ],
+  [
+   "241⁵-modda nima haqida?",
+   "Litsenziyalash to‘g‘risidagi qonunchilikni va ruxsat berish tartib-taomillari to‘g‘risidagi qonunchilikni buzish"
+  ],
+  [
+   "241⁶-modda nima haqida?",
+   "Imtiyozlar va preferensiyalarni qo‘llashni g‘ayriqonuniy ravishda rad etish, qo‘llamaslik yoki qo‘llashga to‘sqinlik qilish"
+  ],
+  [
+   "241⁷-modda nima haqida?",
+   "Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish"
+  ],
+  [
+   "241⁸-modda nima haqida?",
+   "Tadbirkorlik subyektlarining hisobvaraqlarida pul mablag‘lari mavjudligi to‘g‘risidagi axborotni qonunga xilof ravishda talab qilib olish"
+  ],
+  [
+   "241⁹-modda nima haqida?",
+   "Pul mablag‘larini qonunga xilof ravishda o‘tkazish yoki olib qo‘yish yoxud ularni o‘z vaqtida qaytarmaslik"
+  ],
+  [
+   "241¹⁰-modda nima haqida?",
+   "Tadbirkorlik subyektlaridan qonunchilikni buzgan holda hujjatlar talab qilib olish"
+  ]
+ ],
+ "41": [
+  [
+   "242-modda nima haqida?",
+   "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolati bo‘lgan organlar (mansabdor shaxslar)"
+  ],
+  [
+   "243-modda nima haqida?",
+   "Bolalar masalalari bo‘yicha komissiyalarning vakolatlari"
+  ],
+  [
+   "244-modda nima haqida?",
+   "Mansabdor shaxslarning vakolatlari"
+  ]
+ ],
+ "42": [
+  [
+   "245-modda nima haqida?",
+   "Jinoyat ishlari bo‘yicha sudlar"
+  ],
+  [
+   "245¹-modda nima haqida?",
+   "Iqtisodiy sudlar"
+  ],
+  [
+   "245²-modda nima haqida?",
+   "Adliya organlari"
+  ],
+  [
+   "245³-modda nima haqida?",
+   "O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Majburiy ijro byurosi organlari"
+  ],
+  [
+   "245⁴-modda nima haqida?",
+   "Fuqarolik ishlari bo‘yicha sudlar"
+  ],
+  [
+   "245⁶-modda nima haqida?",
+   "O‘zbekiston Respublikasi Hisob palatasi"
+  ],
+  [
+   "245⁷-modda nima haqida?",
+   "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi organlari"
+  ],
+  [
+   "245⁸-modda nima haqida?",
+   "O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil hamda uning devoni xodimlari"
+  ],
+  [
+   "245⁹-modda nima haqida?",
+   "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari sohasidagi vakolatli organlar"
+  ],
+  [
+   "245¹⁰-modda nima haqida?",
+   "O‘zbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi"
+  ],
+  [
+   "245¹¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Suv xo‘jaligi vazirligi huzuridagi Suv xo‘jaligi obyektlari xavfsizligini va suvdan foydalanishni nazorat qilish inspeksiyasi organlari"
+  ],
+  [
+   "245¹²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi huzuridagi Ijtimoiy inspeksiya organlari"
+  ]
+ ],
+ "43": [
+  [
+   "245¹³-modda nima haqida?",
+   "Ma’muriy sudlar"
+  ],
+  [
+   "247-modda nima haqida?",
+   "Bolalar masalalari bo‘yicha komissiyalar"
+  ],
+  [
+   "248-modda nima haqida?",
+   "Ichki ishlar organlari"
+  ],
+  [
+   "248¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Milliy gvardiyasi organlari"
+  ],
+  [
+   "248²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari"
+  ],
+  [
+   "249-modda nima haqida?",
+   "Davlat yong‘in nazorati organlari"
+  ],
+  [
+   "249¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi organlari"
+  ],
+  [
+   "250-modda nima haqida?",
+   "Temir yo‘l transporti va metropoliten organlari"
+  ],
+  [
+   "251-modda nima haqida?",
+   "Havo transporti organlari"
+  ],
+  [
+   "252-modda nima haqida?",
+   "Suv transporti organlari"
+  ],
+  [
+   "254-modda nima haqida?",
+   "Shahar va shaharlararo yo‘lovchi tashiydigan avtomobil transporti va elektr transporti organlari"
+  ],
+  [
+   "254¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Transport vazirligi huzuridagi Transport nazorati inspeksiyasi organlari"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (249-modda): O‘zbekiston Respublikasi yong‘in nazorati bo‘yicha bosh davlat inspektori va uning o‘rinbosarlari — fuqarolarga bazaviy hisoblash miqdorining _____ baravarigacha, mansabdor shaxslarga esa — yigirma besh baravarigacha miqdorda jarima solishga;",
+   "yetti"
+  ]
+ ],
+ "44": [
+  [
+   "255-modda nima haqida?",
+   "Davlat mehnat inspeksiyasining mansabdor shaxslari"
+  ],
+  [
+   "255¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Migratsiya agentligi"
+  ],
+  [
+   "256-modda nima haqida?",
+   "Mudofaa vazirligi organlari"
+  ],
+  [
+   "257-modda nima haqida?",
+   "Davlat sanitariya nazorati organlari"
+  ],
+  [
+   "258-modda nima haqida?",
+   "O‘zbekiston Respublikasi Mudofaa vazirligining, Ichki ishlar vazirligining, Davlat xavfsizlik xizmatining va Milliy gvardiyasining sanitariya nazoratini amalga oshiruvchi tibbiy xizmatlari"
+  ],
+  [
+   "259-modda nima haqida?",
+   "Davlat veterinariya xizmati"
+  ],
+  [
+   "260-modda nima haqida?",
+   "O‘zbekiston Respublikasi Sanoat xavfsizligi davlat qo‘mitasining organlari"
+  ],
+  [
+   "260¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Tog‘-kon sanoati va geologiya vazirligi huzuridagi Tog‘-kon sanoati va geologiya sohasini nazorat qilish inspeksiyasi"
+  ],
+  [
+   "260²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Elektr energiyasi, neft mahsulotlari va gazdan foydalanishni nazorat qilish inspeksiyasi"
+  ],
+  [
+   "261-modda nima haqida?",
+   "Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi organlari"
+  ],
+  [
+   "262-modda nima haqida?",
+   "Bojxona organlari"
+  ],
+  [
+   "263-modda nima haqida?",
+   "O‘zbekiston Respublikasi Raqamli texnologiyalar vazirligi huzuridagi Axborotlashtirish va telekommunikatsiyalar sohasida nazorat bo‘yicha davlat inspeksiyasi organlari"
+  ],
+  [
+   "264-modda nima haqida?",
+   "Davlat soliq organlari"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (260-modda): Davlat qo‘mitasi raisi va uning o‘rinbosarlari — bazaviy hisoblash miqdorining _____ baravarigacha miqdorda;",
+   "o‘n besh"
+  ]
+ ],
+ "45": [
+  [
+   "264¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamentining Davlat moliyaviy nazorati inspeksiyasi"
+  ],
+  [
+   "264²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Moliya vazirligi va hududiy moliya organlari"
+  ],
+  [
+   "264³-modda nima haqida?",
+   "O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamenti va uning hududiy bo‘linmalari"
+  ],
+  [
+   "265-modda nima haqida?",
+   "Texnik jihatdan tartibga solish, standartlashtirish, metrologiya va sertifikatlashtirish organlari"
+  ],
+  [
+   "266¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligining organlari"
+  ],
+  [
+   "266⁴-modda nima haqida?",
+   "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Qurilish va uy-joy kommunal xo‘jaligi sohasida nazorat qilish inspeksiyasi organlari"
+  ],
+  [
+   "267-modda nima haqida?",
+   "Davlat statistika organlari"
+  ],
+  [
+   "268-modda nima haqida?",
+   "Davlat probir nazorati organlari"
+  ],
+  [
+   "268¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi organlari"
+  ],
+  [
+   "268²-modda nima haqida?",
+   "O‘zbekiston Respublikasi Qurilish va uy-joy kommunal xo‘jaligi vazirligi"
+  ],
+  [
+   "268³-modda nima haqida?",
+   "O‘zbekiston Respublikasi Madaniy meros agentligi va uning hududiy boshqarmalari"
+  ],
+  [
+   "268⁵-modda nima haqida?",
+   "O‘zbekiston Respublikasi o‘simliklar karantini va himoyasi organlari"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (268¹-modda): O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi direktori hamda uning o‘rinbosarlari — bazaviy hisoblash miqdorining _____ baravarigacha miqdorda;",
+   "o‘n"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (268¹-modda): O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi hududiy boshqarmalari rahbarlari hamda ularning o‘rinbosarlari — bazaviy hisoblash miqdorining _____ baravarigacha miqdorda jarima solishga.",
+   "yetti"
+  ]
+ ],
+ "46": [
+  [
+   "269-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish vazifalari"
+  ],
+  [
+   "269¹-modda nima haqida?",
+   "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar"
+  ],
+  [
+   "269²-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda ishtirok etuvchi shaxslarning murojaatlari"
+  ],
+  [
+   "269³-modda nima haqida?",
+   "Jabrlanuvchining arizasiga asosan ma’muriy huquqbuzarlik to‘g‘risida ish yuritish"
+  ],
+  [
+   "270-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish tartibi"
+  ],
+  [
+   "271-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni istisno etuvchi holatlar"
+  ],
+  [
+   "272-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni fuqarolarning tengligi asosida ko‘rib chiqish"
+  ],
+  [
+   "273-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuritiladigan til"
+  ],
+  [
+   "274-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishning ochiq ko‘rilishi"
+  ],
+  [
+   "275-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish chog‘ida qonunlarning ijrosi ustidan prokuror nazorati"
+  ],
+  [
+   "276-modda nima haqida?",
+   "Dalillar"
+  ],
+  [
+   "277-modda nima haqida?",
+   "Dalillarga baho berish"
+  ],
+  [
+   "278-modda nima haqida?",
+   "Materiallarni prokurorga topshirish"
+  ]
+ ],
+ "47": [
+  [
+   "279-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani tuzish"
+  ],
+  [
+   "280-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzishga vakolati bo‘lgan shaxslar"
+  ],
+  [
+   "281-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomaning mazmuni"
+  ],
+  [
+   "282-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani jo‘natish"
+  ],
+  [
+   "283-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzilmaydigan hollar"
+  ],
+  [
+   "284-modda nima haqida?",
+   "Huquqbuzarni ushlab keltirish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (282-modda): Bayonnoma boshqa hujjatlar va ish bo‘yicha dalillar bilan birga huquqbuzarlik sodir etilgan yoki aniqlangan paytdan boshlab _____ sutkadan kechiktirmay ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqish vakolatiga ega bo‘lgan organ (mansabdor shaxs)ga yuboriladi.",
+   "uch"
+  ]
+ ],
+ "48": [
+  [
+   "285-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni ta’minlash choralari"
+  ],
+  [
+   "286-modda nima haqida?",
+   "Ma’muriy yo‘l bilan ushlab turish"
+  ],
+  [
+   "287-modda nima haqida?",
+   "Ma’muriy yo‘l bilan ushlab turishga vakolatli organlar (mansabdor shaxslar)"
+  ],
+  [
+   "288-modda nima haqida?",
+   "Ma’muriy yo‘l bilan ushlab turish muddatlari"
+  ],
+  [
+   "289-modda nima haqida?",
+   "Shaxsni ko‘rikdan o‘tkazish va ashyolarni ko‘zdan kechirish"
+  ],
+  [
+   "290-modda nima haqida?",
+   "Ashyolar va hujjatlarni olib qo‘yish hamda xatlash"
+  ],
+  [
+   "291-modda nima haqida?",
+   "Transport vositalarini ushlab turish va ko‘rikdan o‘tkazish asoslari va tartibi"
+  ],
+  [
+   "292-modda nima haqida?",
+   "Transport vositasini boshqarishdan chetlatish, mastlik holatini aniqlash uchun tekshiruvdan o‘tkazish"
+  ],
+  [
+   "293-modda nima haqida?",
+   "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritishni ta’minlash choralari ustidan shikoyat berish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (288-modda): Ma’muriy yo‘l bilan ushlab turish _____ soatdan ortiq davom etishi mumkin emas.",
+   "uch"
+  ]
+ ],
+ "49": [
+  [
+   "294-modda nima haqida?",
+   "Ma’muriy javobgarlikka tortilayotgan shaxsning huquq va burchlari"
+  ],
+  [
+   "295-modda nima haqida?",
+   "Jabrlanuvchi"
+  ],
+  [
+   "296-modda nima haqida?",
+   "Qonuniy vakillar"
+  ],
+  [
+   "297-modda nima haqida?",
+   "Advokat"
+  ],
+  [
+   "298-modda nima haqida?",
+   "Guvoh"
+  ],
+  [
+   "299-modda nima haqida?",
+   "Ekspert"
+  ],
+  [
+   "299¹-modda nima haqida?",
+   "Ekspertning yoki ekspertlar komissiyasining xulosasi"
+  ],
+  [
+   "299²-modda nima haqida?",
+   "Mutaxassis"
+  ],
+  [
+   "300-modda nima haqida?",
+   "Tarjimon"
+  ],
+  [
+   "301-modda nima haqida?",
+   "Jabrlanuvchilar, guvohlar, ekspertlar, mutaxassislar va tarjimonlarning qoplanishi lozim bo‘lgan xarajatlari"
+  ],
+  [
+   "302-modda nima haqida?",
+   "Ma’muriy javobgarlikka qonunga xilof ravishda tortilganligi sababli fuqaroga yetkazilgan zararni qoplash"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (297-modda): Davlat hisobidan yuridik yordam ko‘rsatadigan advokatni jalb qilishda advokatning ishda ishtirok etishi tasdiqlangan paytdan e’tiboran unga ishga kirishish uchun kamida _____ soat vaqt berilishi kerak.",
+   "to‘rt"
+  ]
+ ],
+ "50": [
+  [
+   "303-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqishga tayyorlanish"
+  ],
+  [
+   "303¹-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish materiallarini qaytarish"
+  ],
+  [
+   "304-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish joyi"
+  ],
+  [
+   "305-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish muddatlari"
+  ],
+  [
+   "306-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish tartibi"
+  ],
+  [
+   "307-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish vaqtida aniqlanishi lozim bo‘lgan holatlar"
+  ],
+  [
+   "308-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish bayonnomasi"
+  ],
+  [
+   "308¹-modda nima haqida?",
+   "Huquqbuzarlikning kam ahamiyatliligi sababli huquqbuzarni ma’muriy javobgarlikdan ozod qilish to‘g‘risidagi yoki yengilroq ma’muriy jazo chorasini qo‘llash haqidagi masalani hal etish tartibi"
+  ],
+  [
+   "309-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror"
+  ],
+  [
+   "309¹-modda nima haqida?",
+   "Maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali yo‘l harakati qoidalari buzilganligi qayd etilgan hollarda jarima solish to‘g‘risidagi qaror"
+  ],
+  [
+   "309²-modda nima haqida?",
+   "Bojxona to‘g‘risidagi qonunchilikning buzilganligi O‘zbekiston Respublikasi Davlat bojxona qo‘mitasining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan hollarda jarima solish to‘g‘risidagi qaror"
+  ],
+  [
+   "309³-modda nima haqida?",
+   "Soliq organlarining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan ma’muriy huquqbuzarliklar uchun jarima solish to‘g‘risidagi qaror"
+  ],
+  [
+   "310-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qarorning turlari"
+  ],
+  [
+   "311-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qarorni e’lon qilish va uning nusxasini berish"
+  ],
+  [
+   "312-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorni korxona, muassasa, tashkilot va mansabdor shaxslar e’tiboriga yetkazish"
+  ],
+  [
+   "313-modda nima haqida?",
+   "Ma’muriy huquqbuzarliklar sodir etish sabablari va ularga olib kelgan shart-sharoitni bartaraf etish to‘g‘risidagi taqdimnoma"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (311-modda): Qarorning nusxasi _____ kun ichida ustidan shu qaror chiqarilgan shaxsga, shuningdek o‘zining iltimosiga ko‘ra jabrlanuvchiga topshiriladi yoki jo‘natiladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (309³-modda): Jarima solish to‘g‘risidagi qaror soliq organlarining Yagona avtomatlashtirilgan axborot tizimini qo‘llash orqali olingan materiallar ilova qilingan holda mazkur qaror chiqarilgan kundan e’tiboran _____ kun ichida soliq to‘lovchining (huquqbuzarning) shaxsiy kabinetiga yuboriladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (313-modda): Rahbar taqdim kelib tushgan kundan boshlab _____ oy ichida uni kiritgan organga (mansabdor shaxsga) ko‘rilgan choralar haqida ma’lum qilishi shart.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (309²-modda): Jarima solish to‘g‘risidagi qaror chiqarilgan kundan e’tiboran _____ kun ichida huquqbuzarga elektron shaklda yuboriladi yoki qog‘oz shaklida topshiriladi yoxud pochta orqali topshirilganligi ma’lum qilinadigan buyurtma xat bilan yuboriladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (305-modda): Ma’muriy huquqbuzarliklar to‘g‘risidagi ish mazkur ishni ko‘rib chiqishga vakolatli organ (mansabdor shaxs) tomonidan ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma va ishga oid boshqa materiallar olingan kundan boshlab _____ kunlik muddat ichida ko‘rib chiqiladi.",
+   "o‘n besh"
+  ]
+ ],
+ "51": [
+  [
+   "313¹-modda nima haqida?",
+   "Yarashilganligi munosabati bilan ko‘rib chiqiladigan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar"
+  ],
+  [
+   "313²-modda nima haqida?",
+   "Yarashuv to‘g‘risidagi ariza"
+  ],
+  [
+   "313³-modda nima haqida?",
+   "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni sudga yuborish tartibi"
+  ],
+  [
+   "313⁴-modda nima haqida?",
+   "Sud muhokamasi"
+  ],
+  [
+   "313⁵-modda nima haqida?",
+   "Sud qarori"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (313⁴-modda): Yarashuv to‘g‘risidagi ishlar bo‘yicha sud muhokamasi ish sudga kelgan paytdan e’tiboran _____ kundan kechiktirmay o‘tkazilishi kerak.",
+   "uch"
+  ]
+ ],
+ "52": [
+  [
+   "313⁶-modda nima haqida?",
+   "Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risida iltimosnoma berish"
+  ],
+  [
+   "313⁷-modda nima haqida?",
+   "Iltimosnomaning shakli va mazmuni"
+  ],
+  [
+   "313⁸-modda nima haqida?",
+   "Iltimosnomaga ilova qilinadigan hujjatlar"
+  ],
+  [
+   "313⁹-modda nima haqida?",
+   "Iltimosnomaning sud tomonidan ko‘rib chiqilishi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (313⁹-modda): Apellyatsiya instansiyasi sudining sudyasi qaror ustidan berilgan shikoyatni (protestni) u kelib tushgan kundan e’tiboran _____ kun ichida yakka tartibda ko‘rib chiqib, uning natijalari bo‘yicha quyidagi qarorlardan birini chiqaradi:",
+   "uch"
+  ]
+ ],
+ "53": [
+  [
+   "313¹⁰-modda nima haqida?",
+   "Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish qoidalarining qo‘llanilish doirasi"
+  ],
+  [
+   "313¹¹-modda nima haqida?",
+   "Daxlsizlikka ega bo‘lgan shaxslar"
+  ],
+  [
+   "313¹²-modda nima haqida?",
+   "Immunitetga ega bo‘lgan shaxslar"
+  ],
+  [
+   "313¹³-modda nima haqida?",
+   "Daxlsizlikka ega bo‘lgan shaxslarni ma’muriy javobgarlikka tortish tartibi"
+  ],
+  [
+   "313¹⁴-modda nima haqida?",
+   "Daxlsizlikka ega bo‘lgan shaxslarga nisbatan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni ta’minlash choralarini qo‘llash tartibi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (313¹²-modda): O‘zbekiston Respublikasi Prezidenti Administratsiyasining boshqaruv xodimining immuniteti u O‘zbekiston Respublikasi Prezidenti Administratsiyasidan ishdan bo‘shatilganidan keyin _____ yil davomida saqlanib qoladi.",
+   "besh"
+  ]
+ ],
+ "54": [
+  [
+   "314-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish huquqi"
+  ],
+  [
+   "315-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish tartibi"
+  ],
+  [
+   "316-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish muddati"
+  ],
+  [
+   "317-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida protest bildirish"
+  ],
+  [
+   "318-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror ijrosini to‘xtatib turish"
+  ],
+  [
+   "319-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiqish"
+  ],
+  [
+   "321-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiquvchi organning (mansabdor shaxsning) qarori"
+  ],
+  [
+   "322-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qarorni qayta ko‘rib chiquvchi organning (mansabdor shaxsning) vakolatlari"
+  ],
+  [
+   "323-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yuzasidan chiqarilgan qarorga protest bildirish"
+  ],
+  [
+   "324-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rishni tugatish bilan qarorni bekor qilish oqibatlari"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (319-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususidagi berilgan shikoyat yoki bildirilgan protestni vakolatli organlar (mansabdor shaxslar), shikoyat va protest tushgan kundan boshlab _____ kun muddat ichida ko‘rib chiqadilar.",
+   "o‘n"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (321-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestga doir qarorning nusxasi o‘zi haqida ana shu qaror chiqarilgan shaxsga _____ kun muddat ichida yuboriladi, jabrlanuvchiga esa — uning iltimosiga binoan yuboriladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (315-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qaror chiqargan organ (mansabdor shaxs) shikoyatni olgach, uni _____ sutka ichida ish bilan birga ushbu moddaga muvofiq shikoyatni ko‘rib chiqish huquqiga ega bo‘lgan organga (mansabdor shaxsga) yuboradi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (316-modda): Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shu qarorning nusxasi olingan kundan e’tiboran _____ kun ichida shikoyat berilishi mumkin, bundan sud qarori mustasno.",
+   "o‘n"
+  ]
+ ],
+ "55": [
+  [
+   "324¹-modda nima haqida?",
+   "Apellyatsiya shikoyati (protesti) berish tartibi"
+  ],
+  [
+   "324²-modda nima haqida?",
+   "Apellyatsiya tartibida ishlarni qayta ko‘ruvchi sudlar"
+  ],
+  [
+   "324³-modda nima haqida?",
+   "Apellyatsiya shikoyati (protesti) berish muddatlari"
+  ],
+  [
+   "324⁴-modda nima haqida?",
+   "Apellyatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar"
+  ],
+  [
+   "324⁵-modda nima haqida?",
+   "Apellyatsiya shikoyatini (protestini) qaytarib olish"
+  ],
+  [
+   "324⁶-modda nima haqida?",
+   "Apellyatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari"
+  ],
+  [
+   "324⁷-modda nima haqida?",
+   "Sud xabarnomalari va chaqiruvlari"
+  ],
+  [
+   "324⁸-modda nima haqida?",
+   "Apellyatsiya shikoyatini (protestini) ko‘rish tartibi"
+  ],
+  [
+   "324⁹-modda nima haqida?",
+   "Apellyatsiya instansiyasi sudining vakolatlari"
+  ],
+  [
+   "324¹⁰-modda nima haqida?",
+   "Apellyatsiya instansiyasi sudining qarori"
+  ],
+  [
+   "324¹¹-modda nima haqida?",
+   "Apellyatsiya instansiyasi sudi qarorining nusxasini yuborish (topshirish)"
+  ],
+  [
+   "324¹²-modda nima haqida?",
+   "Kassatsiya tartibida sud hujjatlarini ko‘rish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324⁶-modda): Birinchi instansiya sudining ma’muriy qamoqqa olish yoki ma’muriy tartibda chiqarib yuborish to‘g‘risidagi qarori ustidan berilgan apellyatsiya shikoyati (protesti) shikoyat (protest) berilgan paytdan e’tiboran _____ sutka ichida apellyatsiya instansiyasi sudi tomonidan ko‘rilishi lozim.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324⁶-modda): Birinchi instansiya sudining ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qarori ustidan berilgan apellyatsiya shikoyati (protesti) u ishning barcha materiallari bilan kelib tushgan kundan e’tiboran _____ sutka ichida apellyatsiya instansiyasi sudi tomonidan ko‘rilishi lozim.",
+   "o‘n besh"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324¹-modda): Sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qarori ustidan shikoyat (protest) ish bilan birga _____ sutka ichida apellyatsiya instansiyasi sudiga yuborilishi lozim.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324¹⁰-modda): Apellyatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran _____ sutkadan kechiktirmay ish bilan birga ijro etish uchun yuboriladi.",
+   "uch"
+  ]
+ ],
+ "56": [
+  [
+   "324¹³-modda nima haqida?",
+   "Kassatsiya shikoyati berish (protest keltirish) huquqi"
+  ],
+  [
+   "324¹⁴-modda nima haqida?",
+   "Kassatsiya shikoyati (protesti) berish tartibi va muddati"
+  ],
+  [
+   "324¹⁵-modda nima haqida?",
+   "Kassatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar"
+  ],
+  [
+   "324¹⁶-modda nima haqida?",
+   "Kassatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari"
+  ],
+  [
+   "324¹⁷-modda nima haqida?",
+   "Ishda ishtirok etuvchi shaxslarni xabardor qilish"
+  ],
+  [
+   "324¹⁸-modda nima haqida?",
+   "Kassatsiya shikoyatini (protestini) qaytarib olish"
+  ],
+  [
+   "324¹⁹-modda nima haqida?",
+   "Kassatsiya shikoyatini (protestini) ko‘rib chiqish tartibi"
+  ],
+  [
+   "324²⁰-modda nima haqida?",
+   "Kassatsiya instansiyasi sudining vakolatlari"
+  ],
+  [
+   "324²¹-modda nima haqida?",
+   "Sud hujjatini o‘zgartirish yoki bekor qilish uchun asoslar"
+  ],
+  [
+   "324²²-modda nima haqida?",
+   "Kassatsiya instansiyasi sudining qarori"
+  ],
+  [
+   "324²³-modda nima haqida?",
+   "Taftish tartibida qayta ko‘rilishi mumkin bo‘lgan sud qarorlari"
+  ],
+  [
+   "324²⁴-modda nima haqida?",
+   "Sud hujjatlari ustidan taftish tartibida shikoyat berish huquqiga ega bo‘lgan shaxslar"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324¹⁷-modda): Ishni birinchi instansiyada ko‘rib chiqqan sud tomonidan kassatsiya shikoyati (protesti) kelib tushganligi to‘g‘risida ishda ishtirok etuvchi shaxslar, agar shikoyat (protest) ularning manfaatlariga daxldor bo‘lsa, _____ kunlik muddatda xabardor qilinadi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324²²-modda): Kassatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran _____ sutkadan kechiktirmay ish bilan birga ijro etish uchun yuboriladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324¹⁴-modda): Kassatsiya shikoyati (protesti) birinchi instansiya sudining qarori chiqarilgan kundan e’tiboran _____ oy ichida berilishi mumkin.",
+   "olti"
+  ]
+ ],
+ "57": [
+  [
+   "324²⁵-modda nima haqida?",
+   "Sud hujjatlari ustidan taftish tartibida protest keltirish huquqiga ega bo‘lgan shaxslar"
+  ],
+  [
+   "324²⁶-modda nima haqida?",
+   "Sud hujjatlarini taftish tartibida qayta ko‘rib chiqishga yo‘l qo‘yiladigan muddat"
+  ],
+  [
+   "324²⁷-modda nima haqida?",
+   "Taftish tartibida beriladigan shikoyatning (protestning) mazmuniga quyiladigan talablar"
+  ],
+  [
+   "324²⁸-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni taftish tartibida tekshirish uchun talab qilib olish va shikoyatni (protestni) taftish tartibida ko‘rib chiqish muddati"
+  ],
+  [
+   "324²⁹-modda nima haqida?",
+   "Taftish tartibida berilgan shikoyatni (protestni) qaytarib olish"
+  ],
+  [
+   "324³⁰-modda nima haqida?",
+   "Taftish tartibida berilgan shikoyatni (protestni) ko‘rib chiqmasdan qaytarish"
+  ],
+  [
+   "324³¹-modda nima haqida?",
+   "O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga kelib tushgan, taftish tartibida berilgan shikoyatlar bo‘yicha qabul qilinadigan qarorlar"
+  ],
+  [
+   "324³²-modda nima haqida?",
+   "Sud qarorlarini O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida qayta ko‘rib chiqish uchun asoslar mavjud emasligi to‘g‘risidagi ajrim"
+  ],
+  [
+   "324³³-modda nima haqida?",
+   "Taftish tartibida berilgan shikoyatni O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga ko‘rib chiqish uchun o‘tkazish to‘g‘risidagi ajrim"
+  ],
+  [
+   "324³⁴-modda nima haqida?",
+   "Shikoyat (protest) taftish tartibida ko‘rib chiqish uchun O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atiga kiritilganligi to‘g‘risida xabardor qilish"
+  ],
+  [
+   "324³⁵-modda nima haqida?",
+   "Ishni O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rib chiqish uchun tayyorlash"
+  ],
+  [
+   "324³⁶-modda nima haqida?",
+   "Ma’muriy huquqbuzarlik to‘g‘risidagi ishni O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atining sud majlisida taftish tartibida ko‘rishda taraflarning ishtirok etishi"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324²⁸-modda): Taftish tartibida berilgan shikoyat (protest) _____ oygacha bo‘lgan muddatda, ma’muriy huquqbuzarlik to‘g‘risidagi ish talab qilib olingan taqdirda esa ikki oygacha bo‘lgan muddatda ko‘rib chiqilishi lozim.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324²⁶-modda): Shikoyat (protest) apellyatsiya yoki kassatsiya instansiyasi sudining qarori chiqarilgan kundan e’tiboran _____ oy ichida berilishi mumkin.",
+   "olti"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324³¹-modda): Taftish tartibida shikoyat bergan shaxsga qabul qilingan qaror to‘g‘risida _____ sutka ichida xabar qilinadi.",
+   "uch"
+  ]
+ ],
+ "58": [
+  [
+   "324³⁷-modda nima haqida?",
+   "Ishni O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’atida taftish tartibida ko‘rish tartibi"
+  ],
+  [
+   "324³⁸-modda nima haqida?",
+   "Ishni taftish tartibida ko‘rishda O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining vakolatlari"
+  ],
+  [
+   "324³⁹-modda nima haqida?",
+   "Ishni taftish tartibida ko‘ruvchi O‘zbekiston Respublikasi Oliy sudi Jinoyat ishlari bo‘yicha sudlov hay’atining qarori"
+  ],
+  [
+   "324⁴⁰-modda nima haqida?",
+   "Sudning qonuniy kuchga kirgan sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish huquqi"
+  ],
+  [
+   "324⁴¹-modda nima haqida?",
+   "Qonuniy kuchga kirgan sud hujjatlarini yangi ochilgan holatlar bo‘yicha qayta ko‘radigan sudlar"
+  ],
+  [
+   "324⁴²-modda nima haqida?",
+   "Sud hujjatlarini yangi ochilgan holatlar bo‘yicha qayta ko‘rish asoslari"
+  ],
+  [
+   "324⁴³-modda nima haqida?",
+   "Sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi arizani berish tartibi va muddati"
+  ],
+  [
+   "324⁴⁴-modda nima haqida?",
+   "Sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi arizaning shakli va mazmuni"
+  ],
+  [
+   "324⁴⁵-modda nima haqida?",
+   "Sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi arizani ish yuritishga qabul qilish"
+  ],
+  [
+   "324⁴⁶-modda nima haqida?",
+   "Sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi arizani qaytarish"
+  ],
+  [
+   "324⁴⁷-modda nima haqida?",
+   "Sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi arizani ko‘rib chiqish tartibi va muddati"
+  ],
+  [
+   "324⁴⁸-modda nima haqida?",
+   "Sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi arizani ko‘rib chiqish natijalari yuzasidan sud tomonidan qabul qilinadigan qaror"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324⁴³-modda): Sud hujjati chiqarilgan paytdan e’tiboran _____ yil o‘tgach berilgan arizalar ko‘rib chiqilmaydi.",
+   "bir"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324³⁹-modda): Ishni taftish tartibida ko‘ruvchi sudning qarori uni chiqargan sudga yoki boshqa sudga chiqarilgan kundan e’tiboran _____ sutkadan kechiktirmay ish bilan birga ijro etish uchun yuboriladi.",
+   "uch"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324⁴⁷-modda): Qonuniy kuchga kirgan sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish to‘g‘risidagi ariza u sudga kelib tushgan kundan e’tiboran _____ kundan oshmagan muddatda, ishda ishtirok etuvchi shaxslar xabardor qilingan holda ko‘rib chiqiladi.",
+   "o‘n besh"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (324⁴⁵-modda): Arizani sudning ish yurituviga qabul qilish to‘g‘risidagi masala u sudga kelib tushgan kundan e’tiboran _____ kundan kechiktirmay sudya tomonidan yakka tartibda hal qilinadi.",
+   "besh"
+  ]
+ ],
+ "59": [
+  [
+   "325-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qaror ijrosining majburiyligi"
+  ],
+  [
+   "326-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorni ijro etishga qaratish"
+  ],
+  [
+   "327-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorni ijro etish"
+  ],
+  [
+   "328-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorning ijrosini kechiktirish"
+  ],
+  [
+   "329-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorning ijrosini tugatish"
+  ],
+  [
+   "330-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qaror ijrosining muhlati"
+  ],
+  [
+   "331-modda nima haqida?",
+   "Ma’muriy jazo qo‘llanish to‘g‘risidagi qarorning ijrosi bilan bog‘liq bo‘lgan masalalarni hal etish"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (330-modda): Basharti ma’muriy jazo qo‘llanish to‘g‘risidagi qaror chiqarilgan kundan boshlab _____ oy davomida ijro etishga qaratilmagan bo‘lsa, u holda bunday qaror ijro etilmaydi.",
+   "uch"
+  ]
+ ],
+ "60": [
+  [
+   "332-modda nima haqida?",
+   "Jarima solish to‘g‘risidagi qarorni ijro etish muddatlari va tartibi. Jarimani to‘lash: 30 kun, yo‘l harakati bo‘yicha 60 kun; 16–18 yoshlining daromadi bo‘lmasa, ota-ona to‘laydi"
+  ],
+  [
+   "332¹-modda nima haqida?",
+   "Jarima solish to‘g‘risidagi qarorni ijro etishning soddalashtirilgan tartibi"
+  ],
+  [
+   "333-modda nima haqida?",
+   "Jarima solish to‘g‘risidagi qarorni majburiy ijro etish"
+  ],
+  [
+   "334-modda nima haqida?",
+   "Joyning o‘zida undirib olinadigan jarima solish to‘g‘risidagi qarorni ijro etish"
+  ],
+  [
+   "335-modda nima haqida?",
+   "Jarima solish to‘g‘risidagi qarorni ijro etish ishlarini tugallash"
+  ],
+  [
+   "Bo‘sh joyni to‘ldiring (332-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarning mustaqil ish haqi bo‘lmagan taqdirda, jarima ularning ota-onalari yoki ular o‘rnini bosuvchi shaxslardan undirib olinadi.",
+   "o‘n olti"
+  ]
+ ],
+ "61": [
+  [
+   "336-modda nima haqida?",
+   "Narsani haqini to‘lash sharti bilan olib qo‘yish to‘g‘risidagi qarorni ijro etish"
+  ]
+ ],
+ "62": [
+  [
+   "337-modda nima haqida?",
+   "Narsani musodara qilish to‘g‘risidagi qarorni ijro etish"
+  ],
+  [
+   "338-modda nima haqida?",
+   "Musodara qilingan narsani sotish yoki yo‘q qilib tashlash tartibi"
+  ],
+  [
+   "339-modda nima haqida?",
+   "Narsani musodara qilish to‘g‘risidagi qarorni ijro etish bo‘yicha ish yuritishning tugallanishi"
+  ]
+ ],
+ "63": [
+  [
+   "340-modda nima haqida?",
+   "Maxsus huquqdan mahrum etish to‘g‘risidagi qarorni ijro etuvchi organlar"
+  ],
+  [
+   "341-modda nima haqida?",
+   "Transport vositalarini yoki kichik hajmli kemalarni boshqarish huquqidan mahrum etish to‘g‘risidagi qarorni ijro etish tartibi"
+  ],
+  [
+   "342-modda nima haqida?",
+   "Ov qilish huquqidan mahrum etish to‘g‘risidagi qarorni ijro etish tartibi"
+  ],
+  [
+   "343-modda nima haqida?",
+   "Maxsus huquqdan mahrum etish muddatini qisqartirishning asoslari va tartibi"
+  ],
+  [
+   "344-modda nima haqida?",
+   "Maxsus huquqdan mahrum etish muddatini hisoblash"
+  ]
+ ],
+ "64": [
+  [
+   "345-modda nima haqida?",
+   "Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish"
+  ],
+  [
+   "346-modda nima haqida?",
+   "Ma’muriy qamoqni o‘tash tartibi"
+  ]
+ ],
+ "65": [
+  [
+   "346¹-modda nima haqida?",
+   "Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorning ijrosini amalga oshiruvchi organlar"
+  ],
+  [
+   "346²-modda nima haqida?",
+   "Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish"
+  ]
+ ],
+ "66": [
+  [
+   "347-modda nima haqida?",
+   "Qarorning mulkiy zararni undirib olish xususidagi qismini ijro etish tartibi va muddatlari"
+  ],
+  [
+   "348-modda nima haqida?",
+   "Qarorning mulkiy zararni undirib olish xususidagi qismini bajarmaslik oqibatlari"
+  ]
+ ]
+}
