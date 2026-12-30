@@ -13778,6 +13778,674 @@
     }
    ]
   },
+  "pro-mehnat": {
+   "langs": [
+    "ru",
+    "en"
+   ],
+   "topics": [
+    {
+     "id": 1,
+     "title": "Asosiy qoidalar: 1–9-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 10,
+     "ru": {
+      "title": "Основные положения: статьи 1–9"
+     },
+     "en": {
+      "title": "Basic provisions: Articles 1–9"
+     }
+    },
+    {
+     "id": 2,
+     "title": "Mehnat to‘g‘risidagi qonunchilik va mehnat haqidagi boshqa huquqiy hujjatlar: 10–18-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 9,
+     "ru": {
+      "title": "Законодательство о труде и иные правовые акты о труде: статьи 10–18"
+     },
+     "en": {
+      "title": "Labour legislation and other legal acts on labour: Articles 10–18"
+     }
+    },
+    {
+     "id": 3,
+     "title": "Yakka tartibdagi mehnatga oid munosabatlarning subyektlari va yuzaga kelish asoslari: 19–33-moddalar",
+     "section": "Umumiy qoidalar",
+     "cards": 16,
+     "ru": {
+      "title": "Субъекты индивидуальных трудовых отношений и основания их возникновения: статьи 19–33"
+     },
+     "en": {
+      "title": "Subjects of individual employment relations and grounds for their emergence: Articles 19–33"
+     }
+    },
+    {
+     "id": 4,
+     "title": "Umumiy qoidalar: 34–41-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 9,
+     "ru": {
+      "title": "Общие положения: статьи 34–41"
+     },
+     "en": {
+      "title": "General provisions: Articles 34–41"
+     }
+    },
+    {
+     "id": 5,
+     "title": "Xodimlarning va ish beruvchilarning ijtimoiy sheriklikdagi vakilligi: 42–47-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 7,
+     "ru": {
+      "title": "Представительство работников и работодателей в социальном партнёрстве: статьи 42–47"
+     },
+     "en": {
+      "title": "Representation of employees and employers in social partnership: Articles 42–47"
+     }
+    },
+    {
+     "id": 6,
+     "title": "Mehnat sohasidagi ijtimoiy sheriklik organlari: 48–59-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 16,
+     "ru": {
+      "title": "Органы социального партнёрства в сфере труда: статьи 48–59"
+     },
+     "en": {
+      "title": "Social partnership bodies in the sphere of labour: Articles 48–59"
+     }
+    },
+    {
+     "id": 7,
+     "title": "Jamoaviy muzokaralar: 60–64-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 7,
+     "ru": {
+      "title": "Коллективные переговоры: статьи 60–64"
+     },
+     "en": {
+      "title": "Collective bargaining: Articles 60–64"
+     }
+    },
+    {
+     "id": 8,
+     "title": "Jamoa shartnomasi: 65–79-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 21,
+     "ru": {
+      "title": "Коллективный договор: статьи 65–79"
+     },
+     "en": {
+      "title": "Collective contract: Articles 65–79"
+     }
+    },
+    {
+     "id": 9,
+     "title": "Jamoa kelishuvlari: 80–93-moddalar",
+     "section": "Mehnat sohasidagi ijtimoiy sheriklik",
+     "cards": 17,
+     "ru": {
+      "title": "Коллективные соглашения: статьи 80–93"
+     },
+     "en": {
+      "title": "Collective agreements: Articles 80–93"
+     }
+    },
+    {
+     "id": 10,
+     "title": "Umumiy qoidalar: 94–96-moddalar",
+     "section": "Ishga joylashtirish",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 94–96"
+     },
+     "en": {
+      "title": "General provisions: Articles 94–96"
+     }
+    },
+    {
+     "id": 11,
+     "title": "Ish beruvchi tomonidan bandlik va ishga joylashtirish sohasida taqdim etiladigan kafolatlar: 97–102-moddalar",
+     "section": "Ishga joylashtirish",
+     "cards": 9,
+     "ru": {
+      "title": "Гарантии, предоставляемые работодателем в сфере занятости и трудоустройства: статьи 97–102"
+     },
+     "en": {
+      "title": "Guarantees provided by the employer in employment and job placement: Articles 97–102"
+     }
+    },
+    {
+     "id": 12,
+     "title": "Mehnat shartnomasi (1-qism): 103–115-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Трудовой договор (часть 1): статьи 103–115"
+     },
+     "en": {
+      "title": "Employment contract (Part 1): Articles 103–115"
+     }
+    },
+    {
+     "id": 13,
+     "title": "Mehnat shartnomasi (2-qism): 116–128-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 19,
+     "ru": {
+      "title": "Трудовой договор (часть 2): статьи 116–128"
+     },
+     "en": {
+      "title": "Employment contract (Part 2): Articles 116–128"
+     }
+    },
+    {
+     "id": 14,
+     "title": "Mehnat shartnomasi (3-qism): 129–141-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 18,
+     "ru": {
+      "title": "Трудовой договор (часть 3): статьи 129–141"
+     },
+     "en": {
+      "title": "Employment contract (Part 3): Articles 129–141"
+     }
+    },
+    {
+     "id": 15,
+     "title": "Mehnat shartnomasi (4-qism): 142–154-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 18,
+     "ru": {
+      "title": "Трудовой договор (часть 4): статьи 142–154"
+     },
+     "en": {
+      "title": "Employment contract (Part 4): Articles 142–154"
+     }
+    },
+    {
+     "id": 16,
+     "title": "Mehnat shartnomasi (5-qism): 155–167-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Трудовой договор (часть 5): статьи 155–167"
+     },
+     "en": {
+      "title": "Employment contract (Part 5): Articles 155–167"
+     }
+    },
+    {
+     "id": 17,
+     "title": "Mehnat shartnomasi (6-qism): 168–180-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Трудовой договор (часть 6): статьи 168–180"
+     },
+     "en": {
+      "title": "Employment contract (Part 6): Articles 168–180"
+     }
+    },
+    {
+     "id": 18,
+     "title": "Ish vaqti (1-qism): 181–190-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Рабочее время (часть 1): статьи 181–190"
+     },
+     "en": {
+      "title": "Working time (Part 1): Articles 181–190"
+     }
+    },
+    {
+     "id": 19,
+     "title": "Ish vaqti (2-qism): 191–200-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Рабочее время (часть 2): статьи 191–200"
+     },
+     "en": {
+      "title": "Working time (Part 2): Articles 191–200"
+     }
+    },
+    {
+     "id": 20,
+     "title": "Dam olish vaqti (1-qism): 201–214-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 19,
+     "ru": {
+      "title": "Время отдыха (часть 1): статьи 201–214"
+     },
+     "en": {
+      "title": "Rest time (Part 1): Articles 201–214"
+     }
+    },
+    {
+     "id": 21,
+     "title": "Dam olish vaqti (2-qism): 215–228-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 20,
+     "ru": {
+      "title": "Время отдыха (часть 2): статьи 215–228"
+     },
+     "en": {
+      "title": "Rest time (Part 2): Articles 215–228"
+     }
+    },
+    {
+     "id": 22,
+     "title": "Dam olish vaqti (3-qism): 229–242-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 20,
+     "ru": {
+      "title": "Время отдыха (часть 3): статьи 229–242"
+     },
+     "en": {
+      "title": "Rest time (Part 3): Articles 229–242"
+     }
+    },
+    {
+     "id": 23,
+     "title": "Mehnatga haq to‘lash (1-qism): 243–252-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 11,
+     "ru": {
+      "title": "Оплата труда (часть 1): статьи 243–252"
+     },
+     "en": {
+      "title": "Remuneration of labour (Part 1): Articles 243–252"
+     }
+    },
+    {
+     "id": 24,
+     "title": "Mehnatga haq to‘lash (2-qism): 253–261-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 13,
+     "ru": {
+      "title": "Оплата труда (часть 2): статьи 253–261"
+     },
+     "en": {
+      "title": "Remuneration of labour (Part 2): Articles 253–261"
+     }
+    },
+    {
+     "id": 25,
+     "title": "Mehnatga haq to‘lash (3-qism): 262–271-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Оплата труда (часть 3): статьи 262–271"
+     },
+     "en": {
+      "title": "Remuneration of labour (Part 3): Articles 262–271"
+     }
+    },
+    {
+     "id": 26,
+     "title": "Mehnatni normalashtirish: 272–278-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 8,
+     "ru": {
+      "title": "Нормирование труда: статьи 272–278"
+     },
+     "en": {
+      "title": "Labour rate setting: Articles 272–278"
+     }
+    },
+    {
+     "id": 27,
+     "title": "Kafolatli to‘lovlar va kompensatsiya to‘lovlari: 279–294-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 16,
+     "ru": {
+      "title": "Гарантийные и компенсационные выплаты: статьи 279–294"
+     },
+     "en": {
+      "title": "Guarantee and compensation payments: Articles 279–294"
+     }
+    },
+    {
+     "id": 28,
+     "title": "Mehnat intizomi (1-qism): 295–304-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 11,
+     "ru": {
+      "title": "Трудовая дисциплина (часть 1): статьи 295–304"
+     },
+     "en": {
+      "title": "Labour discipline (Part 1): Articles 295–304"
+     }
+    },
+    {
+     "id": 29,
+     "title": "Mehnat intizomi (2-qism): 305–315-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 17,
+     "ru": {
+      "title": "Трудовая дисциплина (часть 2): статьи 305–315"
+     },
+     "en": {
+      "title": "Labour discipline (Part 2): Articles 305–315"
+     }
+    },
+    {
+     "id": 30,
+     "title": "Mehnat shartnomasi taraflarining moddiy javobgarligi (1-qism): 316–327-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Материальная ответственность сторон трудового договора (часть 1): статьи 316–327"
+     },
+     "en": {
+      "title": "Financial liability of the parties to an employment contract (Part 1): Articles 316–327"
+     }
+    },
+    {
+     "id": 31,
+     "title": "Mehnat shartnomasi taraflarining moddiy javobgarligi (2-qism): 328–338-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 15,
+     "ru": {
+      "title": "Материальная ответственность сторон трудового договора (часть 2): статьи 328–338"
+     },
+     "en": {
+      "title": "Financial liability of the parties to an employment contract (Part 2): Articles 328–338"
+     }
+    },
+    {
+     "id": 32,
+     "title": "Mehnat shartnomasi taraflarining moddiy javobgarligi (3-qism): 339–350-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 14,
+     "ru": {
+      "title": "Материальная ответственность сторон трудового договора (часть 3): статьи 339–350"
+     },
+     "en": {
+      "title": "Financial liability of the parties to an employment contract (Part 3): Articles 339–350"
+     }
+    },
+    {
+     "id": 33,
+     "title": "Mehnatni muhofaza qilish: 351–366-moddalar",
+     "section": "Yakka tartibdagi mehnatga oid munosabatlar",
+     "cards": 18,
+     "ru": {
+      "title": "Охрана труда: статьи 351–366"
+     },
+     "en": {
+      "title": "Occupational safety and health: Articles 351–366"
+     }
+    },
+    {
+     "id": 34,
+     "title": "Umumiy qoidalar: 367–372-moddalar",
+     "section": "Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish",
+     "cards": 6,
+     "ru": {
+      "title": "Общие положения: статьи 367–372"
+     },
+     "en": {
+      "title": "General provisions: Articles 367–372"
+     }
+    },
+    {
+     "id": 35,
+     "title": "Ishlab chiqarish ta’limi shartnomasi: 373–382-moddalar",
+     "section": "Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish",
+     "cards": 10,
+     "ru": {
+      "title": "Договор производственного обучения: статьи 373–382"
+     },
+     "en": {
+      "title": "On-the-job training contract: Articles 373–382"
+     }
+    },
+    {
+     "id": 36,
+     "title": "Ishni ta’lim bilan birga olib boruvchi xodimlar uchun kafolatlar va kompensatsiyalar: 383–387-moddalar",
+     "section": "Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish",
+     "cards": 5,
+     "ru": {
+      "title": "Гарантии и компенсации работникам, совмещающим работу с обучением: статьи 383–387"
+     },
+     "en": {
+      "title": "Guarantees and compensation for employees combining work with study: Articles 383–387"
+     }
+    },
+    {
+     "id": 37,
+     "title": "Umumiy qoidalar: 388–391-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 4,
+     "ru": {
+      "title": "Общие положения: статьи 388–391"
+     },
+     "en": {
+      "title": "General provisions: Articles 388–391"
+     }
+    },
+    {
+     "id": 38,
+     "title": "Ijtimoiy va huquqiy jihatdan kuchli himoya qilinishga muhtoj shaxslarning mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (1-qism): 392–404-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 19,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, нуждающихся в усиленной социальной и правовой защите (часть 1): статьи 392–404"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons needing enhanced social and legal protection (Part 1): Articles 392–404"
+     }
+    },
+    {
+     "id": 39,
+     "title": "Ijtimoiy va huquqiy jihatdan kuchli himoya qilinishga muhtoj shaxslarning mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (2-qism): 405–418-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 20,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, нуждающихся в усиленной социальной и правовой защите (часть 2): статьи 405–418"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons needing enhanced social and legal protection (Part 2): Articles 405–418"
+     }
+    },
+    {
+     "id": 40,
+     "title": "Ijtimoiy va huquqiy jihatdan kuchli himoya qilinishga muhtoj shaxslarning mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (3-qism): 419–431-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 19,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, нуждающихся в усиленной социальной и правовой защите (часть 3): статьи 419–431"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons needing enhanced social and legal protection (Part 3): Articles 419–431"
+     }
+    },
+    {
+     "id": 41,
+     "title": "Xodimning ish beruvchi bilan mehnatga oid aloqasi xususiyatiga va o‘z mehnat faoliyatini amalga oshirish joyiga bog‘liq holda mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (1-qism): 432–445-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 19,
+     "ru": {
+      "title": "Особенности правового регулирования труда в зависимости от характера трудовой связи работника с работодателем и места осуществления трудовой деятельности (часть 1): статьи 432–445"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour depending on the nature of the employee's relationship with the employer and the place of work (Part 1): Articles 432–445"
+     }
+    },
+    {
+     "id": 42,
+     "title": "Xodimning ish beruvchi bilan mehnatga oid aloqasi xususiyatiga va o‘z mehnat faoliyatini amalga oshirish joyiga bog‘liq holda mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (2-qism): 446–458-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 17,
+     "ru": {
+      "title": "Особенности правового регулирования труда в зависимости от характера трудовой связи работника с работодателем и места осуществления трудовой деятельности (часть 2): статьи 446–458"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour depending on the nature of the employee's relationship with the employer and the place of work (Part 2): Articles 446–458"
+     }
+    },
+    {
+     "id": 43,
+     "title": "Xodimning ish beruvchi bilan mehnatga oid aloqasi xususiyatiga va o‘z mehnat faoliyatini amalga oshirish joyiga bog‘liq holda mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (3-qism): 459–472-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 20,
+     "ru": {
+      "title": "Особенности правового регулирования труда в зависимости от характера трудовой связи работника с работодателем и места осуществления трудовой деятельности (часть 3): статьи 459–472"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour depending on the nature of the employee's relationship with the employer and the place of work (Part 3): Articles 459–472"
+     }
+    },
+    {
+     "id": 44,
+     "title": "Xodimning mehnat sharoitlari bilan bog‘liq bo‘lgan mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari: 473–484-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 16,
+     "ru": {
+      "title": "Особенности правового регулирования труда, связанные с условиями труда работника: статьи 473–484"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour related to the employee's working conditions: Articles 473–484"
+     }
+    },
+    {
+     "id": 45,
+     "title": "Xodim mehnatining xususiyati bilan bog‘liq bo‘lgan mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (1-qism): 485–494-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 16,
+     "ru": {
+      "title": "Особенности правового регулирования труда, связанные с характером труда работника (часть 1): статьи 485–494"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour related to the nature of the employee's work (Part 1): Articles 485–494"
+     }
+    },
+    {
+     "id": 46,
+     "title": "Xodim mehnatining xususiyati bilan bog‘liq bo‘lgan mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari (2-qism): 495–503-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 15,
+     "ru": {
+      "title": "Особенности правового регулирования труда, связанные с характером труда работника (часть 2): статьи 495–503"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of labour related to the nature of the employee's work (Part 2): Articles 495–503"
+     }
+    },
+    {
+     "id": 47,
+     "title": "Mikrofirmalarda va ish beruvchi bo‘lgan jismoniy shaxslarda ishlovchi shaxslar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari: 504–520-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 23,
+     "ru": {
+      "title": "Особенности правового регулирования труда лиц, работающих на микрофирмах и у работодателей — физических лиц: статьи 504–520"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of persons working in micro-firms and for employers who are natural persons: Articles 504–520"
+     }
+    },
+    {
+     "id": 48,
+     "title": "Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari: 521–526-moddalar",
+     "section": "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
+     "cards": 7,
+     "ru": {
+      "title": "Особенности правового регулирования труда иностранных граждан и лиц без гражданства: статьи 521–526"
+     },
+     "en": {
+      "title": "Specifics of legal regulation of the labour of foreign citizens and stateless persons: Articles 521–526"
+     }
+    },
+    {
+     "id": 49,
+     "title": "Umumiy qoidalar: 527–529-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 3,
+     "ru": {
+      "title": "Общие положения: статьи 527–529"
+     },
+     "en": {
+      "title": "General provisions: Articles 527–529"
+     }
+    },
+    {
+     "id": 50,
+     "title": "Xodim tomonidan mehnat huquqlarini o‘zi himoya qilishi: 530–533-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 4,
+     "ru": {
+      "title": "Самозащита работником трудовых прав: статьи 530–533"
+     },
+     "en": {
+      "title": "Self-protection of labour rights by the employee: Articles 530–533"
+     }
+    },
+    {
+     "id": 51,
+     "title": "Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga hamda mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan nazorat va tekshiruv: 534–540-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 7,
+     "ru": {
+      "title": "Надзор и контроль за соблюдением законодательства о труде, иных правовых актов о труде и правил охраны труда: статьи 534–540"
+     },
+     "en": {
+      "title": "Supervision and control over compliance with labour legislation, other legal acts on labour and occupational safety rules: Articles 534–540"
+     }
+    },
+    {
+     "id": 52,
+     "title": "Mehnat nizolarini ko‘rib chiqish (1-qism): 541–553-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 17,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 1): статьи 541–553"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 1): Articles 541–553"
+     }
+    },
+    {
+     "id": 53,
+     "title": "Mehnat nizolarini ko‘rib chiqish (2-qism): 554–566-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 19,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 2): статьи 554–566"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 2): Articles 554–566"
+     }
+    },
+    {
+     "id": 54,
+     "title": "Mehnat nizolarini ko‘rib chiqish (3-qism): 567–580-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 17,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 3): статьи 567–580"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 3): Articles 567–580"
+     }
+    },
+    {
+     "id": 55,
+     "title": "Mehnat nizolarini ko‘rib chiqish (4-qism): 581–593-moddalar",
+     "section": "Xodimlarning mehnat huquqlarini himoya qilish. Mehnat nizolarini ko‘rib chiqish",
+     "cards": 17,
+     "ru": {
+      "title": "Рассмотрение трудовых споров (часть 4): статьи 581–593"
+     },
+     "en": {
+      "title": "Consideration of labour disputes (Part 4): Articles 581–593"
+     }
+    }
+   ]
+  },
   "pro-ona-tili": {
    "langs": [
     "ru",

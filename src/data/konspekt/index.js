@@ -243,6 +243,9 @@ export const konspektCourses = {
   'pro-mamuriy-javobgarlik': { key: 'pro-mamuriy-javobgarlik', dir: 'pro-mamuriy-javobgarlik', grade: 'kitob', subject: 'pro', track: 'mamuriy-javobgarlik', group: 'huquq', official: true, title: 'Ma’muriy javobgarlik to‘g‘risidagi kodeks', period: 'O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi', midterm: 33,
     ru: { title: 'Кодекс об административной ответственности', period: 'Кодекс Республики Узбекистан об административной ответственности' },
     en: { title: 'Code of Administrative Liability', period: 'Code of the Republic of Uzbekistan on Administrative Liability' } },
+  'pro-mehnat': { key: 'pro-mehnat', dir: 'pro-mehnat', grade: 'kitob', subject: 'pro', track: 'mehnat', group: 'huquq', official: true, title: 'Mehnat kodeksi', period: 'O‘zbekiston Respublikasi Mehnat kodeksi', midterm: 23,
+    ru: { title: 'Трудовой кодекс', period: 'Трудовой кодекс Республики Узбекистан' },
+    en: { title: 'Labour Code', period: 'Labour Code of the Republic of Uzbekistan' } },
 }
 
 for (const entry of Object.values(konspektCourses)) {
