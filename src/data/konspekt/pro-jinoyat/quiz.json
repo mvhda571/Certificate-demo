@@ -261,7 +261,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (15-modda): Og‘ir jinoyatlarga qasddan sodir etilib, qonunda _____ yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar kiradi.",
     "o": [
-     "uch",
+     "olti",
      "sakkiz",
      "yetti",
      "besh"
@@ -395,9 +395,9 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (17-modda): Jinoyat sodir etgunga qadar _____ yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar.",
     "o": [
-     "o‘n sakkiz",
+     "o‘n yetti",
      "o‘n olti",
-     "o‘n to‘rt",
+     "o‘n besh",
      "o‘n ikki"
     ],
     "a": 1,
@@ -1449,7 +1449,7 @@
     "o": [
      "yigirma besh",
      "yigirma",
-     "o‘n besh",
+     "o‘n ikki",
      "o‘ttiz"
     ],
     "a": 0,
@@ -1605,7 +1605,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (86-modda): _____ yoshdan o‘n sakkiz yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida ozodlikdan mahrum qilish jazosi — o‘n ikki yilgacha muddatga, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n besh yilgacha muddatga tayinlanishi mumkin.",
     "o": [
-     "o‘n to‘rt",
+     "o‘n uch",
      "o‘n olti",
      "o‘n besh",
      "o‘n yetti"
@@ -2546,7 +2546,7 @@
     "q": "Bo‘sh joyni to‘ldiring (129-modda): _____ yoshga to‘lmagan shaxsga nisbatan zo‘rlik ishlatmay uyatsiz-buzuq harakatlar sodir etish, —",
     "o": [
      "o‘n olti",
-     "o‘n to‘rt",
+     "o‘n yetti",
      "o‘n sakkiz",
      "o‘n ikki"
     ],

@@ -128,9 +128,9 @@
     "q": "Bo‘sh joyni to‘ldiring (13-modda): Tegishli sud hay’atlarida apellyatsiya, kassatsiya va taftish tartibida ishlarni ko‘rish _____ nafar sudyadan iborat tarkibda amalga oshiriladi.",
     "o": [
      "yetti",
-     "ikki",
+     "to‘rt",
      "uch",
-     "besh"
+     "olti"
     ],
     "a": 2,
     "e": "Tegishli sud hay’atlarida apellyatsiya, kassatsiya va taftish tartibida ishlarni ko‘rish uch nafar sudyadan iborat tarkibda amalga oshiriladi."
@@ -139,7 +139,7 @@
     "q": "Bo‘sh joyni to‘ldiring (13-modda): Ish birinchi instansiya sudi tomonidan hay’atda ko‘rilganda sud tarkibiga sudya va _____ nafar xalq maslahatchisi kiradi.",
     "o": [
      "bir",
-     "uch",
+     "olti",
      "to‘rt",
      "ikki"
     ],
@@ -1462,7 +1462,7 @@
     "o": [
      "to‘qson olti",
      "o‘ttiz olti",
-     "yigirma to‘rt",
+     "o‘n ikki",
      "yetmish ikki"
     ],
     "a": 3,
@@ -2135,7 +2135,7 @@
      "to‘qson olti",
      "qirq sakkiz",
      "yetmish ikki",
-     "yigirma to‘rt"
+     "o‘ttiz olti"
     ],
     "a": 2,
     "e": "Sudyaning murdani eksgumatsiya qilish to‘g‘risidagi yoki murdani eksgumatsiya qilishni rad etish haqidagi ajrimi ustidan u chiqarilgan kundan e’tiboran yetmish ikki soat ichida apellyatsiya tartibida shikoyat berilishi, protest bildirilishi mumkin."
@@ -2455,7 +2455,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (166²-modda): Apellyatsiya shikoyati, protest ajrimni chiqargan sud orqali beriladi, mazkur sud ularni _____ soat ichida materiallar bilan birga apellyatsiya instansiyasi sudiga yuborishi shart.",
     "o": [
-     "yetmish ikki",
+     "o‘ttiz olti",
      "yigirma to‘rt",
      "qirq sakkiz",
      "to‘qson olti"
@@ -2570,7 +2570,7 @@
      "o‘ttiz olti",
      "o‘n ikki",
      "yigirma to‘rt",
-     "qirq sakkiz"
+     "yetmish ikki"
     ],
     "a": 2,
     "e": "Apellyatsiya shikoyati (protesti) ajrimni chiqargan sud orqali beriladi, mazkur sud yigirma to‘rt soat ichida ularni materiallar bilan birga apellyatsiya instansiyasi sudiga yuborishi shart."
@@ -3341,7 +3341,7 @@
     "q": "Bo‘sh joyni to‘ldiring (225-modda): Bunda ushlangan shaxs ushlab keltirilgan paytdan boshlab _____ soatdan kechiktirilmay so‘roq qilinishi lozim.",
     "o": [
      "o‘ttiz olti",
-     "o‘n ikki",
+     "yetmish ikki",
      "yigirma to‘rt",
      "qirq sakkiz"
     ],
@@ -3531,7 +3531,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (245-modda): Jinoyatlar tergov qilinayotganda qamoqda saqlab turish yoki uy qamog‘i muddati ko‘pi bilan _____ oyni tashkil etadi.",
     "o": [
-     "bir",
+     "to‘rt",
      "olti",
      "uch",
      "ikki"
@@ -3565,7 +3565,7 @@
     "q": "Bo‘sh joyni to‘ldiring (244-modda): Qamoqqa olinganlar vaqtincha saqlash hibsxonalarida _____ sutkagacha saqlanishi mumkin.",
     "o": [
      "o‘n to‘rt",
-     "o‘n besh",
+     "o‘n ikki",
      "o‘n",
      "besh"
     ],
@@ -3578,7 +3578,7 @@
      "ikki",
      "olti",
      "uch",
-     "bir"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Qamoqda saqlab turishning yoki uy qamog‘ining qonun normalarida belgilangan uch oylik muddatini:"
@@ -3891,7 +3891,7 @@
     "o": [
      "qirq sakkiz",
      "o‘ttiz olti",
-     "yetmish ikki",
+     "to‘qson olti",
      "yigirma to‘rt"
     ],
     "a": 0,
@@ -4082,7 +4082,7 @@
     "o": [
      "qirq sakkiz",
      "o‘ttiz olti",
-     "yetmish ikki",
+     "to‘qson olti",
      "yigirma to‘rt"
     ],
     "a": 0,
@@ -4821,7 +4821,7 @@
     "q": "Bo‘sh joyni to‘ldiring (312-modda): Boshqa huquqlarni tiklashni reabilitatsiya etilgan shaxs huquqlarini tiklash tartibini tushuntiruvchi bildirish xati olgan paytdan e’tiboran _____ yil mobaynida talab qilishi mumkin.",
     "o": [
      "bir",
-     "ikki",
+     "besh",
      "uch",
      "to‘rt"
     ],
@@ -5405,7 +5405,7 @@
      "to‘rt",
      "besh",
      "olti",
-     "yetti"
+     "sakkiz"
     ],
     "a": 1,
     "e": "Ushbu moddaning birinchi qismida belgilangan dastlabki tergov muddati tegishincha Qoraqalpog‘iston Respublikasi prokurori yoki viloyat, Toshkent shahar prokurori va unga tenglashtirilgan prokuror tomonidan besh oygacha uzaytirilishi mumkin."
@@ -5738,7 +5738,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (377-modda): Taraflarning arizasiga binoan iltimosnomalar tayyorlash va taqdim qilish uchun _____ sutka doirasida vaqt berilishi mumkin.",
     "o": [
-     "ikki",
+     "to‘rt",
      "besh",
      "uch",
      "yetti"
@@ -5815,7 +5815,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (377-modda): Arizachi iltimosni qondirish rad qilinganligi to‘g‘risidagi qaror bilan tanishib chiqqanidan keyin _____ sutka ichida prokurorga rad etilganlik ustidan shikoyat qilishi mumkin.",
     "o": [
-     "uch",
+     "to‘rt",
      "ikki",
      "bir",
      "besh"
@@ -5828,7 +5828,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (381¹⁴-modda): Arizachi iltimosni qondirish rad qilinganligi to‘g‘risidagi qaror bilan tanishib chiqqanidan keyin _____ sutka ichida prokurorga rad etilganlik ustidan shikoyat qilishi mumkin.",
     "o": [
-     "uch",
+     "to‘rt",
      "ikki",
      "bir",
      "besh"
@@ -5864,7 +5864,7 @@
      "yigirma",
      "o‘ttiz",
      "o‘n besh",
-     "o‘n"
+     "yigirma besh"
     ],
     "a": 0,
     "e": "Ushbu moddaning birinchi qismida belgilangan surishtiruv muddati prokuror tomonidan yigirma kungacha uzaytirilishi mumkin."
@@ -5905,7 +5905,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (381¹⁴-modda): Taraflarning arizasiga binoan ularga iltimosnomalar tayyorlash va taqdim qilish uchun _____ sutka doirasida vaqt berilishi mumkin.",
     "o": [
-     "uch",
+     "to‘rt",
      "bir",
      "besh",
      "ikki"
@@ -6187,7 +6187,7 @@
     "q": "Bo‘sh joyni to‘ldiring (405-modda): Jinoyat ishini sudda muhokama qilish muddati ishni muhokama qilish boshlangan kundan e’tiboran _____ oydan oshmasligi kerak.",
     "o": [
      "uch",
-     "to‘rt",
+     "yetti",
      "bir",
      "ikki"
     ],
@@ -6198,7 +6198,7 @@
     "q": "Bo‘sh joyni to‘ldiring (405¹-modda): Ayblov dalolatnomasi bilan kelgan jinoyat ishini sudda muhokama qilish muddati ishni muhokama qilish boshlangan kundan e’tiboran _____ oydan oshmasligi kerak.",
     "o": [
      "bir",
-     "ikki",
+     "besh",
      "uch",
      "to‘rt"
     ],
@@ -6355,7 +6355,7 @@
     "o": [
      "besh",
      "yetti",
-     "o‘n",
+     "olti",
      "ikki"
     ],
     "a": 0,
@@ -7205,8 +7205,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (484-modda): O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’ati jinoyat ishi shikoyat yoki protest bilan birga kelib tushgan kundan e’tiboran _____ oydan kechiktirmay ishni ko‘rib chiqishga kirishishi kerak.",
     "o": [
-     "ikki",
-     "uch",
+     "besh",
+     "olti",
      "to‘rt",
      "bir"
     ],
@@ -7790,7 +7790,7 @@
      "besh",
      "yetti",
      "o‘n to‘rt",
-     "uch"
+     "sakkiz"
     ],
     "a": 1,
     "e": "Sudya kassatsiya shikoyati (protesti) bilan birga kelib tushgan jinoyat ishini o‘rganib, sud majlisini tayinlash to‘g‘risida yetti sutkadan kechiktirmay ajrim chiqaradi, unda quyidagi masalalarni hal etadi:"
@@ -7980,7 +7980,7 @@
     "o": [
      "ikki",
      "uch",
-     "yetti",
+     "to‘rt",
      "bir"
     ],
     "a": 1,

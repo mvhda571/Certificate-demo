@@ -1160,7 +1160,7 @@
      "uch",
      "bir",
      "ikki",
-     "olti"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Harbiy xizmatga chaqirilgan (kirgan), lekin keyinchalik zaxiraga bo‘shatilgan yoki iste’foga chiqarilgan xodim, agar u harbiy xizmatga chaqirilgan (kirgan) kundan e’tiboran ko‘pi bilan uch oy o‘tgan bo‘lsa, avvalgi ish joyiga (lavozimiga) qaytish huquqiga ega."
@@ -1190,7 +1190,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (100-modda): Mehnat shartnomasi quyidagi asoslar bo‘yicha bekor qilingan taqdirda, ish qidirish davrida o‘rtacha oylik ish haqining ishdan bo‘shatish nafaqasi hisobga olingan holda, biroq ko‘pi bilan _____ oyga saqlanib qolishi xodimlar uchun kafolatlanadi:",
     "o": [
-     "uch",
+     "to‘rt",
      "ikki",
      "bir",
      "olti"
@@ -1269,7 +1269,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (111-modda): Bunda muddatli mehnat shartnomasining jami muddati _____ yildan oshmasligi kerak.",
     "o": [
-     "uch",
+     "olti",
      "besh",
      "sakkiz",
      "o‘n"
@@ -1350,7 +1350,7 @@
     "o": [
      "o‘n to‘rt",
      "o‘n olti",
-     "o‘n sakkiz",
+     "o‘n yetti",
      "o‘n ikki"
     ],
     "a": 1,
@@ -2199,7 +2199,7 @@
     "q": "Bo‘sh joyni to‘ldiring (204-modda): Ish kuni (smena) davomida xodimga dam olish va ovqatlanish uchun davomiyligi ko‘pi bilan _____ soat va kamida o‘ttiz daqiqa bo‘lgan, ish vaqtiga kiritilmaydigan tanaffus berilishi kerak.",
     "o": [
      "bir",
-     "to‘rt",
+     "besh",
      "ikki",
      "uch"
     ],
@@ -2245,7 +2245,7 @@
     "q": "Bo‘sh joyni to‘ldiring (227-modda): Birinchi bor tashkil etilgan tashkilotlar uchun xodimlarga birinchi ish yili uchun har yilgi mehnat ta’tili birinchi ish yili tugaguniga qadar ushbu ta’tilni berish sharti bilan _____ oy ishlamasidan ilgari yoki undan keyin berilishi mumkin.",
     "o": [
      "olti",
-     "uch",
+     "yetti",
      "to‘rt",
      "to‘qqiz"
     ],
@@ -2300,7 +2300,7 @@
     "q": "Bo‘sh joyni to‘ldiring (227-modda): Birinchi ish yili uchun har yilgi mehnat ta’tilidan foydalanish huquqi xodimda u ushbu ish beruvchida uzluksiz ishlagan _____ oy o‘tganidan keyin yuzaga keladi.",
     "o": [
      "olti",
-     "uch",
+     "yetti",
      "to‘rt",
      "to‘qqiz"
     ],
@@ -2694,7 +2694,7 @@
     "o": [
      "bir",
      "bir yarim",
-     "ikki",
+     "to‘rt",
      "uch"
     ],
     "a": 0,
@@ -2703,8 +2703,8 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (262-modda): Bunday holda ish vaqtidan tashqari ish uchun _____ hissa miqdorida haq to‘lanadi, dam olish vaqti uchun esa haq to‘lanmaydi.",
     "o": [
-     "bir yarim",
-     "ikki",
+     "to‘rt",
+     "besh",
      "uch",
      "bir"
     ],
@@ -2714,7 +2714,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (263-modda): Dam olish kunlaridagi yoki ishlanmaydigan bayram kunlaridagi ish uchun quyidagilarga kamida _____ hissa miqdorida haq to‘lanadi:",
     "o": [
-     "bir",
+     "to‘rt",
      "ikki",
      "bir yarim",
      "uch"
@@ -4161,7 +4161,7 @@
     "o": [
      "o‘n sakkiz",
      "o‘n ikki",
-     "o‘n olti",
+     "o‘n uch",
      "o‘n to‘rt"
     ],
     "a": 1,
@@ -4260,7 +4260,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (405-modda): Ayolga uning xohishiga ko‘ra, bolasi _____ yoshga to‘lguniga qadar uni parvarishlash uchun ish haqi saqlanmagan holda qo‘shimcha ta’til ham beriladi.",
     "o": [
-     "ikki",
+     "to‘rt",
      "besh",
      "uch",
      "bir"
@@ -4271,7 +4271,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (405-modda): Homiladorlik va tug‘ish ta’tili tugaganidan keyin, ayolning xohishiga ko‘ra, unga bolasi _____ yoshga to‘lguniga qadar bolani parvarishlash ta’tili berilib, bu davr uchun O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadigan tartibda nafaqa to‘lanadi.",
     "o": [
-     "uch",
+     "besh",
      "ikki",
      "bir",
      "to‘rt"
@@ -4519,7 +4519,7 @@
     "o": [
      "o‘n olti",
      "o‘n to‘rt",
-     "o‘n sakkiz",
+     "o‘n yetti",
      "o‘n ikki"
     ],
     "a": 0,
@@ -4721,7 +4721,7 @@
     "o": [
      "bir",
      "ikki",
-     "uch",
+     "besh",
      "to‘rt"
     ],
     "a": 0,
@@ -4786,7 +4786,7 @@
     "q": "Bo‘sh joyni to‘ldiring (469-modda): Bunda shunday ishning cheklangan davomiyligi _____ soatdan oshmasligi kerak;",
     "o": [
      "o‘n",
-     "sakkiz",
+     "olti",
      "yigirma to‘rt",
      "o‘n ikki"
     ],
@@ -4810,7 +4810,7 @@
      "uch",
      "olti",
      "to‘rt",
-     "bir"
+     "ikki"
     ],
     "a": 0,
     "e": "Jamoa kelishuvlarida yoki jamoa shartnomasida belgilangan alohida hollarda ayrim obyektlarda vaxtaning davomiyligi uch oyga qadar uzaytirilishi mumkin."
@@ -4954,7 +4954,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (489-modda): Tashkilot rahbari o‘z tashabbusiga ko‘ra nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugashidan oldin muddatli mehnat shartnomasini bekor qilishga haqli bo‘lib, bu haqda ish beruvchini _____ oy oldin yozma shaklda ogohlantirishi kerak.",
     "o": [
-     "bir",
+     "besh",
      "olti",
      "ikki",
      "to‘rt"
@@ -4978,7 +4978,7 @@
     "o": [
      "ikki",
      "uch",
-     "bir",
+     "to‘rt",
      "besh"
     ],
     "a": 1,
@@ -5080,7 +5080,7 @@
      "besh",
      "yetti",
      "uch",
-     "bir"
+     "to‘rt"
     ],
     "a": 2,
     "e": "Vaqtinchalik xodim ish beruvchini uch kalendar kun oldin yozma shaklda ogohlantirib, mehnat shartnomasini o‘z tashabbusiga ko‘ra bekor qilishga haqli."
@@ -5246,7 +5246,7 @@
     "o": [
      "ikki",
      "uch",
-     "bir",
+     "besh",
      "to‘rt"
     ],
     "a": 0,
@@ -6018,8 +6018,8 @@
     "q": "Bo‘sh joyni to‘ldiring (574-modda): Agar kelishmovchiliklar bayonnomasi tuzilganidan keyin _____ ish kuni ichida jamoaviy mehnat nizosining taraflari muzokaralarga kirishmasa, jamoaviy nizoni mediator ishtirokida ko‘rib chiqish haqidagi masala taraflar kelishuvga erishmaganligi sababli olib tashlanadi.",
     "o": [
      "uch",
-     "ikki",
-     "besh",
+     "to‘rt",
+     "olti",
      "bir"
     ],
     "a": 0,

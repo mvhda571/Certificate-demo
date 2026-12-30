@@ -1223,7 +1223,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (62-modda): Topib olingan yoki tasodifan qo‘liga tushib qolgan qiymati bazaviy hisoblash miqdorining _____ baravaridan ortiq bo‘lgan o‘zganing mol-mulkini yashirish —",
     "o": [
-     "besh",
+     "to‘rt",
      "yetti",
      "ikki",
      "uch"
@@ -2108,7 +2108,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (125¹-modda): Yuk bilan yoki yuksiz holdagi gabarit o‘lchamlari, shuningdek umumiy haqiqiy vazni, o‘qqa tushuvchi og‘irligi belgilangan normadan _____ foizgacha ortiq bo‘lgan transport vositalarida yo‘lga chiqish, —",
     "o": [
-     "yigirma",
+     "o‘n besh",
      "yigirma besh",
      "o‘ttiz",
      "o‘n"
@@ -3129,7 +3129,7 @@
     "o": [
      "bir",
      "uch",
-     "ikki",
+     "bir yarim",
      "to‘rt"
     ],
     "a": 0,
@@ -3455,7 +3455,7 @@
      "o‘ttiz",
      "yigirma",
      "o‘n",
-     "o‘n besh"
+     "o‘n ikki"
     ],
     "a": 2,
     "e": "Bazaviy hisoblash miqdorining o‘n baravariga teng yoki undan oshmaydigan miqdordagi summani undirish to‘g‘risidagi ijro hujjatining mazkur hujjatni ixtiyoriy ravishda ijro etish uchun davlat ijrochisi belgilagan muddatda qarzdor tomonidan uzrsiz sabablarga ko‘ra ijro etilmasligi —"
@@ -4763,10 +4763,10 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (249-modda): O‘zbekiston Respublikasi yong‘in nazorati bo‘yicha bosh davlat inspektori va uning o‘rinbosarlari — fuqarolarga bazaviy hisoblash miqdorining _____ baravarigacha, mansabdor shaxslarga esa — yigirma besh baravarigacha miqdorda jarima solishga;",
     "o": [
-     "besh",
+     "sakkiz",
      "yetti",
-     "o‘n",
-     "o‘n besh"
+     "olti",
+     "o‘n ikki"
     ],
     "a": 1,
     "e": "O‘zbekiston Respublikasi yong‘in nazorati bo‘yicha bosh davlat inspektori va uning o‘rinbosarlari — fuqarolarga bazaviy hisoblash miqdorining yetti baravarigacha, mansabdor shaxslarga esa — yigirma besh baravarigacha miqdorda jarima solishga;"
@@ -5257,8 +5257,8 @@
     "o": [
      "besh",
      "uch",
-     "ikki",
-     "bir"
+     "to‘rt",
+     "olti"
     ],
     "a": 1,
     "e": "Bayonnoma boshqa hujjatlar va ish bo‘yicha dalillar bilan birga huquqbuzarlik sodir etilgan yoki aniqlangan paytdan boshlab uch sutkadan kechiktirmay ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqish vakolatiga ega bo‘lgan organ (mansabdor shaxs)ga yuboriladi."
@@ -5569,7 +5569,7 @@
    {
     "q": "Bo‘sh joyni to‘ldiring (305-modda): Ma’muriy huquqbuzarliklar to‘g‘risidagi ish mazkur ishni ko‘rib chiqishga vakolatli organ (mansabdor shaxs) tomonidan ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma va ishga oid boshqa materiallar olingan kundan boshlab _____ kunlik muddat ichida ko‘rib chiqiladi.",
     "o": [
-     "o‘ttiz",
+     "o‘n to‘rt",
      "o‘n besh",
      "yetti",
      "o‘n"
@@ -6110,7 +6110,7 @@
      "bir",
      "ikki",
      "uch",
-     "besh"
+     "to‘rt"
     ],
     "a": 0,
     "e": "Birinchi instansiya sudining ma’muriy qamoqqa olish yoki ma’muriy tartibda chiqarib yuborish to‘g‘risidagi qarori ustidan berilgan apellyatsiya shikoyati (protesti) shikoyat (protest) berilgan paytdan e’tiboran bir sutka ichida apellyatsiya instansiyasi sudi tomonidan ko‘rilishi lozim."
@@ -6367,7 +6367,7 @@
      "yarim",
      "bir",
      "bir yarim",
-     "ikki"
+     "uch"
     ],
     "a": 1,
     "e": "Taftish tartibida berilgan shikoyat (protest) bir oygacha bo‘lgan muddatda, ma’muriy huquqbuzarlik to‘g‘risidagi ish talab qilib olingan taqdirda esa ikki oygacha bo‘lgan muddatda ko‘rib chiqilishi lozim."
