@@ -21,6 +21,8 @@ ish beruvchining tashabbusiga ko‘ra ushbu Kodeks 161-moddasi ikkinchi qisminin
 
 ish beruvchining tashabbusi bilan bog‘liq bo‘lmagan asoslarga ko‘ra bekor qilinganda qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Ta’tilda ish o‘rni saqlanadi, bo‘shatib bo‘lmaydi. Eslab qolish: Ta’tilda — joying o‘zingniki.
+
 ## 216-modda. Har yilgi mehnat ta’tili tushunchasi va turlari
 
 Har yilgi mehnat ta’tili dam olish va ishlash qobiliyatini tiklash uchun ish o‘rni (lavozimi) hamda o‘rtacha ish haqi saqlab qolingan holda xodim ishdan ozod etiladigan, xodimga har yili ish yili davomida beriladigan vaqt davridir.
@@ -33,11 +35,13 @@ asosiy mehnat ta’tili (har yilgi asosiy eng kam yoki har yilgi asosiy uzaytiri
 
 ushbu Kodeksning 222-moddasida nazarda tutilgan tartibda asosiy eng kam yoki asosiy uzaytirilgan ta’til bilan jamlab hisoblanadigan qo‘shimcha mehnat ta’tili.
 
+> Izoh (qonun matni emas): Yillik ta’til har ish yili uchun, ish o‘rni va o‘rtacha haq saqlangan holda beriladi. Eslab qolish: 216 — haq saqlanadi.
+
 ## 217-modda. Har yilgi asosiy eng kam mehnat ta’tilining davomiyligi
 
 Har yilgi asosiy eng kam mehnat ta’tilining davomiyligi **yigirma bir kalendar kunni** tashkil etadi.
 
-> Izoh (qonun matni emas): Asosiy ta’til 21 kalendar kun. Eslab qolish: 217 — 21 raqami ichida: 2-1-7.
+> Izoh (qonun matni emas): Eng kam yillik ta’til 21 kalendar kun. Eslab qolish: 217 — 2-1-7.
 
 ## 218-modda. Har yilgi asosiy uzaytirilgan ta’til
 
@@ -53,7 +57,7 @@ Har yilgi asosiy uzaytirilgan ta’tillar ayrim toifadagi xodimlar uchun ham ula
 
 Qonunchilikda belgilanganidan tashqari, har yilgi asosiy uzaytirilgan ta’tillar berish, shuningdek har yilgi asosiy uzaytirilgan ta’tilning davomiyligini uning qonunchilik bilan kafolatlangan davomiyligiga nisbatan ko‘paytirish jamoa kelishuvlarida, shuningdek jamoa shartnomasida, ichki hujjatlarda, mehnat shartnomasida nazarda tutilishi mumkin.
 
-> Izoh (qonun matni emas): Uzaytirilgan ta’til: 18 yoshgacha va I–II guruh nogironligi borlarga 30 kun, davlat organi xodimlariga 27 kun. Eslab qolish: 217 oddiy, 218 uzun.
+> Izoh (qonun matni emas): 18 yoshgacha va I–II guruh nogironligi borlarga 30 kun, davlat organi xodimlariga 27 kun. Eslab qolish: 217 oddiy, 218 uzun.
 
 ## 219-modda. Har yilgi qo‘shimcha ta’tillar
 
@@ -67,6 +71,8 @@ ushbu Kodeksning 220-moddasiga muvofiq bitta tashkilotda yoki tarmoqda ko‘p yi
 
 qonunchilikda, jamoa kelishuvlarida, shuningdek jamoa shartnomasida, ichki hujjatlarda, mehnat shartnomasida nazarda tutilgan boshqa hollarda beriladi.
 
+> Izoh (qonun matni emas): Qo‘shimcha ta’til: noqulay sharoit, og‘ir iqlim va ko‘p yillik staj uchun. Eslab qolish: 219 — qo‘shimcha.
+
 ## 220-modda. Bitta tashkilotda yoki tarmoqda ko‘p yillik ish staji uchun beriladigan har yilgi qo‘shimcha mehnat ta’tili
 
 Xodimga u bitta tashkilotda yoki tarmoqda ishlagan har **besh yil** uchun davomiyligi **ikki kalendar kun** bo‘lgan, biroq jami **sakkiz kalendar kundan** ko‘p bo‘lmagan har yilgi qo‘shimcha mehnat ta’tili beriladi.
@@ -77,7 +83,7 @@ Qonunchilikda, jamoa kelishuvlarida, shuningdek jamoa shartnomasida, boshqa ichk
 
 Agar xodim ish beruvchining taklifiga ko‘ra ishga qabul qilingan bo‘lsa, ushbu moddaning birinchi qismida nazarda tutilgan har yilgi qo‘shimcha mehnat ta’tilini olish huquqini beruvchi ish stajiga boshqa ish beruvchidagi ish staji kiritiladi. Mikrofirmalar xodimlariga ushbu moddaning birinchi qismida nazarda tutilgan har yilgi qo‘shimcha mehnat ta’tili ushbu Kodeksning 505-moddasi uchinchi qismida nazarda tutilgan o‘ziga xos xususiyatlar hisobga olingan holda beriladi.
 
-> Izoh (qonun matni emas): Har 5 yil staj uchun 2 kun, jami 8 kungacha. Eslab qolish: 5 → 2, jami 8.
+> Izoh (qonun matni emas): Bir tashkilot yoki tarmoqdagi har 5 yil staj uchun 2 kun, jami 8 kungacha qo‘shimcha ta’til. Eslab qolish: 5 → 2, jami 8.
 
 ## 221-modda. Har yilgi mehnat ta’tillarining davomiyligini hisoblab chiqarish
 
@@ -87,6 +93,8 @@ Har yilgi mehnat ta’tili davriga to‘g‘ri keladigan ishlanmaydigan bayram k
 
 Qonunchilikda nazarda tutilgan hollarda ayrim toifadagi xodimlarga beriladigan har yilgi asosiy va qo‘shimcha mehnat ta’tillarining davomiyligi **olti kunlik** ish haftasi hisobidan kalendar bo‘yicha ish kunlarida hisoblab chiqariladi.
 
+> Izoh (qonun matni emas): Ta’til kalendar kun bilan hisoblanadi, bayram kunlari ta’tilga kirmaydi. Eslab qolish: Bayram ta’tilni yemaydi.
+
 ## 222-modda. Har yilgi asosiy va qo‘shimcha mehnat ta’tillarini jamlash tartibi
 
 Har yilgi mehnat ta’tilining umumiy davomiyligini hisoblab chiqarishda qo‘shimcha ta’tillar har yilgi asosiy eng kam ta’til yoki har yilgi asosiy uzaytirilgan ta’tilga qo‘shib jamlanadi.
@@ -94,6 +102,8 @@ Har yilgi mehnat ta’tilining umumiy davomiyligini hisoblab chiqarishda qo‘sh
 Barcha hollarda qonunchilik bilan belgilangan ta’tillarni jamlashda ularning davomiyligi bir ish yili uchun **ellik olti kalendar kundan** oshib ketishi **mumkin emas**.
 
 Ushbu moddaning ikkinchi qismida nazarda tutilgan cheklov qonunchilikda nazarda tutilmagan, jamoa kelishuvlarida, shuningdek jamoa shartnomasida, ish beruvchining kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra qabul qilingan ichki hujjatlarida yoxud mehnat shartnomasida belgilangan mehnat ta’tillariga nisbatan tatbiq etilmaydi.
+
+> Izoh (qonun matni emas): Ta’tillar qo‘shiladi, lekin jami yiliga 56 kundan oshmaydi. Eslab qolish: 222 — 56.
 
 ## 223-modda. Har yilgi mehnat ta’tili davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarish hollari
 
@@ -109,15 +119,21 @@ birinchi ish yilida **olti oydan** kam ishlagan o‘rindoshlarga — asosiy ishi
 
 Xodim bilan mehnat shartnomasi bekor qilinganda joriy ish yilida foydalanilmagan har yilgi mehnat ta’tili uchun xodimga tegishli bo‘lgan kompensatsiyaning miqdori, shuningdek joriy ish yilida ishlab berilmagan ta’til kunlari uchun ushlab qolinadigan haq miqdori xodimning oxirgi ish yilida ishlab bergan vaqtiga mutanosib ravishda hisoblab chiqariladi.
 
+> Izoh (qonun matni emas): Yil ichida sharoit o‘zgarsa (masalan, 18 yoshga to‘lsa), ta’til ishlangan vaqtga mutanosib hisoblanadi. Eslab qolish: 223 — qachon, 224 — qanday.
+
 ## 224-modda. Har yilgi mehnat ta’tili davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarish tartibi
 
 Har yilgi mehnat ta’tilining davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarishda uning davomiyligi har yilgi asosiy va qo‘shimcha mehnat ta’tilining to‘liq miqdorini o‘n ikkiga bo‘lish hamda to‘liq ishlangan oylar soniga ko‘paytirish yo‘li bilan aniqlanadi. Bunda **o‘n besh kalendar kunga** teng va undan ko‘p bo‘lgan ortiqcha kunlar **bir oy** deb yaxlitlanadi, **o‘n besh kalendar kundan** kami esa hisobga olinmaydi. Ishlab berilgan vaqtga mutanosib ravishda mehnat ta’tili kunlari umumiy davomiyligini hisoblashda olingan 0,5 ga teng va undan ko‘p o‘nliklar **bir kun** deb yaxlitlanadi, 0,5 dan kami esa hisobdan chiqarib tashlanadi.
+
+> Izoh (qonun matni emas): Mutanosib ta’til = to‘liq ta’til : 12 × ishlangan oylar. 15 kun va undan ko‘pi bir oy deb olinadi. Eslab qolish: Ta’til : 12 × oy.
 
 ## 225-modda. Ish yili
 
 Ish yili deganda xodimning muayyan ish beruvchida **o‘n ikki oyga** teng bo‘lgan va haqiqatda ish boshlangan sanadan e’tiboran hisoblab chiqariladigan ish davri tushuniladi.
 
 Agar ushbu Kodeksning 226-moddasiga muvofiq ish yiliga kiritiladigan davrlarning summasi to‘liq o‘n ikki kalendar oydan kam bo‘lsa, xodimning ish yili yetishmayotgan vaqtga suriladi.
+
+> Izoh (qonun matni emas): Ish yili — ish boshlangan kundan hisoblanadigan 12 oy. Eslab qolish: Kalendar yil emas, ish yili.
 
 ## 226-modda. Har yilgi mehnat ta’tilini olish huquqini beradigan ish stajini hisoblab chiqarish
 
@@ -146,6 +162,8 @@ xodim ishdan chetlashtirilgan davrlar, bundan ushbu modda birinchi qismining to�
 ushbu Kodeks 405-moddasining birinchi va ikkinchi qismlarida nazarda tutilgan bolani parvarishlash uchun beriladigan ta’tillar vaqti.
 
 Zararli va (yoki) xavfli mehnat sharoitlaridagi, shuningdek noqulay tabiiy-iqlim sharoitlaridagi ish uchun har yilgi qo‘shimcha mehnat ta’tillarini olish huquqini beradigan ish stajiga faqat mazkur sharoitlarda haqiqatda ishlab berilgan vaqt kiritiladi.
+
+> Izoh (qonun matni emas): Ta’til stajiga haqiqatda ishlangan vaqt va o‘rni saqlangan davrlar, haqsiz ta’tilning 2 haftagachasi kiradi. Eslab qolish: 226 — stajga nima kiradi.
 
 ## 227-modda. Birinchi ish yili uchun har yilgi mehnat ta’tilini berish tartibi
 
@@ -177,7 +195,7 @@ Ushbu moddaning birinchi, ikkinchi va uchinchi qismlarida nazarda tutilgan holla
 
 Har yilgi mehnat ta’tili o‘quvchilarning yozgi ta’tili davrida beriladigan ta’lim tashkilotlarining o‘qituvchilar tarkibiga birinchi ish yilidagi har yilgi mehnat ta’tili o‘quvchilarning yozgi ta’tili davrida to‘liq davomiylikda, ular ushbu ta’lim tashkilotiga ishga kirgan vaqtidan qat’i nazar, ishlab bergan vaqtiga mutanosib ravishda haq to‘langan holda beriladi. Mazkur toifadagi xodimlarga ikkinchi va keyingi ish yillari uchun beriladigan mehnat ta’tiliga, ushbu ta’til ish yili davomida qaysi vaqtda berilishidan qat’i nazar, to‘liq haq to‘lanadi.
 
-> Izoh (qonun matni emas): Birinchi ta’til huquqi 6 oydan keyin. Eslab qolish: 227 — 6 oy.
+> Izoh (qonun matni emas): Birinchi ta’til 6 oy ishlagandan keyin. 18 yoshgacha, homilador va ayrimlarga ertaroq. Eslab qolish: 227 — 6 oy.
 
 ## 228-modda. Ikkinchi va keyingi ish yillari uchun har yilgi mehnat ta’tilini berish tartibi
 
@@ -211,21 +229,23 @@ Ishlaydigan erkaklarga har yilgi mehnat ta’tili ularning xohishiga ko‘ra xot
 
 Jadvalda belgilangan har yilgi mehnat ta’tilini berish vaqti xodim va ish beruvchi o‘rtasidagi kelishuvga binoan o‘zgartirilishi mumkin.
 
+> Izoh (qonun matni emas): Keyingi yillarda ta’til jadval bo‘yicha. Xodimga 15 kun oldin xabar beriladi. Eslab qolish: 228 — 15 kun oldin.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 215 | Ta’tilda bo‘lgan davrda xodimning ish o‘rni (lavozimi) saqlanishining kafolatlari |  |
-| 216 | Har yilgi mehnat ta’tili tushunchasi va turlari |  |
-| 217 | Asosiy ta’til 21 kalendar kun | 217 — 21 raqami ichida: 2-1-7 |
-| 218 | Uzaytirilgan ta’til: 18 yoshgacha va I–II guruh nogironligi borlarga 30 kun, davlat organi xodimlariga 27 kun | 217 oddiy, 218 uzun |
-| 219 | Har yilgi qo‘shimcha ta’tillar |  |
-| 220 | Har 5 yil staj uchun 2 kun, jami 8 kungacha | 5 → 2, jami 8 |
-| 221 | Har yilgi mehnat ta’tillarining davomiyligini hisoblab chiqarish |  |
-| 222 | Har yilgi asosiy va qo‘shimcha mehnat ta’tillarini jamlash tartibi |  |
-| 223 | Har yilgi mehnat ta’tili davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarish hollari |  |
-| 224 | Har yilgi mehnat ta’tili davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarish tartibi |  |
-| 225 | Ish yili |  |
-| 226 | Har yilgi mehnat ta’tilini olish huquqini beradigan ish stajini hisoblab chiqarish |  |
-| 227 | Birinchi ta’til huquqi 6 oydan keyin | 227 — 6 oy |
-| 228 | Ikkinchi va keyingi ish yillari uchun har yilgi mehnat ta’tilini berish tartibi |  |
+| 215 | Ta’tilda bo‘lgan davrda xodimning ish o‘rni (lavozimi) saqlanishining kafolatlari | Ta’tilda — joying o‘zingniki |
+| 216 | Har yilgi mehnat ta’tili tushunchasi va turlari | 216 — haq saqlanadi |
+| 217 | Har yilgi asosiy eng kam mehnat ta’tilining davomiyligi | 217 — 2-1-7 |
+| 218 | Har yilgi asosiy uzaytirilgan ta’til | 217 oddiy, 218 uzun |
+| 219 | Har yilgi qo‘shimcha ta’tillar | 219 — qo‘shimcha |
+| 220 | Bitta tashkilotda yoki tarmoqda ko‘p yillik ish staji uchun beriladigan har yilgi qo‘shimcha mehnat ta’tili | 5 → 2, jami 8 |
+| 221 | Har yilgi mehnat ta’tillarining davomiyligini hisoblab chiqarish | Bayram ta’tilni yemaydi |
+| 222 | Har yilgi asosiy va qo‘shimcha mehnat ta’tillarini jamlash tartibi | 222 — 56 |
+| 223 | Har yilgi mehnat ta’tili davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarish hollari | 223 — qachon, 224 — qanday |
+| 224 | Har yilgi mehnat ta’tili davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarish tartibi | Ta’til : 12 × oy |
+| 225 | Ish yili | Kalendar yil emas, ish yili |
+| 226 | Har yilgi mehnat ta’tilini olish huquqini beradigan ish stajini hisoblab chiqarish | 226 — stajga nima kiradi |
+| 227 | Birinchi ish yili uchun har yilgi mehnat ta’tilini berish tartibi | 227 — 6 oy |
+| 228 | Ikkinchi va keyingi ish yillari uchun har yilgi mehnat ta’tilini berish tartibi | 228 — 15 kun oldin |

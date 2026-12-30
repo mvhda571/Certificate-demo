@@ -39,6 +39,8 @@ qabul qilingan jamoa kelishuvlarining, jamoa shartnomasining, shuningdek ijtimoi
 
 taraflarning, ular vakillarining o‘z aybi bilan jamoa kelishuvlari va jamoa shartnomasi bajarilmaganligi uchun javobgarligi.
 
+> Izoh (qonun matni emas): Ijtimoiy sheriklik — xodimlar, ish beruvchilar vakillari va davlat o‘rtasidagi hamkorlik tizimi. Eslab qolish: 34 — nima, 35 — qayerda.
+
 ## 35-modda. Mehnat sohasidagi ijtimoiy sheriklikning darajalari
 
 Mehnat sohasidagi ijtimoiy sheriklik:
@@ -50,6 +52,8 @@ hududiy darajada;
 tarmoq darajasida;
 
 respublika darajasida amalga oshiriladi.
+
+> Izoh (qonun matni emas): Sheriklik 4 darajada: boshlang‘ich (tashkilot), hududiy, tarmoq, respublika. Eslab qolish: Tashkilot → hudud → tarmoq → respublika.
 
 ## 36-modda. Mehnat jamoasi
 
@@ -77,6 +81,8 @@ ish tashlashga oid masalalar to‘g‘risida qaror qabul qiladi;
 
 qonunchilikka va mehnat haqidagi boshqa huquqiy hujjatlarga muvofiq o‘zga vakolatlarni amalga oshiradi.
 
+> Izoh (qonun matni emas): Bitta ish beruvchining hamma xodimlari mehnat jamoasini tashkil etadi. U umumiy yig‘ilish orqali qaror qiladi. Eslab qolish: 36 — jamoa.
+
 ## 37-modda. Xodimlarning birlashish huquqi
 
 Xodimlar o‘z huquqlari va manfaatlarini biror-bir farqqa qaramasdan ifoda etish hamda himoya qilish maqsadida ixtiyoriy ravishda o‘z xohishiga ko‘ra va oldindan ruxsat olmasdan kasaba uyushmalarini tuzish huquqiga, shuningdek kasaba uyushmalariga yoki xodimlarning boshqa birlashmalariga a’zo bo‘lish **huquqiga ega**.
@@ -95,6 +101,8 @@ Xodimlarning birlashish huquqini amalga oshirishga monelik qilishga, shuningdek 
 
 Xodimning kasaba uyushmasiga yoki xodimlarning boshqa birlashmalariga a’zo bo‘lmaslik to‘g‘risidagi yozma yoki og‘zaki majburiyatlari **haqiqiy emasdir**.
 
+> Izoh (qonun matni emas): Xodimlar ruxsat so‘ramay kasaba uyushmasi tuzadi va unga kiradi. Eslab qolish: 37 — xodimlar, 38 — ish beruvchilar.
+
 ## 38-modda. Ish beruvchilarning birlashish huquqi
 
 Ish beruvchilar o‘z huquqlari va qonuniy manfaatlarini ifoda etish hamda himoya qilish, ijtimoiy sheriklikni amalga oshirish maqsadida oldindan ruxsat olmasdan ixtiyoriy ravishda o‘z birlashmalarini tuzish, shuningdek ish beruvchilar birlashmalariga ularning ustavlarida belgilangan tartibda a’zo bo‘lish **huquqiga ega**.
@@ -102,6 +110,8 @@ Ish beruvchilar o‘z huquqlari va qonuniy manfaatlarini ifoda etish hamda himoy
 Ish beruvchilar birlashmasi yuridik va (yoki) jismoniy shaxslar bo‘lgan ish beruvchilarning va (yoki) ish beruvchilar birlashmalarining ixtiyoriy a’zoligiga asoslangan nodavlat notijorat tashkilotdir.
 
 Ish beruvchilarning birlashish huquqini amalga oshirishga monelik qilishga, shuningdek ularni ish beruvchilarning u yoki bu birlashmalariga a’zo bo‘lishga majburlashga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Ish beruvchilar ham ruxsatsiz o‘z birlashmasini tuzadi. Eslab qolish: 37 — xodimlar, 38 — ish beruvchilar.
 
 ## 39-modda. Ijtimoiy sheriklik taraflari
 
@@ -113,6 +123,8 @@ Respublika darajasidagi ijtimoiy sheriklik uch tomonlama xususiyatga ega. Xodiml
 
 Mahalliy ijro etuvchi hokimiyat organlari ish beruvchilar sifatida ish yuritadigan hollarda ular ijtimoiy sheriklikning ish beruvchiga vakillik qiladigan tarafi bo‘ladi.
 
+> Izoh (qonun matni emas): Tashkilotda sheriklik ikki tomonlama: jamoa va ish beruvchi. Tarmoq va hududda davlat ham qo‘shilishi mumkin. Eslab qolish: Quyida 2 tomon, yuqorida 3.
+
 ## 40-modda. Mehnat sohasidagi ijtimoiy sheriklikning mehnat huquqi normalarini o‘z ichiga olgan huquqiy hujjatlari
 
 Mehnat sohasidagi ijtimoiy sheriklikning huquqiy hujjatlari quyidagilardan iborat:
@@ -122,6 +134,8 @@ jamoa kelishuvlari;
 jamoa shartnomasi;
 
 tashkilotning ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra qabul qilingan boshqa ichki hujjatlari.
+
+> Izoh (qonun matni emas): Sheriklik hujjatlari: jamoa kelishuvi, jamoa shartnomasi va kasaba uyushmasi bilan kelishilgan ichki hujjatlar. Eslab qolish: Kelishuv – shartnoma – ichki hujjat.
 
 ## 41-modda. Mehnat sohasidagi ijtimoiy sheriklikni amalga oshirish shakllari
 
@@ -145,15 +159,17 @@ mehnat nizolarini hal etishda (tartibga solishda) xodimlar va ish beruvchilar va
 
 Ijtimoiy sheriklik qonunchilikda taqiqlanmagan boshqa shakllarda ham amalga oshirilishi mumkin.
 
+> Izoh (qonun matni emas): Sheriklik shakllari: muzokara, kelishuv va shartnoma tuzish, maslahatlashuv va boshqalar. Eslab qolish: 41 — qanday hamkorlik.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 34 | Mehnat sohasidagi ijtimoiy sheriklik tushunchasi va asosiy prinsiplari |
-| 35 | Mehnat sohasidagi ijtimoiy sheriklikning darajalari |
-| 36 | Mehnat jamoasi |
-| 37 | Xodimlarning birlashish huquqi |
-| 38 | Ish beruvchilarning birlashish huquqi |
-| 39 | Ijtimoiy sheriklik taraflari |
-| 40 | Mehnat sohasidagi ijtimoiy sheriklikning mehnat huquqi normalarini o‘z ichiga olgan huquqiy hujjatlari |
-| 41 | Mehnat sohasidagi ijtimoiy sheriklikni amalga oshirish shakllari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 34 | Mehnat sohasidagi ijtimoiy sheriklik tushunchasi va asosiy prinsiplari | 34 — nima, 35 — qayerda |
+| 35 | Mehnat sohasidagi ijtimoiy sheriklikning darajalari | Tashkilot → hudud → tarmoq → respublika |
+| 36 | Mehnat jamoasi | 36 — jamoa |
+| 37 | Xodimlarning birlashish huquqi | 37 — xodimlar, 38 — ish beruvchilar |
+| 38 | Ish beruvchilarning birlashish huquqi | 37 — xodimlar, 38 — ish beruvchilar |
+| 39 | Ijtimoiy sheriklik taraflari | Quyida 2 tomon, yuqorida 3 |
+| 40 | Mehnat sohasidagi ijtimoiy sheriklikning mehnat huquqi normalarini o‘z ichiga olgan huquqiy hujjatlari | Kelishuv – shartnoma – ichki hujjat |
+| 41 | Mehnat sohasidagi ijtimoiy sheriklikni amalga oshirish shakllari | 41 — qanday hamkorlik |

@@ -15,6 +15,8 @@ slug: "pro-mehnat-33"
 
 Mehnatni muhofaza qilish mehnat jarayonida insonning xavfsizligini, hayoti va sog‘lig‘i, ish qobiliyati saqlanishini ta’minlashga doir huquqiy, ijtimoiy-iqtisodiy, tashkiliy, texnikaviy, sanitariya-gigiyena, davolash-profilaktika, reabilitatsiya tadbirlari va vositalari tizimidir.
 
+> Izoh (qonun matni emas): Mehnat muhofazasi — ishda inson hayoti va sog‘lig‘ini saqlash choralari tizimi. Eslab qolish: 351 — xavfsizlik.
+
 ## 352-modda. Mehnatni muhofaza qilishga doir talablar
 
 Ish beruvchilar xavfsizlik va gigiyena talablariga javob beradigan mehnat sharoitlarini ta’minlashi **shart**.
@@ -29,6 +31,8 @@ Xodimlarning shaxsiy va jamoaviy himoya vositalari mehnatni muhofaza qilishga do
 
 Mehnatni muhofaza qilishga doir talablarni va mehnatni muhofaza qilish qoidalarini o‘z ichiga olgan qonunosti hujjatlarini ishlab chiqish, tasdiqlash va o‘zgartirish tartibi Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasining takliflari inobatga olingan holda O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.
 
+> Izoh (qonun matni emas): Ish beruvchi xavfsiz va gigiyenaga mos sharoit yaratishi shart. Eslab qolish: 352 — ish beruvchi yaratadi.
+
 ## 353-modda. Mehnatni muhofaza qilishga oid tadbirlar uchun ish beruvchi tomonidan ajratiladigan mablag‘lar va materiallar
 
 Mehnatni muhofaza qilishga oid tadbirlarni o‘tkazish uchun ish beruvchi tomonidan zarur mablag‘lar va materiallar ajratiladi. Bu mablag‘lar va materiallarni boshqa maqsadlarga sarflash **taqiqlanadi**. Mazkur mablag‘lar va materiallardan foydalanish tartibi jamoa shartnomasida, agar u tuzilmagan bo‘lsa, kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra ish beruvchi tomonidan belgilanadi.
@@ -39,6 +43,8 @@ Xodimlar mehnatni muhofaza qilishga oid tadbirlar o‘tkazilishi munosabati bila
 
 Mehnat jamoalari, kasaba uyushmasi qo‘mitalari mehnatni muhofaza qilishga oid tadbirlarni o‘tkazish uchun ajratilgan mablag‘lar va materiallardan foydalanilishini nazorat qiladi.
 
+> Izoh (qonun matni emas): Xavfsizlikka ajratilgan mablag‘ boshqa maqsadga sarflanmaydi. Eslab qolish: 353 — bu pulga tegma.
+
 ## 354-modda. Ayrim toifadagi xodimlar uchun mehnatni muhofaza qilish sohasidagi munosabatlarni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari
 
 Ayrim toifadagi xodimlar uchun mehnatni muhofaza qilish sohasidagi munosabatlarni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari ushbu Kodeksning VI bo‘limida va mehnat to‘g‘risidagi boshqa huquqiy hujjatlarda belgilanadi.
@@ -46,6 +52,8 @@ Ayrim toifadagi xodimlar uchun mehnatni muhofaza qilish sohasidagi munosabatlarn
 Og‘ir ishlarda hamda zararli va xavfli mehnat sharoitlaridagi ishlarda **o‘n sakkiz yoshga** to‘lmagan shaxslarning, shuningdek mazkur ishlar sog‘lig‘iga to‘g‘ri kelmaydigan shaxslarning mehnatidan foydalanish **taqiqlanadi**.
 
 **O‘n sakkiz yoshga** to‘lmagan shaxslarning mehnatidan foydalanilishi **taqiqlangan** og‘ir ishlarning hamda zararli yoki xavfli mehnat sharoitlaridagi ishlarning ro‘yxati Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasining taklifiga binoan O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan tasdiqlanadi.
+
+> Izoh (qonun matni emas): 18 yoshgachalar va ayrim toifalar uchun alohida xavfsizlik qoidalari bor. Eslab qolish: 354 — alohida toifalar.
 
 ## 355-modda. Xodimning mehnatni muhofaza qilish sohasidagi huquq va majburiyatlari
 
@@ -91,6 +99,8 @@ odamlarning hayoti va sog‘lig‘iga bevosita tahdid solayotgan har qanday vazi
 
 Xodimning zimmasida qonunchilikka muvofiq boshqa majburiyatlar ham bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Xodim xavfsiz ish joyi va axborotga haqli, o‘zi ham qoidalarga rioya qiladi. Eslab qolish: Huquq ham, majburiyat ham.
+
 ## 356-modda. Mehnatni muhofaza qilish talablariga mos keladigan sharoitlarni ta’minlash kafolatlari
 
 Davlat xodimlarga mehnatni muhofaza qilish talablariga mos keladigan sharoitlarda mehnat qilish huquqi himoya qilinishini kafolatlaydi.
@@ -111,17 +121,23 @@ Xodimning o‘z mehnat majburiyatlarini bajarishi munosabati bilan hayotiga va s
 
 Mehnatni muhofaza qilishga doir talablar buzilishlarining oldini olish va ularni bartaraf etish maqsadida davlat mazkur talablarga rioya etilishi ustidan davlat nazorati va tekshiruvi tashkil etilishini hamda amalga oshirilishini ta’minlaydi va ish beruvchi hamda uning mansabdor shaxslarining mazkur talablarni buzganlik uchun javobgarligini belgilaydi.
 
+> Izoh (qonun matni emas): Davlat xavfsiz mehnat huquqini kafolatlaydi, shartnomadagi sharoit talabga mos bo‘lishi kerak. Eslab qolish: 356 — davlat kafolati.
+
 ## 357-modda. Xodimni ishga qabul qilish va boshqa ishga o‘tkazishda mehnatni muhofaza qilish huquqi kafolatlari
 
 Xodimni sog‘lig‘ining holatiga ko‘ra qarshi ko‘rsatmalar mavjud bo‘lgan ishga qabul qilish va boshqa ishga o‘tkazish **taqiqlanadi**.
 
 Xodimni uning hayotiga va sog‘lig‘iga yuqori darajadagi xavf ehtimoli oldindan ma’lum bo‘lgan ishga qabul qilayotganda hamda o‘tkazayotganda ish beruvchi uni bu haqda ogohlantirishi **shart**.
 
+> Izoh (qonun matni emas): Sog‘lig‘iga to‘g‘ri kelmaydigan ishga olish yoki o‘tkazish taqiqlanadi. Eslab qolish: 357 — kasalga og‘ir ish yo‘q.
+
 ## 358-modda. Xodimning o‘z hayotiga va sog‘lig‘iga tahdid solayotgan ishni bajarishni rad etish huquqi
 
 Xodim ish jarayonida o‘z hayotiga va sog‘lig‘iga tahdid soladigan holatlar yuzaga kelganligi to‘g‘risida ish beruvchini darhol xabardor qilib, o‘z hayotiga va sog‘lig‘iga tahdid soluvchi holatlar bartaraf etilguniga qadar tegishli ishni bajarishni rad etishga **haqli**. Ana shu davr mobaynida xodimning o‘rtacha ish haqi saqlanadi.
 
 Agar xodimning hayotiga va sog‘lig‘iga xavf soladigan holatlar yuzaga kelmaganligi aniqlansa, ish beruvchi ushbu Kodeksning 302 — 311-moddalarida belgilangan tartibda xodimga nisbatan xizmat tekshiruvi o‘tkazish tashabbusi bilan chiqishga **haqli**.
+
+> Izoh (qonun matni emas): Hayotiga xavf bo‘lsa, xodim ish beruvchini xabardor qilib, xavf ketguncha ishlamasligi mumkin. Eslab qolish: 358 — xavf bor, ishlamayman.
 
 ## 359-modda. Ish beruvchining mehnatni muhofaza qilish sohasidagi huquq va majburiyatlari
 
@@ -179,6 +195,8 @@ ishlab chiqarishdagi baxtsiz hodisalar va kasb kasalliklari tekshiruvini amalga 
 
 Ish beruvchining zimmasida qonunchilikka muvofiq boshqa majburiyatlar ham bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Ish beruvchi xavfsizlikka rioyani talab qiladi, o‘zi esa sharoit va nazoratni ta’minlaydi. Eslab qolish: 359 — ish beruvchi huquq-burchi.
+
 ## 360-modda. Majburiy tibbiy ko‘riklar
 
 Ish beruvchi quyidagilarni dastlabki (mehnat shartnomasini tuzayotganda) va davriy (mehnat faoliyati davomida) majburiy tibbiy ko‘rikdan o‘tkazishni tashkil etishi shart:
@@ -211,6 +229,8 @@ Agar xodim sog‘lig‘ining yomonlashishi mehnat sharoitlari bilan bog‘liq de
 
 Majburiy tibbiy ko‘riklarni o‘tkazish vaqtida xodimning ish joyi (lavozimi) va o‘rtacha ish haqi saqlanib qoladi.
 
+> Izoh (qonun matni emas): Majburiy tibbiy ko‘rik: 18 yoshgachalar, pensiyadagilar, nogironligi borlar, zararli ishdagilar va boshqalar. Eslab qolish: 360 — kim ko‘rikdan o‘tadi.
+
 ## 361-modda. Ish joylariga qo‘yiladigan talablar
 
 Ish joylari joylashtiriladigan binolar (inshootlar) tuzilishiga ko‘ra ularning belgilangan funksional maqsadiga hamda mehnat xavfsizligi va mehnatni muhofaza qilish talablariga mos bo‘lishi kerak.
@@ -237,6 +257,8 @@ xavfli ishlab chiqarish obyektlaridagi ish o‘rinlari.
 
 Qonunchilikda, shuningdek jamoa kelishuvlarida va jamoa shartnomasida mehnat sharoitlariga ko‘ra boshqa ish o‘rinlarini ham attestatsiyadan o‘tkazish nazarda tutilishi mumkin.
 
+> Izoh (qonun matni emas): Bino, uskuna va ish joylari xavfsizlik talablariga mos bo‘lishi kerak. Eslab qolish: 361 — xavfsiz joy.
+
 ## 362-modda. Xodimlarni mehnatni muhofaza qilish bo‘yicha yo‘l-yo‘riqdan o‘tkazish va o‘qitish
 
 Ishga yangi kirayotgan barcha xodimlar, shuningdek boshqa ishga o‘tkazilayotgan xodimlar uchun ish beruvchi mehnatni muhofaza qilish bo‘yicha yo‘l-yo‘riq berishni amalga oshirishi, ishlarni bajarishning xavfsiz uslublari va usullari hamda ishlab chiqarishdagi baxtsiz hodisalardan jabrlanganlarga yordam ko‘rsatishga oid o‘quvni tashkil etishi **shart**.
@@ -247,11 +269,15 @@ Tashkilotlarning xodimlari, shu jumladan rahbarlari mehnatni muhofaza qilishning
 
 Mehnatni muhofaza qilish bo‘yicha belgilangan tartibda o‘quvdan o‘tmagan, yo‘l-yo‘riq olmagan va bilimlari tekshiruvdan o‘tkazilmagan shaxslarni ish beruvchi ishdan chetlashtirishi **shart**.
 
+> Izoh (qonun matni emas): Yangi xodimga xavfsizlik bo‘yicha yo‘l-yo‘riq beriladi va o‘qitiladi. Eslab qolish: 362 — avval o‘rgat.
+
 ## 363-modda. Xodimlarni sut, davolash-profilaktika oziq-ovqati, gazlangan sho‘r suv, shaxsiy himoya va gigiyena vositalari bilan ta’minlash
 
 Mehnat sharoiti noqulay ishlarda band bo‘lgan xodimlar belgilangan normalar bo‘yicha sut (shunga teng boshqa oziq-ovqat mahsulotlari), davolash-profilaktika oziq-ovqati, gazlangan sho‘r suv (issiq sexlarda ishlovchilar uchun), maxsus kiyim-bosh, sanitar kiyim-bosh, maxsus poyabzal va boshqa shaxsiy himoya va gigiyena vositalari bilan bepul ta’minlanadi. Bunday ishlarning ro‘yxati, beriladigan narsalarning normalari, ta’minot tartibi va shartlari jamoa kelishuvlarida, jamoa shartnomasida, agar ular tuzilmagan bo‘lsa, ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra qonunchilikda belgilangan normativlarga muvofiq belgilanadi.
 
 Xodimlarning shaxsiy himoya vositalarini olish, saqlash, yuvish, tozalash, ta’mirlash, dezinfeksiya qilish va zararsizlantirish ish beruvchining mablag‘lari hisobidan amalga oshiriladi.
+
+> Izoh (qonun matni emas): Zararli ishda sut, davolovchi ovqat, maxsus kiyim va himoya vositalari beriladi. Eslab qolish: 363 — sut va qo‘lqop.
 
 ## 364-modda. Xodimni sog‘lig‘i holatiga ko‘ra yengilroq ishga yoki noqulay ishlab chiqarish omillarining ta’siridan xoli bo‘lgan ishga o‘tkazish
 
@@ -265,11 +291,15 @@ Mehnatda mayib bo‘lganligi yoki ish bilan bog‘liq holda sog‘lig‘iga bosh
 
 Qonunchilikda sog‘lig‘ining holatiga ko‘ra yengilroq yoki noqulay ishlab chiqarish omillarining ta’siridan xoli bo‘lgan, kamroq haq to‘lanadigan ishga o‘tkazilganda avvalgi o‘rtacha ish haqini saqlab qolishning yoki davlat ijtimoiy sug‘urtasi bo‘yicha nafaqa to‘lashning boshqa hollari ham nazarda tutilishi mumkin.
 
+> Izoh (qonun matni emas): Tibbiy xulosaga ko‘ra xodim o‘z roziligi bilan yengilroq ishga o‘tkaziladi. Eslab qolish: 364 — yengil ish.
+
 ## 365-modda. Xodimlarga birinchi tibbiy yordam ko‘rsatish va ularni davolash-profilaktika muassasalariga olib borish
 
 Ish beruvchi ish joyida kasal bo‘lib qolgan xodimlarga birinchi tibbiy yordam ko‘rsatishga qaratilgan choralar ko‘rishi **shart**.
 
 Ish joyida kasal bo‘lib qolgan xodimlarni davolash-profilaktika muassasalariga olib borish, zarur hollarda, ish beruvchining hisobidan amalga oshiriladi.
+
+> Izoh (qonun matni emas): Ish joyida kasal bo‘lgan xodimga birinchi yordam beriladi va shifoxonaga olib boriladi. Eslab qolish: 365 — birinchi yordam.
 
 ## 366-modda. Ishlab chiqarishdagi baxtsiz hodisalar va kasb kasalliklarini tekshirish hamda hisobga olish
 
@@ -279,23 +309,25 @@ Ish beruvchi ishlab chiqarishdagi baxtsiz hodisalar va kasb kasalliklarini o‘z
 
 Ishlab chiqarishdagi baxtsiz hodisalarni va kasb kasalliklarini tekshirish hamda hisobga olish tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.
 
+> Izoh (qonun matni emas): Baxtsiz hodisa va kasb kasalligi albatta tekshiriladi va hisobga olinadi. Eslab qolish: 366 — yashirma, tekshir.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 351 | Mehnatni muhofaza qilish tushunchasi |
-| 352 | Mehnatni muhofaza qilishga doir talablar |
-| 353 | Mehnatni muhofaza qilishga oid tadbirlar uchun ish beruvchi tomonidan ajratiladigan mablag‘lar va materiallar |
-| 354 | Ayrim toifadagi xodimlar uchun mehnatni muhofaza qilish sohasidagi munosabatlarni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari |
-| 355 | Xodimning mehnatni muhofaza qilish sohasidagi huquq va majburiyatlari |
-| 356 | Mehnatni muhofaza qilish talablariga mos keladigan sharoitlarni ta’minlash kafolatlari |
-| 357 | Xodimni ishga qabul qilish va boshqa ishga o‘tkazishda mehnatni muhofaza qilish huquqi kafolatlari |
-| 358 | Xodimning o‘z hayotiga va sog‘lig‘iga tahdid solayotgan ishni bajarishni rad etish huquqi |
-| 359 | Ish beruvchining mehnatni muhofaza qilish sohasidagi huquq va majburiyatlari |
-| 360 | Majburiy tibbiy ko‘riklar |
-| 361 | Ish joylariga qo‘yiladigan talablar |
-| 362 | Xodimlarni mehnatni muhofaza qilish bo‘yicha yo‘l-yo‘riqdan o‘tkazish va o‘qitish |
-| 363 | Xodimlarni sut, davolash-profilaktika oziq-ovqati, gazlangan sho‘r suv, shaxsiy himoya va gigiyena vositalari bilan ta’minlash |
-| 364 | Xodimni sog‘lig‘i holatiga ko‘ra yengilroq ishga yoki noqulay ishlab chiqarish omillarining ta’siridan xoli bo‘lgan ishga o‘tkazish |
-| 365 | Xodimlarga birinchi tibbiy yordam ko‘rsatish va ularni davolash-profilaktika muassasalariga olib borish |
-| 366 | Ishlab chiqarishdagi baxtsiz hodisalar va kasb kasalliklarini tekshirish hamda hisobga olish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 351 | Mehnatni muhofaza qilish tushunchasi | 351 — xavfsizlik |
+| 352 | Mehnatni muhofaza qilishga doir talablar | 352 — ish beruvchi yaratadi |
+| 353 | Mehnatni muhofaza qilishga oid tadbirlar uchun ish beruvchi tomonidan ajratiladigan mablag‘lar va materiallar | 353 — bu pulga tegma |
+| 354 | Ayrim toifadagi xodimlar uchun mehnatni muhofaza qilish sohasidagi munosabatlarni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari | 354 — alohida toifalar |
+| 355 | Xodimning mehnatni muhofaza qilish sohasidagi huquq va majburiyatlari | Huquq ham, majburiyat ham |
+| 356 | Mehnatni muhofaza qilish talablariga mos keladigan sharoitlarni ta’minlash kafolatlari | 356 — davlat kafolati |
+| 357 | Xodimni ishga qabul qilish va boshqa ishga o‘tkazishda mehnatni muhofaza qilish huquqi kafolatlari | 357 — kasalga og‘ir ish yo‘q |
+| 358 | Xodimning o‘z hayotiga va sog‘lig‘iga tahdid solayotgan ishni bajarishni rad etish huquqi | 358 — xavf bor, ishlamayman |
+| 359 | Ish beruvchining mehnatni muhofaza qilish sohasidagi huquq va majburiyatlari | 359 — ish beruvchi huquq-burchi |
+| 360 | Majburiy tibbiy ko‘riklar | 360 — kim ko‘rikdan o‘tadi |
+| 361 | Ish joylariga qo‘yiladigan talablar | 361 — xavfsiz joy |
+| 362 | Xodimlarni mehnatni muhofaza qilish bo‘yicha yo‘l-yo‘riqdan o‘tkazish va o‘qitish | 362 — avval o‘rgat |
+| 363 | Xodimlarni sut, davolash-profilaktika oziq-ovqati, gazlangan sho‘r suv, shaxsiy himoya va gigiyena vositalari bilan ta’minlash | 363 — sut va qo‘lqop |
+| 364 | Xodimni sog‘lig‘i holatiga ko‘ra yengilroq ishga yoki noqulay ishlab chiqarish omillarining ta’siridan xoli bo‘lgan ishga o‘tkazish | 364 — yengil ish |
+| 365 | Xodimlarga birinchi tibbiy yordam ko‘rsatish va ularni davolash-profilaktika muassasalariga olib borish | 365 — birinchi yordam |
+| 366 | Ishlab chiqarishdagi baxtsiz hodisalar va kasb kasalliklarini tekshirish hamda hisobga olish | 366 — yashirma, tekshir |

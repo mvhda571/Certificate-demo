@@ -43,7 +43,7 @@ jamoa kelishuvlarida, shuningdek jamoa shartnomasida va ish beruvchining ichki h
 
 Dastlabki sinov faqat xodimni ishga qabul qilish chog‘ida belgilanishi mumkin. Xodim boshqa ishga o‘tkazilayotganda va boshqa ish beruvchiga xizmat safariga yuborilganda dastlabki sinov belgilanishiga **yo‘l qo‘yilmaydi**.
 
-> Izoh (qonun matni emas): Sinov shartnomada yozilishi kerak. Eslab qolish: 129 yozilsin, 130 qancha.
+> Izoh (qonun matni emas): Sinov shartnomada yozilishi kerak, yozilmasa — sinov yo‘q. Homilador, 3 yoshgacha bolali ayol, 18 yoshgacha va boshqalarga belgilanmaydi. Eslab qolish: 129 yozilsin, 130 qancha.
 
 ## 130-modda. Dastlabki sinov muddati
 
@@ -51,13 +51,15 @@ Dastlabki sinov muddati **uch oydan**, tashkilotlarning rahbarlari va ularning o
 
 Vaqtincha mehnatga qobiliyatsizlik davri va xodim haqiqatda ishda bo‘lmagan boshqa davrlar dastlabki sinov muddatiga qo‘shilmaydi.
 
-> Izoh (qonun matni emas): Sinov 3 oy, rahbarlarga 6 oy. Eslab qolish: 3 – 6.
+> Izoh (qonun matni emas): Sinov 3 oydan, rahbar, uning o‘rinbosari va bosh buxgalter uchun 6 oydan oshmaydi. Eslab qolish: 3 – 6.
 
 ## 131-modda. Dastlabki sinov davrida xodimga nisbatan mehnat to‘g‘risidagi qonunchilikning amal qilishini tatbiq etish
 
 Dastlabki sinov davrida xodimga nisbatan mehnat to‘g‘risidagi qonunchilikning va mehnat haqidagi boshqa huquqiy hujjatlarning amal qilishi to‘liq tatbiq etiladi.
 
 Dastlabki sinov davri mehnat stajiga, shu jumladan har yilgi mehnat ta’tilini olish huquqini beradigan ish stajiga ham kiritiladi.
+
+> Izoh (qonun matni emas): Sinov davrida xodim hamma huquqdan foydalanadi va bu davr stajga kiradi. Eslab qolish: Sinovda ham to‘liq xodim.
 
 ## 132-modda. Dastlabki sinov natijasi
 
@@ -75,6 +77,8 @@ Dastlabki sinov davrida xodimning tashabbusi bilan mehnat shartnomasini bekor qi
 
 Agar mehnat shartnomasida nazarda tutilgan dastlabki sinov muddati tugagan bo‘lsa yoxud ushbu muddat tugashiga kamida **uch kun** qolgan bo‘lsa hamda xodim yoki ish beruvchi **uch kunlik** ogohlantirish muddatini qisqartirishga o‘z roziligini bermasa, mehnat shartnomasining amal qilishi davom etadi va kelgusida uni bekor qilishga umumiy asoslarda yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Sinov tugaguncha har tomon 3 kun oldin yozma ogohlantirib shartnomani bekor qilishi mumkin. Eslab qolish: 132 — 3 kun.
+
 ## 133-modda. Mehnat shartnomasini o‘zgartirish asoslari
 
 Mehnat shartnomasini o‘zgartirish asoslari quyidagilardan iborat:
@@ -89,6 +93,8 @@ xodimning boshqa ish beruvchiga vaqtincha xizmat safariga yuborilishi;
 
 mehnat shartnomasida shart qilib ko‘rsatilgan ish joyining o‘zgarishi.
 
+> Izoh (qonun matni emas): Shartnoma o‘zgarishi: mehnat sharti, boshqa ish, joy, ish joyi o‘zgarishi. Eslab qolish: 133 — nima o‘zgaradi.
+
 ## 134-modda. Mehnat shartlari tushunchasi
 
 Mehnat shartlari deganda ish beruvchi bilan tuzilgan mehnat shartnomasiga muvofiq xodimning mehnat faoliyati amalga oshiriladigan ijtimoiy va ishlab chiqarish omillarining majmui tushuniladi.
@@ -96,6 +102,8 @@ Mehnat shartlari deganda ish beruvchi bilan tuzilgan mehnat shartnomasiga muvofi
 Ijtimoiy omillar jumlasiga mehnatga haq to‘lash miqdori, ish vaqtining, ta’tilning davomiyligi va boshqa shartlar kiradi.
 
 Ishlab chiqarish omillari jumlasiga texnika, sanitariya, gigiyenaga oid, ishlab chiqarish-maishiy va boshqa shartlar kiradi.
+
+> Izoh (qonun matni emas): Mehnat shartlari — ish haqi, ish vaqti, dam olish, xavfsizlik kabi omillar yig‘indisi. Eslab qolish: 134 — shartlar.
 
 ## 135-modda. Mehnat shartlarini belgilash va o‘zgartirish tartibi
 
@@ -105,6 +113,8 @@ Mehnat shartlarini o‘zgartirish, ular qaysi tartibda belgilangan bo‘lsa, xud
 
 Mehnat shartnomasida, shuningdek jamoa shartnomasida va ichki hujjatlarda belgilangan mehnat shartlari mehnat shartnomasi taraflaridan birining talabiga ko‘ra o‘zgartirilishi **mumkin emas**, bundan ushbu Kodeksning 136 va 137-moddalarida nazarda tutilgan hollar mustasno.
 
+> Izoh (qonun matni emas): Mehnat sharti qanday belgilangan bo‘lsa, shunday o‘zgartiriladi, odatda kelishuv bilan. Eslab qolish: Qanday belgilansa, shunday o‘zgaradi.
+
 ## 136-modda. Xodimning mehnat shartlarini o‘zgartirish huquqi
 
 Mehnat to‘g‘risidagi qonunchilikda, mehnat haqidagi boshqa huquqiy hujjatlarda, shuningdek mehnat shartnomasida nazarda tutilgan hollarda xodim mehnat shartnomasida shart qilib ko‘rsatilgan mehnat vazifasiga ko‘ra ishni davom ettirayotganda ish beruvchidan mehnat shartlarini o‘zgartirishni talab qilishga **haqlidir**.
@@ -112,6 +122,8 @@ Mehnat to‘g‘risidagi qonunchilikda, mehnat haqidagi boshqa huquqiy hujjatlar
 Xodimning mehnat shartlarini o‘zgartirish haqidagi arizasi u berilgan kundan e’tiboran **uch kundan** kechiktirmay ish beruvchi tomonidan ko‘rib chiqilishi kerak.
 
 Xodimning mehnat shartlarini o‘zgartirish haqidagi talablarini qanoatlantirish rad etilgan taqdirda, ish beruvchi unga rad etishning sababi to‘g‘risida yozma shaklda xabar qilishi kerak. Xodimga uning talablarini qanoatlantirishni rad etish sabablarini xabar qilmaslik xodimning mehnat shartlarini o‘zgartirish rad etilganligi ustidan shikoyat qilishi uchun monelik qilmaydi.
+
+> Izoh (qonun matni emas): Xodim qonundagi hollarda sharoitini o‘zgartirishni talab qiladi. Ish beruvchi arizani 3 kunda ko‘radi. Eslab qolish: 136 — xodim so‘radi, 137 — ish beruvchi o‘zgartirdi.
 
 ## 137-modda. Ish beruvchining mehnat shartlarini xodimning roziligisiz o‘zgartirish huquqi
 
@@ -129,11 +141,15 @@ Mehnat shartlari noqulay tarzda o‘zgargan taqdirda, ish beruvchi, agar mehnat 
 
 Xodim ish beruvchi tomonidan mehnat shartlari o‘zgartirilganligi ustidan shikoyat qilishga **haqli**. Yakka tartibdagi mehnat nizosini ko‘rish chog‘ida avvalgi mehnat shartlarini saqlab qolish imkoniyati yo‘qligini isbotlab berish majburiyati ish beruvchining zimmasiga yuklatiladi.
 
+> Izoh (qonun matni emas): Texnologiya yoki ish hajmi o‘zgarsa, ish beruvchi shartni xodim roziligisiz, oldindan ogohlantirib o‘zgartirishi mumkin. Eslab qolish: 136 — xodim so‘radi, 137 — ish beruvchi o‘zgartirdi.
+
 ## 138-modda. Xodimni boshqa ishga o‘tkazish
 
 Xodim aynan o‘sha ish beruvchida ishni davom ettirganda uning mehnat vazifalarini o‘zgartirish xodimni boshqa ishga o‘tkazish hisoblanadi.
 
 Xodim uchun sog‘lig‘ining holatiga ko‘ra tibbiy xulosa bilan tasdiqlangan qarshi ko‘rsatmalar bo‘lganda xodimni boshqa ishga o‘tkazishga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Boshqa ishga o‘tkazish — shu ish beruvchida mehnat vazifasining o‘zgarishi. Eslab qolish: 138 — boshqa ish.
 
 ## 139-modda. Xodimni boshqa ishga o‘tkazish muddati
 
@@ -153,6 +169,8 @@ boshqa ishga o‘tish muddati qaysi hodisaning yuz berishi bilan tugaydigan bo�
 
 Xodimni vaqtincha boshqa ishga o‘tkazish muddati tugagach, ish beruvchi xodimga mehnat shartnomasida shart qilib ko‘rsatilgan avvalgi ishini berishi **shart**.
 
+> Izoh (qonun matni emas): O‘tkazish doimiy yoki vaqtincha bo‘ladi, sanasi belgilanadi. Eslab qolish: Doimiy yoki vaqtincha.
+
 ## 140-modda. Xodimning boshqa ishga o‘tkazish uchun roziligi
 
 Xodimni boshqa ishga doimiy o‘tkazishga faqat uning roziligi bilan yo‘l qo‘yiladi.
@@ -163,24 +181,28 @@ Ish beruvchi xodimning boshqa ishga o‘tkazishga roziligi olinguniga qadar xodi
 
 Xodim ish beruvchidan boshqa ishga o‘tkazishni talab qilishga **haqli emas**, bundan ushbu Kodeksning 142, 143-moddalarining birinchi qismida, 144-moddasining ikkinchi qismida, 364, 394 va 395-moddalarining birinchi qismida nazarda tutilgan hollar mustasno.
 
+> Izoh (qonun matni emas): Doimiy o‘tkazish faqat xodim roziligi bilan. Vaqtincha o‘tkazish ham, 145-moddadagi istisnodan tashqari. Eslab qolish: 140 — rozilik.
+
 ## 141-modda. Mehnat shartnomasi taraflarining kelishuviga ko‘ra xodimni vaqtincha boshqa ishga o‘tkazish
 
 Mehnat shartnomasi taraflarining kelishuviga ko‘ra xodim boshqa ishga **bir yil** muddatgacha vaqtincha o‘tkazilishi mumkin, bunday o‘tkazish qonunga muvofiq o‘zining ish joyi saqlanib qolinadigan vaqtincha yo‘q bo‘lgan xodimning o‘rnini egallash uchun amalga oshirilayotgan taqdirda ushbu xodim ishga chiqquniga qadar o‘tkazilishi mumkin. Agar xodimni boshqa ishga o‘tkazish muddati tugagach unga avvalgi ishi berilmagan, xodim uning berilishini talab qilmagan va ishlashni davom ettirayotgan bo‘lsa, o‘tkazishning vaqtinchalik xususiyati to‘g‘risidagi kelishuvning sharti o‘z kuchini yo‘qotadi hamda o‘tkazish doimiy **deb hisoblanadi**.
+
+> Izoh (qonun matni emas): Kelishuv bilan vaqtincha boshqa ishga 1 yilgacha o‘tkaziladi. Eslab qolish: 141 — 1 yil.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 129 | Sinov shartnomada yozilishi kerak | 129 yozilsin, 130 qancha |
-| 130 | Sinov 3 oy, rahbarlarga 6 oy | 3 – 6 |
-| 131 | Dastlabki sinov davrida xodimga nisbatan mehnat to‘g‘risidagi qonunchilikning amal qilishini tatbiq etish |  |
-| 132 | Dastlabki sinov natijasi |  |
-| 133 | Mehnat shartnomasini o‘zgartirish asoslari |  |
-| 134 | Mehnat shartlari tushunchasi |  |
-| 135 | Mehnat shartlarini belgilash va o‘zgartirish tartibi |  |
-| 136 | Xodimning mehnat shartlarini o‘zgartirish huquqi |  |
-| 137 | Ish beruvchining mehnat shartlarini xodimning roziligisiz o‘zgartirish huquqi |  |
-| 138 | Xodimni boshqa ishga o‘tkazish |  |
-| 139 | Xodimni boshqa ishga o‘tkazish muddati |  |
-| 140 | Xodimning boshqa ishga o‘tkazish uchun roziligi |  |
-| 141 | Mehnat shartnomasi taraflarining kelishuviga ko‘ra xodimni vaqtincha boshqa ishga o‘tkazish |  |
+| 129 | Ishga qabul qilish chog‘idagi dastlabki sinov | 129 yozilsin, 130 qancha |
+| 130 | Dastlabki sinov muddati | 3 – 6 |
+| 131 | Dastlabki sinov davrida xodimga nisbatan mehnat to‘g‘risidagi qonunchilikning amal qilishini tatbiq etish | Sinovda ham to‘liq xodim |
+| 132 | Dastlabki sinov natijasi | 132 — 3 kun |
+| 133 | Mehnat shartnomasini o‘zgartirish asoslari | 133 — nima o‘zgaradi |
+| 134 | Mehnat shartlari tushunchasi | 134 — shartlar |
+| 135 | Mehnat shartlarini belgilash va o‘zgartirish tartibi | Qanday belgilansa, shunday o‘zgaradi |
+| 136 | Xodimning mehnat shartlarini o‘zgartirish huquqi | 136 — xodim so‘radi, 137 — ish beruvchi o‘zgartirdi |
+| 137 | Ish beruvchining mehnat shartlarini xodimning roziligisiz o‘zgartirish huquqi | 136 — xodim so‘radi, 137 — ish beruvchi o‘zgartirdi |
+| 138 | Xodimni boshqa ishga o‘tkazish | 138 — boshqa ish |
+| 139 | Xodimni boshqa ishga o‘tkazish muddati | Doimiy yoki vaqtincha |
+| 140 | Xodimning boshqa ishga o‘tkazish uchun roziligi | 140 — rozilik |
+| 141 | Mehnat shartnomasi taraflarining kelishuviga ko‘ra xodimni vaqtincha boshqa ishga o‘tkazish | 141 — 1 yil |

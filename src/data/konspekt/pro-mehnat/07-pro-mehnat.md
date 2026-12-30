@@ -23,9 +23,13 @@ Ijtimoiy sheriklik taraflari tegishli so‘rov olingan kundan e’tiboran **ikki
 
 Jamoaviy muzokaralar ishtirokchilari, jamoaviy muzokaralar olib borish bilan bog‘liq bo‘lgan boshqa shaxslar olingan ma’lumotlarni, agar ushbu ma’lumotlar davlat sirlariga yoki qonun bilan qo‘riqlanadigan boshqa sirga taalluqli bo‘lsa, oshkor qilmasligi lozim.
 
+> Izoh (qonun matni emas): Jamoaviy muzokarani istalgan tomon boshlashi mumkin. Eski shartnoma tugashiga 3 oy qolganda ham taklif qilinadi. Eslab qolish: 60 taklif, 61 — 7 kun, 62 olib borish.
+
 ## 61-modda. Jamoaviy muzokaralar boshlanadigan sana
 
 Jamoaviy muzokaralar boshlanishi to‘g‘risida bildirishnoma olgan ijtimoiy sheriklik tarafi **yetti kunlik** muddatda tashabbuskorga jamoaviy muzokaralar o‘tkazilishi haqida javob yuborgan holda jamoaviy muzokaralarga kirishishi **shart**. Agar taraflarning kelishuviga ko‘ra jamoaviy muzokaralar boshlanishining boshqa sanasi belgilanmagan bo‘lsa, jamoaviy muzokaralar o‘tkazish tashabbuskori tomonidan mazkur javob olingan kundan keyingi kun jamoaviy muzokaralar boshlanadigan kun bo‘ladi.
+
+> Izoh (qonun matni emas): Muzokara taklifini olgan tomon 7 kun ichida javob berib, muzokaraga kirishadi. Eslab qolish: 60 taklif, 61 — 7 kun, 62 olib borish.
 
 ## 62-modda. Jamoaviy muzokaralar olib borish
 
@@ -34,6 +38,8 @@ Birlamchi, hududiy, tarmoq va respublika darajasidagi jamoaviy muzokaralar tegis
 Jamoa kelishuvlari, jamoa shartnomasi loyihalarini, ularga o‘zgartish va qo‘shimchalar kiritish to‘g‘risidagi loyihalarni, jamoa kelishuvlarini va jamoa shartnomasini bajarish haqidagi qarorlar loyihalarini, shuningdek jamoaviy muzokaralar predmeti bo‘lgan boshqa qarorlar loyihalarini tayyorlash uchun ijtimoiy-mehnat masalalari bo‘yicha hududiy, tarmoq va respublika komissiyalari ishchi guruhlar tuzadi. Ijtimoiy-mehnat masalalari bo‘yicha boshlang‘ich darajadagi komissiyalar, zarurat bo‘lganda, ishchi guruhlar tuzishga **haqli**.
 
 Ishchi guruhlar taraflar tengligi asosida ijtimoiy sheriklik taraflarining vakillaridan shakllantiriladi. Taraflarning har biri ishchi guruhdagi o‘z vakillarining shaxsiy tarkibini mustaqil ravishda belgilaydi. Taraflarning kelishuviga ko‘ra ishchi guruh tarkibiga maslahat ovozi berish **huquqiga ega** bo‘lgan mustaqil olimlar, ekspertlar, mutaxassislar shartnoma asosida kiritilishi mumkin.
+
+> Izoh (qonun matni emas): Muzokarani tegishli darajadagi komissiya olib boradi. Eslab qolish: 60 taklif, 61 — 7 kun, 62 olib borish.
 
 ## 63-modda. Jamoaviy muzokaralar jarayonida yuzaga kelgan ixtiloflarni hal etish
 
@@ -45,6 +51,8 @@ Ixtiloflar bayonnomasida taraflarning ixtiloflarni bartaraf etish uchun zarur bo
 
 Taraflar jamoaviy muzokaralarni qayta tiklash chog‘ida hal qila olmagan ixtiloflarni hal etishga (tartibga solishga) doir nizolar ushbu Kodeksda jamoaviy mehnat nizolarini hal etish uchun belgilangan tartibda ko‘rib chiqiladi.
 
+> Izoh (qonun matni emas): Kelishilgan masalalar rasmiylashtiriladi, kelishilmagani alohida tartibda hal qilinadi. Eslab qolish: Kelishganini yoz, qolganini hal qil.
+
 ## 64-modda. Jamoaviy muzokaralarda ishtirok etadigan shaxslarga beriladigan kafolatlar va kompensatsiyalar
 
 Jamoaviy muzokaralarda, jamoa kelishuvi, jamoa shartnomasi loyihasini tayyorlashda ishtirok etadigan shaxslar asosiy ishidan taraflarning kelishuvi bilan belgilanadigan muddatga, o‘rtacha ish haqi saqlangan holda ozod etiladi.
@@ -53,12 +61,14 @@ Jamoaviy muzokaralarda ishtirok etish bilan bog‘liq bo‘lgan barcha xarajatla
 
 Jamoaviy muzokaralarda ishtirok etadigan xodimlarning vakillari bilan mehnat shartnomasini ish beruvchining tashabbusi bilan ushbu muzokaralar olib borilayotgan davrda bekor qilishga, shuningdek ularga nisbatan intizomiy jazo qo‘llashga yoki ularni boshqa ishga o‘tkazishga ularning vakillik qilishiga vakolat bergan organning oldindan roziligini olmasdan **yo‘l qo‘yilmaydi**.
 
+> Izoh (qonun matni emas): Muzokara qatnashchisi o‘rtacha ish haqi saqlangan holda ishdan ozod etiladi. Eslab qolish: Muzokara ham ish.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 60 | Jamoaviy muzokaralar olib borishga bo‘lgan huquq |
-| 61 | Jamoaviy muzokaralar boshlanadigan sana |
-| 62 | Jamoaviy muzokaralar olib borish |
-| 63 | Jamoaviy muzokaralar jarayonida yuzaga kelgan ixtiloflarni hal etish |
-| 64 | Jamoaviy muzokaralarda ishtirok etadigan shaxslarga beriladigan kafolatlar va kompensatsiyalar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 60 | Jamoaviy muzokaralar olib borishga bo‘lgan huquq | 60 taklif, 61 — 7 kun, 62 olib borish |
+| 61 | Jamoaviy muzokaralar boshlanadigan sana | 60 taklif, 61 — 7 kun, 62 olib borish |
+| 62 | Jamoaviy muzokaralar olib borish | 60 taklif, 61 — 7 kun, 62 olib borish |
+| 63 | Jamoaviy muzokaralar jarayonida yuzaga kelgan ixtiloflarni hal etish | Kelishganini yoz, qolganini hal qil |
+| 64 | Jamoaviy muzokaralarda ishtirok etadigan shaxslarga beriladigan kafolatlar va kompensatsiyalar | Muzokara ham ish |

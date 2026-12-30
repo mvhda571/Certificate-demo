@@ -17,6 +17,8 @@ Mikrofirmalar jumlasiga kiritilgan ish beruvchilarda (bundan buyon matnda ish be
 
 Agar ish beruvchi bo‘lgan mikrofirma tadbirkorlik subyektlarining belgilangan tasnifiga muvofiq mikrofirmalar jumlasiga kirmay qolsa, davlat statistika organlari tomonidan ish beruvchi bo‘lgan mikrofirma to‘g‘risida tegishli ma’lumotlar kiritilgan paytdan e’tiboran ushbu ish beruvchida yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni huquqiy jihatdan tartibga solish mehnat to‘g‘risidagi qonunchilikka hamda mehnat haqidagi boshqa huquqiy hujjatlarga muvofiq ushbu paragrafda belgilangan o‘ziga xos xususiyatlar hisobga olinmagan holda amalga oshirilishi kerak.
 
+> Izoh (qonun matni emas): Mikrofirmada mehnat ayrim soddalashtirilgan qoidalar bilan tartibga solinadi. Eslab qolish: 504–506 — mikrofirma.
+
 ## 505-modda. Yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni ichki hujjatlar hamda mehnat shartnomalari bilan huquqiy jihatdan tartibga solish
 
 Ish beruvchi bo‘lgan mikrofirma ichki hujjatlarni (ichki mehnat tartibi qoidalarini, mehnatga haq to‘lash to‘g‘risidagi nizomni, mukofotlash haqidagi nizomni, smenalar jadvalini va boshqalarni) qabul qilishdan to‘liq yoki qisman voz kechishga **haqli**. Bunda yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni tartibga solish uchun ish beruvchi bo‘lgan mikrofirma xodimlar bilan tuziladigan mehnat shartnomalariga mehnat to‘g‘risidagi qonunchilikka muvofiq ichki hujjatlar bilan tartibga solinishi zarur bo‘lgan shartlarni kiritishi kerak. Mazkur mehnat shartnomalari O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasi bilan kelishilgan holda tasdiqlanadigan namunaviy shakl asosida tuziladi.
@@ -26,6 +28,8 @@ Ish beruvchi bo‘lgan mikrofirmalarga ishga kiruvchi shaxslar bilan nomuayyan m
 Ish beruvchi bo‘lgan mikrofirmalarning xodimlariga ushbu mikrofirmadagi ish staji uchun qo‘shimcha mehnat ta’tili berilishi mumkin, uning davomiyligi va uni berish tartibi jamoa kelishuvlarida, jamoa shartnomasida, ichki hujjatlarda yoxud mehnat shartnomasida belgilanadi.
 
 Ish beruvchi bo‘lgan mikrofirma xodimni mehnat sharoitlarining o‘zgarishi (ushbu Kodeksning 137-moddasi birinchi qismi) va ish beruvchining boshqa joyga ko‘chishi munosabati bilan joyning o‘zgarishi (ushbu moddaning 146-moddasi birinchi qismi) to‘g‘risida kamida **bir oy** oldin yozma ravishda xabardor qilishi **shart**.
+
+> Izoh (qonun matni emas): Mikrofirma ichki hujjatlar qabul qilmasligi mumkin, shartlar mehnat shartnomasida yoziladi. Eslab qolish: 505 — hamma narsa shartnomada.
 
 ## 506-modda. Ish beruvchi bo‘lgan mikrofirma xodimlari bilan tuzilgan mehnat shartnomasini bekor qilish
 
@@ -37,11 +41,15 @@ Ish beruvchi bo‘lgan mikrofirma xodimi bilan tuzilgan mehnat shartnomasida sod
 
 Ish beruvchi bo‘lgan mikrofirma xodimini mehnat shartnomasini bekor qilish to‘g‘risida ogohlantirish muddatlari, shuningdek mehnat shartnomasi bekor qilinganda to‘lanadigan ishdan bo‘shatish nafaqasini hamda boshqa kompensatsiya to‘lovlarini to‘lash hollari va miqdorlari mehnat shartnomasida belgilanadi, agar ular belgilanmagan bo‘lsa, xodimlarga ushbu Kodeks hamda mehnat haqidagi boshqa huquqiy hujjatlarda nazarda tutilgan umumiy kafolatlar tatbiq etiladi.
 
+> Izoh (qonun matni emas): Mikrofirma xodimi 7 kun oldin ogohlantirib ketadi. Eslab qolish: 506 — 7 kun.
+
 ## 507-modda. Umumiy qoidalar
 
 Davlat ro‘yxatidan o‘tgan yakka tartibdagi tadbirkorlar bank hisobvarag‘ini ochganidan keyin yakka tartibdagi tadbirkor tomonidan amalga oshiriladigan faoliyat turiga qarab O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadigan miqdorda yollanma xodimlar mehnatidan foydalanishga **haqli**.
 
 Yakka tartibdagi tadbirkor va yollanma xodim o‘rtasidagi yakka tartibdagi mehnatga oid munosabatlar ushbu paragrafda nazarda tutilgan o‘ziga xos xususiyatlar hisobga olingan holda mehnat to‘g‘risidagi qonunchilik bilan tartibga solinadi.
+
+> Izoh (qonun matni emas): Yakka tadbirkor belgilangan sondagi xodimni ishga olishi mumkin. Eslab qolish: 507–513 — yakka tadbirkor.
 
 ## 508-modda. Xodim va yakka tartibdagi tadbirkor o‘rtasidagi mehnat shartnomasi
 
@@ -59,13 +67,19 @@ Yakka tartibdagi tadbirkor tomonidan yollanma xodimlarni ishga qabul qilish buyr
 
 Yakka tartibdagi tadbirkorlarda ishlovchi xodimlarga mehnat daftarchalari yuritilmaydi.
 
+> Izoh (qonun matni emas): Yakka tadbirkor xodim bilan yozma mehnat shartnomasi tuzadi. Eslab qolish: 508 — yozma.
+
 ## 509-modda. Ish va dam olish rejimi
 
 Ish rejimi, dam olish kunlarini va yillik mehnat ta’tillarini berish tartibi xodim bilan yakka tartibdagi tadbirkor o‘rtasidagi kelishuvga ko‘ra belgilanadi. Bunda ish haftasining davomiyligi ushbu Kodeksda belgilanganidan ko‘proq, yillik mehnat ta’tilining davomiyligi esa qisqaroq bo‘lishi **mumkin emas**.
 
+> Izoh (qonun matni emas): Ish va dam olish rejimi kelishiladi, lekin ish haftasi qonundagidan uzoq, ta’til kam bo‘lmaydi. Eslab qolish: 509 — kelishuv, chegarasi qonun.
+
 ## 510-modda. Yakka tartibdagi tadbirkor tomonidan mehnat shartlarining o‘zgartirilishi
 
 Ushbu Kodeks 137-moddasining birinchi qismida nazarda tutilgan hollarda yakka tartibdagi tadbirkor xodimning taraflar tomonidan belgilangan mehnat shartlari o‘zgartirilishi to‘g‘risida xodimni kamida **o‘n to‘rt kalendar kun** oldin yozma shaklda ogohlantirishi **shart**.
+
+> Izoh (qonun matni emas): Yakka tadbirkor mehnat shartini o‘zgartirishdan 14 kun oldin ogohlantiradi. Eslab qolish: 510 — 14 kun.
 
 ## 511-modda. Xodim va yakka tartibdagi tadbirkor o‘rtasidagi mehnat shartnomasini bekor qilish
 
@@ -83,15 +97,21 @@ Yakka tartibdagi tadbirkor xodim bilan tuzilgan mehnat shartnomasi bekor qilinga
 
 Yakka tartibdagi tadbirkorning faoliyati to‘xtatib turilgan hollarda xodimning o‘rtacha ish haqi **ikki hafta** davomida saqlanib qoladi. Ushbu muddat tugaganidan keyin yakka tartibdagi tadbirkor o‘z faoliyati to‘xtatib turilishi munosabati bilan xodim bilan tuzilgan mehnat shartnomasini xodimga ushbu shartnomada nazarda tutilgan miqdorda, lekin xodimning **ikki haftalik** o‘rtacha ish haqidan kam bo‘lmagan miqdorda kompensatsiya to‘lagan holda bekor qilishga **haqli**. Mazkur miqdordagi pulli kompensatsiya yakka tartibdagi tadbirkorning faoliyatining **bir haftadan** ortiq davom etgan to‘xtatib turilishi davrida, xodim mehnat shartnomasini o‘z tashabbusiga ko‘ra bekor qilgan taqdirda ham to‘lanadi.
 
+> Izoh (qonun matni emas): Yakka tadbirkor xodimi 7 kun oldin ogohlantirib ketadi. Eslab qolish: 511 — 7 kun.
+
 ## 512-modda. Yakka tartibdagi tadbirkorda ishlaydigan xodimlarning mehnat staji
 
 Yakka tartibdagi tadbirkorda yollanib ishlash davrlari, basharti ijtimoiy soliq to‘lansa, xodimning mehnat stajiga qo‘shib hisoblanadi.
 
 Xodimning mehnat stajini hisobga olish ijtimoiy soliq to‘lash to‘g‘risidagi ma’lumotlar asosida amalga oshiriladi.
 
+> Izoh (qonun matni emas): Ijtimoiy soliq to‘langan bo‘lsa, bu ish stajga kiradi. Eslab qolish: Soliq bor — staj bor.
+
 ## 513-modda. Xodim va yakka tartibdagi tadbirkor o‘rtasidagi yakka tartibdagi mehnat nizolarini hal etish
 
 Xodim va yakka tartibdagi tadbirkor o‘rtasidagi o‘zaro kelishuv asosida tartibga solinmagan yakka tartibdagi mehnat nizolari sud tartibida hal etiladi.
+
+> Izoh (qonun matni emas): Kelishilmagan nizoni sud hal qiladi. Eslab qolish: 513 — sud.
 
 ## 514-modda. Uy ishchilari
 
@@ -100,6 +120,8 @@ Ish beruvchi bo‘lgan jismoniy shaxslarga ularning tadbirkorlik faoliyati bilan
 Uy ishchilarini ishga qabul qilishga ular **o‘n olti yoshga** to‘lganida yo‘l qo‘yiladi.
 
 O‘zbekiston Respublikasi fuqarolari, shuningdek O‘zbekiston Respublikasi hududida istiqomat qilayotgan chet el fuqarolari hamda fuqaroligi bo‘lmagan shaxslar o‘zida fuqarolik muomala layoqati to‘liq hajmda mavjud bo‘lgan taqdirda, uy ishchilarini ishga yollash **huquqiga ega**.
+
+> Izoh (qonun matni emas): Uy ishchisi — oilaga shaxsiy ehtiyoj uchun ishlaydigan bog‘bon, enaga, oshpaz va boshqalar. 16 yoshdan. Eslab qolish: 514 — enaga, 16 yosh.
 
 ## 515-modda. Uy ishchisi bilan tuziladigan mehnat shartnomasi
 
@@ -119,15 +141,21 @@ Uy ishchilarini ishga qabul qilish buyruq e’lon qilinmasdan amalga oshiriladi.
 
 Uy ishchilariga mehnat daftarchalari yuritilmaydi.
 
+> Izoh (qonun matni emas): Uy ishchisi bilan yozma shartnoma tuziladi. Eslab qolish: 515 — yozma.
+
 ## 516-modda. Ish va dam olish rejimi
 
 Ish rejimi, dam olish kunlarini va yillik mehnat ta’tillarini berish tartibi xodim bilan ish beruvchi o‘rtasidagi kelishuvga ko‘ra belgilanadi. Bunda ish haftasining davomiyligi ushbu Kodeksda belgilanganidan ko‘proq, yillik mehnat ta’tilining davomiyligi esa qisqaroq bo‘lishi **mumkin emas**.
 
 Uy xo‘jaligida yashovchi uy ishchilarini har kunlik yoki har haftalik dam olish yoxud yillik mehnat ta’tillari davrida uy xo‘jaligida yoki uy xo‘jaligi a’zolari bilan qolishga majburlash **taqiqlanadi**.
 
+> Izoh (qonun matni emas): Uy ishchisining rejimi kelishiladi, chegarasi qonunda. Eslab qolish: 516 — kelishuv.
+
 ## 517-modda. Ish beruvchi bo‘lgan jismoniy shaxs tomonidan uy ishchisining mehnat shartlarini o‘zgartirish
 
 Ushbu Kodeks 137-moddasining birinchi qismida nazarda tutilgan hollarda ish beruvchi bo‘lgan jismoniy shaxs uy ishchisining taraflar tomonidan mehnat shartnomasida belgilangan mehnat shartlarini o‘zgartirish to‘g‘risida xodimni kamida **o‘n to‘rt kalendar kun** oldin yozma shaklda ogohlantirishi **shart**.
+
+> Izoh (qonun matni emas): Shart o‘zgarishidan 14 kun oldin ogohlantiriladi. Eslab qolish: 517 — 14 kun.
 
 ## 518-modda. Uy ishchilari bilan tuzilgan mehnat shartnomasini bekor qilish
 
@@ -147,34 +175,40 @@ Uy ishchisini mehnat shartnomasini bekor qilish to‘g‘risida ogohlantirish mu
 
 Ish beruvchi bo‘lgan jismoniy shaxs uy ishchisi bilan mehnat shartnomasini bekor qilganda mehnat shartnomasi bekor qilingan kundan e’tiboran **uch ish kunidan** kechiktirmay bu haqda ish beruvchi bo‘lgan jismoniy shaxsning yashash joyidagi davlat soliq xizmati organini yozma shaklda xabardor qilishi **shart**.
 
+> Izoh (qonun matni emas): Uy ishchisi 7 kun oldin ogohlantirib ketadi. Eslab qolish: 518 — 7 kun.
+
 ## 519-modda. Uy ishchilarining mehnat staji
 
 Uy ishchilarining yollanib ishlash bo‘yicha ish davrlari basharti ijtimoiy soliq to‘lansa, xodimning mehnat stajiga kiritiladi.
 
 Uy ishchisining mehnat stajini hisobga olish ijtimoiy soliq to‘langanligi to‘g‘risidagi ma’lumotlar asosida amalga oshiriladi.
 
+> Izoh (qonun matni emas): Ijtimoiy soliq to‘langan bo‘lsa, bu ish stajga kiradi. Eslab qolish: Soliq bor — staj bor.
+
 ## 520-modda. Uy ishchisi va ish beruvchi bo‘lgan jismoniy shaxs o‘rtasidagi yakka tartibdagi mehnat nizolarini hal etish
 
 Uy ishchisi va ish beruvchi bo‘lgan jismoniy shaxs o‘rtasidagi o‘zaro kelishuv asosida tartibga solinmagan yakka tartibdagi mehnat nizolari sud tartibida hal etiladi.
 
+> Izoh (qonun matni emas): Uy ishchisi bilan nizoni sud hal qiladi. Eslab qolish: 520 — sud.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 504 | Umumiy qoidalar |
-| 505 | Yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni ichki hujjatlar hamda mehnat shartnomalari bilan huquqiy jihatdan tartibga solish |
-| 506 | Ish beruvchi bo‘lgan mikrofirma xodimlari bilan tuzilgan mehnat shartnomasini bekor qilish |
-| 507 | Umumiy qoidalar |
-| 508 | Xodim va yakka tartibdagi tadbirkor o‘rtasidagi mehnat shartnomasi |
-| 509 | Ish va dam olish rejimi |
-| 510 | Yakka tartibdagi tadbirkor tomonidan mehnat shartlarining o‘zgartirilishi |
-| 511 | Xodim va yakka tartibdagi tadbirkor o‘rtasidagi mehnat shartnomasini bekor qilish |
-| 512 | Yakka tartibdagi tadbirkorda ishlaydigan xodimlarning mehnat staji |
-| 513 | Xodim va yakka tartibdagi tadbirkor o‘rtasidagi yakka tartibdagi mehnat nizolarini hal etish |
-| 514 | Uy ishchilari |
-| 515 | Uy ishchisi bilan tuziladigan mehnat shartnomasi |
-| 516 | Ish va dam olish rejimi |
-| 517 | Ish beruvchi bo‘lgan jismoniy shaxs tomonidan uy ishchisining mehnat shartlarini o‘zgartirish |
-| 518 | Uy ishchilari bilan tuzilgan mehnat shartnomasini bekor qilish |
-| 519 | Uy ishchilarining mehnat staji |
-| 520 | Uy ishchisi va ish beruvchi bo‘lgan jismoniy shaxs o‘rtasidagi yakka tartibdagi mehnat nizolarini hal etish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 504 | Umumiy qoidalar | 504–506 — mikrofirma |
+| 505 | Yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni ichki hujjatlar hamda mehnat shartnomalari bilan huquqiy jihatdan tartibga solish | 505 — hamma narsa shartnomada |
+| 506 | Ish beruvchi bo‘lgan mikrofirma xodimlari bilan tuzilgan mehnat shartnomasini bekor qilish | 506 — 7 kun |
+| 507 | Umumiy qoidalar | 507–513 — yakka tadbirkor |
+| 508 | Xodim va yakka tartibdagi tadbirkor o‘rtasidagi mehnat shartnomasi | 508 — yozma |
+| 509 | Ish va dam olish rejimi | 509 — kelishuv, chegarasi qonun |
+| 510 | Yakka tartibdagi tadbirkor tomonidan mehnat shartlarining o‘zgartirilishi | 510 — 14 kun |
+| 511 | Xodim va yakka tartibdagi tadbirkor o‘rtasidagi mehnat shartnomasini bekor qilish | 511 — 7 kun |
+| 512 | Yakka tartibdagi tadbirkorda ishlaydigan xodimlarning mehnat staji | Soliq bor — staj bor |
+| 513 | Xodim va yakka tartibdagi tadbirkor o‘rtasidagi yakka tartibdagi mehnat nizolarini hal etish | 513 — sud |
+| 514 | Uy ishchilari | 514 — enaga, 16 yosh |
+| 515 | Uy ishchisi bilan tuziladigan mehnat shartnomasi | 515 — yozma |
+| 516 | Ish va dam olish rejimi | 516 — kelishuv |
+| 517 | Ish beruvchi bo‘lgan jismoniy shaxs tomonidan uy ishchisining mehnat shartlarini o‘zgartirish | 517 — 14 kun |
+| 518 | Uy ishchilari bilan tuzilgan mehnat shartnomasini bekor qilish | 518 — 7 kun |
+| 519 | Uy ishchilarining mehnat staji | Soliq bor — staj bor |
+| 520 | Uy ishchisi va ish beruvchi bo‘lgan jismoniy shaxs o‘rtasidagi yakka tartibdagi mehnat nizolarini hal etish | 520 — sud |

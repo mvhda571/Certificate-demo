@@ -25,6 +25,8 @@ Xodimlarni qayta tayyorlash va ularning malakasini oshirish mazkur ish beruvchid
 
 Xodimlarni qayta tayyorlash va ularning malakasini oshirish murabbiylik shaklida ham amalga oshirilishi mumkin.
 
+> Izoh (qonun matni emas): Kasbga tayyorlash — yangi kasb berish, qayta tayyorlash — boshqa kasb, malaka oshirish — bilimni chuqurlashtirish. Eslab qolish: Yangi – boshqa – chuqur.
+
 ## 368-modda. Murabbiylik
 
 Murabbiylik deganda xodimlarni qayta tayyorlash yoki ularning malakasini oshirish turlari tushunilib, bunda tashkilotning eng tajribali xodimlari (murabbiylar) muayyan bir mehnat vazifasini amalga oshirish uchun zarur bo‘lgan bilimlar, ko‘nikmalar va malakalarni tajribasi kamroq bo‘lgan xodimlarga rejali ravishda yetkazishni ta’minlaydi.
@@ -39,6 +41,8 @@ Murabbiy tayinlangan taqdirda, kamroq tajribaga ega bo‘lgan xodimning mehnat s
 
 Murabbiylikni amalga oshirish tartibi mehnat to‘g‘risidagi qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda, mehnat shartnomasida belgilanadi.
 
+> Izoh (qonun matni emas): Murabbiylik — tajribali xodim boshqasiga ish o‘rgatishi. Eslab qolish: 368 — ustoz-shogird.
+
 ## 369-modda. Xodimning malakasi va kasbiy standart tushunchalari
 
 Xodimning malakasi uning muayyan kasbiy faoliyat turini bajarishga tayyorligini tavsiflaydigan kasbiy bilimlari, malakalari, ko‘nikmalari, layoqati va ish tajribasining darajasidir.
@@ -48,6 +52,8 @@ Kasb standarti asosiy mehnat vazifalari va ularni bajarish shartlari tavsifini o
 Agar qonunchilikda xodimga muayyan mehnat vazifasini bajarish uchun zarur bo‘lgan malakaga nisbatan talablar belgilangan bo‘lsa, kasbiy standartlarning mazkur talablarga doir qismi ish beruvchilar tomonidan qo‘llanilishi **shart**.
 
 Kasb standartlarida ko‘rsatilgan va qo‘llanilishi majburiyligi ushbu moddaning uchinchi qismiga muvofiq belgilanmagan malakalarning tavsiflari ish beruvchilar tomonidan xodimlarning malakasiga doir talablarni aniqlash uchun asos sifatida qo‘llaniladi, bunda xodimlarning qo‘llanilayotgan texnologiyalarga hamda qabul qilingan ishlab chiqarishni va mehnatni tashkil etishga bog‘liq holda bajarayotgan mehnat vazifalarining o‘ziga xos xususiyatlari hisobga olinadi.
+
+> Izoh (qonun matni emas): Malaka — bilim, ko‘nikma va tajriba darajasi. Kasb standarti — unga qo‘yilgan talablar. Eslab qolish: Malaka — menda, standart — talabda.
 
 ## 370-modda. Ish beruvchining xodimlarni qayta tayyorlash va ularning malakasini oshirishga doir huquq va majburiyatlari
 
@@ -61,11 +67,15 @@ Agar qayta tayyorlash yoki malaka oshirish ixtiyoriy ravishda amalga oshirilsa, 
 
 Xodimlarni qayta tayyorlash va ularning malakasini oshirish shakllari, zarur kasblar hamda mutaxassisliklarning ro‘yxati ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishgan holda belgilanadi.
 
+> Izoh (qonun matni emas): O‘qitish zarurligini ish beruvchi belgilaydi, ayrim hollarda bu majburiy. Eslab qolish: 370 — ish beruvchi, 371 — xodim.
+
 ## 371-modda. Kasbga tayyorlash, qayta tayyorlash va malaka oshirish chog‘ida xodimlarning huquq va majburiyatlari
 
 Xodimlar ushbu Kodeksda, mehnat to‘g‘risidagi boshqa huquqiy hujjatlarda, mehnat shartnomasida belgilangan tartibda kasbga tayyorlash, qayta tayyorlash va malaka oshirishdan o‘tish **huquqiga ega**.
 
 Kasbga tayyorlash, qayta tayyorlash va malaka oshirishdan o‘tish chog‘ida xodimlar ta’lim tashkilotida belgilangan qoidalarga rioya etishi, kasbga tayyorlash, qayta tayyorlash va malaka oshirish natijalarini ish beruvchiga taqdim etishi **shart**. Kasbga tayyorlash, qayta tayyorlash va malaka oshirishdan o‘tish chog‘ida xodimlarning zimmasida ushbu Kodeksda, boshqa normativ-huquqiy hujjatlarda va mehnat to‘g‘risidagi o‘zga huquqiy hujjatlarda, mehnat shartnomasida belgilangan boshqa majburiyatlar ham bo‘lishi mumkin.
+
+> Izoh (qonun matni emas): Xodim tayyorlanish va malaka oshirishga haqli. Eslab qolish: 370 — ish beruvchi, 371 — xodim.
 
 ## 372-modda. Haq to‘lanadigan ishlab chiqarish amaliyoti va haq to‘lanadigan stajirovka
 
@@ -75,13 +85,15 @@ Haq to‘lanadigan stajirovka stajirovka muayyan kasb, mutaxassislik, malaka yok
 
 Haq to‘lanadigan ishlab chiqarish amaliyotini yoki haq to‘lanadigan stajirovkani o‘tayotgan shaxs bilan muddatli mehnat shartnomasi amaliyotni yoki stajirovkani o‘tash muddatiga tuziladi. Bunda mehnat shartnomasida mehnat shartnomasining majburiy shartlari bilan bir qatorda, amaliyotga yoki stajirovkaga rahbarlik qiluvchi shaxs belgilanishi kerak.
 
+> Izoh (qonun matni emas): Haq to‘lanadigan amaliyot va stajirovka — ish o‘rganib, haq olish. Eslab qolish: 372 — pullik amaliyot.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 367 | Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish tushunchasi |
-| 368 | Murabbiylik |
-| 369 | Xodimning malakasi va kasbiy standart tushunchalari |
-| 370 | Ish beruvchining xodimlarni qayta tayyorlash va ularning malakasini oshirishga doir huquq va majburiyatlari |
-| 371 | Kasbga tayyorlash, qayta tayyorlash va malaka oshirish chog‘ida xodimlarning huquq va majburiyatlari |
-| 372 | Haq to‘lanadigan ishlab chiqarish amaliyoti va haq to‘lanadigan stajirovka |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 367 | Xodimlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish tushunchasi | Yangi – boshqa – chuqur |
+| 368 | Murabbiylik | 368 — ustoz-shogird |
+| 369 | Xodimning malakasi va kasbiy standart tushunchalari | Malaka — menda, standart — talabda |
+| 370 | Ish beruvchining xodimlarni qayta tayyorlash va ularning malakasini oshirishga doir huquq va majburiyatlari | 370 — ish beruvchi, 371 — xodim |
+| 371 | Kasbga tayyorlash, qayta tayyorlash va malaka oshirish chog‘ida xodimlarning huquq va majburiyatlari | 370 — ish beruvchi, 371 — xodim |
+| 372 | Haq to‘lanadigan ishlab chiqarish amaliyoti va haq to‘lanadigan stajirovka | 372 — pullik amaliyot |

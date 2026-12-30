@@ -31,6 +31,8 @@ Xodim har yilgi mehnat ta’tilidan foydalanishga to‘sqinlik qiladigan, yuzaga
 
 Agar xodim ushbu Kodeks 228-moddasining uchinchi qismida nazarda tutilgan muddatda ta’til boshlanadigan vaqt haqida o‘z vaqtida xabardor qilinmagan yoki unga ta’til boshlanguniga qadar ushbu Kodeks 233-moddasining uchinchi qismiga muvofiq ta’til vaqti uchun haq to‘lanmagan bo‘lsa, har yilgi mehnat ta’tili xodimning arizasiga ko‘ra boshqa muddatga ko‘chiriladi.
 
+> Izoh (qonun matni emas): Kasallik yoki tug‘ish ta’tili to‘g‘ri kelsa, yillik ta’til uzaytiriladi yoki ko‘chiriladi. Eslab qolish: Kasal bo‘lsang, ta’til ko‘chadi.
+
 ## 230-modda. Har yilgi mehnat ta’tilining bir qismini keyingi ish yiliga ko‘chirish
 
 Har yilgi mehnat ta’tili har yili, ushbu ta’til berilayotgan ish yili tugaguniga qadar berilishi kerak.
@@ -39,15 +41,21 @@ Ishlab chiqarish xususiyatiga ega sabablarga ko‘ra joriy yilda har yilgi mehna
 
 **O‘n sakkiz yoshga** to‘lmagan xodimlarga, nogironligi bo‘lgan xodimlarga har yilgi mehnat ta’tilini, shuningdek ushbu Kodeksning 481 va 483-moddalarida ko‘rsatilgan har yilgi qo‘shimcha ta’tillarni bermaslik **taqiqlanadi**.
 
+> Izoh (qonun matni emas): Ta’til shu yili beriladi. Istisnoda, xodim roziligi bilan, 14 kundan ortiq qismi keyingi yilga ko‘chadi. Eslab qolish: 230 — 14 kun shu yili.
+
 ## 231-modda. Har yilgi mehnat ta’tilini qismlarga bo‘lish
 
 Xodim va ish beruvchi o‘rtasidagi kelishuvga ko‘ra har yilgi mehnat ta’tili qismlarga bo‘linishi mumkin. Bunda ushbu ta’tilning hech bo‘lmaganda bir qismi **o‘n to‘rt kalendar kundan** kam bo‘lmasligi kerak.
+
+> Izoh (qonun matni emas): Ta’til bo‘linishi mumkin, bir qismi kamida 14 kun. Eslab qolish: 231 — bir bo‘lak ≥ 14.
 
 ## 232-modda. Xodimni har yilgi mehnat ta’tilidan chaqirib olish
 
 Har yilgi mehnat ta’tilidan chaqirib olishga ta’tilning istalgan vaqtida faqat xodimning roziligi bilan yo‘l qo‘yiladi. Shu munosabat bilan ta’tilning foydalanilmay qolgan qismi xodimga mazkur ish yili davomida boshqa vaqtda berilishi yoki ushbu Kodeksning 230 va 231-moddalarida nazarda tutilgan talablarga rioya etilgan holda keyingi ish yilida berilishi kerak.
 
 **O‘n sakkiz yoshga** to‘lmagan xodimlarni, homilador ayollarni va mehnat sharoitlari o‘ta zararli va o‘ta og‘ir ishlarda band bo‘lgan xodimlarni har yilgi mehnat ta’tilidan chaqirib olishga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Ta’tildan faqat xodim roziligi bilan chaqirib olinadi. Eslab qolish: 232 — rozi bo‘lsang qaytasan.
 
 ## 233-modda. Xodimga har yilgi mehnat ta’tilida bo‘lgan vaqti uchun o‘rtacha ish haqi to‘lash
 
@@ -56,6 +64,8 @@ Har yilgi mehnat ta’tilida bo‘lgan vaqti uchun xodimga ushbu Kodeksning 257-
 Har yilgi mehnat ta’tili vaqti uchun haq to‘lashda yakshanba kuni inobatga olinmaydi.
 
 Har yilgi mehnat ta’tili vaqti uchun haq to‘lash jamoa shartnomasida, ichki hujjatlarda yoxud mehnat shartnomasida belgilangan muddatlarda, biroq ta’til boshlanguniga qadar oxirgi ish kunidan kechiktirmay amalga oshiriladi.
+
+> Izoh (qonun matni emas): Ta’til kunlariga o‘rtacha ish haqi to‘lanadi. Eslab qolish: 233 — ta’til puli.
 
 ## 234-modda. Har yilgi mehnat ta’tilini pulli kompensatsiya bilan almashtirish
 
@@ -67,6 +77,8 @@ Pulli kompensatsiya to‘lashda yakshanba kuni inobatga olinmaydi.
 
 **O‘n sakkiz yoshga** to‘lmagan xodimlarga, I yoki II guruh nogironligi bo‘lgan xodimlarga beriladigan ijtimoiy ta’tillarning barcha turlaridan, har yilgi uzaytirilgan asosiy mehnat ta’tillaridan, shuningdek ushbu Kodeksning 481 va 483-moddalarida nazarda tutilgan qo‘shimcha ta’tillardan asli holida foydalaniladi hamda mehnat davrida ularni pulli kompensatsiya bilan almashtirishga **yo‘l qo‘yilmaydi**.
 
+> Izoh (qonun matni emas): Bo‘shaganda foydalanilmagan ta’til uchun pul beriladi. Ish davrida faqat eng kam ta’tildan ortiq qismi pulga almashtiriladi. Eslab qolish: Eng kam ta’til — pulga almashmaydi.
+
 ## 235-modda. Mehnat shartnomasini bekor qilish chog‘ida xodimga har yilgi mehnat ta’tilini berish
 
 Jamoa shartnomasida, boshqa ichki hujjatlarda, mehnat shartnomasida yoki xodim va ish beruvchi o‘rtasidagi kelishuvga ko‘ra mehnat shartnomasini bekor qilish chog‘ida (bundan mehnat shartnomasi xodimning aybli harakatlari (harakatsizligi) uchun bekor qilingan hollar mustasno) foydalanilmagan har yilgi mehnat ta’tillarini keyinchalik mehnatga oid munosabatlarni tugatgan holda xodimning yozma arizasi asosida berish nazarda tutilishi mumkin.
@@ -77,9 +89,13 @@ Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan hollarda har yi
 
 Xodimning tashabbusiga ko‘ra keyinchalik mehnat shartnomasini bekor qilgan holda har yilgi mehnat ta’tilini berish chog‘ida ushbu xodim mehnat shartnomasini bekor qilish to‘g‘risidagi arizasini o‘zining mehnat ta’tili boshlanadigan kunga qadar chaqirib olish **huquqiga ega**.
 
+> Izoh (qonun matni emas): Kelishuv bilan xodimga ta’til berilib, keyin shartnoma bekor qilinishi mumkin. Eslab qolish: Avval ta’til, keyin bo‘shash.
+
 ## 236-modda. Ijtimoiy ta’tillar tushunchasi
 
 Xodimlarga onalik, bolalarni parvarishlash, ta’lim olish uchun qulay shart-sharoitlar yaratish maqsadida, shuningdek boshqa ijtimoiy maqsadlarda beriladigan ta’tillar ijtimoiy ta’tillardir.
+
+> Izoh (qonun matni emas): Ijtimoiy ta’til — onalik, bola parvarishi, o‘qish va boshqa ijtimoiy maqsad uchun. Eslab qolish: 236 — maqsadli ta’til.
 
 ## 237-modda. Qonunchilikda belgilangan ijtimoiy ta’tillar
 
@@ -105,6 +121,8 @@ Bola **ikki yoshga** to‘lguniga qadar uni parvarishlash ta’tilida bo‘lgan 
 
 Ushbu moddaning birinchi qismida belgilangan ijtimoiy ta’tillar, bundan Kodeks 405-moddasining birinchi va ikkinchi qismlarida nazarda tutilgan bolani parvarishlash ta’tillari mustasno, navbatdagi har yilgi mehnat ta’tilini olish huquqini beradigan ish stajiga kiritiladi.
 
+> Izoh (qonun matni emas): Turlari: homiladorlik va tug‘ish, bola parvarishi, o‘qish, ijodiy ta’til va boshqalar. Eslab qolish: 237 — ro‘yxat.
+
 ## 238-modda. Jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquqiy hujjatlarda ijtimoiy ta’tillarni belgilash
 
 Jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquqiy hujjatlarda quyidagilar nazarda tutilishi mumkin:
@@ -117,6 +135,8 @@ Jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquq
 
 Ushbu moddaning birinchi qismida nazarda tutilgan ijtimoiy ta’tillarning davomiyligi, shuningdek mazkur ta’tillarni navbatdagi har yilgi mehnat ta’tilini olish huquqini beradigan ish stajiga kiritish to‘g‘risidagi masala xodimlarga ushbu ta’tillar berilishini belgilovchi hujjatlarda tartibga solinishi kerak.
 
+> Izoh (qonun matni emas): Jamoa shartnomasida qo‘shimcha ijtimoiy ta’til belgilanishi mumkin, masalan, nikoh munosabati bilan. Eslab qolish: 238 — to‘y ta’tili.
+
 ## 239-modda. Ijtimoiy ta’tillar berish asoslari va xodim tomonidan ulardan foydalanishning o‘ziga xos xususiyatlari
 
 Qonunchilik, jamoa kelishuvlari yoxud jamoa shartnomasi yoki mehnat haqidagi boshqa huquqiy hujjatlar xodimning ijtimoiy ta’tilga bo‘lgan huquqi yuzaga kelishini qaysi holatlar bilan bog‘laydigan bo‘lsa, shunday holatlarning paydo bo‘lishi xodimga ijtimoiy ta’tillar berish asosidir. Ko‘rsatilgan holatlar mavjud bo‘lgan taqdirda, ish beruvchi xodimga ijtimoiy ta’til berishi **shart**.
@@ -124,6 +144,8 @@ Qonunchilik, jamoa kelishuvlari yoxud jamoa shartnomasi yoki mehnat haqidagi bos
 Barcha ijtimoiy ta’tillar vaqtida, ular qonunchilikda belgilanganligidan yoki jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquqiy hujjatlarda nazarda tutilganligidan qat’i nazar, xodimning avvalgi ish joyi (lavozimi) saqlanib qoladi.
 
 Ijtimoiy ta’tillar har yilgi mehnat ta’tilidan tashqari beriladi. Xodim tomonidan belgilangan muddatlarda foydalanilmagan ijtimoiy ta’til boshqa muddatga o‘tkazilishi **mumkin emas**. Ijtimoiy ta’tillarni jamlab hisoblashga va pulli kompensatsiya bilan almashtirishga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Ijtimoiy ta’til tegishli holat yuz berganda beriladi. Eslab qolish: Sabab bo‘lsa — ta’til bor.
 
 ## 240-modda. Ish haqi qisman saqlanadigan ta’til
 
@@ -135,6 +157,8 @@ Jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquq
 
 Xodimning qisman saqlanadigan ish haqining miqdori va har yilgi mehnat ta’tilini olish huquqini beradigan ish stajiga ish haqi qisman saqlanadigan ta’tilni qo‘shish yoki qo‘shmaslik to‘g‘risidagi masala jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquqiy hujjatlarda, ular mavjud bo‘lmaganda esa mehnat shartnomasida belgilanadi. Bunda xodimning saqlanib qoladigan ish haqi miqdori qonunchilikda belgilangan mehnatga haq to‘lashning eng kam miqdoridan kam bo‘lishi **mumkin emas**. Agar xodim ish haqi qisman saqlanadigan ta’tilda bo‘lgan davrida mehnatga haq to‘lashning eng kam miqdori oshirilgan bo‘lsa, ushbu oshirilishni hisobga olgan holda xodimga tegishli ish haqi miqdori qayta hisob-kitob qilinishi kerak.
 
+> Izoh (qonun matni emas): Shartnomada haq qisman saqlanadigan ta’til nazarda tutilishi mumkin. Eslab qolish: 240 — qisman haq, 241 — haqsiz.
+
 ## 241-modda. Ish haqi saqlanmaydigan ta’til tushunchasi va uni berishning umumiy tartibi
 
 Ish haqi saqlanmaydigan ta’til deganda xodimning ish o‘rni (lavozimi) saqlanib qolgan holda haq to‘lanmaydigan ta’til tushuniladi.
@@ -142,6 +166,8 @@ Ish haqi saqlanmaydigan ta’til deganda xodimning ish o‘rni (lavozimi) saqlan
 Xodimning yozma arizasiga ko‘ra unga ish haqi saqlanmaydigan ta’til berilishi mumkin bo‘lib, uning davomiyligi xodim va ish beruvchi o‘rtasidagi kelishuvga ko‘ra belgilanadi, lekin u **o‘n ikki oylik** davr mobaynida jami **uch oydan** ortiq bo‘lmasligi kerak.
 
 Agar qonunchilikda boshqacha qoida nazarda tutilmagan bo‘lsa, karantin choralari amalga oshirilayotgan, favqulodda holat joriy etilgan davrda va butun aholining yoki uning bir qismining hayotiga yoxud normal yashash sharoitlariga tahdid soluvchi boshqa hollarda xodimning yozma arizasiga ko‘ra ish haqi saqlanmaydigan ta’tilning uzluksiz yoki jamlangan davomiyligi ko‘paytirilishi, biroq ko‘pi bilan **olti oygacha** ko‘paytirilishi mumkin.
+
+> Izoh (qonun matni emas): Haqsiz ta’til xodim arizasi bilan, kelishilgan muddatga beriladi. 12 oyda jami 3 oydan oshmaydi. Eslab qolish: 240 — qisman haq, 241 — haqsiz.
 
 ## 242-modda. Xodimning talabiga ko‘ra majburiy tartibda ish haqi saqlanmagan holda ta’til berish
 
@@ -157,21 +183,23 @@ I va II guruh nogironligi bo‘lgan shaxslarga — har yili **o‘n to‘rt kale
 
 qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda, shuningdek mehnat shartnomasi shartlarida nazarda tutilgan hollarda boshqa xodimlarga.
 
+> Izoh (qonun matni emas): Ayrimlarga haqsiz ta’til berish majburiy: urush qatnashchilari, I–II guruh nogironligi borlarga yiliga 14 kungacha, 2–3 yoshli bola parvarishida va boshqalar. Eslab qolish: 242 — rad etib bo‘lmaydi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 229 | Har yilgi mehnat ta’tilini uzaytirish yoki uni boshqa muddatga ko‘chirish |
-| 230 | Har yilgi mehnat ta’tilining bir qismini keyingi ish yiliga ko‘chirish |
-| 231 | Har yilgi mehnat ta’tilini qismlarga bo‘lish |
-| 232 | Xodimni har yilgi mehnat ta’tilidan chaqirib olish |
-| 233 | Xodimga har yilgi mehnat ta’tilida bo‘lgan vaqti uchun o‘rtacha ish haqi to‘lash |
-| 234 | Har yilgi mehnat ta’tilini pulli kompensatsiya bilan almashtirish |
-| 235 | Mehnat shartnomasini bekor qilish chog‘ida xodimga har yilgi mehnat ta’tilini berish |
-| 236 | Ijtimoiy ta’tillar tushunchasi |
-| 237 | Qonunchilikda belgilangan ijtimoiy ta’tillar |
-| 238 | Jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquqiy hujjatlarda ijtimoiy ta’tillarni belgilash |
-| 239 | Ijtimoiy ta’tillar berish asoslari va xodim tomonidan ulardan foydalanishning o‘ziga xos xususiyatlari |
-| 240 | Ish haqi qisman saqlanadigan ta’til |
-| 241 | Ish haqi saqlanmaydigan ta’til tushunchasi va uni berishning umumiy tartibi |
-| 242 | Xodimning talabiga ko‘ra majburiy tartibda ish haqi saqlanmagan holda ta’til berish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 229 | Har yilgi mehnat ta’tilini uzaytirish yoki uni boshqa muddatga ko‘chirish | Kasal bo‘lsang, ta’til ko‘chadi |
+| 230 | Har yilgi mehnat ta’tilining bir qismini keyingi ish yiliga ko‘chirish | 230 — 14 kun shu yili |
+| 231 | Har yilgi mehnat ta’tilini qismlarga bo‘lish | 231 — bir bo‘lak ≥ 14 |
+| 232 | Xodimni har yilgi mehnat ta’tilidan chaqirib olish | 232 — rozi bo‘lsang qaytasan |
+| 233 | Xodimga har yilgi mehnat ta’tilida bo‘lgan vaqti uchun o‘rtacha ish haqi to‘lash | 233 — ta’til puli |
+| 234 | Har yilgi mehnat ta’tilini pulli kompensatsiya bilan almashtirish | Eng kam ta’til — pulga almashmaydi |
+| 235 | Mehnat shartnomasini bekor qilish chog‘ida xodimga har yilgi mehnat ta’tilini berish | Avval ta’til, keyin bo‘shash |
+| 236 | Ijtimoiy ta’tillar tushunchasi | 236 — maqsadli ta’til |
+| 237 | Qonunchilikda belgilangan ijtimoiy ta’tillar | 237 — ro‘yxat |
+| 238 | Jamoa kelishuvlarida yoxud jamoa shartnomasida yoki mehnat haqidagi boshqa huquqiy hujjatlarda ijtimoiy ta’tillarni belgilash | 238 — to‘y ta’tili |
+| 239 | Ijtimoiy ta’tillar berish asoslari va xodim tomonidan ulardan foydalanishning o‘ziga xos xususiyatlari | Sabab bo‘lsa — ta’til bor |
+| 240 | Ish haqi qisman saqlanadigan ta’til | 240 — qisman haq, 241 — haqsiz |
+| 241 | Ish haqi saqlanmaydigan ta’til tushunchasi va uni berishning umumiy tartibi | 240 — qisman haq, 241 — haqsiz |
+| 242 | Xodimning talabiga ko‘ra majburiy tartibda ish haqi saqlanmagan holda ta’til berish | 242 — rad etib bo‘lmaydi |

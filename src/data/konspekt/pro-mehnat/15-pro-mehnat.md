@@ -23,11 +23,15 @@ qaysi tibbiy xulosaga muvofiq homilador ayol vaqtincha yengilroq yoki noqulay is
 
 ushbu iltimos uzrli sabablar tufayli kelib chiqqan va bunday ish ish beruvchida mavjud bo‘lgan boshqa hollarda. Xodimning tashabbusiga ko‘ra vaqtincha boshqa ishga o‘tkazish uchun uzrli sabablar ro‘yxati, shuningdek bunday o‘tkazish chog‘ida mehnatga haq to‘lash tartibi jamoa shartnomasida belgilanishi mumkin, agar bunday shartnoma tuzilmagan bo‘lsa, ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda belgilanadi.
 
+> Izoh (qonun matni emas): Kasallik, yosh bola parvarishi kabi uzrli sababda xodim so‘rasa, ish beruvchi vaqtincha yengil ishga o‘tkazishi shart. Eslab qolish: 142 — xodim so‘radi, majbur.
+
 ## 143-modda. Xodimning sog‘lig‘i holatiga ko‘ra boshqa ishga doimiy o‘tkazish
 
 Ish beruvchi bo‘sh (vakant) ish o‘rni mavjud bo‘lgan taqdirda, sog‘lig‘ining holatiga ko‘ra, tibbiy xulosaga muvofiq yengilroq yoki noqulay ishlab chiqarish omillarining ta’sirini istisno etadigan, sog‘lig‘ining holati bo‘yicha qarshi ko‘rsatma bo‘lmagan ishga doimiy o‘tkazishga muhtoj bo‘lgan xodimni uning roziligi bilan shunday ishga o‘tkazishi **shart**.
 
 Xodim ushbu moddaning birinchi qismida nazarda tutilgan boshqa ishga o‘tkazilishni rad etgan taqdirda, shuningdek agar ish beruvchida xodim sog‘lig‘i holati bo‘yicha qarshi ko‘rsatma bo‘lmagan boshqa ish bo‘lmasa, xodim bilan tuzilgan mehnat shartnomasi xodim sog‘lig‘i holati bo‘yicha qarshi ko‘rsatma bo‘lmagan boshqa ishga o‘tkazilishni rad etganligi yoxud ish beruvchida tegishli ish bo‘lmaganligi munosabati bilan xodimga ushbu Kodeksning 173-moddasida nazarda tutilgan ishdan bo‘shatish nafaqasi to‘langan hamda va 100-moddasida nazarda tutilgan kafolatlar taqdim etilgan holda bekor qilinishi mumkin.
+
+> Izoh (qonun matni emas): Tibbiy xulosaga ko‘ra xodim bo‘sh o‘rin bo‘lsa, yengilroq ishga doimiy o‘tkaziladi. Eslab qolish: 143 — sog‘lig‘i uchun.
 
 ## 144-modda. Ish beruvchi uchun majburiy bo‘lgan, xodim bilan tuzilgan mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda xodimni boshqa ishga o‘tkazish
 
@@ -51,6 +55,8 @@ ish beruvchida bo‘sh (vakant) o‘rinlar yoki xodim sog‘lig‘i holati bo‘
 
 xodim ushbu ishni bajarish uchun zarur bo‘lgan malaka talablariga muvofiq emasligi sababli uni boshqa ishga o‘tkazish mumkin bo‘lmaganda.
 
+> Izoh (qonun matni emas): Ishni davom ettirib bo‘lmasa, ish beruvchi malakasiga mos boshqa ishni taklif qilishi shart. Eslab qolish: Bo‘shatishdan oldin taklif qil.
+
 ## 145-modda. Ish beruvchining tashabbusiga ko‘ra xodimni vaqtincha boshqa ishga o‘tkazish
 
 Ishlab chiqarish zaruriyati yoki bekor turib qolish munosabati bilan xodimni mehnat shartnomasida shart qilib ko‘rsatilmagan boshqa ishga uning roziligisiz, ish beruvchining tashabbusiga ko‘ra vaqtincha o‘tkazishga yo‘l qo‘yiladi. Bunda xodim sog‘lig‘ining holatiga ko‘ra qarshi ko‘rsatma bo‘lgan boshqa ishga o‘tkazilishi **mumkin emas**. Bekor turib qolish sababli xodimni pastroq malaka talab etiladigan ishga vaqtincha o‘tkazishga xodimning yozma roziligi bilan yo‘l qo‘yiladi.
@@ -64,6 +70,8 @@ Ishlab chiqarish zaruriyati yoki bekor turib qolish munosabati bilan xodim vaqti
 Ishlab chiqarish zaruriyati yoki bekor turib qolish munosabati bilan xodimni boshqa ishga o‘tkazish davrlari bir kalendar yil davomida jami **oltmish kalendar kundan** oshishi **mumkin emas**.
 
 Ishlab chiqarish zaruriyati yoki bekor turib qolish munosabati bilan xodimni boshqa ishga o‘tkazishning oxirgi muddatlari, mehnatga haq to‘lashning aniq miqdorlari, shuningdek ishlab chiqarish zaruriyatining alohida hollari jamoa shartnomasida belgilanadi, agar u tuzilmagan bo‘lsa, ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra aniqlanadi.
+
+> Izoh (qonun matni emas): Ishlab chiqarish zarurati yoki bekor turishda xodim roziligisiz vaqtincha boshqa ishga o‘tkazilishi mumkin. Eslab qolish: 145 — roziliksiz, faqat vaqtincha.
 
 ## 146-modda. Ish beruvchining boshqa joyga ko‘chishi munosabati bilan joyning o‘zgarishi
 
@@ -80,6 +88,8 @@ Xodim ish beruvchi bilan birga boshqa joyga ko‘chishni yozma ravishda rad etga
 Agar ish beruvchi bilan birga boshqa joyga ko‘chib o‘tishni rad etgan xodim ish beruvchining taklifi bilan tanishgan bo‘lsa, biroq o‘zining rad etishini yozma shaklda bayon etishga rozi bo‘lmagan bo‘lsa, uning rad etishi bunda hozir bo‘lgan guvohlar ko‘rsatilgan holda dalolatnoma bilan rasmiylashtiriladi.
 
 Mehnat nizosi yuzaga kelgan taqdirda, xodimning ish beruvchi bilan boshqa joyga ko‘chib o‘tishni rad etganligini isbotlash vazifasi ish beruvchining zimmasiga yuklatiladi.
+
+> Izoh (qonun matni emas): Ish beruvchi boshqa hududga ko‘chsa, xodimni kamida 2 oy oldin yozma ogohlantiradi. Eslab qolish: 146 — ko‘chish, 2 oy.
 
 ## 147-modda. Xodimni boshqa ish beruvchiga vaqtincha xizmat safariga yuborish
 
@@ -99,6 +109,8 @@ Boshqa ish beruvchiga vaqtincha xizmat safariga yuborilgan xodimning ish staji u
 
 Vaqtincha xizmat safariga yuborilgan xodim bilan yuz bergan baxtsiz hodisa chog‘ida mehnat faoliyati bilan bog‘liq baxtsiz hodisa tekshiruvini tashkil etish xodim vaqtincha xizmat safariga yuborilgan ish beruvchining zimmasiga yuklatiladi.
 
+> Izoh (qonun matni emas): Xodim boshqa ish beruvchiga faqat yozma roziligi bilan, ko‘pi bilan 1 yilga yuboriladi. Eslab qolish: 147 — 1 yil, rozilik.
+
 ## 148-modda. Ish joyini o‘zgartirish
 
 Ish joyi ish beruvchi tomonidan bevosita yoki bilvosita nazorat qilinadigan joy bo‘lib, xodim bu joyda bo‘lishi yoki u mehnat shartnomasida shart qilib ko‘rsatilgan mehnat vazifasiga doir ishni bajarish uchun bu joyga yetib kelishi kerak.
@@ -106,6 +118,8 @@ Ish joyi ish beruvchi tomonidan bevosita yoki bilvosita nazorat qilinadigan joy 
 Mehnat shartnomasida shart qilib ko‘rsatilmagan ish joyining o‘zgarishi (xodimni ayni o‘sha ish beruvchidagi boshqa ish joyiga, xuddi o‘sha hududda joylashgan boshqa alohida bo‘lmagan bo‘linmaga o‘tkazish yoki xodimga boshqa mexanizmda yoki agregatda ishlashni topshirish) ish avvalgi mehnat vazifasi bo‘yicha va ayni o‘sha mehnat sharoitlarida davom ettirilgan taqdirda, xodimning roziligini talab etmaydi.
 
 Agar muayyan ish joyidagi (ayni o‘sha hududda joylashgan alohida bo‘lmagan bo‘linmadagi, aniq mexanizmdagi yoki agregatdagi) ish mehnat shartnomasida shart qilib ko‘rsatilgan bo‘lsa, ish joyini o‘zgartirishga faqat xodimning roziligi bilan yo‘l qo‘yiladi.
+
+> Izoh (qonun matni emas): Ish joyi — xodim ishlaydigan, ish beruvchi nazoratidagi aniq joy. Eslab qolish: 148 — stol qayerda.
 
 ## 149-modda. Mehnat shartnomasini o‘zgartirishni rasmiylashtirish
 
@@ -127,6 +141,8 @@ Xodimni vaqtincha boshqa ishga o‘tkazish mehnat shartnomasida aks ettirilmaydi
 
 Xodimni boshqa ish beruvchiga vaqtincha xizmat safariga yuborish haqida buyruq chiqarish uchun xodim hamda mazkur xodimni vaqtincha xizmat safariga yuborgan ish beruvchi bilan kelishuvga ko‘ra xodim qaysi ish beruvchiga xizmat safariga yuborilgan bo‘lsa, o‘sha ish beruvchi o‘rtasida tuzilgan alohida muddatli mehnat shartnomasi asos bo‘ladi.
 
+> Izoh (qonun matni emas): Shartnoma o‘zgarishi buyruq bilan rasmiylashtiriladi. Eslab qolish: 149 — buyruq.
+
 ## 150-modda. Mehnat shartnomasini qonunga xilof ravishda o‘zgartirishning huquqiy oqibatlari
 
 Mehnat shartnomasi o‘zgartirilganligini qonunga xilof deb hisoblovchi xodim o‘zi bilan tuzilgan mehnat shartnomasi o‘zgartirilganligi ustidan shikoyat qilishga **haqli**.
@@ -140,6 +156,8 @@ Xodim boshqa ishga qonunga xilof ravishda o‘tkazilgan taqdirda, xodimning o‘
 Agar xodimning mehnat shartnomasida shart qilib ko‘rsatilgan ish joyi ish beruvchi tomonidan xodimning roziligisiz avvalgi mehnat vazifasiga doir va avvalgi mehnat sharoitlaridagi ishini, shu jumladan mehnat haqini saqlab qolgan taqdirda o‘zgartirilgan bo‘lsa, xodimning unga avvalgi ish joyini taqdim etish to‘g‘risidagi talabi qanoatlantirilishi lozim.
 
 Agar mehnat shartnomasi qonunga xilof ravishda o‘zgartirilganligi munosabati bilan xodimga ma’naviy yoki jismoniy azoblar yetkazilgan bo‘lsa, xodimning o‘ziga yetkazilgan ma’naviy ziyonni kompensatsiya qilish haqidagi talablari qanoatlantirilishi lozim.
+
+> Izoh (qonun matni emas): Shartnoma noqonuniy o‘zgartirilsa, xodim shikoyat qiladi va avvalgi shart tiklanadi. Eslab qolish: 150 — tiklash.
 
 ## 151-modda. Xodimni ishdan chetlashtirish hollari
 
@@ -167,11 +185,15 @@ Xizmat tekshiruvi o‘tkazilgan taqdirda ham, agar muayyan xodimning ishda bo‘
 
 Ish beruvchi xodimni ishdan chetlashtirish uchun asos bo‘lgan holatlar bartaraf etilguniga qadar butun davrga uni ishdan chetlashtiradi.
 
+> Izoh (qonun matni emas): Ishdan chetlashtirish — vaqtincha ishlatmaslik, odatda haqsiz. Masalan, mast kelgan yoki tibbiy ko‘rikdan o‘tmagan xodim. Eslab qolish: 151 — bugun ishlamaysan.
+
 ## 152-modda. Xodimni ishdan chetlashtirish davrida ish haqini hisoblash
 
 Ishdan chetlashtirish davrida xodimga ish haqi hisoblanmaydi, bundan ushbu moddaning ikkinchi qismida nazarda tutilgan hollar mustasno.
 
 O‘z aybisiz mehnatni muhofaza qilish sohasida o‘quvdan hamda bilim va ko‘nikmalari tekshiruvdan o‘tmagan yoki majburiy tibbiy ko‘rikdan o‘tmagan xodim ishdan chetlashtirilgan hollarda yoxud, agar xodimga ish beruvchi tomonidan shaxsiy va (yoki) jamoaviy himoya vositalari berilmagan, shuningdek agar xodim ish beruvchi tomonidan unga nisbatan xizmat tekshiruvi o‘tkazilishi munosabati bilan ishdan chetlashtirilgan bo‘lsa, ishdan chetlashtirilgan davr uchun xodimning o‘rtacha oylik ish haqi saqlanib qoladi.
+
+> Izoh (qonun matni emas): Chetlashtirilgan davrga haq to‘lanmaydi. Xodim aybsiz bo‘lgan hollar bundan mustasno. Eslab qolish: Aybsiz bo‘lsa — haq bor.
 
 ## 153-modda. Xodimni ishdan chetlashtirishni rasmiylashtirish
 
@@ -187,6 +209,8 @@ Ishdan chetlashtirish to‘g‘risidagi buyruqda chetlashtirish amalga oshirilay
 
 Ishdan chetlashtirilgan xodim chetlashtirish muddati yoki chetlashtirish qaysi holatlar sababli amalga oshirilgan bo‘lsa, o‘sha holatlar tamom bo‘ladigan muddat tugaganidan keyingi birinchi ish kunida ishga kirishishi **shart**.
 
+> Izoh (qonun matni emas): Chetlashtirish buyruq bilan rasmiylashtiriladi, sababi yoziladi. Eslab qolish: 153 — buyruq.
+
 ## 154-modda. Ishdan qonunga xilof ravishda chetlashtirishning huquqiy oqibatlari
 
 O‘zini qonunga xilof ravishda ishdan chetlashtirilgan deb hisoblovchi xodim o‘zining ishdan chetlashtirilishi ustidan belgilangan tartibda shikoyat qilishi mumkin. Qonunga xilof ravishda ishdan chetlashtirilgan xodimning unga avvalgi ishini taqdim etish hamda o‘ziga yetkazilgan moddiy zararning o‘rnini qoplash va ma’naviy ziyonni (agar qonunga xilof ravishda ishdan chetlashtirish sababli xodimga ma’naviy yoki jismoniy azoblar yetkazilgan bo‘lsa) kompensatsiya qilish to‘g‘risidagi talablari qanoatlantirilishi lozim.
@@ -195,20 +219,22 @@ Mehnat nizolarini ko‘rib chiqish chog‘ida xodimni ishdan chetlashtirishning 
 
 Agar xodim ish beruvchi tomonidan qonunga xilof ravishda ishdan chetlashtirilgan bo‘lsa, bunday xodimga yetkazilgan moddiy zararning o‘rnini qoplash va ma’naviy ziyonni kompensatsiya qilish majburiyati ish beruvchining zimmasiga yuklatiladi. Agar xodim vakolatli davlat organlarining talabiga ko‘ra qonunga xilof ravishda ishdan chetlashtirilgan bo‘lsa, O‘zbekiston Respublikasi Davlat budjeti mablag‘lari hisobidan xodimga yetkazilgan moddiy zararning o‘rni qoplanadi hamda ma’naviy ziyon kompensatsiya qilinadi, keyinchalik aybdor shaxslardan regress tartibida undiriladi.
 
+> Izoh (qonun matni emas): Noqonuniy chetlashtirilgan xodim shikoyat qilib, yo‘qotgan ish haqini undiradi. Eslab qolish: 154 — haqni qaytar.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 142 | Ish beruvchi uchun majburiy bo‘lgan, xodimning tashabbusi bilan vaqtincha boshqa ishga o‘tkazish |
-| 143 | Xodimning sog‘lig‘i holatiga ko‘ra boshqa ishga doimiy o‘tkazish |
-| 144 | Ish beruvchi uchun majburiy bo‘lgan, xodim bilan tuzilgan mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda xodimni boshqa ishga o‘tkazish |
-| 145 | Ish beruvchining tashabbusiga ko‘ra xodimni vaqtincha boshqa ishga o‘tkazish |
-| 146 | Ish beruvchining boshqa joyga ko‘chishi munosabati bilan joyning o‘zgarishi |
-| 147 | Xodimni boshqa ish beruvchiga vaqtincha xizmat safariga yuborish |
-| 148 | Ish joyini o‘zgartirish |
-| 149 | Mehnat shartnomasini o‘zgartirishni rasmiylashtirish |
-| 150 | Mehnat shartnomasini qonunga xilof ravishda o‘zgartirishning huquqiy oqibatlari |
-| 151 | Xodimni ishdan chetlashtirish hollari |
-| 152 | Xodimni ishdan chetlashtirish davrida ish haqini hisoblash |
-| 153 | Xodimni ishdan chetlashtirishni rasmiylashtirish |
-| 154 | Ishdan qonunga xilof ravishda chetlashtirishning huquqiy oqibatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 142 | Ish beruvchi uchun majburiy bo‘lgan, xodimning tashabbusi bilan vaqtincha boshqa ishga o‘tkazish | 142 — xodim so‘radi, majbur |
+| 143 | Xodimning sog‘lig‘i holatiga ko‘ra boshqa ishga doimiy o‘tkazish | 143 — sog‘lig‘i uchun |
+| 144 | Ish beruvchi uchun majburiy bo‘lgan, xodim bilan tuzilgan mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda xodimni boshqa ishga o‘tkazish | Bo‘shatishdan oldin taklif qil |
+| 145 | Ish beruvchining tashabbusiga ko‘ra xodimni vaqtincha boshqa ishga o‘tkazish | 145 — roziliksiz, faqat vaqtincha |
+| 146 | Ish beruvchining boshqa joyga ko‘chishi munosabati bilan joyning o‘zgarishi | 146 — ko‘chish, 2 oy |
+| 147 | Xodimni boshqa ish beruvchiga vaqtincha xizmat safariga yuborish | 147 — 1 yil, rozilik |
+| 148 | Ish joyini o‘zgartirish | 148 — stol qayerda |
+| 149 | Mehnat shartnomasini o‘zgartirishni rasmiylashtirish | 149 — buyruq |
+| 150 | Mehnat shartnomasini qonunga xilof ravishda o‘zgartirishning huquqiy oqibatlari | 150 — tiklash |
+| 151 | Xodimni ishdan chetlashtirish hollari | 151 — bugun ishlamaysan |
+| 152 | Xodimni ishdan chetlashtirish davrida ish haqini hisoblash | Aybsiz bo‘lsa — haq bor |
+| 153 | Xodimni ishdan chetlashtirishni rasmiylashtirish | 153 — buyruq |
+| 154 | Ishdan qonunga xilof ravishda chetlashtirishning huquqiy oqibatlari | 154 — haqni qaytar |

@@ -21,6 +21,8 @@ Agar O‘zbekiston Respublikasining xalqaro shartnomasida xodimlar uchun O‘zbe
 
 O‘zbekiston Respublikasi xalqaro shartnomalarining qoidalari mehnatga oid yakka tartibdagi munosabatlar va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlar O‘zbekiston Respublikasining mehnat to‘g‘risidagi qonunchiligida to‘g‘ridan-to‘g‘ri tartibga solinmagan hollarda ham qo‘llaniladi.
 
+> Izoh (qonun matni emas): Mehnat qonunchiligi: shu Kodeks va mehnatga oid boshqa qonun hujjatlari. Eslab qolish: 10 — qonunlar, 12 — boshqa hujjatlar.
+
 ## 11-modda. Mehnat to‘g‘risidagi qonunchilikning amal qilish sohasi
 
 Mehnat to‘g‘risidagi qonunchilikning amal qilishi:
@@ -75,6 +77,8 @@ agar qonunda belgilangan bo‘lsa, boshqa shaxslarga.
 
 Agar shaxsiy mehnatdan foydalanish bilan bog‘liq bo‘lgan munosabatlar fuqarolik-huquqiy xususiyatga ega shartnoma asosida yuzaga kelgan bo‘lsa, biroq keyinchalik ushbu Kodeksda yoki boshqa qonunlarda belgilangan tartibda yakka tartibdagi mehnatga oid munosabatlar deb e’tirof etilgan bo‘lsa, bunday munosabatlarga nisbatan mehnat to‘g‘risidagi qonunchilik va mehnat haqidagi boshqa huquqiy hujjatlar qoidalari qo‘llaniladi.
 
+> Izoh (qonun matni emas): Qonun xodim va ish beruvchi munosabatlariga va ular bilan bevosita bog‘liq munosabatlarga qo‘llanadi. Eslab qolish: 11 — kimga tegishli.
+
 ## 12-modda. Mehnat haqidagi boshqa huquqiy hujjatlar
 
 Mehnat haqidagi boshqa huquqiy hujjatlar quyidagilardan iborat:
@@ -87,11 +91,15 @@ ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra qab
 
 ichki hujjatlar, shu jumladan ish beruvchi o‘z vakolatlari doirasida yakka o‘zi qabul qiladigan yakka tartibdagi huquqiy hujjatlar.
 
+> Izoh (qonun matni emas): Mehnat haqidagi boshqa hujjatlar: jamoa kelishuvi, jamoa shartnomasi, ish beruvchining ichki va yakka tartibdagi hujjatlari. Eslab qolish: 10 — qonunlar, 12 — boshqa hujjatlar.
+
 ## 13-modda. Mehnat to‘g‘risidagi qonunchilikning va mehnat haqidagi boshqa huquqiy hujjatlarning o‘zaro nisbati
 
 Mehnat haqidagi boshqa huquqiy hujjatlarda xodimlar uchun mehnat to‘g‘risidagi qonunchilikda belgilanganiga nisbatan qo‘shimcha huquqlar va kafolatlar nazarda tutilishi mumkin.
 
 Mehnat haqidagi boshqa huquqiy hujjatlarga xodimning holatini mehnat to‘g‘risidagi qonunchilikka nisbatan yomonlashtiruvchi qoidalarni kiritishga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Boshqa hujjatlar xodimga qonundagidan ko‘proq huquq berishi mumkin, kamini emas. Eslab qolish: 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi.
 
 ## 14-modda. Jamoa kelishuvlarining o‘zaro nisbati va ichki hujjatlar bilan o‘zaro nisbati
 
@@ -102,6 +110,8 @@ Tarmoq va hududiy jamoa kelishuvlari qoidalarida tafovutlar mavjud bo‘lgan hol
 Ichki hujjatlarda xodimlar uchun ularga nisbatan amal qilishi tatbiq etiladigan jamoa kelishuvlarida belgilanganiga nisbatan qo‘shimcha mehnat huquqlari va kafolatlari nazarda tutilishi mumkin.
 
 Ichki hujjatlarga xodimning holatini jamoa kelishuvlariga nisbatan yomonlashtiruvchi qoidalarni kiritish **taqiqlanadi**.
+
+> Izoh (qonun matni emas): Tarmoq va hududiy jamoa kelishuvi bosh kelishuvdan yomonroq bo‘lmasligi kerak. Eslab qolish: 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi.
 
 ## 15-modda. Ichki hujjatlarning o‘zaro nisbati
 
@@ -115,11 +125,15 @@ Kasaba uyushmasi qo‘mitasi ushbu moddaning uchinchi qismida belgilangan masala
 
 Tashkilotda kasaba uyushmasi qo‘mitasi tashkil etilmagan hollarda ish beruvchi qonunchilikka muvofiq kasaba uyushmasi qo‘mitasi bilan kelishib olinishi kerak bo‘lgan masalalarni hal qilish niyati to‘g‘risida mehnat jamoasini yozma shaklda xabardor qilishi **shart**. Agar axborot olingan kundan e’tiboran **ikki hafta** ichida mehnat jamoasining boshlang‘ich kasaba uyushmasi tashkilotini yoki xodimlarning boshqa vakillik organini tashkil etish to‘g‘risidagi qarori qabul qilinadigan umumiy yig‘ilishi (konferensiyasi) o‘tkazilmasa, ish beruvchi tegishli masalalarni mustaqil ravishda hal qilishga **haqlidir**.
 
+> Izoh (qonun matni emas): Ichki hujjat xodim ahvolini jamoa shartnomasidan yomonlashtirmaydi. Eslab qolish: 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi.
+
 ## 16-modda. Mehnat to‘g‘risidagi qonunchilikning, mehnat haqidagi boshqa huquqiy hujjatlarning va mehnat shartnomasining o‘zaro nisbati
 
 Xodim bilan tuzilgan mehnat shartnomasida xodimga mehnat to‘g‘risidagi qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda nazarda tutilganiga nisbatan qo‘shimcha huquqlar va kafolatlar nazarda tutilishi mumkin.
 
 Mehnat shartnomasiga xodimning huquqiy holatini mehnat to‘g‘risidagi qonunchilikka va mehnat haqidagi boshqa huquqiy hujjatlarga nisbatan yomonlashtiruvchi shartlarni kiritish **taqiqlanadi**.
+
+> Izoh (qonun matni emas): Mehnat shartnomasi xodimga qo‘shimcha huquq berishi mumkin, lekin ahvolini yomonlashtirmaydi. Eslab qolish: 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi.
 
 ## 17-modda. Mehnat haqidagi boshqa huquqiy hujjatlar qoidalarining va mehnat shartnomasi shartlarining haqiqiy emasligi
 
@@ -131,6 +145,8 @@ Haqiqiy bo‘lmagan mehnat haqidagi boshqa huquqiy hujjatlarning qoidalari, shun
 
 Mehnat haqidagi boshqa huquqiy hujjatlar ayrim qoidalarining yoki mehnat shartnomasi alohida shartlarining **haqiqiy emasligi** tegishli hujjatning yoki mehnat shartnomasining umuman **haqiqiy emasligiga** sabab bo‘lmaydi.
 
+> Izoh (qonun matni emas): Xodim ahvolini yomonlashtiradigan shart haqiqiy emas. Eslab qolish: Yomon shart = yo‘q shart.
+
 ## 18-modda. Ish beruvchining yakka tartibdagi huquqiy hujjatlari
 
 Ish beruvchilar qonunchilikda belgilangan tartibda o‘z vakolatlari doirasida muayyan xodimga (xodimlarga) yoki jamoaga yo‘naltirilgan va **bir marta** qo‘llanilish (ishga qabul qilish, mehnat sharoitlarini o‘zgartirish, boshqa ishga o‘tkazish, mehnat shartnomasini bekor qilish, xodimga mehnat ta’tili berish, xodimga nisbatan intizomiy jazo qo‘llash, xodimlarni rag‘batlantirish to‘g‘risidagi va boshqa buyruqlar) uchun mo‘ljallangan yakka tartibdagi huquqiy hujjatlar — buyruqlar, farmoyishlar, qarorlar (bundan buyon matnda buyruqlar deb yuritiladi) qabul qilishi mumkin.
@@ -139,16 +155,18 @@ Rahbar yakka o‘zi qabul qiladigan yakka tartibdagi huquqiy hujjatlar buyruqlar
 
 Agar ish beruvchining yakka tartibdagi huquqiy hujjatlari xodimlar uchun mehnat to‘g‘risidagi qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda belgilangan shart-sharoitlarga nisbatan uncha qulay bo‘lmagan qoidalarni o‘z ichiga olgan bo‘lsa, bu hujjatlar yoki ularning tegishli qismlari haqiqiy bo‘lmaydi.
 
+> Izoh (qonun matni emas): Buyruq kabi yakka tartibdagi hujjat aniq xodimga qaratiladi va bir marta qo‘llanadi. Eslab qolish: 18 — buyruq.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 10 | Mehnat to‘g‘risidagi qonunchilik |
-| 11 | Mehnat to‘g‘risidagi qonunchilikning amal qilish sohasi |
-| 12 | Mehnat haqidagi boshqa huquqiy hujjatlar |
-| 13 | Mehnat to‘g‘risidagi qonunchilikning va mehnat haqidagi boshqa huquqiy hujjatlarning o‘zaro nisbati |
-| 14 | Jamoa kelishuvlarining o‘zaro nisbati va ichki hujjatlar bilan o‘zaro nisbati |
-| 15 | Ichki hujjatlarning o‘zaro nisbati |
-| 16 | Mehnat to‘g‘risidagi qonunchilikning, mehnat haqidagi boshqa huquqiy hujjatlarning va mehnat shartnomasining o‘zaro nisbati |
-| 17 | Mehnat haqidagi boshqa huquqiy hujjatlar qoidalarining va mehnat shartnomasi shartlarining haqiqiy emasligi |
-| 18 | Ish beruvchining yakka tartibdagi huquqiy hujjatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 10 | Mehnat to‘g‘risidagi qonunchilik | 10 — qonunlar, 12 — boshqa hujjatlar |
+| 11 | Mehnat to‘g‘risidagi qonunchilikning amal qilish sohasi | 11 — kimga tegishli |
+| 12 | Mehnat haqidagi boshqa huquqiy hujjatlar | 10 — qonunlar, 12 — boshqa hujjatlar |
+| 13 | Mehnat to‘g‘risidagi qonunchilikning va mehnat haqidagi boshqa huquqiy hujjatlarning o‘zaro nisbati | 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi |
+| 14 | Jamoa kelishuvlarining o‘zaro nisbati va ichki hujjatlar bilan o‘zaro nisbati | 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi |
+| 15 | Ichki hujjatlarning o‘zaro nisbati | 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi |
+| 16 | Mehnat to‘g‘risidagi qonunchilikning, mehnat haqidagi boshqa huquqiy hujjatlarning va mehnat shartnomasining o‘zaro nisbati | 13 kelishuv, 14 tarmoq, 15 ichki hujjat, 16 shartnoma: hammasi faqat yaxshilaydi |
+| 17 | Mehnat haqidagi boshqa huquqiy hujjatlar qoidalarining va mehnat shartnomasi shartlarining haqiqiy emasligi | Yomon shart = yo‘q shart |
+| 18 | Ish beruvchining yakka tartibdagi huquqiy hujjatlari | 18 — buyruq |

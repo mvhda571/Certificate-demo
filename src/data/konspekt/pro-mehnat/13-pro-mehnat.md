@@ -33,6 +33,8 @@ Vaqtincha yo‘q bo‘lgan xodimning majburiyatlarini asosiy ishdan ozod etilmag
 
 **Uch ish kunidan** kechiktirmay boshqa tarafni yozma shaklda ogohlantirgan holda xodim qo‘shimcha ishni bajarishni muddatidan oldin rad etish, ish beruvchi esa uni bajarish to‘g‘risidagi topshiriqlarni muddatidan oldin bekor qilish **huquqiga ega**. Bu qoida ushbu moddaning oltinchi qismida nazarda tutilgan holga nisbatan tatbiq etilmaydi.
 
+> Izoh (qonun matni emas): Xodim roziligi bilan qo‘shimcha haqqa boshqa kasb ishini ham bajaradi yoki ish hajmini oshiradi. Eslab qolish: Qo‘shimcha ish = rozilik + haq.
+
 ## 117-modda. Ish bilan bog‘liq hujjatlarni va ularning ko‘chirma nusxalarini berish
 
 Xodimning yozma arizasiga ko‘ra ish beruvchi ariza berilgan kundan e’tiboran **uch ish kunidan** kechiktirmay xodimga ish bilan bog‘liq hujjatlarni (ishga qabul qilish to‘g‘risidagi, boshqa ishga o‘tkazish haqidagi buyruqlarning ko‘chirma nusxalarini; mehnat daftarchasidan yoxud elektron mehnat daftarchasidan ko‘chirmalarni; ish haqi to‘g‘risidagi, hisoblangan hamda xodim tomonidan haqiqatan to‘langan soliqlar va yig‘imlar haqidagi, mazkur ish beruvchida ishlash davri to‘g‘risidagi ma’lumotnomalarni va boshqalarni) berishi **shart**.
@@ -40,6 +42,8 @@ Xodimning yozma arizasiga ko‘ra ish beruvchi ariza berilgan kundan e’tiboran
 Mehnat shartnomasi bekor qilingan taqdirda xodimga mehnat daftarchasini yoxud elektron mehnat daftarchasidan ko‘chirma berish, shuningdek xodimga mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning ko‘chirma nusxasini berish ushbu Kodeksning 171-moddasida belgilangan tartibda va muddatlarda amalga oshiriladi.
 
 Ish bilan bog‘liq hujjatlarning ko‘chirma nusxalari tashkilot rahbarining yoki boshqa vakolatli shaxsning imzosi, shuningdek muhri (u mavjud bo‘lgan taqdirda) bilan tasdiqlangan bo‘lishi kerak. Ish bilan bog‘liq hujjatlar va ularning ko‘chirma nusxalari xodimga bepul beriladi.
+
+> Izoh (qonun matni emas): Xodim yozma so‘rasa, ish hujjatlari nusxasi 3 ish kunida beriladi. Eslab qolish: 117 — 3 ish kuni.
 
 ## 118-modda. Ishga qabul qilishga yo‘l qo‘yiladigan yosh
 
@@ -51,7 +55,7 @@ Madaniy-tomosha tashkilotlarida, televideniye, radioeshittirish tashkilotlarida 
 
 **O‘n sakkiz yoshga** to‘lmagan shaxslarni ishga qabul qilish va ularning mehnatini qo‘llash ushbu Kodeksning 411 — 422-moddalarida nazarda tutilgan talablarga rioya etilgan holda amalga oshiriladi.
 
-> Izoh (qonun matni emas): Yosh: umumiy 16, o‘quvchiga yengil ish 15 dan yozma rozilik bilan. Eslab qolish: 16, istisno 15.
+> Izoh (qonun matni emas): Ishga qabul umumiy yoshi 16. O‘quvchi 15 yoshdan ota-onasidan birining yozma roziligi bilan, darsdan bo‘sh vaqtda, yengil ishga olinadi. Eslab qolish: 16, istisno 15.
 
 ## 119-modda. Ishga qabul qilishni qonunga xilof ravishda rad etishga yo‘l qo‘yilmasligi
 
@@ -73,7 +77,7 @@ qonunchilikda nazarda tutilgan boshqa hollarda.
 
 Ishga qabul qilish rad etilgan taqdirda, ish beruvchi ishga qabul qilish **huquqiga ega** bo‘lgan mansabdor shaxs tomonidan imzolangan ishga qabul qilishni rad etish sabablarining yozma asosini ishga qabul qilinishi rad etilgan shaxsning talabiga ko‘ra **uch kunlik** muddatda taqdim etishi **shart**. Yozma asosni berishni rad etish ishga qabul qilish qonunga xilof ravishda rad etilganligi ustidan shikoyat qilinishiga monelik qilmaydi.
 
-> Izoh (qonun matni emas): Ishga olishni noqonuniy rad etish mumkin emas. Eslab qolish: 119 — sababini ayt.
+> Izoh (qonun matni emas): Ishga olishni noqonuniy rad etish mumkin emas: kamsitish, homiladorlik, taklif qilib rad etish va boshqalar. Eslab qolish: 119 — sababini ayt.
 
 ## 120-modda. Ishga qabul qilishni qonunga xilof ravishda rad etishning huquqiy oqibatlari
 
@@ -81,9 +85,13 @@ Ishga qabul qilish o‘ziga qonunga xilof ravishda rad etilgan deb hisoblaydigan
 
 Nizolarni ko‘rib chiqish chog‘ida ishga qabul qilishni rad etishning qonuniyligini isbotlash vazifasi ish beruvchining zimmasiga yuklatiladi.
 
+> Izoh (qonun matni emas): Noqonuniy rad etilgan odam shikoyat qiladi, ish va zararini talab qiladi. Eslab qolish: 119 — rad etish, 120 — oqibati.
+
 ## 121-modda. Qarindoshlarning davlat tashkilotida birga xizmat qilishini cheklash
 
 O‘zaro yaqin qarindosh yoki quda tomondan qarindosh bo‘lgan shaxslarning (ota-ona, aka-ukalar, opa-singillar, o‘g‘illar, qizlar, er-xotin, shuningdek er-xotinning ota-onasi, aka-ukalari, opa-singillari va farzandlari) aynan bitta davlat tashkilotida birga xizmat qilishi, agar ularning birga xizmat qilishi ulardan birining ikkinchisiga bevosita bo‘ysunishiga yoki uning nazorati ostida bo‘lishiga bog‘liq bo‘lsa **taqiqlanadi**. Ushbu qoidadan istisnolar O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanishi mumkin.
+
+> Izoh (qonun matni emas): Davlat tashkilotida yaqin qarindoshlar birining boshqasiga bo‘ysunishi yoki nazoratida ishlashi cheklanadi. Eslab qolish: 121 — qarindoshlar.
 
 ## 122-modda. Ishga qabul qilish bosqichlari
 
@@ -94,6 +102,8 @@ ishga qabul qilish chog‘idagi tanishtirish tartib-taomilini;
 mehnat shartnomasi shartlari bo‘yicha taraflarning kelishuvga erishishini hamda shartnomani xodim va ish beruvchi tomonidan imzolashni;
 
 ish beruvchi tomonidan xodimni ishga qabul qilish to‘g‘risida buyruq qabul qilishni hamda ishga qabul qilish haqidagi ma’lumotlarni xodimning mehnat daftarchasiga va “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat kompleksiga kiritishni.
+
+> Izoh (qonun matni emas): Bosqichlar: tanishtirish, kelishib shartnoma imzolash, buyruq chiqarish. Eslab qolish: Tanishdi → imzoladi → buyruq.
 
 ## 123-modda. Ishga qabul qilish chog‘idagi tanishtirish tartib-taomili
 
@@ -121,6 +131,8 @@ ishga qabul qilish chog‘ida o‘tkaziladigan tanlovda ishtirok etishi **shart*
 
 Ish beruvchi tanlov o‘tkaziladigan sana haqida tegishli ishga (lavozimga) kirayotgan shaxsga kamida **bir hafta** oldin xabar qiladi.
 
+> Izoh (qonun matni emas): Shartnomadan oldin ish beruvchi ish sharoiti, haqi va ichki qoidalar bilan tanishtiradi. Eslab qolish: 123 — avval tanishtir.
+
 ## 124-modda. Ishga qabul qilish chog‘ida talab etiladigan hujjatlar
 
 Ishga qabul qilish chog‘ida ishga kirayotgan shaxs quyidagi hujjatlarni taqdim etadi:
@@ -144,6 +156,8 @@ birinchi marta ishga kirgan, **besh kundan** ortiq ishlagan shaxslarga va qonunc
 ilgari jamg‘arib boriladigan pensiya tizimida hisobda turmagan xodimlarni bunday hisobga qo‘yish uchun choralar ko‘rishi **shart**.
 
 Ishga qabul qilish chog‘ida ishga kirayotgan shaxsdan ushbu Kodeksda, shuningdek boshqa qonunchilik hujjatlarida nazarda tutilmagan hujjatlarni talab qilish **taqiqlanadi**.
+
+> Izoh (qonun matni emas): Hujjatlar: pasport yoki ID-karta (16 yoshgacha tug‘ilganlik guvohnomasi), mehnat daftarchasi, ma’lumot haqidagi hujjat va boshqalar. Eslab qolish: 124 — hujjatlar.
 
 ## 125-modda. Mehnat daftarchasi
 
@@ -171,9 +185,13 @@ ishlash davrida — ushbu ariza berilgan kundan e’tiboran **uch ish kunidan** 
 
 mehnat shartnomasini bekor qilishda — shartnoma bekor qilingan kunda.
 
+> Izoh (qonun matni emas): Mehnat daftarchasi (qog‘oz yoki elektron) mehnat stajini tasdiqlaydi. Eslab qolish: 125 — staj hujjati.
+
 ## 126-modda. Mehnat shartnomasi shartlari bo‘yicha taraflarning kelishuvga erishishi va shartnomaning imzolanishi
 
 Agar taraflar mehnat shartnomasining barcha majburiy va qo‘shimcha shartlari bo‘yicha kelishuvga erishgan hamda mehnat shartnomasini imzolagan bo‘lsa, ushbu shartnoma tuzilgan **deb hisoblanadi**. Mehnat shartnomasining shakli, shuningdek uning kuchga kirish sanasi hamda ishning boshlanish sanasi ushbu Kodeksning 106 va 108-moddalariga muvofiq belgilanadi.
+
+> Izoh (qonun matni emas): Hamma shart kelishilib, imzo qo‘yilsa, shartnoma tuzilgan hisoblanadi. Eslab qolish: Kelishdi + imzoladi.
 
 ## 127-modda. Ish beruvchi tomonidan xodimni ishga qabul qilish to‘g‘risida buyruq chiqarishi hamda ishga qabul qilish haqidagi ma’lumotlarni xodimning mehnat daftarchasiga va “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat kompleksiga kiritish
 
@@ -187,6 +205,8 @@ Ish beruvchining ishga qabul qilish to‘g‘risidagi buyrug‘ining mazmuni xod
 
 Ish beruvchi ishga qabul qilish to‘g‘risidagi buyruq asosida xodimning mehnat daftarchasiga ishga qabul qilish to‘g‘risidagi yozuvni qayd etadi, xodim ushbu yozuv bilan **uch kun** ichida tanishtirilishi kerak. Ish beruvchi buyruq asosida ishga qabul qilish haqidagi ma’lumotlarni “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat kompleksiga ham kiritadi.
 
+> Izoh (qonun matni emas): Qabul buyruq bilan rasmiylashtiriladi, xodimga 3 kun ichida imzo qo‘ydirib e’lon qilinadi. Eslab qolish: 127 — buyruq, 3 kun.
+
 ## 128-modda. Xodimni haqiqatda ishga qo‘yish
 
 Ishga qabul qilish **huquqiga ega** bo‘lgan mansabdor shaxs tomonidan yoxud uning ruxsati bilan xodimni haqiqatda ishga qo‘yish, ishga qabul qilish lozim darajada rasmiylashtirilganligidan yoki rasmiylashtirilmaganligidan qat’i nazar, mehnat shartnomasini ish boshlangan kundan e’tiboran tuzish **deb hisoblanadi**.
@@ -197,20 +217,22 @@ Haqiqatda ishga qo‘yilganda ish beruvchi ish boshlangan kundan e’tiboran **u
 
 Agar jismoniy shaxs ish beruvchi bunga vakolat bermagan xodim tomonidan haqiqatda ishga qo‘yilgan bo‘lsa hamda ish beruvchi yoki uning vakolatli vakili haqiqatda ishga qabul qilingan shaxs va ushbu ish beruvchi o‘rtasida yuzaga kelgan munosabatlarni yakka tartibdagi mehnatga oid munosabatlar deb tan olishni (haqiqatda ishga qo‘yilgan shaxs bilan mehnat shartnomasini tuzishni, ishga qabul qilish to‘g‘risida buyruq chiqarishni) rad etayotgan bo‘lsa, manfaatlarini ko‘zlab ish bajarilgan ish beruvchi bunday jismoniy shaxsga u haqiqatda ishlagan vaqt (bajargan ishi) uchun tegishli murakkablikdagi (malakadagi) ishni bajarganlik uchun belgilangan tarif stavkasidan (maoshdan) kelib chiqib haq to‘lashi **shart**.
 
+> Izoh (qonun matni emas): Mansabdor ruxsati bilan haqiqatda ish boshlagan odam, hujjat bo‘lmasa ham, ishga olingan hisoblanadi. Eslab qolish: Ishladi — demak olingan.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 116 | Bir necha kasbda (lavozimda) ishlash, xizmat ko‘rsatish doirasini kengaytirish, ish hajmini ko‘paytirish, vaqtincha yo‘q bo‘lgan xodimning majburiyatlarini mehnat shartnomasida belgilangan ishdan ozod etilmagan holda bajarish |  |
-| 117 | Ish bilan bog‘liq hujjatlarni va ularning ko‘chirma nusxalarini berish |  |
-| 118 | Yosh: umumiy 16, o‘quvchiga yengil ish 15 dan yozma rozilik bilan | 16, istisno 15 |
-| 119 | Ishga olishni noqonuniy rad etish mumkin emas | 119 — sababini ayt |
-| 120 | Ishga qabul qilishni qonunga xilof ravishda rad etishning huquqiy oqibatlari |  |
-| 121 | Qarindoshlarning davlat tashkilotida birga xizmat qilishini cheklash |  |
-| 122 | Ishga qabul qilish bosqichlari |  |
-| 123 | Ishga qabul qilish chog‘idagi tanishtirish tartib-taomili |  |
-| 124 | Ishga qabul qilish chog‘ida talab etiladigan hujjatlar |  |
-| 125 | Mehnat daftarchasi |  |
-| 126 | Mehnat shartnomasi shartlari bo‘yicha taraflarning kelishuvga erishishi va shartnomaning imzolanishi |  |
-| 127 | Ish beruvchi tomonidan xodimni ishga qabul qilish to‘g‘risida buyruq chiqarishi hamda ishga qabul qilish haqidagi ma’lumotlarni xodimning mehnat daftarchasiga va “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat kompleksiga kiritish |  |
-| 128 | Xodimni haqiqatda ishga qo‘yish |  |
+| 116 | Bir necha kasbda (lavozimda) ishlash, xizmat ko‘rsatish doirasini kengaytirish, ish hajmini ko‘paytirish, vaqtincha yo‘q bo‘lgan xodimning majburiyatlarini mehnat shartnomasida belgilangan ishdan ozod etilmagan holda bajarish | Qo‘shimcha ish = rozilik + haq |
+| 117 | Ish bilan bog‘liq hujjatlarni va ularning ko‘chirma nusxalarini berish | 117 — 3 ish kuni |
+| 118 | Ishga qabul qilishga yo‘l qo‘yiladigan yosh | 16, istisno 15 |
+| 119 | Ishga qabul qilishni qonunga xilof ravishda rad etishga yo‘l qo‘yilmasligi | 119 — sababini ayt |
+| 120 | Ishga qabul qilishni qonunga xilof ravishda rad etishning huquqiy oqibatlari | 119 — rad etish, 120 — oqibati |
+| 121 | Qarindoshlarning davlat tashkilotida birga xizmat qilishini cheklash | 121 — qarindoshlar |
+| 122 | Ishga qabul qilish bosqichlari | Tanishdi → imzoladi → buyruq |
+| 123 | Ishga qabul qilish chog‘idagi tanishtirish tartib-taomili | 123 — avval tanishtir |
+| 124 | Ishga qabul qilish chog‘ida talab etiladigan hujjatlar | 124 — hujjatlar |
+| 125 | Mehnat daftarchasi | 125 — staj hujjati |
+| 126 | Mehnat shartnomasi shartlari bo‘yicha taraflarning kelishuvga erishishi va shartnomaning imzolanishi | Kelishdi + imzoladi |
+| 127 | Ish beruvchi tomonidan xodimni ishga qabul qilish to‘g‘risida buyruq chiqarishi hamda ishga qabul qilish haqidagi ma’lumotlarni xodimning mehnat daftarchasiga va “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat kompleksiga kiritish | 127 — buyruq, 3 kun |
+| 128 | Xodimni haqiqatda ishga qo‘yish | Ishladi — demak olingan |

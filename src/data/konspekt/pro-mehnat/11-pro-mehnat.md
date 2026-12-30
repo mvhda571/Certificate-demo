@@ -35,6 +35,8 @@ jamoa kelishuvlariga va jamoa shartnomasiga muvofiq qo‘shimcha kafolatlar beri
 
 Ish beruvchining zimmasida bandlik va ishga joylashtirish sohasida qonunchilikka muvofiq boshqa majburiyatlar ham bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Ish beruvchi ishdan bo‘shatish haqida axborot beradi va ish bilan ta’minlash majburiyatlarini bajaradi. Eslab qolish: 97 — ish beruvchi majburiyati.
+
 ## 98-modda. Xodimlarni ommaviy ravishda ishdan bo‘shatish chog‘idagi kafolatlar
 
 Ommaviy ravishda ishdan bo‘shatish mezonlari texnologiyaning, ishlab chiqarish va mehnatni tashkil etishning o‘zgarishi, ishlar (mahsulot, xizmatlar) hajmining qisqarishi bilan bog‘liq bo‘lgan tashkilot xodimlarining soni yoki shtati o‘zgarganligi sababli yoki tashkilot (uning alohida bo‘linmasi) tugatilganligi munosabati bilan o‘zi bilan tuzilgan mehnat shartnomasi bekor qilinishi nazarda tutilayotgan xodimlar sonining ko‘rsatkichlaridan iboratdir.
@@ -55,11 +57,15 @@ Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi, xalq deputatlari viloyatl
 
 Ish beruvchi xodimlarni kelgusida ommaviy ravishda ishdan bo‘shatish to‘g‘risidagi axborotni ushbu Kodeksning 166-moddasida nazarda tutilgan tartibda va muddatlarda mehnat organining hamda hududiy yoki tarmoq kasaba uyushmalari birlashmalarining e’tiboriga yetkazishi **shart**. Mehnat organlari mazkur axborotni olgach, ishdan bo‘shatilayotgan xodimlarni qonunchilikda nazarda tutilgan tartibda ishga joylashtirish choralarini ko‘rishi **shart**.
 
+> Izoh (qonun matni emas): Ommaviy bo‘shatishda qo‘shimcha kafolatlar bor. Mezon bo‘shatilganlar soni va muddatiga bog‘liq. Eslab qolish: 98 — ommaviy bo‘shatish.
+
 ## 99-modda. Ish o‘rinlarining belgilangan eng kam soni hisobiga ishga joylashtirish
 
 Ish beruvchi malaka talablari hisobga olingan holda zaxiraga qo‘yilgan ish o‘rinlariga ishga joylashtirish uchun qonunchilikda belgilangan tartibda mahalliy mehnat organlari va boshqa vakolatli organlar tomonidan yuboriladigan aholining ijtimoiy ehtiyojmand toifalaridan bo‘lgan shaxslarni ishga qabul qilishi **shart**.
 
 Ish o‘rinlarining belgilangan eng kam soni hisobiga ishga yuborish tartibi qonunchilikda belgilanadi.
+
+> Izoh (qonun matni emas): Ish beruvchi ajratilgan ish o‘rinlariga mehnat organi yuborgan ehtiyojmandlarni oladi. Eslab qolish: 99 — zaxira ish o‘rni.
 
 ## 100-modda. Mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda o‘rtacha oylik ish haqini ishga joylashtirish davrida saqlab qolish kafolatlari
 
@@ -93,11 +99,15 @@ Ish beruvchi to‘lovga qobiliyatsiz deb topilgan taqdirda, u bilan mehnatga oid
 
 Tugatilayotgan tashkilotlarda mablag‘lar mavjud bo‘lmagan taqdirda, ushbu moddaning birinchi qismida ko‘rsatilgan xodimlarga kompensatsiyalarni to‘lash O‘zbekiston Respublikasi Bandlikka ko‘maklashish davlat jamg‘armasining mablag‘lari hisobidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Alohida asoslar bilan bo‘shatilgan xodimga ish qidirayotganda o‘rtacha ish haqi ko‘pi bilan 2 oy, ayrim hollarda uchinchi oy ham saqlanadi. Eslab qolish: 100 — 2 oy.
+
 ## 101-modda. Taklif etilgan shaxslarga ishga joylashtirish sohasidagi qo‘shimcha kafolatlar
 
 Basharti ish beruvchi ishga joylashtirish to‘g‘risidagi taklif bilan jismoniy shaxsga taklifnoma yuborgan bo‘lsa, ish beruvchi taklifnomaning amal qilish muddati davomida, agar taklifnomada muddat shartlashilmagan bo‘lsa, taklifnoma yuborilgan kundan e’tiboran **bir oy** ichida ushbu shaxsni ishga qabul qilishni rad etishga **haqli emas**. Taklifnoma deganda ish beruvchining ushbu jismoniy shaxs bilan mehnat shartnomasini tuzish uchun to‘g‘ridan-to‘g‘ri, aniq ifodalangan rozilik bildirishi tushuniladi. Taklifnoma ish beruvchining tegishli vakolatli mansabdor shaxsi tomonidan yozma yoki elektron shaklda yuborilishi mumkin.
 
 Ushbu modda birinchi qismining qoidalari xodim qonunchilikda nazarda tutilgan barcha zarur tartib-taomillardan o‘tgan taqdirda chet el fuqarolariga va fuqaroligi bo‘lmagan shaxslarga nisbatan tatbiq etiladi.
+
+> Izoh (qonun matni emas): Taklifnoma yuborgan ish beruvchi uning muddatida, muddat yozilmagan bo‘lsa 1 oy ichida, ishga olishni rad eta olmaydi. Eslab qolish: 101 — taklifnoma, 1 oy.
 
 ## 102-modda. Ish beruvchi alohida asoslar bo‘yicha mehnat shartnomasini bekor qilgan xodimlarni qayta ishga qabul qilish tartibi
 
@@ -115,13 +125,15 @@ Xodimlarga ushbu moddaning birinchi, ikkinchi va uchinchi qismlarida ko‘rsatil
 
 Ish beruvchi ushbu Kodeks 161-moddasi ikkinchi qismining 2-bandiga ko‘ra ilgari o‘zi bilan mehnat shartnomasi bekor qilingan xodimlarni, basharti xodim bilan tuzilgan mehnat shartnomasi bekor qilingan kundan e’tiboran **olti oy** ichida tashkilotda xodim ilgari egallagan o‘sha mutaxassislik va malaka bo‘yicha bo‘sh (vakant) ish o‘rinlari paydo bo‘lgan bo‘lsa, ishga qabul qilishi **shart**.
 
+> Izoh (qonun matni emas): Saylangan lavozimi tugagan xodimga avvalgi yoki teng ish beriladi. Eslab qolish: 102 — qaytib olish.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 97 | Ish beruvchining bandlik va ishga joylashtirish sohasidagi majburiyatlari |
-| 98 | Xodimlarni ommaviy ravishda ishdan bo‘shatish chog‘idagi kafolatlar |
-| 99 | Ish o‘rinlarining belgilangan eng kam soni hisobiga ishga joylashtirish |
-| 100 | Mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda o‘rtacha oylik ish haqini ishga joylashtirish davrida saqlab qolish kafolatlari |
-| 101 | Taklif etilgan shaxslarga ishga joylashtirish sohasidagi qo‘shimcha kafolatlar |
-| 102 | Ish beruvchi alohida asoslar bo‘yicha mehnat shartnomasini bekor qilgan xodimlarni qayta ishga qabul qilish tartibi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 97 | Ish beruvchining bandlik va ishga joylashtirish sohasidagi majburiyatlari | 97 — ish beruvchi majburiyati |
+| 98 | Xodimlarni ommaviy ravishda ishdan bo‘shatish chog‘idagi kafolatlar | 98 — ommaviy bo‘shatish |
+| 99 | Ish o‘rinlarining belgilangan eng kam soni hisobiga ishga joylashtirish | 99 — zaxira ish o‘rni |
+| 100 | Mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda o‘rtacha oylik ish haqini ishga joylashtirish davrida saqlab qolish kafolatlari | 100 — 2 oy |
+| 101 | Taklif etilgan shaxslarga ishga joylashtirish sohasidagi qo‘shimcha kafolatlar | 101 — taklifnoma, 1 oy |
+| 102 | Ish beruvchi alohida asoslar bo‘yicha mehnat shartnomasini bekor qilgan xodimlarni qayta ishga qabul qilish tartibi | 102 — qaytib olish |

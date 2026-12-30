@@ -19,6 +19,8 @@ Ushbu moddaning birinchi qismida belgilangan muddat uzrli sabablarga ko‘ra o�
 
 Yakka tartibdagi mehnat nizolarini ko‘rib chiqish yuzasidan murojaat etish muddatining o‘tishi yakka tartibdagi mehnat nizosini mediatsiya tartibida ko‘rib chiqish davrida to‘xtatib turiladi.
 
+> Izoh (qonun matni emas): Komissiyaga huquq buzilganini bilgan kundan 6 oy ichida murojaat qilinadi. Eslab qolish: 554 — 6 oy.
+
 ## 555-modda. Mehnat nizolari bo‘yicha komissiyaning qarori
 
 Mehnat nizolari bo‘yicha komissiya kasaba uyushmasi qo‘mitasi va ish beruvchi vakillarining kelishuviga ko‘ra qaror qabul qiladi.
@@ -43,17 +45,23 @@ Mehnat nizolari bo‘yicha komissiyaning qarori komissiya majlisining raisi va k
 
 Mehnat nizosi bo‘yicha komissiya qarorining ko‘chirma nusxasi xodimga, ish beruvchiga va kasaba uyushmasi qo‘mitasiga qaror qabul qilingan kundan e’tiboran **uch kunlik** muddat ichida topshiriladi (yuboriladi).
 
+> Izoh (qonun matni emas): Qaror taraflar vakillari kelishuvi bilan qabul qilinadi va asoslantiriladi. Eslab qolish: 555 — kelishib.
+
 ## 556-modda. Yakka tartibdagi mehnat nizosini ko‘rib chiqishni sudga o‘tkazish va mehnat nizolari bo‘yicha komissiya qarori ustidan shikoyat qilish
 
 Agar mehnat nizolari bo‘yicha komissiya **o‘n kunlik** muddat ichida yakka tartibdagi mehnat nizosini ko‘rib chiqmasa yoki hal etmasa, manfaatdor xodim yoki uning vakili sudga murojaat qilishga **haqli**.
 
 Mehnat nizolari bo‘yicha komissiyaning qarori ustidan manfaatdor xodim yoki ish beruvchi komissiya qarorining ko‘chirma nusxasi o‘ziga topshirilgan kundan e’tiboran **o‘n kunlik** muddatda sudga shikoyat qilishi mumkin. Ushbu muddat o‘tkazib yuborilganligi arizani qabul qilishni rad etish uchun asos bo‘la olmaydi. Sud o‘tkazib yuborilgan muddatni uzrli deb topib, bu muddatni tiklashi va yakka tartibdagi mehnat nizosini mohiyatiga ko‘ra ko‘rib chiqishi mumkin.
 
+> Izoh (qonun matni emas): Komissiya 10 kunda hal qilmasa yoki qarori yoqmasa (10 kun ichida), sudga boriladi. Eslab qolish: 556 — sudga o‘tish.
+
 ## 557-modda. Mehnat nizolari bo‘yicha komissiyaning a’zolari uchun kafolatlar
 
 Mehnat nizolari bo‘yicha komissiyaning a’zolari bo‘lgan xodimlarga nisbatan ular o‘z vakolatlarini amalga oshirayotgan davrda tarif stavkasini (maoshni) pasaytirishga va ish beruvchining tashabbusiga ko‘ra mehnat shartnomasini bekor qilishga **yo‘l qo‘yilmaydi**, bundan ushbu Kodeks 161-moddasi ikkinchi qismining 1-bandida nazarda tutilgan hollar mustasno.
 
 Yakka tartibdagi mehnat nizosini bevosita ko‘rib chiqish va ishni ko‘rib chiqishga tayyorlash davrida mehnat nizolari bo‘yicha komissiyaning a’zolari bo‘lgan xodimlar o‘rtacha ish haqi saqlangan holda mehnat majburiyatlarini bajarishdan ozod etiladi.
+
+> Izoh (qonun matni emas): Komissiya a’zosi bo‘lgan xodimning haqini kamaytirish yoki asossiz bo‘shatish cheklangan. Eslab qolish: 557 — a’zo himoyasi.
 
 ## 558-modda. Bevosita sudda ko‘rib chiqilishi lozim bo‘lgan yakka tartibdagi mehnat nizolari
 
@@ -81,6 +89,8 @@ Yakka tartibdagi mehnat nizolari, ushbu moddaning birinchi qismida sanab o‘til
 
 Xodimning arizasini ko‘rib chiqishni yakka tartibdagi nizo mehnat nizolari bo‘yicha komissiyada ko‘rib chiqilmaganligiga asoslangan holda rad etishga **yo‘l qo‘yilmaydi**.
 
+> Izoh (qonun matni emas): Bevosita sudda: komissiya yo‘q bo‘lsa, ishga tiklash, ishga olmaslik va boshqa nizolar. Eslab qolish: 558 — to‘g‘ri sudga.
+
 ## 559-modda. Yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga murojaat qilish huquqi
 
 Quyidagilar yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga murojaat qilish **huquqiga ega**:
@@ -94,6 +104,8 @@ Quyidagilar yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga m
 4) qonunchilikda belgilangan tartibda adliya organlari;
 
 5) prokuror.
+
+> Izoh (qonun matni emas): Sudga xodim, kasaba uyushmasi, ish beruvchi, prokuror va boshqalar murojaat qiladi. Eslab qolish: 559 — kim boradi.
 
 ## 560-modda. Yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga murojaat qilish muddatlari
 
@@ -109,6 +121,8 @@ Xodimning hayotiga va sog‘lig‘iga yetkazilgan ziyonning o‘rnini qoplash to
 
 Yakka tartibdagi mehnat nizolarini ko‘rib chiqish bo‘yicha sudga murojaat etish muddatining o‘tishi yakka tartibdagi mehnat nizosini mediatsiya tartibida ko‘rib chiqish davrida to‘xtatib turiladi.
 
+> Izoh (qonun matni emas): Sud muddati: ishga tiklash — buyruq nusxasi berilgandan 3 oy, zarar undirish — 1 yil, boshqa nizo — 6 oy. Eslab qolish: 3 oy – 1 yil – 6 oy.
+
 ## 561-modda. Mehnat shartnomasini bekor qilish to‘g‘risidagi va boshqa ishga o‘tkazish haqidagi nizolar bo‘yicha qarorlar qabul qilish
 
 Mehnat shartnomasi qonuniy asossiz bekor qilingan, g‘ayriqonuniy ravishda boshqa ishga o‘tkazilgan, mehnat shartlari o‘zgartirilgan yoxud ishdan chetlashtirilgan hollarda yakka tartibdagi mehnat nizosini ko‘rib chiquvchi organ xodimni avvalgi ishiga tiklaydi, shuningdek avvalgi mehnat shartlarini tiklaydi.
@@ -121,13 +135,19 @@ G‘ayriqonuniy ravishda hukm qilinganligi munosabati bilan mehnat shartnomasi b
 
 Tashkilot (uning alohida bo‘linmasi) tugatilgan hollarda yoki ishga (lavozimga) tiklashga monelik qiladigan, qonunda nazarda tutilgan o‘zga asoslar mavjud bo‘lgan taqdirda, boshqa teng ish berish mahalliy mehnat organlari tomonidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Noqonuniy bo‘shatilgan yoki o‘tkazilgan xodim avvalgi ishiga tiklanadi, majburiy progul haqi to‘lanadi. Eslab qolish: 561 — tiklash.
+
 ## 562-modda. Xodimlarni sud xarajatlaridan ozod qilish
 
 Xodimlar yakka tartibdagi mehnat munosabatlaridan kelib chiqadigan talablar bo‘yicha sudga murojaat etganda sud xarajatlaridan ozod qilinadi.
 
+> Izoh (qonun matni emas): Xodim mehnat nizosi bo‘yicha sudga borsa, sud xarajatini to‘lamaydi. Eslab qolish: 562 — xodimga bepul.
+
 ## 563-modda. Da’vo miqdoriga va uni ta’minlashga doir cheklovlarning mavjud emasligi
 
 Yakka tartibdagi mehnat nizolari bo‘yicha da’vo miqdoriga va da’voni ta’minlashga doir hech qanday cheklovlar belgilanishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Da’vo miqdori cheklanmaydi. Eslab qolish: 563 — chegara yo‘q.
 
 ## 564-modda. Mehnat shartnomasini g‘ayriqonuniy ravishda bekor qilishda, ishdan g‘ayriqonuniy ravishda chetlashtirishda yoki xodimni g‘ayriqonuniy ravishda boshqa ishga o‘tkazishda aybdor bo‘lgan mansabdor shaxsning zimmasiga moddiy javobgarlikni yuklash
 
@@ -135,9 +155,13 @@ O‘zi bilan tuzilgan mehnat shartnomasi g‘ayriqonuniy ravishda bekor qilingan
 
 Moddiy zararning o‘rnini qoplash miqdori mansabdor shaxsning **uch oylik** maoshidan ortiq bo‘lmasligi kerak.
 
+> Izoh (qonun matni emas): Noqonuniy bo‘shatgan mansabdor tashkilot zararini qoplaydi, lekin 3 oylik maoshidan oshmaydi. Eslab qolish: 564 — rahbar to‘laydi, 3 oylik.
+
 ## 565-modda. Ma’naviy ziyonni kompensatsiya qilish
 
 Xodimning mehnat huquqlari buzilishi unga ma’naviy va (yoki) jismoniy azob-uqubatlar yetkazishga sabab bo‘lgan hollarda, sud ish beruvchi tomonidan xodimga yetkazilgan ma’naviy ziyonni kompensatsiya qilish to‘g‘risida xodimning talabiga ko‘ra qaror chiqarishga **haqli**. Ma’naviy ziyonning miqdori sud tomonidan belgilanadi.
+
+> Izoh (qonun matni emas): Xodimning ma’naviy azobi uchun sud kompensatsiya undiradi. Eslab qolish: 565 — ma’naviy zarar.
 
 ## 566-modda. Mehnat nizolari bo‘yicha komissiya qarorining ijro etilishi
 
@@ -165,20 +189,22 @@ Mehnat nizolari bo‘yicha komissiya tomonidan berilgan hamda olingan kunidan e�
 
 Mehnat nizolari bo‘yicha komissiya ushbu moddaning beshinchi va yettinchi qismlarida belgilangan muddatlarni xodim uzrli sabablarga ko‘ra o‘tkazib yuborgan deb topsa, komissiya bu muddatlarni tiklaydi.
 
+> Izoh (qonun matni emas): Komissiya qarori shikoyat uchun berilgan 10 kundan keyin 3 kunda bajariladi. Bajarilmasa, xodim guvohnoma bilan ijrochiga boradi. Eslab qolish: 10 + 3.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 554 | Mehnat nizolari bo‘yicha komissiyaga murojaat qilish muddati |
-| 555 | Mehnat nizolari bo‘yicha komissiyaning qarori |
-| 556 | Yakka tartibdagi mehnat nizosini ko‘rib chiqishni sudga o‘tkazish va mehnat nizolari bo‘yicha komissiya qarori ustidan shikoyat qilish |
-| 557 | Mehnat nizolari bo‘yicha komissiyaning a’zolari uchun kafolatlar |
-| 558 | Bevosita sudda ko‘rib chiqilishi lozim bo‘lgan yakka tartibdagi mehnat nizolari |
-| 559 | Yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga murojaat qilish huquqi |
-| 560 | Yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga murojaat qilish muddatlari |
-| 561 | Mehnat shartnomasini bekor qilish to‘g‘risidagi va boshqa ishga o‘tkazish haqidagi nizolar bo‘yicha qarorlar qabul qilish |
-| 562 | Xodimlarni sud xarajatlaridan ozod qilish |
-| 563 | Da’vo miqdoriga va uni ta’minlashga doir cheklovlarning mavjud emasligi |
-| 564 | Mehnat shartnomasini g‘ayriqonuniy ravishda bekor qilishda, ishdan g‘ayriqonuniy ravishda chetlashtirishda yoki xodimni g‘ayriqonuniy ravishda boshqa ishga o‘tkazishda aybdor bo‘lgan mansabdor shaxsning zimmasiga moddiy javobgarlikni yuklash |
-| 565 | Ma’naviy ziyonni kompensatsiya qilish |
-| 566 | Mehnat nizolari bo‘yicha komissiya qarorining ijro etilishi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 554 | Mehnat nizolari bo‘yicha komissiyaga murojaat qilish muddati | 554 — 6 oy |
+| 555 | Mehnat nizolari bo‘yicha komissiyaning qarori | 555 — kelishib |
+| 556 | Yakka tartibdagi mehnat nizosini ko‘rib chiqishni sudga o‘tkazish va mehnat nizolari bo‘yicha komissiya qarori ustidan shikoyat qilish | 556 — sudga o‘tish |
+| 557 | Mehnat nizolari bo‘yicha komissiyaning a’zolari uchun kafolatlar | 557 — a’zo himoyasi |
+| 558 | Bevosita sudda ko‘rib chiqilishi lozim bo‘lgan yakka tartibdagi mehnat nizolari | 558 — to‘g‘ri sudga |
+| 559 | Yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga murojaat qilish huquqi | 559 — kim boradi |
+| 560 | Yakka tartibdagi mehnat nizosining ko‘rib chiqilishi uchun sudga murojaat qilish muddatlari | 3 oy – 1 yil – 6 oy |
+| 561 | Mehnat shartnomasini bekor qilish to‘g‘risidagi va boshqa ishga o‘tkazish haqidagi nizolar bo‘yicha qarorlar qabul qilish | 561 — tiklash |
+| 562 | Xodimlarni sud xarajatlaridan ozod qilish | 562 — xodimga bepul |
+| 563 | Da’vo miqdoriga va uni ta’minlashga doir cheklovlarning mavjud emasligi | 563 — chegara yo‘q |
+| 564 | Mehnat shartnomasini g‘ayriqonuniy ravishda bekor qilishda, ishdan g‘ayriqonuniy ravishda chetlashtirishda yoki xodimni g‘ayriqonuniy ravishda boshqa ishga o‘tkazishda aybdor bo‘lgan mansabdor shaxsning zimmasiga moddiy javobgarlikni yuklash | 564 — rahbar to‘laydi, 3 oylik |
+| 565 | Ma’naviy ziyonni kompensatsiya qilish | 565 — ma’naviy zarar |
+| 566 | Mehnat nizolari bo‘yicha komissiya qarorining ijro etilishi | 10 + 3 |

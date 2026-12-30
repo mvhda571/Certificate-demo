@@ -41,6 +41,8 @@ Mehnat shartnomasini bekor qilish asoslari quyidagilardan iborat:
 
 Mehnat shartnomasi ushbu Kodeksda va boshqa qonunlarda nazarda tutilgan o‘zga asoslar bo‘yicha ham bekor qilinishi mumkin.
 
+> Izoh (qonun matni emas): Shartnomani bekor qilish — mehnat munosabatini qonundagi asos bilan tugatish. Eslab qolish: 155 — faqat qonundagi asos.
+
 ## 156-modda. Tashkilotning mulkdori almashganda, tashkilot qayta tashkil etilganda, uning idoraviy taalluqliligi (bo‘ysunuvi) o‘zgarganda mehnat shartnomasi amal qilishining davom etishi
 
 Tashkilotning mulkdori almashganda, xuddi shuningdek tashkilot qayta tashkil etilganda (qo‘shib yuborilganda, qo‘shib olinganda, bo‘linganda, ajratib chiqarilganda, o‘zgartirilganda) yakka tartibdagi mehnatga oid munosabatlar xodimning roziligi bilan davom ettiriladi.
@@ -53,13 +55,15 @@ Tashkilotning idoraviy taalluqliligi (bo‘ysunuvi) o‘zgarganligi yoki qayta t
 
 Xodim ushbu moddaning birinchi yoki to‘rtinchi qismida nazarda tutilgan hollarda ishni davom ettirishni rad etganda xodim bilan tuzilgan mehnat shartnomasi ushbu Kodeksning 173-moddasiga muvofiq tegishli ishdan bo‘shatish nafaqasi to‘langan holda bekor qilinadi.
 
+> Izoh (qonun matni emas): Mulkdor almashsa yoki tashkilot qayta tuzilsa, mehnat munosabati xodim roziligi bilan davom etadi. Eslab qolish: Egasi almashdi, ishing qoldi.
+
 ## 157-modda. Mehnat shartnomasini taraflarning kelishuviga ko‘ra bekor qilish
 
 Nomuayyan muddatga tuzilgan mehnat shartnomasi, shuningdek muddatli mehnat shartnomasi istalgan vaqtda taraflarning kelishuviga ko‘ra bekor qilinishi mumkin. Mehnat shartnomasi mazkur asos bo‘yicha bekor qilinadigan sana xodim va ish beruvchi o‘rtasidagi kelishuvga binoan belgilanadi.
 
 Mehnat shartnomasini taraflarning kelishuviga ko‘ra bekor qilish mehnat shartnomasiga doir qo‘shimcha kelishuv bilan yozma shaklda rasmiylashtiriladi, unda mehnat shartnomasi bekor qilinadigan sana, qo‘shimcha kelishuv tuzilgan sana va taraflarning rekvizitlari ko‘rsatilishi **shart**.
 
-> Izoh (qonun matni emas): Taraflar kelishuvi bilan bekor qilish. Eslab qolish: 157 birga, 160 xodim, 161 ish beruvchi.
+> Izoh (qonun matni emas): Shartnoma ikki tomon kelishuvi bilan istalgan vaqtda bekor qilinadi. Eslab qolish: 157 birga, 160 xodim, 161 ish beruvchi.
 
 ## 158-modda. Muddatli mehnat shartnomasini uning muddati tugashi munosabati bilan bekor qilish
 
@@ -68,6 +72,8 @@ Muddatli mehnat shartnomasi uning amal qilish muddati tugashi bilan bekor qilina
 Agar mehnat shartnomasining muddati tugaganidan keyin yakka tartibdagi mehnatga oid munosabatlar davom etsa va taraflardan birortasi ham ushbu moddaning birinchi qismida nazarda tutilgan tartibda **bir hafta** davomida ularning tugatilishini talab qilmagan bo‘lsa, shartnoma nomuayyan muddatga tuzilgan **deb hisoblanadi**.
 
 Ish joyi (lavozimi) saqlanayotgan xodimning yo‘q bo‘lgan vaqtiga tuzilgan mehnat shartnomasi ushbu xodim ishga qaytgan kundan e’tiboran bekor qilinadi.
+
+> Izoh (qonun matni emas): Muddatli shartnoma muddati tugashi bilan bekor bo‘ladi. Ish davom etsa va 1 hafta ichida hech kim tugatishni talab qilmasa, muddatsizga aylanadi. Eslab qolish: 158 — muddat tugadi.
 
 ## 159-modda. Muddatli mehnat shartnomasi muddatidan oldin bekor qilinganda neustoyka to‘lash
 
@@ -80,6 +86,8 @@ Muddatli mehnat shartnomasi muddatidan oldin bekor qilinganda xodim tomonidan to
 Agar mehnat shartnomasi ushbu Kodeks 160-moddasining sakkizinchi qismida nazarda tutilgan hollarda xodimning tashabbusiga ko‘ra muddatidan oldin bekor qilingan bo‘lsa, u neustoykani to‘lashdan ozod etiladi.
 
 Taraflardan biri neustoykani to‘lashni rad etgan taqdirda, uni undirish sud tartibida amalga oshiriladi.
+
+> Izoh (qonun matni emas): Muddatli shartnomani muddatidan oldin bekor qilgani uchun neustoyka kelishilishi mumkin. Eslab qolish: 159 — neustoyka.
 
 ## 160-modda. Mehnat shartnomasini xodimning tashabbusiga ko‘ra bekor qilish
 
@@ -115,7 +123,7 @@ Mehnat shartnomasini xodimning tashabbusiga ko‘ra bekor qilish to‘g‘risida
 
 Muddatli mehnat shartnomasi xodimning tashabbusiga ko‘ra muddatidan oldin bekor qilinganda ushbu Kodeksning 159-moddasida nazarda tutilgan tartibda xodim tomonidan neustoyka to‘lash belgilanishi mumkin.
 
-> Izoh (qonun matni emas): Xodim 14 kalendar kun oldin ogohlantiradi. Eslab qolish: 157 birga, 160 xodim, 161 ish beruvchi.
+> Izoh (qonun matni emas): Xodim 14 kalendar kun oldin yozma ogohlantirib, istalgan vaqtda ishdan bo‘shaydi. Eslab qolish: 160 — 14 kun.
 
 ## 161-modda. Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilish
 
@@ -143,7 +151,7 @@ Mehnat shartnomasini xodimning aybli harakatlari (harakatsizligi) uchun bekor qi
 
 Umumiy o‘rta maxsus, professional ta’lim tashkilotlarining, shuningdek davlat grantlari bo‘yicha ta’lim olgan oliy ta’lim tashkilotlarining tegishli ta’lim tashkilotini tamomlagan kundan e’tiboran **uch yil** ichida birinchi bor ishga kirgan bitiruvchilari bilan mehnat shartnomasi ushbu mehnat shartnomasi tuzilgan kundan e’tiboran **uch yillik** muddat o‘tguniga qadar ish beruvchining tashabbusiga ko‘ra bekor qilinganida ish beruvchi bu haqda mahalliy mehnat organiga yozma shaklda xabar qilishi kerak.
 
-> Izoh (qonun matni emas): Ish beruvchi faqat asos bilan bekor qiladi. Eslab qolish: 157 birga, 160 xodim, 161 ish beruvchi.
+> Izoh (qonun matni emas): Ish beruvchi faqat asos bilan bo‘shatadi: tashkilot tugatilishi, qisqartirish, malaka yetishmasligi, intizom buzilishi va boshqalar. Eslab qolish: 157 birga, 160 xodim, 161 ish beruvchi.
 
 ## 162-modda. Xodim bilan tuzilgan mehnat shartnomasini bekor qilishga olib kelishi mumkin bo‘lgan mehnat majburiyatlarining bir marta qo‘pol ravishda buzilishlari ro‘yxatini belgilash
 
@@ -156,6 +164,8 @@ ushbu Kodeksda nazarda tutilgan hollarda tashkilot mulkdori va rahbari o‘rtasi
 o‘ziga nisbatan intizom to‘g‘risidagi ustavlar va nizomlarning amal qilishi tatbiq etiladigan ayrim toifadagi xodimlarga nisbatan qo‘llaniladigan intizom to‘g‘risidagi ustavlar hamda nizomlar bilan belgilanadi.
 
 Xodim bilan tuzilgan mehnat shartnomasini bekor qilishga olib kelishi mumkin bo‘lgan mehnat majburiyatlarining **bir marta** qo‘pol ravishda buzilishlari ro‘yxatini belgilashda nojo‘ya xatti-harakatning og‘ir-yengilligidan hamda bunday nojo‘ya xatti-harakat keltirib chiqarishi mumkin bo‘lgan oqibatlardan kelib chiqish lozim.
+
+> Izoh (qonun matni emas): Bir marta qo‘pol buzganlik uchun bo‘shatiladigan holatlar ro‘yxati oldindan ichki qoidalar yoki qonunda belgilanadi. Eslab qolish: 162 — qo‘pol buzish.
 
 ## 163-modda. Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishni taqiqlash
 
@@ -177,6 +187,8 @@ Ushbu Kodeksning 147-moddasiga muvofiq xodim boshqa ish beruvchiga vaqtincha xiz
 
 Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilish uchun ushbu modda birinchi qismining 3 — 6-bandlarida nazarda tutilgan cheklovlar tashkilot (uning alohida bo‘linmasi) o‘z muassislarining (ishtirokchilarining) yoki ta’sis hujjatlari bilan bunga vakolat berilgan yuridik shaxs organining qaroriga binoan tugatilganligi munosabati bilan mehnat shartnomasi bekor qilinganda yoxud yakka tartibdagi tadbirkor tomonidan faoliyat tugatilganda qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Qonunda yo‘q asos bilan, kamsitib yoki xodim kasal va ta’tilda bo‘lganda bo‘shatish taqiqlanadi. Eslab qolish: Kasal va ta’tilda — tegma.
+
 ## 164-modda. Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishni kasaba uyushmasi qo‘mitasi bilan kelishib olish
 
 Agar jamoa kelishuvida yoki jamoa shartnomasida mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilish uchun kasaba uyushmasi qo‘mitasining oldindan roziligini olish nazarda tutilgan bo‘lsa, mehnat shartnomasini bunday roziliksiz bekor qilishga **yo‘l qo‘yilmaydi**.
@@ -192,6 +204,8 @@ tashkilot mulkdori o‘zgarganligi munosabati bilan ushbu Kodeks 489-moddasi bir
 Kasaba uyushmasi qo‘mitasi xodim bilan mehnat shartnomasini bekor qilishga roziligi masalasi bo‘yicha qabul qilingan qaror haqida mehnat shartnomasini bekor qilish **huquqiga ega** bo‘lgan mansabdor shaxsning yozma taqdimnomasi olingan kundan e’tiboran **o‘n kunlik** muddatda ish beruvchiga xabar qilishi kerak. Agar ko‘rsatilgan muddat tugaganidan keyin kasaba uyushmasi qo‘mitasi qabul qilingan qaror haqida xabar qilmasa, ish beruvchi xodim bilan tuzilgan mehnat shartnomasini ushbu Kodeksda belgilangan tartibda kasaba uyushmasi qo‘mitasining roziligisiz bekor qilishga **haqli**.
 
 Ish beruvchi kasaba uyushmasi qo‘mitasi tomonidan xodim bilan mehnat shartnomasini bekor qilishga rozilik berish to‘g‘risidagi qarori qabul qilingan kundan e’tiboran **bir oydan** kechiktirmay mehnat shartnomasini bekor qilishga **haqlidir**.
+
+> Izoh (qonun matni emas): Jamoa shartnomasida yozilgan bo‘lsa, bo‘shatish uchun kasaba qo‘mitasi roziligi kerak. Eslab qolish: 164 — kasaba roziligi.
 
 ## 165-modda. Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilish to‘g‘risida ogohlantirish
 
@@ -217,6 +231,8 @@ Xodimni ogohlantirish muddati ichida, bundan mehnatga oid munosabatlarni uning a
 
 Xodimni ogohlantirish muddatiga xodimning vaqtincha mehnatga qobiliyatsizlik davrlari, shuningdek uning davlat yoki jamoat majburiyatlarini bajargan vaqti kiritilmaydi, bundan mehnatga oid munosabatlarning tashkilot (uning alohida bo‘linmasi) tugatilganligi munosabati bilan tugatilishi mustasno.
 
+> Izoh (qonun matni emas): Ish beruvchi bo‘shatishdan oldin qonundagi muddatda yozma ogohlantirishi shart. Muddat asosga qarab farq qiladi. Eslab qolish: 160 — xodim, 165 — ish beruvchi ogohlantiradi.
+
 ## 166-modda. Ish beruvchining xodimlarni ishdan bo‘shatish to‘g‘risidagi axborotni taqdim etishi
 
 Ish beruvchi ushbu Kodeks 137-moddasining to‘rtinchi qismida, 146-moddasining beshinchi qismida, 161-moddasi ikkinchi qismining 1 va 2-bandlarida, 168-moddasi birinchi qismining 6-bandida nazarda tutilgan asoslar bo‘yicha qaysi xodim bilan mehnat shartnomasini bekor qilish niyatida bo‘lsa, o‘sha xodim ishdan bo‘shatiladigan xodimdir.
@@ -224,6 +240,8 @@ Ish beruvchi ushbu Kodeks 137-moddasining to‘rtinchi qismida, 146-moddasining 
 Ish beruvchi kasaba uyushmasi qo‘mitasiga yoxud kasaba uyushmalari tegishli birlashmasiga xodimlarning ehtimol tutilgan ishdan bo‘shatilishi to‘g‘risidagi axborotni o‘z vaqtida, kamida **ikki oy** oldin taqdim etadi va ishdan bo‘shatish oqibatlarini yumshatishga qaratilgan maslahatlashuvlar o‘tkazadi.
 
 Ish beruvchi har bir xodimning kelgusida ishdan bo‘shatilishi to‘g‘risidagi ma’lumotlarni uning kasbi, mutaxassisligi, malakasini va mehnatiga haq to‘lash miqdorini ko‘rsatgan holda **ikki oydan** kechiktirmay “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat majmuasiga kiritish orqali mahalliy mehnat organi e’tiboriga ham yetkazishi **shart**.
+
+> Izoh (qonun matni emas): Bo‘shatiladigan xodimlar haqida ish beruvchi mehnat organiga axborot beradi. Eslab qolish: 166 — axborot.
 
 ## 167-modda. Texnologiyaning, ishlab chiqarish va mehnatni tashkil etishning o‘zgarishiga, ishlar (mahsulot, xizmatlar) hajmining qisqarishiga bog‘liq bo‘lgan tashkilot (uning alohida bo‘linmasi), yakka tartibdagi tadbirkor xodimlarining soni (shtati) o‘zgarganligi munosabati bilan mehnat shartnomasi bekor qilinganda ishda qoldirishga doir imtiyozli huquq
 
@@ -253,20 +271,22 @@ Malaka va mehnat unumdorligi teng bo‘lgan taqdirda, hisobga olinadigan aksariy
 
 Jamoa shartnomasida mavjud bo‘lgan taqdirda xodimlarni ishda qoldirishda afzallik beriladigan boshqa holatlar ham nazarda tutilishi mumkin. Ushbu holatlar, agar xodimlar teng malakaga va mehnat unumdorligiga ega bo‘lsa hamda ushbu moddaning birinchi va ikkinchi qismlariga muvofiq ishda qoldirishda bir-birining oldida afzalliklarga ega bo‘lmasa, hisobga olinadi.
 
+> Izoh (qonun matni emas): Qisqartirishda malakasi va unumdorligi yuqori xodim ustun, teng bo‘lsa — oilasida qaramog‘i borlar va boshqalar. Eslab qolish: Avval malaka, keyin oila.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 155 | Mehnat shartnomasini bekor qilish tushunchasi va asoslari |  |
-| 156 | Tashkilotning mulkdori almashganda, tashkilot qayta tashkil etilganda, uning idoraviy taalluqliligi (bo‘ysunuvi) o‘zgarganda mehnat shartnomasi amal qilishining davom etishi |  |
-| 157 | Taraflar kelishuvi bilan bekor qilish | 157 birga, 160 xodim, 161 ish beruvchi |
-| 158 | Muddatli mehnat shartnomasini uning muddati tugashi munosabati bilan bekor qilish |  |
-| 159 | Muddatli mehnat shartnomasi muddatidan oldin bekor qilinganda neustoyka to‘lash |  |
-| 160 | Xodim 14 kalendar kun oldin ogohlantiradi | 157 birga, 160 xodim, 161 ish beruvchi |
-| 161 | Ish beruvchi faqat asos bilan bekor qiladi | 157 birga, 160 xodim, 161 ish beruvchi |
-| 162 | Xodim bilan tuzilgan mehnat shartnomasini bekor qilishga olib kelishi mumkin bo‘lgan mehnat majburiyatlarining bir marta qo‘pol ravishda buzilishlari ro‘yxatini belgilash |  |
-| 163 | Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishni taqiqlash |  |
-| 164 | Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishni kasaba uyushmasi qo‘mitasi bilan kelishib olish |  |
-| 165 | Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilish to‘g‘risida ogohlantirish |  |
-| 166 | Ish beruvchining xodimlarni ishdan bo‘shatish to‘g‘risidagi axborotni taqdim etishi |  |
-| 167 | Texnologiyaning, ishlab chiqarish va mehnatni tashkil etishning o‘zgarishiga, ishlar (mahsulot, xizmatlar) hajmining qisqarishiga bog‘liq bo‘lgan tashkilot (uning alohida bo‘linmasi), yakka tartibdagi tadbirkor xodimlarining soni (shtati) o‘zgarganligi munosabati bilan mehnat shartnomasi bekor qilinganda ishda qoldirishga doir imtiyozli huquq |  |
+| 155 | Mehnat shartnomasini bekor qilish tushunchasi va asoslari | 155 — faqat qonundagi asos |
+| 156 | Tashkilotning mulkdori almashganda, tashkilot qayta tashkil etilganda, uning idoraviy taalluqliligi (bo‘ysunuvi) o‘zgarganda mehnat shartnomasi amal qilishining davom etishi | Egasi almashdi, ishing qoldi |
+| 157 | Mehnat shartnomasini taraflarning kelishuviga ko‘ra bekor qilish | 157 birga, 160 xodim, 161 ish beruvchi |
+| 158 | Muddatli mehnat shartnomasini uning muddati tugashi munosabati bilan bekor qilish | 158 — muddat tugadi |
+| 159 | Muddatli mehnat shartnomasi muddatidan oldin bekor qilinganda neustoyka to‘lash | 159 — neustoyka |
+| 160 | Mehnat shartnomasini xodimning tashabbusiga ko‘ra bekor qilish | 160 — 14 kun |
+| 161 | Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilish | 157 birga, 160 xodim, 161 ish beruvchi |
+| 162 | Xodim bilan tuzilgan mehnat shartnomasini bekor qilishga olib kelishi mumkin bo‘lgan mehnat majburiyatlarining bir marta qo‘pol ravishda buzilishlari ro‘yxatini belgilash | 162 — qo‘pol buzish |
+| 163 | Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishni taqiqlash | Kasal va ta’tilda — tegma |
+| 164 | Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishni kasaba uyushmasi qo‘mitasi bilan kelishib olish | 164 — kasaba roziligi |
+| 165 | Mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilish to‘g‘risida ogohlantirish | 160 — xodim, 165 — ish beruvchi ogohlantiradi |
+| 166 | Ish beruvchining xodimlarni ishdan bo‘shatish to‘g‘risidagi axborotni taqdim etishi | 166 — axborot |
+| 167 | Texnologiyaning, ishlab chiqarish va mehnatni tashkil etishning o‘zgarishiga, ishlar (mahsulot, xizmatlar) hajmining qisqarishiga bog‘liq bo‘lgan tashkilot (uning alohida bo‘linmasi), yakka tartibdagi tadbirkor xodimlarining soni (shtati) o‘zgarganligi munosabati bilan mehnat shartnomasi bekor qilinganda ishda qoldirishga doir imtiyozli huquq | Avval malaka, keyin oila |

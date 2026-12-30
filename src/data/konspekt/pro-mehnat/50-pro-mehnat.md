@@ -19,6 +19,8 @@ Xodim o‘z huquqi buzilganligi haqida bilgan yoki bilishi kerak bo‘lgan paytd
 
 Xodim o‘zini o‘zi himoya qilishni to‘xtatish to‘g‘risida o‘z xohishiga ko‘ra istalgan paytda qaror qabul qilishga **haqli**.
 
+> Izoh (qonun matni emas): O‘zini himoya qilish — xodimning nazorat yoki nizo organiga murojaat qilmasdan ham huquqini o‘zi himoya qilishi. Eslab qolish: 530 — o‘zim himoya qilaman.
+
 ## 531-modda. O‘zini o‘zi himoya qilish shakllari
 
 O‘zini o‘zi himoya qilish maqsadida xodim o‘z hayotiga va sog‘lig‘iga bevosita tahdid soluvchi ishni bajarishni, shuningdek ish beruvchining talabiga ko‘ra quyidagilarni:
@@ -31,11 +33,15 @@ Ushbu moddaning birinchi qismida ko‘rsatilgan holatlar bartaraf etilmaguniga q
 
 Xodim ushbu Kodeksda yoki boshqa qonunlarda nazarda tutilgan o‘zga hollarda ham ishlarni yoki harakatlarni bajarishni o‘zini o‘zi himoya qilish maqsadida rad etish **huquqiga ega**.
 
+> Izoh (qonun matni emas): Shakli: xavfli, shartnomada yo‘q yoki qonunga xilof ishni bajarmaslik. Eslab qolish: 531 — “qilmayman”.
+
 ## 532-modda. Xodimlar o‘zini o‘zi himoya qilishiga ish beruvchining monelik qilmaslik majburiyati
 
 Ish beruvchi, ish beruvchining vakillari xodimlarning o‘zini o‘zi himoya qilishiga monelik qilish **huquqiga ega** emas.
 
 Xodimlarni qonunda yo‘l qo‘yiladigan o‘zini o‘zi himoya qilish usullaridan foydalanganlik uchun ta’qib etish **taqiqlanadi**.
+
+> Izoh (qonun matni emas): Ish beruvchi buning uchun xodimni ta’qib qila olmaydi. Eslab qolish: 532 — ta’qib yo‘q.
 
 ## 533-modda. O‘zini o‘zi himoya qilish huquqini suiiste’mol qilish
 
@@ -49,11 +55,13 @@ o‘zini o‘zi himoya qilishiga asos bo‘lgan holatlar bartaraf etilganidan ke
 
 O‘zini o‘zi himoya qilish huquqini suiiste’mol qilish xodimni intizomiy javobgarlikka tortish uchun asos bo‘lishi mumkin. O‘zini o‘zi himoya qilish huquqining suiiste’mol qilinishi ish beruvchiga haqiqatda to‘g‘ridan-to‘g‘ri zarar yetkazilishiga olib kelgan hollarda, ushbu Kodeksda nazarda tutilgan tartibda va miqdorlarda ushbu zararning o‘rnini qoplash majburiyati xodimning zimmasiga yuklatilishi mumkin.
 
+> Izoh (qonun matni emas): Asossiz ishni rad etish — bu huquqni suiiste’mol qilish. Eslab qolish: 533 — suiiste’mol.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 530 | Mehnat huquqlarini xodim tomonidan himoya qilish tushunchasi va himoya qilishni amalga oshirish |
-| 531 | O‘zini o‘zi himoya qilish shakllari |
-| 532 | Xodimlar o‘zini o‘zi himoya qilishiga ish beruvchining monelik qilmaslik majburiyati |
-| 533 | O‘zini o‘zi himoya qilish huquqini suiiste’mol qilish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 530 | Mehnat huquqlarini xodim tomonidan himoya qilish tushunchasi va himoya qilishni amalga oshirish | 530 — o‘zim himoya qilaman |
+| 531 | O‘zini o‘zi himoya qilish shakllari | 531 — “qilmayman” |
+| 532 | Xodimlar o‘zini o‘zi himoya qilishiga ish beruvchining monelik qilmaslik majburiyati | 532 — ta’qib yo‘q |
+| 533 | O‘zini o‘zi himoya qilish huquqini suiiste’mol qilish | 533 — suiiste’mol |

@@ -21,9 +21,13 @@ Faoliyatning ayrim sohalarida ishlarni bexatar olib borish talablariga rioya eti
 
 Tasarrufidagi tashkilotlarda mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan idoraviy nazorat qonunchilikda belgilangan tartibda hamda shartlarda davlat organlari tomonidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Mehnat qonuniga rioyani davlat organlari nazorat qiladi. Eslab qolish: 534 — davlat nazorati.
+
 ## 535-modda. O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining Davlat mehnat inspeksiyasi
 
 O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining Davlat mehnat inspeksiyasi (bundan buyon matnda Davlat mehnat inspeksiyasi deb yuritiladi) O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining tarkibiy bo‘linmasi bo‘lib, u ish beruvchilar tomonidan mehnat to‘g‘risidagi qonunchilik, aholining bandligi, ish beruvchining fuqarolik javobgarligini majburiy sug‘urta qilish, nogironligi bo‘lgan shaxslarning huquqlari to‘g‘risidagi qonunchilik, mehnat to‘g‘risidagi boshqa huquqiy hujjatlar, mehnatni muhofaza qilish qoidalari hamda mehnat standartlari talablariga rioya etilishi ustidan davlat nazoratini va tekshiruvini amalga oshiradi.
+
+> Izoh (qonun matni emas): Asosiy nazoratchi — Davlat mehnat inspeksiyasi. Eslab qolish: 535 — mehnat inspeksiyasi.
 
 ## 536-modda. Davlat mehnat inspektorlari tomonidan o‘tkaziladigan tekshiruvlar
 
@@ -33,13 +37,19 @@ Mehnat to‘g‘risidagi qonunchilik, mehnat haqidagi boshqa huquqiy hujjatlar v
 
 Davlat mehnat inspektorlari tomonidan tekshiruvlar o‘tkazish tartibi qonunchilikda belgilanadi.
 
+> Izoh (qonun matni emas): Inspektorlar tekshiruvlarni qonun tartibida o‘tkazadi. Eslab qolish: 536 — tekshiruv.
+
 ## 537-modda. Davlat mehnat inspektorlarining g‘ayriqonuniy qarorlari, g‘ayriqonuniy harakatlari (harakatsizligi) ustidan shikoyat qilish
 
 Davlat mehnat inspektorlarining g‘ayriqonuniy qarorlari, g‘ayriqonuniy harakatlari (harakatsizligi) ustidan yuqori turuvchi mehnat inspeksiyasiga va (yoki) sudga shikoyat qilinishi mumkin.
 
+> Izoh (qonun matni emas): Inspektor harakati ustidan yuqori inspeksiya yoki sudga shikoyat qilinadi. Eslab qolish: 537 — inspektor ustidan ham shikoyat.
+
 ## 538-modda. Davlat mehnat inspeksiyasi faoliyatiga to‘sqinlik qilganlik uchun javobgarlik
 
 Davlat mehnat inspeksiyasining ko‘rsatmalari, taqdimnomalarini va boshqa hujjatlarini ijro etmaslik, shuningdek Davlat mehnat inspeksiyasining faoliyatiga aralashish hamda uning xodimlari zimmasiga yuklatilgan vazifalar va funksiyalarning qonuniy ijro etilishiga to‘sqinlik qilish maqsadida har qanday shaklda ta’sir o‘tkazish **taqiqlanadi** hamda qonunda belgilangan javobgarlikka sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Inspeksiyaga xalaqit bergan yoki ko‘rsatmasini bajarmagan javobgar bo‘ladi. Eslab qolish: 538 — inspektorga to‘sma.
 
 ## 539-modda. Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazorati subyektlari
 
@@ -50,6 +60,8 @@ O‘zbekiston Respublikasi fuqarolari, fuqarolarning o‘zini o‘zi boshqarish 
 Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazorati qonunchilikka muvofiq jamoatchilik kengashlari, komissiyalari hamda boshqa jamoatchilik tashkiliy tuzilmalari tomonidan ham amalga oshirilishi mumkin.
 
 Kasaba uyushmalari mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazoratining maxsus subyektlaridir.
+
+> Izoh (qonun matni emas): Mehnat qonunini jamoatchilik ham nazorat qiladi. Eslab qolish: 539 — jamoatchilik.
 
 ## 540-modda. Kasaba uyushmalarining mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazoratini amalga oshirish chog‘idagi huquqlari
 
@@ -79,14 +91,16 @@ Kasaba uyushmalari mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshq
 
 Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazoratini amalga oshirish uchun kasaba uyushmalari, shuningdek ularning birlashmalari o‘z inspeksiyalarini tashkil etishga **haqli**.
 
+> Izoh (qonun matni emas): Kasaba uyushmalari ish joylarida qonun va xavfsizlikka rioyani tekshiradi. Eslab qolish: 540 — kasaba nazorati.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 534 | Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga hamda mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan davlat nazorati va tekshiruvini amalga oshiruvchi vakolatli davlat organlari |
-| 535 | O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining Davlat mehnat inspeksiyasi |
-| 536 | Davlat mehnat inspektorlari tomonidan o‘tkaziladigan tekshiruvlar |
-| 537 | Davlat mehnat inspektorlarining g‘ayriqonuniy qarorlari, g‘ayriqonuniy harakatlari (harakatsizligi) ustidan shikoyat qilish |
-| 538 | Davlat mehnat inspeksiyasi faoliyatiga to‘sqinlik qilganlik uchun javobgarlik |
-| 539 | Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazorati subyektlari |
-| 540 | Kasaba uyushmalarining mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazoratini amalga oshirish chog‘idagi huquqlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 534 | Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga hamda mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan davlat nazorati va tekshiruvini amalga oshiruvchi vakolatli davlat organlari | 534 — davlat nazorati |
+| 535 | O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining Davlat mehnat inspeksiyasi | 535 — mehnat inspeksiyasi |
+| 536 | Davlat mehnat inspektorlari tomonidan o‘tkaziladigan tekshiruvlar | 536 — tekshiruv |
+| 537 | Davlat mehnat inspektorlarining g‘ayriqonuniy qarorlari, g‘ayriqonuniy harakatlari (harakatsizligi) ustidan shikoyat qilish | 537 — inspektor ustidan ham shikoyat |
+| 538 | Davlat mehnat inspeksiyasi faoliyatiga to‘sqinlik qilganlik uchun javobgarlik | 538 — inspektorga to‘sma |
+| 539 | Mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazorati subyektlari | 539 — jamoatchilik |
+| 540 | Kasaba uyushmalarining mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga va mehnatni muhofaza qilish qoidalariga rioya etilishi ustidan jamoatchilik nazoratini amalga oshirish chog‘idagi huquqlari | 540 — kasaba nazorati |

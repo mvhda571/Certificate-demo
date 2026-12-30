@@ -15,6 +15,8 @@ slug: "pro-mehnat-01"
 
 Ushbu Kodeks xodimlar, ish beruvchilar va davlat manfaatlarining muvozanatini ta’minlash hamda ularni muvofiqlashtirish asosida yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni tartibga soladi.
 
+> Izoh (qonun matni emas): Kodeks xodim va ish beruvchi o‘rtasidagi mehnat munosabatlarini tartibga soladi va xodim, ish beruvchi hamda davlat manfaatini muvozanatda saqlaydi. Eslab qolish: Uch tomon: xodim – ish beruvchi – davlat.
+
 ## 2-modda. Ushbu Kodeksning asosiy vazifalari
 
 Ushbu Kodeksning asosiy vazifalari quyidagilardan iborat:
@@ -28,6 +30,8 @@ mehnat sohasida ijtimoiy sheriklikni rag‘batlantirish va rivojlantirish;
 xodimlar va ish beruvchilarning huquqlari hamda qonuniy manfaatlari himoya qilinishini ta’minlash;
 
 mehnat bozorining samarali faoliyat ko‘rsatishiga ko‘maklashish.
+
+> Izoh (qonun matni emas): Kodeks vazifasi: xodimning mehnat huquqlarini, xavfsiz va adolatli sharoitini ta’minlash, ish beruvchi manfaatini ham himoya qilish. Eslab qolish: Himoya + muvozanat.
 
 ## 3-modda. Yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni huquqiy jihatdan tartibga solishning asosiy prinsiplari
 
@@ -43,7 +47,7 @@ mehnat huquqlari ta’minlanishining va mehnat majburiyatlari bajarilishining ka
 
 xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi.
 
-> Izoh (qonun matni emas): Asosiy prinsiplar. Eslab qolish: 3 — asos.
+> Izoh (qonun matni emas): Asosiy prinsiplar: teng huquq, mehnat erkinligi, ijtimoiy sheriklik, huquqlar kafolati, xodim holatini yomonlashtirmaslik. Eslab qolish: 4–8-moddalar shu prinsiplarni ochadi.
 
 ## 4-modda. Mehnat huquqlarining tengligi, mehnat va mashg‘ulotlar sohasida kamsitishni taqiqlash prinsipi
 
@@ -57,7 +61,7 @@ Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solish borasidagi a
 
 Mehnat va (yoki) mashg‘ulotlar sohasida o‘zini kamsitilgan deb hisoblagan shaxs kamsitilish fakti ustidan belgilangan tartibda shikoyat qilishi, shu jumladan kamsitishni bartaraf etish hamda o‘ziga yetkazilgan moddiy zararning o‘rnini qoplash va ma’naviy ziyonning kompensatsiya qilinishi to‘g‘risidagi ariza bilan sudga murojaat qilishi mumkin.
 
-> Izoh (qonun matni emas): Kamsitish taqiqlanadi. Eslab qolish: 4 — teng.
+> Izoh (qonun matni emas): Mehnatda hamma teng. Jinsi, yoshi, millati, dini va boshqa ishga aloqasi yo‘q belgilar bo‘yicha kamsitish taqiqlanadi. Eslab qolish: 4 — teng.
 
 ## 5-modda. Mehnat erkinligi va majburiy mehnatni taqiqlash prinsipi
 
@@ -91,7 +95,7 @@ bajarilishiga favqulodda yoki harbiy holat joriy etilishi sabab bo‘ladigan ish
 
 sud qarorlarini ijro etish chog‘ida qonunchilikka rioya etilishi uchun mas’ul bo‘lgan davlat organlari nazorati ostida sudning qonuniy kuchga kirgan qarori bo‘yicha jazo sifatida bajariladigan ishni o‘z ichiga olmaydi.
 
-> Izoh (qonun matni emas): Majburiy mehnat taqiqlanadi. Eslab qolish: 5 — erkin qo‘l.
+> Izoh (qonun matni emas): Har kim ishini erkin tanlaydi. Majburiy mehnat taqiqlanadi. Eslab qolish: 5 — erkin qo‘l.
 
 ## 6-modda. Mehnat sohasidagi ijtimoiy sheriklik prinsipi
 
@@ -111,6 +115,8 @@ mehnat nizolarini hal qilishda (tartibga solishda) xodimlarning va ish beruvchil
 
 xodimlarning va ish beruvchilarning mehnat sohasidagi manfaatlari muvozanatini ta’minlashga qaratilgan boshqa chora-tadbirlarni mustahkamlaydi.
 
+> Izoh (qonun matni emas): Xodimlar, ish beruvchilar va davlat mehnat masalalarini birga, maslahatlashib hal qiladi. Eslab qolish: 6 — hamkorlik.
+
 ## 7-modda. Mehnat huquqlari ta’minlanishining va mehnat majburiyatlari bajarilishining kafolatlanganligi prinsipi
 
 Mehnat to‘g‘risidagi qonunchilik quyidagilarni ta’minlaydigan vositalar va usullar majmuini mustahkamlaydi:
@@ -123,11 +129,15 @@ xodimlar va ish beruvchilarning mehnat huquqlari himoya qilinishini hamda buzilg
 
 xodimlarning mehnat huquqlari, mehnat to‘g‘risidagi qonunchilik buzilganligi uchun ish beruvchining javobgarligini, shuningdek o‘z mehnat majburiyatlarini buzganligi uchun xodimning javobgarligini.
 
+> Izoh (qonun matni emas): Qonun mehnat huquqlari ta’minlanishi va majburiyatlar bajarilishini kafolatlaydigan vositalarni belgilaydi. Eslab qolish: 7 — kafolat.
+
 ## 8-modda. Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi
 
 Har qanday normativ-huquqiy hujjat xodimning huquqiy holatini yuqoriroq yuridik kuchga ega bo‘lgan normativ-huquqiy hujjatga nisbatan yomonlashtirmasligi kerak.
 
 Hech bir ichki hujjat, ish beruvchining yakka tartibdagi huquqiy hujjati xodimning huquqiy holatini normativ-huquqiy hujjatlarga nisbatan yomonlashtirishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Quyi hujjat yoki shartnoma xodimning ahvolini qonundagidan yomonlashtira olmaydi. Eslab qolish: Yaxshilash mumkin, yomonlashtirish yo‘q.
 
 ## 8¹-modda. Mehnat va mashg‘ulotlar sohasida shahvoniy shilqimlikka yo‘l qo‘ymaslik
 
@@ -136,6 +146,8 @@ Mehnat va mashg‘ulotlar sohasida shahvoniy shilqimlikka **yo‘l qo‘yilmaydi
 Mehnat va mashg‘ulotlar sohasida shahvoniy shilqimlik deganda shaxsga nisbatan uning uchun nomaqbul bo‘lgan hamda uning sha’ni va qadr-qimmatini tahqirlaydigan, tashqi qiyofasini yoki qaddi-qomatini tavsiflashda, imo-ishora qilishda, teginishda, chaqirishda ifodalangan, shahvoniy xususiyatga ega bo‘lgan harakatlarni sodir etish tushuniladi.
 
 Ish beruvchi mehnat jamoasida shahvoniy shilqimlikdan xoli muhit yaratish uchun barcha zarur choralarni ko‘rishi **shart**.
+
+> Izoh (qonun matni emas): Ish joyida shahvoniy shilqimlik taqiqlanadi. Bu odam uchun nomaqbul va sha’nini tahqirlaydigan xatti-harakat. Eslab qolish: 8¹ — shilqimlik yo‘q.
 
 ## 9-modda. Ushbu Kodeksda nazarda tutilgan muddatlarni hisoblash
 
@@ -151,17 +163,19 @@ Kalendar yillar, oylar, haftalar yoki kunlar bilan hisoblanadigan muddatga ishla
 
 Agar muddatning so‘nggi kuni ishlanmaydigan kunga to‘g‘ri kelsa, undan keyin keladigan birinchi ish kuni muddat tugaydigan kun **deb hisoblanadi**.
 
+> Izoh (qonun matni emas): Mehnat muddatlari yil, oy, hafta, kun yoki soat bilan hisoblanadi. Eslab qolish: 9 — muddat hisobi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 1 | Ushbu Kodeks bilan tartibga solinadigan munosabatlar |  |
-| 2 | Ushbu Kodeksning asosiy vazifalari |  |
-| 3 | Asosiy prinsiplar | 3 — asos |
-| 4 | Kamsitish taqiqlanadi | 4 — teng |
-| 5 | Majburiy mehnat taqiqlanadi | 5 — erkin qo‘l |
-| 6 | Mehnat sohasidagi ijtimoiy sheriklik prinsipi |  |
-| 7 | Mehnat huquqlari ta’minlanishining va mehnat majburiyatlari bajarilishining kafolatlanganligi prinsipi |  |
-| 8 | Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi |  |
-| 8¹ | Mehnat va mashg‘ulotlar sohasida shahvoniy shilqimlikka yo‘l qo‘ymaslik |  |
-| 9 | Ushbu Kodeksda nazarda tutilgan muddatlarni hisoblash |  |
+| 1 | Ushbu Kodeks bilan tartibga solinadigan munosabatlar | Uch tomon: xodim – ish beruvchi – davlat |
+| 2 | Ushbu Kodeksning asosiy vazifalari | Himoya + muvozanat |
+| 3 | Yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni huquqiy jihatdan tartibga solishning asosiy prinsiplari | 4–8-moddalar shu prinsiplarni ochadi |
+| 4 | Mehnat huquqlarining tengligi, mehnat va mashg‘ulotlar sohasida kamsitishni taqiqlash prinsipi | 4 — teng |
+| 5 | Mehnat erkinligi va majburiy mehnatni taqiqlash prinsipi | 5 — erkin qo‘l |
+| 6 | Mehnat sohasidagi ijtimoiy sheriklik prinsipi | 6 — hamkorlik |
+| 7 | Mehnat huquqlari ta’minlanishining va mehnat majburiyatlari bajarilishining kafolatlanganligi prinsipi | 7 — kafolat |
+| 8 | Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi | Yaxshilash mumkin, yomonlashtirish yo‘q |
+| 8¹ | Mehnat va mashg‘ulotlar sohasida shahvoniy shilqimlikka yo‘l qo‘ymaslik | 8¹ — shilqimlik yo‘q |
+| 9 | Ushbu Kodeksda nazarda tutilgan muddatlarni hisoblash | 9 — muddat hisobi |

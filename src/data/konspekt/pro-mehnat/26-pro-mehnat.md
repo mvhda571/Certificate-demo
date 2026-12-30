@@ -15,6 +15,8 @@ slug: "pro-mehnat-26"
 
 Mehnatni normalashtirish muayyan ishlab chiqarish sharoitlarida aniq ishni yoki operatsiyani bajarish uchun eng ko‘p yo‘l qo‘yiladigan vaqt miqdorini aniqlash, shuningdek xodimlarning turli toifalari (guruhlari) soni va asbob-uskunalar soni o‘rtasidagi maqbul o‘zaro nisbatni aniqlash imkonini beradigan, mehnat natijalari va mehnatga haq to‘lash o‘lchovi o‘rtasidagi tenglashtirilgan o‘zaro nisbatlarni belgilash hisoblanadi.
 
+> Izoh (qonun matni emas): Mehnatni normalash — ishga ketadigan vaqt va xodimlar sonini aniqlash. Eslab qolish: 272 — norma.
+
 ## 273-modda. Mehnat normasining turlari
 
 Mehnat normasining turlari quyidagilardan iborat:
@@ -43,6 +45,8 @@ Mehnat normalari to‘liq ish vaqti davomida tegishli malakaga ega bo‘lgan xod
 
 Bir turdagi ishlar uchun O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligi tomonidan namunaviy (tarmoq, tarmoqlararo, kasbiy va boshqa) mehnat normalari tasdiqlanadi.
 
+> Izoh (qonun matni emas): Normalar: vaqt, ishlab berish, xizmat ko‘rsatish va xodimlar soni normasi. Eslab qolish: Vaqt – mahsulot – xizmat – son.
+
 ## 274-modda. Mehnat normalarini ishlab chiqish, joriy etish, almashtirish va qayta ko‘rib chiqish
 
 Mehnat normalarini ishlab chiqish ish beruvchi tomonidan mehnatning aniq tashkiliy-texnologik sharoitlarida xodimlarning mehnat vazifalarini bajarishi uchun mehnat sarflarini tahlil etish asosida amalga oshiriladi.
@@ -69,6 +73,8 @@ Ayrim xodimlar yoki ularning jamoaviy tuzilmalari (brigadalari) tomonidan o‘z 
 
 Namunaviy mehnat normalarini almashtirish va qayta ko‘rib chiqish ularni ishlab chiqish va tasdiqlash uchun belgilangan tartibda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Normani ish beruvchi ishlab chiqadi, xodimni oldindan xabardor qiladi. Eslab qolish: 274 — yangi norma, avval xabar.
+
 ## 275-modda. Mehnat normalarining amal qilish muddati
 
 Mehnat normalari doimiy bo‘lishi mumkin, bunda ular nomuayyan muddatga belgilanadi va ushbu Kodeksning 274-moddasiga muvofiq almashtirilguniga va qayta ko‘rib chiqilguniga qadar amal qiladi, mehnat normalari vaqtinchalik ham bo‘lishi mumkin, bunda ular mahsulot ishlab chiqarishni, texnika, texnologiyalarni o‘zlashtirish davri uchun yoki ishlab chiqarishni va mehnatni tashkil etish davri uchun **uch oygacha** bo‘lgan muddatga belgilanadi. Mazkur muddat tugaganidan keyin vaqtinchalik normalar doimiy normalar bilan almashtirilishi lozim.
@@ -76,6 +82,8 @@ Mehnat normalari doimiy bo‘lishi mumkin, bunda ular nomuayyan muddatga belgila
 Ayrim hollarda vaqtinchalik normalarning amal qilish muddati ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda uzaytirilishi mumkin.
 
 Texnologiya o‘zgartirilganda, baxtsiz hodisalar va avariyalar yuzaga kelishi xavfi bilan bog‘liq ishlarni bajarishda, shuningdek **bir martalik** xususiyatga ega boshqa shunga o‘xshash ishlarni bajarishda mehnat normalari har bir aniq holatda tegishli ishlarni bajarish davri uchun belgilanadi.
+
+> Izoh (qonun matni emas): Norma doimiy yoki vaqtinchalik bo‘ladi. Eslab qolish: 275 — muddat.
 
 ## 276-modda. Ish beruvchining mehnat normalarini bajarish uchun zarur mehnat shart-sharoitlarini ta’minlash majburiyatlari
 
@@ -89,6 +97,8 @@ mehnat shartnomasida shartlashilgan ishlarni bajarish uchun zarur bo‘lgan mate
 
 mehnat muhofazasi va ishlab chiqarish xavfsizligi talablariga javob beradigan mehnat shart-sharoitlari.
 
+> Izoh (qonun matni emas): Normani bajarish uchun ish beruvchi soz uskuna, material va xavfsiz sharoit beradi. Eslab qolish: Avval sharoit, keyin talab.
+
 ## 277-modda. Mehnatga haq to‘lashning ishbay tizimida narxlarni aniqlash
 
 Mehnatga haq to‘lashning ishbay tizimida narxlar belgilangan ish razryadlaridan, mehnatga haq to‘lash razryadlaridan, tarif stavkalaridan (maoshlardan) va ishlab berish normalaridan (vaqt normalaridan) kelib chiqqan holda aniqlanadi.
@@ -96,6 +106,8 @@ Mehnatga haq to‘lashning ishbay tizimida narxlar belgilangan ish razryadlarida
 Ishbay narx bajariladigan ishning razryadiga muvofiq bo‘lgan kunbay tarif stavkasini yoki soatbay tarif stavkasini kunbay yoki soatbay ishlab berish normasiga bo‘lish yo‘li bilan aniqlanadi. Ishbay narx bajariladigan ishning razryadiga muvofiq bo‘lgan kunbay tarif stavkasini yoxud soatbay tarif stavkasini belgilangan kunbay yoki soatbay vaqt normasiga ko‘paytirish yo‘li bilan ham aniqlanishi mumkin.
 
 Kunbay tarif stavkasi (maosh) yoki soatbay tarif stavkasi mehnatga haq to‘lashning razryadiga muvofiq bo‘lgan oylik tarif stavkasini yoki lavozim maoshini ish kunlarining yoxud ish soatlarining oylik normasiga bo‘lish yo‘li bilan aniqlanadi.
+
+> Izoh (qonun matni emas): Ishbay narx = razryad stavkasi va ishlab berish normasiga qarab aniqlanadi. Eslab qolish: 277 — bir dona narxi.
 
 ## 278-modda. Normalashtirilgan topshiriqlarni va xizmat ko‘rsatish normalarini belgilash
 
@@ -105,14 +117,16 @@ Muayyan ishlab chiqarish sharoitlarida normalashtirilgan topshiriqlar va xizmat 
 
 Budjet tashkilotlarida xizmat ko‘rsatish normalarini va lavozimlarni joriy etish normalarini belgilash O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligi, shuningdek tegishli tarmoq kasaba uyushmasi qo‘mitasi bilan kelishilgan holda vakolatli davlat boshqaruvi organi tomonidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Vaqtbay ishda ham topshiriq va xizmat normasi belgilanadi. Eslab qolish: 278 — vaqtbay norma.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 272 | Mehnatni normalashtirish tushunchasi |
-| 273 | Mehnat normasining turlari |
-| 274 | Mehnat normalarini ishlab chiqish, joriy etish, almashtirish va qayta ko‘rib chiqish |
-| 275 | Mehnat normalarining amal qilish muddati |
-| 276 | Ish beruvchining mehnat normalarini bajarish uchun zarur mehnat shart-sharoitlarini ta’minlash majburiyatlari |
-| 277 | Mehnatga haq to‘lashning ishbay tizimida narxlarni aniqlash |
-| 278 | Normalashtirilgan topshiriqlarni va xizmat ko‘rsatish normalarini belgilash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 272 | Mehnatni normalashtirish tushunchasi | 272 — norma |
+| 273 | Mehnat normasining turlari | Vaqt – mahsulot – xizmat – son |
+| 274 | Mehnat normalarini ishlab chiqish, joriy etish, almashtirish va qayta ko‘rib chiqish | 274 — yangi norma, avval xabar |
+| 275 | Mehnat normalarining amal qilish muddati | 275 — muddat |
+| 276 | Ish beruvchining mehnat normalarini bajarish uchun zarur mehnat shart-sharoitlarini ta’minlash majburiyatlari | Avval sharoit, keyin talab |
+| 277 | Mehnatga haq to‘lashning ishbay tizimida narxlarni aniqlash | 277 — bir dona narxi |
+| 278 | Normalashtirilgan topshiriqlarni va xizmat ko‘rsatish normalarini belgilash | 278 — vaqtbay norma |

@@ -21,9 +21,13 @@ Mehnat shartnomasi bo‘yicha ta’lim tashkilotlarida ishlab chiqarishdan ajral
 
 Umumiy o‘rta, o‘rta maxsus, professional, oliy ta’lim tashkilotlarida, kadrlarni kasbga tayyorlash, qayta tayyorlash va ularning malakasini oshirish institutlarida (kurslarida) mehnat shartnomasi bo‘yicha ishdan ajralmagan holda o‘qiyotgan, ishga yangi qabul qilingan xodimlar uchun, agar ular o‘z yillik mehnat ta’tillarini bakalavriat talabalari uchun davlat attestatsiyasi va bitiruv malaka ishini himoya qilish, magistratura talabalari uchun magistrlik dissertatsiyasini himoya qilish vaqtiga yoxud imtihonlar va laboratoriya-imtihon sessiyalari vaqtiga moslashtirishmoqchi bo‘lsa, ularning xohishiga ko‘ra, yillik mehnat ta’tili mazkur ish beruvchidagi mehnat faoliyatining **olti oyi** tugaguniga qadar beriladi.
 
+> Izoh (qonun matni emas): Ishlab o‘qiyotgan xodimga ish beruvchi sharoit yaratadi. Eslab qolish: 383 — ishla va o‘qi.
+
 ## 384-modda. Oliy ta’lim tashkilotlariga o‘qishga kirayotgan xodimlar uchun kafolatlar
 
 Kirish imtihonlarida ishtirok etishga ruxsat berilgan xodimlarga oliy ta’lim tashkilotlariga kirish imtihonlarini topshirish uchun kamida **o‘n besh kalendar kun** muddatga ish haqi saqlanmagan holda ta’til beriladi, ta’lim tashkilotlari joylashgan yerga borish va qaytib kelish vaqti bu hisobga kirmaydi.
+
+> Izoh (qonun matni emas): Oliygohga imtihon topshirish uchun kamida 15 kun haqsiz ta’til beriladi. Eslab qolish: 384 — kirish: 15 kun.
 
 ## 385-modda. Kechki yoki sirtqi ta’lim shakli bo‘yicha ta’lim olayotgan xodimlar uchun kafolatlar va kompensatsiyalar
 
@@ -39,6 +43,8 @@ Ishni o‘qish bilan birga olib borayotgan xodimlarga navbatdagi mehnat ta’til
 
 Ish beruvchi oliy ta’lim tashkilotlarida sirtqi ta’lim shaklida tahsil olayotgan xodimlarga laboratoriya-imtihon sessiyasida ishtirok etish uchun ta’lim tashkiloti joylashgan yerga borishi va u yerdan qaytib kelishi uchun yiliga **bir marta** yo‘lkira haqining **ellik foizidan** kam bo‘lmagan miqdorini to‘laydi. Davlat attestatsiyasidan o‘tish uchun xuddi shunday miqdorda yo‘lkira haqi to‘lanadi.
 
+> Izoh (qonun matni emas): Kechki yoki sirtqi o‘qiyotganga sessiya davrida o‘rtacha haq saqlanib ta’til beriladi. Eslab qolish: 385 — sessiya: haqli.
+
 ## 386-modda. Ishni o‘qish bilan birga olib borayotgan xodimlarga kafolatlar va kompensatsiyalar berish tartibi
 
 Ishni o‘qish bilan birga olib borayotgan xodimlarga kafolatlar va kompensatsiyalar birinchi marta tegishli darajadagi ta’lim olayotganda beriladi. Mazkur kafolatlar va kompensatsiyalar, shuningdek tegishli darajadagi ta’lim olgan hamda ish beruvchi tomonidan ichki hujjatlar, mehnat shartnomasi yoki ish beruvchi va xodim o‘rtasida tuzilgan alohida kelishuvga muvofiq ta’lim olishga yuborilgan xodimlarga ham berilishi mumkin.
@@ -46,6 +52,8 @@ Ishni o‘qish bilan birga olib borayotgan xodimlarga kafolatlar va kompensatsiy
 Ishni bir vaqtning o‘zida ta’lim faoliyatini amalga oshiruvchi ikki tashkilotdagi o‘qish bilan birga olib borayotgan xodimga faqat ushbu tashkilotlarning birida (xodimning tanloviga ko‘ra) olayotgan ta’limi munosabati bilan kafolatlar va kompensatsiyalar beriladi.
 
 Ushbu Kodeks 383-moddasining ikkinchi qismida nazarda tutilgan o‘quv ta’tili ish stajiga qo‘shib hisoblanadi.
+
+> Izoh (qonun matni emas): O‘qish imtiyozlari shu darajadagi ta’limni birinchi marta olayotganda beriladi. Eslab qolish: 386 — birinchi marta.
 
 ## 387-modda. Ijodiy ta’tillar
 
@@ -61,12 +69,14 @@ Ilmiy daraja olishga da’vogarlarga, shuningdek darsliklarning yoki o‘quv-usl
 
 Ijodiy ta’tillar berish tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.
 
+> Izoh (qonun matni emas): Dissertatsiya yoki darslik yozayotganga haq saqlangan ijodiy ta’til beriladi. Eslab qolish: 387 — ijodiy ta’til.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 383 | Ishni ta’lim bilan birga olib borish uchun shart-sharoitlar yaratish |
-| 384 | Oliy ta’lim tashkilotlariga o‘qishga kirayotgan xodimlar uchun kafolatlar |
-| 385 | Kechki yoki sirtqi ta’lim shakli bo‘yicha ta’lim olayotgan xodimlar uchun kafolatlar va kompensatsiyalar |
-| 386 | Ishni o‘qish bilan birga olib borayotgan xodimlarga kafolatlar va kompensatsiyalar berish tartibi |
-| 387 | Ijodiy ta’tillar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 383 | Ishni ta’lim bilan birga olib borish uchun shart-sharoitlar yaratish | 383 — ishla va o‘qi |
+| 384 | Oliy ta’lim tashkilotlariga o‘qishga kirayotgan xodimlar uchun kafolatlar | 384 — kirish: 15 kun |
+| 385 | Kechki yoki sirtqi ta’lim shakli bo‘yicha ta’lim olayotgan xodimlar uchun kafolatlar va kompensatsiyalar | 385 — sessiya: haqli |
+| 386 | Ishni o‘qish bilan birga olib borayotgan xodimlarga kafolatlar va kompensatsiyalar berish tartibi | 386 — birinchi marta |
+| 387 | Ijodiy ta’tillar | 387 — ijodiy ta’til |

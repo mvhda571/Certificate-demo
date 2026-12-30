@@ -29,11 +29,13 @@ ish vaqtining qisqartirilgan davomiyligi;
 
 to‘liqsiz ish vaqti.
 
+> Izoh (qonun matni emas): Ish vaqti — xodim vazifasini bajarishi kerak bo‘lgan vaqt. Eslab qolish: 181 — ish vaqti, 201 — dam olish vaqti.
+
 ## 182-modda. Ish vaqtining normal davomiyligi
 
 Xodim uchun ish vaqtining normal davomiyligi **besh kunlik yoki olti kunlik** ish haftasida haftasiga **qirq soatdan** ortiq bo‘lishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Haftasiga 40 soat. Eslab qolish: 182 — 40.
+> Izoh (qonun matni emas): Ish vaqti haftasiga 40 soatdan oshmaydi, 5 yoki 6 kunlik haftada ham. Eslab qolish: 182 — 40.
 
 ## 183-modda. Ish vaqtining qisqartirilgan davomiyligi
 
@@ -51,9 +53,13 @@ ishi yuqori darajadagi ruhiy, aqliy, asabiy zo‘riqish bilan bog‘liq bo‘lga
 
 **uch yoshgacha** bo‘lgan bolaning budjetdan moliyalashtiriladigan tashkilotlarda ishlaydigan ota-onasidan biriga (vasiysiga) (ushbu Kodeks 397-moddasining birinchi qismi).
 
+> Izoh (qonun matni emas): Ayrimlarga qisqa ish vaqti: 18 yoshgacha, nogironligi borlar, zararli ishda va boshqalar. Eslab qolish: 183 — qisqa hafta.
+
 ## 184-modda. Ishi yuqori darajadagi ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq bo‘lgan xodimlar uchun ish vaqtining qisqartirilgan davomiyligi
 
 Ishi yuqori darajadagi ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq bo‘lgan, ya’ni alohida xususiyatga ega bo‘lgan tibbiyot xodimlari, pedagoglar va boshqa toifadagi xodimlar uchun ish vaqtining davomiyligi haftasiga ko‘pi bilan **o‘ttiz olti soat** qilib belgilanadi. Bunday xodimlarning ro‘yxati va ular ish vaqtining aniq davomiyligi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi, biroq ushbu moddada belgilangan ish vaqtining davomiyligidan oshmaydigan tarzda belgilanadi.
+
+> Izoh (qonun matni emas): Ruhiy zo‘riqishli kasblar (ayrim tibbiyot xodimi, pedagog) uchun haftasiga ko‘pi bilan 36 soat. Eslab qolish: 184 — 36.
 
 ## 185-modda. Har kungi ishning (smenaning) davomiyligi
 
@@ -75,6 +81,8 @@ Madaniy-tomosha tashkilotlarining, televideniye, radioeshittirish tashkilotlarin
 
 Tashkilotda ish vaqtini jamlab hisobga olish joriy etilgan taqdirda, ushbu Kodeksning 199-moddasida nazarda tutilgan qoidalar qo‘llaniladi.
 
+> Izoh (qonun matni emas): Kunlik ish: 6 kunlik haftada 7 soat, 5 kunlik haftada 8 soatdan oshmaydi. Eslab qolish: 6 kun — 7, 5 kun — 8.
+
 ## 186-modda. To‘liqsiz ish vaqti
 
 Mehnat shartnomasi taraflarining kelishuviga ko‘ra xodimga ishga qabul qilish chog‘ida va keyinchalik to‘liqsiz ish vaqti (to‘liqsiz ish kuni (smena) va (yoki) to‘liqsiz ish haftasi, shu jumladan ish kunini qismlarga bo‘lgan holda) belgilanishi mumkin. To‘liqsiz ish vaqti ham muddati cheklanmagan holda, ham mehnat shartnomasi taraflari kelishgan har qanday muddatga belgilanishi mumkin.
@@ -93,11 +101,15 @@ To‘liqsiz ish vaqti shartlarida ishlaganda xodimning mehnatiga haq to‘lash u
 
 To‘liqsiz ish vaqti shartlarida ishlash xodimlar uchun har yilgi asosiy mehnat ta’tili davomiyligining, mehnat stajini hisoblab chiqarishning va boshqa mehnat huquqlarining biror-bir cheklanishlariga sabab bo‘lmaydi.
 
+> Izoh (qonun matni emas): Kelishib to‘liqsiz kun yoki hafta ishlash mumkin. Bunda ta’til va staj kamaymaydi. Eslab qolish: Kam ishla, ta’til to‘liq.
+
 ## 187-modda. Ishlanmaydigan bayram kunlari arafasidagi ishning davomiyligi
 
 Ishlanmaydigan bayram kunlari arafasida har kunlik ishning (smenaning) davomiyligi barcha xodimlar uchun kamida **bir soatga** qisqartiriladi.
 
 Bayramdan oldingi kuni ishning (smenaning) davomiyligini qisqartirish imkoni bo‘lmagan uzluksiz ishlaydigan tashkilotlarda va ayrim turdagi ishlarda ortiqcha ishlaganlik xodimga qo‘shimcha dam olish vaqti berish yoki xodimning roziligi bilan ish vaqtidan tashqari ish uchun belgilangan normalar bo‘yicha haq to‘lash orqali kompensatsiya qilinadi.
+
+> Izoh (qonun matni emas): Bayram arafasida ish kuni kamida 1 soat qisqaradi. Eslab qolish: 187 — 1 soat erta.
 
 ## 188-modda. Tungi vaqtdagi ishning davomiyligi
 
@@ -112,6 +124,8 @@ Mehnat sharoitlariga ko‘ra zarur bo‘lgan hollarda, shuningdek **olti kunlik*
 Xodimlarni tungi vaqtdagi ishga jalb etish ushbu Kodeks 396-moddasining ikkinchi qismida, 417-moddaning birinchi qismida va 428-moddasida belgilangan cheklovlarga rioya etilgan holda amalga oshiriladi.
 
 Tungi vaqtdagi mehnatga haq to‘lash ushbu Kodeksning 264-moddasiga muvofiq amalga oshiriladi.
+
+> Izoh (qonun matni emas): Tungi vaqt 22:00 dan 6:00 gacha. Tungi smena 1 soatga qisqaradi. Eslab qolish: 188 — 22 dan 6 gacha.
 
 ## 189-modda. Ish vaqtidan tashqari ish
 
@@ -143,7 +157,7 @@ Ish vaqtidan tashqari ishga jalb etish ushbu Kodeks 396, 417-moddalarining birin
 
 Ish vaqtidan tashqari ish uchun kompensatsiya va haq to‘lash ushbu Kodeksning 262-moddasiga muvofiq amalga oshiriladi.
 
-> Izoh (qonun matni emas): Ish vaqtidan tashqari ish. Eslab qolish: 189 nima, 190 qancha.
+> Izoh (qonun matni emas): Belgilangan ish vaqtidan oshiq ishlash — ish vaqtidan tashqari ish. Odatda xodim roziligi kerak. Eslab qolish: 189 nima, 190 qancha.
 
 ## 190-modda. Ish vaqtidan tashqari ishlarning eng ko‘p davomiyligi
 
@@ -151,19 +165,19 @@ Ish vaqtidan tashqari ishning davomiyligi xodim uchun surunkasiga **ikki kun** d
 
 Ish beruvchi xodimning ish vaqtidan tashqari ishining davomiyligi aniq hisobga olinishini ta’minlashi **shart**.
 
-> Izoh (qonun matni emas): Ikki kunda 4 soatdan oshmaydi. Eslab qolish: 189 nima, 190 qancha.
+> Izoh (qonun matni emas): Ortiqcha ish ketma-ket 2 kunda 4 soatdan, noqulay sharoitda kuniga 2 soatdan oshmaydi. Eslab qolish: 189 nima, 190 qancha.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 181 | Ish vaqtining tushunchasi va turlari |  |
-| 182 | Haftasiga 40 soat | 182 — 40 |
-| 183 | Ish vaqtining qisqartirilgan davomiyligi |  |
-| 184 | Ishi yuqori darajadagi ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq bo‘lgan xodimlar uchun ish vaqtining qisqartirilgan davomiyligi |  |
-| 185 | Har kungi ishning (smenaning) davomiyligi |  |
-| 186 | To‘liqsiz ish vaqti |  |
-| 187 | Ishlanmaydigan bayram kunlari arafasidagi ishning davomiyligi |  |
-| 188 | Tungi vaqtdagi ishning davomiyligi |  |
+| 181 | Ish vaqtining tushunchasi va turlari | 181 — ish vaqti, 201 — dam olish vaqti |
+| 182 | Ish vaqtining normal davomiyligi | 182 — 40 |
+| 183 | Ish vaqtining qisqartirilgan davomiyligi | 183 — qisqa hafta |
+| 184 | Ishi yuqori darajadagi ruhiy, aqliy va asabiy zo‘riqish bilan bog‘liq bo‘lgan xodimlar uchun ish vaqtining qisqartirilgan davomiyligi | 184 — 36 |
+| 185 | Har kungi ishning (smenaning) davomiyligi | 6 kun — 7, 5 kun — 8 |
+| 186 | To‘liqsiz ish vaqti | Kam ishla, ta’til to‘liq |
+| 187 | Ishlanmaydigan bayram kunlari arafasidagi ishning davomiyligi | 187 — 1 soat erta |
+| 188 | Tungi vaqtdagi ishning davomiyligi | 188 — 22 dan 6 gacha |
 | 189 | Ish vaqtidan tashqari ish | 189 nima, 190 qancha |
-| 190 | Ikki kunda 4 soatdan oshmaydi | 189 nima, 190 qancha |
+| 190 | Ish vaqtidan tashqari ishlarning eng ko‘p davomiyligi | 189 nima, 190 qancha |

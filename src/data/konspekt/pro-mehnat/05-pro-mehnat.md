@@ -21,6 +21,8 @@ hududiy va tarmoq darajalarida — tegishli kasaba uyushmalari, ularning birlash
 
 respublika darajasida — respublika kasaba uyushmalari birlashmalari.
 
+> Izoh (qonun matni emas): Tashkilotda xodimlar vakili — kasaba uyushmasi qo‘mitasi. Eslab qolish: 42 — kasaba qo‘mitasi.
+
 ## 43-modda. Xodimlar vakillarining huquqlari
 
 Xodimlarning vakillari quyidagi huquqlarga ega:
@@ -49,6 +51,8 @@ agar xodimlarning ijtimoiy-mehnat munosabatlaridagi huquq va manfaatlarini himoy
 
 Xodimlarning vakillari tomonidan huquqlarni amalga oshirish ish beruvchilarning ish samaradorligini pasaytirmasligi, ularning belgilangan ish tartibi va rejimini buzmasligi kerak.
 
+> Izoh (qonun matni emas): Vakillar muzokara olib boradi, jamoa shartnomasi tuzadi va bajarilishini nazorat qiladi. Eslab qolish: 43 — huquq, 44 — kafolat.
+
 ## 44-modda. Xodimlarning vakillik organlari tarkibiga saylangan shaxslarga beriladigan mehnat kafolatlari
 
 Xodimlarning vakillik organlari tarkibiga saylangan shaxslarga xodimlarning huquq va manfaatlarini ifoda etishga hamda himoya qilishga doir faoliyatni amalga oshirishi munosabati bilan ish beruvchilar, ularning vakillari tomonidan biror-bir shakldagi ta’qib qilinishdan himoya qilinish **kafolatlanadi**.
@@ -60,6 +64,8 @@ Xodimlarning tegishli vakillik organi rahbari bo‘lgan va ishlab chiqarishdagi 
 Xodimlarning vakillik organidagi saylab qo‘yiladigan lavozimlarga saylanganligi oqibatida ishlab chiqarishdagi ishidan ozod etilgan xodimlarga ularning saylab qo‘yiladigan lavozimdagi vakolatlari tugaganidan keyin avvalgi ishi (lavozimi) beriladi, bunday ish (lavozim) mavjud bo‘lmaganda esa boshqa teng ish (lavozim) beriladi.
 
 Kasaba uyushmasi organlariga saylangan xodimlarga tegishli ish (lavozim) berish imkoniyati bo‘lmagan taqdirda, ular qonun hujjatlarida yoki jamoa kelishuvlarida, jamoa shartnomasida nazarda tutilgan imtiyozlardan foydalanadi.
+
+> Izoh (qonun matni emas): Vakillik organiga saylangan xodim bu faoliyati uchun ta’qib qilinmaydi, unga qo‘shimcha kafolatlar beriladi. Eslab qolish: 43 — huquq, 44 — kafolat.
 
 ## 45-modda. Ish beruvchilarning xodimlar vakillarining faoliyatini amalga oshirish uchun sharoitlar yaratishga doir majburiyatlari
 
@@ -83,11 +89,15 @@ xodimlarning vakillariga jamoa kelishuvlarida, jamoa shartnomasida belgilangan m
 
 Ish beruvchilarning zimmasida xodimlar vakillariga nisbatan qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda nazarda tutilgan boshqa majburiyatlar ham bo‘ladi.
 
+> Izoh (qonun matni emas): Ish beruvchi vakillar ishiga xalaqit bermaydi, sharoit yaratadi va xodimlarga oid qarordan oldin ular bilan maslahatlashadi. Eslab qolish: 45 — yordam ber.
+
 ## 46-modda. Ish beruvchilarning vakillari
 
 Ish beruvchining vakilligini hamda ularning huquq va manfaatlarini boshlang‘ich darajada ifoda etish va himoya qilishni tashkilot rahbari, jismoniy shaxs bo‘lgan ish beruvchi yoki ular vakolat bergan shaxslar ushbu Kodeksga, qonunchilikka va mehnat haqidagi boshqa huquqiy hujjatlarga, ish beruvchining ta’sis hujjatlariga muvofiq amalga oshiradi.
 
 Hududiy, tarmoq va respublika darajasida ish beruvchilarning vakilligini hamda ularning huquq va manfaatlarini ifoda etish hamda himoya qilishni tegishincha ish beruvchilarning hududiy, tarmoq va respublika birlashmalari amalga oshiradi.
+
+> Izoh (qonun matni emas): Ish beruvchi vakili — tashkilot rahbari yoki u vakolat bergan shaxs. Eslab qolish: 42 — xodim vakili, 46 — ish beruvchi vakili.
 
 ## 47-modda. Xodimlar va ish beruvchilar vakillarining faoliyatiga to‘sqinlik qilishni taqiqlash
 
@@ -99,13 +109,15 @@ Xodimlar vakillarining qonuniy faoliyatini amalga oshirishga to‘sqinlik qiladi
 
 Xodimlar va ish beruvchilar vakillarining faoliyati o‘z ta’sis hujjatlarida belgilangan tartibda, shuningdek sudning qarori bilan tugatilishi mumkin.
 
+> Izoh (qonun matni emas): Vakillar faoliyatiga to‘sqinlik qilish taqiqlanadi. Eslab qolish: 47 — to‘sma.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 42 | Xodimlarning vakilligi |
-| 43 | Xodimlar vakillarining huquqlari |
-| 44 | Xodimlarning vakillik organlari tarkibiga saylangan shaxslarga beriladigan mehnat kafolatlari |
-| 45 | Ish beruvchilarning xodimlar vakillarining faoliyatini amalga oshirish uchun sharoitlar yaratishga doir majburiyatlari |
-| 46 | Ish beruvchilarning vakillari |
-| 47 | Xodimlar va ish beruvchilar vakillarining faoliyatiga to‘sqinlik qilishni taqiqlash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 42 | Xodimlarning vakilligi | 42 — kasaba qo‘mitasi |
+| 43 | Xodimlar vakillarining huquqlari | 43 — huquq, 44 — kafolat |
+| 44 | Xodimlarning vakillik organlari tarkibiga saylangan shaxslarga beriladigan mehnat kafolatlari | 43 — huquq, 44 — kafolat |
+| 45 | Ish beruvchilarning xodimlar vakillarining faoliyatini amalga oshirish uchun sharoitlar yaratishga doir majburiyatlari | 45 — yordam ber |
+| 46 | Ish beruvchilarning vakillari | 42 — xodim vakili, 46 — ish beruvchi vakili |
+| 47 | Xodimlar va ish beruvchilar vakillarining faoliyatiga to‘sqinlik qilishni taqiqlash | 47 — to‘sma |

@@ -19,7 +19,7 @@ Jamoa shartnomasida, kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra ish b
 
 Xodimning xohishiga ko‘ra ish vaqtidan tashqari ish uchun oshirilgan haq to‘lash o‘rniga ish vaqtidan tashqari ishlab berilgan vaqtning davomiyligiga muvofiq keladigan qo‘shimcha dam olish vaqtini berish bilan kompensatsiya qilinishi mumkin. Bunday holda ish vaqtidan tashqari ish uchun **bir hissa** miqdorida haq to‘lanadi, dam olish vaqti uchun esa haq to‘lanmaydi.
 
-> Izoh (qonun matni emas): Ortiqcha ish: birinchi 2 soat 1,5 hissa, keyin 2 hissa. Eslab qolish: 1,5 → 2.
+> Izoh (qonun matni emas): Ortiqcha ishning birinchi 2 soati kamida 1,5 hissa, keyingisi 2 hissa. Noqulay sharoitda har soati 2 hissa. Eslab qolish: 1,5 → 2.
 
 ## 263-modda. Dam olish kunlarida yoki ishlanmaydigan bayram kunlarida mehnatga haq to‘lash
 
@@ -39,7 +39,7 @@ Agar xodim jadvalga yoki mehnat shartnomasiga muvofiq umumiy belgilangan dam oli
 
 Ishlanmaydigan bayram kunlaridagi ish uchun, ushbu ish jadvalga binoan amalga oshirilganligidan yoki xodim mazkur Kodeksning 210-moddasiga muvofiq ishlanmaydigan bayram kuni ishga jalb etilganligidan qat’i nazar, kamida **ikki hissa** miqdorida haq to‘lanadi yoxud xodimning xohishiga ko‘ra boshqa dam olish kunini berish va **bir hissa** miqdorida haq to‘lash orqali kompensatsiya qilinadi.
 
-> Izoh (qonun matni emas): Dam olish va bayram kuni: kamida 2 hissa. Eslab qolish: 263 — ikki hissa.
+> Izoh (qonun matni emas): Dam olish va bayram kunidagi ish kamida 2 hissa haq bilan. Eslab qolish: 263 — ikki hissa.
 
 ## 264-modda. Tungi vaqtdagi mehnat uchun haq to‘lash
 
@@ -53,7 +53,7 @@ Tungi vaqtdagi ish uchun oshirilgan miqdorda haq to‘lash tarif stavkalariga (m
 
 Tungi vaqtdagi, shuningdek ko‘p smenali rejimdagi ish uchun ish haqiga doir qo‘shimcha to‘lovning aniq miqdori jamoa shartnomasida, ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra qabul qilinadigan ichki hujjatlarda yoxud mehnat shartnomasida belgilanadi.
 
-> Izoh (qonun matni emas): Tungi ish: kamida 1,5 baravar. Eslab qolish: 264 — 1,5.
+> Izoh (qonun matni emas): Tungi ish uchun kamida 1,5 baravar haq. Eslab qolish: 264 — 1,5.
 
 ## 265-modda. Mehnat normalari, mehnat (lavozim) majburiyatlari bajarilmaganda mehnatga haq to‘lash
 
@@ -62,6 +62,8 @@ Ish beruvchining aybi bilan mehnat normalari, mehnat (lavozim) majburiyatlari ba
 Ish beruvchiga va xodimga bog‘liq bo‘lmagan sabablarga ko‘ra mehnat normalari, mehnat (lavozim) majburiyatlari bajarilmaganda, xodimning haqiqatda ishlab berilgan vaqtiga mutanosib ravishda hisoblangan tarif stavkasining (maoshining) kamida **uchdan ikki qismi** saqlanib qoladi.
 
 Xodimning aybi bilan mehnat normalari, mehnat (lavozim) majburiyatlari bajarilmaganda, ish haqining normalashtirilgan qismiga haq to‘lash bajarilgan ish hajmiga muvofiq amalga oshiriladi.
+
+> Izoh (qonun matni emas): Norma ish beruvchi aybi bilan bajarilmasa, haqiqiy vaqtga o‘rtacha haq to‘lanadi. Xodim aybi bilan bo‘lsa, bajarilgan ishga qarab. Eslab qolish: Kim aybdor — shunga qarab.
 
 ## 266-modda. Bekor turib qolingan vaqt uchun haq to‘lash
 
@@ -73,6 +75,8 @@ Xodimning aybi bilan bekor turib qolingan vaqt uchun haq to‘lanmaydi.
 
 Asbob-uskunaning buzilishi va xodim tomonidan o‘z mehnat vazifalarini bajarishni davom ettirishni imkonsiz qiladigan boshqa sabablar yuzaga keltirgan bekor turib qolingan vaqt boshlanganligi haqida xodim darhol o‘zining bevosita rahbariga, ish beruvchining boshqa vakiliga xabar berishi **shart**.
 
+> Izoh (qonun matni emas): Ish beruvchi aybi bilan bekor turilsa, o‘rtacha ish haqi to‘lanadi. Xodim aybi bilan bo‘lsa, to‘lanmaydi. Eslab qolish: 266 — bekor turish.
+
 ## 267-modda. Yaroqsiz bo‘lgan mahsulot tayyorlanganda mehnatga haq to‘lash
 
 Ishlov beriladigan materialdagi yashirin nuqson tufayli paydo bo‘lgan yaroqsiz mahsulot uchun, shuningdek xodimning aybisiz tayyorlangan yaroqsiz mahsulot uchun yaroqli mahsulotlar bilan teng ravishda haq to‘lanadi.
@@ -81,9 +85,13 @@ Xodimning aybi bilan tayyorlangan qisman yaroqsiz mahsulot uchun mahsulotning ya
 
 Xodimning aybi bilan tayyorlangan to‘liq yaroqsiz mahsulot uchun haq to‘lanmaydi.
 
+> Izoh (qonun matni emas): Xodim aybisiz chiqqan yaroqsiz mahsulotga to‘liq haq to‘lanadi. Eslab qolish: Aybsiz brak — to‘liq haq.
+
 ## 268-modda. Ayrim toifadagi xodimlarning mehnatiga haq to‘lashning o‘ziga xos xususiyatlari
 
 Ayrim toifadagi xodimlar (tashkilot rahbarlari, ularning o‘rinbosarlari, bosh buxgalterlar, zararli va (yoki) xavfli mehnat sharoitlaridagi ishlarda, noqulay tabiiy-iqlim sharoitlaridagi ishlarda band bo‘lgan xodimlar, o‘rindoshlik asosida ishlaydiganlar va boshqalar) uchun ushbu Kodeksning VI bo‘limiga muvofiq mehnatiga haq to‘lashning o‘ziga xos xususiyatlari belgilanadi.
+
+> Izoh (qonun matni emas): Rahbarlar, zararli ishdagilar, o‘rindoshlar kabi toifalarga haq to‘lash alohida belgilanadi. Eslab qolish: 268 — alohida toifalar.
 
 ## 269-modda. Ish haqidan ushlab qolishni cheklash
 
@@ -117,11 +125,15 @@ xodimning sud tomonidan belgilangan g‘ayriqonuniy harakatlari (harakatsizligi)
 
 O‘zbekiston Respublikasining Soliq kodeksiga muvofiq soliq solinmaydigan to‘lovlardan ushlab qolishlar amalga oshirilishi **mumkin emas**.
 
+> Izoh (qonun matni emas): Ish haqidan odatda xodimning yozma roziligi bilan ushlanadi. Roziliksiz: soliq, sud ijrosi, jarima va qonundagi boshqa hollar. Eslab qolish: 269 qachon, 270 qancha.
+
 ## 270-modda. Ish haqidan ushlab qolish miqdorlarini cheklash
 
 Har bir to‘lov chog‘ida ish haqidan ushlab qolingan mablag‘larning umumiy summasi xodimga haqiqatda hisoblangan ish haqining **ellik foizidan** oshishi **mumkin emas**.
 
 Ushbu moddaning birinchi qismida belgilangan cheklov aliment majburiyatlari bo‘yicha qarzdorlikni, shuningdek axloq tuzatish ishlari tarzida jazo tayinlangan xodimning ish haqini ushlab qolishga nisbatan tatbiq etilmaydi. Bunday hollarda jazodan va aliment majburiyatlari bo‘yicha qarzdorlikdan ushlab qolish miqdori xodimga haqiqatda hisoblangan ish haqining **yetmish foizidan** oshishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Har to‘lovda ushlanma ish haqining 50 foizidan oshmaydi. Aliment kabi ayrim undiruvlar bundan mustasno. Eslab qolish: 269 qachon, 270 qancha.
 
 ## 271-modda. Xodimning xohishiga ko‘ra amalga oshiriladigan ish haqini tasarruf etish
 
@@ -129,17 +141,19 @@ Xodimning xohishiga ko‘ra ish haqi yoki uning muayyan qismi xodimning yozma ar
 
 Ushbu Kodeksning 270-moddasida nazarda tutilgan cheklovlar mazkur moddaning birinchi qismida ko‘rsatilgan hollarga nisbatan tatbiq etilmaydi.
 
+> Izoh (qonun matni emas): Xodim arizasi bilan ish haqidan kredit yoki kommunal to‘lov o‘tkaziladi. Eslab qolish: 271 — o‘zi so‘radi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 262 | Ortiqcha ish: birinchi 2 soat 1,5 hissa, keyin 2 hissa | 1,5 → 2 |
-| 263 | Dam olish va bayram kuni: kamida 2 hissa | 263 — ikki hissa |
-| 264 | Tungi ish: kamida 1,5 baravar | 264 — 1,5 |
-| 265 | Mehnat normalari, mehnat (lavozim) majburiyatlari bajarilmaganda mehnatga haq to‘lash |  |
-| 266 | Bekor turib qolingan vaqt uchun haq to‘lash |  |
-| 267 | Yaroqsiz bo‘lgan mahsulot tayyorlanganda mehnatga haq to‘lash |  |
-| 268 | Ayrim toifadagi xodimlarning mehnatiga haq to‘lashning o‘ziga xos xususiyatlari |  |
-| 269 | Ish haqidan ushlab qolishni cheklash |  |
-| 270 | Ish haqidan ushlab qolish miqdorlarini cheklash |  |
-| 271 | Xodimning xohishiga ko‘ra amalga oshiriladigan ish haqini tasarruf etish |  |
+| 262 | Ish vaqtidan tashqari ish uchun haq to‘lash | 1,5 → 2 |
+| 263 | Dam olish kunlarida yoki ishlanmaydigan bayram kunlarida mehnatga haq to‘lash | 263 — ikki hissa |
+| 264 | Tungi vaqtdagi mehnat uchun haq to‘lash | 264 — 1,5 |
+| 265 | Mehnat normalari, mehnat (lavozim) majburiyatlari bajarilmaganda mehnatga haq to‘lash | Kim aybdor — shunga qarab |
+| 266 | Bekor turib qolingan vaqt uchun haq to‘lash | 266 — bekor turish |
+| 267 | Yaroqsiz bo‘lgan mahsulot tayyorlanganda mehnatga haq to‘lash | Aybsiz brak — to‘liq haq |
+| 268 | Ayrim toifadagi xodimlarning mehnatiga haq to‘lashning o‘ziga xos xususiyatlari | 268 — alohida toifalar |
+| 269 | Ish haqidan ushlab qolishni cheklash | 269 qachon, 270 qancha |
+| 270 | Ish haqidan ushlab qolish miqdorlarini cheklash | 269 qachon, 270 qancha |
+| 271 | Xodimning xohishiga ko‘ra amalga oshiriladigan ish haqini tasarruf etish | 271 — o‘zi so‘radi |

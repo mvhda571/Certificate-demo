@@ -19,6 +19,8 @@ Jamoa kelishuvini tayyorlash, tuzish yoki o‘zgartirish yuzasidan jamoaviy muzo
 
 Jamoa kelishuvlari yozma shaklda tuziladi.
 
+> Izoh (qonun matni emas): Jamoa kelishuvi hudud, tarmoq yoki respublika darajasida mehnat shartlarini belgilaydi. Eslab qolish: 65 — tashkilotda, 80 — undan yuqorida.
+
 ## 81-modda. Jamoa kelishuvlarining turlari
 
 Tartibga solinadigan munosabatlar sohasiga qarab hududiy, tarmoq va bosh jamoa kelishuvlari tuzilishi mumkin.
@@ -35,11 +37,15 @@ Bosh jamoa kelishuvi uch tomonlama bo‘ladi hamda xodimlar va ish beruvchilarni
 
 Xodimlarning vakillari ish beruvchi yoki ish beruvchining vakili bo‘lmagan ijro etuvchi hokimiyat organidan ular bilan ikki tomonlama kelishuv tuzishni talab qilishga **haqli emas**.
 
+> Izoh (qonun matni emas): Uch turi bor: hududiy, tarmoq va bosh kelishuv. Eslab qolish: 82 hudud, 83 tarmoq, 84 bosh.
+
 ## 82-modda. Hududiy jamoa kelishuvlari
 
 Hududiy jamoa kelishuvlari xodimlar va ish beruvchilarning tegishli vakillik organlari o‘rtasida, taraflarning taklifiga ko‘ra esa mahalliy ijro etuvchi hokimiyat organlari bilan tuziladi.
 
 Hududiy jamoa kelishuvlari xodimlarning tegishli hudud uchun umumiy bo‘lgan mehnat shartlarini, kafolatlari va imtiyozlarini belgilaydi.
+
+> Izoh (qonun matni emas): Hududiy kelishuvni hududdagi xodimlar va ish beruvchilar vakillari tuzadi, mahalliy hokimiyat ham qo‘shilishi mumkin. Eslab qolish: 82 hudud, 83 tarmoq, 84 bosh.
 
 ## 83-modda. Tarmoq jamoa kelishuvlari
 
@@ -47,11 +53,15 @@ Tarmoq jamoa kelishuvlari xodimlar va ish beruvchilarning tegishli vakillari o�
 
 Tarmoq jamoa kelishuvlari tegishli tarmoqni ijtimoiy-iqtisodiy rivojlantirishning asosiy yo‘nalishlarini, mehnat shartlarini va unga haq to‘lashni, tarmoq xodimlari uchun ijtimoiy kafolatlarni belgilaydi.
 
+> Izoh (qonun matni emas): Tarmoq kelishuvini tarmoqdagi vakillar tuzadi, vazirlik ham qo‘shilishi mumkin. Eslab qolish: 82 hudud, 83 tarmoq, 84 bosh.
+
 ## 84-modda. Bosh jamoa kelishuvi
 
 Bosh jamoa kelishuvi a’zolarining soni eng ko‘p bo‘lgan respublika kasaba uyushmalari birlashmasi, o‘z vakolatli vakillari orqali xodimlarning boshqa respublika birlashmalari, o‘z vakolatli vakillari orqali ish beruvchilarning respublika birlashmalari hamda O‘zbekiston Respublikasi Vazirlar Mahkamasi o‘rtasida tuziladi.
 
 Bosh jamoa kelishuvi O‘zbekiston Respublikasida kelishilgan holda ijtimoiy-iqtisodiy siyosat olib borishning asosiy yo‘nalishlarini belgilaydi.
+
+> Izoh (qonun matni emas): Bosh kelishuvni respublika kasaba uyushmalari, ish beruvchilar birlashmalari va hukumat tuzadi. Eslab qolish: 82 hudud, 83 tarmoq, 84 bosh.
 
 ## 85-modda. Jamoa kelishuvlarining mazmuni va tuzilishi
 
@@ -79,6 +89,8 @@ ijtimoiy sheriklikni va uch tomonlama hamkorlikni rivojlantirish, jamoa shartnom
 
 Jamoa kelishuvlarida qonunchilikka zid kelmaydigan boshqa mehnat va ijtimoiy-iqtisodiy masalalarga doir qoidalar bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Mazmunini taraflar belgilaydi: ish haqi, mehnat sharoiti, dam olish va boshqalar. Eslab qolish: 85 — nima yoziladi.
+
 ## 86-modda. Jamoa kelishuvlari shartlarining haqiqiy emasligi
 
 Jamoa kelishuvlarida:
@@ -92,6 +104,8 @@ majburiy mehnatni taqiqlash to‘g‘risidagi talablarni buzadigan;
 ijtimoiy sheriklikning tegishli darajasida hal etilishi mumkin bo‘lgan masalalardan tashqariga chiqadigan shartlar bo‘lmasligi kerak.
 
 Agar jamoa kelishuvida ushbu moddaning birinchi qismida nazarda tutilgan shartlar bo‘lsa, bunday shartlar **haqiqiy emasdir**. Jamoa kelishuvi ayrim shartlarining **haqiqiy emasligi** jamoa kelishuvining umuman **haqiqiy emasligiga** sabab bo‘lmaydi.
+
+> Izoh (qonun matni emas): Kelishuvda xodim ahvolini yomonlashtiradigan yoki kamsitadigan shart bo‘lmaydi. Eslab qolish: 86 — nima yozilmaydi.
 
 ## 87-modda. Jamoa kelishuvlari loyihalarini ishlab chiqish va ushbu kelishuvlarni tuzish tartibi
 
@@ -111,6 +125,8 @@ Hal etilmagan ixtiloflar kelgusidagi jamoaviy muzokaralar predmeti bo‘lishi yo
 
 Jamoa kelishuvi taraflarning vakolatli vakillari tomonidan imzolanadi.
 
+> Izoh (qonun matni emas): Loyiha jamoaviy muzokarada ishlab chiqiladi. Eslab qolish: 87 — loyiha.
+
 ## 88-modda. Jamoa kelishuvlarini xabardor qilish tartibida ro‘yxatga olish
 
 Taraflar tomonidan imzolangan jamoa kelishuvi, uning ilovalari **yetti kunlik** muddatda ijtimoiy-mehnat masalalari bo‘yicha komissiya tomonidan jamoa kelishuvi taraflariga, shuningdek xabardor qilish tartibida ro‘yxatga olish uchun O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining Davlat mehnat inspeksiyasiga yuboriladi.
@@ -121,11 +137,15 @@ Jamoa kelishuvida xodimlarning holatini mehnat to‘g‘risidagi qonunchilikka v
 
 Jamoa kelishuvlarini, ularga doir o‘zgartish va qo‘shimchalarni xabardor qilish tartibida ro‘yxatga olish tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.
 
+> Izoh (qonun matni emas): Imzolangan kelishuv 7 kun ichida ro‘yxatga olishga yuboriladi. Eslab qolish: 88 — 7 kun.
+
 ## 89-modda. Jamoa kelishuvlariga o‘zgartish va qo‘shimchalar kiritish
 
 Jamoa kelishuvlariga o‘zgartish va qo‘shimchalar kiritish taraflarning o‘zaro roziligi bilan ushbu Kodeksda uni tuzish uchun belgilangan tartibda amalga oshiriladi.
 
 Jamoa kelishuvlariga o‘zgartish va qo‘shimchalar ushbu Kodeksning 88-moddasiga muvofiq xabardor qilish tartibida ro‘yxatga olinadi.
+
+> Izoh (qonun matni emas): Kelishuvga o‘zgartirish ikki tomon roziligi bilan kiritiladi. Eslab qolish: 89 — o‘zgartirish.
 
 ## 90-modda. Jamoa kelishuvlarining shaxslar doirasi bo‘yicha amal qilishi
 
@@ -135,9 +155,13 @@ Uch tomonlama jamoa kelishuvi tuzilgan taqdirda uning amal qilishi ushbu kelishu
 
 Bosh jamoa kelishuvi O‘zbekiston Respublikasi hududidagi barcha xodimlar va ish beruvchilarga, shuningdek barcha ijro etuvchi hokimiyat organlariga nisbatan tatbiq etiladi.
 
+> Izoh (qonun matni emas): Kelishuv uni vakillari orqali tuzgan xodimlar va ish beruvchilarga tegishli. Eslab qolish: 90 — kimga.
+
 ## 91-modda. Jamoa kelishuvlarining kuchga kirishi va amal qilish muddati
 
 Jamoa kelishuvi u imzolangan kundan e’tiboran yoki jamoa kelishuvida belgilangan kundan e’tiboran kuchga kiradi hamda ushbu kelishuvda nazarda tutilgan muddat ichida, biroq ko‘pi bilan **uch yil** amal qiladi. Ko‘rsatilgan muddat tugagach, jamoa kelishuvi taraflar yangisini tuzguniga yoki amaldagi jamoa kelishuviga o‘zgartish va qo‘shimchalar kiritguniga qadar bo‘lgan davrda amal qiladi. Jamoa kelishuvining amal qilish muddati tugaguniga qadar taraflar uni uzaytirishi mumkin.
+
+> Izoh (qonun matni emas): Kelishuv ko‘pi bilan 3 yil amal qiladi. Eslab qolish: 71 va 91 — ikkalasi 3 yil.
 
 ## 92-modda. Jamoa kelishuvlarini e’lon qilish
 
@@ -147,25 +171,29 @@ Xabardor qilish tartibida ro‘yxatdan o‘tgan hududiy va tarmoq jamoa kelishuv
 
 Bosh jamoa kelishuvi imzolangan kundan e’tiboran **o‘n kundan** kechiktirmay O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining rasmiy veb-saytida e’lon qilinadi.
 
+> Izoh (qonun matni emas): Kelishuv 10 kun ichida ommaviy axborotda yoki saytda e’lon qilinadi. Eslab qolish: 92 — 10 kun.
+
 ## 93-modda. Jamoa kelishuvlarining bajarilishi ustidan nazorat
 
 Jamoa kelishuvlarining bajarilishi ustidan nazorat ularning taraflari, ijtimoiy-mehnat masalalari bo‘yicha komissiyalar, shuningdek O‘zbekiston Respublikasi Kambag‘allikni qisqartirish va bandlik vazirligining tegishli organlari hamda boshqa vakolatli organlar tomonidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Bajarilishini tomonlar, komissiyalar va mehnat organlari nazorat qiladi. Eslab qolish: 93 — nazorat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 80 | Jamoa kelishuvlarining tushunchasi va shakli |
-| 81 | Jamoa kelishuvlarining turlari |
-| 82 | Hududiy jamoa kelishuvlari |
-| 83 | Tarmoq jamoa kelishuvlari |
-| 84 | Bosh jamoa kelishuvi |
-| 85 | Jamoa kelishuvlarining mazmuni va tuzilishi |
-| 86 | Jamoa kelishuvlari shartlarining haqiqiy emasligi |
-| 87 | Jamoa kelishuvlari loyihalarini ishlab chiqish va ushbu kelishuvlarni tuzish tartibi |
-| 88 | Jamoa kelishuvlarini xabardor qilish tartibida ro‘yxatga olish |
-| 89 | Jamoa kelishuvlariga o‘zgartish va qo‘shimchalar kiritish |
-| 90 | Jamoa kelishuvlarining shaxslar doirasi bo‘yicha amal qilishi |
-| 91 | Jamoa kelishuvlarining kuchga kirishi va amal qilish muddati |
-| 92 | Jamoa kelishuvlarini e’lon qilish |
-| 93 | Jamoa kelishuvlarining bajarilishi ustidan nazorat |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 80 | Jamoa kelishuvlarining tushunchasi va shakli | 65 — tashkilotda, 80 — undan yuqorida |
+| 81 | Jamoa kelishuvlarining turlari | 82 hudud, 83 tarmoq, 84 bosh |
+| 82 | Hududiy jamoa kelishuvlari | 82 hudud, 83 tarmoq, 84 bosh |
+| 83 | Tarmoq jamoa kelishuvlari | 82 hudud, 83 tarmoq, 84 bosh |
+| 84 | Bosh jamoa kelishuvi | 82 hudud, 83 tarmoq, 84 bosh |
+| 85 | Jamoa kelishuvlarining mazmuni va tuzilishi | 85 — nima yoziladi |
+| 86 | Jamoa kelishuvlari shartlarining haqiqiy emasligi | 86 — nima yozilmaydi |
+| 87 | Jamoa kelishuvlari loyihalarini ishlab chiqish va ushbu kelishuvlarni tuzish tartibi | 87 — loyiha |
+| 88 | Jamoa kelishuvlarini xabardor qilish tartibida ro‘yxatga olish | 88 — 7 kun |
+| 89 | Jamoa kelishuvlariga o‘zgartish va qo‘shimchalar kiritish | 89 — o‘zgartirish |
+| 90 | Jamoa kelishuvlarining shaxslar doirasi bo‘yicha amal qilishi | 90 — kimga |
+| 91 | Jamoa kelishuvlarining kuchga kirishi va amal qilish muddati | 71 va 91 — ikkalasi 3 yil |
+| 92 | Jamoa kelishuvlarini e’lon qilish | 92 — 10 kun |
+| 93 | Jamoa kelishuvlarining bajarilishi ustidan nazorat | 93 — nazorat |

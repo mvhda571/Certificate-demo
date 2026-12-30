@@ -1,606 +1,606 @@
 {
  "midterm": [
   {
-   "q": "“Mehnat haqidagi boshqa huquqiy hujjatlar” qaysi moddada belgilangan?",
+   "q": "Bo‘sh joyni to‘ldiring (60-modda): Ijtimoiy sheriklik taraflari tegishli so‘rov olingan kundan e’tiboran _____ haftadan kechiktirmay jamoaviy muzokaralar olib borish uchun zarur bo‘lgan o‘zidagi mavjud axborotni bir-biriga taqdim etishi kerak.",
    "o": [
-    "4-modda",
-    "7-modda",
-    "1-modda",
-    "12-modda"
+    "ikki",
+    "besh",
+    "bir",
+    "olti"
    ],
-   "a": 3,
-   "e": "Mehnat kodeksi, 12-modda.",
-   "t": 2
+   "a": 0,
+   "e": "Ijtimoiy sheriklik taraflari tegishli so‘rov olingan kundan e’tiboran ikki haftadan kechiktirmay jamoaviy muzokaralar olib borish uchun zarur bo‘lgan o‘zidagi mavjud axborotni bir-biriga taqdim etishi kerak.",
+   "t": 7
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (242-modda): 1941 — 1945-yillardagi urush qatnashchilariga va imtiyozlari bo‘yicha ularga tenglashtirilgan shaxslarga — har yili _____ kalendar kungacha;",
+   "q": "“Mehnat shartnomasi bekor qilinganda hisob-kitob qilish muddatlari” qaysi moddada belgilangan?",
    "o": [
-    "o‘n besh",
-    "uch",
-    "o‘n to‘rt",
-    "o‘ttiz"
+    "265-modda",
+    "259-modda",
+    "254-modda",
+    "253-modda"
    ],
    "a": 2,
-   "e": "1941 — 1945-yillardagi urush qatnashchilariga va imtiyozlari bo‘yicha ularga tenglashtirilgan shaxslarga — har yili o‘n to‘rt kalendar kungacha;",
+   "e": "Mehnat kodeksi, 254-modda.",
+   "t": 24
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (221-modda): Qonunchilikda nazarda tutilgan hollarda ayrim toifadagi xodimlarga beriladigan har yilgi asosiy va qo‘shimcha mehnat ta’tillarining davomiyligi _____ kunlik ish haftasi hisobidan kalendar bo‘yicha ish kunlarida hisoblab chiqariladi.",
+   "o": [
+    "olti",
+    "ikki",
+    "bir",
+    "yigirma"
+   ],
+   "a": 0,
+   "e": "Qonunchilikda nazarda tutilgan hollarda ayrim toifadagi xodimlarga beriladigan har yilgi asosiy va qo‘shimcha mehnat ta’tillarining davomiyligi olti kunlik ish haftasi hisobidan kalendar bo‘yicha ish kunlarida hisoblab chiqariladi.",
+   "t": 21
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Mehnat sharti qanday belgilangan bo‘lsa, shunday o‘zgartiriladi, odatda kelishuv bilan”?",
+   "o": [
+    "Dastlabki sinov muddati",
+    "Xodimni boshqa ishga o‘tkazish",
+    "Mehnat shartlarini belgilash va o‘zgartirish tartibi",
+    "Ish beruvchining boshqa joyga ko‘chishi munosabati bilan joyning o‘zgarishi"
+   ],
+   "a": 2,
+   "e": "Mehnat kodeksi, 135-modda. Mehnat shartlarini belgilash va o‘zgartirish tartibi.",
+   "t": 14
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Ish beruvchi ajratilgan ish o‘rinlariga mehnat organi yuborgan ehtiyojmandlarni oladi”?",
+   "o": [
+    "Ish o‘rinlarining belgilangan eng kam soni hisobiga ishga joylashtirish",
+    "Mehnat shartnomasining muddati",
+    "Aholining ijtimoiy ehtiyojmand toifalarini ishga joylashtirish sohasidagi qo‘shimcha kafolatlar",
+    "Mehnat shartnomasining shakli"
+   ],
+   "a": 0,
+   "e": "Mehnat kodeksi, 99-modda. Ish o‘rinlarining belgilangan eng kam soni hisobiga ishga joylashtirish.",
+   "t": 11
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Majburiy tibbiy ko‘rik xarajatini ish beruvchi to‘laydi”?",
+   "o": [
+    "Mehnat tartibini tartibga soluvchi ichki hujjatlar qoidalarining haqiqiy emasligi",
+    "Xodimning majburiy tibbiy ko‘rikdan o‘tishi bilan bog‘liq xarajatlarni kompensatsiya qilish",
+    "Ichki mehnat tartibi qoidalari",
+    "Mehnat intizomi tushunchasi va uni ta’minlash usullari"
+   ],
+   "a": 1,
+   "e": "Mehnat kodeksi, 292-modda. Xodimning majburiy tibbiy ko‘rikdan o‘tishi bilan bog‘liq xarajatlarni kompensatsiya qilish.",
+   "t": 27
+  },
+  {
+   "q": "Mehnat kodeksining 242-moddasi nima haqida?",
+   "o": [
+    "Xodimning talabiga ko‘ra majburiy tartibda ish haqi saqlanmagan holda ta’til berish",
+    "Mehnatga haq to‘lashning eng kam miqdorini belgilash",
+    "Har yilgi mehnat ta’tilining bir qismini keyingi ish yiliga ko‘chirish",
+    "Har yilgi mehnat ta’tilini pulli kompensatsiya bilan almashtirish"
+   ],
+   "a": 0,
+   "e": "242-modda: Xodimning talabiga ko‘ra majburiy tartibda ish haqi saqlanmagan holda ta’til berish.",
    "t": 22
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (92-modda): Jamoa kelishuvlari imzolangan kundan e’tiboran _____ kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
+   "q": "“Ota-onadan birining (ota-onaning o‘rnini bosuvchi shaxsning) yozma roziligi mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar” qaysi moddada belgilangan?",
    "o": [
-    "yigirma",
-    "o‘n besh",
-    "o‘ttiz",
-    "o‘n"
+    "31-modda",
+    "43-modda",
+    "30-modda",
+    "21-modda"
    ],
-   "a": 3,
-   "e": "Jamoa kelishuvlari imzolangan kundan e’tiboran o‘n kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
-   "t": 9
-  },
-  {
-   "q": "“Mehnat huquqlarining tengligi, mehnat va mashg‘ulotlar sohasida kamsitishni taqiqlash prinsipi” qaysi moddada belgilangan?",
-   "o": [
-    "6-modda",
-    "7-modda",
-    "4-modda",
-    "16-modda"
-   ],
-   "a": 2,
-   "e": "Mehnat kodeksi, 4-modda.",
-   "t": 1
-  },
-  {
-   "q": "Mehnat kodeksining 2-moddasi nima haqida?",
-   "o": [
-    "Ushbu Kodeksda nazarda tutilgan muddatlarni hisoblash",
-    "Ushbu Kodeks bilan tartibga solinadigan munosabatlar",
-    "Ushbu Kodeksning asosiy vazifalari",
-    "Mehnat to‘g‘risidagi qonunchilik"
-   ],
-   "a": 2,
-   "e": "2-modda: Ushbu Kodeksning asosiy vazifalari.",
-   "t": 1
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (116-modda): _____ ish kunidan kechiktirmay boshqa tarafni yozma shaklda ogohlantirgan holda xodim qo‘shimcha ishni bajarishni muddatidan oldin rad etish, ish beruvchi esa uni bajarish to‘g‘risidagi topshiriqlarni muddatidan oldin bekor qilish huquqiga ega.",
-   "o": [
-    "o‘n besh",
-    "sakkiz",
-    "bir",
-    "uch"
-   ],
-   "a": 3,
-   "e": "Uch ish kunidan kechiktirmay boshqa tarafni yozma shaklda ogohlantirgan holda xodim qo‘shimcha ishni bajarishni muddatidan oldin rad etish, ish beruvchi esa uni bajarish to‘g‘risidagi topshiriqlarni muddatidan oldin bekor qilish huquqiga ega.",
-   "t": 13
+   "a": 0,
+   "e": "Mehnat kodeksi, 31-modda.",
+   "t": 3
   },
   {
    "q": "Bo‘sh joyni to‘ldiring (189-modda): Ish smenasining davomiyligi _____ soat bo‘lganida, shuningdek mehnat sharoitlari o‘ta zararli va o‘ta xavfli ishlarda ish vaqtidan tashqari ishlarga yo‘l qo‘yilmaydi.",
    "o": [
-    "bir",
-    "uch",
+    "o‘n",
     "yigirma",
-    "o‘n ikki"
+    "o‘n ikki",
+    "o‘n besh"
    ],
-   "a": 3,
+   "a": 2,
    "e": "Ish smenasining davomiyligi o‘n ikki soat bo‘lganida, shuningdek mehnat sharoitlari o‘ta zararli va o‘ta xavfli ishlarda ish vaqtidan tashqari ishlarga yo‘l qo‘yilmaydi.",
    "t": 18
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (171-modda): Xodim tomonidan o‘z vaqtida talab qilib olinmagan mehnat daftarchasi ish beruvchi tomonidan xodim mehnat daftarchasini berish to‘g‘risida murojaat qilgan kundan e’tiboran _____ kundan kechiktirmay berilishi kerak.",
+   "q": "Mehnat kodeksining 259-moddasi nima haqida?",
    "o": [
-    "uch",
-    "besh",
-    "o‘n besh",
-    "o‘n"
-   ],
-   "a": 0,
-   "e": "Xodim tomonidan o‘z vaqtida talab qilib olinmagan mehnat daftarchasi ish beruvchi tomonidan xodim mehnat daftarchasini berish to‘g‘risida murojaat qilgan kundan e’tiboran uch kundan kechiktirmay berilishi kerak.",
-   "t": 17
-  },
-  {
-   "q": "Mehnat kodeksining 247-moddasi nima haqida?",
-   "o": [
-    "Mehnatga haq to‘lash shartlarini o‘zgartirish",
-    "Rag‘batlantiruvchi xususiyatga ega to‘lovlar",
-    "Ijtimoiy ta’tillar tushunchasi",
-    "Mehnat shartnomasi bekor qilinganda hisob-kitob qilish muddatlari"
-   ],
-   "a": 0,
-   "e": "247-modda: Mehnatga haq to‘lash shartlarini o‘zgartirish.",
-   "t": 23
-  },
-  {
-   "q": "Mehnat kodeksining 18-moddasi nima haqida?",
-   "o": [
-    "Mehnat haqidagi boshqa huquqiy hujjatlar qoidalarining va mehnat shartnomasi shartlarining haqiqiy emasligi",
-    "Ish beruvchining yakka tartibdagi huquqiy hujjatlari",
-    "Ushbu Kodeksda nazarda tutilgan muddatlarni hisoblash",
-    "Ish beruvchining mehnatga oid huquq layoqati va muomala layoqati"
+    "O‘rtacha ish haqi va uni hisoblab chiqarish tartibi",
+    "Bir necha kasbda (lavozimda) ishlaganda, xizmat ko‘rsatish doirasi kengayganda va ish hajmi ko‘payganda mehnatga haq to‘lash",
+    "Xodimning xohishiga ko‘ra amalga oshiriladigan ish haqini tasarruf etish",
+    "Ish haqidan ushlab qolishni cheklash"
    ],
    "a": 1,
-   "e": "18-modda: Ish beruvchining yakka tartibdagi huquqiy hujjatlari.",
-   "t": 2
+   "e": "259-modda: Bir necha kasbda (lavozimda) ishlaganda, xizmat ko‘rsatish doirasi kengayganda va ish hajmi ko‘payganda mehnatga haq to‘lash.",
+   "t": 24
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (237-modda): Bola _____ yoshga to‘lguniga qadar uni parvarishlash ta’tilida bo‘lgan davrida bolani haqiqatda parvarishlayotgan bolaning ota-onasidan biriga (vasiysiga), buvisiga, bobosiga yoki boshqa qarindoshiga qonunchilikda belgilangan miqdorda va tartibda bolani parvarishlash nafaqasi to‘lanadi.",
+   "q": "Bo‘sh joyni to‘ldiring (270-modda): Har bir to‘lov chog‘ida ish haqidan ushlab qolingan mablag‘larning umumiy summasi xodimga haqiqatda hisoblangan ish haqining _____ foizidan oshishi mumkin emas.",
    "o": [
-    "o‘ttiz besh",
-    "o‘n to‘rt",
-    "o‘n sakkiz",
-    "ikki"
+    "o‘n",
+    "ellik",
+    "yigirma",
+    "o‘ttiz"
    ],
-   "a": 3,
-   "e": "Bola ikki yoshga to‘lguniga qadar uni parvarishlash ta’tilida bo‘lgan davrida bolani haqiqatda parvarishlayotgan bolaning ota-onasidan biriga (vasiysiga), buvisiga, bobosiga yoki boshqa qarindoshiga qonunchilikda belgilangan miqdorda va tartibda bolani parvarishlash nafaqasi to‘lanadi.",
-   "t": 22
+   "a": 1,
+   "e": "Har bir to‘lov chog‘ida ish haqidan ushlab qolingan mablag‘larning umumiy summasi xodimga haqiqatda hisoblangan ish haqining ellik foizidan oshishi mumkin emas.",
+   "t": 25
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (166-modda): Ish beruvchi kasaba uyushmasi qo‘mitasiga yoxud kasaba uyushmalari tegishli birlashmasiga xodimlarning ehtimol tutilgan ishdan bo‘shatilishi to‘g‘risidagi axborotni o‘z vaqtida, kamida _____ oy oldin taqdim etadi va ishdan bo‘shatish oqibatlarini yumshatishga qaratilgan maslahatlashuvlar o‘tkazadi.",
+   "q": "Bo‘sh joyni to‘ldiring (73-modda): Tashkilotni qayta tashkil etish yakunlangan paytdan e’tiboran _____ oy ichida jamoaviy muzokaralarning istalgan tarafi amaldagi jamoa shartnomasini qayta ko‘rib chiqish yoki o‘z kuchida saqlab qolish to‘g‘risida taklif kiritishga haqli.",
    "o": [
     "bir",
-    "uch",
-    "yigirma",
-    "ikki"
-   ],
-   "a": 3,
-   "e": "Ish beruvchi kasaba uyushmasi qo‘mitasiga yoxud kasaba uyushmalari tegishli birlashmasiga xodimlarning ehtimol tutilgan ishdan bo‘shatilishi to‘g‘risidagi axborotni o‘z vaqtida, kamida ikki oy oldin taqdim etadi va ishdan bo‘shatish oqibatlarini yumshatishga qaratilgan maslahatlashuvlar o‘tkazadi.",
-   "t": 16
-  },
-  {
-   "q": "Mehnat kodeksining 11-moddasi nima haqida?",
-   "o": [
-    "Mehnat to‘g‘risidagi qonunchilikning va mehnat haqidagi boshqa huquqiy hujjatlarning o‘zaro nisbati",
-    "Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi",
-    "Mehnat to‘g‘risidagi qonunchilikning amal qilish sohasi",
-    "Mehnat to‘g‘risidagi qonunchilikning, mehnat haqidagi boshqa huquqiy hujjatlarning va mehnat shartnomasining o‘zaro nisbati"
-   ],
-   "a": 2,
-   "e": "11-modda: Mehnat to‘g‘risidagi qonunchilikning amal qilish sohasi.",
-   "t": 2
-  },
-  {
-   "q": "Mehnat kodeksining 42-moddasi nima haqida?",
-   "o": [
-    "Ijtimoiy-mehnat masalalari bo‘yicha hududiy komissiyalar",
-    "Ijtimoiy-mehnat masalalari bo‘yicha komissiya a’zosining faoliyatini tugatish yoki uni vaqtincha almashtirish",
-    "Xodimlarning vakilligi",
-    "Ijtimoiy-mehnat masalalari bo‘yicha komissiyalarning vakolatlari"
-   ],
-   "a": 2,
-   "e": "42-modda: Xodimlarning vakilligi.",
-   "t": 5
-  },
-  {
-   "q": "“Jamoaviy muzokaralar olib borish” qaysi moddada belgilangan?",
-   "o": [
-    "59-modda",
-    "58-modda",
-    "51-modda",
-    "62-modda"
-   ],
-   "a": 3,
-   "e": "Mehnat kodeksi, 62-modda.",
-   "t": 7
-  },
-  {
-   "q": "Mehnat kodeksining 8¹-moddasi nima haqida?",
-   "o": [
-    "Mehnat va mashg‘ulotlar sohasida shahvoniy shilqimlikka yo‘l qo‘ymaslik",
-    "Yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni huquqiy jihatdan tartibga solishning asosiy prinsiplari",
-    "Xodimning mehnatga oid huquq layoqati va muomala layoqati",
-    "Xodimning huquqlari"
-   ],
-   "a": 0,
-   "e": "8¹-modda: Mehnat va mashg‘ulotlar sohasida shahvoniy shilqimlikka yo‘l qo‘ymaslik.",
-   "t": 1
-  },
-  {
-   "q": "Mehnat kodeksining 64-moddasi nima haqida?",
-   "o": [
-    "Jamoaviy muzokaralarda ishtirok etadigan shaxslarga beriladigan kafolatlar va kompensatsiyalar",
-    "Jamoaviy muzokaralar jarayonida yuzaga kelgan ixtiloflarni hal etish",
-    "Jamoaviy muzokaralar olib borish",
-    "Jamoa shartnomasini tuzish zarurligi to‘g‘risida qaror qabul qilish"
-   ],
-   "a": 0,
-   "e": "64-modda: Jamoaviy muzokaralarda ishtirok etadigan shaxslarga beriladigan kafolatlar va kompensatsiyalar.",
-   "t": 7
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (230-modda): _____ yoshga to‘lmagan xodimlarga, nogironligi bo‘lgan xodimlarga har yilgi mehnat ta’tilini, shuningdek ushbu Kodeksning 481 va 483-moddalarida ko‘rsatilgan har yilgi qo‘shimcha ta’tillarni bermaslik taqiqlanadi.",
-   "o": [
-    "o‘n to‘rt",
-    "yigirma bir",
-    "o‘n sakkiz",
-    "o‘n olti"
-   ],
-   "a": 2,
-   "e": "O‘n sakkiz yoshga to‘lmagan xodimlarga, nogironligi bo‘lgan xodimlarga har yilgi mehnat ta’tilini, shuningdek ushbu Kodeksning 481 va 483-moddalarida ko‘rsatilgan har yilgi qo‘shimcha ta’tillarni bermaslik taqiqlanadi.",
-   "t": 22
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (58-modda): Ijtimoiy-mehnat masalalari bo‘yicha komissiyalarning majlislari ish rejasiga muvofiq, biroq kalendar yil davomida kamida _____ marta o‘tkaziladi.",
-   "o": [
-    "ikki",
-    "uch",
+    "o‘n besh",
     "o‘n",
     "besh"
    ],
    "a": 0,
-   "e": "Ijtimoiy-mehnat masalalari bo‘yicha komissiyalarning majlislari ish rejasiga muvofiq, biroq kalendar yil davomida kamida ikki marta o‘tkaziladi.",
-   "t": 6
+   "e": "Tashkilotni qayta tashkil etish yakunlangan paytdan e’tiboran bir oy ichida jamoaviy muzokaralarning istalgan tarafi amaldagi jamoa shartnomasini qayta ko‘rib chiqish yoki o‘z kuchida saqlab qolish to‘g‘risida taklif kiritishga haqli.",
+   "t": 8
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (207-modda): _____ kunlik va olti kunlik ish haftasida umumiy dam olish kuni yakshanbadir.",
+   "q": "Bo‘sh joyni to‘ldiring (127-modda): Ish beruvchi ishga qabul qilish to‘g‘risidagi buyruq asosida xodimning mehnat daftarchasiga ishga qabul qilish to‘g‘risidagi yozuvni qayd etadi, xodim ushbu yozuv bilan _____ kun ichida tanishtirilishi kerak.",
    "o": [
-    "sakkiz",
-    "besh",
-    "o‘ttiz",
+    "uch",
+    "o‘n",
+    "yigirma",
     "bir"
    ],
-   "a": 1,
-   "e": "Besh kunlik va olti kunlik ish haftasida umumiy dam olish kuni yakshanbadir.",
+   "a": 0,
+   "e": "Ish beruvchi ishga qabul qilish to‘g‘risidagi buyruq asosida xodimning mehnat daftarchasiga ishga qabul qilish to‘g‘risidagi yozuvni qayd etadi, xodim ushbu yozuv bilan uch kun ichida tanishtirilishi kerak.",
+   "t": 13
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Dam olish va bayram kunidagi ish kamida 2 hissa haq bilan”?",
+   "o": [
+    "Tungi vaqtdagi mehnat uchun haq to‘lash",
+    "Ish haqidan ushlab qolish miqdorlarini cheklash",
+    "Dam olish kunlarida yoki ishlanmaydigan bayram kunlarida mehnatga haq to‘lash",
+    "Ayrim toifadagi xodimlarning mehnatiga haq to‘lashning o‘ziga xos xususiyatlari"
+   ],
+   "a": 2,
+   "e": "Mehnat kodeksi, 263-modda. Dam olish kunlarida yoki ishlanmaydigan bayram kunlarida mehnatga haq to‘lash.",
+   "t": 25
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Keyingi yillarda ta’til jadval bo‘yicha. Xodimga 15 kun oldin xabar beriladi”?",
+   "o": [
+    "Ijtimoiy ta’tillar tushunchasi",
+    "Har yilgi mehnat ta’tilini pulli kompensatsiya bilan almashtirish",
+    "Ikkinchi va keyingi ish yillari uchun har yilgi mehnat ta’tilini berish tartibi",
+    "Har yilgi mehnat ta’tili davomiyligini ishlab berilgan vaqtga mutanosib ravishda hisoblab chiqarish hollari"
+   ],
+   "a": 2,
+   "e": "Mehnat kodeksi, 228-modda. Ikkinchi va keyingi ish yillari uchun har yilgi mehnat ta’tilini berish tartibi.",
+   "t": 21
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Tushlik tanaffusi 30 daqiqadan 2 soatgacha, ish vaqtiga kirmaydi”?",
+   "o": [
+    "Dam olish vaqti tushunchasi va turlari",
+    "Dam olish kunlari (har haftalik uzluksiz dam olish)",
+    "Xodimlarni dam olish kunlari va ishlanmaydigan bayram kunlari ularning roziligisiz ishga jalb etishning alohida hollari",
+    "Dam olish va ovqatlanish uchun tanaffuslar"
+   ],
+   "a": 3,
+   "e": "Mehnat kodeksi, 204-modda. Dam olish va ovqatlanish uchun tanaffuslar.",
    "t": 20
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (92-modda): Jamoa kelishuvlari imzolangan kundan e’tiboran _____ kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
+   "o": [
+    "uch",
+    "o‘n",
+    "yigirma",
+    "olti"
+   ],
+   "a": 1,
+   "e": "Jamoa kelishuvlari imzolangan kundan e’tiboran o‘n kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
+   "t": 9
+  },
+  {
+   "q": "Mehnat kodeksining 42-moddasi nima haqida?",
+   "o": [
+    "Ijtimoiy-mehnat masalalari bo‘yicha komissiyalarning vakolatlari",
+    "Xodimlarning vakilligi",
+    "Ijtimoiy-mehnat masalalari bo‘yicha komissiyalar vakolatlarining muddati",
+    "Xodimlarning birlashish huquqi"
+   ],
+   "a": 1,
+   "e": "42-modda: Xodimlarning vakilligi.",
+   "t": 5
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Mehnat munosabatining ikki tomoni: xodim va ish beruvchi”?",
+   "o": [
+    "Mehnat to‘g‘risidagi qonunchilikning amal qilish sohasi",
+    "Xodim va ish beruvchi yakka tartibdagi mehnatga oid munosabatlarning subyektlari sifatida",
+    "Lavozimga tayinlash yoki lavozimga tasdiqlash natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar",
+    "Xodimning majburiyatlari"
+   ],
+   "a": 1,
+   "e": "Mehnat kodeksi, 19-modda. Xodim va ish beruvchi yakka tartibdagi mehnatga oid munosabatlarning subyektlari sifatida.",
+   "t": 3
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (160-modda): Xodim nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugaguniga qadar muddatli mehnat shartnomasini _____ kalendar kun oldin bu haqda ish beruvchini yozma shaklda ogohlantirgan holda bekor qilishga haqli.",
+   "o": [
+    "besh",
+    "o‘n besh",
+    "o‘n to‘rt",
+    "uch"
+   ],
+   "a": 2,
+   "e": "Xodim nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugaguniga qadar muddatli mehnat shartnomasini o‘n to‘rt kalendar kun oldin bu haqda ish beruvchini yozma shaklda ogohlantirgan holda bekor qilishga haqli.",
+   "t": 16
   }
  ],
  "final": [
   {
-   "q": "Mehnat kodeksining 20-moddasi nima haqida?",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Norma doimiy yoki vaqtinchalik bo‘ladi”?",
    "o": [
-    "Mehnat haqidagi boshqa huquqiy hujjatlar",
-    "Mehnat haqidagi boshqa huquqiy hujjatlar qoidalarining va mehnat shartnomasi shartlarining haqiqiy emasligi",
-    "Lavozimga saylanish yoki tegishli lavozimni egallash uchun tanlovdan o‘tish natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar",
-    "Xodimning mehnatga oid huquq layoqati va muomala layoqati"
+    "Kafolatli to‘lovlar va kafolatli qo‘shimcha to‘lovlar tushunchalari",
+    "Mehnat normalarining amal qilish muddati",
+    "Mehnat normasining turlari",
+    "Bekor turib qolingan vaqt uchun haq to‘lash"
    ],
-   "a": 3,
-   "e": "20-modda: Xodimning mehnatga oid huquq layoqati va muomala layoqati.",
-   "t": 3
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (498-modda): Vaqtinchalik xodimlarga mehnat ta’tillari beriladi yoki mehnat shartnomasi bekor qilinganda ularning xohishiga ko‘ra ishning har _____ oyi uchun ikki ish kuni hisobidan kompensatsiya to‘lanadi.",
-   "o": [
-    "olti",
-    "sakkiz",
-    "bir",
-    "yigirma"
-   ],
-   "a": 2,
-   "e": "Vaqtinchalik xodimlarga mehnat ta’tillari beriladi yoki mehnat shartnomasi bekor qilinganda ularning xohishiga ko‘ra ishning har bir oyi uchun ikki ish kuni hisobidan kompensatsiya to‘lanadi.",
-   "t": 46
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (427-modda): I va II guruh nogironligi bo‘lgan xodimlar uchun kunlik ishning (smenaning) davomiyligi tibbiy-ijtimoiy ekspert komissiyasining tavsiyalariga muvofiq belgilanadi, lekin _____ kunlik ish haftasida — olti soatdan, besh kunlik ish haftasida — yetti soatu o‘ttiz daqiqadan ortib ketmasligi kerak.",
-   "o": [
-    "uch",
-    "o‘ttiz",
-    "olti",
-    "o‘n"
-   ],
-   "a": 2,
-   "e": "I va II guruh nogironligi bo‘lgan xodimlar uchun kunlik ishning (smenaning) davomiyligi tibbiy-ijtimoiy ekspert komissiyasining tavsiyalariga muvofiq belgilanadi, lekin olti kunlik ish haftasida — olti soatdan, besh kunlik ish haftasida — yetti soatu o‘ttiz daqiqadan ortib ketmasligi kerak.",
-   "t": 40
+   "a": 1,
+   "e": "Mehnat kodeksi, 275-modda. Mehnat normalarining amal qilish muddati.",
+   "t": 26
   },
   {
    "q": "Mehnat kodeksining 37-moddasi nima haqida?",
    "o": [
-    "Vakolatli davlat organlari tomonidan ishga yuborish munosabati bilan mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar",
-    "Mehnat sohasidagi ijtimoiy sheriklikni amalga oshirish shakllari",
     "Xodimlarning birlashish huquqi",
-    "Ish beruvchining huquqlari"
+    "Lavozimga tayinlash yoki lavozimga tasdiqlash natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar",
+    "Ijtimoiy sheriklik taraflari",
+    "Xodimlarning vakillik organlari tarkibiga saylangan shaxslarga beriladigan mehnat kafolatlari"
    ],
-   "a": 2,
+   "a": 0,
    "e": "37-modda: Xodimlarning birlashish huquqi.",
    "t": 4
   },
   {
-   "q": "Mehnat kodeksining 403-moddasi nima haqida?",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Tarmoq kelishuvini tarmoqdagi vakillar tuzadi, vazirlik ham qo‘shilishi mumkin”?",
    "o": [
-    "Homilador ayollar va oilaviy vazifalarni bajarish bilan mashg‘ul shaxslarga to‘liqsiz ish vaqti belgilash",
-    "Homilador ayollarga antenatal (tug‘ruqqacha) parvarishlash uchun qo‘shimcha bo‘sh kunlar berilishi",
-    "O‘n sakkiz yoshgacha bo‘lgan shaxslarning mehnat huquqlari",
-    "Ikki yoshga to‘lmagan bola parvarishini amalga oshirayotgan ota-onadan birini (vasiyni) boshqa ishga o‘tkazish"
+    "Jamoa kelishuvlarining tushunchasi va shakli",
+    "Jamoa shartnomasining bajarilishi ustidan nazorat",
+    "Jamoa shartnomasi amal qilishining boshqa hollarda saqlanib qolishi",
+    "Tarmoq jamoa kelishuvlari"
    ],
-   "a": 1,
-   "e": "403-modda: Homilador ayollarga antenatal (tug‘ruqqacha) parvarishlash uchun qo‘shimcha bo‘sh kunlar berilishi.",
-   "t": 38
+   "a": 3,
+   "e": "Mehnat kodeksi, 83-modda. Tarmoq jamoa kelishuvlari.",
+   "t": 9
   },
   {
-   "q": "“Xodim tomonidan zararning o‘rnini ixtiyoriy ravishda qoplash” qaysi moddada belgilangan?",
+   "q": "Bo‘sh joyni to‘ldiring (493-modda): Mavsumiy xodimlar ishning har _____ oyi uchun kamida ikki kalendar kun hisobidan haq to‘lanadigan mehnat ta’tili olish huquqiga ega.",
    "o": [
-    "358-modda",
-    "346-modda",
-    "350-modda",
-    "340-modda"
+    "sakkiz",
+    "uch",
+    "bir",
+    "o‘n"
    ],
-   "a": 1,
-   "e": "Mehnat kodeksi, 346-modda.",
-   "t": 32
+   "a": 2,
+   "e": "Mavsumiy xodimlar ishning har bir oyi uchun kamida ikki kalendar kun hisobidan haq to‘lanadigan mehnat ta’tili olish huquqiga ega.",
+   "t": 45
   },
   {
-   "q": "“Yakka tartibdagi mehnat nizosini mehnat nizolari bo‘yicha komissiyada ko‘rib chiqish tartibi” qaysi moddada belgilangan?",
+   "q": "“Yakka tartibdagi mehnat nizosini mehnat nizolari bo‘yicha komissiyada ko‘rib chiqish uchun tayyorlash” qaysi moddada belgilangan?",
    "o": [
-    "551-modda",
-    "555-modda",
-    "554-modda",
-    "563-modda"
+    "546-modda",
+    "548-modda",
+    "562-modda",
+    "550-modda"
    ],
-   "a": 0,
-   "e": "Mehnat kodeksi, 551-modda.",
+   "a": 3,
+   "e": "Mehnat kodeksi, 550-modda.",
    "t": 52
   },
   {
-   "q": "“Mehnatga haq to‘lashning ishbay tizimida narxlarni aniqlash” qaysi moddada belgilangan?",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Intizomiy javobgarlik — intizomiy qilmish uchun jazo chorasi qo‘llanishi”?",
    "o": [
-    "276-modda",
-    "280-modda",
-    "277-modda",
-    "284-modda"
+    "Xizmat tekshiruvini o‘tkazish muddati",
+    "Ichki mehnat tartibi qoidalari",
+    "Xodimning intizomiy javobgarligi",
+    "Kompensatsiya to‘lovlarini moliyalashtirish manbalari"
    ],
    "a": 2,
-   "e": "Mehnat kodeksi, 277-modda.",
-   "t": 26
-  },
-  {
-   "q": "Mehnat kodeksining 410-moddasi nima haqida?",
-   "o": [
-    "Oilaviy vazifalarni bajarish bilan mashg‘ul shaxslardan biriga kafolatlar berish sharti",
-    "O‘n sakkiz yoshgacha bo‘lgan shaxslarning mehnat huquqlari",
-    "Homilador ayollar va oilaviy vazifalarni bajarish bilan mashg‘ul shaxslarga to‘liqsiz ish vaqti belgilash",
-    "O‘n ikki yoshga to‘lmagan bolalarning yoki o‘n olti yoshga to‘lmagan nogironligi bo‘lgan bolaning ota-onasidan birining (ota-ona o‘rnini bosuvchi shaxsning) ish haqi saqlanmagan holda ta’til olish huquqi"
-   ],
-   "a": 0,
-   "e": "410-modda: Oilaviy vazifalarni bajarish bilan mashg‘ul shaxslardan biriga kafolatlar berish sharti.",
-   "t": 39
-  },
-  {
-   "q": "“Ish beruvchilarning birlashish huquqi” qaysi moddada belgilangan?",
-   "o": [
-    "38-modda",
-    "33-modda",
-    "51-modda",
-    "48-modda"
-   ],
-   "a": 0,
-   "e": "Mehnat kodeksi, 38-modda.",
-   "t": 4
-  },
-  {
-   "q": "“Xodimning o‘z hayotiga va sog‘lig‘iga tahdid solayotgan ishni bajarishni rad etish huquqi” qaysi moddada belgilangan?",
-   "o": [
-    "364-modda",
-    "354-modda",
-    "358-modda",
-    "362-modda"
-   ],
-   "a": 2,
-   "e": "Mehnat kodeksi, 358-modda.",
-   "t": 33
-  },
-  {
-   "q": "“Xodimlar o‘zini o‘zi himoya qilishiga ish beruvchining monelik qilmaslik majburiyati” qaysi moddada belgilangan?",
-   "o": [
-    "532-modda",
-    "526-modda",
-    "538-modda",
-    "524-modda"
-   ],
-   "a": 0,
-   "e": "Mehnat kodeksi, 532-modda.",
-   "t": 50
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (304-modda): Komissiya kamida _____ nafar a’zodan iborat bo‘lishi kerak, ularning bir nafari komissiyaning raisi bo‘ladi.",
-   "o": [
-    "yetti",
-    "besh",
-    "bir yuz ellik",
-    "uch"
-   ],
-   "a": 3,
-   "e": "Komissiya kamida uch nafar a’zodan iborat bo‘lishi kerak, ularning bir nafari komissiyaning raisi bo‘ladi.",
+   "e": "Mehnat kodeksi, 300-modda. Xodimning intizomiy javobgarligi.",
    "t": 28
   },
   {
-   "q": "Mehnat kodeksining 396-moddasi nima haqida?",
+   "q": "“Yarashtiruv tartib-taomillarida ishtirok etishdan bo‘yin tovlash” qaysi moddada belgilangan?",
    "o": [
-    "Tungi ishlarda, ish vaqtidan tashqari ishlarda, dam olish kunlaridagi hamda ishlanmaydigan bayram kunlaridagi ishlarda homilador ayollar va bolalari bor shaxslar mehnati qo‘llanilishining hamda ularni xizmat safariga yuborishning o‘ziga xos xususiyatlari",
-    "Bolani ikki va uch yoshga to‘lguniga qadar parvarishlash ta’tillari",
-    "Homilador ayollarni yengilroq ishga yoki noqulay ishlab chiqarish omillari ta’siridan xoli bo‘lgan ishga o‘tkazish",
-    "Uch yoshgacha bo‘lgan bolasi bor xodim bilan mehnat shartnomasini bekor qilishdagi kafolatlar"
-   ],
-   "a": 0,
-   "e": "396-modda: Tungi ishlarda, ish vaqtidan tashqari ishlarda, dam olish kunlaridagi hamda ishlanmaydigan bayram kunlaridagi ishlarda homilador ayollar va bolalari bor shaxslar mehnati qo‘llanilishining hamda ularni xizmat safariga yuborishning o‘ziga xos xususiyatlari.",
-   "t": 38
-  },
-  {
-   "q": "“Jamoaviy muzokaralar boshlanadigan sana” qaysi moddada belgilangan?",
-   "o": [
-    "65-modda",
-    "49-modda",
-    "61-modda",
-    "73-modda"
-   ],
-   "a": 2,
-   "e": "Mehnat kodeksi, 61-modda.",
-   "t": 7
-  },
-  {
-   "q": "Mehnat kodeksining 134-moddasi nima haqida?",
-   "o": [
-    "Ish beruvchi uchun majburiy bo‘lgan, xodim bilan tuzilgan mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda xodimni boshqa ishga o‘tkazish",
-    "Mehnat shartnomasi shartlari bo‘yicha taraflarning kelishuvga erishishi va shartnomaning imzolanishi",
-    "Xodimni boshqa ish beruvchiga vaqtincha xizmat safariga yuborish",
-    "Mehnat shartlari tushunchasi"
+    "580-modda",
+    "582-modda",
+    "586-modda",
+    "579-modda"
    ],
    "a": 3,
-   "e": "134-modda: Mehnat shartlari tushunchasi.",
-   "t": 14
+   "e": "Mehnat kodeksi, 579-modda.",
+   "t": 54
   },
   {
-   "q": "Mehnat kodeksining 525-moddasi nima haqida?",
+   "q": "Mehnat kodeksining 96-moddasi nima haqida?",
    "o": [
-    "Mehnat faoliyatini amalga oshirish maqsadida O‘zbekiston Respublikasi hududiga qonuniy ravishda kirib kelgan chet el fuqarosi bo‘lgan xodim bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari",
-    "Uy ishchisi bilan tuziladigan mehnat shartnomasi",
-    "Mehnat faoliyatini amalga oshirish maqsadida O‘zbekiston Respublikasi hududiga qonuniy ravishda kirib kelgan chet el fuqarosi bilan tuzilgan mehnat shartnomasining amal qilish muddati",
-    "Uy ishchilari bilan tuzilgan mehnat shartnomasini bekor qilish"
-   ],
-   "a": 0,
-   "e": "525-modda: Mehnat faoliyatini amalga oshirish maqsadida O‘zbekiston Respublikasi hududiga qonuniy ravishda kirib kelgan chet el fuqarosi bo‘lgan xodim bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari.",
-   "t": 48
-  },
-  {
-   "q": "Mehnat kodeksining 390-moddasi nima haqida?",
-   "o": [
-    "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlarini belgilash chog‘ida kafolatlarning saqlanib qolishi",
-    "O‘n ikki yoshga to‘lmagan bolalarning yoki o‘n olti yoshga to‘lmagan nogironligi bo‘lgan bolaning ota-onasidan biriga (ota-ona o‘rnini bosuvchi shaxsga) beriladigan haq to‘lanadigan qo‘shimcha ta’til",
-    "Kechki yoki sirtqi ta’lim shakli bo‘yicha ta’lim olayotgan xodimlar uchun kafolatlar va kompensatsiyalar",
-    "Qo‘shimcha dam olish kuni"
-   ],
-   "a": 0,
-   "e": "390-modda: Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlarini belgilash chog‘ida kafolatlarning saqlanib qolishi.",
-   "t": 37
-  },
-  {
-   "q": "“Vaqtinchalik xodimlarni dam olish kunlarida va ishlanmaydigan bayram kunlarida ishga jalb qilish” qaysi moddada belgilangan?",
-   "o": [
-    "498-modda",
-    "506-modda",
-    "497-modda",
-    "500-modda"
+    "Mehnat shartnomasining tushunchasi va taraflari",
+    "Bosh jamoa kelishuvi",
+    "Aholining ijtimoiy ehtiyojmand toifalarini ishga joylashtirish sohasidagi qo‘shimcha kafolatlar",
+    "Ish beruvchi alohida asoslar bo‘yicha mehnat shartnomasini bekor qilgan xodimlarni qayta ishga qabul qilish tartibi"
    ],
    "a": 2,
-   "e": "Mehnat kodeksi, 497-modda.",
-   "t": 46
+   "e": "96-modda: Aholining ijtimoiy ehtiyojmand toifalarini ishga joylashtirish sohasidagi qo‘shimcha kafolatlar.",
+   "t": 10
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (444-modda): _____ yoshga to‘lgan jismoniy shaxs kasanachi bo‘lishi mumkin.",
+   "q": "Mehnat kodeksining 340-moddasi nima haqida?",
    "o": [
-    "o‘ttiz besh",
-    "o‘n olti",
-    "yigirma besh",
-    "o‘n to‘rt"
+    "Xodimning ish beruvchiga yetkazilgan zararning o‘rnini qoplash majburiyati",
+    "Boquvchining yo‘qotilgan ish haqi o‘rnini qoplash uchun amalga oshiriladigan har oylik to‘lovlar miqdori",
+    "Xodimning to‘liq moddiy javobgarligi",
+    "Xodimning moddiy javobgarligi doirasi"
    ],
-   "a": 1,
-   "e": "O‘n olti yoshga to‘lgan jismoniy shaxs kasanachi bo‘lishi mumkin.",
-   "t": 41
+   "a": 3,
+   "e": "340-modda: Xodimning moddiy javobgarligi doirasi.",
+   "t": 32
   },
   {
-   "q": "Bo‘sh joyni to‘ldiring (166-modda): Ish beruvchi kasaba uyushmasi qo‘mitasiga yoxud kasaba uyushmalari tegishli birlashmasiga xodimlarning ehtimol tutilgan ishdan bo‘shatilishi to‘g‘risidagi axborotni o‘z vaqtida, kamida _____ oy oldin taqdim etadi va ishdan bo‘shatish oqibatlarini yumshatishga qaratilgan maslahatlashuvlar o‘tkazadi.",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Vaxta jadvali 2 oy oldin e’lon qilinadi. Smena 12 soatdan oshmaydi”?",
    "o": [
+    "Vaxta usulida ishlovchi shaxslarning ish vaqtidan tashqari ishi",
+    "Masofadan turib ishlovchi xodimning har yilgi mehnat ta’tili",
+    "Vaxta usulida ishlash chog‘ida mehnat va dam olish rejimlari",
+    "Mehnat faoliyatini noqulay mehnat sharoitlarida amalga oshiruvchi xodimlarni majburiy tibbiy ko‘rikdan o‘tkazish"
+   ],
+   "a": 2,
+   "e": "Mehnat kodeksi, 469-modda. Vaxta usulida ishlash chog‘ida mehnat va dam olish rejimlari.",
+   "t": 43
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (164-modda): Ish beruvchi kasaba uyushmasi qo‘mitasi tomonidan xodim bilan mehnat shartnomasini bekor qilishga rozilik berish to‘g‘risidagi qarori qabul qilingan kundan e’tiboran _____ oydan kechiktirmay mehnat shartnomasini bekor qilishga haqlidir.",
+   "o": [
+    "sakkiz",
+    "o‘n besh",
     "bir",
-    "uch",
-    "yigirma",
-    "ikki"
+    "o‘ttiz"
    ],
-   "a": 3,
-   "e": "Ish beruvchi kasaba uyushmasi qo‘mitasiga yoxud kasaba uyushmalari tegishli birlashmasiga xodimlarning ehtimol tutilgan ishdan bo‘shatilishi to‘g‘risidagi axborotni o‘z vaqtida, kamida ikki oy oldin taqdim etadi va ishdan bo‘shatish oqibatlarini yumshatishga qaratilgan maslahatlashuvlar o‘tkazadi.",
+   "a": 2,
+   "e": "Ish beruvchi kasaba uyushmasi qo‘mitasi tomonidan xodim bilan mehnat shartnomasini bekor qilishga rozilik berish to‘g‘risidagi qarori qabul qilingan kundan e’tiboran bir oydan kechiktirmay mehnat shartnomasini bekor qilishga haqlidir.",
    "t": 16
   },
   {
-   "q": "“Kompensatsiya to‘lovlarini moliyalashtirish manbalari” qaysi moddada belgilangan?",
+   "q": "Bo‘sh joyni to‘ldiring (92-modda): Jamoa kelishuvlari imzolangan kundan e’tiboran _____ kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
    "o": [
-    "284-modda",
-    "287-modda",
-    "294-modda",
-    "292-modda"
-   ],
-   "a": 2,
-   "e": "Mehnat kodeksi, 294-modda.",
-   "t": 27
-  },
-  {
-   "q": "Mehnat kodeksining 506-moddasi nima haqida?",
-   "o": [
-    "Uy ishchilari",
-    "Vaqtinchalik ishlarda band bo‘lgan shaxslar",
-    "Transport xodimlari mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari",
-    "Ish beruvchi bo‘lgan mikrofirma xodimlari bilan tuzilgan mehnat shartnomasini bekor qilish"
-   ],
-   "a": 3,
-   "e": "506-modda: Ish beruvchi bo‘lgan mikrofirma xodimlari bilan tuzilgan mehnat shartnomasini bekor qilish.",
-   "t": 47
-  },
-  {
-   "q": "Mehnat kodeksining 218-moddasi nima haqida?",
-   "o": [
-    "Ishlanmaydigan bayram kunlari",
-    "Har yilgi mehnat ta’tilini qismlarga bo‘lish",
-    "Birinchi ish yili uchun har yilgi mehnat ta’tilini berish tartibi",
-    "Har yilgi asosiy uzaytirilgan ta’til"
-   ],
-   "a": 3,
-   "e": "218-modda: Har yilgi asosiy uzaytirilgan ta’til.",
-   "t": 21
-  },
-  {
-   "q": "Bo‘sh joyni to‘ldiring (582-modda): Ish tashlashni e’lon qilish to‘g‘risidagi qaror tashkilot (filial, vakolatxona yoki boshqa alohida tarkibiy bo‘linma) xodimlarining umumiy yig‘ilishida (konferensiyasida) qatnashayotgan xodimlarning (delegatlarning) _____ foizidan ko‘prog‘i yoqlab bergan ovozi bilan qabul qilinadi.",
-   "o": [
+    "uch",
     "o‘n",
-    "ellik",
-    "yetmish",
-    "o‘ttiz"
+    "yigirma",
+    "olti"
    ],
    "a": 1,
-   "e": "Ish tashlashni e’lon qilish to‘g‘risidagi qaror tashkilot (filial, vakolatxona yoki boshqa alohida tarkibiy bo‘linma) xodimlarining umumiy yig‘ilishida (konferensiyasida) qatnashayotgan xodimlarning (delegatlarning) ellik foizidan ko‘prog‘i yoqlab bergan ovozi bilan qabul qilinadi.",
-   "t": 55
+   "e": "Jamoa kelishuvlari imzolangan kundan e’tiboran o‘n kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
+   "t": 9
   },
   {
-   "q": "Mehnat kodeksining 112-moddasi nima haqida?",
+   "q": "Bo‘sh joyni to‘ldiring (172-modda): Agar xodim mehnat shartnomasi bekor qilingan kuni ishlamagan bo‘lsa, tegishli summalar hisob-kitob qilish to‘g‘risida xodim tomonidan talab qo‘yilganidan keyin _____ kundan kechiktirmay to‘lanishi kerak.",
    "o": [
-    "Ish bilan bog‘liq hujjatlarni va ularning ko‘chirma nusxalarini berish",
-    "Xodim bilan muddatli mehnat shartnomasi tuziladigan hollar",
-    "Ishga qabul qilishni qonunga xilof ravishda rad etishning huquqiy oqibatlari",
-    "Mehnat shartnomasining shakli"
-   ],
-   "a": 1,
-   "e": "112-modda: Xodim bilan muddatli mehnat shartnomasi tuziladigan hollar.",
-   "t": 12
-  },
-  {
-   "q": "“Qarindoshlarning davlat tashkilotida birga xizmat qilishini cheklash” qaysi moddada belgilangan?",
-   "o": [
-    "134-modda",
-    "126-modda",
-    "110-modda",
-    "121-modda"
+    "besh",
+    "bir",
+    "yigirma",
+    "uch"
    ],
    "a": 3,
-   "e": "Mehnat kodeksi, 121-modda.",
-   "t": 13
+   "e": "Agar xodim mehnat shartnomasi bekor qilingan kuni ishlamagan bo‘lsa, tegishli summalar hisob-kitob qilish to‘g‘risida xodim tomonidan talab qo‘yilganidan keyin uch kundan kechiktirmay to‘lanishi kerak.",
+   "t": 17
   },
   {
-   "q": "Mehnat kodeksining 8-moddasi nima haqida?",
+   "q": "Bo‘sh joyni to‘ldiring (73-modda): Tashkilotni qayta tashkil etish yakunlangan paytdan e’tiboran _____ oy ichida jamoaviy muzokaralarning istalgan tarafi amaldagi jamoa shartnomasini qayta ko‘rib chiqish yoki o‘z kuchida saqlab qolish to‘g‘risida taklif kiritishga haqli.",
    "o": [
-    "Xodimning mehnatga oid huquq layoqati va muomala layoqati",
-    "Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi",
-    "Jamoa kelishuvlarining o‘zaro nisbati va ichki hujjatlar bilan o‘zaro nisbati",
-    "Ushbu Kodeksning asosiy vazifalari"
-   ],
-   "a": 1,
-   "e": "8-modda: Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi.",
-   "t": 1
-  },
-  {
-   "q": "“Har yilgi mehnat ta’tilini qismlarga bo‘lish” qaysi moddada belgilangan?",
-   "o": [
-    "231-modda",
-    "228-modda",
-    "234-modda",
-    "239-modda"
+    "bir",
+    "o‘n besh",
+    "o‘n",
+    "besh"
    ],
    "a": 0,
-   "e": "Mehnat kodeksi, 231-modda.",
+   "e": "Tashkilotni qayta tashkil etish yakunlangan paytdan e’tiboran bir oy ichida jamoaviy muzokaralarning istalgan tarafi amaldagi jamoa shartnomasini qayta ko‘rib chiqish yoki o‘z kuchida saqlab qolish to‘g‘risida taklif kiritishga haqli.",
+   "t": 8
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (430-modda): Ish beruvchi I va II guruh nogironligi bo‘lgan xodimning xohishiga ko‘ra uning yozma arizasi asosida unga ish haqi saqlanmagan holda har yili davomiyligi _____ kalendar kungacha bo‘lgan ta’til berishi shart.",
+   "o": [
+    "o‘n to‘rt",
+    "yigirma",
+    "o‘n",
+    "bir"
+   ],
+   "a": 0,
+   "e": "Ish beruvchi I va II guruh nogironligi bo‘lgan xodimning xohishiga ko‘ra uning yozma arizasi asosida unga ish haqi saqlanmagan holda har yili davomiyligi o‘n to‘rt kalendar kungacha bo‘lgan ta’til berishi shart.",
+   "t": 40
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Zararli ish uchun yillik qo‘shimcha ta’til beriladi”?",
+   "o": [
+    "Noqulay mehnat sharoitlari va noqulay tabiiy-iqlim sharoitlari tushunchalari",
+    "Noqulay mehnat sharoitlaridagi ish uchun yillik qo‘shimcha ta’til",
+    "Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida bo‘linmasining rahbari bilan mehnat shartnomasi tuzish",
+    "Noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlar uchun ish vaqtining qisqartirilgan davomiyligi"
+   ],
+   "a": 1,
+   "e": "Mehnat kodeksi, 481-modda. Noqulay mehnat sharoitlaridagi ish uchun yillik qo‘shimcha ta’til.",
+   "t": 44
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (231-modda): Bunda ushbu ta’tilning hech bo‘lmaganda bir qismi _____ kalendar kundan kam bo‘lmasligi kerak.",
+   "o": [
+    "o‘n to‘rt",
+    "olti",
+    "o‘ttiz",
+    "besh"
+   ],
+   "a": 0,
+   "e": "Bunda ushbu ta’tilning hech bo‘lmaganda bir qismi o‘n to‘rt kalendar kundan kam bo‘lmasligi kerak.",
    "t": 22
   },
   {
-   "q": "“Dam olish kunlarida yoki ishlanmaydigan bayram kunlarida mehnatga haq to‘lash” qaysi moddada belgilangan?",
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Kafolatlar: kamsitmaslik, teng ishga teng haq, eng kam miqdor va o‘z vaqtida to‘lash”?",
    "o": [
-    "260-modda",
-    "256-modda",
-    "270-modda",
-    "263-modda"
+    "Xodimlarning mehnatiga haq to‘lash sohasidagi asosiy kafolatlar",
+    "Har yilgi mehnat ta’tilini pulli kompensatsiya bilan almashtirish",
+    "Ijtimoiy ta’tillar tushunchasi",
+    "Mehnatga haq to‘lashning tarifsiz tizimi"
+   ],
+   "a": 0,
+   "e": "Mehnat kodeksi, 244-modda. Xodimlarning mehnatiga haq to‘lash sohasidagi asosiy kafolatlar.",
+   "t": 23
+  },
+  {
+   "q": "Mehnat kodeksining 387-moddasi nima haqida?",
+   "o": [
+    "Qo‘shimcha dam olish kuni",
+    "Homilador ayollarga va oilaviy vazifalarni bajarish bilan mashg‘ul shaxslarga yillik mehnat ta’tillarini berish navbatini belgilashdagi imtiyozlar",
+    "Ayrim toifadagi xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari tasnifi",
+    "Ijodiy ta’tillar"
    ],
    "a": 3,
-   "e": "Mehnat kodeksi, 263-modda.",
-   "t": 25
+   "e": "387-modda: Ijodiy ta’tillar.",
+   "t": 36
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Quyi hujjat yoki shartnoma xodimning ahvolini qonundagidan yomonlashtira olmaydi”?",
+   "o": [
+    "Ushbu Kodeksning asosiy vazifalari",
+    "Ish beruvchining yakka tartibdagi huquqiy hujjatlari",
+    "Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi",
+    "Jamoa kelishuvlarining o‘zaro nisbati va ichki hujjatlar bilan o‘zaro nisbati"
+   ],
+   "a": 2,
+   "e": "Mehnat kodeksi, 8-modda. Xodimning huquqiy holati yomonlashishiga yo‘l qo‘yilmasligi prinsipi.",
+   "t": 1
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (444-modda): Agar kasanachilikning xususiyati kasanachi bilan yakka tartibdagi to‘liq moddiy javobgarlik to‘g‘risida shartnoma tuzish zaruratini taqozo etsa, _____ yoshga to‘lgan shaxslarning kasanachilikni amalga oshirishiga yo‘l qo‘yiladi.",
+   "o": [
+    "yigirma bir",
+    "o‘ttiz besh",
+    "o‘n sakkiz",
+    "o‘n to‘rt"
+   ],
+   "a": 2,
+   "e": "Agar kasanachilikning xususiyati kasanachi bilan yakka tartibdagi to‘liq moddiy javobgarlik to‘g‘risida shartnoma tuzish zaruratini taqozo etsa, o‘n sakkiz yoshga to‘lgan shaxslarning kasanachilikni amalga oshirishiga yo‘l qo‘yiladi.",
+   "t": 41
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (392-modda): Ish beruvchi ishga qabul qilishni rad etgan taqdirda, rad etish sabablarining ishga qabul qilish huquqiga ega bo‘lgan mansabdor shaxs tomonidan imzolangan yozma asosini homilador ayol yoki farzandlari bor shaxs talabiga ko‘ra _____ kun ichida taqdim etishi shart.",
+   "o": [
+    "sakkiz",
+    "uch",
+    "olti",
+    "o‘n"
+   ],
+   "a": 1,
+   "e": "Ish beruvchi ishga qabul qilishni rad etgan taqdirda, rad etish sabablarining ishga qabul qilish huquqiga ega bo‘lgan mansabdor shaxs tomonidan imzolangan yozma asosini homilador ayol yoki farzandlari bor shaxs talabiga ko‘ra uch kun ichida taqdim etishi shart.",
+   "t": 38
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (415-modda): Ish vaqtining davomiyligi o‘n oltidan _____ yoshgacha bo‘lgan xodimlar uchun haftasiga o‘ttiz olti soatdan oshmaydigan, o‘n beshdan o‘n olti yoshgacha bo‘lgan shaxslar uchun esa haftasiga yigirma to‘rt soatdan oshmaydigan qilib belgilanadi.",
+   "o": [
+    "yigirma besh",
+    "o‘ttiz besh",
+    "o‘n sakkiz",
+    "o‘n to‘rt"
+   ],
+   "a": 2,
+   "e": "Ish vaqtining davomiyligi o‘n oltidan o‘n sakkiz yoshgacha bo‘lgan xodimlar uchun haftasiga o‘ttiz olti soatdan oshmaydigan, o‘n beshdan o‘n olti yoshgacha bo‘lgan shaxslar uchun esa haftasiga yigirma to‘rt soatdan oshmaydigan qilib belgilanadi.",
+   "t": 39
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Jamoaviy nizo ketma-ketligi: yarashtirish komissiyasi, mediator, mehnat arbitraji”?",
+   "o": [
+    "Xodimlarni sud xarajatlaridan ozod qilish",
+    "Yarashtiruv-vositachilik tartib-taomillari",
+    "Xodimlarning va ular vakillarining talablar qo‘yishi",
+    "Jamoaviy mehnat nizosini hal etishda (tartibga solishda) ishtirok etuvchi shaxslar uchun kafolatlar"
+   ],
+   "a": 1,
+   "e": "Mehnat kodeksi, 573-modda. Yarashtiruv-vositachilik tartib-taomillari.",
+   "t": 54
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Bir necha kasb yoki ko‘paygan ish hajmi uchun qo‘shimcha haq beriladi”?",
+   "o": [
+    "Tungi vaqtdagi mehnat uchun haq to‘lash",
+    "Bir necha kasbda (lavozimda) ishlaganda, xizmat ko‘rsatish doirasi kengayganda va ish hajmi ko‘payganda mehnatga haq to‘lash",
+    "Dam olish kunlarida yoki ishlanmaydigan bayram kunlarida mehnatga haq to‘lash",
+    "Yangi ishlab chiqarishlar (mahsulot) o‘zlashtirilganda mehnatga haq to‘lash"
+   ],
+   "a": 1,
+   "e": "Mehnat kodeksi, 259-modda. Bir necha kasbda (lavozimda) ishlaganda, xizmat ko‘rsatish doirasi kengayganda va ish hajmi ko‘payganda mehnatga haq to‘lash.",
+   "t": 24
+  },
+  {
+   "q": "Bu tushuntirish qaysi moddaga tegishli: “Kelishuv bilan muddatli shartnoma: mikrofirma, yakka tadbirkor, jismoniy shaxs ishchisi va boshqalar”?",
+   "o": [
+    "Mehnat shartnomasining shakli",
+    "Qarindoshlarning davlat tashkilotida birga xizmat qilishini cheklash",
+    "Xodim bilan muddatli mehnat shartnomasi tuzilishi mumkin bo‘lgan hollar",
+    "Ishga qabul qilish chog‘ida talab etiladigan hujjatlar"
+   ],
+   "a": 2,
+   "e": "Mehnat kodeksi, 113-modda. Xodim bilan muddatli mehnat shartnomasi tuzilishi mumkin bo‘lgan hollar.",
+   "t": 12
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (407-modda): _____ yoshga to‘lmagan bolaning ota-onasidan biriga (vasiysiga) dam olish va ovqatlanish uchun tanaffusdan tashqari bolani ovqatlantirish uchun qo‘shimcha tanaffuslar beriladi.",
+   "o": [
+    "ikki",
+    "o‘ttiz besh",
+    "yigirma besh",
+    "o‘n sakkiz"
+   ],
+   "a": 0,
+   "e": "Ikki yoshga to‘lmagan bolaning ota-onasidan biriga (vasiysiga) dam olish va ovqatlanish uchun tanaffusdan tashqari bolani ovqatlantirish uchun qo‘shimcha tanaffuslar beriladi.",
+   "t": 39
+  },
+  {
+   "q": "Mehnat kodeksining 101-moddasi nima haqida?",
+   "o": [
+    "Mehnat shartnomasi shartlarining haqiqiy emasligi",
+    "Taklif etilgan shaxslarga ishga joylashtirish sohasidagi qo‘shimcha kafolatlar",
+    "Mehnat shartnomasi alohida asoslarga ko‘ra bekor qilinganda o‘rtacha oylik ish haqini ishga joylashtirish davrida saqlab qolish kafolatlari",
+    "Ishga joylashish huquqi"
+   ],
+   "a": 1,
+   "e": "101-modda: Taklif etilgan shaxslarga ishga joylashtirish sohasidagi qo‘shimcha kafolatlar.",
+   "t": 11
+  },
+  {
+   "q": "Bo‘sh joyni to‘ldiring (330-modda): Boquvchi vafot etganligi munosabati bilan bir yo‘la beriladigan nafaqaning miqdori marhumning o‘rtacha yillik ish haqining _____ baravaridan kam bo‘lmasligi kerak.",
+   "o": [
+    "ikki",
+    "olti",
+    "sakkiz",
+    "yigirma"
+   ],
+   "a": 1,
+   "e": "Boquvchi vafot etganligi munosabati bilan bir yo‘la beriladigan nafaqaning miqdori marhumning o‘rtacha yillik ish haqining olti baravaridan kam bo‘lmasligi kerak.",
+   "t": 31
+  },
+  {
+   "q": "“O‘n sakkiz yoshgacha bo‘lgan xodimlarga yillik uzaytirilgan mehnat ta’tili berish” qaysi moddada belgilangan?",
+   "o": [
+    "431-modda",
+    "424-modda",
+    "421-modda",
+    "418-modda"
+   ],
+   "a": 3,
+   "e": "Mehnat kodeksi, 418-modda.",
+   "t": 39
   }
  ]
 }

@@ -19,6 +19,8 @@ Ish beruvchi tomonidan xodimning malakasiga, bajaradigan ishining murakkabligiga
 
 Normal ish sharoitlarida oddiy ishlarni bajarish chog‘ida ish vaqtining normasini to‘liq ishlab bergan xodimning malaka talab etmaydigan mehnati uchun qonunchilikda kafolatlangan, Yagona tarif setkasining birinchi razryadiga muvofiq bo‘lgan oylik ish haqi miqdori mehnatga haq to‘lashning eng kam miqdoridir.
 
+> Izoh (qonun matni emas): Ish haqi — mehnat uchun shartnoma va qonunga ko‘ra to‘lanadigan haq. Eslab qolish: 243 — ish haqi nima.
+
 ## 244-modda. Xodimlarning mehnatiga haq to‘lash sohasidagi asosiy kafolatlar
 
 Mehnat to‘g‘risidagi qonunchilikda xodimlarning mehnatiga haq to‘lash sohasidagi quyidagi asosiy kafolatlar nazarda tutiladi:
@@ -55,6 +57,8 @@ Jamoa kelishuvlarida, jamoa shartnomasida, mehnat haqidagi boshqa huquqiy hujjat
 
 Jamoa shartnomasida, ichki hujjatlarda belgilangan mehnatga haq to‘lash shartlari jamoa kelishuvida belgilanganiga nisbatan yomonlashtirilishi **mumkin emas**.
 
+> Izoh (qonun matni emas): Kafolatlar: kamsitmaslik, teng ishga teng haq, eng kam miqdor va o‘z vaqtida to‘lash. Eslab qolish: Teng ish — teng haq.
+
 ## 245-modda. Mehnatga haq to‘lashning eng kam miqdorini belgilash
 
 Mehnatga haq to‘lashning eng kam miqdori O‘zbekiston Respublikasi Prezidenti tomonidan insonning munosib turmush darajasini ta’minlash zarurati hamda Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasi tomonidan ishlab chiqilgan takliflar hisobga olingan holda O‘zbekiston Respublikasining butun hududida bir vaqtning o‘zida belgilanadi hamda tashkiliy-huquqiy shakllaridan, mulkchilik shakllaridan va idoraviy bo‘ysunuvidan qat’i nazar, barcha ish beruvchilar uchun **majburiydir**.
@@ -65,6 +69,8 @@ O‘z mehnat majburiyatlarini bajargan xodimning mehnatiga soatbay haq to‘lash
 
 Mehnatga haq to‘lash tizimida nazarda tutilgan mukofotlar, ish haqiga ustamalar, boshqa rag‘batlantiruvchi to‘lovlar, shuningdek ish vaqtidan tashqari ish, dam olish kunlaridagi va ishlanmaydigan bayram kunlaridagi ish, tungi vaqtdagi ish uchun to‘lovlar, tuman koeffitsiyentlariga doir to‘lovlar hamda boshqa kompensatsiyaga oid va ijtimoiy to‘lovlar mehnatga haq to‘lashning eng kam miqdoriga kiritilmaydi.
 
+> Izoh (qonun matni emas): Eng kam ish haqini Prezident belgilaydi. Eslab qolish: 245 — Prezident.
+
 ## 246-modda. Mehnatga haq to‘lash shartlarini va miqdorini belgilash
 
 Mehnatga haq to‘lash shartlari va miqdori ish beruvchi hamda xodim o‘rtasidagi kelishuvga ko‘ra, bajariladigan ishning murakkabligi va shartlari, xodimning kasbiy-malakaviy va ishchanlik sifatlari, uning mehnati hamda tashkilotning xo‘jalik faoliyati natijalari hisobga olingan holda ushbu ish beruvchida amalda bo‘lgan mehnatga haq to‘lash tizimlariga muvofiq belgilanadi.
@@ -72,6 +78,8 @@ Mehnatga haq to‘lash shartlari va miqdori ish beruvchi hamda xodim o‘rtasida
 Mehnatga haq to‘lash tizimlari, shu jumladan tarif stavkalari, maoshlar, kompensatsiya xususiyatiga ega qo‘shimcha to‘lovlar va ustamalar, shu jumladan normal sharoitlardan chetga chiquvchi sharoitlardagi ish uchun shunday qo‘shimcha to‘lovlar hamda ustamalar miqdorlari, rag‘batlantiruvchi xususiyatga ega qo‘shimcha to‘lovlar va ustamalar tizimlari hamda mukofotlash tizimlari jamoa kelishuvlarida, jamoa shartnomasida, shuningdek ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra qabul qilinadigan ichki hujjatlarda, mehnat to‘g‘risidagi qonunchilikka muvofiq mehnat shartnomasida belgilanadi.
 
 Mehnatga haq to‘lash miqdori biror-bir eng ko‘p miqdor bilan cheklanmaydi.
+
+> Izoh (qonun matni emas): Haq miqdori xodim bilan kelishiladi, ish murakkabligi va malakaga bog‘liq. Yuqori chegarasi yo‘q. Eslab qolish: 246 — kelishiladi.
 
 ## 247-modda. Mehnatga haq to‘lash shartlarini o‘zgartirish
 
@@ -85,6 +93,8 @@ qonunchilikka muvofiq boshqa hollarda shunday o‘zgartirish mumkin.
 
 Ish beruvchi mehnatga haq to‘lashga doir amaldagi shartlarning yomonlashtirish tomonga qaratilgan yangi yoki kelgusidagi o‘zgarishlari haqida xodimni ular kiritilishidan kamida **ikki oy** oldin imzo qo‘ydirib ogohlantirishi kerak.
 
+> Izoh (qonun matni emas): Haqni kamaytirish uchun xodim roziligi kerak, qonundagi istisnolardan tashqari. Eslab qolish: Kamaytirish — rozilik bilan.
+
 ## 248-modda. Ish haqining tuzilishi
 
 Ish haqi asosiy (bazaviy) va qo‘shimcha (o‘zgaruvchan) qismlardan iborat bo‘ladi.
@@ -92,6 +102,8 @@ Ish haqi asosiy (bazaviy) va qo‘shimcha (o‘zgaruvchan) qismlardan iborat bo�
 Ish haqining asosiy (bazaviy) qismi ushbu ish beruvchida amalda bo‘lgan mehnatga haq to‘lash tizimi asosida belgilanadi va qonunchilikda belgilangan mehnatga haq to‘lashning eng kam miqdoridan kam bo‘lmasligi kerak. Ish haqining asosiy (bazaviy) qismi uning doimiy tarkibiy qismi bo‘lib, xodimga belgilangan mehnat normalariga (tarif stavkalariga, maoshlarga) ko‘ra haqiqatda ishlab berilgan vaqt yoki haqiqatda bajarilgan ish uchun hisoblanadi.
 
 Ish haqining qo‘shimcha (o‘zgaruvchan) qismini qo‘shimcha to‘lovlar, ustamalar, shuningdek mukofotlar va kompensatsiya yoki rag‘batlantirish xususiyatiga ega boshqa to‘lovlar tashkil etadi.
+
+> Izoh (qonun matni emas): Ish haqi ikki qism: asosiy va qo‘shimcha (mukofot, ustama). Eslab qolish: Asosiy + qo‘shimcha.
 
 ## 249-modda. Mehnatga haq to‘lash tizimi va uni belgilash tartibi
 
@@ -106,6 +118,8 @@ Xodimlar mehnatiga vaqtbay, ishbay yoki mehnatga haq to‘lash tizimida nazarda 
 Faoliyatning o‘ziga xos xususiyatlariga va muayyan iqtisodiy sharoitlarga qarab mehnatga haq to‘lanishini tashkil etish uchun xodimlar mehnatiga haq to‘lashning tarifli va (yoki) tarifsiz tizimlari qo‘llanilishi mumkin.
 
 Budjet tashkilotlari xodimlarining mehnatiga haq to‘lash tizimlari va turlari qonunchilikda belgilanadi.
+
+> Izoh (qonun matni emas): Haq to‘lash tizimini ish beruvchi kasaba qo‘mitasi bilan kelishib belgilaydi. Eslab qolish: 249 tizim, 250 tarifli, 251 tarifsiz.
 
 ## 250-modda. Mehnatga haq to‘lashning tarifli tizimi
 
@@ -129,6 +143,8 @@ Bajariladigan ishlarning murakkabligi ularni tarifikatsiyalash asosida aniqlanad
 
 Ishlarni tarifikatsiyalash va xodimlarga tarif razryadlari berish kasbga oid standartlar hisobga olingan holda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Tarifli tizim: razryad, tarif setkasi va stavkaga qarab haq. Eslab qolish: 249 tizim, 250 tarifli, 251 tarifsiz.
+
 ## 251-modda. Mehnatga haq to‘lashning tarifsiz tizimi
 
 Mehnatga haq to‘lashning tarifsiz tizimi mehnatga haq to‘lashni differensiyalash usulini ifodalaydi, bunda xodimning mehnatiga haq to‘lash miqdori uning ishining va jamoa ishining oxirgi natijalariga bog‘liq bo‘ladi hamda ushbu xodim ishining natijadorligi bahosini aks ettiradigan, xodimga berilgan koeffitsiyent asosida belgilanadigan, xodimning butun jamoa tomonidan ishlab topilgan mehnatga haq to‘lash jamg‘armasidagi ulushini ifodalaydi.
@@ -136,6 +152,8 @@ Mehnatga haq to‘lashning tarifsiz tizimi mehnatga haq to‘lashni differensiya
 Xodimning shaxsiy kasbiy yutuqlarini baholash mezonlari va normalari ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra belgilanadi. Xodimning shaxsiy kasbiy yutuqlarini baholash ish beruvchi tomonidan amalga oshiriladi.
 
 Mehnatga haq to‘lashning tarifsiz tizimi qo‘llanilganda mehnatga haq to‘lashning qonunchilik bilan kafolatlangan eng kam miqdoridan kam bo‘lgan haq to‘lash darajasini belgilashga **yo‘l qo‘yilmaydi**.
+
+> Izoh (qonun matni emas): Tarifsiz tizim: haq xodim va jamoaning yakuniy natijasiga bog‘liq. Eslab qolish: 249 tizim, 250 tarifli, 251 tarifsiz.
 
 ## 252-modda. Rag‘batlantiruvchi xususiyatga ega to‘lovlar
 
@@ -153,17 +171,19 @@ Mukofotlash, ish haqi asosiy qismiga doir qo‘shimcha to‘lovlar va ustamalar,
 
 Budjet tashkilotlarida rag‘batlantiruvchi to‘lovlarni qo‘llash tartibi va shartlari qonunchilikda belgilanadi.
 
+> Izoh (qonun matni emas): Rag‘bat to‘lovlari: mukofot, ustama — yutuq, mahorat va tejamkorlik uchun. Eslab qolish: 252 — mukofot.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 243 | Mehnatga haq to‘lash va ish haqi tushunchalari |
-| 244 | Xodimlarning mehnatiga haq to‘lash sohasidagi asosiy kafolatlar |
-| 245 | Mehnatga haq to‘lashning eng kam miqdorini belgilash |
-| 246 | Mehnatga haq to‘lash shartlarini va miqdorini belgilash |
-| 247 | Mehnatga haq to‘lash shartlarini o‘zgartirish |
-| 248 | Ish haqining tuzilishi |
-| 249 | Mehnatga haq to‘lash tizimi va uni belgilash tartibi |
-| 250 | Mehnatga haq to‘lashning tarifli tizimi |
-| 251 | Mehnatga haq to‘lashning tarifsiz tizimi |
-| 252 | Rag‘batlantiruvchi xususiyatga ega to‘lovlar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 243 | Mehnatga haq to‘lash va ish haqi tushunchalari | 243 — ish haqi nima |
+| 244 | Xodimlarning mehnatiga haq to‘lash sohasidagi asosiy kafolatlar | Teng ish — teng haq |
+| 245 | Mehnatga haq to‘lashning eng kam miqdorini belgilash | 245 — Prezident |
+| 246 | Mehnatga haq to‘lash shartlarini va miqdorini belgilash | 246 — kelishiladi |
+| 247 | Mehnatga haq to‘lash shartlarini o‘zgartirish | Kamaytirish — rozilik bilan |
+| 248 | Ish haqining tuzilishi | Asosiy + qo‘shimcha |
+| 249 | Mehnatga haq to‘lash tizimi va uni belgilash tartibi | 249 tizim, 250 tarifli, 251 tarifsiz |
+| 250 | Mehnatga haq to‘lashning tarifli tizimi | 249 tizim, 250 tarifli, 251 tarifsiz |
+| 251 | Mehnatga haq to‘lashning tarifsiz tizimi | 249 tizim, 250 tarifli, 251 tarifsiz |
+| 252 | Rag‘batlantiruvchi xususiyatga ega to‘lovlar | 252 — mukofot |

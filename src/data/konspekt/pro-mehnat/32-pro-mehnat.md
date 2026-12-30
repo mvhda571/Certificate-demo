@@ -15,11 +15,13 @@ slug: "pro-mehnat-32"
 
 Ish beruvchi moddiy zarar yetkazilgan aniq sharoitlarni hisobga olgan holda zararni aybdor xodimdan to‘liq yoki qisman undirishdan voz kechish **huquqiga ega**. Tashkilot mulkdori ish beruvchining mazkur huquqini qonunchilikda, shuningdek tashkilotning ta’sis hujjatlarida nazarda tutilgan hollarda cheklashi mumkin.
 
+> Izoh (qonun matni emas): Ish beruvchi zararni undirishdan voz kechishi mumkin. Eslab qolish: 339 — kechirdi.
+
 ## 340-modda. Xodimning moddiy javobgarligi doirasi
 
 Agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, xodim o‘zining o‘rtacha oylik ish haqi doirasida moddiy javobgar bo‘ladi.
 
-> Izoh (qonun matni emas): Moddiy javobgarlik — o‘rtacha oylik doirasida. Eslab qolish: 340 oylik, 341 to‘liq.
+> Izoh (qonun matni emas): Odatda xodim o‘rtacha oylik ish haqi doirasida javob beradi. Eslab qolish: 340 oylik, 341 to‘liq.
 
 ## 341-modda. Xodimning to‘liq moddiy javobgarligi
 
@@ -29,7 +31,7 @@ Yetkazilgan zarar uchun to‘liq miqdordagi moddiy javobgarlik ushbu Kodeksda yo
 
 **O‘n sakkiz yoshgacha** bo‘lgan xodimlar faqat qasddan yetkazilgan zarar uchun, alkogolli ichimlikdan, giyohvandlik yoki toksik modda ta’siridan mastlik holatida yetkazilgan zarar uchun, shuningdek jinoyat yoki ma’muriy huquqbuzarlik sodir etish natijasida yetkazilgan zarar uchun to‘liq moddiy javobgar bo‘ladi.
 
-> Izoh (qonun matni emas): To‘liq moddiy javobgarlik. Eslab qolish: 340 oylik, 341 to‘liq.
+> Izoh (qonun matni emas): To‘liq javobgarlik — zararni to‘liq qoplash. Faqat qonundagi hollarda. Eslab qolish: 340 oylik, 341 to‘liq.
 
 ## 342-modda. Xodimning to‘liq moddiy javobgarligi hollari
 
@@ -54,6 +56,8 @@ Yetkazilgan zarar uchun to‘liq miqdordagi moddiy javobgarlik quyidagi hollarda
 To‘liq moddiy javobgarlik ushbu Kodeksda yoki boshqa qonunlarda nazarda tutilgan o‘zga hollarda ham xodimning zimmasiga yuklatilishi mumkin.
 
 Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida tuzilmasi rahbari ushbu Kodeksning 488-moddasiga muvofiq to‘liq moddiy javobgar bo‘ladi.
+
+> Izoh (qonun matni emas): To‘liq javobgarlik hollari: maxsus shartnoma, ataylab zarar, mastlik, jinoyat, sir oshkor qilish va boshqalar. Eslab qolish: 342 — ro‘yxat.
 
 ## 343-modda. To‘liq moddiy javobgarlik to‘g‘risidagi shartnomalar
 
@@ -83,11 +87,15 @@ Qimmatbaho buyumlar bilan muomala qilishga oid xizmatlar ko‘rsatish (ularni sa
 
 Xodim bilan to‘liq moddiy javobgarlik to‘g‘risida yozma shartnoma tuzilmagan, shuningdek bunday shartnoma pul yoki tovar qimmatliklari bilan muomala qilish o‘z funksional majburiyatlariga kirmaydigan xodim, **o‘n sakkiz yoshga** to‘lmagan shaxs bilan yoxud ushbu moddaning to‘qqizinchi qismida ko‘rsatilgan xodimlar toifasi ro‘yxatiga kirmaydigan shaxs bilan tuzilgan hollarda ish beruvchiga yetkazilgan zarar uchun xodimning zimmasiga cheklangan moddiy javobgarlik yuklatilishi mumkin. Bunday hollarda to‘liq moddiy javobgarlik xodimning zimmasiga faqat ushbu Kodeks 342-moddasi birinchi qismining 2 — 8-bandlarida nazarda tutilgan asoslar mavjud bo‘lgan, **o‘n sakkiz yoshga** to‘lmagan xodimlarning zimmasiga esa faqat ushbu Kodeksning 341-moddasi uchinchi qismida ko‘rsatilgan hollardagina yuklatilishi mumkin.
 
+> Izoh (qonun matni emas): Pul va tovar bilan ishlaydigan xodim bilan to‘liq moddiy javobgarlik shartnomasi tuziladi. Eslab qolish: 343 — kassir.
+
 ## 344-modda. Ish beruvchining yetkazilgan zarar miqdorini va uning kelib chiqish sababini aniqlash majburiyati
 
 Muayyan xodimlar tomonidan yetkazilgan zararning o‘rnini qoplash to‘g‘risida qaror qabul qilishdan oldin ish beruvchi yetkazilgan zararning miqdorini va uning kelib chiqish sabablarini aniqlash uchun ushbu Kodeksning 302 — 311-moddalarida nazarda tutilgan tartibda xizmat tekshiruvi o‘tkazishi **shart**.
 
 Zararning kelib chiqish sabablarini aniqlash uchun xodimdan yozma tushuntirish talab qilish **majburiydir**. Xodimning tushuntirish berishdan bosh tortishi uning ish beruvchiga zarar yetkazganlik uchun moddiy javobgarlikka tortilishiga monelik qilmaydi va hozir bo‘lgan guvohlar ko‘rsatilgan holda dalolatnoma bilan rasmiylashtiriladi.
+
+> Izoh (qonun matni emas): Undirishdan oldin ish beruvchi zarar miqdori va sababini tekshirishi shart. Eslab qolish: Avval tekshir, keyin undir.
 
 ## 345-modda. Yetkazilgan zararning miqdorini aniqlash
 
@@ -99,6 +107,8 @@ Ish beruvchining asosiy fondlarga (vositalarga) taalluqli mol-mulki o‘g‘irla
 
 Qonunchilikda ish beruvchiga o‘g‘rilik, mol-mulkning ayrim turlari va boshqa moddiy qimmatliklar kamomadi yoki yo‘qotilganligi tufayli yetkazilgan zarar miqdorini aniqlashning alohida tartibi, shu jumladan ish beruvchiga yetkazilgan zararning haqiqiy miqdori uning nominal miqdoridan ko‘p bo‘lgan hollarda zararni bir necha karra baravar hisoblab chiqarishning alohida tartibi belgilanishi mumkin.
 
+> Izoh (qonun matni emas): Zarar buxgalteriya ma’lumotlari bo‘yicha haqiqiy yo‘qotish bilan aniqlanadi. Eslab qolish: 345 — hisob-kitob.
+
 ## 346-modda. Xodim tomonidan zararning o‘rnini ixtiyoriy ravishda qoplash
 
 Ish beruvchiga zarar yetkazganlikda aybdor bo‘lgan xodim zararning o‘rnini ixtiyoriy ravishda to‘liq yoki qisman qoplashga **haqli**.
@@ -109,21 +119,29 @@ Xodimning va ish beruvchining kelishuviga binoan zararning o‘rnini bo‘lib-bo
 
 Xodim yetkazilgan zararning o‘rnini qoplash uchun ish beruvchiga uning roziligi bilan bahosi teng bo‘lgan mol-mulk berishi yoki shikastlangan mol-mulkni tuzatib berishi mumkin.
 
+> Izoh (qonun matni emas): Xodim zararni o‘zi ixtiyoriy, kelishib bo‘lib-bo‘lib qoplashi mumkin. Eslab qolish: 346 — ixtiyoriy.
+
 ## 347-modda. Xodimdan ish beruvchiga yetkazilgan zararni undirish tartibi
 
 Ish beruvchiga o‘rtacha oylik ish haqidan ortiq bo‘lmagan miqdorda yetkazilgan zarar summasini aybdor xodimdan undirish ish beruvchining zarar aniqlangan kundan e’tiboran **bir oydan** kechiktirilmay qabul qilingan buyrug‘iga muvofiq amalga oshiriladi.
 
 Agar yetkazilgan zararning xodimdan undirilishi lozim bo‘lgan summasi uning o‘rtacha oylik ish haqidan oshib ketsa yoki zarar aniqlangan kundan e’tiboran **bir oylik** muddat o‘tgan bo‘lsa, undirish sud tartibida amalga oshiriladi.
 
+> Izoh (qonun matni emas): O‘rtacha oylikdan oshmagan zarar buyruq bilan (1 oy ichida), ko‘prog‘i yoki kechikkani sud orqali undiriladi. Eslab qolish: Oylikkacha — buyruq, undan ko‘p — sud.
+
 ## 348-modda. Xodimni o‘qitish bilan bog‘liq xarajatlarning o‘rnini qoplash
 
 Xodim mehnat shartnomasini shartnomada yoki ish beruvchining hisobidan o‘qitish to‘g‘risidagi kelishuvda shartlashilgan muddatdan oldin uzrli sabablarsiz bekor qilingan taqdirda, xodim ish beruvchi uni o‘qitish uchun qilgan, o‘qish vaqti tugaganidan keyin haqiqatda ishlab bermagan vaqtiga mutanosib tarzda hisoblab chiqarilgan xarajatlarning o‘rnini, agar mehnat shartnomasida yoki o‘qitish to‘g‘risidagi kelishuvda boshqacha qoida nazarda tutilmagan bo‘lsa, qoplashi **shart**.
+
+> Izoh (qonun matni emas): Ish beruvchi hisobidan o‘qib, kelishilgan muddatdan oldin uzrsiz ketgan xodim o‘qish xarajatini qaytaradi. Eslab qolish: O‘qidi va ketdi — to‘laydi.
 
 ## 349-modda. Tashkilotga uning rahbari tomonidan yetkazilgan zararning o‘rnini qoplash
 
 Tashkilotga uning mehnat shartnomasi bo‘yicha ishlaydigan rahbari tomonidan yetkazilgan zararning o‘rni ushbu Kodeksda belgilangan qoidalarga rioya etilgan holda tashkilot mulkdorining yoki u vakolat bergan organning qarori asosida qoplanadi.
 
 Rahbar zararning o‘rnini ixtiyoriy tartibda qoplashni rad etgan taqdirda, yetkazilgan zarar sud tartibida undiriladi.
+
+> Izoh (qonun matni emas): Rahbar yetkazgan zarar mulkdor qarori asosida undiriladi. Eslab qolish: 349 — direktor ham to‘laydi.
 
 ## 350-modda. Xodimdan undiriladigan zarar miqdorining sud tomonidan kamaytirilishi
 
@@ -133,19 +151,21 @@ Sud xodimdan undiriladigan zarar miqdorini kamaytirish to‘g‘risidagi kelishu
 
 Agar zarar g‘arazli maqsad bilan sodir etilgan jinoyat sababli yetkazilgan bo‘lsa, xodimdan undiriladigan zararning miqdorini kamaytirishga **yo‘l qo‘yilmaydi**.
 
+> Izoh (qonun matni emas): Sud ayb darajasi va xodim ahvoliga qarab zarar miqdorini kamaytirishi mumkin. Eslab qolish: 350 — sud kamaytiradi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 339 | Ish beruvchining xodimdan zararni undirishdan voz kechish huquqi |  |
-| 340 | Moddiy javobgarlik — o‘rtacha oylik doirasida | 340 oylik, 341 to‘liq |
-| 341 | To‘liq moddiy javobgarlik | 340 oylik, 341 to‘liq |
-| 342 | Xodimning to‘liq moddiy javobgarligi hollari |  |
-| 343 | To‘liq moddiy javobgarlik to‘g‘risidagi shartnomalar |  |
-| 344 | Ish beruvchining yetkazilgan zarar miqdorini va uning kelib chiqish sababini aniqlash majburiyati |  |
-| 345 | Yetkazilgan zararning miqdorini aniqlash |  |
-| 346 | Xodim tomonidan zararning o‘rnini ixtiyoriy ravishda qoplash |  |
-| 347 | Xodimdan ish beruvchiga yetkazilgan zararni undirish tartibi |  |
-| 348 | Xodimni o‘qitish bilan bog‘liq xarajatlarning o‘rnini qoplash |  |
-| 349 | Tashkilotga uning rahbari tomonidan yetkazilgan zararning o‘rnini qoplash |  |
-| 350 | Xodimdan undiriladigan zarar miqdorining sud tomonidan kamaytirilishi |  |
+| 339 | Ish beruvchining xodimdan zararni undirishdan voz kechish huquqi | 339 — kechirdi |
+| 340 | Xodimning moddiy javobgarligi doirasi | 340 oylik, 341 to‘liq |
+| 341 | Xodimning to‘liq moddiy javobgarligi | 340 oylik, 341 to‘liq |
+| 342 | Xodimning to‘liq moddiy javobgarligi hollari | 342 — ro‘yxat |
+| 343 | To‘liq moddiy javobgarlik to‘g‘risidagi shartnomalar | 343 — kassir |
+| 344 | Ish beruvchining yetkazilgan zarar miqdorini va uning kelib chiqish sababini aniqlash majburiyati | Avval tekshir, keyin undir |
+| 345 | Yetkazilgan zararning miqdorini aniqlash | 345 — hisob-kitob |
+| 346 | Xodim tomonidan zararning o‘rnini ixtiyoriy ravishda qoplash | 346 — ixtiyoriy |
+| 347 | Xodimdan ish beruvchiga yetkazilgan zararni undirish tartibi | Oylikkacha — buyruq, undan ko‘p — sud |
+| 348 | Xodimni o‘qitish bilan bog‘liq xarajatlarning o‘rnini qoplash | O‘qidi va ketdi — to‘laydi |
+| 349 | Tashkilotga uning rahbari tomonidan yetkazilgan zararning o‘rnini qoplash | 349 — direktor ham to‘laydi |
+| 350 | Xodimdan undiriladigan zarar miqdorining sud tomonidan kamaytirilishi | 350 — sud kamaytiradi |

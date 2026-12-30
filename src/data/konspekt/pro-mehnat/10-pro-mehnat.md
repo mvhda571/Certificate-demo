@@ -17,6 +17,8 @@ Har kimga o‘zining ishlab chiqarishga va ijodiy mehnatga doir qobiliyatlaridan
 
 Har kim ish beruvchiga bevosita murojaat qilish yoki mehnat organlarining bepul ko‘magi orqali, shuningdek xususiy bandlik agentliklarining xizmatlari vositasida ish joyini erkin tanlash **huquqiga egadir**.
 
+> Izoh (qonun matni emas): Har kim qobiliyatidan foydalanib, taqiqlanmagan istalgan ish bilan shug‘ullanadi va ishni erkin tanlaydi. Eslab qolish: 94 — ishga joylashish huquqi.
+
 ## 95-modda. Ishga joylashtirish bo‘yicha davlat kafolatlari
 
 Davlat:
@@ -36,6 +38,8 @@ mehnat organlarining taklifiga ko‘ra ishlash uchun boshqa joyga ixtiyoriy ravi
 haq to‘lanadigan jamoat ishlarida ishtirok etish imkoniyatini kafolatlaydi.
 
 Ishga joylashtirish bo‘yicha kafolatlarni taqdim etish tartibi aholi bandligi to‘g‘risidagi qonunchilikda belgilanadi.
+
+> Izoh (qonun matni emas): Davlat ish tanlash erkinligini, noqonuniy rad etish va bo‘shatishdan himoyani kafolatlaydi. Eslab qolish: 95 — davlat kafolati.
 
 ## 96-modda. Aholining ijtimoiy ehtiyojmand toifalarini ishga joylashtirish sohasidagi qo‘shimcha kafolatlar
 
@@ -67,10 +71,12 @@ Ish beruvchi ushbu moddaning ikkinchi qismida ko‘rsatilgan, mehnat organlari v
 
 Qonunchilikda aholining ijtimoiy ehtiyojmand toifalarini ishga joylashtirish sohasidagi boshqa qo‘shimcha kafolatlar ham nazarda tutilishi mumkin.
 
+> Izoh (qonun matni emas): Ehtiyojmandlar uchun qo‘shimcha yordam: yosh bolali va nogiron bolali ota-onalar, yoshlar, nogironligi borlar, pensiyaga 2 yil qolganlar va boshqalar. Eslab qolish: 96 — ehtiyojmandlar.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 94 | Ishga joylashish huquqi |
-| 95 | Ishga joylashtirish bo‘yicha davlat kafolatlari |
-| 96 | Aholining ijtimoiy ehtiyojmand toifalarini ishga joylashtirish sohasidagi qo‘shimcha kafolatlar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 94 | Ishga joylashish huquqi | 94 — ishga joylashish huquqi |
+| 95 | Ishga joylashtirish bo‘yicha davlat kafolatlari | 95 — davlat kafolati |
+| 96 | Aholining ijtimoiy ehtiyojmand toifalarini ishga joylashtirish sohasidagi qo‘shimcha kafolatlar | 96 — ehtiyojmandlar |

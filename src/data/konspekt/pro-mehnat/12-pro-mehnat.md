@@ -17,7 +17,7 @@ Mehnat shartnomasi xodim va ish beruvchi o‘rtasidagi taraflarning o‘zaro huq
 
 Xodim va ish beruvchi mehnat shartnomasining taraflaridir.
 
-> Izoh (qonun matni emas): Mehnat shartnomasi ta’rifi. Eslab qolish: 103 nima, 104 nimalar yoziladi.
+> Izoh (qonun matni emas): Mehnat shartnomasi — xodim va ish beruvchi kelishuvi: xodim ishni bajaradi, ish beruvchi sharoit yaratib, haq to‘laydi. Eslab qolish: 103 nima, 104 nimalar yoziladi.
 
 ## 104-modda. Mehnat shartnomasining mazmuni
 
@@ -63,7 +63,7 @@ xodimning ish sharoitlariga nisbatan qo‘llaniladigan xodimning va ish beruvchi
 
 Xodimning va ish beruvchining mehnat to‘g‘risidagi qonunchilikda belgilangan biror-bir huquqlari va (yoki) majburiyatlarining mehnat shartnomasiga kiritilmasligi ushbu huquqlarni amalga oshirishni yoki bu majburiyatlarni bajarishni rad etish sifatida ko‘rib chiqilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Shartnoma mazmuni. Eslab qolish: 103 nima, 104 nimalar yoziladi.
+> Izoh (qonun matni emas): Majburiy shartlar: ish joyi, mehnat vazifasi, ish boshlanadigan kun, haq to‘lash va boshqalar. Eslab qolish: 103 nima, 104 nimalar yoziladi.
 
 ## 105-modda. Mehnat shartnomasi shartlarining haqiqiy emasligi
 
@@ -78,6 +78,8 @@ majburiy mehnatni taqiqlash haqidagi talablarni buzadigan;
 xodimni qonunga xilof harakatlarni yoki ham xodimning, ham boshqa shaxslarning huquqlarini buzadigan, hayoti va sog‘lig‘iga tahdid soladigan, sha’niga, qadr-qimmatiga yoki ishchanlik obro‘siga putur yetkazadigan harakatlarni amalga oshirishga majburlaydigan shartlar kiritilmasligi kerak, agar ular kiritilgan bo‘lsa, haqiqiy bo‘lmaydi.
 
 Mehnat shartnomasi ayrim shartlarining **haqiqiy emasligi** mehnat shartnomasining umuman **haqiqiy emasligiga** sabab bo‘lmaydi.
+
+> Izoh (qonun matni emas): Xodimni kamsitadigan yoki ahvolini yomonlashtiradigan shart haqiqiy emas. Eslab qolish: 105 — nima yozilmaydi.
 
 ## 106-modda. Mehnat shartnomasining shakli
 
@@ -94,6 +96,8 @@ Mehnat shartnomasining bir nusxasi xodimga beriladi, boshqasi (boshqalari) ish b
 Mehnat shartnomasida shartnomaning ushbu Kodeksning 107-moddasida nazarda tutilgan rekvizitlari ko‘rsatiladi.
 
 Ish beruvchilar va xodimlarga mehnat shartnomalarini tuzishda amaliy yordam ko‘rsatish maqsadida O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasi bilan kelishuvga ko‘ra tavsiyaviy xususiyatga ega bo‘lgan mehnat shartnomalarining namunaviy shakllari ishlab chiqiladi.
+
+> Izoh (qonun matni emas): Shartnoma yozma (qog‘oz yoki elektron), kamida 2 nusxada, ikkala tomon imzosi bilan tuziladi. Eslab qolish: 106 — 2 nusxa.
 
 ## 107-modda. Mehnat shartnomasining rekvizitlari
 
@@ -129,6 +133,8 @@ Agar mehnat shartnomasini tuzishda ushbu moddaning birinchi, ikkinchi va uchinch
 
 Rekvizitlar o‘zgargan taqdirda, mehnat shartnomasining tarafi ular o‘zgartirilgan paytdan e’tiboran **uch ish kuni** ichida bu haqda boshqa tarafga yozma shaklda xabar qilishi kerak.
 
+> Izoh (qonun matni emas): Shartnomada sana, joy, raqam va taraflar ma’lumotlari ko‘rsatiladi. Ular o‘zgarsa, 3 ish kunida xabar beriladi. Eslab qolish: 107 — rekvizit.
+
 ## 108-modda. Mehnat shartnomasining kuchga kirishi va ishning boshlanish sanasi
 
 Mehnat shartnomasi ish beruvchi va xodim tomonidan imzolangan kundan e’tiboran kuchga kiradi.
@@ -137,9 +143,13 @@ Xodim mehnat shartnomasida belgilangan sanadan e’tiboran mehnat vazifalarini b
 
 Agar mehnat shartnomasida ish boshlanadigan kun belgilanmagan bo‘lsa, xodim shartnoma kuchga kirgan kundan keyingi ish kunida ishga kirishishi kerak.
 
+> Izoh (qonun matni emas): Shartnoma imzolangan kundan kuchga kiradi. Xodim unda yozilgan sanadan ish boshlaydi. Eslab qolish: 108 — imzo kuni.
+
 ## 109-modda. Mehnat shartnomasini ro‘yxatdan o‘tkazish
 
 Mehnat shartnomasini tuzish va bekor qilish, shuningdek unga o‘zgartish va qo‘shimchalar kiritish qonunchilikda belgilangan tartibda “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat kompleksida ro‘yxatdan o‘tkazilishi **shart**.
+
+> Izoh (qonun matni emas): Shartnoma tuzish, o‘zgartirish va bekor qilish “Yagona milliy mehnat tizimi”da ro‘yxatdan o‘tadi. Eslab qolish: 109 — onlayn ro‘yxat.
 
 ## 110-modda. Mehnat shartnomasining muddati
 
@@ -151,7 +161,7 @@ nomuayyan muddatga;
 
 Agar mehnat shartnomasida uning amal qilish muddati shartlashilmagan bo‘lsa, shartnoma nomuayyan muddatga tuzilgan **deb hisoblanadi**.
 
-> Izoh (qonun matni emas): Nomuayyan yoki 3 yilgacha. Eslab qolish: 110 — 3 yil.
+> Izoh (qonun matni emas): Shartnoma muddatsiz yoki ko‘pi bilan 3 yilga tuziladi. Muddat yozilmasa, muddatsiz hisoblanadi. Eslab qolish: 110 — 3 yil.
 
 ## 111-modda. Xodim bilan muddatli mehnat shartnomasini tuzishning asosliligi
 
@@ -172,6 +182,8 @@ Agar qonunda boshqacha qoida nazarda tutilmagan bo‘lsa, muddatli mehnat shartn
 O‘zi bilan nomuayyan muddatga mehnat shartnomasi tuzilayotgan xodimlar uchun nazarda tutilgan huquqlar va kafolatlarni berishdan bosh tortish maqsadida muddatli mehnat shartnomalarini tuzish **taqiqlanadi**.
 
 Yakka tartibdagi mehnat nizolarini ko‘rib chiqish chog‘ida muddatli mehnat shartnomasini tuzishning asosliligini isbotlash vazifasi ish beruvchining zimmasiga yuklatiladi.
+
+> Izoh (qonun matni emas): Muddatli shartnoma faqat qonunda ko‘rsatilgan asoslar (112, 113-moddalar) bilan tuziladi. Eslab qolish: 111 — asos kerak.
 
 ## 112-modda. Xodim bilan muddatli mehnat shartnomasi tuziladigan hollar
 
@@ -199,6 +211,8 @@ O‘zbekiston Respublikasiga uning hududida mehnat faoliyatini amalga oshirish u
 
 Muddatli mehnat shartnomasi ushbu Kodeksga yoki boshqa qonunga muvofiq o‘zga hollarda ham tuzilishi mumkin.
 
+> Izoh (qonun matni emas): Muddatli shartnoma tuziladigan hollar: vaqtincha yo‘q xodim o‘rniga, 2 oygacha vaqtincha ish, mavsumiy ish va boshqalar. Eslab qolish: 112 — tuziladi, 113 — kelishsa tuziladi.
+
 ## 113-modda. Xodim bilan muddatli mehnat shartnomasi tuzilishi mumkin bo‘lgan hollar
 
 Xodim va ish beruvchi o‘rtasidagi kelishuvga ko‘ra muddatli mehnat shartnomasi:
@@ -221,6 +235,8 @@ o‘rindoshlik asosida ishga kirayotgan shaxslar bilan tuzilishi mumkin.
 
 Xodim va ish beruvchi o‘rtasidagi kelishuvga ko‘ra muddatli mehnat shartnomasi ushbu Kodeksga yoki boshqa qonunga muvofiq o‘zga hollarda ham tuzilishi mumkin.
 
+> Izoh (qonun matni emas): Kelishuv bilan muddatli shartnoma: mikrofirma, yakka tadbirkor, jismoniy shaxs ishchisi va boshqalar. Eslab qolish: 112 — tuziladi, 113 — kelishsa tuziladi.
+
 ## 114-modda. Mehnat shartnomasining muddatini belgilash usullari
 
 Muddatli mehnat shartnomasida uning muddati quyidagilar orqali belgilanishi mumkin:
@@ -231,6 +247,8 @@ mehnat shartnomasi bo‘yicha ish boshlanadigan kalendar sanani va mehnat shartn
 
 yuz berishi bilan mehnat shartnomasining muddati tugaydigan hodisani aniqlash (obyektni foydalanishga topshirish, o‘rniga ishlab turish vaqtiga boshqa xodim bilan muddatli mehnat shartnomasi tuzilgan vaqtincha yo‘q bo‘lgan xodimning ishga chiqishi va boshqalar).
 
+> Izoh (qonun matni emas): Muddat umumiy davomiylik, tugash sanasi yoki ish tugashi bilan belgilanadi. Eslab qolish: 114 — muddat qanday yoziladi.
+
 ## 115-modda. Mehnat shartnomasida shart qilib ko‘rsatilmagan ishning bajarilishini talab qilishni taqiqlash
 
 Ish beruvchi xodimdan quyidagilarni talab qilishga **haqli emas**:
@@ -239,20 +257,22 @@ agar ushbu Kodeksda va boshqa qonunda boshqacha qoidalar belgilanmagan bo‘lsa,
 
 qonunga xilof bo‘lgan, xodimning yoki boshqa shaxslarning huquqlarini buzadigan, hayoti va sog‘lig‘ini xavf ostiga qo‘yadigan, ularning sha’ni, qadr-qimmati hamda ishchanlik obro‘siga putur yetkazadigan harakatlarni amalga oshirishni.
 
+> Izoh (qonun matni emas): Ish beruvchi shartnomada yo‘q yoki qonunga xilof ishni talab qila olmaydi. Eslab qolish: 115 — “bu mening ishim emas”.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 103 | Mehnat shartnomasi ta’rifi | 103 nima, 104 nimalar yoziladi |
-| 104 | Shartnoma mazmuni | 103 nima, 104 nimalar yoziladi |
-| 105 | Mehnat shartnomasi shartlarining haqiqiy emasligi |  |
-| 106 | Mehnat shartnomasining shakli |  |
-| 107 | Mehnat shartnomasining rekvizitlari |  |
-| 108 | Mehnat shartnomasining kuchga kirishi va ishning boshlanish sanasi |  |
-| 109 | Mehnat shartnomasini ro‘yxatdan o‘tkazish |  |
-| 110 | Nomuayyan yoki 3 yilgacha | 110 — 3 yil |
-| 111 | Xodim bilan muddatli mehnat shartnomasini tuzishning asosliligi |  |
-| 112 | Xodim bilan muddatli mehnat shartnomasi tuziladigan hollar |  |
-| 113 | Xodim bilan muddatli mehnat shartnomasi tuzilishi mumkin bo‘lgan hollar |  |
-| 114 | Mehnat shartnomasining muddatini belgilash usullari |  |
-| 115 | Mehnat shartnomasida shart qilib ko‘rsatilmagan ishning bajarilishini talab qilishni taqiqlash |  |
+| 103 | Mehnat shartnomasining tushunchasi va taraflari | 103 nima, 104 nimalar yoziladi |
+| 104 | Mehnat shartnomasining mazmuni | 103 nima, 104 nimalar yoziladi |
+| 105 | Mehnat shartnomasi shartlarining haqiqiy emasligi | 105 — nima yozilmaydi |
+| 106 | Mehnat shartnomasining shakli | 106 — 2 nusxa |
+| 107 | Mehnat shartnomasining rekvizitlari | 107 — rekvizit |
+| 108 | Mehnat shartnomasining kuchga kirishi va ishning boshlanish sanasi | 108 — imzo kuni |
+| 109 | Mehnat shartnomasini ro‘yxatdan o‘tkazish | 109 — onlayn ro‘yxat |
+| 110 | Mehnat shartnomasining muddati | 110 — 3 yil |
+| 111 | Xodim bilan muddatli mehnat shartnomasini tuzishning asosliligi | 111 — asos kerak |
+| 112 | Xodim bilan muddatli mehnat shartnomasi tuziladigan hollar | 112 — tuziladi, 113 — kelishsa tuziladi |
+| 113 | Xodim bilan muddatli mehnat shartnomasi tuzilishi mumkin bo‘lgan hollar | 112 — tuziladi, 113 — kelishsa tuziladi |
+| 114 | Mehnat shartnomasining muddatini belgilash usullari | 114 — muddat qanday yoziladi |
+| 115 | Mehnat shartnomasida shart qilib ko‘rsatilmagan ishning bajarilishini talab qilishni taqiqlash | 115 — “bu mening ishim emas” |

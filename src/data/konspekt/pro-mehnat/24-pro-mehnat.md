@@ -25,7 +25,7 @@ Ish beruvchi xodimning so‘roviga ko‘ra uni ish beruvchi tomonidan xodimning 
 
 Ish beruvchi ish haqini to‘lash kechiktirilganligi uchun xodim oldida ushbu Kodeksning 333-moddasida belgilangan miqdorda moddiy javobgar bo‘ladi.
 
-> Izoh (qonun matni emas): Ish haqi yarim oyda kamida bir marta. Eslab qolish: 253 — oyiga ikki marta.
+> Izoh (qonun matni emas): Ish haqi har yarim oyda kamida bir marta, qismlar orasi 16 kundan oshmaydi. Eslab qolish: 253 — oyiga ikki marta.
 
 ## 254-modda. Mehnat shartnomasi bekor qilinganda hisob-kitob qilish muddatlari
 
@@ -35,9 +35,13 @@ Mehnat shartnomasi bekor qilinganda xodimga tegishli bo‘lgan summalar miqdorla
 
 Ichki hujjatlarda nazarda tutilgan hollarda xodim, agar u hatto mukofot to‘lanayotgan paytda yakka tartibdagi mehnatga oid munosabatlarda bo‘lmasa ham, **bir yildagi** ish yakunlariga ko‘ra mukofot olish **huquqiga ega** bo‘ladi.
 
+> Izoh (qonun matni emas): Bo‘shagan kuni hamma pul to‘lanadi. Eslab qolish: 254 — shu kuni.
+
 ## 255-modda. Xodim vafot etgan kunga qadar olinmagan ish haqini berish
 
 Xodim vafot etgan kunga qadar olinmagan ish haqi uning oila a’zolariga yoki xodim vafot etgan kunda marhumning qaramog‘ida bo‘lgan shaxsga beriladi. Ish haqini to‘lash ish beruvchiga tegishli ariza, xodimning vafot etganligi to‘g‘risidagi guvohnomaning ko‘chirma nusxasi berilgan hamda uning asl nusxasi taqdim etilgan kundan e’tiboran **yetti kundan** kechiktirmay amalga oshiriladi.
+
+> Izoh (qonun matni emas): Vafot etgan xodimning ish haqi oilasi yoki qaramog‘idagiga hujjat berilgandan keyin 7 kunda beriladi. Eslab qolish: 255 — 7 kun.
 
 ## 256-modda. Ish haqini to‘lash shakllari va joyi
 
@@ -54,6 +58,8 @@ Xodimga ish haqini to‘lash, qoida tariqasida, bevosita u ishni bajargan joyda 
 Xodimning yozma roziligi bilan ish haqini yoki uning bir qismini bank muassasalari yoki pochta bo‘limlari orqali to‘lashga yo‘l qo‘yilib, ularning xizmatlari uchun ish beruvchining hisobidan haq to‘lanadi.
 
 Agar xodim ish haqi to‘lanadigan kuni ish beruvchining topshirig‘ini ish joyidan tashqarida (xizmat safarida, malaka oshirish kurslarida bo‘lsa va boshqalar) bajarayotgan bo‘lsa, xodimning iltimosiga ko‘ra ish beruvchi xodimga tegishli ish haqini o‘z hisobidan yuborishi yoki xodimning ishonchli shaxsiga to‘lashi **shart**.
+
+> Izoh (qonun matni emas): Ish haqi so‘mda to‘lanadi. Tilxat, kupon yoki qarz qog‘ozi bilan to‘lash taqiqlanadi. Eslab qolish: 256 — so‘mda.
 
 ## 257-modda. O‘rtacha ish haqi va uni hisoblab chiqarish tartibi
 
@@ -91,6 +97,8 @@ Barcha hollarda ish vaqtining oylik normasini ishlab bergan va mehnat shartnomas
 
 Hisob-kitob davrida tariflarni qayta ko‘rib chiqish chog‘ida o‘rtacha oylik ish haqi o‘zgartirilgan tarifni hisobga olgan holda qayta hisob-kitob qilinishi lozim.
 
+> Izoh (qonun matni emas): O‘rtacha ish haqi oxirgi 12 oy bo‘yicha hisoblanadi. Eslab qolish: 257 — 12 oy.
+
 ## 258-modda. Qisqartirilgan va to‘liqsiz ish vaqtida mehnatga haq to‘lash
 
 Qisqartirilgan ish vaqti sharoitlarida band bo‘lgan xodimlarning ish haqi normal ish vaqti uchun belgilangan to‘liq hajmda to‘lanadi.
@@ -98,6 +106,8 @@ Qisqartirilgan ish vaqti sharoitlarida band bo‘lgan xodimlarning ish haqi norm
 Ushbu moddaning birinchi qismida nazarda tutilgan qoida mazkur Kodeks 415-moddasining ikkinchi qismida nazarda tutilgan, o‘quv yili davomida o‘qishdan bo‘sh vaqtida ishlaydigan **o‘n sakkiz yoshga** to‘lmagan shaxslarning mehnatiga haq to‘lash ishlab berilgan vaqtga mutanosib ravishda yoki ishlab chiqargan mahsulotiga qarab amalga oshiriladigan hollarga nisbatan tatbiq etilmaydi.
 
 To‘liqsiz ish vaqtida (to‘liqsiz ish kuni, to‘liqsiz ish haftasi, to‘liqsiz ish kunining va to‘liqsiz ish haftasining qo‘shilishi) ishlaydigan xodimlarning mehnatiga haq to‘lash ishlab berilgan vaqtiga mutanosib ravishda yoki haqiqatda ishlab chiqargan mahsulotiga qarab amalga oshiriladi.
+
+> Izoh (qonun matni emas): Qisqartirilgan ish vaqtida haq to‘liq, to‘liqsiz ish vaqtida ishlangan vaqtga qarab to‘lanadi. Eslab qolish: Qisqartirilgan — to‘liq haq, to‘liqsiz — qisman.
 
 ## 259-modda. Bir necha kasbda (lavozimda) ishlaganda, xizmat ko‘rsatish doirasi kengayganda va ish hajmi ko‘payganda mehnatga haq to‘lash
 
@@ -109,6 +119,8 @@ budjet tashkilotlari xodimlari uchun — bir necha lavozimda ishlaganlik uchun t
 
 Vaqtincha yo‘q bo‘lgan xodimning majburiyatlarini bajarish vazifasi shtatdagi uning o‘rnini bosadigan shaxs zimmasiga asosiy ishdan ozod etilmagan holda yuklatilganda qo‘shimcha to‘lov amalga oshirilmaydi.
 
+> Izoh (qonun matni emas): Bir necha kasb yoki ko‘paygan ish hajmi uchun qo‘shimcha haq beriladi. Eslab qolish: 259 — qo‘shimcha ish haqi.
+
 ## 260-modda. Har xil malaka talab etiladigan ishlar bajarilganda mehnatga haq to‘lash
 
 Mehnatiga vaqtbay haq to‘lanadigan xodim tomonidan har xil malaka talab etiladigan ishlar bajarilganda uning mehnatiga yuqoriroq malakali ish bo‘yicha haq to‘lanadi.
@@ -117,20 +129,24 @@ Mehnatiga ishbay haq to‘lanadigan xodim tomonidan har xil malaka talab etiladi
 
 Ishlab chiqarish xususiyatini hisobga olgan holda mehnatiga ishbay haq to‘lanadigan xodimlarga o‘ziga berilgan razryadlardan pastroq tarifikatsiya qilinayotgan ishlarni bajarish topshiriladigan hollarda ish beruvchi ularga razryadlar o‘rtasidagi farqni to‘lashi **shart**.
 
+> Izoh (qonun matni emas): Vaqtbay xodim har xil malakali ish bajarsa, yuqoriroq malaka bo‘yicha haq oladi. Eslab qolish: Yuqorisi bo‘yicha.
+
 ## 261-modda. Yangi ishlab chiqarishlar (mahsulot) o‘zlashtirilganda mehnatga haq to‘lash
 
 Jamoa shartnomasida yoki mehnat shartnomasida yangi ishlab chiqarish (mahsulot) o‘zlashtiriladigan davrda xodimning oldingi ish haqini saqlab qolish nazarda tutilishi mumkin.
+
+> Izoh (qonun matni emas): Yangi mahsulotni o‘zlashtirish davrida avvalgi ish haqi saqlanishi mumkin. Eslab qolish: 261 — o‘rganish davri.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 253 | Ish haqi yarim oyda kamida bir marta | 253 — oyiga ikki marta |
-| 254 | Mehnat shartnomasi bekor qilinganda hisob-kitob qilish muddatlari |  |
-| 255 | Xodim vafot etgan kunga qadar olinmagan ish haqini berish |  |
-| 256 | Ish haqini to‘lash shakllari va joyi |  |
-| 257 | O‘rtacha ish haqi va uni hisoblab chiqarish tartibi |  |
-| 258 | Qisqartirilgan va to‘liqsiz ish vaqtida mehnatga haq to‘lash |  |
-| 259 | Bir necha kasbda (lavozimda) ishlaganda, xizmat ko‘rsatish doirasi kengayganda va ish hajmi ko‘payganda mehnatga haq to‘lash |  |
-| 260 | Har xil malaka talab etiladigan ishlar bajarilganda mehnatga haq to‘lash |  |
-| 261 | Yangi ishlab chiqarishlar (mahsulot) o‘zlashtirilganda mehnatga haq to‘lash |  |
+| 253 | Ish haqini to‘lash muddatlari | 253 — oyiga ikki marta |
+| 254 | Mehnat shartnomasi bekor qilinganda hisob-kitob qilish muddatlari | 254 — shu kuni |
+| 255 | Xodim vafot etgan kunga qadar olinmagan ish haqini berish | 255 — 7 kun |
+| 256 | Ish haqini to‘lash shakllari va joyi | 256 — so‘mda |
+| 257 | O‘rtacha ish haqi va uni hisoblab chiqarish tartibi | 257 — 12 oy |
+| 258 | Qisqartirilgan va to‘liqsiz ish vaqtida mehnatga haq to‘lash | Qisqartirilgan — to‘liq haq, to‘liqsiz — qisman |
+| 259 | Bir necha kasbda (lavozimda) ishlaganda, xizmat ko‘rsatish doirasi kengayganda va ish hajmi ko‘payganda mehnatga haq to‘lash | 259 — qo‘shimcha ish haqi |
+| 260 | Har xil malaka talab etiladigan ishlar bajarilganda mehnatga haq to‘lash | Yuqorisi bo‘yicha |
+| 261 | Yangi ishlab chiqarishlar (mahsulot) o‘zlashtirilganda mehnatga haq to‘lash | 261 — o‘rganish davri |

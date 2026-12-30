@@ -17,6 +17,8 @@ Kafolatli to‘lovlar xodim ushbu Kodeksga, boshqa qonunchilik hujjatlariga muvo
 
 Kafolatli qo‘shimcha to‘lovlar ushbu Kodeksda va mehnat to‘g‘risidagi qonunchilikda belgilangan boshqa hollarda xodimga u muayyan sabablarga ko‘ra o‘z mehnat vazifalarini to‘liq hajmda bajara olmaganda, ushbu xodimning o‘rtacha ish haqini saqlab qolish maqsadida to‘lanadigan pul summasi hisoblanadi.
 
+> Izoh (qonun matni emas): Kafolatli to‘lov — xodim uzrli sababda ishlamagan vaqt uchun o‘rtacha ish haqini saqlash. Eslab qolish: 279 — kafolat, 285 — kompensatsiya.
+
 ## 280-modda. Ish beruvchining xodimga kafolatli to‘lovlarni amalga oshirish majburiyati
 
 Ish beruvchi xodimga:
@@ -63,6 +65,8 @@ xodimni ishga qabul qilishni g‘ayriqonuniy ravishda rad etish, g‘ayriqonuniy
 
 Ushbu moddaning birinchi qismida nazarda tutilgan kafolatli to‘lovlardan tashqari ish beruvchi xodimlarga ushbu Kodeksda, qonunchilikda, jamoa kelishuvlarida, jamoa shartnomasida, shuningdek ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda qabul qilinadigan ichki hujjatlarda, mehnat shartnomasida belgilangan boshqa kafolatli to‘lovlarni amalga oshirishi **shart**.
 
+> Izoh (qonun matni emas): Kafolatli to‘lov beriladi: muzokara, davlat vazifasi, xizmat safari, donorlik va boshqalar. Eslab qolish: 280 — qachon.
+
 ## 281-modda. Ish beruvchining xodimga kafolatli qo‘shimcha to‘lovlarni amalga oshirish majburiyati
 
 Ish beruvchi quyidagi kafolatli qo‘shimcha to‘lovlarni amalga oshirishi shart:
@@ -82,6 +86,8 @@ ushbu Kodeksda nazarda tutilgan ayrim asoslar bo‘yicha mehnat shartnomasi beko
 qonunchilikda belgilangan tartibda o‘rtacha ish haqi yoki uning bir qismi miqdorida vaqtinchalik mehnatga layoqatsizlik bo‘yicha nafaqa to‘lashi.
 
 Ushbu moddaning birinchi qismida nazarda tutilgan kafolatli qo‘shimcha to‘lovlardan tashqari ish beruvchi xodimlarga ushbu Kodeksda, qonunchilikda, jamoa kelishuvlarida, jamoa shartnomasida, shuningdek ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda qabul qilinadigan ichki hujjatlarda, mehnat shartnomasida belgilangan boshqa kafolatli qo‘shimcha to‘lovlarni amalga oshirishi **shart**.
+
+> Izoh (qonun matni emas): Ayrim hollarda ish haqiga kafolatli qo‘shimcha to‘lov qo‘shiladi. Eslab qolish: 281 — ustiga qo‘shish.
 
 ## 282-modda. Xodimlar davlat va jamoat majburiyatlarini bajarganda beriladigan kafolatli to‘lovlar
 
@@ -105,6 +111,8 @@ xodim davlat va jamiyat manfaatlarini ko‘zlab harakatlarni amalga oshirganda (
 
 O‘zbekiston Respublikasi qonunida yoki Prezidentining farmonlari va qarorlarida yoxud O‘zbekiston Respublikasi Vazirlar Mahkamasining qarorlarida nazarda tutilgan boshqa hollarda.
 
+> Izoh (qonun matni emas): Saylovda ovoz berish, sudga chaqirilish kabi davlat vazifasida o‘rin va o‘rtacha haq saqlanadi. Eslab qolish: 282 — saylov va sud.
+
 ## 283-modda. Qon va uning tarkibiy qismlarini topshirganda xodimlarga kafolatli to‘lovlar
 
 Ish beruvchi tibbiy tekshiruvdan o‘tish kunida hamda qon va uning tarkibiy qismlarini topshirish kunida xodimlarni tibbiyot muassasalariga moneliksiz yuborishi **shart**.
@@ -119,13 +127,19 @@ Tibbiy tekshiruv o‘tkaziladigan hamda qon va uning tarkibiy qismlari topshiril
 
 Donorlik faktini tasdiqlash, shu jumladan tibbiy tekshiruvdan o‘tish hamda bevosita qon va uning tarkibiy qismlarini topshirish qon xizmati tomonidan berilgan ma’lumotnoma yoki boshqa hujjat asosida amalga oshiriladi.
 
+> Izoh (qonun matni emas): Donor qon topshirgan kuni ozod qilinadi va har qon topshirgan kundan keyin dam olish kuni oladi. Eslab qolish: Qon ber — dam ol.
+
 ## 284-modda. Kafolatli to‘lovlarni moliyalashtirish manbalari
 
 Ushbu Kodeksning 280-moddasida nazarda tutilgan kafolatli to‘lovlar ish beruvchining mablag‘lari hisobidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Kafolatli to‘lovlar ish beruvchi hisobidan. Eslab qolish: 284 — kim to‘laydi.
+
 ## 285-modda. Kompensatsiya to‘lovlari tushunchasi
 
 Mehnat to‘g‘risidagi qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda nazarda tutilgan hollarda xodimlar tomonidan mehnat majburiyatlarining yoki boshqa majburiyatlarning bajarilishi bilan bog‘liq xarajatlarning o‘rnini qoplash maqsadida belgilangan pul to‘lovlari kompensatsiya to‘lovlaridir.
+
+> Izoh (qonun matni emas): Kompensatsiya — ish bilan bog‘liq xarajatni qoplash. Eslab qolish: 279 — kafolat, 285 — kompensatsiya.
 
 ## 286-modda. Ish beruvchining xodimga kompensatsiya to‘lovlarini amalga oshirish majburiyati
 
@@ -149,6 +163,8 @@ ish beruvchining tashabbusi bilan mehnat shartnomasini bekor qilish to‘g‘ris
 
 Ushbu moddaning birinchi qismida nazarda tutilgan kompensatsiya to‘lovlaridan tashqari ish beruvchi xodimlarga mehnat to‘g‘risidagi qonunchilikda, jamoa kelishuvlarida, jamoa shartnomasida, shuningdek ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda qabul qilinadigan ichki hujjatlarda, mehnat shartnomasida belgilangan boshqa kompensatsiya to‘lovlarini amalga oshirishi **shart**.
 
+> Izoh (qonun matni emas): Kompensatsiya beriladi: xizmat safari, sayyor ish, shaxsiy mulkdan foydalanish, olinmagan ta’til va boshqalar. Eslab qolish: 286 — qachon.
+
 ## 287-modda. Xizmat safarlari chog‘idagi kompensatsiya to‘lovlari
 
 Xizmat safari xodimning ish beruvchi farmoyishiga binoan doimiy ish joyidan tashqarida xizmat topshirig‘ini bajarish uchun boshqa joyga ma’lum muddatga qiladigan safaridir. Doimiy ishi ko‘chib yurish yoki sayyor xususiyatga ega bo‘lgan xodimlarning xizmat safarlariga chiqishi xizmat safarlari hisoblanmaydi.
@@ -164,6 +180,8 @@ doimiy yashash joyidan tashqarida yashash bilan bog‘liq qo‘shimcha xarajatla
 xodim tomonidan ish beruvchining ruxsati yoki roziligi bilan qilingan boshqa xarajatlar.
 
 Xizmat safarlari bilan bog‘liq xarajatlarning o‘rnini qoplash miqdorlari jamoa shartnomasi yoki ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda qabul qilingan ichki hujjat bilan belgilanadi. Bunda xarajatlar o‘rnini qoplash miqdori budjetdan moliyalashtiriladigan tashkilotlar uchun O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilangan miqdorlardan kam bo‘lishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Xizmat safarida yo‘l, turar joy va sutkalik xarajat qoplanadi. Eslab qolish: 287 — safar puli.
 
 ## 288-modda. Ish sayyor va ko‘chib yurish xususiyatiga ega bo‘lganda, shuningdek dala sharoitlarida va vaxta usulida ishlanganda kompensatsiya to‘lovlari
 
@@ -191,6 +209,8 @@ Vaxta usulidagi ish uchun oylik mehnatga haq to‘lash eng kam miqdorining **ell
 
 Jamoa shartnomasi yoki kasaba uyushmasi qo‘mitasi bilan kelishilgan ichki hujjat yoxud xodim va ish beruvchi o‘rtasidagi kelishuv bilan ushbu moddaning ikkinchi, uchinchi va to‘rtinchi qismlarida nazarda tutilganidan ko‘proq miqdorda kompensatsiyalar belgilanishi mumkin. Bunda ushbu moddada belgilangan miqdorlardan ortiq bo‘lgan to‘lovlarga soliq to‘g‘risidagi qonunchilikka muvofiq soliq solinishi lozim.
 
+> Izoh (qonun matni emas): Sayyor, dala va vaxta ishida sutkalik stavkaga nisbatan foizda ustama beriladi. Eslab qolish: 288 — yo‘ldagi ish.
+
 ## 289-modda. Xodim boshqa joydagi ishga ko‘chib o‘tayotganda kompensatsiya to‘lovlari
 
 Ish beruvchi bilan oldindan kelishuv bo‘yicha boshqa joyga ishga ko‘chib o‘tgan xodimlarga, shuningdek taqsimot bo‘yicha yashash joylaridan tashqarida ish joyi berilgan ta’lim tashkilotlarining bitiruvchilariga quyidagilar kompensatsiya qilinadi:
@@ -211,45 +231,57 @@ Agar xodim uzrli sababga ko‘ra (ishning davom etishiga to‘sqinlik qiladigan 
 
 Jamoa shartnomasida yoki ish beruvchi tomonidan tasdiqlanadigan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda qabul qilingan ichki hujjatda boshqa joyda ishlash uchun ketayotgan xodimlar uchun to‘lovlarning ushbu modda birinchi qismida nazarda tutilganidan yuqoriroq miqdorlari belgilanishi mumkin.
 
+> Izoh (qonun matni emas): Ish beruvchi bilan kelishib boshqa joyga ishga ko‘chgan xodimga yo‘l, yuk va joylashish xarajatlari qoplanadi. Eslab qolish: 289 — ko‘chish puli.
+
 ## 290-modda. Ish beruvchining yo‘llanmasi bo‘yicha kasbiy tayyorgarlik, qayta tayyorlash, malaka oshirish va stajirovkadan o‘tishda xodimlar uchun kompensatsiya to‘lovlari
 
 Agar ish beruvchining yo‘llanmasi bo‘yicha xodimning kasbiy tayyorgarlik, qayta tayyorlash, malaka oshirish va stajirovkadan o‘tishi boshqa joyga ko‘chishni talab qilsa, xodimga o‘qish joyiga borish va qaytib kelish, shuningdek uy-joyni ijaraga olish xarajatlarining o‘rni qoplanadi.
 
 Jamoa shartnomasida yoki ish beruvchi tomonidan kasaba uyushma qo‘mitasi bilan kelishilgan holda tasdiqlangan ichki hujjatda kasbiy tayyorgarlik, qayta tayyorlash, malaka oshirish va stajirovkaga yuborilgan xodimlarga yashash joyidan tashqarida yashaganlik uchun kompensatsiya (sutkalik) to‘lovi belgilanishi mumkin.
 
+> Izoh (qonun matni emas): Ish beruvchi yuborgan o‘qish boshqa joyda bo‘lsa, yo‘l va turar joy xarajati qoplanadi. Eslab qolish: O‘qishga yubordi — xarajatni to‘laydi.
+
 ## 291-modda. Ishlab chiqarishdagi baxtsiz hodisa yoki kasb kasalligi natijasida xodimda vaqtincha mehnatga qobiliyatsizlik yuz bergan taqdirda xarajatlarni kompensatsiya qilish
 
 Agar vaqtincha mehnatga qobiliyatsizlik ishlab chiqarishdagi baxtsiz hodisa yoki kasb kasalligi natijasida yuz bersa, ish beruvchi xodimga vaqtincha mehnatga qobiliyatsizlik nafaqasini to‘lash bilan birga uning tibbiy, ijtimoiy va kasbiy reabilitatsiya uchun qilgan xarajatlarining o‘rnini tegishli hujjatlar (cheklar, ma’lumotnomalar va boshqalar) bilan tasdiqlangan, haqiqatda qilingan xarajatlar miqdoridan kam bo‘lmagan miqdorda qoplaydi.
+
+> Izoh (qonun matni emas): Ishdagi baxtsiz hodisada ish beruvchi nafaqadan tashqari davolanish xarajatlarini ham qoplaydi. Eslab qolish: 291 — davolash puli.
 
 ## 292-modda. Xodimning majburiy tibbiy ko‘rikdan o‘tishi bilan bog‘liq xarajatlarni kompensatsiya qilish
 
 Xodimning majburiy tibbiy ko‘rikdan u dastlabki (ishga qabul qilish chog‘ida) yoki davriy (ish jarayonida) xususiyatga ega bo‘lishidan qat’i nazar, o‘tishi bilan bog‘liq xarajatlarni kompensatsiya qilish ish beruvchining hisobidan amalga oshiriladi.
 
+> Izoh (qonun matni emas): Majburiy tibbiy ko‘rik xarajatini ish beruvchi to‘laydi. Eslab qolish: 292 — ko‘rik ish beruvchidan.
+
 ## 293-modda. Xodimga tegishli mol-mulkdan ish beruvchining manfaatlarini ko‘zlab foydalanilganda xarajatlarni kompensatsiya qilish
 
 Ish jarayonida xodimga tegishli yoxud uning tomonidan uchinchi shaxslardan ijaraga olingan mol-mulkdan ish beruvchining roziligi bilan foydalanilganda, ish beruvchi transport vositalarining amortizatsiyasi (eskirishi) va ulardan foydalanish xarajatlarining, shuningdek asbob-uskunalar, boshqa texnik vositalar yoki o‘zga mol-mulk amortizatsiyasi (eskirishi) o‘rnini qoplaydi. Ushbu xarajatlarning o‘rnini qoplash miqdorlari va tartibi xodim hamda ish beruvchi o‘rtasidagi kelishuvga ko‘ra belgilanadi.
+
+> Izoh (qonun matni emas): Xodimning mashinasi yoki uskunasi ishda ishlatilsa, eskirishi va foydalanish xarajati qoplanadi. Eslab qolish: 293 — mening mashinam.
 
 ## 294-modda. Kompensatsiya to‘lovlarini moliyalashtirish manbalari
 
 Ushbu Kodeksning 286-moddasida sanab o‘tilgan kompensatsiya to‘lovlarini moliyalashtirish manbalari ish beruvchining mablag‘laridan, budjet tashkilotlarida esa budjet mablag‘laridan iboratdir.
 
+> Izoh (qonun matni emas): Kompensatsiya ish beruvchi, budjet tashkilotida budjet hisobidan. Eslab qolish: 294 — kim to‘laydi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 279 | Kafolatli to‘lovlar va kafolatli qo‘shimcha to‘lovlar tushunchalari |
-| 280 | Ish beruvchining xodimga kafolatli to‘lovlarni amalga oshirish majburiyati |
-| 281 | Ish beruvchining xodimga kafolatli qo‘shimcha to‘lovlarni amalga oshirish majburiyati |
-| 282 | Xodimlar davlat va jamoat majburiyatlarini bajarganda beriladigan kafolatli to‘lovlar |
-| 283 | Qon va uning tarkibiy qismlarini topshirganda xodimlarga kafolatli to‘lovlar |
-| 284 | Kafolatli to‘lovlarni moliyalashtirish manbalari |
-| 285 | Kompensatsiya to‘lovlari tushunchasi |
-| 286 | Ish beruvchining xodimga kompensatsiya to‘lovlarini amalga oshirish majburiyati |
-| 287 | Xizmat safarlari chog‘idagi kompensatsiya to‘lovlari |
-| 288 | Ish sayyor va ko‘chib yurish xususiyatiga ega bo‘lganda, shuningdek dala sharoitlarida va vaxta usulida ishlanganda kompensatsiya to‘lovlari |
-| 289 | Xodim boshqa joydagi ishga ko‘chib o‘tayotganda kompensatsiya to‘lovlari |
-| 290 | Ish beruvchining yo‘llanmasi bo‘yicha kasbiy tayyorgarlik, qayta tayyorlash, malaka oshirish va stajirovkadan o‘tishda xodimlar uchun kompensatsiya to‘lovlari |
-| 291 | Ishlab chiqarishdagi baxtsiz hodisa yoki kasb kasalligi natijasida xodimda vaqtincha mehnatga qobiliyatsizlik yuz bergan taqdirda xarajatlarni kompensatsiya qilish |
-| 292 | Xodimning majburiy tibbiy ko‘rikdan o‘tishi bilan bog‘liq xarajatlarni kompensatsiya qilish |
-| 293 | Xodimga tegishli mol-mulkdan ish beruvchining manfaatlarini ko‘zlab foydalanilganda xarajatlarni kompensatsiya qilish |
-| 294 | Kompensatsiya to‘lovlarini moliyalashtirish manbalari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 279 | Kafolatli to‘lovlar va kafolatli qo‘shimcha to‘lovlar tushunchalari | 279 — kafolat, 285 — kompensatsiya |
+| 280 | Ish beruvchining xodimga kafolatli to‘lovlarni amalga oshirish majburiyati | 280 — qachon |
+| 281 | Ish beruvchining xodimga kafolatli qo‘shimcha to‘lovlarni amalga oshirish majburiyati | 281 — ustiga qo‘shish |
+| 282 | Xodimlar davlat va jamoat majburiyatlarini bajarganda beriladigan kafolatli to‘lovlar | 282 — saylov va sud |
+| 283 | Qon va uning tarkibiy qismlarini topshirganda xodimlarga kafolatli to‘lovlar | Qon ber — dam ol |
+| 284 | Kafolatli to‘lovlarni moliyalashtirish manbalari | 284 — kim to‘laydi |
+| 285 | Kompensatsiya to‘lovlari tushunchasi | 279 — kafolat, 285 — kompensatsiya |
+| 286 | Ish beruvchining xodimga kompensatsiya to‘lovlarini amalga oshirish majburiyati | 286 — qachon |
+| 287 | Xizmat safarlari chog‘idagi kompensatsiya to‘lovlari | 287 — safar puli |
+| 288 | Ish sayyor va ko‘chib yurish xususiyatiga ega bo‘lganda, shuningdek dala sharoitlarida va vaxta usulida ishlanganda kompensatsiya to‘lovlari | 288 — yo‘ldagi ish |
+| 289 | Xodim boshqa joydagi ishga ko‘chib o‘tayotganda kompensatsiya to‘lovlari | 289 — ko‘chish puli |
+| 290 | Ish beruvchining yo‘llanmasi bo‘yicha kasbiy tayyorgarlik, qayta tayyorlash, malaka oshirish va stajirovkadan o‘tishda xodimlar uchun kompensatsiya to‘lovlari | O‘qishga yubordi — xarajatni to‘laydi |
+| 291 | Ishlab chiqarishdagi baxtsiz hodisa yoki kasb kasalligi natijasida xodimda vaqtincha mehnatga qobiliyatsizlik yuz bergan taqdirda xarajatlarni kompensatsiya qilish | 291 — davolash puli |
+| 292 | Xodimning majburiy tibbiy ko‘rikdan o‘tishi bilan bog‘liq xarajatlarni kompensatsiya qilish | 292 — ko‘rik ish beruvchidan |
+| 293 | Xodimga tegishli mol-mulkdan ish beruvchining manfaatlarini ko‘zlab foydalanilganda xarajatlarni kompensatsiya qilish | 293 — mening mashinam |
+| 294 | Kompensatsiya to‘lovlarini moliyalashtirish manbalari | 294 — kim to‘laydi |

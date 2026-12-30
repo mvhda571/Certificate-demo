@@ -17,6 +17,8 @@ Masofadan turib ishlash to‘g‘risidagi mehnat shartnomasi bo‘yicha o‘z ma
 
 Masofadan turib ishlovchi xodimning ish beruvchining buyrug‘iga muvofiq ish beruvchi joylashgan yerga qilgan safari, agar xodim yashash joyiga har kuni qaytish imkoniyatiga ega bo‘lmasa, xizmat safari hisoblanadi.
 
+> Izoh (qonun matni emas): Ish beruvchi uskuna va dastur beradi yoki xodimnikidan foydalansa xarajatini qoplaydi. Eslab qolish: 459 — noutbuk kimdan.
+
 ## 460-modda. Masofadan turib ishlovchi xodimning va ish beruvchining hamkorligi
 
 Xodim va ish beruvchi masofadan turib ishlovchi xodimning masofadan turib ishlash to‘g‘risidagi mehnat shartnomasida belgilangan ish vaqti ichida mehnat vazifasini bajarishi uchun muayyan vaqtni nazarda tutuvchi hamkorlik qilish tartibini belgilaydi.
@@ -37,6 +39,8 @@ Vaqtincha mehnatga layoqatsizlik nafaqasi, homiladorlik va tug‘ish nafaqasi, i
 
 Ish beruvchi tomonidan masofadan turib ishlovchi xodimga ish bilan bog‘liq hujjatlarning tegishli tartibda tasdiqlangan ko‘chirma nusxalari ushbu Kodeksning 117-moddasiga muvofiq beriladi. Ish beruvchi xodim tomonidan ariza berilgan **uch ish kunidan** kechiktirmay hujjatlarning ko‘chirma nusxalarini ma’lum qilinadigan buyurtma xat bilan pochta orqali yoki agar bu arizada ko‘rsatilgan bo‘lsa, elektron hujjat tarzida yuborishi **shart**.
 
+> Izoh (qonun matni emas): Aloqa vaqti va hisobot tartibi shartnomada kelishiladi. Eslab qolish: 460 — qachon onlayn.
+
 ## 461-modda. Masofadan turib ishlovchi xodimning ish vaqti
 
 Masofadan turib ishlovchi xodim uchun ishlab chiqarish topshirig‘ini belgilash chog‘ida ish beruvchi ishlarning ayrim turlarini bajarish vaqti normativlarini inobatga olishi, bunda **bir oyga** mo‘ljallangan ishning butun majmuini bajarish uchun ish vaqtining umumiy davomiyligi ish vaqtining normal yoki qisqartirilgan davomiyligidan oshmasligi kerak.
@@ -53,11 +57,15 @@ Masofadan turib ishlovchi xodimning dam olish vaqti davrida ish beruvchi bilan x
 
 Ish beruvchining tashabbusiga ko‘ra, dam olish kunlarida yoki ishlanmaydigan bayram kunlarida, tungi vaqtda, shuningdek masofadan turib ishlovchi xodim uchun qayd etilgan ish vaqtidan tashqari vaqtda ish beruvchining xodim bilan hamkorlik qilganligi uchun ushbu Kodeksda nazarda tutilgan tartibda oshirilgan haq to‘lanadi.
 
+> Izoh (qonun matni emas): Oylik topshiriq hajmi oylik ish vaqti normasidan oshmasligi kerak. Eslab qolish: 461 — ish vaqti.
+
 ## 462-modda. Masofadan turib ishlovchi xodimning har yilgi mehnat ta’tili
 
 Agar masofadan turib ishlovchi xodim mehnat to‘g‘risidagi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga yoki mehnat shartnomasiga muvofiq davomiyligi uzoqroq bo‘lgan har yilgi mehnat ta’tiliga chiqish **huquqiga ega** bo‘lmasa, uning har yilgi mehnat ta’tilining davomiyligi **yigirma bir kalendar kundan** kam bo‘lishi **mumkin emas**.
 
 Masofadan turib ishlovchi xodimga har yilgi mehnat ta’tilini va boshqa turdagi ta’tillarni berish tartibi masofadan turib ishlash haqidagi mehnat shartnomasida ushbu Kodeksga hamda mehnat to‘g‘risidagi boshqa huquqiy hujjatlarga muvofiq belgilanadi.
+
+> Izoh (qonun matni emas): Masofaviy xodim ta’tili kamida 21 kun. Eslab qolish: 462 — 21 kun.
 
 ## 463-modda. Masofadan turib ishlovchi xodimning mehnatiga haq to‘lash
 
@@ -71,11 +79,15 @@ Masofadan turib ishlovchi xodimning mehnatiga haq to‘lash, basharti u mehnat n
 
 Masofadan turib ishlovchi xodim o‘z mehnatini amalga oshirayotgan joyda ish haqiga nisbatan hududiy koeffitsiyent belgilangan bo‘lsa, masofadan turib ishlovchi xodimning mehnatiga haq to‘lash ushbu koeffitsiyent hisobga olingan holda amalga oshirilishi kerak.
 
+> Izoh (qonun matni emas): Haq ishlangan vaqt yoki bajarilgan hajmga qarab to‘lanadi, uydan ishlagani uchun kamaymaydi. Eslab qolish: 463 — haq.
+
 ## 464-modda. Masofadan turib ishlovchi xodim bilan mehnat shartnomasini bekor qilish
 
 Masofadan turib ishlovchi xodim bilan tuzilgan mehnat shartnomasi ushbu Kodeksda belgilangan asoslarga ko‘ra bekor qilinishi mumkin.
 
 Agar masofadan turib ishlovchi xodimning ish beruvchining masofadan turib ishlash to‘g‘risidagi mehnat shartnomasini bekor qilish to‘g‘risidagi buyrug‘i bilan tanishib chiqishi elektron hujjat tarzida amalga oshirilsa, ish beruvchi masofadan turib ishlovchi xodimga mazkur mehnat shartnomasi bekor qilingan kuni lozim darajada rasmiylashtirilgan mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning ko‘chirma nusxasini ma’lum qilinadigan buyurtma xat bilan pochta orqali qog‘ozda yuborishi **shart**.
+
+> Izoh (qonun matni emas): Shartnoma umumiy asoslar bilan bekor qilinadi. Eslab qolish: 464 — bekor qilish.
 
 ## 465-modda. Vaxta usulida ishlash to‘g‘risidagi umumiy qoidalar
 
@@ -91,6 +103,8 @@ Ishning vaxta usulini qo‘llash tartibi ish beruvchi tomonidan kasaba uyushmasi
 
 Ishni vaxta usulida tashkil etish to‘g‘risidagi namunaviy nizom O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasi bilan kelishilgan holda tasdiqlanadi.
 
+> Izoh (qonun matni emas): Vaxta — xodim har kuni uyiga qayta olmaydigan uzoq joyda navbat bilan ishlash. Eslab qolish: 465 — vaxta.
+
 ## 466-modda. Xodimlarning ayrim toifalarini vaxta usulidagi ishlarga jalb qilishni cheklash
 
 Vaxta usulida bajariladigan ishlarga quyidagilar jalb qilinishi **mumkin emas**:
@@ -103,6 +117,8 @@ homilador ayollar;
 
 tibbiy xulosaga muvofiq vaxta usulidagi ishlarni bajarishiga qarshi ko‘rsatmalar bo‘lgan shaxslar.
 
+> Izoh (qonun matni emas): Vaxtaga 18 yoshgachalar, homiladorlar, 3 yoshgacha bolali ota-ona va sog‘lig‘i to‘g‘ri kelmaganlar jalb qilinmaydi. Eslab qolish: 466 — kimga mumkin emas.
+
 ## 467-modda. Vaxtaning davomiyligi
 
 Vaxta obyektda ishlarni bajarish vaqtini va smenalar o‘rtasida dam olish vaqtini o‘z ichiga oluvchi umumiy davrdir.
@@ -110,6 +126,8 @@ Vaxta obyektda ishlarni bajarish vaqtini va smenalar o‘rtasida dam olish vaqti
 Vaxtaning davomiyligi **bir oydan** oshmasligi kerak.
 
 Jamoa kelishuvlarida yoki jamoa shartnomasida belgilangan alohida hollarda ayrim obyektlarda vaxtaning davomiyligi **uch oyga** qadar uzaytirilishi mumkin.
+
+> Izoh (qonun matni emas): Vaxta 1 oydan oshmaydi, ayrim hollarda 3 oygacha uzaytiriladi. Eslab qolish: 467 — 1 oy, 3 oy.
 
 ## 468-modda. Vaxta usulida ishlash chog‘ida ish vaqtini hisobga olish
 
@@ -124,6 +142,8 @@ ish beruvchining joylashgan yeridan yoki to‘planish joyidan to ish bajariladig
 mazkur kalendar davrga to‘g‘ri keladigan dam olish vaqtini.
 
 Ish beruvchi vaxta usulida ishlaydigan har bir xodim ish vaqtining va dam olish vaqtining hisobini oyma-oy hamda butun hisobga olish davri uchun yuritishi **shart**.
+
+> Izoh (qonun matni emas): Ish vaqti jamlab hisoblanadi, davri 12 oydan oshmaydi. Eslab qolish: 468 — jamlab hisob.
 
 ## 469-modda. Vaxta usulida ishlash chog‘ida mehnat va dam olish rejimlari
 
@@ -143,11 +163,15 @@ vaxta oralig‘idagi dam olish vaqti, bunga jadvalda nazarda tutilgan ish vaqti 
 
 Vaxtadagi ish jadvali doirasida to‘liq ish kuniga yetmaydigan ish vaqtining ortiqcha ishlangan soatlari kalendar yil mobaynida yig‘ilib borishi va to‘liq ish kunlarigacha jamlanib, keyinchalik vaxta oralig‘idagi qo‘shimcha dam olish kunlari berilishi mumkin.
 
+> Izoh (qonun matni emas): Vaxta jadvali 2 oy oldin e’lon qilinadi. Smena 12 soatdan oshmaydi. Eslab qolish: 469 — 12 soat.
+
 ## 470-modda. Vaxta usulida ishlovchi shaxslarning ish vaqtidan tashqari ishi
 
 Hisobga olish davrida xodim uchun jadvalda belgilangan ish vaqti davomiyligidan tashqari ishlash vaxta usulida ishlovchi shaxslar uchun ish vaqtidan tashqari ishdir.
 
 Vaxta usulida ishlovchi shaxslarni ish vaqtidan tashqari ishlarga jalb qilish ushbu Kodeks 189-moddasining oltinchi — o‘ninchi qismlarida nazarda tutilgan tartibda ushbu Kodeks 190-moddasining birinchi qismida nazarda tutilgan ish vaqtidan tashqari ishning cheklangan davomiyligiga rioya qilgan holda amalga oshiriladi va ushbu Kodeksning 262-moddasiga muvofiq unga haq to‘lanishi lozim.
+
+> Izoh (qonun matni emas): Jadvaldan ortiq ishlash — ish vaqtidan tashqari ish. Eslab qolish: 470 — ortiqcha.
 
 ## 471-modda. Vaxta usulida ishlovchi shaxslarga yillik mehnat ta’tili berishning o‘ziga xos xususiyatlari
 
@@ -162,6 +186,8 @@ vaxta boshlanguniga qadar xodimni vaqtincha boshqa ishga o‘tkazishi;
 vaxta boshlanguniga qadar xodimga ish haqi saqlanmagan holda ta’til berishi;
 
 xodimni vaxtaning boshqa smenasiga o‘tkazishi mumkin.
+
+> Izoh (qonun matni emas): Ta’til vaxtalar orasidagi dam olish kunlaridan keyin beriladi. Eslab qolish: Avval dam, keyin ta’til.
 
 ## 472-modda. Vaxta usulida ishlovchi shaxslarning mehnatiga haq to‘lash, kafolatlar va kompensatsiyalar
 
@@ -185,21 +211,23 @@ Hududida ish haqiga hududiy koeffitsiyentlar qo‘llaniladigan tumanlarga vaxta 
 
 Vaxtada ishlash jadvalida nazarda tutilgan, ish beruvchining joylashgan yeridan (yig‘ilish punktidan) ish bajariladigan joygacha borish va u yerdan qaytish chog‘ida yo‘lda bo‘lish vaqti uchun, shuningdek meteorologik sharoitlar yoki transport tashkilotlarining aybi tufayli yo‘lda qolib ketish vaqti uchun xodimga o‘tgan oy uchun hisoblangan ish haqi asosida aniqlanadigan o‘rtacha kunlik stavka miqdoridan kelib chiqqan holda kompensatsiya to‘lanadi.
 
+> Izoh (qonun matni emas): Haq: bajarilgan ish, ortiqcha vaqt va yo‘l kunlari uchun to‘lov va ustama. Eslab qolish: 472 — vaxta haqi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 459 | Masofadan turib ishlovchi xodimlarning mehnatini tashkil etishning o‘ziga xos xususiyatlari |
-| 460 | Masofadan turib ishlovchi xodimning va ish beruvchining hamkorligi |
-| 461 | Masofadan turib ishlovchi xodimning ish vaqti |
-| 462 | Masofadan turib ishlovchi xodimning har yilgi mehnat ta’tili |
-| 463 | Masofadan turib ishlovchi xodimning mehnatiga haq to‘lash |
-| 464 | Masofadan turib ishlovchi xodim bilan mehnat shartnomasini bekor qilish |
-| 465 | Vaxta usulida ishlash to‘g‘risidagi umumiy qoidalar |
-| 466 | Xodimlarning ayrim toifalarini vaxta usulidagi ishlarga jalb qilishni cheklash |
-| 467 | Vaxtaning davomiyligi |
-| 468 | Vaxta usulida ishlash chog‘ida ish vaqtini hisobga olish |
-| 469 | Vaxta usulida ishlash chog‘ida mehnat va dam olish rejimlari |
-| 470 | Vaxta usulida ishlovchi shaxslarning ish vaqtidan tashqari ishi |
-| 471 | Vaxta usulida ishlovchi shaxslarga yillik mehnat ta’tili berishning o‘ziga xos xususiyatlari |
-| 472 | Vaxta usulida ishlovchi shaxslarning mehnatiga haq to‘lash, kafolatlar va kompensatsiyalar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 459 | Masofadan turib ishlovchi xodimlarning mehnatini tashkil etishning o‘ziga xos xususiyatlari | 459 — noutbuk kimdan |
+| 460 | Masofadan turib ishlovchi xodimning va ish beruvchining hamkorligi | 460 — qachon onlayn |
+| 461 | Masofadan turib ishlovchi xodimning ish vaqti | 461 — ish vaqti |
+| 462 | Masofadan turib ishlovchi xodimning har yilgi mehnat ta’tili | 462 — 21 kun |
+| 463 | Masofadan turib ishlovchi xodimning mehnatiga haq to‘lash | 463 — haq |
+| 464 | Masofadan turib ishlovchi xodim bilan mehnat shartnomasini bekor qilish | 464 — bekor qilish |
+| 465 | Vaxta usulida ishlash to‘g‘risidagi umumiy qoidalar | 465 — vaxta |
+| 466 | Xodimlarning ayrim toifalarini vaxta usulidagi ishlarga jalb qilishni cheklash | 466 — kimga mumkin emas |
+| 467 | Vaxtaning davomiyligi | 467 — 1 oy, 3 oy |
+| 468 | Vaxta usulida ishlash chog‘ida ish vaqtini hisobga olish | 468 — jamlab hisob |
+| 469 | Vaxta usulida ishlash chog‘ida mehnat va dam olish rejimlari | 469 — 12 soat |
+| 470 | Vaxta usulida ishlovchi shaxslarning ish vaqtidan tashqari ishi | 470 — ortiqcha |
+| 471 | Vaxta usulida ishlovchi shaxslarga yillik mehnat ta’tili berishning o‘ziga xos xususiyatlari | Avval dam, keyin ta’til |
+| 472 | Vaxta usulida ishlovchi shaxslarning mehnatiga haq to‘lash, kafolatlar va kompensatsiyalar | 472 — vaxta haqi |

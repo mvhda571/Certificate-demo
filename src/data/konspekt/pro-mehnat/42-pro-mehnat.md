@@ -43,9 +43,13 @@ Kasanachi bilan tuziladigan mehnat shartnomasida boshqa shartlar ham nazarda tut
 
 Kasanachi bilan yozma shaklda tuziladigan mehnat shartnomasining namunaviy shakli O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasi bilan kelishgan holda tasdiqlanadi.
 
+> Izoh (qonun matni emas): Kasanachi bilan yozma mehnat shartnomasi tuziladi. Eslab qolish: 446 — yozma.
+
 ## 447-modda. Mehnat shartnomasida shart qilib ko‘rsatilgan ishni bajarishda kasanachi oila a’zolarining ishtirok etishi (yordamlashishi)
 
 Kasanachi tomonidan ishlarni bajarish ish beruvchining roziligi olinmagan holda kasanachining oila a’zolari ishtirokida (yordamida) amalga oshirilishi mumkin. Bunda kasanachining oila a’zolari va ish beruvchi o‘rtasida yakka tartibdagi mehnat munosabatlari yuzaga kelmaydi. Kasanachi o‘ziga yordam beradigan oila a’zolari tomonidan bajariladigan ishlarning (xizmatlarning) sifati uchun ish beruvchi oldida javobgardir.
+
+> Izoh (qonun matni emas): Oila a’zolari ish beruvchi roziligisiz yordam berishi mumkin, lekin ular xodim hisoblanmaydi. Eslab qolish: Yordam beradi, xodim emas.
 
 ## 448-modda. Kasanachining ish vaqti
 
@@ -55,11 +59,15 @@ Kasanachi ishlab chiqarish topshirig‘i hajmidan hamda mehnat shartnomasida bel
 
 Kasanachi ish vaqtini o‘z xohishiga ko‘ra taqsimlashini inobatga olib, u bajargan barcha ish uchun **bir hissa** miqdorda haq to‘lanadi va unga nisbatan ish vaqtidan tashqari, dam olish kunlarida va ishlanmaydigan bayram kunlarida, shuningdek tungi vaqtda ishlaganligi uchun mehnatga haq to‘lash shartlari tatbiq etilmaydi.
 
+> Izoh (qonun matni emas): Topshiriq hajmi normal ish vaqtidan oshmaydigan qilib belgilanadi. Eslab qolish: 448 — ish vaqti.
+
 ## 449-modda. Kasanachining yillik mehnat ta’tili
 
 Kasanachining yillik mehnat ta’tili davomiyligi, agar kasanachi qonunchilikka, mehnat haqidagi boshqa huquqiy hujjatlarga yoki mehnat shartnomasiga muvofiq davomiyligi ko‘proq bo‘lgan yillik mehnat ta’tiliga chiqish **huquqiga ega** bo‘lmasa, **yigirma bir kalendar kundan** kam bo‘lishi **mumkin emas**.
 
 Kasanachilarga yillik mehnat ta’tilini berish vaqti va navbati kasanachi bilan kelishilgan holda ish beruvchi tomonidan tasdiqlangan jadvalda belgilanadi.
+
+> Izoh (qonun matni emas): Kasanachi ta’tili kamida 21 kun. Eslab qolish: 449 — 21 kun.
 
 ## 450-modda. Kasanachining mehnatiga haq to‘lash
 
@@ -77,9 +85,13 @@ Mehnat shartnomasida kasanachining mehnatiga bo‘nak tarzida haq to‘lash naza
 
 Agar kasanachi o‘z mehnatini bajaradigan joyda ish haqiga hudud koeffitsiyenti belgilangan bo‘lsa, kasanachi mehnatiga haq to‘lash ushbu koeffitsiyent hisobga olingan holda amalga oshirilishi kerak.
 
+> Izoh (qonun matni emas): Kasanachiga odatda ishbay, tayyor mahsulot uchun haq to‘lanadi. Eslab qolish: 450 — ishbay.
+
 ## 451-modda. Kasanachi bilan tuzilgan mehnat shartnomasini bekor qilish
 
 Kasanachi bilan tuzilgan mehnat shartnomasi ushbu Kodeksda nazarda tutilgan asoslarda va tartibda, shuningdek mehnat shartnomasida nazarda tutilgan asoslarga ko‘ra bekor qilinishi mumkin.
+
+> Izoh (qonun matni emas): Shartnoma umumiy yoki unda yozilgan asoslar bilan bekor qilinadi. Eslab qolish: 451 — bekor qilish.
 
 ## 452-modda. Masofadan turib ishlash
 
@@ -97,7 +109,7 @@ Muayyan ish beruvchida ishlayotgan shaxsning avvalgi mehnat vazifasini davom ett
 
 Xodimning odatdagi ish rejimidan masofadan turib ishlash rejimiga o‘tkazilishi, agar bunda xodimning mehnat vazifasi o‘zgarsa, boshqa ishga o‘tkazish hisoblanadi.
 
-> Izoh (qonun matni emas): Masofaviy ish. Eslab qolish: 452 — uydan.
+> Izoh (qonun matni emas): Masofaviy ish — ish beruvchi joyidan tashqarida, internet orqali ishlash. Eslab qolish: 452 — uydan.
 
 ## 453-modda. Doimiy va vaqtincha masofadan turib ishlash
 
@@ -121,6 +133,8 @@ Vaqtincha masofadan turib ishlashga o‘tishning eng ko‘p muddati **bir yildan
 
 Vaqtincha masofadan turib ishlash muddati tugagach, ish beruvchi xodim uchun u masofadan turib ishlash rejimiga o‘tguniga qadar ishlagan avvalgi ish rejimini belgilashi **shart**. Agar masofadan turib ishlashga o‘tish vaqtincha bo‘lgan bo‘lsa, ish beruvchi xodimning o‘tkazilish muddati tugashi bilan unga avvalgi mehnat vazifasi bo‘yicha ishini ham berishi **shart**.
 
+> Izoh (qonun matni emas): Masofaviy ish doimiy yoki vaqtincha bo‘ladi. Vaqtincha o‘tish ko‘pi bilan 1 yil. Eslab qolish: 453 — vaqtincha 1 yil.
+
 ## 454-modda. Ish beruvchining tashabbusiga ko‘ra vaqtincha masofadan turib ishlashga o‘tish
 
 Tabiiy yoki texnogen xususiyatga ega halokatlar, ishlab chiqarishdagi avariyalar, ishlab chiqarishdagi baxtsiz hodisalar, shuningdek yong‘inlar, toshqinlar, zilzilalar, epidemiyalar yoki epizootiyalar ro‘y bergan taqdirda hamda aholining yoxud uning bir qismining hayotiga yoki normal yashash sharoitlariga tahdid soladigan boshqa alohida hollarda ish beruvchining tashabbusi bilan xodimning roziligisiz uning vaqtincha masofadan turib ishlashga o‘tishiga yoki o‘tkazilishiga yo‘l qo‘yiladi.
@@ -141,11 +155,15 @@ Ushbu moddaning birinchi qismida nazarda tutilgan holatlar mavjud bo‘lganda is
 
 Agar statsionar ish joyida xodim bajarayotgan ishning o‘ziga xos xususiyati uni vaqtincha masofadan turib ishlashga o‘tishini yoki o‘tkazilishini amalga oshirish imkonini bermasa va ushbu moddaning ikkinchi qismida nazarda tutilgan choralarni ko‘rish imkoni bo‘lmasa, mazkur xodim o‘z mehnat vazifalarini bajarmayotgan vaqt ish beruvchiga va xodimga bog‘liq bo‘lmagan sabablarga ko‘ra bekor turib qolish hisoblanadi hamda bu vaqt uchun ushbu Kodeks 266-moddasining ikkinchi qismiga muvofiq, agar kattaroq to‘lov miqdori jamoa kelishuvlarida, shuningdek jamoa shartnomasida yoxud ichki hujjatlarda nazarda tutilmagan bo‘lsa, haq to‘lanadi.
 
+> Izoh (qonun matni emas): Ofat yoki epidemiyada ish beruvchi xodimni vaqtincha masofaviy ishga o‘tkazishi mumkin. Eslab qolish: 454 — epidemiya.
+
 ## 455-modda. Masofadan turib ishlashning aralash rejimi
 
 Masofadan turib ishlashning aralash rejimi statsionar ish joyida ishlashni va masofadan turib ishlashni o‘z ichiga oladi. Statsionar ish joyida va masofadan turib ishlash muddatlari hamda ularning navbat bilan almashinishi mehnat shartnomasi taraflarining kelishuviga binoan aniqlanadi.
 
 Xodim va ish beruvchi o‘rtasidagi kelishuvga ko‘ra xodim uchun doimiy yoki vaqtincha masofadan turib ishlashning aralash rejimi belgilanishi mumkin.
+
+> Izoh (qonun matni emas): Aralash rejim — bir qismi ofisda, bir qismi masofadan. Eslab qolish: 455 — gibrid.
 
 ## 456-modda. Masofadan turib ishlash to‘g‘risidagi mehnat shartnomasi
 
@@ -191,6 +209,8 @@ Ish beruvchi joylashgan hududda yashaydigan masofadan turib ishlovchi xodim bila
 
 Masofadan turib ishlovchi xodim bilan yozma mehnat shartnomasining namunaviy shakli O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasi bilan kelishilgan holda tasdiqlanadi.
 
+> Izoh (qonun matni emas): Shartnoma elektron tuzilishi mumkin. Ish vaqtining kamida 50 foizi masofada bo‘lsa, xodim masofaviy hisoblanadi. Eslab qolish: 456 — 50 foiz.
+
 ## 457-modda. Xodimni masofadan turib ishlashga qabul qilishni va o‘tkazishni rasmiylashtirish
 
 Xodimni masofadan turib ishlashga qabul qilish va o‘tkazish ish beruvchining buyrug‘i bilan rasmiylashtiriladi.
@@ -200,6 +220,8 @@ Masofadan turib ishlash to‘g‘risidagi mehnat shartnomasi xodimni masofadan t
 Mehnat shartnomasiga doir qo‘shimcha kelishuv doimiy ravishda masofadan turib ishlashga o‘tish to‘g‘risida buyruqni e’lon qilish uchun asos bo‘ladi.
 
 Xodimning vaqtincha masofadan turib ishlashga o‘tishi haqida buyruqni e’lon qilish uchun xodimning masofadan turib ishlashga o‘tishga va ishni masofadan turib bajarish rejimi shartlariga roziligini aks ettiradigan arizasi asos bo‘ladi.
+
+> Izoh (qonun matni emas): Qabul va o‘tkazish buyruq bilan rasmiylashtiriladi. Eslab qolish: 457 — buyruq.
 
 ## 458-modda. Vaqtincha masofadan turib ishlashga o‘tishga yoki masofadan ishlashga o‘tkazishga doir ustuvor huquqqa ega bo‘lgan xodimlarning toifalari
 
@@ -217,20 +239,22 @@ nogironligi bo‘lgan shaxslarni yoki oilaning o‘zgalar parvarishiga muhtoj bo
 
 Jamoa kelishuvlarida, jamoa shartnomasida, ichki hujjatda, mehnat shartnomasida nazarda tutilgan xodimlarning boshqa toifalari ham vaqtincha masofadan turib ishlashga o‘tish yoki o‘tkazish uchun ustuvor huquqqa ega bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Favqulodda holatda ustunlik homiladorlar, 14 yoshgacha bolali ota-onalar, nogironligi borlar va boshqalarga. Eslab qolish: 458 — kim birinchi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 446 | Kasanachi bilan tuziladigan mehnat shartnomasi |  |
-| 447 | Mehnat shartnomasida shart qilib ko‘rsatilgan ishni bajarishda kasanachi oila a’zolarining ishtirok etishi (yordamlashishi) |  |
-| 448 | Kasanachining ish vaqti |  |
-| 449 | Kasanachining yillik mehnat ta’tili |  |
-| 450 | Kasanachining mehnatiga haq to‘lash |  |
-| 451 | Kasanachi bilan tuzilgan mehnat shartnomasini bekor qilish |  |
-| 452 | Masofaviy ish | 452 — uydan |
-| 453 | Doimiy va vaqtincha masofadan turib ishlash |  |
-| 454 | Ish beruvchining tashabbusiga ko‘ra vaqtincha masofadan turib ishlashga o‘tish |  |
-| 455 | Masofadan turib ishlashning aralash rejimi |  |
-| 456 | Masofadan turib ishlash to‘g‘risidagi mehnat shartnomasi |  |
-| 457 | Xodimni masofadan turib ishlashga qabul qilishni va o‘tkazishni rasmiylashtirish |  |
-| 458 | Vaqtincha masofadan turib ishlashga o‘tishga yoki masofadan ishlashga o‘tkazishga doir ustuvor huquqqa ega bo‘lgan xodimlarning toifalari |  |
+| 446 | Kasanachi bilan tuziladigan mehnat shartnomasi | 446 — yozma |
+| 447 | Mehnat shartnomasida shart qilib ko‘rsatilgan ishni bajarishda kasanachi oila a’zolarining ishtirok etishi (yordamlashishi) | Yordam beradi, xodim emas |
+| 448 | Kasanachining ish vaqti | 448 — ish vaqti |
+| 449 | Kasanachining yillik mehnat ta’tili | 449 — 21 kun |
+| 450 | Kasanachining mehnatiga haq to‘lash | 450 — ishbay |
+| 451 | Kasanachi bilan tuzilgan mehnat shartnomasini bekor qilish | 451 — bekor qilish |
+| 452 | Masofadan turib ishlash | 452 — uydan |
+| 453 | Doimiy va vaqtincha masofadan turib ishlash | 453 — vaqtincha 1 yil |
+| 454 | Ish beruvchining tashabbusiga ko‘ra vaqtincha masofadan turib ishlashga o‘tish | 454 — epidemiya |
+| 455 | Masofadan turib ishlashning aralash rejimi | 455 — gibrid |
+| 456 | Masofadan turib ishlash to‘g‘risidagi mehnat shartnomasi | 456 — 50 foiz |
+| 457 | Xodimni masofadan turib ishlashga qabul qilishni va o‘tkazishni rasmiylashtirish | 457 — buyruq |
+| 458 | Vaqtincha masofadan turib ishlashga o‘tishga yoki masofadan ishlashga o‘tkazishga doir ustuvor huquqqa ega bo‘lgan xodimlarning toifalari | 458 — kim birinchi |

@@ -63,6 +63,8 @@ o‘ziga nisbatan xizmat tekshiruvi o‘tkazilgan xodimni xizmat tekshiruvini o�
 
 Komissiyaning zimmasida qonunchilikka muvofiq boshqa majburiyatlar ham bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Komissiya tushuntirish va hujjat so‘raydi, xolis tekshiradi. Eslab qolish: 305 — komissiya huquqi.
+
 ## 306-modda. O‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotgan xodimning huquq va majburiyatlari
 
 O‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotgan xodim:
@@ -89,6 +91,8 @@ Xodim o‘z sha’ni va qadr-qimmatiga putur yetkazadigan ma’lumotni rad etish
 
 O‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotgan xodim o‘ziga berilgan huquqlardan vijdonan foydalanishi, xizmat tekshiruvi o‘tkazilishiga monelik qilmasligi, shu jumladan xizmat tekshiruvida ishtirok etishdan bo‘yin tovlamasligi, haqiqatni aniqlashga dalillarni yo‘q qilish, soxtalashtirish, boshqa g‘ayriqonuniy harakatlar sodir etish yo‘li bilan monelik qilmasligi **shart**.
 
+> Izoh (qonun matni emas): Tekshirilayotgan xodim sababni biladi, tushuntirish beradi, komissiya a’zosini rad etadi. Eslab qolish: 306 — xodim huquqi.
+
 ## 307-modda. Komissiya a’zosini rad etish
 
 O‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotgan xodim ushbu Kodeks 304-moddasining uchinchi qismida nazarda tutilgan asoslardan biri mavjud bo‘lgan taqdirda komissiya a’zosini rad etish to‘g‘risida yozma shaklda arz qilishga **haqli**.
@@ -101,11 +105,15 @@ Ushbu Kodeks 304-moddasining uchinchi qismida nazarda tutilgan asoslardan biri m
 
 Xodimning komissiya a’zosini rad etish to‘g‘risidagi arizasi qanoatlantirilgan taqdirda yoki ushbu komissiya a’zosi o‘zini o‘zi rad etganda ish beruvchi komissiyaning yangi a’zosini tayinlaydi.
 
+> Izoh (qonun matni emas): Manfaatdor komissiya a’zosini xodim yozma ariza bilan rad etishi mumkin. Eslab qolish: 307 — sen xolis emassan.
+
 ## 308-modda. Xizmat tekshiruvini o‘tkazish muddati
 
 Xizmat tekshiruvini o‘tkazish muddati **o‘n besh ish kunidan** oshmasligi kerak.
 
 Xizmat tekshiruvini ushbu moddaning birinchi qismida belgilangan muddatda, obyektiv sabablarga ko‘ra tugallash mumkin bo‘lmagan alohida hollarda, ish beruvchi komissiyaning asoslantirilgan vajlari asosida xizmat tekshiruvini o‘tkazish muddatini yana **o‘n besh ish kunigacha** uzaytirishga **haqlidir**.
+
+> Izoh (qonun matni emas): Tekshiruv 15 ish kunidan oshmaydi, uzrli holda yana 15 ish kuniga uzaytiriladi. Eslab qolish: 308 — 15 + 15.
 
 ## 309-modda. Xizmat tekshiruvini o‘tkazish vaqtida xodimni ishdan chetlashtirish
 
@@ -114,6 +122,8 @@ Agar xodimning ish joyida hozir bo‘lishi xizmat tekshiruviga xalaqit berishi m
 Xodimni ishdan chetlashtirish ish beruvchining buyrug‘i bilan rasmiylashtiriladi va buyruq o‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotgan xodimning e’tiboriga imzo qo‘ydirib yetkaziladi. Agar xodim uni ishdan chetlashtirish to‘g‘risidagi buyruq bilan tanishishni yoki bunday buyruqqa imzo qo‘yishni rad etsa, komissiya a’zolari tegishli dalolatnoma tuzadi. Ish beruvchi xodimning talabiga ko‘ra unga ishdan chetlashtirish haqidagi buyruqning tasdiqlangan ko‘chirma nusxasini u murojaat etgan kunidan e’tiboran **uch kundan** kechiktirmay berishi **shart**. Xodimni ishdan chetlashtirish muddati ushbu Kodeksning 308-moddasida belgilangan xizmat tekshiruvini o‘tkazish muddatidan oshib ketmasligi kerak.
 
 O‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotganligi sababli ishdan chetlashtirilgan xodimga ishdan chetlashtirishning butun davri uchun o‘rtacha ish haqi saqlanib qoladi.
+
+> Izoh (qonun matni emas): Xodim tekshiruvga xalaqit berishi mumkin bo‘lsa, vaqtincha chetlashtiriladi. Eslab qolish: 309 — chetda tur.
 
 ## 310-modda. Xizmat tekshiruvi natijalari to‘g‘risidagi dalolatnoma
 
@@ -149,6 +159,8 @@ Agar xizmat tekshiruvi natijalari bo‘yicha ma’muriy huquqbuzarlik yoxud jino
 
 Xizmat tekshiruvi natijalari to‘g‘risidagi dalolatnoma komissiya to‘plagan boshqa materiallar bilan birga ish beruvchiga komissiya majlisida o‘tkazilgan xizmat tekshiruvi haqida qaror qabul qilinganidan keyin **uch ish kunidan** kechiktirmay topshirilishi kerak.
 
+> Izoh (qonun matni emas): Natija dalolatnoma bilan rasmiylashtiriladi, rozi bo‘lmagan a’zo alohida fikrini yozadi. Eslab qolish: 310 — dalolatnoma.
+
 ## 311-modda. Xizmat tekshiruvi o‘tkazish to‘g‘risidagi qoidalarni aniqlashtirish
 
 Ushbu Kodeksda nazarda tutilgan xizmat tekshiruvini o‘tkazish to‘g‘risidagi qoidalar ichki mehnat tartibi qoidalarida, ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishilgan holda qabul qilinadigan xizmat tekshiruvini o‘tkazish tartibi haqidagi ichki hujjatlarda tarmoqning xususiyati, ishlab chiqarishning o‘ziga xos xususiyatlari, xodimlar bajarayotgan mehnat vazifalarining tavsifi inobatga olingan holda aniqlashtirilishi mumkin.
@@ -156,6 +168,8 @@ Ushbu Kodeksda nazarda tutilgan xizmat tekshiruvini o‘tkazish to‘g‘risidag
 Ushbu moddaning birinchi qismida nazarda tutilgan ichki hujjatlar xodimning holatini ushbu Kodeksga nisbatan yomonlashtirmasligi kerak.
 
 Maxsus intizomiy javobgarlikka tortiladigan xodimlarga nisbatan xizmat tekshiruvi o‘tkazishning o‘ziga xos xususiyatlari qonunda, shuningdek intizom to‘g‘risidagi ustavlar va nizomlarda belgilanadi.
+
+> Izoh (qonun matni emas): Tekshiruv tartibini ichki qoidalar aniqlashtirishi mumkin. Eslab qolish: 311 — ichki qoida.
 
 ## 312-modda. Intizomiy jazo choralari
 
@@ -169,7 +183,7 @@ Mehnat intizomini buzganligi uchun ish beruvchi xodimga quyidagi intizomiy jazo 
 
 Ushbu Kodeksda, boshqa qonunlarda, intizom to‘g‘risidagi ustavlar yoki nizomlarda nazarda tutilmagan intizomiy jazo choralarini qo‘llashga **yo‘l qo‘yilmaydi**.
 
-> Izoh (qonun matni emas): Hayfsan, jarima 30% (50%), bekor qilish. Eslab qolish: H-J-B.
+> Izoh (qonun matni emas): Uch jazo: hayfsan, o‘rtacha oylikning 30 foizigacha (ichki qoidada ko‘zda tutilsa 50 foizgacha) jarima, shartnomani bekor qilish. Eslab qolish: H-J-B.
 
 ## 313-modda. Intizomiy jazo choralarini qo‘llash tartibi
 
@@ -187,7 +201,7 @@ O‘ziga nisbatan intizomiy jazo chorasini qo‘llash haqidagi buyruq bilan tani
 
 Xodimning o‘ziga nisbatan intizomiy jazo chorasini qo‘llash to‘g‘risidagi buyruq bilan tanishishni rad etishi hozir bo‘lgan guvohlar ko‘rsatilgan holda dalolatnoma bilan rasmiylashtiriladi. Bunday holda xodim buyruq bilan tanishtirilgan **deb hisoblanadi**.
 
-> Izoh (qonun matni emas): Avval yozma tushuntirish. Eslab qolish: 313 — “tushuntir”.
+> Izoh (qonun matni emas): Jazodan oldin xodimdan yozma tushuntirish olinadi. Bir qilmishga bitta jazo. Eslab qolish: 313 — “tushuntir”.
 
 ## 314-modda. Intizomiy jazoni qo‘llash muddatlari
 
@@ -195,7 +209,7 @@ Intizomiy jazo intizomiy qilmish aniqlanganidan keyin darhol, biroq aniqlangan k
 
 Intizomiy jazo intizomiy qilmish sodir etilgan kundan e’tiboran **olti oydan** kechiktirmay, taftish yoki moliya-xo‘jalik faoliyatini tekshirish yoxud auditorlik tekshiruvi natijalariga ko‘ra esa, u sodir etilgan kundan e’tiboran **ikki yildan** kechiktirmay qo‘llanilishi mumkin. Ushbu muddatlarga jinoyat ishini yuritish vaqti kiritilmaydi.
 
-> Izoh (qonun matni emas): Aniqlangandan 1 oy ichida. Eslab qolish: 314 — 1 oy.
+> Izoh (qonun matni emas): Jazo qilmish aniqlangan kundan 1 oy ichida qo‘llanadi, kasallik va ta’til vaqti kirmaydi. Eslab qolish: 314 — 1 oy.
 
 ## 315-modda. Intizomiy jazoning amal qilish muddati, tugallanishi va olib tashlanishi
 
@@ -207,20 +221,20 @@ Ish beruvchi intizomiy jazoni o‘z tashabbusiga ko‘ra, xodimning bevosita rah
 
 Ushbu moddada nazarda tutilgan intizomiy jazo tugallanishi va olib tashlash qoidalari ish beruvchining tashabbusi bilan ushbu Kodeks 161-moddasi ikkinchi qismining 4 va 5-bandlariga muvofiq mehnat shartnomasi bekor qilingan holda qo‘llanilmaydi.
 
-> Izoh (qonun matni emas): Jazo 1 yil amal qiladi. Eslab qolish: 314 — 1 oy, 315 — 1 yil.
+> Izoh (qonun matni emas): Jazo 1 yildan oshmaydi. Yil ichida yangi jazo olmasa, jazolanmagan hisoblanadi. Eslab qolish: 314 — 1 oy, 315 — 1 yil.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 305 | Komissiyaning huquq va majburiyatlari |  |
-| 306 | O‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotgan xodimning huquq va majburiyatlari |  |
-| 307 | Komissiya a’zosini rad etish |  |
-| 308 | Xizmat tekshiruvini o‘tkazish muddati |  |
-| 309 | Xizmat tekshiruvini o‘tkazish vaqtida xodimni ishdan chetlashtirish |  |
-| 310 | Xizmat tekshiruvi natijalari to‘g‘risidagi dalolatnoma |  |
-| 311 | Xizmat tekshiruvi o‘tkazish to‘g‘risidagi qoidalarni aniqlashtirish |  |
-| 312 | Hayfsan, jarima 30% (50%), bekor qilish | H-J-B |
-| 313 | Avval yozma tushuntirish | 313 — “tushuntir” |
-| 314 | Aniqlangandan 1 oy ichida | 314 — 1 oy |
-| 315 | Jazo 1 yil amal qiladi | 314 — 1 oy, 315 — 1 yil |
+| 305 | Komissiyaning huquq va majburiyatlari | 305 — komissiya huquqi |
+| 306 | O‘ziga nisbatan xizmat tekshiruvi o‘tkazilayotgan xodimning huquq va majburiyatlari | 306 — xodim huquqi |
+| 307 | Komissiya a’zosini rad etish | 307 — sen xolis emassan |
+| 308 | Xizmat tekshiruvini o‘tkazish muddati | 308 — 15 + 15 |
+| 309 | Xizmat tekshiruvini o‘tkazish vaqtida xodimni ishdan chetlashtirish | 309 — chetda tur |
+| 310 | Xizmat tekshiruvi natijalari to‘g‘risidagi dalolatnoma | 310 — dalolatnoma |
+| 311 | Xizmat tekshiruvi o‘tkazish to‘g‘risidagi qoidalarni aniqlashtirish | 311 — ichki qoida |
+| 312 | Intizomiy jazo choralari | H-J-B |
+| 313 | Intizomiy jazo choralarini qo‘llash tartibi | 313 — “tushuntir” |
+| 314 | Intizomiy jazoni qo‘llash muddatlari | 314 — 1 oy |
+| 315 | Intizomiy jazoning amal qilish muddati, tugallanishi va olib tashlanishi | 314 — 1 oy, 315 — 1 yil |

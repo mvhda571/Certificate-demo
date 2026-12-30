@@ -33,6 +33,8 @@ Tashkilot rahbarining, uning o‘rinbosarlarining, tashkilot bosh buxgalterining
 
 Qonunda tashkilotlar rahbarlarining mehnatini huquqiy jihatdan tartibga solishning ushbu paragrafda nazarda tutilganidan tashqari boshqa o‘ziga xos xususiyatlari ham belgilanishi mumkin.
 
+> Izoh (qonun matni emas): Tashkilot rahbari — tashkilotni boshqaradigan yagona ijro organi vazifasidagi shaxs. Eslab qolish: 485–490 — rahbarlar.
+
 ## 486-modda. Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida bo‘linmasining rahbari bilan mehnat shartnomasi tuzish
 
 Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri va tashkilot alohida bo‘linmasining rahbari bilan tashkilotning ta’sis hujjatlarida yoki taraflarning kelishuvida belgilangan muddatga muddatli mehnat shartnomasi tuzilishi mumkin.
@@ -43,15 +45,21 @@ Qonunda va boshqa normativ-huquqiy hujjatlarda, tashkilotning ta’sis hujjatlar
 
 Tashkilot rahbarini, uning o‘rinbosarlarini, tashkilot bosh buxgalterini va tashkilotning alohida bo‘linmasi rahbarini ishga qabul qilish chog‘ida **olti oygacha** muddat bilan dastlabki sinov belgilanishi mumkin.
 
+> Izoh (qonun matni emas): Rahbar, o‘rinbosar va bosh buxgalter bilan muddatli shartnoma tuzilishi mumkin. Eslab qolish: 486 — muddatli.
+
 ## 487-modda. Tashkilot rahbarining, uning o‘rinbosarlarining, tashkilot bosh buxgalterining va tashkilot alohida bo‘linmasi rahbarining o‘rindoshlik asosida ishlashi
 
 Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri va tashkilot alohida bo‘linmalarining rahbari boshqa ish beruvchida faqat tashkilotning vakolatli organi yoki tashkilot mulkdori yoxud mulkdor vakolat bergan shaxs (organ) ruxsati bilan o‘rindoshlik asosida ishlashi mumkin.
+
+> Izoh (qonun matni emas): Rahbar boshqa joyda faqat mulkdor ruxsati bilan ishlaydi. Eslab qolish: 487 — ruxsat kerak.
 
 ## 488-modda. Tashkilot rahbarining, uning o‘rinbosarlarining, tashkilot bosh buxgalterining va tashkilot alohida bo‘linmasi rahbarining moddiy javobgarligi
 
 Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri va tashkilot alohida bo‘linmasi rahbari tashkilotga o‘zi bevosita yetkazgan haqiqiy zarar uchun to‘liq moddiy javobgar bo‘ladi.
 
 Ushbu moddaning birinchi qismida ko‘rsatilgan shaxslar aybli harakatlari (harakatsizligi) tufayli yetkazilgan zararning o‘rnini tashkilot mulkdorining (aksiyadorlar, ishtirokchilar, muassislar umumiy yig‘ilishining) yoxud kuzatuv kengashining yoki mulkdor vakolat bergan boshqa organning talabiga binoan qoplaydi. Bunda zararlarni hisob-kitob qilish fuqarolik to‘g‘risidagi qonunchilikda nazarda tutilgan normalarga muvofiq amalga oshiriladi.
+
+> Izoh (qonun matni emas): Rahbar, o‘rinbosar va bosh buxgalter tashkilotga yetkazgan haqiqiy zarari uchun to‘liq javob beradi. Eslab qolish: 488 — to‘liq javobgar.
 
 ## 489-modda. Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida bo‘linmasi rahbari bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari
 
@@ -71,9 +79,13 @@ Tashkilot rahbari o‘z tashabbusiga ko‘ra nomuayyan muddatga tuzilgan mehnat 
 
 Rahbarning o‘rinbosarlari, tashkilot bosh buxgalteri, alohida bo‘linmalar rahbarlari o‘z tashabbusiga ko‘ra nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugashidan oldin muddatli mehnat shartnomasini bekor qilishga **haqli** bo‘lib, bu haqda ish beruvchini **bir oy** oldin yozma shaklda ogohlantirishi kerak.
 
+> Izoh (qonun matni emas): Rahbar bilan shartnoma qo‘shimcha asoslar bilan ham bekor bo‘ladi: mulkdor almashishi (3 oy ichida), mulkdor qarori va boshqalar. Eslab qolish: 489 — egasi almashdi.
+
 ## 490-modda. Tashkilotning kollegial ijro etuvchi organi a’zolarining mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari
 
 Qonunchilikda, tashkilotning ta’sis hujjatlarida tashkilot rahbari uchun ushbu paragrafda belgilangan mehnatni huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari mehnat shartnomasini tuzgan tashkilot kollegial ijro etuvchi organi a’zolariga nisbatan tatbiq etilishi mumkin.
+
+> Izoh (qonun matni emas): Boshqaruv a’zolariga ham rahbar uchun belgilangan qoidalar qo‘llanishi mumkin. Eslab qolish: 490 — boshqaruv a’zolari.
 
 ## 491-modda. Mavsumiy ishlar
 
@@ -83,6 +95,8 @@ Mavsumiy ishlarning davomiyligi, qoida tariqasida, **olti oydan** oshmasligi ker
 
 Mavsumiy ishlarning, shu jumladan **olti oydan** ortiq davr (mavsum) ichida amalga oshirilishi mumkin bo‘lgan ayrim mavsumiy ishlarning ro‘yxatlari va mazkur ayrim mavsumiy ishlarning eng ko‘p davomiyligi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan Ijtimoiy-mehnat masalalari bo‘yicha respublika uch tomonlama komissiyasi bilan kelishilgan holda belgilanadi.
 
+> Izoh (qonun matni emas): Mavsumiy ish — iqlim sababli ma’lum davrda bajariladigan ish, odatda 6 oygacha. Eslab qolish: 491 — 6 oy, 495 — 2 oy.
+
 ## 492-modda. Mavsumiy ishlarni bajarish to‘g‘risida mehnat shartnomasi tuzishning o‘ziga xos xususiyatlari
 
 Ishning mavsumiy xususiyati to‘g‘risidagi shart mehnat shartnomasida ko‘rsatilishi kerak.
@@ -91,6 +105,8 @@ Mavsumiy xodimlarni ishga qabul qilish chog‘ida sinov muddati belgilanmaydi.
 
 Mavsumiy xodimlar bilan mehnat shartnomasi mavsumning davomiyligidan oshmaydigan muddatga tuziladi.
 
+> Izoh (qonun matni emas): Mavsumiylik shartnomada yoziladi, sinov belgilanmaydi. Eslab qolish: 492 — sinovsiz.
+
 ## 493-modda. Mavsumiy xodimlarning mehnat ta’tili
 
 Mavsumiy xodimlar ishning har **bir oyi** uchun kamida **ikki kalendar kun** hisobidan haq to‘lanadigan mehnat ta’tili olish **huquqiga ega**.
@@ -98,6 +114,8 @@ Mavsumiy xodimlar ishning har **bir oyi** uchun kamida **ikki kalendar kun** his
 Agar mavsumiy xodim to‘liq mavsum ishlagan bo‘lsa, unga keyinchalik mehnat shartnomasini bekor qilgan holda haq to‘lanadigan mehnat ta’tili beriladi. Bu holda ta’tilning oxirgi kuni mehnat shartnomasi bekor qilingan kun **deb hisoblanadi**. Mehnat shartnomasi bekor qilinganda haq to‘lanadigan mehnat ta’tili o‘rniga mavsumiy xodimga uning xohishiga ko‘ra pulli kompensatsiya to‘lanadi.
 
 Agar mavsumiy xodim bilan tuzilgan mehnat shartnomasi mavsum tugagunga qadar muddatidan oldin bekor qilinsa, mehnat shartnomasini bekor qilish chog‘ida unga foydalanilmagan mehnat ta’tili uchun ishlab berilgan vaqtga mutanosib ravishda kompensatsiya to‘lanadi.
+
+> Izoh (qonun matni emas): Mavsumiy xodimga har oy uchun kamida 2 kun haqli ta’til. Eslab qolish: 493 — oyiga 2 kun.
 
 ## 494-modda. Mavsumiy xodim bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari
 
@@ -115,17 +133,19 @@ Mavsumiy xodimni ushbu moddaning ikkinchi va uchinchi qismida nazarda tutilgan o
 
 Mavsumiy xodim bilan mehnat shartnomasi ushbu Kodeks 173-moddasining ikkinchi qismida sanab o‘tilgan asoslarga ko‘ra bekor qilingan taqdirda, unga o‘rtacha oylik ish haqining **ellik foizi** miqdorida ishdan bo‘shatish nafaqasi to‘lanadi.
 
+> Izoh (qonun matni emas): Mavsumiy xodim 3 kun oldin ogohlantirib ketadi. Eslab qolish: 494 — 3 kun.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 485 | Umumiy qoidalar |
-| 486 | Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida bo‘linmasining rahbari bilan mehnat shartnomasi tuzish |
-| 487 | Tashkilot rahbarining, uning o‘rinbosarlarining, tashkilot bosh buxgalterining va tashkilot alohida bo‘linmasi rahbarining o‘rindoshlik asosida ishlashi |
-| 488 | Tashkilot rahbarining, uning o‘rinbosarlarining, tashkilot bosh buxgalterining va tashkilot alohida bo‘linmasi rahbarining moddiy javobgarligi |
-| 489 | Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida bo‘linmasi rahbari bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari |
-| 490 | Tashkilotning kollegial ijro etuvchi organi a’zolarining mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari |
-| 491 | Mavsumiy ishlar |
-| 492 | Mavsumiy ishlarni bajarish to‘g‘risida mehnat shartnomasi tuzishning o‘ziga xos xususiyatlari |
-| 493 | Mavsumiy xodimlarning mehnat ta’tili |
-| 494 | Mavsumiy xodim bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 485 | Umumiy qoidalar | 485–490 — rahbarlar |
+| 486 | Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida bo‘linmasining rahbari bilan mehnat shartnomasi tuzish | 486 — muddatli |
+| 487 | Tashkilot rahbarining, uning o‘rinbosarlarining, tashkilot bosh buxgalterining va tashkilot alohida bo‘linmasi rahbarining o‘rindoshlik asosida ishlashi | 487 — ruxsat kerak |
+| 488 | Tashkilot rahbarining, uning o‘rinbosarlarining, tashkilot bosh buxgalterining va tashkilot alohida bo‘linmasi rahbarining moddiy javobgarligi | 488 — to‘liq javobgar |
+| 489 | Tashkilot rahbari, uning o‘rinbosarlari, tashkilot bosh buxgalteri, tashkilot alohida bo‘linmasi rahbari bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari | 489 — egasi almashdi |
+| 490 | Tashkilotning kollegial ijro etuvchi organi a’zolarining mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari | 490 — boshqaruv a’zolari |
+| 491 | Mavsumiy ishlar | 491 — 6 oy, 495 — 2 oy |
+| 492 | Mavsumiy ishlarni bajarish to‘g‘risida mehnat shartnomasi tuzishning o‘ziga xos xususiyatlari | 492 — sinovsiz |
+| 493 | Mavsumiy xodimlarning mehnat ta’tili | 493 — oyiga 2 kun |
+| 494 | Mavsumiy xodim bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari | 494 — 3 kun |

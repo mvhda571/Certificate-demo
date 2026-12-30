@@ -15,11 +15,15 @@ slug: "pro-mehnat-46"
 
 **Ikki oygacha** bo‘lgan muddatga ishga qabul qilingan shaxslar vaqtinchalik ishlarda band bo‘lgan shaxslardir (bundan buyon matnda vaqtinchalik xodimlar deb yuritiladi).
 
+> Izoh (qonun matni emas): Vaqtinchalik xodim — 2 oygacha olingan xodim. Eslab qolish: 491 — 6 oy, 495 — 2 oy.
+
 ## 496-modda. Vaqtinchalik xodimlarni ishga qabul qilishning o‘ziga xos xususiyatlari
 
 Ishning vaqtinchalik xususiyati to‘g‘risidagi shartlar mehnat shartnomasida qayd etilgan bo‘lishi kerak.
 
 Vaqtinchalik xodimlarni ishga qabul qilish chog‘ida dastlabki sinov belgilanmaydi.
+
+> Izoh (qonun matni emas): Vaqtinchalik xodimga sinov belgilanmaydi. Eslab qolish: 496 — sinovsiz.
 
 ## 497-modda. Vaqtinchalik xodimlarni dam olish kunlarida va ishlanmaydigan bayram kunlarida ishga jalb qilish
 
@@ -27,11 +31,15 @@ Vaqtinchalik xodimlarni ishga qabul qilish chog‘ida dastlabki sinov belgilanma
 
 Dam olish kunlaridagi va ishlanmaydigan bayramlar kunlaridagi ish kamida **ikki hissa** miqdorida pul shaklida kompensatsiya qilinadi.
 
+> Izoh (qonun matni emas): Vaqtinchalik xodim dam olish va bayram kuni yozma roziligi bilan ishlaydi, kamida 2 hissa haq oladi. Eslab qolish: 497 — rozilik, 2 hissa.
+
 ## 498-modda. Vaqtinchalik xodimlarga mehnat ta’tili berish
 
 Vaqtinchalik xodimlar ishning har **bir oyi** uchun kamida **ikki kalendar kun** hisobidan haq to‘lanadigan mehnat ta’tili olish **huquqiga ega**.
 
 Vaqtinchalik xodimlarga mehnat ta’tillari beriladi yoki mehnat shartnomasi bekor qilinganda ularning xohishiga ko‘ra ishning har **bir oyi** uchun **ikki ish kuni** hisobidan kompensatsiya to‘lanadi.
+
+> Izoh (qonun matni emas): Vaqtinchalik xodimga har oy uchun kamida 2 kun ta’til yoki pul kompensatsiyasi. Eslab qolish: 498 — oyiga 2 kun.
 
 ## 499-modda. Vaqtinchalik xodimlar bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari
 
@@ -44,6 +52,8 @@ Vaqtinchalik xodim bilan tuzilgan mehnat shartnomasi vaqtinchalik xodimning aybl
 Vaqtinchalik xodimni ushbu moddaning ikkinchi va uchinchi qismida nazarda tutilgan yozma ravishdagi ogohlantirish o‘rniga ish beruvchi unga mutanosib pulli kompensatsiya to‘lashga **haqli**.
 
 Agar jamoa shartnomasida yoki mehnat shartnomasida boshqacha qoida belgilanmagan bo‘lsa, vaqtinchalik xodimga mehnat shartnomasi bekor qilinganda ishdan bo‘shatish nafaqasi to‘lanmaydi.
+
+> Izoh (qonun matni emas): Vaqtinchalik xodim 3 kun oldin ogohlantirib ketadi. Eslab qolish: 499 — 3 kun.
 
 ## 500-modda. Transport xodimlari mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari
 
@@ -58,6 +68,8 @@ Transport xodimlariga transport vositalarini boshqarish yoki transport vositalar
 Transport xodimlarining mehnatini qo‘llash chog‘ida ish beruvchilar mazkur xodimlar uchun qonunchilikda belgilangan ish vaqti va dam olish vaqti rejimining, mehnat sharoitlarining o‘ziga xos xususiyatlariga rioya etishi **shart**.
 
 Transport xodimlarining intizomi ushbu Kodeksda, boshqa qonunlarda, shuningdek intizom to‘g‘risidagi ustavlarda (nizomlarda) tartibga solinadi.
+
+> Izoh (qonun matni emas): Transport xodimlari ishga tanlov, tibbiy ko‘rik va alohida ish-dam olish rejimi bilan ishlaydi. Eslab qolish: 500 — haydovchi.
 
 ## 501-modda. Pedagog xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari
 
@@ -75,6 +87,8 @@ Ta’lim tashkilotlarining pedagog xodimlariga haftasiga **o‘ttiz olti soatdan
 
 Ta’lim tashkilotlari mehnatga haq to‘lash uchun mavjud mablag‘lar doirasida mustaqil ravishda lavozim maoshlariga tabaqalashtirilgan ustamalar belgilashga hamda mehnatga haq to‘lash va uni rag‘batlantirishning turli shakllarini qo‘llashga **haqli**.
 
+> Izoh (qonun matni emas): Pedagog ish vaqti haftasiga ko‘pi bilan 36 soat, unga alohida talab va imtiyozlar bor. Eslab qolish: 501 — ustoz: 36.
+
 ## 502-modda. Tibbiyot xodimlari mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari
 
 Tibbiyot xodimlari uchun ish vaqtining haftasiga **o‘ttiz olti soatdan** ortiq bo‘lmagan qisqartirilgan davomiyligi belgilanadi.
@@ -86,6 +100,8 @@ Tibbiyot xodimlari ish vaqtining va yillik qo‘shimcha mehnat ta’tilining dav
 Rahbar xodimlar mehnatiga haq to‘lash bo‘yicha tibbiyot tashkilotlari guruhlari o‘zi bevosita bo‘ysunadigan sog‘liqni saqlashni boshqarish organlari tomonidan, davolangan bemorlar soniga qarab — statsionar muassasalar uchun, xizmat ko‘rsatiladigan aholi soniga qarab — ambulatoriya-poliklinika xizmati va boshqa tibbiyot tashkilotlari uchun belgilanadi.
 
 Agar shifokorning mutaxassisligi bo‘yicha ish stajida **uch yil** yoki undan ortiq tanaffus mavjud bo‘lsa (ijtimoiy ta’tillar, tibbiyotga ixtisoslashmagan mutaxassislikda ishlash, uzoq davom etgan kasallik, nogironlik va boshqalar), shifokor o‘z kasbiy faoliyatini qayta boshlashdan oldin avvalgi yillarda olinganligi to‘g‘risida hujjat bilan tasdiqlangan mavjud bazaviy, asosiy yoki qo‘shimcha mutaxassislikka muvofiq ixtisoslashuv kurslaridan o‘tishi **shart**. Ixtisoslashuv kurslaridan o‘tish tartibi qonunchilikda belgilanadi.
+
+> Izoh (qonun matni emas): Tibbiyot xodimi ish vaqti haftasiga ko‘pi bilan 36 soat. Eslab qolish: 502 — shifokor: 36.
 
 ## 503-modda. Sportchilar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari
 
@@ -133,16 +149,18 @@ Sportchi bilan tuzilgan mehnat shartnomasini bekor qilish uchun ushbu Kodeksda v
 
 Mehnat shartnomasini sportchining tashabbusi bilan bekor qilish to‘g‘risidagi ogohlantirish muddatining davomiyligi mehnat shartnomasi taraflari tomonidan tegishli sport turi yoki turlari bo‘yicha O‘zbekiston Respublikasi sport federatsiyalarining (assotsiatsiyalarining) tavsiyalariga ko‘ra O‘zbekiston Respublikasi Sport vazirligi belgilaydigan muddatlar inobatga olingan holda aniqlanadi.
 
+> Izoh (qonun matni emas): Sportchiga alohida qoidalar va qo‘shimcha ta’til bor. Eslab qolish: 503 — sportchi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 495 | Vaqtinchalik ishlarda band bo‘lgan shaxslar |
-| 496 | Vaqtinchalik xodimlarni ishga qabul qilishning o‘ziga xos xususiyatlari |
-| 497 | Vaqtinchalik xodimlarni dam olish kunlarida va ishlanmaydigan bayram kunlarida ishga jalb qilish |
-| 498 | Vaqtinchalik xodimlarga mehnat ta’tili berish |
-| 499 | Vaqtinchalik xodimlar bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari |
-| 500 | Transport xodimlari mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari |
-| 501 | Pedagog xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari |
-| 502 | Tibbiyot xodimlari mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari |
-| 503 | Sportchilar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 495 | Vaqtinchalik ishlarda band bo‘lgan shaxslar | 491 — 6 oy, 495 — 2 oy |
+| 496 | Vaqtinchalik xodimlarni ishga qabul qilishning o‘ziga xos xususiyatlari | 496 — sinovsiz |
+| 497 | Vaqtinchalik xodimlarni dam olish kunlarida va ishlanmaydigan bayram kunlarida ishga jalb qilish | 497 — rozilik, 2 hissa |
+| 498 | Vaqtinchalik xodimlarga mehnat ta’tili berish | 498 — oyiga 2 kun |
+| 499 | Vaqtinchalik xodimlar bilan tuzilgan mehnat shartnomasini bekor qilishning o‘ziga xos xususiyatlari | 499 — 3 kun |
+| 500 | Transport xodimlari mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari | 500 — haydovchi |
+| 501 | Pedagog xodimlar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari | 501 — ustoz: 36 |
+| 502 | Tibbiyot xodimlari mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari | 502 — shifokor: 36 |
+| 503 | Sportchilar mehnatini huquqiy jihatdan tartibga solishning o‘ziga xos xususiyatlari | 503 — sportchi |

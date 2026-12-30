@@ -51,6 +51,8 @@ Agar ish beruvchi tomonidan xodimning yozma roziligi bilan uni ish beruvchida ma
 
 Xodimni ushbu moddaning to‘rtinchi, beshinchi va oltinchi qismlarida nazarda tutilgan boshqa ishga o‘tkazish ushbu Kodeksning 144-moddasiga muvofiq amalga oshiriladi.
 
+> Izoh (qonun matni emas): Hech kimga bog‘liq bo‘lmagan asoslar: harbiyga chaqirilish, avvalgi xodim tiklanishi, sud hukmi va boshqalar. Eslab qolish: 168 — taqdir.
+
 ## 169-modda. Mehnat shartnomasini yangi muddatga saylanmaganlik yoki tanlovdan o‘tmaganlik yoxud saylashda, tanlovda ishtirok etishni rad etganlik munosabati bilan bekor qilish
 
 Agar qonunda xodimni muayyan muddatga saylab qo‘yiladigan lavozimga saylash yoki muayyan lavozimni egallash uchun davriy tanlov o‘tkazish nazarda tutilgan bo‘lsa, tegishli lavozimni egallab turgan xodim bilan tuzilgan mehnat shartnomasi xodim yangi muddatga saylanmaganligi yoki tanlovdan o‘tmaganligi yoxud saylashda, tanlovda ishtirok etishni rad etganligi munosabati bilan bekor qilinishi mumkin.
@@ -58,6 +60,8 @@ Agar qonunda xodimni muayyan muddatga saylab qo‘yiladigan lavozimga saylash yo
 Agar saylov yoki tanlov bo‘lib o‘tmagan deb e’tirof etilsa, tegishli lavozimni egallagan xodim bilan yakka tartibdagi mehnatga oid munosabatlar davom etadi. Bunday holda saylov yoki tanlov bo‘lib o‘tmagan deb topilgan kundan e’tiboran **bir oydan** kechiktirmay (agar qonunda boshqacha muddat belgilanmagan bo‘lsa) yangi saylov yoxud tanlov o‘tkazilishi kerak.
 
 Avval saylangan yoki tegishli lavozimga tanlov bo‘yicha o‘tgan xodim, agar u saylashda yoki tanlovda ishtirok etish uchun qonunchilikka muvofiq zarur bo‘lgan hujjatlarni belgilangan muddatda topshirmagan bo‘lsa, saylovda, tanlovda ishtirok etishni rad qilgan deb e’tirof etiladi.
+
+> Izoh (qonun matni emas): Yangi muddatga saylanmagan yoki tanlovdan o‘tmagan xodim bilan shartnoma bekor qilinadi. Eslab qolish: 169 — saylanmadi.
 
 ## 170-modda. Mehnat shartnomasini bekor qilishni rasmiylashtirish
 
@@ -75,6 +79,8 @@ Ish beruvchining mehnat shartnomasini ushbu Kodeks 168-moddasi birinchi qisminin
 
 Ish beruvchining mehnat shartnomasini ushbu Kodeks 168-moddasi birinchi qismining 5-bandiga ko‘ra bekor qilish to‘g‘risidagi buyrug‘ida qonunchilikda nazarda tutilgan qanday holatlarning yuzaga kelishi yakka tartibdagi mehnatga oid munosabatlarni davom ettirishga monelik qilayotganligi ko‘rsatilishi kerak.
 
+> Izoh (qonun matni emas): Bekor qilish buyruq bilan, oxirgi ish kuni — shartnoma bekor bo‘lgan kun. Eslab qolish: 170 — oxirgi kun.
+
 ## 171-modda. Mehnat daftarchasini va mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning ko‘chirma nusxasini berish
 
 Ish beruvchi mehnat shartnomasi bekor qilingan kuni xodimga uning mehnat daftarchasini yoxud elektron mehnat daftarchasidan ko‘chirmani, shuningdek mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning ko‘chirma nusxasini berishi **shart**. Ish beruvchi xodimning yozma arizasiga ko‘ra unga ish bilan bog‘liq hujjatlarning tegishli ravishda tasdiqlangan ko‘chirma nusxalarini ham berishi **shart**.
@@ -84,6 +90,8 @@ Mehnat shartnomasi bekor qilingan kuni xodim yo‘q bo‘lganligi yoki hujjatlar
 Ish beruvchi bildirishnoma yuborilgan kundan e’tiboran mehnat daftarchasini berish kechiktirilganligi uchun javobgarlikdan ozod etiladi. Xodim tomonidan o‘z vaqtida talab qilib olinmagan mehnat daftarchasi ish beruvchi tomonidan xodim mehnat daftarchasini berish to‘g‘risida murojaat qilgan kundan e’tiboran **uch kundan** kechiktirmay berilishi kerak.
 
 Ish beruvchi mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning ko‘chirma nusxasini xodimning buyruqning ko‘chirma nusxasini pochta orqali yuborish uchun roziligini olmagan holda pochta jo‘natmasini topshirish haqidagi bildirishnoma bilan yuborishga **haqli**. Mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning xodimga berilgan ko‘chirma nusxasi yo‘qolgan yoki buzilgan taqdirda, xodim ish beruvchiga bunday buyruqning yangi ko‘chirma nusxasini berish uchun murojaat qilishga **haqli** bo‘lib, ushbu ko‘chirma nusxa xodimga u ish beruvchiga murojaat qilgan kundan e’tiboran **uch kundan** kechiktirmay berilishi kerak.
+
+> Izoh (qonun matni emas): Shu kuni xodimga mehnat daftarchasi va buyruq nusxasi beriladi. Eslab qolish: 171 — hujjatlar shu kuni.
 
 ## 172-modda. Mehnat shartnomasi bekor qilinganda xodim bilan hisob-kitob qilish
 
@@ -108,6 +116,8 @@ Mehnat shartnomasi bekor qilinganda xodimga tegishli bo‘lgan summalarning miqd
 Mehnat shartnomasi ushbu Kodeksning 173-moddasi ikkinchi qismida sanab o‘tilgan asoslarga ko‘ra bekor qilinganda, hisob-kitob qilish chog‘ida ish beruvchi xodimga ushbu moddaning ikkinchi qismida nazarda tutilgan to‘lovlardan tashqari ishdan bo‘shatish nafaqasini to‘lashi **shart**.
 
 Xodimni mehnat shartnomasi bekor qilinishi to‘g‘risida ogohlantirishning ushbu Kodeksning 165-moddasida nazarda tutilgan muddati mutanosib pulli kompensatsiya bilan almashtirilgan taqdirda mehnat shartnomasi ish beruvchining tashabbusiga ko‘ra bekor qilinganda ish beruvchi xodimga tegishli kompensatsiyani to‘lashi **shart**.
+
+> Izoh (qonun matni emas): Xodimga olinmagan ish haqi, foydalanilmagan ta’til puli va boshqa to‘lovlar beriladi. Eslab qolish: 172 — hisob-kitob.
 
 ## 173-modda. Ishdan bo‘shatish nafaqasi
 
@@ -143,7 +153,7 @@ Jamoa kelishuvlarida, shuningdek jamoa shartnomasida, ichki hujjatlarda, mehnat 
 
 Xodimning aybli harakatlari (harakatsizligi) bilan bog‘liq bo‘lgan asoslarga ko‘ra xodimlar bilan mehnat shartnomasi bekor qilingan taqdirda jamoa kelishuvlarida, shuningdek jamoa shartnomasida, ichki hujjatlarda, mehnat shartnomasida yoxud ish beruvchining, yuridik shaxs vakolatli organlarining, tashkilot mulkdorining yoki mulkdorlar tomonidan vakolat berilgan shaxslarning qarorlarida xodimlarga ishdan bo‘shatish nafaqalarini, kompensatsiyalarni to‘lash va (yoki) ularga har qanday shaklda biror-bir boshqa to‘lovlarni tayinlash nazarda tutilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Ishdan bo‘shatish nafaqasi. Eslab qolish: 173 — nafaqa.
+> Izoh (qonun matni emas): Alohida asoslar bilan bo‘shatilganda nafaqa beriladi. Miqdori stajga bog‘liq: 3 yilgacha o‘rtacha oylikning 50 foizidan, staj oshgani sari ko‘proq. Eslab qolish: 173 — nafaqa.
 
 ## 174-modda. Mehnat shartnomasini qonunga xilof ravishda bekor qilishning huquqiy oqibatlari
 
@@ -166,6 +176,8 @@ Ma’naviy ziyonni kompensatsiya qilish miqdori ish beruvchining harakatlarini b
 Sud ishga tiklash o‘rniga xodimning iltimosiga ko‘ra uning foydasiga **uch oylik** ish haqidan kam bo‘lmagan miqdorda qo‘shimcha tovon (ushbu moddaning to‘rtinchi qismida nazarda tutilganidan tashqari) undirishi mumkin.
 
 Nizolarni ko‘rib chiqish chog‘ida mehnat shartnomasi bekor qilinishining qonuniyligini isbotlash vazifasi ish beruvchining zimmasiga yuklatiladi.
+
+> Izoh (qonun matni emas): Noqonuniy bo‘shatilgan xodim ishga tiklanadi. Tiklanmasa, sud kamida 3 oylik haq miqdorida kompensatsiya undiradi. Eslab qolish: 174 — tiklash yoki 3 oylik.
 
 ## 175-modda. Xodimning shaxsga doir ma’lumotlari
 
@@ -203,6 +215,8 @@ xodimning va (yoki) uning oila a’zolarining hayotidagi ish beruvchiga ma’lum
 
 Xodimning shaxsga doir ma’lumotlari to‘g‘risidagi axborot maxfiy axborot toifasiga taalluqlidir.
 
+> Izoh (qonun matni emas): Xodimning shaxsiy ma’lumotlari — uning va oilasi hayotiga oid, ish beruvchiga berilgan axborot. Eslab qolish: 175–180 — shaxsiy ma’lumot.
+
 ## 176-modda. Xodimning shaxsga doir ma’lumotlariga ishlov berish chog‘idagi umumiy talablar va ularni himoya qilish kafolatlari
 
 Ish beruvchi va uning vakillari shaxsga doir ma’lumotlarga ishlov berish chog‘ida (shaxsga doir ma’lumotlarni yig‘ish, tizimlashtirish, saqlash, o‘zgartirish, to‘ldirish, ulardan foydalanish, ularni berish, tarqatish, uzatish, egasizlantirish va yo‘q qilish bo‘yicha bitta harakatni yoki harakatlar majmuini amalga oshirganda):
@@ -225,9 +239,13 @@ Ish beruvchining vakillari tomonidan xodimning shaxsga doir ma’lumotlaridan fo
 
 Ish beruvchining xodimlarning shaxsga doir ma’lumotlariga ishlov berishni amalga oshirayotgan vakillari o‘zlariga ishonib topshirilgan yoki mehnat majburiyatlarini bajarishi sababli o‘ziga ma’lum bo‘lib qolgan shaxsga doir ma’lumotlarning oshkor etilishiga yo‘l qo‘ymasligi **shart**.
 
+> Izoh (qonun matni emas): Ish beruvchi ma’lumotni qonuniy maqsadda, qoidaga rioya qilib yig‘adi va himoya qiladi. Eslab qolish: 176 — himoya qoidasi.
+
 ## 177-modda. Xodimning o‘zining shaxsga doir ma’lumotlari himoya qilinishini rad etishi to‘g‘risidagi mehnat shartnomasi shartlarining, ichki hujjatlar qoidalarining haqiqiy emasligi
 
 Xodimning o‘zining shaxsga doir ma’lumotlari himoya qilinishini rad etishini nazarda tutuvchi yoki xodimning o‘zining shaxsga doir ma’lumotlarini himoya qilish sohasidagi holatini qonunchilikka nisbatan yomonlashtiruvchi mehnat shartnomasining, xodim va ish beruvchi o‘rtasidagi boshqa kelishuvlarning shartlari, ichki hujjatlarning qoidalari **haqiqiy emasdir**.
+
+> Izoh (qonun matni emas): Xodimni ma’lumot himoyasidan voz kechtiradigan shart haqiqiy emas. Eslab qolish: 177 — voz kechib bo‘lmaydi.
 
 ## 178-modda. Xodimlarning shaxsga doir ma’lumotlarini saqlash, ulardan foydalanish va ularni berish
 
@@ -249,6 +267,8 @@ xodimning sog‘lig‘i holati haqidagi axborotni so‘rab olmaslik, bundan xodi
 
 xodimning shaxsga doir ma’lumotlarini ushbu Kodeksda va boshqa qonunlarda belgilangan tartibda xodimlarning vakillariga topshirishi hamda ushbu axborotni faqat ko‘rsatilgan vakillar tomonidan o‘z vazifalarini bajarishi uchun zarur bo‘lgan shaxsga doir ma’lumotlar bilan cheklash.
 
+> Izoh (qonun matni emas): Ma’lumotni saqlash va berish tartibini ish beruvchi qonunga mos belgilaydi. Eslab qolish: 178 — saqlash.
+
 ## 179-modda. Xodimning ish beruvchida saqlanayotgan o‘zining shaxsga doir ma’lumotlari himoya qilinishini ta’minlashga doir huquqlari
 
 Ish beruvchida saqlanayotgan shaxsga doir ma’lumotlarining himoya qilinishini ta’minlash maqsadida xodim quyidagi huquqlarga ega:
@@ -269,26 +289,30 @@ o‘zining shaxsga doir ma’lumotlariga ishlov berish va ularni himoya qilish c
 
 Ish beruvchi xodimning shaxsga doir ma’lumotlarini chiqarib tashlashni, tuzatishni yoki to‘ldirishni rad etgan taqdirda, u ish beruvchiga o‘zining tegishli asosga noroziligi haqida yozma shaklda ma’lum qilish **huquqiga ega**.
 
+> Izoh (qonun matni emas): Xodim o‘zi haqidagi ma’lumotni bilish, tuzatish huquqiga ega. Eslab qolish: 179 — mening ma’lumotim.
+
 ## 180-modda. Ish beruvchi tomonidan xodimning shaxsga doir ma’lumotlariga ishlov berish va ularni himoya qilish tartibi buzilishining huquqiy oqibatlari
 
 Agar ish beruvchi tomonidan xodimning shaxsga doir ma’lumotlariga ishlov berish va ularni himoya qilish tartibi buzilganligi xodimning mehnat qilish imkoniyatidan qonunga xilof ravishda mahrum bo‘lishiga sabab bo‘lsa yoki xodimning mehnatiga haq to‘lash miqdorining pasayishiga olib kelsa, xodimning mahrum bo‘lgan ish haqi o‘rnini qoplash majburiyati o‘z aybi bilan mazkur qoidabuzarlikka yo‘l qo‘yilgan ish beruvchi zimmasiga yuklatiladi.
 
 Ish beruvchi tomonidan xodimning nomiga dog‘ tushiradigan va haqiqatga to‘g‘ri kelmaydigan ma’lumotlar tarqatilgan taqdirda, ish beruvchi ushbu ma’lumotlarni rad etishi **shart**.
 
+> Izoh (qonun matni emas): Ma’lumot noto‘g‘ri ishlatilib zarar yetsa, ish beruvchi javob beradi. Eslab qolish: 180 — oqibat.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 168 | Mehnat shartnomasini taraflarning xohish-irodasiga bog‘liq bo‘lmagan holatlarga ko‘ra bekor qilish |  |
-| 169 | Mehnat shartnomasini yangi muddatga saylanmaganlik yoki tanlovdan o‘tmaganlik yoxud saylashda, tanlovda ishtirok etishni rad etganlik munosabati bilan bekor qilish |  |
-| 170 | Mehnat shartnomasini bekor qilishni rasmiylashtirish |  |
-| 171 | Mehnat daftarchasini va mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning ko‘chirma nusxasini berish |  |
-| 172 | Mehnat shartnomasi bekor qilinganda xodim bilan hisob-kitob qilish |  |
+| 168 | Mehnat shartnomasini taraflarning xohish-irodasiga bog‘liq bo‘lmagan holatlarga ko‘ra bekor qilish | 168 — taqdir |
+| 169 | Mehnat shartnomasini yangi muddatga saylanmaganlik yoki tanlovdan o‘tmaganlik yoxud saylashda, tanlovda ishtirok etishni rad etganlik munosabati bilan bekor qilish | 169 — saylanmadi |
+| 170 | Mehnat shartnomasini bekor qilishni rasmiylashtirish | 170 — oxirgi kun |
+| 171 | Mehnat daftarchasini va mehnat shartnomasini bekor qilish to‘g‘risidagi buyruqning ko‘chirma nusxasini berish | 171 — hujjatlar shu kuni |
+| 172 | Mehnat shartnomasi bekor qilinganda xodim bilan hisob-kitob qilish | 172 — hisob-kitob |
 | 173 | Ishdan bo‘shatish nafaqasi | 173 — nafaqa |
-| 174 | Mehnat shartnomasini qonunga xilof ravishda bekor qilishning huquqiy oqibatlari |  |
-| 175 | Xodimning shaxsga doir ma’lumotlari |  |
-| 176 | Xodimning shaxsga doir ma’lumotlariga ishlov berish chog‘idagi umumiy talablar va ularni himoya qilish kafolatlari |  |
-| 177 | Xodimning o‘zining shaxsga doir ma’lumotlari himoya qilinishini rad etishi to‘g‘risidagi mehnat shartnomasi shartlarining, ichki hujjatlar qoidalarining haqiqiy emasligi |  |
-| 178 | Xodimlarning shaxsga doir ma’lumotlarini saqlash, ulardan foydalanish va ularni berish |  |
-| 179 | Xodimning ish beruvchida saqlanayotgan o‘zining shaxsga doir ma’lumotlari himoya qilinishini ta’minlashga doir huquqlari |  |
-| 180 | Ish beruvchi tomonidan xodimning shaxsga doir ma’lumotlariga ishlov berish va ularni himoya qilish tartibi buzilishining huquqiy oqibatlari |  |
+| 174 | Mehnat shartnomasini qonunga xilof ravishda bekor qilishning huquqiy oqibatlari | 174 — tiklash yoki 3 oylik |
+| 175 | Xodimning shaxsga doir ma’lumotlari | 175–180 — shaxsiy ma’lumot |
+| 176 | Xodimning shaxsga doir ma’lumotlariga ishlov berish chog‘idagi umumiy talablar va ularni himoya qilish kafolatlari | 176 — himoya qoidasi |
+| 177 | Xodimning o‘zining shaxsga doir ma’lumotlari himoya qilinishini rad etishi to‘g‘risidagi mehnat shartnomasi shartlarining, ichki hujjatlar qoidalarining haqiqiy emasligi | 177 — voz kechib bo‘lmaydi |
+| 178 | Xodimlarning shaxsga doir ma’lumotlarini saqlash, ulardan foydalanish va ularni berish | 178 — saqlash |
+| 179 | Xodimning ish beruvchida saqlanayotgan o‘zining shaxsga doir ma’lumotlari himoya qilinishini ta’minlashga doir huquqlari | 179 — mening ma’lumotim |
+| 180 | Ish beruvchi tomonidan xodimning shaxsga doir ma’lumotlariga ishlov berish va ularni himoya qilish tartibi buzilishining huquqiy oqibatlari | 180 — oqibat |

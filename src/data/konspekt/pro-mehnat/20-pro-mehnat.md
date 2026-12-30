@@ -29,6 +29,8 @@ har yilgi asosiy va qo‘shimcha mehnat ta’tillari;
 
 xodimning istagiga ko‘ra dam olish kunida yoki ishlanmaydigan bayram kunida ishlaganlik uchun kompensatsiya sifatida taqdim etiladigan ishdan bo‘sh bo‘lgan qo‘shimcha kunlar, shuningdek qon va uning tarkibiy qismlari topshirilgan har **bir kundan** keyin donorlarga beriladigan dam olish kuni.
 
+> Izoh (qonun matni emas): Dam olish vaqti — xodim ishdan ozod, o‘zi xohlagancha foydalanadigan vaqt: tanaffus, har kungi, haftalik dam, bayram, ta’til. Eslab qolish: 181 — ish vaqti, 201 — dam olish vaqti.
+
 ## 202-modda. Xodimni mehnat majburiyatlarini bajarishdan ozod etishning dam olish vaqti bo‘lmagan davrlari
 
 Xodimga dam olish uchun emas, balki boshqa maqsadlarda beriladigan, xodimni mehnat majburiyatlarini bajarishdan ozod etish davrlari dam olish vaqtiga kirmaydi. Bunday davrlar jumlasiga quyidagilar kiradi:
@@ -51,9 +53,13 @@ xodimning vaqtincha mehnatga qobiliyatsizlik davrlari;
 
 xodimga dam olish uchun emas, balki mehnat to‘g‘risidagi qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda belgilangan o‘zga maqsadlarda beriladigan, xodimni mehnat majburiyatlarini bajarishdan ozod etishning boshqa davrlari.
 
+> Izoh (qonun matni emas): Kasallik, davlat vazifasi kabi boshqa maqsadda ozod qilingan vaqt dam olish hisoblanmaydi. Eslab qolish: Kasallik — dam olish emas.
+
 ## 203-modda. Xodimning qonunchilik bilan kafolatlangan dam olish huquqini cheklaydigan hujjatlar qoidalarining haqiqiy emasligi
 
 Xodimning qonunchilik bilan kafolatlangan dam olish huquqini cheklaydigan, shu jumladan mehnat to‘g‘risidagi qonunchilikda belgilangan dam olish vaqtining davomiyligini qisqartirishni nazarda tutadigan jamoa kelishuvlarining, shuningdek jamoa shartnomasining va ish beruvchining boshqa ichki hujjatlarining qoidalari, mehnat shartnomasining shartlari **haqiqiy emas**.
+
+> Izoh (qonun matni emas): Dam olish huquqini cheklaydigan shart haqiqiy emas. Eslab qolish: 203 — dam olishni qisqartirib bo‘lmaydi.
 
 ## 204-modda. Dam olish va ovqatlanish uchun tanaffuslar
 
@@ -71,7 +77,7 @@ Ishlab chiqarish (ish) sharoitlariga ko‘ra dam olish va ovqatlanish uchun tana
 
 Qonunchilikda, sanitariya normalari va qoidalarida ayrim toifadagi xodimlarga dam olish va ovqatlanish uchun tanaffus berishning o‘ziga xos xususiyatlari nazarda tutilishi mumkin.
 
-> Izoh (qonun matni emas): Tanaffus: 30 daqiqadan 2 soatgacha. Eslab qolish: 204 — tushlik.
+> Izoh (qonun matni emas): Tushlik tanaffusi 30 daqiqadan 2 soatgacha, ish vaqtiga kirmaydi. Eslab qolish: 204 — tushlik.
 
 ## 205-modda. Ish kuni (smena) davomidagi qo‘shimcha tanaffuslar
 
@@ -87,9 +93,13 @@ Ushbu moddaning birinchi qismida sanab o‘tilgan tanaffuslar ish vaqtiga kiriti
 
 Mehnat to‘g‘risidagi qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda xodimlarga ish kuni davomida ish vaqtiga kiritiladigan yoki kiritilmaydigan boshqa tanaffuslar berish nazarda tutilishi mumkin.
 
+> Izoh (qonun matni emas): Ayrim ishlarda va hollarda qo‘shimcha tanaffus beriladi, masalan, 2 yoshgacha bolani ovqatlantirish uchun. Eslab qolish: 205 — qo‘shimcha tanaffus.
+
 ## 206-modda. Har kungi (smenalar oralig‘idagi) dam olishning davomiyligi
 
 Ishning tugashi va uning keyingi kuni (smenada) boshlanishi o‘rtasidagi har kungi (smenalar oralig‘idagi) dam olish davomiyligi, shu jumladan dam olish va ovqatlanish uchun tanaffus **o‘n ikki soatdan** kam bo‘lishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Ikki ish kuni orasidagi dam olish kamida 12 soat. Eslab qolish: 206 — 12 soat.
 
 ## 207-modda. Dam olish kunlari (har haftalik uzluksiz dam olish)
 
@@ -100,6 +110,8 @@ Xodimlarga har haftada dam olish kunlari beriladi.
 **Besh kunlik va olti kunlik** ish haftasida umumiy dam olish kuni yakshanbadir. **Besh kunlik** ish haftasidagi ikkinchi dam olish kuni jamoa shartnomasida yoki ichki mehnat tartib qoidalarida yoxud smenalarga bo‘linib ishlash jadvallarida, ular mavjud bo‘lmaganda esa mehnat shartnomasida belgilanadi.
 
 Uzluksiz ishlaydigan ishlab chiqarishlarda yoki ishlab chiqarish-texnika sharoitlari bo‘yicha yoki aholiga doimiy uzluksiz xizmat ko‘rsatish zarurati oqibatida dam olish kunlari ishini to‘xtatish mumkin bo‘lmagan ishlab chiqarishlarda band bo‘lgan, shuningdek vaxta usulida ishlaydigan xodimlarga (xodimlar guruhiga) dam olish kunlari ichki mehnat tartib qoidalariga, smenalarga bo‘linib ishlash jadvallariga binoan haftaning har xil kunlarida navbatma-navbat beriladi.
+
+> Izoh (qonun matni emas): 5 kunlik haftada 2, 6 kunlik haftada 1 dam olish kuni. Umumiy dam olish kuni — yakshanba. Eslab qolish: 207 — yakshanba.
 
 ## 208-modda. Ishlanmaydigan bayram kunlari
 
@@ -127,7 +139,7 @@ Dam olish kuni ishlanmaydigan bayram kuniga to‘g‘ri kelgan taqdirda, dam oli
 
 Dam olish kunlaridan va ishlanmaydigan bayram kunlaridan xodimlarning oqilona foydalanishi maqsadida dam olish kunlari O‘zbekiston Respublikasi Prezidentining Farmoni bilan boshqa kunlarga ko‘chirilishi mumkin.
 
-> Izoh (qonun matni emas): Bayram kunlari. Eslab qolish: 208 — taqvim.
+> Izoh (qonun matni emas): Bayramlar: 1-yanvar, 8-mart, 21-mart, 9-may, 1-sentabr, 1-oktabr, 8-dekabr va hayitlarning birinchi kuni. Eslab qolish: 208 — taqvim.
 
 ## 209-modda. Dam olish kunlarida va ishlanmaydigan bayram kunlarida ishlashni taqiqlash
 
@@ -143,6 +155,8 @@ Madaniy-tomosha tashkilotlarining, televideniye, radioeshittirish tashkilotlarin
 
 Dam olish kunlaridagi yoki ishlanmaydigan bayram kunlaridagi ish uchun haq to‘lash ushbu Kodeksning 263-moddasiga muvofiq amalga oshiriladi.
 
+> Izoh (qonun matni emas): Dam olish va bayram kunlari ishlash taqiqlanadi, qonundagi istisnolar bor. Eslab qolish: 209 — taqiq, 210 — istisno.
+
 ## 210-modda. Xodimlarni dam olish kunlari va ishlanmaydigan bayram kunlari ularning roziligisiz ishga jalb etishning alohida hollari
 
 Dam olish kunlari va ishlanmaydigan bayram kunlari xodimning roziligisiz ishga jalb etishga **yo‘l qo‘yilmaydi**, bundan quyidagi hollar mustasno:
@@ -157,6 +171,8 @@ Dam olish kunlari va ishlanmaydigan bayram kunlari xodimning roziligisiz ishga j
 
 Ushbu modda birinchi qismining 3-bandida ko‘rsatilgan holatlarga ko‘ra xodimlarni dam olish kunlari va ishlanmaydigan bayram kunlari ishga jalb etishga xodimning mehnat vazifasi doirasida yo‘l qo‘yiladi.
 
+> Izoh (qonun matni emas): Roziliksiz faqat favqulodda hollarda: ofat, avariya, uzilib qolmasligi kerak bo‘lgan ish. Eslab qolish: 209 — taqiq, 210 — istisno.
+
 ## 211-modda. Dam olish kunlari va ishlanmaydigan bayram kunlari ishga jalb etishni cheklash
 
 Xodimlar ishga jalb etiladigan dam olish va ishlanmaydigan bayram kunlarining sonini cheklash, bundan ushbu Kodeks 210-moddasida nazarda tutilgan hollar mustasno, jamoa shartnomasida yoxud ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra belgilanishi mumkin.
@@ -165,11 +181,15 @@ Dam olish va ishlanmaydigan bayram kunlari ishga jalb etilganda ushbu Kodeks 396
 
 Ushbu Kodeksda belgilangan cheklovlarga va xodimni dam olish kuni yoki ishlanmaydigan bayram kuni ishga jalb etish tartibiga ish beruvchi tomonidan rioya etilmasligi ish beruvchini xodimga bunday ish uchun haq to‘lashni ushbu Kodeksning 263-moddasida nazarda tutilgan miqdorda amalga oshirish majburiyatidan ozod etmaydi.
 
+> Izoh (qonun matni emas): Jamoa shartnomasida bunday kunlar soni cheklanishi mumkin. Homilador va 18 yoshgachalarga alohida taqiq bor. Eslab qolish: 211 — cheklov.
+
 ## 212-modda. Xodimni dam olish kuni yoki ishlanmaydigan bayram kuni ishga jalb etishni rasmiylashtirish
 
 Xodimlarni dam olish kuni yoki ishlanmaydigan bayram kuni ishga jalb etish ish beruvchining buyrug‘i bilan rasmiylashtiriladi. Xodimning dam olish kuni yoki ishlanmaydigan bayram kuni ishlashga roziligi xodim tomonidan tegishli ariza berish yoxud xodim tomonidan ish beruvchining xodim dam olish kuni yoki ishlanmaydigan bayram kuni ishlashga rozi ekanligi to‘g‘risidagi buyrug‘iga imzo qo‘yish orqali olinishi mumkin.
 
 Xodim dam olish kuni yoki ishlanmaydigan bayram kuni ishga o‘z roziligisiz jalb etilganda ish beruvchining buyrug‘ida ushbu Kodeks 210-moddasida nazarda tutilgan alohida hol ko‘rsatilishi kerak.
+
+> Izoh (qonun matni emas): Dam olish kuni ishlatish buyruq bilan, xodimning yozma roziligi bilan rasmiylashtiriladi. Eslab qolish: 212 — buyruq.
 
 ## 213-modda. Ta’tillarning turlari
 
@@ -183,6 +203,8 @@ ish haqi qisman saqlanadigan ta’til;
 
 ish haqi saqlanmaydigan ta’til.
 
+> Izoh (qonun matni emas): Ta’til turlari: yillik mehnat ta’tili, ijtimoiy, haq qisman saqlanadigan va haqsiz. Eslab qolish: 213 — 4 xil ta’til.
+
 ## 214-modda. Xodimning ta’til olish huquqini ta’minlash kafolatlari
 
 Ish beruvchi:
@@ -195,21 +217,23 @@ ta’tillar berish tartibiga rioya etishi;
 
 xodimlarga jamoa kelishuvlarida, shuningdek jamoa shartnomasida va mehnat haqidagi boshqa huquqiy hujjatlarda yoxud mehnat shartnomasida nazarda tutilgan ta’tillar sohasidagi qo‘shimcha huquq va kafolatlarni berishi **shart**.
 
+> Izoh (qonun matni emas): Ish beruvchi ta’tilni qonundagidan kam bo‘lmagan muddatda, o‘z vaqtida beradi. Eslab qolish: 214 — kafolat.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 201 | Dam olish vaqti tushunchasi va turlari |  |
-| 202 | Xodimni mehnat majburiyatlarini bajarishdan ozod etishning dam olish vaqti bo‘lmagan davrlari |  |
-| 203 | Xodimning qonunchilik bilan kafolatlangan dam olish huquqini cheklaydigan hujjatlar qoidalarining haqiqiy emasligi |  |
-| 204 | Tanaffus: 30 daqiqadan 2 soatgacha | 204 — tushlik |
-| 205 | Ish kuni (smena) davomidagi qo‘shimcha tanaffuslar |  |
-| 206 | Har kungi (smenalar oralig‘idagi) dam olishning davomiyligi |  |
-| 207 | Dam olish kunlari (har haftalik uzluksiz dam olish) |  |
-| 208 | Bayram kunlari | 208 — taqvim |
-| 209 | Dam olish kunlarida va ishlanmaydigan bayram kunlarida ishlashni taqiqlash |  |
-| 210 | Xodimlarni dam olish kunlari va ishlanmaydigan bayram kunlari ularning roziligisiz ishga jalb etishning alohida hollari |  |
-| 211 | Dam olish kunlari va ishlanmaydigan bayram kunlari ishga jalb etishni cheklash |  |
-| 212 | Xodimni dam olish kuni yoki ishlanmaydigan bayram kuni ishga jalb etishni rasmiylashtirish |  |
-| 213 | Ta’tillarning turlari |  |
-| 214 | Xodimning ta’til olish huquqini ta’minlash kafolatlari |  |
+| 201 | Dam olish vaqti tushunchasi va turlari | 181 — ish vaqti, 201 — dam olish vaqti |
+| 202 | Xodimni mehnat majburiyatlarini bajarishdan ozod etishning dam olish vaqti bo‘lmagan davrlari | Kasallik — dam olish emas |
+| 203 | Xodimning qonunchilik bilan kafolatlangan dam olish huquqini cheklaydigan hujjatlar qoidalarining haqiqiy emasligi | 203 — dam olishni qisqartirib bo‘lmaydi |
+| 204 | Dam olish va ovqatlanish uchun tanaffuslar | 204 — tushlik |
+| 205 | Ish kuni (smena) davomidagi qo‘shimcha tanaffuslar | 205 — qo‘shimcha tanaffus |
+| 206 | Har kungi (smenalar oralig‘idagi) dam olishning davomiyligi | 206 — 12 soat |
+| 207 | Dam olish kunlari (har haftalik uzluksiz dam olish) | 207 — yakshanba |
+| 208 | Ishlanmaydigan bayram kunlari | 208 — taqvim |
+| 209 | Dam olish kunlarida va ishlanmaydigan bayram kunlarida ishlashni taqiqlash | 209 — taqiq, 210 — istisno |
+| 210 | Xodimlarni dam olish kunlari va ishlanmaydigan bayram kunlari ularning roziligisiz ishga jalb etishning alohida hollari | 209 — taqiq, 210 — istisno |
+| 211 | Dam olish kunlari va ishlanmaydigan bayram kunlari ishga jalb etishni cheklash | 211 — cheklov |
+| 212 | Xodimni dam olish kuni yoki ishlanmaydigan bayram kuni ishga jalb etishni rasmiylashtirish | 212 — buyruq |
+| 213 | Ta’tillarning turlari | 213 — 4 xil ta’til |
+| 214 | Xodimning ta’til olish huquqini ta’minlash kafolatlari | 214 — kafolat |

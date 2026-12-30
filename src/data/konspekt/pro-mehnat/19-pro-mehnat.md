@@ -31,6 +31,8 @@ xodimlarning smenalar bo‘yicha almashish ketma-ketligini.
 
 Ish vaqtining rejimi ichki mehnat tartib qoidalarida, smenalarga bo‘linib ishlash jadvallarida, boshqa ichki hujjatlarda, ular mavjud bo‘lmaganda esa mehnat shartnomasida belgilanadi. Mehnat shartnomasida xodim uchun ichki mehnat tartibi qoidalarida, smenalarga bo‘linib ishlash jadvallarida yoki boshqa ichki hujjatlarda nazarda tutilgan umumiy ish vaqti rejimidan farq qiladigan shaxsiy ish vaqti rejimini belgilash nazarda tutilishi mumkin.
 
+> Izoh (qonun matni emas): Ish vaqti rejimi — ish vaqtining kun, hafta bo‘yicha taqsimlanishi. Eslab qolish: 191 — jadval.
+
 ## 192-modda. Smenali ishda ish vaqti rejimi
 
 Ikki va undan ortiq smenadagi ish smenali ish **deb hisoblanadi**. Smenali ish ishlab chiqarish jarayonining (ishning) davomiyligi har kungi ishning belgilangan davomiyligidan oshadigan hollarda, shuningdek asbob-uskunalardan yanada samarali foydalanish, ishlab chiqarish (ishlar, xizmatlar) hajmini oshirish maqsadida joriy etiladi.
@@ -38,6 +40,8 @@ Ikki va undan ortiq smenadagi ish smenali ish **deb hisoblanadi**. Smenali ish i
 Smenali ishda ish vaqti rejimi smenalarga bo‘linib ishlash jadvali bilan belgilanadi. Xodimlar smenalar bo‘yicha bir maromda navbat almashadi.
 
 Xodimni surunkasiga ikki smena davomida ishga jalb etish **taqiqlanadi**. Smenalar orasidagi har kungi dam olishning eng kam davomiyligi (bitta smena oxiridan to keyingi smena boshlanishiga qadar) dam olish va ovqatlanish uchun tanaffus vaqti bilan birga kamida **o‘n ikki soatni** tashkil etishi kerak.
+
+> Izoh (qonun matni emas): Smenali ish — ikki va undan ko‘p smena. Smenalar orasida dam olish vaqti saqlanadi. Eslab qolish: 192 — smena.
 
 ## 193-modda. Moslashuvchan ish vaqti rejimi
 
@@ -61,6 +65,8 @@ Hisobga olish davrining davomiyligi **bir haftadan** oshgan hollarda ushbu Kodek
 
 Ish kuni davomidagi moslashuvchan vaqtning eng ko‘p davomiyligi dam olish va ovqatlanish uchun tanaffus vaqti bilan birga **o‘n ikki soatdan** oshmasligi kerak, hisobga olish davri uchun ish vaqti soatlarining summasi esa ushbu davrda xodim uchun belgilangan soatlar normasiga teng bo‘lishi kerak.
 
+> Izoh (qonun matni emas): Moslashuvchan rejimda xodim kunni qachon boshlash va tugatishni belgilangan doirada o‘zi tanlaydi. Eslab qolish: 193 — o‘zing tanla.
+
 ## 194-modda. Ish kuni (smena) qismlarga bo‘lingan ish vaqti rejimi
 
 Bajariladigan ishning o‘ziga xos xususiyatlari sababli zarur bo‘lgan ishlarda, shuningdek ish kuni (smena) davomida jadalligi bir xil bo‘lmagan ishlar amalga oshirilganda ish kuni qismlarga bo‘linishi mumkin. Agar ish kuni davomida xodim uchun **ikki soatdan** oshadigan tanaffus nazarda tutilgan bo‘lsa, ish kuni qismlarga bo‘lingan deb e’tirof etiladi.
@@ -71,19 +77,27 @@ Ish kunining qismlarga bo‘linganligi munosabati bilan beriladigan ish kuni dav
 
 Ish kunini qismlarga bo‘lish, ushbu ish vaqtining rejimi joriy etilayotgan ishlar ro‘yxati, ish kuni qismlarga bo‘lingan holda mehnat faoliyatini amalga oshirayotgan xodimlarga beriladigan ustama haqning miqdori to‘g‘risidagi qaror jamoa shartnomasida, kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra ish beruvchi tomonidan qabul qilinadigan ichki hujjatlarda belgilanadi.
 
+> Izoh (qonun matni emas): Ish kuni bo‘laklanishi mumkin. Tanaffus 2 soatdan oshsa, kun qismlarga bo‘lingan hisoblanadi. Eslab qolish: 194 — kun ikki bo‘lak.
+
 ## 195-modda. Xodim boshqa ish beruvchiga vaqtincha xizmat safariga yuborilgan taqdirda ish vaqti rejimi
 
 Xodim boshqa ish beruvchiga vaqtincha xizmat safariga yuborilgan taqdirda, xodimga nisbatan xodim o‘ziga vaqtincha xizmat safariga yuborilgan ish beruvchida belgilangan ish vaqti rejimi tatbiq etiladi, bundan xodim va ushbu xodim vaqtincha o‘ziga xizmat safariga yuborilgan ish beruvchi o‘rtasida tuzilgan mehnat shartnomasida mazkur ish beruvchida umumiy belgilanganidan farq qiluvchi individual ish vaqti rejimi nazarda tutilgan hollar mustasno.
 
+> Izoh (qonun matni emas): Boshqa ish beruvchiga yuborilgan xodim o‘sha joyning jadvalida ishlaydi. Eslab qolish: Qayerda bo‘lsang, o‘sha jadval.
+
 ## 196-modda. Xizmat safaridagi ish vaqti rejimi
 
 Xizmat safariga yuborilgan xodimga nisbatan xizmat safarining maqsadiga qarab ushbu xodim o‘ziga xizmat safariga yuborilgan ish beruvchida belgilangan ish vaqti rejimi tatbiq etiladi yoxud xizmat safaridagi ish rejimi xodimni xizmat safariga yuborgan ish beruvchi tomonidan tasdiqlanadigan xizmat safariga oid topshiriq bilan belgilanadi.
+
+> Izoh (qonun matni emas): Xizmat safarida borgan joy jadvali yoki safar buyrug‘idagi rejim qo‘llanadi. Eslab qolish: 196 — safar jadvali.
 
 ## 197-modda. Ayrim toifadagi xodimlar ish vaqti rejimining o‘ziga xos xususiyatlari
 
 Ayrim toifadagi xodimlar (o‘rindoshlar, yakka tartibdagi tadbirkorlarda yollanib ishlaydigan shaxslar, uy ishchilari va masofadan turib ishlaydigan xodimlar, shuningdek vaxta usulida ishlaydigan shaxslar va boshqalar) ish vaqti rejimining o‘ziga xos xususiyatlari ushbu Kodeksning VI bo‘limida belgilangan.
 
 Transport, aloqa xodimlarining, qutqaruvchilarning, shaxsiy kompyuterlarda, videodispley terminallarida, tashkiliy texnikada ishlaydigan shaxslarning va ishi o‘ziga xos xususiyatlarga ega bo‘lgan boshqa xodimlarning ish vaqti rejimi qonunchilikda, shuningdek sanitariya normalari va qoidalarida nazarda tutilgan talablar hisobga olingan holda belgilanadi.
+
+> Izoh (qonun matni emas): O‘rindosh, masofaviy, uy va vaxta ishchilarining rejimi alohida belgilanadi. Eslab qolish: 197 — alohida toifalar.
 
 ## 198-modda. Ish vaqtini hisobga olish tushunchasi va turlari
 
@@ -99,6 +113,8 @@ jamlab hisobga olish, bunda xodim ish vaqtining normasini ishlab berishi kerak b
 
 Hisobga olish davri uchun ish soatlari normasi tegishli toifadagi xodimlar uchun belgilangan ish vaqtining kunlik (kunlik hisobga olishda) yoki haftalik (haftalik va jamlab hisobga olishda) davomiyligidan kelib chiqqan holda aniqlanadi. To‘liqsiz ish kunida (smenada) va (yoki) to‘liqsiz ish haftasida ishlaydigan xodimlar uchun hisobga olish davridagi ish soatlarining normal soni tegishincha kamaytiriladi.
 
+> Izoh (qonun matni emas): Ish vaqti hisobi: kunlik, haftalik yoki jamlab (bir necha oy bo‘yicha). Eslab qolish: Kunlik – haftalik – jamlab.
+
 ## 199-modda. Ish vaqtini jamlab hisobga olishni belgilash va qo‘llash tartibi
 
 Agar ishlab chiqarish (ish) sharoitlariga ko‘ra ish beruvchida ushbu toifadagi xodimlar (shu jumladan noqulay mehnat sharoitlaridagi ishda band bo‘lgan xodimlar) uchun belgilangan ish vaqtining kunlik yoki haftalik davomiyligiga rioya etish imkoni bo‘lmasa, ish vaqtini jamlab hisobga olishni joriy etishga yo‘l qo‘yiladi.
@@ -108,6 +124,8 @@ Basharti hisobga olish davri uchun ish vaqtining davomiyligi ish soatlari normas
 Ish vaqtini jamlab hisobga olishni qo‘llash tartibi, zarur bo‘lgan taqdirda esa hisobga olish davri mobaynida xodimlarga to‘lanadigan ish haqi miqdorini tenglashtirishga qaratilgan chora-tadbirlar jamoa shartnomasida belgilanadi, agar jamoa shartnomasi tuzilmagan bo‘lsa, ish beruvchi tomonidan kasaba uyushmasi qo‘mitasi bilan kelishuvga ko‘ra aniqlanadi.
 
 Ish vaqtini jamlab hisobga olish ayrim toifadagi xodimlarni ish vaqtidan tashqari ishga jalb etish uchun belgilangan cheklovlarga rioya etilgan holda belgilanadi.
+
+> Izoh (qonun matni emas): Jamlab hisoblashda davr 12 oydan, kunlik ish 12 soatdan oshmaydi. Eslab qolish: 199 — 12 va 12.
 
 ## 200-modda. Ish beruvchining ish vaqtini hisobga olishni tashkil etishga doir majburiyati
 
@@ -125,17 +143,19 @@ Xodim tomonidan mehnat majburiyatlarining haqiqatda bajarilgan vaqti ichki mehna
 
 Yashash joyidan doimiy ish joyiga (doimiy yig‘ilish joyiga) borish va qaytib kelish vaqti, ish joyiga kiraverishdan to ish joyigacha bo‘lgan yo‘l uchun, ish boshlanishidan oldin va ish tugaganidan keyin kiyim-bosh almashtirish uchun, ishdan ketayotganda ro‘yxatdan o‘tish uchun zarur bo‘lgan vaqt xodim tomonidan mehnat majburiyatlarining haqiqatda bajarilgan vaqtiga kiritilmaydi hamda hisobga olinmaydi.
 
+> Izoh (qonun matni emas): Ish beruvchi ishga kelish va ketishni tabelda hisoblab borishi shart. Eslab qolish: 200 — tabel.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 191 | Ish vaqti rejimi tushunchasi va uni belgilash tartibi |
-| 192 | Smenali ishda ish vaqti rejimi |
-| 193 | Moslashuvchan ish vaqti rejimi |
-| 194 | Ish kuni (smena) qismlarga bo‘lingan ish vaqti rejimi |
-| 195 | Xodim boshqa ish beruvchiga vaqtincha xizmat safariga yuborilgan taqdirda ish vaqti rejimi |
-| 196 | Xizmat safaridagi ish vaqti rejimi |
-| 197 | Ayrim toifadagi xodimlar ish vaqti rejimining o‘ziga xos xususiyatlari |
-| 198 | Ish vaqtini hisobga olish tushunchasi va turlari |
-| 199 | Ish vaqtini jamlab hisobga olishni belgilash va qo‘llash tartibi |
-| 200 | Ish beruvchining ish vaqtini hisobga olishni tashkil etishga doir majburiyati |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 191 | Ish vaqti rejimi tushunchasi va uni belgilash tartibi | 191 — jadval |
+| 192 | Smenali ishda ish vaqti rejimi | 192 — smena |
+| 193 | Moslashuvchan ish vaqti rejimi | 193 — o‘zing tanla |
+| 194 | Ish kuni (smena) qismlarga bo‘lingan ish vaqti rejimi | 194 — kun ikki bo‘lak |
+| 195 | Xodim boshqa ish beruvchiga vaqtincha xizmat safariga yuborilgan taqdirda ish vaqti rejimi | Qayerda bo‘lsang, o‘sha jadval |
+| 196 | Xizmat safaridagi ish vaqti rejimi | 196 — safar jadvali |
+| 197 | Ayrim toifadagi xodimlar ish vaqti rejimining o‘ziga xos xususiyatlari | 197 — alohida toifalar |
+| 198 | Ish vaqtini hisobga olish tushunchasi va turlari | Kunlik – haftalik – jamlab |
+| 199 | Ish vaqtini jamlab hisobga olishni belgilash va qo‘llash tartibi | 199 — 12 va 12 |
+| 200 | Ish beruvchining ish vaqtini hisobga olishni tashkil etishga doir majburiyati | 200 — tabel |

@@ -33,6 +33,8 @@ agar ular o‘ziga xizmat ko‘rsatilishi va uy xo‘jaligini yuritishda yordaml
 
 agar qonunchilikda nazarda tutilgan hollarda ularning kasbiy faoliyati ro‘yxatdan o‘tkazilishi va (yoki) litsenziyalanishi lozim bo‘lsa hamda ular mazkur faoliyatni amalga oshirish maqsadida xodimlar bilan mehnatga oid munosabatlarga kirishgan bo‘lsa.
 
+> Izoh (qonun matni emas): Mehnat munosabatining ikki tomoni: xodim va ish beruvchi. Eslab qolish: 19 — ikki tomon.
+
 ## 20-modda. Xodimning mehnatga oid huquq layoqati va muomala layoqati
 
 Mehnat huquqlari va majburiyatlariga ega bo‘lish layoqati (mehnatga oid huquq layoqati) hamda fuqaroning (jismoniy shaxsning) o‘z xatti-harakatlari orqali mehnat huquqlariga ega bo‘lish va ularni amalga oshirish, o‘zi uchun mehnat majburiyatlarini olish va ularni bajarish layoqati (mehnatga oid muomala layoqati) O‘zbekiston Respublikasining barcha fuqarolari uchun teng ravishda e’tirof etiladi.
@@ -41,7 +43,7 @@ Chet el fuqarolari, fuqaroligi bo‘lmagan shaxslar, agar O‘zbekiston Respubli
 
 Xodimning mehnatga oid huquq layoqati va muomala layoqati u **o‘n olti yoshga** to‘lgan paytidan e’tiboran bir vaqtning o‘zida vujudga keladi, bundan ushbu Kodeksda va boshqa qonunlarda nazarda tutilgan hollar mustasno.
 
-> Izoh (qonun matni emas): Xodimning mehnatga oid layoqati. Eslab qolish: 20 — kim ishlay oladi.
+> Izoh (qonun matni emas): Xodim mehnatga oid layoqatga 16 yoshda ega bo‘ladi. Eslab qolish: 20 — kim ishlay oladi: 16.
 
 ## 21-modda. Xodimning huquqlari
 
@@ -73,6 +75,8 @@ mehnat nizolarini ushbu Kodeksda, boshqa qonunlarda belgilangan tartibda hal qil
 
 Xodim mehnat to‘g‘risidagi qonunchilikka, mehnat to‘g‘risidagi boshqa huquqiy hujjatlarga va mehnat shartnomasiga muvofiq boshqa huquqlarga ham ega bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Xodim huquqlari: shartnoma tuzish va bekor qilish, ish, haq, dam olish, xavfsiz sharoit, himoya va boshqalar. Eslab qolish: 21 — huquq, 22 — majburiyat.
+
 ## 22-modda. Xodimning majburiyatlari
 
 Xodim:
@@ -99,6 +103,8 @@ boshqa xodimlarning o‘z mehnat majburiyatlarini bajarishiga to‘sqinlik qiluv
 
 Xodimning zimmasida mehnat to‘g‘risidagi qonunchilikka, mehnat to‘g‘risidagi boshqa huquqiy hujjatlarga va mehnat shartnomasiga muvofiq boshqa majburiyatlar ham bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Xodim majburiyatlari: vazifani vijdonan bajarish, intizom, qonun va shartnomaga rioya, mulkni asrash va boshqalar. Eslab qolish: 21 — huquq, 22 — majburiyat.
+
 ## 23-modda. Ish beruvchining mehnatga oid huquq layoqati va muomala layoqati
 
 Ish beruvchi tashkilotlarning mehnatga oid huquq layoqati va muomala layoqati ular belgilangan tartibda davlat ro‘yxatidan o‘tkazilgan paytdan e’tiboran vujudga keladi.
@@ -118,6 +124,8 @@ tashkilotning boshqaruv organlari yoki ular vakolat bergan boshqa shaxslar;
 ish beruvchi bo‘lgan jismoniy shaxs tomonidan amalga oshiriladi.
 
 Qonunlarda mol-mulk egasining, yuridik shaxs majburiyatlari bo‘yicha muassisning (ishtirokchining) subsidiar javobgarligi belgilangan hollarda yuridik shaxs bo‘lgan ish beruvchining mehnatga oid munosabatlaridan kelib chiqadigan majburiyatlari uchun mol-mulk egasi, yuridik shaxsning muassisi (ishtirokchisi) subsidiar javobgar bo‘ladi.
+
+> Izoh (qonun matni emas): Tashkilot davlat ro‘yxatidan o‘tgan paytdan ish beruvchi bo‘la oladi. Eslab qolish: 20 — xodim 16 yoshdan, 23 — tashkilot ro‘yxatdan.
 
 ## 24-modda. Ish beruvchining huquqlari
 
@@ -140,6 +148,8 @@ ichki hujjatlarni qabul qilish (bundan yakka tartibdagi tadbirkor bo‘lmagan, j
 o‘z manfaatlarini ifodalash va himoya qilish maqsadida ish beruvchilar birlashmalarini tashkil etish hamda ularga a’zo bo‘lish.
 
 Ish beruvchi mehnat to‘g‘risidagi qonunchilikka, mehnat to‘g‘risidagi boshqa huquqiy hujjatlarga va mehnat shartnomasiga muvofiq boshqa huquqlarga ham ega bo‘lishi mumkin.
+
+> Izoh (qonun matni emas): Ish beruvchi huquqlari: shartnoma tuzish va bekor qilish, ishni talab qilish, rag‘batlantirish, jazolash va boshqalar. Eslab qolish: 24 — huquq, 25 — majburiyat.
 
 ## 25-modda. Ish beruvchining majburiyatlari
 
@@ -183,6 +193,8 @@ mehnat shartnomalarini, shuningdek ularga doir o‘zgartish va qo‘shimchalarni
 
 Ish beruvchining zimmasida mehnat to‘g‘risidagi qonunchilikka, mehnat to‘g‘risidagi boshqa huquqiy hujjatlarga va mehnat shartnomasiga muvofiq boshqa majburiyatlar ham bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Ish beruvchi majburiyatlari: qonunga rioya, kelishilgan ish va xavfsiz sharoit, haqni o‘z vaqtida to‘lash va boshqalar. Eslab qolish: 24 — huquq, 25 — majburiyat.
+
 ## 26-modda. Yakka tartibdagi mehnatga oid munosabatlarning yuzaga kelishi
 
 Xodim va ish beruvchi o‘rtasidagi yakka tartibdagi mehnatga oid munosabatlar ushbu Kodeksga muvofiq ular tomonidan tuziladigan mehnat shartnomasi asosida yuzaga keladi.
@@ -205,15 +217,21 @@ shaxsiy mehnatdan foydalanish bilan bog‘liq bo‘lgan va fuqarolik-huquqiy xus
 
 Mehnat shartnomasi tegishli tarzda rasmiylashtirilmagan taqdirda, xodim va ish beruvchi o‘rtasidagi yakka tartibdagi mehnatga oid munosabatlar ish beruvchining yoki uning shunga vakolatli bo‘lgan vakilining ijozati bilan yoki topshirig‘iga ko‘ra xodimga haqiqatda ishlashga ruxsat etilganligi asosida ham yuzaga keladi.
 
+> Izoh (qonun matni emas): Mehnat munosabati mehnat shartnomasi asosida boshlanadi. Eslab qolish: Asos — shartnoma.
+
 ## 27-modda. Lavozimga saylanish yoki tegishli lavozimni egallash uchun tanlovdan o‘tish natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar
 
 Agar lavozimga saylanish xodimdan muayyan mehnat vazifasini bajarishni talab etsa, lavozimga saylanish natijasida mehnat shartnomasi asosidagi yakka tartibdagi mehnatga oid munosabatlar yuzaga keladi.
 
 Agar mehnat to‘g‘risidagi qonunchilikda yoki mehnat haqidagi boshqa huquqiy hujjatlarda yoxud tashkilot ustavida (nizomida) tanlov bo‘yicha egallanishi lozim bo‘lgan lavozimlar ro‘yxati va ushbu lavozimlarga tanlov o‘tkazish tartibi belgilangan bo‘lsa, tegishli lavozimni egallash uchun tanlovdan o‘tish natijasida mehnat shartnomasi asosidagi yakka tartibdagi mehnatga oid munosabatlar yuzaga keladi.
 
+> Izoh (qonun matni emas): Saylangan yoki tanlovdan o‘tgan odam bilan ham mehnat shartnomasi asosida munosabat boshlanadi. Eslab qolish: 27 saylov, 28 tayinlash, 29 yo‘llanma.
+
 ## 28-modda. Lavozimga tayinlash yoki lavozimga tasdiqlash natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar
 
 Yakka tartibdagi mehnatga oid munosabatlar qonunchilikda va mehnat haqidagi boshqa huquqiy hujjatlarda yoki tashkilot ustavida (nizomida) nazarda tutilgan hollarda lavozimga tayinlash yoki lavozimga tasdiqlash natijasida mehnat shartnomasi asosida yuzaga keladi.
+
+> Izoh (qonun matni emas): Qonun yoki ustavda ko‘rsatilgan hollarda munosabat lavozimga tayinlash yoki tasdiqlash bilan boshlanadi. Eslab qolish: 27 saylov, 28 tayinlash, 29 yo‘llanma.
 
 ## 29-modda. Vakolatli davlat organlari tomonidan ishga yuborish munosabati bilan mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar
 
@@ -223,17 +241,25 @@ Davlat grantlari bo‘yicha ta’lim olgan oliy ta’lim tashkilotlarining bitir
 
 Muqobil xizmatga chaqirilgan fuqarolarning yakka tartibdagi mehnatga oid munosabatlari ularni tuman (shahar) mudofaa ishlari bo‘limining muqobil xizmatni o‘tash joyini tayinlash to‘g‘risidagi ko‘rsatmasiga asosan tashkilotlarga yuborilishi natijasida, mehnat shartnomasiga asosan yuzaga keladi.
 
+> Izoh (qonun matni emas): Ehtiyojmand odamlar mehnat organining yo‘llanmasi bilan ishga qabul qilinadi. Eslab qolish: 27 saylov, 28 tayinlash, 29 yo‘llanma.
+
 ## 30-modda. O‘zbekiston Respublikasi hududida mehnat faoliyati huquqiga doir tasdiqnoma mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar
 
 Mehnat faoliyatini amalga oshirish uchun qonuniy ravishda O‘zbekiston Respublikasiga kelgan chet davlatlar fuqarolari va doimiy ravishda boshqa davlatlar hududida yashayotgan fuqaroligi bo‘lmagan shaxslar bilan yakka tartibdagi mehnatga oid munosabatlar vakolatli davlat organi bergan O‘zbekiston Respublikasi hududida mehnat faoliyati huquqiga doir tasdiqnoma olinganidan, shuningdek qonunchilikda nazarda tutilgan boshqa talablar bajarilganidan keyin tuziladigan mehnat shartnomasi asosida yuzaga keladi.
+
+> Izoh (qonun matni emas): Chet ellik ishlashi uchun mehnat faoliyati huquqiga tasdiqnoma kerak. Eslab qolish: Chet ellik — tasdiqnoma.
 
 ## 31-modda. Ota-onadan birining (ota-onaning o‘rnini bosuvchi shaxsning) yozma roziligi mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar
 
 O‘n beshdan **o‘n olti yoshgacha** shaxslar bilan yakka tartibdagi mehnatga oid munosabatlar ularni mazkur yoshga to‘lguniga qadar ishga qabul qilishga ushbu Kodeksga muvofiq yo‘l qo‘yiladigan hollarda ota-onadan birining (ota-onaning o‘rnini bosuvchi shaxsning) dastlabki yozma roziligi mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladi.
 
+> Izoh (qonun matni emas): 15–16 yoshli shaxs ota-onasidan birining yozma roziligi bilan ishlaydi. Eslab qolish: 15 yosh — ota-ona roziligi.
+
 ## 32-modda. Ish beruvchining zimmasiga mehnat shartnomasini tuzish majburiyatini yuklatish to‘g‘risidagi sud qarori qabul qilinishi natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar
 
 Ish beruvchi tomonidan ishga qabul qilish qonunga xilof ravishda rad etilgan shaxslar bilan yakka tartibdagi mehnatga oid munosabatlar ish beruvchining zimmasiga mehnat shartnomasini tuzish majburiyatini yuklatish to‘g‘risidagi sud qarori qabul qilinishi natijasida tuzilgan mehnat shartnomasi asosida yuzaga keladi.
+
+> Izoh (qonun matni emas): Ishga olish noqonuniy rad etilgan bo‘lsa, sud ish beruvchini shartnoma tuzishga majbur qilishi mumkin. Eslab qolish: 32 — sud majbur qildi.
 
 ## 33-modda. Shaxsiy mehnatdan foydalanish bilan bog‘liq bo‘lgan va fuqarolik-huquqiy xususiyatga ega shartnoma asosida yuzaga kelgan munosabatlarni yakka tartibdagi mehnatga oid munosabatlar deb e’tirof etish
 
@@ -241,22 +267,24 @@ Jismoniy shaxs bilan ushbu Kodeks 11-moddasining ikkinchi qismida nazarda tutilg
 
 Shaxsiy mehnatdan foydalanish bilan bog‘liq bo‘lgan va fuqarolik-huquqiy xususiyatga ega shartnoma asosida yuzaga kelgan munosabatlar tugatilgan taqdirda, ushbu munosabatlarni yakka tartibdagi mehnatga oid munosabatlar deb e’tirof etish sud tomonidan amalga oshiriladi. Mazkur shartnoma bo‘yicha ijrochi bo‘lgan jismoniy shaxs ushbu munosabatlarni yakka tartibdagi mehnatga oid munosabatlar deb e’tirof etish uchun yakka tartibdagi mehnat nizolarini ko‘rib chiqish uchun nazarda tutilgan tartibda va muddatlarda sudga murojaat qilishga **haqlidir**.
 
+> Izoh (qonun matni emas): Aslida mehnat munosabati bo‘lgan fuqarolik shartnomasini sud mehnat munosabati deb tan oladi. Eslab qolish: Nomi boshqa, aslida ish.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 19 | Xodim va ish beruvchi yakka tartibdagi mehnatga oid munosabatlarning subyektlari sifatida |  |
-| 20 | Xodimning mehnatga oid layoqati | 20 — kim ishlay oladi |
-| 21 | Xodimning huquqlari |  |
-| 22 | Xodimning majburiyatlari |  |
-| 23 | Ish beruvchining mehnatga oid huquq layoqati va muomala layoqati |  |
-| 24 | Ish beruvchining huquqlari |  |
-| 25 | Ish beruvchining majburiyatlari |  |
-| 26 | Yakka tartibdagi mehnatga oid munosabatlarning yuzaga kelishi |  |
-| 27 | Lavozimga saylanish yoki tegishli lavozimni egallash uchun tanlovdan o‘tish natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar |  |
-| 28 | Lavozimga tayinlash yoki lavozimga tasdiqlash natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar |  |
-| 29 | Vakolatli davlat organlari tomonidan ishga yuborish munosabati bilan mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar |  |
-| 30 | O‘zbekiston Respublikasi hududida mehnat faoliyati huquqiga doir tasdiqnoma mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar |  |
-| 31 | Ota-onadan birining (ota-onaning o‘rnini bosuvchi shaxsning) yozma roziligi mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar |  |
-| 32 | Ish beruvchining zimmasiga mehnat shartnomasini tuzish majburiyatini yuklatish to‘g‘risidagi sud qarori qabul qilinishi natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar |  |
-| 33 | Shaxsiy mehnatdan foydalanish bilan bog‘liq bo‘lgan va fuqarolik-huquqiy xususiyatga ega shartnoma asosida yuzaga kelgan munosabatlarni yakka tartibdagi mehnatga oid munosabatlar deb e’tirof etish |  |
+| 19 | Xodim va ish beruvchi yakka tartibdagi mehnatga oid munosabatlarning subyektlari sifatida | 19 — ikki tomon |
+| 20 | Xodimning mehnatga oid huquq layoqati va muomala layoqati | 20 — kim ishlay oladi: 16 |
+| 21 | Xodimning huquqlari | 21 — huquq, 22 — majburiyat |
+| 22 | Xodimning majburiyatlari | 21 — huquq, 22 — majburiyat |
+| 23 | Ish beruvchining mehnatga oid huquq layoqati va muomala layoqati | 20 — xodim 16 yoshdan, 23 — tashkilot ro‘yxatdan |
+| 24 | Ish beruvchining huquqlari | 24 — huquq, 25 — majburiyat |
+| 25 | Ish beruvchining majburiyatlari | 24 — huquq, 25 — majburiyat |
+| 26 | Yakka tartibdagi mehnatga oid munosabatlarning yuzaga kelishi | Asos — shartnoma |
+| 27 | Lavozimga saylanish yoki tegishli lavozimni egallash uchun tanlovdan o‘tish natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar | 27 saylov, 28 tayinlash, 29 yo‘llanma |
+| 28 | Lavozimga tayinlash yoki lavozimga tasdiqlash natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar | 27 saylov, 28 tayinlash, 29 yo‘llanma |
+| 29 | Vakolatli davlat organlari tomonidan ishga yuborish munosabati bilan mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar | 27 saylov, 28 tayinlash, 29 yo‘llanma |
+| 30 | O‘zbekiston Respublikasi hududida mehnat faoliyati huquqiga doir tasdiqnoma mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar | Chet ellik — tasdiqnoma |
+| 31 | Ota-onadan birining (ota-onaning o‘rnini bosuvchi shaxsning) yozma roziligi mavjud bo‘lganda mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar | 15 yosh — ota-ona roziligi |
+| 32 | Ish beruvchining zimmasiga mehnat shartnomasini tuzish majburiyatini yuklatish to‘g‘risidagi sud qarori qabul qilinishi natijasida mehnat shartnomasi asosida yuzaga keladigan yakka tartibdagi mehnatga oid munosabatlar | 32 — sud majbur qildi |
+| 33 | Shaxsiy mehnatdan foydalanish bilan bog‘liq bo‘lgan va fuqarolik-huquqiy xususiyatga ega shartnoma asosida yuzaga kelgan munosabatlarni yakka tartibdagi mehnatga oid munosabatlar deb e’tirof etish | Nomi boshqa, aslida ish |
