@@ -21,6 +21,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 mansabdor shaxslarga va xizmatchilarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Davlat xizmatini noqonuniy rad etish, muddatini buzish yoki ortiqcha hujjat so‘rash. Eslab qolish: 215⁵ — davlat xizmati.
+
 ## 215⁶-modda. O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi organlarining davlat mulki obyektlari to‘g‘risidagi ma’lumotlarni kiritish haqidagi taqdimnomalarini bajarmaslik
 
 O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi organlarining davlat mulki obyektlari, shu jumladan xorijdagi davlat mulki obyektlari to‘g‘risidagi ma’lumotlarni kiritish haqidagi taqdimnomalarini bajarmaslik yoki ma’lumotlarning to‘liqligini ta’minlamaslik, —
@@ -30,6 +32,8 @@ mansabdor shaxslarga bazaviy hisoblash miqdorining **uch baravaridan besh barava
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Davlat mulki haqidagi ma’lumotni agentlikka bermaslik. Eslab qolish: 215⁶ — davlat mulki ma’lumoti.
 
 ## 215⁷-modda. Davlat hokimiyati va boshqaruvi organlari faoliyatining ochiqligi to‘g‘risidagi qonunchilikni buzish
 
@@ -41,6 +45,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Davlat organi faoliyati ochiqligini ta’minlamaslik. Eslab qolish: 215⁷ — ochiqlik.
+
 ## 215⁸-modda. Davlat mulkini ijaraga berish sohasidagi qonunchilikni buzish
 
 Davlat mulkini belgilangan tartibda ijara shartnomasini tuzmasdan ijaraga berish, ijaraga olingan davlat mulkini qabul qilib olishda, ijara munosabatlarining obyekti hududiga kirishda va undan foydalanishda ijaraga oluvchiga asossiz ravishda to‘sqinlik qilish yoki ijaraga berilayotgan davlat mulkining parametrlari va sonini ijara shartnomasida noto‘g‘ri ko‘rsatgan holda davlat mulkini ijaraga berish, —
@@ -50,6 +56,8 @@ mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan o‘n bara
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Davlat mulkini shartnomasiz ijaraga berish va qoidasini buzish. Eslab qolish: 215⁸ — davlat ijarasi.
 
 ## 215⁹-modda. Ijtimoiy xizmatlar va yordam ko‘rsatish sohasidagi qonunchilikni buzish hamda qonunchilik hujjatlarida belgilangan imtiyozlarni va ijtimoiy kafolatlarni ta’minlamaslik
 
@@ -61,11 +69,15 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 mansabdor shaxslarga va xizmatchilarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Ijtimoiy xizmat ko‘rsatish qonunini va imtiyozlarni buzish. Eslab qolish: 215⁹ — ijtimoiy xizmat.
+
 ## 216-modda. Kimoshdi savdosi yoki tanlovda qatnashish uchun berilgan talabnomalarni yashirish
 
 Davlat aktivlari xususiylashtirilishi munosabati bilan yopiq tender tarzidagi kimoshdi savdosida yoki tanlovda qatnashish uchun berilgan talabnomalarni yashirish, kimoshdi savdosi, tanlov natijalarini yakunlashda talabnomalarni hisobga olmaslik —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Xususiylashtirish savdosi yoki tanloviga berilgan talabnomani yashirish. Eslab qolish: 216 — talabnomani yashirdi.
 
 ## 217-modda. Matbaa va shtempel-gravyorlik korxonalarini ochish hamda ularning faoliyat olib borishi qoidalarini buzish
 
@@ -77,11 +89,15 @@ Matbaa uskunalari, harflar, matritsalar, muhrlar va shtamplarni qo‘lga kiritis
 
 bazaviy hisoblash miqdorining ikkidan bir qismidan **bir baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Matbaa va muhr yasash korxonasi qoidalarini buzish. Eslab qolish: 217 — muhr yasash.
+
 ## 218-modda. Ommaviy axborot vositalari mahsulotlarini qonunga xilof ravishda tayyorlash va tarqatish
 
 Ommaviy axborot vositalarining mahsulotlarini belgilangan tartibda ro‘yxatdan o‘tkazmasdan yoki ularni chiqarishni yoxud nashr etishni to‘xtatish to‘g‘risida qaror qabul qilingandan keyin qonunga xilof ravishda tayyorlash va tarqatish —
 
 bosma yoki boshqa mahsulotlarni musodara qilib, bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Ommaviy axborot mahsulotini ro‘yxatsiz yoki noqonuniy chiqarish, tarqatish. Eslab qolish: 218 — ro‘yxatsiz gazeta.
 
 ## 219-modda. Qimmatbaho metallar va qimmatbaho toshlar to‘g‘risidagi qonunchilikni buzish
 
@@ -89,11 +105,15 @@ Qimmatbaho metallar va qimmatbaho toshlarni yoki tarkibida shunday metall hamda 
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **o‘ttiz baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Qimmatbaho metall va tosh qonunini buzish. Eslab qolish: 219 — oltin, 219¹ — temir-tersak.
+
 ## 219¹-modda. Rangli metallarni, ularning parchalari va rezgi-chiqitlarini, shuningdek qora metall parchalari va rezgi-chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni sotish qoidalarini buzish
 
 Qimmatbaho metallar sirasiga kirmaydigan rangli metallarni, ularning parchalari va rezgi-chiqitlarini, shuningdek qora metall parchalari va rezgi-chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni sotish qoidalarini buzish, —
 
 rangli metallarni, ularning parchalari va rezgi-chiqitlarini, shuningdek qora metall parchalari va rezgi-chiqitlarini musodara qilib, fuqarolarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha**, mansabdor shaxslarga esa — **o‘n besh baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Rangli va qora metall parchalarini yig‘ish, sotish qoidasini buzish. Eslab qolish: 219 — oltin, 219¹ — temir-tersak.
 
 ## 220-modda. Qurolning va uning o‘q-dorilarining muomalada bo‘lishi qoidalarini buzish
 
@@ -121,6 +141,8 @@ Ichki ishlar organlarining tegishli ruxsatnomalari rasmiylashtirilgan fuqaroviy 
 
 tovushsiz o‘q uzish moslamalarini va tunda ko‘rish mo‘ljallagichlarini musodara qilib, bazaviy hisoblash miqdorining **besh baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Ruxsati bor odamning qurolni saqlash, olib yurish, topshirish qoidasini buzishi. Eslab qolish: 220 — ruxsati bor, 220¹ — ruxsatsiz.
+
 ## 220¹-modda. Qurolning qonunga xilof muomalasi
 
 Pnevmatik, signal beruvchi, uloqtirish qurolini, o‘zini o‘zi himoya qilish qurolini ichki ishlar organlarining tegishli ruxsatnomalarisiz realizatsiya qilish, olish, saqlash, olib yurish, tashish, kolleksiyalash, ko‘rgazmaga qo‘yish, ulardan foydalanish, O‘zbekiston Respublikasi hududiga olib kirish yoki O‘zbekiston Respublikasi hududidan olib chiqish, shuningdek O‘zbekiston Respublikasi hududi orqali tranzit olib o‘tish —
@@ -133,26 +155,30 @@ qurolni musodara qilib, fuqarolarga bazaviy hisoblash miqdorining **ellik barava
 
 Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan harakatlarni sodir etgan shaxs, agar u pnevmatik, signal beruvchi, tig‘li sovuq, uloqtirish qurolini va o‘zini o‘zi himoya qilish qurolini o‘z ixtiyori bilan topshirsa, ma’muriy javobgarlikdan ozod qilinadi.
 
+> Izoh (qonun matni emas): Pnevmatik, signal, o‘zini himoya qilish qurolini ruxsatsiz sotish, olish, saqlash. Eslab qolish: 220 — ruxsati bor, 220¹ — ruxsatsiz.
+
 ## 221-modda. Qurolni ro‘yxatdan o‘tkazish (qayta ro‘yxatdan o‘tkazish) qoidalarini yoki uning muomalasi sohasidagi ruxsatnomalarning amal qilish muddatini uzaytirish qoidalarini buzish
 
 Fuqaroviy, xizmat qurolini, mukofot tarzida berilgan, kolleksiyalash, ko‘rgazmaga qo‘yish uchun mo‘ljallangan qurolni va uning o‘q-dorilarini ichki ishlar organlarida ro‘yxatdan o‘tkazish (qayta ro‘yxatdan o‘tkazish) qoidalarini, shuningdek ichki ishlar organlarining qurolni saqlashga va olib yurishga, saqlashga, kolleksiyalashga yoki ko‘rgazmaga qo‘yishga doir ruxsatnomalarining amal qilish muddatlarini uzaytirish qoidalarini buzish, —
 
 bazaviy hisoblash miqdorining **o‘ndan bir qismidan** ikkidan bir qismigacha miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Qurolni ro‘yxatdan o‘tkazish va ruxsatnoma muddati qoidasini buzish. Eslab qolish: 221 — qurol ro‘yxati.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 215⁵ | Davlat xizmatlari ko‘rsatish sohasidagi qonunchilikni buzish |
-| 215⁶ | O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi organlarining davlat mulki obyektlari to‘g‘risidagi ma’lumotlarni kiritish haqidagi taqdimnomalarini bajarmaslik |
-| 215⁷ | Davlat hokimiyati va boshqaruvi organlari faoliyatining ochiqligi to‘g‘risidagi qonunchilikni buzish |
-| 215⁸ | Davlat mulkini ijaraga berish sohasidagi qonunchilikni buzish |
-| 215⁹ | Ijtimoiy xizmatlar va yordam ko‘rsatish sohasidagi qonunchilikni buzish hamda qonunchilik hujjatlarida belgilangan imtiyozlarni va ijtimoiy kafolatlarni ta’minlamaslik |
-| 216 | Kimoshdi savdosi yoki tanlovda qatnashish uchun berilgan talabnomalarni yashirish |
-| 217 | Matbaa va shtempel-gravyorlik korxonalarini ochish hamda ularning faoliyat olib borishi qoidalarini buzish |
-| 218 | Ommaviy axborot vositalari mahsulotlarini qonunga xilof ravishda tayyorlash va tarqatish |
-| 219 | Qimmatbaho metallar va qimmatbaho toshlar to‘g‘risidagi qonunchilikni buzish |
-| 219¹ | Rangli metallarni, ularning parchalari va rezgi-chiqitlarini, shuningdek qora metall parchalari va rezgi-chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni sotish qoidalarini buzish |
-| 220 | Qurolning va uning o‘q-dorilarining muomalada bo‘lishi qoidalarini buzish |
-| 220¹ | Qurolning qonunga xilof muomalasi |
-| 221 | Qurolni ro‘yxatdan o‘tkazish (qayta ro‘yxatdan o‘tkazish) qoidalarini yoki uning muomalasi sohasidagi ruxsatnomalarning amal qilish muddatini uzaytirish qoidalarini buzish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 215⁵ | Davlat xizmatlari ko‘rsatish sohasidagi qonunchilikni buzish | 215⁵ — davlat xizmati |
+| 215⁶ | O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi organlarining davlat mulki obyektlari to‘g‘risidagi ma’lumotlarni kiritish haqidagi taqdimnomalarini bajarmaslik | 215⁶ — davlat mulki ma’lumoti |
+| 215⁷ | Davlat hokimiyati va boshqaruvi organlari faoliyatining ochiqligi to‘g‘risidagi qonunchilikni buzish | 215⁷ — ochiqlik |
+| 215⁸ | Davlat mulkini ijaraga berish sohasidagi qonunchilikni buzish | 215⁸ — davlat ijarasi |
+| 215⁹ | Ijtimoiy xizmatlar va yordam ko‘rsatish sohasidagi qonunchilikni buzish hamda qonunchilik hujjatlarida belgilangan imtiyozlarni va ijtimoiy kafolatlarni ta’minlamaslik | 215⁹ — ijtimoiy xizmat |
+| 216 | Kimoshdi savdosi yoki tanlovda qatnashish uchun berilgan talabnomalarni yashirish | 216 — talabnomani yashirdi |
+| 217 | Matbaa va shtempel-gravyorlik korxonalarini ochish hamda ularning faoliyat olib borishi qoidalarini buzish | 217 — muhr yasash |
+| 218 | Ommaviy axborot vositalari mahsulotlarini qonunga xilof ravishda tayyorlash va tarqatish | 218 — ro‘yxatsiz gazeta |
+| 219 | Qimmatbaho metallar va qimmatbaho toshlar to‘g‘risidagi qonunchilikni buzish | 219 — oltin, 219¹ — temir-tersak |
+| 219¹ | Rangli metallarni, ularning parchalari va rezgi-chiqitlarini, shuningdek qora metall parchalari va rezgi-chiqitlarini tayyorlash, olish, ulardan foydalanish hamda ularni sotish qoidalarini buzish | 219 — oltin, 219¹ — temir-tersak |
+| 220 | Qurolning va uning o‘q-dorilarining muomalada bo‘lishi qoidalarini buzish | 220 — ruxsati bor, 220¹ — ruxsatsiz |
+| 220¹ | Qurolning qonunga xilof muomalasi | 220 — ruxsati bor, 220¹ — ruxsatsiz |
+| 221 | Qurolni ro‘yxatdan o‘tkazish (qayta ro‘yxatdan o‘tkazish) qoidalarini yoki uning muomalasi sohasidagi ruxsatnomalarning amal qilish muddatini uzaytirish qoidalarini buzish | 221 — qurol ro‘yxati |

@@ -15,6 +15,8 @@ III bob. Ma’muriy jazo va majburlov chorasi. Bu mavzuda 12 ta modda bor: 22–
 
 Ma’muriy jazo javobgarlikka tortish chorasi bo‘lib, u ma’muriy huquqbuzarlik sodir etgan shaxsni qonunlarga rioya etish va ularni hurmat qilish ruhida tarbiyalash, shuningdek ana shu huquqbuzarning o‘zi tomonidan ham, boshqa shaxslar tomonidan ham yangi huquqbuzarlik sodir etilishining oldini olish maqsadida qo‘llaniladi.
 
+> Izoh (qonun matni emas): Jazo maqsadi — tarbiyalash va yangi huquqbuzarlikning oldini olish. Eslab qolish: Jazo — tarbiya.
+
 ## 23-modda. Ma’muriy jazoning turlari
 
 Ma’muriy huquqbuzarlik sodir etganlik uchun kuyidagi ma’muriy jazo choralari qo‘llanilishi mumkin:
@@ -37,13 +39,15 @@ Ma’muriy huquqbuzarlik sodir etganlik uchun kuyidagi ma’muriy jazo choralari
 
 Ushbu modda birinchi qismining 1, 3 — 8-bandlarida sanab o‘tilgan ma’muriy jazo choralari faqat O‘zbekiston Respublikasi qonunlari bilan belgilanishi mumkin.
 
-> Izoh (qonun matni emas): 8 ta jazo turi. Eslab qolish: 23 — 8 jazo.
+> Izoh (qonun matni emas): 8 jazo: ogohlantirish, jarima, haqini to‘lab olib qo‘yish, musodara, maxsus huquqdan mahrum qilish, jamoat ishlari, qamoq, chet ellikni chiqarib yuborish. Eslab qolish: 8 ta jazo.
 
 ## 24-modda. Asosiy va qo‘shimcha ma’muriy jazo choralari
 
 Ashyolarni ularning haqini to‘lash sharti bilan olib qo‘yish, musodara qilish va maxsus huquqdan (transport vositasini boshqarish huquqidan) mahrum etish ham asosiy, ham qo‘shimcha ma’muriy jazo tariqasida, ushbu Kodeksning 23-moddasida nazarda tutilgan boshqa ma’muriy jazo choralari esa faqat asosiy jazo tariqasida qo‘llanilishi mumkin.
 
 Bitta ma’muriy huquqbuzarlik uchun yo asosiy yoki ham asosiy, ham qo‘shimcha jazo chorasi qo‘llanilishi mumkin.
+
+> Izoh (qonun matni emas): Olib qo‘yish, musodara va maxsus huquqdan mahrum qilish asosiy ham, qo‘shimcha ham bo‘ladi. Qolganlari faqat asosiy. Eslab qolish: 24 — asosiy va qo‘shimcha.
 
 ## 24¹-modda. Ma’muriy ogohlantirish
 
@@ -55,6 +59,8 @@ Ma’muriy ogohlantirish ushbu Kodeks 125-moddasining birinchi va ikkinchi qisml
 
 Ma’muriy ogohlantirish jazo chorasi ayni bir shaxsga nisbatan **bir yil** davomida **bir martadan** ortiq qo‘llanilishi **mumkin emas**.
 
+> Izoh (qonun matni emas): Ogohlantirish — kelgusida qilmaslik haqida rasmiy ogohlantirish. Bir shaxsga cheklangan tartibda beriladi. Eslab qolish: 24¹ — eng yengili.
+
 ## 25-modda. Jarima
 
 Jarima ma’muriy huquqbuzarlik sodir etishda aybdor shaxsdan davlat hisobiga pul undirishdir.
@@ -65,7 +71,7 @@ Fuqarolarga solinadigan jarimaning eng kam miqdori bazaviy hisoblash miqdorining
 
 Fuqaro va xizmatchilarga solinadigan jarimaning eng ko‘p miqdori bazaviy hisoblash miqdorining **besh baravaridan**, mansabdor shaxslarga esa — **o‘n baravaridan** oshmasligi kerak. Ba’zi huquqbuzarliklar uchun bazaviy hisoblash miqdorining **to‘rt yuz ellik baravarigacha** miqdorda jarima solinishi mumkin.
 
-> Izoh (qonun matni emas): Jarima: fuqaroga 5, mansabdorga 10, ayrim hollarda 450 BHMgacha. Eslab qolish: 5 – 10 – 450.
+> Izoh (qonun matni emas): Jarima — davlatga pul undirish, bazaviy hisoblash miqdorida belgilanadi. Eslab qolish: 25 — BHM bilan.
 
 ## 26-modda. Haqini to‘lash sharti bilan olib qo‘yish
 
@@ -75,7 +81,7 @@ O‘qotar ov qurolini, pnevmatik ov qurolini hamda uning o‘q-dorilarini haqini
 
 Ashyoni haqini to‘lash sharti bilan olib qo‘yish chorasini qo‘llanish tartibi va tortib olinadigan ashyolarning turlari ushbu Kodeks va O‘zbekiston Respublikasining boshqa qonunchilik hujjatlari bilan belgilab qo‘yiladi.
 
-> Izoh (qonun matni emas): Ashyoni haqini to‘lab olib qo‘yish. Eslab qolish: 26 puli qaytadi, 27 qaytmaydi.
+> Izoh (qonun matni emas): Huquqbuzarlik ashyosi olinib, sotiladi va puli egasiga beriladi. Eslab qolish: 26 — puli qaytadi, 27 — qaytmaydi.
 
 ## 27-modda. Musodara qilish
 
@@ -85,7 +91,7 @@ O‘qotar ov qurolini, pnevmatik ov qurolini hamda uning o‘q-dorilarini, boshq
 
 Musodara qilish chorasini qo‘llanish tartibi ushbu Kodeks va O‘zbekiston Respublikasining boshqa qonunchilik hujjatlari bilan belgilab qo‘yiladi.
 
-> Izoh (qonun matni emas): Musodara: haqi to‘lanmaydi. Eslab qolish: 26 puli qaytadi, 27 qaytmaydi.
+> Izoh (qonun matni emas): Musodara — ashyoni haq to‘lamay davlatga o‘tkazish. Odatda huquqbuzarning mulki bo‘lsa. Eslab qolish: 26 — puli qaytadi, 27 — qaytmaydi.
 
 ## 28-modda. Maxsus huquqdan mahrum qilish
 
@@ -95,7 +101,7 @@ Nogironligi sababli transport vositalaridan foydalanadigan shaxslarga nisbatan t
 
 Asosiy tirikchilik manbai ovchilik bo‘lgan shaxslarga nisbatan ov qilish huquqidan mahrum etish chorasi qo‘llanilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Maxsus huquqdan mahrum qilish: 3 yilgacha. Eslab qolish: 28 — haydovchilik guvohnomasi.
+> Izoh (qonun matni emas): Maxsus huquqdan (haydash, ov) mahrum qilish 15 kundan 3 yilgacha, sud tomonidan. Eslab qolish: 28 — prava, 3 yilgacha.
 
 ## 28¹-modda. Haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish
 
@@ -111,13 +117,15 @@ Huquqbuzar jazoni o‘tashdan bo‘yin tovlagan taqdirda, sud haq to‘lanadigan
 
 Jazoni o‘tashdan bo‘yin tovlanilgan vaqt jazoning o‘talgan muddatiga qo‘shib hisoblanmaydi.
 
+> Izoh (qonun matni emas): Haq to‘lanadigan jamoat ishlari 8 soatdan 240 soatgacha, sud tayinlaydi. Eslab qolish: 8 – 240 soat.
+
 ## 29-modda. Ma’muriy qamoqqa olish
 
 Ma’muriy qamoqqa olish **uch sutkadan o‘n besh sutkagacha** muddatga, favqulodda holat tartibi sharoitida esa, jamoat tartibiga tajovuz qilganligi uchun — **o‘ttiz sutkagacha** muddatga qo‘llaniladi. Ma’muriy qamoqqa olish jinoyat ishlari bo‘yicha tuman (shahar) sudi tomonidan, favqulodda holat tartibi sharoitida esa, shuningdek harbiy komendant yoki ichki ishlar organi boshlig‘i tomonidan belgilanadi.
 
 Ma’muriy qamoqqa olish chorasi homilador ayollarga, **uch yoshgacha** bolasi bo‘lgan ayollarga, **o‘n to‘rt yoshgacha** bo‘lgan bolasini yakka o‘zi tarbiyalayotgan shaxslarga, **o‘n sakkiz yoshga** to‘lmagan shaxslarga, birinchi va ikkinchi guruh nogironligi bo‘lgan shaxslarga nisbatan qo‘llanilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Qamoq: 3–15 sutka, favqulodda holatda 30 gacha; homilador, 3 yoshgacha bolali ayol, 18 yoshgacha, I–II guruhga yo‘q. Eslab qolish: 3 – 15 – 30.
+> Izoh (qonun matni emas): Ma’muriy qamoq 3–15 sutka, favqulodda holatda 30 sutkagacha. Homilador, 18 yoshgacha va moddada sanalganlarga qo‘llanmaydi. Eslab qolish: 3 – 15 sutka.
 
 ## 29¹-modda. Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish
 
@@ -127,6 +135,8 @@ Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respubli
 
 O‘zbekiston Respublikasi hududidan ma’muriy tartibda chiqarib yuborish O‘zbekiston Respublikasi fuqarosiga aliment to‘lash bo‘yicha majburiyatlarga ega bo‘lgan chet el fuqarolariga va fuqaroligi bo‘lmagan shaxslarga nisbatan qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Chet ellikni mamlakatdan chiqarib yuborish, 1–3 yil kirish cheklanadi. Sud qo‘llaydi. Eslab qolish: 29¹ — chiqib ketish.
+
 ## 29²-modda. Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar paydo bo‘lishi hamda tarqalishi sharoitida tibbiy yo‘sindagi majburlov chorasini qo‘llash
 
 Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar paydo bo‘lishi hamda tarqalishi sharoitida epidemiyalarga qarshi kurash qoidalarini buzishga oid huquqbuzarlik sodir etgan shaxsga nisbatan tegishli tibbiy asoslar mavjud bo‘lgan taqdirda davlat sanitariya nazorati organlari tomonidan karantinda saqlash yoki davolanish tarzidagi tibbiy yo‘sindagi majburlov chorasi qo‘llanilishi mumkin.
@@ -135,19 +145,21 @@ Tibbiy yo‘sindagi majburlov chorasi **o‘ttiz sutkagacha** bo‘lgan muddatda
 
 Tibbiy yo‘sindagi majburlov chorasining ijrosi davlat sanitariya nazorati, ichki ishlar va O‘zbekiston Respublikasi Milliy gvardiyasi organlari tomonidan ta’minlanadi.
 
+> Izoh (qonun matni emas): Xavfli yuqumli kasallik tarqalganda tibbiy majburlov (joylashtirish) 30 sutkagacha. Eslab qolish: 29² — karantin.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 22 | Ma’muriy jazoning maqsadi |  |
-| 23 | 8 ta jazo turi | 23 — 8 jazo |
-| 24 | Asosiy va qo‘shimcha ma’muriy jazo choralari |  |
-| 24¹ | Ma’muriy ogohlantirish |  |
-| 25 | Jarima: fuqaroga 5, mansabdorga 10, ayrim hollarda 450 BHMgacha | 5 – 10 – 450 |
-| 26 | Ashyoni haqini to‘lab olib qo‘yish | 26 puli qaytadi, 27 qaytmaydi |
-| 27 | Musodara: haqi to‘lanmaydi | 26 puli qaytadi, 27 qaytmaydi |
-| 28 | Maxsus huquqdan mahrum qilish: 3 yilgacha | 28 — haydovchilik guvohnomasi |
-| 28¹ | Haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish |  |
-| 29 | Qamoq: 3–15 sutka, favqulodda holatda 30 gacha; homilador, 3 yoshgacha bolali ayol, 18 yoshgacha, I–II guruhga yo‘q | 3 – 15 – 30 |
-| 29¹ | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish |  |
-| 29² | Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar paydo bo‘lishi hamda tarqalishi sharoitida tibbiy yo‘sindagi majburlov chorasini qo‘llash |  |
+| 22 | Ma’muriy jazoning maqsadi | Jazo — tarbiya |
+| 23 | Ma’muriy jazoning turlari | 8 ta jazo |
+| 24 | Asosiy va qo‘shimcha ma’muriy jazo choralari | 24 — asosiy va qo‘shimcha |
+| 24¹ | Ma’muriy ogohlantirish | 24¹ — eng yengili |
+| 25 | Jarima | 25 — BHM bilan |
+| 26 | Haqini to‘lash sharti bilan olib qo‘yish | 26 — puli qaytadi, 27 — qaytmaydi |
+| 27 | Musodara qilish | 26 — puli qaytadi, 27 — qaytmaydi |
+| 28 | Maxsus huquqdan mahrum qilish | 28 — prava, 3 yilgacha |
+| 28¹ | Haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish | 8 – 240 soat |
+| 29 | Ma’muriy qamoqqa olish | 3 – 15 sutka |
+| 29¹ | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish | 29¹ — chiqib ketish |
+| 29² | Karantinli va inson uchun xavfli bo‘lgan boshqa yuqumli kasalliklar paydo bo‘lishi hamda tarqalishi sharoitida tibbiy yo‘sindagi majburlov chorasini qo‘llash | 29² — karantin |

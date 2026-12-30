@@ -17,11 +17,15 @@ Nazorat qiluvchi, huquqni muhofaza qiluvchi hamda boshqa davlat organining va da
 
 bazaviy hisoblash miqdorining **qirq baravaridan sakson baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Mansabdorning xususiy mulk huquqini buzishi. Eslab qolish: 241¹–241¹⁰ — tadbirkorni himoya qiladi.
+
 ## 241²-modda. Tadbirkorlik subyektlarining faoliyatini tekshirish va moliya-xo‘jalik faoliyatini taftish qilish tartibini buzish
 
 Tadbirkorlik subyektlarining faoliyatini tekshirishning va moliya-xo‘jalik faoliyatini taftish qilishning belgilangan tartibini buzish, xuddi shuningdek tadbirkorlik subyektlari faoliyatini qonunga xilof ravishda tekshirish tashabbusi bilan chiqish va (yoki) o‘tkazish, —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **qirq baravaridan sakson baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Tadbirkorni noqonuniy tekshirish. Eslab qolish: 241² — noqonuniy tekshiruv.
 
 ## 241³-modda. Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish
 
@@ -29,11 +33,15 @@ Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvar
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **qirq baravaridan sakson baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Tadbirkor faoliyati yoki bank hisobini noqonuniy to‘xtatish. Eslab qolish: 241³ — hisobni to‘xtatdi.
+
 ## 241⁴-modda. Tadbirkorlik subyektlarini homiylikka va boshqa tadbirlarga majburiy jalb etish
 
 Nazorat qiluvchi, huquqni muhofaza qiluvchi hamda boshqa davlat organining va davlat tashkilotining mansabdor shaxsi yoki xizmatchisi tomonidan tadbirkorlik subyektlarini pul mablag‘lari hamda boshqa moddiy qimmatliklarni ajratish bilan bog‘liq homiylikka va boshqa tadbirlarga majburiy jalb etish, —
 
 bazaviy hisoblash miqdorining **yigirma baravaridan qirq baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Tadbirkorni homiylikka va tadbirlarga majburlash. Eslab qolish: 241⁴ — majburiy homiylik.
 
 ## 241⁵-modda. Litsenziyalash to‘g‘risidagi qonunchilikni va ruxsat berish tartib-taomillari to‘g‘risidagi qonunchilikni buzish
 
@@ -41,11 +49,15 @@ Litsenziya va ruxsat etish xususiyatiga ega boshqa hujjatlarni berishning belgil
 
 mansabdor shaxslar va xizmatchilarga bazaviy hisoblash miqdorining **yigirma baravaridan qirq baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Litsenziya va ruxsat berish tartibi va muddatini mansabdor buzishi. Eslab qolish: 241⁵ — litsenziya bermadi.
+
 ## 241⁶-modda. Imtiyozlar va preferensiyalarni qo‘llashni g‘ayriqonuniy ravishda rad etish, qo‘llamaslik yoki qo‘llashga to‘sqinlik qilish
 
 Tadbirkorlik subyektlariga berilgan imtiyozlar va preferensiyalarni qo‘llashni g‘ayriqonuniy ravishda rad etish, qo‘llamaslik yoki qo‘llashga to‘sqinlik qilish, —
 
 mansabdor shaxslar va xizmatchilarga bazaviy hisoblash miqdorining **yigirma baravaridan qirq baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Tadbirkorga berilgan imtiyozni noqonuniy rad etish. Eslab qolish: 241⁶ — imtiyozni bermadi.
 
 ## 241⁷-modda. Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish
 
@@ -53,17 +65,23 @@ Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga ish haqi, pensiyalar
 
 bazaviy hisoblash miqdorining **yigirma baravaridan qirq baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Tashkilotlarga pul berishni asossiz kechiktirish. Eslab qolish: 241⁷ — pulni ushladi.
+
 ## 241⁸-modda. Tadbirkorlik subyektlarining hisobvaraqlarida pul mablag‘lari mavjudligi to‘g‘risidagi axborotni qonunga xilof ravishda talab qilib olish
 
 Qonunchilikda nazarda tutilmagan hollarda tadbirkorlik subyektlarining hisobvaraqlarida pul mablag‘lari mavjudligi to‘g‘risidagi axborotni talab qilib olish, —
 
 mansabdor shaxslar va xizmatchilarga bazaviy hisoblash miqdorining **qirq baravaridan sakson baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Tadbirkor hisobidagi pul haqidagi axborotni noqonuniy talab qilish. Eslab qolish: 241⁸ — hisobingda qancha.
+
 ## 241⁹-modda. Pul mablag‘larini qonunga xilof ravishda o‘tkazish yoki olib qo‘yish yoxud ularni o‘z vaqtida qaytarmaslik
 
 Tadbirkorlik subyektlarining bank hisobvaraqlaridan pul mablag‘larini ularning roziligisiz qonunga xilof ravishda o‘tkazish yoki olib qo‘yish yoxud ortiqcha undirilgan pul mablag‘larini o‘z vaqtida qaytarmaslik, oz miqdorda talon-toroj qilish alomatlari mavjud bo‘lmagan taqdirda, —
 
 bazaviy hisoblash miqdorining **yigirma baravaridan qirq baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Tadbirkor pulini roziliksiz o‘tkazish, olib qo‘yish yoki qaytarmaslik. Eslab qolish: 241⁹ — pulini oldi.
 
 ## 241¹⁰-modda. Tadbirkorlik subyektlaridan qonunchilikni buzgan holda hujjatlar talab qilib olish
 
@@ -75,17 +93,19 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 mansabdor shaxslar va xizmatchilarga bazaviy hisoblash miqdorining **qirq baravaridan oltmish baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Tadbirkordan qonunda yo‘q hujjatni talab qilish. Eslab qolish: 241¹⁰ — ortiqcha hujjat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 241¹ | Xususiy mulk huquqini buzish |
-| 241² | Tadbirkorlik subyektlarining faoliyatini tekshirish va moliya-xo‘jalik faoliyatini taftish qilish tartibini buzish |
-| 241³ | Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish |
-| 241⁴ | Tadbirkorlik subyektlarini homiylikka va boshqa tadbirlarga majburiy jalb etish |
-| 241⁵ | Litsenziyalash to‘g‘risidagi qonunchilikni va ruxsat berish tartib-taomillari to‘g‘risidagi qonunchilikni buzish |
-| 241⁶ | Imtiyozlar va preferensiyalarni qo‘llashni g‘ayriqonuniy ravishda rad etish, qo‘llamaslik yoki qo‘llashga to‘sqinlik qilish |
-| 241⁷ | Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish |
-| 241⁸ | Tadbirkorlik subyektlarining hisobvaraqlarida pul mablag‘lari mavjudligi to‘g‘risidagi axborotni qonunga xilof ravishda talab qilib olish |
-| 241⁹ | Pul mablag‘larini qonunga xilof ravishda o‘tkazish yoki olib qo‘yish yoxud ularni o‘z vaqtida qaytarmaslik |
-| 241¹⁰ | Tadbirkorlik subyektlaridan qonunchilikni buzgan holda hujjatlar talab qilib olish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 241¹ | Xususiy mulk huquqini buzish | 241¹–241¹⁰ — tadbirkorni himoya qiladi |
+| 241² | Tadbirkorlik subyektlarining faoliyatini tekshirish va moliya-xo‘jalik faoliyatini taftish qilish tartibini buzish | 241² — noqonuniy tekshiruv |
+| 241³ | Tadbirkorlik subyektlarining faoliyatini va (yoki) ularning banklardagi hisobvaraqlari bo‘yicha operatsiyalarni qonunga xilof ravishda to‘xtatib turish | 241³ — hisobni to‘xtatdi |
+| 241⁴ | Tadbirkorlik subyektlarini homiylikka va boshqa tadbirlarga majburiy jalb etish | 241⁴ — majburiy homiylik |
+| 241⁵ | Litsenziyalash to‘g‘risidagi qonunchilikni va ruxsat berish tartib-taomillari to‘g‘risidagi qonunchilikni buzish | 241⁵ — litsenziya bermadi |
+| 241⁶ | Imtiyozlar va preferensiyalarni qo‘llashni g‘ayriqonuniy ravishda rad etish, qo‘llamaslik yoki qo‘llashga to‘sqinlik qilish | 241⁶ — imtiyozni bermadi |
+| 241⁷ | Xo‘jalik yurituvchi subyektlarga va boshqa tashkilotlarga pul mablag‘lari berishni asossiz ravishda kechiktirish | 241⁷ — pulni ushladi |
+| 241⁸ | Tadbirkorlik subyektlarining hisobvaraqlarida pul mablag‘lari mavjudligi to‘g‘risidagi axborotni qonunga xilof ravishda talab qilib olish | 241⁸ — hisobingda qancha |
+| 241⁹ | Pul mablag‘larini qonunga xilof ravishda o‘tkazish yoki olib qo‘yish yoxud ularni o‘z vaqtida qaytarmaslik | 241⁹ — pulini oldi |
+| 241¹⁰ | Tadbirkorlik subyektlaridan qonunchilikni buzgan holda hujjatlar talab qilib olish | 241¹⁰ — ortiqcha hujjat |

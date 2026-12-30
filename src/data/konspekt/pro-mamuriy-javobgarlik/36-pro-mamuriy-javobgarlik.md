@@ -65,11 +65,15 @@ Shaxs ushbu moddada nazarda tutilgan huquqbuzarliklar uchun quyidagi hollarda ma
 
 Shaxs ushbu moddada nazarda tutilgan huquqbuzarliklar uchun qonunchilikda belgilangan boshqa hollarda ham javobgarlikdan ozod etilishi mumkin.
 
+> Izoh (qonun matni emas): Pasport yoki ID-kartasiz yoxud muddati o‘tgani bilan yashash. Eslab qolish: 223 — muddati o‘tgan pasport.
+
 ## 223¹-modda. Pasportdan yoki identifikatsiyalovchi ID-kartadan g‘ayriqonuniy ravishda foydalanish
 
 Shaxslar tomonidan yo‘qolganligi to‘g‘risida ariza berilgan o‘z pasportlaridan yoki identifikatsiyalovchi ID-kartalaridan, shuningdek boshqa shaxslarga tegishli bo‘lgan pasportlardan yoki identifikatsiyalovchi ID-kartalardan g‘arazli maqsadlarda foydalanish, —
 
 bazaviy hisoblash miqdorining **o‘n baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Yo‘qolgan deb ariza berilgan yoki begona pasportdan foydalanish. Eslab qolish: 223¹ — begona pasport.
 
 ## 223³-modda. Pasportni yoki identifikatsiyalovchi ID-kartani garovga olish yoxud pasportni yoki identifikatsiyalovchi ID-kartani qonunga xilof ravishda olib qo‘yish
 
@@ -81,6 +85,8 @@ Pasportni yoki identifikatsiyalovchi ID-kartani shaxslardan qonunga xilof ravish
 
 bazaviy hisoblash miqdorining **o‘n baravari** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Pasport yoki ID-kartani garovga olish yoki noqonuniy olib qo‘yish. Eslab qolish: 223³ — pasport garov emas.
+
 ## 224-modda. Chegara zonasiga, shuningdek fuqarolarning kirishi va bo‘lishiga vaqtincha cheklov belgilangan joylarga kirish hamda ularda yashash qoidalarini buzish
 
 Chegara zonasiga, shuningdek fuqarolarning kirishi va bo‘lishiga vaqtincha cheklov belgilangan joylarga kirish hamda ularda yashash qoidalarini buzish —
@@ -90,6 +96,8 @@ bazaviy hisoblash miqdorining **bir baravaridan uch baravarigacha** miqdorda jar
 Chegara zonasiga, shuningdek fuqarolarning kirishi va bo‘lishiga vaqtincha cheklov belgilangan joylarga kirishga hamda ularda yashashga oid qoidalarni buzgan fuqarolarning bunday joylarda yashashiga yo‘l qo‘yish —
 
 fuqarolarga bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha**, mansabdor shaxslarga esa — **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Chegara zonasiga kirish va yashash qoidasini buzish. Eslab qolish: 224 zona, 224¹ o‘tkazish punkti, 224² devor.
 
 ## 224¹-modda. O‘zbekiston Respublikasining Davlat chegarasi orqali o‘tkazish punktlaridagi rejimni buzish
 
@@ -105,6 +113,8 @@ Chet el fuqarosi yoki fuqaroligi bo‘lmagan shaxs O‘zbekiston Respublikasinin
 
 Chet el fuqarosi yoki fuqaroligi bo‘lmagan shaxs O‘zbekiston Respublikasining Davlat chegarasi orqali o‘tkazish punktlaridagi rejimni buzishni ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takroran sodir etib, ushbu moddaning ikkinchi qismida belgilangan jarimani to‘lamagan taqdirda, keyinchalik O‘zbekiston Respublikasiga kirish huquqi **uch yil** muddatga cheklangan holda O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuboriladi.
 
+> Izoh (qonun matni emas): Chegara o‘tkazish punkti rejimini buzish. Eslab qolish: 224 zona, 224¹ o‘tkazish punkti, 224² devor.
+
 ## 224²-modda. O‘zbekiston Respublikasining Davlat chegarasida barpo etilgan muhandislik-texnika inshootlarini va to‘siqlarni, shuningdek qo‘riqlashning texnik vositalarini yo‘q qilish yoki ularga shikast yetkazish
 
 O‘zbekiston Respublikasining Davlat chegarasida barpo etilgan muhandislik-texnika inshootlarini va to‘siqlarni, shuningdek O‘zbekiston Respublikasining Davlat chegarasini qo‘riqlash va himoya qilish uchun qo‘llaniladigan qo‘riqlashning texnik vositalarini yo‘q qilish yoki ularga shikast yetkazish
@@ -114,6 +124,8 @@ huquqbuzarlik sodir etish qurolini musodara qilib, fuqarolarga bazaviy hisoblash
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 huquqbuzarlik sodir etish qurolini musodara qilib, fuqarolarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha**, mansabdor shaxslarga esa — **o‘n baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Chegara inshooti, to‘sig‘i va belgilarini buzish. Eslab qolish: 224 zona, 224¹ o‘tkazish punkti, 224² devor.
 
 ## 225-modda. O‘zbekiston Respublikasida bo‘lish qoidalarini buzish
 
@@ -143,11 +155,15 @@ Chet el fuqarosi va fuqaroligi bo‘lmagan shaxs O‘zbekiston Respublikasida bo
 
 Chet el fuqarosi va fuqaroligi bo‘lmagan shaxs O‘zbekiston Respublikasida bo‘lish qoidalarini buzishni ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etgan taqdirda, ular keyinchalik O‘zbekiston Respublikasiga kirish huquqi **uch yil** muddatga cheklangan holda O‘zbekiston Respublikasi hududidan chiqarib yuboriladi.
 
+> Izoh (qonun matni emas): Chet ellikning O‘zbekistonda bo‘lish qoidasini buzishi, masalan, hujjatsiz yoki ro‘yxatsiz yashash. Eslab qolish: 225 — viza muddati.
+
 ## 225¹-modda. Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi sud qarorini bajarmaslik
 
 Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar tomonidan ularga nisbatan O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risida qabul qilingan sud qarorlarini bajarmaslik —
 
 bazaviy hisoblash miqdorining **yetmish besh baravaridan yuz baravarigacha** miqdorda jarima solishga yoxud **o‘n besh sutkagacha** muddatga ma’muriy qamoqqa olishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Chiqarib yuborish haqidagi sud qarorini chet ellikning bajarmasligi. Eslab qolish: 225¹ — ketmadi.
 
 ## 226-modda. Chet elga chiqish uchun hujjatlarni rasmiylashtirish tartibini buzish
 
@@ -159,11 +175,15 @@ Belgilangan tartibni buzgan holda chet elga chiqish uchun hujjatlarni rasmiylash
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **yetti baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Chet elga chiqish hujjatini rasmiylashtirish tartibini buzish. Eslab qolish: 226 — chet elga chiqish hujjati.
+
 ## 227-modda. Bojxona nazorati zonasi rejimining buzilishi
 
 Bojxona organining ruxsatisiz bojxona nazorati zonasi chegarasi orqali va uning doirasida tovarlar, transport vositalari va shaxslarni olib o‘tish yoki bojxona nazorati zonasi rejimini buzuvchi boshqa xatti-harakatlar sodir etish, —
 
 fuqarolarga bazaviy hisoblash miqdorining **bir baravaridan uch baravarigacha**, mansabdor shaxslarga esa — **uch baravaridan besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi;
+
+> Izoh (qonun matni emas): Bojxona nazorati zonasi rejimini ruxsatsiz buzish. Eslab qolish: 227 va 227¹–227²⁷ — bojxona.
 
 ## 227¹-modda. Bojxona chegarasini kesib o‘tganlik to‘g‘risida yoki tovarlar va transport vositalarini O‘zbekiston Respublikasi bojxona hududidan tashqariga olib chiqish maqsadi to‘g‘risida bojxona organiga xabar berish tartibini buzish
 
@@ -175,6 +195,8 @@ Tovarlar va transport vositalarini O‘zbekiston Respublikasining bojxona hududi
 
 fuqarolarga bazaviy hisoblash miqdorining **ikki baravaridan besh baravarigacha**, mansabdor shaxslarga esa — **uch baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Chegaradan o‘tgani yoki olib chiqish niyatini bojxonaga xabar qilmaslik. Eslab qolish: 227¹ — xabar qilmadi.
+
 ## 227²-modda. Falokat yuz bergan yoki yengib bo‘lmas kuch ta’sir etgan holda chora ko‘rmaslik
 
 Falokat yuz bergan yoki yengib bo‘lmas kuch ta’sir etgan taqdirda O‘zbekiston Respublikasi Bojxona kodeksining 224-moddasida nazarda tutilgan chora-tadbirlarni ko‘rmaslik, —
@@ -184,6 +206,8 @@ fuqarolarga bazaviy hisoblash miqdorining **ikki baravaridan besh baravarigacha*
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 fuqarolarga bazaviy hisoblash miqdorining **besh baravaridan yetti baravarigacha**, mansabdor shaxslarga esa — **yetti baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Avariya yoki yengib bo‘lmas kuchda tovarni saqlash chorasini ko‘rmaslik. Eslab qolish: 227² — avariyada chora.
 
 ## 227⁴-modda. Tovarlar, transport vositalari va ularning hujjatlarini bojxona organining ruxsatisiz berish, ularni yo‘qotish yoki yetkazib bermaslik
 
@@ -203,20 +227,22 @@ Ushbu moddaning uchinchi qismida nazarda tutilgan huquqbuzarlikni ma’muriy jaz
 
 fuqarolarga bazaviy hisoblash miqdorining **yetti baravaridan o‘n baravarigacha**, mansabdor shaxslarga esa — **o‘n baravaridan yigirma baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Bojxona nazoratidagi tovar yoki hujjatni ruxsatsiz berish, yo‘qotish. Eslab qolish: 227⁴ — yo‘qotdi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 223 | Pasport tizimi qoidalarini buzish |
-| 223¹ | Pasportdan yoki identifikatsiyalovchi ID-kartadan g‘ayriqonuniy ravishda foydalanish |
-| 223³ | Pasportni yoki identifikatsiyalovchi ID-kartani garovga olish yoxud pasportni yoki identifikatsiyalovchi ID-kartani qonunga xilof ravishda olib qo‘yish |
-| 224 | Chegara zonasiga, shuningdek fuqarolarning kirishi va bo‘lishiga vaqtincha cheklov belgilangan joylarga kirish hamda ularda yashash qoidalarini buzish |
-| 224¹ | O‘zbekiston Respublikasining Davlat chegarasi orqali o‘tkazish punktlaridagi rejimni buzish |
-| 224² | O‘zbekiston Respublikasining Davlat chegarasida barpo etilgan muhandislik-texnika inshootlarini va to‘siqlarni, shuningdek qo‘riqlashning texnik vositalarini yo‘q qilish yoki ularga shikast yetkazish |
-| 225 | O‘zbekiston Respublikasida bo‘lish qoidalarini buzish |
-| 225¹ | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi sud qarorini bajarmaslik |
-| 226 | Chet elga chiqish uchun hujjatlarni rasmiylashtirish tartibini buzish |
-| 227 | Bojxona nazorati zonasi rejimining buzilishi |
-| 227¹ | Bojxona chegarasini kesib o‘tganlik to‘g‘risida yoki tovarlar va transport vositalarini O‘zbekiston Respublikasi bojxona hududidan tashqariga olib chiqish maqsadi to‘g‘risida bojxona organiga xabar berish tartibini buzish |
-| 227² | Falokat yuz bergan yoki yengib bo‘lmas kuch ta’sir etgan holda chora ko‘rmaslik |
-| 227⁴ | Tovarlar, transport vositalari va ularning hujjatlarini bojxona organining ruxsatisiz berish, ularni yo‘qotish yoki yetkazib bermaslik |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 223 | Pasport tizimi qoidalarini buzish | 223 — muddati o‘tgan pasport |
+| 223¹ | Pasportdan yoki identifikatsiyalovchi ID-kartadan g‘ayriqonuniy ravishda foydalanish | 223¹ — begona pasport |
+| 223³ | Pasportni yoki identifikatsiyalovchi ID-kartani garovga olish yoxud pasportni yoki identifikatsiyalovchi ID-kartani qonunga xilof ravishda olib qo‘yish | 223³ — pasport garov emas |
+| 224 | Chegara zonasiga, shuningdek fuqarolarning kirishi va bo‘lishiga vaqtincha cheklov belgilangan joylarga kirish hamda ularda yashash qoidalarini buzish | 224 zona, 224¹ o‘tkazish punkti, 224² devor |
+| 224¹ | O‘zbekiston Respublikasining Davlat chegarasi orqali o‘tkazish punktlaridagi rejimni buzish | 224 zona, 224¹ o‘tkazish punkti, 224² devor |
+| 224² | O‘zbekiston Respublikasining Davlat chegarasida barpo etilgan muhandislik-texnika inshootlarini va to‘siqlarni, shuningdek qo‘riqlashning texnik vositalarini yo‘q qilish yoki ularga shikast yetkazish | 224 zona, 224¹ o‘tkazish punkti, 224² devor |
+| 225 | O‘zbekiston Respublikasida bo‘lish qoidalarini buzish | 225 — viza muddati |
+| 225¹ | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi sud qarorini bajarmaslik | 225¹ — ketmadi |
+| 226 | Chet elga chiqish uchun hujjatlarni rasmiylashtirish tartibini buzish | 226 — chet elga chiqish hujjati |
+| 227 | Bojxona nazorati zonasi rejimining buzilishi | 227 va 227¹–227²⁷ — bojxona |
+| 227¹ | Bojxona chegarasini kesib o‘tganlik to‘g‘risida yoki tovarlar va transport vositalarini O‘zbekiston Respublikasi bojxona hududidan tashqariga olib chiqish maqsadi to‘g‘risida bojxona organiga xabar berish tartibini buzish | 227¹ — xabar qilmadi |
+| 227² | Falokat yuz bergan yoki yengib bo‘lmas kuch ta’sir etgan holda chora ko‘rmaslik | 227² — avariyada chora |
+| 227⁴ | Tovarlar, transport vositalari va ularning hujjatlarini bojxona organining ruxsatisiz berish, ularni yo‘qotish yoki yetkazib bermaslik | 227⁴ — yo‘qotdi |

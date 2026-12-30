@@ -17,25 +17,25 @@ Ma’muriy huquqbuzarlik deganda qonunchilikka binoan ma’muriy javobgarlikka t
 
 Ushbu Kodeksda nazarda tutilgan huquqbuzarlik uchun ma’muriy javobgarlik, basharti bu huquqbuzarlik o‘z xususiyatiga ko‘ra jinoiy javobgarlikka tortishga sabab bo‘lmagan taqdirda, amalga oshiriladi.
 
-> Izoh (qonun matni emas): Ma’muriy huquqbuzarlik ta’rifi. Eslab qolish: 10 — ta’rif.
+> Izoh (qonun matni emas): Ma’muriy huquqbuzarlik — shaxs, mulk, tartib yoki tabiatga tajovuz qiladigan g‘ayrihuquqiy, aybli harakat yoki harakatsizlik. Eslab qolish: G‘ayrihuquqiy + aybli + jazosi bor.
 
 ## 11-modda. Ma’muriy huquqbuzarlikni qasddan sodir etish
 
 Basharti ma’muriy huquqbuzarlik sodir etgan shaxs o‘z harakati yoki harakatsizligi g‘ayrihuquqiy ekanligini bilgan bo‘lsa, uning zararli oqibatlariga ko‘zi yetgan, yuz berishini istagan bo‘lsa yoki bu oqibatlarning kelib chiqishiga ongli ravishda yo‘l qo‘ygan bo‘lsa, bunday ma’muriy huquqbuzarlik qasddan sodir etilgan **deb hisoblanadi**.
 
-> Izoh (qonun matni emas): Qasddan sodir etish. Eslab qolish: 11 qasd, 12 ehtiyotsizlik.
+> Izoh (qonun matni emas): Qasd: odam qilgani g‘ayrihuquqiyligini biladi, oqibatini xohlaydi yoki unga ongli yo‘l qo‘yadi. Eslab qolish: 11 — bila turib, 12 — bilmay.
 
 ## 12-modda. Ma’muriy huquqbuzarlikni ehtiyotsizlik orqasida sodir etish
 
 Basharti ma’muriy huquqbuzarlik sodir etgan shaxs o‘z harakati yoki harakatsizligi zararli oqibatlarga olib kelishi mumkinligini oldindan ko‘ra bilgan bo‘lsa ham, lekin kaltabinlik bilan ularning oldini olish mumkin deb o‘ylagan bo‘lsa, yoxud bunday oqibatlarning kelib chiqishi mumkinligini oldindan ko‘rishi lozim va mumkin bo‘lgani holda oldindan ko‘ra bilmagan bo‘lsa, bunday ma’muriy huquqbuzarlik ehtiyotsizlik orqasida sodir etilgan **deb hisoblanadi**.
 
-> Izoh (qonun matni emas): Ehtiyotsizlikdan sodir etish. Eslab qolish: 11 qasd, 12 ehtiyotsizlik.
+> Izoh (qonun matni emas): Ehtiyotsizlik: oqibatni ko‘rib, yengiltaklik bilan umid qiladi yoki ko‘ra bilishi kerak bo‘laturib ko‘rmaydi. Eslab qolish: 11 — bila turib, 12 — bilmay.
 
 ## 13-modda. Ma’muriy javobgarlikka tortilish yoshi
 
 Ma’muriy huquqbuzarlik sodir etgan paytda **o‘n olti yoshga** to‘lgan shaxslar, agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy javobgarlikka tortiladi.
 
-> Izoh (qonun matni emas): Javobgarlik yoshi — 16. Eslab qolish: 13 → 16.
+> Izoh (qonun matni emas): Ma’muriy javobgarlik 16 yoshdan, Kodeksda boshqacha yozilmagan bo‘lsa. Eslab qolish: 13 — 16 yosh.
 
 ## 14-modda. Voyaga yetmaganlarning ma’muriy huquqbuzarlik uchun javobgarligi
 
@@ -43,7 +43,7 @@ Ma’muriy huquqbuzarlik sodir etgan **o‘n olti yoshdan o‘n sakkiz yoshgacha
 
 Ana shu shaxslar mazkur Kodeksning 61, 116¹, 116², 116³, 125, 125¹, 126, 127, 128, 128¹, 128², 128³, 128⁴, 128⁵, 128⁶, 129, 130, 131, 132, 133, 134, 135, 135¹, 136, 138, 183, 185, 185¹, 185², 185³, 194, 194¹, 196¹, 206¹, 209¹, 218, 220, 221-moddalarida nazarda tutilgan ma’muriy huquqbuzarliklarni sodir etgan taqdirda, ular umumiy asoslarda ma’muriy javobgarlikka tortiladi. Sodir etilgan huquqbuzarlikning xususiyatini va huquqbuzarning shaxsini hisobga olgan holda mazkur shaxslarga nisbatan (bundan ushbu Kodeksning 194, 194¹ va 196¹-moddalarida nazarda tutilgan huquqbuzarliklarni sodir etgan shaxslar mustasno) ishlar bolalar masalalari bo‘yicha tuman (shahar) komissiyalari ixtiyoriga berilishi mumkin, ushbu Kodeksning 61, 206¹-moddalarida nazarda tutilgan huquqbuzarliklarni sodir etgan shaxslarning ishlari esa shu komissiyalarga berilishi lozim.
 
-> Izoh (qonun matni emas): 16–18 yosh: umumiy qoida — bolalar komissiyasi, ro‘yxatdagi moddalar bo‘yicha umumiy javobgarlik. Eslab qolish: 14 — avval komissiya.
+> Izoh (qonun matni emas): 16–18 yoshga odatda bolalar komissiyasi choralari qo‘llanadi. Moddada sanab o‘tilgan huquqbuzarliklarda (masalan, yo‘l harakati, mayda bezorilik) umumiy javobgarlik. Eslab qolish: 14 — 16–18: komissiya.
 
 ## 15-modda. Mansabdor shaxslarning ma’muriy javobgarligi
 
@@ -53,11 +53,15 @@ Doimiy, vaqtincha yoki maxsus vakolat bo‘yicha tayinlanadigan yoki saylanadiga
 
 Davlatning biron-bir hokimiyat organi nomidan ish ko‘rib, muayyan vazifalarni doimiy yoki vaqtincha amalga oshiruvchi va o‘z vakolatlari doirasida ko‘pchilik yoxud barcha fuqaro yoki mansabdor shaxslar uchun majburiy bo‘lgan harakatlarni sodir etish yoki farmoyishlar berish **huquqiga ega** bo‘lgan shaxs hokimiyat vakili deb e’tirof etiladi.
 
+> Izoh (qonun matni emas): Mansabdor shaxs xizmat vazifasiga kiradigan qoidalarni buzgani uchun javob beradi. Eslab qolish: 15 — mansabdor.
+
 ## 16-modda. Harbiy xizmatchilar va intizom ustavlari tatbiq etiladigan boshqa shaxslarning ma’muriy javobgarligi
 
 Harbiy xizmatchilar va yig‘inga chaqirilgan harbiy xizmatga majburlar, shuningdek ichki ishlar organlarining hamda O‘zbekiston Respublikasi Milliy gvardiyasining oddiy askarlar va boshliqlar tarkibiga mansub shaxslar ma’muriy huquqbuzarlik uchun intizom ustavlariga muvofiq javobgar bo‘ladilar. Mazkur shaxslar ijro hujjatini ijro etmaganligi, sud hujjatlari va boshqa organlar hujjatlarini ijro etish to‘g‘risidagi qonunchilikni, davlat xizmatlari ko‘rsatish sohasidagi qonunchilikni, yo‘l harakati, ov qilish, baliq tutish va baliq zaxiralarini saqlash, bojxona qoidalarini buzganligi uchun umumiy asoslarda ma’muriy javobgar bo‘ladi. Yuqorida ko‘rsatilgan shaxslarga nisbatan ma’muriy qamoqqa olish choralari qo‘llanilishi **mumkin emas**. Muddatli harbiy xizmat harbiy xizmatchilariga jarima solinishi **mumkin emas**.
 
 Ushbu moddaning birinchi qismida ko‘rsatilgan shaxslar jumlasiga kirmaydigan, intizom ustavlari yoki intizom to‘g‘risidagi maxsus qoidalar tatbiq etiladigan boshqa shaxslar, ana shu ustav yoki qoidalarda to‘g‘ridan-to‘g‘ri nazarda tutilgan hollarda, ma’muriy huquqbuzarlik sodir etganliklari uchun intizomiy javobgar bo‘ladilar, boshqa hollarda esa umumiy asoslarda ma’muriy javobgar bo‘ladilar.
+
+> Izoh (qonun matni emas): Harbiy va ichki ishlar xodimi odatda intizom ustavi bo‘yicha, yo‘l harakati, bojxona, ov kabi buzishda umumiy asosda javob beradi. Ularga ma’muriy qamoq qo‘llanmaydi. Eslab qolish: 16 — askarga qamoq yo‘q.
 
 ## 16¹-modda. Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning ma’muriy javobgarligi
 
@@ -65,11 +69,15 @@ Daxlsizlikka ega bo‘lgan shaxslarni sud tartibida ma’muriy javobgarlikka tor
 
 Immunitetga ega bo‘lgan shaxslarni sud tartibida ma’muriy javobgarlikka tortish, shu jumladan ularga nisbatan sud tartibida beriladigan ma’muriy jazoni qo‘llash **mumkin emas**.
 
+> Izoh (qonun matni emas): Daxlsizligi bor shaxslarni sud orqali jazolash faqat Kodeksdagi maxsus tartibda. Eslab qolish: 16¹ — deputat, sudya.
+
 ## 17-modda. Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning ma’muriy javobgarligi
 
 O‘zbekiston Respublikasi hududida bo‘lgan chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar umumiy asoslarda ma’muriy javobgarlikka tortilishlari lozim.
 
 Immunitetga ega bo‘lgan shaxslarga nisbatan ushbu Kodeksning O‘zbekiston Respublikasi qatnashchi bo‘lgan xalqaro shartnomalar va bitimlarga zid bo‘lmagan qismi qo‘llaniladi.
+
+> Izoh (qonun matni emas): Chet ellik va fuqaroligi yo‘q shaxs umumiy asosda javob beradi. Eslab qolish: 17 — chet ellik ham.
 
 ## 17¹-modda. Maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali qayd etilgan yo‘l harakati qoidalarini buzganlik uchun shaxslarning ma’muriy javobgarligi
 
@@ -89,17 +97,19 @@ Yo‘l harakati qoidalari buzilganligi to‘g‘risidagi ma’lumot jarima solis
 
 Tezkor va maxsus xizmatlarning ko‘k yoki qizil yoxud ko‘k va qizil rangli yaltiroq mayoqchani yoqqan holda hamda maxsus tovushli signallar bilan yaqinlashib kelayotgan transport vositalariga ularning to‘siqsiz o‘tib ketishi uchun yo‘l bergan transport vositalari haydovchilari tomonidan sodir etilgan ma’muriy huquqbuzarliklar foto- va videoqayd etishning maxsus avtomatlashtirilgan texnik vositalari orqali qayd etilgan taqdirda, haydovchilarning ma’muriy huquqbuzarligi oxirgi zarurat holatlarda sodir etilgan **deb topiladi** va ma’muriy ish ushbu Kodeksning 271-moddasiga muvofiq tugatiladi.
 
+> Izoh (qonun matni emas): Kamera qayd etgan yo‘l qoidasi buzilishida transport egasi javobgar qilinadi. Eslab qolish: 17¹ — kamera.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 10 | Ma’muriy huquqbuzarlik ta’rifi | 10 — ta’rif |
-| 11 | Qasddan sodir etish | 11 qasd, 12 ehtiyotsizlik |
-| 12 | Ehtiyotsizlikdan sodir etish | 11 qasd, 12 ehtiyotsizlik |
-| 13 | Javobgarlik yoshi — 16 | 13 → 16 |
-| 14 | 16–18 yosh: umumiy qoida — bolalar komissiyasi, ro‘yxatdagi moddalar bo‘yicha umumiy javobgarlik | 14 — avval komissiya |
-| 15 | Mansabdor shaxslarning ma’muriy javobgarligi |  |
-| 16 | Harbiy xizmatchilar va intizom ustavlari tatbiq etiladigan boshqa shaxslarning ma’muriy javobgarligi |  |
-| 16¹ | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning ma’muriy javobgarligi |  |
-| 17 | Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning ma’muriy javobgarligi |  |
-| 17¹ | Maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali qayd etilgan yo‘l harakati qoidalarini buzganlik uchun shaxslarning ma’muriy javobgarligi |  |
+| 10 | Ma’muriy huquqbuzarlik tushunchasi | G‘ayrihuquqiy + aybli + jazosi bor |
+| 11 | Ma’muriy huquqbuzarlikni qasddan sodir etish | 11 — bila turib, 12 — bilmay |
+| 12 | Ma’muriy huquqbuzarlikni ehtiyotsizlik orqasida sodir etish | 11 — bila turib, 12 — bilmay |
+| 13 | Ma’muriy javobgarlikka tortilish yoshi | 13 — 16 yosh |
+| 14 | Voyaga yetmaganlarning ma’muriy huquqbuzarlik uchun javobgarligi | 14 — 16–18: komissiya |
+| 15 | Mansabdor shaxslarning ma’muriy javobgarligi | 15 — mansabdor |
+| 16 | Harbiy xizmatchilar va intizom ustavlari tatbiq etiladigan boshqa shaxslarning ma’muriy javobgarligi | 16 — askarga qamoq yo‘q |
+| 16¹ | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning ma’muriy javobgarligi | 16¹ — deputat, sudya |
+| 17 | Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning ma’muriy javobgarligi | 17 — chet ellik ham |
+| 17¹ | Maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali qayd etilgan yo‘l harakati qoidalarini buzganlik uchun shaxslarning ma’muriy javobgarligi | 17¹ — kamera |

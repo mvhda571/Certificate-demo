@@ -33,6 +33,8 @@ Ushbu moddaning to‘rtinchi qismida nazarda tutilgan huquqbuzarlik ma’muriy j
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n besh baravaridan yigirma bir baravarigacha**, mansabdor shaxslarga esa — **yigirma bir baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Suvdan foydalanish qoidalarini buzish. Eslab qolish: 74 — suvdan foydalanish.
+
 ## 75-modda. Suvlarning davlat hisobini yuritish qoidalarini buzish
 
 Suv obyektlaridan olinadigan va ularga quyiladigan suv miqdorining dastlabki hisobini yuritish va oqib kelib qo‘shilayotgan suvlar sifatini aniqlash qoidalarini buzish, shuningdek davlat suv kadastri yuritishning belgilangan tartibini buzish —
@@ -43,6 +45,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Suv hisobini yuritish qoidasini buzish. Eslab qolish: 75 — suv hisobi.
+
 ## 76-modda. Suv xo‘jaligi obyektlari va qurilmalarini shikastlantirish, ulardan foydalanish qoidalarini buzish, shuningdek gidrotexnika inshootlarining xavfsizligi to‘g‘risidagi qonunchilikni buzish
 
 Suv xo‘jaligi inshoootlari va qurilmalarini shikastlantirish, —
@@ -52,6 +56,8 @@ bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha** miqdorda ja
 Suv xo‘jaligi obyektlari va qurilmalaridan foydalanish qoidalarini buzish, shuningdek gidrotexnika inshootlarining xavfsizligi to‘g‘risidagi qonunchilikni buzish, —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **yetti baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Suv xo‘jaligi inshootlarini buzish yoki noto‘g‘ri ishlatish. Eslab qolish: 76 — nasos, darvoza.
 
 ## 77-modda. O‘rmon fondi yerlaridan foydalanish qoidalarini buzish
 
@@ -71,17 +77,23 @@ Ushbu moddaning uchinchi qismida nazarda tutilgan huquqbuzarlik ma’muriy jazo 
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n besh baravaridan yigirma besh baravarigacha**, mansabdor shaxslarga esa — **o‘ttiz baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): O‘rmon fondi yerlaridan foydalanish qoidasini buzish. Eslab qolish: 77 — o‘rmon yeri.
+
 ## 77¹-modda. Qonunga xilof ravishda o‘rmon fondi yerlarini berish va ularda bino-inshootlar qurish
 
 Qonunga xilof ravishda o‘rmon fondi yerlarini berish yoki ularda bino-inshootlarni qurish, —
 
 fuqarolarga bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha**, mansabdor shaxslarga esa — **bir yuz ellik baravaridan ikki yuz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): O‘rmon yerini noqonuniy berish yoki unda qurilish qilish. Eslab qolish: 77¹ — o‘rmonga uy.
+
 ## 78-modda. Kesiladigan o‘rmon fondidan foydalanish tartibini buzish
 
 Kesiladigan o‘rmon fondidan foydalanish, yog‘och tayyorlash va tashib olib ketish tartibini, shuningdek o‘rmon kesish chiptasi (orderi)da yoki o‘rmon chiptasida belgilangan boshqa talablarni buzish —
 
 fuqarolarga bazaviy hisoblash miqdorining **uchdan bir qismidan** **bir baravarigacha**, mansabdor shaxslarga esa — **bir baravaridan uch baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): O‘rmon kesish va yog‘och tayyorlash tartibini buzish. Eslab qolish: 78 — chiptasiz kesdi.
 
 ## 79-modda. Daraxtlarni, butalarni, boshqa o‘simliklarni va nihollarni qonunga xilof ravishda kesish, kundakov qilish, shikastlantirish, yo‘q qilish yoki boshqa joyga ko‘chirib o‘tkazish
 
@@ -105,17 +117,23 @@ Daraxtlar va butalarning qimmatbaho navlarini kesishga, kundakov qilishga, shika
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **ellik baravaridan yetmish besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Daraxt, buta va nihollarni noqonuniy kesish yoki shikastlash. Eslab qolish: 79 — daraxt kesma.
+
 ## 79¹-modda. O‘simlik dunyosi obyektlarini yig‘ish, tayyorlash va ulardan foydalanish tartibi hamda shartlarini buzish
 
 Yovvoyi holda o‘suvchi o‘simliklarning texnik va dorivor xomashyosini, yovvoyi holda o‘suvchi o‘simliklarni oziq-ovqat maqsadlari uchun yig‘ish hamda tayyorlashning, shuningdek o‘simlik dunyosi obyektlaridan madaniy-ma’rifiy, o‘quv-tarbiyaviy, sog‘lomlashtirish, rekreatsiya va estetik maqsadlarda foydalanishning belgilangan tartibini hamda shartlarini buzish, —
 
 fuqarolarga bazaviy hisoblash miqdorining **yetti baravaridan o‘n baravarigacha**, mansabdor shaxslarga esa — **o‘n besh baravaridan yigirma besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Yovvoyi o‘simlikni yig‘ish va tayyorlash tartibini buzish. Eslab qolish: 79¹ — dorivor o‘t.
+
 ## 80-modda. O‘rmonlarni tiklash qoidalarini buzish
 
 O‘rmonlarni tiklash, ularning holatini va turi tarkibini yaxshilashga, ularning mahsuldorligini oshirishga, shuningdek yetilgan yog‘och zaxiralaridan foydalanishga oid qoidalar va yo‘riqnomalarni buzish —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): O‘rmonni tiklash qoidasini buzish. Eslab qolish: 80 — qayta ekmadi.
 
 ## 81-modda. Qizil kitobga kiritilgan o‘simliklarni yig‘ish
 
@@ -126,6 +144,8 @@ fuqarolarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravar
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 fuqarolarga bazaviy hisoblash miqdorining **yigirma baravaridan o‘ttiz baravarigacha**, mansabdor shaxslarga esa — **ellik baravaridan yetmish besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Qizil kitobdagi o‘simlikni yig‘ish. Eslab qolish: 81 — Qizil kitob, lola.
 
 ## 82-modda. Muhofaza etiladigan tabiiy hududlarning rejimini buzish
 
@@ -141,25 +161,29 @@ Ushbu moddaning birinchi yoki ikkinchi qismlarida nazarda tutilgan huquqbuzarlik
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘ttiz baravaridan ellik baravarigacha**, mansabdor shaxslarga esa — **yetmish besh baravaridan yuz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Qo‘riqxona va muhofaza hududi rejimini buzish. Eslab qolish: 82 — qo‘riqxona.
+
 ## 83-modda. O‘rmon uchun foydali faunani yo‘q qilib yuborish
 
 O‘rmon uchun foydali faunani yo‘q qilib yuborish —
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha**, mansabdor shaxslarga esa — **yigirma baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): O‘rmonga foydali jonivorlarni yo‘q qilish. Eslab qolish: 83 — foydali hashorat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 74 | Suvdan foydalanish va suv iste’moli qoidalarini buzish |
-| 75 | Suvlarning davlat hisobini yuritish qoidalarini buzish |
-| 76 | Suv xo‘jaligi obyektlari va qurilmalarini shikastlantirish, ulardan foydalanish qoidalarini buzish, shuningdek gidrotexnika inshootlarining xavfsizligi to‘g‘risidagi qonunchilikni buzish |
-| 77 | O‘rmon fondi yerlaridan foydalanish qoidalarini buzish |
-| 77¹ | Qonunga xilof ravishda o‘rmon fondi yerlarini berish va ularda bino-inshootlar qurish |
-| 78 | Kesiladigan o‘rmon fondidan foydalanish tartibini buzish |
-| 79 | Daraxtlarni, butalarni, boshqa o‘simliklarni va nihollarni qonunga xilof ravishda kesish, kundakov qilish, shikastlantirish, yo‘q qilish yoki boshqa joyga ko‘chirib o‘tkazish |
-| 79¹ | O‘simlik dunyosi obyektlarini yig‘ish, tayyorlash va ulardan foydalanish tartibi hamda shartlarini buzish |
-| 80 | O‘rmonlarni tiklash qoidalarini buzish |
-| 81 | Qizil kitobga kiritilgan o‘simliklarni yig‘ish |
-| 82 | Muhofaza etiladigan tabiiy hududlarning rejimini buzish |
-| 83 | O‘rmon uchun foydali faunani yo‘q qilib yuborish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 74 | Suvdan foydalanish va suv iste’moli qoidalarini buzish | 74 — suvdan foydalanish |
+| 75 | Suvlarning davlat hisobini yuritish qoidalarini buzish | 75 — suv hisobi |
+| 76 | Suv xo‘jaligi obyektlari va qurilmalarini shikastlantirish, ulardan foydalanish qoidalarini buzish, shuningdek gidrotexnika inshootlarining xavfsizligi to‘g‘risidagi qonunchilikni buzish | 76 — nasos, darvoza |
+| 77 | O‘rmon fondi yerlaridan foydalanish qoidalarini buzish | 77 — o‘rmon yeri |
+| 77¹ | Qonunga xilof ravishda o‘rmon fondi yerlarini berish va ularda bino-inshootlar qurish | 77¹ — o‘rmonga uy |
+| 78 | Kesiladigan o‘rmon fondidan foydalanish tartibini buzish | 78 — chiptasiz kesdi |
+| 79 | Daraxtlarni, butalarni, boshqa o‘simliklarni va nihollarni qonunga xilof ravishda kesish, kundakov qilish, shikastlantirish, yo‘q qilish yoki boshqa joyga ko‘chirib o‘tkazish | 79 — daraxt kesma |
+| 79¹ | O‘simlik dunyosi obyektlarini yig‘ish, tayyorlash va ulardan foydalanish tartibi hamda shartlarini buzish | 79¹ — dorivor o‘t |
+| 80 | O‘rmonlarni tiklash qoidalarini buzish | 80 — qayta ekmadi |
+| 81 | Qizil kitobga kiritilgan o‘simliklarni yig‘ish | 81 — Qizil kitob, lola |
+| 82 | Muhofaza etiladigan tabiiy hududlarning rejimini buzish | 82 — qo‘riqxona |
+| 83 | O‘rmon uchun foydali faunani yo‘q qilib yuborish | 83 — foydali hashorat |

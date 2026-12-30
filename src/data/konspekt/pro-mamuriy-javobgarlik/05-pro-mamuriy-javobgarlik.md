@@ -17,6 +17,8 @@ Ma’muriy huquqbuzarlik uchun jazo ushbu Kodeks va boshqa normativ hujjatlarda 
 
 Jazoni qo‘llanish chog‘ida sodir etilgan huquqbuzarlik xususiyati, huquqbuzarning shaxsi, uning aybdorlik darajasi, mulkiy ahvoli, javobgarlikni yengillashtiruvchi va og‘irlashtiruvchi holatlar hisobga olinadi.
 
+> Izoh (qonun matni emas): Jazo tayinlashda huquqbuzarlik xususiyati, shaxsi, aybi, mulkiy ahvoli, yengillashtiruvchi va og‘irlashtiruvchi holatlar hisobga olinadi. Eslab qolish: 30 — hammasini hisobga ol.
+
 ## 31-modda. Ma’muriy javobgarlikni yengillashtiruvchi holatlar
 
 Ma’muriy javobgarlikni yengillashtiruvchi holatlar jumlasiga quyidagilar kiradi:
@@ -35,7 +37,7 @@ Ma’muriy javobgarlikni yengillashtiruvchi holatlar jumlasiga quyidagilar kirad
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiquvchi organ (mansabdor shaxs) boshqa holatlarni ham javobgarlikni yengillashtiruvchi holat deb topishi mumkin.
 
-> Izoh (qonun matni emas): Yengillashtiruvchi holatlar. Eslab qolish: 31 yengil, 32 og‘ir.
+> Izoh (qonun matni emas): Yengillashtiradi: pushaymonlik, zararni to‘lash, kuchli hayajon, majburlov, 18 yoshgacha, homiladorlik va boshqalar. Eslab qolish: 31 — yengil, 32 — og‘ir.
 
 ## 32-modda. Ma’muriy javobgarlikni og‘irlashtiruvchi holatlar
 
@@ -53,11 +55,13 @@ Ma’muriy javobgarlikni og‘irlashtiruvchi holatlar jumlasiga quyidagilar kira
 
 6) huquqbuzarlikning mastlik holatida yoki giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari yoxud shaxsning aql-idrokiga ta’sir ko‘rsatuvchi boshqa moddalar ta’siri ostida sodir etilishi. Ma’muriy jazo chorasini qo‘llanuvchi organ (mansabdor shaxs) sodir etilgan ma’muriy huquqbuzarlikning xususiyatiga qarab mazkur holatni aybni og‘irlashtiruvchi holat deb topmasligi mumkin.
 
-> Izoh (qonun matni emas): Og‘irlashtiruvchi holatlar. Eslab qolish: 31 yengil, 32 og‘ir.
+> Izoh (qonun matni emas): Og‘irlashtiradi: to‘xta deyilsa ham davom ettirish, 1 yilda takror, guruh, mastlik va boshqalar. Eslab qolish: 31 — yengil, 32 — og‘ir.
 
 ## 33-modda. Yengilroq ma’muriy jazo chorasining qo‘llanilishi
 
 Sud ma’muriy jazo chorasini qo‘llayotganda javobgarlikni yengillashtiruvchi holatlarni va huquqbuzarning moddiy ahvolini inobatga olgan holda sabablar va asoslarni albatta ko‘rsatib, ushbu Kodeksning Maxsus qismidagi moddalarning sanksiyasida nazarda tutilgan eng kam jazodan ham kamroq jazo yoki ushbu moddada nazarda tutilmagan boshqa yanada yengil jazo chorasini qo‘llashi mumkin. Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiquvchi boshqa organ (mansabdor shaxs) javobgarlikni yengillashtiruvchi holatlarni va huquqbuzarning moddiy ahvolini inobatga olgan holda, yengilroq ma’muriy jazo chorasini qo‘llash to‘g‘risidagi masalani hal etish uchun ishni ushbu Kodeksning 308¹-moddasida belgilangan tartibda sudga yuboradi.
+
+> Izoh (qonun matni emas): Yengillashtiruvchi holat va moddiy ahvolga qarab sud eng kamidan ham yengilroq jazo berishi mumkin. Eslab qolish: 33 — yanada yengil.
 
 ## 34-modda. Bir necha huquqbuzarlikni sodir etganlik uchun ma’muriy jazo qo‘llanish
 
@@ -71,7 +75,7 @@ Basharti shaxs ushbu Kodeksning Maxsus qismidagi tegishli modda bilan ma’muriy
 
 Ushbu moddaning ikkinchi, uchinchi va to‘rtinchi qismlarida nazarda tutilgan hollarda asosiy jazoga sodir etilgan huquqbuzarliklardan istalgan bittasi uchun javobgarlik to‘g‘risidagi moddalarda nazarda tutilgan qo‘shimcha jazo choralaridan biri qo‘shilishi mumkin.
 
-> Izoh (qonun matni emas): Har bir huquqbuzarlikka alohida jazo. Eslab qolish: 34 — alohida-alohida.
+> Izoh (qonun matni emas): Bir necha huquqbuzarlik uchun har biriga alohida jazo. Bir organ ko‘rsa, og‘irrog‘i doirasida. Eslab qolish: 34 — ikkita ish.
 
 ## 34¹-modda. Yo‘l harakati qoidabuzarliklari bo‘yicha hisoblanadigan jarima ballari belgilangan miqdordan oshganligi uchun ma’muriy jazo qo‘llanilishi
 
@@ -85,9 +89,13 @@ Yo‘l harakati qoidabuzarliklari bo‘yicha hisoblanadigan jarima ballari belgi
 
 Transport vositasining haydovchisiga nisbatan yo‘l harakati qoidalarini buzganlik uchun jarima ballarini hisoblash tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.
 
+> Izoh (qonun matni emas): Yo‘l qoidasini buzganga jarima ballari yoziladi. 1 yilda 12 balldan oshsa, haydash huquqidan kamida 6 oyga mahrum qilinadi. Bir yildan keyin ball o‘chadi. Eslab qolish: 34¹ — 12 ball.
+
 ## 35-modda. Ma’muriy qamoq va maxsus huquqdan mahrum etish muddatlarini hisoblash
 
 Ma’muriy qamoq muddati sutkalar bilan, maxsus huquqdan mahrum etish muddati esa — kunlar, oylar, yillar bilan hisoblanadi.
+
+> Izoh (qonun matni emas): Qamoq sutka bilan, maxsus huquqdan mahrum etish kun, oy, yil bilan hisoblanadi. Eslab qolish: 35 — hisob.
 
 ## 36-modda. Ma’muriy jazo qo‘llanish muddatlari
 
@@ -99,13 +107,13 @@ Yo‘l harakati qoidalari buzilganligi maxsus avtomatlashtirilgan foto va video 
 
 Ushbu moddada nazarda tutilgan muddatlar ashyolarni bojxona munosabatlarini tartibga soladigan qonunchilik asosida musodara qilish hollariga nisbatan tatbiq etilmaydi.
 
-> Izoh (qonun matni emas): Jazo 1 yildan kechiktirmay qo‘llanadi. Eslab qolish: 36 — 1 yil.
+> Izoh (qonun matni emas): Jazo huquqbuzarlikdan keyin 1 yil ichida qo‘llanadi. Kamera qayd etganida 1 oy ichida. Eslab qolish: 36 — 1 yil, kamera — 1 oy.
 
 ## 37-modda. Tugaganidan so‘ng shaxs ma’muriy jazoga tortilmagan deb hisoblanadigan muddat
 
 Basharti ma’muriy jazoga tortilgan shaxs shu jazoni o‘tash muddati tugagan kundan boshlab **bir yil** mobaynida yangi ma’muriy huquqbuzarlik sodir etmagan bo‘lsa, mazkur shaxs ma’muriy jazoga tortilmagan **deb hisoblanadi**.
 
-> Izoh (qonun matni emas): 1 yil yangi huquqbuzarlik qilmasa, jazolanmagan hisoblanadi. Eslab qolish: 37 — toza varaq, 1 yil.
+> Izoh (qonun matni emas): Jazo o‘talgach 1 yil yangi huquqbuzarlik qilmasa, jazolanmagan hisoblanadi. Eslab qolish: 37 — 1 yil toza.
 
 ## 38-modda. Yetkazilgan zararni qoplash majburiyatini yuklash
 
@@ -115,22 +123,26 @@ Basharti ma’muriy huquqbuzarlik sodir etish oqibatida jismoniy shaxsga, korxon
 
 Boshqa hollarda ma’muriy huquqbuzarlik natijasida yetkazilgan mulkiy zararni qoplash fuqarolik-huquqiy tartibida hal qilinadi.
 
+> Izoh (qonun matni emas): Huquqbuzar yetkazgan zararni ham qoplaydi. Eslab qolish: Jazo + zarar.
+
 ## 39-modda. Bajarilmaganligi uchun ma’muriy jazo qo‘llanilgan vazifani ijro etish
 
 Ma’muriy jazoni qo‘llanish ma’muriy huquqbuzarlik sodir etgan shaxsni bajarilmaganligi uchun ma’muriy jazo qo‘llanilgan vazifani bajarishdan ozod etmaydi.
+
+> Izoh (qonun matni emas): Jazolangan odam bajarmagan vazifasini baribir bajarishi kerak. Eslab qolish: Jarima to‘lading — ishni ham qil.
 
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 30 | Ma’muriy jazo qo‘llanilishining umumiy qoidalari |  |
-| 31 | Yengillashtiruvchi holatlar | 31 yengil, 32 og‘ir |
-| 32 | Og‘irlashtiruvchi holatlar | 31 yengil, 32 og‘ir |
-| 33 | Yengilroq ma’muriy jazo chorasining qo‘llanilishi |  |
-| 34 | Har bir huquqbuzarlikka alohida jazo | 34 — alohida-alohida |
-| 34¹ | Yo‘l harakati qoidabuzarliklari bo‘yicha hisoblanadigan jarima ballari belgilangan miqdordan oshganligi uchun ma’muriy jazo qo‘llanilishi |  |
-| 35 | Ma’muriy qamoq va maxsus huquqdan mahrum etish muddatlarini hisoblash |  |
-| 36 | Jazo 1 yildan kechiktirmay qo‘llanadi | 36 — 1 yil |
-| 37 | 1 yil yangi huquqbuzarlik qilmasa, jazolanmagan hisoblanadi | 37 — toza varaq, 1 yil |
-| 38 | Yetkazilgan zararni qoplash majburiyatini yuklash |  |
-| 39 | Bajarilmaganligi uchun ma’muriy jazo qo‘llanilgan vazifani ijro etish |  |
+| 30 | Ma’muriy jazo qo‘llanilishining umumiy qoidalari | 30 — hammasini hisobga ol |
+| 31 | Ma’muriy javobgarlikni yengillashtiruvchi holatlar | 31 — yengil, 32 — og‘ir |
+| 32 | Ma’muriy javobgarlikni og‘irlashtiruvchi holatlar | 31 — yengil, 32 — og‘ir |
+| 33 | Yengilroq ma’muriy jazo chorasining qo‘llanilishi | 33 — yanada yengil |
+| 34 | Bir necha huquqbuzarlikni sodir etganlik uchun ma’muriy jazo qo‘llanish | 34 — ikkita ish |
+| 34¹ | Yo‘l harakati qoidabuzarliklari bo‘yicha hisoblanadigan jarima ballari belgilangan miqdordan oshganligi uchun ma’muriy jazo qo‘llanilishi | 34¹ — 12 ball |
+| 35 | Ma’muriy qamoq va maxsus huquqdan mahrum etish muddatlarini hisoblash | 35 — hisob |
+| 36 | Ma’muriy jazo qo‘llanish muddatlari | 36 — 1 yil, kamera — 1 oy |
+| 37 | Tugaganidan so‘ng shaxs ma’muriy jazoga tortilmagan deb hisoblanadigan muddat | 37 — 1 yil toza |
+| 38 | Yetkazilgan zararni qoplash majburiyatini yuklash | Jazo + zarar |
+| 39 | Bajarilmaganligi uchun ma’muriy jazo qo‘llanilgan vazifani ijro etish | Jarima to‘lading — ishni ham qil |

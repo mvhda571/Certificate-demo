@@ -17,6 +17,8 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qaror ustidan o‘ziga 
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan jinoyat ishlari bo‘yicha sudning qarori ustidan apellyatsiya, kassatsiya va taftish tartibida shikoyat berish ushbu Kodeksning XXIV¹ bobida belgilangan tartibda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Shikoyatni jazolangan shaxs, jabrlanuvchi, qonuniy vakil va advokat beradi. Eslab qolish: 314 kim, 315 qayerga, 316 qachon.
+
 ## 315-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish tartibi
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qaror ustidan yuqori turuvchi organga (mansabdor shaxsga) yoki jinoyat ishlari bo‘yicha tuman (shahar) sudiga shikoyat berilishi mumkin. Iqtisodiy sudning qarori ustidan O‘zbekiston Respublikasining Iqtisodiy protsessual kodeksida belgilangan tartibda, fuqarolik ishlari bo‘yicha sudning qarori ustidan esa O‘zbekiston Respublikasining Fuqarolik protsessual kodeksida belgilangan tartibda shikoyat berilishi mumkin.
@@ -27,9 +29,13 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qaror chiqargan organ (
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat bergan shaxs davlat boji to‘lashdan ozod etiladi.
 
+> Izoh (qonun matni emas): Shikoyat yuqori organga yoki jinoyat ishlari bo‘yicha tuman sudiga beriladi. Eslab qolish: 314 kim, 315 qayerga, 316 qachon.
+
 ## 316-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish muddati
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shu qarorning nusxasi olingan kundan e’tiboran **o‘n kun** ichida shikoyat berilishi mumkin, bundan sud qarori mustasno. Mazkur muddat uzrli sabablar bilan o‘tkazilib yuborilgan taqdirda, bu muddat shikoyatni ko‘rib chiqishga vakolatli organ (mansabdor shaxs) tomonidan qayta tiklanishi mumkin.
+
+> Izoh (qonun matni emas): Shikoyat muddati qaror nusxasi olingandan 10 kun. Eslab qolish: 316 — 10 kun.
 
 ## 317-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida protest bildirish
 
@@ -43,11 +49,15 @@ Iqtisodiy sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qaro
 
 Fuqarolik ishlari bo‘yicha sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qarori ustidan O‘zbekiston Respublikasi Fuqarolik protsessual kodeksida belgilangan tartibda protest keltiriladi.
 
+> Izoh (qonun matni emas): Prokuror qaror ustidan protest bildiradi. Eslab qolish: Fuqaro — shikoyat, prokuror — protest.
+
 ## 318-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror ijrosini to‘xtatib turish
 
 Belgilangan muddatda shikoyat berish ma’muriy jazo qo‘llanish to‘g‘risidagi qarorning ijrosini shikoyat ko‘rib chiqilgunga qadar to‘xtatib turadi, ma’muriy qamoq jazosi qo‘llanish to‘g‘risidagi qaror va ma’muriy huquqbuzarlik sodir etilgan joyda undirib olinadigan jarima solish hollari bundan mustasnodir.
 
 Prokurorning protest bildirishi ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qabul qilingan qaror ijrosini protest ko‘rib chiqilgunga qadar to‘xtatib turadi.
+
+> Izoh (qonun matni emas): Muddatida shikoyat berilsa, jazo ijrosi to‘xtab turadi. Ma’muriy qamoq va joyida olinadigan jarima bundan mustasno. Eslab qolish: 318 — shikoyat — pauza.
 
 ## 319-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiqish
 
@@ -56,6 +66,8 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xusus
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiqish paytida organ (mansabdor shaxs) chiqarilgan qarorning qonuniyligi, asosliligi va adolatliligini tekshiradi.
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qaror ustidan shikoyat yoki protest jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan yakka tartibda ko‘rib chiqiladi va uning natijalariga ko‘ra, ushbu Kodeksning 321-moddasida nazarda tutilgan qoidalarga binoan qaror qabul qilinadi.
+
+> Izoh (qonun matni emas): Shikoyat va protest 10 kunda ko‘riladi. Eslab qolish: 316 — 10 kun berish, 319 — 10 kun ko‘rish.
 
 ## 321-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiquvchi organning (mansabdor shaxsning) qarori
 
@@ -79,9 +91,13 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror yuzas
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestga doir qarorning nusxasi o‘zi haqida ana shu qaror chiqarilgan shaxsga **uch kun** muddat ichida yuboriladi, jabrlanuvchiga esa — uning iltimosiga binoan yuboriladi. Protestni ko‘rib chiqish natijalari to‘g‘risida prokurorga ma’lum qilinadi.
 
+> Izoh (qonun matni emas): Natija: qarorni qoldirish, bekor qilish va qayta ko‘rish, tugatish yoki jazoni yengillatish. Eslab qolish: Qoldir – bekor – yengillat.
+
 ## 322-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qarorni qayta ko‘rib chiquvchi organning (mansabdor shaxsning) vakolatlari
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan organ (mansabdor shaxs) chiqargan qaror yuqori turuvchi organ rahbari, prokurorning protesti bo‘yicha esa uni chiqargan organ tomonidan ham ushbu Kodeksning 321-moddasi ikkinchi va uchinchi qismlarida belgilangan asoslar bo‘yicha bekor qilinishi yoki o‘zgartirilishi mumkin.
+
+> Izoh (qonun matni emas): Qarorni yuqori organ, protest bo‘yicha esa o‘zi chiqargan organ ham o‘zgartira oladi. Eslab qolish: 322 — kim o‘zgartiradi.
 
 ## 323-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yuzasidan chiqarilgan qarorga protest bildirish
 
@@ -89,23 +105,27 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror ustid
 
 Shikoyat yuzasidan chiqarilgan qarorga protest mazkur qarorni chiqargan organdan (mansabdor shaxsdan) yuqori turuvchi organga kiritiladi.
 
+> Izoh (qonun matni emas): Shikoyat bo‘yicha chiqqan qarorga ham prokuror protest bildiradi. Eslab qolish: 323 — yana protest.
+
 ## 324-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rishni tugatish bilan qarorni bekor qilish oqibatlari
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rishni tugatish bilan qarorni bekor qilish undirib olingan pul summalarini, haqi to‘lab olib qo‘yilgan va musodara qilingan narsalarni qaytarib berishga, shuningdek ilgari qabul qilingan qaror bilan bog‘liq boshqa cheklashlarni bekor qilishga sabab bo‘ladi. Narsani qaytarib berish mumkin bo‘lmagan hollarda uning qiymati, basharti bu narsalar tadbirkorlik uchun mo‘ljallangan bo‘lsa, boy berilgan foydasi ham qoplanadi.
 
 Fuqaroni ma’muriy qamoqqa olish g‘ayriqonuniy ravishda qo‘llanilganligi natijasida yetkazilgan zarar qonunchilikda belgilangan tartibda qoplanadi.
 
+> Izoh (qonun matni emas): Qaror bekor bo‘lsa, jarima va ashyo qaytariladi. Eslab qolish: 324 — pul qaytadi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 314 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish huquqi |
-| 315 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish tartibi |
-| 316 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish muddati |
-| 317 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida protest bildirish |
-| 318 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror ijrosini to‘xtatib turish |
-| 319 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiqish |
-| 321 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiquvchi organning (mansabdor shaxsning) qarori |
-| 322 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qarorni qayta ko‘rib chiquvchi organning (mansabdor shaxsning) vakolatlari |
-| 323 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yuzasidan chiqarilgan qarorga protest bildirish |
-| 324 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rishni tugatish bilan qarorni bekor qilish oqibatlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 314 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish huquqi | 314 kim, 315 qayerga, 316 qachon |
+| 315 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish tartibi | 314 kim, 315 qayerga, 316 qachon |
+| 316 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida shikoyat berish muddati | 316 — 10 kun |
+| 317 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida protest bildirish | Fuqaro — shikoyat, prokuror — protest |
+| 318 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror ijrosini to‘xtatib turish | 318 — shikoyat — pauza |
+| 319 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiqish | 316 — 10 kun berish, 319 — 10 kun ko‘rish |
+| 321 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yoki bildirilgan protestni ko‘rib chiquvchi organning (mansabdor shaxsning) qarori | Qoldir – bekor – yengillat |
+| 322 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qarorni qayta ko‘rib chiquvchi organning (mansabdor shaxsning) vakolatlari | 322 — kim o‘zgartiradi |
+| 323 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan chiqarilgan qaror xususida berilgan shikoyat yuzasidan chiqarilgan qarorga protest bildirish | 323 — yana protest |
+| 324 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rishni tugatish bilan qarorni bekor qilish oqibatlari | 324 — pul qaytadi |

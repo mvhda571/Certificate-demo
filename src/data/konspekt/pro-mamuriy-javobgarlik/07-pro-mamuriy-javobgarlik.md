@@ -41,7 +41,7 @@ Ushbu moddaning oltinchi qismida nazarda tutilgan huquqbuzarlik ma’muriy jazo 
 
 bazaviy hisoblash miqdorining **yigirma baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga yoki **o‘n besh sutkagacha** muddatga ma’muriy qamoqqa olishga sabab bo‘ladi.
 
-> Izoh (qonun matni emas): Bola tarbiyasi majburiyatini bajarmaslik. Eslab qolish: 47 — ota-ona.
+> Izoh (qonun matni emas): Ota-onaning tarbiya majburiyatini bajarmasligi, bolaga g‘amxo‘rlik qilmasligi, ta’limda bolaga zo‘ravonlik. Eslab qolish: 47 — bolaga qara.
 
 ## 47¹-modda. Yetim bolalar yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalar to‘g‘risidagi ma’lumotlarni vasiylik va homiylik organiga xabar qilmaslik
 
@@ -49,11 +49,15 @@ Yetim bolalar yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalar to‘g‘risi
 
 mansabdor shaxsga bazaviy hisoblash miqdorining **uch baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Muassasa rahbarining yetim bola haqida vasiylik organiga xabar bermasligi. Eslab qolish: 47¹ — xabar bermadi.
+
 ## 47²-modda. Yetim bolalarni yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirishda qonunchilik talablarini buzish
 
 Yetim bolalarga yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalarga vasiylik va homiylik belgilashda, ularni farzandlikka, tutingan (foster) oilaga berishda yoxud ularga yetim bolalar yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalar uchun muqobil joylashtirishning boshqa shakllarini belgilashda qonunchilik talablarini buzish —
 
 fuqarolarga bazaviy hisoblash miqdorining **ikki baravaridan besh baravarigacha**, mansabdor shaxslarga esa — **uch baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Yetim bolani farzandlikka, vasiylikka berish qoidalarini buzish. Eslab qolish: 47² — noto‘g‘ri joylashtirdi.
 
 ## 47³-modda. Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish
 
@@ -69,6 +73,8 @@ Nikohi qonunda belgilangan tartibda qayd etilmagan shaxslar o‘rtasida, shu jum
 
 bazaviy hisoblash miqdorining **o‘ttiz baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Nikoh yoshiga yetmagan bilan nikoh munosabatiga kirish, uni nikohga berish yoki diniy nikoh o‘qish. Eslab qolish: 47³ — erta nikoh.
+
 ## 47⁴-modda. Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash
 
 Moddiy yordamga muhtoj bo‘lgan voyaga yetmagan yoki mehnatga layoqatsiz shaxsni moddiy ta’minlashdan bo‘yin tovlash, ya’ni ularni moddiy jihatdan ta’minlash uchun sudning hal qiluv qaroriga yoki sud buyrug‘iga binoan undirilishi lozim bo‘lgan mablag‘ni jami bo‘lib **ikki oydan** ortiq muddat mobaynida to‘lamaslik, —
@@ -76,6 +82,8 @@ Moddiy yordamga muhtoj bo‘lgan voyaga yetmagan yoki mehnatga layoqatsiz shaxsn
 **o‘n besh sutka** muddatga ma’muriy qamoqqa olishga yoki **bir yuz yigirma soatgacha** haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etishga yoxud ushbu Kodeksga muvofiq ma’muriy jazolarning mazkur turlari qo‘llanilishi mumkin bo‘lmagan shaxslarga bazaviy hisoblash miqdorining **yigirma baravari** miqdorida jarima solishga sabab bo‘ladi.
 
 Birinchi marta huquqbuzarlik sodir etgan shaxs, agar u ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rish jarayonida aliment majburiyatlari bo‘yicha qarzdorlikni ixtiyoriy ravishda to‘lagan bo‘lsa, javobgarlikdan ozod etiladi.
+
+> Izoh (qonun matni emas): Muhtoj bolani yoki mehnatga layoqatsizni sud qarori bo‘yicha ta’minlashdan bo‘yin tovlash. Eslab qolish: 47⁴ — bolaga aliment, 47⁵ — ota-onaga.
 
 ## 47⁵-modda. Ota-onani moddiy ta’minlashdan bo‘yin tovlash
 
@@ -85,6 +93,8 @@ Voyaga yetgan shaxslarning mehnatga layoqatsiz va moddiy yordamga muhtoj bo‘lg
 
 Birinchi marta huquqbuzarlik sodir etgan shaxs, agar u ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rish jarayonida aliment majburiyatlari bo‘yicha qarzdorlikni ixtiyoriy ravishda to‘lagan bo‘lsa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Voyaga yetgan farzandning muhtoj ota-onasini ta’minlashdan bo‘yin tovlashi. Eslab qolish: 47⁴ — bolaga aliment, 47⁵ — ota-onaga.
+
 ## 47⁶-modda. Bolani chet davlat hududida nazoratsiz qoldirish
 
 O‘zbekiston Respublikasi fuqaroligiga ega bo‘lgan bolani ota, ona yoki ularning o‘rnini bosuvchi shaxs yoxud hamrohlik qiluvchi shaxs tomonidan chet davlat hududida nazoratsiz qoldirish, —
@@ -92,6 +102,8 @@ O‘zbekiston Respublikasi fuqaroligiga ega bo‘lgan bolani ota, ona yoki ularn
 bazaviy hisoblash miqdorining **o‘n baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
 Bolaning chet davlat hududida nazoratsiz qoldirilganligi haqidagi ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqishda ko‘pi bilan **o‘ttiz kunlik** muddat belgilagan holda sud mazkur ma’muriy huquqbuzarlikni sodir etgan shaxsning zimmasiga bolani chet davlat hududidan O‘zbekiston Respublikasiga qaytarish yoxud huquqbuzarlikni bartaraf etish bo‘yicha choralar ko‘rish majburiyatini yuklatadi. Otaning, onaning yoki ular o‘rnini bosuvchi shaxsning yoxud hamrohlik qiluvchi shaxsning iltimosnomasiga ko‘ra mazkur muddat yana **o‘ttiz kunga** uzaytirilishi mumkin.
+
+> Izoh (qonun matni emas): Bolani chet elda nazoratsiz qoldirish. Eslab qolish: 47⁶ — chet elda qoldi.
 
 ## 47⁷-modda. Ota-onaning o‘z voyaga yetmagan bolalariga vasiy yoki homiy tayinlash bo‘yicha majburiyatlarini bajarmasligi
 
@@ -103,22 +115,26 @@ Xuddi shunday huquqbuzarliklar ma’muriy jazo chorasi qo‘llanilganidan keyin 
 
 bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Ota-ona vaqtincha ketayotganda bolasiga vasiy yoki homiy tayinlamasligi. Eslab qolish: 47⁷ — ketdi, vasiy qo‘ymadi.
+
 ## 47⁸-modda. Ikki yoki undan ortiq xotin bilan er-xotin bo‘lib yashashni targ‘ib qilish
 
 Ikki yoki undan ortiq xotin bilan er-xotin bo‘lib yashashni targ‘ib qilish, ushbu mazmundagi qarashlarni, g‘oyalarni yoki chaqiriqlarni tarqatish, shuningdek bunday xatti-harakatlarni rag‘batlantirish, —
 
 bazaviy hisoblash miqdorining **o‘n besh baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga yoki **o‘n besh sutkagacha** muddatga ma’muriy qamoqqa olishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Ko‘pxotinlilikni targ‘ib qilish. Eslab qolish: 47⁸ — ko‘pxotinlilik targ‘iboti.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 47 | Bola tarbiyasi majburiyatini bajarmaslik | 47 — ota-ona |
-| 47¹ | Yetim bolalar yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalar to‘g‘risidagi ma’lumotlarni vasiylik va homiylik organiga xabar qilmaslik |  |
-| 47² | Yetim bolalarni yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirishda qonunchilik talablarini buzish |  |
-| 47³ | Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish |  |
-| 47⁴ | Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash |  |
-| 47⁵ | Ota-onani moddiy ta’minlashdan bo‘yin tovlash |  |
-| 47⁶ | Bolani chet davlat hududida nazoratsiz qoldirish |  |
-| 47⁷ | Ota-onaning o‘z voyaga yetmagan bolalariga vasiy yoki homiy tayinlash bo‘yicha majburiyatlarini bajarmasligi |  |
-| 47⁸ | Ikki yoki undan ortiq xotin bilan er-xotin bo‘lib yashashni targ‘ib qilish |  |
+| 47 | Bolalarni tarbiyalash borasidagi majburiyatlarni bajarmaslik, ularga g‘amxo‘rlik ko‘rsatmaslik, tarbiya va ta’lim berish jarayonida ularga nisbatan zo‘ravonlik sodir etish | 47 — bolaga qara |
+| 47¹ | Yetim bolalar yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalar to‘g‘risidagi ma’lumotlarni vasiylik va homiylik organiga xabar qilmaslik | 47¹ — xabar bermadi |
+| 47² | Yetim bolalarni yoki ota-ona qaramog‘idan mahrum bo‘lgan bolalarni muqobil joylashtirishda qonunchilik talablarini buzish | 47² — noto‘g‘ri joylashtirdi |
+| 47³ | Nikoh yoshi to‘g‘risidagi qonunchilikni yoki nikoh tuzish tartibini buzish | 47³ — erta nikoh |
+| 47⁴ | Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash | 47⁴ — bolaga aliment, 47⁵ — ota-onaga |
+| 47⁵ | Ota-onani moddiy ta’minlashdan bo‘yin tovlash | 47⁴ — bolaga aliment, 47⁵ — ota-onaga |
+| 47⁶ | Bolani chet davlat hududida nazoratsiz qoldirish | 47⁶ — chet elda qoldi |
+| 47⁷ | Ota-onaning o‘z voyaga yetmagan bolalariga vasiy yoki homiy tayinlash bo‘yicha majburiyatlarini bajarmasligi | 47⁷ — ketdi, vasiy qo‘ymadi |
+| 47⁸ | Ikki yoki undan ortiq xotin bilan er-xotin bo‘lib yashashni targ‘ib qilish | 47⁸ — ko‘pxotinlilik targ‘iboti |

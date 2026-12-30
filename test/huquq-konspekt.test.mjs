@@ -24,7 +24,7 @@ const SOURCE_HASH = {
   'pro-fuqarolik': '8db27844ab0f11756ec525b3f315f79c0e59ebf4fd0bb00a2542e9d30dc3a38a',
   'pro-jinoyat': '9675b003003a745f05d0cebef02930892c42a0b3303300b073e4ad48424fa279',
   'pro-jinoyat-protsessual': 'f3c130b59c66dc50e145dc2aa32bdae874b373b7ad2419e644a538eabf793898',
-  'pro-mamuriy-javobgarlik': '736fcb54d8a0a3229e8ed80642cf8d8d6bc3ecf6123d369af1e511ac96fd07ff',
+  'pro-mamuriy-javobgarlik': '3e6515d2827029c9c51439c6b17e551d488fc0f8dea5fddf7add44f98e8df617',
   'pro-mehnat': '678e5c04359203dac465709cb4377a5aa542a6a80148b706f897f2fa7d382cd9',
   'pro-oila': '9a095adad9f9f59e1380beef9e6ff00dd32ef472124eadf8d53a203881f58dc3',
 };

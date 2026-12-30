@@ -27,11 +27,15 @@ fuqarolarga bazaviy hisoblash miqdorining **ikki yuz baravari**, mansabdor shaxs
 
 Ushbu moddaning ikkinchi qismida nazarda tutilgan huquqbuzarlikni birinchi marta sodir etgan shaxs, agar u o‘zboshimchalik bilan egallangan yer uchastkasining qaytarilishini ta’minlasa va o‘zboshimchalik bilan egallab olishning oqibatlarini bartaraf etsa, javobgarlikdan ozod etiladi.
 
+> Izoh (qonun matni emas): Yer, suv, o‘simlik, hayvonot dunyosidan o‘zboshimcha foydalanish. Eslab qolish: 60 — o‘zboshimcha.
+
 ## 60¹-modda. Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha choralar ko‘rmaslik
 
 Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha yer egasi, yerdan foydalanuvchi yoki ijarachi tomonidan choralar ko‘rilmaganligi, shu jumladan yer uchastkasi o‘zboshimchalik bilan egallab olinganligi fakti to‘g‘risida vakolatli organlar xabardor etilmaganligi, —
 
 fuqarolarga bazaviy hisoblash miqdorining **yigirma baravari**, mansabdor shaxslarga esa — **ellik baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Sug‘oriladigan yerni o‘zboshimcha egallashning oldini olmaslik. Eslab qolish: 60¹ — qarab turdi.
 
 ## 61-modda. Oz miqdorda talon-toroj qilish
 
@@ -51,7 +55,7 @@ Basharti talon-toroj qilingan mulkning qiymati bazaviy hisoblash miqdorining **o
 
 Tijorat maqsadi deganda jismoniy yoki yuridik shaxslar tomonidan muayyan faoliyatda foyda yoki daromad olishga qaratilgan maqsad tushuniladi.
 
-> Izoh (qonun matni emas): Oz miqdorda talon-toroj. Eslab qolish: 61 — mayda o‘g‘rilik.
+> Izoh (qonun matni emas): Tashkilot mulkini oz miqdorda o‘g‘irlash, o‘zlashtirish yoki firibgarlik. Eslab qolish: 61 — mayda o‘g‘rilik.
 
 ## 61¹-modda. Nodavlat tijorat tashkilotining yoki boshqa nodavlat tashkilotining xizmatchisini pora evaziga og‘dirib olish
 
@@ -65,6 +69,8 @@ bazaviy hisoblash miqdorining **yigirma baravarigacha** miqdorda jarima solishga
 
 Nodavlat tijorat tashkilotining yoki boshqa nodavlat tashkilotining xizmatchisi deganda mehnat shartnomasi yoki fuqarolik-huquqiy shartnoma asosida mehnat faoliyatini amalga oshiruvchi, mansabdor shaxs alomatlariga ega bo‘lmagan shaxs tushuniladi.
 
+> Izoh (qonun matni emas): Nodavlat tashkilot xizmatchisini pora evaziga og‘dirish. Eslab qolish: 61¹ — xususiyda pora, 193¹ — davlatda.
+
 ## 61²-modda. Mulkni qasddan nobud qilish yoki unga zarar yetkazish
 
 O‘zganing mulkini qasddan nobud qilish yoki unga zarar yetkazish, oz miqdorni tashkil etsa, —
@@ -77,11 +83,15 @@ bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda 
 
 Oz miqdor deganda bazaviy hisoblash miqdorining **o‘ttiz baravarigacha** bo‘lgan doiradagi, ko‘p bo‘lmagan miqdor deganda esa, bazaviy hisoblash miqdorining **o‘ttiz baravaridan yuz baravarigacha** bo‘lgan doiradagi miqdor tushuniladi.
 
+> Izoh (qonun matni emas): Birovning mulkini oz miqdorda qasddan buzish yoki yo‘q qilish. Eslab qolish: 61² — sindirdi.
+
 ## 62-modda. Topib olingan mol-mulkni yashirish
 
 Topib olingan yoki tasodifan qo‘liga tushib qolgan qiymati bazaviy hisoblash miqdorining **uch baravaridan** ortiq bo‘lgan o‘zganing mol-mulkini yashirish —
 
 bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Topib olingan, qiymati BHMning 3 baravaridan ortiq o‘zga mulkini yashirish. Eslab qolish: 62 — topdim, aytmadim.
 
 ## 63-modda. G‘ayriqonuniy ov, baliq ovlash mahsulotini, yovvoyi holda o‘suvchi o‘simliklarni yig‘ish va tayyorlash mahsulotini qabul qilib olish
 
@@ -93,6 +103,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 bazaviy hisoblash miqdorining **o‘n besh baravaridan yigirma baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Noqonuniy ov yoki terilgan o‘simlik mahsulotini qabul qilish. Eslab qolish: 63 — brakonyerdan oldi.
+
 ## 64-modda. Moddiy madaniy meros obyektlarini muhofaza qilish va ulardan foydalanish qoidalarini buzish
 
 Moddiy madaniy meros obyektlarini muhofaza qilish va ulardan foydalanish qoidalarini buzish, —
@@ -102,6 +114,8 @@ fuqarolarga bazaviy hisoblash miqdorining **o‘ttiz baravaridan ellik baravarig
 Davlat muhofazasiga olingan moddiy madaniy meros ko‘chmas mulk obyektlarining qo‘riqlanadigan tegralarida, alohida muhofaza qilinadigan tarixiy-madaniy hududlarda, shu jumladan o‘zining tarixiy-madaniy qimmatiga ko‘ra Umumjahon merosi ro‘yxatiga kiritilgan hududlarda va ularning qo‘riqlanadigan tegralarida moddiy madaniy meros obyektlari hisoblanmagan binolar, inshootlar hamda boshqa obyektlarni belgilangan tartibda ruxsatnoma olmasdan qurish yoki buzish, —
 
 fuqarolarga bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha**, mansabdor shaxslarga esa — **yuz baravaridan yuz ellik baravarigacha** miqdorda jarima solishga yoki **o‘n besh sutkagacha** ma’muriy qamoqqa olishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Moddiy madaniy merosni muhofaza qilish qoidasini buzish. Eslab qolish: 64 — yodgorlik.
 
 ## 64¹-modda. Moddiy madaniy meros obyektlariga nisbatan hurmatsizlik bilan munosabatda bo‘lish
 
@@ -123,16 +137,18 @@ Ushbu moddaning birinchi, ikkinchi yoki uchinchi qismlarida nazarda tutilgan huq
 
 Oz miqdordagi zarar deganda bazaviy hisoblash miqdorining **o‘ttiz baravarigacha** bo‘lgan doiradagi, ko‘p bo‘lmagan miqdordagi zarar deganda bazaviy hisoblash miqdorining **o‘ttiz baravaridan yuz baravarigacha** bo‘lgan doiradagi miqdor tushuniladi.
 
+> Izoh (qonun matni emas): Yodgorlikka yozish, chizish yoki boshqacha hurmatsizlik. Eslab qolish: 64¹ — devoriga yozdi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 60 | Tabiiy resurslarga egalik huquqini buzish |  |
-| 60¹ | Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha choralar ko‘rmaslik |  |
-| 61 | Oz miqdorda talon-toroj | 61 — mayda o‘g‘rilik |
-| 61¹ | Nodavlat tijorat tashkilotining yoki boshqa nodavlat tashkilotining xizmatchisini pora evaziga og‘dirib olish |  |
-| 61² | Mulkni qasddan nobud qilish yoki unga zarar yetkazish |  |
-| 62 | Topib olingan mol-mulkni yashirish |  |
-| 63 | G‘ayriqonuniy ov, baliq ovlash mahsulotini, yovvoyi holda o‘suvchi o‘simliklarni yig‘ish va tayyorlash mahsulotini qabul qilib olish |  |
-| 64 | Moddiy madaniy meros obyektlarini muhofaza qilish va ulardan foydalanish qoidalarini buzish |  |
-| 64¹ | Moddiy madaniy meros obyektlariga nisbatan hurmatsizlik bilan munosabatda bo‘lish |  |
+| 60 | Tabiiy resurslarga egalik huquqini buzish | 60 — o‘zboshimcha |
+| 60¹ | Sug‘oriladigan yerlarni o‘zboshimchalik bilan egallab olishga yo‘l qo‘ymaslik bo‘yicha choralar ko‘rmaslik | 60¹ — qarab turdi |
+| 61 | Oz miqdorda talon-toroj qilish | 61 — mayda o‘g‘rilik |
+| 61¹ | Nodavlat tijorat tashkilotining yoki boshqa nodavlat tashkilotining xizmatchisini pora evaziga og‘dirib olish | 61¹ — xususiyda pora, 193¹ — davlatda |
+| 61² | Mulkni qasddan nobud qilish yoki unga zarar yetkazish | 61² — sindirdi |
+| 62 | Topib olingan mol-mulkni yashirish | 62 — topdim, aytmadim |
+| 63 | G‘ayriqonuniy ov, baliq ovlash mahsulotini, yovvoyi holda o‘suvchi o‘simliklarni yig‘ish va tayyorlash mahsulotini qabul qilib olish | 63 — brakonyerdan oldi |
+| 64 | Moddiy madaniy meros obyektlarini muhofaza qilish va ulardan foydalanish qoidalarini buzish | 64 — yodgorlik |
+| 64¹ | Moddiy madaniy meros obyektlariga nisbatan hurmatsizlik bilan munosabatda bo‘lish | 64¹ — devoriga yozdi |

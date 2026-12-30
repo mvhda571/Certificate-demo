@@ -21,9 +21,13 @@ Jinoyat ishlari bo‘yicha sudlar yakka tartibdagi tadbirkorlar va (yoki) ularni
 
 Ushbu moddada nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan ko‘rib chiqiladi.
 
+> Izoh (qonun matni emas): Jinoyat ishlari bo‘yicha sudlar moddada sanalgan ishlarni ko‘radi: tuhmat, haqorat, mayda bezorilik va boshqalar. Eslab qolish: 245 — asosiy sud.
+
 ## 245¹-modda. Iqtisodiy sudlar
 
 Iqtisodiy sudlar iqtisodiy nizolarni hal etish chog‘ida ma’muriy huquqbuzarliklar aniqlangan hollarda ushbu Kodeks 175-moddasining to‘rtinchi qismida, 180 va 181-moddalarida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqadi.
+
+> Izoh (qonun matni emas): Iqtisodiy sud iqtisodiy nizo ko‘rayotganda aniqlagan ayrim huquqbuzarliklarni ko‘radi. Eslab qolish: 245¹ iqtisodiy, 245⁴ fuqarolik, 245¹³ ma’muriy sud.
 
 ## 245²-modda. Adliya organlari
 
@@ -39,15 +43,21 @@ Ushbu Kodeksning 175⁹, 197⁸, 198³, 198⁴, 239, 239¹-moddalarida, 239²-mo
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma ko‘rib chiqish uchun ushbu Kodeksning 282-moddasida belgilangan tartibda sudga yuboriladi.
 
+> Izoh (qonun matni emas): Adliya organlari davlat xizmatlariga oid ishlarni ko‘radi. Eslab qolish: 245² — adliya.
+
 ## 245³-modda. O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Majburiy ijro byurosi organlari
 
 O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Majburiy ijro byurosi organlariga ushbu Kodeksning 198¹-moddasida va 198²-moddasining birinchi — to‘rtinchi qismlarida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar taalluqlidir.
 
 O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Majburiy ijro byurosi nomidan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga hamda ma’muriy jazo choralarini qo‘llashga O‘zbekiston Respublikasining Bosh davlat ijrochisi, Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahrining bosh davlat ijrochilari, ularning o‘rinbosarlari, shuningdek O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Majburiy ijro byurosining tuman (shahar) bo‘limlari boshliqlari **haqlidir**.
 
+> Izoh (qonun matni emas): Majburiy ijro byurosi ijro hujjatlariga oid ishlarni ko‘radi. Eslab qolish: 245³ — MIB.
+
 ## 245⁴-modda. Fuqarolik ishlari bo‘yicha sudlar
 
 Fuqarolik ishlari bo‘yicha sudlar fuqarolik ishlarining muhokamasi chog‘ida ma’muriy huquqbuzarliklarni aniqlagan hollarda ushbu Kodeksning 180 va 181-moddalarida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqadi.
+
+> Izoh (qonun matni emas): Fuqarolik sudi muhokamada aniqlagan ayrim huquqbuzarliklarni ko‘radi. Eslab qolish: 245¹ iqtisodiy, 245⁴ fuqarolik, 245¹³ ma’muriy sud.
 
 ## 245⁶-modda. O‘zbekiston Respublikasi Hisob palatasi
 
@@ -55,11 +65,15 @@ Ushbu Kodeksning 61-moddasida (budjet tashkilotlarining, budjet mablag‘larini 
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma ko‘rib chiqish uchun ushbu Kodeksning 282-moddasida belgilangan tartibda sudga yuboriladi.
 
+> Izoh (qonun matni emas): Hisob palatasining budjetga oid huquqbuzarliklar bo‘yicha vakolati. Eslab qolish: 245⁶ — Hisob palatasi.
+
 ## 245⁷-modda. O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi organlari
 
 O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi organlariga ushbu Kodeksning 65, 68-moddalarida (qishloq xo‘jaligiga mo‘ljallangan yerlarga oid qismi), 69-moddasida (qishloq xo‘jaligiga mo‘ljallangan yerlarning chegara belgilariga oid qismi), 87-moddasida (qishloq xo‘jaligi, melioratsiya va yo‘l qurilishi texnikasiga oid qismi), 89 va 89¹-moddalarida (qishloq va suv xo‘jaligiga oid qismi), 104¹, 104², 112-moddalarida, 125-moddasining beshinchi, oltinchi va yettinchi qismlarida, 135, 139, 140-moddalarida (qishloq xo‘jaligi, melioratsiya va yo‘l qurilishi texnikasiga oid qismi), 200, 212, 213, 214, 227¹⁴-moddalarida (qishloq xo‘jaligiga oid qismi) nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar taalluqlidir.
 
 O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi nomidan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqish va ma’muriy jazolarni qo‘llashga Inspeksiya boshlig‘i va uning o‘rinbosarlari, Inspeksiya hududiy boshqarmalarining hamda Inspeksiya tumanlar (Quvasoy shahar) bo‘limlarining boshliqlari va boshliq o‘rinbosarlari **haqlidir**.
+
+> Izoh (qonun matni emas): Agrosanoat nazorati inspeksiyasi vakolatidagi ishlar. Eslab qolish: 245⁷ — agro.
 
 ## 245⁸-modda. O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil hamda uning devoni xodimlari
 
@@ -67,11 +81,15 @@ O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining hu
 
 O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil nomidan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga hamda jarima tarzidagi ma’muriy jazolarni qo‘llashga uning o‘rinbosarlari va O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil devoni bosh inspektorlari **haqlidir**.
 
+> Izoh (qonun matni emas): Biznes-ombudsman vakolatidagi ishlar. Eslab qolish: 245⁸ — biznes-ombudsman.
+
 ## 245⁹-modda. Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari sohasidagi vakolatli organlar
 
 Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari sohasidagi vakolatli organlar, shuningdek ularning hududiy bo‘linmalari rahbarlari va o‘rinbosarlari ushbu Kodeksning 165-moddasida nazarda tutilgan huquqbuzarliklar aniqlangan taqdirda, ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzadi.
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma ushbu Kodeksning 282-moddasida belgilangan tartibda sudga ko‘rib chiqish uchun yuboriladi.
+
+> Izoh (qonun matni emas): Litsenziyalash organlari vakolati. Eslab qolish: 245⁹ — litsenziya organi.
 
 ## 245¹⁰-modda. O‘zbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi
 
@@ -79,11 +97,15 @@ Ushbu Kodeksning 193⁴ va 215⁷-moddalarida nazarda tutilgan huquqbuzarliklar 
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma ko‘rib chiqish uchun ushbu Kodeksning 282-moddasida belgilangan tartibda sudga yuboriladi.
 
+> Izoh (qonun matni emas): Korrupsiyaga qarshi kurashish agentligi manfaatlar to‘qnashuvi va ochiqlikka oid huquqbuzarliklar bo‘yicha vakolatli. Eslab qolish: 245¹⁰ — korrupsiyaga qarshi.
+
 ## 245¹¹-modda. O‘zbekiston Respublikasi Suv xo‘jaligi vazirligi huzuridagi Suv xo‘jaligi obyektlari xavfsizligini va suvdan foydalanishni nazorat qilish inspeksiyasi organlari
 
 O‘zbekiston Respublikasi Suv xo‘jaligi vazirligi huzuridagi Suv xo‘jaligi obyektlari xavfsizligini va suvdan foydalanishni nazorat qilish inspeksiyasi organlariga ushbu Kodeks 74-moddasining ikkinchi va uchinchi qismlarida, 75, 76-moddalarida (sun’iy suv obyektlaridan va qishloq xo‘jaligiga mo‘ljallangan suv resurslaridan foydalanishga oid qismi) nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar taalluqlidir.
 
 O‘zbekiston Respublikasi Suv xo‘jaligi vazirligi huzuridagi Suv xo‘jaligi obyektlari xavfsizligini va suvdan foydalanishni nazorat qilish inspeksiyasi nomidan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqish va ma’muriy jazolarni qo‘llashga Inspeksiya boshlig‘i va uning o‘rinbosarlari, Inspeksiyaning bo‘lim boshliqlari, Inspeksiya hududiy boshqarmalarining boshliqlari hamda ularning bo‘lim boshliqlari **haqlidir**.
+
+> Izoh (qonun matni emas): Suv nazorati inspeksiyasi vakolati. Eslab qolish: 245¹¹ — suv.
 
 ## 245¹²-modda. O‘zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi huzuridagi Ijtimoiy inspeksiya organlari
 
@@ -91,19 +113,21 @@ O‘zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentlig
 
 O‘zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi huzuridagi Ijtimoiy inspeksiya organlari nomidan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga va jarima tariqasidagi ma’muriy jazo choralarini qo‘llashga Ijtimoiy inspeksiya boshlig‘i va uning o‘rinbosarlari, Ijtimoiy inspeksiya hududiy boshqarmalarining boshliqlari **haqlidir**.
 
+> Izoh (qonun matni emas): Ijtimoiy inspeksiya vakolati. Eslab qolish: 245¹² — ijtimoiy.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 245 | Jinoyat ishlari bo‘yicha sudlar |
-| 245¹ | Iqtisodiy sudlar |
-| 245² | Adliya organlari |
-| 245³ | O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Majburiy ijro byurosi organlari |
-| 245⁴ | Fuqarolik ishlari bo‘yicha sudlar |
-| 245⁶ | O‘zbekiston Respublikasi Hisob palatasi |
-| 245⁷ | O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi organlari |
-| 245⁸ | O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil hamda uning devoni xodimlari |
-| 245⁹ | Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari sohasidagi vakolatli organlar |
-| 245¹⁰ | O‘zbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi |
-| 245¹¹ | O‘zbekiston Respublikasi Suv xo‘jaligi vazirligi huzuridagi Suv xo‘jaligi obyektlari xavfsizligini va suvdan foydalanishni nazorat qilish inspeksiyasi organlari |
-| 245¹² | O‘zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi huzuridagi Ijtimoiy inspeksiya organlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 245 | Jinoyat ishlari bo‘yicha sudlar | 245 — asosiy sud |
+| 245¹ | Iqtisodiy sudlar | 245¹ iqtisodiy, 245⁴ fuqarolik, 245¹³ ma’muriy sud |
+| 245² | Adliya organlari | 245² — adliya |
+| 245³ | O‘zbekiston Respublikasi Bosh prokuraturasi huzuridagi Majburiy ijro byurosi organlari | 245³ — MIB |
+| 245⁴ | Fuqarolik ishlari bo‘yicha sudlar | 245¹ iqtisodiy, 245⁴ fuqarolik, 245¹³ ma’muriy sud |
+| 245⁶ | O‘zbekiston Respublikasi Hisob palatasi | 245⁶ — Hisob palatasi |
+| 245⁷ | O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi organlari | 245⁷ — agro |
+| 245⁸ | O‘zbekiston Respublikasi Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil hamda uning devoni xodimlari | 245⁸ — biznes-ombudsman |
+| 245⁹ | Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari sohasidagi vakolatli organlar | 245⁹ — litsenziya organi |
+| 245¹⁰ | O‘zbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi | 245¹⁰ — korrupsiyaga qarshi |
+| 245¹¹ | O‘zbekiston Respublikasi Suv xo‘jaligi vazirligi huzuridagi Suv xo‘jaligi obyektlari xavfsizligini va suvdan foydalanishni nazorat qilish inspeksiyasi organlari | 245¹¹ — suv |
+| 245¹² | O‘zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi huzuridagi Ijtimoiy inspeksiya organlari | 245¹² — ijtimoiy |

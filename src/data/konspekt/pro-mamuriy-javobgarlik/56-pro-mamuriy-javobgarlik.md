@@ -19,6 +19,8 @@ O‘zbekiston Respublikasi Bosh prokurori, uning o‘rinbosarlari, Qoraqalpog‘
 
 Ushbu moddaning birinchi va ikkinchi qismlarida ko‘rsatilgan shaxslar kassatsiya shikoyatida (protestida) bayon etilgan vajlarni tasdiqlovchi qo‘shimcha materiallar taqdim etishga **haqli**.
 
+> Izoh (qonun matni emas): Kassatsiya shikoyatini ham ishtirokchilar beradi, prokuror protest keltiradi. Eslab qolish: 324¹³ — kim beradi.
+
 ## 324¹⁴-modda. Kassatsiya shikoyati (protesti) berish tartibi va muddati
 
 Kassatsiya shikoyati (protesti):
@@ -33,15 +35,21 @@ Kassatsiya shikoyati (protesti) birinchi instansiya sudining qarori chiqarilgan 
 
 Ushbu moddaning uchinchi qismida nazarda tutilgan muddat o‘tkazib yuborilgan taqdirda, kassatsiya instansiyasi sudi kassatsiya shikoyati (protesti) berayotgan shaxsning iltimosnomasiga asosan, agar uni o‘tkazib yuborish sabablarini uzrli deb topsa, o‘tkazilgan muddatni tiklashga **haqli** bo‘lib, bu haqda ajrim chiqariladi.
 
+> Izoh (qonun matni emas): Kassatsiya viloyat va unga teng sudga, qaror chiqqan kundan 6 oy ichida. Eslab qolish: 324¹⁴ — 6 oy.
+
 ## 324¹⁵-modda. Kassatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar
 
 Kassatsiya shikoyatining (protestining) mazmuni ushbu Kodeksning 324⁴-moddasi talablariga javob berishi kerak.
 
 Agar mazkur talablar bajarilmasa, sud ushbu Kodeks 324⁴-moddasining ikkinchi va uchinchi qismlarida nazarda tutilgan qarorlardan birini qabul qiladi.
 
+> Izoh (qonun matni emas): Kassatsiya shikoyati apellyatsiya shikoyati talablariga mos bo‘lishi kerak. Eslab qolish: 324¹⁵ = 324⁴.
+
 ## 324¹⁶-modda. Kassatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari
 
 Birinchi instansiya sudining ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha chiqarilgan qarori ustidan kassatsiya shikoyati (protesti) ushbu shikoyat (protest) ishning barcha materiallari bilan birga kelib tushgan kundan e’tiboran **o‘n besh sutka** ichida kassatsiya instansiyasi sudi tomonidan ko‘rib chiqilishi lozim.
+
+> Izoh (qonun matni emas): Kassatsiya 15 sutkada ko‘riladi. Eslab qolish: 324⁶ va 324¹⁶ — 15 sutka.
 
 ## 324¹⁷-modda. Ishda ishtirok etuvchi shaxslarni xabardor qilish
 
@@ -50,6 +58,8 @@ Ishni birinchi instansiyada ko‘rib chiqqan sud tomonidan kassatsiya shikoyati 
 Ushbu moddaning birinchi qismida ko‘rsatilgan shaxslarga kassatsiya shikoyatining (protestining) nusxasi yoki uning elektron nusxasi bilan qaror chiqargan sudning internet-resursi orqali tanishish imkoniyati to‘g‘risidagi xabarnoma yuboriladi. Bunda taraflarga kassatsiya shikoyatiga (protestiga) doir o‘z e’tirozlarini yozma shaklda yoxud elektron hujjat tarzida taqdim etish huquqi e’tirozlarni taqdim etish muddati ko‘rsatilgan holda tushuntiriladi. Kassatsiya shikoyati (protesti) yuzasidan kelib tushgan e’tirozlar ishga qo‘shib qo‘yiladi.
 
 Ushbu moddaning birinchi qismida ko‘rsatilgan shaxslar ish kassatsiya instansiyasi sudiga ko‘rib chiqish uchun kiritilganligi to‘g‘risida birinchi instansiya sudi tomonidan xabardor qilinadi.
+
+> Izoh (qonun matni emas): Shikoyat haqida boshqa ishtirokchilar xabardor qilinadi. Eslab qolish: 324¹⁷ — xabar.
 
 ## 324¹⁸-modda. Kassatsiya shikoyatini (protestini) qaytarib olish
 
@@ -64,6 +74,8 @@ Kassatsiya shikoyatini (protestini) qaytarib olishga kassatsiya instansiyasi sud
 Kassatsiya shikoyatini (protestini) qaytarib olishda kassatsiya instansiyasi sudi qaror chiqaradi va bu qaror bilan, agar sud qarori ustidan boshqa shaxslar shikoyat qilmagan bo‘lsa, kassatsiya tartibida ish yuritishni tugatadi.
 
 Kassatsiya shikoyatini (protestini) qaytarib olish to‘g‘risidagi hujjat ishda qoldiriladi.
+
+> Izoh (qonun matni emas): Kassatsiya shikoyati ham qaytarib olinadi. Eslab qolish: 324¹⁸ — qaytarib olish.
 
 ## 324¹⁹-modda. Kassatsiya shikoyatini (protestini) ko‘rib chiqish tartibi
 
@@ -93,6 +105,8 @@ Ishni kassatsiya tartibida ko‘rib chiqish natijalari bo‘yicha qaror qabul qi
 
 Qarorning ko‘chirma nusxalari kassatsiya shikoyati (protesti) bergan shaxsga va ishda ishtirok etuvchi boshqa shaxslarga ushbu Kodeksning 324¹¹-moddasida nazarda tutilgan tartibda yuboriladi.
 
+> Izoh (qonun matni emas): Kassatsiya sudi qarorni qonuniyligi bo‘yicha tekshiradi. Eslab qolish: 324¹⁹ — tartib.
+
 ## 324²⁰-modda. Kassatsiya instansiyasi sudining vakolatlari
 
 Birinchi instansiya sudining qarori ustidan kassatsiya shikoyatini (protestini) ko‘rib chiqish natijalariga ko‘ra, kassatsiya instansiyasi sudi quyidagi qarorlardan birini qabul qiladi:
@@ -113,11 +127,15 @@ Kassatsiya instansiyasi sudining qarori chiqarilganidan keyin darhol o‘qib esh
 
 Kassatsiya instansiyasi sudining qarori ustidan taftish tartibida shikoyat (protest) berilishi mumkin.
 
+> Izoh (qonun matni emas): Kassatsiya sudi qarorni qoldiradi, o‘zgartiradi, bekor qiladi yoki ishni tugatadi. Eslab qolish: 324²⁰ — vakolat.
+
 ## 324²¹-modda. Sud hujjatini o‘zgartirish yoki bekor qilish uchun asoslar
 
 Sud hujjatining noqonuniyligi, asoslantirilmaganligi va adolatsizligi sud hujjatini kassatsiya tartibida o‘zgartirish yoki bekor qilish uchun asos bo‘ladi.
 
 Sudning mazmunan to‘g‘ri bo‘lgan hujjati faqat birgina yuzaki asoslarga ko‘ra bekor qilinishi **mumkin emas**.
+
+> Izoh (qonun matni emas): Bekor qilish asosi: noqonuniy, asoslantirilmagan yoki adolatsiz qaror. Eslab qolish: Noqonuniy – asossiz – adolatsiz.
 
 ## 324²²-modda. Kassatsiya instansiyasi sudining qarori
 
@@ -141,27 +159,33 @@ Kassatsiya instansiyasi sudining qarori chiqarilgan kundan e’tiboran qonuniy k
 
 Kassatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran **uch sutkadan** kechiktirmay ish bilan birga ijro etish uchun yuboriladi.
 
+> Izoh (qonun matni emas): Kassatsiya qarorida asoslar va xulosa yoziladi. Eslab qolish: 324²² — qaror.
+
 ## 324²³-modda. Taftish tartibida qayta ko‘rilishi mumkin bo‘lgan sud qarorlari
 
 Jinoyat ishlari bo‘yicha tuman (shahar) sudlarining, hududiy harbiy sudlarning apellyatsiya yoki kassatsiya tartibida ko‘rib chiqilgan qarorlari, shuningdek apellyatsiya yoki kassatsiya instansiyasi sudining qarorlari O‘zbekiston Respublikasi Oliy sudining Jinoyat ishlari bo‘yicha sudlov hay’ati tomonidan taftish tartibida ko‘rib chiqiladi.
+
+> Izoh (qonun matni emas): Taftishda apellyatsiya yoki kassatsiyada ko‘rilgan qarorlar Oliy sudda ko‘riladi. Eslab qolish: Taftish — Oliy sud.
 
 ## 324²⁴-modda. Sud hujjatlari ustidan taftish tartibida shikoyat berish huquqiga ega bo‘lgan shaxslar
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha o‘ziga nisbatan sud qarori chiqarilgan shaxs, jabrlanuvchi, ularning qonuniy vakillari, advokat va ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzgan organ birinchi instansiya sudining apellyatsiya yoki kassatsiya tartibida ko‘rib chiqilgan qarorlari, shuningdek apellyatsiya yoki kassatsiya instansiyasi sudining qarorlari ustidan taftish tartibida shikoyat berishga **haqlidir**.
 
+> Izoh (qonun matni emas): Taftish shikoyatini jazolangan shaxs, jabrlanuvchi, vakil va advokat beradi. Eslab qolish: 324²⁴ — shikoyat, 324²⁵ — protest.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 324¹³ | Kassatsiya shikoyati berish (protest keltirish) huquqi |
-| 324¹⁴ | Kassatsiya shikoyati (protesti) berish tartibi va muddati |
-| 324¹⁵ | Kassatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar |
-| 324¹⁶ | Kassatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari |
-| 324¹⁷ | Ishda ishtirok etuvchi shaxslarni xabardor qilish |
-| 324¹⁸ | Kassatsiya shikoyatini (protestini) qaytarib olish |
-| 324¹⁹ | Kassatsiya shikoyatini (protestini) ko‘rib chiqish tartibi |
-| 324²⁰ | Kassatsiya instansiyasi sudining vakolatlari |
-| 324²¹ | Sud hujjatini o‘zgartirish yoki bekor qilish uchun asoslar |
-| 324²² | Kassatsiya instansiyasi sudining qarori |
-| 324²³ | Taftish tartibida qayta ko‘rilishi mumkin bo‘lgan sud qarorlari |
-| 324²⁴ | Sud hujjatlari ustidan taftish tartibida shikoyat berish huquqiga ega bo‘lgan shaxslar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 324¹³ | Kassatsiya shikoyati berish (protest keltirish) huquqi | 324¹³ — kim beradi |
+| 324¹⁴ | Kassatsiya shikoyati (protesti) berish tartibi va muddati | 324¹⁴ — 6 oy |
+| 324¹⁵ | Kassatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar | 324¹⁵ = 324⁴ |
+| 324¹⁶ | Kassatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari | 324⁶ va 324¹⁶ — 15 sutka |
+| 324¹⁷ | Ishda ishtirok etuvchi shaxslarni xabardor qilish | 324¹⁷ — xabar |
+| 324¹⁸ | Kassatsiya shikoyatini (protestini) qaytarib olish | 324¹⁸ — qaytarib olish |
+| 324¹⁹ | Kassatsiya shikoyatini (protestini) ko‘rib chiqish tartibi | 324¹⁹ — tartib |
+| 324²⁰ | Kassatsiya instansiyasi sudining vakolatlari | 324²⁰ — vakolat |
+| 324²¹ | Sud hujjatini o‘zgartirish yoki bekor qilish uchun asoslar | Noqonuniy – asossiz – adolatsiz |
+| 324²² | Kassatsiya instansiyasi sudining qarori | 324²² — qaror |
+| 324²³ | Taftish tartibida qayta ko‘rilishi mumkin bo‘lgan sud qarorlari | Taftish — Oliy sud |
+| 324²⁴ | Sud hujjatlari ustidan taftish tartibida shikoyat berish huquqiga ega bo‘lgan shaxslar | 324²⁴ — shikoyat, 324²⁵ — protest |

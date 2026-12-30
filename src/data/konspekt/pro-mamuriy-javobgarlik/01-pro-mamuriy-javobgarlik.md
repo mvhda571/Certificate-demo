@@ -17,17 +17,21 @@ Ma’muriy javobgarlik to‘g‘risidagi qonunchilik ushbu Kodeks, O‘zbekiston
 
 Ushbu Kodeks qoidalari mazkur Kodeksga kiritilmagan qonunchilik hujjatlarida sodir etganlik uchun javobgarlik nazarda tutilgan ma’muriy huquqbuzarliklarga ham taalluqlidir.
 
+> Izoh (qonun matni emas): Ma’muriy javobgarlik qonunchiligi: shu Kodeks va boshqa ma’muriy javobgarlikka oid hujjatlar. Eslab qolish: 1 — qonun, 2 — vazifa, 3 — prinsip.
+
 ## 2-modda. Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning vazifalari
 
 Ma’muriy javobgarlik to‘g‘risidagi qonunchilik inson va jamiyat farovonligi yo‘lida fuqarolarning huquq va erkinliklarini, mulkni, davlat va jamoat tartibini, tabiiy muhitni muhofaza qilishni, ijtimoiy adolat va qonuniylikni ta’minlashni, ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning o‘z vaqtida va obyektiv ko‘rib chiqilishini, shuningdek bunday huquqbuzarliklarning oldini olishni, fuqarolarni O‘zbekiston Respublikasi Konstitutsiyasi va qonunlariga rioya etish ruhida tarbiyalashni o‘z oldiga vazifa qilib qo‘yadi.
 
 Bu vazifalarni amalga oshirish uchun ushbu Kodeks qanday harakat yoki harakatsizlik ma’muriy huquqbuzarlik hisoblanishini, ma’muriy huquqbuzarlikni sodir etgan shaxsga nisbatan qaysi organ (mansabdor shaxs) tomonidan qay tartibda qanaqa ma’muriy jazo qo‘llanilishi va ijro etilishini belgilaydi.
 
+> Izoh (qonun matni emas): Vazifasi: fuqaro huquqi, mulk, davlat va jamoat tartibi, tabiatni himoya qilish, huquqbuzarlikning oldini olish. Eslab qolish: 1 — qonun, 2 — vazifa, 3 — prinsip.
+
 ## 3-modda. Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning prinsiplari
 
 Ma’muriy javobgarlik to‘g‘risidagi qonunchilik qonuniylik, fuqarolarning qonun oldida tengligi, demokratizm, insonparvarlik, odillik va ayb uchun javobgarlikning muqarrarligi prinsiplariga asoslanadi.
 
-> Izoh (qonun matni emas): Prinsiplar: qonuniylik, tenglik, demokratizm, insonparvarlik, odillik, muqarrarlik. Eslab qolish: Q-T-D-I-O-M.
+> Izoh (qonun matni emas): Prinsiplar: qonuniylik, tenglik, demokratizm, insonparvarlik, odillik, javobgarlik muqarrarligi. Eslab qolish: 1 — qonun, 2 — vazifa, 3 — prinsip.
 
 ## 4-modda. Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida O‘zbekiston Respublikasining vakolatlari
 
@@ -41,6 +45,8 @@ ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida Qoraqalpog‘iston
 
 viloyatlar va Toshkent shahar hokimiyat vakillik organlari hamda hokimlari ma’muriy javobgarlik nazarda tutiladigan qaror qabul qilishlari mumkin bo‘lgan masalalar doirasini belgilash.
 
+> Izoh (qonun matni emas): Ma’muriy jazo va asosiy qoidalarni O‘zbekiston Respublikasi darajasida belgilash. Eslab qolish: 4 — respublika, 5 — Qoraqalpog‘iston.
+
 ## 5-modda. Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida Qoraqalpog‘iston Respublikasining vakolatlari
 
 Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida quyidagilar Qoraqalpog‘iston Respublikasi ixtiyoriga beriladi:
@@ -49,11 +55,15 @@ jamoat tartibini saqlash masalalari bo‘yicha, basharti bu masalalar ushbu Kode
 
 ushbu Kodeksning 90, 109, 110, 161-moddalariga, 164-moddasining ikkinchi qismiga, 168-moddasiga binoan buzilishi ma’muriy javobgarlikka sabab bo‘ladigan qoidalarni belgilash.
 
+> Izoh (qonun matni emas): Qoraqalpog‘iston ham ayrim masalalarda (tartib, ofat, epidemiya) javobgarlik belgilay oladi. Eslab qolish: 4 — respublika, 5 — Qoraqalpog‘iston.
+
 ## 7-modda. Ma’muriy huquqbuzarliklarning oldini olish
 
 Davlat organlari, fuqarolarning o‘zini o‘zi boshqarish organlari, jamoat birlashmalari ma’muriy huquqbuzarliklarning oldini olish, ularning sodir etilishiga olib keluvchi sabablar va sharoitlarni aniqlash hamda bartaraf etishga, fuqarolarni ongli, intizomli bo‘lish, O‘zbekiston Respublikasi Konstitutsiyasi va qonunlariga rioya qilish ruhida tarbiyalashga yo‘naltirilgan tadbirlar ishlab chiqadilar va ularni amalga oshiradilar.
 
 Mahalliy ijro etuvchi hokimiyat organlari O‘zbekiston Respublikasi Konstitutsiyasiga, Qoraqalpog‘iston Respublikasi hududida esa Qoraqalpog‘iston Respublikasi Konstitutsiyasiga ham muvofiq qonuniylik, huquq-tartibot va fuqarolar xavfsizligini ta’min eta borib, o‘z hududlarida barcha davlat organlari va jamoat birlashmalarining ma’muriy huquqbuzarliklarning oldini olish borasidagi ishlarini muvofiqlashtirib turadilar, ichki ishlar organlari, bolalar masalalari bo‘yicha komissiyalar hamda ularga hisobdor ma’muriy huquqbuzarlik bilan kurash olib boruvchi boshqa organlar faoliyatiga rahbarlik qiladilar.
+
+> Izoh (qonun matni emas): Davlat organlari, mahalla va jamoat birlashmalari huquqbuzarlikning oldini oladi, sababini aniqlaydi. Eslab qolish: 7 — oldini ol.
 
 ## 8-modda. Ma’muriy huquqbuzarlik uchun ta’sir ko‘rsatish choralarini qo‘llanish vaqtida qonuniylikni ta’minlash
 
@@ -64,6 +74,8 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish qonuniylikka rioya 
 Tegishli vakolat berilgan organlar va mansabdor shaxslar ma’muriy ta’sir ko‘rsatish choralarini o‘z vakolatlari doirasida qo‘llaydilar.
 
 Ma’muriy huquqbuzarlik uchun ta’sir ko‘rsatish choralarini qo‘llanish chog‘ida qonunchilik talablariga rioya etilishi vakolatli yuqori turuvchi organlar va mansabdor shaxslar tomonidan muntazam ravishda nazorat qilib turilishi bilan, prokuror nazorati bilan, shikoyat berish huquqi bilan ta’minlanadi.
+
+> Izoh (qonun matni emas): Hech kim qonundagi asos va tartibsiz ma’muriy jazolanmaydi. Eslab qolish: 8 — qonunsiz jazo yo‘q.
 
 ## 9-modda. Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning amal qilishi
 
@@ -81,15 +93,17 @@ O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan maxsus huquqiy reji
 
 Daxlsizlikka, immunitetga ega bo‘lgan shaxslarning ma’muriy javobgarligi masalasi O‘zbekiston Respublikasi qonun hujjatlariga muvofiq hal qilinadi.
 
+> Izoh (qonun matni emas): Huquqbuzarlik sodir etilgan vaqt va joydagi qonun qo‘llanadi. Yengillashtiruvchi qonun orqaga qaytadi, og‘irlashtiruvchisi qaytmaydi. Eslab qolish: Yengili orqaga qaytadi.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 1 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilik |  |
-| 2 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning vazifalari |  |
-| 3 | Prinsiplar: qonuniylik, tenglik, demokratizm, insonparvarlik, odillik, muqarrarlik | Q-T-D-I-O-M |
-| 4 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida O‘zbekiston Respublikasining vakolatlari |  |
-| 5 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida Qoraqalpog‘iston Respublikasining vakolatlari |  |
-| 7 | Ma’muriy huquqbuzarliklarning oldini olish |  |
-| 8 | Ma’muriy huquqbuzarlik uchun ta’sir ko‘rsatish choralarini qo‘llanish vaqtida qonuniylikni ta’minlash |  |
-| 9 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning amal qilishi |  |
+| 1 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilik | 1 — qonun, 2 — vazifa, 3 — prinsip |
+| 2 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning vazifalari | 1 — qonun, 2 — vazifa, 3 — prinsip |
+| 3 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning prinsiplari | 1 — qonun, 2 — vazifa, 3 — prinsip |
+| 4 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida O‘zbekiston Respublikasining vakolatlari | 4 — respublika, 5 — Qoraqalpog‘iston |
+| 5 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilik sohasida Qoraqalpog‘iston Respublikasining vakolatlari | 4 — respublika, 5 — Qoraqalpog‘iston |
+| 7 | Ma’muriy huquqbuzarliklarning oldini olish | 7 — oldini ol |
+| 8 | Ma’muriy huquqbuzarlik uchun ta’sir ko‘rsatish choralarini qo‘llanish vaqtida qonuniylikni ta’minlash | 8 — qonunsiz jazo yo‘q |
+| 9 | Ma’muriy javobgarlik to‘g‘risidagi qonunchilikning amal qilishi | Yengili orqaga qaytadi |

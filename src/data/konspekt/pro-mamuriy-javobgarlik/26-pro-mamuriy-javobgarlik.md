@@ -21,6 +21,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n baravari**, mansabdor shaxslarga esa — **ellik baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Litsenziyasiz yo‘lovchi tashish. Eslab qolish: 176³ — kira.
+
 ## 176⁴-modda. Taksilarni yagona tanish belgilari bilan jihozlashga doir talablarni buzish
 
 Yagona tanish belgilari bilan jihozlanmagan yoki belgilangan talablar buzilgan holda jihozlangan taksilarni yo‘lga chiqarish, —
@@ -30,6 +32,8 @@ transport vositalarining texnik holati va ulardan foydalanish uchun mas’ul bo�
 Belgilangan tartibda yagona tanish belgilari bilan to‘liq jihozlangan taksilarning haydovchilari tomonidan mazkur belgilardan qasddan foydalanmaslik yoki ular shikastlanganligiga qaramay yo‘lovchilarni tashish, —
 
 fuqarolarga bazaviy hisoblash miqdorining **bir baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Taksini yagona belgilar bilan jihozlamaslik. Eslab qolish: 176⁴ — shashka.
 
 ## 177-modda. O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish
 
@@ -41,6 +45,8 @@ Xuddi shunday huquqbuzarliklar ma’muriy jazo chorasi qo‘llanilganidan keyin 
 
 huquqbuzarlik ashyolarini musodara qilib, bazaviy hisoblash miqdorining **o‘ttiz baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Birovning tovar belgisi yoki nomidan noqonuniy foydalanish. Eslab qolish: 177 — brend, 177¹ — asar, 177² — ixtiro.
+
 ## 177¹-modda. Mualliflik huquqini va turdosh huquqlarni buzish
 
 Asarlardan yoki turdosh huquqlar obyektlaridan qonunga xilof ravishda foydalanish, xuddi shuningdek asarlarning yoki turdosh huquqlar obyektlarining kontrafakt nusxalarini takrorlash, tarqatish, barchaning e’tiboriga yetkazish yoxud asarlarning yoki turdosh huquqlar obyektlarining nusxalarida ularning tayyorlovchilari haqida, ularni ishlab chiqarish joylari to‘g‘risida, shuningdek mualliflik huquqining va turdosh huquqlarning egalari haqida yolg‘on axborotni ko‘rsatish, —
@@ -51,6 +57,8 @@ Xuddi shunday huquqbuzarliklar ma’muriy jazo chorasi qo‘llanilganidan keyin 
 
 asarlarning va turdosh huquqlar obyektlarining kontrafakt nusxalarini, shuningdek ularni takrorlash hamda tarqatish uchun foydalaniladigan materiallar va uskunalarni hamda boshqa huquqbuzarlik sodir etish qurollarini musodara qilib, fuqarolarga bazaviy hisoblash miqdorining **o‘n besh baravaridan o‘ttiz baravarigacha**, mansabdor shaxslarga esa — **o‘ttiz baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Mualliflik huquqini buzish. Eslab qolish: 177 — brend, 177¹ — asar, 177² — ixtiro.
+
 ## 177²-modda. Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish
 
 Tegishli patentlangan ixtironi, foydali modelni, sanoat namunasini o‘z ichiga olgan mahsulotni yoki buyumni ruxsatsiz tayyorlash, qo‘llash, import qilish, sotishga taklif etish, sotish, fuqarolik muomalasiga boshqa yo‘sinda kiritish yoki shu maqsadda saqlab turish, shuningdek ixtiro patenti bilan muhofaza qilinayotgan usulni qo‘llash yoxud bevosita ixtiro patenti bilan muhofaza qilinayotgan usul bilan tayyorlangan mahsulotni fuqarolik muomalasiga kiritish yoki shu maqsadda saqlab turish, muhofaza qilinadigan integral mikrosxema topologiyasini, shu topologiyali integral mikrosxemani yoki shunday integral mikrosxemani o‘z ichiga olgan buyumni ruxsatsiz qo‘llash, O‘zbekiston Respublikasiga olib kirish, sotuvga qo‘yish, sotish, takrorlash va boshqacha tarzda fuqarolik muomalasiga kiritish, patentlangan seleksiya yutug‘ini ruxsatsiz yetishtirish va takror yetishtirish (ko‘paytirish), nav yoki nasllilik konditsiyalariga yetkazish, seleksiya yutug‘idan ruxsatsiz foydalangan holda yaratilgan mahsulotni sotishga taklif etish, sotish, O‘zbekiston Respublikasiga olib kirish, O‘zbekiston Respublikasidan olib chiqish va boshqacha tarzda fuqarolik muomalasiga kiritish yoki saqlash, —
@@ -60,6 +68,8 @@ huquqbuzarlik ashyolarini musodara qilib, fuqarolarga bazaviy hisoblash miqdorin
 Xuddi shunday huquqbuzarliklar ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 huquqbuzarlik ashyolarini musodara qilib, fuqarolarga bazaviy hisoblash miqdorining **o‘n baravaridan yigirma baravarigacha**, mansabdor shaxslarga esa — **yigirma baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Ixtiro, sanoat namunasi va nav huquqini buzish. Eslab qolish: 177 — brend, 177¹ — asar, 177² — ixtiro.
 
 ## 178-modda. Raqobat to‘g‘risidagi qonunchilikni va iste’molchilarning huquqlari to‘g‘risidagi qonunchilikni buzish
 
@@ -115,6 +125,8 @@ Ushbu moddaning to‘qqizinchi va o‘ninchi qismlarida nazarda tutilgan huquqbu
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Raqobat va iste’molchi huquqi qonunini buzish. Eslab qolish: 178 — iste’molchi.
+
 ## 178¹-modda. Reklama to‘g‘risidagi qonunchilikni buzish
 
 Fuqarolar va mansabdor shaxslar tomonidan reklama axborotiga taalluqli hujjatlar va materiallarni vakolatli davlat organiga belgilangan muddatda taqdim etmaganlik yoki atayin noto‘g‘ri ma’lumotlar taqdim etganlik, shuningdek vakolatli davlat organining reklama to‘g‘risidagi qonunchilikning buzilishini tugatish haqidagi ko‘rsatmasini o‘z muddatida bajarmaganlik —
@@ -129,17 +141,23 @@ Ushbu moddaning birinchi yoki ikkinchi qismlarida nazarda tutilgan huquqbuzarlik
 
 bazaviy hisoblash miqdorining **yetti baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Reklama qonunini buzish. Eslab qolish: 178¹ — reklama.
+
 ## 179-modda. Auditorning qonunchilik buzilganligi hollarini yashirishi, bila turib soxta auditorlik hisobotini yoki auditorlik xulosasini tuzishi
 
 Auditorning auditorlik tekshiruvini o‘tkazish chog‘ida o‘zi aniqlagan buxgalteriya hisobini yuritishga, shuningdek moliyaviy hisobot tuzishga doir qonunchilikda belgilangan talablar buzilganligi hollarini yashirishi, xuddi shuningdek auditorning bila turib soxta auditorlik hisobotini yoki auditorlik xulosasini tuzishi —
 
 bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Auditorning qoidabuzarlikni yashirishi yoki soxta xulosa berishi. Eslab qolish: 179 — auditor yolg‘oni, 179¹ — auditdan qochish.
+
 ## 179¹-modda. Majburiy auditorlik tekshiruvini o‘tkazishdan bosh tortish
 
 Xo‘jalik yurituvchi subyektning majburiy auditorlik tekshiruvini o‘tkazishdan bosh tortishi —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Majburiy auditdan bosh tortish. Eslab qolish: 179 — auditor yolg‘oni, 179¹ — auditdan qochish.
 
 ## 179²-modda. Fuqarolarning jamg‘arib boriladigan pensiya ta’minoti to‘g‘risidagi qonunchilikni buzish
 
@@ -159,6 +177,8 @@ Fuqarolarning shaxsiy jamg‘arib boriladigan pensiya hisobvaraqlaridagi mablag�
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Jamg‘arib boriladigan pensiya qonunini buzish. Eslab qolish: 179² — pensiya jamg‘armasi.
+
 ## 179³-modda. Jinoiy faoliyatdan olingan daromadlarni legallashtirishga, terrorizmni moliyalashtirishga va ommaviy qirg‘in qurolini tarqatishni moliyalashtirishga qarshi kurashish to‘g‘risidagi qonunchilikni buzish
 
 Ichki nazoratni, mijozlarni lozim darajada tekshirish natijalarini hujjatlashtirish va saqlashni, tavakkalchiliklarni aniqlash, baholash va hujjatlar bilan qayd etishni tashkil qilish va amalga oshirishga doir talablarni buzish, operatsiyani amalga oshirishni rad etish, xuddi shuningdek maxsus vakolatli davlat organiga shubhali operatsiyalar haqidagi axborotni taqdim etmaslik, o‘z vaqtida taqdim etmaslik yoki noto‘g‘ri axborot taqdim etganlik, qonunchilik talablarining pul mablag‘larini yoki boshqa mol-mulkni ishga solmay to‘xtatib qo‘yishga yoki operatsiyalarni to‘xtatib turishga oid qismini ijro etmaslik, —
@@ -173,6 +193,8 @@ Ushbu moddaning birinchi yoki ikkinchi qismida nazarda tutilgan huquqbuzarlik ma
 
 bazaviy hisoblash miqdorining **o‘ttiz baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Jinoiy pulni legallashtirishga qarshi ichki nazorat qoidasini buzish. Eslab qolish: 179³ — iflos pul nazorati.
+
 ## 179⁴-modda. Birja faoliyati to‘g‘risidagi qonunchilikni buzish
 
 Birjalar faoliyatini tartibga soluvchi vakolatli organlarning qoidabuzarliklarni bartaraf etish to‘g‘risidagi ko‘rsatmalarini bajarmaslik —
@@ -183,26 +205,30 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **o‘n baravaridan yigirma baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Birja qonunini buzish. Eslab qolish: 179⁴ — birja.
+
 ## 179⁵-modda. Qasddan to‘lovga qobiliyatsizlikka olib kelish
 
 Yuridik shaxsning mansabdor shaxsi, muassisi (ishtirokchisi) yoki mol-mulkining mulkdori yoki jismoniy shaxs yoxud yakka tartibdagi tadbirkor tomonidan shaxsiy manfaatlarini yoki boshqa shaxslarning manfaatlarini ko‘zlab sodir etilgan qasddan to‘lovga qobiliyatsizlikka olib kelish, ya’ni to‘lovga qobiliyatsizlikni qasddan yuzaga keltirish yoki ko‘paytirish, ushbu yakka tartibdagi tadbirkorning yoki yuridik yoxud jismoniy shaxsning to‘lovga qobiliyatsizligiga olib kelsa, kreditorlarga zarar yetkazilishiga sabab bo‘lsa, —
 
 bazaviy hisoblash miqdorining **ellik baravaridan bir yuz ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Qasddan bankrotlikka olib kelish. Eslab qolish: 179⁵ — ataylab bankrot.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 176³ | Avtomobil transportida yo‘lovchilar tashish faoliyati bilan litsenziyasiz shug‘ullanish |
-| 176⁴ | Taksilarni yagona tanish belgilari bilan jihozlashga doir talablarni buzish |
-| 177 | O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish |
-| 177¹ | Mualliflik huquqini va turdosh huquqlarni buzish |
-| 177² | Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish |
-| 178 | Raqobat to‘g‘risidagi qonunchilikni va iste’molchilarning huquqlari to‘g‘risidagi qonunchilikni buzish |
-| 178¹ | Reklama to‘g‘risidagi qonunchilikni buzish |
-| 179 | Auditorning qonunchilik buzilganligi hollarini yashirishi, bila turib soxta auditorlik hisobotini yoki auditorlik xulosasini tuzishi |
-| 179¹ | Majburiy auditorlik tekshiruvini o‘tkazishdan bosh tortish |
-| 179² | Fuqarolarning jamg‘arib boriladigan pensiya ta’minoti to‘g‘risidagi qonunchilikni buzish |
-| 179³ | Jinoiy faoliyatdan olingan daromadlarni legallashtirishga, terrorizmni moliyalashtirishga va ommaviy qirg‘in qurolini tarqatishni moliyalashtirishga qarshi kurashish to‘g‘risidagi qonunchilikni buzish |
-| 179⁴ | Birja faoliyati to‘g‘risidagi qonunchilikni buzish |
-| 179⁵ | Qasddan to‘lovga qobiliyatsizlikka olib kelish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 176³ | Avtomobil transportida yo‘lovchilar tashish faoliyati bilan litsenziyasiz shug‘ullanish | 176³ — kira |
+| 176⁴ | Taksilarni yagona tanish belgilari bilan jihozlashga doir talablarni buzish | 176⁴ — shashka |
+| 177 | O‘zganing tovar belgisidan, xizmat ko‘rsatish belgisidan, geografik ko‘rsatkichidan, tovar kelib chiqqan joy nomidan yoki adashtirib yuborish darajasida ular bilan o‘xshash bo‘lgan belgilardan shu turdagi tovarlarga (xizmatlarga) nisbatan qonunga xilof ravishda foydalanish yoxud o‘zganing firma nomidan qonunga xilof ravishda foydalanish | 177 — brend, 177¹ — asar, 177² — ixtiro |
+| 177¹ | Mualliflik huquqini va turdosh huquqlarni buzish | 177 — brend, 177¹ — asar, 177² — ixtiro |
+| 177² | Ixtiroga, foydali modelga, sanoat namunasiga, integral mikrosxema topologiyasiga va seleksiya yutug‘iga bo‘lgan huquqlarni buzish | 177 — brend, 177¹ — asar, 177² — ixtiro |
+| 178 | Raqobat to‘g‘risidagi qonunchilikni va iste’molchilarning huquqlari to‘g‘risidagi qonunchilikni buzish | 178 — iste’molchi |
+| 178¹ | Reklama to‘g‘risidagi qonunchilikni buzish | 178¹ — reklama |
+| 179 | Auditorning qonunchilik buzilganligi hollarini yashirishi, bila turib soxta auditorlik hisobotini yoki auditorlik xulosasini tuzishi | 179 — auditor yolg‘oni, 179¹ — auditdan qochish |
+| 179¹ | Majburiy auditorlik tekshiruvini o‘tkazishdan bosh tortish | 179 — auditor yolg‘oni, 179¹ — auditdan qochish |
+| 179² | Fuqarolarning jamg‘arib boriladigan pensiya ta’minoti to‘g‘risidagi qonunchilikni buzish | 179² — pensiya jamg‘armasi |
+| 179³ | Jinoiy faoliyatdan olingan daromadlarni legallashtirishga, terrorizmni moliyalashtirishga va ommaviy qirg‘in qurolini tarqatishni moliyalashtirishga qarshi kurashish to‘g‘risidagi qonunchilikni buzish | 179³ — iflos pul nazorati |
+| 179⁴ | Birja faoliyati to‘g‘risidagi qonunchilikni buzish | 179⁴ — birja |
+| 179⁵ | Qasddan to‘lovga qobiliyatsizlikka olib kelish | 179⁵ — ataylab bankrot |

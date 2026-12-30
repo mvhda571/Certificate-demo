@@ -17,6 +17,8 @@ Vasiylikka olinganning zarariga g‘arazli maqsadlarni ko‘zlab vasiylikdan yok
 
 bazaviy hisoblash miqdorining **ikki baravaridan besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Vasiyning vakolatini g‘araz bilan ishlatishi yoki bolani qarovsiz qoldirishi. Eslab qolish: 48 — yomon vasiy.
+
 ## 49-modda. Mehnat va mehnatni muhofaza qilish to‘g‘risidagi qonunchilikni buzish
 
 Mansabdor shaxs tomonidan mehnat va mehnatni muhofaza qilish to‘g‘risidagi qonunchilikni buzish, —
@@ -31,11 +33,15 @@ Ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarlikni voyaga yetmaga
 
 bazaviy hisoblash miqdorining **o‘n baravaridan yigirma baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Mansabdorning mehnat va mehnat muhofazasi qonunini buzishi. Eslab qolish: 49 — ishchining haqqi.
+
 ## 49¹-modda. Voyaga yetmagan shaxslarning mehnatidan foydalanishga yo‘l qo‘yilmasligi to‘g‘risidagi talablarni buzish
 
 Voyaga yetmagan shaxs mehnatidan uning sog‘lig‘iga, xavfsizligiga yoki axloq-odobiga ziyon yetkazishi mumkin bo‘lgan ishlarda foydalanish, —
 
 bazaviy hisoblash miqdorining **o‘n baravaridan yigirma baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): 18 yoshgachani sog‘lig‘iga zararli ishda ishlatish. Eslab qolish: 49¹ — bola mehnati.
 
 ## 49²-modda. Ish beruvchining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilik talablarini bajarmaslik
 
@@ -47,6 +53,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha**, mansabdor shaxslarga esa — **o‘n besh baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Ish beruvchining javobgarligini majburiy sug‘urta qilmasligi. Eslab qolish: 49² — sug‘urta.
+
 ## 49³-modda. Vaqtincha mehnatga qobiliyatsizlik, homiladorlik va tug‘ish nafaqalarini to‘lash bo‘yicha majburiyatdan bo‘yin tovlash
 
 Vaqtincha mehnatga qobiliyatsizlik, homiladorlik va tug‘ish nafaqalarini qonunchilikda belgilangan miqdorlarda to‘lash bo‘yicha majburiyatdan bo‘yin tovlash, —
@@ -57,6 +65,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 bazaviy hisoblash miqdorining **o‘n besh baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Kasallik, homiladorlik va tug‘ish nafaqasini to‘lamaslik. Eslab qolish: 49³ — nafaqa.
+
 ## 49⁴-modda. Xorijiy ishchi kuchini O‘zbekiston Respublikasiga jalb qilish va undan foydalanish tartibini buzish
 
 Xorijiy ishchi kuchini O‘zbekiston Respublikasiga jalb qilish va undan foydalanish tartibini buzish, —
@@ -66,6 +76,8 @@ fuqarolarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takroran sodir etilgan bo‘lsa, —
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha**, mansabdor shaxslarga esa — **yigirma besh baravaridan ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Xorijiy ishchi kuchini jalb qilish tartibini buzish. Eslab qolish: 49⁴ — xorijiy ishchi.
 
 ## 50-modda. Aholini ish bilan ta’minlash to‘g‘risidagi qonunchilikni buzish
 
@@ -81,6 +93,8 @@ Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan huquqbuzarlikla
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **yigirma baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Ajratilgan ish o‘rinlariga ehtiyojmandlarni olmaslik va bandlik qonunini buzish. Eslab qolish: 50 — bandlik.
+
 ## 50¹-modda. Xususiy bandlik agentliklari to‘g‘risidagi qonunchilikni buzish
 
 Mansabdor shaxs tomonidan xususiy bandlik agentliklari to‘g‘risidagi qonunchilikni buzish, —
@@ -95,6 +109,8 @@ Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan huquqbuzarlikla
 
 bazaviy hisoblash miqdorining **yigirma besh baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Xususiy bandlik agentligi qoidalarini buzish. Eslab qolish: 50¹ — agentlik.
+
 ## 51-modda. Mehnatga ma’muriy tarzda majburlash
 
 Mehnatga biron-bir shaklda ma’muriy tarzda majburlash, bundan qonunda nazarda tutilgan hollar mustasno, —
@@ -104,6 +120,8 @@ bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda j
 Xuddi shunday huquqbuzarlik ta’lim tashkilotining pedagog xodimiga nisbatan sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yuz baravaridan bir yuz ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Majburiy mehnat — odamni ma’muriy yo‘l bilan ishlashga majburlash. Eslab qolish: 51 — majburlama.
 
 ## 51¹-modda. Nogironligi bo‘lgan shaxslarning huquqlari to‘g‘risidagi qonunchilikni buzish
 
@@ -115,17 +133,19 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **o‘n besh baravaridan o‘ttiz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Nogironligi borlar uchun bino, transport, axborotdan foydalanish sharoitini yaratmaslik. Eslab qolish: 51¹ — pandus.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 48 | Vasiylik huquqini suiiste’mol qilish |
-| 49 | Mehnat va mehnatni muhofaza qilish to‘g‘risidagi qonunchilikni buzish |
-| 49¹ | Voyaga yetmagan shaxslarning mehnatidan foydalanishga yo‘l qo‘yilmasligi to‘g‘risidagi talablarni buzish |
-| 49² | Ish beruvchining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilik talablarini bajarmaslik |
-| 49³ | Vaqtincha mehnatga qobiliyatsizlik, homiladorlik va tug‘ish nafaqalarini to‘lash bo‘yicha majburiyatdan bo‘yin tovlash |
-| 49⁴ | Xorijiy ishchi kuchini O‘zbekiston Respublikasiga jalb qilish va undan foydalanish tartibini buzish |
-| 50 | Aholini ish bilan ta’minlash to‘g‘risidagi qonunchilikni buzish |
-| 50¹ | Xususiy bandlik agentliklari to‘g‘risidagi qonunchilikni buzish |
-| 51 | Mehnatga ma’muriy tarzda majburlash |
-| 51¹ | Nogironligi bo‘lgan shaxslarning huquqlari to‘g‘risidagi qonunchilikni buzish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 48 | Vasiylik huquqini suiiste’mol qilish | 48 — yomon vasiy |
+| 49 | Mehnat va mehnatni muhofaza qilish to‘g‘risidagi qonunchilikni buzish | 49 — ishchining haqqi |
+| 49¹ | Voyaga yetmagan shaxslarning mehnatidan foydalanishga yo‘l qo‘yilmasligi to‘g‘risidagi talablarni buzish | 49¹ — bola mehnati |
+| 49² | Ish beruvchining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilik talablarini bajarmaslik | 49² — sug‘urta |
+| 49³ | Vaqtincha mehnatga qobiliyatsizlik, homiladorlik va tug‘ish nafaqalarini to‘lash bo‘yicha majburiyatdan bo‘yin tovlash | 49³ — nafaqa |
+| 49⁴ | Xorijiy ishchi kuchini O‘zbekiston Respublikasiga jalb qilish va undan foydalanish tartibini buzish | 49⁴ — xorijiy ishchi |
+| 50 | Aholini ish bilan ta’minlash to‘g‘risidagi qonunchilikni buzish | 50 — bandlik |
+| 50¹ | Xususiy bandlik agentliklari to‘g‘risidagi qonunchilikni buzish | 50¹ — agentlik |
+| 51 | Mehnatga ma’muriy tarzda majburlash | 51 — majburlama |
+| 51¹ | Nogironligi bo‘lgan shaxslarning huquqlari to‘g‘risidagi qonunchilikni buzish | 51¹ — pandus |

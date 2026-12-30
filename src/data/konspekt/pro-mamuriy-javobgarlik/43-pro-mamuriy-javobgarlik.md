@@ -15,9 +15,13 @@ XVIII bob. Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarning taalluqlilig
 
 Ma’muriy sudlar ma’muriy ishlarning muhokamasi chog‘ida ma’muriy huquqbuzarliklar aniqlangan hollarda ushbu Kodeksning 180 va 181-moddalarida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqadi.
 
+> Izoh (qonun matni emas): Ma’muriy sudlar muhokamada aniqlagan sudga hurmatsizlik va ajrimni bajarmaslik ishlarini ko‘radi. Eslab qolish: 245¹ iqtisodiy, 245⁴ fuqarolik, 245¹³ ma’muriy sud.
+
 ## 247-modda. Bolalar masalalari bo‘yicha komissiyalar
 
 Bolalar masalalari bo‘yicha tuman (shahar) komissiyalari voyaga yetmagan shaxslar sodir etgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqadi, bundan ushbu Kodeksning 194, 194¹, va 196¹-moddalarida nazarda tutilgan ishlar mustasno. Ushbu Kodeksning 61, 116¹, 116², 125, 125¹, 126, 127, 128, 128¹, 128², 128³, 128⁴, 128⁵, 128⁶, 129, 130, 131, 132, 133, 134, 135, 135¹, 136, 137, 138, 183, 185, 185¹, 220, 221-moddalarida nazarda tutilgan huquqbuzarliklar to‘g‘risidagi ishlar faqat o‘ziga mazkur huquqbuzarliklar to‘g‘risidagi ish kelib tushgan organ (mansabdor shaxs) uni bolalar masalalari bo‘yicha komissiyalarga ko‘rib chiqish uchun topshirgan hollardagina ushbu komissiyalar tomonidan ko‘rib chiqiladi. Bolalar masalalari bo‘yicha komissiyalar voyaga yetmaganlarning ota-onalariga yoki ular o‘rnini bosuvchi shaxslarga taalluqli bo‘lgan, ushbu Kodeks 47-moddasining oltinchi qismida nazarda tutilgan huquqbuzarliklar to‘g‘risidagi ishlarni ham ko‘rib chiqadi.
+
+> Izoh (qonun matni emas): Bolalar komissiyalari voyaga yetmaganlar ishlarini ko‘radi. Eslab qolish: 247 — bolalar.
 
 ## 248-modda. Ichki ishlar organlari
 
@@ -59,6 +63,8 @@ ushbu Kodeksning 206¹-moddasida nazarda tutilgan ma’muriy huquqbuzarlik aniql
 
 Ushbu moddaning to‘rtinchi qismida nazarda tutilgan ma’muriy huquqbuzarliklar bo‘yicha tuzilgan bayonnoma ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish vakolatiga ega bo‘lgan organga (mansabdor shaxsga) ushbu Kodeksning 282-moddasida belgilangan tartibda yuboriladi.
 
+> Izoh (qonun matni emas): Ichki ishlar organlari yo‘l harakati va moddada sanalgan boshqa ishlarni ko‘radi. Eslab qolish: 248 — IIO, eng ko‘p.
+
 ## 248¹-modda. O‘zbekiston Respublikasi Milliy gvardiyasi organlari
 
 O‘zbekiston Respublikasi Milliy gvardiyasi organlariga ushbu Kodeksning 56¹, 63-moddalarida, 72-moddasining birinchi va to‘rtinchi qismlarida (suvlarni ifloslantirish yoki bulg‘atish, suvto‘plagich inshootlarida suvni muhofaza qilish rejimini buzish, suv obyektlariga oqova suvlarni oqizishga yo‘l qo‘yish shartlari to‘g‘risidagi talablarni buzishga oid qismida, bundan yer osti suvlariga doir huquqbuzarliklar mustasno), 79-moddasining birinchi va to‘rtinchi qismlarida, 88-moddasida (bundan bitum eritish chog‘ida atmosfera havosini muhofaza qilish talablariga rioya etmaslik mustasno), 90-moddasining birinchi qismida, 91-moddasida (sanoat chiqindilarini, maishiy chiqindilarni va boshqa chiqindilarni to‘plash, tashish chog‘ida tabiatni muhofaza qilish talablarini buzishga oid qismida), 91¹-moddasining birinchi, ikkinchi va uchinchi qismlarida, 91², 161-moddalarida, 187-moddasining birinchi qismida, 188² va 192-moddalarida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar taalluqlidir.
@@ -79,11 +85,15 @@ O‘zbekiston Respublikasi Milliy gvardiyasining Muhim davlat obyektlarini qo‘
 
 O‘zbekiston Respublikasi Milliy gvardiyasi organlarining mansabdor shaxslari ushbu Kodeksning 61-moddasida, 79-moddasining uchinchi qismida, 90-moddasining ikkinchi, uchinchi va to‘rtinchi qismlarida, 90¹-moddasida, 91¹-moddasining to‘rtinchi qismida, 183, 184², 184³, 185-moddalarida, 185¹-moddasida (bundan bojxona to‘g‘risidagi qonunchilikni buzish bilan bog‘liq huquqbuzarliklar mustasno), 185², 185³, 186-moddalarida, 187-moddasining ikkinchi qismida, 188¹, 188³, 189, 189¹, 191, 194¹, 195¹-moddalarida, 196-moddasida (O‘zbekiston Respublikasi Milliy gvardiyasi organlariga taalluqli qismida) va 210¹-moddasida nazarda tutilgan ma’muriy huquqbuzarliklarni aniqlagan taqdirda, ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzadi hamda ushbu Kodeksning 282-moddasida belgilangan tartibda uni ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqishga vakolatli bo‘lgan organga (mansabdor shaxsga) ko‘rib chiqish uchun yuboradi.
 
+> Izoh (qonun matni emas): Milliy gvardiya organlari ko‘radigan ishlar. Eslab qolish: 248¹ — gvardiya, 248² — chegara.
+
 ## 248²-modda. O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari
 
 O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlariga ushbu Kodeksning 224-moddasida va 224¹-moddasining birinchi qismida, 225-moddasining birinchi, ikkinchi va uchinchi qismlarida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar taalluqlidir.
 
 O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari bo‘linmalarining boshliqlari va ularning o‘rinbosarlari O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari nomidan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqishga va jarima tarzida ma’muriy jazo chorasi qo‘llashga **haqli**.
+
+> Izoh (qonun matni emas): Chegara qo‘shinlari chegara rejimiga oid ishlarni ko‘radi. Eslab qolish: 248¹ — gvardiya, 248² — chegara.
 
 ## 249-modda. Davlat yong‘in nazorati organlari
 
@@ -101,6 +111,8 @@ tumanlar (shaharlar), o‘ta muhim davlat ahamiyatiga molik yoki yong‘in va po
 
 tumanlar (shaharlar), o‘ta muhim davlat ahamiyatiga molik yoki yong‘in va portlash xavfi yuqori bo‘lgan obyektlardagi, yong‘in nazorati bo‘yicha davlat inspektorlari — fuqarolarga bazaviy hisoblash miqdorining **bir baravari**, mansabdor shaxslarga esa — **o‘n baravarigacha** miqdorda jarima solishga.
 
+> Izoh (qonun matni emas): Yong‘in nazorati organlari yong‘in xavfsizligi ishlarini ko‘radi. Eslab qolish: 249 — 101.
+
 ## 249¹-modda. O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi organlari
 
 Ushbu Kodeksning 100-moddasida (yoritish uchun elektr energiyasidan xo‘jasizlarcha foydalanishga oid qismida), 119, 132, 133¹ (kichik hajmli kemalarga nisbatan) va 204¹-moddalarida nazarda tutilgan huquqbuzarliklar aniqlangan taqdirda, O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi organlarining mansabdor shaxslari ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzadi.
@@ -112,6 +124,8 @@ Ushbu Kodeksning 100-moddasida (yoritish uchun elektr energiyasidan xo‘jasizla
 Ushbu Kodeksning 119, 132 va 1331-moddalarida (kichik hajmli kemalarga nisbatan) nazarda tutilgan ma’muriy huquqbuzarliklar sodir etilgan taqdirda, ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi Kichik hajmli kemalar inspeksiyasining mansabdor shaxslari tomonidan tuziladi.
 
 O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi Kichik hajmli kemalar inspeksiyasining boshlig‘i, katta ofitseri va bosh mutaxassisi, shuningdek favqulodda vaziyatlar hududiy boshqarmalarining bosh inspektorlari Kichik hajmli kemalar inspeksiyasining mansabdor shaxslaridir.
+
+> Izoh (qonun matni emas): Favqulodda vaziyatlar vazirligi vakolatidagi ishlar. Eslab qolish: 249¹ — FVV.
 
 ## 250-modda. Temir yo‘l transporti va metropoliten organlari
 
@@ -131,11 +145,15 @@ bosh sanitariya vrachi (tibbiy-sanitariya xizmati boshlig‘ining o‘rinbosari)
 
 Yo‘lovchilar poyezdining boshlig‘i (yo‘lovchilar poyezdining mexanik-brigadiri), yo‘l ustasi, bo‘linma (qorovul), komandaning, o‘t o‘chirish poyezdining, harbiylashtirilgan qo‘riqlash bo‘linmasining (qorovul) boshlig‘i, bosh sanitariya vrachi (tibbiy-sanitariya xizmati boshlig‘ining o‘rinbosari), Markaziy sanitariya-epidemiologiya stansiyasining bosh sanitariya vrachi, sanitariya-epidemiologiya stansiyasining bosh sanitariya vrachi soladigan jarimaning miqdori bazaviy hisoblash miqdorining ikkidan bir qismi miqdoridan oshmasligi kerak.
 
+> Izoh (qonun matni emas): Temir yo‘l va metro organlari o‘z sohasi ishlarini ko‘radi. Eslab qolish: 250 temir yo‘l, 251 havo, 252 suv, 254 shahar.
+
 ## 251-modda. Havo transporti organlari
 
 O‘zbekiston Respublikasi Transport vazirligi huzuridagi Fuqaro aviatsiyasi agentligi ushbu Kodeksning 116, 116³, 117-moddalarida, 142-moddasining birinchi qismida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar taalluqli bo‘lgan havo transporti organidir.
 
 O‘zbekiston Respublikasi Transport vazirligi huzuridagi Fuqaro aviatsiyasi agentligi direktori va uning o‘rinbosari, O‘zbekiston Respublikasi Transport vazirligi huzuridagi Fuqaro aviatsiyasi agentligi boshqarmalarining va bo‘limlarining boshliqlari havo transporti organlari nomidan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga va ma’muriy jazo choralarini qo‘llashga **haqlidir**.
+
+> Izoh (qonun matni emas): Fuqaro aviatsiyasi agentligi havo transporti ishlarini ko‘radi. Eslab qolish: 250 temir yo‘l, 251 havo, 252 suv, 254 shahar.
 
 ## 252-modda. Suv transporti organlari
 
@@ -143,11 +161,15 @@ Suv transporti organlariga ushbu Kodeksning 53-moddasida, 56¹-moddasining birin
 
 Port boshliqlari va ularning o‘rinbosarlari, pristan va vokzallarning boshliqlari, port, pristan va vokzallarning navbatchi ma’murlari, port hududlari boshliqlari va shlyuz boshliqlari, kemalarning kapitanlari, ularning yordamchilari va shturmanlari, kema qatnovi inspeksiyalarining katta inspektorlari va inspektorlari, kema taftishchilari, port, pristan joylashgan yerdagi idoraviy harbiylashtirilgan qo‘riqlash bo‘linmasining yuqori mansabdor shaxsi (birlashgan otryad boshlig‘i, otryad boshlig‘i, komandir, yong‘indan saqlash yo‘riqchisi) suv transporti organlari nomidan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqish va ma’muriy jazo qo‘llanishga **haqlidirlar**.
 
+> Izoh (qonun matni emas): Suv transporti organlari o‘z sohasi ishlarini ko‘radi. Eslab qolish: 250 temir yo‘l, 251 havo, 252 suv, 254 shahar.
+
 ## 254-modda. Shahar va shaharlararo yo‘lovchi tashiydigan avtomobil transporti va elektr transporti organlari
 
 Shahar va shaharlararo yo‘lovchilar tashiydigan avtomobil transporti va elektr transporti organlariga ushbu Kodeksning 56¹-moddasining birinchi qismida (shahar, shaharlararo avtomobil transportida va elektr transportida maxsus ajratilmagan joylarda tamaki mahsulotini iste’mol qilganlik uchun), 121, 123, 124-moddalarida, 142-moddasining uchinchi qismida, 143, 144, 145-moddalarida, 146-moddasining birinchi va ikkinchi qismlarida (shahar, shaharlararo avtomobil transportida va elektr transportida sodir etilgan huquqbuzarliklar qismi) nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar taalluqlidir.
 
 Shahar va shaharlararo yo‘lovchilar tashiydigan avtomobil transporti va elektr transporti nazoratchi-taftishchilari, chipta tekshiruvchilari va tegishli vakolati bo‘lgan boshqa xodimlari ushbu moddaning birinchi qismida ko‘rsatilgan organlar nomidan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rib chiqish va ma’muriy jazo qo‘llanishga **haqlidirlar**.
+
+> Izoh (qonun matni emas): Shahar va shaharlararo yo‘lovchi transporti organlari chiptasiz yurish kabi ishlarni ko‘radi. Eslab qolish: 250 temir yo‘l, 251 havo, 252 suv, 254 shahar.
 
 ## 254¹-modda. O‘zbekiston Respublikasi Transport vazirligi huzuridagi Transport nazorati inspeksiyasi organlari
 
@@ -163,19 +185,21 @@ Ushbu Kodeksning 119, 132 va 133¹-moddalarida (kemalarga oid qismida), 198⁹-m
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma ushbu Kodeksning 282-moddasida belgilangan tartibda sudga ko‘rib chiqish uchun yuboriladi.
 
+> Izoh (qonun matni emas): Transport nazorati inspeksiyasi vakolati. Eslab qolish: 254¹ — transport nazorati.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 245¹³ | Ma’muriy sudlar |
-| 247 | Bolalar masalalari bo‘yicha komissiyalar |
-| 248 | Ichki ishlar organlari |
-| 248¹ | O‘zbekiston Respublikasi Milliy gvardiyasi organlari |
-| 248² | O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari |
-| 249 | Davlat yong‘in nazorati organlari |
-| 249¹ | O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi organlari |
-| 250 | Temir yo‘l transporti va metropoliten organlari |
-| 251 | Havo transporti organlari |
-| 252 | Suv transporti organlari |
-| 254 | Shahar va shaharlararo yo‘lovchi tashiydigan avtomobil transporti va elektr transporti organlari |
-| 254¹ | O‘zbekiston Respublikasi Transport vazirligi huzuridagi Transport nazorati inspeksiyasi organlari |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 245¹³ | Ma’muriy sudlar | 245¹ iqtisodiy, 245⁴ fuqarolik, 245¹³ ma’muriy sud |
+| 247 | Bolalar masalalari bo‘yicha komissiyalar | 247 — bolalar |
+| 248 | Ichki ishlar organlari | 248 — IIO, eng ko‘p |
+| 248¹ | O‘zbekiston Respublikasi Milliy gvardiyasi organlari | 248¹ — gvardiya, 248² — chegara |
+| 248² | O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlari | 248¹ — gvardiya, 248² — chegara |
+| 249 | Davlat yong‘in nazorati organlari | 249 — 101 |
+| 249¹ | O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi organlari | 249¹ — FVV |
+| 250 | Temir yo‘l transporti va metropoliten organlari | 250 temir yo‘l, 251 havo, 252 suv, 254 shahar |
+| 251 | Havo transporti organlari | 250 temir yo‘l, 251 havo, 252 suv, 254 shahar |
+| 252 | Suv transporti organlari | 250 temir yo‘l, 251 havo, 252 suv, 254 shahar |
+| 254 | Shahar va shaharlararo yo‘lovchi tashiydigan avtomobil transporti va elektr transporti organlari | 250 temir yo‘l, 251 havo, 252 suv, 254 shahar |
+| 254¹ | O‘zbekiston Respublikasi Transport vazirligi huzuridagi Transport nazorati inspeksiyasi organlari | 254¹ — transport nazorati |

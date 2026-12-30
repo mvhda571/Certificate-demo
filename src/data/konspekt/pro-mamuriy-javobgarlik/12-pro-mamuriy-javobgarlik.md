@@ -33,17 +33,23 @@ Qishloq xo‘jaligi va boshqa yerlarni yaroqsiz holga tushirish, ularni ishlab c
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n baravaridan o‘n besh baravarigacha**, mansabdor shaxslarga esa — **o‘n besh baravaridan yigirma baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Yerdan xo‘jasizlarcha foydalanish yoki uni yaroqsiz qilish. Eslab qolish: 65 — yerni buzdi.
+
 ## 66-modda. Yer berish tartibini buzish
 
 Yer berish tartibini buzish, xuddi shuningdek fermer yoki dehqon xo‘jaligi yuritish uchun, yakka tartibda uy-joy qurish va turar-joy binosiga xizmat ko‘rsatish, jamoa bog‘dorchiligi va polizchiligi uchun fuqarolarga yer berilishiga to‘sqinlik qilish, —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **uch baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Yer berish tartibini buzish. Eslab qolish: 66 — noto‘g‘ri yer berdi.
+
 ## 67-modda. Vaqtincha egallab turilgan yer uchastkalarini o‘z vaqtida qaytarib bermaslik yoki ularni ruxsat etilgan foydalanishning asosiy turiga muvofiq foydalanish uchun yaroqli holga keltirmaslik
 
 Vaqtincha egallab turilgan yer uchastkalarini o‘z vaqtida qaytarib bermaslik yoki ularni ruxsat etilgan foydalanishning asosiy turiga muvofiq foydalanish uchun yaroqli holga keltirish yuzasidan majburiyatlarni bajarmaslik, —
 
 bazaviy hisoblash miqdorining **besh baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Vaqtincha olingan yerni o‘z vaqtida qaytarmaslik. Eslab qolish: 67 — yerni qaytarmadi.
 
 ## 68-modda. Yer tuzish loyihalaridan o‘zboshimchalik bilan chetga chiqish
 
@@ -55,6 +61,8 @@ Xuddi shunday huquqbuzarliklar ma’muriy jazo chorasi qo‘llanilganidan keyin 
 
 fuqarolarga bazaviy hisoblash miqdorining **besh baravari**, mansabdor shaxslarga esa — **o‘n baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Yer tuzish loyihasidan ruxsatsiz chiqish. Eslab qolish: 68 — loyihadan chiqdi.
+
 ## 68¹-modda. Ko‘chmas mulkka bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish uchun o‘z vaqtida murojaat etmaslik
 
 Ko‘chmas mulkka bo‘lgan huquqlarni davlat ro‘yxatidan o‘tkazishni amalga oshiruvchi organga yer uchastkasiga, bino va inshootga bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish uchun o‘z vaqtida murojaat etmaslik, bundan ushbu moddaning ikkinchi qismida nazarda tutilgan hol mustasno, —
@@ -64,6 +72,8 @@ fuqarolarga bazaviy hisoblash miqdorining **o‘n baravari**, mansabdor shaxslar
 Fuqarolar tomonidan ko‘chmas mulkka bo‘lgan huquqlarni davlat ro‘yxatidan o‘tkazishni amalga oshiruvchi organga turar joyga bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish uchun o‘z vaqtida murojaat etmaslik, —
 
 bazaviy hisoblash miqdorining **besh baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Ko‘chmas mulkka huquqni ro‘yxatdan o‘tkazishga o‘z vaqtida bormaslik. Eslab qolish: 68¹ — kadastrga bormadi.
 
 ## 68²-modda. Davlat kadastrlarini yuritish qoidalarini buzish
 
@@ -75,11 +85,15 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 bazaviy hisoblash miqdorining **o‘n baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Mansabdorning davlat kadastrini yuritish qoidasini buzishi. Eslab qolish: 68² — kadastrchi xatosi.
+
 ## 69-modda. Chegara belgilarini, geodezik punktlarni va cheklov belgilarini yo‘q qilish yoki shikastlantirish
 
 Egalikdagi, foydalanishdagi yerlarning chegara belgilarini, geodezik punktlarni va o‘rmonlardagi cheklov belgilarini yo‘q qilish yoki shikastlantirish, —
 
 fuqarolarga bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha**, mansabdor shaxslarga esa — **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Chegara va geodezik belgilarni buzish. Eslab qolish: 69 — chegara ustuni.
 
 ## 70-modda. Yer osti boyliklarini muhofaza qilish va ulardan foydalanish talablarini buzish
 
@@ -99,6 +113,8 @@ Ushbu moddaning birinchi, ikkinchi yoki uchinchi qismlarida nazarda tutilgan huq
 
 fuqarolarga bazaviy hisoblash miqdorining **yigirma baravaridan ellik baravarigacha**, mansabdor shaxslarga esa — **ellik baravaridan yuz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Yer osti boyliklarini muhofaza qilish talablarini buzish. Eslab qolish: 70 — yer osti.
+
 ## 70¹-modda. Daryolarning o‘zanlarini tozalashga va qirg‘oqlarini mustahkamlashga doir ishlarni amalga oshirish tartibini buzish
 
 Daryolarning o‘zanlarini tozalashga va qirg‘oqlarini mustahkamlashga doir ishlarni amalga oshirish tartibini buzish —
@@ -109,11 +125,15 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 ma’muriy huquqbuzarlikni sodir etish quroli bo‘lgan ashyoni yoki ma’muriy huquqbuzarlikning bevosita ashyosini musodara qilib, fuqarolarga bazaviy hisoblash miqdorining **yuz baravaridan bir yuz ellik baravarigacha**, mansabdor shaxslarga esa — **ikki yuz baravaridan uch yuz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Daryo o‘zanini tozalash va qirg‘oq mustahkamlash tartibini buzish. Eslab qolish: 70¹ — daryo o‘zani.
+
 ## 70²-modda. Foydali qazilmalarni ruxsatnomasiz qazib olish
 
 Foydali qazilmalarni ruxsatnomasiz qazib olish, bundan yer osti suvlari va daryolar o‘zanlarida joylashgan foydali qazilmalar mustasno, —
 
 ma’muriy huquqbuzarlikni sodir etish quroli bo‘lgan ashyoni yoki ma’muriy huquqbuzarlikning bevosita ashyosini musodara qilib, fuqarolarga bazaviy hisoblash miqdorining **ellik baravaridan yetmish baravarigacha**, mansabdor shaxslarga esa — **yuz baravaridan bir yuz ellik baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Foydali qazilmani ruxsatsiz qazib olish. Eslab qolish: 70² — ruxsatsiz qazdi.
 
 ## 71-modda. Yer osti boyliklarini geologik jihatdan o‘rganish ishlarini olib borish qoidalari va talablarini buzish
 
@@ -124,6 +144,8 @@ mansabdor shaxslarga bazaviy hisoblash miqdorining **bir baravaridan uch baravar
 Xuddi shunday huquqbuzarliklar ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **uch baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Geologik o‘rganish qoidalarini buzish. Eslab qolish: 71 — geolog.
 
 ## 72-modda. Suv resurslarini muhofaza qilish qoidalarini buzish
 
@@ -143,19 +165,21 @@ Ushbu moddaning birinchi, ikkinchi yoki uchinchi qismlarida nazarda tutilgan huq
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘n besh baravaridan yigirma besh baravarigacha**, mansabdor shaxslarga esa — **yetmish besh baravaridan yuz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Suvni ifloslantirish va suv himoyasi qoidalarini buzish. Eslab qolish: 72 — suvni iflos qildi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 65 | Yerlardan xo‘jasizlarcha foydalanish yoki ularni yaroqsiz holga tushirish |
-| 66 | Yer berish tartibini buzish |
-| 67 | Vaqtincha egallab turilgan yer uchastkalarini o‘z vaqtida qaytarib bermaslik yoki ularni ruxsat etilgan foydalanishning asosiy turiga muvofiq foydalanish uchun yaroqli holga keltirmaslik |
-| 68 | Yer tuzish loyihalaridan o‘zboshimchalik bilan chetga chiqish |
-| 68¹ | Ko‘chmas mulkka bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish uchun o‘z vaqtida murojaat etmaslik |
-| 68² | Davlat kadastrlarini yuritish qoidalarini buzish |
-| 69 | Chegara belgilarini, geodezik punktlarni va cheklov belgilarini yo‘q qilish yoki shikastlantirish |
-| 70 | Yer osti boyliklarini muhofaza qilish va ulardan foydalanish talablarini buzish |
-| 70¹ | Daryolarning o‘zanlarini tozalashga va qirg‘oqlarini mustahkamlashga doir ishlarni amalga oshirish tartibini buzish |
-| 70² | Foydali qazilmalarni ruxsatnomasiz qazib olish |
-| 71 | Yer osti boyliklarini geologik jihatdan o‘rganish ishlarini olib borish qoidalari va talablarini buzish |
-| 72 | Suv resurslarini muhofaza qilish qoidalarini buzish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 65 | Yerlardan xo‘jasizlarcha foydalanish yoki ularni yaroqsiz holga tushirish | 65 — yerni buzdi |
+| 66 | Yer berish tartibini buzish | 66 — noto‘g‘ri yer berdi |
+| 67 | Vaqtincha egallab turilgan yer uchastkalarini o‘z vaqtida qaytarib bermaslik yoki ularni ruxsat etilgan foydalanishning asosiy turiga muvofiq foydalanish uchun yaroqli holga keltirmaslik | 67 — yerni qaytarmadi |
+| 68 | Yer tuzish loyihalaridan o‘zboshimchalik bilan chetga chiqish | 68 — loyihadan chiqdi |
+| 68¹ | Ko‘chmas mulkka bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish uchun o‘z vaqtida murojaat etmaslik | 68¹ — kadastrga bormadi |
+| 68² | Davlat kadastrlarini yuritish qoidalarini buzish | 68² — kadastrchi xatosi |
+| 69 | Chegara belgilarini, geodezik punktlarni va cheklov belgilarini yo‘q qilish yoki shikastlantirish | 69 — chegara ustuni |
+| 70 | Yer osti boyliklarini muhofaza qilish va ulardan foydalanish talablarini buzish | 70 — yer osti |
+| 70¹ | Daryolarning o‘zanlarini tozalashga va qirg‘oqlarini mustahkamlashga doir ishlarni amalga oshirish tartibini buzish | 70¹ — daryo o‘zani |
+| 70² | Foydali qazilmalarni ruxsatnomasiz qazib olish | 70² — ruxsatsiz qazdi |
+| 71 | Yer osti boyliklarini geologik jihatdan o‘rganish ishlarini olib borish qoidalari va talablarini buzish | 71 — geolog |
+| 72 | Suv resurslarini muhofaza qilish qoidalarini buzish | 72 — suvni iflos qildi |

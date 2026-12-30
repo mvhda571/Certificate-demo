@@ -17,6 +17,8 @@ Muayyan yashash joyiga ega bo‘lmagan shaxsning reabilitatsiya markaziga joylas
 
 Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risidagi iltimosnoma va uni reabilitatsiya markaziga joylashtirish zarurligini tasdiqlovchi materiallar muayyan yashash joyiga ega bo‘lmagan shaxs aniqlangan yerdagi yoki reabilitatsiya markazi joylashgan yerdagi jinoyat ishlari bo‘yicha tuman (shahar) sudiga ichki ishlar organi tomonidan beriladi.
 
+> Izoh (qonun matni emas): Yashash joyi yo‘q shaxsni reabilitatsiya markaziga 30 sutkagacha joylashtirishni ichki ishlar sudga so‘raydi, material 48 soatda tayyorlanadi. Eslab qolish: 313⁶ — 48 soat, 30 sutka.
+
 ## 313⁷-modda. Iltimosnomaning shakli va mazmuni
 
 Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risidagi iltimosnoma sudga yozma shaklda beriladi va ichki ishlar organining rahbari yoki uning o‘rinbosari tomonidan imzolanadi.
@@ -41,6 +43,8 @@ Iltimosnomada ichki ishlar organining telefon, faks raqamlari, elektron manzili 
 
 Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risida ushbu moddada nazarda tutilgan talablarni buzgan holda berilgan iltimosnoma ichki ishlar organiga qaytariladi.
 
+> Izoh (qonun matni emas): Iltimosnoma yozma, sababi asoslantirilgan bo‘ladi. Eslab qolish: 313⁷ — yozma.
+
 ## 313⁸-modda. Iltimosnomaga ilova qilinadigan hujjatlar
 
 Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risidagi iltimosnomaga quyidagilar ilova qilinadi:
@@ -56,6 +60,8 @@ Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylasht
 5) muayyan yashash joyiga ega bo‘lmagan shaxsning huquqlari, shu jumladan advokatning yuridik yordamidan foydalanish huquqi va o‘z yaqinlariga telefon orqali qo‘ng‘iroq qilish huquqi tushuntirilganligi haqidagi bayonnoma.
 
 Iltimosnomaga bildirilgan iltimosnomani asoslovchi boshqa hujjatlar ham ilova qilinishi mumkin.
+
+> Izoh (qonun matni emas): Iltimosnomaga zaruratni tasdiqlovchi hujjatlar ilova qilinadi. Eslab qolish: 313⁸ — ilova.
 
 ## 313⁹-modda. Iltimosnomaning sud tomonidan ko‘rib chiqilishi
 
@@ -87,11 +93,13 @@ muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylasht
 
 iltimosnomani qanoatlantirmasdan qoldirish haqidagi qarorni bekor qilish va muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risida.
 
+> Izoh (qonun matni emas): Sud uni 24 soatda, yopiq majlisda ko‘radi. Shaxsning o‘zi qatnashishi shart. Eslab qolish: 313⁹ — 24 soat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 313⁶ | Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risida iltimosnoma berish |
-| 313⁷ | Iltimosnomaning shakli va mazmuni |
-| 313⁸ | Iltimosnomaga ilova qilinadigan hujjatlar |
-| 313⁹ | Iltimosnomaning sud tomonidan ko‘rib chiqilishi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 313⁶ | Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risida iltimosnoma berish | 313⁶ — 48 soat, 30 sutka |
+| 313⁷ | Iltimosnomaning shakli va mazmuni | 313⁷ — yozma |
+| 313⁸ | Iltimosnomaga ilova qilinadigan hujjatlar | 313⁸ — ilova |
+| 313⁹ | Iltimosnomaning sud tomonidan ko‘rib chiqilishi | 313⁹ — 24 soat |

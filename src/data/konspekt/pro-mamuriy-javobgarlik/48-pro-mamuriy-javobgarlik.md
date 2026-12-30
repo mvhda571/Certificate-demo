@@ -17,6 +17,8 @@ Boshqa ta’sir ko‘rsatish choralari qo‘llanib bo‘linganidan keyin ma’mu
 
 Ushbu moddada nazarda tutilgan maqsadlarda shaxsni ma’muriy yo‘l bilan ushlab turish, shaxsan ko‘rikdan o‘tkazish, uning ashyolari, transport vositalarini ko‘zdan kechirish va ashyo hamda hujjatlarini olib qo‘yish tartibi ushbu Kodeks va O‘zbekiston Respublikasining boshqa qonunchiligi bilan belgilanadi.
 
+> Izoh (qonun matni emas): Ta’minlash choralari: ushlab turish, ko‘rikdan o‘tkazish, ashyo va hujjatni olib qo‘yish. Eslab qolish: Ushla – ko‘r – ol.
+
 ## 286-modda. Ma’muriy yo‘l bilan ushlab turish
 
 Ma’muriy yo‘l bilan ushlab turish to‘g‘risida bayonnoma tuzilib, unda: bayonnoma tuzilgan sana va joy, bayonnoma tuzgan shaxsning lavozimi, familiyasi, ismi, otasining ismi; ushlab turilgan shaxs haqidagi ma’lumotlar; uni ushlab turish vaqti, joyi va uning asoslari ko‘rsatiladi.
@@ -24,6 +26,8 @@ Ma’muriy yo‘l bilan ushlab turish to‘g‘risida bayonnoma tuzilib, unda: b
 Bayonnoma uni tuzgan mansabdor shaxs va ushlab turilgan shaxs tomonidan imzolanadi. Ushlab turilgan shaxs bayonnomani imzolashdan bosh tortgan taqdirda, bayonnomaga shu haqda yozib qo‘yiladi.
 
 Ushlab turilgan shaxsning iltimosiga ko‘ra, u ushlab turilgan joy haqida uning qarindosh-urug‘lari, advokat, ish yoki o‘qish joyidagi ma’muriyat xabardor qilib qo‘yiladi. Voyaga yetmagan shaxs ushlab turilgani haqida uning ota-onasi yoki ular o‘rnini bosuvchi shaxslar albatta xabardor qilinadi.
+
+> Izoh (qonun matni emas): Ushlab turish bayonnoma bilan. So‘ralsa, qarindoshi, ish joyi va advokatga xabar beriladi. Eslab qolish: 286 — bayonnoma tuz, xabar ber.
 
 ## 287-modda. Ma’muriy yo‘l bilan ushlab turishga vakolatli organlar (mansabdor shaxslar)
 
@@ -47,6 +51,8 @@ Ma’muriy yo‘l bilan ushlab turish bu ishga O‘zbekiston Respublikasi qonunc
 
 9) ushbu Kodeksning 54, 61, 63, 72, 79, 88, 90, 90¹, 91, 91¹, 91², 184², 184³, 185, 185¹, 185², 185³,186, 187, 188, 188³, 189, 189¹, 191, 192, 194¹, 195¹, 198-moddalarida, 210¹-moddasining birinchi qismida nazarda tutilgan huquqbuzarliklar sodir etilgan taqdirda — O‘zbekiston Respublikasi Milliy gvardiyasi organlarining mansabdor shaxslari tomonidan.
 
+> Izoh (qonun matni emas): Ushlab turish huquqi faqat qonunda sanalgan organlarda. Eslab qolish: 287 — kim ushlaydi.
+
 ## 288-modda. Ma’muriy yo‘l bilan ushlab turish muddatlari
 
 Ma’muriy yo‘l bilan ushlab turish **uch soatdan** ortiq davom etishi **mumkin emas**. Ayrim hollarda alohida zarurat munosabati bilan O‘zbekiston Respublikasi qonun hujjatlarida ma’muriy yo‘l bilan ushlab turishning boshqacha muddatlari belgilanishi mumkin.
@@ -56,6 +62,8 @@ Chegara tartibini yoki O‘zbekiston Respublikasi davlat chegarasi orqali o‘ti
 Ushbu Kodeksning 54, 56, 57, 58, 61, 90-moddalarida, 164-moddasining to‘rtinchi qismida, 170, 183, 184², 184³, 184⁵, 191, 194, 194¹, 195, 195¹, 201, 204, 205, 206, 210-moddalarida, 225-moddasining birinchi — uchinchi qismlarida nazarda tutilgan ma’muriy huquqbuzarlik sodir etgan yoxud o‘zining shaxsi to‘g‘risidagi ma’lumotlarni yashirgan shaxslar huquqbuzarlik to‘g‘risidagi ishi jinoyat ishlari bo‘yicha sud yoki ichki ishlar organi boshlig‘i (boshliq o‘rinbosari) tomonidan ko‘rib chiqilgunga qadar, lekin **24 soatdan** ko‘p bo‘lmagan muddatga ushlab turilishi mumkin.
 
 Ma’muriy yo‘l bilan ushlab turish muddati huquqbuzarni bayonnoma tuzish uchun olib kelish paytidan boshlanadi, mast holdagi shaxslar uchun esa — ular hushyor tortgan vaqtdan boshlanadi.
+
+> Izoh (qonun matni emas): Ushlab turish 3 soatdan oshmaydi. Chegara buzilishi va qonundagi boshqa hollarda boshqa muddat. Eslab qolish: 288 — 3 soat.
 
 ## 289-modda. Shaxsni ko‘rikdan o‘tkazish va ashyolarni ko‘zdan kechirish
 
@@ -70,6 +78,8 @@ Ashyolarni, ov qilish va baliq tutish qurollarini, qo‘lga kiritilgan mahsulotl
 Shaxsiy ko‘rikdan o‘tkazish va ashyolarni ko‘zdan kechirish to‘g‘risida bayonnoma tuziladi yoki ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomaga yoxud ma’muriy yo‘l bilan ushlab turish to‘g‘risidagi bayonnomaga tegishincha yozib qo‘yiladi.
 
 Bojxona muassasalarida shaxsiy ko‘rikdan o‘tkazish va ashyolarni ko‘zdan kechirish bojxonaga doir qonunchilik bilan belgilangan tartibda amalga oshiriladi.
+
+> Izoh (qonun matni emas): Shaxs va ashyo ko‘rikdan o‘tkaziladi, ko‘rikni vakolatli xodim bajaradi. Eslab qolish: 289 — ko‘rik.
 
 ## 290-modda. Ashyolar va hujjatlarni olib qo‘yish hamda xatlash
 
@@ -90,6 +100,8 @@ Transport vositasini boshqarish huquqini beruvchi guvohnomani olib qo‘yish —
 Ushbu Kodeksning 185, 220, 220¹ va 221-moddalarida nazarda tutilgan huquqbuzarliklar sodir etilgan taqdirda, ichki ishlar organlari xodimlari ish ko‘rib chiqilguniga qadar qurolni va uning o‘q-dorilarini olib qo‘yishga **haqli** bo‘lib, bu haqda olib qo‘yilayotgan qurolning markasi yoki modeli, kalibri, turkumi va raqami, o‘q-dorilarning miqdori va turi ko‘rsatilgan holda bayonnomaga yozib qo‘yiladi.
 
 O‘z xizmat burchini bajarish vaqtida huquqbuzarlik sodir etgan shaxsga nisbatan uning ashyolarini olib qo‘yish, shaxsiy ko‘rikdan o‘tkazish va ashyolarni ko‘zdan kechirib chiqish juda zarur bo‘lgan hollardagina qo‘llaniladi.
+
+> Izoh (qonun matni emas): Huquqbuzarlik ashyosi va hujjati olib qo‘yiladi, bu haqda yozuv qilinadi. Eslab qolish: 290 — olib qo‘yish.
 
 ## 291-modda. Transport vositalarini ushlab turish va ko‘rikdan o‘tkazish asoslari va tartibi
 
@@ -117,26 +129,32 @@ Yo‘l harakati qoidalarini buzganlik uchun jarima solish haqida qaror chiqarilg
 
 Qonunchilik buzilganligi uchun ushlangan transport vositalarini (O‘zbekiston Respublikasi Qurolli Kuchlarining va O‘zbekiston Respublikasi Davlat xavfsizlik xizmati Chegara qo‘shinlarining transport vositalaridan tashqari) saqlab turish joylariga olib borish, joylashtirish va saqlash tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.
 
+> Izoh (qonun matni emas): Transport ushlab turiladi va ko‘rikdan o‘tkaziladi, asoslari moddada sanalgan. Eslab qolish: 291 — mashina ushlandi.
+
 ## 292-modda. Transport vositasini boshqarishdan chetlatish, mastlik holatini aniqlash uchun tekshiruvdan o‘tkazish
 
 Transport vositalarini boshqarayotgan mastlik holatida deb hisoblashga yetarli asoslar bo‘lgan shaxs transport vositasini boshqarishdan chetlashtirilishi va mastlik holatini aniqlash uchun belgilangan tartibda tekshiruvdan o‘tkazilishi kerak.
 
 Mazkur shaxsni tekshirishga yuborish va bu tekshiruvni o‘tkazish O‘zbekiston Respublikasi Ichki ishlar vazirligi, Sog‘liqni saqlash vazirligi va Adliya vazirligi tomonidan belgilangan tartibda amalga oshiriladi.
 
+> Izoh (qonun matni emas): Mast deb gumon qilingan haydovchi ruldan chetlatilib, tekshiriladi. Eslab qolish: 292 — tekshiruvga.
+
 ## 293-modda. Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritishni ta’minlash choralari ustidan shikoyat berish
 
 Ma’muriy yo‘l bilan ushlab turish, shaxsni ko‘rikdan o‘tkazish, ashyolarni ko‘zdan kechirish, transport vositalarini ushlab turish va ko‘zdan kechirish, ashyo va hujjatlarni olib qo‘yish, transport vositasini boshqarishdan chetlashtirish ustidan manfaatdor shaxs yuqori organga (mansabdor shaxsga), prokurorga yoki sudga shikoyat berishi mumkin.
 
+> Izoh (qonun matni emas): Bu choralar ustidan yuqori organ, prokuror yoki sudga shikoyat qilinadi. Eslab qolish: 293 — choraga shikoyat.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 285 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni ta’minlash choralari |
-| 286 | Ma’muriy yo‘l bilan ushlab turish |
-| 287 | Ma’muriy yo‘l bilan ushlab turishga vakolatli organlar (mansabdor shaxslar) |
-| 288 | Ma’muriy yo‘l bilan ushlab turish muddatlari |
-| 289 | Shaxsni ko‘rikdan o‘tkazish va ashyolarni ko‘zdan kechirish |
-| 290 | Ashyolar va hujjatlarni olib qo‘yish hamda xatlash |
-| 291 | Transport vositalarini ushlab turish va ko‘rikdan o‘tkazish asoslari va tartibi |
-| 292 | Transport vositasini boshqarishdan chetlatish, mastlik holatini aniqlash uchun tekshiruvdan o‘tkazish |
-| 293 | Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritishni ta’minlash choralari ustidan shikoyat berish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 285 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni ta’minlash choralari | Ushla – ko‘r – ol |
+| 286 | Ma’muriy yo‘l bilan ushlab turish | 286 — bayonnoma tuz, xabar ber |
+| 287 | Ma’muriy yo‘l bilan ushlab turishga vakolatli organlar (mansabdor shaxslar) | 287 — kim ushlaydi |
+| 288 | Ma’muriy yo‘l bilan ushlab turish muddatlari | 288 — 3 soat |
+| 289 | Shaxsni ko‘rikdan o‘tkazish va ashyolarni ko‘zdan kechirish | 289 — ko‘rik |
+| 290 | Ashyolar va hujjatlarni olib qo‘yish hamda xatlash | 290 — olib qo‘yish |
+| 291 | Transport vositalarini ushlab turish va ko‘rikdan o‘tkazish asoslari va tartibi | 291 — mashina ushlandi |
+| 292 | Transport vositasini boshqarishdan chetlatish, mastlik holatini aniqlash uchun tekshiruvdan o‘tkazish | 292 — tekshiruvga |
+| 293 | Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritishni ta’minlash choralari ustidan shikoyat berish | 293 — choraga shikoyat |

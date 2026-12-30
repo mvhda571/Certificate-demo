@@ -15,6 +15,8 @@ XIX bob. Umumiy qoidalar. Bu mavzuda 13 ta modda bor: 269–278-moddalar.
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish vazifalari: har bir ishning holatini o‘z vaqtida, har tomonlama, to‘la va obyektiv ravishda aniqlab chiqishdan, bu ishni qonunchilikka muvofiq holda hal etishdan, chiqarilgan qarorning ijrosini ta’minlashdan, shuningdek ma’muriy huquqbuzarlik sodir etish sabablari va bunga olib kelgan shart-sharoitlarni aniqlashdan, huquqbuzarliklarning oldini olishdan, fuqarolarni O‘zbekiston Respublikasi Konstitutsiyasi va qonunlariga rioya etish ruhida tarbiyalashdan, qonuniylikni mustahkamlashdan iboratdir.
 
+> Izoh (qonun matni emas): Ish yuritish vazifasi: holatni o‘z vaqtida, to‘liq, xolis aniqlab, qonuniy hal qilish. Eslab qolish: O‘z vaqtida – to‘liq – xolis.
+
 ## 269¹-modda. Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar
 
 Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar ishda ishtirok etuvchi shaxslar tomonidan taqdim etilgan hujjatlar, ishni ko‘rib chiqish jarayonida organ (mansabdor shaxs) tomonidan talab qilib olingan hujjatlar, shuningdek qog‘ozda rasmiylashtirilgan hujjatlar asosida shakllantiriladi.
@@ -31,6 +33,8 @@ Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni elektron shaklda boshqa o
 
 Ma’muriy huquqbuzarliklar to‘g‘risidagi elektron shaklda shakllantirilgan ishlarning qog‘ozdagi ko‘chirma nusxalari bo‘lishi mumkin.
 
+> Izoh (qonun matni emas): Ish hujjatlari yig‘ilib, raqamlanib, belgilangan tartibda yuritiladi. Eslab qolish: 269¹ — ish papkasi.
+
 ## 269²-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda ishtirok etuvchi shaxslarning murojaatlari
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda ishtirok etuvchi shaxslar ushbu Kodeksda belgilangan tartibda va muddatlarda ma’muriy huquqbuzarlik to‘g‘risidagi ishlar yuzasidan murojaat qilishga **haqli**.
@@ -38,6 +42,8 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda ishtirok etuvchi sha
 Murojaat va unga ilova qilinadigan hujjatlar sudga elektron hujjat shaklida yuborilishi mumkin.
 
 Ish holatlari hujjatlarning faqat asl nusxalari bilan tasdiqlanishi lozim bo‘lganda, shuningdek boshqa zarur hollarda ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritayotgan organning (mansabdor shaxsning) talabi bilan hujjatlarning asl nusxalari taqdim etiladi.
+
+> Izoh (qonun matni emas): Ishtirokchilar iltimosnoma, ariza va shikoyat beradi, ular muddatida ko‘riladi. Eslab qolish: 269² — murojaat.
 
 ## 269³-modda. Jabrlanuvchining arizasiga asosan ma’muriy huquqbuzarlik to‘g‘risida ish yuritish
 
@@ -49,9 +55,13 @@ Ushbu Kodeks 61-moddasining birinchi va ikkinchi qismlarida nazarda tutilgan huq
 
 Ushbu Kodeksning 61²-moddasida nazarda tutilgan huquqbuzarlik ustav fondida davlat ulushi mavjud bo‘lmagan korxonaga, muassasaga, tashkilotga nisbatan sodir etilganda mazkur korxona, muassasa, tashkilot rahbarining, mulkdorining yoki vakolatli boshqaruv organining arizasiga ko‘ra javobgarlikka sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Tuhmat, haqorat, yengil jarohat kabi ishlar jabrlanuvchi arizasi bilan boshlanadi. Eslab qolish: Ariza yo‘q — ish yo‘q.
+
 ## 270-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish tartibi
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish tartibi ushbu Kodeks va boshqa qonunchilik hujjatlari bilan belgilanadi.
+
+> Izoh (qonun matni emas): Ish yuritish tartibi shu Kodeks va boshqa qonunchilikda. Eslab qolish: 270 — tartib.
 
 ## 271-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni istisno etuvchi holatlar
 
@@ -95,19 +105,27 @@ Quyidagi holatlar mavjud bo‘lgan taqdirda ma’muriy huquqbuzarlik to‘g‘ri
 
 14) agar soliq to‘lovchi (soliq agenti) tomonidan oxirgi **uch oy** ichida soliq hisobotlari o‘z vaqtida taqdim etilgan va keyingi hisobot davri uchun soliq hisobotini taqdim etish muddatining kechiktirilishi **besh ish kunidan** oshmagan bo‘lsa.
 
+> Izoh (qonun matni emas): Ish boshlanmaydi: huquqbuzarlik yo‘q, 16 yoshga to‘lmagan, aqli noraso, zaruriy mudofaa, muddat o‘tgan, vafot va boshqalar. Eslab qolish: 271 — ish yopiladi.
+
 ## 272-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ishni fuqarolarning tengligi asosida ko‘rib chiqish
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish barcha fuqarolarning jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeyidan qat’i nazar, qonun oldida va shu ishni ko‘rib chiquvchi organ (mansabdor shaxs) oldida tengligi asosida ko‘rib chiqiladi.
 
+> Izoh (qonun matni emas): Ish hamma tengligi asosida ko‘riladi. Eslab qolish: 272 — teng.
+
 ## 273-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuritiladigan til
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish o‘zbek tilida, qoraqalpoq tilida yoki muayyan joydagi ko‘pchilik aholi so‘zlashadigan tilda yuritiladi. Ish yuritilayotgan tilni bilmaydigan ish ishtirokchilariga tarjimon orqali ish materiallari bilan to‘liq tanishish va ishni mohiyati bo‘yicha ko‘rib chiqish chog‘ida qatnashish huquqi, shuningdek o‘z ona tilida so‘zlash huquqi ta’minlanadi.
+
+> Izoh (qonun matni emas): Ish o‘zbek, qoraqalpoq yoki joydagi ko‘pchilik tilida. Tilni bilmaganga tarjimon beriladi. Eslab qolish: 273 — til, 300 — tarjimon.
 
 ## 274-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ishning ochiq ko‘rilishi
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish ochiq ko‘riladi.
 
 Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishning tarbiyaviy va ogohlantiruvchi rolini oshirish maqsadida bunday ishlar huquqbuzarning ish, o‘qish joyidagi jamoalarida yoki yashash joyida ko‘rib chiqilishi mumkin.
+
+> Izoh (qonun matni emas): Ish ochiq ko‘riladi. Eslab qolish: 274 — ochiq.
 
 ## 275-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish chog‘ida qonunlarning ijrosi ustidan prokuror nazorati
 
@@ -129,34 +147,42 @@ ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qabul qilingan qarorga 
 
 qonunda nazarda tutilgan boshqa harakatlar qilishga **haqlidir**.
 
+> Izoh (qonun matni emas): Prokuror qonun ijrosini nazorat qiladi. Eslab qolish: 275 — prokuror nazorati.
+
 ## 276-modda. Dalillar
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ishga oid dalillar har qanday faktik ma’lumotlardan iborat bo‘lib, organlar (mansabdor shaxslar) shu ma’lumotlarga asoslanib ma’muriy huquqbuzarlik holati yuz bergan yoki bermaganligini, muayyan shaxsning uni sodir etishda aybdorligini va ishni to‘g‘ri ko‘rib chiqish uchun ahamiyatli bo‘lgan boshqa holatlarni qonunda belgilangan tartibda aniqlaydi.
 
 Ushbu moddaning birinchi qismida nazarda tutilgan ma’lumotlar quyidagi vositalar: ma’muriy huquqbuzarlik to‘g‘risidagi bayonnoma, ma’muriy javobgarlikka tortilayotgan shaxsning tushuntirishlari hamda jabrlanuvchining, guvohlarning ko‘rsatuvlari, ekspert xulosasi, mutaxassis maslahati (tushuntirishlari), ashyoviy, yozma va raqamli dalillar, ashyolar va hujjatlarni olib qo‘yish to‘g‘risidagi bayonnoma, haydovchilarning shaharlararo va xalqaro yuk hamda yo‘lovchi tashishni amalga oshiradigan transport vositalaridagi nazorat asboblari (taxograflar), audio-, videoyozuvlardan va fotosuratlardan iborat materiallar, shuningdek boshqa materiallar bilan belgilanadi.
 
+> Izoh (qonun matni emas): Dalil — bayonnoma, tushuntirish, guvoh so‘zi, ekspert xulosasi, ashyo, foto-video va boshqa ma’lumot. Eslab qolish: 276 — dalil, 277 — baho.
+
 ## 277-modda. Dalillarga baho berish
 
 Organ (mansabdor shaxs) dalillarga ishning hamma holatlarini har tomonlama, to‘la va obyektiv jamlab tekshirishga asoslangan o‘zining ichki ishonchi bilan qonunga amal qilgan holda baho beradi.
+
+> Izoh (qonun matni emas): Organ dalillarni o‘z ichki ishonchi va qonun asosida baholaydi. Eslab qolish: 276 — dalil, 277 — baho.
 
 ## 278-modda. Materiallarni prokurorga topshirish
 
 Basharti ishni ko‘rib chiqish paytida organ (mansabdor shaxs) huquqbuzarlik holatida jinoyat alomatlari bor degan xulosaga kelsa, materiallarni prokurorga topshiradi.
 
+> Izoh (qonun matni emas): Jinoyat alomati bo‘lsa, material prokurorga yuboriladi. Eslab qolish: 278 — bu jinoyat ekan.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 269 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish vazifalari |
-| 269¹ | Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar |
-| 269² | Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda ishtirok etuvchi shaxslarning murojaatlari |
-| 269³ | Jabrlanuvchining arizasiga asosan ma’muriy huquqbuzarlik to‘g‘risida ish yuritish |
-| 270 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish tartibi |
-| 271 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni istisno etuvchi holatlar |
-| 272 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishni fuqarolarning tengligi asosida ko‘rib chiqish |
-| 273 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuritiladigan til |
-| 274 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishning ochiq ko‘rilishi |
-| 275 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish chog‘ida qonunlarning ijrosi ustidan prokuror nazorati |
-| 276 | Dalillar |
-| 277 | Dalillarga baho berish |
-| 278 | Materiallarni prokurorga topshirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 269 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish vazifalari | O‘z vaqtida – to‘liq – xolis |
+| 269¹ | Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar | 269¹ — ish papkasi |
+| 269² | Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishda ishtirok etuvchi shaxslarning murojaatlari | 269² — murojaat |
+| 269³ | Jabrlanuvchining arizasiga asosan ma’muriy huquqbuzarlik to‘g‘risida ish yuritish | Ariza yo‘q — ish yo‘q |
+| 270 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish tartibi | 270 — tartib |
+| 271 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni istisno etuvchi holatlar | 271 — ish yopiladi |
+| 272 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishni fuqarolarning tengligi asosida ko‘rib chiqish | 272 — teng |
+| 273 | Ma’muriy huquqbuzarlik to‘g‘risidagi ish yuritiladigan til | 273 — til, 300 — tarjimon |
+| 274 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishning ochiq ko‘rilishi | 274 — ochiq |
+| 275 | Ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritish chog‘ida qonunlarning ijrosi ustidan prokuror nazorati | 275 — prokuror nazorati |
+| 276 | Dalillar | 276 — dalil, 277 — baho |
+| 277 | Dalillarga baho berish | 276 — dalil, 277 — baho |
+| 278 | Materiallarni prokurorga topshirish | 278 — bu jinoyat ekan |

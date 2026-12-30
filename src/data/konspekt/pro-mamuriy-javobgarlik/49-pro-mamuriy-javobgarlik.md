@@ -19,17 +19,23 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ish ma’muriy javobgarlikka tortilay
 
 Basharti sodir etgan huquqbuzarligi uchun ushbu Kodeksda ma’muriy qamoqqa olish, ashyolarini musodara qilish yoki haqini to‘lash sharti bilan olib qo‘yish choralarini qo‘llash nazarda tutilgan bo‘lsa, ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish vaqtida ma’muriy javobgarlikka tortilayotgan shaxsning ishtirok etishi **shart**. Mazkur shaxs bunday ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqishda ishtirok etishdan bo‘yin tovlagan taqdirda, u jinoyat ishlari bo‘yicha sudning ajrimiga binoan ichki ishlar organi tomonidan majburan olib kelinishi mumkin. Bojxona to‘g‘risidagi qonunchilikni buzgan holda O‘zbekiston Respublikasining bojxona chegarasi orqali tovarlarni yoki boshqa qimmatliklarni olib o‘tish bilan bog‘liq bo‘lib, musodara qo‘llanilishi mumkin bo‘lgan ma’muriy huquqbuzarlik to‘g‘risidagi ish alohida hollarda, agar ma’muriy javobgarlikka tortilayotgan shaxs O‘zbekiston Respublikasi hududidan tashqarida bo‘lsa yoki uning turgan joyini aniqlash imkoni bo‘lmasa, bunday shaxsning ishtirokisiz ko‘rib chiqiladi.
 
+> Izoh (qonun matni emas): Javobgarlikka tortilayotgan shaxs: materialni ko‘radi, tushuntirish va dalil beradi, advokat oladi, shikoyat qiladi. Eslab qolish: 294 — mening huquqim.
+
 ## 295-modda. Jabrlanuvchi
 
 Ma’muriy huquqbuzarlik yo‘li bilan ma’naviy, jismoniy yoki mulkiy zarar yetkazilgan shaxs jabrlanuvchi **deb topiladi**.
 
 Jabrlanuvchi ishga oid hamma materiallar bilan tanishib chiqishga, ko‘rsatuvlar berishga, dalillar keltirishga, iltimoslar qilishga, ishni ko‘rib chiqish paytida advokatning yuridik yordamidan foydalanishga, o‘z ona tilida so‘zlashga va tarjimon xizmatidan foydalanishga, ish yuzasidan chiqarilgan qaror ustidan shikoyat berishga **haqlidir**.
 
+> Izoh (qonun matni emas): Jabrlanuvchi materialni ko‘radi, iltimos qiladi, shikoyat beradi. Eslab qolish: 295 — jabrlanuvchi.
+
 ## 296-modda. Qonuniy vakillar
 
 Voyaga yetmagan yoki o‘zining jismoniy nuqsonlari yoxud ruhiy holatining buzilganligi sababli ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar yuzasidan o‘z huquqini o‘zi amalga oshirolmaydigan — ma’muriy javobgarlikka tortilayotgan shaxsning yoki jabrlanuvchining manfaatlarini ular uchun mazkur shaxslarning qonuniy vakillari (ota-onalari, er yoki xotinlari, voyaga yetgan bolalari, farzandlikka oluvchilar, vasiylar, homiylar) ifodalashga **haqlidirlar**.
 
 Qonuniy vakillar ish materiallari bilan tanishishga va manfaatlarini o‘zlari ifoda etayotgan shaxs nomidan iltimoslar qilishga, ish yuzasidan chiqarilgan qaror ustidan shikoyat berishga **haqlidirlar**.
+
+> Izoh (qonun matni emas): Voyaga yetmagan yoki kasal shaxs manfaatini ota-ona, vasiy himoya qiladi. Eslab qolish: 296 — qonuniy vakil.
 
 ## 297-modda. Advokat
 
@@ -41,11 +47,15 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqayotgan vakolatli 
 
 Davlat hisobidan yuridik yordam ko‘rsatadigan advokatni jalb qilishda advokatning ishda ishtirok etishi tasdiqlangan paytdan e’tiboran unga ishga kirishish uchun kamida **to‘rt soat** vaqt berilishi kerak.
 
+> Izoh (qonun matni emas): Advokat ushlab turilgan paytdan qatnashadi. Qonundagi hollarda davlat hisobidan beriladi. Eslab qolish: 297 — ushlagan zahoti advokat.
+
 ## 298-modda. Guvoh
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha aniqlanishi kerak bo‘lgan biron-bir holatdan voqif bo‘lishi mumkin bo‘lgan har qanday shaxs shu ish yuzasidan guvoh sifatida chaqirilishi mumkin.
 
 Ishni yuritayotgan organning (mansabdor shaxsning) chaqiruviga binoan guvoh ko‘rsatilgan vaqtda kelishi, haqqoniy ko‘rsatuvlar berishi, shu ish xususida o‘ziga ma’lum bo‘lgan hamma narsalarni aytib berishi va qo‘yilgan savollarga javob berishi **shart**.
+
+> Izoh (qonun matni emas): Guvoh chaqirilganda keladi va bilganini to‘g‘ri aytadi. Eslab qolish: 298 guvoh, 299 ekspert, 299² mutaxassis.
 
 ## 299-modda. Ekspert
 
@@ -60,6 +70,8 @@ Belgilangan tartibda muomalaga layoqatsiz yoki muomala layoqati cheklangan deb t
 Ekspert: ma’muriy huquqbuzarlik to‘g‘risidagi ishning ekspertiza predmetiga oid materiallari bilan tanishish, ulardan zarur ma’lumotlarni yozib olish yoki ko‘chirma nusxalar olish; ekspertizani o‘tkazish uchun zarur bo‘lgan qo‘shimcha materiallar va tekshirish obyektlari taqdim etilishi haqida iltimosnomalar berish; ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritayotgan organ (mansabdor shaxs) ruxsati bilan ishni ko‘rib chiqishda hozir bo‘lish, javobgarlikka tortilayotgan shaxsga, jabrlanuvchiga, guvohlarga ekspertiza predmetiga oid savollar berish; ashyoviy, yozma, raqamli dalillarni va hujjatlarni ko‘zdan kechirish; o‘z xulosasida nafaqat o‘zining oldiga qo‘yilgan savollar bo‘yicha, balki ekspertiza predmetiga oid va ish uchun ahamiyatga molik boshqa masalalar bo‘yicha ham fikrlarini bayon etish; uning xulosasi yoki ko‘rsatuvlari ma’muriy huquqbuzarlik to‘g‘risidagi ish yuritishda ishtirok etuvchi shaxslar tomonidan noto‘g‘ri talqin qilinganligi xususida ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish bayonnomasiga kiritilishi lozim bo‘lgan bayonotlar berish; agar u ma’muriy huquqbuzarlik to‘g‘risidagi ish yuritilayotgan tilni bilmasa yoki yetarlicha bilmasa, o‘z ona tilida xulosa taqdim etish va ko‘rsatuvlar berish hamda bunday holda tarjimon xizmatidan foydalanish; agar ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritayotgan organning (mansabdor shaxsning) qarorlari, harakatlari (harakatsizligi) ekspertning huquq va erkinliklarini buzayotgan bo‘lsa, bu qarorlar, harakatlar (harakatsizlik) ustidan shikoyat qilish **huquqiga egadir**.
 
 Ekspert: o‘ziga taqdim etilgan tekshirish obyektlarini har tomonlama va to‘liq tekshirishdan o‘tkazishi, o‘z oldiga qo‘yilgan savollar yuzasidan asosli va xolisona yozma xulosa berishi; ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritayotgan organning (mansabdor shaxsning) chaqiruviga binoan hozir bo‘lishi; o‘zi o‘tkazgan ekspertiza xususida ko‘rsatuvlar berishi va o‘zi bergan xulosani tushuntirish uchun qo‘shimcha savollarga javob berishi; ekspertizani o‘tkazishi munosabati bilan o‘ziga ma’lum bo‘lib qolgan ma’lumotlarni oshkor qilmasligi; taqdim etilgan tekshirish obyektlari va ish materiallarining saqlanishini ta’minlashi; ma’muriy huquqbuzarlik to‘g‘risidagi ish ko‘rib chiqilayotganda tartibga rioya qilishi **shart**.
+
+> Izoh (qonun matni emas): Ekspert — xulosa beradigan maxsus bilimli shaxs. Eslab qolish: 298 guvoh, 299 ekspert, 299² mutaxassis.
 
 ## 299¹-modda. Ekspertning yoki ekspertlar komissiyasining xulosasi
 
@@ -79,6 +91,8 @@ Xulosa ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritayotgan organ (mans
 
 Agar ekspert qo‘yilgan savollarni uning maxsus bilimlari asosida hal qilish mumkin bo‘lmasligiga yoki unga taqdim etilgan tekshirish obyektlarining yoxud materiallarning yaroqsizligiga yoki xulosa berish uchun yetarli emasligiga va ularni to‘ldirib bo‘lmasligiga yoxud fan va sud-ekspertlik amaliyotining holati qo‘yilgan savollarga javob topish imkoniyatini bermasligiga ishonch hosil qilsa, u xulosa berishning iloji yo‘qligi to‘g‘risida asoslantirilgan hujjat tuzadi hamda uni ekspertizani tayinlagan organga (mansabdor shaxsga) yuboradi.
 
+> Izoh (qonun matni emas): Ekspert xulosasi yozma beriladi, unda tekshiruv va javoblar asoslanadi. Eslab qolish: 299¹ — xulosa.
+
 ## 299²-modda. Mutaxassis
 
 Dalillarni to‘plash, tekshirish va baholashda maslahatlar (tushuntirishlar) berish yo‘li bilan ko‘maklashish hamda ilmiy-texnika vositalarini qo‘llashda yordam berish maqsadida fan, texnika, san’at yoki hunar sohasida maxsus bilim va ko‘nikmaga ega bo‘lgan, ishning yakunidan manfaatdor bo‘lmagan voyaga yetgan shaxs mutaxassis sifatida jalb etilishi mumkin.
@@ -91,11 +105,15 @@ Mutaxassis: o‘ziga taqdim etilgan tekshirish obyektlarini har tomonlama va to�
 
 Mutaxassisning barcha yuzaga kelgan masalalar bo‘yicha maslahatlari sudga yozma shaklda taqdim etilishi kerak, ma’muriy huquqbuzarlik to‘g‘risidagi ish ko‘rib chiqilayotganda mutaxassis tomonidan berilgan tushuntirishlar esa ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqish bayonnomasiga kiritiladi.
 
+> Izoh (qonun matni emas): Mutaxassis dalil yig‘ishda maslahat va texnik yordam beradi. Eslab qolish: Ekspert — xulosa, mutaxassis — maslahat.
+
 ## 300-modda. Tarjimon
 
 Tarjimon ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritayotgan organ (mansabdor shaxs) tomonidan tayinlanadi.
 
 Tarjimon mazkur organning (mansabdor shaxsning) chaqirig‘iga binoan kelishi, o‘ziga topshirilgan tarjimani to‘la-to‘kis hamda aniq bajarishi **shart**.
+
+> Izoh (qonun matni emas): Tarjimonni ishni yuritayotgan organ tayinlaydi, u to‘g‘ri tarjima qiladi. Eslab qolish: 273 — til, 300 — tarjimon.
 
 ## 301-modda. Jabrlanuvchilar, guvohlar, ekspertlar, mutaxassislar va tarjimonlarning qoplanishi lozim bo‘lgan xarajatlari
 
@@ -105,6 +123,8 @@ Jabrlanuvchilar, guvohlar, ekspertlar, mutaxassislar va tarjimonlar sifatida cha
 
 Ekspert, mutaxassis va tarjimon xizmat topshirig‘i tartibida bajarilgan hollardan tashqari, o‘zining vazifalarini bajarganligi uchun mukofotlanish **huquqiga egadir**.
 
+> Izoh (qonun matni emas): Jabrlanuvchi, guvoh, ekspert, tarjimon xarajatlari qoplanadi. Eslab qolish: 301 — yo‘l puli.
+
 ## 302-modda. Ma’muriy javobgarlikka qonunga xilof ravishda tortilganligi sababli fuqaroga yetkazilgan zararni qoplash
 
 Ma’muriy javobgarlikka qonunga xilof ravishda tortilganlik natijasida fuqaroga yetkazilgan zarar ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiqqan organning (mansabdor shaxsning) aybidan qat’i nazar davlat tomonidan to‘liq hajmda to‘lanadi.
@@ -113,18 +133,20 @@ Zararni qoplash huquqi ma’muriy huquqbuzarlik to‘g‘risidagi ish tugatilgan
 
 Ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritayotgan organ (mansabdor shaxs) fuqaroga buzilgan huquqlarini tiklash tartibini tushuntirib berishi va ma’muriy javobgarlikka qonunga xilof ravishda tortilganligi natijasida fuqaroga yetkazilgan zararni qoplash uchun qonunda nazarda tutilgan choralarni ko‘rishi **shart**.
 
+> Izoh (qonun matni emas): Noqonuniy jazolangan fuqaro zararini davlat to‘liq qoplaydi. Eslab qolish: 302 — davlat to‘laydi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 294 | Ma’muriy javobgarlikka tortilayotgan shaxsning huquq va burchlari |
-| 295 | Jabrlanuvchi |
-| 296 | Qonuniy vakillar |
-| 297 | Advokat |
-| 298 | Guvoh |
-| 299 | Ekspert |
-| 299¹ | Ekspertning yoki ekspertlar komissiyasining xulosasi |
-| 299² | Mutaxassis |
-| 300 | Tarjimon |
-| 301 | Jabrlanuvchilar, guvohlar, ekspertlar, mutaxassislar va tarjimonlarning qoplanishi lozim bo‘lgan xarajatlari |
-| 302 | Ma’muriy javobgarlikka qonunga xilof ravishda tortilganligi sababli fuqaroga yetkazilgan zararni qoplash |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 294 | Ma’muriy javobgarlikka tortilayotgan shaxsning huquq va burchlari | 294 — mening huquqim |
+| 295 | Jabrlanuvchi | 295 — jabrlanuvchi |
+| 296 | Qonuniy vakillar | 296 — qonuniy vakil |
+| 297 | Advokat | 297 — ushlagan zahoti advokat |
+| 298 | Guvoh | 298 guvoh, 299 ekspert, 299² mutaxassis |
+| 299 | Ekspert | 298 guvoh, 299 ekspert, 299² mutaxassis |
+| 299¹ | Ekspertning yoki ekspertlar komissiyasining xulosasi | 299¹ — xulosa |
+| 299² | Mutaxassis | Ekspert — xulosa, mutaxassis — maslahat |
+| 300 | Tarjimon | 273 — til, 300 — tarjimon |
+| 301 | Jabrlanuvchilar, guvohlar, ekspertlar, mutaxassislar va tarjimonlarning qoplanishi lozim bo‘lgan xarajatlari | 301 — yo‘l puli |
+| 302 | Ma’muriy javobgarlikka qonunga xilof ravishda tortilganligi sababli fuqaroga yetkazilgan zararni qoplash | 302 — davlat to‘laydi |

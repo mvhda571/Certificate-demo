@@ -19,6 +19,8 @@ ushbu Kodeksning 51², 51⁸, 51⁹, 56, 57, 58-moddalarida, 61¹-moddasining bi
 
 ushbu Kodeksning 224¹-moddasining uchinchi va to‘rtinchi qismlarida nazarda tutilgan huquqbuzarlik chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar tomonidan sodir etilgan taqdirda — O‘zbekiston Respublikasi Davlat xavfsizlik xizmatining Chegara qo‘shinlari tomonidan.
 
+> Izoh (qonun matni emas): Chet ellikni chiqarib yuborishni ichki ishlar, chegara rejimi ishlarida chegara qo‘shinlari bajaradi. Eslab qolish: 346¹ — kim, 346² — qanday.
+
 ## 346²-modda. Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish
 
 Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish mazkur shaxslar qaysi chet davlat hududiga chiqarib yuborilayotgan bo‘lsa, o‘sha chet davlatning hokimiyat vakiliga ularni rasmiy ravishda topshirish yoxud chiqarib yuborilayotgan shaxsning O‘zbekiston Respublikasi hududidan nazorat ostida mustaqil ravishda chiqib ketishi yo‘li bilan amalga oshiriladi.
@@ -29,9 +31,11 @@ Chet el fuqarosini yoki fuqaroligi bo‘lmagan shaxsni O‘zbekiston Respublikas
 
 Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish dalolatnoma bilan rasmiylashtiriladi.
 
+> Izoh (qonun matni emas): Chet ellik o‘z davlati vakiliga topshiriladi yoki nazorat ostida o‘zi chiqib ketadi. Eslab qolish: 346¹ — kim, 346² — qanday.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 346¹ | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorning ijrosini amalga oshiruvchi organlar |
-| 346² | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 346¹ | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorning ijrosini amalga oshiruvchi organlar | 346¹ — kim, 346² — qanday |
+| 346² | Chet el fuqarolarini va fuqaroligi bo‘lmagan shaxslarni O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish to‘g‘risidagi qarorni ijro etish | 346¹ — kim, 346² — qanday |

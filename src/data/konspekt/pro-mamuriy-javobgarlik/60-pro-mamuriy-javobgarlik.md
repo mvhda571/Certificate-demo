@@ -21,7 +21,7 @@ Yo‘l harakati qoidalarini buzganlik uchun solingan jarimani huquqbuzar jarima 
 
 Ma’muriy huquqbuzarlik sodir etganlik uchun solingan jarima huquqbuzar tomonidan tegishli bank muassasasiga to‘lanadi, huquqbuzarlik sodir etilgan joyning o‘zida undirib olinadigan jarima bundan mustasno.
 
-> Izoh (qonun matni emas): Jarimani to‘lash: 30 kun, yo‘l harakati bo‘yicha 60 kun; 16–18 yoshlining daromadi bo‘lmasa, ota-ona to‘laydi. Eslab qolish: 30 va 60.
+> Izoh (qonun matni emas): Jarima 30 kunda to‘lanadi, yo‘l harakati jarimasi 60 kunda. Eslab qolish: Oddiy 30, yo‘l 60.
 
 ## 332¹-modda. Jarima solish to‘g‘risidagi qarorni ijro etishning soddalashtirilgan tartibi
 
@@ -35,6 +35,8 @@ jarima solish to‘g‘risidagi qaror ustidan shikoyat qilinganda yoki protest b
 
 xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilganda.
 
+> Izoh (qonun matni emas): Jarimaning 50 foizini 15 kunda yoki 70 foizini 30 kunda to‘lasa, qolgani kechiladi. Mast haydash kabi ayrim buzishlarga qo‘llanmaydi. Eslab qolish: 15 kun — 50%, 30 kun — 70%.
+
 ## 333-modda. Jarima solish to‘g‘risidagi qarorni majburiy ijro etish
 
 Huquqbuzar jarimani ushbu Kodeksning 332-moddasida belgilangan muddat ichida to‘lamagan taqdirda, jarima solish to‘g‘risidagi qaror sud hujjatlari va boshqa organlar hujjatlarini ijro etish to‘g‘risidagi qonunchilikda belgilab qo‘yilgan qoidalarga muvofiq jarimani uning ish haqi yoki boshqa maoshidan, nafaqasidan yoki stipendiyasidan majburiy tartibda undirib olish uchun yuboriladi.
@@ -43,11 +45,15 @@ Basharti jarima solingan shaxs ishlamayotgan bo‘lsa yoxud jarimani huquqbuzarn
 
 Jarima O‘zbekiston Respublikasi qonunchiligiga muvofiq ijro hujjatlari bo‘yicha undirib olinishi mumkin bo‘lmagan mol-mulkdan undirib olinishi **mumkin emas**.
 
+> Izoh (qonun matni emas): To‘lanmagan jarima ish haqi, stipendiya yoki mulkdan majburiy undiriladi. Eslab qolish: 333 — majburiy.
+
 ## 334-modda. Joyning o‘zida undirib olinadigan jarima solish to‘g‘risidagi qarorni ijro etish
 
 Ushbu Kodeksning 283-moddasiga muvofiq jarima ma’muriy huquqbuzarlik sodir qilingan joyning o‘zida undirib olingan taqdirda huquqbuzarga qat’iy moliyaviy hisobot hujjati hisoblangan belgilangan nusxadagi kvitansiya beriladi.
 
 Jarima ma’muriy huquqbuzarlik sodir etilgan joyning o‘zida to‘lanmasa, ishni ko‘rib chiqish va qarorni ijro etish ushbu Kodeksning 332 va 333-moddalarida nazarda tutilgan tartibda amalga oshiriladi.
+
+> Izoh (qonun matni emas): Joyida to‘langan jarimaga kvitansiya beriladi. Eslab qolish: 334 — kvitansiya.
 
 ## 335-modda. Jarima solish to‘g‘risidagi qarorni ijro etish ishlarini tugallash
 
@@ -55,12 +61,14 @@ Jarima solish to‘g‘risidagi qarorga muvofiq jarima to‘la-to‘kis undirib 
 
 Majburiy ijroga qaratilgan jarima solish to‘g‘risidagi qaror ijro etilganidan so‘ng davlat ijrochisi ijro ishini yuritishni tamomlash to‘g‘risida qaror chiqaradi va uning bir nusxasini uni chiqargan organga (mansabdor shaxsga) yoki sudga yuboradi.
 
+> Izoh (qonun matni emas): Jarima to‘liq undirilgach, ijro yakunlanadi va organga xabar qilinadi. Eslab qolish: 335 — yakun.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 332 | Jarimani to‘lash: 30 kun, yo‘l harakati bo‘yicha 60 kun; 16–18 yoshlining daromadi bo‘lmasa, ota-ona to‘laydi | 30 va 60 |
-| 332¹ | Jarima solish to‘g‘risidagi qarorni ijro etishning soddalashtirilgan tartibi |  |
-| 333 | Jarima solish to‘g‘risidagi qarorni majburiy ijro etish |  |
-| 334 | Joyning o‘zida undirib olinadigan jarima solish to‘g‘risidagi qarorni ijro etish |  |
-| 335 | Jarima solish to‘g‘risidagi qarorni ijro etish ishlarini tugallash |  |
+| 332 | Jarima solish to‘g‘risidagi qarorni ijro etish muddatlari va tartibi | Oddiy 30, yo‘l 60 |
+| 332¹ | Jarima solish to‘g‘risidagi qarorni ijro etishning soddalashtirilgan tartibi | 15 kun — 50%, 30 kun — 70% |
+| 333 | Jarima solish to‘g‘risidagi qarorni majburiy ijro etish | 333 — majburiy |
+| 334 | Joyning o‘zida undirib olinadigan jarima solish to‘g‘risidagi qarorni ijro etish | 334 — kvitansiya |
+| 335 | Jarima solish to‘g‘risidagi qarorni ijro etish ishlarini tugallash | 335 — yakun |

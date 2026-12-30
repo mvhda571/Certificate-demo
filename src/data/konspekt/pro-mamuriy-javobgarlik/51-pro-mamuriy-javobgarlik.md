@@ -15,6 +15,8 @@ XXIII¹ bob. Yarashuv to‘g‘risidagi ishlar bo‘yicha ish yuritish. Bu mavzu
 
 Yarashilganligi munosabati bilan ushbu Kodeksning 21²-moddasida nazarda tutilgan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar ko‘rib chiqilishi mumkin.
 
+> Izoh (qonun matni emas): Yarashuv ishlari 21²-moddada sanalgan huquqbuzarliklar bo‘yicha ko‘riladi. Eslab qolish: 313¹–313⁵ — yarashuv.
+
 ## 313²-modda. Yarashuv to‘g‘risidagi ariza
 
 Jabrlanuvchi yoxud uning qonuniy vakili yarashuv to‘g‘risidagi arizani ish vakolatli organlar (mansabdor shaxslar) tomonidan ko‘rib chiqilishi vaqtida, shuningdek sud muhokamasining istalgan bosqichida, ammo sud qaror chiqarguniga qadar berishi mumkin.
@@ -26,6 +28,8 @@ Agar yarashuv haqidagi ariza ish birinchi instansiya sudida sud muhokamasidan o�
 Agar ish bo‘yicha bir necha jabrlanuvchi bo‘lsa, faqat barcha jabrlanuvchilar bilan yarashuvga erishilgan taqdirda, yarashuv to‘g‘risidagi ishni yuritish mumkin.
 
 Arizani qabul qilish chog‘ida vakolatli organ (mansabdor shaxs) va sud jabrlanuvchiga yoki uning qonuniy vakiliga sud yarashuvni tasdiqlasa, u mazkur ish bo‘yicha ish yuritishni qayta tiklash haqida iltimosnoma berish huquqini yo‘qotishini tushuntirishi **shart**.
+
+> Izoh (qonun matni emas): Yarashuv arizasini jabrlanuvchi yoki uning vakili beradi. Eslab qolish: 313² — arizani jabrlanuvchi beradi.
 
 ## 313³-modda. Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni sudga yuborish tartibi
 
@@ -48,6 +52,8 @@ ashyoviy, yozma va raqamli dalillar to‘g‘risidagi ma’lumotlar ko‘rsatila
 Agar ish bo‘yicha huquqbuzar sifatida ishtirok etish uchun bir necha shaxs jalb qilingan bo‘lib, ularning barchasi bilan yarashuvga erishilmagan bo‘lsa, yarashuvga erishilmagan huquqbuzarlarga taalluqli materiallar ajratiladi va ular bo‘yicha ish yuritish umumiy qoidalarga rioya etilgan holda amalga oshiriladi.
 
 Ushbu moddaning to‘rtinchi qismida nazarda tutilgan holatlar vakolatli organning (mansabdor shaxsning) ishni taraflarning yarashuvi munosabati bilan sudga yuborish haqidagi qarorida ko‘rsatilishi kerak.
+
+> Izoh (qonun matni emas): Organ yarashuv arizasini olib, 3 kunda ishni sudga yuboradi. Eslab qolish: 313³ — 3 kun.
 
 ## 313⁴-modda. Sud muhokamasi
 
@@ -83,6 +89,8 @@ Sud muhokamasining natijalari bo‘yicha sud qonunda belgilangan tartibda qaror 
 
 Sud majlisi vaqtida ushbu Kodeksning 308-moddasida nazarda tutilgan qoidalarga binoan bayonnoma yuritiladi.
 
+> Izoh (qonun matni emas): Sud yarashuvni 3 kunda ko‘radi, u ixtiyoriyligini tekshiradi. Eslab qolish: 313⁴ — sudda ham 3 kun.
+
 ## 313⁵-modda. Sud qarori
 
 Sud qarorining kirish qismida:
@@ -105,12 +113,14 @@ zararning o‘rnini qoplash haqidagi.
 
 Sudning qaroriga huquqbuzar, jabrlanuvchi, ularning qonuniy vakillari, advokat tomonidan shikoyat berilishi hamda prokuror tomonidan protest keltirilishi mumkin.
 
+> Izoh (qonun matni emas): Sud qarorida ish holati, yarashuv va xulosa yoziladi. Eslab qolish: 313⁵ — qaror.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 313¹ | Yarashilganligi munosabati bilan ko‘rib chiqiladigan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar |
-| 313² | Yarashuv to‘g‘risidagi ariza |
-| 313³ | Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni sudga yuborish tartibi |
-| 313⁴ | Sud muhokamasi |
-| 313⁵ | Sud qarori |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 313¹ | Yarashilganligi munosabati bilan ko‘rib chiqiladigan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar | 313¹–313⁵ — yarashuv |
+| 313² | Yarashuv to‘g‘risidagi ariza | 313² — arizani jabrlanuvchi beradi |
+| 313³ | Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni sudga yuborish tartibi | 313³ — 3 kun |
+| 313⁴ | Sud muhokamasi | 313⁴ — sudda ham 3 kun |
+| 313⁵ | Sud qarori | 313⁵ — qaror |

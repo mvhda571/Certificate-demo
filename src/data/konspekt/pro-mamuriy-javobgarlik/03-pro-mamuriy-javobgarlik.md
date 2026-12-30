@@ -21,9 +21,13 @@ Ushbu Kodeks 227²²-moddasining ikkinchi qismida nazarda tutilgan ma’muriy hu
 
 O‘zbekiston Respublikasi Davlat bojxona qo‘mitasining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan bojxona to‘g‘risidagi qonunchilik buzilganligiga doir ma’muriy ishlarni ko‘rib chiqishda huquqbuzarlik takroriy sodir etilganligi e’tiborga olinmaydi, bundan ushbu Kodeks 321-moddasining uchinchi qismida nazarda tutilgan hol mustasno.
 
+> Izoh (qonun matni emas): Bojxona axborot tizimi qayd etgan ayrim huquqbuzarliklar uchun ham javobgarlik. Eslab qolish: 17² — bojxona, 17³ — soliq.
+
 ## 17³-modda. Soliq organlarining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi
 
 Soliq organlarining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan, ushbu Kodeks 175-moddasining ikkinchi, uchinchi va oltinchi qismlarida nazarda tutilgan huquqbuzarliklarni sodir etganlik uchun yuridik shaxsning rahbari yoki yakka tartibdagi tadbirkor ma’muriy javobgarlikka tortiladi.
+
+> Izoh (qonun matni emas): Soliq organi axborot tizimi qayd etgan huquqbuzarliklar uchun javobgarlik. Eslab qolish: 17² — bojxona, 17³ — soliq.
 
 ## 17⁴-modda. Maxsus avtomatlashtirilgan foto- va video qayd etish texnika vositalari orqali qayd etilgan ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi
 
@@ -35,33 +39,39 @@ Agar ma’muriy javobgarlikka tortish to‘g‘risidagi qaror ustidan berilgan s
 
 Tadbirkorlik subyektlari va aholi tomonidan yuborilgan ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasida sodir etilgan huquqbuzarliklar haqidagi fotosuratlar va videoyozuvlar maxsus avtomatlashtirilgan foto- va video qayd etish texnika vositalari orqali qayd etilgan huquqbuzarliklar holatlari aks ettirilgan fotosuratlar va videoyozuvlarga tenglashtiriladi.
 
+> Izoh (qonun matni emas): Kamera qayd etgan ekologiya huquqbuzarliklari uchun javobgarlik. Eslab qolish: 17¹ — yo‘l kamerasi, 17⁴ — ekologiya kamerasi.
+
 ## 18-modda. Zaruriy mudofaa
 
 Ushbu Kodeksda yoki ma’muriy huquqbuzarlik uchun ma’muriy javobgarlik belgilovchi boshqa normativ hujjatlarda nazarda tutilgan, lekin zaruriy mudofaa holatida, ya’ni shaxsni yoki mudofaalanuvchining yoxud boshqa shaxsning huquqlarini, jamiyat yoki davlat manfaatlarini g‘ayrihuquqiy tajovuzlardan shunday tajovuz qilayotgan shaxsga zarar yetkazish yo‘li bilan himoya qilish vaqtida, basharti bunda zaruriy mudofaa chegarasidan chiqib ketilishiga yo‘l qo‘yilmagan bo‘lsa, sodir etilgan harakatlar ma’muriy huquqbuzarlik deb hisoblanmaydi.
+
+> Izoh (qonun matni emas): Zaruriy mudofaa: tajovuzchidan himoyalanib, chegaradan chiqmagan odam javobgar emas. Eslab qolish: 18 — himoyalandi, 19 — xavfdan qutuldi.
 
 ## 19-modda. Oxirgi zarurat
 
 Ushbu Kodeksda yoki boshqa normativ hujjatlarda nazarda tutilgan, huquqlarga hamda qonun bilan himoya etiladigan manfaatlarga zarar yetkazgan, oxirgi zarurat holatida, ya’ni shaxsga yoki mazkur shaxsning yoxud boshqa shaxsning huquqlariga, jamiyat yoki davlat manfaatlariga tahdid etayotgan xavfni, basharti bu xavfni o‘sha holatda boshqacha choralar bilan bartaraf etib bo‘lmasa hamda yetkazilgan zarar oldi olingan zararga qaraganda kamroq bo‘lsa, bartaraf etish uchun sodir etilgan harakatlar ma’muriy huquqbuzarlik deb hisoblanmaydi.
 
-> Izoh (qonun matni emas): Oxirgi zarurat. Eslab qolish: 19 — majbur edim.
+> Izoh (qonun matni emas): Oxirgi zarurat: xavfni boshqa yo‘l bilan bartaraf etib bo‘lmasa va zarar kamroq bo‘lsa, javobgarlik yo‘q. Eslab qolish: 18 — himoyalandi, 19 — xavfdan qutuldi.
 
 ## 20-modda. Aqli norasolik
 
 G‘ayrihuquqiy harakat yoki harakatsizlik sodir etgan vaqtida aqli norasolik holatida bo‘lgan shaxs, ya’ni ruhiy holatining surunkali yoki vaqtincha buzilganligi, aqli zaifligi yoxud boshqa xil kasallik oqibatida o‘z harakatining (harakatsizligining) ahamiyatini idrok eta olmagan yoki boshqara olmagan shaxs ma’muriy javobgarlikka tortilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Aqli norasolik. Eslab qolish: 20 — anglamagan.
+> Izoh (qonun matni emas): Aqli norasolik holatida qilgan odam javobgar bo‘lmaydi. Eslab qolish: 20 — aqli noraso.
 
 ## 21-modda. Huquqbuzarlikning kam ahamiyatliligi sababli ma’muriy javobgarlikdan ozod qilish
 
 Sodir etilgan ma’muriy huquqbuzarlik kam ahamiyatli bo‘lgan taqdirda, sud huquqbuzarni ma’muriy javobgarlikdan ozod etib, uni ogohlantirish bilan kifoyalanishi mumkin. Agar ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiquvchi boshqa organ (mansabdor shaxs) sodir etilgan ma’muriy huquqbuzarlikning kam ahamiyatliligi haqida xulosaga kelsa, ish huquqbuzarni ma’muriy javobgarlikdan ozod qilish haqidagi masalani hal etish uchun ushbu Kodeksning 308¹-moddasida belgilangan tartibda sudga yuboriladi.
 
-> Izoh (qonun matni emas): Kam ahamiyatli bo‘lsa, ogohlantirish bilan kifoyalanish. Eslab qolish: 21 — arzimas.
+> Izoh (qonun matni emas): Arzimas huquqbuzarlikda sud odamni javobgarlikdan ozod etib, ogohlantirishi mumkin. Eslab qolish: 21 — arzimas.
 
 ## 21¹-modda. Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish
 
 Jismoniy yoki ruhiy majburlash yoxud shunday majburlashni qo‘llash bilan qo‘rqitish natijasida ushbu Kodeks bilan qo‘riqlanadigan huquq va manfaatlarga zarar yetkazgan shaxs, agar bunday majburlash yoki qo‘rqitish natijasida shaxs o‘z harakatlarini (harakatsizligini) boshqara olmagan bo‘lsa, ma’muriy javobgarlikka tortilmaydi.
 
 Ushbu Kodeks bilan qo‘riqlanadigan huquq va manfaatlarga jismoniy yoki ruhiy majburlash yoxud shunday majburlashni qo‘llash bilan qo‘rqitish natijasida zarar yetkazganlik uchun ma’muriy javobgarlik to‘g‘risidagi masala, agar bunday majburlash yoki qo‘rqitish oqibatida shaxs o‘z harakatlarini (harakatsizligini) boshqarish imkoniyatini saqlab qolgan bo‘lsa, ushbu Kodeks 19-moddasining qoidalari inobatga olingan holda hal etiladi.
+
+> Izoh (qonun matni emas): Jismoniy yoki ruhiy majburlash ostida, o‘zini boshqara olmay qilgan odam javobgar bo‘lmaydi. Eslab qolish: 21¹ — majburlashdi.
 
 ## 21²-modda. Yarashilganligi munosabati bilan ma’muriy javobgarlikdan ozod qilish
 
@@ -71,16 +81,18 @@ Ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiquvchi organ (mansa
 
 Ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarlikni **bir yil** ichida takroran sodir etgan shaxs tomonlarning yarashuvi munosabati bilan ma’muriy javobgarlikdan ozod qilinmaydi.
 
+> Izoh (qonun matni emas): Tuhmat, haqorat, yengil jarohat kabi moddada sanalgan ishlarda jabrlanuvchi bilan yarashib, zararni qoplagan odam ozod qilinadi. Eslab qolish: 21² — yarashdik.
+
 ## Xotira xaritasi
 
 | Modda | Nima haqida | Eslab qolish |
 |---|---|---|
-| 17² | O‘zbekiston Respublikasi Davlat bojxona qo‘mitasining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi |  |
-| 17³ | Soliq organlarining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi |  |
-| 17⁴ | Maxsus avtomatlashtirilgan foto- va video qayd etish texnika vositalari orqali qayd etilgan ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi |  |
-| 18 | Zaruriy mudofaa |  |
-| 19 | Oxirgi zarurat | 19 — majbur edim |
-| 20 | Aqli norasolik | 20 — anglamagan |
-| 21 | Kam ahamiyatli bo‘lsa, ogohlantirish bilan kifoyalanish | 21 — arzimas |
-| 21¹ | Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish |  |
-| 21² | Yarashilganligi munosabati bilan ma’muriy javobgarlikdan ozod qilish |  |
+| 17² | O‘zbekiston Respublikasi Davlat bojxona qo‘mitasining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi | 17² — bojxona, 17³ — soliq |
+| 17³ | Soliq organlarining Yagona avtomatlashtirilgan axborot tizimi orqali qayd etilgan huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi | 17² — bojxona, 17³ — soliq |
+| 17⁴ | Maxsus avtomatlashtirilgan foto- va video qayd etish texnika vositalari orqali qayd etilgan ekologiya, atrof-muhitni muhofaza qilish va tabiatdan foydalanish sohasidagi huquqbuzarliklar uchun shaxslarning ma’muriy javobgarligi | 17¹ — yo‘l kamerasi, 17⁴ — ekologiya kamerasi |
+| 18 | Zaruriy mudofaa | 18 — himoyalandi, 19 — xavfdan qutuldi |
+| 19 | Oxirgi zarurat | 18 — himoyalandi, 19 — xavfdan qutuldi |
+| 20 | Aqli norasolik | 20 — aqli noraso |
+| 21 | Huquqbuzarlikning kam ahamiyatliligi sababli ma’muriy javobgarlikdan ozod qilish | 21 — arzimas |
+| 21¹ | Jismoniy yoki ruhiy majburlash yoxud qo‘rqitish | 21¹ — majburlashdi |
+| 21² | Yarashilganligi munosabati bilan ma’muriy javobgarlikdan ozod qilish | 21² — yarashdik |

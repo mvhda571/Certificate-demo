@@ -19,8 +19,10 @@ Qurolni va uning o‘q-dorilarini haqini to‘lab olib qo‘yish to‘g‘risida
 
 Haqini to‘lash sharti bilan olib qo‘yilgan narsani sotishdan tushgan pullar ushbu Kodeksning 26-moddasiga muvofiq olib qo‘yilgan narsalarni sotish xarajatlarini chegirib qolib, shu narsalarning sobiq egasiga topshiriladi.
 
+> Izoh (qonun matni emas): Haqini to‘lash sharti bilan olingan ashyo sotiladi, puli egasiga beriladi. Eslab qolish: 336 — sot va pulini ber.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 336 | Narsani haqini to‘lash sharti bilan olib qo‘yish to‘g‘risidagi qarorni ijro etish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 336 | Narsani haqini to‘lash sharti bilan olib qo‘yish to‘g‘risidagi qarorni ijro etish | 336 — sot va pulini ber |

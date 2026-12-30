@@ -17,9 +17,13 @@ Ma’muriy huquqbuzarlik sodir etilganligi to‘g‘risidagi bayonnoma vakolatli
 
 Ushbu Kodeksning 283-moddasida nazarda tutilgan hollarda bayonnoma tuzilmaydi.
 
+> Izoh (qonun matni emas): Huquqbuzarlik haqida vakolatli shaxs bayonnoma tuzadi. Eslab qolish: 279 — bayonnoma, 281 — ichida nima.
+
 ## 280-modda. Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzishga vakolati bo‘lgan shaxslar
 
 Buzilishi ma’muriy javobgarlikni keltirib chiqaradigan qoidalarga rioya etilishini tekshirish va (yoki) nazorat qilish qonunchilik bilan zimmasiga yuklatilgan tegishli organning vakolatli mansabdor shaxsi ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani tuzadi.
+
+> Izoh (qonun matni emas): Bayonnomani qoidaga rioyani tekshirishga vakolatli shaxslar tuzadi. Eslab qolish: 280 — kim tuzadi.
 
 ## 281-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomaning mazmuni
 
@@ -30,6 +34,8 @@ Bayonnoma uni tuzgan shaxs va ma’muriy huquqbuzarlik sodir etgan shaxs tomonid
 Huquqbuzarlik sodir etgan shaxs bayonnomani imzolashdan bosh tortgan taqdirda, bayonnomaga bu haqda yozib qo‘yiladi. Huquqbuzarlik sodir etgan shaxs bayonnomaning mazmuni yuzasidan bayonnomaga ilova qilinadigan tushuntirish va mulohazalarini berishga, shuningdek mazkur bayonnomaga imzo chekishdan bosh tortish sabablarini bayon etishga **haqlidir**.
 
 Bayonnomani tuzish vaqtida huquqbuzarga ushbu Kodeksning 294-moddasida nazarda tutilgan uning huquq va burchlari tushuntiriladi va bu xususda bayonnomaga yozib qo‘yiladi.
+
+> Izoh (qonun matni emas): Bayonnomada sana, joy, tuzuvchi, huquqbuzar, huquqbuzarlik mohiyati, modda, guvohlar, tushuntirish yoziladi. Eslab qolish: 279 — bayonnoma, 281 — ichida nima.
 
 ## 282-modda. Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani jo‘natish
 
@@ -81,6 +87,8 @@ Ushbu Kodeksning 52-moddasida nazarda tutilgan ma’muriy huquqbuzarlik to‘g�
 
 3) jinoyat ishi qo‘zg‘atishni rad etish to‘g‘risidagi qaror.
 
+> Izoh (qonun matni emas): Bayonnoma 3 sutka ichida ishni ko‘radigan organga yuboriladi. Eslab qolish: 282 — 3 sutka.
+
 ## 283-modda. Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzilmaydigan hollar
 
 Agar fuqaro o‘zi sodir etgan huquqbuzarlik faktiga e’tiroz bildirmasa hamda unga joyning o‘zida solinadigan jarima miqdori bazaviy hisoblash miqdorining ikkidan bir qismidan oshmasa, shuningdek qonunchilikda nazarda tutilgan boshqa hollarda ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzilmaydi. Yo‘l harakati qoidalarini buzganlik uchun ma’muriy bayonnoma, jarima miqdoridan qat’i nazar, tuziladi, bundan ushbu moddaning to‘rtinchi qismida nazarda tutilgan hollar mustasno.
@@ -97,6 +105,8 @@ Ushbu Kodeksning 197¹-moddasida nazarda tutilgan advokatning professional faoli
 
 Ushbu Kodeksning 197⁵-moddasida nazarda tutilgan huquqbuzarlik sodir etilgan taqdirda (ta’lim tashkiloti pedagog xodimining kasbiy faoliyatiga qonunga xilof ravishda aralashish yoki o‘z xizmat vazifalarini bajarishiga to‘sqinlik qilish), ta’lim tashkilotining pedagog xodimi ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzmasdan o‘z arizasida huquqbuzarning shaxsi, ma’muriy huquqbuzarlik sodir etilgan joy, vaqt va uning mohiyati to‘g‘risidagi ma’lumotlarni, shuningdek ishni hal etish uchun zarur bo‘lgan boshqa ma’lumotlarni ko‘rsatgan holda sudga murojaat qilish **huquqiga ega**.
 
+> Izoh (qonun matni emas): Aybini tan olsa va joydagi jarima BHMning yarmidan oshmasa, bayonnoma tuzilmaydi. Yo‘l qoidalari uchun alohida tartib. Eslab qolish: 283 — ½ BHM.
+
 ## 284-modda. Huquqbuzarni ushlab keltirish
 
 Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzish maqsadida, agar bayonnoma tuzish shart bo‘lib, uni joyning o‘zida tuzishning imkoni bo‘lmasa, ichki ishlar organi xodimi yoki ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzishga vakolatli boshqa shaxs huquqbuzarni ichki ishlar organiga yoxud fuqarolarning o‘zini o‘zi boshqarish organi binosiga keltirishi mumkin.
@@ -111,13 +121,15 @@ Huquqbuzarni olib kelish iloji boricha qisqa muddatda amalga oshirilishi lozim.
 
 Fuqarolarning o‘zini o‘zi boshqarish organi binosiga olib kelingan shaxs bu yerda **bir soatdan** ortiq ushlab turilishi **mumkin emas**.
 
+> Izoh (qonun matni emas): Joyida bayonnoma tuzib bo‘lmasa, huquqbuzar ichki ishlar yoki mahalla binosiga keltiriladi. Eslab qolish: 284 — olib borish.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 279 | Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani tuzish |
-| 280 | Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzishga vakolati bo‘lgan shaxslar |
-| 281 | Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomaning mazmuni |
-| 282 | Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani jo‘natish |
-| 283 | Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzilmaydigan hollar |
-| 284 | Huquqbuzarni ushlab keltirish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 279 | Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani tuzish | 279 — bayonnoma, 281 — ichida nima |
+| 280 | Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzishga vakolati bo‘lgan shaxslar | 280 — kim tuzadi |
+| 281 | Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomaning mazmuni | 279 — bayonnoma, 281 — ichida nima |
+| 282 | Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani jo‘natish | 282 — 3 sutka |
+| 283 | Ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzilmaydigan hollar | 283 — ½ BHM |
+| 284 | Huquqbuzarni ushlab keltirish | 284 — olib borish |

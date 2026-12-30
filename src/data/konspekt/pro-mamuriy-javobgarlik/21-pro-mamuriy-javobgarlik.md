@@ -27,11 +27,15 @@ bazaviy hisoblash miqdorining **ellik baravari** miqdorida jarima solishga sabab
 
 Haydovchining yonida O‘zbekiston Respublikasining ichki ishlar organlari yoxud konsullik muassasalari tomonidan berilgan biometrik pasport yoki identifikatsiyalovchi ID-kartasi mavjud bo‘lgan taqdirda, uning transport vositasini boshqarish huquqini beruvchi hujjatni, transport vositasi ro‘yxatdan o‘tkazilganligi to‘g‘risidagi, shuningdek transport vositasiga egalik qilish, egasi yo‘qligida undan foydalanish yoki uni tasarruf etish huquqini tasdiqlovchi hujjatlarni, transport vositalari egalarining fuqarolik javobgarligini majburiy sug‘urta qilish bo‘yicha sug‘urta polisini oynalar tusini o‘zgartirish (qoraytirish) uchun tegishli ruxsatnomasini o‘z yonida olib yurishi talab etilmaydi.
 
+> Izoh (qonun matni emas): Hujjatsiz yoki huquqsiz haydash. Eslab qolish: 135 — pravasiz.
+
 ## 135¹-modda. Transport vositalari egalarining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilikning talablarini buzish
 
 Transport vositalari egalarining fuqarolik javobgarligini majburiy sug‘urta qilish bo‘yicha sug‘urta polislarida nazarda tutilmagan foydalanish davrida transport vositalarini boshqarish, xuddi shuningdek faqat mazkur sug‘urta polislarida ko‘rsatilgan haydovchilar ayni shu transport vositalarini boshqarishi to‘g‘risida mazkur sug‘urta polislarida nazarda tutilgan shartlarni buzgan holda transport vositalarini boshqarish, —
 
 ma’muriy ogohlantirishga yoki bazaviy hisoblash miqdorining ikkidan bir qismi miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Majburiy avtosug‘urta talabini buzish. Eslab qolish: 135¹ — sug‘urta.
 
 ## 136-modda. Transport vositalari haydovchilarining va yo‘l harakati boshqa ishtirokchilarining mastligi yoki mast emasligini aniqlash uchun tekshiruvdan o‘tishdan bo‘yin tovlashi
 
@@ -47,6 +51,8 @@ Ushbu moddaning birinchi qismida nazarda tutilgan huquqbuzarlikning skuterni, mo
 
 bazaviy hisoblash miqdorining **uch baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Mastlikni aniqlash tekshiruvidan bosh tortish. Eslab qolish: 136 — tekshirtirmadi.
+
 ## 137-modda. Yo‘l-transport hodisasi yuz bergan joydan ketib qolish
 
 Yo‘l-transport hodisasi qatnashchilarining belgilangan qoidalarni buzgan holda hodisa yuz bergan joydan ketib qolishi, —
@@ -56,6 +62,8 @@ bazaviy hisoblash miqdorining **o‘n besh baravari** miqdorida jarima solishga 
 Yo‘l-transport hodisasi qatnashchilarining belgilangan qoidalarni buzgan holda hodisa yuz bergan joydan ketib qolishi, agar ushbu yo‘l-transport hodisasi jabrlanuvchiga yengil tan jarohati yoki ancha miqdorda moddiy zarar yetkazilishiga olib kelgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **o‘ttiz baravari** miqdorida jarima solishga yoki transport vositalarini boshqarish huquqidan **uch yil** muddatga mahrum etishga yoxud **o‘n besh sutkagacha** muddatga ma’muriy qamoqqa olishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Yo‘l hodisasi joyidan ketib qolish. Eslab qolish: 137 — qochib ketdi.
 
 ## 138-modda. Piyodalar va yo‘l harakati boshqa ishtirokchilarining yo‘l harakati qoidalarini buzishi
 
@@ -83,6 +91,8 @@ Skuter, moped, velosipedni, individual harakatlanish vositasini, ulovli aravani 
 
 bazaviy hisoblash miqdorining **uch baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Piyoda va boshqa ishtirokchining yo‘l qoidasini buzishi. Eslab qolish: 138 — piyoda.
+
 ## 139-modda. Nosoz transport vositalarini yo‘lga chiqarish va transport vositalaridan foydalanish qoidalarini boshqacha tarzda buzish
 
 Transport vositalarining texnik holati va ulardan foydalanish uchun mas’ul bo‘lgan shaxs tomonidan belgilangan tartibda ro‘yxatdan o‘tkazilmagan yoki majburiy texnik ko‘rikdan o‘tkazilmagan transport vositalarini yo‘lga chiqarish, —
@@ -92,6 +102,8 @@ bazaviy hisoblash miqdorining **ikki baravari** miqdorida jarima solishga sabab 
 Transport vositalarining texnik holati va ulardan foydalanish uchun mas’ul bo‘lgan shaxs tomonidan nosozligi bo‘lgan yoki muayyan shartlar tufayli transport vositasidan foydalanish **taqiqlangan** yoki tegishli ruxsatnomasiz qayta jihozlangan transport vositalarini yo‘lga chiqarish, —
 
 bazaviy hisoblash miqdorining **besh baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Nosoz transportni yo‘lga chiqargan mas’ul shaxs. Eslab qolish: 139 — nosoz chiqardi.
 
 ## 140-modda. Mastlik holatidagi shaxsning transport vositasini boshqarishiga yo‘l qo‘yish yoki boshqarishni unga topshirish
 
@@ -107,6 +119,8 @@ Ushbu moddaning ikkinchi qismida ko‘rsatilgan huquqbuzarlik ma’muriy jazo ch
 
 bazaviy hisoblash miqdorining **ellik baravari** miqdorida jarima solishga yoki **o‘n besh sutka** muddatga ma’muriy qamoqqa olishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Mast odamga rulni berish yoki haydashiga yo‘l qo‘yish. Eslab qolish: 131 — mast haydadi, 140 — mastga berdi.
+
 ## 142-modda. Xavfli moddalar va ashyolarni transportda tashish qoidalarini buzish
 
 Temir yo‘l, havo va suv transportida qo‘l yuki sifatida yonuvchan, zaharlovchi, tez alangalanuvchi, portlovchi hamda zaharli moddalar va ashyolarni olib yurish qoidalarini buzish —
@@ -121,11 +135,15 @@ Trolleybusda, tramvayda, metropolitenda, avtobusda, marshrut taksisida portlovch
 
 bazaviy hisoblash miqdorining ikkidan bir qismidan **bir baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Xavfli moddani transportda tashish qoidasini buzish. Eslab qolish: 142 — benzin olib chiqdi.
+
 ## 143-modda. Kira haqi to‘lamasdan yuk olib yurish
 
 Trolleybusda, tramvayda, shahar ichida va shahar atrofiga qatnaydigan avtobusda, marshrut taksisida kira haqi to‘lamasdan yuk olib yurish —
 
 har bir yuk joyi uchun bazaviy hisoblash miqdorining **o‘ndan bir qismi** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Yuk uchun haq to‘lamaslik. Eslab qolish: 143 — yuk haqi, 144 — chipta.
 
 ## 144-modda. Transportda chiptasiz yurish
 
@@ -155,6 +173,8 @@ Yo‘lovchining trolleybusda, tramvayda, shahar ichida va shahar atrofiga qatnay
 
 bazaviy hisoblash miqdorining **o‘ndan bir qismi** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Transportda chiptasiz yurish. Eslab qolish: 143 — yuk haqi, 144 — chipta.
+
 ## 145-modda. Yo‘lovchilarni chiptasiz tashish
 
 Havo, temir yo‘l transportida yo‘lovchilarni chiptasiz tashish —
@@ -164,6 +184,8 @@ bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha** miqdorda ja
 Suv, avtomobil transportida va shahar elektr transportida yo‘lovchilarni chiptasiz tashish —
 
 bazaviy hisoblash miqdorining **ikki baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Xodimning chiptasiz yo‘lovchi tashishi. Eslab qolish: 144 — yo‘lovchi, 145 — tashuvchi.
 
 ## 146-modda. Havo, temir yo‘l, suv va avtomobil transportida yuklarning saqlanishini ta’minlash qoidalarini buzish
 
@@ -179,11 +201,15 @@ Havo, temir yo‘l, suv va avtomobil transportida yuklarning but saqlanishini ta
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **besh baravaridan yetti baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Transportda yuk saqlanishini ta’minlash qoidasini buzish. Eslab qolish: 146 — plomba.
+
 ## 146¹-modda. Tashuvchining o‘z fuqarolik javobgarligini majburiy sug‘urta qilish bo‘yicha majburiyatini bajarmasligi
 
 Tashuvchining yo‘lovchilar hayoti, sog‘lig‘i va (yoki) mol-mulkiga zarar yetkazganlik uchun qonunda belgilangan o‘z fuqarolik javobgarligini majburiy sug‘urta qilish bo‘yicha majburiyatini bajarmasligi, —
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **yetti baravari** miqdorida jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Tashuvchining majburiy sug‘urta qilmasligi. Eslab qolish: 146¹ — tashuvchi sug‘urtasi.
 
 ## 147-modda. Yo‘llarga, yo‘l inshootlariga, yo‘l harakatini tartibga solib turuvchi texnik vositalarga shikast yetkazish, ularni saqlash qoidalarini buzish, yo‘l harakatini tashkil etish talablarini bajarmaslik
 
@@ -195,21 +221,23 @@ Yo‘l belgilarini o‘rnatish, yo‘llarni, temir yo‘ldan kesib o‘tish joyl
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **yigirma besh baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Yo‘l, belgi va svetoforga zarar yetkazish. Eslab qolish: 147 — yo‘l belgisi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 135 | Yo‘l harakati qoidalarida nazarda tutilgan hujjatlari bo‘lmagan shaxslarning transport vositalarini boshqarishi |
-| 135¹ | Transport vositalari egalarining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilikning talablarini buzish |
-| 136 | Transport vositalari haydovchilarining va yo‘l harakati boshqa ishtirokchilarining mastligi yoki mast emasligini aniqlash uchun tekshiruvdan o‘tishdan bo‘yin tovlashi |
-| 137 | Yo‘l-transport hodisasi yuz bergan joydan ketib qolish |
-| 138 | Piyodalar va yo‘l harakati boshqa ishtirokchilarining yo‘l harakati qoidalarini buzishi |
-| 139 | Nosoz transport vositalarini yo‘lga chiqarish va transport vositalaridan foydalanish qoidalarini boshqacha tarzda buzish |
-| 140 | Mastlik holatidagi shaxsning transport vositasini boshqarishiga yo‘l qo‘yish yoki boshqarishni unga topshirish |
-| 142 | Xavfli moddalar va ashyolarni transportda tashish qoidalarini buzish |
-| 143 | Kira haqi to‘lamasdan yuk olib yurish |
-| 144 | Transportda chiptasiz yurish |
-| 145 | Yo‘lovchilarni chiptasiz tashish |
-| 146 | Havo, temir yo‘l, suv va avtomobil transportida yuklarning saqlanishini ta’minlash qoidalarini buzish |
-| 146¹ | Tashuvchining o‘z fuqarolik javobgarligini majburiy sug‘urta qilish bo‘yicha majburiyatini bajarmasligi |
-| 147 | Yo‘llarga, yo‘l inshootlariga, yo‘l harakatini tartibga solib turuvchi texnik vositalarga shikast yetkazish, ularni saqlash qoidalarini buzish, yo‘l harakatini tashkil etish talablarini bajarmaslik |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 135 | Yo‘l harakati qoidalarida nazarda tutilgan hujjatlari bo‘lmagan shaxslarning transport vositalarini boshqarishi | 135 — pravasiz |
+| 135¹ | Transport vositalari egalarining fuqarolik javobgarligini majburiy sug‘urta qilish to‘g‘risidagi qonunchilikning talablarini buzish | 135¹ — sug‘urta |
+| 136 | Transport vositalari haydovchilarining va yo‘l harakati boshqa ishtirokchilarining mastligi yoki mast emasligini aniqlash uchun tekshiruvdan o‘tishdan bo‘yin tovlashi | 136 — tekshirtirmadi |
+| 137 | Yo‘l-transport hodisasi yuz bergan joydan ketib qolish | 137 — qochib ketdi |
+| 138 | Piyodalar va yo‘l harakati boshqa ishtirokchilarining yo‘l harakati qoidalarini buzishi | 138 — piyoda |
+| 139 | Nosoz transport vositalarini yo‘lga chiqarish va transport vositalaridan foydalanish qoidalarini boshqacha tarzda buzish | 139 — nosoz chiqardi |
+| 140 | Mastlik holatidagi shaxsning transport vositasini boshqarishiga yo‘l qo‘yish yoki boshqarishni unga topshirish | 131 — mast haydadi, 140 — mastga berdi |
+| 142 | Xavfli moddalar va ashyolarni transportda tashish qoidalarini buzish | 142 — benzin olib chiqdi |
+| 143 | Kira haqi to‘lamasdan yuk olib yurish | 143 — yuk haqi, 144 — chipta |
+| 144 | Transportda chiptasiz yurish | 143 — yuk haqi, 144 — chipta |
+| 145 | Yo‘lovchilarni chiptasiz tashish | 144 — yo‘lovchi, 145 — tashuvchi |
+| 146 | Havo, temir yo‘l, suv va avtomobil transportida yuklarning saqlanishini ta’minlash qoidalarini buzish | 146 — plomba |
+| 146¹ | Tashuvchining o‘z fuqarolik javobgarligini majburiy sug‘urta qilish bo‘yicha majburiyatini bajarmasligi | 146¹ — tashuvchi sug‘urtasi |
+| 147 | Yo‘llarga, yo‘l inshootlariga, yo‘l harakatini tartibga solib turuvchi texnik vositalarga shikast yetkazish, ularni saqlash qoidalarini buzish, yo‘l harakatini tashkil etish talablarini bajarmaslik | 147 — yo‘l belgisi |

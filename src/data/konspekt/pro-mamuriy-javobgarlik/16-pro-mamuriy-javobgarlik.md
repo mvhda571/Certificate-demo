@@ -21,6 +21,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilgandan keyin **bi
 
 fuqarolarga bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha**, mansabdor shaxslarga esa — **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Sanoat xavfsizligi talablarini buzish. Eslab qolish: 97 — zavod xavfsizligi.
+
 ## 97¹-modda. Istirohat bog‘larining attraksionlaridan foydalanishda qonunchilik va texnik jihatdan tartibga solish sohasidagi normativ hujjatlar talablarini buzish
 
 Istirohat bog‘larining attraksionlaridan foydalanishda qonunchilik va texnik jihatdan tartibga solish sohasidagi normativ hujjatlar talablarini buzish, —
@@ -31,6 +33,8 @@ Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **b
 
 fuqarolarga bazaviy hisoblash miqdorining **besh baravaridan yetti baravarigacha**, mansabdor shaxslarga esa — **o‘n baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Bog‘ attraksionlari xavfsizligi qoidalarini buzish. Eslab qolish: 97¹ — karusel.
+
 ## 98-modda. Portlovchi hamda radioaktiv materiallarni (manbalarni) hisobga olish, saqlash va ulardan foydalanish qoidalarini buzish
 
 Sanoatda va O‘zbekiston Respublikasi Sanoat xavfsizligi davlat qo‘mitasi organlari nazorati ostidagi boshqa obyektlarda portlovchi hamda radioaktiv materiallarni (manbalarni) hisobga olish, saqlash va ulardan foydalanish qoidalarini, normalarini hamda yo‘riqnomalarini buzish, —
@@ -40,6 +44,8 @@ fuqarolarga bazaviy hisoblash miqdorining **bir baravaridan uch baravarigacha**,
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 fuqarolarga bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha**, mansabdor shaxslarga esa — **o‘n baravaridan o‘n besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Portlovchi va radioaktiv materiallarni saqlash qoidasini buzish. Eslab qolish: 98 — portlovchi.
 
 ## 99-modda. Shaharsozlik to‘g‘risidagi qonunchilikni buzish
 
@@ -95,6 +101,8 @@ Shaharsozlik hujjatlarida nogironligi bo‘lgan shaxslarga shart-sharoitlar yara
 
 bazaviy hisoblash miqdorining **ellik baravaridan yetmish baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Shaharsozlik va qurilish qonunini buzish. Eslab qolish: 99 — qurilish.
+
 ## 100-modda. Elektr va issiqlik energiyasini behuda sarflash
 
 Mansabdor shaxs yoki yakka tartibdagi tadbirkor tomonidan elektr va issiqlik energiyasini behuda sarflash, ya’ni elektr dvigatellaridan, elektr pechlari va boshqa elektr hamda issiqlik uskunalaridan muntazam ravishda, ishlab chiqarish zarurati bo‘lmagan holda to‘liq foydalanmaslik yoki ularni bekorga ishlatib qo‘yish, zichlangan havo, suv va issiqlikning muntazam ravishda nobud bo‘lishi, energiya bilan ta’minlovchi tashkilotlarning ruxsatisiz xizmat binolari va boshqa binolarni isitish uchun, shuningdek ishlab chiqarish jarayonida nazarda tutilmagan boshqa maqsadlar uchun elektr energiyasidan foydalanish, yoritish uchun elektr energiyasidan xo‘jasizlarcha foydalanish —
@@ -104,6 +112,8 @@ bazaviy hisoblash miqdorining **o‘n baravaridan yigirma baravarigacha** miqdor
 Xuddi shunday huquqbuzarlik ma’muriy jazo chorasi qo‘llanilganidan keyin **bir yil** davomida takror sodir etilgan bo‘lsa, —
 
 bazaviy hisoblash miqdorining **yigirma baravaridan o‘ttiz besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Mansabdor yoki tadbirkorning elektr, issiqlikni behuda sarflashi. Eslab qolish: 100 — chiroq behuda.
 
 ## 101-modda. Elektr, issiqlik energiyasi, gazdan foydalanish qoidalarini buzish
 
@@ -117,6 +127,8 @@ mansabdor shaxslarga bazaviy hisoblash miqdorining **yetmish baravaridan sakson 
 
 Ushbu modda umumiy foydalanishdagi elektr yoki gaz tarmoqlariga tijorat maqsadlarida o‘zboshimchalik bilan ulanish yoxud elektr energiyasini, tabiiy gazni hisobga olish asboblariga, shu jumladan ularning plombalariga qasddan shikast yetkazish yoxud hisobga olish asboblarining ko‘rsatkichlarini o‘zgartirish maqsadida ularga tashqaridan aralashish orqali oz miqdorda o‘g‘irlash bilan bog‘liq harakatlar sodir etilganda qo‘llanilmaydi.
 
+> Izoh (qonun matni emas): Elektr, gaz, issiqlikka o‘zboshimcha ulanish yoki qoidasini buzish. Eslab qolish: 101 — ruxsatsiz ulandi.
+
 ## 102-modda. Elektr tarmoqlarini muhofaza qilish qoidalarini buzish
 
 1000 voltgacha kuchlanishli elektr tarmoqlarini (havo, yer osti va suv osti elektr uzatish, kiritma va taqsimlash qurilmalarini) muhofaza qilish qoidalarini buzish, basharti bu hol iste’molchilarni elektr energiyasi bilan ta’minlashda uzilishga, elektr tarmoqlarining shikastlanishiga yoki xalq xo‘jaligiga boshqa xil ziyon yetishiga olib kelsa yoki olib kelishi mumkin bo‘lsa, —
@@ -126,6 +138,8 @@ fuqarolarga bazaviy hisoblash miqdorining **o‘ndan bir qismidan** ikkidan bir 
 1000 voltdan ortiq kuchlanishli elektr tarmoqlarini muhofaza qilish qoidalarini buzish, basharti bu hol iste’molchilarni elektr energiyasi bilan ta’minlashda uzilishga, elektr tarmoqlarining shikastlanishiga yoki xalq xo‘jaligiga boshqa xil ziyon yetishiga olib kelsa yoki olib kelishi mumkin bo‘lsa, —
 
 fuqarolarga bazaviy hisoblash miqdorining **uchdan bir qismidan** **bir baravarigacha**, mansabdor shaxslarga esa — **bir baravaridan uch baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Elektr tarmoqlarini muhofaza qilish qoidasini buzish. Eslab qolish: 102 — sim.
 
 ## 103-modda. Gazdan yoqilg‘i yoki xom ashyo sifatida foydalanish bilan bog‘liq bo‘lgan huquqbuzarliklar
 
@@ -141,15 +155,17 @@ Gaz iste’mol qiluvchi korxona, muassasa va tashkilotlar uchun nazarda tutilgan
 
 mansabdor shaxslarga bazaviy hisoblash miqdorining **bir baravaridan ikki baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Mansabdor yoki tadbirkorning gazni ruxsatsiz berishi yoki noto‘g‘ri ishlatishi. Eslab qolish: 103 — gaz.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 97 | O‘zbekiston Respublikasi Sanoat xavfsizligi davlat qo‘mitasi organlari nazorati ostidagi obyektlarda sanoat xavfsizligi talablarini buzish |
-| 97¹ | Istirohat bog‘larining attraksionlaridan foydalanishda qonunchilik va texnik jihatdan tartibga solish sohasidagi normativ hujjatlar talablarini buzish |
-| 98 | Portlovchi hamda radioaktiv materiallarni (manbalarni) hisobga olish, saqlash va ulardan foydalanish qoidalarini buzish |
-| 99 | Shaharsozlik to‘g‘risidagi qonunchilikni buzish |
-| 100 | Elektr va issiqlik energiyasini behuda sarflash |
-| 101 | Elektr, issiqlik energiyasi, gazdan foydalanish qoidalarini buzish |
-| 102 | Elektr tarmoqlarini muhofaza qilish qoidalarini buzish |
-| 103 | Gazdan yoqilg‘i yoki xom ashyo sifatida foydalanish bilan bog‘liq bo‘lgan huquqbuzarliklar |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 97 | O‘zbekiston Respublikasi Sanoat xavfsizligi davlat qo‘mitasi organlari nazorati ostidagi obyektlarda sanoat xavfsizligi talablarini buzish | 97 — zavod xavfsizligi |
+| 97¹ | Istirohat bog‘larining attraksionlaridan foydalanishda qonunchilik va texnik jihatdan tartibga solish sohasidagi normativ hujjatlar talablarini buzish | 97¹ — karusel |
+| 98 | Portlovchi hamda radioaktiv materiallarni (manbalarni) hisobga olish, saqlash va ulardan foydalanish qoidalarini buzish | 98 — portlovchi |
+| 99 | Shaharsozlik to‘g‘risidagi qonunchilikni buzish | 99 — qurilish |
+| 100 | Elektr va issiqlik energiyasini behuda sarflash | 100 — chiroq behuda |
+| 101 | Elektr, issiqlik energiyasi, gazdan foydalanish qoidalarini buzish | 101 — ruxsatsiz ulandi |
+| 102 | Elektr tarmoqlarini muhofaza qilish qoidalarini buzish | 102 — sim |
+| 103 | Gazdan yoqilg‘i yoki xom ashyo sifatida foydalanish bilan bog‘liq bo‘lgan huquqbuzarliklar | 103 — gaz |

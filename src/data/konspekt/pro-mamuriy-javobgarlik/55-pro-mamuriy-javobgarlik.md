@@ -23,9 +23,13 @@ Sudning ma’muriy qamoqqa olish yoki ma’muriy tartibda chiqarib yuborish to�
 
 Apellyatsiya shikoyati (protesti) apellyatsiya instansiyasi sudining nomiga yo‘llanadi, lekin ma’muriy huquqbuzarlik to‘g‘risidagi ish yuzasidan qarorni chiqargan sudga beriladi.
 
+> Izoh (qonun matni emas): Birinchi sud qarori ustidan apellyatsiya: shaxs, jabrlanuvchi, advokat, bayonnoma tuzgan organ — shikoyat, prokuror — protest. Eslab qolish: 324¹–324¹¹ — apellyatsiya.
+
 ## 324²-modda. Apellyatsiya tartibida ishlarni qayta ko‘ruvchi sudlar
 
 Qoraqalpog‘iston Respublikasi sudi, viloyatlar, Toshkent shahar sudlari jinoyat ishlari bo‘yicha tuman (shahar) sudlari tomonidan ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rish natijalari yuzasidan birinchi instansiya bo‘yicha chiqarilgan qarorlarning qonuniyligi, asoslantirilganligi va adolatliligini apellyatsiya tartibida tekshiradi.
+
+> Izoh (qonun matni emas): Apellyatsiyani viloyat va unga teng sudlar ko‘radi. Eslab qolish: 324² — viloyat.
 
 ## 324³-modda. Apellyatsiya shikoyati (protesti) berish muddatlari
 
@@ -34,6 +38,8 @@ Birinchi instansiya sudining ma’muriy huquqbuzarlik to‘g‘risidagi ish bo�
 Ushbu moddaning birinchi qismida nazarda tutilgan muddat o‘tkazib yuborilgan taqdirda, apellyatsiya shikoyati (protesti) beruvchi shaxsning iltimosnomasiga ko‘ra, qarorni chiqargan sud, agar muddatning o‘tkazib yuborilganligi sabablarini uzrli deb topsa, o‘tkazib yuborilgan muddatni tiklashga **haqli** bo‘lib, bu haqda ajrim chiqariladi.
 
 Sudning ma’muriy huquqbuzarlik to‘g‘risidagi qarori ustidan apellyatsiya shikoyati (protesti) berish muddatini tiklash haqidagi iltimosnomani rad qilish to‘g‘risida ajrim chiqariladi, uning ustidan xususiy shikoyat (xususiy protest) berilishi mumkin.
+
+> Izoh (qonun matni emas): Apellyatsiya muddati 10 sutka. Eslab qolish: 324³ — 10 sutka.
 
 ## 324⁴-modda. Apellyatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar
 
@@ -59,6 +65,8 @@ Agar apellyatsiya shikoyatining (protestining) mazmuni ushbu moddaning birinchi 
 
 Sudyaning apellyatsiya shikoyatini (protestini) qaytarish to‘g‘risidagi ajrimining talablari bajarilmagan va apellyatsiya shikoyati (protesti) belgilangan vaqtda kelib tushmagan hollarda, u berilmagan **deb hisoblanadi**.
 
+> Izoh (qonun matni emas): Apellyatsiya shikoyatida sud nomi, shikoyatchi, qaror, dalil va talab yoziladi. Eslab qolish: 324⁴ — nima yoziladi.
+
 ## 324⁵-modda. Apellyatsiya shikoyatini (protestini) qaytarib olish
 
 Sudning ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qarori ustidan apellyatsiya shikoyati bergan shaxs ushbu shikoyatni qaytarib olishga **haqli**. Apellyatsiya protestini qaytarib olish huquqi protestni kiritgan prokurorga, shuningdek yuqori turuvchi prokurorga tegishlidir.
@@ -71,6 +79,8 @@ Apellyatsiya shikoyatini (protestini) qaytarib olishga apellyatsiya instansiyasi
 
 Apellyatsiya shikoyatini (protestini) qaytarib olish to‘g‘risidagi hujjat ishda qoldiriladi.
 
+> Izoh (qonun matni emas): Shikoyatni bergan shaxs uni qaytarib oladi. Eslab qolish: 324⁵ — qaytarib olish.
+
 ## 324⁶-modda. Apellyatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari
 
 Birinchi instansiya sudining ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qarori ustidan berilgan apellyatsiya shikoyati (protesti) u ishning barcha materiallari bilan kelib tushgan kundan e’tiboran **o‘n besh sutka** ichida apellyatsiya instansiyasi sudi tomonidan ko‘rilishi lozim.
@@ -79,9 +89,13 @@ Ushbu Kodeksning 51², 51³, 51⁴, 51⁵, 51⁶, 51⁷, 51⁸, 51⁹-moddalarid
 
 Birinchi instansiya sudining ma’muriy qamoqqa olish yoki ma’muriy tartibda chiqarib yuborish to‘g‘risidagi qarori ustidan berilgan apellyatsiya shikoyati (protesti) shikoyat (protest) berilgan paytdan e’tiboran **bir sutka** ichida apellyatsiya instansiyasi sudi tomonidan ko‘rilishi lozim.
 
+> Izoh (qonun matni emas): Apellyatsiya 15 sutkada ko‘riladi, saylov ishlari 5 kunda. Eslab qolish: 324⁶ — 15 sutka.
+
 ## 324⁷-modda. Sud xabarnomalari va chaqiruvlari
 
 Ishda ishtirok etuvchi shaxslar apellyatsiya shikoyati (protesti) ko‘riladigan vaqt va joy haqida sud chaqiruv qog‘ozlari, telefonogrammalar, telegrammalar va xabardor qilinganligi fakti qayd etilishini ta’minlaydigan boshqa aloqa vositalari orqali xabardor qilinadi.
+
+> Izoh (qonun matni emas): Ishtirokchilar vaqt va joy haqida xabardor qilinadi. Eslab qolish: 324⁷ — chaqiruv.
 
 ## 324⁸-modda. Apellyatsiya shikoyatini (protestini) ko‘rish tartibi
 
@@ -109,6 +123,8 @@ Sud muzokaralari tugallangach, sudya qaror qabul qilish uchun alohida xonaga kir
 
 Ishni apellyatsiya tartibida ko‘rib chiqish natijalari bo‘yicha qaror qabul qilinadi.
 
+> Izoh (qonun matni emas): Apellyatsiya sudi qaror qonuniy, asosli va adolatliligini tekshiradi. Eslab qolish: 324⁸ — tekshirish.
+
 ## 324⁹-modda. Apellyatsiya instansiyasi sudining vakolatlari
 
 Birinchi instansiya sudining qarori ustidan apellyatsiya shikoyatini (protestini) ko‘rib chiqish natijalariga ko‘ra, apellyatsiya instansiyasi sudi quyidagi qarorlardan birini qabul qiladi:
@@ -128,6 +144,8 @@ Birinchi instansiya sudining qarori ustidan apellyatsiya shikoyatini (protestini
 Apellyatsiya instansiyasi sudining qarori chiqarilganidan keyin darhol o‘qib eshittiriladi.
 
 Apellyatsiya instansiyasi sudining qarori ustidan taftish tartibida shikoyat (protest) berilishi mumkin.
+
+> Izoh (qonun matni emas): Apellyatsiya sudi: qoldiradi, bekor qiladi, o‘zgartiradi yoki tugatadi. Jazoni kuchaytirish faqat moddadagi shartda. Eslab qolish: 324⁹ — vakolat.
 
 ## 324¹⁰-modda. Apellyatsiya instansiyasi sudining qarori
 
@@ -151,29 +169,35 @@ Apellyatsiya instansiyasi sudining qarori chiqarilgan kundan e’tiboran qonuniy
 
 Apellyatsiya instansiyasi sudining qarori uni chiqargan sudga chiqarilgan kundan e’tiboran **uch sutkadan** kechiktirmay ish bilan birga ijro etish uchun yuboriladi.
 
+> Izoh (qonun matni emas): Apellyatsiya qarorida sud tarkibi, shikoyat mazmuni va asoslar yoziladi, qaror darhol kuchga kiradi. Eslab qolish: 324¹⁰ — qaror.
+
 ## 324¹¹-modda. Apellyatsiya instansiyasi sudi qarorining nusxasini yuborish (topshirish)
 
 Apellyatsiya instansiyasi sudining qarori chiqarilganidan keyin uning ko‘chirma nusxasi o‘ziga nisbatan ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha qaror chiqarilgan shaxsga, ma’muriy huquqbuzarlik haqida bayonnoma tuzgan organga **uch sutkagacha** bo‘lgan muddatda topshiriladi yoki yuboriladi, shuningdek jabrlanuvchiga o‘z so‘roviga binoan ushbu muddatda topshiriladi yoki yuboriladi.
 
 Sudning ma’muriy qamoqqa olish yoki ma’muriy tartibda chiqarib yuborish to‘g‘risidagi qarori ustidan berilgan apellyatsiya shikoyatini (protestini) ko‘rib chiqish natijalari yuzasidan chiqarilgan qaror u qabul qilingan kuni qarorni ijro etuvchi organning, mansabdor shaxsning, shuningdek o‘ziga nisbatan qaror qabul qilingan shaxsning va jabrlanuvchining e’tiboriga yetkaziladi.
 
+> Izoh (qonun matni emas): Qaror nusxasi ishtirokchilarga beriladi. Eslab qolish: 324¹¹ — nusxa.
+
 ## 324¹²-modda. Kassatsiya tartibida sud hujjatlarini ko‘rish
 
 Kassatsiya tartibida birinchi instansiya sudining ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar bo‘yicha qarorlari, agar ular apellyatsiya tartibida ko‘rilmagan bo‘lsa, ko‘rilishi mumkin.
 
+> Izoh (qonun matni emas): Kassatsiyada apellyatsiyada ko‘rilmagan qarorlar ko‘riladi. Eslab qolish: Apellyatsiya bo‘lmagan bo‘lsa — kassatsiya.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 324¹ | Apellyatsiya shikoyati (protesti) berish tartibi |
-| 324² | Apellyatsiya tartibida ishlarni qayta ko‘ruvchi sudlar |
-| 324³ | Apellyatsiya shikoyati (protesti) berish muddatlari |
-| 324⁴ | Apellyatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar |
-| 324⁵ | Apellyatsiya shikoyatini (protestini) qaytarib olish |
-| 324⁶ | Apellyatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari |
-| 324⁷ | Sud xabarnomalari va chaqiruvlari |
-| 324⁸ | Apellyatsiya shikoyatini (protestini) ko‘rish tartibi |
-| 324⁹ | Apellyatsiya instansiyasi sudining vakolatlari |
-| 324¹⁰ | Apellyatsiya instansiyasi sudining qarori |
-| 324¹¹ | Apellyatsiya instansiyasi sudi qarorining nusxasini yuborish (topshirish) |
-| 324¹² | Kassatsiya tartibida sud hujjatlarini ko‘rish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 324¹ | Apellyatsiya shikoyati (protesti) berish tartibi | 324¹–324¹¹ — apellyatsiya |
+| 324² | Apellyatsiya tartibida ishlarni qayta ko‘ruvchi sudlar | 324² — viloyat |
+| 324³ | Apellyatsiya shikoyati (protesti) berish muddatlari | 324³ — 10 sutka |
+| 324⁴ | Apellyatsiya shikoyatining (protestining) mazmuniga qo‘yiladigan talablar | 324⁴ — nima yoziladi |
+| 324⁵ | Apellyatsiya shikoyatini (protestini) qaytarib olish | 324⁵ — qaytarib olish |
+| 324⁶ | Apellyatsiya shikoyatini (protestini) ko‘rib chiqish muddatlari | 324⁶ — 15 sutka |
+| 324⁷ | Sud xabarnomalari va chaqiruvlari | 324⁷ — chaqiruv |
+| 324⁸ | Apellyatsiya shikoyatini (protestini) ko‘rish tartibi | 324⁸ — tekshirish |
+| 324⁹ | Apellyatsiya instansiyasi sudining vakolatlari | 324⁹ — vakolat |
+| 324¹⁰ | Apellyatsiya instansiyasi sudining qarori | 324¹⁰ — qaror |
+| 324¹¹ | Apellyatsiya instansiyasi sudi qarorining nusxasini yuborish (topshirish) | 324¹¹ — nusxa |
+| 324¹² | Kassatsiya tartibida sud hujjatlarini ko‘rish | Apellyatsiya bo‘lmagan bo‘lsa — kassatsiya |

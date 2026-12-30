@@ -15,6 +15,8 @@ XXX bob. Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish bo‘yich
 
 Ma’muriy qamoqqa olish to‘g‘risidagi qaror chiqarilgandan keyin darhol ijro etiladi.
 
+> Izoh (qonun matni emas): Ma’muriy qamoq qarori darhol bajariladi. Eslab qolish: 345 — darhol.
+
 ## 346-modda. Ma’muriy qamoqni o‘tash tartibi
 
 Ma’muriy qamoqqa olingan shaxslar ichki ishlar organlari belgilab qo‘ygan joylarda qamoqda saqlanadilar. Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish chog‘ida qamoqqa olinganlar shaxsiy ko‘rikdan o‘tkaziladilar.
@@ -29,9 +31,11 @@ Ma’muriy qamoqqa olingan shaxslar mehnatidan foydalanishni tashkil etish tuman
 
 Ma’muriy qamoqqa olingan shaxslarga qamoqda bo‘lgan vaqtlari uchun doimiy ish joylaridan ish haqi to‘lanmaydi.
 
+> Izoh (qonun matni emas): Qamoq ichki ishlar joylarida o‘taladi. Ushlab turilgan vaqt qo‘shiladi, ish haqi to‘lanmaydi. Eslab qolish: 346 — qamoq tartibi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 345 | Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish |
-| 346 | Ma’muriy qamoqni o‘tash tartibi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 345 | Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish | 345 — darhol |
+| 346 | Ma’muriy qamoqni o‘tash tartibi | 346 — qamoq tartibi |

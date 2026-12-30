@@ -17,6 +17,8 @@ O‘zbekiston Respublikasining qonunlariga muvofiq daxlsizlikka, immunitetga ega
 
 Daxlsizlikka, immunitetga ega bo‘lgan shaxslar bir necha asoslarga ko‘ra daxlsizlik, immunitet **huquqiga ega** bo‘lgan taqdirda, ularning manfaatini ko‘proq himoya qiladigan asos qo‘llaniladi.
 
+> Izoh (qonun matni emas): Daxlsiz va immunitetli shaxslarga shu bobdagi maxsus tartib qo‘llanadi. Eslab qolish: 313¹⁰–313¹⁴ — daxlsizlik.
+
 ## 313¹¹-modda. Daxlsizlikka ega bo‘lgan shaxslar
 
 Quyidagilar daxlsizlikka ega bo‘lgan shaxslar **deb hisoblanadi**:
@@ -41,6 +43,8 @@ Quyidagilar daxlsizlikka ega bo‘lgan shaxslar **deb hisoblanadi**:
 
 Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi deputatining, xalq deputatlari viloyat, Toshkent shahar, tuman (shahar) Kengashi deputatining daxlsizlik huquqi u qaysi viloyat, tuman yoki shahar deputati bo‘lsa, o‘sha viloyat, tuman yoki shahar hududida amal qiladi.
 
+> Izoh (qonun matni emas): Daxlsizlikka ega: deputat, senator, sudya, prokuror va moddada sanalgan boshqalar. Eslab qolish: 313¹¹ — rozilik bilan jazolanadi.
+
 ## 313¹²-modda. Immunitetga ega bo‘lgan shaxslar
 
 Quyidagilar immunitetga ega bo‘lgan shaxslar **deb hisoblanadi**:
@@ -60,6 +64,8 @@ O‘zbekiston Respublikasi Prezidenti Administratsiyasining boshqaruv xodimlari 
 Immunitet O‘zbekiston Respublikasi Prezidenti Administratsiyasining mansabdor shaxslariga va ularning oila a’zolariga (turmush o‘rtog‘i, shu jumladan sobiq turmush o‘rtog‘iga, farzandlariga va ota-onasiga) nisbatan ular mazkur lavozimdan yoki O‘zbekiston Respublikasi Prezidenti Administratsiyasidan ishdan bo‘shatilganidan keyin ham umrbod amal qiladi.
 
 O‘zbekiston Respublikasi Prezidenti Administratsiyasining boshqaruv xodimining immuniteti u O‘zbekiston Respublikasi Prezidenti Administratsiyasidan ishdan bo‘shatilganidan keyin **besh yil** davomida saqlanib qoladi.
+
+> Izoh (qonun matni emas): Immunitetga ega: Prezident va moddada sanalgan oliy mansabdorlar. Sud orqali jazolab bo‘lmaydi. Eslab qolish: 313¹² — sud jazosi yo‘q.
 
 ## 313¹³-modda. Daxlsizlikka ega bo‘lgan shaxslarni ma’muriy javobgarlikka tortish tartibi
 
@@ -83,6 +89,8 @@ Daxlsizlikka ega bo‘lgan shaxslarni sud tartibida ma’muriy javobgarlikka tor
 
 Daxlsizlikka ega bo‘lgan shaxslarni ma’muriy javobgarlikka tortishga rozilik berilgan taqdirda, ish yuritish umumiy tartibda davom ettirilib, ishlarni yuritishni ta’minlash choralarini qo‘llash uchun qo‘shimcha rozilik talab qilinmaydi.
 
+> Izoh (qonun matni emas): Daxlsiz shaxsni jazolash uchun tegishli organ roziligi kerak. Masalan, deputat uchun palata roziligi. Eslab qolish: Deputat — palata roziligi.
+
 ## 313¹⁴-modda. Daxlsizlikka ega bo‘lgan shaxslarga nisbatan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni ta’minlash choralarini qo‘llash tartibi
 
 Daxlsizlikka ega bo‘lgan shaxslarni ma’muriy yo‘l bilan ushlab turish quyidagi tartibda amalga oshiriladi:
@@ -105,12 +113,14 @@ Sudya huquqbuzarlik sodir etganlikda gumon qilinib ushlab turilgan taqdirda, bu 
 
 Ushbu Kodeks 313¹¹-moddasi birinchi qismining 1 — 6 va 9-bandlarida hamda 313¹²-moddasida ko‘rsatilgan shaxslarni shaxsan ko‘rikdan o‘tkazishga, ularning ashyolarini, transport vositalarini ko‘zdan kechirishga hamda ashyolari va hujjatlarni olib qo‘yishga **yo‘l qo‘yilmaydi**.
 
+> Izoh (qonun matni emas): Daxlsiz shaxsni ushlab turish va tekshirishning alohida tartibi. Eslab qolish: 313¹⁴ — ushlash tartibi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 313¹⁰ | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish qoidalarining qo‘llanilish doirasi |
-| 313¹¹ | Daxlsizlikka ega bo‘lgan shaxslar |
-| 313¹² | Immunitetga ega bo‘lgan shaxslar |
-| 313¹³ | Daxlsizlikka ega bo‘lgan shaxslarni ma’muriy javobgarlikka tortish tartibi |
-| 313¹⁴ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni ta’minlash choralarini qo‘llash tartibi |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 313¹⁰ | Daxlsizlikka, immunitetga ega bo‘lgan shaxslarga nisbatan ish yuritish qoidalarining qo‘llanilish doirasi | 313¹⁰–313¹⁴ — daxlsizlik |
+| 313¹¹ | Daxlsizlikka ega bo‘lgan shaxslar | 313¹¹ — rozilik bilan jazolanadi |
+| 313¹² | Immunitetga ega bo‘lgan shaxslar | 313¹² — sud jazosi yo‘q |
+| 313¹³ | Daxlsizlikka ega bo‘lgan shaxslarni ma’muriy javobgarlikka tortish tartibi | Deputat — palata roziligi |
+| 313¹⁴ | Daxlsizlikka ega bo‘lgan shaxslarga nisbatan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni yuritishni ta’minlash choralarini qo‘llash tartibi | 313¹⁴ — ushlash tartibi |

@@ -33,6 +33,8 @@ Transport vositalari haydovchilari tomonidan temir yo‘l izini belgilanmagan jo
 
 bazaviy hisoblash miqdorining **ikki baravaridan uch baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Temir yo‘lda harakat xavfsizligini buzish, masalan, relsga narsa qo‘yish. Eslab qolish: 113 — relsga narsa.
+
 ## 113¹-modda. Temir yo‘l transportida va metropolitenda harakat va tashish xavfsizligi talablarini hamda yo‘lovchilarni, bagajni va yuk bagajini tashish qoidalarini buzish
 
 Temir yo‘l transportida va metropolitenda harakat va tashish xavfsizligi talablarini buzish, —
@@ -47,6 +49,8 @@ Temir yo‘l transportida va metropolitenda yo‘lovchilar, bagaj va yuk bagajin
 
 mansabdor shaxslarga va xizmatchilarga bazaviy hisoblash miqdorining **o‘n baravari** miqdorida jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Temir yo‘l va metroda tashish xavfsizligi va yo‘lovchi tashish qoidasini xodimlar buzishi. Eslab qolish: 113 — fuqaro, 113¹ — xodim.
+
 ## 114-modda. Temir yo‘l transporti vositalaridan foydalanish qoidalarini buzish
 
 Zarurat bo‘lmay turib, o‘zboshimchalik bilan poyezdni to‘xtatish —
@@ -57,11 +61,15 @@ Yuk poyezdlarida o‘zboshimchalik bilan yurish, poyezd yurib ketayotganda poyez
 
 bazaviy hisoblash miqdorining ikkidan bir qismidan **ikki baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Poyezdni zaruratsiz to‘xtatish va temir yo‘l transporti qoidalarini buzish. Eslab qolish: 114 — stop-kran.
+
 ## 115-modda. Metropolitendan foydalanish qoidalarini buzish
 
 Metropolitendan foydalanishning belgilangan qoidalarini buzish —
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘ndan bir qismidan** ikkidan bir qismigacha, mansabdor shaxslarga esa — ikkidan bir qismidan **bir baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Metrodan foydalanish qoidasini buzish. Eslab qolish: 115 — metro.
 
 ## 116-modda. Uchish xavfsizligi qoidalarini buzish
 
@@ -89,11 +97,15 @@ Baxtsiz aviatsiya hodisasi deb topilgan hodisani, u haqidagi ma’lumotlarni qas
 
 bazaviy hisoblash miqdorining **ellik baravaridan yuz baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Uchish xavfsizligi va aerodrom qoidalarini buzish. Eslab qolish: 116 — aerodrom.
+
 ## 116¹-modda. Havo kemasidan foydalanish vaqtida lazer nurini yo‘naltirish orqali xalaqit berish
 
 Havo kemasidan foydalanish vaqtida havo kemasiga lazer nurini yo‘naltirish orqali xalaqit berish —
 
 huquqbuzarlik ashyolarini musodara qilib, bazaviy hisoblash miqdorining **yuz baravaridan ikki yuz baravarigacha** miqdorda jarima solishga yoki **o‘n besh sutkagacha** muddatga ma’muriy qamoqqa olishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Samolyotga lazer nuri yo‘naltirib, xalaqit berish. Eslab qolish: 116¹ — lazer.
 
 ## 116²-modda. O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsatsiz) foydalanish
 
@@ -101,11 +113,15 @@ O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsats
 
 huquqbuzarlik ashyolarini musodara qilib, bazaviy hisoblash miqdorining **yigirma baravaridan yuz baravarigacha** miqdorda jarima solishga yoki **o‘n besh sutkagacha** muddatga ma’muriy qamoqqa olishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Samoviy hududdan ruxsatsiz foydalanish. Eslab qolish: 116² — osmonga ruxsat.
+
 ## 116³-modda. Aviatsiya xavfsizligini ta’minlashga doir talablarni buzish
 
 Aviatsiya xavfsizligi bo‘yicha tekshiruvdan o‘tmagan shaxslarni, qo‘l yukini yoki bagajni, yukni, pochtani, bort zaxiralarini yoxud havo kemalarida tashish **taqiqlangan** moddalarni yoki predmetlarni havo kemasi bortiga yetkazib berish yoki yetkazib berishga ko‘maklashish, —
 
 fuqarolarga bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha**, mansabdor shaxslarga esa — **o‘n baravaridan yigirma baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Aviatsiya xavfsizligi tekshiruvidan o‘tmagan odam yoki yukni o‘tkazib yuborish kabi talablarni buzish. Eslab qolish: 116³ — tekshiruv.
 
 ## 117-modda. Havo kemasida yurish-turish qoidalarini buzish
 
@@ -116,6 +132,8 @@ bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda 
 Havo kemasi bortida turib fotosuratga, kinoga, videoga olish, shuningdek radioaloqa vositalaridan foydalanish qoidalarini buzish —
 
 foto-kinoplyonka yoki videokassetalar musodara qilinib, bazaviy hisoblash miqdorining **uch baravaridan besh baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Havo kemasida ekipaj buyrug‘iga bo‘ysunmaslik va tartibni buzish. Eslab qolish: 117 — samolyotdagi yo‘lovchi.
 
 ## 118-modda. Suv transportida harakat xavfsizligi qoidalarini buzish
 
@@ -130,6 +148,8 @@ mansabdor shaxslarga bazaviy hisoblash miqdorining **beshdan bir qismidan** ikki
 Suv transportida xavfsizlikni ta’minlovchi signal va aloqa inshootlari hamda qurilmalarini shikastlantirish —
 
 fuqarolarga bazaviy hisoblash miqdorining **o‘ndan bir qismigacha**, mansabdor shaxslarga esa — **beshdan bir qismidan** ikkidan bir qismigacha miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Suv transportida harakat xavfsizligini buzish. Eslab qolish: 118 — kema harakati.
 
 ## 119-modda. Kemalarni yoki kichik hajmli kemalarni ro‘yxatdan o‘tkazish, shuningdek bunday kemalardan va ular turadigan bazalardan (inshootlardan) foydalanish to‘g‘risidagi qonunchilik hujjatlarini buzish
 
@@ -149,11 +169,15 @@ Kemalardan yoki kichik hajmli kemalardan, shuningdek kemalar yoki kichik hajmli 
 
 fuqarolarga bazaviy hisoblash miqdorining **ikki baravari**, mansabdor shaxslarga esa — **uch baravari** miqdorida jarima solishga yoxud kema haydovchilarini kemani yoki kichik hajmli kemani boshqarish huquqidan **bir yilu olti oy** muddatga mahrum etishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Kema va qayiqni ro‘yxatdan o‘tkazish, ishlatish qoidasini buzish. Eslab qolish: 119 — qayiq ro‘yxati.
+
 ## 120-modda. Portlarda yuklarni ortish, tushirish va taxlash qoidalarini buzish
 
 Portlarda yuklarni ortish, tushirish va taxlash qoidalarini buzish —
 
 bazaviy hisoblash miqdorining ikkidan bir qismidan **bir baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
+
+> Izoh (qonun matni emas): Portda yuk ortish va taxlash qoidasini buzish. Eslab qolish: 120 — port.
 
 ## 121-modda. Transport vositalarining ichki jihozlariga shikast yetkazish
 
@@ -165,20 +189,22 @@ Avtobuslarning, taksilarning, marshrut taksilarining, shahar elektr transportini
 
 bazaviy hisoblash miqdorining **besh baravaridan o‘n baravarigacha** miqdorda jarima solishga sabab bo‘ladi.
 
+> Izoh (qonun matni emas): Transport oynasi, o‘rindig‘i va jihozini buzish. Eslab qolish: 121 — o‘rindiqni kesdi.
+
 ## Xotira xaritasi
 
-| Modda | Nima haqida |
-|---|---|
-| 113 | Temir yo‘l transportida harakat xavfsizligi qoidalarini buzish |
-| 113¹ | Temir yo‘l transportida va metropolitenda harakat va tashish xavfsizligi talablarini hamda yo‘lovchilarni, bagajni va yuk bagajini tashish qoidalarini buzish |
-| 114 | Temir yo‘l transporti vositalaridan foydalanish qoidalarini buzish |
-| 115 | Metropolitendan foydalanish qoidalarini buzish |
-| 116 | Uchish xavfsizligi qoidalarini buzish |
-| 116¹ | Havo kemasidan foydalanish vaqtida lazer nurini yo‘naltirish orqali xalaqit berish |
-| 116² | O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsatsiz) foydalanish |
-| 116³ | Aviatsiya xavfsizligini ta’minlashga doir talablarni buzish |
-| 117 | Havo kemasida yurish-turish qoidalarini buzish |
-| 118 | Suv transportida harakat xavfsizligi qoidalarini buzish |
-| 119 | Kemalarni yoki kichik hajmli kemalarni ro‘yxatdan o‘tkazish, shuningdek bunday kemalardan va ular turadigan bazalardan (inshootlardan) foydalanish to‘g‘risidagi qonunchilik hujjatlarini buzish |
-| 120 | Portlarda yuklarni ortish, tushirish va taxlash qoidalarini buzish |
-| 121 | Transport vositalarining ichki jihozlariga shikast yetkazish |
+| Modda | Nima haqida | Eslab qolish |
+|---|---|---|
+| 113 | Temir yo‘l transportida harakat xavfsizligi qoidalarini buzish | 113 — relsga narsa |
+| 113¹ | Temir yo‘l transportida va metropolitenda harakat va tashish xavfsizligi talablarini hamda yo‘lovchilarni, bagajni va yuk bagajini tashish qoidalarini buzish | 113 — fuqaro, 113¹ — xodim |
+| 114 | Temir yo‘l transporti vositalaridan foydalanish qoidalarini buzish | 114 — stop-kran |
+| 115 | Metropolitendan foydalanish qoidalarini buzish | 115 — metro |
+| 116 | Uchish xavfsizligi qoidalarini buzish | 116 — aerodrom |
+| 116¹ | Havo kemasidan foydalanish vaqtida lazer nurini yo‘naltirish orqali xalaqit berish | 116¹ — lazer |
+| 116² | O‘zbekiston Respublikasining samoviy hududidan qonunga xilof ravishda (ruxsatsiz) foydalanish | 116² — osmonga ruxsat |
+| 116³ | Aviatsiya xavfsizligini ta’minlashga doir talablarni buzish | 116³ — tekshiruv |
+| 117 | Havo kemasida yurish-turish qoidalarini buzish | 117 — samolyotdagi yo‘lovchi |
+| 118 | Suv transportida harakat xavfsizligi qoidalarini buzish | 118 — kema harakati |
+| 119 | Kemalarni yoki kichik hajmli kemalarni ro‘yxatdan o‘tkazish, shuningdek bunday kemalardan va ular turadigan bazalardan (inshootlardan) foydalanish to‘g‘risidagi qonunchilik hujjatlarini buzish | 119 — qayiq ro‘yxati |
+| 120 | Portlarda yuklarni ortish, tushirish va taxlash qoidalarini buzish | 120 — port |
+| 121 | Transport vositalarining ichki jihozlariga shikast yetkazish | 121 — o‘rindiqni kesdi |
