@@ -19,13 +19,13 @@ Ushbu Konstitutsiya 1-moddasining va ushbu modda ikkinchi qismining qoidalari qa
 
 O‘zbekiston Respublikasining Konstitutsiyasiga o‘zgartirish va qo‘shimchalar kiritish to‘g‘risidagi konstitutsiyaviy qonunda uning normalarini, shuningdek Konstitutsiyaning normalarini qo‘llashning o‘ziga xos xususiyatlari nazarda tutilishi mumkin.
 
-> Izoh (qonun matni emas): O‘zgartirish: 2/3 ovoz yoki referendum; 1-modda qayta ko‘rilmaydi. Eslab qolish: 2/3 yoki xalq.
+> Izoh (qonun matni emas): Konstitutsiya ikki yo‘l bilan o‘zgaradi: har palataning kamida 2/3 qismi ovozi yoki referendum. 1-modda va shu moddaning ikkinchi qismi qayta ko‘rilmaydi. Eslab qolish: 2/3 yoki xalq.
 
 ## 155-modda
 
 O‘zbekiston Respublikasi Oliy Majlisi tegishli taklif kiritilgandan keyin **olti oy** mobaynida Konstitutsiyaga o‘zgartirish va qo‘shimchalar kiritish to‘g‘risida keng va har taraflama muhokamani hisobga olgan holda konstitutsiyaviy qonun qabul qilishi mumkin. Agar O‘zbekiston Respublikasi Oliy Majlisi Konstitutsiyani o‘zgartirish to‘g‘risidagi taklifni rad etsa, taklif **bir yil** o‘tgandan keyingina qayta kiritilishi mumkin.
 
-> Izoh (qonun matni emas): 6 oy muhokama, rad etilsa 1 yildan keyin. Eslab qolish: 6 oy – 1 yil.
+> Izoh (qonun matni emas): Oliy Majlis taklifni 6 oy keng muhokama qilib, qonun qabul qilishi mumkin. Rad etilsa, taklif 1 yildan keyin qayta kiritiladi. Eslab qolish: 6 oy – 1 yil.
 
 ## Xotira xaritasi
 

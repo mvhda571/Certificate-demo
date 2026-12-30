@@ -17,7 +17,7 @@ Insonning huquq va erkinliklarini ta’minlash davlatning oliy maqsadidir.
 
 Davlat inson hamda fuqaroning Konstitutsiya va qonunlarda mustahkamlangan huquqlari va erkinliklarini ta’minlaydi.
 
-> Izoh (qonun matni emas): Huquqlarni ta’minlash — davlatning oliy maqsadi. Eslab qolish: 54 davlat ta’minlaydi.
+> Izoh (qonun matni emas): Inson huquqlarini ta’minlash — davlatning oliy maqsadi. Eslab qolish: 54 davlat ta’minlaydi.
 
 ## 55-modda
 
@@ -31,7 +31,7 @@ Har kim O‘zbekiston Respublikasining qonunchiligiga va xalqaro shartnomalariga
 
 Har kim davlat organlarining yoxud ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari yoki harakatsizligi tufayli yetkazilgan zararning o‘rni davlat tomonidan qoplanishi **huquqiga ega**.
 
-> Izoh (qonun matni emas): Sud orqali himoya, davlat zararini qoplash, xalqaro organ. Eslab qolish: 55 — besh qadam: o‘zim, sud, shikoyat, xalqaro, zarar.
+> Izoh (qonun matni emas): Har kim huquqini taqiqlanmagan barcha usullar bilan himoya qiladi: sudga boradi, organlar ustidan shikoyat qiladi, davlat yetkazgan zararni undiradi. Ichki yo‘llar tugasa, xalqaro organga murojaat qiladi. Eslab qolish: 55 — besh qadam: o‘zim, sud, shikoyat, xalqaro, zarar.
 
 ## 56-modda
 
@@ -39,7 +39,7 @@ Inson huquqlari bo‘yicha milliy institutlar inson huquqlari va erkinliklarini 
 
 Davlat inson huquqlari bo‘yicha milliy institutlar faoliyatini tashkil etish uchun shart-sharoitlar yaratadi.
 
-> Izoh (qonun matni emas): Inson huquqlari milliy institutlari. Eslab qolish: 56 — ombudsman.
+> Izoh (qonun matni emas): Inson huquqlari bo‘yicha milliy institutlar (masalan, Ombudsman) himoyaning boshqa usullarini to‘ldiradi. Eslab qolish: 56 — ombudsman.
 
 ## 57-modda
 
@@ -49,7 +49,7 @@ Davlat aholining ijtimoiy jihatdan ehtiyojmand toifalarining turmush sifatini os
 
 Davlat nogironligi bo‘lgan shaxslarning ijtimoiy, iqtisodiy va madaniy sohalar obyektlari va xizmatlaridan to‘laqonli foydalanishi uchun shart-sharoitlar yaratadi, ularning ishga joylashishiga, ta’lim olishiga ko‘maklashadi, ularga zarur bo‘lgan axborotni to‘sqinliksiz olish imkoniyatini ta’minlaydi.
 
-> Izoh (qonun matni emas): Ehtiyojmandlar va nogironligi borlar himoyasi. Eslab qolish: 57 — qo‘l berish.
+> Izoh (qonun matni emas): Yolg‘iz keksalar, nogironligi bor shaxslar va boshqa ehtiyojmandlar davlat himoyasida. Ularning jamiyatda to‘laqonli yashashiga sharoit yaratiladi. Eslab qolish: 57 — qo‘l berish.
 
 ## 58-modda
 
@@ -57,7 +57,7 @@ Xotin-qizlar va erkaklar teng huquqlidirlar.
 
 Davlat xotin-qizlar va erkaklarga jamiyat hamda davlat ishlarini boshqarishda, shuningdek jamiyat va davlat hayotining boshqa sohalarida teng huquq va imkoniyatlarni ta’minlaydi.
 
-> Izoh (qonun matni emas): Xotin-qizlar va erkaklar teng. Eslab qolish: 58 — gender tenglik.
+> Izoh (qonun matni emas): Xotin-qizlar va erkaklar teng huquqli. Davlat hamma sohada ularga teng imkoniyat beradi. Eslab qolish: 58 — gender tenglik.
 
 ## Xotira xaritasi
 

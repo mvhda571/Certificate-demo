@@ -25,7 +25,7 @@ Xalq deputatlari Kengashlari deputatlari saylovi va xalq deputatlari Kengashlari
 
 Yangidan tashkil etilgan ma’muriy-hududiy birliklarda xalq deputatlari Kengashlariga saylov xalq deputatlari Kengashlariga navbatdagi umumiy saylovlarga qadar qolgan davrdan oshmaydigan muddatga o‘tkaziladi.
 
-> Izoh (qonun matni emas): Xalq deputatlari Kengashlari, 5 yil; hokim rais bo‘lolmaydi. Eslab qolish: 120 — Kengash.
+> Izoh (qonun matni emas): Viloyat, tuman va shaharda xalq deputatlari Kengashi — vakillik organi. Raisi deputatlar ichidan saylanadi, hokim rais bo‘lolmaydi. Muddati 5 yil. Eslab qolish: 120 — Kengash.
 
 ## 121-modda
 
@@ -35,7 +35,7 @@ Hokimlarning vakolatlari muddati — **besh yil**. Ayni bir shaxs surunkasiga **
 
 Hokimlarning faoliyatini tashkil etish tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Hokim, 5 yil, 2 muddat. Eslab qolish: 120 Kengash, 121 hokim.
+> Izoh (qonun matni emas): Hududda ijro hokimiyatiga hokim boshchilik qiladi. Muddati 5 yil, bir joyda ketma-ket 2 muddatdan ortiq bo‘lolmaydi. Eslab qolish: 120 Kengash, 121 hokim.
 
 ## 122-modda
 
@@ -49,7 +49,7 @@ Xalq deputatlari Kengashlarining vakolatlari quyidagilardan iborat:
 
 4) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshirish.
 
-> Izoh (qonun matni emas): Kengash vakolatlari. Eslab qolish: 122 = Kengash ishi.
+> Izoh (qonun matni emas): Kengash mahalliy budjetni qabul qiladi, hudud dasturlarini tasdiqlaydi, hokimni tasdiqlaydi va hisobotini eshitadi. Eslab qolish: 122 = Kengash ishi.
 
 ## 123-modda
 
@@ -63,7 +63,7 @@ Viloyatlar, tumanlar, shaharlar hokimlarining vakolatlari quyidagilardan iborat:
 
 4) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshirish.
 
-> Izoh (qonun matni emas): Hokim vakolatlari. Eslab qolish: 123 = hokim ishi.
+> Izoh (qonun matni emas): Hokim qonun va qarorlarni bajaradi, hududni rivojlantiradi, mahalliy budjetni shakllantiradi va ijro etadi. Eslab qolish: 123 = hokim ishi.
 
 ## 124-modda
 
@@ -73,7 +73,7 @@ Tuman va shaharlarning hokimlari viloyat, Toshkent shahar hokimi tomonidan tayin
 
 Tumanga bo‘ysunadigan shaharlarning hokimlari tuman hokimi tomonidan tayinlanadi va lavozimidan ozod etiladi hamda xalq deputatlari tuman Kengashi tomonidan tasdiqlanadi.
 
-> Izoh (qonun matni emas): Hokimni kim tayinlaydi: viloyatnikini Prezident, tumannikini viloyat hokimi. Eslab qolish: 124 — zinapoya.
+> Izoh (qonun matni emas): Viloyat va Toshkent hokimini Prezident tayinlaydi. Tuman va shahar hokimini viloyat hokimi tayinlaydi, Kengash tasdiqlaydi. Eslab qolish: 124 — zinapoya.
 
 ## 125-modda
 
@@ -81,13 +81,13 @@ Viloyat, tuman va shahar hokimi o‘z vakolatlarini yakkaboshchilik asosida amal
 
 Viloyat, tuman va shahar hokimi tegishli xalq deputatlari Kengashiga viloyatni, tumanni, shaharni ijtimoiy-iqtisodiy rivojlantirishning eng muhim va dolzarb masalalari yuzasidan hisobotlar taqdim etadi, ushbu hisobotlar bo‘yicha xalq deputatlari Kengashi tomonidan tegishli qarorlar qabul qilinadi.
 
-> Izoh (qonun matni emas): Hokim yakkaboshchilik asosida, shaxsan javobgar. Eslab qolish: 1 kishi javob beradi.
+> Izoh (qonun matni emas): Hokim yakkaboshchilik asosida ishlaydi va shaxsan javob beradi. Kengashga hisobot beradi. Eslab qolish: 1 kishi javob beradi.
 
 ## 126-modda
 
 Xalq deputatlari Kengashi va hokim o‘z vakolatlari doirasida tegishli hududdagi barcha tashkilotlar, shuningdek mansabdor shaxslar va fuqarolar tomonidan bajarilishi majburiy bo‘lgan qarorlar qabul qiladi.
 
-> Izoh (qonun matni emas): Kengash va hokim qarorlari hududda majburiy. Eslab qolish: 126 — majburiy.
+> Izoh (qonun matni emas): Kengash va hokim qarorlari o‘sha hududdagi hamma uchun majburiy. Eslab qolish: 126 — majburiy.
 
 ## 127-modda
 
@@ -99,7 +99,7 @@ Davlat fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatini amalga osh
 
 Fuqarolarning o‘zini o‘zi boshqarish organlari saylovi tartibi, ularning faoliyatini tashkil etish va vakolatlari qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Mahalla — o‘zini o‘zi boshqarish organi, davlat organi emas. Eslab qolish: 127 — MAHALLA.
+> Izoh (qonun matni emas): Mahalla, qishloq, shaharcha va ovulda fuqarolar yig‘ini — o‘zini o‘zi boshqarish organi. U davlat hokimiyati tizimiga kirmaydi, raisini o‘zi saylaydi. Eslab qolish: 127 — MAHALLA.
 
 ## Xotira xaritasi
 

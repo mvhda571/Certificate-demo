@@ -26,7 +26,7 @@ export function readCourse(dir, midtermLastTopic, lang = 'uz') {
 const NOTE_LABEL = '> Izoh (qonun matni emas): ';
 
 // Qonun kitoblarida modda matni o'zbekcha qoladi, faqat o'zimizning izoh va xotira xaritamiz tarjima qilinadi.
-// notes.json: { hook, head: [3 ustun], articles: { modda: [izoh, eslab qolish] } }.
+// notes.json: { hook, head: [3 ustun], articles: { modda: [izoh, eslab qolish, xaritadagi qisqa ta'rif?] } }; ta'rif bo'lmasa rasmiy sarlavha qoladi.
 export function translateNotes(sections, { hook, head, articles }) {
   const row = (cells) => `| ${cells.join(' | ')} |`;
   return sections.map((section) => {
@@ -37,7 +37,8 @@ export function translateNotes(sections, { hook, head, articles }) {
       if (!isMap) return line.startsWith(NOTE_LABEL) ? `${NOTE_LABEL}${note[0]}. ${hook} ${note[1]}.` : line;
       const cells = line.slice(1, -1).split('|').map((cell) => cell.trim());
       if (index === 0) return row(head.slice(0, cells.length));
-      return articles[cells[0]] ? row([cells[0], ...articles[cells[0]]]) : line;
+      const [, trick, about = cells[1]] = articles[cells[0]] || [];
+      return trick ? row([cells[0], about, trick]) : line;
     }).join('\n');
     return { ...section, body };
   });

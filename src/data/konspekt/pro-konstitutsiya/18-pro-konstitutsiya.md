@@ -19,7 +19,7 @@ O‘zbekiston Respublikasi Oliy Majlisi ikki palatadan — Qonunchilik palatasi 
 
 O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolat muddati — **besh yil**.
 
-> Izoh (qonun matni emas): Oliy Majlis: 2 palata, 5 yil. Eslab qolish: 91 — parlament boshlanadi.
+> Izoh (qonun matni emas): Oliy Majlis — qonun chiqaruvchi organ. Ikki palata: Qonunchilik palatasi (quyi) va Senat (yuqori). Vakolat muddati 5 yil. Eslab qolish: 91 — parlament boshlanadi.
 
 ## 92-modda
 
@@ -35,7 +35,7 @@ Ayni bir shaxs bir paytning o‘zida O‘zbekiston Respublikasi Oliy Majlisining
 
 O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining deputati bir vaqtning o‘zida Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesining, viloyatlar, tumanlar, shaharlar davlat hokimiyati vakillik organlarining deputati bo‘lishi **mumkin emas**.
 
-> Izoh (qonun matni emas): 150 deputat; Senatga har hududdan 4 tadan va 9 nafar tayinlangan; 25 yosh, 5 yil yashash. Eslab qolish: 150 – 4 – 9 – 25 – 5.
+> Izoh (qonun matni emas): Qonunchilik palatasida 150 deputat. Senatga Qoraqalpog‘iston, har viloyat va Toshkentdan 4 tadan saylanadi, 9 nafarini Prezident tayinlaydi. Deputat va senator kamida 25 yoshda bo‘lib, 5 yil O‘zbekistonda yashagan bo‘lishi kerak. Eslab qolish: 150 – 4 – 9 – 25 – 5.
 
 ## 93-modda
 
@@ -85,7 +85,7 @@ O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birga
 
 Palatalarning birgalikdagi vakolatlariga kiradigan masalalar, qoida tariqasida, avval O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasida, so‘ngra Senatida ko‘rib chiqiladi.
 
-> Izoh (qonun matni emas): Ikkala palataning birgalikdagi vakolatlari. Eslab qolish: 93 — birga.
+> Izoh (qonun matni emas): Ikkala palata birga hal qiladigan ishlar: Konstitutsiya va qonunlarni qabul qilish, xalqaro shartnomalarni tasdiqlash, budjet va boshqalar. Eslab qolish: 93 — birga.
 
 ## 94-modda
 
@@ -117,7 +117,7 @@ O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi mutlaq vakolatl
 
 O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi o‘zini o‘zi tarqatib yuborish to‘g‘risida deputatlar umumiy sonining kamida **uchdan ikki qismidan** iborat ko‘pchilik ovozi bilan qaror qabul qilishi mumkin.
 
-> Izoh (qonun matni emas): Qonunchilik palatasining mutlaq vakolatlari. Eslab qolish: 94 — quyi palata.
+> Izoh (qonun matni emas): Faqat Qonunchilik palatasining ishlari: budjet ijrosini nazorat qilish, Bosh vazir nomzodini ma’qullash, hukumat hisobotini eshitish va boshqalar. Eslab qolish: 94 — quyi palata.
 
 ## 95-modda
 
@@ -161,7 +161,7 @@ O‘zbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlari quyidagila
 
 O‘zbekiston Respublikasi Oliy Majlisining Senati o‘zini o‘zi tarqatib yuborish to‘g‘risida senatorlar umumiy sonining kamida **uchdan ikki qismidan** iborat ko‘pchilik ovozi bilan qaror qabul qilishi mumkin.
 
-> Izoh (qonun matni emas): Senatning mutlaq vakolatlari, amnistiya. Eslab qolish: 95 — yuqori palata.
+> Izoh (qonun matni emas): Faqat Senatning ishlari: Prezident taqdimi bilan oliy sudlar va muhim organlar rahbarlarini saylash, amnistiya e’lon qilish va boshqalar. Eslab qolish: 95 — yuqori palata.
 
 ## 96-modda
 
@@ -183,7 +183,7 @@ O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati alohi
 
 O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining qo‘shma majlislari O‘zbekiston Respublikasi Prezidenti qasamyod qilganda, O‘zbekiston Respublikasi Prezidenti mamlakat ijtimoiy-iqtisodiy hayotining, ichki va tashqi siyosatining eng muhim masalalari yuzasidan nutq so‘zlaganda, chet davlatlarning rahbarlari nutq so‘zlaganda o‘tkaziladi. Palatalarning kelishuviga binoan qo‘shma majlislar boshqa masalalar yuzasidan ham o‘tkazilishi mumkin.
 
-> Izoh (qonun matni emas): Majlislar: sessiya sentabr–iyun, Senat yiliga kamida 3 marta, yarmidan ko‘pi kerak. Eslab qolish: O‘quv yilidek: sentabrdan iyungacha.
+> Izoh (qonun matni emas): Eski palata yangisi ish boshlaguncha ishlaydi. Birinchi majlis: Qonunchilik palatasi saylovdan keyin 2 oy ichida, Senat tarkib topgach 1 oy ichida. Senat yiliga kamida 3 marta yig‘iladi. Eslab qolish: O‘quv yilidek: sentabrdan iyungacha.
 
 ## 97-modda
 
@@ -191,7 +191,7 @@ O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati o‘z
 
 O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining qarorlari Qonunchilik palatasi deputatlari yoki Senat a’zolari umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi, ushbu Konstitutsiyada nazarda tutilgan hollar bundan mustasno.
 
-> Izoh (qonun matni emas): Qarorlar ko‘pchilik ovozi bilan. Eslab qolish: 97 — ko‘pchilik.
+> Izoh (qonun matni emas): Palatalar qarorlari deputat yoki senatorlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi. Eslab qolish: 97 — ko‘pchilik.
 
 ## 98-modda
 
@@ -203,7 +203,7 @@ O‘zbekiston Respublikasining saylov **huquqiga ega** bo‘lgan, **yuz ming naf
 
 Qonun loyihalarini, qonunchilik takliflarini kiritish va ko‘rib chiqish tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Qonunchilik tashabbusi; 100 000 fuqaro taklifi. Eslab qolish: 98 — “yuz ming ovoz”.
+> Izoh (qonun matni emas): Qonun taklif qiladi: Prezident, Qoraqalpog‘iston, deputatlar, Vazirlar Mahkamasi, o‘z sohasida Konstitutsiyaviy sud, Oliy sud va Bosh prokuror. Kamida 100 000 saylovchi, Senat, Ombudsman va Markaziy saylov komissiyasi qonunchilik taklifini kiritadi. Eslab qolish: 98 — “yuz ming ovoz”.
 
 ## 99-modda
 
@@ -229,7 +229,7 @@ Agar qonun avvalgi qabul qilingan tahririda tegishincha O‘zbekiston Respublika
 
 Qonunlarning va boshqa normativ-huquqiy hujjatlarning e’lon qilinishi ular qo‘llanilishining majburiy shartidir.
 
-> Izoh (qonun matni emas): Qonun yo‘li: palata → Senat → Prezident; 10, 60, 60 kun. Eslab qolish: 10-60-60 qoidasi.
+> Izoh (qonun matni emas): Qonun yo‘li: Qonunchilik palatasi qabul qiladi, 10 kun ichida Senatga yuboradi, Senat 60 kunda ko‘radi, Prezident 60 kunda imzolaydi. E’lon qilingach kuchga kiradi. Eslab qolish: 10-60-60 qoidasi.
 
 ## 100-modda
 
@@ -261,7 +261,7 @@ O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Spikeri:
 
 O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Spikeri farmoyishlar chiqaradi.
 
-> Izoh (qonun matni emas): Spiker, surunkasiga ko‘pi bilan 2 muddat. Eslab qolish: 100 — Spiker.
+> Izoh (qonun matni emas): Spikerni Qonunchilik palatasi o‘z ichidan yashirin ovoz bilan saylaydi. Bir kishi ketma-ket ikki muddatdan ortiq Spiker bo‘lolmaydi. Eslab qolish: 100 — Spiker.
 
 ## 101-modda
 
@@ -295,7 +295,7 @@ O‘zbekiston Respublikasi Oliy Majlisining Senati Raisi:
 
 O‘zbekiston Respublikasi Oliy Majlisining Senati Raisi farmoyishlar chiqaradi.
 
-> Izoh (qonun matni emas): Senat raisi, o‘rinbosarlaridan biri Qoraqalpog‘istondan. Eslab qolish: 100 Spiker, 101 Senat raisi.
+> Izoh (qonun matni emas): Senat raisi Prezident taqdimi bilan senatorlar ichidan saylanadi. O‘rinbosarlaridan biri Qoraqalpog‘iston vakili. Eslab qolish: 100 Spiker, 101 Senat raisi.
 
 ## 102-modda
 
@@ -305,7 +305,7 @@ O‘zbekiston Respublikasi Oliy Majlisining Senati Senat muhokamasiga kiritiladi
 
 O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati, zarurat bo‘lgan taqdirda, muayyan vazifalarni bajarish uchun deputatlar, senatorlar orasidan komissiyalar tuzadi.
 
-> Izoh (qonun matni emas): Qo‘mita va komissiyalar. Eslab qolish: 102 — qo‘mita.
+> Izoh (qonun matni emas): Palatalar qonun loyihalarini tayyorlash va ijrosini nazorat qilish uchun qo‘mitalar, zarur bo‘lsa komissiyalar tuzadi. Eslab qolish: 102 — qo‘mita.
 
 ## 103-modda
 
@@ -313,7 +313,7 @@ Mamlakatning xavfsizligi, barqaror rivojlanishi asoslariga salbiy ta’sir ko‘
 
 Parlament tekshiruvini o‘tkazish uchun O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatlari va Senati a’zolari orasidan tenglik asosida maxsus komissiya tuzilib, u o‘z faoliyatini qonunga muvofiq amalga oshiradi.
 
-> Izoh (qonun matni emas): Parlament tekshiruvi. Eslab qolish: 103 — tekshiruv.
+> Izoh (qonun matni emas): Muhim va xavfli voqealarni o‘rganish uchun ikkala palata qo‘shma qaror bilan parlament tekshiruvi o‘tkazishi mumkin. Eslab qolish: 103 — tekshiruv.
 
 ## 104-modda
 
@@ -323,7 +323,7 @@ Qonunchilik palatasi deputatlari hamda Senatda doimiy asosda ishlovchi Senat a�
 
 O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati a’zosi daxlsizlik huquqidan foydalanadilar. Ular tegishincha Qonunchilik palatasi yoki Senatning roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi yoki sud tartibida beriladigan ma’muriy jazo choralariga tortilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Deputat va senator daxlsizligi. Eslab qolish: 104 — daxlsiz.
+> Izoh (qonun matni emas): Deputat va senator daxlsiz: palata roziligisiz jinoiy javobgar qilinmaydi va ushlanmaydi. Doimiy ishlaydiganlari ilmiy, ijodiy va pedagogik ishdan boshqa haqli ish qilolmaydi. Eslab qolish: 104 — daxlsiz.
 
 ## Xotira xaritasi
 

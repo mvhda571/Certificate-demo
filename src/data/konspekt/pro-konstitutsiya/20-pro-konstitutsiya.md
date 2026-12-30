@@ -17,7 +17,7 @@ O‘zbekiston Respublikasi Vazirlar Mahkamasi ijro etuvchi hokimiyatni amalga os
 
 Vazirlar Mahkamasi o‘z faoliyatini ijro etuvchi hokimiyat faoliyatining O‘zbekiston Respublikasi Prezidenti tomonidan belgilanadigan asosiy yo‘nalishlari doirasida amalga oshiradi.
 
-> Izoh (qonun matni emas): Vazirlar Mahkamasi — ijro hokimiyati. Eslab qolish: 114 — hukumat.
+> Izoh (qonun matni emas): Vazirlar Mahkamasi — ijro etuvchi hokimiyat. Tarkibi: Bosh vazir, o‘rinbosarlari, vazirlar va lavozimi bo‘yicha Qoraqalpog‘iston hukumati boshlig‘i. Eslab qolish: 114 — hukumat.
 
 ## 115-modda
 
@@ -47,7 +47,7 @@ O‘zbekiston Respublikasi Vazirlar Mahkamasi:
 
 12) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 
-> Izoh (qonun matni emas): Hukumat vakolatlari. Eslab qolish: 114 kim, 115 nima qiladi.
+> Izoh (qonun matni emas): Vazirlar Mahkamasi iqtisodiyot, ijtimoiy soha, budjet, ta’lim, sog‘liq va qonunlar ijrosi uchun javob beradi. Eslab qolish: 114 kim, 115 nima qiladi.
 
 ## 116-modda
 
@@ -57,7 +57,7 @@ Vazirlar Mahkamasi o‘z faoliyatida O‘zbekiston Respublikasi Oliy Majlisi va 
 
 Amaldagi Vazirlar Mahkamasi yangi saylangan O‘zbekiston Respublikasi Oliy Majlisi oldida o‘z vakolatlarini zimmasidan soqit qiladi, biroq Vazirlar Mahkamasining yangi tarkibi shakllantirilguniga qadar O‘zbekiston Respublikasi Prezidentining qaroriga muvofiq o‘z faoliyatini davom ettirib turadi.
 
-> Izoh (qonun matni emas): Hukumat qarorlari; Oliy Majlis va Prezident oldida javobgar. Eslab qolish: 116 — ikki boshliq oldida.
+> Izoh (qonun matni emas): Vazirlar Mahkamasi butun hududda majburiy qaror va farmoyish chiqaradi. Oliy Majlis va Prezident oldida javobgar. Eslab qolish: 116 — ikki boshliq oldida.
 
 ## 117-modda
 
@@ -71,7 +71,7 @@ O‘zbekiston Respublikasi Bosh vaziri:
 
 4) O‘zbekiston Respublikasi qonunlarida nazarda tutilgan boshqa vazifalarni bajaradi.
 
-> Izoh (qonun matni emas): Bosh vazir vazifalari. Eslab qolish: 117 — Bosh vazir.
+> Izoh (qonun matni emas): Bosh vazir hukumatga rahbarlik qiladi, majlislarini olib boradi, qarorlarini imzolaydi va xalqaro munosabatlarda uning nomidan ish ko‘radi. Eslab qolish: 117 — Bosh vazir.
 
 ## 118-modda
 
@@ -95,7 +95,7 @@ O‘zbekiston Respublikasi Vazirlar Mahkamasi a’zolari parlament so‘rovlarig
 
 Vazirlar Mahkamasining faoliyatini tashkil etish tartibi va vakolat doirasi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Bosh vazir: Prezident taklifi, 10 kun ko‘rish, yarmidan ko‘pi, 3 marta rad. Eslab qolish: 10 kun – yarmi – 3 marta.
+> Izoh (qonun matni emas): Bosh vazir nomzodini Prezident taklif qiladi, Qonunchilik palatasi ko‘rib, deputatlarning yarmidan ko‘pi ovozi bilan ma’qullaydi. Uch marta rad etilsa, Prezident o‘zi tayinlashi va palatani tarqatishi mumkin. Eslab qolish: 10 kun – yarmi – 3 marta.
 
 ## 119-modda
 
@@ -103,7 +103,7 @@ O‘zbekiston Respublikasi Bosh vaziri va O‘zbekiston Respublikasi Oliy Majlis
 
 Bosh vazirga nisbatan ishonchsizlik votumi, agar O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatlari umumiy sonining kamida **uchdan ikki qismi** ovoz bersa, qabul qilingan hisoblanadi. Bunday holatda O‘zbekiston Respublikasi Prezidenti Bosh vazirni lavozimidan ozod etish to‘g‘risida qaror qabul qiladi. Bunda O‘zbekiston Respublikasi Vazirlar Mahkamasining butun tarkibi Bosh vazir bilan birga iste’foga chiqadi.
 
-> Izoh (qonun matni emas): Ishonchsizlik votumi: 1/3 taklif, 2/3 qabul. Eslab qolish: 1/3 boshlaydi, 2/3 tugatadi.
+> Izoh (qonun matni emas): Bosh vazirga ishonchsizlik votumi: deputatlarning kamida 1/3 qismi taklif qiladi, qabul qilish uchun kamida 2/3 qismi ovozi kerak. Eslab qolish: 1/3 boshlaydi, 2/3 tugatadi.
 
 ## Xotira xaritasi
 

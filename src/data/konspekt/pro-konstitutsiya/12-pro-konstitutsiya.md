@@ -19,13 +19,13 @@ O‘zbekiston Respublikasida barcha mulk shakllarining teng huquqliligi va huquq
 
 Xususiy mulk **daxlsizdir**. Mulkdor o‘z mol-mulkidan qonunda nazarda tutilgan hollardan va tartibdan tashqari hamda sudning qaroriga asoslanmagan holda mahrum etilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Mulk shakllari teng, xususiy mulk daxlsiz, erkin iqtisodiyot. Eslab qolish: 65 — bozor.
+> Izoh (qonun matni emas): Iqtisodiyot turli mulk shakllariga tayanadi, ular teng himoya qilinadi. Xususiy mulk daxlsiz, davlat bozor va halol raqobatni qo‘llaydi. Eslab qolish: 65 — bozor.
 
 ## 66-modda
 
 Mulkdor o‘ziga tegishli bo‘lgan mol-mulkka o‘z xohishicha egalik qiladi, undan foydalanadi va uni tasarruf etadi. Mol-mulkdan foydalanish atrof-muhitga zarar yetkazmasligi, boshqa shaxslarning, jamiyat va davlatning huquqlarini hamda qonuniy manfaatlarini buzmasligi kerak.
 
-> Izoh (qonun matni emas): Mulkdor egalik qiladi, foydalanadi, tasarruf etadi. Eslab qolish: 66 — E-F-T.
+> Izoh (qonun matni emas): Mulkdor mulkiga egalik qiladi, undan foydalanadi va uni tasarruf etadi. Lekin tabiatga va boshqalarga zarar yetkazmasligi kerak. Eslab qolish: 66 — E-F-T.
 
 ## 67-modda
 
@@ -37,7 +37,7 @@ O‘zbekiston Respublikasi hududida iqtisodiy makon birligi, tovarlar, xizmatlar
 
 Monopol faoliyat qonun bilan tartibga solinadi va cheklanadi.
 
-> Izoh (qonun matni emas): Tadbirkorlik erkinligi, monopoliya cheklanadi. Eslab qolish: 67 — tadbirkor.
+> Izoh (qonun matni emas): Tadbirkor qonunga muvofiq istalgan faoliyatni o‘zi tanlaydi. Tovar, xizmat va pul mamlakat ichida erkin harakatlanadi, monopoliya cheklanadi. Eslab qolish: 67 — tadbirkor.
 
 ## 68-modda
 
@@ -45,7 +45,7 @@ Yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabii
 
 Yer qonunda nazarda tutilgan hamda undan oqilona foydalanishni va uni umummilliy boylik sifatida muhofaza qilishni ta’minlovchi shartlar asosida va tartibda xususiy mulk bo‘lishi mumkin.
 
-> Izoh (qonun matni emas): Yer va tabiiy boylik — umummilliy boylik. Eslab qolish: 68 — yer.
+> Izoh (qonun matni emas): Yer, suv, o‘simlik, hayvonot va boshqa boyliklar umummilliy boylik. Yer qonundagi shartlar bilan xususiy mulk bo‘lishi mumkin. Eslab qolish: 68 — yer.
 
 ## Xotira xaritasi
 

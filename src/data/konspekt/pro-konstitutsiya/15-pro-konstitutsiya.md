@@ -19,7 +19,7 @@ Davlat ommaviy axborot vositalari faoliyatining erkinligini, ularning axborotni 
 
 Ommaviy axborot vositalari o‘zi taqdim etadigan axborotning ishonchliligi uchun javobgardir.
 
-> Izoh (qonun matni emas): OAV erkin, ishonchlilik uchun javobgar. Eslab qolish: 81 — erkin matbuot.
+> Izoh (qonun matni emas): Ommaviy axborot vositalari erkin ishlaydi, lekin o‘zi bergan axborotning ishonchliligi uchun javob beradi. Eslab qolish: 81 — erkin matbuot.
 
 ## 82-modda
 
@@ -27,7 +27,7 @@ Senzuraga **yo‘l qo‘yilmaydi**.
 
 Ommaviy axborot vositalarining faoliyatiga to‘sqinlik qilish yoki aralashish qonunga muvofiq javobgarlikka sabab bo‘ladi.
 
-> Izoh (qonun matni emas): Senzura yo‘q. Eslab qolish: 81 erkin, 82 senzurasiz.
+> Izoh (qonun matni emas): Senzura mumkin emas. Ommaviy axborot vositalari ishiga to‘sqinlik qilgan javobgar bo‘ladi. Eslab qolish: 81 erkin, 82 senzurasiz.
 
 ## Xotira xaritasi
 

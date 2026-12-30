@@ -15,7 +15,7 @@ XXVI bob. Moliya, pul va bank tizimi. Bu mavzuda 5 ta modda bor: 147–151-modda
 
 O‘zbekiston Respublikasi o‘zining yagona moliya, pul va bank tizimiga ega.
 
-> Izoh (qonun matni emas): Yagona moliya, pul va bank tizimi. Eslab qolish: 147–151 — PUL beshligi.
+> Izoh (qonun matni emas): O‘zbekistonning yagona moliya, pul va bank tizimi bor. Eslab qolish: 147–151 — PUL beshligi.
 
 ## 148-modda
 
@@ -27,13 +27,13 @@ Fuqarolar va fuqarolik jamiyati institutlari O‘zbekiston Respublikasi Davlat b
 
 Fuqarolarning hamda fuqarolik jamiyati institutlarining budjet jarayonida ishtirok etishi tartibi va shakllari qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Davlat budjeti 3 qismdan. Eslab qolish: 148 — 3 cho‘ntak.
+> Izoh (qonun matni emas): Davlat budjeti uch qism: respublika, Qoraqalpog‘iston va mahalliy budjetlar. U ochiq shakllantiriladi, fuqarolar nazorat qiladi. Eslab qolish: 148 — 3 cho‘ntak.
 
 ## 149-modda
 
 O‘zbekiston Respublikasi hududida yagona soliq tizimi amal qiladi. Soliqlarni joriy qilish huquqi O‘zbekiston Respublikasining Oliy Majlisiga tegishlidir.
 
-> Izoh (qonun matni emas): Yagona soliq tizimi, soliqni Oliy Majlis joriy qiladi. Eslab qolish: 149 — soliq.
+> Izoh (qonun matni emas): Mamlakatda yagona soliq tizimi. Soliqni faqat Oliy Majlis joriy qiladi. Eslab qolish: 149 — soliq.
 
 ## 150-modda
 
@@ -43,7 +43,7 @@ So‘m O‘zbekiston Respublikasining butun hududida yagona cheklanmagan qonuniy
 
 O‘zbekiston Respublikasi Markaziy banki O‘zbekiston Respublikasining hududida qonuniy to‘lov vositalari sifatida pul belgilarini muomalaga kiritishda va ularni muomaladan chiqarishda mutlaq huquqqa egadir.
 
-> Izoh (qonun matni emas): Pul birligi — so‘m. Eslab qolish: 150 — so‘m.
+> Izoh (qonun matni emas): Pul birligi — so‘m, yagona to‘lov vositasi. Uni faqat Markaziy bank muomalaga chiqaradi. Eslab qolish: 150 — so‘m.
 
 ## 151-modda
 
@@ -57,7 +57,7 @@ O‘zbekiston Respublikasi Markaziy banki o‘z vazifalarini bajarishda mustaqil
 
 O‘zbekiston Respublikasi Markaziy bankining faoliyatini tashkil etish tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Markaziy bank mustaqil. Eslab qolish: 151 — bank.
+> Izoh (qonun matni emas): Bank tizimi: Markaziy bank va banklar. Markaziy bank pul-kredit va valyuta siyosatini yuritadi, banklarni tartibga soladi. Eslab qolish: 151 — bank.
 
 ## Xotira xaritasi
 

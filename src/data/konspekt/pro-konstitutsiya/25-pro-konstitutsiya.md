@@ -15,7 +15,7 @@ XXV bob. Prokuratura. Bu mavzuda 4 ta modda bor: 143–146-moddalar.
 
 O‘zbekiston Respublikasi hududida qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni O‘zbekiston Respublikasining Bosh prokurori va unga bo‘ysunuvchi prokurorlar amalga oshiradi.
 
-> Izoh (qonun matni emas): Prokuror qonun ijrosini nazorat qiladi. Eslab qolish: 143 — PROKUROR.
+> Izoh (qonun matni emas): Qonunlar aniq va bir xil bajarilishini Bosh prokuror va unga bo‘ysunuvchi prokurorlar nazorat qiladi. Eslab qolish: 143 — PROKUROR.
 
 ## 144-modda
 
@@ -29,7 +29,7 @@ O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi p
 
 Ayni bir shaxs surunkasiga **ikki muddatdan** ortiq O‘zbekiston Respublikasining Bosh prokurori lavozimini egallashi **mumkin emas**.
 
-> Izoh (qonun matni emas): Bosh prokuror, 5 yil, 2 muddat. Eslab qolish: 143 nima, 144 kim.
+> Izoh (qonun matni emas): Prokuratura — yagona markazlashgan tizim, boshlig‘i Bosh prokuror. Muddati 5 yil, bir kishi ketma-ket 2 muddatdan ortiq Bosh prokuror bo‘lolmaydi. Eslab qolish: 143 nima, 144 kim.
 
 ## 145-modda
 
@@ -39,7 +39,7 @@ Prokurorlar o‘z vakolatlari davrida siyosiy partiyalarga va siyosiy maqsadlarn
 
 Prokuratura organlarini tashkil etish, ularning vakolatlari va faoliyat ko‘rsatish tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Prokuror mustaqil, partiyaga a’zoligi to‘xtaydi. Eslab qolish: 145 — partiyasiz.
+> Izoh (qonun matni emas): Prokuratura mustaqil, faqat Konstitutsiya va qonunga bo‘ysunadi. Prokuror vakolati davrida partiya a’zoligini to‘xtatadi. Eslab qolish: 145 — partiyasiz.
 
 ## 146-modda
 
@@ -47,7 +47,7 @@ O‘zbekiston Respublikasi hududida jinoyatchilikka qarshi kurash bo‘yicha tez
 
 Qonuniylik va huquqiy tartibotni, fuqarolarning huquqlari va erkinliklarini himoya qilishda huquqni muhofaza qiluvchi organlarga jamoat tashkilotlari va fuqarolar yordam ko‘rsatishlari mumkin.
 
-> Izoh (qonun matni emas): Xususiy tergov tashkiloti taqiqlanadi. Eslab qolish: 146 — xususiy detektiv yo‘q.
+> Izoh (qonun matni emas): Tergov va tezkor-qidiruvni mustaqil bajaradigan xususiy tashkilot tuzish taqiqlanadi. Jamoat tashkilotlari yordam berishi mumkin. Eslab qolish: 146 — xususiy detektiv yo‘q.
 
 ## Xotira xaritasi
 

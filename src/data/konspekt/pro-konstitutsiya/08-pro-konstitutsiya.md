@@ -17,7 +17,7 @@ O‘zbekiston Respublikasining fuqarolari jamiyat va davlat ishlarini boshqarish
 
 Davlat organlarining faoliyati ustidan jamoatchilik nazoratini amalga oshirish tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Davlat boshqaruvida qatnashish, jamoatchilik nazorati. Eslab qolish: 36 dan siyosiy huquqlar boshlanadi.
+> Izoh (qonun matni emas): Fuqarolar davlat ishlarida o‘zi yoki vakillari orqali qatnashadi: o‘zini o‘zi boshqarish, referendum, saylov va jamoatchilik nazorati orqali. Eslab qolish: 36 dan siyosiy huquqlar boshlanadi.
 
 ## 37-modda
 
@@ -25,13 +25,13 @@ O‘zbekiston Respublikasining fuqarolari davlat xizmatiga kirishda teng huquqqa
 
 Davlat xizmatini o‘tash bilan bog‘liq cheklovlar qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Davlat xizmatiga kirishda tenglik. Eslab qolish: 36 qatnash, 37 ishga kir.
+> Izoh (qonun matni emas): Davlat xizmatiga kirishda hamma fuqaro teng huquqqa ega. Xizmatga oid cheklovlar faqat qonunda belgilanadi. Eslab qolish: 36 qatnash, 37 ishga kir.
 
 ## 38-modda
 
 Fuqarolar o‘z ijtimoiy faolliklarini O‘zbekiston Respublikasi qonunlariga muvofiq mitinglar, yig‘ilishlar va namoyishlar shaklida amalga oshirish **huquqiga ega**. Hokimiyat organlari faqat xavfsizlik nuqtai nazaridangina bunday tadbirlar o‘tkazilishini to‘xtatish yoki taqiqlash **huquqiga ega**.
 
-> Izoh (qonun matni emas): Miting, yig‘ilish, namoyish. Eslab qolish: 38 — maydon.
+> Izoh (qonun matni emas): Fuqarolar qonunga muvofiq miting, yig‘ilish va namoyish o‘tkazadi. Hokimiyat ularni faqat xavfsizlik sababli to‘xtatadi yoki taqiqlaydi. Eslab qolish: 38 — maydon.
 
 ## 39-modda
 
@@ -39,7 +39,7 @@ O‘zbekiston Respublikasi fuqarolari kasaba uyushmalariga, siyosiy partiyalarga
 
 Siyosiy partiyalarda, jamoat birlashmalarida, ommaviy harakatlarda, shuningdek davlat hokimiyati vakillik organlarida ozchilikni tashkil etuvchi muxolifatchi shaxslarning huquqlari, erkinliklari va qadr-qimmatini **hech kim** kamsitishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Partiya va birlashmalarga uyushish. Eslab qolish: 39 — birga.
+> Izoh (qonun matni emas): Fuqarolar kasaba uyushmasi, partiya va boshqa birlashmalarga uyushishi mumkin. Ozchilikdagi muxolifatchilarning huquqlarini kamsitib bo‘lmaydi. Eslab qolish: 39 — birga.
 
 ## 40-modda
 
@@ -47,7 +47,7 @@ Har kim bevosita o‘zi va boshqalar bilan birgalikda davlat organlariga hamda t
 
 Arizalar, takliflar va shikoyatlar qonunda belgilangan tartibda va muddatlarda ko‘rib chiqilishi **shart**.
 
-> Izoh (qonun matni emas): Ariza, taklif, shikoyat. Eslab qolish: 40 — xat yozaman.
+> Izoh (qonun matni emas): Har kim yolg‘iz yoki boshqalar bilan birga davlat organlariga ariza, taklif va shikoyat beradi. Ular belgilangan muddatda ko‘rilishi shart. Eslab qolish: 40 — xat yozaman.
 
 ## Xotira xaritasi
 

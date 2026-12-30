@@ -17,7 +17,7 @@ O‘zbekiston Respublikasi xalqaro munosabatlarning to‘la huquqli subyektidir.
 
 O‘zbekistonning tashqi siyosati davlatlarning suveren tengligi, kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik, chegaralarning buzilmasligi, davlatlarning hududiy yaxlitligi, nizolarni tinch yo‘l bilan hal etish, boshqa davlatlarning ichki ishlariga aralashmaslik prinsiplariga hamda xalqaro huquqning umume’tirof etilgan boshqa prinsip va normalariga asoslanadi.
 
-> Izoh (qonun matni emas): Tashqi siyosatning 6 prinsipi: tenglik, kuch ishlatmaslik, chegara, hudud, tinch hal etish, aralashmaslik. Eslab qolish: 17 — tashqariga eshik.
+> Izoh (qonun matni emas): Tashqi siyosatning 6 prinsipi: davlatlar tengligi, kuch ishlatmaslik, chegaralar buzilmasligi, hududiy yaxlitlik, nizoni tinch hal qilish, ichki ishlarga aralashmaslik. Eslab qolish: 17 — tashqariga eshik.
 
 ## 18-modda
 
@@ -25,7 +25,7 @@ O‘zbekiston Respublikasi davlatlar va xalqaro tashkilotlar bilan ikki va ko‘
 
 O‘zbekiston Respublikasi davlatning, xalqning oliy manfaatlaridan, uning farovonligi va xavfsizligidan kelib chiqqan holda ittifoqlar tuzishi, hamdo‘stliklarga va boshqa davlatlararo tuzilmalarga kirishi hamda ulardan chiqishi mumkin.
 
-> Izoh (qonun matni emas): Tinchliksevar siyosat; ittifoq va tashkilotlarga kirish, chiqish mumkin. Eslab qolish: 17 — qoida, 18 — do‘stlashish.
+> Izoh (qonun matni emas): O‘zbekiston tinchliksevar siyosat olib boradi. Xalq manfaati uchun ittifoqlarga kirishi va ulardan chiqishi mumkin. Eslab qolish: 17 — qoida, 18 — do‘stlashish.
 
 ## Xotira xaritasi
 

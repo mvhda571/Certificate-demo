@@ -17,7 +17,7 @@ O‘zbekiston Respublikasida odil sudlov faqat sud tomonidan amalga oshiriladi.
 
 O‘zbekiston Respublikasida sud hokimiyati qonun chiqaruvchi va ijro etuvchi hokimiyatdan, siyosiy partiyalardan, fuqarolik jamiyatining boshqa institutlaridan mustaqil holda ish yuritadi.
 
-> Izoh (qonun matni emas): Odil sudlov faqat sudda. Eslab qolish: 130 — SUD.
+> Izoh (qonun matni emas): Odil sudlovni faqat sud amalga oshiradi. Sud boshqa hokimiyat tarmoqlari va partiyalardan mustaqil. Eslab qolish: 130 — SUD.
 
 ## 131-modda
 
@@ -27,7 +27,7 @@ Maxsus huquqiy rejim o‘rnatilgan hududda faoliyati O‘zbekiston Respublikasin
 
 Favqulodda sudlar tuzishga **yo‘l qo‘yilmaydi**.
 
-> Izoh (qonun matni emas): Sud tizimi; favqulodda sud taqiqlanadi. Eslab qolish: 131 — favquloddasi yo‘q.
+> Izoh (qonun matni emas): Sud tizimi qonun bilan belgilanadi. Favqulodda sudlar tuzish mumkin emas, maxsus rejimli hududda ixtisoslashgan sud bo‘lishi mumkin. Eslab qolish: 131 — favquloddasi yo‘q.
 
 ## 132-modda
 
@@ -39,7 +39,7 @@ Konstitutsiyaviy sudning sudyalari qayta saylanish huquqisiz **o‘n yillik** mu
 
 O‘zbekiston Respublikasi Konstitutsiyaviy sudi o‘z tarkibidan O‘zbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning o‘rinbosarini **besh yillik** muddatga saylaydi.
 
-> Izoh (qonun matni emas): Konstitutsiyaviy sud: sudya 10 yil, qayta saylanmaydi. Eslab qolish: 132 — 10 yil, bir marta.
+> Izoh (qonun matni emas): Konstitutsiyaviy sud hujjatlar Konstitutsiyaga mosligini ko‘radi. Sudyalari Prezident taqdimi bilan Senatda 10 yilga saylanadi va qayta saylanmaydi. Eslab qolish: 132 — 10 yil, bir marta.
 
 ## 133-modda
 
@@ -69,7 +69,7 @@ Konstitutsiyaviy sudning qarori qat’iy va uning ustidan shikoyat qilinishi **m
 
 Konstitutsiyaviy sudni tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Konstitutsiyaviy sud vakolatlari. Eslab qolish: 132 kim, 133 nima qiladi.
+> Izoh (qonun matni emas): Konstitutsiyaviy sud qonunlar, farmonlar, qarorlar va xalqaro shartnomalar Konstitutsiyaga mosligini aniqlaydi, Konstitutsiyani sharhlaydi. Qarori qat’iy. Eslab qolish: 132 kim, 133 nima qiladi.
 
 ## 134-modda
 
@@ -81,7 +81,7 @@ O‘zbekiston Respublikasi Oliy sudi quyi sudlarning sudlov faoliyati ustidan na
 
 O‘zbekiston Respublikasi Oliy sudining raisi va uning o‘rinbosarlari O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati tomonidan **besh yillik** muddatga saylanadi. Ayni bir shaxs surunkasiga **ikki muddatdan** ortiq O‘zbekiston Respublikasi Oliy sudining raisi, rais o‘rinbosari etib saylanishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Oliy sud: rais 5 yil, 2 muddat. Eslab qolish: 134 — Oliy sud.
+> Izoh (qonun matni emas): Oliy sud — fuqarolik, jinoiy, iqtisodiy va ma’muriy ishlar bo‘yicha oliy sud. Raisi Senatda 5 yilga saylanadi, hujjatlari majburiy. Eslab qolish: 134 — Oliy sud.
 
 ## 135-modda
 
@@ -91,7 +91,7 @@ O‘zbekiston Respublikasi Sudyalar oliy kengashi raisi va uning o‘rinbosari O
 
 O‘zbekiston Respublikasi Sudyalar oliy kengashini tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Sudyalar oliy kengashi. Eslab qolish: 135 — sudyalar “kadrlar bo‘limi”.
+> Izoh (qonun matni emas): Sudyalar oliy kengashi sudyalarni tanlaydi va sud mustaqilligini ta’minlaydi. Raisi 5 yilga saylanadi. Eslab qolish: 135 — sudyalar “kadrlar bo‘limi”.
 
 ## 136-modda
 
@@ -107,31 +107,31 @@ Sudyalar senator, davlat hokimiyati vakillik organlarining deputati bo‘lishi *
 
 Sudyalar siyosiy partiyalarning a’zosi bo‘lishi, siyosiy harakatlarda ishtirok etishi, shuningdek ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat turlari bilan shug‘ullanishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Sudya mustaqil va daxlsiz, partiyada bo‘lmaydi. Eslab qolish: 136 — faqat qonun.
+> Izoh (qonun matni emas): Sudya faqat Konstitutsiya va qonunga bo‘ysunadi, daxlsiz. Uning ishiga aralashish mumkin emas. Eslab qolish: 136 — faqat qonun.
 
 ## 137-modda
 
 Hamma sudlarda ishlar ochiq ko‘riladi. Ishlarni yopiq majlisda tinglashga qonunda belgilangan hollardagina yo‘l qo‘yiladi.
 
-> Izoh (qonun matni emas): Sud ochiq o‘tadi. Eslab qolish: 137 — ochiq eshik.
+> Izoh (qonun matni emas): Sudda ishlar ochiq ko‘riladi. Yopiq majlis faqat qonundagi hollarda. Eslab qolish: 137 — ochiq eshik.
 
 ## 138-modda
 
 Sud hokimiyatining hujjatlari barcha davlat organlari va boshqa tashkilotlar, mansabdor shaxslar hamda fuqarolar uchun **majburiydir**.
 
-> Izoh (qonun matni emas): Sud hujjati hamma uchun majburiy. Eslab qolish: 138 — bajar.
+> Izoh (qonun matni emas): Sud hujjati hamma organ, tashkilot va fuqaro uchun majburiy. Eslab qolish: 138 — bajar.
 
 ## 139-modda
 
 O‘zbekiston Respublikasida sud ishlarini yuritish o‘zbek tilida, qoraqalpoq tilida yoki muayyan joydagi ko‘pchilik aholi so‘zlashadigan tilda yoxud qonunga muvofiq boshqa tilda olib boriladi. Sud ishlari olib borilayotgan tilni bilmaydigan sudda qatnashuvchi shaxslarning tarjimon orqali ish materiallari bilan to‘la tanishish va sud ishlarida ishtirok etish huquqi hamda sudda ona tilida so‘zlash huquqi ta’minlanadi.
 
-> Izoh (qonun matni emas): Sud tili va tarjimon. Eslab qolish: 139 — til.
+> Izoh (qonun matni emas): Sud o‘zbek, qoraqalpoq yoki ko‘pchilik so‘zlashadigan tilda olib boriladi. Tilni bilmaganga tarjimon beriladi. Eslab qolish: 139 — til.
 
 ## 140-modda
 
 Sudlarning faoliyatini moliyalashtirish faqat O‘zbekiston Respublikasining Davlat budjetidan amalga oshiriladi hamda u odil sudlovni to‘liq va mustaqil amalga oshirish imkoniyatini ta’minlashi kerak.
 
-> Izoh (qonun matni emas): Sud faqat Davlat budjetidan moliyalanadi. Eslab qolish: 140 — pul budjetdan.
+> Izoh (qonun matni emas): Sudlar faqat Davlat budjetidan moliyalanadi, shunda ular hech kimga qaram bo‘lmaydi. Eslab qolish: 140 — pul budjetdan.
 
 ## Xotira xaritasi
 

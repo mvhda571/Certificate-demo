@@ -29,7 +29,7 @@ O‘zbekiston Respublikasi fuqarosi bir vaqtning o‘zida ikkidan ortiq davlat h
 
 Saylov o‘tkazish tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Saylov: 18 yosh, bir kishi bir ovoz, oktabr yakshanbasi. Eslab qolish: 1 kishi – 1 ovoz – 18 yosh.
+> Izoh (qonun matni emas): Fuqaro 18 yoshdan saylaydi, har kimda bitta ovoz. Muomalaga layoqatsiz deb topilganlar va og‘ir jinoyati uchun qamoqda saqlanayotganlar qonundagi tartibda qatnashmaydi. Eslab qolish: 1 kishi – 1 ovoz – 18 yosh.
 
 ## 129-modda
 
@@ -41,7 +41,7 @@ O‘zbekiston Respublikasi Markaziy saylov komissiyasining a’zolari Qoraqalpog
 
 O‘zbekiston Respublikasi Markaziy saylov komissiyasining raisi O‘zbekiston Respublikasi Prezidentining taqdimiga binoan komissiya a’zolari orasidan **besh yillik** muddatga komissiya majlisida saylanadi. Ayni bir shaxs surunkasiga **ikki muddatdan** ortiq O‘zbekiston Respublikasi Markaziy saylov komissiyasining raisi etib saylanishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Markaziy saylov komissiyasi. Eslab qolish: 128 saylov, 129 komissiya.
+> Izoh (qonun matni emas): Saylov va referendumni Markaziy saylov komissiyasi tashkil etadi. Prinsiplari: mustaqillik, qonuniylik, kollegiallik, oshkoralik, adolat. Raisi 5 yilga saylanadi. Eslab qolish: 128 saylov, 129 komissiya.
 
 ## Xotira xaritasi
 

@@ -23,7 +23,7 @@ Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respubli
 
 Davlat va uning organlari, boshqa tashkilotlar, mansabdor shaxslar, fuqarolik jamiyati institutlari hamda fuqarolar Konstitutsiya va qonunlarga muvofiq ish yuritadilar.
 
-> Izoh (qonun matni emas): Konstitutsiya oliy yuridik kuchga ega; xalqaro shartnoma qonundan ustun qo‘llanadi. Eslab qolish: 15 — “eng ustun” moddasi.
+> Izoh (qonun matni emas): Konstitutsiya oliy yuridik kuchga ega va to‘g‘ridan-to‘g‘ri amal qiladi. Xalqaro shartnomada qonundagidan boshqacha qoida bo‘lsa, shartnoma qoidasi qo‘llanadi. Eslab qolish: 15 — “eng ustun” moddasi.
 
 ## 16-modda
 
@@ -31,7 +31,7 @@ Ushbu Konstitutsiyaning birorta qoidasi O‘zbekiston Respublikasining huquq va 
 
 O‘zbekiston Respublikasining qonunlari va boshqa normativ-huquqiy hujjatlari O‘zbekiston Respublikasining Konstitutsiyasi asosida va uni ijro etish yuzasidan qabul qilinadi. Birorta qonun yoki boshqa normativ-huquqiy hujjat Konstitutsiyaning prinsip va normalariga zid bo‘lishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Hech bir qonun Konstitutsiyaga zid bo‘lmaydi. Eslab qolish: 15 ustun, 16 zid emas: egizak moddalar.
+> Izoh (qonun matni emas): Konstitutsiya qoidalari uning asosiy prinsiplariga zarar yetkazadigan qilib talqin etilmaydi. Hech bir qonun yoki hujjat Konstitutsiyaga zid bo‘lmaydi. Eslab qolish: 15 ustun, 16 zid emas: egizak moddalar.
 
 ## Xotira xaritasi
 

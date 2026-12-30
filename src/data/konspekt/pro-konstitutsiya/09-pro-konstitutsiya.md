@@ -17,7 +17,7 @@ Har bir shaxs mulkdor bo‘lishga **haqli**.
 
 Bank operatsiyalarining, omonatlarning va hisobvaraqlarning sir tutilishi, shuningdek meros huquqi qonun bilan **kafolatlanadi**.
 
-> Izoh (qonun matni emas): Mulkdor bo‘lish, bank siri, meros. Eslab qolish: 41 — hamyon.
+> Izoh (qonun matni emas): Har kim mulkdor bo‘lishi mumkin. Bank siri va meros huquqi kafolatlanadi. Eslab qolish: 41 — hamyon.
 
 ## 42-modda
 
@@ -27,7 +27,7 @@ Mehnatga haq to‘lashning eng kam miqdori insonning munosib turmush darajasini 
 
 Homiladorligi yoki bolasi borligi sababli ayollarni ishga qabul qilishni rad etish, ishdan bo‘shatish va ularning ish haqini kamaytirish **taqiqlanadi**.
 
-> Izoh (qonun matni emas): Munosib mehnat, adolatli haq; homiladorga kafolat. Eslab qolish: 41 mulk, 42 mehnat.
+> Izoh (qonun matni emas): Har kim kasbini erkin tanlaydi, xavfsiz sharoitda ishlaydi va eng kam miqdordan kam bo‘lmagan adolatli haq oladi. Homiladorligi yoki bolasi borligi uchun ayolni ishga olmaslik taqiqlanadi. Eslab qolish: 41 mulk, 42 mehnat.
 
 ## 43-modda
 
@@ -35,7 +35,7 @@ Davlat fuqarolarning bandligini ta’minlash, ularni ishsizlikdan himoya qilish,
 
 Davlat fuqarolarning kasbiy tayyorgarligini va qayta tayyorlanishini tashkil etadi hamda rag‘batlantiradi.
 
-> Izoh (qonun matni emas): Bandlik, ishsizlikdan himoya. Eslab qolish: 42 ishla, 43 ish top.
+> Izoh (qonun matni emas): Davlat fuqarolarning ish topishiga yordam beradi, ishsizlikdan himoya qiladi, kambag‘allikni qisqartiradi va kasbga o‘qitadi. Eslab qolish: 42 ishla, 43 ish top.
 
 ## 44-modda
 
@@ -43,7 +43,7 @@ Sud qarori bilan tayinlangan jazoni ijro etish tartibidan yoxud qonunda nazarda 
 
 Bolalar mehnatining bolaning sog‘lig‘iga, xavfsizligiga, axloqiga, aqliy va jismoniy rivojlanishiga xavf soluvchi, shu jumladan uning ta’lim olishiga to‘sqinlik qiluvchi har qanday shakllari **taqiqlanadi**.
 
-> Izoh (qonun matni emas): Majburiy mehnat va bola mehnatining zararli shakllari taqiqlanadi. Eslab qolish: 44 — ikki qo‘lga kishan yo‘q.
+> Izoh (qonun matni emas): Majburiy mehnat taqiqlanadi, sud tayinlagan jazo va qonundagi boshqa hollar bundan mustasno. Bolaga zarar qiladigan yoki o‘qishiga xalaqit beradigan mehnat ham taqiqlanadi. Eslab qolish: 44 — ikki qo‘lga kishan yo‘q.
 
 ## 45-modda
 
@@ -51,7 +51,7 @@ Har kim dam olish **huquqiga ega**.
 
 Yollanib ishlovchilarga dam olish huquqi ish vaqtining davomiyligini, dam olish va ishlanmaydigan bayram kunlarini, haq to‘lanadigan har yilgi mehnat ta’tilini belgilash orqali ta’minlanadi.
 
-> Izoh (qonun matni emas): Dam olish huquqi. Eslab qolish: 45 daqiqa darsdan keyin — tanaffus.
+> Izoh (qonun matni emas): Har kim dam olishga haqli. Xodimga ish vaqti chegarasi, dam olish va bayram kunlari, haq to‘lanadigan ta’til beriladi. Eslab qolish: 45 daqiqa darsdan keyin — tanaffus.
 
 ## 46-modda
 
@@ -59,7 +59,7 @@ Har kim qariganda, mehnat qobiliyatini yo‘qotganda, ishsizlikda, shuningdek bo
 
 Qonunda belgilangan pensiyalar, nafaqalar va boshqa turdagi ijtimoiy yordamning miqdorlari rasman belgilangan eng kam iste’mol xarajatlaridan oz bo‘lishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Ijtimoiy ta’minot: pensiya, nafaqa. Eslab qolish: 46 — keksalik tayanchi.
+> Izoh (qonun matni emas): Qariganda, mehnat qobiliyatini, ishini yoki boquvchisini yo‘qotganda ijtimoiy ta’minot beriladi. Pensiya va nafaqa eng kam iste’mol xarajatlaridan kam bo‘lmaydi. Eslab qolish: 46 — keksalik tayanchi.
 
 ## 47-modda
 
@@ -71,7 +71,7 @@ Davlat uy-joy qurilishini rag‘batlantiradi va uy-joyga bo‘lgan huquqning ama
 
 Aholining ijtimoiy jihatdan ehtiyojmand toifalarini uy-joy bilan ta’minlash tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Uy-joy; sud qarorisiz mahrum etilmaydi. Eslab qolish: 47 — uy kaliti.
+> Izoh (qonun matni emas): Har kim uy-joyli bo‘lishga haqli. Sud qarorisiz uyidan mahrum qilib bo‘lmaydi, mulkdorga uyning qiymati va zarari qonunda belgilangan tartibda oldindan va teng qiymatda qoplanadi. Eslab qolish: 47 — uy kaliti.
 
 ## 48-modda
 
@@ -83,7 +83,7 @@ Davlat sog‘liqni saqlash tizimini, uning davlat va nodavlat shakllarini, tibbi
 
 Davlat jismoniy tarbiya va sportni rivojlantirish, aholi o‘rtasida sog‘lom turmush tarzini shakllantirish uchun shart-sharoitlar yaratadi.
 
-> Izoh (qonun matni emas): Sog‘liqni saqlash, tibbiy yordam. Eslab qolish: 48 — shifokor.
+> Izoh (qonun matni emas): Har kim sog‘lig‘ini saqlash va malakali tibbiy yordamga haqli. Kafolatlangan hajmdagi yordam davlat hisobidan. Eslab qolish: 48 — shifokor.
 
 ## 49-modda
 
@@ -97,7 +97,7 @@ Davlat barqaror rivojlanish prinsipiga muvofiq, atrof-muhitni yaxshilash, tiklas
 
 Davlat Orolbo‘yi mintaqasining ekologik tizimini muhofaza qilish hamda tiklash, mintaqani ijtimoiy va iqtisodiy jihatdan rivojlantirish yuzasidan choralar ko‘radi.
 
-> Izoh (qonun matni emas): Qulay atrof-muhit va axborot, Orolbo‘yi. Eslab qolish: 49 — toza havo.
+> Izoh (qonun matni emas): Har kim toza atrof-muhitga va uning holati haqida ishonchli axborotga haqli. Eslab qolish: 49 — toza havo.
 
 ## 50-modda
 
@@ -113,7 +113,7 @@ Maktabgacha ta’lim va tarbiya, umumiy o‘rta ta’lim davlat nazoratidadir.
 
 Ta’lim tashkilotlarida alohida ta’lim ehtiyojlariga ega bo‘lgan bolalar uchun inklyuziv ta’lim va tarbiya ta’minlanadi.
 
-> Izoh (qonun matni emas): Ta’lim; umumiy o‘rta ta’lim bepul va majburiy. Eslab qolish: 50 — maktab.
+> Izoh (qonun matni emas): Har kim ta’lim olishga haqli. Umumiy o‘rta ta’lim bepul va majburiy, boshlang‘ich professional ta’lim ham bepul. Eslab qolish: 50 — maktab.
 
 ## 51-modda
 
@@ -121,7 +121,7 @@ Fuqarolar davlat ta’lim tashkilotlarida tanlov asosida davlat hisobidan oliy m
 
 Oliy ta’lim tashkilotlari qonunga muvofiq akademik erkinlik, o‘zini o‘zi boshqarish, tadqiqotlar o‘tkazish va o‘qitish erkinligi **huquqiga ega**.
 
-> Izoh (qonun matni emas): Oliy ta’lim tanlov asosida davlat hisobidan. Eslab qolish: 50 maktab, 51 universitet.
+> Izoh (qonun matni emas): Davlat oliygohida tanlov asosida davlat hisobidan o‘qish mumkin. Oliygohlar akademik erkinlikka ega. Eslab qolish: 50 maktab, 51 universitet.
 
 ## 52-modda
 
@@ -129,7 +129,7 @@ O‘zbekiston Respublikasida o‘qituvchining mehnati jamiyat va davlatni rivojl
 
 Davlat o‘qituvchilarning sha’ni va qadr-qimmatini himoya qilish, ularning ijtimoiy va moddiy farovonligi, kasbiy jihatdan o‘sishi to‘g‘risida g‘amxo‘rlik qiladi.
 
-> Izoh (qonun matni emas): O‘qituvchi mehnati va sha’nini himoya qilish. Eslab qolish: 50-51-52: maktab, OTM, ustoz.
+> Izoh (qonun matni emas): O‘qituvchi mehnati jamiyat rivojining asosi deb tan olinadi. Davlat o‘qituvchining sha’nini himoya qiladi va farovonligi haqida qayg‘uradi. Eslab qolish: 50-51-52: maktab, OTM, ustoz.
 
 ## 53-modda
 
@@ -137,7 +137,7 @@ Har kimga ilmiy, texnikaviy va badiiy ijod erkinligi, madaniyat yutuqlaridan foy
 
 Davlat jamiyatning madaniy, ilmiy va texnikaviy rivojlanishi haqida g‘amxo‘rlik qiladi.
 
-> Izoh (qonun matni emas): Ijod erkinligi, intellektual mulk. Eslab qolish: 53 — ijod.
+> Izoh (qonun matni emas): Ilmiy, texnik va badiiy ijod erkin. Intellektual mulk qonun bilan himoyalanadi. Eslab qolish: 53 — ijod.
 
 ## Xotira xaritasi
 

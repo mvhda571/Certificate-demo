@@ -17,13 +17,13 @@ O‘zbekiston Respublikasi Qurolli Kuchlari O‘zbekiston Respublikasining davla
 
 Qurolli Kuchlarning tuzilishi va ularni tashkil etish qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Qurolli Kuchlar vazifasi. Eslab qolish: 152 — qo‘riqchi.
+> Izoh (qonun matni emas): Qurolli Kuchlar suverenitet, hudud, aholining tinch hayoti va xavfsizligini himoya qiladi. Eslab qolish: 152 — qo‘riqchi.
 
 ## 153-modda
 
 O‘zbekiston Respublikasi o‘z xavfsizligini ta’minlash uchun yetarli darajada Qurolli Kuchlariga ega.
 
-> Izoh (qonun matni emas): Yetarli darajadagi Qurolli Kuchlar. Eslab qolish: 153 — yetarli.
+> Izoh (qonun matni emas): O‘zbekiston xavfsizligi uchun yetarli darajada Qurolli Kuchlarga ega. Eslab qolish: 153 — yetarli.
 
 ## Xotira xaritasi
 

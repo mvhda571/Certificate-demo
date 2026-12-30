@@ -19,7 +19,7 @@ Nikoh O‘zbekiston xalqining an’anaviy oilaviy qadriyatlariga, nikohlanuvchil
 
 Davlat oilaning to‘laqonli rivojlanishi uchun ijtimoiy, iqtisodiy, huquqiy va boshqa shart-sharoitlar yaratadi.
 
-> Izoh (qonun matni emas): Oila — jamiyatning asosiy bo‘g‘ini. Eslab qolish: 76 — OILA.
+> Izoh (qonun matni emas): Oila — jamiyatning asosiy bo‘g‘ini. Nikoh ixtiyoriy rozilik va teng huquqlilikka asoslanadi. Eslab qolish: 76 — OILA.
 
 ## 77-modda
 
@@ -27,7 +27,7 @@ Ota-onalar va ularning o‘rnini bosuvchi shaxslar o‘z farzandlarini voyaga ye
 
 Davlat va jamiyat yetim bolalarni hamda ota-onasining vasiyligidan mahrum bo‘lgan bolalarni boqishni, tarbiyalashni, ularning ta’lim olishini, sog‘lom, to‘laqonli va har tomonlama kamol topishini ta’minlaydi, shu maqsadda xayriya faoliyatini rag‘batlantiradi.
 
-> Izoh (qonun matni emas): Ota-ona bolani voyaga yetguncha boqadi. Eslab qolish: 76 oila, 77 ota-ona.
+> Izoh (qonun matni emas): Ota-ona farzandini voyaga yetguncha boqishi va tarbiyalashi shart. Yetim bolalarni davlat va jamiyat ta’minlaydi. Eslab qolish: 76 oila, 77 ota-ona.
 
 ## 78-modda
 
@@ -39,7 +39,7 @@ Onalik, otalik va bolalik davlat tomonidan muhofaza qilinadi.
 
 Davlat va jamiyat bolalarda hamda yoshlarda milliy va umuminsoniy qadriyatlarga sodiqlikni, mamlakatidan hamda xalqning boy madaniy merosidan faxrlanishni, vatanparvarlik va Vatanga bo‘lgan mehr-muhabbat tuyg‘ularini shakllantirish to‘g‘risida g‘amxo‘rlik qiladi.
 
-> Izoh (qonun matni emas): Bolalar qonun oldida teng, bolalik himoyada. Eslab qolish: 78 — bola.
+> Izoh (qonun matni emas): Bolalar ota-onasining kimligidan qat’i nazar teng. Bola huquqini himoya qilish davlatning majburiyati. Eslab qolish: 78 — bola.
 
 ## 79-modda
 
@@ -47,13 +47,13 @@ Davlat yoshlarning shaxsiy, siyosiy, iqtisodiy, ijtimoiy, madaniy, ekologik huqu
 
 Davlat yoshlarning intellektual, ijodiy, jismoniy va axloqiy jihatdan shakllanishi hamda rivojlanishi uchun, ularning ta’lim olishga, sog‘lig‘ini saqlashga, uy-joyga, ishga joylashishga, bandlik va dam olishga bo‘lgan huquqlarini amalga oshirish uchun shart-sharoitlar yaratadi.
 
-> Izoh (qonun matni emas): Yoshlar huquqlari. Eslab qolish: 78 bola, 79 yoshlar.
+> Izoh (qonun matni emas): Davlat yoshlarning huquqlarini himoya qiladi, ta’lim, sog‘liq, uy-joy va ish topishiga sharoit yaratadi. Eslab qolish: 78 bola, 79 yoshlar.
 
 ## 80-modda
 
 Voyaga yetgan mehnatga layoqatli farzandlar o‘z ota-onalari haqida g‘amxo‘rlik qilishga **majburdirlar**.
 
-> Izoh (qonun matni emas): Farzand ota-onaga g‘amxo‘rlik qiladi. Eslab qolish: 77 ning javobi: ular meni, endi men ularni.
+> Izoh (qonun matni emas): Voyaga yetgan, mehnatga layoqatli farzandlar ota-onasi haqida qayg‘urishi shart. Eslab qolish: 77 ning javobi: ular meni, endi men ularni.
 
 ## Xotira xaritasi
 

@@ -16,7 +16,7 @@ const body = (text) => text.replace(/^---[\s\S]*?\n---/, '');
 // Rasmiy matn o'zgarmasligi kerak: import qilingan .md fayllarning umumiy sha256 izi.
 const SOURCE_HASH = {
   'huquq-8': '377358a1d232e5b686eb7cade4bbe5e974bb048981669e9f0fdd776b4e431e79',
-  'pro-konstitutsiya': '577e93c0f041725c0ad7301bb2995463b1c571a063f274048a14eefe1004aaaf',
+  'pro-konstitutsiya': '3675efaeb85c7204c079b05647b240107a78afec2cb1feeddbdede17d5313781',
   'huquq-9': '64196f03708f3a347851d6b938b833c6575d319633d28ec1f80fd25c69c8f1d7',
   'huquq-10': '0bf791df3967f472051421d3305d52256b5d6986b12c3e3f459bc40c1cb742c4',
   'huquq-11': '386621deacaaa191c9c5efd4c91ad8c97f0a9427609ceabdd7d20f32e644b78d',
@@ -91,6 +91,7 @@ test('qonun kitoblari: ru/en da nomlar, izoh va xarita tarjima, modda matni va t
             const article = isMap(section) ? line.split('|')[1]?.trim() : section.heading.match(/^(\S+?)-modda/)?.[1];
             const ours = isMap(section) ? row === 0 || article in articles : source[row].startsWith(NOTE);
             if (!ours) return assert.equal(line, source[row], where);
+            if (isMap(section) && row > 0) return assert.equal(line.split('|')[3].trim(), articles[article][1], where);
             assert.notEqual(line, source[row], where);
             if (!isMap(section)) { assert.ok(line.startsWith(NOTE) && line.includes(hook), where); used.add(article); }
           });

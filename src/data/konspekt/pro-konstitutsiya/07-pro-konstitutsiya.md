@@ -17,7 +17,7 @@ Yashash huquqi har bir insonning ajralmas huquqidir va u qonun bilan muhofaza qi
 
 O‘zbekiston Respublikasida o‘lim jazosi **taqiqlanadi**.
 
-> Izoh (qonun matni emas): Yashash huquqi; o‘lim jazosi taqiqlanadi. Eslab qolish: 25 — HAYOT moddasi.
+> Izoh (qonun matni emas): Yashash — har bir insonning ajralmas huquqi. O‘zbekistonda o‘lim jazosi taqiqlangan. Eslab qolish: 25 — HAYOT moddasi.
 
 ## 26-modda
 
@@ -27,7 +27,7 @@ Insonning sha’ni va qadr-qimmati **daxlsizdir**. Hech narsa ularni kamsitish u
 
 Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Sha’n va qadr-qimmat daxlsiz, qiynoq taqiqlanadi. Eslab qolish: 25 hayot, 26 qadr.
+> Izoh (qonun matni emas): Sha’n va qadr-qimmat daxlsiz. Qiynoq, zo‘ravonlik va kamsituvchi jazo taqiqlanadi. Roziligisiz odamda tibbiy yoki ilmiy tajriba o‘tkazilmaydi. Eslab qolish: 25 hayot, 26 qadr.
 
 ## 27-modda
 
@@ -39,7 +39,7 @@ Hibsga olishga, qamoqqa olishga va qamoqda saqlashga faqat sudning qaroriga ko�
 
 Shaxsni ushlash chog‘ida unga tushunarli tilda uning huquqlari va ushlab turilishi asoslari tushuntirilishi **shart**.
 
-> Izoh (qonun matni emas): Erkinlik; sud qarorisiz 48 soatdan ortiq ushlab bo‘lmaydi. Eslab qolish: 27 — 48 soat: 2 kun.
+> Izoh (qonun matni emas): Qamoqqa olish faqat sud qarori bilan. Sud qarorisiz odam 48 soatdan ortiq ushlab turilmaydi. Ushlaganda huquqlari tushunarli tilda aytiladi. Eslab qolish: 27 — 48 soat: 2 kun.
 
 ## 28-modda
 
@@ -57,7 +57,7 @@ Ozodlikdan mahrum etilgan shaxslar o‘ziga nisbatan insoniy muomalada bo‘lini
 
 Shaxsning sudlanganligi va bundan kelib chiqadigan huquqiy oqibatlar uning qarindoshlari huquqlarini cheklash uchun asos bo‘lishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Aybsizlik prezumpsiyasi, sukut saqlash. Eslab qolish: 28 — “jim turishim mumkin”.
+> Izoh (qonun matni emas): Aybsizlik prezumpsiyasi: sud hukmi kuchga kirmaguncha odam aybsiz. Bartaraf etib bo‘lmagan shubhalar ayblanuvchi foydasiga hal qilinadi, u sukut saqlashi mumkin. Eslab qolish: 28 — “jim turishim mumkin”.
 
 ## 29-modda
 
@@ -73,7 +73,7 @@ Jinoyat uchun hukm qilingan har kim qonunda belgilangan tartibda hukmning yuqori
 
 Huquqbuzarliklardan jabrlanganlarning huquqlari qonun bilan muhofaza qilinadi. Davlat jabrlanganlarga himoyalanishni va odil sudlovdan foydalanishni ta’minlaydi, ularga yetkazilgan zararning o‘rni qoplanishi uchun shart-sharoitlar yaratadi.
 
-> Izoh (qonun matni emas): Malakali yuridik yordam, advokat. Eslab qolish: 29 — advokat eshigi.
+> Izoh (qonun matni emas): Har kim malakali yuridik yordam olishi mumkin, qonundagi hollarda davlat hisobidan. Ushlangan paytdan boshlab o‘zi tanlagan advokatdan foydalanadi. Eslab qolish: 29 — advokat eshigi.
 
 ## 30-modda
 
@@ -81,7 +81,7 @@ Huquqbuzarliklardan jabrlanganlarning huquqlari qonun bilan muhofaza qilinadi. D
 
 **Hech kim** ayni bir jinoyat uchun takroran hukm qilinishi **mumkin emas**.
 
-> Izoh (qonun matni emas): E’lon qilinmagan qonun bilan jazolab bo‘lmaydi; bir jinoyatga ikki hukm yo‘q. Eslab qolish: 30 — ikkinchi marta yo‘q.
+> Izoh (qonun matni emas): E’lon qilinmagan qonun bilan jazolash mumkin emas. Bir jinoyat uchun ikki marta hukm qilinmaydi. Eslab qolish: 30 — ikkinchi marta yo‘q.
 
 ## 31-modda
 
@@ -95,7 +95,7 @@ Har kim uy-joy daxlsizligi **huquqiga ega**.
 
 **Hech kim** uy-joyga unda yashovchi shaxslarning xohishiga qarshi kirishi **mumkin emas**. Uy-joyga kirishga, shuningdek unda olib qo‘yishni va ko‘zdan kechirishni o‘tkazishga faqat qonunda nazarda tutilgan hollarda va tartibda yo‘l qo‘yiladi. Uy-joyda tintuv o‘tkazishga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi.
 
-> Izoh (qonun matni emas): Shaxsiy hayot, yozishma va uy daxlsizligi. Eslab qolish: 31 — uyim qulfda.
+> Izoh (qonun matni emas): Shaxsiy hayot, oila siri, yozishma, telefon suhbati va uy daxlsiz. Bu huquq faqat qonunga ko‘ra va sud qarori bilan cheklanadi. Eslab qolish: 31 — uyim qulfda.
 
 ## 32-modda
 
@@ -103,7 +103,7 @@ Qonuniy asoslarda O‘zbekiston Respublikasi hududida bo‘lib turgan har kim ma
 
 Har kim O‘zbekistondan tashqariga erkin chiqish **huquqiga ega**, bundan qonunda belgilangan cheklovlar mustasno. O‘zbekiston Respublikasi fuqarosi O‘zbekistonga to‘sqinliksiz qaytish **huquqiga ega**.
 
-> Izoh (qonun matni emas): Erkin harakatlanish, chiqish va qaytish. Eslab qolish: 32 — yo‘l ochiq.
+> Izoh (qonun matni emas): Har kim mamlakat bo‘ylab erkin yuradi, yashash joyini tanlaydi va chet elga chiqadi. Fuqaro O‘zbekistonga to‘siqsiz qaytadi. Eslab qolish: 32 — yo‘l ochiq.
 
 ## 33-modda
 
@@ -115,19 +115,19 @@ Davlat Internet jahon axborot tarmog‘idan foydalanishni ta’minlash uchun sha
 
 Axborotni izlash, olish va tarqatishga bo‘lgan huquqni cheklashga faqat qonunga muvofiq hamda faqat konstitutsiyaviy tuzumni, aholining sog‘lig‘ini, ijtimoiy axloqni, boshqa shaxslarning huquq va erkinliklarini himoya qilish, jamoat xavfsizligini hamda jamoat tartibini ta’minlash, shuningdek davlat sirlari yoki qonun bilan qo‘riqlanadigan boshqa sir oshkor etilishining oldini olish maqsadida zarur bo‘lgan doirada yo‘l qo‘yiladi.
 
-> Izoh (qonun matni emas): Fikr, so‘z, axborot erkinligi, internet. Eslab qolish: 33 — 3-3: so‘z-so‘z.
+> Izoh (qonun matni emas): Har kim erkin fikrlaydi, gapiradi, axborot izlaydi va tarqatadi. Davlat internetdan foydalanishga sharoit yaratadi. Cheklash faqat qonun asosida. Eslab qolish: 33 — 3-3: so‘z-so‘z.
 
 ## 34-modda
 
 Davlat organlari va tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari, ularning mansabdor shaxslari har kimga o‘z huquqlari hamda qonuniy manfaatlariga daxldor bo‘lgan hujjatlar, qarorlar va boshqa materiallar bilan tanishish imkoniyatini ta’minlashi **shart**.
 
-> Izoh (qonun matni emas): O‘zimga oid hujjatlar bilan tanishish. Eslab qolish: 34 — “hujjatimni ko‘rsating”.
+> Izoh (qonun matni emas): Davlat organlari odamga uning huquqlariga oid hujjat va qarorlar bilan tanishish imkonini berishi shart. Eslab qolish: 34 — “hujjatimni ko‘rsating”.
 
 ## 35-modda
 
 Hamma uchun vijdon erkinligi **kafolatlanadi**. Har kim xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik **huquqiga ega**. Diniy qarashlarni majburan singdirishga **yo‘l qo‘yilmaydi**.
 
-> Izoh (qonun matni emas): Vijdon erkinligi, dinga majburlash yo‘q. Eslab qolish: 35 — vijdon.
+> Izoh (qonun matni emas): Har kim istagan diniga e’tiqod qiladi yoki hech qaysi dinga e’tiqod qilmaydi. Dinni majburan singdirish mumkin emas. Eslab qolish: 35 — vijdon.
 
 ## Xotira xaritasi
 

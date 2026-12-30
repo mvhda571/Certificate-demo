@@ -19,7 +19,7 @@ O‘zbekiston Respublikasida barcha fuqarolar bir xil huquq va erkinliklarga ega
 
 Imtiyozlar faqat qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos bo‘lishi **shart**.
 
-> Izoh (qonun matni emas): Huquqlar tug‘ilgandan tegishli, hamma qonun oldida teng. Eslab qolish: 19 — tenglik moddasi.
+> Izoh (qonun matni emas): Inson huquqlari tug‘ilgandan boshlab har kimga tegishli. Jinsi, millati, tili, dini va boshqa farqlardan qat’i nazar, hamma fuqaro teng huquqli. Eslab qolish: 19 — tenglik moddasi.
 
 ## 20-modda
 
@@ -33,7 +33,7 @@ Davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy ta’sir c
 
 Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi.
 
-> Izoh (qonun matni emas): Inson va davlat o‘zaro bog‘liq; noaniqlik inson foydasiga. Eslab qolish: 20 = 2 tomon: men va davlat.
+> Izoh (qonun matni emas): Fuqaro va davlat bir-biriga nisbatan huquq va majburiyatga ega. Huquqlardan sud qarorisiz mahrum qilib bo‘lmaydi, noaniqliklar inson foydasiga talqin qilinadi. Eslab qolish: 20 = 2 tomon: men va davlat.
 
 ## 21-modda
 
@@ -43,7 +43,7 @@ Inson o‘z huquq va erkinliklarini amalga oshirishda boshqa shaxslarning, jamiy
 
 Insonning huquq va erkinliklari faqat qonunga muvofiq va faqat konstitutsiyaviy tuzumni, aholining sog‘lig‘ini, ijtimoiy axloqni, boshqa shaxslarning huquq va erkinliklarini himoya qilish, jamoat xavfsizligini hamda jamoat tartibini ta’minlash maqsadida zarur bo‘lgan doirada cheklanishi mumkin.
 
-> Izoh (qonun matni emas): Huquq faqat qonun bilan va zarur doirada cheklanadi. Eslab qolish: 21 — “chegara” moddasi.
+> Izoh (qonun matni emas): Har kim o‘zini erkin rivojlantirishi mumkin, lekin boshqalarga zarar yetkazmasligi shart. Huquqlar faqat qonun bilan va zarur doirada cheklanadi. Eslab qolish: 21 — “chegara” moddasi.
 
 ## Xotira xaritasi
 

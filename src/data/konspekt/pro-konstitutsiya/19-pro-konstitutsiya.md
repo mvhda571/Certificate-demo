@@ -15,7 +15,7 @@ XIX bob. O‘zbekiston Respublikasining Prezidenti. Bu mavzuda 9 ta modda bor: 1
 
 O‘zbekiston Respublikasining Prezidenti davlat boshlig‘idir va davlat hokimiyati organlarining kelishilgan holda faoliyat yuritishini hamda hamkorligini ta’minlaydi.
 
-> Izoh (qonun matni emas): Prezident — davlat boshlig‘i. Eslab qolish: 105 — BOSHLIQ.
+> Izoh (qonun matni emas): Prezident — davlat boshlig‘i. U hokimiyat organlarining kelishib ishlashini ta’minlaydi. Eslab qolish: 105 — BOSHLIQ.
 
 ## 106-modda
 
@@ -23,7 +23,7 @@ O‘zbekiston Respublikasi Prezidenti lavozimiga **o‘ttiz besh yoshdan** kichi
 
 O‘zbekiston Respublikasining Prezidenti O‘zbekiston Respublikasining fuqarolari tomonidan umumiy, teng va to‘g‘ridan-to‘g‘ri saylov huquqi asosida yashirin ovoz berish yo‘li bilan **yetti yil** muddatga saylanadi. O‘zbekiston Respublikasining Prezidentini saylash tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): 35 yosh, 10 yil yashash, 7 yil muddat, 2 muddat. Eslab qolish: 35 – 10 – 7 – 2.
+> Izoh (qonun matni emas): Prezidentlikka nomzod: kamida 35 yosh, davlat tilini yaxshi biladi, saylovgacha 10 yil O‘zbekistonda yashagan fuqaro. Xalq 7 yilga saylaydi, ketma-ket 2 muddatdan ortiq mumkin emas. Eslab qolish: 35 – 10 – 7 – 2.
 
 ## 107-modda
 
@@ -31,7 +31,7 @@ O‘zbekiston Respublikasi Prezidenti o‘z vazifasini bajarib turgan davrda bos
 
 O‘zbekiston Respublikasi Prezidentining shaxsi **daxlsizdir** va qonun bilan muhofaza etiladi.
 
-> Izoh (qonun matni emas): Boshqa haqli lavozim, tadbirkorlik mumkin emas; shaxsi daxlsiz. Eslab qolish: 107 — faqat bitta ish.
+> Izoh (qonun matni emas): Prezident boshqa haqli lavozimda ishlamaydi, deputat bo‘lmaydi, tadbirkorlik qilmaydi. Shaxsi daxlsiz. Eslab qolish: 107 — faqat bitta ish.
 
 ## 108-modda
 
@@ -39,7 +39,7 @@ O‘zbekiston Respublikasi Prezidenti O‘zbekiston Respublikasi Oliy Majlisi yi
 
 “O‘zbekiston xalqiga sadoqat bilan xizmat qilishga, respublikaning Konstitutsiyasi va qonunlariga qat’iy rioya etishga, fuqarolarning huquqlari va erkinliklariga kafolat berishga, O‘zbekiston Respublikasi Prezidenti zimmasiga yuklatilgan vazifalarni vijdonan bajarishga tantanali qasamyod qilaman”.
 
-> Izoh (qonun matni emas): Prezident qasamyodi. Eslab qolish: 108 — qasam.
+> Izoh (qonun matni emas): Prezident Oliy Majlis yig‘ilishida qasamyod qilgan paytdan ish boshlaydi. Eslab qolish: 108 — qasam.
 
 ## 109-modda
 
@@ -101,13 +101,13 @@ O‘zbekiston Respublikasi Prezidenti Administratsiyasining huquqiy maqomi, asos
 
 O‘zbekiston Respublikasi Prezidenti o‘z vakolatlarini bajarishni davlat organlariga yoki mansabdor shaxslarga topshirishga **haqli emas**.
 
-> Izoh (qonun matni emas): Prezident vakolatlari. Eslab qolish: 109 — vakolat ro‘yxati.
+> Izoh (qonun matni emas): Prezident vakolatlari: huquq va Konstitutsiya kafili, mamlakat vakili, shartnomalar imzolaydi, rahbarlarni tayinlaydi yoki taqdim etadi, qonunlarni imzolaydi va boshqalar. Eslab qolish: 109 — vakolat ro‘yxati.
 
 ## 110-modda
 
 O‘zbekiston Respublikasining Prezidenti Konstitutsiyaga va qonunlarga asoslanib hamda ularni ijro etish yuzasidan respublikaning butun hududida majburiy kuchga ega bo‘lgan farmonlar, qarorlar va farmoyishlar chiqaradi.
 
-> Izoh (qonun matni emas): Farmon, qaror, farmoyish. Eslab qolish: 110 — F-Q-F.
+> Izoh (qonun matni emas): Prezident butun mamlakatda majburiy farmon, qaror va farmoyish chiqaradi. Eslab qolish: 110 — F-Q-F.
 
 ## 111-modda
 
@@ -117,19 +117,19 @@ O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi, Senati tarqati
 
 O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati favqulodda holat amal qilishi davrida tarqatib yuborilishi **mumkin emas**.
 
-> Izoh (qonun matni emas): Palatalarni tarqatish; yangi saylov 3 oyda; favqulodda holatda mumkin emas. Eslab qolish: 1-1-1: uchta bir — 3 oy.
+> Izoh (qonun matni emas): Hal qilib bo‘lmaydigan ixtilof yoki Konstitutsiyaga zid qarorlar tufayli Prezident palatani tarqatishi mumkin. Yangi saylov 3 oyda. Favqulodda holatda tarqatib bo‘lmaydi. Eslab qolish: 1-1-1: uchta bir — 3 oy.
 
 ## 112-modda
 
 O‘zbekiston Respublikasining amaldagi Prezidenti o‘z vazifalarini bajara olmaydigan holatlarda uning vazifa va vakolatlari vaqtincha O‘zbekiston Respublikasi Oliy Majlisi Senati Raisining zimmasiga yuklatiladi, bunda **uch oy** muddat ichida qonunga to‘liq muvofiq holda O‘zbekiston Respublikasi Prezidenti saylovi o‘tkaziladi.
 
-> Izoh (qonun matni emas): Vazifasini Senat raisi bajaradi, 3 oyda saylov. Eslab qolish: 112 — “tez yordam”: vaqtincha o‘rinbosar.
+> Izoh (qonun matni emas): Prezident vazifasini bajara olmasa, vaqtincha Senat raisi bajaradi va 3 oy ichida saylov o‘tkaziladi. Eslab qolish: 112 — “tez yordam”: vaqtincha o‘rinbosar.
 
 ## 113-modda
 
 Vakolati tugashi munosabati bilan iste’foga chiqqan O‘zbekiston Respublikasi Prezidenti umrbod O‘zbekiston Respublikasi Oliy Majlisi Senati a’zosi lavozimini egallaydi.
 
-> Izoh (qonun matni emas): Sobiq Prezident umrbod senator. Eslab qolish: 113 — umrbod.
+> Izoh (qonun matni emas): Vakolati tugab iste’foga chiqqan Prezident umrbod senator bo‘ladi. Eslab qolish: 113 — umrbod.
 
 ## Xotira xaritasi
 

@@ -19,7 +19,7 @@ Advokatura faoliyati qonuniylik, mustaqillik va o‘zini o‘zi boshqarish prins
 
 Advokaturani tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.
 
-> Izoh (qonun matni emas): Advokatura. Eslab qolish: 141 — himoyachi.
+> Izoh (qonun matni emas): Advokatura odamlar va tashkilotlarga yuridik yordam beradi. Prinsiplari: qonuniylik, mustaqillik, o‘zini o‘zi boshqarish. Eslab qolish: 141 — himoyachi.
 
 ## 142-modda
 
@@ -29,7 +29,7 @@ Advokatga o‘z himoyasidagi shaxs bilan moneliksiz va xoli uchrashish, maslahat
 
 Advokat, uning sha’ni, qadr-qimmati va kasbiy faoliyati davlat himoyasida bo‘ladi va qonun bilan muhofaza qilinadi.
 
-> Izoh (qonun matni emas): Advokat ishiga aralashmaslik. Eslab qolish: 141 advokatura, 142 daxlsizligi.
+> Izoh (qonun matni emas): Advokat ishiga aralashish mumkin emas. U himoyasidagi shaxs bilan to‘siqsiz va xoli uchrashadi. Eslab qolish: 141 advokatura, 142 daxlsizligi.
 
 ## Xotira xaritasi
 
