@@ -1,20 +1,23 @@
 // Ilovadan tashqaridagi oddiy HTML sahifalar: /privacy, /terms, /oferta va qidiruv tizimlari uchun namuna savollar
-// (/savollar, /savollar/<fan>, /savollar/<kurs>). Vite build'dan keyin dist/ ga yoziladi, sitemap.xml ham shu yerda tuziladi.
+// (/savollar, /savollar/<fan>, /savollar/<kurs>), imtihon haqida sahifalar (/milliy-sertifikat, /milliy-sertifikat/<fan>) va 404.html. Vite build'dan keyin dist/ ga yoziladi, sitemap.xml ham shu yerda tuziladi.
 // Ochiq beriladigan savollar: fan bo'yicha landing demosidagi 5 ta savol va har kursning faqat 1-mavzusidan 3–5 ta savol.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import katex from 'katex';
-import { LEGAL_UPDATED, REFUND_HOURS, REFUND_REPLY_DAYS, SELLER } from '../src/config/legal.js';
+import { LEGAL_LASTMOD, LEGAL_UPDATED, REFUND_HOURS, REFUND_REPLY_DAYS, SELLER } from '../src/config/legal.js';
 import { PLAN_LIMITS } from '../src/config/planLimits.js';
 import { konspektCourses, isPro } from '../src/data/konspekt/index.js';
 import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
 import { demoQuestions, DEMO_SUBJECTS } from '../server/content/demo.mjs';
 import { loadCourse } from '../server/content/lessons.mjs';
+import { GRADE_THRESHOLDS } from '../src/utils/examResult.js';
 import { formatNumber } from '../src/utils/format.js';
 import { planOffers, premiumDays } from '../server/platform/payments.mjs';
 
 const SITE = 'https://certificate-academy.uz';
+// Sitemap lastmod: bosh sahifa va ochiq sahifalar matni o'zgarganda yangilanadi (build sanasi emas, Google yolg'on sanaga ishonmaydi).
+const PAGES_LASTMOD = '2026-12-31';
 const PER_TOPIC = 5;
 const MIN_PER_TOPIC = 3;
 const LETTERS = 'ABCDEF';
@@ -36,21 +39,24 @@ const CSS = `:root{color-scheme:light dark;--bg:#f8fafc;--card:#fff;--text:#0f17
 @media(prefers-color-scheme:dark){:root{--bg:#020617;--card:#0f172a;--text:#f1f5f9;--dim:#a3b1c6;--line:#263449;--accent:#34d399}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
 header,main,footer{max-width:760px;margin:0 auto;padding:20px}header{display:flex;justify-content:space-between;align-items:center;gap:16px}
-a{color:var(--accent)}header a{font-weight:700;text-decoration:none}h1{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.2;margin:.4em 0}h2{font-size:1.25rem;margin:2em 0 .5em}
+a{color:var(--accent)}header{font-size:.88rem}header nav{white-space:nowrap}header a{font-weight:700;text-decoration:none}h1{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.2;margin:.4em 0}h2{font-size:1.25rem;margin:2em 0 .5em}
 .dim{color:var(--dim);font-size:.93rem}ol.q{list-style:none;padding:0}ol.q>li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
 ol.q ol{list-style:upper-alpha;padding-left:1.6em}summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}math{max-width:100%;overflow-x:auto;overflow-y:hidden}
 .btn{display:inline-block;background:#047857;color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:13px 22px;margin:10px 0}ul.links{padding:0;list-style:none}ul.links li{border-bottom:1px solid var(--line)}ul.links a{display:block;padding:12px 0}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
 footer{color:var(--dim);font-size:.9rem;border-top:1px solid var(--line);margin-top:40px}footer a{margin-right:16px;display:inline-block;padding:4px 0}`;
 
-function page({ path, title, description, body }) {
+// `crumbs` — [nom, manzil] ro'yxati (bosh sahifasiz). `path` yo'q bo'lsa sahifa qidiruvga berilmaydi (404).
+function page({ path, title, description, body, crumbs }) {
   const url = `${SITE}${path}`;
+  const breadcrumbs = crumbs ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Bosh sahifa', '/'], ...crumbs].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${item}` })) }).replace(/</g, '\\u003c')}</script>\n` : '';
   return `<!doctype html>
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}">
+<title>${esc(title)}</title><meta name="description" content="${esc(description)}">${path ? `<link rel="canonical" href="${url}">` : '<meta name="robots" content="noindex">'}
 <link rel="icon" type="image/png" href="/certificate-favicon.png">
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/og-image.png?v=2">
-<style>${CSS}</style></head><body>
-<header><a href="/">Certificate Academy</a><a href="/savollar">Namuna savollar</a></header>
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">${path ? `<meta property="og:url" content="${url}">` : ''}<meta property="og:image" content="${SITE}/og-image.png?v=2">
+${breadcrumbs}<style>${CSS}</style></head><body>
+<header><a href="/">Certificate Academy</a><nav><a href="/milliy-sertifikat">Milliy sertifikat</a> · <a href="/savollar">Savollar</a></nav></header>
 <main>${body}</main>
 <footer><a href="/oferta">Ommaviy oferta</a><a href="/terms">Foydalanish shartlari</a><a href="/privacy">Maxfiylik siyosati</a><a href="/">Bosh sahifa</a></footer>
 </body></html>
@@ -146,7 +152,7 @@ export function questionPages() {
     const list = topics[subject].sort((a, b) => a.grade - b.grade);
     pages[path] = page({
       path, title: `${NAMES[subject]} milliy sertifikat: namuna savollar va javoblar`, description: `${NAMES[subject]} fanidan milliy sertifikat formatidagi bepul namuna savollar, javobi va izohi bilan. Mock imtihon: ${total} topshiriq, ${minutes} daqiqa.`,
-      body: `<h1>${NAMES[subject]}: milliy sertifikat namuna savollari</h1><p>Mock imtihonimizda ${total} topshiriq bor, vaqt ${minutes} daqiqa. Quyida 5 ta namuna savol.</p>${questionList(demoQuestions(subject))}${CTA}${list.length ? `<h2>Mavzular bo‘yicha savollar</h2><ul class="links">${list.map((item) => `<li><a href="${item.path}">${esc(item.label)}</a></li>`).join('')}</ul>` : ''}`,
+      body: `<h1>${NAMES[subject]}: milliy sertifikat namuna savollari</h1><p>Mock imtihonimizda ${total} topshiriq bor, vaqt ${minutes} daqiqa. Quyida 5 ta namuna savol.</p>${questionList(demoQuestions(subject))}<p><a href="/milliy-sertifikat/${subject}">${NAMES[subject]} imtihoni tuzilishi</a></p>${CTA}${list.length ? `<h2>Mavzular bo‘yicha savollar</h2><ul class="links">${list.map((item) => `<li><a href="${item.path}">${esc(item.label)}</a></li>`).join('')}</ul>` : ''}`,
     });
   }
   pages['/savollar'] = page({
@@ -156,15 +162,76 @@ export function questionPages() {
   return pages;
 }
 
-export const sitemap = (paths) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((path) => `  <url><loc>${SITE}${path}</loc></url>`).join('\n')}\n</urlset>\n`;
+// examFormats.mjs dagi inglizcha `split` matni o'zbekcha qatorlarga aylanadi: raqam faqat o'sha yerdan olinadi.
+const TASK_KINDS = {
+  'closed single-answer': (n) => `yopiq test, ${n} ta variantdan bitta to‘g‘ri javob`,
+  'situational closed single-answer': (n) => `vaziyatli yopiq test, ${n} ta variantdan bitta to‘g‘ri javob`,
+  matching: () => 'moslashtirish topshirig‘i',
+  'open short-answer with parts a and b': () => 'ochiq topshiriq, a va b qismlariga qisqa javob yoziladi',
+  'open short-answer': () => 'ochiq topshiriq, qisqa javob yoziladi',
+  'open with one short answer': () => 'ochiq topshiriq, bitta qisqa javob yoziladi',
+  'short written answer': () => 'qisqa javob yoziladigan topshiriq',
+  'written work': () => 'yozma ish',
+  essay: () => 'esse',
+};
+const TASK = new RegExp(`(\\d+)(?:-(\\d+))? (${Object.keys(TASK_KINDS).sort((a, b) => b.length - a.length).join('|')})(?: \\((\\d+) options)?`, 'g');
+export const examStructure = ({ split }) => [...split.matchAll(TASK)].map(([, from, to, kind, options]) => ({ from: Number(from), to: Number(to || from), text: TASK_KINDS[kind](options) }));
+
+const range = ({ from, to }) => (from === to ? `${from}-topshiriq` : `${from}–${to}-topshiriqlar`);
+const OFFICIAL = '<a href="https://uzbmb.uz" rel="noopener">uzbmb.uz</a>';
+
+export function examPages() {
+  const HUB = '/milliy-sertifikat';
+  const pages = {};
+  for (const subject of DEMO_SUBJECTS) {
+    const format = MOCK_FORMATS[subject];
+    const name = NAMES[subject];
+    const path = `${HUB}/${subject}`;
+    const parts = format.parts?.map((part, i) => `${range({ from: (format.parts[i - 1]?.to || 0) + 1, to: part.to })} uchun ${part.minutes} daqiqa`);
+    // Fizika bo'yicha rasmiy PDF o'qilmagan, tuzilma sharhlardan (docs/milliy-sertifikat-reja.md): o'quvchiga ochiq aytiladi.
+    const source = subject === 'fizika' ? 'Fizika tuzilishi ochiq sharhlar asosida yozilgan, rasmiy hujjat bilan solishtirib oling' : 'Tuzilish o‘zgarishi mumkin, imtihondan oldin rasmiy hujjatni ko‘ring';
+    pages[path] = page({
+      path, crumbs: [['Milliy sertifikat', HUB], [name, path]],
+      title: `${name} milliy sertifikat imtihoni: ${format.total} ta savol, ${format.minutes} daqiqa`,
+      description: `${name} fanidan milliy sertifikat imtihoni qanday tuzilgan: ${format.total} ta topshiriq, ${format.minutes} daqiqa, savol turlari va namuna savollar javobi bilan.`,
+      body: `<p class="dim"><a href="/">Bosh sahifa</a> › <a href="${HUB}">Milliy sertifikat</a> › ${name}</p><h1>${name}: milliy sertifikat imtihoni tuzilishi</h1>
+<p>Imtihonda <b>${format.total} ta topshiriq</b> bor, vaqt <b>${format.minutes} daqiqa</b>.${parts ? ` Vaqt qismlarga bo‘lingan: ${parts.join(', ')}.` : ''}</p>
+<h2>Savol turlari</h2>${ul(examStructure(format).map((row) => `<b>${range(row)}:</b> ${row.text}`))}<p class="dim">${source}: ${OFFICIAL}.</p>
+<h2>Namuna savollar</h2>${questionList(demoQuestions(subject))}
+<ul class="links"><li><a href="/savollar/${subject}">${name}: mavzular bo‘yicha savollar</a></li><li><a href="/savollar">Barcha fanlardan namuna savollar</a></li><li><a href="${HUB}">Boshqa fanlar imtihoni</a></li></ul>${CTA}`,
+    });
+  }
+  const rows = DEMO_SUBJECTS.map((id) => `<tr><td><a href="${HUB}/${id}">${NAMES[id]}</a></td><td>${MOCK_FORMATS[id].total}</td><td>${MOCK_FORMATS[id].minutes} daqiqa</td></tr>`).join('');
+  const levels = GRADE_THRESHOLDS.map(([level]) => level);
+  pages[HUB] = page({
+    path: HUB, crumbs: [['Milliy sertifikat', HUB]],
+    title: 'Milliy sertifikat nima: imtihon tuzilishi, fanlar va darajalar', description: `Milliy sertifikat imtihoni haqida: ${DEMO_SUBJECTS.length} ta fan bo‘yicha savollar soni, vaqt, savol turlari va ${levels[0]} dan ${levels.at(-1)} gacha darajalar.`,
+    body: `<p class="dim"><a href="/">Bosh sahifa</a> › Milliy sertifikat</p><h1>Milliy sertifikat: imtihon tuzilishi va darajalar</h1>
+<h2>Milliy sertifikat nima</h2><p>Milliy sertifikat fanni qay darajada bilishingizni tasdiqlaydigan hujjat. Imtihonni Bilim va malakalarni baholash agentligi o‘tkazadi. Certificate Academy davlat sayti emas, imtihonga tayyorlanish platformasi. Ro‘yxatdan o‘tish tartibi va rasmiy e’lonlar: ${OFFICIAL}.</p>
+<h2>Imtihon tuzilishi</h2><table><thead><tr><th>Fan</th><th>Topshiriq</th><th>Vaqt</th></tr></thead><tbody>${rows}</tbody></table><p>Yopiq testda tayyor variantdan javob tanlanadi, ochiq topshiriqda javobni o‘zingiz yozasiz. Har bir fanning savol turlari o‘z sahifasida.</p>
+<h2>Darajalar</h2><p>Natijaga qarab ${levels.slice(0, -1).join(', ')} yoki ${levels.at(-1)} daraja beriladi: eng yuqorisi ${levels[0]}, eng pasti ${levels.at(-1)}. Natija undan past bo‘lsa, sertifikat berilmaydi. Yakuniy ball Rasch modeli bilan hisoblanadi: u to‘g‘ri javoblar soniga teng emas, savollarning qiyinligi ham hisobga olinadi.</p>
+<h2>Namuna savollar</h2><ul class="links">${DEMO_SUBJECTS.map((id) => `<li><a href="/savollar/${id}">${NAMES[id]} savollari</a></li>`).join('')}</ul>${CTA}`,
+  });
+  return pages;
+}
+
+export const notFoundPage = () => page({
+  title: 'Sahifa topilmadi | Certificate Academy', description: 'Bunday sahifa yo‘q.',
+  body: '<h1>Sahifa topilmadi</h1><p>Manzil noto‘g‘ri yozilgan yoki sahifa ko‘chirilgan.</p><p><a class="btn" href="/">Bosh sahifa</a></p><ul class="links"><li><a href="/milliy-sertifikat">Milliy sertifikat imtihoni</a></li><li><a href="/savollar">Namuna savollar</a></li></ul>',
+});
+
+// `entries` — [manzil, lastmod] ro'yxati
+export const sitemap = (entries) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.map(([path, lastmod]) => `  <url><loc>${SITE}${path}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const pages = { ...legalPages(), ...questionPages() };
+  const legalSet = legalPages();
+  const pages = { ...legalSet, ...questionPages(), ...examPages() };
   for (const [path, html] of Object.entries(pages)) {
     const file = resolve(`dist${path}.html`);
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, html);
   }
-  writeFileSync(resolve('dist/sitemap.xml'), sitemap(['/', ...Object.keys(pages)]));
+  writeFileSync(resolve('dist/404.html'), notFoundPage());
+  writeFileSync(resolve('dist/sitemap.xml'), sitemap(['/', ...Object.keys(pages)].map((path) => [path, path in legalSet ? LEGAL_LASTMOD : PAGES_LASTMOD])));
   console.log(`static: ${Object.keys(pages).length} sahifa va sitemap.xml dist/ ga yozildi`);
 }

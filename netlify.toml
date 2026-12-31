@@ -34,8 +34,89 @@
   to = "/404.html"
   status = 404
 
-# SPA: qolgan barcha yo'llar index.html'ga (funksiyalar redirect'lardan oldin tekshiriladi).
+# SPA: faqat ilova yo'llari app.html'ga (index.html nusxasi, noindex bilan: scripts/prerender.mjs). "/x/*" "/x" ga ham mos keladi.
+# Ro'yxat src/config/appRoutes.js bilan bir xil bo'lsin. Qolgan manzillarga Netlify o'zi dist/404.html ni 404 bilan beradi.
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
+  from = "/subjects/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/fanlar/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/pro/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/flashcards/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/tests/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/knowledge/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/tutor/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/profile/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/feedback/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/subscription/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/results/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/mistakes/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/leaderboard/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/login/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/analytics/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/lab/*"
+  to = "/app.html"
   status = 200

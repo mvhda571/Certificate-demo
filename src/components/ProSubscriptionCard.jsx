@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { AnimatePresence, motion } from 'framer-motion'
 import { toast } from 'sonner'
 import { FiAlertTriangle, FiAward, FiCheck, FiClock, FiCopy, FiCreditCard, FiGift, FiMessageSquare, FiSend, FiStar, FiUpload, FiX } from 'react-icons/fi'
 import { SOCIAL_LINKS } from '../config/social'
 import { useUserStore } from '../store/useUserStore'
+import { overlayMotion, panelMotion } from '../utils/modalMotion'
 import { compressReceipt, getAccess, premiumErrorText } from '../utils/premium'
 import { formatLocalizedDate, formatNumber } from '../utils/format'
 
@@ -134,7 +136,7 @@ export function SubscriptionPanel() {
       </ol>
     </div>
     <PaymentHelp className="card-panel p-5"/>
-    {openPlan && info && <CheckoutDialog info={info} plan={offer(openPlan)} onClose={() => setOpenPlan('')} onSubmitted={() => { setOpenPlan(''); setReloadKey(key => key + 1) }}/>}
+    <AnimatePresence>{openPlan && info && <CheckoutDialog info={info} plan={offer(openPlan)} onClose={() => setOpenPlan('')} onSubmitted={() => { setOpenPlan(''); setReloadKey(key => key + 1) }}/>}</AnimatePresence>
   </section>
 }
 
@@ -234,8 +236,8 @@ function CheckoutDialog({ info, plan, onClose, onSubmitted }) {
     }
   }
 
-  return <div className="fixed inset-0 z-[120] grid place-items-center overflow-y-auto bg-slate-950/60 p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
-    <form onSubmit={submit} className="w-full max-w-md rounded-3xl bg-white p-5 text-slate-950 shadow-2xl dark:bg-slate-900 dark:text-white sm:p-6">
+  return <motion.div {...overlayMotion} className="fixed inset-0 z-[120] grid place-items-center overflow-y-auto bg-slate-950/60 p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <motion.form {...panelMotion} onSubmit={submit} className="w-full max-w-md rounded-3xl bg-white p-5 text-slate-950 shadow-2xl dark:bg-slate-900 dark:text-white sm:p-6">
       <div className="flex items-start justify-between gap-3">
         <div><h3 id="checkout-title" className="text-lg font-black">{t('ui.checkout.title', { count: info.days, plan: t(`sub.${plan.id}`) })}</h3><p className="text-2xl font-black text-emerald-600">{t('sub.som', { price: formatNumber(plan.priceSom) })}</p></div>
         <button type="button" onClick={onClose} aria-label={t('ui.close')} className="icon-button"><FiX/></button>
@@ -268,6 +270,6 @@ function CheckoutDialog({ info, plan, onClose, onSubmitted }) {
 
       {error && <p role="alert" className="mt-3 text-sm text-red-600">{error}</p>}
       <button disabled={!receipt || !cardId || sending || preparing} className="btn-primary mt-4 w-full justify-center disabled:cursor-not-allowed disabled:opacity-50">{sending ? t('ui.sending') : <><FiCheck/> {t('ui.checkout.submit')}</>}</button>
-    </form>
-  </div>
+    </motion.form>
+  </motion.div>
 }

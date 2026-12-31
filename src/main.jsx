@@ -5,6 +5,7 @@ import App from './App.jsx'
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { SnowEffect } from './components/Snow'
 import { Toaster } from 'sonner'
+import { MotionConfig } from 'framer-motion'
 import { I18nextProvider } from 'react-i18next'
 import i18n, { languageReady } from './i18n'
 import { RealtimeProvider } from '@neon/realtime-react'
@@ -61,9 +62,10 @@ const rootOptions = {
 Promise.allSettled([telegramLogin, languageReady]).then(() => createRoot(document.getElementById('root'), rootOptions).render(
   <StrictMode>
     <I18nextProvider i18n={i18n}>
-      <ErrorBoundary>{realtimeClient
+      {/* Harakatni kamaytirishni so'raganlarda siljish o'chadi, faqat fade qoladi. */}
+      <MotionConfig reducedMotion="user"><ErrorBoundary>{realtimeClient
         ? <RealtimeProvider client={realtimeClient}><App /></RealtimeProvider>
-        : <App />}</ErrorBoundary>
+        : <App />}</ErrorBoundary></MotionConfig>
       <SnowEffect />
       <Toaster richColors closeButton expand position="top-right" duration={3800} />
     </I18nextProvider>

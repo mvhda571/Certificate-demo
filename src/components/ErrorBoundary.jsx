@@ -10,13 +10,10 @@ function PageError() {
   </div></div>
 }
 
-// Bitta bo'limdagi xato butun saytni oq ekranga aylantirmaydi. Boshqa sahifaga o'tilsa (resetKey) xato tozalanadi.
+// Bitta bo'limdagi xato butun saytni oq ekranga aylantirmaydi. Boshqa sahifaga o'tilsa App.jsx uni qaytadan ochadi.
 export class ErrorBoundary extends Component {
   state = { failed: false }
   static getDerivedStateFromError() { return { failed: true } }
-  componentDidUpdate(previous) {
-    if (this.state.failed && previous.resetKey !== this.props.resetKey) this.setState({ failed: false })
-  }
   render() {
     if (!this.state.failed) return this.props.children
     return this.props.fallback === undefined ? <PageError/> : this.props.fallback

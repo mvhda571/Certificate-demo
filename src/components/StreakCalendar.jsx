@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
+import { overlayMotion } from '../utils/modalMotion'
 import { FiChevronLeft, FiChevronRight, FiX } from 'react-icons/fi'
 import { FaFire, FaSnowflake } from 'react-icons/fa'
 import { useAwards } from '../store/useAwardsStore'
@@ -63,7 +64,7 @@ export function StreakCalendar({ onClose }) {
   }, [onClose])
 
   const arrow = 'grid h-11 w-11 place-items-center rounded-xl text-slate-600 hover:bg-slate-100 disabled:opacity-30 dark:text-slate-300 dark:hover:bg-slate-800'
-  return createPortal(<div onClick={onClose} className="fixed inset-0 z-[1200] grid place-items-end overflow-y-auto bg-slate-950/50 text-slate-950 backdrop-blur-sm dark:text-slate-100 sm:place-items-center sm:p-4">
+  return createPortal(<motion.div {...overlayMotion} onClick={onClose} className="fixed inset-0 z-[1200] grid place-items-end overflow-y-auto bg-slate-950/50 text-slate-950 backdrop-blur-sm dark:text-slate-100 sm:place-items-center sm:p-4">
     <motion.div initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} onClick={event => event.stopPropagation()} role="dialog" aria-modal="true" aria-labelledby="streak-cal-title" className="relative w-full overflow-hidden rounded-t-[28px] bg-white shadow-2xl dark:bg-slate-900 sm:max-w-md sm:rounded-[28px]">
       <div className="flex items-end justify-between gap-3 bg-gradient-to-br from-orange-600 to-orange-500 px-5 pt-5 text-white">
         <div className="pb-5"><h2 id="streak-cal-title" className="text-sm font-bold">{t('readingStreak')}</h2><p className="mt-1 flex items-center gap-2 text-4xl font-black"><FaFire aria-hidden="true" className="h-8 w-8"/>{t('days', { count: now.streak })}</p><p className="mt-2 text-sm font-semibold">{now.studiedToday ? t('streakDone') : t('streakCal.today', { goal: STREAK_GOAL, done: todayCorrect })}</p></div>
@@ -83,5 +84,5 @@ export function StreakCalendar({ onClose }) {
         <div className="mt-4 flex items-center gap-3 rounded-2xl bg-sky-50 p-3.5 dark:bg-sky-500/10"><span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full text-white ${ready ? 'bg-sky-500' : 'bg-slate-400 dark:bg-slate-600'}`}><FaSnowflake aria-hidden="true" className="h-5 w-5"/></span><p className="text-sm leading-5 text-slate-600 dark:text-slate-300"><b className="block text-slate-950 dark:text-white">{ready ? t('streakCal.ready') : t('streakCal.used', { date: formatLocalizedDate(readyOn, i18n.language) })}</b>{t('streakCal.rule', { count: FREEZE_EVERY_DAYS })}</p></div>
       </div>
     </motion.div>
-  </div>, document.body)
+  </motion.div>, document.body)
 }

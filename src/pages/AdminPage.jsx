@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { toast } from 'sonner'
+import { AnimatePresence, motion } from 'framer-motion'
 import { FiActivity, FiAlertCircle, FiCheckSquare, FiChevronDown, FiCreditCard, FiDollarSign, FiGrid, FiInbox, FiMessageSquare, FiRefreshCw, FiSearch, FiSend, FiTrash2, FiTrendingUp, FiUsers, FiZap } from 'react-icons/fi'
 import { Avatar } from '../components/Avatar'
 import { PaymentCardsPanel, PremiumRequestsPanel } from '../components/PremiumAdminPanels'
@@ -8,6 +9,7 @@ import { QuestionReviewPanel } from '../components/QuestionReviewPanel'
 import { MonitoringPanel } from '../components/MonitoringPanel'
 import { formatDateTime, formatNumber } from '../utils/format'
 import { premiumErrorText } from '../utils/premium'
+import { overlayMotion, panelMotion } from '../utils/modalMotion'
 
 const stageLabels = { grade9: '9-sinf', grade10: '10-sinf', grade11: '11-sinf', graduate: 'Abituriyent', student: 'Talaba', adult: 'Ishlaydi / boshqa' }
 const subjectLabels = { 'ona-tili-adabiyot': 'Ona tili va adabiyot', matematika: 'Matematika', tarix: 'Tarix', 'ingliz-tili': 'Ingliz tili', fizika: 'Fizika', kimyo: 'Kimyo', biologiya: 'Biologiya', huquq: 'Huquq', boshqa: 'Boshqa' }
@@ -282,8 +284,8 @@ function UserRow({ user, onChanged }) {
     }
   }
   return <article className="rounded-2xl border border-slate-200 dark:border-slate-700">
-    {confirming && <div className="fixed inset-0 z-[200] grid place-items-center bg-slate-950/50 p-4 backdrop-blur-sm" role="alertdialog" aria-modal="true" aria-labelledby={`delete-${user.id}`} onClick={() => setConfirming(false)}>
-      <div onClick={event => event.stopPropagation()} className="w-full max-w-sm rounded-[24px] bg-white p-6 text-center shadow-2xl dark:bg-slate-900">
+    <AnimatePresence>{confirming && <motion.div {...overlayMotion} className="fixed inset-0 z-[200] grid place-items-center bg-slate-950/50 p-4 backdrop-blur-sm" role="alertdialog" aria-modal="true" aria-labelledby={`delete-${user.id}`} onClick={() => setConfirming(false)}>
+      <motion.div {...panelMotion} onClick={event => event.stopPropagation()} className="w-full max-w-sm rounded-[24px] bg-white p-6 text-center shadow-2xl dark:bg-slate-900">
         <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-red-50 text-2xl text-red-600 dark:bg-red-500/10"><FiTrash2/></span>
         <h3 id={`delete-${user.id}`} className="mt-4 text-lg font-black">Rostdan ham o‘chirmoqchimisiz?</h3>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-300"><b>{name}</b> ({user.email}) akkaunti, natijalari va xabarlari butunlay o‘chiriladi. Buni qaytarib bo‘lmaydi.</p>
@@ -291,8 +293,8 @@ function UserRow({ user, onChanged }) {
           <button type="button" autoFocus onClick={() => setConfirming(false)} className="btn-secondary flex-1">Yo‘q</button>
           <button type="button" onClick={remove} className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700">Ha, o‘chirish</button>
         </div>
-      </div>
-    </div>}
+      </motion.div>
+    </motion.div>}</AnimatePresence>
     <div className="flex items-center">
     <button type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} className="flex min-w-0 flex-1 items-center gap-3 p-3 text-left sm:p-4">
       <Avatar name={name} src={user.photo_url} className="h-10 w-10 text-sm"/>

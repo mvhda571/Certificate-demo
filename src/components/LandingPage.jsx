@@ -12,6 +12,9 @@ import { LanguageSwitcher } from './LanguageSwitcher'
 import { LEGAL_LINKS } from '../config/legal'
 import { BOT_URL, SOCIAL_LINKS } from '../config/social'
 
+// Ochiq statik sahifalar (scripts/build-static.mjs): [manzil oxiri, fan nomi kaliti]
+const EXAM_PAGES = [['matematika', 'matematika'], ['ona-tili', 'ona-tili-adabiyot'], ['tarix', 'tarix'], ['fizika', 'fizika'], ['kimyo', 'kimyo'], ['biologiya', 'biologiya'], ['huquq', 'huquq']]
+
 // Fan rasmlari kod ichiga joylanadi: eski kesh yoki yo'q fayl sabab rasm siniq ko'rinmaydi.
 const SUBJECT_IMAGES = import.meta.glob('../assets/subjects/*.svg', { eager: true, query: '?inline', import: 'default' })
 
@@ -332,6 +335,7 @@ export function LandingPage({ onStart, onLogin, onDemo }) {
       </div>
       <div className={`${WRAP} mt-10 space-y-2 text-center text-xs text-white/50`}>
         <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2"><span>{t('landing.contact')}:</span>{SOCIAL_LINKS.map(({ id, url, handle }) => { const Icon = SOCIAL_ICONS[id]; return <a key={id} {...linkProps(url)} aria-label={`${t(`landing.social.${id}`)}: ${handle}`} className="inline-flex items-center gap-1.5 text-white/80 hover:underline"><Icon className="shrink-0"/>{t(`landing.social.${id}`)}</a> })}</p>
+        <nav aria-label={t('auth.heroEyebrow')} className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2"><a href="/milliy-sertifikat" className="font-semibold text-white hover:underline">{t('auth.heroEyebrow')}</a>{EXAM_PAGES.map(([slug, key]) => <a key={slug} href={`/milliy-sertifikat/${slug}`} className="text-white/80 hover:underline">{t(`auth.onboarding.subjects.${key}`)}</a>)}</nav>
         <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">{LEGAL_LINKS.map(([href, key]) => <a key={href} href={href} className="text-white/80 hover:underline">{t(`legal.${key}`)}</a>)}</p>
         <p>Certificate Academy · {t('landing.footer')} · © {YEAR}</p>
       </div>

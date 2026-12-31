@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { AnimatePresence } from 'framer-motion'
 import { HiLockClosed } from 'react-icons/hi'
 import { ProOffer } from './ProOffer'
 
@@ -17,6 +18,6 @@ export function LabCardLink({ quota, to, className, children }) {
   if (!quota || quota.open) return <Link data-topic to={to} className={className}>{children}</Link>
   return <>
     <button data-topic type="button" onClick={() => setOffer(true)} className={`${className} text-left`}>{children}</button>
-    {offer && <ProOffer reason="lab" onClose={() => setOffer(false)}/>}
+    <AnimatePresence>{offer && <ProOffer reason="lab" onClose={() => setOffer(false)}/>}</AnimatePresence>
   </>
 }

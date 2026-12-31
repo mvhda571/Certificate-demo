@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { toast } from 'sonner'
+import { AnimatePresence, motion } from 'framer-motion'
 import { FiCheck, FiCreditCard, FiEdit2, FiImage, FiPlus, FiTrash2, FiX } from 'react-icons/fi'
 import { premiumErrorText } from '../utils/premium'
+import { overlayMotion, panelMotion } from '../utils/modalMotion'
 import { formatDateTime, formatNumber } from '../utils/format'
 
 const formatDate = formatDateTime
@@ -95,16 +97,16 @@ export function PremiumRequestsPanel() {
       {loading && <p role="status" className="py-4 text-center text-sm text-slate-500">Yuklanmoqda...</p>}
       {!loading && requests.length === 0 && <p className="py-5 text-center text-sm text-slate-500">Bu holatda so‘rov yo‘q.</p>}
     </div>
-    {receipt && <div className="fixed inset-0 z-[120] grid place-items-center bg-slate-950/70 p-4" role="dialog" aria-modal="true" aria-label="To‘lov cheki" onClick={() => setReceipt(null)}>
-      <div className="max-h-full w-full max-w-lg overflow-auto rounded-3xl bg-white p-4 dark:bg-slate-900" onClick={event => event.stopPropagation()}>
+    <AnimatePresence>{receipt && <motion.div {...overlayMotion} className="fixed inset-0 z-[120] grid place-items-center bg-slate-950/70 p-4" role="dialog" aria-modal="true" aria-label="To‘lov cheki" onClick={() => setReceipt(null)}>
+      <motion.div {...panelMotion} className="max-h-full w-full max-w-lg overflow-auto rounded-3xl bg-white p-4 dark:bg-slate-900" onClick={event => event.stopPropagation()}>
         <div className="mb-3 flex items-center justify-between gap-3"><p className="text-sm font-bold">{receipt.user.email} · {PLAN_NAMES[receipt.plan] || 'Standart'} · {somFormatter.format(receipt.amountSom)} so‘m</p><button type="button" onClick={() => setReceipt(null)} aria-label="Yopish" className="icon-button"><FiX/></button></div>
         <img loading="lazy" src={`/api/admin/premium/receipt?id=${receipt.id}`} alt="O‘quvchi yuborgan to‘lov cheki" className="w-full rounded-xl border border-slate-200 dark:border-slate-700"/>
         {receipt.status === 'pending' && <div className="mt-3 grid grid-cols-2 gap-2">
           <button type="button" disabled={busyId === receipt.id} onClick={() => review(receipt, 'approve')} className="btn-primary justify-center disabled:opacity-60"><FiCheck/> Tasdiqlash</button>
           <button type="button" disabled={busyId === receipt.id} onClick={() => review(receipt, 'reject')} className="inline-flex items-center justify-center gap-2 rounded-xl border border-red-200 px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-60 dark:border-red-500/30"><FiX/> Rad etish</button>
         </div>}
-      </div>
-    </div>}
+      </motion.div>
+    </motion.div>}</AnimatePresence>
   </section>
 }
 

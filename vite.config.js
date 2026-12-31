@@ -14,6 +14,7 @@ import { handleAwardsRequest } from './server/platform/awards.mjs'
 import { handleFizLabRequest } from './server/platform/fizlab.mjs'
 import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
 import { SAME_AS } from './src/config/social.js'
+import { APP_ROOTS } from './src/config/appRoutes.js'
 
 // index.html'dagi JSON-LD sameAs havolalarini src/config/social.js dan to'ldiradi (havolalar bir joyda turadi)
 const jsonLdSameAs = () => ({
@@ -191,9 +192,9 @@ export default defineConfig(({ mode }) => {
           // index.html + JS/CSS/shrift fayllari oldindan keshlanadi; darslar esa birinchi ochilganda (pastda).
           globPatterns: ['**/*.{js,css,html,woff,woff2,ttf}'],
           navigateFallback: '/index.html',
-          // PDF va boshqa fayllar (nuqtali yo'llar) index.html bilan almashtirilmasin: telefonda PDF ochish/yuklash buzilardi.
-          // Huquqiy va namuna savol sahifalari oddiy HTML (scripts/build-static.mjs), ilova ularni almashtirmasin.
-          navigateFallbackDenylist: [/^\/api\//, /^\/(privacy|terms|oferta|savollar)(\/|$)/, /\/[^/?]+\.[^/?]+$/],
+          // Faqat bosh sahifa va ilova yo'llari keshdagi index.html bilan ochiladi. Statik sahifalar (scripts/build-static.mjs),
+          // PDF va mavjud bo'lmagan manzillar serverdan so'raladi (404 ham o'sha yerdan keladi).
+          navigateFallbackAllowlist: [new RegExp(`^/((${APP_ROOTS.join('|')})(/|\\?|$)|\\?|$)`)],
           runtimeCaching: [
             {
               // Bir marta ochilgan darslar offline ham ishlaydi; internet bor bo'lsa har doim serverdan (obuna tekshiriladi).

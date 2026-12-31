@@ -1,10 +1,11 @@
-import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigationType, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { trackPage } from './utils/monitoring'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './components/Sidebar'
 import { PageHeader } from './components/PageHeader'
+import { PageScroll } from './components/PageScroll'
 import { HomePage } from './pages/HomePage'
 import { setLanguage as loadLanguage } from './i18n'
 import { useThemeStore } from './store/themeStore'
@@ -73,17 +74,11 @@ function PageFallback() {
   return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">{t('ui.loading')}</div>
 }
 
-function PageBoundary({ children }) {
-  const { pathname } = useLocation()
-  return <ErrorBoundary resetKey={pathname}>{children}</ErrorBoundary>
-}
-
 // Sinov yoki obuna muddati tugagan o'quvchiga faqat profil, natijalar, obuna (to'lov), adminga yozish va Pro darsliklarning
 // 1-mavzulari (qolganini server yopadi) ochiq qoladi; qolgan har qanday bo'limda tariflar va to'lov chiqadi.
 const OPEN_WITHOUT_ACCESS = ['/pro', '/profile', '/results', '/subscription', '/feedback', '/analytics']
 
-function AccessGuard({ children }) {
-  const location = useLocation()
+function AccessGuard({ location, children }) {
   const profile = useUserStore((state) => state.profile)
   const access = getAccess(profile)
   if (!access.active && !OPEN_WITHOUT_ACCESS.some((path) => location.pathname.startsWith(path))) return <SubscriptionPage locked/>
@@ -110,12 +105,88 @@ function PageViews() {
   return null
 }
 
-// Yangi sahifa doim tepadan ochiladi. «Orqaga» bosilganda (POP) brauzer eski joyini o'zi tiklaydi.
-function ScrollToTop() {
-  const { pathname } = useLocation()
+// Sahifa almashishi: eskisi so'nadi (80 ms), yangisi chiqadi (120 ms). Kalit faqat yo'l: ?dars=1 kabi o'zgarish sahifani qayta yuklamaydi.
+// So'nayotgan sahifa o'zining eski manzilini ko'rib turishi uchun `location` ochiq beriladi. `still` — test to'liq ekranda.
+function Pages({ isAdmin, still }) {
+  const location = useLocation()
   const navigation = useNavigationType()
-  useLayoutEffect(() => { if (navigation !== 'POP') window.scrollTo({ top: 0, behavior: 'instant' }) }, [pathname, navigation])
-  return null
+  return (
+    <AnimatePresence mode="wait">
+      <motion.div
+        key={location.pathname}
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, transition: { duration: still ? 0 : 0.08 } }}
+        transition={{ duration: still ? 0 : 0.12, ease: 'easeOut' }}
+      >
+        <PageScroll location={location} navigation={navigation} />
+        <ErrorBoundary><Suspense fallback={<PageFallback />}>{isAdmin ? <Routes location={location}>
+          {/* Admin o'quvchi bo'limlarini ko'rmaydi: qolgan har qanday manzil panelga qaytaradi. */}
+          <Route path="/admin" element={<AdminPage />} />
+          <Route path="/profile" element={<ProfilePage />} />
+          <Route path="*" element={<Navigate to="/admin" replace />} />
+        </Routes> : <AccessGuard location={location}><Routes location={location}>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/subjects" element={<SubjectsPage />} />
+          <Route path="/fanlar" element={<SubjectsPage />} />
+          <Route path="/subjects/tarix" element={<HistoryGradesPage />} />
+          <Route path="/subjects/tarix/grade/:gradeId" element={<HistoryGradePage />} />
+          <Route path="/subjects/tarix/grade/:gradeId/:track" element={<HistoryGradePage />} />
+          <Route path="/subjects/fizika" element={<PhysicsGradesPage />} />
+          <Route path="/subjects/fizika/grade/:gradeId" element={<PhysicsGradePage />} />
+          <Route path="/subjects/biologiya" element={<BiologyGradesPage />} />
+          <Route path="/subjects/biologiya/grade/:gradeId" element={<BiologyGradePage />} />
+          <Route path="/subjects/fizika/laboratoriya" element={<PhysicsLabListPage />} />
+          <Route path="/subjects/fizika/laboratoriya/:topicId" element={<PhysicsLabPage />} />
+          <Route path="/subjects/biologiya/laboratoriya" element={<BiologyLabListPage />} />
+          <Route path="/subjects/biologiya/laboratoriya/:topicId" element={<BiologyLabPage />} />
+          <Route path="/subjects/ona-tili-adabiyot" element={<LanguageLiteratureGradesPage />} />
+          <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId" element={<LanguageLiteratureGradePage />} />
+          <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId/:section" element={<LanguageLiteratureGradePage />} />
+          <Route path="/subjects/ona-tili" element={<Navigate to="/subjects/ona-tili-adabiyot" replace />} />
+          <Route path="/subjects/ona-tili/grade/:gradeId" element={<OldGradeRedirect section="ona-tili" />} />
+          <Route path="/subjects/adabiyot" element={<Navigate to="/subjects/ona-tili-adabiyot" replace />} />
+          <Route path="/subjects/adabiyot/grade/:gradeId" element={<OldGradeRedirect section="adabiyot" />} />
+          <Route path="/subjects/matematika/grades" element={<MathGradesPage />} />
+          <Route path="/subjects/matematika/grade/:gradeId" element={<MathTrackPage />} />
+          <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
+          <Route path="/subjects/huquq" element={<LawGradesPage />} />
+          <Route path="/subjects/huquq/grade/:gradeId" element={<LawGradePage />} />
+          <Route path="/subjects/kimyo" element={<ChemistryGradesPage />} />
+          <Route path="/subjects/kimyo/grade/:gradeId" element={<ChemistryGradePage />} />
+          <Route path="/subjects/kimyo/laboratoriya" element={<ChemistryLabListPage />} />
+          <Route path="/subjects/kimyo/laboratoriya/:expId" element={<ChemistryLabPage />} />
+          <Route path="/lab" element={<Navigate to="/subjects/kimyo/laboratoriya" replace />} />
+          <Route path="/subjects/:subjectId" element={<LessonPage />} />
+          <Route path="/subjects/:subjectId/mock" element={<MockTestPage />} />
+          <Route path="/pro" element={<ProSubjectsPage />} />
+          <Route path="/pro/huquq" element={<ProLawPage />} />
+          <Route path="/pro/huquq/:direction" element={<ProLawPage />} />
+          <Route path="/pro/:fan" element={<ProSubjectPage />} />
+          <Route path="/pro/:fan/mashq" element={<ProPracticePage />} />
+          <Route path="/pro/:fan/mashq/:topicId" element={<ProPracticePage />} />
+          <Route path="/pro/:fan/:kind" element={<ProCoursePage />} />
+          <Route path="/flashcards" element={<FlashcardsPage />} />
+          <Route path="/tests" element={<MockTestPage />} />
+          <Route path="/tests/mock" element={<MockTestPage />} />
+          <Route path="/tests/:id" element={<TestDetailPage />} />
+          <Route path="/knowledge" element={<Navigate to="/results" replace />} />
+          <Route path="/tutor" element={<TutorPage />} />
+          <Route path="/profile" element={<ProfilePage />} />
+          <Route path="/feedback" element={<FeedbackPage />} />
+          <Route path="/subscription" element={<SubscriptionPage />} />
+          <Route path="/admin" element={<Navigate to="/" replace />} />
+          <Route path="/results" element={<ResultsPage />} />
+          <Route path="/mistakes" element={<MistakesPage />} />
+          <Route path="/mistakes/drill" element={<WeakTopicsDrillPage />} />
+          <Route path="/leaderboard" element={<LeaderboardPage />} />
+          <Route path="/login" element={<HomePage />} />
+          <Route path="/analytics" element={<ProfilePage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Routes></AccessGuard>}</Suspense></ErrorBoundary>
+      </motion.div>
+    </AnimatePresence>
+  )
 }
 
 function App() {
@@ -179,7 +250,6 @@ function App() {
   return (
     <BrowserRouter>
       <PageViews />
-      <ScrollToTop />
       <div data-snow-root className="winter-bg relative min-h-screen bg-[#F8FAFC] text-slate-950 transition-colors dark:bg-slate-950 dark:text-slate-100">
         <div className={`mx-auto flex min-h-screen max-w-[1600px] ${examFullscreen ? 'p-0' : 'p-3 sm:p-5 lg:gap-6 lg:p-8'}`}>
           {!examFullscreen && <Sidebar />}
@@ -188,78 +258,7 @@ function App() {
           <main className={`min-w-0 flex-1 ${examFullscreen ? '' : 'pb-[calc(5rem+env(safe-area-inset-bottom))] lg:pb-0'}`}>
             {!examFullscreen && <PageHeader />}
 
-            <AnimatePresence mode="wait">
-              <motion.div
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.25 }}
-              >
-                <PageBoundary><Suspense fallback={<PageFallback />}>{userRole === 'admin' ? <Routes>
-                  {/* Admin o'quvchi bo'limlarini ko'rmaydi: qolgan har qanday manzil panelga qaytaradi. */}
-                  <Route path="/admin" element={<AdminPage />} />
-                  <Route path="/profile" element={<ProfilePage />} />
-                  <Route path="*" element={<Navigate to="/admin" replace />} />
-                </Routes> : <AccessGuard><Routes>
-                  <Route path="/" element={<HomePage />} />
-                  <Route path="/subjects" element={<SubjectsPage />} />
-                  <Route path="/fanlar" element={<SubjectsPage />} />
-                  <Route path="/subjects/tarix" element={<HistoryGradesPage />} />
-                  <Route path="/subjects/tarix/grade/:gradeId" element={<HistoryGradePage />} />
-                  <Route path="/subjects/tarix/grade/:gradeId/:track" element={<HistoryGradePage />} />
-                  <Route path="/subjects/fizika" element={<PhysicsGradesPage />} />
-                  <Route path="/subjects/fizika/grade/:gradeId" element={<PhysicsGradePage />} />
-                  <Route path="/subjects/biologiya" element={<BiologyGradesPage />} />
-                  <Route path="/subjects/biologiya/grade/:gradeId" element={<BiologyGradePage />} />
-                  <Route path="/subjects/fizika/laboratoriya" element={<PhysicsLabListPage />} />
-                  <Route path="/subjects/fizika/laboratoriya/:topicId" element={<PhysicsLabPage />} />
-                  <Route path="/subjects/biologiya/laboratoriya" element={<BiologyLabListPage />} />
-                  <Route path="/subjects/biologiya/laboratoriya/:topicId" element={<BiologyLabPage />} />
-                  <Route path="/subjects/ona-tili-adabiyot" element={<LanguageLiteratureGradesPage />} />
-                  <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId" element={<LanguageLiteratureGradePage />} />
-                  <Route path="/subjects/ona-tili-adabiyot/grade/:gradeId/:section" element={<LanguageLiteratureGradePage />} />
-                  <Route path="/subjects/ona-tili" element={<Navigate to="/subjects/ona-tili-adabiyot" replace />} />
-                  <Route path="/subjects/ona-tili/grade/:gradeId" element={<OldGradeRedirect section="ona-tili" />} />
-                  <Route path="/subjects/adabiyot" element={<Navigate to="/subjects/ona-tili-adabiyot" replace />} />
-                  <Route path="/subjects/adabiyot/grade/:gradeId" element={<OldGradeRedirect section="adabiyot" />} />
-                  <Route path="/subjects/matematika/grades" element={<MathGradesPage />} />
-                  <Route path="/subjects/matematika/grade/:gradeId" element={<MathTrackPage />} />
-                  <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
-                  <Route path="/subjects/huquq" element={<LawGradesPage />} />
-                  <Route path="/subjects/huquq/grade/:gradeId" element={<LawGradePage />} />
-                  <Route path="/subjects/kimyo" element={<ChemistryGradesPage />} />
-                  <Route path="/subjects/kimyo/grade/:gradeId" element={<ChemistryGradePage />} />
-                  <Route path="/subjects/kimyo/laboratoriya" element={<ChemistryLabListPage />} />
-                  <Route path="/subjects/kimyo/laboratoriya/:expId" element={<ChemistryLabPage />} />
-                  <Route path="/lab" element={<Navigate to="/subjects/kimyo/laboratoriya" replace />} />
-                  <Route path="/subjects/:subjectId" element={<LessonPage />} />
-                  <Route path="/subjects/:subjectId/mock" element={<MockTestPage />} />
-                  <Route path="/pro" element={<ProSubjectsPage />} />
-                  <Route path="/pro/huquq" element={<ProLawPage />} />
-                  <Route path="/pro/huquq/:direction" element={<ProLawPage />} />
-                  <Route path="/pro/:fan" element={<ProSubjectPage />} />
-                  <Route path="/pro/:fan/mashq" element={<ProPracticePage />} />
-                  <Route path="/pro/:fan/mashq/:topicId" element={<ProPracticePage />} />
-                  <Route path="/pro/:fan/:kind" element={<ProCoursePage />} />
-                  <Route path="/flashcards" element={<FlashcardsPage />} />
-                  <Route path="/tests" element={<MockTestPage />} />
-                  <Route path="/tests/mock" element={<MockTestPage />} />
-                  <Route path="/tests/:id" element={<TestDetailPage />} />
-                  <Route path="/knowledge" element={<Navigate to="/results" replace />} />
-                  <Route path="/tutor" element={<TutorPage />} />
-                  <Route path="/profile" element={<ProfilePage />} />
-                  <Route path="/feedback" element={<FeedbackPage />} />
-                  <Route path="/subscription" element={<SubscriptionPage />} />
-                  <Route path="/admin" element={<Navigate to="/" replace />} />
-                  <Route path="/results" element={<ResultsPage />} />
-                  <Route path="/mistakes" element={<MistakesPage />} />
-                  <Route path="/mistakes/drill" element={<WeakTopicsDrillPage />} />
-                  <Route path="/leaderboard" element={<LeaderboardPage />} />
-                  <Route path="/login" element={<HomePage />} />
-                  <Route path="/analytics" element={<ProfilePage />} />
-                  <Route path="*" element={<NotFoundPage />} />
-                </Routes></AccessGuard>}</Suspense></PageBoundary>
-              </motion.div>
-            </AnimatePresence>
+            <Pages isAdmin={userRole === 'admin'} still={examFullscreen} />
             <ProfileRealtimeSync />
             {userRole !== 'admin' && <ErrorBoundary fallback={null}><Suspense fallback={null}><AwardCelebration /></Suspense></ErrorBoundary>}
             <ErrorBoundary fallback={null}><Suspense fallback={null}><SubjectMilestones /></Suspense></ErrorBoundary>
