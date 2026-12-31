@@ -20,7 +20,7 @@ const tabClass = active => `flex flex-col items-center justify-center gap-1 text
 
 function TabContent({ Icon, label, active, badge }) {
   return <motion.span whileTap={{ scale: .88 }} className="flex flex-col items-center gap-1">
-    <span className={`relative grid h-8 w-12 place-items-center rounded-full transition ${active ? 'bg-emerald-50 dark:bg-emerald-500/15' : ''}`}><Icon className="h-5 w-5"/>{badge > 0 && <span className="absolute right-1.5 top-0.5 h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-900"/>}</span>
+    <span className="relative grid h-8 w-12 place-items-center">{active && <motion.span layoutId="bottom-nav-active" transition={{ type: 'spring', stiffness: 420, damping: 36 }} className="absolute inset-0 rounded-full bg-emerald-50 dark:bg-emerald-500/15"/>}<Icon className="relative h-5 w-5"/>{badge > 0 && <span className="absolute right-1.5 top-0.5 h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-900"/>}</span>
     <span className="max-w-full truncate px-1">{label}</span>
   </motion.span>
 }
@@ -47,7 +47,8 @@ export function BottomNav() {
   }, [moreOpen])
 
   return <div className="lg:hidden">
-    <nav aria-label={t('bottomNav.label')} className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200/70 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-lg dark:border-slate-800 dark:bg-slate-900/95">
+    {/* layoutRoot: panel ekranga yopishgan, sahifa tepaga qaytganda belgi vertikal sakramasin. */}
+    <motion.nav layoutRoot aria-label={t('bottomNav.label')} className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200/70 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-lg dark:border-slate-800 dark:bg-slate-900/95">
       <div className={`mx-auto grid h-16 max-w-xl ${isAdmin ? 'grid-cols-2' : 'grid-cols-5'}`}>
         {visiblePrimaryTabs.map(([label, to, Icon]) => <NavLink key={to} to={to} end={to === '/'} className={({ isActive }) => tabClass(isActive)}>
           {({ isActive }) => <TabContent Icon={Icon} label={t(isAdmin ? label : `bottomNav.${PRIMARY[to]}`)} active={isActive}/>}
@@ -56,7 +57,7 @@ export function BottomNav() {
           <TabContent Icon={FiMoreHorizontal} label={t('bottomNav.more')} active={moreOpen || isMorePath(pathname)} badge={dueCount}/>
         </button>}
       </div>
-    </nav>
+    </motion.nav>
 
     <AnimatePresence>{!isAdmin && moreOpen && <>
       <motion.div key="backdrop" onClick={close} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-[1100] bg-slate-950/50 backdrop-blur-[2px]"/>

@@ -82,6 +82,17 @@ select {
 .subject-float { animation: subject-float 6s ease-in-out infinite }
 @media (prefers-reduced-motion: reduce) { .subject-float { animation: none } }
 
+/* Umumiy tugma va kartalar: kursor ustida yengil ko'tariladi, bosilganda kichrayadi. Harakatsiz panellar (div.card-panel) qimirlamaydi. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(.btn-primary, .btn-secondary, .btn-review, .icon-button, a.card-panel, button.card-panel):not(:disabled) { transition-property: color, background-color, border-color, box-shadow, opacity, transform; }
+  @media (hover: hover) {
+    :is(.btn-primary, .btn-secondary, .btn-review, .icon-button):not(:disabled):hover { transform: translateY(-1px); }
+    :is(a.card-panel, button.card-panel):not(:disabled):hover { transform: translateY(-4px); }
+  }
+  :is(.btn-primary, .btn-secondary, .btn-review, .icon-button, a.card-panel, button.card-panel):not(:disabled):active { transform: scale(.97); }
+}
+@media (prefers-reduced-motion: reduce) { :is(a, button).card-panel:hover { transform: none; } }
+
 /* Prerender qilingan landing (scripts/prerender.mjs): animatsiya boshlang'ich holati (opacity:0) matnni yashirmasin;
    sessiyasi bor foydalanuvchiga React yuklanguncha ko'rsatilmaydi. */
 [data-prerender] [style*="opacity:0"] { opacity: 1 !important; transform: none !important; }

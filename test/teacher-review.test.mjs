@@ -8,7 +8,7 @@ import { parseUserStateBody, writeUserState } from '../server/platform/userState
 import { verifiedExamFacts } from '../server/tutor/prompt.mjs';
 import { MOCK_FORMATS } from '../server/content/examFormats.mjs';
 import { gradeSession } from '../server/platform/testSessions.mjs';
-import { legalPages, questionPages, sitemap } from '../scripts/build-static.mjs';
+import { examPages, legalPages, questionPages, sitemap } from '../scripts/build-static.mjs';
 import { CASES } from '../scripts/tutor-eval.mjs';
 
 test('prognoz fanlarni aralashtirmaydi va faqat mock imtihonlardan hisoblanadi', () => {
@@ -67,11 +67,11 @@ test('tutor: daraja chegaralari bor, ichki belgi ko\'rinmaydi', () => {
 });
 
 test('ochiq sahifalar: har birining nomi alohida, Pro matn yo\'q', () => {
-  const pages = { ...legalPages(), ...questionPages() };
+  const pages = { ...legalPages(), ...questionPages(), ...examPages() };
   const titles = Object.values(pages).map((html) => html.match(/<title>(.*?)<\/title>/)[1]);
   assert.equal(new Set(titles).size, titles.length);
   for (const path of ['/privacy', '/terms', '/oferta', '/savollar', '/savollar/matematika']) assert.ok(pages[path], path);
   assert.ok(!Object.keys(pages).some((path) => path.includes('pro-')));
-  for (const [path, html] of Object.entries(pages)) assert.doesNotMatch(html, /undefined|NaN|katex-error|<script/, path);
-  assert.match(sitemap(Object.keys(pages)), /savollar\/matematika/);
+  for (const [path, html] of Object.entries(pages)) assert.doesNotMatch(html.replace(/<script type="application\/ld\+json">.*?<\/script>/, ''), /undefined|NaN|katex-error|<script/, path);
+  assert.match(sitemap(Object.keys(pages).map((path) => [path, '2026-12-31'])), /savollar\/matematika/);
 });

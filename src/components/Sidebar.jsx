@@ -1,7 +1,7 @@
 import { useCallback, useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'framer-motion'
 import { getStreakWeek, STREAK_GOAL } from '../utils/streak'
 import { BrandLogo } from './BrandLogo'
 import { FaSnowflake } from 'react-icons/fa'
@@ -75,7 +75,7 @@ export function StreakCard({ className = '', compact = false }) {
         </div>
       })}
     </div>
-  </motion.div>{calendar && <StreakCalendar onClose={closeCalendar}/>}</>
+  </motion.div><AnimatePresence>{calendar && <StreakCalendar onClose={closeCalendar}/>}</AnimatePresence></>
 }
 
 // Faqat desktop (lg+) uchun; telefonda uning vazifasini BottomNav bajaradi.

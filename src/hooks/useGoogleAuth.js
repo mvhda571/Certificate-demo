@@ -54,11 +54,11 @@ function loadGoogleIdentityServices() {
   return googleScriptPromise
 }
 
-export function useGoogleAuth({ onSignedIn } = {}) {
+export function useGoogleAuth({ onSignedIn, onStart, onFail } = {}) {
   const buttonRef = useRef(null)
   // Onboarding o'tmagan foydalanuvchi to'g'ridan-to'g'ri ilovaga kirib ketmasligi uchun natija AuthGate'ga qaytariladi.
-  const onSignedInRef = useRef(onSignedIn)
-  useEffect(() => { onSignedInRef.current = onSignedIn }, [onSignedIn])
+  const handlers = useRef({})
+  useEffect(() => { handlers.current = { onSignedIn, onStart, onFail } }, [onSignedIn, onStart, onFail])
   const setAuthenticatedUser = useUserStore(state => state.setAuthenticatedUser)
   const [error, setError] = useState('')
   const [retryCount, setRetryCount] = useState(0)
@@ -72,6 +72,8 @@ export function useGoogleAuth({ onSignedIn } = {}) {
     let cancelled = false
 
     activeCredentialHandler = async ({ credential }) => {
+      setError('')
+      handlers.current.onStart?.()
       try {
         const response = await fetch('/api/auth/google', {
           method: 'POST',
@@ -81,10 +83,11 @@ export function useGoogleAuth({ onSignedIn } = {}) {
         })
         const result = await response.json().catch(() => ({}))
         if (!response.ok || !result.user) throw new Error(result.error || 'Google sign-in failed')
-        if (onSignedInRef.current) onSignedInRef.current(result.user, credential)
+        if (handlers.current.onSignedIn) await handlers.current.onSignedIn(result.user, credential)
         else setAuthenticatedUser(result.user, credential)
         toast.success(i18n.t('ui.toast.googleOk'))
       } catch {
+        await handlers.current.onFail?.()
         setError(i18n.t('ui.toast.googleFail'))
       }
     }

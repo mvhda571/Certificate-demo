@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useTranslation } from 'react-i18next'
+import { AnimatePresence, motion } from 'framer-motion'
 import { FiCheck, FiPlus } from 'react-icons/fi'
+import { overlayMotion } from '../../utils/modalMotion'
 import { TUTOR_SUBJECTS } from '../../utils/tutorSubjects'
 
 function useIsDesktop() {
@@ -147,14 +149,14 @@ export function ComposerOptions({ subject, webSearch, onSubjectChange, onWebSear
         </div>
       )}
 
-      {open && !isDesktop && createPortal(
-        <div className="fixed inset-0 z-[1100] flex flex-col justify-end">
+      {!isDesktop && createPortal(
+        <AnimatePresence>{open && <motion.div {...overlayMotion} className="fixed inset-0 z-[1100] flex flex-col justify-end">
           <div className="absolute inset-0 bg-slate-950/40 backdrop-blur-[2px]" aria-hidden="true" />
-          <div className="relative max-h-[85dvh] overflow-y-auto rounded-t-3xl border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] shadow-2xl dark:border-slate-700 dark:bg-slate-900">
+          <motion.div initial={{ y: 40 }} animate={{ y: 0 }} transition={{ duration: 0.2, ease: 'easeOut' }} className="relative max-h-[85dvh] overflow-y-auto rounded-t-3xl border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] shadow-2xl dark:border-slate-700 dark:bg-slate-900">
             <div className="mx-auto mt-2 h-1.5 w-10 rounded-full bg-slate-300 dark:bg-slate-600" aria-hidden="true" />
             {menu}
-          </div>
-        </div>,
+          </motion.div>
+        </motion.div>}</AnimatePresence>,
         document.body,
       )}
     </div>
