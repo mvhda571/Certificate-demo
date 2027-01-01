@@ -1,6 +1,10 @@
 Yangi sessiya boshlanganda birinchi javobingda shu bo'limga qarab qayerda qolganimizni 3-4 qatorda eslat va keyingi qadamni taklif qil. Har bir vazifa oxirida bu bo'limni yangila.
 
-## Joriy holat (2026-12-31)
+## Joriy holat (2027-01-01)
+
+**2027-01-01 (Ingliz tili fani, main'da, saytga hali chiqmagan):** CEFR kitobi A1–C1, 68 unit: `/subjects/ingliz-tili` → `/:level/:unit?bolim=` (`EnglishPage.jsx`; bo'limlar oddiy DOM'da `src/english/book.js`, uslub `.en` ichida). (1) Matn `server/content/english/<daraja>.json`, mavzu nomlari `src/data/english/manifest.json`, audio/rasm `public/english/` (85 MB). `b1-1` Pre-intermediate, `b1-2` Intermediate. (2) Huquq: A1 hamma kirgan o'quvchiga (muddati tugaganga ham), A2–C1 da 1-unit, hammasi Pro'da (`canOpenEnglishUnit`, `planLimits.js`). (3) API `server/platform/english.mjs`: `GET /api/english/unit`, `POST /test` (javob brauzerga oldindan bormaydi; har 5 ta to'g'ri javobga bir marta 50 XP), `POST /writing` (Groq, kuniga 5 ta, `ENGLISH_WRITING_DAILY_LIMIT`). Progress `useEnglishStore`, server kaliti `english`; migratsiya kerak emas. (4) B1 dan boshlab kitob faqat inglizcha. (5) Surat qo'shish: `public/english/photo/<daraja>-<unit>.webp` + `src/data/english/photos.json` da izoh; hozir 8 unitda bor, manba faqat erkin litsenziya (Pexels, CC0), Pinterest emas. Tekshirilgan: testlar, lint, build, Chrome 390/1280 px da 68 unitning hamma bo'limi (API soxta). Sinalmagan: haqiqiy Groq javobi, production baza, haqiqiy telefon, ingliz tili o'qituvchisi ko'rigi. KEYINGI QADAM: egasi deploy qiladi, qolgan 60 unitga surat.
+
+### Oldingi (2026-12-31)
 
 **2026-12-31 (Google Search Console; main'da, saytga hali chiqmagan):** tasdiqlash fayli `public/googleb963b113b22ad7ad.html`: nomi va ichi o'zgartirilmaydi, o'chirilmaydi, sitemap'ga qo'shilmaydi. KEYINGI QADAM: egasi Publish qiladi, keyin Search Console'da «Verify» bosadi.
 

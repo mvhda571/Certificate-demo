@@ -5,7 +5,7 @@ import { HiArrowLeft, HiArrowRight, HiCheck, HiLockClosed } from 'react-icons/hi
 import { ProLock } from '../components/ProLock'
 import { canOpenEnglishUnit, ENGLISH_FREE_LEVEL } from '../config/planLimits'
 import { mountSection } from '../english/book'
-import { ENGLISH_PATH, ENGLISH_PASS, LEVELS, SECTIONS, unitProgress, unitsOf, unitUrl } from '../english/levels'
+import { ENGLISH_PATH, ENGLISH_PASS, LEVELS, photoOf, SECTIONS, unitProgress, unitsOf, unitUrl } from '../english/levels'
 import { unitKey, useEnglishStore } from '../store/useEnglishStore'
 import { useUserStore } from '../store/useUserStore'
 import { fetchJson } from '../utils/fetchJson'
@@ -78,7 +78,7 @@ function UnitSection({ level, unit, section, map, onNext }) {
   useEffect(() => {
     const key = unitKey(level, unit.n)
     return mountSection(host.current, {
-      level, unit: structuredClone(unit), section, map, nextUnit: onNext,
+      level, unit: structuredClone(unit), section, map, nextUnit: onNext, photo: photoOf(level, unit.n),
       state: structuredClone(readUnit(key)),
       save: state => patchUnit(key, () => structuredClone(state)),
       gradeTest: answers => postJson('/api/english/test', { level, unit: unit.n, answers }).then(result => { if (result.xpAwarded) applyReward(result); return result }),

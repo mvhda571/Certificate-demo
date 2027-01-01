@@ -1,9 +1,12 @@
 import manifest from '../data/english/manifest.json'
+import photos from '../data/english/photos.json'
 
 export const ENGLISH_PATH = '/subjects/ingliz-tili'
 export const ENGLISH_PASS = 70
 export const SECTIONS = ['words', 'grammar', 'speaking', 'writing', 'reading', 'listening', 'test']
 export const LEVELS = Object.keys(manifest)
+// Matn ustidagi surat: public/english/photo/<daraja>-<unit>.webp va izohi photos.json da. Yangi surat shu ikki joyga qo'shiladi.
+export const photoOf = (level, unit) => photos[`${level}-${unit}`] || ''
 export const unitsOf = level => manifest[level] || []
 // A1–A2 o'zbekcha tushuntirilgan, B1 dan boshlab kitob faqat inglizcha.
 export const isEnglishOnly = level => level !== 'a1' && level !== 'a2'

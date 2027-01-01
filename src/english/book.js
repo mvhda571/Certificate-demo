@@ -4,9 +4,9 @@ import { ENGLISH_PASS as PASS, isEnglishOnly } from './levels'
 
 /**
  * mountSection(root, { level, unit, section, state, save, gradeTest, checkWriting, nextUnit, map }) → tozalash funksiyasi.
- * state — shu unit progressi (o'zgartiriladigan nusxa), save(state) — saqlash; gradeTest(javoblar) → { key, xpAwarded }; map — faqat A1 1-unit.
+ * state — shu unit progressi (o'zgartiriladigan nusxa), save(state) — saqlash; gradeTest(javoblar) → { key, xpAwarded }; map — faqat A1 1-unit; photo — matn ustidagi surat izohi (src/data/english/photos.json).
  */
-export function mountSection(root, { level: L, unit: u, section, state: st, save: store, gradeTest, checkWriting, nextUnit, map }) {
+export function mountSection(root, { level: L, unit: u, section, state: st, save: store, gradeTest, checkWriting, nextUnit, map, photo }) {
   const $ = (s, r = root) => r.querySelector(s),
     $$ = (s, r = root) => [...r.querySelectorAll(s)]
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
@@ -503,7 +503,7 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
     ]
   }
   V.reading = u => [
-    `<section><h2>${esc(u.read.title)}</h2><p>${T('Avval matnni bir marta to‘liq o‘qing, keyin savollarga javob bering.', 'Read the whole text once. Then answer the questions.')}</p><div style="font-size:18.5px">${u.read.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>${ex(T('Savollar', 'Questions'), [], u.read.qs, `r${u.n}`, { onDone: () => mark(u.n, 'reading') })}</section>`,
+    `<section>${photo ? `<figure class="shot"><img src="/english/photo/${L}-${u.n}.webp" alt="${esc(photo)}" width="1200" height="675"><figcaption>${esc(photo)}</figcaption></figure>` : ''}<h2>${esc(u.read.title)}</h2><p>${T('Avval matnni bir marta to‘liq o‘qing, keyin savollarga javob bering.', 'Read the whole text once. Then answer the questions.')}</p><div style="font-size:18.5px">${u.read.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>${ex(T('Savollar', 'Questions'), [], u.read.qs, `r${u.n}`, { onDone: () => mark(u.n, 'reading') })}</section>`,
   ]
   V.listening = u => [
     u.listen

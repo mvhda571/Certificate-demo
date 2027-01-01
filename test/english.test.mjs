@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import test from 'node:test';
 import manifest from '../src/data/english/manifest.json' with { type: 'json' };
+import photos from '../src/data/english/photos.json' with { type: 'json' };
 import { mergeEnglish } from '../src/utils/mergeState.js';
 import { ENGLISH_LEVELS, gradeTest, handleEnglishRequest, writingPrompt } from '../server/platform/english.mjs';
 import { sessionCookieName } from '../server/platform/session.mjs';
@@ -24,6 +25,7 @@ test('ingliz tili: 68 unit, manifest matnga mos, ovoz va rasm fayllari bor', () 
     const words = unit.vocab.flatMap((group) => group.w);
     assert.deepEqual(manifest[level][unit.n - 1], { n: unit.n, title: unit.title, sub: unit.sub, words: words.length }, id);
     assert.equal(unit.times.length, words.length, `${id}: so'z vaqtlari`);
+    if (photos[id]) assert.ok(existsSync(new URL(`../public/english/photo/${id}.webp`, import.meta.url)), id);
     for (const file of [...['l1', 'l2', 's', 'w'].map((part) => `audio/${level}-u${unit.n}-${part}.mp3`), `ic/${id}.json`, `img/${id}.webp`]) assert.ok(existsSync(new URL(`../public/english/${file}`, import.meta.url)), file);
   }
 });
