@@ -201,8 +201,8 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
         {weakTopics.length > 0 && onOpenTopic && <div className="mt-5"><p className="text-sm font-bold">{t('ui.exam.weak')}</p><div className="mt-3 flex flex-wrap gap-2">{weakTopics.map(topic => <button type="button" key={topic.id} onClick={() => onOpenTopic(topic.id)} className="rounded-xl border border-orange-200 bg-white px-3 py-2 text-left text-xs font-semibold text-orange-700 hover:bg-orange-50 dark:border-orange-500/30 dark:bg-slate-900 dark:text-orange-300">{topic.id}. {topic.title}</button>)}</div></div>}
         <div className="mt-6 flex flex-wrap gap-3">
           {onRetry && <button type="button" onClick={onRetry} className="btn-secondary"><FiRefresh/> {t('ui.exam.newVariant')}</button>}
-          {extraActions.map(action => <button type="button" key={action.label} onClick={action.onClick} className={action.primary ? 'btn-primary flex-1 bg-orange-500 hover:bg-orange-600' : 'btn-secondary'}>{action.label} {action.primary && <FiArrowRight/>}</button>)}
-          {!extraActions.length && <button type="button" onClick={onClose} className="btn-primary flex-1 bg-orange-500 hover:bg-orange-600">{t('ui.close')}</button>}
+          {extraActions.map(action => <button type="button" key={action.label} onClick={action.onClick} className={action.primary ? 'btn-primary flex-1 bg-orange-700 hover:bg-orange-800' : 'btn-secondary'}>{action.label} {action.primary && <FiArrowRight/>}</button>)}
+          {!extraActions.length && <button type="button" onClick={onClose} className="btn-primary flex-1 bg-orange-700 hover:bg-orange-800">{t('ui.close')}</button>}
         </div>
       </div>}
 
@@ -230,12 +230,12 @@ export function ServerExam({ start, subtitle, onFinished, onClose, onExit, onRet
         </article>
       })}</div>
       {/* Yakunlash tugmasi doim ekran pastida turadi. */}
-      {!result && <div className="sticky bottom-0 z-10 -mx-4 mt-6 border-t border-slate-200 bg-slate-100/95 px-4 pb-[calc(.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95"><button type="button" disabled={submitting} onClick={() => setConfirm('submit')} className="btn-primary w-full bg-orange-500 hover:bg-orange-600 disabled:opacity-50">{submitting ? t('ui.exam.checking') : t(firstPart ? 'examUi.partFinish' : 'ui.exam.finish', { done: answeredCount, total: visibleCount })}</button></div>}
+      {!result && <div className="sticky bottom-0 z-10 -mx-4 mt-6 border-t border-slate-200 bg-slate-100/95 px-4 pb-[calc(.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95"><button type="button" disabled={submitting} onClick={() => setConfirm('submit')} className="btn-primary w-full bg-orange-700 hover:bg-orange-800 disabled:opacity-50">{submitting ? t('ui.exam.checking') : t(firstPart ? 'examUi.partFinish' : 'ui.exam.finish', { done: answeredCount, total: visibleCount })}</button></div>}
     </div>
     {confirm && !result && <div className="fixed inset-0 z-[100] grid place-items-center bg-slate-950/75 p-4"><div role="dialog" aria-modal="true" aria-labelledby="exam-confirm" className="w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl dark:bg-slate-900">
       <h2 id="exam-confirm" className="text-xl font-black">{t(confirm === 'exit' ? 'examUi.exitTitle' : firstPart ? 'examUi.partTitle' : 'examUi.submitTitle')}</h2>
       <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">{confirm === 'exit' ? t('examUi.exitText') : `${answeredCount < visibleCount ? t('examUi.unanswered', { count: visibleCount - answeredCount }) : t('examUi.allAnswered')}${firstPart ? ` ${t('examUi.partNext', { minutes: session.parts[1].seconds / 60 })}` : ''}`}</p>
-      <div className="mt-6 flex justify-end gap-3"><button type="button" autoFocus onClick={() => setConfirm('')} className="btn-secondary">{t('examUi.back')}</button><button type="button" onClick={() => { const action = confirm; setConfirm(''); if (action === 'exit') onExit(); else void finishRef.current() }} className="btn-primary bg-orange-500 hover:bg-orange-600">{t(confirm === 'exit' ? 'examUi.exit' : firstPart ? 'examUi.partGo' : 'examUi.submit')}</button></div>
+      <div className="mt-6 flex justify-end gap-3"><button type="button" autoFocus onClick={() => setConfirm('')} className="btn-secondary">{t('examUi.back')}</button><button type="button" onClick={() => { const action = confirm; setConfirm(''); if (action === 'exit') onExit(); else void finishRef.current() }} className="btn-primary bg-orange-700 hover:bg-orange-800">{t(confirm === 'exit' ? 'examUi.exit' : firstPart ? 'examUi.partGo' : 'examUi.submit')}</button></div>
     </div></div>}
   </>)
 }

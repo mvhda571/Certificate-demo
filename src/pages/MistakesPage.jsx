@@ -24,7 +24,7 @@ export function MistakesPage() {
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="min-w-0"><p className="eyebrow text-red-500">{t('mistakes.eyebrow')}</p><h1 className="page-title">{t('mistakes.title')}</h1><p className="mt-2 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('mistakes.subtitle')}</p></div>
         {mistakes.length > 0 && (confirming
-          ? <div className="flex flex-wrap gap-2"><button onClick={clearAll} className="btn-primary bg-red-500 hover:bg-red-600"><Trash2/> {t('mistakes.confirmClear')}</button><button onClick={() => setConfirming(false)} className="btn-secondary">{t('mistakes.cancel')}</button></div>
+          ? <div className="flex flex-wrap gap-2"><button onClick={clearAll} className="btn-primary bg-red-600 hover:bg-red-700"><Trash2/> {t('mistakes.confirmClear')}</button><button onClick={() => setConfirming(false)} className="btn-secondary">{t('mistakes.cancel')}</button></div>
           : <button onClick={() => setConfirming(true)} className="btn-secondary text-red-500"><Trash2/> {t('mistakes.clearAll')}</button>)}
       </div>
     </section>

@@ -1,3 +1,4 @@
+import { HoldButton } from '../HoldButton'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { FiCheck, FiEdit2, FiEdit3, FiSearch, FiTrash2, FiX } from 'react-icons/fi'
@@ -49,7 +50,7 @@ function ConversationItem({ conversation, active, onSelect, onRename, onDelete }
         <p className="text-xs font-medium text-red-700 dark:text-red-300">{t('tutor.deleteConfirm')}</p>
         <p className="mt-0.5 truncate text-xs text-red-600/80 dark:text-red-300/70">{conversation.title}</p>
         <div className="mt-2 flex gap-2">
-          <button type="button" autoFocus onClick={() => onDelete(conversation.id)} className="rounded-lg bg-red-500 px-3 py-1.5 text-xs font-semibold text-white hover:bg-red-600">{t('tutor.delete')}</button>
+          <HoldButton autoFocus hint={t('ui.hold')} onConfirm={() => onDelete(conversation.id)} className="min-h-9 rounded-lg bg-red-600 px-3 text-xs font-semibold text-white">{t('tutor.delete')}</HoldButton>
           <button type="button" onClick={() => setMode('view')} className="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">{t('tutor.cancel')}</button>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import { HoldButton } from '../components/HoldButton'
 import { useCallback, useEffect, useState } from 'react'
 import { toast } from 'sonner'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -291,7 +292,7 @@ function UserRow({ user, onChanged }) {
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-300"><b>{name}</b> ({user.email}) akkaunti, natijalari va xabarlari butunlay o‘chiriladi. Buni qaytarib bo‘lmaydi.</p>
         <div className="mt-5 flex gap-2">
           <button type="button" autoFocus onClick={() => setConfirming(false)} className="btn-secondary flex-1">Yo‘q</button>
-          <button type="button" onClick={remove} className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700">Ha, o‘chirish</button>
+          <HoldButton hint="Bosib turing" onConfirm={remove} className="flex-1 rounded-xl bg-red-600 px-4 py-3 text-sm font-semibold text-white">Ha, o‘chirish</HoldButton>
         </div>
       </motion.div>
     </motion.div>}</AnimatePresence>
@@ -327,9 +328,9 @@ function UserRow({ user, onChanged }) {
       </div>
       {user.recent_lessons?.length > 0 && <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-700"><p className="text-xs font-bold uppercase text-slate-500">So‘nggi mavzular</p><ul className="mt-1 space-y-0.5">{user.recent_lessons.map((lesson, index) => <li key={`${lesson.lessonId}-${index}`}>{lesson.title || lesson.lessonId} <span className="text-slate-500">· {formatDate(lesson.completedAt)}</span></li>)}</ul></div>}
       {user.role === 'student' && <div className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-3 dark:border-slate-700">
-        <button type="button" disabled={busy} onClick={() => grant(30)} className="btn-primary px-3 py-2 text-sm disabled:opacity-60">+30 kun Standart</button>
-        <button type="button" disabled={busy} onClick={() => grant(30, 'pro')} className="btn-primary bg-orange-500 px-3 py-2 text-sm hover:bg-orange-600 disabled:opacity-60">+30 kun Pro</button>
-        <button type="button" disabled={busy} onClick={() => grant(7)} className="btn-secondary px-3 py-2 text-sm disabled:opacity-60">+7 kun</button>
+        <button type="button" aria-busy={busy} disabled={busy} onClick={() => grant(30)} className="btn-primary px-3 py-2 text-sm disabled:opacity-60">+30 kun Standart</button>
+        <button type="button" aria-busy={busy} disabled={busy} onClick={() => grant(30, 'pro')} className="btn-primary bg-orange-700 px-3 py-2 text-sm hover:bg-orange-800 disabled:opacity-60">+30 kun Pro</button>
+        <button type="button" aria-busy={busy} disabled={busy} onClick={() => grant(7)} className="btn-secondary px-3 py-2 text-sm disabled:opacity-60">+7 kun</button>
         {access.status === 'paid' && <button type="button" disabled={busy} onClick={() => grant(-1)} className="rounded-xl border border-red-200 px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-60 dark:border-red-500/30">Obunani bekor qilish</button>}
         <button type="button" disabled={busy} onClick={() => setConfirming(true)} className="ml-auto inline-flex items-center gap-2 rounded-xl bg-red-600 px-3 py-2 text-sm font-semibold text-white hover:bg-red-700 disabled:opacity-60"><FiTrash2/> O‘chirish</button>
       </div>}
@@ -387,7 +388,7 @@ function MessageItem({ item, onSaved }) {
     <p className="mt-3 whitespace-pre-wrap rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">{item.message}</p>
     <form onSubmit={event => { event.preventDefault(); send({ reply }, 'Javob yuborildi.') }} className="mt-3 space-y-2">
       <textarea value={reply} onChange={event => setReply(event.target.value)} rows={2} maxLength={2000} className="form-input resize-y text-sm" placeholder="O‘quvchiga javob yozing..."/>
-      <div className="flex items-center justify-between gap-2"><span className="text-xs text-slate-400">{item.replied_at ? `Javob berilgan: ${formatDate(item.replied_at)}` : ''}</span><button disabled={busy || reply.trim().length < 2} className="btn-primary px-3 py-2 text-sm disabled:opacity-50"><FiSend/> {item.admin_reply ? 'Javobni yangilash' : 'Javob yuborish'}</button></div>
+      <div className="flex items-center justify-between gap-2"><span className="text-xs text-slate-400">{item.replied_at ? `Javob berilgan: ${formatDate(item.replied_at)}` : ''}</span><button aria-busy={busy} disabled={busy || reply.trim().length < 2} className="btn-primary px-3 py-2 text-sm disabled:opacity-50"><FiSend/> {item.admin_reply ? 'Javobni yangilash' : 'Javob yuborish'}</button></div>
     </form>
   </article>
 }

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { HiArrowRight } from 'react-icons/hi'
 import { useTestStore } from '../store/useTestStore'
+import { SkeletonCards } from '../components/Skeleton'
 import { ContentStatus } from '../components/ContentStatus'
 import { examSubjects } from '../data/examSubjects'
 import { fetchJson } from '../utils/fetchJson'
@@ -58,7 +59,7 @@ export function MockTestPage() {
   const drafts = exam ? [] : listDrafts(userId).filter(draft => draft.start.source === 'mock' && MOCK_SUBJECTS.some(item => item.id === draft.start.subject))
 
   if (view === 'catalog') return <div className="space-y-6">
-    {drafts.map(draft => <section key={draft.session.sessionId} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-orange-300 bg-orange-50 p-4 dark:border-orange-500/30 dark:bg-orange-500/10"><div><h2 className="font-black">{t('mock.resumeTitle')}</h2><p className="mt-1 text-sm">{t('mock.resumeText', { title: t(`mock.subjects.${draft.start.subject}`), done: Object.keys(draft.answers).length, total: draft.session.questions.length, minutes: Math.max(1, Math.round((draft.session.deadlineMs - now) / 60000)) })}</p></div><button type="button" onClick={() => resumeDraft(draft)} className="btn-primary bg-orange-500 hover:bg-orange-600">{t('mock.resume')} <HiArrowRight/></button></section>)}
+    {drafts.map(draft => <section key={draft.session.sessionId} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-orange-300 bg-orange-50 p-4 dark:border-orange-500/30 dark:bg-orange-500/10"><div><h2 className="font-black">{t('mock.resumeTitle')}</h2><p className="mt-1 text-sm">{t('mock.resumeText', { title: t(`mock.subjects.${draft.start.subject}`), done: Object.keys(draft.answers).length, total: draft.session.questions.length, minutes: Math.max(1, Math.round((draft.session.deadlineMs - now) / 60000)) })}</p></div><button type="button" onClick={() => resumeDraft(draft)} className="btn-primary bg-orange-700 hover:bg-orange-800">{t('mock.resume')} <HiArrowRight/></button></section>)}
     <section className="hero-panel"><p className="eyebrow">{t('mock.eyebrow')}</p><h1 className="page-title">{t('mock.title')}</h1><p className="mt-3 text-sm text-slate-500">{t('mock.info')}</p></section>
     <div className="grid gap-4 sm:gap-5 md:grid-cols-2">
       <button onClick={() => setView('platform-subjects')} className="group card-panel flex items-center gap-4 p-5 text-left transition hover:-translate-y-1 hover:border-emerald-400 sm:p-7"><div className="min-w-0 flex-1"><p className="eyebrow">{t('mock.trial')}</p><h2 className="mt-2 text-xl font-black sm:text-2xl">{t('mock.trialTitle')}</h2><p className="mt-2 text-sm text-slate-500">{t('mock.trialText', { count: examSubjects.length })}</p></div><HiArrowRight className="h-5 w-5 shrink-0 text-emerald-500"/></button>
@@ -75,7 +76,7 @@ export function MockTestPage() {
     <button onClick={() => setView('subjects')} className="btn-secondary">← {t('mock.backSubjects')}</button>
     <section className="hero-panel"><p className="eyebrow text-blue-600">{t(`mock.subjects.${subject.id}`)} · {t('mock.size', { count: subject.total, minutes: subject.minutes })}</p><h1 className="page-title">{t('mock.chooseVariant')}</h1><p className="mt-3 text-sm text-slate-500">{subject.notes.map(note => t(`ui.mockNote.${note}`)).join(' ')} {t('mock.approx')}</p></section>
     {error ? <section className="card-panel p-6"><ContentStatus error={error} retry={() => { setError(''); setVariants(null); setAttempt(value => value + 1) }}/></section>
-      : !variants?.length ? <div role="status" className="card-panel p-8 text-center"><p className="font-bold">{variants == null ? t('mock.loading') : t('mock.empty')}</p></div>
+      : variants == null ? <SkeletonCards/> : !variants.length ? <div role="status" className="card-panel p-8 text-center"><p className="font-bold">{t('mock.empty')}</p></div>
       : <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">{variants.map(variant => <button key={variant.id} onClick={() => startVariant(variant)} className="card-panel p-6 text-left transition hover:-translate-y-1 hover:border-blue-400"><b className="text-lg">{t('mock.variant', { id: variant.id })}</b><p className="mt-2 text-sm text-slate-500">{t('mock.size', { count: variant.count, minutes: subject.minutes })}</p><span className="btn-primary mt-5">{t('mock.start')}</span></button>)}</div>}
     {exam && <ServerExam key={exam.key} start={exam.start} subtitle={`${t(`mock.subjects.${subject.id}`)} · ${t('mock.format')}`} onFinished={finished} onClose={() => setExam(null)} onExit={proctor.confirmExit} onRetry={() => startVariant(exam.variant)}/>}
   </div>

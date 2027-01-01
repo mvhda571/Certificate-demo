@@ -67,8 +67,8 @@ function ReviewItem({ item, onDecide }) {
     {(item.source_url || item.source_note) && <p className="mt-1 text-xs text-slate-500">Manba: {item.source_url || '—'}{item.source_note && ` · ${item.source_note}`}</p>}
     <div className="mt-3 flex flex-wrap items-center gap-2">
       <input value={note} onChange={event => setNote(event.target.value)} maxLength={500} placeholder="Izoh (ixtiyoriy)" aria-label={`${item.id} uchun izoh`} className="form-input min-w-0 flex-1 py-1.5 text-sm"/>
-      <button type="button" disabled={busy} onClick={() => act('approved')} className="btn-primary px-3 py-1.5 text-xs">Tasdiqlash</button>
-      <button type="button" disabled={busy} onClick={() => act('rejected')} className="btn-secondary px-3 py-1.5 text-xs">Rad etish</button>
+      <button type="button" aria-busy={busy} disabled={busy} onClick={() => act('approved')} className="btn-primary px-3 py-1.5 text-xs">Tasdiqlash</button>
+      <button type="button" aria-busy={busy} disabled={busy} onClick={() => act('rejected')} className="btn-secondary px-3 py-1.5 text-xs">Rad etish</button>
     </div>
   </li>
 }

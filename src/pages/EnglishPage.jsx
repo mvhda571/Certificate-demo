@@ -5,7 +5,10 @@ import { useTranslation } from 'react-i18next'
 import { HiArrowLeft, HiArrowRight, HiCheck, HiLockClosed, HiX } from 'react-icons/hi'
 import { examMood } from '../components/nishon/examMood'
 import { MyNishon } from '../components/nishon/MyNishon'
+import { BlurImage } from '../components/BlurImage'
+import { GlideGroup } from '../components/GlideGroup'
 import { ProLock } from '../components/ProLock'
+import { SkeletonCards } from '../components/Skeleton'
 import { canOpenEnglishUnit, ENGLISH_FREE_LEVEL } from '../config/planLimits'
 import { mountSection } from '../english/book'
 import { QUIZ_SIZE, sectionXp } from '../english/grade'
@@ -26,7 +29,7 @@ function UnitCard({ level, unit, locked, progress }) {
   const { t } = useTranslation()
   return <Link to={unitUrl(level, unit.n)} className="group block rounded-3xl outline-offset-4">
     <span className={`relative grid aspect-[4/3] place-items-center overflow-hidden rounded-3xl p-3 ${tone(unit.n)}`}>
-      <img src={cover(level, unit.n)} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain transition duration-300 motion-safe:group-hover:scale-105"/>
+      <BlurImage src={cover(level, unit.n)} loading="lazy" className="h-full w-full object-contain transition duration-300 motion-safe:group-hover:scale-105"/>
       {locked && <span className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-xl bg-white text-orange-600"><HiLockClosed aria-label={t('english.locked')} className="h-5 w-5"/></span>}
       {progress === 100 && <span className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-xl bg-emerald-600 text-white"><HiCheck aria-label={t('english.finished')} className="h-5 w-5"/></span>}
     </span>
@@ -54,13 +57,13 @@ export function EnglishPage() {
       <div>
         <h1 className="page-title">{t('english.title')}</h1>
         <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500 dark:text-slate-300">{t('english.info')}</p>
-        <Link to={unitUrl(level, next.n)} className="btn-primary mt-5 bg-emerald-700 hover:bg-emerald-800">{t(started ? 'english.continue' : 'english.start')}: {next.title} <HiArrowRight/></Link>
+        <Link to={unitUrl(level, next.n)} className="btn-primary mt-5">{t(started ? 'english.continue' : 'english.start')}: {next.title} <HiArrowRight/></Link>
       </div>
       <div aria-hidden="true" className="hidden gap-3 sm:flex">{[['a1', 5], ['b2', 4], ['c1', 5]].map(([id, n], index) => <span key={id} className={`grid h-32 w-28 place-items-center rounded-3xl p-2 lg:w-36 ${TONES[index * 2 + 1]}`}><img src={cover(id, n)} alt="" className="max-h-full w-full object-contain"/></span>)}</div>
     </section>
 
-    <div role="group" aria-label={t('english.levels')} className="flex flex-wrap gap-2">{LEVELS.map(id => <button key={id} type="button" aria-pressed={id === level} onClick={() => setParams({ daraja: id }, { replace: true, preventScrollReset: true })}
-      className={`min-h-11 rounded-xl px-4 text-sm font-bold transition ${id === level ? 'bg-emerald-700 text-white' : 'border border-slate-200 bg-white hover:border-emerald-400 dark:border-slate-700 dark:bg-slate-900'}`}>{t(`english.short.${id}`)}</button>)}</div>
+    <GlideGroup active={level} pill="rounded-xl bg-emerald-700" role="group" aria-label={t('english.levels')} className="flex w-full gap-1 rounded-2xl bg-slate-100 p-1 sm:w-fit dark:bg-slate-800/80">{LEVELS.map(id => <button key={id} type="button" aria-pressed={id === level} data-on={id === level ? '' : undefined} onClick={() => setParams({ daraja: id }, { replace: true, preventScrollReset: true })}
+      className={`relative min-h-11 flex-1 rounded-xl px-2 text-sm font-bold transition-colors sm:px-5 ${id === level ? 'text-white' : 'text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white'}`}>{t(`english.short.${id}`)}</button>)}</GlideGroup>
 
     <section>
       <div className="flex flex-wrap items-center gap-3">
@@ -109,7 +112,7 @@ function FinishCard({ result, next, onNext, onStay }) {
       <p className="mt-4 text-4xl font-black text-emerald-700 dark:text-emerald-400">+{result.xp} XP</p>
       {(result.limited || !result.xp) && <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">{t(result.limited ? 'english.finish.limited' : 'english.finish.noNew')}</p>}
       <div className="mt-6 grid gap-2">
-        <button type="button" onClick={onNext} className="btn-primary justify-center bg-emerald-700 hover:bg-emerald-800">{next} <HiArrowRight/></button>
+        <button type="button" onClick={onNext} className="btn-primary justify-center">{next} <HiArrowRight/></button>
         <button type="button" onClick={onStay} className="btn-secondary justify-center">{t(scored && percent < 100 ? 'english.finish.mistakes' : 'english.finish.stay')}</button>
       </div>
     </div>
@@ -149,7 +152,7 @@ function Lesson({ level, unit, section, map, onClose, onSection, onNextUnit }) {
       <div ref={scroll} data-lesson className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
         <div className="mx-auto max-w-5xl px-4 py-6 sm:px-8 sm:py-9" style={{ paddingBottom: 'calc(2.5rem + env(safe-area-inset-bottom))' }}>
           <UnitSection level={level} unit={unit} section={section} map={map} onFinish={setResult}/>
-          <div className="mt-10 flex justify-end"><button type="button" onClick={forward} className="btn-primary bg-emerald-700 hover:bg-emerald-800">{nextLabel} <HiArrowRight/></button></div>
+          <div className="mt-10 flex justify-end"><button type="button" onClick={forward} className="btn-primary">{nextLabel} <HiArrowRight/></button></div>
         </div>
       </div>
     </div>
@@ -172,7 +175,7 @@ function SectionCards({ unit, state, onOpen }) {
   return <ol className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">{SECTIONS.map((id, index) => {
     const done = isSectionDone(state, id)
     return <li key={id} className={id === 'test' ? 'sm:col-span-2 xl:col-span-3' : ''}><button type="button" onClick={() => onOpen(id)} className="group flex h-full w-full items-center gap-4 rounded-3xl border border-slate-200 bg-white p-4 text-left transition hover:border-emerald-500 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-emerald-500">
-      <span className={`relative grid h-20 w-20 shrink-0 place-items-center rounded-2xl ${TONES[index % TONES.length]}`}><img src={`/english/img/s-${id}.webp`} alt="" width="56" height="56" className="h-14 w-14 transition duration-300 motion-safe:group-hover:scale-110"/>
+      <span className={`relative grid h-20 w-20 shrink-0 place-items-center rounded-xl ${TONES[index % TONES.length]}`}><img src={`/english/img/s-${id}.webp`} alt="" width="56" height="56" className="h-14 w-14 transition duration-300 motion-safe:group-hover:scale-110"/>
         {done && <span className="absolute -right-1.5 -top-1.5 grid h-7 w-7 place-items-center rounded-full bg-emerald-600 text-white"><HiCheck aria-label={t('english.finished')} className="h-4 w-4"/></span>}</span>
       <span className="min-w-0 flex-1"><strong className="block text-lg font-black leading-tight">{t(`english.tabs.${id}`)}</strong><span className="mt-1 block text-sm leading-snug text-slate-500 dark:text-slate-400">{info[id]}</span><span className="mt-1.5 block text-sm font-bold text-emerald-700 dark:text-emerald-400">{earnedIn(state, id)} / {sectionXp(unit, id)} XP</span></span>
       <HiArrowRight aria-hidden="true" className="h-5 w-5 shrink-0 text-slate-400 transition group-hover:text-emerald-600"/>
@@ -223,10 +226,10 @@ function UnitView({ level, n }) {
     <Link to={`${ENGLISH_PATH}?daraja=${level}`} className="inline-flex items-center gap-2 text-sm font-bold text-slate-500"><HiArrowLeft/> {t('english.allUnits')}</Link>
     <section className={`grid grid-cols-[1fr_auto] items-center gap-3 rounded-3xl px-5 py-5 text-[#12302a] sm:px-8 ${tone(n)}`}>
       <div><p className="text-sm font-bold">{t(`english.names.${level}`)}</p><h1 className="mt-1 text-2xl font-black leading-tight sm:text-4xl">{n}. {meta.title}</h1><p className="mt-2 text-sm sm:text-base">{meta.sub}</p>
-        {data && !error && <button type="button" onClick={() => open(first)} className="btn-primary mt-4 bg-emerald-700 hover:bg-emerald-800">{t(unitProgress(state) ? 'english.continue' : 'english.start')}: {t(`english.tabs.${first}`)} <HiArrowRight/></button>}</div>
-      <img src={cover(level, n)} alt="" className="h-24 w-28 object-contain sm:h-44 sm:w-64"/>
+        {data && !error && <button type="button" onClick={() => open(first)} className="btn-primary mt-4">{t(unitProgress(state) ? 'english.continue' : 'english.start')}: {t(`english.tabs.${first}`)} <HiArrowRight/></button>}</div>
+      <BlurImage src={cover(level, n)} className="h-24 w-28 object-contain sm:h-44 sm:w-64"/>
     </section>
-    {error === 'pro_required' ? <section className="card-panel px-5"><ProLock text={t('english.lockedText')} title={`${t(`english.names.${level}`)}, ${n}. ${meta.title}`}/></section> : error ? <section className="hero-panel"><p role="alert" className="text-sm font-semibold text-rose-600">{t('english.loadError')}</p><button type="button" onClick={() => { setError(''); setAttempt(value => value + 1) }} className="btn-secondary mt-4">{t('english.retry')}</button></section> : !data ? <p className="py-16 text-center text-sm font-semibold text-slate-500">{t('ui.loading')}</p> : <section>
+    {error === 'pro_required' ? <section className="card-panel px-5"><ProLock text={t('english.lockedText')} title={`${t(`english.names.${level}`)}, ${n}. ${meta.title}`}/></section> : error ? <section className="hero-panel"><p role="alert" className="text-sm font-semibold text-rose-600">{t('english.loadError')}</p><button type="button" onClick={() => { setError(''); setAttempt(value => value + 1) }} className="btn-secondary mt-4">{t('english.retry')}</button></section> : !data ? <SkeletonCards/> : <section>
       <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1"><h2 className="text-xl font-black">{t('english.choose')}</h2><p className="text-sm font-bold text-emerald-700 dark:text-emerald-400">{t('english.unitXp', { earned, total })}</p></div>
       <SectionCards unit={data} state={state} onOpen={open}/>
       <p className="mt-4 text-sm leading-6 text-slate-500 dark:text-slate-400">{t('english.xpRule')}</p>

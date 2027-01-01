@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { FiAlertCircle, FiAward, FiCamera, FiCheck, FiChevronRight, FiCreditCard, FiKey, FiLogOut, FiMail, FiSend, FiTarget, FiTrash2, FiUser, FiZap } from 'react-icons/fi'
 import { Avatar } from '../components/Avatar'
+import { GlideGroup } from '../components/GlideGroup'
 import { ProCard } from '../components/nishon/ProCard'
 import { useUserStore } from '../store/useUserStore'
 import { useMistakesStore } from '../store/useMistakesStore'
@@ -34,9 +35,9 @@ export function ProfilePage() {
   return <div className="mx-auto max-w-4xl space-y-5">
     <ProfileHeader profile={profile} points={points} mistakeCount={mistakeCount} isAdmin={isAdmin}/>
     {!isAdmin && <ProCard className="lg:hidden"/>}
-    <nav aria-label={t('ui.profile.nav')} className="flex gap-1 overflow-x-auto rounded-2xl bg-slate-100 p-1 dark:bg-slate-800/80">
-      {tabs.map(([id, Icon]) => <button key={id} type="button" onClick={() => setTab(id)} aria-current={tab === id ? 'page' : undefined} className={`flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-bold transition ${tab === id ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-700 dark:text-white' : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'}`}><Icon/> {t(`ui.profile.tabs.${id}`)}</button>)}
-    </nav>
+    <GlideGroup as="nav" active={tab} pill="rounded-xl bg-white shadow-sm dark:bg-slate-700" aria-label={t('ui.profile.nav')} className="flex gap-1 overflow-x-auto rounded-2xl bg-slate-100 p-1 dark:bg-slate-800/80">
+      {tabs.map(([id, Icon]) => <button key={id} type="button" data-on={tab === id ? '' : undefined} onClick={() => setTab(id)} aria-current={tab === id ? 'page' : undefined} className={`relative flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-bold transition-colors ${tab === id ? 'text-slate-950 dark:text-white' : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'}`}><Icon/> {t(`ui.profile.tabs.${id}`)}</button>)}
+    </GlideGroup>
     {tab === 'personal' && <PersonalSection profile={profile}/>}
     {tab === 'personal' && <TelegramLinkCard/>}
     {tab === 'goals' && !isAdmin && <GoalsSection profile={profile}/>}
@@ -157,7 +158,7 @@ function PersonalSection({ profile }) {
       <Field label={t('ui.profile.telegram')}><input value={form.telegram} onChange={set('telegram')} placeholder="@username" className="form-input"/></Field>
       <Field label={t('ui.profile.city')}><input maxLength={100} value={form.city} onChange={set('city')} placeholder={t('ui.profile.cityPh')} className="form-input"/></Field>
     </div>
-    <button disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiCheck/> {saving ? t('ui.saving') : t('ui.save')}</button>
+    <button aria-busy={saving} disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiCheck/> {saving ? t('ui.saving') : t('ui.save')}</button>
   </form>
 }
 
@@ -195,7 +196,7 @@ function GoalsSection({ profile }) {
       <Field label={t('ui.profile.target')}><select value={form.targetGrade} onChange={event => setForm(current => ({ ...current, targetGrade: event.target.value }))} className="form-input"><optgroup label={t('ui.profile.groupSubjects')}>{SUBJECT_GRADES.map(grade => <option key={grade}>{grade}</option>)}</optgroup><optgroup label={t('ui.profile.groupLanguage')}>{LANGUAGE_GRADES.map(grade => <option key={grade}>{grade}</option>)}</optgroup></select></Field>
       <Field label={t('ui.profile.examDate')} hint={t('ui.profile.examDateHint')}><input type="date" value={form.examDate} onChange={event => setForm(current => ({ ...current, examDate: event.target.value }))} className="form-input"/></Field>
     </div>
-    <button disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiCheck/> {saving ? t('ui.saving') : t('ui.save')}</button>
+    <button aria-busy={saving} disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiCheck/> {saving ? t('ui.saving') : t('ui.save')}</button>
   </form>
 }
 
@@ -253,7 +254,7 @@ function SecuritySection({ profile }) {
           <Field label={t('ui.profile.pwRepeat')}><input type="password" autoComplete="new-password" required minLength={8} maxLength={128} value={form.confirmPassword} onChange={set('confirmPassword')} className="form-input"/></Field>
         </div>
         {status.text && <p role="status" className={`text-sm ${status.type === 'error' ? 'text-red-600' : 'text-emerald-600'}`}>{status.text}</p>}
-        <button disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiKey/> {saving ? t('ui.saving') : t('ui.profile.pwSubmit')}</button>
+        <button aria-busy={saving} disabled={saving} className="btn-primary w-full justify-center disabled:opacity-60 sm:w-auto"><FiKey/> {saving ? t('ui.saving') : t('ui.profile.pwSubmit')}</button>
       </form>}
     <section className="card-panel flex flex-wrap items-center justify-between gap-3 p-5 sm:p-6">
       <div><h2 className="font-bold">{t('ui.profile.logoutTitle')}</h2><p className="text-sm text-slate-500">{t('ui.profile.logoutText')}</p></div>

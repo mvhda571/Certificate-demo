@@ -18,7 +18,7 @@ export function studyPlan(profile, completed, lang = 'uz') {
   const grade = GRADES[profile.learnerStage] || '11'
   return (profile.focusSubjects || []).flatMap(subject => {
     const options = coursesOf(subject, grade, lang).filter(item => item.entry).map(item => {
-      const topics = item.entry.course.topics
+      const topics = (localize(item.entry, lang) || item.entry).course.topics
       const done = topics.filter(topic => completed[`${item.entry.key}:${topic.id}`]).length
       return { ...item, total: topics.length, done, topic: topics.find(topic => !completed[`${item.entry.key}:${topic.id}`]) || null }
     }).sort((a, b) => a.done / a.total - b.done / b.total)

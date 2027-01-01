@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { formatDateTime, formatNumber } from '../utils/format'
 import { fetchJson } from '../utils/fetchJson'
 import { ContentStatus } from './ContentStatus'
+import { SkeletonLines } from './Skeleton'
 
 const STATUS_TONE = { approved: 'text-emerald-600', pending: 'text-amber-600', rejected: 'text-red-600' }
 
@@ -15,7 +16,7 @@ export function PaymentHistory() {
   useEffect(() => { void load() }, [])
 
   if (error) return <ContentStatus error={error} retry={() => { setError(''); void load() }} className="py-4"/>
-  if (!data) return <p className="text-sm text-slate-500">{t('ui.loading')}</p>
+  if (!data) return <SkeletonLines/>
   const { access, payments } = data
   return <div className="space-y-4">
     <dl className="grid gap-3 sm:grid-cols-2">

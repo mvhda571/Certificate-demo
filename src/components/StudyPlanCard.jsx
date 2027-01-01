@@ -7,6 +7,14 @@ import { studyPlan } from '../utils/studyPlan'
 
 const GOAL_LINKS = { konspekt: '/subjects', tests: '/tests', mock: '/tests', tutor: '/tutor', flashcards: '/flashcards', mistakes: '/mistakes' }
 
+// Bosh sahifadagi asosiy tugma uchun: rejadagi birinchi tugallanmagan dars.
+export function NextLesson({ render }) {
+  const { i18n } = useTranslation()
+  const profile = useUserStore(state => state.profile)
+  const completed = useLearningStore(state => state.completed)
+  return render(studyPlan(profile, completed, i18n.language).find(row => row.topic))
+}
+
 // Ro'yxatdan o'tishdagi javoblar (sinf, fanlar, kerakli bo'limlar) asosida keyingi darslar.
 export function StudyPlanCard() {
   const { t, i18n } = useTranslation()

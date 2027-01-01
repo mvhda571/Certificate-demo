@@ -88,7 +88,7 @@ function Runner({ entry, topic, lang }) {
       <p className="mt-2 whitespace-pre-line text-lg font-semibold leading-8"><MathText text={question.text}/></p>
       <SingleQuestion question={question} value={selected} onChange={answer} detail={next?.result}/>
       {error && <p role="alert" className="mt-4 rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700 dark:bg-red-500/10 dark:text-red-200">{apiErrorText(error)}</p>}
-      {next && <><ResultNote result={next.result}/><button type="button" autoFocus onClick={() => advance(next)} className="btn-primary mt-5 bg-orange-500 hover:bg-orange-600">{t('pro.practice.next')} <HiArrowRight/></button></>}
+      {next && <><ResultNote result={next.result}/><button type="button" autoFocus onClick={() => advance(next)} className="btn-primary mt-5 bg-orange-700 hover:bg-orange-800">{t('pro.practice.next')} <HiArrowRight/></button></>}
     </div>}
   </section>
 }

@@ -10,6 +10,6 @@ export function ProLock({ title, text }) {
     {title && <p className="mt-5 text-sm font-bold text-slate-500">{title}</p>}
     <h2 className="mt-2 text-2xl font-black">{t('pro.lockedTitle')}</h2>
     <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-slate-500 dark:text-slate-300">{text || t('pro.lockedText')}</p>
-    <Link to="/subscription" className="btn-primary mt-6 inline-flex bg-orange-500 hover:bg-orange-600">{t('pro.subscribe')}</Link>
+    <Link to="/subscription" className="btn-primary mt-6 inline-flex bg-orange-700 hover:bg-orange-800">{t('pro.subscribe')}</Link>
   </div>
 }

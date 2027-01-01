@@ -17,9 +17,9 @@ const lawBooks = direction => LAW_DIRECTIONS[direction].map(track => proCourse(t
 const lawPath = direction => LAW_DIRECTIONS[direction].length === 1 ? `/pro/${LAW_DIRECTIONS[direction][0]}/kitob` : `/pro/huquq/${direction}`
 // Butun kurs ochiqmi. Qulfli kursga ham kiriladi: 1-mavzusi hammaga ochiq, qolganini server yopadi.
 const isOpen = (access, entry) => access.status === 'unknown' || canOpenProTopic(access, entry.key)
-const cardClass = 'group card-panel p-6 transition hover:-translate-y-1 hover:border-orange-300 hover:shadow-xl'
-const iconClass = 'grid h-12 w-12 place-items-center rounded-2xl bg-orange-100 text-orange-600 dark:bg-orange-500/10'
-const footClass = 'mt-5 flex items-center justify-between border-t border-slate-100 pt-4 text-sm font-bold text-orange-600 dark:border-slate-800'
+const cardClass = 'group card-panel p-4 transition sm:p-6 max-sm:grid max-sm:grid-cols-[3rem_1fr] max-sm:gap-x-4 max-sm:[&>*+*]:col-start-2 max-sm:[&>*+*]:mt-0 max-sm:[&>:first-child]:row-span-4 hover:-translate-y-1 hover:border-orange-300 hover:shadow-xl'
+const iconClass = 'grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-orange-100 text-orange-600 dark:bg-orange-500/10'
+const footClass = 'mt-5 hidden sm:flex items-center justify-between border-t border-slate-100 pt-4 text-sm font-bold text-orange-600 dark:border-slate-800'
 
 function Hero({ eyebrow, title, children }) {
   const { t } = useTranslation()
@@ -101,7 +101,7 @@ export function ProCoursePage() {
   return <div className="space-y-6">
     {kind === 'toplam' && <section className="card-panel flex flex-wrap items-center justify-between gap-4 p-5 sm:p-6">
       <div className="max-w-2xl"><h2 className="text-xl font-black">{t('pro.practice.title')}</h2><p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-300">{t('pro.practice.info')}</p></div>
-      <Link to={`/pro/${fan}/mashq`} className="btn-primary bg-orange-500 hover:bg-orange-600"><HiPencilAlt/> {t('pro.practice.start')}</Link>
+      <Link to={`/pro/${fan}/mashq`} className="btn-primary bg-orange-700 hover:bg-orange-800"><HiPencilAlt/> {t('pro.practice.start')}</Link>
     </section>}
     <HistoryProgram key={entry.key} grade={kind} entry={entry} backTo={backTo} backLabel={t(direction ? 'pro.backToLaw' : 'pro.backToSubject')} eyebrow={`${t('pro.title')} · ${t(entry.group ? 'pro.law' : `pro.subjects.${fan}`)}`}/>
   </div>

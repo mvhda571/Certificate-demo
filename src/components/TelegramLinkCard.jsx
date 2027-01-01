@@ -111,8 +111,8 @@ export function TelegramLinkCard() {
     {status?.botUsername === null && <p className="text-sm text-slate-500">{t('ui.telegram.botMissing')}</p>}
     {status?.unavailable ? <ContentStatus error="telegram" text={t('ui.telegram.statusError')} retry={() => { setStatus(null); void refresh() }} className="py-2"/> : <div className="flex flex-wrap gap-2">
       {linked
-        ? <button type="button" disabled={busy} onClick={disconnect} className="btn-secondary disabled:opacity-60">{t('ui.telegram.unlink')}</button>
-        : <button type="button" disabled={busy || !status || status.botUsername === null} onClick={connect} className="btn-primary disabled:opacity-60"><FiSend/> {t('ui.telegram.link')}</button>}
+        ? <button type="button" aria-busy={busy} disabled={busy} onClick={disconnect} className="btn-secondary disabled:opacity-60">{t('ui.telegram.unlink')}</button>
+        : <button type="button" aria-busy={busy} disabled={busy || !status || status.botUsername === null} onClick={connect} className="btn-primary disabled:opacity-60"><FiSend/> {t('ui.telegram.link')}</button>}
       {linked && status.botUsername && <a href={`https://t.me/${status.botUsername}`} target="_blank" rel="noreferrer" className="btn-secondary"><FiSend/> {t('ui.telegram.openBot')}</a>}
     </div>}
   </section>

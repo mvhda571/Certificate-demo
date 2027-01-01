@@ -9,6 +9,7 @@ import { attemptDate, useTestStore } from '../store/useTestStore'
 import { estimateGrade, forecastBySubject, isLevelTest, splitAttempts, testTitle } from '../utils/examResult'
 import { subjectOf } from '../utils/testSubject'
 import { syncNow, useCloudStatus } from '../utils/cloudState'
+import { GlideGroup } from '../components/GlideGroup'
 import { ContentStatus } from '../components/ContentStatus'
 import { isSkipped } from '../utils/skipped'
 import { useUserStore } from '../store/useUserStore'
@@ -21,14 +22,14 @@ export function ResultsPage() {
   const attempts = useTestStore(state => state.attempts)
   const syncFailed = useCloudStatus(state => state.failed)
   const completed = useLearningStore(state => state.completed)
-  const { profile, points } = useUserStore()
+  const points = useUserStore(state => state.points)
   const forecasts = forecastBySubject(attempts)
   const { topics, exams } = splitAttempts(attempts)
   const lessonCount = Object.keys(completed).length
   const locale = i18n.language === 'ru' ? 'ru-RU' : i18n.language === 'en' ? 'en-US' : 'uz-UZ'
   const cards = [[BarChart3,t('resultsPage.testCount'),attempts.length],[BookOpenCheck,t('resultsPage.completedLessons'),lessonCount],[Target,t('resultsPage.totalXp'),points]]
   return <div className="space-y-6">
-    <section className="hero-panel"><p className="eyebrow">{t('resultsPage.cabinet')}</p><h1 className="page-title">{t('resultsPage.welcome',{name:profile.name.split(' ')[0]})}</h1><p className="mt-2 text-sm text-slate-500 dark:text-slate-300">{t('resultsPage.intro')}</p></section>
+    <section className="hero-panel"><h1 className="page-title mt-0">{t('myResults')}</h1><p className="mt-2 text-sm text-slate-500 dark:text-slate-300">{t('resultsPage.intro')}</p></section>
     {syncFailed && <section className="card-panel p-5"><ContentStatus error="sync" text={t('resultsPage.syncError')} retry={syncNow} className=""/></section>}
     <SubjectForecasts rows={forecasts} t={t}/>
     <div className="grid grid-cols-3 gap-3 sm:gap-4">{cards.map(([Icon,label,value])=><div key={label} className="card-panel min-w-0 p-4 sm:p-5"><Icon className="h-5 w-5 text-blue-600"/><p className="mt-3 text-xs leading-5 text-slate-500 dark:text-slate-300 sm:mt-5 sm:text-sm">{label}</p><p className="mt-1 break-words text-2xl font-black sm:text-3xl">{value}</p></div>)}</div>
@@ -62,7 +63,7 @@ function AttemptSection({ kind, attempts, locale, t }) {
   return <section className="card-panel overflow-hidden">
     <div className="border-b border-slate-100 p-5 dark:border-slate-800 sm:p-6">
       <h2 className="text-xl font-bold">{t(`resultsPage.${kind}.title`)} <span className="text-slate-400">· {attempts.length}</span></h2><p className="mt-1 text-sm text-slate-500">{t('resultsPage.historyHint')}</p>
-      {attempts.length > 0 && <div className="-mx-1 mt-4 flex gap-2 overflow-x-auto px-1 pb-1">{['all', ...Object.keys(counts)].map(key => <button key={key} type="button" aria-pressed={active === key} onClick={() => setSubject(key)} className={`pill shrink-0 whitespace-nowrap border transition ${active === key ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-emerald-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>{key === 'all' ? t('mistakes.all') : t(`mistakes.subjects.${key}`)} · {key === 'all' ? attempts.length : counts[key]}</button>)}</div>}
+      {attempts.length > 0 && <GlideGroup active={active} pill="rounded-xl bg-emerald-700" className="mt-4 flex w-fit max-w-full gap-1 overflow-x-auto rounded-2xl bg-slate-100 p-1 dark:bg-slate-800/80">{['all', ...Object.keys(counts)].map(key => <button key={key} type="button" aria-pressed={active === key} data-on={active === key ? '' : undefined} onClick={() => setSubject(key)} className={`relative min-h-10 shrink-0 whitespace-nowrap rounded-xl px-3.5 text-sm font-semibold transition-colors ${active === key ? 'text-white' : 'text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white'}`}>{key === 'all' ? t('mistakes.all') : t(`mistakes.subjects.${key}`)} · {key === 'all' ? attempts.length : counts[key]}</button>)}</GlideGroup>}
     </div>
     {attempts.length
       ? <div className="divide-y divide-slate-100 dark:divide-slate-800">{visible.map(attempt => <AttemptHistory key={attempt.id} attempt={attempt} locale={locale} t={t}/>)}</div>

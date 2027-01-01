@@ -98,7 +98,7 @@ export function SubscriptionPanel() {
     if (pending) return <p className="text-center text-xs font-semibold text-amber-700 dark:text-amber-300">{t('sub.checking')}</p>
     if (!info) return null
     if (!info.cards.length) return <p className="text-center text-xs text-slate-500">{t('sub.noCard')}</p>
-    return <button type="button" onClick={() => setOpenPlan(plan)} className={`btn-primary w-full justify-center ${plan === 'pro' ? 'bg-orange-500 hover:bg-orange-600' : ''}`}>{active ? t('sub.extend') : t(plan === 'pro' ? 'sub.buyPro' : 'sub.buy')}</button>
+    return <button type="button" onClick={() => setOpenPlan(plan)} className={`btn-primary w-full justify-center ${plan === 'pro' ? 'bg-orange-700 hover:bg-orange-800' : ''}`}>{active ? t('sub.extend') : t(plan === 'pro' ? 'sub.buyPro' : 'sub.buy')}</button>
   }
 
   return <section className="space-y-4">

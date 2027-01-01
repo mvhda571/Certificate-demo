@@ -182,7 +182,7 @@ export function PaymentCardsPanel() {
       <label className="block text-sm font-semibold">Bank (ixtiyoriy)<input value={form.bank} onChange={update('bank')} className="form-input mt-1.5" placeholder="Uzcard / Humo / Kapitalbank"/></label>
       <label className="flex items-center gap-2 self-end pb-3 text-sm font-semibold"><input type="checkbox" checked={form.isActive} onChange={update('isActive')} className="h-4 w-4 accent-emerald-500"/> O‘quvchilarga ko‘rsatilsin</label>
       <div className="flex gap-2 sm:col-span-2">
-        <button disabled={saving} className="btn-primary disabled:opacity-60">{saving ? 'Saqlanmoqda...' : 'Saqlash'}</button>
+        <button aria-busy={saving} disabled={saving} className="btn-primary disabled:opacity-60">{saving ? 'Saqlanmoqda...' : 'Saqlash'}</button>
         <button type="button" onClick={() => setForm(null)} className="btn-secondary">Bekor qilish</button>
       </div>
     </form>}

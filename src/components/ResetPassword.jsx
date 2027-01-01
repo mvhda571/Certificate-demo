@@ -36,7 +36,7 @@ export function ResetPassword({ initialEmail = '', onBack }) {
       {sent && <><input required inputMode="numeric" autoComplete="one-time-code" pattern="[0-9 ]{6,7}" value={code} onChange={event => setCode(event.target.value)} placeholder={t('reset.code')} aria-label={t('reset.code')} className={INPUT}/>
         <input required type="password" autoComplete="new-password" minLength={8} maxLength={128} value={password} onChange={event => setPassword(event.target.value)} placeholder={t('reset.newPassword')} aria-label={t('reset.newPassword')} className={INPUT}/></>}
       {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600 dark:bg-red-500/10 dark:text-red-300">{error}</p>}
-      <button disabled={loading} className="btn-primary w-full rounded-2xl py-3.5 disabled:opacity-70">{t(sent ? 'reset.save' : 'reset.send')}</button>
+      <button aria-busy={loading} disabled={loading} className="btn-primary w-full rounded-2xl py-3.5 disabled:opacity-70">{t(sent ? 'reset.save' : 'reset.send')}</button>
     </form>
     <p className="mt-4 text-sm leading-6 text-slate-500 dark:text-slate-300">{t('reset.noTelegram')} <a href={admin.url} target="_blank" rel="noreferrer" className="font-bold text-emerald-600">{admin.handle}</a></p>
     <button type="button" onClick={onBack} className="mt-4 text-sm font-bold text-slate-500 underline">{t('reset.back')}</button>

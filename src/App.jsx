@@ -1,6 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigationType, useParams } from 'react-router-dom'
-import { useTranslation } from 'react-i18next'
 import { trackPage } from './utils/monitoring'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Sidebar } from './components/Sidebar'
@@ -17,6 +16,7 @@ import { ProfileRealtimeSync } from './components/ProfileRealtimeSync'
 import { BootScreen } from './components/BootScreen'
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { getAccess } from './utils/premium'
+import { PageSkeleton } from './components/Skeleton'
 import { loadChunk } from './utils/loadChunk'
 
 // Sahifalar alohida JS bo'laklariga ajratiladi: konspekt va o'quv dasturi ma'lumotlari (bir necha MB) faqat
@@ -71,11 +71,6 @@ const AwardCelebration = lazyPage(() => import('./components/nishon/AwardCelebra
 
 const SESSION_HINT = 'ca:had-session'
 
-function PageFallback() {
-  const { t } = useTranslation()
-  return <div className="grid min-h-[40vh] place-items-center text-sm font-semibold text-slate-500">{t('ui.loading')}</div>
-}
-
 // Sinov yoki obuna muddati tugagan o'quvchiga faqat profil, natijalar, obuna (to'lov), adminga yozish va Pro darsliklarning
 // 1-mavzulari va ingliz tilining A1 darajasi (qolganini server yopadi) ochiq qoladi; qolgan har qanday bo'limda tariflar va to'lov chiqadi.
 const OPEN_WITHOUT_ACCESS = ['/pro', '/subjects/ingliz-tili', '/profile', '/results', '/subscription', '/feedback', '/analytics']
@@ -122,7 +117,7 @@ function Pages({ isAdmin, still }) {
         transition={{ duration: still ? 0 : 0.12, ease: 'easeOut' }}
       >
         <PageScroll location={location} navigation={navigation} />
-        <ErrorBoundary><Suspense fallback={<PageFallback />}>{isAdmin ? <Routes location={location}>
+        <ErrorBoundary><Suspense fallback={<PageSkeleton />}>{isAdmin ? <Routes location={location}>
           {/* Admin o'quvchi bo'limlarini ko'rmaydi: qolgan har qanday manzil panelga qaytaradi. */}
           <Route path="/admin" element={<AdminPage />} />
           <Route path="/profile" element={<ProfilePage />} />

@@ -41,7 +41,7 @@ export function VerifyEmail({ email, onVerified, onSkipped, onChangeEmail }) {
     <form onSubmit={submit} className="mt-5 space-y-3">
       <input required autoFocus inputMode="numeric" autoComplete="one-time-code" pattern="[0-9 ]{6,7}" value={code} onChange={event => { setCode(event.target.value); setError('') }} placeholder={t('verify.code')} aria-label={t('verify.code')} className="form-input rounded-2xl bg-slate-50 py-3.5 text-center text-xl font-bold tracking-widest placeholder:text-base placeholder:font-normal placeholder:tracking-normal dark:bg-slate-800/70"/>
       {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600 dark:bg-red-500/10 dark:text-red-300">{t(error)}</p>}
-      <button disabled={loading} className="btn-primary w-full rounded-2xl py-3.5 disabled:opacity-70">{t('verify.confirm')}</button>
+      <button aria-busy={loading} disabled={loading} className="btn-primary w-full rounded-2xl py-3.5 disabled:opacity-70">{t('verify.confirm')}</button>
     </form>
     <button type="button" disabled={wait > 0} onClick={() => { setError(''); setRound(round + 1) }} className="mt-4 block text-sm font-bold text-emerald-700 disabled:text-slate-500 dark:text-emerald-400">{wait > 0 ? t('verify.wait', { seconds: wait }) : t('verify.resend')}</button>
     <button type="button" onClick={onChangeEmail} className="mt-3 block text-left text-sm font-semibold text-slate-500 underline dark:text-slate-300">{t('verify.change')}</button>

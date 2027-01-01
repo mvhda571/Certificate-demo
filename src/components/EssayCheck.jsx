@@ -18,7 +18,7 @@ export function EssayCheck({ sessionId }) {
   }
 
   if (!check) return <div className="mt-3">
-    <button type="button" onClick={run} disabled={busy} className="btn-primary bg-orange-500 hover:bg-orange-600 disabled:opacity-60">{t('essay.button')} <span className="rounded-md bg-white/20 px-1.5 text-xs font-semibold">{t('essay.beta')}</span></button>
+    <button type="button" onClick={run} aria-busy={busy} disabled={busy} className="btn-primary bg-orange-700 hover:bg-orange-800 disabled:opacity-60">{t('essay.button')} <span className="rounded-md bg-white/20 px-1.5 text-xs font-semibold">{t('essay.beta')}</span></button>
     {busy && <p role="status" className="mt-2 text-sm text-slate-500">{t('essay.checking')}</p>}
     {error && <p role="alert" className="mt-2 text-sm font-semibold text-red-600">{apiErrorText(error)}</p>}
   </div>

@@ -27,7 +27,7 @@ export function ProOffer({ reason, onClose }) {
       <h2 id="pro-offer-title" className="mt-4 text-xl font-black">{t(`limits.${reason}Title`)}</h2>
       <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">{t(`limits.${reason}Text`)}</p>
       <ul className="mt-4 space-y-2 text-sm">{t('sub.proFeatures', { returnObjects: true }).map(feature => <li key={feature} className="flex gap-2"><HiCheck className="mt-0.5 shrink-0 text-emerald-500"/><span>{feature}</span></li>)}</ul>
-      <Link to="/subscription" className="btn-primary mt-5 w-full justify-center bg-orange-500 hover:bg-orange-600">{t('pro.subscribe')} <HiArrowRight/></Link>
+      <Link to="/subscription" className="btn-primary mt-5 w-full justify-center bg-orange-700 hover:bg-orange-800">{t('pro.subscribe')} <HiArrowRight/></Link>
     </motion.div>
   </motion.div>, document.body)
 }

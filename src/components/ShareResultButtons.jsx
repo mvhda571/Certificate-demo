@@ -10,7 +10,7 @@ export function ShareResultButtons({ cardRef, fileName, shareText, className = '
   const { t } = useTranslation()
   const { busy, download, share } = useResultShare(cardRef, fileName)
   return <div className={`flex flex-wrap gap-3 ${className}`}>
-    <button type="button" disabled={busy} onClick={download} className="btn-secondary disabled:opacity-50"><FiDownload/> {t('ui.share.image')}</button>
-    <button type="button" disabled={busy} onClick={() => share(shareText)} className="btn-primary disabled:opacity-50"><FiShare2/> {t('ui.share.share')}</button>
+    <button type="button" aria-busy={busy} disabled={busy} onClick={download} className="btn-secondary disabled:opacity-50"><FiDownload/> {t('ui.share.image')}</button>
+    <button type="button" aria-busy={busy} disabled={busy} onClick={() => share(shareText)} className="btn-primary disabled:opacity-50"><FiShare2/> {t('ui.share.share')}</button>
   </div>
 }

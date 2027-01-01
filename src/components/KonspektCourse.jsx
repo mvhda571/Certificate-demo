@@ -106,8 +106,8 @@ export function KonspektLesson({ topic, done, best = -1, isLast, midtermAfter, t
     <div className="mt-6 grid grid-cols-3 gap-2 rounded-2xl bg-slate-100 p-1.5 dark:bg-slate-800">{STEPS.map(([key, label, Icon], index) => <button type="button" key={key} onClick={() => setStep(key)} className={`flex items-center justify-center gap-2 rounded-xl px-2 py-2.5 text-xs font-bold transition sm:text-sm ${step === key ? 'bg-white text-orange-600 shadow-sm dark:bg-slate-700 dark:text-orange-300' : 'text-slate-500'}`}><Icon className="hidden h-4 w-4 sm:block"/>{index + 1}. {t(label)}</button>)}</div>
 
     <div className="mt-7">
-      {step === 'read' && <><TopicText topic={topic}/><div className="mt-8 flex justify-end"><button type="button" onClick={() => setStep('cards')} className="btn-primary bg-orange-500 hover:bg-orange-600">{t('konspekt.toCards')} <FiArrowRight/></button></div></>}
-      {step === 'cards' && <>{/* Til almashganda kartalar to'plami boshqa bo'ladi — holat (joriy karta) noldan boshlanadi. */}<Flashcards key={`${topic.id}:${topic.flashcards[0]?.front || ''}`} cards={topic.flashcards}/><div className="mt-8 flex justify-end"><button type="button" onClick={() => setStep('quiz')} className="btn-primary bg-orange-500 hover:bg-orange-600">{t('konspekt.toQuiz')} <FiArrowRight/></button></div></>}
+      {step === 'read' && <><TopicText topic={topic}/><div className="mt-8 flex justify-end"><button type="button" onClick={() => setStep('cards')} className="btn-primary bg-orange-700 hover:bg-orange-800">{t('konspekt.toCards')} <FiArrowRight/></button></div></>}
+      {step === 'cards' && <>{/* Til almashganda kartalar to'plami boshqa bo'ladi — holat (joriy karta) noldan boshlanadi. */}<Flashcards key={`${topic.id}:${topic.flashcards[0]?.front || ''}`} cards={topic.flashcards}/><div className="mt-8 flex justify-end"><button type="button" onClick={() => setStep('quiz')} className="btn-primary bg-orange-700 hover:bg-orange-800">{t('konspekt.toQuiz')} <FiArrowRight/></button></div></>}
       {step === 'quiz' && <div className="rounded-3xl border border-orange-200 bg-orange-50/60 p-6 dark:border-orange-500/20 dark:bg-orange-500/5 sm:p-8">
         <p className="eyebrow text-orange-600">{t('konspekt.stepQuiz')}</p>
         <h3 className="mt-2 text-2xl font-black">{topic.title}</h3>
@@ -119,7 +119,7 @@ export function KonspektLesson({ topic, done, best = -1, isLast, midtermAfter, t
         <p className="mt-5 text-sm leading-6 text-slate-600 dark:text-slate-300">{t('konspekt.quizInfo')}</p>
         {!done && best >= 0 && <p className="mt-4 rounded-xl bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">{t('konspekt.needScore', { percent: best })}</p>}
         <div className="mt-6 flex flex-wrap gap-3">
-          <button type="button" onClick={onStartTest} className="btn-primary bg-orange-500 hover:bg-orange-600">{done ? t('konspekt.retakeTest') : best >= 0 ? t('konspekt.redo') : t('konspekt.startTest')} <FiArrowRight/></button>
+          <button type="button" onClick={onStartTest} className="btn-primary bg-orange-700 hover:bg-orange-800">{done ? t('konspekt.retakeTest') : best >= 0 ? t('konspekt.redo') : t('konspekt.startTest')} <FiArrowRight/></button>
           {midtermAfter && <button type="button" onClick={onMidterm} className="btn-secondary"><FiEdit/> {t('konspekt.midterm')}</button>}
           {(isLast ? <button type="button" onClick={onFinal} className="btn-secondary">{t('konspekt.final')} <FiArrowRight/></button> : <button type="button" onClick={onNext} className="btn-secondary">{t('konspekt.nextTopic')} <FiArrowRight/></button>)}
         </div>

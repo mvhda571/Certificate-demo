@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { SkeletonLines } from '../components/Skeleton'
 import { useTranslation } from 'react-i18next'
 import { FiAlertCircle, FiBookOpen, FiCheckCircle, FiClock, FiCornerDownRight, FiHelpCircle, FiSend, FiZap } from 'react-icons/fi'
 import { formatDateTime } from '../utils/format'
@@ -84,7 +85,7 @@ export function FeedbackPage() {
       </div>
       <label className="block"><span className="mb-2 block text-sm font-semibold">{t('ui.feedback.message')}</span><textarea value={message} onChange={event => setMessage(event.target.value)} required minLength={5} maxLength={2000} rows={6} className="form-input resize-y" placeholder={t('ui.feedback.ph')}/><span className="mt-1 block text-right text-xs text-slate-400">{message.length}/2000</span></label>
       {status.text && <p role="status" className={`text-sm ${status.type === 'error' ? 'text-red-600' : 'text-emerald-600'}`}>{status.text}</p>}
-      <button disabled={sending || message.trim().length < 5} className="btn-primary w-full justify-center disabled:opacity-60"><FiSend/> {sending ? t('ui.sending') : t('ui.feedback.submit')}</button>
+      <button aria-busy={sending} disabled={sending || message.trim().length < 5} className="btn-primary w-full justify-center disabled:opacity-60"><FiSend/> {sending ? t('ui.sending') : t('ui.feedback.submit')}</button>
     </form>
 
     <div className="card-panel p-5 sm:p-6">
@@ -106,7 +107,7 @@ export function FeedbackPage() {
             </div>}
           </article>
         })}
-        {loading && <p role="status" className="py-4 text-center text-sm text-slate-500">{t('ui.loading')}</p>}
+        {loading && <SkeletonLines className="py-4"/>}
         {!loading && messages.length === 0 && <p className="py-4 text-center text-sm text-slate-500">{t('ui.feedback.empty')}</p>}
       </div>
     </div>
