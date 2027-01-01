@@ -56,7 +56,7 @@ const apiRoutes = {
   '/api/fizlab/open': { handle: handleFizLabRequest, methods: ['POST'] },
   '/api/fizlab/attempts': { handle: handleFizLabRequest, methods: ['GET', 'POST'] },
   '/api/english/unit': { handle: handleEnglishRequest, methods: ['GET'] },
-  '/api/english/test': { handle: handleEnglishRequest, methods: ['POST'] },
+  '/api/english/section': { handle: handleEnglishRequest, methods: ['POST'] },
   '/api/english/writing': { handle: handleEnglishRequest, methods: ['POST'] },
   '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/curriculum': { handle: handleContentRequest, methods: ['GET'] },

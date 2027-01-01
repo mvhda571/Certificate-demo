@@ -34,6 +34,8 @@ export function mergeEnglish(local, remote) {
     if (!other) { units[key] = mine; continue }
     units[key] = { ...other, ...mine, test: Math.max(mine.test || 0, other.test || 0), text: (mine.text || '').length >= (other.text || '').length ? mine.text || '' : other.text }
     for (const part of ['done', 'known', 'g', 'l', 'sp']) units[key][part] = { ...other[part], ...mine[part] }
+    units[key].xp = { ...other.xp }
+    for (const [ex, xp] of Object.entries(mine.xp || {})) units[key].xp[ex] = Math.max(xp, units[key].xp[ex] || 0)
   }
   return { units }
 }

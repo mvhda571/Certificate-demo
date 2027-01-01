@@ -1,12 +1,14 @@
 // Ingliz tili kitobining bir bo'limini chizadi (kartalar, mashqlar, audio, yozma ish, test). React faqat qobiq: EnglishUnitPage.jsx.
 // Barcha matn serverdagi kitobdan keladi va esc() orqali qo'yiladi; o'quvchi yozgan matn faqat textContent/value bilan chiqadi.
 import { ENGLISH_PASS as PASS, isEnglishOnly } from './levels'
+import { QUIZ_SIZE, wordQuiz, XP_EACH } from './grade'
 
 /**
- * mountSection(root, { level, unit, section, state, save, gradeTest, checkWriting, nextUnit, map }) → tozalash funksiyasi.
- * state — shu unit progressi (o'zgartiriladigan nusxa), save(state) — saqlash; gradeTest(javoblar) → { key, xpAwarded }; map — faqat A1 1-unit; photo — matn ustidagi surat izohi (src/data/english/photos.json).
+ * mountSection(root, { level, unit, section, state, save, grade, checkWriting, onFinish, map, photo }) → tozalash funksiyasi.
+ * state — shu unit progressi (o'zgartiriladigan nusxa), save(state) — saqlash; grade(mashq, javoblar, round) → { ok, key, right, total, percent, xpAwarded, earned, limited };
+ * onFinish({ right, total, xp, limited }) — bo'limning hamma mashqi tekshirilganda; map — faqat A1 1-unit; photo — matn ustidagi surat izohi (src/data/english/photos.json).
  */
-export function mountSection(root, { level: L, unit: u, section, state: st, save: store, gradeTest, checkWriting, nextUnit, map, photo }) {
+export function mountSection(root, { level: L, unit: u, section, state: st, save: store, grade, checkWriting, onFinish, map, photo }) {
   const $ = (s, r = root) => r.querySelector(s),
     $$ = (s, r = root) => [...r.querySelectorAll(s)]
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
@@ -19,23 +21,6 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
   let dead = false,
     timer,
     abc
-  const norm = s =>
-    s
-      .toLowerCase()
-      .replace(/[‘’`´ʻʼ]/g, "'")
-      .replace(/[?!]|[.,](?!\d)/g, '')
-      .replace(/(\d),(?=\d{3})/g, '$1')
-      .replace(/(\d)[:](?=\d\d)/g, '$1.')
-      .replace(/\s+/g, ' ')
-      .trim()
-  // Katta harf mashqida registr va nuqta ham tekshiriladi
-  const same = (v, a, strict) =>
-    strict
-      ? v
-          .trim()
-          .replace(/[‘’`´ʻʼ]/g, "'")
-          .replace(/\s+/g, ' ') === a.replace(/’/g, "'")
-      : norm(v) === norm(a)
   const md = L => {
     let h = '',
       i = 0
@@ -71,8 +56,7 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
   const gaps = (items, id) =>
     items
       .map((x, i) => {
-        const long = x.a[0].length > 14,
-          inp = `<input id="${id}-${i}" class="${long ? 'long' : ''}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${esc(x.q)}">`
+        const inp = `<input id="${id}-${i}" class="${x.long ? 'long' : ''}" maxlength="300" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${esc(x.q)}">`
         return `<div class="row" data-g="${i}">${
           x.q.includes('___')
             ? esc(x.q)
@@ -90,100 +74,100 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
           `<div class="q" data-m="${i}"><p>${i + 1}. ${esc(x.q)}</p><div class="ops">${x.o.map((o, j) => `<button type="button" id="${id}-${i}-${j}" aria-pressed="false">${esc(o)}</button>`).join('')}</div></div>`,
       )
       .join('')
-  const EX = []
-  const ex = (title, g, m, id, opt = {}) => {
-    EX.push({ id, g, m, ...opt })
-    return `<div class="ex" id="${id}">${title ? `<h4>${esc(title)}</h4>` : ''}${g.length ? gaps(g, id) : ''}${m.length ? mcs(m, id) : ''}<div class="act"><button class="btn" data-check>${T('Tekshirish', 'Check')}</button><button class="btn alt" data-again>${T('Qaytadan', 'Try again')}</button><span class="res" role="status"></span></div></div>`
+  const EX = [],
+    results = {}
+  // `task` — serverdagi mashq nomi (src/english/grade.js); `round` — so'z sinovining nechanchi varianti.
+  const ex = (title, g, m, task, opt = {}) => {
+    const id = `x-${task}`
+    EX.push({ id, g, m, task, ...opt })
+    return `<div class="ex" id="${id}">${title ? `<h4>${esc(title)}</h4>` : ''}${g.length ? gaps(g, id) : ''}${m.length ? mcs(m, id) : ''}<div class="act"><button type="button" class="btn" data-check>${T('Tekshirish', 'Check')}</button><button type="button" class="btn alt" data-again>${T('Qaytadan', 'Try again')}</button><span class="res" role="status"></span></div></div>`
   }
-  function bind() {
-    for (const e of EX) {
-      const el = $('#' + e.id)
-      if (!el) continue
-      $$('.q', el).forEach(q =>
-        $$('button', q).forEach(
-          b =>
-            (b.onclick = () => {
-              if (el.dataset.ok) return
-              $$('button', q).forEach(x => x.setAttribute('aria-pressed', x === b))
-            }),
-        ),
-      )
-      $('[data-check]', el).onclick = async () => {
-        if (el.dataset.ok) return
-        let ok = 0,
-          n = 0,
-          empty = 0
-        e.g.forEach((x, i) => {
-          if (!$(`#${e.id}-${i}`).value.trim()) empty++
-        })
-        $$('.q', el).forEach(q => {
-          if (!$('[aria-pressed=true]', q)) empty++
-        })
-        if (empty) {
-          $('.res', el).textContent = T(`Avval hammasiga javob bering: ${empty} ta qoldi.`, `Answer every question first: ${empty} left.`)
-          return
-        }
-        if (e.server) {
-          const btn = $('[data-check]', el)
-          btn.disabled = true
-          $('.res', el).textContent = T('Tekshirilmoqda…', 'Checking…')
-          try {
-            const { key, xpAwarded } = await e.server($$('.q', el).map(q => $$('button', q).findIndex(b => b.getAttribute('aria-pressed') === 'true')))
-            if (dead) return
-            e.m.forEach((x, i) => {
-              x.a = key[i]
-            })
-            e.xp = xpAwarded
-          } catch {
-            if (!dead)
-              $('.res', el).textContent = T('Natija saqlanmadi. Internetni tekshirib, qayta bosing.', 'The result was not saved. Check your connection and try again.')
-            return
-          } finally {
-            btn.disabled = false
-          }
-        }
-        e.g.forEach((x, i) => {
-          n++
-          const inp = $(`#${e.id}-${i}`),
-            y = x.a.some(a => same(inp.value, a, e.strict))
-          inp.className = (inp.classList.contains('long') ? 'long ' : '') + (y ? 'y' : 'n')
-          inp.readOnly = true
-          if (y) ok++
-          else inp.closest('.row').querySelector('.fix').textContent = '→ ' + x.a[0]
-        })
-        e.m.forEach((x, i) => {
-          n++
-          const q = $(`[data-m="${i}"]`, el)
-          $$('button', q).forEach((b, j) => {
-            const p = b.getAttribute('aria-pressed') === 'true'
-            if (p && j === x.a) ok++
-            if (p && j !== x.a) b.classList.add('n')
-            if (j === x.a) b.classList.add('y')
-          })
-        })
-        el.dataset.ok = 1
-        const pc = Math.round((ok / n) * 100)
-        $('.res', el).textContent = T(`${n} tadan ${ok} ta to‘g‘ri (${pc}%)`, `${ok} out of ${n} correct (${pc}%)`)
-        if (e.xp) $('.res', el).textContent += ` +${e.xp} XP`
-        e.onDone?.(pc, ok, n)
-        $$('.script')
-          .filter(s => s.dataset.for === e.id)
-          .forEach(s => (s.hidden = false))
+  const xpNote = r =>
+    (r.xpAwarded ? ` +${r.xpAwarded} XP` : '') + (r.limited ? T(' Bugungi XP chegarasi to‘ldi.', ' You have reached today’s XP limit.') : '')
+  const keepXp = (task, r) => {
+    if (r.earned) (st.xp ??= {})[task] = r.earned
+  }
+  // Bo'limning hamma mashqi shu kirishda tekshirilgan bo'lsa, umumiy natija chiqadi.
+  const finish = () => {
+    const all = EX.map(e => results[e.task])
+    if (!all.every(Boolean)) return
+    const sum = k => all.reduce((n, r) => n + (r[k] || 0), 0)
+    onFinish?.({ right: sum('right'), total: sum('total'), xp: sum('gained'), limited: all.some(r => r.limited) })
+    all.forEach(r => (r.gained = 0))
+  }
+  function bind(e) {
+    const el = $('#' + e.id)
+    $$('.q', el).forEach(q =>
+      $$('button', q).forEach(
+        b =>
+          (b.onclick = () => {
+            if (el.dataset.ok) return
+            $$('button', q).forEach(x => x.setAttribute('aria-pressed', x === b))
+          }),
+      ),
+    )
+    const btn = $('[data-check]', el),
+      res = $('.res', el)
+    btn.onclick = async () => {
+      if (el.dataset.ok) return
+      const typed = e.g.map((_, i) => $(`#${e.id}-${i}`).value.trim()),
+        picked = $$('.q', el).map(q => $$('button', q).findIndex(b => b.getAttribute('aria-pressed') === 'true')),
+        empty = typed.filter(v => !v).length + picked.filter(v => v < 0).length
+      if (empty) {
+        res.textContent = T(`Avval hammasiga javob bering: ${empty} ta qoldi.`, `Answer every question first: ${empty} left.`)
+        return
       }
-      $('[data-again]', el).onclick = () => {
-        delete el.dataset.ok
-        $$('input', el).forEach(i => {
-          i.value = ''
-          i.readOnly = false
-          i.classList.remove('y', 'n')
-        })
-        $$('.fix', el).forEach(f => (f.textContent = ''))
-        $$('.ops button', el).forEach(b => {
-          b.className = ''
-          b.setAttribute('aria-pressed', 'false')
-        })
-        $('.res', el).textContent = ''
+      btn.disabled = true
+      res.textContent = T('Tekshirilmoqda…', 'Checking…')
+      let r
+      try {
+        r = await grade(e.task, [...typed, ...picked], e.round)
+      } catch {
+        if (!dead) {
+          res.textContent = T('Natija saqlanmadi. Internetni tekshirib, qayta bosing.', 'The result was not saved. Check your connection and try again.')
+          btn.disabled = false
+        }
+        return
       }
+      if (dead) return
+      btn.disabled = false
+      e.g.forEach((_, i) => {
+        const inp = $(`#${e.id}-${i}`)
+        inp.classList.add(r.ok[i] ? 'y' : 'n')
+        inp.readOnly = true
+        if (!r.ok[i]) inp.closest('.row').querySelector('.fix').textContent = '→ ' + r.key[i]
+      })
+      picked.forEach((v, i) => {
+        const a = r.key[e.g.length + i],
+          b = $$('button', $(`[data-m="${i}"]`, el))
+        if (v !== a) b[v].classList.add('n')
+        b[a].classList.add('y')
+      })
+      el.dataset.ok = 1
+      res.textContent = T(`${r.total} tadan ${r.right} ta to‘g‘ri (${r.percent}%)`, `${r.right} out of ${r.total} correct (${r.percent}%)`) + xpNote(r)
+      keepXp(e.task, r)
+      results[e.task] = { ...r, gained: (results[e.task]?.gained || 0) + r.xpAwarded }
+      e.onDone?.(r.percent)
+      save()
+      $$('.script')
+        .filter(s => s.dataset.for === e.id)
+        .forEach(s => (s.hidden = false))
+      finish()
+    }
+    $('[data-again]', el).onclick = () => {
+      if (e.again && el.dataset.ok) return e.again()
+      delete el.dataset.ok
+      $$('input', el).forEach(i => {
+        i.value = ''
+        i.readOnly = false
+        i.classList.remove('y', 'n')
+      })
+      $$('.fix', el).forEach(f => (f.textContent = ''))
+      $$('.ops button', el).forEach(b => {
+        b.className = ''
+        b.setAttribute('aria-pressed', 'false')
+      })
+      res.textContent = ''
     }
   }
   const mark = (n, s) => {
@@ -235,8 +219,27 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
     if (L === 'a1' && u.n === 3)
       extra = `<section><h2>What time is it?</h2><p>Soatga qarang va to‘g‘ri javobni tanlang.</p><div class="clock"><svg id="ck" viewBox="-100 -100 200 200" role="img" aria-label="Soat"></svg><div><div class="ops" id="co"></div><p id="cr" role="status" style="margin-top:12px"></p><button class="btn alt" id="cx">Boshqa soat</button></div></div></section>`
     return [
-      `<section><h2>${T(`So‘zlar: ${all.length} ta`, `${all.length} words`)}</h2><div class="chips" id="gs"><button data-g="">${T('Hammasi', 'All')}</button>${u.vocab.map(g => `<button data-g="${esc(g.t)}">${esc(g.t)}</button>`).join('')}</div><div class="fc"><div><button class="flip" id="fl"></button><div class="act"><button class="btn alt" id="fs">${T('Eshitish', 'Listen')}</button><button class="btn alt" id="fn">${T('Yana takrorlash', 'Again')}</button><button class="btn" id="fk">${T('Bilaman', 'I know it')}</button></div><p id="fp" style="margin-top:10px"></p></div><div class="wl" id="wl"></div></div></section>${extra}`,
+      `<section><h2>${T(`So‘zlar: ${all.length} ta`, `${all.length} words`)}</h2><div class="chips" id="gs"><button data-g="">${T('Hammasi', 'All')}</button>${u.vocab.map(g => `<button data-g="${esc(g.t)}">${esc(g.t)}</button>`).join('')}</div><div class="fc"><div><button class="flip" id="fl"></button><div class="act"><button class="btn alt" id="fs">${T('Eshitish', 'Listen')}</button><button class="btn alt" id="fn">${T('Yana takrorlash', 'Again')}</button><button class="btn" id="fk">${T('Bilaman', 'I know it')}</button></div><p id="fp" style="margin-top:10px"></p></div><div class="wl" id="wl"></div></div><button type="button" class="btn" id="tq" style="margin-top:18px">${T(`So‘z sinoviga o‘tish: +${QUIZ_SIZE * XP_EACH} XP gacha`, `Go to the word quiz: up to ${QUIZ_SIZE * XP_EACH} XP`)}</button></section><section id="wq"></section>${extra}`,
       () => {
+        let round = 0
+        const quiz = () => {
+          EX.length = 0
+          const m = wordQuiz(u, round).map(({ q, o }) => ({ q, o }))
+          $('#wq').innerHTML =
+            `<h2>${T('So‘z sinovi', 'Word quiz')}</h2><p>${T('Ma’nosiga qarab to‘g‘ri so‘zni tanlang. Har to‘g‘ri javob 10 XP.', 'Read the meaning and choose the right word. Each correct answer gives you 10 XP.')}</p>` +
+            ex('', [], m, 'words', {
+              round,
+              onDone: p => p >= PASS && mark(u.n, 'words'),
+              again: () => {
+                round++
+                quiz()
+                $('#wq').scrollIntoView({ block: 'start' })
+              },
+            })
+          bind(EX[0])
+        }
+        quiz()
+        $('#tq').onclick = () => $('#wq').scrollIntoView({ block: 'start', behavior: 'smooth' })
         let group = u.vocab[0].t,
           deck = [],
           back = false,
@@ -401,10 +404,9 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
         (g, i) =>
           `<section><h2>${esc(g.title)}</h2>${md(g.md)}${g.ex
             .map((x, j) => {
-              const id = `g${u.n}-${i}-${j}`
+              const id = `grammar-${i}-${j}`
               ids.push(id)
               return ex(x.t, x.items, [], id, {
-                strict: /Katta harf/.test(x.t),
                 onDone: () => {
                   ;(st.g ??= {})[id] = 1
                   save()
@@ -418,7 +420,7 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
     return [h]
   }
   V.speaking = u => [
-    `<section><h2>${esc(u.pron.title)}</h2><p style="color:var(--mut)">${T('Talaffuz', 'Pronunciation')}</p>${md(u.pron.md)}</section><section><h2>${esc(u.dialog.title)}</h2><p>${T('Tinglang, keyin har gapni ovoz chiqarib takrorlang. So‘ng B rolini o‘zingiz ayting.', 'Listen, then repeat each line aloud. After that, play the role of B yourself.')}</p>${au(`u${u.n}-s`)}<div class="dlg">${u.dialog.lines.map(l => `<p><b>${l[0]}</b><span>${esc(l[1])}</span></p>`).join('')}</div></section><section><h2>${T('Endi siz gapiring', 'Now you speak')}</h2><div class="ex">${u.tasks.map((t, i) => `<div class="row"><label style="display:flex;gap:12px;align-items:start;padding:6px 0"><input type="checkbox" id="k${u.n}-${i}" style="width:24px;height:24px;min-height:0;flex:none"><span>${esc(t)}</span></label></div>`).join('')}</div></section>`,
+    `<section><h2>${esc(u.pron.title)}</h2><p style="color:var(--mut)">${T('Talaffuz', 'Pronunciation')}</p>${md(u.pron.md)}</section><section><h2>${esc(u.dialog.title)}</h2><p>${T('Tinglang, keyin har gapni ovoz chiqarib takrorlang. So‘ng B rolini o‘zingiz ayting.', 'Listen, then repeat each line aloud. After that, play the role of B yourself.')}</p>${au(`u${u.n}-s`)}<div class="dlg">${u.dialog.lines.map(l => `<p><b>${l[0]}</b><span>${esc(l[1])}</span></p>`).join('')}</div></section><section><h2>${T('Endi siz gapiring', 'Now you speak')}</h2><div class="ex">${u.tasks.map((t, i) => `<div class="row"><label style="display:flex;gap:12px;align-items:start;padding:6px 0"><input type="checkbox" id="k${u.n}-${i}" style="width:24px;height:24px;min-height:0;flex:none"><span>${esc(t)}</span></label></div>`).join('')}<p class="res" id="sx" role="status"></p></div></section>`,
     () => {
       const c = $$('.ex input[type=checkbox]'),
         k = (st.sp ??= {})
@@ -427,7 +429,21 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
         x.onchange = () => {
           k[i] = x.checked
           save()
-          if (c.every(y => y.checked)) mark(u.n, 'speaking')
+          if (!c.every(y => y.checked)) return
+          const first = !st.done.speaking
+          mark(u.n, 'speaking')
+          if (!first && st.xp?.speaking) return
+          grade('speaking')
+            .then(r => {
+              if (dead) return
+              keepXp('speaking', r)
+              save()
+              $('#sx').textContent = T('Barakalla!', 'Well done!') + xpNote(r)
+              onFinish?.({ xp: r.xpAwarded, limited: r.limited })
+            })
+            .catch(() => {
+              if (!dead) $('#sx').textContent = T('XP saqlanmadi. Internetni tekshirib, belgini qayta qo‘ying.', 'Your XP was not saved. Check your connection and tick the box again.')
+            })
         }
       })
     },
@@ -485,8 +501,10 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
           try {
             const a = await checkWriting(v)
             if (dead) return
-            f.textContent = r.join('\n') + '\n\n' + a
-            $('#ms').textContent = ''
+            f.textContent = r.join('\n') + '\n\n' + a.text
+            $('#ms').textContent = a.score === null || a.score === undefined ? '' : T(`Baho: 10 dan ${a.score}.`, `Score: ${a.score} out of 10.`) + xpNote(a)
+            keepXp('writing', a)
+            save()
           } catch (e) {
             if (dead) return
             $('#ms').textContent =
@@ -503,12 +521,12 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
     ]
   }
   V.reading = u => [
-    `<section>${photo ? `<figure class="shot"><img src="/english/photo/${L}-${u.n}.webp" alt="${esc(photo)}" width="1200" height="675"><figcaption>${esc(photo)}</figcaption></figure>` : ''}<h2>${esc(u.read.title)}</h2><p>${T('Avval matnni bir marta to‘liq o‘qing, keyin savollarga javob bering.', 'Read the whole text once. Then answer the questions.')}</p><div style="font-size:18.5px">${u.read.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>${ex(T('Savollar', 'Questions'), [], u.read.qs, `r${u.n}`, { onDone: () => mark(u.n, 'reading') })}</section>`,
+    `<section>${photo ? `<figure class="shot"><img src="/english/photo/${L}-${u.n}.webp" alt="${esc(photo)}" width="1200" height="675"><figcaption>${esc(photo)}</figcaption></figure>` : ''}<h2>${esc(u.read.title)}</h2><p>${T('Avval matnni bir marta to‘liq o‘qing, keyin savollarga javob bering.', 'Read the whole text once. Then answer the questions.')}</p><div style="font-size:18.5px">${u.read.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>${ex(T('Savollar', 'Questions'), [], u.read.qs, 'reading', { onDone: () => mark(u.n, 'reading') })}</section>`,
   ]
   V.listening = u => [
     u.listen
       .map((l, i) => {
-        const id = `l${u.n}-${i}`
+        const id = `listening-${i}`
         return `<section><h2>${esc(l.title)}</h2><p>${T('Avval savollarni o‘qing. Audioni ikki marta tinglang.', 'Read the questions first. Then listen twice.')}</p>${au(`u${u.n}-l${i + 1}`)}${ex(
           '',
           l.gaps,
@@ -521,7 +539,7 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
               if (u.listen.every((_, j) => st.l[j])) mark(u.n, 'listening')
             },
           },
-        )}<div class="script dlg" data-for="${id}" hidden><h3 style="margin-top:22px">${T('Audio matni', 'Audio script')}</h3>${l.lines.map(x => `<p><b>–</b><span>${esc(x[1])}</span></p>`).join('')}</div></section>`
+        )}<div class="script dlg" data-for="x-${id}" hidden><h3 style="margin-top:22px">${T('Audio matni', 'Audio script')}</h3>${l.lines.map(x => `<p><b>–</b><span>${esc(x[1])}</span></p>`).join('')}</div></section>`
       })
       .join(''),
   ]
@@ -530,9 +548,8 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
       '',
       [],
       u.test,
-      `t${u.n}`,
+      'test',
       {
-        server: gradeTest,
         onDone: p => {
           const s = st
           s.test = Math.max(s.test || 0, p)
@@ -548,14 +565,12 @@ export function mountSection(root, { level: L, unit: u, section, state: st, save
   ]
   const show = (p, old) => {
     $('#tr').innerHTML =
-      `<div class="big">${p}%</div><p>${old ? T('Eng yaxshi natijangiz. ', 'Your best result. ') : ''}${p >= PASS ? T('Test topshirildi. ', 'You passed. ') + (nextUnit ? `<button type="button" class="lnk" data-next>${T('Keyingi unitga o‘tish', 'Go to the next unit')}</button>` : T('Bu kitobni tugatdingiz!', 'You have finished this book!')) : T('Hali o‘tmadi. Xato qilgan mavzuni Grammar bo‘limida qaytaring va testni qayta topshiring.', 'Not yet. Look at the grammar again and take the test one more time.')}</p>`
-    if (nextUnit && $('[data-next]')) $('[data-next]').onclick = nextUnit
-    if (!old) $('#tr').scrollIntoView({ block: 'center' })
+      `<div class="big">${p}%</div><p>${old ? T('Eng yaxshi natijangiz. ', 'Your best result. ') : ''}${p >= PASS ? T('Test topshirildi. ', 'You passed. ') + '' : T('Hali o‘tmadi. Xato qilgan mavzuni Grammar bo‘limida qaytaring va testni qayta topshiring.', 'Not yet. Look at the grammar again and take the test one more time.')}</p>`
   }
 
   const [html, ready] = V[section](u)
   root.innerHTML = html
-  bind()
+  EX.forEach(bind)
   ready?.()
   return () => {
     dead = true

@@ -94,5 +94,3 @@
 .en .flip { min-height:310px }
 .en .md th,.en .md td { padding:9px 9px; font-size:15px }
 }
-.en-tabs { scrollbar-width:none }
-.en-tabs::-webkit-scrollbar { display:none }
