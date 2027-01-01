@@ -195,6 +195,7 @@ export default defineConfig(({ mode }) => {
           clientsClaim: true,
           // index.html + JS/CSS/shrift fayllari oldindan keshlanadi; darslar esa birinchi ochilganda (pastda).
           globPatterns: ['**/*.{js,css,html,woff,woff2,ttf}'],
+          globIgnores: ['**/node_modules/**/*', 'namuna/**'],
           navigateFallback: '/index.html',
           // Faqat bosh sahifa va ilova yo'llari keshdagi index.html bilan ochiladi. Statik sahifalar (scripts/build-static.mjs),
           // PDF va mavjud bo'lmagan manzillar serverdan so'raladi (404 ham o'sha yerdan keladi).
