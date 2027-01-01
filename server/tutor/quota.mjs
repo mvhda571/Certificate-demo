@@ -153,6 +153,20 @@ export function essayDailyLimit() {
   return Number.isFinite(value) && value > 0 ? value : 2;
 }
 
+export function englishDailyLimit() {
+  const value = Number.parseInt(process.env.ENGLISH_WRITING_DAILY_LIMIT, 10);
+  return Number.isFinite(value) && value > 0 ? value : 5;
+}
+
+// Ingliz tili yozma ishi: esse va AI Tutor savollaridan alohida kunlik limit.
+export async function reserveEnglishWriting(student) {
+  const limit = englishDailyLimit();
+  if (isUnlimited(student)) return { allowed: true, limit, release: async () => {} };
+  const day = tashkentDay(Date.now());
+  const count = await take(student, 'english', limit, day);
+  return count === null ? { allowed: false, limit, release: async () => {} } : { allowed: true, limit, release: reservation(student, 'english', day) };
+}
+
 // Esse tekshiruvi ko'p token oladi, shuning uchun AI Tutor savollaridan alohida, kichik limit.
 export async function reserveEssay(student) {
   const now = Date.now();

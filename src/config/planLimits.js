@@ -7,6 +7,10 @@ export const PLAN_LIMITS = {
   openProCourses: ['pro-matematika', 'pro-kimyo', 'pro-biologiya'],
 }
 
+/** Ingliz tili: A1 hamma kirgan o'quvchiga ochiq, qolgan darajalarda faqat 1-unit; hammasi Pro'da. */
+export const ENGLISH_FREE_LEVEL = 'a1'
+export const canOpenEnglishUnit = (access, level, unit) => Boolean(access.pro || level === ENGLISH_FREE_LEVEL || Number(unit) === 1)
+
 /** Pro, admin va cheklovlardan oldin to'laganlar (joriy muddati tugaguncha) laboratoriyaga cheklovsiz kiradi. */
 export const hasUnlimitedLabs = access => Boolean(access.pro || access.legacy)
 

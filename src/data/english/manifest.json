@@ -1,0 +1,422 @@
+{
+ "a1": [
+  {
+   "n": 1,
+   "title": "Hello!",
+   "sub": "Salomlashish, alifbo, davlatlar va to be fe’li",
+   "words": 55
+  },
+  {
+   "n": 2,
+   "title": "Jobs and things",
+   "sub": "Kasblar, buyumlar, this/that va is it...?",
+   "words": 60
+  },
+  {
+   "n": 3,
+   "title": "Where and when",
+   "sub": "Joy predloglari, soat va qisqa shakllar",
+   "words": 48
+  },
+  {
+   "n": 4,
+   "title": "People and families",
+   "sub": "Oila, egalik, sifatlar va have got",
+   "words": 59
+  },
+  {
+   "n": 5,
+   "title": "My life",
+   "sub": "Kundalik hayot va Present Simple",
+   "words": 58
+  },
+  {
+   "n": 6,
+   "title": "Style and shopping",
+   "sub": "Savollar, always/never, kiyim va narxlar",
+   "words": 72
+  },
+  {
+   "n": 7,
+   "title": "Places to stay",
+   "sub": "There is/are, xonalar, mehmonxona va sayohat",
+   "words": 75
+  },
+  {
+   "n": 8,
+   "title": "Can you do it?",
+   "sub": "can, qiziqishlar va like + -ing",
+   "words": 61
+  },
+  {
+   "n": 9,
+   "title": "Then and now",
+   "sub": "Was/were, Past Simple va sanalar",
+   "words": 85
+  },
+  {
+   "n": 10,
+   "title": "New plans",
+   "sub": "Going to, would like, ovqat va ob-havo",
+   "words": 68
+  }
+ ],
+ "a2": [
+  {
+   "n": 1,
+   "title": "Your world",
+   "sub": "Davlatlar, millatlar, tillar va oila",
+   "words": 44
+  },
+  {
+   "n": 2,
+   "title": "My day",
+   "sub": "Kundalik ishlar, vaqt va rejalar",
+   "words": 48
+  },
+  {
+   "n": 3,
+   "title": "The world of work",
+   "sub": "Kasblar, savollar va xushmuomala iltimos",
+   "words": 50
+  },
+  {
+   "n": 4,
+   "title": "Places and things",
+   "sub": "Shahar, uy, yo‘l ko‘rsatish va artikllar",
+   "words": 58
+  },
+  {
+   "n": 5,
+   "title": "Clothes and shopping",
+   "sub": "can/could, Present Continuous va xarid",
+   "words": 52
+  },
+  {
+   "n": 6,
+   "title": "The past",
+   "sub": "Was/were, Past Simple va hikoyalar",
+   "words": 54
+  },
+  {
+   "n": 7,
+   "title": "Health and fitness",
+   "sub": "Sog‘lom hayot, sport va noto‘g‘ri fe’llar",
+   "words": 52
+  },
+  {
+   "n": 8,
+   "title": "Travel and transport",
+   "sub": "Ta’til, transport va maslahatlar",
+   "words": 50
+  },
+  {
+   "n": 9,
+   "title": "Cooking and eating",
+   "sub": "Ovqat, miqdor va restoran",
+   "words": 59
+  },
+  {
+   "n": 10,
+   "title": "The world around us",
+   "sub": "Ob-havo, tabiat va qiyoslash",
+   "words": 56
+  },
+  {
+   "n": 11,
+   "title": "Working together",
+   "sub": "Rejalar, maqsad va texnologiya",
+   "words": 46
+  },
+  {
+   "n": 12,
+   "title": "Culture and arts",
+   "sub": "Present Perfect, kino va sharh",
+   "words": 52
+  }
+ ],
+ "b1-1": [
+  {
+   "n": 1,
+   "title": "Time",
+   "sub": "Daily life, free time and question forms",
+   "words": 43
+  },
+  {
+   "n": 2,
+   "title": "Inside outside",
+   "sub": "Streets, homes and relative clauses",
+   "words": 44
+  },
+  {
+   "n": 3,
+   "title": "Going up, going down",
+   "sub": "The past, feelings and stories",
+   "words": 40
+  },
+  {
+   "n": 4,
+   "title": "Changes and challenges",
+   "sub": "Stages of life, plans and the internet",
+   "words": 48
+  },
+  {
+   "n": 5,
+   "title": "Stuff and things",
+   "sub": "Objects, money and quantity",
+   "words": 48
+  },
+  {
+   "n": 6,
+   "title": "People",
+   "sub": "Character, family and the Present Perfect",
+   "words": 48
+  },
+  {
+   "n": 7,
+   "title": "Travel",
+   "sub": "Transport, holidays and predictions",
+   "words": 45
+  },
+  {
+   "n": 8,
+   "title": "Language and learning",
+   "sub": "Ability, rules and education",
+   "words": 48
+  },
+  {
+   "n": 9,
+   "title": "Body and mind",
+   "sub": "Greetings, health and if-sentences",
+   "words": 56
+  },
+  {
+   "n": 10,
+   "title": "Food",
+   "sub": "Taste, the passive and restaurants",
+   "words": 46
+  },
+  {
+   "n": 11,
+   "title": "World",
+   "sub": "Global problems, the news and imaginary situations",
+   "words": 46
+  },
+  {
+   "n": 12,
+   "title": "Work",
+   "sub": "Jobs, experience, interviews and CVs",
+   "words": 49
+  }
+ ],
+ "b1-2": [
+  {
+   "n": 1,
+   "title": "Trends",
+   "sub": "Friendship, spending, and three present tenses",
+   "words": 36
+  },
+  {
+   "n": 2,
+   "title": "What a story!",
+   "sub": "Telling stories and past experiences",
+   "words": 36
+  },
+  {
+   "n": 3,
+   "title": "Life skills",
+   "sub": "Challenges, ability, rules and possibility",
+   "words": 42
+  },
+  {
+   "n": 4,
+   "title": "Space",
+   "sub": "Places to live, nature and the future",
+   "words": 43
+  },
+  {
+   "n": 5,
+   "title": "Entertainment",
+   "sub": "Films, games and reviews",
+   "words": 46
+  },
+  {
+   "n": 6,
+   "title": "In control?",
+   "sub": "Machines, weather and professional emails",
+   "words": 43
+  },
+  {
+   "n": 7,
+   "title": "Ambitions",
+   "sub": "Work, high achievers and clear questions",
+   "words": 40
+  },
+  {
+   "n": 8,
+   "title": "Choices",
+   "sub": "Happiness, personality and conditionals",
+   "words": 41
+  },
+  {
+   "n": 9,
+   "title": "Appearances",
+   "sub": "People, paintings and good guesses",
+   "words": 46
+  },
+  {
+   "n": 10,
+   "title": "Compete and cooperate",
+   "sub": "Business, sport and how things are done",
+   "words": 41
+  },
+  {
+   "n": 11,
+   "title": "Consequences",
+   "sub": "Crime, mistakes and saying sorry",
+   "words": 41
+  },
+  {
+   "n": 12,
+   "title": "Influence",
+   "sub": "Advertising, persuasion and reported speech",
+   "words": 46
+  }
+ ],
+ "b2": [
+  {
+   "n": 1,
+   "title": "Who are you?",
+   "sub": "Identity, perfect tenses and emphasis",
+   "words": 38
+  },
+  {
+   "n": 2,
+   "title": "Memory and storytelling",
+   "sub": "Past habits, narrative grammar and the art of the anecdote",
+   "words": 45
+  },
+  {
+   "n": 3,
+   "title": "The learning brain",
+   "sub": "Education, verb patterns and giving advice",
+   "words": 48
+  },
+  {
+   "n": 4,
+   "title": "Tomorrow's world",
+   "sub": "Technology, future forms and making predictions",
+   "words": 46
+  },
+  {
+   "n": 5,
+   "title": "If only",
+   "sub": "Nature, risk, regrets and unreal situations",
+   "words": 45
+  },
+  {
+   "n": 6,
+   "title": "Can you believe it?",
+   "sub": "Media, truth and the advanced passive",
+   "words": 45
+  },
+  {
+   "n": 7,
+   "title": "Unsolved",
+   "sub": "Mysteries, past modals and building an argument",
+   "words": 46
+  },
+  {
+   "n": 8,
+   "title": "Making a living",
+   "sub": "Work, money and packing information into sentences",
+   "words": 49
+  },
+  {
+   "n": 9,
+   "title": "The art of living",
+   "sub": "Art, culture and reporting what people said",
+   "words": 49
+  },
+  {
+   "n": 10,
+   "title": "Fair enough?",
+   "sub": "Society, justice and emphasis",
+   "words": 50
+  },
+  {
+   "n": 11,
+   "title": "Body of evidence",
+   "sub": "Health, science and explaining cause and effect",
+   "words": 50
+  },
+  {
+   "n": 12,
+   "title": "Against all odds",
+   "sub": "Success, change and advanced emphasis",
+   "words": 46
+  }
+ ],
+ "c1": [
+  {
+   "n": 1,
+   "title": "In other words",
+   "sub": "Language, thought and what can be left unsaid",
+   "words": 46
+  },
+  {
+   "n": 2,
+   "title": "Second thoughts",
+   "sub": "Decisions, bias and shades of certainty",
+   "words": 44
+  },
+  {
+   "n": 3,
+   "title": "City limits",
+   "sub": "Urban life, nominalisation and dense noun phrases",
+   "words": 47
+  },
+  {
+   "n": 4,
+   "title": "The price of convenience",
+   "sub": "Technology, privacy and conditional meanings",
+   "words": 47
+  },
+  {
+   "n": 5,
+   "title": "Deep water",
+   "sub": "Nature, exploration and compact clauses",
+   "words": 50
+  },
+  {
+   "n": 6,
+   "title": "An acquired taste",
+   "sub": "Art, food, judgement and intensity",
+   "words": 50
+  },
+  {
+   "n": 7,
+   "title": "The letter of the law",
+   "sub": "Justice, rules and the subjunctive",
+   "words": 47
+  },
+  {
+   "n": 8,
+   "title": "Running on empty",
+   "sub": "Work, time and the limits of the self",
+   "words": 46
+  },
+  {
+   "n": 9,
+   "title": "The past is a foreign country",
+   "sub": "History, memory and dramatic word order",
+   "words": 48
+  },
+  {
+   "n": 10,
+   "title": "The last word",
+   "sub": "Rhetoric, style and bringing it all together",
+   "words": 46
+  }
+ ]
+}

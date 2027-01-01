@@ -1,5 +1,5 @@
 // Brauzer store'larining (testlar, xatolar, kartochkalar) server nusxasi: GET hammasini, PUT bitta kalitni yozadi.
-export const USER_STATE_KEYS = new Set(['tests', 'mistakes', 'academy']);
+export const USER_STATE_KEYS = new Set(['tests', 'mistakes', 'academy', 'english']);
 export const USER_STATE_MAX_CHARS = 400_000;
 
 let tableReady = null;

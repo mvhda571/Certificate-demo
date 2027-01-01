@@ -25,3 +25,15 @@ export function mergeMistakes(local, remote) {
   for (const entry of [...(remote.mistakes || []), ...(local.mistakes || [])]) if (!(byKey.get(entry.key)?.missedAt > entry.missedAt)) byKey.set(entry.key, entry)
   return { dismissed, mistakes: [...byKey.values()].filter(entry => !((dismissed[entry.key] || 0) >= entry.missedAt)).sort((a, b) => b.missedAt - a.missedAt) }
 }
+
+// Ingliz tili: bajarilgan bo'lim va bilgan so'zlar qo'shiladi, testning eng yaxshi foizi, yozma ishning uzunrog'i qoladi.
+export function mergeEnglish(local, remote) {
+  const units = { ...remote.units }
+  for (const [key, mine] of Object.entries(local.units || {})) {
+    const other = units[key]
+    if (!other) { units[key] = mine; continue }
+    units[key] = { ...other, ...mine, test: Math.max(mine.test || 0, other.test || 0), text: (mine.text || '').length >= (other.text || '').length ? mine.text || '' : other.text }
+    for (const part of ['done', 'known', 'g', 'l', 'sp']) units[key][part] = { ...other[part], ...mine[part] }
+  }
+  return { units }
+}

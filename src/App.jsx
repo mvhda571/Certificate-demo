@@ -56,6 +56,8 @@ const ChemistryGradesPage = lazyPage(() => import('./pages/PhysicsPage'), 'Chemi
 const ChemistryGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'ChemistryGradePage')
 const LawGradesPage = lazyPage(() => import('./pages/PhysicsPage'), 'LawGradesPage')
 const LawGradePage = lazyPage(() => import('./pages/PhysicsPage'), 'LawGradePage')
+const EnglishPage = lazyPage(() => import('./pages/EnglishPage'), 'EnglishPage')
+const EnglishUnitPage = lazyPage(() => import('./pages/EnglishPage'), 'EnglishUnitPage')
 const BiologyLabListPage = lazyPage(() => import('./pages/BiologyLabListPage'), 'BiologyLabListPage')
 const BiologyLabPage = lazyPage(() => import('./pages/BiologyLabPage'), 'BiologyLabPage')
 
@@ -75,8 +77,8 @@ function PageFallback() {
 }
 
 // Sinov yoki obuna muddati tugagan o'quvchiga faqat profil, natijalar, obuna (to'lov), adminga yozish va Pro darsliklarning
-// 1-mavzulari (qolganini server yopadi) ochiq qoladi; qolgan har qanday bo'limda tariflar va to'lov chiqadi.
-const OPEN_WITHOUT_ACCESS = ['/pro', '/profile', '/results', '/subscription', '/feedback', '/analytics']
+// 1-mavzulari va ingliz tilining A1 darajasi (qolganini server yopadi) ochiq qoladi; qolgan har qanday bo'limda tariflar va to'lov chiqadi.
+const OPEN_WITHOUT_ACCESS = ['/pro', '/subjects/ingliz-tili', '/profile', '/results', '/subscription', '/feedback', '/analytics']
 
 function AccessGuard({ location, children }) {
   const profile = useUserStore((state) => state.profile)
@@ -152,6 +154,8 @@ function Pages({ isAdmin, still }) {
           <Route path="/subjects/matematika/grade/:gradeId/:track" element={<MathTrackPage />} />
           <Route path="/subjects/huquq" element={<LawGradesPage />} />
           <Route path="/subjects/huquq/grade/:gradeId" element={<LawGradePage />} />
+          <Route path="/subjects/ingliz-tili" element={<EnglishPage />} />
+          <Route path="/subjects/ingliz-tili/:level/:unit" element={<EnglishUnitPage />} />
           <Route path="/subjects/kimyo" element={<ChemistryGradesPage />} />
           <Route path="/subjects/kimyo/grade/:gradeId" element={<ChemistryGradePage />} />
           <Route path="/subjects/kimyo/laboratoriya" element={<ChemistryLabListPage />} />

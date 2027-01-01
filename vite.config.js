@@ -12,6 +12,7 @@ import { handleLabRequest } from './server/platform/lab.mjs'
 import { handleBioLabRequest } from './server/platform/biolab.mjs'
 import { handleAwardsRequest } from './server/platform/awards.mjs'
 import { handleFizLabRequest } from './server/platform/fizlab.mjs'
+import { handleEnglishRequest } from './server/platform/english.mjs'
 import { handleTelegramLinkRequest } from './server/telegram/link.mjs'
 import { SAME_AS } from './src/config/social.js'
 import { APP_ROOTS } from './src/config/appRoutes.js'
@@ -54,6 +55,9 @@ const apiRoutes = {
   '/api/fizlab/list': { handle: handleFizLabRequest, methods: ['GET'] },
   '/api/fizlab/open': { handle: handleFizLabRequest, methods: ['POST'] },
   '/api/fizlab/attempts': { handle: handleFizLabRequest, methods: ['GET', 'POST'] },
+  '/api/english/unit': { handle: handleEnglishRequest, methods: ['GET'] },
+  '/api/english/test': { handle: handleEnglishRequest, methods: ['POST'] },
+  '/api/english/writing': { handle: handleEnglishRequest, methods: ['POST'] },
   '/api/content/konspekt': { handle: handleContentRequest, methods: ['GET'] },
   '/api/content/curriculum': { handle: handleContentRequest, methods: ['GET'] },
   '/api/pro/practice': { handle: handleContentRequest, methods: ['GET', 'POST'] },
